@@ -82,16 +82,16 @@ export function StageItemMedia({
 
 function PhaseStepper({ currentPhase }: { currentPhase: 'learn' | 'reinforce' | 'exam' }) {
     const steps = [
-        { id: 'learn', label: '1. Keşfet & Tekrar', icon: '📖' },
-        { id: 'reinforce', label: '2. Pekiştirme', icon: '🎮' },
-        { id: 'exam', label: '3. Ustalık Sınavı', icon: '🏆' }
+        { id: 'learn', label: '1. Keşfet & Tekrar', shortLabel: 'Keşfet', icon: '📖' },
+        { id: 'reinforce', label: '2. Pekiştirme', shortLabel: 'Oyun', icon: '🎮' },
+        { id: 'exam', label: '3. Ustalık Sınavı', shortLabel: 'Sınav', icon: '🏆' }
     ] as const;
 
     const currentIdx = steps.findIndex(s => s.id === currentPhase);
 
     return (
-        <div className="w-full max-w-2xl mx-auto mb-4">
-            <div className="grid grid-cols-3 gap-2 bg-white/85 backdrop-blur-sm p-1.5 rounded-2xl border-2 border-slate-200/80 shadow-sm">
+        <div className="w-full max-w-2xl mx-auto mb-3 sm:mb-4">
+            <div className="grid grid-cols-3 gap-1 sm:gap-2 bg-white/90 backdrop-blur-sm p-1 sm:p-1.5 rounded-2xl border-2 border-slate-200/80 shadow-[0_4px_14px_rgba(15,23,42,0.06)]">
                 {steps.map((step, idx) => {
                     const isActive = step.id === currentPhase;
                     const isPast = idx < currentIdx;
@@ -100,16 +100,17 @@ function PhaseStepper({ currentPhase }: { currentPhase: 'learn' | 'reinforce' | 
                         <div
                             key={step.id}
                             className={cn(
-                                'flex items-center justify-center gap-1.5 py-2 px-2 rounded-xl text-xs sm:text-sm font-black transition-all',
+                                'flex items-center justify-center gap-1 sm:gap-1.5 py-2 px-1.5 sm:px-2 rounded-xl text-[11px] sm:text-sm font-black transition-all leading-tight text-center',
                                 isActive
-                                    ? 'bg-gradient-to-r from-sky-500 to-indigo-600 text-white shadow-md scale-[1.02]'
+                                    ? 'bg-gradient-to-r from-sky-500 to-indigo-600 text-white shadow-md ring-2 ring-white scale-[1.02]'
                                     : isPast
                                     ? 'bg-emerald-50 text-emerald-700 border border-emerald-200'
                                     : 'text-slate-400'
                             )}
                         >
-                            <span>{isPast ? '✅' : step.icon}</span>
-                            <span className="truncate">{step.label}</span>
+                            <span className="shrink-0">{isPast ? '✅' : step.icon}</span>
+                            <span className="hidden sm:inline truncate">{step.label}</span>
+                            <span className="sm:hidden truncate">{step.shortLabel}</span>
                         </div>
                     );
                 })}
@@ -139,14 +140,14 @@ function MiniRoundBar({
     );
 
     return (
-        <div className="w-full max-w-2xl mx-auto mb-4 bg-white/85 backdrop-blur-sm rounded-2xl border-2 border-sky-200/80 p-2.5 shadow-sm">
-            <div className="flex items-center justify-between text-[11px] font-black text-slate-600 mb-2 px-1">
-                <span>🎯 Mini Öğrenme Turları (5&apos;li Adımlar)</span>
-                <span className="text-emerald-700">
+        <div className="w-full max-w-2xl mx-auto mb-3 sm:mb-4 bg-white/90 backdrop-blur-sm rounded-2xl border-2 border-sky-200/80 p-2.5 shadow-[0_4px_14px_rgba(2,132,199,0.08)]">
+            <div className="flex items-center justify-between gap-2 text-[10px] sm:text-[11px] font-black text-slate-600 mb-2 px-1">
+                <span className="truncate">🎯 Mini Turlar</span>
+                <span className="text-emerald-700 shrink-0">
                     {completedRounds.length} / {miniRounds.length} Tur Bitti
                 </span>
             </div>
-            <div className="flex items-center gap-1.5 overflow-x-auto pb-0.5">
+            <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5">
                 {miniRounds.map(mr => {
                     const isDone = completedRounds.includes(mr.roundIndex);
                     const isCurrent = mr.roundIndex === activeRoundIndex;
@@ -160,7 +161,7 @@ function MiniRoundBar({
                             onClick={() => onSelectRound?.(mr.roundIndex)}
                             title={mr.title}
                             className={cn(
-                                'px-3 py-1.5 rounded-xl text-xs font-black border-2 transition-all shrink-0 flex items-center gap-1',
+                                'px-3 py-2 rounded-xl text-[11px] sm:text-xs font-black border-2 transition-all shrink-0 flex items-center gap-1 active:scale-95',
                                 isCurrent
                                     ? 'bg-sky-600 text-white border-sky-700 shadow-sm scale-[1.03] cursor-pointer'
                                     : isDone
@@ -370,23 +371,23 @@ export function LearnPhaseView({
                 onSelectRound={onSelectRound}
             />
 
-            <div className="bg-white rounded-[2rem] border-4 border-sky-200 shadow-[0_12px_35px_rgba(2,132,199,0.12)] p-5 sm:p-8 relative overflow-hidden">
+            <div className="bg-white rounded-[1.75rem] sm:rounded-[2rem] border-[3px] sm:border-4 border-sky-200 shadow-[0_14px_40px_rgba(2,132,199,0.14)] p-3.5 sm:p-8 relative overflow-hidden em-pop-in">
                 {/* Üst Bilgi Satırı */}
-                <div className="flex items-center justify-between gap-2 mb-5">
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-5">
                     <button
                         type="button"
                         onClick={onBackToMap}
-                        className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-extrabold text-xs border-b-3 border-slate-300 active:border-b-0 active:translate-y-[2px] transition-all cursor-pointer"
+                        className="inline-flex items-center gap-1 px-2.5 sm:px-3.5 py-2 rounded-xl sm:rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-extrabold text-[11px] sm:text-xs border-2 border-b-4 border-slate-300 active:border-b-2 active:translate-y-[2px] transition-all cursor-pointer shrink-0"
                     >
                         <ChevronLeft className="w-4 h-4" />
                         <span>Harita</span>
                     </button>
 
-                    <div className="flex items-center gap-2">
-                        <span className="px-3 py-1 rounded-full bg-sky-100 text-sky-800 border border-sky-200 text-xs font-black">
+                    <div className="order-3 w-full flex items-center justify-center gap-1.5 sm:order-none sm:w-auto">
+                        <span className="px-2.5 sm:px-3 py-1 rounded-full bg-sky-100 text-sky-800 border border-sky-200 text-[11px] sm:text-xs font-black whitespace-nowrap">
                             Kart {cardIdx + 1} / {items.length}
                         </span>
-                        <span className="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-black">
+                        <span className="px-2.5 sm:px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-[11px] sm:text-xs font-black whitespace-nowrap">
                             ✅ {completedCount}/{items.length}
                         </span>
                     </div>
@@ -399,7 +400,7 @@ export function LearnPhaseView({
                             playAudio(currentItem.audSrc, nextSlow ? 0.75 : 1.0);
                         }}
                         className={cn(
-                            'inline-flex items-center gap-1 px-3 py-1.5 rounded-2xl text-xs font-black border-2 transition-all cursor-pointer',
+                            'inline-flex items-center gap-1 px-2.5 sm:px-3 py-2 sm:py-1.5 rounded-xl sm:rounded-2xl text-[11px] sm:text-xs font-black border-2 transition-all cursor-pointer shrink-0 active:scale-95',
                             slowRate
                                 ? 'bg-amber-100 border-amber-400 text-amber-900 shadow-sm'
                                 : 'bg-slate-50 border-slate-200 text-slate-600 hover:bg-slate-100'
@@ -412,26 +413,27 @@ export function LearnPhaseView({
                 </div>
 
                 {/* Başlık & Açıklama */}
-                <div className="text-center mb-5">
-                    <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-700 text-[11px] font-black uppercase tracking-wider mb-1.5">
-                        <BookOpen className="w-3.5 h-3.5" />
-                        <span>
+                <div className="text-center mb-4 sm:mb-5">
+                    <div className="inline-flex items-center gap-1.5 max-w-full px-2.5 sm:px-3 py-1 rounded-xl sm:rounded-full bg-indigo-50 border border-indigo-200 text-indigo-700 text-[10px] sm:text-[11px] font-black uppercase tracking-wide mb-1.5 leading-snug">
+                        <BookOpen className="w-3.5 h-3.5 shrink-0" />
+                        <span className="break-words">
                             Adım {stage.id}: {stage.shortTitle}
                             {stage.miniRounds.length > 1
                                 ? ` • ${activeRound.roundIndex}. Tur (${activeRound.title})`
                                 : ''}
                         </span>
                     </div>
-                    <h2 className="text-xl sm:text-2xl font-black text-slate-900">
+                    <h2 className="text-lg sm:text-2xl font-black text-slate-900 leading-tight">
                         Dinle, Bak ve {reqRepeats} Kez Sesli Tekrar Et!
                     </h2>
                 </div>
 
                 {/* IŞILTILI KART ALANI (SAF BEYAZ ZEMİN - %100 NET KONTRAST) */}
-                <div className="bg-gradient-to-b from-sky-50/70 via-white to-white rounded-3xl border-3 border-sky-200 p-5 sm:p-7 shadow-inner flex flex-col items-center relative">
+                <div className="bg-gradient-to-b from-sky-50/70 via-white to-white rounded-[1.5rem] sm:rounded-3xl border-[3px] border-sky-200 p-3.5 sm:p-7 shadow-inner flex flex-col items-center relative overflow-hidden">
+                    <span className="pointer-events-none absolute -top-10 -right-10 w-32 h-32 rounded-full bg-sky-100/60 blur-2xl" />
                     {/* Tekrar İlerleme Küreleri */}
-                    <div className="flex items-center gap-2 mb-4 bg-white px-4 py-1.5 rounded-full border border-slate-200 shadow-sm">
-                        <span className="text-[11px] font-extrabold text-slate-500 uppercase tracking-wide mr-1">
+                    <div className="relative flex items-center flex-wrap justify-center gap-2 mb-4 bg-white px-4 py-1.5 rounded-full border border-slate-200 shadow-sm">
+                        <span className="text-[10px] sm:text-[11px] font-extrabold text-slate-500 uppercase tracking-wide mr-1">
                             Tekrar:
                         </span>
                         {Array.from({ length: reqRepeats }).map((_, i) => {
@@ -440,7 +442,7 @@ export function LearnPhaseView({
                                 <div
                                     key={i}
                                     className={cn(
-                                        'w-4 h-4 rounded-full transition-all duration-300 flex items-center justify-center text-[10px]',
+                                        'w-4 h-4 sm:w-[18px] sm:h-[18px] rounded-full transition-all duration-300 flex items-center justify-center text-[10px]',
                                         filled
                                             ? 'bg-gradient-to-br from-emerald-400 to-green-600 text-white scale-110 shadow-sm shadow-emerald-400/50'
                                             : 'bg-slate-200 border border-slate-300'
@@ -459,7 +461,7 @@ export function LearnPhaseView({
                     <button
                         type="button"
                         onClick={() => playAudio(currentItem.audSrc, slowRate ? 0.75 : 1.0)}
-                        className="w-52 h-40 sm:w-64 sm:h-44 bg-white rounded-3xl border-3 border-sky-100 shadow-md flex items-center justify-center p-4 hover:scale-[1.03] active:scale-95 transition-transform cursor-pointer group relative"
+                        className="relative w-full max-w-[230px] h-36 sm:w-64 sm:h-44 bg-white rounded-[1.35rem] sm:rounded-3xl border-[3px] border-sky-100 shadow-[0_10px_26px_rgba(2,132,199,0.12)] flex items-center justify-center p-4 hover:scale-[1.03] active:scale-95 transition-transform cursor-pointer group"
                         title="Dinlemek için karta dokun"
                     >
                         <StageItemMedia
@@ -469,34 +471,34 @@ export function LearnPhaseView({
                             className="max-h-full max-w-full object-contain"
                             textClassName="text-5xl sm:text-6xl"
                         />
-                        <div className="absolute bottom-2 right-2 w-8 h-8 rounded-full bg-sky-100 text-sky-600 flex items-center justify-center opacity-80 group-hover:opacity-100 transition-opacity">
+                        <div className="absolute bottom-2 right-2 w-9 h-9 rounded-full bg-sky-100 text-sky-600 flex items-center justify-center opacity-90 group-hover:opacity-100 transition-opacity shadow-sm">
                             <Volume2 className="w-4 h-4" />
                         </div>
                     </button>
 
                     {/* Okunuş Adı */}
-                    <div className="mt-4 text-center">
-                        <div className="text-xl sm:text-2xl font-black text-sky-900 tracking-tight">
+                    <div className="relative mt-3.5 sm:mt-4 text-center">
+                        <div className="text-lg sm:text-2xl font-black text-sky-900 tracking-tight">
                             {currentItem.name}
                         </div>
                     </div>
 
                     {/* Öğrenme / Mahreç İpucu */}
                     {currentItem.tip && (
-                        <div className="mt-3 w-full max-w-md bg-amber-50/90 border-2 border-amber-200 rounded-2xl px-4 py-2.5 flex items-start gap-2.5 text-left">
+                        <div className="relative mt-3 w-full max-w-md bg-amber-50/90 border-2 border-amber-200 rounded-2xl px-3.5 sm:px-4 py-2.5 flex items-start gap-2.5 text-left">
                             <Lightbulb className="w-5 h-5 text-amber-500 shrink-0 mt-0.5" />
-                            <p className="text-xs sm:text-sm font-bold text-amber-950 leading-snug">
+                            <p className="text-[11px] sm:text-sm font-bold text-amber-950 leading-snug">
                                 {currentItem.tip}
                             </p>
                         </div>
                     )}
 
                     {/* Ses & Tekrar Butonları */}
-                    <div className="flex flex-wrap items-center justify-center gap-3 mt-5 w-full">
+                    <div className="relative flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-2.5 sm:gap-3 mt-5 w-full">
                         <button
                             type="button"
                             onClick={() => playAudio(currentItem.audSrc, slowRate ? 0.75 : 1.0)}
-                            className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-sky-500 hover:bg-sky-400 text-white font-black text-sm border-b-4 border-sky-700 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-md"
+                            className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-sky-500 hover:bg-sky-400 text-white font-black text-sm border-b-4 border-sky-700 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-md shrink-0"
                         >
                             <Volume2 className="w-5 h-5" />
                             <span>Sesi Dinle</span>
@@ -507,27 +509,27 @@ export function LearnPhaseView({
                             onClick={handleRepeatTap}
                             disabled={repeatCooldown}
                             className={cn(
-                                'inline-flex items-center justify-center gap-2 px-6 py-3 rounded-2xl font-black text-sm border-b-4 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-md disabled:opacity-75 disabled:cursor-wait',
+                                'inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3 rounded-2xl font-black text-sm border-b-4 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-md disabled:opacity-75 disabled:cursor-wait leading-snug',
                                 currentCount >= reqRepeats
                                     ? 'bg-emerald-500 hover:bg-emerald-400 text-white border-emerald-700'
                                     : 'bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-300 hover:to-orange-400 text-slate-950 border-orange-700 animate-pulse'
                             )}
                         >
                             <span>{repeatCooldown ? '🔊 Dinleniyor...' : '🗣️ Dinledim & Tekrar Ettim'}</span>
-                            <span className="bg-black/15 px-2 py-0.5 rounded-full text-xs font-black">
+                            <span className="bg-black/15 px-2 py-0.5 rounded-full text-xs font-black shrink-0">
                                 {currentCount}/{reqRepeats}
                             </span>
                         </button>
                     </div>
                     {currentCount < reqRepeats && (
-                        <p className="mt-2.5 text-[11px] font-extrabold text-sky-700/80">
+                        <p className="relative mt-2.5 text-[10px] sm:text-[11px] font-extrabold text-sky-700/80 text-center">
                             {currentStepHint}
                         </p>
                     )}
                 </div>
 
                 {/* Kart Geçiş & Küçük Önizleme Çubuğu */}
-                <div className="flex items-center justify-between gap-2 mt-5">
+                <div className="flex items-center justify-between gap-2 mt-4 sm:mt-5">
                     <button
                         type="button"
                         disabled={cardIdx === 0}
@@ -535,12 +537,12 @@ export function LearnPhaseView({
                             if (soundEnabled) playAdventureTone('click');
                             setCardIdx(prev => Math.max(0, prev - 1));
                         }}
-                        className="p-2.5 rounded-2xl bg-slate-100 hover:bg-slate-200 disabled:opacity-40 text-slate-700 border-b-3 border-slate-300 active:border-b-0 transition-all cursor-pointer"
+                        className="p-2.5 rounded-xl sm:rounded-2xl bg-slate-100 hover:bg-slate-200 disabled:opacity-40 text-slate-700 border-2 border-b-4 border-slate-300 active:border-b-2 transition-all cursor-pointer shrink-0"
                     >
                         <ChevronLeft className="w-5 h-5" />
                     </button>
 
-                    <div className="flex items-center gap-1.5 overflow-x-auto py-1 px-1 max-w-full">
+                    <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto py-1 px-1 flex-1 min-w-0 sm:justify-center">
                         {items.map((it, idx) => {
                             const isDone = (repeats[it.id] || 0) >= reqRepeats;
                             const isActive = idx === cardIdx;
@@ -553,7 +555,7 @@ export function LearnPhaseView({
                                         setCardIdx(idx);
                                     }}
                                     className={cn(
-                                        'min-w-[38px] h-9 px-2 rounded-xl font-black text-xs border-2 transition-all cursor-pointer flex items-center justify-center gap-1 shrink-0',
+                                        'min-w-[38px] h-9 px-2 rounded-xl font-black text-xs border-2 transition-all cursor-pointer flex items-center justify-center gap-1 shrink-0 active:scale-95',
                                         isActive
                                             ? 'bg-sky-600 text-white border-sky-700 scale-105 shadow-sm'
                                             : isDone
@@ -575,14 +577,14 @@ export function LearnPhaseView({
                             if (soundEnabled) playAdventureTone('click');
                             setCardIdx(prev => Math.min(items.length - 1, prev + 1));
                         }}
-                        className="p-2.5 rounded-2xl bg-sky-100 hover:bg-sky-200 disabled:opacity-40 text-sky-800 border-b-3 border-sky-300 active:border-b-0 transition-all cursor-pointer"
+                        className="p-2.5 rounded-xl sm:rounded-2xl bg-sky-100 hover:bg-sky-200 disabled:opacity-40 text-sky-800 border-2 border-b-4 border-sky-300 active:border-b-2 transition-all cursor-pointer shrink-0"
                     >
                         <ChevronRight className="w-5 h-5" />
                     </button>
                 </div>
 
                 {/* Faz 2 Geçiş Butonu */}
-                <div className="mt-6 pt-5 border-t-2 border-slate-100 space-y-2.5">
+                <div className="mt-5 sm:mt-6 pt-4 sm:pt-5 border-t-2 border-slate-100 space-y-2.5">
                     <button
                         type="button"
                         disabled={!allCompleted && !teacherFreeMode}
@@ -591,7 +593,7 @@ export function LearnPhaseView({
                             onCompleteLearn(activeRound.roundIndex);
                         }}
                         className={cn(
-                            'w-full py-4 px-6 rounded-2xl font-black text-base sm:text-lg flex items-center justify-center gap-2 transition-all',
+                            'w-full py-3.5 sm:py-4 px-4 sm:px-6 rounded-2xl font-black text-sm sm:text-lg flex items-center justify-center gap-2 transition-all leading-snug text-center',
                             allCompleted || teacherFreeMode
                                 ? 'bg-gradient-to-r from-emerald-500 via-teal-500 to-green-600 hover:from-emerald-400 hover:to-green-500 text-white border-b-4 border-emerald-800 active:border-b-0 active:translate-y-1 cursor-pointer shadow-lg shadow-emerald-200'
                                 : 'bg-slate-200 text-slate-500 border-b-4 border-slate-300 cursor-not-allowed'
@@ -599,19 +601,19 @@ export function LearnPhaseView({
                     >
                         {allCompleted ? (
                             <>
-                                <Gamepad2 className="w-6 h-6" />
+                                <Gamepad2 className="w-5 h-5 sm:w-6 sm:h-6 shrink-0" />
                                 <span>
                                     🚀 {stage.miniRounds.length > 1 ? `Tur ${activeRound.roundIndex}` : 'Harika!'} Pekiştirme Oyununa Geç
                                 </span>
                             </>
                         ) : teacherFreeMode ? (
                             <>
-                                <FastForward className="w-5 h-5" />
+                                <FastForward className="w-5 h-5 shrink-0" />
                                 <span>Öğretmen Modu: Tur {activeRound.roundIndex} Pekiştirme Oyununa Geç</span>
                             </>
                         ) : (
                             <>
-                                <Lock className="w-5 h-5" />
+                                <Lock className="w-5 h-5 shrink-0" />
                                 <span>
                                     Kilidi Açmak İçin Kalan {items.length - completedCount} Kartı Tekrar Et
                                 </span>
@@ -626,9 +628,9 @@ export function LearnPhaseView({
                                 if (soundEnabled) playAdventureTone('click');
                                 onSkipToExam();
                             }}
-                            className="w-full py-3 px-4 rounded-2xl bg-amber-50 hover:bg-amber-100 text-amber-900 border-2 border-amber-300 font-black text-xs sm:text-sm flex items-center justify-center gap-2 cursor-pointer transition-all"
+                            className="w-full py-3 px-4 rounded-2xl bg-amber-50 hover:bg-amber-100 text-amber-900 border-2 border-amber-300 font-black text-[11px] sm:text-sm flex items-center justify-center gap-2 cursor-pointer transition-all active:scale-[0.99] leading-snug"
                         >
-                            <Trophy className="w-4 h-4 text-amber-600" />
+                            <Trophy className="w-4 h-4 text-amber-600 shrink-0" />
                             <span>Doğrudan Adım {stage.id} Ustalık Sınavına Geç</span>
                         </button>
                     )}
@@ -1047,48 +1049,51 @@ export function ReinforcePhaseView({
                 onSelectRound={onSelectRound}
             />
 
-            <div className="bg-white rounded-[2rem] border-4 border-emerald-200 shadow-[0_12px_35px_rgba(16,185,129,0.12)] p-5 sm:p-8 relative">
+            <div className="bg-white rounded-[1.75rem] sm:rounded-[2rem] border-[3px] sm:border-4 border-emerald-200 shadow-[0_14px_40px_rgba(16,185,129,0.14)] p-3.5 sm:p-8 relative em-pop-in">
                 {/* Üst Bar */}
-                <div className="flex items-center justify-between gap-2 mb-4">
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
                     <button
                         type="button"
                         onClick={onBackToMap}
-                        className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-extrabold text-xs border-b-3 border-slate-300 active:border-b-0 transition-all cursor-pointer"
+                        className="inline-flex items-center gap-1 px-2.5 sm:px-3.5 py-2 rounded-xl sm:rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-extrabold text-[11px] sm:text-xs border-2 border-b-4 border-slate-300 active:border-b-2 active:translate-y-[2px] transition-all cursor-pointer shrink-0"
                     >
                         <ChevronLeft className="w-4 h-4" />
                         <span>Harita</span>
                     </button>
 
-                    <div className="px-3.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-black">
-                        {subRound === 'match'
-                            ? `Tur ${activeRound.roundIndex} • 1/3 Eşleştirme (${matchedIds.length}/${matchItems.length})`
-                            : subRound === 'tf'
-                            ? `Tur ${activeRound.roundIndex} • 2/3 Doğru/Yanlış (${tfIdx + 1}/${tfQueue.length})`
-                            : subRound === 'audio'
-                            ? `Tur ${activeRound.roundIndex} • 3/3 Sesli Av (${drillIdx + 1}/${drillQueue.length})`
-                            : `Tur ${activeRound.roundIndex} Tamamlandı! 🎉`}
+                    <div className="order-3 w-full sm:order-none sm:w-auto sm:flex-1 flex justify-center">
+                        <div className="max-w-full px-2.5 sm:px-3.5 py-1 rounded-xl sm:rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-[10px] sm:text-xs font-black text-center leading-snug">
+                            {subRound === 'match'
+                                ? `Tur ${activeRound.roundIndex} • 1/3 Eşleştirme (${matchedIds.length}/${matchItems.length})`
+                                : subRound === 'tf'
+                                ? `Tur ${activeRound.roundIndex} • 2/3 Doğru/Yanlış (${tfIdx + 1}/${tfQueue.length})`
+                                : subRound === 'audio'
+                                ? `Tur ${activeRound.roundIndex} • 3/3 Sesli Av (${drillIdx + 1}/${drillQueue.length})`
+                                : `Tur ${activeRound.roundIndex} Tamamlandı! 🎉`}
+                        </div>
                     </div>
 
                     <button
                         type="button"
                         onClick={onBackToLearn}
-                        className="inline-flex items-center gap-1 px-3 py-1.5 rounded-2xl bg-sky-50 hover:bg-sky-100 text-sky-700 text-xs font-black border border-sky-200 cursor-pointer"
+                        className="inline-flex items-center gap-1 px-2.5 sm:px-3 py-2 sm:py-1.5 rounded-xl sm:rounded-2xl bg-sky-50 hover:bg-sky-100 text-sky-700 text-[11px] sm:text-xs font-black border-2 border-sky-200 cursor-pointer shrink-0 active:scale-95"
                     >
                         <BookOpen className="w-3.5 h-3.5" />
                         <span className="hidden sm:inline">Kartlara Dön</span>
+                        <span className="sm:hidden">Kartlar</span>
                     </button>
                 </div>
 
                 {/* Alt Aşama İlerleme Şeridi */}
                 {subRound !== 'done' && (
-                    <div className="grid grid-cols-3 gap-1.5 mb-5 bg-slate-50 p-1 rounded-2xl border border-slate-200 text-[11px] font-black">
+                    <div className="grid grid-cols-3 gap-1 sm:gap-1.5 mb-4 sm:mb-5 bg-slate-50 p-1 rounded-xl sm:rounded-2xl border border-slate-200 text-[10px] sm:text-[11px] font-black leading-tight">
                         <div
                             className={cn(
-                                'py-1.5 px-2 rounded-xl text-center transition-all',
+                                'py-2 px-1.5 rounded-lg sm:rounded-xl text-center transition-all',
                                 !hasMatchRound
                                     ? 'text-slate-400 line-through opacity-50'
                                     : subRound === 'match'
-                                    ? 'bg-emerald-500 text-white shadow-xs'
+                                    ? 'bg-emerald-500 text-white shadow-sm'
                                     : 'bg-emerald-100 text-emerald-800'
                             )}
                         >
@@ -1096,11 +1101,11 @@ export function ReinforcePhaseView({
                         </div>
                         <div
                             className={cn(
-                                'py-1.5 px-2 rounded-xl text-center transition-all',
+                                'py-2 px-1.5 rounded-lg sm:rounded-xl text-center transition-all',
                                 !hasTfRound
                                     ? 'text-slate-400 line-through opacity-50'
                                     : subRound === 'tf'
-                                    ? 'bg-emerald-500 text-white shadow-xs'
+                                    ? 'bg-emerald-500 text-white shadow-sm'
                                     : subRound === 'audio'
                                     ? 'bg-emerald-100 text-emerald-800'
                                     : 'text-slate-500'
@@ -1110,9 +1115,9 @@ export function ReinforcePhaseView({
                         </div>
                         <div
                             className={cn(
-                                'py-1.5 px-2 rounded-xl text-center transition-all',
+                                'py-2 px-1.5 rounded-lg sm:rounded-xl text-center transition-all',
                                 subRound === 'audio'
-                                    ? 'bg-emerald-500 text-white shadow-xs'
+                                    ? 'bg-emerald-500 text-white shadow-sm'
                                     : 'text-slate-500'
                             )}
                         >
@@ -1124,23 +1129,23 @@ export function ReinforcePhaseView({
                 {/* ── FORMAT 1: ŞEKİL & OKUNUŞ / SES BALONU EŞLEŞTİRME ── */}
                 {subRound === 'match' && (
                     <div>
-                        <div className="text-center mb-5">
-                            <h2 className="text-xl sm:text-2xl font-black text-slate-900">
+                        <div className="text-center mb-4 sm:mb-5">
+                            <h2 className="text-lg sm:text-2xl font-black text-slate-900 leading-tight">
                                 {isTextMatch
                                     ? '🧩 Şekli ve Okunuşunu Eşleştir!'
                                     : '🎧 Sesi Dinle ve Arapça Kartla Eşleştir!'}
                             </h2>
-                            <p className="text-xs sm:text-sm font-bold text-slate-500 mt-1">
+                            <p className="text-[11px] sm:text-sm font-bold text-slate-500 mt-1 leading-snug">
                                 {isTextMatch
                                     ? 'Soldan bir Arapça kart seç, sağdan onun doğru okunuşuna dokun!'
                                     : 'Sağdaki ses balonlarına dokunup dinle, soldaki doğru Arapça kartla eşleştir!'}
                             </p>
                         </div>
 
-                        <div className="grid grid-cols-2 gap-3 sm:gap-5">
+                        <div className="grid grid-cols-2 gap-2.5 sm:gap-5">
                             {/* Sol Sütun: Arapça Şekil */}
-                            <div className="space-y-3">
-                                <div className="text-center text-xs font-black uppercase tracking-wider text-sky-600">
+                            <div className="space-y-2.5 sm:space-y-3">
+                                <div className="text-center text-[10px] sm:text-xs font-black uppercase tracking-wide sm:tracking-wider text-sky-600">
                                     Arapça Şekli
                                 </div>
                                 {matchItems.map(item => {
@@ -1157,7 +1162,7 @@ export function ReinforcePhaseView({
                                                 setSelectedImgId(item.id);
                                             }}
                                             className={cn(
-                                                'w-full h-20 sm:h-24 rounded-2xl border-3 bg-white flex items-center justify-center p-2 transition-all cursor-pointer shadow-sm',
+                                                'w-full h-[72px] sm:h-24 rounded-2xl border-2 bg-white flex items-center justify-center p-2 transition-all cursor-pointer shadow-sm active:scale-[0.98]',
                                                 isMatched
                                                     ? 'opacity-40 bg-emerald-50 border-emerald-300 scale-95 cursor-default'
                                                     : isWrong
@@ -1180,8 +1185,8 @@ export function ReinforcePhaseView({
                             </div>
 
                             {/* Sağ Sütun: Okunuşu (cuz1..3) veya Ses Balonları (cuz4..28) */}
-                            <div className="space-y-3">
-                                <div className="text-center text-xs font-black uppercase tracking-wider text-emerald-600">
+                            <div className="space-y-2.5 sm:space-y-3">
+                                <div className="text-center text-[10px] sm:text-xs font-black uppercase tracking-wide sm:tracking-wider text-emerald-600">
                                     {isTextMatch ? 'Okunuşu' : 'Ses Kaydı'}
                                 </div>
                                 {shuffledRight.map((item, idx) => {
@@ -1202,7 +1207,7 @@ export function ReinforcePhaseView({
                                                 setSelectedNameId(item.id);
                                             }}
                                             className={cn(
-                                                'w-full h-20 sm:h-24 rounded-2xl border-3 flex items-center justify-center px-3 font-black text-sm sm:text-base transition-all cursor-pointer shadow-sm',
+                                                'w-full h-[72px] sm:h-24 rounded-2xl border-2 flex items-center justify-center px-2 sm:px-3 font-black text-xs sm:text-base transition-all cursor-pointer shadow-sm active:scale-[0.98]',
                                                 isMatched
                                                     ? 'opacity-40 bg-emerald-50 border-emerald-300 text-emerald-700 scale-95 cursor-default'
                                                     : isWrong
@@ -1215,20 +1220,20 @@ export function ReinforcePhaseView({
                                             {isTextMatch ? (
                                                 <span className="line-clamp-2 text-center">{item.name}</span>
                                             ) : (
-                                                <div className="flex items-center gap-2.5">
+                                                <div className="flex items-center gap-1.5 sm:gap-2.5">
                                                     <span className={cn(
-                                                        'w-10 h-10 rounded-xl flex items-center justify-center shrink-0',
+                                                        'w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl flex items-center justify-center shrink-0',
                                                         isSelected
                                                             ? 'bg-emerald-500 text-white'
                                                             : 'bg-sky-100 text-sky-700'
                                                     )}>
-                                                        <Volume2 className="w-5 h-5" />
+                                                        <Volume2 className="w-4 h-4 sm:w-5 sm:h-5" />
                                                     </span>
-                                                    <div className="text-left">
-                                                        <div className="text-sm font-black leading-tight">
+                                                    <div className="text-left min-w-0">
+                                                        <div className="text-xs sm:text-sm font-black leading-tight">
                                                             Ses #{idx + 1}
                                                         </div>
-                                                        <div className="text-[11px] font-bold opacity-70">
+                                                        <div className="text-[9px] sm:text-[11px] font-bold opacity-70 leading-tight">
                                                             {isMatched ? item.name : 'Dinle & Seç'}
                                                         </div>
                                                     </div>
@@ -1258,27 +1263,27 @@ export function ReinforcePhaseView({
                             )}
                         </div>
 
-                        <h2 className="text-xl sm:text-2xl font-black text-slate-900 mb-2">
+                        <h2 className="text-lg sm:text-2xl font-black text-slate-900 mb-2 leading-tight">
                             ⚖️ Çalan Ses Bu Kartın mı?
                         </h2>
-                        <p className="text-xs sm:text-sm font-bold text-slate-500 mb-4">
+                        <p className="text-[11px] sm:text-sm font-bold text-slate-500 mb-4 leading-snug">
                             Kartı incele ve sesi dinle. Gerçek okunuşuysa Doğru, farklıysa Yanlış seç!
                         </p>
 
-                        <div className="w-56 h-40 sm:w-64 sm:h-44 mx-auto bg-gradient-to-b from-sky-50/70 to-white rounded-3xl border-3 border-sky-200 shadow-md flex items-center justify-center p-4 mb-4">
+                        <div className="w-44 h-36 sm:w-64 sm:h-44 mx-auto bg-gradient-to-b from-sky-50/70 to-white rounded-[1.35rem] sm:rounded-3xl border-[3px] border-sky-200 shadow-md flex items-center justify-center p-4 mb-4">
                             <StageItemMedia
                                 src={currentTf.card.imgSrc}
                                 alt={currentTf.card.name}
                                 fallbackText={currentTf.card.arabic || currentTf.card.name}
                                 className="max-h-full max-w-full object-contain"
-                                textClassName="text-5xl"
+                                textClassName="text-4xl sm:text-5xl"
                             />
                         </div>
 
                         <button
                             type="button"
                             onClick={() => playAudio(currentTf.playedItem.audSrc)}
-                            className="inline-flex items-center gap-2.5 bg-gradient-to-r from-indigo-500 to-purple-600 hover:from-indigo-400 hover:to-purple-500 text-white font-black text-sm sm:text-base px-7 py-3 rounded-2xl border-b-4 border-indigo-900 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-lg mb-5"
+                            className="inline-flex items-center gap-2.5 bg-gradient-to-r from-indigo-500 to-purple-600 hover:from-indigo-400 hover:to-purple-500 text-white font-black text-sm sm:text-base px-6 sm:px-7 py-3 rounded-2xl border-b-4 border-indigo-900 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-lg mb-4 sm:mb-5"
                         >
                             <Volume2 className="w-5 h-5" />
                             <span>Sesi Tekrar Dinle</span>
@@ -1297,7 +1302,7 @@ export function ReinforcePhaseView({
                             </div>
                         )}
 
-                        <div className="grid grid-cols-2 gap-3.5 max-w-md mx-auto">
+                        <div className="grid grid-cols-2 gap-2.5 sm:gap-3.5 max-w-md mx-auto">
                             {[
                                 { val: true, label: 'Evet, Doğru!', icon: Check },
                                 { val: false, label: 'Hayır, Yanlış!', icon: X }
@@ -1312,7 +1317,7 @@ export function ReinforcePhaseView({
                                         disabled={tfChoice !== null}
                                         onClick={() => handleSelectTfAnswer(btn.val)}
                                         className={cn(
-                                            'py-4 px-4 rounded-2xl border-3 border-b-[5px] font-black text-sm sm:text-base flex items-center justify-center gap-2 transition-all cursor-pointer active:translate-y-[2px]',
+                                            'py-4 px-2 sm:px-4 rounded-2xl border-2 border-b-4 font-black text-xs sm:text-base flex items-center justify-center gap-1.5 sm:gap-2 transition-all cursor-pointer active:translate-y-[2px] leading-tight',
                                             tfChoice === null
                                                 ? btn.val
                                                     ? 'bg-emerald-500 hover:bg-emerald-400 text-white border-emerald-700 shadow-md'
@@ -1324,7 +1329,7 @@ export function ReinforcePhaseView({
                                                 : 'bg-slate-100 text-slate-400 border-slate-200 opacity-50'
                                         )}
                                     >
-                                        <BtnIcon className="w-5 h-5" />
+                                        <BtnIcon className="w-5 h-5 shrink-0" />
                                         <span>{btn.label}</span>
                                     </button>
                                 );
@@ -1338,38 +1343,38 @@ export function ReinforcePhaseView({
                     <div className="text-center">
                         <div className="flex items-center justify-center gap-2 mb-2 flex-wrap">
                             {currentDrill.isRetry ? (
-                                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-rose-100 border border-rose-300 text-rose-900 text-xs font-black">
+                                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-rose-100 border border-rose-300 text-rose-900 text-[11px] sm:text-xs font-black">
                                     <RotateCcw className="w-3.5 h-3.5" />
                                     <span>Hata Tekrarı — Öğrendiğini Göster!</span>
                                 </div>
                             ) : currentDrill.isReview && (
-                                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 border border-amber-300 text-amber-900 text-xs font-black">
+                                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 border border-amber-300 text-amber-900 text-[11px] sm:text-xs font-black">
                                     <RotateCcw className="w-3.5 h-3.5" />
                                     <span>Hatırlama Tekrarı!</span>
                                 </div>
                             )}
                         </div>
 
-                        <h2 className="text-xl sm:text-2xl font-black text-slate-900 mb-3">
+                        <h2 className="text-lg sm:text-2xl font-black text-slate-900 mb-3 leading-tight">
                             🎧 Sesi Dinle ve Doğru Kartı Yakala!
                         </h2>
 
                         <button
                             type="button"
                             onClick={() => playAudio(currentDrill.target.audSrc)}
-                            className="inline-flex items-center gap-2.5 bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-400 hover:to-indigo-500 text-white font-black text-base px-8 py-3.5 rounded-2xl border-b-4 border-indigo-800 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-lg"
+                            className="inline-flex items-center gap-2.5 bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-400 hover:to-indigo-500 text-white font-black text-sm sm:text-base px-6 sm:px-8 py-3 sm:py-3.5 rounded-2xl border-b-4 border-indigo-800 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-lg"
                         >
-                            <Volume2 className="w-6 h-6" />
+                            <Volume2 className="w-5 h-5 sm:w-6 sm:h-6" />
                             <span>Sesi Tekrar Dinle</span>
                         </button>
 
                         {drillHint && (
-                            <div className="mt-4 bg-amber-50 border-2 border-amber-300 text-amber-950 rounded-2xl px-4 py-2 text-xs sm:text-sm font-extrabold animate-in fade-in">
+                            <div className="mt-4 bg-amber-50 border-2 border-amber-300 text-amber-950 rounded-2xl px-4 py-2 text-[11px] sm:text-sm font-extrabold animate-in fade-in">
                                 💡 {drillHint}
                             </div>
                         )}
 
-                        <div className="grid grid-cols-2 gap-3.5 sm:gap-4 mt-6">
+                        <div className="grid grid-cols-2 gap-2.5 sm:gap-4 mt-5 sm:mt-6">
                             {currentDrill.options.map(opt => {
                                 const isSuccess = drillSuccessId === opt.id;
                                 const isWrong = drillWrongIds.includes(opt.id);
@@ -1380,20 +1385,20 @@ export function ReinforcePhaseView({
                                         disabled={Boolean(drillSuccessId)}
                                         onClick={() => handleSelectDrillOption(opt)}
                                         className={cn(
-                                            'bg-white rounded-3xl border-3 p-4 sm:p-5 min-h-[135px] sm:min-h-[155px] flex flex-col items-center justify-center transition-all cursor-pointer relative shadow-sm',
+                                            'bg-white rounded-2xl sm:rounded-3xl border-2 p-3 sm:p-5 min-h-[120px] sm:min-h-[155px] flex flex-col items-center justify-center transition-all cursor-pointer relative shadow-sm active:scale-[0.98]',
                                             isSuccess
                                                 ? 'border-emerald-500 bg-emerald-50 ring-4 ring-emerald-200 scale-[1.03]'
                                                 : isWrong
                                                 ? 'border-rose-400 bg-rose-50 opacity-65 animate-shake'
-                                                : 'border-slate-200 hover:border-sky-400 border-b-[5px] active:border-b-2 active:translate-y-[3px]'
+                                                : 'border-slate-200 hover:border-sky-400 border-b-4'
                                         )}
                                     >
-                                        <div className="h-20 sm:h-24 flex items-center justify-center">
+                                        <div className="h-16 sm:h-24 flex items-center justify-center">
                                             <StageItemMedia
                                                 src={opt.imgSrc}
                                                 alt={opt.name}
                                                 fallbackText={opt.arabic || opt.name}
-                                                className="max-h-full max-w-[135px] object-contain"
+                                                className="max-h-full max-w-[110px] sm:max-w-[135px] object-contain"
                                                 textClassName="text-4xl sm:text-5xl"
                                             />
                                         </div>
@@ -1401,7 +1406,7 @@ export function ReinforcePhaseView({
                                         {(isSuccess || isWrong) && (
                                             <div
                                                 className={cn(
-                                                    'mt-2 text-xs font-black px-2.5 py-0.5 rounded-full',
+                                                    'mt-2 text-[10px] sm:text-xs font-black px-2.5 py-0.5 rounded-full',
                                                     isSuccess ? 'bg-emerald-600 text-white' : 'bg-rose-200 text-rose-900'
                                                 )}
                                             >
@@ -1417,18 +1422,18 @@ export function ReinforcePhaseView({
 
                 {/* ── TUR BİTTİ -> SONRAKİ MİNİ TUR VEYA USTALIK SINAVI ── */}
                 {subRound === 'done' && (
-                    <div className="text-center py-6 space-y-5">
-                        <div className="w-20 h-20 mx-auto rounded-3xl bg-gradient-to-br from-emerald-400 to-teal-600 text-white flex items-center justify-center text-4xl shadow-lg shadow-emerald-200 animate-bounce">
+                    <div className="text-center py-4 sm:py-6 space-y-5">
+                        <div className="w-16 h-16 sm:w-20 sm:h-20 mx-auto rounded-3xl bg-gradient-to-br from-emerald-400 to-teal-600 text-white flex items-center justify-center text-3xl sm:text-4xl shadow-lg shadow-emerald-200 em-bounce-soft">
                             🎯
                         </div>
 
                         {hasMoreRounds ? (
                             <>
                                 <div>
-                                    <h2 className="text-2xl sm:text-3xl font-black text-emerald-700">
+                                    <h2 className="text-xl sm:text-3xl font-black text-emerald-700 leading-tight">
                                         {activeRound.roundIndex}. Tur Başarıyla Tamamlandı!
                                     </h2>
-                                    <p className="text-sm sm:text-base font-bold text-slate-600 mt-1 max-w-md mx-auto">
+                                    <p className="text-xs sm:text-base font-bold text-slate-600 mt-1 max-w-md mx-auto leading-relaxed">
                                         Harikasın! Adım {stage.id} ({stage.shortTitle}) içinde{' '}
                                         <strong>
                                             {updatedCompletedRounds.length}/{stage.miniRounds.length}
@@ -1444,10 +1449,10 @@ export function ReinforcePhaseView({
                                             if (soundEnabled) playAdventureTone('unlock');
                                             onNextRound(nextUncompletedRound);
                                         }}
-                                        className="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-sky-500 via-blue-600 to-indigo-600 hover:from-sky-400 hover:to-indigo-500 text-white font-black text-base sm:text-lg border-b-4 border-indigo-900 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-xl flex items-center justify-center gap-2"
+                                        className="w-full py-4 px-5 rounded-2xl bg-gradient-to-r from-sky-500 via-blue-600 to-indigo-600 hover:from-sky-400 hover:to-indigo-500 text-white font-black text-sm sm:text-lg border-b-4 border-indigo-900 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-xl flex items-center justify-center gap-2 leading-snug"
                                     >
                                         <span>➡️ {nextUncompletedRound}. Tura Geç (Yeni Kartlar)</span>
-                                        <ArrowRight className="w-5 h-5" />
+                                        <ArrowRight className="w-5 h-5 shrink-0" />
                                     </button>
 
                                     {teacherFreeMode && (
@@ -1467,16 +1472,16 @@ export function ReinforcePhaseView({
                         ) : (
                             <>
                                 <div>
-                                    <h2 className="text-2xl sm:text-3xl font-black text-emerald-700">
+                                    <h2 className="text-xl sm:text-3xl font-black text-emerald-700 leading-tight">
                                         Adım {stage.id} Pekiştirmesi Tamamlandı!
                                     </h2>
-                                    <p className="text-sm sm:text-base font-bold text-slate-600 mt-1 max-w-md mx-auto">
+                                    <p className="text-xs sm:text-base font-bold text-slate-600 mt-1 max-w-md mx-auto leading-relaxed">
                                         Bu adımdaki tüm turları 3 farklı oyun formatıyla bitirdin! Şimdi sıradaki adımın kilidini açmak için{' '}
                                         <strong>Çok Formatlı Ustalık Sınavı</strong> seni bekliyor!
                                     </p>
                                 </div>
 
-                                <div className="bg-amber-50 border-2 border-amber-200 rounded-2xl p-4 max-w-md mx-auto text-xs sm:text-sm font-extrabold text-amber-950 space-y-1">
+                                <div className="bg-amber-50 border-2 border-amber-200 rounded-2xl p-3.5 sm:p-4 max-w-md mx-auto text-[11px] sm:text-sm font-extrabold text-amber-950 space-y-1 text-left sm:text-center">
                                     <div>
                                         🏆 Sınav Hedefi: En az <strong>%{stage.passingScorePercent}</strong> başarı
                                     </div>
@@ -1492,9 +1497,9 @@ export function ReinforcePhaseView({
                                         if (soundEnabled) playAdventureTone('unlock');
                                         onProceedToExam();
                                     }}
-                                    className="w-full max-w-md mx-auto py-4 px-6 rounded-2xl bg-gradient-to-r from-amber-500 via-orange-500 to-rose-500 hover:from-amber-400 hover:to-rose-400 text-white font-black text-base sm:text-lg border-b-4 border-rose-800 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-xl flex items-center justify-center gap-2"
+                                    className="w-full max-w-md mx-auto py-4 px-5 rounded-2xl bg-gradient-to-r from-amber-500 via-orange-500 to-rose-500 hover:from-amber-400 hover:to-rose-400 text-white font-black text-sm sm:text-lg border-b-4 border-rose-800 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-xl flex items-center justify-center gap-2"
                                 >
-                                    <Trophy className="w-6 h-6" />
+                                    <Trophy className="w-5 h-5 sm:w-6 sm:h-6 shrink-0" />
                                     <span>🏆 Faz 3: Ustalık Sınavına Başla!</span>
                                 </button>
                             </>
@@ -1778,40 +1783,40 @@ export function ExamPhaseView({
         <div className="w-full max-w-2xl mx-auto px-3 sm:px-4 pb-10">
             <PhaseStepper currentPhase="exam" />
 
-            <div className="bg-white rounded-[2rem] border-4 border-amber-300 shadow-[0_14px_40px_rgba(245,158,11,0.16)] p-5 sm:p-8 relative">
+            <div className="bg-white rounded-[1.75rem] sm:rounded-[2rem] border-[3px] sm:border-4 border-amber-300 shadow-[0_14px_40px_rgba(245,158,11,0.18)] p-3.5 sm:p-8 relative em-pop-in">
                 {!isFinished && currentQ ? (
                     <>
                         {/* Üst Sınav HUD */}
-                        <div className="flex items-center justify-between gap-2 mb-5">
+                        <div className="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-5">
                             <button
                                 type="button"
                                 onClick={onBackToMap}
-                                className="inline-flex items-center gap-1 px-3 py-1.5 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-extrabold text-xs border-b-3 border-slate-300 active:border-b-0 transition-all cursor-pointer"
+                                className="inline-flex items-center gap-1 px-2.5 sm:px-3 py-2 sm:py-1.5 rounded-xl sm:rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-extrabold text-[11px] sm:text-xs border-2 border-b-4 border-slate-300 active:border-b-2 active:translate-y-[2px] transition-all cursor-pointer shrink-0"
                             >
                                 <ChevronLeft className="w-4 h-4" />
                                 <span>Çık</span>
                             </button>
 
-                            <div className="flex items-center gap-2 flex-1 max-w-xs mx-2">
-                                <div className="flex-1 h-3 bg-slate-100 rounded-full overflow-hidden border border-slate-200">
+                            <div className="order-3 w-full sm:order-none sm:flex-1 sm:max-w-xs sm:mx-2 flex items-center gap-2">
+                                <div className="flex-1 h-2.5 sm:h-3 bg-slate-100 rounded-full overflow-hidden border border-slate-200">
                                     <div
                                         className="h-full bg-gradient-to-r from-amber-400 to-orange-500 transition-all duration-500 rounded-full"
                                         style={{ width: `${((qIdx + 1) / questions.length) * 100}%` }}
                                     />
                                 </div>
-                                <span className="text-xs font-black text-slate-600 whitespace-nowrap">
+                                <span className="text-[11px] sm:text-xs font-black text-slate-600 whitespace-nowrap">
                                     {qIdx + 1}/{questions.length}
                                 </span>
                             </div>
 
-                            <div className="flex items-center gap-2">
+                            <div className="flex items-center gap-1.5 sm:gap-2 shrink-0 ml-auto">
                                 {combo >= 2 && (
-                                    <div className="px-2 py-0.5 rounded-full bg-orange-100 text-orange-700 text-xs font-black flex items-center gap-0.5 animate-pulse">
+                                    <div className="px-2 py-0.5 rounded-full bg-orange-100 text-orange-700 text-[11px] sm:text-xs font-black flex items-center gap-0.5 animate-pulse">
                                         <Flame className="w-3.5 h-3.5 fill-orange-500 text-orange-500" />
                                         <span>{combo}x</span>
                                     </div>
                                 )}
-                                <div className="flex items-center gap-0.5 bg-rose-50 px-2.5 py-1 rounded-full border border-rose-200">
+                                <div className="flex items-center gap-0.5 bg-rose-50 px-2 sm:px-2.5 py-1 rounded-full border border-rose-200">
                                     {Array.from({ length: 3 }).map((_, i) => (
                                         <Heart
                                             key={i}
@@ -1828,13 +1833,13 @@ export function ExamPhaseView({
                         </div>
 
                         {/* Soru Başlığı */}
-                        <div className="text-center mb-5">
-                            <div className="flex items-center justify-center gap-2 mb-2 flex-wrap">
-                                <span className="px-3 py-1 rounded-full bg-amber-100 text-amber-900 border border-amber-300 text-xs font-black">
+                        <div className="text-center mb-4 sm:mb-5">
+                            <div className="flex items-center justify-center gap-1.5 sm:gap-2 mb-2 flex-wrap">
+                                <span className="max-w-full px-2.5 sm:px-3 py-1 rounded-xl sm:rounded-full bg-amber-100 text-amber-900 border border-amber-300 text-[10px] sm:text-xs font-black leading-snug">
                                     🏆 Adım {stage.id} Ustalık Sınavı • Baraj %{stage.passingScorePercent}
                                 </span>
                                 {currentQ.isReview && (
-                                    <span className="px-2.5 py-1 rounded-full bg-indigo-100 text-indigo-800 border border-indigo-200 text-[11px] font-black">
+                                    <span className="px-2.5 py-1 rounded-full bg-indigo-100 text-indigo-800 border border-indigo-200 text-[10px] sm:text-[11px] font-black">
                                         🔄 Tekrar Sorusu
                                     </span>
                                 )}
@@ -1842,15 +1847,15 @@ export function ExamPhaseView({
 
                             {currentQ.mode === 'audio_to_arabic' && (
                                 <>
-                                    <h2 className="text-xl sm:text-2xl font-black text-slate-900 mb-4">
+                                    <h2 className="text-lg sm:text-2xl font-black text-slate-900 mb-4 leading-tight">
                                         🎧 Sesi dinle ve doğru kartı seç!
                                     </h2>
                                     <button
                                         type="button"
                                         onClick={() => playAudio(currentQ.target.audSrc)}
-                                        className="inline-flex items-center gap-2.5 bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-400 hover:to-blue-500 text-white font-black text-base px-8 py-3.5 rounded-2xl border-b-4 border-blue-800 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-lg"
+                                        className="inline-flex items-center gap-2.5 bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-400 hover:to-blue-500 text-white font-black text-sm sm:text-base px-6 sm:px-8 py-3 sm:py-3.5 rounded-2xl border-b-4 border-blue-800 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-lg"
                                     >
-                                        <Volume2 className="w-6 h-6" />
+                                        <Volume2 className="w-5 h-5 sm:w-6 sm:h-6" />
                                         <span>Sesi Dinle</span>
                                     </button>
                                 </>
@@ -1858,19 +1863,19 @@ export function ExamPhaseView({
 
                             {currentQ.mode === 'card_to_audio' && (
                                 <>
-                                    <h2 className="text-xl sm:text-2xl font-black text-slate-900 mb-2">
+                                    <h2 className="text-lg sm:text-2xl font-black text-slate-900 mb-2 leading-tight">
                                         📖 Kartı Oku ve Doğru Sesini Seç!
                                     </h2>
-                                    <p className="text-xs font-bold text-slate-500 mb-3">
+                                    <p className="text-[11px] sm:text-xs font-bold text-slate-500 mb-3 leading-snug">
                                         Aşağıdaki 3 ses kaydını sırayla dinle ve bu kartın doğru okunuşunu işaretle!
                                     </p>
-                                    <div className="w-52 h-36 mx-auto bg-gradient-to-b from-sky-50/70 to-white rounded-3xl border-3 border-sky-200 shadow-md flex items-center justify-center p-4">
+                                    <div className="w-40 h-32 sm:w-52 sm:h-36 mx-auto bg-gradient-to-b from-sky-50/70 to-white rounded-[1.35rem] sm:rounded-3xl border-[3px] border-sky-200 shadow-md flex items-center justify-center p-4">
                                         <StageItemMedia
                                             src={currentQ.target.imgSrc}
                                             alt={currentQ.target.name}
                                             fallbackText={currentQ.target.arabic || currentQ.target.name}
                                             className="max-h-full max-w-full object-contain"
-                                            textClassName="text-5xl"
+                                            textClassName="text-4xl sm:text-5xl"
                                         />
                                     </div>
                                 </>
@@ -1878,22 +1883,22 @@ export function ExamPhaseView({
 
                             {currentQ.mode === 'audio_tf' && currentQ.tfAudioItem && (
                                 <>
-                                    <h2 className="text-xl sm:text-2xl font-black text-slate-900 mb-3">
+                                    <h2 className="text-lg sm:text-2xl font-black text-slate-900 mb-3 leading-tight">
                                         ⚖️ Çalınan Ses Bu Kartın Okunuşu mu?
                                     </h2>
-                                    <div className="w-52 h-36 mx-auto bg-gradient-to-b from-indigo-50/70 to-white rounded-3xl border-3 border-indigo-200 shadow-md flex items-center justify-center p-4 mb-3.5">
+                                    <div className="w-40 h-32 sm:w-52 sm:h-36 mx-auto bg-gradient-to-b from-indigo-50/70 to-white rounded-[1.35rem] sm:rounded-3xl border-[3px] border-indigo-200 shadow-md flex items-center justify-center p-4 mb-3.5">
                                         <StageItemMedia
                                             src={currentQ.target.imgSrc}
                                             alt={currentQ.target.name}
                                             fallbackText={currentQ.target.arabic || currentQ.target.name}
                                             className="max-h-full max-w-full object-contain"
-                                            textClassName="text-5xl"
+                                            textClassName="text-4xl sm:text-5xl"
                                         />
                                     </div>
                                     <button
                                         type="button"
                                         onClick={() => playAudio(currentQ.tfAudioItem!.audSrc)}
-                                        className="inline-flex items-center gap-2 bg-gradient-to-r from-indigo-500 to-purple-600 hover:from-indigo-400 hover:to-purple-500 text-white font-black text-sm px-6 py-2.5 rounded-2xl border-b-4 border-indigo-900 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-md"
+                                        className="inline-flex items-center gap-2 bg-gradient-to-r from-indigo-500 to-purple-600 hover:from-indigo-400 hover:to-purple-500 text-white font-black text-sm px-5 sm:px-6 py-2.5 rounded-2xl border-b-4 border-indigo-900 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-md"
                                     >
                                         <Volume2 className="w-5 h-5" />
                                         <span>Sesi Tekrar Dinle</span>
@@ -1903,16 +1908,16 @@ export function ExamPhaseView({
 
                             {currentQ.mode === 'arabic_to_name' && (
                                 <>
-                                    <h2 className="text-xl sm:text-2xl font-black text-slate-900 mb-3">
+                                    <h2 className="text-lg sm:text-2xl font-black text-slate-900 mb-3 leading-tight">
                                         🔤 Bu kartın okunuşu hangisidir?
                                     </h2>
-                                    <div className="w-44 h-36 mx-auto bg-white rounded-3xl border-3 border-sky-200 shadow-md flex items-center justify-center p-4">
+                                    <div className="w-36 h-32 sm:w-44 sm:h-36 mx-auto bg-white rounded-[1.35rem] sm:rounded-3xl border-[3px] border-sky-200 shadow-md flex items-center justify-center p-4">
                                         <StageItemMedia
                                             src={currentQ.target.imgSrc}
                                             alt={currentQ.target.name}
                                             fallbackText={currentQ.target.arabic || currentQ.target.name}
                                             className="max-h-full max-w-full object-contain"
-                                            textClassName="text-5xl"
+                                            textClassName="text-4xl sm:text-5xl"
                                         />
                                     </div>
                                 </>
@@ -1921,7 +1926,7 @@ export function ExamPhaseView({
 
                         {/* SEÇENEK ALANI */}
                         {currentQ.mode === 'card_to_audio' ? (
-                            <div className="space-y-3 mt-4 max-w-lg mx-auto">
+                            <div className="space-y-2.5 sm:space-y-3 mt-4 max-w-lg mx-auto">
                                 {currentQ.options.map((opt, idx) => {
                                     const isSelected = selectedOptId === opt.id;
                                     const isTarget = opt.id === currentQ.target.id;
@@ -1932,7 +1937,7 @@ export function ExamPhaseView({
                                         <div
                                             key={opt.id}
                                             className={cn(
-                                                'rounded-2xl border-3 p-3 flex items-center justify-between gap-3 transition-all bg-white shadow-sm',
+                                                'rounded-2xl border-2 p-2.5 sm:p-3 flex items-center justify-between gap-2 sm:gap-3 transition-all bg-white shadow-sm',
                                                 selectedOptId !== null
                                                     ? isTarget
                                                         ? 'border-emerald-500 bg-emerald-50 ring-4 ring-emerald-200'
@@ -1941,7 +1946,7 @@ export function ExamPhaseView({
                                                         : 'border-slate-200 opacity-50'
                                                     : isAuditioned
                                                     ? 'border-sky-400 bg-sky-50/70'
-                                                    : 'border-slate-200 hover:border-sky-300'
+                                                    : 'border-slate-200 hover:border-sky-300 border-b-4'
                                             )}
                                         >
                                             <button
@@ -1950,16 +1955,16 @@ export function ExamPhaseView({
                                                     setAuditionedOptId(opt.id);
                                                     playAudio(opt.audSrc);
                                                 }}
-                                                className="flex-1 flex items-center gap-3 text-left cursor-pointer py-1 px-1"
+                                                className="flex-1 min-w-0 flex items-center gap-2 sm:gap-3 text-left cursor-pointer py-1 px-1 active:scale-[0.99]"
                                             >
-                                                <span className="w-10 h-10 rounded-xl bg-sky-500 text-white flex items-center justify-center shrink-0 shadow-xs">
-                                                    <Headphones className="w-5 h-5" />
+                                                <span className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-sky-500 text-white flex items-center justify-center shrink-0 shadow-sm">
+                                                    <Headphones className="w-4 h-4 sm:w-5 sm:h-5" />
                                                 </span>
-                                                <div>
-                                                    <div className="font-black text-sm sm:text-base text-slate-900">
+                                                <div className="min-w-0">
+                                                    <div className="font-black text-xs sm:text-base text-slate-900 truncate">
                                                         Ses Seçeneği {letterCode}
                                                     </div>
-                                                    <div className="text-[11px] font-bold text-sky-700">
+                                                    <div className="text-[10px] sm:text-[11px] font-bold text-sky-700 truncate">
                                                         Dinlemek için dokun 🔊
                                                     </div>
                                                 </div>
@@ -1970,7 +1975,7 @@ export function ExamPhaseView({
                                                 disabled={selectedOptId !== null}
                                                 onClick={() => handleSelectOption(opt)}
                                                 className={cn(
-                                                    'px-4 py-2.5 rounded-xl font-black text-xs sm:text-sm border-2 transition-all cursor-pointer shrink-0',
+                                                    'px-3.5 sm:px-4 py-2.5 rounded-xl font-black text-[11px] sm:text-sm border-2 transition-all cursor-pointer shrink-0 active:translate-y-[1px]',
                                                     selectedOptId !== null
                                                         ? isTarget
                                                             ? 'bg-emerald-500 border-emerald-600 text-white'
@@ -1987,7 +1992,7 @@ export function ExamPhaseView({
                                 })}
                             </div>
                         ) : currentQ.mode === 'audio_tf' ? (
-                            <div className="grid grid-cols-2 gap-3.5 max-w-md mx-auto mt-4">
+                            <div className="grid grid-cols-2 gap-2.5 sm:gap-3.5 max-w-md mx-auto mt-4">
                                 {[
                                     { val: true, label: 'Evet, Doğru!', icon: Check },
                                     { val: false, label: 'Hayır, Yanlış!', icon: X }
@@ -2002,7 +2007,7 @@ export function ExamPhaseView({
                                             disabled={selectedOptId !== null}
                                             onClick={() => handleSelectExamTf(btn.val)}
                                             className={cn(
-                                                'py-5 px-4 rounded-2xl border-3 border-b-[5px] font-black text-sm sm:text-base flex items-center justify-center gap-2 transition-all cursor-pointer active:translate-y-[2px]',
+                                                'py-4 sm:py-5 px-2 sm:px-4 rounded-2xl border-2 border-b-4 font-black text-xs sm:text-base flex items-center justify-center gap-1.5 sm:gap-2 transition-all cursor-pointer active:translate-y-[2px] leading-tight',
                                                 selectedOptId === null
                                                     ? btn.val
                                                         ? 'bg-emerald-500 hover:bg-emerald-400 text-white border-emerald-700 shadow-md'
@@ -2014,20 +2019,20 @@ export function ExamPhaseView({
                                                     : 'bg-slate-100 text-slate-400 border-slate-200 opacity-50'
                                             )}
                                         >
-                                            <BtnIcon className="w-5 h-5" />
+                                            <BtnIcon className="w-5 h-5 shrink-0" />
                                             <span>{btn.label}</span>
                                         </button>
                                     );
                                 })}
                             </div>
                         ) : (
-                            <div className="grid grid-cols-2 gap-3.5 sm:gap-4 mt-5">
+                            <div className="grid grid-cols-2 gap-2.5 sm:gap-4 mt-4 sm:mt-5">
                                 {currentQ.options.map(opt => {
                                     const isSelected = selectedOptId === opt.id;
                                     const isTarget = opt.id === currentQ.target.id;
 
                                     let stateClass =
-                                        'border-slate-200 bg-white hover:border-sky-400 border-b-[5px] active:border-b-2 active:translate-y-[3px]';
+                                        'border-slate-200 bg-white hover:border-sky-400 border-b-4';
 
                                     if (selectedOptId !== null) {
                                         if (isTarget) {
@@ -2047,25 +2052,25 @@ export function ExamPhaseView({
                                             disabled={selectedOptId !== null}
                                             onClick={() => handleSelectOption(opt)}
                                             className={cn(
-                                                'rounded-3xl border-3 p-4 min-h-[120px] sm:min-h-[140px] flex flex-col items-center justify-center transition-all cursor-pointer relative shadow-sm',
+                                                'rounded-2xl sm:rounded-3xl border-2 p-3 sm:p-4 min-h-[110px] sm:min-h-[140px] flex flex-col items-center justify-center transition-all cursor-pointer relative shadow-sm active:scale-[0.98]',
                                                 stateClass
                                             )}
                                         >
                                             {currentQ.mode === 'audio_to_arabic' ? (
                                                 <>
-                                                    <div className="h-20 sm:h-24 flex items-center justify-center">
+                                                    <div className="h-16 sm:h-24 flex items-center justify-center">
                                                         <StageItemMedia
                                                             src={opt.imgSrc}
                                                             alt={opt.name}
                                                             fallbackText={opt.arabic || opt.name}
-                                                            className="max-h-full max-w-[130px] object-contain"
-                                                            textClassName="text-4xl sm:text-5xl"
+                                                            className="max-h-full max-w-[110px] sm:max-w-[130px] object-contain"
+                                                            textClassName="text-3xl sm:text-5xl"
                                                         />
                                                     </div>
                                                     {selectedOptId !== null && (isTarget || isSelected) && (
                                                         <span
                                                             className={cn(
-                                                                'mt-2 text-xs font-black px-2.5 py-0.5 rounded-full',
+                                                                'mt-2 text-[10px] sm:text-xs font-black px-2.5 py-0.5 rounded-full',
                                                                 isTarget
                                                                     ? 'bg-emerald-600 text-white'
                                                                     : 'bg-rose-500 text-white'
@@ -2076,7 +2081,7 @@ export function ExamPhaseView({
                                                     )}
                                                 </>
                                             ) : (
-                                                <div className="text-base sm:text-lg font-black text-slate-900">
+                                                <div className="text-sm sm:text-lg font-black text-slate-900 leading-snug">
                                                     {opt.name}
                                                 </div>
                                             )}
@@ -2088,15 +2093,15 @@ export function ExamPhaseView({
                     </>
                 ) : (
                     /* ── SINAV SONUÇ EKRANI ── */
-                    <div className="text-center py-4 space-y-5">
+                    <div className="text-center py-2 sm:py-4 space-y-5">
                         {didPass ? (
                             <>
-                                <div className="text-6xl animate-bounce">🏆</div>
+                                <div className="text-5xl sm:text-6xl em-bounce-soft">🏆</div>
                                 <div>
-                                    <h2 className="text-2xl sm:text-3xl font-black text-emerald-600">
+                                    <h2 className="text-xl sm:text-3xl font-black text-emerald-600 leading-tight">
                                         Muhteşem! Ustalık Sınavını Geçtin!
                                     </h2>
-                                    <p className="text-sm font-bold text-slate-600 mt-1">
+                                    <p className="text-xs sm:text-sm font-bold text-slate-600 mt-1">
                                         Adım {stage.id}: {stage.title} basamağını başarıyla tamamladın!
                                     </p>
                                 </div>
@@ -2106,7 +2111,7 @@ export function ExamPhaseView({
                                         <Star
                                             key={starNum}
                                             className={cn(
-                                                'w-11 h-11 transition-all',
+                                                'w-10 h-10 sm:w-11 sm:h-11 transition-all',
                                                 starNum <= earnedStars
                                                     ? 'fill-amber-400 text-amber-500 drop-shadow-md scale-110'
                                                     : 'text-slate-200 fill-slate-100'
@@ -2115,25 +2120,25 @@ export function ExamPhaseView({
                                     ))}
                                 </div>
 
-                                <div className="grid grid-cols-3 gap-2.5 max-w-md mx-auto">
-                                    <div className="bg-emerald-50 border-2 border-emerald-200 rounded-2xl p-3">
-                                        <div className="text-[11px] font-bold text-emerald-700">Başarı</div>
-                                        <div className="text-xl font-black text-emerald-900">%{accuracyPercent}</div>
+                                <div className="grid grid-cols-3 gap-2 sm:gap-2.5 max-w-md mx-auto">
+                                    <div className="bg-emerald-50 border-2 border-emerald-200 rounded-2xl p-2.5 sm:p-3">
+                                        <div className="text-[10px] sm:text-[11px] font-bold text-emerald-700">Başarı</div>
+                                        <div className="text-lg sm:text-xl font-black text-emerald-900">%{accuracyPercent}</div>
                                     </div>
-                                    <div className="bg-amber-50 border-2 border-amber-200 rounded-2xl p-3">
-                                        <div className="text-[11px] font-bold text-amber-700">Doğru</div>
-                                        <div className="text-xl font-black text-amber-900">
+                                    <div className="bg-amber-50 border-2 border-amber-200 rounded-2xl p-2.5 sm:p-3">
+                                        <div className="text-[10px] sm:text-[11px] font-bold text-amber-700">Doğru</div>
+                                        <div className="text-lg sm:text-xl font-black text-amber-900">
                                             {correctCount}/{questions.length}
                                         </div>
                                     </div>
-                                    <div className="bg-purple-50 border-2 border-purple-200 rounded-2xl p-3">
-                                        <div className="text-[11px] font-bold text-purple-700">Yeni Rozet</div>
-                                        <div className="text-xl font-black">{stage.badgeIcon}</div>
+                                    <div className="bg-purple-50 border-2 border-purple-200 rounded-2xl p-2.5 sm:p-3">
+                                        <div className="text-[10px] sm:text-[11px] font-bold text-purple-700">Yeni Rozet</div>
+                                        <div className="text-lg sm:text-xl font-black">{stage.badgeIcon}</div>
                                     </div>
                                 </div>
 
-                                <div className="bg-gradient-to-r from-purple-50 to-indigo-50 border-2 border-purple-200 rounded-2xl p-3 max-w-md mx-auto text-xs sm:text-sm font-black text-purple-900 flex items-center justify-center gap-2">
-                                    <Unlock className="w-4 h-4 text-emerald-600" />
+                                <div className="bg-gradient-to-r from-purple-50 to-indigo-50 border-2 border-purple-200 rounded-2xl p-3 max-w-md mx-auto text-[11px] sm:text-sm font-black text-purple-900 flex items-center justify-center gap-2 leading-snug">
+                                    <Unlock className="w-4 h-4 text-emerald-600 shrink-0" />
                                     <span>
                                         {hasNextStage
                                             ? `Diyanet Adım ${stage.id + 1} Kilidi Açıldı & "${stage.badgeName}" Rozeti Eklendi!`
@@ -2146,16 +2151,16 @@ export function ExamPhaseView({
                                         <button
                                             type="button"
                                             onClick={onProceedNextStage}
-                                            className="flex-1 py-3.5 px-5 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-white font-black text-base border-b-4 border-emerald-800 active:border-b-0 transition-all cursor-pointer shadow-lg flex items-center justify-center gap-2"
+                                            className="flex-1 py-3.5 px-5 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-white font-black text-sm sm:text-base border-b-4 border-emerald-800 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-lg flex items-center justify-center gap-2"
                                         >
                                             <span>Adım {stage.id + 1}&apos;e Geç</span>
-                                            <ArrowRight className="w-5 h-5" />
+                                            <ArrowRight className="w-5 h-5 shrink-0" />
                                         </button>
                                     ) : (
                                         <button
                                             type="button"
                                             onClick={onOpenCertificate}
-                                            className="flex-1 py-3.5 px-5 rounded-2xl bg-gradient-to-r from-amber-500 to-orange-600 text-white font-black text-base border-b-4 border-orange-800 active:border-b-0 transition-all cursor-pointer shadow-lg flex items-center justify-center gap-2"
+                                            className="flex-1 py-3.5 px-5 rounded-2xl bg-gradient-to-r from-amber-500 to-orange-600 text-white font-black text-sm sm:text-base border-b-4 border-orange-800 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-lg flex items-center justify-center gap-2"
                                         >
                                             <span>🎓 Sertifikamı Aç!</span>
                                         </button>
@@ -2163,7 +2168,7 @@ export function ExamPhaseView({
                                     <button
                                         type="button"
                                         onClick={onBackToMap}
-                                        className="py-3.5 px-5 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-black text-sm border-b-4 border-slate-300 active:border-b-0 transition-all cursor-pointer"
+                                        className="py-3.5 px-5 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-black text-sm border-b-4 border-slate-300 active:border-b-0 active:translate-y-1 transition-all cursor-pointer"
                                     >
                                         🗺️ Harita
                                     </button>
@@ -2171,23 +2176,23 @@ export function ExamPhaseView({
                             </>
                         ) : (
                             <>
-                                <div className="w-20 h-20 mx-auto rounded-3xl bg-amber-100 text-amber-600 flex items-center justify-center text-4xl border-2 border-amber-300">
+                                <div className="w-16 h-16 sm:w-20 sm:h-20 mx-auto rounded-3xl bg-amber-100 text-amber-600 flex items-center justify-center text-3xl sm:text-4xl border-2 border-amber-300">
                                     🧭
                                 </div>
                                 <div>
-                                    <h2 className="text-2xl font-black text-amber-800">
+                                    <h2 className="text-xl sm:text-2xl font-black text-amber-800 leading-tight">
                                         Az Kaldı! Biraz Daha Tekrar Edelim
                                     </h2>
-                                    <p className="text-sm font-bold text-slate-600 mt-1 max-w-md mx-auto">
+                                    <p className="text-xs sm:text-sm font-bold text-slate-600 mt-1 max-w-md mx-auto leading-relaxed">
                                         Bu sınavda <strong>%{accuracyPercent}</strong> başarı sağladın. Sıradaki adımın kilidini açmak için en az{' '}
                                         <strong>%{stage.passingScorePercent}</strong> gerekiyor.
                                     </p>
                                 </div>
 
                                 {mistakes.length > 0 && (
-                                    <div className="bg-amber-50 border-2 border-amber-200 rounded-2xl p-4 max-w-md mx-auto text-left">
-                                        <div className="flex items-center gap-1.5 text-xs font-black text-amber-900 mb-2.5">
-                                            <AlertCircle className="w-4 h-4 text-amber-600" />
+                                    <div className="bg-amber-50 border-2 border-amber-200 rounded-2xl p-3.5 sm:p-4 max-w-md mx-auto text-left">
+                                        <div className="flex items-center gap-1.5 text-[11px] sm:text-xs font-black text-amber-900 mb-2.5">
+                                            <AlertCircle className="w-4 h-4 text-amber-600 shrink-0" />
                                             <span>Şu harf / kelimelere dokunup sesini tekrar dinle:</span>
                                         </div>
                                         <div className="grid grid-cols-2 gap-2">
@@ -2196,19 +2201,19 @@ export function ExamPhaseView({
                                                     key={m.id}
                                                     type="button"
                                                     onClick={() => playAudio(m.audSrc)}
-                                                    className="bg-white border-2 border-amber-200 hover:border-amber-400 rounded-xl p-2 flex items-center gap-2.5 cursor-pointer transition-all"
+                                                    className="bg-white border-2 border-amber-200 hover:border-amber-400 rounded-xl p-2 flex items-center gap-2 sm:gap-2.5 cursor-pointer transition-all active:scale-[0.98]"
                                                 >
-                                                    <div className="w-10 h-10 bg-slate-50 rounded-lg flex items-center justify-center p-1 shrink-0">
+                                                    <div className="w-9 h-9 sm:w-10 sm:h-10 bg-slate-50 rounded-lg flex items-center justify-center p-1 shrink-0">
                                                         <StageItemMedia
                                                             src={m.imgSrc}
                                                             alt={m.name}
                                                             fallbackText={m.arabic || m.name}
                                                             className="max-h-full max-w-full object-contain"
-                                                            textClassName="text-xl"
+                                                            textClassName="text-lg sm:text-xl"
                                                         />
                                                     </div>
                                                     <div className="text-left min-w-0 flex-1">
-                                                        <div className="text-xs font-black text-slate-800 truncate">
+                                                        <div className="text-[11px] sm:text-xs font-black text-slate-800 truncate">
                                                             {m.name}
                                                         </div>
                                                         <div className="text-[10px] font-bold text-sky-600 flex items-center gap-1">

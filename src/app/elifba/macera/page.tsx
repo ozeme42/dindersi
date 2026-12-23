@@ -102,6 +102,7 @@ export default function ElifbaMaceraPage() {
     const audioRef = useRef<HTMLAudioElement | null>(null);
     const syncTimerRef = useRef<NodeJS.Timeout | null>(null);
     const hasInitializedUserRef = useRef<string | null>(null);
+    const hasAutoHiddenMascotRef = useRef(false);
 
     // Firestore Bulut Yazma Yardımcısı (Debounce veya Anında)
     const persistToFirestore = useCallback(
@@ -139,6 +140,13 @@ export default function ElifbaMaceraPage() {
         window.addEventListener('resize', checkWidth);
         return () => window.removeEventListener('resize', checkWidth);
     }, []);
+
+    // Mobilde açılışta maskot balonu içeriği kapatmasın (dokununca yine açılır)
+    useEffect(() => {
+        if (!isLoaded || !isMobileViewport || hasAutoHiddenMascotRef.current) return;
+        hasAutoHiddenMascotRef.current = true;
+        setMascotBubbleOpen(false);
+    }, [isLoaded, isMobileViewport]);
 
     // Kullanıcı ve Bulut Verisi Senkronizasyonu
     useEffect(() => {
@@ -423,7 +431,19 @@ export default function ElifbaMaceraPage() {
             : null;
 
     return (
-        <div className="min-h-screen bg-gradient-to-b from-[#eef8ff] via-[#f4fdf8] to-[#fffbeb] text-slate-800 font-sans pb-24 relative overflow-x-hidden select-none">
+        <div className="elifba-macera-root min-h-screen bg-gradient-to-b from-[#eef8ff] via-[#f4fdf8] to-[#fffbeb] text-slate-800 font-sans pb-[calc(6.5rem+env(safe-area-inset-bottom))] md:pb-12 relative overflow-x-hidden select-none">
+            {/* Yumuşak Oyun Arka Planı */}
+            <div className="fixed inset-0 pointer-events-none overflow-hidden">
+                <div className="absolute -top-24 -left-24 w-72 h-72 rounded-full bg-sky-200/50 blur-3xl" />
+                <div className="absolute top-1/3 -right-24 w-80 h-80 rounded-full bg-emerald-200/40 blur-3xl" />
+                <div className="absolute -bottom-24 left-1/4 w-72 h-72 rounded-full bg-amber-200/40 blur-3xl" />
+                <div className="em-cloud-drift absolute top-24 left-[7%] text-3xl sm:text-4xl opacity-20">☁️</div>
+                <div className="em-cloud-drift absolute top-48 right-[9%] text-2xl sm:text-3xl opacity-20 [animation-delay:-4s]">☁️</div>
+                <span className="em-star-twinkle absolute top-36 right-[22%] text-amber-300 text-lg">✦</span>
+                <span className="em-star-twinkle absolute top-72 left-[14%] text-sky-300 text-sm [animation-delay:-1.5s]">✦</span>
+                <span className="em-star-twinkle absolute bottom-40 right-[12%] text-emerald-300 text-base [animation-delay:-2.4s]">✦</span>
+            </div>
+
             {/* İnce Geometrik Arka Plan Dokusu */}
             <div
                 className="fixed inset-0 pointer-events-none opacity-[0.035]"
@@ -435,10 +455,10 @@ export default function ElifbaMaceraPage() {
             />
 
             {/* ══ ÜST CAM EFEKTLİ GAMIFICATION HUD ÇUBUĞU ══ */}
-            <header className="sticky top-0 z-40 bg-white/85 backdrop-blur-md border-b-2 border-sky-200/80 shadow-sm px-3 sm:px-5 py-2.5">
-                <div className="max-w-5xl mx-auto flex items-center justify-between gap-2 flex-wrap">
+            <header className="sticky top-0 z-40 bg-white/85 backdrop-blur-xl border-b-2 border-sky-100/80 shadow-[0_6px_24px_rgba(2,132,199,0.08)] pt-[env(safe-area-inset-top)]">
+                <div className="max-w-5xl mx-auto flex items-center justify-between gap-1 sm:gap-3 px-2.5 sm:px-5 h-14 sm:h-16">
                     {/* Sol Kontroller */}
-                    <div className="flex items-center gap-1.5 sm:gap-2">
+                    <div className="flex items-center gap-1 sm:gap-1.5 min-w-0">
                         {screen.mode !== 'map' ? (
                             <button
                                 type="button"
@@ -446,28 +466,34 @@ export default function ElifbaMaceraPage() {
                                     if (soundEnabled) playAdventureTone('click');
                                     setScreen({ mode: 'map' });
                                 }}
-                                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-2xl bg-sky-50 hover:bg-sky-100 text-sky-800 font-black text-xs border-2 border-sky-200 cursor-pointer transition-all"
+                                aria-label="Haritaya Dön"
+                                title="Haritaya Dön"
+                                className="inline-flex items-center justify-center gap-1.5 h-9 sm:h-10 w-9 sm:w-auto px-0 sm:px-3.5 rounded-xl sm:rounded-2xl bg-sky-50 hover:bg-sky-100 text-sky-800 font-black text-xs border-2 border-sky-200 cursor-pointer transition-all shrink-0 active:scale-95"
                             >
-                                <ArrowLeft className="w-4 h-4" />
-                                <span>Haritaya Dön</span>
+                                <ArrowLeft className="w-4 h-4 shrink-0" />
+                                <span className="hidden sm:inline">Haritaya Dön</span>
                             </button>
                         ) : (
                             <>
                                 {user?.role === 'student' && (
                                     <Link
                                         href="/student"
-                                        className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-2xl bg-indigo-50 hover:bg-indigo-100 text-indigo-800 font-black text-xs border-2 border-indigo-200 transition-all"
+                                        aria-label="Öğrenci Panelim"
+                                        title="Öğrenci Panelim"
+                                        className="inline-flex items-center justify-center gap-1.5 h-9 sm:h-10 w-9 sm:w-auto px-0 sm:px-3.5 rounded-xl sm:rounded-2xl bg-indigo-50 hover:bg-indigo-100 text-indigo-800 font-black text-xs border-2 border-indigo-200 transition-all shrink-0 active:scale-95"
                                     >
-                                        <span>🎒</span>
-                                        <span className="hidden xs:inline">Öğrenci Panelim</span>
+                                        <span className="text-sm sm:text-base">🎒</span>
+                                        <span className="hidden sm:inline">Öğrenci Panelim</span>
                                     </Link>
                                 )}
                                 <Link
                                     href="/elifba"
-                                    className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-black text-xs border border-slate-200 transition-all"
+                                    aria-label="Elifba Portalı"
+                                    title="Elifba Portalı"
+                                    className="inline-flex items-center justify-center gap-1.5 h-9 sm:h-10 w-9 sm:w-auto px-0 sm:px-3.5 rounded-xl sm:rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-black text-xs border-2 border-slate-200 transition-all shrink-0 active:scale-95"
                                 >
-                                    <Home className="w-4 h-4 text-emerald-600" />
-                                    <span className="hidden xs:inline">Elifba Portalı</span>
+                                    <Home className="w-4 h-4 text-emerald-600 shrink-0" />
+                                    <span className="hidden sm:inline">Elifba Portalı</span>
                                 </Link>
                             </>
                         )}
@@ -475,8 +501,9 @@ export default function ElifbaMaceraPage() {
                         <button
                             type="button"
                             onClick={() => setSoundEnabled(s => !s)}
+                            aria-label={soundEnabled ? 'Sesi Kapat' : 'Sesi Aç'}
                             className={cn(
-                                "w-9 h-9 rounded-2xl border-2 flex items-center justify-center cursor-pointer transition-all",
+                                "w-9 h-9 sm:w-10 sm:h-10 rounded-xl sm:rounded-2xl border-2 flex items-center justify-center cursor-pointer transition-all shrink-0 active:scale-95",
                                 soundEnabled
                                     ? "bg-emerald-50 border-emerald-200 text-emerald-700 hover:bg-emerald-100"
                                     : "bg-rose-50 border-rose-200 text-rose-600 hover:bg-rose-100"
@@ -492,7 +519,8 @@ export default function ElifbaMaceraPage() {
                                 if (soundEnabled) playAdventureTone('click');
                                 setIsSettingsModalOpen(true);
                             }}
-                            className="w-9 h-9 rounded-2xl bg-slate-100 hover:bg-slate-200 border border-slate-200 text-slate-600 flex items-center justify-center cursor-pointer transition-all"
+                            aria-label={isTeacherUser ? 'Ayarlar ve Öğretmen Modu' : 'Ayarlar'}
+                            className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl sm:rounded-2xl bg-slate-100 hover:bg-slate-200 border-2 border-slate-200 text-slate-600 flex items-center justify-center cursor-pointer transition-all shrink-0 active:scale-95"
                             title={isTeacherUser ? 'Ayarlar & Öğretmen Modu' : 'Ayarlar'}
                         >
                             <Settings className="w-4 h-4" />
@@ -500,7 +528,7 @@ export default function ElifbaMaceraPage() {
                     </div>
 
                     {/* Sağ Oyuncu İstatistik Çubuğu */}
-                    <div className="flex items-center gap-1.5 sm:gap-2.5 flex-wrap">
+                    <div className="flex items-center justify-end gap-1 sm:gap-2 min-w-0">
                         {/* Kaşif Profili */}
                         <button
                             type="button"
@@ -508,18 +536,20 @@ export default function ElifbaMaceraPage() {
                                 if (soundEnabled) playAdventureTone('click');
                                 setIsProfileModalOpen(true);
                             }}
-                            className="flex items-center gap-1.5 bg-white hover:bg-sky-50 border-2 border-sky-200 rounded-full px-3 py-1 shadow-sm cursor-pointer transition-all"
-                            title="İsmini ve Avatarını Değiştir"
+                            className="flex items-center gap-1.5 h-9 sm:h-10 bg-white hover:bg-sky-50 border-2 border-sky-200 rounded-full p-1 sm:pl-1.5 sm:pr-3 shadow-sm cursor-pointer transition-all shrink-0 active:scale-95"
+                            title={`${playerData.name} • İsmini ve Avatarını Değiştir`}
                         >
-                            <span className="text-base sm:text-lg">{playerData.avatar}</span>
-                            <span className="font-black text-xs sm:text-sm text-sky-950 truncate max-w-[90px] sm:max-w-[140px]">
+                            <span className="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-sky-50 flex items-center justify-center text-base sm:text-lg leading-none">
+                                {playerData.avatar}
+                            </span>
+                            <span className="hidden sm:block font-black text-xs sm:text-sm text-sky-950 truncate max-w-[110px] lg:max-w-[150px]">
                                 {playerData.name}
                             </span>
                         </button>
 
                         {/* Seri */}
                         <div
-                            className="hidden sm:flex items-center gap-1 bg-orange-50 border-2 border-orange-200 rounded-full px-2.5 py-1 text-xs font-black text-orange-700"
+                            className="hidden sm:flex items-center gap-1 h-10 bg-orange-50 border-2 border-orange-200 rounded-full px-2.5 text-xs font-black text-orange-700 shrink-0"
                             title="Başarılı Sınav Serisi"
                         >
                             <Flame className="w-3.5 h-3.5 fill-orange-500 text-orange-500" />
@@ -527,18 +557,24 @@ export default function ElifbaMaceraPage() {
                         </div>
 
                         {/* Yıldızlar */}
-                        <div className="flex items-center gap-1 bg-amber-50 border-2 border-amber-300 rounded-full px-2.5 sm:px-3 py-1 text-xs sm:text-sm font-black text-amber-800">
+                        <div
+                            className="flex items-center gap-1 h-9 sm:h-10 bg-amber-50 border-2 border-amber-200 rounded-full px-1.5 sm:px-3 text-[11px] sm:text-sm font-black text-amber-800 shrink-0 shadow-sm"
+                            title="Toplam Yıldız"
+                        >
                             <Star className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-amber-400 text-amber-500" />
-                            <span>
+                            <span className="tabular-nums">
                                 {totalStars}
-                                <span className="text-[10px] text-amber-600/80 font-bold">/{maxPossibleStars}</span>
+                                <span className="text-[9px] sm:text-[10px] text-amber-600/80 font-bold">/{maxPossibleStars}</span>
                             </span>
                         </div>
 
                         {/* XP Elmas */}
-                        <div className="flex items-center gap-1 bg-purple-50 border-2 border-purple-200 rounded-full px-2.5 sm:px-3 py-1 text-xs sm:text-sm font-black text-purple-800">
-                            <span>💎</span>
-                            <span>{playerData.xp}</span>
+                        <div
+                            className="flex items-center gap-1 h-9 sm:h-10 bg-purple-50 border-2 border-purple-200 rounded-full px-1.5 sm:px-3 text-[11px] sm:text-sm font-black text-purple-800 shrink-0 shadow-sm"
+                            title="Deneyim Puanı"
+                        >
+                            <span className="text-xs sm:text-sm">💎</span>
+                            <span className="tabular-nums">{playerData.xp}</span>
                         </div>
                     </div>
                 </div>
@@ -546,7 +582,7 @@ export default function ElifbaMaceraPage() {
 
             {/* Kilitli Aşama Toast Uyarısı */}
             {lockedToast && (
-                <div className="fixed top-20 left-1/2 -translate-x-1/2 z-50 w-[92%] max-w-md bg-slate-900 text-white px-5 py-3.5 rounded-2xl shadow-2xl border-2 border-amber-400 text-xs sm:text-sm font-black text-center animate-in fade-in slide-in-from-top-4">
+                <div className="fixed top-[4.5rem] sm:top-20 left-1/2 -translate-x-1/2 z-[60] w-[92%] max-w-md bg-slate-900 text-white px-4 sm:px-5 py-3 sm:py-3.5 rounded-2xl shadow-2xl border-2 border-amber-400 text-[11px] sm:text-sm font-black text-center animate-in fade-in slide-in-from-top-4">
                     {lockedToast}
                 </div>
             )}
@@ -555,46 +591,51 @@ export default function ElifbaMaceraPage() {
             {/* EKRAN 1: KIVRIMLI MACERA YOLU HARİTASI (ADVENTURE MAP)            */}
             {/* ═════════════════════════════════════════════════════════════════ */}
             {screen.mode === 'map' && (
-                <main className="max-w-4xl mx-auto px-3 sm:px-4 pt-6 space-y-6 relative z-10">
+                <main className="max-w-4xl mx-auto px-3 sm:px-4 pt-3 sm:pt-6 space-y-4 sm:space-y-6 relative z-10">
                     {/* Hero Başlık + Kaşif Kontrol Paneli */}
-                    <section className="bg-white/95 rounded-[2rem] border-4 border-sky-200 shadow-[0_14px_40px_rgba(2,132,199,0.1)] p-5 sm:p-7 relative overflow-hidden">
-                        <div className="flex flex-col md:flex-row items-center justify-between gap-5">
-                            <div className="text-center md:text-left space-y-1.5">
-                                <div className="flex items-center justify-center md:justify-start gap-2 flex-wrap">
-                                    <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-gradient-to-r from-sky-100 to-emerald-100 border border-sky-200 text-sky-900 text-xs font-black">
+                    <section className="relative overflow-hidden rounded-[1.75rem] sm:rounded-[2rem] border-2 sm:border-4 border-sky-200/90 bg-white/95 shadow-[0_14px_40px_rgba(2,132,199,0.12)] p-4 sm:p-7">
+                        {/* Dekoratif Işıltılar */}
+                        <div className="pointer-events-none absolute -right-12 -top-14 h-40 w-40 rounded-full bg-gradient-to-br from-sky-200/70 to-emerald-200/50 blur-2xl" />
+                        <div className="pointer-events-none absolute -bottom-16 -left-12 h-40 w-40 rounded-full bg-amber-100/70 blur-2xl" />
+                        <span className="em-star-twinkle pointer-events-none absolute top-4 right-5 text-sm text-amber-400 hidden sm:block">✦</span>
+
+                        <div className="relative flex flex-col md:flex-row items-center justify-between gap-4 sm:gap-5">
+                            <div className="text-center md:text-left space-y-1.5 w-full md:w-auto">
+                                <div className="flex items-center justify-center md:justify-start gap-1.5 sm:gap-2 flex-wrap">
+                                    <div className="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1 rounded-full bg-gradient-to-r from-sky-100 to-emerald-100 border border-sky-200 text-sky-900 text-[10px] sm:text-xs font-black shadow-sm">
                                         <span>{rank.icon}</span>
                                         <span>Ünvan: {rank.title}</span>
                                         {playerData.teacherFreeMode && (
-                                            <span className="ml-1 px-2 py-0.5 rounded-full bg-amber-400 text-slate-950 text-[10px]">
+                                            <span className="ml-1 px-1.5 sm:px-2 py-0.5 rounded-full bg-amber-400 text-slate-950 text-[9px] sm:text-[10px]">
                                                 Öğretmen Serbest Mod
                                             </span>
                                         )}
                                     </div>
 
                                     {cloudSyncStatus === 'synced' ? (
-                                        <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-[11px] font-black">
+                                        <span className="inline-flex items-center gap-1 px-2 sm:px-2.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-[10px] sm:text-[11px] font-black">
                                             <span>☁️</span>
                                             <span>Öğrenci Hesabınla Senkronize</span>
                                         </span>
                                     ) : cloudSyncStatus === 'syncing' ? (
-                                        <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-sky-50 border border-sky-200 text-sky-800 text-[11px] font-black animate-pulse">
+                                        <span className="inline-flex items-center gap-1 px-2 sm:px-2.5 py-1 rounded-full bg-sky-50 border border-sky-200 text-sky-800 text-[10px] sm:text-[11px] font-black animate-pulse">
                                             <span>⏳</span>
                                             <span>Kaydediliyor...</span>
                                         </span>
                                     ) : cloudSyncStatus === 'guest' ? (
                                         <Link
                                             href="/login"
-                                            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-slate-100 hover:bg-slate-200 border border-slate-200 text-slate-600 text-[11px] font-bold transition-colors"
+                                            className="inline-flex items-center gap-1 px-2 sm:px-2.5 py-1 rounded-full bg-slate-100 hover:bg-slate-200 border border-slate-200 text-slate-600 text-[10px] sm:text-[11px] font-bold transition-colors"
                                             title="İlerlemeni buluta ve öğretmen takibine bağlamak için giriş yap"
                                         >
                                             <span>👤 Misafir Modu • Öğrenci Girişi Yap</span>
                                         </Link>
                                     ) : null}
                                 </div>
-                                <h1 className="text-2xl sm:text-4xl font-black text-slate-900 tracking-tight">
+                                <h1 className="text-[22px] leading-tight sm:text-4xl font-black text-slate-900 tracking-tight">
                                     🗺️ Büyük Elifba Macerası
                                 </h1>
-                                <p className="text-xs sm:text-sm font-bold text-slate-500 max-w-lg">
+                                <p className="text-xs sm:text-sm font-bold text-slate-500 max-w-lg leading-relaxed">
                                     Öğretmen panelindeki <strong className="text-emerald-700">Diyanet {TOTAL_ADVENTURE_STAGES} Adım Müfredatı</strong>! Uzun adımları mini turlarla öğren,{' '}
                                     <strong className="text-sky-700">oyunla pekiştir</strong> ve{' '}
                                     <strong className="text-amber-700">ustalık sınavını</strong> geçerek sonraki adımı aç!
@@ -602,13 +643,13 @@ export default function ElifbaMaceraPage() {
 
                                 {/* İlerleme Çubuğu */}
                                 <div className="pt-2 max-w-md mx-auto md:mx-0">
-                                    <div className="flex items-center justify-between text-xs font-black text-slate-600 mb-1">
+                                    <div className="flex items-center justify-between text-[10px] sm:text-xs font-black text-slate-600 mb-1.5">
                                         <span>Genel İlerleme</span>
                                         <span className="text-emerald-600">{completedStagesCount} / {TOTAL_ADVENTURE_STAGES} Adım Tamamlandı</span>
                                     </div>
-                                    <div className="h-3.5 bg-slate-100 rounded-full overflow-hidden border border-slate-200 p-0.5">
+                                    <div className="h-3 sm:h-3.5 bg-slate-100 rounded-full overflow-hidden border border-slate-200 p-0.5">
                                         <div
-                                            className="h-full bg-gradient-to-r from-sky-500 via-emerald-500 to-amber-500 rounded-full transition-all duration-700"
+                                            className="em-shine h-full bg-gradient-to-r from-sky-500 via-emerald-500 to-amber-500 rounded-full transition-all duration-700"
                                             style={{ width: `${Math.max(4, Math.round((completedStagesCount / TOTAL_ADVENTURE_STAGES) * 100))}%` }}
                                         />
                                     </div>
@@ -616,7 +657,7 @@ export default function ElifbaMaceraPage() {
                             </div>
 
                             {/* Sağ Hızlı Aksiyon Kutusu */}
-                            <div className="flex flex-col gap-2.5 w-full md:w-auto shrink-0">
+                            <div className="flex flex-col gap-2 sm:gap-2.5 w-full md:w-auto shrink-0">
                                 <button
                                     type="button"
                                     onClick={() => {
@@ -626,9 +667,11 @@ export default function ElifbaMaceraPage() {
                                             ADVENTURE_STAGES[0];
                                         setLauncherStage(targetStage);
                                     }}
-                                    className="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-emerald-500 via-teal-500 to-green-600 hover:from-emerald-400 hover:to-green-500 text-white font-black text-sm sm:text-base border-b-4 border-emerald-800 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-lg flex items-center justify-center gap-2"
+                                    className="em-shine group w-full px-5 sm:px-6 py-3.5 rounded-2xl bg-gradient-to-r from-emerald-500 via-teal-500 to-green-600 hover:from-emerald-400 hover:to-green-500 text-white font-black text-sm sm:text-base border-b-4 border-emerald-800 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-[0_10px_24px_rgba(16,185,129,0.35)] flex items-center justify-center gap-2.5"
                                 >
-                                    <Play className="w-5 h-5 fill-white" />
+                                    <span className="w-7 h-7 rounded-full bg-white/20 flex items-center justify-center shrink-0">
+                                        <Play className="w-4 h-4 fill-white translate-x-[1px]" />
+                                    </span>
                                     <span>Adım {playerData.unlockedStage}&apos;e Devam Et</span>
                                 </button>
 
@@ -639,9 +682,9 @@ export default function ElifbaMaceraPage() {
                                             if (soundEnabled) playAdventureTone('click');
                                             setIsBadgesModalOpen(true);
                                         }}
-                                        className="px-3.5 py-2.5 rounded-2xl bg-purple-50 hover:bg-purple-100 text-purple-900 font-black text-xs border-2 border-purple-200 flex items-center justify-center gap-1.5 cursor-pointer transition-all"
+                                        className="px-3 py-2.5 rounded-xl sm:rounded-2xl bg-purple-50 hover:bg-purple-100 text-purple-900 font-black text-[11px] sm:text-xs border-2 border-purple-200 flex items-center justify-center gap-1.5 cursor-pointer transition-all active:scale-[0.98]"
                                     >
-                                        <Award className="w-4 h-4 text-purple-600" />
+                                        <Award className="w-4 h-4 text-purple-600 shrink-0" />
                                         <span>Rozetler ({playerData.badges.length})</span>
                                     </button>
 
@@ -651,9 +694,9 @@ export default function ElifbaMaceraPage() {
                                             if (soundEnabled) playAdventureTone('fanfare');
                                             setIsCertificateModalOpen(true);
                                         }}
-                                        className="px-3.5 py-2.5 rounded-2xl bg-amber-50 hover:bg-amber-100 text-amber-900 font-black text-xs border-2 border-amber-300 flex items-center justify-center gap-1.5 cursor-pointer transition-all"
+                                        className="px-3 py-2.5 rounded-xl sm:rounded-2xl bg-amber-50 hover:bg-amber-100 text-amber-900 font-black text-[11px] sm:text-xs border-2 border-amber-200 flex items-center justify-center gap-1.5 cursor-pointer transition-all active:scale-[0.98]"
                                     >
-                                        <GraduationCap className="w-4 h-4 text-amber-600" />
+                                        <GraduationCap className="w-4 h-4 text-amber-600 shrink-0" />
                                         <span>Sertifikam</span>
                                     </button>
                                 </div>
@@ -661,8 +704,8 @@ export default function ElifbaMaceraPage() {
                         </div>
                     </section>
 
-                    {/* 5 Diyar Filtre Sekmeleri */}
-                    <nav className="flex items-center justify-center gap-2 flex-wrap">
+                    {/* Diyar Filtre Sekmeleri */}
+                    <nav className="no-scrollbar -mx-3 px-3 sm:mx-0 sm:px-0 flex items-center gap-1.5 sm:gap-2 overflow-x-auto pb-1 sm:pb-0 sm:flex-wrap sm:justify-center">
                         <button
                             type="button"
                             onClick={() => {
@@ -670,10 +713,10 @@ export default function ElifbaMaceraPage() {
                                 setActiveIslandFilter(0);
                             }}
                             className={cn(
-                                "px-4 py-2 rounded-2xl text-xs sm:text-sm font-black border-b-3 transition-all cursor-pointer",
+                                "shrink-0 whitespace-nowrap px-3 sm:px-4 py-2 rounded-xl sm:rounded-2xl text-[11px] sm:text-sm font-black border-b-2 transition-all cursor-pointer active:scale-95",
                                 activeIslandFilter === 0
-                                    ? "bg-slate-900 text-white border-slate-950 shadow-md scale-105"
-                                    : "bg-white text-slate-600 border-slate-200 hover:bg-slate-50"
+                                    ? "bg-slate-900 text-white border-slate-950 shadow-md"
+                                    : "bg-white text-slate-600 border-slate-200 hover:bg-slate-50 shadow-sm"
                             )}
                         >
                             🗺️ Tüm Yolculuk (1-{TOTAL_ADVENTURE_STAGES})
@@ -687,10 +730,10 @@ export default function ElifbaMaceraPage() {
                                     setActiveIslandFilter(isl.id);
                                 }}
                                 className={cn(
-                                    "px-3.5 py-2 rounded-2xl text-xs sm:text-sm font-black border-b-3 transition-all cursor-pointer flex items-center gap-1.5",
+                                    "shrink-0 whitespace-nowrap px-3 sm:px-3.5 py-2 rounded-xl sm:rounded-2xl text-[11px] sm:text-sm font-black border-b-2 transition-all cursor-pointer flex items-center gap-1.5 active:scale-95",
                                     activeIslandFilter === isl.id
-                                        ? `bg-gradient-to-r ${isl.gradient} text-white border-black/25 shadow-md scale-105`
-                                        : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50"
+                                        ? `bg-gradient-to-r ${isl.gradient} text-white border-black/25 shadow-md`
+                                        : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50 shadow-sm"
                                 )}
                             >
                                 <span>{isl.icon}</span>
@@ -699,8 +742,8 @@ export default function ElifbaMaceraPage() {
                         ))}
                     </nav>
 
-                    {/* 5 DİYARIN KIVRIMLI S-EĞRİSİ HARİTASI */}
-                    <div className="space-y-8 pb-8">
+                    {/* DİYARLARIN KIVRIMLI S-EĞRİSİ HARİTASI */}
+                    <div className="space-y-5 sm:space-y-8 pb-6 sm:pb-8">
                         {visibleIslands.map(island => {
                             const stagesInIsland = ADVENTURE_STAGES.filter(s => s.islandId === island.id);
                             const islandStars = stagesInIsland.reduce(
@@ -713,39 +756,62 @@ export default function ElifbaMaceraPage() {
                             return (
                                 <section
                                     key={island.id}
-                                    className="bg-white/80 backdrop-blur-sm rounded-[2.25rem] border-3 border-slate-200/80 shadow-lg overflow-hidden"
+                                    className="relative bg-white/85 backdrop-blur-sm rounded-[1.75rem] sm:rounded-[2.25rem] border-2 sm:border-4 border-white shadow-[0_12px_30px_rgba(15,23,42,0.08)] ring-1 ring-slate-200/70 overflow-hidden"
                                 >
                                     {/* Diyar Başlık Banner'ı */}
                                     <div
                                         className={cn(
-                                            "bg-gradient-to-r text-white p-5 sm:p-6 flex items-center justify-between gap-3 flex-wrap relative",
+                                            "relative bg-gradient-to-r text-white p-4 sm:p-6 overflow-hidden",
                                             island.gradient
                                         )}
                                     >
-                                        <div className="flex items-center gap-3.5">
-                                            <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-white/20 backdrop-blur-sm border border-white/30 flex items-center justify-center text-2xl sm:text-3xl shadow-inner shrink-0">
-                                                {island.icon}
+                                        <div
+                                            className="pointer-events-none absolute inset-0 opacity-20"
+                                            style={{
+                                                backgroundImage: 'radial-gradient(rgba(255,255,255,0.9) 1px, transparent 1px)',
+                                                backgroundSize: '18px 18px'
+                                            }}
+                                        />
+                                        <div className="relative flex items-center justify-between gap-3">
+                                            <div className="flex items-center gap-2.5 sm:gap-3.5 min-w-0">
+                                                <div className="w-11 h-11 sm:w-14 sm:h-14 rounded-2xl bg-white/20 backdrop-blur-sm border border-white/30 flex items-center justify-center text-xl sm:text-3xl shadow-inner shrink-0">
+                                                    {island.icon}
+                                                </div>
+                                                <div className="min-w-0">
+                                                    <h2 className="text-base leading-tight sm:text-2xl font-black tracking-tight drop-shadow-sm">
+                                                        {island.name}
+                                                    </h2>
+                                                    <p className="text-white/90 text-[11px] sm:text-sm font-bold leading-snug mt-0.5">
+                                                        {island.subtitle}
+                                                    </p>
+                                                </div>
                                             </div>
-                                            <div>
-                                                <h2 className="text-lg sm:text-2xl font-black tracking-tight drop-shadow-sm">
-                                                    {island.name}
-                                                </h2>
-                                                <p className="text-white/90 text-xs sm:text-sm font-bold">
-                                                    {island.subtitle}
-                                                </p>
+
+                                            <div className="bg-black/20 backdrop-blur-sm border border-white/25 rounded-xl sm:rounded-2xl px-2.5 sm:px-4 py-1 sm:py-1.5 text-[11px] sm:text-sm font-black flex items-center gap-1 sm:gap-1.5 shrink-0 whitespace-nowrap">
+                                                <Star className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-amber-300 text-amber-300" />
+                                                <span>
+                                                    {islandStars} / {islandMaxStars}
+                                                </span>
                                             </div>
                                         </div>
 
-                                        <div className="bg-black/20 backdrop-blur-sm border border-white/25 rounded-2xl px-4 py-1.5 text-xs sm:text-sm font-black flex items-center gap-1.5">
-                                            <Star className="w-4 h-4 fill-amber-300 text-amber-300" />
-                                            <span>
-                                                {islandStars} / {islandMaxStars}
-                                            </span>
+                                        <div className="relative mt-3 h-1.5 sm:h-2 rounded-full bg-black/20 overflow-hidden">
+                                            <div
+                                                className="h-full rounded-full bg-gradient-to-r from-white/95 to-amber-300 transition-all duration-700"
+                                                style={{ width: `${Math.max(0, Math.round((islandStars / Math.max(1, islandMaxStars)) * 100))}%` }}
+                                            />
                                         </div>
                                     </div>
 
                                     {/* Kıvrımlı İstasyon Yolu */}
-                                    <div className="py-8 px-4 flex flex-col items-center relative">
+                                    <div className="relative py-6 sm:py-8 px-2 sm:px-4 flex flex-col items-center overflow-hidden">
+                                        <div
+                                            className="pointer-events-none absolute inset-0 opacity-40"
+                                            style={{
+                                                backgroundImage: 'radial-gradient(#bae6fd 1.5px, transparent 1.5px)',
+                                                backgroundSize: '26px 26px'
+                                            }}
+                                        />
                                         {stagesInIsland.map((stage, idx) => {
                                             const xOffset = offsets[idx % offsets.length];
                                             const isUnlocked =
@@ -758,37 +824,39 @@ export default function ElifbaMaceraPage() {
                                             return (
                                                 <div
                                                     key={stage.id}
-                                                    className="flex flex-col items-center relative"
+                                                    className="flex flex-col items-center relative z-10"
                                                     style={{
                                                         transform: `translateX(${xOffset}px)`,
-                                                        marginBottom: idx < stagesInIsland.length - 1 ? '28px' : '0px'
+                                                        marginBottom: idx < stagesInIsland.length - 1 ? (isMobileViewport ? '22px' : '30px') : '0px'
                                                     }}
                                                 >
                                                     {/* Alt Adıma Bağlanan Kesik Yol Çizgisi */}
                                                     {idx < stagesInIsland.length - 1 && (
                                                         <div
                                                             className={cn(
-                                                                "w-1.5 h-9 rounded-full absolute -bottom-8 left-1/2 -translate-x-1/2",
-                                                                isCompleted ? "bg-emerald-300" : "bg-slate-200 border-x border-dashed border-slate-300"
+                                                                "w-1 sm:w-1.5 h-6 sm:h-8 rounded-full absolute -bottom-6 sm:-bottom-8 left-1/2 -translate-x-1/2",
+                                                                isCompleted
+                                                                    ? "bg-gradient-to-b from-emerald-300 to-emerald-500"
+                                                                    : "bg-slate-200 border-x-2 border-dashed border-slate-300"
                                                             )}
                                                         />
                                                     )}
 
                                                     {/* Aktif Adım Üzerindeki Zıplayan "BAŞLA!" Balonu */}
                                                     {isCurrent && (
-                                                        <div className="mb-2 px-3.5 py-1 rounded-full bg-amber-400 text-slate-950 font-black text-xs shadow-md border-2 border-white animate-bounce relative z-20">
+                                                        <div className="mb-1.5 sm:mb-2 px-3 sm:px-3.5 py-0.5 sm:py-1 rounded-full bg-amber-400 text-slate-950 font-black text-[10px] sm:text-xs shadow-md border-2 border-white animate-bounce relative z-20 whitespace-nowrap">
                                                             BAŞLA! 👇
                                                         </div>
                                                     )}
 
                                                     {/* Tamamlanan Adım Üstündeki Yıldızlar */}
                                                     {isCompleted && !isCurrent && (
-                                                        <div className="mb-1.5 flex items-center gap-0.5 bg-white px-2.5 py-0.5 rounded-full border border-amber-200 shadow-sm text-xs">
+                                                        <div className="mb-1 sm:mb-1.5 flex items-center gap-0.5 bg-white px-2 sm:px-2.5 py-0.5 rounded-full border border-amber-200 shadow-sm text-xs">
                                                             {[1, 2, 3].map(s => (
                                                                 <Star
                                                                     key={s}
                                                                     className={cn(
-                                                                        "w-3.5 h-3.5",
+                                                                        "w-3 h-3 sm:w-3.5 sm:h-3.5",
                                                                         s <= stars
                                                                             ? "fill-amber-400 text-amber-500"
                                                                             : "text-slate-200 fill-slate-100"
@@ -801,7 +869,7 @@ export default function ElifbaMaceraPage() {
                                                     {/* 3D DOKUNMATİK İSTASYON BUTONU (NODE PEDESTAL) */}
                                                     <div className="relative flex items-center justify-center">
                                                         {isCurrent && (
-                                                            <div className="absolute -inset-2.5 rounded-[2rem] bg-amber-400/35 animate-ping pointer-events-none" />
+                                                            <div className="absolute -inset-2 sm:-inset-2.5 rounded-[1.5rem] sm:rounded-[2rem] bg-amber-400/35 animate-ping pointer-events-none" />
                                                         )}
 
                                                         <button
@@ -814,10 +882,11 @@ export default function ElifbaMaceraPage() {
                                                                 if (soundEnabled) playAdventureTone('click');
                                                                 setLauncherStage(stage);
                                                             }}
+                                                            aria-label={`Adım ${stage.id}: ${stage.shortTitle}`}
                                                             className={cn(
-                                                                "w-20 h-20 sm:w-24 sm:h-24 rounded-[1.75rem] border-b-[7px] flex flex-col items-center justify-center relative transition-all cursor-pointer active:border-b-0 active:translate-y-1.5 z-10",
+                                                                "w-[74px] h-[74px] sm:w-24 sm:h-24 rounded-[1.4rem] sm:rounded-[1.75rem] border-b-[6px] sm:border-b-[7px] flex flex-col items-center justify-center relative transition-all cursor-pointer active:border-b-0 active:translate-y-1.5 z-10 overflow-hidden",
                                                                 !isUnlocked
-                                                                    ? "bg-slate-200 border-slate-300 text-slate-400 hover:bg-slate-200"
+                                                                    ? "bg-slate-200 border-slate-300 text-slate-400"
                                                                     : isCurrent
                                                                     ? "bg-gradient-to-b from-amber-400 to-orange-500 border-orange-700 text-white shadow-xl ring-4 ring-white"
                                                                     : isCompleted
@@ -825,30 +894,33 @@ export default function ElifbaMaceraPage() {
                                                                     : `${island.nodeBg} text-white shadow-md`
                                                             )}
                                                         >
+                                                            {/* Cam Parıltısı */}
+                                                            <span className="pointer-events-none absolute inset-x-2 top-1.5 h-1/3 rounded-full bg-white/25 blur-[1px]" />
+
                                                             {!isUnlocked ? (
                                                                 <>
-                                                                    <Lock className="w-7 h-7 text-slate-400 mb-0.5" />
-                                                                    <span className="text-[11px] font-black text-slate-500">
+                                                                    <Lock className="w-6 h-6 sm:w-7 sm:h-7 text-slate-400 mb-0.5" />
+                                                                    <span className="text-[10px] sm:text-[11px] font-black text-slate-500">
                                                                         Adım {stage.id}
                                                                     </span>
                                                                 </>
                                                             ) : stage.isGate ? (
                                                                 <>
                                                                     {stage.id === TOTAL_ADVENTURE_STAGES ? (
-                                                                        <Crown className="w-8 h-8 drop-shadow mb-0.5" />
+                                                                        <Crown className="w-7 h-7 sm:w-8 sm:h-8 drop-shadow mb-0.5" />
                                                                     ) : (
-                                                                        <Shield className="w-8 h-8 drop-shadow mb-0.5" />
+                                                                        <Shield className="w-7 h-7 sm:w-8 sm:h-8 drop-shadow mb-0.5" />
                                                                     )}
-                                                                    <span className="text-[11px] font-black tracking-wide">
+                                                                    <span className="text-[10px] sm:text-[11px] font-black tracking-wide">
                                                                         ADIM {stage.id}
                                                                     </span>
                                                                 </>
                                                             ) : (
                                                                 <>
-                                                                    <span className="text-2xl sm:text-3xl leading-none mb-0.5">
+                                                                    <span className="text-xl sm:text-3xl leading-none mb-0.5 drop-shadow-sm">
                                                                         {stage.badgeIcon}
                                                                     </span>
-                                                                    <span className="text-xs font-black tracking-wide">
+                                                                    <span className="text-[10px] sm:text-xs font-black tracking-wide">
                                                                         Adım {stage.id}
                                                                     </span>
                                                                 </>
@@ -856,18 +928,18 @@ export default function ElifbaMaceraPage() {
 
                                                             {/* Tamamlandı Tik Rozeti */}
                                                             {isCompleted && (
-                                                                <div className="absolute -top-2 -right-2 w-7 h-7 rounded-full bg-amber-400 border-2 border-white text-slate-950 flex items-center justify-center shadow">
-                                                                    <Check className="w-4 h-4 stroke-[3]" />
+                                                                <div className="absolute -top-1.5 -right-1.5 sm:-top-2 sm:-right-2 w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-amber-400 border-2 border-white text-slate-950 flex items-center justify-center shadow">
+                                                                    <Check className="w-3.5 h-3.5 sm:w-4 sm:h-4 stroke-[3]" />
                                                                 </div>
                                                             )}
                                                         </button>
                                                     </div>
 
                                                     {/* Başlık ve 3 Faz Durum Noktaları */}
-                                                    <div className="mt-2.5 text-center max-w-[165px]">
+                                                    <div className="mt-2 sm:mt-2.5 text-center max-w-[140px] sm:max-w-[180px]">
                                                         <div
                                                             className={cn(
-                                                                "inline-block px-3 py-1 rounded-xl text-xs font-black shadow-sm border",
+                                                                "inline-block px-2.5 sm:px-3 py-1 rounded-xl text-[10px] sm:text-xs font-black leading-tight shadow-sm border",
                                                                 isUnlocked
                                                                     ? isCurrent
                                                                         ? "bg-amber-50 border-amber-300 text-amber-950"
@@ -884,21 +956,21 @@ export default function ElifbaMaceraPage() {
                                                                 <span
                                                                     title="1. Keşfet & Tekrar"
                                                                     className={cn(
-                                                                        "w-2.5 h-2.5 rounded-full",
+                                                                        "w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full ring-2 ring-white",
                                                                         master?.learnDone ? "bg-sky-500" : "bg-slate-200"
                                                                     )}
                                                                 />
                                                                 <span
                                                                     title="2. Pekiştirme Oyunu"
                                                                     className={cn(
-                                                                        "w-2.5 h-2.5 rounded-full",
+                                                                        "w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full ring-2 ring-white",
                                                                         master?.reinforceDone ? "bg-emerald-500" : "bg-slate-200"
                                                                     )}
                                                                 />
                                                                 <span
                                                                     title="3. Ustalık Sınavı"
                                                                     className={cn(
-                                                                        "w-2.5 h-2.5 rounded-full",
+                                                                        "w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full ring-2 ring-white",
                                                                         master?.examPassed ? "bg-amber-500" : "bg-slate-200"
                                                                     )}
                                                                 />
@@ -929,7 +1001,7 @@ export default function ElifbaMaceraPage() {
                 const activeRoundIndex = screen.roundIndex || defaultRound;
 
                 return (
-                    <main className="pt-5 relative z-10">
+                    <main className="pt-3 sm:pt-5 relative z-10">
                         {screen.phase === 'learn' && (
                             <LearnPhaseView
                                 stage={activeStageObj}
@@ -1059,28 +1131,29 @@ export default function ElifbaMaceraPage() {
             {/* ═════════════════════════════════════════════════════════════════ */}
             {/* SEVİMLİ MASKOT HÜDHÜD (🐥) — DOKUNMATİK DOSTU                      */}
             {/* ═════════════════════════════════════════════════════════════════ */}
-            <div className="fixed bottom-4 right-4 z-40 flex flex-col items-end pointer-events-none">
+            <div className="fixed right-3 sm:right-4 bottom-[calc(5.75rem+env(safe-area-inset-bottom))] md:bottom-5 z-40 flex flex-col items-end pointer-events-none">
                 {mascotBubbleOpen && (
                     <div
                         onClick={() => setMascotBubbleOpen(false)}
-                        className="pointer-events-auto cursor-pointer bg-white border-3 border-amber-400 rounded-2xl px-3.5 py-2.5 max-w-[230px] sm:max-w-[260px] shadow-xl text-xs font-extrabold text-amber-950 mb-2 relative animate-in fade-in slide-in-from-bottom-2"
+                        className="em-pop-in pointer-events-auto cursor-pointer bg-white/95 border-2 border-amber-300 rounded-2xl px-3 sm:px-3.5 py-2 sm:py-2.5 max-w-[min(240px,calc(100vw-5.5rem))] sm:max-w-[260px] shadow-xl text-[11px] sm:text-xs font-extrabold leading-snug text-amber-950 mb-2 relative"
                         title="Gizlemek için tıkla"
                     >
                         <div>{mascotQuote}</div>
-                        <div className="text-[10px] text-amber-600/80 font-bold mt-1 text-right">
+                        <div className="text-[9px] sm:text-[10px] text-amber-600/80 font-bold mt-1 text-right">
                             Kapatmak için dokun ✕
                         </div>
-                        <div className="absolute -bottom-2 right-6 w-3 h-3 bg-white border-r-3 border-b-3 border-amber-400 transform rotate-45" />
+                        <div className="absolute -bottom-[7px] right-5 w-3 h-3 bg-white border-r-2 border-b-2 border-amber-300 transform rotate-45" />
                     </div>
                 )}
 
                 <button
                     type="button"
                     onClick={handleMascotCheer}
+                    aria-label="Hüdhüd'e dokun"
                     title="Hüdhüd'e dokun!"
                     className="pointer-events-auto cursor-pointer relative transform hover:scale-110 active:scale-95 transition-transform"
                 >
-                    <svg className="w-14 h-14 sm:w-18 sm:h-18 drop-shadow-lg" viewBox="0 0 100 100">
+                    <svg className="w-[52px] h-[52px] sm:w-16 sm:h-16 drop-shadow-lg" viewBox="0 0 100 100">
                         <ellipse cx="50" cy="94" rx="32" ry="6" fill="rgba(0,0,0,0.15)" />
                         <ellipse cx="50" cy="56" rx="34" ry="34" fill="#fbbf24" />
                         <ellipse cx="50" cy="62" rx="26" ry="24" fill="#fef3c7" />
@@ -1101,7 +1174,7 @@ export default function ElifbaMaceraPage() {
                         <ellipse cx="40" cy="88" rx="5" ry="3" fill="#ea580c" />
                         <ellipse cx="60" cy="88" rx="5" ry="3" fill="#ea580c" />
                     </svg>
-                    <div className="absolute -bottom-1 left-1/2 -translate-x-1/2 bg-amber-900 text-amber-200 text-[9px] font-black px-2 py-0.5 rounded-full border border-amber-400 whitespace-nowrap shadow-sm">
+                    <div className="absolute -bottom-1.5 left-1/2 -translate-x-1/2 bg-amber-900 text-amber-200 text-[8px] sm:text-[9px] font-black px-2 py-0.5 rounded-full border border-amber-400 whitespace-nowrap shadow-sm">
                         Hüdhüd 🐥
                     </div>
                 </button>
