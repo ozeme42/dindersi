@@ -19,6 +19,8 @@ import {
     BarChart3,
     FileCog,
     ShoppingCart,
+    Layers,
+    Map,
 } from 'lucide-react';
 import { useAuth } from '@/context/auth-context';
 import { cn } from '@/lib/utils';
@@ -107,6 +109,20 @@ const STUDENT_LEARNING_MENU: StudentMenuItem[] = [
         iconBg: 'from-violet-500 to-fuchsia-500',
     },
     {
+        href: '/student/ustalik',
+        label: 'Ustalık',
+        sub: 'Aralıklı tekrar',
+        icon: Layers,
+        iconBg: 'from-violet-600 to-fuchsia-500',
+    },
+    {
+        href: '/student/ustalik/harita',
+        label: 'Ünite Haritası',
+        sub: 'Görsel harita',
+        icon: Map,
+        iconBg: 'from-sky-500 to-indigo-600',
+    },
+    {
         href: '/student/deneme',
         label: 'Denemeler',
         sub: 'Sınav merkezi',
@@ -156,6 +172,7 @@ const STUDENT_PLAY_MENU: StudentMenuItem[] = [
 const MENU_ONLY_PATHS = [
     '/student/ders-notlari',
     '/student/gorevler',
+    '/student/ustalik',
     '/student/deneme',
     '/student/gelisim',
     '/student/shop',
@@ -256,7 +273,13 @@ export function BottomNavBar() {
                     const isActive =
                         item.href === '/oyunlar'
                             ? pathname.startsWith('/oyunlar')
-                            : pathname.startsWith(item.href);
+                            : pathname.startsWith(item.href) &&
+                              !items.some(
+                                  (other) =>
+                                      other.href !== item.href &&
+                                      other.href.startsWith(`${item.href}/`) &&
+                                      pathname.startsWith(other.href)
+                              );
                     return (
                         <Link
                             key={item.href}

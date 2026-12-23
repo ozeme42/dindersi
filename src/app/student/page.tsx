@@ -14,6 +14,10 @@ import {
     ChevronRight,
     Zap,
     BookOpen,
+    Brain,
+    Clock,
+    Crown,
+    Eye,
     Flame,
     Gift,
     Globe2,
@@ -21,6 +25,7 @@ import {
     Users,
     CheckCircle2,
     BarChart3,
+    Layers,
 } from 'lucide-react';
 import { useRouter } from 'next/navigation';
 import { useAuth } from '@/context/auth-context';
@@ -41,12 +46,27 @@ import {
 import type { UserProfile } from '@/lib/types';
 import { getStudentExams } from '@/app/student/deneme/actions';
 import { forceStreakCheck } from '@/app/student/actions';
+import { getMasterySummaryAction } from '@/app/student/ustalik/actions';
+import { formatMasteryDueLabel } from '@/lib/mastery';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { cn } from '@/lib/utils';
 import { UserAvatar } from '@/components/user-avatar';
 import { Skeleton } from '@/components/ui/skeleton';
 import { WHEEL_PRIZES } from '@/lib/wheel-prizes';
+
+const MASTERY_LADDER_PREVIEW: {
+    level: number;
+    title: string;
+    icon: React.ElementType;
+    tile: string;
+    text: string;
+}[] = [
+    { level: 1, title: 'Tanıma', icon: Eye, tile: 'from-sky-400 to-cyan-500', text: 'text-sky-200' },
+    { level: 2, title: 'Anlama', icon: Brain, tile: 'from-indigo-500 to-blue-600', text: 'text-indigo-200' },
+    { level: 3, title: 'Uygulama', icon: Target, tile: 'from-amber-400 to-orange-500', text: 'text-amber-200' },
+    { level: 4, title: 'Ustalık', icon: Crown, tile: 'from-emerald-500 to-teal-500', text: 'text-emerald-200' },
+];
 
 // ===================== GÜNLÜK LİDERLİK =====================
 function HardestWorkersToday() {
@@ -255,6 +275,12 @@ function PageContent() {
     });
     const [canSpinWheel, setCanSpinWheel] = useState(false);
     const [localStreak, setLocalStreak] = useState(0);
+    const [masterySummary, setMasterySummary] = useState<{
+        trackedConcepts: number;
+        masteredConcepts: number;
+        dueCount: number;
+        nextDueAt: number | null;
+    } | null>(null);
 
     const handleLogout = async () => {
         try {
@@ -290,6 +316,27 @@ function PageContent() {
         };
         check();
     }, [user, loading]);
+
+    useEffect(() => {
+        if (loading || !user?.uid) return;
+        let active = true;
+        getMasterySummaryAction(user.uid)
+            .then((res) => {
+                if (!active || !res.success) return;
+                setMasterySummary({
+                    trackedConcepts: res.trackedConcepts,
+                    masteredConcepts: res.masteredConcepts,
+                    dueCount: res.dueCount,
+                    nextDueAt: res.nextDueAt,
+                });
+            })
+            .catch((e) => {
+                console.warn('Mastery summary fetch warning:', e);
+            });
+        return () => {
+            active = false;
+        };
+    }, [user?.uid, loading]);
 
     useEffect(() => {
         async function fetchData() {
@@ -884,6 +931,178 @@ function PageContent() {
                                 </Link>
                             );
                         })}
+                    </div>
+                </section>
+
+                {/* USTALIK MERDİVENİ */}
+                <section className="relative overflow-hidden rounded-[28px] bg-gradient-to-br from-[#1b1040] via-[#2a145c] to-[#101433] p-4 text-white shadow-[0_26px_60px_-34px_rgba(76,29,149,0.8)] ring-1 ring-white/10 sm:rounded-[30px] sm:p-5">
+                    <div className="pointer-events-none absolute inset-0 overflow-hidden">
+                        <div className="absolute -right-16 -top-24 h-56 w-56 rounded-full bg-fuchsia-500/30 blur-3xl" />
+                        <div className="absolute -bottom-24 -left-16 h-52 w-52 rounded-full bg-sky-400/25 blur-3xl" />
+                        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/50 to-transparent" />
+                    </div>
+
+                    <div className="relative">
+                        <div className="flex items-start justify-between gap-3">
+                            <div className="flex min-w-0 items-start gap-3">
+                                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border border-white/20 bg-white/10 text-white shadow-inner backdrop-blur">
+                                    <Layers className="h-5 w-5" />
+                                </span>
+                                <div className="min-w-0">
+                                    <p className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-[0.18em] text-fuchsia-200/80">
+                                        <Sparkles className="h-3.5 w-3.5 text-amber-300" />
+                                        Aralıklı Tekrar
+                                    </p>
+                                    <h2 className="mt-0.5 font-headline text-lg font-black leading-tight sm:text-xl">
+                                        Ustalık Merdiveni
+                                    </h2>
+                                    <p className="mt-1 max-w-xl text-[11px] font-medium leading-snug text-violet-100/75 sm:text-xs">
+                                        {masterySummary
+                                            ? masterySummary.dueCount > 0
+                                                ? `${masterySummary.dueCount} kavram bugün tekrar bekliyor.`
+                                                : masterySummary.trackedConcepts > 0
+                                                  ? masterySummary.nextDueAt
+                                                      ? `Bugün tekrar yok. Sıradaki tekrar: ${formatMasteryDueLabel(masterySummary.nextDueAt)}.`
+                                                      : 'Tüm tekrarlarını tamamladın.'
+                                                  : 'Yanlış yaptığın kavramlar otomatik olarak tekrar havuzuna eklenir.'
+                                            : 'Tekrar et, basamak atla, öğrendiklerini kalıcı hale getir.'}
+                                    </p>
+                                </div>
+                            </div>
+                            {masterySummary && masterySummary.dueCount > 0 ? (
+                                <span className="flex shrink-0 items-center gap-1.5 rounded-full border border-amber-300/30 bg-amber-400/15 px-2.5 py-1.5 text-[10px] font-black text-amber-100 backdrop-blur">
+                                    <span className="relative flex h-2 w-2">
+                                        <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-amber-300 opacity-70" />
+                                        <span className="relative inline-flex h-2 w-2 rounded-full bg-amber-300" />
+                                    </span>
+                                    Bugün
+                                </span>
+                            ) : null}
+                        </div>
+
+                        <div className="mt-4 grid grid-cols-3 gap-2 sm:gap-2.5">
+                            <div className="rounded-2xl border border-white/10 bg-white/[0.07] px-2.5 py-2.5 backdrop-blur-md sm:px-3.5">
+                                <div className="flex items-center gap-1.5 text-[9px] font-bold uppercase tracking-wider text-violet-100/60 sm:text-[10px]">
+                                    <BookOpen className="h-3.5 w-3.5 shrink-0 text-sky-300" />
+                                    <span className="truncate">Takipte</span>
+                                </div>
+                                <p className="mt-1 flex items-baseline gap-1 text-xl font-black tabular-nums leading-none text-white sm:text-2xl">
+                                    {masterySummary?.trackedConcepts ?? 0}
+                                    <span className="text-[10px] font-bold text-violet-100/60">kavram</span>
+                                </p>
+                            </div>
+                            <div
+                                className={cn(
+                                    'rounded-2xl border px-2.5 py-2.5 backdrop-blur-md sm:px-3.5',
+                                    masterySummary && masterySummary.dueCount > 0
+                                        ? 'border-amber-300/25 bg-amber-400/10'
+                                        : 'border-white/10 bg-white/[0.07]'
+                                )}
+                            >
+                                <div className="flex items-center gap-1.5 text-[9px] font-bold uppercase tracking-wider text-violet-100/60 sm:text-[10px]">
+                                    <Clock
+                                        className={cn(
+                                            'h-3.5 w-3.5 shrink-0',
+                                            masterySummary && masterySummary.dueCount > 0
+                                                ? 'text-amber-300'
+                                                : 'text-violet-200/70'
+                                        )}
+                                    />
+                                    <span className="truncate">Bugün</span>
+                                </div>
+                                <p
+                                    className={cn(
+                                        'mt-1 flex items-baseline gap-1 text-xl font-black tabular-nums leading-none sm:text-2xl',
+                                        masterySummary && masterySummary.dueCount > 0
+                                            ? 'text-amber-200'
+                                            : 'text-white'
+                                    )}
+                                >
+                                    {masterySummary?.dueCount ?? 0}
+                                    <span className="text-[10px] font-bold text-violet-100/60">tekrar</span>
+                                </p>
+                            </div>
+                            <div className="rounded-2xl border border-white/10 bg-white/[0.07] px-2.5 py-2.5 backdrop-blur-md sm:px-3.5">
+                                <div className="flex items-center gap-1.5 text-[9px] font-bold uppercase tracking-wider text-violet-100/60 sm:text-[10px]">
+                                    <Crown className="h-3.5 w-3.5 shrink-0 text-emerald-300" />
+                                    <span className="truncate">Ustalaşan</span>
+                                </div>
+                                <p className="mt-1 flex items-baseline gap-1 text-xl font-black tabular-nums leading-none text-emerald-300 sm:text-2xl">
+                                    {masterySummary?.masteredConcepts ?? 0}
+                                    <span className="text-[10px] font-bold text-violet-100/60">kavram</span>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div className="mt-3 rounded-2xl border border-white/10 bg-white/[0.05] p-2.5 backdrop-blur-md sm:p-3">
+                            <div className="flex items-center justify-between gap-2 px-0.5">
+                                <span className="text-[9px] font-black uppercase tracking-[0.16em] text-violet-100/50 sm:text-[10px]">
+                                    4 Basamaklı Yol
+                                </span>
+                                <span className="rounded-full border border-white/10 bg-white/5 px-2 py-0.5 text-[9px] font-extrabold text-violet-100/60">
+                                    1 → 3 → 7 → 14 gün
+                                </span>
+                            </div>
+                            <div className="relative mt-2.5 grid grid-cols-4 gap-1.5 sm:gap-2">
+                                <span className="pointer-events-none absolute left-[12%] right-[12%] top-4 h-0.5 rounded-full bg-gradient-to-r from-sky-400/40 via-amber-300/40 to-emerald-400/40" />
+                                {MASTERY_LADDER_PREVIEW.map((step) => {
+                                    const StepIcon = step.icon;
+                                    return (
+                                        <div
+                                            key={step.level}
+                                            className="relative flex flex-col items-center gap-1.5 text-center"
+                                        >
+                                            <span
+                                                className={cn(
+                                                    'relative z-10 flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br text-white shadow-md ring-2 ring-[#1b1040]/70 sm:h-9 sm:w-9',
+                                                    step.tile
+                                                )}
+                                            >
+                                                <StepIcon className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
+                                                <span className="absolute -right-1 -top-1 flex h-4 w-4 items-center justify-center rounded-full border border-white/30 bg-[#1b1040] text-[8px] font-black leading-none text-white">
+                                                    {step.level}
+                                                </span>
+                                            </span>
+                                            <span
+                                                className={cn(
+                                                    'text-[9px] font-extrabold leading-none sm:text-[10px]',
+                                                    step.text
+                                                )}
+                                            >
+                                                {step.title}
+                                            </span>
+                                        </div>
+                                    );
+                                })}
+                            </div>
+                        </div>
+
+                        <div className="mt-3.5 flex items-center gap-2">
+                            <Link
+                                href="/student/ustalik"
+                                className={cn(
+                                    'inline-flex h-11 min-w-0 flex-1 items-center justify-center gap-1.5 rounded-2xl px-4 text-xs font-black transition-all active:scale-[0.98] sm:flex-none sm:px-5',
+                                    masterySummary && masterySummary.dueCount > 0
+                                        ? 'bg-gradient-to-r from-violet-500 via-fuchsia-500 to-fuchsia-600 text-white shadow-[0_14px_28px_-14px_rgba(217,70,239,0.9)] hover:brightness-110'
+                                        : 'bg-white text-violet-800 shadow-sm hover:bg-violet-50'
+                                )}
+                            >
+                                <span className="truncate">
+                                    {masterySummary && masterySummary.dueCount > 0
+                                        ? 'Tekrara Başla'
+                                        : 'Merdivene Git'}
+                                </span>
+                                <ChevronRight className="h-4 w-4 shrink-0" />
+                            </Link>
+                            <Link
+                                href="/student/ustalik/harita"
+                                className="inline-flex h-11 shrink-0 items-center justify-center gap-1.5 rounded-2xl border border-white/15 bg-white/10 px-3.5 text-xs font-extrabold text-white backdrop-blur transition-colors hover:bg-white/15 active:scale-[0.98] sm:px-4"
+                            >
+                                <Map className="h-4 w-4" />
+                                <span className="hidden sm:inline">Ünite Haritası</span>
+                                <span className="sm:hidden">Harita</span>
+                            </Link>
+                        </div>
                     </div>
                 </section>
 

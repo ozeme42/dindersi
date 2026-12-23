@@ -5,6 +5,7 @@ import { useSearchParams, useRouter } from "next/navigation";
 import { Button } from "@/components/ui/button";
 import { Loader2, TerminalSquare, ShieldAlert, Cpu, Unlock, Play } from "lucide-react";
 import { getSiberSifreKiriciAction, submitSiberSifreKiriciScoreAction } from '../actions';
+import { recordGameMasteryAction } from '@/app/student/ustalik/actions';
 import { useAuth } from "@/context/auth-context";
 import { cn } from "@/lib/utils";
 import { GameEndScreen } from "@/components/game-end-screen";
@@ -186,6 +187,11 @@ function SiberSifreKiriciContent() {
     // UI Effects
     const [glitch, setGlitch] = useState(false);
     const [hackedText, setHackedText] = useState<string[]>([]);
+    const masteryStatsRef = useRef<{
+        correct: number;
+        total: number;
+        missed: { kavram: string; aciklama: string }[];
+    }>({ correct: 0, total: 0, missed: [] });
 
     // --- DATA FETCHING ---
     const fetchGameData = useCallback(async () => {
@@ -284,6 +290,7 @@ function SiberSifreKiriciContent() {
         setScore(0);
         setTimeLeft(90);
         setCurrentQIndex(0);
+        masteryStatsRef.current = { correct: 0, total: 0, missed: [] };
         setIsSaving(false);
         setIsScoreSaved(false);
         isFinishingRef.current = false;
@@ -319,6 +326,8 @@ function SiberSifreKiriciContent() {
         if (isCorrect) {
             const unrevealed = Array.from({ length: secretWord.length }, (_, i) => i).filter(i => !revealedIndices.has(i));
             if (unrevealed.length > 0) {
+                masteryStatsRef.current.correct += 1;
+                masteryStatsRef.current.total += 1;
                 const randomIdx = unrevealed[Math.floor(Math.random() * unrevealed.length)];
                 setRevealedIndices(prev => {
                     const next = new Set(prev);
@@ -340,6 +349,14 @@ function SiberSifreKiriciContent() {
                 }
             }
         } else {
+            masteryStatsRef.current.total += 1;
+            const concept = String(expectedCorrect || q.text || q.question || '').trim();
+            if (concept && !masteryStatsRef.current.missed.some((m) => m.kavram === concept)) {
+                masteryStatsRef.current.missed.push({
+                    kavram: concept,
+                    aciklama: q.text || q.question || '',
+                });
+            }
             triggerGlitch();
             setTimeLeft(t => Math.max(0, t - 10));
             setHackedText(prev => [...prev, `> ERROR: INTRUSION DETECTED! TRACE RUNNING...`].slice(-15));
@@ -356,6 +373,25 @@ function SiberSifreKiriciContent() {
         setIsSaving(true);
         const result = await submitSiberSifreKiriciScoreAction(user.uid, score, gameContext);
         if (result.success) {
+            const stats = masteryStatsRef.current;
+            try {
+                await recordGameMasteryAction({
+                    userId: user.uid,
+                    gamePath: 'siber-sifre-kirici',
+                    topicId: searchParams.get('topicId') || '',
+                    topicTitle: topicName || '',
+                    courseId: searchParams.get('courseId') || '',
+                    courseName: searchParams.get('courseName') || '',
+                    unitId: searchParams.get('unitId') || '',
+                    unitName: searchParams.get('unitName') || '',
+                    correctCount: stats.correct,
+                    totalCount: stats.total,
+                    score,
+                    missedItems: stats.missed,
+                });
+            } catch (masteryError) {
+                console.warn('Ustalık kaydı uyarısı:', masteryError);
+            }
             setIsScoreSaved(true);
             toast({ title: "Başarılı!", description: "Skor sisteme kaydedildi." });
         } else {

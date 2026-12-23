@@ -9,6 +9,7 @@ import { getGameBackUrl } from '@/lib/game-navigation';
 import { isStudentGameUser } from '@/lib/game-role';
 import { getGameTopicQuestions } from '@/app/oyunlar/actions/get-game-topic-questions';
 import { submitAtolyeGameScoreAction } from '@/app/oyunlar/actions/submit-atolye-score';
+import { recordGameMasteryAction } from '@/app/student/ustalik/actions';
 import { checkAndAwardMillionaireBadge } from '@/app/oyunlar/milyoner-yarismasi/actions';
 import { MiniGamePlayer } from '@/components/lesson-viewer/players/mini-game-player';
 import { GameStartScreen, GameStatusScreen } from '@/components/game-start-screen';
@@ -224,6 +225,25 @@ function AtolyeGameViewContent({
         });
       }
 
+      try {
+        await recordGameMasteryAction({
+          userId: user.uid,
+          gamePath,
+          topicId,
+          topicTitle: rawTopicContext,
+          courseId,
+          courseName,
+          unitId,
+          unitName,
+          correctCount: completedPayload.correctCount,
+          totalCount: completedPayload.totalCount,
+          score: displayScore,
+          missedItems: completedPayload.missedItems,
+        });
+      } catch (masteryError) {
+        console.warn('Ustalık kaydı uyarısı:', masteryError);
+      }
+
       if (gamePath === 'milyoner-yarismasi' && displayScore >= 1000) {
         checkAndAwardMillionaireBadge(user.uid).catch((e) =>
           console.warn('Milyoner rozeti verme uyarısı:', e)
@@ -252,6 +272,11 @@ function AtolyeGameViewContent({
     backUrl,
     isMission,
     topicId,
+    rawTopicContext,
+    courseId,
+    courseName,
+    unitId,
+    unitName,
     gameContext,
     displayScore,
     gamePath,

@@ -6,6 +6,7 @@ import { Button } from '@/components/ui/button';
 import { useToast } from "@/hooks/use-toast";
 import { useAuth } from "@/context/auth-context";
 import { submitConceptQuizScoreAction, getConceptQuizAction } from '../actions';
+import { recordGameMasteryAction } from '@/app/student/ustalik/actions';
 import type { ConceptQuizQuestion } from '../actions';
 import { Loader2, ArrowLeft, Timer, User, Users, Trophy, CheckCircle2, Lock, ArrowRight, Home, Repeat, XOctagon, Layers, LayoutDashboard, Gamepad2, LogIn } from "lucide-react";
 import { useSearchParams, useRouter } from 'next/navigation';
@@ -61,6 +62,11 @@ function KavramYarismaGame() {
     const questionsRef = useRef<ConceptQuizQuestion[]>([]);
     const currentQIndexRef = useRef(0);
     const baseQuestionsRef = useRef<ConceptQuizQuestion[]>([]);
+    const masteryStatsRef = useRef<{
+        correct: number;
+        total: number;
+        missed: { kavram: string; aciklama: string }[];
+    }>({ correct: 0, total: 0, missed: [] });
     const [error, setError] = useState<string | null>(null);
 
     useEffect(() => {
@@ -173,6 +179,7 @@ function KavramYarismaGame() {
         setScoreLeft(0);
         setScoreRight(0);
         setScoreSaved(false);
+        masteryStatsRef.current = { correct: 0, total: 0, missed: [] };
         setGameState('playing');
         resetTurn();
     }, []);
@@ -187,7 +194,17 @@ function KavramYarismaGame() {
         setShowNextButton(true);
         setScoreDelta('Süre Bitti');
 
-        setCorrectCard(questionsRef.current[currentQIndexRef.current]?.correctAnswer || null);
+        const timedOutQ = questionsRef.current[currentQIndexRef.current];
+        if (timedOutQ) {
+            masteryStatsRef.current.total += 1;
+            if (!masteryStatsRef.current.missed.some((m) => m.kavram === timedOutQ.correctAnswer)) {
+                masteryStatsRef.current.missed.push({
+                    kavram: timedOutQ.correctAnswer,
+                    aciklama: timedOutQ.definition,
+                });
+            }
+        }
+        setCorrectCard(timedOutQ?.correctAnswer || null);
     }, []);
 
     const resetTurn = useCallback(() => {
@@ -233,6 +250,10 @@ function KavramYarismaGame() {
 
         if (answer === currentQ.correctAnswer) {
             // --- DOĞRU CEVAP ---
+            if (side === 'single') {
+                masteryStatsRef.current.correct += 1;
+                masteryStatsRef.current.total += 1;
+            }
             if (timerRef.current) clearInterval(timerRef.current);
             stopSound('timer');
             playSound('correct');
@@ -264,6 +285,13 @@ function KavramYarismaGame() {
             setTimeout(() => document.getElementById(zoneId)?.classList.remove('shake'), 500);
             
             if (side === 'single') {
+                masteryStatsRef.current.total += 1;
+                if (!masteryStatsRef.current.missed.some((m) => m.kavram === currentQ.correctAnswer)) {
+                    masteryStatsRef.current.missed.push({
+                        kavram: currentQ.correctAnswer,
+                        aciklama: currentQ.definition,
+                    });
+                }
                 const penalty = 5; // Yanlış cevap cezası da düşürüldü (opsiyonel)
                 setScoreLeft(prev => Math.max(0, prev - penalty));
                 setScoreDelta(`-${penalty}`);
@@ -358,6 +386,25 @@ function KavramYarismaGame() {
 
             const result = await submitConceptQuizScoreAction(user.uid, totalScore, gameContext);
             if (result.success) {
+                const stats = masteryStatsRef.current;
+                try {
+                    await recordGameMasteryAction({
+                        userId: user.uid,
+                        gamePath: 'kavram-yarismasi',
+                        topicId: topicId || '',
+                        topicTitle: topicName,
+                        courseId: searchParams.get('courseId') || '',
+                        courseName: searchParams.get('courseName') || '',
+                        unitId: searchParams.get('unitId') || '',
+                        unitName: searchParams.get('unitName') || '',
+                        correctCount: stats.correct,
+                        totalCount: stats.total,
+                        score: totalScore,
+                        missedItems: stats.missed,
+                    });
+                } catch (masteryError) {
+                    console.warn('Ustalık kaydı uyarısı:', masteryError);
+                }
                 setScoreSaved(true);
                 toast({ title: 'Başarılı!', description: `${totalScore} puan profiline eklendi.` });
                 router.push(backUrl);

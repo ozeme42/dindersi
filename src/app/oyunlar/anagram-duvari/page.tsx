@@ -2,17 +2,20 @@
 
 import React, { Suspense } from 'react';
 import { OyunKurulum } from '@/components/oyun-kurulum';
+import { AuthGuard } from '@/components/auth-guard';
 import { Shuffle, Loader2 } from 'lucide-react';
 
 function AnagramDuvariPage() {
     return (
-        <OyunKurulum 
-            gameName="Anagram Duvarı"
-            gameIcon={Shuffle}
-            gamePath="anagram-duvari"
-            dataType="games"
-            isStatic={true}
-        />
+        <AuthGuard role={['teacher', 'superadmin']}>
+            <OyunKurulum 
+                gameName="Anagram Duvarı"
+                gameIcon={Shuffle}
+                gamePath="anagram-duvari"
+                dataType="games"
+                isStatic={true}
+            />
+        </AuthGuard>
     );
 }
 

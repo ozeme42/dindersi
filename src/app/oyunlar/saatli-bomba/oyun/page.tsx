@@ -9,6 +9,7 @@ import {
     Users, User, Crown, Award, Swords, HelpCircle
 } from 'lucide-react';
 import { getSaatliBombaQuestionsAction, submitSaatliBombaScoreAction, type BombQuestion } from '../actions';
+import { recordGameMasteryAction } from '@/app/student/ustalik/actions';
 import { WordwallShell } from '@/components/wordwall/wordwall-shell';
 import { GameEndScreen } from '@/components/game-end-screen';
 import { GameStartScreen, GameStatusScreen } from '@/components/game-start-screen';
@@ -217,6 +218,11 @@ function SaatliBombaContent() {
     const p1StatusRef = useRef<'idle' | 'defused' | 'exploded'>('idle');
     const p2StatusRef = useRef<'idle' | 'defused' | 'exploded'>('idle');
     const roundWinnerRef = useRef<'p1' | 'p2' | 'timeout' | null>(null);
+    const masteryStatsRef = useRef<{
+        correct: number;
+        total: number;
+        missed: { kavram: string; aciklama: string }[];
+    }>({ correct: 0, total: 0, missed: [] });
 
     // Oyunu Başlat
     const startGame = () => {
@@ -236,6 +242,7 @@ function SaatliBombaContent() {
         setCurrentIndex(0);
         setCutWireIndex(null);
         setTimeLeft(QUESTION_TIME_SECONDS);
+        masteryStatsRef.current = { correct: 0, total: 0, missed: [] };
         setIsScoreSaved(false);
         setIsSaving(false);
         isProcessingRef.current = false;
@@ -426,6 +433,8 @@ function SaatliBombaContent() {
             const earnedPoints = 10 + timeBonus + streakBonus;
 
             if (gameMode === 'solo') {
+                masteryStatsRef.current.correct += 1;
+                masteryStatsRef.current.total += 1;
                 scoreRef.current = scoreRef.current + earnedPoints;
                 setScore(scoreRef.current);
                 setStreak(prev => prev + 1);
@@ -457,6 +466,14 @@ function SaatliBombaContent() {
             setStreak(0);
 
             if (gameMode === 'solo') {
+                masteryStatsRef.current.total += 1;
+                const concept = String(currentQuestion.correctAnswer || currentQuestion.definition || '').trim();
+                if (concept && !masteryStatsRef.current.missed.some((m) => m.kavram === concept)) {
+                    masteryStatsRef.current.missed.push({
+                        kavram: concept,
+                        aciklama: currentQuestion.definition || '',
+                    });
+                }
                 const nextLives = Math.max(0, livesRef.current - 1);
                 livesRef.current = nextLives;
                 setLives(nextLives);
@@ -509,6 +526,25 @@ function SaatliBombaContent() {
         try {
             const res = await submitSaatliBombaScoreAction(user.uid, finalScore, gameContext);
             if (res.success) {
+                const stats = masteryStatsRef.current;
+                try {
+                    await recordGameMasteryAction({
+                        userId: user.uid,
+                        gamePath: 'saatli-bomba',
+                        topicId: topicId || '',
+                        topicTitle: topicName,
+                        courseId: courseId || '',
+                        courseName: courseName || '',
+                        unitId: unitId || '',
+                        unitName: searchParams.get('unitName') || '',
+                        correctCount: stats.correct,
+                        totalCount: stats.total,
+                        score: finalScore,
+                        missedItems: stats.missed,
+                    });
+                } catch (masteryError) {
+                    console.warn('Ustalık kaydı uyarısı:', masteryError);
+                }
                 setIsScoreSaved(true);
                 return true;
             } else if (res.error) {

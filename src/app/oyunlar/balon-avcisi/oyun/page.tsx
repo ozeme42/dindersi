@@ -12,6 +12,7 @@ import { GameStartScreen, GameStatusScreen } from '@/components/game-start-scree
 import { useAuth } from '@/context/auth-context';
 import { useToast } from '@/hooks/use-toast';
 import { getBalloonHunterDataAction, submitBalloonHunterScoreAction, type BalloonHunterQuestion } from '../actions';
+import { recordGameMasteryAction } from '@/app/student/ustalik/actions';
 import { playSound } from '@/lib/audio-service';
 import { cn } from '@/lib/utils';
 import { getGameBackUrl } from '@/lib/game-navigation';
@@ -268,6 +269,11 @@ function Game() {
     const balloonsRef = useRef<any[]>([]);
     const projectilesRef = useRef<any[]>([]);
     const isAdvancingLevelRef = useRef(false);
+    const masteryStatsRef = useRef<{
+        correct: number;
+        total: number;
+        missed: { kavram: string; aciklama: string }[];
+    }>({ correct: 0, total: 0, missed: [] });
     const gameAreaRef = useRef<HTMLDivElement>(null);
     const [dimensions, setDimensions] = useState({ width: 0, height: 0 });
     
@@ -354,6 +360,7 @@ function Game() {
         balloonsRef.current = [];
         projectilesRef.current = [];
         isAdvancingLevelRef.current = false;
+        masteryStatsRef.current = { correct: 0, total: 0, missed: [] };
         setEffects([]);
         setAngle(0);
         setGameState('playing');
@@ -443,6 +450,8 @@ function Game() {
     const handleCorrectHit = (x: number, y: number) => {
         if (isAdvancingLevelRef.current) return;
         isAdvancingLevelRef.current = true;
+        masteryStatsRef.current.correct += 1;
+        masteryStatsRef.current.total += 1;
         playSound('correct');
         setScore(s => s + 10);
         addEffect(x, y, "+10", "#22c55e");
@@ -464,6 +473,16 @@ function Game() {
 
     const handleWrongHit = (x: number, y: number) => {
         if (isAdvancingLevelRef.current) return;
+        const activeLevel = levels[levelIndexRef.current];
+        if (activeLevel) {
+            masteryStatsRef.current.total += 1;
+            if (!masteryStatsRef.current.missed.some((m) => m.kavram === activeLevel.a)) {
+                masteryStatsRef.current.missed.push({
+                    kavram: activeLevel.a,
+                    aciklama: activeLevel.q,
+                });
+            }
+        }
         playSound('incorrect');
         setLives(l => l - 1);
         addEffect(x, y, "-1 ❤️", "#ef4444");
@@ -511,8 +530,31 @@ function Game() {
         if (isSaving || isScoreSaved || !user || score <= 0) { router.push(backUrl); return; }
         setIsSaving(true);
         const result = await submitBalloonHunterScoreAction(user.uid, score, gameContext);
-        if (result.success) { setIsScoreSaved(true); toast({ title: "Başarılı!", description: "Puanınız kaydedildi." }); } 
-        else { toast({ title: "Hata", description: result.error, variant: "destructive" }); }
+        if (result.success) {
+            const stats = masteryStatsRef.current;
+            try {
+                await recordGameMasteryAction({
+                    userId: user.uid,
+                    gamePath: 'balon-avcisi',
+                    topicId: topicIdParam,
+                    topicTitle: topicName,
+                    courseId: searchParams.get('courseId') || '',
+                    courseName: searchParams.get('courseName') || '',
+                    unitId: unitIdParam,
+                    unitName: unitNameParam,
+                    correctCount: stats.correct,
+                    totalCount: stats.total,
+                    score,
+                    missedItems: stats.missed,
+                });
+            } catch (masteryError) {
+                console.warn('Ustalık kaydı uyarısı:', masteryError);
+            }
+            setIsScoreSaved(true);
+            toast({ title: "Başarılı!", description: "Puanınız kaydedildi." });
+        } else {
+            toast({ title: "Hata", description: result.error, variant: "destructive" });
+        }
         setIsSaving(false);
     };
 

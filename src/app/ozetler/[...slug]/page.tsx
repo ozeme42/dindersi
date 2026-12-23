@@ -21,6 +21,8 @@ import { SmartboardPresentationModal, type SmartboardSectionItem } from '@/compo
 import { NOTEBOOK_SHEET_CSS, NOTEBOOK_SHEET_JS, sanitizeExamWordsFromSummary } from '@/lib/notebook-sheet-template';
 import { useToast } from '@/hooks/use-toast';
 import { saveOzetContent } from '@/app/teacher/ozetler/actions';
+import { useAuth } from '@/context/auth-context';
+import { isGameVisibleForUser } from '@/lib/game-visibility';
 import { SummaryVisualEditorToolbar } from '@/components/summary-visual-editor-toolbar';
 import { StructuredSummaryViewer } from '@/components/structured-summary-viewer';
 import { parseStructuredSummary, serializeStructuredSummaryToHtml } from '@/lib/structured-summary';
@@ -56,6 +58,7 @@ const MagnificentLightBackground = () => (
 // OYUNLAR SEKME BİLEŞENİ (Ünite Bazlı)
 // =================================================================================================
 const GamesTab = ({ courseName, unitName, courseId, unitId }: any) => {
+    const { user } = useAuth();
     const vibrantGradientMap: Record<string, string> = {
         purple: "from-violet-600 via-purple-600 to-fuchsia-600 shadow-violet-500/40",
         amber: "from-amber-500 via-orange-500 to-red-500 shadow-amber-500/40",
@@ -96,9 +99,12 @@ const GamesTab = ({ courseName, unitName, courseId, unitId }: any) => {
         { href: '/oyunlar/fetih-oyunu', label: 'Fetih Oyunu', icon: Castle, color: 'emerald', badge: 'YENİ' },
     ];
 
+    const visibleActivityTypes = activityTypes.filter((activity) =>
+        isGameVisibleForUser(activity.href, user)
+    );
     const teamGameSlugs = ['kavram-yarismasi', 'kutu-ac', 'tornado', 'carkifelek', 'anagram-duvari', 'tirmanma-yarisi', 'fetih-oyunu'];
-    const teamGames = activityTypes.filter(a => teamGameSlugs.includes(a.href.split('/').pop() || ''));
-    const soloGames = activityTypes.filter(a => !teamGameSlugs.includes(a.href.split('/').pop() || ''));
+    const teamGames = visibleActivityTypes.filter(a => teamGameSlugs.includes(a.href.split('/').pop() || ''));
+    const soloGames = visibleActivityTypes.filter(a => !teamGameSlugs.includes(a.href.split('/').pop() || ''));
 
     const GameCard = ({ activity, isTeam = false }: { activity: any, isTeam?: boolean }) => {
         const Icon = activity.icon;

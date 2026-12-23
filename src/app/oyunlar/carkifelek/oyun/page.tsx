@@ -4,6 +4,7 @@ import { useState, useEffect, Suspense, useMemo, useRef } from 'react';
 import { useSearchParams, useRouter } from 'next/navigation';
 import { useAuth } from "@/context/auth-context";
 import { getCarkifelekQuestions, submitCarkifelekScoreAction } from '../actions';
+import { recordGameMasteryAction } from '@/app/student/ustalik/actions';
 import type { Question } from "@/lib/types";
 import { 
     Loader2, Trophy, Zap, CheckCircle2, X, Sparkles, Flame, Skull, Gift, 
@@ -769,6 +770,11 @@ function CarkifelekGameClient() {
     const [showConfetti, setShowConfetti] = useState(false);
     const [error, setError] = useState<string | null>(null);
     const timeoutsRef = useRef<ReturnType<typeof setTimeout>[]>([]);
+    const masteryStatsRef = useRef<{
+        correct: number;
+        total: number;
+        missed: { kavram: string; aciklama: string }[];
+    }>({ correct: 0, total: 0, missed: [] });
     const scheduleTimeout = (fn: () => void, ms: number) => {
         const t = setTimeout(fn, ms);
         timeoutsRef.current.push(t);
@@ -826,6 +832,18 @@ function CarkifelekGameClient() {
     }, [searchParams]);
 
     const handleTimeout = () => {
+        if (gameMode === 'single' && currentQuestion) {
+            masteryStatsRef.current.total += 1;
+            const concept = String(
+                currentQuestion.correctAnswer || currentQuestion.text || currentQuestion.question || ''
+            ).trim();
+            if (concept && !masteryStatsRef.current.missed.some((m) => m.kavram === concept)) {
+                masteryStatsRef.current.missed.push({
+                    kavram: concept,
+                    aciklama: currentQuestion.text || currentQuestion.question || '',
+                });
+            }
+        }
         playSound('incorrect');
         setFeedback('timeout');
         
@@ -882,6 +900,7 @@ function CarkifelekGameClient() {
         setCurrentTeamTurn(0);
         setScore(0);
         setSoloTurnCount(0);
+        masteryStatsRef.current = { correct: 0, total: 0, missed: [] };
         setIsScoreSaved(false);
         setGameState('idle');
     };
@@ -1042,6 +1061,10 @@ function CarkifelekGameClient() {
         const isCorrect = normOpt === normCorrect;
         
         if (isCorrect) {
+            if (gameMode === 'single') {
+                masteryStatsRef.current.correct += 1;
+                masteryStatsRef.current.total += 1;
+            }
             playSound('correct');
             setFeedback('correct');
             
@@ -1073,6 +1096,18 @@ function CarkifelekGameClient() {
                 confetti({ particleCount: 60, spread: 70, origin: { y: 0.7 } });
             } catch {}
         } else {
+            if (gameMode === 'single') {
+                masteryStatsRef.current.total += 1;
+                const concept = String(
+                    currentQuestion.correctAnswer || currentQuestion.text || currentQuestion.question || ''
+                ).trim();
+                if (concept && !masteryStatsRef.current.missed.some((m) => m.kavram === concept)) {
+                    masteryStatsRef.current.missed.push({
+                        kavram: concept,
+                        aciklama: currentQuestion.text || currentQuestion.question || '',
+                    });
+                }
+            }
             playSound('incorrect');
             setFeedback('wrong');
             
@@ -1106,6 +1141,25 @@ function CarkifelekGameClient() {
         const result = await submitCarkifelekScoreAction(user.uid, score, gameContext);
         if (result.success) {
             const awarded = result.awardedPoints ?? score;
+            const stats = masteryStatsRef.current;
+            try {
+                await recordGameMasteryAction({
+                    userId: user.uid,
+                    gamePath: 'carkifelek',
+                    topicId: topicIdParam,
+                    topicTitle: topicName,
+                    courseId: searchParams.get('courseId') || '',
+                    courseName: searchParams.get('courseName') || '',
+                    unitId: unitIdParam,
+                    unitName: unitNameParam,
+                    correctCount: stats.correct,
+                    totalCount: stats.total,
+                    score,
+                    missedItems: stats.missed,
+                });
+            } catch (masteryError) {
+                console.warn('Ustalık kaydı uyarısı:', masteryError);
+            }
             setIsScoreSaved(true);
             toast({ title: 'Tebrikler!', description: `${awarded} puan kazandın!` });
             router.push(backUrl);

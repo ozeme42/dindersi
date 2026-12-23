@@ -13,6 +13,7 @@ import { cn } from '@/lib/utils';
 import { useAuth } from '@/context/auth-context';
 import { getEvaluationStepTheme, type EvaluationThemeStyles } from '@/lib/presentation-themes';
 import { getGameFlowXP } from '@/lib/lesson-rewards';
+import { recordGameMasteryAction } from '@/app/student/ustalik/actions';
 import type { 
     VisualStep, IframeStep, HtmlSlideStep, PdfSlideStep, ActivityLinkStep, 
     FlashcardStep, AnagramFlashcardStep, TrueFalseListStep, ConceptMapStep, 
@@ -586,6 +587,7 @@ export function StepContent({
     isAutoReadEnabled = false
 }: any) {
     const authIsTeacher = useTeacherMode();
+    const { user } = useAuth();
     const isTeacher = typeof propIsTeacher === 'boolean' ? propIsTeacher : authIsTeacher;
     const isLight = presentationTheme === 'clean-light' || presentationTheme === 'sketchnote' || presentationTheme === 'editorial-gold' || presentationTheme === 'warm-paper' || presentationTheme === 'nordic-slate';
 
@@ -962,6 +964,24 @@ export function StepContent({
                         presentationTheme={presentationTheme}
                         onGameCompleted={(payload) => {
                             if (onStepCompleted) onStepCompleted(getGameFlowXP(payload?.score));
+                            if (user?.uid && user.role === 'student') {
+                                recordGameMasteryAction({
+                                    userId: user.uid,
+                                    gamePath: 'ders-oyunu',
+                                    topicId: topic?.id,
+                                    topicTitle: topic?.title,
+                                    courseId,
+                                    courseName: courseTitle,
+                                    unitId,
+                                    unitName: unitTitle,
+                                    correctCount: payload?.correctCount || 0,
+                                    totalCount: payload?.totalCount || 0,
+                                    score: payload?.score,
+                                    missedItems: payload?.missedItems,
+                                }).catch((masteryError) => {
+                                    console.warn('Ustalık kaydı uyarısı:', masteryError);
+                                });
+                            }
                         }}
                     />
                 );

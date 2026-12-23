@@ -19,6 +19,7 @@ import { WordwallShell, useWordwall } from '@/components/wordwall/wordwall-shell
 import { GameEndScreen } from '@/components/game-end-screen';
 import { GameStartScreen, GameStatusScreen } from '@/components/game-start-screen';
 import { isStudentGameUser } from '@/lib/game-role';
+import { AuthGuard } from '@/components/auth-guard';
 
 const KUTU_SAYISI = 30;
 const SORU_SAYISI = 15;
@@ -713,7 +714,9 @@ function TornadoGame() {
 export default function StudentTornadoOyunPage() {
     return (
         <Suspense fallback={<GameStatusScreen variant="loading" message="Tornado yükleniyor..." />}>
-            <TornadoGame/>
+            <AuthGuard role={['teacher', 'superadmin']}>
+                <TornadoGame/>
+            </AuthGuard>
         </Suspense>
     );
 }

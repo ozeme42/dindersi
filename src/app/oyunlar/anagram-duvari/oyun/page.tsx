@@ -16,6 +16,7 @@ import { getGameBackUrl } from "@/lib/game-navigation";
 import { isStudentGameUser } from "@/lib/game-role";
 import { useToast } from "@/hooks/use-toast";
 import { submitAtolyeGameScoreAction } from "@/app/oyunlar/actions/submit-atolye-score";
+import { AuthGuard } from "@/components/auth-guard";
 
 type AnagramCard = {
     id: string;
@@ -466,7 +467,9 @@ function AnagramWallComponent() {
 export default function AnagramGamePage() {
     return (
         <Suspense fallback={<GameStatusScreen variant="loading" message="Anagram Duvarı yükleniyor..." />}>
-            <AnagramWallComponent />
+            <AuthGuard role={['teacher', 'superadmin']}>
+                <AnagramWallComponent />
+            </AuthGuard>
         </Suspense>
     );
 }

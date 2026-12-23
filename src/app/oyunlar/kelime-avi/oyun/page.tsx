@@ -4,6 +4,7 @@ import { useState, useEffect, useCallback, Suspense, useRef } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { getKelimeAviAction, submitKelimeAviScoreAction } from '../actions';
+import { recordGameMasteryAction } from '@/app/student/ustalik/actions';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import {
@@ -107,7 +108,13 @@ function WordSearchGame() {
     fetchGameData();
   };
 
-  const saveScore = async (score: number, isAllWordsFound: boolean) => {
+  const saveScore = async (
+    score: number,
+    isAllWordsFound: boolean,
+    foundCount: number,
+    totalCount: number,
+    missedItems: { kavram: string; aciklama: string }[]
+  ) => {
     if (!user || isSaving || isScoreSaved) return;
     setIsSaving(true);
     try {
@@ -141,6 +148,24 @@ function WordSearchGame() {
           toast({ title: 'Hata', description: result.error, variant: 'destructive' });
           return false;
         }
+      }
+      try {
+        await recordGameMasteryAction({
+          userId: user.uid,
+          gamePath: 'kelime-avi',
+          topicId: topicId || searchParams.get('topicId') || '',
+          topicTitle: searchParams.get('topicName') || topicName,
+          courseId: searchParams.get('courseId') || '',
+          courseName: searchParams.get('courseName') || '',
+          unitId: searchParams.get('unitId') || '',
+          unitName: searchParams.get('unitName') || '',
+          correctCount: foundCount,
+          totalCount,
+          score,
+          missedItems,
+        });
+      } catch (masteryError) {
+        console.warn('Ustalık kaydı uyarısı:', masteryError);
       }
       setIsScoreSaved(true);
       return true;
@@ -276,7 +301,21 @@ function WordSearchGame() {
             <div className="fixed inset-0 z-50 overflow-y-auto">
               <GameEndScreen
                 score={score}
-                onSave={isStudent ? () => saveScore(score, isAllFound) : undefined}
+                onSave={
+                  isStudent
+                    ? () =>
+                        saveScore(
+                          score,
+                          isAllFound,
+                          Math.max(0, concepts.length - missedWords.length),
+                          concepts.length,
+                          missedWords.map((word) => ({
+                            kavram: word,
+                            aciklama: getDefinition(word) || '',
+                          }))
+                        )
+                    : undefined
+                }
                 isSaving={isSaving}
                 scoreSaved={isScoreSaved}
                 onRestart={onRestart}

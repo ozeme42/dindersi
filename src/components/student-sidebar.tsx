@@ -18,6 +18,7 @@ import {
     Zap,
     BarChart3,
     Gamepad2,
+    Layers,
 } from 'lucide-react';
 import { useAuth } from '@/context/auth-context';
 import { UserAvatar } from '@/components/user-avatar';
@@ -68,6 +69,8 @@ export function StudentSidebar() {
         { href: '/student', icon: Home, label: 'Ana Sayfa' },
         { href: '/student/soru-bankasi', icon: Map, label: 'Macera Haritası' },
         { href: '/student/gorevler', icon: Compass, label: 'Görev Yolculuğu' },
+        { href: '/student/ustalik', icon: Layers, label: 'Ustalık Merdiveni' },
+        { href: '/student/ustalik/harita', icon: Map, label: 'Ünite Haritası' },
         { href: '/elifba/macera', icon: Sparkles, label: 'Elifba Macerası' },
         { href: '/student/ders-notlari', icon: BookOpen, label: 'Ders Notları' },
         { href: '/student/gelisim', icon: BarChart3, label: 'Başarı Tablom' },
@@ -91,7 +94,13 @@ export function StudentSidebar() {
                     const isActive =
                         tab.href === '/student'
                             ? pathname === '/student'
-                            : pathname.startsWith(tab.href);
+                            : pathname.startsWith(tab.href) &&
+                              !items.some(
+                                  (other) =>
+                                      other.href !== tab.href &&
+                                      other.href.startsWith(`${tab.href}/`) &&
+                                      pathname.startsWith(other.href)
+                              );
                     const Icon = tab.icon;
 
                     return (

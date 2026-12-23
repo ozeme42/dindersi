@@ -1,12 +1,14 @@
 'use client';
 
 import { AtolyeGameView } from '@/components/games/atolye-game-view';
+import { AuthGuard } from '@/components/auth-guard';
 import { getFetihGameQuestions } from '../actions';
 import type { MiniGameQuestion } from '@/lib/types';
 
 export default function FetihOyunPage() {
   return (
-    <AtolyeGameView
+    <AuthGuard role={['teacher', 'superadmin']}>
+      <AtolyeGameView
       initialTemplate="fetih"
       gameTitle="Fetih Oyunu"
       gamePath="fetih-oyunu"
@@ -107,6 +109,7 @@ export default function FetihOyunPage() {
           topicTitle: topicName,
         };
       }}
-    />
+      />
+    </AuthGuard>
   );
 }

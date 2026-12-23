@@ -36,6 +36,7 @@ import {
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useAuth } from '@/context/auth-context';
+import { isGameVisibleForUser } from '@/lib/game-visibility';
 
 type ActivityCategory = 'test' | 'kavram';
 
@@ -302,6 +303,15 @@ export default function StudentActivitiesPage() {
   const [activeFilter, setActiveFilter] = useState<FilterTab>('all');
   const [recentHrefs, setRecentHrefs] = useState<string[]>([]);
 
+  const visibleActivityTypes = useMemo(
+    () => activityTypes.filter((act) => isGameVisibleForUser(act.href, user)),
+    [user]
+  );
+  const activityByHref = useMemo(
+    () => new Map(visibleActivityTypes.map((act) => [act.href, act])),
+    [visibleActivityTypes]
+  );
+
   const backUrl = user
     ? user.role === 'teacher' || user.role === 'superadmin'
       ? '/teacher'
@@ -348,7 +358,7 @@ export default function StudentActivitiesPage() {
 
   const filteredActivities = useMemo(() => {
     const q = searchQuery.toLocaleLowerCase('tr-TR').trim();
-    return activityTypes.filter((act) => {
+    return visibleActivityTypes.filter((act) => {
       if (q) {
         const matchLabel = act.label.toLocaleLowerCase('tr-TR').includes(q);
         const matchSub = act.sub.toLocaleLowerCase('tr-TR').includes(q);
@@ -360,25 +370,25 @@ export default function StudentActivitiesPage() {
       if (activeFilter === 'test') return act.category === 'test';
       return true;
     });
-  }, [searchQuery, activeFilter]);
+  }, [searchQuery, activeFilter, visibleActivityTypes]);
 
   const filterCounts = useMemo(
     () => ({
-      all: activityTypes.length,
-      kavram: activityTypes.filter((a) => a.category === 'kavram').length,
-      test: activityTypes.filter((a) => a.category === 'test').length,
-      new: activityTypes.filter((a) => a.badge === 'YENİ').length,
-      popular: activityTypes.filter((a) => a.badge === 'POPÜLER').length,
+      all: visibleActivityTypes.length,
+      kavram: visibleActivityTypes.filter((a) => a.category === 'kavram').length,
+      test: visibleActivityTypes.filter((a) => a.category === 'test').length,
+      new: visibleActivityTypes.filter((a) => a.badge === 'YENİ').length,
+      popular: visibleActivityTypes.filter((a) => a.badge === 'POPÜLER').length,
     }),
-    []
+    [visibleActivityTypes]
   );
 
   const recentActivities = useMemo(
     () =>
       recentHrefs
-        .map((href) => ACTIVITY_BY_HREF.get(href))
+        .map((href) => activityByHref.get(href))
         .filter((act): act is ActivityItem => Boolean(act)),
-    [recentHrefs]
+    [recentHrefs, activityByHref]
   );
 
   const isFiltering = Boolean(searchQuery.trim()) || activeFilter !== 'all';
@@ -456,7 +466,7 @@ export default function StudentActivitiesPage() {
           <div className="flex items-center gap-2 shrink-0">
             <span className="inline-flex items-center gap-1 bg-sky-50 border-2 border-sky-200/80 text-sky-700 text-xs font-black px-2.5 h-8 sm:h-9 rounded-xl tabular-nums">
               <Sparkles className="w-3.5 h-3.5 text-sky-500" />
-              <span>{activityTypes.length} Oyun</span>
+              <span>{visibleActivityTypes.length} Oyun</span>
             </span>
 
             {user?.role === 'student' && (

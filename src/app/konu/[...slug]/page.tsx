@@ -67,6 +67,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import Link from 'next/link';
 import type { YazilacaklarContent } from '@/lib/types';
 import { useAuth } from '@/context/auth-context';
+import { isGameVisibleForUser } from '@/lib/game-visibility';
 import { db } from '@/lib/firebase';
 import { doc, getDoc, getDocFromServer } from 'firebase/firestore';
 import { loadTopicNotesAndDefinitions } from '@/lib/topic-notes-loader';
@@ -592,6 +593,11 @@ const GamesTab = ({
     topicId: string;
     onSwitchToWordwall?: () => void;
 }) => {
+    const { user } = useAuth();
+    const visibleGames = useMemo(
+        () => TOPIC_GAMES.filter((game) => isGameVisibleForUser(game.href, user)),
+        [user]
+    );
     const [gameFilter, setGameFilter] = useState<'all' | 'team' | 'solo' | 'favorites' | 'ready'>('all');
     const [searchQuery, setSearchQuery] = useState('');
     const [favoriteHrefs, setFavoriteHrefs] = useState<string[]>([]);
@@ -628,7 +634,7 @@ const GamesTab = ({
                 return;
             }
             const next: Record<string, GameAvailability> = {};
-            for (const game of TOPIC_GAMES) {
+            for (const game of visibleGames) {
                 const result = evaluateGameAvailability(game.href, counts);
                 if (result) next[game.href] = result;
             }
@@ -645,15 +651,15 @@ const GamesTab = ({
             cancelled = true;
             window.removeEventListener(CURRICULUM_INVALIDATED_EVENT, handleInvalidated);
         };
-    }, [topicId]);
+    }, [topicId, visibleGames]);
 
     const favoriteSet = useMemo(() => new Set(favoriteHrefs), [favoriteHrefs]);
-    const gameByHref = useMemo(() => new Map(TOPIC_GAMES.map((game) => [game.href, game])), []);
+    const gameByHref = useMemo(() => new Map(visibleGames.map((game) => [game.href, game])), [visibleGames]);
 
     const readyGameCount = useMemo(() => {
         if (!availability) return 0;
-        return TOPIC_GAMES.filter((game) => availability[game.href]?.level === 'ready').length;
-    }, [availability]);
+        return visibleGames.filter((game) => availability[game.href]?.level === 'ready').length;
+    }, [availability, visibleGames]);
 
     const quickLaunchGames = useMemo(() => {
         const ordered = [...recentHrefs, ...favoriteHrefs]
@@ -673,7 +679,7 @@ const GamesTab = ({
     const normalizedQ = searchQuery.trim().toLocaleLowerCase('tr');
 
     const filteredGames = useMemo(() => {
-        const matches = TOPIC_GAMES.filter((g) => {
+        const matches = visibleGames.filter((g) => {
             const matchesType =
                 gameFilter === 'all' ||
                 (gameFilter === 'team' && g.isTeam) ||
@@ -697,7 +703,7 @@ const GamesTab = ({
             .map((game, index) => ({ game, index }))
             .sort((a, b) => rank(a.game) - rank(b.game) || a.index - b.index)
             .map((entry) => entry.game);
-    }, [gameFilter, normalizedQ, favoriteSet, availability]);
+    }, [gameFilter, normalizedQ, favoriteSet, availability, visibleGames]);
 
     const teamGames = useMemo(() => filteredGames.filter((g) => g.isTeam), [filteredGames]);
     const soloGames = useMemo(() => filteredGames.filter((g) => !g.isTeam), [filteredGames]);
@@ -842,9 +848,9 @@ const GamesTab = ({
     };
 
     const filterTabs: Array<{ key: typeof gameFilter; label: string }> = [
-        { key: 'all', label: `Tümü (${TOPIC_GAMES.length})` },
-        { key: 'team', label: `Takımlı (${TOPIC_GAMES.filter((g) => g.isTeam).length})` },
-        { key: 'solo', label: `Bireysel (${TOPIC_GAMES.filter((g) => !g.isTeam).length})` },
+        { key: 'all', label: `Tümü (${visibleGames.length})` },
+        { key: 'team', label: `Takımlı (${visibleGames.filter((g) => g.isTeam).length})` },
+        { key: 'solo', label: `Bireysel (${visibleGames.filter((g) => !g.isTeam).length})` },
         ...(availability ? [{ key: 'ready' as const, label: `Uygun (${readyGameCount})` }] : []),
         { key: 'favorites', label: `Favoriler (${favoriteHrefs.length})` },
     ];

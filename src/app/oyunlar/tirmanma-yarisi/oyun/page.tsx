@@ -11,6 +11,7 @@ import { getGameBackUrl, getTeacherActivitiesUrl } from "@/lib/game-navigation";
 import { WordwallShell, useWordwall } from "@/components/wordwall/wordwall-shell";
 import { GameEndScreen } from "@/components/game-end-screen";
 import { GameStartScreen, GameStatusScreen } from "@/components/game-start-screen";
+import { AuthGuard } from "@/components/auth-guard";
 
 // --- TİPLER ---
 export interface Question {
@@ -746,7 +747,9 @@ function ClimbingDuelGameContent() {
 export default function SmartboardClimbingDuelPage() {
     return (
         <Suspense fallback={<GameStatusScreen variant="loading" message="Tırmanma Yarışı yükleniyor..." />}>
-            <ClimbingDuelGameContent />
+            <AuthGuard role={['teacher', 'superadmin']}>
+                <ClimbingDuelGameContent />
+            </AuthGuard>
         </Suspense>
     );
 }
