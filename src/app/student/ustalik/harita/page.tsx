@@ -6,6 +6,7 @@ import {
     ArrowLeft,
     BookOpen,
     Brain,
+    ChevronDown,
     ChevronRight,
     Clock,
     Crown,
@@ -209,6 +210,7 @@ export default function UnitMapPage() {
     const [loadError, setLoadError] = useState<string | null>(null);
     const [selectedCourseId, setSelectedCourseId] = useState<string | null>(null);
     const [classLabel, setClassLabel] = useState('');
+    const [isGuideOpen, setIsGuideOpen] = useState(false);
 
     const loadMap = useCallback(
         async (showSpinner = true) => {
@@ -486,27 +488,51 @@ export default function UnitMapPage() {
                     className="relative overflow-hidden rounded-[26px] border-2 border-sky-200/80 bg-gradient-to-br from-sky-50/90 via-white to-violet-50/70 p-4 shadow-[0_18px_40px_-32px_rgba(14,165,233,0.55)] sm:p-5"
                 >
                     <div className="pointer-events-none absolute -right-12 -top-14 h-40 w-40 rounded-full bg-sky-200/50 blur-2xl" />
-                    <div className="relative flex items-start gap-3">
-                        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-sky-500 to-indigo-600 text-white shadow-md shadow-sky-500/25">
-                            <HelpCircle className="h-5 w-5" />
+                    <button
+                        type="button"
+                        onClick={() => setIsGuideOpen((prev) => !prev)}
+                        aria-expanded={isGuideOpen}
+                        aria-controls="unite-haritasi-rehberi"
+                        className="relative flex w-full cursor-pointer items-center justify-between gap-3 rounded-2xl text-left transition-all active:scale-[0.99]"
+                    >
+                        <div className="flex min-w-0 items-start gap-3">
+                            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-sky-500 to-indigo-600 text-white shadow-md shadow-sky-500/25">
+                                <HelpCircle className="h-5 w-5" />
+                            </span>
+                            <div className="min-w-0">
+                                <p className="text-[10px] font-black uppercase tracking-[0.16em] text-sky-600">
+                                    Kullanım Rehberi
+                                </p>
+                                <h2 className="mt-0.5 font-headline text-base font-black leading-tight text-slate-900 sm:text-lg">
+                                    Bu harita ne işe yarar, nasıl kullanılır?
+                                </h2>
+                                <p className="mt-1 text-[11px] font-semibold leading-snug text-slate-500">
+                                    {isGuideOpen
+                                        ? 'Rehberi kapatmak için dokun.'
+                                        : '4 adımlık kullanım rehberini görmek için dokun.'}
+                                </p>
+                            </div>
+                        </div>
+                        <span
+                            className={cn(
+                                'flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-sky-200 bg-white text-sky-600 shadow-sm transition-transform',
+                                isGuideOpen && 'rotate-180'
+                            )}
+                        >
+                            <ChevronDown className="h-4 w-4" />
                         </span>
-                        <div className="min-w-0">
-                            <p className="text-[10px] font-black uppercase tracking-[0.16em] text-sky-600">
-                                Kullanım Rehberi
-                            </p>
-                            <h2 className="mt-0.5 font-headline text-base font-black leading-tight text-slate-900 sm:text-lg">
-                                Bu harita ne işe yarar, nasıl kullanılır?
-                            </h2>
-                            <p className="mt-1.5 text-[11px] font-semibold leading-relaxed text-slate-600 sm:text-xs">
+                    </button>
+
+                    {isGuideOpen && (
+                        <div id="unite-haritasi-rehberi" className="relative">
+                            <p className="mt-3 text-[11px] font-semibold leading-relaxed text-slate-600 sm:text-xs">
                                 Ünite Haritası; derslerindeki tüm üniteleri ve konuları tek bakışta gösteren
                                 görsel bir ilerleme haritasıdır. Hangi konuda hangi ustalık basamağında
                                 olduğunu, hangi konularda tekrar bekleyen kavram bulunduğunu ve nereye
                                 çalışacağını gösterir. Ders anlatmaz; seni doğru konuya yönlendirir.
                             </p>
-                        </div>
-                    </div>
 
-                    <div className="relative mt-4 grid gap-2.5 sm:grid-cols-2">
+                            <div className="mt-4 grid gap-2.5 sm:grid-cols-2">
                         <div className="rounded-2xl border border-slate-200/80 bg-white/90 p-3 shadow-sm">
                             <div className="flex items-center gap-2">
                                 <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-sky-500 text-[11px] font-black text-white">
@@ -571,13 +597,15 @@ export default function UnitMapPage() {
                         </div>
                     </div>
 
-                    <div className="relative mt-3 rounded-2xl border border-amber-200/80 bg-amber-50/70 px-3 py-2.5">
-                        <p className="text-[11px] font-semibold leading-relaxed text-amber-900">
-                            <span className="font-black">İpucu:</span> Ustalık basamağı oyunlarda doğru
-                            cevap verdikçe yükselir (Tanıma → Anlama → Uygulama → Ustalık). Zamanla tekrar
-                            etmen gereken kavramlar turuncu saatle işaretlenir; onları ihmal etme.
-                        </p>
-                    </div>
+                            <div className="mt-3 rounded-2xl border border-amber-200/80 bg-amber-50/70 px-3 py-2.5">
+                                <p className="text-[11px] font-semibold leading-relaxed text-amber-900">
+                                    <span className="font-black">İpucu:</span> Ustalık basamağı oyunlarda doğru
+                                    cevap verdikçe yükselir (Tanıma → Anlama → Uygulama → Ustalık). Zamanla tekrar
+                                    etmen gereken kavramlar turuncu saatle işaretlenir; onları ihmal etme.
+                                </p>
+                            </div>
+                        </div>
+                    )}
                 </section>
 
                 {/* LEJANT */}
