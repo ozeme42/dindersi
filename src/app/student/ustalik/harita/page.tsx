@@ -374,8 +374,8 @@ export default function UnitMapPage() {
                 {/* Mobil Üst Başlık */}
                 <div className="flex items-center gap-3 md:hidden">
                     <Link
-                        href="/student/ustalik"
-                        aria-label="Ustalık Merdiveni'ne dön"
+                        href="/student"
+                        aria-label="Öğrenci paneline dön"
                         className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl border border-slate-200 bg-white text-slate-600 shadow-sm transition-colors hover:bg-slate-50"
                     >
                         <ArrowLeft className="h-5 w-5" />
@@ -388,13 +388,6 @@ export default function UnitMapPage() {
                             Ünite Haritası
                         </h1>
                     </div>
-                    <Link
-                        href="/student/ustalik"
-                        className="flex h-10 shrink-0 items-center gap-1.5 rounded-2xl border border-slate-200 bg-white px-3 text-xs font-extrabold text-slate-600 shadow-sm transition-colors hover:bg-slate-50"
-                    >
-                        <Layers className="h-4 w-4 text-violet-500" />
-                        Merdiven
-                    </Link>
                 </div>
 
                 {/* HERO */}

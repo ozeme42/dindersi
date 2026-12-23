@@ -109,18 +109,18 @@ const STUDENT_LEARNING_MENU: StudentMenuItem[] = [
         iconBg: 'from-violet-500 to-fuchsia-500',
     },
     {
+        href: '/student/harita',
+        label: 'Ünite Haritası',
+        sub: 'Görsel harita',
+        icon: Map,
+        iconBg: 'from-sky-500 to-indigo-600',
+    },
+    {
         href: '/student/ustalik',
         label: 'Ustalık',
         sub: 'Aralıklı tekrar',
         icon: Layers,
         iconBg: 'from-violet-600 to-fuchsia-500',
-    },
-    {
-        href: '/student/ustalik/harita',
-        label: 'Ünite Haritası',
-        sub: 'Görsel harita',
-        icon: Map,
-        iconBg: 'from-sky-500 to-indigo-600',
     },
     {
         href: '/student/deneme',
@@ -172,6 +172,7 @@ const STUDENT_PLAY_MENU: StudentMenuItem[] = [
 const MENU_ONLY_PATHS = [
     '/student/ders-notlari',
     '/student/gorevler',
+    '/student/harita',
     '/student/ustalik',
     '/student/deneme',
     '/student/gelisim',

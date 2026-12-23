@@ -7,6 +7,7 @@ import { usePathname, useRouter } from 'next/navigation';
 import {
     Home,
     Map,
+    MapPin,
     Compass,
     Trophy,
     ShoppingCart,
@@ -68,9 +69,9 @@ export function StudentSidebar() {
     const learningTabs: NavItem[] = [
         { href: '/student', icon: Home, label: 'Ana Sayfa' },
         { href: '/student/soru-bankasi', icon: Map, label: 'Macera Haritası' },
+        { href: '/student/harita', icon: MapPin, label: 'Ünite Haritası' },
         { href: '/student/gorevler', icon: Compass, label: 'Görev Yolculuğu' },
         { href: '/student/ustalik', icon: Layers, label: 'Ustalık Merdiveni' },
-        { href: '/student/ustalik/harita', icon: Map, label: 'Ünite Haritası' },
         { href: '/elifba/macera', icon: Sparkles, label: 'Elifba Macerası' },
         { href: '/student/ders-notlari', icon: BookOpen, label: 'Ders Notları' },
         { href: '/student/gelisim', icon: BarChart3, label: 'Başarı Tablom' },

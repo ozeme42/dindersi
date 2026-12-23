@@ -17,7 +17,6 @@ import {
     Layers,
     Lightbulb,
     Loader2,
-    Map as MapIcon,
     RefreshCw,
     RotateCcw,
     Sparkles,
@@ -418,39 +417,6 @@ export default function MasteryPage() {
                             );
                         })}
                     </div>
-                </section>
-
-                {/* ÜNİTE HARİTASI */}
-                <section>
-                    <Link
-                        href="/student/ustalik/harita"
-                        className="group relative flex flex-col gap-3 overflow-hidden rounded-[26px] bg-gradient-to-r from-sky-600 via-indigo-600 to-violet-600 p-4 text-white shadow-[0_24px_55px_-34px_rgba(79,70,229,0.7)] transition-all hover:brightness-105 sm:flex-row sm:items-center sm:justify-between sm:p-5"
-                    >
-                        <div className="pointer-events-none absolute -right-10 -top-12 h-40 w-40 rounded-full bg-white/15 blur-2xl" />
-                        <div className="pointer-events-none absolute -bottom-14 left-1/4 h-36 w-36 rounded-full bg-fuchsia-300/20 blur-2xl" />
-                        <div className="relative flex items-start gap-3">
-                            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border border-white/20 bg-white/15 text-white shadow-inner backdrop-blur">
-                                <MapIcon className="h-5 w-5" />
-                            </span>
-                            <div className="min-w-0">
-                                <p className="flex items-center gap-1.5 text-[10px] font-black uppercase tracking-[0.18em] text-sky-100/80">
-                                    <Sparkles className="h-3.5 w-3.5 text-amber-300" />
-                                    Görsel Öğrenme Haritası
-                                </p>
-                                <h2 className="mt-1 font-headline text-base font-black leading-tight sm:text-lg">
-                                    Ünite Haritası
-                                </h2>
-                                <p className="mt-1 max-w-xl text-[11px] font-semibold leading-snug text-sky-50/80 sm:text-xs">
-                                    Derslerindeki tüm ünite ve konuları harita üzerinde gör; hangi konuda hangi
-                                    basamakta olduğunu ve tekrar bekleyen kavramları tek bakışta takip et.
-                                </p>
-                            </div>
-                        </div>
-                        <span className="relative inline-flex h-10 shrink-0 items-center justify-center gap-1.5 self-start rounded-2xl bg-white px-4 text-xs font-black text-indigo-700 shadow-sm transition-transform group-hover:translate-x-0.5 sm:self-center">
-                            Haritayı Aç
-                            <ChevronRight className="h-4 w-4" />
-                        </span>
-                    </Link>
                 </section>
 
                 {/* BUGÜNÜN TEKRARI */}

@@ -70,6 +70,8 @@ export function StageLauncherModal({
         ? 'reinforce'
         : 'learn';
 
+    const nextStage = ADVENTURE_STAGES.find(s => s.id === stage.id + 1);
+
     const difficultyMeta = {
         kolay: { label: 'Kolay Başlangıç', cls: 'bg-emerald-100 text-emerald-800 border-emerald-300' },
         orta: { label: 'Orta Seviye', cls: 'bg-sky-100 text-sky-800 border-sky-300' },
@@ -111,6 +113,52 @@ export function StageLauncherModal({
                         </div>
                     )}
                 </div>
+
+                {/* Kazanılacak Ödül + Geçiş Şartı */}
+                <div className="grid grid-cols-2 gap-2 sm:gap-2.5 mb-3 sm:mb-4">
+                    <div className="rounded-2xl border-2 border-amber-200 bg-amber-50/80 p-2.5 sm:p-3 text-left">
+                        <p className="text-[9px] sm:text-[10px] font-black uppercase tracking-wider text-amber-700/80">
+                            🎁 Kazanılacak Ödül
+                        </p>
+                        <div className="mt-1.5 flex items-center gap-2">
+                            <span className="text-xl sm:text-2xl leading-none shrink-0" aria-hidden>
+                                {stage.badgeIcon}
+                            </span>
+                            <span className="text-[11px] sm:text-xs font-black text-amber-950 leading-tight">
+                                {stage.badgeName}
+                            </span>
+                        </div>
+                    </div>
+                    <div className="rounded-2xl border-2 border-sky-200 bg-sky-50/80 p-2.5 sm:p-3 text-left">
+                        <p className="text-[9px] sm:text-[10px] font-black uppercase tracking-wider text-sky-700/80">
+                            🏁 Geçiş Şartı
+                        </p>
+                        <p className="mt-1.5 text-[11px] sm:text-xs font-black text-sky-950 leading-tight">
+                            Sınavda en az %{stage.passingScorePercent}
+                        </p>
+                        <p className="mt-0.5 text-[9px] sm:text-[10px] font-bold text-sky-700/80">
+                            {totalRounds} tur • 3 faz
+                        </p>
+                    </div>
+                </div>
+
+                {/* Sonraki Adım Ödül Önizlemesi */}
+                {nextStage && (
+                    <div className="mb-3 sm:mb-4 flex items-center justify-between gap-2 rounded-2xl border border-violet-200 bg-violet-50/70 px-3 py-2 text-left">
+                        <div className="min-w-0">
+                            <p className="text-[9px] sm:text-[10px] font-black uppercase tracking-wider text-violet-600/80">
+                                Sonraki Adım Ödülü
+                            </p>
+                            <p className="text-[11px] sm:text-xs font-black text-violet-950 leading-tight">
+                                Adım {nextStage.id}: {nextStage.shortTitle}
+                            </p>
+                        </div>
+                        <span className="inline-flex shrink-0 items-center gap-1 rounded-full border border-violet-200 bg-white px-2 py-1 text-[10px] sm:text-[11px] font-black text-violet-800">
+                            <span aria-hidden>{nextStage.badgeIcon}</span>
+                            <span>{nextStage.badgeName}</span>
+                        </span>
+                    </div>
+                )}
 
                 {/* Çok Turlu Adım İse Mini Turlar Grid'i */}
                 {totalRounds > 1 && (
@@ -228,7 +276,9 @@ export function StageLauncherModal({
                                 2. Pekiştirme Mini Oyunları
                             </div>
                             <div className="text-[10px] sm:text-xs font-bold text-slate-500 leading-snug mt-0.5">
-                                Eşleştirme, Doğru/Yanlış ve Sesli Av oyunlarıyla kalıcı öğren
+                                {allRoundsCompleted || progress.learnDone || isFree
+                                    ? 'Eşleştirme, Doğru/Yanlış ve Sesli Av oyunlarıyla kalıcı öğren'
+                                    : `Önce 1. Fazdaki turları tamamla (${completedRounds.length}/${totalRounds}).`}
                             </div>
                         </div>
                         {(allRoundsCompleted || progress.learnDone || isFree) && (
@@ -273,7 +323,9 @@ export function StageLauncherModal({
                                 3. Ustalık Sınavı (%{stage.passingScorePercent} Geçiş)
                             </div>
                             <div className="text-[10px] sm:text-xs font-bold text-slate-500 leading-snug mt-0.5">
-                                Tüm adımı test et, yıldızları topla ve sonraki adımı aç!
+                                {allRoundsCompleted || isFree
+                                    ? 'Tüm adımı test et, yıldızları topla ve sonraki adımı aç!'
+                                    : `Önce 1. ve 2. fazı tamamla. Geçiş barajı: %${stage.passingScorePercent}.`}
                             </div>
                         </div>
                         {(allRoundsCompleted || isFree) && (

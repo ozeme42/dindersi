@@ -9,6 +9,7 @@ import {
     Target,
     Sparkles,
     Map,
+    MapPin,
     Compass,
     LogOut,
     ChevronRight,
@@ -572,6 +573,17 @@ function PageContent() {
             badge: null as string | null,
         },
         {
+            href: '/student/harita',
+            icon: MapPin,
+            title: 'Ünite Haritası',
+            sub: 'Ders ve konuları haritada gör',
+            iconCls:
+                'bg-gradient-to-br from-sky-500 to-cyan-500 shadow-[0_12px_24px_-12px_rgba(14,165,233,0.9)]',
+            glowCls: 'bg-sky-200/60',
+            cardCls: 'border-sky-100/90 from-sky-50 via-white to-cyan-50',
+            badge: null as string | null,
+        },
+        {
             href: '/student/gorevler',
             icon: Compass,
             title: 'Görev Yolculuğu',
@@ -850,8 +862,8 @@ function PageContent() {
                         </span>
                     </div>
 
-                    <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
-                        {quickActions.map((action) => {
+                    <div className="grid grid-cols-2 gap-3 lg:grid-cols-5">
+                        {quickActions.map((action, index) => {
                             const ActionIcon = action.icon;
                             return (
                                 <Link
@@ -859,7 +871,8 @@ function PageContent() {
                                     href={action.href}
                                     className={cn(
                                         'group relative overflow-hidden rounded-[26px] border bg-gradient-to-br p-4 shadow-[0_20px_45px_-30px_rgba(15,23,42,0.35)] ring-1 ring-slate-900/[0.02] backdrop-blur-xl transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_26px_50px_-28px_rgba(15,23,42,0.4)]',
-                                        action.cardCls
+                                        action.cardCls,
+                                        index === quickActions.length - 1 && 'col-span-2 lg:col-span-1'
                                     )}
                                 >
                                     <div
@@ -1093,14 +1106,6 @@ function PageContent() {
                                         : 'Merdivene Git'}
                                 </span>
                                 <ChevronRight className="h-4 w-4 shrink-0" />
-                            </Link>
-                            <Link
-                                href="/student/ustalik/harita"
-                                className="inline-flex h-11 shrink-0 items-center justify-center gap-1.5 rounded-2xl border border-white/15 bg-white/10 px-3.5 text-xs font-extrabold text-white backdrop-blur transition-colors hover:bg-white/15 active:scale-[0.98] sm:px-4"
-                            >
-                                <Map className="h-4 w-4" />
-                                <span className="hidden sm:inline">Ünite Haritası</span>
-                                <span className="sm:hidden">Harita</span>
                             </Link>
                         </div>
                     </div>
