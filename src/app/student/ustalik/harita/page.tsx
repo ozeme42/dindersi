@@ -11,6 +11,7 @@ import {
     Crown,
     Eye,
     Flag,
+    HelpCircle,
     Layers,
     Loader2,
     Map as MapIcon,
@@ -479,6 +480,106 @@ export default function UnitMapPage() {
                     </div>
                 </section>
 
+                {/* KULLANIM REHBERİ */}
+                <section
+                    id="nasil-kullanilir"
+                    className="relative overflow-hidden rounded-[26px] border-2 border-sky-200/80 bg-gradient-to-br from-sky-50/90 via-white to-violet-50/70 p-4 shadow-[0_18px_40px_-32px_rgba(14,165,233,0.55)] sm:p-5"
+                >
+                    <div className="pointer-events-none absolute -right-12 -top-14 h-40 w-40 rounded-full bg-sky-200/50 blur-2xl" />
+                    <div className="relative flex items-start gap-3">
+                        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-sky-500 to-indigo-600 text-white shadow-md shadow-sky-500/25">
+                            <HelpCircle className="h-5 w-5" />
+                        </span>
+                        <div className="min-w-0">
+                            <p className="text-[10px] font-black uppercase tracking-[0.16em] text-sky-600">
+                                Kullanım Rehberi
+                            </p>
+                            <h2 className="mt-0.5 font-headline text-base font-black leading-tight text-slate-900 sm:text-lg">
+                                Bu harita ne işe yarar, nasıl kullanılır?
+                            </h2>
+                            <p className="mt-1.5 text-[11px] font-semibold leading-relaxed text-slate-600 sm:text-xs">
+                                Ünite Haritası; derslerindeki tüm üniteleri ve konuları tek bakışta gösteren
+                                görsel bir ilerleme haritasıdır. Hangi konuda hangi ustalık basamağında
+                                olduğunu, hangi konularda tekrar bekleyen kavram bulunduğunu ve nereye
+                                çalışacağını gösterir. Ders anlatmaz; seni doğru konuya yönlendirir.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div className="relative mt-4 grid gap-2.5 sm:grid-cols-2">
+                        <div className="rounded-2xl border border-slate-200/80 bg-white/90 p-3 shadow-sm">
+                            <div className="flex items-center gap-2">
+                                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-sky-500 text-[11px] font-black text-white">
+                                    1
+                                </span>
+                                <h3 className="text-xs font-black text-slate-900 sm:text-[13px]">
+                                    Dersini seç
+                                </h3>
+                            </div>
+                            <p className="mt-1.5 text-[11px] font-semibold leading-relaxed text-slate-500">
+                                Üstteki ders sekmelerinden çalışmak istediğin dersi seç. Sekmenin yanındaki
+                                sayı (ör. 2/5), o derste ustalaştığın konu sayısını gösterir.
+                            </p>
+                        </div>
+
+                        <div className="rounded-2xl border border-slate-200/80 bg-white/90 p-3 shadow-sm">
+                            <div className="flex items-center gap-2">
+                                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-indigo-500 text-[11px] font-black text-white">
+                                    2
+                                </span>
+                                <h3 className="text-xs font-black text-slate-900 sm:text-[13px]">
+                                    Renkleri oku
+                                </h3>
+                            </div>
+                            <p className="mt-1.5 text-[11px] font-semibold leading-relaxed text-slate-500">
+                                Konu düğümünün rengi ve üzerindeki simge, o konudaki ustalık basamağını
+                                gösterir: Başlanmadı, Tanıma, Anlama, Uygulama ve Ustalık. Ders kartındaki
+                                yüzde, dersin genel ustalık oranıdır.
+                            </p>
+                        </div>
+
+                        <div className="rounded-2xl border border-slate-200/80 bg-white/90 p-3 shadow-sm">
+                            <div className="flex items-center gap-2">
+                                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-emerald-500 text-[11px] font-black text-white">
+                                    3
+                                </span>
+                                <h3 className="text-xs font-black text-slate-900 sm:text-[13px]">
+                                    Konuya dokun
+                                </h3>
+                            </div>
+                            <p className="mt-1.5 text-[11px] font-semibold leading-relaxed text-slate-500">
+                                Bir konuya tıkladığında doğrudan o konunun ders sayfası açılır; öğren,
+                                oyun oyna ve pratik yap. Konu altındaki doğruluk yüzdesi ve oyun sayısı,
+                                o konudaki performansını özetler.
+                            </p>
+                        </div>
+
+                        <div className="rounded-2xl border border-slate-200/80 bg-white/90 p-3 shadow-sm">
+                            <div className="flex items-center gap-2">
+                                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-amber-500 text-[11px] font-black text-white">
+                                    4
+                                </span>
+                                <h3 className="text-xs font-black text-slate-900 sm:text-[13px]">
+                                    Tekrarları takip et
+                                </h3>
+                            </div>
+                            <p className="mt-1.5 text-[11px] font-semibold leading-relaxed text-slate-500">
+                                Turuncu saat simgesi, o konuda tekrar bekleyen kavram olduğunu gösterir.
+                                Tekrar kartına veya Ustalık Merdiveni&apos;ne giderek tekrar yap;
+                                &quot;Yenile&quot; ile haritayı güncelle.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div className="relative mt-3 rounded-2xl border border-amber-200/80 bg-amber-50/70 px-3 py-2.5">
+                        <p className="text-[11px] font-semibold leading-relaxed text-amber-900">
+                            <span className="font-black">İpucu:</span> Ustalık basamağı oyunlarda doğru
+                            cevap verdikçe yükselir (Tanıma → Anlama → Uygulama → Ustalık). Zamanla tekrar
+                            etmen gereken kavramlar turuncu saatle işaretlenir; onları ihmal etme.
+                        </p>
+                    </div>
+                </section>
+
                 {/* LEJANT */}
                 <section className="rounded-[24px] border border-slate-200/80 bg-white/85 p-3.5 shadow-[0_16px_36px_-32px_rgba(15,23,42,0.45)] backdrop-blur-sm sm:p-4">
                     <div className="flex flex-wrap items-center justify-between gap-3">
@@ -518,7 +619,7 @@ export default function UnitMapPage() {
                     </div>
                     <p className="mt-2 text-[11px] font-semibold leading-snug text-slate-500">
                         Renkler konunun ustalık basamağını gösterir. Turuncu saat simgesi, o konuda tekrar
-                        bekleyen kavram olduğunu belirtir. Bir konuya tıklayarak derse gidebilirsin.
+                        bekleyen kavram olduğunu belirtir. Konuya tıklayarak doğrudan derse gidebilirsin.
                     </p>
                 </section>
 
