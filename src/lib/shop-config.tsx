@@ -6,31 +6,39 @@ import {
   type BadgeFrameTheme,
 } from '@/components/icons/premium/premium-badge-frame';
 import {
-  PremiumAhlakBadge,
   PremiumCamiBadge,
-  PremiumCennetKapisiBadge,
-  PremiumDuaBadge,
   PremiumFanusBadge,
   PremiumGulBadge,
-  PremiumHilalBadge,
-  PremiumKabeBadge,
-  PremiumKandilBadge,
   PremiumKubbetusSahraBadge,
   PremiumMescidAksaBadge,
   PremiumMescidNebeviBadge,
   PremiumMihrabBadge,
   PremiumMushafBadge,
-  PremiumOliveBadge,
-  PremiumQuranBadge,
-  PremiumRamazanDavuluBadge,
-  PremiumSadakaBadge,
   PremiumSeccadeBadge,
-  PremiumSeljukBadge,
-  PremiumTesbihBadge,
-  PremiumTugraBadge,
-  PremiumZekatAltiniBadge,
   PremiumZemzemBadge,
 } from '@/components/icons/premium/islamic-photo-badges';
+import {
+  PremiumKabeBadge as PremiumKabeIllusBadge,
+  PremiumHilalBadge as PremiumHilalIllusBadge,
+  PremiumTesbihBadge as PremiumTesbihIllusBadge,
+  PremiumQuranBadge as PremiumQuranIllusBadge,
+} from '@/components/icons/premium/islamic-badges-1';
+import {
+  PremiumSeljukBadge as PremiumSeljukIllusBadge,
+  PremiumKandilBadge as PremiumKandilIllusBadge,
+  PremiumOliveBadge as PremiumOliveIllusBadge,
+  PremiumAhlakBadge as PremiumAhlakIllusBadge,
+} from '@/components/icons/premium/islamic-badges-2';
+import {
+  PremiumSadakaBadge as PremiumSadakaIllusBadge,
+  PremiumRamazanDavuluBadge as PremiumRamazanDavuluIllusBadge,
+  PremiumZekatAltiniBadge as PremiumZekatAltiniIllusBadge,
+  PremiumCennetKapisiBadge as PremiumCennetKapisiIllusBadge,
+} from '@/components/icons/premium/extra-badges-islamic';
+import {
+  PremiumDuaBadge as PremiumDuaIllusBadge,
+  PremiumTugraBadge as PremiumTugraIllusBadge,
+} from '@/components/icons/premium/extra-badges-islamic-3';
 import {
   PremiumChampionRingBadge,
   PremiumGoldenWhistleBadge,
@@ -154,31 +162,31 @@ const makeLetter = (letter: string, accent: string, bg: string): ComponentType<a
 };
 
 const BADGE_COMPONENTS: Record<string, ComponentType<any>> = {
-  // İslami & Manevi (Gerçek Fotoğraf & Tarihi Eser Görselleri)
-  kabe: framed(PremiumKabeBadge, 'gold'),
+  // İslami & Manevi (İllüstrasyon + Beğenilen Gerçek Fotoğraflar)
+  kabe: framed(PremiumKabeIllusBadge, 'gold'),
   cami: framed(PremiumCamiBadge, 'gold'),
-  hilal: framed(PremiumHilalBadge, 'gold'),
-  tesbih: framed(PremiumTesbihBadge, 'gold'),
-  quran_light: framed(PremiumQuranBadge, 'gold'),
+  hilal: framed(PremiumHilalIllusBadge, 'gold'),
+  tesbih: framed(PremiumTesbihIllusBadge, 'gold'),
+  quran_light: framed(PremiumQuranIllusBadge, 'gold'),
   ramadan_lantern: framed(PremiumFanusBadge, 'gold'),
-  seljuk_star: framed(PremiumSeljukBadge, 'gold'),
-  sun_aura: framed(PremiumKandilBadge, 'gold'),
-  leaf: framed(PremiumOliveBadge, 'gold'),
-  crescent_star: framed(PremiumAhlakBadge, 'gold'),
+  seljuk_star: framed(PremiumSeljukIllusBadge, 'gold'),
+  sun_aura: framed(PremiumKandilIllusBadge, 'gold'),
+  leaf: framed(PremiumOliveIllusBadge, 'gold'),
+  crescent_star: framed(PremiumAhlakIllusBadge, 'gold'),
   mescid_nebevi: framed(PremiumMescidNebeviBadge, 'gold'),
   mushaf: framed(PremiumMushafBadge, 'gold'),
-  sadaka: framed(PremiumSadakaBadge, 'gold'),
-  ramazan_davulu: framed(PremiumRamazanDavuluBadge, 'gold'),
-  zekat_altini: framed(PremiumZekatAltiniBadge, 'gold'),
-  cennet_kapisi: framed(PremiumCennetKapisiBadge, 'gold'),
+  sadaka: framed(PremiumSadakaIllusBadge, 'gold'),
+  ramazan_davulu: framed(PremiumRamazanDavuluIllusBadge, 'gold'),
+  zekat_altini: framed(PremiumZekatAltiniIllusBadge, 'gold'),
+  cennet_kapisi: framed(PremiumCennetKapisiIllusBadge, 'gold'),
   kubbetus_sahra: framed(PremiumKubbetusSahraBadge, 'gold'),
   mescid_aksa: framed(PremiumMescidAksaBadge, 'gold'),
   mihrap: framed(PremiumMihrabBadge, 'gold'),
   seccade: framed(PremiumSeccadeBadge, 'gold'),
   zemzem: framed(PremiumZemzemBadge, 'gold'),
   gul: framed(PremiumGulBadge, 'gold'),
-  dua: framed(PremiumDuaBadge, 'gold'),
-  tugra: framed(PremiumTugraBadge, 'gold'),
+  dua: framed(PremiumDuaIllusBadge, 'gold'),
+  tugra: framed(PremiumTugraIllusBadge, 'gold'),
 
   // Spor & Taraftar (3D Kulüp Armaları & Topları)
   fb: PremiumFbBadge,
