@@ -2,54 +2,54 @@
   {
     "thoughtStarter": "Peygamberimizin (s.a.v.) müjdelediği gibi iftar vaktinde yapılan duaların geri çevrilmeme sebebi sizce ne olabilir? Arkadaşlarınızla düşüncelerinizi paylaşın.",
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
-    "isPublished": true,
+    "tag": "Merak & Düşünce Sorusu",
     "question": "Bütün gün sabırla aç ve susuz kaldıktan sonra, tam ezan okunurken Allah'a şükretmek ve dua etmek sizde nasıl bir duygu uyandırır?",
-    "type": "hookQuestion",
-    "tag": "Merak & Düşünce Sorusu"
+    "isPublished": true,
+    "type": "hookQuestion"
   },
   {
-    "title": "🎯 Öğrenme Hedefleri",
-    "type": "objectiveList",
-    "isPublished": true,
     "items": [
       "İftar duasının okunuşunu ve Türkçe anlamını doğru şekilde açıklayabileceksiniz.",
       "Oruç açarken dua etmenin Hz. Peygamber'in sünneti olduğunu ve manevi önemini kavrayabileceksiniz.",
       "İftar duasındaki inanç, tevekkül ve şükür ifadelerini günlük ibadet bilincinizle ilişkilendirebileceksiniz."
-    ]
+    ],
+    "title": "🎯 Öğrenme Hedefleri",
+    "isPublished": true,
+    "type": "objectiveList"
   },
   {
     "items": [
       {
-        "definition": "",
-        "concept": "Şükretmek"
+        "concept": "Şükretmek",
+        "definition": ""
       },
       {
         "concept": "Güven",
         "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Ramazan"
+        "concept": "Ramazan",
+        "definition": ""
       },
       {
-        "definition": "",
-        "concept": "İftar Duası"
+        "concept": "İftar Duası",
+        "definition": ""
       },
       {
         "definition": "",
         "concept": "Sünnet"
       },
       {
+        "concept": "Oruç",
+        "definition": ""
+      },
+      {
         "definition": "",
-        "concept": "Oruç"
+        "concept": "İbadet"
       },
       {
-        "concept": "İbadet",
-        "definition": ""
-      },
-      {
-        "concept": "Rızık",
-        "definition": ""
+        "definition": "",
+        "concept": "Rızık"
       }
     ],
     "title": "Anahtar Kavramlar",
@@ -58,109 +58,120 @@
   {
     "isPublished": true,
     "type": "activityLink",
-    "topicId": "5kqDLUxuero8jzCSE6Ao",
-    "title": "🎮 Kelime Avı Etkinliği",
-    "activityType": "/oyunlar/kelime-avi/oyun",
-    "unitId": "HaG39Z2i3AIE1XQznLZw",
     "activityLabel": "Kelime Avı",
-    "courseId": "r5TWTCIlp018sP37lPL3"
+    "unitId": "HaG39Z2i3AIE1XQznLZw",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "topicId": "5kqDLUxuero8jzCSE6Ao",
+    "title": "🎮 Kelime Avı Etkinliği"
   },
   {
     "type": "pdfSlide",
-    "pdfUrl": "https://drive.google.com/file/d/1PrxNPUzJb3rS1I4Z9wWbSrsZP1EkqLSi/view?usp=sharing",
-    "title": "PDF / Sunu Slaytı"
+    "title": "📓 NotebookLM Sunum: İftar Duası",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-2-4-iftar-duasi.pdf",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "PDF / Sunu Slaytı",
+    "pdfUrl": "https://drive.google.com/file/d/1PrxNPUzJb3rS1I4Z9wWbSrsZP1EkqLSi/view?usp=sharing"
   },
   {
     "type": "sentenceScramble",
-    "correctSentence": "Allah’ım! Senin rızan için oruç tuttum, sana inandım, sana güvendim. Senin rızkınla orucumu açtım.",
-    "isPublished": true,
     "title": "Cümle Düzeltme",
-    "scrambledSentence": "sana Allah’ım! Senin Senin sana rızan inandım, için rızkınla orucumu güvendim. açtım. oruç tuttum,"
+    "correctSentence": "Allah’ım! Senin rızan için oruç tuttum, sana inandım, sana güvendim. Senin rızkınla orucumu açtım.",
+    "scrambledSentence": "sana Allah’ım! Senin Senin sana rızan inandım, için rızkınla orucumu güvendim. açtım. oruç tuttum,",
+    "isPublished": true
   },
   {
     "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
     "items": [
       {
-        "number": 1,
-        "title": "İftar Duasının Anlamı ve Önemi"
+        "title": "İftar Duasının Anlamı ve Önemi",
+        "number": 1
       },
       {
-        "number": 2,
-        "title": "İftar Duasının İçeriği ve Mesajı"
+        "title": "İftar Duasının İçeriği ve Mesajı",
+        "number": 2
       },
       {
-        "number": 3,
-        "title": "İftar Duasının Okunuşu ve Türkçe Anlamı"
+        "title": "İftar Duasının Okunuşu ve Türkçe Anlamı",
+        "number": 3
       }
     ],
-    "isPublished": true,
+    "type": "topicOutline",
     "title": "4.Bir Dua Öğreniyorum: İftar Duası - Konu Başlıkları",
-    "type": "topicOutline"
+    "isPublished": true
   },
   {
-    "isPublished": true,
     "title": "İftar Duasının Anlamı ve Önemi",
     "content": "<ul><li>Oruç açılırken dua etmek Peygamberimizin çok önemli bir <mark>sünnetidir</mark>.</li><li>Hz. Peygamber, oruçlunun iftar vaktinde yapacağı duanın <mark>geri çevrilmeyeceğini</mark> müjdelemiştir.</li><li>İftar duası, verilen <mark>nimetler</mark> için Yüce Allah'a şükretmenin en güzel yoludur.</li></ul>",
+    "isPublished": true,
     "type": "content"
   },
   {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
     "questions": [
       {
+        "id": "gen-q-1796921685171-1",
+        "question": "Oruç açılırken dua etmek hangi peygamberin çok önemli bir sünnetidir?",
         "options": [
           "Hz. İbrahim",
           "Hz. Musa",
           "Hz. Muhammed",
           "Hz. Âdem"
         ],
-        "question": "Oruç açılırken dua etmek hangi peygamberin çok önemli bir sünnetidir?",
-        "correctAnswerIndex": 2,
-        "id": "gen-q-1796921685171-1"
+        "correctAnswerIndex": 2
       },
       {
-        "correctAnswerIndex": 2,
-        "question": "Hz. Peygamber, oruçlunun hangi vaktinde yapacağı duanın geri çevrilmeyeceğini müjdelemiştir?",
         "id": "gen-q-1796921685173-2",
+        "question": "Hz. Peygamber, oruçlunun hangi vaktinde yapacağı duanın geri çevrilmeyeceğini müjdelemiştir?",
         "options": [
           "Yatsı vaktinde",
           "Sahur vaktinde",
           "İftar vaktinde",
           "Akşam vaktinde"
-        ]
+        ],
+        "correctAnswerIndex": 2
       },
       {
+        "id": "gen-q-1796921685173-3",
+        "question": "İftar duası, verilen nimetler için Yüce Allah'a ___ en güzel yoludur. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
         "options": [
           "tövbe etmenin",
           "dua etmenin",
           "şükretmenin",
           "yardım etmenin"
         ],
-        "question": "İftar duası, verilen nimetler için Yüce Allah'a ___ en güzel yoludur. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
-        "id": "gen-q-1796921685173-3",
         "correctAnswerIndex": 2
       }
-    ],
-    "gameTemplate": "penalti",
-    "type": "miniGame",
-    "timeLimit": 30,
-    "title": "🎮 Değerlendirme & Test Oyunu"
+    ]
   },
   {
-    "type": "content",
+    "isPublished": true,
     "title": "İftar Duasının İçeriği ve Mesajı",
     "content": "<ul><li>İftar duasında Allah'a olan <mark>inanç</mark>, güven ve bağlılık ifade edilir.</li><li>İbadetlerin yalnızca <mark>Allah rızası</mark> için yapıldığı açıkça vurgulanır.</li><li>Rızkın tek sahibinin Allah olduğu belirtilerek <mark>tevekkül</mark> bilinci pekiştirilir.</li></ul>",
-    "isPublished": true
+    "type": "content"
   },
   {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "İftar duasında Allah'a olan inanç, güven ve [1] ifade edilir.\nİbadetlerin yalnızca Allah [2] için yapıldığı açıkça vurgulanır.\nRızkın tek sahibinin Allah olduğu belirtilerek [3] bilinci pekiştirilir.",
     "blanks": [
       {
         "id": "1",
-        "hint": "Yaratıcıya karşı duyulan gönülden sadakat ve samimiyet durumu.",
-        "targetWord": "bağlılık"
+        "targetWord": "bağlılık",
+        "hint": "Yaratıcıya karşı duyulan gönülden sadakat ve samimiyet durumu."
       },
       {
         "id": "2",
-        "hint": "Yapılan ibadetlerde sadece Allah'ın memnuniyetini kazanma amacı.",
-        "targetWord": "rızası"
+        "targetWord": "rızası",
+        "hint": "Yapılan ibadetlerde sadece Allah'ın memnuniyetini kazanma amacı."
       },
       {
         "id": "3",
@@ -171,37 +182,32 @@
     "distractors": [
       "şükür",
       "sadakat"
-    ],
-    "paragraphWithBlanks": "İftar duasında Allah'a olan inanç, güven ve [1] ifade edilir.\nİbadetlerin yalnızca Allah [2] için yapıldığı açıkça vurgulanır.\nRızkın tek sahibinin Allah olduğu belirtilerek [3] bilinci pekiştirilir.",
-    "type": "clozeParagraph",
-    "description": "Boşluklara uygun kavramları yerleştiriniz:",
-    "title": "🧩 Paragraf Boşluk Doldurma"
+    ]
   },
   {
-    "content": "<ul><li>Duamız: 'Allâhümme leke sumtü ve bike âmentü ve aleyke tevekkeltü ve alâ rızḳıke eftartü' şeklindedir.</li><li>Anlamı: 'Allah'ım! Senin rızan için oruç tuttum, sana inandım, sana güvendim. Senin rızkınla orucumu açtım.' demektir.</li><li>Bu duayı öğrenmek ve anlamını düşünerek okumak <mark>ibadet bilincimizi</mark> güçlendirir.</li></ul>",
-    "isPublished": true,
     "title": "İftar Duasının Okunuşu ve Türkçe Anlamı",
+    "isPublished": true,
+    "content": "<ul><li>Duamız: 'Allâhümme leke sumtü ve bike âmentü ve aleyke tevekkeltü ve alâ rızḳıke eftartü' şeklindedir.</li><li>Anlamı: 'Allah'ım! Senin rızan için oruç tuttum, sana inandım, sana güvendim. Senin rızkınla orucumu açtım.' demektir.</li><li>Bu duayı öğrenmek ve anlamını düşünerek okumak <mark>ibadet bilincimizi</mark> güçlendirir.</li></ul>",
     "type": "content"
   },
   {
-    "gameTemplate": "penalti",
     "type": "miniGame",
-    "timeLimit": 30,
     "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
     "questions": [
       {
+        "id": "gen-q-1796921853354-1",
+        "question": "Oruç açılırken dua etmek İslam dininde hangi hükme sahiptir?",
         "options": [
           "Haram",
           "Farz",
           "Sünnet",
           "Vacip"
         ],
-        "id": "gen-q-1796921853354-1",
-        "correctAnswerIndex": 2,
-        "question": "Oruç açılırken dua etmek İslam dininde hangi hükme sahiptir?"
+        "correctAnswerIndex": 2
       },
       {
-        "correctAnswerIndex": 1,
         "id": "gen-q-1796921853356-2",
         "question": "Hz. Peygamber'in müjdelediğine göre oruç tutan bir kimsenin hangi vakitte yaptığı dua geri çevrilmez?",
         "options": [
@@ -209,7 +215,8 @@
           "İftar vaktinde",
           "Öğle vaktinde",
           "Güneş doğarken"
-        ]
+        ],
+        "correctAnswerIndex": 1
       },
       {
         "id": "gen-q-1796921853356-3",
@@ -223,7 +230,6 @@
         "correctAnswerIndex": 2
       },
       {
-        "correctAnswerIndex": 1,
         "id": "gen-q-1796921853356-4",
         "question": "İftar duasının Türkçe anlamında geçen 'Allah’ım! Senin rızan için oruç tuttum, sana inandım, sana güvendim. Senin ___ orucumu açtım.' cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
         "options": [
@@ -231,40 +237,40 @@
           "rızkınla",
           "izninle",
           "gücünle"
-        ]
+        ],
+        "correctAnswerIndex": 1
       },
       {
-        "correctAnswerIndex": 3,
-        "question": "İftar duasının okunuşunda yer alan 'Allâhümme leke sumtü ve bike âmentü ve aleyke ___ ve alâ rızḳıke eftartü' cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
         "id": "gen-q-1796921853356-5",
+        "question": "İftar duasının okunuşunda yer alan 'Allâhümme leke sumtü ve bike âmentü ve aleyke ___ ve alâ rızḳıke eftartü' cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
         "options": [
           "eftartü",
           "âmentü",
           "sumtü",
           "tevekkeltü"
-        ]
+        ],
+        "correctAnswerIndex": 3
       }
     ]
   },
   {
-    "type": "flashcard",
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "definition": "Ramazan ayında tutulan bir ibadettir.",
-        "term": "Oruç"
+        "term": "Oruç",
+        "definition": "Ramazan ayında tutulan bir ibadettir."
       },
       {
-        "definition": "Oruç açarken okunan özel yakarıştır.",
-        "term": "İftar Duası"
+        "term": "İftar Duası",
+        "definition": "Oruç açarken okunan özel yakarıştır."
       },
       {
         "term": "Sünnet",
         "definition": "Hz. Peygamber'in yaptığı ve bize öğrettiği şeylerdir."
       },
       {
-        "definition": "Nimetler için Allah'a minnettarlık duymaktır.",
-        "term": "Şükretmek"
+        "term": "Şükretmek",
+        "definition": "Nimetler için Allah'a minnettarlık duymaktır."
       },
       {
         "term": "Ramazan",
@@ -275,42 +281,42 @@
         "definition": "Yüce Allah'a tam olarak inanmaktır."
       },
       {
-        "definition": "Allah'ın rızası için yapılan kulluktur.",
-        "term": "İbadet"
+        "term": "İbadet",
+        "definition": "Allah'ın rızası için yapılan kulluktur."
       },
       {
-        "term": "Rızık",
-        "definition": "Allah'ın kullarına verdiği her türlü nimettir."
+        "definition": "Allah'ın kullarına verdiği her türlü nimettir.",
+        "term": "Rızık"
       }
-    ]
+    ],
+    "type": "flashcard"
   },
   {
-    "type": "anagramFlashcard",
     "cards": [
       {
-        "scrambledWord": "KEEÜKMRŞT",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şükretmek\"",
-        "correctAnswer": "ŞÜKRETMEK"
+        "correctAnswer": "ŞÜKRETMEK",
+        "scrambledWord": "KEEÜKMRŞT"
       },
       {
-        "correctAnswer": "GÜVEN",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Güven\"",
-        "scrambledWord": "EGVNÜ"
+        "scrambledWord": "EGVNÜ",
+        "correctAnswer": "GÜVEN"
       },
       {
-        "correctAnswer": "RAMAZAN",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ramazan\"",
-        "scrambledWord": "RAAMZAN"
+        "scrambledWord": "RAAMZAN",
+        "correctAnswer": "RAMAZAN"
       },
       {
-        "correctAnswer": "İFTAR DUASI",
         "scrambledWord": "FATİR SUIDA",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İftar Duası\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İftar Duası\"",
+        "correctAnswer": "İFTAR DUASI"
       },
       {
-        "scrambledWord": "ÜETSNN",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sünnet\"",
         "correctAnswer": "SÜNNET",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sünnet\""
+        "scrambledWord": "ÜETSNN"
       },
       {
         "scrambledWord": "RUÇO",
@@ -318,19 +324,23 @@
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Oruç\""
       },
       {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İbadet\"",
         "correctAnswer": "İBADET",
-        "scrambledWord": "İEBDAT",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İbadet\""
+        "scrambledWord": "İEBDAT"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rızık\"",
+        "correctAnswer": "RIZIK",
         "scrambledWord": "IZRKI",
-        "correctAnswer": "RIZIK"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rızık\""
       }
     ],
-    "title": "Anagram Kartları"
+    "title": "Anagram Kartları",
+    "type": "anagramFlashcard"
   },
   {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "4.Bir Dua Öğreniyorum: İftar Duası - Önemli Ders Notları & Anahtar Kavramlar",
     "notes": [
       "İftar duası etmek sünnettir ve oruçlunun iftar vaktinde yaptığı dua kabul edilir.",
       "İftar duası, Allah'a (c.c.) olan inancı, güveni ve bağlılığı dile getirir.",
@@ -339,7 +349,6 @@
       "İftar duasının anlamı: \"Allah'ım! Senin rızan için oruç tuttum, sana inandım, sana güvendim. Senin rızkınla orucumu açtım.\"",
       "İftar duası, verilen nimetler için Allah'a şükretmenin önemini vurgular."
     ],
-    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
     "conceptDefinitions": [
       {
         "concept": "Oruç",
@@ -354,44 +363,43 @@
         "definition": "Hz. Peygamber'in yaptığı ve bize öğrettiği şeylerdir."
       },
       {
-        "definition": "Nimetler için Allah'a minnettarlık duymaktır.",
-        "concept": "Şükretmek"
+        "concept": "Şükretmek",
+        "definition": "Nimetler için Allah'a minnettarlık duymaktır."
       },
       {
         "concept": "Ramazan",
         "definition": "Oruç tuttuğumuz mübarek aydır."
       },
       {
-        "definition": "Yüce Allah'a tam olarak inanmaktır.",
-        "concept": "Güven"
+        "concept": "Güven",
+        "definition": "Yüce Allah'a tam olarak inanmaktır."
       },
       {
-        "definition": "Allah'ın rızası için yapılan kulluktur.",
-        "concept": "İbadet"
+        "concept": "İbadet",
+        "definition": "Allah'ın rızası için yapılan kulluktur."
       },
       {
-        "definition": "Allah'ın kullarına verdiği her türlü nimettir.",
-        "concept": "Rızık"
+        "concept": "Rızık",
+        "definition": "Allah'ın kullarına verdiği her türlü nimettir."
       }
     ],
-    "noteTitle": "4.Bir Dua Öğreniyorum: İftar Duası - Önemli Ders Notları & Anahtar Kavramlar",
-    "isPublished": true,
-    "type": "notebookNote",
-    "suggestedMinutes": 5
+    "suggestedMinutes": 5,
+    "isPublished": true
   },
   {
+    "description": "İftar duası; inanç, güven, şükür ve ibadet bilincini içeren temel cümlelerden oluşur.",
+    "title": "📊 İftar Duasının Boyutları ve Anlam Haritası",
     "type": "categoryTable",
-    "isPublished": true,
     "categories": [
       {
-        "color": "emerald",
-        "badge": "Manevi Bağ",
         "name": "İnanç ve Güven (İman & Tevekkül)",
         "items": [
           "Allâhümme leke sumtü: Allah'ım! Senin rızan için oruç tuttum.",
           "Ve bike âmentü: Sana inandım.",
           "Ve aleyke tevekkeltü: Sana güvendim."
-        ]
+        ],
+        "badge": "Manevi Bağ",
+        "color": "emerald"
       },
       {
         "items": [
@@ -399,107 +407,108 @@
           "Bütün rızıkların ve nimetlerin asıl sahibinin Yüce Allah olduğunu kabul etmek.",
           "Verilen nimetlere karşı Allah'a kalpten teşekkür (şükür) etmek."
         ],
-        "name": "Şükür ve Rızık Bilinci",
         "badge": "Nimet ve Teşekkür",
-        "color": "amber"
+        "color": "amber",
+        "name": "Şükür ve Rızık Bilinci"
       },
       {
+        "name": "Sünnet ve Müjde",
+        "badge": "Peygamberimizin Uygulaması",
+        "color": "indigo",
         "items": [
           "İftar vaktinde dua etmek Hz. Peygamber'in (s.a.v.) sünnetidir.",
           "Peygamberimiz, oruçlunun iftar vaktindeki duasının kabul olunacağını müdelemiştir.",
           "İbadetlerin yalnızca Allah rızası için yapıldığını simgeler."
-        ],
-        "name": "Sünnet ve Müjde",
-        "badge": "Peygamberimizin Uygulaması",
-        "color": "indigo"
+        ]
       }
     ],
-    "description": "İftar duası; inanç, güven, şükür ve ibadet bilincini içeren temel cümlelerden oluşur.",
-    "title": "📊 İftar Duasının Boyutları ve Anlam Haritası",
+    "isPublished": true,
     "tableTitle": "İftar Duasındaki Temel İfadeler, Anlamları ve Manevi Boyutları"
   },
   {
+    "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 1",
-    "type": "sentenceScramble",
     "scrambledSentence": "dua etmek sünnettir oruç açılırken",
-    "isPublished": true,
-    "correctSentence": "oruç açılırken dua etmek sünnettir"
-  },
-  {
-    "scrambledSentence": "şükredilir için nimetler verilen Allah'a İftar duasında",
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "İftar duasında Allah'a verilen nimetler için şükredilir"
-  },
-  {
-    "isPublished": true,
-    "type": "sentenceScramble",
-    "scrambledSentence": "müjdelemiştir duanın reddedilmeyeceğini iftar Hz. Peygamber vaktindeki",
-    "title": "🧩 Cümle Kurma 3",
-    "correctSentence": "Hz. Peygamber iftar vaktindeki duanın reddedilmeyeceğini müjdelemiştir"
-  },
-  {
-    "statement": "Hz. Peygamber, oruç tutan kimsenin iftar vaktinde yaptığı duanın kabul edileceğini ve geri çevrilmeyeceğini müjdelemiştir.",
-    "type": "tf",
-    "isPublished": true,
-    "isTrue": true,
-    "title": "❓ Doğru / Yanlış 1"
-  },
-  {
-    "statement": "İftar duası sadece Arapça okunabilir, Türkçe karşılığını veya anlamını düşünmenin ibadet bilincine bir katkısı yoktur.",
-    "isTrue": false,
-    "isPublished": true,
-    "title": "❓ Doğru / Yanlış 2",
-    "type": "tf"
-  },
-  {
-    "type": "tf",
-    "isTrue": true,
-    "statement": "İftar duası okumak, Allah'ın verdiği nimetlere şükretmenin ve O'nun rızası için ibadet edildiğini beyan etmenin bir göstergesidir.",
-    "title": "❓ Doğru / Yanlış 3",
+    "correctSentence": "oruç açılırken dua etmek sünnettir",
     "isPublished": true
   },
   {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "scrambledSentence": "şükredilir için nimetler verilen Allah'a İftar duasında",
+    "correctSentence": "İftar duasında Allah'a verilen nimetler için şükredilir",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "scrambledSentence": "müjdelemiştir duanın reddedilmeyeceğini iftar Hz. Peygamber vaktindeki",
+    "correctSentence": "Hz. Peygamber iftar vaktindeki duanın reddedilmeyeceğini müjdelemiştir",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Hz. Peygamber, oruç tutan kimsenin iftar vaktinde yaptığı duanın kabul edileceğini ve geri çevrilmeyeceğini müjdelemiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "İftar duası sadece Arapça okunabilir, Türkçe karşılığını veya anlamını düşünmenin ibadet bilincine bir katkısı yoktur.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "İftar duası okumak, Allah'ın verdiği nimetlere şükretmenin ve O'nun rızası için ibadet edildiğini beyan etmenin bir göstergesidir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Oruçlu bir kimsenin akşam ezanı okunup iftar vakti geldiğinde dua etmesi ve Yüce Allah'a şükretmesi Hz. Peygamber'in hangi sünnetine örnektir?",
     "options": [
       "Fitre vermek",
       "Teravih namazı kılmak",
       "Mukabele okumak",
       "İftar duası etmek"
     ],
-    "isPublished": true,
-    "question": "Oruçlu bir kimsenin akşam ezanı okunup iftar vakti geldiğinde dua etmesi ve Yüce Allah'a şükretmesi Hz. Peygamber'in hangi sünnetine örnektir?",
-    "type": "mcq",
     "correctAnswer": "İftar duası etmek",
-    "title": "🔘 Kontrol Sorusu 1"
+    "isPublished": true
   },
   {
     "type": "mcq",
-    "correctAnswer": "İbadet ve şükür bilincini",
     "title": "🔘 Kontrol Sorusu 2",
     "question": "İftar duasında yer alan 'Allah'ım! Senin rızan için oruç tuttum, sana inandım, sana güvendim. Senin rızkınla orucumu açtım.' ifadesi Müslümanların hangi duygusunu ve bilincini güçlendirir?",
-    "isPublished": true,
     "options": [
       "Fiziksel güç bilincini",
       "İbadet ve şükür bilincini",
       "Zamanı hızlı geçirme isteğini",
       "Maddi kazanç hırsını"
-    ]
+    ],
+    "correctAnswer": "İbadet ve şükür bilincini",
+    "isPublished": true
   },
   {
-    "title": "🔘 Kontrol Sorusu 3",
     "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Hz. Muhammed (s.a.v.) orucunu açarken Allah'a dua etmiş ve verdiği nimetler için O'na şükretmiştir. Hz. Peygamber'in iftar vaktinde yapılan dualarla ilgili müjdesi aşağıdakilerden hangisidir?",
     "options": [
       "İftar vaktinde dua etmenin farz olduğu",
       "İftar vaktinde yapılan duanın geri çevrilmeyeceği",
       "İftar duasının sadece topluca yapılabileceği",
       "İftar duasının yılda sadece bir kez okunacağı"
     ],
-    "isPublished": true,
-    "question": "Hz. Muhammed (s.a.v.) orucunu açarken Allah'a dua etmiş ve verdiği nimetler için O'na şükretmiştir. Hz. Peygamber'in iftar vaktinde yapılan dualarla ilgili müjdesi aşağıdakilerden hangisidir?",
-    "correctAnswer": "İftar vaktinde yapılan duanın geri çevrilmeyeceği"
+    "correctAnswer": "İftar vaktinde yapılan duanın geri çevrilmeyeceği",
+    "isPublished": true
   },
   {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
     "sentenceWithBlank": "Oruç açılırken Hz. Peygamber'in yaptığı gibi dua etmek ve Allah'a şükretmek dinimizde ___ olarak kabul edilir.",
     "options": [
       "sünnet",
@@ -508,24 +517,25 @@
       "harama yakın"
     ],
     "correctAnswer": "sünnet",
-    "isPublished": true,
-    "type": "fitb",
-    "title": "✏️ Boşluk Doldurma 1"
+    "isPublished": true
   },
   {
     "type": "fitb",
-    "correctAnswer": "rızkınla",
-    "sentenceWithBlank": "İftar duasında geçen 've alâ rızḳıke eftartü' ifadesinin Türkçe karşılığı 'Senin ___ orucumu açtım' şeklindedir.",
     "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "İftar duasında geçen 've alâ rızḳıke eftartü' ifadesinin Türkçe karşılığı 'Senin ___ orucumu açtım' şeklindedir.",
     "options": [
       "görüşünle",
       "emrinle",
       "rızkınla",
       "izninle"
     ],
+    "correctAnswer": "rızkınla",
     "isPublished": true
   },
   {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "İftar vaktinde okunan dualar, kişinin Yüce Allah'a olan inancını, güvenini ve ___ pekiştirir.",
     "options": [
       "bağlılığını",
       "bencilliğini",
@@ -533,9 +543,6 @@
       "kararsızlığını"
     ],
     "correctAnswer": "bağlılığını",
-    "sentenceWithBlank": "İftar vaktinde okunan dualar, kişinin Yüce Allah'a olan inancını, güvenini ve ___ pekiştirir.",
-    "isPublished": true,
-    "title": "✏️ Boşluk Doldurma 3",
-    "type": "fitb"
+    "isPublished": true
   }
 ]

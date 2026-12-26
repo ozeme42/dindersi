@@ -1,15 +1,13 @@
 [
   {
-    "isPublished": true,
-    "type": "hookQuestion",
-    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
-    "tag": "Merak & Düşünce Sorusu",
+    "question": "Bir gün boyunca aç ve susuz kaldığınızda aklınıza ilk olarak kimler ve hangi duygular gelir?",
     "thoughtStarter": "Oruç tutmanın sadece midemizi değil, kalbimizi ve davranışlarımızı da nasıl eğitebileceğini hiç düşündünüz mü?",
-    "question": "Bir gün boyunca aç ve susuz kaldığınızda aklınıza ilk olarak kimler ve hangi duygular gelir?"
+    "type": "hookQuestion",
+    "tag": "Merak & Düşünce Sorusu",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "isPublished": true
   },
   {
-    "title": "Öğrenme Hedefleri",
-    "type": "objectiveList",
     "items": [
       "Oruç ibadetinin insana kazandırdıklarını inceleyerek mantıksal ilişkiler kurabileceksiniz.",
       "Orucun ahlaki değerlerin (sabır, yardımseverlik, cömertlik, dayanışma) birey ve topluma kazandırılmasındaki rolünü açıklayabileceksiniz.",
@@ -18,102 +16,111 @@
       "Ramazan ayındaki ibadetlerin (oruç, mukabele, teravih) manevi arınmaya katkısını açıklayabileceksiniz.",
       "Orucun kazandırdığı güzel davranışları günlük hayatta uygulama becerisi geliştirebileceksiniz.",
       "Oruç ibadetinin insana kazandırdıkları hakkında uyumlu bir bakış açısı geliştirebileceksiniz."
-    ]
+    ],
+    "title": "Öğrenme Hedefleri",
+    "type": "objectiveList"
   },
   {
-    "type": "content",
     "title": "Anahtar Kavramlar (Veri Bankası)",
-    "content": "<ul><li>Sabır</li><li>Oruç</li><li>Mukabele</li><li>Yardımlaşma</li><li>Teravih</li><li>İftar</li><li>Şükür</li></ul>"
+    "content": "<ul><li>Sabır</li><li>Oruç</li><li>Mukabele</li><li>Yardımlaşma</li><li>Teravih</li><li>İftar</li><li>Şükür</li></ul>",
+    "type": "content"
   },
   {
-    "title": "🎮 Kelime Avı Etkinliği",
-    "topicId": "ywfC564wdaGrMXDQYOiX",
-    "courseId": "r5TWTCIlp018sP37lPL3",
     "activityLabel": "Kelime Avı",
-    "type": "activityLink",
-    "activityType": "/oyunlar/kelime-avi/oyun",
+    "topicId": "ywfC564wdaGrMXDQYOiX",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "isPublished": true,
     "unitId": "HaG39Z2i3AIE1XQznLZw",
+    "type": "activityLink",
+    "activityType": "/oyunlar/kelime-avi/oyun"
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Oruç İbadetinin İnsana Kazandırdıkları",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-2-3-oruc-ibadetinin-insana-kazandirdiklari.pdf",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
     "title": "PDF / Sunu Slaytı",
-    "pdfUrl": "https://drive.google.com/file/d/1vHnyzZOVBKFHCVyK1l0hLrWDVpw-JmO-/view?usp=drive_link",
-    "type": "pdfSlide"
+    "pdfUrl": "https://drive.google.com/file/d/1vHnyzZOVBKFHCVyK1l0hLrWDVpw-JmO-/view?usp=drive_link"
   },
   {
-    "correctSentence": "Birlikte iftar etmek, paylaşma ve dayanışma duygularını güçlendirir.",
     "isPublished": true,
     "scrambledSentence": "Birlikte duygularını iftar paylaşma etmek, ve dayanışma güçlendirir.",
     "type": "sentenceScramble",
-    "title": "Cümle Düzeltme"
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Birlikte iftar etmek, paylaşma ve dayanışma duygularını güçlendirir."
   },
   {
-    "title": "Ahlaki Gelişim ve Sabır",
     "type": "content",
+    "title": "Ahlaki Gelişim ve Sabır",
     "content": "Oruç ibadeti, kişiye sabır ve irade kontrolü yeteneği kazandırarak, olumsuz durumlar karşısında duygu ve düşüncelerini yönetme becerisini geliştirir. Hz Peygamber'in \"Oruç sabrın yarısıdır\" hadisi, orucun bu ahlaki yönünü vurgulamaktadır."
   },
   {
     "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "blanks": [
+      {
+        "hint": "Zorluklar karşısında direnç gösterme erdemidir.",
+        "id": "1",
+        "targetWord": "sabır"
+      },
+      {
+        "id": "2",
+        "hint": "Hadis-i şerifte orucun neyin yarısı olduğu ifade edilmiştir.",
+        "targetWord": "sabrın"
+      },
+      {
+        "hint": "Kişinin isteklerini ve davranışlarını denetleme gücüdür.",
+        "id": "3",
+        "targetWord": "irade"
+      }
+    ],
+    "paragraphWithBlanks": "Oruç ibadeti, insana [1] kazandırarak duygu ve düşüncelerini yönetme becerisini geliştirir. \nHz. Peygamber'in hadisinde belirtildiği üzere, bu ibadet [2] yarısı olarak nitelendirilmiş ve orucun ahlaki yönüne dikkat çekilmiştir. Bu süreç, kişinin [3] kontrolü yeteneğini artırmasında önemli bir rol oynar.",
     "distractors": [
       "şükür",
       "takva"
-    ],
-    "blanks": [
-      {
-        "id": "1",
-        "targetWord": "sabır",
-        "hint": "Zorluklar karşısında direnç gösterme erdemidir."
-      },
-      {
-        "hint": "Hadis-i şerifte orucun neyin yarısı olduğu ifade edilmiştir.",
-        "targetWord": "sabrın",
-        "id": "2"
-      },
-      {
-        "targetWord": "irade",
-        "hint": "Kişinin isteklerini ve davranışlarını denetleme gücüdür.",
-        "id": "3"
-      }
-    ],
-    "title": "🧩 Paragraf Boşluk Doldurma",
-    "paragraphWithBlanks": "Oruç ibadeti, insana [1] kazandırarak duygu ve düşüncelerini yönetme becerisini geliştirir. \nHz. Peygamber'in hadisinde belirtildiği üzere, bu ibadet [2] yarısı olarak nitelendirilmiş ve orucun ahlaki yönüne dikkat çekilmiştir. Bu süreç, kişinin [3] kontrolü yeteneğini artırmasında önemli bir rol oynar.",
-    "description": "Boşluklara uygun kavramları yerleştiriniz:"
+    ]
   },
   {
-    "content": "Ramazan ayında verilen iftar davetleri, fitre ve sadakalar gibi uygulamalar, toplumda yardımseverlik, cömertlik ve dayanışma duygularını güçlendirir. Oruç tutan kişi, aç kimselerin halinden daha iyi anlayarak bencillik ve kibirden uzak durur, elindeki nimetleri başkalarıyla paylaşma bilinci kazanır.",
+    "type": "content",
     "title": "Paylaşma ve Dayanışma",
-    "type": "content"
+    "content": "Ramazan ayında verilen iftar davetleri, fitre ve sadakalar gibi uygulamalar, toplumda yardımseverlik, cömertlik ve dayanışma duygularını güçlendirir. Oruç tutan kişi, aç kimselerin halinden daha iyi anlayarak bencillik ve kibirden uzak durur, elindeki nimetleri başkalarıyla paylaşma bilinci kazanır."
   },
   {
     "questions": [
       {
+        "isTrue": true,
         "explanation": "Oruç tutan kişi açlığın zorluğunu tecrübe ederek ihtiyaç sahiplerinin hâlini daha iyi anlar ve bencillikten uzaklaşır.",
-        "statement": "Oruç ibadeti, bireyin aç ve muhtaç insanların durumunu anlamasına yardımcı olarak empati duygusunu geliştirir.",
-        "isTrue": true
+        "statement": "Oruç ibadeti, bireyin aç ve muhtaç insanların durumunu anlamasına yardımcı olarak empati duygusunu geliştirir."
       },
       {
-        "statement": "Ramazan ayında düzenlenen iftar davetleri ve yapılan yardımlar, toplumdaki dayanışma ve cömertlik duygularını pekiştirir.",
+        "explanation": "İftar sofraları ve paylaşım uygulamaları insanlar arasındaki bağları kuvvetlendirerek cömertlik ve birlik duygusunu artırır.",
         "isTrue": true,
-        "explanation": "İftar sofraları ve paylaşım uygulamaları insanlar arasındaki bağları kuvvetlendirerek cömertlik ve birlik duygusunu artırır."
+        "statement": "Ramazan ayında düzenlenen iftar davetleri ve yapılan yardımlar, toplumdaki dayanışma ve cömertlik duygularını pekiştirir."
       },
       {
         "statement": "Oruç ibadeti sadece bireyin iç dünyasını düzenler; toplumsal yardımlaşma ve ilişkilere herhangi bir katkı sağlamaz.",
-        "isTrue": false,
-        "explanation": "Oruç bireysel ahlakı geliştirdiği gibi fitre, sadaka ve iftarlar yoluyla toplumsal dayanışmayı da doğrudan güçlendirir."
+        "explanation": "Oruç bireysel ahlakı geliştirdiği gibi fitre, sadaka ve iftarlar yoluyla toplumsal dayanışmayı da doğrudan güçlendirir.",
+        "isTrue": false
       },
       {
+        "statement": "Fitre ve sadaka ibadetleri yalnızca oruç tutamayacak kadar yaşlı veya hasta olan kişilerin yerine getirdiği uygulamalardır.",
         "explanation": "Fitre ve sadaka sadece oruç tutamayanlara özgü değildir; Ramazan'da cömertliği ve paylaşmayı artırmak isteyen imkân sahibi Müslümanlarca yapılır.",
-        "isTrue": false,
-        "statement": "Fitre ve sadaka ibadetleri yalnızca oruç tutamayacak kadar yaşlı veya hasta olan kişilerin yerine getirdiği uygulamalardır."
+        "isTrue": false
       },
       {
-        "statement": "Oruç tutan insan, sahip olduğu nimetlerin değerini kavrayarak elindekileri başkalarıyla paylaşma bilinci kazanır.",
         "isTrue": true,
+        "statement": "Oruç tutan insan, sahip olduğu nimetlerin değerini kavrayarak elindekileri başkalarıyla paylaşma bilinci kazanır.",
         "explanation": "Nimetlerin kıymetini anlayan birey, kibirden arınarak çevresindeki insanlara yardım etme duygusunu geliştirir."
       }
     ],
-    "title": "Doğru/Yanlış Alıştırması",
-    "type": "trueFalseList"
+    "type": "trueFalseList",
+    "title": "Doğru/Yanlış Alıştırması"
   },
   {
     "type": "content",
@@ -121,30 +128,31 @@
     "content": "Oruç, insan vücudunun yenilenmesine katkıda bulunarak hücrelerin onarılmasını sağlar ve hastalıklara karşı direnci artırır. Ayrıca, beslenme alışkanlıklarının belirli bir düzene girmesine yardımcı olur, bu da genel sağlığa olumlu etki yapar."
   },
   {
+    "gameTemplate": "kutuyu-ac",
+    "type": "miniGame",
     "title": "🎮 Değerlendirme & Test Oyunu",
-    "timeLimit": 30,
     "questions": [
       {
         "id": "gen-q-1795344070887-1",
+        "correctAnswerIndex": 0,
+        "question": "Oruç ibadeti insan vücudunun yenilenmesine katkıda bulunarak aşağıdakilerden hangisinin gerçekleşmesini sağlar?",
         "options": [
           "Hücrelerin onarılmasını",
           "Kas kütlesinin hızlıca artmasını",
           "Uyku süresinin azalmasını",
           "Vücut sıcaklığının yükselmesini"
-        ],
-        "correctAnswerIndex": 0,
-        "question": "Oruç ibadeti insan vücudunun yenilenmesine katkıda bulunarak aşağıdakilerden hangisinin gerçekleşmesini sağlar?"
+        ]
       },
       {
-        "correctAnswerIndex": 0,
+        "question": "Oruç tutmanın insanın beslenme alışkanlıkları üzerindeki olumlu etkisi aşağıdakilerden hangisidir?",
         "id": "gen-q-1795344070889-2",
+        "correctAnswerIndex": 0,
         "options": [
           "Beslenme alışkanlıklarının belirli bir düzene girmesine yardımcı olması",
           "Günlük su ihtiyacını tamamen ortadan kaldırması",
           "Gün içinde tatlı tüketimini artırması",
           "Tek tip beslenmeye zorunlu hale getirmesi"
-        ],
-        "question": "Oruç tutmanın insanın beslenme alışkanlıkları üzerindeki olumlu etkisi aşağıdakilerden hangisidir?"
+        ]
       },
       {
         "options": [
@@ -153,35 +161,34 @@
           "zafiyeti",
           "bağımlılığı"
         ],
-        "id": "gen-q-1795344070889-3",
         "correctAnswerIndex": 0,
-        "question": "Oruç, insan vücudunun yenilenmesine katkıda bulunarak hücrelerin onarılmasını sağlar ve hastalıklara karşı ___ artırır. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?"
+        "question": "Oruç, insan vücudunun yenilenmesine katkıda bulunarak hücrelerin onarılmasını sağlar ve hastalıklara karşı ___ artırır. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "id": "gen-q-1795344070889-3"
       }
     ],
-    "type": "miniGame",
-    "gameTemplate": "kutuyu-ac"
+    "timeLimit": 30
   },
   {
+    "type": "content",
     "content": "Ramazan ayındaki oruçlar, mukabeleler, teravih namazları ve tövbeler bireyi manevi yönden temizler, günahlarından arınmasına vesile olur. Bu durum, Allah'ın rızasını kazanmaya yardımcı olurken, hem bireysel hem de toplumsal huzur ve mutluluğa katkıda bulunur.",
-    "title": "Manevi Arınma ve Huzur",
-    "type": "content"
+    "title": "Manevi Arınma ve Huzur"
   },
   {
+    "timeLimit": 30,
     "title": "🎮 Değerlendirme & Test Oyunu",
     "type": "miniGame",
-    "timeLimit": 30,
     "gameTemplate": "penalti",
     "questions": [
       {
+        "correctAnswerIndex": 0,
         "options": [
           "Sabır",
           "Cömertlik",
           "Yardımlaşma",
           "Şükür"
         ],
-        "id": "gen-q-1795344151733-1",
-        "correctAnswerIndex": 0,
-        "question": "Hz. Peygamber'in 'Oruç sabrın yarısıdır' sözü oruç ibadetiyle hangi kavram arasındaki ilişkiye dikkat çeker?"
+        "question": "Hz. Peygamber'in 'Oruç sabrın yarısıdır' sözü oruç ibadetiyle hangi kavram arasındaki ilişkiye dikkat çeker?",
+        "id": "gen-q-1795344151733-1"
       },
       {
         "options": [
@@ -190,75 +197,75 @@
           "Tembellik ve uyku",
           "Öfke ve inat"
         ],
-        "question": "Birlikte iftar etmek hangi duyguların güçlenmesini sağlar?",
+        "correctAnswerIndex": 0,
         "id": "gen-q-1795344151734-2",
-        "correctAnswerIndex": 0
+        "question": "Birlikte iftar etmek hangi duyguların güçlenmesini sağlar?"
       },
       {
         "question": "Oruç tutan insan aç kimselerin hâlinden anlar ve hangi kötü davranışlardan uzak durur?",
+        "correctAnswerIndex": 0,
         "id": "gen-q-1795344151735-3",
         "options": [
           "Bencillik ve kibir",
           "Çalışkanlık ve dürüstlük",
           "Sabır ve cömertlik",
           "Yardımseverlik ve merhamet"
-        ],
-        "correctAnswerIndex": 0
+        ]
       },
       {
-        "correctAnswerIndex": 0,
-        "id": "gen-q-1795344151735-4",
-        "question": "Hz. Peygamber 'Oruç tutunuz ki sıhhat bulasınız' sözüyle orucun hangi açıdan önemini vurgulamıştır?",
         "options": [
           "Sağlık",
           "Ekonomi",
           "Eğitim",
           "Siyaset"
-        ]
+        ],
+        "correctAnswerIndex": 0,
+        "question": "Hz. Peygamber 'Oruç tutunuz ki sıhhat bulasınız' sözüyle orucun hangi açıdan önemini vurgulamıştır?",
+        "id": "gen-q-1795344151735-4"
       },
       {
-        "question": "Teravih namazı toplumun hangi özelliğine katkıda bulunur?",
-        "correctAnswerIndex": 0,
         "options": [
           "Birlik ve beraberliğine",
           "Yalnızlaşmasına",
           "Rekabetine",
           "Dağılmasına"
         ],
-        "id": "gen-q-1795344151735-5"
+        "id": "gen-q-1795344151735-5",
+        "correctAnswerIndex": 0,
+        "question": "Teravih namazı toplumun hangi özelliğine katkıda bulunur?"
       },
       {
-        "correctAnswerIndex": 0,
-        "id": "gen-q-1795344151735-6",
         "question": "Ramazan ayında okunan mukabeleler, kılınan teravih namazları ve tutulan oruçlar insanı hangi yönden temizler?",
         "options": [
           "Manevi",
           "Fiziksel",
           "Maddi",
           "Teknik"
-        ]
+        ],
+        "correctAnswerIndex": 0,
+        "id": "gen-q-1795344151735-6"
       },
       {
+        "correctAnswerIndex": 0,
+        "id": "gen-q-1795344151735-7",
         "options": [
           "Metne göre bu kavram verilmemiştir",
           "Rükû",
           "Secde",
           "Kıyam"
         ],
-        "id": "gen-q-1795344151735-7",
-        "correctAnswerIndex": 0,
         "question": "Namaz kılarken elleri dizlere koyarak öne doğru eğilmeye ___ denir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?"
       },
       {
+        "id": "gen-q-1795344151735-8",
+        "correctAnswerIndex": 0,
         "options": [
           "ahlaki",
           "teknolojik",
           "fiziksel",
           "sportif"
         ],
-        "question": "İftar davetleri, fitre ve sadakalar; yardımseverlik, cömertlik ve dayanışma gibi ___ değerlerin kazanılmasında önemli bir rol oynar. Boşluğa uygun ifade hangisidir?",
-        "correctAnswerIndex": 0,
-        "id": "gen-q-1795344151735-8"
+        "question": "İftar davetleri, fitre ve sadakalar; yardımseverlik, cömertlik ve dayanışma gibi ___ değerlerin kazanılmasında önemli bir rol oynar. Boşluğa uygun ifade hangisidir?"
       },
       {
         "options": [
@@ -268,8 +275,8 @@
           "duyarlı"
         ],
         "id": "gen-q-1795344151735-9",
-        "correctAnswerIndex": 0,
-        "question": "Oruç sayesinde hücreler yenilenerek insan vücudu hastalıklara karşı daha ___ hâle gelir. Cümlesindeki boşluğa ne gelmelidir?"
+        "question": "Oruç sayesinde hücreler yenilenerek insan vücudu hastalıklara karşı daha ___ hâle gelir. Cümlesindeki boşluğa ne gelmelidir?",
+        "correctAnswerIndex": 0
       },
       {
         "options": [
@@ -285,84 +292,84 @@
     ]
   },
   {
-    "title": "Bilgi Kartları (Veri Bankası)",
     "type": "flashcard",
     "cards": [
       {
-        "term": "Teravih",
-        "definition": "Ramazan ayında cemaatle kıldığım bir özel namazımdır. Toplumun birliğine katkı sağlarım. Ben neyim?"
+        "definition": "Ramazan ayında cemaatle kıldığım bir özel namazımdır. Toplumun birliğine katkı sağlarım. Ben neyim?",
+        "term": "Teravih"
       },
       {
         "definition": "Ramazan ayında camilerde Kur'an'ın karşılıklı okunduğu bir uygulamayımdır. Ben neyim?",
         "term": "Mukabele"
       },
       {
-        "definition": "Gün boyu süren açlığın akşam son bulduğu anımdır. Paylaşma ve dayanışmayı artırırım. Ben neyim?",
-        "term": "İftar"
+        "term": "İftar",
+        "definition": "Gün boyu süren açlığın akşam son bulduğu anımdır. Paylaşma ve dayanışmayı artırırım. Ben neyim?"
       },
       {
         "term": "Oruç",
         "definition": "Birey ve topluma güzel davranışlar kazandıran bir ibadetim. Aynı zamanda sağlığa da iyi gelirim. Ben neyim?"
       },
       {
-        "term": "Yardımlaşma",
-        "definition": "İnsanların birbirine destek olduğu, imkanlarını paylaştığı bir değerimdir. Ben neyim?"
+        "definition": "İnsanların birbirine destek olduğu, imkanlarını paylaştığı bir değerimdir. Ben neyim?",
+        "term": "Yardımlaşma"
       },
       {
-        "definition": "Zorluklar karşısında dayanma gücümdür. Bir ibadetle güçlenirim. Ben neyim?",
-        "term": "Sabır"
+        "term": "Sabır",
+        "definition": "Zorluklar karşısında dayanma gücümdür. Bir ibadetle güçlenirim. Ben neyim?"
       },
       {
-        "definition": "Bana verilen tüm nimetler için duyduğum minnet duygusuyum. Ben neyim?",
-        "term": "Şükür"
+        "term": "Şükür",
+        "definition": "Bana verilen tüm nimetler için duyduğum minnet duygusuyum. Ben neyim?"
       }
-    ]
+    ],
+    "title": "Bilgi Kartları (Veri Bankası)"
   },
   {
+    "type": "anagramFlashcard",
     "cards": [
       {
         "correctAnswer": "Sabır",
-        "definition": "İpucu: Bu kelime \"Sabır\"",
-        "scrambledWord": "ISBRA"
+        "scrambledWord": "ISBRA",
+        "definition": "İpucu: Bu kelime \"Sabır\""
       },
       {
-        "scrambledWord": "OÇUR",
         "definition": "İpucu: Bu kelime \"Oruç\"",
-        "correctAnswer": "Oruç"
+        "correctAnswer": "Oruç",
+        "scrambledWord": "OÇUR"
       },
       {
-        "definition": "İpucu: Bu kelime \"Mukabele\"",
+        "correctAnswer": "Mukabele",
         "scrambledWord": "EEKUAMBL",
-        "correctAnswer": "Mukabele"
+        "definition": "İpucu: Bu kelime \"Mukabele\""
       },
       {
         "correctAnswer": "Yardımlaşma",
-        "scrambledWord": "MAŞDARYAMIL",
-        "definition": "İpucu: Bu kelime \"Yardımlaşma\""
+        "definition": "İpucu: Bu kelime \"Yardımlaşma\"",
+        "scrambledWord": "MAŞDARYAMIL"
       },
       {
+        "correctAnswer": "Teravih",
         "scrambledWord": "TİHEVAR",
-        "definition": "İpucu: Bu kelime \"Teravih\"",
-        "correctAnswer": "Teravih"
+        "definition": "İpucu: Bu kelime \"Teravih\""
       },
       {
-        "correctAnswer": "İftar",
         "definition": "İpucu: Bu kelime \"İftar\"",
-        "scrambledWord": "RATİF"
+        "scrambledWord": "RATİF",
+        "correctAnswer": "İftar"
       },
       {
-        "scrambledWord": "KÜŞÜR",
         "correctAnswer": "Şükür",
+        "scrambledWord": "KÜŞÜR",
         "definition": "İpucu: Bu kelime \"Şükür\""
       }
     ],
-    "title": "Anagram Kartları (Veri Bankası)",
-    "type": "anagramFlashcard"
+    "title": "Anagram Kartları (Veri Bankası)"
   },
   {
-    "noteTitle": "3.Oruç İbadetinin İnsana Kazandırdıkları - Önemli Ders Notları & Anahtar Kavramlar",
-    "isPublished": true,
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
     "type": "notebookNote",
+    "suggestedMinutes": 6,
     "notes": [
       "Oruç, sabırlı olmayı öğretir ve ahlaki değerleri güçlendirir.",
       "Oruç, paylaşma, yardımlaşma ve dayanışma duygularını artırır.",
@@ -372,58 +379,58 @@
       "Oruç, insanı manevi yönden temizler ve Allah'ın rızasını kazanmaya vesile olur.",
       "Teravih namazı gibi ibadetlerle toplumsal birlik ve beraberliğe katkıda bulunur."
     ],
-    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
-    "suggestedMinutes": 6,
+    "noteTitle": "3.Oruç İbadetinin İnsana Kazandırdıkları - Önemli Ders Notları & Anahtar Kavramlar",
+    "isPublished": true,
     "conceptDefinitions": [
       {
-        "concept": "Yardımlaşma",
-        "definition": "İnsanların birbirine destek olduğu, imkanlarını paylaştığı bir değer."
+        "definition": "İnsanların birbirine destek olduğu, imkanlarını paylaştığı bir değer.",
+        "concept": "Yardımlaşma"
       },
       {
-        "concept": "Sabır",
-        "definition": "Zorluklar karşısında dayanma gücü."
+        "definition": "Zorluklar karşısında dayanma gücü.",
+        "concept": "Sabır"
       },
       {
-        "concept": "Şükür",
-        "definition": "Bana verilen tüm nimetler için duyduğum minnet duygusu."
+        "definition": "Bana verilen tüm nimetler için duyduğum minnet duygusu.",
+        "concept": "Şükür"
       }
     ]
   },
   {
+    "type": "activityLink",
+    "isPublished": true,
+    "activityType": "/oyunlar/eslestirme/oyun",
     "courseId": "r5TWTCIlp018sP37lPL3",
+    "topicId": "ywfC564wdaGrMXDQYOiX",
     "activityLabel": "Kavram Eşleştirme",
     "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "type": "activityLink",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "isPublished": true,
-    "topicId": "ywfC564wdaGrMXDQYOiX",
     "unitId": "HaG39Z2i3AIE1XQznLZw"
   },
   {
-    "topicId": "ywfC564wdaGrMXDQYOiX",
-    "courseId": "r5TWTCIlp018sP37lPL3",
     "type": "activityLink",
     "title": "🎮 Kavram Avı Etkinliği",
-    "unitId": "HaG39Z2i3AIE1XQznLZw",
-    "activityType": "/oyunlar/kavram-avi/oyun",
+    "activityLabel": "Kavram Avı",
     "isPublished": true,
-    "activityLabel": "Kavram Avı"
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "HaG39Z2i3AIE1XQznLZw",
+    "topicId": "ywfC564wdaGrMXDQYOiX"
   },
   {
     "title": "Doğru/Yanlış Alıştırması",
     "type": "trueFalseList",
     "questions": [
       {
-        "statement": "Oruç, ahlaki değerlerin birey ve topluma kazandırılmasında etkili bir ibadettir.",
-        "isTrue": true
+        "isTrue": true,
+        "statement": "Oruç, ahlaki değerlerin birey ve topluma kazandırılmasında etkili bir ibadettir."
       },
       {
         "statement": "Hz. Peygamber, orucun sabrın tamamı olduğunu buyurmuştur.",
         "isTrue": false
       },
       {
-        "isTrue": false,
-        "statement": "İftar davetleri, fitre ve sadakalar, bencillik duygularını artırır."
+        "statement": "İftar davetleri, fitre ve sadakalar, bencillik duygularını artırır.",
+        "isTrue": false
       },
       {
         "statement": "Oruç tutan bir kişi, aç kimselerin hâlinden daha iyi anlar.",
@@ -442,8 +449,8 @@
         "statement": "Ramazan ayında okunan mukabeleler ve kılınan teravih namazları insanı manevi yönden temizler."
       },
       {
-        "statement": "Oruç, Allah'ın (cc) nimetlerine şükretmeyi öğretmez, aksine israfı teşvik eder.",
-        "isTrue": false
+        "isTrue": false,
+        "statement": "Oruç, Allah'ın (cc) nimetlerine şükretmeyi öğretmez, aksine israfı teşvik eder."
       },
       {
         "statement": "Oruç, zorluklara sabretmeyi öğretir.",
@@ -456,115 +463,114 @@
     ]
   },
   {
-    "scrambledSentence": "paylaşma duygularını güçlendirir. etmek, iftar dayanışma Birlikte ve",
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme (Veri Bankası)",
+    "scrambledSentence": "paylaşma duygularını güçlendirir. etmek, iftar dayanışma Birlikte ve",
     "correctSentence": "Birlikte iftar etmek, paylaşma ve dayanışma duygularını güçlendirir."
   },
   {
+    "title": "Boşluk Doldurma",
+    "correctAnswer": "ibadettir",
     "options": [
       "gelenektir",
       "ibadettir",
       "alışkanlıktır",
       "kurumdur"
     ],
-    "type": "fitb",
-    "title": "Boşluk Doldurma",
-    "correctAnswer": "ibadettir",
-    "sentenceWithBlank": "Oruç, ahlaki değerlerin birey ve topluma kazandırılmasında etkili bir ___."
+    "sentenceWithBlank": "Oruç, ahlaki değerlerin birey ve topluma kazandırılmasında etkili bir ___.",
+    "type": "fitb"
   },
   {
-    "type": "fitb",
+    "sentenceWithBlank": "Olumsuz durumlar karşısında duygu, düşünce ve davranışlarını kontrol ederek ___ olmaya gayret ederiz.",
     "options": [
       "güçlü",
       "sabırlı",
       "çalışkan",
       "mutlu"
     ],
-    "title": "Boşluk Doldurma",
+    "type": "fitb",
     "correctAnswer": "sabırlı",
-    "sentenceWithBlank": "Olumsuz durumlar karşısında duygu, düşünce ve davranışlarını kontrol ederek ___ olmaya gayret ederiz."
+    "title": "Boşluk Doldurma"
   },
   {
+    "type": "fitb",
+    "correctAnswer": "yarısıdır",
     "options": [
       "tamamıdır",
       "yarısıdır",
       "köprüsüdür",
       "kaynağıdır"
     ],
-    "sentenceWithBlank": "Hz. Peygamber “... Oruç sabrın ___...” buyurarak oruç ibadetiyle sabır arasındaki ilişkiye dikkat çekmiştir.",
-    "type": "fitb",
-    "correctAnswer": "yarısıdır",
-    "title": "Boşluk Doldurma"
+    "title": "Boşluk Doldurma",
+    "sentenceWithBlank": "Hz. Peygamber “... Oruç sabrın ___...” buyurarak oruç ibadetiyle sabır arasındaki ilişkiye dikkat çekmiştir."
   },
   {
-    "type": "fitb",
+    "title": "Boşluk Doldurma",
     "options": [
       "yardımseverlik",
       "çalışkanlık",
       "nezaket",
       "disiplin"
     ],
-    "sentenceWithBlank": "İftar davetleri, fitre ve sadakalar; ___, cömertlik ve dayanışma gibi ahlaki değerlerin kazanılmasında önemli bir rol oynar.",
     "correctAnswer": "yardımseverlik",
-    "title": "Boşluk Doldurma"
+    "sentenceWithBlank": "İftar davetleri, fitre ve sadakalar; ___, cömertlik ve dayanışma gibi ahlaki değerlerin kazanılmasında önemli bir rol oynar.",
+    "type": "fitb"
   },
   {
-    "correctAnswer": "bencillik",
+    "type": "fitb",
     "options": [
       "gurur",
       "kıskançlık",
       "bencillik",
       "öfke"
     ],
+    "correctAnswer": "bencillik",
     "sentenceWithBlank": "Oruç tutan insan aç kimselerin hâlinden daha iyi anlar, ___ ve kibir gibi kötü davranışlardan uzak durur.",
-    "title": "Boşluk Doldurma",
-    "type": "fitb"
+    "title": "Boşluk Doldurma"
   },
   {
+    "title": "Cümle Düzeltme (Veri Bankası)",
     "type": "sentenceScramble",
     "correctSentence": "Hz. Peygamber “Oruç sabrın yarısıdır.” buyurarak oruç ibadetiyle sabır arasındaki ilişkiye dikkat çekmiştir.",
-    "title": "Cümle Düzeltme (Veri Bankası)",
     "scrambledSentence": "ibadetiyle Hz. buyurarak Peygamber çekmiştir. “Oruç arasındaki oruç yarısıdır.” ilişkiye dikkat sabır sabrın"
   },
   {
-    "type": "fitb",
+    "title": "Boşluk Doldurma",
+    "correctAnswer": "şükreder",
     "options": [
       "dua eder",
       "tavaf eder",
       "şükreder",
       "sabahlar"
     ],
-    "title": "Boşluk Doldurma",
     "sentenceWithBlank": "Kendisine verilen tüm nimetler için Allah’a (cc) ___ ve bunları israf etmez.",
-    "correctAnswer": "şükreder"
+    "type": "fitb"
   },
   {
+    "type": "fitb",
+    "correctAnswer": "yardımlaşmak",
+    "sentenceWithBlank": "Oruç ibadeti sayesinde eş dost, akraba ve komşularla ___ öğreniriz.",
     "options": [
       "yemek",
       "yardımlaşmak",
       "konuşmak",
       "gezmek"
     ],
-    "title": "Boşluk Doldurma",
-    "sentenceWithBlank": "Oruç ibadeti sayesinde eş dost, akraba ve komşularla ___ öğreniriz.",
-    "correctAnswer": "yardımlaşmak",
-    "type": "fitb"
+    "title": "Boşluk Doldurma"
   },
   {
+    "title": "Boşluk Doldurma",
+    "sentenceWithBlank": "Oruç ibadeti sayesinde yoksullarla ve kimsesizlerle ___ öğreniriz.",
     "options": [
       "kavga etmek",
       "paylaşmak",
       "uzak durmak",
       "kıskanmak"
     ],
-    "sentenceWithBlank": "Oruç ibadeti sayesinde yoksullarla ve kimsesizlerle ___ öğreniriz.",
     "type": "fitb",
-    "title": "Boşluk Doldurma",
     "correctAnswer": "paylaşmak"
   },
   {
-    "title": "Boşluk Doldurma",
     "options": [
       "pes etmek",
       "kaçmak",
@@ -572,25 +578,26 @@
       "kızmak"
     ],
     "sentenceWithBlank": "Oruç ibadeti sayesinde zorluklara ___ öğreniriz.",
-    "type": "fitb",
-    "correctAnswer": "sabretmek"
+    "correctAnswer": "sabretmek",
+    "title": "Boşluk Doldurma",
+    "type": "fitb"
   },
   {
-    "correctSentence": "Kim Allah’a inanarak ve karşılığını Allah’tan bekleyerek ramazan orucunu tutarsa geçmiş günahları bağışlanır.",
     "type": "sentenceScramble",
-    "scrambledSentence": "Kim günahları geçmiş Allah’a ramazan Allah’tan orucunu bekleyerek karşılığını bağışlanır. inanarak tutarsa ve",
-    "title": "Cümle Düzeltme (Veri Bankası)"
+    "correctSentence": "Kim Allah’a inanarak ve karşılığını Allah’tan bekleyerek ramazan orucunu tutarsa geçmiş günahları bağışlanır.",
+    "title": "Cümle Düzeltme (Veri Bankası)",
+    "scrambledSentence": "Kim günahları geçmiş Allah’a ramazan Allah’tan orucunu bekleyerek karşılığını bağışlanır. inanarak tutarsa ve"
   },
   {
     "type": "fitb",
+    "correctAnswer": "şükretmek",
+    "title": "Boşluk Doldurma",
     "options": [
       "istemek",
       "saygı duymak",
       "şükretmek",
       "unutmak"
     ],
-    "title": "Boşluk Doldurma",
-    "correctAnswer": "şükretmek",
     "sentenceWithBlank": "Oruç ibadeti sayesinde Allah’ın (cc) verdiği nimetlere ___ öğreniriz."
   },
   {
@@ -600,26 +607,25 @@
       "Sabır",
       "Yardımseverlik"
     ],
-    "title": "Çoktan Seçmeli",
-    "question": "Oruç ibadetinin insana kazandırdığı ahlaki değerlerden biri değildir?",
+    "type": "mcq",
     "correctAnswer": "Bencillik",
-    "type": "mcq"
+    "title": "Çoktan Seçmeli",
+    "question": "Oruç ibadetinin insana kazandırdığı ahlaki değerlerden biri değildir?"
   },
   {
-    "correctAnswer": "Hücrelerin yenilenerek insan vücudunun hastalıklara karşı dirençli hâle gelmesi",
-    "title": "Çoktan Seçmeli",
     "question": "Oruç ibadetinin sağlık açısından faydaları arasında metinde belirtilen aşağıdakilerden hangisidir?",
+    "correctAnswer": "Hücrelerin yenilenerek insan vücudunun hastalıklara karşı dirençli hâle gelmesi",
     "options": [
       "Hücrelerin yenilenerek insan vücudunun hastalıklara karşı dirençli hâle gelmesi",
       "Uyku düzenini tamamen bozması",
       "Sadece susuz kalmaya neden olması",
       "Kilo alımını hızlandırması"
     ],
-    "type": "mcq"
+    "type": "mcq",
+    "title": "Çoktan Seçmeli"
   },
   {
-    "question": "Hz. Peygamber'in \"Oruç sabrın yarısıdır...\" hadisiyle orucun hangi yönüne dikkat çekilmiştir?",
-    "title": "Çoktan Seçmeli",
+    "correctAnswer": "Oruç ile sabır arasındaki derin ilişkiye",
     "options": [
       "Orucun sadece aç kalmak olduğuna",
       "Orucun toplumsal eğlencelere katkısına",
@@ -627,24 +633,25 @@
       "Orucun sadece fiziksel bir eylem olduğuna"
     ],
     "type": "mcq",
-    "correctAnswer": "Oruç ile sabır arasındaki derin ilişkiye"
+    "question": "Hz. Peygamber'in \"Oruç sabrın yarısıdır...\" hadisiyle orucun hangi yönüne dikkat çekilmiştir?",
+    "title": "Çoktan Seçmeli"
   },
   {
     "title": "Çoktan Seçmeli",
+    "question": "Ramazan ayında iftar davetleri, fitre ve sadakalar, hangi ahlaki değerlerin kazanılmasında önemli rol oynar?",
     "options": [
       "Yardımseverlik, cömertlik ve dayanışma",
       "Tembellik ve vurdumduymazlık",
       "İsraf ve gösteriş",
       "Kibir ve bencillik"
     ],
-    "question": "Ramazan ayında iftar davetleri, fitre ve sadakalar, hangi ahlaki değerlerin kazanılmasında önemli rol oynar?",
-    "type": "mcq",
-    "correctAnswer": "Yardımseverlik, cömertlik ve dayanışma"
+    "correctAnswer": "Yardımseverlik, cömertlik ve dayanışma",
+    "type": "mcq"
   },
   {
-    "title": "Cümle Düzeltme (Veri Bankası)",
     "type": "sentenceScramble",
-    "scrambledSentence": "oynar. rol sadakalar; davetleri, İftar önemli kazanılmasında dayanışma ve gibi fitre cömertlik değerlerin ve bir yardımseverlik, ahlaki",
-    "correctSentence": "İftar davetleri, fitre ve sadakalar; yardımseverlik, cömertlik ve dayanışma gibi ahlaki değerlerin kazanılmasında önemli bir rol oynar."
+    "correctSentence": "İftar davetleri, fitre ve sadakalar; yardımseverlik, cömertlik ve dayanışma gibi ahlaki değerlerin kazanılmasında önemli bir rol oynar.",
+    "title": "Cümle Düzeltme (Veri Bankası)",
+    "scrambledSentence": "oynar. rol sadakalar; davetleri, İftar önemli kazanılmasında dayanışma ve gibi fitre cömertlik değerlerin ve bir yardımseverlik, ahlaki"
   }
 ]

@@ -1,14 +1,13 @@
 [
   {
-    "thoughtStarter": "Sizce bir insan her türlü kötülükten, kıskançlıktan ve görünmeyen tehlikelerden korunmak için ne yapmalıdır? Düşüncelerinizi arkadaşlarınızla paylaşın.",
-    "tag": "Merak & Düşünce Sorusu",
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "thoughtStarter": "Sizce bir insan her türlü kötülükten, kıskançlıktan ve görünmeyen tehlikelerden korunmak için ne yapmalıdır? Düşüncelerinizi arkadaşlarınızla paylaşın.",
     "type": "hookQuestion",
+    "question": "Kendinizi karanlıkta, korktuğunuzda veya güvensiz hissettiğinizde kime ve nasıl sığınırsınız?",
     "isPublished": true,
-    "question": "Kendinizi karanlıkta, korktuğunuzda veya güvensiz hissettiğinizde kime ve nasıl sığınırsınız?"
+    "tag": "Merak & Düşünce Sorusu"
   },
   {
-    "title": "Öğrenme Hedefleri",
     "items": [
       "Felak Suresini okuyabileceğim.",
       "Felak Suresinin anlamını yorumlayabileceğim.",
@@ -16,6 +15,7 @@
       "Peygamberlerin insanlara rehberliği hakkında bilgi toplayabileceğim.",
       "Peygamberlerin insanlara rehberliği hakkında bir sunu hazırlayabileceğim."
     ],
+    "title": "Öğrenme Hedefleri",
     "type": "objectiveList"
   },
   {
@@ -25,52 +25,57 @@
   },
   {
     "type": "content",
-    "content": "<ul><li>Muavvizeteyn</li><li>Haset</li><li>Felak</li></ul>",
-    "title": "Anahtar Kavramlar (Veri Bankası)"
+    "title": "Anahtar Kavramlar (Veri Bankası)",
+    "content": "<ul><li>Muavvizeteyn</li><li>Haset</li><li>Felak</li></ul>"
   },
   {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "activityLabel": "Kelime Avı",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "unitId": "JiPLN1sC9hQG8PF6us3G",
     "topicId": "sKQLddYwFN48D7kA4yPd",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "isPublished": true,
-    "type": "activityLink",
-    "activityLabel": "Kelime Avı",
-    "activityType": "/oyunlar/kelime-avi/oyun",
-    "title": "🎮 Kelime Avı Etkinliği"
+    "isPublished": true
   },
   {
-    "type": "content",
+    "content": "<ul><li>Felak Suresi, Kuran-ı Kerim'in 113.suresidir.</li><li>Mekke'de inmiştir ve 5 ayetten oluşur.</li><li>'Felak', 'yarılma, çatlama, şafak sökmesi' anlamlarına gelir.</li></ul>",
     "title": "Felak Suresi'ne Giriş",
-    "content": "<ul><li>Felak Suresi, Kuran-ı Kerim'in 113.suresidir.</li><li>Mekke'de inmiştir ve 5 ayetten oluşur.</li><li>'Felak', 'yarılma, çatlama, şafak sökmesi' anlamlarına gelir.</li></ul>"
+    "type": "content"
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Felak Suresi",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-1-4-felak-suresi.pdf",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "htmlSlide",
     "htmlContent": "<!DOCTYPE html><html lang='tr'><head><meta charset='UTF-8'><script src='https://cdn.tailwindcss.com'></script><style>@import url('https://fonts.googleapis.com/css2?family=Amiri&display=swap'); .arabic-text { font-family: 'Amiri', serif; }</style></head><body class='bg-slate-950 text-white p-4 md:p-6 font-sans flex flex-col items-center justify-center min-h-screen'><div class='max-w-5xl w-full bg-slate-900 rounded-2xl p-6 shadow-2xl border border-slate-800'><div class='text-center mb-6'><span class='bg-emerald-500/10 text-emerald-400 text-xs font-semibold px-3 py-1 rounded-full border border-emerald-500/20'>Kur'an-ı Kerim Sesli Dinleme ve Takip Ekranı</span><h1 class='text-2xl md:text-3xl font-bold mt-2 text-emerald-400'>Felak Suresi Dinleme Çalışması</h1><p class='text-slate-400 text-sm mt-1'>Ayetlerin yanındaki dinle butonuna basarak her ayeti veya tüm sureyi sesli olarak dinleyebilirsiniz.</p><div class='mt-4 flex justify-center gap-3'><button onclick='playAll()' id='play-all-btn' class='bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-semibold px-5 py-2.5 rounded-xl shadow-lg transition flex items-center gap-2'><span>▶️</span> Tüm Sureyi Dinle</button><button onclick='stopAudio()' class='bg-slate-800 hover:bg-slate-700 text-slate-300 text-sm font-semibold px-4 py-2.5 rounded-xl border border-slate-700 transition flex items-center gap-2'><span>⏹️</span> Durdur</button></div></div><div class='space-y-4'><div id='verse-card-1' class='p-5 bg-slate-950 rounded-xl border border-slate-800 hover:border-emerald-500/50 transition flex flex-col md:flex-row justify-between items-stretch md:items-center gap-4'><div class='flex items-start gap-4 flex-1'><button onclick='playVerse(1)' id='btn-1' class='bg-emerald-600/20 hover:bg-emerald-600 text-emerald-400 hover:text-white font-bold w-10 h-10 rounded-full flex items-center justify-center shrink-0 transition border border-emerald-500/30 text-base mt-1' title='Ayeti Dinle'>▶</button><div class='flex-1'><div class='flex items-center gap-2'><span class='bg-slate-800 text-emerald-400 text-xs font-bold px-2 py-0.5 rounded'>1. Ayet</span><p class='text-base md:text-lg font-semibold text-emerald-300 tracking-wide'>Ḳul eûzü birabbil felaḳ</p></div><p class='text-sm text-slate-300 mt-1.5'>De ki: \"Sabahın Rabb’ine sığınırım.\" (Felak Suresi, 1. Ayet)</p></div></div><div class='text-right md:pl-4 border-t border-slate-800/50 md:border-t-0 pt-3 md:pt-0 flex flex-col justify-center'><p class='text-3xl md:text-4xl text-emerald-300 arabic-text leading-relaxed' dir='rtl'>قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ</p></div></div><div id='verse-card-2' class='p-5 bg-slate-950 rounded-xl border border-slate-800 hover:border-emerald-500/50 transition flex flex-col md:flex-row justify-between items-stretch md:items-center gap-4'><div class='flex items-start gap-4 flex-1'><button onclick='playVerse(2)' id='btn-2' class='bg-emerald-600/20 hover:bg-emerald-600 text-emerald-400 hover:text-white font-bold w-10 h-10 rounded-full flex items-center justify-center shrink-0 transition border border-emerald-500/30 text-base mt-1' title='Ayeti Dinle'>▶</button><div class='flex-1'><div class='flex items-center gap-2'><span class='bg-slate-800 text-emerald-400 text-xs font-bold px-2 py-0.5 rounded'>2. Ayet</span><p class='text-base md:text-lg font-semibold text-slate-100 tracking-wide'>Min şerri mâ ḫalaḳ</p></div><p class='text-sm text-slate-300 mt-1.5'>Yarattığı şeylerden gelebilecek kötülüklerden, (Felak Suresi, 2. Ayet)</p></div></div><div class='text-right md:pl-4 border-t border-slate-800/50 md:border-t-0 pt-3 md:pt-0 flex flex-col justify-center'><p class='text-3xl md:text-4xl text-emerald-300 arabic-text leading-relaxed' dir='rtl'>مِنْ شَرِّ مَا خَلَقَ</p></div></div><div id='verse-card-3' class='p-5 bg-slate-950 rounded-xl border border-slate-800 hover:border-emerald-500/50 transition flex flex-col md:flex-row justify-between items-stretch md:items-center gap-4'><div class='flex items-start gap-4 flex-1'><button onclick='playVerse(3)' id='btn-3' class='bg-emerald-600/20 hover:bg-emerald-600 text-emerald-400 hover:text-white font-bold w-10 h-10 rounded-full flex items-center justify-center shrink-0 transition border border-emerald-500/30 text-base mt-1' title='Ayeti Dinle'>▶</button><div class='flex-1'><div class='flex items-center gap-2'><span class='bg-slate-800 text-emerald-400 text-xs font-bold px-2 py-0.5 rounded'>3. Ayet</span><p class='text-base md:text-lg font-semibold text-slate-100 tracking-wide'>Ve min şerri ğâsiḳin iẕâ veḳab</p></div><p class='text-sm text-slate-300 mt-1.5'>Karanlığı çöktüğü zaman gecenin şerrinden, (Felak Suresi, 3. Ayet)</p></div></div><div class='text-right md:pl-4 border-t border-slate-800/50 md:border-t-0 pt-3 md:pt-0 flex flex-col justify-center'><p class='text-3xl md:text-4xl text-emerald-300 arabic-text leading-relaxed' dir='rtl'>وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ</p></div></div><div id='verse-card-4' class='p-5 bg-slate-950 rounded-xl border border-slate-800 hover:border-emerald-500/50 transition flex flex-col md:flex-row justify-between items-stretch md:items-center gap-4'><div class='flex items-start gap-4 flex-1'><button onclick='playVerse(4)' id='btn-4' class='bg-emerald-600/20 hover:bg-emerald-600 text-emerald-400 hover:text-white font-bold w-10 h-10 rounded-full flex items-center justify-center shrink-0 transition border border-emerald-500/30 text-base mt-1' title='Ayeti Dinle'>▶</button><div class='flex-1'><div class='flex items-center gap-2'><span class='bg-slate-800 text-emerald-400 text-xs font-bold px-2 py-0.5 rounded'>4. Ayet</span><p class='text-base md:text-lg font-semibold text-slate-100 tracking-wide'>Ve min şerrin neffâsâti fil uḳad</p></div><p class='text-sm text-slate-300 mt-1.5'>Düğümlere üfürenlerin şerrinden, (Felak Suresi, 4. Ayet)</p></div></div><div class='text-right md:pl-4 border-t border-slate-800/50 md:border-t-0 pt-3 md:pt-0 flex flex-col justify-center'><p class='text-3xl md:text-4xl text-emerald-300 arabic-text leading-relaxed' dir='rtl'>وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ</p></div></div><div id='verse-card-5' class='p-5 bg-slate-950 rounded-xl border border-slate-800 hover:border-emerald-500/50 transition flex flex-col md:flex-row justify-between items-stretch md:items-center gap-4'><div class='flex items-start gap-4 flex-1'><button onclick='playVerse(5)' id='btn-5' class='bg-emerald-600/20 hover:bg-emerald-600 text-emerald-400 hover:text-white font-bold w-10 h-10 rounded-full flex items-center justify-center shrink-0 transition border border-emerald-500/30 text-base mt-1' title='Ayeti Dinle'>▶</button><div class='flex-1'><div class='flex items-center gap-2'><span class='bg-slate-800 text-emerald-400 text-xs font-bold px-2 py-0.5 rounded'>5. Ayet</span><p class='text-base md:text-lg font-semibold text-slate-100 tracking-wide'>Ve min şerri ḥâsidin iẕâ ḥased</p></div><p class='text-sm text-slate-300 mt-1.5'>Kıskandığı vakit kıskanç kişinin şerrinden! (Felak Suresi, 5. Ayet)</p></div></div><div class='text-right md:pl-4 border-t border-slate-800/50 md:border-t-0 pt-3 md:pt-0 flex flex-col justify-center'><p class='text-3xl md:text-4xl text-emerald-300 arabic-text leading-relaxed' dir='rtl'>وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ</p></div></div></div><div class='mt-6 p-4 bg-slate-950 rounded-xl border border-slate-800 text-center flex items-center justify-between'><span class='text-xs text-emerald-400 font-medium'>🎧 Ses Okuduğu Esnada Ayet Kartı Vurgulanır</span><span class='text-xs text-slate-500'>Ses Kaynağı: Kıraat - Mişari Râşid el-Afasî</span></div></div><script>let currentAudio = null; let autoNext = false; let currentVerse = 0; const audioUrls = { 1: 'https://cdn.islamic.network/quran/audio/128/ar.alafasy/6226.mp3', 2: 'https://cdn.islamic.network/quran/audio/128/ar.alafasy/6227.mp3', 3: 'https://cdn.islamic.network/quran/audio/128/ar.alafasy/6228.mp3', 4: 'https://cdn.islamic.network/quran/audio/128/ar.alafasy/6229.mp3', 5: 'https://cdn.islamic.network/quran/audio/128/ar.alafasy/6230.mp3' }; function resetStyles() { for(let i=1; i<=5; i++){ const card = document.getElementById('verse-card-'+i); const btn = document.getElementById('btn-'+i); if(card) { card.classList.remove('border-emerald-500', 'bg-emerald-950/30'); card.classList.add('border-slate-800', 'bg-slate-950'); } if(btn) { btn.innerHTML = '▶'; btn.classList.remove('bg-emerald-500', 'text-white'); btn.classList.add('bg-emerald-600/20', 'text-emerald-400'); } } } function stopAudio() { autoNext = false; if(currentAudio) { currentAudio.pause(); currentAudio.currentTime = 0; currentAudio = null; } resetStyles(); } function playVerse(num, isAuto = false) { if (!isAuto) { autoNext = false; } if(currentAudio) { currentAudio.pause(); currentAudio.currentTime = 0; currentAudio = null; } resetStyles(); currentVerse = num; const url = audioUrls[num]; if(!url) return; const card = document.getElementById('verse-card-'+num); const btn = document.getElementById('btn-'+num); if(card) { card.classList.remove('border-slate-800', 'bg-slate-950'); card.classList.add('border-emerald-500', 'bg-emerald-950/30'); } if(btn) { btn.innerHTML = '🔊'; btn.classList.add('bg-emerald-500', 'text-white'); } currentAudio = new Audio(); currentAudio.src = url; currentAudio.load(); currentAudio.play().then(() => { }).catch(e => { console.log('Audio play error:', e); alert('Ses çalınamadı. Lütfen tarayıcı izinlerini kontrol edin veya tekrar deneyin.'); }); currentAudio.onended = () => { resetStyles(); if(autoNext && currentVerse < 5) { playVerse(currentVerse + 1, true); } else { autoNext = false; } }; } function playAll() { autoNext = true; playVerse(1, true); }</script></body></html>",
     "title": "🔊 Felak Suresi Sesli Ayet Takibi ve Dinleme Ekranı",
-    "isPublished": true,
-    "type": "htmlSlide"
+    "isPublished": true
   },
   {
-    "content": "<ul><li>Felak Suresi, kötülüklerden Allah'a sığınmayı öğütler.</li><li>Gecenin, düğümlere üfüren büyücülerin, kıskançların ve yaratılmış diğer tüm kötülüklerin şerrinden Allah'a sığınılması gerektiği vurgulanır.</li></ul>",
     "title": "Sure'nin Konusu",
-    "type": "content"
+    "type": "content",
+    "content": "<ul><li>Felak Suresi, kötülüklerden Allah'a sığınmayı öğütler.</li><li>Gecenin, düğümlere üfüren büyücülerin, kıskançların ve yaratılmış diğer tüm kötülüklerin şerrinden Allah'a sığınılması gerektiği vurgulanır.</li></ul>"
   },
   {
-    "title": "Felak Suresi",
     "content": "FELAK SURESİ ANLAMI\n<ul><li>Rahmân ve Rahîm olan Allah’ın adıyla.</li>\n\n<li>1.De ki: ben, karanlığı yarıp sabahı ortaya çıkaran Rabbe sığınırım,</li>\n<li>2.Yarattığı şeylerin şerrinden,</li>\n<li>3.Karanlığı çöktüğü zaman gecenin şerrinden,</li>\n<li>4.Düğümlere üfleyenlerin şerrinden,</li>\n<li>5.Ve hased ettiği zaman hasedçinin şerrinden. (Allah’a sığınırım).</li></ul>\n",
-    "type": "content"
+    "type": "content",
+    "title": "Felak Suresi"
   },
   {
     "title": "Sure'nin Mesajları",
-    "content": "<ul><li>Felak Suresi, insanlara Allah'a güvenmeyi, kötülüklerden korunmak için O'na sığınmayı ve her türlü kötülüğün ancak Allah'ın izniyle gerçekleşebileceğini hatırlatır.</li></ul>",
-    "type": "content"
+    "type": "content",
+    "content": "<ul><li>Felak Suresi, insanlara Allah'a güvenmeyi, kötülüklerden korunmak için O'na sığınmayı ve her türlü kötülüğün ancak Allah'ın izniyle gerçekleşebileceğini hatırlatır.</li></ul>"
   },
   {
-    "title": "Bilgi Kartları (Veri Bankası)",
-    "type": "flashcard",
     "cards": [
       {
-        "definition": "Kıskançlık",
-        "term": "Haset"
+        "term": "Haset",
+        "definition": "Kıskançlık"
       },
       {
         "term": "Muavvizeteyn",
@@ -80,27 +85,29 @@
         "definition": "Sabah aydınlığı, şafak",
         "term": "Felak"
       }
-    ]
+    ],
+    "type": "flashcard",
+    "title": "Bilgi Kartları (Veri Bankası)"
   },
   {
-    "title": "Anagram Kartları (Veri Bankası)",
     "cards": [
       {
-        "correctAnswer": "Muavvizeteyn",
         "definition": "İpucu: Bu kelime \"Muavvizeteyn\"",
+        "correctAnswer": "Muavvizeteyn",
         "scrambledWord": "EZENİTVVAUYM"
       },
       {
-        "definition": "İpucu: Bu kelime \"Haset\"",
         "scrambledWord": "AEHST",
+        "definition": "İpucu: Bu kelime \"Haset\"",
         "correctAnswer": "Haset"
       },
       {
-        "correctAnswer": "Felak",
         "definition": "İpucu: Bu kelime \"Felak\"",
+        "correctAnswer": "Felak",
         "scrambledWord": "AELFK"
       }
     ],
+    "title": "Anagram Kartları (Veri Bankası)",
     "type": "anagramFlashcard"
   },
   {
@@ -110,51 +117,50 @@
   },
   {
     "title": "📊 Felak Suresi'nin İçeriği ve Sığınılan Durumlar Tablosu",
-    "tableTitle": "Felak Suresi Ayet Anlamları ve Çıkarılacak Mesajlar",
-    "type": "categoryTable",
     "description": "Felak Suresi, insanın hayatı boyunca karşılaşabileceği çeşitli kötülüklerden Allah'a sığınmasını öğreten koruyucu bir suredir.",
+    "isPublished": true,
     "categories": [
       {
-        "name": "Kendilerinden Sığınılan Kötülükler",
+        "badge": "Şerr ve Tehlikeler",
+        "color": "amber",
         "items": [
           "Yaratılmış bütün varlıkların gelebilecek kötülükleri (Min şerri mâ halak)",
           "Karanlığı çöktüğü zaman gecenin şerri (Ve min şerri ğâsikin izâ vekab)",
           "Kötü niyetli kişilerin ve büyücülerin şerri (Ve min şerri neffâsâti fil ukad)",
           "Kıskançlık besleyen kişinin haset ettiği zamanki şerri (Ve min şerri hâsidin izâ hased)"
         ],
-        "color": "amber",
-        "badge": "Şerr ve Tehlikeler"
+        "name": "Kendilerinden Sığınılan Kötülükler"
       },
       {
-        "name": "Sığınılan Yüce Makam",
         "items": [
           "Şafak vaktinin ve sabahın tek sahibi olan Yüce Allah (Kul eûzü birabbil felak)",
           "Tüm evreni yaratan, koruyan ve gözeten tek ilah",
           "Zor anlarda ve korkularda sığınılacak tek güvenli sığınak"
         ],
+        "name": "Sığınılan Yüce Makam",
         "color": "emerald",
         "badge": "Sabahın Rabb'i Allah"
       },
       {
-        "name": "Hayatımıza Aktarılacak Kazanımlar",
         "items": [
           "Sadece Allah'a güvenmeli ve tüm kötülüklerden O'na sığınmalıyız",
           "Kıskançlık (haset) gibi olumsuz duygulardan uzak durmalıyız",
           "Felak Suresi'ni okuyarak manevi olarak kendimizi koruma altına almalıyız"
         ],
-        "color": "indigo",
-        "badge": "Manevi Tutumlar"
+        "name": "Hayatımıza Aktarılacak Kazanımlar",
+        "badge": "Manevi Tutumlar",
+        "color": "indigo"
       }
     ],
-    "isPublished": true
+    "type": "categoryTable",
+    "tableTitle": "Felak Suresi Ayet Anlamları ve Çıkarılacak Mesajlar"
   },
   {
     "type": "trueFalseList",
-    "title": "Doğru/Yanlış Alıştırması",
     "questions": [
       {
-        "isTrue": true,
-        "statement": "Felak Suresi, Kuran-ı Kerim'de yer alan bir suredir."
+        "statement": "Felak Suresi, Kuran-ı Kerim'de yer alan bir suredir.",
+        "isTrue": true
       },
       {
         "statement": "Felak Suresi, insanların kötülüklerden Allah'a sığınmasını öğütler.",
@@ -169,34 +175,35 @@
         "statement": "Felak Suresi, gündüzün şerrinden Allah'a sığınmayı tavsiye eder."
       },
       {
-        "isTrue": true,
-        "statement": "Felak Suresi, Nas Suresi ile birlikte okunması tavsiye edilen surelerdendir."
+        "statement": "Felak Suresi, Nas Suresi ile birlikte okunması tavsiye edilen surelerdendir.",
+        "isTrue": true
       }
-    ]
+    ],
+    "title": "Doğru/Yanlış Alıştırması"
   },
   {
     "scrambledSentence": "denir. “kendileriyle ikisine anlamında birden surelerinin (cc) Allah’a Nâs sığınılan” ve Felak “Muavvizeteyn”",
-    "type": "sentenceScramble",
     "title": "Cümle Düzeltme (Veri Bankası)",
-    "correctSentence": "Felak ve Nâs surelerinin ikisine birden “kendileriyle Allah’a (cc) sığınılan” anlamında “Muavvizeteyn” denir."
+    "correctSentence": "Felak ve Nâs surelerinin ikisine birden “kendileriyle Allah’a (cc) sığınılan” anlamında “Muavvizeteyn” denir.",
+    "type": "sentenceScramble"
   },
   {
-    "title": "Cümle Düzeltme (Veri Bankası)",
     "correctSentence": "Felak suresi, adını birinci ayette geçen “sabah aydınlığı, şafak” anlamlarına gelen “felak” kelimesinden alır.",
     "type": "sentenceScramble",
-    "scrambledSentence": "“felak” “sabah alır. suresi, adını birinci Felak anlamlarına gelen ayette geçen aydınlığı, kelimesinden şafak”"
+    "scrambledSentence": "“felak” “sabah alır. suresi, adını birinci Felak anlamlarına gelen ayette geçen aydınlığı, kelimesinden şafak”",
+    "title": "Cümle Düzeltme (Veri Bankası)"
   },
   {
+    "title": "Boşluk Doldurma",
+    "correctAnswer": "5",
     "options": [
       "3",
       "5",
       "7",
       "9"
     ],
-    "correctAnswer": "5",
-    "sentenceWithBlank": "Felak Suresi, ___ ayetten oluşur.",
-    "title": "Boşluk Doldurma",
-    "type": "fitb"
+    "type": "fitb",
+    "sentenceWithBlank": "Felak Suresi, ___ ayetten oluşur."
   },
   {
     "title": "Boşluk Doldurma",
@@ -206,12 +213,12 @@
       "Öğle",
       "İkindi"
     ],
-    "correctAnswer": "Sabah",
+    "type": "fitb",
     "sentenceWithBlank": "Felak Suresinde, ___ Rabbine sığınmaktan bahsedilir.",
-    "type": "fitb"
+    "correctAnswer": "Sabah"
   },
   {
-    "title": "Boşluk Doldurma",
+    "sentenceWithBlank": "Felak Suresi, ____ surelerinden biridir.",
     "options": [
       "Medeni",
       "Mekki",
@@ -219,23 +226,23 @@
       "Kudüs"
     ],
     "correctAnswer": "Mekki",
-    "sentenceWithBlank": "Felak Suresi, ____ surelerinden biridir.",
-    "type": "fitb"
+    "type": "fitb",
+    "title": "Boşluk Doldurma"
   },
   {
     "correctAnswer": "sığınma",
-    "sentenceWithBlank": "Felak Suresinde, kıskanan kişinin şerrinden de Allah'a ___ dilenir.",
-    "type": "fitb",
+    "title": "Boşluk Doldurma",
     "options": [
       "sığınma",
       "uzaklaşma",
       "kurtulma",
       "korunma"
     ],
-    "title": "Boşluk Doldurma"
+    "type": "fitb",
+    "sentenceWithBlank": "Felak Suresinde, kıskanan kişinin şerrinden de Allah'a ___ dilenir."
   },
   {
-    "title": "Boşluk Doldurma",
+    "sentenceWithBlank": "Felak Suresinde, düğümlere üfürenlerin şerrinden Allah'a ___ istenir.",
     "correctAnswer": "sığınma",
     "type": "fitb",
     "options": [
@@ -244,13 +251,13 @@
       "bereket",
       "şifa"
     ],
-    "sentenceWithBlank": "Felak Suresinde, düğümlere üfürenlerin şerrinden Allah'a ___ istenir."
+    "title": "Boşluk Doldurma"
   },
   {
-    "type": "mcq",
-    "question": "Felak Suresinde Allah'a sığınmamız tavsiye edilen kötülüklerden biri hangisidir?",
     "correctAnswer": "Kıskananların şerri",
     "title": "Çoktan Seçmeli",
+    "question": "Felak Suresinde Allah'a sığınmamız tavsiye edilen kötülüklerden biri hangisidir?",
+    "type": "mcq",
     "options": [
       "Yalan söyleyenlerin şerri",
       "Kıskananların şerri",
@@ -259,53 +266,53 @@
     ]
   },
   {
+    "question": "Felak Suresi kaç ayetten oluşur?",
     "options": [
       "3",
       "5",
       "7",
       "9"
     ],
-    "question": "Felak Suresi kaç ayetten oluşur?",
-    "type": "mcq",
+    "title": "Çoktan Seçmeli",
     "correctAnswer": "5",
-    "title": "Çoktan Seçmeli"
+    "type": "mcq"
   },
   {
-    "type": "mcq",
+    "title": "Çoktan Seçmeli",
+    "correctAnswer": "Nas Suresi",
+    "question": "Felak Suresi hangi sure ile benzer konulara değinir?",
     "options": [
       "Nas Suresi",
       "İhlas Suresi",
       "Fatiha Suresi",
       "Bakara Suresi"
     ],
-    "correctAnswer": "Nas Suresi",
-    "title": "Çoktan Seçmeli",
-    "question": "Felak Suresi hangi sure ile benzer konulara değinir?"
+    "type": "mcq"
   },
   {
-    "title": "Cümle Düzeltme (Veri Bankası)",
-    "correctSentence": "Hz. Muhammed (sav), Felak ve Nâs surelerinin kötülüklere karşı sabah ve akşam üçer defa okunmasını tavsiye etmiş, kendisi de bunu uygulayarak Müslümanlara örnek olmuştur.",
     "scrambledSentence": "ve okunmasını Felak de akşam Nâs (sav), olmuştur. kötülüklere üçer surelerinin bunu Muhammed Müslümanlara uygulayarak etmiş, sabah kendisi tavsiye karşı ve örnek defa Hz.",
-    "type": "sentenceScramble"
+    "title": "Cümle Düzeltme (Veri Bankası)",
+    "type": "sentenceScramble",
+    "correctSentence": "Hz. Muhammed (sav), Felak ve Nâs surelerinin kötülüklere karşı sabah ve akşam üçer defa okunmasını tavsiye etmiş, kendisi de bunu uygulayarak Müslümanlara örnek olmuştur."
   },
   {
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "activityLabel": "Kavram Avı",
-    "topicId": "sKQLddYwFN48D7kA4yPd",
-    "isPublished": true,
+    "title": "🎮 Kavram Avı Etkinliği",
     "unitId": "JiPLN1sC9hQG8PF6us3G",
     "type": "activityLink",
     "activityType": "/oyunlar/kavram-avi/oyun",
-    "title": "🎮 Kavram Avı Etkinliği"
+    "activityLabel": "Kavram Avı",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "isPublished": true,
+    "topicId": "sKQLddYwFN48D7kA4yPd"
   },
   {
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
     "isPublished": true,
     "unitId": "JiPLN1sC9hQG8PF6us3G",
-    "type": "activityLink",
-    "courseId": "r5TWTCIlp018sP37lPL3",
     "topicId": "sKQLddYwFN48D7kA4yPd",
     "activityLabel": "Kavram Eşleştirme",
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "type": "activityLink",
     "activityType": "/oyunlar/eslestirme/oyun"
   }
 ]

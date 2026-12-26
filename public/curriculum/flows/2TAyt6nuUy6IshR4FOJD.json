@@ -1,65 +1,72 @@
 [
   {
-    "type": "hookQuestion",
+    "isPublished": true,
     "question": "Allah insanlara akıl verdiği halde neden ayrıca vahiy ve peygamberler gönderme ihtiyacı duymuştur?",
-    "tag": "Merak & Düşünce Sorusu",
-    "thoughtStarter": "Sizce sadece aklımızı kullanarak 'Ben kimim?' veya 'Ölümden sonra hayat var mı?' gibi soruların cevaplarını kesin olarak bulabilir miyiz? Düşüncelerinizi arkadaşlarınızla paylaşın.",
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
-    "isPublished": true
+    "tag": "Merak & Düşünce Sorusu",
+    "type": "hookQuestion",
+    "thoughtStarter": "Sizce sadece aklımızı kullanarak 'Ben kimim?' veya 'Ölümden sonra hayat var mı?' gibi soruların cevaplarını kesin olarak bulabilir miyiz? Düşüncelerinizi arkadaşlarınızla paylaşın."
   },
   {
-    "type": "content",
     "content": "<ul><li>Vahiy kavramını ve önemini anlayabileceksiniz.</li><li>Vahiyin insan hayatındaki rolünü açıklayabileceksiniz.</li><li>Peygamberlerin vahyi tebliğ etmedeki görevlerini öğrenebileceksiniz.</li><li>Vahiyle gelen mesajların bireysel ve toplumsal hayata etkilerini değerlendirebileceksiniz.</li><li>Kur'an-ı Kerim'deki bazı ayetlerin temel mesajlarını yorumlayabileceksiniz.</li><li>Farklı peygamberlerin örnek davranışlarını öğrenebileceksiniz.</li></ul>",
-    "title": "Öğrenme Hedefleri"
-  },
-  {
-    "url": "https://youtu.be/Tf2iK4FGwnc",
-    "title": "Allah'ın Mesajı Vahiy",
-    "type": "video"
-  },
-  {
-    "content": "<ul><li>Vahiy</li><li>Ahiret</li><li>Kur'an-ı Kerim</li><li>Ayet</li><li>Meal</li><li>İnsan</li><li>Ahlak</li><li>İbadet</li><li>Peygamber</li><li>Kıssa</li><li>Allah</li><li>Dünya</li></ul>",
-    "title": "Anahtar Kavramlar (Veri Bankası)",
+    "title": "Öğrenme Hedefleri",
     "type": "content"
   },
   {
-    "topicId": "2TAyt6nuUy6IshR4FOJD",
-    "activityLabel": "Kelime Avı",
+    "type": "video",
+    "title": "Allah'ın Mesajı Vahiy",
+    "url": "https://youtu.be/Tf2iK4FGwnc"
+  },
+  {
+    "type": "content",
+    "title": "Anahtar Kavramlar (Veri Bankası)",
+    "content": "<ul><li>Vahiy</li><li>Ahiret</li><li>Kur'an-ı Kerim</li><li>Ayet</li><li>Meal</li><li>İnsan</li><li>Ahlak</li><li>İbadet</li><li>Peygamber</li><li>Kıssa</li><li>Allah</li><li>Dünya</li></ul>"
+  },
+  {
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "activityType": "/oyunlar/kelime-avi/oyun",
     "isPublished": true,
-    "unitId": "JiPLN1sC9hQG8PF6us3G",
     "type": "activityLink",
-    "title": "🎮 Kelime Avı Etkinliği"
+    "topicId": "2TAyt6nuUy6IshR4FOJD",
+    "unitId": "JiPLN1sC9hQG8PF6us3G",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun"
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Peygamberlerin İlettiği Mesaj: Vahiy",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-1-2-peygamberlerin-ilettigi-mesaj-vahiy.pdf",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
   },
   {
     "title": "PDF / Sunu Slaytı",
-    "pdfUrl": "https://drive.google.com/file/d/1qSO72M-hkg41a2bREiKcQiVpRlf3cVmF/view?usp=drive_link",
-    "type": "pdfSlide"
+    "type": "pdfSlide",
+    "pdfUrl": "https://drive.google.com/file/d/1qSO72M-hkg41a2bREiKcQiVpRlf3cVmF/view?usp=drive_link"
   },
   {
     "title": "Görsel İnceleme",
-    "imageUrl": "https://drive.google.com/file/d/1dLbgKEVImk4TvS5xJK-KoQ7KRs9zxmSM/view?usp=drive_link",
-    "type": "visual"
+    "type": "visual",
+    "imageUrl": "https://drive.google.com/file/d/1dLbgKEVImk4TvS5xJK-KoQ7KRs9zxmSM/view?usp=drive_link"
   },
   {
+    "title": "Vahiy Nedir?",
     "type": "content",
-    "content": "<ul><li>Vahiy, Allah'ın insanlara iletmek istediği mesajlardır.</li><li>İnsanların doğruyu yanlışı ayırt edebilmeleri, hayatın anlamını ve ölümden sonraki hayat gibi önemli soruların cevaplarını bulabilmeleri için gönderilmiştir.</li></ul>",
-    "title": "Vahiy Nedir?"
+    "content": "<ul><li>Vahiy, Allah'ın insanlara iletmek istediği mesajlardır.</li><li>İnsanların doğruyu yanlışı ayırt edebilmeleri, hayatın anlamını ve ölümden sonraki hayat gibi önemli soruların cevaplarını bulabilmeleri için gönderilmiştir.</li></ul>"
   },
   {
+    "content": "<ul><li>Vahiy'in temel amacı insanları doğru yola yönlendirerek dünya ve ahiret mutluluğunu sağlamaktır.</li><li>İnsanlara görev ve sorumluluklarını hatırlatır ve Allah'ı tanıtır.</li></ul>",
     "type": "content",
-    "title": "Vahiy'in Amacı Nedir?",
-    "content": "<ul><li>Vahiy'in temel amacı insanları doğru yola yönlendirerek dünya ve ahiret mutluluğunu sağlamaktır.</li><li>İnsanlara görev ve sorumluluklarını hatırlatır ve Allah'ı tanıtır.</li></ul>"
+    "title": "Vahiy'in Amacı Nedir?"
   },
   {
-    "type": "content",
     "title": "Peygamberlerin Rolü Nedir?",
+    "type": "content",
     "content": "<ul><li>Peygamberler, Allah'ın vahyini insanlara ileten elçilerdir.</li><li>Vahyin daha iyi anlaşılması ve uygulanması için insanlar arasından seçilmişlerdir.</li><li>İbadetleri öğretmiş, topluma rehberlik etmiş ve insanları uyarmışlardır.</li></ul>"
   },
   {
-    "content": "<ul><li>Vahiy, inanç, ibadet, ahlak ve toplumsal konularda mesajlar içerir.</li><li>Bu mesajlar bazen kıssalar yoluyla anlatılır.</li><li>İnsanların Allah'a, kendilerine, ailelerine ve çevrelerine karşı sorumluluklarını vurgular.</li></ul>",
     "type": "content",
+    "content": "<ul><li>Vahiy, inanç, ibadet, ahlak ve toplumsal konularda mesajlar içerir.</li><li>Bu mesajlar bazen kıssalar yoluyla anlatılır.</li><li>İnsanların Allah'a, kendilerine, ailelerine ve çevrelerine karşı sorumluluklarını vurgular.</li></ul>",
     "title": "Vahiy'in Konuları Nelerdir?"
   },
   {
@@ -68,14 +75,16 @@
     "type": "content"
   },
   {
+    "title": "Bilgi Kartları (Veri Bankası)",
+    "type": "flashcard",
     "cards": [
       {
         "term": "Kutsal Kitap",
         "definition": "Vahiylerin yazılı hali"
       },
       {
-        "term": "Vahiy",
-        "definition": "Allah'ın peygamberlerine iletmiş olduğu mesaj"
+        "definition": "Allah'ın peygamberlerine iletmiş olduğu mesaj",
+        "term": "Vahiy"
       },
       {
         "term": "Tebliğ",
@@ -86,92 +95,91 @@
         "term": "İnanç"
       },
       {
-        "term": "Meal",
-        "definition": "Kuran- Kerim'in Türkçe anlamı"
+        "definition": "Kuran- Kerim'in Türkçe anlamı",
+        "term": "Meal"
       },
       {
-        "term": "Kıssa",
-        "definition": "Kur’an-ı Kerim’deki geçmiş peygamberler ve milletlerle ilgili ibretli ve tarihî olaylar"
+        "definition": "Kur’an-ı Kerim’deki geçmiş peygamberler ve milletlerle ilgili ibretli ve tarihî olaylar",
+        "term": "Kıssa"
       },
       {
-        "term": "Ahlak",
-        "definition": "Doğru ve yanlış davranışlar bütünü"
+        "definition": "Doğru ve yanlış davranışlar bütünü",
+        "term": "Ahlak"
       },
       {
-        "term": "İlahi Mesaj",
-        "definition": "Allah'tan gelen mesaj"
+        "definition": "Allah'tan gelen mesaj",
+        "term": "İlahi Mesaj"
       },
       {
         "definition": "Peygamberlik",
         "term": "Nübüvvet"
       },
       {
-        "definition": "Allah'ın sözleri",
-        "term": "Ayet"
+        "term": "Ayet",
+        "definition": "Allah'ın sözleri"
       },
       {
-        "term": "Peygamber",
-        "definition": "Allah'ın elçisi"
+        "definition": "Allah'ın elçisi",
+        "term": "Peygamber"
       },
       {
-        "term": "Risalet",
-        "definition": "Peygamberlik görevi"
+        "definition": "Peygamberlik görevi",
+        "term": "Risalet"
       }
-    ],
-    "title": "Bilgi Kartları (Veri Bankası)",
-    "type": "flashcard"
+    ]
   },
   {
+    "type": "anagramFlashcard",
     "cards": [
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vahiy\"",
         "correctAnswer": "VAHİY",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vahiy\"",
         "scrambledWord": "HAVİY"
       },
       {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ahiret\"",
         "scrambledWord": "HETARİ",
-        "correctAnswer": "AHİRET",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ahiret\""
+        "correctAnswer": "AHİRET"
       },
       {
         "correctAnswer": "KURANI KERİM",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kur'an-ı Kerim\"",
-        "scrambledWord": "UKRNAI İEKRM"
+        "scrambledWord": "UKRNAI İEKRM",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kur'an-ı Kerim\""
       },
       {
         "scrambledWord": "YATE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ayet\"",
-        "correctAnswer": "AYET"
+        "correctAnswer": "AYET",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ayet\""
       },
       {
-        "scrambledWord": "LMEA",
         "correctAnswer": "MEAL",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Meal\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Meal\"",
+        "scrambledWord": "LMEA"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İnsan\"",
+        "scrambledWord": "NSAİN",
         "correctAnswer": "İNSAN",
-        "scrambledWord": "NSAİN"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İnsan\""
       },
       {
-        "scrambledWord": "LHAAK",
+        "correctAnswer": "AHLAK",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ahlak\"",
-        "correctAnswer": "AHLAK"
+        "scrambledWord": "LHAAK"
       },
       {
         "correctAnswer": "İBADET",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İbadet\"",
-        "scrambledWord": "TEBADİ"
+        "scrambledWord": "TEBADİ",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İbadet\""
       },
       {
+        "correctAnswer": "PEYGAMBER",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Peygamber\"",
-        "scrambledWord": "PGMAEREYB",
-        "correctAnswer": "PEYGAMBER"
+        "scrambledWord": "PGMAEREYB"
       },
       {
-        "correctAnswer": "KISSA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kıssa\"",
         "scrambledWord": "SSKIA",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kıssa\""
+        "correctAnswer": "KISSA"
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Allah\"",
@@ -179,52 +187,51 @@
         "correctAnswer": "ALLAH"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dünya\"",
         "scrambledWord": "ADÜNY",
-        "correctAnswer": "DÜNYA"
+        "correctAnswer": "DÜNYA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dünya\""
       }
     ],
-    "type": "anagramFlashcard",
     "title": "Anagram Kartları"
   },
   {
-    "tableTitle": "Vahyin Temel Mesaj Alanları ve Konuları",
-    "type": "categoryTable",
     "isPublished": true,
-    "title": "📊 Vahyin İlettiği Mesajların Sınıflandırılması Tablosu",
+    "type": "categoryTable",
+    "tableTitle": "Vahyin Temel Mesaj Alanları ve Konuları",
     "description": "Yüce Allah'ın peygamberler aracılığıyla gönderdiği vahiyler; inanç, ibadet, ahlak ve toplumsal hayat olmak üzere temel alanları kapsar.",
     "categories": [
       {
-        "name": "İnanç (İman) Mesajları",
+        "badge": "Tevhid ve Ahiret",
+        "color": "emerald",
         "items": [
           "Allah'ın (cc) varlığı, birliği ve eşi benzeri olmadığını bildirir (Tevhid).",
           "Hayatın anlamını, insanın varoluş amacını ve yaratılış gayesini açıklar.",
           "Ölümden sonraki hayatı, cennet müjdesini, cehennem uyarısını ve mizanı anlatır."
         ],
-        "color": "emerald",
-        "badge": "Tevhid ve Ahiret"
+        "name": "İnanç (İman) Mesajları"
       },
       {
+        "name": "İbadet ve Kulluk Mesajları",
+        "color": "amber",
+        "badge": "Kulluk Görevleri",
         "items": [
           "Namaz, oruç, zekât, hac ve kurban gibi ibadetlerin nasıl yapılacağını öğretir.",
           "Dua ve tövbe ile kulun doğrudan Allah (cc) ile iletişim kurmasını sağlar.",
           "İbadetlerin insanı her türlü kötülükten ve hayâsızlıktan koruduğunu belirtir."
-        ],
-        "badge": "Kulluk Görevleri",
-        "color": "amber",
-        "name": "İbadet ve Kulluk Mesajları"
+        ]
       },
       {
+        "name": "Ahlak ve Toplumsal Düzen Mesajları",
         "items": [
           "Adaletli olmayı, iyilik yapmayı, yetim hakkı gözetmeyi ve alçakgönüllülüğü emreder.",
           "Kibir, haksızlık, içki, kumar ve kul hakkı yemeyi kesinlikle yasaklar.",
           "Geçmiş kavimlerin ve peygamberlerin ibret verici hayatlarını (kıssalar) aktarır."
         ],
-        "name": "Ahlak ve Toplumsal Düzen Mesajları",
-        "badge": "Birlikte Yaşam İlkeleri",
-        "color": "indigo"
+        "color": "indigo",
+        "badge": "Birlikte Yaşam İlkeleri"
       }
-    ]
+    ],
+    "title": "📊 Vahyin İlettiği Mesajların Sınıflandırılması Tablosu"
   },
   {
     "isPublished": true,
@@ -235,12 +242,12 @@
         "statement": "İnsan aklı, hayatın ve ölümün anlamını tek başına hiçbir yardıma ihtiyaç duymadan tam olarak anlayabilir."
       },
       {
-        "isTrue": true,
-        "statement": "Peygamberler ibadetlerin nasıl yapılacağını insanlara yaşayarak göstermişlerdir."
+        "statement": "Peygamberler ibadetlerin nasıl yapılacağını insanlara yaşayarak göstermişlerdir.",
+        "isTrue": true
       },
       {
-        "isTrue": false,
-        "statement": "Kur'an-ı Kerim sadece ibadet konularından bahseder, ahlak ve toplumsal kurallara değinmez."
+        "statement": "Kur'an-ı Kerim sadece ibadet konularından bahseder, ahlak ve toplumsal kurallara değinmez.",
+        "isTrue": false
       },
       {
         "statement": "Hz. Muhammed (s.a.v.) güzel ahlakı ile insanlara bütüncül bir örnek ve rehber olmuştur.",
@@ -250,52 +257,51 @@
     "type": "trueFalseList"
   },
   {
-    "title": "❓ Kontrol Sorusu 1",
-    "question": "Yüce Allah'ın insanlara vahiy göndermesinin temel amacı aşağıdakilerden hangisidir?",
-    "correctAnswer": "İnsanların dünya ve ahiret mutluluğunu sağlamak",
     "options": [
       "İnsanların dünya ve ahiret mutluluğunu sağlamak",
       "İnsanların sadece fen bilimlerinde ilerlemesini sağlamak",
       "Sadece geçmiş tarih olaylarını insanlara aktarmak",
       "İnsanlar arasındaki iletişimi tamamen kısıtlamak"
     ],
+    "isPublished": true,
     "type": "mcq",
-    "isPublished": true
+    "title": "❓ Kontrol Sorusu 1",
+    "question": "Yüce Allah'ın insanlara vahiy göndermesinin temel amacı aşağıdakilerden hangisidir?",
+    "correctAnswer": "İnsanların dünya ve ahiret mutluluğunu sağlamak"
   },
   {
-    "scrambledSentence": "Kur’an-ı Kerim’de olunması saygılı büyüklerimize vurgulanır. gerektiği aile",
     "type": "sentenceScramble",
+    "scrambledSentence": "Kur’an-ı Kerim’de olunması saygılı büyüklerimize vurgulanır. gerektiği aile",
     "correctSentence": "Kur’an-ı Kerim’de aile büyüklerimize saygılı olunması gerektiği vurgulanır.",
     "title": "Cümle Düzeltme"
   },
   {
+    "title": "❓ Kontrol Sorusu 2",
+    "question": "Peygamberlerin insanlar arasından seçilmesinin en önemli gerekçesi aşağıdakilerden hangisidir?",
     "options": [
       "Toplumdaki en zengin kişilerin peygamber olması gerektiği için",
       "Vahyin insanlar tarafından daha iyi anlaşılması ve uygulanabilmesi için",
       "Sadece ticaret hayatını düzenlemek için",
       "İnsanların meleklerle konuşmaktan korkması yüzünden"
     ],
-    "question": "Peygamberlerin insanlar arasından seçilmesinin en önemli gerekçesi aşağıdakilerden hangisidir?",
     "isPublished": true,
-    "type": "mcq",
     "correctAnswer": "Vahyin insanlar tarafından daha iyi anlaşılması ve uygulanabilmesi için",
-    "title": "❓ Kontrol Sorusu 2"
+    "type": "mcq"
   },
   {
-    "type": "mcq",
-    "title": "❓ Kontrol Sorusu 3",
     "question": "Kur'an-ı Kerim'de geçmiş peygamberler ve milletlerle ilgili anlatılan ibretli olaylara ne denir?",
-    "isPublished": true,
     "options": [
       "Sünnet",
       "Ayet",
       "Kıssa",
       "Hadis"
     ],
-    "correctAnswer": "Kıssa"
+    "type": "mcq",
+    "isPublished": true,
+    "correctAnswer": "Kıssa",
+    "title": "❓ Kontrol Sorusu 3"
   },
   {
-    "title": "✍️ Boşluk Doldurma 1",
     "options": [
       "kıssa",
       "mucize",
@@ -303,13 +309,12 @@
       "cüz"
     ],
     "correctAnswer": "kıssa",
-    "type": "fitb",
     "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 1",
+    "type": "fitb",
     "sentenceWithBlank": "Kur'an-ı Kerim'deki geçmiş peygamberler ve milletlerle ilgili ibretli ve tarihî olaylara ___ denir."
   },
   {
-    "isPublished": true,
-    "sentenceWithBlank": "Allah'ın emir ve yasaklarını iletmek amacıyla peygamberlerine bildirdiği mesajlara ___ adı verilir.",
     "title": "✍️ Boşluk Doldurma 2",
     "correctAnswer": "vahiy",
     "type": "fitb",
@@ -318,63 +323,13 @@
       "ilham",
       "rüya",
       "gelenek"
-    ]
+    ],
+    "isPublished": true,
+    "sentenceWithBlank": "Allah'ın emir ve yasaklarını iletmek amacıyla peygamberlerine bildirdiği mesajlara ___ adı verilir."
   },
   {
     "suggestedMinutes": 8,
-    "type": "notebookNote",
     "isPublished": true,
-    "conceptDefinitions": [
-      {
-        "concept": "Kutsal Kitap",
-        "definition": "Vahiylerin yazılı hali"
-      },
-      {
-        "definition": "Allah'ın peygamberlerine iletmiş olduğu mesaj",
-        "concept": "Vahiy"
-      },
-      {
-        "concept": "Tebliğ",
-        "definition": "Bir mesajı iletme"
-      },
-      {
-        "concept": "İnanç",
-        "definition": "Doğruluğuna inanılan şey"
-      },
-      {
-        "concept": "Meal",
-        "definition": "Kuran- Kerim'in Türkçe anlamı"
-      },
-      {
-        "definition": "Kur’an-ı Kerim’deki geçmiş peygamberler ve milletlerle ilgili ibretli ve tarihî olaylar",
-        "concept": "Kıssa"
-      },
-      {
-        "definition": "Doğru ve yanlış davranışlar bütünü",
-        "concept": "Ahlak"
-      },
-      {
-        "definition": "Allah'tan gelen mesaj",
-        "concept": "İlahi Mesaj"
-      },
-      {
-        "concept": "Nübüvvet",
-        "definition": "Peygamberlik"
-      },
-      {
-        "definition": "Allah'ın sözleri",
-        "concept": "Ayet"
-      },
-      {
-        "concept": "Peygamber",
-        "definition": "Allah'ın elçisi"
-      },
-      {
-        "definition": "Peygamberlik görevi",
-        "concept": "Risalet"
-      }
-    ],
-    "noteTitle": "2.Peygamberlerin İlettiği Mesaj: Vahiy - Önemli Ders Notları & Anahtar Kavramlar",
     "notes": [
       "Allah, insanların doğruyu yanlışı ayırt edebilmesi için akıl ve vahiy göndermiştir.",
       "Vahiy, hayatın anlamı, ölümden sonraki yaşam gibi sorulara cevap verir.",
@@ -387,26 +342,78 @@
       "Peygamberler toplumsal sorunların çözümü için çaba göstermişlerdir.",
       "Peygamberler, insanları iyiliğe yönlendirip kötülükten sakındırmışlardır."
     ],
-    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)"
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "type": "notebookNote",
+    "noteTitle": "2.Peygamberlerin İlettiği Mesaj: Vahiy - Önemli Ders Notları & Anahtar Kavramlar",
+    "conceptDefinitions": [
+      {
+        "definition": "Vahiylerin yazılı hali",
+        "concept": "Kutsal Kitap"
+      },
+      {
+        "definition": "Allah'ın peygamberlerine iletmiş olduğu mesaj",
+        "concept": "Vahiy"
+      },
+      {
+        "definition": "Bir mesajı iletme",
+        "concept": "Tebliğ"
+      },
+      {
+        "definition": "Doğruluğuna inanılan şey",
+        "concept": "İnanç"
+      },
+      {
+        "definition": "Kuran- Kerim'in Türkçe anlamı",
+        "concept": "Meal"
+      },
+      {
+        "definition": "Kur’an-ı Kerim’deki geçmiş peygamberler ve milletlerle ilgili ibretli ve tarihî olaylar",
+        "concept": "Kıssa"
+      },
+      {
+        "definition": "Doğru ve yanlış davranışlar bütünü",
+        "concept": "Ahlak"
+      },
+      {
+        "concept": "İlahi Mesaj",
+        "definition": "Allah'tan gelen mesaj"
+      },
+      {
+        "concept": "Nübüvvet",
+        "definition": "Peygamberlik"
+      },
+      {
+        "concept": "Ayet",
+        "definition": "Allah'ın sözleri"
+      },
+      {
+        "definition": "Allah'ın elçisi",
+        "concept": "Peygamber"
+      },
+      {
+        "definition": "Peygamberlik görevi",
+        "concept": "Risalet"
+      }
+    ]
   },
   {
     "unitId": "JiPLN1sC9hQG8PF6us3G",
-    "activityType": "/oyunlar/kavram-avi/oyun",
-    "isPublished": true,
     "activityLabel": "Kavram Avı",
-    "courseId": "r5TWTCIlp018sP37lPL3",
     "topicId": "2TAyt6nuUy6IshR4FOJD",
-    "title": "🎮 Kavram Avı Etkinliği",
-    "type": "activityLink"
+    "type": "activityLink",
+    "isPublished": true,
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "title": "🎮 Kavram Avı Etkinliği"
   },
   {
-    "unitId": "JiPLN1sC9hQG8PF6us3G",
-    "isPublished": true,
-    "type": "activityLink",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicId": "2TAyt6nuUy6IshR4FOJD",
     "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "isPublished": true,
+    "unitId": "JiPLN1sC9hQG8PF6us3G",
+    "activityType": "/oyunlar/eslestirme/oyun",
     "activityLabel": "Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun"
+    "topicId": "2TAyt6nuUy6IshR4FOJD",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "type": "activityLink"
   }
 ]

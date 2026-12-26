@@ -1,14 +1,14 @@
 [
   {
-    "tag": "Merak & Düşünce Sorusu",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "thoughtStarter": "Ramazan ayının insan ruhuna ve toplumsal dayanışmaya nasıl bir tazelik getirdiğini arkadaşlarınızla tartışınız.",
-    "type": "hookQuestion",
     "question": "Bir yıl boyunca kirlenen elbiselerimizi yıkadığımız gibi, ruhumuzu ve zihnimizi de kötü tutumlardan arındıran özel bir zaman dilimi var mıdır?",
     "isPublished": true,
-    "title": "🤔 Derse Başlarken: Bir Düşünelim!"
+    "tag": "Merak & Düşünce Sorusu",
+    "type": "hookQuestion"
   },
   {
-    "type": "objectiveList",
+    "title": "Öğrenme Hedefleri",
     "items": [
       "Ramazan ayının sözlük ve terim anlamlarını açıklayabileceksiniz.",
       "Oruç ibadetinin tanımını ve hükmünü (farz olduğunu) ifade edebileceksiniz.",
@@ -18,27 +18,34 @@
       "Ramazan ayı ile oruç ve Kur'an okuma ibadeti arasındaki ilişkiyi belirleyebileceksiniz.",
       "Kur'an'ı öğrenmenin ve öğretmenin İslam'daki yerini ve önemini kavrayabileceksiniz."
     ],
-    "title": "Öğrenme Hedefleri"
+    "type": "objectiveList"
   },
   {
+    "content": "<ul><li>Kadir Gecesi</li><li>Oruç</li><li>Ramazan</li><li>Hicri Takvim</li><li>Farz</li><li>Kur'an-ı Kerim</li><li>İbadet</li></ul>",
     "title": "Anahtar Kavramlar (Veri Bankası)",
-    "type": "content",
-    "content": "<ul><li>Kadir Gecesi</li><li>Oruç</li><li>Ramazan</li><li>Hicri Takvim</li><li>Farz</li><li>Kur'an-ı Kerim</li><li>İbadet</li></ul>"
+    "type": "content"
   },
   {
-    "isPublished": true,
-    "topicId": "lqcPizeedgkmT1jt4Dll",
-    "activityType": "/oyunlar/kelime-avi/oyun",
     "title": "🎮 Kelime Avı Etkinliği",
-    "type": "activityLink",
+    "activityType": "/oyunlar/kelime-avi/oyun",
     "activityLabel": "Kelime Avı",
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "unitId": "HaG39Z2i3AIE1XQznLZw"
+    "topicId": "lqcPizeedgkmT1jt4Dll",
+    "unitId": "HaG39Z2i3AIE1XQznLZw",
+    "type": "activityLink",
+    "isPublished": true
   },
   {
-    "title": "PDF / Sunu Slaytı",
     "type": "pdfSlide",
-    "pdfUrl": "https://drive.google.com/file/d/1iWDJYBDaaYTz17OFLogRsQasr1R4YNqo/view?usp=drive_link"
+    "title": "📓 NotebookLM Sunum: Oruç ve Kur’an Ayı Ramazan",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-2-1-oruc-ve-kuran-ayi-ramazan.pdf",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "pdfUrl": "https://drive.google.com/file/d/1iWDJYBDaaYTz17OFLogRsQasr1R4YNqo/view?usp=drive_link",
+    "title": "PDF / Sunu Slaytı",
+    "type": "pdfSlide"
   },
   {
     "content": "<li>İbadet ve Oruç Nedir?</li>\n<li>Ramazan Ayının Önemi</li>\n<li>Ramazan Neden \"Kur'an Ayı\"dır?</li>\n<li>Ramazan Ayında Kur'an Okumanın Önemi</li>",
@@ -46,18 +53,16 @@
     "title": "Konu Başlıklarımız"
   },
   {
-    "title": "İbadet ve Oruç Nedir?",
     "content": "<ul>\n    <li><b>İbadet:</b> Allah'a (cc) olan sevgimizi, saygımızı ve bağlılığımızı göstermek ve O'nun hoşnutluğunu kazanmak için yaptığımız iyi davranışlardır.</li>\n    <li><b>İslam'ın Şartı:</b> Oruç tutmak, İslam'ın beş temel esasından (şartından) biridir.</li>\n    <li><b>Orucun Anlamı:</b> Allah'ın (cc) rızasını kazanmak için, tan yerinin ağarmasından (imsak vaktinden) güneş batana (iftar vaktine) kadar yemeden, içmeden ve bazı bedensel isteklerden uzak durmaktır.</li>\n  </ul>",
+    "title": "İbadet ve Oruç Nedir?",
     "type": "content"
   },
   {
-    "description": "Boşluklara uygun kavramları yerleştiriniz:",
-    "type": "clozeParagraph",
-    "title": "🧩 Paragraf Boşluk Doldurma",
     "distractors": [
       "sadaka",
       "hac"
     ],
+    "type": "clozeParagraph",
     "blanks": [
       {
         "targetWord": "oruç",
@@ -65,35 +70,36 @@
         "id": "1"
       },
       {
-        "id": "2",
         "targetWord": "ibadet",
+        "id": "2",
         "hint": "Allah'a olan sevgiyi ve saygıyı göstermek için yapılan iyi davranışların genel adıdır."
       },
       {
-        "id": "3",
         "hint": "Tan yerinin ağarmasıyla birlikte yeme içmenin kesildiği vakittir.",
+        "id": "3",
         "targetWord": "imsak"
       }
     ],
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "title": "🧩 Paragraf Boşluk Doldurma",
     "paragraphWithBlanks": "İslam'ın temel şartlarından biri olan [1], Allah'ın rızasını kazanmak amacıyla yerine getirilen bir [2] türüdür. Bu ibadet, [3] vaktinden iftar vaktine kadar yemeden, içmeden ve bazı bedensel isteklerden uzak durularak gerçekleştirilir."
   },
   {
     "title": "2. Ramazan Ayının Önemi",
-    "type": "content",
-    "content": "<ul>\n    <li><b>Hicri Takvim:</b> Ramazan, Ay takvimi olan Hicri takvimin dokuzuncu ayıdır.</li>\n    <li><b>Orucun Farz Olması:</b> Bu ayda oruç tutmak, Müslümanlara farz kılınmıştır (yani yapılması zorunludur).</li>\n    <li><b>Kadir Gecesi:</b> Kur'an-ı Kerim'de \"bin aydan daha hayırlı\" olduğu bildirilen Kadir Gecesi bu ayın içindedir.</li>\n    <li><b>Günahların Affı:</b> Peygamberimiz (sav), Kadir Gecesi'ne inanarak ve sevabını Allah'tan bekleyerek ibadetle geçirenlerin geçmiş günahlarının affedileceğini müjdelemiştir.</li>\n  </ul>"
+    "content": "<ul>\n    <li><b>Hicri Takvim:</b> Ramazan, Ay takvimi olan Hicri takvimin dokuzuncu ayıdır.</li>\n    <li><b>Orucun Farz Olması:</b> Bu ayda oruç tutmak, Müslümanlara farz kılınmıştır (yani yapılması zorunludur).</li>\n    <li><b>Kadir Gecesi:</b> Kur'an-ı Kerim'de \"bin aydan daha hayırlı\" olduğu bildirilen Kadir Gecesi bu ayın içindedir.</li>\n    <li><b>Günahların Affı:</b> Peygamberimiz (sav), Kadir Gecesi'ne inanarak ve sevabını Allah'tan bekleyerek ibadetle geçirenlerin geçmiş günahlarının affedileceğini müjdelemiştir.</li>\n  </ul>",
+    "type": "content"
   },
   {
-    "title": "Doğru/Yanlış Alıştırması",
     "questions": [
       {
-        "statement": "Ramazan ayı, kameri takvim olarak da bilinen Hicri takvimin dokuzuncu ayıdır.",
         "isTrue": true,
-        "explanation": "Hicri takvimin dokuzuncu ayıdır ve bu ayda oruç tutmak Müslümanlara farz kılınmıştır."
+        "explanation": "Hicri takvimin dokuzuncu ayıdır ve bu ayda oruç tutmak Müslümanlara farz kılınmıştır.",
+        "statement": "Ramazan ayı, kameri takvim olarak da bilinen Hicri takvimin dokuzuncu ayıdır."
       },
       {
-        "isTrue": false,
+        "statement": "Ramazan ayında oruç tutmak isteyenlerin kendi isteklerine bağlı nafile bir ibadettir.",
         "explanation": "Ramazan ayında oruç tutmak nafile değil, İslam'ın temel şartlarından biri olan farz bir ibadettir.",
-        "statement": "Ramazan ayında oruç tutmak isteyenlerin kendi isteklerine bağlı nafile bir ibadettir."
+        "isTrue": false
       },
       {
         "statement": "Kur'an-ı Kerim'de 'bin aydan daha hayırlı' olduğu bildirilen Kadir Gecesi Ramazan ayı içerisindedir.",
@@ -101,9 +107,9 @@
         "isTrue": true
       },
       {
-        "isTrue": false,
+        "explanation": "Kadir Gecesi yılın herhangi bir gecesi değil, Kur'an'ın indirildiği Ramazan ayı içerisinde bulunan mübarek bir gecedir.",
         "statement": "Kadir Gecesi sadece ibadetle geçirilen yılın herhangi bir gecesi olabilir, Ramazan ayı ile doğrudan bir bağı yoktur.",
-        "explanation": "Kadir Gecesi yılın herhangi bir gecesi değil, Kur'an'ın indirildiği Ramazan ayı içerisinde bulunan mübarek bir gecedir."
+        "isTrue": false
       },
       {
         "explanation": "Hadis-i şeriflerde Kadir Gecesi'nin ihya edilmesinin günahların affına vesile olacağı açıkça bildirilmiştir.",
@@ -111,40 +117,39 @@
         "isTrue": true
       }
     ],
+    "title": "Doğru/Yanlış Alıştırması",
     "type": "trueFalseList"
   },
   {
-    "type": "content",
+    "title": "3. Ramazan Neden \"Kur'an Ayı\"dır?",
     "content": "<ul>\n    <li><b>Kur'an'ın İndirilmesi:</b> Kutsal kitabımız Kur'an-ı Kerim, bu ayda (Kadir Gecesi'nde) indirilmeye başlanmıştır.</li>\n    <li><b>İlk Vahiy:</b> Kur'an'ın ilk inen ayetleri, Alak suresinin ilk beş ayetidir.</li>\n    <li><b>Hidayet Rehberi:</b> Kur'an, insanlara doğru yolu gösteren bir rehber olarak Ramazan ayında gönderilmiştir.</li>\n  </ul>",
-    "title": "3. Ramazan Neden \"Kur'an Ayı\"dır?"
+    "type": "content"
   },
   {
-    "gameTemplate": "kutuyu-ac",
-    "title": "🎮 Değerlendirme & Test Oyunu",
     "type": "miniGame",
-    "timeLimit": 30,
+    "title": "🎮 Değerlendirme & Test Oyunu",
     "questions": [
       {
-        "question": "Kutsal kitabımız Kur'an-ı Kerim hangi ayda indirilmeye başlanmıştır?",
         "correctAnswerIndex": 0,
-        "id": "gen-q-1795343152214-1",
         "options": [
           "Ramazan ayı",
           "Muharrem ayı",
           "Recep ayı",
           "Şaban ayı"
-        ]
+        ],
+        "question": "Kutsal kitabımız Kur'an-ı Kerim hangi ayda indirilmeye başlanmıştır?",
+        "id": "gen-q-1795343152214-1"
       },
       {
+        "correctAnswerIndex": 3,
         "options": [
           "Fatiha suresi",
           "Bakara suresi",
           "Yasin suresi",
           "Alak suresi"
         ],
-        "id": "gen-q-1795343152216-2",
         "question": "Kur'an-ı Kerim'in ilk inen ayetleri hangi surenin ilk beş ayetidir?",
-        "correctAnswerIndex": 3
+        "id": "gen-q-1795343152216-2"
       },
       {
         "options": [
@@ -154,23 +159,27 @@
           "rehber"
         ],
         "question": "Kur'an-ı Kerim, insanlara doğru yolu gösteren bir ___ olarak Ramazan ayında gönderilmiştir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
-        "correctAnswerIndex": 3,
-        "id": "gen-q-1795343152216-3"
+        "id": "gen-q-1795343152216-3",
+        "correctAnswerIndex": 3
       }
-    ]
+    ],
+    "timeLimit": 30,
+    "gameTemplate": "kutuyu-ac"
   },
   {
-    "content": "<ul>\n    <li><b>Peygamber Efendimizin Uygulaması:</b> Hz. Muhammed (sav), Ramazan ayında Cebrail (as) ile o ana kadar inen Kur'an ayetlerini karşılıklı okumuştur.</li>\n    <li><b>Mukabele Geleneği:</b> Müslümanlar da Peygamberimizi örnek alarak Ramazan ayında bir araya gelir ve Kur'an-ı Kerim'i karşılıklı okurlar (Buna \"mukabele\" denir).</li>\n    <li><b>En Hayırlı Kişi:</b> Peygamberimiz (sav) bir hadisinde, \"Sizin en hayırlınız Kur'an'ı öğrenen ve öğretendir\" buyurarak Kur'an öğrenmenin önemini vurgulamıştır.</li>\n  </ul>",
     "title": "4. Ramazan Ayında Kur'an Okumanın Önemi",
+    "content": "<ul>\n    <li><b>Peygamber Efendimizin Uygulaması:</b> Hz. Muhammed (sav), Ramazan ayında Cebrail (as) ile o ana kadar inen Kur'an ayetlerini karşılıklı okumuştur.</li>\n    <li><b>Mukabele Geleneği:</b> Müslümanlar da Peygamberimizi örnek alarak Ramazan ayında bir araya gelir ve Kur'an-ı Kerim'i karşılıklı okurlar (Buna \"mukabele\" denir).</li>\n    <li><b>En Hayırlı Kişi:</b> Peygamberimiz (sav) bir hadisinde, \"Sizin en hayırlınız Kur'an'ı öğrenen ve öğretendir\" buyurarak Kur'an öğrenmenin önemini vurgulamıştır.</li>\n  </ul>",
     "type": "content"
   },
   {
     "type": "miniGame",
     "title": "🎮 Değerlendirme & Test Oyunu",
+    "timeLimit": 30,
+    "gameTemplate": "penalti",
     "questions": [
       {
-        "question": "Oruç kelimesinin sözlük anlamı aşağıdakilerden hangisidir?",
         "id": "gen-q-1795343190748-1",
+        "question": "Oruç kelimesinin sözlük anlamı aşağıdakilerden hangisidir?",
         "options": [
           "Bir şeyden uzak durmak, bir şeye karşı kendini tutmak",
           "Hicri takvimin dokuzuncu ayında oruç tutmak",
@@ -187,108 +196,106 @@
           "Dokuzuncu ayıdır"
         ],
         "correctAnswerIndex": 3,
-        "id": "gen-q-1795343190749-2",
-        "question": "Ramazan ayı hicri takvimin kaçıncı ayıdır?"
+        "question": "Ramazan ayı hicri takvimin kaçıncı ayıdır?",
+        "id": "gen-q-1795343190749-2"
       },
       {
+        "question": "Alak suresinin ilk beş ayeti hangi gecede indirilmiştir?",
+        "correctAnswerIndex": 1,
+        "id": "gen-q-1795343190750-3",
         "options": [
           "Miraç Kandili'nde",
           "Kadir Gecesi'nde",
           "Berat Kandili'nde",
           "Regaip Kandili'nde"
-        ],
-        "correctAnswerIndex": 1,
-        "id": "gen-q-1795343190750-3",
-        "question": "Alak suresinin ilk beş ayeti hangi gecede indirilmiştir?"
+        ]
       },
       {
-        "question": "Kur'an-ı Kerim'de Kadir Gecesi'nin hangi süreden daha hayırlı olduğu bildirilmiştir?",
-        "correctAnswerIndex": 1,
         "id": "gen-q-1795343190750-4",
+        "question": "Kur'an-ı Kerim'de Kadir Gecesi'nin hangi süreden daha hayırlı olduğu bildirilmiştir?",
         "options": [
           "Kırk günden",
           "Bin aydan",
           "Elli yıldan",
           "Yüz yıldan"
-        ]
+        ],
+        "correctAnswerIndex": 1
       },
       {
+        "id": "gen-q-1795343190750-5",
+        "question": "Hz. Peygamber'in Mekke'den Medine'ye hicretini başlangıç kabul eden takvim hangisidir?",
         "options": [
           "Rumi takvim",
           "Miladi takvim",
           "Celali takvim",
           "Kamerî takvim"
         ],
-        "id": "gen-q-1795343190750-5",
-        "correctAnswerIndex": 3,
-        "question": "Hz. Peygamber'in Mekke'den Medine'ye hicretini başlangıç kabul eden takvim hangisidir?"
+        "correctAnswerIndex": 3
       },
       {
-        "question": "Hz. Muhammed'in 'Sizin en hayırlınız ___ öğrenen ve öğretendir.' buyurduğu hadisteki boşluğa hangi kavram gelmelidir?",
-        "correctAnswerIndex": 1,
         "id": "gen-q-1795343190750-6",
+        "question": "Hz. Muhammed'in 'Sizin en hayırlınız ___ öğrenen ve öğretendir.' buyurduğu hadisteki boşluğa hangi kavram gelmelidir?",
         "options": [
           "Orucu",
           "Kur'an'ı",
           "Zekâtı",
           "Namazı"
-        ]
+        ],
+        "correctAnswerIndex": 1
       },
       {
-        "question": "Allah'a saygı, sevgi ve bağlılığı göstermek, O'nun hoşnutluğunu kazanmak niyetiyle ortaya konulan tutum ve davranışlara ___ denir.",
-        "id": "gen-q-1795343190750-7",
-        "correctAnswerIndex": 1,
         "options": [
           "hac",
           "ibadet",
           "dua",
           "zikir"
-        ]
+        ],
+        "id": "gen-q-1795343190750-7",
+        "question": "Allah'a saygı, sevgi ve bağlılığı göstermek, O'nun hoşnutluğunu kazanmak niyetiyle ortaya konulan tutum ve davranışlara ___ denir.",
+        "correctAnswerIndex": 1
       },
       {
-        "correctAnswerIndex": 2,
-        "id": "gen-q-1795343190750-8",
-        "question": "Ramazan kelimesinin türetildiği ileri sürülen ramadî kelimesi, 'yaz sonunda ve güz mevsiminin başlarında yağıp yeryüzünü tozdan temizleyen ___' anlamına gelmektedir.",
         "options": [
           "rüzgâr",
           "toprak",
           "yağmur",
           "güneş"
-        ]
+        ],
+        "question": "Ramazan kelimesinin türetildiği ileri sürülen ramadî kelimesi, 'yaz sonunda ve güz mevsiminin başlarında yağıp yeryüzünü tozdan temizleyen ___' anlamına gelmektedir.",
+        "id": "gen-q-1795343190750-8",
+        "correctAnswerIndex": 2
       },
       {
+        "correctAnswerIndex": 1,
+        "question": "Orucun terim anlamında, yeme içmeden ve bazı bedensel isteklerden uzak durma süresi tan yerinin ağarmaya başlamasından ___ kadar sürer.",
         "options": [
           "gece yarısına",
           "güneş batıncaya",
           "öğle vaktine",
           "ikindi ezanına"
         ],
-        "correctAnswerIndex": 1,
-        "id": "gen-q-1795343190750-9",
-        "question": "Orucun terim anlamında, yeme içmeden ve bazı bedensel isteklerden uzak durma süresi tan yerinin ağarmaya başlamasından ___ kadar sürer."
+        "id": "gen-q-1795343190750-9"
       },
       {
+        "id": "gen-q-1795343190750-10",
+        "question": "Bakara suresi 185. ayette, Kur'an'ın kendisinde indirildiği ayın ___ ayı olduğu belirtilmiştir.",
         "options": [
           "muharrem",
           "ramazan",
           "recep",
           "şaban"
         ],
-        "question": "Bakara suresi 185. ayette, Kur'an'ın kendisinde indirildiği ayın ___ ayı olduğu belirtilmiştir.",
-        "correctAnswerIndex": 1,
-        "id": "gen-q-1795343190750-10"
+        "correctAnswerIndex": 1
       }
-    ],
-    "timeLimit": 30,
-    "gameTemplate": "penalti"
+    ]
   },
   {
     "type": "flashcard",
     "title": "Bilgi Kartları (Veri Bankası)",
     "cards": [
       {
-        "definition": "Allah'ın kesin olarak emrettiği ve Müslümanların yapması zorunlu olan dini bir hükümdür.",
-        "term": "Farz"
+        "term": "Farz",
+        "definition": "Allah'ın kesin olarak emrettiği ve Müslümanların yapması zorunlu olan dini bir hükümdür."
       },
       {
         "definition": "Hz. Muhammed'in Mekke'den Medine'ye göçünü başlangıç kabul eden, Ay'ın Dünya etrafındaki döngüsüyle belirlenen bir zaman ölçüsü sistemidir.",
@@ -299,12 +306,12 @@
         "term": "Kur'an"
       },
       {
-        "definition": "Allah'a saygı, sevgi ve bağlılığı göstermek, O'nun hoşnutluğunu kazanmak niyetiyle yapılan tutum ve davranışlara verilen genel adımdır.",
-        "term": "İbadet"
+        "term": "İbadet",
+        "definition": "Allah'a saygı, sevgi ve bağlılığı göstermek, O'nun hoşnutluğunu kazanmak niyetiyle yapılan tutum ve davranışlara verilen genel adımdır."
       },
       {
-        "term": "Oruç",
-        "definition": "Tan yerinin ağarmasından güneşin batışına kadar Allah rızası için yeme, içme ve bazı bedensel isteklerden uzak durmaktır. İslam'ın beş şartından biriyim."
+        "definition": "Tan yerinin ağarmasından güneşin batışına kadar Allah rızası için yeme, içme ve bazı bedensel isteklerden uzak durmaktır. İslam'ın beş şartından biriyim.",
+        "term": "Oruç"
       },
       {
         "term": "İmsak",
@@ -315,14 +322,13 @@
         "term": "Kadir Gecesi"
       },
       {
-        "definition": "Hicri takvimin dokuzuncu ayıyım. Bu ayda oruç tutmak Müslümanlara farz kılınmıştır. Kur'an-ı Kerim'in indirilmeye başlandığı ayım.",
-        "term": "Ramazan"
+        "term": "Ramazan",
+        "definition": "Hicri takvimin dokuzuncu ayıyım. Bu ayda oruç tutmak Müslümanlara farz kılınmıştır. Kur'an-ı Kerim'in indirilmeye başlandığı ayım."
       }
     ]
   },
   {
     "type": "anagramFlashcard",
-    "title": "Anagram Kartları (Veri Bankası)",
     "cards": [
       {
         "correctAnswer": "Kadir Gecesi",
@@ -330,76 +336,39 @@
         "definition": "İpucu: Bu kelime \"Kadir Gecesi\""
       },
       {
-        "definition": "İpucu: Bu kelime \"Oruç\"",
         "correctAnswer": "Oruç",
+        "definition": "İpucu: Bu kelime \"Oruç\"",
         "scrambledWord": "ÇORU"
       },
       {
+        "definition": "İpucu: Bu kelime \"Ramazan\"",
         "scrambledWord": "AZNAMAR",
-        "correctAnswer": "Ramazan",
-        "definition": "İpucu: Bu kelime \"Ramazan\""
+        "correctAnswer": "Ramazan"
       },
       {
-        "correctAnswer": "Hicri Takvim",
         "definition": "İpucu: Bu kelime \"Hicri Takvim\"",
-        "scrambledWord": " HKİACVİRİTM"
+        "scrambledWord": " HKİACVİRİTM",
+        "correctAnswer": "Hicri Takvim"
       },
       {
+        "correctAnswer": "Farz",
         "scrambledWord": "AZRF",
-        "definition": "İpucu: Bu kelime \"Farz\"",
-        "correctAnswer": "Farz"
+        "definition": "İpucu: Bu kelime \"Farz\""
       },
       {
         "definition": "İpucu: Bu kelime \"Kur'an-ı Kerim\"",
-        "scrambledWord": "URKAK'R NEIMİ-",
-        "correctAnswer": "Kur'an-ı Kerim"
+        "correctAnswer": "Kur'an-ı Kerim",
+        "scrambledWord": "URKAK'R NEIMİ-"
       },
       {
         "scrambledWord": "İDABET",
         "correctAnswer": "İbadet",
         "definition": "İpucu: Bu kelime \"İbadet\""
       }
-    ]
+    ],
+    "title": "Anagram Kartları (Veri Bankası)"
   },
   {
-    "isPublished": true,
-    "noteTitle": "1.Oruç ve Kur’an Ayı Ramazan - Önemli Ders Notları & Anahtar Kavramlar",
-    "conceptDefinitions": [
-      {
-        "concept": "Farz",
-        "definition": "Allah'ın kesin olarak emrettiği ve Müslümanların yapması zorunlu olan dini bir hükümdür."
-      },
-      {
-        "definition": "Hz. Muhammed'in Mekke'den Medine'ye göçünü başlangıç kabul eden, Ay'ın Dünya etrafındaki döngüsüyle belirlenen bir zaman ölçüsü sistemidir.",
-        "concept": "Hicri takvim"
-      },
-      {
-        "definition": "Ramazan ayında indirilmeye başlanan, insanlara doğru yolu gösteren ve hak ile batılı birbirinden ayıran ilahi kitaptır.",
-        "concept": "Kur'an"
-      },
-      {
-        "concept": "İbadet",
-        "definition": "Allah'a saygı, sevgi ve bağlılığı göstermek, O'nun hoşnutluğunu kazanmak niyetiyle yapılan tutum ve davranışlara verilen genel adımdır."
-      },
-      {
-        "definition": "Tan yerinin ağarmasından güneşin batışına kadar Allah rızası için yeme, içme ve bazı bedensel isteklerden uzak durmaktır. İslam'ın beş şartından biriyim.",
-        "concept": "Oruç"
-      },
-      {
-        "concept": "İmsak",
-        "definition": "Oruca başlama vaktidir. Gökyüzünün henüz tam aydınlanmadığı, tan yerinin ağarmaya başladığı zaman dilimini ifade ederim."
-      },
-      {
-        "concept": "Kadir Gecesi",
-        "definition": "Kur'an-ı Kerim'in indirilmeye başlandığı, bin aydan daha hayırlı olduğu belirtilen mübarek bir gecedir."
-      },
-      {
-        "definition": "Hicri takvimin dokuzuncu ayıyım. Bu ayda oruç tutmak Müslümanlara farz kılınmıştır. Kur'an-ı Kerim'in indirilmeye başlandığı ayım.",
-        "concept": "Ramazan"
-      }
-    ],
-    "type": "notebookNote",
-    "suggestedMinutes": 7,
     "notes": [
       "Ramazan, hicri takvimin dokuzuncu ayıdır.",
       "Ramazan ayında oruç tutmak, İslam'ın beş temel esasından biri ve Kur'an'a göre farzdır.",
@@ -410,45 +379,83 @@
       "Ramazan ayı, Müslümanlar için Kur'an okuma, öğrenme ve öğretmeye daha fazla özen gösterilen bir aydır.",
       "Hz. Peygamber, 'Sizin en hayırlınız Kur'an'ı öğrenen ve öğreteninizdir.' buyurmuştur."
     ],
+    "noteTitle": "1.Oruç ve Kur’an Ayı Ramazan - Önemli Ders Notları & Anahtar Kavramlar",
+    "isPublished": true,
+    "type": "notebookNote",
+    "conceptDefinitions": [
+      {
+        "definition": "Allah'ın kesin olarak emrettiği ve Müslümanların yapması zorunlu olan dini bir hükümdür.",
+        "concept": "Farz"
+      },
+      {
+        "definition": "Hz. Muhammed'in Mekke'den Medine'ye göçünü başlangıç kabul eden, Ay'ın Dünya etrafındaki döngüsüyle belirlenen bir zaman ölçüsü sistemidir.",
+        "concept": "Hicri takvim"
+      },
+      {
+        "concept": "Kur'an",
+        "definition": "Ramazan ayında indirilmeye başlanan, insanlara doğru yolu gösteren ve hak ile batılı birbirinden ayıran ilahi kitaptır."
+      },
+      {
+        "definition": "Allah'a saygı, sevgi ve bağlılığı göstermek, O'nun hoşnutluğunu kazanmak niyetiyle yapılan tutum ve davranışlara verilen genel adımdır.",
+        "concept": "İbadet"
+      },
+      {
+        "definition": "Tan yerinin ağarmasından güneşin batışına kadar Allah rızası için yeme, içme ve bazı bedensel isteklerden uzak durmaktır. İslam'ın beş şartından biriyim.",
+        "concept": "Oruç"
+      },
+      {
+        "concept": "İmsak",
+        "definition": "Oruca başlama vaktidir. Gökyüzünün henüz tam aydınlanmadığı, tan yerinin ağarmaya başladığı zaman dilimini ifade ederim."
+      },
+      {
+        "definition": "Kur'an-ı Kerim'in indirilmeye başlandığı, bin aydan daha hayırlı olduğu belirtilen mübarek bir gecedir.",
+        "concept": "Kadir Gecesi"
+      },
+      {
+        "definition": "Hicri takvimin dokuzuncu ayıyım. Bu ayda oruç tutmak Müslümanlara farz kılınmıştır. Kur'an-ı Kerim'in indirilmeye başlandığı ayım.",
+        "concept": "Ramazan"
+      }
+    ],
+    "suggestedMinutes": 7,
     "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)"
   },
   {
     "questions": [
       {
-        "isTrue": true,
-        "statement": "Ramazan kelimesinin, yeryüzünü tozdan temizleyen yağmur anlamına gelen 'ramadî' kelimesinden türetildiği görüşü bulunmaktadır."
+        "statement": "Ramazan kelimesinin, yeryüzünü tozdan temizleyen yağmur anlamına gelen 'ramadî' kelimesinden türetildiği görüşü bulunmaktadır.",
+        "isTrue": true
       },
       {
-        "statement": "Oruç, sözlükte 'bir şeye karşı kendini tutmak' anlamına gelmektedir.",
-        "isTrue": true
+        "isTrue": true,
+        "statement": "Oruç, sözlükte 'bir şeye karşı kendini tutmak' anlamına gelmektedir."
       },
       {
         "statement": "Orucun terim anlamı, güneşin batışından tan yerinin ağarmasına kadar yeme içmeden uzak durmaktır.",
         "isTrue": false
       },
       {
-        "isTrue": true,
-        "statement": "Ramazan, hicri takvimin dokuzuncu ayıdır."
+        "statement": "Ramazan, hicri takvimin dokuzuncu ayıdır.",
+        "isTrue": true
       },
       {
-        "statement": "Kur'an-ı Kerim'de orucun, sizden öncekilere farz kılındığı gibi size de farz kılındığı bildirilmiştir.",
-        "isTrue": true
+        "isTrue": true,
+        "statement": "Kur'an-ı Kerim'de orucun, sizden öncekilere farz kılındığı gibi size de farz kılındığı bildirilmiştir."
       },
       {
         "statement": "Kadir Gecesi, Ramazan ayında yer alır ve bin aydan daha hayırlıdır.",
         "isTrue": true
       },
       {
-        "statement": "Hz. Muhammed (sav), Kadir Gecesi'ni ibadetle geçirenlerin günahlarının affedileceğini müjdelemiştir.",
-        "isTrue": true
+        "isTrue": true,
+        "statement": "Hz. Muhammed (sav), Kadir Gecesi'ni ibadetle geçirenlerin günahlarının affedileceğini müjdelemiştir."
       },
       {
         "isTrue": false,
         "statement": "Ramazan ayında oruç tutmak nafile bir ibadettir."
       },
       {
-        "statement": "Hz. Peygamber'in 'Sizin en hayırlınız Kur'an'ı öğrenen ve öğretendir' sözü, Kur'an öğrenmenin önemini vurgular.",
-        "isTrue": true
+        "isTrue": true,
+        "statement": "Hz. Peygamber'in 'Sizin en hayırlınız Kur'an'ı öğrenen ve öğretendir' sözü, Kur'an öğrenmenin önemini vurgular."
       },
       {
         "statement": "Ramazan ayında Hz. Peygamber ve Cebrail (as) o zamana kadar inen ayetleri karşılıklı okumuşlardır.",
@@ -459,44 +466,45 @@
     "title": "Doğru/Yanlış Alıştırması"
   },
   {
-    "isPublished": true,
     "unitId": "HaG39Z2i3AIE1XQznLZw",
-    "type": "activityLink",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "activityLabel": "Kavram Eşleştirme",
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
     "topicId": "lqcPizeedgkmT1jt4Dll",
-    "title": "🎮 Kavram Eşleştirme Etkinliği"
+    "activityLabel": "Kavram Eşleştirme",
+    "type": "activityLink",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "isPublished": true,
+    "courseId": "r5TWTCIlp018sP37lPL3"
   },
   {
     "activityLabel": "Kavram Avı",
+    "topicId": "lqcPizeedgkmT1jt4Dll",
+    "isPublished": true,
+    "unitId": "HaG39Z2i3AIE1XQznLZw",
     "activityType": "/oyunlar/kavram-avi/oyun",
     "title": "🎮 Kavram Avı Etkinliği",
     "type": "activityLink",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicId": "lqcPizeedgkmT1jt4Dll",
-    "isPublished": true,
-    "unitId": "HaG39Z2i3AIE1XQznLZw"
+    "courseId": "r5TWTCIlp018sP37lPL3"
   },
   {
-    "title": "Cümle Düzeltme (Veri Bankası)",
-    "scrambledSentence": "indirdik. onu Kadir Gecesi’nde biz (Kur’an’ı) Şüphesiz,",
     "correctSentence": "Şüphesiz, biz onu (Kur’an’ı) Kadir Gecesi’nde indirdik.",
-    "type": "sentenceScramble"
+    "scrambledSentence": "indirdik. onu Kadir Gecesi’nde biz (Kur’an’ı) Şüphesiz,",
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme (Veri Bankası)"
   },
   {
     "correctAnswer": "Oruç",
-    "type": "fitb",
-    "sentenceWithBlank": "Allah’ın (cc) rızasını kazanmak amacıyla tan yerinin ağarmaya başlamasından güneş batıncaya kadar yeme içmeden ve bazı bedensel isteklerden uzak durmaya ___ denir.",
+    "title": "Boşluk Doldurma",
     "options": [
       "Namaz",
       "Zekat",
       "Hac",
       "Oruç"
     ],
-    "title": "Boşluk Doldurma"
+    "sentenceWithBlank": "Allah’ın (cc) rızasını kazanmak amacıyla tan yerinin ağarmaya başlamasından güneş batıncaya kadar yeme içmeden ve bazı bedensel isteklerden uzak durmaya ___ denir.",
+    "type": "fitb"
   },
   {
+    "type": "fitb",
     "options": [
       "miladi takvimin birinci",
       "hicri takvimin dokuzuncu",
@@ -504,37 +512,34 @@
       "hicri takvimin yedinci"
     ],
     "sentenceWithBlank": "Ramazan, ___ ayıdır.",
-    "title": "Boşluk Doldurma",
     "correctAnswer": "hicri takvimin dokuzuncu",
-    "type": "fitb"
+    "title": "Boşluk Doldurma"
   },
   {
-    "sentenceWithBlank": "Kur’an-ı Kerim’in indirilmeye başlandığı ___ bu ayda yer alır.",
-    "correctAnswer": "Kadir Gecesi",
-    "title": "Boşluk Doldurma",
     "options": [
       "Miraç Kandili",
       "Regaip Kandili",
       "Berat Kandili",
       "Kadir Gecesi"
     ],
-    "type": "fitb"
-  },
-  {
+    "sentenceWithBlank": "Kur’an-ı Kerim’in indirilmeye başlandığı ___ bu ayda yer alır.",
     "type": "fitb",
     "title": "Boşluk Doldurma",
-    "correctAnswer": "bin aydan daha hayırlı",
+    "correctAnswer": "Kadir Gecesi"
+  },
+  {
+    "title": "Boşluk Doldurma",
+    "sentenceWithBlank": "Kadir Gecesi’nin ___ olduğu Kur’an-ı Kerim’de bildirilir.",
     "options": [
       "yüz yıldan daha değerli",
       "tüm gecelerden önemsiz",
       "bin aydan daha hayırlı",
       "yalnızca bir gece"
     ],
-    "sentenceWithBlank": "Kadir Gecesi’nin ___ olduğu Kur’an-ı Kerim’de bildirilir."
+    "type": "fitb",
+    "correctAnswer": "bin aydan daha hayırlı"
   },
   {
-    "title": "Boşluk Doldurma",
-    "type": "fitb",
     "options": [
       "sünnet",
       "nafile",
@@ -542,19 +547,21 @@
       "farz"
     ],
     "correctAnswer": "farz",
+    "type": "fitb",
+    "title": "Boşluk Doldurma",
     "sentenceWithBlank": "“Ey iman edenler! Allah’a karşı gelmekten sakınmanız için oruç, sizden öncekilere farz kılındığı gibi, size de farz kılındı.” ayeti orucun ___ bir ibadet olduğunu belirtir."
   },
   {
-    "sentenceWithBlank": "Hz. Peygamber, “Sizin en hayırlınız Kur’an’ı ___.” buyurmuştur.",
+    "correctAnswer": "öğrenen ve öğretenlerdir",
+    "title": "Boşluk Doldurma",
     "options": [
       "dinleyenlerdir",
       "ezberleyenlerdir",
       "okuyanlardır",
       "öğrenen ve öğretenlerdir"
     ],
-    "title": "Boşluk Doldurma",
     "type": "fitb",
-    "correctAnswer": "öğrenen ve öğretenlerdir"
+    "sentenceWithBlank": "Hz. Peygamber, “Sizin en hayırlınız Kur’an’ı ___.” buyurmuştur."
   },
   {
     "type": "sentenceScramble",
@@ -564,7 +571,6 @@
   },
   {
     "correctAnswer": "Yeryüzünü tozdan temizleyen yağmur",
-    "type": "mcq",
     "question": "Ramazan kelimesinin sözlük anlamlarından biri aşağıdakilerden hangisidir?",
     "title": "Çoktan Seçmeli",
     "options": [
@@ -572,21 +578,23 @@
       "Ayın hilal şeklinde görünmesi",
       "Yeryüzünü tozdan temizleyen yağmur",
       "Güneşin kavurucu sıcağı"
-    ]
+    ],
+    "type": "mcq"
   },
   {
-    "correctAnswer": "Tan yerinin ağarmaya başlamasından güneş batıncaya kadar yeme içmeden ve bazı bedensel isteklerden uzak durmak",
-    "title": "Çoktan Seçmeli",
-    "question": "İslam’ın beş temel esasından biri olan orucun terim anlamı nedir?",
-    "type": "mcq",
     "options": [
       "Tan yerinin ağarmaya başlamasından güneş batıncaya kadar yeme içmeden ve bazı bedensel isteklerden uzak durmak",
       "Sadece susuz kalmak",
       "Gündüzleri uyuyarak geçirmek",
       "Belirli gıdalardan tamamen vazgeçmek"
-    ]
+    ],
+    "correctAnswer": "Tan yerinin ağarmaya başlamasından güneş batıncaya kadar yeme içmeden ve bazı bedensel isteklerden uzak durmak",
+    "type": "mcq",
+    "question": "İslam’ın beş temel esasından biri olan orucun terim anlamı nedir?",
+    "title": "Çoktan Seçmeli"
   },
   {
+    "type": "mcq",
     "options": [
       "Şevval",
       "Muharrem",
@@ -594,38 +602,37 @@
       "Ramazan"
     ],
     "correctAnswer": "Ramazan",
-    "type": "mcq",
-    "title": "Çoktan Seçmeli",
-    "question": "Kur’an-ı Kerim’in indirilmeye başlandığı ve bin aydan daha hayırlı olduğu bildirilen Kadir Gecesi hangi ayda yer alır?"
+    "question": "Kur’an-ı Kerim’in indirilmeye başlandığı ve bin aydan daha hayırlı olduğu bildirilen Kadir Gecesi hangi ayda yer alır?",
+    "title": "Çoktan Seçmeli"
   },
   {
     "correctAnswer": "Bakara Suresi",
+    "title": "Çoktan Seçmeli",
+    "question": "Ramazan ayında oruç tutmanın farz kılındığı hangi surede bildirilmiştir?",
+    "type": "mcq",
     "options": [
       "Kadir Suresi",
       "Bakara Suresi",
       "Alak Suresi",
       "Fatiha Suresi"
-    ],
-    "question": "Ramazan ayında oruç tutmanın farz kılındığı hangi surede bildirilmiştir?",
-    "title": "Çoktan Seçmeli",
-    "type": "mcq"
+    ]
   },
   {
-    "question": "Hz. Peygamber’in “Sizin en hayırlınız Kur’an’ı öğrenen ve öğretendir.” hadisiyle Müslümanlara neyi öğütlediği belirtilmektedir?",
-    "correctAnswer": "Kur’an-ı Kerim’i okumaya, öğrenmeye, öğretmeye ve onun rehberliğinde bir hayat sürmeye çalışmayı",
     "title": "Çoktan Seçmeli",
+    "correctAnswer": "Kur’an-ı Kerim’i okumaya, öğrenmeye, öğretmeye ve onun rehberliğinde bir hayat sürmeye çalışmayı",
     "options": [
       "Kur’an-ı Kerim’i okumaya, öğrenmeye, öğretmeye ve onun rehberliğinde bir hayat sürmeye çalışmayı",
       "Sadece oruç tutmayı",
       "İftar ziyafetleri düzenlemeyi",
       "Geziler düzenlemeyi"
     ],
-    "type": "mcq"
+    "type": "mcq",
+    "question": "Hz. Peygamber’in “Sizin en hayırlınız Kur’an’ı öğrenen ve öğretendir.” hadisiyle Müslümanlara neyi öğütlediği belirtilmektedir?"
   },
   {
+    "scrambledSentence": "Kur’an’ın insanlar ayıdır. batılı hak delilleri apaçık kendisinde günler; ramazan indirildiği için ve rehberi, hidayet sayılı yolun bir birbirinden O ayırmanın olarak doğru ile",
     "type": "sentenceScramble",
-    "correctSentence": "O sayılı günler; insanlar için bir hidayet rehberi, doğru yolun ve hak ile batılı birbirinden ayırmanın apaçık delilleri olarak Kur’an’ın kendisinde indirildiği ramazan ayıdır.",
     "title": "Cümle Düzeltme (Veri Bankası)",
-    "scrambledSentence": "Kur’an’ın insanlar ayıdır. batılı hak delilleri apaçık kendisinde günler; ramazan indirildiği için ve rehberi, hidayet sayılı yolun bir birbirinden O ayırmanın olarak doğru ile"
+    "correctSentence": "O sayılı günler; insanlar için bir hidayet rehberi, doğru yolun ve hak ile batılı birbirinden ayırmanın apaçık delilleri olarak Kur’an’ın kendisinde indirildiği ramazan ayıdır."
   }
 ]
