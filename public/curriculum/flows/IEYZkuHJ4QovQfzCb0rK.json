@@ -1,13 +1,15 @@
 [
   {
-    "type": "hookQuestion",
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "isPublished": true,
-    "thoughtStarter": "Sizce evrendeki bu muhteşem düzen ve tüm canlılara gösterilen şefkat, bize Yüce Allah'ın hangi özelliklerini hatırlatır? Fikirlerinizi arkadaşlarınızla paylaşın.",
+    "type": "hookQuestion",
+    "tag": "Merak & Düşünce Sorusu",
     "question": "Gökyüzündeki milyarlarca yıldızdan toprağa düşen tek bir yaprağa kadar her şeyin bir düzen ve merhametle hareket ettiğini hiç fark ettiniz mi?",
-    "tag": "Merak & Düşünce Sorusu"
+    "thoughtStarter": "Sizce evrendeki bu muhteşem düzen ve tüm canlılara gösterilen şefkat, bize Yüce Allah'ın hangi özelliklerini hatırlatır? Fikirlerinizi arkadaşlarınızla paylaşın."
   },
   {
+    "type": "objectiveList",
+    "title": "Öğrenme Hedefleri",
     "items": [
       "Esmâ-i Hüsnâ kavramını tanımlayabileceksiniz.",
       "Allah'ın (c.c.) güzel isimlerinden Rahman, Rahîm, Âlim, Basîr, Semi' ve Kadîr'in anlamlarını açıklayabileceksiniz.",
@@ -18,86 +20,91 @@
       "Allah'ın (c.c.) ilminin sonsuzluğunu ve her şeyi kuşattığını örneklerle açıklayabileceksiniz.",
       "Allah'ın (c.c.) her şeyi gördüğünü (Basîr) ve her şeyi işittiğini (Semi') açıklayabileceksiniz.",
       "Allah'ın (c.c.) her şeye gücünün yettiğini (Kadîr) açıklayabileceksiniz."
-    ],
-    "type": "objectiveList",
-    "title": "Öğrenme Hedefleri"
+    ]
   },
   {
-    "url": "https://youtu.be/GMLwYDKaSys?si=5KJsH4MaX4ftcJsC",
+    "title": "Video Anlatım",
     "type": "video",
-    "title": "Video Anlatım"
+    "url": "https://youtu.be/GMLwYDKaSys?si=5KJsH4MaX4ftcJsC"
   },
   {
-    "type": "conceptExplanation",
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "definition": "",
-        "concept": "Besmele"
+        "concept": "Besmele",
+        "definition": ""
       },
       {
-        "definition": "",
-        "concept": "(sav)"
+        "concept": "(sav)",
+        "definition": ""
       },
       {
         "concept": "Esmâyıhüsnâ",
         "definition": ""
       },
       {
-        "concept": "Semî'",
-        "definition": ""
+        "definition": "",
+        "concept": "Semî'"
       },
       {
-        "definition": "",
-        "concept": "Âlim"
+        "concept": "Âlim",
+        "definition": ""
       },
       {
         "concept": "Kadîr",
         "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Rahman"
-      },
-      {
-        "concept": "Basîr",
+        "concept": "Rahman",
         "definition": ""
       },
       {
         "definition": "",
-        "concept": "Rahîm"
+        "concept": "Basîr"
+      },
+      {
+        "concept": "Rahîm",
+        "definition": ""
       }
-    ]
+    ],
+    "type": "conceptExplanation"
   },
   {
-    "activityType": "/oyunlar/kelime-avi/oyun",
+    "isPublished": false,
+    "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "title": "🎮 Kelime Avı Etkinliği",
     "unitId": "jjotqKbHyi504QHH40ko",
-    "topicId": "IEYZkuHJ4QovQfzCb0rK",
     "type": "activityLink",
-    "isPublished": false
+    "topicId": "IEYZkuHJ4QovQfzCb0rK",
+    "activityType": "/oyunlar/kelime-avi/oyun"
   },
   {
     "type": "pdfSlide",
-    "pdfUrl": "https://drive.google.com/file/d/1wGKuNIuPAAD9RpnUO1iQ1RsjHN-0r5kF/view?usp=drive_link",
-    "title": "PDF / Sunu Slaytı"
+    "title": "📓 NotebookLM Sunum: Allah’ın Güzel İsimleri",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-1-3-allahin-guzel-isimleri.pdf",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
   },
   {
-    "imageUrl": "https://lh3.googleusercontent.com/d/1HXWZtpv0CCemjZa7F0A5-B0KzMpGjYDY",
+    "type": "pdfSlide",
+    "title": "PDF / Sunu Slaytı",
+    "pdfUrl": "https://drive.google.com/file/d/1wGKuNIuPAAD9RpnUO1iQ1RsjHN-0r5kF/view?usp=drive_link"
+  },
+  {
+    "type": "visual",
     "title": "Görsel İnceleme",
-    "type": "visual"
+    "imageUrl": "https://lh3.googleusercontent.com/d/1HXWZtpv0CCemjZa7F0A5-B0KzMpGjYDY"
   },
   {
+    "title": "Esmâü'l-Hüsnâ'nın Anlamı ve Önemi",
     "content": "<ul><ul><li>Esmâü'l-Hüsnâ, Yüce Allah'ı en iyi şekilde tanımamıza yardımcı olan güzel isimlerdir.</li><li>Arapçada 'en güzel isimler' anlamına gelir.</li><li>Kur'an-ı Kerim ve Hz. Muhammed'in hadisleri bu isimler hakkında güvenilir bilgiler sunar.</li><li>Esmâü'l-Hüsnâ'yı öğrenmek, Allah'ın yüceliğini, merhametini ve adaletini daha iyi anlamamızı sağlar.</li><li>Müslümanlar, Allah'ı güzel isimleriyle anar ve O'na bu isimlerle dua ederler.</li></ul></ul>",
-    "type": "content",
-    "title": "Esmâü'l-Hüsnâ'nın Anlamı ve Önemi"
+    "type": "content"
   },
   {
-    "title": "Rahman ve Rahîm: Allah'ın Sonsuz Merhameti",
     "type": "content",
-    "content": "<ul><ul><li>Rahman, yaratılmış bütün varlıklara şefkat gösteren, ayrım gözetmeksizin merhamet eden ve sürekli nimetler verendir.</li><li>Rahîm, yarattığı varlıklara karşılık beklemeden nimetler veren, onları koruyan, esirgeyen, bağışlayan ve özellikle ahirette inanan kullarına şefkat edip ödüllendirendir.</li><li>Bu iki isim Kur'an-ı Kerim'de genellikle birlikte kullanılır ve günlük yaşantımızda sıklıkla kullandığımız 'Bismillâhirrahmânirrahîm' ifadesinin içinde yer alır.</li></ul></ul>"
+    "content": "<ul><ul><li>Rahman, yaratılmış bütün varlıklara şefkat gösteren, ayrım gözetmeksizin merhamet eden ve sürekli nimetler verendir.</li><li>Rahîm, yarattığı varlıklara karşılık beklemeden nimetler veren, onları koruyan, esirgeyen, bağışlayan ve özellikle ahirette inanan kullarına şefkat edip ödüllendirendir.</li><li>Bu iki isim Kur'an-ı Kerim'de genellikle birlikte kullanılır ve günlük yaşantımızda sıklıkla kullandığımız 'Bismillâhirrahmânirrahîm' ifadesinin içinde yer alır.</li></ul></ul>",
+    "title": "Rahman ve Rahîm: Allah'ın Sonsuz Merhameti"
   },
   {
     "type": "content",
@@ -105,20 +112,19 @@
     "content": "<ul><ul><li>Âlim, Allah'ın gizli ve açık her şeyi sonsuz bir ilimle bilmesidir. O'nun ilmi zaman ve mekânla sınırlı değildir.</li><li>Basîr, Allah'ın her şeyi eksiksiz görmesidir; O'nun görmek için göze ihtiyacı yoktur.</li><li>Semi', Allah'ın her şeyi hakkıyla işitmesidir; O'nun duymak için kulağa ihtiyacı yoktur.</li><li>Kâinatta O'nun bilgisi, görmesi ve işitmesi dışında hiçbir şey gerçekleşmez.</li></ul></ul>"
   },
   {
-    "type": "content",
     "title": "Kadîr: Allah'ın Sınırsız Gücü",
-    "content": "<ul><ul><li>Kadîr, Yüce Allah'ın her şeye gücünün yetmesi ve istediği her şeyi kolaylıkla gerçekleştirebilmesidir.</li><li>İnsan, sınırlı bir güce sahipken, Allah'ın gücünün sınırı yoktur ve sonsuzdur.</li><li>Milyonlarca ışık yılı uzaktaki yıldızlar, gözle göremediğimiz canlılar ve tüm varlıklar O'nun tek bir emriyle var olmuştur.</li><li>O'nun sonsuz kudretiyle bütün varlıklar hareket eder ve hiçbir güç O'nun iradesini engelleyemez.</li></ul></ul>"
+    "content": "<ul><ul><li>Kadîr, Yüce Allah'ın her şeye gücünün yetmesi ve istediği her şeyi kolaylıkla gerçekleştirebilmesidir.</li><li>İnsan, sınırlı bir güce sahipken, Allah'ın gücünün sınırı yoktur ve sonsuzdur.</li><li>Milyonlarca ışık yılı uzaktaki yıldızlar, gözle göremediğimiz canlılar ve tüm varlıklar O'nun tek bir emriyle var olmuştur.</li><li>O'nun sonsuz kudretiyle bütün varlıklar hareket eder ve hiçbir güç O'nun iradesini engelleyemez.</li></ul></ul>",
+    "type": "content"
   },
   {
-    "title": "Veri Bankası Bilgi Kartları",
     "cards": [
       {
-        "definition": "Allah'ın en güzel isimleri.",
-        "term": "Esmâyıhüsnâ"
+        "term": "Esmâyıhüsnâ",
+        "definition": "Allah'ın en güzel isimleri."
       },
       {
-        "term": "(sav)",
-        "definition": "Sallallahu aleyhi ve sellem: Allah (cc) ona salat ve selam eylesin demektir."
+        "definition": "Sallallahu aleyhi ve sellem: Allah (cc) ona salat ve selam eylesin demektir.",
+        "term": "(sav)"
       },
       {
         "definition": "Her şeyi işiten Allah'ın ismi nedir?",
@@ -137,23 +143,24 @@
         "definition": "Yarattığı bütün varlıklara karşılık beklemeden nimetler veren, koruyan, esirgeyen, bağışlayan ve merhamet eden, ahirette inanan kullarına şefkat eden ve onları ödüllendiren Allah'ın ismi nedir?"
       },
       {
-        "definition": "İyilik yapanlara ahirette özel ikramlarda bulunan, bağışlayan.",
-        "term": "Rahîm"
+        "term": "Rahîm",
+        "definition": "İyilik yapanlara ahirette özel ikramlarda bulunan, bağışlayan."
       },
       {
-        "definition": "Bir işe başlarken Allah'ın adıyla başlamak için söylenen ifade.",
-        "term": "Besmele"
+        "term": "Besmele",
+        "definition": "Bir işe başlarken Allah'ın adıyla başlamak için söylenen ifade."
       },
       {
         "definition": "Her şeyi gören Allah'ın ismi nedir?",
         "term": "Basîr"
       },
       {
-        "term": "Âlim",
-        "definition": "Gizli ve açık ne varsa her şeyi bilen Allah'ın ismi nedir?"
+        "definition": "Gizli ve açık ne varsa her şeyi bilen Allah'ın ismi nedir?",
+        "term": "Âlim"
       }
     ],
-    "type": "flashcard"
+    "type": "flashcard",
+    "title": "Veri Bankası Bilgi Kartları"
   },
   {
     "cards": [
@@ -163,39 +170,39 @@
         "scrambledWord": "UKEDRT"
       },
       {
+        "correctAnswer": "Basir",
         "scrambledWord": "AİSRB",
-        "definition": "İpucu: Bu kelime \"Basir\"",
-        "correctAnswer": "Basir"
+        "definition": "İpucu: Bu kelime \"Basir\""
       },
       {
+        "correctAnswer": "Rahman",
         "scrambledWord": "NRAHAM",
-        "definition": "İpucu: Bu kelime \"Rahman\"",
-        "correctAnswer": "Rahman"
+        "definition": "İpucu: Bu kelime \"Rahman\""
       },
       {
-        "correctAnswer": "Kadir",
+        "scrambledWord": "RAİDK",
         "definition": "İpucu: Bu kelime \"Kadir\"",
-        "scrambledWord": "RAİDK"
+        "correctAnswer": "Kadir"
       },
       {
-        "correctAnswer": "Rahîm",
         "scrambledWord": "MHAÎR",
-        "definition": "İpucu: Bu kelime \"Rahîm\""
+        "definition": "İpucu: Bu kelime \"Rahîm\"",
+        "correctAnswer": "Rahîm"
       },
       {
         "correctAnswer": "Besmele",
-        "scrambledWord": "BELEMSE",
-        "definition": "İpucu: Bu kelime \"Besmele\""
+        "definition": "İpucu: Bu kelime \"Besmele\"",
+        "scrambledWord": "BELEMSE"
       },
       {
         "correctAnswer": "Esmayıhüsna",
-        "scrambledWord": "HÜAIYAMSSNE",
-        "definition": "İpucu: Bu kelime \"Esmayıhüsna\""
+        "definition": "İpucu: Bu kelime \"Esmayıhüsna\"",
+        "scrambledWord": "HÜAIYAMSSNE"
       },
       {
+        "definition": "İpucu: Bu kelime \"Âlim\"",
         "correctAnswer": "Âlim",
-        "scrambledWord": "ÂLMİ",
-        "definition": "İpucu: Bu kelime \"Âlim\""
+        "scrambledWord": "ÂLMİ"
       },
       {
         "scrambledWord": "KDÎRA",
@@ -208,59 +215,62 @@
         "scrambledWord": "EİSM"
       },
       {
-        "correctAnswer": "Merhamet",
         "definition": "İpucu: Bu kelime \"Merhamet\"",
-        "scrambledWord": "MERATEHM"
+        "scrambledWord": "MERATEHM",
+        "correctAnswer": "Merhamet"
       }
     ],
-    "title": "Veri Bankası Anagram Kartları",
-    "type": "anagramFlashcard"
+    "type": "anagramFlashcard",
+    "title": "Veri Bankası Anagram Kartları"
   },
   {
-    "tableTitle": "Esmayıhüsna ve Anlam Grupları",
-    "title": "📊 Allah'ın Güzel İsimleri (Esmayıhüsna) Sınıflandırma Tablosu",
     "description": "Metinde geçen Allah'ın güzel isimleri taşıdıkları temel anlamlara göre 3 gruba ayrılır.",
+    "title": "📊 Allah'ın Güzel İsimleri (Esmayıhüsna) Sınıflandırma Tablosu",
     "categories": [
       {
         "badge": "Şefkat ve Bağışlama",
-        "color": "emerald",
         "items": [
           "Rahman: Dünyada tüm varlıklara fark gözetmeksizin merhamet eden ve nimet veren.",
           "Rahîm: Ahirette inanan kullarına özel ikramlarda bulunan ve bağışlayan."
         ],
-        "name": "Merhamet İle İlgili İsimler"
+        "name": "Merhamet İle İlgili İsimler",
+        "color": "emerald"
       },
       {
-        "color": "amber",
         "badge": "Sınırsız Bilgi, Görme ve İşitme",
+        "name": "İlim ve Algı İle İlgili İsimler",
+        "color": "amber",
         "items": [
           "Âlim: Gizli ve açık, geçmiş ve gelecek her şeyi en ince ayrıntısıyla bilen.",
           "Basir: Göze ihtiyaç duymadan her şeyi mükemmel bir şekilde gören.",
           "Semi: Kulağa ihtiyaç duymadan her sesi ve gizli duayı işiten."
-        ],
-        "name": "İlim ve Algı İle İlgili İsimler"
+        ]
       },
       {
-        "name": "Kudret ve Güç İle İlgili İsimler",
         "items": [
           "Kadir: Her şeye gücü yeten, istemesiyle her şeyi var eden sonsuz güç sahibi."
         ],
         "color": "indigo",
+        "name": "Kudret ve Güç İle İlgili İsimler",
         "badge": "Sınırsız Güç ve Egemenlik"
       }
     ],
     "isPublished": true,
+    "tableTitle": "Esmayıhüsna ve Anlam Grupları",
     "type": "categoryTable"
   },
   {
+    "suggestedMinutes": 7,
+    "noteTitle": "3.Allah’ın Güzel İsimleri - Önemli Ders Notları & Anahtar Kavramlar",
+    "isPublished": true,
     "conceptDefinitions": [
       {
-        "definition": "Allah'ın en güzel isimleri.",
-        "concept": "Esmâyıhüsnâ"
+        "concept": "Esmâyıhüsnâ",
+        "definition": "Allah'ın en güzel isimleri."
       },
       {
-        "concept": "(sav)",
-        "definition": "Sallallahu aleyhi ve sellem: Allah (cc) ona salat ve selam eylesin demektir."
+        "definition": "Sallallahu aleyhi ve sellem: Allah (cc) ona salat ve selam eylesin demektir.",
+        "concept": "(sav)"
       },
       {
         "definition": "Her şeyi işiten Allah'ın ismi nedir?",
@@ -271,29 +281,28 @@
         "concept": "Rahman"
       },
       {
-        "definition": "Her şeye gücü yeten Allah'ın ismi nedir?",
-        "concept": "Kadîr"
+        "concept": "Kadîr",
+        "definition": "Her şeye gücü yeten Allah'ın ismi nedir?"
       },
       {
         "definition": "Yarattığı bütün varlıklara karşılık beklemeden nimetler veren, koruyan, esirgeyen, bağışlayan ve merhamet eden, ahirette inanan kullarına şefkat eden ve onları ödüllendiren Allah'ın ismi nedir?",
         "concept": "Rahîm"
       },
       {
-        "concept": "Besmele",
-        "definition": "Bir işe başlarken Allah'ın adıyla başlamak için söylenen ifade."
+        "definition": "Bir işe başlarken Allah'ın adıyla başlamak için söylenen ifade.",
+        "concept": "Besmele"
       },
       {
         "definition": "Her şeyi gören Allah'ın ismi nedir?",
         "concept": "Basîr"
       },
       {
-        "definition": "Gizli ve açık ne varsa her şeyi bilen Allah'ın ismi nedir?",
-        "concept": "Âlim"
+        "concept": "Âlim",
+        "definition": "Gizli ve açık ne varsa her şeyi bilen Allah'ın ismi nedir?"
       }
     ],
     "type": "notebookNote",
-    "suggestedMinutes": 7,
-    "isPublished": true,
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
     "notes": [
       "Allah'ın güzel isimlerine \"Esmâ-i Hüsnâ\" denir ve O'nun gücünü, mükemmelliğini anlatır.",
       "Esmâ-i Hüsnâ'yı Kur'an-ı Kerim ve Hz. Muhammed'in (sav) hadislerinden öğreniriz.",
@@ -303,99 +312,97 @@
       "Basîr, Allah'ın her şeyi görmesi; Semi ise her sesi işitmesidir. O'nun görmek ve duymak için organa ihtiyacı yoktur.",
       "Kadîr, Allah'ın her şeye sınırsız gücünün yetmesi ve istediği her şeyi kolayca yaratması demektir.",
       "Esmâ-i Hüsnâ'yı öğrenmek, Allah'ı daha iyi anlamamızı ve O'na bu güzel isimleriyle dua etmemizi sağlar."
-    ],
-    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
-    "noteTitle": "3.Allah’ın Güzel İsimleri - Önemli Ders Notları & Anahtar Kavramlar"
+    ]
   },
   {
-    "correctSentence": "Besmele, Rahman ve Rahîm isimlerini içerir ve günlük hayatta sıkça kullanılır.",
     "type": "sentenceScramble",
-    "title": "Cümle Düzeltme",
-    "scrambledSentence": "Rahîm ve Besmele, Rahman sıkça isimlerini hayatta ve içerir günlük kullanılır."
+    "scrambledSentence": "Rahîm ve Besmele, Rahman sıkça isimlerini hayatta ve içerir günlük kullanılır.",
+    "correctSentence": "Besmele, Rahman ve Rahîm isimlerini içerir ve günlük hayatta sıkça kullanılır.",
+    "title": "Cümle Düzeltme"
   },
   {
-    "type": "tf",
-    "title": "Doğru/Yanlış",
     "isTrue": true,
-    "statement": "Esmâ-i Hüsnâ, Allah'ın (c.c.) gücünü, mükemmelliğini ve benzersizliğini anlatan isimlerdir."
+    "title": "Doğru/Yanlış",
+    "statement": "Esmâ-i Hüsnâ, Allah'ın (c.c.) gücünü, mükemmelliğini ve benzersizliğini anlatan isimlerdir.",
+    "type": "tf"
   },
   {
-    "type": "tf",
-    "title": "Doğru/Yanlış",
     "isTrue": false,
-    "statement": "Rahman ismi, Allah'ın (c.c.) sadece ahirette inanan kullarına özel merhametini ifade ederken, Rahîm ismi dünyadaki tüm varlıklara şefkatini gösterir."
+    "statement": "Rahman ismi, Allah'ın (c.c.) sadece ahirette inanan kullarına özel merhametini ifade ederken, Rahîm ismi dünyadaki tüm varlıklara şefkatini gösterir.",
+    "title": "Doğru/Yanlış",
+    "type": "tf"
   },
   {
     "correctSentence": "Esmayıhüsna, Allah'ın gücünü, mükemmelliğini ve benzersizliğini anlatan isimlerdir.",
-    "title": "Cümle Düzeltme",
     "type": "sentenceScramble",
-    "scrambledSentence": "gücünü, mükemmelliğini isimlerdir. Allah'ın Esmayıhüsna, anlatan ve benzersizliğini"
+    "scrambledSentence": "gücünü, mükemmelliğini isimlerdir. Allah'ın Esmayıhüsna, anlatan ve benzersizliğini",
+    "title": "Cümle Düzeltme"
   },
   {
-    "title": "Doğru/Yanlış",
+    "type": "tf",
     "statement": "Âlim ismi, Allah'ın (c.c.) ilminin sınırlı olduğunu ve sadece görünenleri bildiğini belirtir.",
     "isTrue": false,
-    "type": "tf"
+    "title": "Doğru/Yanlış"
   },
   {
-    "isTrue": false,
-    "title": "Doğru/Yanlış",
-    "statement": "Yüce Allah, Basîr olması sebebiyle her şeyi görür ancak Semi olması için kulağa ihtiyaç duyar.",
-    "type": "tf"
-  },
-  {
-    "isTrue": true,
-    "title": "Doğru/Yanlış",
     "type": "tf",
-    "statement": "Kadir ismi, Allah'ın (c.c.) sonsuz kudretini ve sınırsız gücünü ifade eder; O, istediği her şeyi kolaylıkla gerçekleştirir."
+    "statement": "Yüce Allah, Basîr olması sebebiyle her şeyi görür ancak Semi olması için kulağa ihtiyaç duyar.",
+    "isTrue": false,
+    "title": "Doğru/Yanlış"
   },
   {
-    "scrambledSentence": "En güzel bu edin. isimler Allah’ındır, dua güzel O’na isimlerle",
+    "statement": "Kadir ismi, Allah'ın (c.c.) sonsuz kudretini ve sınırsız gücünü ifade eder; O, istediği her şeyi kolaylıkla gerçekleştirir.",
+    "type": "tf",
+    "title": "Doğru/Yanlış",
+    "isTrue": true
+  },
+  {
     "type": "sentenceScramble",
-    "title": "Cümle Düzeltme",
-    "correctSentence": "En güzel isimler Allah’ındır, bu güzel isimlerle O’na dua edin."
+    "correctSentence": "En güzel isimler Allah’ındır, bu güzel isimlerle O’na dua edin.",
+    "scrambledSentence": "En güzel bu edin. isimler Allah’ındır, dua güzel O’na isimlerle",
+    "title": "Cümle Düzeltme"
   },
   {
+    "correctAnswer": "Esma-ül Hüsna",
     "options": [
       "Esma-ül Hüsna",
       "Esmalar",
       "İsim-i Azam",
       "Hüsna-i Şerif"
     ],
+    "question": "Allah'ın (c.c) güzel isimlerine ne ad verilir?",
     "title": "Kontrol Sorusu",
-    "type": "mcq",
-    "correctAnswer": "Esma-ül Hüsna",
-    "question": "Allah'ın (c.c) güzel isimlerine ne ad verilir?"
+    "type": "mcq"
   },
   {
-    "question": "\"Yaratılmış bütün varlıklara şefkat gösteren, fark gözetmeksizin insanlara merhamet eden, sürekli nimetler veren, rahmeti sonsuz olan\" anlamlarına gelen Allah'ın güzel ismi hangisidir?",
-    "correctAnswer": "Rahman",
-    "type": "mcq",
+    "title": "Kontrol Sorusu",
     "options": [
       "Semi",
       "Rahman",
       "Basir",
       "Rahîm"
     ],
-    "title": "Kontrol Sorusu"
+    "question": "\"Yaratılmış bütün varlıklara şefkat gösteren, fark gözetmeksizin insanlara merhamet eden, sürekli nimetler veren, rahmeti sonsuz olan\" anlamlarına gelen Allah'ın güzel ismi hangisidir?",
+    "correctAnswer": "Rahman",
+    "type": "mcq"
   },
   {
-    "title": "Kontrol Sorusu",
     "options": [
       "Basir",
       "Kadir",
       "Âlim",
       "Semi"
     ],
-    "question": "Aşağıdakilerden hangisi \"Allah'ın her şeyi bilmesi\" anlamına gelen ismidir?",
     "type": "mcq",
-    "correctAnswer": "Âlim"
+    "correctAnswer": "Âlim",
+    "title": "Kontrol Sorusu",
+    "question": "Aşağıdakilerden hangisi \"Allah'ın her şeyi bilmesi\" anlamına gelen ismidir?"
   },
   {
     "correctAnswer": "Rahîm",
     "title": "Kontrol Sorusu",
-    "type": "mcq",
     "question": "\"Yarattığı bütün varlıklara karşılık beklemeden nimetler veren, onları koruyan, esirgeyen, bağışlayan ve onlara merhamet eden Allah’ın, ahirette kendisine inanan kullarına şefkat etmesi ve onları ödüllendirmesi\" hangi ismin açıklamasıdır?",
+    "type": "mcq",
     "options": [
       "Kadir",
       "Rahman",
@@ -406,189 +413,189 @@
   {
     "title": "Kontrol Sorusu",
     "question": "\"Allah, kendisinden başka ilah olmayandır. En güzel isimler O’na mahsustur.\" ayeti hangi konuya dikkat çekmektedir?",
-    "type": "mcq",
+    "correctAnswer": "Esma-ül Hüsna'nın Allah'a ait olduğuna",
     "options": [
       "Rahman isminin üstünlüğüne",
       "Allah'ın birliğine",
       "Esma-ül Hüsna'nın Allah'a ait olduğuna",
       "Besmele çekmenin önemine"
     ],
-    "correctAnswer": "Esma-ül Hüsna'nın Allah'a ait olduğuna"
+    "type": "mcq"
   },
   {
+    "type": "mcq",
     "correctAnswer": "Rahman ve Rahîm",
-    "question": "\"Bismillâhirrahmânirrahîm\" ifadesinde geçen Allah'ın güzel isimleri hangileridir?",
+    "title": "Kontrol Sorusu",
     "options": [
       "Semi ve Basir",
       "Rahman ve Rahîm",
       "Âlim ve Semi",
       "Basir ve Kadir"
     ],
-    "type": "mcq",
-    "title": "Kontrol Sorusu"
+    "question": "\"Bismillâhirrahmânirrahîm\" ifadesinde geçen Allah'ın güzel isimleri hangileridir?"
   },
   {
+    "title": "Kontrol Sorusu",
+    "question": "Allah'ın her şeye gücünün yetmesini ifade eden ismi hangisidir?",
     "options": [
       "Kadir",
       "Basir",
       "Semi",
       "Âlim"
     ],
-    "title": "Kontrol Sorusu",
     "type": "mcq",
-    "correctAnswer": "Kadir",
-    "question": "Allah'ın her şeye gücünün yetmesini ifade eden ismi hangisidir?"
+    "correctAnswer": "Kadir"
   },
   {
-    "correctAnswer": "Semi",
-    "type": "mcq",
     "options": [
       "Semi",
       "Âlim",
       "Kadir",
       "Basir"
     ],
+    "type": "mcq",
+    "question": "Aşağıdaki isimlerden hangisi Allah'ın \"her şeyi duyan\" olduğunu ifade eder?",
     "title": "Kontrol Sorusu",
-    "question": "Aşağıdaki isimlerden hangisi Allah'ın \"her şeyi duyan\" olduğunu ifade eder?"
+    "correctAnswer": "Semi"
   },
   {
-    "question": "\"Yaratan bilmez olur mu? O, bütün inceliklerin farkındadır ve her şeyden haberdardır.\" (Mülk 67/14.) ayetinde Allah'ın hangi ismi vurgulanmaktadır?",
+    "title": "Kontrol Sorusu",
+    "type": "mcq",
+    "correctAnswer": "Âlim",
     "options": [
       "Kadir",
       "Rahman",
       "Basir",
       "Âlim"
     ],
-    "title": "Kontrol Sorusu",
-    "correctAnswer": "Âlim",
-    "type": "mcq"
+    "question": "\"Yaratan bilmez olur mu? O, bütün inceliklerin farkındadır ve her şeyden haberdardır.\" (Mülk 67/14.) ayetinde Allah'ın hangi ismi vurgulanmaktadır?"
   },
   {
-    "title": "Kontrol Sorusu",
     "type": "mcq",
+    "title": "Kontrol Sorusu",
+    "correctAnswer": "Kur'an-ı Kerim ve Hz. Muhammed'in (sav) hadislerinden",
+    "question": "Esma-ül Hüsna hakkında güvenilir bilgilere nereden ulaşılır?",
     "options": [
       "Eski medeniyetlerin yazıtlarından",
       "İncil'den ve Tevrat'tan",
       "Kur'an-ı Kerim ve Hz. Muhammed'in (sav) hadislerinden",
       "Toplumun geleneklerinden"
-    ],
-    "correctAnswer": "Kur'an-ı Kerim ve Hz. Muhammed'in (sav) hadislerinden",
-    "question": "Esma-ül Hüsna hakkında güvenilir bilgilere nereden ulaşılır?"
+    ]
   },
   {
+    "type": "fitb",
+    "correctAnswer": "Esmayıhüsna",
     "options": [
       "Sıfatullah",
       "Esmayıhüsna",
       "Zatullah",
       "Kudretullah"
     ],
-    "correctAnswer": "Esmayıhüsna",
-    "sentenceWithBlank": "Yüce Allah'ın, O'nu en iyi şekilde tanımamıza ve anlamamıza yardımcı olacak güzel isimlerine ___ denir.",
-    "type": "fitb",
-    "title": "Boşluk Doldurma"
+    "title": "Boşluk Doldurma",
+    "sentenceWithBlank": "Yüce Allah'ın, O'nu en iyi şekilde tanımamıza ve anlamamıza yardımcı olacak güzel isimlerine ___ denir."
   },
   {
-    "sentenceWithBlank": "Yaratılmış bütün varlıklara şefkat gösteren, fark gözetmeksizin insanlara merhamet eden, sürekli nimetler veren ve rahmeti sonsuz olan Allah'ın ismi ___'dır.",
-    "correctAnswer": "Rahman",
-    "type": "fitb",
     "options": [
       "Rahîm",
       "Kadir",
       "Rahman",
       "Âlim"
     ],
+    "type": "fitb",
+    "correctAnswer": "Rahman",
+    "sentenceWithBlank": "Yaratılmış bütün varlıklara şefkat gösteren, fark gözetmeksizin insanlara merhamet eden, sürekli nimetler veren ve rahmeti sonsuz olan Allah'ın ismi ___'dır.",
     "title": "Boşluk Doldurma"
   },
   {
     "type": "fitb",
-    "title": "Boşluk Doldurma",
+    "correctAnswer": "Rahîm",
+    "sentenceWithBlank": "Yarattığı bütün varlıklara karşılık beklemeden nimetler veren ve ahirette inanan kullarına özel ikramlarda bulunan Allah'ın ismi ___'dir.",
     "options": [
       "Rahman",
       "Âlim",
       "Kadir",
       "Rahîm"
     ],
-    "sentenceWithBlank": "Yarattığı bütün varlıklara karşılık beklemeden nimetler veren ve ahirette inanan kullarına özel ikramlarda bulunan Allah'ın ismi ___'dir.",
-    "correctAnswer": "Rahîm"
+    "title": "Boşluk Doldurma"
   },
   {
+    "type": "fitb",
+    "correctAnswer": "Besmele",
     "sentenceWithBlank": "Müslümanlar, yemek yerken, ders çalışırken veya bir işe başlarken \"Bismillâhirrahmânirrahîm\" diyerek ___ çekerler.",
-    "title": "Boşluk Doldurma",
     "options": [
       "Tekbir",
       "Salavat",
       "Besmele",
       "Hamd"
     ],
-    "correctAnswer": "Besmele",
-    "type": "fitb"
+    "title": "Boşluk Doldurma"
   },
   {
-    "sentenceWithBlank": "Allah'ın gizli ve açık, her şeyi en ince ayrıntısına kadar bilmesini ifade eden ismi ___'dir.",
-    "correctAnswer": "Âlim",
-    "type": "fitb",
     "title": "Boşluk Doldurma",
     "options": [
       "Kadir",
       "Basir",
       "Semi",
       "Âlim"
-    ]
+    ],
+    "sentenceWithBlank": "Allah'ın gizli ve açık, her şeyi en ince ayrıntısına kadar bilmesini ifade eden ismi ___'dir.",
+    "correctAnswer": "Âlim",
+    "type": "fitb"
   },
   {
     "sentenceWithBlank": "Yüce Allah'ın her şeyi, hiçbir şeye ihtiyaç duymadan görmesini ifade eden ismi ___'dir.",
+    "title": "Boşluk Doldurma",
+    "type": "fitb",
     "options": [
       "Semi",
       "Kadir",
       "Basir",
       "Âlim"
     ],
-    "type": "fitb",
-    "title": "Boşluk Doldurma",
     "correctAnswer": "Basir"
   },
   {
-    "title": "Boşluk Doldurma",
     "sentenceWithBlank": "Yüce Allah'ın bütün sesleri, en kısık fısıltıları bile duymasını ifade eden ismi ___'dir.",
-    "type": "fitb",
-    "correctAnswer": "Semi",
-    "options": [
-      "Basir",
-      "Âlim",
-      "Kadir",
-      "Semi"
-    ]
-  },
-  {
     "title": "Boşluk Doldurma",
-    "sentenceWithBlank": "Allah'ın sonsuz kudretini ve sınırsız gücünü, her şeye gücünün yetmesini ifade eden ismi ___'dir.",
+    "options": [
+      "Basir",
+      "Âlim",
+      "Kadir",
+      "Semi"
+    ],
     "type": "fitb",
-    "correctAnswer": "Kadir",
+    "correctAnswer": "Semi"
+  },
+  {
     "options": [
       "Âlim",
       "Basir",
       "Kadir",
       "Semi"
-    ]
+    ],
+    "sentenceWithBlank": "Allah'ın sonsuz kudretini ve sınırsız gücünü, her şeye gücünün yetmesini ifade eden ismi ___'dir.",
+    "title": "Boşluk Doldurma",
+    "correctAnswer": "Kadir",
+    "type": "fitb"
   },
   {
-    "unitId": "jjotqKbHyi504QHH40ko",
     "type": "activityLink",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "title": "🎮 Kavram Avı Etkinliği",
-    "topicId": "IEYZkuHJ4QovQfzCb0rK",
+    "activityType": "/oyunlar/kavram-avi/oyun",
     "activityLabel": "Kavram Avı",
-    "isPublished": true,
-    "activityType": "/oyunlar/kavram-avi/oyun"
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "topicId": "IEYZkuHJ4QovQfzCb0rK",
+    "isPublished": true
   },
   {
-    "topicId": "IEYZkuHJ4QovQfzCb0rK",
-    "isPublished": true,
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "activityLabel": "Kavram Eşleştirme",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "type": "activityLink",
     "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "activityType": "/oyunlar/eslestirme/oyun"
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "activityLabel": "Kavram Eşleştirme",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "topicId": "IEYZkuHJ4QovQfzCb0rK",
+    "isPublished": true
   }
 ]

@@ -1,6 +1,5 @@
 [
   {
-    "type": "objectiveList",
     "items": [
       "Kur'an-ı Kerim'de yer alan peygamber kıssalarının amacını açıklayabileceksiniz.",
       "\"Kıssadan hisse çıkarmak\" deyiminin anlamını yorumlayabileceksiniz.",
@@ -13,20 +12,21 @@
       "Peygamberlerin insanları doğru yola davet ederken karşılaştıkları zorluklar karşısındaki duruşlarını örnek gösterebileceksiniz.",
       "Allah'a (cc) hiçbir şey şirk koşulmaması gerektiğini idrak edebileceksiniz."
     ],
+    "type": "objectiveList",
     "title": "Öğrenme Hedefleri"
   },
   {
-    "content": {
-      "categories": [],
-      "term": "",
-      "items": [],
-      "definition": "",
-      "text": "",
-      "title": ""
-    },
-    "url": "https://youtu.be/WT8IuRD29xM",
     "type": "video",
-    "title": "Video"
+    "title": "Video",
+    "content": {
+      "text": "",
+      "term": "",
+      "definition": "",
+      "title": "",
+      "categories": [],
+      "items": []
+    },
+    "url": "https://youtu.be/WT8IuRD29xM"
   },
   {
     "content": "<ul><li>Hz. Zekeriyya</li><li>Put</li><li>Firavun</li><li>Davet</li><li>Ümmet</li><li>Kızıldeniz</li><li>Kâbe</li><li>Mucize</li><li>Tevrat</li>",
@@ -34,14 +34,21 @@
     "title": "Anahtar Kavramlar"
   },
   {
-    "content": "<ul><li>Hanif</li><li>Medyen</li><li>Kıssadan Hisse</li><li>Hz. Muhammed (sav)</li><li>Hz. Nuh</li><li>Tur Dağı</li><li>Hz. Musa</li><li>Hz. Meryem</li><li>Hz. İbrahim</li>",
     "title": "Anahtar Kavramlar",
+    "content": "<ul><li>Hanif</li><li>Medyen</li><li>Kıssadan Hisse</li><li>Hz. Muhammed (sav)</li><li>Hz. Nuh</li><li>Tur Dağı</li><li>Hz. Musa</li><li>Hz. Meryem</li><li>Hz. İbrahim</li>",
     "type": "content"
   },
   {
+    "content": "<ul><li>Hz. Harun</li><li>Kavim</li><li>Nil Nehri</li><li>Cudi Dağı</li><li>Tevhit</li><li>Hz. İsmail</li><li>Şirk</li><li>Hz. İsa</li><li>Ülülazm</li><li>Hz. Yahya</li><li>Beytimukaddes</li><li>İncil</li>",
     "type": "content",
-    "title": "Anahtar Kavramlar",
-    "content": "<ul><li>Hz. Harun</li><li>Kavim</li><li>Nil Nehri</li><li>Cudi Dağı</li><li>Tevhit</li><li>Hz. İsmail</li><li>Şirk</li><li>Hz. İsa</li><li>Ülülazm</li><li>Hz. Yahya</li><li>Beytimukaddes</li><li>İncil</li>"
+    "title": "Anahtar Kavramlar"
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Peygamber Kıssaları",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-4-2-peygamber-kissalari.pdf",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
   },
   {
     "title": "İnteraktif Sunum",
@@ -49,43 +56,42 @@
     "type": "htmlSlide",
     "content": {
       "title": "",
+      "categories": [],
+      "term": "",
       "definition": "",
       "text": "",
-      "items": [],
-      "categories": [],
-      "term": ""
+      "items": []
     }
   },
   {
-    "type": "flashcard",
     "cards": [
       {
-        "term": "Hz. Muhammed (sav)",
-        "definition": "Son peygamber."
+        "definition": "Son peygamber.",
+        "term": "Hz. Muhammed (sav)"
       },
       {
-        "term": "Hz. İbrahim",
-        "definition": "Ateşte yanmayan, Kâbe’yi yapan peygamber."
+        "definition": "Ateşte yanmayan, Kâbe’yi yapan peygamber.",
+        "term": "Hz. İbrahim"
       },
       {
-        "term": "İncil",
-        "definition": "Hz. İsa’ya indirilen kitap."
+        "definition": "Hz. İsa’ya indirilen kitap.",
+        "term": "İncil"
       },
       {
-        "term": "Hz. Nuh",
-        "definition": "Tufan mucizesi yaşayan peygamber."
+        "definition": "Tufan mucizesi yaşayan peygamber.",
+        "term": "Hz. Nuh"
       },
       {
-        "term": "Hz. Musa",
-        "definition": "Asasıyla denizi yaran peygamber."
+        "definition": "Asasıyla denizi yaran peygamber.",
+        "term": "Hz. Musa"
       },
       {
         "definition": "Hz. İbrahim’in oğlu.",
         "term": "Hz. İsmail"
       },
       {
-        "term": "Firavun",
-        "definition": "Hz. Musa dönemindeki zalim kral."
+        "definition": "Hz. Musa dönemindeki zalim kral.",
+        "term": "Firavun"
       },
       {
         "definition": "Hz. Musa’ya indirilen kitap.",
@@ -96,19 +102,18 @@
         "term": "Hz. Meryem"
       }
     ],
-    "title": "Veri Bankası Bilgi Kartları"
+    "title": "Veri Bankası Bilgi Kartları",
+    "type": "flashcard"
   },
   {
-    "type": "flashcard",
-    "title": "Veri Bankası Bilgi Kartları",
     "cards": [
       {
-        "term": "Ülülazm",
-        "definition": "Zorluklara sabreden beş büyük peygamber."
+        "definition": "Zorluklara sabreden beş büyük peygamber.",
+        "term": "Ülülazm"
       },
       {
-        "term": "Tevhit",
-        "definition": "Allah’ın birliğine inanmak."
+        "definition": "Allah’ın birliğine inanmak.",
+        "term": "Tevhit"
       },
       {
         "definition": "Mescid-i Aksa.",
@@ -123,56 +128,59 @@
         "term": "Hz. Harun"
       },
       {
-        "term": "Hz. İsa",
-        "definition": "Babasız doğan peygamber."
+        "definition": "Babasız doğan peygamber.",
+        "term": "Hz. İsa"
       },
       {
-        "term": "Medyen",
-        "definition": "Hz. Musa’nın çobanlık yaptığı şehir."
+        "definition": "Hz. Musa’nın çobanlık yaptığı şehir.",
+        "term": "Medyen"
       },
       {
         "definition": "Allah’ın birliğine inanan, şirkten uzak kimse.",
         "term": "Hanif"
       }
-    ]
+    ],
+    "title": "Veri Bankası Bilgi Kartları",
+    "type": "flashcard"
   },
   {
     "title": "Veri Bankası Anagram Kartları",
+    "type": "anagramFlashcard",
     "cards": [
       {
         "definition": "İpucu: Bu kelime \"Hz. Zekeriyya\"",
-        "correctAnswer": "Hz. Zekeriyya",
-        "scrambledWord": "HZ.ARYYZ EEKİ"
+        "scrambledWord": "HZ.ARYYZ EEKİ",
+        "correctAnswer": "Hz. Zekeriyya"
       },
       {
+        "definition": "İpucu: Bu kelime \"Put\"",
         "scrambledWord": "PUT",
-        "correctAnswer": "Put",
-        "definition": "İpucu: Bu kelime \"Put\""
+        "correctAnswer": "Put"
       },
       {
-        "correctAnswer": "Firavun",
         "definition": "İpucu: Bu kelime \"Firavun\"",
-        "scrambledWord": "İRFNVAU"
+        "scrambledWord": "İRFNVAU",
+        "correctAnswer": "Firavun"
       },
       {
-        "correctAnswer": "Davet",
+        "scrambledWord": "DVETA",
         "definition": "İpucu: Bu kelime \"Davet\"",
-        "scrambledWord": "DVETA"
+        "correctAnswer": "Davet"
       },
       {
-        "definition": "İpucu: Bu kelime \"Ümmet\"",
         "scrambledWord": "EMÜMT",
+        "definition": "İpucu: Bu kelime \"Ümmet\"",
         "correctAnswer": "Ümmet"
       },
       {
-        "scrambledWord": "NIKZİDILEZ",
+        "correctAnswer": "Kızıldeniz",
         "definition": "İpucu: Bu kelime \"Kızıldeniz\"",
-        "correctAnswer": "Kızıldeniz"
+        "scrambledWord": "NIKZİDILEZ"
       },
       {
         "scrambledWord": "KBÂE",
-        "correctAnswer": "Kâbe",
-        "definition": "İpucu: Bu kelime \"Kâbe\""
+        "definition": "İpucu: Bu kelime \"Kâbe\"",
+        "correctAnswer": "Kâbe"
       },
       {
         "correctAnswer": "Mucize",
@@ -185,69 +193,69 @@
         "correctAnswer": "Tevrat"
       },
       {
+        "correctAnswer": "Hanif",
         "definition": "İpucu: Bu kelime \"Hanif\"",
-        "scrambledWord": "FNHİA",
-        "correctAnswer": "Hanif"
+        "scrambledWord": "FNHİA"
       },
       {
-        "scrambledWord": "DEYNEM",
+        "correctAnswer": "Medyen",
         "definition": "İpucu: Bu kelime \"Medyen\"",
-        "correctAnswer": "Medyen"
+        "scrambledWord": "DEYNEM"
       },
       {
         "correctAnswer": "Hz. Muhammed (sav)",
-        "scrambledWord": "SD) ZMVUHEH.MA (AM",
-        "definition": "İpucu: Bu kelime \"Hz. Muhammed (sav)\""
+        "definition": "İpucu: Bu kelime \"Hz. Muhammed (sav)\"",
+        "scrambledWord": "SD) ZMVUHEH.MA (AM"
       },
       {
         "correctAnswer": "Hz. Nuh",
-        "definition": "İpucu: Bu kelime \"Hz. Nuh\"",
-        "scrambledWord": "HNZ. UH"
+        "scrambledWord": "HNZ. UH",
+        "definition": "İpucu: Bu kelime \"Hz. Nuh\""
       },
       {
         "definition": "İpucu: Bu kelime \"Hz. Musa\"",
-        "correctAnswer": "Hz. Musa",
-        "scrambledWord": "UHZMA S."
+        "scrambledWord": "UHZMA S.",
+        "correctAnswer": "Hz. Musa"
       },
       {
         "correctAnswer": "Hz. Meryem",
-        "definition": "İpucu: Bu kelime \"Hz. Meryem\"",
-        "scrambledWord": "Z. RYHEMEM"
+        "scrambledWord": "Z. RYHEMEM",
+        "definition": "İpucu: Bu kelime \"Hz. Meryem\""
       },
       {
-        "scrambledWord": "ZH HİİA.BRM",
+        "correctAnswer": "Hz. İbrahim",
         "definition": "İpucu: Bu kelime \"Hz. İbrahim\"",
-        "correctAnswer": "Hz. İbrahim"
+        "scrambledWord": "ZH HİİA.BRM"
       },
       {
-        "definition": "İpucu: Bu kelime \"Hz. Harun\"",
+        "correctAnswer": "Hz. Harun",
         "scrambledWord": "RNHZAU. H",
-        "correctAnswer": "Hz. Harun"
+        "definition": "İpucu: Bu kelime \"Hz. Harun\""
       },
       {
-        "correctAnswer": "Kavim",
         "scrambledWord": "AVMİK",
-        "definition": "İpucu: Bu kelime \"Kavim\""
+        "definition": "İpucu: Bu kelime \"Kavim\"",
+        "correctAnswer": "Kavim"
       },
       {
-        "scrambledWord": " İDUAIDĞC",
         "definition": "İpucu: Bu kelime \"Cudi Dağı\"",
+        "scrambledWord": " İDUAIDĞC",
         "correctAnswer": "Cudi Dağı"
       },
       {
+        "definition": "İpucu: Bu kelime \"Tevhit\"",
         "scrambledWord": "VETHİT",
-        "correctAnswer": "Tevhit",
-        "definition": "İpucu: Bu kelime \"Tevhit\""
+        "correctAnswer": "Tevhit"
       },
       {
+        "correctAnswer": "Hz. İsmail",
         "scrambledWord": " ZA.İHSİML",
-        "definition": "İpucu: Bu kelime \"Hz. İsmail\"",
-        "correctAnswer": "Hz. İsmail"
+        "definition": "İpucu: Bu kelime \"Hz. İsmail\""
       },
       {
+        "correctAnswer": "Şirk",
         "scrambledWord": "ŞRKİ",
-        "definition": "İpucu: Bu kelime \"Şirk\"",
-        "correctAnswer": "Şirk"
+        "definition": "İpucu: Bu kelime \"Şirk\""
       },
       {
         "scrambledWord": " Z.AHİS",
@@ -255,33 +263,32 @@
         "correctAnswer": "Hz. İsa"
       },
       {
-        "scrambledWord": "ÜLZÜALM",
+        "correctAnswer": "Ülülazm",
         "definition": "İpucu: Bu kelime \"Ülülazm\"",
-        "correctAnswer": "Ülülazm"
+        "scrambledWord": "ÜLZÜALM"
       },
       {
-        "definition": "İpucu: Bu kelime \"Hz. Yahya\"",
         "scrambledWord": "AHZHAY. Y",
+        "definition": "İpucu: Bu kelime \"Hz. Yahya\"",
         "correctAnswer": "Hz. Yahya"
       },
       {
         "correctAnswer": "Beytimukaddes",
-        "definition": "İpucu: Bu kelime \"Beytimukaddes\"",
-        "scrambledWord": "DBYİUDSETKAEM"
+        "scrambledWord": "DBYİUDSETKAEM",
+        "definition": "İpucu: Bu kelime \"Beytimukaddes\""
       },
       {
         "scrambledWord": "NİLCİ",
-        "correctAnswer": "İncil",
-        "definition": "İpucu: Bu kelime \"İncil\""
+        "definition": "İpucu: Bu kelime \"İncil\"",
+        "correctAnswer": "İncil"
       }
-    ],
-    "type": "anagramFlashcard"
+    ]
   },
   {
-    "question": "Aşağıdakilerden hangisi \"Ülülazm\" peygamberlerden biri değildir?",
     "title": "Kontrol Sorusu",
     "correctAnswer": "Hz. Süleyman",
     "type": "mcq",
+    "question": "Aşağıdakilerden hangisi \"Ülülazm\" peygamberlerden biri değildir?",
     "options": [
       "Hz. İbrahim",
       "Hz. Nuh",
@@ -290,111 +297,111 @@
     ]
   },
   {
-    "type": "mcq",
-    "correctAnswer": "İnsanlara öğüt vermek ve olaylardan ders çıkarmalarını sağlamak",
-    "question": "Kur’an-ı Kerim’de anlatılan peygamber kıssalarının temel amacı nedir?",
-    "title": "Kontrol Sorusu",
     "options": [
       "Eğlenceli hikâyeler sunarak insanları oyalamak",
       "İnsanlara öğüt vermek ve olaylardan ders çıkarmalarını sağlamak",
       "Tarihi olayları kronolojik sırayla kaydetmek",
       "Peygamberlerin kişisel hayatlarını detaylandırmak"
-    ]
+    ],
+    "question": "Kur’an-ı Kerim’de anlatılan peygamber kıssalarının temel amacı nedir?",
+    "type": "mcq",
+    "correctAnswer": "İnsanlara öğüt vermek ve olaylardan ders çıkarmalarını sağlamak",
+    "title": "Kontrol Sorusu"
   },
   {
-    "correctAnswer": "Tek Allah inancına (tevhid)",
-    "title": "Kontrol Sorusu",
-    "question": "Hz. Nuh, kavmini hangi inanca davet etmiştir?",
     "type": "mcq",
+    "question": "Hz. Nuh, kavmini hangi inanca davet etmiştir?",
     "options": [
       "Putlara tapmaya",
       "Çok tanrılı inanca",
       "Yıldızlara tapmaya",
       "Tek Allah inancına (tevhid)"
-    ]
+    ],
+    "correctAnswer": "Tek Allah inancına (tevhid)",
+    "title": "Kontrol Sorusu"
   },
   {
     "question": "Hz. İbrahim’in ateşe atılması olayında Allah’ın emriyle gerçekleşen mucize aşağıdakilerden hangisidir?",
-    "type": "mcq",
     "options": [
       "Ateşin suya dönüşmesi",
       "İbrahim’in ateşin içinden kaybolması",
       "Ateşin İbrahim’i yakmaması ve serin bir yere dönüşmesi",
       "Ateşin birden sönmesi"
     ],
-    "correctAnswer": "Ateşin İbrahim’i yakmaması ve serin bir yere dönüşmesi",
-    "title": "Kontrol Sorusu"
+    "type": "mcq",
+    "title": "Kontrol Sorusu",
+    "correctAnswer": "Ateşin İbrahim’i yakmaması ve serin bir yere dönüşmesi"
   },
   {
-    "correctAnswer": "Kızıldeniz",
     "question": "Hz. Musa ve beraberindeki İsrailoğulları, Firavun’un zulmünden kaçarken hangi denizi geçerek kurtulmuşlardır?",
+    "type": "mcq",
     "options": [
       "Marmara Denizi",
       "Akdeniz",
       "Kızıldeniz",
       "Karadeniz"
     ],
-    "type": "mcq",
+    "correctAnswer": "Kızıldeniz",
     "title": "Kontrol Sorusu"
   },
   {
-    "correctAnswer": "Hz. Adem",
-    "question": "Kur’an-ı Kerim’e göre Hz. İsa’nın yaratılışı hangi peygamberin yaratılışına benzetilmiştir?",
     "title": "Kontrol Sorusu",
+    "correctAnswer": "Hz. Adem",
+    "type": "mcq",
+    "question": "Kur’an-ı Kerim’e göre Hz. İsa’nın yaratılışı hangi peygamberin yaratılışına benzetilmiştir?",
     "options": [
       "Hz. Musa",
       "Hz. Adem",
       "Hz. Nuh",
       "Hz. İbrahim"
-    ],
-    "type": "mcq"
+    ]
   },
   {
     "title": "Doğru/Yanlış",
-    "statement": "Kıssadan hisse çıkarmak, hikâyelerden hayatımıza dersler çıkarmak anlamına gelen bir deyimdir.",
     "type": "tf",
+    "isTrue": true,
+    "statement": "Kıssadan hisse çıkarmak, hikâyelerden hayatımıza dersler çıkarmak anlamına gelen bir deyimdir."
+  },
+  {
+    "type": "tf",
+    "title": "Doğru/Yanlış",
+    "statement": "Hz. Nuh, insanlığın ikinci atası olarak kabul edilir.",
     "isTrue": true
   },
   {
-    "statement": "Hz. Nuh, insanlığın ikinci atası olarak kabul edilir.",
-    "type": "tf",
-    "isTrue": true,
-    "title": "Doğru/Yanlış"
-  },
-  {
+    "isTrue": false,
     "statement": "Hz. İbrahim, kavmine taptıkları putların faydasızlığını göstermek için tüm putları kırmış ve baltayı en küçük putun boynuna asmıştır.",
-    "isTrue": false,
-    "type": "tf",
-    "title": "Doğru/Yanlış"
-  },
-  {
-    "statement": "Hz. Musa’nın annesi, doğan erkek çocukların öldürülmesi emri üzerine, oğlunu Firavun’un sarayına teslim etmiştir.",
-    "isTrue": false,
-    "type": "tf",
-    "title": "Doğru/Yanlış"
+    "title": "Doğru/Yanlış",
+    "type": "tf"
   },
   {
     "title": "Doğru/Yanlış",
+    "type": "tf",
+    "isTrue": false,
+    "statement": "Hz. Musa’nın annesi, doğan erkek çocukların öldürülmesi emri üzerine, oğlunu Firavun’un sarayına teslim etmiştir."
+  },
+  {
     "isTrue": true,
     "statement": "Hz. İsa, Tevrat’ı doğrulamak ve İsrailoğullarına haram kılınan bazı şeyleri helal kılmak için gönderilmiştir.",
+    "title": "Doğru/Yanlış",
     "type": "tf"
   },
   {
-    "title": "Doğru/Yanlış",
+    "isTrue": true,
     "statement": "Ülülazm peygamberler, inkârcılara karşı verdikleri mücadele ve sabırları nedeniyle Kur’an-ı Kerim’de övülen beş büyük peygamberdir.",
-    "isTrue": true,
+    "title": "Doğru/Yanlış",
     "type": "tf"
   },
   {
     "type": "tf",
+    "title": "Doğru/Yanlış",
     "statement": "Hz. Nuh’un kavminin ileri gelenleri, Hz. Nuh’u peygamberlik yoluyla makam ve zenginlik istemekle suçlamışlardır.",
-    "isTrue": true,
-    "title": "Doğru/Yanlış"
+    "isTrue": true
   },
   {
-    "title": "Doğru/Yanlış",
     "isTrue": false,
-    "type": "tf",
-    "statement": "Hz. İbrahim, Kâbe’yi oğlu Hz. İsmail’le beraber inşa etmiştir."
+    "statement": "Hz. İbrahim, Kâbe’yi oğlu Hz. İsmail’le beraber inşa etmiştir.",
+    "title": "Doğru/Yanlış",
+    "type": "tf"
   }
 ]

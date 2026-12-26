@@ -11,61 +11,70 @@
     ]
   },
   {
+    "type": "content",
     "title": "Anahtar Kavramlar",
-    "content": "<ul><li>Sebil</li><li>Külliye</li><li>Aşevi (İmarethane)</li><li>Hüsnühat</li><li>Tezhip</li><li>Kervansaray</li><li>Çini</li><li>Mabet</li><li>Mimari</li><li>Kültür</li><li>Medrese</li><li>Cami</li><li>Şadırvan</li><li>Minyatür</li>",
-    "type": "content"
+    "content": "<ul><li>Sebil</li><li>Külliye</li><li>Aşevi (İmarethane)</li><li>Hüsnühat</li><li>Tezhip</li><li>Kervansaray</li><li>Çini</li><li>Mabet</li><li>Mimari</li><li>Kültür</li><li>Medrese</li><li>Cami</li><li>Şadırvan</li><li>Minyatür</li>"
   },
   {
-    "url": "https://youtu.be/i8_PdbLbtZU",
-    "content": {
-      "text": "",
-      "title": "",
-      "categories": [],
-      "term": "",
-      "items": [],
-      "definition": ""
-    },
+    "type": "video",
     "title": "Video",
-    "type": "video"
+    "content": {
+      "text": "",
+      "term": "",
+      "definition": "",
+      "title": "",
+      "categories": [],
+      "items": []
+    },
+    "url": "https://youtu.be/i8_PdbLbtZU"
   },
   {
-    "content": {
-      "definition": "",
-      "items": [],
-      "text": "",
-      "categories": [],
-      "title": "",
-      "term": ""
-    },
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Dinin Mimarimize Etkisi",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-5-1-dinin-mimarimize-etkisi.pdf",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "htmlSlide",
     "title": "İnteraktif Sunum",
+    "content": {
+      "text": "",
+      "term": "",
+      "definition": "",
+      "title": "",
+      "categories": [],
+      "items": []
+    },
     "htmlContent": "<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%;\n padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;\n border-radius: 8px; will-change: transform;\">\n  <iframe loading=\"lazy\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;\"\n    src=\"https://www.canva.com/design/DAHJYHa23G8/qtmhZJP4ROeOPgIgz_PX7w/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe>\n</div>"
   },
   {
-    "content": "<ul><ul><li>Mimari, medeni toplumların zorunlu ihtiyaçlarını karşılamanın yanı sıra kültürel, sosyal, estetik ve dinî bakış açısını yansıtan bir sanattır.</li><li>İslam dini, Müslümanların inanç ve kültürlerini inşa ettikleri eserlere aktarmalarıyla mimaride belirgin izler bırakmıştır.</li><li>Kültür ve din birbirini derinden etkiler; din, kültürün özünü oluştururken, kültür de dinin somut yansıması olarak ortaya çıkar.</li></ul></ul>",
-    "title": "Dinin Mimariye Etkisi ve Kültürle Bağlantısı",
-    "type": "content"
-  },
-  {
-    "content": "<ul><ul><li>Müslümanlar, yaşadıkları şehirleri İslam'ın hayat anlayışına göre şekillendirmişlerdir.</li><li>Bu yapılanmada şehrin merkezinde cami bulunur ve diğer ihtiyaçlara yönelik yapılar caminin etrafında yer alır.</li><li>Eğitimden sağlığa, yardımlaşmadan misafir ağırlamaya kadar pek çok ihtiyaç, medrese, şifahane, aşevi, kervansaray gibi çeşitli yapıların ortaya çıkmasını sağlamıştır.</li></ul></ul>",
-    "title": "İslam Mimarisinde Şehir Merkezli Yapılanma",
-    "type": "content"
-  },
-  {
-    "title": "İbadet ve Sosyal İhtiyaçlara Yönelik Mimari Eserler",
     "type": "content",
+    "title": "Dinin Mimariye Etkisi ve Kültürle Bağlantısı",
+    "content": "<ul><ul><li>Mimari, medeni toplumların zorunlu ihtiyaçlarını karşılamanın yanı sıra kültürel, sosyal, estetik ve dinî bakış açısını yansıtan bir sanattır.</li><li>İslam dini, Müslümanların inanç ve kültürlerini inşa ettikleri eserlere aktarmalarıyla mimaride belirgin izler bırakmıştır.</li><li>Kültür ve din birbirini derinden etkiler; din, kültürün özünü oluştururken, kültür de dinin somut yansıması olarak ortaya çıkar.</li></ul></ul>"
+  },
+  {
+    "type": "content",
+    "title": "İslam Mimarisinde Şehir Merkezli Yapılanma",
+    "content": "<ul><ul><li>Müslümanlar, yaşadıkları şehirleri İslam'ın hayat anlayışına göre şekillendirmişlerdir.</li><li>Bu yapılanmada şehrin merkezinde cami bulunur ve diğer ihtiyaçlara yönelik yapılar caminin etrafında yer alır.</li><li>Eğitimden sağlığa, yardımlaşmadan misafir ağırlamaya kadar pek çok ihtiyaç, medrese, şifahane, aşevi, kervansaray gibi çeşitli yapıların ortaya çıkmasını sağlamıştır.</li></ul></ul>"
+  },
+  {
+    "type": "content",
+    "title": "İbadet ve Sosyal İhtiyaçlara Yönelik Mimari Eserler",
     "content": "<ul><ul><li>İslam'daki ibadetler ve sosyal sorumluluklar, birçok mimari eserin ortaya çıkışında temel motivasyon olmuştur.</li><li>Namaz ibadeti cami, mescit ve namazgahların inşa edilmesine yol açmıştır; abdest ve temizlik için şadırvan, çeşme ve hamamlar yapılmıştır.</li><li>Zekât, sadaka ve infak gibi ibadetler aşevleri, sebiller ve kervansarayların inşasını teşvik etmiştir.</li><li>İlim öğrenme ve öğretme isteği ise medrese, mektep ve kütüphanelerin yaygınlaşmasını sağlamıştır.</li></ul></ul>"
   },
   {
     "type": "content",
-    "content": "<ul><ul><li>İslam mimarisindeki eserler, sadece birer yapı olmanın ötesinde Müslümanların estetik ve dini duygularının somutlaşmış halidir.</li><li>Hat sanatı (güzel yazı), tezhip (süsleme), minyatür (küçük resim) ve çini sanatı (motifli seramikler) gibi dallar dini mimariyle birlikte gelişmiştir.</li><li>Bu sanatlar, cami, medrese ve külliyeleri süsleyerek geometrik desenler, süsleme ve simetriyle eşsiz güzellikler ortaya koymuştur.</li></ul></ul>",
-    "title": "Mimari Süslemeler ve Sanatsal Yansımalar"
+    "title": "Mimari Süslemeler ve Sanatsal Yansımalar",
+    "content": "<ul><ul><li>İslam mimarisindeki eserler, sadece birer yapı olmanın ötesinde Müslümanların estetik ve dini duygularının somutlaşmış halidir.</li><li>Hat sanatı (güzel yazı), tezhip (süsleme), minyatür (küçük resim) ve çini sanatı (motifli seramikler) gibi dallar dini mimariyle birlikte gelişmiştir.</li><li>Bu sanatlar, cami, medrese ve külliyeleri süsleyerek geometrik desenler, süsleme ve simetriyle eşsiz güzellikler ortaya koymuştur.</li></ul></ul>"
   },
   {
+    "type": "flashcard",
+    "title": "Veri Bankası Bilgi Kartları",
     "cards": [
       {
-        "definition": "Yoksullara ve ihtiyaç sahiplerine yemek dağıtılan yer.",
-        "term": "Aşevi (İmarethane)"
+        "term": "Aşevi (İmarethane)",
+        "definition": "Yoksullara ve ihtiyaç sahiplerine yemek dağıtılan yer."
       },
       {
         "term": "Şadırvan",
@@ -92,12 +101,12 @@
         "definition": "Toplumun ihtiyaçlarını, kültürünü ve inancını yansıtan yapı sanatı."
       },
       {
-        "definition": "Dinî ve pozitif ilimlerin öğretildiği eğitim kurumu.",
-        "term": "Medrese"
+        "term": "Medrese",
+        "definition": "Dinî ve pozitif ilimlerin öğretildiği eğitim kurumu."
       },
       {
-        "definition": "Nesilden nesile aktarılan maddi ve manevi değerlerin tamamı.",
-        "term": "Kültür"
+        "term": "Kültür",
+        "definition": "Nesilden nesile aktarılan maddi ve manevi değerlerin tamamı."
       },
       {
         "term": "Tezhip",
@@ -119,121 +128,120 @@
         "term": "Külliye",
         "definition": "Merkezinde cami olan, çevresinde sosyal yapıların bulunduğu topluluk."
       }
-    ],
-    "type": "flashcard",
-    "title": "Veri Bankası Bilgi Kartları"
+    ]
   },
   {
+    "type": "anagramFlashcard",
+    "title": "Veri Bankası Anagram Kartları",
     "cards": [
       {
         "definition": "İpucu: Bu kelime \"Sebil\"",
-        "correctAnswer": "Sebil",
-        "scrambledWord": "BESİL"
+        "scrambledWord": "BESİL",
+        "correctAnswer": "Sebil"
       },
       {
-        "correctAnswer": "Külliye",
+        "definition": "İpucu: Bu kelime \"Külliye\"",
         "scrambledWord": "KYİLLÜE",
-        "definition": "İpucu: Bu kelime \"Külliye\""
+        "correctAnswer": "Külliye"
       },
       {
-        "correctAnswer": "Aşevi (İmarethane)",
+        "definition": "İpucu: Bu kelime \"Aşevi (İmarethane)\"",
         "scrambledWord": "VŞ)NHAİ(ME AİERTAE",
-        "definition": "İpucu: Bu kelime \"Aşevi (İmarethane)\""
+        "correctAnswer": "Aşevi (İmarethane)"
       },
       {
-        "scrambledWord": "ÜSAHÜTHN",
         "definition": "İpucu: Bu kelime \"Hüsnühat\"",
+        "scrambledWord": "ÜSAHÜTHN",
         "correctAnswer": "Hüsnühat"
       },
       {
-        "correctAnswer": "Tezhip",
+        "definition": "İpucu: Bu kelime \"Tezhip\"",
         "scrambledWord": "PTEZHİ",
-        "definition": "İpucu: Bu kelime \"Tezhip\""
+        "correctAnswer": "Tezhip"
       },
       {
-        "correctAnswer": "Kervansaray",
         "definition": "İpucu: Bu kelime \"Kervansaray\"",
-        "scrambledWord": "RKEAYANRVAS"
+        "scrambledWord": "RKEAYANRVAS",
+        "correctAnswer": "Kervansaray"
       },
       {
-        "correctAnswer": "Çini",
+        "definition": "İpucu: Bu kelime \"Çini\"",
         "scrambledWord": "ÇİİN",
-        "definition": "İpucu: Bu kelime \"Çini\""
+        "correctAnswer": "Çini"
       },
       {
-        "scrambledWord": "EATBM",
         "definition": "İpucu: Bu kelime \"Mabet\"",
+        "scrambledWord": "EATBM",
         "correctAnswer": "Mabet"
       },
       {
-        "scrambledWord": "MİİARM",
         "definition": "İpucu: Bu kelime \"Mimari\"",
+        "scrambledWord": "MİİARM",
         "correctAnswer": "Mimari"
       },
       {
-        "scrambledWord": "ÜTRÜKL",
         "definition": "İpucu: Bu kelime \"Kültür\"",
+        "scrambledWord": "ÜTRÜKL",
         "correctAnswer": "Kültür"
       },
       {
-        "scrambledWord": "DSMEREE",
         "definition": "İpucu: Bu kelime \"Medrese\"",
+        "scrambledWord": "DSMEREE",
         "correctAnswer": "Medrese"
       },
       {
-        "correctAnswer": "Cami",
+        "definition": "İpucu: Bu kelime \"Cami\"",
         "scrambledWord": "ACİM",
-        "definition": "İpucu: Bu kelime \"Cami\""
+        "correctAnswer": "Cami"
       },
       {
-        "scrambledWord": "AVRIDANŞ",
         "definition": "İpucu: Bu kelime \"Şadırvan\"",
+        "scrambledWord": "AVRIDANŞ",
         "correctAnswer": "Şadırvan"
       },
       {
         "definition": "İpucu: Bu kelime \"Minyatür\"",
-        "correctAnswer": "Minyatür",
-        "scrambledWord": "MRİAÜNYT"
+        "scrambledWord": "MRİAÜNYT",
+        "correctAnswer": "Minyatür"
       }
-    ],
-    "title": "Veri Bankası Anagram Kartları",
-    "type": "anagramFlashcard"
+    ]
   },
   {
+    "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Kültür dinin somut bir yansımasıdır.",
-    "type": "sentenceScramble",
     "scrambledSentence": "bir dinin Kültür somut yansımasıdır."
   },
   {
+    "type": "anagramGame",
     "title": "Kelime Dehası",
     "content": {
-      "definition": "",
+      "text": "",
       "term": "",
+      "definition": "",
       "title": "",
       "categories": [],
-      "items": [],
-      "text": ""
+      "items": []
     },
     "cards": [
       {
+        "definition": "Yoksullara ve ihtiyaç sahiplerine yemek dağıtılan yer.",
         "correctAnswer": "İMARETHANE",
-        "scrambledWord": "RTAENİAMEH",
-        "definition": "Yoksullara ve ihtiyaç sahiplerine yemek dağıtılan yer."
+        "scrambledWord": "RTAENİAMEH"
       },
       {
-        "correctAnswer": "ŞADIRVAN",
         "definition": "Camilerde abdest almak için yapılan su tesisi.",
+        "correctAnswer": "ŞADIRVAN",
         "scrambledWord": "IVŞAARND"
       },
       {
-        "scrambledWord": "MEBAT",
         "definition": "İbadet etmek amacıyla inşa edilen yapı, ibadethane.",
-        "correctAnswer": "MABET"
+        "correctAnswer": "MABET",
+        "scrambledWord": "MEBAT"
       },
       {
-        "correctAnswer": "CAMİ",
         "definition": "İslam şehir mimarisinin merkezinde yer alan ibadet yeri.",
+        "correctAnswer": "CAMİ",
         "scrambledWord": "MACİ"
       },
       {
@@ -242,24 +250,24 @@
         "scrambledWord": "EBİLS"
       },
       {
+        "definition": "Derinliği olmayan, ince işlenmiş küçük resim sanatı.",
         "correctAnswer": "MİNYATÜR",
-        "scrambledWord": "NAMRTÜİY",
-        "definition": "Derinliği olmayan, ince işlenmiş küçük resim sanatı."
+        "scrambledWord": "NAMRTÜİY"
       },
       {
-        "scrambledWord": "AMİMRİ",
+        "definition": "Toplumun ihtiyaçlarını, kültürünü ve inancını yansıtan yapı sanatı.",
         "correctAnswer": "MİMARİ",
-        "definition": "Toplumun ihtiyaçlarını, kültürünü ve inancını yansıtan yapı sanatı."
+        "scrambledWord": "AMİMRİ"
       },
       {
-        "correctAnswer": "MEDRESE",
         "definition": "Dinî ve pozitif ilimlerin öğretildiği eğitim kurumu.",
+        "correctAnswer": "MEDRESE",
         "scrambledWord": "EMERSDE"
       },
       {
-        "scrambledWord": "KRLÜÜT",
         "definition": "Nesilden nesile aktarılan maddi ve manevi değerlerin tamamı.",
-        "correctAnswer": "KÜLTÜR"
+        "correctAnswer": "KÜLTÜR",
+        "scrambledWord": "KRLÜÜT"
       },
       {
         "definition": "Kitap ve tabloları altın ve boyayla süsleme sanatı.",
@@ -267,104 +275,103 @@
         "scrambledWord": "HZTİEP"
       },
       {
-        "scrambledWord": "İNİÇ",
+        "definition": "Toprağın pişirilip desenlerle süslenmesiyle oluşan seramik sanatı.",
         "correctAnswer": "ÇİNİ",
-        "definition": "Toprağın pişirilip desenlerle süslenmesiyle oluşan seramik sanatı."
+        "scrambledWord": "İNİÇ"
       },
       {
+        "definition": "Yolcuların konaklaması ve ihtiyaçlarını gidermesi için yapılan yapı.",
         "correctAnswer": "KERVANSARAY",
-        "scrambledWord": "ANSARKERVAY",
-        "definition": "Yolcuların konaklaması ve ihtiyaçlarını gidermesi için yapılan yapı."
+        "scrambledWord": "ANSARKERVAY"
       },
       {
         "definition": "Arap harfleriyle icra edilen güzel yazı yazma sanatı.",
-        "scrambledWord": "HAHSÜTNÜ",
-        "correctAnswer": "HÜSNÜHAT"
+        "correctAnswer": "HÜSNÜHAT",
+        "scrambledWord": "HAHSÜTNÜ"
       },
       {
-        "correctAnswer": "KÜLLİYE",
         "definition": "Merkezinde cami olan, çevresinde sosyal yapıların bulunduğu topluluk.",
+        "correctAnswer": "KÜLLİYE",
         "scrambledWord": "İLELKYÜ"
       }
-    ],
-    "type": "anagramGame"
+    ]
   },
   {
-    "title": "Cümle Düzeltme",
     "type": "sentenceScramble",
-    "scrambledSentence": "şekillendirir. Din mimariyi ve inanç",
-    "correctSentence": "Din ve inanç mimariyi şekillendirir."
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Din ve inanç mimariyi şekillendirir.",
+    "scrambledSentence": "şekillendirir. Din mimariyi ve inanç"
   },
   {
+    "type": "tf",
     "title": "Doğru/Yanlış",
-    "isTrue": false,
     "statement": "Mimari, sadece zorunlu ihtiyaçları karşılayan bir yapım tekniğidir.",
-    "type": "tf"
-  },
-  {
-    "type": "tf",
-    "isTrue": true,
-    "statement": "İslam'ın mimariye etkisi en belirgin olarak cami mimarisinde görülür.",
-    "title": "Doğru/Yanlış"
-  },
-  {
-    "statement": "Camilerin iç bölümleri genellikle hat sanatıyla yazılmış ayetlerle donatılmıştır.",
-    "isTrue": true,
-    "title": "Doğru/Yanlış",
-    "type": "tf"
-  },
-  {
-    "isTrue": false,
-    "type": "tf",
-    "title": "Doğru/Yanlış",
-    "statement": "Kültür ve din birbirinden tamamen bağımsız iki alandır."
-  },
-  {
-    "type": "tf",
-    "title": "Doğru/Yanlış",
-    "isTrue": true,
-    "statement": "Müslümanlar, ibadet etmek için mabetler, yardımlaşma için aşevleri ve hastaneler inşa etmişlerdir."
-  },
-  {
-    "statement": "İslam mimarisinde şehrin merkezinde genellikle cami yer alır.",
-    "type": "tf",
-    "title": "Doğru/Yanlış",
-    "isTrue": true
-  },
-  {
-    "statement": "Namaz ibadeti sayesinde şehir mimarisinde camiler, mescitler ve namazgâhlar ortaya çıkmıştır.",
-    "title": "Doğru/Yanlış",
-    "type": "tf",
-    "isTrue": true
-  },
-  {
-    "isTrue": true,
-    "type": "tf",
-    "statement": "Zekât ve sadaka gibi ibadetler kervansarayların yapımına vesile olmuştur.",
-    "title": "Doğru/Yanlış"
-  },
-  {
-    "type": "tf",
-    "statement": "Medreseler sadece dinî ilimlerin öğretildiği kurumlardır.",
-    "title": "Doğru/Yanlış",
     "isTrue": false
   },
   {
+    "type": "tf",
+    "title": "Doğru/Yanlış",
+    "statement": "İslam'ın mimariye etkisi en belirgin olarak cami mimarisinde görülür.",
+    "isTrue": true
+  },
+  {
+    "type": "tf",
+    "title": "Doğru/Yanlış",
+    "statement": "Camilerin iç bölümleri genellikle hat sanatıyla yazılmış ayetlerle donatılmıştır.",
+    "isTrue": true
+  },
+  {
+    "type": "tf",
+    "title": "Doğru/Yanlış",
+    "statement": "Kültür ve din birbirinden tamamen bağımsız iki alandır.",
+    "isTrue": false
+  },
+  {
+    "type": "tf",
+    "title": "Doğru/Yanlış",
+    "statement": "Müslümanlar, ibadet etmek için mabetler, yardımlaşma için aşevleri ve hastaneler inşa etmişlerdir.",
+    "isTrue": true
+  },
+  {
+    "type": "tf",
+    "title": "Doğru/Yanlış",
+    "statement": "İslam mimarisinde şehrin merkezinde genellikle cami yer alır.",
+    "isTrue": true
+  },
+  {
+    "type": "tf",
+    "title": "Doğru/Yanlış",
+    "statement": "Namaz ibadeti sayesinde şehir mimarisinde camiler, mescitler ve namazgâhlar ortaya çıkmıştır.",
+    "isTrue": true
+  },
+  {
+    "type": "tf",
+    "title": "Doğru/Yanlış",
+    "statement": "Zekât ve sadaka gibi ibadetler kervansarayların yapımına vesile olmuştur.",
+    "isTrue": true
+  },
+  {
+    "type": "tf",
+    "title": "Doğru/Yanlış",
+    "statement": "Medreseler sadece dinî ilimlerin öğretildiği kurumlardır.",
+    "isTrue": false
+  },
+  {
+    "type": "tf",
+    "title": "Doğru/Yanlış",
     "statement": "Külliyeler, merkezinde bir cami bulunan ve etrafında başka yapıların yer aldığı geniş merkezlerdir.",
-    "isTrue": true,
-    "title": "Doğru/Yanlış",
-    "type": "tf"
+    "isTrue": true
   },
   {
+    "type": "tf",
+    "title": "Doğru/Yanlış",
     "statement": "Mimari eserlerin yapısı ve malzemeleri bölgenin iklim ve çevre koşullarından etkilenmez.",
-    "title": "Doğru/Yanlış",
-    "isTrue": false,
-    "type": "tf"
+    "isTrue": false
   },
   {
+    "type": "tf",
     "title": "Doğru/Yanlış",
     "statement": "Hüsnühat, Arap harfleriyle güzel yazı yazma sanatıdır.",
-    "type": "tf",
     "isTrue": true
   },
   {
@@ -375,11 +382,13 @@
   },
   {
     "type": "tf",
-    "statement": "Çini sanatı, kil toprağının pişirilmesiyle yapılan seramik ve porselenleri motiflerle süsleme sanatıdır.",
     "title": "Doğru/Yanlış",
+    "statement": "Çini sanatı, kil toprağının pişirilmesiyle yapılan seramik ve porselenleri motiflerle süsleme sanatıdır.",
     "isTrue": true
   },
   {
+    "type": "mcq",
+    "title": "Kontrol Sorusu",
     "question": "Aşağıdakilerden hangisi mimarinin tanımını en iyi ifade eder?",
     "options": [
       "Yalnızca dinî yapıların inşa edilmesiyle ortaya çıkan bir alan.",
@@ -387,92 +396,90 @@
       "Toplumların kültürel, sosyal, estetik ve dinî bakış açısını yansıtan yapım tekniği ve sanatı.",
       "Şehirlerin sadece estetik görünümünü düzenleyen bir sanat dalı."
     ],
-    "type": "mcq",
-    "title": "Kontrol Sorusu",
     "correctAnswer": "Toplumların kültürel, sosyal, estetik ve dinî bakış açısını yansıtan yapım tekniği ve sanatı."
   },
   {
+    "type": "mcq",
+    "title": "Kontrol Sorusu",
+    "question": "İslam dininin mimariye etkisi aşağıdakilerden hangisiyle açıklanabilir?",
     "options": [
       "Batı mimarisinin doğrudan taklit edilmesiyle.",
       "Müslümanların kültür ve inançlarını inşa ettikleri eserlere yansıtmasıyla.",
       "Sadece minare ve kubbelerin inşa edilmesiyle.",
       "Yalnızca sivil mimarinin gelişmesiyle."
     ],
-    "correctAnswer": "Müslümanların kültür ve inançlarını inşa ettikleri eserlere yansıtmasıyla.",
-    "title": "Kontrol Sorusu",
-    "question": "İslam dininin mimariye etkisi aşağıdakilerden hangisiyle açıklanabilir?",
-    "type": "mcq"
+    "correctAnswer": "Müslümanların kültür ve inançlarını inşa ettikleri eserlere yansıtmasıyla."
   },
   {
     "type": "mcq",
+    "title": "Kontrol Sorusu",
+    "question": "Müslümanların şehir mimarisi anlayışında merkeze aldığı yapı aşağıdakilerden hangisidir?",
     "options": [
       "Şifahane",
       "Kervansaray",
       "Cami",
       "Medrese"
     ],
-    "title": "Kontrol Sorusu",
-    "correctAnswer": "Cami",
-    "question": "Müslümanların şehir mimarisi anlayışında merkeze aldığı yapı aşağıdakilerden hangisidir?"
+    "correctAnswer": "Cami"
   },
   {
-    "question": "Namaz ibadetiyle ilişkili olarak şehir mimarimizde ortaya çıkan yapılar arasında aşağıdakilerden hangisi bulunmaz?",
     "type": "mcq",
+    "title": "Kontrol Sorusu",
+    "question": "Namaz ibadetiyle ilişkili olarak şehir mimarimizde ortaya çıkan yapılar arasında aşağıdakilerden hangisi bulunmaz?",
     "options": [
       "Cami",
       "Hamam",
       "Şadırvan",
       "Kervansaray"
     ],
-    "title": "Kontrol Sorusu",
     "correctAnswer": "Kervansaray"
   },
   {
+    "type": "mcq",
+    "title": "Kontrol Sorusu",
     "question": "Arap harflerinin çeşitli şekil ve tarzlarda güzel yazımıyla oluşan İslam sanatı aşağıdakilerden hangisidir?",
-    "correctAnswer": "Hüsnühat",
     "options": [
       "Hüsnühat",
       "Minyatür",
       "Çini",
       "Tezhip"
     ],
-    "title": "Kontrol Sorusu",
-    "type": "mcq"
+    "correctAnswer": "Hüsnühat"
   },
   {
     "type": "mcq",
+    "title": "Kontrol Sorusu",
+    "question": "Kitap, levha ve tabloları motiflerle, yaldız ve boya ile bezenmesi sanatı aşağıdakilerden hangisidir?",
     "options": [
       "Çini",
       "Minyatür",
       "Hüsnühat",
       "Tezhip"
     ],
-    "title": "Kontrol Sorusu",
-    "correctAnswer": "Tezhip",
-    "question": "Kitap, levha ve tabloları motiflerle, yaldız ve boya ile bezenmesi sanatı aşağıdakilerden hangisidir?"
+    "correctAnswer": "Tezhip"
   },
   {
+    "type": "mcq",
+    "title": "Kontrol Sorusu",
+    "question": "Din ve kültür ilişkisi hakkında aşağıdaki ifadelerden hangisi yanlıştır?",
     "options": [
       "Din ve kültür tamamen birbirinden bağımsız iki farklı alandır.",
       "Kültür, dinin yaşanma biçimlerini şekillendirir.",
       "Din, kültürün oluşumunu ve şekillenmesini etkiler.",
       "Din kültürün özü, kültür ise dinin somut yansımasıdır."
     ],
-    "type": "mcq",
-    "question": "Din ve kültür ilişkisi hakkında aşağıdaki ifadelerden hangisi yanlıştır?",
-    "title": "Kontrol Sorusu",
     "correctAnswer": "Din ve kültür tamamen birbirinden bağımsız iki farklı alandır."
   },
   {
+    "type": "mcq",
     "title": "Kontrol Sorusu",
+    "question": "Aşağıdakilerden hangisi İslam mimarisinde yardımlaşma ve dayanışma amacıyla inşa edilen yapılar arasında sayılamaz?",
     "options": [
       "Şifahane",
       "Türbe",
       "Aşevi",
       "Kervansaray"
     ],
-    "type": "mcq",
-    "question": "Aşağıdakilerden hangisi İslam mimarisinde yardımlaşma ve dayanışma amacıyla inşa edilen yapılar arasında sayılamaz?",
     "correctAnswer": "Türbe"
   }
 ]

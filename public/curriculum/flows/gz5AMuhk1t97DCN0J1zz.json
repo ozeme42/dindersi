@@ -1,37 +1,44 @@
 [
   {
     "type": "objectiveList",
+    "title": "Öğrenme Hedefleri",
     "items": [
       "Camilerin İslam mimarisi ve sosyal hayattaki yerini açıklayabileceksiniz.",
       "Kâbe, Mescid-i Aksa ve Mescid-i Nebi gibi önemli mabetlerin tarihî ve dinî önemini belirtebileceksiniz.",
       "Ulu Camiler ve Selatin Camileri gibi farklı cami türlerini ayırt edebileceksiniz.",
       "Cami mimarisinde kullanılan dinî motifleri ve sanat dallarını (hat, tezhip, çini, taş işçiliği) örneklerle açıklayabileceksiniz.",
       "Cami etrafında yer alan sosyal yapılarla (şifahane, kervansaray, çeşme, hamam vb.) İslam'ın insana verdiği değeri ilişkilendirebileceksiniz."
-    ],
-    "title": "Öğrenme Hedefleri"
-  },
-  {
-    "title": "Anahtar Kavramlar",
-    "content": "<ul><li>Mabet</li><li>Beytülmakdis</li><li>Beytullah</li><li>Mescid-i Haram</li><li>Selatin Camileri</li><li>Mescid-i Aksa</li><li>İsra ve Miraç</li><li>Mescid-i Nebi</li><li>Kâbe</li><li>Ulu Cami</li>",
-    "type": "content"
-  },
-  {
-    "type": "htmlSlide",
-    "htmlContent": "<div style=\"position: relative; width: 100%; height: 0; padding-top: 55.8342%;\n padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;\n border-radius: 8px; will-change: transform;\">\n  <iframe loading=\"lazy\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;\"\n    src=\"https://www.canva.com/design/DAHJYaUP4RM/NiZUqJpPztLrCb7QHX2DMg/watch?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe>\n</div>",
-    "content": {
-      "text": "",
-      "definition": "",
-      "items": [],
-      "title": "",
-      "categories": [],
-      "term": ""
-    },
-    "title": "İnteraktif Sunum"
+    ]
   },
   {
     "type": "content",
-    "content": "<ul><li>İslam dininde mabetler, hem ibadet hem de sosyal yaşamın merkezi olan cami ve mescitlerdir.</li><li>Yeryüzünün ilk mabedi, Müslümanların kıblesi olan Kâbe'dir ve Mekke'de yer alır.</li><li>Kudüs'teki Mescid-i Aksa, Müslümanların ilk kıblesi ve peygamberler tarihi açısından büyük öneme sahiptir.</li><li>Medine'de Hz. Muhammed (sav) tarafından inşa edilen Mescid-i Nebi ise ibadetle birlikte eğitim ve sosyal faaliyetlerin merkezi olmuştur.</li></ul>",
-    "title": "İslam'da Mabet Kavramı ve Önemli İlk Camiler"
+    "title": "Anahtar Kavramlar",
+    "content": "<ul><li>Mabet</li><li>Beytülmakdis</li><li>Beytullah</li><li>Mescid-i Haram</li><li>Selatin Camileri</li><li>Mescid-i Aksa</li><li>İsra ve Miraç</li><li>Mescid-i Nebi</li><li>Kâbe</li><li>Ulu Cami</li>"
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Kültürümüzden Cami Örnekleri",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-5-3-kulturumuzden-cami-ornekleri.pdf",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "htmlSlide",
+    "title": "İnteraktif Sunum",
+    "content": {
+      "text": "",
+      "term": "",
+      "definition": "",
+      "title": "",
+      "categories": [],
+      "items": []
+    },
+    "htmlContent": "<div style=\"position: relative; width: 100%; height: 0; padding-top: 55.8342%;\n padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;\n border-radius: 8px; will-change: transform;\">\n  <iframe loading=\"lazy\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;\"\n    src=\"https://www.canva.com/design/DAHJYaUP4RM/NiZUqJpPztLrCb7QHX2DMg/watch?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe>\n</div>"
+  },
+  {
+    "type": "content",
+    "title": "İslam'da Mabet Kavramı ve Önemli İlk Camiler",
+    "content": "<ul><li>İslam dininde mabetler, hem ibadet hem de sosyal yaşamın merkezi olan cami ve mescitlerdir.</li><li>Yeryüzünün ilk mabedi, Müslümanların kıblesi olan Kâbe'dir ve Mekke'de yer alır.</li><li>Kudüs'teki Mescid-i Aksa, Müslümanların ilk kıblesi ve peygamberler tarihi açısından büyük öneme sahiptir.</li><li>Medine'de Hz. Muhammed (sav) tarafından inşa edilen Mescid-i Nebi ise ibadetle birlikte eğitim ve sosyal faaliyetlerin merkezi olmuştur.</li></ul>"
   },
   {
     "type": "content",
@@ -39,141 +46,151 @@
     "content": "<ul><li>Ulu camiler, İslam şehirlerinde cuma namazının kılındığı ve şehrin en büyük ibadethaneleri olarak inşa edilmiştir.</li><li>Bu camilere \"cuma camisi\" veya \"cami-i kebir\" de denilmektedir.</li><li>Genellikle bulundukları şehrin en canlı merkezi olmuşlardır; çevrelerinde şifahane, medrese ve kütüphane gibi yapılar barındırırlar.</li><li>Anadolu'da Selçuklu ve Beylikler Dönemi'nden günümüze ulaşan birçok ulu cami örneği bulunmaktadır.</li></ul>"
   },
   {
+    "type": "content",
     "title": "Osmanlı'nın İhtişamı: Selatin Camileri",
-    "content": "<ul><li>Selatin camileri, Osmanlı Dönemi'nde padişahlar ve hanedan mensupları tarafından yaptırılan büyük camilerdir.</li><li>\"Selatin\" kelimesi, \"sultanlar\" anlamına gelir ve bu camilerin birden fazla minaresi bulunur.</li><li>İstanbul'daki Sultanahmet ve Süleymaniye camileri ile Edirne'deki Selimiye Camisi, bu mimari tarzın en güzel örneklerindendir.</li><li>Bu camiler, dönemin mimari ve sanatsal zenginliğini yansıtan önemli eserlerdir.</li></ul>",
-    "type": "content"
+    "content": "<ul><li>Selatin camileri, Osmanlı Dönemi'nde padişahlar ve hanedan mensupları tarafından yaptırılan büyük camilerdir.</li><li>\"Selatin\" kelimesi, \"sultanlar\" anlamına gelir ve bu camilerin birden fazla minaresi bulunur.</li><li>İstanbul'daki Sultanahmet ve Süleymaniye camileri ile Edirne'deki Selimiye Camisi, bu mimari tarzın en güzel örneklerindendir.</li><li>Bu camiler, dönemin mimari ve sanatsal zenginliğini yansıtan önemli eserlerdir.</li></ul>"
   },
   {
+    "type": "content",
     "title": "Cami Mimarisinde Sanatsal ve Sosyal Unsurlar",
-    "content": "<ul><li>Cami mimarisinin iç yapısında ve süslemelerinde hat, ebru ve tezhip gibi geleneksel İslam sanatlarının izleri görülür.</li><li>Çini sanatı (İznik Yeşil Cami) ve taş işçiliği (Divriği Ulu Cami) de camilerin estetiğine büyük katkı sağlar.</li><li>İslam medeniyetinde camiler sadece ibadet yeri olmayıp, çevresinde şifahane, kervansaray ve çeşme gibi sosyal fayda sağlayan yapılar da inşa edilmiştir.</li><li>Bu yapılar, mimari güzelliklerinin yanı sıra İslam'ın insana verdiği değeri ve toplumsal dayanışmayı gösterir.</li></ul>",
-    "type": "content"
+    "content": "<ul><li>Cami mimarisinin iç yapısında ve süslemelerinde hat, ebru ve tezhip gibi geleneksel İslam sanatlarının izleri görülür.</li><li>Çini sanatı (İznik Yeşil Cami) ve taş işçiliği (Divriği Ulu Cami) de camilerin estetiğine büyük katkı sağlar.</li><li>İslam medeniyetinde camiler sadece ibadet yeri olmayıp, çevresinde şifahane, kervansaray ve çeşme gibi sosyal fayda sağlayan yapılar da inşa edilmiştir.</li><li>Bu yapılar, mimari güzelliklerinin yanı sıra İslam'ın insana verdiği değeri ve toplumsal dayanışmayı gösterir.</li></ul>"
   },
   {
+    "type": "flashcard",
+    "title": "Veri Bankası Bilgi Kartları",
     "cards": [
       {
-        "definition": "Yeryüzünün ilk mabedi olan ve Müslümanların kıblesi kabul edilen yapı.",
-        "term": "Kâbe"
+        "term": "Kâbe",
+        "definition": "Yeryüzünün ilk mabedi olan ve Müslümanların kıblesi kabul edilen yapı."
       },
       {
-        "definition": "Kudüs’te bulunan, Müslümanların ilk kıblesi olan ve \"uzak mescit\" anlamına gelen yer.",
-        "term": "Mescid-i Aksa"
+        "term": "Mescid-i Aksa",
+        "definition": "Kudüs’te bulunan, Müslümanların ilk kıblesi olan ve \"uzak mescit\" anlamına gelen yer."
       },
       {
-        "definition": "Medine’de Hz. Peygamber tarafından inşa edilen ve kabrinin bulunduğu mescit.",
-        "term": "Mescid-i Nebi"
+        "term": "Mescid-i Nebi",
+        "definition": "Medine’de Hz. Peygamber tarafından inşa edilen ve kabrinin bulunduğu mescit."
       },
       {
         "term": "İsra ve Miraç",
         "definition": "Hz. Peygamber’in gece yolculuğu ve Mescid-i Aksa’dan göğe yükselmesi mucizesi."
       },
       {
-        "definition": "Kur’an-ı Kerim’de \"Allah’ın evi\" anlamında Kâbe için kullanılan isim.",
-        "term": "Beytullah"
+        "term": "Beytullah",
+        "definition": "Kur’an-ı Kerim’de \"Allah’ın evi\" anlamında Kâbe için kullanılan isim."
       },
       {
         "term": "Selatin Camileri",
         "definition": "Osmanlı’da padişahların ve hanedan üyelerinin yaptırdığı görkemli camiler."
       },
       {
-        "definition": "Şehirlerin en büyük ibadethanesi olarak yapılan merkez camiler.",
-        "term": "Ulu Cami"
+        "term": "Ulu Cami",
+        "definition": "Şehirlerin en büyük ibadethanesi olarak yapılan merkez camiler."
       },
       {
         "term": "Beytülmakdis",
         "definition": "Mescid-i Aksa’nın diğer adı olan \"kutsal ev\"."
       },
       {
-        "definition": "Mekke’de bulunan ve Kâbe’yi de içine alan geniş kutsal alan.",
-        "term": "Mescid-i Haram"
+        "term": "Mescid-i Haram",
+        "definition": "Mekke’de bulunan ve Kâbe’yi de içine alan geniş kutsal alan."
       },
       {
         "term": "Mabet",
         "definition": "Hem ibadet edilen hem de sosyal hayatın şekillendiği kutsal mekân."
       }
-    ],
-    "title": "Veri Bankası Bilgi Kartları",
-    "type": "flashcard"
+    ]
   },
   {
+    "type": "anagramFlashcard",
     "title": "Veri Bankası Anagram Kartları",
     "cards": [
       {
-        "correctAnswer": "Mabet",
         "definition": "İpucu: Bu kelime \"Mabet\"",
-        "scrambledWord": "ABMTE"
+        "scrambledWord": "ABMTE",
+        "correctAnswer": "Mabet"
       },
       {
-        "correctAnswer": "Beytülmakdis",
         "definition": "İpucu: Bu kelime \"Beytülmakdis\"",
-        "scrambledWord": "MLAÜKSTDİYEB"
+        "scrambledWord": "MLAÜKSTDİYEB",
+        "correctAnswer": "Beytülmakdis"
       },
       {
-        "correctAnswer": "Beytullah",
         "definition": "İpucu: Bu kelime \"Beytullah\"",
-        "scrambledWord": "LUTYHEBAL"
+        "scrambledWord": "LUTYHEBAL",
+        "correctAnswer": "Beytullah"
       },
       {
-        "scrambledWord": "ERİD SMAHA-MCİ",
         "definition": "İpucu: Bu kelime \"Mescid-i Haram\"",
+        "scrambledWord": "ERİD SMAHA-MCİ",
         "correctAnswer": "Mescid-i Haram"
       },
       {
-        "scrambledWord": "LCAEİANİ RMLESTİ",
         "definition": "İpucu: Bu kelime \"Selatin Camileri\"",
+        "scrambledWord": "LCAEİANİ RMLESTİ",
         "correctAnswer": "Selatin Camileri"
       },
       {
-        "scrambledWord": "AM-E İDCİKSAS",
         "definition": "İpucu: Bu kelime \"Mescid-i Aksa\"",
+        "scrambledWord": "AM-E İDCİKSAS",
         "correctAnswer": "Mescid-i Aksa"
       },
       {
-        "scrambledWord": "AİSİEVAR M RÇ",
         "definition": "İpucu: Bu kelime \"İsra ve Miraç\"",
+        "scrambledWord": "AİSİEVAR M RÇ",
         "correctAnswer": "İsra ve Miraç"
       },
       {
         "definition": "İpucu: Bu kelime \"Mescid-i Nebi\"",
-        "correctAnswer": "Mescid-i Nebi",
-        "scrambledWord": "İ İ-NESDİBECM"
+        "scrambledWord": "İ İ-NESDİBECM",
+        "correctAnswer": "Mescid-i Nebi"
       },
       {
-        "correctAnswer": "Kâbe",
+        "definition": "İpucu: Bu kelime \"Kâbe\"",
         "scrambledWord": "EBKÂ",
-        "definition": "İpucu: Bu kelime \"Kâbe\""
+        "correctAnswer": "Kâbe"
       },
       {
         "definition": "İpucu: Bu kelime \"Ulu Cami\"",
-        "correctAnswer": "Ulu Cami",
-        "scrambledWord": "ULUA CİM"
+        "scrambledWord": "ULUA CİM",
+        "correctAnswer": "Ulu Cami"
       }
-    ],
-    "type": "anagramFlashcard"
+    ]
   },
   {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
     "correctSentence": "Kâbe yeryüzünde inşa edilen ilk mabettir.",
-    "title": "Cümle Düzeltme",
-    "scrambledSentence": "edilen Kâbe yeryüzünde ilk inşa mabettir.",
-    "type": "sentenceScramble"
+    "scrambledSentence": "edilen Kâbe yeryüzünde ilk inşa mabettir."
   },
   {
-    "scrambledSentence": "en şehirlerin büyük camiler ibadethaneleridir. Ulu",
-    "title": "Cümle Düzeltme",
-    "type": "sentenceScramble",
-    "correctSentence": "Ulu camiler şehirlerin en büyük ibadethaneleridir."
-  },
-  {
-    "scrambledSentence": "Osmanlı padişahları yaptırmıştır. Selatin camilerini",
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
-    "correctSentence": "Selatin camilerini Osmanlı padişahları yaptırmıştır."
+    "correctSentence": "Ulu camiler şehirlerin en büyük ibadethaneleridir.",
+    "scrambledSentence": "en şehirlerin büyük camiler ibadethaneleridir. Ulu"
   },
   {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Selatin camilerini Osmanlı padişahları yaptırmıştır.",
+    "scrambledSentence": "Osmanlı padişahları yaptırmıştır. Selatin camilerini"
+  },
+  {
+    "type": "anagramGame",
+    "title": "Kelime Dehası",
+    "content": {
+      "text": "",
+      "term": "",
+      "definition": "",
+      "title": "",
+      "categories": [],
+      "items": []
+    },
     "cards": [
       {
-        "scrambledWord": "ÂBKE",
         "definition": "Yeryüzünün ilk mabedi olan ve Müslümanların kıblesi kabul edilen yapı.",
-        "correctAnswer": "KÂBE"
+        "correctAnswer": "KÂBE",
+        "scrambledWord": "ÂBKE"
       },
       {
         "definition": "Kudüs’te bulunan, Müslümanların ilk kıblesi olan ve \"uzak mescit\" anlamına gelen yer.",
@@ -181,178 +198,170 @@
         "scrambledWord": "MEDSAİCSİAK"
       },
       {
-        "correctAnswer": "MESCİDİ NEBİ",
         "definition": "Medine’de Hz. Peygamber tarafından inşa edilen ve kabrinin bulunduğu mescit.",
+        "correctAnswer": "MESCİDİ NEBİ",
         "scrambledWord": "NİDİCSEİBEM"
       },
       {
-        "scrambledWord": "EİÇVSRAİMRA",
+        "definition": "Hz. Peygamber’in gece yolculuğu ve Mescid-i Aksa’dan göğe yükselmesi mucizesi.",
         "correctAnswer": "İSRA VE MİRAÇ",
-        "definition": "Hz. Peygamber’in gece yolculuğu ve Mescid-i Aksa’dan göğe yükselmesi mucizesi."
+        "scrambledWord": "EİÇVSRAİMRA"
       },
       {
-        "correctAnswer": "BEYTULLAH",
         "definition": "Kur’an-ı Kerim’de \"Allah’ın evi\" anlamında Kâbe için kullanılan isim.",
+        "correctAnswer": "BEYTULLAH",
         "scrambledWord": "LEATUBLYH"
       },
       {
-        "scrambledWord": "RLİAİMAELTECSNİ",
         "definition": "Osmanlı’da padişahların ve hanedan üyelerinin yaptırdığı görkemli camiler.",
-        "correctAnswer": "SELATİN CAMİLERİ"
+        "correctAnswer": "SELATİN CAMİLERİ",
+        "scrambledWord": "RLİAİMAELTECSNİ"
       },
       {
-        "scrambledWord": "AMUUİCL",
         "definition": "Şehirlerin en büyük ibadethanesi olarak yapılan merkez camiler.",
-        "correctAnswer": "ULU CAMİ"
+        "correctAnswer": "ULU CAMİ",
+        "scrambledWord": "AMUUİCL"
       },
       {
-        "correctAnswer": "BEYTÜLMAKDİS",
         "definition": "Mescid-i Aksa’nın diğer adı olan \"kutsal ev\".",
+        "correctAnswer": "BEYTÜLMAKDİS",
         "scrambledWord": "ÜAMİBDLEKYTS"
       },
       {
-        "correctAnswer": "MESCİDİ HARAM",
         "definition": "Mekke’de bulunan ve Kâbe’yi de içine alan geniş kutsal alan.",
+        "correctAnswer": "MESCİDİ HARAM",
         "scrambledWord": "MRHEMSAAİCİD"
       },
       {
-        "correctAnswer": "MABET",
         "definition": "Hem ibadet edilen hem de sosyal hayatın şekillendiği kutsal mekân.",
+        "correctAnswer": "MABET",
         "scrambledWord": "EMBAT"
       }
-    ],
-    "content": {
-      "term": "",
-      "definition": "",
-      "items": [],
-      "text": "",
-      "categories": [],
-      "title": ""
-    },
-    "title": "Kelime Dehası",
-    "type": "anagramGame"
+    ]
   },
   {
+    "type": "tf",
     "title": "Doğru/Yanlış",
     "statement": "Mabetler sadece ibadet edilen yerlerdir.",
-    "type": "tf",
     "isTrue": false
   },
   {
     "type": "tf",
-    "statement": "Yeryüzünün ilk mabedi Mescid-i Aksa'dır.",
     "title": "Doğru/Yanlış",
+    "statement": "Yeryüzünün ilk mabedi Mescid-i Aksa'dır.",
     "isTrue": false
   },
   {
-    "isTrue": true,
+    "type": "tf",
     "title": "Doğru/Yanlış",
     "statement": "Kâbe, Kur'an-ı Kerim'de Beytullah olarak anılır.",
-    "type": "tf"
-  },
-  {
-    "statement": "Mescid-i Aksa, Müslümanların ilk kıblesidir.",
-    "type": "tf",
-    "title": "Doğru/Yanlış",
     "isTrue": true
   },
   {
     "type": "tf",
     "title": "Doğru/Yanlış",
-    "isTrue": true,
-    "statement": "Hz. Süleyman, Kudüs'teki Beytülmakdis'in inşasını tamamlamıştır."
+    "statement": "Mescid-i Aksa, Müslümanların ilk kıblesidir.",
+    "isTrue": true
   },
   {
     "type": "tf",
-    "isTrue": false,
-    "statement": "Hz. Peygamberin Mescid-i Haram'dan Mescid-i Aksa'ya yaptığı gece yolculuğuna miraç denir.",
-    "title": "Doğru/Yanlış"
-  },
-  {
-    "type": "tf",
-    "statement": "Mescid-i Nebi, Hz. Peygamber Medine'ye hicret etmeden önce inşa edilmiştir.",
     "title": "Doğru/Yanlış",
+    "statement": "Hz. Süleyman, Kudüs'teki Beytülmakdis'in inşasını tamamlamıştır.",
+    "isTrue": true
+  },
+  {
+    "type": "tf",
+    "title": "Doğru/Yanlış",
+    "statement": "Hz. Peygamberin Mescid-i Haram'dan Mescid-i Aksa'ya yaptığı gece yolculuğuna miraç denir.",
     "isTrue": false
   },
   {
     "type": "tf",
-    "statement": "Ulu camiler, cuma namazının kılındığı ve şehrin en büyük ibadethaneleri olarak inşa edilen camilerdir.",
-    "isTrue": true,
-    "title": "Doğru/Yanlış"
+    "title": "Doğru/Yanlış",
+    "statement": "Mescid-i Nebi, Hz. Peygamber Medine'ye hicret etmeden önce inşa edilmiştir.",
+    "isTrue": false
   },
   {
-    "statement": "Selatin camileri, halkın bağışlarıyla yapılan küçük camilerdir.",
-    "title": "Doğru/Yanlış",
-    "isTrue": false,
-    "type": "tf"
-  },
-  {
-    "title": "Doğru/Yanlış",
     "type": "tf",
-    "isTrue": false,
-    "statement": "Divriği Ulu Cami ve Darüşşifası, çini sanatının en güzel örneklerindendir."
+    "title": "Doğru/Yanlış",
+    "statement": "Ulu camiler, cuma namazının kılındığı ve şehrin en büyük ibadethaneleri olarak inşa edilen camilerdir.",
+    "isTrue": true
   },
   {
-    "correctAnswer": "Kâbe",
+    "type": "tf",
+    "title": "Doğru/Yanlış",
+    "statement": "Selatin camileri, halkın bağışlarıyla yapılan küçük camilerdir.",
+    "isTrue": false
+  },
+  {
+    "type": "tf",
+    "title": "Doğru/Yanlış",
+    "statement": "Divriği Ulu Cami ve Darüşşifası, çini sanatının en güzel örneklerindendir.",
+    "isTrue": false
+  },
+  {
+    "type": "mcq",
+    "title": "Kontrol Sorusu",
+    "question": "Yeryüzünün ilk mabedi olarak kabul edilen kutsal yapı hangisidir?",
     "options": [
       "Mescid-i Nebi",
       "Kâbe",
       "Süleymaniye Camii",
       "Mescid-i Aksa"
     ],
-    "type": "mcq",
-    "question": "Yeryüzünün ilk mabedi olarak kabul edilen kutsal yapı hangisidir?",
-    "title": "Kontrol Sorusu"
+    "correctAnswer": "Kâbe"
   },
   {
+    "type": "mcq",
     "title": "Kontrol Sorusu",
+    "question": "Kur’an-ı Kerim’de Beytullah “Allah’ın (cc) evi” olarak anılan kutsal mekân aşağıdakilerden hangisidir?",
     "options": [
       "Mescid-i Nebi",
       "Ayasofya",
       "Kâbe",
       "Mescid-i Aksa"
     ],
-    "correctAnswer": "Kâbe",
-    "type": "mcq",
-    "question": "Kur’an-ı Kerim’de Beytullah “Allah’ın (cc) evi” olarak anılan kutsal mekân aşağıdakilerden hangisidir?"
+    "correctAnswer": "Kâbe"
   },
   {
+    "type": "mcq",
     "title": "Kontrol Sorusu",
+    "question": "Müslümanların ilk kıblesi olan ve Kâbe’den sonra yeryüzünde yapılan ikinci mescit olarak bilinen yapı hangisidir?",
     "options": [
       "Sultanahmet Camii",
       "Mescid-i Aksa",
       "Ulu Cami",
       "Mescid-i Nebi"
     ],
-    "type": "mcq",
-    "question": "Müslümanların ilk kıblesi olan ve Kâbe’den sonra yeryüzünde yapılan ikinci mescit olarak bilinen yapı hangisidir?",
     "correctAnswer": "Mescid-i Aksa"
   },
   {
+    "type": "mcq",
+    "title": "Kontrol Sorusu",
+    "question": "Hz. Peygamber’in Mescid-i Haram’dan Mescid-i Aksa’ya yaptığı gece yolculuğuna ne ad verilir?",
     "options": [
       "Miraç",
       "Hicret",
       "Gaza",
       "İsra"
     ],
-    "type": "mcq",
-    "correctAnswer": "İsra",
-    "question": "Hz. Peygamber’in Mescid-i Haram’dan Mescid-i Aksa’ya yaptığı gece yolculuğuna ne ad verilir?",
-    "title": "Kontrol Sorusu"
+    "correctAnswer": "İsra"
   },
   {
-    "correctAnswer": "Mescid-i Nebi",
     "type": "mcq",
+    "title": "Kontrol Sorusu",
+    "question": "Hicret sonrası Hz. Muhammed (sav) tarafından Medine’de inşa edilen ve Peygamber’in kabrinin de bulunduğu mescidin adı nedir?",
     "options": [
       "Kuba Mescidi",
       "Mescid-i Aksa",
       "Kâbe",
       "Mescid-i Nebi"
     ],
-    "title": "Kontrol Sorusu",
-    "question": "Hicret sonrası Hz. Muhammed (sav) tarafından Medine’de inşa edilen ve Peygamber’in kabrinin de bulunduğu mescidin adı nedir?"
+    "correctAnswer": "Mescid-i Nebi"
   },
   {
+    "type": "mcq",
+    "title": "Kontrol Sorusu",
     "question": "İslam şehirlerinde cuma namazının kılındığı, Müslümanların toplandığı ve şehrin en büyük ibadethaneleri olarak inşa edilen camilere ne isim verilir?",
     "options": [
       "Selatin Camii",
@@ -360,56 +369,54 @@
       "Külliye",
       "Mescid"
     ],
-    "type": "mcq",
-    "title": "Kontrol Sorusu",
     "correctAnswer": "Ulu Cami"
   },
   {
+    "type": "mcq",
+    "title": "Kontrol Sorusu",
+    "question": "Osmanlı Dönemi’nde padişahlar veya hanedan mensuplarının kendi imkânlarıyla yaptırdıkları, genellikle birden fazla minareye sahip camilere ne denir?",
     "options": [
       "Ulu Camiler",
       "Selatin Camileri",
       "İmaretler",
       "Cuma Mescitleri"
     ],
-    "correctAnswer": "Selatin Camileri",
-    "question": "Osmanlı Dönemi’nde padişahlar veya hanedan mensuplarının kendi imkânlarıyla yaptırdıkları, genellikle birden fazla minareye sahip camilere ne denir?",
-    "title": "Kontrol Sorusu",
-    "type": "mcq"
+    "correctAnswer": "Selatin Camileri"
   },
   {
+    "type": "mcq",
     "title": "Kontrol Sorusu",
     "question": "Mimari eserlerin iç yapılarında ve süslemelerinde dinin izlerini gösteren, cami duvarlarında sıklıkla görülen geleneksel sanatlardan biri değildir?",
-    "type": "mcq",
-    "correctAnswer": "Heykel",
     "options": [
       "Ebru",
       "Hat Sanatı",
       "Heykel",
       "Tezhip"
-    ]
+    ],
+    "correctAnswer": "Heykel"
   },
   {
+    "type": "mcq",
+    "title": "Kontrol Sorusu",
+    "question": "Metinde taş işçiliğinin en güzel örneklerinden biri olarak zikredilen yapı hangisidir?",
     "options": [
       "Divriği Ulu Cami ve Darüşşifası",
       "İznik Yeşil Cami",
       "Selimiye Camii",
       "Sultanahmet Camii"
     ],
-    "question": "Metinde taş işçiliğinin en güzel örneklerinden biri olarak zikredilen yapı hangisidir?",
-    "correctAnswer": "Divriği Ulu Cami ve Darüşşifası",
-    "title": "Kontrol Sorusu",
-    "type": "mcq"
+    "correctAnswer": "Divriği Ulu Cami ve Darüşşifası"
   },
   {
+    "type": "mcq",
     "title": "Kontrol Sorusu",
+    "question": "Hz. Davut tarafından yeri belirlenip planları hazırlanan, ancak yapımı oğlu Hz. Süleyman'a nasip olan mabet hangisidir?",
     "options": [
       "Kâbe",
       "Topkapı Sarayı",
       "Mescid-i Nebi",
       "Beytülmakdis (Mescid-i Aksa)"
     ],
-    "correctAnswer": "Beytülmakdis (Mescid-i Aksa)",
-    "type": "mcq",
-    "question": "Hz. Davut tarafından yeri belirlenip planları hazırlanan, ancak yapımı oğlu Hz. Süleyman'a nasip olan mabet hangisidir?"
+    "correctAnswer": "Beytülmakdis (Mescid-i Aksa)"
   }
 ]

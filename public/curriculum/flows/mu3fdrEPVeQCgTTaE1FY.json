@@ -1,26 +1,24 @@
 [
   {
-    "thoughtStarter": "Sizce düzenli olarak yapılan hangi alışkanlıklar insanın hem bedenine hem de ruhuna iyi gelir? Arkadaşlarınızla paylaşın.",
     "question": "Günlük hayatın koşuşturmacası içinde durup nefes almak ve ne için yaşadığınızı hatırlamak sizce neden önemlidir?",
-    "type": "hookQuestion",
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
-    "isPublished": true,
-    "tag": "Merak & Düşünce Sorusu"
+    "tag": "Merak & Düşünce Sorusu",
+    "thoughtStarter": "Sizce düzenli olarak yapılan hangi alışkanlıklar insanın hem bedenine hem de ruhuna iyi gelir? Arkadaşlarınızla paylaşın.",
+    "type": "hookQuestion",
+    "isPublished": true
   },
   {
-    "isPublished": true,
-    "type": "objectiveList",
-    "title": "🎯 Öğrenme Hedefleri",
     "items": [
       "Namaz ibadetinin insan bireyine sağladığı manevi ve fiziksel katkıları açıklayabileceksiniz.",
       "Namazın toplumsal birlik, beraberlik ve kardeşlik duygularını nasıl güçlendirdiğini kavrayabileceksiniz.",
       "Camilerin İslam toplumundaki birleştirici ve eğitsel rolünü fark edebileceksiniz.",
       "Namaz ibadetinin günlük yaşamı planlamaya ve ahlaki davranışlara etkisini örnekleyebileceksiniz."
-    ]
+    ],
+    "title": "🎯 Öğrenme Hedefleri",
+    "type": "objectiveList",
+    "isPublished": true
   },
   {
-    "title": "Anahtar Kavramlar",
-    "type": "conceptExplanation",
     "items": [
       {
         "concept": "Secde",
@@ -43,200 +41,207 @@
         "definition": ""
       },
       {
-        "concept": "Cami",
-        "definition": ""
+        "definition": "",
+        "concept": "Cami"
       }
-    ]
+    ],
+    "title": "Anahtar Kavramlar",
+    "type": "conceptExplanation"
   },
   {
     "activityType": "/oyunlar/kelime-avi/oyun",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "mu3fdrEPVeQCgTTaE1FY",
+    "type": "activityLink",
     "activityLabel": "Kelime Avı",
-    "isPublished": true,
+    "topicId": "mu3fdrEPVeQCgTTaE1FY",
     "title": "🎮 Kelime Avı Etkinliği",
-    "type": "activityLink"
+    "isPublished": true,
+    "unitId": "vjkkjfl8lYIiW2miv1RF"
   },
   {
-    "title": "PDF / Sunu Slaytı",
     "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Namaz İbadetinin İnsana Kazandırdıkları",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-2-3-namazin-kazandirdiklari.pdf",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "PDF / Sunu Slaytı",
     "pdfUrl": "https://drive.google.com/file/d/1HbnqQtlncUzVYe22D_r_aQRiiwvKF4kf/view?usp=drive_link"
   },
   {
-    "title": "📊 Namaz İbadetinin Kazandırdıkları Sınıflandırma Tablosu",
-    "isPublished": true,
     "tableTitle": "Namazın Bireysel ve Toplumsal Faydaları",
-    "type": "categoryTable",
     "categories": [
       {
+        "color": "emerald",
+        "badge": "Kişisel Gelişim ve Maneviyat",
         "name": "Bireysel Faydaları",
         "items": [
           "Yüce Allah'a şükretme ve O'na yakınlaşma imkânı sunar.",
           "Günlük hayatın koşturmacasında varoluş amacını hatırlatır.",
           "Abdest sayesinde maddi, ibadet sayesinde manevi temizlik sağlar.",
           "Disiplinli olmayı, zamanı iyi kullanmayı ve düzenli yaşamayı öğretir."
-        ],
-        "color": "emerald",
-        "badge": "Kişisel Gelişim ve Maneviyat"
+        ]
       },
       {
+        "color": "amber",
+        "badge": "Birlik ve Dayanışma",
         "name": "Toplumsal Faydaları",
         "items": [
           "Cemaatle kılınan namazlar insanları camilerde bir araya getirir.",
           "Aynı safta omuz omuza durarak ırk, renk ve statü farkını ortadan kaldırır.",
           "Müslümanlar arasında kardeşlik bilincini, yardımlaşmayı ve dayanışmayı artırır.",
           "Zor günlerde acıların paylaşılmasını ve sorunlara ortak çözüm üretilmesini sağlar."
-        ],
-        "color": "amber",
-        "badge": "Birlik ve Dayanışma"
+        ]
       },
       {
+        "badge": "Güzel Ahlak",
+        "color": "indigo",
+        "name": "Ahlaki ve Ruhsal Faydaları",
         "items": [
           "İnsanı hayâsızlıktan ve kötülükten alıkoyar.",
           "Hayatın zorlukları karşısında insana dayanma gücü ve sabır verir.",
           "Kulluk bilincini canlı tutarak sürekli iyilik yapmaya teşvik eder.",
           "İnsana iç huzuru ve güvende hissetme duygusu kazandırır."
-        ],
-        "name": "Ahlaki ve Ruhsal Faydaları",
-        "badge": "Güzel Ahlak",
-        "color": "indigo"
+        ]
       }
     ],
-    "description": "Namaz ibadeti, insanın hem kendi iç dünyasını güzelleştirir hem de toplumda birlik ve beraberliği sağlar."
+    "description": "Namaz ibadeti, insanın hem kendi iç dünyasını güzelleştirir hem de toplumda birlik ve beraberliği sağlar.",
+    "isPublished": true,
+    "title": "📊 Namaz İbadetinin Kazandırdıkları Sınıflandırma Tablosu",
+    "type": "categoryTable"
   },
   {
-    "title": "Namazın İnsana Kazandırdıklarını Sınıflandıralım",
-    "description": "Aşağıdaki ifadeleri inceleyiniz ve namaz ibadetinin sağladığı faydalara göre doğru kategoriye sürükleyip yerleştiriniz:",
     "categories": [
       {
-        "id": "cat-1",
-        "description": "Namazın bireyin kendi hayatına, zaman yönetimine ve ibadet bilincine olan katkıları.",
         "name": "Bireysel Faydaları",
+        "id": "cat-1",
         "badge": "Kişisel Gelişim",
-        "color": "emerald"
+        "color": "emerald",
+        "description": "Namazın bireyin kendi hayatına, zaman yönetimine ve ibadet bilincine olan katkıları."
       },
       {
-        "color": "indigo",
-        "badge": "Birlik ve Beraberlik",
-        "description": "Namazın toplum içindeki dayanışma, eşitlik ve kardeşlik bağlarına katkıları.",
         "name": "Toplumsal Faydaları",
-        "id": "cat-2"
+        "id": "cat-2",
+        "badge": "Birlik ve Beraberlik",
+        "color": "indigo",
+        "description": "Namazın toplum içindeki dayanışma, eşitlik ve kardeşlik bağlarına katkıları."
       }
     ],
-    "type": "categorySort",
     "items": [
       {
         "hint": "Abdest ve ibadet sayesinde kişinin kendi beden ve ruh temizliği ile ilgilidir.",
+        "text": "Maddi ve manevi temizliği bir arada sunması",
         "id": "item-1",
-        "categoryId": "cat-1",
-        "text": "Maddi ve manevi temizliği bir arada sunması"
+        "categoryId": "cat-1"
       },
       {
         "hint": "Günün belirli vakitlerinde kılınması kişinin öz disiplini ile alakalıdır.",
-        "categoryId": "cat-1",
         "text": "Zamanı iyi kullanma ve disiplinli yaşama becerisi kazandırması",
+        "categoryId": "cat-1",
         "id": "item-2"
       },
       {
-        "text": "Günlük koşturmaca içinde varoluş amacını hatırlatması",
         "hint": "Bireyin Yaratan'a yakınlaşması ve şükretmesiyle ilgili kişisel bir kazanımdır.",
+        "text": "Günlük koşturmaca içinde varoluş amacını hatırlatması",
         "id": "item-3",
         "categoryId": "cat-1"
       },
       {
-        "categoryId": "cat-2",
         "hint": "Camide bir araya gelen insanların eşitliğini gösteren toplumsal bir durumdur.",
-        "id": "item-4",
-        "text": "Aynı safta durarak ırk, renk ve statü farkını ortadan kaldırması"
+        "text": "Aynı safta durarak ırk, renk ve statü farkını ortadan kaldırması",
+        "categoryId": "cat-2",
+        "id": "item-4"
       },
       {
-        "id": "item-5",
-        "text": "Müslümanlar arasında kardeşlik ve dayanışmayı güçlendirmesi",
         "hint": "Cemaatle kılınan ibadetlerin insan ilişkilerine ve topluma olan katkısıdır.",
-        "categoryId": "cat-2"
+        "text": "Müslümanlar arasında kardeşlik ve dayanışmayı güçlendirmesi",
+        "categoryId": "cat-2",
+        "id": "item-5"
       },
       {
-        "hint": "Toplumsal dayanışma ve birlik ruhu ile doğrudan ilişkilidir.",
         "text": "Zor günlerde acıların paylaşılmasını ve ortak çözüm üretilmesini sağlaması",
+        "hint": "Toplumsal dayanışma ve birlik ruhu ile doğrudan ilişkilidir.",
         "categoryId": "cat-2",
         "id": "item-6"
       },
       {
-        "hint": "Kişinin davranışlarını güzelleştirmesi ve ahlaki tutumu ile alakalıdır.",
         "categoryId": "cat-1",
         "text": "İnsanı kötülüklerden ve hayâsızlıktan alıkoyması",
+        "hint": "Kişinin davranışlarını güzelleştirmesi ve ahlaki tutumu ile alakalıdır.",
         "id": "item-7"
       },
       {
-        "id": "item-8",
         "categoryId": "cat-1",
-        "hint": "İnsanın iç dünyasında hissettiği manevi direnç ve güçle ilgilidir.",
-        "text": "Hayatın zorluklarına karşı dayanma gücü ve sabır aşılaması"
+        "text": "Hayatın zorluklarına karşı dayanma gücü ve sabır aşılaması",
+        "id": "item-8",
+        "hint": "İnsanın iç dünyasında hissettiği manevi direnç ve güçle ilgilidir."
       },
       {
-        "text": "İnsana iç huzuru ve güvende hissetme duygusu kazandırması",
         "id": "item-9",
         "hint": "Kulluk bilinciyle ruhsal açıdan tatmin olma ve huzura kavuşma durumudur.",
+        "text": "İnsana iç huzuru ve güvende hissetme duygusu kazandırması",
         "categoryId": "cat-1"
       }
-    ]
+    ],
+    "description": "Aşağıdaki ifadeleri inceleyiniz ve namaz ibadetinin sağladığı faydalara göre doğru kategoriye sürükleyip yerleştiriniz:",
+    "type": "categorySort",
+    "title": "Namazın İnsana Kazandırdıklarını Sınıflandıralım"
   },
   {
-    "title": "3. Namaz İbadetinin İnsana Kazandırdıkları - Konu Başlıkları",
-    "isPublished": true,
-    "type": "topicOutline",
     "items": [
       {
-        "title": "Namaz ve Kulluk Bilinci",
-        "number": 1
+        "number": 1,
+        "title": "Namaz ve Kulluk Bilinci"
       },
       {
         "number": 2,
         "title": "Namazın Bireysel Faydaları ve Temizlik"
       },
       {
-        "title": "Ahlaki Gelişim ve Kötülükten Korunma",
-        "number": 3
+        "number": 3,
+        "title": "Ahlaki Gelişim ve Kötülükten Korunma"
       },
       {
-        "title": "Camiler ve Toplumsal Birlik",
-        "number": 4
+        "number": 4,
+        "title": "Camiler ve Toplumsal Birlik"
       }
     ],
+    "type": "topicOutline",
+    "title": "3. Namaz İbadetinin İnsana Kazandırdıkları - Konu Başlıkları",
+    "isPublished": true,
     "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)"
   },
   {
     "title": "Namaz ve Kulluk Bilinci",
-    "content": "<ul><li>İnsan namaz sayesinde kendisini yaratan Yüce Allah’a şükreder.</li><li>Namaz, insanın rabbinin huzurunda olduğunu bilerek kulluk bilincini canlı tutmasını sağlar.</li><li>Günlük hayatın telaşı içinde varlık amacını unutan insanı, namaz bu amaç hakkında düşünmeye sevk eder.</li></ul>",
     "isPublished": true,
-    "type": "content"
+    "type": "content",
+    "content": "<ul><li>İnsan namaz sayesinde kendisini yaratan Yüce Allah’a şükreder.</li><li>Namaz, insanın rabbinin huzurunda olduğunu bilerek kulluk bilincini canlı tutmasını sağlar.</li><li>Günlük hayatın telaşı içinde varlık amacını unutan insanı, namaz bu amaç hakkında düşünmeye sevk eder.</li></ul>"
   },
   {
-    "type": "miniGame",
-    "title": "🎮 Değerlendirme & Test Oyunu",
     "questions": [
       {
-        "correctAnswerIndex": 0,
         "options": [
           "Namaz",
           "Oruç",
           "Hac",
           "Zekât"
         ],
-        "id": "gen-q-1795335933063-1",
-        "question": "İnsanın kendisini yaratan Yüce Allah'a şükretmesini sağlayan ibadet aşağıdakilerden hangisidir?"
+        "correctAnswerIndex": 0,
+        "question": "İnsanın kendisini yaratan Yüce Allah'a şükretmesini sağlayan ibadet aşağıdakilerden hangisidir?",
+        "id": "gen-q-1795335933063-1"
       },
       {
+        "question": "Namaz ibadeti, insanın Rabbinin huzurunda olduğunu bilerek hangi bilincini canlı tutmasını sağlar?",
         "correctAnswerIndex": 0,
+        "id": "gen-q-1795335933064-2",
         "options": [
           "Kulluk bilincini",
           "Ticaret bilincini",
           "Tarih bilincini",
           "Meslek bilincini"
-        ],
-        "question": "Namaz ibadeti, insanın Rabbinin huzurunda olduğunu bilerek hangi bilincini canlı tutmasını sağlar?",
-        "id": "gen-q-1795335933064-2"
+        ]
       },
       {
         "options": [
@@ -245,8 +250,8 @@
           "Maddi kazancını artırmaya",
           "Toplumdan tamamen uzaklaşmaya"
         ],
-        "correctAnswerIndex": 0,
         "question": "İnsan günlük hayatın telaşı içinde varlık amacını unuttuğunda, namaz ibadeti insanı ne yapmaya sevk eder?",
+        "correctAnswerIndex": 0,
         "id": "gen-q-1795335933064-3"
       },
       {
@@ -257,36 +262,40 @@
           "umre"
         ],
         "correctAnswerIndex": 0,
-        "id": "gen-q-1795335933064-4",
-        "question": "İnsan, kılınan ___ sayesinde kendisini yaratan Yüce Allah’a şükreder. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?"
+        "question": "İnsan, kılınan ___ sayesinde kendisini yaratan Yüce Allah’a şükreder. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "id": "gen-q-1795335933064-4"
       },
       {
         "id": "gen-q-1795335933064-5",
-        "question": "Namaz, insanın Rabbinin huzurunda olduğunu bilerek ___ canlı tutmasını sağlar. Boşluğa uygun kavram hangisidir?",
         "options": [
           "kulluk bilincini",
           "bencillik duygusunu",
           "dünya hırsını",
           "geçim kaygısını"
         ],
-        "correctAnswerIndex": 0
+        "correctAnswerIndex": 0,
+        "question": "Namaz, insanın Rabbinin huzurunda olduğunu bilerek ___ canlı tutmasını sağlar. Boşluğa uygun kavram hangisidir?"
       }
     ],
+    "timeLimit": 30,
     "gameTemplate": "kutuyu-ac",
-    "timeLimit": 30
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu"
   },
   {
-    "content": "<ul><li>Namaz kılmak insana sevap kazandırır ve Allah katındaki kıymetini artırır.</li><li>Namazdan önce alınan abdest, insana düzenli bir maddi temizlik alışkanlığı kazandırır.</li><li>Beş vakit namaz insanı disiplinli olmaya, zamanı iyi kullanmaya ve düzenli yaşamaya alıştırır.</li></ul>",
     "type": "content",
     "title": "Namazın Bireysel Faydaları ve Temizlik",
-    "isPublished": true
+    "isPublished": true,
+    "content": "<ul><li>Namaz kılmak insana sevap kazandırır ve Allah katındaki kıymetini artırır.</li><li>Namazdan önce alınan abdest, insana düzenli bir maddi temizlik alışkanlığı kazandırır.</li><li>Beş vakit namaz insanı disiplinli olmaya, zamanı iyi kullanmaya ve düzenli yaşamaya alıştırır.</li></ul>"
   },
   {
+    "paragraphWithBlanks": "Namaz kılmak kişiye [1] kazandırarak Allah katındaki değerini artırır. Namaz öncesinde alınan abdest, düzenli bir [2] alışkanlığı sağlar. Gün içinde kılınan beş vakit namaz ise insanı [3] olmaya ve zamanı iyi kullanmaya alıştırır.",
+    "type": "clozeParagraph",
     "blanks": [
       {
-        "hint": "İbadet ve hayırlı ameller karşılığında Allah tarafından verilen mükafat.",
+        "id": "1",
         "targetWord": "sevap",
-        "id": "1"
+        "hint": "İbadet ve hayırlı ameller karşılığında Allah tarafından verilen mükafat."
       },
       {
         "id": "2",
@@ -294,25 +303,23 @@
         "hint": "Bedenin, giysilerin ve bulunulan ortamın kirlerden arındırılması."
       },
       {
+        "id": "3",
         "hint": "Kurallara bağlı, düzenli ve planlı hareket eden kişi durumu.",
-        "targetWord": "disiplinli",
-        "id": "3"
+        "targetWord": "disiplinli"
       }
     ],
+    "title": "🧩 Paragraf Boşluk Doldurma",
     "distractors": [
       "manevi temizlik",
       "cemaat"
     ],
-    "type": "clozeParagraph",
-    "title": "🧩 Paragraf Boşluk Doldurma",
-    "paragraphWithBlanks": "Namaz kılmak kişiye [1] kazandırarak Allah katındaki değerini artırır. Namaz öncesinde alınan abdest, düzenli bir [2] alışkanlığı sağlar. Gün içinde kılınan beş vakit namaz ise insanı [3] olmaya ve zamanı iyi kullanmaya alıştırır.",
     "description": "Boşluklara uygun kavramları yerleştiriniz:"
   },
   {
-    "type": "content",
-    "isPublished": true,
     "title": "Ahlaki Gelişim ve Kötülükten Korunma",
-    "content": "<ul><li>Namaz insanı hayâsızlıktan ve her türlü kötülükten alıkoyar.</li><li>Hz. Peygamber namazı, evinin önünden akan ırmakta günde beş kez yıkanmaya benzeterek günahlardan arındırdığını belirtmiştir.</li><li>Bu ibadet Müslümanların manevi dünyalarını zenginleştirir ve onlara hayatın zorlukları karşısında sabır verir.</li></ul>"
+    "isPublished": true,
+    "content": "<ul><li>Namaz insanı hayâsızlıktan ve her türlü kötülükten alıkoyar.</li><li>Hz. Peygamber namazı, evinin önünden akan ırmakta günde beş kez yıkanmaya benzeterek günahlardan arındırdığını belirtmiştir.</li><li>Bu ibadet Müslümanların manevi dünyalarını zenginleştirir ve onlara hayatın zorlukları karşısında sabır verir.</li></ul>",
+    "type": "content"
   },
   {
     "type": "sentenceScramble",
@@ -321,16 +328,17 @@
     "correctSentence": "namaz insanı her türlü kötülükten alıkoyar"
   },
   {
+    "type": "trueFalseList",
     "questions": [
       {
-        "explanation": "Namaz, insana sürekli Allah'ın huzurunda olduğunu hatırlattığı için onu kötü duygu ve davranışlardan alıkoyar.",
         "isTrue": true,
+        "explanation": "Namaz, insana sürekli Allah'ın huzurunda olduğunu hatırlattığı için onu kötü duygu ve davranışlardan alıkoyar.",
         "statement": "Namaz ibadeti, insanı hayasızlıktan ve kötülüklerden uzak tutarak ahlaki açıdan koruyan bir kalkan görevi görür."
       },
       {
+        "explanation": "Bu teşbih ile namazın insanı günahlardan ve manevi kirlerden arındırdığı vurgulanmıştır.",
         "isTrue": true,
-        "statement": "Hz. Peygamber, günde beş vakit kılınan namazı, bir insanın evinin önünden akan ırmakta günde beş kez yıkanmasına benzetmiştir.",
-        "explanation": "Bu teşbih ile namazın insanı günahlardan ve manevi kirlerden arındırdığı vurgulanmıştır."
+        "statement": "Hz. Peygamber, günde beş vakit kılınan namazı, bir insanın evinin önünden akan ırmakta günde beş kez yıkanmasına benzetmiştir."
       },
       {
         "statement": "Hz. Peygamber'in namazı nehirde yıkanmaya benzetmesi, namaz ibadetinin sadece bedensel ve maddi temizliği amaçladığını gösterir.",
@@ -338,91 +346,89 @@
         "isTrue": false
       },
       {
+        "statement": "Namaz ibadeti sadece ahiret kazancına yönelik bir ibadet olup insanın dünya hayatındaki zorluklara karşı sabırlı olmasına katkı sağlamaz.",
         "explanation": "Namaz, insanın manevi dünyasını zenginleştirerek ona dünya hayatının getirdiği sıkıntı ve zorluklar karşısında sabır ve direnç kazandırır.",
-        "isTrue": false,
-        "statement": "Namaz ibadeti sadece ahiret kazancına yönelik bir ibadet olup insanın dünya hayatındaki zorluklara karşı sabırlı olmasına katkı sağlamaz."
+        "isTrue": false
       },
       {
+        "explanation": "Namaz sayesinde Yüce Allah ile bağ kuran insan manevi bir güç elde eder ve kalben huzura kavuşur.",
         "isTrue": true,
-        "statement": "Düzenli kılınan namaz, Müslümanların iç dünyasını zenginleştirir ve onlara ruhsal bir huzur kazandırır.",
-        "explanation": "Namaz sayesinde Yüce Allah ile bağ kuran insan manevi bir güç elde eder ve kalben huzura kavuşur."
+        "statement": "Düzenli kılınan namaz, Müslümanların iç dünyasını zenginleştirir ve onlara ruhsal bir huzur kazandırır."
       }
     ],
-    "title": "Doğru/Yanlış Alıştırması",
-    "type": "trueFalseList"
+    "title": "Doğru/Yanlış Alıştırması"
   },
   {
-    "type": "content",
-    "isPublished": true,
     "title": "Camiler ve Toplumsal Birlik",
-    "content": "<ul><li>Camiler her yaştan Müslümanın bir araya gelerek kaynaştığı ilim ve ibadet mekânlarıdır.</li><li>Müslümanlar aynı safta omuz omuza vererek Allah katında eşit olduklarını hissederler.</li><li>Cami buluşmaları Müslümanlar arasında kardeşlik bilincini, yardımlaşmayı ve dayanışmayı artırır.</li></ul>"
+    "type": "content",
+    "content": "<ul><li>Camiler her yaştan Müslümanın bir araya gelerek kaynaştığı ilim ve ibadet mekânlarıdır.</li><li>Müslümanlar aynı safta omuz omuza vererek Allah katında eşit olduklarını hissederler.</li><li>Cami buluşmaları Müslümanlar arasında kardeşlik bilincini, yardımlaşmayı ve dayanışmayı artırır.</li></ul>",
+    "isPublished": true
   },
   {
     "type": "miniGame",
-    "title": "🎮 Değerlendirme & Test Oyunu",
     "gameTemplate": "penalti",
     "questions": [
       {
         "id": "gen-q-1795336272556-1",
-        "correctAnswerIndex": 0,
         "options": [
           "Camiler",
           "Okullar",
           "Kütüphaneler",
           "Evler"
         ],
+        "correctAnswerIndex": 0,
         "question": "Müslümanların her yaştan bir araya gelerek kaynaştığı ilim ve ibadet mekânları aşağıdakilerden hangisidir?"
       },
       {
-        "correctAnswerIndex": 0,
-        "id": "gen-q-1795336272557-2",
+        "question": "Müslümanlar camide aynı safta omuz omuza verdiklerinde aşağıdakilerden hangisini hissederler?",
         "options": [
           "Allah katında eşit olduklarını",
           "Birbirlerinden üstün olduklarını",
           "Yalnız kaldıklarını",
           "Yorgun olduklarını"
         ],
-        "question": "Müslümanlar camide aynı safta omuz omuza verdiklerinde aşağıdakilerden hangisini hissederler?"
+        "correctAnswerIndex": 0,
+        "id": "gen-q-1795336272557-2"
       },
       {
-        "id": "gen-q-1795336272557-3",
-        "correctAnswerIndex": 0,
         "question": "Cami buluşmaları Müslümanlar arasında aşağıdakilerden hangisini artırır?",
+        "id": "gen-q-1795336272557-3",
         "options": [
           "Kardeşlik bilincini",
           "Bireysel yaşam isteğini",
           "Rekabet duygusunu",
           "Geçim kaygısını"
-        ]
+        ],
+        "correctAnswerIndex": 0
       },
       {
+        "question": "\"Camiler her yaştan Müslümanın bir araya gelerek kaynaştığı ilim ve ___ mekânlarıdır.\" cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "id": "gen-q-1795336272557-4",
         "correctAnswerIndex": 0,
         "options": [
           "ibadet",
           "ticaret",
           "eğlence",
           "konaklama"
-        ],
-        "id": "gen-q-1795336272557-4",
-        "question": "\"Camiler her yaştan Müslümanın bir araya gelerek kaynaştığı ilim ve ___ mekânlarıdır.\" cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?"
+        ]
       },
       {
+        "correctAnswerIndex": 0,
         "id": "gen-q-1795336272557-5",
-        "question": "\"Cami buluşmaları Müslümanlar arasında kardeşlik bilincini, yardımlaşmayı ve ___ artırır.\" cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
         "options": [
           "dayanışmayı",
           "ayrışmayı",
           "bireyselliği",
           "kırgınlığı"
         ],
-        "correctAnswerIndex": 0
+        "question": "\"Cami buluşmaları Müslümanlar arasında kardeşlik bilincini, yardımlaşmayı ve ___ artırır.\" cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?"
       }
     ],
-    "timeLimit": 30
+    "timeLimit": 30,
+    "title": "🎮 Değerlendirme & Test Oyunu"
   },
   {
     "title": "Bilgi Kartları",
-    "type": "flashcard",
     "cards": [
       {
         "definition": "Günde beş kez Yüce Allah'ın huzuruna çıkmaktır.",
@@ -441,76 +447,80 @@
         "term": "Abdest"
       },
       {
-        "definition": "Kulun Rabbine en yakın olduğu andır.",
-        "term": "Secde"
+        "term": "Secde",
+        "definition": "Kulun Rabbine en yakın olduğu andır."
       },
       {
-        "term": "Şükür",
-        "definition": "Nimetlere karşılık Rabbine minnet duymaktır."
+        "definition": "Nimetlere karşılık Rabbine minnet duymaktır.",
+        "term": "Şükür"
       }
-    ]
+    ],
+    "type": "flashcard"
   },
   {
     "title": "Anagram Kartları",
-    "type": "anagramFlashcard",
     "cards": [
       {
-        "scrambledWord": "CESDE",
+        "correctAnswer": "SECDE",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Secde\"",
-        "correctAnswer": "SECDE"
+        "scrambledWord": "CESDE"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dua\"",
+        "correctAnswer": "DUA",
         "scrambledWord": "UDA",
-        "correctAnswer": "DUA"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dua\""
       },
       {
-        "scrambledWord": "ADBTSE",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Abdest\"",
+        "scrambledWord": "ADBTSE",
         "correctAnswer": "ABDEST"
       },
       {
-        "scrambledWord": "KÜÜŞR",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şükür\"",
+        "scrambledWord": "KÜÜŞR",
         "correctAnswer": "ŞÜKÜR"
       },
       {
+        "scrambledWord": "MZANA",
         "correctAnswer": "NAMAZ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Namaz\"",
-        "scrambledWord": "MZANA"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Namaz\""
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cami\"",
         "correctAnswer": "CAMİ",
         "scrambledWord": "İAMC"
       }
-    ]
+    ],
+    "type": "anagramFlashcard"
   },
   {
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
     "type": "activityLink",
-    "activityLabel": "Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
     "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "isPublished": true,
-    "topicId": "mu3fdrEPVeQCgTTaE1FY",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
-  },
-  {
-    "isPublished": true,
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "activityLabel": "Kavram Avı",
-    "topicId": "mu3fdrEPVeQCgTTaE1FY",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "activityLabel": "Kavram Eşleştirme",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "activityType": "/oyunlar/kavram-avi/oyun",
-    "title": "🎮 Kavram Avı Etkinliği",
-    "type": "activityLink"
+    "isPublished": true,
+    "topicId": "mu3fdrEPVeQCgTTaE1FY"
   },
   {
+    "title": "🎮 Kavram Avı Etkinliği",
+    "type": "activityLink",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "activityLabel": "Kavram Avı",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "topicId": "mu3fdrEPVeQCgTTaE1FY",
+    "isPublished": true
+  },
+  {
+    "noteTitle": "3. Namaz İbadetinin İnsana Kazandırdıkları - Önemli Ders Notları & Anahtar Kavramlar",
+    "isPublished": true,
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
     "conceptDefinitions": [
       {
-        "concept": "Dua",
-        "definition": "İstekleri doğrudan Rabbine ulaştırmaktır."
+        "definition": "İstekleri doğrudan Rabbine ulaştırmaktır.",
+        "concept": "Dua"
       },
       {
         "concept": "Abdest",
@@ -525,18 +535,15 @@
         "definition": "Günde beş kez Yüce Allah'ın huzuruna çıkmaktır."
       },
       {
-        "concept": "Şükür",
-        "definition": "Nimetlere karşılık Rabbine minnet duymaktır."
+        "definition": "Nimetlere karşılık Rabbine minnet duymaktır.",
+        "concept": "Şükür"
       },
       {
         "definition": "Kulun Rabbine en yakın olduğu andır.",
         "concept": "Secde"
       }
     ],
-    "noteTitle": "3. Namaz İbadetinin İnsana Kazandırdıkları - Önemli Ders Notları & Anahtar Kavramlar",
     "suggestedMinutes": 6,
-    "type": "notebookNote",
-    "isPublished": true,
     "notes": [
       "1. Namaz, insanı her an Yüce Allah'ın huzurunda olduğu bilinciyle yaşatır ve kötülüklerden alıkoyar.",
       "2. Günde beş vakit kılınan namaz, insana zamanı iyi kullanma, disiplinli ve düzenli bir yaşam sürme alışkanlığı kazandırır.",
@@ -546,94 +553,94 @@
       "6. Camiler sadece ibadet edilen yerler değil; aynı zamanda ilim öğrenilen, sevinçlerin ve üzüntülerin paylaşıldığı sosyal hayatın merkezleridir.",
       "7. Kur'an-ı Kerim ve Hz. Muhammed'in (sav) hadislerinde, beş vakit namazın küçük günahların bağışlanmasına vesile olduğu belirtilmiştir."
     ],
-    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)"
+    "type": "notebookNote"
   },
   {
-    "type": "trueFalseList",
     "isPublished": true,
     "title": "✓/✗ Doğru - Yanlış Alıştırması",
     "questions": [
       {
-        "isTrue": true,
-        "statement": "Namaz insanı kötülüklerden ve hayâsızlıktan alıkoyar."
+        "statement": "Namaz insanı kötülüklerden ve hayâsızlıktan alıkoyar.",
+        "isTrue": true
       },
       {
         "statement": "Secde, kulun Allah'a en uzak olduğu andır.",
         "isTrue": false
       },
       {
-        "isTrue": true,
-        "statement": "Beş vakit namaz insanı zamanı iyi kullanmaya ve disiplinli olmaya alıştırır."
+        "statement": "Beş vakit namaz insanı zamanı iyi kullanmaya ve disiplinli olmaya alıştırır.",
+        "isTrue": true
       },
       {
-        "statement": "Camiler sadece cenazelerin kaldırıldığı yerlerdir.",
-        "isTrue": false
+        "isTrue": false,
+        "statement": "Camiler sadece cenazelerin kaldırıldığı yerlerdir."
       }
-    ]
+    ],
+    "type": "trueFalseList"
   },
   {
     "question": "Namaz kılan bir insanın abdest alması aşağıdakilerden hangisini sağlar?",
-    "correctAnswer": "Manevi arınma yanında maddi temizlik alışkanlığı kazandırır",
+    "isPublished": true,
+    "type": "mcq",
     "options": [
       "Sadece maddi temizlik sağlar",
       "Manevi arınma yanında maddi temizlik alışkanlığı kazandırır",
       "Sadece sevap kazandırır",
       "Zamanı planlamaya yardımcı olur"
     ],
-    "type": "mcq",
     "title": "❓ Kontrol Sorusu 1",
-    "isPublished": true
+    "correctAnswer": "Manevi arınma yanında maddi temizlik alışkanlığı kazandırır"
   },
   {
     "correctAnswer": "Evin önünden akıp giden bir ırmağa",
-    "question": "Hz. Peygamber farz namazları neye benzetmiştir?",
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 2",
     "options": [
       "Güzel bir bahçeye",
       "Evin önünden akıp giden bir ırmağa",
       "Parlayan bir yıldıza",
       "Büyük bir dağa"
-    ]
+    ],
+    "title": "❓ Kontrol Sorusu 2",
+    "isPublished": true,
+    "type": "mcq",
+    "question": "Hz. Peygamber farz namazları neye benzetmiştir?"
   },
   {
+    "isPublished": true,
+    "question": "Aşağıdakilerden hangisi camilerin toplumsal faydalarından biri değildir?",
+    "title": "❓ Kontrol Sorusu 3",
+    "correctAnswer": "Kişinin bireysel olarak ibadet etmesini sağlar",
+    "type": "mcq",
     "options": [
       "İnsanların bir araya gelip kaynaşmasını sağlar",
       "Irk ve renk farkı olmadan insanları aynı safta buluşturur",
       "Kişinin bireysel olarak ibadet etmesini sağlar",
       "Yardımlaşma ve dayanışma duygusunu artırır"
-    ],
-    "correctAnswer": "Kişinin bireysel olarak ibadet etmesini sağlar",
-    "question": "Aşağıdakilerden hangisi camilerin toplumsal faydalarından biri değildir?",
-    "type": "mcq",
-    "title": "❓ Kontrol Sorusu 3",
-    "isPublished": true
+    ]
   },
   {
-    "correctAnswer": "andır",
-    "title": "✍️ Boşluk Doldurma 1",
-    "type": "fitb",
-    "sentenceWithBlank": "Hz. Peygamber'in ifadesine göre secde, kulun Allah'a en yakın olduğu ___.",
-    "isPublished": true,
     "options": [
       "andır",
       "yerdir",
       "zamandır",
       "haldir"
-    ]
+    ],
+    "type": "fitb",
+    "sentenceWithBlank": "Hz. Peygamber'in ifadesine göre secde, kulun Allah'a en yakın olduğu ___.",
+    "isPublished": true,
+    "correctAnswer": "andır",
+    "title": "✍️ Boşluk Doldurma 1"
   },
   {
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 2",
-    "type": "fitb",
-    "sentenceWithBlank": "Namaz kılmak, müminin Yüce Allah'a yaklaşmasını sağlayan en önemli ___.",
-    "correctAnswer": "vesiledir",
     "options": [
       "vesiledir",
       "zamandır",
       "görevdir",
       "yoldur"
-    ]
+    ],
+    "correctAnswer": "vesiledir",
+    "isPublished": true,
+    "sentenceWithBlank": "Namaz kılmak, müminin Yüce Allah'a yaklaşmasını sağlayan en önemli ___.",
+    "title": "✍️ Boşluk Doldurma 2",
+    "type": "fitb"
   }
 ]
