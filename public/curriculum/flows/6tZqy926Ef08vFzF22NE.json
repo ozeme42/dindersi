@@ -1,14 +1,13 @@
 [
   {
-    "tag": "Merak & Düşünce Sorusu",
+    "question": "Sevgili arkadaşlar, her yıl büyük bir coşkuyla kutladığımız Mevlit Kandili'nin bizim için neden bu kadar özel olduğunu hiç düşündünüz mü?",
     "type": "hookQuestion",
-    "isPublished": true,
-    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "thoughtStarter": "Hz. Muhammed'in (sav) dünyaya gelişi, o dönemdeki insanların hayatında neleri değiştirmiş olabilir? Düşüncelerinizi paylaşın.",
-    "question": "Sevgili arkadaşlar, her yıl büyük bir coşkuyla kutladığımız Mevlit Kandili'nin bizim için neden bu kadar özel olduğunu hiç düşündünüz mü?"
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "isPublished": true,
+    "tag": "Merak & Düşünce Sorusu"
   },
   {
-    "isPublished": true,
     "title": "🎯 Öğrenme Hedefleri",
     "type": "objectiveList",
     "items": [
@@ -16,26 +15,27 @@
       "Peygamberimizin anne, baba, dede ve sütannelerinin isimlerini doğru şekilde söyleyebileceksiniz.",
       "Mekke toplumunda bebeklerin neden sütannelere verildiğini gerekçeleriyle kavrayabileceksiniz.",
       "Peygamberimizin çocukluk yıllarındaki aile ortamını ve isimlerinin anlamlarını ayırt edebileceksiniz."
-    ]
+    ],
+    "isPublished": true
   },
   {
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Halime Hatun",
-        "definition": ""
+        "definition": "",
+        "concept": "Halime Hatun"
       },
       {
-        "definition": "",
-        "concept": "Sadoğulları"
+        "concept": "Sadoğulları",
+        "definition": ""
       },
       {
         "concept": "Fil Vakası",
         "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Mekke"
+        "concept": "Mekke",
+        "definition": ""
       },
       {
         "definition": "",
@@ -54,54 +54,61 @@
         "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Halime"
-      },
-      {
-        "concept": "Amine",
-        "definition": ""
-      },
-      {
-        "concept": "571",
+        "concept": "Halime",
         "definition": ""
       },
       {
         "definition": "",
-        "concept": "Mevlit Kandili"
+        "concept": "Amine"
+      },
+      {
+        "definition": "",
+        "concept": "571"
+      },
+      {
+        "concept": "Mevlit Kandili",
+        "definition": ""
       }
     ],
     "type": "conceptExplanation"
   },
   {
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "activityLabel": "Kelime Avı",
-    "isPublished": false,
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "type": "activityLink",
+    "isPublished": false,
     "topicId": "6tZqy926Ef08vFzF22NE",
     "title": "🎮 Kelime Avı Etkinliği",
-    "activityType": "/oyunlar/kelime-avi/oyun"
+    "type": "activityLink",
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "activityLabel": "Kelime Avı"
   },
   {
     "url": "https://youtu.be/6ovBF7zZkHA",
-    "title": "Video Anlatım",
-    "type": "video"
+    "type": "video",
+    "title": "Video Anlatım"
   },
   {
-    "pdfUrl": "https://drive.google.com/file/d/1IGQz63csa-LEgFm7qNEexzhBqB1YBxnf/view?usp=drive_link",
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Peygamberimizin Doğumu",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-siyer-1-2-peygamberimizin-dogumu.pdf",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
     "title": "PDF / Sunu Slaytı",
+    "pdfUrl": "https://drive.google.com/file/d/1IGQz63csa-LEgFm7qNEexzhBqB1YBxnf/view?usp=drive_link",
     "type": "pdfSlide"
   },
   {
+    "type": "visual",
     "imageUrl": "https://lh3.googleusercontent.com/d/1x4C8VYmSJJlpONzo39jR2BegePosMOA9",
-    "title": "Görsel İnceleme",
-    "type": "visual"
+    "title": "Görsel İnceleme"
   },
   {
-    "content": "<ul><li>Peygamberimiz Hz. Muhammed (sav), 571 yılında Mekke'de dünyaya gelmiştir.</li><li>Doğduğu gece, tarihte Fil Vakası'nın yaşandığı yılın Rebiyülevvel ayının 12. gecesidir.</li><li>Müslümanlar her yıl bu kutlu günü 'Mevlit Kandili' olarak neşeyle kutlarlar.</li><li>Doğmadan önce babası Abdullah'ı kaybeden Peygamberimiz, yetim olarak doğmuştur.</li><li>Dedesi Abdülmuttalib, ona 'yerde ve gökte övülsün' dileğiyle Muhammed ismini vermiştir.</li></ul>",
-    "type": "content",
+    "isPublished": true,
     "title": "Hz. Muhammed'in (sav) Dünyaya Gelişi",
-    "isPublished": true
+    "content": "<ul><li>Peygamberimiz Hz. Muhammed (sav), 571 yılında Mekke'de dünyaya gelmiştir.</li><li>Doğduğu gece, tarihte Fil Vakası'nın yaşandığı yılın Rebiyülevvel ayının 12. gecesidir.</li><li>Müslümanlar her yıl bu kutlu günü 'Mevlit Kandili' olarak neşeyle kutlarlar.</li><li>Doğmadan önce babası Abdullah'ı kaybeden Peygamberimiz, yetim olarak doğmuştur.</li><li>Dedesi Abdülmuttalib, ona 'yerde ve gökte övülsün' dileğiyle Muhammed ismini vermiştir.</li></ul>",
+    "type": "content"
   },
   {
     "content": "<ul><li>Mekke'nin sıcak iklimi bebeklerin sağlıklı büyümesini engelliyordu.</li><li>Mekke halkı, çocuklarının daha düzgün bir Arapça konuşmasını istiyordu.</li><li>Bu yüzden bebekler, havası temiz olan yaylalarda göçebe sütannelere verilirdi.</li><li>Böylece çocukların hem daha sağlıklı büyümesi hem de dili iyi konuşması amaçlanıyordu.</li></ul>",
@@ -118,65 +125,63 @@
   {
     "categories": [
       {
+        "name": "Çekirdek Ailesi",
+        "badge": "En Yakınları",
         "items": [
           "Babası Abdullah (Peygamberimiz doğmadan önce vefat etmiştir)",
           "Annesi Hz. Amine (Peygamberimizin sevgili annesi)",
           "Dedesi Abdülmuttalib (Ona 'Muhammed' ismini veren dedesi)"
         ],
-        "name": "Çekirdek Ailesi",
-        "color": "emerald",
-        "badge": "En Yakınları"
+        "color": "emerald"
       },
       {
-        "badge": "Çocukluk Yılları",
-        "color": "amber",
+        "name": "Sütanneleri ve Kardeşi",
         "items": [
           "Süveybe Hatun (Peygamberimizi ilk emziren sütannesi)",
           "Halime Hatun (Sadoğulları kabilesinden, onu büyüten sütannesi)",
           "Hz. Hamza (Peygamberimizin hem amcası hem de sütkardeşi)"
         ],
-        "name": "Sütanneleri ve Kardeşi"
+        "badge": "Çocukluk Yılları",
+        "color": "amber"
       },
       {
-        "badge": "Övgü Dolu İsimler",
         "color": "indigo",
         "items": [
           "Muhammed (Yerde ve gökte çokça övülen anlamındadır)",
           "Ahmed (En çok hamdeden ve övülen kişi)",
           "Mahmud ve Mustafa (Seçilmiş ve övgüye değer olan)"
         ],
-        "name": "Güzel İsimleri"
+        "name": "Güzel İsimleri",
+        "badge": "Övgü Dolu İsimler"
       }
     ],
-    "description": "Peygamberimizin (sav) çocukluk yıllarında hayatında yer alan önemli kişiler ve onun güzel isimleri.",
-    "title": "📊 Peygamberimizin Ailesi ve İsimleri Tablosu",
     "isPublished": true,
+    "description": "Peygamberimizin (sav) çocukluk yıllarında hayatında yer alan önemli kişiler ve onun güzel isimleri.",
+    "tableTitle": "Peygamberimizin Yakın Çevresi, Sütanneleri ve İsimleri",
     "type": "categoryTable",
-    "tableTitle": "Peygamberimizin Yakın Çevresi, Sütanneleri ve İsimleri"
+    "title": "📊 Peygamberimizin Ailesi ve İsimleri Tablosu"
   },
   {
-    "title": "Bilgi Kartları",
-    "type": "flashcard",
     "cards": [
       {
-        "term": "Fil Vakası",
-        "definition": "İslam peygamberinin doğduğu yıl Kâbe'yi yıkmak amacıyla Mekke'ye gelen ordunun mucizevi bir şekilde hezimete uğradığı tarihi olay."
+        "definition": "İslam peygamberinin doğduğu yıl Kâbe'yi yıkmak amacıyla Mekke'ye gelen ordunun mucizevi bir şekilde hezimete uğradığı tarihi olay.",
+        "term": "Fil Vakası"
       },
       {
         "term": "Halime",
         "definition": "Peygamberimizin sütannesinin adı"
       },
       {
-        "definition": "Peygamberimizin dedesinin adı",
-        "term": "Abdülmuttalib"
+        "term": "Abdülmuttalib",
+        "definition": "Peygamberimizin dedesinin adı"
       },
       {
-        "definition": "Peygamberimizin doğduğu yıl",
-        "term": "571"
+        "term": "571",
+        "definition": "Peygamberimizin doğduğu yıl"
       },
       {
-        "term": "Sadoğulları",
-        "definition": "Peygamberimizin sütannesinin ait olduğu kabile"
+        "definition": "Peygamberimizin sütannesinin ait olduğu kabile",
+        "term": "Sadoğulları"
       },
       {
         "definition": "Mekke'de bulunan, Müslümanların ibadet ederken yöneldikleri ve yeryüzünde inşa edilen ilk kutsal ibadethane.",
@@ -187,74 +192,77 @@
         "term": "Süveybe"
       },
       {
-        "definition": "Peygamberimizin annesinin adı",
-        "term": "Amine"
+        "term": "Amine",
+        "definition": "Peygamberimizin annesinin adı"
       },
       {
-        "term": "Mevlit Kandili",
-        "definition": "İslam peygamberinin dünyaya geldiği Rebiyülevvel ayının on ikinci gecesinde kutlanan mübarek gece."
+        "definition": "İslam peygamberinin dünyaya geldiği Rebiyülevvel ayının on ikinci gecesinde kutlanan mübarek gece.",
+        "term": "Mevlit Kandili"
       },
       {
         "definition": "Sadoğulları kabilesinden olan, İslam peygamberini bebeklik ve çocukluk döneminin ilk yıllarında emzirip büyüten göçebe kadın.",
         "term": "Halime Hatun"
       },
       {
-        "definition": "Peygamberimizin doğduğu şehir",
-        "term": "Mekke"
+        "term": "Mekke",
+        "definition": "Peygamberimizin doğduğu şehir"
       },
       {
         "definition": "Peygamberimizin babasının adı",
         "term": "Abdullah"
       }
-    ]
+    ],
+    "title": "Bilgi Kartları",
+    "type": "flashcard"
   },
   {
     "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
     "cards": [
       {
         "correctAnswer": "HALİME HATUN",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Halime Hatun\"",
-        "scrambledWord": "AHEMİL THAUN"
+        "scrambledWord": "AHEMİL THAUN",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Halime Hatun\""
       },
       {
-        "correctAnswer": "SADOĞULLARI",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sadoğulları\"",
-        "scrambledWord": "LSAORIAĞLUD"
+        "scrambledWord": "LSAORIAĞLUD",
+        "correctAnswer": "SADOĞULLARI"
       },
       {
-        "correctAnswer": "FİL VAKASI",
         "scrambledWord": "İFL KAASVI",
+        "correctAnswer": "FİL VAKASI",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Fil Vakası\""
       },
       {
-        "scrambledWord": "MEEKK",
+        "correctAnswer": "MEKKE",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mekke\"",
-        "correctAnswer": "MEKKE"
+        "scrambledWord": "MEEKK"
       },
       {
-        "scrambledWord": "LLDUABHA",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Abdullah\"",
-        "correctAnswer": "ABDULLAH"
+        "correctAnswer": "ABDULLAH",
+        "scrambledWord": "LLDUABHA"
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Süveybe\"",
-        "scrambledWord": "SBEÜEVY",
-        "correctAnswer": "SÜVEYBE"
+        "correctAnswer": "SÜVEYBE",
+        "scrambledWord": "SBEÜEVY"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Abdülmuttalib\"",
         "scrambledWord": "BMBTİDLÜAUTLA",
-        "correctAnswer": "ABDÜLMUTTALİB"
+        "correctAnswer": "ABDÜLMUTTALİB",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Abdülmuttalib\""
       },
       {
+        "scrambledWord": "ÂKEB",
         "correctAnswer": "KÂBE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kâbe\"",
-        "scrambledWord": "ÂKEB"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kâbe\""
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Halime\"",
-        "correctAnswer": "HALİME",
-        "scrambledWord": "İHEMAL"
+        "scrambledWord": "İHEMAL",
+        "correctAnswer": "HALİME"
       },
       {
         "correctAnswer": "AMİNE",
@@ -263,18 +271,19 @@
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"571\"",
-        "scrambledWord": "175",
-        "correctAnswer": "571"
+        "correctAnswer": "571",
+        "scrambledWord": "175"
       },
       {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mevlit Kandili\"",
         "correctAnswer": "MEVLİT KANDİLİ",
-        "scrambledWord": "METİVL İNDKALİ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mevlit Kandili\""
+        "scrambledWord": "METİVL İNDKALİ"
       }
-    ],
-    "title": "Anagram Kartları"
+    ]
   },
   {
+    "isPublished": true,
+    "type": "trueFalseList",
     "questions": [
       {
         "statement": "Peygamberimizin annesinin adı Amine, dedesinin adı Abdülmuttalib'dir.",
@@ -285,136 +294,135 @@
         "statement": "Peygamberimizin babası Abdullah, o doğduktan çok sonra vefat etmiştir."
       },
       {
-        "statement": "Peygamberimizin sütannesi Halime Hatun'dur.",
-        "isTrue": true
+        "isTrue": true,
+        "statement": "Peygamberimizin sütannesi Halime Hatun'dur."
       },
       {
-        "isTrue": false,
-        "statement": "Mekke'nin iklimi bebeklerin sağlıklı büyümesi için çok uygundu."
+        "statement": "Mekke'nin iklimi bebeklerin sağlıklı büyümesi için çok uygundu.",
+        "isTrue": false
       }
     ],
-    "isPublished": true,
-    "type": "trueFalseList",
     "title": "✓/✗ Doğru - Yanlış Alıştırması"
   },
   {
-    "isPublished": true,
     "options": [
       "571 / Mekke",
       "632 / Medine",
       "571 / Medine",
       "610 / Mekke"
     ],
-    "correctAnswer": "571 / Mekke",
-    "question": "Hz. Muhammed (sav) hangi yıl ve şehirde dünyaya gelmiştir?",
+    "title": "❓ Kontrol Sorusu 1",
     "type": "mcq",
-    "title": "❓ Kontrol Sorusu 1"
+    "question": "Hz. Muhammed (sav) hangi yıl ve şehirde dünyaya gelmiştir?",
+    "isPublished": true,
+    "correctAnswer": "571 / Mekke"
   },
   {
-    "type": "mcq",
+    "question": "Peygamberimizin babasının adı nedir?",
+    "title": "❓ Kontrol Sorusu 2",
     "options": [
       "Abdülmuttalib",
       "Abdullah",
       "Ebu Talip",
       "Hamza"
     ],
-    "isPublished": true,
     "correctAnswer": "Abdullah",
-    "title": "❓ Kontrol Sorusu 2",
-    "question": "Peygamberimizin babasının adı nedir?"
+    "isPublished": true,
+    "type": "mcq"
   },
   {
+    "type": "mcq",
+    "isPublished": true,
+    "correctAnswer": "Sadoğulları yurdunda",
     "question": "Hz. Muhammed'in çocukluğunun ilk iki yılı nerede geçmiştir?",
-    "title": "❓ Kontrol Sorusu 3",
     "options": [
       "Medine'de akrabalarının yanında",
       "Sadoğulları yurdunda",
       "Kâbe'de dedesinin yanında",
       "Suriye'de ticaret kervanında"
     ],
-    "type": "mcq",
-    "correctAnswer": "Sadoğulları yurdunda",
-    "isPublished": true
+    "title": "❓ Kontrol Sorusu 3"
   },
   {
     "sentenceWithBlank": "Hz. Muhammed (sav) 571 yılında ___ şehrinde doğmuştur.",
     "type": "fitb",
-    "title": "✍️ Boşluk Doldurma 1",
     "correctAnswer": "Mekke",
+    "title": "✍️ Boşluk Doldurma 1",
+    "isPublished": true,
     "options": [
       "Mekke",
       "Medine",
       "Taif",
       "Suriye"
-    ],
-    "isPublished": true
+    ]
   },
   {
+    "sentenceWithBlank": "Peygamberimizin süt annesi ___ Hatun'dur.",
+    "type": "fitb",
     "options": [
       "Halime",
       "Amine",
       "Süveybe",
       "Hatice"
     ],
-    "sentenceWithBlank": "Peygamberimizin süt annesi ___ Hatun'dur.",
-    "type": "fitb",
-    "title": "✍️ Boşluk Doldurma 2",
     "isPublished": true,
-    "correctAnswer": "Halime"
+    "correctAnswer": "Halime",
+    "title": "✍️ Boşluk Doldurma 2"
   },
   {
-    "type": "categoryTable",
-    "tableTitle": "Peygamberimizin Hayatının İlk Dönemi",
-    "description": "Hz. Muhammed'in (sav) doğduğu dönem, ailesi, sütanneye verilmesi ve çocukluk dönemi özellikleri.",
     "categories": [
       {
-        "color": "emerald",
-        "badge": "Miladi 571",
         "name": "Doğum Bilgileri",
         "items": [
           "Hz. Muhammed (sav) 571 yılında Mekke'de doğdu.",
           "Doğumu Fil Vakası'ndan sonra Rebiyülevvel ayının 12. gecesidir.",
           "Doğduğu bu mübarek gece Mevlit Kandili olarak kutlanır."
-        ]
+        ],
+        "badge": "Miladi 571",
+        "color": "emerald"
       },
       {
+        "name": "Aile Bireyleri",
+        "badge": "Soy Ağacı",
+        "color": "amber",
         "items": [
           "Babası: Abdullah (Ticaretle uğraşmıştır, o doğmadan vefat etmiştir)",
           "Annesi: Amine (Şefkatli annesi)",
           "Dedesi: Abdülmuttalib (Ona Muhammed ismini vermiştir)",
           "İsimleri: Ahmed, Mahmud, Mustafa"
-        ],
-        "name": "Aile Bireyleri",
-        "color": "amber",
-        "badge": "Soy Ağacı"
+        ]
       },
       {
-        "color": "indigo",
-        "badge": "Sadoğulları",
         "name": "Sütanne Dönemi",
         "items": [
           "Mekke'nin sıcak iklimi bebekler için uygun olmadığı için sütanneye verilirdi.",
           "Önce Hz. Hamza'yı da emziren Süveybe bir süre emzirdi.",
           "Daha sonra Sadoğulları kabilesinden Halime Hatun'un yanına verildi.",
           "Çocukluğunun ilk iki yılı yayla havasında, sütannesi Halime'nin yanında geçti."
-        ]
+        ],
+        "color": "indigo",
+        "badge": "Sadoğulları"
       }
     ],
+    "type": "categoryTable",
+    "description": "Hz. Muhammed'in (sav) doğduğu dönem, ailesi, sütanneye verilmesi ve çocukluk dönemi özellikleri.",
+    "tableTitle": "Peygamberimizin Hayatının İlk Dönemi",
     "title": "👶 Hz. Muhammed'in (sav) Doğumu ve Çocukluk Yılları",
     "isPublished": true
   },
   {
-    "isPublished": true,
     "type": "activityLink",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "title": "🎮 Kavram Avı Etkinliği",
+    "isPublished": true,
+    "topicId": "6tZqy926Ef08vFzF22NE",
+    "activityType": "/oyunlar/kavram-avi/oyun",
     "unitId": "yz1rOJf7uA0eS6BRYJN7",
     "activityLabel": "Kavram Avı",
-    "topicId": "6tZqy926Ef08vFzF22NE",
-    "activityType": "/oyunlar/kavram-avi/oyun"
+    "title": "🎮 Kavram Avı Etkinliği"
   },
   {
-    "isPublished": true,
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Peygamberimizin Doğumu - Önemli Ders Notları & Anahtar Kavramlar",
     "notes": [
       "Hz. Muhammed (sav) 571 yılında Mekke'de doğmuştur.",
       "Peygamberimizin babası Abdullah, annesi ise Amine'dir. Babası Peygamberimiz doğmadan vefat etmiştir.",
@@ -424,11 +432,13 @@
       "Mekke'nin iklim şartları ve salgın hastalıklar nedeniyle Peygamberimiz, Taif yakınlarındaki Sadoğulları kabilesinden Halime Hatun'a sütanne olarak verilmiştir.",
       "Peygamberimiz çocukluğunun ilk iki yılını ve sonrasında bir süre daha sütannesi Halime Hatun'un yanında geçirmiştir."
     ],
-    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "type": "notebookNote",
+    "suggestedMinutes": 6,
+    "isPublished": true,
     "conceptDefinitions": [
       {
-        "concept": "Sadoğulları",
-        "definition": "Peygamberimizin sütannesinin ait olduğu kabile"
+        "definition": "Peygamberimizin sütannesinin ait olduğu kabile",
+        "concept": "Sadoğulları"
       },
       {
         "concept": "Abdullah",
@@ -447,8 +457,8 @@
         "concept": "Halime"
       },
       {
-        "concept": "Amine",
-        "definition": "Peygamberimizin annesinin adı"
+        "definition": "Peygamberimizin annesinin adı",
+        "concept": "Amine"
       },
       {
         "definition": "Peygamberimizin doğduğu şehir",
@@ -474,29 +484,26 @@
         "concept": "Kâbe",
         "definition": "Mekke'de bulunan, Müslümanların ibadet ederken yöneldikleri ve yeryüzünde inşa edilen ilk kutsal ibadethane."
       }
-    ],
-    "noteTitle": "2. Peygamberimizin Doğumu - Önemli Ders Notları & Anahtar Kavramlar",
-    "type": "notebookNote",
-    "suggestedMinutes": 6
+    ]
   },
   {
-    "activityType": "/oyunlar/kavram-avi/oyun",
+    "type": "activityLink",
     "title": "🎮 Kavram Avı Etkinliği",
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "activityLabel": "Kavram Avı",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "unitId": "yz1rOJf7uA0eS6BRYJN7",
     "topicId": "6tZqy926Ef08vFzF22NE",
-    "activityLabel": "Kavram Avı",
-    "type": "activityLink",
     "isPublished": true
   },
   {
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "type": "activityLink",
-    "isPublished": true,
-    "topicId": "6tZqy926Ef08vFzF22NE",
+    "activityLabel": "Kavram Eşleştirme",
     "activityType": "/oyunlar/eslestirme/oyun",
+    "type": "activityLink",
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
     "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "activityLabel": "Kavram Eşleştirme"
+    "topicId": "6tZqy926Ef08vFzF22NE",
+    "isPublished": true
   }
 ]

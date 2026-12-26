@@ -1,23 +1,24 @@
 [
   {
-    "type": "hookQuestion",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "Eğer siz küçük yaşta anne ve babanızı kaybedip zorluklarla karşılaşsaydınız, hayata küsmemek ve dürüst kalmak için nereden güç alırdınız?",
-    "isPublished": true,
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
-    "thoughtStarter": "Sizce Peygamber Efendimiz çocukluğunda yaşadığı onca acı ve zorluğa rağmen nasıl güvenilir ve örnek bir insan olabilmiştir? Arkadaşlarınızla paylaşın."
+    "type": "hookQuestion",
+    "isPublished": true,
+    "thoughtStarter": "Sizce Peygamber Efendimiz çocukluğunda yaşadığı onca acı ve zorluğa rağmen nasıl güvenilir ve örnek bir insan olabilmiştir? Arkadaşlarınızla paylaşın.",
+    "question": "Eğer siz küçük yaşta anne ve babanızı kaybedip zorluklarla karşılaşsaydınız, hayata küsmemek ve dürüst kalmak için nereden güç alırdınız?"
   },
   {
-    "title": "🎯 Öğrenme Hedefleri",
-    "isPublished": true,
     "type": "objectiveList",
+    "isPublished": true,
     "items": [
       "Peygamberimizin çocukluk yıllarındaki önemli olayları kronolojik sırasına göre açıklayabileceksiniz.",
       "Peygamberimizin aile büyükleriyle olan iletişimini ve ahlaki tutumunu kavrayabileceksiniz.",
       "Peygamberimizin çocukluk ahlakından hareketle günlük hayattaki sorumluluklarınızı örneklendirebileceksiniz."
-    ]
+    ],
+    "title": "🎯 Öğrenme Hedefleri"
   },
   {
+    "type": "conceptExplanation",
     "title": "Anahtar Kavramlar",
     "items": [
       {
@@ -25,16 +26,16 @@
         "definition": ""
       },
       {
-        "concept": "Hilfülfudul",
-        "definition": ""
+        "definition": "",
+        "concept": "Hilfülfudul"
       },
       {
         "definition": "",
         "concept": "Ümmü Eymen"
       },
       {
-        "concept": "Abdülmuttalib",
-        "definition": ""
+        "definition": "",
+        "concept": "Abdülmuttalib"
       },
       {
         "concept": "Rahip Bahira",
@@ -45,16 +46,16 @@
         "concept": "Ebu Talib"
       },
       {
-        "concept": "Mekke",
-        "definition": ""
-      },
-      {
-        "concept": "Medine",
-        "definition": ""
+        "definition": "",
+        "concept": "Mekke"
       },
       {
         "definition": "",
-        "concept": "Ebva"
+        "concept": "Medine"
+      },
+      {
+        "concept": "Ebva",
+        "definition": ""
       },
       {
         "definition": "",
@@ -73,42 +74,49 @@
         "concept": "Sadoğulları"
       },
       {
-        "definition": "",
-        "concept": "Fatıma Hatun"
+        "concept": "Fatıma Hatun",
+        "definition": ""
       }
-    ],
-    "type": "conceptExplanation"
+    ]
   },
   {
-    "topicId": "ngCKnAHYPnDqAsGhMhPb",
-    "activityType": "/oyunlar/kelime-avi/oyun",
-    "type": "activityLink",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
+    "topicId": "ngCKnAHYPnDqAsGhMhPb",
     "isPublished": true,
-    "title": "🎮 Kelime Avı Etkinliği"
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "type": "activityLink",
+    "activityType": "/oyunlar/kelime-avi/oyun"
   },
   {
-    "type": "video",
     "title": "Video Anlatım",
-    "url": "https://youtu.be/UorgLMBVq1I"
+    "url": "https://youtu.be/UorgLMBVq1I",
+    "type": "video"
   },
   {
-    "pdfUrl": "https://drive.google.com/file/d/10_xMBiMbaZvAvUaEt3-x27e6ekoXLG5r/view?usp=drive_link",
     "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Peygamberimizin Çocukluğu",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-siyer-1-3-peygamberimizin-cocuklugu.pdf",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "pdfUrl": "https://drive.google.com/file/d/10_xMBiMbaZvAvUaEt3-x27e6ekoXLG5r/view?usp=drive_link",
     "title": "PDF / Sunu Slaytı"
   },
   {
+    "type": "visual",
     "title": "Görsel İnceleme",
-    "imageUrl": "https://lh3.googleusercontent.com/d/1Xcm9h2mTgdd1m9H4ZgBpoBL4FFH-NAZv",
-    "type": "visual"
+    "imageUrl": "https://lh3.googleusercontent.com/d/1Xcm9h2mTgdd1m9H4ZgBpoBL4FFH-NAZv"
   },
   {
+    "title": "3. Peygamberimizin Çocukluğu - Konu Başlıkları",
     "items": [
       {
-        "title": "Sütanne Yanı ve Çocukluk Yılları",
-        "number": 1
+        "number": 1,
+        "title": "Sütanne Yanı ve Çocukluk Yılları"
       },
       {
         "title": "Annesinin Vefatı ve Dedesinin Himayesi",
@@ -123,10 +131,9 @@
         "title": "Peygamberimizin Üstün Ahlaki Özellikleri"
       }
     ],
-    "type": "topicOutline",
     "isPublished": true,
-    "title": "3. Peygamberimizin Çocukluğu - Konu Başlıkları",
-    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)"
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "type": "topicOutline"
   },
   {
     "isPublished": true,
@@ -135,36 +142,37 @@
     "type": "content"
   },
   {
-    "type": "content",
-    "title": "Annesinin Vefatı ve Dedesinin Himayesi",
     "content": "<ul><li>Altı yaşındayken annesi Hz. Amine ile Medine'ye giderek akrabalarını ve babasının kabrini ziyaret etti.</li><li>Dönüş yolunda annesi Ebva köyünde hastalanarak vefat etti.</li><li>Bunun üzerine dedesi Abdülmuttalib onu yanına aldı ve ölünceye kadar ona çok büyük bir şefkat gösterdi.</li></ul>",
-    "isPublished": true
-  },
-  {
-    "content": "<ul><li>Dedesi vefat etmeden önce Peygamberimizi amcası Ebu Talib'e emanet etti.</li><li>Amcası Ebu Talib ve yengesi Fatıma ona kendi çocukları gibi baktı ve sıcak bir aile ortamı sundu.</li><li>Peygamberimiz on iki yaşındayken amcasıyla Şam'a ticaret yolculuğuna çıktı ve burada Rahip Bahira ile karşılaştı.</li></ul>",
     "isPublished": true,
-    "title": "Amcası Ebu Talib'in Yanında ve Ticaret Yolculuğu",
+    "title": "Annesinin Vefatı ve Dedesinin Himayesi",
     "type": "content"
   },
   {
-    "content": "<ul><li>Peygamberimiz çocukluğundan itibaren dürüst, güvenilir, adil ve merhametli bir insandı.</li><li>Hiçbir zaman cahiliye âdetlerine uymadı, kötü davranışlardan hep uzak durdu.</li><li>Ailesine her zaman maddi ve manevi destek oldu, çobanlık yaparak ailesinin ekonomisine katkı sağladı.</li></ul>",
+    "content": "<ul><li>Dedesi vefat etmeden önce Peygamberimizi amcası Ebu Talib'e emanet etti.</li><li>Amcası Ebu Talib ve yengesi Fatıma ona kendi çocukları gibi baktı ve sıcak bir aile ortamı sundu.</li><li>Peygamberimiz on iki yaşındayken amcasıyla Şam'a ticaret yolculuğuna çıktı ve burada Rahip Bahira ile karşılaştı.</li></ul>",
+    "title": "Amcası Ebu Talib'in Yanında ve Ticaret Yolculuğu",
     "type": "content",
-    "isPublished": true,
-    "title": "Peygamberimizin Üstün Ahlaki Özellikleri"
+    "isPublished": true
   },
   {
+    "isPublished": true,
+    "title": "Peygamberimizin Üstün Ahlaki Özellikleri",
+    "content": "<ul><li>Peygamberimiz çocukluğundan itibaren dürüst, güvenilir, adil ve merhametli bir insandı.</li><li>Hiçbir zaman cahiliye âdetlerine uymadı, kötü davranışlardan hep uzak durdu.</li><li>Ailesine her zaman maddi ve manevi destek oldu, çobanlık yaparak ailesinin ekonomisine katkı sağladı.</li></ul>",
+    "type": "content"
+  },
+  {
+    "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Abdülmuttalib",
-        "definition": "Peygamberimizin dedesi"
+        "definition": "Peygamberimizin dedesi",
+        "term": "Abdülmuttalib"
       },
       {
-        "definition": "Peygamberimizin çocukluğunun bir kısmını geçirdiği yer",
-        "term": "Sadoğulları"
+        "term": "Sadoğulları",
+        "definition": "Peygamberimizin çocukluğunun bir kısmını geçirdiği yer"
       },
       {
-        "definition": "Peygamberimizin peygamberliğini önceden haber veren rahip",
-        "term": "Bahira"
+        "term": "Bahira",
+        "definition": "Peygamberimizin peygamberliğini önceden haber veren rahip"
       },
       {
         "term": "Ümmü Eymen",
@@ -175,63 +183,61 @@
         "term": "Ebu Talip"
       },
       {
-        "term": "Hilfülfudul",
-        "definition": "Peygamberimizin gençliğinde katıldığı, haksızlıklara karşı kurulan Erdemliler Birliği."
+        "definition": "Peygamberimizin gençliğinde katıldığı, haksızlıklara karşı kurulan Erdemliler Birliği.",
+        "term": "Hilfülfudul"
       },
       {
-        "term": "Fatıma Hatun",
-        "definition": "Ebu Talib’in eşi, Peygamberimizin \"Annemden sonraki annem\" dediği yengesi."
+        "definition": "Ebu Talib’in eşi, Peygamberimizin \"Annemden sonraki annem\" dediği yengesi.",
+        "term": "Fatıma Hatun"
       },
       {
-        "definition": "Ebu Talib ve Hz. Hatice’nin vefat ettiği \"Hüzün Yılı\".",
-        "term": "Senetülhüzün"
+        "term": "Senetülhüzün",
+        "definition": "Ebu Talib ve Hz. Hatice’nin vefat ettiği \"Hüzün Yılı\"."
       },
       {
         "term": "Halime",
         "definition": "Peygamberimizin sütannesi"
       },
       {
-        "definition": "Peygamberimizin sütannesinin çocukları; Abdullah, Üneyse ve Şeyma.",
-        "term": "Süt Kardeşler"
+        "term": "Süt Kardeşler",
+        "definition": "Peygamberimizin sütannesinin çocukları; Abdullah, Üneyse ve Şeyma."
       },
       {
         "term": "Mekke",
         "definition": "Peygamberimizin doğduğu şehir"
       },
       {
-        "term": "Ebva",
-        "definition": "Peygamberimizin annesi Hz. Amine’nin Mekke’ye dönüş yolunda vefat ettiği köy."
+        "definition": "Peygamberimizin annesi Hz. Amine’nin Mekke’ye dönüş yolunda vefat ettiği köy.",
+        "term": "Ebva"
       },
       {
-        "definition": "Peygamberimizin annesi",
-        "term": "Amine"
+        "term": "Amine",
+        "definition": "Peygamberimizin annesi"
       },
       {
-        "term": "Medine",
-        "definition": "Peygamberimizin hicret ettiği şehir"
+        "definition": "Peygamberimizin hicret ettiği şehir",
+        "term": "Medine"
       }
     ],
-    "type": "flashcard",
-    "title": "Bilgi Kartları"
+    "type": "flashcard"
   },
   {
     "title": "Anagram Kartları",
-    "type": "anagramFlashcard",
     "cards": [
       {
-        "correctAnswer": "HZ AMİNE",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hz. Amine\"",
+        "correctAnswer": "HZ AMİNE",
         "scrambledWord": "ZH NİAEM"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hilfülfudul\"",
+        "correctAnswer": "HİLFÜLFUDUL",
         "scrambledWord": "ÜDULHFLUFİL",
-        "correctAnswer": "HİLFÜLFUDUL"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hilfülfudul\""
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ümmü Eymen\"",
+        "correctAnswer": "ÜMMÜ EYMEN",
         "scrambledWord": "MMÜÜ ENYEM",
-        "correctAnswer": "ÜMMÜ EYMEN"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ümmü Eymen\""
       },
       {
         "scrambledWord": "BTALTMBİDALÜU",
@@ -240,13 +246,13 @@
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rahip Bahira\"",
-        "correctAnswer": "RAHİP BAHİRA",
-        "scrambledWord": "PİAHR ARBAİH"
+        "scrambledWord": "PİAHR ARBAİH",
+        "correctAnswer": "RAHİP BAHİRA"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ebu Talib\"",
         "scrambledWord": "EUB LİTBA",
-        "correctAnswer": "EBU TALİB"
+        "correctAnswer": "EBU TALİB",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ebu Talib\""
       },
       {
         "correctAnswer": "MEKKE",
@@ -264,13 +270,13 @@
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ebva\""
       },
       {
+        "scrambledWord": "AŞM",
         "correctAnswer": "ŞAM",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şam\"",
-        "scrambledWord": "AŞM"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şam\""
       },
       {
-        "correctAnswer": "SÜT KARDEŞLER",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Süt Kardeşler\"",
+        "correctAnswer": "SÜT KARDEŞLER",
         "scrambledWord": "TSÜ ADEELRKŞR"
       },
       {
@@ -279,79 +285,66 @@
         "correctAnswer": "SENETÜLHÜZÜN"
       },
       {
-        "correctAnswer": "SADOĞULLARI",
         "scrambledWord": "OULAALSDIĞR",
+        "correctAnswer": "SADOĞULLARI",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sadoğulları\""
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Fatıma Hatun\"",
+        "scrambledWord": "AATFIM AHTUN",
         "correctAnswer": "FATIMA HATUN",
-        "scrambledWord": "AATFIM AHTUN"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Fatıma Hatun\""
       }
-    ]
+    ],
+    "type": "anagramFlashcard"
   },
   {
+    "tableTitle": "Peygamberimizin Çocukluğunda Yanında Olan Önemli İsimler",
     "isPublished": true,
-    "title": "📊 Hz. Muhammed'in Çocukluk Dönemindeki Büyükleri ve Bakımını Üstlenenler",
+    "description": "Sevgili Peygamberimiz çocukluk yıllarında kimsesiz kalmamış; Allah'ın takdiriyle şefkatli aile büyükleri tarafından büyütülmüştür.",
     "categories": [
       {
-        "name": "Sütannesi ve Süt Ailesi",
+        "badge": "Sadoğulları Yurdu",
+        "color": "emerald",
         "items": [
           "Halime Hatun (Sütannesi, onu öz evladı gibi sevip büyütmüştür)",
           "Haris bin Abdüluzza (Sütbabası, evlerine bereket geldiğini belirtmiştir)",
           "Abdullah, Üneyse ve Şeyma (Süt kardeşleri, onunla oyunlar oynamıştır)"
         ],
-        "color": "emerald",
-        "badge": "Sadoğulları Yurdu"
+        "name": "Sütannesi ve Süt Ailesi"
       },
       {
         "name": "Anne ve Dedesi",
-        "color": "amber",
-        "badge": "Mekke ve Medine",
         "items": [
           "Hz. Amine (Annesi, onu 6 yaşındayken Medine ziyaretine götürmüş ve Ebva'da vefat etmiştir)",
           "Abdülmuttalib (Dedesi, annesinin vefatından sonra ona çok değer vermiş ve korumuştur)",
           "Ümmü Eymen (Annesinin yardımcısı, yolculuklarda ona eşlik etmiştir)"
-        ]
+        ],
+        "color": "amber",
+        "badge": "Mekke ve Medine"
       },
       {
-        "color": "indigo",
-        "badge": "Koruyucu Aile",
         "name": "Amcası ve Yengesi",
+        "badge": "Koruyucu Aile",
         "items": [
           "Ebu Talib (Amcası, dedesinin vefatından sonra bakımını üstlenmiş ve Şam yolculuğuna götürmüştür)",
           "Fatıma Hatun (Yengesi, ona kendi evlatlarından ayırt etmeden annelik yapmıştır)"
-        ]
+        ],
+        "color": "indigo"
       }
     ],
-    "type": "categoryTable",
-    "description": "Sevgili Peygamberimiz çocukluk yıllarında kimsesiz kalmamış; Allah'ın takdiriyle şefkatli aile büyükleri tarafından büyütülmüştür.",
-    "tableTitle": "Peygamberimizin Çocukluğunda Yanında Olan Önemli İsimler"
+    "title": "📊 Hz. Muhammed'in Çocukluk Dönemindeki Büyükleri ve Bakımını Üstlenenler",
+    "type": "categoryTable"
   },
   {
-    "suggestedMinutes": 7,
-    "isPublished": true,
-    "type": "notebookNote",
     "noteTitle": "3. Peygamberimizin Çocukluğu - Önemli Ders Notları & Anahtar Kavramlar",
-    "notes": [
-      "Peygamberimiz, 4 yaşına kadar sütannesi Halime Hatun ve ailesiyle Sadoğulları yurdunda büyüdü.",
-      "6 yaşındayken annesi Amine ile Medine'ye gitti ancak dönüş yolunda annesi Ebva köyünde vefat etti.",
-      "Annesinin vefatından sonra dedesi Abdülmuttalib'in himayesinde kaldı; dedesi vefat edince amcası Ebu Talib'e emanet edildi.",
-      "Amcası Ebu Talib ve yengesi Fatıma onu kendi çocuklarından ayırmadan büyüttü; yengesine \"Annemden sonraki annem\" derdi.",
-      "Çocukluğunda çobanlık yaparak ailesine destek oldu ve 12 yaşındayken amcasıyla Şam ticaret yolculuğuna çıktı.",
-      "Şam yolculuğunda Rahip Bahira, onda peygamberlik alametleri gördü ve amcasını onu koruması için uyardı.",
-      "Peygamberimiz, çocukluk yıllarından itibaren sakin, dürüst, güvenilir, adaletli, merhametli ve vefalı bir kişiliğe sahipti.",
-      "Cahiliye adetlerinden uzak durmuş, ailesine ve çevresine karşı her zaman saygılı ve uyumlu olmuştur."
-    ],
-    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
     "conceptDefinitions": [
       {
         "definition": "Peygamberimizin dedesi",
         "concept": "Abdülmuttalib"
       },
       {
-        "definition": "Peygamberimizin çocukluğunun bir kısmını geçirdiği yer",
-        "concept": "Sadoğulları"
+        "concept": "Sadoğulları",
+        "definition": "Peygamberimizin çocukluğunun bir kısmını geçirdiği yer"
       },
       {
         "definition": "Peygamberimizin peygamberliğini önceden haber veren rahip",
@@ -366,28 +359,28 @@
         "definition": "Peygamberimizin amcası"
       },
       {
-        "definition": "Peygamberimizin gençliğinde katıldığı, haksızlıklara karşı kurulan Erdemliler Birliği.",
-        "concept": "Hilfülfudul"
+        "concept": "Hilfülfudul",
+        "definition": "Peygamberimizin gençliğinde katıldığı, haksızlıklara karşı kurulan Erdemliler Birliği."
       },
       {
-        "definition": "Ebu Talib’in eşi, Peygamberimizin \"Annemden sonraki annem\" dediği yengesi.",
-        "concept": "Fatıma Hatun"
+        "concept": "Fatıma Hatun",
+        "definition": "Ebu Talib’in eşi, Peygamberimizin \"Annemden sonraki annem\" dediği yengesi."
       },
       {
         "concept": "Senetülhüzün",
         "definition": "Ebu Talib ve Hz. Hatice’nin vefat ettiği \"Hüzün Yılı\"."
       },
       {
-        "definition": "Peygamberimizin sütannesi",
-        "concept": "Halime"
+        "concept": "Halime",
+        "definition": "Peygamberimizin sütannesi"
       },
       {
-        "concept": "Süt Kardeşler",
-        "definition": "Peygamberimizin sütannesinin çocukları; Abdullah, Üneyse ve Şeyma."
+        "definition": "Peygamberimizin sütannesinin çocukları; Abdullah, Üneyse ve Şeyma.",
+        "concept": "Süt Kardeşler"
       },
       {
-        "definition": "Peygamberimizin doğduğu şehir",
-        "concept": "Mekke"
+        "concept": "Mekke",
+        "definition": "Peygamberimizin doğduğu şehir"
       },
       {
         "definition": "Peygamberimizin annesi Hz. Amine’nin Mekke’ye dönüş yolunda vefat ettiği köy.",
@@ -398,87 +391,102 @@
         "definition": "Peygamberimizin annesi"
       },
       {
-        "definition": "Peygamberimizin hicret ettiği şehir",
-        "concept": "Medine"
-      }
-    ]
-  },
-  {
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
-    "questions": [
-      {
-        "statement": "Peygamberimiz dört yaşına kadar sütannesi Halime’nin yanında kalmıştır.",
-        "isTrue": true
-      },
-      {
-        "isTrue": false,
-        "statement": "Hz. Muhammed (sav) çocukluğunda hiç çobanlık yapmamıştır."
-      },
-      {
-        "isTrue": true,
-        "statement": "Peygamberimiz annesinin vefatından sonra dedesi Abdülmuttalib ile yaşamıştır."
-      },
-      {
-        "isTrue": true,
-        "statement": "Rahip Bahira, Ebu Talib’e yeğeninin peygamber olabileceğini söylemiştir."
+        "concept": "Medine",
+        "definition": "Peygamberimizin hicret ettiği şehir"
       }
     ],
     "isPublished": true,
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "notes": [
+      "Peygamberimiz, 4 yaşına kadar sütannesi Halime Hatun ve ailesiyle Sadoğulları yurdunda büyüdü.",
+      "6 yaşındayken annesi Amine ile Medine'ye gitti ancak dönüş yolunda annesi Ebva köyünde vefat etti.",
+      "Annesinin vefatından sonra dedesi Abdülmuttalib'in himayesinde kaldı; dedesi vefat edince amcası Ebu Talib'e emanet edildi.",
+      "Amcası Ebu Talib ve yengesi Fatıma onu kendi çocuklarından ayırmadan büyüttü; yengesine \"Annemden sonraki annem\" derdi.",
+      "Çocukluğunda çobanlık yaparak ailesine destek oldu ve 12 yaşındayken amcasıyla Şam ticaret yolculuğuna çıktı.",
+      "Şam yolculuğunda Rahip Bahira, onda peygamberlik alametleri gördü ve amcasını onu koruması için uyardı.",
+      "Peygamberimiz, çocukluk yıllarından itibaren sakin, dürüst, güvenilir, adaletli, merhametli ve vefalı bir kişiliğe sahipti.",
+      "Cahiliye adetlerinden uzak durmuş, ailesine ve çevresine karşı her zaman saygılı ve uyumlu olmuştur."
+    ],
+    "suggestedMinutes": 7,
+    "type": "notebookNote"
+  },
+  {
+    "isPublished": true,
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "questions": [
+      {
+        "isTrue": true,
+        "statement": "Peygamberimiz dört yaşına kadar sütannesi Halime’nin yanında kalmıştır."
+      },
+      {
+        "statement": "Hz. Muhammed (sav) çocukluğunda hiç çobanlık yapmamıştır.",
+        "isTrue": false
+      },
+      {
+        "statement": "Peygamberimiz annesinin vefatından sonra dedesi Abdülmuttalib ile yaşamıştır.",
+        "isTrue": true
+      },
+      {
+        "statement": "Rahip Bahira, Ebu Talib’e yeğeninin peygamber olabileceğini söylemiştir.",
+        "isTrue": true
+      }
+    ],
     "type": "trueFalseList"
   },
   {
-    "question": "Peygamber Efendimiz çocukluk döneminde sütannesi Halime’nin yanında hangi yurtta kalmıştır?",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 1",
-    "correctAnswer": "Sadoğulları yurdu",
-    "type": "mcq",
     "options": [
       "Sadoğulları yurdu",
       "Yesrib",
       "Ebva köyü",
       "Busra"
-    ]
+    ],
+    "question": "Peygamber Efendimiz çocukluk döneminde sütannesi Halime’nin yanında hangi yurtta kalmıştır?",
+    "correctAnswer": "Sadoğulları yurdu",
+    "title": "❓ Kontrol Sorusu 1",
+    "type": "mcq",
+    "isPublished": true
   },
   {
-    "isPublished": true,
-    "correctAnswer": "Medine (Yesrib)",
-    "title": "❓ Kontrol Sorusu 2",
-    "question": "Hz. Muhammed (sav) altı yaşındayken annesiyle birlikte hangi şehri ziyaret etmiştir?",
     "type": "mcq",
+    "correctAnswer": "Medine (Yesrib)",
+    "isPublished": true,
     "options": [
       "Şam",
       "Medine (Yesrib)",
       "Taif",
       "Mekke"
-    ]
+    ],
+    "title": "❓ Kontrol Sorusu 2",
+    "question": "Hz. Muhammed (sav) altı yaşındayken annesiyle birlikte hangi şehri ziyaret etmiştir?"
   },
   {
-    "question": "Peygamberimiz ticaret yolculuğu sırasında Şam yakınlarındaki Busra mevkiinde hangi rahiple karşılaşmıştır?",
-    "isPublished": true,
-    "correctAnswer": "Rahip Bahira",
-    "title": "❓ Kontrol Sorusu 3",
-    "type": "mcq",
     "options": [
       "Rahip Bahira",
       "Ebu Talib",
       "Abdülmuttalib",
       "Haris bin Abdüluzza"
-    ]
+    ],
+    "title": "❓ Kontrol Sorusu 3",
+    "type": "mcq",
+    "question": "Peygamberimiz ticaret yolculuğu sırasında Şam yakınlarındaki Busra mevkiinde hangi rahiple karşılaşmıştır?",
+    "isPublished": true,
+    "correctAnswer": "Rahip Bahira"
   },
   {
-    "correctAnswer": "Ebu Talib",
     "sentenceWithBlank": "Peygamberimiz annesinin vefatından sonra amcası ___ tarafından korunup büyütülmüştür.",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 1",
     "type": "fitb",
+    "isPublished": true,
     "options": [
       "Ebu Talib",
       "Abdullah",
       "Haris",
       "Bahira"
-    ]
+    ],
+    "title": "✍️ Boşluk Doldurma 1",
+    "correctAnswer": "Ebu Talib"
   },
   {
+    "sentenceWithBlank": "Peygamberimiz aile bütçesine katkıda bulunmak için ___ yapmıştır.",
     "options": [
       "çobanlık",
       "tacirlik",
@@ -486,29 +494,28 @@
       "çiftçilik"
     ],
     "correctAnswer": "çobanlık",
-    "isPublished": true,
     "type": "fitb",
-    "sentenceWithBlank": "Peygamberimiz aile bütçesine katkıda bulunmak için ___ yapmıştır.",
-    "title": "✍️ Boşluk Doldurma 2"
+    "title": "✍️ Boşluk Doldurma 2",
+    "isPublished": true
   },
   {
-    "topicId": "ngCKnAHYPnDqAsGhMhPb",
-    "title": "🎮 Kavram Avı Etkinliği",
-    "type": "activityLink",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "isPublished": true,
-    "activityType": "/oyunlar/kavram-avi/oyun",
     "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "activityLabel": "Kavram Avı"
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "type": "activityLink",
+    "topicId": "ngCKnAHYPnDqAsGhMhPb",
+    "isPublished": true,
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "activityLabel": "Kavram Avı",
+    "title": "🎮 Kavram Avı Etkinliği"
   },
   {
-    "activityLabel": "Kavram Eşleştirme",
     "type": "activityLink",
     "title": "🎮 Kavram Eşleştirme Etkinliği",
     "activityType": "/oyunlar/eslestirme/oyun",
+    "activityLabel": "Kavram Eşleştirme",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "unitId": "yz1rOJf7uA0eS6BRYJN7",
     "topicId": "ngCKnAHYPnDqAsGhMhPb",
-    "isPublished": true,
-    "courseId": "OgnmTvY8rxVpEIP45iq4"
+    "isPublished": true
   }
 ]
