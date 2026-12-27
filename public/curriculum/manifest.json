@@ -820,7 +820,7 @@
                   "id": "Lo5XBOdDV8gW1cIZh9GU",
                   "title": "2. Peltek Harfler",
                   "hasOzetContent": true,
-                  "hasFlowContent": true,
+                  "hasFlowContent": false,
                   "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
@@ -828,7 +828,7 @@
                   "id": "cONSl3a3UxrS7TmLpCcQ",
                   "title": "3. Bakara Suresinin 84-105. Ayetleri",
                   "hasOzetContent": true,
-                  "hasFlowContent": true,
+                  "hasFlowContent": false,
                   "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
@@ -852,7 +852,7 @@
                   "id": "rSisRECCjZf50AVCcHcS",
                   "title": "1. Med Çeşitleri",
                   "hasOzetContent": true,
-                  "hasFlowContent": true,
+                  "hasFlowContent": false,
                   "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
@@ -860,24 +860,24 @@
                   "id": "2p8trwfp4ILtZcaUHV2v",
                   "title": "2. Bakara Suresinin 106-134. Ayetleri",
                   "hasOzetContent": true,
-                  "hasFlowContent": true,
-                  "hasYazilacaklarContent": true,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
                   "isPublished": true
                 },
                 {
                   "id": "w3PVzw9mjwTTX7wpkqjR",
                   "title": "3. Kur'an Kıssalarından Hayata: Hz. Yunus",
                   "hasOzetContent": true,
-                  "hasFlowContent": true,
-                  "hasYazilacaklarContent": true,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
                   "isPublished": true
                 },
                 {
                   "id": "c8qmRrGpY6sMSlNz6gVI",
                   "title": "4. Kureyş Suresi ve Anlamı",
                   "hasOzetContent": true,
-                  "hasFlowContent": true,
-                  "hasYazilacaklarContent": true,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
                   "isPublished": true
                 }
               ]
@@ -892,32 +892,32 @@
                   "id": "swNeLL82Yk65SV3ym8fj",
                   "title": "1. Tenvin ve Sakin Nunun Hâlleri: İdgamlar",
                   "hasOzetContent": true,
-                  "hasFlowContent": true,
-                  "hasYazilacaklarContent": true,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
                   "isPublished": true
                 },
                 {
                   "id": "jSoNTCntHQH4rLgTfTPV",
                   "title": "2. Bakara Suresinin 135-163. Ayetleri",
                   "hasOzetContent": true,
-                  "hasFlowContent": true,
-                  "hasYazilacaklarContent": true,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
                   "isPublished": true
                 },
                 {
                   "id": "qOYcxzSPNiWIRKPOpgK6",
                   "title": "3. Sureleri Tanıyorum: Ankebut Suresi",
                   "hasOzetContent": true,
-                  "hasFlowContent": true,
-                  "hasYazilacaklarContent": true,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
                   "isPublished": true
                 },
                 {
                   "id": "LpIqGNhO78sqRo6y3rWX",
                   "title": "4. Felak Suresi ve Anlamı",
                   "hasOzetContent": true,
-                  "hasFlowContent": true,
-                  "hasYazilacaklarContent": true,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
                   "isPublished": true
                 }
               ]
@@ -932,32 +932,32 @@
                   "id": "rGG6SbRDxwNku77MBRLR",
                   "title": "1. Tenvin ve Sakin Nunun Hâlleri: İzhar, İhfa ve İklap",
                   "hasOzetContent": true,
-                  "hasFlowContent": true,
-                  "hasYazilacaklarContent": true,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
                   "isPublished": true
                 },
                 {
                   "id": "BEWmHPd2uuyqs3o6gWTc",
                   "title": "2. Yasin Suresi",
                   "hasOzetContent": true,
-                  "hasFlowContent": true,
-                  "hasYazilacaklarContent": true,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
                   "isPublished": true
                 },
                 {
                   "id": "1RxZbvVNal10dHsychMJ",
                   "title": "3. Peygamber Duaları: Hz. Yunus'un Duası",
                   "hasOzetContent": true,
-                  "hasFlowContent": true,
-                  "hasYazilacaklarContent": true,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
                   "isPublished": true
                 },
                 {
                   "id": "JbUcYuT38IKr1RokB4Z4",
                   "title": "4. Nâs Suresi ve Anlamı",
                   "hasOzetContent": true,
-                  "hasFlowContent": true,
-                  "hasYazilacaklarContent": true,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
                   "isPublished": true
                 }
               ]
@@ -1223,13 +1223,13 @@
               "id": "wx5TmyUaOQKFjxozKlTV",
               "title": "2.ÜNİTE – Hac, Umre ve Kurban",
               "hasUnitOzet": true,
-              "hasFlowContent": false,
+              "hasFlowContent": true,
               "topics": [
                 {
                   "id": "b29XqfvRKbGbI48yJakx",
                   "title": "1. Hac ve Umre İbadeti",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
+                  "hasFlowContent": true,
                   "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
@@ -1237,7 +1237,7 @@
                   "id": "tfdq4MGadvyLdgT27HsE",
                   "title": "2. Kurban İbadeti",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
+                  "hasFlowContent": true,
                   "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
@@ -1245,7 +1245,7 @@
                   "id": "I3ZFxasRGAZWfmoTycgV",
                   "title": "3. Hac ve Kurban İbadetinin Kültürümüze Yansımaları",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
+                  "hasFlowContent": true,
                   "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
@@ -1253,7 +1253,7 @@
                   "id": "Q2BIK7mN3PahJdoQFqBN",
                   "title": "4. Bir Sure Öğreniyorum: Kâfirun Suresi",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
+                  "hasFlowContent": true,
                   "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
@@ -1263,13 +1263,13 @@
               "id": "NN6upwwAcroXSE3180oi",
               "title": "3.ÜNİTE – İslam Düşüncesinde Yorumlar",
               "hasUnitOzet": true,
-              "hasFlowContent": false,
+              "hasFlowContent": true,
               "topics": [
                 {
                   "id": "hIRNKNunmkpRsARt5vKn",
                   "title": "1. Din Anlayışındaki Yorum Farklılıkları",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
+                  "hasFlowContent": true,
                   "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
@@ -1277,7 +1277,7 @@
                   "id": "Nmp2t05Kz9AZGyXbPHEz",
                   "title": "2. İslam Düşüncesinde Yorum Biçimleri",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
+                  "hasFlowContent": true,
                   "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
@@ -1285,7 +1285,7 @@
                   "id": "XHHdPhqEtTPYJl4LLYT7",
                   "title": "3. Kültürümüzdeki Tasavvufi Yorumlar",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
+                  "hasFlowContent": true,
                   "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
@@ -1293,7 +1293,7 @@
                   "id": "45gxgOzjeXXR44ybKQs0",
                   "title": "4. Alevilik Bektaşilik ile İlgili Temel Kavramlar ve Cem Erkânları",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
+                  "hasFlowContent": true,
                   "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
@@ -1303,13 +1303,13 @@
               "id": "h34zWZN25yUpfm2Yn00m",
               "title": "4.ÜNİTE – Peygamber Olarak Hz. Muhammed",
               "hasUnitOzet": true,
-              "hasFlowContent": false,
+              "hasFlowContent": true,
               "topics": [
                 {
                   "id": "a3Al2xNAH5KDsMYtStoc",
                   "title": "1. Hz. Muhammed'in (SAV) Daveti: Mekke Dönemi",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
+                  "hasFlowContent": true,
                   "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
@@ -1317,7 +1317,7 @@
                   "id": "jt7HpBjLnecvpayJcFFg",
                   "title": "2. Hicret",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
+                  "hasFlowContent": true,
                   "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
@@ -1325,7 +1325,7 @@
                   "id": "YyaIXPyhPo490tIuDuZV",
                   "title": "3. Hz. Muhammed'in (SAV) Daveti: Medine Dönemi",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
+                  "hasFlowContent": true,
                   "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
@@ -1333,7 +1333,7 @@
                   "id": "i4IhcjedUoFtZztOJN2w",
                   "title": "4. Bir Sure Öğreniyorum: Nasr Suresi",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
+                  "hasFlowContent": true,
                   "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
@@ -1343,13 +1343,13 @@
               "id": "sS8Fumha9zYJsUAZ3Q0t",
               "title": "5.ÜNİTE – Yaşayan Dünya Dinleri",
               "hasUnitOzet": true,
-              "hasFlowContent": false,
+              "hasFlowContent": true,
               "topics": [
                 {
                   "id": "xmEXMD4izureIHuy39Po",
                   "title": "1. Yahudilik",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
+                  "hasFlowContent": true,
                   "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
@@ -1357,7 +1357,7 @@
                   "id": "QluDWYzTwmYKfg6DLRSH",
                   "title": "2. Hristiyanlık",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
+                  "hasFlowContent": true,
                   "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
@@ -1365,7 +1365,7 @@
                   "id": "P33ICMp961m75AZNZgPv",
                   "title": "3. Hinduizm",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
+                  "hasFlowContent": true,
                   "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
@@ -1373,7 +1373,7 @@
                   "id": "Do1va1PRLNIZQCTImxmt",
                   "title": "4. Budizm",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
+                  "hasFlowContent": true,
                   "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
@@ -1727,8 +1727,8 @@
                   "id": "6d0INrzlzU8uzwQgrYTM",
                   "title": "2. Kur'an'ın Mesajını Anlıyorum",
                   "hasOzetContent": true,
-                  "hasFlowContent": true,
-                  "hasYazilacaklarContent": true,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
                   "isPublished": true
                 }
               ]
@@ -1743,24 +1743,24 @@
                   "id": "DfiS046CJeUxpxjkjnMH",
                   "title": "1. Okunacak Sure ve Ayetler",
                   "hasOzetContent": true,
-                  "hasFlowContent": true,
-                  "hasYazilacaklarContent": true,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
                   "isPublished": true
                 },
                 {
                   "id": "8XclbJO7kh9xMa9neqF6",
                   "title": "2. Tecvit Bilgisi",
                   "hasOzetContent": true,
-                  "hasFlowContent": true,
-                  "hasYazilacaklarContent": true,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
                   "isPublished": true
                 },
                 {
                   "id": "o35jyAnmlpnbctae84RV",
                   "title": "3. Ezberlenecek Dualar, Sureler ve Anlamları",
                   "hasOzetContent": true,
-                  "hasFlowContent": true,
-                  "hasYazilacaklarContent": true,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
                   "isPublished": true
                 }
               ]

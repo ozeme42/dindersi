@@ -1,0 +1,543 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Neden bazı camilerde teravih namazı veya abdest alırken farklı uygulamalar görüyoruz?",
+    "thoughtStarter": "Günlük hayattaki bu farklılıkların dinimizin ana kaynakları ve yorum biçimleriyle ilişkisini tartışalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "İslam düşüncesindeki yorum biçimlerini itikadi, fıkhi ve tasavvufi olarak kavrayabileceksiniz.",
+      "İtikadi ve fıkhi mezheplerin ortaya çıkış sebeplerini açıklayabileceksiniz.",
+      "Günümüzde varlığını sürdüren başlıca yorum biçimlerini ve öncülerimi yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Tasavvuf",
+        "definition": "İnsana kulluk bilinci kazandırmayı hedefleyen, nefis terbiyesini ve dinin manevi/ahlaki yönünü öne çıkaran yorum biçimi."
+      },
+      {
+        "concept": "Alevilik Bektaşilik",
+        "definition": "Hz. Ali ve Ehlibeyt sevgisini merkeze alan, Hacı Bektaş Veli'nin ilkeleriyle şekillenip Anadolu ve Balkanlar'da yayılan tasavvufi anlayış."
+      },
+      {
+        "concept": "Eşarilik",
+        "definition": "İnanç konularında vahyi ön plana çıkaran, iyi ve kötünün akılla değil ancak Allah'ın bildirmesiyle bilinebileceğini savunan itikadi ekol."
+      },
+      {
+        "concept": "Mevlevilik",
+        "definition": "Sevgi ve hoşgörüyü merkeze alıp musiki eşliğinde yapılan dönme ibadetini (zikri) barındıran manevi anlayış."
+      },
+      {
+        "concept": "Nakşibendilik",
+        "definition": "Kalbi kötü duygulardan temizlemeyi, sessiz zikri ve sünnete titizlikle uymayı esas alan tasavvufi yorum biçimi."
+      },
+      {
+        "concept": "Hanbelilik",
+        "definition": "Dini hükümler ortaya koyarken hadis ilmini ve rivayetleri temel esas olarak benimseyen fıkhi ekol."
+      },
+      {
+        "concept": "Sema",
+        "definition": "Musiki eşliğinde belirli bir düzen içerisinde dönerek Allah'ı anma ibadeti ve zikir biçimi."
+      },
+      {
+        "concept": "İtikat",
+        "definition": "Gönülden bağlanma, kesin karar verme ve samimi olarak inanma anlamına gelen, dinin inanç esaslarını kapsayan terim."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: İslam Düşüncesinde Yorum Biçimleri",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-3-2-islam-dusuncesinde-yorum-bicimleri.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "İslam düşüncesindeki yorumlar inanç, ibadet ve ahlak alanında ortaya çıkmıştır.",
+    "scrambledSentence": "düşüncesindeki ahlak alanında çıkmıştır. ve yorumlar inanç, ibadet İslam ortaya",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. İslam Düşüncesinde Yorum Biçimleri - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "İslam Düşüncesinde Yorum Biçimlerinin Ortaya Çıkışı"
+      },
+      {
+        "number": 2,
+        "title": "İtikadi Yorumlar ve Mezhepler"
+      },
+      {
+        "number": 3,
+        "title": "Fıkhi Yorumlar ve Mezhepler"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "İslam Düşüncesinde Yorum Biçimlerinin Ortaya Çıkışı",
+    "content": "<ul><li>Sözlükte mezhep <mark>gidilecek yol</mark> ve takip edilen yöntem anlamına gelir.</li><li>İslam düşüncesindeki yorumlar inanç, ibadet ve ahlak olmak üzere <mark>üç gruba</mark> ayrılır.</li><li>İnançla ilgili yorumlar itikadi, ibadetle ilgili olanlar ise <mark>fıkhi yorumlar</mark> olarak adlandırılır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-Nmp2t05Kz9AZGyXbPHEz-10-1",
+        "question": "İslam düşüncesindeki ibadetle ilgili yorumlar hangi adla anılır?",
+        "options": [
+          "İtikadi yorumlar",
+          "Tasavvufi yorumlar",
+          "Fıkhi yorumlar",
+          "Kelami yorumlar"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-Nmp2t05Kz9AZGyXbPHEz-10-2",
+        "question": "Aşağıdakilerden hangisi itikadi yorum biçimlerinden biridir?",
+        "options": [
+          "Hanefilik",
+          "Şafiilik",
+          "Hanbelilik",
+          "Eşarilik"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-Nmp2t05Kz9AZGyXbPHEz-10-3",
+        "question": "İmam-ı Azam lakabıyla tanınan büyük İslam âlimi kimdir?",
+        "options": [
+          "Ebu Hanife",
+          "İmam Şafii",
+          "İmam Malik",
+          "İmam Eşari"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "İtikadi Yorumlar ve Mezhepler",
+    "content": "<ul><li>İtikat, gönülden bağlanma ve <mark>samimi olarak inanma</mark> anlamına gelir.</li><li>İtikadi yorumların başlıcaları <mark>Eşarilik</mark> ve Matüridilik ekolleridir.</li><li>Matüridilik inanç esaslarının anlaşılmasında <mark>akla</mark> önemli bir yer verir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "İslam'ın inanç esaslarını daha iyi anlamak için yapılan yorumlara [1] yorumlar denir.\nİbadetlerin şartlarını ve nasıl yapılacağını açıklayan yorum biçimi ise [2] olarak adlandırılır.\nMüslümanların İslam'ı daha güzel yaşamasını amaçlayan ahlakla ilgili yorumlar [3] yorumlardır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "itikadi",
+        "hint": "İnançla ilgili olan"
+      },
+      {
+        "id": "2",
+        "targetWord": "fıkıh",
+        "hint": "İbadet ve hükümler ilmi"
+      },
+      {
+        "id": "3",
+        "targetWord": "tasavvufi",
+        "hint": "Ahlak ve maneviyatla ilgili olan"
+      }
+    ],
+    "distractors": [
+      "kelami",
+      "siyasi"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Fıkhi Yorumlar ve Mezhepler",
+    "content": "<ul><li>Fıkıh, hak ve sorumlulukları <mark>ayrıntılı biçimde</mark> ele alan ilimdir.</li><li>Yaygın fıkhi yorumlar Hanefilik, Şafiilik, <mark>Malikilik</mark> ve Hanbeliliktir.</li><li>Ebu Hanife fıkıh alanındaki yetkinliği sebebiyle <mark>İmam-ı Azam</mark> olarak anılır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-Nmp2t05Kz9AZGyXbPHEz-14-1",
+        "question": "Mezhep kelimesinin sözlük anlamı aşağıdakilerden hangisidir?",
+        "options": [
+          "İbadet şekli",
+          "Ahlaki kural",
+          "Gidilecek yol ve yöntem",
+          "Hadis kitabı"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-Nmp2t05Kz9AZGyXbPHEz-14-2",
+        "question": "Matüridilik mezhebinin kurucusu kimdir?",
+        "options": [
+          "Ebülhasan Eşari",
+          "Ebu Hanife",
+          "İmam Şafii",
+          "Ebu Mansur Matüridi"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-Nmp2t05Kz9AZGyXbPHEz-14-3",
+        "question": "Hangisi İslam'ın inanç esaslarından biri değildir?",
+        "options": [
+          "Zekat vermek",
+          "Allah'a iman",
+          "Meleklere iman",
+          "Ahiret gününe iman"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-Nmp2t05Kz9AZGyXbPHEz-14-4",
+        "question": "Ahmed bin Hanbel'in görüşlerini esas alan fıkhi ekol hangisidir?",
+        "options": [
+          "Hanefilik",
+          "Hanbelilik",
+          "Malikilik",
+          "Şafiilik"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-Nmp2t05Kz9AZGyXbPHEz-14-5",
+        "question": "İslam düşüncesinde ahlakla ilgili yorumlar neyi amaçlar?",
+        "options": [
+          "Sadece devlet yönetimini",
+          "Sadece ticaret kurallarını",
+          "İslam'ı daha güzel yaşamayı ve temsil etmeyi",
+          "Mimari eserler yapmayı"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Tasavvuf",
+        "definition": "İnsana kulluk bilinci kazandırmayı hedefleyen, nefis terbiyesini ve dinin manevi/ahlaki yönünü öne çıkaran yorum biçimi."
+      },
+      {
+        "term": "Alevilik Bektaşilik",
+        "definition": "Hz. Ali ve Ehlibeyt sevgisini merkeze alan, Hacı Bektaş Veli'nin ilkeleriyle şekillenip Anadolu ve Balkanlar'da yayılan tasavvufi anlayış."
+      },
+      {
+        "term": "Eşarilik",
+        "definition": "İnanç konularında vahyi ön plana çıkaran, iyi ve kötünün akılla değil ancak Allah'ın bildirmesiyle bilinebileceğini savunan itikadi ekol."
+      },
+      {
+        "term": "Mevlevilik",
+        "definition": "Sevgi ve hoşgörüyü merkeze alıp musiki eşliğinde yapılan dönme ibadetini (zikri) barındıran manevi anlayış."
+      },
+      {
+        "term": "Nakşibendilik",
+        "definition": "Kalbi kötü duygulardan temizlemeyi, sessiz zikri ve sünnete titizlikle uymayı esas alan tasavvufi yorum biçimi."
+      },
+      {
+        "term": "Hanbelilik",
+        "definition": "Dini hükümler ortaya koyarken hadis ilmini ve rivayetleri temel esas olarak benimseyen fıkhi ekol."
+      },
+      {
+        "term": "Sema",
+        "definition": "Musiki eşliğinde belirli bir düzen içerisinde dönerek Allah'ı anma ibadeti ve zikir biçimi."
+      },
+      {
+        "term": "İtikat",
+        "definition": "Gönülden bağlanma, kesin karar verme ve samimi olarak inanma anlamına gelen, dinin inanç esaslarını kapsayan terim."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tasavvuf\"",
+        "scrambledWord": "UATASVVF",
+        "correctAnswer": "Tasavvuf"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Alevilik Bektaşilik\"",
+        "scrambledWord": "LVLİİEKA AŞİKKEİLBT",
+        "correctAnswer": "Alevilik Bektaşilik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Eşarilik\"",
+        "scrambledWord": "EİİLAKRŞ",
+        "correctAnswer": "Eşarilik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mevlevilik\"",
+        "scrambledWord": "İVLKMLEEVİ",
+        "correctAnswer": "Mevlevilik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Nakşibendilik\"",
+        "scrambledWord": "EŞNLDNAİBKİKİ",
+        "correctAnswer": "Nakşibendilik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hanbelilik\"",
+        "scrambledWord": "KLLNAHBİEİ",
+        "correctAnswer": "Hanbelilik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sema\"",
+        "scrambledWord": "SMAE",
+        "correctAnswer": "Sema"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İtikat\"",
+        "scrambledWord": "TTKAİİ",
+        "correctAnswer": "İtikat"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. İslam Düşüncesinde Yorum Biçimleri - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Mezhep, dinin ayrıntılarına ilişkin konularda kendine özgü kurallarla oluşturulan görüşler toplamıdır.",
+      "İslam düşüncesindeki yorum biçimleri itikadi, fıkhi ve tasavvufi olmak üzere üç gruba ayrılır.",
+      "Eşarilik ve Matüridilik günümüzde de varlığını sürdüren başlıca itikadi yorumlardır.",
+      "Hanefilik, Şafiilik, Malikilik ve Hanbelilik yaygın olan fıkhi mezheplerdir.",
+      "Tasavvufi yorumlar nefis terbiyesini ve dinin manevi yönünü öne çıkarır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Tasavvuf",
+        "definition": "İnsana kulluk bilinci kazandırmayı hedefleyen, nefis terbiyesini ve dinin manevi/ahlaki yönünü öne çıkaran yorum biçimi."
+      },
+      {
+        "concept": "Alevilik Bektaşilik",
+        "definition": "Hz. Ali ve Ehlibeyt sevgisini merkeze alan, Hacı Bektaş Veli'nin ilkeleriyle şekillenip Anadolu ve Balkanlar'da yayılan tasavvufi anlayış."
+      },
+      {
+        "concept": "Eşarilik",
+        "definition": "İnanç konularında vahyi ön plana çıkaran, iyi ve kötünün akılla değil ancak Allah'ın bildirmesiyle bilinebileceğini savunan itikadi ekol."
+      },
+      {
+        "concept": "Mevlevilik",
+        "definition": "Sevgi ve hoşgörüyü merkeze alıp musiki eşliğinde yapılan dönme ibadetini (zikri) barındıran manevi anlayış."
+      },
+      {
+        "concept": "Nakşibendilik",
+        "definition": "Kalbi kötü duygulardan temizlemeyi, sessiz zikri ve sünnete titizlikle uymayı esas alan tasavvufi yorum biçimi."
+      },
+      {
+        "concept": "Hanbelilik",
+        "definition": "Dini hükümler ortaya koyarken hadis ilmini ve rivayetleri temel esas olarak benimseyen fıkhi ekol."
+      },
+      {
+        "concept": "Sema",
+        "definition": "Musiki eşliğinde belirli bir düzen içerisinde dönerek Allah'ı anma ibadeti ve zikir biçimi."
+      },
+      {
+        "concept": "İtikat",
+        "definition": "Gönülden bağlanma, kesin karar verme ve samimi olarak inanma anlamına gelen, dinin inanç esaslarını kapsayan terim."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 2. İslam Düşüncesinde Yorum Biçimleri Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "İslam düşüncesindeki yorum biçimlerinin grupları ve örnekleri:",
+    "categories": [
+      {
+        "name": "İtikadi Yorumlar",
+        "badge": "İnanç",
+        "color": "emerald",
+        "items": [
+          "Eşarilik",
+          "Matüridilik"
+        ]
+      },
+      {
+        "name": "Fıkhi Yorumlar",
+        "badge": "İbadet",
+        "color": "amber",
+        "items": [
+          "Hanefilik",
+          "Şafiilik",
+          "Malikilik"
+        ]
+      },
+      {
+        "name": "Tasavvufi Yorumlar",
+        "badge": "Ahlak",
+        "color": "indigo",
+        "items": [
+          "Mevlevilik",
+          "Nakşibendilik",
+          "Alevilik Bektaşilik"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Mezhep takip edilen yol anlamına gelir.",
+    "scrambledSentence": "Mezhep yol edilen takip anlamına gelir.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "İtikadi yorumlar inanç konularını ele alır.",
+    "scrambledSentence": "inanç alır. yorumlar İtikadi konularını ele",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Fıkhi yorumlar ibadetleri açıklamaktadır.",
+    "scrambledSentence": "Fıkhi açıklamaktadır. ibadetleri yorumlar",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "İslam düşüncesindeki yorum biçimleri itikadi, fıkhi ve tasavvufi olarak üçe ayrılır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Matüridilik inanç konularında sadece nakli esas alır ve aklı dışlar.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Ebu Hanife fıkıh alanındaki yetkinliği sebebiyle İmam-ı Azam olarak tanınmıştır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi fıkhi yorum biçimlerinden biri değildir?",
+    "options": [
+      "Hanefilik",
+      "Matüridilik",
+      "Şafiilik",
+      "Malikilik"
+    ],
+    "correctAnswer": "Matüridilik",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "İbadetlerin şartlarını ve nasıl yapılacağını açıklayan yorumlar hangi alana girer?",
+    "options": [
+      "İtikadi",
+      "Tasavvufi",
+      "Fıkhi",
+      "Kelami"
+    ],
+    "correctAnswer": "Fıkhi",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Medine halkının uygulamalarını fıkıh anlayışında öne çıkaran imam kimdir?",
+    "options": [
+      "Ebu Hanife",
+      "İmam Şafii",
+      "Ahmed bin Hanbel",
+      "Malik bin Enes"
+    ],
+    "correctAnswer": "Malik bin Enes",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "İslam'ın inanç esaslarını inceleyen yorumlara ___ yorumlar denir.",
+    "options": [
+      "itikadi",
+      "fıkhi",
+      "tasavvufi",
+      "siyasi"
+    ],
+    "correctAnswer": "itikadi",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "İbadetlerin nasıl yapılacağını açıklayan ilme ___ denir.",
+    "options": [
+      "itikat",
+      "fıkıh",
+      "kelam",
+      "tefsir"
+    ],
+    "correctAnswer": "fıkıh",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Ebu Hanife'nin görüşlerine dayanan fıkhi mezhep ___ olarak adlandırılır.",
+    "options": [
+      "Şafiilik",
+      "Malikilik",
+      "Hanefilik",
+      "Hanbelilik"
+    ],
+    "correctAnswer": "Hanefilik",
+    "isPublished": true
+  }
+]

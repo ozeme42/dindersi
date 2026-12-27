@@ -1,0 +1,544 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Milyonlarca Müslüman'ın aynı kıyafetleri giyip aynı yerde buluşması hangi duyguları güçlendirir?",
+    "thoughtStarter": "Dünyanın dört bir yanından gelen insanların Kâbe etrafında buluşmasının birlik ve kardeşlik üzerindeki etkisini düşünelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Hac ve umre ibadetlerinin anlamını ve önemini kavrayabileceksiniz.",
+      "Hac ibadetinin yapılışını ve temel aşamalarını açıklayabileceksiniz.",
+      "Hac ibadetiyle ilgili mekânları ve kavramları yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Hac",
+        "definition": "Maddi ve bedeni imkânı olan Müslümanların Zilhicce ayının belirli günlerinde ihrama girerek kutsal mekânları ziyaret edip ibadetleri yerine getirmesiyle yapılan farz ibadettir."
+      },
+      {
+        "concept": "Umre",
+        "definition": "Hac günleri dışında yılın herhangi bir vaktinde ihrama girilerek sadece kutsal mabedin etrafında dönülmesi ve belirlenen iki tepe arasında yürünmesiyle yapılan sünnet ibadettir."
+      },
+      {
+        "concept": "Kâbe",
+        "definition": "Mekke'de Mescid-i Haram'ın merkezinde yer alan, yeryüzünde Allah'a ibadet amacıyla yapılan ilk mabet ve Müslümanların namaz kılarken yöneldikleri kıbledir."
+      },
+      {
+        "concept": "Mikat",
+        "definition": "Kutsal beldeye ibadet amacıyla gidenlerin, belirlenen yasaklara ve örtülere bürünmek mecburiyetinde oldukları sınır noktalarıdır."
+      },
+      {
+        "concept": "Telbiye",
+        "definition": "Kutsal göreve niyetlenildiğinde 'Lebbeyk Allahümme lebbeyk...' sözleriyle başlayan ve Allah'ın davetine içtenlikle icabet edildiğini bildiren duadır."
+      },
+      {
+        "concept": "Tavaf",
+        "definition": "Kutsal mabedin çevresinde saat yönünün tersine doğru toplam yedi dönüş yapılarak icra edilen ibadettir."
+      },
+      {
+        "concept": "Hacerülesved",
+        "definition": "Kutsal mabedin güneydoğu köşesinde yer alan, cennetten geldiğine inanılan, dönüşlerin başlangıç ve bitiş noktasını gösteren parlak koyu renkli taştır."
+      },
+      {
+        "concept": "Zemzem",
+        "definition": "Hz. Hacer'in susuz kalan yavrusu için gösterdiği çaba neticesinde Allah'ın lütfuyla çölde kaynayan ve hacıların içtiği bereketli, kutsal sudur."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Hac ve Umre İbadeti",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-2-1-hac-ve-umre-ibadeti.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Hac ve umre ibadetleri Müslümanlar arasında birlik ve dayanışmayı güçlendirir.",
+    "scrambledSentence": "birlik ibadetleri Müslümanlar arasında Hac güçlendirir. ve umre ve dayanışmayı",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1. Hac ve Umre İbadeti - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Hac İbadetinin Anlamı ve Şartları"
+      },
+      {
+        "number": 2,
+        "title": "Hac ve Umre İle İlgili Temel Kavramlar"
+      },
+      {
+        "number": 3,
+        "title": "Hac Mekânları ve Görevleri"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Hac İbadetinin Anlamı ve Şartları",
+    "content": "<ul><li>Hac sözlükte gitmek, yönelmek ve ziyaret etmek anlamına gelir.</li><li>İslam'ın temel şartlarından biri olan <mark>hac</mark> hem mal hem bedenle yapılan farz bir ibadettir.</li><li>Haccın farz olması için Müslüman, akıllı, ergenlik çağına girmiş, hür ve ekonomik güce sahip olmalıdır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-b29XqfvRKbGbI48yJakx-10-1",
+        "question": "Aşağıdakilerden hangisi haccın yapılma zamanı ile ilgilidir?",
+        "options": [
+          "Zilhicce ayının belirli günleri",
+          "Ramazan ayı",
+          "Kandil geceleri",
+          "Cuma günleri"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-b29XqfvRKbGbI48yJakx-10-2",
+        "question": "Kâbe'nin etrafında saat yönünün tersine yedi tur dönmeye ne ad verilir?",
+        "options": [
+          "Say",
+          "Tavaf",
+          "Vakfe",
+          "Telbiye"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-b29XqfvRKbGbI48yJakx-10-3",
+        "question": "Aşağıdaki mekânların hangisinde Arafat dönüşü vakfe yapılır?",
+        "options": [
+          "Mina",
+          "Safa",
+          "Müzdelife",
+          "Mikat"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Hac ve Umre İle İlgili Temel Kavramlar",
+    "content": "<ul><li>İbadet amacıyla sınırlarda giyilen dikişsiz örtülere <mark>ihram</mark> denir.</li><li>Kâbe'nin etrafında yedi tur dönmeye <mark>tavaf</mark> adı verilir.</li><li>Safa ve Merve tepeleri arasında yapılan yürüyüşe <mark>say</mark> denir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Hac ibadeti, [1] imkânı olan Müslümanların yerine getirdiği farz bir ibadettir.\nİbadet sırasında giyilen iki parçadan oluşan dikişsiz örtüye [2] denir.\nKâbe'nin etrafında yapılan yedi dönüş işlemine ise [3] adı verilir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "maddi ve bedeni",
+        "hint": "Sahip olunması gereken güç türü"
+      },
+      {
+        "id": "2",
+        "targetWord": "ihram",
+        "hint": "Beyaz ve dikişsiz kıyafet"
+      },
+      {
+        "id": "3",
+        "targetWord": "tavaf",
+        "hint": "Kâbe etrafındaki dönüş"
+      }
+    ],
+    "distractors": [
+      "say",
+      "vakfe"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Hac Mekânları ve Görevleri",
+    "content": "<ul><li>Kurban Bayramı'ndan bir gün önce <mark>Arafat</mark>'ta vakfe yapılır.</li><li>Mina'da Kurban Bayramı günlerinde <mark>şeytan taşlama</mark> görevi yerine getirilir.</li><li>Hz. Hacer'in suyu aradığı yer olan <mark>Safa ve Merve</mark> tepeleri say ibadetinin mekânıdır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-b29XqfvRKbGbI48yJakx-14-1",
+        "question": "Hac ibadeti hangi ayda gerçekleştirilir?",
+        "options": [
+          "Zilhicce",
+          "Muharrem",
+          "Rebiülevvel",
+          "Şaban"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-b29XqfvRKbGbI48yJakx-14-2",
+        "question": "Safa ve Merve tepeleri arasındaki yürüyüşün adı nedir?",
+        "options": [
+          "Tavaf",
+          "Say",
+          "Vakfe",
+          "Telbiye"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-b29XqfvRKbGbI48yJakx-14-3",
+        "question": "Hangi ibadet yılın herhangi bir vaktinde yapılabilir?",
+        "options": [
+          "Hac",
+          "Kurban",
+          "Umre",
+          "Zekât"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-b29XqfvRKbGbI48yJakx-14-4",
+        "question": "Arafat'ta beklemeye ne denir?",
+        "options": [
+          "Tavaf",
+          "Say",
+          "Mikat",
+          "Vakfe"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-b29XqfvRKbGbI48yJakx-14-5",
+        "question": "Hz. Hacer ve Hz. İsmail'in su arayışıyla ortaya çıkan suyun adı nedir?",
+        "options": [
+          "Zemzem",
+          "Kevser",
+          "Abıhayat",
+          "Kutsal su"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Hac",
+        "definition": "Maddi ve bedeni imkânı olan Müslümanların Zilhicce ayının belirli günlerinde ihrama girerek kutsal mekânları ziyaret edip ibadetleri yerine getirmesiyle yapılan farz ibadettir."
+      },
+      {
+        "term": "Umre",
+        "definition": "Hac günleri dışında yılın herhangi bir vaktinde ihrama girilerek sadece kutsal mabedin etrafında dönülmesi ve belirlenen iki tepe arasında yürünmesiyle yapılan sünnet ibadettir."
+      },
+      {
+        "term": "Kâbe",
+        "definition": "Mekke'de Mescid-i Haram'ın merkezinde yer alan, yeryüzünde Allah'a ibadet amacıyla yapılan ilk mabet ve Müslümanların namaz kılarken yöneldikleri kıbledir."
+      },
+      {
+        "term": "Mikat",
+        "definition": "Kutsal beldeye ibadet amacıyla gidenlerin, belirlenen yasaklara ve örtülere bürünmek mecburiyetinde oldukları sınır noktalarıdır."
+      },
+      {
+        "term": "Telbiye",
+        "definition": "Kutsal göreve niyetlenildiğinde 'Lebbeyk Allahümme lebbeyk...' sözleriyle başlayan ve Allah'ın davetine içtenlikle icabet edildiğini bildiren duadır."
+      },
+      {
+        "term": "Tavaf",
+        "definition": "Kutsal mabedin çevresinde saat yönünün tersine doğru toplam yedi dönüş yapılarak icra edilen ibadettir."
+      },
+      {
+        "term": "Hacerülesved",
+        "definition": "Kutsal mabedin güneydoğu köşesinde yer alan, cennetten geldiğine inanılan, dönüşlerin başlangıç ve bitiş noktasını gösteren parlak koyu renkli taştır."
+      },
+      {
+        "term": "Zemzem",
+        "definition": "Hz. Hacer'in susuz kalan yavrusu için gösterdiği çaba neticesinde Allah'ın lütfuyla çölde kaynayan ve hacıların içtiği bereketli, kutsal sudur."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hac\"",
+        "scrambledWord": "ACH",
+        "correctAnswer": "Hac"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Umre\"",
+        "scrambledWord": "MEUR",
+        "correctAnswer": "Umre"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kâbe\"",
+        "scrambledWord": "BÂKE",
+        "correctAnswer": "Kâbe"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mikat\"",
+        "scrambledWord": "MİKTA",
+        "correctAnswer": "Mikat"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Telbiye\"",
+        "scrambledWord": "EYBİETL",
+        "correctAnswer": "Telbiye"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tavaf\"",
+        "scrambledWord": "VFTAA",
+        "correctAnswer": "Tavaf"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hacerülesved\"",
+        "scrambledWord": "ECÜDHVRESALE",
+        "correctAnswer": "Hacerülesved"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Zemzem\"",
+        "scrambledWord": "ZEEMZM",
+        "correctAnswer": "Zemzem"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1. Hac ve Umre İbadeti - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Hac, hem mal hem de bedenle yapılan farz bir ibadettir.",
+      "Umre, hac mevsimi dışında yapılan sünnet bir ibadettir.",
+      "İhram, hac veya umreye niyet edenlerin büründüğü kıyafettir.",
+      "Tavaf, Kâbe'nin etrafında yedi tur dönmektir.",
+      "Arafat'ta vakfe yapmak haccın en önemli rüknüdür."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Hac",
+        "definition": "Maddi ve bedeni imkânı olan Müslümanların Zilhicce ayının belirli günlerinde ihrama girerek kutsal mekânları ziyaret edip ibadetleri yerine getirmesiyle yapılan farz ibadettir."
+      },
+      {
+        "concept": "Umre",
+        "definition": "Hac günleri dışında yılın herhangi bir vaktinde ihrama girilerek sadece kutsal mabedin etrafında dönülmesi ve belirlenen iki tepe arasında yürünmesiyle yapılan sünnet ibadettir."
+      },
+      {
+        "concept": "Kâbe",
+        "definition": "Mekke'de Mescid-i Haram'ın merkezinde yer alan, yeryüzünde Allah'a ibadet amacıyla yapılan ilk mabet ve Müslümanların namaz kılarken yöneldikleri kıbledir."
+      },
+      {
+        "concept": "Mikat",
+        "definition": "Kutsal beldeye ibadet amacıyla gidenlerin, belirlenen yasaklara ve örtülere bürünmek mecburiyetinde oldukları sınır noktalarıdır."
+      },
+      {
+        "concept": "Telbiye",
+        "definition": "Kutsal göreve niyetlenildiğinde 'Lebbeyk Allahümme lebbeyk...' sözleriyle başlayan ve Allah'ın davetine içtenlikle icabet edildiğini bildiren duadır."
+      },
+      {
+        "concept": "Tavaf",
+        "definition": "Kutsal mabedin çevresinde saat yönünün tersine doğru toplam yedi dönüş yapılarak icra edilen ibadettir."
+      },
+      {
+        "concept": "Hacerülesved",
+        "definition": "Kutsal mabedin güneydoğu köşesinde yer alan, cennetten geldiğine inanılan, dönüşlerin başlangıç ve bitiş noktasını gösteren parlak koyu renkli taştır."
+      },
+      {
+        "concept": "Zemzem",
+        "definition": "Hz. Hacer'in susuz kalan yavrusu için gösterdiği çaba neticesinde Allah'ın lütfuyla çölde kaynayan ve hacıların içtiği bereketli, kutsal sudur."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1. Hac ve Umre İbadeti Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Hac ve umre ibadetine ait temel kavramlar ve mekânlar:",
+    "categories": [
+      {
+        "name": "Temel Kavramlar",
+        "badge": "Kavram",
+        "color": "emerald",
+        "items": [
+          "İhram",
+          "Telbiye",
+          "Tavaf"
+        ]
+      },
+      {
+        "name": "Kutsal Mekânlar",
+        "badge": "Mekân",
+        "color": "amber",
+        "items": [
+          "Kâbe",
+          "Arafat",
+          "Mina"
+        ]
+      },
+      {
+        "name": "İbadet Unsurları",
+        "badge": "Unsur",
+        "color": "indigo",
+        "items": [
+          "Say",
+          "Vakfe",
+          "Zemzem"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Hac imkânı olanlara farz kılınmıştır.",
+    "scrambledSentence": "olanlara kılınmıştır. imkânı Hac farz",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Tavaf Kâbe'nin etrafında yapılır.",
+    "scrambledSentence": "etrafında yapılır. Kâbe'nin Tavaf",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Arafat'ta vakfe yapılmaktadır.",
+    "scrambledSentence": "vakfe yapılmaktadır. Arafat'ta",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Hac hem mal hem bedenle yapılan bir ibadettir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Umre ibadeti sadece Kurban Bayramı'nda yapılır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Tavaf, Kâbe'nin etrafında yedi tur dönmektir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi haccın farzlarındandır?",
+    "options": [
+      "Müzdelife'de vakfe yapmak",
+      "Şeytan taşlamak",
+      "Kurban kesmek",
+      "Arafat'ta vakfe yapmak"
+    ],
+    "correctAnswer": "Arafat'ta vakfe yapmak",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Kâbe'nin güneydoğu köşesinde yer alan taşın adı nedir?",
+    "options": [
+      "Hacerülesved",
+      "Zemzem",
+      "Mikat",
+      "Telbiye"
+    ],
+    "correctAnswer": "Hacerülesved",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Safa ve Merve tepeleri arasında yapılan ibadet hangisidir?",
+    "options": [
+      "Tavaf",
+      "Say",
+      "Vakfe",
+      "Telbiye"
+    ],
+    "correctAnswer": "Say",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Hac imkânı olan Müslümanlara ___ bir ibadettir.",
+    "options": [
+      "sünnet",
+      "vacip",
+      "farz",
+      "müstehap"
+    ],
+    "correctAnswer": "farz",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Kâbe'nin etrafında yedi tur dönmeye ___ denir.",
+    "options": [
+      "say",
+      "vakfe",
+      "ihram",
+      "tavaf"
+    ],
+    "correctAnswer": "tavaf",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Hac ibadeti zilhicce ayının ___ günlerinde yapılır.",
+    "options": [
+      "belirli",
+      "rastgele",
+      "her",
+      "tek"
+    ],
+    "correctAnswer": "belirli",
+    "isPublished": true
+  }
+]

@@ -1,0 +1,544 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Hac ve kurban ibadetlerinin toplumumuzdaki sevgi ve dayanışma bağlarını nasıl güçlendirdiğini hiç düşündünüz mü?",
+    "thoughtStarter": "Çevrenizde hacdan gelen komşuların karşılanışını veya Kurban Bayramı'nda yaşanan yardımlaşmaları hatırlayarak düşüncelerinizi paylaşın.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Hac ve kurban ibadetlerinin kültürümüze yansımalarını kavrayabileceksiniz.",
+      "Kültürümüzde yer eden dini gelenekleri ve bayramlaşma adetlerini açıklayabileceksiniz.",
+      "Çeşitli kurban türlerinin toplumsal yardımlaşma ve dayanışmaya etkilerini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Adak Kurbanı",
+        "definition": "Gerçekleşmesi istenen bir şarta bağlanan, kesilmesi vacip olan ve etinden sahibinin yiyemediği kurban türü."
+      },
+      {
+        "concept": "Akika Kurbanı",
+        "definition": "Yeni doğan çocuk için Allah'a teşekkür mahiyetinde kesilen ve hükmü sünnet olan ibadet."
+      },
+      {
+        "concept": "Teşrik Tekbiri",
+        "definition": "Kurban Bayramı'nın arife günü sabahından dördüncü günü ikindisine kadar farz namazların ardından okunan dinî zikir ve övgü sözleri."
+      },
+      {
+        "concept": "Şükür Kurbanı",
+        "definition": "Kulun ulaştığı bir nimet veya sevinçli olay sebebiyle Allah'a teşekkür niyetiyle kestiği müstehap ibadet."
+      },
+      {
+        "concept": "Arife Çiçeği",
+        "definition": "Bazı yörelerde bayramlıklarını arife gününde giyen çocuklara verilen sevimli ad."
+      },
+      {
+        "concept": "Hacı Kapısı",
+        "definition": "Hac yolculuğuna çıkan kişinin evinin dış kapısının dini motiflerle boyanması geleneği."
+      },
+      {
+        "concept": "Zemzem ve Hurma",
+        "definition": "Hacdan dönenlerin misafirlerine ikram ettikleri kutsal yolculuk ikramlıkları."
+      },
+      {
+        "concept": "Bayramlaşma",
+        "definition": "Dini bayramlarda akraba, komşu ve büyüklerin ziyaret edilerek sevinçlerin paylaşıldığı gelenek."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "topicId": "I3ZFxasRGAZWfmoTycgV",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Hac ve Kurban İbadetinin Kültürümüze Yansımaları",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-2-3-hac-ve-kurban-ibadetinin-kulturumuze.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Hac ve kurban ibadetleri toplumumuzda derin izler bırakan köklü gelenekler oluşturur.",
+    "scrambledSentence": "köklü bırakan oluşturur. gelenekler Hac ibadetleri kurban derin izler ve toplumumuzda",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3. Hac ve Kurban İbadetinin Kültürümüze Yansımaları - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Hac İbadetinin Kültürümüze Yansımaları"
+      },
+      {
+        "number": 2,
+        "title": "Kurban Bayramı ve Kültürel Gelenekler"
+      },
+      {
+        "number": 3,
+        "title": "Kurban Çeşitleri ve Paylaşım Kültürü"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Hac İbadetinin Kültürümüze Yansımaları",
+    "content": "<ul><li>Hacca gidecek adaylar komşu ve akrabalardan helallik alarak maddi ve manevi hazırlanır, dualarla <mark>uğurlama</mark> geleneği yaşatılır.</li><li>Hacdan dönenler sevinçle karşılanır, misafirlere <mark>zemzem ve hurma</mark> ikram edilerek tebrikleri kabul ederler.</li><li>Bazı yörelerde hacı adaylarının evlerinin kapısı boyanarak <mark>hacı kapısı</mark> geleneği sürdürülür.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-I3ZFxasRGAZWfmoTycgV-10-1",
+        "question": "Hacdan dönenlerin misafirlerine ikram ettiği geleneksel içecek ve yiyecek nedir?",
+        "options": [
+          "Zemzem ve hurma",
+          "Çay ve simit",
+          "Şerbet ve lokum",
+          "Kahve ve kuruyemiş"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-I3ZFxasRGAZWfmoTycgV-10-2",
+        "question": "Kurban Bayramı'nda arife günü sabahından dördüncü gün ikindisine kadar okunan zikrin adı nedir?",
+        "options": [
+          "İstiğfar duası",
+          "Teşrik tekbiri",
+          "Salavat-ı şerife",
+          "Kunut duaları"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-I3ZFxasRGAZWfmoTycgV-10-3",
+        "question": "Yeni doğan çocuk için Allah'a teşekkür mahiyetinde kesilen kurban çeşidi hangisidir?",
+        "options": [
+          "Adak kurbanı",
+          "Şükür kurbanı",
+          "Akika kurbanı",
+          "Vacip kurban"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Kurban Bayramı ve Kültürel Gelenekler",
+    "content": "<ul><li>Arife günü sabahından başlayarak bayramın dördüncü günü ikindisine kadar <mark>teşrik tekbiri</mark> getirilir.</li><li>Bayram sabahı erkenden camilerde bir araya gelinerek <mark>bayram namazı</mark> kılınır ve topluca kucaklaşılır.</li><li>Çocuklara bayramlık elbiseler alınır, şeker, balon ve harçlıklar verilerek <mark>çocukların sevinci</mark> artırılır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Hac ibadeti, dünyanın dört bir yanından gelen Müslümanların birlik ve beraberlik içinde [1] buluştuğu kutsal bir yolculuktur.\nKurban Bayramı'nda ise arife gününden itibaren [2] getirilerek bayramın manevi atmosferi yaşatılır.\nKesilen kurban etlerinin komşularla ve ihtiyaç sahipleriyle paylaşılması kültürümüzdeki [3] duygusunu güçlendirir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "aynı zaman ve mekânda",
+        "hint": "Zaman ve mekan birliği"
+      },
+      {
+        "id": "2",
+        "targetWord": "teşrik tekbiri",
+        "hint": "Bayram günlerinde okunan zikir"
+      },
+      {
+        "id": "3",
+        "targetWord": "yardımlaşma",
+        "hint": "Dayanışma ve cömertlik"
+      }
+    ],
+    "distractors": [
+      "hacı kapısı",
+      "arife çiçeği"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Kurban Çeşitleri ve Paylaşım Kültürü",
+    "content": "<ul><li>Kurban Bayramı kesilen kurbanların yanı sıra <mark>akika, adak ve şükür kurbanları</mark> da ibadet amaçlı kesilir.</li><li>Kurban etlerinin ihtiyaç sahipleriyle paylaşılması toplumda <mark>yardımseverliği ve cömertliği</mark> yaygınlaştırır.</li><li>Asker uğurlamaları ve düğün merasimlerinde de kurban kesilerek <mark>toplumsal dayanışma</mark> canlı tutulur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-I3ZFxasRGAZWfmoTycgV-14-1",
+        "question": "Aşağıdakilerden hangisi hac ibadetinin kültürümüze yansımalarından biri değildir?",
+        "options": [
+          "Bayramda futbol turnuvası düzenlemek",
+          "Hacı adaylarının dualarla uğurlanması",
+          "Hacdan dönenlere zemzem ikram edilmesi",
+          "Hacı kapısı geleneğinin yaşatılması"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-I3ZFxasRGAZWfmoTycgV-14-2",
+        "question": "Gerçekleşmesi istenen bir şarta bağlanan ve etinden sahibinin yiyemediği kurban türü hangisidir?",
+        "options": [
+          "Akika kurbanı",
+          "Adak kurbanı",
+          "Şükür kurbanı",
+          "Kurban bayramı kurbanı"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-I3ZFxasRGAZWfmoTycgV-14-3",
+        "question": "Bazı yörelerde bayramlıklarını arife gününde giyen çocuklara ne ad verilir?",
+        "options": [
+          "Bayram meleği",
+          "Neşeli çocuk",
+          "Arife çiçeği",
+          "Mutlu minik"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-I3ZFxasRGAZWfmoTycgV-14-4",
+        "question": "Kurban ibadetinin toplumumuzda yaygınlaştırdığı en temel ahlaki değerler hangileridir?",
+        "options": [
+          "Hırs ve kıskançlık",
+          "Yalnızlık ve bencillik",
+          "Küsme ve darılma",
+          "Yardımseverlik ve cömertlik"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-I3ZFxasRGAZWfmoTycgV-14-5",
+        "question": "Hac yolculuğuna çıkacak kişilerin evlerinin dış kapısının dini motiflerle süslenmesi geleneğine ne denir?",
+        "options": [
+          "Hacı kapısı",
+          "Ziyaret kapısı",
+          "Kutsal kapı",
+          "Bayram kapısı"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Adak Kurbanı",
+        "definition": "Gerçekleşmesi istenen bir şarta bağlanan, kesilmesi vacip olan ve etinden sahibinin yiyemediği kurban türü."
+      },
+      {
+        "term": "Akika Kurbanı",
+        "definition": "Yeni doğan çocuk için Allah'a teşekkür mahiyetinde kesilen ve hükmü sünnet olan ibadet."
+      },
+      {
+        "term": "Teşrik Tekbiri",
+        "definition": "Kurban Bayramı'nın arife günü sabahından dördüncü günü ikindisine kadar farz namazların ardından okunan dinî zikir ve övgü sözleri."
+      },
+      {
+        "term": "Şükür Kurbanı",
+        "definition": "Kulun ulaştığı bir nimet veya sevinçli olay sebebiyle Allah'a teşekkür niyetiyle kestiği müstehap ibadet."
+      },
+      {
+        "term": "Arife Çiçeği",
+        "definition": "Bazı yörelerde bayramlıklarını arife gününde giyen çocuklara verilen sevimli ad."
+      },
+      {
+        "term": "Hacı Kapısı",
+        "definition": "Hac yolculuğuna çıkan kişinin evinin dış kapısının dini motiflerle boyanması geleneği."
+      },
+      {
+        "term": "Zemzem ve Hurma",
+        "definition": "Hacdan dönenlerin misafirlerine ikram ettikleri kutsal yolculuk ikramlıkları."
+      },
+      {
+        "term": "Bayramlaşma",
+        "definition": "Dini bayramlarda akraba, komşu ve büyüklerin ziyaret edilerek sevinçlerin paylaşıldığı gelenek."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Adak Kurbanı\"",
+        "scrambledWord": "AAKD IRABNUK",
+        "correctAnswer": "Adak Kurbanı"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Akika Kurbanı\"",
+        "scrambledWord": "AAİKK UIRKBAN",
+        "correctAnswer": "Akika Kurbanı"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Teşrik Tekbiri\"",
+        "scrambledWord": "TŞKEİR KİİRTEB",
+        "correctAnswer": "Teşrik Tekbiri"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şükür Kurbanı\"",
+        "scrambledWord": "KÜŞRÜ IKBNRAU",
+        "correctAnswer": "Şükür Kurbanı"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Arife Çiçeği\"",
+        "scrambledWord": "REİAF İEİĞÇÇ",
+        "correctAnswer": "Arife Çiçeği"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hacı Kapısı\"",
+        "scrambledWord": "AIHC PIKISA",
+        "correctAnswer": "Hacı Kapısı"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Zemzem ve Hurma\"",
+        "scrambledWord": "EMZEZM EV URAHM",
+        "correctAnswer": "Zemzem ve Hurma"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Bayramlaşma\"",
+        "scrambledWord": "BMAŞYAAAMRL",
+        "correctAnswer": "Bayramlaşma"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "3. Hac ve Kurban İbadetinin Kültürümüze Yansımaları - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Hac ve kurban ibadetleri toplumumuzda birlik, beraberlik ve dayanışma bilincini pekiştirir.",
+      "Hacca gidenler dualarla uğurlanır, dönüşte zemzem ve hurma ikramıyla sevinçle karşılanır.",
+      "Kurban Bayramı'nda arife gününden başlayarak teşrik tekbirleri getirilerek namazlar kılınır.",
+      "Bayramlarda büyükler ziyaret edilir, çocuklara harçlık ve hediyeler verilerek sevindirilir.",
+      "Akika, adak ve şükür kurbanları ibadet çeşitliliğini artırırken yardımlaşma kültürünü canlı tutar."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Adak Kurbanı",
+        "definition": "Gerçekleşmesi istenen bir şarta bağlanan, kesilmesi vacip olan ve etinden sahibinin yiyemediği kurban türü."
+      },
+      {
+        "concept": "Akika Kurbanı",
+        "definition": "Yeni doğan çocuk için Allah'a teşekkür mahiyetinde kesilen ve hükmü sünnet olan ibadet."
+      },
+      {
+        "concept": "Teşrik Tekbiri",
+        "definition": "Kurban Bayramı'nın arife günü sabahından dördüncü günü ikindisine kadar farz namazların ardından okunan dinî zikir ve övgü sözleri."
+      },
+      {
+        "concept": "Şükür Kurbanı",
+        "definition": "Kulun ulaştığı bir nimet veya sevinçli olay sebebiyle Allah'a teşekkür niyetiyle kestiği müstehap ibadet."
+      },
+      {
+        "concept": "Arife Çiçeği",
+        "definition": "Bazı yörelerde bayramlıklarını arife gününde giyen çocuklara verilen sevimli ad."
+      },
+      {
+        "concept": "Hacı Kapısı",
+        "definition": "Hac yolculuğuna çıkan kişinin evinin dış kapısının dini motiflerle boyanması geleneği."
+      },
+      {
+        "concept": "Zemzem ve Hurma",
+        "definition": "Hacdan dönenlerin misafirlerine ikram ettikleri kutsal yolculuk ikramlıkları."
+      },
+      {
+        "concept": "Bayramlaşma",
+        "definition": "Dini bayramlarda akraba, komşu ve büyüklerin ziyaret edilerek sevinçlerin paylaşıldığı gelenek."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 3. Hac and Kurban İbadetinin Kültürümüze Yansımaları Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Hac ve Kurban ibadetlerinin kültürel yansımalarının kategorize edilmiş özeti:",
+    "categories": [
+      {
+        "name": "Hac İbadeti Gelenekleri",
+        "badge": "Hac",
+        "color": "emerald",
+        "items": [
+          "Helallik alıp dualarla uğurlama",
+          "Zemzem ve hurma ikramı",
+          "Hacı kapısı boyama geleneği"
+        ]
+      },
+      {
+        "name": "Kurban Bayramı Gelenekleri",
+        "badge": "Kurban Bayramı",
+        "color": "amber",
+        "items": [
+          "Teşrik tekbirleri getirme",
+          "Bayram namazı ve tokalaşma",
+          "Arife çiçeği ve harçlık verme"
+        ]
+      },
+      {
+        "name": "Kurban Çeşitleri",
+        "badge": "Kurbanlar",
+        "color": "indigo",
+        "items": [
+          "Adak kurbanı",
+          "Akika kurbanı",
+          "Şükür kurbanı"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Hac ibadeti birlik ve beraberliği pekiştirir.",
+    "scrambledSentence": "birlik pekiştirir. Hac beraberliği ve ibadeti",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Kurban etleri ihtiyaç sahipleriyle paylaşılır.",
+    "scrambledSentence": "ihtiyaç etleri Kurban paylaşılır. sahipleriyle",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Bayramlarda büyükler ziyaret edilerek sevindirilir.",
+    "scrambledSentence": "sevindirilir. Bayramlarda büyükler ziyaret edilerek",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Hac yolculuğuna çıkan kişilerin evlerinin kapısı bazı yörelerde boyanarak süslenir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Adak kurbanının etinden adak sahibi ve ailesi rahatlıkla yiyebilir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Kurban Bayramı'nda arife gününden itibaren teşrik tekbirleri getirilmeye başlanır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi hac ibadetinin kültürümüzdeki yansımalarından biri olarak gösterilemez?",
+    "options": [
+      "Hacı kapısı geleneği",
+      "Zemzem ve hurma ikramı",
+      "Hacı adaylarının uğurlanması",
+      "Arife çiçeği giydirme"
+    ],
+    "correctAnswer": "Arife çiçeği giydirme",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Yeni doğan çocuk için şükür amacıyla kesilen sünnet kurbanın adı nedir?",
+    "options": [
+      "Akika kurbanı",
+      "Adak kurbanı",
+      "Şükür kurbanı",
+      "Bayram kurbanı"
+    ],
+    "correctAnswer": "Akika kurbanı",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Kurban Bayramı'nda farz namazların ardından getirilen zikrin adı nedir?",
+    "options": [
+      "Salavat",
+      "Teşrik tekbiri",
+      "Tövbe istiğfar",
+      "Kelime-i tevhid"
+    ],
+    "correctAnswer": "Teşrik tekbiri",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Hac yolculuğuna çıkanların evlerinin kapısının boyanması ___ geleneğini oluşturur.",
+    "options": [
+      "arife çiçeği",
+      "akika kurbanı",
+      "hacı kapısı",
+      "şükür kurbanı"
+    ],
+    "correctAnswer": "hacı kapısı",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Yeni doğan çocuk için kesilen sünnet kurbanına ___ denir.",
+    "options": [
+      "adak kurbanı",
+      "teşrik tekbiri",
+      "bayram namazı",
+      "akika kurbanı"
+    ],
+    "correctAnswer": "akika kurbanı",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Kurban Bayramı'nda namazların ardından okunan zikre ___ adı verilir.",
+    "options": [
+      "teşrik tekbiri",
+      "hacı kapısı",
+      "arife çiçeği",
+      "zemzem ikramı"
+    ],
+    "correctAnswer": "teşrik tekbiri",
+    "isPublished": true
+  }
+]

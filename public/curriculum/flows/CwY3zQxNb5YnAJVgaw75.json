@@ -1,21 +1,78 @@
 [
   {
-    "question": "Karanlıktan, kötülüklerden veya aklımıza gelen kötü düşüncelerden korktuğumuzda kendimizi güvende hissetmek için ne yaparız?",
     "type": "hookQuestion",
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
-    "isPublished": true,
     "tag": "Merak & Düşünce Sorusu",
-    "thoughtStarter": "Sizce bir insan sadece kendi gücüyle her türlü kötülükten korunabilir mi, yoksa Yüce Allah'a sığınmaya ihtiyaç duyar mı? Fikirlerinizi arkadaşlarınızla paylaşın."
+    "question": "Gün içinde korktuğunuzda veya endişelendiğinizde kendinizi güvende hissetmek için kime sığınırsınız?",
+    "thoughtStarter": "Yalnız hissettiğimizde veya tehlike sezdiğimizde başvurduğumuz manevi sığınakları konuşalım.",
+    "isPublished": true
   },
   {
+    "type": "objectiveList",
     "title": "🎯 Öğrenme Hedefleri",
-    "isPublished": true,
     "items": [
-      "Nâs suresinin anlamını ve temel mesajını doğru şekilde açıklayabileceksiniz.",
-      "Felak ve Nâs surelerine verilen 'Muavvizeteyn' isminin anlamını kavrayabileceksiniz.",
-      "Nâs suresini okunuşu ve anlamıyla günlük hayatınızda bir sığınma duası olarak uygulayabileceksiniz."
+      "Nâs suresinin anlamını ve ana temasını kavrayabileceksiniz.",
+      "Muavvizeteyn kavramını ve surelerin önemini açıklayabileceksiniz.",
+      "Surede geçen temel kavramları günlük hayatınızla ilişkilendirebileceksiniz."
     ],
-    "type": "objectiveList"
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Nâs Suresi",
+        "definition": "Adını 'insanlar' anlamına gelen kelimeden alan, Kur'an-ı Kerim'in son suresi ve koruyucu bir dua."
+      },
+      {
+        "concept": "Vesvese",
+        "definition": "İnsanı doğrudan, iyiden ve güzelden saptırmak için zihne verilen sinsi ve kötü telkin."
+      },
+      {
+        "concept": "Melik",
+        "definition": "Bütün kâinatın, mülkün ve yaratılmışların gerçek sahibi, yöneticisi ve tek hâkimi."
+      },
+      {
+        "concept": "Muavvizeteyn",
+        "definition": "Kötülüklerin şerrinden korunmak ve Allah'a sığınmak amacıyla birlikte okunan iki sureye verilen ortak isim."
+      },
+      {
+        "concept": "Dua",
+        "definition": "Kulların bütün isteklerini, sığınmalarını ve durumlarını samimiyetle Yüce Yaratıcı'ya iletmesi."
+      },
+      {
+        "concept": "İlah",
+        "definition": "Kendisine ibadet edilen, önünde tazimle eğilinilen ve kulluk edilmeye layık tek Yüce Varlık."
+      },
+      {
+        "concept": "Hannâs",
+        "definition": "Fırsat bulduğunda insanların kalplerine gizlice şüphe ve kötülük düşüren sinsi varlık."
+      },
+      {
+        "concept": "Sığınma",
+        "definition": "Görünür veya görünmez her türlü tehlike ve kötülükten korunmak için Allah'ın rahmetine ve himayesine yönelme."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "topicId": "CwY3zQxNb5YnAJVgaw75",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Bir Sure Öğreniyorum: Nâs Suresi",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-1-4-bir-sure-ogreniyorum-nas-suresi.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
   },
   {
     "title": "Video Anlatım",
@@ -23,280 +80,9 @@
     "type": "video"
   },
   {
-    "type": "conceptExplanation",
-    "items": [
-      {
-        "concept": "Gayb",
-        "definition": ""
-      },
-      {
-        "concept": "Şer",
-        "definition": ""
-      },
-      {
-        "definition": "",
-        "concept": "Melek"
-      },
-      {
-        "concept": "Ahiret",
-        "definition": ""
-      },
-      {
-        "definition": "",
-        "concept": "Melik"
-      },
-      {
-        "concept": "Hannâs",
-        "definition": ""
-      },
-      {
-        "concept": "İlah",
-        "definition": ""
-      },
-      {
-        "concept": "Kötülük",
-        "definition": ""
-      },
-      {
-        "concept": "Nâs Suresi",
-        "definition": ""
-      },
-      {
-        "concept": "Muavvizeteyn",
-        "definition": ""
-      },
-      {
-        "concept": "Sığınma",
-        "definition": ""
-      },
-      {
-        "definition": "",
-        "concept": "Dua"
-      },
-      {
-        "concept": "Vesvese",
-        "definition": ""
-      },
-      {
-        "concept": "Rab",
-        "definition": ""
-      }
-    ],
-    "title": "Anahtar Kavramlar"
-  },
-  {
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "isPublished": true,
-    "type": "activityLink",
-    "title": "🎮 Kelime Avı Etkinliği",
-    "activityLabel": "Kelime Avı",
-    "topicId": "CwY3zQxNb5YnAJVgaw75",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "activityType": "/oyunlar/kelime-avi/oyun"
-  },
-  {
     "pdfUrl": "https://drive.google.com/file/d/1N6nbOKjyrUEh4FZxA97cT0yZi7KzAWm4/view?usp=drive_link",
     "type": "pdfSlide",
     "title": "PDF / Sunu Slaytı"
-  },
-  {
-    "description": "Nâs suresi, insanı görünen ve görünmeyen kötülüklerden koruyan, Allah'a sığınmayı öğreten duaların başında gelir.",
-    "type": "categoryTable",
-    "categories": [
-      {
-        "items": [
-          "Adını içinde geçen ve 'insanlar' anlamına gelen 'Nâs' kelimesinden alır.",
-          "Felak suresi ile birlikte koruyucu dua anlamında 'Muavvizeteyn' olarak adlandırılır.",
-          "Kur'an-ı Kerim'in son suresidir ve namazlarda sıklıkla okunur."
-        ],
-        "name": "Surenin Tanımı ve İsimleri",
-        "badge": "Temel Bilgi",
-        "color": "emerald"
-      },
-      {
-        "items": [
-          "İnsanların Rabb'ine, Melik'ine (hükümdarına) ve İlah'ına sığınılacağını bildirir.",
-          "İnsanın kalbine kötü düşünceler (vesvese) fısıldayan sinsi varlıkların şerrinden korur.",
-          "İnsanlardan ve cinlerden gelebilecek her türlü kötülüğe karşı Allah'a sığınmayı öğretir."
-        ],
-        "badge": "Sığınma ve Korunma",
-        "color": "amber",
-        "name": "Surenin İçeriği ve Ana Mesajı"
-      },
-      {
-        "badge": "Sünnet ve İbadet",
-        "color": "indigo",
-        "name": "Peygamberimizin Tavsiyeleri",
-        "items": [
-          "Hz. Muhammed (sav) her gece yatmadan önce Felak ve Nâs surelerini okumuştur.",
-          "Beş vakit namazdan sonra bu surelerin okunmasını öğütlemiştir.",
-          "Allah'a sığınmak için okunacak en faziletli dualardan biri olduğunu belirtmiştir."
-        ]
-      }
-    ],
-    "tableTitle": "Nâs Suresi'nin Temel Özellikleri, İçeriği ve Peygamberimizin Sünnetindeki Yeri",
-    "title": "📊 Nâs Suresi ve Muavvizeteyn Kavram Haritası",
-    "isPublished": true
-  },
-  {
-    "items": [
-      {
-        "number": 1,
-        "title": "Nâs Suresi'nin Tanımı ve Muavvizeteyn"
-      },
-      {
-        "number": 2,
-        "title": "Nâs Suresi'nin İçeriği ve Ana Mesajı"
-      },
-      {
-        "title": "Peygamberimizin Nâs Suresi İle İlgili Tavsiyeleri",
-        "number": 3
-      }
-    ],
-    "isPublished": true,
-    "type": "topicOutline",
-    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
-    "title": "4. Bir Sure Öğreniyorum: Nâs Suresi - Konu Başlıkları"
-  },
-  {
-    "type": "content",
-    "content": "<ul><li>Nâs kelimesi 'insanlar' anlamına gelir ve sure adını bu kelimeden alır.</li><li>Felak ve Nâs surelerine birlikte sığınma duaları anlamında 'Muavvizeteyn' denir.</li><li>Kur'an-ı Kerim'in son suresi olup namazlarda ve günlük hayatta sıkça okunan koruyucu bir duadır.</li></ul>",
-    "title": "Nâs Suresi'nin Tanımı ve Muavvizeteyn",
-    "isPublished": true
-  },
-  {
-    "type": "content",
-    "title": "Nâs Suresi'nin İçeriği ve Ana Mesajı",
-    "isPublished": true,
-    "content": "<ul><li>Sure, kalplere vesvese ve kötü düşünceler fısıldayanların şerrinden Allah'a sığınmayı öğretir.</li><li>İnsanların Rabb'i, hükümdarı (Melik) ve İlah'ı olan Yüce Allah'ın tek koruyucu olduğu vurgulanır.</li><li>Kötü alışkanlıklar ve düşünceler davranışa dönüşmeden önce dua ile önlem alınması öğütlenir.</li></ul>"
-  },
-  {
-    "type": "content",
-    "content": "<ul><li>Peygamberimiz Hz. Muhammed (sav) her gece uyumadan önce Nâs ve Felak surelerini okumuştur.</li><li>Her namazın ardından bu sureleri okuyarak Allah'a sığınmamızı tavsiye etmiştir.</li><li>İnsanı her türlü kötülükten koruyan en faziletli dualar arasında olduğunu bildirmiştir.</li></ul>",
-    "title": "Peygamberimizin Nâs Suresi İle İlgili Tavsiyeleri",
-    "isPublished": true
-  },
-  {
-    "cards": [
-      {
-        "definition": "Adını 'insanlar' anlamına gelen kelimeden alan, Kur'an-ı Kerim'in son suresi ve koruyucu bir dua.",
-        "term": "Nâs Suresi"
-      },
-      {
-        "term": "Vesvese",
-        "definition": "İnsanı doğrudan, iyiden ve güzelden saptırmak için zihne verilen sinsi ve kötü telkin."
-      },
-      {
-        "definition": "Bütün kâinatın, mülkün ve yaratılmışların gerçek sahibi, yöneticisi ve tek hâkimi.",
-        "term": "Melik"
-      },
-      {
-        "definition": "Kötülüklerin şerrinden korunmak ve Allah'a sığınmak amacıyla birlikte okunan iki sureye verilen ortak isim.",
-        "term": "Muavvizeteyn"
-      },
-      {
-        "definition": "Kulların bütün isteklerini, sığınmalarını ve durumlarını samimiyetle Yüce Yaratıcı'ya iletmesi.",
-        "term": "Dua"
-      },
-      {
-        "definition": "Kendisine ibadet edilen, önünde tazimle eğilinilen ve kulluk edilmeye layık tek Yüce Varlık.",
-        "term": "İlah"
-      },
-      {
-        "definition": "Fırsat bulduğunda insanların kalplerine gizlice şüphe ve kötülük düşüren sinsi varlık.",
-        "term": "Hannâs"
-      },
-      {
-        "term": "Sığınma",
-        "definition": "Görünür veya görünmez her türlü tehlike ve kötülükten korunmak için Allah'ın rahmetine ve himayesine yönelme."
-      },
-      {
-        "definition": "İnsana, topluma veya çevreye zarar veren, dinen ve ahlaken olumsuz kabul edilen her türlü durum.",
-        "term": "Şer"
-      },
-      {
-        "term": "Rab",
-        "definition": "Yaratıklarını besleyip büyüten, erdiren, terbiye eden ve kurallar koyan Yüce Yaratıcı."
-      }
-    ],
-    "type": "flashcard",
-    "title": "Bilgi Kartları"
-  },
-  {
-    "title": "Anagram Kartları",
-    "cards": [
-      {
-        "correctAnswer": "GAYB",
-        "scrambledWord": "YGAB",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gayb\""
-      },
-      {
-        "scrambledWord": "EŞR",
-        "correctAnswer": "ŞER",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şer\""
-      },
-      {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Melek\"",
-        "correctAnswer": "MELEK",
-        "scrambledWord": "EMKLE"
-      },
-      {
-        "scrambledWord": "ETHAİR",
-        "correctAnswer": "AHİRET",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ahiret\""
-      },
-      {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Melik\"",
-        "scrambledWord": "LİMKE",
-        "correctAnswer": "MELİK"
-      },
-      {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hannâs\"",
-        "correctAnswer": "HANNÂS",
-        "scrambledWord": "ANSHNÂ"
-      },
-      {
-        "scrambledWord": "HİLA",
-        "correctAnswer": "İLAH",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İlah\""
-      },
-      {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kötülük\"",
-        "correctAnswer": "KÖTÜLÜK",
-        "scrambledWord": "KÜTÖKLÜ"
-      },
-      {
-        "scrambledWord": "SÂN ERSİUS",
-        "correctAnswer": "NÂS SURESİ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Nâs Suresi\""
-      },
-      {
-        "scrambledWord": "YEUVZİVMTAEN",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Muavvizeteyn\"",
-        "correctAnswer": "MUAVVİZETEYN"
-      },
-      {
-        "scrambledWord": "IAIMSNĞ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sığınma\"",
-        "correctAnswer": "SIĞINMA"
-      },
-      {
-        "correctAnswer": "DUA",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dua\"",
-        "scrambledWord": "ADU"
-      },
-      {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vesvese\"",
-        "scrambledWord": "VEVESES",
-        "correctAnswer": "VESVESE"
-      },
-      {
-        "correctAnswer": "RAB",
-        "scrambledWord": "ABR",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rab\""
-      }
-    ],
-    "type": "anagramFlashcard"
   },
   {
     "type": "visual",
@@ -304,111 +90,470 @@
     "title": "Görsel İnceleme"
   },
   {
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
-    "isPublished": true,
-    "type": "trueFalseList",
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Nâs suresi, insanları kötülüklerden koruyan ve Allah'a sığınmayı öğreten bir suredir.",
+    "scrambledSentence": "suresi, Allah'a ve bir suredir. insanları sığınmayı öğreten koruyan Nâs kötülüklerden",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "4. Bir Sure Öğreniyorum: Nâs Suresi - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Nâs Suresinin Anlamı ve Özellikleri"
+      },
+      {
+        "number": 2,
+        "title": "Nâs Suresinde Gececek Temel Sıfatlar"
+      },
+      {
+        "number": 3,
+        "title": "Kötülüklerden Korunma ve Vesvese"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Nâs Suresinin Anlamı ve Özellikleri",
+    "content": "<ul><li><mark>Nâs Suresi</mark> Kur'an-ı Kerim'in son suresidir ve adını 'insanlar' anlamına gelen nâs kelimesinden alır.</li><li>Felak suresiyle birlikte <mark>Muavvizeteyn</mark> olarak adlandırılır ve korunma amaçlı okunur.</li><li>Hz. Muhammed (sav) her gün yatmadan önce bu sureleri okuyarak <mark>Sığınma</mark> gerçekleştirmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
     "questions": [
       {
-        "isTrue": true,
-        "statement": "Nâs suresi insanları vesvese veren şeytanın şerrinden Allah'a sığınmaya yöneltir."
+        "id": "gen-q-CwY3zQxNb5YnAJVgaw75-10-1",
+        "question": "Nâs suresi Kur'an-ı Kerim'in kaçıncı ve son suresidir?",
+        "options": [
+          "İlk suresidir",
+          "Ortasındaki suresidir",
+          "En uzun suresidir",
+          "Son suresidir"
+        ],
+        "correctAnswerIndex": 3
       },
       {
-        "isTrue": false,
-        "statement": "Nâs suresi Kur'an-ı Kerim'in en uzun suresidir."
+        "id": "gen-q-CwY3zQxNb5YnAJVgaw75-10-2",
+        "question": "Felak ve Nâs surelerine birlikte ne ad verilir?",
+        "options": [
+          "Muavvizeteyn",
+          "Amme",
+          "Yasin",
+          "Ayetel Kürsi"
+        ],
+        "correctAnswerIndex": 0
       },
       {
-        "isTrue": true,
-        "statement": "Hz. Muhammed (sav) her gün yatmadan önce Felak ve Nâs surelerini okumuştur."
-      },
-      {
-        "statement": "Muavvizeteyn sadece Felak suresine verilen isimdir.",
-        "isTrue": false
+        "id": "gen-q-CwY3zQxNb5YnAJVgaw75-10-3",
+        "question": "Nâs kelimesi Türkçe'de ne anlama gelmektedir?",
+        "options": [
+          "Melekler",
+          "İnsanlar",
+          "Kitaplar",
+          "Peygamberler"
+        ],
+        "correctAnswerIndex": 1
       }
     ]
   },
   {
-    "question": "Nâs suresinin adı nereden gelmektedir?",
-    "type": "mcq",
-    "options": [
-      "Surede geçen 'nâs' kelimesinden",
-      "Sureyi ilk okuyan sahabeden",
-      "Surede bahsedilen bir dağdan",
-      "İniş yerinin adından"
-    ],
-    "isPublished": true,
-    "correctAnswer": "Surede geçen 'nâs' kelimesinden",
-    "title": "❓ Kontrol Sorusu 1"
+    "type": "content",
+    "title": "Nâs Suresinde Gececek Temel Sıfatlar",
+    "content": "<ul><li>Surede Allah'ın insanların Rabbi, <mark>Melik</mark>'i ve İlah'ı olduğu vurgulanır.</li><li><mark>İlah</mark> sıfatı ile yalnızca Yüce Allah'a kulluk edileceği belirtilir.</li><li>Yaratılmışların gerçek sahibinin ve yöneticisinin Yalnızca Allah olduğu hatırlatılır.</li></ul>",
+    "isPublished": true
   },
   {
-    "options": [
-      "Muavvizeteyn",
-      "Ashab-ı Kehf",
-      "Kısa sureler",
-      "Sehiv suresi"
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Nâs suresi adını [1] kelimesinden alan koruyucu bir duadır.\nSurede insanları kötülüğe saptıran [2] veren sinsi varlıklardan Allah'a sığınılır.\nFelak ve Nâs sureleri birlikte [3] olarak isimlendirilmektedir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "nâs",
+        "hint": "İnsanlar anlamına gelir."
+      },
+      {
+        "id": "2",
+        "targetWord": "vesvese",
+        "hint": "Kötü ve sinsi telkin."
+      },
+      {
+        "id": "3",
+        "targetWord": "Muavvizeteyn",
+        "hint": "Koruyucu iki sureye verilen ortak ad."
+      }
     ],
-    "title": "❓ Kontrol Sorusu 2",
-    "type": "mcq",
-    "isPublished": true,
-    "question": "Felak ve Nâs surelerinin birlikte anıldığı ortak isim aşağıdakilerden hangisidir?",
-    "correctAnswer": "Muavvizeteyn"
+    "distractors": [
+      "hannâs",
+      "melik"
+    ]
   },
   {
-    "options": [
-      "Her namazdan sonra",
-      "Yalnızca Ramazan ayında",
-      "Sabah uyanınca sadece",
-      "Yemekten önce"
-    ],
-    "correctAnswer": "Her namazdan sonra",
-    "type": "mcq",
-    "title": "❓ Kontrol Sorusu 3",
-    "isPublished": true,
-    "question": "Hz. Muhammed (sav) Felak ve Nâs surelerini ne zaman okumayı tavsiye etmiştir?"
+    "type": "content",
+    "title": "Kötülüklerden Korunma ve Vesvese",
+    "content": "<ul><li>İnsanı kötülüğe yönelten zihinsel telkinlere <mark>Vesvese</mark> denir.</li><li>Fırsat buldukça kalbe şüphe düşüren sinsi varlığa <mark>Hannâs</mark> adı verilir.</li><li>Müslümanlar her türlü şerden kurtulmak için samimi bir şekilde <mark>Dua</mark> etmelidir.</li></ul>",
+    "isPublished": true
   },
   {
-    "options": [
-      "vesvesesine",
-      "yardımına",
-      "sevgisine",
-      "dostluğuna"
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-CwY3zQxNb5YnAJVgaw75-14-1",
+        "question": "Aşağıdakilerden hangisi Nâs suresinde geçen Allah'ın sıfatlarından biri değildir?",
+        "options": [
+          "Rab",
+          "Melik",
+          "İlah",
+          "Rezzak"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-CwY3zQxNb5YnAJVgaw75-14-2",
+        "question": "İnsanların kalbine sinsi bir şekilde şüphe ve kötülük düşüren varlığa ne denir?",
+        "options": [
+          "Hannâs",
+          "Vesvese",
+          "Dua",
+          "Muavvizeteyn"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-CwY3zQxNb5YnAJVgaw75-14-3",
+        "question": "Hz. Muhammed (sav) yatmadan önce hangi sureleri okuyarak Allah'a sığınmıştır?",
+        "options": [
+          "Fatiha ve İhlas",
+          "Felak ve Nâs",
+          "Nasr ve Tebnet",
+          "Kadir ve Asr"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-CwY3zQxNb5YnAJVgaw75-14-4",
+        "question": "Nâs suresinde sığınılması istenen şer sahibi varlıklar kimlerdir?",
+        "options": [
+          "Sadece melekler",
+          "Sadece hayvanlar",
+          "Cinler ve insanlar",
+          "Gök cisimleri"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-CwY3zQxNb5YnAJVgaw75-14-5",
+        "question": "Kulların bütün isteklerini Yüce Yaratıcı'ya iletmesine ne denir?",
+        "options": [
+          "Vesvese",
+          "Melik",
+          "İlah",
+          "Dua"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Nâs Suresi",
+        "definition": "Adını 'insanlar' anlamına gelen kelimeden alan, Kur'an-ı Kerim'in son suresi ve koruyucu bir dua."
+      },
+      {
+        "term": "Vesvese",
+        "definition": "İnsanı doğrudan, iyiden ve güzelden saptırmak için zihne verilen sinsi ve kötü telkin."
+      },
+      {
+        "term": "Melik",
+        "definition": "Bütün kâinatın, mülkün ve yaratılmışların gerçek sahibi, yöneticisi ve tek hâkimi."
+      },
+      {
+        "term": "Muavvizeteyn",
+        "definition": "Kötülüklerin şerrinden korunmak ve Allah'a sığınmak amacıyla birlikte okunan iki sureye verilen ortak isim."
+      },
+      {
+        "term": "Dua",
+        "definition": "Kulların bütün isteklerini, sığınmalarını ve durumlarını samimiyetle Yüce Yaratıcı'ya iletmesi."
+      },
+      {
+        "term": "İlah",
+        "definition": "Kendisine ibadet edilen, önünde tazimle eğilinilen ve kulluk edilmeye layık tek Yüce Varlık."
+      },
+      {
+        "term": "Hannâs",
+        "definition": "Fırsat bulduğunda insanların kalplerine gizlice şüphe ve kötülük düşüren sinsi varlık."
+      },
+      {
+        "term": "Sığınma",
+        "definition": "Görünür veya görünmez her türlü tehlike ve kötülükten korunmak için Allah'ın rahmetine ve himayesine yönelme."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Nâs Suresi\"",
+        "scrambledWord": "SÂN RİSESU",
+        "correctAnswer": "Nâs Suresi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vesvese\"",
+        "scrambledWord": "EEVSVSE",
+        "correctAnswer": "Vesvese"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Melik\"",
+        "scrambledWord": "MKLEİ",
+        "correctAnswer": "Melik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Muavvizeteyn\"",
+        "scrambledWord": "TAYİZEMNVEUV",
+        "correctAnswer": "Muavvizeteyn"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dua\"",
+        "scrambledWord": "UAD",
+        "correctAnswer": "Dua"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İlah\"",
+        "scrambledWord": "İAHL",
+        "correctAnswer": "İlah"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hannâs\"",
+        "scrambledWord": "ANÂSNH",
+        "correctAnswer": "Hannâs"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sığınma\"",
+        "scrambledWord": "MAĞSINI",
+        "correctAnswer": "Sığınma"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "4. Bir Sure Öğreniyorum: Nâs Suresi - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Nâs suresi Kur'an-ı Kerim'in son suresidir ve 'insanlar' anlamına gelir.",
+      "Felak ve Nâs surelerine birlikte Muavvizeteyn denir.",
+      "Surede cinlerin ve insanların şerrinden Allah'a sığınılması emredilir.",
+      "Vesvese veren sinsi varlığın adı Hannâs'tır.",
+      "Hz. Muhammed (sav) her gün yatmadan önce bu sureleri okumuştur."
     ],
-    "title": "✍️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Nâs suresi insanları doğrudan ve güzellikten saptıran şeytanın ___ karşı Allah'a sığınmayı öğütler.",
-    "type": "fitb",
-    "correctAnswer": "vesvesesine",
+    "conceptDefinitions": [
+      {
+        "concept": "Nâs Suresi",
+        "definition": "Adını 'insanlar' anlamına gelen kelimeden alan, Kur'an-ı Kerim'in son suresi ve koruyucu bir dua."
+      },
+      {
+        "concept": "Vesvese",
+        "definition": "İnsanı doğrudan, iyiden ve güzelden saptırmak için zihne verilen sinsi ve kötü telkin."
+      },
+      {
+        "concept": "Melik",
+        "definition": "Bütün kâinatın, mülkün ve yaratılmışların gerçek sahibi, yöneticisi ve tek hâkimi."
+      },
+      {
+        "concept": "Muavvizeteyn",
+        "definition": "Kötülüklerin şerrinden korunmak ve Allah'a sığınmak amacıyla birlikte okunan iki sureye verilen ortak isim."
+      },
+      {
+        "concept": "Dua",
+        "definition": "Kulların bütün isteklerini, sığınmalarını ve durumlarını samimiyetle Yüce Yaratıcı'ya iletmesi."
+      },
+      {
+        "concept": "İlah",
+        "definition": "Kendisine ibadet edilen, önünde tazimle eğilinilen ve kulluk edilmeye layık tek Yüce Varlık."
+      },
+      {
+        "concept": "Hannâs",
+        "definition": "Fırsat bulduğunda insanların kalplerine gizlice şüphe ve kötülük düşüren sinsi varlık."
+      },
+      {
+        "concept": "Sığınma",
+        "definition": "Görünür veya görünmez her türlü tehlike ve kötülükten korunmak için Allah'ın rahmetine ve himayesine yönelme."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 4. Bir Sure Öğreniyorum: Nâs Suresi Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Nâs suresinde geçen kavramların kategorize edilmiş hali:",
+    "categories": [
+      {
+        "name": "Sure Özellikleri",
+        "badge": "Bilgi",
+        "color": "emerald",
+        "items": [
+          "Nâs Suresi",
+          "Muavvizeteyn",
+          "Dua"
+        ]
+      },
+      {
+        "name": "İlahî Sıfatlar",
+        "badge": "İnanç",
+        "color": "amber",
+        "items": [
+          "Rab",
+          "Melik",
+          "İlah"
+        ]
+      },
+      {
+        "name": "Manevi Tehditler",
+        "badge": "Uyarı",
+        "color": "indigo",
+        "items": [
+          "Vesvese",
+          "Hannâs",
+          "Şer"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Nâs suresi insanları kötülükten korur.",
+    "scrambledSentence": "insanları suresi Nâs korur. kötülükten",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Hz Muhammed her gece bu sureyi okurdu.",
+    "scrambledSentence": "Muhammed okurdu. bu sureyi her Hz gece",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Allah bütün evrenin gerçek sahibidir.",
+    "scrambledSentence": "Allah sahibidir. evrenin bütün gerçek",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Nâs suresi Kur'an-ı Kerim'in ilk suresidir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Felak ve Nâs surelerine Muavvizeteyn denir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Hannâs, insanların kalbine vesvese veren sinsi varlıktır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Nâs suresinin anlamı hangi seçenekte doğru verilmiştir?",
+    "options": [
+      "Melekler",
+      "Kitaplar",
+      "İnsanlar",
+      "Ahiret"
+    ],
+    "correctAnswer": "İnsanlar",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Aşağıdakilerden hangisi Muavvizeteyn surelerinden biridir?",
+    "options": [
+      "Fatiha Suresi",
+      "İhlas Suresi",
+      "Kevser Suresi",
+      "Nâs Suresi"
+    ],
+    "correctAnswer": "Nâs Suresi",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "İnsanı kötülüğe yönelten gizli düşünceye ne denir?",
+    "options": [
+      "Vesvese",
+      "Dua",
+      "Melik",
+      "İlah"
+    ],
+    "correctAnswer": "Vesvese",
     "isPublished": true
   },
   {
     "type": "fitb",
-    "title": "✍️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Felak ve Nâs surelerine birlikte ___ denir.",
-    "correctAnswer": "Muavvizeteyn",
-    "isPublished": true,
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Nâs suresi adını insanları belirten ___ kelimesinden alır.",
     "options": [
+      "melik",
+      "nâs",
+      "ilah",
+      "duâ"
+    ],
+    "correctAnswer": "nâs",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Felak ve Nâs surelerine birlikte ___ denir.",
+    "options": [
+      "Vesvese",
+      "Hannâs",
       "Muavvizeteyn",
-      "Ayetel Kürsi",
-      "Fatiha",
-      "Yasin"
-    ]
+      "Ayet"
+    ],
+    "correctAnswer": "Muavvizeteyn",
+    "isPublished": true
   },
   {
-    "activityLabel": "Kavram Avı",
-    "title": "🎮 Kavram Avı Etkinliği",
-    "isPublished": true,
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "activityType": "/oyunlar/kavram-avi/oyun",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "activityLink",
-    "topicId": "CwY3zQxNb5YnAJVgaw75"
-  },
-  {
-    "isPublished": true,
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "topicId": "CwY3zQxNb5YnAJVgaw75",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "activityLabel": "Kavram Eşleştirme",
-    "type": "activityLink",
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Kalbe sinsi telkinler düşüren varlık ___ olarak adlandırılır.",
+    "options": [
+      "Rab",
+      "Melik",
+      "Dua",
+      "Hannâs"
+    ],
+    "correctAnswer": "Hannâs",
+    "isPublished": true
   }
 ]

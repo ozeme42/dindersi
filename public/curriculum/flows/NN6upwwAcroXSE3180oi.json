@@ -1,0 +1,553 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "İnsanların aynı kitabı okuyup farklı çıkarımlar yapması gibi, İslam dininin anlaşılmasında da farklı yorumlar ortaya çıkmasının sebepleri neler olabilir?",
+    "thoughtStarter": "Düşüncelerinizi arkadaşlarınızla paylaşarak sınıf içinde bir beyin fırtınası başlatınız.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Din ve din anlayışı arasındaki temel farkları kavrayabileceksiniz.",
+      "Din anlayışındaki yorum farklılıklarının ortaya çıkış sebeplerini açıklayabileceksiniz.",
+      "İslam düşüncesindeki yorum biçimleri ve mezhep kavramını yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Din",
+        "definition": "Allah tarafından peygamberler aracılığıyla gönderilen ilahi kurallar bütünüdür."
+      },
+      {
+        "concept": "Din Anlayışı",
+        "definition": "İnsanların ilahi mesajı anlama ve yorumlama sürecinde ortaya koydukları görüşlerdir."
+      },
+      {
+        "concept": "Mezhep",
+        "definition": "Âlimlerin dinin ayrıntılarına ilişkin konularda oluşturdukları görüşler toplamıdır."
+      },
+      {
+        "concept": "Fıkıh",
+        "definition": "İslam'ın ibadet ve sosyal hayattaki pratik uygulamalarını inceleyen ilim dalıdır."
+      },
+      {
+        "concept": "Kelam",
+        "definition": "İslam inanç esaslarını akli ve nakli delillerle açıklayan ilim dalıdır."
+      },
+      {
+        "concept": "Tasavvuf",
+        "definition": "Ahlakı güzelleştirmeyi ve kalbi arındırmayı amaçlayan manevi yorum biçimidir."
+      },
+      {
+        "concept": "Sahabi",
+        "definition": "Hz. Muhammed'i görmüş, onun sohbetinde bulunmuş ve Müslüman olmuş kişidir."
+      },
+      {
+        "concept": "Sünnet",
+        "definition": "Hz. Peygamber'in söz, fiil ve onaylarının bütünüdür."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 3.ÜNİTE – İslam Düşüncesinde Yorumlar",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-dkab-unite-3.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "İslam düşüncesinde ortaya çıkan yorum farklılıkları düşünce zenginliği sağlamaktadır.",
+    "scrambledSentence": "yorum ortaya düşünce çıkan İslam farklılıkları düşüncesinde zenginliği sağlamaktadır.",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3.ÜNİTE – İslam Düşüncesinde Yorumlar - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Din Anlayışındaki Yorum Farklılıkları"
+      },
+      {
+        "number": 2,
+        "title": "2. İslam Düşüncesinde Yorum Biçimleri"
+      },
+      {
+        "number": 3,
+        "title": "3. Kültürümüzdeki Tasavvufi Yorumlar"
+      },
+      {
+        "number": 4,
+        "title": "4. Alevilik Bektaşilik ile İlgili Temel Kavramlar ve Cem Erkânları"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Din ve Din Anlayışı Arasındaki Farklar",
+    "content": "<ul><li>Kur'an ve sünnet kaynaklı olan <mark>din</mark> ilahi ve evrenseldir.</li><li>İnsanın yorumunu içeren <mark>din anlayışı</mark> kişiye ve zamana göre değişebilir.</li><li>İslam'ın temel ilkeleri vahiyle belirlendiği için asla <mark>değişmez</mark>.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-NN6upwwAcroXSE3180oi-10-1",
+        "question": "Din ve din anlayışı kavramları tamamen aynı anlama mı gelmektedir?",
+        "options": [
+          "Hayır, din ilahi ve sabit, din anlayışı ise beşeri ve değişkendir.",
+          "Evet, ikisi de birebir aynı kavramlardır.",
+          "Din insan yapımıdır, din anlayışı ise ilahidir.",
+          "Her ikisi de zamanla değişime uğrar."
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-NN6upwwAcroXSE3180oi-10-2",
+        "question": "Aşağıdakilerden hangisi din anlayışındaki yorum farklılıklarının sebeplerinden biri değildir?",
+        "options": [
+          "İnsanların fıtratlarının ve yeteneklerinin farklı olması",
+          "İslam'ın temel inanç ilkelerinin zamanla değiştirilmesi",
+          "İslam'ın farklı kültür ve coğrafyalara yayılması",
+          "Ayetlerin farklı açılardan değerlendirilebilmesi"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-NN6upwwAcroXSE3180oi-10-3",
+        "question": "Sözlükte 'gidilecek yol, metot' anlamına gelen kavram aşağıdakilerden hangisidir?",
+        "options": [
+          "Vahiy",
+          "Sünnet",
+          "Mezhep",
+          "Sahabi"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Yorum Farklılıklarının Sebepleri",
+    "content": "<ul><li>İnsanların zevkleri, bilgi birikimi ve <mark>farklı mizaçlarda</mark> yaratılması etkilidir.</li><li>İslam'ın geniş coğrafyalara yayılmasıyla <mark>farklı kültürlerle</mark> etkileşim kurulmuştur.</li><li>Kur'an'daki bazı ayetlerin ve sünnetin <mark>farklı şekillerde</mark> yorumlanmaya müsait olmasıdır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "İslam dininin temel kaynakları [1] ve sünnettir.\nİnsanların ilahi mesajı anlamaya çalışması neticesinde [2] farkları oluşmuştur.\nÂlimlerin dini konularda oluşturduğu yöntemler bütününe [3] adı verilir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Kur'an-ı Kerim",
+        "hint": "İslam'ın ilk ana kaynağı"
+      },
+      {
+        "id": "2",
+        "targetWord": "yorum",
+        "hint": "Anlama ve değerlendirme çabası"
+      },
+      {
+        "id": "3",
+        "targetWord": "mezhep",
+        "hint": "Ekol veya gidilen yol"
+      }
+    ],
+    "distractors": [
+      "fıkıh",
+      "tasavvuf"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Yorum Farklılıklarının Toplumsal Faydaları",
+    "content": "<ul><li>Müslümanlar için ayrılık değil birer <mark>düşünce zenginliği</mark> olarak kabul edilir.</li><li>Fıkıh, kelam ve tasavvuf gibi <mark>ilimlerin doğmasına</mark> vesile olmuştur.</li><li>Toplumda farklılıklara <mark>saygı kültürünün</mark> gelişmesine katkı sağlamıştır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "İslam Düşüncesinde Yorum Biçimleri",
+    "content": "<ul><li>Sözlükte yol ve metot anlamına gelen <mark>mezhep</mark> sistematik yorumları ifade eder.</li><li>İnanç esaslarını ele alan yorum biçimi <mark>itikat</mark> olarak adlandırılır.</li><li>İbadet ve günlük hayattaki kuralları inceleyen alan ise <mark>fıkıh</mark> mezhepleridir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-NN6upwwAcroXSE3180oi-14-1",
+        "question": "Din anlayışındaki yorum farklılıkları Müslümanlar için neyin göstergesidir?",
+        "options": [
+          "Düşünce özgürlüğünün ve zenginliğin",
+          "Dinde bölünmelerin ve ayrışmaların",
+          "İslam'ın özünden uzaklaşmanın",
+          "Kur'an'ın yetersiz kalmasının"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-NN6upwwAcroXSE3180oi-14-2",
+        "question": "Hz. Peygamber döneminde dinî konularda yaşanan anlaşmazlıklar nasıl çözülüyordu?",
+        "options": [
+          "Toplum kendi kararlarını kendisi alıyordu.",
+          "Hz. Muhammed insanlara yardımcı olarak sorunları gideriyordu.",
+          "Yabancı devletlerin kanunlarına başvuruluyordu.",
+          "Yorum yapılması kesinlikle yasaklanmıştı."
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-NN6upwwAcroXSE3180oi-14-3",
+        "question": "İslam inanç esaslarını inceleyen ve sistemleştiren ilim dalı hangisidir?",
+        "options": [
+          "Fıkıh",
+          "Hadis",
+          "Kelam",
+          "Tefsir"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-NN6upwwAcroXSE3180oi-14-4",
+        "question": "Aşağıdakilerden hangisi dinin özelliklerinden biridir?",
+        "options": [
+          "Kişiden kişiye ve zamana göre değişiklik gösterir.",
+          "İnsanların kendi istekleriyle oluşturduğu kurallardır.",
+          "Bireylerin duygu ve düşüncelerine göre şekillenir.",
+          "Allah tarafından gönderilmiştir ve bağlayıcıdır."
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-NN6upwwAcroXSE3180oi-14-5",
+        "question": "İslam düşüncesinde ortaya çıkan farklı yorumlar hangi ilimlerin doğmasına katkı sağlamıştır?",
+        "options": [
+          "Fıkıh, kelam ve tasavvuf",
+          "Matematik, fizik ve kimya",
+          "Astronomi, tıp ve coğrafya",
+          "Mühendislik ve mimarlık"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 3.ÜNİTE – İslam Düşüncesinde Yorumlar – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Din",
+        "definition": "Allah tarafından peygamberler aracılığıyla gönderilen ilahi kurallar bütünüdür."
+      },
+      {
+        "term": "Din Anlayışı",
+        "definition": "İnsanların ilahi mesajı anlama ve yorumlama sürecinde ortaya koydukları görüşlerdir."
+      },
+      {
+        "term": "Mezhep",
+        "definition": "Âlimlerin dinin ayrıntılarına ilişkin konularda oluşturdukları görüşler toplamıdır."
+      },
+      {
+        "term": "Fıkıh",
+        "definition": "İslam'ın ibadet ve sosyal hayattaki pratik uygulamalarını inceleyen ilim dalıdır."
+      },
+      {
+        "term": "Kelam",
+        "definition": "İslam inanç esaslarını akli ve nakli delillerle açıklayan ilim dalıdır."
+      },
+      {
+        "term": "Tasavvuf",
+        "definition": "Ahlakı güzelleştirmeyi ve kalbi arındırmayı amaçlayan manevi yorum biçimidir."
+      },
+      {
+        "term": "Sahabi",
+        "definition": "Hz. Muhammed'i görmüş, onun sohbetinde bulunmuş ve Müslüman olmuş kişidir."
+      },
+      {
+        "term": "Sünnet",
+        "definition": "Hz. Peygamber'in söz, fiil ve onaylarının bütünüdür."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Din\"",
+        "scrambledWord": "İND",
+        "correctAnswer": "Din"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Din Anlayışı\"",
+        "scrambledWord": "İND LNYŞAIIA",
+        "correctAnswer": "Din Anlayışı"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mezhep\"",
+        "scrambledWord": "ZEMPHE",
+        "correctAnswer": "Mezhep"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Fıkıh\"",
+        "scrambledWord": "KIFHI",
+        "correctAnswer": "Fıkıh"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kelam\"",
+        "scrambledWord": "EMLKA",
+        "correctAnswer": "Kelam"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tasavvuf\"",
+        "scrambledWord": "AUAFVVTS",
+        "correctAnswer": "Tasavvuf"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sahabi\"",
+        "scrambledWord": "HİSABA",
+        "correctAnswer": "Sahabi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sünnet\"",
+        "scrambledWord": "ÜSNETN",
+        "correctAnswer": "Sünnet"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "3.ÜNİTE – İslam Düşüncesinde Yorumlar - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Din, Allah tarafından peygamberler aracılığıyla gönderilen ilahi kurallar bütünüdür ve değişmez.",
+      "Din anlayışı, insanların ilahi mesajı yorumlama biçimidir ve zamana göre değişebilir.",
+      "İnsanların yapısal özellikleri ve coğrafi farklılıklar yorum çeşitliliğine yol açmıştır.",
+      "Mezhep, âlimlerin dinin ayrıntıları konusunda belirlediği metotlar bütünüdür.",
+      "İslam düşüncesindeki yorum farklılıkları toplum için bir zenginlik ve rahmet kabul edilir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Din",
+        "definition": "Allah tarafından peygamberler aracılığıyla gönderilen ilahi kurallar bütünüdür."
+      },
+      {
+        "concept": "Din Anlayışı",
+        "definition": "İnsanların ilahi mesajı anlama ve yorumlama sürecinde ortaya koydukları görüşlerdir."
+      },
+      {
+        "concept": "Mezhep",
+        "definition": "Âlimlerin dinin ayrıntılarına ilişkin konularda oluşturdukları görüşler toplamıdır."
+      },
+      {
+        "concept": "Fıkıh",
+        "definition": "İslam'ın ibadet ve sosyal hayattaki pratik uygulamalarını inceleyen ilim dalıdır."
+      },
+      {
+        "concept": "Kelam",
+        "definition": "İslam inanç esaslarını akli ve nakli delillerle açıklayan ilim dalıdır."
+      },
+      {
+        "concept": "Tasavvuf",
+        "definition": "Ahlakı güzelleştirmeyi ve kalbi arındırmayı amaçlayan manevi yorum biçimidir."
+      },
+      {
+        "concept": "Sahabi",
+        "definition": "Hz. Muhammed'i görmüş, onun sohbetinde bulunmuş ve Müslüman olmuş kişidir."
+      },
+      {
+        "concept": "Sünnet",
+        "definition": "Hz. Peygamber'in söz, fiil ve onaylarının bütünüdür."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 3.ÜNİTE – İslam Düşüncesinde Yorumlar Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Din, din anlayışı ve İslam düşüncesindeki yorum alanlarının sınıflandırılması:",
+    "categories": [
+      {
+        "name": "İlahi Kaynak",
+        "badge": "Sabit",
+        "color": "emerald",
+        "items": [
+          "Kur'an-ı Kerim",
+          "Sünnet",
+          "İlahi İlkeler"
+        ]
+      },
+      {
+        "name": "Beşeri Boyut",
+        "badge": "Değişken",
+        "color": "amber",
+        "items": [
+          "Din Anlayışı",
+          "Bireysel Yorum",
+          "Kültürel Etki"
+        ]
+      },
+      {
+        "name": "İlmi Alanlar",
+        "badge": "Sistematik",
+        "color": "indigo",
+        "items": [
+          "Fıkıh",
+          "Kelam",
+          "Tasavvuf"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Din anlayışı kişiye ve zamana göre değişebilir.",
+    "scrambledSentence": "göre Din değişebilir. kişiye ve zamana anlayışı",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Din Kur'an ve sünnet kaynaklıdır.",
+    "scrambledSentence": "ve Kur'an Din kaynaklıdır. sünnet",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Farklı yorumlar İslam düşüncesine zenginlik katmıştır.",
+    "scrambledSentence": "Farklı İslam zenginlik yorumlar katmıştır. düşüncesine",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Din kavramı ilahi kaynaklıdır ve tüm Müslümanlar için bağlayıcıdır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Din anlayışı kişiden kişiye değişmez ve tamamen evrenseldir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "İslam düşüncesindeki yorum farklılıkları düşünce özgürlüğünün gelişmesine katkı sağlamıştır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi din ve din anlayışı arasındaki farkı en iyi açıklar?",
+    "options": [
+      "Din insan ürünüdür, din anlayışı ise vahiyle inmiştir.",
+      "Din zamana göre değişir, din anlayışı ise asla değişmez.",
+      "Aralarında hiçbir fark bulunmamaktadır.",
+      "Din ilahi ve sabittir, din anlayışı ise beşeri ve değişkendir."
+    ],
+    "correctAnswer": "Din ilahi ve sabittir, din anlayışı ise beşeri ve değişkendir.",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "İslam'ın farklı coğrafyalara yayılmasıyla aşağıdakilerden hangisi ortaya çıkmıştır?",
+    "options": [
+      "Farklı kültürlerin etkisiyle din anlayışında çeşitlilik",
+      "Tüm Müslümanların tek bir kültüre sahip olması",
+      "Dinî kuralların tamamen ortadan kalkması",
+      "İlahi ilkelerin insanlar tarafından değiştirilmesi"
+    ],
+    "correctAnswer": "Farklı kültürlerin etkisiyle din anlayışında çeşitlilik",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Mezhep kavramının terim anlamı aşağıdakilerden hangisidir?",
+    "options": [
+      "Sadece ibadet şekillerini belirleyen devlet kanunları",
+      "Âlimlerin dinin ayrıntılarına ilişkin oluşturdukları görüşler toplamı",
+      "Toplumların geleneksel örf ve adetleri",
+      "Yalnızca inanç esaslarını reddeden felsefi akımlar"
+    ],
+    "correctAnswer": "Âlimlerin dinin ayrıntılarına ilişkin oluşturdukları görüşler toplamı",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Din, Allah tarafından peygamberler aracılığıyla gönderilen ilahi kurallar ___.",
+    "options": [
+      "parçasıdır",
+      "kitabıdır",
+      "bütünüdür",
+      "yoludur"
+    ],
+    "correctAnswer": "bütünüdür",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "İnsanların ilahi mesajı anlama ve yorumlama sürecinde ortaya koydukları görüşler ___ olarak ifade edilir.",
+    "options": [
+      "sünnet",
+      "vahiy",
+      "mezhep",
+      "din anlayışı"
+    ],
+    "correctAnswer": "din anlayışı",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Sözlükte yol, takip edilen yöntem anlamına gelen kelime ___ kelimesidir.",
+    "options": [
+      "mezhep",
+      "fıkıh",
+      "kelam",
+      "tasavvuf"
+    ],
+    "correctAnswer": "mezhep",
+    "isPublished": true
+  }
+]

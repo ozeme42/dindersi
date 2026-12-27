@@ -1,0 +1,544 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Sizce hiçbir şeye sahip olmasaydınız veya hiçbir şey istemeseydiniz mutlu olabilir miydiniz?",
+    "thoughtStarter": "Nirvana kavramı üzerinden insanın tüm arzulardan kurtulmasının huzur getirip getirmeyeceğini tartışalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Budizm'in tarihsel gelişimi ve kurucusu hakkında bilgi edinebileceksiniz.",
+      "Budizm'in temel inanç esaslarını ve ahlaki değerlerini açıklayabileceksiniz.",
+      "Budizm'e ait temel kavramları ve kutsal metinleri yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Vajra",
+        "definition": "Meditasyon sırasında odaklanmayı ve zihinsel gücü artırmak için kullanılan geleneksel alet."
+      },
+      {
+        "concept": "Nirvana",
+        "definition": "İnsanın tüm acılardan, isteklerden ve yeniden doğum döngüsünden kurtularak ulaştığı nihai kurtuluş ve huzur durumu."
+      },
+      {
+        "concept": "Siddharta Gautama",
+        "definition": "Saray hayatını terk ederek aydınlanmaya ulaştığına inanılan ve Budizm'in kurucusu kabul edilen prens."
+      },
+      {
+        "concept": "Mandala",
+        "definition": "Evrenin başlangıcının ve sonunun olmadığını, kozmik düzeni ve bütünlüğü anlatan dairesel geometrik çizim."
+      },
+      {
+        "concept": "Dört Temel Hakikat",
+        "definition": "Acı ve dünyanın sıkıntılarının temel özelliğini, nedenlerini ve bunların aşılma yollarını açıklayan temel öğreti."
+      },
+      {
+        "concept": "Sekiz Dilimli Yol",
+        "definition": "Doğru bilgi, çaba ve davranış gibi aşamalardan oluşan, isteklerin sona erdirilmesini sağlayan ahlak yolu."
+      },
+      {
+        "concept": "Sangha",
+        "definition": "Kurucunun oluşturduğu, öğretilerin geniş bir alana yayılmasını sağlayan rahipler topluluğu."
+      },
+      {
+        "concept": "Tripitaka",
+        "definition": "Buda'nın ölümünün ardından sözlerinin muhafaza edilmesi için yazılan üç sepet anlamına gelen kutsal metinler."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Budizm",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-5-4-budizm.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Budizm, MÖ 6. yüzyılda Hindistan'da Siddharta Gautama'nın öğretileriyle ortaya çıkmıştır.",
+    "scrambledSentence": "çıkmıştır. yüzyılda Siddharta öğretileriyle Budizm, Hindistan'da 6. Gautama'nın MÖ ortaya",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "4. Budizm - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Tarihsel Gelişim ve Kurucu"
+      },
+      {
+        "number": 2,
+        "title": "Temel İnançlar ve Ahlak"
+      },
+      {
+        "number": 3,
+        "title": "Kutsal Metinler ve Ritüeller"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Tarihsel Gelişim ve Kurucu",
+    "content": "<ul><li><mark>Siddharta Gautama</mark>, saray hayatını bırakıp aydınlanmaya ulaşarak Buda unvanını almıştır.</li><li>Öğretilerin yayılması için <mark>Sangha</mark> adlı rahipler topluluğu kurulmuştur.</li><li>Budizm günümüzde Güney Asya ve Uzak Doğu ülkelerinde yaygın olarak yaşanmaktadır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-Do1va1PRLNIZQCTImxmt-10-1",
+        "question": "Budizm'in kurucusu kimdir?",
+        "options": [
+          "Siddharta Gautama",
+          "Konfüçyüs",
+          "Lao Tzu",
+          "Zerdüşt"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-Do1va1PRLNIZQCTImxmt-10-2",
+        "question": "Budizm'in kutsal metinlerine ne ad verilir?",
+        "options": [
+          "Veda",
+          "Tripitaka",
+          "Tevrat",
+          "İncil"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-Do1va1PRLNIZQCTImxmt-10-3",
+        "question": "Budizm'in nihai hedefi nedir?",
+        "options": [
+          "Cennet",
+          "Reenkarnasyon",
+          "Nirvana",
+          "Kast"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Temel İnançlar ve Ahlak",
+    "content": "<ul><li>Acı ve sıkıntıların aşılması için <mark>Dört Temel Hakikat</mark> ve <mark>Sekiz Dilimli Yol</mark> takip edilir.</li><li>Bireyin davranışlarının sonuçlarına göre kaderinin belirlenmesine <mark>Karma</mark> denir.</li><li>Budizm'in nihai hedefi, tüm isteklerden kurtulup <mark>Nirvana</mark> durumuna ulaşmaktır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Budizm'in kurucusu olan [1] saray hayatını terk etmiştir.\nÖğretilerin yayılmasını sağlayan rahipler topluluğuna [2] denir.\nBudistlerin nihai kurtuluş ve huzur durumu [3] olarak adlandırılır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Siddharta Gautama",
+        "hint": "Aydınlanmaya ulaşan prens."
+      },
+      {
+        "id": "2",
+        "targetWord": "Sangha",
+        "hint": "Rahipler topluluğu."
+      },
+      {
+        "id": "3",
+        "targetWord": "Nirvana",
+        "hint": "Nihai huzur."
+      }
+    ],
+    "distractors": [
+      "Dharma",
+      "Stupa"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Kutsal Metinler ve Ritüeller",
+    "content": "<ul><li>Budizm'in kutsal metinler bütününe <mark>Tripitaka</mark> adı verilmektedir.</li><li>Meditasyonda odaklanmak için <mark>Vajra</mark> kullanılır, kozmik bütünlük için <mark>Mandala</mark> çizilir.</li><li>Budist ritüelleri genellikle bireyseldir ve Buda heykelleri önünde gerçekleştirilir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-Do1va1PRLNIZQCTImxmt-14-1",
+        "question": "Budizm Hindistan'da ortaya çıkmıştır.",
+        "options": [
+          "Doğru",
+          "Yanlış",
+          "Belirsiz",
+          "Bilmiyorum"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-Do1va1PRLNIZQCTImxmt-14-2",
+        "question": "Budizm'de yaratıcı bir tanrı inancı yoktur.",
+        "options": [
+          "Yanlış",
+          "Doğru",
+          "Belirsiz",
+          "Bilmiyorum"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-Do1va1PRLNIZQCTImxmt-14-3",
+        "question": "Budistlerin haftalık sabit ritüel günü vardır.",
+        "options": [
+          "Doğru",
+          "Belirsiz",
+          "Yanlış",
+          "Bilmiyorum"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-Do1va1PRLNIZQCTImxmt-14-4",
+        "question": "Yoga Budizm'de uygulanan bir ritüeldir.",
+        "options": [
+          "Yanlış",
+          "Belirsiz",
+          "Bilmiyorum",
+          "Doğru"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-Do1va1PRLNIZQCTImxmt-14-5",
+        "question": "Vihara, Budizm'e ait bir mabettir.",
+        "options": [
+          "Doğru",
+          "Yanlış",
+          "Belirsiz",
+          "Bilmiyorum"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Vajra",
+        "definition": "Meditasyon sırasında odaklanmayı ve zihinsel gücü artırmak için kullanılan geleneksel alet."
+      },
+      {
+        "term": "Nirvana",
+        "definition": "İnsanın tüm acılardan, isteklerden ve yeniden doğum döngüsünden kurtularak ulaştığı nihai kurtuluş ve huzur durumu."
+      },
+      {
+        "term": "Siddharta Gautama",
+        "definition": "Saray hayatını terk ederek aydınlanmaya ulaştığına inanılan ve Budizm'in kurucusu kabul edilen prens."
+      },
+      {
+        "term": "Mandala",
+        "definition": "Evrenin başlangıcının ve sonunun olmadığını, kozmik düzeni ve bütünlüğü anlatan dairesel geometrik çizim."
+      },
+      {
+        "term": "Dört Temel Hakikat",
+        "definition": "Acı ve dünyanın sıkıntılarının temel özelliğini, nedenlerini ve bunların aşılma yollarını açıklayan temel öğreti."
+      },
+      {
+        "term": "Sekiz Dilimli Yol",
+        "definition": "Doğru bilgi, çaba ve davranış gibi aşamalardan oluşan, isteklerin sona erdirilmesini sağlayan ahlak yolu."
+      },
+      {
+        "term": "Sangha",
+        "definition": "Kurucunun oluşturduğu, öğretilerin geniş bir alana yayılmasını sağlayan rahipler topluluğu."
+      },
+      {
+        "term": "Tripitaka",
+        "definition": "Buda'nın ölümünün ardından sözlerinin muhafaza edilmesi için yazılan üç sepet anlamına gelen kutsal metinler."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vajra\"",
+        "scrambledWord": "AAJVR",
+        "correctAnswer": "Vajra"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Nirvana\"",
+        "scrambledWord": "RİNNAAV",
+        "correctAnswer": "Nirvana"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Siddharta Gautama\"",
+        "scrambledWord": "İAHTDDARS AUMAATG",
+        "correctAnswer": "Siddharta Gautama"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mandala\"",
+        "scrambledWord": "NAMALDA",
+        "correctAnswer": "Mandala"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dört Temel Hakikat\"",
+        "scrambledWord": "RTDÖ MLTEE TİAAHKK",
+        "correctAnswer": "Dört Temel Hakikat"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sekiz Dilimli Yol\"",
+        "scrambledWord": "SKZEİ İİLMLDİ OLY",
+        "correctAnswer": "Sekiz Dilimli Yol"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sangha\"",
+        "scrambledWord": "SHNAGA",
+        "correctAnswer": "Sangha"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tripitaka\"",
+        "scrambledWord": "ARTTAPİKİ",
+        "correctAnswer": "Tripitaka"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "4. Budizm - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Budizm, Siddharta Gautama tarafından kurulmuştur.",
+      "Temel amaç Nirvana'ya ulaşarak acılardan kurtulmaktır.",
+      "Tripitaka, Budizm'in üç sepet anlamına gelen kutsal metinleridir.",
+      "Sekiz Dilimli Yol, ahlaki davranış ve doğru yaşam rehberidir.",
+      "Budist mabetlerine vihara, stupa veya pagoda denir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Vajra",
+        "definition": "Meditasyon sırasında odaklanmayı ve zihinsel gücü artırmak için kullanılan geleneksel alet."
+      },
+      {
+        "concept": "Nirvana",
+        "definition": "İnsanın tüm acılardan, isteklerden ve yeniden doğum döngüsünden kurtularak ulaştığı nihai kurtuluş ve huzur durumu."
+      },
+      {
+        "concept": "Siddharta Gautama",
+        "definition": "Saray hayatını terk ederek aydınlanmaya ulaştığına inanılan ve Budizm'in kurucusu kabul edilen prens."
+      },
+      {
+        "concept": "Mandala",
+        "definition": "Evrenin başlangıcının ve sonunun olmadığını, kozmik düzeni ve bütünlüğü anlatan dairesel geometrik çizim."
+      },
+      {
+        "concept": "Dört Temel Hakikat",
+        "definition": "Acı ve dünyanın sıkıntılarının temel özelliğini, nedenlerini ve bunların aşılma yollarını açıklayan temel öğreti."
+      },
+      {
+        "concept": "Sekiz Dilimli Yol",
+        "definition": "Doğru bilgi, çaba ve davranış gibi aşamalardan oluşan, isteklerin sona erdirilmesini sağlayan ahlak yolu."
+      },
+      {
+        "concept": "Sangha",
+        "definition": "Kurucunun oluşturduğu, öğretilerin geniş bir alana yayılmasını sağlayan rahipler topluluğu."
+      },
+      {
+        "concept": "Tripitaka",
+        "definition": "Buda'nın ölümünün ardından sözlerinin muhafaza edilmesi için yazılan üç sepet anlamına gelen kutsal metinler."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 4. Budizm Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Budizm'in temel unsurlarının sınıflandırılması.",
+    "categories": [
+      {
+        "name": "Kavramlar",
+        "badge": "İnanç",
+        "color": "emerald",
+        "items": [
+          "Nirvana",
+          "Karma",
+          "Dört Temel Hakikat"
+        ]
+      },
+      {
+        "name": "Mabetler",
+        "badge": "Mekan",
+        "color": "amber",
+        "items": [
+          "Vihara",
+          "Stupa",
+          "Pagoda"
+        ]
+      },
+      {
+        "name": "Semboller",
+        "badge": "Görsel",
+        "color": "indigo",
+        "items": [
+          "Vajra",
+          "Mandala",
+          "Dharmaçakra"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Budizm acılardan kurtulmayı hedefler.",
+    "scrambledSentence": "Budizm kurtulmayı hedefler. acılardan",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Buda aydınlanmaya incir ağacında ulaştı.",
+    "scrambledSentence": "incir aydınlanmaya Buda ulaştı. ağacında",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Tripitaka Budizm'in kutsal metinleridir.",
+    "scrambledSentence": "kutsal Budizm'in Tripitaka metinleridir.",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Budizm, Hinduizm'e tepki olarak doğmuştur.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Budizm'de her zaman tek bir yaratıcı tanrı vardır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Budizm'de tüm canlılara şefkatle yaklaşmak esastır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Budizm'in sekiz dilimli yolunun sembolü nedir?",
+    "options": [
+      "Vajra",
+      "Mandala",
+      "Stupa",
+      "Dharmaçakra"
+    ],
+    "correctAnswer": "Dharmaçakra",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Budizm'de kişinin bir sonraki hayatını belirleyen unsur nedir?",
+    "options": [
+      "Karma",
+      "Kast",
+      "Saray",
+      "Vihara"
+    ],
+    "correctAnswer": "Karma",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Aşağıdakilerden hangisi Budist festivalidir?",
+    "options": [
+      "Ramazan",
+      "Vesak",
+      "Paskalya",
+      "Nevruz"
+    ],
+    "correctAnswer": "Vesak",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Budizm'de ahlakın temel yolu ___ dilimli yoldur.",
+    "options": [
+      "dört",
+      "yedi",
+      "sekiz",
+      "altı"
+    ],
+    "correctAnswer": "sekiz",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Budizm'de kutsal metinler ___ sepet olarak bilinir.",
+    "options": [
+      "iki",
+      "dört",
+      "beş",
+      "üç"
+    ],
+    "correctAnswer": "üç",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Buda'nın aydınlanmaya ulaştığı ağaç ___ ağacıdır.",
+    "options": [
+      "incir",
+      "çınar",
+      "zeytin",
+      "elma"
+    ],
+    "correctAnswer": "incir",
+    "isPublished": true
+  }
+]

@@ -1,0 +1,544 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Farklı dinlerin ibadet yerlerini veya kutsal sembollerini hiç merak ettiniz mi?",
+    "thoughtStarter": "Dünya üzerindeki yaşayan ilahî ve beşerî dinlerin ortak ve farklı yönleri üzerine düşünelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Yahudiliğin tarihsel gelişimini ve yaygın olduğu bölgeleri kavrayabileceksiniz.",
+      "Yahudilik dininin inanç esaslarını, kutsal metinlerini ve ibadet mekânlarını açıklayabileceksiniz.",
+      "Yahudiliğe ait temel kavramları ve sembolleri doğru bir şekilde yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "İsrailoğulları",
+        "definition": "Hz. Yakup'un soyundan gelen, tarihsel süreçte Mısır esaretinden kurtarılıp Kenan diyarına yerleştirilen ve dinî kimliği bir soy bağı ile sürdüren topluluk."
+      },
+      {
+        "concept": "Sinagog",
+        "definition": "Mensuplarının toplanarak ibadet ettikleri, dualar okuyup dinî eğitim aldıkları kutsal mekân."
+      },
+      {
+        "concept": "Tallit",
+        "definition": "Sabah ritüellerinde erkeklerin omuzlarına örttükleri mavi şeritli beyaz renkli dua şalı."
+      },
+      {
+        "concept": "Tevrat",
+        "definition": "Sina Dağı'nda Hz. Musa'ya vahyedildiğine inanılan, dinin temel esaslarını ve kanunlarını içeren kutsal metinlerin en önemli bölümü."
+      },
+      {
+        "concept": "Batı Duvarı",
+        "definition": "Tarihî mabedden günümüze ulaşan tek kalıntı olan ve duaların edildiği kutsal mekân."
+      },
+      {
+        "concept": "Tanah",
+        "definition": "Üç ana bölüm ve yirmi dört kitaptan oluşan yazılı kutsal metinler külliyatı."
+      },
+      {
+        "concept": "Haham",
+        "definition": "İbadetleri sevk ve idare eden, dinî hükümleri açıklayan ve cemaate rehberlik eden din görevlisi."
+      },
+      {
+        "concept": "Yahudilik",
+        "definition": "Allah'ın Hz. Musa aracılığıyla gönderdiği, dinî kimliğin yanı sıra soy mensubiyetini de esas alan, günümüzde İsrail ve ABD başta olmak üzere çeşitli ülkelerde mensubu bulunan ilahî kaynaklı din."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "topicId": "xmEXMD4izureIHuy39Po",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Yahudilik",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-5-1-yahudilik.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Yahudilik, Allah'ın Hz. Musa aracılığıyla İsrailoğulları'na göndermiş olduğu ilahî bir dindir.",
+    "scrambledSentence": "aracılığıyla dindir. Yahudilik, olduğu Hz. ilahî bir Musa göndermiş Allah'ın İsrailoğulları'na",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1. Yahudilik - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Tarihsel Gelişimi ve Yaygın Olduğu Bölgeler"
+      },
+      {
+        "number": 2,
+        "title": "Kutsal Metinler ve İnanç Esasları"
+      },
+      {
+        "number": 3,
+        "title": "Ritüeller, Kutsal Mekân ve Semboller"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Tarihsel Gelişimi ve Yaygın Olduğu Bölgeler",
+    "content": "<ul><li>Yahudilik, <mark>İsrailoğulları</mark> topluluğuna gönderilen ilahî bir dindir.</li><li>Dinî kimlik soy bağına dayandığı için Yahudi olabilmek için bu soyun devamı olmak gerekir.</li><li>Günümüzde en çok İsrail, ABD ve Batı Avrupa ülkelerinde yaygın olarak yaşarlar.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-xmEXMD4izureIHuy39Po-10-1",
+        "question": "Yahudilik hangi peygamber aracılığıyla gönderilmiştir?",
+        "options": [
+          "Hz. İsa",
+          "Hz. İbrahim",
+          "Hz. Musa",
+          "Hz. Nuh"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-xmEXMD4izureIHuy39Po-10-2",
+        "question": "Aşağıdakilerden hangisi Yahudiliğin yazılı kutsal metinler külliyatıdır?",
+        "options": [
+          "Talmud",
+          "İncil",
+          "Zebur",
+          "Tanah"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-xmEXMD4izureIHuy39Po-10-3",
+        "question": "Yahudilerin ibadet ettikleri kutsal mekânın adı nedir?",
+        "options": [
+          "Sinagog",
+          "Kilise",
+          "Cami",
+          "Mabet"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Kutsal Metinler ve İnanç Esasları",
+    "content": "<ul><li>Yazılı kutsal metinler külliyatına <mark>Tanah</mark> adı verilir.</li><li>Tanah'ın en önemli bölümü olan <mark>Tevrat</mark>, Hz. Musa'ya vahyedilmiştir.</li><li>İnanç esasları XIII. yüzyılda İbni Meymun tarafından on üç madde olarak belirlenmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Yahudilik, Allah'ın Hz. Musa aracılığıyla [1] topluluğuna göndermiş olduğu ilahî bir dindir.\nYazılı kutsal metinlerin en önemli bölümü olan [2] Sina Dağı'nda vahyedilmiştir.\nCemaat ibadetlerinin yönetildiği kutsal mekânlara ise [3] adı verilmektedir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "İsrailoğulları",
+        "hint": "Hz. Yakup'un soyundan gelen topluluk"
+      },
+      {
+        "id": "2",
+        "targetWord": "Tevrat",
+        "hint": "Temel kanunları içeren kutsal kitap"
+      },
+      {
+        "id": "3",
+        "targetWord": "Sinagog",
+        "hint": "İbadet edilen kutsal bina"
+      }
+    ],
+    "distractors": [
+      "Talmud",
+      "Haham"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Ritüeller, Kutsal Mekân ve Semboller",
+    "content": "<ul><li>İbadetlerin yapıldığı kutsal mekânlara <mark>Sinagog</mark> denir.</li><li>Dinî tören ve ibadetleri yöneten din görevlilerine <mark>Haham</mark> adı verilir.</li><li>Tarihî mabedden geriye kalan en önemli kalıntı <mark>Batı Duvarı</mark>'dır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-xmEXMD4izureIHuy39Po-14-1",
+        "question": "Yahudilikte haftalık dinlenme ve ibadet günü hangisidir?",
+        "options": [
+          "Roş Haşana",
+          "Yom Kipur",
+          "Şabat",
+          "Hanuka"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-xmEXMD4izureIHuy39Po-14-2",
+        "question": "Yahudilikte din görevlilerine ne ad verilir?",
+        "options": [
+          "Hristiyan",
+          "Rahip",
+          "Hoca",
+          "Haham"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-xmEXMD4izureIHuy39Po-14-3",
+        "question": "Süleyman Mabedi'nden günümüze kalan tek kalıntı hangisidir?",
+        "options": [
+          "Batı Duvarı",
+          "Edirne Sinagogu",
+          "Sina Dağı",
+          "Menora"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-xmEXMD4izureIHuy39Po-14-4",
+        "question": "Sabah ritüellerinde erkeklerin omuzlarına örttükleri mavi şeritli beyaz şala ne denir?",
+        "options": [
+          "Kipa",
+          "Tallit",
+          "Menora",
+          "Tanah"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-xmEXMD4izureIHuy39Po-14-5",
+        "question": "Yahudiliğin sözlü kutsal metinlerinin adı nedir?",
+        "options": [
+          "Tevrat",
+          "Neviim",
+          "Talmud",
+          "Ketuvim"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "İsrailoğulları",
+        "definition": "Hz. Yakup'un soyundan gelen, tarihsel süreçte Mısır esaretinden kurtarılıp Kenan diyarına yerleştirilen ve dinî kimliği bir soy bağı ile sürdüren topluluk."
+      },
+      {
+        "term": "Sinagog",
+        "definition": "Mensuplarının toplanarak ibadet ettikleri, dualar okuyup dinî eğitim aldıkları kutsal mekân."
+      },
+      {
+        "term": "Tallit",
+        "definition": "Sabah ritüellerinde erkeklerin omuzlarına örttükleri mavi şeritli beyaz renkli dua şalı."
+      },
+      {
+        "term": "Tevrat",
+        "definition": "Sina Dağı'nda Hz. Musa'ya vahyedildiğine inanılan, dinin temel esaslarını ve kanunlarını içeren kutsal metinlerin en önemli bölümü."
+      },
+      {
+        "term": "Batı Duvarı",
+        "definition": "Tarihî mabedden günümüze ulaşan tek kalıntı olan ve duaların edildiği kutsal mekân."
+      },
+      {
+        "term": "Tanah",
+        "definition": "Üç ana bölüm ve yirmi dört kitaptan oluşan yazılı kutsal metinler külliyatı."
+      },
+      {
+        "term": "Haham",
+        "definition": "İbadetleri sevk ve idare eden, dinî hükümleri açıklayan ve cemaate rehberlik eden din görevlisi."
+      },
+      {
+        "term": "Yahudilik",
+        "definition": "Allah'ın Hz. Musa aracılığıyla gönderdiği, dinî kimliğin yanı sıra soy mensubiyetini de esas alan, günümüzde İsrail ve ABD başta olmak üzere çeşitli ülkelerde mensubu bulunan ilahî kaynaklı din."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İsrailoğulları\"",
+        "scrambledWord": "RUİĞALRIİLSLOA",
+        "correctAnswer": "İsrailoğulları"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sinagog\"",
+        "scrambledWord": "SGGİAON",
+        "correctAnswer": "Sinagog"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tallit\"",
+        "scrambledWord": "LATLİT",
+        "correctAnswer": "Tallit"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevrat\"",
+        "scrambledWord": "ETVTRA",
+        "correctAnswer": "Tevrat"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Batı Duvarı\"",
+        "scrambledWord": "BTAI ADIVUR",
+        "correctAnswer": "Batı Duvarı"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tanah\"",
+        "scrambledWord": "TNAHA",
+        "correctAnswer": "Tanah"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Haham\"",
+        "scrambledWord": "AHMHA",
+        "correctAnswer": "Haham"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Yahudilik\"",
+        "scrambledWord": "HKYDALİİU",
+        "correctAnswer": "Yahudilik"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1. Yahudilik - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Yahudilik, Hz. Musa aracılığıyla İsrailoğulları'na gönderilmiş ilahî bir dindir.",
+      "Yazılı kutsal metinler külliyatına Tanah, sözlü olanlara ise Talmud denir.",
+      "Yahudilikte ibadetler sinagog adı verilen kutsal mekânlarda gerçekleştirilir.",
+      "Haftalık dinlenme ve ibadet günü cuma ikindiden cumartesi akşamına kadar süren Şabat'tır.",
+      "Yahudiliğin en önemli sembolleri arasında menora, kipa ve tallit yer alır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "İsrailoğulları",
+        "definition": "Hz. Yakup'un soyundan gelen, tarihsel süreçte Mısır esaretinden kurtarılıp Kenan diyarına yerleştirilen ve dinî kimliği bir soy bağı ile sürdüren topluluk."
+      },
+      {
+        "concept": "Sinagog",
+        "definition": "Mensuplarının toplanarak ibadet ettikleri, dualar okuyup dinî eğitim aldıkları kutsal mekân."
+      },
+      {
+        "concept": "Tallit",
+        "definition": "Sabah ritüellerinde erkeklerin omuzlarına örttükleri mavi şeritli beyaz renkli dua şalı."
+      },
+      {
+        "concept": "Tevrat",
+        "definition": "Sina Dağı'nda Hz. Musa'ya vahyedildiğine inanılan, dinin temel esaslarını ve kanunlarını içeren kutsal metinlerin en önemli bölümü."
+      },
+      {
+        "concept": "Batı Duvarı",
+        "definition": "Tarihî mabedden günümüze ulaşan tek kalıntı olan ve duaların edildiği kutsal mekân."
+      },
+      {
+        "concept": "Tanah",
+        "definition": "Üç ana bölüm ve yirmi dört kitaptan oluşan yazılı kutsal metinler külliyatı."
+      },
+      {
+        "concept": "Haham",
+        "definition": "İbadetleri sevk ve idare eden, dinî hükümleri açıklayan ve cemaate rehberlik eden din görevlisi."
+      },
+      {
+        "concept": "Yahudilik",
+        "definition": "Allah'ın Hz. Musa aracılığıyla gönderdiği, dinî kimliğin yanı sıra soy mensubiyetini de esas alan, günümüzde İsrail ve ABD başta olmak üzere çeşitli ülkelerde mensubu bulunan ilahî kaynaklı din."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1. Yahudilik Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Yahudiliğe ait temel unsurların sınıflandırılması:",
+    "categories": [
+      {
+        "name": "Kutsal Metinler",
+        "badge": "Metin",
+        "color": "emerald",
+        "items": [
+          "Tanah",
+          "Tevrat",
+          "Talmud"
+        ]
+      },
+      {
+        "name": "Kutsal Mekânlar",
+        "badge": "Mekân",
+        "color": "amber",
+        "items": [
+          "Sinagog",
+          "Batı Duvarı",
+          "Süleyman Mabedi"
+        ]
+      },
+      {
+        "name": "Sembol ve Giysiler",
+        "badge": "Sembol",
+        "color": "indigo",
+        "items": [
+          "Menora",
+          "Kipa",
+          "Tallit"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Yahudilik ilahî kaynaklı bir dindir.",
+    "scrambledSentence": "ilahî Yahudilik dindir. kaynaklı bir",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Tevrat Sina Dağı'nda vahyedilmiştir.",
+    "scrambledSentence": "Sina Tevrat vahyedilmiştir. Dağı'nda",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Sinagoglarda ibadetler haham eşliğinde yapılır.",
+    "scrambledSentence": "haham yapılır. ibadetler Sinagoglarda eşliğinde",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Yahudilik, dinî kimliğin yanı sıra soy mensubiyetini de esas alır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Yahudiliğin yazılı kutsal metinlerine Talmud adı verilir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Haftalık ibadet ve dinlenme günü Şabat olarak adlandırılır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Yahudiliğin bayramlarından biri değildir?",
+    "options": [
+      "Roş Haşana",
+      "Ramazan",
+      "Yom Kipur",
+      "Hanuka"
+    ],
+    "correctAnswer": "Ramazan",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Yahudilikte erkeklerin başlarına taktıkları takke benzeri başlık aşağıdakilerden hangisidir?",
+    "options": [
+      "Tallit",
+      "Menora",
+      "Kipa",
+      "Sinagog"
+    ],
+    "correctAnswer": "Kipa",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Aşağıdakilerden hangisi Tanah'ın bölümlerinden biri değildir?",
+    "options": [
+      "Tora",
+      "Neviim",
+      "Ketuvim",
+      "Talmud"
+    ],
+    "correctAnswer": "Talmud",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Yahudilik, Allah'ın Hz. Musa aracılığıyla ___ göndermiş olduğu bir dindir.",
+    "options": [
+      "İsrailoğulları'na",
+      "Hristiyanlara",
+      "Müslümanlara",
+      "Budistlere"
+    ],
+    "correctAnswer": "İsrailoğulları'na",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Yahudilerin ibadetlerini gerçekleştirdikleri yerlere ___ denir.",
+    "options": [
+      "kilise",
+      "sinagog",
+      "cami",
+      "manastır"
+    ],
+    "correctAnswer": "sinagog",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Yedi kollu şamdan anlamına gelen Yahudi sembolüne ___ adı verilir.",
+    "options": [
+      "kipa",
+      "tallit",
+      "menora",
+      "şabat"
+    ],
+    "correctAnswer": "menora",
+    "isPublished": true
+  }
+]

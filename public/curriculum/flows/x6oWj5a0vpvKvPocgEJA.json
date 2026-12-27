@@ -3,18 +3,75 @@
     "type": "hookQuestion",
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "isPublished": true,
-    "question": "Ağaçların sonbaharda yapraklarını döküp kışın kurumuş gibi görünmesi, sonra ilkbaharda yeniden yeşermesi size neyi hatırlatıyor?",
-    "thoughtStarter": "Sizce hayat sadece bu dünyadan ibaret olabilir mi? Arkadaşlarınızla düşüncelerinizi paylaşın."
+    "question": "Sonbaharda yapraklarını döküp kuruyan ağaçlar ile insan ömrü arasında nasıl bir benzetme yapılabilir?",
+    "thoughtStarter": "Ağaçların kışın yapraklarını dökmesi ile insan hayatının son bulması arasındaki benzerliği arkadaşlarınızla paylaşınız.",
+    "isPublished": true
   },
   {
+    "type": "objectiveList",
     "title": "🎯 Öğrenme Hedefleri",
     "items": [
-      "Dünya ve ahiret hayatı arasındaki ilişkiyi kendi cümlelerinizle açıklayabileceksiniz.",
-      "Ahiret hayatının aşamalarını sırasıyla kavrayabileceksiniz.",
-      "Ahiret inancının insan davranışları üzerindeki olumlu etkilerini fark edebileceksiniz."
+      "Dünya ve ahiret hayatının anlamını kavrayabileceksiniz.",
+      "Ahiret hayatının aşamalarını sırasıyla açıklayabileceksiniz.",
+      "Kur'an-ı Kerim'de ahiret inancına dair verilen mesajları yorumlayabileceksiniz."
     ],
-    "type": "objectiveList",
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Ahiret",
+        "definition": "Dünya hayatının sona ermesiyle başlayan ebedî yaşamdır."
+      },
+      {
+        "concept": "Ecel",
+        "definition": "Hayatın son bulması için takdir edilen zamanın gelmesidir."
+      },
+      {
+        "concept": "Berzah",
+        "definition": "Dünya ile ahiret hayatı arasındaki kabir alemidir."
+      },
+      {
+        "concept": "Kıyamet",
+        "definition": "Kâinattaki her şeyin son bulması ve insanların diriltileceği zamandır."
+      },
+      {
+        "concept": "İsrafil",
+        "definition": "Sûra üflemekle görevli olan büyük meleklerden biridir."
+      },
+      {
+        "concept": "Mahşer",
+        "definition": "Diriltilen insanların hesap vermek üzere toplanacakları yerdir."
+      },
+      {
+        "concept": "Cennet",
+        "definition": "Müminlerin ebedî kalacakları ve mükâfatlandırılacakları yerdir."
+      },
+      {
+        "concept": "Cehennem",
+        "definition": "İnançsızların ve günahkârların ahirette ceza çekecekleri yerdir."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Dünya ve Ahiret Hayatı",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-1-2-dunya-ve-ahiret-hayati.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
     "isPublished": true
   },
   {
@@ -23,180 +80,198 @@
     "url": "https://youtu.be/21K3boIFKJM?si=nW3_oF-x3CJxDZ1d"
   },
   {
-    "items": [
-      {
-        "definition": "",
-        "concept": "Berzah"
-      },
-      {
-        "concept": "Ahiret",
-        "definition": ""
-      },
-      {
-        "concept": "Kıyamet",
-        "definition": ""
-      },
-      {
-        "definition": "",
-        "concept": "Amel Defteri"
-      },
-      {
-        "concept": "İsrafil",
-        "definition": ""
-      },
-      {
-        "concept": "Haşir",
-        "definition": ""
-      },
-      {
-        "concept": "Mahşer",
-        "definition": ""
-      },
-      {
-        "definition": "",
-        "concept": "Cehennem"
-      },
-      {
-        "concept": "Ömür",
-        "definition": ""
-      },
-      {
-        "definition": "",
-        "concept": "Mizan"
-      },
-      {
-        "definition": "",
-        "concept": "Baas"
-      },
-      {
-        "definition": "",
-        "concept": "Cennet"
-      },
-      {
-        "definition": "",
-        "concept": "Ecel"
-      },
-      {
-        "definition": "",
-        "concept": "Salih Amel"
-      }
-    ],
-    "type": "conceptExplanation",
-    "title": "Anahtar Kavramlar"
-  },
-  {
-    "isPublished": true,
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "topicId": "x6oWj5a0vpvKvPocgEJA",
-    "activityLabel": "Kelime Avı",
-    "title": "🎮 Kelime Avı Etkinliği",
-    "activityType": "/oyunlar/kelime-avi/oyun",
-    "type": "activityLink",
-    "courseId": "134DwgMfh8VYogm3gDyh"
-  },
-  {
     "title": "PDF / Sunu Slaytı",
     "pdfUrl": "https://drive.google.com/file/d/1hOTKxA2ZMRYDZ7wEm85bdGJ2hFq8SixV/view?usp=drive_link",
     "type": "pdfSlide"
   },
   {
-    "tableTitle": "Ahiret Hayatının Basamakları ve Anlamları",
-    "description": "Dünya hayatının sonundan cennet ve cehenneme kadar uzanan ahiret süreci belirli aşamalardan oluşur.",
-    "type": "categoryTable",
-    "isPublished": true,
-    "categories": [
-      {
-        "name": "Başlangıç ve Kıyamet Aşaması",
-        "items": [
-          "Ölüm (Dünya hayatının sona ermesi ve berzah hayatının başlaması)",
-          "Kıyamet (Kâinattaki her şeyin son bulması ve sura ilk üfleyiş)",
-          "Baas (İsrafil'in sura ikinci üflemesiyle yeniden diriliş)"
-        ],
-        "badge": "Dünyanın Sonu",
-        "color": "emerald"
-      },
-      {
-        "items": [
-          "Mahşer (Tüm insanların hesap vermek için toplandığı yer)",
-          "Amel Defteri (Dünyada yapılan iyilik ve kötülüklerin yazılı olduğu kitap)",
-          "Mizan (Sevap ve günahların tartıldığı manevi adalet terazisi)"
-        ],
-        "name": "Hesap ve Tartı Aşaması",
-        "badge": "Yargılanma",
-        "color": "amber"
-      },
-      {
-        "name": "Sonuç ve Ebedî Yurt Aşaması",
-        "badge": "Sonsuzluk",
-        "color": "indigo",
-        "items": [
-          "Cennet (İnanıp iyi işler yapanların sonsuz mutluluk ve mükâfat yeri)",
-          "Cehennem (İnkar edenlerin ve günahlarının karşılığını çekeceği yer)"
-        ]
-      }
-    ],
-    "title": "📊 Ahiret Hayatının Aşamaları Sınıflandırma Tablosu"
+    "imageUrl": "https://lh3.googleusercontent.com/d/1K0qmiZt6eBTZeMY4vfAoMZhZV23OfISv",
+    "title": "Görsel İnceleme",
+    "type": "visual"
   },
   {
-    "isPublished": true,
-    "title": "2. Dünya ve Ahiret Hayatı - Konu Başlıkları",
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Dünya hayatı geçici bir imtihan yeri olup asıl ve ebedi olan ahirettir.",
+    "scrambledSentence": "olan bir imtihan yeri hayatı olup asıl ahirettir. ebedi geçici ve Dünya",
+    "isPublished": true
+  },
+  {
     "type": "topicOutline",
+    "title": "2. Dünya ve Ahiret Hayatı - Konu Başlıkları",
     "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
     "items": [
       {
-        "title": "Dünya ve Ahiret Hayatı",
-        "number": 1
+        "number": 1,
+        "title": "Dünya ve Ahiret Hayatının Anlamı"
       },
       {
         "number": 2,
-        "title": "Ahiret Hayatının Aşamaları"
+        "title": "Ahiret Hayatının Başlangıcı ve Berzah"
       },
       {
-        "title": "Cennet ve Cehennem",
-        "number": 3
+        "number": 3,
+        "title": "Kıyamet ve Yeniden Diriliş (Baas)"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Dünya ve Ahiret Hayatının Anlamı",
+    "content": "<ul><li>Hayatı ve ölümü yaratan Yüce Allah, her şeyi bir amaçla ve <mark>imtihan</mark> için yaratmıştır.</li><li>Sözlükte son ve sonra gelen gün anlamlarına gelen <mark>ahiret</mark>, dünya hayatının bitimiyle başlar.</li><li>İslam inanç esaslarından biri olan ahirete iman, hayatın sonsuzluğunu ve adaletin tecelli edeceğini müjdeler.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-x6oWj5a0vpvKvPocgEJA-10-1",
+        "question": "Ahiret hayatı hangi aşama ile başlar?",
+        "options": [
+          "Ölüm ve kabir (berzah)",
+          "Cennet",
+          "Mahşer",
+          "Mizan"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-x6oWj5a0vpvKvPocgEJA-10-2",
+        "question": "Sûra üflemekle görevli büyük melek hangisidir?",
+        "options": [
+          "Mikail",
+          "İsrafil",
+          "Cebrail",
+          "Azrail"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-x6oWj5a0vpvKvPocgEJA-10-3",
+        "question": "İnsanların hesap vermek üzere toplanacağı yerin adı nedir?",
+        "options": [
+          "Berzah",
+          "Dünya",
+          "Mahşer",
+          "Sûr"
+        ],
+        "correctAnswerIndex": 2
       }
     ]
   },
   {
-    "isPublished": true,
     "type": "content",
-    "content": "<ul><li>Yüce Allah her şeyi bir amaçla yaratmıştır ve insan için hayat sadece bu dünyadan ibaret değildir.</li><li>Ahiret, dünya hayatının sona ermesiyle başlayan sonsuz ve ebedî hayattır.</li><li>İslam'ın inanç esaslarından biri olan ahirete iman, Hz. Adem'den beri tüm peygamberler tarafından bildirilmiştir.</li></ul>",
-    "title": "Dünya ve Ahiret Hayatı"
-  },
-  {
-    "title": "Ahiret Hayatının Aşamaları",
-    "isPublished": true,
-    "type": "content",
-    "content": "<ul><li>Ahiret süreci ölümle başlar ve kabir (berzah) hayatı ile devam eder.</li><li>Kıyamet kopup sura ikinci kez üflendiğinde insanlar baas adı verilen olayla yeniden diriltilir.</li><li>Dirilen insanlar mahşerde toplanır, amel defterleri verilir ve mizan adı verilen terazide tartılır.</li></ul>"
-  },
-  {
-    "type": "content",
-    "content": "<ul><li>Hesabın görülmesinin ardından insanlar yaptıklarının karşılığına göre cennet veya cehenneme gönderilir.</li><li>Cennet, inananların içinde ebedî kalacağı içinden ırmaklar akan mükâfat yeridir.</li><li>Cehennem ise inkar edenlerin cezalarını çekeceği yerdir.</li></ul>",
-    "title": "Cennet ve Cehennem",
+    "title": "Ahiret Hayatının Başlangıcı ve Berzah",
+    "content": "<ul><li>Her canlı doğar, büyür ve takdir edilen <mark>ecel</mark> gelince dünya hayatı sona erer.</li><li>Ölüm bir yok oluş değil, aksine sonsuz bir hayatın ve <mark>berzah</mark> aleminin başlangıcıdır.</li><li>İnsanlar ölümle birlikte kabir hayatına adım atarak kıyamete kadar bu alemde beklerler.</li></ul>",
     "isPublished": true
   },
   {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Dünya hayatının sona ermesiyle başlayan ve sonsuza kadar süren hayata [1] denir.\nDünya ile ahiret arasındaki geçiş dönemi olan kabir hayatına [2] adı verilir.\nKâinattaki her şeyin son bulacağı ve insanların diriltileceği zamana ise [3] denir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "ahiret",
+        "hint": "Son ve sonrakiler anlamına gelir."
+      },
+      {
+        "id": "2",
+        "targetWord": "berzah",
+        "hint": "Kabir alemini ifade eder."
+      },
+      {
+        "id": "3",
+        "targetWord": "kıyamet",
+        "hint": "Kâinatın sonunun gelmesidir."
+      }
+    ],
+    "distractors": [
+      "cennet",
+      "ecel"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Kıyamet ve Yeniden Diriliş (Baas)",
+    "content": "<ul><li>Dünya için belirlenen süre dolduğunda <mark>Kıyamet</mark> kopacak ve evrendeki her şey son bulacaktır.</li><li>Melek <mark>İsrafil</mark>'in sûra ikinci defa üflemesiyle insanlar yeniden diriltilecektir.</li><li>Yeniden dirilişten sonra insanlar <mark>mahşer</mark> meydanında hesap vermek üzere toplanacaktır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-x6oWj5a0vpvKvPocgEJA-14-1",
+        "question": "Aşağıdakilerden hangisi İslam'ın inanç esaslarından biridir?",
+        "options": [
+          "Ahirete iman",
+          "Zekat vermek",
+          "Hacca gitmek",
+          "Oruç tutmak"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-x6oWj5a0vpvKvPocgEJA-14-2",
+        "question": "Ölüm için belirlenen ve takdir edilen zaman dilimine ne denir?",
+        "options": [
+          "Kıyamet",
+          "Ecel",
+          "Mahşer",
+          "Baas"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-x6oWj5a0vpvKvPocgEJA-14-3",
+        "question": "Ölümden sonra yeniden diriliş anlamına gelen kavram hangisidir?",
+        "options": [
+          "Berzah",
+          "Cennet",
+          "Baas",
+          "Cehennem"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-x6oWj5a0vpvKvPocgEJA-14-4",
+        "question": "Müminlerin ebedî olarak mükâfatlandırılacakları yer neresidir?",
+        "options": [
+          "Cehennem",
+          "Mahşer",
+          "Dünya",
+          "Cennet"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-x6oWj5a0vpvKvPocgEJA-14-5",
+        "question": "Aşağıdakilerden hangisi ahiret aşamalarından biri değildir?",
+        "options": [
+          "Okul hayatı",
+          "Ölüm",
+          "Kıyamet",
+          "Mahşer"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "definition": "Müminlerin ebedî kalacakları ve mükâfatlandırılacakları yerdir.",
-        "term": "Cennet"
-      },
-      {
-        "term": "İsrafil",
-        "definition": "Sûra üflemekle görevli olan büyük meleklerden biridir."
-      },
-      {
-        "definition": "Dünya hayatının sona ermesiyle başlayan ebedî yaşamdır.",
-        "term": "Ahiret"
-      },
-      {
-        "term": "Mahşer",
-        "definition": "Diriltilen insanların hesap vermek üzere toplanacakları yerdir."
-      },
-      {
-        "term": "Kıyamet",
-        "definition": "Kâinattaki her şeyin son bulması ve insanların diriltileceği zamandır."
+        "term": "Ahiret",
+        "definition": "Dünya hayatının sona ermesiyle başlayan ebedî yaşamdır."
       },
       {
         "term": "Ecel",
@@ -207,281 +282,278 @@
         "definition": "Dünya ile ahiret hayatı arasındaki kabir alemidir."
       },
       {
-        "definition": "İnançsızların ve günahkârların ahirette ceza çekecekleri yerdir.",
-        "term": "Cehennem"
-      },
-      {
-        "term": "Baas",
-        "definition": "Sûra ikinci defa üflenmesiyle insanların yeniden diriltilmesidir."
-      },
-      {
-        "term": "Ömür",
-        "definition": "İnsanın doğumundan ölümüne kadar sahip olduğu yaşam süresidir."
-      },
-      {
-        "term": "Mizan",
-        "definition": "İyilik ve kötülüklerin tartılacağı manevi adalet terazisidir."
-      },
-      {
-        "term": "Amel Defteri",
-        "definition": "İnsanların dünya hayatında yaptığı tüm eylemlerin yazıldığı kayıt."
-      }
-    ],
-    "type": "flashcard"
-  },
-  {
-    "cards": [
-      {
-        "correctAnswer": "BERZAH",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Berzah\"",
-        "scrambledWord": "EAZBRH"
-      },
-      {
-        "correctAnswer": "AHİRET",
-        "scrambledWord": "İAERHT",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ahiret\""
-      },
-      {
-        "scrambledWord": "KTIYAEM",
-        "correctAnswer": "KIYAMET",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kıyamet\""
-      },
-      {
-        "scrambledWord": "AMLE EİFRDTE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Amel Defteri\"",
-        "correctAnswer": "AMEL DEFTERİ"
-      },
-      {
-        "scrambledWord": "İİLSFAR",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İsrafil\"",
-        "correctAnswer": "İSRAFİL"
-      },
-      {
-        "correctAnswer": "HAŞİR",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Haşir\"",
-        "scrambledWord": "HAİRŞ"
-      },
-      {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mahşer\"",
-        "correctAnswer": "MAHŞER",
-        "scrambledWord": "EMHŞRA"
-      },
-      {
-        "scrambledWord": "CENNMHEE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cehennem\"",
-        "correctAnswer": "CEHENNEM"
-      },
-      {
-        "correctAnswer": "ÖMÜR",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ömür\"",
-        "scrambledWord": "ÜÖMR"
-      },
-      {
-        "correctAnswer": "MİZAN",
-        "scrambledWord": "NMZAİ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mizan\""
-      },
-      {
-        "scrambledWord": "BASA",
-        "correctAnswer": "BAAS",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Baas\""
-      },
-      {
-        "correctAnswer": "CENNET",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cennet\"",
-        "scrambledWord": "CENENT"
-      },
-      {
-        "correctAnswer": "ECEL",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ecel\"",
-        "scrambledWord": "EELC"
-      },
-      {
-        "correctAnswer": "SALİH AMEL",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Salih Amel\"",
-        "scrambledWord": "HSAİL AELM"
-      }
-    ],
-    "title": "Anagram Kartları",
-    "type": "anagramFlashcard"
-  },
-  {
-    "imageUrl": "https://lh3.googleusercontent.com/d/1K0qmiZt6eBTZeMY4vfAoMZhZV23OfISv",
-    "title": "Görsel İnceleme",
-    "type": "visual"
-  },
-  {
-    "type": "notebookNote",
-    "notes": [
-      "1. Allah (cc), insanı ve evrendeki her şeyi belirli bir amaç doğrultusunda yaratmıştır.",
-      "2. Dünya hayatı bir imtihan yeridir, geçicidir; asıl ve ebedî olan hayat ise ahirettir.",
-      "3. Ahirete iman İslam'ın temel inanç esaslarından biridir ve her Müslüman ahiretin sonsuzluğuna inanır.",
-      "4. İnsanın yaşam süresine ömür, bu sürenin bittiği an ise ecel olarak adlandırılır.",
-      "5. Ahiret hayatının aşamaları sırasıyla ölüm, berzah, kıyamet, baas, mahşer, mizan, cennet veya cehennemdir.",
-      "6. Ahirette insanlara dünya hayatında yaptıklarının yazıldığı amel defteri verilecek ve mizan tartısıyla adilce tartılacaktır.",
-      "7. Dünya hayatında iman edip salih amel işleyenler cennetle, inkâr edip kötülük yapanlar ise cehennemle karşılık görecektir."
-    ],
-    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
-    "isPublished": true,
-    "suggestedMinutes": 6,
-    "conceptDefinitions": [
-      {
-        "definition": "İnsanın doğumundan ölümüne kadar sahip olduğu yaşam süresidir.",
-        "concept": "Ömür"
-      },
-      {
-        "definition": "Hayatın son bulması için takdir edilen zamanın gelmesidir.",
-        "concept": "Ecel"
-      },
-      {
-        "concept": "Kıyamet",
+        "term": "Kıyamet",
         "definition": "Kâinattaki her şeyin son bulması ve insanların diriltileceği zamandır."
       },
       {
-        "concept": "Baas",
-        "definition": "Sûra ikinci defa üflenmesiyle insanların yeniden diriltilmesidir."
+        "term": "İsrafil",
+        "definition": "Sûra üflemekle görevli olan büyük meleklerden biridir."
       },
       {
-        "concept": "Mahşer",
+        "term": "Mahşer",
         "definition": "Diriltilen insanların hesap vermek üzere toplanacakları yerdir."
       },
       {
-        "concept": "Amel Defteri",
-        "definition": "İnsanların dünya hayatında yaptığı tüm eylemlerin yazıldığı kayıt."
-      },
-      {
-        "concept": "Mizan",
-        "definition": "İyilik ve kötülüklerin tartılacağı manevi adalet terazisidir."
-      },
-      {
-        "concept": "Cennet",
+        "term": "Cennet",
         "definition": "Müminlerin ebedî kalacakları ve mükâfatlandırılacakları yerdir."
       },
       {
-        "definition": "İnançsızların ve günahkârların ahirette ceza çekecekleri yerdir.",
-        "concept": "Cehennem"
+        "term": "Cehennem",
+        "definition": "İnançsızların ve günahkârların ahirette ceza çekecekleri yerdir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ahiret\"",
+        "scrambledWord": "AETRİH",
+        "correctAnswer": "Ahiret"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ecel\"",
+        "scrambledWord": "CELE",
+        "correctAnswer": "Ecel"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Berzah\"",
+        "scrambledWord": "ARZEBH",
+        "correctAnswer": "Berzah"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kıyamet\"",
+        "scrambledWord": "TAYIMEK",
+        "correctAnswer": "Kıyamet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İsrafil\"",
+        "scrambledWord": "AİFLSRİ",
+        "correctAnswer": "İsrafil"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mahşer\"",
+        "scrambledWord": "EŞRMAH",
+        "correctAnswer": "Mahşer"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cennet\"",
+        "scrambledWord": "ENNTCE",
+        "correctAnswer": "Cennet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cehennem\"",
+        "scrambledWord": "EEEMHNNC",
+        "correctAnswer": "Cehennem"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Dünya ve Ahiret Hayatı - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Dünya hayatı geçici bir imtihan yeridir ve bir sonu vardır.",
+      "Ahiret, dünya hayatından sonra başlayacak olan ebedî yaşamdır.",
+      "Ölüm ile birlikte berzah (kabir) hayatı başlamış olur.",
+      "Kıyamet kâinatın son bulması, baas ise yeniden diriliştir.",
+      "Ahiret inancı insana sorumluluk bilinci kazandırır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Ahiret",
+        "definition": "Dünya hayatının sona ermesiyle başlayan ebedî yaşamdır."
+      },
+      {
+        "concept": "Ecel",
+        "definition": "Hayatın son bulması için takdir edilen zamanın gelmesidir."
       },
       {
         "concept": "Berzah",
         "definition": "Dünya ile ahiret hayatı arasındaki kabir alemidir."
       },
       {
-        "definition": "Sûra üflemekle görevli olan büyük meleklerden biridir.",
-        "concept": "İsrafil"
+        "concept": "Kıyamet",
+        "definition": "Kâinattaki her şeyin son bulması ve insanların diriltileceği zamandır."
       },
       {
-        "definition": "Dünya hayatının sona ermesiyle başlayan ebedî yaşamdır.",
-        "concept": "Ahiret"
+        "concept": "İsrafil",
+        "definition": "Sûra üflemekle görevli olan büyük meleklerden biridir."
+      },
+      {
+        "concept": "Mahşer",
+        "definition": "Diriltilen insanların hesap vermek üzere toplanacakları yerdir."
+      },
+      {
+        "concept": "Cennet",
+        "definition": "Müminlerin ebedî kalacakları ve mükâfatlandırılacakları yerdir."
+      },
+      {
+        "concept": "Cehennem",
+        "definition": "İnançsızların ve günahkârların ahirette ceza çekecekleri yerdir."
       }
     ],
-    "noteTitle": "2. Dünya ve Ahiret Hayatı - Önemli Ders Notları & Anahtar Kavramlar"
-  },
-  {
-    "type": "trueFalseList",
-    "questions": [
-      {
-        "isTrue": true,
-        "statement": "Ahirete iman etmek, İslam’ın inanç esasları arasında yer alır."
-      },
-      {
-        "statement": "Kıyametin ne zaman kopacağı bilgisi peygamberler tarafından tam olarak bilinmektedir.",
-        "isTrue": false
-      },
-      {
-        "isTrue": true,
-        "statement": "Ölüm, insan için bir yok oluş değil, sonsuz bir hayatın başlangıcıdır."
-      },
-      {
-        "statement": "Mahşer, insanların hesap vermeden doğrudan ayrıldıkları yerdir.",
-        "isTrue": false
-      }
-    ],
-    "isPublished": true,
-    "title": "✓/✗ Doğru - Yanlış Alıştırması"
-  },
-  {
-    "title": "❓ Kontrol Sorusu 1",
-    "question": "Sözlükte 'son, sonra olan ve son gün' anlamına gelen, dünya hayatının sona ermesiyle başlayan ebedî hayata ne denir?",
-    "type": "mcq",
-    "isPublished": true,
-    "options": [
-      "Ahiret",
-      "Kıyamet",
-      "Mizan",
-      "Baas"
-    ],
-    "correctAnswer": "Ahiret"
-  },
-  {
-    "title": "❓ Kontrol Sorusu 2",
-    "type": "mcq",
-    "question": "Ahiret hayatının aşamalarından hangisi, insanların dünyada yaptıklarının tartılacağı manevi adaletsizliksiz terazidir?",
-    "options": [
-      "Mahşer",
-      "Mizan",
-      "Cennet",
-      "Berzah"
-    ],
-    "correctAnswer": "Mizan",
+    "suggestedMinutes": 5,
     "isPublished": true
   },
   {
-    "isPublished": true,
-    "type": "mcq",
-    "correctAnswer": "Baas",
-    "options": [
-      "Baas",
-      "Kıyamet",
-      "Ölüm",
-      "Berzah"
+    "type": "categoryTable",
+    "title": "📊 2. Dünya ve Ahiret Hayatı Anlam Haritası",
+    "tableTitle": "Ahiret Hayatının Aşamaları ve Yerleri",
+    "description": "Dünya hayatından ebedî hayata geçiş aşamalarını inceleyelim.",
+    "categories": [
+      {
+        "name": "Geçiş ve Başlangıç",
+        "badge": "1. Aşama",
+        "color": "emerald",
+        "items": [
+          "Ölüm",
+          "Ecel",
+          "Berzah"
+        ]
+      },
+      {
+        "name": "Kopuş ve Diriliş",
+        "badge": "2. Aşama",
+        "color": "amber",
+        "items": [
+          "Kıyamet",
+          "İsrafil",
+          "Baas"
+        ]
+      },
+      {
+        "name": "Sonuç ve Hesap",
+        "badge": "3. Aşama",
+        "color": "indigo",
+        "items": [
+          "Mahşer",
+          "Cennet",
+          "Cehennem"
+        ]
+      }
     ],
-    "question": "İsrafil (as)'ın sûra ikinci defa üflemesiyle insanların Allah tarafından yeniden diriltilmesine ne ad verilir?",
-    "title": "❓ Kontrol Sorusu 3"
-  },
-  {
-    "options": [
-      "Ecel",
-      "Kıyamet",
-      "Mizan",
-      "Baas"
-    ],
-    "title": "✍️ Boşluk Doldurma 1",
-    "type": "fitb",
-    "correctAnswer": "Ecel",
-    "sentenceWithBlank": "Ölüm için belirlenen ve takdir edilen zamana ___ denir.",
     "isPublished": true
   },
   {
-    "isPublished": true,
-    "correctAnswer": "Mahşer",
-    "type": "fitb",
-    "sentenceWithBlank": "Öldükten sonra dirilmenin ardından insanların toplanacakları yere ___ adı verilir.",
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Ahiret inancı insana sorumluluk bilinci kazandırır.",
+    "scrambledSentence": "Ahiret inancı insana bilinci kazandırır. sorumluluk",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Dünya geçici bir imtihan salonudur.",
+    "scrambledSentence": "Dünya bir geçici salonudur. imtihan",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Ölüm yeni bir hayatın başlangıcıdır.",
+    "scrambledSentence": "yeni Ölüm başlangıcıdır. bir hayatın",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Dünya hayatı sonsuzdur ve hiç bitmeyecektir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Ölüm insan için yok oluş değil, yeni bir hayatın başlangıcıdır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Kıyametin ne zaman kopacağı sadece Allah tarafından bilinir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi dünya hayatından sonra başlayacak olan ebedî yaşamın adıdır?",
     "options": [
-      "Mahşer",
+      "Berzah",
+      "Dünya",
+      "Rüya",
+      "Ahiret"
+    ],
+    "correctAnswer": "Ahiret",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Aşağıdaki meleklerden hangisi sûra üflemekle görevlidir?",
+    "options": [
+      "İsrafil",
+      "Cebrail",
+      "Mikail",
+      "Azrail"
+    ],
+    "correctAnswer": "İsrafil",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "İnançsızların ve günahkârların ceza çekecekleri yer neresidir?",
+    "options": [
       "Cennet",
       "Cehennem",
+      "Mahşer",
       "Berzah"
     ],
-    "title": "✍️ Boşluk Doldurma 2"
+    "correctAnswer": "Cehennem",
+    "isPublished": true
   },
   {
-    "isPublished": true,
-    "title": "🎮 Kavram Avı Etkinliği",
-    "type": "activityLink",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "topicId": "x6oWj5a0vpvKvPocgEJA",
-    "activityType": "/oyunlar/kavram-avi/oyun",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "activityLabel": "Kavram Avı"
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Dünya hayatının sona ermesiyle başlayan ebedî hayata ___ denir.",
+    "options": [
+      "dünya",
+      "okul",
+      "ahiret",
+      "ev"
+    ],
+    "correctAnswer": "ahiret",
+    "isPublished": true
   },
   {
-    "activityLabel": "Kavram Eşleştirme",
-    "topicId": "x6oWj5a0vpvKvPocgEJA",
-    "isPublished": true,
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "type": "activityLink",
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "activityType": "/oyunlar/eslestirme/oyun"
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Ölüm için takdir edilen zamanın gelmesine ___ denir.",
+    "options": [
+      "kıyamet",
+      "baas",
+      "mahşer",
+      "ecel"
+    ],
+    "correctAnswer": "ecel",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Müminlerin ebedî kalacakları mükâfat yerine ___ denir.",
+    "options": [
+      "cennet",
+      "cehennem",
+      "berzah",
+      "dünya"
+    ],
+    "correctAnswer": "cennet",
+    "isPublished": true
   }
 ]

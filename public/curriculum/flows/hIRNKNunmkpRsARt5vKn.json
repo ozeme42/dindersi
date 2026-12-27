@@ -1,0 +1,544 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "İnsanlar aynı kitabı okudukları ya da aynı olaya şahit oldukları hâlde neden olayları farklı şekillerde yorumlarlar?",
+    "thoughtStarter": "Düşüncelerinizi arkadaşlarınızla paylaşarak insanların bakış açılarındaki çeşitliliği tartışabilirsiniz.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Din ve din anlayışı arasındaki temel farkları kavrayabileceksiniz.",
+      "Din anlayışındaki yorum farklılıklarının ortaya çıkış sebeplerini açıklayabileceksiniz.",
+      "İslam düşüncesindeki yorum farklılıklarının toplumsal hayata etkilerini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Kültür",
+        "definition": "Bir toplumun tarihsel süreç içinde ürettiği, benimsediği ve kuşaktan kuşağa aktardığı maddi ve manevi değerler ile yaşam tarzının tamamı."
+      },
+      {
+        "concept": "Fıkıh",
+        "definition": "İbadetler, hukuk ve günlük yaşamla ilgili pratik ameli hükümleri detaylıca inceleyen bilim dalıdır."
+      },
+      {
+        "concept": "Tasavvuf",
+        "definition": "Ahlak, ruh dünyası, nefs terbiyesi ve kalbi arınma boyutunu ön plana çıkaran düşünce ve yaşam biçimidir."
+      },
+      {
+        "concept": "Din",
+        "definition": "Allah tarafından peygamberler aracılığıyla insanları kendi özgür iradeleriyle iyiye ve doğru olana yöneltmeyi amaçlayan ilahi kurallar bütünü."
+      },
+      {
+        "concept": "Din Anlayışı",
+        "definition": "İnsanların ilahi mesajı kendi bilgi, tecrübe ve yaşam çevrelerine göre algılama, anlama ve yorumlama sürecinde ortaya koydukları farklı görüşler bütünü."
+      },
+      {
+        "concept": "Sahabe",
+        "definition": "Hz. Peygamber'i sağlığında gören, ona inanan ve bu inanç üzere vefat eden ilk Müslüman nesildir."
+      },
+      {
+        "concept": "Sünnet",
+        "definition": "Hz. Peygamber'in sözleri, davranışları ve sahabelerin yapmış olduğu olumlu tutumları onaylamasıyla oluşan ilkelere dayalı örnek yaşam modeli."
+      },
+      {
+        "concept": "Vahiy",
+        "definition": "Yüce Allah'ın insanlara iletmek istediği mesajları, emir ve yasakları peygamberlerine doğrudan veya elçi vasıtasıyla bildirmesi."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "hIRNKNunmkpRsARt5vKn",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Din Anlayışındaki Yorum Farklılıkları",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-3-1-din-anlayisindaki-yorum-farkliliklar.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "İslam dininin temel ilkeleri değişmezken, bu ilkelerin anlaşılması bireylere göre farklılık gösterebilir.",
+    "scrambledSentence": "bireylere dininin farklılık değişmezken, bu ilkeleri temel anlaşılması İslam göre ilkelerin gösterebilir.",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1. Din Anlayışındaki Yorum Farklılıkları - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Din ve Din Anlayışı Arasındaki Farklar"
+      },
+      {
+        "number": 2,
+        "title": "Yorum Farklılıklarının Ortaya Çıkış Sebepleri"
+      },
+      {
+        "number": 3,
+        "title": "Yorum Farklılıklarının Toplumsal Zenginliği"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Din ve Din Anlayışı Arasındaki Farklar",
+    "content": "<ul><li>Kur'an-ı Kerim ve sünnet kaynaklı olan, evrensel ve değişmez kurallar bütününe <mark>Din</mark> denir.</li><li>İlahi mesajın insanlar tarafından akıl ve tecrübe süzgecinden geçirilerek anlaşılma biçimine <mark>Din Anlayışı</mark> denir.</li><li>Din ilahi ve evrenseldir, din anlayışı ise beşeri ve zamana göre değişebilen bir yapıya sahiptir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-hIRNKNunmkpRsARt5vKn-10-1",
+        "question": "Aşağıdakilerden hangisi 'din' kavramının özelliklerinden biridir?",
+        "options": [
+          "Kişiden kişiye ve zamana göre değişmesi",
+          "Tamamen insanların kendi istekleriyle uydurması",
+          "Bölgelere göre farklı kurallar içermesi",
+          "Kaynağının ilahi olması ve değişmemesi"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-hIRNKNunmkpRsARt5vKn-10-2",
+        "question": "Aşağıdakilerden hangisi din anlayışının kişiden kişiye değişmesinin temel nedenlerinden biridir?",
+        "options": [
+          "İnsanların bilgi birikimi, yapısı ve çevrelerinin farklı olması",
+          "İlahi kuralların sürekli olarak güncellenmesi",
+          "Peygamberlerin farklı zamanlarda gelmiş olması",
+          "Kur'an ayetlerinin zamanla ortadan kalkması"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-hIRNKNunmkpRsARt5vKn-10-3",
+        "question": "İslam düşüncesinde ortaya çıkan yorum farklılıkları Müslümanlar için ne anlama gelmektedir?",
+        "options": [
+          "İslam dininin tamamen ortadan kalkması",
+          "Bir ayrılık sebebi değil, düşünce zenginliği",
+          "Peygamberin sünnetinin tamamen terk edilmesi",
+          "Yeni bir dinin kurulması zorunluluğu"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Yorum Farklılıklarının Ortaya Çıkış Sebepleri",
+    "content": "<ul><li>İnsanların yaratılış özelliklerinin, zevklerinin, yeteneklerinin ve bilgi birikimlerinin <mark>Beşeri Yapı</mark> gereği farklı olması.</li><li>İslam'ın kısa sürede farklı coğrafyalara yayılmasıyla Müslümanların çeşitli <mark>Kültürel Etkileşim</mark> ve geleneklerle tanışması.</li><li>Kur'an-ı Kerim'deki bazı ayetlerin ve Hz. Peygamber'in uygulamalarının farklı şekillerde <mark>Anlam ve Yorum</mark> edilmeye müsait olması.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Yüce Allah tarafından gönderilen [1] insanların iyiye yönelmesini amaçlayan ilahi kurallar bütünüdür.\nİlahi mesajın insanlar tarafından algılanma ve yorumlanma biçimine ise [2] adı verilmektedir.\nMüslümanların karşılaştıkları problemlere çözüm ararken başvurdukları temel kaynak [3] ve sünnettir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "din",
+        "hint": "İlahi kurallar bütünü"
+      },
+      {
+        "id": "2",
+        "targetWord": "din anlayışı",
+        "hint": "Beşeri ve yorumsal süreç"
+      },
+      {
+        "id": "3",
+        "targetWord": "Kur'an-ı Kerim",
+        "hint": "İslam'ın ana kitabı"
+      }
+    ],
+    "distractors": [
+      "Kültür",
+      "Tasavvuf"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Yorum Farklılıklarının Toplumsal Zenginliği",
+    "content": "<ul><li>İslam düşüncesinde ortaya çıkan farklı yorumlar fıkıh, kelam ve <mark>Tasavvuf</mark> gibi ilmi disiplinlerin doğmasını sağlamıştır.</li><li>Farklı din anlayışlarının varlığı toplumda hoşgörüyü artırarak <mark>Kültürel Zenginlik</mark> ve düşünce özgürlüğüne katkı sunmuştur.</li><li>Müslümanların karşılaştıkları yeni sorunlara çözüm bulmalarını kolaylaştırarak dinin <mark>Hayata Uyarlanması</mark> sürecini hızlandırmıştır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-hIRNKNunmkpRsARt5vKn-14-1",
+        "question": "Aşağıdakilerden hangisi İslam'ın temel kaynakları arasında yer alır?",
+        "options": [
+          "Sadece gelenek ve görenekler",
+          "Mahalli örf ve adetler",
+          "Yalnızca felsefi eserler",
+          "Kur'an-ı Kerim ve sünnet"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-hIRNKNunmkpRsARt5vKn-14-2",
+        "question": "Aşağıdakilerden hangisi din anlayışındaki yorum farklılıklarının sebeplerinden biri değildir?",
+        "options": [
+          "İlahi ilkelerin sürekli değiştirilmesi",
+          "İnsanların yapısındaki farklılıklar",
+          "Farklı coğrafyalarla etkileşim",
+          "Ayetlerin anlaşılmasındaki çeşitlilik"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-hIRNKNunmkpRsARt5vKn-14-3",
+        "question": "Hz. Muhammed'in vefatından sonra İslam'ın geniş coğrafyalara yayılması neye yol açmıştır?",
+        "options": [
+          "İslam dininin tamamen unutulmasına",
+          "Farklı kültürlerle karşılaşılmasına ve yorum çeşitliliğine",
+          "Bütün Müslümanların tek bir şehirde yaşamasına",
+          "Arap kültürünün her yerde aynı kalmasına"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-hIRNKNunmkpRsARt5vKn-14-4",
+        "question": "Aşağıdakilerden hangisi yorum farklılıklarının toplumsal faydalarından biridir?",
+        "options": [
+          "Toplumda sürekli kavgaların çıkması",
+          "İnsanların dini ibadetleri tamamen bırakması",
+          "Kültürel zenginlik ve farklılıklara saygı oluşması",
+          "Bütün mezheplerin tek bir çatı altında birleşmesi"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-hIRNKNunmkpRsARt5vKn-14-5",
+        "question": "İbadetler, hukuk ve günlük yaşamla ilgili pratik hükümleri inceleyen ilim dalı aşağıdakilerden hangisidir?",
+        "options": [
+          "Tasavvuf",
+          "Kültür",
+          "Sahabe",
+          "Fıkıh"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Kültür",
+        "definition": "Bir toplumun tarihsel süreç içinde ürettiği, benimsediği ve kuşaktan kuşağa aktardığı maddi ve manevi değerler ile yaşam tarzının tamamı."
+      },
+      {
+        "term": "Fıkıh",
+        "definition": "İbadetler, hukuk ve günlük yaşamla ilgili pratik ameli hükümleri detaylıca inceleyen bilim dalıdır."
+      },
+      {
+        "term": "Tasavvuf",
+        "definition": "Ahlak, ruh dünyası, nefs terbiyesi ve kalbi arınma boyutunu ön plana çıkaran düşünce ve yaşam biçimidir."
+      },
+      {
+        "term": "Din",
+        "definition": "Allah tarafından peygamberler aracılığıyla insanları kendi özgür iradeleriyle iyiye ve doğru olana yöneltmeyi amaçlayan ilahi kurallar bütünü."
+      },
+      {
+        "term": "Din Anlayışı",
+        "definition": "İnsanların ilahi mesajı kendi bilgi, tecrübe ve yaşam çevrelerine göre algılama, anlama ve yorumlama sürecinde ortaya koydukları farklı görüşler bütünü."
+      },
+      {
+        "term": "Sahabe",
+        "definition": "Hz. Peygamber'i sağlığında gören, ona inanan ve bu inanç üzere vefat eden ilk Müslüman nesildir."
+      },
+      {
+        "term": "Sünnet",
+        "definition": "Hz. Peygamber'in sözleri, davranışları ve sahabelerin yapmış olduğu olumlu tutumları onaylamasıyla oluşan ilkelere dayalı örnek yaşam modeli."
+      },
+      {
+        "term": "Vahiy",
+        "definition": "Yüce Allah'ın insanlara iletmek istediği mesajları, emir ve yasakları peygamberlerine doğrudan veya elçi vasıtasıyla bildirmesi."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kültür\"",
+        "scrambledWord": "ÜRÜLTK",
+        "correctAnswer": "Kültür"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Fıkıh\"",
+        "scrambledWord": "IKHFI",
+        "correctAnswer": "Fıkıh"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tasavvuf\"",
+        "scrambledWord": "VTAVAFUS",
+        "correctAnswer": "Tasavvuf"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Din\"",
+        "scrambledWord": "İND",
+        "correctAnswer": "Din"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Din Anlayışı\"",
+        "scrambledWord": "İND AAŞILIYN",
+        "correctAnswer": "Din Anlayışı"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sahabe\"",
+        "scrambledWord": "HESBAA",
+        "correctAnswer": "Sahabe"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sünnet\"",
+        "scrambledWord": "NNETÜS",
+        "correctAnswer": "Sünnet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vahiy\"",
+        "scrambledWord": "AYVHİ",
+        "correctAnswer": "Vahiy"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1. Din Anlayışındaki Yorum Farklılıkları - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Din, Allah tarafından peygamberler aracılığıyla gönderilen evrensel ve değişmez kurallar bütünüdür.",
+      "Din anlayışı, insanların ilahi mesajı kendi akıl ve tecrübelerine göre yorumlamasıyla ortaya çıkar ve beşeridir.",
+      "Yorum farklılıklarının ortaya çıkmasında insan yapısı, coğrafi yayılım ve kültürel etkileşimler etkilidir.",
+      "İslam düşüncesindeki yorum farklılıkları dinin daha iyi anlaşılmasını ve hayata uygulanmasını kolaylaştırır.",
+      "Farklı yorumlar fıkıh, kelam ve tasavvuf gibi ilim dallarının doğmasına vesile olmuştur."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Kültür",
+        "definition": "Bir toplumun tarihsel süreç içinde ürettiği, benimsediği ve kuşaktan kuşağa aktardığı maddi ve manevi değerler ile yaşam tarzının tamamı."
+      },
+      {
+        "concept": "Fıkıh",
+        "definition": "İbadetler, hukuk ve günlük yaşamla ilgili pratik ameli hükümleri detaylıca inceleyen bilim dalıdır."
+      },
+      {
+        "concept": "Tasavvuf",
+        "definition": "Ahlak, ruh dünyası, nefs terbiyesi ve kalbi arınma boyutunu ön plana çıkaran düşünce ve yaşam biçimidir."
+      },
+      {
+        "concept": "Din",
+        "definition": "Allah tarafından peygamberler aracılığıyla insanları kendi özgür iradeleriyle iyiye ve doğru olana yöneltmeyi amaçlayan ilahi kurallar bütünü."
+      },
+      {
+        "concept": "Din Anlayışı",
+        "definition": "İnsanların ilahi mesajı kendi bilgi, tecrübe ve yaşam çevrelerine göre algılama, anlama ve yorumlama sürecinde ortaya koydukları farklı görüşler bütünü."
+      },
+      {
+        "concept": "Sahabe",
+        "definition": "Hz. Peygamber'i sağlığında gören, ona inanan ve bu inanç üzere vefat eden ilk Müslüman nesildir."
+      },
+      {
+        "concept": "Sünnet",
+        "definition": "Hz. Peygamber'in sözleri, davranışları ve sahabelerin yapmış olduğu olumlu tutumları onaylamasıyla oluşan ilkelere dayalı örnek yaşam modeli."
+      },
+      {
+        "concept": "Vahiy",
+        "definition": "Yüce Allah'ın insanlara iletmek istediği mesajları, emir ve yasakları peygamberlerine doğrudan veya elçi vasıtasıyla bildirmesi."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1. Din Anlayışındaki Yorum Farklılıkları Anlam Haritası",
+    "tableTitle": "Temel Kavramlar ve Özellikler",
+    "description": "Konunun temel yapı taşlarını oluşturan kavramlar ve özellikleri:",
+    "categories": [
+      {
+        "name": "Din Kavramı",
+        "badge": "İlahi Kaynak",
+        "color": "emerald",
+        "items": [
+          "Kur'an ve sünnet kaynaklıdır",
+          "Evrensel ve değişmezdir",
+          "Müslümanlar için bağlayıcıdır"
+        ]
+      },
+      {
+        "name": "Din Anlayışı",
+        "badge": "Beşeri Yorum",
+        "color": "amber",
+        "items": [
+          "Kişiye ve zamana göre değişebilir",
+          "Bireysel birer görüş niteliğindedir",
+          "Akıl ve tecrübe ürünüdür"
+        ]
+      },
+      {
+        "name": "Yorum Sebepleri",
+        "badge": "Çeşitlilik",
+        "color": "indigo",
+        "items": [
+          "İnsanların yaratılış farklılıkları",
+          "Farklı coğrafya ve kültürler",
+          "Metinlerin yorumlanmaya elverişli olması"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Din ilahi kurallardan oluşur ve değişmez.",
+    "scrambledSentence": "ilahi Din oluşur değişmez. ve kurallardan",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Din anlayışı zamana göre farklılık gösterebilir.",
+    "scrambledSentence": "Din zamana farklılık anlayışı gösterebilir. göre",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Yorum farklılıkları toplumsal birer zenginliktir.",
+    "scrambledSentence": "Yorum birer zenginliktir. farklılıkları toplumsal",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Din, Allah tarafından peygamberler aracılığıyla gönderilen ilahi kurallar bütünüdür.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Din anlayışı kişiye, ortama ve zamana göre değişmeyen mutlak kurallardır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "İslam düşüncesindeki yorum farklılıkları Müslümanlar için bir zenginlik kabul edilir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi din ve din anlayışı arasındaki farkı en iyi özetler?",
+    "options": [
+      "Din kişiye göre değişir, din anlayışı ise her zaman aynı kalır.",
+      "İkisi de tamamen aynı anlama gelen kavramlardır.",
+      "Din ilahi ve evrenseldir, din anlayışı ise beşeri ve değişkendir.",
+      "Din insan yapımıdır, din anlayışı ise Allah tarafından gönderilir."
+    ],
+    "correctAnswer": "Din ilahi ve evrenseldir, din anlayışı ise beşeri ve değişkendir.",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "İslam'ın farklı coğrafyalara yayılmasıyla birlikte aşağıdakilerden hangisi gözlenmiştir?",
+    "options": [
+      "İslam dini bütün özelliklerini tamamen kaybetmiştir.",
+      "Tüm Müslümanlar aynı yaşam tarzını benimsemiştir.",
+      "Vahiy süreci peygamberin vefatından sonra da devam etmiştir.",
+      "Farklı kültürlerin etkisiyle din anlayışında çeşitlilik oluşmuştur."
+    ],
+    "correctAnswer": "Farklı kültürlerin etkisiyle din anlayışında çeşitlilik oluşmuştur.",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Ahlak, ruh dünyası ve nefs terbiyesini ön plana çıkaran ilim dalı hangisidir?",
+    "options": [
+      "Tasavvuf",
+      "Fıkıh",
+      "Sahabe",
+      "Sünnet"
+    ],
+    "correctAnswer": "Tasavvuf",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "İlahi mesajın insanlar tarafından anlaşıldığı biçime ___ denir.",
+    "options": [
+      "vahiy",
+      "din anlayışı",
+      "sünnet",
+      "fıkıh"
+    ],
+    "correctAnswer": "din anlayışı",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Hz. Peygamber'i sağlığında gören ilk Müslüman nesle ___ adı verilir.",
+    "options": [
+      "alim",
+      "veli",
+      "sahabe",
+      "sufi"
+    ],
+    "correctAnswer": "sahabe",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "İbadetler ve günlük yaşam kurallarını inceleyen bilim dalı ___ olarak adlandırılır.",
+    "options": [
+      "tasavvuf",
+      "kültür",
+      "kelam",
+      "fıkıh"
+    ],
+    "correctAnswer": "fıkıh",
+    "isPublished": true
+  }
+]

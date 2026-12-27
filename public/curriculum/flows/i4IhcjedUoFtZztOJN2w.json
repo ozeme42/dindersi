@@ -1,0 +1,544 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Bir zafere ulaştığınızda veya çok istediğiniz bir şey gerçekleştiğinde ilk ne yaparsınız?",
+    "thoughtStarter": "Başarı anlarında gösterilen tutumlar üzerine düşünelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Nasr suresinin anlamını ve temel mesajlarını kavrayabileceksiniz.",
+      "Surede geçen temel kavramların dini anlamlarını açıklayabileceksiniz.",
+      "Hz. Muhammed'in (sav) fetih sonrası sergilediği örnek davranışları yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Nasr Suresi",
+        "definition": "Mekke'nin fethini müjdeleyen ve adını ilk ayetindeki yardım kelimesinden alan suredir."
+      },
+      {
+        "concept": "İstiğfar",
+        "definition": "Yüce Allah'tan bağışlanma ve af dileğinde bulunmaktır."
+      },
+      {
+        "concept": "Hamt",
+        "definition": "Allah'ı iyilik, güzellik, üstünlük ve erdemle nitelemek ve O'na övgüde bulunmaktır."
+      },
+      {
+        "concept": "Mağfiret",
+        "definition": "İşlenen günahların ilahi rahmetle örtülmesi ve kişinin cezadan korunmasıdır."
+      },
+      {
+        "concept": "Tespih",
+        "definition": "Allah'ı her türlü eksiklikten uzak tutmak ve O'nun yüceliğini dile getirmektir."
+      },
+      {
+        "concept": "Tevvâb",
+        "definition": "Tövbeleri çok kabul eden ve kullarının tövbelerini bağışlayan ilahi bir sıfattır."
+      },
+      {
+        "concept": "Fatiha",
+        "definition": "Kur'an'ın ilk sırasında yer alan, namazlarda okunan yedi ayetten oluşan suredir."
+      },
+      {
+        "concept": "Nasr",
+        "definition": "Sözlük anlamı yardım etmek olan ve surenin ilk ayetinde geçen kelimedir."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "topicId": "i4IhcjedUoFtZztOJN2w",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Bir Sure Öğreniyorum: Nasr Suresi",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-4-4-bir-sure-ogreniyorum-nasr-suresi.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Nasr suresi, İslam tarihinin dönüm noktalarından biri olan Mekke fethini anlatır.",
+    "scrambledSentence": "Nasr biri İslam suresi, olan anlatır. Mekke noktalarından dönüm fethini tarihinin",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "4. Bir Sure Öğreniyorum: Nasr Suresi - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Nasr Suresi'nin Önemi"
+      },
+      {
+        "number": 2,
+        "title": "Peygamberimizin Örnekliği"
+      },
+      {
+        "number": 3,
+        "title": "Surenin Mesajı"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Nasr Suresi'nin Önemi",
+    "content": "<ul><li>Sure adını <mark>Nasr</mark> kelimesinden alır ve Allah'ın yardımını ifade eder.</li><li>Müslümanların zorluklar karşısında kazandığı <mark>Mekke'nin Fethi</mark> müjdelenmiştir.</li><li>İnsanların akın akın İslam'a girmesiyle İslam'ın zaferi pekişmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-i4IhcjedUoFtZztOJN2w-10-1",
+        "question": "Nasr suresi adını hangi kelimeden almıştır?",
+        "options": [
+          "Nasr",
+          "Fetih",
+          "Tevvâb",
+          "Hamt"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-i4IhcjedUoFtZztOJN2w-10-2",
+        "question": "Surede hangi tarihi olay müjdelenmiştir?",
+        "options": [
+          "Hicret",
+          "Mekke'nin Fethi",
+          "Bedir Savaşı",
+          "Uhud Savaşı"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-i4IhcjedUoFtZztOJN2w-10-3",
+        "question": "Surede Müslümanlara ne yapmaları emredilmiştir?",
+        "options": [
+          "Savaşmak",
+          "Ticaret yapmak",
+          "Hamt ve istiğfar",
+          "Göç etmek"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Peygamberimizin Örnekliği",
+    "content": "<ul><li>Hz. Muhammed (sav) fetih sonrası <mark>tespih</mark> ederek Allah'ı yüceltmiştir.</li><li>Peygamberimiz her zaman <mark>hamt</mark> ederek Allah'a şükretmiştir.</li><li>Hatalara karşı <mark>istiğfar</mark> ederek Müslümanlara en güzel örnek olmuştur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Nasr suresi, İslam'ın yayılışındaki [1] müjdeler.\nSurede Allah'ı [2] etmek ve O'ndan bağışlanma dilemek öğütlenir.\nAllah, tövbeleri çok kabul eden [3] sıfatıyla anılır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "zaferi",
+        "hint": "Başarı anlamında"
+      },
+      {
+        "id": "2",
+        "targetWord": "tespih",
+        "hint": "Eksiklikten uzak tutmak"
+      },
+      {
+        "id": "3",
+        "targetWord": "Tevvâb",
+        "hint": "Tövbe edenleri seven"
+      }
+    ],
+    "distractors": [
+      "yardım",
+      "mağfiret"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Surenin Mesajı",
+    "content": "<ul><li>Allah'ın yardımı geldiğinde O'na yönelmek gerekir.</li><li>Başarılar karşısında kibirlenmek yerine <mark>mağfiret</mark> dilemek esastır.</li><li>Allah'ın <mark>Tevvâb</mark> ismi, tövbelerin kabul edileceğinin güvencesidir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-i4IhcjedUoFtZztOJN2w-14-1",
+        "question": "Nasr suresi kaç ayettir?",
+        "options": [
+          "3",
+          "5",
+          "7",
+          "10"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-i4IhcjedUoFtZztOJN2w-14-2",
+        "question": "İstiğfar nedir?",
+        "options": [
+          "Övmek",
+          "Af dilemek",
+          "Savaşmak",
+          "Yürümek"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-i4IhcjedUoFtZztOJN2w-14-3",
+        "question": "Tevvâb ne demektir?",
+        "options": [
+          "Güçlü",
+          "Zengin",
+          "Tövbeleri kabul eden",
+          "Adaletli"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-i4IhcjedUoFtZztOJN2w-14-4",
+        "question": "Hamt ne demektir?",
+        "options": [
+          "Yermek",
+          "Korkmak",
+          "Gülmek",
+          "Övmek"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-i4IhcjedUoFtZztOJN2w-14-5",
+        "question": "Nasr suresi nerede okunur?",
+        "options": [
+          "Namazlarda",
+          "Düğünlerde",
+          "Sadece bayramda",
+          "Hiçbir yerde"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Nasr Suresi",
+        "definition": "Mekke'nin fethini müjdeleyen ve adını ilk ayetindeki yardım kelimesinden alan suredir."
+      },
+      {
+        "term": "İstiğfar",
+        "definition": "Yüce Allah'tan bağışlanma ve af dileğinde bulunmaktır."
+      },
+      {
+        "term": "Hamt",
+        "definition": "Allah'ı iyilik, güzellik, üstünlük ve erdemle nitelemek ve O'na övgüde bulunmaktır."
+      },
+      {
+        "term": "Mağfiret",
+        "definition": "İşlenen günahların ilahi rahmetle örtülmesi ve kişinin cezadan korunmasıdır."
+      },
+      {
+        "term": "Tespih",
+        "definition": "Allah'ı her türlü eksiklikten uzak tutmak ve O'nun yüceliğini dile getirmektir."
+      },
+      {
+        "term": "Tevvâb",
+        "definition": "Tövbeleri çok kabul eden ve kullarının tövbelerini bağışlayan ilahi bir sıfattır."
+      },
+      {
+        "term": "Fatiha",
+        "definition": "Kur'an'ın ilk sırasında yer alan, namazlarda okunan yedi ayetten oluşan suredir."
+      },
+      {
+        "term": "Nasr",
+        "definition": "Sözlük anlamı yardım etmek olan ve surenin ilk ayetinde geçen kelimedir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Nasr Suresi\"",
+        "scrambledWord": "NSRA RSUİES",
+        "correctAnswer": "Nasr Suresi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İstiğfar\"",
+        "scrambledWord": "SFĞRİAİT",
+        "correctAnswer": "İstiğfar"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hamt\"",
+        "scrambledWord": "HMAT",
+        "correctAnswer": "Hamt"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mağfiret\"",
+        "scrambledWord": "ĞRAMFTEİ",
+        "correctAnswer": "Mağfiret"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tespih\"",
+        "scrambledWord": "SHİPTE",
+        "correctAnswer": "Tespih"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevvâb\"",
+        "scrambledWord": "EVVBÂT",
+        "correctAnswer": "Tevvâb"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Fatiha\"",
+        "scrambledWord": "HİFATA",
+        "correctAnswer": "Fatiha"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Nasr\"",
+        "scrambledWord": "ASRN",
+        "correctAnswer": "Nasr"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "4. Bir Sure Öğreniyorum: Nasr Suresi - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Nasr suresi Mekke'nin fethini müjdeler.",
+      "Surede hamt, tespih ve istiğfar kavramları öne çıkar.",
+      "Hz. Muhammed (sav) fetih sonrası şükrünü artırmıştır.",
+      "Allah tövbeleri çok kabul edendir (Tevvâb).",
+      "Sure namazlarda Fatiha'dan sonra okunabilir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Nasr Suresi",
+        "definition": "Mekke'nin fethini müjdeleyen ve adını ilk ayetindeki yardım kelimesinden alan suredir."
+      },
+      {
+        "concept": "İstiğfar",
+        "definition": "Yüce Allah'tan bağışlanma ve af dileğinde bulunmaktır."
+      },
+      {
+        "concept": "Hamt",
+        "definition": "Allah'ı iyilik, güzellik, üstünlük ve erdemle nitelemek ve O'na övgüde bulunmaktır."
+      },
+      {
+        "concept": "Mağfiret",
+        "definition": "İşlenen günahların ilahi rahmetle örtülmesi ve kişinin cezadan korunmasıdır."
+      },
+      {
+        "concept": "Tespih",
+        "definition": "Allah'ı her türlü eksiklikten uzak tutmak ve O'nun yüceliğini dile getirmektir."
+      },
+      {
+        "concept": "Tevvâb",
+        "definition": "Tövbeleri çok kabul eden ve kullarının tövbelerini bağışlayan ilahi bir sıfattır."
+      },
+      {
+        "concept": "Fatiha",
+        "definition": "Kur'an'ın ilk sırasında yer alan, namazlarda okunan yedi ayetten oluşan suredir."
+      },
+      {
+        "concept": "Nasr",
+        "definition": "Sözlük anlamı yardım etmek olan ve surenin ilk ayetinde geçen kelimedir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 4. Bir Sure Öğreniyorum: Nasr Suresi Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Surede geçen temel kavramların kategorize edilmiş hali:",
+    "categories": [
+      {
+        "name": "İbadet",
+        "badge": "Dini Eylem",
+        "color": "emerald",
+        "items": [
+          "Hamt",
+          "Tespih",
+          "İstiğfar"
+        ]
+      },
+      {
+        "name": "İlahi Sıfat",
+        "badge": "Allah'ın Adı",
+        "color": "amber",
+        "items": [
+          "Tevvâb",
+          "Rahman",
+          "Rahîm"
+        ]
+      },
+      {
+        "name": "Tarihi Olay",
+        "badge": "Dönüm Noktası",
+        "color": "indigo",
+        "items": [
+          "Mekke'nin Fethi",
+          "İslam'ın Yayılışı",
+          "İlahi Yardım"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Nasr suresi Mekke fethini müjdeler.",
+    "scrambledSentence": "suresi Mekke müjdeler. Nasr fethini",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Allah'a hamt etmek gerekir.",
+    "scrambledSentence": "hamt gerekir. etmek Allah'a",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Tövbeleri çok kabul eden Allah'tır.",
+    "scrambledSentence": "çok Tövbeleri eden Allah'tır. kabul",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Nasr suresi Mekke'nin fethinden önce inmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Nasr suresi Kur'an'ın en uzun suresidir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Nasr suresinde Allah'tan bağışlanma dilenmesi istenir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Nasr suresinin temel konusu nedir?",
+    "options": [
+      "Namaz",
+      "Oruç",
+      "Zekat",
+      "Mekke'nin Fethi"
+    ],
+    "correctAnswer": "Mekke'nin Fethi",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Hamt etmek ne anlama gelir?",
+    "options": [
+      "Övmek",
+      "Kızmak",
+      "Üzülmek",
+      "Kaçmak"
+    ],
+    "correctAnswer": "Övmek",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Tespih etmek ne demektir?",
+    "options": [
+      "Savaşmak",
+      "Eksiklikten uzak tutmak",
+      "Yemek yemek",
+      "Uyuyakalmak"
+    ],
+    "correctAnswer": "Eksiklikten uzak tutmak",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Nasr suresi ___ müjdeler.",
+    "options": [
+      "savaşı",
+      "kıtlığı",
+      "fethi",
+      "hastalığı"
+    ],
+    "correctAnswer": "fethi",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Allah tövbeleri çok kabul eden ___ sıfatına sahiptir.",
+    "options": [
+      "Rahman",
+      "Adil",
+      "Kadir",
+      "Tevvâb"
+    ],
+    "correctAnswer": "Tevvâb",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "İstiğfar etmek ___ dilemektir.",
+    "options": [
+      "af",
+      "para",
+      "yemek",
+      "eşya"
+    ],
+    "correctAnswer": "af",
+    "isPublished": true
+  }
+]

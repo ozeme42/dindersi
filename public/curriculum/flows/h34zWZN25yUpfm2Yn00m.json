@@ -1,0 +1,553 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Doğup büyüdüğünüz topraklardan inancınız ve hayatınızのため zorla göç etmek zorunda kalsaydınız neler hissederdiniz?",
+    "thoughtStarter": "Mekke'den Medine'ye uzanan zorlu göç yolculuğunun sebeplerini ve fedakârlıklarını birlikte düşünelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Hz. Muhammed'in Mekke dönemindeki davet faaliyetlerini ve karşılaştığı zorlukları kavrayabileceksiniz.",
+      "Fetretülvahiy kavramını ve ilk Müslümanların yaşadığı dönemi açıklayabileceksiniz.",
+      "Hicret olayının gerçekleşme şartlarını ve İslam tarihindeki önemini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Cahiliye Dönemi",
+        "definition": "İslamiyet öncesi Mekke'de putperestliğin, ahlaki yozlaşmanın ve batıl inançların yaygın olduğu dönem."
+      },
+      {
+        "concept": "Muhammedülemîn",
+        "definition": "Hz. Muhammed'in dürüstlüğü ve güvenilirliği sebebiyle Mekkeliler tarafından verilen unvan."
+      },
+      {
+        "concept": "İlk Vahiy",
+        "definition": "610 yılında Kadir Gecesi'nde Hira Mağarası'nda Alak suresinin ilk beş ayetinin indirilmesi."
+      },
+      {
+        "concept": "Fetretülvahiy",
+        "definition": "İlk vahiyden sonra bir süre vahyin kesilmesi ve gelmemesi durumu."
+      },
+      {
+        "concept": "Darülerkâm",
+        "definition": "Erkam bin Ebülerkam'ın Safa Tepesi yakınlarındaki evi olup ilk Müslümanların gizli toplantı yeri."
+      },
+      {
+        "concept": "Tevhit",
+        "definition": "Allah'ın (cc) birliğini ve eşi benzeri olmadığını kabul edip O'na ortak koşmamak."
+      },
+      {
+        "concept": "Habeşistan'a Hicret",
+        "definition": "Mekkeli müşriklerin baskı ve işkencelerinden kaçan Müslümanların Necaşi'nin ülkesine göç etmesi."
+      },
+      {
+        "concept": "Hicret",
+        "definition": "Hz. Muhammed ve Müslümanların 622 yılında baskılar nedeniyle Mekke'den Medine'ye göç etmesi."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 4.ÜNİTE – Peygamber Olarak Hz. Muhammed",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-dkab-unite-4.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Hz. Muhammed Mekke döneminde İslam'ı tebliğ ederken büyük zorluklarla karşılaşmıştır.",
+    "scrambledSentence": "karşılaşmıştır. döneminde İslam'ı tebliğ Hz. büyük Muhammed Mekke ederken zorluklarla",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "4.ÜNİTE – Peygamber Olarak Hz. Muhammed - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Hz. Muhammed'in (SAV) Daveti: Mekke Dönemi"
+      },
+      {
+        "number": 2,
+        "title": "2. Hicret"
+      },
+      {
+        "number": 3,
+        "title": "3. Hz. Muhammed'in (SAV) Daveti: Medine Dönemi"
+      },
+      {
+        "number": 4,
+        "title": "4. Bir Sure Öğreniyorum: Nasr Suresi"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Hz. Muhammed'in Hayatı ve İlk Vahiy",
+    "content": "<ul><li>Hz. Muhammed miladi <mark>20 Nisan 571</mark> tarihinde Mekke'de dünyaya gelmiştir.</li><li>Güvenilir kişiliğinden dolayı kendisine <mark>Muhammedülemîn</mark> denilmekteydi.</li><li>610 yılında Ramazan ayında <mark>Hira Mağarası</mark>'nda ilk vahiy inmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-h34zWZN25yUpfm2Yn00m-10-1",
+        "question": "Hz. Muhammed'e ilk vahiy nerede inmiştir?",
+        "options": [
+          "Hira Mağarası",
+          "Sevr Mağarası",
+          "Kâbe",
+          "Safa Tepesi"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-h34zWZN25yUpfm2Yn00m-10-2",
+        "question": "İlk vahyin indiği sure hangisidir?",
+        "options": [
+          "Nasr Suresi",
+          "Alak Suresi",
+          "İhlas Suresi",
+          "Fatiha Suresi"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-h34zWZN25yUpfm2Yn00m-10-3",
+        "question": "İlk Müslümanların gizli toplantı yaptığı ev kime aittir?",
+        "options": [
+          "Ebu Bekir",
+          "Hz. Ali",
+          "Erkam bin Ebülerkam",
+          "Varaka bin Nevfel"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Davet Süreci: Gizli ve Açıktan Davet",
+    "content": "<ul><li>Vahyin bir süre kesilmesi dönemine <mark>fetretülvahiy</mark> adı verilmiştir.</li><li>İlk Müslümanlar <mark>Darülerkâm</mark> evinde toplanarak ibadet ediyorlardı.</li><li>Peygamberimiz dördüncü yıldan itibaren İslam'ı <mark>açıktan</mark> anlatmaya başlamıştır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Hz. Muhammed'e peygamberlik verilmeden önce Mekke'de yaşanan yozlaşma dönemine [1] denilirdi.\nVahyin bir süre kesildiği dönemin ardından Müslümanlar [2] evinde gizlice toplanıyorlardı.\nMekkeli müşriklerin artan baskıları üzerine Müslümanlar 622 yılında [3] olayını gerçekleştirdiler.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Cahiliye",
+        "hint": "İslam öncesi dönemin adı"
+      },
+      {
+        "id": "2",
+        "targetWord": "Darülerkâm",
+        "hint": "Erkam'ın evi"
+      },
+      {
+        "id": "3",
+        "targetWord": "Hicret",
+        "hint": "Medine'ye göç"
+      }
+    ],
+    "distractors": [
+      "Medine",
+      "Habeşistan"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Müşriklerin Baskıları ve Habeşistan'a Hicret",
+    "content": "<ul><li>Tevhit inancının yayılmasından rahatsız olan müşrikler <mark>şiddet</mark> uygulamıştır.</li><li>Hz. Peygamber davasından asla vazgeçmeyeceğini <mark>kararlılıkla</mark> ifade etmiştir.</li><li>Baskılar artınca bazı Müslümanlar adil kral <mark>Necaşi</mark>'nin ülkesine göç etmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Hicret Olayı",
+    "content": "<ul><li>Hicret sözlükte bir yerden başka bir yere <mark>göç etme</mark> anlamına gelir.</li><li>Müslümanlar baskılardan kurtulmak için <mark>622</mark> yılında Mekke'den Medine'ye göç etmiştir.</li><li>Hicret olayı İslam tarihinde bir <mark>dönüm noktası</mark> kabul edilmektedir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-h34zWZN25yUpfm2Yn00m-14-1",
+        "question": "Aşağıdakilerden hangisi Cahiliye dönemi özelliklerinden biri değildir?",
+        "options": [
+          "Tevhit inancının yaygın olması",
+          "Putperestlik",
+          "Kan davaları",
+          "Kadınlara değer verilmemesi"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-h34zWZN25yUpfm2Yn00m-14-2",
+        "question": "Fetretülvahiy ne anlama gelmektedir?",
+        "options": [
+          "İlk vahyin gelişi",
+          "Vahyin bir süre kesilmesi",
+          "Hicretin başlaması",
+          "Açıktan davet süreci"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-h34zWZN25yUpfm2Yn00m-14-3",
+        "question": "Hangi sahabe ilk Müslümanlardandır ve Peygamberimizin yakın dostudur?",
+        "options": [
+          "Ebu Leheb",
+          "Ebu Cehil",
+          "Hz. Ebu Bekir",
+          "Varaka bin Nevfel"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-h34zWZN25yUpfm2Yn00m-14-4",
+        "question": "Müslümanların ilk hicret ettiği yer neresidir?",
+        "options": [
+          "Medine",
+          "Taif",
+          "Kudüs",
+          "Habeşistan"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-h34zWZN25yUpfm2Yn00m-14-5",
+        "question": "Hicret hangi miladi yılda gerçekleşmiştir?",
+        "options": [
+          "622",
+          "610",
+          "571",
+          "630"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 4.ÜNİTE – Peygamber Olarak Hz. Muhammed – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Cahiliye Dönemi",
+        "definition": "İslamiyet öncesi Mekke'de putperestliğin, ahlaki yozlaşmanın ve batıl inançların yaygın olduğu dönem."
+      },
+      {
+        "term": "Muhammedülemîn",
+        "definition": "Hz. Muhammed'in dürüstlüğü ve güvenilirliği sebebiyle Mekkeliler tarafından verilen unvan."
+      },
+      {
+        "term": "İlk Vahiy",
+        "definition": "610 yılında Kadir Gecesi'nde Hira Mağarası'nda Alak suresinin ilk beş ayetinin indirilmesi."
+      },
+      {
+        "term": "Fetretülvahiy",
+        "definition": "İlk vahiyden sonra bir süre vahyin kesilmesi ve gelmemesi durumu."
+      },
+      {
+        "term": "Darülerkâm",
+        "definition": "Erkam bin Ebülerkam'ın Safa Tepesi yakınlarındaki evi olup ilk Müslümanların gizli toplantı yeri."
+      },
+      {
+        "term": "Tevhit",
+        "definition": "Allah'ın (cc) birliğini ve eşi benzeri olmadığını kabul edip O'na ortak koşmamak."
+      },
+      {
+        "term": "Habeşistan'a Hicret",
+        "definition": "Mekkeli müşriklerin baskı ve işkencelerinden kaçan Müslümanların Necaşi'nin ülkesine göç etmesi."
+      },
+      {
+        "term": "Hicret",
+        "definition": "Hz. Muhammed ve Müslümanların 622 yılında baskılar nedeniyle Mekke'den Medine'ye göç etmesi."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cahiliye Dönemi\"",
+        "scrambledWord": "LİCEYAHİ NEÖİMD",
+        "correctAnswer": "Cahiliye Dönemi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Muhammedülemîn\"",
+        "scrambledWord": "UEÎMMENMDÜLMAH",
+        "correctAnswer": "Muhammedülemîn"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İlk Vahiy\"",
+        "scrambledWord": "LKİ VHAYİ",
+        "correctAnswer": "İlk Vahiy"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Fetretülvahiy\"",
+        "scrambledWord": "FETEÜAVRLTHYİ",
+        "correctAnswer": "Fetretülvahiy"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Darülerkâm\"",
+        "scrambledWord": "DRLKAREMÂÜ",
+        "correctAnswer": "Darülerkâm"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevhit\"",
+        "scrambledWord": "EVHİTT",
+        "correctAnswer": "Tevhit"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Habeşistan'a Hicret\"",
+        "scrambledWord": "HİBŞ'SATNAEA RTİECH",
+        "correctAnswer": "Habeşistan'a Hicret"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hicret\"",
+        "scrambledWord": "İRHTCE",
+        "correctAnswer": "Hicret"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "4.ÜNİTE – Peygamber Olarak Hz. Muhammed - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Hz. Muhammed 20 Nisan 571'de Mekke'de doğmuş ve güvenilirliğinden dolayı Muhammedülemîn olarak tanınmıştır.",
+      "İlk vahiy 610 yılında Ramazan ayında Hira Mağarasında Alak suresinin ilk beş ayetiyle gelmiştir.",
+      "İslam'ın ilk yıllarında gizli davet yapılmış ve Erkam bin Ebülerkam'ın evi merkez olarak kullanılmıştır.",
+      "Müşriklerin baskı ve işkenceleri artınca Müslümanlar önce Habeşistan'a ardından Medine'ye hicret etmiştir.",
+      "Hicret 622 yılında gerçekleştirilmiş olup İslam tarihinde yeni bir dönemin başlangıcı olmuştur."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Cahiliye Dönemi",
+        "definition": "İslamiyet öncesi Mekke'de putperestliğin, ahlaki yozlaşmanın ve batıl inançların yaygın olduğu dönem."
+      },
+      {
+        "concept": "Muhammedülemîn",
+        "definition": "Hz. Muhammed'in dürüstlüğü ve güvenilirliği sebebiyle Mekkeliler tarafından verilen unvan."
+      },
+      {
+        "concept": "İlk Vahiy",
+        "definition": "610 yılında Kadir Gecesi'nde Hira Mağarası'nda Alak suresinin ilk beş ayetinin indirilmesi."
+      },
+      {
+        "concept": "Fetretülvahiy",
+        "definition": "İlk vahiyden sonra bir süre vahyin kesilmesi ve gelmemesi durumu."
+      },
+      {
+        "concept": "Darülerkâm",
+        "definition": "Erkam bin Ebülerkam'ın Safa Tepesi yakınlarındaki evi olup ilk Müslümanların gizli toplantı yeri."
+      },
+      {
+        "concept": "Tevhit",
+        "definition": "Allah'ın (cc) birliğini ve eşi benzeri olmadığını kabul edip O'na ortak koşmamak."
+      },
+      {
+        "concept": "Habeşistan'a Hicret",
+        "definition": "Mekkeli müşriklerin baskı ve işkencelerinden kaçan Müslümanların Necaşi'nin ülkesine göç etmesi."
+      },
+      {
+        "concept": "Hicret",
+        "definition": "Hz. Muhammed ve Müslümanların 622 yılında baskılar nedeniyle Mekke'den Medine'ye göç etmesi."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 4.ÜNİTE – Peygamber Olarak Hz. Muhammed Anlam Haritası",
+    "tableTitle": "Mekke Dönemi ve Hicret Temel Unsurları",
+    "description": "Konunun ana başlıklarını ve kavramlarını kategorize edelim.",
+    "categories": [
+      {
+        "name": "Önemli Mekânlar",
+        "badge": "Mekân",
+        "color": "emerald",
+        "items": [
+          "Hira Mağarası",
+          "Darülerkâm",
+          "Safa Tepesi"
+        ]
+      },
+      {
+        "name": "Önemli Olaylar",
+        "badge": "Olay",
+        "color": "amber",
+        "items": [
+          "İlk Vahiy",
+          "Fetretülvahiy",
+          "Hicret"
+        ]
+      },
+      {
+        "name": "Temel Kavramlar",
+        "badge": "Kavram",
+        "color": "indigo",
+        "items": [
+          "Cahiliye",
+          "Tevhit",
+          "Muhammedülemîn"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Hz Muhammed Mekke'de dünyaya gözlerini açtı.",
+    "scrambledSentence": "Hz açtı. gözlerini dünyaya Mekke'de Muhammed",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "İlk vahiy Hira Mağarasında nazil oldu.",
+    "scrambledSentence": "Mağarasında nazil vahiy Hira oldu. İlk",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Müslümanlar baskılar yüzünden Medineye göç etti.",
+    "scrambledSentence": "Müslümanlar göç yüzünden baskılar Medineye etti.",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Hz. Muhammed'e ilk vahiy Hira Mağarasında inmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Mekkeli müşrikler ilk günden itibaren İslamiyet'i sevinçle karşılamışlardır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Hicret olayı 622 yılında gerçekleşmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi ilk Müslümanlardan biri değildir?",
+    "options": [
+      "Hz. Hatice",
+      "Hz. Ali",
+      "Hz. Ebu Bekir",
+      "Ebu Leheb"
+    ],
+    "correctAnswer": "Ebu Leheb",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Hz. Peygamber'in davasından vazgeçmesi için güneşi ve ayı verseler bile vazgeçmeyeceğini söylediği amcası kimdir?",
+    "options": [
+      "Ebu Talib",
+      "Ebu Leheb",
+      "Abdülmuttalib",
+      "Abbas"
+    ],
+    "correctAnswer": "Ebu Talib",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Hicret kelimesinin sözlük anlamı aşağıdakilerden hangisidir?",
+    "options": [
+      "Ticaret yapmak",
+      "Bir yerden başka bir yere göç etmek",
+      "İlim öğrenmek",
+      "Kâbe'yi ziyaret etmek"
+    ],
+    "correctAnswer": "Bir yerden başka bir yere göç etmek",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Hz. Muhammed'in dürüstlüğünden dolayı halk ona ___ lakabını vermişti.",
+    "options": [
+      "Cahiliye",
+      "Tevhit",
+      "Muhammedülemîn",
+      "Necaşi"
+    ],
+    "correctAnswer": "Muhammedülemîn",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Vahyin bir süre kesilmesi olayına ___ denir.",
+    "options": [
+      "hicret",
+      "tevhit",
+      "tebliğ",
+      "fetretülvahiy"
+    ],
+    "correctAnswer": "fetretülvahiy",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Müslümanlar Mekke'deki baskılardan dolayı ilk olarak ___ ülkesine hicret etmişlerdir.",
+    "options": [
+      "Habeşistan",
+      "Medine",
+      "Taif",
+      "Yemen"
+    ],
+    "correctAnswer": "Habeşistan",
+    "isPublished": true
+  }
+]

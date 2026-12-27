@@ -1,22 +1,78 @@
 [
   {
-    "thoughtStarter": "Sizce bir şeyin var olduğuna inanmak için onu mutlaka gözümüzle görmemiz şart mıdır? Arkadaşlarınızla paylaşın.",
     "type": "hookQuestion",
-    "tag": "Merak & Düşünce Sorusu",
-    "isPublished": true,
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
-    "question": "Gözümüzle göremediğimiz ama varlığını kesin olarak bildiğimiz sevgi ve akıl gibi kavramlar hayatımızı nasıl etkiler?"
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Gözümüzle göremediğimiz ama varlığını kesin olarak bildiğimiz sevgi, akıl veya melek gibi kavramları nasıl kavrarız?",
+    "thoughtStarter": "Kâinattaki tüm varlıkların sadece gözle görülenlerden ibaret olup olmadığını arkadaşlarınızla tartışın.",
+    "isPublished": true
   },
   {
-    "isPublished": true,
-    "items": [
-      "Varlıklar âlemini görülebilen ve görülemeyen olarak sınıflandırabileceksiniz.",
-      "Gayb kavramının anlamını ve bilgi kaynağını öğrenebileceksiniz.",
-      "Meleklerin özelliklerini ve dört büyük meleğin görevlerini açıklayabileceksiniz.",
-      "Cin, şeytan ve Hz. Adem kıssasının ana hatlarını kavrayabileceksiniz."
-    ],
     "type": "objectiveList",
-    "title": "🎯 Öğrenme Hedefleri"
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Varlıklar âlemini görünür ve görünmez olarak sınıflandırabileceksiniz.",
+      "Gayb âlemi ve bu âlemde yer alan melek, cin ve şeytan gibi varlıkları açıklayabileceksiniz.",
+      "Hz. Âdem kıssasından çıkarılacak dersleri yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Gayb",
+        "definition": "Göz önünde olmayan, duyularla algılanamayan, varlığı ancak vahiy yoluyla bilinebilen gizli âlem ve bilgiler."
+      },
+      {
+        "concept": "Mikâil",
+        "definition": "Tabiat olaylarını idare etmek ve canlıların rızıklarının dağıtılmasıyla görevli ulvi varlık."
+      },
+      {
+        "concept": "Cebrail",
+        "definition": "Yüce Allah'ın emir ve yasaklarını peygamberlere bildirmekle görevli vahiy elçisi."
+      },
+      {
+        "concept": "Şeytan",
+        "definition": "Kibirlenerek doğru yoldan sapan, insanları kötülüğe ve vesveseye sevk etmeye çalışan düşman varlık."
+      },
+      {
+        "concept": "İblis",
+        "definition": "Büyüklük taslayarak Yüce Yaratan'ın emrine karşı gelen, ateşten yaratılmış ve cennetten kovularak insanlara düşman olan varlık."
+      },
+      {
+        "concept": "İsrafil",
+        "definition": "Kıyametin kopması ve kıyametten sonra diriliş anında meşhur boruyu üflemekle görevli ulvi varlık."
+      },
+      {
+        "concept": "Sûr",
+        "definition": "Kıyametin kopması ve öldükten sonra yeniden diriliş esnasında üflenecek olan özel boru veya vasıta."
+      },
+      {
+        "concept": "Cin",
+        "definition": "Yalın ateşten yaratılan, insanlar gibi ibadet etmekle yükümlü olan, inananı ve inanmayanı bulunan gözle görülmeyen varlık."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "topicId": "iMXvYZESmR3700GLvsuj",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Varlıklar Âlemi",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-1-1-varliklar-alemi.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
   },
   {
     "title": "Video Anlatım",
@@ -24,170 +80,202 @@
     "url": "https://youtu.be/a27EEH05HhQ?si=lQ_uoWVRB9SsEq5l"
   },
   {
-    "items": [
-      {
-        "concept": "Münker ve Nekir",
-        "definition": ""
-      },
-      {
-        "definition": "",
-        "concept": "Azrail"
-      },
-      {
-        "concept": "Cebrail",
-        "definition": ""
-      },
-      {
-        "definition": "",
-        "concept": "Cin"
-      },
-      {
-        "definition": "",
-        "concept": "Halife"
-      },
-      {
-        "concept": "İblis",
-        "definition": ""
-      },
-      {
-        "definition": "",
-        "concept": "Varlıklar Âlemi"
-      },
-      {
-        "concept": "İsrafil",
-        "definition": ""
-      },
-      {
-        "definition": "",
-        "concept": "Melek"
-      },
-      {
-        "definition": "",
-        "concept": "Gayb"
-      },
-      {
-        "concept": "Şeytan",
-        "definition": ""
-      },
-      {
-        "concept": "Sûr",
-        "definition": ""
-      },
-      {
-        "concept": "Mikâil",
-        "definition": ""
-      },
-      {
-        "definition": "",
-        "concept": "Kiramen Kâtibin"
-      }
-    ],
-    "type": "conceptExplanation",
-    "title": "Anahtar Kavramlar"
-  },
-  {
-    "title": "🎮 Kelime Avı Etkinliği",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "type": "activityLink",
-    "activityLabel": "Kelime Avı",
-    "activityType": "/oyunlar/kelime-avi/oyun",
-    "isPublished": true,
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "topicId": "iMXvYZESmR3700GLvsuj"
-  },
-  {
     "pdfUrl": "https://drive.google.com/file/d/1Nk-yIhSxeC6KIpVG9mORu_vKRo5LapA-/view?usp=drive_link",
     "title": "PDF / Sunu Slaytı",
     "type": "pdfSlide"
   },
   {
-    "tableTitle": "Varlıkların Görülme Durumlarına Göre Sınıflandırılması",
-    "isPublished": true,
-    "description": "Evrendeki varlıklar duyu organlarıyla veya teknolojik araçlarla algılanma durumlarına göre ikiye ayrılır.",
-    "title": "📊 Varlıklar Âlemi Sınıflandırma Tablosu",
-    "categories": [
-      {
-        "color": "emerald",
-        "badge": "Madensel ve Somut Âlem",
-        "items": [
-          "Güneş, Ay, Yıldızlar ve Gezegenler",
-          "Dağlar, Denizler, Bitkiler ve Hayvanlar",
-          "Mikroskopla görülen mikroplar ve insanlar"
-        ],
-        "name": "Görülebilen Varlıklar"
-      },
-      {
-        "items": [
-          "Melekler (Nurdan yaratılmış varlıklar)",
-          "Cinler ve Şeytan (Ateşten yaratılmış varlıklar)",
-          "Akıl, sevgi, merhamet gibi soyut kavramlar"
-        ],
-        "name": "Görülemeyen Varlıklar (Gayb)",
-        "color": "amber",
-        "badge": "Duyu Dışı Âlem"
-      }
-    ],
-    "type": "categoryTable"
+    "type": "visual",
+    "title": "Görsel İnceleme",
+    "imageUrl": "https://lh3.googleusercontent.com/d/10Nbal4Meo23Z1LA8wzQ5zZJliMqpMWRp"
   },
   {
-    "isPublished": true,
-    "items": [
-      {
-        "title": "Varlıklar Âlemi Nedir?",
-        "number": 1
-      },
-      {
-        "title": "Gayb Âlemi ve Kaynakları",
-        "number": 2
-      },
-      {
-        "title": "Meleklerin Özellikleri ve Görevleri",
-        "number": 3
-      },
-      {
-        "title": "Cinler, Şeytan ve Hz. Adem Kıssası",
-        "number": 4
-      }
-    ],
-    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
-    "title": "1. Varlıklar Âlemi - Konu Başlıkları",
-    "type": "topicOutline"
-  },
-  {
-    "title": "Varlıklar Âlemi Nedir?",
-    "content": "<ul><li>Allah'ın yarattığı, duyu organları ve akılla bilinebilen bütün varlıklara âlem denir.</li><li>Kâinattaki varlıkların bir kısmı gözle görülebilirken bir kısmı görülemez.</li><li>Gözle görülmeyen bazı varlıklar mikroskop veya teleskop gibi teknolojik araçlarla tespit edilebilir.</li><li>Sevgi, merhamet ve akıl gibi soyut kavramlar gözle görülmediği hâlde varlıkları kabul edilir.</li></ul>",
-    "type": "content",
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Kâinattaki varlıklar duyu organlarıyla algılanabilen ve <mark>gayb</mark> âlemine ait olanlar diye ayrılır.",
+    "scrambledSentence": "Kâinattaki duyu ait olanlar organlarıyla <mark>gayb</mark> diye ve algılanabilen âlemine ayrılır. varlıklar",
     "isPublished": true
   },
   {
-    "isPublished": true,
-    "type": "content",
-    "title": "Gayb Âlemi ve Kaynakları",
-    "content": "<ul><li>Duyularla veya teknolojik aletlerle algılanamayan görünmez âleme gayb denir.</li><li>Melek, cin ve şeytan gayb âlemine ait varlıklar arasındadır.</li><li>Gayb âlemi hakkında kendi başımıza bilgi üretemeyiz.</li><li>Görülemeyen varlıklar hakkındaki bilgilerimizin temel kaynağı Kur'an-ı Kerim ve sünnettir.</li></ul>"
+    "type": "topicOutline",
+    "title": "1. Varlıklar Âlemi - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Varlıklar Âlemi ve Sınıflandırılması"
+      },
+      {
+        "number": 2,
+        "title": "Gayb Âlemi ve Görülemeyen Varlıklar"
+      },
+      {
+        "number": 3,
+        "title": "Hz. Âdem Kıssası ve İblis'in İsyanı"
+      }
+    ],
+    "isPublished": true
   },
   {
     "type": "content",
-    "title": "Meleklerin Özellikleri ve Görevleri",
-    "isPublished": true,
-    "content": "<ul><li>Melekler nurdan yaratılmış, gözle görülemeyen varlıklardır.</li><li>Yeme, içme, uyuma ve yorulma gibi fiziki ihtiyaçları yoktur.</li><li>Cinsiyetleri yoktur ve Allah'ın emirlerine asla karşı gelmezler.</li><li>Cebrail, Azrail, Mikâil ve İsrafil dört büyük melek olarak bilinir.</li></ul>"
+    "title": "Varlıklar Âlemi ve Sınıflandırılması",
+    "content": "<ul><li>Allah'ın yarattığı, duyu organları ve akılla bilinebilen bütün varlıklara <mark>âlem</mark> denir.</li><li>Güneş, dağlar, bitkiler ve hayvanlar gözle görülebilen somut varlıklardır.</li><li>Mikroorganizmalar ve uzak yıldızlar ise ancak teknolojik araçlarla tespit edilebilir.</li></ul>",
+    "isPublished": true
   },
   {
-    "isPublished": true,
-    "title": "Cinler, Şeytan ve Hz. Adem Kıssası",
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-iMXvYZESmR3700GLvsuj-10-1",
+        "question": "Aşağıdakilerden hangisi gözle görülebilen varlıklar arasında yer alır?",
+        "options": [
+          "Melek",
+          "Bitki",
+          "Cin",
+          "Şeytan"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-iMXvYZESmR3700GLvsuj-10-2",
+        "question": "Göz önünde olmayan ve ancak vahiy yoluyla bilinebilen gizli âleme ne ad verilir?",
+        "options": [
+          "Sûr",
+          "Arş",
+          "Gayb",
+          "Kâinat"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-iMXvYZESmR3700GLvsuj-10-3",
+        "question": "Yüce Allah'ın emir ve yasaklarını peygamberlere bildirmekle görevli vahiy elçisi kimdir?",
+        "options": [
+          "Mikâil",
+          "İsrafil",
+          "Azrail",
+          "Cebrail"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
     "type": "content",
-    "content": "<ul><li>Cinler yalın ateşten yaratılmış, Allah'a kulluk etmekle sorumlu varlıklardır.</li><li>Şeytan cinlerden biridir, Allah'ın emrine isyan ettiği için rahmetten kovulmuştur.</li><li>Hz. Adem ilk insan ve ilk peygamberdir, topraktan yaratılmıştır.</li><li>Melekler Hz. Adem'e saygı ile eğilirken şeytan kibirlenip karşı çıkmıştır.</li></ul>"
+    "title": "Gayb Âlemi ve Görülemeyen Varlıklar",
+    "content": "<ul><li>Duyularla algılanamayan gizli âlem <mark>gayb</mark> olarak isimlendirilir.</li><li>Melek, cin ve şeytan gayb âlemine ait olup haklarındaki bilgiler ayet ve hadislere dayanır.</li><li>Her mümin Allah'a imanla birlikte meleklerin varlığına da <mark>iman</mark> etmekle sorumludur.</li></ul>",
+    "isPublished": true
   },
   {
-    "title": "Bilgi Kartları",
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Kâinatta bazı varlıklar gözle görülürken bazıları ise [1] âlemine dâhildir.\nGözle görülemeyen varlıklardan olan [2] nurdan yaratılmış ve Allah'ın emirlerine itaat eder.\nİlk insan Hz. Âdem'e secde etmeyen [3] ise kibirlenerek cennetten kovulmuştur.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "gayb",
+        "hint": "Duyularla algılanamayan gizli âlem"
+      },
+      {
+        "id": "2",
+        "targetWord": "melek",
+        "hint": "Nurdan yaratılmış itaatkar varlık"
+      },
+      {
+        "id": "3",
+        "targetWord": "şeytan",
+        "hint": "Kibirlenip emre karşı gelen varlık"
+      }
+    ],
+    "distractors": [
+      "fiziksel",
+      "cin"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Hz. Âdem Kıssası ve İblis'in İsyanı",
+    "content": "<ul><li>Yüce Allah ilk insan ve ilk peygamber Hz. Âdem'i topraktan yaratıp yeryüzünde halife kılmıştır.</li><li><mark>İblis</mark> ateşten yaratıldığını öne sürerek kibirlenmiş ve Hz. Âdem'e saygı ile eğilme emrine karşı gelmiştir.</li><li>Emre isyan eden şeytan cennetten kovulmuş ve kıyamete kadar insana düşman olmuştur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-iMXvYZESmR3700GLvsuj-14-1",
+        "question": "Tabiat olaylarını idare etmek ve rızıkları dağıtmakla görevli melek hangisidir?",
+        "options": [
+          "Cebrail",
+          "Mikâil",
+          "İsrafil",
+          "Azrail"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-iMXvYZESmR3700GLvsuj-14-2",
+        "question": "Kıyametin kopması ve diriliş anında sur borusunu üfleyecek melek kimdir?",
+        "options": [
+          "Mikâil",
+          "Cebrail",
+          "İsrafil",
+          "Rıdvan"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-iMXvYZESmR3700GLvsuj-14-3",
+        "question": "Kur'an-ı Kerim'e göre hangi varlık yalın ateşten yaratılmıştır?",
+        "options": [
+          "İnsan",
+          "Melek",
+          "Bitki",
+          "Cin"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-iMXvYZESmR3700GLvsuj-14-4",
+        "question": "Şeytan'ın isyan etmesinin temel sebebi aşağıdakilerden hangisidir?",
+        "options": [
+          "Kibirlenmesi",
+          "Unutması",
+          "Yorulması",
+          "Korkması"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-iMXvYZESmR3700GLvsuj-14-5",
+        "question": "Görülemeyen varlıklar hakkındaki en doğru bilgi kaynağı nedir?",
+        "options": [
+          "Teknolojik aletler",
+          "Kur'an ve Sünnet",
+          "Rüya tabirleri",
+          "Eski efsaneler"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
     "type": "flashcard",
+    "title": "Bilgi Kartları",
     "cards": [
       {
         "term": "Gayb",
         "definition": "Göz önünde olmayan, duyularla algılanamayan, varlığı ancak vahiy yoluyla bilinebilen gizli âlem ve bilgiler."
       },
       {
-        "definition": "Tabiat olaylarını idare etmek ve canlıların rızıklarının dağıtılmasıyla görevli ulvi varlık.",
-        "term": "Mikâil"
+        "term": "Mikâil",
+        "definition": "Tabiat olaylarını idare etmek ve canlıların rızıklarının dağıtılmasıyla görevli ulvi varlık."
       },
       {
         "term": "Cebrail",
@@ -212,294 +300,260 @@
       {
         "term": "Cin",
         "definition": "Yalın ateşten yaratılan, insanlar gibi ibadet etmekle yükümlü olan, inananı ve inanmayanı bulunan gözle görülmeyen varlık."
-      },
-      {
-        "term": "Kiramen Kâtibin",
-        "definition": "İnsanın sağında ve solunda bulunarak onun sevap ve günahlarını amel defterine kaydetmekle görevli değerli kâtipler."
-      },
-      {
-        "definition": "Yüce Allah'ın emirlerine eksiksiz itaat eden, nurdan yaratılmış, yeme-içme ve cinsiyeti bulunmayan görünmez ruhani varlık.",
-        "term": "Melek"
-      },
-      {
-        "term": "Varlıklar Âlemi",
-        "definition": "Allah’ın yarattığı, duyu organları ve akılla bilinebilen veya var olduğu düşünülebilen bütün mevcudatın oluşturduğu kapsayıcı bütün."
-      },
-      {
-        "definition": "Yeryüzünde Allah'ın emir ve yasaklarını uygulayan, adaleti sağlayan ve orayı imar etmekle görevlendirilen temsilci varlık.",
-        "term": "Halife"
-      },
-      {
-        "definition": "Kabirde insanları sorgulamakla görevli melekler.",
-        "term": "Münker ve Nekir"
-      },
-      {
-        "definition": "Eceli gelen canlıların ruhunu teslim almakla görevlendirilen görevli.",
-        "term": "Azrail"
       }
     ]
   },
   {
     "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
     "cards": [
       {
-        "correctAnswer": "MÜNKER VE NEKİR",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Münker ve Nekir\"",
-        "scrambledWord": "RNÜEKM EV NİREK"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gayb\"",
+        "scrambledWord": "AGBY",
+        "correctAnswer": "Gayb"
       },
       {
-        "scrambledWord": "AZLRAİ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Azrail\"",
-        "correctAnswer": "AZRAİL"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mikâil\"",
+        "scrambledWord": "İKÂLMİ",
+        "correctAnswer": "Mikâil"
       },
       {
-        "correctAnswer": "CEBRAİL",
-        "scrambledWord": "ECLRAİB",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cebrail\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cebrail\"",
+        "scrambledWord": "ARCİBEL",
+        "correctAnswer": "Cebrail"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şeytan\"",
+        "scrambledWord": "ŞYEATN",
+        "correctAnswer": "Şeytan"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İblis\"",
+        "scrambledWord": "LSİBİ",
+        "correctAnswer": "İblis"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İsrafil\"",
+        "scrambledWord": "RİSLAFİ",
+        "correctAnswer": "İsrafil"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sûr\"",
+        "scrambledWord": "ÛRS",
+        "correctAnswer": "Sûr"
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cin\"",
         "scrambledWord": "NCİ",
-        "correctAnswer": "CİN"
-      },
-      {
-        "correctAnswer": "HALİFE",
-        "scrambledWord": "LAHİFE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Halife\""
-      },
-      {
-        "correctAnswer": "İBLİS",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İblis\"",
-        "scrambledWord": "LİSİB"
-      },
-      {
-        "scrambledWord": "IRAVKLARL MELİÂ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Varlıklar Âlemi\"",
-        "correctAnswer": "VARLIKLAR ÂLEMİ"
-      },
-      {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İsrafil\"",
-        "scrambledWord": "SİİRALF",
-        "correctAnswer": "İSRAFİL"
-      },
-      {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Melek\"",
-        "scrambledWord": "LEMKE",
-        "correctAnswer": "MELEK"
-      },
-      {
-        "scrambledWord": "YGAB",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gayb\"",
-        "correctAnswer": "GAYB"
-      },
-      {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şeytan\"",
-        "correctAnswer": "ŞEYTAN",
-        "scrambledWord": "ŞYNTEA"
-      },
-      {
-        "scrambledWord": "RSÛ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sûr\"",
-        "correctAnswer": "SÛR"
-      },
-      {
-        "scrambledWord": "MKİÂLİ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mikâil\"",
-        "correctAnswer": "MİKÂİL"
-      },
-      {
-        "scrambledWord": "MİEKANR NİKÂBTİ",
-        "correctAnswer": "KİRAMEN KÂTİBİN",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kiramen Kâtibin\""
+        "correctAnswer": "Cin"
       }
-    ],
-    "title": "Anagram Kartları"
-  },
-  {
-    "type": "visual",
-    "title": "Görsel İnceleme",
-    "imageUrl": "https://lh3.googleusercontent.com/d/10Nbal4Meo23Z1LA8wzQ5zZJliMqpMWRp"
+    ]
   },
   {
     "type": "notebookNote",
-    "suggestedMinutes": 6,
-    "notes": [
-      "1. Varlıklar âlemi; gözle görülebilen (somut) ve duyu organlarıyla algılanamayan (gayb) varlıklar olmak üzere iki ana grupta incelenir.",
-      "2. Gayb; duyu organlarıyla algılanamayan gizli âlemdir ve gaybın tam bilgisi yalnızca Yüce Allah'ın katındadır.",
-      "3. Melekler nurdan yaratılmış, iradeleri ve cinsiyetleri olmayan, yeme-içme gibi insani ihtiyaçlardan uzak, Allah'a itaat eden varlıklardır.",
-      "4. Dört büyük melek; Cebrail (vahiy), Mikail (tabiat olayları), Azrail (ölüm) ve İsrafil'dir (sûra üfleme).",
-      "5. Kirâmen Kâtibîn insanın sevap ve günahlarını kaydederken, Münker ve Nekir melekleri kabirdeki sorgudan sorumludur.",
-      "6. Cinler yalın ateşten yaratılmış olup tıpkı insanlar gibi özgür iradeleriyle Allah'a kulluk etmekle yükümlüdürler.",
-      "7. Şeytan (İblis) kibri sebebiyle Allah'ın Hz. Âdem'e saygı emrine karşı gelmiş ve insanlığa düşman olmuştur."
-    ],
     "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
     "noteTitle": "1. Varlıklar Âlemi - Önemli Ders Notları & Anahtar Kavramlar",
-    "isPublished": true,
+    "notes": [
+      "Allah'ın yarattığı bilinebilen bütün varlıklara âlem denir.",
+      "Duyularla algılanamayan gizli âleme gayb adı verilir.",
+      "Melek, cin ve şeytan gayb âlemine ait varlıklardandır.",
+      "Hz. Âdem topraktan yaratılmış ve yeryüzünde halife kılınmıştır.",
+      "İblis kibirlenip isyan ettiği için cennetten kovulmuştur."
+    ],
     "conceptDefinitions": [
       {
-        "definition": "Göz önünde olmayan, duyularla algılanamayan, varlığı ancak vahiy yoluyla bilinebilen gizli âlem ve bilgiler.",
-        "concept": "Gayb"
-      },
-      {
-        "definition": "Yüce Allah'ın emirlerine eksiksiz itaat eden, nurdan yaratılmış, yeme-içme ve cinsiyeti bulunmayan görünmez ruhani varlık.",
-        "concept": "Melek"
-      },
-      {
-        "concept": "Cin",
-        "definition": "Yalın ateşten yaratılan, insanlar gibi ibadet etmekle yükümlü olan, inananı ve inanmayanı bulunan gözle görülmeyen varlık."
-      },
-      {
-        "definition": "Yüce Allah'ın emir ve yasaklarını peygamberlere bildirmekle görevli vahiy elçisi.",
-        "concept": "Cebrail"
-      },
-      {
-        "concept": "Azrail",
-        "definition": "Eceli gelen canlıların ruhunu teslim almakla görevlendirilen görevli."
+        "concept": "Gayb",
+        "definition": "Göz önünde olmayan, duyularla algılanamayan, varlığı ancak vahiy yoluyla bilinebilen gizli âlem ve bilgiler."
       },
       {
         "concept": "Mikâil",
         "definition": "Tabiat olaylarını idare etmek ve canlıların rızıklarının dağıtılmasıyla görevli ulvi varlık."
       },
       {
-        "concept": "İsrafil",
-        "definition": "Kıyametin kopması ve kıyametten sonra diriliş anında meşhur boruyu üflemekle görevli ulvi varlık."
-      },
-      {
-        "definition": "İnsanın sağında ve solunda bulunarak onun sevap ve günahlarını amel defterine kaydetmekle görevli değerli kâtipler.",
-        "concept": "Kiramen Kâtibin"
-      },
-      {
-        "definition": "Kabirde insanları sorgulamakla görevli melekler.",
-        "concept": "Münker ve Nekir"
+        "concept": "Cebrail",
+        "definition": "Yüce Allah'ın emir ve yasaklarını peygamberlere bildirmekle görevli vahiy elçisi."
       },
       {
         "concept": "Şeytan",
         "definition": "Kibirlenerek doğru yoldan sapan, insanları kötülüğe ve vesveseye sevk etmeye çalışan düşman varlık."
       },
       {
-        "concept": "Varlıklar Âlemi",
-        "definition": "Allah’ın yarattığı, duyu organları ve akılla bilinebilen veya var olduğu düşünülebilen bütün mevcudatın oluşturduğu kapsayıcı bütün."
+        "concept": "İblis",
+        "definition": "Büyüklük taslayarak Yüce Yaratan'ın emrine karşı gelen, ateşten yaratılmış ve cennetten kovularak insanlara düşman olan varlık."
       },
       {
-        "definition": "Büyüklük taslayarak Yüce Yaratan'ın emrine karşı gelen, ateşten yaratılmış ve cennetten kovularak insanlara düşman olan varlık.",
-        "concept": "İblis"
-      },
-      {
-        "concept": "Halife",
-        "definition": "Yeryüzünde Allah'ın emir ve yasaklarını uygulayan, adaleti sağlayan ve orayı imar etmekle görevlendirilen temsilci varlık."
+        "concept": "İsrafil",
+        "definition": "Kıyametin kopması ve kıyametten sonra diriliş anında meşhur boruyu üflemekle görevli ulvi varlık."
       },
       {
         "concept": "Sûr",
         "definition": "Kıyametin kopması ve öldükten sonra yeniden diriliş esnasında üflenecek olan özel boru veya vasıta."
+      },
+      {
+        "concept": "Cin",
+        "definition": "Yalın ateşten yaratılan, insanlar gibi ibadet etmekle yükümlü olan, inananı ve inanmayanı bulunan gözle görülmeyen varlık."
       }
-    ]
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
   },
   {
-    "isPublished": true,
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
-    "type": "trueFalseList",
-    "questions": [
+    "type": "categoryTable",
+    "title": "📊 1. Varlıklar Âlemi Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Varlıkların algılanabilirlik ve yaratılış özelliklerine göre sınıflandırılması:",
+    "categories": [
       {
-        "isTrue": true,
-        "statement": "Melekler nurdan yaratılmış, yeme ve içme gibi ihtiyaçları olmayan varlıklardır."
+        "name": "Görülebilen Varlıklar",
+        "badge": "Somut",
+        "color": "emerald",
+        "items": [
+          "İnsan",
+          "Bitki",
+          "Hayvan"
+        ]
       },
       {
-        "isTrue": false,
-        "statement": "Şeytan meleklerin soyundan gelen ve Allah'ın emrine itaat eden bir varlıktır."
+        "name": "Görülemeyen Varlıklar",
+        "badge": "Gayb",
+        "color": "amber",
+        "items": [
+          "Melek",
+          "Cin",
+          "Şeytan"
+        ]
       },
       {
-        "statement": "İsrafil, kıyametin kopması ve ölümden sonra diriliş esnasında sura üflemekle görevli melektir.",
-        "isTrue": true
-      },
-      {
-        "statement": "İnsanlar gayb âlemine ait bilgileri kendi çabalarıyla eksiksiz olarak bilebilirler.",
-        "isTrue": false
+        "name": "Görevli Melekler",
+        "badge": "Ulvi",
+        "color": "indigo",
+        "items": [
+          "Cebrail",
+          "Mikâil",
+          "İsrafil"
+        ]
       }
-    ]
-  },
-  {
-    "options": [
-      "Âlem",
-      "Gayb",
-      "Melek",
-      "Cin"
-    ],
-    "title": "❓ Kontrol Sorusu 1",
-    "question": "Allah'ın yarattığı, duyu organları ve akılla bilinebilen veya var olduğu düşünülebilen bütün varlıklara ne ad verilir?",
-    "correctAnswer": "Âlem",
-    "isPublished": true,
-    "type": "mcq"
-  },
-  {
-    "correctAnswer": "Gayb",
-    "question": "Kur'an-ı Kerim ve hadislerde gözle görülemeyen âlem hangi kavramla ifade edilir?",
-    "title": "❓ Kontrol Sorusu 2",
-    "isPublished": true,
-    "options": [
-      "Şehadet",
-      "Gayb",
-      "Kâinat",
-      "Halife"
-    ],
-    "type": "mcq"
-  },
-  {
-    "type": "mcq",
-    "title": "❓ Kontrol Sorusu 3",
-    "question": "Aşağıdakilerden hangisi dört büyük melekten biri değildir?",
-    "correctAnswer": "Kiramen Kâtibin",
-    "options": [
-      "Cebrail",
-      "Mikâil",
-      "Azrail",
-      "Kiramen Kâtibin"
     ],
     "isPublished": true
   },
   {
-    "title": "✍️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Allah'ın emir ve yasaklarını peygamberlere bildirmekle görevli melek ___ meleğidir.",
-    "correctAnswer": "Cebrail",
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Varlıklar âlemini iki gruba ayırmak mümkündür.",
+    "scrambledSentence": "iki mümkündür. âlemini Varlıklar gruba ayırmak",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Gayb âleminin bilgisi vahye dayanır.",
+    "scrambledSentence": "bilgisi dayanır. âleminin Gayb vahye",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Şeytan kibirlendiği için rahmetten kovuldu.",
+    "scrambledSentence": "Şeytan kibirlendiği için kovuldu. rahmetten",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Gayb, göz önünde olmayan ve ancak vahiy yoluyla bilinebilen âlemdir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Melekler yalın ateşten yaratılmış ve iradeleri olan varlıklardır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Şeytan, Hz. Âdem'e secde etme emrine karşı gelerek kibirlenmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdaki melek ve görev eşleştirmelerinden hangisi yanlıştır?",
+    "options": [
+      "Cebrail - Tabiat olaylarını yönetmek",
+      "Mikâil - Rızıkları dağıtmak",
+      "İsrafil - Sûr'u üflemek",
+      "Cebrail - Vahiy getirmek"
+    ],
+    "correctAnswer": "Cebrail - Tabiat olaylarını yönetmek",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Aşağıdakilerden hangisi gayb âlemine dâhil değildir?",
+    "options": [
+      "Melekler",
+      "Ağaçlar",
+      "Cinler",
+      "Şeytan"
+    ],
+    "correctAnswer": "Ağaçlar",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Kur'an-ı Kerim'e göre şeytan hangi varlık sınıfındandır?",
+    "options": [
+      "Melekler",
+      "İnsanlar",
+      "Cinler",
+      "Bitkiler"
+    ],
+    "correctAnswer": "Cinler",
+    "isPublished": true
+  },
+  {
     "type": "fitb",
-    "isPublished": true,
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Gözle görülemeyen gizli âlem ___ olarak adlandırılır.",
+    "options": [
+      "sûr",
+      "arş",
+      "cennet",
+      "gayb"
+    ],
+    "correctAnswer": "gayb",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Yüce Allah'ın emirlerini peygamberlere bildiren melek ___ adını alır.",
     "options": [
       "Cebrail",
       "Mikâil",
       "İsrafil",
       "Azrail"
-    ]
-  },
-  {
-    "title": "✍️ Boşluk Doldurma 2",
-    "options": [
-      "Kiramen Kâtibin",
-      "Münker ve Nekir",
-      "Ruhulküdüs",
-      "Melekülmevt"
     ],
-    "sentenceWithBlank": "İnsanın sağında ve solunda bulunarak sevap ve günahları yazan meleklere ___ denir.",
-    "correctAnswer": "Kiramen Kâtibin",
-    "isPublished": true,
-    "type": "fitb"
+    "correctAnswer": "Cebrail",
+    "isPublished": true
   },
   {
-    "type": "activityLink",
-    "isPublished": true,
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "title": "🎮 Kavram Avı Etkinliği",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "activityLabel": "Kavram Avı",
-    "activityType": "/oyunlar/kavram-avi/oyun",
-    "topicId": "iMXvYZESmR3700GLvsuj"
-  },
-  {
-    "isPublished": true,
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "activityLabel": "Kavram Eşleştirme",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "activityLink",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "topicId": "iMXvYZESmR3700GLvsuj"
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Ateşten yaratılan ve kibirlenerek emre karşı gelen varlık ___ olarak bilinir.",
+    "options": [
+      "Âdem",
+      "İblis",
+      "Habil",
+      "Kabil"
+    ],
+    "correctAnswer": "İblis",
+    "isPublished": true
   }
 ]

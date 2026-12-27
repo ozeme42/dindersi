@@ -1,0 +1,544 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Dargın insanları barıştırmak veya yılda bir kez manevi muhasebe yapmak için bir araya geldiğinizi hayal edin, sizce bu buluşmalar topluluğu nasıl güçlendirir?",
+    "thoughtStarter": "Alevilik ve Bektaşilikte toplumsal birliği, yardımlaşmayı ve manevi değerleri yaşatan gelenekler üzerine düşünelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Alevilik Bektaşilik ile ilgili temel kavramları ve anlamlarını kavrayabileceksiniz.",
+      "Cem erkânlarının çeşitlerini ve toplumsal işlevlerini açıklayabileceksiniz.",
+      "Ocak kültürü, musahiplik ve gülbank gibi kavramların kültürümüzdeki yerini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Görgü Cemi",
+        "definition": "Yılda bir kez düzenlenen, yola girmiş kişilerin geçmiş bir yılın manevi muhasebesini yaptığı toplantı."
+      },
+      {
+        "concept": "Ocak Kültürü",
+        "definition": "Manevi önderlerin aile ve soy zincirini niteleyen, dedeye ve Hakk'a bağlılığı ifade eden kurumsal yapı."
+      },
+      {
+        "concept": "Musahiplik",
+        "definition": "Ensar ile muhacir kardeşliğine dayanan, yardımlaşma ve dayanışmayı ömür boyu sürdürme esasına bağlı yol kardeşliği."
+      },
+      {
+        "concept": "Erkân",
+        "definition": "İbadet ve merasimlerin usulüne, adabına ve kurallarına verilen genel ad."
+      },
+      {
+        "concept": "Gülbank",
+        "definition": "Hayırlı niyetlerle ve genellikle Bismişah ile başlayıp Allah Allah nidalarıyla biten kalıplaşmış dua metinleri."
+      },
+      {
+        "concept": "Abdal Musa Cemi",
+        "definition": "Toplulukta küs ve dargın olan kişileri barıştırmak, birlik ve beraberliği pekiştirmek amacıyla düzenlenen buluşma."
+      },
+      {
+        "concept": "Cem",
+        "definition": "Sözlükte toplanmak ve bir araya gelmek anlamına gelen, manevi önder rehberliğinde topluca icra edilen temel ibadet."
+      },
+      {
+        "concept": "İkrar Cemi",
+        "definition": "Kişinin topluluk ve rehber huzurunda yola girmeyi kabul edip söz verdiği başlangıç merasimi."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "45gxgOzjeXXR44ybKQs0",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Alevilik Bektaşilik ile İlgili Temel Kavramlar ve Cem Erkânları",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-3-4-alevilik-bektasilik-ile-ilgili-temel.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Alevilik Bektaşilik kültürü zengin erkânları ve köklü manevi değerleri barındırır.",
+    "scrambledSentence": "erkânları ve Alevilik manevi kültürü Bektaşilik değerleri barındırır. köklü zengin",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "4. Alevilik Bektaşilik ile İlgili Temel Kavramlar ve Cem Erkânları - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Cem ve Cemevleri"
+      },
+      {
+        "number": 2,
+        "title": "Özel Cem Çeşitleri"
+      },
+      {
+        "number": 3,
+        "title": "Temel Kavramlar ve Dualar"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Cem ve Cemevleri",
+    "content": "<ul><li>Alevilik Bektaşiliğin temel ibadeti olan <mark>Cem</mark>, bir araya gelmek ve toplanmak anlamına gelir.</li><li>Cemlerin yapıldığı yol ve erkân usullerinin öğrenildiği mekânlara <mark>cemevi</mark> adı verilir.</li><li>Cem erkânında On İki İmam'a nispetle gerçekleştirilen <mark>On İki Hizmet</mark> büyük bir titizlikle yerine getirilir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-45gxgOzjeXXR44ybKQs0-10-1",
+        "question": "Alevilik Bektaşilikte 'toplanmak' anlamına gelen temel ibadet hangisidir?",
+        "options": [
+          "Ocak",
+          "Cem",
+          "Lokma",
+          "Gülbank"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-45gxgOzjeXXR44ybKQs0-10-2",
+        "question": "Yılda bir kez manevi muhasebe yapmak amacıyla düzenlenen cem hangisidir?",
+        "options": [
+          "Abdal Musa Cemi",
+          "İkrar Cemi",
+          "Görgü Cemi",
+          "Musahiplik Cemi"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-45gxgOzjeXXR44ybKQs0-10-3",
+        "question": "Dargın kişileri barıştırmak için düzenlenen cem hangisidir?",
+        "options": [
+          "Görgü Cemi",
+          "İkrar Cemi",
+          "Erkân Cemi",
+          "Abdal Musa Cemi"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Özel Cem Çeşitleri",
+    "content": "<ul><li>Yılda bir kez düzenlenen ve manevi muhasebe yapılan ibadete <mark>Görgü Cemi</mark> denir.</li><li>Yola girmeyi kabul edip söz verme merasimi ise <mark>İkrar Cemi</mark> olarak adlandırılır.</li><li>Dargınları barıştırmak ve birliği sağlamak amacıyla <mark>Abdal Musa Cemi</mark> düzenlenir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Alevilik Bektaşilikte topluluğun ibadetlerini gerçekleştirdiği mekânlara [1] denir.\nToplumsal birliği sağlayan kalıplaşmış dua metinlerine ise [2] adı verilir.\nYol kardeşliğini simgeleyen ve ömür boyu süren bağa [3] denir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "cemevi",
+        "hint": "Cemlerin yapıldığı ibadet yeri."
+      },
+      {
+        "id": "2",
+        "targetWord": "gülbank",
+        "hint": "Bismişah ile başlayan dualar."
+      },
+      {
+        "id": "3",
+        "targetWord": "musahiplik",
+        "hint": "Ensar ile muhacir kardeşliğine dayanan bağ."
+      }
+    ],
+    "distractors": [
+      "dede",
+      "ocak"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Temel Kavramlar ve Dualar",
+    "content": "<ul><li>Hayırlı niyetlerle okunan kalıplaşmış dua metinlerine <mark>Gülbank</mark> adı verilir.</li><li>Yol kardeşliğini simgeleyen ve ömür boyu süren bağa <mark>Musahiplik</mark> denir.</li><li>Soy ve aile zincirini ifade eden yapıya ise <mark>Ocak Kültürü</mark> denir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-45gxgOzjeXXR44ybKQs0-14-1",
+        "question": "Aşağıdakilerden hangisi cemlerin yapıldığı mekânı ifade eder?",
+        "options": [
+          "Ocak",
+          "Cemevi",
+          "Lokma",
+          "Erkân"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-45gxgOzjeXXR44ybKQs0-14-2",
+        "question": "Gülbankler hangi sözcükle başlar?",
+        "options": [
+          "Selam",
+          "Tekbir",
+          "Bismişah",
+          "Besmele"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-45gxgOzjeXXR44ybKQs0-14-3",
+        "question": "Kişinin yola girmesini kabul ettiği başlangıç merasimi hangisidir?",
+        "options": [
+          "Görgü Cemi",
+          "Abdal Musa Cemi",
+          "Musahiplik Cemi",
+          "İkrar Cemi"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-45gxgOzjeXXR44ybKQs0-14-4",
+        "question": "Alevi Bektaşi ocaklarının başında bulunan manevi öndere ne ad verilir?",
+        "options": [
+          "Dede",
+          "Zakir",
+          "Rehber",
+          "Gözcü"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-45gxgOzjeXXR44ybKQs0-14-5",
+        "question": "Hz. Peygamber dönemindeki ensar-muhacir kardeşliğine dayanan kavram hangisidir?",
+        "options": [
+          "Ocak Kültürü",
+          "Musahiplik",
+          "Gülbank",
+          "Erkân"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Görgü Cemi",
+        "definition": "Yılda bir kez düzenlenen, yola girmiş kişilerin geçmiş bir yılın manevi muhasebesini yaptığı toplantı."
+      },
+      {
+        "term": "Ocak Kültürü",
+        "definition": "Manevi önderlerin aile ve soy zincirini niteleyen, dedeye ve Hakk'a bağlılığı ifade eden kurumsal yapı."
+      },
+      {
+        "term": "Musahiplik",
+        "definition": "Ensar ile muhacir kardeşliğine dayanan, yardımlaşma ve dayanışmayı ömür boyu sürdürme esasına bağlı yol kardeşliği."
+      },
+      {
+        "term": "Erkân",
+        "definition": "İbadet ve merasimlerin usulüne, adabına ve kurallarına verilen genel ad."
+      },
+      {
+        "term": "Gülbank",
+        "definition": "Hayırlı niyetlerle ve genellikle Bismişah ile başlayıp Allah Allah nidalarıyla biten kalıplaşmış dua metinleri."
+      },
+      {
+        "term": "Abdal Musa Cemi",
+        "definition": "Toplulukta küs ve dargın olan kişileri barıştırmak, birlik ve beraberliği pekiştirmek amacıyla düzenlenen buluşma."
+      },
+      {
+        "term": "Cem",
+        "definition": "Sözlükte toplanmak ve bir araya gelmek anlamına gelen, manevi önder rehberliğinde topluca icra edilen temel ibadet."
+      },
+      {
+        "term": "İkrar Cemi",
+        "definition": "Kişinin topluluk ve rehber huzurunda yola girmeyi kabul edip söz verdiği başlangıç merasimi."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Görgü Cemi\"",
+        "scrambledWord": "GÜRÖG MECİ",
+        "correctAnswer": "Görgü Cemi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ocak Kültürü\"",
+        "scrambledWord": "CAKO LÜKÜRTÜ",
+        "correctAnswer": "Ocak Kültürü"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Musahiplik\"",
+        "scrambledWord": "PAMHKLUSİİ",
+        "correctAnswer": "Musahiplik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Erkân\"",
+        "scrambledWord": "RNKEÂ",
+        "correctAnswer": "Erkân"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gülbank\"",
+        "scrambledWord": "GAKBLNÜ",
+        "correctAnswer": "Gülbank"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Abdal Musa Cemi\"",
+        "scrambledWord": "BLADA UASM MİCE",
+        "correctAnswer": "Abdal Musa Cemi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cem\"",
+        "scrambledWord": "EMC",
+        "correctAnswer": "Cem"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İkrar Cemi\"",
+        "scrambledWord": "KRRİA ECİM",
+        "correctAnswer": "İkrar Cemi"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "4. Alevilik Bektaşilik ile İlgili Temel Kavramlar ve Cem Erkânları - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Cem, Alevilik Bektaşiliğin temel ibadetidir ve toplanmak anlamına gelir.",
+      "Cemlerin icra edildiği yerlere cemevi adı verilir.",
+      "Yılda bir kez yapılan manevi muhasebe toplantısına görgü cemi denir.",
+      "Gülbank, hayırlı niyetlerle okunan kalıplaşmış dua metinleridir.",
+      "Musahiplik, yardımlaşma ve dayanışmaya dayanan ömür boyu yol kardeşliğidir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Görgü Cemi",
+        "definition": "Yılda bir kez düzenlenen, yola girmiş kişilerin geçmiş bir yılın manevi muhasebesini yaptığı toplantı."
+      },
+      {
+        "concept": "Ocak Kültürü",
+        "definition": "Manevi önderlerin aile ve soy zincirini niteleyen, dedeye ve Hakk'a bağlılığı ifade eden kurumsal yapı."
+      },
+      {
+        "concept": "Musahiplik",
+        "definition": "Ensar ile muhacir kardeşliğine dayanan, yardımlaşma ve dayanışmayı ömür boyu sürdürme esasına bağlı yol kardeşliği."
+      },
+      {
+        "concept": "Erkân",
+        "definition": "İbadet ve merasimlerin usulüne, adabına ve kurallarına verilen genel ad."
+      },
+      {
+        "concept": "Gülbank",
+        "definition": "Hayırlı niyetlerle ve genellikle Bismişah ile başlayıp Allah Allah nidalarıyla biten kalıplaşmış dua metinleri."
+      },
+      {
+        "concept": "Abdal Musa Cemi",
+        "definition": "Toplulukta küs ve dargın olan kişileri barıştırmak, birlik ve beraberliği pekiştirmek amacıyla düzenlenen buluşma."
+      },
+      {
+        "concept": "Cem",
+        "definition": "Sözlükte toplanmak ve bir araya gelmek anlamına gelen, manevi önder rehberliğinde topluca icra edilen temel ibadet."
+      },
+      {
+        "concept": "İkrar Cemi",
+        "definition": "Kişinin topluluk ve rehber huzurunda yola girmeyi kabul edip söz verdiği başlangıç merasimi."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 4. Alevilik Bektaşilik ile İlgili Temel Kavramlar ve Cem Erkânları Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Alevilik Bektaşilik kültüründeki temel kavramlar, cem çeşitleri ve erkânlar.",
+    "categories": [
+      {
+        "name": "Cem Çeşitleri",
+        "badge": "İbadet",
+        "color": "emerald",
+        "items": [
+          "Görgü Cemi",
+          "İkrar Cemi",
+          "Abdal Musa Cemi"
+        ]
+      },
+      {
+        "name": "Temel Kavramlar",
+        "badge": "Kültür",
+        "color": "amber",
+        "items": [
+          "Musahiplik",
+          "Ocak Kültürü",
+          "Erkân"
+        ]
+      },
+      {
+        "name": "Manevi Unsurlar",
+        "badge": "Dua",
+        "color": "indigo",
+        "items": [
+          "Gülbank",
+          "Lokma",
+          "Cemevi"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Cem ibadeti cemevlerinde dede rehberliğinde yapılır.",
+    "scrambledSentence": "ibadeti cemevlerinde dede yapılır. Cem rehberliğinde",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Gülbankler Bismişah sözleriyle başlayan dua metinleridir.",
+    "scrambledSentence": "Gülbankler sözleriyle Bismişah metinleridir. dua başlayan",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Musahiplik toplumsal dayanışmayı güçlendiren yol kardeşliğidir.",
+    "scrambledSentence": "toplumsal Musahiplik güçlendiren yol kardeşliğidir. dayanışmayı",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Cem, Alevilik Bektaşilikte topluca icra edilen temel ibadettir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Abdal Musa cemi yılda bir kez manevi muhasebe yapmak için düzenlenir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Musahiplik, Hz. Peygamber dönemindeki kardeşlik anlayışına dayanır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Alevilik Bektaşilikte dargınları barıştırmak için düzenlenen cemdir?",
+    "options": [
+      "Abdal Musa Cemi",
+      "Görgü Cemi",
+      "İkrar Cemi",
+      "Musahiplik Cemi"
+    ],
+    "correctAnswer": "Abdal Musa Cemi",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Aşağıdakilerden hangisi gülbanklerin özelliklerinden biri değildir?",
+    "options": [
+      "Bismişah ile başlaması",
+      "Sadece cenazelerde okunması",
+      "Kalıplaşmış dua metinleri olması",
+      "Giriş, dua ve kapanış bölümlerinden oluşması"
+    ],
+    "correctAnswer": "Sadece cenazelerde okunması",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Ocak kültürü ile ilgili aşağıdaki bilgilerden hangisi doğrudur?",
+    "options": [
+      "Sadece yemek tariflerini içerir",
+      "Yeni bir müzik türüdür",
+      "Dede ve soy zincirini ifade eder",
+      "Mimari bir yapıdır"
+    ],
+    "correctAnswer": "Dede ve soy zincirini ifade eder",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Alevilik Bektaşiliğin temel ibadeti olan ___ toplanmak anlamına gelir.",
+    "options": [
+      "lokma",
+      "ocak",
+      "erkân",
+      "cem"
+    ],
+    "correctAnswer": "cem",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Kalıplaşmış dua metinlerine ___ adı verilir.",
+    "options": [
+      "gülbank",
+      "dede",
+      "zâkir",
+      "semah"
+    ],
+    "correctAnswer": "gülbank",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Yol kardeşliğini simgeleyen kavram ___ olarak adlandırılır.",
+    "options": [
+      "görgü",
+      "musahiplik",
+      "ikrar",
+      "ferraş"
+    ],
+    "correctAnswer": "musahiplik",
+    "isPublished": true
+  }
+]

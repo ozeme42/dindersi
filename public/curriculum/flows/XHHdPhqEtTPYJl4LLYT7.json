@@ -1,0 +1,544 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "İyi bir kul olmak için inanç ve ibadetle birlikte ahlaki kuralların rolü nedir?",
+    "thoughtStarter": "Düşüncelerinizi arkadaşlarınızla paylaşınız ve tasavvufun ahlak üzerindeki etkisini tartışınız.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Kültürümüzdeki tasavvufi yorumların doğuşunu ve Anadolu'nun İslamlaşmasındaki rolünü kavrayabileceksiniz.",
+      "Tasavvufi ekollerin temel kavramlarını ve kültürümüze etkilerini açıklayabileceksiniz.",
+      "Mevlana, Ahmed Yesevi ve Hacı Bektaş Veli gibi mutasavvıfların görüşlerini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Nakşibendilik",
+        "definition": "Gönlü ilahi sevgiden başka her şeyden temizlemeyi ve kalpten yapılan gizli anma yöntemini esas alan köklü tasavvufi ekol."
+      },
+      {
+        "concept": "Yesevilik",
+        "definition": "Divan-ı Hikmet adlı eserin rehberliğinde şekillenen, Türk dünyasında ve Anadolu'nun İslamlaşmasında öncü rol oynayan ilk Türk tasavvuf ekolü."
+      },
+      {
+        "concept": "Mesnevi",
+        "definition": "Mevlana Celaleddin Rumi'nin ahlaki ve tasavvufi öğütler içeren en ünlü eseri."
+      },
+      {
+        "concept": "Semah",
+        "definition": "Alevilik ve Bektaşilik geleneğinde bağlama eşliğinde yapılan tasavvufi uygulama."
+      },
+      {
+        "concept": "Zikir",
+        "definition": "Yüce Allah'ı unutmamak, O'nun yüce isimlerini dille ve kalple sürekli tekrar ederek manevi huzura kavuşmak amacıyla yapılan anma eylemi."
+      },
+      {
+        "concept": "Divan-ı Hikmet",
+        "definition": "Ahmed Yesevi'nin dinî ve ahlaki şiirlerini bir araya getirdiği Türkçe eser."
+      },
+      {
+        "concept": "Tekke",
+        "definition": "Manevi terbiye ve adap kurallarının öğretildiği, yoksullara aşevi ve barınma hizmeti sunarak toplumsal dayanışmayı güçlendiren tasavvuf mekânı."
+      },
+      {
+        "concept": "Tasavvuf",
+        "definition": "İnsanın kalbini kötü duygu ve düşüncelerden arındırarak Allah'a sevgi, ihlas ve samimiyetle bağlanmasını amaçlayan dinî ve ahlaki yorum biçimi."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Kültürümüzdeki Tasavvufi Yorumlar",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-3-3-kulturumuzdeki-tasavvufi-yorumlar.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Tasavvufi yorumlar Anadolu'nun İslamlaşmasında ve ahlaklı bireyler yetişmesinde öncülük etmiştir.",
+    "scrambledSentence": "Anadolu'nun ve Tasavvufi öncülük ahlaklı etmiştir. bireyler yorumlar yetişmesinde İslamlaşmasında",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3. Kültürümüzdeki Tasavvufi Yorumlar - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Tasavvuf ve Kültürümüzdeki Temel Ekoller"
+      },
+      {
+        "number": 2,
+        "title": "Tasavvufi Eserler ve Kurumlar"
+      },
+      {
+        "number": 3,
+        "title": "Tasavvufi Uygulamalar ve Mevlana Haftası"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Tasavvuf ve Kültürümüzdeki Temel Ekoller",
+    "content": "<ul><li>İnsanın kalbini kötü duygu ve düşüncelerden temizlemesini amaçlayan yorum biçimine <mark>Tasavvuf</mark> denir.</li><li>Kültürümüzde etkin olan başlıca tasavvufi yorumlar arasında <mark>Yesevilik</mark>, Mevlevilik ve Alevilik Bektaşilik yer alır.</li><li>Anadolu'nun İslamlaşmasında Ahmed Yesevi, Hacı Bektaş Veli ve <mark>Mevlana</mark> gibi mutasavvıflar belirleyici rol oynamıştır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-XHHdPhqEtTPYJl4LLYT7-10-1",
+        "question": "Aşağıdakilerden hangisi Anadolu'nun İslamlaşmasında öncü olan ilk Türk tasavvuf ekolüdür?",
+        "options": [
+          "Nakşibendilik",
+          "Kadirilik",
+          "Mevlevilik",
+          "Yesevilik"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-XHHdPhqEtTPYJl4LLYT7-10-2",
+        "question": "Mevlana Celaleddin Rumi'nin ahlaki ve tasavvufi öğütler içeren en ünlü eseri hangisidir?",
+        "options": [
+          "Mesnevi",
+          "Divan-ı Hikmet",
+          "Makalat",
+          "Fütûhu'l-Gayb"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-XHHdPhqEtTPYJl4LLYT7-10-3",
+        "question": "Yüce Allah'ı anmak ve manevi huzura kavuşmak amacıyla yapılan anma eyleminin adı nedir?",
+        "options": [
+          "Semah",
+          "Zikir",
+          "Sema",
+          "Hikmet"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Tasavvufi Eserler ve Kurumlar",
+    "content": "<ul><li>Mevlana'nın <mark>Mesnevi</mark> ve Ahmed Yesevi'nin Divan-ı Hikmet adlı eserleri ahlaki değerlerin yerleşmesine katkı sağlamıştır.</li><li>Ahlak ve adap kurallarının öğretildiği, yoksullara barınma sunan tasavvuf mekânlarına <mark>Tekke</mark> adı verilir.</li><li>Tasavvufi kurumlar aşevi, misafirhane ve <mark>şifahane</mark> gibi hizmetlerle sosyal dayanışmayı güçlendirmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "İnsanın kalbini kötü duygu ve düşüncelerden arındırarak Allah'a bağlanmasını amaçlayan yorum biçimine [1] denir.\nAhmed Yesevi'nin dinî ve ahlaki şiirlerini bir araya getirdiği Türkçe eserin adı [2] olarak bilinir.\nManevi terbiyenin verildiği ve yoksullara aşevi hizmeti sunulan tasavvuf mekânlarına [3] adı verilir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Tasavvuf",
+        "hint": "Dinî ve ahlaki yorum biçimi"
+      },
+      {
+        "id": "2",
+        "targetWord": "Divan-ı Hikmet",
+        "hint": "Ahmed Yesevi'nin eseri"
+      },
+      {
+        "id": "3",
+        "targetWord": "Tekke",
+        "hint": "Tasavvuf eğitim mekânı"
+      }
+    ],
+    "distractors": [
+      "Mesnevi",
+      "Semah"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Tasavvufi Uygulamalar ve Mevlana Haftası",
+    "content": "<ul><li>Mevlevilikteki sema, Alevilik Bektaşilikteki <mark>Semah</mark> ve Kadirilikteki zikir önemli tasavvufi uygulamalardandır.</li><li>Yüce Allah'ı anmak ve manevi huzura kavuşmak amacıyla yapılan anma eylemine <mark>Zikir</mark> denir.</li><li>Mevlana'nın ölüm günü olan ve 'düğün gecesi' anlamına gelen geceye <mark>Şebiarus</mark> denir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-XHHdPhqEtTPYJl4LLYT7-14-1",
+        "question": "Aşağıdakilerden hangisi tasavvufi yorumların amaçlarından biridir?",
+        "options": [
+          "Ticareti geliştirmek",
+          "Askeri stratejiler kurmak",
+          "Teknik buluşlar yapmak",
+          "İnsanı iyiye ve güzele yönlendirmek"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-XHHdPhqEtTPYJl4LLYT7-14-2",
+        "question": "Alevilik ve Bektaşilik geleneğinde bağlama eşliğinde yapılan tasavvufi uygulama hangisidir?",
+        "options": [
+          "Semah",
+          "Sema",
+          "Zikir",
+          "Naat"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-XHHdPhqEtTPYJl4LLYT7-14-3",
+        "question": "Mevlana'nın ölüm gününü Allah'a kavuşma zamanı olarak görmesi nedeniyle kutlanan geceye ne ad verilir?",
+        "options": [
+          "Mevlana Haftası",
+          "Şebiarus",
+          "Kadir Gecesi",
+          "Miraç Kandili"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-XHHdPhqEtTPYJl4LLYT7-14-4",
+        "question": "Aşağıdaki mutasavvıflardan hangisi Türkistan yöresinde yetişmiştir?",
+        "options": [
+          "Mevlana Celaleddin Rumi",
+          "Hacı Bektaş Veli",
+          "Ahmed Yesevi",
+          "Abdülkadir Geylani"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-XHHdPhqEtTPYJl4LLYT7-14-5",
+        "question": "Tasavvufi kurumların ihtiyaç sahiplerine yemek sunduğu mekân aşağıdakilerden hangisidir?",
+        "options": [
+          "Medrese",
+          "Kervansaray",
+          "Külliye",
+          "Aşevi"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Nakşibendilik",
+        "definition": "Gönlü ilahi sevgiden başka her şeyden temizlemeyi ve kalpten yapılan gizli anma yöntemini esas alan köklü tasavvufi ekol."
+      },
+      {
+        "term": "Yesevilik",
+        "definition": "Divan-ı Hikmet adlı eserin rehberliğinde şekillenen, Türk dünyasında ve Anadolu'nun İslamlaşmasında öncü rol oynayan ilk Türk tasavvuf ekolü."
+      },
+      {
+        "term": "Mesnevi",
+        "definition": "Mevlana Celaleddin Rumi'nin ahlaki ve tasavvufi öğütler içeren en ünlü eseri."
+      },
+      {
+        "term": "Semah",
+        "definition": "Alevilik ve Bektaşilik geleneğinde bağlama eşliğinde yapılan tasavvufi uygulama."
+      },
+      {
+        "term": "Zikir",
+        "definition": "Yüce Allah'ı unutmamak, O'nun yüce isimlerini dille ve kalple sürekli tekrar ederek manevi huzura kavuşmak amacıyla yapılan anma eylemi."
+      },
+      {
+        "term": "Divan-ı Hikmet",
+        "definition": "Ahmed Yesevi'nin dinî ve ahlaki şiirlerini bir araya getirdiği Türkçe eser."
+      },
+      {
+        "term": "Tekke",
+        "definition": "Manevi terbiye ve adap kurallarının öğretildiği, yoksullara aşevi ve barınma hizmeti sunarak toplumsal dayanışmayı güçlendiren tasavvuf mekânı."
+      },
+      {
+        "term": "Tasavvuf",
+        "definition": "İnsanın kalbini kötü duygu ve düşüncelerden arındırarak Allah'a sevgi, ihlas ve samimiyetle bağlanmasını amaçlayan dinî ve ahlaki yorum biçimi."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Nakşibendilik\"",
+        "scrambledWord": "NKLİDBKİİŞENA",
+        "correctAnswer": "Nakşibendilik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Yesevilik\"",
+        "scrambledWord": "LVEİKİEYS",
+        "correctAnswer": "Yesevilik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mesnevi\"",
+        "scrambledWord": "EİMVSNE",
+        "correctAnswer": "Mesnevi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Semah\"",
+        "scrambledWord": "HSEMA",
+        "correctAnswer": "Semah"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Zikir\"",
+        "scrambledWord": "KİZRİ",
+        "correctAnswer": "Zikir"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Divan-ı Hikmet\"",
+        "scrambledWord": "N-İIADV EMİHTK",
+        "correctAnswer": "Divan-ı Hikmet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tekke\"",
+        "scrambledWord": "TKEEK",
+        "correctAnswer": "Tekke"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tasavvuf\"",
+        "scrambledWord": "UASVTFVA",
+        "correctAnswer": "Tasavvuf"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "3. Kültürümüzdeki Tasavvufi Yorumlar - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Tasavvuf, kalbi kötü düşüncelerden arındırarak Allah'a sevgiyle bağlanmayı amaçlar.",
+      "Yesevilik, Anadolu'nun İslamlaşmasında etkili olan ilk Türk tasavvuf ekolüdür.",
+      "Mesnevi ve Divan-ı Hikmet toplumda ahlaki değerlerin yerleşmesine katkı sağlamıştır.",
+      "Tekke ve dergâhlar eğitim verirken aynı zamanda aşevi hizmeti de sunmuştur.",
+      "Şebiarus, Mevlana'nın Hakk'a kavuştuğu düğün gecesi olarak anılır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Nakşibendilik",
+        "definition": "Gönlü ilahi sevgiden başka her şeyden temizlemeyi ve kalpten yapılan gizli anma yöntemini esas alan köklü tasavvufi ekol."
+      },
+      {
+        "concept": "Yesevilik",
+        "definition": "Divan-ı Hikmet adlı eserin rehberliğinde şekillenen, Türk dünyasında ve Anadolu'nun İslamlaşmasında öncü rol oynayan ilk Türk tasavvuf ekolü."
+      },
+      {
+        "concept": "Mesnevi",
+        "definition": "Mevlana Celaleddin Rumi'nin ahlaki ve tasavvufi öğütler içeren en ünlü eseri."
+      },
+      {
+        "concept": "Semah",
+        "definition": "Alevilik ve Bektaşilik geleneğinde bağlama eşliğinde yapılan tasavvufi uygulama."
+      },
+      {
+        "concept": "Zikir",
+        "definition": "Yüce Allah'ı unutmamak, O'nun yüce isimlerini dille ve kalple sürekli tekrar ederek manevi huzura kavuşmak amacıyla yapılan anma eylemi."
+      },
+      {
+        "concept": "Divan-ı Hikmet",
+        "definition": "Ahmed Yesevi'nin dinî ve ahlaki şiirlerini bir araya getirdiği Türkçe eser."
+      },
+      {
+        "concept": "Tekke",
+        "definition": "Manevi terbiye ve adap kurallarının öğretildiği, yoksullara aşevi ve barınma hizmeti sunarak toplumsal dayanışmayı güçlendiren tasavvuf mekânı."
+      },
+      {
+        "concept": "Tasavvuf",
+        "definition": "İnsanın kalbini kötü duygu ve düşüncelerden arındırarak Allah'a sevgi, ihlas ve samimiyetle bağlanmasını amaçlayan dinî ve ahlaki yorum biçimi."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 3. Kültürümüzdeki Tasavvufi Yorumlar Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Kültürümüzdeki tasavvufi yorumların temel unsurlarını inceleyelim:",
+    "categories": [
+      {
+        "name": "Tasavvufi Ekoller",
+        "badge": "Ekol",
+        "color": "emerald",
+        "items": [
+          "Yesevilik",
+          "Mevlevilik",
+          "Nakşibendilik"
+        ]
+      },
+      {
+        "name": "Önemli Eserler",
+        "badge": "Eser",
+        "color": "amber",
+        "items": [
+          "Mesnevi",
+          "Divan-ı Hikmet",
+          "Makalat"
+        ]
+      },
+      {
+        "name": "Mekân ve Uygulamalar",
+        "badge": "Uygulama",
+        "color": "indigo",
+        "items": [
+          "Tekke",
+          "Semah",
+          "Zikir"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Tasavvuf kalbi kötü duygulardan temizler.",
+    "scrambledSentence": "kötü kalbi Tasavvuf temizler. duygulardan",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Ahmed Yesevi ilk tasavvuf ekolünü kurdu.",
+    "scrambledSentence": "Ahmed ilk tasavvuf kurdu. ekolünü Yesevi",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Mesnevi ahlaki öğütler içeren bir eserdir.",
+    "scrambledSentence": "ahlaki içeren bir eserdir. öğütler Mesnevi",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Tasavvufi yorumlar ahlaklı bireyler yetiştirmeyi hedefler.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Divan-ı Hikmet eseri Mevlana Celaleddin Rumi'ye aittir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Tekke ve dergâhlar sosyal yardımlaşmaya katkı sağlamıştır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi kültürümüzde etkin olan tasavvufi yorumlardan biri değildir?",
+    "options": [
+      "Yesevilik",
+      "Mevlevilik",
+      "Fıkıhçılık",
+      "Nakşibendilik"
+    ],
+    "correctAnswer": "Fıkıhçılık",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Manevi terbiye ve adap kurallarının öğretildiği tasavvuf mekânı hangisidir?",
+    "options": [
+      "Pazar",
+      "Kışla",
+      "Bimarhane",
+      "Tekke"
+    ],
+    "correctAnswer": "Tekke",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Mevlana'nın ölüm gecesini ifade etmek için kullanılan kavram hangisidir?",
+    "options": [
+      "Şebiarus",
+      "Kadir Gecesi",
+      "Berat Kandili",
+      "Nevruz"
+    ],
+    "correctAnswer": "Şebiarus",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "İnsanın kalbini kötü duygulardan arındırmasını amaçlayan yorum biçimi ___ olarak adlandırılır.",
+    "options": [
+      "kelam",
+      "tasavvuf",
+      "fıkıh",
+      "tefsir"
+    ],
+    "correctAnswer": "tasavvuf",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Ahmed Yesevi'nin dinî ve ahlaki şiirlerini içeren eseri ___ adlı kitaptır.",
+    "options": [
+      "Mesnevi",
+      "Makalat",
+      "Divan-ı Hikmet",
+      "Fütûhu'l-Gayb"
+    ],
+    "correctAnswer": "Divan-ı Hikmet",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Alevilik ve Bektaşilik geleneğinde bağlama eşliğinde yapılan tasavvufi uygulama ___ adını alır.",
+    "options": [
+      "sema",
+      "zikir",
+      "naat",
+      "semah"
+    ],
+    "correctAnswer": "semah",
+    "isPublished": true
+  }
+]

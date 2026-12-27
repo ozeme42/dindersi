@@ -1,0 +1,544 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Biri size 'Gel bir sene senin inandığına inanalım, bir sene de sen benim inandığına inan' dese ne cevap verirdiniz?",
+    "thoughtStarter": "Mekkeli müşriklerin Hz. Peygamber'e yaptığı bu teklifi ve inançta uzlaşmazlık konusunu hep birlikte tartışalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Kâfirun suresinin nüzul sebebini ve temel mesajlarını kavrayabileceksiniz.",
+      "Tevhid inancının önemini ve şirkten uzak durma bilincini açıklayabileceksiniz.",
+      "Kâfirun suresinin ayetlerini ve anlamını günlük hayatla ilişkilendirerek yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Put",
+        "definition": "İlahi bir güce sahip olduğu varsayılarak tapınılan; genellikle taş, ahşap ya da madenden yapılmış biçimlendirilmiş somut nesne veya heykel."
+      },
+      {
+        "concept": "İbadet",
+        "definition": "Kulların, Yaratıcı'nın rızasını kazanmak amacıyla O'nun buyruklarına boyun eğerek gerçekleştirdikleri saygı, sevgi ve itaat eylemleri."
+      },
+      {
+        "concept": "Tevhid",
+        "definition": "Allah’ın varlığına, tek ve benzersiz olduğuna, hiçbir ortağının bulunmadığına inanıp her türlü kulluğu yalnızca O’na sunma inancı."
+      },
+      {
+        "concept": "Müşrik",
+        "definition": "Allah’ın varlığını reddetmemekle birlikte ibadette, yaratmada veya egemenlikte O’na başka varlıkları ortak koşan kişi."
+      },
+      {
+        "concept": "Kâfir",
+        "definition": "Yüce Allah’ın varlığını ve birliğini açıkça inkâr eden, O'nu tek ve eşsiz ilah olarak kabul etmeyen kimse."
+      },
+      {
+        "concept": "Kâfirun Suresi",
+        "definition": "Kur'an-ı Kerim'in inanç konusunda tavizsiz duruşu öğreten, tevhid ile şirkin ayrı yollar olduğunu bildiren altı ayetlik bölümü."
+      },
+      {
+        "concept": "Vahiy",
+        "definition": "Yüce Allah'ın emir ve yasaklarını Peygamberimize bildirmesidir."
+      },
+      {
+        "concept": "Din",
+        "definition": "İnsanları iyiye ve güzele yönlendiren, ilahi kaynaklı kurallar ve inançlar bütünü."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "topicId": "Q2BIK7mN3PahJdoQFqBN",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Bir Sure Öğreniyorum: Kâfirun Suresi",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-2-4-bir-sure-ogreniyorum-kafirun-suresi.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Kâfirun suresi, inanç konusunda tavizsiz duruşu öğreten altı ayetlik bir suredir.",
+    "scrambledSentence": "ayetlik inanç suredir. öğreten tavizsiz bir konusunda altı Kâfirun duruşu suresi,",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "4. Bir Sure Öğreniyorum: Kâfirun Suresi - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Kâfirun Suresinin Nüzul Sebebi"
+      },
+      {
+        "number": 2,
+        "title": "Sureden Çıkarılacak Temel Mesajlar"
+      },
+      {
+        "number": 3,
+        "title": "Sureyi Okuma ve Anlama"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Kâfirun Suresinin Nüzul Sebebi",
+    "content": "<ul><li>Mekkeli <mark>müşrikler</mark> Hz. Peygamber'e bir sene putlara tapmayı teklif etmişlerdir.</li><li>Bu teklifi reddetmek için <mark>Kâfirun Suresi</mark> indirilmiştir.</li><li>İnanç konusunda hiçbir zaman <mark>uzlaşma</mark> olmayacağı vurgulanmıştır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-Q2BIK7mN3PahJdoQFqBN-10-1",
+        "question": "Kâfirun suresi kaç ayetten oluşmaktadır?",
+        "options": [
+          "Beş ayet",
+          "Yedi ayet",
+          "Altı ayet",
+          "On ayet"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-Q2BIK7mN3PahJdoQFqBN-10-2",
+        "question": "Mekkeli müşriklerin teklifi ne ile sonuçlanmıştır?",
+        "options": [
+          "Kabul edilmiştir",
+          "Yarım bırakılmıştır",
+          "Değiştirilmiştir",
+          "Kâfirun suresinin indirilmesiyle reddedilmiştir"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-Q2BIK7mN3PahJdoQFqBN-10-3",
+        "question": "Kâfirun suresinin son ayetinde ne vurgulanmaktadır?",
+        "options": [
+          "Sizin dininiz size, benim dinim banadır",
+          "İbadetlerinizi çoğaltın",
+          "Zekat verin",
+          "Oruç tutun"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Sureden Çıkarılacak Temel Mesajlar",
+    "content": "<ul><li><mark>Tevhid</mark> inancından asla taviz verilmeyeceği net bir şekilde açıklanmıştır.</li><li>Hak ile batıl, yani küfür ile İslam birbirinden kesin olarak ayrılmıştır.</li><li>Surenin son ayeti olan <mark>Sizin dininiz size, benim dinim banadır</mark> ilkesi yer alır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Kâfirun suresi, Allah’ın [1] ve birliğini inkâr eden kişilere hitap eder.\nSurede [2] dışındaki her türlü inanç reddedilmiştir.\nİslam ile küfür arasında hiçbir [3] olmadığı açıklanmıştır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "varlığını",
+        "hint": "Yaratıcının mevcudiyeti"
+      },
+      {
+        "id": "2",
+        "targetWord": "tevhit",
+        "hint": "Birlik inancı"
+      },
+      {
+        "id": "3",
+        "targetWord": "benzerliğin",
+        "hint": "Ortak yön"
+      }
+    ],
+    "distractors": [
+      "put",
+      "ibadet"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Sureyi Okuma ve Anlama",
+    "content": "<ul><li>Kâfirun suresi hem namazlarda hem de günlük hayatta okunur.</li><li>Ayetleri doğru telaffuz etmek ve anlamını kavramak büyük önem taşır.</li><li>Müslümanların <mark>inanç</mark> bilincini korumasını sağlar.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-Q2BIK7mN3PahJdoQFqBN-14-1",
+        "question": "Aşağıdakilerden hangisi Kâfirun suresinin özelliklerinden biridir?",
+        "options": [
+          "Hac ibadetini anlatır",
+          "Zekatın ölçüsünü verir",
+          "Tevhid ile şirkin ayrı yollar olduğunu bildirir",
+          "Oruç ayetlerini içerir"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-Q2BIK7mN3PahJdoQFqBN-14-2",
+        "question": "Mekkeli müşriklerin Hz. Muhammed'e teklifi ne idi?",
+        "options": [
+          "Mekke'yi terk etmek",
+          "Ticareti bırakmak",
+          "Savaşmak",
+          "Bir sene onların ilahlarına ibadet etmek"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-Q2BIK7mN3PahJdoQFqBN-14-3",
+        "question": "Kâfirun kelimesi ne anlama gelir?",
+        "options": [
+          "Allah'ın varlığını ve birliğini inkâr eden",
+          "İnanan kimse",
+          "Müslüman olan",
+          "İyilik yapan"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-Q2BIK7mN3PahJdoQFqBN-14-4",
+        "question": "Kâfirun suresi nerede okunur?",
+        "options": [
+          "Sadece bayramlarda",
+          "Namazlarda ve günlük hayatta",
+          "Sadece hacda",
+          "Yalnızca gece uykudan önce"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-Q2BIK7mN3PahJdoQFqBN-14-5",
+        "question": "Surede vurgulanan en temel ilke hangisidir?",
+        "options": [
+          "Hoşgörü adı altında dini birleştirmek",
+          "Müşriklerle ortak ibadet",
+          "İnançta tavizsiz duruş",
+          "Putlara saygı duyma"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Put",
+        "definition": "İlahi bir güce sahip olduğu varsayılarak tapınılan; genellikle taş, ahşap ya da madenden yapılmış biçimlendirilmiş somut nesne veya heykel."
+      },
+      {
+        "term": "İbadet",
+        "definition": "Kulların, Yaratıcı'nın rızasını kazanmak amacıyla O'nun buyruklarına boyun eğerek gerçekleştirdikleri saygı, sevgi ve itaat eylemleri."
+      },
+      {
+        "term": "Tevhid",
+        "definition": "Allah’ın varlığına, tek ve benzersiz olduğuna, hiçbir ortağının bulunmadığına inanıp her türlü kulluğu yalnızca O’na sunma inancı."
+      },
+      {
+        "term": "Müşrik",
+        "definition": "Allah’ın varlığını reddetmemekle birlikte ibadette, yaratmada veya egemenlikte O’na başka varlıkları ortak koşan kişi."
+      },
+      {
+        "term": "Kâfir",
+        "definition": "Yüce Allah’ın varlığını ve birliğini açıkça inkâr eden, O'nu tek ve eşsiz ilah olarak kabul etmeyen kimse."
+      },
+      {
+        "term": "Kâfirun Suresi",
+        "definition": "Kur'an-ı Kerim'in inanç konusunda tavizsiz duruşu öğreten, tevhid ile şirkin ayrı yollar olduğunu bildiren altı ayetlik bölümü."
+      },
+      {
+        "term": "Vahiy",
+        "definition": "Yüce Allah'ın emir ve yasaklarını Peygamberimize bildirmesidir."
+      },
+      {
+        "term": "Din",
+        "definition": "İnsanları iyiye ve güzele yönlendiren, ilahi kaynaklı kurallar ve inançlar bütünü."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Put\"",
+        "scrambledWord": "UTP",
+        "correctAnswer": "Put"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İbadet\"",
+        "scrambledWord": "BDETİA",
+        "correctAnswer": "İbadet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevhid\"",
+        "scrambledWord": "TVDHİE",
+        "correctAnswer": "Tevhid"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Müşrik\"",
+        "scrambledWord": "ÜİRKŞM",
+        "correctAnswer": "Müşrik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kâfir\"",
+        "scrambledWord": "ÂKRFİ",
+        "correctAnswer": "Kâfir"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kâfirun Suresi\"",
+        "scrambledWord": "KUNÂFİR RUSESİ",
+        "correctAnswer": "Kâfirun Suresi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vahiy\"",
+        "scrambledWord": "HYAVİ",
+        "correctAnswer": "Vahiy"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Din\"",
+        "scrambledWord": "İND",
+        "correctAnswer": "Din"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "4. Bir Sure Öğreniyorum: Kâfirun Suresi - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Kâfirun suresi altı ayetten oluşur ve adını ilk ayetindeki 'kâfirun' kelimesinden alır.",
+      "Mekkeli müşriklerin ortak inanç teklifini reddetmek amacıyla indirilmiştir.",
+      "Tevhit inancından asla taviz verilmeyeceğini ve küfürle İslam'ın ayrı olduğunu vurgular.",
+      "Surenin son ayeti 'Sizin dininiz size, benim dinim banadır' şeklindedir.",
+      "Müslümanların inançlarını korumaları ve sahiplenmeleri gerektiğini öğretir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Put",
+        "definition": "İlahi bir güce sahip olduğu varsayılarak tapınılan; genellikle taş, ahşap ya da madenden yapılmış biçimlendirilmiş somut nesne veya heykel."
+      },
+      {
+        "concept": "İbadet",
+        "definition": "Kulların, Yaratıcı'nın rızasını kazanmak amacıyla O'nun buyruklarına boyun eğerek gerçekleştirdikleri saygı, sevgi ve itaat eylemleri."
+      },
+      {
+        "concept": "Tevhid",
+        "definition": "Allah’ın varlığına, tek ve benzersiz olduğuna, hiçbir ortağının bulunmadığına inanıp her türlü kulluğu yalnızca O’na sunma inancı."
+      },
+      {
+        "concept": "Müşrik",
+        "definition": "Allah’ın varlığını reddetmemekle birlikte ibadette, yaratmada veya egemenlikte O’na başka varlıkları ortak koşan kişi."
+      },
+      {
+        "concept": "Kâfir",
+        "definition": "Yüce Allah’ın varlığını ve birliğini açıkça inkâr eden, O'nu tek ve eşsiz ilah olarak kabul etmeyen kimse."
+      },
+      {
+        "concept": "Kâfirun Suresi",
+        "definition": "Kur'an-ı Kerim'in inanç konusunda tavizsiz duruşu öğreten, tevhid ile şirkin ayrı yollar olduğunu bildiren altı ayetlik bölümü."
+      },
+      {
+        "concept": "Vahiy",
+        "definition": "Yüce Allah'ın emir ve yasaklarını Peygamberimize bildirmesidir."
+      },
+      {
+        "concept": "Din",
+        "definition": "İnsanları iyiye ve güzele yönlendiren, ilahi kaynaklı kurallar ve inançlar bütünü."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 4. Bir Sure Öğreniyorum: Kâfirun Suresi Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Kâfirun suresinin temel kavram ve mesajlarının sınıflandırılması:",
+    "categories": [
+      {
+        "name": "Kavramlar",
+        "badge": "Terim",
+        "color": "emerald",
+        "items": [
+          "Tevhid",
+          "Müşrik",
+          "Kâfir"
+        ]
+      },
+      {
+        "name": "Mesajlar",
+        "badge": "Öğreti",
+        "color": "amber",
+        "items": [
+          "Tavizsiz duruş",
+          "Hak ile batılın ayrılması",
+          "İnancı koruma"
+        ]
+      },
+      {
+        "name": "Uygulama",
+        "badge": "Pratik",
+        "color": "indigo",
+        "items": [
+          "Namazda okuma",
+          "Doğru telaffuz",
+          "Anlamını kavrama"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Kâfirun suresi tevhid inancını vurgular.",
+    "scrambledSentence": "suresi Kâfirun vurgular. tevhid inancını",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Müşriklerin teklifi kesinlikle reddedilmiştir.",
+    "scrambledSentence": "reddedilmiştir. Müşriklerin teklifi kesinlikle",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Sizin dininiz size benim dinim banadır.",
+    "scrambledSentence": "Sizin dininiz size dinim banadır. benim",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Kâfirun suresi altı ayetten meydana gelmektedir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Müşriklerin teklifi İslam'da kabul görmüştür.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Sure, tevhid inancından taviz verilmeyeceğini öğretir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Kâfirun suresi hangi konuda net bir duruş sergiler?",
+    "options": [
+      "Ticaret",
+      "İnanç",
+      "Siyaset",
+      "Mimari"
+    ],
+    "correctAnswer": "İnanç",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Aşağıdakilerden hangisi Kâfirun suresinin son ayetidir?",
+    "options": [
+      "De ki o Allah birdir.",
+      "Yardım ancak Allah'tandır.",
+      "Sizin dininiz size, benim dinim banadır.",
+      "Sabahın Rabbine sığınırım."
+    ],
+    "correctAnswer": "Sizin dininiz size, benim dinim banadır.",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Mekkeli müşriklerin ana amacı neydi?",
+    "options": [
+      "Müslümanlara yardım etmek",
+      "Yeni bir şehir kurmak",
+      "Kitap yazmak",
+      "İnançlarda uzlaşma sağlamak"
+    ],
+    "correctAnswer": "İnançlarda uzlaşma sağlamak",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kâfirun suresi inanç konusunda ___ bir duruş sergiler.",
+    "options": [
+      "tavizsiz",
+      "Esnek",
+      "Zayıf",
+      "Geçici"
+    ],
+    "correctAnswer": "tavizsiz",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Surede ___ dışındaki inançlar reddedilmiştir.",
+    "options": [
+      "Şirk",
+      "tevhit",
+      "Küfür",
+      "Putperestlik"
+    ],
+    "correctAnswer": "tevhit",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Kâfirun suresi altı ___ oluşur.",
+    "options": [
+      "Süreden",
+      "Cüzden",
+      "ayetten",
+      "Sayfadan"
+    ],
+    "correctAnswer": "ayetten",
+    "isPublished": true
+  }
+]

@@ -1,0 +1,553 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Dünyanın farklı yerlerinde insanların inandığı dinler hakkında neler biliyorsunuz?",
+    "thoughtStarter": "Haydi, çevremizdeki ve dünyadaki farklı inanç sistemlerini birlikte keşfedelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Yahudilik ve Hristiyanlığın temel özelliklerini kavrayabileceksiniz.",
+      "Bu dinlerin kutsal metinlerini ve ibadet yerlerini açıklayabileceksiniz.",
+      "Dünya dinlerinin ortak ve farklı yönlerini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Yahudilik",
+        "definition": "Hz. Musa aracılığıyla İsrailoğulları'na gönderilen ilahi din."
+      },
+      {
+        "concept": "Hristiyanlık",
+        "definition": "Hz. İsa aracılığıyla insanlara tebliğ edilen ilahi din."
+      },
+      {
+        "concept": "Tanah",
+        "definition": "Yahudiliğin yazılı kutsal metinlerinin genel adıdır."
+      },
+      {
+        "concept": "Tevrat",
+        "definition": "Yahudiliğin en önemli ve Hz. Musa'ya vahyedilen kutsal kitabıdır."
+      },
+      {
+        "concept": "Sinagog",
+        "definition": "Yahudilerin ibadetlerini gerçekleştirdikleri kutsal mekânlardır."
+      },
+      {
+        "concept": "Haham",
+        "definition": "Yahudilikte din görevlilerine verilen özel isimdir."
+      },
+      {
+        "concept": "Şabat",
+        "definition": "Yahudilikte cuma akşamından cumartesi akşamına süren kutsal dinlenme günüdür."
+      },
+      {
+        "concept": "Havari",
+        "definition": "Hz. İsa'nın tebliğ sürecinde ona yardımcı olan on iki kişidir."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 5.ÜNİTE – Yaşayan Dünya Dinleri",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-dkab-unite-5.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Dünya dinleri insanları hayırlı olan işlere yönelten ilahi emirler bütünüdür.",
+    "scrambledSentence": "bütünüdür. insanları hayırlı yönelten ilahi Dünya işlere olan dinleri emirler",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "5.ÜNİTE – Yaşayan Dünya Dinleri - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Yahudilik"
+      },
+      {
+        "number": 2,
+        "title": "2. Hristiyanlık"
+      },
+      {
+        "number": 3,
+        "title": "3. Hinduizm"
+      },
+      {
+        "number": 4,
+        "title": "4. Budizm"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Yahudiliğin Temelleri",
+    "content": "<ul><li>Yahudilik <mark>İsrailoğulları</mark> soyuna dayanan bir inançtır.</li><li>Tanrı'nın birliğine inanmak temel esaslardan biridir.</li><li>İnanç esasları İbni Meymun tarafından belirlenmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-sS8Fumha9zYJsUAZ3Q0t-10-1",
+        "question": "Yahudilikte din görevlisine ne ad verilir?",
+        "options": [
+          "Papaz",
+          "İmam",
+          "Haham",
+          "Rahip"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-sS8Fumha9zYJsUAZ3Q0t-10-2",
+        "question": "Yahudilerin en önemli kutsal metni hangisidir?",
+        "options": [
+          "İncil",
+          "Zebur",
+          "Kur'an",
+          "Tevrat"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-sS8Fumha9zYJsUAZ3Q0t-10-3",
+        "question": "Yahudilikte ibadet edilen yerin adı nedir?",
+        "options": [
+          "Sinagog",
+          "Kilise",
+          "Cami",
+          "Tapınak"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Yahudilikte Kutsal Metinler ve Ritüeller",
+    "content": "<ul><li>Yazılı metinlere <mark>Tanah</mark>, sözlü olanlara Talmud denir.</li><li>Haftalık dinlenme günü olan <mark>Şabat</mark> önemlidir.</li><li>Günlük ibadetler sabah, ikindi ve akşam yapılır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Yahudilik inancına göre [1] Hz. Musa'ya vahyedilmiştir.\nHristiyanlıkta Hz. İsa'nın yardımcılarına [2] denilmektedir.\nYahudilikte haftalık kutsal gün [3] olarak bilinir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Tevrat",
+        "hint": "Yahudiliğin kutsal kitabı"
+      },
+      {
+        "id": "2",
+        "targetWord": "havari",
+        "hint": "Hz. İsa'nın yardımcıları"
+      },
+      {
+        "id": "3",
+        "targetWord": "Şabat",
+        "hint": "Cumartesi günü"
+      }
+    ],
+    "distractors": [
+      "İncil",
+      "Haham"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Hristiyanlığın Doğuşu",
+    "content": "<ul><li>Hristiyanlık <mark>Hz. İsa</mark> aracılığıyla gönderilmiştir.</li><li>Hz. İsa'nın seçtiği yardımcılara <mark>havari</mark> denir.</li><li>Misyonerlik faaliyetleri dinin yayılmasında etkili olmuştur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "İbadet ve Mekânlar",
+    "content": "<ul><li>Yahudiler ibadetlerini <mark>sinagog</mark> adı verilen yerlerde yapar.</li><li>Batı Duvarı Yahudiler için tarihi bir öneme sahiptir.</li><li>Hristiyanlıkta misyonerlik yayılmacı bir faaliyet olarak tanımlanır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-sS8Fumha9zYJsUAZ3Q0t-14-1",
+        "question": "Yahudilik Musevilik olarak da isimlendirilir.",
+        "options": [
+          "Yanlış",
+          "Belirsiz",
+          "Doğru",
+          "Bilmiyorum"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-sS8Fumha9zYJsUAZ3Q0t-14-2",
+        "question": "Yahudilikte din görevlisine haham denir.",
+        "options": [
+          "Yanlış",
+          "Belirsiz",
+          "Bilmiyorum",
+          "Doğru"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-sS8Fumha9zYJsUAZ3Q0t-14-3",
+        "question": "Hristiyanlıkta Hz. İsa'nın yardımcılarına havari denir.",
+        "options": [
+          "Doğru",
+          "Yanlış",
+          "Belirsiz",
+          "Bilmiyorum"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-sS8Fumha9zYJsUAZ3Q0t-14-4",
+        "question": "Sinagoglar Yahudilerin ibadet yeridir.",
+        "options": [
+          "Yanlış",
+          "Doğru",
+          "Belirsiz",
+          "Bilmiyorum"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-sS8Fumha9zYJsUAZ3Q0t-14-5",
+        "question": "Tevrat, Hristiyanların kutsal kitabıdır.",
+        "options": [
+          "Doğru",
+          "Belirsiz",
+          "Yanlış",
+          "Bilmiyorum"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 5.ÜNİTE – Yaşayan Dünya Dinleri – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Yahudilik",
+        "definition": "Hz. Musa aracılığıyla İsrailoğulları'na gönderilen ilahi din."
+      },
+      {
+        "term": "Hristiyanlık",
+        "definition": "Hz. İsa aracılığıyla insanlara tebliğ edilen ilahi din."
+      },
+      {
+        "term": "Tanah",
+        "definition": "Yahudiliğin yazılı kutsal metinlerinin genel adıdır."
+      },
+      {
+        "term": "Tevrat",
+        "definition": "Yahudiliğin en önemli ve Hz. Musa'ya vahyedilen kutsal kitabıdır."
+      },
+      {
+        "term": "Sinagog",
+        "definition": "Yahudilerin ibadetlerini gerçekleştirdikleri kutsal mekânlardır."
+      },
+      {
+        "term": "Haham",
+        "definition": "Yahudilikte din görevlilerine verilen özel isimdir."
+      },
+      {
+        "term": "Şabat",
+        "definition": "Yahudilikte cuma akşamından cumartesi akşamına süren kutsal dinlenme günüdür."
+      },
+      {
+        "term": "Havari",
+        "definition": "Hz. İsa'nın tebliğ sürecinde ona yardımcı olan on iki kişidir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Yahudilik\"",
+        "scrambledWord": "KYAİLİDHU",
+        "correctAnswer": "Yahudilik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hristiyanlık\"",
+        "scrambledWord": "ASYILHİTRKİN",
+        "correctAnswer": "Hristiyanlık"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tanah\"",
+        "scrambledWord": "NHATA",
+        "correctAnswer": "Tanah"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevrat\"",
+        "scrambledWord": "VREATT",
+        "correctAnswer": "Tevrat"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sinagog\"",
+        "scrambledWord": "İNAOGSG",
+        "correctAnswer": "Sinagog"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Haham\"",
+        "scrambledWord": "HHAMA",
+        "correctAnswer": "Haham"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şabat\"",
+        "scrambledWord": "ABTŞA",
+        "correctAnswer": "Şabat"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Havari\"",
+        "scrambledWord": "İARHAV",
+        "correctAnswer": "Havari"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "5.ÜNİTE – Yaşayan Dünya Dinleri - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Yahudilik, Hz. Musa aracılığıyla gönderilmiş ilahi bir dindir.",
+      "Yahudiliğin kutsal metni Tanah (Tevrat) ve Talmud'dur.",
+      "Hristiyanlık, Hz. İsa aracılığıyla insanlara tebliğ edilmiştir.",
+      "Sinagog, Yahudilerin ibadetlerini gerçekleştirdiği kutsal mekândır.",
+      "Havari, Hz. İsa'nın tebliğ sürecindeki yardımcılarıdır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Yahudilik",
+        "definition": "Hz. Musa aracılığıyla İsrailoğulları'na gönderilen ilahi din."
+      },
+      {
+        "concept": "Hristiyanlık",
+        "definition": "Hz. İsa aracılığıyla insanlara tebliğ edilen ilahi din."
+      },
+      {
+        "concept": "Tanah",
+        "definition": "Yahudiliğin yazılı kutsal metinlerinin genel adıdır."
+      },
+      {
+        "concept": "Tevrat",
+        "definition": "Yahudiliğin en önemli ve Hz. Musa'ya vahyedilen kutsal kitabıdır."
+      },
+      {
+        "concept": "Sinagog",
+        "definition": "Yahudilerin ibadetlerini gerçekleştirdikleri kutsal mekânlardır."
+      },
+      {
+        "concept": "Haham",
+        "definition": "Yahudilikte din görevlilerine verilen özel isimdir."
+      },
+      {
+        "concept": "Şabat",
+        "definition": "Yahudilikte cuma akşamından cumartesi akşamına süren kutsal dinlenme günüdür."
+      },
+      {
+        "concept": "Havari",
+        "definition": "Hz. İsa'nın tebliğ sürecinde ona yardımcı olan on iki kişidir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 5.ÜNİTE – Yaşayan Dünya Dinleri Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Dinlerin temel unsurlarının karşılaştırılması.",
+    "categories": [
+      {
+        "name": "Yahudilik",
+        "badge": "İlahi",
+        "color": "emerald",
+        "items": [
+          "Tevrat",
+          "Sinagog",
+          "Haham"
+        ]
+      },
+      {
+        "name": "Hristiyanlık",
+        "badge": "İlahi",
+        "color": "amber",
+        "items": [
+          "Hz. İsa",
+          "Havari",
+          "Misyonerlik"
+        ]
+      },
+      {
+        "name": "Ortak",
+        "badge": "İnanç",
+        "color": "indigo",
+        "items": [
+          "Tek Tanrı",
+          "Peygamber",
+          "İbadet"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Yahudilik Hz. Musa'ya gönderilen dindir.",
+    "scrambledSentence": "Hz. Yahudilik dindir. Musa'ya gönderilen",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Hristiyanlık Hz. İsa ile yayılmıştır.",
+    "scrambledSentence": "İsa yayılmıştır. Hristiyanlık Hz. ile",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Sinagog Yahudilerin ibadet yeridir.",
+    "scrambledSentence": "Sinagog ibadet yeridir. Yahudilerin",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Yahudilikte ibadet yerlerine sinagog denir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Hristiyanlıkta kutsal kitap Tevrat'tır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Havari, Hz. İsa'nın yardımcılarına verilen isimdir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Yahudilikte haftalık kutsal gün hangisidir?",
+    "options": [
+      "Pazar",
+      "Şabat",
+      "Cuma",
+      "Salı"
+    ],
+    "correctAnswer": "Şabat",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Yahudiliğin kutsal metinlerinin yazılı olan bölümüne ne denir?",
+    "options": [
+      "Talmud",
+      "İncil",
+      "Tanah",
+      "Zebur"
+    ],
+    "correctAnswer": "Tanah",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Yahudilikte din görevlisine ne ad verilir?",
+    "options": [
+      "Papaz",
+      "Rahip",
+      "Hoca",
+      "Haham"
+    ],
+    "correctAnswer": "Haham",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Yahudilikte kutsal metinlerin sözlü yorumuna ___ denir.",
+    "options": [
+      "Talmud",
+      "Tevrat",
+      "Tanah",
+      "Şema"
+    ],
+    "correctAnswer": "Talmud",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Yahudilerin en önemli duası ___ Yisrael'dir.",
+    "options": [
+      "Tora",
+      "Şema",
+      "Şabat",
+      "Neviim"
+    ],
+    "correctAnswer": "Şema",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Hristiyanlıkta insanları dine davet etme faaliyetine ___ denir.",
+    "options": [
+      "havarilik",
+      "ibadet",
+      "misyonerlik",
+      "ayin"
+    ],
+    "correctAnswer": "misyonerlik",
+    "isPublished": true
+  }
+]

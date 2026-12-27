@@ -1,0 +1,544 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Bir insanın hayatındaki davranışlarının, bir sonraki yaşamını belirlediğini düşünseydiniz hayatınız nasıl değişirdi?",
+    "thoughtStarter": "Hinduizm'in temel inançlarını keşfetmek için reenkarnasyon kavramı üzerine düşünelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Hinduizm'in tarihsel gelişimini ve temel inanç esaslarını kavrayabileceksiniz.",
+      "Kast sistemi, karma ve reenkarnasyon kavramlarını açıklayabileceksiniz.",
+      "Hinduizm'in ritüellerini ve ahlaki değerlerini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Sanatana Dharma",
+        "definition": "Ezeli yasa anlamına gelen ve mensuplarının kendi inançları için kullanmayı tercih ettiği ifade."
+      },
+      {
+        "concept": "Karma",
+        "definition": "Kişinin yaptıklarının gelecekteki yaşamını belirlemesi kuralı."
+      },
+      {
+        "concept": "Reenkarnasyon",
+        "definition": "Ruhun ölümden sonra başka bir bedenle dünyaya tekrar gelme süreci."
+      },
+      {
+        "concept": "Kast Sistemi",
+        "definition": "Toplumun doğumla belirlenen, sınıflar arası geçişe izin vermeyen katı tabakalara ayrıldığı yapı."
+      },
+      {
+        "concept": "Şiva",
+        "definition": "Çok tanrılı inanç sisteminde yok edici niteliğe sahip olan tanrı."
+      },
+      {
+        "concept": "Vişnu",
+        "definition": "Çok tanrılı inanç sisteminde koruyucu niteliğe sahip olan tanrı."
+      },
+      {
+        "concept": "Vedalar",
+        "definition": "Rahiplere ilham edilen ve en eski kutsal metinler olarak kabul edilen yazıtlar."
+      },
+      {
+        "concept": "Hinduizm",
+        "definition": "Asya kökenli, tek bir kurucusu olmayan ve çok uzun süreçte oluşan din."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "topicId": "P33ICMp961m75AZNZgPv",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Hinduizm",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-5-3-hinduizm.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Hinduizm, çok uzun tarihsel süreçte farklı inançların birleşmesiyle oluşmuş köklü bir dindir.",
+    "scrambledSentence": "tarihsel birleşmesiyle çok süreçte oluşmuş uzun köklü dindir. farklı bir Hinduizm, inançların",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3. Hinduizm - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Hinduizm'in Temel İnançları"
+      },
+      {
+        "number": 2,
+        "title": "Sosyal Yapı ve Kast Sistemi"
+      },
+      {
+        "number": 3,
+        "title": "Ritüeller ve Kutsal Metinler"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Hinduizm'in Temel İnançları",
+    "content": "<ul><li>Hinduizm'de <mark>Karma</mark> inancı, kişinin eylemlerinin gelecekteki yaşamını belirlemesi esasına dayanır.</li><li>Ruhun sürekli başka bir bedende dünyaya gelmesi <mark>Reenkarnasyon</mark> olarak adlandırılır.</li><li>Tanrı inancında <mark>Brahma</mark>, <mark>Vişnu</mark> ve <mark>Şiva</mark> üçlüsü oldukça yaygındır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-P33ICMp961m75AZNZgPv-10-1",
+        "question": "Hinduizm'de sınıflar arası geçiş serbest midir?",
+        "options": [
+          "Evet, serbesttir",
+          "Sadece zenginler geçer",
+          "Hayır, yasaktır",
+          "Sadece din adamları geçer"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-P33ICMp961m75AZNZgPv-10-2",
+        "question": "Kişinin eylemlerinin sonraki yaşamını belirlemesi nedir?",
+        "options": [
+          "Yoga",
+          "Veda",
+          "Mandir",
+          "Karma"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-P33ICMp961m75AZNZgPv-10-3",
+        "question": "Hinduizm'de en eski kutsal metinler hangisidir?",
+        "options": [
+          "Vedalar",
+          "İncil",
+          "Tevrat",
+          "Zebur"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Sosyal Yapı ve Kast Sistemi",
+    "content": "<ul><li>Toplum, doğumla belirlenen <mark>Kast Sistemi</mark> ile dört ana sınıfa ayrılmıştır.</li><li>Sınıflar arası geçişin yasak olduğu bu yapıda <mark>Paryalar</mark> sistem dışı bırakılmıştır.</li><li>Bireyin hangi kastta doğacağı geçmiş yaşamındaki <mark>Karma</mark> ile ilgilidir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Hinduizm'de ruhun sürekli dünyaya gelmesine [1] denir.\nToplumun katı tabakalara ayrılmasına [2] adı verilir.\nTanrı inancında koruyucu olan tanrı [3] olarak bilinir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "reenkarnasyon",
+        "hint": "Ruh göçü"
+      },
+      {
+        "id": "2",
+        "targetWord": "kast sistemi",
+        "hint": "Sınıflı yapı"
+      },
+      {
+        "id": "3",
+        "targetWord": "Vişnu",
+        "hint": "Koruyucu tanrı"
+      }
+    ],
+    "distractors": [
+      "Brahma",
+      "Yoga"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Ritüeller ve Kutsal Metinler",
+    "content": "<ul><li>En eski kutsal metinler <mark>Vedalar</mark> olarak kabul edilir.</li><li>Bedeni ve zihni kontrol etme tekniği olan <mark>Yoga</mark> önemli bir ritüeldir.</li><li>Ölülerin yakılması, ruhun arınması ve yeni bedene geçişi için tercih edilir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-P33ICMp961m75AZNZgPv-14-1",
+        "question": "Hinduizm'in kurucusu kimdir?",
+        "options": [
+          "Brahma",
+          "Vişnu",
+          "Belirli bir kurucusu yoktur",
+          "Şiva"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-P33ICMp961m75AZNZgPv-14-2",
+        "question": "Yoga nedir?",
+        "options": [
+          "Bir yemek türü",
+          "Kutsal bir kitap",
+          "Bir kast sınıfı",
+          "Zihni ve bedeni kontrol etme tekniği"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-P33ICMp961m75AZNZgPv-14-3",
+        "question": "Divali bayramı neyi simgeler?",
+        "options": [
+          "Işığı",
+          "Savaşı",
+          "Hasadı",
+          "Yağmuru"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-P33ICMp961m75AZNZgPv-14-4",
+        "question": "Hindu tapınaklarına ne ad verilir?",
+        "options": [
+          "Cami",
+          "Mandir",
+          "Kilise",
+          "Sinagog"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-P33ICMp961m75AZNZgPv-14-5",
+        "question": "Hangi nehir günahlardan arındırdığına inanılan kutsal nehirdir?",
+        "options": [
+          "Nil",
+          "Fırat",
+          "Ganj",
+          "Dicle"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Sanatana Dharma",
+        "definition": "Ezeli yasa anlamına gelen ve mensuplarının kendi inançları için kullanmayı tercih ettiği ifade."
+      },
+      {
+        "term": "Karma",
+        "definition": "Kişinin yaptıklarının gelecekteki yaşamını belirlemesi kuralı."
+      },
+      {
+        "term": "Reenkarnasyon",
+        "definition": "Ruhun ölümden sonra başka bir bedenle dünyaya tekrar gelme süreci."
+      },
+      {
+        "term": "Kast Sistemi",
+        "definition": "Toplumun doğumla belirlenen, sınıflar arası geçişe izin vermeyen katı tabakalara ayrıldığı yapı."
+      },
+      {
+        "term": "Şiva",
+        "definition": "Çok tanrılı inanç sisteminde yok edici niteliğe sahip olan tanrı."
+      },
+      {
+        "term": "Vişnu",
+        "definition": "Çok tanrılı inanç sisteminde koruyucu niteliğe sahip olan tanrı."
+      },
+      {
+        "term": "Vedalar",
+        "definition": "Rahiplere ilham edilen ve en eski kutsal metinler olarak kabul edilen yazıtlar."
+      },
+      {
+        "term": "Hinduizm",
+        "definition": "Asya kökenli, tek bir kurucusu olmayan ve çok uzun süreçte oluşan din."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sanatana Dharma\"",
+        "scrambledWord": "NATASANA HRDAMA",
+        "correctAnswer": "Sanatana Dharma"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Karma\"",
+        "scrambledWord": "RAKAM",
+        "correctAnswer": "Karma"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Reenkarnasyon\"",
+        "scrambledWord": "NNYARNASKOERE",
+        "correctAnswer": "Reenkarnasyon"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kast Sistemi\"",
+        "scrambledWord": "ATKS İİSMEST",
+        "correctAnswer": "Kast Sistemi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şiva\"",
+        "scrambledWord": "İVAŞ",
+        "correctAnswer": "Şiva"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vişnu\"",
+        "scrambledWord": "VİŞUN",
+        "correctAnswer": "Vişnu"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vedalar\"",
+        "scrambledWord": "ELVRADA",
+        "correctAnswer": "Vedalar"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hinduizm\"",
+        "scrambledWord": "İDMUNHİZ",
+        "correctAnswer": "Hinduizm"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "3. Hinduizm - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Hinduizm tek bir kurucuya sahip değildir.",
+      "Karma, eylemlerin sonuçlarını belirleyen yasadır.",
+      "Kast sistemi doğumla belirlenen katı bir yapıdır.",
+      "Vedalar, Hinduizm'in en eski kutsal metinleridir.",
+      "Yoga, bedensel ve zihinsel bir arınma yöntemidir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Sanatana Dharma",
+        "definition": "Ezeli yasa anlamına gelen ve mensuplarının kendi inançları için kullanmayı tercih ettiği ifade."
+      },
+      {
+        "concept": "Karma",
+        "definition": "Kişinin yaptıklarının gelecekteki yaşamını belirlemesi kuralı."
+      },
+      {
+        "concept": "Reenkarnasyon",
+        "definition": "Ruhun ölümden sonra başka bir bedenle dünyaya tekrar gelme süreci."
+      },
+      {
+        "concept": "Kast Sistemi",
+        "definition": "Toplumun doğumla belirlenen, sınıflar arası geçişe izin vermeyen katı tabakalara ayrıldığı yapı."
+      },
+      {
+        "concept": "Şiva",
+        "definition": "Çok tanrılı inanç sisteminde yok edici niteliğe sahip olan tanrı."
+      },
+      {
+        "concept": "Vişnu",
+        "definition": "Çok tanrılı inanç sisteminde koruyucu niteliğe sahip olan tanrı."
+      },
+      {
+        "concept": "Vedalar",
+        "definition": "Rahiplere ilham edilen ve en eski kutsal metinler olarak kabul edilen yazıtlar."
+      },
+      {
+        "concept": "Hinduizm",
+        "definition": "Asya kökenli, tek bir kurucusu olmayan ve çok uzun süreçte oluşan din."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 3. Hinduizm Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Hinduizm'in temel kavramlarını sınıflandırın.",
+    "categories": [
+      {
+        "name": "Tanrılar",
+        "badge": "İnanç",
+        "color": "emerald",
+        "items": [
+          "Brahma",
+          "Vişnu",
+          "Şiva"
+        ]
+      },
+      {
+        "name": "Kavramlar",
+        "badge": "Öğreti",
+        "color": "amber",
+        "items": [
+          "Karma",
+          "Samsara",
+          "Dharma"
+        ]
+      },
+      {
+        "name": "Semboller",
+        "badge": "Kültür",
+        "color": "indigo",
+        "items": [
+          "Om",
+          "İnek",
+          "Svastika"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Hinduizm çok eski bir dindir.",
+    "scrambledSentence": "çok dindir. Hinduizm eski bir",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Karma inancı ahlakın temelidir.",
+    "scrambledSentence": "inancı temelidir. Karma ahlakın",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Vedalar en eski kutsal metinlerdir.",
+    "scrambledSentence": "en metinlerdir. eski Vedalar kutsal",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Hinduizm'de cemaatle ibadet zorunluluğu yoktur.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Kast sisteminde sınıflar arası geçiş kolaydır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Hindular kendi dinleri için Sanatana Dharma ifadesini kullanırlar.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Hinduizm'in kutsal metinlerinden biridir?",
+    "options": [
+      "Kur'an",
+      "Vedalar",
+      "İncil",
+      "Tevrat"
+    ],
+    "correctAnswer": "Vedalar",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Hinduizm'de yok edici tanrı kimdir?",
+    "options": [
+      "Vişnu",
+      "Brahma",
+      "Şiva",
+      "Ganj"
+    ],
+    "correctAnswer": "Şiva",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Kast sistemi dışında kalanlara ne ad verilir?",
+    "options": [
+      "Brahminler",
+      "Sudralar",
+      "Vaisyalar",
+      "Paryalar"
+    ],
+    "correctAnswer": "Paryalar",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Hinduizm'de ruhun yeniden bedenlenmesine ___ denir.",
+    "options": [
+      "reenkarnasyon",
+      "yoga",
+      "karma",
+      "veda"
+    ],
+    "correctAnswer": "reenkarnasyon",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Kast sisteminde din adamlarına ___ denir.",
+    "options": [
+      "sudralar",
+      "brahminler",
+      "vaisyalar",
+      "kşatriyalar"
+    ],
+    "correctAnswer": "brahminler",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Hinduizm'de ışık bayramı olarak kutlanan gün ___ bayramıdır.",
+    "options": [
+      "Holi",
+      "Samsara",
+      "Divali",
+      "Mandir"
+    ],
+    "correctAnswer": "Divali",
+    "isPublished": true
+  }
+]

@@ -1,0 +1,544 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Yaşadığınız evden, sokağınızdan ve okulunuzdan birdenbire ayrılmak zorunda kalsaydınız neler hissederdiniz?",
+    "thoughtStarter": "Sınıfta bu soruya verilecek cevapları listeleyerek Hicret'in zorunlu göç psikolojisini değerlendiriniz.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Hicret'in gerçekleşme sebeplerini ve sonuçlarını kavrayabileceksiniz.",
+      "Hicret yolculuğunda yaşanan önemli olayları ve kahramanlıkları açıklayabileceksiniz.",
+      "İslam tarihinde hicri takvimin ve Kuba Mescidi'nin önemini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Müşrik",
+        "definition": "Allah'ın varlığını kabul etmekle birlikte O'na başkalarını ortak koşan ve Müslümanlara Mekke'de ağır baskılar uygulayan putperest kimse."
+      },
+      {
+        "concept": "Hz. Ali",
+        "definition": "Göç gecesi Peygamberimizin yatağına yatarak emanetleri sahiplerine teslim etmekle görevlendirilen sahabe."
+      },
+      {
+        "concept": "Darünnedve",
+        "definition": "Mekke'de Kureyş kabilesinin ileri gelenlerinin toplanarak idari, siyasi ve hukuki kararlar aldıkları meclis binası."
+      },
+      {
+        "concept": "Kuba Mescidi",
+        "definition": "Hz. Peygamber'in Medine'ye ulaşmadan önce mola verdiği beldede inşa ettirdiği İslam tarihinin ilk ibadethanesi."
+      },
+      {
+        "concept": "Akabe Biatları",
+        "definition": "Medineli Müslüman grupların göçten önceki süreçte Hz. Peygamber ile buluşarak ona bağlılık sözü verdikleri ve kendisini şehirlerine davet ettikleri görüşmeler."
+      },
+      {
+        "concept": "Hicri Takvim",
+        "definition": "Müslümanların Mekke'den Medine'ye göç ettiği yılı başlangıç kabul eden zaman ölçüm sistemi."
+      },
+      {
+        "concept": "Hicret",
+        "definition": "Hz. Peygamber ve sahabelerin 622 yılında dini inançlarını özgürce yaşamak amacıyla Mekke'den Medine'ye gerçekleştirdikleri tarihi göç hareketi."
+      },
+      {
+        "concept": "Muhacir",
+        "definition": "Inançları sebebiyle Mekke'de gördükleri baskı ve zulüm üzerine evlerini ve yurtlarını terk ederek Medine'ye göç eden Müslüman din kardeşlerimize verilen isim."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "topicId": "jt7HpBjLnecvpayJcFFg",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Hicret",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-4-2-hicret.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Hz. Peygamber ve Müslümanlar 622 yılında Mekke'den Medine'ye göç etmiştir.",
+    "scrambledSentence": "Mekke'den yılında Hz. Medine'ye 622 Peygamber ve etmiştir. göç Müslümanlar",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. Hicret - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Hicret'in Sebepleri"
+      },
+      {
+        "number": 2,
+        "title": "Yolculuk ve Sevr Mağarası"
+      },
+      {
+        "number": 3,
+        "title": "Medine'ye Varış ve Sonuçlar"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Hicret'in Sebepleri",
+    "content": "<ul><li>Mekkeli <mark>müşrik</mark>lerin İslam'ın yayılmasını engelleme çabaları.</li><li>Müslümanların can güvenliğinin tehlikede olması ve artan zulümler.</li><li>İslam'ın tebliği için uygun ve güvenli bir ortam arayışı ile Medineli Müslümanların <mark>Akabe Biatları</mark> ile yaptığı davet.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-jt7HpBjLnecvpayJcFFg-10-1",
+        "question": "Hangi sahabe göç gecesi Hz. Muhammed'in yatağına yatarak emanetleri sahiplerine teslim etmiştir?",
+        "options": [
+          "Hz. Ebubekir",
+          "Hz. Ali",
+          "Hz. Ömer",
+          "Hz. Osman"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-jt7HpBjLnecvpayJcFFg-10-2",
+        "question": "Mekkeli liderlerin Hz. Peygamber'e suikast kararı aldıkları meclis binasının adı nedir?",
+        "options": [
+          "Kuba Mescidi",
+          "Sevr Mağarası",
+          "Darünnedve",
+          "Mescid-i Nebevi"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-jt7HpBjLnecvpayJcFFg-10-3",
+        "question": "Hz. Peygamber Medine'ye giderken izlerini kaysettirmek için hangi mağarada saklanmıştır?",
+        "options": [
+          "Hira Mağarası",
+          "Nur Mağarası",
+          "Uhud Mağarası",
+          "Sevr Mağarası"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Yolculuk ve Sevr Mağarası",
+    "content": "<ul><li><mark>Darünnedve</mark> meclisinde alınan suikast kararı üzerine Hz. Peygamber'e hicret emri verildi.</li><li><mark>Hz. Ali</mark>, peygamberimizin yatağına yatarak emanetleri sahiplerine teslim etti.</li><li>Müşrikleri şaşırtmak için güneybatıdaki <mark>Sevr Mağarası</mark>'nda birkaç gün gizlendiler.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Hz. Peygamber ve Müslümanlar 622 yılında [1] amacıyla Mekke'den Medine'ye göç etmiştir.\nYolculuk sırasında müşrikleri şaşırtmak için [2] mağarasında birkaç gün gizlenilmiştir.\nMedine'ye varmadan önce mola verilen yerde inşa edilen [3] İslam tarihinin ilk mescididir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Hicret",
+        "hint": "Dini inançları özgürce yaşama göçü"
+      },
+      {
+        "id": "2",
+        "targetWord": "Sevr",
+        "hint": "Mekke'nin güneybatısındaki mağara"
+      },
+      {
+        "id": "3",
+        "targetWord": "Kuba Mescidi",
+        "hint": "Medine yakınındaki ilk ibadethane"
+      }
+    ],
+    "distractors": [
+      "Darünnedve",
+      "Muhacir"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Medine'ye Varış ve Sonuçlar",
+    "content": "<ul><li>Yol üzerinde inşa edilen <mark>Kuba Mescidi</mark> İslam tarihinin ilk ibadethanesidir.</li><li>Medine'ye varışta <mark>Muhacir</mark>ler büyük bir coşkuyla karşılandı ve İslam devletinin temelleri atıldı.</li><li>Hz. Ömer Dönemi'nde <mark>Hicri Takvim</mark> başlangıcı olarak kabul edildi.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-jt7HpBjLnecvpayJcFFg-14-1",
+        "question": "Hicret hangi miladi yılda gerçekleşmiştir?",
+        "options": [
+          "610",
+          "622",
+          "571",
+          "632"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-jt7HpBjLnecvpayJcFFg-14-2",
+        "question": "Mekke'den Medine'ye göç eden Müslümanlara ne ad verilmiştir?",
+        "options": [
+          "Ensar",
+          "Müşrik",
+          "Muhacir",
+          "Safvet"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-jt7HpBjLnecvpayJcFFg-14-3",
+        "question": "Medine'nin eski adı metinde geçen şekliyle nedir?",
+        "options": [
+          "Taif",
+          "Hicaz",
+          "Bedir",
+          "Yesrib"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-jt7HpBjLnecvpayJcFFg-14-4",
+        "question": "Hicri takvimin başlangıcı hangi halife döneminde belirlenmiştir?",
+        "options": [
+          "Hz. Ömer",
+          "Hz. Ebubekir",
+          "Hz. Osman",
+          "Hz. Ali"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-jt7HpBjLnecvpayJcFFg-14-5",
+        "question": "Hz. Peygamber Medine'ye varınca ilk cuma namazını nerede kıldırmıştır?",
+        "options": [
+          "Kuba Mescidi",
+          "Ranuna Vadisi",
+          "Sevr Mağarası",
+          "Darünnedve"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Müşrik",
+        "definition": "Allah'ın varlığını kabul etmekle birlikte O'na başkalarını ortak koşan ve Müslümanlara Mekke'de ağır baskılar uygulayan putperest kimse."
+      },
+      {
+        "term": "Hz. Ali",
+        "definition": "Göç gecesi Peygamberimizin yatağına yatarak emanetleri sahiplerine teslim etmekle görevlendirilen sahabe."
+      },
+      {
+        "term": "Darünnedve",
+        "definition": "Mekke'de Kureyş kabilesinin ileri gelenlerinin toplanarak idari, siyasi ve hukuki kararlar aldıkları meclis binası."
+      },
+      {
+        "term": "Kuba Mescidi",
+        "definition": "Hz. Peygamber'in Medine'ye ulaşmadan önce mola verdiği beldede inşa ettirdiği İslam tarihinin ilk ibadethanesi."
+      },
+      {
+        "term": "Akabe Biatları",
+        "definition": "Medineli Müslüman grupların göçten önceki süreçte Hz. Peygamber ile buluşarak ona bağlılık sözü verdikleri ve kendisini şehirlerine davet ettikleri görüşmeler."
+      },
+      {
+        "term": "Hicri Takvim",
+        "definition": "Müslümanların Mekke'den Medine'ye göç ettiği yılı başlangıç kabul eden zaman ölçüm sistemi."
+      },
+      {
+        "term": "Hicret",
+        "definition": "Hz. Peygamber ve sahabelerin 622 yılında dini inançlarını özgürce yaşamak amacıyla Mekke'den Medine'ye gerçekleştirdikleri tarihi göç hareketi."
+      },
+      {
+        "term": "Muhacir",
+        "definition": "Inançları sebebiyle Mekke'de gördükleri baskı ve zulüm üzerine evlerini ve yurtlarını terk ederek Medine'ye göç eden Müslüman din kardeşlerimize verilen isim."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Müşrik\"",
+        "scrambledWord": "İRKMÜŞ",
+        "correctAnswer": "Müşrik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hz. Ali\"",
+        "scrambledWord": ".HZ LİA",
+        "correctAnswer": "Hz. Ali"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Darünnedve\"",
+        "scrambledWord": "AEDNÜENRDV",
+        "correctAnswer": "Darünnedve"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kuba Mescidi\"",
+        "scrambledWord": "KBAU İDMİSEC",
+        "correctAnswer": "Kuba Mescidi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Akabe Biatları\"",
+        "scrambledWord": "AEAKB BİAALRTI",
+        "correctAnswer": "Akabe Biatları"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hicri Takvim\"",
+        "scrambledWord": "İHİCR VTAKMİ",
+        "correctAnswer": "Hicri Takvim"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hicret\"",
+        "scrambledWord": "İHRTEC",
+        "correctAnswer": "Hicret"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Muhacir\"",
+        "scrambledWord": "UCİHAMR",
+        "correctAnswer": "Muhacir"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Hicret - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Hicret, 622 yılında Müslümanların Mekke'den Medine'ye gerçekleştirdiği tarihi göçtür.",
+      "Mekkelilerin baskıları ve Darünnedve'deki suikast kararı göçü hızlandırmıştır.",
+      "Hz. Ali emanetleri sahiplerine teslim etmek üzere Mekke'de kalmıştır.",
+      "Yolculuk sırasında Sevr Mağarası'nda saklanılmış, ardından Kuba Mescidi inşa edilmiştir.",
+      "Hicret ile İslam devletinin temelleri atılmış ve hicri takvime başlangıç olmuştur."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Müşrik",
+        "definition": "Allah'ın varlığını kabul etmekle birlikte O'na başkalarını ortak koşan ve Müslümanlara Mekke'de ağır baskılar uygulayan putperest kimse."
+      },
+      {
+        "concept": "Hz. Ali",
+        "definition": "Göç gecesi Peygamberimizin yatağına yatarak emanetleri sahiplerine teslim etmekle görevlendirilen sahabe."
+      },
+      {
+        "concept": "Darünnedve",
+        "definition": "Mekke'de Kureyş kabilesinin ileri gelenlerinin toplanarak idari, siyasi ve hukuki kararlar aldıkları meclis binası."
+      },
+      {
+        "concept": "Kuba Mescidi",
+        "definition": "Hz. Peygamber'in Medine'ye ulaşmadan önce mola verdiği beldede inşa ettirdiği İslam tarihinin ilk ibadethanesi."
+      },
+      {
+        "concept": "Akabe Biatları",
+        "definition": "Medineli Müslüman grupların göçten önceki süreçte Hz. Peygamber ile buluşarak ona bağlılık sözü verdikleri ve kendisini şehirlerine davet ettikleri görüşmeler."
+      },
+      {
+        "concept": "Hicri Takvim",
+        "definition": "Müslümanların Mekke'den Medine'ye göç ettiği yılı başlangıç kabul eden zaman ölçüm sistemi."
+      },
+      {
+        "concept": "Hicret",
+        "definition": "Hz. Peygamber ve sahabelerin 622 yılında dini inançlarını özgürce yaşamak amacıyla Mekke'den Medine'ye gerçekleştirdikleri tarihi göç hareketi."
+      },
+      {
+        "concept": "Muhacir",
+        "definition": "Inançları sebebiyle Mekke'de gördükleri baskı ve zulüm üzerine evlerini ve yurtlarını terk ederek Medine'ye göç eden Müslüman din kardeşlerimize verilen isim."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 2. Hicret Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Hicret olayının temel unsurlarını kategorilere göre inceleyelim:",
+    "categories": [
+      {
+        "name": "Kişiler",
+        "badge": "Öncüler",
+        "color": "emerald",
+        "items": [
+          "Hz. Muhammed",
+          "Hz. Ebubekir",
+          "Hz. Ali"
+        ]
+      },
+      {
+        "name": "Mekanlar",
+        "badge": "Duraklar",
+        "color": "amber",
+        "items": [
+          "Mekke",
+          "Sevr Mağarası",
+          "Kuba Mescidi"
+        ]
+      },
+      {
+        "name": "Sonuçlar",
+        "badge": "Kazanımlar",
+        "color": "indigo",
+        "items": [
+          "İslam Devleti",
+          "Hicri Takvim",
+          "Din Özgürlüğü"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Hicret dini inançları özgürce yaşamak için yapıldı.",
+    "scrambledSentence": "inançları dini yaşamak yapıldı. Hicret için özgürce",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Hz. Ali emanetleri sahiplerine teslim etmek üzere kaldı.",
+    "scrambledSentence": "Hz. etmek teslim üzere emanetleri sahiplerine kaldı. Ali",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Kuba Mescidi İslam tarihinin ilk ibadethanesidir.",
+    "scrambledSentence": "Mescidi tarihinin Kuba İslam ibadethanesidir. ilk",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Hicret, 622 yılında Mekke'den Medine'ye gerçekleştirilmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Mekkeli müşrikler hicreti desteklemiş ve kolaylık sağlamıştır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Hz. Peygamber Medine'ye gitmeden önce Sevr Mağarası'nda saklanmıştır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Hicret'in sonuçlarından biri değildir?",
+    "options": [
+      "Mekke'nin fethedilmesi",
+      "İslam devletinin temellerinin atılması",
+      "Hicri takvimin başlangıç kabul edilmesi",
+      "Müslümanların zulümden kurtulması"
+    ],
+    "correctAnswer": "Mekke'nin fethedilmesi",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Medineli Müslümanların göçten önce Hz. Peygamber'e bağlılık bildirdikleri görüşmelerin adı nedir?",
+    "options": [
+      "Darünnedve",
+      "Akabe Biatları",
+      "Hicret",
+      "Veda Hutbesi"
+    ],
+    "correctAnswer": "Akabe Biatları",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Mekke'de kalan ve Hz. Muhammed'in yatağına yatan sahabe kimdir?",
+    "options": [
+      "Hz. Ebubekir",
+      "Hz. Osman",
+      "Hz. Ali",
+      "Hz. Ömer"
+    ],
+    "correctAnswer": "Hz. Ali",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Hz. Peygamber ve Müslümanların 622 yılında Mekke'den Medine'ye göç etmesine ___ denir.",
+    "options": [
+      "Tebliğ",
+      "Biat",
+      "Fetih",
+      "Hicret"
+    ],
+    "correctAnswer": "Hicret",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Mekke'de Kureyş liderlerinin kararlar aldığı meclis binası ___ olarak adlandırılır.",
+    "options": [
+      "Darünnedve",
+      "Kuba Mescidi",
+      "Sevr Mağarası",
+      "Mescid-i Nebevi"
+    ],
+    "correctAnswer": "Darünnedve",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "İnançları sebebiyle Mekke'den Medine'ye göç eden Müslümanlara ___ denir.",
+    "options": [
+      "Ensar",
+      "Muhacir",
+      "Müşrik",
+      "Mafur"
+    ],
+    "correctAnswer": "Muhacir",
+    "isPublished": true
+  }
+]

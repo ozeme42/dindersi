@@ -1,0 +1,544 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Çevrenizde güvendiğiniz bir insanın size verdiği önemli bir tavsiyeye ilk anda nasıl tepki verirdiniz?",
+    "thoughtStarter": "Hz. Muhammed'in (sav) insanları hak din olan İslam'a davet ederken yaşadığı zorlukları ve ilk tepkileri düşünelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Meke dönemindeki İslam'a davet sürecini ve aşamalarını kavrayabileceksiniz.",
+      "İlk vahyin gelişi ve fetretülvahiy sürecini açıklayabileceksiniz.",
+      "Müslümanların karşılaştığı zorluklar ve Habeşistan hicretini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Cahiliye",
+        "definition": "İslam öncesi Arap Yarımadası'nda putperestlik, adaletsizlik, haksızlık ve ahlaki yozlaşmanın hakim olduğu dönem."
+      },
+      {
+        "concept": "Müddessir Suresi",
+        "definition": "Fetretülvahiy döneminden sonra nazil olan ve peygambere kalkıp insanları uyarmasını ve Rabb'ini yüceltmesini emreden sure."
+      },
+      {
+        "concept": "Hüzün Yılı",
+        "definition": "Peygamberimizin en büyük destekçileri olan eşi Hz. Hatice ile amcası Ebu Talib'in vefat ettiği sene."
+      },
+      {
+        "concept": "İsra",
+        "definition": "Peygamberimizin bir gece vakti Mescid-i Haram'dan Mescid-i Aksa'ya götürülmesi olayı."
+      },
+      {
+        "concept": "Taif",
+        "definition": "Mekkeli müşriklerin baskıları arttığında peygamberin davetini sürdürmek üzere yanına Zeyd bin Harise'yi alarak gittiği şehir."
+      },
+      {
+        "concept": "Necaşi",
+        "definition": "Mekke'den göç eden Müslümanları adaletle karşılayıp müşriklere teslim etmeyen Habeş kralı."
+      },
+      {
+        "concept": "Hz. Ömer",
+        "definition": "Kur'an ayetlerini dinledikten sonra kalbi yumuşayarak İslamiyet'i kabul eden ve Müslümanların gücünü artıran önemli sahabe."
+      },
+      {
+        "concept": "Akabe Biatleri",
+        "definition": "Medinelilerin Peygamberimiz ile gizlice görüşüp Ona itaat edeceklerine ve Müslümanları koruyacaklarına dair verdikleri sözler."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Hz. Muhammed'in (SAV) Daveti: Mekke Dönemi",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-4-1-hz-muhammed-in-sav-daveti-mekke-done.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Meke dönemi, İslam'ın gizli ve açık olarak tebliğ edildiği zorlu bir süreçtir.",
+    "scrambledSentence": "gizli açık dönemi, olarak tebliğ Meke bir edildiği zorlu süreçtir. ve İslam'ın",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1. Hz. Muhammed'in (SAV) Daveti: Mekke Dönemi - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "İlk Vahiy ve Fetretülvahiy"
+      },
+      {
+        "number": 2,
+        "title": "Gizli ve Açık Davet Süreci"
+      },
+      {
+        "number": 3,
+        "title": "Müşriklerin Baskıları ve Habeşistan'a Hicret"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "İlk Vahiy ve Fetretülvahiy",
+    "content": "<ul><li>Hz. Muhammed (sav) <mark>Cahiliye</mark> döneminin olumsuzluklarından uzaklaşmak için Hira Mağarası'na giderdi.</li><li>610 yılında Ramazan ayında Kadir Gecesi'nde Alak suresinin ilk beş ayeti nazil oldu.</li><li>İlk vahiy sonrasında vahiylerin bir süre kesilmesine <mark>fetretülvahiy</mark> adı verilir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-a3Al2xNAH5KDsMYtStoc-10-1",
+        "question": "İlk vahiy hangi mağarada gelmiştir?",
+        "options": [
+          "Sevr Mağarası",
+          "Nur Dağı Zirvesi",
+          "Hira Mağarası",
+          "Uhud Mağarası"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-a3Al2xNAH5KDsMYtStoc-10-2",
+        "question": "Vahyin kesintiye uğradığı döneme ne ad verilir?",
+        "options": [
+          "Hicret",
+          "Cahiliye",
+          "Hüzün Yılı",
+          "Fetretülvahiy"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-a3Al2xNAH5KDsMYtStoc-10-3",
+        "question": "İlk Müslümanların gizlice toplandığı ev kime aittir?",
+        "options": [
+          "Erkam bin Ebülerkam",
+          "Hz. Ebu Bekir",
+          "Hz. Ömer",
+          "Zeyd bin Harise"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Gizli ve Açık Davet Süreci",
+    "content": "<ul><li><mark>Müddessir Suresi</mark> ile fetretülvahiy sona ermiş ve İslam'a gizli davet başlamıştır.</li><li>İlk Müslümanlar Erkam bin Ebülerkam'ın evinde (Darülerkâm) toplanmaktaydılar.</li><li>Peygamberimiz peygamberliğin dördüncü yılında İslam'ı <mark>açıktan</mark> anlatmaya başlamıştır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Hz. Muhammed'e peygamberlik verilmeden önceki ahlaki yozlaşma dönemine [1] adı verilirdi.\nİlk vahyin ardından bir süre vahyinin kesilmesine [2] dönemi denilmektedir.\nMüslümanlara yapılan baskılar artınca adaletli kral [3] yönetimindeki ülkeye ilk hicret gerçekleşti.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Cahiliye",
+        "hint": "İslam öncesi putperestlik dönemi"
+      },
+      {
+        "id": "2",
+        "targetWord": "fetretülvahiy",
+        "hint": "Vahiylerin bir süre kesilmesi"
+      },
+      {
+        "id": "3",
+        "targetWord": "Necaşi",
+        "hint": "Habeşistan'ın adaletli kralı"
+      }
+    ],
+    "distractors": [
+      "Hüzün Yılı",
+      "Akabe"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Müşriklerin Baskıları ve Habeşistan'a Hicret",
+    "content": "<ul><li>İslamiyet'in yayılmasıyla müşriklerin baskı ve işkenceleri artış gösterdi.</li><li>Müslümanlar adaletiyle bilinen <mark>Necaşi</mark> yönetimindeki Habeşistan'a hicret ettiler.</li><li>Hz. Hatice ve Ebu Talib'in vefat ettiği yıla <mark>Hüzün Yılı</mark> denilmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-a3Al2xNAH5KDsMYtStoc-14-1",
+        "question": "Alak suresinin ilk ayetleri hangi kelimeyle başlar?",
+        "options": [
+          "Yaz!",
+          "Kalk!",
+          "Oku!",
+          "Anlat!"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-a3Al2xNAH5KDsMYtStoc-14-2",
+        "question": "Gizli davet dönemi yaklaşık kaç yıl sürmüştür?",
+        "options": [
+          "10 yıl",
+          "1 yıl",
+          "5 yıl",
+          "3 yıl"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-a3Al2xNAH5KDsMYtStoc-14-3",
+        "question": "İslam tarihindeki ilk hicret nereye yapılmıştır?",
+        "options": [
+          "Habeşistan",
+          "Medine",
+          "Taif",
+          "Kudüs"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-a3Al2xNAH5KDsMYtStoc-14-4",
+        "question": "Hz. Peygamber'in eşi Hz. Hatice ve amcası Ebu Talib'in vefat ettiği yıla ne denir?",
+        "options": [
+          "Fil Yılı",
+          "Hüzün Yılı",
+          "Hicret Yılı",
+          "Fetret Yılı"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-a3Al2xNAH5KDsMYtStoc-14-5",
+        "question": "Müslümanların ilk gizli toplantı merkezi olan ev nerededir?",
+        "options": [
+          "Kâbe'nin içinde",
+          "Sevr Dağı eteklerinde",
+          "Safa Tepesi yakınlarında",
+          "Medine yolunda"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Cahiliye",
+        "definition": "İslam öncesi Arap Yarımadası'nda putperestlik, adaletsizlik, haksızlık ve ahlaki yozlaşmanın hakim olduğu dönem."
+      },
+      {
+        "term": "Müddessir Suresi",
+        "definition": "Fetretülvahiy döneminden sonra nazil olan ve peygambere kalkıp insanları uyarmasını ve Rabb'ini yüceltmesini emreden sure."
+      },
+      {
+        "term": "Hüzün Yılı",
+        "definition": "Peygamberimizin en büyük destekçileri olan eşi Hz. Hatice ile amcası Ebu Talib'in vefat ettiği sene."
+      },
+      {
+        "term": "İsra",
+        "definition": "Peygamberimizin bir gece vakti Mescid-i Haram'dan Mescid-i Aksa'ya götürülmesi olayı."
+      },
+      {
+        "term": "Taif",
+        "definition": "Mekkeli müşriklerin baskıları arttığında peygamberin davetini sürdürmek üzere yanına Zeyd bin Harise'yi alarak gittiği şehir."
+      },
+      {
+        "term": "Necaşi",
+        "definition": "Mekke'den göç eden Müslümanları adaletle karşılayıp müşriklere teslim etmeyen Habeş kralı."
+      },
+      {
+        "term": "Hz. Ömer",
+        "definition": "Kur'an ayetlerini dinledikten sonra kalbi yumuşayarak İslamiyet'i kabul eden ve Müslümanların gücünü artıran önemli sahabe."
+      },
+      {
+        "term": "Akabe Biatleri",
+        "definition": "Medinelilerin Peygamberimiz ile gizlice görüşüp Ona itaat edeceklerine ve Müslümanları koruyacaklarına dair verdikleri sözler."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cahiliye\"",
+        "scrambledWord": "HAYİLECİ",
+        "correctAnswer": "Cahiliye"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Müddessir Suresi\"",
+        "scrambledWord": "REMSÜSİDD SURİSE",
+        "correctAnswer": "Müddessir Suresi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hüzün Yılı\"",
+        "scrambledWord": "ZNÜHÜ IYIL",
+        "correctAnswer": "Hüzün Yılı"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İsra\"",
+        "scrambledWord": "AİSR",
+        "correctAnswer": "İsra"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Taif\"",
+        "scrambledWord": "TİAF",
+        "correctAnswer": "Taif"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Necaşi\"",
+        "scrambledWord": "İNACEŞ",
+        "correctAnswer": "Necaşi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hz. Ömer\"",
+        "scrambledWord": "Z.H RÖME",
+        "correctAnswer": "Hz. Ömer"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Akabe Biatleri\"",
+        "scrambledWord": "AEAKB AEBLTİRİ",
+        "correctAnswer": "Akabe Biatleri"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1. Hz. Muhammed'in (SAV) Daveti: Mekke Dönemi - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Hz. Muhammed (sav) 610 yılında Hira Mağarası'nda ilk vahyi almıştır.",
+      "Vahyin kesildiği döneme fetretülvahiy denir ve Müddessir Suresi ile sona ermiştir.",
+      "İslam'ın ilk yıllarında davet gizli yapılmış, ilk Müslümanlar Darülerkâm'da buluşmuştur.",
+      "Müşriklerin baskıları artınca 615 yılında Habeşistan'a ilk hicret gerçekleşmiştir.",
+      "Peygamberimizin en büyük destekçilerini kaybettiği yıla Hüzün Yılı adı verilmiştir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Cahiliye",
+        "definition": "İslam öncesi Arap Yarımadası'nda putperestlik, adaletsizlik, haksızlık ve ahlaki yozlaşmanın hakim olduğu dönem."
+      },
+      {
+        "concept": "Müddessir Suresi",
+        "definition": "Fetretülvahiy döneminden sonra nazil olan ve peygambere kalkıp insanları uyarmasını ve Rabb'ini yüceltmesini emreden sure."
+      },
+      {
+        "concept": "Hüzün Yılı",
+        "definition": "Peygamberimizin en büyük destekçileri olan eşi Hz. Hatice ile amcası Ebu Talib'in vefat ettiği sene."
+      },
+      {
+        "concept": "İsra",
+        "definition": "Peygamberimizin bir gece vakti Mescid-i Haram'dan Mescid-i Aksa'ya götürülmesi olayı."
+      },
+      {
+        "concept": "Taif",
+        "definition": "Mekkeli müşriklerin baskıları arttığında peygamberin davetini sürdürmek üzere yanına Zeyd bin Harise'yi alarak gittiği şehir."
+      },
+      {
+        "concept": "Necaşi",
+        "definition": "Mekke'den göç eden Müslümanları adaletle karşılayıp müşriklere teslim etmeyen Habeş kralı."
+      },
+      {
+        "concept": "Hz. Ömer",
+        "definition": "Kur'an ayetlerini dinledikten sonra kalbi yumuşayarak İslamiyet'i kabul eden ve Müslümanların gücünü artıran önemli sahabe."
+      },
+      {
+        "concept": "Akabe Biatleri",
+        "definition": "Medinelilerin Peygamberimiz ile gizlice görüşüp Ona itaat edeceklerine ve Müslümanları koruyacaklarına dair verdikleri sözler."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1. Hz. Muhammed'in (SAV) Daveti: Mekke Dönemi Anlam Haritası",
+    "tableTitle": "Mekke Dönemi Önemli Olaylar ve Kişiler",
+    "description": "Mekke dönemindeki temel kavramları ve olayları kategorize edelim:",
+    "categories": [
+      {
+        "name": "Dönemler ve Yerler",
+        "badge": "Mekan",
+        "color": "emerald",
+        "items": [
+          "Cahiliye",
+          "Hira Mağarası",
+          "Darülerkâm"
+        ]
+      },
+      {
+        "name": "Önemli Olaylar",
+        "badge": "Süreç",
+        "color": "amber",
+        "items": [
+          "Fetretülvahiy",
+          "Habeşistan'a Hicret",
+          "Hüzün Yılı"
+        ]
+      },
+      {
+        "name": "Önemli Şahsiyetler",
+        "badge": "Kişi",
+        "color": "indigo",
+        "items": [
+          "Necaşi",
+          "Hz. Hatice",
+          "Ebu Talib"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "İlk vahiy Hira Mağarası'nda nazil oldu.",
+    "scrambledSentence": "İlk nazil Hira vahiy Mağarası'nda oldu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Müslümanlar baskılar nedeniyle Habeşistan'a göç etti.",
+    "scrambledSentence": "baskılar etti. Habeşistan'a Müslümanlar nedeniyle göç",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Gizli davet üç yıl sürmüştür.",
+    "scrambledSentence": "davet sürmüştür. üç Gizli yıl",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "İlk vahiy Alak suresinin ilk beş ayetidir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Müslümanlar ilk hicreti Medine'ye gerçekleştirmiştir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Hz. Peygamber yakın çevresinden başlayarak İslam'ı gizlice davet etmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Mekke döneminde yaşanan olaylardan biri değildir?",
+    "options": [
+      "Habeşistan'a Hicret",
+      "Medine Sözleşmesi",
+      "Hüzün Yılı",
+      "Fetretülvahiy"
+    ],
+    "correctAnswer": "Medine Sözleşmesi",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+    "options": [
+      "Necaşi - Habeş Kralı",
+      "Darülerkâm - İlk Müslümanların toplandığı ev",
+      "Ebu Talib - Hz. Peygamber'in eşi",
+      "Varaka bin Nevfel - İlahi kitaplardan haberdar kişi"
+    ],
+    "correctAnswer": "Ebu Talib - Hz. Peygamber'in eşi",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Mekkeli müşriklerin Müslümanlara baskı yapmasının temel sebebi aşağıdakilerden hangisidir?",
+    "options": [
+      "Müslümanların ticaretle uğraşması",
+      "Müslümanların akraba olması",
+      "Şehir dışına taşınmak istemeleri",
+      "Tevhit inancının çıkarlarına ve putperestliğe zarar vereceğini düşünmeleri"
+    ],
+    "correctAnswer": "Tevhit inancının çıkarlarına ve putperestliğe zarar vereceğini düşünmeleri",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Hz. Muhammed'e ilk vahiy ___ Mağarası'nda gelmiştir.",
+    "options": [
+      "Hira",
+      "Sevr",
+      "Uhud",
+      "Nur"
+    ],
+    "correctAnswer": "Hira",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Vahyin bir süre kesildiği döneme ___ denir.",
+    "options": [
+      "cahiliye",
+      "fetretülvahiy",
+      "hicret",
+      "hüzün"
+    ],
+    "correctAnswer": "fetretülvahiy",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "İslam tarihindeki ilk hicret ___ ülkesine yapılmıştır.",
+    "options": [
+      "Medine",
+      "Şam",
+      "Habeşistan",
+      "Taif"
+    ],
+    "correctAnswer": "Habeşistan",
+    "isPublished": true
+  }
+]

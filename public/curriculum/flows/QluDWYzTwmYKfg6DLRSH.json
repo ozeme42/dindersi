@@ -1,0 +1,544 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Hz. İsa hakkında neler biliyorsunuz ve dünyada en yaygın dinlerden biri olan Hristiyanlık hakkında çevrenizde neler duydunuz?",
+    "thoughtStarter": "Öğrencilerin Hz. İsa ve Hristiyanlık dini hakkındaki ön bilgilerini paylaşmaları sağlanarak derse giriş yapılır.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Hristiyanlığın doğuşunu ve tarihsel gelişimini kavrayabileceksiniz.",
+      "Hristiyanlığın temel inanç esaslarını, kutsal kitaplarını ve ibadet mekanlarını açıklayabileceksiniz.",
+      "Hristiyanlık dinine ait temel kavramları ve ahlak anlayışını yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Hristiyanlık",
+        "definition": "Allah’ın bir peygamber aracılığıyla insanlığa göndermiş olduğu, inananların Mesih yanlısı olarak kabul edildiği ilahi din."
+      },
+      {
+        "concept": "Havari",
+        "definition": "Bir peygamberin üç yıllık görevi süresince inananlar arasından kendisine yardımcı olması için seçtiği on iki kişiye verilen isim."
+      },
+      {
+        "concept": "Paskalya",
+        "definition": "Hristiyanlar tarafından kutlanan ve yılın belirli günlerinde idrak edilen önemli bayramlardan biridir."
+      },
+      {
+        "concept": "İncil",
+        "definition": "Bir peygambere verilen, onun hayatı, öğretileri ve havarilerin yazdığı metinleri içeren ilahi kitabın ikinci bölümü."
+      },
+      {
+        "concept": "Teslis",
+        "definition": "Baba, Oğul ve Kutsal Ruh adı altında üç kişilikte tek bir Tanrı'nın varlığına inanılan üçleme anlayışıdır."
+      },
+      {
+        "concept": "Ruhbanlık",
+        "definition": "Dünya işlerinden el etek çekilerek manastır veya kiliselerde sadece ahiret işleriyle meşgul olunan yaşayış ve anlayış tarzıdır."
+      },
+      {
+        "concept": "Noel",
+        "definition": "Bir peygamberin doğum günü vesilesiyle yılın farklı günlerinde kutlanan önemli dinî bayram."
+      },
+      {
+        "concept": "Misyonerlik",
+        "definition": "Bir dini yaymak ve insanları o dine kazandırmak amacıyla yürütülen her türlü faaliyettir."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "topicId": "QluDWYzTwmYKfg6DLRSH",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Hristiyanlık",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-5-2-hristiyanlik.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Hristiyanlık, Hz. İsa aracılığıyla insanlığa gönderilen ilahi dinlerden biridir.",
+    "scrambledSentence": "biridir. dinlerden Hristiyanlık, insanlığa Hz. aracılığıyla İsa gönderilen ilahi",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. Hristiyanlık - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Hristiyanlığın Tarihsel Gelişimi ve Yaygın Olduğu Bölgeler"
+      },
+      {
+        "number": 2,
+        "title": "Tanrı Tasavvuru, İnanç Esasları ve Kutsal Metinler"
+      },
+      {
+        "number": 3,
+        "title": "Ritüeller, Mabetler ve Ahlak Anlayışı"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Hristiyanlığın Tarihsel Gelişimi ve Yaygın Olduğu Bölgeler",
+    "content": "<ul><li><mark>Hristiyanlık</mark>, Allah’ın Hz. İsa aracılığıyla insanlığa gönderdiği ilahi bir dindir.</li><li>Hz. İsa üç yıllık peygamberliği süresince <mark>havari</mark> adı verilen on iki yardımcı seçmiştir.</li><li>İnsanları bu dine kazandırmak için yürütülen faaliyetlere <mark>misyonerlik</mark> denir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-QluDWYzTwmYKfg6DLRSH-10-1",
+        "question": "Hristiyanlığın tanrı tasavvuru olan üçleme inancına ne ad verilir?",
+        "options": [
+          "Vaftiz",
+          "Havari",
+          "Teslis",
+          "Ruhbanlık"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-QluDWYzTwmYKfg6DLRSH-10-2",
+        "question": "Hz. İsa'nın yanında yer alan ve kendisine yardımcı olan 12 kişiye ne denir?",
+        "options": [
+          "Rahip",
+          "Papaz",
+          "Misyoner",
+          "Havari"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-QluDWYzTwmYKfg6DLRSH-10-3",
+        "question": "Hristiyanlıkta yeni doğan çocukların ilk haftada suya daldırılarak günahlardan arındırıldığı ritüelin adı nedir?",
+        "options": [
+          "Vaftiz",
+          "Noel",
+          "Paskalya",
+          "Ayin"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Tanrı Tasavvuru, İnanç Esasları ve Kutsal Metinler",
+    "content": "<ul><li>Hristiyanlıkta Baba, Oğul ve Kutsal Ruh'tan oluşan <mark>teslis</mark> inancı bulunur.</li><li>Kutsal metinleri Eski Ahit ve Yeni Ahit'ten oluşan <mark>Kitab-ı Mukaddes</mark>'tir.</li><li>Yeni Ahit bölümünde dört farklı <mark>İncil</mark> yer almaktadır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Hristiyanlık inancına göre Tanrı inancı [1] adı verilen üçleme anlayışına dayanır.\nHz. İsa'nın tebliğ faaliyetlerinde kendisine yardımcı olan kişilere [2] adı verilmektedir.\nHristiyanlar ibadetlerini genellikle kilise adı verilen kutsal [3] mekanlarda gerçekleştirirler.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "teslis",
+        "hint": "Üçleme inancı"
+      },
+      {
+        "id": "2",
+        "targetWord": "havari",
+        "hint": "On iki yardımcı"
+      },
+      {
+        "id": "3",
+        "targetWord": "mabet",
+        "hint": "İbadet yeri"
+      }
+    ],
+    "distractors": [
+      "vaftiz",
+      "ruhbanlık"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Ritüeller, Mabetler ve Ahlak Anlayışı",
+    "content": "<ul><li>Çocukları günahtan arındırmak için <mark>vaftiz</mark> töreni yapılır.</li><li>Dünya işlerinden uzaklaşarak manastırlarda yaşama anlayışına <mark>ruhbanlık</mark> denir.</li><li>Hristiyanlar sevgi, merhamet ve dürüstlük temelli bir <mark>ahlak anlayışı</mark> benimserler.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-QluDWYzTwmYKfg6DLRSH-14-1",
+        "question": "Hristiyanlığın kutsal kitabının Yeni Ahit bölümünde yer alan dört metnin ortak adı nedir?",
+        "options": [
+          "Tevrat",
+          "Zebur",
+          "İncil",
+          "Eski Ahit"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-QluDWYzTwmYKfg6DLRSH-14-2",
+        "question": "Dünya işlerinden el etek çekilerek kilise veya manastırlarda yaşama anlayışına ne denir?",
+        "options": [
+          "Misyonerlik",
+          "Vaftiz",
+          "Teslis",
+          "Ruhbanlık"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-QluDWYzTwmYKfg6DLRSH-14-3",
+        "question": "Hz. İsa'nın doğum günü vesilesiyle kutlanan önemli dinî bayram hangisidir?",
+        "options": [
+          "Noel",
+          "Paskalya",
+          "Miraç",
+          "Kurban"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-QluDWYzTwmYKfg6DLRSH-14-4",
+        "question": "Hristiyanlığı yaymak ve insanları bu dine kazandırmak için yapılan faaliyetlerin genel adı nedir?",
+        "options": [
+          "Vaaz",
+          "Misyonerlik",
+          "Ayin",
+          "Hac"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-QluDWYzTwmYKfg6DLRSH-14-5",
+        "question": "Hristiyanların ibadetlerini gerçekleştirdikleri ana mabetlere ne ad verilir?",
+        "options": [
+          "Sinagog",
+          "Cami",
+          "Kilise",
+          "Manastır"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Hristiyanlık",
+        "definition": "Allah’ın bir peygamber aracılığıyla insanlığa göndermiş olduğu, inananların Mesih yanlısı olarak kabul edildiği ilahi din."
+      },
+      {
+        "term": "Havari",
+        "definition": "Bir peygamberin üç yıllık görevi süresince inananlar arasından kendisine yardımcı olması için seçtiği on iki kişiye verilen isim."
+      },
+      {
+        "term": "Paskalya",
+        "definition": "Hristiyanlar tarafından kutlanan ve yılın belirli günlerinde idrak edilen önemli bayramlardan biridir."
+      },
+      {
+        "term": "İncil",
+        "definition": "Bir peygambere verilen, onun hayatı, öğretileri ve havarilerin yazdığı metinleri içeren ilahi kitabın ikinci bölümü."
+      },
+      {
+        "term": "Teslis",
+        "definition": "Baba, Oğul ve Kutsal Ruh adı altında üç kişilikte tek bir Tanrı'nın varlığına inanılan üçleme anlayışıdır."
+      },
+      {
+        "term": "Ruhbanlık",
+        "definition": "Dünya işlerinden el etek çekilerek manastır veya kiliselerde sadece ahiret işleriyle meşgul olunan yaşayış ve anlayış tarzıdır."
+      },
+      {
+        "term": "Noel",
+        "definition": "Bir peygamberin doğum günü vesilesiyle yılın farklı günlerinde kutlanan önemli dinî bayram."
+      },
+      {
+        "term": "Misyonerlik",
+        "definition": "Bir dini yaymak ve insanları o dine kazandırmak amacıyla yürütülen her türlü faaliyettir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hristiyanlık\"",
+        "scrambledWord": "TRHLNİYKİSIA",
+        "correctAnswer": "Hristiyanlık"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Havari\"",
+        "scrambledWord": "AAİVRH",
+        "correctAnswer": "Havari"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Paskalya\"",
+        "scrambledWord": "PSKAAAYL",
+        "correctAnswer": "Paskalya"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İncil\"",
+        "scrambledWord": "İCLNİ",
+        "correctAnswer": "İncil"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Teslis\"",
+        "scrambledWord": "İSSETL",
+        "correctAnswer": "Teslis"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ruhbanlık\"",
+        "scrambledWord": "HLAKRBUIN",
+        "correctAnswer": "Ruhbanlık"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Noel\"",
+        "scrambledWord": "NELO",
+        "correctAnswer": "Noel"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Misyonerlik\"",
+        "scrambledWord": "MLOİSİNKERY",
+        "correctAnswer": "Misyonerlik"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Hristiyanlık - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Hristiyanlık, Hz. İsa aracılığıyla gönderilmiş ilahi bir dindir.",
+      "Tanrı anlayışı Baba, Oğul ve Kutsal Ruh'tan oluşan teslis inancına dayanır.",
+      "Kutsal kitapları Kitab-ı Mukaddes olup, ikinci bölümü İncil'dir.",
+      "Haftalık ibadetler pazar günleri kiliselerde gerçekleştirilir.",
+      "Noel ve Paskalya Hristiyanların kutladığı önemli bayramlardır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Hristiyanlık",
+        "definition": "Allah’ın bir peygamber aracılığıyla insanlığa göndermiş olduğu, inananların Mesih yanlısı olarak kabul edildiği ilahi din."
+      },
+      {
+        "concept": "Havari",
+        "definition": "Bir peygamberin üç yıllık görevi süresince inananlar arasından kendisine yardımcı olması için seçtiği on iki kişiye verilen isim."
+      },
+      {
+        "concept": "Paskalya",
+        "definition": "Hristiyanlar tarafından kutlanan ve yılın belirli günlerinde idrak edilen önemli bayramlardan biridir."
+      },
+      {
+        "concept": "İncil",
+        "definition": "Bir peygambere verilen, onun hayatı, öğretileri ve havarilerin yazdığı metinleri içeren ilahi kitabın ikinci bölümü."
+      },
+      {
+        "concept": "Teslis",
+        "definition": "Baba, Oğul ve Kutsal Ruh adı altında üç kişilikte tek bir Tanrı'nın varlığına inanılan üçleme anlayışıdır."
+      },
+      {
+        "concept": "Ruhbanlık",
+        "definition": "Dünya işlerinden el etek çekilerek manastır veya kiliselerde sadece ahiret işleriyle meşgul olunan yaşayış ve anlayış tarzıdır."
+      },
+      {
+        "concept": "Noel",
+        "definition": "Bir peygamberin doğum günü vesilesiyle yılın farklı günlerinde kutlanan önemli dinî bayram."
+      },
+      {
+        "concept": "Misyonerlik",
+        "definition": "Bir dini yaymak ve insanları o dine kazandırmak amacıyla yürütülen her türlü faaliyettir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 2. Hristiyanlık Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Hristiyanlık dinine ait temel kavramlar, kutsal metinler ve ibadet mekanları:",
+    "categories": [
+      {
+        "name": "Kavramlar",
+        "badge": "Temel",
+        "color": "emerald",
+        "items": [
+          "Teslis",
+          "Havari",
+          "Vaftiz"
+        ]
+      },
+      {
+        "name": "Kutsal Metinler",
+        "badge": "Kitap",
+        "color": "amber",
+        "items": [
+          "İncil",
+          "Eski Ahit",
+          "Yeni Ahit"
+        ]
+      },
+      {
+        "name": "Mabetler",
+        "badge": "Mekan",
+        "color": "indigo",
+        "items": [
+          "Kilise",
+          "Katedral",
+          "Manastır"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Hristiyanlık Hz. İsa ile gönderilmiştir.",
+    "scrambledSentence": "Hz. gönderilmiştir. Hristiyanlık İsa ile",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Teslis inancı üçleme anlamına gelir.",
+    "scrambledSentence": "Teslis üçleme gelir. inancı anlamına",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "İncil Kitab-ı Mukaddes'in ikinci bölümüdür.",
+    "scrambledSentence": "Kitab-ı bölümüdür. Mukaddes'in İncil ikinci",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Hristiyanlık inancında teslis, Baba, Oğul ve Kutsal Ruh'tan oluşan üçleme anlayışıdır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Hz. İsa hayattayken İncil kitap haline getirilerek yazıya geçirilmiştir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Hristiyanların haftalık ayinleri ve toplu ibadetleri pazar günleri kilisede yapılır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Hristiyanlık dininin temel kavramlarından biri değildir?",
+    "options": [
+      "Teslis",
+      "Hac",
+      "Vaftiz",
+      "Havari"
+    ],
+    "correctAnswer": "Hac",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Hristiyanlıkta yeni doğan çocukların günahlardan arınması için yapılan suya daldırma ritüeline ne denir?",
+    "options": [
+      "Noel",
+      "Paskalya",
+      "Vaftiz",
+      "Ayin"
+    ],
+    "correctAnswer": "Vaftiz",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Hristiyanlıkta din adamlarının dünya işlerinden uzaklaşıp manastırlarda yaşamasına ne ad verilir?",
+    "options": [
+      "Misyonerlik",
+      "Teslis",
+      "Havari",
+      "Ruhbanlık"
+    ],
+    "correctAnswer": "Ruhbanlık",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Hristiyanlıkta Baba, Oğul ve Kutsal Ruh inancına ___ denir.",
+    "options": [
+      "teslis",
+      "vaftiz",
+      "havari",
+      "incil"
+    ],
+    "correctAnswer": "teslis",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Hz. İsa'nın hayatını ve öğretilerini içeren ilahi kitabın adı ___'dir.",
+    "options": [
+      "Tevrat",
+      "İncil",
+      "Zebur",
+      "Kur'an"
+    ],
+    "correctAnswer": "İncil",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Hristiyanların ibadetlerini gerçekleştirdikleri temel mabede ___ adı verilir.",
+    "options": [
+      "sinagog",
+      "mabet",
+      "kilise",
+      "manastır"
+    ],
+    "correctAnswer": "kilise",
+    "isPublished": true
+  }
+]

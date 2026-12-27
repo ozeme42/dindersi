@@ -1,0 +1,553 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Hac ibadeti hangi kutsal mekân etrafında ve hangi aylarda yapılır?",
+    "thoughtStarter": "Müslümanların kıblesi olan Kâbe ve hac ibadetinin hayatımızdaki yeri hakkında neler biliyoruz düşünelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Hac ve umre ibadetlerinin anlamını, önemini ve temel şartlarını kavrayabileceksiniz.",
+      "Hac ve umre ile ilgili temel kavramları ve mekânları öğrenebileceksiniz.",
+      "Hac ibadetinin yapılış aşamalarını ve toplumsal birlikteliğe katkısını açıklayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Hac",
+        "definition": "İmkânı olan Müslümanların ihrama girerek belirli günlerde Arafat'ta vakfe yapıp Kâbe'yi tavaf ettikleri farz ibadettir."
+      },
+      {
+        "concept": "Umre",
+        "definition": "Yılın herhangi bir zamanında ihrama girerek Kâbe'yi tavaf edip Safa ve Merve arasında say yaparak yapılan ibadettir."
+      },
+      {
+        "concept": "İhram",
+        "definition": "Hac veya umreye niyet eden kişiye bazı davranışların yasak olduğu hâl ve giyilen iki parçalık dikişsiz örtüdür."
+      },
+      {
+        "concept": "Mikat",
+        "definition": "Hac ve umre yolcularının Mekke çevresinde ihrama girmek zorunda oldukları sınır yerleridir."
+      },
+      {
+        "concept": "Tavaf",
+        "definition": "Kâbe'nin etrafında saat yönünün tersine yedi kez dönülerek gerçekleştirilen hac ve umre görevidir."
+      },
+      {
+        "concept": "Say",
+        "definition": "Safa ile Merve tepeleri arasında dördü gidiş, üçü dönüş olmak üzere toplam yedi defa gidip gelme ibadetidir."
+      },
+      {
+        "concept": "Vakfe",
+        "definition": "Hacda Arife günü öğle vaktinden Kurban Bayramı sabahına kadar Arafat'ta bir müddet durup beklemektir."
+      },
+      {
+        "concept": "Telbiye",
+        "definition": "Hac ve umre için ihrama girenlerin 'Lebbeyk Allahümme lebbeyk' diyerek okudukları özel duadır."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 2.ÜNİTE – Hac, Umre ve Kurban",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-dkab-unite-2.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "İslam'ın temel ibadetlerinden olan hac ve umre, Müslümanların birlik ve beraberliğini pekiştirir.",
+    "scrambledSentence": "İslam'ın ve birlik ve umre, beraberliğini hac pekiştirir. ibadetlerinden Müslümanların temel olan",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2.ÜNİTE – Hac, Umre ve Kurban - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Hac ve Umre İbadeti"
+      },
+      {
+        "number": 2,
+        "title": "2. Kurban İbadeti"
+      },
+      {
+        "number": 3,
+        "title": "3. Hac ve Kurban İbadetinin Kültürümüze Yansımaları"
+      },
+      {
+        "number": 4,
+        "title": "4. Bir Sure Öğreniyorum: Kâfirun Suresi"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Hac ve Umre İbadetinin Anlamı",
+    "content": "<ul><li>Arapçada hac kelimesi <mark>gitmek, yönelmek</mark> ve ziyaret etmek anlamlarına gelir.</li><li>Hac, ömründe bir defa olmak üzere şartlarını taşıyan Müslümanlara <mark>farz</mark> kılınmıştır.</li><li>İbadet esnasında yerine getirilen görevler insanın Allah'a olan <mark>bağlılığını</mark> artırır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-wx5TmyUaOQKFjxozKlTV-10-1",
+        "question": "Hac ibadeti hangi aylarda ve hangi kutsal mekân etrafında gerçekleştirilir?",
+        "options": [
+          "Ramazan ayında Mescid-i Nebevi'de",
+          "Muharrem ayında Safa tepesinde",
+          "Recep ayında Mina vadisinde",
+          "Zilhicce ayında Kâbe ve çevresinde"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-wx5TmyUaOQKFjxozKlTV-10-2",
+        "question": "Kâbe'nin etrafında saat yönünün tersine yedi tur dönmeye ne ad verilir?",
+        "options": [
+          "Tavaf",
+          "Say",
+          "Vakfe",
+          "İhram"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-wx5TmyUaOQKFjxozKlTV-10-3",
+        "question": "Safa ile Merve tepeleri arasında yapılan yedi gidiş-geliş görevine ne denir?",
+        "options": [
+          "Telbiye",
+          "Say",
+          "Mikat",
+          "Veda"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Haccın Farz Olma Şartları",
+    "content": "<ul><li>Hacca gidecek kişinin <mark>Müslüman</mark> olması ve akıllı ile ergenlik çağına girmesi gerekir.</li><li>Kişinin özgür yani <mark>hür</mark> ve yeterli sağlık durumuna sahip olması şarttır.</li><li>Belirli bir <mark>ekonomik güce</mark> ve yol güvenliğine sahip olmak haccın şartlarındandır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "İslam'ın temel şartlarından biri olan hac, imkânı olanların [1] giyerek yerine getirdiği farz bir ibadettir.\nHac ibadetinin en önemli rüknü olan vakfe, Zilhicce ayında [2] bölgesinde gerçekleştirilir.\nKâbe'nin etrafında yapılan yedi şavtlık dönüşe [3] adı verilmektedir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "ihram",
+        "hint": "Hacda giyilen beyaz örtü"
+      },
+      {
+        "id": "2",
+        "targetWord": "Arafat",
+        "hint": "Vakfe yapılan yer"
+      },
+      {
+        "id": "3",
+        "targetWord": "tavaf",
+        "hint": "Kâbe etrafında dönme"
+      }
+    ],
+    "distractors": [
+      "say",
+      "mikat"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Hacla İlgili Temel Kavramlar",
+    "content": "<ul><li>Tavaf, Kâbe etrafında yedi tur dönmek olup <mark>Hacerülesved</mark> taşından başlar.</li><li>Arafat, Kurban Bayramı'ndan bir gün önce <mark>vakfe</mark> yapıldığı kutsal alandır.</li><li>Mina'da Kurban Bayramı günlerinde <mark>şeytan taşlanır</mark> ve kurban kesilir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Hac İbadetinin Aşamaları",
+    "content": "<ul><li>Mikat sınırında ihrama girilerek <mark>niyet edilir</mark> ve telbiye okunur.</li><li>Kâbe ilk kez ziyaret edilerek <mark>kudüm tavafı</mark> ve namazı kılınır.</li><li>Arife günü Arafat vakfesi yapılıp ardından <mark>Müzdelife'ye</mark> hareket edilir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-wx5TmyUaOQKFjxozKlTV-14-1",
+        "question": "Hac ibadeti kimlere farzdır?",
+        "options": [
+          "Sadece Mekke'de yaşayanlara",
+          "Yalnızca devlet adamlarına",
+          "Çocuk yaştaki bireylere",
+          "İmkan ve şartları taşıyan Müslümanlara"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-wx5TmyUaOQKFjxozKlTV-14-2",
+        "question": "Aşağıdakilerden hangisi haccın vaciplerindendir?",
+        "options": [
+          "Müzdelife vakfesi",
+          "Kudüm tavafı",
+          "İhram namazı",
+          "Safa ve Merve ziyareti"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-wx5TmyUaOQKFjxozKlTV-14-3",
+        "question": "Hacerülesved taşı nerededir?",
+        "options": [
+          "Arafat tepesinin ortasında",
+          "Kâbe'nin güneydoğu köşesinde",
+          "Mina vadisinin girişinde",
+          "Müzdelife sınırında"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-wx5TmyUaOQKFjxozKlTV-14-4",
+        "question": "Hz. Hacer'in su arayışı hangi tepeler arasında geçmiştir?",
+        "options": [
+          "Arafat ve Mina",
+          "Müzdelife ve Mekke",
+          "Safa ve Merve",
+          "Kâbe ve Hira"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-wx5TmyUaOQKFjxozKlTV-14-5",
+        "question": "Telbiye duasında vurgulanan temel unsur nedir?",
+        "options": [
+          "Mekke şehrinin güzelliği",
+          "Tarihi mekânların önemi",
+          "Yolculuğun zorlukları",
+          "Allah'ın birliği ve yüceliği"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 2.ÜNİTE – Hac, Umre ve Kurban – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Hac",
+        "definition": "İmkânı olan Müslümanların ihrama girerek belirli günlerde Arafat'ta vakfe yapıp Kâbe'yi tavaf ettikleri farz ibadettir."
+      },
+      {
+        "term": "Umre",
+        "definition": "Yılın herhangi bir zamanında ihrama girerek Kâbe'yi tavaf edip Safa ve Merve arasında say yaparak yapılan ibadettir."
+      },
+      {
+        "term": "İhram",
+        "definition": "Hac veya umreye niyet eden kişiye bazı davranışların yasak olduğu hâl ve giyilen iki parçalık dikişsiz örtüdür."
+      },
+      {
+        "term": "Mikat",
+        "definition": "Hac ve umre yolcularının Mekke çevresinde ihrama girmek zorunda oldukları sınır yerleridir."
+      },
+      {
+        "term": "Tavaf",
+        "definition": "Kâbe'nin etrafında saat yönünün tersine yedi kez dönülerek gerçekleştirilen hac ve umre görevidir."
+      },
+      {
+        "term": "Say",
+        "definition": "Safa ile Merve tepeleri arasında dördü gidiş, üçü dönüş olmak üzere toplam yedi defa gidip gelme ibadetidir."
+      },
+      {
+        "term": "Vakfe",
+        "definition": "Hacda Arife günü öğle vaktinden Kurban Bayramı sabahına kadar Arafat'ta bir müddet durup beklemektir."
+      },
+      {
+        "term": "Telbiye",
+        "definition": "Hac ve umre için ihrama girenlerin 'Lebbeyk Allahümme lebbeyk' diyerek okudukları özel duadır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hac\"",
+        "scrambledWord": "HCA",
+        "correctAnswer": "Hac"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Umre\"",
+        "scrambledWord": "REUM",
+        "correctAnswer": "Umre"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İhram\"",
+        "scrambledWord": "RMİHA",
+        "correctAnswer": "İhram"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mikat\"",
+        "scrambledWord": "İMTKA",
+        "correctAnswer": "Mikat"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tavaf\"",
+        "scrambledWord": "TVAFA",
+        "correctAnswer": "Tavaf"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Say\"",
+        "scrambledWord": "ASY",
+        "correctAnswer": "Say"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vakfe\"",
+        "scrambledWord": "VFEAK",
+        "correctAnswer": "Vakfe"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Telbiye\"",
+        "scrambledWord": "İBETYLE",
+        "correctAnswer": "Telbiye"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "2.ÜNİTE – Hac, Umre ve Kurban - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Hac, imkânı olan Müslümanların ömründe bir defa yerine getirdiği farz bir ibadettir.",
+      "İhram, hac veya umreye niyet edenlerin büründüğü dikişsiz beyaz örtü ve yasaklar halidir.",
+      "Tavaf, Kâbe etrafında Hacerülesved'den başlayarak yedi tur dönmektir.",
+      "Say, Safa ile Merve tepeleri arasında yapılan yedi defalık gidiş-geliştir.",
+      "Arafat'ta yapılan vakfe haccın en önemli farz rükünleri arasında yer alır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Hac",
+        "definition": "İmkânı olan Müslümanların ihrama girerek belirli günlerde Arafat'ta vakfe yapıp Kâbe'yi tavaf ettikleri farz ibadettir."
+      },
+      {
+        "concept": "Umre",
+        "definition": "Yılın herhangi bir zamanında ihrama girerek Kâbe'yi tavaf edip Safa ve Merve arasında say yaparak yapılan ibadettir."
+      },
+      {
+        "concept": "İhram",
+        "definition": "Hac veya umreye niyet eden kişiye bazı davranışların yasak olduğu hâl ve giyilen iki parçalık dikişsiz örtüdür."
+      },
+      {
+        "concept": "Mikat",
+        "definition": "Hac ve umre yolcularının Mekke çevresinde ihrama girmek zorunda oldukları sınır yerleridir."
+      },
+      {
+        "concept": "Tavaf",
+        "definition": "Kâbe'nin etrafında saat yönünün tersine yedi kez dönülerek gerçekleştirilen hac ve umre görevidir."
+      },
+      {
+        "concept": "Say",
+        "definition": "Safa ile Merve tepeleri arasında dördü gidiş, üçü dönüş olmak üzere toplam yedi defa gidip gelme ibadetidir."
+      },
+      {
+        "concept": "Vakfe",
+        "definition": "Hacda Arife günü öğle vaktinden Kurban Bayramı sabahına kadar Arafat'ta bir müddet durup beklemektir."
+      },
+      {
+        "concept": "Telbiye",
+        "definition": "Hac ve umre için ihrama girenlerin 'Lebbeyk Allahümme lebbeyk' diyerek okudukları özel duadır."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 2.ÜNİTE – Hac, Umre ve Kurban Anlam Haritası",
+    "tableTitle": "Hac İbadetinin Temel Unsur ve Mekânları",
+    "description": "Hac ibadetinde yer alan ritüeller, mekânlar ve temel kavramların sınıflandırılması.",
+    "categories": [
+      {
+        "name": "Temel Kavramlar",
+        "badge": "Ritüel",
+        "color": "emerald",
+        "items": [
+          "İhram",
+          "Tavaf",
+          "Say"
+        ]
+      },
+      {
+        "name": "Kutsal Mekânlar",
+        "badge": "Coğrafya",
+        "color": "amber",
+        "items": [
+          "Kâbe",
+          "Arafat",
+          "Mina"
+        ]
+      },
+      {
+        "name": "Şartlar ve Dualar",
+        "badge": "Esas",
+        "color": "indigo",
+        "items": [
+          "Mikat",
+          "Telbiye",
+          "Zenginlik"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Hac ibadeti mal ve bedenle yapılır.",
+    "scrambledSentence": "ibadeti bedenle ve yapılır. Hac mal",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Tavaf Kâbe'nin etrafında yedi kez dönülür.",
+    "scrambledSentence": "etrafında yedi Tavaf dönülür. kez Kâbe'nin",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Safa ile Merve arasında say yapılır.",
+    "scrambledSentence": "say arasında ile yapılır. Merve Safa",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Hac, imkânı olan Müslümanlara ömründe bir defa farzdır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Tavaf etmek için Safa ve Merve tepelerine gidilir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Arafat vakfesi haccın en önemli farzlarındandır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi haccın farz olabilme şartlarından biri değildir?",
+    "options": [
+      "Müslüman olmak",
+      "Akıllı olmak",
+      "Çocuk yaşta olmak",
+      "Hür olmak"
+    ],
+    "correctAnswer": "Çocuk yaşta olmak",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Kâbe'nin güneydoğu köşesinde bulunan parlak siyah taşın adı nedir?",
+    "options": [
+      "Mikat taşı",
+      "Zemzem taşı",
+      "Vakfe taşı",
+      "Hacerülesved"
+    ],
+    "correctAnswer": "Hacerülesved",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Hac ibadeti İslam'ın kaçıncı şartı veya temel esasları arasında yer alır?",
+    "options": [
+      "İbadet esasları",
+      "İman esasları",
+      "Ahlaki ilkeler",
+      "Siyasi kurallar"
+    ],
+    "correctAnswer": "İbadet esasları",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Hac ibadeti hem mal hem ___ yapılır.",
+    "options": [
+      "akılla",
+      "bedenle",
+      "kalple",
+      "ruhla"
+    ],
+    "correctAnswer": "bedenle",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Hac ve umre için ihrama girilen sınır yerlerine ___ denir.",
+    "options": [
+      "mina",
+      "arafat",
+      "mikat",
+      "müzdelife"
+    ],
+    "correctAnswer": "mikat",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Kâbe etrafında yapılan bir tur dönüşe şavt, yedi tura ___ denir.",
+    "options": [
+      "say",
+      "vakfe",
+      "telbiye",
+      "tavaf"
+    ],
+    "correctAnswer": "tavaf",
+    "isPublished": true
+  }
+]

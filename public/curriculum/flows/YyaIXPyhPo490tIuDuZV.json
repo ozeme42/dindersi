@@ -1,0 +1,544 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Yaşadığınız yerden aniden göç etmek zorunda kalsanız ve bambaşka bir şehre gitseniz en çok hangi zorlukla karşılaşırdınız?",
+    "thoughtStarter": "Hz. Muhammed ve Müslümanların Mekke'den Medine'ye göç ettikten sonra yaşadıkları problemleri ve çözüm yollarını tahmin edelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Hz. Muhammed'in Medine döneminde gerçekleştirdiği toplumsal düzenlemeleri kavrayabileceksiniz.",
+      "Mescid-i Nebevi'nin işlevlerini ve İslam toplumundaki yerini açıklayabileceksiniz.",
+      "Medine döneminde gerçekleşen başlıca savaşları ve antlaşmaları yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Hicret",
+        "definition": "Müslümanların inançları yüzünden gördükleri baskılar nedeniyle 622 yılında Mekke'den Medine'ye yaptıkları tarihi göç hareketi."
+      },
+      {
+        "concept": "Muhacir",
+        "definition": "İnançları uğruna Mekke'deki evlerini, mallarını ve akrabalarını bırakarak Medine'ye göç etmek zorunda kalan Müslümanlar."
+      },
+      {
+        "concept": "Ensar",
+        "definition": "Mekke'den göç eden din kardeşlerine evlerini açan, mal varlıklarını paylaşan ve onlara yardım eden Medineli Müslümanlar."
+      },
+      {
+        "concept": "Muahat",
+        "definition": "Hz. Muhammed'in Medine'de ensar ile muhacir arasında kurduğu kardeşlik bağıdır."
+      },
+      {
+        "concept": "Medine Sözleşmesi",
+        "definition": "Peygamberimizin şehirdeki Müslümanlar, Yahudiler ve diğer gruplar arasında toplumsal barışı ve şehir savunmasını sağlamak amacıyla imzaladığı ilk yazılı anayasa niteliğindeki metin."
+      },
+      {
+        "concept": "Ehlibeyt",
+        "definition": "Peygamberimizin ev halkı, kutsal ailesi ve soyunu ifade eden dini kavram."
+      },
+      {
+        "concept": "Hendek Savaşı",
+        "definition": "Selman Farisi'nin tavsiyesiyle Medine'nin etrafına hendekler kazılarak yapılan savunma savaşıdır."
+      },
+      {
+        "concept": "Hudeybiye Antlaşması",
+        "definition": "628 yılında Müslümanlar ile Kureyşliler arasında imzalanan, görünüşte aleyhte gibi dursa da İslamiyet'in yayılmasını hızlandıran ve müşriklerin Müslümanları hukuken tanıdığını gösteren barış metni."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Hz. Muhammed'in (SAV) Daveti: Medine Dönemi",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-4-3-hz-muhammed-in-sav-daveti-medine-don.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Medine dönemi, İslam medeniyetinin temellerinin atıldığı ve teşkilatlandığı döneme ev sahipliği yapar.",
+    "scrambledSentence": "dönemi, temellerinin atıldığı sahipliği medeniyetinin yapar. ev İslam Medine döneme teşkilatlandığı ve",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3. Hz. Muhammed'in (SAV) Daveti: Medine Dönemi - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Medine'de Toplumsal Düzen: Ensar ve Muhacir Kardeşliği"
+      },
+      {
+        "number": 2,
+        "title": "Hukuki Düzenleme ve Mescid-i Nebevi"
+      },
+      {
+        "number": 3,
+        "title": "Mekkeli Müşriklerle Mücadele ve Savaşlar"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Medine'de Toplumsal Düzen: Ensar ve Muhacir Kardeşliği",
+    "content": "<ul><li>Mekke'den Medine'ye göç eden Müslümanlara <mark>Muhacir</mark> adı verilmiştir.</li><li>Medineli Müslümanlara evlerini ve imkanlarını açan gruba <mark>Ensar</mark> denilmiştir.</li><li>Hz. Muhammed toplumsal barışı sağlamak için <mark>Muahat</mark> adı verilen kardeşlik bağı kurmuştur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-YyaIXPyhPo490tIuDuZV-10-1",
+        "question": "Mekke'den Medine'ye göç eden Müslümanlara ne ad verilir?",
+        "options": [
+          "Ensar",
+          "Müşrik",
+          "Muhacir",
+          "Ehlisuffe"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-YyaIXPyhPo490tIuDuZV-10-2",
+        "question": "Hz. Muhammed'in Medine'de ensar ile muhacir arasında kurduğu kardeşlik bağının adı nedir?",
+        "options": [
+          "Hicret",
+          "Suffe",
+          "Yesrib",
+          "Muahat"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-YyaIXPyhPo490tIuDuZV-10-3",
+        "question": "Medine'de ilim tahsil eden kimsesiz sahabelerin kaldığı yerin adı nedir?",
+        "options": [
+          "Suffe",
+          "Kâbe",
+          "Medine Sözleşmesi",
+          "Hudeybiye"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Hukuki Düzenleme ve Mescid-i Nebevi",
+    "content": "<ul><li>Şehirdeki farklı inanç gruplarıyla <mark>Medine Sözleşmesi</mark> imzalanarak ilk yazılı anayasa oluşturulmuştur.</li><li>Müslümanların ibadet ve eğitim merkezi olarak <mark>Mescid-i Nebevi</mark> inşa edilmiştir.</li><li>Kimsesizlerin ve ilim tahsil edenlerin kaldığı bölüme <mark>Suffe</mark> adı verilmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Hz. Muhammed Medine'de toplumsal barışı sağlamak amacıyla ensar ile muhacir arasında [1] kurmuştur.\nŞehirdeki farklı inanç gruplarının haklarını güvence altına almak için [2] adı verilen sözleşme imzalanmıştır.\nMüslümanların ibadet, eğitim ve yönetim merkezi olarak [3] inşa edilmiştir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "muahat",
+        "hint": "Kardeşlik bağı anlamındaki kavram"
+      },
+      {
+        "id": "2",
+        "targetWord": "Medine Sözleşmesi",
+        "hint": "İlk yazılı anayasa"
+      },
+      {
+        "id": "3",
+        "targetWord": "Mescid-i Nebevi",
+        "hint": "Peygamber Mescidi"
+      }
+    ],
+    "distractors": [
+      "Hudeybiye",
+      "Bedir"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Mekkeli Müşriklerle Mücadele ve Savaşlar",
+    "content": "<ul><li>Müşriklerle yapılan ilk büyük savunma savaşı <mark>Bedir Savaşı</mark> olmuştur.</li><li>Mekkelilerin Medine'yi kuşatması üzerine <mark>Hendek Savaşı</mark> kazanılmıştır.</li><li>İslamiyet'in yayılmasını hızlandıran barış süreci <mark>Hudeybiye Antlaşması</mark> ile başlamıştır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-YyaIXPyhPo490tIuDuZV-14-1",
+        "question": "Medine şehrinin hicret öncesi eski adı nedir?",
+        "options": [
+          "Mekke",
+          "Taif",
+          "Yesrib",
+          "Kudüs"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-YyaIXPyhPo490tIuDuZV-14-2",
+        "question": "Medineli olup Mekkeli Müslümanlara yardım edenlere ne denir?",
+        "options": [
+          "Muhacir",
+          "Müşrik",
+          "Yahudi",
+          "Ensar"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-YyaIXPyhPo490tIuDuZV-14-3",
+        "question": "Hangi savaşta Selman Farisi'nin tavsiyesiyle Medine etrafına hendekler kazılmıştır?",
+        "options": [
+          "Hendek Savaşı",
+          "Bedir Savaşı",
+          "Uhud Savaşı",
+          "Mute Savaşı"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-YyaIXPyhPo490tIuDuZV-14-4",
+        "question": "Müslümanların Mekke'yi ziyaret etmek amacıyla 628 yılında imzaladığı antlaşma hangisidir?",
+        "options": [
+          "Medine Sözleşmesi",
+          "Hudeybiye Antlaşması",
+          "Akabe Biatları",
+          "Veda Hutbesi"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-YyaIXPyhPo490tIuDuZV-14-5",
+        "question": "Hz. Peygamber'in ev halkı ve soyunu ifade eden kavram hangisidir?",
+        "options": [
+          "Ashabısuffe",
+          "Ensar",
+          "Ehlibeyt",
+          "Muhacir"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Hicret",
+        "definition": "Müslümanların inançları yüzünden gördükleri baskılar nedeniyle 622 yılında Mekke'den Medine'ye yaptıkları tarihi göç hareketi."
+      },
+      {
+        "term": "Muhacir",
+        "definition": "İnançları uğruna Mekke'deki evlerini, mallarını ve akrabalarını bırakarak Medine'ye göç etmek zorunda kalan Müslümanlar."
+      },
+      {
+        "term": "Ensar",
+        "definition": "Mekke'den göç eden din kardeşlerine evlerini açan, mal varlıklarını paylaşan ve onlara yardım eden Medineli Müslümanlar."
+      },
+      {
+        "term": "Muahat",
+        "definition": "Hz. Muhammed'in Medine'de ensar ile muhacir arasında kurduğu kardeşlik bağıdır."
+      },
+      {
+        "term": "Medine Sözleşmesi",
+        "definition": "Peygamberimizin şehirdeki Müslümanlar, Yahudiler ve diğer gruplar arasında toplumsal barışı ve şehir savunmasını sağlamak amacıyla imzaladığı ilk yazılı anayasa niteliğindeki metin."
+      },
+      {
+        "term": "Ehlibeyt",
+        "definition": "Peygamberimizin ev halkı, kutsal ailesi ve soyunu ifade eden dini kavram."
+      },
+      {
+        "term": "Hendek Savaşı",
+        "definition": "Selman Farisi'nin tavsiyesiyle Medine'nin etrafına hendekler kazılarak yapılan savunma savaşıdır."
+      },
+      {
+        "term": "Hudeybiye Antlaşması",
+        "definition": "628 yılında Müslümanlar ile Kureyşliler arasında imzalanan, görünüşte aleyhte gibi dursa da İslamiyet'in yayılmasını hızlandıran ve müşriklerin Müslümanları hukuken tanıdığını gösteren barış metni."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hicret\"",
+        "scrambledWord": "ERCTHİ",
+        "correctAnswer": "Hicret"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Muhacir\"",
+        "scrambledWord": "RAHCUİM",
+        "correctAnswer": "Muhacir"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ensar\"",
+        "scrambledWord": "NRSEA",
+        "correctAnswer": "Ensar"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Muahat\"",
+        "scrambledWord": "UTHMAA",
+        "correctAnswer": "Muahat"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Medine Sözleşmesi\"",
+        "scrambledWord": "NEDEMİ LEÖİEZSMŞS",
+        "correctAnswer": "Medine Sözleşmesi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ehlibeyt\"",
+        "scrambledWord": "EYHTİLBE",
+        "correctAnswer": "Ehlibeyt"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hendek Savaşı\"",
+        "scrambledWord": "HKNEDE ŞAISAV",
+        "correctAnswer": "Hendek Savaşı"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hudeybiye Antlaşması\"",
+        "scrambledWord": "DBHİYEYUE ATMAAIŞSNL",
+        "correctAnswer": "Hudeybiye Antlaşması"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "3. Hz. Muhammed'in (SAV) Daveti: Medine Dönemi - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Hicret ile birlikte Yesrib şehri Medine haline gelmiş ve İslam devleti kurulmuştur.",
+      "Ensar ve muhacir arasında kurulan muahat bağı kardeşlik ve dayanışmayı güçlendirmiştir.",
+      "Medine Sözleşmesi ile şehirdeki farklı grupların hakları güvence altına alınmıştır.",
+      "Mescid-i Nebevi ibadet merkezi olmasının yanı sıra eğitim, adalet ve yönetim merkeziydi.",
+      "Bedir, Uhud ve Hendek savaşları Medine döneminde gerçekleşen savunma savaşlarıdır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Hicret",
+        "definition": "Müslümanların inançları yüzünden gördükleri baskılar nedeniyle 622 yılında Mekke'den Medine'ye yaptıkları tarihi göç hareketi."
+      },
+      {
+        "concept": "Muhacir",
+        "definition": "İnançları uğruna Mekke'deki evlerini, mallarını ve akrabalarını bırakarak Medine'ye göç etmek zorunda kalan Müslümanlar."
+      },
+      {
+        "concept": "Ensar",
+        "definition": "Mekke'den göç eden din kardeşlerine evlerini açan, mal varlıklarını paylaşan ve onlara yardım eden Medineli Müslümanlar."
+      },
+      {
+        "concept": "Muahat",
+        "definition": "Hz. Muhammed'in Medine'de ensar ile muhacir arasında kurduğu kardeşlik bağıdır."
+      },
+      {
+        "concept": "Medine Sözleşmesi",
+        "definition": "Peygamberimizin şehirdeki Müslümanlar, Yahudiler ve diğer gruplar arasında toplumsal barışı ve şehir savunmasını sağlamak amacıyla imzaladığı ilk yazılı anayasa niteliğindeki metin."
+      },
+      {
+        "concept": "Ehlibeyt",
+        "definition": "Peygamberimizin ev halkı, kutsal ailesi ve soyunu ifade eden dini kavram."
+      },
+      {
+        "concept": "Hendek Savaşı",
+        "definition": "Selman Farisi'nin tavsiyesiyle Medine'nin etrafına hendekler kazılarak yapılan savunma savaşıdır."
+      },
+      {
+        "concept": "Hudeybiye Antlaşması",
+        "definition": "628 yılında Müslümanlar ile Kureyşliler arasında imzalanan, görünüşte aleyhte gibi dursa da İslamiyet'in yayılmasını hızlandıran ve müşriklerin Müslümanları hukuken tanıdığını gösteren barış metni."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 3. Hz. Muhammed'in (SAV) Daveti: Medine Dönemi Anlam Haritası",
+    "tableTitle": "Medine Dönemi Temel Unsurları",
+    "description": "Medine döneminde gerçekleşen toplumsal, hukuki ve askerî gelişmelerin sınıflandırılması.",
+    "categories": [
+      {
+        "name": "Toplumsal Gruplar",
+        "badge": "Kardeşlik",
+        "color": "emerald",
+        "items": [
+          "Muhacir",
+          "Ensar",
+          "Ashabısuffe"
+        ]
+      },
+      {
+        "name": "Hukuki Belgeler",
+        "badge": "Anlaşma",
+        "color": "amber",
+        "items": [
+          "Medine Sözleşmesi",
+          "Hudeybiye Antlaşması",
+          "Muahat"
+        ]
+      },
+      {
+        "name": "Askerî Olaylar",
+        "badge": "Savaş",
+        "color": "indigo",
+        "items": [
+          "Bedir Savaşı",
+          "Uhud Savaşı",
+          "Hendek Savaşı"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Medine'de toplumsal barış için muahat kuruldu.",
+    "scrambledSentence": "barış kuruldu. Medine'de muahat toplumsal için",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "İlk yazılı anayasa Medine Sözleşmesi'dir.",
+    "scrambledSentence": "İlk anayasa Sözleşmesi'dir. yazılı Medine",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Mescid-i Nebevi ibadet ve eğitim merkeziydi.",
+    "scrambledSentence": "ibadet merkeziydi. Mescid-i eğitim ve Nebevi",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Medine şehrinin hicret öncesi eski adı Yesrib'dir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Muhacirler, Medine'den Mekke'ye göç eden Müslümanlardır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Mescid-i Nebevi'nin bitişiğindeki eğitim alanına Suffe denilmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Medine Sözleşmesi'nin amaçlarından biri değildir?",
+    "options": [
+      "Şehrin güvenliğini sağlamak",
+      "Mekke'yi fethetmek",
+      "Toplumsal barışı korumak",
+      "Farklı inanç gruplarını uzlaştırmak"
+    ],
+    "correctAnswer": "Mekke'yi fethetmek",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Medine'ye göç eden fakir ve ilim isteyen sahabilerin kaldığı yerin adı nedir?",
+    "options": [
+      "Kâbe",
+      "Darülarkam",
+      "Suffe",
+      "Mescid-i Aksa"
+    ],
+    "correctAnswer": "Suffe",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Müslümanlar ile müşrikler arasında 628 yılında imzalanan barış antlaşması hangisidir?",
+    "options": [
+      "Medine Sözleşmesi",
+      "Biat",
+      "Uhud Antlaşması",
+      "Hudeybiye Antlaşması"
+    ],
+    "correctAnswer": "Hudeybiye Antlaşması",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Hz. Muhammed Mekke'den Medine'ye yapılan göçe ___ adı verilmiştir.",
+    "options": [
+      "Hicret",
+      "Muahat",
+      "Suffe",
+      "Ensar"
+    ],
+    "correctAnswer": "Hicret",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Medineli Müslümanlara yardım eden yerli halka ___ denir.",
+    "options": [
+      "Muhacir",
+      "Ensar",
+      "Müşrik",
+      "Yahudi"
+    ],
+    "correctAnswer": "Ensar",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Hendek Savaşı'nda savunma taktiğini ___ önermiştir.",
+    "options": [
+      "Hz. Ebubekir",
+      "Hz. Ömer",
+      "Selman Farisi",
+      "Hz. Hamza"
+    ],
+    "correctAnswer": "Selman Farisi",
+    "isPublished": true
+  }
+]

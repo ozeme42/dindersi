@@ -1,0 +1,553 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Gözümüzle göremediğimiz ama varlığını bildiğimiz başka hangi varlıklar vardır?",
+    "thoughtStarter": "Kâinattaki görünen ve görünmeyen varlıkları düşünerek fikirlerinizi arkadaşlarınızla paylaşınız.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Varlıklar âlemini özelliklerine göre sınıflandırabileceksiniz.",
+      "Melek ve cinlerin özelliklerini ayet ve hadisler ışığında açıklayabileceksiniz.",
+      "Hz. Âdem kıssasından çıkarılacak dersleri yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Âlem",
+        "definition": "Allah'ın yarattığı, duyu organları ve akılla bilinebilen bütün varlıklar."
+      },
+      {
+        "concept": "Gayb",
+        "definition": "Görünmez âlem, göz önünde olmayan ve duyularla algılanamayan alan."
+      },
+      {
+        "concept": "Melek",
+        "definition": "Nurdan yaratılmış, Allah'ın emirlerine itaat eden gözle görülmeyen varlık."
+      },
+      {
+        "concept": "Cin",
+        "definition": "Ayet ve hadislerde varlığı bildirilen, irade sahibi görünmeyen varlık."
+      },
+      {
+        "concept": "Şeytan",
+        "definition": "Allah'ın emrine isyan ederek kibirlenen ve insanlığa düşman olan varlık."
+      },
+      {
+        "concept": "Halife",
+        "definition": "Yeryüzünde Allah'ın koyduğu ölçüleri uygulamakla görevlendirilen insan."
+      },
+      {
+        "concept": "İman",
+        "definition": "Allah'a, meleklere ve İslam'ın inanç esaslarına kalpten bağlnma."
+      },
+      {
+        "concept": "Ahiret",
+        "definition": "Dünya hayatından sonra başlayacak olan sonsuzluk ve hesap yurdu."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 1.ÜNİTE – Melek ve Ahiret İnancı",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-dkab-unite-1.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Kâinattaki görülen ve görülemeyen tüm varlıklar Yüce Allah'ın eseridir.",
+    "scrambledSentence": "tüm görülemeyen Yüce varlıklar ve Allah'ın Kâinattaki görülen eseridir.",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1.ÜNİTE – Melek ve Ahiret İnancı - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Varlıklar Âlemi"
+      },
+      {
+        "number": 2,
+        "title": "2. Dünya ve Ahiret Hayatı"
+      },
+      {
+        "number": 3,
+        "title": "3. Melek ve Ahiret İnancının İnsana Kazandırdıkları"
+      },
+      {
+        "number": 4,
+        "title": "4. Bir Sure Öğreniyorum: Nâs Suresi"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Varlıklar Âlemi ve Sınıflandırılması",
+    "content": "<ul><li>Allah'ın yarattığı her şey <mark>âlem</mark> kavramı içinde yer alır.</li><li>Güneş, dağlar ve bitkiler duyu organlarıyla algılanabilen <mark>görülebilen varlıklar</mark>dır.</li><li>Mikroorganizmalar ve uzak yıldızlar ise ancak <mark>teknolojik araçlar</mark>la tespit edilebilir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-14Ox2maDLwQIYSUE3qmd-10-1",
+        "question": "Aşağıdakilerden hangisi gözle görülebilen varlıklardan biridir?",
+        "options": [
+          "Melek",
+          "Cin",
+          "Bitki",
+          "Şeytan"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-14Ox2maDLwQIYSUE3qmd-10-2",
+        "question": "Gözle görülemeyen âlemi ifade eden kavram aşağıdakilerden hangisidir?",
+        "options": [
+          "Hologram",
+          "Tabiat",
+          "Kâinat",
+          "Gayb"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-14Ox2maDLwQIYSUE3qmd-10-3",
+        "question": "Meleklerin yaratılış maddesi aşağıdakilerden hangisidir?",
+        "options": [
+          "Nur",
+          "Toprak",
+          "Ateş",
+          "Su"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Gayb Âlemi ve Bilgi Kaynakları",
+    "content": "<ul><li>Duyularla algılanamayan gizli alan <mark>gayb</mark> olarak adlandırılır.</li><li>Melek, cin ve şeytan gibi varlıklar <mark>gayb âlemi</mark>ne ait varlıklardır.</li><li>Görünmeyen varlıklar hakkındaki en doğru bilgi <mark>ayet ve hadisler</mark>den elde edilir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Allah'ın yarattığı duyu organlarıyla bilinebilen bütün varlıklara [1] adı verilir.\nGözle görülemeyen ve hakkında bilgi sahibi olduğumuz varlıklar [2] âlemine aittir.\nİlk insan ve ilk peygamber olan [3] topraktan yaratılmıştır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "âlem",
+        "hint": "Kâinattaki her şey"
+      },
+      {
+        "id": "2",
+        "targetWord": "gayb",
+        "hint": "Görünmez alan"
+      },
+      {
+        "id": "3",
+        "targetWord": "Hz. Âdem",
+        "hint": "İlk insan"
+      }
+    ],
+    "distractors": [
+      "cin",
+      "melek"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Melekler ve Cinler",
+    "content": "<ul><li>Melekler nurdan yaratılmış ve Allah'a <mark>itaat etmek</mark>le görevli varlıklardır.</li><li>Cinler de insanlar gibi <mark>kulluk etmek</mark> üzere yaratılmış sorumlu varlıklardır.</li><li>Kur'an-ı Kerim'de şeytanın aslen <mark>cinlerden olduğu</mark> açıkça belirtilmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "4. Hz. Âdem Kıssası ve Dersler",
+    "content": "<ul><li>Hz. Âdem ilk insan ve <mark>ilk peygamber</mark> olarak topraktan yaratılmıştır.</li><li>Melekler insanın yeryüzündeki <mark>halife</mark>lik görevini öğrenmek istemiştir.</li><li>Şeytan ateşten yaratıldığını öne sürerek kibirlenmiş ve <mark>isyan etmiştir</mark>.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-14Ox2maDLwQIYSUE3qmd-14-1",
+        "question": "Aşağıdakilerden hangisi gayb âlemine ait varlıklardan biri değildir?",
+        "options": [
+          "Melek",
+          "Cin",
+          "Ağaç",
+          "Şeytan"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-14Ox2maDLwQIYSUE3qmd-14-2",
+        "question": "Kur'an-ı Kerim'e göre şeytan hangi varlık grubundandır?",
+        "options": [
+          "Melekler",
+          "İnsanlar",
+          "Bitkiler",
+          "Cinler"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-14Ox2maDLwQIYSUE3qmd-14-3",
+        "question": "Hz. Âdem'in yaratılış maddesi nedir?",
+        "options": [
+          "Toprak",
+          "Nur",
+          "Ateş",
+          "Hava"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-14Ox2maDLwQIYSUE3qmd-14-4",
+        "question": "Meleklerin temel özelliği aşağıdakilerden hangisidir?",
+        "options": [
+          "İsyan etmeleri",
+          "Allah'ın emirlerine itaat etmeleri",
+          "Yemek yemeleri",
+          "Çoğalmaları"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-14Ox2maDLwQIYSUE3qmd-14-5",
+        "question": "Görülemeyen varlıklar hakkındaki temel bilgi kaynağımız nedir?",
+        "options": [
+          "Teknolojik aletler",
+          "Rüyalar",
+          "Ayet ve hadisler",
+          "Eski efsaneler"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 1.ÜNİTE – Melek ve Ahiret İnancı – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Âlem",
+        "definition": "Allah'ın yarattığı, duyu organları ve akılla bilinebilen bütün varlıklar."
+      },
+      {
+        "term": "Gayb",
+        "definition": "Görünmez âlem, göz önünde olmayan ve duyularla algılanamayan alan."
+      },
+      {
+        "term": "Melek",
+        "definition": "Nurdan yaratılmış, Allah'ın emirlerine itaat eden gözle görülmeyen varlık."
+      },
+      {
+        "term": "Cin",
+        "definition": "Ayet ve hadislerde varlığı bildirilen, irade sahibi görünmeyen varlık."
+      },
+      {
+        "term": "Şeytan",
+        "definition": "Allah'ın emrine isyan ederek kibirlenen ve insanlığa düşman olan varlık."
+      },
+      {
+        "term": "Halife",
+        "definition": "Yeryüzünde Allah'ın koyduğu ölçüleri uygulamakla görevlendirilen insan."
+      },
+      {
+        "term": "İman",
+        "definition": "Allah'a, meleklere ve İslam'ın inanç esaslarına kalpten bağlnma."
+      },
+      {
+        "term": "Ahiret",
+        "definition": "Dünya hayatından sonra başlayacak olan sonsuzluk ve hesap yurdu."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Âlem\"",
+        "scrambledWord": "LEMÂ",
+        "correctAnswer": "Âlem"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gayb\"",
+        "scrambledWord": "YBAG",
+        "correctAnswer": "Gayb"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Melek\"",
+        "scrambledWord": "EKLME",
+        "correctAnswer": "Melek"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cin\"",
+        "scrambledWord": "NİC",
+        "correctAnswer": "Cin"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şeytan\"",
+        "scrambledWord": "ŞTYAEN",
+        "correctAnswer": "Şeytan"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Halife\"",
+        "scrambledWord": "İEALHF",
+        "correctAnswer": "Halife"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İman\"",
+        "scrambledWord": "ANİM",
+        "correctAnswer": "İman"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ahiret\"",
+        "scrambledWord": "ERHATİ",
+        "correctAnswer": "Ahiret"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "1.ÜNİTE – Melek ve Ahiret İnancı - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Allah'ın yarattığı her türlü varlığa âlem denir.",
+      "Gözle görülemeyen gizli âleme gayb adı verilir.",
+      "Melekler nurdan yaratılmış itaatkar varlıklardır.",
+      "Cinler ve insanlar Allah'a kulluk için yaratılmıştır.",
+      "Hz. Âdem ilk insan ve ilk peygamberdir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Âlem",
+        "definition": "Allah'ın yarattığı, duyu organları ve akılla bilinebilen bütün varlıklar."
+      },
+      {
+        "concept": "Gayb",
+        "definition": "Görünmez âlem, göz önünde olmayan ve duyularla algılanamayan alan."
+      },
+      {
+        "concept": "Melek",
+        "definition": "Nurdan yaratılmış, Allah'ın emirlerine itaat eden gözle görülmeyen varlık."
+      },
+      {
+        "concept": "Cin",
+        "definition": "Ayet ve hadislerde varlığı bildirilen, irade sahibi görünmeyen varlık."
+      },
+      {
+        "concept": "Şeytan",
+        "definition": "Allah'ın emrine isyan ederek kibirlenen ve insanlığa düşman olan varlık."
+      },
+      {
+        "concept": "Halife",
+        "definition": "Yeryüzünde Allah'ın koyduğu ölçüleri uygulamakla görevlendirilen insan."
+      },
+      {
+        "concept": "İman",
+        "definition": "Allah'a, meleklere ve İslam'ın inanç esaslarına kalpten bağlnma."
+      },
+      {
+        "concept": "Ahiret",
+        "definition": "Dünya hayatından sonra başlayacak olan sonsuzluk ve hesap yurdu."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1.ÜNİTE – Melek ve Ahiret İnancı Anlam Haritası",
+    "tableTitle": "Varlıklar Âlemi Sınıflandırması",
+    "description": "Varlıkların görülebilme ve yaratılış özelliklerine göre dağılımı.",
+    "categories": [
+      {
+        "name": "Görülebilen Varlıklar",
+        "badge": "Somut",
+        "color": "emerald",
+        "items": [
+          "İnsan",
+          "Bitki",
+          "Dağ"
+        ]
+      },
+      {
+        "name": "Görülemeyen Varlıklar",
+        "badge": "Gayb",
+        "color": "amber",
+        "items": [
+          "Melek",
+          "Cin",
+          "Şeytan"
+        ]
+      },
+      {
+        "name": "Soyut Kavramlar",
+        "badge": "Duygu",
+        "color": "indigo",
+        "items": [
+          "Akıl",
+          "Sevgi",
+          "Merhamet"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Kâinatta pek çok farklı varlık yaratılmıştır.",
+    "scrambledSentence": "çok farklı Kâinatta varlık pek yaratılmıştır.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Melekler nurdan yaratılmış saf varlıklardır.",
+    "scrambledSentence": "Melekler yaratılmış varlıklardır. nurdan saf",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Hz Âdem ilk insan olarak yaratıldı.",
+    "scrambledSentence": "ilk Âdem Hz olarak yaratıldı. insan",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Âlem, Allah'ın yarattığı bütün varlıkları kapsar.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Şeytan meleklerin soylarından gelmektedir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Cinler de insanlar gibi sorumluluk sahibi varlıklardır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdaki varlıklardan hangisi gayb âlemine dahildir?",
+    "options": [
+      "Yıldız",
+      "Melek",
+      "Deniz",
+      "Toprak"
+    ],
+    "correctAnswer": "Melek",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Şeytanın cennetten kovulmasına sebep olan davranış nedir?",
+    "options": [
+      "Yemek yememesi",
+      "Çok uyuması",
+      "Kibirlenip isyan etmesi",
+      "Yeryüzüne inmek istemesi"
+    ],
+    "correctAnswer": "Kibirlenip isyan etmesi",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Aşağıdakilerden hangisi görülebilen varlıklar arasında yer almaz?",
+    "options": [
+      "Ağaç",
+      "Hayvan",
+      "İnsan",
+      "Melek"
+    ],
+    "correctAnswer": "Melek",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Duyularla algılanamayan gizli âleme ___ denir.",
+    "options": [
+      "gayb",
+      "âlem",
+      "cennet",
+      "dünya"
+    ],
+    "correctAnswer": "gayb",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Melekler Allah'ın emirlerine ___ etmekle görevlidir.",
+    "options": [
+      "isyan",
+      "itaat",
+      "itiraz",
+      "kızgınlık"
+    ],
+    "correctAnswer": "itaat",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "İlk insan ve ilk peygamber ___ aleyhisselamdır.",
+    "options": [
+      "Hz. Nuh",
+      "Hz. İbrahim",
+      "Hz. Âdem",
+      "Hz. Musa"
+    ],
+    "correctAnswer": "Hz. Âdem",
+    "isPublished": true
+  }
+]

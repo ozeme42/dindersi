@@ -1,0 +1,544 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Sevdikleriniz uğruna hiçbir şüphe duymadan nelerinizi feda edebilirdiniz?",
+    "thoughtStarter": "Hz. İbrahim ve Hz. İsmail’in örnek yaşamındaki fedakarlık ruhunu birlikte keşfedelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Kurban ibadetinin anlamını ve dinî hükmünü kavrayabileceksiniz.",
+      "Kurban kesmekle yükümlü olmanın şartlarını ve kurbanlık hayvanların özelliklerini açıklayabileceksiniz.",
+      "Kurban ibadetinin bireysel ve toplumsal yardımlaşmaya katkılarını yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Mukim",
+        "definition": "Dinî açıdan yolcu veya seferî durumda olmayan, ikamet ettiği yerde bulunan yerleşik kimse."
+      },
+      {
+        "concept": "Kurban Tığlama",
+        "definition": "Alevi-Bektaşi geleneğinde kurban kesilmeden önce hayvana tuz ve su verilip dualar eşliğinde gerçekleştirilen ritüel."
+      },
+      {
+        "concept": "Takva",
+        "definition": "Allah'a karşı gelmekten sakınma, emir ve yasaklarına karşı sorumluluk bilinci taşıma ve O'na gönülden bağlanma."
+      },
+      {
+        "concept": "Teslimiyet",
+        "definition": "Kulun hiçbir şüphe ve itiraz duymadan Yüce Yaratıcı'nın emir ve iradesine gönülden boyun eğmesi hali."
+      },
+      {
+        "concept": "Zilhicce",
+        "definition": "Hac ibadetinin yerine getirildiği ve Kurban Bayramı'nın ilk üç gününü de barındıran hicri ay."
+      },
+      {
+        "concept": "Fedakârlık",
+        "definition": "Sevilen yüce bir gaye uğruna kişinin kendi menfaatinden, sevdiklerinden veya malından vazgeçebilme erdemi."
+      },
+      {
+        "concept": "Vacip",
+        "definition": "Farz kadar kesin olmamakla birlikte yapılması dinen kuvvetle istenen ameller; kurban ibadetinin dinî hükmü."
+      },
+      {
+        "concept": "Hz. İsmail",
+        "definition": "Babasının Allah'tan aldığı emre tam bir itaat göstererek sabredenlerden olduğunu kanıtlayan peygamber."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "topicId": "tfdq4MGadvyLdgT27HsE",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Kurban İbadeti",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-2-2-kurban-ibadeti.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Kurban ibadeti, Allah'a yakınlaşma ve yardımlaşma bilincini pekiştiren malî bir ibadettir.",
+    "scrambledSentence": "yakınlaşma malî ibadeti, pekiştiren bilincini bir Kurban Allah'a ibadettir. ve yardımlaşma",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. Kurban İbadeti - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Kurban İbadetinin Anlamı ve Hükmü"
+      },
+      {
+        "number": 2,
+        "title": "Kurban Kesmekle Yükümlü Olmanın Şartları"
+      },
+      {
+        "number": 3,
+        "title": "Kurbanlık Hayvanlar ve Paylaşım"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Kurban İbadetinin Anlamı ve Hükmü",
+    "content": "<ul><li>Kurban sözlükte <mark>kendisiyle Allah’a yakınlaşılan şey</mark> anlamına gelir.</li><li>Dinen kurban, belirli nitelikteki hayvanı <mark>Zilhicce ayının ilk üç gününde</mark> ibadet niyetiyle kesmektir.</li><li>Kurban mal ile yapılan bir ibadettir ve <mark>vacip</mark> hükmündedir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-tfdq4MGadvyLdgT27HsE-10-1",
+        "question": "Aşağıdakilerden hangisi kurban kelimesinin sözlük anlamıdır?",
+        "options": [
+          "Yolculuk yapmayan kimse",
+          "Kendisiyle Allah'a yakınlaşılan şey",
+          "Hac ibadeti yapılan ay",
+          "Allah'tan sakınma bilinci"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-tfdq4MGadvyLdgT27HsE-10-2",
+        "question": "Kurban ibadetinin dinî hükmü nedir?",
+        "options": [
+          "Farz",
+          "Sünnet",
+          "Vacip",
+          "Mekruh"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-tfdq4MGadvyLdgT27HsE-10-3",
+        "question": "Kurban hangi hicri ayda ve günlerde kesilir?",
+        "options": [
+          "Ramazan ayının son günlerinde",
+          "Muharrem ayında",
+          "Recep ayında",
+          "Zilhicce ayının ilk üç gününde"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Kurban Kesmekle Yükümlü Olmanın Şartları",
+    "content": "<ul><li>Kurban kesecek kişinin Müslüman, akıl sağlığı yerinde ve <mark>ergenlik çağına gelmiş</mark> olması gerekir.</li><li>Kişinin hür, <mark>mukim</mark> (yolcu olmamayan) ve maddi durumunun yeterli olması şarttır.</li><li>İslam'da bugünkü şekliyle kurban ibadeti <mark>Hz. İbrahim</mark>'in teslimiyetine dayanır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Kurban ibadeti mal ile yapılan ve [1] olan bir ibadettir.\nKurban kesen Müslümanlar temel olarak [2] bilincini pekiştirirler.\nAlevi-Bektaşi geleneğinde kurban kesilmeden önce yapılan duaya [3] denir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "vacip",
+        "hint": "Dinen yapılması kuvvetle istenen hüküm"
+      },
+      {
+        "id": "2",
+        "targetWord": "takva",
+        "hint": "Allah'a karşı sorumluluk bilinci"
+      },
+      {
+        "id": "3",
+        "targetWord": "kurban tığlama",
+        "hint": "Tuz ve su verilerek yapılan kesim ritüeli"
+      }
+    ],
+    "distractors": [
+      "farz",
+      "seferilik"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Kurbanlık Hayvanlar ve Paylaşım",
+    "content": "<ul><li>Koyun, keçi, sığır, manda ve <mark>deve</mark> kurban edilebilecek hayvanlardır.</li><li>Hz. Peygamber etin üçe bölünmesini tavsiye etmiş; bir bölümü <mark>ihtiyaç sahiplerine</mark> verilmiştir.</li><li>Alevi-Bektaşi geleneğinde kurban kesim ritüeline <mark>kurban tığlama</mark> adı verilir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-tfdq4MGadvyLdgT27HsE-14-1",
+        "question": "Kurban ibadeti hangi yıl emredilmiştir?",
+        "options": [
+          "Hicret'ten önce",
+          "Hicret'in ikinci yılında",
+          "Hicret'in onuncu yılında",
+          "Bedir Savaşı sonrasında"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-tfdq4MGadvyLdgT27HsE-14-2",
+        "question": "Küçükbaş hayvanlar kaç kişi adına kurban edilebilir?",
+        "options": [
+          "İki kişi",
+          "Beş kişi",
+          "Bir kişi",
+          "Yedi kişi"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-tfdq4MGadvyLdgT27HsE-14-3",
+        "question": "Aşağıdaki hayvanlardan hangisi kurban edilemez?",
+        "options": [
+          "Koyun",
+          "Keçi",
+          "Deve",
+          "Tavuk"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-tfdq4MGadvyLdgT27HsE-14-4",
+        "question": "Hz. İbrahim ve oğlunun gösterdiği en temel erdem nedir?",
+        "options": [
+          "Teslimiyet",
+          "Sabırsızlık",
+          "İtiraz",
+          "Korku"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-tfdq4MGadvyLdgT27HsE-14-5",
+        "question": "Kurban etinin paylaşımı ile ilgili Hz. Peygamber neyi tavsiye etmiştir?",
+        "options": [
+          "Hepsini evde tüketmeyi",
+          "Üçe bölünmesini",
+          "Satılmasını",
+          "Tamamını komşuya vermeyi"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Mukim",
+        "definition": "Dinî açıdan yolcu veya seferî durumda olmayan, ikamet ettiği yerde bulunan yerleşik kimse."
+      },
+      {
+        "term": "Kurban Tığlama",
+        "definition": "Alevi-Bektaşi geleneğinde kurban kesilmeden önce hayvana tuz ve su verilip dualar eşliğinde gerçekleştirilen ritüel."
+      },
+      {
+        "term": "Takva",
+        "definition": "Allah'a karşı gelmekten sakınma, emir ve yasaklarına karşı sorumluluk bilinci taşıma ve O'na gönülden bağlanma."
+      },
+      {
+        "term": "Teslimiyet",
+        "definition": "Kulun hiçbir şüphe ve itiraz duymadan Yüce Yaratıcı'nın emir ve iradesine gönülden boyun eğmesi hali."
+      },
+      {
+        "term": "Zilhicce",
+        "definition": "Hac ibadetinin yerine getirildiği ve Kurban Bayramı'nın ilk üç gününü de barındıran hicri ay."
+      },
+      {
+        "term": "Fedakârlık",
+        "definition": "Sevilen yüce bir gaye uğruna kişinin kendi menfaatinden, sevdiklerinden veya malından vazgeçebilme erdemi."
+      },
+      {
+        "term": "Vacip",
+        "definition": "Farz kadar kesin olmamakla birlikte yapılması dinen kuvvetle istenen ameller; kurban ibadetinin dinî hükmü."
+      },
+      {
+        "term": "Hz. İsmail",
+        "definition": "Babasının Allah'tan aldığı emre tam bir itaat göstererek sabredenlerden olduğunu kanıtlayan peygamber."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mukim\"",
+        "scrambledWord": "MKMUİ",
+        "correctAnswer": "Mukim"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kurban Tığlama\"",
+        "scrambledWord": "RNKUAB TLAIĞAM",
+        "correctAnswer": "Kurban Tığlama"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Takva\"",
+        "scrambledWord": "KATAV",
+        "correctAnswer": "Takva"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Teslimiyet\"",
+        "scrambledWord": "TSİTEMEYİL",
+        "correctAnswer": "Teslimiyet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Zilhicce\"",
+        "scrambledWord": "HZELCİİC",
+        "correctAnswer": "Zilhicce"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Fedakârlık\"",
+        "scrambledWord": "KRDIFÂKELA",
+        "correctAnswer": "Fedakârlık"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vacip\"",
+        "scrambledWord": "VACPİ",
+        "correctAnswer": "Vacip"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hz. İsmail\"",
+        "scrambledWord": "Z.H MASLİİ",
+        "correctAnswer": "Hz. İsmail"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Kurban İbadeti - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Kurban, mal ile yapılan ve dinen vacip olan bir ibadettir.",
+      "Kurban kesmekle yükümlü olmak için mukim olmak ve maddi durumun yeterli olması gerekir.",
+      "Kurbanlık hayvanlar koyun, keçi, sığır, manda ve devedir.",
+      "Kurban etinin ihtiyaç sahipleri, akrabalar ve aile arasında paylaşılması esastır.",
+      "Alevi-Bektaşi geleneğindeki kurban kesim ritüeline kurban tığlama denir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Mukim",
+        "definition": "Dinî açıdan yolcu veya seferî durumda olmayan, ikamet ettiği yerde bulunan yerleşik kimse."
+      },
+      {
+        "concept": "Kurban Tığlama",
+        "definition": "Alevi-Bektaşi geleneğinde kurban kesilmeden önce hayvana tuz ve su verilip dualar eşliğinde gerçekleştirilen ritüel."
+      },
+      {
+        "concept": "Takva",
+        "definition": "Allah'a karşı gelmekten sakınma, emir ve yasaklarına karşı sorumluluk bilinci taşıma ve O'na gönülden bağlanma."
+      },
+      {
+        "concept": "Teslimiyet",
+        "definition": "Kulun hiçbir şüphe ve itiraz duymadan Yüce Yaratıcı'nın emir ve iradesine gönülden boyun eğmesi hali."
+      },
+      {
+        "concept": "Zilhicce",
+        "definition": "Hac ibadetinin yerine getirildiği ve Kurban Bayramı'nın ilk üç gününü de barındıran hicri ay."
+      },
+      {
+        "concept": "Fedakârlık",
+        "definition": "Sevilen yüce bir gaye uğruna kişinin kendi menfaatinden, sevdiklerinden veya malından vazgeçebilme erdemi."
+      },
+      {
+        "concept": "Vacip",
+        "definition": "Farz kadar kesin olmamakla birlikte yapılması dinen kuvvetle istenen ameller; kurban ibadetinin dinî hükmü."
+      },
+      {
+        "concept": "Hz. İsmail",
+        "definition": "Babasının Allah'tan aldığı emre tam bir itaat göstererek sabredenlerden olduğunu kanıtlayan peygamber."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 2. Kurban İbadeti Anlam Haritası",
+    "tableTitle": "Kurbanın Şartları, Hayvanları ve Paylaşımı",
+    "description": "Kurban ibadetinin temel unsurlarını kategorize edelim:",
+    "categories": [
+      {
+        "name": "Yükümlülük Şartları",
+        "badge": "Şart",
+        "color": "emerald",
+        "items": [
+          "Müslüman olmak",
+          "Mukim olmak",
+          "Maddi durum"
+        ]
+      },
+      {
+        "name": "Kurbanlık Hayvanlar",
+        "badge": "Hayvan",
+        "color": "amber",
+        "items": [
+          "Koyun ve Keçi",
+          "Sığır ve Manda",
+          "Deve"
+        ]
+      },
+      {
+        "name": "Etin Paylaşımı",
+        "badge": "Paylaşım",
+        "color": "indigo",
+        "items": [
+          "İhtiyaç sahipleri",
+          "Akraba ve komşular",
+          "Aile fertleri"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Kurban ibadeti mal ile yapılan vacip bir ibadettir.",
+    "scrambledSentence": "ile vacip ibadeti mal Kurban yapılan ibadettir. bir",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Hz. İbrahim ile Hz. İsmail büyük teslimiyet göstermiştir.",
+    "scrambledSentence": "Hz. ile İsmail İbrahim Hz. teslimiyet göstermiştir. büyük",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Kurban toplumsal yardımlaşma ve dayanışmayı canlı tutar.",
+    "scrambledSentence": "yardımlaşma ve Kurban canlı tutar. toplumsal dayanışmayı",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Kurban ibadeti İslam'da vacip olarak hükme bağlanmıştır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Kurban etinin tamamının aile içinde tüketilmesi zorunludur.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Alevi-Bektaşi geleneğinde kurban kesimine kurban tığlama denir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi kurban kesmekle yükümlü olmanın şartlarından biri değildir?",
+    "options": [
+      "Yolculuk halinde (seferi) olmak",
+      "Müslüman olmak",
+      "Akıl sağlığı yerinde olmak",
+      "Maddi durumu yeterli olmak"
+    ],
+    "correctAnswer": "Yolculuk halinde (seferi) olmak",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Büyükbaş hayvanlar kaç kişiye kadar ortaklaşa kurban edilebilir?",
+    "options": [
+      "İki kişiye kadar",
+      "Yedi kişiye kadar",
+      "Dört kişiye kadar",
+      "On kişiye kadar"
+    ],
+    "correctAnswer": "Yedi kişiye kadar",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Kuran-ı Kerim'de kurban keserken asıl ulaşılan manevi değer hangisidir?",
+    "options": [
+      "Zenginlik",
+      "Şöhret",
+      "Takva",
+      "Güç"
+    ],
+    "correctAnswer": "Takva",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kurban ibadeti dinî açıdan ___ hükmündedir.",
+    "options": [
+      "farz",
+      "sünnet",
+      "mekruh",
+      "vacip"
+    ],
+    "correctAnswer": "vacip",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Dinî açıdan yolcu olmayan yerleşik kimseye ___ denir.",
+    "options": [
+      "mukim",
+      "seferi",
+      "hacı",
+      "müsafir"
+    ],
+    "correctAnswer": "mukim",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Alevi-Bektaşi geleneğinde kurban kesim ritüeline ___ adı verilir.",
+    "options": [
+      "hac",
+      "kurban tığlama",
+      "umre",
+      "fitre"
+    ],
+    "correctAnswer": "kurban tığlama",
+    "isPublished": true
+  }
+]
