@@ -1,0 +1,105 @@
+[
+  {
+    "type": "topicOutline",
+    "title": "3. Rehberim Peygamberim - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "Peygamberimizin Temizlik Adabı"
+      },
+      {
+        "number": 2,
+        "title": "Peygamberimizin Yeme İçme Adabı"
+      },
+      {
+        "number": 3,
+        "title": "Peygamberimizin Giyim Kuşam Adabı"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Peygamberimizin Temizlik Adabı",
+    "content": "<ul><li>Konuya Başlarken Temizlik insan sağlığı için önemlidir.</li><li>Temiz olmak, bireyin sağlığını koruyacağı gibi sosyal ilişkilerini de olumlu etkiler.</li><li>Hz. Peygamber temizliğe çok önem vermiş, temizliği “imanın yarısı” olarak ifade etmiştir (Müslim, Taharet, 1).</li><li>O, Müslümanlardan temizliğe önem vermelerini istemiştir.</li><li>Peygamberimizin temizlik konusundaki tutum ve davranışları hakkında bildiklerinizi arkadaşlarınızla paylaşınız.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "2. Peygamberimizin Yeme İçme Adabı",
+    "content": "<ul><li>Konuya Başlarken Beslenme her insan için biyolojik bir ihtiyaçtır.</li><li>Bu bakımdan yeme içme, insanların günlük hayatlarında önemli yer tutar.</li><li>Yeme içme adabı da insanların yiyip içerken dikkat etmesi gereken tutum ve davranışları ifade eder.</li><li>İnsanlar gün içinde farklı zamanlarda aileleri, arkadaşları, tanıdıkları veya tanımadıkları diğer insanlarla aynı sofrayı paylaşır.</li><li>Aynı sofrada birlikte yemek yiyen kişilerin, yeme içme adabına özen göstermesi insan ilişkileri bakımından önemlidir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "3. Peygamberimizin Giyim Kuşam Adabı",
+    "content": "<ul><li>Giyinmek insanın temel ihtiyaçlarından biridir.</li><li>İnsanlar, içinde bulundukları coğrafya ve kültüre göre farklı giyim tercihlerinde bulunurlar.</li><li>Örneğin sıcak ülkelerde yaşayan insanların giyim tercihleri, soğuk ülkelerde yaşayan insanlarınkinden farklıdır.</li><li>İnsanların giyim tarzlarında farklılıklar olsa da giyinmek bütün insanlar için ortak ihtiyaçtır.</li><li>Peygamber Efendimiz tutum ve davranışlarıyla olduğu gibi giyimiyle de insanlara örnek olmuştur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 3. Rehberim Peygamberim – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Manevi Temizlik",
+        "definition": "Kalbi kötü düşünce ve duygulardan arındırma, günahlardan tövbe etme."
+      },
+      {
+        "term": "Tövbe",
+        "definition": "İşlenen günahlardan pişmanlık duyup Allah'a yönelme."
+      },
+      {
+        "term": "Taharet",
+        "definition": "Dinen pis kabul edilen şeyleri su veya temizleyici başka şeylerle temizleme."
+      },
+      {
+        "term": "Maddi Temizlik",
+        "definition": "Beden, elbise ve çevre temizliği gibi görünen kirlerden arınma."
+      },
+      {
+        "term": "Misvak",
+        "definition": "Peygamberimizin de kullandığı, ağız ve diş temizliği için kullanılan araç."
+      },
+      {
+        "term": "Abdest",
+        "definition": "Namaz gibi ibadetlerden önce alınan, bedenin bazı bölgelerinin yıkanması."
+      },
+      {
+        "term": "Gusül",
+        "definition": "Bütün bedenin yıkanması, boy abdesti."
+      },
+      {
+        "term": "Tevazu",
+        "definition": "Alçakgönüllülük ve gösterişsizlik olarak tanımlanan davranış şekli nedir?"
+      },
+      {
+        "term": "Besmele",
+        "definition": "Yemeğe başlamadan önce \"Bismillahirrahmanirrahim\" demenin adı nedir?"
+      },
+      {
+        "term": "Helal",
+        "definition": "Dinen yenilmesine izin verilen yiyecek ve içeceklere ne denir?"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Ünite Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kavram Avı Etkinliği",
+    "activityLabel": "Ünite Kavram Avı",
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "isPublished": true
+  }
+]

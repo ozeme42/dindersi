@@ -1,0 +1,95 @@
+[
+  {
+    "type": "topicOutline",
+    "title": "4. Ünite: Toplumsal Hayatta Peygamberimiz - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "Peygamberimizin Toplumsal İlişkileri"
+      },
+      {
+        "number": 2,
+        "title": "Peygamberimiz ve Çevre Bilinci"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Peygamberimizin Toplumsal İlişkileri",
+    "content": "<ul><li>Peygamberimizin Toplumsal İlişkileri Konuya Başlarken Akraba, sılayırahim, komşuluk ve vefa kavramları hakkındaki düşüncelerinizi boş bırakılan alanlara yazınız.</li><li>Akraba olmak benim için anlamına gelmektedir.</li><li>Sevgili Peygamberimiz, insanlarla sevgi ve saygı çerçevesinde iletişim kurmuştur.</li><li>Karşılaştığı kişilerle selamlaşmış, hâl ve hatırlarını sormuş, onlara değer verdiğini açıkça göstermiştir.</li><li>Büyük küçük, zengin fakir fark etmeksizin toplumun her kesimiyle ilgilenmiş, insanların davetlerini geri çevirmemiş, kalplerini kırmamıştır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "2. Peygamberimiz ve Çevre Bilinci",
+    "content": "<ul><li>Peygamberimiz ve Çevre Bilinci Konuya Başlarken “Ey peygamber!</li><li>Seni tanık, müjdeci, uyarıcı, Allah’ın izniyle O’na çağıran davetçi ve etrafını aydınlatan bir kandil olarak gönderdik.”21 Bu ayetten yola çıkarak Hz. Peygamber’in varlık âlemi için ne anlama geldiğini düşününüz.</li><li>İnsana hem kendi canı hem çevresindeki canlı cansız bütün varlıklar emanet edilmiştir.</li><li>Emanet bilinci, insana çevresine karşı sorumluluklar yükler.</li><li>Bitkileri, hayvanları, suyu, toprağı ve havayı korumak, doğal kaynakları israf etmemek insanın çevreye karşı temel görevlerindendir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 4. Ünite: Toplumsal Hayatta Peygamberimiz – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Akraba",
+        "definition": "Aralarında soyca ilgi ve kan bağı olan kişilerdir."
+      },
+      {
+        "term": "Tebessüm",
+        "definition": "İnsanların gönlünü huzurla dolduran yüz ifadesidir."
+      },
+      {
+        "term": "Komşuluk",
+        "definition": "Aynı çevrede yaşayan insanlar arasındaki ilişkidir."
+      },
+      {
+        "term": "Vefa",
+        "definition": "Dostlukta ve sevgide içtenlik, süreklilik ve kararlılıktır."
+      },
+      {
+        "term": "Sılayırahim",
+        "definition": "Akrabalarla iyi ilişki kurma, onları ziyaret etme ve gönüllerini alma eylemidir."
+      },
+      {
+        "term": "Sadaka",
+        "definition": "Yoksullara ve ihtiyaç sahiplerine yapılan maddi destektir."
+      },
+      {
+        "term": "Selam",
+        "definition": "İnsanlar arasında bağı güçlendiren bir iletişim şeklidir."
+      },
+      {
+        "term": "İsraf",
+        "definition": "Kaynakların gereksiz yere harcanması eylemi."
+      },
+      {
+        "term": "Sadaka",
+        "definition": "Her canlıya iyilikte elde edilen sevap."
+      },
+      {
+        "term": "Vakıf",
+        "definition": "Topluma fayda sağlayan hayır kurumlarının adı."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Ünite Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "03lmGqXTa8ejb174SiHt",
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kavram Avı Etkinliği",
+    "activityLabel": "Ünite Kavram Avı",
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "03lmGqXTa8ejb174SiHt",
+    "isPublished": true
+  }
+]

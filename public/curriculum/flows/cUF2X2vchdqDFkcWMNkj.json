@@ -1,0 +1,604 @@
+[
+  {
+    "tag": "Merak & Düşünce Sorusu",
+    "isPublished": true,
+    "thoughtStarter": "Peygamberimizin çocuklara neden hiç kızmadığını ve onlara nasıl değer verdiğini düşünün. Fikirlerinizi arkadaşlarınızla paylaşın.",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "type": "hookQuestion",
+    "question": "Bir yetişkin size hata yaptığınızda kızmak yerine tatlı dille dinleyip doğruyu gösterseydi ne hissederdiniz?"
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Peygamberimizin çocuklarla iletişim kurarken dayandığı temel ilkeleri açıklayabileceksiniz.",
+      "Peygamberimizin çocuklara gösterdiği sevgi, adalet ve hoşgörüyü yaşanmış örneklerle kavrayabileceksiniz.",
+      "Peygamberimizin iletişim dilini kendi günlük hayatınızda akranlarınız ve küçüklerinizle ilişkilerinize yansıtabileceksiniz.",
+      "Peygamberimizin çocuklara gösterdiği sevgi ve şefkati örnekleriyle açıklayabileceksiniz.",
+      "Yetim ve korunmaya muhtaç çocuklara karşı dini sorumluluklarımızı kavrayabileceksiniz.",
+      "Peygamberimizin güzel ahlakını günlük hayatınızda uygulayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. Peygamberimizin Çevresindeki Çocuklar - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "Peygamberimizin Çocuklarla İletişimi"
+      },
+      {
+        "number": 2,
+        "title": "Çocukların Dünyasında Peygamberimiz"
+      },
+      {
+        "number": 3,
+        "title": "Peygamberimizin Yanında Yetişen Çocuklar"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "title": "1. Peygamberimizin Çocuklarla İletişimi — 1. Peygamberimizin Çocuklara Verdiği Değer ve Se",
+    "content": "<ul><li>Peygamberimiz çocuklara karşı her zaman şefkat, sevgi ve merhametle yaklaşmıştır.</li><li>Çocuklarla oyunlar oynar, onlara selam verir ve meclisinde bulunmalarına izin verirdi.</li><li>Kuşu ölen Ebu Umeyr'i evinde ziyaret ederek onun üzüntüsünü paylaşmış ve onu teselli etmiştir.</li></ul>",
+    "isPublished": true,
+    "type": "content"
+  },
+  {
+    "type": "content",
+    "content": "<ul><li>Peygamberimiz hata yapan çocuklara asla kızmaz, onlara tatlı dille doğruyu öğretirdi.</li><li>Ezanı alaya alan Ebu Mahzure'ye hoşgörüyle yaklaşmış, ona ezan okumayı öğreterek Mekke müezzini yapmıştır.</li><li>Çocuklara yapabilecekleri sorumluluklar vererek onların öz güvenlerini geliştirmiştir.</li></ul>",
+    "isPublished": true,
+    "title": "1. Peygamberimizin Çocuklarla İletişimi — 2. Hoşgörü, Eğitici Yaklaşım ve Öz Güven Kazandı"
+  },
+  {
+    "isPublished": true,
+    "categories": [
+      {
+        "badge": "Gönül Bağı ve İlgi",
+        "name": "Sevgi ve Şefkat",
+        "color": "emerald",
+        "items": [
+          "Çocukları kucağına alıp sevmesi ve yolculuk dönüşü onları bineğine alması",
+          "Kuşu ölen küçük Ebu Umeyr'i evinde ziyaret edip teselli etmesi",
+          "Çocukların yanından geçerken onlara selam verip hal hatır sorması"
+        ]
+      },
+      {
+        "items": [
+          "Hurma ağacını taşlayan çocuğa kızmayıp düşenleri yemesini tatlı dille öğütlemesi",
+          "Ezanla dalga geçen Ebu Mahzure'yi cezalandırmak yerine ona ezanı öğretip övmesi",
+          "Namaz kıldırırken ağlayan çocuk sesi duyduğunda namazı kısa tutması"
+        ],
+        "name": "Hoşgörü ve Anlayış",
+        "color": "amber",
+        "badge": "Eğitici Yaklaşım"
+      },
+      {
+        "badge": "Eşitlik ve Değer Verme",
+        "name": "Adalet ve Güven",
+        "color": "indigo",
+        "items": [
+          "Kız ve erkek çocukları arasında hiçbir ayrım yapılmamasını emretmesi",
+          "Sohbet meclisinde ikrama sağındaki küçük çocuktan izin isteyerek başlaması",
+          "Çocuklara yaşlarına uygun görevler vererek öz güvenlerini pekiştirmesi"
+        ]
+      }
+    ],
+    "title": "📊 Peygamberimizin Çocuklarla İletişimindeki Temel Değerler",
+    "type": "categoryTable",
+    "tableTitle": "İletişim Değerleri, İlkelere Dayalı Davranışlar ve Yaşanmış Örnekler",
+    "description": "Peygamber Efendimiz (sav) çocuklarla iletişiminde sevgi, hoşgörü ve adalet prensiplerini merkeze almıştır."
+  },
+  {
+    "isPublished": true,
+    "content": "<ul><li>Peygamberimiz her fırsatta çocuklarla ilgilenir ve onlara sevgisini gösterirdi.</li><li>Çocukları dizine oturtur, onları bağrına basıp merhamet duyardı.</li><li>Asrısaadet döneminde yaşayan çocuklar Peygamberimizi çok severdi.</li></ul>",
+    "title": "2. Çocukların Dünyasında Peygamberimiz — Peygamberimizin Çocuk Sevgisi",
+    "type": "content"
+  },
+  {
+    "content": "<ul><li>Peygamberimiz için her çocuk özeldi ve yetimlerle daha çok ilgilenirdi.</li><li>Babası şehit olan Beşir'i kucaklayıp onu teselli etmişti.</li><li>Hz. Cafer'in yetim kalan çocuklarının velisi olduğunu söyleyip onları yalnız bırakmadı.</li></ul>",
+    "title": "2. Çocukların Dünyasında Peygamberimiz — Yetim ve Korunmaya Muhtaç Çocuklar",
+    "type": "content",
+    "isPublished": true
+  },
+  {
+    "isPublished": true,
+    "description": "Sevgili Peygamberimiz çocuklarla olan ilişkisinde sevgi, şefkat ve adaleti temel alırdı.",
+    "title": "📊 Peygamberimizin Çocuklarla İletişim Tablosu",
+    "tableTitle": "Peygamberimizin Çocuklara Yaklaşım Biçimleri",
+    "type": "categoryTable",
+    "categories": [
+      {
+        "items": [
+          "Çocukları dizine oturtup bağrına basardı.",
+          "Onların hâl ve hatırını sorar, değer verirdi.",
+          "İsimlerini bilir ve onlarla yumuşak bir dille konuşurdu."
+        ],
+        "name": "Sevgi ve Değer Verme",
+        "color": "emerald",
+        "badge": "Özel İlgi"
+      },
+      {
+        "color": "amber",
+        "badge": "Koruyucu Merhamet",
+        "name": "Yetimlere Şefkat",
+        "items": [
+          "Uhud'da babası şehit olan Beşir'i teselli edip babası olmaktan bahsetti.",
+          "Hz. Cafer'in yetim kalan çocuklarına sahip çıktı ve yemek götürülmesini emretti.",
+          "Yetimlerin başını okşayan kişiye cennet müjdesi verdi."
+        ]
+      },
+      {
+        "items": [
+          "Daima güler yüzlü, yumuşak huylu ve nazikti.",
+          "Asla katı kalpli, bağırıp çağıran biri değildi.",
+          "Çocukların doğru, dürüst ve cömert yetişmesini sağladı."
+        ],
+        "name": "Güzel Ahlak ve Örnek Olma",
+        "badge": "Asrısaadet Örneği",
+        "color": "indigo"
+      }
+    ]
+  },
+  {
+    "title": "3. Peygamberimizin Yanında Yetişen Çocuklar — Peygamberimizin Yanındaki Çocuklar",
+    "isPublished": true,
+    "type": "content",
+    "content": "<ul><li>Asrısaadet döneminde bazı çocuklar Peygamberimizin yanında yetişti ve onunla aynı evi paylaştı.</li><li>Peygamberimiz çevresindeki çocukların her biriyle tek tek ilgilendi.</li><li>Çocukların Peygamberimizle ilgili anıları onların sevgisini ve bağlılığını gösterir.</li></ul>"
+  },
+  {
+    "title": "3. Peygamberimizin Yanında Yetişen Çocuklar — İlk Müslüman Çocuk: Hz. Ali",
+    "type": "content",
+    "content": "<ul><li>Hz. Ali beş yaşından itibaren Peygamberimizin yanında yaşamaya başladı.</li><li>Kendi tercihiyle İslam'ı seçti ve ilk Müslüman çocuk oldu.</li><li>Hicret gecesi Hz. Muhammed'in yatağına yatarak büyük bir fedakarlık gösterdi.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "title": "📊 Peygamberimizin Yanında Yetişen Çocuk Sahabiler Tablosu",
+    "type": "categoryTable",
+    "categories": [
+      {
+        "items": [
+          "Beş yaşından itibaren Peygamberimizin himayesinde yaşadı.",
+          "Hicret gecesi Peygamberimizin yatağına yatarak fedakarlık gösterdi.",
+          "İlimle dolu bir hayat sürdü ve dördüncü halife oldu."
+        ],
+        "name": "Hz. Ali",
+        "color": "emerald",
+        "badge": "İlk Müslüman Çocuk"
+      },
+      {
+        "badge": "İlk Azad Edilen Köle",
+        "color": "amber",
+        "name": "Hz. Zeyd bin Harise",
+        "items": [
+          "Ailesi yerine Peygamberimizi tercih eden sadık bir sahabidir.",
+          "Taif'te taşlanırken Peygamberimize kendini siper etti.",
+          "Kur'an-ı Kerim'de adı geçen tek sahabidir."
+        ]
+      },
+      {
+        "color": "indigo",
+        "badge": "Peygamber'in Hizmetkârı",
+        "items": [
+          "On yıl boyunca Peygamberimize hizmet etti ve sevgisini kazandı.",
+          "Peygamberimizin kendisine hiç azarlamadığını ve kırıcı konuşmadığını belirtti.",
+          "En çok hadis rivayet eden ve uzun yaşayan sahabilerdendir."
+        ],
+        "name": "Hz. Enes bin Malik"
+      }
+    ],
+    "description": "Peygamberimizin yanında yetişen ve İslam tarihine adını yazdıran öncü çocuklar üç ana grupta incelenir.",
+    "tableTitle": "Öncü Çocuk Sahabiler, Özellikleri ve Hayatları",
+    "isPublished": true
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 2. Peygamberimizin Çevresindeki Çocuklar – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Merhamet",
+        "definition": "Bir insanı başka insanlar ve diğer canlıların sıkıntıları karşısında duyarlı olmaya ve yardım etmeye sevk eden acıma duygusu"
+      },
+      {
+        "term": "Ümame",
+        "definition": "Peygamberimizin torunu, kendisine hediye edilen kolyeyi taktığı kız çocuğu."
+      },
+      {
+        "term": "Tevazu",
+        "definition": "İnsanın, kendisinin de yaratılmış olduğunu bilerek insanlara karşı büyüklük taslamaması, alçak gönüllü ve yumuşak huylu olması"
+      },
+      {
+        "term": "Ebu Mahzure",
+        "definition": "Peygamberimizin sesini beğenip kendisine ezanı öğrettiği ve Mekke müezzini yaptığı çocuk."
+      },
+      {
+        "term": "Hürmet",
+        "definition": "Bir kimseye, bir şeye karşı dikkatli, özenli, ölçülü davranmaya sebep olan sevgi duygusu"
+      },
+      {
+        "term": "Muhabbet",
+        "definition": "Bir insanı bir şeye veya bir kimseye karşı yakın ilgi ve bağlılık göstermeye yönelten duygu"
+      },
+      {
+        "term": "Ebu Umeyr (Kuş Babası)",
+        "definition": "Peygamberimizin kuşu öldüğü için teselli etmeye gittiği çocuk sahabe."
+      },
+      {
+        "term": "Yetim",
+        "definition": "Babası ölmüş olan çocuk"
+      },
+      {
+        "term": "Adalet",
+        "definition": "Hak ve hukuka uygun davranma, hakkı gözetme, herkese kendi hakkı olanı verme"
+      },
+      {
+        "term": "Mescid",
+        "definition": "Müslümanların ibadet ettiği yer"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "trueFalseList",
+    "title": "Doğru/Yanlış Alıştırması",
+    "questions": [
+      {
+        "statement": "Hz. Muhammed (s.a.v.), karşılaştığı çocuklara kendisi selam vererek onların birer birey olarak değer gördüklerini hissettirmiştir.",
+        "isTrue": true,
+        "explanation": "Peygamberimiz çocuklarla karşılaştığında onlara selam verir, mütevazı yaklaşımıyla çocuklara değer verdiğini gösterirdi."
+      },
+      {
+        "statement": "Hz. Muhammed (s.a.v.), dini ve toplumsal konuların konuşulduğu sohbet meclislerine çocukların katılmasına müsaade etmezdi.",
+        "isTrue": false,
+        "explanation": "Peygamberimiz çocukları sosyal hayattan uzak tutmamış, meclisinde ve sohbet ortamlarında bulunmalarına izin vermiştir."
+      },
+      {
+        "statement": "Hz. Muhammed (s.a.v.), kuşu ölen Ebu Umeyr adındaki küçük sahabiyi ziyaret ederek onun üzüntüsünü paylaşmış ve onu teselli etmiştir.",
+        "isTrue": true,
+        "explanation": "Peygamberimiz çocukların küçük gördüğümüz duygusal dünyalarını önemsemiş, kuşu ölen bir çocuğu taziyeye giderek teselli etmiştir."
+      },
+      {
+        "statement": "İslam ahlak kuralları gereği büyüklük makamını korumak için Hz. Muhammed (s.a.v.) çocuklarla oyun oynamaktan kaçınmıştır.",
+        "isTrue": false,
+        "explanation": "Peygamberimiz çocuklara karşı son derece samimi olmuş, onlarla şakalaşmış ve oyunlar oynamıştır."
+      },
+      {
+        "statement": "Peygamberimizin çocuklarla olan iletişiminin temelinde şefkat, sevgi, merhamet ve duygudaşlık yer almaktadır.",
+        "isTrue": true,
+        "explanation": "Hz. Muhammed (s.a.v.) çocuklara her zaman sevgi, şefkat ve merhametle yaklaşarak örnek bir iletişim sergilemiştir."
+      }
+    ]
+  },
+  {
+    "type": "trueFalseList",
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "isPublished": true,
+    "questions": [
+      {
+        "isTrue": true,
+        "statement": "Peygamberimiz yolda karşılaştığı çocuklara selam verir ve onların hatırını sorardı."
+      },
+      {
+        "isTrue": false,
+        "statement": "Peygamberimiz sohbet meclislerine çocukların girmesine izin vermezdi."
+      },
+      {
+        "statement": "Peygamberimiz kız ve erkek çocukları arasında ayrım yapılmasını yasaklamıştır.",
+        "isTrue": true
+      },
+      {
+        "isTrue": false,
+        "statement": "Peygamberimiz hata yapan çocukları sert cezalarla cezalandırırdı."
+      }
+    ]
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Peygamberimiz hata yapan çocuklara kızmamış, onlara [1] yaklaşarak doğruyu öğretmiştir. Ezanı alaya alan [2] isimli gence ezan okumayı öğreterek onu Mekke müezzini yapmıştır. Çocuklara yapabilecekleri sorumluluklar vererek onların [3] geliştirmeyi amaçlamıştır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "hoşgörüyle",
+        "hint": "Peygamberimizin hatalara karşı sergilediği anlayışlı ve yumuşak yaklaşım tarzı."
+      },
+      {
+        "id": "2",
+        "targetWord": "Ebu Mahzure",
+        "hint": "Ezanı alaya almasına rağmen Peygamberimizin güzel bir dille eğitip Mekke müezzini yaptığı kişi."
+      },
+      {
+        "id": "3",
+        "targetWord": "öz güvenlerini",
+        "hint": "Çocuklara yapabilecekleri sorumluluklar verildiğinde gelişen kendine inanma duygusu."
+      }
+    ],
+    "distractors": [
+      "Hz. Enes",
+      "öfkeyle"
+    ]
+  },
+  {
+    "paragraphWithBlanks": "Peygamberimiz her fırsatta çocuklarla ilgilenir ve onlara büyük bir [1] gösterirdi. Onları dizine oturtup bağrına basarak her zaman [2] duyardı. Hz. Peygamber'in yaşadığı [3] döneminde yetişen çocuklar da onu çok severdi.",
+    "distractors": [
+      "adalet",
+      "hoşgörü"
+    ],
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "blanks": [
+      {
+        "hint": "Peygamberimizin çocuklara karşı kalbinde beslediği ve davranışlarıyla hissettirdiği temel duygu.",
+        "targetWord": "sevgi",
+        "id": "1"
+      },
+      {
+        "targetWord": "merhamet",
+        "hint": "Şefkat gösterme, acıma ve koruma duygusunu ifade eden kavram.",
+        "id": "2"
+      },
+      {
+        "hint": "Peygamberimizin yaşadığı döneme verilen ve 'saadet çağı' anlamına gelen isim.",
+        "id": "3",
+        "targetWord": "Asrısaadet"
+      }
+    ],
+    "type": "clozeParagraph"
+  },
+  {
+    "options": [
+      "Çocukların duygularına değer verdiğini",
+      "Sadece akrabalarıyla ilgilendiğini",
+      "Sadece ibadetle meşgul olduğunu",
+      "Çocuklara sert davrandığını"
+    ],
+    "correctAnswer": "Çocukların duygularına değer verdiğini",
+    "isPublished": true,
+    "type": "mcq",
+    "title": "❓ Kontrol Sorusu 1",
+    "question": "Peygamberimiz, kuşu ölen Ebu Umeyr'i evinde ziyaret ederek teselli etmiştir. Bu durum Peygamberimizin hangi özelliğini gösterir?"
+  },
+  {
+    "type": "mcq",
+    "options": [
+      "Cömertlik - Sabır",
+      "Merhamet - Saygı",
+      "Adalet - Çalışkanlık",
+      "Dürüstlük - Alçak gönüllülük"
+    ],
+    "isPublished": true,
+    "correctAnswer": "Merhamet - Saygı",
+    "title": "❓ Kontrol Sorusu 2",
+    "question": "Peygamberimiz bir hadisinde 'Küçüğümüze merhamet etmeyen, büyüğümüzün saygınlığını kabul etmeyen bizden değildir.' buyurmuştur. Bu hadiste vurgulanan iki temel değer hangisidir?"
+  },
+  {
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 3",
+    "correctAnswer": "Allah'tan korkup çocuklar arasında adaletli olmasını söylemiştir.",
+    "question": "Sadece erkek çocuğuna mal bağışlayıp kızına vermeyen sahabiyi Peygamberimiz nasıl uyarmıştır?",
+    "options": [
+      "Tebrik etmiştir.",
+      "Allah'tan korkup çocuklar arasında adaletli olmasını söylemiştir.",
+      "Diğer çocuklarına da aynı şeyi yapmasını istemiştir.",
+      "Sessiz kalıp müdahale etmemiştir."
+    ],
+    "type": "mcq"
+  },
+  {
+    "options": [
+      "Onlarla ilgilenir ve sevgisini gösterirdi.",
+      "Onlardan uzak dururdu.",
+      "Sadece yetişkinlerle konuşurdu.",
+      "Çocukların oyunlarına karışmazdı."
+    ],
+    "type": "mcq",
+    "title": "❓ Kontrol Sorusu 1",
+    "question": "Peygamberimiz çocuklara nasıl davranırdı?",
+    "correctAnswer": "Onlarla ilgilenir ve sevgisini gösterirdi.",
+    "isPublished": true
+  },
+  {
+    "options": [
+      "Babası olduğu için onu evlat edinmişti.",
+      "Babası şehit olduğu için onu teselli edip babası olmayı teklif etmişti.",
+      "Onu tanımadığını söylemişti.",
+      "Onu başka bir şehre göndermişti."
+    ],
+    "title": "❓ Kontrol Sorusu 2",
+    "question": "Peygamberimizin Hz. Beşir'e yaklaşımı nasıldı?",
+    "type": "mcq",
+    "isPublished": true,
+    "correctAnswer": "Babası şehit olduğu için onu teselli edip babası olmayı teklif etmişti."
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "kutuyu-ac",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-1795341699253-1",
+        "question": "Hz. Muhammed (sav) bineğinin arkasında yolculuk eden Abdullah bin Abbas’a (ra) aşağıdakilerden hangisini öğütlemiştir?",
+        "options": [
+          "Bir şey istediğinde Allah’tan istemesini",
+          "Mescitte her zaman ön safta durmasını",
+          "Kur'an-ı Kerim'i ezberlemesini",
+          "Ticaretle uğraşmasını"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-1795341699254-2",
+        "question": "Hz. Muhammed'in (sav) sofra adabıyla ilgili olarak Ömer bin Seleme’ye (ra) verdiği tavsiye aşağıdakilerden hangisidir?",
+        "options": [
+          "Yemeğini yerken besmele çekip sağ eli ile önünden yemesi",
+          "Yemeğe önce yaşlıların başlamasını beklemesi",
+          "Yemeğin kalanını fakir komşularına dağıtması",
+          "Yemek yedikten hemen sonra tabağını yıkaması"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-1795341699254-3",
+        "question": "Hz. Muhammed (sav) kendisine hediye edilen kolyeyi çocuklardan hangisinin boynuna takmıştır?",
+        "options": [
+          "Hz. Zeyneb'in kızı Ümame'nin",
+          "Numan bin Beşir'in",
+          "Abdullah bin Abbas'ın",
+          "Ebu Mahzure'nin"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-1795341699254-4",
+        "question": "Hz. Muhammed (sav) hurma ağacını taşlarken yakalanan çocuğa ceza vermek yerine ne yapmasını tavsiye etmiştir?",
+        "options": [
+          "Hurmaları taşlamayıp altına düşenlerden yemesini",
+          "Bahçenin sahibine ödeme yapmasını",
+          "Mescitte bir gün boyunca ibadet etmesini",
+          "Hurma bahçesinde bir gün çalışmasını"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-1795341699254-5",
+        "question": "İnsanın, kendisinin de yaratılmış olduğunu bilerek insanlara karşı büyüklük taslamaması, alçak gönüllü ve yumuşak huylu olması durumu ___ kelimesiyle açıklanır. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "options": [
+          "Tevazu",
+          "Adalet",
+          "Şefkat",
+          "Saygı"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-1795341699254-6",
+        "question": "Ezan okunurken alay eden Ebu Mahzure’ye (ra) ezan okumayı öğreten Hz. Muhammed (sav), onun ___ şehrinde ezan okuma isteğini kabul etmiştir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "options": [
+          "Mekke",
+          "Medine",
+          "Taif",
+          "Kudüs"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-1795341699254-7",
+        "question": "Hz. Muhammed (sav) 'Ben ve ___ kol kanat geren kimse cennette böyle yan yana olacağız.' buyurarak işaret ve orta parmağını göstermiştir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "options": [
+          "yetime",
+          "misafire",
+          "yolcuya",
+          "komşuya"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "questions": [
+      {
+        "id": "gen-q-1795341971727-1",
+        "correctAnswerIndex": 0,
+        "question": "Hz. Muhammed'in (sav) peygamberlik görevini yaptığı ve varlığı ile şereflendirdiği döneme ne ad verilir?",
+        "options": [
+          "Asrısaadet",
+          "Cahiliye Devri",
+          "Fetret Devri",
+          "Lale Devri"
+        ]
+      },
+      {
+        "correctAnswerIndex": 0,
+        "options": [
+          "Hz. Aişe",
+          "Hz. Hatice",
+          "Hz. Hafsa",
+          "Hz. Zeynep"
+        ],
+        "question": "Uhud Savaşı'nda babası şehit düşen Beşir adlı yetim çocuğu teselli eden Peygamberimiz, kendisinin onun babası, hangi eşinin de onun annesi olmasını teklif etmiştir?",
+        "id": "gen-q-1795341971727-2"
+      },
+      {
+        "correctAnswerIndex": 0,
+        "options": [
+          "Yetimin başını okşamasını ve karnını doyurmasını",
+          "Uzun yolculuklara çıkmasını",
+          "Sadece ticaretle uğraşmasını",
+          "Sürekli tek başına kalmasını"
+        ],
+        "id": "gen-q-1795341971727-3",
+        "question": "Kalbinin katılığından şikâyet eden bir adama Peygamberimiz katı kalplilikten kurtulması için ne tavsiye etmiştir?"
+      },
+      {
+        "correctAnswerIndex": 0,
+        "options": [
+          "Teyze",
+          "Hala",
+          "Yenge",
+          "Abla"
+        ],
+        "id": "gen-q-1795341971727-4",
+        "question": "Hz. Hamza'nın kızı Hz. Ümame'nin velayeti Hz. Cafer'e verilirken Peygamberimiz kimin için 'anne yarısı gibidir' ifadesini kullanmıştır?"
+      },
+      {
+        "question": "Kültürümüzde ve ebru sanatında ___ motifi, Peygamberimiz Hz. Muhammed'e (sav) duyulan sevginin bir sembolüdür. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "correctAnswerIndex": 0,
+        "options": [
+          "Gül",
+          "Lale",
+          "Karanfil",
+          "Sümbül"
+        ],
+        "id": "gen-q-1795341971727-5"
+      },
+      {
+        "id": "gen-q-1795341971727-6",
+        "options": [
+          "Bedir'in",
+          "Uhud'un",
+          "Mute'nin",
+          "Hendek'in"
+        ],
+        "correctAnswerIndex": 0,
+        "question": "Ev işleri için kendisinden yardımcı isteyen kızı Hz. Fatıma'ya Peygamberimiz, '___ yetimleri sizden daha önceliklidir.' diyerek yetimlere verdiği önemi göstermiştir. Cümlesindeki boşluğa hangi kelime getirilmelidir?"
+      },
+      {
+        "options": [
+          "yetimin",
+          "zenginin",
+          "tüccarın",
+          "yaşlının"
+        ],
+        "question": "Peygamberimiz, Müslümanların evleri arasındaki en hayırlı evin, içinde kendisine iyi davranılan bir ___ bulunduğu ev olduğunu bildirmiştir. Cümlesinde boş bırakılan yere hangisi getirilmelidir?",
+        "correctAnswerIndex": 0,
+        "id": "gen-q-1795341971727-7"
+      }
+    ],
+    "timeLimit": 30,
+    "gameTemplate": "penalti",
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu"
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Ünite Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kavram Avı Etkinliği",
+    "activityLabel": "Ünite Kavram Avı",
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "isPublished": true
+  }
+]

@@ -1,0 +1,190 @@
+[
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Mimariyi ve türlerini tanımlayabileceksiniz.",
+      "Din ve kültür ilişkisini açıklayabileceksiniz.",
+      "İslam dininin mimariye etkilerini örneklerle açıklayabileceksiniz.",
+      "Önemli İslam mimarisi eserlerini (cami, medrese, kervansaray, külliye) ve işlevlerini tanıyabileceksiniz.",
+      "Dinî mimaride kullanılan İslam sanatlarını (hat, tezhip, minyatür, çini) açıklayabileceksiniz.",
+      "Camilerin Müslümanlar için ibadet ve sosyal yaşamdaki önemini açıklayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "5.Mimarimizde Dinî Motifler - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "Dinin Mimarimize Etkisi"
+      },
+      {
+        "number": 2,
+        "title": "Camileri Tanıyalım"
+      },
+      {
+        "number": 3,
+        "title": "Kültürümüzden Cami Örnekleri"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Dinin Mimarimize Etkisi — Anahtar Kavramlar",
+    "content": "<ul><li>Sebil</li><li>Külliye</li><li>Aşevi (İmarethane)</li><li>Hüsnühat</li><li>Tezhip</li><li>Kervansaray</li><li>Çini</li><li>Mabet</li><li>Mimari</li><li>Kültür</li><li>Medrese</li><li>Cami</li><li>Şadırvan</li><li>Minyatür</li>"
+  },
+  {
+    "type": "content",
+    "title": "1. Dinin Mimarimize Etkisi — Dinin Mimariye Etkisi ve Kültürle Bağlantısı",
+    "content": "<ul><ul><li>Mimari, medeni toplumların zorunlu ihtiyaçlarını karşılamanın yanı sıra kültürel, sosyal, estetik ve dinî bakış açısını yansıtan bir sanattır.</li><li>İslam dini, Müslümanların inanç ve kültürlerini inşa ettikleri eserlere aktarmalarıyla mimaride belirgin izler bırakmıştır.</li><li>Kültür ve din birbirini derinden etkiler; din, kültürün özünü oluştururken, kültür de dinin somut yansıması olarak ortaya çıkar.</li></ul></ul>"
+  },
+  {
+    "type": "content",
+    "title": "2. Camileri Tanıyalım — Anahtar Kavramlar",
+    "content": "<ul><li>Şerefe</li><li>Mescid-i Nebevi</li><li>Vaaz Kürsüsü</li><li>Mescit</li><li>Mihrap</li><li>Kubâ Mescidi</li><li>Kubbe</li><li>Minare</li><li>Şadırvan</li><li>Minber</li><li>Külliye</li><li>Cami</li>"
+  },
+  {
+    "type": "content",
+    "title": "2. Camileri Tanıyalım — Caminin Tanımı ve Müslüman Hayatındaki Yeri",
+    "content": "<ul><ul><li>Camiler, Müslümanlar için sadece bir ibadet yeri değil, aynı zamanda bir araya gelme ve buluşma noktasıdır.</li><li>Bu yapılar, Müslümanların dinî, sosyal ve kültürel yaşamlarını derinden etkiler.</li><li>\"Cami\" kelimesi toplayan, bir araya getiren anlamlarına gelirken, \"mescit\" secde edilen yer anlamına gelir.</li><li>Günümüzde cami, genellikle cuma namazı kılınan büyük mekanları, mescit ise daha küçük ibadet yerlerini ifade eder.</li></ul></ul>"
+  },
+  {
+    "type": "content",
+    "title": "3. Kültürümüzden Cami Örnekleri — Anahtar Kavramlar",
+    "content": "<ul><li>Mabet</li><li>Beytülmakdis</li><li>Beytullah</li><li>Mescid-i Haram</li><li>Selatin Camileri</li><li>Mescid-i Aksa</li><li>İsra ve Miraç</li><li>Mescid-i Nebi</li><li>Kâbe</li><li>Ulu Cami</li>"
+  },
+  {
+    "type": "content",
+    "title": "3. Kültürümüzden Cami Örnekleri — İslam'da Mabet Kavramı ve Önemli İlk Camiler",
+    "content": "<ul><li>İslam dininde mabetler, hem ibadet hem de sosyal yaşamın merkezi olan cami ve mescitlerdir.</li><li>Yeryüzünün ilk mabedi, Müslümanların kıblesi olan Kâbe'dir ve Mekke'de yer alır.</li><li>Kudüs'teki Mescid-i Aksa, Müslümanların ilk kıblesi ve peygamberler tarihi açısından büyük öneme sahiptir.</li><li>Medine'de Hz. Muhammed (sav) tarafından inşa edilen Mescid-i Nebi ise ibadetle birlikte eğitim ve sosyal faaliyetlerin merkezi olmuştur.</li></ul>"
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 5.Mimarimizde Dinî Motifler – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Aşevi (İmarethane)",
+        "definition": "Yoksullara ve ihtiyaç sahiplerine yemek dağıtılan yer."
+      },
+      {
+        "term": "Şadırvan",
+        "definition": "Camilerde abdest almak için yapılan su tesisi."
+      },
+      {
+        "term": "Mabet",
+        "definition": "İbadet etmek amacıyla inşa edilen yapı, ibadethane."
+      },
+      {
+        "term": "Cami",
+        "definition": "İslam şehir mimarisinin merkezinde yer alan ibadet yeri."
+      },
+      {
+        "term": "Sebil",
+        "definition": "İnsanların su ihtiyacını karşılamak için yapılan hayır yapısı."
+      },
+      {
+        "term": "Minyatür",
+        "definition": "Derinliği olmayan, ince işlenmiş küçük resim sanatı."
+      },
+      {
+        "term": "Mimari",
+        "definition": "Toplumun ihtiyaçlarını, kültürünü ve inancını yansıtan yapı sanatı."
+      },
+      {
+        "term": "Medrese",
+        "definition": "Dinî ve pozitif ilimlerin öğretildiği eğitim kurumu."
+      },
+      {
+        "term": "Kültür",
+        "definition": "Nesilden nesile aktarılan maddi ve manevi değerlerin tamamı."
+      },
+      {
+        "term": "Tezhip",
+        "definition": "Kitap ve tabloları altın ve boyayla süsleme sanatı."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "Kontrol Sorusu",
+    "question": "Aşağıdakilerden hangisi mimarinin tanımını en iyi ifade eder?",
+    "options": [
+      "Yalnızca dinî yapıların inşa edilmesiyle ortaya çıkan bir alan.",
+      "Sadece barınma ihtiyacını karşılayan yapım tekniği.",
+      "Toplumların kültürel, sosyal, estetik ve dinî bakış açısını yansıtan yapım tekniği ve sanatı.",
+      "Şehirlerin sadece estetik görünümünü düzenleyen bir sanat dalı."
+    ],
+    "correctAnswer": "Toplumların kültürel, sosyal, estetik ve dinî bakış açısını yansıtan yapım tekniği ve sanatı."
+  },
+  {
+    "type": "mcq",
+    "title": "Kontrol Sorusu",
+    "question": "İslam dininin mimariye etkisi aşağıdakilerden hangisiyle açıklanabilir?",
+    "options": [
+      "Batı mimarisinin doğrudan taklit edilmesiyle.",
+      "Müslümanların kültür ve inançlarını inşa ettikleri eserlere yansıtmasıyla.",
+      "Sadece minare ve kubbelerin inşa edilmesiyle.",
+      "Yalnızca sivil mimarinin gelişmesiyle."
+    ],
+    "correctAnswer": "Müslümanların kültür ve inançlarını inşa ettikleri eserlere yansıtmasıyla."
+  },
+  {
+    "type": "mcq",
+    "title": "Kontrol Sorusu",
+    "question": "Müslümanların şehir mimarisi anlayışında merkeze aldığı yapı aşağıdakilerden hangisidir?",
+    "options": [
+      "Şifahane",
+      "Kervansaray",
+      "Cami",
+      "Medrese"
+    ],
+    "correctAnswer": "Cami"
+  },
+  {
+    "type": "mcq",
+    "title": "Kontrol Sorusu",
+    "question": "Namaz ibadetiyle ilişkili olarak şehir mimarimizde ortaya çıkan yapılar arasında aşağıdakilerden hangisi bulunmaz?",
+    "options": [
+      "Cami",
+      "Hamam",
+      "Şadırvan",
+      "Kervansaray"
+    ],
+    "correctAnswer": "Kervansaray"
+  },
+  {
+    "type": "mcq",
+    "title": "Kontrol Sorusu",
+    "question": "Arap harflerinin çeşitli şekil ve tarzlarda güzel yazımıyla oluşan İslam sanatı aşağıdakilerden hangisidir?",
+    "options": [
+      "Hüsnühat",
+      "Minyatür",
+      "Çini",
+      "Tezhip"
+    ],
+    "correctAnswer": "Hüsnühat"
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Ünite Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kavram Avı Etkinliği",
+    "activityLabel": "Ünite Kavram Avı",
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "isPublished": true
+  }
+]

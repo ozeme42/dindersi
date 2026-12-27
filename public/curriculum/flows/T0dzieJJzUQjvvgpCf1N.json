@@ -1,0 +1,680 @@
+[
+  {
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "type": "hookQuestion",
+    "question": "Geceleri gökyüzüne baktığınızda yıldızların, dağların ve ağaçların sessizce durduğunu görürsünüz. Sizce kainattaki bu muazzam düzenin bir sahibi ve yaratıcısı var mıdır?",
+    "isPublished": true,
+    "tag": "Merak & Düşünce Sorusu",
+    "thoughtStarter": "Varoluşumuzun ve bize verilen sayısız nimetin karşılığında yaratıcımıza nasıl teşekkür edebiliriz? Arkadaşlarınızla fikirlerinizi paylaşın."
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "İbadet kavramının tanımını ve hayatımızdaki yerini kendi cümlelerinizle açıklayabileceksiniz.",
+      "İbadetlerin çeşitlerini (vakti belirlenmiş ve belirlenmemiş) örneklerle ayırt edebileceksiniz.",
+      "Salih amel kavramını açıklayarak günlük yaşamdan salih amel örnekleri verebileceksiniz.",
+      "İbadetlerin bireysel ahlaka ve toplumsal dayanışmaya olan katkılarını fark edebileceksiniz.",
+      "İbadetlerin geçerli olması için gerekli olan 4 temel ilkeyi açıklayabileceksiniz.",
+      "İman, niyet, ihlas ve sünnete uygunluk kavramlarını birbirinden ayırt edebileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2.ÜNİTE - HAYATIMIZ İBADET - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "Allah’a Yaklaşmanın Yolu: İbadet"
+      },
+      {
+        "number": 2,
+        "title": "İbadetin Temel İlkeleri"
+      },
+      {
+        "number": 3,
+        "title": "Hükümlerine Göre İbadetler"
+      },
+      {
+        "number": 4,
+        "title": "Allah’ın Güzel İsimleri: Rakib, Şekur, Hamid"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "content": "<ul><li>Yüce Allah'ın insanlara emrettiği ve insanların Allah'a karşı yapmakla yükümlü olduğu davranışlara <mark>ibadet</mark> denir.</li><li>İbadet etmek; Allah'ı yüceltmek, övmek, O'na boyun eğmek, itaat etmek ve saygı göstermektir.</li><li>Kainattaki her varlık kendi diliyle Allah'a ibadet etmekte ve O'nu tespih etmektedir.</li></ul>",
+    "title": "1. Allah’a Yaklaşmanın Yolu: İbadet — İbadet Kavramı ve Anlamı",
+    "isPublished": true,
+    "type": "content"
+  },
+  {
+    "title": "1. Allah’a Yaklaşmanın Yolu: İbadet — İbadetin Amacı",
+    "content": "<ul><li>İbadetin temel gayesi Yüce Allah'ın <mark>rızasını kazanmak</mark> ve O'nu hoşnut etmektir.</li><li>İnsan, yaratıcısının verdiği sonsuz nimetlere karşı <mark>şükretmek</mark> ve teşekkür etmek için ibadet eder.</li><li>İnsanın yaratılış amacı Rabbine kulluk etmek ve O'na itaat etmektir.</li></ul>",
+    "isPublished": true,
+    "type": "content"
+  },
+  {
+    "tableTitle": "İbadetlerin Vakit ve Şartlarına Göre Dağılımı",
+    "isPublished": true,
+    "title": "📊 İbadet Çeşitleri Sınıflandırma Tablosu",
+    "description": "Dinimizde ibadetler, belirlenmiş vakitlere ve kurallara sahip olup olmamalarına göre iki temel gruba ayrılır.",
+    "type": "categoryTable",
+    "categories": [
+      {
+        "color": "emerald",
+        "badge": "Şekil ve Vakit Şartı Var",
+        "items": [
+          "Namaz (Günün belli vakitlerinde kılınan bedenî ibadet)",
+          "Oruç (Ramazan ayında imsak ile iftar arası yapılan ibadet)",
+          "Zekât (Zenginlerin belli oranlarda mala göre verdiği pay)",
+          "Hac ve Kurban (Belirli zamanlarda yapılan özel ibadetler)"
+        ],
+        "name": "Vakti ve Şartları Belirlenmiş İbadetler"
+      },
+      {
+        "color": "indigo",
+        "badge": "Her An Yapılabilen İbadet",
+        "name": "Vakti ve Şartları Belirlenmemiş İbadetler",
+        "items": [
+          "Dua etmek ve Yüce Allah'ı anmak (Tespih)",
+          "Kur'an-ı Kerim okumak ve ilim öğrenmek",
+          "Güler yüz göstermek, doğayı korumak ve sadaka vermek",
+          "Helal rızık için çalışmak ve insanlara yardım etmek"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "2. İbadetin Temel İlkeleri — İbadetin Temel İlkeleri: İman ve Niyet",
+    "isPublished": true,
+    "content": "<ul><li>İbadetlerin Allah katında geçerli olması için öncelikle <mark>iman</mark> etmek gerekir.</li><li><mark>Niyet</mark>, yapılan bir işin ve ibadetin amacını belirlemek demektir.</li><li>İbadetler yalnızca <mark>Allah rızası</mark> için yapılmalı, gösteriş ve çıkarlardan uzak tutulmalıdır.</li></ul>",
+    "type": "content"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "2. İbadetin Temel İlkeleri — İbadette İhlas ve Samimiyet",
+    "content": "<ul><li><mark>İhlas</mark>; ibadetlerde ve davranışlarda sadece Allah'ın hoşnutluğunu gözetmektir.</li><li>İbadetin özü, kalpten ve içten gelen bir samimiyetle yerine getirilmesidir.</li><li>Peygamberler, zorluklara rağmen dünyevi çıkarları reddederek <mark>ihlaslı kul</mark> olmanın en güzel örnekleridir.</li></ul>"
+  },
+  {
+    "isPublished": true,
+    "title": "📊 İbadetin Temel İlkeleri Tablosu",
+    "type": "categoryTable",
+    "description": "İslam dininde ibadetlerin geçerli ve Allah katında makbul olması için 4 temel ilkeye uyulması gerekir.",
+    "tableTitle": "İbadetlerin Kabul Şartları ve Temel İlkeler",
+    "categories": [
+      {
+        "badge": "Temel Şart",
+        "name": "İman",
+        "items": [
+          "Allah'ın varlığına ve birliğine inanmaktır.",
+          "Güzel davranışların ibadet sayılması için ilk koşuldur.",
+          "Kelime-i tevhit ile kabul edilir."
+        ],
+        "color": "emerald"
+      },
+      {
+        "badge": "Yapılış Amacı",
+        "name": "Niyet",
+        "items": [
+          "İbadetin hangi amaçla yapılacağına karar vermektir.",
+          "İbadetin yalnız Allah rızası için yapılmasıdır.",
+          "Kalp ile yapılır, dil ile ifade edilir."
+        ],
+        "color": "amber"
+      },
+      {
+        "color": "indigo",
+        "items": [
+          "Söz ve davranışlarda sadece Allah'ın hoşnutluğunu aramaktır.",
+          "Gösterişten (riya) ve dünyevi çıkarlardan uzak durmaktır.",
+          "İbadetlerin özünü oluşturan içtenliktir."
+        ],
+        "name": "İhlas",
+        "badge": "Samimiyet"
+      },
+      {
+        "badge": "Peygamberi Örnek Alma",
+        "name": "Sünnete Uygunluk",
+        "items": [
+          "İbadetleri Peygamberimizin uyguladığı şekilde yapmaktır.",
+          "Belirli vakit, şekil ve kurallara uymayı gerektirir.",
+          "Hz. Muhammed'in (sav) öğrettiği biçimde yerine getirilir."
+        ],
+        "color": "rose"
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "content": "<ul><li>İslam dininde akli dengesi yerinde olan ve <mark>ergenlik çağına</mark> ulaşan kişilere <mark>mükellef</mark> denir.</li><li>Mükellef olan bir kimse Allah'ın emirlerinden, yasaklarından ve ibadetlerden doğrudan sorumlu olur.</li><li>Mükellef birey hem <mark>bedensel</mark> hem de <mark>zihinsel olgunluğa</mark> erişmiş kişidir.</li></ul>",
+    "title": "3. Hükümlerine Göre İbadetler — 1. Dinî Sorumluluk ve Mükellef Kavramı",
+    "isPublished": true
+  },
+  {
+    "title": "3. Hükümlerine Göre İbadetler — 2. Farz ve Vacip İbadetler",
+    "type": "content",
+    "isPublished": true,
+    "content": "<ul><li><mark>Farz</mark>, Yüce Allah'ın yapılmasını kesin olarak emrettiği ibadetlerdir; terk eden günah işler, inkâr eden dinden çıkar.</li><li>Beş vakit namaz kılmak, Ramazan orucu tutmak, zekât vermek ve hacca gitmek <mark>farz</mark> olan ibadetlerdendir.</li><li><mark>Vacip</mark>, farz kadar kesin olmamakla birlikte yapılması emredilen kuvvetli ibadetlerdir.</li><li>Kurban kesmek, fıtır sadakası vermek, bayram namazı ve vitir namazı kılmak <mark>vacip</mark> ibadetlere örnektir.</li></ul>"
+  },
+  {
+    "tableTitle": "İbadet Hükümleri, Tanımları ve Örnekleri",
+    "description": "İslam dininde ibadetler bağlayıcılık durumlarına ve dinî hükümlerine göre 4 temel gruba ayrılır.",
+    "isPublished": true,
+    "categories": [
+      {
+        "badge": "Kesin Dini Emir",
+        "color": "emerald",
+        "name": "Farz İbadetler",
+        "items": [
+          "Günde beş vakit namaz kılmak",
+          "Ramazan ayında oruç tutmak",
+          "Yılda bir kez zekât vermek",
+          "Ömürde bir kez hacca gitmek"
+        ]
+      },
+      {
+        "items": [
+          "Kurban kesmek",
+          "Fıtır sadakası (fitre) vermek",
+          "Ramazan ve Kurban Bayramı namazlarını kılmak",
+          "Vitir namazı kılmak"
+        ],
+        "badge": "Yapılması Emredilen Kuvvetli İbadet",
+        "color": "amber",
+        "name": "Vacip İbadetler"
+      },
+      {
+        "color": "indigo",
+        "badge": "Peygamberimizin Tavsiyesi",
+        "items": [
+          "Sünnet-i Müekkede: Sabah, öğle ve akşam namazlarının sünnetleri",
+          "Sünnet-i Gayrimüekkede: İkindi ve yatsı namazlarının ilk sünnetleri",
+          "Teravih namazı kılmak, sadaka vermek ve selamlaşmak"
+        ],
+        "name": "Sünnet İbadetler"
+      },
+      {
+        "items": [
+          "Sabah namazını ortalık aydınlanıncaya kadar bekletip kılmak",
+          "Akşam namazını vaktin girişinde geciktirmeden kılmak",
+          "Nafile namaz kılmak ve nafile oruç tutmak"
+        ],
+        "name": "Müstehap İbadetler",
+        "badge": "Hoş ve Güzel Karşılanan",
+        "color": "sky"
+      }
+    ],
+    "type": "categoryTable",
+    "title": "📊 Hükümlerine Göre İbadetler Sınıflandırma Tablosu"
+  },
+  {
+    "content": "<ul><li>İbadetlerin farz, vacip, sünnet ve müstehap gibi farklı dini <mark>hükümleri</mark> vardır.</li><li>İbadetlerin hükümlerini bilmek, sorumluluklarımızı doğru öğrenmemizi sağlar.</li><li>Neyi niçin yaptığımızı bilmek ibadetlerimizdeki <mark>samimiyeti</mark> artırır.</li></ul>",
+    "isPublished": true,
+    "title": "4. Allah’ın Güzel İsimleri: Rakib, Şekur, Hamid — İbadetlerin Hükümleri ve Önemi",
+    "type": "content"
+  },
+  {
+    "type": "content",
+    "title": "4. Allah’ın Güzel İsimleri: Rakib, Şekur, Hamid — Allah'ın Güzel İsmi: er-Rakîb",
+    "content": "<ul><li>er-Rakîb, Allah'ın her varlığı daima <mark>gözetleyip kontrol etmesi</mark> demektir.</li><li>Yüce Allah yarattığı hiçbir şeyden bir an bile habersiz değildir.</li><li>Rakîb ismini bilen mümin, her an Allah'ın huzurunda olduğunun bilinciyle dürüst yaşar.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "categories": [
+      {
+        "color": "emerald",
+        "badge": "Kesin Dini Emir",
+        "items": [
+          "Beş Vakit Namaz Kılmak",
+          "Ramazan Ayında Oruç Tutmak",
+          "Zengin Olanların Zekât Vermesi"
+        ],
+        "name": "Farz"
+      },
+      {
+        "color": "amber",
+        "name": "Vacip",
+        "items": [
+          "Vitir Namazı Kılmak",
+          "Ramazan ve Kurban Bayramı Namazları",
+          "Kurban Kesmek"
+        ],
+        "badge": "Yapılması Gerekli"
+      },
+      {
+        "color": "indigo",
+        "name": "Sünnet",
+        "items": [
+          "Beş Vakit Namazın Sünnetleri",
+          "Selamlaşmak ve Güler Yüzlü Olmak",
+          "Dişleri Temizlemek (Misvak/Fırça)"
+        ],
+        "badge": "Peygamberimizin Tavsiyesi"
+      },
+      {
+        "color": "sky",
+        "name": "Müstehap",
+        "badge": "Sevaplı Güzel Amel",
+        "items": [
+          "Yoldaki Engeli veya Çöpü Kaldırmak",
+          "Sadaka Vermek",
+          "Çevreye ve Hayvanlara Yardım Etmek"
+        ]
+      }
+    ],
+    "isPublished": true,
+    "description": "İbadetler dinimizdeki sorumluluk derecelerine göre farklı kategorilere ayrılır.",
+    "title": "📊 Dini Hükümler ve İbadet Çeşitleri Tablosu",
+    "tableTitle": "Hükümlerine Göre İbadet Türleri"
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 2.ÜNİTE - HAYATIMIZ İBADET – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Kurban",
+        "definition": "Belirli niteliklere sahip hayvanların, bayram günlerinde ibadet niyetiyle usulüne uygun olarak kesilmesi."
+      },
+      {
+        "term": "Fitre",
+        "definition": "Maddi durumu yerinde olanların, Ramazan ayında fakirlere vermekle yükümlü olduğu ve bu aya ulaşmanın duyduğu şükrün bir ifadesi olan sadaka türü."
+      },
+      {
+        "term": "Rızık",
+        "definition": "Yaratıcının evrendeki tüm varlıklara bahşettiği; yenilen, içilen, giyilen ve maddi manevi yararlanılan her türlü nimet."
+      },
+      {
+        "term": "Oruç",
+        "definition": "Tan yerinin ağarmasından güneşin batışına kadar geçen sürede, yeme ve içme gibi bazı fiziki ihtiyaçlardan uzak durarak gerçekleştirilen irade eğitimi."
+      },
+      {
+        "term": "İbadet",
+        "definition": "Yüce Allah’ın insanlara emrettiği ve insanların O’na karşı yapmakla yükümlü oldukları; O’nu yüceltmek, sevgi ve saygıyla boyun eğmek amacıyla yapılan her türlü güzel davranış."
+      },
+      {
+        "term": "Tevhit",
+        "definition": "Yaratıcının bir ve tek olduğuna, O’ndan başka ilah bulunmadığına inanmak ve bu inancı esas almak."
+      },
+      {
+        "term": "Zekât",
+        "definition": "Dinen zengin sayılan kişilerin, mallarının belli bir miktarını yılda bir defa ihtiyaç sahipleriyle paylaşması."
+      },
+      {
+        "term": "Salih Amel",
+        "definition": "İslam’da rıza gözetilerek yapılan, sevap kazanmaya vesile olan her türlü iyi, doğru, faydalı iş ve yararlı fiil."
+      },
+      {
+        "term": "Namaz",
+        "definition": "Akıl sağlığı yerinde ve ergenlik çağına gelmiş kişilerin günün belirli vakitlerinde yerine getirdiği, tüm ibadetlerin özü kabul edilen temel ibadet."
+      },
+      {
+        "term": "Hac",
+        "definition": "Yılın belli bir vaktinde kutsal mekânların usulüne uygun şekilde ziyaret edilmesiyle gerçekleştirilen mali ve bedeni ibadet."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "trueFalseList",
+    "title": "Doğru/Yanlış Alıştırması",
+    "questions": [
+      {
+        "statement": "İbadet etmenin temel gayesi ve en önemli amacı, Yüce Allah'ın rızasını kazanmaktır.",
+        "isTrue": true,
+        "explanation": "İbadetlerde asıl amaç, kulun Allah'ın hoşnutluğunu kazanmasıdır."
+      },
+      {
+        "statement": "İnsanın yaratılış gayesi ve temel amacı, dünyada sadece maddi başarılar elde etmektir.",
+        "isTrue": false,
+        "explanation": "İnsanın yaratılış amacı dünyevi başarılar değil, Rabbine kulluk etmek ve O'na itaat etmektir."
+      },
+      {
+        "statement": "İnsanın Allah'a ibadet etme sebeplerinden biri de O'nun verdiği sonsuz nimetlere karşı şükretmektir.",
+        "isTrue": true,
+        "explanation": "Kul, Yaratıcısının verdiği nimetlerin farkına vararak O'na teşekkür etmek için ibadet eder."
+      },
+      {
+        "statement": "İbadetler sadece dünya sıkıntılarından kurtulmak ve maddi huzur bulmak için yapılan geçici alışkanlıklardır.",
+        "isTrue": false,
+        "explanation": "İbadetler sadece dünya menfaati veya sıkıntılardan kurtulmak için değil, Allah'ın rızasını kazanmak için yapılır."
+      },
+      {
+        "statement": "Kulluk ve itaat, insanın yaratılış amaçları arasında yer alır.",
+        "isTrue": true,
+        "explanation": "İnsan, Yüce Allah'a kulluk etmek ve O'na itaat etmek amacıyla yaratılmıştır."
+      }
+    ]
+  },
+  {
+    "type": "trueFalseList",
+    "title": "Doğru/Yanlış Alıştırması",
+    "questions": [
+      {
+        "statement": "Dua etmek ve Kur'an okumak gibi ibadetlerin yerine getirilmesi için belirli bir vakit sınırlaması yoktur.",
+        "isTrue": true,
+        "explanation": "Dua etmek, Kur'an okumak, ilim öğrenmek ve tespih çekmek gibi ibadetler belirli bir vakte bağlı olmaksızın her zaman yapılabilir."
+      },
+      {
+        "statement": "Sadece camilerde yapılan ibadetler Allah katında geçerlidir, günlük işlerin ibadetle bir ilgisi yoktur.",
+        "isTrue": false,
+        "explanation": "İslam'ın ölçülerine uygun olarak yapılan helal rızık için emek sarf etmek, aileye iyi davranmak veya güler yüz göstermek de günlük hayatta yapılan ibadetlerdendir."
+      },
+      {
+        "statement": "İslam'ın ölçülerine uygun olmak şartıyla insanlara güler yüz göstermek de ibadet olarak kabul edilir.",
+        "isTrue": true,
+        "explanation": "Güzel ahlakın bir gereği olan güler yüz göstermek, İslam'ın ölçülerine uygun yapıldığında ibadet sayılmaktadır."
+      },
+      {
+        "statement": "Doğayı korumak ve çevreye duyarlı olmak sadece bir insanlık görevidir, dini açıdan ibadet sayılmaz.",
+        "isTrue": false,
+        "explanation": "İslam'da doğayı korumak ve çevreye zarar vermemek de ibadet bilinciyle yapıldığında salih amel ve ibadet kapsamında değerlendirilir."
+      },
+      {
+        "statement": "Helal rızık kazanmak amacıyla çalışıp emek sarf etmek günlük hayatta yerine getirilebilecek ibadetlerdendir.",
+        "isTrue": true,
+        "explanation": "Rızkını helal yoldan kazanmak için gayret göstermek, kişinin günlük yaşamında yaptığı ibadetlerden biridir."
+      }
+    ]
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Yüce Allah'ın insanlara emrettiği ve insanların yerine getirmekle yükümlü olduğu davranışlara [1] denir. Bu kavramın temelinde Allah'ı yüceltmek, övmek ve O'na [2] göstermek yer alır. Kainattaki her varlık kendi diliyle Allah'ı [3] etmektedir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "ibadet",
+        "hint": "Allah'a karşı yapılan yükümlülüklerin genel adıdır."
+      },
+      {
+        "id": "2",
+        "targetWord": "saygı",
+        "hint": "O'na duyulan hürmet ve itaat etme durumudur."
+      },
+      {
+        "id": "3",
+        "targetWord": "tespih",
+        "hint": "Varlıkların Allah'ı eksikliklerden uzak tutarak anmasıdır."
+      }
+    ],
+    "distractors": [
+      "sadaka",
+      "dua"
+    ]
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Dinimizde namaz, oruç ve zekât gibi [1] vakitleri ve şartları önceden belirlenmiştir. Dinin direği kabul edilen [2] kul ile Allah arasında bağ kurar. Zekât ve kurban gibi uygulamalar ise [3] güçlendirir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "ibadetlerin",
+        "hint": "Allah'a yakınlaşmak için yapılan, dinî kurallara göre yerine getirilen fiillerin genel adıdır."
+      },
+      {
+        "id": "2",
+        "targetWord": "namaz",
+        "hint": "Günde beş vakit kılınan, İslam'ın şartlarından biri olan temel ibadettir."
+      },
+      {
+        "id": "3",
+        "targetWord": "toplumsal dayanışmayı",
+        "hint": "İnsanların birbirine maddi ve manevi destek olarak birlik olmasını sağlar."
+      }
+    ],
+    "distractors": [
+      "sadaka",
+      "vacip"
+    ]
+  },
+  {
+    "correctAnswer": "İman etmeye",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "İslam dininde bir davranışın ibadet sayılması ve Allah katında geçerli olması için öncelikle neye sahip olmak gerekir?",
+    "type": "mcq",
+    "isPublished": true,
+    "options": [
+      "Makam sahibi olmaya",
+      "Aşırı zenginliğe",
+      "İman etmeye",
+      "Toplumda tanınmaya"
+    ]
+  },
+  {
+    "type": "mcq",
+    "question": "Bir Müslümanın ibadet ederken sadece Allah'ın rızasını gözetmesi, gösteriş ve dünyevi çıkarlardan uzak durması ibadetin hangi temel ilkesidir?",
+    "options": [
+      "Cömertlik",
+      "Adalet",
+      "İhlas",
+      "Tasarruf"
+    ],
+    "title": "🔘 Kontrol Sorusu 2",
+    "correctAnswer": "İhlas",
+    "isPublished": true
+  },
+  {
+    "question": "İbadetlerin uygulanışında Hz. Muhammed'in (s.a.v.) söz ve davranışlarını örnek alıp onun öğrettiği şekilde hareket etmeye ne ad verilir?",
+    "options": [
+      "İhlaslı olmak",
+      "Niyete uymak",
+      "Kaza etmek",
+      "Sünnete uygunluk"
+    ],
+    "isPublished": true,
+    "title": "🔘 Kontrol Sorusu 3",
+    "type": "mcq",
+    "correctAnswer": "Sünnete uygunluk"
+  },
+  {
+    "title": "🔘 Kontrol Sorusu 1",
+    "isPublished": true,
+    "correctAnswer": "Mükellef",
+    "type": "mcq",
+    "options": [
+      "Müstahak",
+      "Mükellef",
+      "Gayrimüekked",
+      "Müekked"
+    ],
+    "question": "İslam dininde akli dengesi yerinde olan ve ergenlik çağına ulaşmış, dinî emirlerden sorumlu kişilere ne ad verilir?"
+  },
+  {
+    "type": "mcq",
+    "question": "Yüce Allah'ın yapılmasını kesin olarak emrettiği, inkâr edenin dinden çıktığı ibadet hükmü aşağıdakilerden hangisidir?",
+    "isPublished": true,
+    "title": "🔘 Kontrol Sorusu 2",
+    "options": [
+      "Sünnet",
+      "Vacip",
+      "Müstehap",
+      "Farz"
+    ],
+    "correctAnswer": "Farz"
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-1795723221009-1",
+        "question": "İslam'da Allah rızası için yapılan iyi, doğru ve faydalı işlere ne ad verilir?",
+        "options": [
+          "İnfak",
+          "Sadaka",
+          "Salih amel",
+          "Hac"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-1795723221010-2",
+        "question": "Bir iyiliğin salih amel sayılabilmesi için öncelikli şart aşağıdakilerden hangisidir?",
+        "options": [
+          "Yolculukta olunması",
+          "Yaşlı olunması",
+          "Kişinin iman etmiş olması",
+          "Zengin olunması"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-1795723221011-3",
+        "question": "Namaz kılmak, oruç tutmak gibi ibadetlerin yanı sıra tebessüm etmek ve ağaç dikmek de ___ kapsamındadır. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "options": [
+          "farz ibadetler",
+          "nafile oruç",
+          "hac ibadeti",
+          "salih amel"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-1795724445264-1",
+        "question": "Yüce Allah’ın insanlara emrettiği ve insanların da Allah’a karşı yapmakla yükümlü oldukları davranışlara ne denir?",
+        "options": [
+          "İbadet",
+          "Salih amel",
+          "Hamt",
+          "Tevhit"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-1795724445266-2",
+        "question": "Allah’ı övmek, yüceltmek ve O’na şükretmek anlamına gelen kavram hangisidir?",
+        "options": [
+          "İmsak",
+          "Tevhit",
+          "Kıyam",
+          "Hamt"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-1795724445267-3",
+        "question": "İslam’da Allah rızası için yapıldığında ibadet kapsamında değerlendirilen iyi, doğru ve faydalı iş ve davranışlara ne ad verilir?",
+        "options": [
+          "Fitre",
+          "Salih amel",
+          "Hamt",
+          "Sadaka"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-1795724445267-4",
+        "question": "Dinen zengin sayılan Müslümanların mallarının belli bir miktarını yılda bir defa ihtiyaç sahipleriyle paylaşması ibadetine ne denir?",
+        "options": [
+          "Oruç",
+          "Zekât",
+          "Hac",
+          "Kurban"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-1795724445267-5",
+        "question": "İmsak vaktinden iftar vaktine kadar ibadet niyetiyle yeme, içme gibi orucu geçersiz kılan davranışlardan uzak durmaya ne denir?",
+        "options": [
+          "Namaz",
+          "Oruç",
+          "Kurban",
+          "Zekât"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-1795724445267-6",
+        "question": "Yılın belli bir vaktinde Kâbe’nin ve etrafındaki kutsal mekânların usulüne uygun şekilde ziyaret edilmesiyle gerçekleştirilen ibadet hangisidir?",
+        "options": [
+          "Oruç",
+          "Kurban",
+          "Hac",
+          "Fitre"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-1795724445267-7",
+        "question": "Allah’ın yarattığı her varlığa kendi katından verdiği; yenilen, içilen, giyilen ve yararlanılan her şeye ___ denir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "options": [
+          "Amel",
+          "Sünnet",
+          "Hamt",
+          "Rızık"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-1795724445267-8",
+        "question": "İslam dininde temel ibadetlerin yanı sıra herhangi bir şekle ve şarta bağlı olmayan, belirli bir vakitle de sınırlandırılmayan ibadetlerden biri ___ etmektir. Boş bırakılan yere hangisi gelmelidir?",
+        "options": [
+          "zekât vermek",
+          "oruç tutmak",
+          "hacca gitmek",
+          "dua"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-1795724445267-9",
+        "question": "Allah’ın yapılmasını emir veya tavsiye ettiği, sevap kazanmaya vesile olan güzel işlere ___ denir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "options": [
+          "hac",
+          "oruç",
+          "salih amel",
+          "fitre"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-1795724445267-10",
+        "question": "İmkan sahibi Müslümanların Ramazan ayı içerisinde Allah’a şükür amacıyla ihtiyaç sahiplerine verdikleri sadakaya ___ denir. Boşluğa uygun kavram hangisidir?",
+        "options": [
+          "hac",
+          "zekât",
+          "fıtır sadakası",
+          "kurban"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Ünite Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kavram Avı Etkinliği",
+    "activityLabel": "Ünite Kavram Avı",
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "isPublished": true
+  }
+]

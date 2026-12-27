@@ -1,0 +1,206 @@
+[
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Kur'an-ı Kerim'in tanımını yapabileceksiniz.",
+      "Kur'an-ı Kerim'in indiriliş süreci ve özelliklerini açıklayabileceksiniz.",
+      "Kur'an-ı Kerim'in güzel isimlerini sayabileceksiniz.",
+      "Ayet kavramını, durakları ve ayetlerin çeşitlerini (Mekki-Medeni) açıklayabileceksiniz.",
+      "Sure kavramını, surelerin özelliklerini ve isimlerini örneklerle açıklayabileceksiniz.",
+      "Cüz kavramını ve Kur'an-ı Kerim'in cüzlere ayrılmasının önemini kavrayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 3.Kur’an-ı Kerim",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-dkab-unite-3.pdf",
+    "provider": "direct",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3.Kur’an-ı Kerim - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "Kur’an-ı Kerim’in İç Düzeni"
+      },
+      {
+        "number": 2,
+        "title": "Kur’an-ı Kerim’in Temel Özellikleri"
+      },
+      {
+        "number": 3,
+        "title": "Kur’an-ı Kerim’in Ana Konuları"
+      },
+      {
+        "number": 4,
+        "title": "Bir Sure Öğreniyorum: Kevser Suresi"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "content": "<ul><li>Furkan</li><li>Mekki ayet</li><li>Hafız</li><li>Medeni ayet</li><li>Kur'an</li><li>Hatim</li><li>Sure</li><li>Kelam</li><li>Ayet</li><li>Cüz</li>",
+    "title": "1. Kur’an-ı Kerim’in İç Düzeni — Anahtar Kavramlar"
+  },
+  {
+    "type": "content",
+    "content": "<ul><li>Hidayet</li><li>İlahi Kitap</li><li>Kıssa</li><li>Ahiret Hayatı</li><li>Sünnet</li><li>Peygamber</li><li>Kur’an-ı Kerim</li><li>Salih Amel</li><li>Akıl</li>",
+    "title": "2. Kur’an-ı Kerim’in Temel Özellikleri — Anahtar Kavramlar"
+  },
+  {
+    "type": "content",
+    "title": "2. Kur’an-ı Kerim’in Temel Özellikleri — Kur'an-ı Kerim: İnsanlığa Yol Gösterici",
+    "content": "<ul><ul><li>Kur'an-ı Kerim, ilk insandan son peygambere kadar gönderilen peygamberler aracılığıyla insanlara doğru yolu gösteren Yüce Allah'ın son ilahi kitabıdır.</li><li>Okunması, anlaşılması ve hayatın tüm alanlarında yaşanması için indirilmiş, insanlara rehberlik eden bir kılavuzdur.</li><li>Onu kendisine rehber edinen toplumlar, tüm insanlığa örnek teşkil eder.</li></ul></ul>"
+  },
+  {
+    "type": "content",
+    "title": "3. Kur’an-ı Kerim’in Ana Konuları — Anahtar Kavramlar",
+    "content": "<ul><li>Sure</li><li>Sosyal Hayat</li><li>Salih Amel</li><li>Kur’an-ı Kerim</li><li>Ahlak</li><li>Melek</li><li>Ahiret</li><li>İnanç (İtikat)</li><li>İbadet</li><li>Kıssa</li>"
+  },
+  {
+    "type": "content",
+    "title": "3. Kur’an-ı Kerim’in Ana Konuları — Kur'an-ı Kerim'in Rehberliği",
+    "content": "<ul><ul><li>Kur'an-ı Kerim, insanlara doğru yolu gösteren mesajlar içerir.</li><li>İnsanın bireysel ve toplumsal hayatında rehberlik eder.</li><li>İnsanın Allah'a (cc), yaşadığı topluma ve çevresine karşı görev ve sorumluluklarını bildirir.</li><li>İnanç, ibadet, ahlak, bireysel ve toplumsal hayatla ilgili düzenlemeler ve kıssalar gibi pek çok konuyu ele alır.</li></ul></ul>"
+  },
+  {
+    "title": "4. Bir Sure Öğreniyorum: Kevser Suresi — Anahtar Kavramlar",
+    "type": "content",
+    "content": "<ul><li>Kevser (Kelime)</li><li>Müşrik</li><li>Kevser Suresi</li><li>Ebter</li><li>Nahr Suresi</li><li>Kevser (Nehir)</li><li>Nesil</li>"
+  },
+  {
+    "content": "<ul>Kevser Suresi, Kur'an-ı Kerim'in en kısa suresidir ve üç ayetten oluşur. Adını ilk ayetinde geçen \"kevser\" kelimesinden alır. Kevser; bolluk, bereket, maddi ve manevi çokluk, neslin çoğalması, iyilik ve hayır gibi anlamlara gelir. Hz. Muhammed'in (sav) cennette müminlerle buluşacağı nehir veya havuz da kevser olarak adlandırılır. İkinci ayetinde kurbandan bahsedildiği için \"Nahr Suresi\" adıyla da anılır.</ul>",
+    "title": "4. Bir Sure Öğreniyorum: Kevser Suresi — Kevser Suresi'nin Tanımı ve Anlamı",
+    "type": "content"
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 3.Kur’an-ı Kerim – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Medeni ayet",
+        "definition": "Hz. Peygamber Medine'de iken inen ayetlere denir."
+      },
+      {
+        "term": "Furkan",
+        "definition": "Doğru ile yanlışı ayırt eden ismi."
+      },
+      {
+        "term": "Ayet",
+        "definition": "Kur'an surelerini oluşturan harf, kelime veya cümlelerden oluşurum. Küçük yuvarlak işaretlerle ayrılır."
+      },
+      {
+        "term": "Kur'an",
+        "definition": "Toplamak, okumak ve bir araya getirmek anlamlarına gelirim. Vahiy yoluyla gönderildim ve okunmam ibadettir."
+      },
+      {
+        "term": "Mekki ayet",
+        "definition": "Hz. Peygamber Mekke'de iken inen ayetlere denir."
+      },
+      {
+        "term": "Cüz",
+        "definition": "Kur'an'ın yirmi sayfadan oluşan bölümleri. Başlangıcında \"cüz gülleri\" bulunur."
+      },
+      {
+        "term": "Kelam",
+        "definition": "Yüce Allah'ın sözü olan ismi."
+      },
+      {
+        "term": "Sure",
+        "definition": "Ayetlerden oluşan Kur'an bölümlerinden biri. Besmele ile ayrılır. Fatiha ilk, Nas ise sonuncusudur."
+      },
+      {
+        "term": "Hafız",
+        "definition": "Kur'an'ı baştan sona ezberlemiş kişiye denir."
+      },
+      {
+        "term": "Hatim",
+        "definition": "Kur'an'ı baştan sona okumak."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "title": "Kontrol Sorusu",
+    "options": [
+      "622",
+      "610",
+      "571",
+      "632"
+    ],
+    "correctAnswer": "610",
+    "question": "Aşağıdakilerden hangisi Kur'an-ı Kerim'in indirilmeye başlandığı yılı doğru bir şekilde ifade eder?",
+    "type": "mcq"
+  },
+  {
+    "question": "Kur'an-ı Kerim'in iç düzeniyle ilgili temel kavramlardan biri aşağıdakilerden hangisi değildir?",
+    "title": "Kontrol Sorusu",
+    "correctAnswer": "Hadis",
+    "type": "mcq",
+    "options": [
+      "Sure",
+      "Hadis",
+      "Ayet",
+      "Cüz"
+    ]
+  },
+  {
+    "correctAnswer": "Anlatılan olaylara, peygamber veya canlı isimlerine göre",
+    "options": [
+      "Sadece ayet sayısına göre",
+      "Anlatılan olaylara, peygamber veya canlı isimlerine göre",
+      "Sadece içerdiği kelimelere göre",
+      "Sadece iniş yerine göre"
+    ],
+    "title": "Kontrol Sorusu",
+    "question": "Kur'an-ı Kerim'de yer alan 114 surenin isimleri neye göre belirlenir?",
+    "type": "mcq"
+  },
+  {
+    "options": [
+      "Furkan",
+      "Zikir",
+      "Kelam",
+      "Nur"
+    ],
+    "question": "\"Doğru ile yanlışı, iyi ile kötüyü ayırt eden\" anlamına gelen Kur'an ism-i şerifi hangisidir?",
+    "type": "mcq",
+    "correctAnswer": "Furkan",
+    "title": "Kontrol Sorusu"
+  },
+  {
+    "question": "Kur'an-ı Kerim'in en uzun suresi ve ayet sayısı aşağıdakilerden hangisinde doğru verilmiştir?",
+    "correctAnswer": "Bakara Suresi - 286 ayet",
+    "options": [
+      "Fatiha Suresi - 7 ayet",
+      "Bakara Suresi - 286 ayet",
+      "Kevser Suresi - 3 ayet",
+      "Nas Suresi - 6 ayet"
+    ],
+    "type": "mcq",
+    "title": "Kontrol Sorusu"
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Ünite Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kavram Avı Etkinliği",
+    "activityLabel": "Ünite Kavram Avı",
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "isPublished": true
+  }
+]

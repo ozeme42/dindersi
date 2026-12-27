@@ -1,0 +1,610 @@
+[
+  {
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "type": "hookQuestion",
+    "tag": "Merak & Düşünce Sorusu",
+    "thoughtStarter": "Bizleri en güzel şekilde yaratan ve sayısız nimet veren Allah'a (c.c.) teşekkür etmenin en güzel yolu sizce ne olabilir? Fikirlerinizi arkadaşlarınızla paylaşın.",
+    "question": "Birisi size her gün harika hediyeler verse ve sizi çok sevdiğini gösterse, ona teşekkür etmek için ne yaparsınız?",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Namaz ibadetinin anlamını ve İslam dinindeki önemini açıklayabileceksiniz.",
+      "Namazları farz, vacip ve nafile olarak doğru şekilde sınıflandırabileceksiniz.",
+      "Namaz ibadetinin Yüce Allah'a bir teşekkür ifadesi olduğunu kavrayabileceksiniz.",
+      "Namazın hazırlık ve kılınış şartlarını doğru şekilde sıralayabileceksiniz.",
+      "Abdest, gusül ve teyemmüm ibadetlerinin temel ilkelerini açıklayabileceksiniz.",
+      "Bir namazın rekât aşamalarını ve okunan duaların sırasını kavrayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 2.Namaz",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-dkab-unite-2.pdf",
+    "provider": "direct",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2.Namaz - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "Allah’ın Huzurunda Olmak: Namaz İbadeti"
+      },
+      {
+        "number": 2,
+        "title": "Namazın Kılınışı"
+      },
+      {
+        "number": 3,
+        "title": "Namaz İbadetinin İnsana Kazandırdıkları"
+      },
+      {
+        "number": 4,
+        "title": "Bir Dua Öğreniyorum: Tahiyyat Duası"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "title": "1. Allah’ın Huzurunda Olmak: Namaz İbadeti — Namaz İbadetinin Anlamı ve Önemi",
+    "type": "content",
+    "content": "<ul><li>Namaz, tekbirle başlayıp selamla biten ve belirli hareketlerden oluşan bedenî bir ibadettir.</li><li>İslam'ın beş temel esasından biri olup kelimeişehadetten sonra gelen en önemli ibadettir.</li><li>Ergenlik çağına gelmiş ve akıllı her Müslümana günde beş vakit namaz kılmak farzdır.</li><li>İnsan namaz kılarak kendisine verilen sayısız nimet için Yüce Allah'a teşekkür etmiş olur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "content": "<ul><li>Farz Namazlar: Yüce Allah'ın kılınmasını kesin olarak emrettiği beş vakit namaz, cuma ve cenaze namazıdır.</li><li>Vacip Namazlar: Farz kadar kesin olmamakla birlikte emredilen vitir ve bayram namazlarıdır.</li><li>Nafile (Sünnet) Namazlar: Peygamberimizin farz ve vacip dışında kıldığı teravih ve teheccüt gibi namazlardır.</li></ul>",
+    "isPublished": true,
+    "type": "content",
+    "title": "1. Allah’ın Huzurunda Olmak: Namaz İbadeti — Hükümlerine Göre Namaz Çeşitleri"
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 Hükümlerine Göre Namazlar Sınıflandırma Tablosu",
+    "tableTitle": "Namaz Çeşitleri, Hükümleri ve Örnekleri",
+    "categories": [
+      {
+        "color": "emerald",
+        "items": [
+          "Beş Vakit Namaz (Sabah, Öğle, İkindi, Akşam, Yatsı farzları)",
+          "Cuma Namazı (Haftada bir gün cemaatle kılınır)",
+          "Cenaze Namazı (Vefat eden Müslüman için kılınır)"
+        ],
+        "badge": "Kesin Dini Emir",
+        "name": "Farz Namazlar"
+      },
+      {
+        "color": "amber",
+        "name": "Vacip Namazlar",
+        "badge": "Kılınması Emredilen",
+        "items": [
+          "Vitir Namazı (Yatsı namazından sonra kılınır)",
+          "Ramazan Bayramı Namazı (Yılda bir defa kılınır)",
+          "Kurban Bayramı Namazı (Yılda bir defa kılınır)"
+        ]
+      },
+      {
+        "color": "indigo",
+        "badge": "Peygamberimizin Uygulaması",
+        "items": [
+          "Beş Vakit Namazın Sünnetleri (Farzların öncesi veya sonrası)",
+          "Teravih Namazı (Ramazan gecelerinde kılınır)",
+          "Teheccüt Namazı (Gece kılınan ibadet)"
+        ],
+        "name": "Nafile / Sünnet Namazlar"
+      }
+    ],
+    "description": "Namazlar dinimizdeki hüküm ve bağlayıcılık durumlarına göre 3 temel gruba ayrılır.",
+    "isPublished": true
+  },
+  {
+    "title": "2. Namazın Kılınışı — Namazın Hazırlık Şartları ve Temizlik",
+    "content": "<ul><li>Namaza başlamadan önce yapılması gereken altı hazırlık şartı vardır.</li><li>Maddi ve manevi temizlik için abdest alınır; su yoksa teyemmüm yapılır.</li><li>Namaz kılınacak elbisenin ve alanın temiz olması gerekir.</li><li>Örtünme kurallarına uyulmalı, vakit girince Kıble'ye dönüp niyet edilmelidir.</li></ul>",
+    "type": "content",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "content": "<ul><li>Namazın içinde yerine getirilmesi gereken altı temel kılınış şartı vardır.</li><li>Namaz 'Allahüekber' tekbiri ile başlar ve ayakta Kur'an okunur.</li><li>Rükûya eğilinir, ardından arka arkaya iki defa secdeye gidilir.</li><li>Son oturuşta dualar okunur ve selam verilerek namaz bitirilir.</li></ul>",
+    "title": "2. Namazın Kılınışı — Namazın Kılınış Şartları ve Yapılışı",
+    "isPublished": true
+  },
+  {
+    "tableTitle": "Namazın Farzları ve Cemaatle Kılınan Namazlar",
+    "categories": [
+      {
+        "items": [
+          "Hadesten Taharet (Abdest, gusül veya teyemmüm almak)",
+          "Necasetten Taharet (Beden, elbise ve namaz yerini temizlemek)",
+          "Setriavret (Vücudun örtülmesi gereken yerlerini örtmek)",
+          "İstikbal-i Kıble (Kıbleye yani Kâbe'ye dönmek)",
+          "Vakit (Kılınacak namazın vaktinin girmesi)",
+          "Niyet (Kılınacak namaza zihnen veya dillen karar vermek)"
+        ],
+        "color": "emerald",
+        "badge": "Namaza Başlamadan Önce",
+        "name": "Hazırlık Şartları (Dışındaki Farzlar)"
+      },
+      {
+        "badge": "Namaz Kılarken",
+        "color": "amber",
+        "items": [
+          "İftitah Tekbiri (Namaza 'Allahüekber' diyerek başlamak)",
+          "Kıyam (Namazda ayakta durmak)",
+          "Kıraat (Namazda Kur'an-ı Kerim okumak)",
+          "Rükû (Elleri dize koyup öne doğru eğilmek)",
+          "Secde (Alnı, burnu, el ve dizleri yere koyup kapanmak)",
+          "Ka'de-i Ahîre (Son oturuşta Tahiyyat okuyacak kadar oturmak)"
+        ],
+        "name": "Kılınış Şartları (İçindeki Farzlar)"
+      },
+      {
+        "color": "indigo",
+        "items": [
+          "Cuma Namazı (Haftada bir gün öğle vakti erkeklere farz olan namaz)",
+          "Bayram Namazı (Ramazan ve Kurban bayramlarında kılınan vacip namaz)",
+          "Cenaze Namazı (Vefat eden Müslüman için yapılan secdesiz dua namazı)",
+          "Teravih Namazı (Ramazan gecelerinde kılınan sünnet namaz)"
+        ],
+        "name": "Cemaatle Kılınan Namazlar",
+        "badge": "Birlikte İbadet"
+      }
+    ],
+    "isPublished": true,
+    "title": "📊 Namazın Şartları ve Kılınış Türleri Tablosu",
+    "type": "categoryTable",
+    "description": "Namazın geçerli olması için 6'sı hazırlık, 6'sı kılınış olmak üzere toplam 12 farz bulunur."
+  },
+  {
+    "title": "3. Namaz İbadetinin İnsana Kazandırdıkları — Namaz ve Kulluk Bilinci",
+    "isPublished": true,
+    "type": "content",
+    "content": "<ul><li>İnsan namaz sayesinde kendisini yaratan Yüce Allah’a şükreder.</li><li>Namaz, insanın rabbinin huzurunda olduğunu bilerek kulluk bilincini canlı tutmasını sağlar.</li><li>Günlük hayatın telaşı içinde varlık amacını unutan insanı, namaz bu amaç hakkında düşünmeye sevk eder.</li></ul>"
+  },
+  {
+    "type": "content",
+    "title": "3. Namaz İbadetinin İnsana Kazandırdıkları — Namazın Bireysel Faydaları ve Temizlik",
+    "isPublished": true,
+    "content": "<ul><li>Namaz kılmak insana sevap kazandırır ve Allah katındaki kıymetini artırır.</li><li>Namazdan önce alınan abdest, insana düzenli bir maddi temizlik alışkanlığı kazandırır.</li><li>Beş vakit namaz insanı disiplinli olmaya, zamanı iyi kullanmaya ve düzenli yaşamaya alıştırır.</li></ul>"
+  },
+  {
+    "tableTitle": "Namazın Bireysel ve Toplumsal Faydaları",
+    "categories": [
+      {
+        "color": "emerald",
+        "badge": "Kişisel Gelişim ve Maneviyat",
+        "name": "Bireysel Faydaları",
+        "items": [
+          "Yüce Allah'a şükretme ve O'na yakınlaşma imkânı sunar.",
+          "Günlük hayatın koşturmacasında varoluş amacını hatırlatır.",
+          "Abdest sayesinde maddi, ibadet sayesinde manevi temizlik sağlar.",
+          "Disiplinli olmayı, zamanı iyi kullanmayı ve düzenli yaşamayı öğretir."
+        ]
+      },
+      {
+        "color": "amber",
+        "badge": "Birlik ve Dayanışma",
+        "name": "Toplumsal Faydaları",
+        "items": [
+          "Cemaatle kılınan namazlar insanları camilerde bir araya getirir.",
+          "Aynı safta omuz omuza durarak ırk, renk ve statü farkını ortadan kaldırır.",
+          "Müslümanlar arasında kardeşlik bilincini, yardımlaşmayı ve dayanışmayı artırır.",
+          "Zor günlerde acıların paylaşılmasını ve sorunlara ortak çözüm üretilmesini sağlar."
+        ]
+      },
+      {
+        "badge": "Güzel Ahlak",
+        "color": "indigo",
+        "name": "Ahlaki ve Ruhsal Faydaları",
+        "items": [
+          "İnsanı hayâsızlıktan ve kötülükten alıkoyar.",
+          "Hayatın zorlukları karşısında insana dayanma gücü ve sabır verir.",
+          "Kulluk bilincini canlı tutarak sürekli iyilik yapmaya teşvik eder.",
+          "İnsana iç huzuru ve güvende hissetme duygusu kazandırır."
+        ]
+      }
+    ],
+    "description": "Namaz ibadeti, insanın hem kendi iç dünyasını güzelleştirir hem de toplumda birlik ve beraberliği sağlar.",
+    "isPublished": true,
+    "title": "📊 Namaz İbadetinin Kazandırdıkları Sınıflandırma Tablosu",
+    "type": "categoryTable"
+  },
+  {
+    "title": "4. Bir Dua Öğreniyorum: Tahiyyat Duası — Tahiyyat Duası Nedir ve Ne Anlama Gelir?",
+    "content": "<ul><li>Tahiyyat kelimesi selam, ikram, ihsan, hürmet ve ibadet anlamlarına gelir.</li><li>Namazlarda oturduğumuz zaman (kaide) okunan özel bir duadır.</li><li>Hz. Peygamber bu duayı Kur'an'dan bir sure öğretir gibi ashabına öğretmiştir.</li></ul>",
+    "type": "content",
+    "isPublished": true
+  },
+  {
+    "content": "<ul><li>Duada Hz. Peygamber ile Yüce Allah arasındaki miraç gecesindeki konuşma yer alır.</li><li>Müslümanlar bu sayede her gün beş vakit namazda selamlaşmanın önemini hatırlar.</li><li>Duanın sonunda yerde ve gökte bulunan bütün varlıklar selamlanmış olur.</li></ul>",
+    "type": "content",
+    "title": "4. Bir Dua Öğreniyorum: Tahiyyat Duası — Tahiyyat Duasının İçeriği ve Önemi",
+    "isPublished": true
+  },
+  {
+    "tableTitle": "Tahiyyat Duasının Unsurları ve Anlamları",
+    "categories": [
+      {
+        "badge": "Peygamberimiz ve Allah",
+        "name": "Duada Geçen Hitaplar",
+        "color": "emerald",
+        "items": [
+          "Yüce Allah ile Hz. Muhammed (sav) arasındaki konuşmayı içerir.",
+          "Ey Peygamber! Allah'ın rahmeti ve selamı senin üzerine olsun denilir.",
+          "Allah'a en güzel övgüler ve selamlar sunulur."
+        ]
+      },
+      {
+        "color": "amber",
+        "items": [
+          "Selam bize ve Allah'ın salih kullarına olsun denir.",
+          "Yerde ve gökte bulunan bütün varlıklar selamlanmış olur.",
+          "Müslümanlar namazda kardeşlik ve barış mesajı verir."
+        ],
+        "name": "Genel Selamlama",
+        "badge": "Bütün Varlıklar"
+      },
+      {
+        "badge": "Kelimeişehadet",
+        "color": "indigo",
+        "items": [
+          "İslam'ın temel esası olan kelimeişehadet ile biter.",
+          "Allah'tan başka ilah olmadığını kabul edilir.",
+          "Hz. Muhammed'in Allah'ın kulu ve elçisi olduğu tasdik edilir."
+        ],
+        "name": "İnanç İfadesi"
+      }
+    ],
+    "isPublished": true,
+    "title": "📊 Tahiyyat Duası Konu Analiz Tablosu",
+    "description": "Tahiyyat duası; selam, kelimeişehadet ve peygamberimize hitap gibi temel bölümlerden oluşur.",
+    "type": "categoryTable"
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 2.Namaz – Kavram Kartları",
+    "cards": [
+      {
+        "term": "İbadet",
+        "definition": "Allah'ın hoşnutluğunu kazandıran her türlü davranıştır."
+      },
+      {
+        "term": "Teravih Namazı",
+        "definition": "Ramazanda yatsı ile vitir arası kılınır."
+      },
+      {
+        "term": "Cuma Namazı",
+        "definition": "Haftada bir cemaatle kılınan farz ibadettir."
+      },
+      {
+        "term": "Vitir Namazı",
+        "definition": "Yatsı sonrası kılınan vacip ibadettir."
+      },
+      {
+        "term": "Cenaze Namazı",
+        "definition": "Vefat eden Müslüman için kılınan farz ibadettir."
+      },
+      {
+        "term": "Bayram Namazı",
+        "definition": "Ramazan ve Kurban bayramlarında kılınan vacip ibadettir."
+      },
+      {
+        "term": "Farz",
+        "definition": "Yüce Allah'ın kesin olarak emrettiği eylemdir."
+      },
+      {
+        "term": "Nafile",
+        "definition": "Peygamberimizin farz veya vacip dışı kıldığı ibadetlerdir."
+      },
+      {
+        "term": "Vacip",
+        "definition": "Kesin emir olmasa da yapılması istenen ibadettir."
+      },
+      {
+        "term": "Namaz",
+        "definition": "Tekbirle başlayıp selamla biten bedenî bir ibadettir."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "trueFalseList",
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "questions": [
+      {
+        "isTrue": true,
+        "statement": "Namaz ibadeti kelimeişehadetten sonra İslam’ın en önemli esasıdır."
+      },
+      {
+        "statement": "Teravih namazı vacip namazlar arasında yer alır.",
+        "isTrue": false
+      },
+      {
+        "isTrue": true,
+        "statement": "Ergenlik çağına gelmiş ve akıl sağlığı yerinde olan her Müslüman’a günde beş vakit namaz kılmak farzdır."
+      },
+      {
+        "statement": "Kadınlar cuma namazından farz olarak sorumludur.",
+        "isTrue": false
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "questions": [
+      {
+        "isTrue": true,
+        "statement": "Cemaatle kılınan namaz, tek başına kılınan namazdan yirmi yedi kat daha faziletlidir.",
+        "explanation": "Cemaatle kılınan namazın sevabı, bireysel kılınan namaza kıyasla yirmi yedi kat daha fazladır."
+      },
+      {
+        "isTrue": false,
+        "explanation": "Cuma, bayram ve cenaze namazları cemaatle kılınması gereken toplumsal ibadetlerdir; tek başına kılınmazlar.",
+        "statement": "Cuma ve bayram namazları kişisel ibadetler olduğu için evde tek başına da kılınabilir."
+      },
+      {
+        "statement": "Namaz ibadeti Müslümanlar tarafından durumlarına göre hem tek başına hem de cemaatle kılınabilir.",
+        "isTrue": true,
+        "explanation": "İslam'da namazlar bireysel olarak eda edilebileceği gibi cemaat halinde de kılınabilir."
+      },
+      {
+        "explanation": "Cemaatle ibadet etmek bireysel sevabın yanında Müslümanlar arasındaki toplumsal dayanışmayı ve kardeşliği de pekiştirir.",
+        "statement": "Cemaatle ibadet etmenin yalnızca bireysel sevabı artırma amacı vardır, toplumsal kardeşliğe bir katkısı bulunmaz.",
+        "isTrue": false
+      },
+      {
+        "statement": "Cenaze namazı, Müslümanların bir arada cemaatle yerine getirdiği önemli ibadetlerden biridir.",
+        "isTrue": true,
+        "explanation": "Cenaze namazı, cuma ve bayram namazları gibi cemaatle kılınan önemli toplumsal ibadetler arasında yer alır."
+      }
+    ],
+    "title": "Doğru/Yanlış Alıştırması",
+    "type": "trueFalseList"
+  },
+  {
+    "type": "clozeParagraph",
+    "paragraphWithBlanks": "Namaz, 'Allahüekber' denilerek alınan [1] ile başlar. Ayakta Kur'an okunup rükûya eğilindikten sonra peş peşe iki defa [2] yapılır. İbadetin sonunda ise dualar okunur ve iki yana [3] verilerek namaz tamamlanır.",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "tekbir",
+        "hint": "Namaza başlarken 'Allahüekber' diyerek yerine getirilen başlangıç şartı."
+      },
+      {
+        "targetWord": "secde",
+        "hint": "Rükûdan sonra alnın, burnun ve ellerin yere koyulmasıyla yapılan duruş.",
+        "id": "2"
+      },
+      {
+        "id": "3",
+        "targetWord": "selam",
+        "hint": "Namazı bitirirken sağa ve sola dönülerek yapılan eylem."
+      }
+    ],
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "distractors": [
+      "abdest",
+      "ezan"
+    ]
+  },
+  {
+    "paragraphWithBlanks": "Namaz kılmak kişiye [1] kazandırarak Allah katındaki değerini artırır. Namaz öncesinde alınan abdest, düzenli bir [2] alışkanlığı sağlar. Gün içinde kılınan beş vakit namaz ise insanı [3] olmaya ve zamanı iyi kullanmaya alıştırır.",
+    "type": "clozeParagraph",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "sevap",
+        "hint": "İbadet ve hayırlı ameller karşılığında Allah tarafından verilen mükafat."
+      },
+      {
+        "id": "2",
+        "targetWord": "maddi temizlik",
+        "hint": "Bedenin, giysilerin ve bulunulan ortamın kirlerden arındırılması."
+      },
+      {
+        "id": "3",
+        "hint": "Kurallara bağlı, düzenli ve planlı hareket eden kişi durumu.",
+        "targetWord": "disiplinli"
+      }
+    ],
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "distractors": [
+      "manevi temizlik",
+      "cemaat"
+    ],
+    "description": "Boşluklara uygun kavramları yerleştiriniz:"
+  },
+  {
+    "title": "❓ Kontrol Sorusu 1",
+    "isPublished": true,
+    "question": "Sözlükte 'yalvarmak, dua, rahmet, yardım' anlamına gelen ve dinî bir terim olarak tekbirle başlayıp selamla biten ibadet hangisidir?",
+    "correctAnswer": "Namaz",
+    "type": "mcq",
+    "options": [
+      "Oruç",
+      "Namaz",
+      "Zekât",
+      "Hac"
+    ]
+  },
+  {
+    "question": "Aşağıdakilerden hangisi vacip namazlara örnek olarak gösterilebilir?",
+    "isPublished": true,
+    "correctAnswer": "Vitir namazı",
+    "title": "❓ Kontrol Sorusu 2",
+    "type": "mcq",
+    "options": [
+      "Sabah namazı",
+      "Cuma namazı",
+      "Vitir namazı",
+      "Teheccüt namazı"
+    ]
+  },
+  {
+    "correctAnswer": "Nafile namaz",
+    "options": [
+      "Nafile namaz",
+      "Farz namaz",
+      "Cenaze namazı",
+      "Cuma namazı"
+    ],
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 3",
+    "question": "Hz. Peygamber’in farz veya vacip olanlar dışında kıldığı ve sünnet namaz olarak da bilinen namaz türü hangisidir?",
+    "type": "mcq"
+  },
+  {
+    "isPublished": true,
+    "type": "mcq",
+    "question": "Namazın farzlarından kaç tanesi namaza hazırlanırken yerine getirilmelidir?",
+    "title": "❓ Kontrol Sorusu 1",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "correctAnswer": "6"
+  },
+  {
+    "question": "Aşağıdakilerden hangisi namazın hazırlık şartlarından (dışındaki farzlardan) biridir?",
+    "type": "mcq",
+    "options": [
+      "Rükû",
+      "Kıyam",
+      "İstikbal-i kıble",
+      "Secde"
+    ],
+    "correctAnswer": "İstikbal-i kıble",
+    "title": "❓ Kontrol Sorusu 2",
+    "isPublished": true
+  },
+  {
+    "title": "🎮 İnteraktif Oyun",
+    "type": "miniGame",
+    "questions": [
+      {
+        "correctAnswerIndex": 2,
+        "id": "gen-q-1795334165853-1",
+        "question": "Ergenlik çağına gelmiş ve akıllı her Müslümana günde kaç vakit namaz kılmak farzdır?",
+        "options": [
+          "Üç vakit",
+          "Dört vakit",
+          "Beş vakit",
+          "Altı vakit"
+        ]
+      },
+      {
+        "question": "İslam'ın beş temel esasından biri olan namaz ibadeti nasıl başlar ve nasıl biter?",
+        "id": "gen-q-1795334165855-2",
+        "options": [
+          "Tekbirle başlayıp selamla biter",
+          "Besmele ile başlayıp dua ile biter",
+          "Ezanla başlayıp tekbirle biter",
+          "Fatiha ile başlayıp secde ile biter"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "question": "İnsan namaz kılarak aşağıdakilerden hangisini gerçekleştirmiş olur?",
+        "id": "gen-q-1795334165855-3",
+        "options": [
+          "Toplumdaki diğer insanlara örnek olduğunu kanıtlamış olur",
+          "Kendisine verilen sayısız nimet için Yüce Allah'a teşekkür etmiş olur",
+          "Bütün dinî sorumluluklarını tek seferde yerine getirmiş olur",
+          "Sadece geçmiş kaza borçlarını ödemiş olur"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-1795334165855-4",
+        "correctAnswerIndex": 2,
+        "options": [
+          "zekâttan",
+          "oruçtan",
+          "kelimeişehadetten",
+          "hacdan"
+        ],
+        "question": "\"Namaz ibadeti, İslam'ın beş temel esasından biri olup ___ sonra gelen en önemli ibadettir.\" cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?"
+      },
+      {
+        "question": "\"Namaz; tekbirle başlayıp selamla biten ve belirli hareketlerden oluşan ___ bir ibadettir.\" cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "correctAnswerIndex": 0,
+        "options": [
+          "bedenî",
+          "malî",
+          "zihnî",
+          "hem bedenî hem malî"
+        ],
+        "id": "gen-q-1795334165855-5"
+      }
+    ],
+    "gameTemplate": "penalti",
+    "timeLimit": 30
+  },
+  {
+    "questions": [
+      {
+        "id": "gen-q-1794861062611-1",
+        "options": [
+          "Farz Namazlar",
+          "Vacip Namazlar",
+          "Nafile (Sünnet) Namazlar",
+          "Teheccüt Namazları"
+        ],
+        "question": "Yüce Allah'ın kılınmasını kesin olarak emrettiği beş vakit namaz, cuma ve cenaze namazı aşağıdakilerden hangisidir?",
+        "correctAnswerIndex": 0
+      },
+      {
+        "options": [
+          "Nafile Namazlar",
+          "Vacip Namazlar",
+          "Farz Namazlar",
+          "Cenaze Namazları"
+        ],
+        "correctAnswerIndex": 1,
+        "question": "Farz kadar kesin olmamakla birlikte emredilen vitir ve bayram namazları hangi tür namazlardır?",
+        "id": "gen-q-1794861062611-2"
+      },
+      {
+        "question": "Peygamberimizin farz ve vacip dışında kıldığı teravih ve teheccüt gibi namazlar nasıl adlandırılır?",
+        "id": "gen-q-1794861062611-3",
+        "options": [
+          "Farz Namazlar",
+          "Vacip Namazlar",
+          "Cuma Namazları",
+          "Nafile (Sünnet) Namazlar"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ],
+    "title": "🎮 İnteraktif Oyun",
+    "gameTemplate": "kutuyu-ac",
+    "type": "miniGame",
+    "timeLimit": 30
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Ünite Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kavram Avı Etkinliği",
+    "activityLabel": "Ünite Kavram Avı",
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "isPublished": true
+  }
+]

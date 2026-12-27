@@ -1,0 +1,229 @@
+[
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Doğru sözlü olmanın tanımını yapabileceksiniz.",
+      "Doğru sözlü olmanın bireysel ve toplumsal önemini kendi yaşantınızdan ve çevrenizden hareketle gözden geçirebileceksiniz.",
+      "Doğru sözlü olmanın bireysel ve toplumsal önemine dair çıkarımlarda bulunabileceksiniz.",
+      "Kur'an-ı Kerim ve Hz. Peygamber'in hadisleri ışığında doğruluğun İslam'daki yerini ve önemini açıklayabileceksiniz.",
+      "Yalan söylemenin bireysel ve toplumsal zararlarını analiz edebileceksiniz.",
+      "Hz. Şuayb kıssasından hareketle dürüst bir insanda bulunması gereken özellikleri listeleyebileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3️⃣ Ahlaki Davranışlar - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "Doğru Sözlü Olmak"
+      },
+      {
+        "number": 2,
+        "title": "Merhametli Olmak"
+      },
+      {
+        "number": 3,
+        "title": "Adap ve Nezaket Kurallarına Uymak"
+      },
+      {
+        "number": 4,
+        "title": "Vatanımızı Sevmek"
+      },
+      {
+        "number": 5,
+        "title": "Bir Dua Öğreniyorum: Kunut Duaları"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1.Doğru Sözlü Olmak — Anahtar Kavramlar",
+    "content": "<ul><li>El-Emin</li><li>Hz. Şuayb</li><li>Doğruluk</li><li>Ahlak</li><li>Dürüstlük</li><li>Cennet</li><li>Yalan</li><li>Adalet</li><li>Güven</li>"
+  },
+  {
+    "type": "content",
+    "content": "<ul><ul><li>Ahlak, insanın iyi ya da kötü nitelendirilmesine yol açan manevi özelliklerin ve iradeli davranışların bütünüdür.</li><li>Birey ve toplumun huzuru ahlaki davranışlara bağlıdır.</li><li>Doğruluk; söz, davranış ve niyet bakımından dürüst ve iyilikten yana olmaktır.</li><li>Güven, adalet ve samimiyet gibi erdemleri kapsar ve bireyin güven kazanmasını sağlar.</li></ul></ul>",
+    "title": "1.Doğru Sözlü Olmak — Doğruluğun Tanımı ve Önemi"
+  },
+  {
+    "title": "2.Merhametli Olmak — Anahtar Kavramlar",
+    "content": "<ul><li>Rahman</li><li>Rahîm</li><li>Merhamet</li><li>Vicdan</li><li>Şefkat</li><li>Empati</li>",
+    "type": "content"
+  },
+  {
+    "content": "<ul>Merhamet; şefkat gösterme, acıma, yumuşak huylu olma, affetme ve bağışlama olarak tanımlanır.Yaratılanlara şefkatle yaklaşmak ancak onları sevmekle mümkündür.Merhametle ilişkili temel kavramlar sevgidir, şefkattir ve vicdandır.Tüm canlıların acıları karşısında duyarlı davranmak vicdani bir sorumluluktur.</ul>",
+    "type": "content",
+    "title": "2.Merhametli Olmak — Merhametin Tanımı ve İlişkili Kavramlar"
+  },
+  {
+    "title": "3.Adap ve Nezaket Kurallarına Uymak — Anahtar Kavramlar",
+    "type": "content",
+    "content": "<ul><li>İletişim</li><li>Nezaket</li><li>Adap</li><li>İsraf</li><li>Selam</li>"
+  },
+  {
+    "type": "content",
+    "title": "3.Adap ve Nezaket Kurallarına Uymak — Adap ve Nezaket Nedir?",
+    "content": "<ul><ul><li>Nezaket, insanı yormayan ve çevresindekileri mutlu eden ince davranışlar bütünüdür.</li><li>Adap, bir toplumda örf, âdet ve kural haline gelmiş iyi ve güzel davranışlar anlamına gelir.</li><li>Toplumsal yaşamın düzen içinde devam edebilmesi için adap ve nezaket kurallarına ihtiyaç duyulur.</li><li>Bu kurallara uymak, insanlara saygı duymanın bir gereğidir ve toplumda sevgi, saygı, birlik ve huzuru pekiştirir.</li></ul></ul>"
+  },
+  {
+    "type": "content",
+    "title": "4.Vatanımızı Sevmek — Anahtar Kavramlar",
+    "content": "<ul><li>Vatan</li><li>Gazi</li><li>Millet</li><li>Şehit</li>"
+  },
+  {
+    "type": "content",
+    "title": "4.Vatanımızı Sevmek — Vatan ve Millet Tanımı",
+    "content": "<ul>Vatan, belli bir topluluğun ve milletin hâkim güç olarak yaşadığı, sınırları belli toprak parçasıdır. Millet ise aynı topraklar üzerinde yaşayan, aralarında din, dil, tarih, ülkü, gelenek ve görenek birliği olan insan topluluğudur. Vatan, milleti geçmişiyle birleştirir ve geleceğe bağlar, ortak değerlerin paylaşıldığı bir yerdir.</ul>"
+  },
+  {
+    "type": "content",
+    "title": "5.Bir Dua Öğreniyorum: Kunut Duaları — Anahtar Kavramlar",
+    "content": "<ul><li>Kunut</li><li>İtaat</li><li>Secde</li><li>Sığınmak</li><li>Yatsı</li><li>Bağışlanma</li><li>Vitir</li><li>Dua</li>"
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 3️⃣ Ahlaki Davranışlar – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Adalet",
+        "definition": "Herkese eşit ve dürüst davranmaktır."
+      },
+      {
+        "term": "Yalan",
+        "definition": "Sosyal barışı bozan kötü bir davranıştır."
+      },
+      {
+        "term": "Dürüstlük",
+        "definition": "Samimiyet ve iyilikle hareket etmektir."
+      },
+      {
+        "term": "Doğruluk",
+        "definition": "Söz, niyet ve eylemde dürüst ve iyilikten yana olmaktır."
+      },
+      {
+        "term": "Cennet",
+        "definition": "İyiliklerin karşılığının alındığı ödüldür."
+      },
+      {
+        "term": "Ahlak",
+        "definition": "İnsanın manevi nitelikleri ve iradeli davranışlar bütünü nedir?"
+      },
+      {
+        "term": "Hz. Şuayb",
+        "definition": "Medyen halkına gönderilen peygamber."
+      },
+      {
+        "term": "Güven",
+        "definition": "Dostlukların temelini oluşturan duygudur."
+      },
+      {
+        "term": "Rahîm",
+        "definition": "Allah'ın ahirette sadece inananlara rahmetini ifade eden ismidir."
+      },
+      {
+        "term": "Vicdan",
+        "definition": "Doğru ile yanlışı ayıran iç sesimizdir."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "title": "Kontrol Sorusu",
+    "question": "Endonezyalıların İslam ile erken tanışmasının temel sebebi ne olarak anlatılmaktadır?",
+    "options": [
+      "Savaşlar ve fetihler",
+      "Müslüman bir tüccarın dürüstlüğü",
+      "Ticari anlaşmalar",
+      "Misyonerlik faaliyetleri"
+    ],
+    "correctAnswer": "Müslüman bir tüccarın dürüstlüğü",
+    "type": "mcq"
+  },
+  {
+    "title": "Kontrol Sorusu",
+    "options": [
+      "Sadece kişinin dış görünüşü",
+      "Toplumun ekonomik yapısı",
+      "Hükümetin belirlediği kurallar",
+      "İnsanın iyi veya kötü vasıflandırılmasına yol açan manevi nitelikleri ve iradeli davranışları"
+    ],
+    "question": "Ahlak kavramı aşağıdakilerden hangisini ifade eder?",
+    "content": {
+      "title": "",
+      "categories": [],
+      "text": "",
+      "definition": "",
+      "items": [],
+      "term": ""
+    },
+    "type": "mcq",
+    "correctAnswer": "İnsanın iyi veya kötü vasıflandırılmasına yol açan manevi nitelikleri ve iradeli davranışları"
+  },
+  {
+    "title": "Kontrol Sorusu",
+    "question": "Doğruluk kavramı insan ilişkilerinde hangi erdemleri kapsar?",
+    "type": "mcq",
+    "options": [
+      "Zenginlik, güç ve ün",
+      "Güven, adalet ve samimiyet",
+      "Rekabet, çekişme ve üstünlük",
+      "Merak, endişe ve korku"
+    ],
+    "correctAnswer": "Güven, adalet ve samimiyet"
+  },
+  {
+    "type": "mcq",
+    "title": "Kontrol Sorusu",
+    "question": "Doğruluktan uzaklaşmak bireysel ve toplumsal olarak hangi sorunlara yol açar?",
+    "options": [
+      "Toplumda birlik ve beraberlik",
+      "Kişinin yalancılıkla anılması ve sosyal barışın bozulması",
+      "Zenginlik ve refah artışı",
+      "Bilimsel gelişmelerin hızlanması"
+    ],
+    "content": {
+      "categories": [],
+      "items": [],
+      "title": "",
+      "text": "",
+      "definition": "",
+      "term": ""
+    },
+    "correctAnswer": "Kişinin yalancılıkla anılması ve sosyal barışın bozulması"
+  },
+  {
+    "question": "Hz. Peygamber, peygamber olmadan önce dürüstlüğü sebebiyle hangi lakapla anılmıştır?",
+    "correctAnswer": "el-Emin",
+    "title": "Kontrol Sorusu",
+    "options": [
+      "el-Alim",
+      "el-Hakim",
+      "el-Emin",
+      "el-Kerim"
+    ],
+    "type": "mcq"
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Ünite Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kavram Avı Etkinliği",
+    "activityLabel": "Ünite Kavram Avı",
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "isPublished": true
+  }
+]

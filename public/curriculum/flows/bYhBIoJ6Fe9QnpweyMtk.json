@@ -1,0 +1,105 @@
+[
+  {
+    "type": "topicOutline",
+    "title": "5️⃣ Kültürümüzdeki Dinî Motifler - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "Geleneğimizde Dinin İzleri"
+      },
+      {
+        "number": 2,
+        "title": "Edebiyatımızda Dinin İzleri"
+      },
+      {
+        "number": 3,
+        "title": "Musikimizde Dinin İzleri"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1.Geleneğimizde Dinin İzleri",
+    "content": "<ul><li>GELENEĞİMİZDE DİNİN İZLERİ Konuya Başlarken 1.</li><li>Bir toplumu oluşturan bireylerin huzur içinde yaşayabilmesinde bazı örf ve âdetler önemli rol oynar.</li><li>İnsanlar sosyal ilişkilerini düzenlerken örf ve âdetlerden faydalanır.</li><li>Dolayısıyla bunları bilmek ve uygulamak toplumsal bir görevdir.</li><li>Hu hu dedim bir Allah Sen uykular ver Allah Yavrum büyür inşallah Herkes der maşallah Sen uykular ver Allah Uyusun da büyüsün maşallah Tıpış tıpış yürüsün inşallah Din, insan hayatına yön veren temel unsurlardan biridir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "2.Edebiyatımızda Dinin İzleri",
+    "content": "<ul><li>EDEBİYATIMIZDA DİNİN İZLERİ Konuya Başlarken Aşağıda İstiklal Marşımızın üç kıtası verilmiştir.</li><li>Bu kıtalarda yer alan dinî ögeleri öğretmeninizin rehberliğinde belirleyerek tahtaya listeleyiniz.</li><li>(...) Çatma, kurban olayım, çehreni ey nazlı hilâl!</li><li>Cânı, cânânı, bütün varımı alsın da Huda, Etmesin tek vatanımdan beni dünyada cüda.</li><li>Ruhumun senden İlâhî, şudur ancak emeli: Değmesin mabedimin göğsüne nâmahrem eli.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "3.Musikimizde Dinin İzleri",
+    "content": "<ul><li>• Karekodla verilen “Ezan” videosunu izleyiniz.</li><li>• Günlük hayatta ezanı duyduğunuzda neler hissettiğinizi arkadaşlarınızla paylaşınız.</li><li>• Kültürümüzde, ezan sesi duyulduğunda neler yapıldığını anlatınız.</li><li>Musiki ya da günümüzdeki ismiyle müzik, kulağa hoş gelen sesler dizinidir.23 Geçmişten bugüne insanlar duygu ve düşüncelerini belli bir uyum içinde müzik ile ifade etmişlerdir.</li><li>Yazılan ve notalara dökülen eserler toplumun ortak duygularını harekete geçirir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 5️⃣ Kültürümüzdeki Dinî Motifler – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Mevlit",
+        "definition": "Doğum, ölüm gibi özel günlerde okutulan dua programı nedir?"
+      },
+      {
+        "term": "Mahya",
+        "definition": "Ramazan ayında minareler arasına asılan ışıklı yazılar nedir?"
+      },
+      {
+        "term": "Ehlibeyt",
+        "definition": "Hz. Peygamber’in aile fertlerine verilen isim nedir?"
+      },
+      {
+        "term": "Gelenek",
+        "definition": "Toplumun benimsediği, yazılı olmayan kurallara ne denir?"
+      },
+      {
+        "term": "Taziye",
+        "definition": "Vefat eden yakınlarına başsağlığı dilemeye ne ad verilir?"
+      },
+      {
+        "term": "Sadaka taşı",
+        "definition": "Alan ve verenin bilinmediği yardımlaşma alanı nedir?"
+      },
+      {
+        "term": "Vakıf",
+        "definition": "Allah rızası için toplum yararına ayrılan mal varlığına ne denir?"
+      },
+      {
+        "term": "Zimem defteri",
+        "definition": "Borçluların hesaplarının kapatıldığı deftere ne denir?"
+      },
+      {
+        "term": "Aşure",
+        "definition": "Muharrem ayında yapılan özel tatlıya ne denir?"
+      },
+      {
+        "term": "Diş kirası",
+        "definition": "İftar davetlerinde misafirlere verilen hediye nedir?"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Ünite Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kavram Avı Etkinliği",
+    "activityLabel": "Ünite Kavram Avı",
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
+    "isPublished": true
+  }
+]

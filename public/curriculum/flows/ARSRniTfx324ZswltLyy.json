@@ -1,15 +1,118 @@
 [
   {
     "type": "htmlSlide",
-    "htmlContent": "<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%;\n padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;\n border-radius: 8px; will-change: transform;\">\n  <iframe loading=\"lazy\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;\"\n    src=\"https://www.canva.com/design/DAG9q401mBA/rjWZozTTaxuBq4xd_ptkbw/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe>\n</div>\n<a href=\"https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAG9q401mBA&#x2F;rjWZozTTaxuBq4xd_ptkbw&#x2F;view?utm_content=DAG9q401mBA&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link\" target=\"_blank\" rel=\"noopener\">Adanmışlık_Portresi_Manevi_Yol_Haritası.pdf (Sunum)</a> - mahmut ozgurdere",
+    "title": "İnteraktif Sunum",
     "content": {
-      "title": "",
       "text": "",
-      "categories": [],
-      "definition": "",
       "term": "",
+      "definition": "",
+      "title": "",
+      "categories": [],
       "items": []
     },
-    "title": "İnteraktif Sunum"
+    "htmlContent": "<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%;\n padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;\n border-radius: 8px; will-change: transform;\">\n  <iframe loading=\"lazy\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;\"\n    src=\"https://www.canva.com/design/DAG9q401mBA/rjWZozTTaxuBq4xd_ptkbw/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe>\n</div>\n<a href=\"https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAG9q401mBA&#x2F;rjWZozTTaxuBq4xd_ptkbw&#x2F;view?utm_content=DAG9q401mBA&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link\" target=\"_blank\" rel=\"noopener\">Adanmışlık_Portresi_Manevi_Yol_Haritası.pdf (Sunum)</a> - mahmut ozgurdere"
+  },
+  {
+    "type": "topicOutline",
+    "title": "3. Ünite: Rehberim Peygamberim - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "Peygamberimizin Allah'a Bağlılığı"
+      },
+      {
+        "number": 2,
+        "title": "Peygamberimizin Hayatında Namaz"
+      },
+      {
+        "number": 3,
+        "title": "Peygamberimizin Hayatında Şükür"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Peygamberimizin Allah'a Bağlılığı",
+    "content": "<ul><li>Peygamberimizin Allah’a Bağlılığı Konuya Başlarken Sevgili Peygamberimiz, Allah’a (cc) olan bağlılığını hayatının her alanında göstermeye çalışmıştır.</li><li>Her şeyin Rabbi ve hükümdarı, tüm kâinatın İlahı olan Allah’ım!</li><li>Yüce Allah; varlığı ve birliğinden kullarını haberdar etmek, insanlara doğru yolu göstermek, onların dünya ve ahiret mutluluğunu sağlama gibi sebeplerle peygamberler göndermiştir.</li><li>Hz. Muhammed (sav) bu peygamberlerin sonuncusudur.</li><li>Yüce Allah son kutsal kitap Kur’an-ı Kerim’i Hz. Muhammed’e (sav) göndermiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "2. Peygamberimizin Hayatında Namaz",
+    "content": "<ul><li>Peygamberimizin Hayatında Namaz Konuya Başlarken Peygamber Efendimiz şöyle buyurmuştur: “Cennetin anahtarı namazdır.”8 (Görsel 3.5) 1.</li><li>Zor ve sıkıntılı zamanlarında namaz vaktini gözlerdi.</li><li>Vakit gelince de müezzini Hz. Bilal’e şöyle buyururdu: “Kalk ey Bilal!</li><li>Ezan okuyup da namaz kılmamızı sağlayarak bizi rahatlat!”9 Her insanın maddi ve manevi ihtiyaçları vardır.</li><li>Nefes almak, beslenmek, uyumak, giyinmek ve barınmak insanın maddi ihtiyaçlarından bazılarıdır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "3. Peygamberimizin Hayatında Şükür",
+    "content": "<ul><li>Peygamberimizin Hayatında Şükür Konuya Başlarken Elif’in ailesi, onu küçüklüğünden beri başkalarıyla kıyaslardı.</li><li>Zamanla Elif de kendini sürekli başkalarıyla karşılaştırmaya başladı.</li><li>Sosyal medyada arkadaşlarının hayatlarına baktıkça onların daha iyi imkânlara sahip olduğunu düşündü ve bu durum onu mutsuz etti.</li><li>Kendi başarılarını, sahip olduklarına değil eksiklerine odaklanarak kendini yetersiz hissetti.</li><li>Ancak bir gün Elif’in bu hâlini fark eden ailesi, hatalarını anladı ve ona küçük ama anlamlı bir sürpriz hazırladı.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 3. Ünite: Rehberim Peygamberim – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Amel",
+        "definition": "Hem bu dünyada hem de öteki dünyada karşılığı olan işler"
+      },
+      {
+        "term": "Dua",
+        "definition": "Nimetlere şükretme ve zorluklarda yardım dileme ibadeti"
+      },
+      {
+        "term": "Takva",
+        "definition": "Yaratıcı'ya karşı sorumluluk bilincinde olmak"
+      },
+      {
+        "term": "Riya",
+        "definition": "Gösteriş için yapılan ibadetlere veya işler"
+      },
+      {
+        "term": "İhlas",
+        "definition": "Tüm eylem ve sözlerde yalnızca Yaratıcı'nın rızasını gözetmek"
+      },
+      {
+        "term": "İhsan",
+        "definition": "Kişinin, Yaratıcı'yı görüyormuş gibi ibadet etmesi"
+      },
+      {
+        "term": "Dua",
+        "definition": "İnsanın Rabb'iyle konuştuğu, sığınma şeklidir."
+      },
+      {
+        "term": "Salat",
+        "definition": "Kur'an-ı Kerim'de ibadet için kullanılan terimdir."
+      },
+      {
+        "term": "Namaz",
+        "definition": "İnsanı Allah'a ulaştıran, cennetin anahtarı sayılan ibadettir."
+      },
+      {
+        "term": "Cennet",
+        "definition": "Salih kulların gideceği ebedi bir yurttur."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Ünite Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kavram Avı Etkinliği",
+    "activityLabel": "Ünite Kavram Avı",
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "isPublished": true
   }
 ]
