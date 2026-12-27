@@ -1,0 +1,82 @@
+{
+  "concepts": [
+    "Kâfirun Suresi",
+    "Fil Suresi",
+    "Kureyş Suresi",
+    "Maun Suresi",
+    "Meal",
+    "İhlas",
+    "Tenvin",
+    "İhfa",
+    "İzhar",
+    "Meddiarız"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Kâfirun Suresi",
+      "definition": "İslam dininin inanç esaslarında asla taviz verilemeyeceğini, hak ile batılın birbirinden tamamen ayrıldığını bildiren altı ayetlik kısa bir suredir."
+    },
+    {
+      "concept": "Fil Suresi",
+      "definition": "Kâbe'yi yıkmak üzere gelen Ebrehe ve fil ordusunun ilahi bir azapla nasıl bozguna uğratıldığını konu edinen beş ayetlik bir ibret suresidir."
+    },
+    {
+      "concept": "Kureyş Suresi",
+      "definition": "Kureyş kabilesine verilen güvenlik, ticari kolaylık ve rızık nimetlerini hatırlatarak onların sadece Allah'a kulluk etmelerini emreden dört ayetlik bir suredir."
+    },
+    {
+      "concept": "Maun Suresi",
+      "definition": "Ahiret gününü yalanlayanları, namazı ciddiyetsiz kılanları, gösteriş yapanları ve yoksula yardım etmeyenleri eleştiren yedi ayetlik bir sosyal sorumluluk suresidir."
+    },
+    {
+      "concept": "Meal",
+      "definition": "Kur'an-ı Kerim ayetlerinin başka bir dildeki yaklaşık anlamlarını ifade etmek için kullanılan kelimedir, tam birebir çeviri anlamına gelmez."
+    },
+    {
+      "concept": "İhlas",
+      "definition": "Bütün ibadetleri ve davranışları yalnızca Allah'ın rızasını gözeterek hiçbir gösteriş ve çıkar karıştırmadan samimiyetle yerine getirmektir."
+    },
+    {
+      "concept": "Tenvin",
+      "definition": "Arapça yazıda kelime sonlarında bulunan ve cezimli nun sesi veren iki üstün, iki esre ve iki ötre işaretlerinin ortak adıdır."
+    },
+    {
+      "concept": "İhfa",
+      "definition": "Sakin nun veya tenvinden sonra ihfa harfleri geldiğinde nun sesini nûn ile mîm arasında hafif bir tını ve geniz sesleriyle gizleyerek okumaktır."
+    },
+    {
+      "concept": "İzhar",
+      "definition": "Sakin nun veya tenvinden sonra boğaz harflerinden biri geldiğinde nun sesini hiçbir tutulma veya genizleşme yapmadan açıkça okumaktır."
+    },
+    {
+      "concept": "Meddiarız",
+      "definition": "Med harflerinden sonra geçici bir durulma sebebiyle sükün arızi meydana geldiğinde harfin dört elif miktarı kadar uzatılarak okunması kuralıdır."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] KÂFIRUN VE FIL SURELERI NOTLARI",
+    "1. Kâfirun suresi Mekke'de inmiştir ve altı ayetten oluşmaktadır.",
+    "2. Sure inançta taviz vermemeyi ve hak ile batılın ayrılmasını öğreder.",
+    "3. Fil suresi Kâbe'yi yıkmaya gelen Ebrehe ordusunun helakini anlatır.",
+    "[BAŞLIK] KUREYŞ VE MAUN SURELERI NOTLARI",
+    "4. Kureyş suresi güvenlik ve rızık nimetlerine şükretmeyi emreder.",
+    "5. Maun suresi yetimi korumayı, yoksula yardım etmeyi ve ihlası öğütler.",
+    "6. Namazı ciddiye almamak ve gösteriş yapmak Maun suresince kınanmıştır.",
+    "[BAŞLIK] GENEL İLKELER VE TECVIT KURALLARI",
+    "7. Kur'an sureleri usulüne ve tecvit kurallarına uygun olarak okunmalıdır.",
+    "8. Meal okumak ayetlerin yaklaşık anlamını anlamak için çok önemlidir."
+  ],
+  "activitySentences": [
+    "Kâfirun Suresi altı ayettir.",
+    "Kâfirun Suresi Mekke döneminde inmiştir.",
+    "Fil Suresi Ebrehe ve ordusunun helakini anlatır.",
+    "Fil Suresi beş ayettir.",
+    "Kureyş Suresi dört ayettir.",
+    "Kureyş Suresi güvenlik ve rızık nimetlerine şükrü öğretir.",
+    "Maun Suresi yedi ayettir.",
+    "Maun Suresi yetimi korumayı ve yardımlaşmayı öğütler.",
+    "Meal Kur'an ayetlerinin başka dildeki anlamıdır.",
+    "İhlas ibadetlerin yalnızca Allah rızası için yapılmasıdır."
+  ],
+  "updatedAt": "2026-12-27T21:12:56.708Z"
+}

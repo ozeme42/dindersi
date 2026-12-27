@@ -1,0 +1,397 @@
+[
+  {
+    "id": "o8RVUaThjHlBzc68rlsx",
+    "type": "concept",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Kur'an-ı Kerim"
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "rP1uBDGIaQcRhO0RG7dV",
+    "type": "concept",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Vahiy"
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "3vSXa4TiqCp048p0zPuE",
+    "type": "concept",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Kevnî Ayetler"
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "yRLixOFCN5UeAIrl3WQX",
+    "type": "concept",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Gıybet"
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "TD5NF3Zbc9WoULsm8krw",
+    "type": "concept",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Celle Celalüh (cc)"
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "zZMXJrKFI3eyUvO05R0d",
+    "type": "concept",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Meal"
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "1umKCLURZb3cPzqSLuvd",
+    "type": "concept",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Tefsir"
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "xJjU7qH5aLrjrpTwHtyN",
+    "type": "concept",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Sünnet"
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "LBXnrXsCpi1c1gFRVgJ7",
+    "type": "concept",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "İbadet"
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "Mvr3uL2GD0cG4PXVn9pK",
+    "type": "concept",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Ahlak"
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "uyEGWVVbNySr4Ys77Lxc",
+    "type": "concept",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Evrensel"
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "pFi7qlaYHQ3PqKG3vaNc",
+    "type": "definition",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Kur'an-ı Kerim",
+      "definition": "Hz. Peygamber'e vahiy yoluyla gelen, değiştirilmeden nesilden nesile aktarılan, okunması ve yaşanması ibadet sayılan, insanların bir benzerini getirmekten aciz kaldığı Allah kelamıdır."
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "bRAlY4Bkhx8pPSITFozX",
+    "type": "definition",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Vahiy",
+      "definition": "Allah'ın hayatın hangi ilkelere göre yönlendirilmesi gerektiğini insanlara bildirmek için peygamberler aracılığıyla gönderdiği ilahi bilgidir."
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "uVsbhShG9UohhnU52KAe",
+    "type": "definition",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Kevnî Ayetler",
+      "definition": "Allah'ın evrendeki yaratılış delillerine dikkat çeken, insanları düşünmeye ve ibret almaya yönlendiren Kur'an ayetleridir."
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "tFN98iStGCubJbk9jAha",
+    "type": "definition",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Gıybet",
+      "definition": "Bir kimsenin aleyhinde incitici, küçültücü söz söyleme ve dedikodu yapmadır."
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "o6uTewe97fD7VVtQJ4L1",
+    "type": "definition",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Celle Celalüh (cc)",
+      "definition": "Allah için kullanılan ve 'O'nun şanı yücedir' anlamına gelen ifadedir."
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "hrPtBnePwOlwnW2KJwba",
+    "type": "definition",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Meal",
+      "definition": "Kur'an-ı Kerim'in Arapça metninin başka bir dile aktarılan anlamıdır."
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "W4NGgrwbNjx6YTeiPFJH",
+    "type": "definition",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Tefsir",
+      "definition": "Kur'an ayetlerinin anlamlarını, nüzul sebeplerini ve hükümlerini açıklayan ilim dalıdır."
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "v9dToZu2zxckT5WDMTJS",
+    "type": "definition",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Sünnet",
+      "definition": "Hz. Peygamber'in sözleri, fiilleri ve onayladığı davranışlarıdır; Kur'an'ın açıklayıcısıdır."
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "nHKWSiPyAVu4OqpFxfQo",
+    "type": "definition",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "İbadet",
+      "definition": "Allah'a kulluk etmek, O'nun emirlerini yerine getirmek ve rızası için yapılan eylemlerdir."
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "zIllon5tgEJD2AXqkm1C",
+    "type": "definition",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Ahlak",
+      "definition": "Kur'an'da ve Hz. Peygamber'in yaşamında emredilen iyi ve doğru davranış ilkeleridir."
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "F1wYWFD6TGW4Kghl6Own",
+    "type": "definition",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Evrensel",
+      "definition": "Kur'an-ı Kerim'in bütün insanlara ve kıyamete kadar tüm zamanlara hitap etme özelliğidir."
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "uU4AHJ5c95Tg4gxyAPa1",
+    "type": "sentence",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Kur'an-ı Kerim Hz. Peygamber'e vahiy yoluyla gelen Allah kelamıdır."
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "EwioBxG7HZ6tcylJbDVe",
+    "type": "sentence",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Kur'an-ı Kerim değiştirilmeden nesilden nesile aktarılmıştır."
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "gpNkSsF2hQwxfFLH5mqF",
+    "type": "sentence",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Kur'an'ın okunması ve yaşanması ibadet sayılır."
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "FxMEXl8lVZG0YjxSBbeQ",
+    "type": "sentence",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Kur'an-ı Kerim Müslümanlar için en temel bilgi kaynağıdır."
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "ENR39yvBJndblXuzppLx",
+    "type": "sentence",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Kur'an'da inanç, ibadet, ahlak ve toplumsal hayat ilkeleri yer alır."
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "pNQ0YXcHdOkto9IQlv9c",
+    "type": "sentence",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "İbadetlerin ayrıntıları Hz. Peygamber'in sünnetiyle açıklanmıştır."
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "f94s6OtmgTlBhbkNGVoZ",
+    "type": "sentence",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Kur'an-ı Kerim bütün çağlara ve insanlara hitap eder."
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "zCkpaxlBlLPg4sL3JoPA",
+    "type": "sentence",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Kevnî ayetler evrendeki yaratılış delillerine dikkat çeker."
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "uJfIWCKxhyCk6QhXIGyk",
+    "type": "sentence",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Gıybet toplumsal huzuru bozan kötü bir davranıştır."
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  },
+  {
+    "id": "ma9yVctR5YXaHYmRmd38",
+    "type": "sentence",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Kur'an'ı anlamak için meal ve tefsir ilimlerinden yararlanılır."
+    },
+    "createdAt": "2026-12-27T21:12:56.587Z",
+    "updatedAt": "2026-12-27T21:12:56.587Z"
+  }
+]

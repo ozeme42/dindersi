@@ -1,0 +1,372 @@
+[
+  {
+    "id": "mLeaT6N6wYquLYW6jW3S",
+    "type": "concept",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Tecvit"
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "XQBePmdgOhwrKuMWFIn4",
+    "type": "concept",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Medd-i Arız"
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "KymKZTNZwp4b5ERciM6Z",
+    "type": "concept",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Medd-i Lazım"
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "R3S1J7r7MOL34fN0NtOG",
+    "type": "concept",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Medd-i Lin"
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "doXvjkikgZ4iGxZDwtei",
+    "type": "concept",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "İzhar"
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "DhEcKjl4QoYNF0eLCHRM",
+    "type": "concept",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "İklap"
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "QJgH2i46J4mMa5NL73Ax",
+    "type": "concept",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Yüzünden Okuma"
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "ikcAZ39sPrmgTY14qcfX",
+    "type": "concept",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Ezber"
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "Q6gaJU1B6Hc1PxV8qwzt",
+    "type": "concept",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Meal"
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "0VdZstRSAkxee6fbGA0c",
+    "type": "concept",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Mesaj"
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "DS9kBABDyUVphYOYMcvX",
+    "type": "definition",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Tecvit",
+      "definition": "Kur'an-ı Kerim'in harflerini mahreçlerine ve kurallarına uyarak güzel bir şekilde okuma ilmidir."
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "YMQqMwNgvQZepZKy6XQG",
+    "type": "definition",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Medd-i Arız",
+      "definition": "Med harfinden sonra geçici (arızi) sükûn gelmesi durumunda okuyuşu bir miktar uzatma kuralıdır."
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "bPnphiTxbyMIIT4zHBIg",
+    "type": "definition",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Medd-i Lazım",
+      "definition": "Med harfinden sonra asli sükün bulunması hâlinde kelimenin dört elif miktarı uzatılmasıdır."
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "nKJwfQut9zJOyWQHCu6C",
+    "type": "definition",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Medd-i Lin",
+      "definition": "Kendisinden önce üstün harekeli harf bulunan cezimli vav veya ye harfinden sonra sükûn gelmesiyle oluşan yumuşak uzatma kuralıdır."
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "OHTes7LXFFv4vgaK9G48",
+    "type": "definition",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "İzhar",
+      "definition": "Nun-i sakin veya tenvinden sonra izhar harfleri geldiğinde nun sesini belli ederek okumaktır."
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "FwJtWcO0vBWBb2UUG3QX",
+    "type": "definition",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "İklap",
+      "definition": "Nun-i sakin veya tenvinden sonra be harfi geldiğinde nun sesinin mim sesine çevrilmesidir."
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "JS0hhBOXNrS1uk1hHeNY",
+    "type": "definition",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Yüzünden Okuma",
+      "definition": "Kur'an-ı Kerim'i mushaftan bakarak harf ve hareke kurallarına dikkat edip sesli okuma çalışmasıdır."
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "PZCS3vckY792L2NJnfY1",
+    "type": "definition",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Ezber",
+      "definition": "Belirlenen sure ve ayetleri hafızaya alarak hatasız ve usulüne uygun şekilde okuma becerisidir."
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "D4R9y6wWuAowZLmeNYZf",
+    "type": "definition",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Meal",
+      "definition": "Kur'an ayetlerinin Arapça aslının birebir kelime karşılığı olmaksızın başka bir dildeki manasıdır."
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "TqW6La7PHh73xW5JFwWb",
+    "type": "definition",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Mesaj",
+      "definition": "Ayet ve surelerin insanlara ahlaki, dini ve sosyal hayatlarında rehberlik eden ana ilkeleridir."
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "xC8zXdpHe3eAShmV6MLC",
+    "type": "sentence",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Tecvit Kur'an'ı kurallarına uygun güzel okuma ilmidir."
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "8RqgAAuhDIq7BMW6Mo89",
+    "type": "sentence",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Medd-i arız geçici sükûnla oluşur."
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "yEEEEyTkQX89MCYEvPJ1",
+    "type": "sentence",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Medd-i lazım kalıcı sükûnla oluşur."
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "VilHivpgcAZT5XudZjOm",
+    "type": "sentence",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "İzhar nun sesinin açıkça okunmasıdır."
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "f3MnXMewtxBzWThEWy4B",
+    "type": "sentence",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "İklap nun sesinin mim sesine çevrilmesidir."
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "f2ykKsTCTy1cUTkG6OZb",
+    "type": "sentence",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Yüzünden okuma Mushaf'a bakarak yapılan sesli okumadır."
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "eRCZ0nWdCqUMMVBH8Emp",
+    "type": "sentence",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Kâfirun Fil Kureyş ve Maun sureleri ezberlenecek surelerdir."
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "Mm6HDblr2Gsw28Nco4En",
+    "type": "sentence",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Bakara Kur'an-ı Kerim'in en uzun suresidir."
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "DaetZgyaIMMyVymcjUpo",
+    "type": "sentence",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Bakara Mülk ve Fetih sureleri yüzünden okunur."
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  },
+  {
+    "id": "7zAp30Zk6fLTDsltaM44",
+    "type": "sentence",
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Ezberlenen surelerin anlamları da öğrenilmelidir."
+    },
+    "createdAt": "2026-12-27T21:12:56.687Z",
+    "updatedAt": "2026-12-27T21:12:56.687Z"
+  }
+]

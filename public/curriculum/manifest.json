@@ -1727,8 +1727,8 @@
                   "id": "6d0INrzlzU8uzwQgrYTM",
                   "title": "2. Kur'an'ın Mesajını Anlıyorum",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasFlowContent": true,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
               ]
@@ -1743,24 +1743,24 @@
                   "id": "DfiS046CJeUxpxjkjnMH",
                   "title": "1. Okunacak Sure ve Ayetler",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasFlowContent": true,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "8XclbJO7kh9xMa9neqF6",
                   "title": "2. Tecvit Bilgisi",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasFlowContent": true,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "o35jyAnmlpnbctae84RV",
                   "title": "3. Ezberlenecek Dualar, Sureler ve Anlamları",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasFlowContent": true,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
               ]

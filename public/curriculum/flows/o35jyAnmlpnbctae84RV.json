@@ -1,0 +1,410 @@
+[
+  {
+    "type": "hookQuestion",
+    "isPublished": true,
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Kısa surelerin anlamlarını öğrenmek onları ezberlemekten neden daha önemlidir?",
+    "thoughtStarter": "Kâfirun, Fil, Kureyş ve Maun surelerinin mesajlarını günlük hayatla ilişkilendirin."
+  },
+  {
+    "type": "objectiveList",
+    "isPublished": true,
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "1. Kâfirun Suresi ve Anlamı konusunu açıklayabileceksiniz.",
+      "2. Fil Suresi ve Anlamı konusunu açıklayabileceksiniz.",
+      "3. Kureyş Suresi ve Anlamı konusunu açıklayabileceksiniz.",
+      "4. Maun Suresi ve Anlamı konusunu açıklayabileceksiniz.",
+      "Konuyla ilgili temel kavramları ve kuralları günlük Kur'an okumamıza uygulayabileceksiniz."
+    ]
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Kâfirun Suresi",
+        "definition": "İslam dininin inanç esaslarında asla taviz verilemeyeceğini, hak ile batılın birbirinden tamamen ayrıldığını bildiren altı ayetlik kısa bir suredir."
+      },
+      {
+        "concept": "Fil Suresi",
+        "definition": "Kâbe'yi yıkmak üzere gelen Ebrehe ve fil ordusunun ilahi bir azapla nasıl bozguna uğratıldığını konu edinen beş ayetlik bir ibret suresidir."
+      },
+      {
+        "concept": "Kureyş Suresi",
+        "definition": "Kureyş kabilesine verilen güvenlik, ticari kolaylık ve rızık nimetlerini hatırlatarak onların sadece Allah'a kulluk etmelerini emreden dört ayetlik bir suredir."
+      },
+      {
+        "concept": "Maun Suresi",
+        "definition": "Ahiret gününü yalanlayanları, namazı ciddiyetsiz kılanları, gösteriş yapanları ve yoksula yardım etmeyenleri eleştiren yedi ayetlik bir sosyal sorumluluk suresidir."
+      },
+      {
+        "concept": "Meal",
+        "definition": "Kur'an-ı Kerim ayetlerinin başka bir dildeki yaklaşık anlamlarını ifade etmek için kullanılan kelimedir, tam birebir çeviri anlamına gelmez."
+      },
+      {
+        "concept": "İhlas",
+        "definition": "Bütün ibadetleri ve davranışları yalnızca Allah'ın rızasını gözeterek hiçbir gösteriş ve çıkar karıştırmadan samimiyetle yerine getirmektir."
+      },
+      {
+        "concept": "Tenvin",
+        "definition": "Arapça yazıda kelime sonlarında bulunan ve cezimli nun sesi veren iki üstün, iki esre ve iki ötre işaretlerinin ortak adıdır."
+      },
+      {
+        "concept": "İhfa",
+        "definition": "Sakin nun veya tenvinden sonra ihfa harfleri geldiğinde nun sesini nûn ile mîm arasında hafif bir tını ve geniz sesleriyle gizleyerek okumaktır."
+      },
+      {
+        "concept": "İzhar",
+        "definition": "Sakin nun veya tenvinden sonra boğaz harflerinden biri geldiğinde nun sesini hiçbir tutulma veya genizleşme yapmadan açıkça okumaktır."
+      },
+      {
+        "concept": "Meddiarız",
+        "definition": "Med harflerinden sonra geçici bir durulma sebebiyle sükün arızi meydana geldiğinde harfin dört elif miktarı kadar uzatılarak okunması kuralıdır."
+      }
+    ]
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "topicId": "o35jyAnmlpnbctae84RV"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "1. Kâfirun Suresi ve Anlamı",
+    "content": "<ul><li><strong>Sureye Giriş ve Hitap:</strong> Kâfirun suresi Mekke döneminde indirilmiş olup toplam altı ayetten oluşmaktadır. Sure, Hz. Muhammed&#x27;e inkârcılara karşı net ve tavizsiz bir duruş sergilemesini emreder.</li><li><strong>İnançta Uzlaşmazlık:</strong> Müslümanlar asla batıl inançlara ve sahte ilahlara kulluk etmezler. Ayetler, Peygamberimizin ve müminlerin inançlarında kınayıcıların kınamasından korkmadan kararlı olduklarını vurgular.</li><li><strong>İbadet Esaslarında Ayrılık:</strong> Müslümanların ibadet anlayışı ile müşriklerin tapınma biçimleri tamamen birbirinden farklıdır. İbadet yalnızca âlemlerin Rabbi olan Yüce Allah&#x27;a yapılır ve başka ortak kabul edilmez.</li><li><strong>Din ve Vicdan Özgürlüğü:</strong> Sürenin son ayetinde yer alan ifaden herkese kendi inancının sonucunu yaşayacağını bildirir. Sizin dininiz size, benim dinim de banadır ilkesi inanç özgürlüğünün temelidir.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "2. Fil Suresi ve Anlamı",
+    "content": "<ul><li><strong>Fil Olayının Arka Planı:</strong> Fil suresi, Yemen Valisi Ebrehe&#x27;nin büyük bir ordu ve fillerle Kâbe&#x27;yi yıkmak üzere Mekke&#x27;ye gelişini konu alır. Yüce Allah bu saldırıyı mucizevi bir şekilde engellemiştir.</li><li><strong>İlahi Tuzak ve Bozgun:</strong> Zalimlerin ve kibirli yöneticilerin kurdukları tuzaklar Allah&#x27;ın iradesi karşısında tamamen boşa çıkarılmıştır. Gücüne güvenen zalimler en zayıf varlıklar aracılığıyla mağlup edilmiştir.</li><li><strong>Ebabil Kuşlarının Rolü:</strong> Allah Teâlâ o zalim ordunun üzerine sürü sürü kuşlar göndererek onlara pişkin tuğladan yapılmış taşlar atmıştır. Bu taşlar düşman ordusunu perişan hale getirmiştir.</li><li><strong>İbretlik Sonuç:</strong> Nihayetinde ordu, yenilmiş ekin yaprakları veya kurt yenmiş yaprak yığınları gibi tamamen etkisiz hale getirilmiştir. Bu sure insanlara kibirden uzak durmayı ve ilahi gücü hatırlatır.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "3. Kureyş Suresi ve Anlamı",
+    "content": "<ul><li><strong>Kureyş Kabilesinin Durumu:</strong> Kureyş suresi Mekke&#x27;nin koruyucusu ve ticaretle uğraşan Kureyş kabilesine verilen ilahi lütufları hatırlatır. Onların kış ve yaz yolculuklarında güvenle seyahat etmeleri sağlanmıştır.</li><li><strong>Güvenlik ve Rızık Nimetleri:</strong> Yüce Allah insanları açlıktan kurtararak doyurmuş ve onları her türlü tehlikeden emin kılmıştır. Bu büyük nimetler toplumların huzuru ve refahı için hayati önem taşır.</li><li><strong>Kâbe&#x27;nin Rabbine Kulluk:</strong> Kendilerine bu eşsiz nimetleri veren Kâbe&#x27;nin Rabbine karşı şükür olarak kulluk edilmesi emredilir. Şükür, verilen nimetleri sahibinin yolunda harcamak ve emirlerine uymaktır.</li><li><strong>Şükür Bilincinin Gelişimi:</strong> Günümüzde insanların sahip oldukları maddi ve manevi imkânlara karşı duyarlı olmaları gerekir. Nimetlerin kıymetini bilmek ve paylaşmak toplumsal dayanışmayı güçlendirir.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "4. Maun Suresi ve Anlamı",
+    "content": "<ul><li><strong>Ahiret İnancını Yalanlayanlar:</strong> Maun suresi hesap gününü ve ahireti inkâr eden kimselerin ahlaki çöküntüsünü gözler önüne serer. Bu kişiler inançsızlıklarını günlük hayatlarındaki kötü davranışlarıyla belli ederler.</li><li><strong>Zayıflara Karşı Tutum:</strong> Yetimi itip kakan ve yoksullara yemek yedirmeyi özendirmeyen kimseler ağır bir şekilde eleştirilir. Toplumdaki zayıf ve kimsesiz kişileri korumak her Müslümanın temel görevidir.</li><li><strong>Gösterişli ve Duyarsız İbadet:</strong> Namazlarını ciddiye almayan ve ibadetlerini sadece insanlara gösteriş yapmak için yerine getirenler kınanır. İbadetlerde samimiyet esastır ve Allah rızası her şeyin üzerindedir.</li><li><strong>Yardımlaşmaya Engel Olmak:</strong> Ufacık bir yardıma bile engel olanlar ve komşuluk haklarını gözetmeyenler manevi olarak kaybetmiştir. Maun kelimesi zekât, yardım ve ev eşyası gibi faydalı şeyleri ifade eder.</li></ul>"
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Kâfirun Suresi",
+        "definition": "İslam dininin inanç esaslarında asla taviz verilemeyeceğini, hak ile batılın birbirinden tamamen ayrıldığını bildiren altı ayetlik kısa bir suredir."
+      },
+      {
+        "term": "Fil Suresi",
+        "definition": "Kâbe'yi yıkmak üzere gelen Ebrehe ve fil ordusunun ilahi bir azapla nasıl bozguna uğratıldığını konu edinen beş ayetlik bir ibret suresidir."
+      },
+      {
+        "term": "Kureyş Suresi",
+        "definition": "Kureyş kabilesine verilen güvenlik, ticari kolaylık ve rızık nimetlerini hatırlatarak onların sadece Allah'a kulluk etmelerini emreden dört ayetlik bir suredir."
+      },
+      {
+        "term": "Maun Suresi",
+        "definition": "Ahiret gününü yalanlayanları, namazı ciddiyetsiz kılanları, gösteriş yapanları ve yoksula yardım etmeyenleri eleştiren yedi ayetlik bir sosyal sorumluluk suresidir."
+      },
+      {
+        "term": "Meal",
+        "definition": "Kur'an-ı Kerim ayetlerinin başka bir dildeki yaklaşık anlamlarını ifade etmek için kullanılan kelimedir, tam birebir çeviri anlamına gelmez."
+      },
+      {
+        "term": "İhlas",
+        "definition": "Bütün ibadetleri ve davranışları yalnızca Allah'ın rızasını gözeterek hiçbir gösteriş ve çıkar karıştırmadan samimiyetle yerine getirmektir."
+      },
+      {
+        "term": "Tenvin",
+        "definition": "Arapça yazıda kelime sonlarında bulunan ve cezimli nun sesi veren iki üstün, iki esre ve iki ötre işaretlerinin ortak adıdır."
+      },
+      {
+        "term": "İhfa",
+        "definition": "Sakin nun veya tenvinden sonra ihfa harfleri geldiğinde nun sesini nûn ile mîm arasında hafif bir tını ve geniz sesleriyle gizleyerek okumaktır."
+      },
+      {
+        "term": "İzhar",
+        "definition": "Sakin nun veya tenvinden sonra boğaz harflerinden biri geldiğinde nun sesini hiçbir tutulma veya genizleşme yapmadan açıkça okumaktır."
+      },
+      {
+        "term": "Meddiarız",
+        "definition": "Med harflerinden sonra geçici bir durulma sebebiyle sükün arızi meydana geldiğinde harfin dört elif miktarı kadar uzatılarak okunması kuralıdır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "correctAnswer": "MEAL",
+        "scrambledWord": "ALME",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Meal\""
+      },
+      {
+        "correctAnswer": "MEDDIARIZ",
+        "scrambledWord": "ADREZMDII",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Meddiarız\""
+      },
+      {
+        "correctAnswer": "TENVIN",
+        "scrambledWord": "EVINTN",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tenvin\""
+      },
+      {
+        "correctAnswer": "İHFA",
+        "scrambledWord": "İAHF",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İhfa\""
+      },
+      {
+        "correctAnswer": "İHLAS",
+        "scrambledWord": "SİHAL",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İhlas\""
+      },
+      {
+        "correctAnswer": "İZHAR",
+        "scrambledWord": "ZAİHR",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İzhar\""
+      },
+      {
+        "correctAnswer": "FIL SURESI",
+        "scrambledWord": "RLIUFIES S",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Fil Suresi\""
+      },
+      {
+        "correctAnswer": "KUREYŞ SURESI",
+        "scrambledWord": "RSSŞUIYUK EER",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kureyş Suresi\""
+      }
+    ]
+  },
+  {
+    "type": "categoryTable",
+    "isPublished": true,
+    "title": "3. Ezberlenecek Dualar, Sureler ve Anlamları - Sınıflandırma Tablosu",
+    "tableTitle": "3. Ezberlenecek Dualar, Sureler ve Anlamları Kavram ve Bilgi Tablosu",
+    "description": "Kâfirun, Fil, Kureyş ve Maun surelerinin okunuşları, mealleri, çıkarılacak temel ilke ve mesajlar.",
+    "categories": [
+      {
+        "name": "1. Kâfirun Suresi ve Anlamı",
+        "badge": "İnançta kararlılık ve inanç özgürlüğünün teme",
+        "color": "emerald",
+        "items": [
+          "Sureye Giriş ve Hitap: Kâfirun suresi Mekke döneminde indirilmiş olup toplam altı ayetten oluşmaktadır. Sure, Hz. Muhammed'e inkârcılara karşı net ve tavizsiz bir duruş sergilemesini emreder.",
+          "İnançta Uzlaşmazlık: Müslümanlar asla batıl inançlara ve sahte ilahlara kulluk etmezler. Ayetler, Peygamberimizin ve müminlerin inançlarında kınayıcıların kınamasından korkmadan kararlı olduklarını vurgular."
+        ]
+      },
+      {
+        "name": "2. Fil Suresi ve Anlamı",
+        "badge": "Kâbe'nin korunması ve ilahi adaletin tecellis",
+        "color": "amber",
+        "items": [
+          "Fil Olayının Arka Planı: Fil suresi, Yemen Valisi Ebrehe'nin büyük bir ordu ve fillerle Kâbe'yi yıkmak üzere Mekke'ye gelişini konu alır. Yüce Allah bu saldırıyı mucizevi bir şekilde engellemiştir.",
+          "İlahi Tuzak ve Bozgun: Zalimlerin ve kibirli yöneticilerin kurdukları tuzaklar Allah'ın iradesi karşısında tamamen boşa çıkarılmıştır. Gücüne güvenen zalimler en zayıf varlıklar aracılığıyla mağlup edilmiştir."
+        ]
+      },
+      {
+        "name": "3. Kureyş Suresi ve Anlamı",
+        "badge": "Nimetlerin kadri ve güven ortamına şükür bili",
+        "color": "indigo",
+        "items": [
+          "Kureyş Kabilesinin Durumu: Kureyş suresi Mekke'nin koruyucusu ve ticaretle uğraşan Kureyş kabilesine verilen ilahi lütufları hatırlatır. Onların kış ve yaz yolculuklarında güvenle seyahat etmeleri sağlanmıştır.",
+          "Güvenlik ve Rızık Nimetleri: Yüce Allah insanları açlıktan kurtararak doyurmuş ve onları her türlü tehlikeden emin kılmıştır. Bu büyük nimetler toplumların huzuru ve refahı için hayati önem taşır."
+        ]
+      }
+    ]
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Kureyş Suresi güvenlik ve rızık nimetlerine şükrü öğretir",
+    "scrambledSentence": "güvenlik ve öğretir nimetlerine şükrü Kureyş Suresi rızık"
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Fil Suresi Ebrehe ve ordusunun helakini anlatır",
+    "scrambledSentence": "ve Suresi anlatır helakini ordusunun Fil Ebrehe"
+  },
+  {
+    "type": "trueFalseList",
+    "isPublished": true,
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "questions": [
+      {
+        "statement": "Kâfirun Suresi inanç konularında tavizsiz bir duruş sergilemeyi öğretir.",
+        "isTrue": true
+      },
+      {
+        "statement": "Fil Suresi Kâbe'nin ilahi koruma altında olduğunu gösteren olayı anlatır.",
+        "isTrue": true
+      },
+      {
+        "statement": "Fil Suresi'nde Ebrehe ordusu Kâbe'yi yıkmayı başarmıştır.",
+        "isTrue": false
+      },
+      {
+        "statement": "Kureyş Suresi Kureyş kabilesine verilen güvenlik ve rızık nimetlerini hatırlatır.",
+        "isTrue": true
+      }
+    ]
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 1",
+    "question": "Kâfirun Suresi kaç ayetten oluşmaktadır?",
+    "options": [
+      "Altı",
+      "Beş",
+      "Dört",
+      "Yedi"
+    ],
+    "correctAnswer": "Altı"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 2",
+    "question": "Kâfirun Suresi hangi dönemde indirilmiştir?",
+    "options": [
+      "Mekke döneminde",
+      "Medine döneminde",
+      "Hicretten sonra",
+      "Miractan sonra"
+    ],
+    "correctAnswer": "Mekke döneminde"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 3",
+    "question": "Fil Suresi'nin konusu aşağıdakilerden hangisidir?",
+    "options": [
+      "Ebrehe ve ordusunun Kâbe'yi yıkmaya gelip ilahi cezayla helak edilmesi",
+      "Hz. Musa'nın denizi yarması",
+      "Hz. Yunus'un balığın karnına girmesi",
+      "Hz. İbrahim'in ateşe atılması"
+    ],
+    "correctAnswer": "Ebrehe ve ordusunun Kâbe'yi yıkmaya gelip ilahi cezayla helak edilmesi"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kâfirun Suresi ___ ayetten oluşur.",
+    "options": [
+      "altı",
+      "beş",
+      "dört",
+      "yedi"
+    ],
+    "correctAnswer": "altı"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Kâbe'yi yıkmaya gelen Ebrehe'nin ordusu üzerine ___ kuşları gönderilmiştir.",
+    "options": [
+      "ebabil",
+      "hüdhüd",
+      "kartal",
+      "güvercin"
+    ],
+    "correctAnswer": "ebabil"
+  },
+  {
+    "type": "notebookNote",
+    "isPublished": true,
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "3. Ezberlenecek Dualar, Sureler ve Anlamları - Önemli Ders Notları & Anahtar Kavramlar",
+    "suggestedMinutes": 6,
+    "notes": [
+      "[BAŞLIK] KÂFIRUN VE FIL SURELERI NOTLARI",
+      "1. Kâfirun suresi Mekke'de inmiştir ve altı ayetten oluşmaktadır.",
+      "2. Sure inançta taviz vermemeyi ve hak ile batılın ayrılmasını öğreder.",
+      "3. Fil suresi Kâbe'yi yıkmaya gelen Ebrehe ordusunun helakini anlatır.",
+      "[BAŞLIK] KUREYŞ VE MAUN SURELERI NOTLARI",
+      "4. Kureyş suresi güvenlik ve rızık nimetlerine şükretmeyi emreder.",
+      "5. Maun suresi yetimi korumayı, yoksula yardım etmeyi ve ihlası öğütler.",
+      "6. Namazı ciddiye almamak ve gösteriş yapmak Maun suresince kınanmıştır.",
+      "[BAŞLIK] GENEL İLKELER VE TECVIT KURALLARI",
+      "7. Kur'an sureleri usulüne ve tecvit kurallarına uygun olarak okunmalıdır.",
+      "8. Meal okumak ayetlerin yaklaşık anlamını anlamak için çok önemlidir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Kâfirun Suresi",
+        "definition": "İslam dininin inanç esaslarında asla taviz verilemeyeceğini, hak ile batılın birbirinden tamamen ayrıldığını bildiren altı ayetlik kısa bir suredir."
+      },
+      {
+        "concept": "Fil Suresi",
+        "definition": "Kâbe'yi yıkmak üzere gelen Ebrehe ve fil ordusunun ilahi bir azapla nasıl bozguna uğratıldığını konu edinen beş ayetlik bir ibret suresidir."
+      },
+      {
+        "concept": "Kureyş Suresi",
+        "definition": "Kureyş kabilesine verilen güvenlik, ticari kolaylık ve rızık nimetlerini hatırlatarak onların sadece Allah'a kulluk etmelerini emreden dört ayetlik bir suredir."
+      },
+      {
+        "concept": "Maun Suresi",
+        "definition": "Ahiret gününü yalanlayanları, namazı ciddiyetsiz kılanları, gösteriş yapanları ve yoksula yardım etmeyenleri eleştiren yedi ayetlik bir sosyal sorumluluk suresidir."
+      },
+      {
+        "concept": "Meal",
+        "definition": "Kur'an-ı Kerim ayetlerinin başka bir dildeki yaklaşık anlamlarını ifade etmek için kullanılan kelimedir, tam birebir çeviri anlamına gelmez."
+      },
+      {
+        "concept": "İhlas",
+        "definition": "Bütün ibadetleri ve davranışları yalnızca Allah'ın rızasını gözeterek hiçbir gösteriş ve çıkar karıştırmadan samimiyetle yerine getirmektir."
+      },
+      {
+        "concept": "Tenvin",
+        "definition": "Arapça yazıda kelime sonlarında bulunan ve cezimli nun sesi veren iki üstün, iki esre ve iki ötre işaretlerinin ortak adıdır."
+      },
+      {
+        "concept": "İhfa",
+        "definition": "Sakin nun veya tenvinden sonra ihfa harfleri geldiğinde nun sesini nûn ile mîm arasında hafif bir tını ve geniz sesleriyle gizleyerek okumaktır."
+      },
+      {
+        "concept": "İzhar",
+        "definition": "Sakin nun veya tenvinden sonra boğaz harflerinden biri geldiğinde nun sesini hiçbir tutulma veya genizleşme yapmadan açıkça okumaktır."
+      },
+      {
+        "concept": "Meddiarız",
+        "definition": "Med harflerinden sonra geçici bir durulma sebebiyle sükün arızi meydana geldiğinde harfin dört elif miktarı kadar uzatılarak okunması kuralıdır."
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "💡 Anahtar Çıkarımlar & İpuçları",
+    "content": "<ul><li><strong>İnançta Tavizsuz Olmak:</strong> Kâfirun suresi dini konularda asla uzlaşma olmayacağını, inancın başka bir inançla karıştırılamayacağını kesin bir dille ortaya koyar.</li><li><strong>İbadet ve Samimiyet:</strong> Maun suresi ibadetlerin şekilsel olarak yapılmasının yetmediğini, gösterişten uzak ve samimi bir ihlasla yapılması gerektiğini vurgular.</li><li><strong>Nimetlerin Değeri:</strong> Kureyş ve Fil sureleri verilen maddi güvenlik ve rızık gibi nimetlerin unutulmamasını, sahibine şükredilmesi gerektiğini hatırlatır.</li><li><strong>Toplumsal Sorumluluk:</strong> Yetimi gözetmek, yoksula yedirmek ve yardımlaşmaya engel olmamak İslam&#x27;ın sosyal adalet anlayışının temelini oluşturur.</li></ul>"
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "topicId": "o35jyAnmlpnbctae84RV"
+  }
+]

@@ -1,0 +1,465 @@
+[
+  {
+    "type": "hookQuestion",
+    "isPublished": true,
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Aynı harfi bazen bir elif bazen dört elif uzatırız; bunun sebebi ne olabilir?",
+    "thoughtStarter": "Med ve nun kurallarının okuyuşumuzdaki farkını kulakla ayırt etmeye çalışın."
+  },
+  {
+    "type": "objectiveList",
+    "isPublished": true,
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "1. Meddiarız ve Özellikleri konusunu açıklayabileceksiniz.",
+      "2. Meddilazım ve Çeşitleri konusunu açıklayabileceksiniz.",
+      "3. Meddilin ve Lin Harfleri konusunu açıklayabileceksiniz.",
+      "4. Tenvin, Sakin Nun ve İhfa konusunu açıklayabileceksiniz.",
+      "5. İzhar ve İklap Kuralları konusunu açıklayabileceksiniz.",
+      "Konuyla ilgili temel kavramları ve kuralları günlük Kur'an okumamıza uygulayabileceksiniz."
+    ]
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Tecvit",
+        "definition": "Kur'an-ı Kerim'i harflerin mahreçlerine ve kurallarına uyarak güzel okumayı öğreten ilim dalıdır."
+      },
+      {
+        "concept": "Med",
+        "definition": "Med harfleri olan elif, vav ve ye ile sesin uzatılarak okunması işlemidir."
+      },
+      {
+        "concept": "Arızi Sükûn",
+        "definition": "Kur'an okunurken durulduğunda ortaya çıkan, geçildiğinde ise kaybolan geçici sükûndur."
+      },
+      {
+        "concept": "Lazımi Sükûn",
+        "definition": "Durulduğunda da geçildiğinde de var olan cezimli veya şeddeli kalıcı sükûndur."
+      },
+      {
+        "concept": "Meddiarız",
+        "definition": "Med harflerinden sonra arızi sükûn gelmesi durumunda oluşan uzatma kuralıdır."
+      },
+      {
+        "concept": "Meddilazım",
+        "definition": "Med harflerinden sonra lazımi sükûn gelmesi durumunda yapılan uzun uzatmadır."
+      },
+      {
+        "concept": "Lin Harfi",
+        "definition": "Üstün harekeli bir harften sonra gelen cezimli vav veya cezimli ye harfleridir."
+      },
+      {
+        "concept": "Meddilin",
+        "definition": "Lin harflerinden sonra sükûn gelmesiyle oluşan yumuşak sesli uzatma kuralıdır."
+      },
+      {
+        "concept": "Tenvin",
+        "definition": "Kelime sonlarında bulunan iki üstün, iki esre ve iki ötre ses veren eklerdir."
+      },
+      {
+        "concept": "Sakin Nun",
+        "definition": "Kelimenin ortasında veya sonunda yer alan cezimli nun harfi demektir."
+      },
+      {
+        "concept": "İhfa",
+        "definition": "Tenvin veya sakin nundan sonra on beş ihfa harfinden biri geldiğinde n sesini gizlemektir."
+      },
+      {
+        "concept": "İzhar",
+        "definition": "Sakin nun veya tenvinden sonra boğaz harfleri gelince nun sesini açıkça okumaktır."
+      },
+      {
+        "concept": "İklap",
+        "definition": "Tenvin veya sakin nundan sonra be harfi gelince nun sesini mim sesine çevirmektir."
+      },
+      {
+        "concept": "Gunne",
+        "definition": "Sesin genizden getirilerek belirli bir miktar tutulması ve seslendirilmesidir."
+      }
+    ]
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "topicId": "8XclbJO7kh9xMa9neqF6"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "1. Meddiarız ve Özellikleri",
+    "content": "<ul><li><strong>Meddiarızın Tanımı:</strong> Med harfleri olan elif, vav ve ye harflerinden sonra arızi yani geçici sükûn gelirse meddiarız meydana gelir. Bu durum genellikle ayet sonlarında veya durak işaretlerinde ortaya çıkar.</li><li><strong>Arızi Sükûnun Anlamı:</strong> Arızi sükûn, Kur&#x27;an-ı Kerim&#x27;i okurken durulduğu zaman ortaya çıkan ama geçildiği zaman kaybolan ses özelliğidir. Normal okumalarda bu sükûn geçici olarak seslendirilir.</li><li><strong>Uzatma Miktarları:</strong> Bir kelimede meddiarız varsa o harf normal okuyuşta dört elif miktarı kadar uzatılmalıdır. Kur&#x27;an hızlı okunduğu durumlarda ise en az bir elif miktarı uzatılması gerekir.</li><li><strong>Örnek Uygulama:</strong> Alemin kelimesinde med harfi olan ye harfinden sonra durulduğunda arızi sükûn oluşur. Lâm harfi dört elif miktarı uzatılarak okunur ancak geçilirse harekeli okunmaya devam edilir.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "2. Meddilazım ve Çeşitleri",
+    "content": "<ul><li><strong>Meddilazımın Tanımı:</strong> Med harfinden sonra lazımi sükûn gelirse meddilazım kuralı gerçekleşir. Başka bir ifadeyle med harfinden sonra cezimli veya şeddeli bir harf gelmesiyle bu kural ortaya çıkar.</li><li><strong>Lazımi Sükûn Özelliği:</strong> Lazımi sükûn, Kur&#x27;an okurken bir kelimede durulduğunda da geçildiğinde de var olan kalıcı sükûndur. Cezimli ve şeddeli harflerde bulunan bu sükûn hiçbir zaman kaybolmaz.</li><li><strong>Uzatma Ölçüleri:</strong> Meddilazım, normal okuma hızında dört elif miktarı kadar uzatılarak seslendirilir. Kur&#x27;an&#x27;ın hızlı okuyuşlarında ise bu uzatma miktarı en az üç elif miktarı olmalıdır.</li><li><strong>Mukattaa Harfleri Örneği:</strong> Yasin suresinin başında yer alan mukattaa harflerinden sin harfinde lazımi sükûn vardır. Bu örnekte med harfinden sonra cezimli nun gelmiş ve meddilazım kuralı uygulanmıştır.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "3. Meddilin ve Lin Harfleri",
+    "content": "<ul><li><strong>Lin Harflerinin Anlamı:</strong> Lin kelimesi sözlükte yumuşak anlamına gelir ve okuyuşa yumuşaklık katar. Üstün harekeli bir harften sonra gelen cezimli vav veya cezimli ye harflerine lin harfi denir.</li><li><strong>Meddilinin Sükûnu:</strong> Meddilinin sükûnu hem lazımi hem de arızi nitelikte olabilir. Kur&#x27;an-ı Kerim&#x27;de sadece iki yerde hem lazımi sükûn hem de meddilin bir arada bulunmaktadır.</li><li><strong>Uzatma Miktarı:</strong> Meddilinde lin harfi genellikle üç elif miktarı kadar uzatılır. Uzatma harekede değil doğrudan lin harfinde yapılır ve okuyuş hızına göre miktarda değişiklik olabilir.</li><li><strong>Örnek Kelime İncelemesi:</strong> Korku anlamına gelen havf kelimesinde vav lin harfidir ve kelime sonunda durulduğunda arızi sükûn oluşur. Bu durumda lin harfi üç elif miktarı uzatılarak okunur.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "4. Tenvin, Sakin Nun ve İhfa",
+    "content": "<ul><li><strong>Tenvin ve Sakin Nun:</strong> Kelime sonuna gelen ve cezimli nun sesi veren iki üstün, iki esre ve iki ötreye tenvin denir. Kelimenin ortasında veya sonunda bulunan cezimli nuna ise sakin nun adı verilir.</li><li><strong>İhfanın Anlamı:</strong> İhfa sözlükte gizlemek anlamına gelir ve tecvit ilminde önemli bir yer tutar. Tenvin veya sakin nundan sonra on beş ihfa harfinden biri gelirse ihfa kuralı gerçekleşir.</li><li><strong>İhfa Uygulama Esasları:</strong> İhfalı okuyuş sırasında dil ucu serbest bırakılır ve üst damak ya da dişlere değmez. Tenvin veya sakin nun genizden gelen bir sesle bir elif miktarı gunneli tutulur.</li><li><strong>Örnek Açıklama:</strong> Selamun kavlen kelimesinde tenvinden sonra kaf harfi gelmiştir ve burada ihfa meydana gelir. Tenvinin nunu gizlenir ve ses genizden getirilerek bir elif miktarı tutulur.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "5. İzhar ve İklap Kuralları",
+    "content": "<ul><li><strong>İzharın Tanımı:</strong> İzhar sözlükte açığa çıkarmak anlamına gelir ve tecvitte nun sesini açıkça okumaktır. Tenvin veya sakin nun, altı boğaz harfinden biriyle karşılaşınca izhar kuralı uygulanır.</li><li><strong>İzharın Okuyuş Özelliği:</strong> İzharlı okuyuşta nun sesi asıl mahrecinden çıkarılır ve kesinlikle gunne yapılmaz. Nun sesi hiç tutulmadan doğrudan bir sonraki boğaz harfine geçiş yapılarak okunur.</li><li><strong>İklabın Tanımı:</strong> İklap sözlükte çevirmek ve dönüştürmek gibi anlamlar taşır. Tenvin veya sakin nondan sonra be harfi geldiğinde nun sesinin mim sesine çevrilerek okunmasına iklap denir.</li><li><strong>İklap Uygulama Detayı:</strong> İklablı okuyuşta dil doğal hâlindeyken mim sesi genizden getirilerek gunneli okunur. Bu okuyuş sırasında dudaklar birbirine bastırılmadan bir buçuk elif miktarı tutulur.</li></ul>"
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Tecvit",
+        "definition": "Kur'an-ı Kerim'i harflerin mahreçlerine ve kurallarına uyarak güzel okumayı öğreten ilim dalıdır."
+      },
+      {
+        "term": "Med",
+        "definition": "Med harfleri olan elif, vav ve ye ile sesin uzatılarak okunması işlemidir."
+      },
+      {
+        "term": "Arızi Sükûn",
+        "definition": "Kur'an okunurken durulduğunda ortaya çıkan, geçildiğinde ise kaybolan geçici sükûndur."
+      },
+      {
+        "term": "Lazımi Sükûn",
+        "definition": "Durulduğunda da geçildiğinde de var olan cezimli veya şeddeli kalıcı sükûndur."
+      },
+      {
+        "term": "Meddiarız",
+        "definition": "Med harflerinden sonra arızi sükûn gelmesi durumunda oluşan uzatma kuralıdır."
+      },
+      {
+        "term": "Meddilazım",
+        "definition": "Med harflerinden sonra lazımi sükûn gelmesi durumunda yapılan uzun uzatmadır."
+      },
+      {
+        "term": "Lin Harfi",
+        "definition": "Üstün harekeli bir harften sonra gelen cezimli vav veya cezimli ye harfleridir."
+      },
+      {
+        "term": "Meddilin",
+        "definition": "Lin harflerinden sonra sükûn gelmesiyle oluşan yumuşak sesli uzatma kuralıdır."
+      },
+      {
+        "term": "Tenvin",
+        "definition": "Kelime sonlarında bulunan iki üstün, iki esre ve iki ötre ses veren eklerdir."
+      },
+      {
+        "term": "Sakin Nun",
+        "definition": "Kelimenin ortasında veya sonunda yer alan cezimli nun harfi demektir."
+      },
+      {
+        "term": "İhfa",
+        "definition": "Tenvin veya sakin nundan sonra on beş ihfa harfinden biri geldiğinde n sesini gizlemektir."
+      },
+      {
+        "term": "İzhar",
+        "definition": "Sakin nun veya tenvinden sonra boğaz harfleri gelince nun sesini açıkça okumaktır."
+      },
+      {
+        "term": "İklap",
+        "definition": "Tenvin veya sakin nundan sonra be harfi gelince nun sesini mim sesine çevirmektir."
+      },
+      {
+        "term": "Gunne",
+        "definition": "Sesin genizden getirilerek belirli bir miktar tutulması ve seslendirilmesidir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "correctAnswer": "GUNNE",
+        "scrambledWord": "GENUN",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gunne\""
+      },
+      {
+        "correctAnswer": "MEDDIARIZ",
+        "scrambledWord": "RDIIDEZAM",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Meddiarız\""
+      },
+      {
+        "correctAnswer": "MEDDILAZIM",
+        "scrambledWord": "ZDDMIIALME",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Meddilazım\""
+      },
+      {
+        "correctAnswer": "MEDDILIN",
+        "scrambledWord": "NLIMDIED",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Meddilin\""
+      },
+      {
+        "correctAnswer": "TECVIT",
+        "scrambledWord": "CIETTV",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tecvit\""
+      },
+      {
+        "correctAnswer": "TENVIN",
+        "scrambledWord": "NTEIVN",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tenvin\""
+      },
+      {
+        "correctAnswer": "İHFA",
+        "scrambledWord": "İAFH",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İhfa\""
+      },
+      {
+        "correctAnswer": "İKLAP",
+        "scrambledWord": "PKALİ",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İklap\""
+      }
+    ]
+  },
+  {
+    "type": "categoryTable",
+    "isPublished": true,
+    "title": "2. Tecvit Bilgisi - Sınıflandırma Tablosu",
+    "tableTitle": "2. Tecvit Bilgisi Kavram ve Bilgi Tablosu",
+    "description": "Kur'an-ı Kerim'i kuralına uygun, güzel ve doğru okumayı sağlayan tecvit kurallarının kapsamlı özeti.",
+    "categories": [
+      {
+        "name": "1. Meddiarız ve Özellikleri",
+        "badge": "Geçici sükûn sebebiyle oluşan uzatma kurallar",
+        "color": "emerald",
+        "items": [
+          "Meddiarızın Tanımı: Med harfleri olan elif, vav ve ye harflerinden sonra arızi yani geçici sükûn gelirse meddiarız meydana gelir. Bu durum genellikle ayet sonlarında veya durak işaretlerinde ortaya çıkar.",
+          "Arızi Sükûnun Anlamı: Arızi sükûn, Kur'an-ı Kerim'i okurken durulduğu zaman ortaya çıkan ama geçildiği zaman kaybolan ses özelliğidir. Normal okumalarda bu sükûn geçici olarak seslendirilir."
+        ]
+      },
+      {
+        "name": "2. Meddilazım ve Çeşitleri",
+        "badge": "Kalıcı sükûn ile yapılan uzun uzatmalar.",
+        "color": "amber",
+        "items": [
+          "Meddilazımın Tanımı: Med harfinden sonra lazımi sükûn gelirse meddilazım kuralı gerçekleşir. Başka bir ifadeyle med harfinden sonra cezimli veya şeddeli bir harf gelmesiyle bu kural ortaya çıkar.",
+          "Lazımi Sükûn Özelliği: Lazımi sükûn, Kur'an okurken bir kelimede durulduğunda da geçildiğinde de var olan kalıcı sükûndur. Cezimli ve şeddeli harflerde bulunan bu sükûn hiçbir zaman kaybolmaz."
+        ]
+      },
+      {
+        "name": "3. Meddilin ve Lin Harfleri",
+        "badge": "Yumuşak sesle yapılan özel uzatma kuralı.",
+        "color": "indigo",
+        "items": [
+          "Lin Harflerinin Anlamı: Lin kelimesi sözlükte yumuşak anlamına gelir ve okuyuşa yumuşaklık katar. Üstün harekeli bir harften sonra gelen cezimli vav veya cezimli ye harflerine lin harfi denir.",
+          "Meddilinin Sükûnu: Meddilinin sükûnu hem lazımi hem de arızi nitelikte olabilir. Kur'an-ı Kerim'de sadece iki yerde hem lazımi sükûn hem de meddilin bir arada bulunmaktadır."
+        ]
+      }
+    ]
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Med elif vav ve ye harfleriyle sesi uzatmaktır",
+    "scrambledSentence": "harfleriyle Med ye ve sesi uzatmaktır elif vav"
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Lin harfi cezimli vav veya cezimli ye harfidir",
+    "scrambledSentence": "cezimli vav cezimli veya harfidir ye harfi Lin"
+  },
+  {
+    "type": "trueFalseList",
+    "isPublished": true,
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "questions": [
+      {
+        "statement": "Arızi sükûn geçici olup sadece durulduğunda ortaya çıkar.",
+        "isTrue": true
+      },
+      {
+        "statement": "Lazımi sükûn sadece durulduğunda ortaya çıkar.",
+        "isTrue": false
+      },
+      {
+        "statement": "Meddiarızda hızlı okumada en az bir elif miktarı uzatılır.",
+        "isTrue": true
+      },
+      {
+        "statement": "Meddilazımda hızlı okumada en az üç elif miktarı uzatılır.",
+        "isTrue": true
+      }
+    ]
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 1",
+    "question": "Med harfleri aşağıdakilerden hangileridir?",
+    "options": [
+      "Elif, vav ve ye",
+      "Be, te ve se",
+      "Ha, hı ve ayın",
+      "Lam, ra ve mim"
+    ],
+    "correctAnswer": "Elif, vav ve ye"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 2",
+    "question": "Kur'an okunurken durulduğunda ortaya çıkan, geçildiğinde kaybolan sükûn hangisidir?",
+    "options": [
+      "Arızi sükûn",
+      "Lazımi sükûn",
+      "Asli sükûn",
+      "Daimî sükûn"
+    ],
+    "correctAnswer": "Arızi sükûn"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 3",
+    "question": "Meddiarız kuralı nasıl oluşur?",
+    "options": [
+      "Med harfinden sonra arızi sükûn gelmesiyle",
+      "Med harfinden sonra hemze gelmesiyle",
+      "Lin harfinden önce üstün gelmesiyle",
+      "Tenvinin ardından be gelmesiyle"
+    ],
+    "correctAnswer": "Med harfinden sonra arızi sükûn gelmesiyle"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Elif, vav ve ye harflerine ___ harfleri denir.",
+    "options": [
+      "med",
+      "lin",
+      "gunne",
+      "tenvin"
+    ],
+    "correctAnswer": "med"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Durulduğunda ortaya çıkıp geçilince kaybolan sükûna ___ sükûn denir.",
+    "options": [
+      "arızi",
+      "lazımi",
+      "asli",
+      "daimî"
+    ],
+    "correctAnswer": "arızi"
+  },
+  {
+    "type": "notebookNote",
+    "isPublished": true,
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Tecvit Bilgisi - Önemli Ders Notları & Anahtar Kavramlar",
+    "suggestedMinutes": 6,
+    "notes": [
+      "[BAŞLIK] MED ÇEŞITLERI VE UZATMALAR",
+      "1. Meddiarız, med harfinden sonra arızi sükûn gelmesiyle oluşur ve dört elif miktarı uzatılır.",
+      "2. Meddilazım, med harfinden sonra lazımi sükûn gelmesiyle meydana gelir ve uzun uzatılır.",
+      "3. Meddilin, üstün harften sonra gelen cezimli vav veya ye harflerinden sonra sükûnla yapılır.",
+      "[BAŞLIK] TENVIN VE SAKIN NUN KURALLARI",
+      "4. Tenvin, kelime sonlarında ses veren iki üstün, iki esre ve iki ötre işaretleridir.",
+      "5. Sakin nun, kelimenin ortasında veya sonunda yer alan cezimli nun harfi demektir.",
+      "6. İhfa, sakin nun veya tenvinden sonra on beş harf gelince nun sesini gizleyerek okumaktır.",
+      "[BAŞLIK] İZHAR VE İKLAP ESASLARI",
+      "7. İzhar, boğaz harfleri gelince nun sesini açıkça ve gunnesiz okuma kuralıdır.",
+      "8. İklap, sakin nun veya tenvinden sonra be harfi gelince mim sesine çevrilerek okunmasıdır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Tecvit",
+        "definition": "Kur'an-ı Kerim'i harflerin mahreçlerine ve kurallarına uyarak güzel okumayı öğreten ilim dalıdır."
+      },
+      {
+        "concept": "Med",
+        "definition": "Med harfleri olan elif, vav ve ye ile sesin uzatılarak okunması işlemidir."
+      },
+      {
+        "concept": "Arızi Sükûn",
+        "definition": "Kur'an okunurken durulduğunda ortaya çıkan, geçildiğinde ise kaybolan geçici sükûndur."
+      },
+      {
+        "concept": "Lazımi Sükûn",
+        "definition": "Durulduğunda da geçildiğinde de var olan cezimli veya şeddeli kalıcı sükûndur."
+      },
+      {
+        "concept": "Meddiarız",
+        "definition": "Med harflerinden sonra arızi sükûn gelmesi durumunda oluşan uzatma kuralıdır."
+      },
+      {
+        "concept": "Meddilazım",
+        "definition": "Med harflerinden sonra lazımi sükûn gelmesi durumunda yapılan uzun uzatmadır."
+      },
+      {
+        "concept": "Lin Harfi",
+        "definition": "Üstün harekeli bir harften sonra gelen cezimli vav veya cezimli ye harfleridir."
+      },
+      {
+        "concept": "Meddilin",
+        "definition": "Lin harflerinden sonra sükûn gelmesiyle oluşan yumuşak sesli uzatma kuralıdır."
+      },
+      {
+        "concept": "Tenvin",
+        "definition": "Kelime sonlarında bulunan iki üstün, iki esre ve iki ötre ses veren eklerdir."
+      },
+      {
+        "concept": "Sakin Nun",
+        "definition": "Kelimenin ortasında veya sonunda yer alan cezimli nun harfi demektir."
+      },
+      {
+        "concept": "İhfa",
+        "definition": "Tenvin veya sakin nundan sonra on beş ihfa harfinden biri geldiğinde n sesini gizlemektir."
+      },
+      {
+        "concept": "İzhar",
+        "definition": "Sakin nun veya tenvinden sonra boğaz harfleri gelince nun sesini açıkça okumaktır."
+      },
+      {
+        "concept": "İklap",
+        "definition": "Tenvin veya sakin nundan sonra be harfi gelince nun sesini mim sesine çevirmektir."
+      },
+      {
+        "concept": "Gunne",
+        "definition": "Sesin genizden getirilerek belirli bir miktar tutulması ve seslendirilmesidir."
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "💡 Anahtar Çıkarımlar & İpuçları",
+    "content": "<ul><li><strong>Arızi ve Lazımi Sükûn Farkı:</strong> Arızi sükûn sadece durulduğunda ortaya çıkarken, lazımi sükûn hem durulduğunda hem geçildiğinde var olan kalıcı sükûndur.</li><li><strong>Meddiarız ve Meddilazım Süreleri:</strong> Meddiarız genellikle dört elif miktarı uzatılırken hızlı okumada bire iner; meddilazım ise normalde dört, hızlı okumada en az üç elif uzatılır.</li><li><strong>İhfa ve İzhar Okuyuş Ayrımı:</strong> İhfa kuralında ses genizden tutularak gizlenir, izhar kuralında ise nun sesi net ve açık bir şekilde bekletilmeden okunur.</li><li><strong>İklabın Dudak Hareketi:</strong> İklap yapılırken nun sesi mim harfine dönüştürülür ve dudaklar birbirine kuvvetlice bastırılmadan bir buçuk elif miktarı tutulur.</li></ul>"
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "topicId": "8XclbJO7kh9xMa9neqF6"
+  }
+]

@@ -1,0 +1,102 @@
+{
+  "concepts": [
+    "Tecvit",
+    "Med",
+    "Arızi Sükûn",
+    "Lazımi Sükûn",
+    "Meddiarız",
+    "Meddilazım",
+    "Lin Harfi",
+    "Meddilin",
+    "Tenvin",
+    "Sakin Nun",
+    "İhfa",
+    "İzhar",
+    "İklap",
+    "Gunne"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Tecvit",
+      "definition": "Kur'an-ı Kerim'i harflerin mahreçlerine ve kurallarına uyarak güzel okumayı öğreten ilim dalıdır."
+    },
+    {
+      "concept": "Med",
+      "definition": "Med harfleri olan elif, vav ve ye ile sesin uzatılarak okunması işlemidir."
+    },
+    {
+      "concept": "Arızi Sükûn",
+      "definition": "Kur'an okunurken durulduğunda ortaya çıkan, geçildiğinde ise kaybolan geçici sükûndur."
+    },
+    {
+      "concept": "Lazımi Sükûn",
+      "definition": "Durulduğunda da geçildiğinde de var olan cezimli veya şeddeli kalıcı sükûndur."
+    },
+    {
+      "concept": "Meddiarız",
+      "definition": "Med harflerinden sonra arızi sükûn gelmesi durumunda oluşan uzatma kuralıdır."
+    },
+    {
+      "concept": "Meddilazım",
+      "definition": "Med harflerinden sonra lazımi sükûn gelmesi durumunda yapılan uzun uzatmadır."
+    },
+    {
+      "concept": "Lin Harfi",
+      "definition": "Üstün harekeli bir harften sonra gelen cezimli vav veya cezimli ye harfleridir."
+    },
+    {
+      "concept": "Meddilin",
+      "definition": "Lin harflerinden sonra sükûn gelmesiyle oluşan yumuşak sesli uzatma kuralıdır."
+    },
+    {
+      "concept": "Tenvin",
+      "definition": "Kelime sonlarında bulunan iki üstün, iki esre ve iki ötre ses veren eklerdir."
+    },
+    {
+      "concept": "Sakin Nun",
+      "definition": "Kelimenin ortasında veya sonunda yer alan cezimli nun harfi demektir."
+    },
+    {
+      "concept": "İhfa",
+      "definition": "Tenvin veya sakin nundan sonra on beş ihfa harfinden biri geldiğinde n sesini gizlemektir."
+    },
+    {
+      "concept": "İzhar",
+      "definition": "Sakin nun veya tenvinden sonra boğaz harfleri gelince nun sesini açıkça okumaktır."
+    },
+    {
+      "concept": "İklap",
+      "definition": "Tenvin veya sakin nundan sonra be harfi gelince nun sesini mim sesine çevirmektir."
+    },
+    {
+      "concept": "Gunne",
+      "definition": "Sesin genizden getirilerek belirli bir miktar tutulması ve seslendirilmesidir."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] MED ÇEŞITLERI VE UZATMALAR",
+    "1. Meddiarız, med harfinden sonra arızi sükûn gelmesiyle oluşur ve dört elif miktarı uzatılır.",
+    "2. Meddilazım, med harfinden sonra lazımi sükûn gelmesiyle meydana gelir ve uzun uzatılır.",
+    "3. Meddilin, üstün harften sonra gelen cezimli vav veya ye harflerinden sonra sükûnla yapılır.",
+    "[BAŞLIK] TENVIN VE SAKIN NUN KURALLARI",
+    "4. Tenvin, kelime sonlarında ses veren iki üstün, iki esre ve iki ötre işaretleridir.",
+    "5. Sakin nun, kelimenin ortasında veya sonunda yer alan cezimli nun harfi demektir.",
+    "6. İhfa, sakin nun veya tenvinden sonra on beş harf gelince nun sesini gizleyerek okumaktır.",
+    "[BAŞLIK] İZHAR VE İKLAP ESASLARI",
+    "7. İzhar, boğaz harfleri gelince nun sesini açıkça ve gunnesiz okuma kuralıdır.",
+    "8. İklap, sakin nun veya tenvinden sonra be harfi gelince mim sesine çevrilerek okunmasıdır."
+  ],
+  "activitySentences": [
+    "Tecvit Kur'an'ı mahreçlerine uygun okumayı öğretir.",
+    "Med elif vav ve ye harfleriyle sesi uzatmaktır.",
+    "Arızi sükûn durulduğunda ortaya çıkar.",
+    "Lazımi sükûn kalıcıdır.",
+    "Meddiarız arızi sükûnla oluşur.",
+    "Meddilazım dört elif miktarı uzatılır.",
+    "Lin harfi cezimli vav veya cezimli ye harfidir.",
+    "İhfa nun sesini gizlemektir.",
+    "İzhar nun sesini açıkça okumaktır.",
+    "İklapta nun sesi mim sesine çevrilir."
+  ],
+  "updatedAt": "2026-12-27T21:12:56.698Z"
+}

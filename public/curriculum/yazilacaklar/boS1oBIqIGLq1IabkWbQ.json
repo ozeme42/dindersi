@@ -1,0 +1,93 @@
+{
+  "concepts": [
+    "Kur'an-ı Kerim",
+    "Vahiy",
+    "Kevnî Ayetler",
+    "Gıybet",
+    "Celle Celalüh (cc)",
+    "Meal",
+    "Tefsir",
+    "Sünnet",
+    "İbadet",
+    "Ahlak",
+    "Evrensel"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Kur'an-ı Kerim",
+      "definition": "Hz. Peygamber'e vahiy yoluyla gelen, değiştirilmeden nesilden nesile aktarılan, okunması ve yaşanması ibadet sayılan, insanların bir benzerini getirmekten aciz kaldığı Allah kelamıdır."
+    },
+    {
+      "concept": "Vahiy",
+      "definition": "Allah'ın hayatın hangi ilkelere göre yönlendirilmesi gerektiğini insanlara bildirmek için peygamberler aracılığıyla gönderdiği ilahi bilgidir."
+    },
+    {
+      "concept": "Kevnî Ayetler",
+      "definition": "Allah'ın evrendeki yaratılış delillerine dikkat çeken, insanları düşünmeye ve ibret almaya yönlendiren Kur'an ayetleridir."
+    },
+    {
+      "concept": "Gıybet",
+      "definition": "Bir kimsenin aleyhinde incitici, küçültücü söz söyleme ve dedikodu yapmadır."
+    },
+    {
+      "concept": "Celle Celalüh (cc)",
+      "definition": "Allah için kullanılan ve 'O'nun şanı yücedir' anlamına gelen ifadedir."
+    },
+    {
+      "concept": "Meal",
+      "definition": "Kur'an-ı Kerim'in Arapça metninin başka bir dile aktarılan anlamıdır."
+    },
+    {
+      "concept": "Tefsir",
+      "definition": "Kur'an ayetlerinin anlamlarını, nüzul sebeplerini ve hükümlerini açıklayan ilim dalıdır."
+    },
+    {
+      "concept": "Sünnet",
+      "definition": "Hz. Peygamber'in sözleri, fiilleri ve onayladığı davranışlarıdır; Kur'an'ın açıklayıcısıdır."
+    },
+    {
+      "concept": "İbadet",
+      "definition": "Allah'a kulluk etmek, O'nun emirlerini yerine getirmek ve rızası için yapılan eylemlerdir."
+    },
+    {
+      "concept": "Ahlak",
+      "definition": "Kur'an'da ve Hz. Peygamber'in yaşamında emredilen iyi ve doğru davranış ilkeleridir."
+    },
+    {
+      "concept": "Evrensel",
+      "definition": "Kur'an-ı Kerim'in bütün insanlara ve kıyamete kadar tüm zamanlara hitap etme özelliğidir."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] KURAN-I KERİM'İN TANIMI VE TEMEL ÖZELLİKLERİ",
+    "1. Kur'an-ı Kerim, Hz. Peygamber'e vahiy yoluyla gelen, değiştirilmeden nesilden nesile aktarılan Allah kelamıdır.",
+    "2. Kur'an'ın okunması ve yaşanması ibadet sayılır; insanların bir benzerini getirmekten aciz kaldığı ilahi kitaptır.",
+    "3. Kur'an-ı Kerim Müslümanlar için en temel bilgi kaynağı, hayat kılavuzu ve Allah ile kulları arasında kopmaz bir bağdır.",
+    "[BAŞLIK] KURAN'IN İÇERİĞİ VE REHBERLİĞİ",
+    "4. Kur'an'da inanç esasları, ibadetler, ahlak kuralları ve toplumsal hayata dair temel ilkeler açıklanır.",
+    "5. İbadetlerin ayrıntıları Hz. Peygamber'in sünnetiyle açıklanmıştır; Hz. Peygamber'in ahlakı Kur'an ahlakıdır.",
+    "6. Kur'an, anne babaya iyi davranmayı, adaleti, merhameti, doğru sözlülüğü, sözünde durmayı ve mahremiyeti korumayı öğütler.",
+    "[BAŞLIK] EVRENSELLİK VE KORUNMUŞLUK",
+    "7. Kur'an-ı Kerim son peygamber Hz. Muhammed'e indirildiği için bütün çağlara ve tüm insanlara hitap eden evrensel bir kitaptır.",
+    "8. Kur'an, Allah'ın koruyacağını vaat etmesi sayesinde günümüze kadar orijinalliğini korumuştur.",
+    "9. Kevnî ayetler evrendeki yaratılış delillerine dikkat çeker, insanı akla ve incelemeye davet eder.",
+    "[BAŞLIK] ANLAMAYA YARDIMCI KAVRAMLAR",
+    "10. Meal, Kur'an'ın Arapça metninin başka bir dile aktarılan anlamıdır; tefsir ise ayetlerin anlamını ve nüzul sebeplerini açıklar.",
+    "11. Vahiy, Allah'ın peygamberler aracılığıyla gönderdiği ilahi bilgidir; sünnet, Hz. Peygamber'in söz, fiil ve onaylarıdır.",
+    "12. Gıybet, toplumsal huzuru bozan ve Kur'an'da yasaklanan kötü bir davranıştır.",
+    "13. Kur'an'ı anlamak için okumak, meal ve tefsirden yararlanmak ve öğrendiklerini hayata aktarmak gerekir."
+  ],
+  "activitySentences": [
+    "Kur'an-ı Kerim Hz. Peygamber'e vahiy yoluyla gelen Allah kelamıdır.",
+    "Kur'an-ı Kerim değiştirilmeden nesilden nesile aktarılmıştır.",
+    "Kur'an'ın okunması ve yaşanması ibadet sayılır.",
+    "Kur'an-ı Kerim Müslümanlar için en temel bilgi kaynağıdır.",
+    "Kur'an'da inanç, ibadet, ahlak ve toplumsal hayat ilkeleri yer alır.",
+    "İbadetlerin ayrıntıları Hz. Peygamber'in sünnetiyle açıklanmıştır.",
+    "Kur'an-ı Kerim bütün çağlara ve insanlara hitap eder.",
+    "Kevnî ayetler evrendeki yaratılış delillerine dikkat çeker.",
+    "Gıybet toplumsal huzuru bozan kötü bir davranıştır.",
+    "Kur'an'ı anlamak için meal ve tefsir ilimlerinden yararlanılır."
+  ],
+  "updatedAt": "2026-12-27T21:12:56.587Z"
+}

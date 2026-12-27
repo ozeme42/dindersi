@@ -1,0 +1,82 @@
+{
+  "concepts": [
+    "Tecvit",
+    "Medd-i Arız",
+    "Medd-i Lazım",
+    "Medd-i Lin",
+    "İzhar",
+    "İklap",
+    "Yüzünden Okuma",
+    "Ezber",
+    "Meal",
+    "Mesaj"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Tecvit",
+      "definition": "Kur'an-ı Kerim'in harflerini mahreçlerine ve kurallarına uyarak güzel bir şekilde okuma ilmidir."
+    },
+    {
+      "concept": "Medd-i Arız",
+      "definition": "Med harfinden sonra geçici (arızi) sükûn gelmesi durumunda okuyuşu bir miktar uzatma kuralıdır."
+    },
+    {
+      "concept": "Medd-i Lazım",
+      "definition": "Med harfinden sonra asli sükün bulunması hâlinde kelimenin dört elif miktarı uzatılmasıdır."
+    },
+    {
+      "concept": "Medd-i Lin",
+      "definition": "Kendisinden önce üstün harekeli harf bulunan cezimli vav veya ye harfinden sonra sükûn gelmesiyle oluşan yumuşak uzatma kuralıdır."
+    },
+    {
+      "concept": "İzhar",
+      "definition": "Nun-i sakin veya tenvinden sonra izhar harfleri geldiğinde nun sesini belli ederek okumaktır."
+    },
+    {
+      "concept": "İklap",
+      "definition": "Nun-i sakin veya tenvinden sonra be harfi geldiğinde nun sesinin mim sesine çevrilmesidir."
+    },
+    {
+      "concept": "Yüzünden Okuma",
+      "definition": "Kur'an-ı Kerim'i mushaftan bakarak harf ve hareke kurallarına dikkat edip sesli okuma çalışmasıdır."
+    },
+    {
+      "concept": "Ezber",
+      "definition": "Belirlenen sure ve ayetleri hafızaya alarak hatasız ve usulüne uygun şekilde okuma becerisidir."
+    },
+    {
+      "concept": "Meal",
+      "definition": "Kur'an ayetlerinin Arapça aslının birebir kelime karşılığı olmaksızın başka bir dildeki manasıdır."
+    },
+    {
+      "concept": "Mesaj",
+      "definition": "Ayet ve surelerin insanlara ahlaki, dini ve sosyal hayatlarında rehberlik eden ana ilkeleridir."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] KUR'AN OKUMA İLKELERI",
+    "1. Kur'an-ı Kerim tecvit kurallarına ve mahreçlerine dikkat edilerek okunmalıdır.",
+    "2. Medd-i arız, medd-i lazım ve medd-i lin uzatma kuralları yerinde uygulanmalıdır.",
+    "3. İzhar ve iklap kuralları nun-i sakin ve tenvin okunuşunda büyük önem taşır.",
+    "[BAŞLIK] EZBER SURELERI VE ANLAMLARI",
+    "4. Kâfirun, Fil, Kureyş ve Maun sureleri 7. sınıf müfredatında ezberlenecek surelerdir.",
+    "5. Ezberlenen her surenin Türkçe anlamı bilinmeli ve mesajları hayata geçirilmelidir.",
+    "6. Bakara, Mülk ve Fetih sureleri yüzünden okuma çalışmalarının temel metinleridir.",
+    "[BAŞLIK] UYGULAMA ÇALIŞMALARI",
+    "7. Okuma hızını artırmak için metinler en az on defa sesli olarak okunmalıdır.",
+    "8. Grup çalışmalarında arkadaşlar birbirlerinin tecvit hatalarını nazikçe düzeltmelidir."
+  ],
+  "activitySentences": [
+    "Tecvit Kur'an'ı kurallarına uygun güzel okuma ilmidir.",
+    "Medd-i arız geçici sükûnla oluşur.",
+    "Medd-i lazım kalıcı sükûnla oluşur.",
+    "İzhar nun sesinin açıkça okunmasıdır.",
+    "İklap nun sesinin mim sesine çevrilmesidir.",
+    "Yüzünden okuma Mushaf'a bakarak yapılan sesli okumadır.",
+    "Kâfirun Fil Kureyş ve Maun sureleri ezberlenecek surelerdir.",
+    "Bakara Kur'an-ı Kerim'in en uzun suresidir.",
+    "Bakara Mülk ve Fetih sureleri yüzünden okunur.",
+    "Ezberlenen surelerin anlamları da öğrenilmelidir."
+  ],
+  "updatedAt": "2026-12-27T21:12:56.687Z"
+}

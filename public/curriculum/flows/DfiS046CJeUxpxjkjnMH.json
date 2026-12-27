@@ -1,0 +1,412 @@
+[
+  {
+    "type": "hookQuestion",
+    "isPublished": true,
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Kur'an'ı kurallarına uygun ve akıcı okumak için neler yapmalıyız?",
+    "thoughtStarter": "Tecvit kurallarını uygulamanın doğru anlamaya katkısını arkadaşlarınızla tartışın."
+  },
+  {
+    "type": "objectiveList",
+    "isPublished": true,
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "1. Ünitenin Amacı ve Kapsamı konusunu açıklayabileceksiniz.",
+      "2. Bakara Suresi ve Ayetleri konusunu açıklayabileceksiniz.",
+      "3. Mülk ve Fetih Sureleri konusunu açıklayabileceksiniz.",
+      "4. Ezberlenecek Kısa Sureler konusunu açıklayabileceksiniz.",
+      "5. Uygulama ve Okuma Çalışmaları konusunu açıklayabileceksiniz.",
+      "Konuyla ilgili temel kavramları ve kuralları günlük Kur'an okumamıza uygulayabileceksiniz."
+    ]
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Tecvit",
+        "definition": "Kur'an-ı Kerim'in harflerini mahreçlerine ve kurallarına uyarak güzel bir şekilde okuma ilmidir."
+      },
+      {
+        "concept": "Medd-i Arız",
+        "definition": "Med harfinden sonra geçici (arızi) sükûn gelmesi durumunda okuyuşu bir miktar uzatma kuralıdır."
+      },
+      {
+        "concept": "Medd-i Lazım",
+        "definition": "Med harfinden sonra asli sükün bulunması hâlinde kelimenin dört elif miktarı uzatılmasıdır."
+      },
+      {
+        "concept": "Medd-i Lin",
+        "definition": "Kendisinden önce üstün harekeli harf bulunan cezimli vav veya ye harfinden sonra sükûn gelmesiyle oluşan yumuşak uzatma kuralıdır."
+      },
+      {
+        "concept": "İzhar",
+        "definition": "Nun-i sakin veya tenvinden sonra izhar harfleri geldiğinde nun sesini belli ederek okumaktır."
+      },
+      {
+        "concept": "İklap",
+        "definition": "Nun-i sakin veya tenvinden sonra be harfi geldiğinde nun sesinin mim sesine çevrilmesidir."
+      },
+      {
+        "concept": "Yüzünden Okuma",
+        "definition": "Kur'an-ı Kerim'i mushaftan bakarak harf ve hareke kurallarına dikkat edip sesli okuma çalışmasıdır."
+      },
+      {
+        "concept": "Ezber",
+        "definition": "Belirlenen sure ve ayetleri hafızaya alarak hatasız ve usulüne uygun şekilde okuma becerisidir."
+      },
+      {
+        "concept": "Meal",
+        "definition": "Kur'an ayetlerinin Arapça aslının birebir kelime karşılığı olmaksızın başka bir dildeki manasıdır."
+      },
+      {
+        "concept": "Mesaj",
+        "definition": "Ayet ve surelerin insanlara ahlaki, dini ve sosyal hayatlarında rehberlik eden ana ilkeleridir."
+      }
+    ]
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "topicId": "DfiS046CJeUxpxjkjnMH"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "1. Ünitenin Amacı ve Kapsamı",
+    "content": "<ul><li><strong>Harf ve İşaretler:</strong> Kur&#x27;an-ı Kerim okunurken bazı harf ve işaretlere dikkat edilmesi okuyuş kalitesini artırır. Öğrenciler doğru mahreçler ile harfleri seslendirmelidir.</li><li><strong>Sure Okuma Çalışmaları:</strong> Bakara, Mülk ve Fetih sureleri tecvit kurallarına uygun şekilde okunmalıdır. Bu surelerin yüzünden okunması öğrencilerin becerilerini geliştirir.</li><li><strong>Tecvit Uygulamaları:</strong> Okuma esnasında medd-i arız, medd-i lazım ve medd-i lin kuralları titizlikle uygulanmalıdır. Ayrıca izhar ve iklap kuralları da yerinde seslendirilmelidir.</li><li><strong>Ezber Faaliyetleri:</strong> Kâfirun, Fil, Kureyş ve Maun sureleri usulüne uygun olarak ezberlenmelidir. Ezberlenen bu surelerin anlamları da ana hatlarıyla kavranmalıdır.</li><li><strong>Mesaj Çıkarma:</strong> Anlamları öğrenilen surelerden günlük hayat için önemli mesaj ve ilkeler çıkarılmalıdır. Bu sayede ayetlerin hayatımıza rehberlik etmesi sağlanır.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "2. Bakara Suresi ve Ayetleri",
+    "content": "<ul><li><strong>Sure Tanıtımı:</strong> Bakara suresi Kur&#x27;an-ı Kerim&#x27;in en uzun suresi olup Medine döneminde inmiştir. İçerisinde pek çok hukuki, ahlaki ve ilahi hüküm barındırır.</li><li><strong>Okuma Pratikleri:</strong> Bakara suresinin belirlenen sayfa aralıkları yüzünden akıcı bir şekilde okunur. Öğrenciler bu süreçte öğretmenlerinin okuyuşunu örnek alırlar.</li><li><strong>Hüküm ve İlkeler:</strong> Bakara suresindeki ayetler insanlara iman, ibadet ve ahlak konularında rehberlik eder. Ayetlerin meallerini okumak kalbi huzur ve bilinç kazandırır.</li><li><strong>Toplumsal Hayat:</strong> Surede yer alan ayetler toplum düzenini ve adalet anlayışını pekiştiren ilkeler sunar. İnsan hakları ve yardımlaşma konuları önemle vurgulanır.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "3. Mülk ve Fetih Sureleri",
+    "content": "<ul><li><strong>Mülk Suresi:</strong> Mülk suresi kâinatın yaratılışını, ilahi kudreti ve insanın sorumluluklarını hatırlatır. Her gece okunması tavsiye edilen faziletli sureler arasındadır.</li><li><strong>Fetih Suresi:</strong> Fetih suresi Mekke&#x27;nin fethine zemin hazırlayan Hudeybiye Antlaşması sonrasında inmiştir. Müminlere zafer, sebat ve güven duygusu aşılar.</li><li><strong>Seslendirme Kuralları:</strong> Bu sureler okunurken med ve gunne kurallarına harfiyen riayet edilmesi gerekir. Ses tonunun ayetlerin anlamına uygun olarak ayarlanması önemlidir.</li><li><strong>Tarihi Bağlam:</strong> Surelerin nüzul sebepleri ve tarihî arka planı öğrencilerin anlamasını kolaylaştırır. Ayetlerin verdiği mesajlar günümüz insanına da hitap eder.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "4. Ezberlenecek Kısa Sureler",
+    "content": "<ul><li><strong>Kâfirun Suresi:</strong> Kâfirun suresi inanç konularında net bir duruş sergilemeyi ve tevhit inancını korumayı öğretir. Dinî konularda hiçbir taviz verilmeyeceğini vurgular.</li><li><strong>Fil Suresi:</strong> Fil suresi Kabe&#x27;yi yıkmaya gelen Ebrehe ve ordusunun ilahi bir cezayla yok edilişini anlatır. Allah&#x27;ın kutsal mekânları koruduğunu gösteren tarihi bir derstir.</li><li><strong>Kureyş Suresi:</strong> Kureyş suresi Kureyş kabilesine sağlanan güvenlik ve ticaret imkânlarını hatırlatır. İnsanların kendilerini rızıklandıran Allah&#x27;a şükretmesi gerektiğini bildirir.</li><li><strong>Maun Suresi:</strong> Maun suresi yardımlaşmayı engelleyen, namazında duyarsız olan ve yetimi itip kakan kimseleri kınar. Gerçek dindarlığın güzel ahlakla tamamlandığını öğretir.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "5. Uygulama ve Okuma Çalışmaları",
+    "content": "<ul><li><strong>Grup Çalışmaları:</strong> Öğretmen rehberliğinde ikişerli gruplar oluşturularak yüzünden okuma pratikleri yapılır. Arkadaşların hataları tespit edilerek okuyuşlar karşılıklı geliştirilir.</li><li><strong>Kronometre Takibi:</strong> Yüzünden okunan her bölüm en az on defa tekrar edilerek hız ve akıcılık kazanılır. İlk ve son okuma süreleri kronometre ile ölçülüp bir çizelgeye kaydedilir.</li><li><strong>Dinleme Yöntemi:</strong> Ayetler Diyanet İşleri Başkanlığının resmi kaynaklarından veya uzman seslerden dinlenir. Dinleme esnasında tecvit kuralları kurşun kalemle kitap üzerinde işaretlenir.</li><li><strong>Sürekli Gelişim:</strong> Düzenli tekrarlar ve sabırlı çalışmalar sayesinde Kur&#x27;an okuma becerisi zamanla mükemmelleşir. Öğrenciler bu süreçte seslerini doğru kullanmayı öğrenir.</li></ul>"
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Tecvit",
+        "definition": "Kur'an-ı Kerim'in harflerini mahreçlerine ve kurallarına uyarak güzel bir şekilde okuma ilmidir."
+      },
+      {
+        "term": "Medd-i Arız",
+        "definition": "Med harfinden sonra geçici (arızi) sükûn gelmesi durumunda okuyuşu bir miktar uzatma kuralıdır."
+      },
+      {
+        "term": "Medd-i Lazım",
+        "definition": "Med harfinden sonra asli sükün bulunması hâlinde kelimenin dört elif miktarı uzatılmasıdır."
+      },
+      {
+        "term": "Medd-i Lin",
+        "definition": "Kendisinden önce üstün harekeli harf bulunan cezimli vav veya ye harfinden sonra sükûn gelmesiyle oluşan yumuşak uzatma kuralıdır."
+      },
+      {
+        "term": "İzhar",
+        "definition": "Nun-i sakin veya tenvinden sonra izhar harfleri geldiğinde nun sesini belli ederek okumaktır."
+      },
+      {
+        "term": "İklap",
+        "definition": "Nun-i sakin veya tenvinden sonra be harfi geldiğinde nun sesinin mim sesine çevrilmesidir."
+      },
+      {
+        "term": "Yüzünden Okuma",
+        "definition": "Kur'an-ı Kerim'i mushaftan bakarak harf ve hareke kurallarına dikkat edip sesli okuma çalışmasıdır."
+      },
+      {
+        "term": "Ezber",
+        "definition": "Belirlenen sure ve ayetleri hafızaya alarak hatasız ve usulüne uygun şekilde okuma becerisidir."
+      },
+      {
+        "term": "Meal",
+        "definition": "Kur'an ayetlerinin Arapça aslının birebir kelime karşılığı olmaksızın başka bir dildeki manasıdır."
+      },
+      {
+        "term": "Mesaj",
+        "definition": "Ayet ve surelerin insanlara ahlaki, dini ve sosyal hayatlarında rehberlik eden ana ilkeleridir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "correctAnswer": "EZBER",
+        "scrambledWord": "RZEBE",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ezber\""
+      },
+      {
+        "correctAnswer": "MEAL",
+        "scrambledWord": "MAEL",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Meal\""
+      },
+      {
+        "correctAnswer": "MESAJ",
+        "scrambledWord": "ESJMA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mesaj\""
+      },
+      {
+        "correctAnswer": "TECVIT",
+        "scrambledWord": "IVCETT",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tecvit\""
+      },
+      {
+        "correctAnswer": "İKLAP",
+        "scrambledWord": "ALİPK",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İklap\""
+      },
+      {
+        "correctAnswer": "İZHAR",
+        "scrambledWord": "AZHRİ",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İzhar\""
+      },
+      {
+        "correctAnswer": "YÜZÜNDEN OKUMA",
+        "scrambledWord": "ÜAYÜZEKNOU NDM",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Yüzünden Okuma\""
+      }
+    ]
+  },
+  {
+    "type": "categoryTable",
+    "isPublished": true,
+    "title": "1. Okunacak Sure ve Ayetler - Sınıflandırma Tablosu",
+    "tableTitle": "1. Okunacak Sure ve Ayetler Kavram ve Bilgi Tablosu",
+    "description": "Kur'an-ı Kerim'i kuralına uygun okuma, tecvit kuralları ve ezber sureleri.",
+    "categories": [
+      {
+        "name": "1. Ünitenin Amacı ve Kapsamı",
+        "badge": "Kur'an-ı Kerim'i güzel okuma ve anlama çalışm",
+        "color": "emerald",
+        "items": [
+          "Harf ve İşaretler: Kur'an-ı Kerim okunurken bazı harf ve işaretlere dikkat edilmesi okuyuş kalitesini artırır. Öğrenciler doğru mahreçler ile harfleri seslendirmelidir.",
+          "Sure Okuma Çalışmaları: Bakara, Mülk ve Fetih sureleri tecvit kurallarına uygun şekilde okunmalıdır. Bu surelerin yüzünden okunması öğrencilerin becerilerini geliştirir."
+        ]
+      },
+      {
+        "name": "2. Bakara Suresi ve Ayetleri",
+        "badge": "Bakara suresinden seçilen ayetlerin okunması ",
+        "color": "amber",
+        "items": [
+          "Sure Tanıtımı: Bakara suresi Kur'an-ı Kerim'in en uzun suresi olup Medine döneminde inmiştir. İçerisinde pek çok hukuki, ahlaki ve ilahi hüküm barındırır.",
+          "Okuma Pratikleri: Bakara suresinin belirlenen sayfa aralıkları yüzünden akıcı bir şekilde okunur. Öğrenciler bu süreçte öğretmenlerinin okuyuşunu örnek alırlar."
+        ]
+      },
+      {
+        "name": "3. Mülk ve Fetih Sureleri",
+        "badge": "Mülk ve Fetih surelerinin okunması ve temel ö",
+        "color": "indigo",
+        "items": [
+          "Mülk Suresi: Mülk suresi kâinatın yaratılışını, ilahi kudreti ve insanın sorumluluklarını hatırlatır. Her gece okunması tavsiye edilen faziletli sureler arasındadır.",
+          "Fetih Suresi: Fetih suresi Mekke'nin fethine zemin hazırlayan Hudeybiye Antlaşması sonrasında inmiştir. Müminlere zafer, sebat ve güven duygusu aşılar."
+        ]
+      }
+    ]
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Kâfirun Fil Kureyş ve Maun sureleri ezberlenecek surelerdir",
+    "scrambledSentence": "ve Fil ezberlenecek surelerdir Kureyş Kâfirun sureleri Maun"
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Tecvit Kur'an'ı kurallarına uygun güzel okuma ilmidir",
+    "scrambledSentence": "kurallarına ilmidir uygun güzel Tecvit okuma Kur'an'ı"
+  },
+  {
+    "type": "trueFalseList",
+    "isPublished": true,
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "questions": [
+      {
+        "statement": "Bakara Suresi Medine döneminde inmiştir.",
+        "isTrue": true
+      },
+      {
+        "statement": "Bakara Suresi hukuki, ahlaki ve ilahi hükümler içeren en uzun suredir.",
+        "isTrue": true
+      },
+      {
+        "statement": "Mülk Suresi her gece okunması tavsiye edilen faziletli sureler arasındadır.",
+        "isTrue": true
+      },
+      {
+        "statement": "Fetih Suresi Mekke'nin fethinden çok sonra indirilmiştir.",
+        "isTrue": false
+      }
+    ]
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 1",
+    "question": "Kur'an-ı Kerim'in harflerini mahreçlerine ve kurallarına uyarak güzel okumayı öğreten ilim hangisidir?",
+    "options": [
+      "Tecvit",
+      "Tefsir",
+      "Meal",
+      "Siyer"
+    ],
+    "correctAnswer": "Tecvit"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 2",
+    "question": "Med harflerinden sonra geçici bir sükûn gelmesiyle oluşan uzatma kuralı hangisidir?",
+    "options": [
+      "Medd-i arız",
+      "Medd-i lazım",
+      "Medd-i lin",
+      "Medd-i tabii"
+    ],
+    "correctAnswer": "Medd-i arız"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 3",
+    "question": "Medd-i lazımda kelime kaç elif miktarı uzatılır?",
+    "options": [
+      "Dört elif",
+      "Bir elif",
+      "İki elif",
+      "Üç elif"
+    ],
+    "correctAnswer": "Dört elif"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kur'an-ı Kerim'i harflerin mahreçlerine uyarak güzel okumayı öğreten ilme ___ denir.",
+    "options": [
+      "tecvit",
+      "meal",
+      "tefsir",
+      "hadis"
+    ],
+    "correctAnswer": "tecvit"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Kur'an okurken durulduğunda ortaya çıkıp geçilince kaybolan sükûna ___ sükûn denir.",
+    "options": [
+      "arızi",
+      "lazımi",
+      "asli",
+      "daimî"
+    ],
+    "correctAnswer": "arızi"
+  },
+  {
+    "type": "notebookNote",
+    "isPublished": true,
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1. Okunacak Sure ve Ayetler - Önemli Ders Notları & Anahtar Kavramlar",
+    "suggestedMinutes": 6,
+    "notes": [
+      "[BAŞLIK] KUR'AN OKUMA İLKELERI",
+      "1. Kur'an-ı Kerim tecvit kurallarına ve mahreçlerine dikkat edilerek okunmalıdır.",
+      "2. Medd-i arız, medd-i lazım ve medd-i lin uzatma kuralları yerinde uygulanmalıdır.",
+      "3. İzhar ve iklap kuralları nun-i sakin ve tenvin okunuşunda büyük önem taşır.",
+      "[BAŞLIK] EZBER SURELERI VE ANLAMLARI",
+      "4. Kâfirun, Fil, Kureyş ve Maun sureleri 7. sınıf müfredatında ezberlenecek surelerdir.",
+      "5. Ezberlenen her surenin Türkçe anlamı bilinmeli ve mesajları hayata geçirilmelidir.",
+      "6. Bakara, Mülk ve Fetih sureleri yüzünden okuma çalışmalarının temel metinleridir.",
+      "[BAŞLIK] UYGULAMA ÇALIŞMALARI",
+      "7. Okuma hızını artırmak için metinler en az on defa sesli olarak okunmalıdır.",
+      "8. Grup çalışmalarında arkadaşlar birbirlerinin tecvit hatalarını nazikçe düzeltmelidir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Tecvit",
+        "definition": "Kur'an-ı Kerim'in harflerini mahreçlerine ve kurallarına uyarak güzel bir şekilde okuma ilmidir."
+      },
+      {
+        "concept": "Medd-i Arız",
+        "definition": "Med harfinden sonra geçici (arızi) sükûn gelmesi durumunda okuyuşu bir miktar uzatma kuralıdır."
+      },
+      {
+        "concept": "Medd-i Lazım",
+        "definition": "Med harfinden sonra asli sükün bulunması hâlinde kelimenin dört elif miktarı uzatılmasıdır."
+      },
+      {
+        "concept": "Medd-i Lin",
+        "definition": "Kendisinden önce üstün harekeli harf bulunan cezimli vav veya ye harfinden sonra sükûn gelmesiyle oluşan yumuşak uzatma kuralıdır."
+      },
+      {
+        "concept": "İzhar",
+        "definition": "Nun-i sakin veya tenvinden sonra izhar harfleri geldiğinde nun sesini belli ederek okumaktır."
+      },
+      {
+        "concept": "İklap",
+        "definition": "Nun-i sakin veya tenvinden sonra be harfi geldiğinde nun sesinin mim sesine çevrilmesidir."
+      },
+      {
+        "concept": "Yüzünden Okuma",
+        "definition": "Kur'an-ı Kerim'i mushaftan bakarak harf ve hareke kurallarına dikkat edip sesli okuma çalışmasıdır."
+      },
+      {
+        "concept": "Ezber",
+        "definition": "Belirlenen sure ve ayetleri hafızaya alarak hatasız ve usulüne uygun şekilde okuma becerisidir."
+      },
+      {
+        "concept": "Meal",
+        "definition": "Kur'an ayetlerinin Arapça aslının birebir kelime karşılığı olmaksızın başka bir dildeki manasıdır."
+      },
+      {
+        "concept": "Mesaj",
+        "definition": "Ayet ve surelerin insanlara ahlaki, dini ve sosyal hayatlarında rehberlik eden ana ilkeleridir."
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "💡 Anahtar Çıkarımlar & İpuçları",
+    "content": "<ul><li><strong>Tecvit Kurallarına Dikkat:</strong> Kur&#x27;an okunurken harflerin mahreçlerine uyulmalı ve med kuralları kesinlikle ihmal edilmemelidir.</li><li><strong>Ezber ve Anlam Bütünlüğü:</strong> Sureleri sadece ezberlemek yetmez; ayetlerin Türkçe anlamları da öğrenilerek hayatımıza yansıtılmalıdır.</li><li><strong>Yüzünden Okuma Pratiği:</strong> Akıcı ve hatasız okuma ancak düzenli tekrarlar ve kronometreli takip çalışmalarıyla elde edilir.</li><li><strong>Ayetlerden Mesaj Çıkarma:</strong> Okunan ve ezberlenen surelerin ana fikirleri kavranarak güzel ahlak ilkeleri günlük yaşama aktarılmalıdır.</li></ul>"
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "topicId": "DfiS046CJeUxpxjkjnMH"
+  }
+]

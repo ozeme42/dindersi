@@ -1,0 +1,472 @@
+[
+  {
+    "id": "maLml3feteUJPWZTEbgg",
+    "type": "concept",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Tecvit"
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "r3eUKxtQoDom3RZurnW1",
+    "type": "concept",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Med"
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "9gcIgwCDavTZSNFojeL2",
+    "type": "concept",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Arızi Sükûn"
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "PvvjAkoT0SMWxlSG2Y5T",
+    "type": "concept",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Lazımi Sükûn"
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "gpwVQ92am5c3iO8XaBbt",
+    "type": "concept",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Meddiarız"
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "rN3x3woThJ2wqLd3egOW",
+    "type": "concept",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Meddilazım"
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "holosTZkIVhlr14os4u0",
+    "type": "concept",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Lin Harfi"
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "CgtWsvedGnxxezLiGw0s",
+    "type": "concept",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Meddilin"
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "up4aGXaSRo7RDEAYMP7t",
+    "type": "concept",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Tenvin"
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "HUUgo2hokg1VVmtfEF7k",
+    "type": "concept",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Sakin Nun"
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "4Ayy0BjOq5bYtiQ59pfI",
+    "type": "concept",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "İhfa"
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "fVyHD3NVDOXszxuMdV2M",
+    "type": "concept",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "İzhar"
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "97c4486LlFwiGMQ4zupv",
+    "type": "concept",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "İklap"
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "vxBPs3j3VxEpxP2MxU3b",
+    "type": "concept",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Gunne"
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "C89gvP1y9VK2QGl5BdkO",
+    "type": "definition",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Tecvit",
+      "definition": "Kur'an-ı Kerim'i harflerin mahreçlerine ve kurallarına uyarak güzel okumayı öğreten ilim dalıdır."
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "2Y5LKT3xA43GoTCguhLC",
+    "type": "definition",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Med",
+      "definition": "Med harfleri olan elif, vav ve ye ile sesin uzatılarak okunması işlemidir."
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "ie5nBpqt2l5WDyiWzIeR",
+    "type": "definition",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Arızi Sükûn",
+      "definition": "Kur'an okunurken durulduğunda ortaya çıkan, geçildiğinde ise kaybolan geçici sükûndur."
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "9e5ceonM3mdyZ9UD9uqa",
+    "type": "definition",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Lazımi Sükûn",
+      "definition": "Durulduğunda da geçildiğinde de var olan cezimli veya şeddeli kalıcı sükûndur."
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "ZIj93fkGRiuQJgUFCYLg",
+    "type": "definition",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Meddiarız",
+      "definition": "Med harflerinden sonra arızi sükûn gelmesi durumunda oluşan uzatma kuralıdır."
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "EAyxVg10og9rdmW5sr9t",
+    "type": "definition",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Meddilazım",
+      "definition": "Med harflerinden sonra lazımi sükûn gelmesi durumunda yapılan uzun uzatmadır."
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "qEsB02MUjtrPRF4aiAec",
+    "type": "definition",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Lin Harfi",
+      "definition": "Üstün harekeli bir harften sonra gelen cezimli vav veya cezimli ye harfleridir."
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "xmn8fGD68TitWqmOTy5b",
+    "type": "definition",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Meddilin",
+      "definition": "Lin harflerinden sonra sükûn gelmesiyle oluşan yumuşak sesli uzatma kuralıdır."
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "419UZciSyhmyZtyMJYZ1",
+    "type": "definition",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Tenvin",
+      "definition": "Kelime sonlarında bulunan iki üstün, iki esre ve iki ötre ses veren eklerdir."
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "cXlpbqrBHzLYJ9mVZ3mN",
+    "type": "definition",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Sakin Nun",
+      "definition": "Kelimenin ortasında veya sonunda yer alan cezimli nun harfi demektir."
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "09LbToYRMd4BLRbUm2fC",
+    "type": "definition",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "İhfa",
+      "definition": "Tenvin veya sakin nundan sonra on beş ihfa harfinden biri geldiğinde n sesini gizlemektir."
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "FDS4ITgJAViz78wwPgP5",
+    "type": "definition",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "İzhar",
+      "definition": "Sakin nun veya tenvinden sonra boğaz harfleri gelince nun sesini açıkça okumaktır."
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "MT6N75tFJyKoQE4dFvba",
+    "type": "definition",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "İklap",
+      "definition": "Tenvin veya sakin nundan sonra be harfi gelince nun sesini mim sesine çevirmektir."
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "IAIoDacjdoxxhw5MS9Kp",
+    "type": "definition",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Gunne",
+      "definition": "Sesin genizden getirilerek belirli bir miktar tutulması ve seslendirilmesidir."
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "vjajcAeW7yHnBxO0i5ca",
+    "type": "sentence",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Tecvit Kur'an'ı mahreçlerine uygun okumayı öğretir."
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "99cuFKjQR2SCitdI0hK5",
+    "type": "sentence",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Med elif vav ve ye harfleriyle sesi uzatmaktır."
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "mRspzLmF3jX5ZUr8MpEB",
+    "type": "sentence",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Arızi sükûn durulduğunda ortaya çıkar."
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "jyOkd2sPi0r3PxEfjd6m",
+    "type": "sentence",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Lazımi sükûn kalıcıdır."
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "4EUgqlq2h5efckfSOouj",
+    "type": "sentence",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Meddiarız arızi sükûnla oluşur."
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "FuiCFy4x7rBkHkyxImoI",
+    "type": "sentence",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Meddilazım dört elif miktarı uzatılır."
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "FgJWF7EoaF5MZNyHCyva",
+    "type": "sentence",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Lin harfi cezimli vav veya cezimli ye harfidir."
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "qAwpSIU7au3jfPy2zJ0u",
+    "type": "sentence",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "İhfa nun sesini gizlemektir."
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "nMrLJ0eKqHttNrEy9VWx",
+    "type": "sentence",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "İzhar nun sesini açıkça okumaktır."
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  },
+  {
+    "id": "qJC2YsMJkUX38n2NC2Tl",
+    "type": "sentence",
+    "topicId": "8XclbJO7kh9xMa9neqF6",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "İklapta nun sesi mim sesine çevrilir."
+    },
+    "createdAt": "2026-12-27T21:12:56.698Z",
+    "updatedAt": "2026-12-27T21:12:56.698Z"
+  }
+]

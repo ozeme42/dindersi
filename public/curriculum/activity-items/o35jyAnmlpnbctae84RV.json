@@ -1,0 +1,372 @@
+[
+  {
+    "id": "72DXPkrQTdusiNwMsunf",
+    "type": "concept",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Kâfirun Suresi"
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "kglTbiQOU9snsevf2x8D",
+    "type": "concept",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Fil Suresi"
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "dUl08b49JtndMDfi07uJ",
+    "type": "concept",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Kureyş Suresi"
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "9W7ZwtJxU31GBRyo4PlG",
+    "type": "concept",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Maun Suresi"
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "XlvEOfLc30lZsanNFGW3",
+    "type": "concept",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Meal"
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "BJLTXFEiS2XiXbcfqSFk",
+    "type": "concept",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "İhlas"
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "0fdbt1BIE0dcaLTmPzBI",
+    "type": "concept",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Tenvin"
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "rtta92ar9Dlm1Zy7LYfe",
+    "type": "concept",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "İhfa"
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "hNQ2yR0bZpOAOOo6wS54",
+    "type": "concept",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "İzhar"
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "k0gzasJTv9vtEFgma8cI",
+    "type": "concept",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Meddiarız"
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "LH8opuVZ8K7lWpcWc4JE",
+    "type": "definition",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Kâfirun Suresi",
+      "definition": "İslam dininin inanç esaslarında asla taviz verilemeyeceğini, hak ile batılın birbirinden tamamen ayrıldığını bildiren altı ayetlik kısa bir suredir."
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "hSDlmvRVJtgddC85XoRs",
+    "type": "definition",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Fil Suresi",
+      "definition": "Kâbe'yi yıkmak üzere gelen Ebrehe ve fil ordusunun ilahi bir azapla nasıl bozguna uğratıldığını konu edinen beş ayetlik bir ibret suresidir."
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "llIUXP9NqiHtcp21Exo4",
+    "type": "definition",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Kureyş Suresi",
+      "definition": "Kureyş kabilesine verilen güvenlik, ticari kolaylık ve rızık nimetlerini hatırlatarak onların sadece Allah'a kulluk etmelerini emreden dört ayetlik bir suredir."
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "9NE7mY9WmjhyOtlJcwEC",
+    "type": "definition",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Maun Suresi",
+      "definition": "Ahiret gününü yalanlayanları, namazı ciddiyetsiz kılanları, gösteriş yapanları ve yoksula yardım etmeyenleri eleştiren yedi ayetlik bir sosyal sorumluluk suresidir."
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "OK0HyWQUdLKlmJK2P1td",
+    "type": "definition",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Meal",
+      "definition": "Kur'an-ı Kerim ayetlerinin başka bir dildeki yaklaşık anlamlarını ifade etmek için kullanılan kelimedir, tam birebir çeviri anlamına gelmez."
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "J4tvIbEEg2dxkLdGC1yk",
+    "type": "definition",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "İhlas",
+      "definition": "Bütün ibadetleri ve davranışları yalnızca Allah'ın rızasını gözeterek hiçbir gösteriş ve çıkar karıştırmadan samimiyetle yerine getirmektir."
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "HX2K4Cmf9MHheEJWGcSt",
+    "type": "definition",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Tenvin",
+      "definition": "Arapça yazıda kelime sonlarında bulunan ve cezimli nun sesi veren iki üstün, iki esre ve iki ötre işaretlerinin ortak adıdır."
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "rS9coJqxOjFtNzjGsn8j",
+    "type": "definition",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "İhfa",
+      "definition": "Sakin nun veya tenvinden sonra ihfa harfleri geldiğinde nun sesini nûn ile mîm arasında hafif bir tını ve geniz sesleriyle gizleyerek okumaktır."
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "Bxafh1aWA2DyotE95fNn",
+    "type": "definition",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "İzhar",
+      "definition": "Sakin nun veya tenvinden sonra boğaz harflerinden biri geldiğinde nun sesini hiçbir tutulma veya genizleşme yapmadan açıkça okumaktır."
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "lrlnubrcSP9ZXT7u1RED",
+    "type": "definition",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "term": "Meddiarız",
+      "definition": "Med harflerinden sonra geçici bir durulma sebebiyle sükün arızi meydana geldiğinde harfin dört elif miktarı kadar uzatılarak okunması kuralıdır."
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "TxtoKQjn8yo1LgaC5wiL",
+    "type": "sentence",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Kâfirun Suresi altı ayettir."
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "xyDdjJORCjUEhuInkpuq",
+    "type": "sentence",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Kâfirun Suresi Mekke döneminde inmiştir."
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "msH7TXvxwEzBoFXJE2Hc",
+    "type": "sentence",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Fil Suresi Ebrehe ve ordusunun helakini anlatır."
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "nMDz4oLHMSx7C3OTT5kg",
+    "type": "sentence",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Fil Suresi beş ayettir."
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "Zg8KenxxREUNdtonO2EM",
+    "type": "sentence",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Kureyş Suresi dört ayettir."
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "V9kQ7NYlVdgl89Z79MCt",
+    "type": "sentence",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Kureyş Suresi güvenlik ve rızık nimetlerine şükrü öğretir."
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "ghoM7a5zrncRESGpAR66",
+    "type": "sentence",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Maun Suresi yedi ayettir."
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "kKLFTfHqQ0vXDUxcIWaD",
+    "type": "sentence",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Maun Suresi yetimi korumayı ve yardımlaşmayı öğütler."
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "JuTMkEJDqPDmSNAnGfB5",
+    "type": "sentence",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "Meal Kur'an ayetlerinin başka dildeki anlamıdır."
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  },
+  {
+    "id": "nB6wU7wVpQAkPd1f8ffK",
+    "type": "sentence",
+    "topicId": "o35jyAnmlpnbctae84RV",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "content": {
+      "text": "İhlas ibadetlerin yalnızca Allah rızası için yapılmasıdır."
+    },
+    "createdAt": "2026-12-27T21:12:56.708Z",
+    "updatedAt": "2026-12-27T21:12:56.708Z"
+  }
+]
