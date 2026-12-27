@@ -1,15 +1,69 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Yüce kitabımız Kur’an-ı Kerim’in nasıl bir iç düzene sahip olduğunu ve bize hangi ana konuları öğrettiğini hiç merak ettiniz mi?",
+    "thoughtStarter": "Kur'an-ı Kerim'in bölümleri ve hayatımıza rehberlik eden yönleri hakkında bildiklerimizi paylaşalım.",
+    "isPublished": true
+  },
+  {
     "type": "objectiveList",
     "title": "🎯 Ünite Öğrenme Hedefleri",
     "items": [
-      "Kur'an-ı Kerim'in tanımını yapabileceksiniz.",
-      "Kur'an-ı Kerim'in indiriliş süreci ve özelliklerini açıklayabileceksiniz.",
-      "Kur'an-ı Kerim'in güzel isimlerini sayabileceksiniz.",
-      "Ayet kavramını, durakları ve ayetlerin çeşitlerini (Mekki-Medeni) açıklayabileceksiniz.",
-      "Sure kavramını, surelerin özelliklerini ve isimlerini örneklerle açıklayabileceksiniz.",
-      "Cüz kavramını ve Kur'an-ı Kerim'in cüzlere ayrılmasının önemini kavrayabileceksiniz."
+      "Kur’an-ı Kerim’in iç düzenini ve bölümlerini tanır.",
+      "Kur’an-ı Kerim’in temel özelliklerini kavrar.",
+      "Kur’an-ı Kerim’in ana konularını sınıflandırır.",
+      "Kevser suresini okur, anlamını bilir ve hayatla ilişkilendirir."
     ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Medeni ayet",
+        "definition": ""
+      },
+      {
+        "concept": "Furkan",
+        "definition": ""
+      },
+      {
+        "concept": "Ayet",
+        "definition": ""
+      },
+      {
+        "concept": "Kur'an",
+        "definition": ""
+      },
+      {
+        "concept": "Mekki ayet",
+        "definition": ""
+      },
+      {
+        "concept": "Cüz",
+        "definition": ""
+      },
+      {
+        "concept": "Kelam",
+        "definition": ""
+      },
+      {
+        "concept": "Sure",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "isPublished": true
   },
   {
@@ -20,63 +74,190 @@
     "isPublished": true
   },
   {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Kur’an-ı Kerim, insanları aydınlığa ulaştıran, okuması ibadet olan ilahi bir rehberdir.",
+    "scrambledSentence": "Kur’an-ı ilahi insanları ibadet rehberdir. Kerim, ulaştıran, olan okuması aydınlığa bir",
+    "isPublished": true
+  },
+  {
     "type": "topicOutline",
     "title": "3.Kur’an-ı Kerim - Konu Başlıkları",
     "description": "Bu ünitede yer alan konuların bütüncül akışı:",
     "items": [
       {
         "number": 1,
-        "title": "Kur’an-ı Kerim’in İç Düzeni"
+        "title": "1. Kur’an-ı Kerim’in İç Düzeni"
       },
       {
         "number": 2,
-        "title": "Kur’an-ı Kerim’in Temel Özellikleri"
+        "title": "2. Kur’an-ı Kerim’in Temel Özellikleri"
       },
       {
         "number": 3,
-        "title": "Kur’an-ı Kerim’in Ana Konuları"
+        "title": "3. Kur’an-ı Kerim’in Ana Konuları"
       },
       {
         "number": 4,
-        "title": "Bir Sure Öğreniyorum: Kevser Suresi"
+        "title": "4. Bir Sure Öğreniyorum: Kevser Suresi"
       }
     ],
     "isPublished": true
   },
   {
     "type": "content",
-    "content": "<ul><li>Furkan</li><li>Mekki ayet</li><li>Hafız</li><li>Medeni ayet</li><li>Kur'an</li><li>Hatim</li><li>Sure</li><li>Kelam</li><li>Ayet</li><li>Cüz</li>",
-    "title": "1. Kur’an-ı Kerim’in İç Düzeni — Anahtar Kavramlar"
+    "title": "1. Kur’an-ı Kerim’in İç Düzeni",
+    "content": "<ul><li>Kur’an-ı Kerim <mark>114 sure</mark> ve <mark>30 cüz</mark>den oluşur.</li><li>Her cüz yirmi sayfadan meydana gelir ve başında <mark>cüz gülleri</mark> bulunur.</li><li>Mekke'de inenler <mark>Mekki</mark>, Medine'de inenler <mark>Medeni</mark> olarak adlandırılır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-u-GzKsyNP1xTvEqZ7JwosQ-10-1",
+        "question": "Kur'an-ı Kerim kaç cüzden oluşur?",
+        "options": [
+          "20 cüz",
+          "40 cüz",
+          "30 cüz",
+          "114 cüz"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-u-GzKsyNP1xTvEqZ7JwosQ-10-2",
+        "question": "Kur'an'ın en kısa suresi hangisidir?",
+        "options": [
+          "Fatiha Suresi",
+          "İhlas Suresi",
+          "Nas Suresi",
+          "Kevser Suresi"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-u-GzKsyNP1xTvEqZ7JwosQ-10-3",
+        "question": "Hz. Peygamber'in Medine'de inen ayetlerine ne denir?",
+        "options": [
+          "Medeni",
+          "Mekki",
+          "Sure",
+          "Cüz"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
   },
   {
     "type": "content",
-    "content": "<ul><li>Hidayet</li><li>İlahi Kitap</li><li>Kıssa</li><li>Ahiret Hayatı</li><li>Sünnet</li><li>Peygamber</li><li>Kur’an-ı Kerim</li><li>Salih Amel</li><li>Akıl</li>",
-    "title": "2. Kur’an-ı Kerim’in Temel Özellikleri — Anahtar Kavramlar"
+    "title": "2. Kur’an-ı Kerim’in Temel Özellikleri",
+    "content": "<ul><li>İnsanlığı kötülükten alıkoyup iyiliğe yönelten <mark>son ilahi kitap</mark>tır.</li><li>Hz. Muhammed'e vahiy yoluyla indirilmiş ve okunması <mark>ibadet</mark> sayılmıştır.</li><li>Tüm insanlığa doğru yolu gösteren evrensel bir <mark>rehber</mark>dir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Kur’an-ı Kerim toplam [1] sureden meydana gelmektedir.\nKur'an'ın yirmi sayfadan oluşan her bir bölümüne [2] denir.\nKevser suresi toplam [3] ayetten oluşmaktadır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "114",
+        "hint": "Sure sayısı"
+      },
+      {
+        "id": "2",
+        "targetWord": "cüz",
+        "hint": "Yirmi sayfalık bölüm"
+      },
+      {
+        "id": "3",
+        "targetWord": "üç",
+        "hint": "En kısa surenin ayet sayısı"
+      }
+    ],
+    "distractors": [
+      "30",
+      "ayet"
+    ]
   },
   {
     "type": "content",
-    "title": "2. Kur’an-ı Kerim’in Temel Özellikleri — Kur'an-ı Kerim: İnsanlığa Yol Gösterici",
-    "content": "<ul><ul><li>Kur'an-ı Kerim, ilk insandan son peygambere kadar gönderilen peygamberler aracılığıyla insanlara doğru yolu gösteren Yüce Allah'ın son ilahi kitabıdır.</li><li>Okunması, anlaşılması ve hayatın tüm alanlarında yaşanması için indirilmiş, insanlara rehberlik eden bir kılavuzdur.</li><li>Onu kendisine rehber edinen toplumlar, tüm insanlığa örnek teşkil eder.</li></ul></ul>"
+    "title": "3. Kur’an-ı Kerim’in Ana Konuları",
+    "content": "<ul><li>Kur’an'ın temel konuları arasında <mark>inanç</mark>, <mark>ibadet</mark> ve <mark>ahlak</mark> yer alır.</li><li>Bireysel ve toplumsal hayata dair <mark>düzenlemeler</mark> ve nasihatler barındırır.</li><li>Geçmiş peygamberlerin hayatından ibretlik <mark>kıssalar</mark> anlatılır.</li></ul>",
+    "isPublished": true
   },
   {
     "type": "content",
-    "title": "3. Kur’an-ı Kerim’in Ana Konuları — Anahtar Kavramlar",
-    "content": "<ul><li>Sure</li><li>Sosyal Hayat</li><li>Salih Amel</li><li>Kur’an-ı Kerim</li><li>Ahlak</li><li>Melek</li><li>Ahiret</li><li>İnanç (İtikat)</li><li>İbadet</li><li>Kıssa</li>"
+    "title": "4. Bir Sure Öğreniyorum: Kevser Suresi",
+    "content": "<ul><li>Kevser suresi üç ayetten oluşur ve Kur’an’ın <mark>en kısa suresi</mark>dir.</li><li>Kelime anlamı olarak <mark>bolluk, bereket ve hayır</mark> demektir.</li><li>Hz. Peygamber'e teselli ve müjde vermek amacıyla <mark>Mekke döneminde</mark> indirilmiştir.</li></ul>",
+    "isPublished": true
   },
   {
-    "type": "content",
-    "title": "3. Kur’an-ı Kerim’in Ana Konuları — Kur'an-ı Kerim'in Rehberliği",
-    "content": "<ul><ul><li>Kur'an-ı Kerim, insanlara doğru yolu gösteren mesajlar içerir.</li><li>İnsanın bireysel ve toplumsal hayatında rehberlik eder.</li><li>İnsanın Allah'a (cc), yaşadığı topluma ve çevresine karşı görev ve sorumluluklarını bildirir.</li><li>İnanç, ibadet, ahlak, bireysel ve toplumsal hayatla ilgili düzenlemeler ve kıssalar gibi pek çok konuyu ele alır.</li></ul></ul>"
-  },
-  {
-    "title": "4. Bir Sure Öğreniyorum: Kevser Suresi — Anahtar Kavramlar",
-    "type": "content",
-    "content": "<ul><li>Kevser (Kelime)</li><li>Müşrik</li><li>Kevser Suresi</li><li>Ebter</li><li>Nahr Suresi</li><li>Kevser (Nehir)</li><li>Nesil</li>"
-  },
-  {
-    "content": "<ul>Kevser Suresi, Kur'an-ı Kerim'in en kısa suresidir ve üç ayetten oluşur. Adını ilk ayetinde geçen \"kevser\" kelimesinden alır. Kevser; bolluk, bereket, maddi ve manevi çokluk, neslin çoğalması, iyilik ve hayır gibi anlamlara gelir. Hz. Muhammed'in (sav) cennette müminlerle buluşacağı nehir veya havuz da kevser olarak adlandırılır. İkinci ayetinde kurbandan bahsedildiği için \"Nahr Suresi\" adıyla da anılır.</ul>",
-    "title": "4. Bir Sure Öğreniyorum: Kevser Suresi — Kevser Suresi'nin Tanımı ve Anlamı",
-    "type": "content"
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-u-GzKsyNP1xTvEqZ7JwosQ-14-1",
+        "question": "Aşağıdakilerden hangisi Kur'an'ın ana konularından biri değildir?",
+        "options": [
+          "İnanç",
+          "İbadet",
+          "Ticari borsa işlemleri",
+          "Ahlak"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-u-GzKsyNP1xTvEqZ7JwosQ-14-2",
+        "question": "Kevser kelimesinin sözlük anlamı nedir?",
+        "options": [
+          "Sabır ve namaz",
+          "Hac ve kurban",
+          "Adalet ve dürüstlük",
+          "Bolluk ve bereket"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-u-GzKsyNP1xTvEqZ7JwosQ-14-3",
+        "question": "Kur'an'ın ilk suresi hangisidir?",
+        "options": [
+          "Fatiha",
+          "Nas",
+          "Kevser",
+          "Bakara"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-u-GzKsyNP1xTvEqZ7JwosQ-14-4",
+        "question": "Mekke'de inen ayetler için kullanılan ifade hangisidir?",
+        "options": [
+          "Medeni",
+          "Mekki",
+          "Cüz",
+          "Furkan"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-u-GzKsyNP1xTvEqZ7JwosQ-14-5",
+        "question": "Kur'an'ın doğru ile yanlışı ayırt eden anlamındaki ismi nedir?",
+        "options": [
+          "Kelam",
+          "Ayet",
+          "Furkan",
+          "Sure"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
   },
   {
     "type": "flashcard",
@@ -92,11 +273,11 @@
       },
       {
         "term": "Ayet",
-        "definition": "Kur'an surelerini oluşturan harf, kelime veya cümlelerden oluşurum. Küçük yuvarlak işaretlerle ayrılır."
+        "definition": "Kur'an surelerini oluşturan harf, kelime veya cümlelerden oluşur."
       },
       {
         "term": "Kur'an",
-        "definition": "Toplamak, okumak ve bir araya getirmek anlamlarına gelirim. Vahiy yoluyla gönderildim ve okunmam ibadettir."
+        "definition": "Toplamak, okumak ve bir araya getirmek anlamlarına gelen son ilahi kitap."
       },
       {
         "term": "Mekki ayet",
@@ -104,7 +285,7 @@
       },
       {
         "term": "Cüz",
-        "definition": "Kur'an'ın yirmi sayfadan oluşan bölümleri. Başlangıcında \"cüz gülleri\" bulunur."
+        "definition": "Kur'an'ın yirmi sayfadan oluşan bölümleri."
       },
       {
         "term": "Kelam",
@@ -112,95 +293,261 @@
       },
       {
         "term": "Sure",
-        "definition": "Ayetlerden oluşan Kur'an bölümlerinden biri. Besmele ile ayrılır. Fatiha ilk, Nas ise sonuncusudur."
+        "definition": "Ayetlerden oluşan Kur'an bölümlerinden biri."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Medeni ayet\"",
+        "scrambledWord": "MEDİNE YTEA",
+        "correctAnswer": "Medeni ayet"
       },
       {
-        "term": "Hafız",
-        "definition": "Kur'an'ı baştan sona ezberlemiş kişiye denir."
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Furkan\"",
+        "scrambledWord": "KNUARF",
+        "correctAnswer": "Furkan"
       },
       {
-        "term": "Hatim",
-        "definition": "Kur'an'ı baştan sona okumak."
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ayet\"",
+        "scrambledWord": "AETY",
+        "correctAnswer": "Ayet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kur'an\"",
+        "scrambledWord": "R'UNKA",
+        "correctAnswer": "Kur'an"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mekki ayet\"",
+        "scrambledWord": "EMİKK ETYA",
+        "correctAnswer": "Mekki ayet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cüz\"",
+        "scrambledWord": "ÜZC",
+        "correctAnswer": "Cüz"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kelam\"",
+        "scrambledWord": "ELMKA",
+        "correctAnswer": "Kelam"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sure\"",
+        "scrambledWord": "UESR",
+        "correctAnswer": "Sure"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "3.Kur’an-ı Kerim - Ünite Özeti & Anahtar Kavramlar",
+    "notes": [
+      "Kur'an-ı Kerim 114 sure ve 30 cüzden oluşur.",
+      "Kur'an'ın temel özellikleri arasında inanç, ibadet ve ahlak konuları yer alır.",
+      "Mekke'de inenlere Mekki, Medine'de inenlere Medeni denir.",
+      "Kevser suresi Kur'an-ı Kerim'in en kısa suresidir.",
+      "Kur'an insanları aydınlığa ulaştıran ilahi bir rehberdir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Medeni ayet",
+        "definition": "Hz. Peygamber Medine'de iken inen ayetlere denir."
+      },
+      {
+        "concept": "Furkan",
+        "definition": "Doğru ile yanlışı ayırt eden ismi."
+      },
+      {
+        "concept": "Ayet",
+        "definition": "Kur'an surelerini oluşturan harf, kelime veya cümlelerden oluşur."
+      },
+      {
+        "concept": "Kur'an",
+        "definition": "Toplamak, okumak ve bir araya getirmek anlamlarına gelen son ilahi kitap."
+      },
+      {
+        "concept": "Mekki ayet",
+        "definition": "Hz. Peygamber Mekke'de iken inen ayetlere denir."
+      },
+      {
+        "concept": "Cüz",
+        "definition": "Kur'an'ın yirmi sayfadan oluşan bölümleri."
+      },
+      {
+        "concept": "Kelam",
+        "definition": "Yüce Allah'ın sözü olan ismi."
+      },
+      {
+        "concept": "Sure",
+        "definition": "Ayetlerden oluşan Kur'an bölümlerinden biri."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 3.Kur’an-ı Kerim Anlam Haritası",
+    "tableTitle": "Ünitenin Ana Temaları ve Değerleri",
+    "description": "Ünite konularını özetleyen sınıflandırma tablosu:",
+    "categories": [
+      {
+        "name": "İç Düzen",
+        "badge": "Düzen",
+        "color": "emerald",
+        "items": [
+          "Sure",
+          "Cüz",
+          "Ayet"
+        ]
+      },
+      {
+        "name": "Ana Konular",
+        "badge": "Konu",
+        "color": "amber",
+        "items": [
+          "İnanç",
+          "İbadet",
+          "Ahlak"
+        ]
+      },
+      {
+        "name": "Örnek Sure",
+        "badge": "Sure",
+        "color": "indigo",
+        "items": [
+          "Kevser Suresi",
+          "Üç Ayet",
+          "Nahr"
+        ]
       }
     ],
     "isPublished": true
   },
   {
-    "title": "Kontrol Sorusu",
-    "options": [
-      "622",
-      "610",
-      "571",
-      "632"
-    ],
-    "correctAnswer": "610",
-    "question": "Aşağıdakilerden hangisi Kur'an-ı Kerim'in indirilmeye başlandığı yılı doğru bir şekilde ifade eder?",
-    "type": "mcq"
-  },
-  {
-    "question": "Kur'an-ı Kerim'in iç düzeniyle ilgili temel kavramlardan biri aşağıdakilerden hangisi değildir?",
-    "title": "Kontrol Sorusu",
-    "correctAnswer": "Hadis",
-    "type": "mcq",
-    "options": [
-      "Sure",
-      "Hadis",
-      "Ayet",
-      "Cüz"
-    ]
-  },
-  {
-    "correctAnswer": "Anlatılan olaylara, peygamber veya canlı isimlerine göre",
-    "options": [
-      "Sadece ayet sayısına göre",
-      "Anlatılan olaylara, peygamber veya canlı isimlerine göre",
-      "Sadece içerdiği kelimelere göre",
-      "Sadece iniş yerine göre"
-    ],
-    "title": "Kontrol Sorusu",
-    "question": "Kur'an-ı Kerim'de yer alan 114 surenin isimleri neye göre belirlenir?",
-    "type": "mcq"
-  },
-  {
-    "options": [
-      "Furkan",
-      "Zikir",
-      "Kelam",
-      "Nur"
-    ],
-    "question": "\"Doğru ile yanlışı, iyi ile kötüyü ayırt eden\" anlamına gelen Kur'an ism-i şerifi hangisidir?",
-    "type": "mcq",
-    "correctAnswer": "Furkan",
-    "title": "Kontrol Sorusu"
-  },
-  {
-    "question": "Kur'an-ı Kerim'in en uzun suresi ve ayet sayısı aşağıdakilerden hangisinde doğru verilmiştir?",
-    "correctAnswer": "Bakara Suresi - 286 ayet",
-    "options": [
-      "Fatiha Suresi - 7 ayet",
-      "Bakara Suresi - 286 ayet",
-      "Kevser Suresi - 3 ayet",
-      "Nas Suresi - 6 ayet"
-    ],
-    "type": "mcq",
-    "title": "Kontrol Sorusu"
-  },
-  {
-    "type": "activityLink",
-    "title": "🎮 Ünite Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Ünite Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Kur'an-ı Kerim son ilahi kitaptır.",
+    "scrambledSentence": "ilahi Kur'an-ı Kerim kitaptır. son",
     "isPublished": true
   },
   {
-    "type": "activityLink",
-    "title": "🎮 Ünite Kavram Avı Etkinliği",
-    "activityLabel": "Ünite Kavram Avı",
-    "activityType": "/oyunlar/kavram-avi/oyun",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Kevser suresi üç ayetten oluşur.",
+    "scrambledSentence": "Kevser ayetten oluşur. suresi üç",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Müslümanlar Kur'an ile doğru yolu bulur.",
+    "scrambledSentence": "Müslümanlar yolu Kur'an doğru ile bulur.",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Kur'an-ı Kerim 114 sureden oluşur.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Kevser suresi Kur'an'ın en uzun suresidir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Kur'an'ın ana konularından biri ahlaktır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Kur'an'ın bölümlerinden biridir?",
+    "options": [
+      "Cilt",
+      "Cüz",
+      "Sayfa",
+      "Bölüm"
+    ],
+    "correctAnswer": "Cüz",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Kevser suresi kaç ayettir?",
+    "options": [
+      "5",
+      "7",
+      "3",
+      "114"
+    ],
+    "correctAnswer": "3",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Hz. Peygamber'e indirilen son kitap aşağıdakilerden hangisidir?",
+    "options": [
+      "Tevrat",
+      "İncil",
+      "Zebur",
+      "Kur'an-ı Kerim"
+    ],
+    "correctAnswer": "Kur'an-ı Kerim",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kur'an-ı Kerim toplam ___ sureye sahiptir.",
+    "options": [
+      "114",
+      "30",
+      "3",
+      "20"
+    ],
+    "correctAnswer": "114",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Kevser suresi ilk ayetinde geçen kevser kelimesinden ___ alır.",
+    "options": [
+      "anlamını",
+      "adını",
+      "yönünü",
+      "düzenini"
+    ],
+    "correctAnswer": "adını",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Kur'an-ı Kerim'in yirmi sayfalık bölümlerine ___ denir.",
+    "options": [
+      "sure",
+      "ayet",
+      "cüz",
+      "hutbe"
+    ],
+    "correctAnswer": "cüz",
     "isPublished": true
   }
 ]

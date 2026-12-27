@@ -1,9 +1,543 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Bir ortama girdiğinizde veya biriyle konuşurken kişisel temizliğe dikkat edilmediğini fark ettiğinizde ne hissedersiniz?",
+    "thoughtStarter": "Peygamberimizin beden ve çevre temizliğine verdiği önemi düşünerek, temizliğin insan ilişkilerini ve ibadetlerimizi nasıl etkilediğini tartışalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Peygamberimizin temizliğe verdiği önemi ve temizlik adabını kavrayabileceksiniz.",
+      "Maddi ve manevi temizlik arasındaki farkları örneklerle açıklayabileceksiniz.",
+      "Beden, giysi ve çevre temizliğinin birey ve toplum sağlığındaki rolünü yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Manevi Temizlik",
+        "definition": ""
+      },
+      {
+        "concept": "Tövbe",
+        "definition": ""
+      },
+      {
+        "concept": "Taharet",
+        "definition": ""
+      },
+      {
+        "concept": "Maddi Temizlik",
+        "definition": ""
+      },
+      {
+        "concept": "Misvak",
+        "definition": ""
+      },
+      {
+        "concept": "Abdest",
+        "definition": ""
+      },
+      {
+        "concept": "Gusül",
+        "definition": ""
+      },
+      {
+        "concept": "Hijyen",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "topicId": "Up7BoYzq04i66X9yHLJE",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Sunum: Peygamberimizin Temizlik Adabı",
     "pdfUrl": "/uploads/pdfs/notebooklm/5-siyer-3-1-temizlik-adabi.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Peygamberimiz temizliği imanın yarısı sayarak hem beden hem kalp temizliğini öğütlemiştir.",
+    "scrambledSentence": "öğütlemiştir. kalp beden hem hem temizliğini Peygamberimiz imanın yarısı sayarak temizliği",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1. Peygamberimizin Temizlik Adabı - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. İslam'da Temizlik ve Taharet Kavramı"
+      },
+      {
+        "number": 2,
+        "title": "2. Maddi ve Manevi Temizlik Çeşitleri"
+      },
+      {
+        "number": 3,
+        "title": "3. Peygamberimizin Beden ve Diş Temizliği Adabı"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. İslam'da Temizlik ve Taharet Kavramı",
+    "content": "<ul><li>Peygamberimiz temizliği <mark>\"imanın yarısı\"</mark> olarak kabul etmiş ve hayatı boyunca buna özen göstermiştir.</li><li>İslam'da temizlik anlamında kullanılan <mark>taharet</mark>, beden ve elbiseleri ibadete engel kirlerden arındırmaktır.</li><li>Yüce Allah Kur'an-ı Kerim'de Peygamberimize <mark>\"Elbiseni tertemiz tut\"</mark> buyurarak temizliği emretmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-Up7BoYzq04i66X9yHLJE-10-1",
+        "question": "Peygamber Efendimiz (s.a.v.) temizliği aşağıdakilerden hangisiyle ifade etmiştir?",
+        "options": [
+          "İbadetin sonu",
+          "İmanın yarısı",
+          "Zenginliğin şartı",
+          "Bilginin temeli"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-Up7BoYzq04i66X9yHLJE-10-2",
+        "question": "Kalbi kötü düşüncelerden arındırmaya ve günahlardan pişman olmaya ne ad verilir?",
+        "options": [
+          "Beden Temizliği",
+          "Çevre Temizliği",
+          "Manevi Temizlik",
+          "Kişisel Hijyen"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-Up7BoYzq04i66X9yHLJE-10-3",
+        "question": "Peygamberimizin ağız ve diş temizliği için özellikle kullandığı geleneksel araç nedir?",
+        "options": [
+          "Tarak",
+          "Sürme",
+          "Gusül",
+          "Misvak"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Maddi ve Manevi Temizlik Çeşitleri",
+    "content": "<ul><li><mark>Maddi temizlik</mark>; beden, kıyafet ve çevre temizliği gibi görünen kirlerin su ve sabunla temizlenmesidir.</li><li><mark>Manevi temizlik</mark>; kalbi kötülüklerden korumak, hatalara tövbe edip güzel davranışlara yönelmektir.</li><li>İbadetlerin kabulü ve toplum sağlığının korunması için maddi ve manevi temizlik ayrılmaz bir bütündür.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Peygamberimiz ağız temizliğinde [1] kullanmayı sık sık tavsiye etmiştir.\nBütün bedenin yıkanmasıyla yapılan temizliğe [2] abdesti denir.\nİnsanın kalbini kötülüklerden arındırıp tövbe etmesine [3] temizlik adı verilir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "misvak",
+        "hint": "Erak ağacından yapılan diş temizleme aracı"
+      },
+      {
+        "id": "2",
+        "targetWord": "gusül",
+        "hint": "Boy abdesti olarak da bilinen tüm beden temizliği"
+      },
+      {
+        "id": "3",
+        "targetWord": "manevi",
+        "hint": "Görünmeyen, kalbi arındıran temizlik türü"
+      }
+    ],
+    "distractors": [
+      "maddi",
+      "taharet"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Peygamberimizin Beden ve Diş Temizliği Adabı",
+    "content": "<ul><li>Peygamberimiz ağız temizliğine çok önem vermiş ve erak ağacından yapılan <mark>misvak</mark> kullanımını tavsiye etmiştir.</li><li>Düzenli banyo yapmayı (<mark>gusül</mark>) ve tırnak kesimini beden sağlığı ve hijyen için gerekli görmüştür.</li><li>Saç ve sakal bakımına özen gösterilmesini istemiş, dağınık saçla topluma katılanları kibarca uyarmıştır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-Up7BoYzq04i66X9yHLJE-14-1",
+        "question": "Dinen pis kabul edilen şeyleri su veya temizleyici maddelerle temizlemeye ne denir?",
+        "options": [
+          "Tövbe",
+          "Taharet",
+          "Niyet",
+          "Gusül"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-Up7BoYzq04i66X9yHLJE-14-2",
+        "question": "Peygamberimizin 'Her yedi günde bir yıkanmak Allah'ın hakkıdır' hadisi hangisine vurgu yapar?",
+        "options": [
+          "Sadece elbise yıkamaya",
+          "Çevreyi kirletmemeye",
+          "Düzenli banyo yapmaya (gusül)",
+          "Tırnakları uzatmaya"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-Up7BoYzq04i66X9yHLJE-14-3",
+        "question": "Peygamberimiz saçı dağınık bir kişiyi gördüğünde nasıl bir uyarıda bulunmuştur?",
+        "options": [
+          "Mescide girmesini yasaklamıştır",
+          "Saçını kestirmesini emretmiştir",
+          "Sadece şapka takmasını önermiştir",
+          "Saçını düzeltip bakımlı gelmesini istemiştir"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-Up7BoYzq04i66X9yHLJE-14-4",
+        "question": "Toplu ibadet olunan mescide gelirken başkalarını rahatsız etmemek için hangisinden kaçınılmalıdır?",
+        "options": [
+          "Soğan, sarımsak gibi kokulu gıdalar yemekten",
+          "Temiz elbiseler giymekten",
+          "Abdest alarak gelmekten",
+          "Misvak kullanmaktan"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-Up7BoYzq04i66X9yHLJE-14-5",
+        "question": "Namaz kılmadan önce belirli organları yıkayarak yapılan arınma uygulaması hangisidir?",
+        "options": [
+          "Tövbe",
+          "Abdest",
+          "Zikir",
+          "Sadaka"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Manevi Temizlik",
+        "definition": "Kalbi kötü düşünce ve duygulardan arındırma, günahlardan tövbe etme."
+      },
+      {
+        "term": "Tövbe",
+        "definition": "İşlenen günahlardan pişmanlık duyup Allah'a yönelme."
+      },
+      {
+        "term": "Taharet",
+        "definition": "Dinen pis kabul edilen şeyleri su veya temizleyici başka şeylerle temizleme."
+      },
+      {
+        "term": "Maddi Temizlik",
+        "definition": "Beden, elbise ve çevre temizliği gibi görünen kirlerden arınma."
+      },
+      {
+        "term": "Misvak",
+        "definition": "Peygamberimizin de kullandığı, ağız ve diş temizliği için kullanılan doğal araç."
+      },
+      {
+        "term": "Abdest",
+        "definition": "Namaz gibi ibadetlerden önce alınan, bedenin bazı bölgelerinin yıkanması."
+      },
+      {
+        "term": "Gusül",
+        "definition": "Bütün bedenin yıkanmasıyla yapılan boy abdesti."
+      },
+      {
+        "term": "Hijyen",
+        "definition": "İnsan sağlığına zarar verecek ortamlardan korunmak için alınan temizlik önlemlerinin tümü."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Manevi Temizlik\"",
+        "scrambledWord": "AENİMV TLMZİEİK",
+        "correctAnswer": "Manevi Temizlik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tövbe\"",
+        "scrambledWord": "ETÖVB",
+        "correctAnswer": "Tövbe"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Taharet\"",
+        "scrambledWord": "TAHTAER",
+        "correctAnswer": "Taharet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Maddi Temizlik\"",
+        "scrambledWord": "ADİMD İTİKEZLM",
+        "correctAnswer": "Maddi Temizlik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Misvak\"",
+        "scrambledWord": "İVSAKM",
+        "correctAnswer": "Misvak"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Abdest\"",
+        "scrambledWord": "DEABST",
+        "correctAnswer": "Abdest"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gusül\"",
+        "scrambledWord": "SUGLÜ",
+        "correctAnswer": "Gusül"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hijyen\"",
+        "scrambledWord": "EİHNJY",
+        "correctAnswer": "Hijyen"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1. Peygamberimizin Temizlik Adabı - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Peygamber Efendimiz (s.a.v.) 'Temizlik imanın yarısıdır' buyurarak temizliği dinin temeline yerleştirmiştir.",
+      "İslam'da temizlik; beden, elbise ve çevre temizliğini kapsayan maddi, kalbi arındıran manevi temizlik olarak ikiye ayrılır.",
+      "Peygamberimiz ağız ve diş sağlığına büyük önem vermiş, misvak kullanımını sürekli teşvik etmiştir.",
+      "Düzenli banyo yapmak (gusül), saç ve tırnak bakımına dikkat etmek Peygamberimizin beden temizliği adabındandır.",
+      "Temizliğe özen göstermek hem kişisel sağlığı korur hem de toplum içindeki ilişkileri olumlu etkiler."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Manevi Temizlik",
+        "definition": "Kalbi kötü düşünce ve duygulardan arındırma, günahlardan tövbe etme."
+      },
+      {
+        "concept": "Tövbe",
+        "definition": "İşlenen günahlardan pişmanlık duyup Allah'a yönelme."
+      },
+      {
+        "concept": "Taharet",
+        "definition": "Dinen pis kabul edilen şeyleri su veya temizleyici başka şeylerle temizleme."
+      },
+      {
+        "concept": "Maddi Temizlik",
+        "definition": "Beden, elbise ve çevre temizliği gibi görünen kirlerden arınma."
+      },
+      {
+        "concept": "Misvak",
+        "definition": "Peygamberimizin de kullandığı, ağız ve diş temizliği için kullanılan doğal araç."
+      },
+      {
+        "concept": "Abdest",
+        "definition": "Namaz gibi ibadetlerden önce alınan, bedenin bazı bölgelerinin yıkanması."
+      },
+      {
+        "concept": "Gusül",
+        "definition": "Bütün bedenin yıkanmasıyla yapılan boy abdesti."
+      },
+      {
+        "concept": "Hijyen",
+        "definition": "İnsan sağlığına zarar verecek ortamlardan korunmak için alınan temizlik önlemlerinin tümü."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1. Peygamberimizin Temizlik Adabı Anlam Haritası",
+    "tableTitle": "Peygamberimizin Temizlik Anlayışının Boyutları",
+    "description": "Peygamberimizin temizlik adabını oluşturan temel boyutlar ve örnek uygulamalar:",
+    "categories": [
+      {
+        "name": "Maddi Temizlik",
+        "badge": "Dış Temizlik",
+        "color": "emerald",
+        "items": [
+          "Beden bakımı ve gusül",
+          "Elbiselerin temiz tutulması",
+          "Ev ve çevre temizliği"
+        ]
+      },
+      {
+        "name": "Manevi Temizlik",
+        "badge": "İç Temizlik",
+        "color": "amber",
+        "items": [
+          "Kalbi kötülüklerden koruma",
+          "Günahlara tövbe etme",
+          "İyi ve güzel şeylere yönelme"
+        ]
+      },
+      {
+        "name": "Kişisel Bakım Adabı",
+        "badge": "Beden Adabı",
+        "color": "indigo",
+        "items": [
+          "Misvak ile diş temizliği",
+          "Saç ve sakal bakımı",
+          "Tırnakların düzenli kesilmesi"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Temizlik imanın en önemli yarısıdır.",
+    "scrambledSentence": "Temizlik yarısıdır. en imanın önemli",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Peygamberimiz ağız ve diş temizliğine önem verirdi.",
+    "scrambledSentence": "verirdi. temizliğine Peygamberimiz önem diş ve ağız",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Manevi temizlik kalbi kötü duygulardan arındırmaktır.",
+    "scrambledSentence": "temizlik kötü Manevi arındırmaktır. kalbi duygulardan",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Peygamberimiz temizliği 'imanın yarısı' olarak nitelendirmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Manevi temizlik sadece elbise ve çevre temizliğini ifade eder.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Misvak kullanmak Peygamberimizin ağız temizliği için tavsiye ettiği bir uygulamadır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "\"Allah temizdir, temiz olan şeyleri sever\" hadis-i şerifi aşağıdakilerden hangisini vurgulamaktadır?",
+    "options": [
+      "Temizliğin ilahi bir sevgi vesilesi olduğunu",
+      "Zengin olmanın ön şartı olduğunu",
+      "Sadece bayramlarda giyinmeyi",
+      "Yalnızca manevi temizliğin yeterli olduğunu"
+    ],
+    "correctAnswer": "Temizliğin ilahi bir sevgi vesilesi olduğunu",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Aşağıdakilerden hangisi manevi temizlik kapsamında değerlendirilir?",
+    "options": [
+      "Gusül abdesti almak",
+      "Tövbe ederek günahlardan arınmak",
+      "Elbiseleri sabunla yıkamak",
+      "Tırnakları düzenli kesmek"
+    ],
+    "correctAnswer": "Tövbe ederek günahlardan arınmak",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Hz. Aişe'nin bildirdiğine göre Peygamberimizin eve girdiğinde ilk yaptığı kişisel bakım davranışı nedir?",
+    "options": [
+      "Hemen uyumak",
+      "Elbisesini değiştirmek",
+      "Dişlerini misvakla temizlemek",
+      "Yemek yemek"
+    ],
+    "correctAnswer": "Dişlerini misvakla temizlemek",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Peygamberimiz ağız temizliğinde erak ağacından yapılan ___ maddesini kullanmıştır.",
+    "options": [
+      "sabun",
+      "havlu",
+      "tarak",
+      "misvak"
+    ],
+    "correctAnswer": "misvak",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Bedenin, giysilerin ve çevrenin görünen kirlerden arındırılmasına ___ temizlik denir.",
+    "options": [
+      "maddi",
+      "manevi",
+      "zihni",
+      "ruhi"
+    ],
+    "correctAnswer": "maddi",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "İslam'da dinen pis kabul edilen şeylerden temizlenmeye ___ denir.",
+    "options": [
+      "tövbe",
+      "taharet",
+      "niyet",
+      "tefekkür"
+    ],
+    "correctAnswer": "taharet",
     "isPublished": true
   }
 ]

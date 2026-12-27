@@ -1,9 +1,543 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Çevrenizdeki insanlara gülümsemek ve hal hatır sormak aranızdaki bağları sizce nasıl etkiler?",
+    "thoughtStarter": "Günlük hayatımızda insanlarla kurduğumuz iletişim biçimlerinin Peygamberimizin sünnetindeki yerini birlikte keşfedelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Peygamberimizin toplumsal ilişkilerde gösterdiği örnek tutumları kavrayabileceksiniz.",
+      "Akrabalık ve komşuluk ilişkilerinin İslam'daki önemini açıklayabileceksiniz.",
+      "Selamlaşma, tebessüm ve vefa gibi değerlerin toplumsal huzura katkısını yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Akraba",
+        "definition": ""
+      },
+      {
+        "concept": "Tebessüm",
+        "definition": ""
+      },
+      {
+        "concept": "Komşuluk",
+        "definition": ""
+      },
+      {
+        "concept": "Vefa",
+        "definition": ""
+      },
+      {
+        "concept": "Sılayırahim",
+        "definition": ""
+      },
+      {
+        "concept": "Sadaka",
+        "definition": ""
+      },
+      {
+        "concept": "Selam",
+        "definition": ""
+      },
+      {
+        "concept": "Merhamet",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "03lmGqXTa8ejb174SiHt",
+    "topicId": "s1RCsv1AmmHznus7cQKJ",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Sunum: Peygamberimizin Toplumsal İlişkileri",
     "pdfUrl": "/uploads/pdfs/notebooklm/6-siyer-4-1-toplumsal-iliskileri.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Hz. Peygamber toplumsal ilişkilerde sevgi, saygı ve güler yüzü esas almıştır.",
+    "scrambledSentence": "toplumsal ilişkilerde Hz. sevgi, saygı ve almıştır. Peygamber yüzü esas güler",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1. Peygamberimizin Toplumsal İlişkileri - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Genel İletişim ve Değer Veren Yaklaşım"
+      },
+      {
+        "number": 2,
+        "title": "2. Selamlaşma, Tebessüm ve Toplumsal Huzur"
+      },
+      {
+        "number": 3,
+        "title": "3. Akrabalık (Sılayırahim) ve Komşuluk İlişkileri"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Genel İletişim ve Değer Veren Yaklaşım",
+    "content": "<ul><li>Hz. Peygamber, insanlarla sevgi, saygı ve <mark>güler yüzle</mark> iletişim kurmuştur.</li><li>Büyük küçük, zengin fakir fark etmeksizin toplumun her kesimine değer vermiştir.</li><li>Küçüklere merhamet etmeyi, büyüklere ise saygı göstermeyi Müslümanlara emretmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-s1RCsv1AmmHznus7cQKJ-10-1",
+        "question": "Hz. Peygamber'in insanlarla iletişim kurarken en çok önem verdiği temel unsurlar hangileridir?",
+        "options": [
+          "Sevgi, saygı ve güler yüz",
+          "Maddi kazanç ve ticaret",
+          "Sadece akrabalarla görüşmek",
+          "Mesafeli ve resmi olmak"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-s1RCsv1AmmHznus7cQKJ-10-2",
+        "question": "Sevgili Peygamberimiz insanların arasındaki bağı neye benzetmiştir?",
+        "options": [
+          "Kopmak üzere olan bir ipe",
+          "Tuğlaları birbirine bağlayan harca",
+          "Derin bir kuyuya",
+          "Karanlıkta parlayan bir yıldıza"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-s1RCsv1AmmHznus7cQKJ-10-3",
+        "question": "Akrabalarla iyi ilişki kurma, onları ziyaret etme ve gönüllerini alma eylemine ne ad verilir?",
+        "options": [
+          "Sadaka",
+          "Vefa",
+          "Sılayırahim",
+          "Tebessüm"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Selamlaşma, Tebessüm ve Toplumsal Huzur",
+    "content": "<ul><li>Toplumda güven ortamı için insanların birbirini sevmesini ve <mark>selamlaşmasını</mark> teşvik etmiştir.</li><li>Selam, tuğlaları birbirine bağlayan bir harç gibi insanlar arasındaki bağı güçlendirir.</li><li>İnsanların gönlünün huzurla dolması için <mark>tebessüm etmeyi</mark> tavsiye etmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Hz. Peygamber toplumda sevgi ve güven ortamının oluşması için insanların birbirine [1] etmesini teşvik etmiştir.\nAkrabalık bağlarını korumak ve akrabaları ziyaret etmek [2] olarak adlandırılır.\nDostlukta ve sevgide içtenlik ile kararlılık göstermek ise [3] kavramıyla ifade edilir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "selam",
+        "hint": "İnsanlar arasında bağı güçlendiren iletişim şeklidir."
+      },
+      {
+        "id": "2",
+        "targetWord": "sılayırahim",
+        "hint": "Akrabalarla iyi ilişki kurup onları gözetmektir."
+      },
+      {
+        "id": "3",
+        "targetWord": "vefa",
+        "hint": "Dostlukta bağlılık ve sadakattir."
+      }
+    ],
+    "distractors": [
+      "sadaka",
+      "tebessüm"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Akrabalık (Sılayırahim) ve Komşuluk İlişkileri",
+    "content": "<ul><li>Akrabalık bağlarına büyük önem vermiş, <mark>sılayırahim</mark> yaparak akrabaları gözetmeyi buyurmuştur.</li><li>Akrabaya yapılan yardımların hem sadaka hem de akrabayı gözetme sevabıyla iki kat sevap kazandırdığını belirtmiştir.</li><li>Komşuluk haklarını gözetmeyi, komşulara iyilik yapmayı ve vefalı olmayı hayatıyla örneklendirmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-s1RCsv1AmmHznus7cQKJ-14-1",
+        "question": "Aşağıdakilerden hangisi Peygamberimizin toplumsal ilişkilerde tavsiye ettiği tutumlardan biri değildir?",
+        "options": [
+          "İnsanlara karşı asık suratlı olmak",
+          "Küçüklere merhamet etmek",
+          "Büyüklere saygı göstermek",
+          "Komşulara iyilik yapmak"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-s1RCsv1AmmHznus7cQKJ-14-2",
+        "question": "Yoksula verilen sadaka bir sevapken, akrabaya verilen sadaka kaç sevaptır?",
+        "options": [
+          "Üç sevap",
+          "İki sevap",
+          "Tek sevap",
+          "On sevap"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-s1RCsv1AmmHznus7cQKJ-14-3",
+        "question": "Hz. Peygamber gayrimüslim dahi olsa kimin hakkına ve cenazesine saygı göstermiştir?",
+        "options": [
+          "Komşu",
+          "Arkadaş",
+          "İnsan",
+          "Yolcu"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-s1RCsv1AmmHznus7cQKJ-14-4",
+        "question": "Sevgili Peygamberimizin sahabileri gördüğünde yaptığı en belirgin yüz ifadesi hangisidir?",
+        "options": [
+          "Kızmak",
+          "Ağlamak",
+          "Küsmek",
+          "Tebessüm etmek"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-s1RCsv1AmmHznus7cQKJ-14-5",
+        "question": "Rızkının çoğalmasını ve ömrünün uzamasını isteyen kimse ne yapmalıdır?",
+        "options": [
+          "Akrabalarını kollayıp gözetmelidir",
+          "Yalnız yaşamalıdır",
+          "Seyahat etmelidir",
+          "Harcamalarını kısmalıdır"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Akraba",
+        "definition": "Aralarında soyca ilgi ve kan bağı olan kişilerdir."
+      },
+      {
+        "term": "Tebessüm",
+        "definition": "İnsanların gönlünü huzurla dolduran yüz ifadesidir."
+      },
+      {
+        "term": "Komşuluk",
+        "definition": "Aynı çevrede yaşayan insanlar arasındaki ilişkidir."
+      },
+      {
+        "term": "Vefa",
+        "definition": "Dostlukta ve sevgide içtenlik, süreklilik ve kararlılıktır."
+      },
+      {
+        "term": "Sılayırahim",
+        "definition": "Akrabalarla iyi ilişki kurma, onları ziyaret etme ve gönüllerini alma eylemidir."
+      },
+      {
+        "term": "Sadaka",
+        "definition": "Yoksullara ve ihtiyaç sahiplerine yapılan maddi destektir."
+      },
+      {
+        "term": "Selam",
+        "definition": "İnsanlar arasında bağı güçlendiren bir iletişim şeklidir."
+      },
+      {
+        "term": "Merhamet",
+        "definition": "Küçüklere şefkatle yaklaşmak ve onların ihtiyaçlarını gidermektir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Akraba\"",
+        "scrambledWord": "RKAABA",
+        "correctAnswer": "Akraba"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tebessüm\"",
+        "scrambledWord": "ESTBESMÜ",
+        "correctAnswer": "Tebessüm"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Komşuluk\"",
+        "scrambledWord": "UUOLKŞMK",
+        "correctAnswer": "Komşuluk"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vefa\"",
+        "scrambledWord": "EAFV",
+        "correctAnswer": "Vefa"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sılayırahim\"",
+        "scrambledWord": "ASHILİARMYI",
+        "correctAnswer": "Sılayırahim"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sadaka\"",
+        "scrambledWord": "AADSAK",
+        "correctAnswer": "Sadaka"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Selam\"",
+        "scrambledWord": "ESMLA",
+        "correctAnswer": "Selam"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Merhamet\"",
+        "scrambledWord": "RMEMHTEA",
+        "correctAnswer": "Merhamet"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1. Peygamberimizin Toplumsal İlişkileri - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Hz. Peygamber toplumun her kesimiyle sevgi, saygı ve güler yüzle iletişim kurmuştur.",
+      "Toplumda güven ortamı oluşturmak için selamlaşmak ve tebessüm etmek teşvik edilmiştir.",
+      "Akrabaları ziyaret edip gözetmek sılayırahim olarak adlandırılır ve büyük sevaptır.",
+      "Akrabaya yapılan yardım hem sadaka hem de akrabayı gözetme sevabıyla iki kat sevaptır.",
+      "Vefa, dostlukta ve sevgide içtenlikli olmak ve verilen sözde durmaktır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Akraba",
+        "definition": "Aralarında soyca ilgi ve kan bağı olan kişilerdir."
+      },
+      {
+        "concept": "Tebessüm",
+        "definition": "İnsanların gönlünü huzurla dolduran yüz ifadesidir."
+      },
+      {
+        "concept": "Komşuluk",
+        "definition": "Aynı çevrede yaşayan insanlar arasındaki ilişkidir."
+      },
+      {
+        "concept": "Vefa",
+        "definition": "Dostlukta ve sevgide içtenlik, süreklilik ve kararlılıktır."
+      },
+      {
+        "concept": "Sılayırahim",
+        "definition": "Akrabalarla iyi ilişki kurma, onları ziyaret etme ve gönüllerini alma eylemidir."
+      },
+      {
+        "concept": "Sadaka",
+        "definition": "Yoksullara ve ihtiyaç sahiplerine yapılan maddi destektir."
+      },
+      {
+        "concept": "Selam",
+        "definition": "İnsanlar arasında bağı güçlendiren bir iletişim şeklidir."
+      },
+      {
+        "concept": "Merhamet",
+        "definition": "Küçüklere şefkatle yaklaşmak ve onların ihtiyaçlarını gidermektir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1. Peygamberimizin Toplumsal İlişkileri Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Peygamberimizin toplumsal hayatta uyguladığı temel ilkeler ve kavramlar:",
+    "categories": [
+      {
+        "name": "İletişim İlkeleri",
+        "badge": "İletişim",
+        "color": "emerald",
+        "items": [
+          "Selamlaşmak",
+          "Tebessüm etmek",
+          "Merhamet ve saygı"
+        ]
+      },
+      {
+        "name": "Akrabalık Bağları",
+        "badge": "Akraba",
+        "color": "amber",
+        "items": [
+          "Sılayırahim",
+          "Maddi ve manevi destek",
+          "Çift sevap kazanmak"
+        ]
+      },
+      {
+        "name": "Ahlaki Değerler",
+        "badge": "Değer",
+        "color": "indigo",
+        "items": [
+          "Vefa",
+          "Komşuluk hakları",
+          "Güven ortamı"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Peygamberimiz insanlarla sevgi ve saygıyla iletişim kurdu.",
+    "scrambledSentence": "saygıyla kurdu. insanlarla sevgi ve Peygamberimiz iletişim",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Akrabaları gözetmek sılayırahim olarak adlandırılır.",
+    "scrambledSentence": "Akrabaları gözetmek sılayırahim adlandırılır. olarak",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Tebessüm etmek gönülleri huzurla doldurur.",
+    "scrambledSentence": "etmek doldurur. Tebessüm gönülleri huzurla",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Hz. Peygamber sadece tanıdığı insanlara selam verilmesini istemiştir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Akrabaları ziyaret edip gözetmek sılayırahim olarak tanımlanır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Akrabaya verilen sadaka hem sadaka hem de akrabayı gözetme sevabı kazandırır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Peygamberimizin toplumsal ilişkilerde özen gösterdiği konulardan biridir?",
+    "options": [
+      "İnsanlardan uzak durmak",
+      "Sadece zenginlerle görüşmek",
+      "Selamlaşmayı yasaklamak",
+      "Akrabalık bağlarını korumak"
+    ],
+    "correctAnswer": "Akrabalık bağlarını korumak",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Aşağıdaki kavramlardan hangisi dostlukta ve sevgide kararlılık anlamını taşır?",
+    "options": [
+      "Vefa",
+      "Sadaka",
+      "Sılayırahim",
+      "Tebessüm"
+    ],
+    "correctAnswer": "Vefa",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "İnsanlar arasında sevgiyi ve muhabbeti artırmak için Hz. Peygamber neyi tavsiye etmiştir?",
+    "options": [
+      "Küsmeyi",
+      "Tebessüm etmeyi",
+      "Yalnız kalmayı",
+      "Sessiz durmayı"
+    ],
+    "correctAnswer": "Tebessüm etmeyi",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Hz. Peygamber toplumda güven huzur ortamı için ___ teşvik etmiştir.",
+    "options": [
+      "küsmeyi",
+      "tartışmayı",
+      "selamlaşmayı",
+      "uzaklaşmayı"
+    ],
+    "correctAnswer": "selamlaşmayı",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Akrabalarla iyi ilişki kurma ve onları ziyaret etme eylemine ___ denir.",
+    "options": [
+      "sadaka",
+      "vefa",
+      "tebessüm",
+      "sılayırahim"
+    ],
+    "correctAnswer": "sılayırahim",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Dostlukta sadakat ve içtenlik anlamına gelen kavram ___ kelimesidir.",
+    "options": [
+      "vefa",
+      "komşuluk",
+      "akraba",
+      "selam"
+    ],
+    "correctAnswer": "vefa",
     "isPublished": true
   }
 ]

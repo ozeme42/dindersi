@@ -1,9 +1,83 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Eğer Hz. Muhammed’in (sav) doğduğu dönemdeki Mekke’ye gitseydiniz, orada adaletsizlik ve putperestliğe karşı hangi erdemlerle ayakta kalırdınız?",
+    "thoughtStarter": "Geçmişin zorlu şartlarını günümüzün güven ve adalet değerleriyle karşılaştırarak düşünelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Hz. Muhammed’in (sav) doğduğu çevrenin dinî, sosyal ve ekonomik özelliklerini analiz eder.",
+      "Hz. Muhammed’in (sav) aile hayatını ve örnek çocukluk yıllarını kavrar.",
+      "Gençlik yıllarındaki erdemli davranışlarını ve Hilfülfudul hareketindeki rolünü açıklar.",
+      "Fil Suresi'ni okur, anlamını ve Fil Vakası'nın tarihî arka planını yorumlar."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Putperest",
+        "definition": ""
+      },
+      {
+        "concept": "Bedevi",
+        "definition": ""
+      },
+      {
+        "concept": "Cahiliye Dönemi",
+        "definition": ""
+      },
+      {
+        "concept": "Kabile",
+        "definition": ""
+      },
+      {
+        "concept": "Put",
+        "definition": ""
+      },
+      {
+        "concept": "Şirk",
+        "definition": ""
+      },
+      {
+        "concept": "Kâbe",
+        "definition": ""
+      },
+      {
+        "concept": "Hanif",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Ünite Sunumu: 4️⃣ Peygamberliğinden Önce Hz. Muhammed",
     "pdfUrl": "/uploads/pdfs/notebooklm/6-dkab-unite-4.pdf",
     "provider": "direct",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Hz. Muhammed'in doğduğu çevre, örnek gençliği ve Fil Suresi mesajları.",
+    "scrambledSentence": "Muhammed'in örnek Hz. Fil çevre, doğduğu gençliği ve mesajları. Suresi",
     "isPublished": true
   },
   {
@@ -13,46 +87,177 @@
     "items": [
       {
         "number": 1,
-        "title": "Hz. Muhammed’in (sav) Doğduğu Çevre"
+        "title": "1.Hz. Muhammed’in (sav) Doğduğu Çevre"
       },
       {
         "number": 2,
-        "title": "Hz. Muhammed’in (sav) Ailesi ve Çocukluğu"
+        "title": "2.Hz. Muhammed’in (sav) Ailesi ve Çocukluğu"
       },
       {
         "number": 3,
-        "title": "Hz. Muhammed’in (sav) Gençlik Yılları"
+        "title": "3.Hz. Muhammed’in (sav) Gençlik Yılları"
       },
       {
         "number": 4,
-        "title": "Bir Sure Öğreniyorum: Fil Suresi"
+        "title": "4.Bir Sure Öğreniyorum: Fil Suresi"
       }
     ],
     "isPublished": true
   },
   {
     "type": "content",
-    "title": "1.Hz. Muhammed’in (sav) Doğduğu Çevre",
-    "content": "<ul><li>HZ. MUHAMMED’IN (SAV) DOĞDUĞU ÇEVRE Konuya Başlarken 1.</li><li>“Hz. Peygamber’in Doğduğu Çevre” e-içeriğine karekodla ulaşabilirsiniz.</li><li>Hz. Muhammed’in (sav) hayatını anlamak için onun doğduğu çevreyi ve o dönemin şartlarını bilmek gerekir.</li><li>Hz. Peygamber, Arap Yarımadası’nın Hicaz bölgesinde bulunan Mekke’de doğmuştur.1 Mekke, geçmişten günümüze kadar önemini koruyan bir şehirdir.</li><li>Kur’an-ı Kerim’e göre yeryüzündeki ilk mabet olan Kâbe, Mekke’de bulunmaktadır2 (Görsel 4.1).</li></ul>",
+    "title": "1. Hz. Muhammed’in (sav) Doğduğu Çevre",
+    "content": "<ul><li>Hz. Muhammed (sav) Hicaz bölgesindeki <mark>Mekke</mark> şehrinde dünyaya gelmiştir.</li><li>Yeryüzünün ilk ibadet evi olan <mark>Kâbe</mark> Mekke'de yer almaktadır.</li><li>İslam öncesi döneme yaygın ahlaki çöküntü nedeniyle <mark>Cahiliye Dönemi</mark> denilmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-u-Hkzo15hb37oOcwf2WDHq-10-1",
+        "question": "Hz. Muhammed'in (sav) doğduğu şehir aşağıdakilerden hangisidir?",
+        "options": [
+          "Mekke",
+          "Medine",
+          "Taif",
+          "Kudüs"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-u-Hkzo15hb37oOcwf2WDHq-10-2",
+        "question": "Mekke halkının Hz. Muhammed'e (sav) verdiği güvenilir insan anlamındaki lakap nedir?",
+        "options": [
+          "Hanif",
+          "el-Emin",
+          "Bedevi",
+          "Müşrik"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-u-Hkzo15hb37oOcwf2WDHq-10-3",
+        "question": "Kâbe'yi yıkmaya gelen Ebrehe'nin ordusunda hangi hayvanlar bulunmaktaydı?",
+        "options": [
+          "Atlar",
+          "Develer",
+          "Filler",
+          "Koyunlar"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Hz. Muhammed’in (sav) Ailesi ve Çocukluğu",
+    "content": "<ul><li>Hz. Muhammed (sav) soylu bir aile olan <mark>Kureyş</mark> kabilesine mensuptur.</li><li>Babası Abdullah, annesi Âmine, dedesi <mark>Abdülmuttalib</mark> ve amcası Ebû Talib'dir.</li><li>Çocukluk yıllarında gelenekler gereği sütanneye verilmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Hz. Muhammed (sav) [1] şehrinde dünyaya gelmiştir.\nMekke halkı onun dürüstlüğünden dolayı kendisine [2] lakabını vermiştir.\nKâbe'yi korumak için gönderilen kuşların anlatıldığı sure [3] olarak adlandırılır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Mekke",
+        "hint": "İslam'ın doğduğu kutsal şehir"
+      },
+      {
+        "id": "2",
+        "targetWord": "el-emin",
+        "hint": "Güvenilir insan anlamında"
+      },
+      {
+        "id": "3",
+        "targetWord": "Fil Suresi",
+        "hint": "Ebrehe vakasını anlatan sure"
+      }
+    ],
+    "distractors": [
+      "Medine",
+      "Hilfülfudul"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Hz. Muhammed’in (sav) Gençlik Yılları",
+    "content": "<ul><li>Güvenilir kişiliği ve dürüstlüğü nedeniyle halk ona <mark>el-emin</mark> lakabını vermiştir.</li><li>Mekke'de hakları çiğnenen mazlumlara yardım etmek için kurulan <mark>Hilfülfudul</mark>'e katılmıştır.</li><li>Gençliğinde kötülüklerden uzak durmuş, ticaretle uğraşmıştır.</li></ul>",
     "isPublished": true
   },
   {
     "type": "content",
-    "title": "2.Hz. Muhammed’in (sav) Ailesi ve Çocukluğu",
-    "content": "<ul><li>HZ. MUHAMMED’IN (SAV) AILESI VE ÇOCUKLUĞU Hz. Muhammed’in (sav) ailesi ve çocukluğuyla ilgili bilgilerim .....................................................................</li><li>.....................................................................</li><li>Hz. Muhammed’in (sav) ailesi ve çocukluğuyla ilgili merak ettiklerim .....................................................................</li><li>Hz. Muhammed’in (sav) çocukluk yıllarında yaşadıklarını inceleyebilme Hz. Muhammed’in (sav) hayatını anlatan kitaplardan onun çocukluk yıllarını araştırınız.</li><li>Yönerge • Hz. Muhammed’in (sav) çocukluk yıllarına dair araştırma yaparken yararlandığınız kaynakları arkadaşlarınızla paylaşınız.</li></ul>",
+    "title": "4. Bir Sure Öğreniyorum: Fil Suresi",
+    "content": "<ul><li><mark>Fil Suresi</mark>, Kâbe'yi yıkmaya gelen Ebrehe'nin ordusunun helak edilişini anlatır.</li><li>Ebrehe fillerle donatılmış ordusuyla <mark>Sana</mark> yerine Mekke'yi hedef almıştır.</li><li>Yüce Allah ebabil kuşları vasıtasıyla tuzaklarını boşa çıkararak <mark>Kâbe</mark>'yi korumuştur.</li></ul>",
     "isPublished": true
   },
   {
-    "type": "content",
-    "title": "3.Hz. Muhammed’in (sav) Gençlik Yılları",
-    "content": "<ul><li>Güvenilir bir insanda bulunması gereken özellikler .................................</li><li>Peygamber olmadan önce de herkesin sevdiği, saydığı ve güvendiği bir insan olan Hz. Muhammed (sav) içinde bulunduğu toplumun kötülüklerinden uzak yaşamıştır.</li><li>Onun ahlakının güzelliği insanların dikkatini çekmiş, doğruluk ve güvenilirlikte örnek gösterilmiştir.28 Çevresindeki herkes onun merhametini, dürüstlüğünü, iffetini ve iş ahlakını görüp ona güvenmiştir.</li><li>İnsanlar ihtiyaç duyduklarında eşyalarını, mallarını Hz. Peygamber’e emanet etmiştir.</li><li>Bu özelliklerinden dolayı Mekke halkı ona güvenilir insan anlamına gelen “el-emin” lakabını vermiştir.</li></ul>",
-    "isPublished": true
-  },
-  {
-    "type": "content",
-    "title": "4.Bir Sure Öğreniyorum: Fil Suresi",
-    "content": "<ul><li>Fil suresi, fillerle donatılmış ordusuyla Kâbe’yi yıkmaya gelen Ebrehe’nin helak edilişinden bahsettiği için bu adı almıştır.</li><li>Surede fil ashabının başına gelenlerden ders çıkarmak gerektiği vurgulanır.39 Bu sure, namazlarda Fatiha suresinden sonra okunabilecek kısa surelerden biridir.</li><li>Bismillâhirraḥmânirraḥîm Rahman ve rahîm olan Allah’ın adıyla 1.</li><li>Elem terâ keyfe feale rabbüke biesḥâbilfîl 2.</li><li>Balçıktan pişirilmiş taşlar (taşlaşmış çamur) atan, 5.</li></ul>",
-    "isPublished": true
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-u-Hkzo15hb37oOcwf2WDHq-14-1",
+        "question": "Aşağıdakilerden hangisi Cahiliye Dönemi özelliklerinden biri değildir?",
+        "options": [
+          "Tevhit inancının yaygın olması",
+          "Putperestlik",
+          "Zayıfların ezilmesi",
+          "Soyla övünme"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-u-Hkzo15hb37oOcwf2WDHq-14-2",
+        "question": "Cahiliye döneminde Hz. İbrahim'in tevhit inancını sürdürenlere ne denirdi?",
+        "options": [
+          "Müşrik",
+          "Hanif",
+          "Bedevi",
+          "Putperest"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-u-Hkzo15hb37oOcwf2WDHq-14-3",
+        "question": "Hz. Muhammed (sav) yirmili yaşlarda hangi erdemli harekete katılmıştır?",
+        "options": [
+          "Medine Sözleşmesi",
+          "Hudeybiye",
+          "Hilfülfudul",
+          "Akabe Biatları"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-u-Hkzo15hb37oOcwf2WDHq-14-4",
+        "question": "Fil Suresi'nde Ebrehe'nin ordusuna karşı gönderilen kuşlar hangi kelimeyle ifade edilir?",
+        "options": [
+          "Güvercin",
+          "Kartal",
+          "Serçe",
+          "Ebâbîl"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-u-Hkzo15hb37oOcwf2WDHq-14-5",
+        "question": "Ebrehe hangi şehrin valisi olarak Kâbe'yi yıkmaya gelmiştir?",
+        "options": [
+          "Yemen",
+          "Şam",
+          "Bağdat",
+          "Mısır"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
   },
   {
     "type": "flashcard",
@@ -89,34 +294,260 @@
       {
         "term": "Hanif",
         "definition": "Cahiliye döneminde Allah'ın tek olduğuna inananlar."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Putperest\"",
+        "scrambledWord": "EPRPUSTTE",
+        "correctAnswer": "Putperest"
       },
       {
-        "term": "Abdullah",
-        "definition": "Peygamberimizin doğumundan önce vefat eden babasıdır."
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Bedevi\"",
+        "scrambledWord": "EDEVİB",
+        "correctAnswer": "Bedevi"
       },
       {
-        "term": "Kureyş",
-        "definition": "Peygamberimizin ailesinin mensup olduğu büyük kabiledir."
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cahiliye Dönemi\"",
+        "scrambledWord": "CALEYİHİ EİÖMND",
+        "correctAnswer": "Cahiliye Dönemi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kabile\"",
+        "scrambledWord": "AİKEBL",
+        "correctAnswer": "Kabile"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Put\"",
+        "scrambledWord": "UTP",
+        "correctAnswer": "Put"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şirk\"",
+        "scrambledWord": "KŞİR",
+        "correctAnswer": "Şirk"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kâbe\"",
+        "scrambledWord": "KBÂE",
+        "correctAnswer": "Kâbe"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hanif\"",
+        "scrambledWord": "NAHFİ",
+        "correctAnswer": "Hanif"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "4️⃣ Peygamberliğinden Önce Hz. Muhammed - Ünite Özeti & Anahtar Kavramlar",
+    "notes": [
+      "Hz. Muhammed (sav) Hicaz bölgesindeki Mekke şehrinde doğmuştur.",
+      "İslam öncesi adaletsizlik ve putperestlik dönemine Cahiliye Dönemi denir.",
+      "Mekke halkı dürüstlüğünden ötürü ona el-emin lakabını takmıştır.",
+      "Hilfülfudul, mazlumlara yardım etmek amacıyla kurulan erdemliler topluluğudur.",
+      "Fil Suresi, Ebrehe'nin fillerle gelen ordusunun helak edilişini anlatır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Putperest",
+        "definition": "Taş veya ağaç nesnelere tapan kişiler."
+      },
+      {
+        "concept": "Bedevi",
+        "definition": "Çöllerde göçebe yaşayanlara verilen ad."
+      },
+      {
+        "concept": "Cahiliye Dönemi",
+        "definition": "Adaletsizliğin, putperestliğin yaygın olduğu zaman."
+      },
+      {
+        "concept": "Kabile",
+        "definition": "Kan bağıyla bağlı insan topluluğu."
+      },
+      {
+        "concept": "Put",
+        "definition": "İbadet için yapılan taş veya ağaç nesneler."
+      },
+      {
+        "concept": "Şirk",
+        "definition": "Allah'a başka ilahlar ortak koşmak."
+      },
+      {
+        "concept": "Kâbe",
+        "definition": "Yeryüzündeki ilk ibadet yeri."
+      },
+      {
+        "concept": "Hanif",
+        "definition": "Cahiliye döneminde Allah'ın tek olduğuna inananlar."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 4️⃣ Peygamberliğinden Önce Hz. Muhammed Anlam Haritası",
+    "tableTitle": "Ünitenin Ana Temaları ve Değerleri",
+    "description": "Ünite konularını özetleyen karşılaştırma tablosu:",
+    "categories": [
+      {
+        "name": "Sosyal Hayat",
+        "badge": "Toplum",
+        "color": "emerald",
+        "items": [
+          "Kabile Sistemi",
+          "Bedevi Yaşamı",
+          "Cahiliye Dönemi"
+        ]
+      },
+      {
+        "name": "Kişisel Erdemler",
+        "badge": "Ahlak",
+        "color": "amber",
+        "items": [
+          "el-Emin",
+          "Dürüstlük",
+          "Hilfülfudul"
+        ]
+      },
+      {
+        "name": "Dinî Mekânlar ve Olaylar",
+        "badge": "Tarih",
+        "color": "indigo",
+        "items": [
+          "Kâbe",
+          "Haniflik",
+          "Fil Vakası"
+        ]
       }
     ],
     "isPublished": true
   },
   {
-    "type": "activityLink",
-    "title": "🎮 Ünite Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Ünite Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Hz. Muhammed Mekke şehrinde dünyaya gelmiştir.",
+    "scrambledSentence": "Hz. Mekke Muhammed dünyaya şehrinde gelmiştir.",
     "isPublished": true
   },
   {
-    "type": "activityLink",
-    "title": "🎮 Ünite Kavram Avı Etkinliği",
-    "activityLabel": "Ünite Kavram Avı",
-    "activityType": "/oyunlar/kavram-avi/oyun",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Mekke halkı ona el-emin lakabını vermiştir.",
+    "scrambledSentence": "vermiştir. Mekke el-emin ona halkı lakabını",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Fil Suresi Ebrehe'nin ordusunun helakini anlatır.",
+    "scrambledSentence": "Ebrehe'nin anlatır. Fil Suresi helakini ordusunun",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Hz. Muhammed (sav) Mekke'de doğmuştur.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Cahiliye döneminde toplumda adalet ve eşitlik hakimdi.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Hilfülfudul haksızlığa uğrayanlara yardım etmek için kurulmuştur.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Hz. Muhammed'in (sav) güvenilirliğini ifade eden lakaptır?",
+    "options": [
+      "Hanif",
+      "Müşrik",
+      "Bedevi",
+      "el-Emin"
+    ],
+    "correctAnswer": "el-Emin",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Kâbe hangi peygamberler tarafından yeniden inşa edilmiştir?",
+    "options": [
+      "Hz. İbrahim ve Hz. İsmail",
+      "Hz. Âdem ve Hz. Nuh",
+      "Hz. Musa ve Hz. Harun",
+      "Hz. Yusuf ve Hz. Yakup"
+    ],
+    "correctAnswer": "Hz. İbrahim ve Hz. İsmail",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Fil Suresi'nde bahsedilen ordu hangi şehirden gelmiştir?",
+    "options": [
+      "Medine",
+      "Yemen",
+      "Şam",
+      "Taif"
+    ],
+    "correctAnswer": "Yemen",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Hz. Muhammed (sav) ___ şehrinde dünyaya gelmiştir.",
+    "options": [
+      "Medine",
+      "Kudüs",
+      "Mekke",
+      "Şam"
+    ],
+    "correctAnswer": "Mekke",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Mekke'de hakları korumak için kurulan derneğin adı ___ idi.",
+    "options": [
+      "Haniflik",
+      "Şirk",
+      "Putperestlik",
+      "Hilfülfudul"
+    ],
+    "correctAnswer": "Hilfülfudul",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Fil Suresi, Ebrehe'nin ordusunun ___ edilişini konu alır.",
+    "options": [
+      "helak",
+      "zafer",
+      "göç",
+      "barış"
+    ],
+    "correctAnswer": "helak",
     "isPublished": true
   }
 ]

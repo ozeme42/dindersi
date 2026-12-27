@@ -1,19 +1,77 @@
 [
   {
-    "items": [
-      "Kur'an-ı Kerim'de yer alan peygamber kıssalarının amacını açıklayabileceksiniz.",
-      "\"Kıssadan hisse çıkarmak\" deyiminin anlamını yorumlayabileceksiniz.",
-      "Ülülazm peygamberlerin kimler olduğunu sayabileceksiniz.",
-      "Hz. Nuh kıssasındaki ana olayları özetleyip çıkarılabilecek öğütleri belirleyebileceksiniz.",
-      "Hz. İbrahim kıssasındaki ana olayları özetleyip çıkarılabilecek öğütleri belirleyebileceksiniz.",
-      "Hz. Musa kıssasındaki ana olayları özetleyip çıkarılabilecek öğütleri belirleyebileceksiniz.",
-      "Hz. İsa kıssasındaki ana olayları özetleyip çıkarılabilecek öğütleri belirleyebileceksiniz.",
-      "Peygamberlerin tevhit mücadelesinde gösterdikleri sabır, azim ve kararlılıktan dersler çıkarabileceksiniz.",
-      "Peygamberlerin insanları doğru yola davet ederken karşılaştıkları zorluklar karşısındaki duruşlarını örnek gösterebileceksiniz.",
-      "Allah'a (cc) hiçbir şey şirk koşulmaması gerektiğini idrak edebileceksiniz."
-    ],
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Büyüklerinizin anlattığı hikayelerden çıkardığınız dersler hayatınızı nasıl etkiler?",
+    "thoughtStarter": "Kıssadan hisse çıkarmanın önemini günlük hayatımızdaki örneklerle düşünelim.",
+    "isPublished": true
+  },
+  {
     "type": "objectiveList",
-    "title": "Öğrenme Hedefleri"
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Kur'an'daki peygamber kıssalarının anlatılış amacını kavrayabileceksiniz.",
+      "Hz. Nuh'un tevhit mücadelesini ve karşılaştığı zorlukları açıklayabileceksiniz.",
+      "Peygamber kıssalarından çıkarılacak temel öğütleri yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Kavim",
+        "definition": ""
+      },
+      {
+        "concept": "Şirk",
+        "definition": ""
+      },
+      {
+        "concept": "Mucize",
+        "definition": ""
+      },
+      {
+        "concept": "Kâbe",
+        "definition": ""
+      },
+      {
+        "concept": "Firavun",
+        "definition": ""
+      },
+      {
+        "concept": "Sabır",
+        "definition": ""
+      },
+      {
+        "concept": "Medyen",
+        "definition": ""
+      },
+      {
+        "concept": "Hz. Yahya",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Peygamber Kıssaları",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-4-2-peygamber-kissalari.pdf",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
   },
   {
     "type": "video",
@@ -29,28 +87,6 @@
     "url": "https://youtu.be/WT8IuRD29xM"
   },
   {
-    "content": "<ul><li>Hz. Zekeriyya</li><li>Put</li><li>Firavun</li><li>Davet</li><li>Ümmet</li><li>Kızıldeniz</li><li>Kâbe</li><li>Mucize</li><li>Tevrat</li>",
-    "type": "content",
-    "title": "Anahtar Kavramlar"
-  },
-  {
-    "title": "Anahtar Kavramlar",
-    "content": "<ul><li>Hanif</li><li>Medyen</li><li>Kıssadan Hisse</li><li>Hz. Muhammed (sav)</li><li>Hz. Nuh</li><li>Tur Dağı</li><li>Hz. Musa</li><li>Hz. Meryem</li><li>Hz. İbrahim</li>",
-    "type": "content"
-  },
-  {
-    "content": "<ul><li>Hz. Harun</li><li>Kavim</li><li>Nil Nehri</li><li>Cudi Dağı</li><li>Tevhit</li><li>Hz. İsmail</li><li>Şirk</li><li>Hz. İsa</li><li>Ülülazm</li><li>Hz. Yahya</li><li>Beytimukaddes</li><li>İncil</li>",
-    "type": "content",
-    "title": "Anahtar Kavramlar"
-  },
-  {
-    "type": "pdfSlide",
-    "title": "📓 NotebookLM Sunum: Peygamber Kıssaları",
-    "pdfUrl": "/uploads/pdfs/notebooklm/5-4-2-peygamber-kissalari.pdf",
-    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
-    "isPublished": true
-  },
-  {
     "title": "İnteraktif Sunum",
     "htmlContent": "<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%;\n padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;\n border-radius: 8px; will-change: transform;\">\n  <iframe loading=\"lazy\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;\"\n    src=\"https://www.canva.com/design/DAHGGcGFjeU/7dyI4znPR4OZGj2bsFu6Aw/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe>\n</div>",
     "type": "htmlSlide",
@@ -64,344 +100,470 @@
     }
   },
   {
-    "cards": [
-      {
-        "definition": "Son peygamber.",
-        "term": "Hz. Muhammed (sav)"
-      },
-      {
-        "definition": "Ateşte yanmayan, Kâbe’yi yapan peygamber.",
-        "term": "Hz. İbrahim"
-      },
-      {
-        "definition": "Hz. İsa’ya indirilen kitap.",
-        "term": "İncil"
-      },
-      {
-        "definition": "Tufan mucizesi yaşayan peygamber.",
-        "term": "Hz. Nuh"
-      },
-      {
-        "definition": "Asasıyla denizi yaran peygamber.",
-        "term": "Hz. Musa"
-      },
-      {
-        "definition": "Hz. İbrahim’in oğlu.",
-        "term": "Hz. İsmail"
-      },
-      {
-        "definition": "Hz. Musa dönemindeki zalim kral.",
-        "term": "Firavun"
-      },
-      {
-        "definition": "Hz. Musa’ya indirilen kitap.",
-        "term": "Tevrat"
-      },
-      {
-        "definition": "Hz. İsa’nın annesi.",
-        "term": "Hz. Meryem"
-      }
-    ],
-    "title": "Veri Bankası Bilgi Kartları",
-    "type": "flashcard"
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Kur’an-ı Kerim’deki kıssalar, insanlara öğüt vermek ve doğru yolu göstermek için anlatılır.",
+    "scrambledSentence": "kıssalar, Kerim’deki Kur’an-ı ve öğüt vermek doğru yolu anlatılır. için göstermek insanlara",
+    "isPublished": true
   },
   {
-    "cards": [
+    "type": "topicOutline",
+    "title": "2. Kur’an-ı Kerim’den Öğütler: Peygamber Kıssaları - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
       {
-        "definition": "Zorluklara sabreden beş büyük peygamber.",
-        "term": "Ülülazm"
+        "number": 1,
+        "title": "1. Kur’an-ı Kerim’de Kıssalar ve Amacı"
       },
       {
-        "definition": "Allah’ın birliğine inanmak.",
-        "term": "Tevhit"
+        "number": 2,
+        "title": "2. Ülülazm Peygamberler"
       },
       {
-        "definition": "Mescid-i Aksa.",
-        "term": "Beytimukaddes"
-      },
-      {
-        "definition": "Peygamberliği kanıtlayan olağanüstü olay.",
-        "term": "Mucize"
-      },
-      {
-        "definition": "Hz. Musa’nın kardeşi ve yardımcısı.",
-        "term": "Hz. Harun"
-      },
-      {
-        "definition": "Babasız doğan peygamber.",
-        "term": "Hz. İsa"
-      },
-      {
-        "definition": "Hz. Musa’nın çobanlık yaptığı şehir.",
-        "term": "Medyen"
-      },
-      {
-        "definition": "Allah’ın birliğine inanan, şirkten uzak kimse.",
-        "term": "Hanif"
+        "number": 3,
+        "title": "3. Hz. Nuh ve Tevhit Mücadelesi"
       }
     ],
-    "title": "Veri Bankası Bilgi Kartları",
-    "type": "flashcard"
+    "isPublished": true
   },
   {
-    "title": "Veri Bankası Anagram Kartları",
+    "type": "content",
+    "title": "1. Kur’an-ı Kerim’de Kıssalar ve Amacı",
+    "content": "<ul><li>Kur’an-ı Kerim’de geçmişteki olaylar <mark>kıssalar</mark> aracılığıyla anlatılır.</li><li>Kıssaların temel amacı insanlara öğüt vermek ve <mark>ders çıkarmalarını</mark> sağlamaktır.</li><li>Peygamberlerin tevhide davetleri ve yaşadıkları zorluklar bu hikayelerde örnek gösterilir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-6tPpBFsPCP0obdMWwxEt-10-1",
+        "question": "Kur'an-ı Kerim'de peygamberlerin hayatından kesitler sunan olaylara ne ad verilir?",
+        "options": [
+          "Hadis",
+          "Siyer",
+          "Ayet",
+          "Kıssa"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-6tPpBFsPCP0obdMWwxEt-10-2",
+        "question": "Aşağıdakilerden hangisi Ülülazm peygamberlerden biri değildir?",
+        "options": [
+          "Hz. Yusuf",
+          "Hz. Nuh",
+          "Hz. İbrahim",
+          "Hz. Musa"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-6tPpBFsPCP0obdMWwxEt-10-3",
+        "question": "Hz. Nuh'un kavmini çağırdığı temel inanç ilkesi aşağıdakilerden hangisidir?",
+        "options": [
+          "Şirk",
+          "Tevhit",
+          "Kıssa",
+          "Mucize"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Ülülazm Peygamberler",
+    "content": "<ul><li><mark>Ülülazm</mark>, inkârcılara karşı büyük bir sabır ve mücadele gösteren beş büyük peygamberin unvanıdır.</li><li>Bu peygamberler Hz. Nuh, Hz. İbrahim, Hz. Musa, Hz. İsa ve Hz. Muhammed'dir (sav).</li><li>Tevhit mücadelesindeki azimleriyle insanlara örnek olmuşlardır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Kur'an'daki peygamber kıssaları insanlara öğüt vermek ve [1] çıkarmalarını sağlamak amacıyla anlatılır.\nİnkarı ve zulmü bırakmayan kavmine karşı Hz. Nuh uzun yıllar [2] mücadelesi vermiştir.\nTufan sonrasında gemidekilerin kurtulmasıyla Hz. Nuh insanlığın ikinci [3] olarak kabul edilmiştir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "ders",
+        "hint": "Olaylardan çıkarılması gereken sonuç"
+      },
+      {
+        "id": "2",
+        "targetWord": "tevhit",
+        "hint": "Allah'ın birliği inancı"
+      },
+      {
+        "id": "3",
+        "targetWord": "atası",
+        "hint": "Soyun başladığı veya yayıldığı kişi"
+      }
+    ],
+    "distractors": [
+      "ibadet",
+      "mucize"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Hz. Nuh ve Tevhit Mücadelesi",
+    "content": "<ul><li>Hz. Nuh, halkını <mark>tevhit inancına</mark> davet etmiş, putlara tapmaktan sakındırmıştır.</li><li>Kavminin alaylarına ve hakaretlerine rağmen gece gündüz demeden <mark>sabırla</mark> tebliğ görevini sürdürmüştür.</li><li>Tufan olayının ardından yeryüzünde hayat yeniden başladığı için Hz. Nuh <mark>insanlığın ikinci atası</mark> kabul edilir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-6tPpBFsPCP0obdMWwxEt-14-1",
+        "question": "Hz. Nuh'un gemi yapması emrini aldığı olay aşağıdakilerden hangisidir?",
+        "options": [
+          "Hicret",
+          "İsra",
+          "Miraç",
+          "Tufan"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-6tPpBFsPCP0obdMWwxEt-14-2",
+        "question": "Peygamberlerin haklılıklarını kanıtlamak için gösterdikleri olağanüstü olaylara ne denir?",
+        "options": [
+          "Mucize",
+          "Kıssa",
+          "Kavim",
+          "Şirk"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-6tPpBFsPCP0obdMWwxEt-14-3",
+        "question": "Zorluklar karşısında direnç göstermeyi ifade eden kavram hangisidir?",
+        "options": [
+          "Şirk",
+          "Sabır",
+          "Kıssa",
+          "Kavim"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-6tPpBFsPCP0obdMWwxEt-14-4",
+        "question": "Hz. Musa dönemindeki zalim kral kimdir?",
+        "options": [
+          "Nemrut",
+          "Ebrehe",
+          "Firavun",
+          "Câlût"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-6tPpBFsPCP0obdMWwxEt-14-5",
+        "question": "Hz. İbrahim tarafından inşa edilen kutsal yapı hangisidir?",
+        "options": [
+          "Mescid-i Aksa",
+          "Mescid-i Nebevi",
+          "Kubbetü's-Sahre",
+          "Kâbe"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Kavim",
+        "definition": "Aralarında dil, kültür, gelenek birliği bulunan ve aynı soydan gelen insan topluluğunu ifade eder."
+      },
+      {
+        "term": "Şirk",
+        "definition": "Allah’a ortak koşmak."
+      },
+      {
+        "term": "Mucize",
+        "definition": "Peygamberlerin, haklılıklarını ve ilahi destek gördüklerini kanıtlamak amacıyla Allah'ın izniyle gerçekleştirdikleri olağanüstü olaylardır."
+      },
+      {
+        "term": "Kâbe",
+        "definition": "Hz. İbrahim’in inşa ettiği kutsal yapı."
+      },
+      {
+        "term": "Firavun",
+        "definition": "Hz. Musa dönemindeki zalim kral."
+      },
+      {
+        "term": "Sabır",
+        "definition": "Zorluklara karşı direnç göstermek."
+      },
+      {
+        "term": "Medyen",
+        "definition": "Hz. Musa’nın çobanlık yaptığı şehir."
+      },
+      {
+        "term": "Hz. Yahya",
+        "definition": "Hz. Meryem’in akrabası olan peygamber."
+      }
+    ]
+  },
+  {
     "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
     "cards": [
       {
-        "definition": "İpucu: Bu kelime \"Hz. Zekeriyya\"",
-        "scrambledWord": "HZ.ARYYZ EEKİ",
-        "correctAnswer": "Hz. Zekeriyya"
-      },
-      {
-        "definition": "İpucu: Bu kelime \"Put\"",
-        "scrambledWord": "PUT",
-        "correctAnswer": "Put"
-      },
-      {
-        "definition": "İpucu: Bu kelime \"Firavun\"",
-        "scrambledWord": "İRFNVAU",
-        "correctAnswer": "Firavun"
-      },
-      {
-        "scrambledWord": "DVETA",
-        "definition": "İpucu: Bu kelime \"Davet\"",
-        "correctAnswer": "Davet"
-      },
-      {
-        "scrambledWord": "EMÜMT",
-        "definition": "İpucu: Bu kelime \"Ümmet\"",
-        "correctAnswer": "Ümmet"
-      },
-      {
-        "correctAnswer": "Kızıldeniz",
-        "definition": "İpucu: Bu kelime \"Kızıldeniz\"",
-        "scrambledWord": "NIKZİDILEZ"
-      },
-      {
-        "scrambledWord": "KBÂE",
-        "definition": "İpucu: Bu kelime \"Kâbe\"",
-        "correctAnswer": "Kâbe"
-      },
-      {
-        "correctAnswer": "Mucize",
-        "definition": "İpucu: Bu kelime \"Mucize\"",
-        "scrambledWord": "EİCUZM"
-      },
-      {
-        "scrambledWord": "RTVEAT",
-        "definition": "İpucu: Bu kelime \"Tevrat\"",
-        "correctAnswer": "Tevrat"
-      },
-      {
-        "correctAnswer": "Hanif",
-        "definition": "İpucu: Bu kelime \"Hanif\"",
-        "scrambledWord": "FNHİA"
-      },
-      {
-        "correctAnswer": "Medyen",
-        "definition": "İpucu: Bu kelime \"Medyen\"",
-        "scrambledWord": "DEYNEM"
-      },
-      {
-        "correctAnswer": "Hz. Muhammed (sav)",
-        "definition": "İpucu: Bu kelime \"Hz. Muhammed (sav)\"",
-        "scrambledWord": "SD) ZMVUHEH.MA (AM"
-      },
-      {
-        "correctAnswer": "Hz. Nuh",
-        "scrambledWord": "HNZ. UH",
-        "definition": "İpucu: Bu kelime \"Hz. Nuh\""
-      },
-      {
-        "definition": "İpucu: Bu kelime \"Hz. Musa\"",
-        "scrambledWord": "UHZMA S.",
-        "correctAnswer": "Hz. Musa"
-      },
-      {
-        "correctAnswer": "Hz. Meryem",
-        "scrambledWord": "Z. RYHEMEM",
-        "definition": "İpucu: Bu kelime \"Hz. Meryem\""
-      },
-      {
-        "correctAnswer": "Hz. İbrahim",
-        "definition": "İpucu: Bu kelime \"Hz. İbrahim\"",
-        "scrambledWord": "ZH HİİA.BRM"
-      },
-      {
-        "correctAnswer": "Hz. Harun",
-        "scrambledWord": "RNHZAU. H",
-        "definition": "İpucu: Bu kelime \"Hz. Harun\""
-      },
-      {
-        "scrambledWord": "AVMİK",
-        "definition": "İpucu: Bu kelime \"Kavim\"",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kavim\"",
+        "scrambledWord": "KAVMİ",
         "correctAnswer": "Kavim"
       },
       {
-        "definition": "İpucu: Bu kelime \"Cudi Dağı\"",
-        "scrambledWord": " İDUAIDĞC",
-        "correctAnswer": "Cudi Dağı"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şirk\"",
+        "scrambledWord": "ŞKRİ",
+        "correctAnswer": "Şirk"
       },
       {
-        "definition": "İpucu: Bu kelime \"Tevhit\"",
-        "scrambledWord": "VETHİT",
-        "correctAnswer": "Tevhit"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mucize\"",
+        "scrambledWord": "UZEMİC",
+        "correctAnswer": "Mucize"
       },
       {
-        "correctAnswer": "Hz. İsmail",
-        "scrambledWord": " ZA.İHSİML",
-        "definition": "İpucu: Bu kelime \"Hz. İsmail\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kâbe\"",
+        "scrambledWord": "ÂBEK",
+        "correctAnswer": "Kâbe"
       },
       {
-        "correctAnswer": "Şirk",
-        "scrambledWord": "ŞRKİ",
-        "definition": "İpucu: Bu kelime \"Şirk\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Firavun\"",
+        "scrambledWord": "FVNİAUR",
+        "correctAnswer": "Firavun"
       },
       {
-        "scrambledWord": " Z.AHİS",
-        "definition": "İpucu: Bu kelime \"Hz. İsa\"",
-        "correctAnswer": "Hz. İsa"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sabır\"",
+        "scrambledWord": "BRASI",
+        "correctAnswer": "Sabır"
       },
       {
-        "correctAnswer": "Ülülazm",
-        "definition": "İpucu: Bu kelime \"Ülülazm\"",
-        "scrambledWord": "ÜLZÜALM"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Medyen\"",
+        "scrambledWord": "ENDMYE",
+        "correctAnswer": "Medyen"
       },
       {
-        "scrambledWord": "AHZHAY. Y",
-        "definition": "İpucu: Bu kelime \"Hz. Yahya\"",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hz. Yahya\"",
+        "scrambledWord": "Z.H YHAAY",
         "correctAnswer": "Hz. Yahya"
-      },
-      {
-        "correctAnswer": "Beytimukaddes",
-        "scrambledWord": "DBYİUDSETKAEM",
-        "definition": "İpucu: Bu kelime \"Beytimukaddes\""
-      },
-      {
-        "scrambledWord": "NİLCİ",
-        "definition": "İpucu: Bu kelime \"İncil\"",
-        "correctAnswer": "İncil"
       }
     ]
   },
   {
-    "title": "Kontrol Sorusu",
-    "correctAnswer": "Hz. Süleyman",
-    "type": "mcq",
-    "question": "Aşağıdakilerden hangisi \"Ülülazm\" peygamberlerden biri değildir?",
-    "options": [
-      "Hz. İbrahim",
-      "Hz. Nuh",
-      "Hz. Süleyman",
-      "Hz. Musa"
-    ]
-  },
-  {
-    "options": [
-      "Eğlenceli hikâyeler sunarak insanları oyalamak",
-      "İnsanlara öğüt vermek ve olaylardan ders çıkarmalarını sağlamak",
-      "Tarihi olayları kronolojik sırayla kaydetmek",
-      "Peygamberlerin kişisel hayatlarını detaylandırmak"
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Kur’an-ı Kerim’den Öğütler: Peygamber Kıssaları - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Kur'an kıssaları insanlara öğüt vermek ve doğru dersler çıkarmak için anlatılır.",
+      "Azim ve sabırla mücadele eden beş büyük peygambere Ülülazm denir.",
+      "Hz. Nuh, kavmini uzun yıllar boyunca yalnız Allah'a inanmaya davet etmiştir.",
+      "Tüm peygamberler tebliğ görevleri karşılığında insanlardan hiçbir ücret beklememiştir.",
+      "Allah'a hiçbir şey şirk koşulmamalı ve yalnızca O'na iman edilmelidir."
     ],
-    "question": "Kur’an-ı Kerim’de anlatılan peygamber kıssalarının temel amacı nedir?",
-    "type": "mcq",
-    "correctAnswer": "İnsanlara öğüt vermek ve olaylardan ders çıkarmalarını sağlamak",
-    "title": "Kontrol Sorusu"
-  },
-  {
-    "type": "mcq",
-    "question": "Hz. Nuh, kavmini hangi inanca davet etmiştir?",
-    "options": [
-      "Putlara tapmaya",
-      "Çok tanrılı inanca",
-      "Yıldızlara tapmaya",
-      "Tek Allah inancına (tevhid)"
+    "conceptDefinitions": [
+      {
+        "concept": "Kavim",
+        "definition": "Aralarında dil, kültür, gelenek birliği bulunan ve aynı soydan gelen insan topluluğunu ifade eder."
+      },
+      {
+        "concept": "Şirk",
+        "definition": "Allah’a ortak koşmak."
+      },
+      {
+        "concept": "Mucize",
+        "definition": "Peygamberlerin, haklılıklarını ve ilahi destek gördüklerini kanıtlamak amacıyla Allah'ın izniyle gerçekleştirdikleri olağanüstü olaylardır."
+      },
+      {
+        "concept": "Kâbe",
+        "definition": "Hz. İbrahim’in inşa ettiği kutsal yapı."
+      },
+      {
+        "concept": "Firavun",
+        "definition": "Hz. Musa dönemindeki zalim kral."
+      },
+      {
+        "concept": "Sabır",
+        "definition": "Zorluklara karşı direnç göstermek."
+      },
+      {
+        "concept": "Medyen",
+        "definition": "Hz. Musa’nın çobanlık yaptığı şehir."
+      },
+      {
+        "concept": "Hz. Yahya",
+        "definition": "Hz. Meryem’in akrabası olan peygamber."
+      }
     ],
-    "correctAnswer": "Tek Allah inancına (tevhid)",
-    "title": "Kontrol Sorusu"
+    "suggestedMinutes": 5,
+    "isPublished": true
   },
   {
-    "question": "Hz. İbrahim’in ateşe atılması olayında Allah’ın emriyle gerçekleşen mucize aşağıdakilerden hangisidir?",
-    "options": [
-      "Ateşin suya dönüşmesi",
-      "İbrahim’in ateşin içinden kaybolması",
-      "Ateşin İbrahim’i yakmaması ve serin bir yere dönüşmesi",
-      "Ateşin birden sönmesi"
+    "type": "categoryTable",
+    "title": "📊 2. Kur’an-ı Kerim’den Öğütler: Peygamber Kıssaları Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Peygamber kıssalarının ana temaları ve kavramları:",
+    "categories": [
+      {
+        "name": "Ülülazm Peygamberler",
+        "badge": "Öncüler",
+        "color": "emerald",
+        "items": [
+          "Hz. Nuh",
+          "Hz. İbrahim",
+          "Hz. Musa"
+        ]
+      },
+      {
+        "name": "Temel Kavramlar",
+        "badge": "Terimler",
+        "color": "amber",
+        "items": [
+          "Kıssa",
+          "Tevhit",
+          "Mucize"
+        ]
+      },
+      {
+        "name": "Kıssadan Hisseler",
+        "badge": "Öğütler",
+        "color": "indigo",
+        "items": [
+          "Sabır",
+          "Azim",
+          "Şirkten sakınma"
+        ]
+      }
     ],
-    "type": "mcq",
-    "title": "Kontrol Sorusu",
-    "correctAnswer": "Ateşin İbrahim’i yakmaması ve serin bir yere dönüşmesi"
+    "isPublished": true
   },
   {
-    "question": "Hz. Musa ve beraberindeki İsrailoğulları, Firavun’un zulmünden kaçarken hangi denizi geçerek kurtulmuşlardır?",
-    "type": "mcq",
-    "options": [
-      "Marmara Denizi",
-      "Akdeniz",
-      "Kızıldeniz",
-      "Karadeniz"
-    ],
-    "correctAnswer": "Kızıldeniz",
-    "title": "Kontrol Sorusu"
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Kur'an kıssaları insanlara öğüt vermek için anlatılır",
+    "scrambledSentence": "insanlara için anlatılır vermek kıssaları öğüt Kur'an",
+    "isPublished": true
   },
   {
-    "title": "Kontrol Sorusu",
-    "correctAnswer": "Hz. Adem",
-    "type": "mcq",
-    "question": "Kur’an-ı Kerim’e göre Hz. İsa’nın yaratılışı hangi peygamberin yaratılışına benzetilmiştir?",
-    "options": [
-      "Hz. Musa",
-      "Hz. Adem",
-      "Hz. Nuh",
-      "Hz. İbrahim"
-    ]
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Hz Nuh kavmini tevhide davet etmiştir",
+    "scrambledSentence": "davet kavmini tevhide Nuh Hz etmiştir",
+    "isPublished": true
   },
   {
-    "title": "Doğru/Yanlış",
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Ülülazm peygamberler büyük bir sabır göstermiştir",
+    "scrambledSentence": "peygamberler büyük göstermiştir Ülülazm bir sabır",
+    "isPublished": true
+  },
+  {
     "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Kur'an'daki peygamber kıssalarının amacı insanlara öğüt vermektir.",
     "isTrue": true,
-    "statement": "Kıssadan hisse çıkarmak, hikâyelerden hayatımıza dersler çıkarmak anlamına gelen bir deyimdir."
+    "isPublished": true
   },
   {
     "type": "tf",
-    "title": "Doğru/Yanlış",
-    "statement": "Hz. Nuh, insanlığın ikinci atası olarak kabul edilir.",
-    "isTrue": true
-  },
-  {
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Hz. Nuh putlara tapan kavmini hiç uyarmadan doğrudan tufan ile cezalandırmıştır.",
     "isTrue": false,
-    "statement": "Hz. İbrahim, kavmine taptıkları putların faydasızlığını göstermek için tüm putları kırmış ve baltayı en küçük putun boynuna asmıştır.",
-    "title": "Doğru/Yanlış",
-    "type": "tf"
+    "isPublished": true
   },
   {
-    "title": "Doğru/Yanlış",
     "type": "tf",
-    "isTrue": false,
-    "statement": "Hz. Musa’nın annesi, doğan erkek çocukların öldürülmesi emri üzerine, oğlunu Firavun’un sarayına teslim etmiştir."
-  },
-  {
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Ülülazm peygamberlerin isimlerinden biri de Hz. Nuh'tur.",
     "isTrue": true,
-    "statement": "Hz. İsa, Tevrat’ı doğrulamak ve İsrailoğullarına haram kılınan bazı şeyleri helal kılmak için gönderilmiştir.",
-    "title": "Doğru/Yanlış",
-    "type": "tf"
+    "isPublished": true
   },
   {
-    "isTrue": true,
-    "statement": "Ülülazm peygamberler, inkârcılara karşı verdikleri mücadele ve sabırları nedeniyle Kur’an-ı Kerim’de övülen beş büyük peygamberdir.",
-    "title": "Doğru/Yanlış",
-    "type": "tf"
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Kur'an kıssalarının anlatılış amaçlarından biri değildir?",
+    "options": [
+      "İnsanlara öğüt vermek",
+      "Geçmiş olaylardan ders çıkarmak",
+      "Sadece tarih bilinci oluşturmak",
+      "Peygamberlerin mücadelesini örnek göstermek"
+    ],
+    "correctAnswer": "Sadece tarih bilinci oluşturmak",
+    "isPublished": true
   },
   {
-    "type": "tf",
-    "title": "Doğru/Yanlış",
-    "statement": "Hz. Nuh’un kavminin ileri gelenleri, Hz. Nuh’u peygamberlik yoluyla makam ve zenginlik istemekle suçlamışlardır.",
-    "isTrue": true
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Hz. Nuh'un gemi yapmasına sebep olan olay aşağıdakilerden hangisidir?",
+    "options": [
+      "Kıtlık ve kuraklık",
+      "Deprem felaketi",
+      "Şiddetli fırtına",
+      "Büyük tufan"
+    ],
+    "correctAnswer": "Büyük tufan",
+    "isPublished": true
   },
   {
-    "isTrue": false,
-    "statement": "Hz. İbrahim, Kâbe’yi oğlu Hz. İsmail’le beraber inşa etmiştir.",
-    "title": "Doğru/Yanlış",
-    "type": "tf"
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Peygamberlerin tebliğ faaliyetlerindeki ortak gayesi aşağıdakilerden hangisidir?",
+    "options": [
+      "Tevhit inancını yaymak",
+      "Makam ve mal elde etmek",
+      "Toplumda lider olmak",
+      "Şöhret kazanmak"
+    ],
+    "correctAnswer": "Tevhit inancını yaymak",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kur'an'daki peygamber kıssaları insanlara ___ vermek amacıyla anlatılır.",
+    "options": [
+      "zarar",
+      "öğüt",
+      "ceza",
+      "korku"
+    ],
+    "correctAnswer": "öğüt",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "İnkârcılara karşı büyük sabır gösteren beş büyük peygambere ___ denir.",
+    "options": [
+      "Kavim",
+      "Şirk",
+      "Ülülazm",
+      "Kıssa"
+    ],
+    "correctAnswer": "Ülülazm",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Hz. Nuh kavmini yalnız Allah'a inanmaya yani ___ davet etmiştir.",
+    "options": [
+      "şirke",
+      "zulme",
+      "kibre",
+      "tevhide"
+    ],
+    "correctAnswer": "tevhide",
+    "isPublished": true
   }
 ]

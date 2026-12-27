@@ -1,9 +1,543 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Evinizdeki elektrikli aletleri veya muslukları kullanırken hiç 'acaba israf mı ediyorum?' diye düşündüğünüz oldu mu?",
+    "thoughtStarter": "Günlük alışkanlıklarımızın aslında birer emanet bilinci taşıyıp taşımadığını birlikte keşfedelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Tasarruf ve israf kavramlarının İslam dinindeki yerini kavrayabileceksiniz.",
+      "Nimetlerin emanet olduğu bilinciyle hareket etmenin önemini açıklayabileceksiniz.",
+      "Peygamberimizin sade ve ölçülü yaşam tarzını örnek alarak yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Tasarruf",
+        "definition": ""
+      },
+      {
+        "concept": "İktisat",
+        "definition": ""
+      },
+      {
+        "concept": "İsraf",
+        "definition": ""
+      },
+      {
+        "concept": "Cimrilik",
+        "definition": ""
+      },
+      {
+        "concept": "Kanaat",
+        "definition": ""
+      },
+      {
+        "concept": "Şükür",
+        "definition": ""
+      },
+      {
+        "concept": "Emanet",
+        "definition": ""
+      },
+      {
+        "concept": "Nimet",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Sunum: Tasarrufta Ölçümüz",
     "pdfUrl": "/uploads/pdfs/notebooklm/6-tdb-3-3-tasarrufta-olcumuz.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "İslam dini, sahip olduğumuz tüm imkânları ölçülü ve dengeli kullanmamızı emreder.",
+    "scrambledSentence": "İslam sahip imkânları tüm ve dini, dengeli kullanmamızı emreder. olduğumuz ölçülü",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3. Tasarrufta Ölçümüz - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Tasarrufun Temel İlkeleri"
+      },
+      {
+        "number": 2,
+        "title": "Maddi ve Çevresel Tasarruf"
+      },
+      {
+        "number": 3,
+        "title": "Peygamberimizin Örnekliği"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Tasarrufun Temel İlkeleri",
+    "content": "<ul><li>İslam dini harcamalarda ve tüketimde <mark>itidal</mark> yani orta yolu emreder.</li><li>Tasarruf, var olan nimetleri bilinçli kullanmak ve gereksiz harcamaları önlemektir.</li><li>Cimrilik ile israf iki aşırı uçtur; iktisat ise bu iki ucun arasındaki dengeli yoldur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-x9vppsWdjyPouGmZg9mI-10-1",
+        "question": "Harcamalarda aşırılıktan kaçınıp dengeli davranmaya ne ad verilir?",
+        "options": [
+          "İsraf",
+          "Cimrilik",
+          "İktisat",
+          "Hırs"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-x9vppsWdjyPouGmZg9mI-10-2",
+        "question": "Aşağıdakilerden hangisi israf kapsamına girer?",
+        "options": [
+          "İhtiyacı kadar yemek",
+          "Tasarruflu olmak",
+          "Şükretmek",
+          "Suyu boşa akıtmak"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-x9vppsWdjyPouGmZg9mI-10-3",
+        "question": "Yeryüzündeki nimetlerin gerçek sahibinin Allah olduğu bilincine ne denir?",
+        "options": [
+          "Emanet",
+          "İsraf",
+          "Hırs",
+          "Nankörlük"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Maddi ve Çevresel Tasarruf",
+    "content": "<ul><li>Akan nehir kenarında bile olsa abdest alırken <mark>suyu israf etmek</mark> yasaklanmıştır.</li><li>Ekmek ve gıda israfı, yeryüzündeki nimetlere nankörlük ve kul hakkı ihlalidir.</li><li>İnsan, yeryüzünü imar etmek ve çevreyi korumakla sorumlu bir emanetçidir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "İslam dinine göre sahip olduğumuz her şey Allah'ın bize bir [1] bilincidir.\nTüketimde aşırıya kaçıp saçıp savurmak ise [2] olarak adlandırılır.\nSahip olduklarımızla yetinip mutlu olmaya ise [3] denir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "emanet",
+        "hint": "Korunması gereken değerli şey."
+      },
+      {
+        "id": "2",
+        "targetWord": "israf",
+        "hint": "Ölçüsüz harcama yapmak."
+      },
+      {
+        "id": "3",
+        "targetWord": "kanaat",
+        "hint": "Elindekinden hoşnut olma."
+      }
+    ],
+    "distractors": [
+      "şükür",
+      "iktisat"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Peygamberimizin Örnekliği",
+    "content": "<ul><li>Peygamberimiz dünya malına karşı mesafeli olmuş, <mark>sade ve mütevazı</mark> bir hayat yaşamıştır.</li><li>O, ashabına hırsla istenen malın hayır getirmeyeceğini öğütlemiştir.</li><li>Dünyayı geçici bir konak yeri olarak görmüş, ümmetine ölçülü olmayı tavsiye etmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-x9vppsWdjyPouGmZg9mI-14-1",
+        "question": "Peygamberimizin hayatı için hangisi söylenemez?",
+        "options": [
+          "Mütevazıdır",
+          "Sade bir hayat sürmüştür",
+          "Lüks içinde yaşamıştır",
+          "Dünya malına mesafelidir"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-x9vppsWdjyPouGmZg9mI-14-2",
+        "question": "Aşağıdakilerden hangisi şükrün bir göstergesidir?",
+        "options": [
+          "Sürekli daha fazlasını istemek",
+          "Eldekileri israf etmek",
+          "Başkalarının malına göz dikmek",
+          "Nimetleri ölçülü kullanmak"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-x9vppsWdjyPouGmZg9mI-14-3",
+        "question": "Kul hakkı ihlali ile ilgili hangisi doğrudur?",
+        "options": [
+          "Kamu mallarını israf etmek",
+          "Kendi malını harcamak",
+          "Kanaatkâr olmak",
+          "Şükretmek"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-x9vppsWdjyPouGmZg9mI-14-4",
+        "question": "Hangisi kanaat kavramının tanımıdır?",
+        "options": [
+          "Malı esirgemek",
+          "Elindekine razı olup yetinmek",
+          "Sınırsız harcama yapmak",
+          "Açgözlü olmak"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-x9vppsWdjyPouGmZg9mI-14-5",
+        "question": "A'râf Suresi 31. ayette ne emredilmiştir?",
+        "options": [
+          "Daha çok biriktirmek",
+          "Cimri olmak",
+          "İsraf etmemek",
+          "Sadece kendisi için yaşamak"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Tasarruf",
+        "definition": "Sahip olunan imkânları gereksiz yere harcamayıp dikkatli ve yerinde kullanma bilincidir."
+      },
+      {
+        "term": "İktisat",
+        "definition": "Harcamalarda aşırılıklardan uzak durarak dengeli davranmak ve tutumlu yaşamaktır."
+      },
+      {
+        "term": "İsraf",
+        "definition": "Malı, parayı veya zamanı meşru olmayan yerlere ölçüsüzce saçıp savurmaktır."
+      },
+      {
+        "term": "Cimrilik",
+        "definition": "Kişinin malını hem kendisinden hem de ihtiyaç sahiplerinden haksız yere esirgemesidir."
+      },
+      {
+        "term": "Kanaat",
+        "definition": "Kişinin elindeki rızka razı olması ve açgözlülükten sakınarak kıymetini bilmesidir."
+      },
+      {
+        "term": "Şükür",
+        "definition": "Verilen nimetlerin Allah'tan geldiğini bilip O'na teşekkür etmek ve rızasına uygun davranmaktır."
+      },
+      {
+        "term": "Emanet",
+        "definition": "Yeryüzündeki tüm nimetlerin gerçek sahibinin Yüce Allah olduğu bilincidir."
+      },
+      {
+        "term": "Nimet",
+        "definition": "Allah'ın insanlara hayatlarını sürdürmeleri için lütfettiği maddi ve manevi iyiliklerdir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tasarruf\"",
+        "scrambledWord": "TSARRAUF",
+        "correctAnswer": "Tasarruf"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İktisat\"",
+        "scrambledWord": "İİSATKT",
+        "correctAnswer": "İktisat"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İsraf\"",
+        "scrambledWord": "FASİR",
+        "correctAnswer": "İsraf"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cimrilik\"",
+        "scrambledWord": "İLRİKCİM",
+        "correctAnswer": "Cimrilik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kanaat\"",
+        "scrambledWord": "KNAAAT",
+        "correctAnswer": "Kanaat"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şükür\"",
+        "scrambledWord": "ŞÜRÜK",
+        "correctAnswer": "Şükür"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Emanet\"",
+        "scrambledWord": "EEMTAN",
+        "correctAnswer": "Emanet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Nimet\"",
+        "scrambledWord": "TENİM",
+        "correctAnswer": "Nimet"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "3. Tasarrufta Ölçümüz - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Tasarruf, nimetleri bilinçli ve yerinde kullanma sorumluluğudur.",
+      "İsraf, zamanı ve malı saçıp savurarak harcamaktır.",
+      "İktisat, harcamalarda aşırılıktan uzak, dengeli bir yoldur.",
+      "Nimetlerin sahibi Allah'tır, insan sadece emanetçidir.",
+      "Kanaat, elindeki rızka razı olup şükretmektir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Tasarruf",
+        "definition": "Sahip olunan imkânları gereksiz yere harcamayıp dikkatli ve yerinde kullanma bilincidir."
+      },
+      {
+        "concept": "İktisat",
+        "definition": "Harcamalarda aşırılıklardan uzak durarak dengeli davranmak ve tutumlu yaşamaktır."
+      },
+      {
+        "concept": "İsraf",
+        "definition": "Malı, parayı veya zamanı meşru olmayan yerlere ölçüsüzce saçıp savurmaktır."
+      },
+      {
+        "concept": "Cimrilik",
+        "definition": "Kişinin malını hem kendisinden hem de ihtiyaç sahiplerinden haksız yere esirgemesidir."
+      },
+      {
+        "concept": "Kanaat",
+        "definition": "Kişinin elindeki rızka razı olması ve açgözlülükten sakınarak kıymetini bilmesidir."
+      },
+      {
+        "concept": "Şükür",
+        "definition": "Verilen nimetlerin Allah'tan geldiğini bilip O'na teşekkür etmek ve rızasına uygun davranmaktır."
+      },
+      {
+        "concept": "Emanet",
+        "definition": "Yeryüzündeki tüm nimetlerin gerçek sahibinin Yüce Allah olduğu bilincidir."
+      },
+      {
+        "concept": "Nimet",
+        "definition": "Allah'ın insanlara hayatlarını sürdürmeleri için lütfettiği maddi ve manevi iyiliklerdir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 3. Tasarrufta Ölçümüz Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Tasarruf bilincini oluşturan temel kavramlar ve örnekleri:",
+    "categories": [
+      {
+        "name": "Olumlu Davranışlar",
+        "badge": "İyi",
+        "color": "emerald",
+        "items": [
+          "İktisat",
+          "Kanaat",
+          "Şükür"
+        ]
+      },
+      {
+        "name": "Olumsuz Davranışlar",
+        "badge": "Kötü",
+        "color": "amber",
+        "items": [
+          "İsraf",
+          "Cimrilik",
+          "Açgözlülük"
+        ]
+      },
+      {
+        "name": "Temel İlkeler",
+        "badge": "İlke",
+        "color": "indigo",
+        "items": [
+          "Emanet",
+          "Nimet",
+          "İtidal"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "İslam dini her konuda orta yolu emreder.",
+    "scrambledSentence": "orta konuda dini İslam emreder. her yolu",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "İsraf etmek kul hakkını ihlal etmektir.",
+    "scrambledSentence": "kul etmektir. etmek İsraf hakkını ihlal",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Kanaat sahibi insan huzurlu bir yaşam sürer.",
+    "scrambledSentence": "sahibi yaşam huzurlu sürer. insan Kanaat bir",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "İsraf, malı ve zamanı meşru olmayan yerlere harcamaktır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Cimrilik, tasarruflu olmanın en güzel yoludur.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Peygamberimiz sade ve mütevazı bir hayat sürmüştür.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi tasarruf bilincine sahip birinin özelliği değildir?",
+    "options": [
+      "Dengeli harcar",
+      "İsraf eder",
+      "Şükreder",
+      "Kanaatkârdır"
+    ],
+    "correctAnswer": "İsraf eder",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Aşağıdakilerden hangisi nimetlerin emanet olduğu bilincini yansıtır?",
+    "options": [
+      "Nimetleri gizlemek",
+      "Nimetleri saçıp savurmak",
+      "Nimetleri ölçülü kullanmak",
+      "Nimetleri sadece kendine saklamak"
+    ],
+    "correctAnswer": "Nimetleri ölçülü kullanmak",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Peygamberimizin 'Yiyip şükreden kimse...' sözü neyi ifade eder?",
+    "options": [
+      "İsrafı",
+      "Cimriliği",
+      "Hırsı",
+      "Kanaat ve şükrü"
+    ],
+    "correctAnswer": "Kanaat ve şükrü",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "İslam dininde harcamalarda ___ esastır.",
+    "options": [
+      "itidal",
+      "israf",
+      "hırs",
+      "cimrilik"
+    ],
+    "correctAnswer": "itidal",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Sahip olduğumuz her şey Allah'ın bize bir ___ bilincidir.",
+    "options": [
+      "nimet",
+      "emanet",
+      "israf",
+      "hırs"
+    ],
+    "correctAnswer": "emanet",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Elindekinden hoşnut olma durumuna ___ denir.",
+    "options": [
+      "şükür",
+      "iktisat",
+      "kanaat",
+      "israf"
+    ],
+    "correctAnswer": "kanaat",
     "isPublished": true
   }
 ]

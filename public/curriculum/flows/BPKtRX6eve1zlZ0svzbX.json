@@ -1,9 +1,543 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Hz. Muhammed (sav) günümüzden yaklaşık 1400 yıl önce hangi coğrafi ve sosyal şartlarda dünyaya gelmiştir?",
+    "thoughtStarter": "O dönemin Mekke şehrindeki sokakları, insan ilişkilerini ve inançları hayal ederek fikir yürütelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Hz. Muhammed'in (sav) doğduğu dönemin coğrafi ve sosyal özelliklerini kavrayabileceksiniz.",
+      "Cahiliye Dönemi'nin inanç, ekonomi ve siyaset yapısını açıklayabileceksiniz.",
+      "Veda Hutbesi'nin Cahiliye zihniyetine karşı uyarı niteliğini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Putperest",
+        "definition": ""
+      },
+      {
+        "concept": "Bedevi",
+        "definition": ""
+      },
+      {
+        "concept": "Cahiliye Dönemi",
+        "definition": ""
+      },
+      {
+        "concept": "Kabile",
+        "definition": ""
+      },
+      {
+        "concept": "Put",
+        "definition": ""
+      },
+      {
+        "concept": "Şirk",
+        "definition": ""
+      },
+      {
+        "concept": "Kâbe",
+        "definition": ""
+      },
+      {
+        "concept": "Hanif",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "topicId": "BPKtRX6eve1zlZ0svzbX",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Sunum: Hz. Muhammed’in (sav) Doğduğu Çevre",
     "pdfUrl": "/uploads/pdfs/notebooklm/6-4-1-hz-muhammedin-dogdugu-cevre.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Hz. Muhammed'in doğduğu çevre, kendine has inanç, kültür ve yaşam şartlarına sahipti.",
+    "scrambledSentence": "doğduğu inanç, Hz. ve kültür sahipti. şartlarına Muhammed'in kendine has çevre, yaşam",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1.Hz. Muhammed’in (sav) Doğduğu Çevre - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Mekke'nin Konumu ve Coğrafi Yapısı"
+      },
+      {
+        "number": 2,
+        "title": "2. Cahiliye Dönemi ve İnanç Yapısı"
+      },
+      {
+        "number": 3,
+        "title": "3. Siyasi, Sosyal ve Ekonomik Hayat"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Mekke'nin Konumu ve Coğrafi Yapısı",
+    "content": "<ul><li>Hz. Muhammed (sav) Arap Yarımadası'nın Hicaz bölgesindeki <mark>Mekke</mark> şehrinde doğmuştur.</li><li>Yeryüzündeki ilk ibadet yeri olan <mark>Kâbe</mark> bu şehirde yer almaktadır.</li><li>Sıcak ve kurak iklimi nedeniyle tarıma elverişli olmayan Mekke'de geçim genellikle ticaret ve hayvancılığa dayanıyordu.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-BPKtRX6eve1zlZ0svzbX-10-1",
+        "question": "Hz. Muhammed (sav) hangi şehirde dünyaya gelmiştir?",
+        "options": [
+          "Medine",
+          "Mekke",
+          "Taif",
+          "Kudüs"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-BPKtRX6eve1zlZ0svzbX-10-2",
+        "question": "Arap Yarımadası'nda İslamiyet öncesi döneme ne ad verilmektedir?",
+        "options": [
+          "Asr-ı Saadet",
+          "Medine Dönemi",
+          "Cahiliye Dönemi",
+          "Fetret Devri"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-BPKtRX6eve1zlZ0svzbX-10-3",
+        "question": "Yeryüzündeki ilk ibadet yeri olan ve Mekke'de bulunan mabet hangisidir?",
+        "options": [
+          "Mescid-i Nebevi",
+          "Mescid-i Aksa",
+          "Kudüs Mabedi",
+          "Kâbe"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Cahiliye Dönemi ve İnanç Yapısı",
+    "content": "<ul><li>Hz. Peygamber'in doğduğu döneme adalet ve eşitlikten uzak olması sebebiyle <mark>Cahiliye Dönemi</mark> denilmiştir.</li><li>Dinî hayatta en yaygın inanış taş ve ağaçtan yapılmış nesnelere tapılan <mark>putperestlik</mark> idi.</li><li>Putlara tapmak ve Allah'a ortak koşmak <mark>şirk</mark> olarak kabul edilirken, Hz. İbrahim'in tevhit inancını sürdürenlere <mark>Hanif</mark> denirdi.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Hz. Muhammed'in doğduğu dönemde Mekke'de en yaygın dinî inanç [1] idi.\nCahiliye Dönemi'nde Allah'ın birliğine inanan ve Hz. İbrahim'in yolundan giden kişilere [2] adı verilirdi.\nMekke'de merkezi bir devlet otoritesi yoktu ve insanlar kan bağına dayanan [3] sistemine göre yaşardı.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "putperestlik",
+        "hint": "Taş ve ağaç nesnelere tapma inancı"
+      },
+      {
+        "id": "2",
+        "targetWord": "Hanif",
+        "hint": "Tevhit inancını koruyan kimseler"
+      },
+      {
+        "id": "3",
+        "targetWord": "kabile",
+        "hint": "Aynı atadan gelen topluluk"
+      }
+    ],
+    "distractors": [
+      "şirk",
+      "Bedevi"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Siyasi, Sosyal ve Ekonomik Hayat",
+    "content": "<ul><li>Toplum, merkezi bir otoriteden yoksun, kan bağına dayanan <mark>kabile</mark> sistemiyle yönetilirdi.</li><li>Çöllerde göçebe yaşayanlara <mark>Bedevi</mark>, yerleşik yaşayanlara ise hadari denmekteydi.</li><li>Kölelik yaygındı, kadınlara değer verilmezdi ve bu olumsuz zihniyet İslam'ın gelmesiyle ortadan kaldırılmaya başlandı.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-BPKtRX6eve1zlZ0svzbX-14-1",
+        "question": "Aşağıdakilerden hangisi Mekke halkının geçim kaynaklarından biri değildir?",
+        "options": [
+          "Ticaret",
+          "Geniş çaplı tarım",
+          "Hayvancılık",
+          "El sanatları"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-BPKtRX6eve1zlZ0svzbX-14-2",
+        "question": "Çöllerde göçebe olarak yaşayan insanlara verilen ad aşağıdakilerden hangisidir?",
+        "options": [
+          "Hadari",
+          "Hanif",
+          "Bedevi",
+          "Müşrik"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-BPKtRX6eve1zlZ0svzbX-14-3",
+        "question": "Allah'a ortak koşmak anlamına gelen kavram aşağıdakilerden hangisidir?",
+        "options": [
+          "Put",
+          "Kabile",
+          "Kâbe",
+          "Şirk"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-BPKtRX6eve1zlZ0svzbX-14-4",
+        "question": "Cahiliye Dönemi kavramı neyi ifade eder?",
+        "options": [
+          "İslamiyet öncesi olumsuz inanç ve adetlerin yaygın olduğu zamanı",
+          "İlim ve felsefenin altın çağını",
+          "Medine Sözleşmesi'nin yapıldığı yılı",
+          "Hicret sonrasını"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-BPKtRX6eve1zlZ0svzbX-14-5",
+        "question": "Hz. Peygamber Veda Hutbesi'nde hangi konuda uyarılarda bulunmuştur?",
+        "options": [
+          "Ticaretin bırakılması",
+          "Cahiliye Dönemi'nin kötü adetlerinden uzak durulması",
+          "Sadece göçebe yaşanması",
+          "Kâbe'nin yıkılması"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Putperest",
+        "definition": "Taş veya ağaç nesnelere tapan kişiler."
+      },
+      {
+        "term": "Bedevi",
+        "definition": "Çöllerde göçebe yaşayanlara verilen ad."
+      },
+      {
+        "term": "Cahiliye Dönemi",
+        "definition": "Adaletsizliğin, putperestliğin yaygın olduğu zaman."
+      },
+      {
+        "term": "Kabile",
+        "definition": "Kan bağıyla bağlı insan topluluğu."
+      },
+      {
+        "term": "Put",
+        "definition": "İbadet için yapılan taş veya ağaç nesneler."
+      },
+      {
+        "term": "Şirk",
+        "definition": "Allah'a başka ilahlar ortak koşmak."
+      },
+      {
+        "term": "Kâbe",
+        "definition": "Yeryüzündeki ilk ibadet yeri."
+      },
+      {
+        "term": "Hanif",
+        "definition": "Cahiliye döneminde Allah'ın tek olduğuna inananlar."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Putperest\"",
+        "scrambledWord": "TTRSPPEUE",
+        "correctAnswer": "Putperest"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Bedevi\"",
+        "scrambledWord": "BDİEVE",
+        "correctAnswer": "Bedevi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cahiliye Dönemi\"",
+        "scrambledWord": "HİAEİYCL MÖDİNE",
+        "correctAnswer": "Cahiliye Dönemi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kabile\"",
+        "scrambledWord": "KLEİBA",
+        "correctAnswer": "Kabile"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Put\"",
+        "scrambledWord": "TUP",
+        "correctAnswer": "Put"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şirk\"",
+        "scrambledWord": "RİŞK",
+        "correctAnswer": "Şirk"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kâbe\"",
+        "scrambledWord": "ÂEBK",
+        "correctAnswer": "Kâbe"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hanif\"",
+        "scrambledWord": "NFAHİ",
+        "correctAnswer": "Hanif"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1.Hz. Muhammed’in (sav) Doğduğu Çevre - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Hz. Muhammed (sav) Hicaz bölgesindeki Mekke şehrinde doğmuştur.",
+      "Mekke'de yeryüzünün ilk ibadet evi olan Kâbe bulunmaktadır.",
+      "İslamiyet öncesi adaletsizliklerin yaygın olduğu zamana Cahiliye Dönemi denir.",
+      "Mekke'de kabileler hâlinde yaşanır ve merkezi bir yönetim bulunmazdı.",
+      "Halkın geçim kaynakları ticaret, hayvancılık ve el sanatlarıydı."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Putperest",
+        "definition": "Taş veya ağaç nesnelere tapan kişiler."
+      },
+      {
+        "concept": "Bedevi",
+        "definition": "Çöllerde göçebe yaşayanlara verilen ad."
+      },
+      {
+        "concept": "Cahiliye Dönemi",
+        "definition": "Adaletsizliğin, putperestliğin yaygın olduğu zaman."
+      },
+      {
+        "concept": "Kabile",
+        "definition": "Kan bağıyla bağlı insan topluluğu."
+      },
+      {
+        "concept": "Put",
+        "definition": "İbadet için yapılan taş veya ağaç nesneler."
+      },
+      {
+        "concept": "Şirk",
+        "definition": "Allah'a başka ilahlar ortak koşmak."
+      },
+      {
+        "concept": "Kâbe",
+        "definition": "Yeryüzündeki ilk ibadet yeri."
+      },
+      {
+        "concept": "Hanif",
+        "definition": "Cahiliye döneminde Allah'ın tek olduğuna inananlar."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1.Hz. Muhammed’in (sav) Doğduğu Çevre Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Mekke'nin coğrafi, inanç ve sosyal yapısının temel unsurları:",
+    "categories": [
+      {
+        "name": "İnanç Yapısı",
+        "badge": "Din",
+        "color": "emerald",
+        "items": [
+          "Putperestlik",
+          "Haniflik",
+          "Şirk"
+        ]
+      },
+      {
+        "name": "Geçim Kaynakları",
+        "badge": "Ekonomi",
+        "color": "amber",
+        "items": [
+          "Ticaret",
+          "Hayvancılık",
+          "El Sanatları"
+        ]
+      },
+      {
+        "name": "Sosyal Hayat",
+        "badge": "Toplum",
+        "color": "indigo",
+        "items": [
+          "Bedeviler",
+          "Kabileler",
+          "Kölelik"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Mekke Arap Yarımadası'nın Hicaz bölgesindedir",
+    "scrambledSentence": "Mekke Yarımadası'nın bölgesindedir Arap Hicaz",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Cahiliye Dönemi'nde putperestlik çok yaygındı",
+    "scrambledSentence": "Dönemi'nde yaygındı putperestlik Cahiliye çok",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Kabileler arasında merkezi otorite yoktu",
+    "scrambledSentence": "yoktu arasında Kabileler otorite merkezi",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Hz. Muhammed (sav) Mekke şehrinde dünyaya gelmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Cahiliye Dönemi'nde Mekke'de tarım çok gelişmiş ve en önemli geçim kaynağıydı.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Mekke'de putperestliğin yanında Allah'ın birliğine inanan Hanifler de bulunuyordu.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Mekke'nin özelliklerinden biridir?",
+    "options": [
+      "Kâbe'nin burada bulunması",
+      "Tarım alanlarının çok geniş olması",
+      "Merkezi bir devlet yönetiminin olması",
+      "Köleliğin hiç bulunmaması"
+    ],
+    "correctAnswer": "Kâbe'nin burada bulunması",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Cahiliye Dönemi'nde putlara tapan ve Allah'a ortak koşan kişilere ne ad verilirdi?",
+    "options": [
+      "Hanif",
+      "Müşrik",
+      "Hadari",
+      "Bedevi"
+    ],
+    "correctAnswer": "Müşrik",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Mekke'de siyasi yapının kabileler halinde olmasının temel sonucu nedir?",
+    "options": [
+      "Güçlü bir merkezi devletin kurulması",
+      "Tüm kabilelerin barış içinde birleşmesi",
+      "Düzenli bir siyasi birlik ve hukuk sisteminin olmayışı",
+      "Kölelerin haklarının korunması"
+    ],
+    "correctAnswer": "Düzenli bir siyasi birlik ve hukuk sisteminin olmayışı",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Hz. Muhammed (sav) Hicaz bölgesindeki ___ şehrinde doğmuştur.",
+    "options": [
+      "Medine",
+      "Taif",
+      "Şam",
+      "Mekke"
+    ],
+    "correctAnswer": "Mekke",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Mekke'de çöllerde göçebe yaşayan insanlara ___ denilirdi.",
+    "options": [
+      "Bedevi",
+      "Hadari",
+      "Hanif",
+      "Müşrik"
+    ],
+    "correctAnswer": "Bedevi",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "İslamiyet öncesi dönemin inanç ve ahlak bozukluklarının yaşandığı zamana ___ Dönemi denir.",
+    "options": [
+      "Asr-ı Saadet",
+      "Cahiliye",
+      "Fetret",
+      "Osmanlı"
+    ],
+    "correctAnswer": "Cahiliye",
     "isPublished": true
   }
 ]

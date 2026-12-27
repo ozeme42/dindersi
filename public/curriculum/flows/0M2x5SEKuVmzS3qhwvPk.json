@@ -1,22 +1,69 @@
 [
   {
+    "type": "hookQuestion",
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
-    "question": "Herkesin kendi çıkarını düşündüğü ve haksızlığın yayıldığı bir ortamda 'tamamen güvenilir' bir insan olarak kalabilmek neden büyük bir erdemdir?",
     "tag": "Merak & Düşünce Sorusu",
-    "thoughtStarter": "Çevrenizde insanların koşulsuz güvendiği bir kişinin hangi davranışları sergilediğini düşünüyorsunuz? Fikirlerinizi arkadaşlarınızla paylaşın.",
-    "isPublished": true,
-    "type": "hookQuestion"
+    "question": "Sizce bir insanın 'güvenilir' olarak tanınması, onun hayatında neleri değiştirir?",
+    "thoughtStarter": "Peygamberimizin gençlik yıllarındaki örnek kişiliğini keşfetmeye hazır mısınız?",
+    "isPublished": true
   },
   {
     "type": "objectiveList",
     "title": "🎯 Ünite Öğrenme Hedefleri",
     "items": [
-      "Peygamberimizin peygamberlik öncesi Mekke toplumundaki sorunlara karşı nasıl çözümler aradığını kavrayabileceksiniz.",
-      "İlk vahyin geliş sürecini, tefekkürün önemini ve risalet görevinin başlangıcını açıklayabileceksiniz.",
-      "İslam'ın ilk dönemlerinde Müslümanların uğradığı baskıları, göçleri ve gösterdikleri sabrı öğreneceksiniz.",
-      "Medine döneminde kardeşlik, eğitim ve toplumsal barış için yapılan çalışmaları ayırt edebileceksiniz.",
-      "Veda Hutbesi'ndeki evrensel insan hakları ilkelerini günümüz değerleriyle ilişkilendirebileceksiniz."
+      "Peygamberimizin gençlik yıllarındaki ahlaki özelliklerini analiz eder.",
+      "Hz. Muhammed'in güvenilir kişiliğinin toplum üzerindeki etkisini açıklar.",
+      "Cahiliye Dönemi'nin sosyal yapısını ve toplumsal sorunlarını kavrar.",
+      "Vahyin geliş sürecini ve Hira Mağarası'ndaki tefekkür hayatını açıklar."
     ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Mekke",
+        "definition": ""
+      },
+      {
+        "concept": "Hz. Hatice",
+        "definition": ""
+      },
+      {
+        "concept": "Tahire",
+        "definition": ""
+      },
+      {
+        "concept": "Muhammedülemin",
+        "definition": ""
+      },
+      {
+        "concept": "Cahiliye Dönemi",
+        "definition": ""
+      },
+      {
+        "concept": "Hacerülesved",
+        "definition": ""
+      },
+      {
+        "concept": "Kâbe",
+        "definition": ""
+      },
+      {
+        "concept": "Ebul Kasım",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "isPublished": true
   },
   {
@@ -27,115 +74,176 @@
     "isPublished": true
   },
   {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Peygamberimiz gençliğinde dürüstlüğü ve güzel ahlakı ile tüm topluma örnek olmuştur.",
+    "scrambledSentence": "ile gençliğinde Peygamberimiz topluma güzel örnek dürüstlüğü olmuştur. tüm ahlakı ve",
+    "isPublished": true
+  },
+  {
     "type": "topicOutline",
     "title": "1. Ünite: Gençlik Yıllarında Peygamberimiz - Konu Başlıkları",
     "description": "Bu ünitede yer alan konuların bütüncül akışı:",
     "items": [
       {
         "number": 1,
-        "title": "Ahlaki Özellikleri"
+        "title": "1. Ahlaki Özellikleri"
       },
       {
         "number": 2,
-        "title": "Vahyin Gelişi"
+        "title": "2. Vahyin Gelişi"
       }
     ],
     "isPublished": true
   },
   {
-    "title": "1. Ahlaki Özellikleri — Öğrenme Hedefleri",
-    "content": "<ul><li>Hz. Muhammed'in (sav) gençlik yıllarındaki hayatını ve önemli olayları öğrenebileceksin</li><li>Hz. Muhammed'in (sav) gençlik dönemindeki ahlaki özelliklerini belirleyebileceksiniz.</li><li>Hz. Muhammed'in (sav) dürüstlük, güvenilirlik, adalet, merhamet, vefa gibi ahlaki özelliklerini örnek olaylarla açıklayabileceksiniz.</li><li>Hz. Muhammed'in (sav) Kâbe Hakemliği'ndeki rolünü ve bu olayın önemini anlayabileceksiniz.</li><li>Hz. Muhammed'in (sav) gençlik yıllarındaki ticari faaliyetlerini ve Hz. Hatice ile olan evliliğini öğrenebileceksiniz.</li><li>Hz. Muhammed'in (sav) çocuklarına ve ailesine karşı olan sevgisini ve değer verişini anlayabileceksiniz.</li><li>Hz. Muhammed'in (sav) Cahiliye Dönemi'ndeki toplumsal sorunlara karşı duyarlılığını ve çözüm arayışlarını öğrenebileceksiniz.</li><li>Hz. Muhammed'in (sav) Hilfülfudul'a katılımını ve bu olayın önemini anlayabileceksiniz.</li><li>Hz. Muhammed'in (sav) ahlakının günümüz gençleri için örnek teşkil eden yönlerini tartışabileceksiniz.</li></ul>",
-    "type": "content"
-  },
-  {
-    "title": "1. Ahlaki Özellikleri — Anahtar Kavramlar (Veri Bankası)",
     "type": "content",
-    "content": "<ul><li>Tahire</li><li>Emin</li><li>Cahiliye Dönemi</li><li>Hilfülfudul</li><li>Ahlak</li><li>Hacerülesved</li><li>Adalet</li><li>Zeynep</li><li>Hz. Hatice</li><li>Ebul Kasım</li><li>Dürüstlük</li><li>Peygamber</li><li>Rukiye</li><li>Fatma</li><li>Hz.Mariye</li><li>Abdullah</li><li>Emanet</li><li>Ümmü Gülsüm</li><li>Kâbe</li><li>Kasım</li><li>İbrahim</li><li>Hakemlik</li></ul>"
+    "title": "1. Ahlaki Özellikleri",
+    "content": "<ul><li>Peygamberimiz gençliğinde <mark>ticaretle</mark> uğraşmış ve dürüstlüğüyle tanınmıştır.</li><li>İnsanlara karşı her zaman <mark>sevgi, saygı ve adalet</mark> ile yaklaşmıştır.</li><li>Emanetleri korumadaki titizliği nedeniyle ona <mark>Muhammedülemin</mark> denilmiştir.</li></ul>",
+    "isPublished": true
   },
   {
-    "tableTitle": "Peygamberimizin Ahlaki Özellikleri ve Uygulama Alanları",
-    "isPublished": false,
-    "description": "Hz. Muhammed'in gençlik yıllarında üstlendiği roller ve sergilediği erdemli davranışlar.",
-    "type": "categoryTable",
-    "categories": [
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
       {
-        "name": "Toplumsal Duyarlılık ve Adalet",
-        "badge": "Toplumsal Rol",
-        "items": [
-          "Hilfülfudul (Erdemliler Birliği) ile mazlumların hakkını savunma",
-          "Kâbe Hakemliği ile kabileler arasındaki çatışmayı barışla çözme",
-          "Toplumsal sorunlara çözüm üretme ve uzlaştırıcı olma"
+        "id": "gen-u-0M2x5SEKuVmzS3qhwvPk-10-1",
+        "question": "Peygamberimize 'güvenilir' anlamında verilen lakap hangisidir?",
+        "options": [
+          "Ebul Kasım",
+          "Hanif",
+          "Muhammedülemin",
+          "Tevhit"
         ],
-        "color": "emerald"
+        "correctAnswerIndex": 2
       },
       {
-        "items": [
-          "Ticari anlaşmalara ve verilen sözlere tam sadakat gösterme",
-          "Hz. Hatice'nin kervanını adalet ve dürüstlükle yönetme",
-          "Haksız kazanç ve aldatmadan tamamen uzak durma"
+        "id": "gen-u-0M2x5SEKuVmzS3qhwvPk-10-2",
+        "question": "Peygamberimiz gençliğinde geçimini ne ile sağlamıştır?",
+        "options": [
+          "Çiftçilik",
+          "Balıkçılık",
+          "Madencilik",
+          "Ticaret"
         ],
-        "color": "amber",
-        "name": "Ticaret ve İş Hayatı",
-        "badge": "Mesleki Rol"
+        "correctAnswerIndex": 3
       },
       {
-        "badge": "Kişisel ve Ailevi Rol",
-        "name": "Aile Hayatı ve İletişim",
-        "color": "indigo",
-        "items": [
-          "Hz. Hatice ile karşılıklı saygı ve desteğe dayalı örnek bir yuva kurma",
-          "Kız çocuklarına değer verme ve evlatları arasında adil olma",
-          "İnsanlarla selamlaşma, elini ilk çeken olmama ve hürmet gösterme"
-        ]
+        "id": "gen-u-0M2x5SEKuVmzS3qhwvPk-10-3",
+        "question": "Peygamberimizin gençlik yıllarında tefekkür için gittiği yer neresidir?",
+        "options": [
+          "Hira Mağarası",
+          "Kâbe",
+          "Mescid-i Nebevi",
+          "Safa Tepesi"
+        ],
+        "correctAnswerIndex": 0
       }
-    ],
-    "title": "📊 Hz. Muhammed'in Gençlik Dönemi Davranışları ve Toplumsal Rolleri"
+    ]
   },
   {
     "type": "content",
-    "title": "2. Vahyin Gelişi — Vahyin Gelişi ve İlk Vahiy Süreci",
-    "content": "<ul><li>Mekke'deki ahlaki çöküntü ve putperestlik Peygamberimizi derinden üzüyordu.</li><li>Bu kötü ortamdan uzaklaşmak için Hira Mağarası'nda inzivaya çekilip tefekkür ediyordu.</li><li>610 yılı Ramazan ayında Cebrail (as) aracılığıyla ilk vahiy olan Alak suresi indirildi.</li><li>İlk vahiy ile Hz. Muhammed'in (sav) peygamberlik (risalet) görevi başlamış oldu.</li><li>Peygamberimiz yaşadığı heyecanı eşi Hz. Hatice ve bilgin Varaka bin Nevfel ile paylaştı.</li></ul>",
+    "title": "2. Cahiliye Dönemi",
+    "content": "<ul><li>Toplumda <mark>soy üstünlüğü</mark> ve kabilecilik anlayışı hakimdi.</li><li>Zayıf olanlar, kadınlar ve çocuklar sık sık <mark>haksızlığa</mark> uğruyordu.</li><li>İnsanlar putlara tapıyor ve <mark>kötü alışkanlıklar</mark> yaygınlaşıyordu.</li></ul>",
     "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Peygamberimiz gençliğinde [1] ile uğraşmış ve dürüstlüğüyle tanınmıştır.\nMekke halkı ona güvenilir olduğu için [2] lakabını vermiştir.\nToplumdaki haksızlıklardan uzaklaşmak için [3] mağarasına çekilmiştir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "ticaret",
+        "hint": "Alım satım işi."
+      },
+      {
+        "id": "2",
+        "targetWord": "Muhammedülemin",
+        "hint": "Güvenilir Muhammed."
+      },
+      {
+        "id": "3",
+        "targetWord": "Hira",
+        "hint": "Nur Dağı'ndaki mağara."
+      }
+    ],
+    "distractors": [
+      "Siyer",
+      "Tevhit"
+    ]
   },
   {
     "type": "content",
-    "title": "2. Vahyin Gelişi — Mekke'deki Zor Yıllar ve Hicret",
-    "content": "<ul><li>Peygamberimiz İslam davetine yakın çevresinden başlayarak insanları gizlice Darülerkam'da topladı.</li><li>Zulüm gören ilk Müslümanlara adil bir hükümdarı olan Habeşistan'a hicret etmelerini tavsiye etti.</li><li>Müşriklerin üç yıl süren boykotunun ardından en büyük destekçileri vefat edince o yıla Hüzün Yılı dendi.</li><li>Medineliler ile yapılan Akabe Biatleri sonucunda Müslümanlar 622 yılında Medine'ye hicret etti.</li><li>Medine'de dinî, sosyal ve siyasi birliği kurmak için ünlü Medine Vesikası antlaşması yapıldı.</li></ul>",
+    "title": "3. Vahyin Gelişi",
+    "content": "<ul><li>Peygamberimiz toplumdaki adaletsizliklerden dolayı <mark>tefekkür</mark> etmeyi seçmiştir.</li><li><mark>Hira Mağarası</mark>, onun yalnız kalıp kâinatı düşündüğü yer olmuştur.</li><li>Vahiy öncesi dönemde rüyaların çıkması <mark>peygamberliğin</mark> ilk işaretleridir.</li></ul>",
     "isPublished": true
   },
   {
-    "type": "categoryTable",
-    "title": "📊 Peygamberliğin Mekke ve Medine Dönemleri Sınıflandırılması",
-    "tableTitle": "Risalet Dönemi Önemli Olayları ve Gelişmeleri",
-    "description": "Peygamberimizin elçilik görevi, yaşanan olaylar ve mücadeleler bakımından iki ana döneme ayrılır.",
-    "categories": [
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
       {
-        "name": "Mekke Dönemi (610 - 622)",
-        "badge": "Sabır ve Tebliğ Dönemi",
-        "color": "amber",
-        "items": [
-          "Hira Mağarası'nda ilk vahyin gelişi (610 yılı Kadir Gecesi)",
-          "Habeşistan'a yapılan ilk hicretler ve Darülerkam davetleri",
-          "Müşriklerin uyguladığı 3 yıllık ağır sosyal ve ekonomik boykot",
-          "Hz. Hatice ile Ebu Talib'in vefat ettiği Hüzün Yılı (620)",
-          "Taif Yolculuğu ve Medinelilerle yapılan I. ve II. Akabe Biatleri"
-        ]
+        "id": "gen-u-0M2x5SEKuVmzS3qhwvPk-14-1",
+        "question": "Cahiliye Dönemi'nde putlara tapmayan tek tanrılı inanca ne denir?",
+        "options": [
+          "Putperestlik",
+          "Müşriklik",
+          "Tevhit",
+          "Cahiliye"
+        ],
+        "correctAnswerIndex": 2
       },
       {
-        "name": "Medine Dönemi (622 - 632)",
-        "badge": "Toplumsal İnşa ve Devletleşme",
-        "color": "emerald",
-        "items": [
-          "Mekke'den Medine'ye büyük hicret (622)",
-          "Mescid-i Nebevi'nin inşası ve Suffe eğitim okulunun açılması",
-          "Müslümanlar ile Yahudiler arasında imzalanan Medine Vesikası",
-          "Kendini savunma savaşları (Bedir, Uhud ve Hendek Savaşları)",
-          "Müşriklerle yapılan Hudeybiye Antlaşması ve Mekke'nin Fethi (630)",
-          "Veda Haccı, Veda Hutbesi ve Peygamberimizin vefatı (632)"
-        ]
+        "id": "gen-u-0M2x5SEKuVmzS3qhwvPk-14-2",
+        "question": "Hz. Hatice'nin lakabı nedir?",
+        "options": [
+          "Emin",
+          "Hatun",
+          "Sıddıka",
+          "Tahire"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-u-0M2x5SEKuVmzS3qhwvPk-14-3",
+        "question": "Peygamberimiz gençliğinde kimin yanında kalmıştır?",
+        "options": [
+          "Ebu Talib",
+          "Abdülmuttalib",
+          "Hz. Ebubekir",
+          "Hz. Ali"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-u-0M2x5SEKuVmzS3qhwvPk-14-4",
+        "question": "Peygamberimizin künyesi nedir?",
+        "options": [
+          "Ebul Hasan",
+          "Ebul Kasım",
+          "Ebul Hüseyin",
+          "Ebul İbrahim"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-u-0M2x5SEKuVmzS3qhwvPk-14-5",
+        "question": "Allah'ın bir ve tek olduğuna inanmaya ne denir?",
+        "options": [
+          "Kabilecilik",
+          "Cahiliye",
+          "Tevhit",
+          "Tefekkür"
+        ],
+        "correctAnswerIndex": 2
       }
-    ],
-    "isPublished": true
+    ]
   },
   {
     "type": "flashcard",
@@ -143,173 +251,289 @@
     "cards": [
       {
         "term": "Mekke",
-        "definition": "Peygamberimizin doğduğu şehir."
+        "definition": "Peygamberimizin doğduğu ve gençlik yıllarını geçirdiği şehirdir."
       },
       {
         "term": "Hz. Hatice",
-        "definition": "Hz. Muhammed'in ilk eşi."
+        "definition": "Peygamberimizin en büyük destekçisi ve ilk eşidir."
       },
       {
         "term": "Tahire",
-        "definition": "Hatice annemizin lakabı"
+        "definition": "Hz. Hatice annemizin temiz ve iffetli olması sebebiyle aldığı lakaptır."
       },
       {
         "term": "Muhammedülemin",
-        "definition": "Güvenilir Muhammed"
+        "definition": "Peygamberimizin güvenilirliği sebebiyle Mekkelilerce verilen isimdir."
       },
       {
         "term": "Cahiliye Dönemi",
-        "definition": "İslam öncesi dönem"
+        "definition": "İslam öncesi Arap toplumunun inanç ve ahlak bakımından karanlık dönemidir."
       },
       {
         "term": "Hacerülesved",
-        "definition": "Kâbe’yi tavaf etmek için başlangıç noktası olan taş"
+        "definition": "Kâbe'yi tavaf etmeye başlarken esas alınan kutsal taştır."
       },
       {
         "term": "Kâbe",
-        "definition": "Mekke'de bulunan kutsal mabet"
+        "definition": "Hz. İbrahim tarafından inşa edilen, Müslümanların kıblesi olan kutsal mabet."
       },
       {
         "term": "Ebul Kasım",
-        "definition": "Peygamberimizin künyesi"
-      },
-      {
-        "term": "Emin",
-        "definition": "Güvenilir, sözünde duran, insanlara emanet edilen şeyleri koruyan kişi."
-      },
-      {
-        "term": "Kâbe Hakemliği",
-        "definition": "Hz. Muhammed'in Hacerülesved'in yerine konulması konusunda hakemlik yaptığı olay"
-      }
-    ],
-    "isPublished": true
-  },
-  {
-    "type": "trueFalseList",
-    "title": "Doğru/Yanlış Alıştırması",
-    "questions": [
-      {
-        "statement": "Hz. Muhammed (sav), gençlik yıllarında dürüst ve güvenilir biri olarak bilinirdi.",
-        "isTrue": true
-      },
-      {
-        "statement": "Hz. Muhammed (sav), Hilfülfudul'a katılmamıştır.",
-        "isTrue": false
-      },
-      {
-        "isTrue": false,
-        "statement": "Cahiliye Dönemi'nde kız çocuklarına değer verilirdi."
-      },
-      {
-        "statement": "Hz. Hatice, Hz. Muhammed'in ahlakından etkilenerek onunla evlenmiştir.",
-        "isTrue": true
-      },
-      {
-        "statement": "Kâbe Hakemliği olayında Hz. Muhammed, hakemlik yapmayı reddetmiştir.",
-        "isTrue": false
+        "definition": "Peygamberimizin ilk oğlu Kasım'a nispetle anıldığı künyesidir."
       }
     ]
   },
   {
-    "type": "trueFalseList",
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
-    "questions": [
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
       {
-        "statement": "Mekke'den göç eden Müslümanları Medine'de misafir eden ve onlara yardım eden Müslümanlara Ensar denir.",
-        "isTrue": true
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mekke\"",
+        "scrambledWord": "EMEKK",
+        "correctAnswer": "Mekke"
       },
       {
-        "statement": "İslam tarihindeki ilk hicret Habeşistan yerine doğrudan Medine şehrine yapılmıştır.",
-        "isTrue": false
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hz. Hatice\"",
+        "scrambledWord": "H.Z HATCİE",
+        "correctAnswer": "Hz. Hatice"
       },
       {
-        "statement": "Bedir Savaşı, Müslümanlar ile Mekkeli müşrikler arasında yapılan ilk savaştır.",
-        "isTrue": true
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tahire\"",
+        "scrambledWord": "HATREİ",
+        "correctAnswer": "Tahire"
       },
       {
-        "statement": "Peygamberimiz ve Hz. Ebu Bekir, hicret yolculuğu sırasında Hira Mağarası'nda üç gün boyunca gizlenmişlerdir.",
-        "isTrue": false
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Muhammedülemin\"",
+        "scrambledWord": "EMÜMNDİEAMLMUH",
+        "correctAnswer": "Muhammedülemin"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cahiliye Dönemi\"",
+        "scrambledWord": "CLYEHAİİ ÖEDİMN",
+        "correctAnswer": "Cahiliye Dönemi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hacerülesved\"",
+        "scrambledWord": "SCLEEVEDARÜH",
+        "correctAnswer": "Hacerülesved"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kâbe\"",
+        "scrambledWord": "BEKÂ",
+        "correctAnswer": "Kâbe"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ebul Kasım\"",
+        "scrambledWord": "BLEU AKMSI",
+        "correctAnswer": "Ebul Kasım"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "1. Ünite: Gençlik Yıllarında Peygamberimiz - Ünite Özeti & Anahtar Kavramlar",
+    "notes": [
+      "Peygamberimiz her zaman sözünde duran bir insandı.",
+      "Cahiliye Dönemi'nde kabilecilik anlayışı adaleti zedeliyordu.",
+      "Tefekkür, Allah'ın yarattıklarını derinlemesine düşünmektir.",
+      "Hz. Hatice, Peygamberimizin en büyük destekçisiydi.",
+      "Güvenilirlik, İslam'ın en temel ahlaki değerlerinden biridir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Mekke",
+        "definition": "Peygamberimizin doğduğu ve gençlik yıllarını geçirdiği şehirdir."
+      },
+      {
+        "concept": "Hz. Hatice",
+        "definition": "Peygamberimizin en büyük destekçisi ve ilk eşidir."
+      },
+      {
+        "concept": "Tahire",
+        "definition": "Hz. Hatice annemizin temiz ve iffetli olması sebebiyle aldığı lakaptır."
+      },
+      {
+        "concept": "Muhammedülemin",
+        "definition": "Peygamberimizin güvenilirliği sebebiyle Mekkelilerce verilen isimdir."
+      },
+      {
+        "concept": "Cahiliye Dönemi",
+        "definition": "İslam öncesi Arap toplumunun inanç ve ahlak bakımından karanlık dönemidir."
+      },
+      {
+        "concept": "Hacerülesved",
+        "definition": "Kâbe'yi tavaf etmeye başlarken esas alınan kutsal taştır."
+      },
+      {
+        "concept": "Kâbe",
+        "definition": "Hz. İbrahim tarafından inşa edilen, Müslümanların kıblesi olan kutsal mabet."
+      },
+      {
+        "concept": "Ebul Kasım",
+        "definition": "Peygamberimizin ilk oğlu Kasım'a nispetle anıldığı künyesidir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1. Ünite: Gençlik Yıllarında Peygamberimiz Anlam Haritası",
+    "tableTitle": "Ünitenin Ana Temaları ve Değerleri",
+    "description": "Ünite konularını özetleyen karşılaştırma tablosu:",
+    "categories": [
+      {
+        "name": "Ahlaki Değerler",
+        "badge": "Kişilik",
+        "color": "emerald",
+        "items": [
+          "Dürüstlük",
+          "Güvenilirlik",
+          "Yardımseverlik"
+        ]
+      },
+      {
+        "name": "Toplumsal Yapı",
+        "badge": "Cahiliye",
+        "color": "amber",
+        "items": [
+          "Kabilecilik",
+          "Haksızlık",
+          "Putperestlik"
+        ]
+      },
+      {
+        "name": "Vahiy Hazırlığı",
+        "badge": "Tefekkür",
+        "color": "indigo",
+        "items": [
+          "Hira",
+          "Yalnızlık",
+          "Doğa"
+        ]
       }
     ],
     "isPublished": true
   },
   {
-    "options": [
-      "El-Emin",
-      "Resulullah",
-      "Nebi",
-      "Sadik"
-    ],
-    "title": "Çoktan Seçmeli",
-    "type": "mcq",
-    "question": "Hz. Muhammed (sav)'in gençlik yıllarında aldığı lakap nedir?",
-    "correctAnswer": "El-Emin"
-  },
-  {
-    "correctAnswer": "Hilfülfudul",
-    "question": "Hz. Muhammed (sav)'in gençlik yıllarında katıldığı anlaşmanın adı nedir?",
-    "title": "Çoktan Seçmeli",
-    "type": "mcq",
-    "options": [
-      "Hilfülfudul",
-      "Hudeybiye Antlaşması",
-      "Medine Sözleşmesi",
-      "Akabe Biatı"
-    ]
-  },
-  {
-    "options": [
-      "Kâbe Hakemliği",
-      "Hudeybiye Antlaşması",
-      "Bedir Savaşı",
-      "Uhud Savaşı"
-    ],
-    "question": "Hz. Muhammed (sav)'in dürüstlüğü ve güvenilirliği, hangi olaya hakemlik yapmasıyla sonuçlanmıştır?",
-    "title": "Çoktan Seçmeli",
-    "correctAnswer": "Kâbe Hakemliği",
-    "type": "mcq"
-  },
-  {
-    "correctAnswer": "Hz. Hatice",
-    "options": [
-      "Hz. Hatice",
-      "Hz. Ayşe",
-      "Hz. Havva",
-      "Hz. Meryem"
-    ],
-    "question": "Hz. Muhammed (sav)'in ilk eşi kimdir?",
-    "title": "Çoktan Seçmeli",
-    "type": "mcq"
-  },
-  {
-    "type": "mcq",
-    "title": "❓ Kontrol Sorusu 1",
-    "question": "Peygamber Efendimiz'e Hira Mağarası'nda gelen ilk vahyin ilk emri aşağıdakilerden hangisidir?",
-    "options": [
-      "Oku!",
-      "Yaz!",
-      "Düşün!",
-      "Konuş!"
-    ],
-    "correctAnswer": "Oku!",
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Peygamberimiz her zaman dürüst bir insandı.",
+    "scrambledSentence": "Peygamberimiz dürüst bir her zaman insandı.",
     "isPublished": true
   },
   {
-    "type": "activityLink",
-    "title": "🎮 Ünite Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Ünite Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Hira Mağarası'nda derin düşüncelere dalardı.",
+    "scrambledSentence": "Hira dalardı. düşüncelere Mağarası'nda derin",
     "isPublished": true
   },
   {
-    "type": "activityLink",
-    "title": "🎮 Ünite Kavram Avı Etkinliği",
-    "activityLabel": "Ünite Kavram Avı",
-    "activityType": "/oyunlar/kavram-avi/oyun",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Mekkeliler ona Muhammedülemin lakabını verdiler.",
+    "scrambledSentence": "ona lakabını verdiler. Mekkeliler Muhammedülemin",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Peygamberimiz gençliğinde ticaretle uğraşmıştır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Cahiliye Dönemi'nde adalet tam olarak uygulanıyordu.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Peygamberimiz Hira Mağarası'nda tefekkür ederdi.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Peygamberimizin gençlik yıllarında en belirgin özelliği nedir?",
+    "options": [
+      "Savaşçılık",
+      "Doğru",
+      "Zenginlik",
+      "Şairlik"
+    ],
+    "correctAnswer": "Doğru",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Cahiliye Dönemi'nde toplumun en büyük sorunu nedir?",
+    "options": [
+      "Ekonomi",
+      "İklim",
+      "Doğru",
+      "Mimari"
+    ],
+    "correctAnswer": "Doğru",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Vahiy öncesi Hz. Muhammed nasıl bir yaşam sürmüştür?",
+    "options": [
+      "Gösterişli",
+      "Siyasi",
+      "Askeri",
+      "Doğru"
+    ],
+    "correctAnswer": "Doğru",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Peygamberimiz gençliğinde ___ ile uğraşmıştır.",
+    "options": [
+      "ticaret",
+      "siyaset",
+      "tarım",
+      "sanat"
+    ],
+    "correctAnswer": "ticaret",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Mekkeliler ona ___ lakabını vermişlerdir.",
+    "options": [
+      "Emin",
+      "Muhammedülemin",
+      "Hatice",
+      "Kureyş"
+    ],
+    "correctAnswer": "Muhammedülemin",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Peygamberimiz ___ Mağarası'nda tefekkür etmiştir.",
+    "options": [
+      "Sevr",
+      "Uhud",
+      "Hira",
+      "Safa"
+    ],
+    "correctAnswer": "Hira",
     "isPublished": true
   }
 ]

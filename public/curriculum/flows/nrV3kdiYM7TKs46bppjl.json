@@ -1,9 +1,543 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Sizce anne ve babanızın sevgisinin yanında aile büyüklerinizin size gösterdiği şefkat çocukluğunuzu nasıl şekillendirir?",
+    "thoughtStarter": "Peygamberimizin çocukluk hatıralarını inceleyerek aile sevgisinin insan hayatındaki yerini tartışalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Hz. Muhammed’in (sav) soyunu ve aile yapısını kavrayabileceksiniz.",
+      "Hz. Muhammed’in (sav) çocukluk yıllarında yaşadığı önemli olayları açıklayabileceksiniz.",
+      "Hz. Muhammed’in (sav) örnek ahlaki özelliklerini kendi hayatınızla bağdaştırarak yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Abdullah",
+        "definition": ""
+      },
+      {
+        "concept": "Kureyş",
+        "definition": ""
+      },
+      {
+        "concept": "Amine",
+        "definition": ""
+      },
+      {
+        "concept": "Mustafa",
+        "definition": ""
+      },
+      {
+        "concept": "Halime",
+        "definition": ""
+      },
+      {
+        "concept": "Çobanlık",
+        "definition": ""
+      },
+      {
+        "concept": "Mekke",
+        "definition": ""
+      },
+      {
+        "concept": "Ebu Talib",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "topicId": "nrV3kdiYM7TKs46bppjl",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Sunum: Hz. Muhammed’in (sav) Ailesi ve Çocukluğu",
     "pdfUrl": "/uploads/pdfs/notebooklm/6-4-2-hz-muhammedin-ailesi-ve-cocuklugu.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Hz. Muhammed (sav) zorluklarla dolu çocukluğuna rağmen örnek ahlakıyla yetişmiştir.",
+    "scrambledSentence": "Muhammed çocukluğuna zorluklarla yetişmiştir. Hz. dolu (sav) rağmen örnek ahlakıyla",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2.Hz. Muhammed’in (sav) Ailesi ve Çocukluğu - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Hz. Muhammed’in (sav) Soyu ve Ailesi"
+      },
+      {
+        "number": 2,
+        "title": "2. Doğumu ve Çocukluk Yılları"
+      },
+      {
+        "number": 3,
+        "title": "3. Dedesi ve Amcasının Himayesinde"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Hz. Muhammed’in (sav) Soyu ve Ailesi",
+    "content": "<ul><li>Peygamberimizin soyu Hz. İbrahim’in oğlu <mark>Hz. İsmail’e</mark> dayanmaktadır.</li><li>Ailesi Mekke’nin önde gelen kabilelerinden <mark>Kureyş</mark> kabilesine mensuptur.</li><li>Dedesi <mark>Abdülmuttalib</mark> kabilenin saygın bir reisiydi.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-nrV3kdiYM7TKs46bppjl-10-1",
+        "question": "Hz. Muhammed'in (sav) soyu hangi peygambere dayanmaktadır?",
+        "options": [
+          "Hz. İsmail",
+          "Hz. İshak",
+          "Hz. Yusuf",
+          "Hz. Musa"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-nrV3kdiYM7TKs46bppjl-10-2",
+        "question": "Peygamberimizin sütannesi kimdir?",
+        "options": [
+          "Amine",
+          "Halime",
+          "Fatıma",
+          "Ümmü Eymen"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-nrV3kdiYM7TKs46bppjl-10-3",
+        "question": "Hz. Muhammed'in doğduğu şehir aşağıdakilerden hangisidir?",
+        "options": [
+          "Medine",
+          "Taif",
+          "Mekke",
+          "Kudüs"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Doğumu ve Çocukluk Yılları",
+    "content": "<ul><li>Miladi 20 Nisan 571’de <mark>Mekke</mark> şehrinde dünyaya gelmiştir.</li><li>Babası <mark>Abdullah</mark> o doğmadan önce, annesi <mark>Amine</mark> ise altı yaşındayken vefat etmiştir.</li><li>Sütannesi <mark>Halime’nin</mark> yanında dört yaşına kadar kalmış ve bereketli bir çocukluk geçirmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Hz. Muhammed (sav) miladi 571 yılında [1] şehrinde dünyaya gelmiştir.\nDoğumundan önce babası Abdullah'ı, altı yaşındayken ise annesi [2]'yi kaybetmiştir.\nSekiz yaşından sonra amcası [3]'in yanında büyümüştür.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Mekke",
+        "hint": "Peygamberimizin dünyaya geldiği şehir."
+      },
+      {
+        "id": "2",
+        "targetWord": "Amine",
+        "hint": "Peygamberimizin vefat eden annesi."
+      },
+      {
+        "id": "3",
+        "targetWord": "Ebu Talib",
+        "hint": "Dedesinden sonra Peygamberimize bakan amcası."
+      }
+    ],
+    "distractors": [
+      "Medine",
+      "Halime"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Dedesi ve Amcasının Himayesinde",
+    "content": "<ul><li>Annesinin vefatından sonra dedesinin, dedesinin vefatından sonra ise amcası <mark>Ebu Talib’in</mark> yanında kalmıştır.</li><li>Amcasının yanında ticareti öğrenmiş ve <mark>çobanlık</mark> yaparak ailesine destek olmuştur.</li><li>Küçük yaşlardan itibaren dürüstlüğü ve <mark>güvenilirliği</mark> ile tanınmıştır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-nrV3kdiYM7TKs46bppjl-14-1",
+        "question": "Peygamberimizin 'seçilmiş' anlamına gelen ismi hangisidir?",
+        "options": [
+          "Mustafa",
+          "Ahmed",
+          "Muhammed",
+          "Abdullah"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-nrV3kdiYM7TKs46bppjl-14-2",
+        "question": "Hz. Muhammed sütannesi Halime'nin yanında ne kadar kalmıştır?",
+        "options": [
+          "İki yıl",
+          "Dört yıl",
+          "Altı yıl",
+          "Sekiz yıl"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-nrV3kdiYM7TKs46bppjl-14-3",
+        "question": "Peygamberimiz gençliğinde amcasına destek olmak için hangi işi yapmıştır?",
+        "options": [
+          "Tüccarlık",
+          "Demircilik",
+          "Çobanlık",
+          "Çiftçilik"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-nrV3kdiYM7TKs46bppjl-14-4",
+        "question": "Hz. Muhammed'in dedesi Abdülmuttalib'den sonra ona kim bakmıştır?",
+        "options": [
+          "Ebu Leheb",
+          "Hz. Hamza",
+          "Zübeyr",
+          "Ebu Talib"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-nrV3kdiYM7TKs46bppjl-14-5",
+        "question": "Aşağıdakilerden hangisi Peygamberimizin isimlerinden biri değildir?",
+        "options": [
+          "Mahmud",
+          "Muhammed",
+          "Ahmed",
+          "Mustafa"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Abdullah",
+        "definition": "Peygamberimizin doğumundan önce vefat eden babasıdır."
+      },
+      {
+        "term": "Kureyş",
+        "definition": "Peygamberimizin ailesinin mensup olduğu büyük kabiledir."
+      },
+      {
+        "term": "Amine",
+        "definition": "Peygamberimizin vefat eden annesidir."
+      },
+      {
+        "term": "Mustafa",
+        "definition": "Seçilmiş anlamına gelen isimlerinden biridir."
+      },
+      {
+        "term": "Halime",
+        "definition": "Peygamberimizin çocukluğunu geçirdiği sütannesidir."
+      },
+      {
+        "term": "Çobanlık",
+        "definition": "Gençliğinde amcasına destek olmak için yaptığı iştir."
+      },
+      {
+        "term": "Mekke",
+        "definition": "Peygamberimizin dünyaya geldiği şehirdir."
+      },
+      {
+        "term": "Ebu Talib",
+        "definition": "Dedesinin vefatından sonra Peygamberimize bakan amcasıdır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Abdullah\"",
+        "scrambledWord": "AULHDLAB",
+        "correctAnswer": "Abdullah"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kureyş\"",
+        "scrambledWord": "YEUKŞR",
+        "correctAnswer": "Kureyş"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Amine\"",
+        "scrambledWord": "EAMİN",
+        "correctAnswer": "Amine"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mustafa\"",
+        "scrambledWord": "STMAAUF",
+        "correctAnswer": "Mustafa"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Halime\"",
+        "scrambledWord": "LAHMİE",
+        "correctAnswer": "Halime"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Çobanlık\"",
+        "scrambledWord": "OÇKBLNAI",
+        "correctAnswer": "Çobanlık"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mekke\"",
+        "scrambledWord": "EEMKK",
+        "correctAnswer": "Mekke"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ebu Talib\"",
+        "scrambledWord": "BUE ALBTİ",
+        "correctAnswer": "Ebu Talib"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2.Hz. Muhammed’in (sav) Ailesi ve Çocukluğu - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Hz. Muhammed (sav) 20 Nisan 571'de Mekke'de doğdu.",
+      "Babası Abdullah o doğmadan, annesi Amine ise 6 yaşındayken vefat etti.",
+      "Mekke geleneği gereği sütannesi Halime'nin yanında 4 yaşına kadar kaldı.",
+      "Dedesi Abdülmuttalib'in vefatından sonra 25 yaşına kadar amcası Ebu Talib'in yanında kaldı.",
+      "Çocukluğundan itibaren dürüstlüğü, çalışkanlığı ve güvenilirliği ile tanındı."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Abdullah",
+        "definition": "Peygamberimizin doğumundan önce vefat eden babasıdır."
+      },
+      {
+        "concept": "Kureyş",
+        "definition": "Peygamberimizin ailesinin mensup olduğu büyük kabiledir."
+      },
+      {
+        "concept": "Amine",
+        "definition": "Peygamberimizin vefat eden annesidir."
+      },
+      {
+        "concept": "Mustafa",
+        "definition": "Seçilmiş anlamına gelen isimlerinden biridir."
+      },
+      {
+        "concept": "Halime",
+        "definition": "Peygamberimizin çocukluğunu geçirdiği sütannesidir."
+      },
+      {
+        "concept": "Çobanlık",
+        "definition": "Gençliğinde amcasına destek olmak için yaptığı iştir."
+      },
+      {
+        "concept": "Mekke",
+        "definition": "Peygamberimizin dünyaya geldiği şehirdir."
+      },
+      {
+        "concept": "Ebu Talib",
+        "definition": "Dedesinin vefatından sonra Peygamberimize bakan amcasıdır."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 2.Hz. Muhammed’in (sav) Ailesi ve Çocukluğu Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Hz. Muhammed'in hayatındaki önemli kişileri ve dönemleri tanıyalım:",
+    "categories": [
+      {
+        "name": "Aile Büyükleri",
+        "badge": "Soy ve Yakınlar",
+        "color": "emerald",
+        "items": [
+          "Abdullah",
+          "Amine",
+          "Abdülmuttalib"
+        ]
+      },
+      {
+        "name": "Çocukluk Dönemi",
+        "badge": "Bakım ve Eğitim",
+        "color": "amber",
+        "items": [
+          "Halime",
+          "Ebu Talib",
+          "Ümmü Eymen"
+        ]
+      },
+      {
+        "name": "Güzel İsimleri",
+        "badge": "Unvanlar",
+        "color": "indigo",
+        "items": [
+          "Muhammed",
+          "Ahmed",
+          "Mustafa"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Hz. Muhammed miladi 571 yılında doğdu.",
+    "scrambledSentence": "Hz. miladi Muhammed 571 yılında doğdu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Sütannesi Halime'nin yanında dört yıl kaldı.",
+    "scrambledSentence": "Halime'nin Sütannesi dört kaldı. yanında yıl",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Amcası Ebu Talib'in yanında büyüdü.",
+    "scrambledSentence": "büyüdü. Amcası Ebu Talib'in yanında",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Hz. Muhammed doğmadan önce babası Abdullah vefat etmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Peygamberimiz sütannesi Halime'nin yanında on yıl kalmıştır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Hz. Muhammed gençliğinde amcasına destek olmak için çobanlık yapmıştır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Peygamberimizin çocukluk döneminde yanında kaldığı kişilerden biri değildir?",
+    "options": [
+      "Halime",
+      "Abdülmuttalib",
+      "Ebu Talib",
+      "Hz. Ebubekir"
+    ],
+    "correctAnswer": "Hz. Ebubekir",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Hz. Muhammed'in 'övgüye değer' anlamına gelen en bilinen ismi hangisidir?",
+    "options": [
+      "Muhammed",
+      "Mustafa",
+      "Ahmed",
+      "Abdullah"
+    ],
+    "correctAnswer": "Muhammed",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Peygamberimizin annesi Amine vefat ettiğinde Hz. Muhammed kaç yaşındaydı?",
+    "options": [
+      "Dört",
+      "Altı",
+      "Sekiz",
+      "İki"
+    ],
+    "correctAnswer": "Altı",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Hz. Muhammed miladi takvime göre 20 Nisan ___ tarihinde Mekke'de doğmuştur.",
+    "options": [
+      "570",
+      "632",
+      "571",
+      "610"
+    ],
+    "correctAnswer": "571",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Peygamberimizin babası Abdullah ticaret dönüşü ___ şehrinde vefat etmiştir.",
+    "options": [
+      "Taif",
+      "Şam",
+      "Mekke",
+      "Medine"
+    ],
+    "correctAnswer": "Medine",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Hz. Muhammed dedesi vefat ettikten sonra amcası ___ yanında kalmıştır.",
+    "options": [
+      "Ebu Talib",
+      "Ebu Leheb",
+      "Hz. Hamza",
+      "Zübeyr"
+    ],
+    "correctAnswer": "Ebu Talib",
     "isPublished": true
   }
 ]

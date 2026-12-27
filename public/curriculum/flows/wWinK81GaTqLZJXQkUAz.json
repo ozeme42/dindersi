@@ -1,9 +1,543 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Sizce bir insanın hem toplumun lideri hem de evinde şefkatli bir aile reisi olması mümkün müdür?",
+    "thoughtStarter": "Peygamberimizin evindeki günlük yaşantısı ile dış dünyadaki sorumluluklarını nasıl dengelediğini hayal ederek tartışmaya başlayalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Peygamberimizin aile hayatındaki örnek davranışlarını kavrayabileceksiniz.",
+      "Ehlibeyt kavramının İslam kültüründeki yerini ve önemini açıklayabileceksiniz.",
+      "Salli ve Barik dualarının anlamını ve ailemize kattığı değeri yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Sünnet",
+        "definition": ""
+      },
+      {
+        "concept": "Salli ve Barik Duaları",
+        "definition": ""
+      },
+      {
+        "concept": "Hürmet",
+        "definition": ""
+      },
+      {
+        "concept": "Ehlibeyt",
+        "definition": ""
+      },
+      {
+        "concept": "Aile",
+        "definition": ""
+      },
+      {
+        "concept": "Rahmet",
+        "definition": ""
+      },
+      {
+        "concept": "Adalet",
+        "definition": ""
+      },
+      {
+        "concept": "Örnek Model",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "topicId": "wWinK81GaTqLZJXQkUAz",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Sunum: Aile Hayatında Peygamberimiz",
     "pdfUrl": "/uploads/pdfs/notebooklm/5-siyer-4-1-aile-hayatinda-peygamberimiz.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Peygamberimiz, aile hayatıyla tüm Müslümanlara en güzel ve huzurlu örneği teşkil etmiştir.",
+    "scrambledSentence": "aile tüm en ve etmiştir. hayatıyla örneği teşkil güzel huzurlu Peygamberimiz, Müslümanlara",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1.Aile Hayatında Peygamberimiz - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Aile Hayatında Peygamberimiz"
+      },
+      {
+        "number": 2,
+        "title": "Ehlibeyt ve Önemi"
+      },
+      {
+        "number": 3,
+        "title": "Salli ve Barik Duaları"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Aile Hayatında Peygamberimiz",
+    "content": "<ul><li>Peygamberimiz, aile fertlerine zaman ayırmış ve onlara <mark>sevgi ve şefkatle</mark> yaklaşmıştır.</li><li>O, eşine her durumda yardım eden, çocuklarına adaletli davranan bir aile reisiydi.</li><li>Aile, bireyin kişiliğinin şekillendiği ve toplumsal huzurun başladığı en temel kurumdur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-wWinK81GaTqLZJXQkUAz-10-1",
+        "question": "Peygamberimizin aile fertlerine ne ad verilir?",
+        "options": [
+          "Ehlibeyt",
+          "Ashap",
+          "Tebliğ",
+          "Sünnet"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-wWinK81GaTqLZJXQkUAz-10-2",
+        "question": "Peygamberimiz aile içinde nasıl biridir?",
+        "options": [
+          "Sert ve mesafeli",
+          "Adaletli ve şefkatli",
+          "Sadece ibadet eden",
+          "Sessiz ve ilgisiz"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-wWinK81GaTqLZJXQkUAz-10-3",
+        "question": "Ehlibeyt'e karşı Müslümanların tutumu ne olmalıdır?",
+        "options": [
+          "İhmal",
+          "Kıskançlık",
+          "Hürmet",
+          "Eleştiri"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Ehlibeyt ve Önemi",
+    "content": "<ul><li>Ehlibeyt, Peygamberimizin ev halkı anlamına gelir ve İslam'da <mark>özel bir yere</mark> sahiptir.</li><li>Peygamberimiz, Ehlibeyt'ini bir örtü altına alarak onlar için dua etmiştir.</li><li>Müslümanlar, Peygamberimize duydukları sevgi nedeniyle onun Ehlibeyt'ine de hürmet göstermişlerdir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Aile, bireyin yaşamını şekillendiren ve toplumsal hayatın temeli olan [1] yapısıdır.\nPeygamberimiz, aile fertlerine karşı her zaman [2] ve adaletli davranmıştır.\nEhlibeyt'in değerini bilmek ve onlara [3] göstermek Müslümanların görevidir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "önemli",
+        "hint": "Toplumun temel taşı olan bir kurum."
+      },
+      {
+        "id": "2",
+        "targetWord": "şefkatli",
+        "hint": "Merhametli ve sevgi dolu olma hali."
+      },
+      {
+        "id": "3",
+        "targetWord": "hürmet",
+        "hint": "Saygı göstermek anlamına gelir."
+      }
+    ],
+    "distractors": [
+      "kaba",
+      "bireysel"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Salli ve Barik Duaları",
+    "content": "<ul><li>Namazlarda okuduğumuz bu dualar, Peygamberimize ve ailesine <mark>rahmet ve bereket</mark> dilemektir.</li><li>Bu dualar, Ehlibeyt'in Müslümanların gönlündeki yerini pekiştiren birer vesiledir.</li><li>Peygamberimizin sünnetinin sonraki nesillere aktarılmasında Ehlibeyt önemli bir rol üstlenmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-wWinK81GaTqLZJXQkUAz-14-1",
+        "question": "Salli ve Barik duaları nerede okunur?",
+        "options": [
+          "Namazlarda",
+          "Sadece düğünlerde",
+          "Sadece bayramlarda",
+          "Sadece oruçluyken"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-wWinK81GaTqLZJXQkUAz-14-2",
+        "question": "Peygamberimiz torunlarına nasıl davranırdı?",
+        "options": [
+          "Sertçe",
+          "Şefkatle",
+          "İlgisizce",
+          "Uzaktan"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-wWinK81GaTqLZJXQkUAz-14-3",
+        "question": "Peygamberimiz eşine karşı nasıldı?",
+        "options": [
+          "Bencil",
+          "Mesafeli",
+          "Yardımsever",
+          "Sert"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-wWinK81GaTqLZJXQkUAz-14-4",
+        "question": "Ehlibeyt'in en önemli görevi nedir?",
+        "options": [
+          "Savaşmak",
+          "Ticaret yapmak",
+          "Şehir kurmak",
+          "Sünneti aktarmak"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-wWinK81GaTqLZJXQkUAz-14-5",
+        "question": "Peygamberimiz için Kur'an'da ne denir?",
+        "options": [
+          "Güzel örnek",
+          "Sadece yönetici",
+          "Sadece öğretmen",
+          "Sadece tüccar"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Sünnet",
+        "definition": "Hz. Peygamber’in sözleri, davranışları ve yaşam biçimidir."
+      },
+      {
+        "term": "Salli ve Barik Duaları",
+        "definition": "Namazlarda okunan, Peygamberimize ve ailesine dua edilen metinlerdir."
+      },
+      {
+        "term": "Hürmet",
+        "definition": "Bir kimseye veya bir değere karşı gösterilen saygı ve değer vermedir."
+      },
+      {
+        "term": "Ehlibeyt",
+        "definition": "Peygamberimizin ev halkı, ailesi ve soyu için kullanılan ifadedir."
+      },
+      {
+        "term": "Aile",
+        "definition": "Bireyin yaşamını şekillendiren, toplumsal hayatın temeli olan sevgi ortamıdır."
+      },
+      {
+        "term": "Rahmet",
+        "definition": "Hz. Peygamber’in tüm âlemlere gönderiliş sebebi olan şefkat kaynağıdır."
+      },
+      {
+        "term": "Adalet",
+        "definition": "Peygamberimizin çocukları arasında gözettiği hakkaniyetli tutumdur."
+      },
+      {
+        "term": "Örnek Model",
+        "definition": "Kur'an'da tanımlanan, Müslümanların hayatına rehberlik eden peygamberlik vasfıdır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sünnet\"",
+        "scrambledWord": "SNÜENT",
+        "correctAnswer": "Sünnet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Salli ve Barik Duaları\"",
+        "scrambledWord": "LİSAL EV RABKİ ADURLAI",
+        "correctAnswer": "Salli ve Barik Duaları"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hürmet\"",
+        "scrambledWord": "HRTEÜM",
+        "correctAnswer": "Hürmet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ehlibeyt\"",
+        "scrambledWord": "LİHEYTEB",
+        "correctAnswer": "Ehlibeyt"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Aile\"",
+        "scrambledWord": "LEAİ",
+        "correctAnswer": "Aile"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rahmet\"",
+        "scrambledWord": "AMETHR",
+        "correctAnswer": "Rahmet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Adalet\"",
+        "scrambledWord": "AALEDT",
+        "correctAnswer": "Adalet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Örnek Model\"",
+        "scrambledWord": "NRÖKE OLDME",
+        "correctAnswer": "Örnek Model"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1.Aile Hayatında Peygamberimiz - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Aile, toplumun temel taşı ve sevgi ortamıdır.",
+      "Peygamberimiz aile içinde adaletli ve şefkatli bir liderdir.",
+      "Ehlibeyt, Peygamberimizin ev halkı ve soyudur.",
+      "Salli ve Barik duaları Ehlibeyt'e sevgi ve dua içerir.",
+      "Peygamberimizin aile hayatı tüm Müslümanlar için en güzel örnektir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Sünnet",
+        "definition": "Hz. Peygamber’in sözleri, davranışları ve yaşam biçimidir."
+      },
+      {
+        "concept": "Salli ve Barik Duaları",
+        "definition": "Namazlarda okunan, Peygamberimize ve ailesine dua edilen metinlerdir."
+      },
+      {
+        "concept": "Hürmet",
+        "definition": "Bir kimseye veya bir değere karşı gösterilen saygı ve değer vermedir."
+      },
+      {
+        "concept": "Ehlibeyt",
+        "definition": "Peygamberimizin ev halkı, ailesi ve soyu için kullanılan ifadedir."
+      },
+      {
+        "concept": "Aile",
+        "definition": "Bireyin yaşamını şekillendiren, toplumsal hayatın temeli olan sevgi ortamıdır."
+      },
+      {
+        "concept": "Rahmet",
+        "definition": "Hz. Peygamber’in tüm âlemlere gönderiliş sebebi olan şefkat kaynağıdır."
+      },
+      {
+        "concept": "Adalet",
+        "definition": "Peygamberimizin çocukları arasında gözettiği hakkaniyetli tutumdur."
+      },
+      {
+        "concept": "Örnek Model",
+        "definition": "Kur'an'da tanımlanan, Müslümanların hayatına rehberlik eden peygamberlik vasfıdır."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1.Aile Hayatında Peygamberimiz Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Peygamberimizin aile hayatındaki temel tutumları.",
+    "categories": [
+      {
+        "name": "Davranış",
+        "badge": "Tutum",
+        "color": "emerald",
+        "items": [
+          "Adalet",
+          "Şefkat",
+          "Yardımlaşma"
+        ]
+      },
+      {
+        "name": "Kavram",
+        "badge": "Terim",
+        "color": "amber",
+        "items": [
+          "Ehlibeyt",
+          "Sünnet",
+          "Rahmet"
+        ]
+      },
+      {
+        "name": "İbadet",
+        "badge": "Dua",
+        "color": "indigo",
+        "items": [
+          "Salli",
+          "Barik",
+          "Selam"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Aile toplumun temel yapısını oluşturur.",
+    "scrambledSentence": "toplumun temel oluşturur. Aile yapısını",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Peygamberimiz ailesine karşı çok şefkatliydi.",
+    "scrambledSentence": "Peygamberimiz karşı ailesine şefkatliydi. çok",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Ehlibeyt'e hürmet etmek Müslümanların görevidir.",
+    "scrambledSentence": "hürmet Ehlibeyt'e görevidir. etmek Müslümanların",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Peygamberimiz aile içinde sadece kendi işlerini yapardı.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Ehlibeyt, Peygamberimizin ev halkı anlamına gelir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Peygamberimiz çocukları arasında ayrım yapmazdı.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Peygamberimizin aile hayatı hakkında hangisi doğrudur?",
+    "options": [
+      "Sadece peygamberlere hastır",
+      "Örnek alınmamalıdır",
+      "Sadece çocukları ilgilendirir",
+      "En güzel örnektir"
+    ],
+    "correctAnswer": "En güzel örnektir",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Salli ve Barik dualarında kime dua edilir?",
+    "options": [
+      "Peygamberimiz ve ailesine",
+      "Sadece arkadaşlarına",
+      "Sadece düşmanlarına",
+      "Sadece komşularına"
+    ],
+    "correctAnswer": "Peygamberimiz ve ailesine",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Peygamberimiz torunlarıyla nasıl vakit geçirirdi?",
+    "options": [
+      "Hiç vakit ayırmayarak",
+      "Oyunlar oynayarak",
+      "Sadece ders vererek",
+      "Uzaktan izleyerek"
+    ],
+    "correctAnswer": "Oyunlar oynayarak",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Peygamberimiz aile içinde ___ bir baba olmuştur.",
+    "options": [
+      "sert",
+      "uzak",
+      "adaletli",
+      "bencil"
+    ],
+    "correctAnswer": "adaletli",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Ehlibeyt, Peygamberimizin ___ anlamına gelir.",
+    "options": [
+      "arkadaşları",
+      "komşuları",
+      "düşmanları",
+      "ev halkı"
+    ],
+    "correctAnswer": "ev halkı",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Aile hayatında Peygamberimizi örnek almak ___ gösterir.",
+    "options": [
+      "huzuru",
+      "kavgayı",
+      "ayrılığı",
+      "hırsı"
+    ],
+    "correctAnswer": "huzuru",
     "isPublished": true
   }
 ]

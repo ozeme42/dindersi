@@ -1,15 +1,77 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Elinizde hayatınızın her anında size rehberlik edecek bir harita olsaydı, onu nasıl kullanırdınız?",
+    "thoughtStarter": "Kur'an-ı Kerim'in insan hayatındaki rehberlik rolünü düşünelim ve günlük kararlarımızda ilahi mesajın yerini tartışalım.",
+    "isPublished": true
+  },
+  {
     "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
     "items": [
-      "Kur'an-ı Kerim'in temel özelliklerini tanımlayabileceksiniz.",
-      "Kur'an-ı Kerim'in insanları iyiye, doğruya ve güzele yöneltici rolünü açıklayabileceksiniz.",
-      "Kur'an-ı Kerim'in insanları kötülüklerden sakındırıcı yönünü ifade edebileceksiniz.",
-      "Kur'an-ı Kerim'in açıklayıcı ve yol gösterici niteliklerini örneklerle açıklayabileceksiniz.",
-      "Kur'an-ı Kerim'in insanları düşünmeye ve akıllarını kullanmaya teşvik edişini belirtebileceksiniz.",
-      "Kur'an-ı Kerim'in öğütleri doğrultusunda dürüst ve merhametli davranışlar sergilemenin önemini kavrayabileceksiniz."
+      "Kur’an-ı Kerim’in temel özelliklerini kavrayabileceksiniz.",
+      "Kur’an'ın insanı iyiye, doğruya ve güzele yönlendiren yönünü açıklayabileceksiniz.",
+      "Kur'an-ı Kerim’in akıl ve düşünceye verdiği önemi yorumlayabileceksiniz."
     ],
-    "title": "Öğrenme Hedefleri"
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Kur’an-ı Kerim",
+        "definition": ""
+      },
+      {
+        "concept": "Peygamber",
+        "definition": ""
+      },
+      {
+        "concept": "Salih Amel",
+        "definition": ""
+      },
+      {
+        "concept": "Ahiret Hayatı",
+        "definition": ""
+      },
+      {
+        "concept": "İlahi Kitap",
+        "definition": ""
+      },
+      {
+        "concept": "Akıl",
+        "definition": ""
+      },
+      {
+        "concept": "Hidayet",
+        "definition": ""
+      },
+      {
+        "concept": "Kıssa",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Kur’an-ı Kerim’in Temel Özellikleri",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-2-kuran-temel-ozellikleri.pdf",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
   },
   {
     "type": "video",
@@ -25,18 +87,6 @@
     }
   },
   {
-    "type": "content",
-    "content": "<ul><li>Hidayet</li><li>İlahi Kitap</li><li>Kıssa</li><li>Ahiret Hayatı</li><li>Sünnet</li><li>Peygamber</li><li>Kur’an-ı Kerim</li><li>Salih Amel</li><li>Akıl</li>",
-    "title": "Anahtar Kavramlar"
-  },
-  {
-    "type": "pdfSlide",
-    "title": "📓 NotebookLM Sunum: Kur’an-ı Kerim’in Temel Özellikleri",
-    "pdfUrl": "/uploads/pdfs/notebooklm/5-2-kuran-temel-ozellikleri.pdf",
-    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
-    "isPublished": true
-  },
-  {
     "type": "htmlSlide",
     "content": {
       "definition": "",
@@ -50,278 +100,470 @@
     "title": "İnteraktif Sunum"
   },
   {
-    "type": "content",
-    "title": "Kur'an-ı Kerim: İnsanlığa Yol Gösterici",
-    "content": "<ul><ul><li>Kur'an-ı Kerim, ilk insandan son peygambere kadar gönderilen peygamberler aracılığıyla insanlara doğru yolu gösteren Yüce Allah'ın son ilahi kitabıdır.</li><li>Okunması, anlaşılması ve hayatın tüm alanlarında yaşanması için indirilmiş, insanlara rehberlik eden bir kılavuzdur.</li><li>Onu kendisine rehber edinen toplumlar, tüm insanlığa örnek teşkil eder.</li></ul></ul>"
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Kur'an-ı Kerim, insanları aydınlığa ulaştıran ve hayatın her alanında yol gösteren son ilahi kitaptır.",
+    "scrambledSentence": "ilahi aydınlığa ulaştıran yol hayatın son Kur'an-ı alanında ve her gösteren kitaptır. insanları Kerim,",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. Kur’an-ı Kerim’in Temel Özellikleri - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. İyiliğe Yönlendirme ve Kötülükten Sakındırma"
+      },
+      {
+        "number": 2,
+        "title": "2. Hidayet ve Açıklayıcı Rehberlik"
+      },
+      {
+        "number": 3,
+        "title": "3. Akıl ve Düşünmeye Teşvik"
+      }
+    ],
+    "isPublished": true
   },
   {
     "type": "content",
-    "title": "İyiliğe Yönlendirme ve Kötülüklerden Sakındırma",
-    "content": "<ul><ul><li>Kur'an, insanları iyiye, doğruya ve güzele yönlendirirken, kötülüklerden de uzak durmaya çağırır.</li><li>Müslümanlara, ahlaki değerlere uygun davranışlar sergilemelerini, ihtiyaç sahiplerini gözetmelerini, anne babaya iyilik yapmalarını ve toplum yararına çalışmalarını öğütler.</li><li>Yasaklanan tutum ve davranışları açıkça belirterek müminlerin bu tür eylemlerden kaçınmasını sağlar.</li></ul></ul>"
+    "title": "1. İyiliğe Yönlendirme ve Kötülükten Sakındırma",
+    "content": "<ul><li>Kur’an-ı Kerim, insanları daima <mark>iyi, doğru ve güzel</mark> olan davranışlara yönlendirir.</li><li>İhtiyaç sahiplerini gözetmek, anne babaya iyilik yapmak ve topluma faydalı olmak <mark>salih amel</mark> olarak adlandırılır.</li><li>Yasaklanan tutum ve davranışları açıklayarak insanları <mark>kötülüklerden sakındırır</mark> ve kurtuluşa davet eder.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-L9tgWvrjwwQ0ZiP1I9fM-10-1",
+        "question": "Kur'an-ı Kerim'in insanları iyiye ve güzele yönlendiren davranışları ifade eden kavram aşağıdakilerden hangisidir?",
+        "options": [
+          "Kıssa",
+          "Hidayet",
+          "Ahiret Hayatı",
+          "Salih Amel"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-L9tgWvrjwwQ0ZiP1I9fM-10-2",
+        "question": "Aşağıdakilerden hangisi Kur'an-ı Kerim'in temel özelliklerinden biri değildir?",
+        "options": [
+          "İnsanları kötülüğe teşvik etmesi",
+          "İyiye, doğruya ve güzele yönlendirmesi",
+          "İnsanları akıl ve düşünmeye çağırması",
+          "Dünya ve ahiret hayatını açıklaması"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-L9tgWvrjwwQ0ZiP1I9fM-10-3",
+        "question": "İnsanı diğer varlıklardan ayıran ve Kur'an'ın sıkça vurguladığı en önemli özellik nedir?",
+        "options": [
+          "Güç",
+          "Akıl",
+          "Hız",
+          "Cesaret"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
   },
   {
     "type": "content",
-    "title": "Açıklayıcı ve Düşündürücü Mesajlar",
-    "content": "<ul><ul><li>Kur'an-ı Kerim, dünya ve ahiret hayatına dair inanç esasları, ibadetler, ahlaki değerler ve sosyal düzenlemeler gibi pek çok konuyu açıklayıcı bir şekilde ele alır.</li><li>İnsanları düşünmeye ve akıllarını kullanmaya teşvik eder; yaratılışın mükemmelliği, evrendeki düzen ve ölümden sonraki diriliş gibi konularda derinlemesine tefekküre davet eder.</li><li>Allah'ın (cc) isim ve sıfatlarını bildirerek insanları O'na iman etmeye ve şükretmeye yönlendirir.</li></ul></ul>"
+    "title": "2. Hidayet ve Açıklayıcı Rehberlik",
+    "content": "<ul><li>Kur’an, inanç esasları, ibadetler, ahlaki değerler ve sosyal hayat gibi pek çok konuyu <mark>açıklayıcıdır</mark>.</li><li>Dünya ve ahiret mutluluğunun yollarını gösteren en büyük <mark>hidayet rehberi</mark>dir.</li><li>İnsan ilişkilerini düzenleyerek toplumda birlik ve beraberlik ortamının oluşmasını sağlar.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Kur'an-ı Kerim insanlığı kötülükten alıkoyup iyiliğe yönelten son [1] kitaptır.\nİyi ve güzel davranışlar Kur'an terminolojisinde [2] olarak adlandırılır.\nKur'an insanları düşünmeye sevk ederek [3] sahibi insanlara seslenir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "ilahi",
+        "hint": "Yüce Allah tarafından gönderilen kutsal mesajlar bütünü."
+      },
+      {
+        "id": "2",
+        "targetWord": "salih amel",
+        "hint": "Allah katında mükâfatlandırılacak güzel davranışlar."
+      },
+      {
+        "id": "3",
+        "targetWord": "akıl",
+        "hint": "Düşünmeyi ve anlamayı sağlayan temel meleke."
+      }
+    ],
+    "distractors": [
+      "kıssa",
+      "peygamber"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Akıl ve Düşünmeye Teşvik",
+    "content": "<ul><li>İnsanı diğer varlıklardan ayıran en önemli özellik olan <mark>akıl</mark> ve düşünme yeteneğini harekete geçirir.</li><li>Evrendeki mükemmel düzeni ve kainattaki işleyişi inceleyerek <mark>tefekkür etmeye</mark> çağırır.</li><li>Kur'an'a uyan bireyler söz ve davranışlarında <mark>güvenilir ve hakkaniyetli</mark> kimseler olurlar.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-L9tgWvrjwwQ0ZiP1I9fM-14-1",
+        "question": "Kur'an-ı Kerim hangi peygamberden son peygamber Hz. Muhammed'e kadar gönderilen ilahi kitaplar zincirinin son halkasıdır?",
+        "options": [
+          "Hz. Nuh",
+          "Hz. İbrahim",
+          "Hz. Musa",
+          "Hz. Âdem"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-L9tgWvrjwwQ0ZiP1I9fM-14-2",
+        "question": "Kur'an-ı Kerim'in yol göstericiliğini belirten ve doğru yolu bulma anlamını taşıyan kavram hangisidir?",
+        "options": [
+          "Hidayet",
+          "Kıssa",
+          "Ahiret",
+          "İlahi Kitap"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-L9tgWvrjwwQ0ZiP1I9fM-14-3",
+        "question": "Kur'an'da geçmiş toplulukların ibret alınması gereken hikâyelerine ne ad verilir?",
+        "options": [
+          "Salih Amel",
+          "Kıssa",
+          "Akıl",
+          "Hidayet"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-L9tgWvrjwwQ0ZiP1I9fM-14-4",
+        "question": "Kur'an'ın temel özelliklerine uyan bir Müslümandan aşağıdakilerden hangisi beklenmez?",
+        "options": [
+          "Güvenilir olması",
+          "Çevresine sevgiyle yaklaşması",
+          "Hakkaniyetsiz davranması",
+          "Görevlerine özen göstermesi"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-L9tgWvrjwwQ0ZiP1I9fM-14-5",
+        "question": "Aşağıdaki konulardan hangisi Kur'an-ı Kerim'in açıkladığı konular arasında yer almaz?",
+        "options": [
+          "İnanç esasları",
+          "İbadetler",
+          "Ahlaki değerler",
+          "Günlük hava durumu tahminleri"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
   },
   {
     "type": "flashcard",
+    "title": "Bilgi Kartları",
     "cards": [
       {
-        "definition": "Kur'an'da anlatılan ve ibret alınması gereken geçmiş toplulukların hikâyeleri.",
-        "term": "Kıssa"
+        "term": "Kur’an-ı Kerim",
+        "definition": "İnsanlığı kötülükten alıkoyup iyiliğe yönelten son ilahi kitap."
       },
       {
-        "definition": "İnsanlığı kötülükten alıkoyup iyiliğe yönelten son ilahi kitap.",
-        "term": "Kur’an-ı Kerim"
+        "term": "Peygamber",
+        "definition": "Allah'tan insanlara doğru yolu göstermek için gönderilen elçidir."
       },
       {
-        "definition": "Allah'tan insanlara doğru yolu göstermek için gönderilen elçidir.",
-        "term": "Peygamber"
-      },
-      {
-        "definition": "İyi, doğru ve güzel olan, Allah katında mükâfatlandırılacak davranışlardır.",
-        "term": "Salih Amel"
+        "term": "Salih Amel",
+        "definition": "İyi, doğru ve güzel olan, Allah katında mükâfatlandırılacak davranışlardır."
       },
       {
         "term": "Ahiret Hayatı",
         "definition": "Ölümden sonraki sonsuz yaşamın adıdır."
       },
       {
-        "definition": "Yüce Allah tarafından insanlara gönderilmiş kutsal mesajlar bütünüdür.",
-        "term": "İlahi Kitap"
+        "term": "İlahi Kitap",
+        "definition": "Yüce Allah tarafından insanlara gönderilmiş kutsal mesajlar bütünüdür."
       },
       {
-        "definition": "İnsanı diğer varlıklardan ayıran, düşünmeyi ve anlamayı sağlayan özellik.",
-        "term": "Akıl"
+        "term": "Akıl",
+        "definition": "İnsanı diğer varlıklardan ayıran, düşünmeyi ve anlamayı sağlayan özellik."
       },
       {
         "term": "Hidayet",
         "definition": "İnsanlara doğru yolu gösterme ve rehberlik etme durumu."
       },
       {
-        "definition": "Hz. Peygamber'in sözleri, davranışları ve Müslümanlara bıraktığı miras.",
-        "term": "Sünnet"
+        "term": "Kıssa",
+        "definition": "Kur'an'da anlatılan ve ibret alınması gereken geçmiş toplulukların hikâyeleri."
       }
-    ],
-    "title": "Veri Bankası Bilgi Kartları"
+    ]
   },
   {
     "type": "anagramFlashcard",
-    "title": "Veri Bankası Anagram Kartları",
+    "title": "Anagram Kartları",
     "cards": [
       {
-        "correctAnswer": "Hidayet",
-        "scrambledWord": "DYEHİAT",
-        "definition": "İpucu: Bu kelime \"Hidayet\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kur’an-ı Kerim\"",
+        "scrambledWord": "U’RNK-IA EMRKİ",
+        "correctAnswer": "Kur’an-ı Kerim"
       },
       {
-        "definition": "İpucu: Bu kelime \"İlahi Kitap\"",
-        "correctAnswer": "İlahi Kitap",
-        "scrambledWord": "LHPAİT KAİİ"
-      },
-      {
-        "definition": "İpucu: Bu kelime \"Kıssa\"",
-        "scrambledWord": "ISKAS",
-        "correctAnswer": "Kıssa"
-      },
-      {
-        "correctAnswer": "Ahiret Hayatı",
-        "definition": "İpucu: Bu kelime \"Ahiret Hayatı\"",
-        "scrambledWord": "YIİAHTHET RAA"
-      },
-      {
-        "definition": "İpucu: Bu kelime \"Sünnet\"",
-        "correctAnswer": "Sünnet",
-        "scrambledWord": "NÜTNSE"
-      },
-      {
-        "definition": "İpucu: Bu kelime \"Peygamber\"",
-        "scrambledWord": "MEARBGPEY",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Peygamber\"",
+        "scrambledWord": "YGEBAERPM",
         "correctAnswer": "Peygamber"
       },
       {
-        "correctAnswer": "Kur’an-ı Kerim",
-        "definition": "İpucu: Bu kelime \"Kur’an-ı Kerim\"",
-        "scrambledWord": "IKNEMA’İR URK-"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Salih Amel\"",
+        "scrambledWord": "SHLAİ AEML",
+        "correctAnswer": "Salih Amel"
       },
       {
-        "scrambledWord": "SALEAMİH L",
-        "correctAnswer": "Salih Amel",
-        "definition": "İpucu: Bu kelime \"Salih Amel\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ahiret Hayatı\"",
+        "scrambledWord": "İEAHTR IAHYAT",
+        "correctAnswer": "Ahiret Hayatı"
       },
       {
-        "scrambledWord": "KLAI",
-        "correctAnswer": "Akıl",
-        "definition": "İpucu: Bu kelime \"Akıl\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İlahi Kitap\"",
+        "scrambledWord": "ALİİH İPTKA",
+        "correctAnswer": "İlahi Kitap"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Akıl\"",
+        "scrambledWord": "ILAK",
+        "correctAnswer": "Akıl"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hidayet\"",
+        "scrambledWord": "HİYEDTA",
+        "correctAnswer": "Hidayet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kıssa\"",
+        "scrambledWord": "AKISS",
+        "correctAnswer": "Kıssa"
       }
     ]
   },
   {
-    "type": "anagramGame",
-    "cards": [
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Kur’an-ı Kerim’in Temel Özellikleri - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Kur'an-ı Kerim, Hz. Âdem'den Hz. Muhammed'e kadar gönderilmiş son ilahi kitaptır.",
+      "Kur'an, okunup anlaşılmak ve hayatın tüm alanlarında yaşanmak üzere indirilmiş bir yol göstericidir.",
+      "İyi, doğru ve güzel davranışlar Kur'an'da 'salih amel' olarak adlandırılmıştır.",
+      "Kur'an, insanları akıllarını kullanmaya ve evrendeki düzen üzerinde tefekkür etmeye çağırır.",
+      "Kur'an'ın rehberliğine uyan insanlar güvenilir, hakkaniyetli ve duyarlı bireyler olurlar."
+    ],
+    "conceptDefinitions": [
       {
-        "definition": "Kur'an'da anlatılan ve ibret alınması gereken geçmiş toplulukların hikâyeleri.",
-        "correctAnswer": "KISSA",
-        "scrambledWord": "ASISK"
+        "concept": "Kur’an-ı Kerim",
+        "definition": "İnsanlığı kötülükten alıkoyup iyiliğe yönelten son ilahi kitap."
       },
       {
-        "correctAnswer": "KURANI KERİM",
-        "definition": "İnsanlığı kötülükten alıkoyup iyiliğe yönelten son ilahi kitap.",
-        "scrambledWord": "NARKIUEİMKR"
+        "concept": "Peygamber",
+        "definition": "Allah'tan insanlara doğru yolu göstermek için gönderilen elçidir."
       },
       {
-        "scrambledWord": "AREPEBGYM",
-        "definition": "Allah'tan insanlara doğru yolu göstermek için gönderilen elçidir.",
-        "correctAnswer": "PEYGAMBER"
+        "concept": "Salih Amel",
+        "definition": "İyi, doğru ve güzel olan, Allah katında mükâfatlandırılacak davranışlardır."
       },
       {
-        "definition": "İyi, doğru ve güzel olan, Allah katında mükâfatlandırılacak davranışlardır.",
-        "correctAnswer": "SALİH AMEL",
-        "scrambledWord": "ESAAMLLİH"
+        "concept": "Ahiret Hayatı",
+        "definition": "Ölümden sonraki sonsuz yaşamın adıdır."
       },
       {
-        "definition": "Ölümden sonraki sonsuz yaşamın adıdır.",
-        "scrambledWord": "RİATAHIAHYET",
-        "correctAnswer": "AHİRET HAYATI"
-      },
-      {
-        "scrambledWord": "İLTAHPİİKA",
-        "correctAnswer": "İLAHİ KİTAP",
+        "concept": "İlahi Kitap",
         "definition": "Yüce Allah tarafından insanlara gönderilmiş kutsal mesajlar bütünüdür."
       },
       {
-        "correctAnswer": "AKIL",
-        "definition": "İnsanı diğer varlıklardan ayıran, düşünmeyi ve anlamayı sağlayan özellik.",
-        "scrambledWord": "AKLI"
+        "concept": "Akıl",
+        "definition": "İnsanı diğer varlıklardan ayıran, düşünmeyi ve anlamayı sağlayan özellik."
       },
       {
-        "scrambledWord": "DTAEHİY",
-        "definition": "İnsanlara doğru yolu gösterme ve rehberlik etme durumu.",
-        "correctAnswer": "HİDAYET"
+        "concept": "Hidayet",
+        "definition": "İnsanlara doğru yolu gösterme ve rehberlik etme durumu."
       },
       {
-        "scrambledWord": "SENÜNT",
-        "definition": "Hz. Peygamber'in sözleri, davranışları ve Müslümanlara bıraktığı miras.",
-        "correctAnswer": "SÜNNET"
+        "concept": "Kıssa",
+        "definition": "Kur'an'da anlatılan ve ibret alınması gereken geçmiş toplulukların hikâyeleri."
       }
     ],
-    "content": {
-      "definition": "",
-      "term": "",
-      "title": "",
-      "items": [],
-      "text": "",
-      "categories": []
-    },
-    "title": "Kelime Dehası"
+    "suggestedMinutes": 5,
+    "isPublished": true
   },
   {
-    "title": "Doğru/Yanlış",
+    "type": "categoryTable",
+    "title": "📊 2. Kur’an-ı Kerim’in Temel Özellikleri Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Kur'an-ı Kerim'in hayatımıza rehberlik eden temel yönlerini inceleyelim:",
+    "categories": [
+      {
+        "name": "Yönlendirici Özellikler",
+        "badge": "Rehberlik",
+        "color": "emerald",
+        "items": [
+          "İyiye ve güzele yönlendirme",
+          "Kötülüklerden sakındırma",
+          "Hidayet rehberi olma"
+        ]
+      },
+      {
+        "name": "Açıklayıcı Konular",
+        "badge": "Bilgi",
+        "color": "amber",
+        "items": [
+          "İnanç esasları",
+          "İbadetler ve ahlak",
+          "Kıssalar ve sosyal hayat"
+        ]
+      },
+      {
+        "name": "Bireysel Kazanımlar",
+        "badge": "Ahlak",
+        "color": "indigo",
+        "items": [
+          "Güvenilirlik",
+          "Hakkaniyet gözetme",
+          "Salih amel işleme"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Kur'an insanları iyiye ve doğruya yönlendirir",
+    "scrambledSentence": "insanları Kur'an ve doğruya yönlendirir iyiye",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Akıl sahibi insanlar evrendeki düzeni düşünür",
+    "scrambledSentence": "düzeni insanlar evrendeki düşünür Akıl sahibi",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Salih amel işleyenler mükâfatlandırılacaktır",
+    "scrambledSentence": "mükâfatlandırılacaktır Salih amel işleyenler",
+    "isPublished": true
+  },
+  {
     "type": "tf",
-    "statement": "Kur'an-ı Kerim, sadece okunmak için indirilmiş bir kitaptır.",
-    "isTrue": false
-  },
-  {
-    "statement": "Kur'an-ı Kerim, insanlığı kötülüklerden uzaklaştırıp iyiliğe yönelten son ilahi kitaptır.",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Kur'an-ı Kerim insanları kötülüklerden sakındıran son ilahi kitaptır.",
     "isTrue": true,
+    "isPublished": true
+  },
+  {
     "type": "tf",
-    "title": "Doğru/Yanlış"
-  },
-  {
-    "isTrue": true,
-    "type": "tf",
-    "title": "Doğru/Yanlış",
-    "statement": "Kur'an-ı Kerim'i kendisine rehber edinen toplumlar tüm insanlığa örnek olur."
-  },
-  {
-    "statement": "Kur'an-ı Kerim, insanları düşünmeye ve aklını kullanmaya teşvik eder.",
-    "isTrue": true,
-    "title": "Doğru/Yanlış",
-    "type": "tf"
-  },
-  {
-    "statement": "Kur'an-ı Kerim'de sadece inanç esasları açıklanır, sosyal hayata dair düzenlemeler bulunmaz.",
-    "type": "tf",
-    "title": "Doğru/Yanlış",
-    "isTrue": false
-  },
-  {
-    "statement": "Müslümanların birbirleriyle ilişkilerinde ahlaki değerlere uygun davranışlar sergilemeleri Kur'an'ın öğütleri arasında yer alır.",
-    "type": "tf",
-    "title": "Doğru/Yanlış",
-    "isTrue": true
-  },
-  {
-    "isTrue": true,
-    "type": "tf",
-    "title": "Doğru/Yanlış",
-    "statement": "Kur'an-ı Kerim, evrendeki mükemmel işleyişe dikkat çekerek insanları Allah'a şükretmeye çağırır."
-  },
-  {
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Kur'an yalnızca ibadet konularını açıklar, sosyal hayata yer vermez.",
     "isTrue": false,
-    "title": "Doğru/Yanlış",
-    "statement": "Kur'an-ı Kerim, insanın yaratılışını veya ölümden sonra yeniden dirilişi gibi konulara değinmez.",
-    "type": "tf"
+    "isPublished": true
   },
   {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "İnsanı diğer varlıklardan ayıran en önemli özellik akıl ve düşünme yeteneğidir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Kur'an-ı Kerim'in özelliklerinden biri olarak gösterilemez?",
     "options": [
-      "İnsanlara yol göstericidir.",
-      "İnsanları kötülüklerden sakındırır.",
-      "Sadece geçmiş kavimlerin hikayelerini anlatır.",
-      "İnsanları düşünmeye ve aklını kullanmaya yöneltir."
+      "İyi, doğru ve güzele yönlendirmesi",
+      "Akıl ve düşünmeye teşvik etmesi",
+      "İnsanları karamsarlığa ve umutsuzluğa sürüklemesi",
+      "Dünya ve ahiret hayatını açıklaması"
     ],
-    "question": "Aşağıdakilerden hangisi Kur'an-ı Kerim'in temel özelliklerinden biri DEĞİLDİR?",
-    "correctAnswer": "Sadece geçmiş kavimlerin hikayelerini anlatır.",
-    "type": "mcq",
-    "title": "Kontrol Sorusu"
+    "correctAnswer": "İnsanları karamsarlığa ve umutsuzluğa sürüklemesi",
+    "isPublished": true
   },
   {
-    "question": "Kur'an-ı Kerim'de 'salih amel' olarak adlandırılan davranışlara aşağıdaki örneklerden hangisi verilemez?",
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Kur'an'da iyilik yapılması emredilen ve mükâfatlandırılacağı bildirilen davranışlar bütününe ne denir?",
     "options": [
-      "Toplumun yararına çalışmak.",
-      "İnsanlara karşı kibirli davranmak.",
-      "Anne babaya iyilik yapmak.",
-      "İhtiyaç sahibi kimseleri gözetmek."
+      "Kıssa",
+      "Hidayet",
+      "İlahi Kitap",
+      "Salih Amel"
     ],
-    "title": "Kontrol Sorusu",
-    "type": "mcq",
-    "correctAnswer": "İnsanlara karşı kibirli davranmak."
-  },
-  {
-    "title": "Kontrol Sorusu",
-    "question": "Hazreti Peygamber'in 'Size iki şey bırakıyorum. Onlara sımsıkı sarıldığınız sürece yolunuzu asla şaşırmazsınız:' sözünde bahsedilen iki şeyden biri 'Allah'ın Kitabı' (Kur'an-ı Kerim) iken, diğeri aşağıdakilerden hangisidir?",
-    "correctAnswer": "Peygamberin sünneti.",
-    "type": "mcq",
-    "options": [
-      "Alimlerin görüşleri.",
-      "Peygamberin sünneti.",
-      "Akıl ve mantık.",
-      "Sahabelerin sözleri."
-    ]
+    "correctAnswer": "Salih Amel",
+    "isPublished": true
   },
   {
     "type": "mcq",
-    "question": "Kur'an-ı Kerim'in 'açıklayıcı' olma özelliği ile ilgili olarak aşağıdaki konulardan hangisi Kur'an'da açıklanan konulardan biri DEĞİLDİR?",
-    "title": "Kontrol Sorusu",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Kur'an-ı Kerim'in temel özelliklerine uyan bir kimseden hangi tutumu sergilemesi beklenir?",
     "options": [
-      "İnanç esasları.",
-      "Evrendeki her atomun tam konumu.",
-      "Ahlaki değerler.",
-      "İbadetler."
+      "Söz ve davranışlarında güvenilir olmak",
+      "Hakkaniyeti göz ardı etmek",
+      "Çevresine karşı duyarsız kalmak",
+      "Görevlerini ihmal etmek"
     ],
-    "correctAnswer": "Evrendeki her atomun tam konumu."
+    "correctAnswer": "Söz ve davranışlarında güvenilir olmak",
+    "isPublished": true
   },
   {
-    "question": "Kur'an-ı Kerim'in temel özelliklerinden biri olan insanları düşünmeye ve aklını kullanmaya yöneltmesi aşağıdaki ifadelerden hangisiyle sıkça desteklenmektedir?",
-    "type": "mcq",
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kur'an-ı Kerim, insanlığı kötülükten alıkoyup iyiliğe yönelten son ___ kitaptır.",
     "options": [
-      "Ey insanlar!",
-      "Ey akıl sahipleri!",
-      "Ey iman edenler!",
-      "Ey kullarım!"
+      "beşeri",
+      "ilahi",
+      "felsefi",
+      "edebi"
     ],
-    "title": "Kontrol Sorusu",
-    "correctAnswer": "Ey akıl sahipleri!"
+    "correctAnswer": "ilahi",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "İyi, doğru ve güzel olan davranışlar Kur'an'da ___ olarak adlandırılır.",
+    "options": [
+      "kıssa",
+      "hidayet",
+      "salih amel",
+      "tefekkür"
+    ],
+    "correctAnswer": "salih amel",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Kur'an-ı Kerim, insanı düşünmeye ve ___ kullanmaya yöneltir.",
+    "options": [
+      "gözünü",
+      "kalbini",
+      "hafızasını",
+      "aklını"
+    ],
+    "correctAnswer": "aklını",
+    "isPublished": true
   }
 ]

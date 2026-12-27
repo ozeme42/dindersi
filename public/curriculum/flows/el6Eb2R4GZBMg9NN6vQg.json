@@ -1,9 +1,543 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Küçücük bir elma çekirdeğinin dondurucu kış soğuğunda toprağın altında bozulmadan kalmasını ve baharda sapasağlam filizlenmesini sağlayan görünmez bir koruma kalkanı olduğunu hiç düşündünüz mü?",
+    "thoughtStarter": "Kâinattaki bu kusursuz koruma ve düzenin hangi ilahi güçle sağlandığını birlikte keşfedelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Esmâ-i Hüsnâ kavramını ve Yüce Allah'ın en güzel isimlerini kavrayabileceksiniz.",
+      "El-Hafîz, El-Vedûd ve El-Kerîm isimlerinin anlamlarını ve hayatımızdaki yansımalarını açıklayabileceksiniz.",
+      "Kâinattaki düzen, sevgi ve sonsuz cömertlik arasındaki dengeyi yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Esmâ-i Hüsnâ",
+        "definition": ""
+      },
+      {
+        "concept": "El-Hafîz",
+        "definition": ""
+      },
+      {
+        "concept": "El-Vedûd",
+        "definition": ""
+      },
+      {
+        "concept": "El-Kerîm",
+        "definition": ""
+      },
+      {
+        "concept": "İtidal",
+        "definition": ""
+      },
+      {
+        "concept": "Emanet",
+        "definition": ""
+      },
+      {
+        "concept": "İnfak",
+        "definition": ""
+      },
+      {
+        "concept": "Muhafaza",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "el6Eb2R4GZBMg9NN6vQg",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Sunum: Allah’ın Güzel İsimleri: Hafiz, Vedud, Kerim",
     "pdfUrl": "/uploads/pdfs/notebooklm/6-tdb-3-4-esma-hafiz-vedud-kerim.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Yüce Allah'ın güzel isimleri O'nu tanımamızı ve hayatımızı ölçülü sürdürmemizi sağlar.",
+    "scrambledSentence": "O'nu isimleri güzel ölçülü Yüce tanımamızı ve sağlar. sürdürmemizi hayatımızı Allah'ın",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "4. Allah’ın Güzel İsimleri: Hafiz, Vedud, Kerim - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. El-Hafîz: Koruyup Gözeten"
+      },
+      {
+        "number": 2,
+        "title": "2. El-Vedûd: Karşılıksız Seven"
+      },
+      {
+        "number": 3,
+        "title": "3. El-Kerîm: Sonsuz Cömertlik Sahibi"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. El-Hafîz: Koruyup Gözeten",
+    "content": "<ul><li><mark>El-Hafîz</mark> ismi; koruyan, kollayan, gözeten ve hiçbir ameli unutmayıp zayi etmeyen demektir.</li><li>Kâinattaki en küçük zerreden en büyük yıldıza kadar her şey O'nun gözetimi altındadır.</li><li>Gece ile gündüzün birbirini izlemesi ve mevsimlerin düzeni Hafîz isminin tecellisindendir.</li><li>Mümin kul canını, aklını, dinini, malını ve namusunu koruyarak bu isme uygun hareket eder.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-el6Eb2R4GZBMg9NN6vQg-10-1",
+        "question": "Aşağıdakilerden hangisi 'El-Hafîz' isminin anlamlarından biridir?",
+        "options": [
+          "Varlıkları koruyup gözeten ve düzeni muhafaza eden",
+          "Kullarını karşılıksız seven ve sevilmeye layık olan",
+          "Sonsuz cömertlik sahibi olup bol bol nimet veren",
+          "Hayatın her alanında aşırılıktan uzak duran"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-el6Eb2R4GZBMg9NN6vQg-10-2",
+        "question": "Kâinattaki gece ile gündüzün düzenli değişimi hangi ilahi ismin tecellisine örnek gösterilebilir?",
+        "options": [
+          "El-Vedûd",
+          "El-Hafîz",
+          "El-Kerîm",
+          "İtidal"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-el6Eb2R4GZBMg9NN6vQg-10-3",
+        "question": "Aşağıdakilerden hangisi Mümin bir kulun 'El-Hafîz' ismine uygun davranmasının gereği olamaz?",
+        "options": [
+          "Canını ve aklını korumak",
+          "Sırları saklamak",
+          "Emanetlere hıyanet etmek",
+          "Malını ve namusunu gözetmek"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. El-Vedûd: Karşılıksız Seven",
+    "content": "<ul><li><mark>El-Vedûd</mark> ismi, salih kullarını çok seven, sevilmeye en layık olan ve sevginin kaynağı olan demektir.</li><li>Rabbimiz bu sevgiyle insanlara hayat verir, sayısız nimetler bahşeder ve kullarını yalnız bırakmaz.</li><li>Anne ile yavrusu arasındaki merhamet bağı ve canlılardaki şefkat duygusu Vedûd isminin göstergesidir.</li><li>Kendisine yönelenleri geri çevirmez, kullarının tevbesini kabul edip onları sever.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Kâinattaki her şeyi koruyup gözeten ve hiçbir şeyi başıboş bırakmayan Yüce Allah'ın ismi [1] olarak adlandırılır.\nKullarını çok seven, kalplere sevgi yerleştiren ve sevilmeye en layık olan Rabbimizin ismi ise [2] ismidir.\nLütuf ve ihsanı sınırsız olan, karşılıksız cömertçe ikramlarda bulunan Yüce Allah'ın güzel ismi ise [3] olarak bildirilmektedir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "El-Hafîz",
+        "hint": "Koruma ve gözetme anlamından türetilen isim"
+      },
+      {
+        "id": "2",
+        "targetWord": "El-Vedûd",
+        "hint": "Sevgi ve dostluk anlamını barındıran isim"
+      },
+      {
+        "id": "3",
+        "targetWord": "El-Kerîm",
+        "hint": "Sonsuz cömertlik ve ikram sahibi olan isim"
+      }
+    ],
+    "distractors": [
+      "İtidal",
+      "İnfak"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. El-Kerîm: Sonsuz Cömertlik Sahibi",
+    "content": "<ul><li><mark>El-Kerîm</mark> ismi, lütuf ve ihsanı sınırsız olan, karşılıksız cömertçe ikram eden demektir.</li><li>Soluduğumuz havadan içtiğimiz suya kadar her şey Yüce Allah'ın bize ikramıdır.</li><li>Yağmur damlaları ayrıntı gözetmeksizin çiçeğe, kuruyan toprağa ve karıncaya aynı cömertlikle yağar.</li><li>İnkar edenlere bile rızkını kesmeyen, hata yapanlara tövbe etmeleri için süre tanıyan Kerim'dir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-el6Eb2R4GZBMg9NN6vQg-14-1",
+        "question": "Anne ile yavrusu arasındaki merhamet bağının varlığı hangi ismin tecellisiyle açıklanır?",
+        "options": [
+          "El-Vedûd",
+          "El-Hafîz",
+          "El-Kerîm",
+          "Esmâ-i Hüsnâ"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-el6Eb2R4GZBMg9NN6vQg-14-2",
+        "question": "Yağmur damlalarının ayırt etmeksizin tüm canlılara hayat vermesi hangi güzel ismin yansımasıdır?",
+        "options": [
+          "El-Hafîz",
+          "El-Kerîm",
+          "El-Vedûd",
+          "İtidal"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-el6Eb2R4GZBMg9NN6vQg-14-3",
+        "question": "Yüce Allah'ın Kur'an ve hadislerde geçen en güzel isimlerinin genel adını ifade eden kavram hangisidir?",
+        "options": [
+          "Muhafaza",
+          "İtidal",
+          "Esmâ-i Hüsnâ",
+          "Emanet"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-el6Eb2R4GZBMg9NN6vQg-14-4",
+        "question": "Elma çekirdeğinin toprağın karanlığında bozulmadan korunup baharda filizlenmesi hangi ismin kapsamındadır?",
+        "options": [
+          "El-Kerîm",
+          "El-Vedûd",
+          "İnfak",
+          "El-Hafîz"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-el6Eb2R4GZBMg9NN6vQg-14-5",
+        "question": "Aşağıdaki isimlerden hangisi karşılıksız cömertlik ve ikram anlamını taşır?",
+        "options": [
+          "El-Kerîm",
+          "El-Hafîz",
+          "El-Vedûd",
+          "Esmâ-i Hüsnâ"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Esmâ-i Hüsnâ",
+        "definition": "Yüce Allah'ın Kur'an ve hadislerde geçen en güzel isimleridir."
+      },
+      {
+        "term": "El-Hafîz",
+        "definition": "Varlıkları koruyup gözeten ve kâinattaki düzeni muhafaza eden Allah'tır."
+      },
+      {
+        "term": "El-Vedûd",
+        "definition": "Kullarını çok seven, sevilmeye en layık olan ve kalplere sevgi yerleştirendir."
+      },
+      {
+        "term": "El-Kerîm",
+        "definition": "Lütuf ve ihsanı sınırsız olan, karşılıksız cömertçe ikram eden Allah'tır."
+      },
+      {
+        "term": "İtidal",
+        "definition": "Hayatın her alanında aşırılıktan uzak durarak dengeli bir tutum sergilemektir."
+      },
+      {
+        "term": "Emanet",
+        "definition": "Korunması için sahibine eksiksiz iade edilmek üzere teslim edilen değerdir."
+      },
+      {
+        "term": "İnfak",
+        "definition": "Allah'ın rızası için maldan ihtiyaç sahiplerine karşılıksız harcamada bulunmaktır."
+      },
+      {
+        "term": "Muhafaza",
+        "definition": "Bir şeyi zarardan, israftan veya kaybolmaktan koruma gayretidir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Esmâ-i Hüsnâ\"",
+        "scrambledWord": "MİE-ÂS HÂSÜN",
+        "correctAnswer": "Esmâ-i Hüsnâ"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"El-Hafîz\"",
+        "scrambledWord": "LHZA-EFÎ",
+        "correctAnswer": "El-Hafîz"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"El-Vedûd\"",
+        "scrambledWord": "EÛ-VEDLD",
+        "correctAnswer": "El-Vedûd"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"El-Kerîm\"",
+        "scrambledWord": "L-RÎKEME",
+        "correctAnswer": "El-Kerîm"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İtidal\"",
+        "scrambledWord": "İTİALD",
+        "correctAnswer": "İtidal"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Emanet\"",
+        "scrambledWord": "MNEETA",
+        "correctAnswer": "Emanet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İnfak\"",
+        "scrambledWord": "NİKFA",
+        "correctAnswer": "İnfak"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Muhafaza\"",
+        "scrambledWord": "UZHMAAAF",
+        "correctAnswer": "Muhafaza"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "4. Allah’ın Güzel İsimleri: Hafiz, Vedud, Kerim - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "El-Hafîz; varlıkları koruyup gözeten, kâinattaki düzeni muhafaza eden ve hiçbir ameli zayi etmeyen demektir.",
+      "El-Vedûd; kullarını çok seven, sevilmeye en layık olan ve kalplerde sevgi bağı yaratan Allah'tır.",
+      "El-Kerîm; lütuf ve ihsanı sınırsız olan, karşılıksız cömertçe ikramlarda bulunan yüce varlıktır.",
+      "Yüce Allah'ın Kur'an ve hadislerde geçen en güzel isimlerine Esmâ-i Hüsnâ denir.",
+      "Kâinattaki her türlü güzellik ve intizam Rabbimizin korumasını, sevgisini ve cömertliğini hatırlatır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Esmâ-i Hüsnâ",
+        "definition": "Yüce Allah'ın Kur'an ve hadislerde geçen en güzel isimleridir."
+      },
+      {
+        "concept": "El-Hafîz",
+        "definition": "Varlıkları koruyup gözeten ve kâinattaki düzeni muhafaza eden Allah'tır."
+      },
+      {
+        "concept": "El-Vedûd",
+        "definition": "Kullarını çok seven, sevilmeye en layık olan ve kalplere sevgi yerleştirendir."
+      },
+      {
+        "concept": "El-Kerîm",
+        "definition": "Lütuf ve ihsanı sınırsız olan, karşılıksız cömertçe ikram eden Allah'tır."
+      },
+      {
+        "concept": "İtidal",
+        "definition": "Hayatın her alanında aşırılıktan uzak durarak dengeli bir tutum sergilemektir."
+      },
+      {
+        "concept": "Emanet",
+        "definition": "Korunması için sahibine eksiksiz iade edilmek üzere teslim edilen değerdir."
+      },
+      {
+        "concept": "İnfak",
+        "definition": "Allah'ın rızası için maldan ihtiyaç sahiplerine karşılıksız harcamada bulunmaktır."
+      },
+      {
+        "concept": "Muhafaza",
+        "definition": "Bir şeyi zarardan, israftan veya kaybolmaktan koruma gayretidir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 4. Allah’ın Güzel İsimleri: Hafiz, Vedud, Kerim Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Yüce Allah'ın güzel isimlerinin kâinattaki yansımaları ve örnekleri:",
+    "categories": [
+      {
+        "name": "El-Hafîz",
+        "badge": "Koruma",
+        "color": "emerald",
+        "items": [
+          "Elma çekirdeğinin korunması",
+          "Mevsimlerin düzenli değişimi",
+          "Canı ve aklın muhafazası"
+        ]
+      },
+      {
+        "name": "El-Vedûd",
+        "badge": "Sevgi",
+        "color": "amber",
+        "items": [
+          "Anne kuşun yavrularına şefkati",
+          "Canlılar arasındaki sevgi bağı",
+          "Kulların duasına icabet edilmesi"
+        ]
+      },
+      {
+        "name": "El-Kerîm",
+        "badge": "Cömertlik",
+        "color": "indigo",
+        "items": [
+          "Yağmurun herkese yağması",
+          "Solunan havanın ikramı",
+          "Tövbe için süre tanınması"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "El-Hafîz ismi kâinattaki kusursuz düzeni korur.",
+    "scrambledSentence": "El-Hafîz kâinattaki ismi korur. düzeni kusursuz",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "El-Vedûd kullarını çok seven sevgisidir.",
+    "scrambledSentence": "El-Vedûd kullarını çok sevgisidir. seven",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "El-Kerîm sonsuz cömertlik sahibi ikram edendir.",
+    "scrambledSentence": "ikram cömertlik sahibi edendir. El-Kerîm sonsuz",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "El-Hafîz ismi Yüce Allah'ın varlıkları koruyup gözetmesi anlamına gelir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "El-Kerîm ismi sadece inkar edenleri cezalandıran anlamını taşır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "El-Vedûd ismi kullarını çok seven ve sevilmeye en layık olan demektir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi El-Kerîm isminin tecellilerinden biri olarak değerlendirilemez?",
+    "options": [
+      "Soluduğumuz havanın ikram edilmesi",
+      "Yağmurun tüm canlılara bereket getirmesi",
+      "İnkar edenlere dahi rızık verilmesi",
+      "Kulları cezalandırmakta acele etmesi"
+    ],
+    "correctAnswer": "Kulları cezalandırmakta acele etmesi",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Müslüman bir kişinin El-Hafîz ismini bilmesi ve buna göre davranması aşağıdakilerden hangisini kazandırmaz?",
+    "options": [
+      "Emanetlere hıyanet etme bilincini",
+      "Canını, malını ve dinini koruma bilincini",
+      "Sırları saklama duyarlılığını",
+      "Kâinattaki düzene saygı duymayı"
+    ],
+    "correctAnswer": "Emanetlere hıyanet etme bilincini",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+    "options": [
+      "El-Hafîz -> Koruyup gözeten",
+      "El-Kerîm -> Cezalandırmayı seven",
+      "El-Vedûd -> Karşılıksız seven",
+      "Esmâ-i Hüsnâ -> En güzel isimler"
+    ],
+    "correctAnswer": "El-Kerîm -> Cezalandırmayı seven",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Yüce Allah'ın varlıkları koruyup gözeten ismi ___ olarak ifade edilir.",
+    "options": [
+      "El-Vedûd",
+      "El-Kerîm",
+      "El-Hafîz",
+      "İtidal"
+    ],
+    "correctAnswer": "El-Hafîz",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Kullarını çok seven ve kalplere sevgi yerleştiren güzel isim ___ adını alır.",
+    "options": [
+      "El-Hafîz",
+      "El-Kerîm",
+      "Emanet",
+      "El-Vedûd"
+    ],
+    "correctAnswer": "El-Vedûd",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Sonsuz cömertlik sahibi olan ve karşılıksız nimetler veren yüce isim ___ ismidir.",
+    "options": [
+      "El-Kerîm",
+      "El-Hafîz",
+      "El-Vedûd",
+      "İnfak"
+    ],
+    "correctAnswer": "El-Kerîm",
     "isPublished": true
   }
 ]

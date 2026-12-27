@@ -1,9 +1,543 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Bir baba olarak Peygamberimiz, evlatlarına karşı nasıl bir tutum sergilemiş olabilir?",
+    "thoughtStarter": "Günümüz aile ilişkileri ile Peygamberimizin aile hayatını kıyaslayarak tartışmaya başlayalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Peygamberimizin çocuklarına karşı sevgi ve şefkat dolu tutumunu kavrayabileceksiniz.",
+      "Peygamberimizin aile içindeki adaletli ve örnek davranışlarını açıklayabileceksiniz.",
+      "Peygamberimizin çocuklarının vefatı karşısındaki sabırlı ve metanetli duruşunu yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Abdullah",
+        "definition": ""
+      },
+      {
+        "concept": "Ebülkasım",
+        "definition": ""
+      },
+      {
+        "concept": "Hz. Fatıma",
+        "definition": ""
+      },
+      {
+        "concept": "Mariye",
+        "definition": ""
+      },
+      {
+        "concept": "Hz. Ali",
+        "definition": ""
+      },
+      {
+        "concept": "Ümmü Gülsüm",
+        "definition": ""
+      },
+      {
+        "concept": "Kasım",
+        "definition": ""
+      },
+      {
+        "concept": "İbrahim",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "topicId": "z1YDBRrCZCGKowz4eKSv",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Sunum: Baba Olarak Peygamberimiz",
     "pdfUrl": "/uploads/pdfs/notebooklm/5-siyer-4-3-baba-olarak-peygamberimiz.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Peygamberimiz, çocuklarına sevgi ve şefkatle yaklaşan en güzel aile örneğidir.",
+    "scrambledSentence": "en şefkatle aile çocuklarına örneğidir. güzel Peygamberimiz, yaklaşan sevgi ve",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3. Baba Olarak Peygamberimiz - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Çocuklara Sevgi ve Şefkat"
+      },
+      {
+        "number": 2,
+        "title": "2. Adalet ve Örnek Baba"
+      },
+      {
+        "number": 3,
+        "title": "3. Hüzün ve Sabır"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Çocuklara Sevgi ve Şefkat",
+    "content": "<ul><li>Peygamberimiz çocuklara her zaman <mark>sevgi ve şefkatle</mark> yaklaşmıştır.</li><li>Çocukların dünya hayatının süsü olduğunu belirtmiş, onlara değer vermiştir.</li><li>Kız çocuklarına karşı gösterdiği sevgi, o dönemin anlayışına karşı bir devrim niteliğindedir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-z1YDBRrCZCGKowz4eKSv-10-1",
+        "question": "Peygamberimizin ilk çocuğunun adı nedir?",
+        "options": [
+          "İbrahim",
+          "Abdullah",
+          "Hz. Fatıma",
+          "Kasım"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-z1YDBRrCZCGKowz4eKSv-10-2",
+        "question": "Peygamberimizin soyu hangi kızı aracılığıyla devam etmiştir?",
+        "options": [
+          "Hz. Fatıma",
+          "Zeyneb",
+          "Rukıyye",
+          "Ümmü Gülsüm"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-z1YDBRrCZCGKowz4eKSv-10-3",
+        "question": "Peygamberimize 'Ebülkasım' künyesinin verilme sebebi nedir?",
+        "options": [
+          "Çok cömert olması",
+          "İlk çocuğunun Kasım olması",
+          "Medine'ye hicret etmesi",
+          "İbrahim'in babası olması"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Adalet ve Örnek Baba",
+    "content": "<ul><li>Çocukları arasında <mark>adaleti gözetmiş</mark>, kız-erkek ayrımı yapmamıştır.</li><li>Hz. Fatıma'yı gördüğünde ayağa kalkar, elinden tutar ve ona derin saygı gösterirdi.</li><li>Aile içi anlaşmazlıklarda arabuluculuk yaparak huzuru korumayı öğütlemiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Peygamberimiz çocuklarına her zaman [1] ile yaklaşmıştır.\nO, çocukları arasında [2] gözeterek herkese değer vermiştir.\nEvlat acısı yaşadığında bile [3] göstererek Müslümanlara örnek olmuştur.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "sevgi",
+        "hint": "Çocuklara gösterilen temel duygu."
+      },
+      {
+        "id": "2",
+        "targetWord": "adalet",
+        "hint": "Çocuklar arasında eşit davranma ilkesi."
+      },
+      {
+        "id": "3",
+        "targetWord": "sabır",
+        "hint": "Zorluklar karşısında metanetli duruş."
+      }
+    ],
+    "distractors": [
+      "öfke",
+      "ayrımcılık"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Hüzün ve Sabır",
+    "content": "<ul><li>Evlat acısı gibi zor anlarda bile <mark>sabır ve tevekkül</mark> göstermiştir.</li><li>İbrahim vefat ettiğinde gözyaşlarını tutamamış ancak Allah'ın rızasına aykırı söz söylememiştir.</li><li>Çocuklarının vefatı karşısında insani duygularını gizlememiş, metanetini korumuştur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-z1YDBRrCZCGKowz4eKSv-14-1",
+        "question": "Hz. İbrahim'in annesi kimdir?",
+        "options": [
+          "Hz. Hatice",
+          "Hz. Aişe",
+          "Hz. Fatıma",
+          "Mariye"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-z1YDBRrCZCGKowz4eKSv-14-2",
+        "question": "Peygamberimiz, Hz. Fatıma'nın eşi Hz. Ali ile yaşadığı tartışmada ne yapmıştır?",
+        "options": [
+          "Arabuluculuk yapmıştır",
+          "Taraf tutmuştur",
+          "Karışmamıştır",
+          "Hz. Ali'yi cezalandırmıştır"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-z1YDBRrCZCGKowz4eKSv-14-3",
+        "question": "Peygamberimizin çocukları arasında kız-erkek ayrımı yapmaması neyi gösterir?",
+        "options": [
+          "Zengin olduğunu",
+          "Adaletli olduğunu",
+          "Çok çocuklu olduğunu",
+          "Sadece kızları sevdiğini"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-z1YDBRrCZCGKowz4eKSv-14-4",
+        "question": "Peygamberimiz, Hz. Fatıma'yı gördüğünde ne yapardı?",
+        "options": [
+          "Görmezden gelirdi",
+          "Oturmaya devam ederdi",
+          "Ayağa kalkıp karşılardı",
+          "Sadece selam verirdi"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-z1YDBRrCZCGKowz4eKSv-14-5",
+        "question": "Peygamberimizin evinde büyüyen ve Hz. Fatıma ile evlenen sahabi kimdir?",
+        "options": [
+          "Zeyd bin Harise",
+          "Enes bin Malik",
+          "Hz. Osman",
+          "Hz. Ali"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Abdullah",
+        "definition": "Peygamberimizin Hz. Hatice’den olan, küçük yaşta vefat eden oğlu."
+      },
+      {
+        "term": "Ebülkasım",
+        "definition": "İlk çocuğu Kasım olduğu için Peygamberimize verilen künye."
+      },
+      {
+        "term": "Hz. Fatıma",
+        "definition": "Peygamberimizin soyunun devam ettiği, Hz. Ali’nin eşi olan en küçük kızı."
+      },
+      {
+        "term": "Mariye",
+        "definition": "Peygamberimizin oğlu İbrahim’in annesi olan eşi."
+      },
+      {
+        "term": "Hz. Ali",
+        "definition": "Peygamberimizin amcasının oğlu, damadı ve \"Ebüttürab\" lakaplı sahabi."
+      },
+      {
+        "term": "Ümmü Gülsüm",
+        "definition": "Peygamberimizin kızı."
+      },
+      {
+        "term": "Kasım",
+        "definition": "Peygamberimizin ilk çocuğu, kendisine \"Ebülkasım\" künyesi verilen oğlu."
+      },
+      {
+        "term": "İbrahim",
+        "definition": "Peygamberimizin Hz. Mariye’den olan ve bebekken vefat eden son çocuğu."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Abdullah\"",
+        "scrambledWord": "BULLHADA",
+        "correctAnswer": "Abdullah"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ebülkasım\"",
+        "scrambledWord": "MLSEÜIBKA",
+        "correctAnswer": "Ebülkasım"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hz. Fatıma\"",
+        "scrambledWord": "H.Z TIMAFA",
+        "correctAnswer": "Hz. Fatıma"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mariye\"",
+        "scrambledWord": "MREYAİ",
+        "correctAnswer": "Mariye"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hz. Ali\"",
+        "scrambledWord": "Z.H LİA",
+        "correctAnswer": "Hz. Ali"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ümmü Gülsüm\"",
+        "scrambledWord": "MÜÜM ÜSÜGML",
+        "correctAnswer": "Ümmü Gülsüm"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kasım\"",
+        "scrambledWord": "KMSAI",
+        "correctAnswer": "Kasım"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İbrahim\"",
+        "scrambledWord": "HRAİBİM",
+        "correctAnswer": "İbrahim"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "3. Baba Olarak Peygamberimiz - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Peygamberimiz çocuklarına sevgi, şefkat ve merhametle davranmıştır.",
+      "Çocukları arasında kız-erkek ayrımı yapmadan adaleti gözetmiştir.",
+      "Evlatlarının vefatı karşısında sabır ve tevekkül göstermiştir.",
+      "Çocuklarının görüşlerine önem vermiş ve onlarla istişare etmiştir.",
+      "Aile içi huzuru sağlamak için arabuluculuk yapmıştır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Abdullah",
+        "definition": "Peygamberimizin Hz. Hatice’den olan, küçük yaşta vefat eden oğlu."
+      },
+      {
+        "concept": "Ebülkasım",
+        "definition": "İlk çocuğu Kasım olduğu için Peygamberimize verilen künye."
+      },
+      {
+        "concept": "Hz. Fatıma",
+        "definition": "Peygamberimizin soyunun devam ettiği, Hz. Ali’nin eşi olan en küçük kızı."
+      },
+      {
+        "concept": "Mariye",
+        "definition": "Peygamberimizin oğlu İbrahim’in annesi olan eşi."
+      },
+      {
+        "concept": "Hz. Ali",
+        "definition": "Peygamberimizin amcasının oğlu, damadı ve \"Ebüttürab\" lakaplı sahabi."
+      },
+      {
+        "concept": "Ümmü Gülsüm",
+        "definition": "Peygamberimizin kızı."
+      },
+      {
+        "concept": "Kasım",
+        "definition": "Peygamberimizin ilk çocuğu, kendisine \"Ebülkasım\" künyesi verilen oğlu."
+      },
+      {
+        "concept": "İbrahim",
+        "definition": "Peygamberimizin Hz. Mariye’den olan ve bebekken vefat eden son çocuğu."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 3. Baba Olarak Peygamberimiz Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Peygamberimizin baba olarak sergilediği temel tutumlar:",
+    "categories": [
+      {
+        "name": "Sevgi",
+        "badge": "Duygu",
+        "color": "emerald",
+        "items": [
+          "Yanaklarından öpmek",
+          "Kucağına almak",
+          "Güzel sözler söylemek"
+        ]
+      },
+      {
+        "name": "Adalet",
+        "badge": "İlke",
+        "color": "amber",
+        "items": [
+          "Eşit davranmak",
+          "Ayrım yapmamak",
+          "Değer vermek"
+        ]
+      },
+      {
+        "name": "Sabır",
+        "badge": "Tutum",
+        "color": "indigo",
+        "items": [
+          "Vefat anında metanet",
+          "Tevekkül etmek",
+          "Teselli etmek"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Peygamberimiz çocuklara sevgiyle yaklaşan bir babaydı.",
+    "scrambledSentence": "yaklaşan bir çocuklara babaydı. Peygamberimiz sevgiyle",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "O, çocukları arasında adaleti her zaman gözetirdi.",
+    "scrambledSentence": "çocukları zaman her O, adaleti arasında gözetirdi.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Peygamberimiz kızı Fatıma'ya çok değer verirdi.",
+    "scrambledSentence": "kızı değer çok verirdi. Fatıma'ya Peygamberimiz",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Peygamberimiz çocukları arasında kız-erkek ayrımı yapardı.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Peygamberimiz, Hz. İbrahim'in doğumuna çok sevinmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Peygamberimiz, Hz. Fatıma'nın görüşüne önem vermiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Peygamberimizin en küçük kızı kimdir?",
+    "options": [
+      "Zeyneb",
+      "Rukıyye",
+      "Hz. Fatıma",
+      "Ümmü Gülsüm"
+    ],
+    "correctAnswer": "Hz. Fatıma",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Peygamberimiz, Hz. Ali ile Hz. Fatıma arasındaki tartışmada ne yapmıştır?",
+    "options": [
+      "Evden kovmuştur",
+      "Hiçbir şey yapmamıştır",
+      "Hz. Fatıma'yı haklı bulmuştur",
+      "Arabuluculuk yapmıştır"
+    ],
+    "correctAnswer": "Arabuluculuk yapmıştır",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Peygamberimizin soyu hangi kızı üzerinden devam etmiştir?",
+    "options": [
+      "Hz. Fatıma",
+      "Rukıyye",
+      "Zeyneb",
+      "Ümmü Gülsüm"
+    ],
+    "correctAnswer": "Hz. Fatıma",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Peygamberimiz çocuklarına karşı ___ ile davranmıştır.",
+    "options": [
+      "sertlik",
+      "şefkat",
+      "umursamazlık",
+      "mesafe"
+    ],
+    "correctAnswer": "şefkat",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Peygamberimiz çocukları arasında ___ gözetirdi.",
+    "options": [
+      "ayrımı",
+      "korkuyu",
+      "adaleti",
+      "mesafeyi"
+    ],
+    "correctAnswer": "adaleti",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Hz. İbrahim'in annesi ___ idi.",
+    "options": [
+      "Hatice",
+      "Aişe",
+      "Zeynep",
+      "Mariye"
+    ],
+    "correctAnswer": "Mariye",
     "isPublished": true
   }
 ]

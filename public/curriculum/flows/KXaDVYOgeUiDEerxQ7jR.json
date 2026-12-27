@@ -1,9 +1,83 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Günlük hayatımızda temizlik, yemek yemek ve giyinmek gibi sıradan görünen alışkanlıklarımızı Peygamberimizin örnekliğine göre şekillendirmek bize neler kazandırır?",
+    "thoughtStarter": "Gelin, Peygamberimizin hayatımızdaki rehberliğini temizlik, yeme-içme ve giyim kuşam adabıyla yeniden keşfedelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Peygamberimizin temizlik anlayışını maddi ve manevi boyutlarıyla kavrayabilme.",
+      "İslam'ın yeme içme adabına getirdiği ölçüleri ve ilkeleri fark edebilme.",
+      "Hz. Muhammed'in giyim kuşamdaki sade ve mütevazı tarzını açıklayabilme.",
+      "Peygamberimizin sünnetini günlük yaşama rehber edinebilme."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Manevi Temizlik",
+        "definition": ""
+      },
+      {
+        "concept": "Tövbe",
+        "definition": ""
+      },
+      {
+        "concept": "Taharet",
+        "definition": ""
+      },
+      {
+        "concept": "Maddi Temizlik",
+        "definition": ""
+      },
+      {
+        "concept": "Misvak",
+        "definition": ""
+      },
+      {
+        "concept": "Abdest",
+        "definition": ""
+      },
+      {
+        "concept": "Gusül",
+        "definition": ""
+      },
+      {
+        "concept": "Tevazu",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Ünite Sunumu: 3. Rehberim Peygamberim",
     "pdfUrl": "/uploads/pdfs/notebooklm/5-siyer-unite-3.pdf",
     "provider": "direct",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Sevgili Peygamberimizin sünneti; temizlik, yeme içme ve giyimde hayatımızın en güzel rehberidir.",
+    "scrambledSentence": "temizlik, ve Peygamberimizin giyimde yeme Sevgili içme rehberidir. en sünneti; hayatımızın güzel",
     "isPublished": true
   },
   {
@@ -13,15 +87,15 @@
     "items": [
       {
         "number": 1,
-        "title": "Peygamberimizin Temizlik Adabı"
+        "title": "1. Peygamberimizin Temizlik Adabı"
       },
       {
         "number": 2,
-        "title": "Peygamberimizin Yeme İçme Adabı"
+        "title": "2. Peygamberimizin Yeme İçme Adabı"
       },
       {
         "number": 3,
-        "title": "Peygamberimizin Giyim Kuşam Adabı"
+        "title": "3. Peygamberimizin Giyim Kuşam Adabı"
       }
     ],
     "isPublished": true
@@ -29,20 +103,151 @@
   {
     "type": "content",
     "title": "1. Peygamberimizin Temizlik Adabı",
-    "content": "<ul><li>Konuya Başlarken Temizlik insan sağlığı için önemlidir.</li><li>Temiz olmak, bireyin sağlığını koruyacağı gibi sosyal ilişkilerini de olumlu etkiler.</li><li>Hz. Peygamber temizliğe çok önem vermiş, temizliği “imanın yarısı” olarak ifade etmiştir (Müslim, Taharet, 1).</li><li>O, Müslümanlardan temizliğe önem vermelerini istemiştir.</li><li>Peygamberimizin temizlik konusundaki tutum ve davranışları hakkında bildiklerinizi arkadaşlarınızla paylaşınız.</li></ul>",
+    "content": "<ul><li>Hz. Peygamber temizliği <mark>imanın yarısı</mark> olarak nitelendirmiştir.</li><li>Temizlik; <mark>maddi</mark> (beden, elbise, çevre) ve <mark>manevi</mark> (kalp, günahlardan arınma) olmak üzere ikiye ayrılır.</li><li>Taharet, dinen pis kabul edilen kirlerden su veya benzeri maddelerle arınmaktır.</li></ul>",
     "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-u-KXaDVYOgeUiDEerxQ7jR-10-1",
+        "question": "Peygamberimiz temizliği nasıl nitelendirmiştir?",
+        "options": [
+          "İmanın temeli",
+          "İbadetin şartı",
+          "İmanın yarısı",
+          "Güzelliğin kaynağı"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-u-KXaDVYOgeUiDEerxQ7jR-10-2",
+        "question": "Aşağıdakilerden hangisi maddi temizlik kapsamında yer alır?",
+        "options": [
+          "Günahlardan sakınma",
+          "Kalbi kötülükten arındırma",
+          "Tövbe etme",
+          "Beden ve elbise temizliği"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-u-KXaDVYOgeUiDEerxQ7jR-10-3",
+        "question": "Peygamberimizin giyim kuşam adabında temel ilkelerden biri değildir?",
+        "options": [
+          "Marka ve gösteriş",
+          "Temizlik",
+          "Sadelik",
+          "Ölçülülük"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
   },
   {
     "type": "content",
     "title": "2. Peygamberimizin Yeme İçme Adabı",
-    "content": "<ul><li>Konuya Başlarken Beslenme her insan için biyolojik bir ihtiyaçtır.</li><li>Bu bakımdan yeme içme, insanların günlük hayatlarında önemli yer tutar.</li><li>Yeme içme adabı da insanların yiyip içerken dikkat etmesi gereken tutum ve davranışları ifade eder.</li><li>İnsanlar gün içinde farklı zamanlarda aileleri, arkadaşları, tanıdıkları veya tanımadıkları diğer insanlarla aynı sofrayı paylaşır.</li><li>Aynı sofrada birlikte yemek yiyen kişilerin, yeme içme adabına özen göstermesi insan ilişkileri bakımından önemlidir.</li></ul>",
+    "content": "<ul><li>Yeme içme adabı, beslenirken dikkat edilmesi gereken <mark>sofra kurallarını</mark> ve ölçüleri ifade eder.</li><li>İslam dini, yiyeceklerin hem <mark>helal</mark> yollardan kazanılmasını hem de temiz olmasını ister.</li><li>Peygamberimiz rızkın Allah tarafından verildiğini hatırlatarak israftan kaçınmıştır.</li></ul>",
     "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "İslam dininde temizliğin maddi ve [1] olmak üzere iki boyutu bulunmaktadır.\nYemek yerken ve içerken dikkat edilen kurallara [2] adabı denir.\nPeygamberimiz giyim kuşamda aşırılıktan kaçınarak [3] olmayı tavsiye etmiştir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "manevi",
+        "hint": "Kalbin ve ruhun arınmasıyla ilgilidir."
+      },
+      {
+        "id": "2",
+        "targetWord": "sofra",
+        "hint": "Yeme içme esnasındaki görgü kuralları."
+      },
+      {
+        "id": "3",
+        "targetWord": "sade",
+        "hint": "Gösterişten uzak, mütevazı."
+      }
+    ],
+    "distractors": [
+      "israf",
+      "taharet"
+    ]
   },
   {
     "type": "content",
     "title": "3. Peygamberimizin Giyim Kuşam Adabı",
-    "content": "<ul><li>Giyinmek insanın temel ihtiyaçlarından biridir.</li><li>İnsanlar, içinde bulundukları coğrafya ve kültüre göre farklı giyim tercihlerinde bulunurlar.</li><li>Örneğin sıcak ülkelerde yaşayan insanların giyim tercihleri, soğuk ülkelerde yaşayan insanlarınkinden farklıdır.</li><li>İnsanların giyim tarzlarında farklılıklar olsa da giyinmek bütün insanlar için ortak ihtiyaçtır.</li><li>Peygamber Efendimiz tutum ve davranışlarıyla olduğu gibi giyimiyle de insanlara örnek olmuştur.</li></ul>",
+    "content": "<ul><li>Peygamberimizin giyim kuşamındaki üç temel ilke; <mark>temiz, sade ve ölçülü</mark> giyinmektir.</li><li>Hz. Muhammed <mark>sadelik imandandır</mark> buyurarak abartılı ve gösterişli giyinmeyi uygun bulmamıştır.</li><li>İmkanlar ölçüsünde temiz ve düzgün giyinmek, Allah'ın verdiği nimeti üzerimizde sergilemek güzel görülmüştür.</li></ul>",
     "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-u-KXaDVYOgeUiDEerxQ7jR-14-1",
+        "question": "Aşağıdakilerden hangisi manevi temizliğe örnek gösterilebilir?",
+        "options": [
+          "Elbise yıkamak",
+          "Dişleri fırçalamak",
+          "Hatalardan tövbe etmek",
+          "Çevreyi süpürmek"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-u-KXaDVYOgeUiDEerxQ7jR-14-2",
+        "question": "Dinen pis kabul edilen şeyleri sudan temizlemeye ne denir?",
+        "options": [
+          "Gusül",
+          "İsraf",
+          "Tevazu",
+          "Taharet"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-u-KXaDVYOgeUiDEerxQ7jR-14-3",
+        "question": "Peygamberimizin diş temizliğinde kullandığı araç nedir?",
+        "options": [
+          "Misvak",
+          "Tarak",
+          "Aynalı tarak",
+          "Sabun"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-u-KXaDVYOgeUiDEerxQ7jR-14-4",
+        "question": "Peygamberimizin giyim kuşamla ilgili sözlerinden hangisi sadeliği vurgular?",
+        "options": [
+          "Temizlik imanın yarısıdır",
+          "Sadelik imandandır",
+          "Yiyiniz, içiniz fakat israf etmeyiniz",
+          "Komşusu açken tok yatan bizden değildir"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-u-KXaDVYOgeUiDEerxQ7jR-14-5",
+        "question": "Aşağıdakilerden hangisi yeme içme adabına uygun bir davranış değildir?",
+        "options": [
+          "Yemeğe besmele ile başlamak",
+          "Helal kazançla beslenmek",
+          "Yemekte aşırıya kaçıp israf etmek",
+          "Temiz ve helal olanı yemek"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
   },
   {
     "type": "flashcard",
@@ -78,35 +283,261 @@
       },
       {
         "term": "Tevazu",
-        "definition": "Alçakgönüllülük ve gösterişsizlik olarak tanımlanan davranış şekli nedir?"
+        "definition": "Alçakgönüllülük ve gösterişsizlik olarak tanımlanan davranış şeklidir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Manevi Temizlik\"",
+        "scrambledWord": "NEMVAİ EİZİLMKT",
+        "correctAnswer": "Manevi Temizlik"
       },
       {
-        "term": "Besmele",
-        "definition": "Yemeğe başlamadan önce \"Bismillahirrahmanirrahim\" demenin adı nedir?"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tövbe\"",
+        "scrambledWord": "TÖVEB",
+        "correctAnswer": "Tövbe"
       },
       {
-        "term": "Helal",
-        "definition": "Dinen yenilmesine izin verilen yiyecek ve içeceklere ne denir?"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Taharet\"",
+        "scrambledWord": "ATTREHA",
+        "correctAnswer": "Taharet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Maddi Temizlik\"",
+        "scrambledWord": "MDİAD METKZİLİ",
+        "correctAnswer": "Maddi Temizlik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Misvak\"",
+        "scrambledWord": "AVMKSİ",
+        "correctAnswer": "Misvak"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Abdest\"",
+        "scrambledWord": "STEDBA",
+        "correctAnswer": "Abdest"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gusül\"",
+        "scrambledWord": "SLUGÜ",
+        "correctAnswer": "Gusül"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevazu\"",
+        "scrambledWord": "EUVTAZ",
+        "correctAnswer": "Tevazu"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "3. Rehberim Peygamberim - Ünite Özeti & Anahtar Kavramlar",
+    "notes": [
+      "Temizlik hem beden sağlığımız hem de ibadetlerimiz için büyük önem taşır.",
+      "Maddi temizlik dış görünüşümüzü, manevi temizlik ise iç dünyamızı güzelleştirir.",
+      "Yeme içme adabında helal kazanç, besmele ve israftan kaçınmak esastır.",
+      "Peygamberimiz giyimde temiz, sade ve ölçülü olmayı öğütlemiştir.",
+      "Mütevazı olmak, kibirden uzak durarak her konuda dengeli davranmaktır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Manevi Temizlik",
+        "definition": "Kalbi kötü düşünce ve duygulardan arındırma, günahlardan tövbe etme."
+      },
+      {
+        "concept": "Tövbe",
+        "definition": "İşlenen günahlardan pişmanlık duyup Allah'a yönelme."
+      },
+      {
+        "concept": "Taharet",
+        "definition": "Dinen pis kabul edilen şeyleri su veya temizleyici başka şeylerle temizleme."
+      },
+      {
+        "concept": "Maddi Temizlik",
+        "definition": "Beden, elbise ve çevre temizliği gibi görünen kirlerden arınma."
+      },
+      {
+        "concept": "Misvak",
+        "definition": "Peygamberimizin de kullandığı, ağız ve diş temizliği için kullanılan araç."
+      },
+      {
+        "concept": "Abdest",
+        "definition": "Namaz gibi ibadetlerden önce alınan, bedenin bazı bölgelerinin yıkanması."
+      },
+      {
+        "concept": "Gusül",
+        "definition": "Bütün bedenin yıkanması, boy abdesti."
+      },
+      {
+        "concept": "Tevazu",
+        "definition": "Alçakgönüllülük ve gösterişsizlik olarak tanımlanan davranış şeklidir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 3. Rehberim Peygamberim Anlam Haritası",
+    "tableTitle": "Ünitenin Ana Temaları ve Değerleri",
+    "description": "Ünite konularını özetleyen karşılaştırma tablosu:",
+    "categories": [
+      {
+        "name": "Temizlik Adabı",
+        "badge": "Sağlık ve İman",
+        "color": "emerald",
+        "items": [
+          "Maddi Temizlik",
+          "Manevi Temizlik",
+          "Taharet"
+        ]
+      },
+      {
+        "name": "Yeme İçme Adabı",
+        "badge": "Helal ve Ölçü",
+        "color": "amber",
+        "items": [
+          "Sofra Kuralları",
+          "Helal Kazanç",
+          "İsraftan Kaçınma"
+        ]
+      },
+      {
+        "name": "Giyim Kuşam Adabı",
+        "badge": "Mütevazılık",
+        "color": "indigo",
+        "items": [
+          "Sadelik",
+          "Temiz Kıyafet",
+          "Ölçülü Giyinme"
+        ]
       }
     ],
     "isPublished": true
   },
   {
-    "type": "activityLink",
-    "title": "🎮 Ünite Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Ünite Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Peygamberimiz her zaman temizliğe büyük önem vermiştir.",
+    "scrambledSentence": "her temizliğe vermiştir. önem Peygamberimiz büyük zaman",
     "isPublished": true
   },
   {
-    "type": "activityLink",
-    "title": "🎮 Ünite Kavram Avı Etkinliği",
-    "activityLabel": "Ünite Kavram Avı",
-    "activityType": "/oyunlar/kavram-avi/oyun",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "İslam dini helal ve temiz yemeyi emreder.",
+    "scrambledSentence": "temiz emreder. helal ve İslam dini yemeyi",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Müminler giyim kuşamda sadeliği tercih etmelidir.",
+    "scrambledSentence": "tercih giyim kuşamda etmelidir. Müminler sadeliği",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Peygamberimiz temizliği imanın yarısı olarak nitelendirmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Manevi temizlik sadece beden ve elbiselerin yıkanmasıyla ilgilidir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Hz. Muhammed giyim kuşamda kibirli ve gösterişli olmayı yasaklamıştır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Peygamberimizin giyim kuşam adabının ilkelerindendir?",
+    "options": [
+      "Çok pahalı kıyafetler seçmek",
+      "Sade giyinmek",
+      "Marka kıyafetler almak",
+      "Elbiseleri yerde sürüklemek"
+    ],
+    "correctAnswer": "Sade giyinmek",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Kalbi kötü düşüncelerden arındırmak hangi temizlik türüne girer?",
+    "options": [
+      "Maddi temizlik",
+      "Çevre temizliği",
+      "Manevi temizlik",
+      "Beden temizliği"
+    ],
+    "correctAnswer": "Manevi temizlik",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Yeme içme adabında aşağıdakilerden hangisine dikkat edilmelidir?",
+    "options": [
+      "Hızlı yemek yeme",
+      "Başkalarının hakkını gözetmeme",
+      "Gelişigüzel beslenme",
+      "Helal rızık ve israftan kaçınma"
+    ],
+    "correctAnswer": "Helal rızık ve israftan kaçınma",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Peygamberimiz temizliği imanın ___ olarak ifade etmiştir.",
+    "options": [
+      "yarısı",
+      "tamamı",
+      "şartı",
+      "özü"
+    ],
+    "correctAnswer": "yarısı",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Hz. Muhammed giyim kuşamda ___ olmayı tavsiye etmiştir.",
+    "options": [
+      "abartılı",
+      "sade",
+      "kibirli",
+      "gösterişli"
+    ],
+    "correctAnswer": "sade",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "İşlenen günahlardan pişmanlık duyup Allah'a yönelmek ___ olarak adlandırılır.",
+    "options": [
+      "taharet",
+      "gusül",
+      "tövbe",
+      "abdest"
+    ],
+    "correctAnswer": "tövbe",
     "isPublished": true
   }
 ]

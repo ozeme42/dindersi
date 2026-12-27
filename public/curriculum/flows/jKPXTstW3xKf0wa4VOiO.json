@@ -1,15 +1,69 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Ailenizden ve öğretmenlerinizden öğrendiğiniz bilgiler olmasaydı hayatınız nasıl olurdu? Allah peygamberleri niçin göndermiştir?",
+    "thoughtStarter": "Peygamberlerin rehberliğinin hayatımızdaki yerini birlikte düşünelim.",
+    "isPublished": true
+  },
+  {
     "type": "objectiveList",
     "title": "🎯 Ünite Öğrenme Hedefleri",
     "items": [
-      "Peygamberlerin kimler olduğunu açıklayabileceksiniz.",
-      "Peygamberlerin Allah (cc) tarafından insanlara gönderilme amaçlarını açıklayabileceksiniz.",
-      "Peygamberlerin temel görevlerini listeleyebileceksiniz.",
-      "Peygamberlerin insanlara rehberlik ettiği alanları örneklendirebileceksiniz.",
-      "Peygamberlerin iyi ve güzel ahlak konusunda nasıl örnek olduğunu açıklayabileceksiniz.",
-      "Peygamberlerin gönderilmesinin Allah'ın (cc) insanlara olan sevgi ve merhametinin bir göstergesi olduğunu ifade edebileceksiniz."
+      "Allah’ın elçileri olan peygamberlerin görevlerini ve önemini kavrar.",
+      "Kur’an-ı Kerim’de yer alan peygamber kıssalarının amacını ve öğütlerini fark eder.",
+      "Ülülazm peygamberlerin kimler olduğunu ve mücadelelerini öğrenir.",
+      "Kureyş suresini okur, anlamını kavrar ve verdiği temel mesajları açıklar."
     ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Peygamber",
+        "definition": ""
+      },
+      {
+        "concept": "Örnek",
+        "definition": ""
+      },
+      {
+        "concept": "Elçi",
+        "definition": ""
+      },
+      {
+        "concept": "Ahlak",
+        "definition": ""
+      },
+      {
+        "concept": "Nasihat",
+        "definition": ""
+      },
+      {
+        "concept": "Rehber",
+        "definition": ""
+      },
+      {
+        "concept": "Vahiy",
+        "definition": ""
+      },
+      {
+        "concept": "Kavim",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
     "isPublished": true
   },
   {
@@ -20,55 +74,190 @@
     "isPublished": true
   },
   {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Peygamber kıssaları ve Kureyş suresi bizlere ilahi rehberliği ve ahlaki erdemleri öğretir.",
+    "scrambledSentence": "erdemleri Peygamber ve bizlere ahlaki rehberliği suresi ve kıssaları öğretir. Kureyş ilahi",
+    "isPublished": true
+  },
+  {
     "type": "topicOutline",
     "title": "4.Peygamber Kıssaları - Konu Başlıkları",
     "description": "Bu ünitede yer alan konuların bütüncül akışı:",
     "items": [
       {
         "number": 1,
-        "title": "Allah’ın Elçileri: Peygamberler"
+        "title": "1. Allah’ın Elçileri: Peygamberler"
       },
       {
         "number": 2,
-        "title": "Kur’an-ı Kerim’den Öğütler: Peygamber Kıssaları"
+        "title": "2. Kur’an-ı Kerim’den Öğütler: Peygamber Kıssaları"
       },
       {
         "number": 3,
-        "title": "Peygamber Kıssalarında Verilen Mesajlar"
+        "title": "3. Peygamber Kıssalarında Verilen Mesajlar"
       },
       {
         "number": 4,
-        "title": "Bir Sure Öğreniyorum: Kureyş Suresi"
+        "title": "4. Bir Sure Öğreniyorum: Kureyş Suresi"
       }
     ],
     "isPublished": true
   },
   {
     "type": "content",
-    "title": "1. Allah’ın Elçileri: Peygamberler — Anahtar Kavramlar",
-    "content": "<ul><li>Örnek</li><li>Nasihat</li><li>Ahlak</li><li>Vahiy</li><li>Rehber</li><li>Peygamber</li><li>Elçi</li>"
+    "title": "1. Allah’ın Elçileri: Peygamberler",
+    "content": "<ul><li>Peygamberler, Allah'ın (cc) insanlar için seçtiği <mark>rehber öğretmenlerdir</mark>.</li><li>İnsan aklı tek başına ibadet, ahiret ve ahlak konularını tam olarak kavrayamadığı için <mark>peygamberlerin rehberliğine</mark> ihtiyaç duyar.</li><li>Peygamberlik, Allah ile insanlar arasındaki <mark>elçilik görevidir</mark>.</li></ul>",
+    "isPublished": true
   },
   {
-    "content": "<ul><li>Hz. Zekeriyya</li><li>Put</li><li>Firavun</li><li>Davet</li><li>Ümmet</li><li>Kızıldeniz</li><li>Kâbe</li><li>Mucize</li><li>Tevrat</li>",
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-u-jKPXTstW3xKf0wa4VOiO-10-1",
+        "question": "Peygamberlerin Allah'tan aldıkları emirleri insanlara bildirmesine ne denir?",
+        "options": [
+          "Kıssa",
+          "Ticaret",
+          "Vahiy",
+          "Kabile"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-u-jKPXTstW3xKf0wa4VOiO-10-2",
+        "question": "Aşağıdakilerden hangisi Ülülazm peygamberlerden biri değildir?",
+        "options": [
+          "Hz. Nuh",
+          "Hz. İbrahim",
+          "Hz. Musa",
+          "Hz. Yunus"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-u-jKPXTstW3xKf0wa4VOiO-10-3",
+        "question": "Kureyş suresi hangi ibadette sıklıkla okunur?",
+        "options": [
+          "Namaz",
+          "Hac",
+          "Oruç",
+          "Zekat"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
     "type": "content",
-    "title": "2. Kur’an-ı Kerim’den Öğütler: Peygamber Kıssaları — Anahtar Kavramlar"
+    "title": "2. Kur’an-ı Kerim’den Öğütler: Peygamber Kıssaları",
+    "content": "<ul><li>Kur’an’da yer alan kıssaların amacı insanlara <mark>öğüt vermek ve ders çıkarmalarını</mark> sağlamaktır.</li><li>Mücadeleleri ve sabırlarıyla öne çıkan beş büyük peygambere <mark>Ülülazm</mark> denir.</li><li>Ülülazm peygamberler Hz. Nuh, Hz. İbrahim, Hz. Musa, Hz. İsa ve <mark>Hz. Muhammed’dir (sav)</mark>.</li></ul>",
+    "isPublished": true
   },
   {
-    "title": "2. Kur’an-ı Kerim’den Öğütler: Peygamber Kıssaları — Anahtar Kavramlar",
-    "content": "<ul><li>Hanif</li><li>Medyen</li><li>Kıssadan Hisse</li><li>Hz. Muhammed (sav)</li><li>Hz. Nuh</li><li>Tur Dağı</li><li>Hz. Musa</li><li>Hz. Meryem</li><li>Hz. İbrahim</li>",
-    "type": "content"
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Yüce Allah'ın insanlara emir ve yasaklarını bildirmesine [1] denir.\nSabır ve mücadeleleriyle öne çıkan beş büyük peygambere [2] adı verilmiştir.\nKureyş suresinde Kâbe'nin Rabbine [3] edilmesi emredilmektedir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "vahiy",
+        "hint": "İlahi mesajların iletilmesi"
+      },
+      {
+        "id": "2",
+        "targetWord": "ülülazm",
+        "hint": "Kur'an'da övülen beş büyük peygamber"
+      },
+      {
+        "id": "3",
+        "targetWord": "kulluk",
+        "hint": "Yalnızca Allah'a ibadet etmek"
+      }
+    ],
+    "distractors": [
+      "kıssa",
+      "kabile"
+    ]
   },
   {
     "type": "content",
     "title": "3. Peygamber Kıssalarında Verilen Mesajlar",
-    "content": "<ul><li>Peygamber Kıssalarında Verilen Mesajlar Peygamber kıssalarında peygamberlerin, insanları tevhide daveti konu edilir.</li><li>Yüce Allah’ın, peygamberleri desteklemek için gönderdiği bazı mucizelere yer verilir.</li><li>Böylece insanlar doğru yola teşvik edilir.57 Kıssalarda anlatılan bütün peygamberler, gönderildikleri toplumlara Allah’ın (cc) emir ve yasaklarına uygun bir hayat yaşamalarını, başkalarının haklarına saygı göstermelerini öğütler.</li><li>Bu kıssalarda geçmişte yaşamış toplumların düştüğü hatalar hatırlatılır ve bu hataların tekrar edilmemesi gerektiğine dikkat çekilir.</li><li>Bilgi Görseli 4.7: Peygamber kıssalarında verilen mesajlar peygamberlerin iyilik ve doğrupeygamberler gibi cesaret ve luğu anlatmak için gösterdikleri çabayı örnek alabilir.</li></ul>",
+    "content": "<ul><li>Kıssalarda peygamberlerin insanları <mark>tevhide daveti</mark> ve karşılaştıkları zorluklar anlatılır.</li><li>Geçmiş toplumların düştüğü hataların tekrar edilmemesi gerektiğine <mark>dikkat çekilir</mark>.</li><li>Müslümanlar peygamberlerin güzel ahlakını kendi hayatlarında <mark>örnek almalıdır</mark>.</li></ul>",
     "isPublished": true
   },
   {
     "type": "content",
     "title": "4. Bir Sure Öğreniyorum: Kureyş Suresi",
-    "content": "<ul><li>BİR SURE ÖĞRENİYORUM: KUREYŞ SURESİ Konuya Başlarken Hz. Muhammed (sav) Kur’an-ı Kerim’de bahsedilen ülülazm peygamberlerden biridir.</li><li>Ailesi, Mekke’nin yerli halkı olan Kureyş kabilesine mensuptur.</li><li>Kur’an’daki surelerden biri, ismini Kureyş kabilesinden almaktadır.</li><li>Kureyş kabilesi Mekke’de Kâbe’nin bakımını üstlenmiş, Kâbe’yi ziyaret etmek üzere gelen ziyaretçilere yemek ve su dağıtımı gibi hizmetleri yerine getirmiştir.</li><li>Bu nedenle diğer kabileler tarafından büyük saygı görmüştür.58 Aralarında kan bağı olan insanların oluşturduğu geniş aile 1.</li></ul>",
+    "content": "<ul><li>Kureyş kabilesi Mekke'de Kâbe’nin bakımını üstlenmiş ve <mark>hizmetler yürütmüştür</mark>.</li><li>Kureyş suresinde Allah'ın kabileye verdiği <mark>nimetler ve güvenlik</mark> hatırlatılır.</li><li>Surede Kâbe'nin Rabbi olan Allah'a <mark>kulluk ve şükretmek</mark> emredilir.</li></ul>",
     "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-u-jKPXTstW3xKf0wa4VOiO-14-1",
+        "question": "Peygamberlerin temel görevi aşağıdakilerden hangisidir?",
+        "options": [
+          "Ticaret yapmak",
+          "Devlet yönetmek",
+          "Allah'ın mesajlarını insanlara ulaştırmak",
+          "Şehir kurmak"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-u-jKPXTstW3xKf0wa4VOiO-14-2",
+        "question": "Kur'an-ı Kerim'de peygamberlerin hayatından kesitler sunan hikayelere ne ad verilir?",
+        "options": [
+          "Destan",
+          "Masal",
+          "Roman",
+          "Kıssa"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-u-jKPXTstW3xKf0wa4VOiO-14-3",
+        "question": "Hz. Nuh hangi topluma gönderilen ve Kur'an'da adı çok geçen peygamberlerdendir?",
+        "options": [
+          "Tevhit inancından uzaklaşan kavmine",
+          "Sadece Mekke halkına",
+          "Yalnızca saray halkına",
+          "Denizcilere"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-u-jKPXTstW3xKf0wa4VOiO-14-4",
+        "question": "Kureyş suresi kaç ayetten oluşmaktadır?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "7"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-u-jKPXTstW3xKf0wa4VOiO-14-5",
+        "question": "Kureyş kabilesi geçimlerini ve seyahatlerini hangi mevsimlerde yapardı?",
+        "options": [
+          "Yalnız bahar",
+          "Sadece sonbahar",
+          "Kış ve yaz",
+          "Yaz ve sonbahar"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
   },
   {
     "type": "flashcard",
@@ -92,7 +281,7 @@
       },
       {
         "term": "Nasihat",
-        "definition": "İyi ve doğru olanı anlatan, yol gösteren sözlerdir"
+        "definition": "İyi ve doğru olanı anlatan, yol gösteren sözlerdir."
       },
       {
         "term": "Rehber",
@@ -105,94 +294,260 @@
       {
         "term": "Kavim",
         "definition": "Aralarında dil, kültür, gelenek birliği bulunan ve aynı soydan gelen insan topluluğunu ifade eder."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Peygamber\"",
+        "scrambledWord": "GAEYRPMBE",
+        "correctAnswer": "Peygamber"
       },
       {
-        "term": "Şirk",
-        "definition": "Allah’a ortak koşmak."
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Örnek\"",
+        "scrambledWord": "ÖNRKE",
+        "correctAnswer": "Örnek"
       },
       {
-        "term": "Mucize",
-        "definition": "Peygamberlerin, haklılıklarını ve ilahi destek gördüklerini kanıtlamak amacıyla Allah'ın izniyle gerçekleştirdikleri olağanüstü olaylardır."
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Elçi\"",
+        "scrambledWord": "EÇİL",
+        "correctAnswer": "Elçi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ahlak\"",
+        "scrambledWord": "AKLHA",
+        "correctAnswer": "Ahlak"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Nasihat\"",
+        "scrambledWord": "TİAANHS",
+        "correctAnswer": "Nasihat"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rehber\"",
+        "scrambledWord": "BREREH",
+        "correctAnswer": "Rehber"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vahiy\"",
+        "scrambledWord": "AYHVİ",
+        "correctAnswer": "Vahiy"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kavim\"",
+        "scrambledWord": "KMVAİ",
+        "correctAnswer": "Kavim"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "4.Peygamber Kıssaları - Ünite Özeti & Anahtar Kavramlar",
+    "notes": [
+      "Peygamberler Allah'ın elçileri ve insanlığın örnek öğretmenleridir.",
+      "İnsan aklı dini ve ahlaki konularda peygamber rehberliğine muhtaçtır.",
+      "Kur'an kıssaları insanlara ibret ve öğüt vermek amacıyla anlatılır.",
+      "Hz. Nuh, Hz. İbrahim, Hz. Musa, Hz. İsa ve Hz. Muhammed ülülazm peygamberlerdir.",
+      "Kureyş suresi Kâbe'nin Rabbi olan Allah'a şükretmeyi ve kulluk etmeyi emreder."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Peygamber",
+        "definition": "Allah'ın mesajlarını insanlara ulaştıran elçilerdir."
+      },
+      {
+        "concept": "Örnek",
+        "definition": "Davranışlarıyla başkalarına yol gösteren kişiye denir."
+      },
+      {
+        "concept": "Elçi",
+        "definition": "İki taraf arasında haber taşıyan kişidir."
+      },
+      {
+        "concept": "Ahlak",
+        "definition": "Dürüstlük, adalet gibi erdemleri içeren kurallar bütünüdür."
+      },
+      {
+        "concept": "Nasihat",
+        "definition": "İyi ve doğru olanı anlatan, yol gösteren sözlerdir."
+      },
+      {
+        "concept": "Rehber",
+        "definition": "İnsanlara doğru yolu gösteren, önderlik eden kişiye denir."
+      },
+      {
+        "concept": "Vahiy",
+        "definition": "Allah'ın emir ve yasaklarını elçilerine bildirmesidir."
+      },
+      {
+        "concept": "Kavim",
+        "definition": "Aralarında dil, kültür, gelenek birliği bulunan ve aynı soydan gelen insan topluluğunu ifade eder."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 4.Peygamber Kıssaları Anlam Haritası",
+    "tableTitle": "Ünitenin Ana Temaları ve Değerleri",
+    "description": "Ünite konularını özetleyen karşılaştırma tablosu:",
+    "categories": [
+      {
+        "name": "Peygamberlik Görevi",
+        "badge": "Elçilik",
+        "color": "emerald",
+        "items": [
+          "Vahiy",
+          "Tebliğ",
+          "Rehberlik"
+        ]
+      },
+      {
+        "name": "Kıssalar ve Amaçları",
+        "badge": "Öğüt",
+        "color": "amber",
+        "items": [
+          "Ülülazm",
+          "Sabır",
+          "Tevhit"
+        ]
+      },
+      {
+        "name": "Kureyş Suresi",
+        "badge": "Nimet",
+        "color": "indigo",
+        "items": [
+          "Kâbe",
+          "Güvenlik",
+          "Şükür"
+        ]
       }
     ],
     "isPublished": true
   },
   {
-    "title": "Kontrol Sorusu",
-    "type": "mcq",
-    "correctAnswer": "Allah'ın mesajlarını insanlara ulaştırmak",
-    "question": "Peygamberlerin temel görevi aşağıdakilerden hangisidir?",
-    "options": [
-      "Sadece vahiy almak",
-      "İnsanların yerine ibadet etmek",
-      "Allah'ın mesajlarını insanlara ulaştırmak",
-      "Sadece geçmiş kıssaları anlatmak"
-    ]
-  },
-  {
-    "type": "mcq",
-    "title": "Kontrol Sorusu",
-    "correctAnswer": "Peygamberler",
-    "question": "İnsan aklının tek başına yetersiz kaldığı, niçin yaratıldığı ve Allah'a karşı görev ve sorumlulukları gibi konularda rehberlik edenler kimlerdir?",
-    "options": [
-      "Sanatçılar",
-      "Peygamberler",
-      "Bilim insanları",
-      "Filozoflar"
-    ]
-  },
-  {
-    "options": [
-      "Kendi heveslerine göre yeni kurallar koymak",
-      "İnsanlara güzel ahlak konusunda örnek olmak",
-      "Allah'ın emirlerini insanlara açıklamak",
-      "İnsanları iyiliğe yönlendirip kötülükten sakındırmak"
-    ],
-    "question": "Aşağıdakilerden hangisi peygamberlerin görevlerinden biri DEĞİLDİR?",
-    "correctAnswer": "Kendi heveslerine göre yeni kurallar koymak",
-    "type": "mcq",
-    "title": "Kontrol Sorusu"
-  },
-  {
-    "options": [
-      "Varlığını ve birliğini",
-      "Kudret ve azametini",
-      "Yaratıcılığını ve ilmini",
-      "Sevgi ve merhametini"
-    ],
-    "question": "Peygamberlerin insanlara rehber olarak gönderilmesi, Allah'ın hangi özelliklerini gösterir?",
-    "correctAnswer": "Sevgi ve merhametini",
-    "title": "Kontrol Sorusu",
-    "type": "mcq"
-  },
-  {
-    "correctAnswer": "Güzel bir örnek",
-    "title": "Kontrol Sorusu",
-    "type": "mcq",
-    "options": [
-      "Bir haberci",
-      "Güzel bir örnek",
-      "Bir öğretmen",
-      "Bir yol gösterici"
-    ],
-    "question": "Ahzab Suresi 33/21. ayetine göre Allah'ın Resulü (Peygamber Efendimiz) müminler için ne ifade eder?"
-  },
-  {
-    "type": "activityLink",
-    "title": "🎮 Ünite Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Ünite Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Peygamberler Allah'ın seçkin elçileridir.",
+    "scrambledSentence": "seçkin Allah'ın Peygamberler elçileridir.",
     "isPublished": true
   },
   {
-    "type": "activityLink",
-    "title": "🎮 Ünite Kavram Avı Etkinliği",
-    "activityLabel": "Ünite Kavram Avı",
-    "activityType": "/oyunlar/kavram-avi/oyun",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Kıssalardan hayatımıza pek çok ders çıkarırız.",
+    "scrambledSentence": "hayatımıza ders çok çıkarırız. pek Kıssalardan",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Kureyş suresi Kâbe'nin Rabbine kulluğu emreder.",
+    "scrambledSentence": "Kureyş kulluğu Kâbe'nin Rabbine suresi emreder.",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Peygamberler insanlar için örnek rehberlerdir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Kur'an kıssaları sadece tarihî olayları anlatmak için vardır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Kureyş suresinde Allah'ın verdiği nimetler hatırlatılır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi peygamberlerin özelliklerinden biridir?",
+    "options": [
+      "Mal biriktirmek",
+      "Allah'ın mesajlarını ulaştırmak",
+      "Hükümdar olmak",
+      "Savaş başlatmak"
+    ],
+    "correctAnswer": "Allah'ın mesajlarını ulaştırmak",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Ülülazm peygamberlerin en belirgin ortak özelliği nedir?",
+    "options": [
+      "Çok zengin olmaları",
+      "Hükümdarlık yapmaları",
+      "Büyük sabır ve mücadele göstermeleri",
+      "Yalnız yaşanmaları"
+    ],
+    "correctAnswer": "Büyük sabır ve mücadele göstermeleri",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Kureyş suresinde hangi kabileye verilen nimetler vurgulanır?",
+    "options": [
+      "İsrailoğulları",
+      "Ad kavmi",
+      "Semud kavmi",
+      "Kureyş kabilesi"
+    ],
+    "correctAnswer": "Kureyş kabilesi",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Peygamberler Allah'ın emirlerini insanlara ___ eden elçilerdir.",
+    "options": [
+      "tebliğ",
+      "inkar",
+      "gizle",
+      "unut"
+    ],
+    "correctAnswer": "tebliğ",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Kur'an-ı Kerim'deki kıssaların temel amacı insanlara ___ vermektir.",
+    "options": [
+      "zarar",
+      "öğüt",
+      "korku",
+      "ceza"
+    ],
+    "correctAnswer": "öğüt",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Kureyş suresi Kâbe'nin Rabbine ___ edilmesini emreder.",
+    "options": [
+      "isyan",
+      "ihanet",
+      "kulluk",
+      "zulüm"
+    ],
+    "correctAnswer": "kulluk",
     "isPublished": true
   }
 ]

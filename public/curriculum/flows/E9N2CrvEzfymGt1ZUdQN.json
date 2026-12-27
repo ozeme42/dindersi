@@ -1,9 +1,543 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Kıyafetlerimizi seçerken şıklık mı, sadelik mi yoksa markalar mı kararımızda daha etkili oluyor?",
+    "thoughtStarter": "Peygamber Efendimizin giyim kuşam tarzının günümüz moda anlayışından farklarını düşünebilirsiniz.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Peygamberimizin giyim kuşamındaki temel ilkeleri kavrayabileceksiniz.",
+      "İtidal, tesettür ve sadelik kavramlarının giyimdeki karşılığını açıklayabileceksiniz.",
+      "Giyim kuşamda israf ve gösterişten kaçınmanın bireysel ve toplumsal katkılarını yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Tesettür",
+        "definition": ""
+      },
+      {
+        "concept": "Taharet",
+        "definition": ""
+      },
+      {
+        "concept": "Kibir",
+        "definition": ""
+      },
+      {
+        "concept": "İsraf",
+        "definition": ""
+      },
+      {
+        "concept": "İtidal",
+        "definition": ""
+      },
+      {
+        "concept": "Mütevazı",
+        "definition": ""
+      },
+      {
+        "concept": "Tasarruf",
+        "definition": ""
+      },
+      {
+        "concept": "Sadaka",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "topicId": "E9N2CrvEzfymGt1ZUdQN",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Sunum: Peygamberimizin Giyim Kuşam Adabı",
     "pdfUrl": "/uploads/pdfs/notebooklm/5-siyer-3-3-giyim-kusam-adabi.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Peygamberimiz giyim kuşamında temizliği, sadeliği ve ölçülü olmayı tavsiye etmiştir.",
+    "scrambledSentence": "giyim Peygamberimiz temizliği, kuşamında ve sadeliği olmayı etmiştir. ölçülü tavsiye",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3. Peygamberimizin Giyim Kuşam Adabı - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Peygamberimizin Giyim Kuşam İlkeleri"
+      },
+      {
+        "number": 2,
+        "title": "2. Mütevazılık ve Kibrin Reddi"
+      },
+      {
+        "number": 3,
+        "title": "3. İtidal, Tesettür ve Tasarruf"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Peygamberimizin Giyim Kuşam İlkeleri",
+    "content": "<ul><li>Peygamber Efendimizin giyim anlayışında <mark>temizlik</mark>, <mark>sadelik</mark> ve <mark>ölçülülük</mark> olmak üzere üç temel ilke öne çıkar.</li><li>O, 'Sadelik imandandır' buyurarak gösterişli ve abartılı kıyafetlerden kaçınmayı tavsiye etmiştir.</li><li>Bununla birlikte imkânı olduğu hâlde eski ve dağınık giyinmeyi onaylamamış, Allah'ın verdiği nimetin kulun üzerinde görünmesini istemiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-E9N2CrvEzfymGt1ZUdQN-10-1",
+        "question": "Peygamberimizin giyim kuşam adabındaki üç temel ilke nedir?",
+        "options": [
+          "Temiz, sade ve ölçülü olmak",
+          "Pahalı, markalı ve gösterişli olmak",
+          "Eski, yırtık ve dağınık olmak",
+          "Renksiz, koyu ve resmi olmak"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-E9N2CrvEzfymGt1ZUdQN-10-2",
+        "question": "Peygamberimizin 'Sadelik imandandır' sözüyle dikkat çektiği temel tutum nedir?",
+        "options": [
+          "Kibir ve gurur",
+          "Mütevazılık ve gösterişsizlik",
+          "Marka ısrarcılığı",
+          "Lüks tüketim"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-E9N2CrvEzfymGt1ZUdQN-10-3",
+        "question": "Dinen örtülmesi gereken yerlerin kapatılması anlamına gelen kavram hangisidir?",
+        "options": [
+          "Taharet",
+          "İsraf",
+          "Tesettür",
+          "Kibir"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Mütevazılık ve Kibrin Reddi",
+    "content": "<ul><li>Peygamberimiz giyimiyle kendisini toplumdan ayırmamış, insanlarla arasına mesafe koymayan <mark>mütevazı</mark> bir yaşam sürmüştür.</li><li>Elbisesini gösteriş ve üstünlük taslamak için giymeyi <mark>kibir</mark> olarak görmüş ve bunu menetmiştir.</li><li>Zengin olan Müslümanların varlıklarını üstünlük aracı yapmak yerine <mark>sadaka</mark> ve infak ile paylaşması gerekir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Peygamber Efendimiz giyiminde gösterişten uzak durarak [1] bir yaşam tercih etmiştir.\nGiyim kuşam harcamalarında aşırıya kaçmamak ve dengeli davranmak [2] ilkesiyle açıklanır.\nİhtiyaçtan fazla ürün almak ve lüks harcama yapmak ise [3] olarak değerlendirilir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "mütevazı",
+        "hint": "Gösterişsiz ve alçakgönüllü olma durumu."
+      },
+      {
+        "id": "2",
+        "targetWord": "itidal",
+        "hint": "Her konuda dengeli ve ölçülü olma."
+      },
+      {
+        "id": "3",
+        "targetWord": "israf",
+        "hint": "İhtiyaçtan fazla tüketimde bulunma."
+      }
+    ],
+    "distractors": [
+      "kibir",
+      "sadaka"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. İtidal, Tesettür ve Tasarruf",
+    "content": "<ul><li>Giyim kuşamda dengeli ve ölçülü olmak anlamına gelen <mark>itidal</mark> esastır.</li><li>Kur'an-ı Kerim'de giysi hem bir süs hem de dinen örtünmeyi ifade eden <mark>tesettür</mark> aracı olarak tanımlanmıştır.</li><li>Marka ısrarcılığı ve aşırı harcamalardan kaçınarak kaynaklarda <mark>tasarruf</mark> sağlamak ve <mark>israf</mark> yapmamak dinimizin emridir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-E9N2CrvEzfymGt1ZUdQN-14-1",
+        "question": "Hz. Peygamber'in varlıklı bir sahabiyi dağınık ve eski elbiseler içinde görünce hatırlattığı ilke nedir?",
+        "options": [
+          "Allah nimetinin eserini kulunun üzerinde görmek ister",
+          "İhtiyaçtan fazla giysi almak caizdir",
+          "Eski giyinmek kibri engeller",
+          "Giyimde sadece marka tercih edilmelidir"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-E9N2CrvEzfymGt1ZUdQN-14-2",
+        "question": "Kendisiyle konuşurken heyecanla titreyen birine 'Korkma! Ben bir kral değilim...' diyen Peygamberimizin hangi özelliği vurgulanmaktadır?",
+        "options": [
+          "Zengin olması",
+          "Mütevazı olması",
+          "Sert bir lider olması",
+          "Resmi davranması"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-E9N2CrvEzfymGt1ZUdQN-14-3",
+        "question": "Abdest alırken bile akan nehrin kenarında olunsa dahi kaçınılması gereken olumsuz davranış nedir?",
+        "options": [
+          "Tasarruf",
+          "Taharet",
+          "İsraf",
+          "İtidal"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-E9N2CrvEzfymGt1ZUdQN-14-4",
+        "question": "Kendini başkalarından üstün görmek anlamına gelen ve abartılı kıyafetlerle sergilenen olumsuz tutum nedir?",
+        "options": [
+          "Sadaka",
+          "Tesettür",
+          "Mütevazılık",
+          "Kibir"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-E9N2CrvEzfymGt1ZUdQN-14-5",
+        "question": "Alışveriş yaparken bütçeye uygun hareket etmek ve kaynakları dikkatli kullanmak hangi kavramla ifade edilir?",
+        "options": [
+          "Tasarruf",
+          "Kibir",
+          "İsraf",
+          "Taharet"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Tesettür",
+        "definition": "Dinen örtülmesi gereken yerleri kapatmaktır."
+      },
+      {
+        "term": "Taharet",
+        "definition": "İslami kaynaklarda temizlik anlamında kullanılan kavramdır."
+      },
+      {
+        "term": "Kibir",
+        "definition": "Kendini başkalarından üstün görmektir."
+      },
+      {
+        "term": "İsraf",
+        "definition": "İhtiyaçtan fazla tüketim yapmaktır."
+      },
+      {
+        "term": "İtidal",
+        "definition": "Yeme içme ve giyim kuşamda dengeli ve ölçülü olmaktır."
+      },
+      {
+        "term": "Mütevazı",
+        "definition": "Gösterişsiz ve alçakgönüllü kimsedir."
+      },
+      {
+        "term": "Tasarruf",
+        "definition": "Kaynakları bilinçli ve dikkatli kullanmaktır."
+      },
+      {
+        "term": "Sadaka",
+        "definition": "İhtiyaç sahiplerine yapılan maddi ve manevi yardıma denir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tesettür\"",
+        "scrambledWord": "TEÜRTTSE",
+        "correctAnswer": "Tesettür"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Taharet\"",
+        "scrambledWord": "HARETAT",
+        "correctAnswer": "Taharet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kibir\"",
+        "scrambledWord": "İRKBİ",
+        "correctAnswer": "Kibir"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İsraf\"",
+        "scrambledWord": "İSRFA",
+        "correctAnswer": "İsraf"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İtidal\"",
+        "scrambledWord": "İTİLAD",
+        "correctAnswer": "İtidal"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mütevazı\"",
+        "scrambledWord": "ÜAMTEVIZ",
+        "correctAnswer": "Mütevazı"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tasarruf\"",
+        "scrambledWord": "RUARTASF",
+        "correctAnswer": "Tasarruf"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sadaka\"",
+        "scrambledWord": "KAADAS",
+        "correctAnswer": "Sadaka"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "3. Peygamberimizin Giyim Kuşam Adabı - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Peygamberimiz giyiminde temizliği, sadeliği ve ölçülü olmayı tavsiye etmiştir.",
+      "Sadelik imandandır; abartılı ve gösterişli giyinmek kibir olarak görülmüştür.",
+      "İmkân sahibi olanın, eski püskü ve dağınık giyinmek yerine temiz ve düzenli olması beklenir.",
+      "Giyimde itidal esastır; israftan ve marka ısrarcılığından kaçınılmalıdır.",
+      "Giysi Kur'an'a göre hem süs hem örtünme aracıdır; tesettür dinen uygun örtünmeyi ifade eder."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Tesettür",
+        "definition": "Dinen örtülmesi gereken yerleri kapatmaktır."
+      },
+      {
+        "concept": "Taharet",
+        "definition": "İslami kaynaklarda temizlik anlamında kullanılan kavramdır."
+      },
+      {
+        "concept": "Kibir",
+        "definition": "Kendini başkalarından üstün görmektir."
+      },
+      {
+        "concept": "İsraf",
+        "definition": "İhtiyaçtan fazla tüketim yapmaktır."
+      },
+      {
+        "concept": "İtidal",
+        "definition": "Yeme içme ve giyim kuşamda dengeli ve ölçülü olmaktır."
+      },
+      {
+        "concept": "Mütevazı",
+        "definition": "Gösterişsiz ve alçakgönüllü kimsedir."
+      },
+      {
+        "concept": "Tasarruf",
+        "definition": "Kaynakları bilinçli ve dikkatli kullanmaktır."
+      },
+      {
+        "concept": "Sadaka",
+        "definition": "İhtiyaç sahiplerine yapılan maddi ve manevi yardıma denir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 3. Peygamberimizin Giyim Kuşam Adabı Anlam Haritası",
+    "tableTitle": "Giyim Kuşam Adabının Temel Boyutları",
+    "description": "Peygamberimizin giyim kuşam ilkelerini ve bunlarla ilişkili kavramları inceleyiniz.",
+    "categories": [
+      {
+        "name": "Giyim İlkeleri",
+        "badge": "Temel İlkeler",
+        "color": "emerald",
+        "items": [
+          "Temizlik",
+          "Sadelik",
+          "Ölçülülük (İtidal)"
+        ]
+      },
+      {
+        "name": "Kaçınılması Gerekenler",
+        "badge": "Olumsuz Tutumlar",
+        "color": "amber",
+        "items": [
+          "Kibir ve Gösteriş",
+          "İsraf",
+          "Marka Israrcılığı"
+        ]
+      },
+      {
+        "name": "Kazanılması Gereken Değerler",
+        "badge": "Olumlu Davranışlar",
+        "color": "indigo",
+        "items": [
+          "Mütevazılık",
+          "Tesettür",
+          "Tasarruf"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Sadelik imandandır ve kibirden uzak tutar.",
+    "scrambledSentence": "uzak ve imandandır tutar. Sadelik kibirden",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Peygamberimiz giyiminde temiz ve sade davranırdı.",
+    "scrambledSentence": "giyiminde sade Peygamberimiz davranırdı. ve temiz",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Giyimde israftan kaçınmak itidal ilkesinin gereğidir.",
+    "scrambledSentence": "Giyimde kaçınmak itidal ilkesinin gereğidir. israftan",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Peygamber Efendimiz lüks ve gösterişli giyinmeyi kibir olarak değerlendirmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "İmkân sahibi zengin bir Müslümanın dağınık ve eski püskü giyinmesi dinen tavsiye edilen bir durumdur.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Giyimde ihtiyaçtan fazlasını satın almak ve marka ısrarcısı olmak israf sayılır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Hz. Peygamber'in 'Sadelik imandandır' hadis-i şerifi giyim kuşamda hangi tutumu öğütlemektedir?",
+    "options": [
+      "Pahalı ve lüks giyinmeyi",
+      "Modayı yakından takip etmeyi",
+      "Sadece belirli renkleri giymeyi",
+      "Mütevazı ve gösterişsiz olmayı"
+    ],
+    "correctAnswer": "Mütevazı ve gösterişsiz olmayı",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Yeme içme ve giyim kuşam harcamalarında aşırıya kaçmadan dengeli ve ölçülü olmaya ne ad verilir?",
+    "options": [
+      "İtidal",
+      "Sadaka",
+      "Taharet",
+      "Kibir"
+    ],
+    "correctAnswer": "İtidal",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Kur'an-ı Kerim'e göre giysinin insan hayatındaki temel iki fonksiyonu aşağıdakilerden hangisidir?",
+    "options": [
+      "Zenginlik ve itibar",
+      "Örtünme ve süs",
+      "Kibir ve gösteriş",
+      "Marka ve moda"
+    ],
+    "correctAnswer": "Örtünme ve süs",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kadın ve erkeklerin dinen örtülmesi gereken yerlerini kapatmasına ___ denir.",
+    "options": [
+      "taharet",
+      "israf",
+      "tesettür",
+      "kibir"
+    ],
+    "correctAnswer": "tesettür",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Kendini başkalarından üstün görmek ve elbisesiyle gösteriş yapmak ___ kavramıyla açıklanır.",
+    "options": [
+      "itidal",
+      "tasarruf",
+      "sadaka",
+      "kibir"
+    ],
+    "correctAnswer": "kibir",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Kaynakların bilinçli ve dikkatli kullanılarak israfın önlenmesine ___ denir.",
+    "options": [
+      "tasarruf",
+      "tesettür",
+      "taharet",
+      "kibir"
+    ],
+    "correctAnswer": "tasarruf",
     "isPublished": true
   }
 ]

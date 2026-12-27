@@ -1,9 +1,543 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Sizce bir insanın en zor anında bile huzur bulmasını sağlayan şey nedir?",
+    "thoughtStarter": "Gelin, Peygamberimizin hayatındaki en büyük huzur kaynağını birlikte keşfedelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Peygamberimizin namaz ibadetine verdiği önemi kavrayabileceksiniz.",
+      "Namazın bireyin manevi ihtiyaçlarını nasıl karşıladığını açıklayabileceksiniz.",
+      "Namazın şükür ve Allah ile bağ kurma yönünü yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Dua",
+        "definition": ""
+      },
+      {
+        "concept": "Salat",
+        "definition": ""
+      },
+      {
+        "concept": "Namaz",
+        "definition": ""
+      },
+      {
+        "concept": "Cennet",
+        "definition": ""
+      },
+      {
+        "concept": "Şükür",
+        "definition": ""
+      },
+      {
+        "concept": "Bilal",
+        "definition": ""
+      },
+      {
+        "concept": "İbadet",
+        "definition": ""
+      },
+      {
+        "concept": "Gözümün Nuru",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Sunum: Peygamberimizin Hayatında Namaz",
     "pdfUrl": "/uploads/pdfs/notebooklm/6-siyer-3-2-hayatinda-namaz.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Namaz, Peygamber Efendimizin hayatındaki en büyük huzur ve şükür kaynağıdır.",
+    "scrambledSentence": "Namaz, Efendimizin huzur en Peygamber kaynağıdır. ve büyük şükür hayatındaki",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. Peygamberimizin Hayatında Namaz - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Namaz: Cennetin Anahtarı"
+      },
+      {
+        "number": 2,
+        "title": "Manevi Bir İhtiyaç Olarak Namaz"
+      },
+      {
+        "number": 3,
+        "title": "Namaz ve Şükür İlişkisi"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Namaz: Cennetin Anahtarı",
+    "content": "<ul><li>Peygamberimiz namazı <mark>cennetin anahtarı</mark> olarak tanımlamıştır.</li><li>Zor ve sıkıntılı anlarda namaz vaktini bir sığınak gibi beklemiştir.</li><li>Hz. Bilal'e 'Bizi rahatlat' diyerek namazın huzur verici yönünü vurgulamıştır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-avEzguf40OWvPgXJgHcz-10-1",
+        "question": "Peygamberimiz namazı ne olarak tanımlamıştır?",
+        "options": [
+          "Dünyanın yükü",
+          "Zorunlu bir görev",
+          "Sadece bir alışkanlık",
+          "Cennetin anahtarı"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-avEzguf40OWvPgXJgHcz-10-2",
+        "question": "Peygamberimiz namaz vaktinde Hz. Bilal'e ne demiştir?",
+        "options": [
+          "Bizi rahatlat",
+          "Hemen git",
+          "Vakit geçti",
+          "Yoruldum"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-avEzguf40OWvPgXJgHcz-10-3",
+        "question": "Kur'an'da namaz için kullanılan terim nedir?",
+        "options": [
+          "Zikir",
+          "Salat",
+          "Tesbih",
+          "Hamd"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Manevi Bir İhtiyaç Olarak Namaz",
+    "content": "<ul><li>Namaz, ruhun şifası ve <mark>manevi ihtiyaçların</mark> en önemli karşılayıcısıdır.</li><li>Kur'an-ı Kerim'de namaz için 'salat' terimi kullanılmaktadır.</li><li>Peygamberimiz namazı 'gözümün nuru' olarak nitelendirmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Namaz, insanın Rabb'i ile kurduğu özel bir [1] şeklidir.\nPeygamberimiz, namazı hayatının en zor anlarında bile [2] görmemiştir.\nVaktinde kılınan namaz, Allah katındaki en güzel [3] kabul edilir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "bağ",
+        "hint": "İletişim kurmak anlamında kullanılır."
+      },
+      {
+        "id": "2",
+        "targetWord": "yük",
+        "hint": "Zorluk veya ağırlık anlamında."
+      },
+      {
+        "id": "3",
+        "targetWord": "amel",
+        "hint": "İyi iş veya eylem."
+      }
+    ],
+    "distractors": [
+      "nimet",
+      "şükür"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Namaz ve Şükür İlişkisi",
+    "content": "<ul><li>Namaz, Allah'ın verdiği nimetlere karşı yapılabilecek <mark>en büyük şükürdür</mark>.</li><li>Vaktinde kılınan namaz, Allah katındaki en güzel amellerdendir.</li><li>Beş vakit namaz, günahların silinmesine vesile olan bir temizlik gibidir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-avEzguf40OWvPgXJgHcz-14-1",
+        "question": "Namaz kılan kişi kime sığınır?",
+        "options": [
+          "İnsanlara",
+          "Doğaya",
+          "Kendine",
+          "Allah'a"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-avEzguf40OWvPgXJgHcz-14-2",
+        "question": "Peygamberimiz savaşta bile neyi ihmal etmemiştir?",
+        "options": [
+          "Namazı",
+          "Uyumayı",
+          "Yemeği",
+          "Eğlenmeyi"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-avEzguf40OWvPgXJgHcz-14-3",
+        "question": "Namaz neyin anahtarıdır?",
+        "options": [
+          "Dünyanın",
+          "Cennetin",
+          "Zenginliğin",
+          "Başarının"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-avEzguf40OWvPgXJgHcz-14-4",
+        "question": "Namaz kılmak neyin göstergesidir?",
+        "options": [
+          "Kibrin",
+          "Öfkenin",
+          "Şükrün",
+          "Korkunun"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-avEzguf40OWvPgXJgHcz-14-5",
+        "question": "Peygamberimizin müezzini kimdir?",
+        "options": [
+          "Hz. Ali",
+          "Hz. Ömer",
+          "Hz. Osman",
+          "Hz. Bilal"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Dua",
+        "definition": "İnsanın Rabb'iyle konuştuğu, sığınma şeklidir."
+      },
+      {
+        "term": "Salat",
+        "definition": "Kur'an-ı Kerim'de ibadet için kullanılan terimdir."
+      },
+      {
+        "term": "Namaz",
+        "definition": "İnsanı Allah'a ulaştıran, cennetin anahtarı sayılan ibadettir."
+      },
+      {
+        "term": "Cennet",
+        "definition": "Salih kulların gideceği ebedi bir yurttur."
+      },
+      {
+        "term": "Şükür",
+        "definition": "Allah'ın nimetlerine karşı minnettarlığı ifade etmektir."
+      },
+      {
+        "term": "Bilal",
+        "definition": "Peygamberimizin müezzinliğini yapan sahabedir."
+      },
+      {
+        "term": "İbadet",
+        "definition": "Allah'a kulluk etme ve boyun eğme eylemidir."
+      },
+      {
+        "term": "Gözümün Nuru",
+        "definition": "Peygamberimizin namazı tanımlarken kullandığı özel ifade."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dua\"",
+        "scrambledWord": "UAD",
+        "correctAnswer": "Dua"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Salat\"",
+        "scrambledWord": "LTASA",
+        "correctAnswer": "Salat"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Namaz\"",
+        "scrambledWord": "MZNAA",
+        "correctAnswer": "Namaz"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cennet\"",
+        "scrambledWord": "CNNEET",
+        "correctAnswer": "Cennet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şükür\"",
+        "scrambledWord": "ŞKÜRÜ",
+        "correctAnswer": "Şükür"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Bilal\"",
+        "scrambledWord": "İLLBA",
+        "correctAnswer": "Bilal"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İbadet\"",
+        "scrambledWord": "BEDİTA",
+        "correctAnswer": "İbadet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gözümün Nuru\"",
+        "scrambledWord": "ÖÜZÜMGN URUN",
+        "correctAnswer": "Gözümün Nuru"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Peygamberimizin Hayatında Namaz - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Namaz, cennetin anahtarı ve dinin direğidir.",
+      "Peygamberimiz namazı çok sever ve onda huzur bulurdu.",
+      "Namaz, ruh sağlığını koruyan en önemli ibadettir.",
+      "Namaz, Allah'ın nimetlerine karşı en büyük şükürdür.",
+      "Vaktinde kılınan namaz, en güzel amellerdendir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Dua",
+        "definition": "İnsanın Rabb'iyle konuştuğu, sığınma şeklidir."
+      },
+      {
+        "concept": "Salat",
+        "definition": "Kur'an-ı Kerim'de ibadet için kullanılan terimdir."
+      },
+      {
+        "concept": "Namaz",
+        "definition": "İnsanı Allah'a ulaştıran, cennetin anahtarı sayılan ibadettir."
+      },
+      {
+        "concept": "Cennet",
+        "definition": "Salih kulların gideceği ebedi bir yurttur."
+      },
+      {
+        "concept": "Şükür",
+        "definition": "Allah'ın nimetlerine karşı minnettarlığı ifade etmektir."
+      },
+      {
+        "concept": "Bilal",
+        "definition": "Peygamberimizin müezzinliğini yapan sahabedir."
+      },
+      {
+        "concept": "İbadet",
+        "definition": "Allah'a kulluk etme ve boyun eğme eylemidir."
+      },
+      {
+        "concept": "Gözümün Nuru",
+        "definition": "Peygamberimizin namazı tanımlarken kullandığı özel ifade."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 2. Peygamberimizin Hayatında Namaz Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Namazın hayatımızdaki yerini gösteren temel kavramlar:",
+    "categories": [
+      {
+        "name": "İbadet",
+        "badge": "Temel",
+        "color": "emerald",
+        "items": [
+          "Salat",
+          "Namaz",
+          "Dua"
+        ]
+      },
+      {
+        "name": "Peygamber",
+        "badge": "Örnek",
+        "color": "amber",
+        "items": [
+          "Hz. Bilal",
+          "Huzur",
+          "Savaşta namaz"
+        ]
+      },
+      {
+        "name": "Sonuç",
+        "badge": "Hedef",
+        "color": "indigo",
+        "items": [
+          "Cennet",
+          "Şükür",
+          "Günahlardan arınma"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Namaz dinin direği olarak kabul edilir.",
+    "scrambledSentence": "dinin edilir. olarak direği Namaz kabul",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Peygamberimiz namazı gözünün nuru görmüştür.",
+    "scrambledSentence": "namazı Peygamberimiz nuru görmüştür. gözünün",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Namaz kılmak ruhumuzu huzura kavuşturur.",
+    "scrambledSentence": "kavuşturur. huzura Namaz kılmak ruhumuzu",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Namaz sadece zor zamanlarda kılınan bir ibadettir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Peygamberimiz savaş anında bile namazını kılmıştır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Namaz, kulun Allah ile özel bir bağıdır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Namazı 'gözümün nuru' olarak tanımlayan kimdir?",
+    "options": [
+      "Hz. Bilal",
+      "Hz. Huzeyfe",
+      "Peygamberimiz",
+      "Abdullah bin Mesud"
+    ],
+    "correctAnswer": "Peygamberimiz",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Namazın dinimizdeki yeri nedir?",
+    "options": [
+      "Sadece bir süstür",
+      "İsteğe bağlıdır",
+      "Zorunlu değildir",
+      "Dinin direğidir"
+    ],
+    "correctAnswer": "Dinin direğidir",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Namaz kılmak neyin ifadesidir?",
+    "options": [
+      "Şükrün",
+      "İsyanın",
+      "Korkunun",
+      "Kıskançlığın"
+    ],
+    "correctAnswer": "Şükrün",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Namaz, cennetin ___ olarak adlandırılır.",
+    "options": [
+      "kapısı",
+      "anahtarı",
+      "yolu",
+      "ışığı"
+    ],
+    "correctAnswer": "anahtarı",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Hz. Bilal, Peygamberimizin ___ görevini yapmıştır.",
+    "options": [
+      "imamlık",
+      "yazmanlık",
+      "müezzinlik",
+      "komutanlık"
+    ],
+    "correctAnswer": "müezzinlik",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Namaz, insanın ___ ihtiyaçlarını karşılar.",
+    "options": [
+      "maddi",
+      "sosyal",
+      "fiziksel",
+      "manevi"
+    ],
+    "correctAnswer": "manevi",
     "isPublished": true
   }
 ]

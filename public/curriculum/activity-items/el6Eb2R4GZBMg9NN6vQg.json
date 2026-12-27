@@ -1,0 +1,274 @@
+[
+  {
+    "id": "tdb6_el6Eb2R4GZBMg9NN6vQg_c_1",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "el6Eb2R4GZBMg9NN6vQg",
+    "type": "concept",
+    "content": {
+      "text": "Esmâ-i Hüsnâ"
+    },
+    "createdAt": "2026-12-27T11:56:05.747Z"
+  },
+  {
+    "id": "tdb6_el6Eb2R4GZBMg9NN6vQg_d_1",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "el6Eb2R4GZBMg9NN6vQg",
+    "type": "definition",
+    "content": {
+      "term": "Esmâ-i Hüsnâ",
+      "definition": "Yüce Allah'ın Kur'an ve hadislerde geçen en güzel isimleridir."
+    },
+    "createdAt": "2026-12-27T11:56:05.747Z"
+  },
+  {
+    "id": "tdb6_el6Eb2R4GZBMg9NN6vQg_c_2",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "el6Eb2R4GZBMg9NN6vQg",
+    "type": "concept",
+    "content": {
+      "text": "El-Hafîz"
+    },
+    "createdAt": "2026-12-27T11:56:05.747Z"
+  },
+  {
+    "id": "tdb6_el6Eb2R4GZBMg9NN6vQg_d_2",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "el6Eb2R4GZBMg9NN6vQg",
+    "type": "definition",
+    "content": {
+      "term": "El-Hafîz",
+      "definition": "Varlıkları koruyup gözeten ve kâinattaki düzeni muhafaza eden Allah'tır."
+    },
+    "createdAt": "2026-12-27T11:56:05.747Z"
+  },
+  {
+    "id": "tdb6_el6Eb2R4GZBMg9NN6vQg_c_3",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "el6Eb2R4GZBMg9NN6vQg",
+    "type": "concept",
+    "content": {
+      "text": "El-Vedûd"
+    },
+    "createdAt": "2026-12-27T11:56:05.747Z"
+  },
+  {
+    "id": "tdb6_el6Eb2R4GZBMg9NN6vQg_d_3",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "el6Eb2R4GZBMg9NN6vQg",
+    "type": "definition",
+    "content": {
+      "term": "El-Vedûd",
+      "definition": "Kullarını çok seven, sevilmeye en layık olan ve kalplere sevgi yerleştirendir."
+    },
+    "createdAt": "2026-12-27T11:56:05.747Z"
+  },
+  {
+    "id": "tdb6_el6Eb2R4GZBMg9NN6vQg_c_4",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "el6Eb2R4GZBMg9NN6vQg",
+    "type": "concept",
+    "content": {
+      "text": "El-Kerîm"
+    },
+    "createdAt": "2026-12-27T11:56:05.747Z"
+  },
+  {
+    "id": "tdb6_el6Eb2R4GZBMg9NN6vQg_d_4",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "el6Eb2R4GZBMg9NN6vQg",
+    "type": "definition",
+    "content": {
+      "term": "El-Kerîm",
+      "definition": "Lütuf ve ihsanı sınırsız olan, karşılıksız cömertçe ikram eden Allah'tır."
+    },
+    "createdAt": "2026-12-27T11:56:05.747Z"
+  },
+  {
+    "id": "tdb6_el6Eb2R4GZBMg9NN6vQg_c_5",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "el6Eb2R4GZBMg9NN6vQg",
+    "type": "concept",
+    "content": {
+      "text": "İtidal"
+    },
+    "createdAt": "2026-12-27T11:56:05.747Z"
+  },
+  {
+    "id": "tdb6_el6Eb2R4GZBMg9NN6vQg_d_5",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "el6Eb2R4GZBMg9NN6vQg",
+    "type": "definition",
+    "content": {
+      "term": "İtidal",
+      "definition": "Hayatın her alanında aşırılıktan uzak durarak dengeli bir tutum sergilemektir."
+    },
+    "createdAt": "2026-12-27T11:56:05.747Z"
+  },
+  {
+    "id": "tdb6_el6Eb2R4GZBMg9NN6vQg_c_6",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "el6Eb2R4GZBMg9NN6vQg",
+    "type": "concept",
+    "content": {
+      "text": "Emanet"
+    },
+    "createdAt": "2026-12-27T11:56:05.747Z"
+  },
+  {
+    "id": "tdb6_el6Eb2R4GZBMg9NN6vQg_d_6",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "el6Eb2R4GZBMg9NN6vQg",
+    "type": "definition",
+    "content": {
+      "term": "Emanet",
+      "definition": "Korunması için sahibine eksiksiz iade edilmek üzere teslim edilen değerdir."
+    },
+    "createdAt": "2026-12-27T11:56:05.747Z"
+  },
+  {
+    "id": "tdb6_el6Eb2R4GZBMg9NN6vQg_c_7",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "el6Eb2R4GZBMg9NN6vQg",
+    "type": "concept",
+    "content": {
+      "text": "İnfak"
+    },
+    "createdAt": "2026-12-27T11:56:05.747Z"
+  },
+  {
+    "id": "tdb6_el6Eb2R4GZBMg9NN6vQg_d_7",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "el6Eb2R4GZBMg9NN6vQg",
+    "type": "definition",
+    "content": {
+      "term": "İnfak",
+      "definition": "Allah'ın rızası için maldan ihtiyaç sahiplerine karşılıksız harcamada bulunmaktır."
+    },
+    "createdAt": "2026-12-27T11:56:05.747Z"
+  },
+  {
+    "id": "tdb6_el6Eb2R4GZBMg9NN6vQg_c_8",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "el6Eb2R4GZBMg9NN6vQg",
+    "type": "concept",
+    "content": {
+      "text": "Muhafaza"
+    },
+    "createdAt": "2026-12-27T11:56:05.747Z"
+  },
+  {
+    "id": "tdb6_el6Eb2R4GZBMg9NN6vQg_d_8",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "el6Eb2R4GZBMg9NN6vQg",
+    "type": "definition",
+    "content": {
+      "term": "Muhafaza",
+      "definition": "Bir şeyi zarardan, israftan veya kaybolmaktan koruma gayretidir."
+    },
+    "createdAt": "2026-12-27T11:56:05.747Z"
+  },
+  {
+    "id": "tdb6_el6Eb2R4GZBMg9NN6vQg_s_1",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "el6Eb2R4GZBMg9NN6vQg",
+    "type": "sentence",
+    "content": {
+      "text": "Hafiz ismi Allah'ın bütün varlıkları koruyup gözetmesi anlamına gelir."
+    },
+    "createdAt": "2026-12-27T11:56:05.747Z"
+  },
+  {
+    "id": "tdb6_el6Eb2R4GZBMg9NN6vQg_s_2",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "el6Eb2R4GZBMg9NN6vQg",
+    "type": "sentence",
+    "content": {
+      "text": "El-Vedud ismi Allah'ın kullarını çok sevdiğini bizlere bildirir."
+    },
+    "createdAt": "2026-12-27T11:56:05.747Z"
+  },
+  {
+    "id": "tdb6_el6Eb2R4GZBMg9NN6vQg_s_3",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "el6Eb2R4GZBMg9NN6vQg",
+    "type": "sentence",
+    "content": {
+      "text": "Kerim olan Allah cömertliğiyle kullarına sonsuz nimetler ikram eder."
+    },
+    "createdAt": "2026-12-27T11:56:05.747Z"
+  },
+  {
+    "id": "tdb6_el6Eb2R4GZBMg9NN6vQg_s_4",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "el6Eb2R4GZBMg9NN6vQg",
+    "type": "sentence",
+    "content": {
+      "text": "Kâinattaki kusursuz düzen Allah'ın koruma ve gözetmesiyle devam eder."
+    },
+    "createdAt": "2026-12-27T11:56:05.747Z"
+  },
+  {
+    "id": "tdb6_el6Eb2R4GZBMg9NN6vQg_s_5",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "el6Eb2R4GZBMg9NN6vQg",
+    "type": "sentence",
+    "content": {
+      "text": "Allah'ın güzel isimlerini öğrenmek O'nu daha iyi tanımamızı sağlar."
+    },
+    "createdAt": "2026-12-27T11:56:05.747Z"
+  },
+  {
+    "id": "tdb6_el6Eb2R4GZBMg9NN6vQg_s_6",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "el6Eb2R4GZBMg9NN6vQg",
+    "type": "sentence",
+    "content": {
+      "text": "Yağmur damlaları Allah'ın cömertliğinin ve ikramının en güzel örneklerindendir."
+    },
+    "createdAt": "2026-12-27T11:56:05.747Z"
+  },
+  {
+    "id": "tdb6_el6Eb2R4GZBMg9NN6vQg_s_7",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "el6Eb2R4GZBMg9NN6vQg",
+    "type": "sentence",
+    "content": {
+      "text": "Anne kuşun yavrularına duyduğu şefkat Vedud ismini hatırlatır."
+    },
+    "createdAt": "2026-12-27T11:56:05.747Z"
+  },
+  {
+    "id": "tdb6_el6Eb2R4GZBMg9NN6vQg_s_8",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "el6Eb2R4GZBMg9NN6vQg",
+    "type": "sentence",
+    "content": {
+      "text": "Elma çekirdeğindeki gizli plan Allah'ın Hafiz ismini gösterir."
+    },
+    "createdAt": "2026-12-27T11:56:05.747Z"
+  }
+]

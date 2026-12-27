@@ -1,9 +1,543 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Sürekli başkalarının hayatına bakıp kendi sahip olduklarınızdan mutsuz olduğunuz bir an oldu mu?",
+    "thoughtStarter": "Mutluluğun anahtarının sahip olduklarımızı takdir etmek olduğunu hiç düşündünüz mü?",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Peygamberimizin hayatındaki şükür örneklerini kavrayabileceksiniz.",
+      "Hamt ve şükür kavramlarının anlamlarını açıklayabileceksiniz.",
+      "Günlük hayatta şükretmenin insan psikolojisi üzerindeki etkisini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Zikir",
+        "definition": ""
+      },
+      {
+        "concept": "Hamd",
+        "definition": ""
+      },
+      {
+        "concept": "İbadet",
+        "definition": ""
+      },
+      {
+        "concept": "Minnettarlık",
+        "definition": ""
+      },
+      {
+        "concept": "Şükür",
+        "definition": ""
+      },
+      {
+        "concept": "Namaz",
+        "definition": ""
+      },
+      {
+        "concept": "Şükür secdesi",
+        "definition": ""
+      },
+      {
+        "concept": "Fıtri",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Sunum: Peygamberimizin Hayatında Şükür",
     "pdfUrl": "/uploads/pdfs/notebooklm/6-siyer-3-3-hayatinda-sukur.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Şükretmek, insanı daha mutlu, huzurlu ve olumlu bir bakış açısına sahip yapar.",
+    "scrambledSentence": "olumlu daha bakış yapar. huzurlu sahip Şükretmek, ve mutlu, insanı bir açısına",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3. Peygamberimizin Hayatında Şükür - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Kendini Kıyaslamaktan Şükretmeye"
+      },
+      {
+        "number": 2,
+        "title": "Hz. Peygamber'in Şükür Anlayışı"
+      },
+      {
+        "number": 3,
+        "title": "Şükrün İfade Edilmesi"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Kendini Kıyaslamaktan Şükretmeye",
+    "content": "<ul><li>Allah her insanı özel yaratmıştır, bu yüzden kendimizi başkalarıyla <mark>kıyaslamamalıyız</mark>.</li><li>Eksiklerimize odaklanmak yerine sahip olduğumuz nimetlerin farkına varmalıyız.</li><li>Şükür, hayata olumlu bakmamızı sağlar ve öz güvenimizi artırır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-olwWE2RkQXNg6J31Lnjh-10-1",
+        "question": "Hamt kavramının en doğru tanımı nedir?",
+        "options": [
+          "Sadece insanlara teşekkürdür",
+          "Allah'a yönelen övgüdür",
+          "Sadece namaz kılmaktır",
+          "Bir şeyi hatırlamaktır"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-olwWE2RkQXNg6J31Lnjh-10-2",
+        "question": "Hz. Peygamber zorluklar karşısında ne yapmıştır?",
+        "options": [
+          "Şikâyet etmiştir",
+          "İnsanları suçlamıştır",
+          "Sabredip hamdetmiştir",
+          "Umutsuzluğa düşmüştür"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-olwWE2RkQXNg6J31Lnjh-10-3",
+        "question": "Şükür secdesi ne zaman yapılır?",
+        "options": [
+          "Sadece namazın sonunda",
+          "Günah işleyince",
+          "Sadece sabahları",
+          "Bir nimete teşekkür için"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Hz. Peygamber'in Şükür Anlayışı",
+    "content": "<ul><li>Peygamberimiz (sav) zorluk anlarında bile şikâyet etmemiş, <mark>sabrederek</mark> hamdetmiştir.</li><li>O, hayatındaki olumsuzluklara değil, Allah'ın verdiği güzelliklere odaklanmıştır.</li><li>\"İnsanlara teşekkür etmeyen, Allah'a şükredemez\" hadisi şükrün önemini vurgular.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Allah'a karşı yapılan övgüye [1] denir.\nGörülen iyiliğe hoşnutluk göstermeye [2] denir.\nŞükür secdesi yapmak bir [3] ifadesidir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "hamd",
+        "hint": "Övgü türü"
+      },
+      {
+        "id": "2",
+        "targetWord": "şükür",
+        "hint": "İyiliğin kıymetini bilme"
+      },
+      {
+        "id": "3",
+        "targetWord": "teşekkür",
+        "hint": "Minnettarlık gösterme"
+      }
+    ],
+    "distractors": [
+      "zikir",
+      "ibadet"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Şükrün İfade Edilmesi",
+    "content": "<ul><li>Hz. Peygamber, \"Elhamdülillah\" diyerek Allah'a olan <mark>minnettarlığını</mark> dile getirmiştir.</li><li>Namaz kılmak ve şükür secdesi yapmak, şükrün en güzel davranışsal ifadeleridir.</li><li>Şükretmek, Allah'ın nimetlerini artırmasına vesile olan bir ibadettir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-olwWE2RkQXNg6J31Lnjh-14-1",
+        "question": "Hangisi şükür ifadesidir?",
+        "options": [
+          "Şikâyet etmek",
+          "Elhamdülillah demek",
+          "Kıyas yapmak",
+          "Nankörlük etmek"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-olwWE2RkQXNg6J31Lnjh-14-2",
+        "question": "Hadise göre şükür kime karşı da olmalıdır?",
+        "options": [
+          "Sadece kendine",
+          "Sadece eşyalara",
+          "İnsanlara",
+          "Sadece düşmanlara"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-olwWE2RkQXNg6J31Lnjh-14-3",
+        "question": "Hz. Peygamber neden çok namaz kılardı?",
+        "options": [
+          "Yorulmak için",
+          "Zorunlu olduğu için",
+          "Vakit geçirmek için",
+          "Şükreden kul olmak için"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-olwWE2RkQXNg6J31Lnjh-14-4",
+        "question": "Şükür secdesinde ne okunur?",
+        "options": [
+          "Tesbihat",
+          "Fatiha",
+          "Sadece dua",
+          "Sadece tekbir"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-olwWE2RkQXNg6J31Lnjh-14-5",
+        "question": "Şükretmek insana ne kazandırır?",
+        "options": [
+          "Kibir",
+          "Huzur ve mutluluk",
+          "Kıskançlık",
+          "Üzüntü"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Zikir",
+        "definition": "Bir şeyi anmak ve hatırlamak demektir."
+      },
+      {
+        "term": "Hamd",
+        "definition": "Sevgi ve tazimle Allah'a yönelen tüm övgü türleridir."
+      },
+      {
+        "term": "İbadet",
+        "definition": "Allah'a kulluk amacıyla yapılan davranışlardır."
+      },
+      {
+        "term": "Minnettarlık",
+        "definition": "Başkasından görülen iyiliğe karşı kendini borçlu hissetme duygusudur."
+      },
+      {
+        "term": "Şükür",
+        "definition": "Bir iyiliğe karşı söz ve davranışla hoşnutluk göstermektir."
+      },
+      {
+        "term": "Namaz",
+        "definition": "Müslümanların belirli vakitlerde Allah'a yönelerek yaptığı ibadettir."
+      },
+      {
+        "term": "Şükür secdesi",
+        "definition": "Bir nimete teşekkür etmek için yapılan özel bir secdedir."
+      },
+      {
+        "term": "Fıtri",
+        "definition": "İnsanın doğasına uygun, yaratılıştan gelen özellik."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Zikir\"",
+        "scrambledWord": "ZRKİİ",
+        "correctAnswer": "Zikir"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hamd\"",
+        "scrambledWord": "MAHD",
+        "correctAnswer": "Hamd"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İbadet\"",
+        "scrambledWord": "BEDTİA",
+        "correctAnswer": "İbadet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Minnettarlık\"",
+        "scrambledWord": "TAMKNRETINLİ",
+        "correctAnswer": "Minnettarlık"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şükür\"",
+        "scrambledWord": "ŞKRÜÜ",
+        "correctAnswer": "Şükür"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Namaz\"",
+        "scrambledWord": "AZNMA",
+        "correctAnswer": "Namaz"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şükür secdesi\"",
+        "scrambledWord": "ŞÜKRÜ ESDEİSC",
+        "correctAnswer": "Şükür secdesi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Fıtri\"",
+        "scrambledWord": "IİTFR",
+        "correctAnswer": "Fıtri"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "3. Peygamberimizin Hayatında Şükür - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Hamt, bütün övgülerin Allah'a ait olmasıdır.",
+      "Şükür, nimeti fark edip kıymetini bilmektir.",
+      "Peygamberimiz zorluklara sabredip hamdetmiştir.",
+      "Şükür sadece sözle değil, davranışla da olur.",
+      "Allah şükredenlerin nimetlerini artırır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Zikir",
+        "definition": "Bir şeyi anmak ve hatırlamak demektir."
+      },
+      {
+        "concept": "Hamd",
+        "definition": "Sevgi ve tazimle Allah'a yönelen tüm övgü türleridir."
+      },
+      {
+        "concept": "İbadet",
+        "definition": "Allah'a kulluk amacıyla yapılan davranışlardır."
+      },
+      {
+        "concept": "Minnettarlık",
+        "definition": "Başkasından görülen iyiliğe karşı kendini borçlu hissetme duygusudur."
+      },
+      {
+        "concept": "Şükür",
+        "definition": "Bir iyiliğe karşı söz ve davranışla hoşnutluk göstermektir."
+      },
+      {
+        "concept": "Namaz",
+        "definition": "Müslümanların belirli vakitlerde Allah'a yönelerek yaptığı ibadettir."
+      },
+      {
+        "concept": "Şükür secdesi",
+        "definition": "Bir nimete teşekkür etmek için yapılan özel bir secdedir."
+      },
+      {
+        "concept": "Fıtri",
+        "definition": "İnsanın doğasına uygun, yaratılıştan gelen özellik."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 3. Peygamberimizin Hayatında Şükür Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Şükrün hayatımızdaki uygulama alanları:",
+    "categories": [
+      {
+        "name": "Sözlü İfade",
+        "badge": "Söz",
+        "color": "emerald",
+        "items": [
+          "Elhamdülillah",
+          "Dua etmek",
+          "Hamdetmek"
+        ]
+      },
+      {
+        "name": "Davranışsal",
+        "badge": "Eylem",
+        "color": "amber",
+        "items": [
+          "Namaz kılmak",
+          "Şükür secdesi",
+          "Hediyeleşmek"
+        ]
+      },
+      {
+        "name": "Duygusal",
+        "badge": "His",
+        "color": "indigo",
+        "items": [
+          "Minnettarlık",
+          "Huzur",
+          "Olumlu bakış"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Şükretmek insanı daha mutlu eder.",
+    "scrambledSentence": "Şükretmek daha eder. insanı mutlu",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Peygamberimiz her zaman Allah'a hamdetti.",
+    "scrambledSentence": "her hamdetti. zaman Peygamberimiz Allah'a",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Nimetlerin kıymetini bilmek şükürdür.",
+    "scrambledSentence": "kıymetini bilmek şükürdür. Nimetlerin",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Şükretmek sadece sözle ifade edilen bir durumdur.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Hz. Peygamber zorluklarda bile şükretmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "İnsanları kıyaslamak mutluluk getirir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Hangisi şükür çeşitlerinden biri değildir?",
+    "options": [
+      "Şikâyet etmek",
+      "Namaz kılmak",
+      "Şükür secdesi",
+      "Elhamdülillah demek"
+    ],
+    "correctAnswer": "Şikâyet etmek",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Hamt ne demektir?",
+    "options": [
+      "Sadece namaz",
+      "Allah'a yönelen övgü",
+      "İnsanları sevmek",
+      "Zikir çekmek"
+    ],
+    "correctAnswer": "Allah'a yönelen övgü",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Peygamberimizin şükür secdesi yapmasının sebebi nedir?",
+    "options": [
+      "Günah işlemek",
+      "Korkmak",
+      "Mutluluğunu ifade etmek",
+      "Yorulmak"
+    ],
+    "correctAnswer": "Mutluluğunu ifade etmek",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "İnsanlara teşekkür etmeyen, Allah'a ___ edemez.",
+    "options": [
+      "hamd",
+      "zikir",
+      "ibadet",
+      "şükür"
+    ],
+    "correctAnswer": "şükür",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Hz. Peygamber, şükreden bir kul olmak için ___ kılmıştır.",
+    "options": [
+      "namaz",
+      "dua",
+      "zikir",
+      "secde"
+    ],
+    "correctAnswer": "namaz",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Şükür secdesi, bir nimete karşı yapılan özel bir ___ türüdür.",
+    "options": [
+      "namaz",
+      "secde",
+      "dua",
+      "zikir"
+    ],
+    "correctAnswer": "secde",
     "isPublished": true
   }
 ]

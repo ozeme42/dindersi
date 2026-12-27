@@ -1,16 +1,77 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Hayatta yürümeyi, okumayı veya kuralları öğrenirken öğretmenlerimize ihtiyaç duyarız; peki niçin Allah tarafından gönderilen öğretmenlere ihtiyaç duymuş olabiliriz?",
+    "thoughtStarter": "Aklımızın sınırlarını ve peki niçin bir kılavuza ihtiyaç duyduğumuzu düşünerek tartışmayı başlatalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
     "items": [
-      "Peygamberlerin kimler olduğunu açıklayabileceksiniz.",
-      "Peygamberlerin Allah (cc) tarafından insanlara gönderilme amaçlarını açıklayabileceksiniz.",
-      "Peygamberlerin temel görevlerini listeleyebileceksiniz.",
-      "Peygamberlerin insanlara rehberlik ettiği alanları örneklendirebileceksiniz.",
-      "Peygamberlerin iyi ve güzel ahlak konusunda nasıl örnek olduğunu açıklayabileceksiniz.",
-      "Peygamberlerin gönderilmesinin Allah'ın (cc) insanlara olan sevgi ve merhametinin bir göstergesi olduğunu ifade edebileceksiniz.",
-      "Peygamberleri örnek alarak dünya ve ahiret mutluluğuna nasıl ulaşılabileceğini açıklayabileceksiniz."
+      "Peygamber kavramını ve Allah'ın elçileri olma misyonunu kavrayabileceksiniz.",
+      "Peygamberlerin temel görevlerini ve insanlara rehberlik edişini açıklayabileceksiniz.",
+      "Peygamberlerin güzel ahlaklarıyla insanlara örnek olmasını yorumlayabileceksiniz."
     ],
-    "title": "Öğrenme Hedefleri",
-    "type": "objectiveList"
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Peygamber",
+        "definition": ""
+      },
+      {
+        "concept": "Örnek",
+        "definition": ""
+      },
+      {
+        "concept": "Elçi",
+        "definition": ""
+      },
+      {
+        "concept": "Ahlak",
+        "definition": ""
+      },
+      {
+        "concept": "Nasihat",
+        "definition": ""
+      },
+      {
+        "concept": "Rehber",
+        "definition": ""
+      },
+      {
+        "concept": "Vahiy",
+        "definition": ""
+      },
+      {
+        "concept": "Kıssa",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "topicId": "lPpHsRG92kNHJU0MoMWv",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Allah’ın Elçileri: Peygamberler",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-4-1-allahin-elcileri-peygamberler.pdf",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
   },
   {
     "content": {
@@ -26,18 +87,6 @@
     "title": "Video"
   },
   {
-    "type": "content",
-    "title": "Anahtar Kavramlar",
-    "content": "<ul><li>Örnek</li><li>Nasihat</li><li>Ahlak</li><li>Vahiy</li><li>Rehber</li><li>Peygamber</li><li>Elçi</li>"
-  },
-  {
-    "type": "pdfSlide",
-    "title": "📓 NotebookLM Sunum: Allah’ın Elçileri: Peygamberler",
-    "pdfUrl": "/uploads/pdfs/notebooklm/5-4-1-allahin-elcileri-peygamberler.pdf",
-    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
-    "isPublished": true
-  },
-  {
     "htmlContent": "<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%;\n padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;\n border-radius: 8px; will-change: transform;\">\n  <iframe loading=\"lazy\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;\"\n    src=\"https://www.canva.com/design/DAHF9ttWbpc/TajL30de_IDqKtsEV1G1CA/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe>\n</div>\n<a href=\"https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAHF9ttWbpc&#x2F;TajL30de_IDqKtsEV1G1CA&#x2F;view?utm_content=DAHF9ttWbpc&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link\" target=\"_blank\" rel=\"noopener\">Prophets_Our_Life_Compass.pdf</a> - mahmut ozgurdere",
     "content": {
       "text": "",
@@ -51,6 +100,184 @@
     "type": "htmlSlide"
   },
   {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Peygamberler, Allah'ın emirlerini insanlara duyuran ve güzel ahlaklarıyla yol gösteren elçilerdir.",
+    "scrambledSentence": "Allah'ın ahlaklarıyla elçilerdir. güzel insanlara emirlerini Peygamberler, yol gösteren duyuran ve",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1. Allah’ın Elçileri: Peygamberler - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Allah'ın Elçileri: Peygamberler"
+      },
+      {
+        "number": 2,
+        "title": "2. Peygamberlerin Temel Görevleri"
+      },
+      {
+        "number": 3,
+        "title": "3. Güzel Ahlak ve Örnek Yaşam"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Allah'ın Elçileri: Peygamberler",
+    "content": "<ul><li>Peygamberler, Yüce <mark>Allah</mark> tarafından insanlar için seçilmiş en kıymetli öğretmenlerdir.</li><li>İki taraf arasında haber taşıyan kişiye <mark>elçi</mark> denir ve peygamberler bu görevi üstlenmiştir.</li><li>Allah'ın emir ve yasaklarını elçilerine bildirmesi olayı <mark>vahiy</mark> olarak adlandırılır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-lPpHsRG92kNHJU0MoMWv-10-1",
+        "question": "Aşağıdakilerden hangisi peygamberlerin Allah'tan aldığı mesajları insanlara ulaştırma görevini ifade eder?",
+        "options": [
+          "Ticaret yapmak",
+          "Saltanat sürmek",
+          "Mimarlık yapmak",
+          "Tebliğ etmek"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-lPpHsRG92kNHJU0MoMWv-10-2",
+        "question": "Allah'ın emir ve yasaklarını peygamberlerine bildirmesine ne ad verilir?",
+        "options": [
+          "Vahiy",
+          "Rüya",
+          "İlham",
+          "Felsefe"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-lPpHsRG92kNHJU0MoMWv-10-3",
+        "question": "Peygamberlerin insanlara güzel ahlak konusunda yol göstermesi hangi kavramla doğrudan ilişkilidir?",
+        "options": [
+          "Yalnızlık",
+          "Örnek olma / Rehberlik",
+          "Zenginlik",
+          "Eğlence"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Peygamberlerin Temel Görevleri",
+    "content": "<ul><li>Peygamberlerin en temel görevi Allah'ın mesajlarını eksiksiz şekilde insanlara <mark>tebliğ</mark> etmektir.</li><li>İyi ve doğru olanı anlatan, yol gösteren sözlere <mark>nasihat</mark> denir; peygamberler sürekli nasihatte bulunmuştur.</li><li>İnsanlara doğru yolu gösteren önder kişilere <mark>rehber</mark> denir ve peygamberler hayatın her alanında rehberlik eder.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Peygamberler Allah'ın mesajlarını insanlara ulaştıran [1] elçilerdir.\nİnsanlar aklıyla her şeyi bulamayacağı için peygamberlerin [2] rehberliğine ihtiyaç duyar.\nPeygamberler güzel ahlaklarıyla insanlara [3] olarak dünya ve ahirette mutluluk yolu çizerler.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "güvenilir",
+        "hint": "Elçilerin en temel sıfatlarından biri"
+      },
+      {
+        "id": "2",
+        "targetWord": "akıllı",
+        "hint": "İnsanın sahip olduğu temel melekelerden biri"
+      },
+      {
+        "id": "3",
+        "targetWord": "önder",
+        "hint": "Yol gösteren lider anlamında bir kelime"
+      }
+    ],
+    "distractors": [
+      "adaletsiz",
+      "korkak"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Güzel Ahlak ve Örnek Yaşam",
+    "content": "<ul><li>Davranışlarıyla başkalarına yol gösteren kişiye <mark>örnek</mark> denir; peygamberler en güzel örneklerdir.</li><li>Dürüstlük, adalet ve merhamet gibi erdemleri içeren kurallar bütününe <mark>ahlak</mark> denir.</li><li>Peygamberlerin izinden giden insanlar hem bu dünyada hem de ahirette huzura ve <mark>mutluluğa</mark> ulaşır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-lPpHsRG92kNHJU0MoMWv-14-1",
+        "question": "Aşağıdakilerden hangisi peygamberlerin gönderiliş amaçlarından biri değildir?",
+        "options": [
+          "Allah'ın mesajlarını bildirmek",
+          "Güzel ahlakı öğretmek",
+          "Doğru yolu göstermek",
+          "İnsanlara dünya malı dağıtmak"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-lPpHsRG92kNHJU0MoMWv-14-2",
+        "question": "İnsan neden peygamberlerin rehberliğine ihtiyaç duyar?",
+        "options": [
+          "Ahiret ve ibadet konularını sadece akılla tam kavrayamayacağı için",
+          "Yemek yapmayı öğrenmek için",
+          "Matematik formüllerini ezberlemek için",
+          "Harita çizmeyi öğrenmek için"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-lPpHsRG92kNHJU0MoMWv-14-3",
+        "question": "Peygamberler için aşağıdakilerden hangisi söylenemez?",
+        "options": [
+          "Allah'tan aldıkları vahyi açıklarlar",
+          "Kendi kafalarına göre din kuralları koyarlar",
+          "Güzel ahlakta insanlara örnek olurlar",
+          "İyi ve doğru olanı anlatırlar"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-lPpHsRG92kNHJU0MoMWv-14-4",
+        "question": "Dürüstlük, adalet ve merhamet gibi değerleri hayatlarında uygulayan kimselere ne denir?",
+        "options": [
+          "Sıradan yabancılar",
+          "Tüccarlar",
+          "Güzel ahlaklı örnek rehberler",
+          "Gezginler"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-lPpHsRG92kNHJU0MoMWv-14-5",
+        "question": "Aşağıdaki kavram eşleştirmelerinden hangisi doğrudur?",
+        "options": [
+          "Elçi: Ev inşa eden kişi",
+          "Nasihat: Ticari anlaşma",
+          "Ahlak: Matematik kuralı",
+          "Vahiy: Allah'ın emirlerini bildirmesi"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
     "cards": [
       {
         "term": "Peygamber",
@@ -70,7 +297,7 @@
       },
       {
         "term": "Nasihat",
-        "definition": "İyi ve doğru olanı anlatan, yol gösteren sözlerdir"
+        "definition": "İyi ve doğru olanı anlatan, yol gösteren sözlerdir."
       },
       {
         "term": "Rehber",
@@ -79,190 +306,264 @@
       {
         "term": "Vahiy",
         "definition": "Allah'ın emir ve yasaklarını elçilerine bildirmesidir."
+      },
+      {
+        "term": "Kıssa",
+        "definition": "Peygamberlerin hayatından ibret verici olayları anlatan gerçek öykülerdir."
       }
-    ],
-    "title": "Veri Bankası Bilgi Kartları",
-    "type": "flashcard"
+    ]
   },
   {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
     "cards": [
       {
-        "correctAnswer": "Örnek",
-        "scrambledWord": "ÖRKEN",
-        "definition": "İpucu: Bu kelime \"Örnek\""
-      },
-      {
-        "definition": "İpucu: Bu kelime \"Nasihat\"",
-        "scrambledWord": "İHASATN",
-        "correctAnswer": "Nasihat"
-      },
-      {
-        "correctAnswer": "Ahlak",
-        "definition": "İpucu: Bu kelime \"Ahlak\"",
-        "scrambledWord": "ALHKA"
-      },
-      {
-        "definition": "İpucu: Bu kelime \"Vahiy\"",
-        "scrambledWord": "AİYVH",
-        "correctAnswer": "Vahiy"
-      },
-      {
-        "correctAnswer": "Rehber",
-        "definition": "İpucu: Bu kelime \"Rehber\"",
-        "scrambledWord": "EHRBER"
-      },
-      {
-        "definition": "İpucu: Bu kelime \"Peygamber\"",
-        "scrambledWord": "ERGEMPBYA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Peygamber\"",
+        "scrambledWord": "PBYAEMERG",
         "correctAnswer": "Peygamber"
       },
       {
-        "definition": "İpucu: Bu kelime \"Elçi\"",
-        "scrambledWord": "İÇLE",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Örnek\"",
+        "scrambledWord": "RNKÖE",
+        "correctAnswer": "Örnek"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Elçi\"",
+        "scrambledWord": "LİEÇ",
         "correctAnswer": "Elçi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ahlak\"",
+        "scrambledWord": "KAHLA",
+        "correctAnswer": "Ahlak"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Nasihat\"",
+        "scrambledWord": "SANTAİH",
+        "correctAnswer": "Nasihat"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rehber\"",
+        "scrambledWord": "HRRBEE",
+        "correctAnswer": "Rehber"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vahiy\"",
+        "scrambledWord": "VHYAİ",
+        "correctAnswer": "Vahiy"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kıssa\"",
+        "scrambledWord": "IAKSS",
+        "correctAnswer": "Kıssa"
       }
-    ],
-    "title": "Veri Bankası Anagram Kartları",
-    "type": "anagramFlashcard"
+    ]
   },
   {
-    "content": {
-      "text": "",
-      "title": "",
-      "categories": [],
-      "items": [],
-      "definition": "",
-      "term": ""
-    },
-    "cards": [
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1. Allah’ın Elçileri: Peygamberler - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Peygamberler Allah'ın insanlara gönderdiği seçkin elçilerdir.",
+      "İnsanlar aklının yetmediği konularda peygamber rehberliğine muhtaçtır.",
+      "Peygamberlerin görevi vahyi tebliğ etmek ve açıklamaktır.",
+      "Peygamberler güzel ahlaklarıyla insanlara en güzel örnektir.",
+      "Peygamberlerin rehberliği dünya ve ahirette huzur kazandırır."
+    ],
+    "conceptDefinitions": [
       {
-        "correctAnswer": "PEYGAMBER",
-        "scrambledWord": "APEBERYGM",
+        "concept": "Peygamber",
         "definition": "Allah'ın mesajlarını insanlara ulaştıran elçilerdir."
       },
       {
-        "scrambledWord": "ELÇİ",
-        "definition": "İki taraf arasında haber taşıyan kişidir.",
-        "correctAnswer": "ELÇİ"
+        "concept": "Örnek",
+        "definition": "Davranışlarıyla başkalarına yol gösteren kişiye denir."
       },
       {
-        "scrambledWord": "AHLKA",
-        "definition": "Dürüstlük, adalet gibi erdemleri içeren kurallar bütünüdür.",
-        "correctAnswer": "AHLAK"
+        "concept": "Elçi",
+        "definition": "İki taraf arasında haber taşıyan kişidir."
       },
       {
-        "definition": "İyi ve doğru olanı anlatan, yol gösteren sözlerdir",
-        "scrambledWord": "SİAHTAN",
-        "correctAnswer": "NASİHAT"
+        "concept": "Ahlak",
+        "definition": "Dürüstlük, adalet gibi erdemleri içeren kurallar bütünüdür."
       },
       {
-        "correctAnswer": "REHBER",
-        "scrambledWord": "REEHBR",
+        "concept": "Nasihat",
+        "definition": "İyi ve doğru olanı anlatan, yol gösteren sözlerdir."
+      },
+      {
+        "concept": "Rehber",
         "definition": "İnsanlara doğru yolu gösteren, önderlik eden kişiye denir."
       },
       {
-        "correctAnswer": "VAHİY",
-        "scrambledWord": "VAHYİ",
+        "concept": "Vahiy",
         "definition": "Allah'ın emir ve yasaklarını elçilerine bildirmesidir."
+      },
+      {
+        "concept": "Kıssa",
+        "definition": "Peygamberlerin hayatından ibret verici olayları anlatan gerçek öykülerdir."
       }
     ],
-    "title": "Kelime Dehası",
-    "type": "anagramGame"
+    "suggestedMinutes": 5,
+    "isPublished": true
   },
   {
-    "title": "Kontrol Sorusu",
-    "type": "mcq",
-    "correctAnswer": "Allah'ın mesajlarını insanlara ulaştırmak",
-    "question": "Peygamberlerin temel görevi aşağıdakilerden hangisidir?",
-    "options": [
-      "Sadece vahiy almak",
-      "İnsanların yerine ibadet etmek",
-      "Allah'ın mesajlarını insanlara ulaştırmak",
-      "Sadece geçmiş kıssaları anlatmak"
-    ]
-  },
-  {
-    "type": "mcq",
-    "title": "Kontrol Sorusu",
-    "correctAnswer": "Peygamberler",
-    "question": "İnsan aklının tek başına yetersiz kaldığı, niçin yaratıldığı ve Allah'a karşı görev ve sorumlulukları gibi konularda rehberlik edenler kimlerdir?",
-    "options": [
-      "Sanatçılar",
-      "Peygamberler",
-      "Bilim insanları",
-      "Filozoflar"
-    ]
-  },
-  {
-    "options": [
-      "Kendi heveslerine göre yeni kurallar koymak",
-      "İnsanlara güzel ahlak konusunda örnek olmak",
-      "Allah'ın emirlerini insanlara açıklamak",
-      "İnsanları iyiliğe yönlendirip kötülükten sakındırmak"
+    "type": "categoryTable",
+    "title": "📊 1. Allah’ın Elçileri: Peygamberler Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Peygamberlerin görevlerini ve özelliklerini kategorize edelim:",
+    "categories": [
+      {
+        "name": "Görevleri",
+        "badge": "Misyon",
+        "color": "emerald",
+        "items": [
+          "Tebliğ etmek",
+          "Açıklamak",
+          "Uyarmak"
+        ]
+      },
+      {
+        "name": "Özellikleri",
+        "badge": "Ahlak",
+        "color": "amber",
+        "items": [
+          "Dürüstlük",
+          "Merhamet",
+          "Adalet"
+        ]
+      },
+      {
+        "name": "Sonuçları",
+        "badge": "Huzur",
+        "color": "indigo",
+        "items": [
+          "Rehberlik",
+          "Dünya mutluluğu",
+          "Ahiret kurtuluşu"
+        ]
+      }
     ],
-    "question": "Aşağıdakilerden hangisi peygamberlerin görevlerinden biri DEĞİLDİR?",
-    "correctAnswer": "Kendi heveslerine göre yeni kurallar koymak",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Peygamberler Allah'ın mesajlarını insanlara ulaştıran elçilerdir",
+    "scrambledSentence": "ulaştıran insanlara Peygamberler elçilerdir Allah'ın mesajlarını",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "İnsanlar peygamberlerin rehberliğine ihtiyaç duyar",
+    "scrambledSentence": "duyar İnsanlar peygamberlerin rehberliğine ihtiyaç",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Peygamberler güzel ahlakta en güzel örnektir",
+    "scrambledSentence": "güzel en güzel örnektir ahlakta Peygamberler",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Peygamberler Allah'ın emirlerini insanlara ulaştıran elçilerdir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Peygamberler olmasaydı da insan aklı her şeyi tek başına mükemmel bilirdi.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Peygamberler dürüst, adaletli ve merhametli kimselerdir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
     "type": "mcq",
-    "title": "Kontrol Sorusu"
-  },
-  {
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi peygamberlerin özelliklerinden ve görevlerindendir?",
     "options": [
-      "Varlığını ve birliğini",
-      "Kudret ve azametini",
-      "Yaratıcılığını ve ilmini",
-      "Sevgi ve merhametini"
+      "Sadece kendi ailelerine konuşmak",
+      "Mal biriktirmek",
+      "İnsanlara doğru yolu göstermek",
+      "Dünyayı yönetmek"
     ],
-    "question": "Peygamberlerin insanlara rehber olarak gönderilmesi, Allah'ın hangi özelliklerini gösterir?",
-    "correctAnswer": "Sevgi ve merhametini",
-    "title": "Kontrol Sorusu",
-    "type": "mcq"
+    "correctAnswer": "İnsanlara doğru yolu göstermek",
+    "isPublished": true
   },
   {
-    "correctAnswer": "Güzel bir örnek",
-    "title": "Kontrol Sorusu",
     "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Peygamberlerin insanlara öğüt vermesi ve yol göstermesi hangi kavramla ifade edilir?",
     "options": [
-      "Bir haberci",
-      "Güzel bir örnek",
-      "Bir öğretmen",
-      "Bir yol gösterici"
+      "Ticaret",
+      "Sanat",
+      "Spor",
+      "Nasihat"
     ],
-    "question": "Ahzab Suresi 33/21. ayetine göre Allah'ın Resulü (Peygamber Efendimiz) müminler için ne ifade eder?"
+    "correctAnswer": "Nasihat",
+    "isPublished": true
   },
   {
-    "statement": "Peygamberler, Allah'ın (cc) insanlara gönderdiği birer elçidir.",
-    "type": "tf",
-    "isTrue": true,
-    "title": "Doğru/Yanlış"
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Peygamberlerin rehberliğini kabul eden bir insan nerede huzur bulur?",
+    "options": [
+      "Dünya ve ahirette",
+      "Sadece rüyasında",
+      "Yalnızca okulda",
+      "Hiçbir yerde"
+    ],
+    "correctAnswer": "Dünya ve ahirette",
+    "isPublished": true
   },
   {
-    "statement": "İnsan, aklıyla her şeyi kavrayabilir, bu yüzden peygamberlere ihtiyaç duymaz.",
-    "isTrue": false,
-    "type": "tf",
-    "title": "Doğru/Yanlış"
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Peygamberler Allah'ın emir ve yasaklarını insanlara bildiren ___.",
+    "options": [
+      "tüccarlardır",
+      "elçilerdir",
+      "krallardır",
+      "mimarlardır"
+    ],
+    "correctAnswer": "elçilerdir",
+    "isPublished": true
   },
   {
-    "title": "Doğru/Yanlış",
-    "isTrue": false,
-    "type": "tf",
-    "statement": "Peygamberlerin tek görevi, Allah'ın mesajlarını insanlara bildirmektir."
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Allah'ın emirlerini elçilerine bildirmesine ___ denir.",
+    "options": [
+      "rüya",
+      "siyaset",
+      "vahiy",
+      "sanat"
+    ],
+    "correctAnswer": "vahiy",
+    "isPublished": true
   },
   {
-    "statement": "Peygamberler, dürüstlük, adalet ve merhamet gibi ahlaki ilkeleri önce kendi hayatlarında uygulamışlardır.",
-    "title": "Doğru/Yanlış",
-    "isTrue": true,
-    "type": "tf"
-  },
-  {
-    "statement": "Peygamberlerin gönderilmesi, Allah'ın insanlara olan sevgi ve merhametinin bir göstergesidir.",
-    "title": "Doğru/Yanlış",
-    "isTrue": true,
-    "type": "tf"
-  },
-  {
-    "statement": "Peygamberler, Allah'tan (cc) aldıkları emirleri kendileri uygulamak zorunda değildir.",
-    "type": "tf",
-    "isTrue": false,
-    "title": "Doğru/Yanlış"
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Peygamberler güzel ahlaklarıyla insanlara her zaman ___ olmuştur.",
+    "options": [
+      "engel",
+      "rakip",
+      "yabancı",
+      "örnek"
+    ],
+    "correctAnswer": "örnek",
+    "isPublished": true
   }
 ]

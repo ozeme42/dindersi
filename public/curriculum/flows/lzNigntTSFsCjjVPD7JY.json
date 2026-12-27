@@ -1,9 +1,540 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Ezanın veya güzel bir ilahinin sesini duyduğunuzda ruhunuzda neler hissediyorsunuz?",
+    "thoughtStarter": "Müziğin insan duyguları ve maneviyat üzerindeki birleştirici gücünü tartışalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Dinî musikinin kültürümüzdeki yerini ve önemini kavrayabileceksiniz.",
+      "Ezan, sela, kamet ve ilahi gibi dinî musiki türlerini açıklayabileceksiniz.",
+      "Musikimizin dinî motiflerle nasıl zenginleştiğini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Musiki",
+        "definition": ""
+      },
+      {
+        "concept": "Bilal Habeşi",
+        "definition": ""
+      },
+      {
+        "concept": "Salavat",
+        "definition": ""
+      },
+      {
+        "concept": "İlahi",
+        "definition": ""
+      },
+      {
+        "concept": "Ezan",
+        "definition": ""
+      },
+      {
+        "concept": "Kamet",
+        "definition": ""
+      },
+      {
+        "concept": "Tekbir",
+        "definition": ""
+      },
+      {
+        "concept": "Sela",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
+    "topicId": "lzNigntTSFsCjjVPD7JY",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Sunum: Musikimizde Dinin İzleri",
     "pdfUrl": "/uploads/pdfs/notebooklm/6-5-3-musikimizde-dinin-izleri.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "İslam kültürü, musikiyi huzur ve mutluluğa ulaşmak için bir araç olarak kullanmıştır.",
+    "scrambledSentence": "İslam bir ulaşmak olarak musikiyi için araç huzur ve kültürü, mutluluğa kullanmıştır.",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3.Musikimizde Dinin İzleri - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Dinî Musikinin Temel Türleri"
+      },
+      {
+        "number": 2,
+        "title": "İlahi ve Salavatlar"
+      },
+      {
+        "number": 3,
+        "title": "Musiki ve Kültürümüz"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Dinî Musikinin Temel Türleri",
+    "content": "<ul><li><mark>Ezan</mark>, namaz vakitlerini duyurmak için günde beş vakit okunan kutsal bir çağrıdır.</li><li><mark>Sela</mark>, önemli günleri ve cenaze namazlarını haber vermek için minarelerden okunur.</li><li><mark>Kamet</mark>, farz namazın hemen öncesinde namazın başladığını bildiren özel çağrıdır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-lzNigntTSFsCjjVPD7JY-10-1",
+        "question": "Namaz vaktini duyuran kutsal çağrı hangisidir?",
+        "options": [
+          "Sela",
+          "Kamet",
+          "İlahi",
+          "Ezan"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-lzNigntTSFsCjjVPD7JY-10-2",
+        "question": "Cenaze namazı öncesi okunan dua hangisidir?",
+        "options": [
+          "Sela",
+          "Tekbir",
+          "Salavat",
+          "Ezan"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-lzNigntTSFsCjjVPD7JY-10-3",
+        "question": "İlk ezanı okuyan sahabe kimdir?",
+        "options": [
+          "Hz. Ömer",
+          "Bilal Habeşi",
+          "Hz. Ali",
+          "Hz. Ebubekir"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "İlahi ve Salavatlar",
+    "content": "<ul><li><mark>İlahiler</mark>, Allah'ı övmek ve O'na dua etmek amacıyla yazılmış bestelenmiş şiirlerdir.</li><li><mark>Salavat</mark>, Hz. Peygamber'e selam ve dua etmek için hep bir ağızdan söylenir.</li><li>Bu eserler, toplumumuzun manevi duygularını besleyen önemli kültürel miraslarımızdır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Dinî musikimizin en önemli türlerinden biri olan [1] namaz vakitlerini duyurur.\nAllah'ın yüceliğini ifade eden [2] ise bestekâr Itri tarafından bestelenmiştir.\nİnsanları huzura kavuşturan [3] ise Allah'ı övmek için yazılan şiirlerdir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Ezan",
+        "hint": "Namaz çağrısı"
+      },
+      {
+        "id": "2",
+        "targetWord": "Tekbir",
+        "hint": "Allah'ın büyüklüğü"
+      },
+      {
+        "id": "3",
+        "targetWord": "İlahi",
+        "hint": "Dini şiir"
+      }
+    ],
+    "distractors": [
+      "Kamet",
+      "Sela"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Musiki ve Kültürümüz",
+    "content": "<ul><li><mark>Buhurizade Mustafa Itri Efendi</mark>, tekbir bestesiyle musikimizde iz bırakmış büyük bir sanatçıdır.</li><li>Kur'an-ı Kerim, farklı makamlarda okunabilen musiki yönü güçlü kutsal kitabımızdır.</li><li>İslam dini, Türk müziğini etkileyerek eserlerde dinî kavramların yer almasını sağlamıştır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-lzNigntTSFsCjjVPD7JY-14-1",
+        "question": "Aşağıdakilerden hangisi dinî musiki türlerinden biri değildir?",
+        "options": [
+          "Ezan",
+          "Sela",
+          "İlahi",
+          "Pop müzik"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-lzNigntTSFsCjjVPD7JY-14-2",
+        "question": "Tekbir bestesiyle tanınan sanatçı kimdir?",
+        "options": [
+          "Itri",
+          "Bilal Habeşi",
+          "Mevlana",
+          "Yunus Emre"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-lzNigntTSFsCjjVPD7JY-14-3",
+        "question": "Farz namazdan hemen önce yapılan çağrıya ne ad verilir?",
+        "options": [
+          "Sela",
+          "Kamet",
+          "Ezan",
+          "Salavat"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-lzNigntTSFsCjjVPD7JY-14-4",
+        "question": "Kur'an-ı Kerim'in musiki yönü hakkında ne söylenebilir?",
+        "options": [
+          "Sadece düz okunur",
+          "Müzik içermez",
+          "Farklı makamlarda okunabilir",
+          "Sadece ilahi olarak okunur"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-lzNigntTSFsCjjVPD7JY-14-5",
+        "question": "Salavat neyi ifade eder?",
+        "options": [
+          "Cenaze haberi",
+          "Namaz vakti",
+          "Allah'ın büyüklüğü",
+          "Peygambere dua"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Musiki",
+        "definition": "Kulağa hoş gelen sesler bütünüdür."
+      },
+      {
+        "term": "Bilal Habeşi",
+        "definition": "İlk defa ezan okuyan kişidir."
+      },
+      {
+        "term": "Salavat",
+        "definition": "Peygambere saygı ve dua içeren sözlerdir."
+      },
+      {
+        "term": "İlahi",
+        "definition": "Allah'ı öven, bestelenmiş dini şiirlerdir."
+      },
+      {
+        "term": "Ezan",
+        "definition": "Namaz vaktini duyuran kutsal çağrıdır."
+      },
+      {
+        "term": "Kamet",
+        "definition": "Farz namazdan hemen önce yapılan özel çağrıdır."
+      },
+      {
+        "term": "Tekbir",
+        "definition": "Allah'ın yüceliğini ifade eden sözlerdir."
+      },
+      {
+        "term": "Sela",
+        "definition": "Cenaze namazı öncesi okunan duadır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Musiki\"",
+        "scrambledWord": "UİİKSM",
+        "correctAnswer": "Musiki"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Bilal Habeşi\"",
+        "scrambledWord": "İLLBA BEAİŞH",
+        "correctAnswer": "Bilal Habeşi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Salavat\"",
+        "scrambledWord": "TVSAAAL",
+        "correctAnswer": "Salavat"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İlahi\"",
+        "scrambledWord": "İİLAH",
+        "correctAnswer": "İlahi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ezan\"",
+        "scrambledWord": "ZNAE",
+        "correctAnswer": "Ezan"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kamet\"",
+        "scrambledWord": "AMTKE",
+        "correctAnswer": "Kamet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tekbir\"",
+        "scrambledWord": "EBKİRT",
+        "correctAnswer": "Tekbir"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sela\"",
+        "scrambledWord": "SLEA",
+        "correctAnswer": "Sela"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "3.Musikimizde Dinin İzleri - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Musiki, duyguları ifade eden ve insanı dinlendiren bir sanattır.",
+      "Ezan, namaz vakitlerini Müslümanlara duyuran kutsal bir çağrıdır.",
+      "Sela, cenaze namazlarını ve önemli günleri haber vermek için okunur.",
+      "İlahiler, Allah'ı övmek için yazılmış bestelenmiş şiirlerdir.",
+      "Itri, tekbir bestesiyle Türk musikisinin en önemli isimlerinden biridir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Musiki",
+        "definition": "Kulağa hoş gelen sesler bütünüdür."
+      },
+      {
+        "concept": "Bilal Habeşi",
+        "definition": "İlk defa ezan okuyan kişidir."
+      },
+      {
+        "concept": "Salavat",
+        "definition": "Peygambere saygı ve dua içeren sözlerdir."
+      },
+      {
+        "concept": "İlahi",
+        "definition": "Allah'ı öven, bestelenmiş dini şiirlerdir."
+      },
+      {
+        "concept": "Ezan",
+        "definition": "Namaz vaktini duyuran kutsal çağrıdır."
+      },
+      {
+        "concept": "Kamet",
+        "definition": "Farz namazdan hemen önce yapılan özel çağrıdır."
+      },
+      {
+        "concept": "Tekbir",
+        "definition": "Allah'ın yüceliğini ifade eden sözlerdir."
+      },
+      {
+        "concept": "Sela",
+        "definition": "Cenaze namazı öncesi okunan duadır."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 3.Musikimizde Dinin İzleri Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Dinî musikinin farklı işlevlerini ve örneklerini inceleyelim.",
+    "categories": [
+      {
+        "name": "Namaz Çağrıları",
+        "badge": "Çağrı",
+        "color": "emerald",
+        "items": [
+          "Ezan",
+          "Kamet"
+        ]
+      },
+      {
+        "name": "Dua ve Övgü",
+        "badge": "Dua",
+        "color": "amber",
+        "items": [
+          "Salavat",
+          "Tekbir",
+          "İlahi"
+        ]
+      },
+      {
+        "name": "Haber Verme",
+        "badge": "Haber",
+        "color": "indigo",
+        "items": [
+          "Sela"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Ezan namaz vaktini duyuran çağrıdır.",
+    "scrambledSentence": "Ezan vaktini namaz çağrıdır. duyuran",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Itri tekbir bestesini yapan sanatçıdır.",
+    "scrambledSentence": "tekbir Itri sanatçıdır. bestesini yapan",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "İlahiler Allah'ı övmek için bestelenmiştir.",
+    "scrambledSentence": "övmek bestelenmiştir. İlahiler Allah'ı için",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Ezan, sadece cuma günleri okunur.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Sela, cenaze namazı öncesi okunur.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "İlahiler, Allah'ı övmek için yazılan şiirlerdir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi namaz vaktini duyurur?",
+    "options": [
+      "Sela",
+      "İlahi",
+      "Ezan",
+      "Salavat"
+    ],
+    "correctAnswer": "Ezan",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Itri kimdir?",
+    "options": [
+      "Sahabe",
+      "Peygamber",
+      "Halife",
+      "Bestekâr"
+    ],
+    "correctAnswer": "Bestekâr",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Kamet ne zaman getirilir?",
+    "options": [
+      "Farz namaz öncesi",
+      "Cenaze sonrası",
+      "Bayram namazı",
+      "İftar vakti"
+    ],
+    "correctAnswer": "Farz namaz öncesi",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Namaz vakitlerini duyuran çağrıya ___ denir.",
+    "options": [
+      "Sela",
+      "Ezan",
+      "İlahi",
+      "Kamet"
+    ],
+    "correctAnswer": "Ezan",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Cenaze namazı öncesi okunan duaya ___ denir.",
+    "options": [
+      "Ezan",
+      "Tekbir",
+      "Sela",
+      "Salavat"
+    ],
+    "correctAnswer": "Sela",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Allah'ı övmek için yazılan şiirlere ___ denir.",
+    "options": [
+      "Sela",
+      "Kamet",
+      "Tekbir",
+      "İlahi"
+    ],
+    "correctAnswer": "İlahi",
     "isPublished": true
   }
 ]

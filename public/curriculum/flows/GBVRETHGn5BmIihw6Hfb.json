@@ -1,15 +1,69 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Şehrinizdeki camilerin sadece birer ibadet yeri değil, aynı zamanda birer sanat eseri olduğunu hiç fark ettiniz mi?",
+    "thoughtStarter": "Mimari eserlerin inançlarımızı nasıl yansıttığını birlikte keşfedelim.",
+    "isPublished": true
+  },
+  {
     "type": "objectiveList",
     "title": "🎯 Ünite Öğrenme Hedefleri",
     "items": [
-      "Mimariyi ve türlerini tanımlayabileceksiniz.",
-      "Din ve kültür ilişkisini açıklayabileceksiniz.",
-      "İslam dininin mimariye etkilerini örneklerle açıklayabileceksiniz.",
-      "Önemli İslam mimarisi eserlerini (cami, medrese, kervansaray, külliye) ve işlevlerini tanıyabileceksiniz.",
-      "Dinî mimaride kullanılan İslam sanatlarını (hat, tezhip, minyatür, çini) açıklayabileceksiniz.",
-      "Camilerin Müslümanlar için ibadet ve sosyal yaşamdaki önemini açıklayabileceksiniz."
+      "Dinin mimari üzerindeki etkisini örneklerle açıklar.",
+      "Cami ve mescit kavramlarını ayırt eder.",
+      "İslam mimarisinin temel yapılarını ve işlevlerini kavrar.",
+      "Kültürümüzdeki önemli cami örneklerini ve özelliklerini tanır."
     ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Aşevi",
+        "definition": ""
+      },
+      {
+        "concept": "Şadırvan",
+        "definition": ""
+      },
+      {
+        "concept": "Mabet",
+        "definition": ""
+      },
+      {
+        "concept": "Cami",
+        "definition": ""
+      },
+      {
+        "concept": "Sebil",
+        "definition": ""
+      },
+      {
+        "concept": "Minyatür",
+        "definition": ""
+      },
+      {
+        "concept": "Mimari",
+        "definition": ""
+      },
+      {
+        "concept": "Medrese",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "isPublished": true
   },
   {
@@ -20,61 +74,187 @@
     "isPublished": true
   },
   {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Din ve inanç, mimari eserlerimizin şekillenmesinde temel rol oynayan en önemli unsurdur.",
+    "scrambledSentence": "eserlerimizin mimari ve şekillenmesinde temel unsurdur. en Din rol inanç, önemli oynayan",
+    "isPublished": true
+  },
+  {
     "type": "topicOutline",
     "title": "5.Mimarimizde Dinî Motifler - Konu Başlıkları",
     "description": "Bu ünitede yer alan konuların bütüncül akışı:",
     "items": [
       {
         "number": 1,
-        "title": "Dinin Mimarimize Etkisi"
+        "title": "1. Dinin Mimarimize Etkisi"
       },
       {
         "number": 2,
-        "title": "Camileri Tanıyalım"
+        "title": "2. Camileri Tanıyalım"
       },
       {
         "number": 3,
-        "title": "Kültürümüzden Cami Örnekleri"
+        "title": "3. Kültürümüzden Cami Örnekleri"
       }
     ],
     "isPublished": true
   },
   {
     "type": "content",
-    "title": "1. Dinin Mimarimize Etkisi — Anahtar Kavramlar",
-    "content": "<ul><li>Sebil</li><li>Külliye</li><li>Aşevi (İmarethane)</li><li>Hüsnühat</li><li>Tezhip</li><li>Kervansaray</li><li>Çini</li><li>Mabet</li><li>Mimari</li><li>Kültür</li><li>Medrese</li><li>Cami</li><li>Şadırvan</li><li>Minyatür</li>"
+    "title": "1. Dinin Mimarimize Etkisi",
+    "content": "<ul><li><mark>Mimari</mark>, toplumun inanç ve estetik anlayışının somut bir yansımasıdır.</li><li>İslam, yardımlaşma ve ibadet odaklı yapılarla şehirleri şekillendirmiştir.</li><li>Mabetler, aşevleri ve çeşmeler dinin sosyal hayata dokunuşunun örnekleridir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-u-GBVRETHGn5BmIihw6Hfb-10-1",
+        "question": "Cuma namazı kılınan geniş ibadethanelere ne ad verilir?",
+        "options": [
+          "Cami",
+          "Mescit",
+          "Medrese",
+          "Sebil"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-u-GBVRETHGn5BmIihw6Hfb-10-2",
+        "question": "Yeryüzünün ilk mabedi hangisidir?",
+        "options": [
+          "Mescid-i Aksa",
+          "Kâbe",
+          "Mescid-i Nebevi",
+          "Ayasofya"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-u-GBVRETHGn5BmIihw6Hfb-10-3",
+        "question": "Abdest almak için yapılan su tesisine ne denir?",
+        "options": [
+          "Sebil",
+          "Aşevi",
+          "Şadırvan",
+          "Medrese"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
   },
   {
     "type": "content",
-    "title": "1. Dinin Mimarimize Etkisi — Dinin Mimariye Etkisi ve Kültürle Bağlantısı",
-    "content": "<ul><ul><li>Mimari, medeni toplumların zorunlu ihtiyaçlarını karşılamanın yanı sıra kültürel, sosyal, estetik ve dinî bakış açısını yansıtan bir sanattır.</li><li>İslam dini, Müslümanların inanç ve kültürlerini inşa ettikleri eserlere aktarmalarıyla mimaride belirgin izler bırakmıştır.</li><li>Kültür ve din birbirini derinden etkiler; din, kültürün özünü oluştururken, kültür de dinin somut yansıması olarak ortaya çıkar.</li></ul></ul>"
+    "title": "2. Camileri Tanıyalım",
+    "content": "<ul><li><mark>Cami</mark>, Müslümanların bir araya gelip ibadet ettiği merkezdir.</li><li>Mescit secde edilen yer anlamına gelirken, camiler cuma namazı kılınan geniş alanlardır.</li><li>Mescid-i Nebevi, sonraki tüm cami mimarilerine örnek teşkil etmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "İslam mimarisinin merkezinde [1] yer alır.\nİhtiyaç sahiplerine yemek verilen yerlere [2] denir.\nİbadet edilen yapılara genel olarak [3] denir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "cami",
+        "hint": "İbadet merkezi"
+      },
+      {
+        "id": "2",
+        "targetWord": "aşevi",
+        "hint": "Yemek dağıtılan yer"
+      },
+      {
+        "id": "3",
+        "targetWord": "mabet",
+        "hint": "İbadethane"
+      }
+    ],
+    "distractors": [
+      "medrese",
+      "minyatür"
+    ]
   },
   {
     "type": "content",
-    "title": "2. Camileri Tanıyalım — Anahtar Kavramlar",
-    "content": "<ul><li>Şerefe</li><li>Mescid-i Nebevi</li><li>Vaaz Kürsüsü</li><li>Mescit</li><li>Mihrap</li><li>Kubâ Mescidi</li><li>Kubbe</li><li>Minare</li><li>Şadırvan</li><li>Minber</li><li>Külliye</li><li>Cami</li>"
+    "title": "3. Kültürümüzden Cami Örnekleri",
+    "content": "<ul><li><mark>Kâbe</mark>, yeryüzündeki ilk mabet olup Müslümanların kıblesidir.</li><li>Mescid-i Aksa, peygamberler tarihi açısından büyük bir öneme sahiptir.</li><li>Müslüman hükümdarlar fethettikleri şehirlere cami inşa ederek İslam mührünü vurmuşlardır.</li></ul>",
+    "isPublished": true
   },
   {
-    "type": "content",
-    "title": "2. Camileri Tanıyalım — Caminin Tanımı ve Müslüman Hayatındaki Yeri",
-    "content": "<ul><ul><li>Camiler, Müslümanlar için sadece bir ibadet yeri değil, aynı zamanda bir araya gelme ve buluşma noktasıdır.</li><li>Bu yapılar, Müslümanların dinî, sosyal ve kültürel yaşamlarını derinden etkiler.</li><li>\"Cami\" kelimesi toplayan, bir araya getiren anlamlarına gelirken, \"mescit\" secde edilen yer anlamına gelir.</li><li>Günümüzde cami, genellikle cuma namazı kılınan büyük mekanları, mescit ise daha küçük ibadet yerlerini ifade eder.</li></ul></ul>"
-  },
-  {
-    "type": "content",
-    "title": "3. Kültürümüzden Cami Örnekleri — Anahtar Kavramlar",
-    "content": "<ul><li>Mabet</li><li>Beytülmakdis</li><li>Beytullah</li><li>Mescid-i Haram</li><li>Selatin Camileri</li><li>Mescid-i Aksa</li><li>İsra ve Miraç</li><li>Mescid-i Nebi</li><li>Kâbe</li><li>Ulu Cami</li>"
-  },
-  {
-    "type": "content",
-    "title": "3. Kültürümüzden Cami Örnekleri — İslam'da Mabet Kavramı ve Önemli İlk Camiler",
-    "content": "<ul><li>İslam dininde mabetler, hem ibadet hem de sosyal yaşamın merkezi olan cami ve mescitlerdir.</li><li>Yeryüzünün ilk mabedi, Müslümanların kıblesi olan Kâbe'dir ve Mekke'de yer alır.</li><li>Kudüs'teki Mescid-i Aksa, Müslümanların ilk kıblesi ve peygamberler tarihi açısından büyük öneme sahiptir.</li><li>Medine'de Hz. Muhammed (sav) tarafından inşa edilen Mescid-i Nebi ise ibadetle birlikte eğitim ve sosyal faaliyetlerin merkezi olmuştur.</li></ul>"
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-u-GBVRETHGn5BmIihw6Hfb-14-1",
+        "question": "Mimari, toplumun inancını yansıtır mı?",
+        "options": [
+          "Doğru",
+          "Hayır",
+          "Bazen",
+          "Asla"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-u-GBVRETHGn5BmIihw6Hfb-14-2",
+        "question": "Mescid-i Nebevi kimin döneminde inşa edilmiştir?",
+        "options": [
+          "Hz. Ömer",
+          "Hz. Peygamber",
+          "Hz. Süleyman",
+          "Fatih Sultan Mehmet"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-u-GBVRETHGn5BmIihw6Hfb-14-3",
+        "question": "Kâbe'nin diğer adı nedir?",
+        "options": [
+          "Mescid-i Aksa",
+          "Medrese",
+          "Beytullah",
+          "Minyatür"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-u-GBVRETHGn5BmIihw6Hfb-14-4",
+        "question": "Mescid-i Aksa hangi şehirdedir?",
+        "options": [
+          "Mekke",
+          "Medine",
+          "İstanbul",
+          "Kudüs"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-u-GBVRETHGn5BmIihw6Hfb-14-5",
+        "question": "Cami ve kültür iç içe midir?",
+        "options": [
+          "Doğru",
+          "Yanlış",
+          "İlgisiz",
+          "Zıt"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
   },
   {
     "type": "flashcard",
     "title": "🃏 5.Mimarimizde Dinî Motifler – Kavram Kartları",
     "cards": [
       {
-        "term": "Aşevi (İmarethane)",
+        "term": "Aşevi",
         "definition": "Yoksullara ve ihtiyaç sahiplerine yemek dağıtılan yer."
       },
       {
@@ -104,94 +284,260 @@
       {
         "term": "Medrese",
         "definition": "Dinî ve pozitif ilimlerin öğretildiği eğitim kurumu."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Aşevi\"",
+        "scrambledWord": "ŞİEAV",
+        "correctAnswer": "Aşevi"
       },
       {
-        "term": "Kültür",
-        "definition": "Nesilden nesile aktarılan maddi ve manevi değerlerin tamamı."
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şadırvan\"",
+        "scrambledWord": "AŞINARVD",
+        "correctAnswer": "Şadırvan"
       },
       {
-        "term": "Tezhip",
-        "definition": "Kitap ve tabloları altın ve boyayla süsleme sanatı."
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mabet\"",
+        "scrambledWord": "ATMBE",
+        "correctAnswer": "Mabet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cami\"",
+        "scrambledWord": "AİMC",
+        "correctAnswer": "Cami"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sebil\"",
+        "scrambledWord": "BLESİ",
+        "correctAnswer": "Sebil"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Minyatür\"",
+        "scrambledWord": "ATYNİMRÜ",
+        "correctAnswer": "Minyatür"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mimari\"",
+        "scrambledWord": "MİMİRA",
+        "correctAnswer": "Mimari"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Medrese\"",
+        "scrambledWord": "MEDSEER",
+        "correctAnswer": "Medrese"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "5.Mimarimizde Dinî Motifler - Ünite Özeti & Anahtar Kavramlar",
+    "notes": [
+      "Mimari, kültürün somut yansımasıdır.",
+      "Cami, İslam şehrinin merkezidir.",
+      "Mescid-i Nebevi mimari bir örnektir.",
+      "Kâbe, ilk mabedimizdir.",
+      "Mescid-i Aksa kutsal bir mekândır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Aşevi",
+        "definition": "Yoksullara ve ihtiyaç sahiplerine yemek dağıtılan yer."
+      },
+      {
+        "concept": "Şadırvan",
+        "definition": "Camilerde abdest almak için yapılan su tesisi."
+      },
+      {
+        "concept": "Mabet",
+        "definition": "İbadet etmek amacıyla inşa edilen yapı, ibadethane."
+      },
+      {
+        "concept": "Cami",
+        "definition": "İslam şehir mimarisinin merkezinde yer alan ibadet yeri."
+      },
+      {
+        "concept": "Sebil",
+        "definition": "İnsanların su ihtiyacını karşılamak için yapılan hayır yapısı."
+      },
+      {
+        "concept": "Minyatür",
+        "definition": "Derinliği olmayan, ince işlenmiş küçük resim sanatı."
+      },
+      {
+        "concept": "Mimari",
+        "definition": "Toplumun ihtiyaçlarını, kültürünü ve inancını yansıtan yapı sanatı."
+      },
+      {
+        "concept": "Medrese",
+        "definition": "Dinî ve pozitif ilimlerin öğretildiği eğitim kurumu."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 5.Mimarimizde Dinî Motifler Anlam Haritası",
+    "tableTitle": "Ünitenin Ana Temaları ve Değerleri",
+    "description": "Ünite konularını özetleyen karşılaştırma tablosu:",
+    "categories": [
+      {
+        "name": "Yapılar",
+        "badge": "Mimari",
+        "color": "emerald",
+        "items": [
+          "Cami",
+          "Medrese",
+          "Aşevi"
+        ]
+      },
+      {
+        "name": "Sanat",
+        "badge": "Estetik",
+        "color": "amber",
+        "items": [
+          "Hat",
+          "Tezhip",
+          "Minyatür"
+        ]
+      },
+      {
+        "name": "Kutsal",
+        "badge": "İnanç",
+        "color": "indigo",
+        "items": [
+          "Kâbe",
+          "Mescid-i Aksa",
+          "Mescid-i Nebevi"
+        ]
       }
     ],
     "isPublished": true
   },
   {
-    "type": "mcq",
-    "title": "Kontrol Sorusu",
-    "question": "Aşağıdakilerden hangisi mimarinin tanımını en iyi ifade eder?",
-    "options": [
-      "Yalnızca dinî yapıların inşa edilmesiyle ortaya çıkan bir alan.",
-      "Sadece barınma ihtiyacını karşılayan yapım tekniği.",
-      "Toplumların kültürel, sosyal, estetik ve dinî bakış açısını yansıtan yapım tekniği ve sanatı.",
-      "Şehirlerin sadece estetik görünümünü düzenleyen bir sanat dalı."
-    ],
-    "correctAnswer": "Toplumların kültürel, sosyal, estetik ve dinî bakış açısını yansıtan yapım tekniği ve sanatı."
-  },
-  {
-    "type": "mcq",
-    "title": "Kontrol Sorusu",
-    "question": "İslam dininin mimariye etkisi aşağıdakilerden hangisiyle açıklanabilir?",
-    "options": [
-      "Batı mimarisinin doğrudan taklit edilmesiyle.",
-      "Müslümanların kültür ve inançlarını inşa ettikleri eserlere yansıtmasıyla.",
-      "Sadece minare ve kubbelerin inşa edilmesiyle.",
-      "Yalnızca sivil mimarinin gelişmesiyle."
-    ],
-    "correctAnswer": "Müslümanların kültür ve inançlarını inşa ettikleri eserlere yansıtmasıyla."
-  },
-  {
-    "type": "mcq",
-    "title": "Kontrol Sorusu",
-    "question": "Müslümanların şehir mimarisi anlayışında merkeze aldığı yapı aşağıdakilerden hangisidir?",
-    "options": [
-      "Şifahane",
-      "Kervansaray",
-      "Cami",
-      "Medrese"
-    ],
-    "correctAnswer": "Cami"
-  },
-  {
-    "type": "mcq",
-    "title": "Kontrol Sorusu",
-    "question": "Namaz ibadetiyle ilişkili olarak şehir mimarimizde ortaya çıkan yapılar arasında aşağıdakilerden hangisi bulunmaz?",
-    "options": [
-      "Cami",
-      "Hamam",
-      "Şadırvan",
-      "Kervansaray"
-    ],
-    "correctAnswer": "Kervansaray"
-  },
-  {
-    "type": "mcq",
-    "title": "Kontrol Sorusu",
-    "question": "Arap harflerinin çeşitli şekil ve tarzlarda güzel yazımıyla oluşan İslam sanatı aşağıdakilerden hangisidir?",
-    "options": [
-      "Hüsnühat",
-      "Minyatür",
-      "Çini",
-      "Tezhip"
-    ],
-    "correctAnswer": "Hüsnühat"
-  },
-  {
-    "type": "activityLink",
-    "title": "🎮 Ünite Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Ünite Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Cami İslam şehirlerinin merkezinde yer alır.",
+    "scrambledSentence": "Cami alır. şehirlerinin yer merkezinde İslam",
     "isPublished": true
   },
   {
-    "type": "activityLink",
-    "title": "🎮 Ünite Kavram Avı Etkinliği",
-    "activityLabel": "Ünite Kavram Avı",
-    "activityType": "/oyunlar/kavram-avi/oyun",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Kâbe Müslümanların kıblesi ve ilk mabettir.",
+    "scrambledSentence": "ilk ve mabettir. kıblesi Müslümanların Kâbe",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Mimari inançlarımızı yansıtan bir sanat dalıdır.",
+    "scrambledSentence": "sanat yansıtan bir inançlarımızı Mimari dalıdır.",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Camiler sadece ibadet yeri değildir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Mescitlerde cuma namazı kılınmaz.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Kültür ve din iç içedir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi bir hayır yapısıdır?",
+    "options": [
+      "Cami",
+      "Medrese",
+      "Mescit",
+      "Sebil"
+    ],
+    "correctAnswer": "Sebil",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "İslam mimarisinin temelinde ne vardır?",
+    "options": [
+      "Din ve inanç",
+      "Sadece estetik",
+      "Sadece ihtiyaç",
+      "Ekonomi"
+    ],
+    "correctAnswer": "Din ve inanç",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Kudüs'teki kutsal mabet hangisidir?",
+    "options": [
+      "Kâbe",
+      "Mescid-i Aksa",
+      "Mescid-i Nebevi",
+      "Ayasofya"
+    ],
+    "correctAnswer": "Mescid-i Aksa",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Camilerde abdest almak için ___ yapılır.",
+    "options": [
+      "aşevi",
+      "medrese",
+      "şadırvan",
+      "sebil"
+    ],
+    "correctAnswer": "şadırvan",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "İslam mimarisinin merkezinde ___ yer alır.",
+    "options": [
+      "saray",
+      "kışla",
+      "çarşı",
+      "cami"
+    ],
+    "correctAnswer": "cami",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Yeryüzünün ilk mabedi ___ olarak bilinir.",
+    "options": [
+      "Kâbe",
+      "Mescid-i Aksa",
+      "Mescid-i Nebevi",
+      "Kubâ"
+    ],
+    "correctAnswer": "Kâbe",
     "isPublished": true
   }
 ]

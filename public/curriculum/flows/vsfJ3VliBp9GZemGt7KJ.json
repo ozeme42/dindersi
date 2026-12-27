@@ -1,9 +1,543 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Bir arkadaşınızın telefonuna veya özel eşyalarına izinsiz bakmak neden doğru değildir?",
+    "thoughtStarter": "Özel hayatın sınırlarını belirleyen değerlerimizi ve bu sınırların neden önemli olduğunu konuşalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Mahremiyet kavramını ve İslam'daki yerini kavrayabileceksiniz.",
+      "Beden, mekân ve bilgi mahremiyetinin kapsamını açıklayabileceksiniz.",
+      "İtidal ve mahremiyet ilkelerini günlük hayatınızda nasıl uygulayacağınızı yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "İtidal",
+        "definition": ""
+      },
+      {
+        "concept": "Mahremiyet",
+        "definition": ""
+      },
+      {
+        "concept": "Setr-i Avret",
+        "definition": ""
+      },
+      {
+        "concept": "İstizân",
+        "definition": ""
+      },
+      {
+        "concept": "Hayâ",
+        "definition": ""
+      },
+      {
+        "concept": "Tecessüs",
+        "definition": ""
+      },
+      {
+        "concept": "Gadd-ı Basar",
+        "definition": ""
+      },
+      {
+        "concept": "İffet",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "vsfJ3VliBp9GZemGt7KJ",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Sunum: Mahremiyette Ölçümüz",
     "pdfUrl": "/uploads/pdfs/notebooklm/6-tdb-3-1-mahremiyette-olcumuz.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "İslam, hayatın her alanında dengeli ve ölçülü bir mahremiyet anlayışı sunar.",
+    "scrambledSentence": "her sunar. mahremiyet ve İslam, alanında hayatın anlayışı dengeli bir ölçülü",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1. Mahremiyette Ölçümüz - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Beden Mahremiyeti"
+      },
+      {
+        "number": 2,
+        "title": "Mekân Mahremiyeti"
+      },
+      {
+        "number": 3,
+        "title": "Bilgi Mahremiyeti"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Beden Mahremiyeti",
+    "content": "<ul><li>Beden mahremiyeti, <mark>tesettür</mark> ile sağlanır ve kişinin onurunu korur.</li><li>Giyimde sade, temiz ve edebe uygun tercihler yapmak esastır.</li><li>Gözleri haramdan sakınmak olan <mark>gadd-ı basar</mark>, ahlaki bir duruştur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-vsfJ3VliBp9GZemGt7KJ-10-1",
+        "question": "Girmeden önce izin istemeye ne ad verilir?",
+        "options": [
+          "İtidal",
+          "İffet",
+          "İstizân",
+          "Tecessüs"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-vsfJ3VliBp9GZemGt7KJ-10-2",
+        "question": "Hangi davranış mahremiyet ihlalidir?",
+        "options": [
+          "Kapıyı çalıp beklemek",
+          "Sade giyinmek",
+          "Gözü haramdan sakınmak",
+          "Gizli bilgileri araştırmak"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-vsfJ3VliBp9GZemGt7KJ-10-3",
+        "question": "Dengeli ve ölçülü olma kavramı nedir?",
+        "options": [
+          "İtidal",
+          "Tecessüs",
+          "Setr-i Avret",
+          "Hayâ"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Mekân Mahremiyeti",
+    "content": "<ul><li>Evler ve odalar özel alanlardır; girmeden önce <mark>istizân</mark> edilmelidir.</li><li>Kapı çalınırken doğrudan içeri bakılmamalı, kenarda durulmalıdır.</li><li>Aile içinde dahi nezaket ve izin alma kuralları güveni artırır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "İslam'da özel alanın korunmasına [1] denir.\nBaşkalarının gizli hallerini araştırmaya [2] denir.\nÖrtünme kuralına ise [3] denir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Mahremiyet",
+        "hint": "Özel hayatın gizliliği."
+      },
+      {
+        "id": "2",
+        "targetWord": "Tecessüs",
+        "hint": "Merak edip araştırma."
+      },
+      {
+        "id": "3",
+        "targetWord": "Setr-i Avret",
+        "hint": "Vücudu örtme kuralı."
+      }
+    ],
+    "distractors": [
+      "İtidal",
+      "İffet"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Bilgi Mahremiyeti",
+    "content": "<ul><li>Başkalarının özel hayatını merak edip araştırmak olan <mark>tecessüs</mark> yasaktır.</li><li>İnsanların gizli hallerini ve kusurlarını araştırmak mahremiyet ihlalidir.</li><li>Başkalarına ait bilgileri izinsiz paylaşmak ve yaymak doğru değildir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-vsfJ3VliBp9GZemGt7KJ-14-1",
+        "question": "Hayâ duygusu neyi ifade eder?",
+        "options": [
+          "Merak etme",
+          "Ölçüsüzlük",
+          "Utanma duygusu",
+          "Sessizlik"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-vsfJ3VliBp9GZemGt7KJ-14-2",
+        "question": "İffet nedir?",
+        "options": [
+          "Çok konuşmak",
+          "Her şeyi bilmek",
+          "Hızlı yaşamak",
+          "Ahlak sınırlarında kalmak"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-vsfJ3VliBp9GZemGt7KJ-14-3",
+        "question": "Kapı çalarken nasıl durulmalıdır?",
+        "options": [
+          "Kenarda",
+          "Tam karşıda",
+          "İçeriyi görecek şekilde",
+          "Kapıya yaslanarak"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-vsfJ3VliBp9GZemGt7KJ-14-4",
+        "question": "Gadd-ı basar ne demektir?",
+        "options": [
+          "Çok bakmak",
+          "Bakışları sakınmak",
+          "Gözleri kapatmak",
+          "Dikkatli bakmak"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-vsfJ3VliBp9GZemGt7KJ-14-5",
+        "question": "İtidal sahibi kişi nasıldır?",
+        "options": [
+          "Aşırı",
+          "Dikkatsiz",
+          "Dengeli",
+          "Sürekli"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "İtidal",
+        "definition": "Duygu, düşünce ve davranışlarda aşırılıktan uzak, dengeli bir hayat sürmektir."
+      },
+      {
+        "term": "Mahremiyet",
+        "definition": "Kişinin kendine ve ailesine ait özel hayat alanının gizliliği ve dokunulmazlığıdır."
+      },
+      {
+        "term": "Setr-i Avret",
+        "definition": "Dinen örtülmesi emredilen vücut bölgelerinin başkalarının bakışlarından gizlenmesidir."
+      },
+      {
+        "term": "İstizân",
+        "definition": "Bir kimsenin evine veya özel mülküne girmeden önce haber vermek ve izin istemektir."
+      },
+      {
+        "term": "Hayâ",
+        "definition": "İnsanın çirkin davranışlardan kaçınmasını ve Allah'tan utanmasını sağlayan ahlaki duygudur."
+      },
+      {
+        "term": "Tecessüs",
+        "definition": "İnsanların gizli hallerini ve özel hayatlarını merak edip araştırmak olup yasaklanmıştır."
+      },
+      {
+        "term": "Gadd-ı Basar",
+        "definition": "Harama ve bakılması yasaklanan mahrem yerlere karşı gözü çevirmek ve sakınmaktır."
+      },
+      {
+        "term": "İffet",
+        "definition": "Bedenî ve ruhi arzuları dinin sınırları içinde tutarak haramdan korunma erdemidir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İtidal\"",
+        "scrambledWord": "İAİTLD",
+        "correctAnswer": "İtidal"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mahremiyet\"",
+        "scrambledWord": "EMAHYMRTİE",
+        "correctAnswer": "Mahremiyet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Setr-i Avret\"",
+        "scrambledWord": "S-TRİE RTAVE",
+        "correctAnswer": "Setr-i Avret"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İstizân\"",
+        "scrambledWord": "NSİZİÂT",
+        "correctAnswer": "İstizân"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hayâ\"",
+        "scrambledWord": "AYÂH",
+        "correctAnswer": "Hayâ"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tecessüs\"",
+        "scrambledWord": "ESESSÜCT",
+        "correctAnswer": "Tecessüs"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gadd-ı Basar\"",
+        "scrambledWord": "G-DIAD BRSAA",
+        "correctAnswer": "Gadd-ı Basar"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İffet\"",
+        "scrambledWord": "FTİFE",
+        "correctAnswer": "İffet"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1. Mahremiyette Ölçümüz - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Mahremiyet, kişinin özel hayatının dokunulmazlığıdır.",
+      "İtidal, her türlü davranışta orta yolu izlemektir.",
+      "İstizân, başkasının alanına girerken izin istemektir.",
+      "Tecessüs, başkalarının gizli hallerini araştırmaktır ve yasaktır.",
+      "Setr-i avret, dinen örtülmesi gereken yerleri örtmektir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "İtidal",
+        "definition": "Duygu, düşünce ve davranışlarda aşırılıktan uzak, dengeli bir hayat sürmektir."
+      },
+      {
+        "concept": "Mahremiyet",
+        "definition": "Kişinin kendine ve ailesine ait özel hayat alanının gizliliği ve dokunulmazlığıdır."
+      },
+      {
+        "concept": "Setr-i Avret",
+        "definition": "Dinen örtülmesi emredilen vücut bölgelerinin başkalarının bakışlarından gizlenmesidir."
+      },
+      {
+        "concept": "İstizân",
+        "definition": "Bir kimsenin evine veya özel mülküne girmeden önce haber vermek ve izin istemektir."
+      },
+      {
+        "concept": "Hayâ",
+        "definition": "İnsanın çirkin davranışlardan kaçınmasını ve Allah'tan utanmasını sağlayan ahlaki duygudur."
+      },
+      {
+        "concept": "Tecessüs",
+        "definition": "İnsanların gizli hallerini ve özel hayatlarını merak edip araştırmak olup yasaklanmıştır."
+      },
+      {
+        "concept": "Gadd-ı Basar",
+        "definition": "Harama ve bakılması yasaklanan mahrem yerlere karşı gözü çevirmek ve sakınmaktır."
+      },
+      {
+        "concept": "İffet",
+        "definition": "Bedenî ve ruhi arzuları dinin sınırları içinde tutarak haramdan korunma erdemidir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1. Mahremiyette Ölçümüz Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Mahremiyetin üç temel boyutu ve bu boyutları koruyan davranışlar.",
+    "categories": [
+      {
+        "name": "Beden",
+        "badge": "Örtünme",
+        "color": "emerald",
+        "items": [
+          "Tesettür",
+          "Setr-i Avret",
+          "Gadd-ı Basar"
+        ]
+      },
+      {
+        "name": "Mekân",
+        "badge": "İzin",
+        "color": "amber",
+        "items": [
+          "İstizân",
+          "Kapı adabı",
+          "Özel alan"
+        ]
+      },
+      {
+        "name": "Bilgi",
+        "badge": "Gizlilik",
+        "color": "indigo",
+        "items": [
+          "Tecessüs yasağı",
+          "Sır saklama",
+          "Özel hayat"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "İslam bizden dengeli olmamızı ister.",
+    "scrambledSentence": "bizden ister. İslam dengeli olmamızı",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Mahremiyet sınırlarına her zaman saygı duyalım.",
+    "scrambledSentence": "duyalım. zaman sınırlarına Mahremiyet her saygı",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "İzin almadan başkasının odasına girmeyelim.",
+    "scrambledSentence": "almadan girmeyelim. başkasının İzin odasına",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Mahremiyet sadece ev içinde geçerlidir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "İstizân, başkasının evine girmeden izin istemektir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Tecessüs, dinimizce teşvik edilen bir davranıştır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi mahremiyetin bir türü değildir?",
+    "options": [
+      "Beden",
+      "Zenginlik",
+      "Mekân",
+      "Bilgi"
+    ],
+    "correctAnswer": "Zenginlik",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "İtidal kavramının anlamı nedir?",
+    "options": [
+      "Hızlı olmak",
+      "Meraklı olmak",
+      "Dengeli olmak",
+      "Korkak olmak"
+    ],
+    "correctAnswer": "Dengeli olmak",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Kapı çalarken kaç defa çalınması önerilir?",
+    "options": [
+      "Bir",
+      "Beş",
+      "On",
+      "Üç"
+    ],
+    "correctAnswer": "Üç",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Başkalarının gizli hallerini araştırmaya ___ denir.",
+    "options": [
+      "Tecessüs",
+      "İtidal",
+      "İffet",
+      "Hayâ"
+    ],
+    "correctAnswer": "Tecessüs",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "İslam'da her konuda dengeli olmaya ___ adı verilir.",
+    "options": [
+      "İstizân",
+      "İtidal",
+      "Tesettür",
+      "İffet"
+    ],
+    "correctAnswer": "İtidal",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Örtünme kuralına ___ denir.",
+    "options": [
+      "İstizân",
+      "Gadd-ı Basar",
+      "Setr-i Avret",
+      "Tecessüs"
+    ],
+    "correctAnswer": "Setr-i Avret",
     "isPublished": true
   }
 ]

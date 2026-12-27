@@ -1,62 +1,70 @@
 [
   {
-    "thoughtStarter": "Sizce bir insanın doğduğu çevrenin olumsuz şartlarından etkilenmeyip örnek bir insan olması neye bağlıdır? Arkadaşlarınızla fikirlerinizi paylaşın.",
-    "isPublished": true,
-    "question": "Eğer senin doğduğun şehirde sevgi, dürüstlük ve adalet yerine zorbalık, putperestlik ve haksızlık hâkim olsaydı, sen bu düzene ayak uydurmadan nasıl dürüst kalabilirdin?",
+    "type": "hookQuestion",
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "type": "hookQuestion"
+    "question": "Hiç anne ve babasından uzak, çöl ikliminde göçebe bir hayat süren bir bebeğin nasıl insanlığın en güzel önderi olduğunu düşündünüz mü?",
+    "thoughtStarter": "Peygamberimizin çocukluk hatıralarını ve yaşadığı zorlukları keşfetmeye hazır mısınız?",
+    "isPublished": true
   },
   {
-    "title": "🎯 Öğrenme Hedefleri",
-    "isPublished": true,
     "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
     "items": [
-      "Peygamberimizin doğduğu dönemin sosyal, dinî ve kültürel özelliklerini açıklayabileceksiniz.",
-      "Fil Vakası'nın oluşumunu ve dinî tarihteki önemini kavrayabileceksiniz.",
-      "Peygamberimizin çocukluk yıllarındaki aile bireylerini ve başından geçen olayları sıralayabileceksiniz.",
-      "Peygamberimizin örnek ahlâkî özelliklerini kendi hayatınızla ilişkilendirebileceksiniz."
-    ]
+      "Peygamberimizin doğduğu dönemin coğrafi, sosyal ve dini özelliklerini kavrar.",
+      "Peygamberimizin doğumu ve aile hayatı hakkındaki temel bilgileri öğrenir.",
+      "Sütanne ve çocukluk döneminde yaşadığı önemli olayları fark eder.",
+      "Peygamberimizin aile büyüklerinin yanında geçirdiği yılları açıklar."
+    ],
+    "isPublished": true
   },
   {
-    "isPublished": true,
-    "title": "📊 Peygamberimizin Çocukluk Dönemindeki Yakın Çevresi ve Ailesi",
-    "tableTitle": "Peygamberimizin Hayatındaki Önemli Kişiler ve Yerler",
-    "type": "categoryTable",
-    "categories": [
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
       {
-        "items": [
-          "Babası Abdullah: Ticaretle uğraşmış, Peygamberimiz doğmadan vefat etmiştir.",
-          "Annesi Amine: Peygamberimizi sevgiyle büyütmüş, Medine dönüşü Ebva'da vefat etmiştir.",
-          "Dedesi Abdülmuttalib: Kureyş'in lideri olup, vefatına kadar Hz. Muhammed'e bakmıştır.",
-          "Amcası Ebu Talib: Peygamberimizi koruyup kollamış ve ticaret yolculuklarına götürmüştür."
-        ],
-        "badge": "Aile Bağları",
-        "name": "Aile Büyükleri ve Yakınları",
-        "color": "emerald"
+        "concept": "Ebrehe",
+        "definition": ""
       },
       {
-        "items": [
-          "Sütannesi Halime Hatun: Sadoğulları kabilesinden olup Peygamberimize sütannelik yapmıştır.",
-          "Süt Kardeşleri: Abdullah, Üneyse ve Şeyma'dır.",
-          "Amcası Hz. Hamza: İlk sütannesi Süveybe sayesinde Hz. Muhammed'in süt kardeşidir."
-        ],
-        "name": "Sütannesi ve Süt Kardeşleri",
-        "badge": "Sütanne Ocağı",
-        "color": "amber"
+        "concept": "Fil Vakası",
+        "definition": ""
       },
       {
-        "color": "indigo",
-        "name": "Önemli Yerler ve Olaylar",
-        "badge": "Tarihî Mekânlar",
-        "items": [
-          "Mekke (Ümmülkura): Kâbe'nin bulunduğu, peygamberimizin doğduğu şehir.",
-          "Fil Vakası: Ebrehe'nin Kâbe'yi yıkma girişiminin ebabil kuşlarıyla engellenmesi.",
-          "Cahiliye Dönemi: İslam öncesi putperestlik, haksızlık ve yanlış inançların hâkim olduğu dönem."
-        ]
+        "concept": "Bedevi",
+        "definition": ""
+      },
+      {
+        "concept": "Cahiliye Dönemi",
+        "definition": ""
+      },
+      {
+        "concept": "Kâbe",
+        "definition": ""
+      },
+      {
+        "concept": "Hicaz",
+        "definition": ""
+      },
+      {
+        "concept": "Zemzem",
+        "definition": ""
+      },
+      {
+        "concept": "Putperestlik",
+        "definition": ""
       }
     ],
-    "description": "Sevgili Peygamberimiz Hz. Muhammed’in (sav) doğduğu ve büyüdüğü çevre, ailesi ve yakınları belirli kişi, yer ve olaylardan oluşur."
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "isPublished": true
   },
   {
     "type": "pdfSlide",
@@ -66,152 +74,470 @@
     "isPublished": true
   },
   {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Sevgili Peygamberimiz zorluklarla dolu çocukluk yıllarından örnek bir hayat inşa etmiştir.",
+    "scrambledSentence": "Sevgili zorluklarla yıllarından hayat etmiştir. Peygamberimiz dolu bir örnek inşa çocukluk",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1. Çocukluk Yıllarında Peygamberimiz - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
     "items": [
       {
         "number": 1,
-        "title": "Peygamberimizin Doğduğu Çevre ve Fil Vakası"
+        "title": "1. Peygamberimizin Doğduğu Çevre"
       },
       {
         "number": 2,
-        "title": "Cahiliye Dönemi ve Toplumsal Yapı"
+        "title": "2. Peygamberimizin Doğumu"
       },
       {
         "number": 3,
-        "title": "Peygamberimizin Çocukluk Yılları ve Ailesi"
-      },
-      {
-        "number": 4,
-        "title": "Peygamberimizin Ahlakî Özellikleri"
+        "title": "3. Peygamberimizin Çocukluğu"
       }
     ],
-    "title": "1. Çocukluk Yıllarında Peygamberimiz - Konu Başlıkları",
-    "isPublished": true,
-    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
-    "type": "topicOutline"
+    "isPublished": true
   },
   {
-    "content": "<ul><li>Peygamberimiz Hz. Muhammed (sav) 571 yılında Mekke şehrinde dünyaya gelmiştir.</li><li>Mekke'de Müslümanların kıblesi olan Kâbe yer almaktadır.</li><li>Yemen Valisi Ebrehe, fillerden oluşan ordusuyla Kâbe'yi yıkmak istemiştir.</li><li>Allah'ın gönderdiği ebabil kuşları Ebrehe'nin ordusunu bozguna uğratmıştır.</li><li>Bu olay İslam tarihinde Fil Vakası, gerçekleştiği yıl ise Fil Yılı olarak adlandırılmıştır.</li></ul>",
     "type": "content",
-    "isPublished": true,
-    "title": "Peygamberimizin Doğduğu Çevre ve Fil Vakası"
+    "title": "1. Peygamberimizin Doğduğu Çevre",
+    "content": "<ul><li>Peygamberimiz <mark>Mekke</mark> şehrinde dünyaya gelmiştir.</li><li>Mekke, Arap Yarımadası'nın <mark>Hicaz</mark> bölgesinde yer alır.</li><li>Yemen Valisi Ebrehe Kâbe'yi yıkmak için <mark>Fil Vakası</mark>'nı gerçekleştirmiştir.</li></ul>",
+    "isPublished": true
   },
   {
-    "isPublished": true,
-    "title": "Cahiliye Dönemi ve Toplumsal Yapı",
-    "content": "<ul><li>İslamiyet'ten önceki döneme, yanlış inanç ve davranışlar yüzünden Cahiliye Dönemi denir.</li><li>Arap toplumunda putperestlik yaygındı ve insanlar kendi yaptıkları putlara taparlardı.</li><li>Toplumda soy üstünlüğü anlayışı vardı, güçlüler zayıfları ezerdi.</li><li>Kölelik yaygındı ve kadınlara hak ettikleri değer verilmezdi.</li><li>Bunun yanında Hz. İbrahim'in tevhit inancını sürdüren Hanifler de bulunuyordu.</li></ul>",
-    "type": "content"
-  },
-  {
-    "title": "Peygamberimizin Çocukluk Yılları ve Ailesi",
-    "type": "content",
-    "isPublished": true,
-    "content": "<ul><li>Peygamberimizin babası Abdullah o doğmadan önce vefat etmiştir.</li><li>Sağlıklı büyütülmesi için geleneklere göre Sadoğulları kabilesinden Halime Hatun'a sütanne olarak verilmiştir.</li><li>Dört yaşına kadar sütannesinin yanında kalan Peygamberimiz daha sonra annesine dönmüştür.</li><li>Altı yaşındayken annesi Amine ile Medine'ye gitmiş, dönüşte annesi Ebva'da vefat etmiştir.</li><li>Annesinin vefatından sonra dedesi Abdülmuttalib'in, onun vefatından sonra ise amcası Ebu Talib'in yanında kalmıştır.</li></ul>"
-  },
-  {
-    "content": "<ul><li>Peygamberimiz çocukluğundan itibaren dürüst, güvenilir ve adil bir kişiliğe sahipti.</li><li>Hiçbir zaman Cahiliye Dönemi'nin kötü âdetlerine uymamıştır.</li><li>Ailesine ve büyüklerine her zaman yardımcı olmuş, çobanlık yaparak katkı sağlamıştır.</li><li>İnsanlara, çocuklara ve hayvanlara karşı çok merhametliydi.</li><li>Yüce ahlakı Kur'an-ı Kerim'de övülmüştür.</li></ul>",
-    "type": "content",
-    "isPublished": true,
-    "title": "Peygamberimizin Ahlakî Özellikleri"
-  },
-  {
-    "type": "trueFalseList",
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
     "questions": [
       {
-        "statement": "Peygamberimizin doğduğu dönemde Arap Yarımadası'nda putperestlik en yaygın inanç biçimiydi.",
-        "isTrue": true
+        "id": "gen-u-yz1rOJf7uA0eS6BRYJN7-10-1",
+        "question": "Peygamberimizin doğduğu şehir hangisidir?",
+        "options": [
+          "Medine",
+          "Taif",
+          "Mekke",
+          "Yemen"
+        ],
+        "correctAnswerIndex": 2
       },
       {
-        "statement": "Fil Vakası, Peygamberimiz doğduktan sonra gerçekleşmiştir.",
-        "isTrue": false
+        "id": "gen-u-yz1rOJf7uA0eS6BRYJN7-10-2",
+        "question": "Peygamberimizin babasının adı nedir?",
+        "options": [
+          "Abdülmuttalib",
+          "Ebu Talip",
+          "Hamza",
+          "Abdullah"
+        ],
+        "correctAnswerIndex": 3
       },
       {
-        "statement": "Peygamberimiz dedesi Abdülmuttalib'in vefatından sonra amcası Ebu Talib'in yanında kalmıştır.",
-        "isTrue": true
+        "id": "gen-u-yz1rOJf7uA0eS6BRYJN7-10-3",
+        "question": "Peygamberimizi sütanneye veren kabile hangisidir?",
+        "options": [
+          "Sadoğulları",
+          "Kureyş",
+          "Kays",
+          "Esed"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Peygamberimizin Doğumu",
+    "content": "<ul><li>Peygamberimiz <mark>571</mark> yılında Fil Vakası'ndan kısa süre sonra doğmuştur.</li><li>Babası <mark>Abdullah</mark>, annesi <mark>Amine</mark>'dir.</li><li>Doğumundan sonra sağlıklı büyümesi için <mark>Sadoğulları</mark> yurduna sütanneye verilmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Peygamberimiz Hz. Muhammed 571 yılında [1] şehrinde doğmuştur.\nBebeklik döneminde sağlıklı yetişmesi için [2] yanına sütanneye verilmiştir.\nAnnesinin vefatından sonra bakımını dedesi [3] üstlenmiştir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Mekke",
+        "hint": "İslam'ın doğduğu kutsal şehir."
       },
       {
-        "statement": "Cahiliye Dönemi, Hz. Muhammed'in peygamberliğinden sonraki huzur dolu döneme denir.",
-        "isTrue": false
+        "id": "2",
+        "targetWord": "Halime",
+        "hint": "Sütninesi."
+      },
+      {
+        "id": "3",
+        "targetWord": "Abdülmuttalib",
+        "hint": "Kureyş'in lideri olan dedesi."
+      }
+    ],
+    "distractors": [
+      "Medine",
+      "Ebrehe"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Peygamberimizin Çocukluğu",
+    "content": "<ul><li>Sütannesi <mark>Halime</mark>'nin yanında dört yaşına kadar kalmıştır.</li><li>Altı yaşındayken annesi ile <mark>Medine</mark> ziyareti dönüşü annesi vefat etmiştir.</li><li>Annesinin vefatından sonra dedesi <mark>Abdülmuttalib</mark> ile yaşamaya başlamıştır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-u-yz1rOJf7uA0eS6BRYJN7-14-1",
+        "question": "Kur'an-ı Kerim'de Mekke şehri hangi isimle anılır?",
+        "options": [
+          "Yesrib",
+          "Hicaz",
+          "Ümmülkura",
+          "Ebva"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-u-yz1rOJf7uA0eS6BRYJN7-14-2",
+        "question": "Fil Vakası hangi ordu tarafından gerçekleştirilmiştir?",
+        "options": [
+          "Mekkeli müşrikler",
+          "Medineli Yahudiler",
+          "Habeş krallığı",
+          "Ebrehe'nin filli ordusu"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-u-yz1rOJf7uA0eS6BRYJN7-14-3",
+        "question": "Peygamberimizin sütannesinin adı nedir?",
+        "options": [
+          "Halime",
+          "Amine",
+          "Ümmü Eymen",
+          "Şeyma"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-u-yz1rOJf7uA0eS6BRYJN7-14-4",
+        "question": "Peygamberimizin annesi Hz. Amine nereden dönerken vefat etmiştir?",
+        "options": [
+          "Ş ticaret seferi",
+          "Medine ziyareti dönüşü",
+          "Taif dönüşü",
+          "Mescid-i Haram"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-u-yz1rOJf7uA0eS6BRYJN7-14-5",
+        "question": "Hz. Muhammed'in annesinin vefat ettiği köyün adı nedir?",
+        "options": [
+          "Yesrib",
+          "San'a",
+          "Ebva",
+          "Bedir"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 1. Çocukluk Yıllarında Peygamberimiz – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Ebrehe",
+        "definition": "Kâbe'yi yıkmak isteyen Yemen Valisi"
+      },
+      {
+        "term": "Fil Vakası",
+        "definition": "Ebrehe'nin Kâbe'yi yıkmak için fillerle saldırdığı olay"
+      },
+      {
+        "term": "Bedevi",
+        "definition": "Çöllerde göçebe olarak yaşayan, hayvancılıkla geçinen Arap topluluğu."
+      },
+      {
+        "term": "Cahiliye Dönemi",
+        "definition": "Hz. Muhammed'in peygamberliğinden önceki dönem"
+      },
+      {
+        "term": "Kâbe",
+        "definition": "Müslümanların kıblesi olan, Mekke'de bulunan kutsal yapı"
+      },
+      {
+        "term": "Hicaz",
+        "definition": "Peygamberimizin çocukluk yıllarının geçtiği bölge"
+      },
+      {
+        "term": "Zemzem",
+        "definition": "Hz. Hacer ve oğlu Hz. İsmail'e Allah tarafından verilen su kaynağı"
+      },
+      {
+        "term": "Putperestlik",
+        "definition": "İnsanların cansız varlıklara tapması"
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ebrehe\"",
+        "scrambledWord": "REHBEE",
+        "correctAnswer": "Ebrehe"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Fil Vakası\"",
+        "scrambledWord": "FLİ VSAAKI",
+        "correctAnswer": "Fil Vakası"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Bedevi\"",
+        "scrambledWord": "VEBİDE",
+        "correctAnswer": "Bedevi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cahiliye Dönemi\"",
+        "scrambledWord": "AİİELCHY DNİÖME",
+        "correctAnswer": "Cahiliye Dönemi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kâbe\"",
+        "scrambledWord": "BÂKE",
+        "correctAnswer": "Kâbe"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hicaz\"",
+        "scrambledWord": "HCİZA",
+        "correctAnswer": "Hicaz"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Zemzem\"",
+        "scrambledWord": "EEZZMM",
+        "correctAnswer": "Zemzem"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Putperestlik\"",
+        "scrambledWord": "PPLRETUESTKİ",
+        "correctAnswer": "Putperestlik"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "1. Çocukluk Yıllarında Peygamberimiz - Ünite Özeti & Anahtar Kavramlar",
+    "notes": [
+      "Peygamberimiz 571 yılında Rebiülevvel ayının 12. gecesi doğmuştur.",
+      "Mekke, Hicaz bölgesinde yer alan önemli bir ticaret merkezidir.",
+      "Ebrehe Kâbe'yi yıkmak isterken Fil Vakası ile hezimete uğramıştır.",
+      "Peygamberimiz sütannesi Halime'nin yanında bereketli bir çocukluk geçirmiştir.",
+      "Annesinin vefatından sonra dedesi Abdülmuttalib'in korumasına girmiştir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Ebrehe",
+        "definition": "Kâbe'yi yıkmak isteyen Yemen Valisi"
+      },
+      {
+        "concept": "Fil Vakası",
+        "definition": "Ebrehe'nin Kâbe'yi yıkmak için fillerle saldırdığı olay"
+      },
+      {
+        "concept": "Bedevi",
+        "definition": "Çöllerde göçebe olarak yaşayan, hayvancılıkla geçinen Arap topluluğu."
+      },
+      {
+        "concept": "Cahiliye Dönemi",
+        "definition": "Hz. Muhammed'in peygamberliğinden önceki dönem"
+      },
+      {
+        "concept": "Kâbe",
+        "definition": "Müslümanların kıblesi olan, Mekke'de bulunan kutsal yapı"
+      },
+      {
+        "concept": "Hicaz",
+        "definition": "Peygamberimizin çocukluk yıllarının geçtiği bölge"
+      },
+      {
+        "concept": "Zemzem",
+        "definition": "Hz. Hacer ve oğlu Hz. İsmail'e Allah tarafından verilen su kaynağı"
+      },
+      {
+        "concept": "Putperestlik",
+        "definition": "İnsanların cansız varlıklara tapması"
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1. Çocukluk Yıllarında Peygamberimiz Anlam Haritası",
+    "tableTitle": "Ünitenin Ana Temaları ve Değerleri",
+    "description": "Ünite konularını özetleyen karşılaştırma tablosu:",
+    "categories": [
+      {
+        "name": "Coğrafi Konum",
+        "badge": "Mekke",
+        "color": "emerald",
+        "items": [
+          "Hicaz",
+          "Medine",
+          "Taif"
+        ]
+      },
+      {
+        "name": "Aile Bireyleri",
+        "badge": "Soy",
+        "color": "amber",
+        "items": [
+          "Abdullah",
+          "Amine",
+          "Abdülmuttalib"
+        ]
+      },
+      {
+        "name": "Önemli Olaylar",
+        "badge": "Tarih",
+        "color": "indigo",
+        "items": [
+          "Fil Vakası",
+          "Sütanne Dönemi",
+          "Ebva'daki Vefat"
+        ]
       }
     ],
     "isPublished": true
   },
   {
-    "type": "mcq",
-    "title": "❓ Kontrol Sorusu 1",
-    "question": "Peygamber Efendimiz Hz. Muhammed (sav) hangi yıl ve şehirde dünyaya gelmiştir?",
-    "options": [
-      "571 - Mekke",
-      "632 - Medine",
-      "571 - Medine",
-      "610 - Mekke"
-    ],
-    "correctAnswer": "571 - Mekke",
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Peygamberimiz 571 yılında Mekke'de doğdu.",
+    "scrambledSentence": "571 Peygamberimiz doğdu. yılında Mekke'de",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Sütannesi Halime'nin yanında büyüdü.",
+    "scrambledSentence": "Halime'nin Sütannesi büyüdü. yanında",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Dedesi Abdülmuttalib ona çok değer verdi.",
+    "scrambledSentence": "Dedesi verdi. ona değer çok Abdülmuttalib",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Peygamberimizin babası o doğmadan önce vefat etmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Ebrehe Kâbe'yi yıkmak için başarılı olmuştur.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Peygamberimiz dört yaşına kadar sütannesinin yanında kalmıştır.",
+    "isTrue": true,
     "isPublished": true
   },
   {
     "type": "mcq",
-    "title": "❓ Kontrol Sorusu 2",
-    "question": "Ebrehe’nin Kâbe’yi yıkmak için hazırladığı büyük ordusunu bozguna uğratan kuşlar aşağıdakilerden hangisidir?",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Peygamberimizin süt kardeşlerinden biridir?",
     "options": [
-      "Güvercinler",
-      "Ebabil kuşları",
-      "Kargalar",
-      "Şahinler"
+      "Fatıma",
+      "Şeyma",
+      "Zeynep",
+      "Rukiye"
     ],
-    "correctAnswer": "Ebabil kuşları",
+    "correctAnswer": "Şeyma",
     "isPublished": true
   },
   {
     "type": "mcq",
-    "title": "❓ Kontrol Sorusu 3",
-    "question": "Peygamberimizin çocukluk yıllarında sütannesi Halime Hatun ile birlikte yaşadığı yurdun adı nedir?",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Peygamberimizin doğduğu gün Müslümanlar tarafından hangi kandil olarak kutlanır?",
     "options": [
-      "Sadoğulları yurdu",
-      "Yesrib",
+      "Berat Kandili",
+      "Kadir Gecesi",
+      "Mevlit Kandili",
+      "Miraç Kandili"
+    ],
+    "correctAnswer": "Mevlit Kandili",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Hz. Muhammed'e 'Muhammed' ismini kim vermiştir?",
+    "options": [
+      "Annesi Amine",
+      "Amcası Ebu Talip",
+      "Sütannesi Halime",
+      "Dedesi Abdülmuttalib"
+    ],
+    "correctAnswer": "Dedesi Abdülmuttalib",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Peygamberimizin doğduğu şehir olan ___ Kur'an-ı Kerim'de Ümmülkura olarak geçer.",
+    "options": [
+      "Mekke",
+      "Medine",
       "Taif",
-      "Busra"
+      "Yemen"
     ],
-    "correctAnswer": "Sadoğulları yurdu",
-    "isPublished": true
-  },
-  {
-    "type": "mcq",
-    "title": "❓ Kontrol Sorusu 4",
-    "question": "Peygamberimizin çocukluk döneminde Şam yolculuğu sırasında onu konuk eden ve amcasına onun son peygamber olabileceğini söyleyen rahip kimdir?",
-    "options": [
-      "Ebrehe",
-      "Bahira",
-      "Abdülmuttalib",
-      "Ebu Talib"
-    ],
-    "correctAnswer": "Bahira",
+    "correctAnswer": "Mekke",
     "isPublished": true
   },
   {
     "type": "fitb",
-    "title": "✍️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Peygamberimizin babasının adı ___, annesinin adı ise Amine'dir.",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Peygamberimizin annesinin adı ___ dir.",
     "options": [
-      "Abdullah",
-      "Ebu Talib",
-      "Abdülmuttalib",
-      "Hamza"
+      "Halime",
+      "Amine",
+      "Fatıma",
+      "Aişe"
     ],
-    "correctAnswer": "Abdullah",
+    "correctAnswer": "Amine",
     "isPublished": true
   },
   {
     "type": "fitb",
-    "title": "✍️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "İslamiyet'ten önce savaşmanın yasak olduğu aylara ___ aylar denirdi.",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Peygamberimiz altı yaşındayken annesiyle birlikte ___ ziyaretine gitmiştir.",
     "options": [
-      "Haram",
-      "Mübarek",
-      "Kutsal",
-      "Bayram"
+      "Şam",
+      "Kudüs",
+      "Medine",
+      "Taif"
     ],
-    "correctAnswer": "Haram",
+    "correctAnswer": "Medine",
     "isPublished": true
   }
 ]

@@ -1,9 +1,83 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Peygamberimizin bir ağacı dikerken kıyamet kopsa bile onu dikmemizi öğütlemesinin sebebi sizce ne olabilir?",
+    "thoughtStarter": "Doğayı korumak ile inancımız arasında nasıl bir bağ olduğunu tartışalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Peygamberimizin toplumsal ilişkilerde sergilediği nezaket ve merhameti kavrar.",
+      "Sılayırahim ve komşuluk gibi toplumsal değerlerin önemini açıklar.",
+      "İslam'ın çevre bilinci ve doğal kaynakların korunmasına verdiği değeri anlar.",
+      "İsrafın önlenmesi ve ağaçlandırmanın sadaka değeri taşıdığını fark eder."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Akraba",
+        "definition": ""
+      },
+      {
+        "concept": "Tebessüm",
+        "definition": ""
+      },
+      {
+        "concept": "Komşuluk",
+        "definition": ""
+      },
+      {
+        "concept": "Vefa",
+        "definition": ""
+      },
+      {
+        "concept": "Sılayırahim",
+        "definition": ""
+      },
+      {
+        "concept": "Sadaka",
+        "definition": ""
+      },
+      {
+        "concept": "Selam",
+        "definition": ""
+      },
+      {
+        "concept": "İsraf",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "03lmGqXTa8ejb174SiHt",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Ünite Sunumu: 4. Ünite: Toplumsal Hayatta Peygamberimiz",
     "pdfUrl": "/uploads/pdfs/notebooklm/6-siyer-unite-4.pdf",
     "provider": "direct",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Peygamberimizin örnek ahlakı hem toplumsal huzuru hem de çevre bilincini beslemektedir.",
+    "scrambledSentence": "çevre ahlakı toplumsal de hem hem huzuru beslemektedir. Peygamberimizin örnek bilincini",
     "isPublished": true
   },
   {
@@ -13,26 +87,169 @@
     "items": [
       {
         "number": 1,
-        "title": "Peygamberimizin Toplumsal İlişkileri"
+        "title": "1. Peygamberimizin Toplumsal İlişkileri"
       },
       {
         "number": 2,
-        "title": "Peygamberimiz ve Çevre Bilinci"
+        "title": "2. Peygamberimiz ve Çevre Bilinci"
       }
     ],
     "isPublished": true
   },
   {
     "type": "content",
-    "title": "1. Peygamberimizin Toplumsal İlişkileri",
-    "content": "<ul><li>Peygamberimizin Toplumsal İlişkileri Konuya Başlarken Akraba, sılayırahim, komşuluk ve vefa kavramları hakkındaki düşüncelerinizi boş bırakılan alanlara yazınız.</li><li>Akraba olmak benim için anlamına gelmektedir.</li><li>Sevgili Peygamberimiz, insanlarla sevgi ve saygı çerçevesinde iletişim kurmuştur.</li><li>Karşılaştığı kişilerle selamlaşmış, hâl ve hatırlarını sormuş, onlara değer verdiğini açıkça göstermiştir.</li><li>Büyük küçük, zengin fakir fark etmeksizin toplumun her kesimiyle ilgilenmiş, insanların davetlerini geri çevirmemiş, kalplerini kırmamıştır.</li></ul>",
+    "title": "Toplumsal İlişkilerde Nezaket",
+    "content": "<ul><li>Peygamberimiz <mark>selamlaşmaya</mark> büyük önem verirdi.</li><li>İnsanlara karşı her zaman <mark>tebessüm</mark> ederdi.</li><li>Herkesin halini hatırını sorar, kimseyi dışlamazdı.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-u-03lmGqXTa8ejb174SiHt-10-1",
+        "question": "Peygamberimiz asık suratlı olmanın neye sebep olduğunu belirtmiştir?",
+        "options": [
+          "Hüzünlenmeye",
+          "Mutluluğa",
+          "Neşeye",
+          "Başarıya"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-u-03lmGqXTa8ejb174SiHt-10-2",
+        "question": "Akrabaları ziyaret edip gönüllerini almaya ne denir?",
+        "options": [
+          "İsraf",
+          "Sılayırahim",
+          "Sadaka",
+          "Vefa"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-u-03lmGqXTa8ejb174SiHt-10-3",
+        "question": "İslam'a göre en hayırlı amellerden biri nedir?",
+        "options": [
+          "Yalnız kalmak",
+          "Sessiz durmak",
+          "Selam vermek",
+          "Sadece uyumak"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Sosyal Sorumluluk ve Vefa",
+    "content": "<ul><li><mark>Sılayırahim</mark> yaparak akrabalık bağlarını korurdu.</li><li>Komşuluk haklarına riayet edilmesini emrederdi.</li><li><mark>Vefa</mark> duygusuyla dostlukları sürdürürdü.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Toplumda huzur için [1] yaygınlaştırılmalıdır.\nDoğal kaynakları korumak için [2] kaçınılmalıdır.\nAkrabalarımızı ziyaret etmek [3] sevabına vesiledir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "selam",
+        "hint": "İletişim şekli"
+      },
+      {
+        "id": "2",
+        "targetWord": "israf",
+        "hint": "Gereksiz harcama"
+      },
+      {
+        "id": "3",
+        "targetWord": "sılayırahim",
+        "hint": "Akraba ziyareti"
+      }
+    ],
+    "distractors": [
+      "tebessüm",
+      "sadaka"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Çevre Bilinci ve Emanet",
+    "content": "<ul><li>Yeryüzü, Allah'ın insana emanet ettiği bir <mark>emanettir</mark>.</li><li>Doğal kaynakları kullanırken <mark>israf</mark> edilmemelidir.</li><li>Dengeyi bozmadan tabiatla uyum içinde yaşanmalıdır.</li></ul>",
     "isPublished": true
   },
   {
     "type": "content",
-    "title": "2. Peygamberimiz ve Çevre Bilinci",
-    "content": "<ul><li>Peygamberimiz ve Çevre Bilinci Konuya Başlarken “Ey peygamber!</li><li>Seni tanık, müjdeci, uyarıcı, Allah’ın izniyle O’na çağıran davetçi ve etrafını aydınlatan bir kandil olarak gönderdik.”21 Bu ayetten yola çıkarak Hz. Peygamber’in varlık âlemi için ne anlama geldiğini düşününüz.</li><li>İnsana hem kendi canı hem çevresindeki canlı cansız bütün varlıklar emanet edilmiştir.</li><li>Emanet bilinci, insana çevresine karşı sorumluluklar yükler.</li><li>Bitkileri, hayvanları, suyu, toprağı ve havayı korumak, doğal kaynakları israf etmemek insanın çevreye karşı temel görevlerindendir.</li></ul>",
+    "title": "Doğayı Koruma ve Ağaçlandırma",
+    "content": "<ul><li>Peygamberimiz <mark>ağaç</mark> dikmeyi teşvik etmiştir.</li><li>Dikilen her ağaçtan yararlananlar için <mark>sadaka</mark> sevabı vardır.</li><li>Canlılara karşı şefkatli olunması öğütlenmiştir.</li></ul>",
     "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-u-03lmGqXTa8ejb174SiHt-14-1",
+        "question": "Peygamberimiz cenazeye neden ayağa kalkmıştır?",
+        "options": [
+          "İnsan olduğu için",
+          "Zengin olduğu için",
+          "Tanıdığı için",
+          "Zorunlu olduğu için"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-u-03lmGqXTa8ejb174SiHt-14-2",
+        "question": "Ağaç dikmek ne tür bir eylemdir?",
+        "options": [
+          "İsraf",
+          "Sadaka",
+          "Günah",
+          "Zarar"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-u-03lmGqXTa8ejb174SiHt-14-3",
+        "question": "İslam'da ahlak ne demektir?",
+        "options": [
+          "Çok konuşmak",
+          "Hızlı yürümek",
+          "Ölçülü olmak",
+          "Sessiz kalmak"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-u-03lmGqXTa8ejb174SiHt-14-4",
+        "question": "Toplumda güven ortamı nasıl oluşur?",
+        "options": [
+          "Kavga ile",
+          "İsrafla",
+          "Küserek",
+          "Anlayışla"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-u-03lmGqXTa8ejb174SiHt-14-5",
+        "question": "Peygamberimiz kimlere merhamet etmeyen bizden değildir demiştir?",
+        "options": [
+          "Küçüklere",
+          "Hayvanlara",
+          "Bitkilere",
+          "Taşlara"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
   },
   {
     "type": "flashcard",
@@ -56,7 +273,7 @@
       },
       {
         "term": "Sılayırahim",
-        "definition": "Akrabalarla iyi ilişki kurma, onları ziyaret etme ve gönüllerini alma eylemidir."
+        "definition": "Akrabalarla iyi ilişki kurma, onları ziyaret etme eylemidir."
       },
       {
         "term": "Sadaka",
@@ -68,35 +285,261 @@
       },
       {
         "term": "İsraf",
-        "definition": "Kaynakların gereksiz yere harcanması eylemi."
+        "definition": "Kaynakların gereksiz yere harcanması eylemidir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Akraba\"",
+        "scrambledWord": "RBAAAK",
+        "correctAnswer": "Akraba"
       },
       {
-        "term": "Sadaka",
-        "definition": "Her canlıya iyilikte elde edilen sevap."
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tebessüm\"",
+        "scrambledWord": "EETSMBSÜ",
+        "correctAnswer": "Tebessüm"
       },
       {
-        "term": "Vakıf",
-        "definition": "Topluma fayda sağlayan hayır kurumlarının adı."
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Komşuluk\"",
+        "scrambledWord": "KLMŞUUOK",
+        "correctAnswer": "Komşuluk"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vefa\"",
+        "scrambledWord": "FAEV",
+        "correctAnswer": "Vefa"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sılayırahim\"",
+        "scrambledWord": "IAIHMYSRİLA",
+        "correctAnswer": "Sılayırahim"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sadaka\"",
+        "scrambledWord": "KAASAD",
+        "correctAnswer": "Sadaka"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Selam\"",
+        "scrambledWord": "EMSLA",
+        "correctAnswer": "Selam"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İsraf\"",
+        "scrambledWord": "İSRFA",
+        "correctAnswer": "İsraf"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "4. Ünite: Toplumsal Hayatta Peygamberimiz - Ünite Özeti & Anahtar Kavramlar",
+    "notes": [
+      "İnsanlara güler yüz göstermek sadakadır.",
+      "Akrabalık bağlarını koparmak büyük bir hatadır.",
+      "Doğa, Allah'ın bize emanetidir.",
+      "Kıyamet kopsa bile bir fidan dikilmelidir.",
+      "Selamlaşmak insanlar arasındaki sevgiyi artırır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Akraba",
+        "definition": "Aralarında soyca ilgi ve kan bağı olan kişilerdir."
+      },
+      {
+        "concept": "Tebessüm",
+        "definition": "İnsanların gönlünü huzurla dolduran yüz ifadesidir."
+      },
+      {
+        "concept": "Komşuluk",
+        "definition": "Aynı çevrede yaşayan insanlar arasındaki ilişkidir."
+      },
+      {
+        "concept": "Vefa",
+        "definition": "Dostlukta ve sevgide içtenlik, süreklilik ve kararlılıktır."
+      },
+      {
+        "concept": "Sılayırahim",
+        "definition": "Akrabalarla iyi ilişki kurma, onları ziyaret etme eylemidir."
+      },
+      {
+        "concept": "Sadaka",
+        "definition": "Yoksullara ve ihtiyaç sahiplerine yapılan maddi destektir."
+      },
+      {
+        "concept": "Selam",
+        "definition": "İnsanlar arasında bağı güçlendiren bir iletişim şeklidir."
+      },
+      {
+        "concept": "İsraf",
+        "definition": "Kaynakların gereksiz yere harcanması eylemidir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 4. Ünite: Toplumsal Hayatta Peygamberimiz Anlam Haritası",
+    "tableTitle": "Ünitenin Ana Temaları ve Değerleri",
+    "description": "Ünite konularını özetleyen karşılaştırma tablosu:",
+    "categories": [
+      {
+        "name": "İnsan İlişkileri",
+        "badge": "Sosyal",
+        "color": "emerald",
+        "items": [
+          "Selam",
+          "Tebessüm",
+          "Vefa"
+        ]
+      },
+      {
+        "name": "Aile ve Akraba",
+        "badge": "Bağlar",
+        "color": "amber",
+        "items": [
+          "Sılayırahim",
+          "Saygı",
+          "Merhamet"
+        ]
+      },
+      {
+        "name": "Çevre ve Doğa",
+        "badge": "Ekoloji",
+        "color": "indigo",
+        "items": [
+          "Ağaçlandırma",
+          "İsrafı önleme",
+          "Emanet bilinci"
+        ]
       }
     ],
     "isPublished": true
   },
   {
-    "type": "activityLink",
-    "title": "🎮 Ünite Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Ünite Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "03lmGqXTa8ejb174SiHt",
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Peygamberimiz her zaman güler yüzlüydü.",
+    "scrambledSentence": "her yüzlüydü. zaman Peygamberimiz güler",
     "isPublished": true
   },
   {
-    "type": "activityLink",
-    "title": "🎮 Ünite Kavram Avı Etkinliği",
-    "activityLabel": "Ünite Kavram Avı",
-    "activityType": "/oyunlar/kavram-avi/oyun",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "03lmGqXTa8ejb174SiHt",
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Ağaç dikmek büyük bir sadakadır.",
+    "scrambledSentence": "büyük dikmek Ağaç sadakadır. bir",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Komşuluk haklarına her zaman riayet etmeliyiz.",
+    "scrambledSentence": "her etmeliyiz. riayet haklarına Komşuluk zaman",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Peygamberimiz sadece Müslümanlara selam verirdi.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Doğal kaynakları korumak bir sorumluluktur.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "İsraf etmek İslam'da hoş karşılanmaz.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi toplumsal bir değerdir?",
+    "options": [
+      "İsraf",
+      "Kavga",
+      "Küsme",
+      "Vefa"
+    ],
+    "correctAnswer": "Vefa",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Peygamberimiz çevre konusunda neyi teşvik etmiştir?",
+    "options": [
+      "Ağaç dikmeyi",
+      "İsraf etmeyi",
+      "Suyu kirletmeyi",
+      "Ağaç kesmeyi"
+    ],
+    "correctAnswer": "Ağaç dikmeyi",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Sılayırahim nedir?",
+    "options": [
+      "Parka gitmek",
+      "Akraba ziyareti",
+      "Yemek yemek",
+      "Uyumak"
+    ],
+    "correctAnswer": "Akraba ziyareti",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "İnsanlar birbirine ___ etmelidir.",
+    "options": [
+      "kızmak",
+      "bağırmak",
+      "tebessüm",
+      "küsmek"
+    ],
+    "correctAnswer": "tebessüm",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Kaynakları gereksiz harcamaya ___ denir.",
+    "options": [
+      "sadaka",
+      "vefa",
+      "selam",
+      "israf"
+    ],
+    "correctAnswer": "israf",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Küçüklere şefkat göstermek bir ___ görevidir.",
+    "options": [
+      "insani",
+      "kötü",
+      "zor",
+      "yeni"
+    ],
+    "correctAnswer": "insani",
     "isPublished": true
   }
 ]

@@ -1,9 +1,83 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Sizce bir insanın hem devlet başkanı hem de şefkatli bir aile reisi olması mümkün müdür?",
+    "thoughtStarter": "Peygamberimizin aile içindeki örnekliğini keşfetmeye hazır mısınız?",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Peygamberimizin aile içindeki tutum ve davranışlarını örneklerle açıklar.",
+      "Hz. Peygamber'in eş olarak sorumluluklarını ve nezaketini kavrar.",
+      "Peygamberimizin çocuklarına karşı şefkatli baba modelini analiz eder.",
+      "Peygamberimizin torunlarına karşı sevgi dolu dede rolünü değerlendirir."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Sünnet",
+        "definition": ""
+      },
+      {
+        "concept": "Salli ve Barik",
+        "definition": ""
+      },
+      {
+        "concept": "Hürmet",
+        "definition": ""
+      },
+      {
+        "concept": "Ehlibeyt",
+        "definition": ""
+      },
+      {
+        "concept": "Aile",
+        "definition": ""
+      },
+      {
+        "concept": "Rahmet",
+        "definition": ""
+      },
+      {
+        "concept": "Nikah",
+        "definition": ""
+      },
+      {
+        "concept": "Göz Aydınlığı",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Ünite Sunumu: 4. Aile Hayatında Peygamberimiz",
     "pdfUrl": "/uploads/pdfs/notebooklm/5-siyer-unite-4.pdf",
     "provider": "direct",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Peygamberimizin aile hayatı, her Müslüman için en güzel örnek ve rehberdir.",
+    "scrambledSentence": "hayatı, ve Müslüman aile rehberdir. en güzel için örnek her Peygamberimizin",
     "isPublished": true
   },
   {
@@ -13,46 +87,171 @@
     "items": [
       {
         "number": 1,
-        "title": "Aile Hayatında Peygamberimiz"
+        "title": "1.Aile Hayatında Peygamberimiz"
       },
       {
         "number": 2,
-        "title": "Eş Olarak Peygamberimiz"
+        "title": "2. Eş Olarak Peygamberimiz"
       },
       {
         "number": 3,
-        "title": "Baba Olarak Peygamberimiz"
+        "title": "3. Baba Olarak Peygamberimiz"
       },
       {
         "number": 4,
-        "title": "Dede Olarak Peygamberimiz"
+        "title": "4. Dede Olarak Peygamberimiz"
       }
     ],
     "isPublished": true
   },
   {
     "type": "content",
-    "title": "1.Aile Hayatında Peygamberimiz",
-    "content": "<ul><li>Hz. Muhammed (sav), peygamber olarak sorumlulukları olan bir insandı.</li><li>Bununla birlikte onun, eşine, çocuklarına ve torunlarına karşı da yerine getirmesi gereken sorumlulukları vardı.</li><li>Müslümanlar Bedir Savaşı’ndan büyük bir zaferle çıkınca Hz. Ebu Bekir, müşrik esirlerin fidye karşılığında serbest bırakılmasını teklif etti.</li><li>Kararı duyan Mekkeliler esirlerini kurtarmak için fidye gönderiyorlardı.</li><li>Gönderilen fidyelerin arasındaki bir gerdanlık Resulullah’ın dikkatini çekti.</li></ul>",
+    "title": "1. Aile Hayatında Peygamberimiz",
+    "content": "<ul><li>Aile, <mark>toplumsal hayatın temeli</mark> ve huzur kaynağıdır.</li><li>Peygamberimiz, aile bireylerine karşı her zaman şefkatli davranmıştır.</li><li>Aile içi iletişimde sevgi ve güven en önemli unsurdur.</li></ul>",
     "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-u-g5vZnJOuq1Bg3hSVaYGZ-10-1",
+        "question": "Peygamberimiz aile bireylerine nasıl davranırdı?",
+        "options": [
+          "Şefkatle",
+          "Sertçe",
+          "Mesafeli",
+          "İlgisiz"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-u-g5vZnJOuq1Bg3hSVaYGZ-10-2",
+        "question": "Aile hayatının temeli neye dayanmalıdır?",
+        "options": [
+          "Sadece kurallar",
+          "Sevgi ve saygı",
+          "Maddi güç",
+          "Korku"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-u-g5vZnJOuq1Bg3hSVaYGZ-10-3",
+        "question": "Hz. Hatice Peygamberimiz için ne ifade eder?",
+        "options": [
+          "Sadece akraba",
+          "Yabancı",
+          "Hayat arkadaşı",
+          "Düşman"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
   },
   {
     "type": "content",
     "title": "2. Eş Olarak Peygamberimiz",
-    "content": "<ul><li>EŞ OLARAK PEYGAMBERİMİZ Konuya Başlarken Aşağıdaki metni okuyunuz ve soruları metne göre cevaplayınız.</li><li>Peygamber Efendimiz aile bireyleriyle ilgilenir, onlara zaman ayırırdı.</li><li>Peygamberimizin eşi Hz. Aişe, Peygamberimiz ile ilgili bir hatırasını şöyle anlatırdı: Bir yolculuk sırasında Resulullah ile yarış yapmıştık.</li><li>Yukarıda verilen metnin tamamını okumak için karekodu okutunuz.</li><li>Peygamberimiz eşine …………………………………………………………… ayırmıştır.</li></ul>",
+    "content": "<ul><li>Peygamberimiz eşlerine karşı <mark>nezaket ve hoşgörü</mark> göstermiştir.</li><li>Hz. Hatice ile olan evliliği, karşılıklı güven ve desteğe dayanır.</li><li>Eşler arasında huzur, sevgi ve merhametle sağlanır.</li></ul>",
     "isPublished": true
   },
   {
-    "type": "content",
-    "title": "3. Baba Olarak Peygamberimiz",
-    "content": "<ul><li>Konuya Başlarken Çocuklar, aile hayatının vazgeçilmez bir parçasıdır.</li><li>Onlar, evi neşe ile doldurur ve aile hayatının sürekliliğini sağlar.</li><li>Çocukların varlığı anne ve babaya sorumluluklar yükler.</li><li>Aile; çocukların eğitimi, hayata hazırlanması gibi süreçlerde görevler üstlenir.</li><li>Peygamberimiz, çocuklara nasıl davranmak gerektiği konusunda Müslümanlara söz ve davranışlarıyla rehberlik etmiştir.</li></ul>",
-    "isPublished": true
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Peygamberimiz aile içinde [1] sahibi bir rehberdir.\nEşine karşı her zaman [2] göstermiştir.\nÇocuklarına ve torunlarına [3] ile yaklaşmıştır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "örneklik",
+        "hint": "Model olma durumu"
+      },
+      {
+        "id": "2",
+        "targetWord": "nezaket",
+        "hint": "İncelik ve kibarlık"
+      },
+      {
+        "id": "3",
+        "targetWord": "şefkat",
+        "hint": "Merhamet duygusu"
+      }
+    ],
+    "distractors": [
+      "öfke",
+      "kayıtsızlık"
+    ]
   },
   {
     "type": "content",
-    "title": "4. Dede Olarak Peygamberimiz",
-    "content": "<ul><li>Konuya Başlarken Aile hayatında dede, büyükanne gibi kişilerin önemli bir yeri vardır.</li><li>Onlar ailenin yaşça büyük ve en tecrübeli üyeleri olarak genç nesillere yol gösterirler.</li><li>Hayat boyu elde ettikleri bilgi ve deneyimlerini küçüklerle paylaşarak onların gelişimine katkıda bulunurlar.</li><li>Aile içinde karşılıklı sevgi ve saygının pekiştirilmesinde önemli bir rol oynarlar.</li><li>Aralarında bir yaş olan iki çocuk Medine Mescidi’ne (Mescid-i Nebevi) girdiklerinde herkes hutbeyi dinlemekteydi.</li></ul>",
+    "title": "3. Baba ve Dede Olarak Peygamberimiz",
+    "content": "<ul><li>Peygamberimiz çocuklarına karşı <mark>şefkatli ve adil</mark> bir babadır.</li><li>Torunları Hz. Hasan ve Hz. Hüseyin'e derin bir sevgi duymuştur.</li><li>Çocuklar ve torunlar, Peygamberimizin şefkatinden her zaman pay almıştır.</li></ul>",
     "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-u-g5vZnJOuq1Bg3hSVaYGZ-14-1",
+        "question": "Peygamberimiz çocuklarına nasıl hitap ederdi?",
+        "options": [
+          "Sevgiyle",
+          "A",
+          "B",
+          "C"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-u-g5vZnJOuq1Bg3hSVaYGZ-14-2",
+        "question": "Ehlibeyt ne anlama gelir?",
+        "options": [
+          "A",
+          "Ev halkı",
+          "B",
+          "C"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-u-g5vZnJOuq1Bg3hSVaYGZ-14-3",
+        "question": "Peygamberimiz torunlarına karşı nasıldı?",
+        "options": [
+          "A",
+          "B",
+          "Çok şefkatli",
+          "C"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-u-g5vZnJOuq1Bg3hSVaYGZ-14-4",
+        "question": "Aile huzuru için ne gereklidir?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "Hoşgörü"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-u-g5vZnJOuq1Bg3hSVaYGZ-14-5",
+        "question": "Peygamberimiz vahyi ilk kime anlattı?",
+        "options": [
+          "Hz. Hatice",
+          "A",
+          "B",
+          "C"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
   },
   {
     "type": "flashcard",
@@ -60,63 +259,289 @@
     "cards": [
       {
         "term": "Sünnet",
-        "definition": "Hz. Peygamber’in sözleri, davranışları ve yaşam biçimi (Ehlibeyt bu mirasın aktarılmasında önemli rol oynar)."
+        "definition": "Hz. Peygamber’in sözleri, davranışları ve yaşam biçimidir."
       },
       {
-        "term": "Salli ve Barik Duaları",
-        "definition": "Namazlarda okunan, Peygamberimize ve ailesine (Ehlibeyt'e) dua edilen metinler."
+        "term": "Salli ve Barik",
+        "definition": "Namazlarda okunan, Peygamberimize ve ailesine dua edilen metinlerdir."
       },
       {
         "term": "Hürmet",
-        "definition": "Saygı göstermek, değer vermek (Müslümanların Ehlibeyt'e karşı tutumu)."
+        "definition": "Bir kişiye karşı duyulan saygı ve değer verme duygusudur."
       },
       {
         "term": "Ehlibeyt",
-        "definition": "Sözlükte \"ev halkı\" anlamına gelen, İslam'da Hz. Peygamber’in ailesi ve soyu için kullanılan ifade."
+        "definition": "Sözlükte ev halkı anlamına gelen, Peygamberimizin ailesidir."
       },
       {
         "term": "Aile",
-        "definition": "Bireyin yaşamını şekillendiren, toplumsal hayatın temeli olan ve sevgi ortamının oluştuğu yapı."
+        "definition": "Sevgi, saygı ve güven temelinde kurulan toplumsal yapıdır."
       },
       {
         "term": "Rahmet",
-        "definition": "Hz. Peygamber’in tüm âlemlere gönderiliş sebebi olan şefkat ve merhamet kaynağı."
-      },
-      {
-        "term": "Aile",
-        "definition": "Bireylerin sevgi, saygı ve güven temelinde bir araya geldiği topluluk"
+        "definition": "Peygamberimizin tüm âlemlere gönderilme sebebi olan şefkattir."
       },
       {
         "term": "Nikah",
-        "definition": "Evlilik bağı kurma"
+        "definition": "Evlilik bağını kuran ve ailenin temelini atan akittir."
       },
       {
-        "term": "Hz. Hatice",
-        "definition": "Peygamberimizin ilk eşi"
+        "term": "Göz Aydınlığı",
+        "definition": "Kur'an'da çocukları ifade etmek için kullanılan huzur verici kavramdır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sünnet\"",
+        "scrambledWord": "NTSNEÜ",
+        "correctAnswer": "Sünnet"
       },
       {
-        "term": "Vefa",
-        "definition": "Sevgi ve dostluk bağını sürdürme"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Salli ve Barik\"",
+        "scrambledWord": "SLİAL EV BRAKİ",
+        "correctAnswer": "Salli ve Barik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hürmet\"",
+        "scrambledWord": "RMHEÜT",
+        "correctAnswer": "Hürmet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ehlibeyt\"",
+        "scrambledWord": "HETYİLEB",
+        "correctAnswer": "Ehlibeyt"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Aile\"",
+        "scrambledWord": "AELİ",
+        "correctAnswer": "Aile"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rahmet\"",
+        "scrambledWord": "AETRMH",
+        "correctAnswer": "Rahmet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Nikah\"",
+        "scrambledWord": "İHNKA",
+        "correctAnswer": "Nikah"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Göz Aydınlığı\"",
+        "scrambledWord": "ZÖG LIYNIDIAĞ",
+        "correctAnswer": "Göz Aydınlığı"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "4. Aile Hayatında Peygamberimiz - Ünite Özeti & Anahtar Kavramlar",
+    "notes": [
+      "Peygamberimiz ailede adaleti gözetirdi.",
+      "Çocuklar dünya hayatının süsüdür.",
+      "Eşler birbirine karşı merhametli olmalıdır.",
+      "Peygamberimiz torunlarına çok değer verirdi.",
+      "Aile içi iletişim huzurun anahtarıdır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Sünnet",
+        "definition": "Hz. Peygamber’in sözleri, davranışları ve yaşam biçimidir."
+      },
+      {
+        "concept": "Salli ve Barik",
+        "definition": "Namazlarda okunan, Peygamberimize ve ailesine dua edilen metinlerdir."
+      },
+      {
+        "concept": "Hürmet",
+        "definition": "Bir kişiye karşı duyulan saygı ve değer verme duygusudur."
+      },
+      {
+        "concept": "Ehlibeyt",
+        "definition": "Sözlükte ev halkı anlamına gelen, Peygamberimizin ailesidir."
+      },
+      {
+        "concept": "Aile",
+        "definition": "Sevgi, saygı ve güven temelinde kurulan toplumsal yapıdır."
+      },
+      {
+        "concept": "Rahmet",
+        "definition": "Peygamberimizin tüm âlemlere gönderilme sebebi olan şefkattir."
+      },
+      {
+        "concept": "Nikah",
+        "definition": "Evlilik bağını kuran ve ailenin temelini atan akittir."
+      },
+      {
+        "concept": "Göz Aydınlığı",
+        "definition": "Kur'an'da çocukları ifade etmek için kullanılan huzur verici kavramdır."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 4. Aile Hayatında Peygamberimiz Anlam Haritası",
+    "tableTitle": "Ünitenin Ana Temaları ve Değerleri",
+    "description": "Ünite konularını özetleyen karşılaştırma tablosu:",
+    "categories": [
+      {
+        "name": "Eşlik",
+        "badge": "Sevgi",
+        "color": "emerald",
+        "items": [
+          "Nezaket",
+          "Destek",
+          "Güven"
+        ]
+      },
+      {
+        "name": "Babalık",
+        "badge": "Şefkat",
+        "color": "amber",
+        "items": [
+          "Eğitim",
+          "İlgi",
+          "Adalet"
+        ]
+      },
+      {
+        "name": "Dedelik",
+        "badge": "Merhamet",
+        "color": "indigo",
+        "items": [
+          "Oyun",
+          "Sevgi",
+          "Tecrübe"
+        ]
       }
     ],
     "isPublished": true
   },
   {
-    "type": "activityLink",
-    "title": "🎮 Ünite Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Ünite Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Peygamberimiz aile bireylerine çok değer verirdi",
+    "scrambledSentence": "bireylerine değer Peygamberimiz çok aile verirdi",
     "isPublished": true
   },
   {
-    "type": "activityLink",
-    "title": "🎮 Ünite Kavram Avı Etkinliği",
-    "activityLabel": "Ünite Kavram Avı",
-    "activityType": "/oyunlar/kavram-avi/oyun",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Sevgi aile hayatının en önemli temelidir",
+    "scrambledSentence": "en Sevgi aile hayatının temelidir önemli",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Çocuklar ailemizin neşe kaynağıdır",
+    "scrambledSentence": "neşe ailemizin Çocuklar kaynağıdır",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Peygamberimiz aile içinde sert bir tutum sergilerdi.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Hz. Hatice Peygamberimizin en büyük destekçisiydi.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Peygamberimiz torunlarına karşı çok şefkatliydi.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Peygamberimizin eşlerine karşı tutumu nasıldı?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "Nezaketli"
+    ],
+    "correctAnswer": "Nezaketli",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Peygamberimiz çocuklarına nasıl davranırdı?",
+    "options": [
+      "Şefkatli",
+      "A",
+      "B",
+      "C"
+    ],
+    "correctAnswer": "Şefkatli",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Aile içinde huzuru sağlayan temel duygu nedir?",
+    "options": [
+      "A",
+      "Sevgi",
+      "B",
+      "C"
+    ],
+    "correctAnswer": "Sevgi",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Peygamberimiz ailesine her zaman ___ davranmıştır.",
+    "options": [
+      "a",
+      "b",
+      "şefkatli",
+      "c"
+    ],
+    "correctAnswer": "şefkatli",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Aile toplumun en küçük ___ birimidir.",
+    "options": [
+      "a",
+      "b",
+      "c",
+      "temel"
+    ],
+    "correctAnswer": "temel",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Peygamberimiz torunlarına karşı ___ göstermiştir.",
+    "options": [
+      "sevgi",
+      "a",
+      "b",
+      "c"
+    ],
+    "correctAnswer": "sevgi",
     "isPublished": true
   }
 ]

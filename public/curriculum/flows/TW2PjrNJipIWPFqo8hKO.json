@@ -1,9 +1,543 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Eğer çok güçlü bir orduya karşı tek başınıza kalsaydınız, güveneceğiniz en büyük güç ne olurdu?",
+    "thoughtStarter": "Tarihte devasa bir fil ordusunun, küçük kuşlar karşısında nasıl yenildiğini hiç düşündünüz mü?",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Fil Suresi'nin temel konusunu ve ana fikrini kavrayabileceksiniz.",
+      "Fil Vakası'nın gerçekleştiği tarihsel süreci ve nedenlerini açıklayabileceksiniz.",
+      "Fil Suresi'nin Müslümanlar için taşıdığı ibret verici mesajları yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Fil Yılı",
+        "definition": ""
+      },
+      {
+        "concept": "Fil Suresi",
+        "definition": ""
+      },
+      {
+        "concept": "Kâbe",
+        "definition": ""
+      },
+      {
+        "concept": "Abdülmuttalib",
+        "definition": ""
+      },
+      {
+        "concept": "Ebrehe",
+        "definition": ""
+      },
+      {
+        "concept": "Fil Vakası",
+        "definition": ""
+      },
+      {
+        "concept": "Ebâbîl",
+        "definition": ""
+      },
+      {
+        "concept": "Siccil",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "topicId": "TW2PjrNJipIWPFqo8hKO",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Sunum: Fil Suresi",
     "pdfUrl": "/uploads/pdfs/notebooklm/6-4-4-fil-suresi.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Fil Suresi, Allah'ın evini koruduğunu ve kötü niyetli tuzakları boşa çıkardığını öğretir.",
+    "scrambledSentence": "çıkardığını ve evini niyetli kötü boşa öğretir. Fil koruduğunu Allah'ın Suresi, tuzakları",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "4.Bir Sure Öğreniyorum: Fil Suresi - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Ebrehe'nin Planı ve Kâbe"
+      },
+      {
+        "number": 2,
+        "title": "Fil Vakası ve İbret"
+      },
+      {
+        "number": 3,
+        "title": "Fil Suresi'nin Mesajı"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Ebrehe'nin Planı ve Kâbe",
+    "content": "<ul><li>Yemen Valisi <mark>Ebrehe</mark>, ticareti kendi şehrine çekmek için büyük bir kilise inşa etti.</li><li>İnsanlar Kâbe'yi ziyaret etmeye devam edince, Ebrehe Kâbe'yi yıkmaya karar verdi.</li><li>Ebrehe, fillerle donatılmış büyük bir ordu ile Mekke'ye doğru yola çıktı.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-TW2PjrNJipIWPFqo8hKO-10-1",
+        "question": "Ebrehe'nin Kâbe'yi yıkmak istemesinin asıl sebebi nedir?",
+        "options": [
+          "Ticareti kendi şehrine çekmek",
+          "Kâbe'yi sevmemesi",
+          "Mekkelilerle savaşmak",
+          "Yeni bir din kurmak"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-TW2PjrNJipIWPFqo8hKO-10-2",
+        "question": "Abdülmuttalib, Ebrehe'ye ne demiştir?",
+        "options": [
+          "Develerimi geri ver",
+          "Kâbe'yi kendi sahibi koruyacaktır",
+          "Savaşmaya hazırım",
+          "Mekke'yi terk ediyoruz"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-TW2PjrNJipIWPFqo8hKO-10-3",
+        "question": "Fil Vakası hangi dönemde gerçekleşmiştir?",
+        "options": [
+          "Hz. Muhammed'in gençliğinde",
+          "Peygamberlik geldikten sonra",
+          "Hz. Muhammed'in doğumundan önce",
+          "Hicret sırasında"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Fil Vakası ve İbret",
+    "content": "<ul><li>Abdülmuttalib, Kâbe'yi koruyacak olanın bizzat Allah olduğunu ifade etmiştir.</li><li>Ebrehe'nin fillerle donatılmış ordusu, Kâbe'ye yaklaştığında filler yerinden kımıldamadı.</li><li>Allah, <mark>Ebabil</mark> kuşlarını göndererek ordunun üzerine balçıktan pişmiş taşlar yağdırdı.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Ebrehe'nin ordusu Kâbe'yi yıkmak için [1] ile yola çıkmıştı.\nAllah, orduyu durdurmak için [2] kuşlarını görevlendirdi.\nBu olay, [3] yılında gerçekleşen ibret verici bir vakadır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "filler",
+        "hint": "Ordunun en dikkat çekici unsuru."
+      },
+      {
+        "id": "2",
+        "targetWord": "Ebabil",
+        "hint": "Taş atan sürü halindeki kuşlar."
+      },
+      {
+        "id": "3",
+        "targetWord": "Fil",
+        "hint": "Olayın adıyla anılan yıl."
+      }
+    ],
+    "distractors": [
+      "Kuşlar",
+      "Mekke"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Fil Suresi'nin Mesajı",
+    "content": "<ul><li>Sure, kötü niyetli kimselerin tuzaklarının Allah tarafından boşa çıkarılacağını anlatır.</li><li>Fil Vakası, Hz. Muhammed'in (sav) doğumundan kısa bir süre önce gerçekleşmiştir.</li><li>Sure, bizlere her türlü zorluk karşısında Allah'a güvenmemiz gerektiğini hatırlatır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-TW2PjrNJipIWPFqo8hKO-14-1",
+        "question": "Fil suresi kaçıncı ayetinde kuşlardan bahseder?",
+        "options": [
+          "3. ayet",
+          "1. ayet",
+          "5. ayet",
+          "2. ayet"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-TW2PjrNJipIWPFqo8hKO-14-2",
+        "question": "Ebrehe'nin ordusu neye benzetilmiştir?",
+        "options": [
+          "Uçan tozlar",
+          "Yenilmiş ekin yaprakları",
+          "Dağılan taşlar",
+          "Kuru dallar"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-TW2PjrNJipIWPFqo8hKO-14-3",
+        "question": "Fil Suresi nerede geçer?",
+        "options": [
+          "Hadis kitapları",
+          "Siyer kitapları",
+          "Kur'an-ı Kerim",
+          "Tarih kitapları"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-TW2PjrNJipIWPFqo8hKO-14-4",
+        "question": "Ebrehe hangi şehrin valisiydi?",
+        "options": [
+          "Mekke",
+          "Medine",
+          "Sana",
+          "Yemen"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-TW2PjrNJipIWPFqo8hKO-14-5",
+        "question": "Siccil ne anlama gelir?",
+        "options": [
+          "Pişmiş taş",
+          "Kuş tüyü",
+          "Kutsal toprak",
+          "Savaş aleti"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Fil Yılı",
+        "definition": "Peygamberimizden önce meydana gelen olayın yılı."
+      },
+      {
+        "term": "Fil Suresi",
+        "definition": "Kutsal evi yıkmaya kalkan orduyu anlatan kısa sure."
+      },
+      {
+        "term": "Kâbe",
+        "definition": "Mekke'de bulunan ilk kutsal ibadet yeridir."
+      },
+      {
+        "term": "Abdülmuttalib",
+        "definition": "Peygamberimizin dedesi, develerini istemişti."
+      },
+      {
+        "term": "Ebrehe",
+        "definition": "Kabe'ye saldıran fillerle donatılmış Yemen valisi."
+      },
+      {
+        "term": "Fil Vakası",
+        "definition": "Ebrehe ordusunun helak olduğu büyük olay."
+      },
+      {
+        "term": "Ebâbîl",
+        "definition": "Ordunun üzerine taş atan sürü kuşları."
+      },
+      {
+        "term": "Siccil",
+        "definition": "Balçıktan pişirilmiş, taşlaşmış çamur parçaları."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Fil Yılı\"",
+        "scrambledWord": "İLF IYIL",
+        "correctAnswer": "Fil Yılı"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Fil Suresi\"",
+        "scrambledWord": "İLF SSİURE",
+        "correctAnswer": "Fil Suresi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kâbe\"",
+        "scrambledWord": "KBÂE",
+        "correctAnswer": "Kâbe"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Abdülmuttalib\"",
+        "scrambledWord": "DTBÜABLİUMLTA",
+        "correctAnswer": "Abdülmuttalib"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ebrehe\"",
+        "scrambledWord": "RBHEEE",
+        "correctAnswer": "Ebrehe"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Fil Vakası\"",
+        "scrambledWord": "FLİ VSAAKI",
+        "correctAnswer": "Fil Vakası"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ebâbîl\"",
+        "scrambledWord": "ÂÎEBLB",
+        "correctAnswer": "Ebâbîl"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Siccil\"",
+        "scrambledWord": "CSİLİC",
+        "correctAnswer": "Siccil"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "4.Bir Sure Öğreniyorum: Fil Suresi - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Fil Suresi, Ebrehe'nin Kâbe'yi yıkma girişiminin başarısızlığını anlatır.",
+      "Fil Vakası, Peygamberimizin doğumundan hemen önce gerçekleşmiştir.",
+      "Allah, Kâbe'yi Ebabil kuşları aracılığıyla korumuştur.",
+      "Kötü tuzaklar, Allah'ın yardımıyla mutlaka boşa çıkarılır.",
+      "Fil Suresi, namazlarda okunan kısa surelerden biridir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Fil Yılı",
+        "definition": "Peygamberimizden önce meydana gelen olayın yılı."
+      },
+      {
+        "concept": "Fil Suresi",
+        "definition": "Kutsal evi yıkmaya kalkan orduyu anlatan kısa sure."
+      },
+      {
+        "concept": "Kâbe",
+        "definition": "Mekke'de bulunan ilk kutsal ibadet yeridir."
+      },
+      {
+        "concept": "Abdülmuttalib",
+        "definition": "Peygamberimizin dedesi, develerini istemişti."
+      },
+      {
+        "concept": "Ebrehe",
+        "definition": "Kabe'ye saldıran fillerle donatılmış Yemen valisi."
+      },
+      {
+        "concept": "Fil Vakası",
+        "definition": "Ebrehe ordusunun helak olduğu büyük olay."
+      },
+      {
+        "concept": "Ebâbîl",
+        "definition": "Ordunun üzerine taş atan sürü kuşları."
+      },
+      {
+        "concept": "Siccil",
+        "definition": "Balçıktan pişirilmiş, taşlaşmış çamur parçaları."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 4.Bir Sure Öğreniyorum: Fil Suresi Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Fil Suresi ve vakasının ana unsurları şu şekildedir:",
+    "categories": [
+      {
+        "name": "Kişiler",
+        "badge": "İsimler",
+        "color": "emerald",
+        "items": [
+          "Ebrehe",
+          "Abdülmuttalib",
+          "Hz. Muhammed"
+        ]
+      },
+      {
+        "name": "Unsurlar",
+        "badge": "Detaylar",
+        "color": "amber",
+        "items": [
+          "Filler",
+          "Ebabil Kuşları",
+          "Kâbe"
+        ]
+      },
+      {
+        "name": "Sonuçlar",
+        "badge": "İbret",
+        "color": "indigo",
+        "items": [
+          "Fil Vakası",
+          "Fil Yılı",
+          "Tuzakların boşa çıkması"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Ebrehe Kâbe'yi yıkmak için geldi.",
+    "scrambledSentence": "Kâbe'yi yıkmak geldi. Ebrehe için",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Ebabil kuşları orduyu darmadağın etti.",
+    "scrambledSentence": "Ebabil orduyu kuşları etti. darmadağın",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Allah her zaman evini korur.",
+    "scrambledSentence": "her Allah korur. zaman evini",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Fil Vakası, Hz. Muhammed doğduktan sonra gerçekleşmiştir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Fil Suresi, Kâbe'yi yıkmaya çalışan orduyu anlatır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Ebrehe, Mekke'nin ticaretini engellemek istemiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Fil Suresi hangi sureden sonra okunabilir?",
+    "options": [
+      "İhlas",
+      "Nas",
+      "Felak",
+      "Fatiha"
+    ],
+    "correctAnswer": "Fatiha",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Ebrehe'nin ordusundaki filler ne yapmıştır?",
+    "options": [
+      "Kımıldamamıştır",
+      "Kâbe'yi yıkmıştır",
+      "Kaçmıştır",
+      "Saldırmıştır"
+    ],
+    "correctAnswer": "Kımıldamamıştır",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Fil Suresi'nde kuşların attığı taşlar neyden yapılmıştır?",
+    "options": [
+      "Demir",
+      "Balçık",
+      "Altın",
+      "Bakır"
+    ],
+    "correctAnswer": "Balçık",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Ebrehe, Kâbe'yi yıkmak için ___ ile gelmişti.",
+    "options": [
+      "atlılar",
+      "piyadeler",
+      "filler",
+      "okçular"
+    ],
+    "correctAnswer": "filler",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Kâbe'yi koruyan güç ___ olarak belirtilmiştir.",
+    "options": [
+      "Mekkeliler",
+      "Abdülmuttalib",
+      "Kuşlar",
+      "Allah"
+    ],
+    "correctAnswer": "Allah",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Fil Suresi'nde orduya ___ kuşları gönderilmiştir.",
+    "options": [
+      "Ebabil",
+      "Kırlangıç",
+      "Güvercin",
+      "Kartal"
+    ],
+    "correctAnswer": "Ebabil",
     "isPublished": true
   }
 ]

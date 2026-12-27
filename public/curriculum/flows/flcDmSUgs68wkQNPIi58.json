@@ -1,138 +1,70 @@
 [
   {
-    "title": "Öğrenme Hedefleri",
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Sizce bir kumaş tüccarının fazladan aldığı beş akçeyi iade etmesi bütün bir ülkenin kaderini nasıl değiştirebilir?",
+    "thoughtStarter": "Günlük hayatımızda dürüstlüğün çevremizdeki insanlara ve topluma etkisini tartışalım.",
+    "isPublished": true
+  },
+  {
     "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
     "items": [
-      "Doğru sözlü olmanın tanımını yapabileceksiniz.",
-      "Doğru sözlü olmanın bireysel ve toplumsal önemini kendi yaşantınızdan ve çevrenizden hareketle gözden geçirebileceksiniz.",
-      "Doğru sözlü olmanın bireysel ve toplumsal önemine dair çıkarımlarda bulunabileceksiniz.",
-      "Kur'an-ı Kerim ve Hz. Peygamber'in hadisleri ışığında doğruluğun İslam'daki yerini ve önemini açıklayabileceksiniz.",
-      "Yalan söylemenin bireysel ve toplumsal zararlarını analiz edebileceksiniz.",
-      "Hz. Şuayb kıssasından hareketle dürüst bir insanda bulunması gereken özellikleri listeleyebileceksiniz."
-    ]
+      "Doğru sözlü olmanın bireysel ve toplumsal hayatımızdaki yerini kavrayabileceksiniz.",
+      "Doğruluk ve yalan kavramlarının insan ilişkilerine etkilerini açıklayabileceksiniz.",
+      "Hz. Peygamber'in dürüstlükle ilgili örnek hayatını yorumlayabileceksiniz."
+    ],
+    "isPublished": true
   },
   {
-    "type": "content",
+    "type": "conceptExplanation",
     "title": "Anahtar Kavramlar",
-    "content": "<ul><li>El-Emin</li><li>Hz. Şuayb</li><li>Doğruluk</li><li>Ahlak</li><li>Dürüstlük</li><li>Cennet</li><li>Yalan</li><li>Adalet</li><li>Güven</li>"
-  },
-  {
-    "type": "content",
-    "content": "<ul><ul><li>Ahlak, insanın iyi ya da kötü nitelendirilmesine yol açan manevi özelliklerin ve iradeli davranışların bütünüdür.</li><li>Birey ve toplumun huzuru ahlaki davranışlara bağlıdır.</li><li>Doğruluk; söz, davranış ve niyet bakımından dürüst ve iyilikten yana olmaktır.</li><li>Güven, adalet ve samimiyet gibi erdemleri kapsar ve bireyin güven kazanmasını sağlar.</li></ul></ul>",
-    "title": "Doğruluğun Tanımı ve Önemi"
-  },
-  {
-    "content": "<ul><ul><li>Doğruluktan uzaklaşmak, bireysel ve toplumsal sorunlara yol açar; en başta kişinin yalancılıkla anılmasına neden olur.</li><li>Yalan, insanlar arasında düşmanlığa ve sosyal barışın bozulmasına sebep olur.</li><li>Hz. Peygamber (sav) yalanın kötülüğe, kötülüğün ise cehenneme götürdüğünü belirtmiştir.</li><li>Yalan söyleyen insan güveni zedeler ve ilişkilerin zarar görmesine yol açar.</li></ul></ul>",
-    "title": "Doğruluktan Uzaklaşmanın Sonuçları",
-    "type": "content"
-  },
-  {
-    "type": "content",
-    "title": "Kuran ve Peygamberin Doğruluk Vurgusu",
-    "content": "<ul><ul><li>Kur’an-ı Kerim’de doğru sözlü olmanın gerekliliğine dair birçok ayet bulunur, örneğin \"Allah’a karşı gelmekten sakının ve doğru söz söyleyin.\"</li><li>İslam, yalan yere şahitliği ve başkalarını aldatmayı kesinlikle yasaklar ve adaletin titizlikle ayakta tutulmasını emreder.</li><li>Doğruluk, peygamberlerin temel özelliklerinden biridir; Hz. Peygamber (sav) hayatı boyunca dürüstlüğü ilke edinmiş ve \"el-emin\" lakabıyla anılmıştır.</li><li>Peygamberimiz şaka yoluyla bile yalan söylememiştir ve Müslümanları doğruluk konusunda uyarmıştır.</li></ul></ul>"
-  },
-  {
-    "type": "content",
-    "title": "Hz. Şuayb Kıssası'ndan Öğütler",
-    "content": "<ul><ul><li>Hz. Şuayb, Medyen halkına peygamber olarak gönderilmiştir; bu halk putlara tapıyor, ölçü ve tartıda hile yaparak adaletsizlik ediyordu.</li><li>Hz. Şuayb, kavmini Allah'ın (cc) birliğine iman etmeye, ölçü ve tartıyı eksiksiz yapmaya ve insanların haklarını yememeye çağırmıştır.</li><li>Kavminin onu yalanlaması ve mesajlarını reddetmesi nedeniyle azaba uğraması, doğruluktan sapmanın kötü sonuçlarını gösterir.</li><li>Kıssa, ticarette ve tüm yaşamda dürüstlüğün ne kadar hayati olduğunu vurgular.</li></ul></ul>"
-  },
-  {
-    "type": "flashcard",
-    "cards": [
+    "items": [
       {
-        "definition": "Herkese eşit ve dürüst davranmaktır.",
-        "term": "Adalet"
+        "concept": "Doğruluk",
+        "definition": ""
       },
       {
-        "term": "Yalan",
-        "definition": "Sosyal barışı bozan kötü bir davranıştır."
+        "concept": "Dürüstlük",
+        "definition": ""
       },
       {
-        "definition": "Samimiyet ve iyilikle hareket etmektir.",
-        "term": "Dürüstlük"
+        "concept": "Yalan",
+        "definition": ""
       },
       {
-        "term": "Doğruluk",
-        "definition": "Söz, niyet ve eylemde dürüst ve iyilikten yana olmaktır."
+        "concept": "Güven",
+        "definition": ""
       },
       {
-        "term": "Cennet",
-        "definition": "İyiliklerin karşılığının alındığı ödüldür."
+        "concept": "Adalet",
+        "definition": ""
       },
       {
-        "term": "Ahlak",
-        "definition": "İnsanın manevi nitelikleri ve iradeli davranışlar bütünü nedir?"
+        "concept": "Ahlak",
+        "definition": ""
       },
       {
-        "term": "Hz. Şuayb",
-        "definition": "Medyen halkına gönderilen peygamber."
+        "concept": "Hz. Şuayb",
+        "definition": ""
       },
       {
-        "definition": "Dostlukların temelini oluşturan duygudur.",
-        "term": "Güven"
-      },
-      {
-        "term": "El-Emin",
-        "definition": "Hz. Muhammed'e verilen güvenilir lakap nedir?"
+        "concept": "Cennet",
+        "definition": ""
       }
     ],
-    "title": "Veri Bankası Bilgi Kartları"
+    "isPublished": true
   },
   {
-    "cards": [
-      {
-        "definition": "İpucu: Bu kelime \"El-Emin\"",
-        "scrambledWord": "MLNİEE-",
-        "correctAnswer": "El-Emin"
-      },
-      {
-        "definition": "İpucu: Bu kelime \"Hz. Şuayb\"",
-        "scrambledWord": "ŞAYH ZBU.",
-        "correctAnswer": "Hz. Şuayb"
-      },
-      {
-        "correctAnswer": "Doğruluk",
-        "scrambledWord": "DOKUĞLUR",
-        "definition": "İpucu: Bu kelime \"Doğruluk\""
-      },
-      {
-        "scrambledWord": "HAKLA",
-        "correctAnswer": "Ahlak",
-        "definition": "İpucu: Bu kelime \"Ahlak\""
-      },
-      {
-        "definition": "İpucu: Bu kelime \"Dürüstlük\"",
-        "correctAnswer": "Dürüstlük",
-        "scrambledWord": "LKTSÜÜRÜD"
-      },
-      {
-        "correctAnswer": "Cennet",
-        "scrambledWord": "TNEECN",
-        "definition": "İpucu: Bu kelime \"Cennet\""
-      },
-      {
-        "scrambledWord": "YAALN",
-        "correctAnswer": "Yalan",
-        "definition": "İpucu: Bu kelime \"Yalan\""
-      },
-      {
-        "scrambledWord": "LADAET",
-        "correctAnswer": "Adalet",
-        "definition": "İpucu: Bu kelime \"Adalet\""
-      },
-      {
-        "correctAnswer": "Güven",
-        "definition": "İpucu: Bu kelime \"Güven\"",
-        "scrambledWord": "GENÜV"
-      }
-    ],
-    "title": "Veri Bankası Anagram Kartları",
-    "type": "anagramFlashcard"
-  },
-  {
-    "title": "631d",
-    "type": "visual",
-    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/tamuyum.firebasestorage.app/o/imageLibrary%2FMYZ210AYLDPf8TY1yjLnpfWPqZ33%2F1767043753785-3.%C3%9Cnite%201.konu.png?alt=media&token=dd0c8152-8912-42fa-97c8-a92f1e33225e"
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "flcDmSUgs68wkQNPIi58",
+    "isPublished": true
   },
   {
     "type": "pdfSlide",
@@ -140,6 +72,11 @@
     "pdfUrl": "/uploads/pdfs/notebooklm/6-1-dogru-sozlu-olmak.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
     "isPublished": true
+  },
+  {
+    "title": "631d",
+    "type": "visual",
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/tamuyum.firebasestorage.app/o/imageLibrary%2FMYZ210AYLDPf8TY1yjLnpfWPqZ33%2F1767043753785-3.%C3%9Cnite%201.konu.png?alt=media&token=dd0c8152-8912-42fa-97c8-a92f1e33225e"
   },
   {
     "type": "htmlSlide",
@@ -170,121 +107,470 @@
     "isPublished": false
   },
   {
-    "title": "Doğru/Yanlış",
-    "type": "tf",
-    "statement": "Dürüst bir kumaş tüccarının hikayesi Endonezyalıların İslam ile tanışmasına vesile olmuştur.",
-    "isTrue": true
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Doğru sözlü olmak bireye güven kazandırır ve kalıcı dostlukların temelini oluşturur.",
+    "scrambledSentence": "dostlukların bireye Doğru oluşturur. kalıcı kazandırır güven sözlü olmak temelini ve",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1.Doğru Sözlü Olmak - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Doğruluk ve Önemi"
+      },
+      {
+        "number": 2,
+        "title": "2. Yalanın Olumsuz Sonuçları"
+      },
+      {
+        "number": 3,
+        "title": "3. Peygamberimizin Örnekliği"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Doğruluk ve Önemi",
+    "content": "<ul><li>Ahlak, insanın iyi veya kötü vasıflandırılmasına yol açan manevi niteliklerin bütünüdür.</li><li><mark>Doğruluk</mark>; söz, davranış ve niyet bakımından dürüstlük ve iyilikten yana olmaktır.</li><li>İnsan ilişkilerinde güven, adalet ve samimiyet erdemlerini besler.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-flcDmSUgs68wkQNPIi58-10-1",
+        "question": "Aşağıdakilerden hangisi doğruluk kavramının tanımıdır?",
+        "options": [
+          "Söz, niyet ve eylemde dürüst ve iyilikten yana olmaktır.",
+          "Sosyal barışı bozan kötü bir davranıştır.",
+          "Herkese eşit ve dürüst davranmaktır.",
+          "Dostlukların temelini oluşturan duygudur."
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-flcDmSUgs68wkQNPIi58-10-2",
+        "question": "Hz. Muhammed (sav) peygamber olmadan önce hangi lakabıyla tanınmıştır?",
+        "options": [
+          "El-Faruk",
+          "El-Emin",
+          "Es-Sıddık",
+          "El-Halil"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-flcDmSUgs68wkQNPIi58-10-3",
+        "question": "Aşağıdakilerden hangisi yalan söylemenin sonuçlarından biri değildir?",
+        "options": [
+          "Sosyal barışın bozulması",
+          "İnsan ilişkilerinin zarar görmesi",
+          "Güven ortamının güçlenmesi",
+          "Kalpte şüphe ve huzursuzluk oluşması"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Yalanın Olumsuz Sonuçları",
+    "content": "<ul><li>Yalan söylemek, bireysel ve toplumsal sorunlara yol açar ve güveni zedeler.</li><li>Yalan, insanların birbirine düşmanlık beslemesine ve sosyal barışın bozulmasına sebep olur.</li><li>Doğru sözlü insan kalbe huzur verirken, yalan şüphe ve huzursuzluk yaratır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "İnsan ilişkilerinde güven ortamının oluşması için [1] olmak büyük önem taşır.\nGerçekleri gizleyerek söylenen [2] ise toplumsal barışı ve dostlukları zedeler.\nPeygamberimizin örnek hayatı bize her zaman [3] ilkesini hatırlatmalıdır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "doğru sözlü",
+        "hint": "Dürüstlükle ilgili ifade"
+      },
+      {
+        "id": "2",
+        "targetWord": "yalan",
+        "hint": "Doğrunun zıttı olan kötü davranış"
+      },
+      {
+        "id": "3",
+        "targetWord": "dürüstlük",
+        "hint": "Samimiyet ve iyilikle hareket etme"
+      }
+    ],
+    "distractors": [
+      "adalet",
+      "şüphe"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Peygamberimizin Örnekliği",
+    "content": "<ul><li>Hz. Peygamber hayatı boyunca dürüstlüğü ilke edinmiş ve <mark>el-emin</mark> lakabıyla anılmıştır.</li><li>Peygamberimiz doğruluğun iyiliğe ve cennete götürdüğünü müjdelemiştir.</li><li>Kur'an-ı Kerim, Müslümanları doğru sözlü olmaya ve adaleti titizlikle ayakta tutmaya çağırır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-flcDmSUgs68wkQNPIi58-14-1",
+        "question": "Doğruluk insanı nereye ulaştırır?",
+        "options": [
+          "İyiliğe ve cennete",
+          "Kötülüğe ve cehenneme",
+          "Yalnızlığa ve üzüntüye",
+          "Şüpheye ve huzursuzluğa"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-flcDmSUgs68wkQNPIi58-14-2",
+        "question": "Kur'an-ı Kerim'de müminlerden neyi titizlikle ayakta tutmaları istenmiştir?",
+        "options": [
+          "Yalancılığı",
+          "Adaleti",
+          "Şüpheyi",
+          "Tembelliği"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-flcDmSUgs68wkQNPIi58-14-3",
+        "question": "Hangisi dostlukların kurulmasında temel unsurdur?",
+        "options": [
+          "Yalan",
+          "Kuşku",
+          "Güven",
+          "Aldatma"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-flcDmSUgs68wkQNPIi58-14-4",
+        "question": "Hz. Peygamber şakayla bile ne yapmamıştır?",
+        "options": [
+          "Gülmemiştir",
+          "Yemek yememiştir",
+          "Seyahat etmememiştir",
+          "Yalan söylememiştir"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-flcDmSUgs68wkQNPIi58-14-5",
+        "question": "Doğru sözlü insan hangi özelliğiyle bilinir?",
+        "options": [
+          "Güven vermesi",
+          "Şüphe uyandırması",
+          "Sözünde durmaması",
+          "İnsanları aldatması"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Doğruluk",
+        "definition": "Söz, niyet ve eylemde dürüst ve iyilikten yana olmaktır."
+      },
+      {
+        "term": "Dürüstlük",
+        "definition": "Samimiyet ve iyilikle hareket etmektir."
+      },
+      {
+        "term": "Yalan",
+        "definition": "Sosyal barışı bozan kötü bir davranıştır."
+      },
+      {
+        "term": "Güven",
+        "definition": "Dostlukların temelini oluşturan duygudur."
+      },
+      {
+        "term": "Adalet",
+        "definition": "Herkese eşit ve dürüst davranmaktır."
+      },
+      {
+        "term": "Ahlak",
+        "definition": "İnsanın manevi nitelikleri ve iradeli davranışlar bütünüdür."
+      },
+      {
+        "term": "Hz. Şuayb",
+        "definition": "Medyen halkına gönderilen peygamber."
+      },
+      {
+        "term": "Cennet",
+        "definition": "İyiliklerin karşılığının alındığı ödüldür."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Doğruluk\"",
+        "scrambledWord": "DRĞKUOUL",
+        "correctAnswer": "Doğruluk"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dürüstlük\"",
+        "scrambledWord": "RLSÜKÜÜTD",
+        "correctAnswer": "Dürüstlük"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Yalan\"",
+        "scrambledWord": "ANYLA",
+        "correctAnswer": "Yalan"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Güven\"",
+        "scrambledWord": "GÜVNE",
+        "correctAnswer": "Güven"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Adalet\"",
+        "scrambledWord": "EADTAL",
+        "correctAnswer": "Adalet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ahlak\"",
+        "scrambledWord": "LKAHA",
+        "correctAnswer": "Ahlak"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hz. Şuayb\"",
+        "scrambledWord": ".HZ AUŞBY",
+        "correctAnswer": "Hz. Şuayb"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cennet\"",
+        "scrambledWord": "ETNENC",
+        "correctAnswer": "Cennet"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1.Doğru Sözlü Olmak - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Doğruluk söz, niyet ve eylemde dürüst ve iyilikten yana olmaktır.",
+      "Doğru sözlü olmak bireye güven kazandırır ve kalıcı dostluklar kurdurur.",
+      "Yalan söylemek sosyal barışı bozar ve kalpte huzursuzluk yaratır.",
+      "Hz. Peygamber dürüstlüğü sayesinde 'el-emin' lakabıyla anılmıştır.",
+      "Doğruluk iyiliğe ve cennete, yalan ise kötülüğe ve cehenneme götürür."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Doğruluk",
+        "definition": "Söz, niyet ve eylemde dürüst ve iyilikten yana olmaktır."
+      },
+      {
+        "concept": "Dürüstlük",
+        "definition": "Samimiyet ve iyilikle hareket etmektir."
+      },
+      {
+        "concept": "Yalan",
+        "definition": "Sosyal barışı bozan kötü bir davranıştır."
+      },
+      {
+        "concept": "Güven",
+        "definition": "Dostlukların temelini oluşturan duygudur."
+      },
+      {
+        "concept": "Adalet",
+        "definition": "Herkese eşit ve dürüst davranmaktır."
+      },
+      {
+        "concept": "Ahlak",
+        "definition": "İnsanın manevi nitelikleri ve iradeli davranışlar bütünüdür."
+      },
+      {
+        "concept": "Hz. Şuayb",
+        "definition": "Medyen halkına gönderilen peygamber."
+      },
+      {
+        "concept": "Cennet",
+        "definition": "İyiliklerin karşılığının alındığı ödüldür."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1.Doğru Sözlü Olmak Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Doğruluk ve yalan kavramlarının bireysel ve toplumsal yansımaları:",
+    "categories": [
+      {
+        "name": "Doğruluğun Sonuçları",
+        "badge": "İyi Davranış",
+        "color": "emerald",
+        "items": [
+          "Güven ortamı",
+          "Kalpte huzur",
+          "Cennet"
+        ]
+      },
+      {
+        "name": "Yalanın Sonuçları",
+        "badge": "Kötü Davranış",
+        "color": "amber",
+        "items": [
+          "Sosyal barışın bozulması",
+          "Şüphe ve huzursuzluk",
+          "Güvensizlik"
+        ]
+      },
+      {
+        "name": "Örnek Değerler",
+        "badge": "Erdemler",
+        "color": "indigo",
+        "items": [
+          "Adalet",
+          "Dürüstlük",
+          "Samimiyet"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Doğruluk kalbe huzur ve güven verir.",
+    "scrambledSentence": "Doğruluk güven huzur verir. kalbe ve",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Yalan söylemek sosyal barışı bozar.",
+    "scrambledSentence": "Yalan söylemek sosyal bozar. barışı",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Peygamberimiz dürüstlüğüyle örnek olmuştur.",
+    "scrambledSentence": "örnek dürüstlüğüyle Peygamberimiz olmuştur.",
+    "isPublished": true
   },
   {
     "type": "tf",
-    "title": "Doğru/Yanlış",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Doğru sözlü olmak bireye güven kazandırır.",
     "isTrue": true,
-    "statement": "Doğruluk, iyiliğe, iyilik de cennete götürürken, yalan kötülüğe, kötülük de cehenneme götürür."
-  },
-  {
-    "statement": "Kur'an-ı Kerim'de yalan söylemek ve yalancı şahitlik yapmak teşvik edilmektedir.",
-    "title": "Doğru/Yanlış",
-    "isTrue": false,
-    "type": "tf"
-  },
-  {
-    "title": "Doğru/Yanlış",
-    "statement": "Doğruluk, söz, davranış ve niyet bakımından dürüstlük ve iyilikten yana olmak şeklinde ifade edilir.",
-    "type": "tf",
-    "isTrue": true
+    "isPublished": true
   },
   {
     "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Yalan söylemek kalpte huzur ve rahatlık sağlar.",
     "isTrue": false,
-    "statement": "Yalan söylemek, insanların birbirlerine düşmanlık beslemesine ve sosyal barışın bozulmasına sebep olmaz.",
-    "title": "Doğru/Yanlış"
+    "isPublished": true
   },
   {
-    "statement": "Ahlaki davranışlar sadece bireyin kendine faydalı olmasını sağlar, topluma etkisi yoktur.",
-    "isTrue": false,
-    "title": "Doğru/Yanlış",
-    "type": "tf"
-  },
-  {
-    "statement": "Hz. Peygamber, şaka dahi olsa asla yalan söylememiştir.",
     "type": "tf",
-    "title": "Doğru/Yanlış",
-    "isTrue": true
-  },
-  {
-    "title": "Kontrol Sorusu",
-    "question": "Endonezyalıların İslam ile erken tanışmasının temel sebebi ne olarak anlatılmaktadır?",
-    "options": [
-      "Savaşlar ve fetihler",
-      "Müslüman bir tüccarın dürüstlüğü",
-      "Ticari anlaşmalar",
-      "Misyonerlik faaliyetleri"
-    ],
-    "correctAnswer": "Müslüman bir tüccarın dürüstlüğü",
-    "type": "mcq"
-  },
-  {
-    "title": "Kontrol Sorusu",
-    "options": [
-      "Sadece kişinin dış görünüşü",
-      "Toplumun ekonomik yapısı",
-      "Hükümetin belirlediği kurallar",
-      "İnsanın iyi veya kötü vasıflandırılmasına yol açan manevi nitelikleri ve iradeli davranışları"
-    ],
-    "question": "Ahlak kavramı aşağıdakilerden hangisini ifade eder?",
-    "content": {
-      "title": "",
-      "categories": [],
-      "text": "",
-      "definition": "",
-      "items": [],
-      "term": ""
-    },
-    "type": "mcq",
-    "correctAnswer": "İnsanın iyi veya kötü vasıflandırılmasına yol açan manevi nitelikleri ve iradeli davranışları"
-  },
-  {
-    "title": "Kontrol Sorusu",
-    "question": "Doğruluk kavramı insan ilişkilerinde hangi erdemleri kapsar?",
-    "type": "mcq",
-    "options": [
-      "Zenginlik, güç ve ün",
-      "Güven, adalet ve samimiyet",
-      "Rekabet, çekişme ve üstünlük",
-      "Merak, endişe ve korku"
-    ],
-    "correctAnswer": "Güven, adalet ve samimiyet"
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Hz. Muhammed dürüstlüğü sayesinde el-emin lakabıyla anılmıştır.",
+    "isTrue": true,
+    "isPublished": true
   },
   {
     "type": "mcq",
-    "title": "Kontrol Sorusu",
-    "question": "Doğruluktan uzaklaşmak bireysel ve toplumsal olarak hangi sorunlara yol açar?",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi doğru sözlü olmanın kazandırdıklarından biridir?",
     "options": [
-      "Toplumda birlik ve beraberlik",
-      "Kişinin yalancılıkla anılması ve sosyal barışın bozulması",
-      "Zenginlik ve refah artışı",
-      "Bilimsel gelişmelerin hızlanması"
+      "Yalnızlık",
+      "Korku",
+      "Şüphe",
+      "Güven ve dostluk"
     ],
-    "content": {
-      "categories": [],
-      "items": [],
-      "title": "",
-      "text": "",
-      "definition": "",
-      "term": ""
-    },
-    "correctAnswer": "Kişinin yalancılıkla anılması ve sosyal barışın bozulması"
+    "correctAnswer": "Güven ve dostluk",
+    "isPublished": true
   },
   {
-    "question": "Hz. Peygamber, peygamber olmadan önce dürüstlüğü sebebiyle hangi lakapla anılmıştır?",
-    "correctAnswer": "el-Emin",
-    "title": "Kontrol Sorusu",
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Yalan söylemekle ilgili aşağıdakilerden hangisi söylenebilir?",
     "options": [
-      "el-Alim",
-      "el-Hakim",
-      "el-Emin",
-      "el-Kerim"
+      "Sosyal barışı bozar",
+      "Kalbe huzur verir",
+      "Dostluğu pekiştirir",
+      "Güven ortamı oluşturur"
     ],
-    "type": "mcq"
+    "correctAnswer": "Sosyal barışı bozar",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Hz. Peygamber'in 'el-emin' lakabını almasının sebebi nedir?",
+    "options": [
+      "Çok zengin olması",
+      "Dürüst ve güvenilir olması",
+      "Cesur bir savaşçı olması",
+      "İyi bir tüccar olması"
+    ],
+    "correctAnswer": "Dürüst ve güvenilir olması",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Doğru sözlü olmak, bireyin toplum içinde ___ kazanmasını sağlar.",
+    "options": [
+      "ceza",
+      "borç",
+      "değer",
+      "zarar"
+    ],
+    "correctAnswer": "değer",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Hz. Peygamber doğruluktan ayrılmamış ve şakayla bile asla ___ söylememiştir.",
+    "options": [
+      "şarkı",
+      "şiir",
+      "masal",
+      "yalan"
+    ],
+    "correctAnswer": "yalan",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Dürüst insanlardan oluşan bir toplum daha güvenli, güçlü ve ___ olur.",
+    "options": [
+      "sağlıklı",
+      "zayıf",
+      "şaşkın",
+      "fakir"
+    ],
+    "correctAnswer": "sağlıklı",
+    "isPublished": true
   }
 ]

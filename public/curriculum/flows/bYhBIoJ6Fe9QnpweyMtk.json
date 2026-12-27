@@ -1,9 +1,83 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Günlük hayatta kullandığımız 'Maşallah', 'Allah zihin açıklığı versin' gibi ifadelerin kültürümüzdeki yeri nedir?",
+    "thoughtStarter": "Din ve kültürün iç içe geçtiği günlük yaşam pratiklerimizi keşfetmeye hazır mısınız?",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Din ve gelenek arasındaki ilişkiyi kavrar.",
+      "Edebiyatımızdaki dinî motifleri ve türleri tanır.",
+      "Musikimizdeki dinî ögelerin toplumsal işlevini anlar.",
+      "Kültürümüzü oluşturan temel dinî değerleri analiz eder."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Mevlit",
+        "definition": ""
+      },
+      {
+        "concept": "Mahya",
+        "definition": ""
+      },
+      {
+        "concept": "Ehlibeyt",
+        "definition": ""
+      },
+      {
+        "concept": "Gelenek",
+        "definition": ""
+      },
+      {
+        "concept": "Taziye",
+        "definition": ""
+      },
+      {
+        "concept": "Sadaka taşı",
+        "definition": ""
+      },
+      {
+        "concept": "Vakıf",
+        "definition": ""
+      },
+      {
+        "concept": "Zimem defteri",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Ünite Sunumu: 5️⃣ Kültürümüzdeki Dinî Motifler",
     "pdfUrl": "/uploads/pdfs/notebooklm/6-dkab-unite-5.pdf",
     "provider": "direct",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Din, kültürümüzün her alanına sinmiş, değerlerimizi şekillendiren en temel unsurdur.",
+    "scrambledSentence": "her sinmiş, temel en unsurdur. değerlerimizi şekillendiren kültürümüzün Din, alanına",
     "isPublished": true
   },
   {
@@ -13,36 +87,167 @@
     "items": [
       {
         "number": 1,
-        "title": "Geleneğimizde Dinin İzleri"
+        "title": "1.Geleneğimizde Dinin İzleri"
       },
       {
         "number": 2,
-        "title": "Edebiyatımızda Dinin İzleri"
+        "title": "2.Edebiyatımızda Dinin İzleri"
       },
       {
         "number": 3,
-        "title": "Musikimizde Dinin İzleri"
+        "title": "3.Musikimizde Dinin İzleri"
       }
     ],
     "isPublished": true
   },
   {
     "type": "content",
-    "title": "1.Geleneğimizde Dinin İzleri",
-    "content": "<ul><li>GELENEĞİMİZDE DİNİN İZLERİ Konuya Başlarken 1.</li><li>Bir toplumu oluşturan bireylerin huzur içinde yaşayabilmesinde bazı örf ve âdetler önemli rol oynar.</li><li>İnsanlar sosyal ilişkilerini düzenlerken örf ve âdetlerden faydalanır.</li><li>Dolayısıyla bunları bilmek ve uygulamak toplumsal bir görevdir.</li><li>Hu hu dedim bir Allah Sen uykular ver Allah Yavrum büyür inşallah Herkes der maşallah Sen uykular ver Allah Uyusun da büyüsün maşallah Tıpış tıpış yürüsün inşallah Din, insan hayatına yön veren temel unsurlardan biridir.</li></ul>",
+    "title": "1. Geleneğimizde Dinin İzleri",
+    "content": "<ul><li><mark>Örf ve âdetler</mark>, toplumun yazılı olmayan ortak değerleridir.</li><li>Bebeklere ezan okunması ve ninniler dinî motifler taşır.</li><li>Asker uğurlama ve taziye gibi gelenekler din ile iç içedir.</li></ul>",
     "isPublished": true
   },
   {
-    "type": "content",
-    "title": "2.Edebiyatımızda Dinin İzleri",
-    "content": "<ul><li>EDEBİYATIMIZDA DİNİN İZLERİ Konuya Başlarken Aşağıda İstiklal Marşımızın üç kıtası verilmiştir.</li><li>Bu kıtalarda yer alan dinî ögeleri öğretmeninizin rehberliğinde belirleyerek tahtaya listeleyiniz.</li><li>(...) Çatma, kurban olayım, çehreni ey nazlı hilâl!</li><li>Cânı, cânânı, bütün varımı alsın da Huda, Etmesin tek vatanımdan beni dünyada cüda.</li><li>Ruhumun senden İlâhî, şudur ancak emeli: Değmesin mabedimin göğsüne nâmahrem eli.</li></ul>",
-    "isPublished": true
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-u-bYhBIoJ6Fe9QnpweyMtk-10-1",
+        "question": "Hz. Peygamber'in doğumunu anlatan eserlere ne denir?",
+        "options": [
+          "Tevhit",
+          "Münacat",
+          "Naat",
+          "Mevlit"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-u-bYhBIoJ6Fe9QnpweyMtk-10-2",
+        "question": "Ramazan'da minareler arasına asılan ışıklı yazıya ne denir?",
+        "options": [
+          "Mahya",
+          "Sela",
+          "Ezan",
+          "Kamet"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-u-bYhBIoJ6Fe9QnpweyMtk-10-3",
+        "question": "Toplumun benimsediği yazılı olmayan kurallara ne denir?",
+        "options": [
+          "Vakıf",
+          "Gelenek",
+          "Taziye",
+          "Sadaka"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
   },
   {
     "type": "content",
-    "title": "3.Musikimizde Dinin İzleri",
-    "content": "<ul><li>• Karekodla verilen “Ezan” videosunu izleyiniz.</li><li>• Günlük hayatta ezanı duyduğunuzda neler hissettiğinizi arkadaşlarınızla paylaşınız.</li><li>• Kültürümüzde, ezan sesi duyulduğunda neler yapıldığını anlatınız.</li><li>Musiki ya da günümüzdeki ismiyle müzik, kulağa hoş gelen sesler dizinidir.23 Geçmişten bugüne insanlar duygu ve düşüncelerini belli bir uyum içinde müzik ile ifade etmişlerdir.</li><li>Yazılan ve notalara dökülen eserler toplumun ortak duygularını harekete geçirir.</li></ul>",
+    "title": "2. Edebiyatımızda Dinin İzleri",
+    "content": "<ul><li>Dil, kültürün aktarılmasında en temel araçtır.</li><li><mark>Tevhit, münacat ve naat</mark> gibi türler edebiyatımızı zenginleştirmiştir.</li><li>Süleyman Çelebi'nin <mark>Vesiletü'n-Necat</mark> eseri en bilinen mevlittir.</li></ul>",
     "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Kültürümüzün temelinde [1] ile şekillenen derin izler bulunur.\nEdebiyatımızda Allah'ın birliğini anlatan eserlere [2] denir.\nMusikimizde namaza çağrı için okunan sözlere [3] denir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "din",
+        "hint": "İnanç sistemi"
+      },
+      {
+        "id": "2",
+        "targetWord": "tevhit",
+        "hint": "Allah'ın birliği"
+      },
+      {
+        "id": "3",
+        "targetWord": "ezan",
+        "hint": "Namaz çağrısı"
+      }
+    ],
+    "distractors": [
+      "Mevlit",
+      "Mahya"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Musikimizde Dinin İzleri",
+    "content": "<ul><li>Musiki, insanları huzura ulaştıran bir sanat dalıdır.</li><li><mark>Ezan, sela, kamet ve ilahi</mark> dinî musikinin temel ögeleridir.</li><li>Itri gibi bestekârlar dinî musikiye büyük katkı sağlamıştır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-u-bYhBIoJ6Fe9QnpweyMtk-14-1",
+        "question": "Aşağıdakilerden hangisi dinî musiki türlerinden değildir?",
+        "options": [
+          "Ezan",
+          "Sela",
+          "İlahi",
+          "Opera"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-u-bYhBIoJ6Fe9QnpweyMtk-14-2",
+        "question": "Borçluların borcunu kapatan defterin adı nedir?",
+        "options": [
+          "Zimem defteri",
+          "Vakıf",
+          "Taziye",
+          "Mevlit"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-u-bYhBIoJ6Fe9QnpweyMtk-14-3",
+        "question": "Allah'a dua etmek için yazılan şiir türü nedir?",
+        "options": [
+          "Tevhit",
+          "Münacat",
+          "Naat",
+          "Mevlit"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-u-bYhBIoJ6Fe9QnpweyMtk-14-4",
+        "question": "Sadaka taşı hangi değerimizi yansıtır?",
+        "options": [
+          "Eğlence",
+          "Savaş",
+          "Yardımlaşma",
+          "Ticaret"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-u-bYhBIoJ6Fe9QnpweyMtk-14-5",
+        "question": "Hz. Peygamber'in aile fertlerine ne denir?",
+        "options": [
+          "Sahabe",
+          "Tabiin",
+          "Mümin",
+          "Ehlibeyt"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
   },
   {
     "type": "flashcard",
@@ -50,63 +255,289 @@
     "cards": [
       {
         "term": "Mevlit",
-        "definition": "Doğum, ölüm gibi özel günlerde okutulan dua programı nedir?"
+        "definition": "Hz. Peygamber'in doğumunu ve hayatını anlatan eser ve tören."
       },
       {
         "term": "Mahya",
-        "definition": "Ramazan ayında minareler arasına asılan ışıklı yazılar nedir?"
+        "definition": "Ramazan ayında cami minareleri arasına asılan ışıklı yazılar."
       },
       {
         "term": "Ehlibeyt",
-        "definition": "Hz. Peygamber’in aile fertlerine verilen isim nedir?"
+        "definition": "Hz. Peygamber’in aile fertlerine verilen isim."
       },
       {
         "term": "Gelenek",
-        "definition": "Toplumun benimsediği, yazılı olmayan kurallara ne denir?"
+        "definition": "Toplumun benimsediği, yazılı olmayan kuşaktan kuşağa aktarılan kurallar."
       },
       {
         "term": "Taziye",
-        "definition": "Vefat eden yakınlarına başsağlığı dilemeye ne ad verilir?"
+        "definition": "Vefat eden birinin yakınlarına başsağlığı dileme uygulaması."
       },
       {
         "term": "Sadaka taşı",
-        "definition": "Alan ve verenin bilinmediği yardımlaşma alanı nedir?"
+        "definition": "İhtiyaç sahiplerine yardımın gizlice ulaştırıldığı taş yapılar."
       },
       {
         "term": "Vakıf",
-        "definition": "Allah rızası için toplum yararına ayrılan mal varlığına ne denir?"
+        "definition": "Allah rızası için toplum yararına ayrılan mal varlığı."
       },
       {
         "term": "Zimem defteri",
-        "definition": "Borçluların hesaplarının kapatıldığı deftere ne denir?"
+        "definition": "Borçluların hesaplarının hayırseverlerce kapatıldığı geleneksel defter."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mevlit\"",
+        "scrambledWord": "LİETMV",
+        "correctAnswer": "Mevlit"
       },
       {
-        "term": "Aşure",
-        "definition": "Muharrem ayında yapılan özel tatlıya ne denir?"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mahya\"",
+        "scrambledWord": "AHAMY",
+        "correctAnswer": "Mahya"
       },
       {
-        "term": "Diş kirası",
-        "definition": "İftar davetlerinde misafirlere verilen hediye nedir?"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ehlibeyt\"",
+        "scrambledWord": "İTHBELEY",
+        "correctAnswer": "Ehlibeyt"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gelenek\"",
+        "scrambledWord": "EEEGKLN",
+        "correctAnswer": "Gelenek"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Taziye\"",
+        "scrambledWord": "İTEZAY",
+        "correctAnswer": "Taziye"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sadaka taşı\"",
+        "scrambledWord": "ADAKAS ATIŞ",
+        "correctAnswer": "Sadaka taşı"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vakıf\"",
+        "scrambledWord": "VFKAI",
+        "correctAnswer": "Vakıf"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Zimem defteri\"",
+        "scrambledWord": "MZİME İTERDEF",
+        "correctAnswer": "Zimem defteri"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "5️⃣ Kültürümüzdeki Dinî Motifler - Ünite Özeti & Anahtar Kavramlar",
+    "notes": [
+      "Din, geleneklerimizi şekillendiren temel bir kaynaktır.",
+      "Edebiyatımız dinî kavramlarla zenginleşmiştir.",
+      "Musiki, dinî duyguları ifade etmenin estetik bir yoludur.",
+      "Yardımlaşma kültürü dinî motiflerle güçlenmiştir.",
+      "Kültürel mirasımıza sahip çıkmak dinî görevimizdir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Mevlit",
+        "definition": "Hz. Peygamber'in doğumunu ve hayatını anlatan eser ve tören."
+      },
+      {
+        "concept": "Mahya",
+        "definition": "Ramazan ayında cami minareleri arasına asılan ışıklı yazılar."
+      },
+      {
+        "concept": "Ehlibeyt",
+        "definition": "Hz. Peygamber’in aile fertlerine verilen isim."
+      },
+      {
+        "concept": "Gelenek",
+        "definition": "Toplumun benimsediği, yazılı olmayan kuşaktan kuşağa aktarılan kurallar."
+      },
+      {
+        "concept": "Taziye",
+        "definition": "Vefat eden birinin yakınlarına başsağlığı dileme uygulaması."
+      },
+      {
+        "concept": "Sadaka taşı",
+        "definition": "İhtiyaç sahiplerine yardımın gizlice ulaştırıldığı taş yapılar."
+      },
+      {
+        "concept": "Vakıf",
+        "definition": "Allah rızası için toplum yararına ayrılan mal varlığı."
+      },
+      {
+        "concept": "Zimem defteri",
+        "definition": "Borçluların hesaplarının hayırseverlerce kapatıldığı geleneksel defter."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 5️⃣ Kültürümüzdeki Dinî Motifler Anlam Haritası",
+    "tableTitle": "Ünitenin Ana Temaları ve Değerleri",
+    "description": "Ünite konularını özetleyen karşılaştırma tablosu:",
+    "categories": [
+      {
+        "name": "Geleneksel",
+        "badge": "Sosyal",
+        "color": "emerald",
+        "items": [
+          "Taziye",
+          "Gelenek",
+          "Sadaka taşı"
+        ]
+      },
+      {
+        "name": "Edebî",
+        "badge": "Sanatsal",
+        "color": "amber",
+        "items": [
+          "Mevlit",
+          "Tevhit",
+          "Münacat"
+        ]
+      },
+      {
+        "name": "Musikî",
+        "badge": "İşitsel",
+        "color": "indigo",
+        "items": [
+          "Ezan",
+          "Sela",
+          "İlahi"
+        ]
       }
     ],
     "isPublished": true
   },
   {
-    "type": "activityLink",
-    "title": "🎮 Ünite Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Ünite Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Din kültürümüzü derinden etkileyen bir unsurdur.",
+    "scrambledSentence": "kültürümüzü etkileyen Din bir unsurdur. derinden",
     "isPublished": true
   },
   {
-    "type": "activityLink",
-    "title": "🎮 Ünite Kavram Avı Etkinliği",
-    "activityLabel": "Ünite Kavram Avı",
-    "activityType": "/oyunlar/kavram-avi/oyun",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Mevlit geleneği toplumumuzu bir araya getirir.",
+    "scrambledSentence": "araya bir toplumumuzu getirir. Mevlit geleneği",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Ezan sesi ruhumuza huzur veren musikidir.",
+    "scrambledSentence": "sesi ruhumuza huzur musikidir. veren Ezan",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Mahya, sadece Ramazan ayında asılan ışıklı yazılardır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Tevhit, Hz. Muhammed'i anlatan eserlerdir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Ezan, İslam'da namaza çağrı için okunur.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi edebî bir türdür?",
+    "options": [
+      "Ezan",
+      "Mahya",
+      "Mevlit",
+      "Taziye"
+    ],
+    "correctAnswer": "Mevlit",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Süleyman Çelebi'nin eseri nedir?",
+    "options": [
+      "Divan-ı Hikmet",
+      "Makalat",
+      "Mesnevi",
+      "Vesiletü'n-Necat"
+    ],
+    "correctAnswer": "Vesiletü'n-Necat",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Dinî musiki ögesi nedir?",
+    "options": [
+      "İlahi",
+      "Roman",
+      "Tiyatro",
+      "Resim"
+    ],
+    "correctAnswer": "İlahi",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Ramazan ayında minarelere ___ asılır.",
+    "options": [
+      "ezan",
+      "mahya",
+      "sela",
+      "ilahi"
+    ],
+    "correctAnswer": "mahya",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Hz. Peygamber'e selam getirmeye ___ denir.",
+    "options": [
+      "ezan",
+      "kamet",
+      "salavat",
+      "tevhit"
+    ],
+    "correctAnswer": "salavat",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Yardımlaşma için kullanılan taşlara ___ denir.",
+    "options": [
+      "vakıf",
+      "taziye",
+      "gelenek",
+      "sadaka taşı"
+    ],
+    "correctAnswer": "sadaka taşı",
     "isPublished": true
   }
 ]

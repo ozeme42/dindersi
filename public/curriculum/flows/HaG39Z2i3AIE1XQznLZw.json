@@ -1,9 +1,70 @@
 [
   {
-    "title": "Ramazan 1",
-    "type": "visual",
-    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/tamuyum.firebasestorage.app/o/imageLibrary%2FMYZ210AYLDPf8TY1yjLnpfWPqZ33%2F1766341938037-Ramazan%201.png?alt=media&token=bc6a91da-1a0f-4b68-b321-5b4664062d89",
-    "isPublished": false
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Müslümanlar olarak neden yılın belirli bir ayında gün boyu yeme ve içmeden uzak dururuz?",
+    "thoughtStarter": "Ramazan ayının ve oruç ibadetinin hayatımıza kattığı manevi güzellikleri birlikte düşünelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Ramazan ayının ve oruç ibadetinin dinimizdeki yerini ve önemini kavrar.",
+      "Oruçla ilgili imsak, sahur, iftar, mukabele ve fitre gibi temel kavramları öğrenir.",
+      "Oruç ibadetinin insana kazandırdığı ahlaki ve fiziki erdemleri fark eder.",
+      "İftar duasını okur, anlamını kavrar ve ibadet bilincini güçlendirir."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Farz",
+        "definition": ""
+      },
+      {
+        "concept": "Hicri takvim",
+        "definition": ""
+      },
+      {
+        "concept": "Kur'an",
+        "definition": ""
+      },
+      {
+        "concept": "İbadet",
+        "definition": ""
+      },
+      {
+        "concept": "Oruç",
+        "definition": ""
+      },
+      {
+        "concept": "İmsak",
+        "definition": ""
+      },
+      {
+        "concept": "Kadir Gecesi",
+        "definition": ""
+      },
+      {
+        "concept": "Ramazan",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "HaG39Z2i3AIE1XQznLZw",
+    "isPublished": true
   },
   {
     "type": "pdfSlide",
@@ -11,6 +72,12 @@
     "pdfUrl": "/uploads/pdfs/notebooklm/6-dkab-unite-2.pdf",
     "provider": "direct",
     "isPublished": true
+  },
+  {
+    "title": "Ramazan 1",
+    "type": "visual",
+    "imageUrl": "https://firebasestorage.googleapis.com/v0/b/tamuyum.firebasestorage.app/o/imageLibrary%2FMYZ210AYLDPf8TY1yjLnpfWPqZ33%2F1766341938037-Ramazan%201.png?alt=media&token=bc6a91da-1a0f-4b68-b321-5b4664062d89",
+    "isPublished": false
   },
   {
     "content": {
@@ -81,5 +148,482 @@
     },
     "type": "htmlSlide",
     "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no\">\n    <title>Bir Dua Öğreniyorum: İftar Duası</title>\n    <script src=\"https://cdn.tailwindcss.com\"></script>\n    <link href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css\" rel=\"stylesheet\">\n    <link href=\"https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Nunito:wght@400;700;900&display=swap\" rel=\"stylesheet\">\n    <style>\n        body {\n            font-family: 'Nunito', sans-serif;\n            /* İftar/Gece Teması */\n            background: radial-gradient(circle at center, #172554 0%, #0f172a 100%);\n            color: #f8fafc;\n            overscroll-behavior: none;\n            user-select: none;\n        }\n\n        .stars-pattern {\n            background-image: \n                radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 3px),\n                radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 2px),\n                radial-gradient(white, rgba(255,255,255,.1) 2px, transparent 3px);\n            background-size: 550px 550px, 350px 350px, 250px 250px;\n            background-position: 0 0, 40px 60px, 130px 270px;\n            opacity: 0.15;\n            position: fixed; top: 0; left: 0; right: 0; bottom: 0; z-index: -1;\n        }\n\n        /* Kart Efektleri */\n        .game-card { \n            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);\n            backdrop-filter: blur(10px);\n            background: rgba(30, 41, 59, 0.7);\n            border: 1px solid rgba(255, 255, 255, 0.1);\n            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);\n        }\n        .game-card:hover { \n            transform: translateY(-5px); \n            background: rgba(30, 41, 59, 0.9);\n            border-color: rgba(250, 204, 21, 0.5); /* Yellow-400 */\n            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 0 15px rgba(250, 204, 21, 0.2);\n        }\n        .game-card:active { transform: scale(0.98); }\n\n        /* Sıralama Oyunu */\n        .order-btn {\n            transition: all 0.2s;\n        }\n        .order-btn.used {\n            opacity: 0.5;\n            transform: scale(0.95);\n            filter: grayscale(1);\n            pointer-events: none;\n        }\n\n        /* Eşleştirme Kartları */\n        .match-card {\n            transition: all 0.2s;\n            cursor: pointer;\n            border-width: 2px;\n        }\n        .match-card.selected {\n            background-color: #fef9c3 !important; /* Yellow-100 */\n            border-color: #ca8a04 !important; /* Yellow-600 */\n            color: #854d0e !important;\n            transform: scale(1.02);\n            box-shadow: 0 0 20px rgba(250, 204, 21, 0.4);\n        }\n        .match-card.matched {\n            background-color: #064e3b !important; /* Emerald-900 */\n            border-color: #059669 !important;\n            color: #6ee7b7 !important;\n            opacity: 0.6;\n            pointer-events: none;\n        }\n        .match-card.wrong {\n            animation: shake 0.5s;\n            background-color: #7f1d1d !important;\n            border-color: #ef4444 !important;\n        }\n\n        @keyframes shake {\n            10%, 90% { transform: translate3d(-1px, 0, 0); }\n            20%, 80% { transform: translate3d(2px, 0, 0); }\n            30%, 50%, 70% { transform: translate3d(-4px, 0, 0); }\n            40%, 60% { transform: translate3d(4px, 0, 0); }\n        }\n\n        .title-font { font-family: 'Amiri', serif; }\n        .hide-scrollbar::-webkit-scrollbar { display: none; }\n        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }\n    </style>\n</head>\n<body class=\"h-[100dvh] w-screen flex flex-col overflow-hidden\">\n\n    <div class=\"stars-pattern\"></div>\n\n    <!-- Üst Bar -->\n    <div id=\"top-bar\" class=\"w-full h-16 bg-slate-900/90 backdrop-blur-md border-b border-slate-700 flex items-center justify-between px-6 z-50 hidden shrink-0\">\n        <button onclick=\"showMenu()\" class=\"flex items-center gap-2 text-yellow-400 font-bold hover:text-yellow-200 transition py-2 px-3 rounded-lg hover:bg-slate-800\">\n            <i class=\"fas fa-arrow-left\"></i> <span class=\"hidden md:inline\">Menü</span>\n        </button>\n        <div class=\"flex items-center gap-3 bg-slate-800 px-5 py-2 rounded-full border border-yellow-500/30\">\n            <i class=\"fas fa-moon text-yellow-400\"></i>\n            <span id=\"score\" class=\"font-bold text-yellow-100 text-xl\">0</span>\n        </div>\n    </div>\n\n    <!-- 1. SAHNE: ANA MENÜ -->\n    <div id=\"menu-scene\" class=\"flex-1 flex flex-col items-center justify-center p-6 overflow-y-auto w-full\">\n        <div class=\"text-center mb-10\">\n            <div class=\"inline-block p-5 rounded-full bg-yellow-500/10 mb-4 border border-yellow-500/20 shadow-[0_0_30px_rgba(250,204,21,0.2)]\">\n                <i class=\"fas fa-hands-holding-circle text-6xl text-yellow-400\"></i>\n            </div>\n            <h1 class=\"text-4xl md:text-6xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-yellow-200 via-yellow-400 to-amber-200 title-font mb-2\">İftar Duası</h1>\n            <p class=\"text-slate-400 text-sm md:text-lg\">Duayı öğrenmek için bir etkinlik seç.</p>\n        </div>\n\n        <div class=\"grid grid-cols-1 md:grid-cols-3 gap-6 w-full max-w-5xl px-4\">\n            <!-- Kart 1: Dua Sıralama -->\n            <div onclick=\"startGame('ordering')\" class=\"game-card rounded-2xl p-8 flex flex-col items-center text-center gap-4 cursor-pointer group\">\n                <div class=\"w-20 h-20 rounded-full bg-blue-900/50 flex items-center justify-center text-4xl text-blue-400 group-hover:text-yellow-400 group-hover:scale-110 transition-all border border-blue-500/30\">\n                    <i class=\"fas fa-list-ol\"></i>\n                </div>\n                <div>\n                    <h3 class=\"text-xl font-bold text-slate-200 group-hover:text-yellow-400 transition\">Duayı Sırala</h3>\n                    <p class=\"text-sm text-slate-400 mt-2\">İftar duasını doğru sıraya diz.</p>\n                </div>\n                <div class=\"mt-2 px-6 py-2 rounded-full bg-blue-600 text-white text-sm font-bold shadow-lg group-hover:bg-yellow-600 transition\">BAŞLA</div>\n            </div>\n\n            <!-- Kart 2: Eşleştirme -->\n            <div onclick=\"startGame('matching')\" class=\"game-card rounded-2xl p-8 flex flex-col items-center text-center gap-4 cursor-pointer group\">\n                <div class=\"w-20 h-20 rounded-full bg-indigo-900/50 flex items-center justify-center text-4xl text-indigo-400 group-hover:text-yellow-400 group-hover:scale-110 transition-all border border-indigo-500/30\">\n                    <i class=\"fas fa-language\"></i>\n                </div>\n                <div>\n                    <h3 class=\"text-xl font-bold text-slate-200 group-hover:text-yellow-400 transition\">Anlam Eşleştirme</h3>\n                    <p class=\"text-sm text-slate-400 mt-2\">Arapça ifadelerle Türkçe anlamlarını eşleştir.</p>\n                </div>\n                <div class=\"mt-2 px-6 py-2 rounded-full bg-indigo-600 text-white text-sm font-bold shadow-lg group-hover:bg-yellow-600 transition\">BAŞLA</div>\n            </div>\n\n            <!-- Kart 3: Quiz -->\n            <div onclick=\"startGame('quiz')\" class=\"game-card rounded-2xl p-8 flex flex-col items-center text-center gap-4 cursor-pointer group\">\n                <div class=\"w-20 h-20 rounded-full bg-emerald-900/50 flex items-center justify-center text-4xl text-emerald-400 group-hover:text-yellow-400 group-hover:scale-110 transition-all border border-emerald-500/30\">\n                    <i class=\"fas fa-question\"></i>\n                </div>\n                <div>\n                    <h3 class=\"text-xl font-bold text-slate-200 group-hover:text-yellow-400 transition\">Bilgi Yarışması</h3>\n                    <p class=\"text-sm text-slate-400 mt-2\">İftar duası hakkında sorular.</p>\n                </div>\n                <div class=\"mt-2 px-6 py-2 rounded-full bg-emerald-600 text-white text-sm font-bold shadow-lg group-hover:bg-yellow-600 transition\">BAŞLA</div>\n            </div>\n        </div>\n    </div>\n\n    <!-- 2. SAHNE: DUA SIRALAMA -->\n    <div id=\"game-ordering\" class=\"hidden flex-1 flex-col p-4 w-full max-w-4xl mx-auto items-center justify-center\">\n        <h2 class=\"text-2xl font-bold text-yellow-200 mb-6 text-center\">İftar Duasını Tamamla</h2>\n        \n        <!-- Hedef Alan (Dolan Kısım) -->\n        <div id=\"order-target\" class=\"w-full bg-slate-800/80 p-6 rounded-3xl min-h-[200px] flex flex-col gap-3 mb-8 border border-slate-600 shadow-inner\">\n            <p class=\"text-slate-500 text-center italic\" id=\"placeholder-text\">Aşağıdaki parçalara sırasıyla tıkla...</p>\n            <!-- Doğru parçalar buraya gelecek -->\n        </div>\n\n        <!-- Kaynak Alan (Karışık Parçalar) -->\n        <div id=\"order-source\" class=\"flex flex-wrap gap-4 justify-center w-full\">\n            <!-- JS ile dolacak -->\n        </div>\n    </div>\n\n    <!-- 3. SAHNE: EŞLEŞTİRME -->\n    <div id=\"game-matching\" class=\"hidden flex-1 flex-col p-4 w-full max-w-6xl mx-auto overflow-hidden\">\n        <div class=\"bg-indigo-900/30 border border-indigo-500/30 p-4 rounded-xl text-center mb-4 shrink-0\">\n            <p class=\"text-indigo-200 text-sm md:text-base font-semibold\">\n                <i class=\"fas fa-info-circle mr-2\"></i>Okunuşu (Sol) ile Anlamını (Sağ) eşleştir.\n            </p>\n        </div>\n        \n        <div class=\"flex-1 flex flex-col md:flex-row gap-6 overflow-hidden h-full\">\n            <!-- Kaynaklar -->\n            <div class=\"flex-1 overflow-y-auto hide-scrollbar\">\n                 <h4 class=\"text-center font-bold text-slate-400 text-sm mb-3 sticky top-0 bg-[#172554] py-2 z-10 uppercase tracking-widest border-b border-indigo-800\">OKUNUŞ</h4>\n                <div id=\"match-sources\" class=\"flex flex-col gap-3\"></div>\n            </div>\n            \n            <div class=\"hidden md:block w-[1px] bg-slate-700 h-full\"></div>\n\n            <!-- Hedefler -->\n            <div class=\"flex-1 overflow-y-auto hide-scrollbar\">\n                 <h4 class=\"text-center font-bold text-slate-400 text-sm mb-3 sticky top-0 bg-[#172554] py-2 z-10 uppercase tracking-widest border-b border-indigo-800\">ANLAM</h4>\n                <div id=\"match-targets\" class=\"flex flex-col gap-3\"></div>\n            </div>\n        </div>\n    </div>\n\n    <!-- 4. SAHNE: QUIZ -->\n    <div id=\"game-quiz\" class=\"hidden flex-1 flex-col items-center justify-center p-6 w-full max-w-4xl mx-auto\">\n        <div class=\"w-full bg-slate-800/90 backdrop-blur-md rounded-3xl shadow-2xl p-8 md:p-12 border border-slate-600 relative\">\n            \n            <div class=\"absolute -top-5 left-1/2 -translate-x-1/2 bg-emerald-600 text-white px-6 py-1 rounded-full font-bold shadow-lg shadow-emerald-500/20\">\n                Soru <span id=\"q-current\">1</span> / <span id=\"q-total\">5</span>\n            </div>\n            \n            <h2 id=\"quiz-question\" class=\"text-xl md:text-3xl font-bold text-center text-slate-100 mt-6 mb-10 leading-relaxed min-h-[100px] flex items-center justify-center\">\n                Soru Yükleniyor...\n            </h2>\n            \n            <div id=\"quiz-options\" class=\"grid grid-cols-1 md:grid-cols-2 gap-4\">\n                <!-- Şıklar -->\n            </div>\n        </div>\n    </div>\n\n    <!-- SONUÇ MODALI -->\n    <div id=\"result-modal\" class=\"hidden fixed inset-0 bg-black/80 z-[100] flex items-center justify-center p-4 backdrop-blur-sm\">\n        <div class=\"bg-slate-800 border border-yellow-500/30 rounded-3xl p-8 text-center max-w-sm w-full shadow-[0_0_50px_rgba(250,204,21,0.2)] animate-[bounce_0.5s_ease-out]\">\n            <div class=\"text-6xl mb-4\">🤲</div>\n            <h2 class=\"text-3xl font-bold text-yellow-400 mb-2 title-font\">Allah Kabul Etsin!</h2>\n            <p class=\"text-slate-300 mb-6\">Bu bölümü başarıyla tamamladın.</p>\n            \n            <div class=\"bg-slate-900 rounded-xl p-4 mb-6 border border-slate-700\">\n                <p class=\"text-xs text-slate-400 uppercase tracking-widest mb-1\">Toplam Puan</p>\n                <p id=\"final-score\" class=\"text-5xl font-bold text-yellow-500\">0</p>\n            </div>\n            \n            <button onclick=\"showMenu()\" class=\"w-full bg-yellow-600 hover:bg-yellow-500 text-slate-900 py-3 rounded-xl font-bold transition shadow-lg\">Ana Menüye Dön</button>\n        </div>\n    </div>\n\n    <script>\n        // --- VERİ SETİ ---\n        const gameData = {\n            // Sayfa 63 - Kontrol Noktası\n            duaOrder: [\n                { id: 1, text: \"Allâhümme\", meaning: \"Allah'ım!\" },\n                { id: 2, text: \"leke sumtü\", meaning: \"Senin rızan için oruç tuttum\" },\n                { id: 3, text: \"ve bike âmentü\", meaning: \"Sana inandım\" },\n                { id: 4, text: \"ve aleyke tevekkeltü\", meaning: \"Sana güvendim\" },\n                { id: 5, text: \"ve alâ rızḳıke eftartü\", meaning: \"Senin rızkınla orucumu açtım\" }\n            ],\n            quiz: [\n                { q: \"Oruç açılırken dua etmek dinimizce nedir?\", options: [\"Farz\", \"Sünnet\", \"Vacip\", \"Mekruh\"], correct: 1 },\n                { q: \"İftar duasında aşağıdakilerden hangisi vurgulanmaz?\", options: [\"Allah'a güven\", \"Nimetlere şükür\", \"İbadetin Allah için yapıldığı\", \"Dünya malı isteği\"], correct: 3 },\n                { q: \"“Allah’ım! Senin rızan için oruç tuttum...” cümlesi hangi anlama gelir?\", options: [\"leke sumtü\", \"ve bike âmentü\", \"ve aleyke tevekkeltü\", \"eftartü\"], correct: 0 },\n                { q: \"İftar duası, oruç tutan kişinin neyini güçlendirir?\", options: [\"İbadet bilincini\", \"Açlık hissini\", \"Uykusunu\", \"Yorgunluğunu\"], correct: 0 },\n                { q: \"Hz. Peygamber iftar duasının özelliği hakkında ne müjdelemiştir?\", options: [\"Kabul edileceğini\", \"Çok uzun sürdüğünü\", \"Sessiz yapıldığını\", \"Sadece camide yapıldığını\"], correct: 0 }\n            ]\n        };\n\n        // --- DEĞİŞKENLER ---\n        let currentScore = 0;\n        \n        // Ordering Game\n        let currentOrderStep = 1;\n\n        // Matching Game\n        let selectedSourceId = null; \n\n        // Quiz Game\n        let quizIndex = 0;\n\n        // --- SES SİSTEMİ ---\n        const ctx = new (window.AudioContext || window.webkitAudioContext)();\n        function playTone(type) {\n            if(ctx.state === 'suspended') ctx.resume();\n            const osc = ctx.createOscillator();\n            const g = ctx.createGain();\n            osc.connect(g);\n            g.connect(ctx.destination);\n            const now = ctx.currentTime;\n            \n            if(type === 'success') {\n                osc.type = 'triangle';\n                osc.frequency.setValueAtTime(500, now);\n                osc.frequency.exponentialRampToValueAtTime(1000, now + 0.1);\n                g.gain.setValueAtTime(0.1, now);\n                g.gain.exponentialRampToValueAtTime(0.01, now + 0.5);\n                osc.start(now); osc.stop(now + 0.5);\n            } else if(type === 'error') {\n                osc.type = 'sawtooth';\n                osc.frequency.setValueAtTime(150, now);\n                osc.frequency.linearRampToValueAtTime(100, now + 0.3);\n                g.gain.setValueAtTime(0.1, now);\n                g.gain.linearRampToValueAtTime(0.01, now + 0.3);\n                osc.start(now); osc.stop(now + 0.3);\n            } else if(type === 'click') {\n                osc.frequency.setValueAtTime(800, now);\n                g.gain.setValueAtTime(0.05, now);\n                g.gain.exponentialRampToValueAtTime(0.01, now + 0.1);\n                osc.start(now); osc.stop(now + 0.1);\n            }\n        }\n\n        // --- YÖNETİM ---\n        function hideAll() {\n            ['menu-scene', 'game-ordering', 'game-matching', 'game-quiz', 'result-modal', 'top-bar'].forEach(id => {\n                document.getElementById(id).classList.add('hidden');\n            });\n        }\n\n        function showMenu() {\n            hideAll();\n            document.getElementById('menu-scene').classList.remove('hidden');\n            currentScore = 0;\n        }\n\n        function updateScore(pts) {\n            currentScore += pts;\n            document.getElementById('score').innerText = currentScore;\n        }\n\n        function startGame(type) {\n            hideAll();\n            document.getElementById('top-bar').classList.remove('hidden');\n            document.getElementById('top-bar').classList.add('flex');\n            \n            document.getElementById(`game-${type}`).classList.remove('hidden');\n            document.getElementById(`game-${type}`).classList.add('flex');\n            \n            updateScore(0);\n            document.getElementById('score').innerText = \"0\";\n\n            if(type === 'ordering') initOrdering();\n            if(type === 'matching') initMatching();\n            if(type === 'quiz') initQuiz();\n        }\n\n        function finishGame() {\n            document.getElementById('final-score').innerText = currentScore;\n            document.getElementById('result-modal').classList.remove('hidden');\n            playTone('success');\n        }\n\n        // --- OYUN 1: DUA SIRALAMA ---\n        function initOrdering() {\n            currentOrderStep = 1;\n            const target = document.getElementById('order-target');\n            const source = document.getElementById('order-source');\n            \n            target.innerHTML = `<p class=\"text-slate-500 text-center italic w-full\" id=\"placeholder-text\">Aşağıdaki parçalara sırasıyla tıkla...</p>`;\n            source.innerHTML = '';\n\n            let parts = [...gameData.duaOrder].sort(() => Math.random() - 0.5);\n\n            parts.forEach(part => {\n                const btn = document.createElement('button');\n                btn.className = \"order-btn bg-slate-700 hover:bg-slate-600 border-b-4 border-slate-900 text-white font-bold py-3 px-6 rounded-xl text-lg title-font shadow-lg active:scale-95\";\n                btn.innerText = part.text;\n                btn.dataset.id = part.id;\n                btn.onclick = () => checkOrder(btn, part);\n                source.appendChild(btn);\n            });\n        }\n\n        function checkOrder(btn, part) {\n            if(part.id === currentOrderStep) {\n                // Doğru\n                playTone('success');\n                updateScore(20);\n                \n                // Placeholder'ı kaldır\n                const placeholder = document.getElementById('placeholder-text');\n                if(placeholder) placeholder.remove();\n\n                // Hedef alana ekle\n                const correctEl = document.createElement('div');\n                correctEl.className = \"bg-emerald-900/50 border border-emerald-500/50 p-4 rounded-xl flex flex-col md:flex-row items-center justify-between gap-2 animate-[pulse_0.5s]\";\n                correctEl.innerHTML = `\n                    <span class=\"text-yellow-400 font-bold text-xl title-font\">${part.text}</span>\n                    <span class=\"text-emerald-200 text-sm md:text-base\">${part.meaning}</span>\n                `;\n                document.getElementById('order-target').appendChild(correctEl);\n\n                // Butonu pasif yap\n                btn.classList.add('used');\n\n                currentOrderStep++;\n\n                if(currentOrderStep > gameData.duaOrder.length) {\n                    setTimeout(finishGame, 1000);\n                }\n\n            } else {\n                // Yanlış\n                playTone('error');\n                btn.classList.add('bg-red-600', 'shake');\n                setTimeout(() => {\n                    btn.classList.remove('bg-red-600', 'shake');\n                }, 500);\n            }\n        }\n\n        // --- OYUN 2: EŞLEŞTİRME ---\n        function initMatching() {\n            const srcContainer = document.getElementById('match-sources');\n            const tgtContainer = document.getElementById('match-targets');\n            srcContainer.innerHTML = ''; tgtContainer.innerHTML = '';\n            selectedSourceId = null;\n\n            let items = [...gameData.duaOrder].sort(() => Math.random() - 0.5);\n            let targets = [...gameData.duaOrder].sort(() => Math.random() - 0.5);\n            let pairsFound = 0;\n\n            items.forEach(item => {\n                const el = document.createElement('div');\n                el.className = 'match-card bg-slate-800 p-4 rounded-xl border border-indigo-500/30 text-indigo-100 font-bold text-center hover:bg-slate-700 title-font text-xl';\n                el.innerText = item.text;\n                el.dataset.id = item.id;\n                el.onclick = () => selectSource(el, item.id);\n                srcContainer.appendChild(el);\n            });\n\n            targets.forEach(item => {\n                const el = document.createElement('div');\n                el.className = 'match-card bg-slate-800 p-4 rounded-xl border border-slate-600 text-slate-300 font-medium text-center flex items-center justify-center h-full hover:bg-slate-700';\n                el.innerText = item.meaning;\n                el.dataset.id = item.id;\n                el.onclick = () => tryMatch(el, item.id, items.length);\n                tgtContainer.appendChild(el);\n            });\n\n            function selectSource(el, id) {\n                if(el.classList.contains('matched')) return;\n                document.querySelectorAll('#match-sources .match-card').forEach(c => c.classList.remove('selected'));\n                \n                if(selectedSourceId === id) {\n                    selectedSourceId = null;\n                } else {\n                    selectedSourceId = id;\n                    el.classList.add('selected');\n                    playTone('click');\n                }\n            }\n\n            function tryMatch(el, id, total) {\n                if(!selectedSourceId || el.classList.contains('matched')) return;\n                \n                const sourceEl = document.querySelector(`#match-sources .match-card[data-id=\"${selectedSourceId}\"]`);\n                \n                if(selectedSourceId === id) {\n                    playTone('success');\n                    sourceEl.classList.remove('selected');\n                    sourceEl.classList.add('matched');\n                    sourceEl.innerHTML = `<i class=\"fas fa-check text-emerald-400\"></i>`;\n                    \n                    el.classList.add('matched');\n                    el.classList.remove('text-slate-300');\n                    el.classList.add('text-emerald-400', 'border-emerald-500');\n                    el.innerHTML = `<i class=\"fas fa-check-circle mr-2\"></i> ${el.innerText}`;\n                    \n                    selectedSourceId = null;\n                    updateScore(20);\n                    pairsFound++;\n                    if(pairsFound === total) setTimeout(finishGame, 1000);\n                } else {\n                    playTone('error');\n                    el.classList.add('wrong');\n                    setTimeout(() => el.classList.remove('wrong'), 500);\n                    sourceEl.classList.remove('selected');\n                    selectedSourceId = null;\n                }\n            }\n        }\n\n        // --- OYUN 3: QUIZ ---\n        function initQuiz() {\n            quizIndex = 0;\n            document.getElementById('q-total').innerText = gameData.quiz.length;\n            loadQuestion();\n        }\n\n        function loadQuestion() {\n            if(quizIndex >= gameData.quiz.length) { finishGame(); return; }\n            \n            const q = gameData.quiz[quizIndex];\n            document.getElementById('q-current').innerText = quizIndex + 1;\n            document.getElementById('quiz-question').innerText = q.q;\n            \n            const optsContainer = document.getElementById('quiz-options');\n            optsContainer.innerHTML = '';\n            \n            q.options.forEach((opt, idx) => {\n                const btn = document.createElement('button');\n                btn.className = 'w-full p-4 md:p-6 bg-slate-700/50 hover:bg-slate-600 border border-slate-600 hover:border-yellow-500/50 rounded-xl text-left text-slate-200 font-bold transition flex justify-between items-center group';\n                btn.innerHTML = `<span>${opt}</span> <i class=\"fas fa-chevron-right opacity-0 group-hover:opacity-100 text-yellow-500 transition\"></i>`;\n                btn.onclick = () => checkAnswer(btn, idx === q.correct);\n                optsContainer.appendChild(btn);\n            });\n        }\n\n        function checkAnswer(btn, isCorrect) {\n            const allBtns = document.querySelectorAll('#quiz-options button');\n            allBtns.forEach(b => b.disabled = true);\n            \n            if(isCorrect) {\n                playTone('success');\n                btn.className = 'w-full p-4 md:p-6 bg-emerald-900/80 border border-emerald-500 rounded-xl text-left text-emerald-100 font-bold flex justify-between items-center';\n                btn.innerHTML = `<span>${btn.innerText}</span> <i class=\"fas fa-check text-emerald-400 text-xl\"></i>`;\n                updateScore(20);\n            } else {\n                playTone('error');\n                btn.className = 'w-full p-4 md:p-6 bg-red-900/80 border border-red-500 rounded-xl text-left text-red-100 font-bold flex justify-between items-center';\n                btn.innerHTML = `<span>${btn.innerText}</span> <i class=\"fas fa-times text-red-400 text-xl\"></i>`;\n            }\n            \n            setTimeout(() => {\n                quizIndex++;\n                loadQuestion();\n            }, 1200);\n        }\n\n        // Başlangıç\n        showMenu();\n\n    </script>\n</body>\n</html>"
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Ramazan ayı ve oruç ibadeti sabrı, yardımlaşmayı ve manevi arınmayı öğreten müstesna bir dönemdir.",
+    "scrambledSentence": "ayı öğreten yardımlaşmayı sabrı, arınmayı ve oruç müstesna Ramazan manevi dönemdir. bir ve ibadeti",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2️⃣ Ramazan ve Oruç - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "1.Oruç ve Kur’an Ayı Ramazan"
+      },
+      {
+        "number": 2,
+        "title": "2.Oruç İbadeti"
+      },
+      {
+        "number": 3,
+        "title": "3.Oruç İbadetinin İnsana Kazandırdıkları"
+      },
+      {
+        "number": 4,
+        "title": "4.Bir Dua Öğreniyorum: İftar Duası"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Oruç ve Kur’an Ayı Ramazan",
+    "content": "<ul><li>Ramazan, hicri takvimin <mark>dokuzuncu</mark> ayıdır.</li><li>Kur'an-ı Kerim bu ayda indirilmeye başlanmıştır ve en hayırlı gece olan <mark>Kadir Gecesi</mark> bu aydadır.</li><li>Oruç ibadeti İslam'ın temel <mark>şartlarından</mark> biridir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-u-HaG39Z2i3AIE1XQznLZw-10-1",
+        "question": "Ramazan ayı hangi takvime göre belirlenir?",
+        "options": [
+          "Hicri takvim",
+          "Miladi takvim",
+          "Rumi takvim",
+          "Celali takvimi"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-u-HaG39Z2i3AIE1XQznLZw-10-2",
+        "question": "Oruca başlama vaktini ifade eden kavram hangisidir?",
+        "options": [
+          "İftar",
+          "İmsak",
+          "Sahur",
+          "Mukabele"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-u-HaG39Z2i3AIE1XQznLZw-10-3",
+        "question": "Kur'an-ı Kerim hangi ayda indirilmeye başlanmıştır?",
+        "options": [
+          "Recep",
+          "Şaban",
+          "Ramazan",
+          "Muharrem"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Oruç İbadeti",
+    "content": "<ul><li>Oruç, imsak vaktinden akşam güneşin batışına kadar <mark>yeme içme</mark> ve nefsi isteklerden uzak durmaktır.</li><li>İmsaktan önce sahur yemek sünnettir ve sahurda <mark>bereket</mark> vardır.</li><li>Oruçla ilgili sahur, imsak, iftar, teravih, mukabele ve <mark>fitre</mark> gibi kavramlar bulunmaktadır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "İslam'ın beş şartından biri olan [1] hicri takvimin dokuzuncu ayında tutulur.\nOruca imsak vaktinden önce kalkıp yemek yenen vakte [2] denir.\nOruç açılırken okunan [3] ile Allah'a şükredilir ve dua edilir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "oruç",
+        "hint": "Tan yerinin ağarmasından güneşin batışına kadar yapılan ibadet."
+      },
+      {
+        "id": "2",
+        "targetWord": "sahur",
+        "hint": "İmsaktan önceki bereketli yemek vakti."
+      },
+      {
+        "id": "3",
+        "targetWord": "iftar duası",
+        "hint": "Oruçlar açılırken okunan özel dua."
+      }
+    ],
+    "distractors": [
+      "teravih",
+      "fitre"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Oruç İbadetinin İnsana Kazandırdıkları",
+    "content": "<ul><li>Oruç insanı bencillikten kurtarır, <mark>sabırlı</mark> olmayı ve iradeye hakim olmayı öğretir.</li><li>İftar davetleri ve fitreler toplumsal dayanışma, <mark>cömertlik</mark> ve kardeşlik bağlarını güçlendirir.</li><li>Oruç bedensel olarak hücreleri yeniler, vücudu hastalıklara karşı dirençli kılar ve <mark>sağlık</mark> kazandırır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "4. Bir Dua Öğreniyorum: İftar Duası",
+    "content": "<ul><li>Oruç açılırken dua etmek ve verilen nimetler için <mark>şükretmek</mark> sünnettir.</li><li>İftar duası Allah'a olan inancı, güveni ve <mark>bağlılığı</mark> pekiştirir.</li><li>Hz. Peygamber oruçlunun iftar vaktindeki duasının <mark>geri çevrilmeyeceğini</mark> müjdelemiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-u-HaG39Z2i3AIE1XQznLZw-14-1",
+        "question": "Aşağıdakilerden hangisi sahur yapmanın hükmüdür?",
+        "options": [
+          "Sünnettir",
+          "Farzdır",
+          "Mekruhtur",
+          "Vaciptir"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-u-HaG39Z2i3AIE1XQznLZw-14-2",
+        "question": "Bin aydan daha hayırlı olduğu bildirilen gece hangisidir?",
+        "options": [
+          "Miraç Kandili",
+          "Kadir Gecesi",
+          "Berat Kandili",
+          "Mevlit Kandili"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-u-HaG39Z2i3AIE1XQznLZw-14-3",
+        "question": "Aşağıdakilerden hangisi orucun insana kazandırdıklarından biri değildir?",
+        "options": [
+          "Sabırlı olmayı öğretmek",
+          "Yoksulların halini anlamak",
+          "Bencilliği artırmak",
+          "Sağlığı korumak"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-u-HaG39Z2i3AIE1XQznLZw-14-4",
+        "question": "Ramazan ayında camilerde veya evlerde Kur'an'ın karşılıklı okunmasına ne ad verilir?",
+        "options": [
+          "Fitre",
+          "İmsak",
+          "Sahur",
+          "Mukabele"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-u-HaG39Z2i3AIE1XQznLZw-14-5",
+        "question": "İftar duasında geçen 'Allahümme leke sumtü' ifadesinin anlamı nedir?",
+        "options": [
+          "Allah'ım senin rızan için oruç tuttum",
+          "Allah'ım sana şükürler olsun",
+          "Allah'ım dualarımızı kabul et",
+          "Bize helal rızık ver"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 2️⃣ Ramazan ve Oruç – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Farz",
+        "definition": "Allah'ın kesin olarak emrettiği ve Müslümanların yapması zorunlu olan dini bir hükümdür."
+      },
+      {
+        "term": "Hicri takvim",
+        "definition": "Hz. Muhammed'in Mekke'den Medine'ye göçünü başlangıç kabul eden, Ay'ın Dünya etrafındaki döngüsüyle belirlenen bir zaman ölçüsü sistemidir."
+      },
+      {
+        "term": "Kur'an",
+        "definition": "Ramazan ayında indirilmeye başlanan, insanlara doğru yolu gösteren ve hak ile batılı birbirinden ayıran ilahi kitaptır."
+      },
+      {
+        "term": "İbadet",
+        "definition": "Allah'a saygı, sevgi ve bağlılığı göstermek, O'nun hoşnutluğunu kazanmak niyetiyle yapılan tutum ve davranışlara verilen genel adımdır."
+      },
+      {
+        "term": "Oruç",
+        "definition": "Tan yerinin ağarmasından güneşin batışına kadar Allah rızası için yeme, içme ve bazı bedensel isteklerden uzak durmaktır."
+      },
+      {
+        "term": "İmsak",
+        "definition": "Oruca başlama vaktidir; gökyüzünün henüz tam aydınlanmadığı, tan yerinin ağarmaya başladığı zaman dilimini ifade eder."
+      },
+      {
+        "term": "Kadir Gecesi",
+        "definition": "Kur'an-ı Kerim'in indirilmeye başlandığı, bin aydan daha hayırlı olduğu belirtilen mübarek bir gecedir."
+      },
+      {
+        "term": "Ramazan",
+        "definition": "Hicri takvimin dokuzuncu ayıdır; bu ayda oruç tutmak Müslümanlara farz kılınmıştır ve Kur'an bu ayda indirilmeye başlanmıştır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Farz\"",
+        "scrambledWord": "FRZA",
+        "correctAnswer": "Farz"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hicri takvim\"",
+        "scrambledWord": "HCİİR KVTİAM",
+        "correctAnswer": "Hicri takvim"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kur'an\"",
+        "scrambledWord": "KRNAU'",
+        "correctAnswer": "Kur'an"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İbadet\"",
+        "scrambledWord": "BDETİA",
+        "correctAnswer": "İbadet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Oruç\"",
+        "scrambledWord": "OUÇR",
+        "correctAnswer": "Oruç"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İmsak\"",
+        "scrambledWord": "SKİMA",
+        "correctAnswer": "İmsak"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kadir Gecesi\"",
+        "scrambledWord": "AKRDİ ESECİG",
+        "correctAnswer": "Kadir Gecesi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ramazan\"",
+        "scrambledWord": "RANAMAZ",
+        "correctAnswer": "Ramazan"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "2️⃣ Ramazan ve Oruç - Ünite Özeti & Anahtar Kavramlar",
+    "notes": [
+      "Ramazan, Kur'an'ın indirildiği ve oruç farz kılındığı mübarek bir aydır.",
+      "Oruç; imsak vaktinden akşam ezanına kadar yeme, içme ve nefsi isteklerden uzak durmaktır.",
+      "Sahura kalkmak sünnettir ve sahurda bereket vardır.",
+      "Oruç insanlara sabrı, yardımlaşmayı, empati kurmayı ve şükretmeyi öğretir.",
+      "Oruç açarken iftar duası etmek sünnettir ve ibadet bilincini güçlendirir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Farz",
+        "definition": "Allah'ın kesin olarak emrettiği ve Müslümanların yapması zorunlu olan dini bir hükümdür."
+      },
+      {
+        "concept": "Hicri takvim",
+        "definition": "Hz. Muhammed'in Mekke'den Medine'ye göçünü başlangıç kabul eden, Ay'ın Dünya etrafındaki döngüsüyle belirlenen bir zaman ölçüsü sistemidir."
+      },
+      {
+        "concept": "Kur'an",
+        "definition": "Ramazan ayında indirilmeye başlanan, insanlara doğru yolu gösteren ve hak ile batılı birbirinden ayıran ilahi kitaptır."
+      },
+      {
+        "concept": "İbadet",
+        "definition": "Allah'a saygı, sevgi ve bağlılığı göstermek, O'nun hoşnutluğunu kazanmak niyetiyle yapılan tutum ve davranışlara verilen genel adımdır."
+      },
+      {
+        "concept": "Oruç",
+        "definition": "Tan yerinin ağarmasından güneşin batışına kadar Allah rızası için yeme, içme ve bazı bedensel isteklerden uzak durmaktır."
+      },
+      {
+        "concept": "İmsak",
+        "definition": "Oruca başlama vaktidir; gökyüzünün henüz tam aydınlanmadığı, tan yerinin ağarmaya başladığı zaman dilimini ifade eder."
+      },
+      {
+        "concept": "Kadir Gecesi",
+        "definition": "Kur'an-ı Kerim'in indirilmeye başlandığı, bin aydan daha hayırlı olduğu belirtilen mübarek bir gecedir."
+      },
+      {
+        "concept": "Ramazan",
+        "definition": "Hicri takvimin dokuzuncu ayıdır; bu ayda oruç tutmak Müslümanlara farz kılınmıştır ve Kur'an bu ayda indirilmeye başlanmıştır."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 2️⃣ Ramazan ve Oruç Anlam Haritası",
+    "tableTitle": "Ünitenin Ana Temaları ve Değerleri",
+    "description": "Ünite konularını özetleyen kavram kategorileri:",
+    "categories": [
+      {
+        "name": "Zaman ve Vakitler",
+        "badge": "Takvim",
+        "color": "emerald",
+        "items": [
+          "Ramazan",
+          "İmsak",
+          "Kadir Gecesi"
+        ]
+      },
+      {
+        "name": "İbadet Unsurları",
+        "badge": "Uygulama",
+        "color": "amber",
+        "items": [
+          "Sahur",
+          "İftar",
+          "Mukabele"
+        ]
+      },
+      {
+        "name": "Ahlaki Değerler",
+        "badge": "Erdem",
+        "color": "indigo",
+        "items": [
+          "Sabır",
+          "Yardımseverlik",
+          "Şükür"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Ramazan ayı Kur'an ayıdır ve oruç farzdır.",
+    "scrambledSentence": "ve ayıdır farzdır. Kur'an ayı Ramazan oruç",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Sahura kalkmak sünnettir çünkü sahurda bereket vardır.",
+    "scrambledSentence": "sünnettir bereket Sahura sahurda vardır. çünkü kalkmak",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Oruç insanlara sabrı ve yardımlaşmayı öğretir.",
+    "scrambledSentence": "yardımlaşmayı ve Oruç öğretir. sabrı insanlara",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Ramazan ayı hicri takvimin dokuzuncu ayıdır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Sahur yemeği yemek farz olan ibadetler arasındadır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Oruç ibadeti insanlarda sabır ve irade eğitimine katkı sağlar.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Oruca başlama vaktini belirten kavram aşağıdakilerden hangisidir?",
+    "options": [
+      "İftar",
+      "Sahur",
+      "Mukabele",
+      "İmsak"
+    ],
+    "correctAnswer": "İmsak",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Aşağıdakilerden hangisi orucun faydalarından biri değildir?",
+    "options": [
+      "İnsanı tembelliğe alıştırır",
+      "Sabırlı olmayı öğretir",
+      "Açların halini anlamayı sağlar",
+      "Vücudun yenilenmesine katkı sunar"
+    ],
+    "correctAnswer": "İnsanı tembelliğe alıştırır",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Kur'an-ı Kerim hangi gece indirilmeye başlanmıştır?",
+    "options": [
+      "Berat Kandili",
+      "Kadir Gecesi",
+      "Miraç Kandili",
+      "Regaip Kandili"
+    ],
+    "correctAnswer": "Kadir Gecesi",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Ramazan ayı hicri takvimin dokuzuncu ___.",
+    "options": [
+      "günüdür",
+      "haftasıdır",
+      "ayıdır",
+      "yılıdır"
+    ],
+    "correctAnswer": "ayıdır",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Müslümanların oruç tutmak için imsaktan önce yemek yedikleri vakte ___ denir.",
+    "options": [
+      "iftar",
+      "imsak",
+      "fitre",
+      "sahur"
+    ],
+    "correctAnswer": "sahur",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Oruç tutmak insanlara kibirden uzak durmayı ve ___ olmayı öğretir.",
+    "options": [
+      "sabırlı",
+      "öfkeli",
+      "bencil",
+      "aceleci"
+    ],
+    "correctAnswer": "sabırlı",
+    "isPublished": true
   }
 ]

@@ -1,5 +1,79 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Elimize aldığımız bir kitabın içindeki sayfaların, paragrafların ve bölümlerin belli bir düzeni olduğunu görürüz. Peki, Yüce Kitabımız Kur’an-ı Kerim’in iç düzeni hangi temel bölümlerden oluşur hiç düşündünüz mü?",
+    "thoughtStarter": "Kur’an’ın sayfalarını inceleyerek içindeki işaretleri ve bölümleri birlikte keşfedelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Kur’an-ı Kerim’in temel tanımını ve indirilme sürecini kavrayabileceksiniz.",
+      "Kur’an’ın iç düzenini oluşturan ayet, sure ve cüz kavramlarını açıklayabileceksiniz.",
+      "Mekki ve Medeni ayetlerin özelliklerini karşılaştırıp yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Kur'an",
+        "definition": ""
+      },
+      {
+        "concept": "Ayet",
+        "definition": ""
+      },
+      {
+        "concept": "Sure",
+        "definition": ""
+      },
+      {
+        "concept": "Cüz",
+        "definition": ""
+      },
+      {
+        "concept": "Mekki ayet",
+        "definition": ""
+      },
+      {
+        "concept": "Medeni ayet",
+        "definition": ""
+      },
+      {
+        "concept": "Furkan",
+        "definition": ""
+      },
+      {
+        "concept": "Kelam",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "topicId": "nCSko3vdCppLSNyxo3oV",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Kur’an-ı Kerim’in İç Düzeni",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-1-kuran-ic-duzeni.pdf",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "video",
     "title": "Video",
     "content": {
@@ -11,31 +85,6 @@
       "items": []
     },
     "url": "https://vimeo.com/1164727915?share=copy&fl=sv&fe=ci"
-  },
-  {
-    "type": "objectiveList",
-    "items": [
-      "Kur'an-ı Kerim'in tanımını yapabileceksiniz.",
-      "Kur'an-ı Kerim'in indiriliş süreci ve özelliklerini açıklayabileceksiniz.",
-      "Kur'an-ı Kerim'in güzel isimlerini sayabileceksiniz.",
-      "Ayet kavramını, durakları ve ayetlerin çeşitlerini (Mekki-Medeni) açıklayabileceksiniz.",
-      "Sure kavramını, surelerin özelliklerini ve isimlerini örneklerle açıklayabileceksiniz.",
-      "Cüz kavramını ve Kur'an-ı Kerim'in cüzlere ayrılmasının önemini kavrayabileceksiniz.",
-      "Ayet, sure ve cüz arasındaki ilişkiyi ifade edebileceksiniz."
-    ],
-    "title": "Öğrenme Hedefleri"
-  },
-  {
-    "type": "content",
-    "content": "<ul><li>Furkan</li><li>Mekki ayet</li><li>Hafız</li><li>Medeni ayet</li><li>Kur'an</li><li>Hatim</li><li>Sure</li><li>Kelam</li><li>Ayet</li><li>Cüz</li>",
-    "title": "Anahtar Kavramlar"
-  },
-  {
-    "type": "pdfSlide",
-    "title": "📓 NotebookLM Sunum: Kur’an-ı Kerim’in İç Düzeni",
-    "pdfUrl": "/uploads/pdfs/notebooklm/5-1-kuran-ic-duzeni.pdf",
-    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
-    "isPublished": true
   },
   {
     "content": {
@@ -52,191 +101,470 @@
     "htmlContent": "<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%;\n padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;\n border-radius: 8px; will-change: transform;\">\n  <iframe loading=\"lazy\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;\"\n    src=\"https://www.canva.com/design/DAHBLo175qQ/bKGImf-q_068MTBjvGgNWg/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe>\n</div>"
   },
   {
-    "title": "Veri Bankası Anagram Kartları",
-    "type": "anagramFlashcard",
-    "cards": [
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Kur’an-ı Kerim, ayet, sure ve cüzlerden oluşan eşsiz bir iç düzene sahiptir.",
+    "scrambledSentence": "bir oluşan sure Kerim, ayet, sahiptir. düzene cüzlerden Kur’an-ı eşsiz ve iç",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1. Kur’an-ı Kerim’in İç Düzeni - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
       {
-        "definition": "İpucu: Bu kelime \"Furkan\"",
-        "correctAnswer": "Furkan",
-        "scrambledWord": "FNURKA"
+        "number": 1,
+        "title": "1. Kur’an-ı Kerim’in Temel Tanımı ve İndirilişi"
       },
       {
-        "scrambledWord": "MYEKEKİ TA",
-        "definition": "İpucu: Bu kelime \"Mekki ayet\"",
-        "correctAnswer": "Mekki ayet"
+        "number": 2,
+        "title": "2. Kur’an’ın İç Düzenine İlişkin Temel Kavramlar"
       },
       {
-        "correctAnswer": "Hafız",
-        "definition": "İpucu: Bu kelime \"Hafız\"",
-        "scrambledWord": "HIZAF"
+        "number": 3,
+        "title": "3. Mekki ve Medeni Ayetler"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Kur’an-ı Kerim’in Temel Tanımı ve İndirilişi",
+    "content": "<ul><li>Kur’an, Allah tarafından Cebrail aracılığıyla Hz. Muhammed’e gönderilen <mark>son ilahi kitap</mark>tır.</li><li>Kur’an-ı Kerim 610 yılı Ramazan ayında indirilmeye başlanmış ve <mark>23 yılda</mark> tamamlanmıştır.</li><li>Kur’an’ın dili Arapçadır ve hiçbir harfi değiştirilmeden <mark>kıyamete kadar</mark> korunacaktır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-nCSko3vdCppLSNyxo3oV-10-1",
+        "question": "Kur'an-ı Kerim'in en uzun suresi hangisidir?",
+        "options": [
+          "Fatiha Suresi",
+          "Bakara Suresi",
+          "İhlas Suresi",
+          "Kevser Suresi"
+        ],
+        "correctAnswerIndex": 1
       },
       {
-        "correctAnswer": "Medeni ayet",
-        "scrambledWord": "İMEDETEANY ",
-        "definition": "İpucu: Bu kelime \"Medeni ayet\""
+        "id": "gen-q-nCSko3vdCppLSNyxo3oV-10-2",
+        "question": "Kur'an-ı Kerim'in yirmi sayfadan oluşan her bir bölümüne ne ad verilir?",
+        "options": [
+          "Sure",
+          "Ayet",
+          "Cüz",
+          "Durak"
+        ],
+        "correctAnswerIndex": 2
       },
       {
-        "scrambledWord": "KAN'UR",
-        "correctAnswer": "Kur'an",
-        "definition": "İpucu: Bu kelime \"Kur'an\""
-      },
-      {
-        "scrambledWord": "HATİM",
-        "correctAnswer": "Hatim",
-        "definition": "İpucu: Bu kelime \"Hatim\""
-      },
-      {
-        "definition": "İpucu: Bu kelime \"Sure\"",
-        "correctAnswer": "Sure",
-        "scrambledWord": "ERUS"
-      },
-      {
-        "scrambledWord": "EAMKL",
-        "definition": "İpucu: Bu kelime \"Kelam\"",
-        "correctAnswer": "Kelam"
-      },
-      {
-        "definition": "İpucu: Bu kelime \"Ayet\"",
-        "correctAnswer": "Ayet",
-        "scrambledWord": "YAET"
-      },
-      {
-        "correctAnswer": "Cüz",
-        "definition": "İpucu: Bu kelime \"Cüz\"",
-        "scrambledWord": "ÜZC"
+        "id": "gen-q-nCSko3vdCppLSNyxo3oV-10-3",
+        "question": "Aşağıdakilerden hangisi Kur'an'ın isimlerinden biri değildir?",
+        "options": [
+          "Furkan",
+          "Nur",
+          "Kelam",
+          "Tevrat"
+        ],
+        "correctAnswerIndex": 3
       }
     ]
   },
   {
-    "statement": "Kur'an-ı Kerim'deki her bir cümleye 'ayet' denir.",
-    "isTrue": true,
-    "title": "Doğru/Yanlış",
-    "type": "tf"
+    "type": "content",
+    "title": "2. Kur’an’ın İç Düzenine İlişkin Temel Kavramlar",
+    "content": "<ul><li><mark>Ayet</mark>: Kur’an surelerini oluşturan cümlelerdir, ayetleri ayıran küçük yuvarlak işaretlere durak denir.</li><li><mark>Sure</mark>: Ayetlerden oluşan bölümlerdir ve toplam <mark>114 sure</mark> bulunur.</li><li><mark>Cüz</mark>: Kur’an’ın yirmi sayfadan oluşan <mark>30 bölüm</mark>ünün her biridir ve başlangıçlarında cüz gülü yer alır.</li></ul>",
+    "isPublished": true
   },
   {
-    "title": "Doğru/Yanlış",
-    "type": "tf",
-    "isTrue": false,
-    "statement": "Ayetlerin uzunlukları her zaman birbirine eşittir."
-  },
-  {
-    "statement": "Kur'an-ı Kerim'in ilk inen ayetleri Bakara suresinin 255. ayetidir.",
-    "title": "Doğru/Yanlış",
-    "isTrue": false,
-    "type": "tf"
-  },
-  {
-    "statement": "Kur'an-ı Kerim'in ayetlerden oluşan bölümlerine 'sure' denir.",
-    "title": "Doğru/Yanlış",
-    "type": "tf",
-    "isTrue": true
-  },
-  {
-    "title": "Doğru/Yanlış",
-    "statement": "Kur'an-ı Kerim'in ilk suresi Nas, son suresi Fatiha suresidir.",
-    "isTrue": false,
-    "type": "tf"
-  },
-  {
-    "statement": "Bakara suresi, 286 ayetten oluşur ve Kur'an'ın en uzun suresidir.",
-    "title": "Doğru/Yanlış",
-    "isTrue": true,
-    "type": "tf"
-  },
-  {
-    "isTrue": false,
-    "type": "tf",
-    "title": "Doğru/Yanlış",
-    "statement": "Kevser suresi, Kur'an'ın en uzun suresidir."
-  },
-  {
-    "title": "Doğru/Yanlış",
-    "statement": "Cüz, Kur'an-ı Kerim'in yirmi sayfadan oluşan her bir bölümüdür.",
-    "type": "tf",
-    "isTrue": true
-  },
-  {
-    "isTrue": false,
-    "type": "tf",
-    "title": "Doğru/Yanlış",
-    "statement": "Kur'an-ı Kerim'de toplam 114 cüz bulunur."
-  },
-  {
-    "type": "tf",
-    "title": "Doğru/Yanlış",
-    "isTrue": true,
-    "statement": "Hafız, Kur'an-ı Kerim'i baştan sona ezberleyen kişiye denir."
-  },
-  {
-    "title": "Kontrol Sorusu",
-    "options": [
-      "622",
-      "610",
-      "571",
-      "632"
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Kur’an-ı Kerim'in ayetlerden oluşan bölümlerine [1] adı verilir.\nKur'an'ın yirmi sayfadan oluşan otuz bölümünün her birine [2] denir.\nDoğru ile yanlışı ayırt eden anlama gelen Kur'an ismi [3] kelimesidir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "sure",
+        "hint": "Besmele ile ayrılan ve toplam 114 tanedir."
+      },
+      {
+        "id": "2",
+        "targetWord": "cüz",
+        "hint": "Başında cüz gülü sembolü bulunur."
+      },
+      {
+        "id": "3",
+        "targetWord": "Furkan",
+        "hint": "Doğruyu yanlıştan ayran demektir."
+      }
     ],
-    "correctAnswer": "610",
-    "question": "Aşağıdakilerden hangisi Kur'an-ı Kerim'in indirilmeye başlandığı yılı doğru bir şekilde ifade eder?",
-    "type": "mcq"
-  },
-  {
-    "question": "Kur'an-ı Kerim'in iç düzeniyle ilgili temel kavramlardan biri aşağıdakilerden hangisi değildir?",
-    "title": "Kontrol Sorusu",
-    "correctAnswer": "Hadis",
-    "type": "mcq",
-    "options": [
-      "Sure",
-      "Hadis",
-      "Ayet",
-      "Cüz"
+    "distractors": [
+      "ayet",
+      "durak"
     ]
   },
   {
-    "correctAnswer": "Anlatılan olaylara, peygamber veya canlı isimlerine göre",
-    "options": [
-      "Sadece ayet sayısına göre",
-      "Anlatılan olaylara, peygamber veya canlı isimlerine göre",
-      "Sadece içerdiği kelimelere göre",
-      "Sadece iniş yerine göre"
-    ],
-    "title": "Kontrol Sorusu",
-    "question": "Kur'an-ı Kerim'de yer alan 114 surenin isimleri neye göre belirlenir?",
-    "type": "mcq"
+    "type": "content",
+    "title": "3. Mekki ve Medeni Ayetler",
+    "content": "<ul><li>Hz. Muhammed’in Mekke’de tebliğ ettiği döneme ait ayetlere <mark>Mekki ayet</mark> denir.</li><li>Medine döneminde inen ayetlere ise <mark>Medeni ayet</mark> adı verilir.</li><li>Mekke'de iman ve ahiret konuları ağırlıkta iken, Medine'de <mark>toplumsal ve hukuki</mark> ilkeler öne çıkmıştır.</li></ul>",
+    "isPublished": true
   },
   {
-    "options": [
-      "Furkan",
-      "Zikir",
-      "Kelam",
-      "Nur"
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-nCSko3vdCppLSNyxo3oV-14-1",
+        "question": "Kur'an-ı Kerim'in indirilmesi kaç yıl sürmüştür?",
+        "options": [
+          "40 yıl",
+          "23 yıl",
+          "10 yıl",
+          "610 yıl"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-nCSko3vdCppLSNyxo3oV-14-2",
+        "question": "Kur'an ayetlerini birbirinden ayıran küçük yuvarlak işaretlere ne denir?",
+        "options": [
+          "Cüz gülü",
+          "Besmele",
+          "Durak",
+          "Hatim"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-nCSko3vdCppLSNyxo3oV-14-3",
+        "question": "Kur'an'ın ilk suresi hangisidir?",
+        "options": [
+          "Nas",
+          "İhlas",
+          "Bakara",
+          "Fatiha"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-nCSko3vdCppLSNyxo3oV-14-4",
+        "question": "Aşağıdakilerden hangisi Mekke döneminde inen ayetlerin genel özelliklerinden biridir?",
+        "options": [
+          "İman esasları ve ahiret inancını vurgulaması",
+          "Toplumsal hukuku düzenlemesi",
+          "Devletler arası antlaşmaları içermesi",
+          "Miras taksimini anlatması"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-nCSko3vdCppLSNyxo3oV-14-5",
+        "question": "Kur'an-ı Kerim'in en kısa suresi hangisidir?",
+        "options": [
+          "Fatiha Suresi",
+          "Kevser Suresi",
+          "Nas Suresi",
+          "İhlas Suresi"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Kur'an",
+        "definition": "Toplamak, okumak ve bir araya getirmek anlamlarına gelirim. Vahiy yoluyla gönderildim ve okunmam ibadettir."
+      },
+      {
+        "term": "Ayet",
+        "definition": "Kur'an surelerini oluşturan harf, kelime veya cümlelerden oluşurum. Küçük yuvarlak işaretlerle ayrılır."
+      },
+      {
+        "term": "Sure",
+        "definition": "Ayetlerden oluşan Kur'an bölümlerinden biri. Besmele ile ayrılır. Fatiha ilk, Nas ise sonuncusudur."
+      },
+      {
+        "term": "Cüz",
+        "definition": "Kur'an'ın yirmi sayfadan oluşan bölümleri. Başlangıcında \"cüz gülleri\" bulunur."
+      },
+      {
+        "term": "Mekki ayet",
+        "definition": "Hz. Peygamber Mekke'de iken inen ayetlere denir."
+      },
+      {
+        "term": "Medeni ayet",
+        "definition": "Hz. Peygamber Medine'de iken inen ayetlere denir."
+      },
+      {
+        "term": "Furkan",
+        "definition": "Doğru ile yanlışı ayırt eden ismi."
+      },
+      {
+        "term": "Kelam",
+        "definition": "Yüce Allah'ın sözü olan ismi."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kur'an\"",
+        "scrambledWord": "N'UKRA",
+        "correctAnswer": "Kur'an"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ayet\"",
+        "scrambledWord": "EYAT",
+        "correctAnswer": "Ayet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sure\"",
+        "scrambledWord": "URES",
+        "correctAnswer": "Sure"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cüz\"",
+        "scrambledWord": "ZCÜ",
+        "correctAnswer": "Cüz"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mekki ayet\"",
+        "scrambledWord": "KİMEK EYAT",
+        "correctAnswer": "Mekki ayet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Medeni ayet\"",
+        "scrambledWord": "DEMNEİ YETA",
+        "correctAnswer": "Medeni ayet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Furkan\"",
+        "scrambledWord": "UNKRFA",
+        "correctAnswer": "Furkan"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kelam\"",
+        "scrambledWord": "LMEKA",
+        "correctAnswer": "Kelam"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1. Kur’an-ı Kerim’in İç Düzeni - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Kur’an-ı Kerim, Allah tarafından Cebrail aracılığıyla Hz. Muhammed’e gönderilen son ilahi kitaptır.",
+      "Kur'an cümlelerine ayet, ayetleri ayıran işaretlere durak denir.",
+      "Kur'an-ı Kerim'de toplam 114 sure ve 30 cüz bulunur.",
+      "Yirmi sayfadan oluşan her bir Kur'an bölümüne cüz denir.",
+      "Hz. Peygamber'in Mekke'de inen ayetlerine Mekki, Medine'de inenlere Medeni denir."
     ],
-    "question": "\"Doğru ile yanlışı, iyi ile kötüyü ayırt eden\" anlamına gelen Kur'an ism-i şerifi hangisidir?",
+    "conceptDefinitions": [
+      {
+        "concept": "Kur'an",
+        "definition": "Toplamak, okumak ve bir araya getirmek anlamlarına gelirim. Vahiy yoluyla gönderildim ve okunmam ibadettir."
+      },
+      {
+        "concept": "Ayet",
+        "definition": "Kur'an surelerini oluşturan harf, kelime veya cümlelerden oluşurum. Küçük yuvarlak işaretlerle ayrılır."
+      },
+      {
+        "concept": "Sure",
+        "definition": "Ayetlerden oluşan Kur'an bölümlerinden biri. Besmele ile ayrılır. Fatiha ilk, Nas ise sonuncusudur."
+      },
+      {
+        "concept": "Cüz",
+        "definition": "Kur'an'ın yirmi sayfadan oluşan bölümleri. Başlangıcında \"cüz gülleri\" bulunur."
+      },
+      {
+        "concept": "Mekki ayet",
+        "definition": "Hz. Peygamber Mekke'de iken inen ayetlere denir."
+      },
+      {
+        "concept": "Medeni ayet",
+        "definition": "Hz. Peygamber Medine'de iken inen ayetlere denir."
+      },
+      {
+        "concept": "Furkan",
+        "definition": "Doğru ile yanlışı ayırt eden ismi."
+      },
+      {
+        "concept": "Kelam",
+        "definition": "Yüce Allah'ın sözü olan ismi."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1. Kur’an-ı Kerim’in İç Düzeni Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Kur’an-ı Kerim'in iç düzenini oluşturan temel yapı taşlarını ve özelliklerini inceleyelim:",
+    "categories": [
+      {
+        "name": "İç Düzen Unsurları",
+        "badge": "Yapı",
+        "color": "emerald",
+        "items": [
+          "Ayet",
+          "Sure",
+          "Cüz"
+        ]
+      },
+      {
+        "name": "İniş Bölgeleri",
+        "badge": "Dönem",
+        "color": "amber",
+        "items": [
+          "Mekki Ayet",
+          "Medeni Ayet",
+          "Vahiy Süreci"
+        ]
+      },
+      {
+        "name": "Kur'an'ın İsimleri",
+        "badge": "Unvan",
+        "color": "indigo",
+        "items": [
+          "Furkan",
+          "Nur",
+          "Kelam"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Kur'an surelerini oluşturan cümlelere ayet denir.",
+    "scrambledSentence": "surelerini denir. ayet Kur'an cümlelere oluşturan",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Kur'an'da toplam yüz on dört sure vardır.",
+    "scrambledSentence": "toplam on sure yüz vardır. Kur'an'da dört",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Yirmi sayfadan oluşan bölümlere cüz denir.",
+    "scrambledSentence": "sayfadan cüz bölümlere oluşan denir. Yirmi",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Kur'an-ı Kerim'in toplamda 30 cüzü ve 114 suresi bulunmaktadır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Medine'de inen bütün ayetlerde sadece iman esasları anlatılır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Kur'an'ın en uzun suresi Bakara suresidir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
     "type": "mcq",
-    "correctAnswer": "Furkan",
-    "title": "Kontrol Sorusu"
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Kur'an-ı Kerim'in iç düzenine ait kavramlardan biri değildir?",
+    "options": [
+      "Tevrat",
+      "Ayet",
+      "Sure",
+      "Cüz"
+    ],
+    "correctAnswer": "Tevrat",
+    "isPublished": true
   },
   {
-    "question": "Kur'an-ı Kerim'in en uzun suresi ve ayet sayısı aşağıdakilerden hangisinde doğru verilmiştir?",
-    "correctAnswer": "Bakara Suresi - 286 ayet",
-    "options": [
-      "Fatiha Suresi - 7 ayet",
-      "Bakara Suresi - 286 ayet",
-      "Kevser Suresi - 3 ayet",
-      "Nas Suresi - 6 ayet"
-    ],
     "type": "mcq",
-    "title": "Kontrol Sorusu"
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Hz. Muhammed'in Medine'de iken inen ayetlerine ne ad verilir?",
+    "options": [
+      "Mekki ayet",
+      "Medeni ayet",
+      "Kudsî hadis",
+      "Mealli ayet"
+    ],
+    "correctAnswer": "Medeni ayet",
+    "isPublished": true
   },
   {
-    "question": "Mekke'deyken inen ayetlerde genellikle hangi konular işlenir?",
-    "correctAnswer": "İman esasları, ahiret inancı ve ahlak ilkeleri",
-    "title": "Kontrol Sorusu",
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Kur'an-ı Kerim'in ilk suresi ve son suresi hangi seçenekte doğru sıra ile verilmiştir?",
     "options": [
-      "Ticaret kuralları",
-      "İman esasları, ahiret inancı ve ahlak ilkeleri",
-      "Aile ve toplum ilişkileri",
-      "İbadet şekilleri"
+      "Nas - Fatiha",
+      "Bakara - Kevser",
+      "Fatiha - Nas",
+      "Fatiha - İhlas"
     ],
-    "type": "mcq"
+    "correctAnswer": "Fatiha - Nas",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kur'an-ı Kerim'in ayetlerden oluşan bölümlerine ___ denir.",
+    "options": [
+      "cüz",
+      "durak",
+      "ayet",
+      "sure"
+    ],
+    "correctAnswer": "sure",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Kur'an'ın yirmi sayfadan oluşan her bir bölümüne ___ adı verilir.",
+    "options": [
+      "cüz",
+      "sure",
+      "ayet",
+      "furkan"
+    ],
+    "correctAnswer": "cüz",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Ayetleri birbirinden ayıran küçük yuvarlak işaretlere ___ denir.",
+    "options": [
+      "cüz gülü",
+      "durak",
+      "besmele",
+      "hatim"
+    ],
+    "correctAnswer": "durak",
+    "isPublished": true
   }
 ]

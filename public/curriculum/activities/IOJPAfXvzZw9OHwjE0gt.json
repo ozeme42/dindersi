@@ -1,0 +1,274 @@
+[
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_c_1",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "concept",
+    "content": {
+      "text": "İrade"
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_d_1",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "definition",
+    "content": {
+      "term": "İrade",
+      "definition": "Dileme, seçme, karar verme ve tercihte bulunma gücünü ifade eden zihinsel yetidir."
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_c_2",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "concept",
+    "content": {
+      "text": "Cüzi İrade"
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_d_2",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "definition",
+    "content": {
+      "term": "Cüzi İrade",
+      "definition": "Allah tarafından insana verilen, eylemlerini seçme imkanı tanıyan sınırlı iradedir."
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_c_3",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "concept",
+    "content": {
+      "text": "Külli İrade"
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_d_3",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "definition",
+    "content": {
+      "term": "Külli İrade",
+      "definition": "Yüce Allah'ın her şeyi kuşatan, sınırsız ve mutlak dileme yetisidir."
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_c_4",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "concept",
+    "content": {
+      "text": "Akıl"
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_d_4",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "definition",
+    "content": {
+      "term": "Akıl",
+      "definition": "İnsanın doğruyu yanlıştan ayırt etmesini sağlayan temel zihinsel kabiliyettir."
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_c_5",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "concept",
+    "content": {
+      "text": "Özgürlük"
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_d_5",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "definition",
+    "content": {
+      "term": "Özgürlük",
+      "definition": "Bireyin dış baskı olmadan kendi istek ve tercihlerine göre karar verebilmesidir."
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_c_6",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "concept",
+    "content": {
+      "text": "Sorumluluk"
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_d_6",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "definition",
+    "content": {
+      "term": "Sorumluluk",
+      "definition": "İnsanın iradeli tercihleri ve kendi eylemlerinin sonuçlarını üstlenmesidir."
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_c_7",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "concept",
+    "content": {
+      "text": "Azim"
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_d_7",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "definition",
+    "content": {
+      "term": "Azim",
+      "definition": "Bir işi başarma ve iyilikte bulunma yolunda gösterilen sarsılmaz çabadır."
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_c_8",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "concept",
+    "content": {
+      "text": "Tevekkül"
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_d_8",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "definition",
+    "content": {
+      "term": "Tevekkül",
+      "definition": "Gerekli çabayı gösterdikten sonra sonucu Allah'a bırakıp O'na güvenmektir."
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_s_1",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "sentence",
+    "content": {
+      "text": "İnsan düşünebilen, karar verebilen ve tercih yapabilen bir varlıktır."
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_s_2",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "sentence",
+    "content": {
+      "text": "Yüce Allah insanı akıl ve irade sahibi olarak yaratmıştır."
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_s_3",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "sentence",
+    "content": {
+      "text": "İnsan yaptığı seçimlerden ve davranışlarından doğrudan sorumludur."
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_s_4",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "sentence",
+    "content": {
+      "text": "Müslüman hayatını anlık isteklerine değil değerlerine göre yönlendirir."
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_s_5",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "sentence",
+    "content": {
+      "text": "Düzenli ibadetler insanın iradesini güçlendirir ve sorumluluk bilincini artırır."
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_s_6",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "sentence",
+    "content": {
+      "text": "Güçlü kimse öfke anında kendisine hakim olabilen insandır."
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_s_7",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "sentence",
+    "content": {
+      "text": "Tembellik, dağınıklık ve erteleme zamanla kötü alışkanlıklara dönüşebilir."
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_s_8",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "sentence",
+    "content": {
+      "text": "Planlı çalışmak ve görevleri zamanında yapmak güzel alışkanlıklar kazandırır."
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  }
+]

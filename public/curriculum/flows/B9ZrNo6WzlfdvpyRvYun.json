@@ -1,9 +1,543 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Lokantada veya evde yemek yerken hiç tabağınızda kalan yemekleri çöpe attığınız oldu mu? Peygamberimizin bu konudaki ölçüsü sizce ne olabilir?",
+    "thoughtStarter": "Günlük alışkanlıklarımız ile Sevgili Peygamberimizin sünneti arasındaki bağı düşünerek tartışalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Peygamberimizin yeme içme adabına ilişkin sünnetlerini ve ölçülerini kavrayabileceksiniz.",
+      "İslam'ın temiz, helal beslenme ve israftan kaçınma ilkelerini açıklayabileceksiniz.",
+      "Sofrada uyulması gereken görgü kurallarının insan ilişkilerine etkisini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Tevazu",
+        "definition": ""
+      },
+      {
+        "concept": "Besmele",
+        "definition": ""
+      },
+      {
+        "concept": "Helal",
+        "definition": ""
+      },
+      {
+        "concept": "İsraf",
+        "definition": ""
+      },
+      {
+        "concept": "Rızık",
+        "definition": ""
+      },
+      {
+        "concept": "Sofra Adabı",
+        "definition": ""
+      },
+      {
+        "concept": "Bereket",
+        "definition": ""
+      },
+      {
+        "concept": "Sünnet",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "topicId": "B9ZrNo6WzlfdvpyRvYun",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Sunum: Peygamberimizin Yeme İçme Adabı",
     "pdfUrl": "/uploads/pdfs/notebooklm/5-siyer-3-2-yeme-icme-adabi.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Peygamberimizin yeme içme adabı, sağlıklı yaşamın ve güzel ahlakın rehberidir.",
+    "scrambledSentence": "sağlıklı adabı, yeme güzel rehberidir. ve içme Peygamberimizin yaşamın ahlakın",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. Peygamberimizin Yeme İçme Adabı - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Helal ve Temiz Beslenme"
+      },
+      {
+        "number": 2,
+        "title": "2. Sofra Öncesi ve Sırasındaki Adab"
+      },
+      {
+        "number": 3,
+        "title": "3. İsraftan Kaçınma ve Ölçülülük"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Helal ve Temiz Beslenme",
+    "content": "<ul><li>İslam dini temiz ve <mark>helal</mark> olan yiyeceklerin tüketilmesine büyük önem verir.</li><li>Yiyeceklerin helal olması emekle kazanılmasına ve yasaklı olmamasına bağlıdır.</li><li>Rızkın Allah'tan geldiği bilinciyle hareket edilmeli ve nimetlere şükredilmelidir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-B9ZrNo6WzlfdvpyRvYun-10-1",
+        "question": "Yemeğe başlamadan önce hangi ifadeyi söylemek sünnettir?",
+        "options": [
+          "Tevazu",
+          "İsraf",
+          "Besmele",
+          "Rızık"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-B9ZrNo6WzlfdvpyRvYun-10-2",
+        "question": "Peygamberimiz yeme ve içme işlemlerinde hangi elini kullanmıştır?",
+        "options": [
+          "Sol elini",
+          "İki elini birlikte",
+          "Fark etmez",
+          "Sağ elini"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-B9ZrNo6WzlfdvpyRvYun-10-3",
+        "question": "Sahip olunan nimetlerin gereksiz yere harcanmasına ne denir?",
+        "options": [
+          "İsraf",
+          "Bereket",
+          "Helal",
+          "Tevazu"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Sofra Öncesi ve Sırasındaki Adab",
+    "content": "<ul><li>Yemeğe <mark>Besmele</mark> ile başlamak ve sonunda \"Elhamdülillah\" diyerek şükretmek sünnettir.</li><li>Yemek daima <mark>sağ el</mark> ile yenilmeli ve herkes tabağın kendi önüne gelen kısmından almalıdır.</li><li>İkram edilen yemek eleştirilmemeli, ortak kaplara üflenmemeli ve su üç yudumda içilmelidir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Müslümanlar yemeğe başlarken [1] çekmeye özen gösterirler.\nYemek sonrasında ise Allah'a şükretmek amacıyla [2] getirilir.\nAyrıca nimetleri gereksiz yere tüketmekten kaçınarak [3] yapmamalıyız.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Besmele",
+        "hint": "Yemeğe başlama zikri"
+      },
+      {
+        "id": "2",
+        "targetWord": "Elhamdülillah",
+        "hint": "Şükür ifadesi"
+      },
+      {
+        "id": "3",
+        "targetWord": "israf",
+        "hint": "Savurganlık"
+      }
+    ],
+    "distractors": [
+      "Tevazu",
+      "Rızık"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. İsraftan Kaçınma ve Ölçülülük",
+    "content": "<ul><li>Nimetleri gereksiz yere harcamak yani <mark>israf</mark> etmek dinimizce yasaklanmıştır.</li><li>Peygamberimiz mideyi üç parçaya bölerek aşırı yemekten sakınılmasını tavsiye etmiştir.</li><li>Yemeğini bitirenler, diğerleri kalkmadan sofradan kalkmayarak sofra adabına uymalıdır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-B9ZrNo6WzlfdvpyRvYun-14-1",
+        "question": "Aşağıdakilerden hangisi Peygamberimizin yeme içme tavsiyelerinden biri değildir?",
+        "options": [
+          "Suyu üç yudumda içmek",
+          "Sağ elle yemek",
+          "Ayakta su içmek",
+          "Yemeğe besmele ile başlamak"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-B9ZrNo6WzlfdvpyRvYun-14-2",
+        "question": "Peygamberimiz yemek yerken nasıl oturmuştur?",
+        "options": [
+          "Sofraya yayılarak",
+          "Ayakta durarak",
+          "Yatarak",
+          "Tevazu ile diz üstü"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-B9ZrNo6WzlfdvpyRvYun-14-3",
+        "question": "Aşağıdakilerden hangisi su içerken dikkat edilmesi gerekenler arasında yer almaz?",
+        "options": [
+          "Su kabına üflemek",
+          "Suyu üç defada içmek",
+          "Kapların ağzını kapalı tutmak",
+          "İçmeden önce kabı kontrol etmek"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-B9ZrNo6WzlfdvpyRvYun-14-4",
+        "question": "Peygamberimiz mide ölçüsü olarak neyi tavsiye etmiştir?",
+        "options": [
+          "Mideyi tamamen doldurmak",
+          "Midenin üçte birini yemeğe ayırmak",
+          "Hiç yemek yememek",
+          "Sadece sıvı tüketmek"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-B9ZrNo6WzlfdvpyRvYun-14-5",
+        "question": "İkram edilen bir yemek hakkında Peygamberimizin tutumu nasıldır?",
+        "options": [
+          "Beğenmediğini söylerdi",
+          "Kalkıp giderdi",
+          "Eleştirmez, nazik davranırdı",
+          "Yemeği geri çevirirdi"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Tevazu",
+        "definition": "Alçakgönüllülük ve gösterişsizlik olarak tanımlanan davranış şekli nedir?"
+      },
+      {
+        "term": "Besmele",
+        "definition": "Yemeğe başlamadan önce \"Bismillahirrahmanirrahim\" demenin adı nedir?"
+      },
+      {
+        "term": "Helal",
+        "definition": "Dinen yenilmesine izin verilen yiyecek ve içeceklere ne denir?"
+      },
+      {
+        "term": "İsraf",
+        "definition": "Sahip olunan nimetlerin gereksiz yere harcanmasına ne denir?"
+      },
+      {
+        "term": "Rızık",
+        "definition": "Allah'ın verdiği yiyecek, içecek ve diğer tüm nimetler için kullanılan kelime nedir?"
+      },
+      {
+        "term": "Sofra Adabı",
+        "definition": "Yemek yerken uyulması gereken kurallar nelerdir?"
+      },
+      {
+        "term": "Bereket",
+        "definition": "Allah'ın verdiği nimetlerin çoğalması ve verimli olması anlamına gelen kelime nedir?"
+      },
+      {
+        "term": "Sünnet",
+        "definition": "Peygamber Efendimizin söz, fiil ve onaylarının genel adıdır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevazu\"",
+        "scrambledWord": "ZVAUTE",
+        "correctAnswer": "Tevazu"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Besmele\"",
+        "scrambledWord": "ESMEELB",
+        "correctAnswer": "Besmele"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Helal\"",
+        "scrambledWord": "LAEHL",
+        "correctAnswer": "Helal"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İsraf\"",
+        "scrambledWord": "FAİSR",
+        "correctAnswer": "İsraf"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rızık\"",
+        "scrambledWord": "IRIKZ",
+        "correctAnswer": "Rızık"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sofra Adabı\"",
+        "scrambledWord": "SAORF DBIAA",
+        "correctAnswer": "Sofra Adabı"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Bereket\"",
+        "scrambledWord": "ETEERKB",
+        "correctAnswer": "Bereket"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sünnet\"",
+        "scrambledWord": "ÜENSTN",
+        "correctAnswer": "Sünnet"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Peygamberimizin Yeme İçme Adabı - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Peygamberimiz yemeğe Besmele ile başlamayı ve sonunda Elhamdülillah demeyi tavsiye etmiştir.",
+      "Yiyecek ve içecekler daima sağ elle tüketilmeli, kendi önümüzden yenilmelidir.",
+      "Su üç yudumda içilmeli, ortak kaplara asla üflenmemelidir.",
+      "Nimetleri gereksiz yere harcamak (israf) dinimizce yasaklanmıştır.",
+      "Aşırı yemekten sakınılmalı, mide dengeli bir şekilde kullanılmalıdır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Tevazu",
+        "definition": "Alçakgönüllülük ve gösterişsizlik olarak tanımlanan davranış şekli nedir?"
+      },
+      {
+        "concept": "Besmele",
+        "definition": "Yemeğe başlamadan önce \"Bismillahirrahmanirrahim\" demenin adı nedir?"
+      },
+      {
+        "concept": "Helal",
+        "definition": "Dinen yenilmesine izin verilen yiyecek ve içeceklere ne denir?"
+      },
+      {
+        "concept": "İsraf",
+        "definition": "Sahip olunan nimetlerin gereksiz yere harcanmasına ne denir?"
+      },
+      {
+        "concept": "Rızık",
+        "definition": "Allah'ın verdiği yiyecek, içecek ve diğer tüm nimetler için kullanılan kelime nedir?"
+      },
+      {
+        "concept": "Sofra Adabı",
+        "definition": "Yemek yerken uyulması gereken kurallar nelerdir?"
+      },
+      {
+        "concept": "Bereket",
+        "definition": "Allah'ın verdiği nimetlerin çoğalması ve verimli olması anlamına gelen kelime nedir?"
+      },
+      {
+        "concept": "Sünnet",
+        "definition": "Peygamber Efendimizin söz, fiil ve onaylarının genel adıdır."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 2. Peygamberimizin Yeme İçme Adabı Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Peygamberimizin yeme içme konusundaki örnek ilkelerini kategorize edelim:",
+    "categories": [
+      {
+        "name": "Temizlik ve Sağlık",
+        "badge": "Hijyen",
+        "color": "emerald",
+        "items": [
+          "Elleri yıkamak",
+          "Suyu üç yudum içmek",
+          "Kabı kontrol etmek"
+        ]
+      },
+      {
+        "name": "Görgü Kuralları",
+        "badge": "Adab",
+        "color": "amber",
+        "items": [
+          "Sağ elle yemek",
+          "Önünden yemek",
+          "Eleştirmemek"
+        ]
+      },
+      {
+        "name": "Ölçülülük",
+        "badge": "Denge",
+        "color": "indigo",
+        "items": [
+          "İsraf etmemek",
+          "Mideyi üçe bölmek",
+          "Tevazu ile oturmak"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Yemeğe daima besmele ile başlamalıyız",
+    "scrambledSentence": "daima Yemeğe ile başlamalıyız besmele",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Peygamberimiz daima sağ eli kullanmıştır",
+    "scrambledSentence": "kullanmıştır eli Peygamberimiz daima sağ",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Nimetleri asla israf etmemeliyiz",
+    "scrambledSentence": "Nimetleri israf etmemeliyiz asla",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Yemekleri sol elle yemek sünnettir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Peygamberimiz kendisine ikram edilen yemekleri eleştirmezdi.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Suyu tek nefeste ve hızlıca içmeliyiz.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi sofra adabına uygun bir davranış değildir?",
+    "options": [
+      "Besmele çekmek",
+      "Ortak kaba üflemek",
+      "Sağ elle yemek",
+      "Önünden yemek"
+    ],
+    "correctAnswer": "Ortak kaba üflemek",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Aşağıdaki kavramlardan hangisi 'alçakgönüllülük' anlamına gelir?",
+    "options": [
+      "İsraf",
+      "Rızık",
+      "Tevazu",
+      "Helal"
+    ],
+    "correctAnswer": "Tevazu",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Peygamberimiz su içerken bardağı kaç nefeste bitirmeyi tavsiye etmiştir?",
+    "options": [
+      "Tek nefeste",
+      "Beş defada",
+      "On defada",
+      "Üç defada"
+    ],
+    "correctAnswer": "Üç defada",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Yemeğe başlamadan önce ___ çekmek sünnettir.",
+    "options": [
+      "Besmele",
+      "İsraf",
+      "Tevazu",
+      "Rızık"
+    ],
+    "correctAnswer": "Besmele",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Yiyecek ve içecekleri tüketirken ___ el kullanılmalıdır.",
+    "options": [
+      "sol",
+      "sağ",
+      "arka",
+      "hiçbiri"
+    ],
+    "correctAnswer": "sağ",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Sahip olduğumuz nimetleri gereksiz yere harcamaya ___ denir.",
+    "options": [
+      "helal",
+      "bereket",
+      "israf",
+      "şükür"
+    ],
+    "correctAnswer": "israf",
     "isPublished": true
   }
 ]

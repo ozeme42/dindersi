@@ -1,0 +1,274 @@
+[
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_c_1",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "concept",
+    "content": {
+      "text": "Tasarruf"
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_d_1",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "definition",
+    "content": {
+      "term": "Tasarruf",
+      "definition": "Sahip olunan imkânları gereksiz yere harcamayıp dikkatli ve yerinde kullanma bilincidir."
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_c_2",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "concept",
+    "content": {
+      "text": "İktisat"
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_d_2",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "definition",
+    "content": {
+      "term": "İktisat",
+      "definition": "Harcamalarda aşırılıklardan uzak durarak dengeli davranmak ve tutumlu yaşamaktır."
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_c_3",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "concept",
+    "content": {
+      "text": "İsraf"
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_d_3",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "definition",
+    "content": {
+      "term": "İsraf",
+      "definition": "Malı, parayı veya zamanı meşru olmayan yerlere ölçüsüzce saçıp savurmaktır."
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_c_4",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "concept",
+    "content": {
+      "text": "Cimrilik"
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_d_4",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "definition",
+    "content": {
+      "term": "Cimrilik",
+      "definition": "Kişinin malını hem kendisinden hem de ihtiyaç sahiplerinden haksız yere esirgemesidir."
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_c_5",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "concept",
+    "content": {
+      "text": "Kanaat"
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_d_5",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "definition",
+    "content": {
+      "term": "Kanaat",
+      "definition": "Kişinin elindeki rızka razı olması ve açgözlülükten sakınarak kıymetini bilmesidir."
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_c_6",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "concept",
+    "content": {
+      "text": "Şükür"
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_d_6",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "definition",
+    "content": {
+      "term": "Şükür",
+      "definition": "Verilen nimetlerin Allah'tan geldiğini bilip O'na teşekkür etmek ve rızasına uygun davranmaktır."
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_c_7",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "concept",
+    "content": {
+      "text": "Emanet"
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_d_7",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "definition",
+    "content": {
+      "term": "Emanet",
+      "definition": "Yeryüzündeki tüm nimetlerin gerçek sahibinin Yüce Allah olduğu bilincidir."
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_c_8",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "concept",
+    "content": {
+      "text": "Nimet"
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_d_8",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "definition",
+    "content": {
+      "term": "Nimet",
+      "definition": "Allah'ın insanlara hayatlarını sürdürmeleri için lütfettiği maddi ve manevi iyiliklerdir."
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_s_1",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "sentence",
+    "content": {
+      "text": "Tasarruf, sahip olduğumuz imkânları ölçülü ve bilinçli kullanmaktır."
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_s_2",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "sentence",
+    "content": {
+      "text": "İsraf, nimetleri gereksiz yere tüketip savurganlık yapmaktır."
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_s_3",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "sentence",
+    "content": {
+      "text": "Şükür, Yüce Allah'ın verdiği nimetlerin kıymetini bilmektir."
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_s_4",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "sentence",
+    "content": {
+      "text": "Kanaat sahibi insan elindekilerle yetinip aşırılıktan kaçınır."
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_s_5",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "sentence",
+    "content": {
+      "text": "Müslümanlar kamu mallarını koruyup israftan özenle kaçınmalıdır."
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_s_6",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "sentence",
+    "content": {
+      "text": "Emanet bilinci doğayı ve çevreyi korumamızı gerektirir."
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_s_7",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "sentence",
+    "content": {
+      "text": "Peygamberimiz her zaman sade ve ölçülü bir hayat yaşamıştır."
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_s_8",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "sentence",
+    "content": {
+      "text": "Hırs ve açgözlülük insanı doyumsuzluğa ve huzursuzluğa sürükler."
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  }
+]

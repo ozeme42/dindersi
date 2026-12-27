@@ -1,5 +1,72 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Günlük hayatımızda zorluklarla karşılaştığımızda ya da mutluluk duyduğumuzda rehberimiz olan Peygamberimiz bu durumlarda ne yapardı?",
+    "thoughtStarter": "Peygamberimizin hayatındaki ibadet ve şükür anlayışını kendi yaşamımızla karşılaştıralım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Peygamberimizin Allah'a olan derin bağlılığını ve sevgi ifadesini kavrar.",
+      "Namaz ibadetinin insan ruhu için önemini ve Peygamberimizin namaza verdiği değeri fark eder.",
+      "Şükür ve hamt kavramlarını öğrenerek hayatında olumlu bir bakış açısı geliştirir.",
+      "Kendini başkalarıyla kıyaslamak yerine sahip olduğu nimetlerin kıymetini bilmeyi öğrenir."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Amel",
+        "definition": ""
+      },
+      {
+        "concept": "Dua",
+        "definition": ""
+      },
+      {
+        "concept": "Takva",
+        "definition": ""
+      },
+      {
+        "concept": "Riya",
+        "definition": ""
+      },
+      {
+        "concept": "İhlas",
+        "definition": ""
+      },
+      {
+        "concept": "İhsan",
+        "definition": ""
+      },
+      {
+        "concept": "Salat",
+        "definition": ""
+      },
+      {
+        "concept": "Hamt",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Ünite Sunumu: 3. Ünite: Rehberim Peygamberim",
     "pdfUrl": "/uploads/pdfs/notebooklm/6-siyer-unite-3.pdf",
@@ -20,21 +87,28 @@
     "htmlContent": "<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%;\n padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;\n border-radius: 8px; will-change: transform;\">\n  <iframe loading=\"lazy\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;\"\n    src=\"https://www.canva.com/design/DAG9q401mBA/rjWZozTTaxuBq4xd_ptkbw/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe>\n</div>\n<a href=\"https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAG9q401mBA&#x2F;rjWZozTTaxuBq4xd_ptkbw&#x2F;view?utm_content=DAG9q401mBA&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link\" target=\"_blank\" rel=\"noopener\">Adanmışlık_Portresi_Manevi_Yol_Haritası.pdf (Sunum)</a> - mahmut ozgurdere"
   },
   {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Sevgili Peygamberimiz her anında Allah'a bağlanmış, namazla huzur bulmuş ve her daim şükretmiştir.",
+    "scrambledSentence": "her bağlanmış, bulmuş Allah'a şükretmiştir. her namazla daim Sevgili ve anında Peygamberimiz huzur",
+    "isPublished": true
+  },
+  {
     "type": "topicOutline",
     "title": "3. Ünite: Rehberim Peygamberim - Konu Başlıkları",
     "description": "Bu ünitede yer alan konuların bütüncül akışı:",
     "items": [
       {
         "number": 1,
-        "title": "Peygamberimizin Allah'a Bağlılığı"
+        "title": "1. Peygamberimizin Allah'a Bağlılığı"
       },
       {
         "number": 2,
-        "title": "Peygamberimizin Hayatında Namaz"
+        "title": "2. Peygamberimizin Hayatında Namaz"
       },
       {
         "number": 3,
-        "title": "Peygamberimizin Hayatında Şükür"
+        "title": "3. Peygamberimizin Hayatında Şükür"
       }
     ],
     "isPublished": true
@@ -42,20 +116,151 @@
   {
     "type": "content",
     "title": "1. Peygamberimizin Allah'a Bağlılığı",
-    "content": "<ul><li>Peygamberimizin Allah’a Bağlılığı Konuya Başlarken Sevgili Peygamberimiz, Allah’a (cc) olan bağlılığını hayatının her alanında göstermeye çalışmıştır.</li><li>Her şeyin Rabbi ve hükümdarı, tüm kâinatın İlahı olan Allah’ım!</li><li>Yüce Allah; varlığı ve birliğinden kullarını haberdar etmek, insanlara doğru yolu göstermek, onların dünya ve ahiret mutluluğunu sağlama gibi sebeplerle peygamberler göndermiştir.</li><li>Hz. Muhammed (sav) bu peygamberlerin sonuncusudur.</li><li>Yüce Allah son kutsal kitap Kur’an-ı Kerim’i Hz. Muhammed’e (sav) göndermiştir.</li></ul>",
+    "content": "<ul><li>Hz. Muhammed (sav) <mark>Allah'a olan bağlılığını</mark> hayatının her alanında göstermiştir.</li><li>Yüce Allah'ın sevgisini kazanmanın yolları <mark>Kur'an-ı Kerim'de</mark> en güzel şekilde anlatılmıştır.</li><li>İbadet etmek, Allah'a olan sevgi ve <mark>bağlılığı göstermenin</mark> en güzel yollarından biridir.</li></ul>",
     "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-u-ARSRniTfx324ZswltLyy-10-1",
+        "question": "Peygamberimizin yatmadan önce okuduğu dualar neyin göstergesidir?",
+        "options": [
+          "Uykuyu sevmediğinin",
+          "Yalnız kalmak istediğinin",
+          "Allah'a olan derin bağlılığının",
+          "Yorgun olduğunun"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-u-ARSRniTfx324ZswltLyy-10-2",
+        "question": "Peygamber Efendimiz namazı ne olarak nitelendirmiştir?",
+        "options": [
+          "Geçici bir alışkanlık",
+          "Sadece bir görev",
+          "Yorucu bir rutin",
+          "Cennetin anahtarı"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-u-ARSRniTfx324ZswltLyy-10-3",
+        "question": "Kur'an-ı Kerim'de namaz anlamında kullanılan terim hangisidir?",
+        "options": [
+          "Salat",
+          "Riya",
+          "Takva",
+          "Amel"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
   },
   {
     "type": "content",
     "title": "2. Peygamberimizin Hayatında Namaz",
-    "content": "<ul><li>Peygamberimizin Hayatında Namaz Konuya Başlarken Peygamber Efendimiz şöyle buyurmuştur: “Cennetin anahtarı namazdır.”8 (Görsel 3.5) 1.</li><li>Zor ve sıkıntılı zamanlarında namaz vaktini gözlerdi.</li><li>Vakit gelince de müezzini Hz. Bilal’e şöyle buyururdu: “Kalk ey Bilal!</li><li>Ezan okuyup da namaz kılmamızı sağlayarak bizi rahatlat!”9 Her insanın maddi ve manevi ihtiyaçları vardır.</li><li>Nefes almak, beslenmek, uyumak, giyinmek ve barınmak insanın maddi ihtiyaçlarından bazılarıdır.</li></ul>",
+    "content": "<ul><li>Peygamber Efendimiz namazı çok sever ve namaz kılmak ona <mark>huzur</mark> verirdi.</li><li>Kur'an-ı Kerim'de salat olarak geçen <mark>namaz</mark>, insanın ruh sağlığını koruyan en önemli ibadettir.</li><li>Hz. Peygamber zor ve çetin olan <mark>savaş zamanlarında</mark> bile namazını kılmayı ihmal etmemiştir.</li></ul>",
     "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Sevgili Peygamberimiz hayatı boyunca Allah'a olan sevgisini ve [1] her fırsatta göstermiştir.\nRuhumuzun en önemli manevi ihtiyacı olan [2] insanı Yüce Allah'a ulaştıran en güzel yoldur.\nİnsan, elindeki nimetlerin kıymetini bilerek şikâyet etmek yerine [3] etmelidir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "bağlılığını",
+        "hint": "O'na duyulan yakınlık"
+      },
+      {
+        "id": "2",
+        "targetWord": "namaz",
+        "hint": "Dinin direği olan ibadet"
+      },
+      {
+        "id": "3",
+        "targetWord": "şükür",
+        "hint": "Teşekkür etme ve hamt"
+      }
+    ],
+    "distractors": [
+      "riya",
+      "israf"
+    ]
   },
   {
     "type": "content",
     "title": "3. Peygamberimizin Hayatında Şükür",
-    "content": "<ul><li>Peygamberimizin Hayatında Şükür Konuya Başlarken Elif’in ailesi, onu küçüklüğünden beri başkalarıyla kıyaslardı.</li><li>Zamanla Elif de kendini sürekli başkalarıyla karşılaştırmaya başladı.</li><li>Sosyal medyada arkadaşlarının hayatlarına baktıkça onların daha iyi imkânlara sahip olduğunu düşündü ve bu durum onu mutsuz etti.</li><li>Kendi başarılarını, sahip olduklarına değil eksiklerine odaklanarak kendini yetersiz hissetti.</li><li>Ancak bir gün Elif’in bu hâlini fark eden ailesi, hatalarını anladı ve ona küçük ama anlamlı bir sürpriz hazırladı.</li></ul>",
+    "content": "<ul><li>Yüce Allah insanları en güzel biçimde yaratmış ve <mark>kendimizi başkalarıyla</mark> kıyaslamamızı istememiştir.</li><li>İnsan, zorluk anında bile Allah'ın kulları için bir hayır dilediğini bilmeli ve <mark>hamdetmelidir</mark>.</li><li>Eksikliklere odaklanmak yerine <mark>sahip olunanları takdir etmek</mark> insana mutluluk verir.</li></ul>",
     "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-u-ARSRniTfx324ZswltLyy-14-1",
+        "question": "Hz. Muhammed'in hayatındaki en temel rehber kitap hangisidir?",
+        "options": [
+          "Hikaye kitapları",
+          "Şiir defterleri",
+          "Kur'an-ı Kerim",
+          "Tarih ansiklopedileri"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-u-ARSRniTfx324ZswltLyy-14-2",
+        "question": "Namaz ibadeti insan için neyin karşılığıdır?",
+        "options": [
+          "Sadece spor hareketi",
+          "Günlük bir zorunluluk",
+          "Kişisel bir borç",
+          "Nimetlere karşı en büyük şükür"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-u-ARSRniTfx324ZswltLyy-14-3",
+        "question": "Yüce Allah insanları yaratırken nasıl yaratmıştır?",
+        "options": [
+          "En güzel biçimde",
+          "Kusurlu ve eksik",
+          "Birbirinin tamamen aynısı",
+          "Değersiz bir varlık olarak"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-u-ARSRniTfx324ZswltLyy-14-4",
+        "question": "Hangisi insanın temel manevi ihtiyaçlarından biri değildir?",
+        "options": [
+          "İnanmak",
+          "Alışveriş yapmak",
+          "Sığınmak",
+          "Dua etmek"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-u-ARSRniTfx324ZswltLyy-14-5",
+        "question": "Peygamberimiz sıkıntılı anlarında neyin vaktini gözlerdi?",
+        "options": [
+          "Yemek vaktini",
+          "Yolculuk vaktini",
+          "Namaz vaktini",
+          "Uyku vaktini"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
   },
   {
     "type": "flashcard",
@@ -86,40 +291,266 @@
         "definition": "Kişinin, Yaratıcı'yı görüyormuş gibi ibadet etmesi"
       },
       {
-        "term": "Dua",
-        "definition": "İnsanın Rabb'iyle konuştuğu, sığınma şeklidir."
-      },
-      {
         "term": "Salat",
-        "definition": "Kur'an-ı Kerim'de ibadet için kullanılan terimdir."
+        "definition": "Kur'an-ı Kerim'de ibadet ve namaz için kullanılan terimdir."
       },
       {
-        "term": "Namaz",
-        "definition": "İnsanı Allah'a ulaştıran, cennetin anahtarı sayılan ibadettir."
+        "term": "Hamt",
+        "definition": "Bütün övgü türlerini içeren, sevgi ve tazimle Allah'a yönelen övgü ve şükürdür."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Amel\"",
+        "scrambledWord": "EMAL",
+        "correctAnswer": "Amel"
       },
       {
-        "term": "Cennet",
-        "definition": "Salih kulların gideceği ebedi bir yurttur."
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dua\"",
+        "scrambledWord": "UAD",
+        "correctAnswer": "Dua"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Takva\"",
+        "scrambledWord": "AAKTV",
+        "correctAnswer": "Takva"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Riya\"",
+        "scrambledWord": "İARY",
+        "correctAnswer": "Riya"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İhlas\"",
+        "scrambledWord": "HSİLA",
+        "correctAnswer": "İhlas"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İhsan\"",
+        "scrambledWord": "İHSNA",
+        "correctAnswer": "İhsan"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Salat\"",
+        "scrambledWord": "LTASA",
+        "correctAnswer": "Salat"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hamt\"",
+        "scrambledWord": "AHTM",
+        "correctAnswer": "Hamt"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "3. Ünite: Rehberim Peygamberim - Ünite Özeti & Anahtar Kavramlar",
+    "notes": [
+      "Peygamberimiz her davranışında Allah'ın rızasını gözetmiştir.",
+      "Namaz ruhun şifası ve cennetin anahtarıdır.",
+      "İnsan kendini başkalarıyla kıyaslamamalıdır.",
+      "Hamt ve şükür hayatımıza olumlu bakış kazandırır.",
+      "Zorluklar karşısında sabretmek ve şükretmek gerekir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Amel",
+        "definition": "Hem bu dünyada hem de öteki dünyada karşılığı olan işler"
+      },
+      {
+        "concept": "Dua",
+        "definition": "Nimetlere şükretme ve zorluklarda yardım dileme ibadeti"
+      },
+      {
+        "concept": "Takva",
+        "definition": "Yaratıcı'ya karşı sorumluluk bilincinde olmak"
+      },
+      {
+        "concept": "Riya",
+        "definition": "Gösteriş için yapılan ibadetlere veya işler"
+      },
+      {
+        "concept": "İhlas",
+        "definition": "Tüm eylem ve sözlerde yalnızca Yaratıcı'nın rızasını gözetmek"
+      },
+      {
+        "concept": "İhsan",
+        "definition": "Kişinin, Yaratıcı'yı görüyormuş gibi ibadet etmesi"
+      },
+      {
+        "concept": "Salat",
+        "definition": "Kur'an-ı Kerim'de ibadet ve namaz için kullanılan terimdir."
+      },
+      {
+        "concept": "Hamt",
+        "definition": "Bütün övgü türlerini içeren, sevgi ve tazimle Allah'a yönelen övgü ve şükürdür."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 3. Ünite: Rehberim Peygamberim Anlam Haritası",
+    "tableTitle": "Ünitenin Ana Temaları ve Değerleri",
+    "description": "Ünite konularını özetleyen karşılaştırma tablosu:",
+    "categories": [
+      {
+        "name": "Allah'a Bağlılık",
+        "badge": "İnanç",
+        "color": "emerald",
+        "items": [
+          "Dua etmek",
+          "Kur'an'a uymak",
+          "İhlaslı olmak"
+        ]
+      },
+      {
+        "name": "Namaz İbadeti",
+        "badge": "İbadet",
+        "color": "amber",
+        "items": [
+          "Ruhun şifası",
+          "Dinin direği",
+          "Huzur kaynağı"
+        ]
+      },
+      {
+        "name": "Şükür ve Hamt",
+        "badge": "Ahlak",
+        "color": "indigo",
+        "items": [
+          "Nimetleri fark etmek",
+          "Kıyaslamamak",
+          "Olumlu bakış"
+        ]
       }
     ],
     "isPublished": true
   },
   {
-    "type": "activityLink",
-    "title": "🎮 Ünite Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Ünite Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "ARSRniTfx324ZswltLyy",
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Peygamberimiz Allah'a derin bir sevgiyle bağlanmıştır.",
+    "scrambledSentence": "Peygamberimiz derin bağlanmıştır. sevgiyle Allah'a bir",
     "isPublished": true
   },
   {
-    "type": "activityLink",
-    "title": "🎮 Ünite Kavram Avı Etkinliği",
-    "activityLabel": "Ünite Kavram Avı",
-    "activityType": "/oyunlar/kavram-avi/oyun",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "ARSRniTfx324ZswltLyy",
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Namaz dinin direği ve ruhun şifasıdır.",
+    "scrambledSentence": "dinin ve şifasıdır. Namaz ruhun direği",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Şükretmek insanın hayatına mutluluk katar.",
+    "scrambledSentence": "insanın mutluluk katar. Şükretmek hayatına",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Peygamberimiz savaş zamanında bile namaz kılmayı terk etmemiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Yüce Allah insanları kendilerini başkalarıyla kıyaslamaları için yaratmıştır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Namaz kılmak insana huzur veren önemli bir ibadettir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Peygamberimizin namaza verdiği değeri gösterir?",
+    "options": [
+      "Namazı sadece özel günlerde kılması",
+      "Namazı gözünün nuru olarak görmesi",
+      "Namazı zor zamanlarda bırakması",
+      "Namaz kılmaktan kaçınması"
+    ],
+    "correctAnswer": "Namazı gözünün nuru olarak görmesi",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Hamt kelimesinin anlamı aşağıdakilerden hangisidir?",
+    "options": [
+      "Başkalarının malına göz koymak",
+      "İbadetleri gösteriş için yapmak",
+      "Sevgi ve tazimle Allah'a yönelen övgü ve şükür",
+      "Sürekli şikayet etmek"
+    ],
+    "correctAnswer": "Sevgi ve tazimle Allah'a yönelen övgü ve şükür",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "İnsanın manevi ihtiyaçları arasında aşağıdakilerden hangisi yer alır?",
+    "options": [
+      "Sadece yemek yemek",
+      "Sürekli uyumak",
+      "Alışveriş yapmak",
+      "Dua etmek ve sığınmak"
+    ],
+    "correctAnswer": "Dua etmek ve sığınmak",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Peygamberimiz Allah'a olan sevgisini ve ___ hayatı boyunca göstermiştir.",
+    "options": [
+      "bağlılığını",
+      "korkusunu",
+      "öfkesini",
+      "ihmalini"
+    ],
+    "correctAnswer": "bağlılığını",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Hz. Muhammed 'Cennetin anahtarı ___.' buyurmuştur.",
+    "options": [
+      "oruçtur",
+      "namazdır",
+      "hactır",
+      "zekattır"
+    ],
+    "correctAnswer": "namazdır",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "İnsan, eksiklerine odaklanmak yerine sahip olduklarına ___ etmelidir.",
+    "options": [
+      "isyan",
+      "kızgınlık",
+      "şükür",
+      "pişmanlık"
+    ],
+    "correctAnswer": "şükür",
     "isPublished": true
   }
 ]

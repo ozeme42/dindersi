@@ -1,0 +1,274 @@
+[
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_c_1",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "concept",
+    "content": {
+      "text": "İlim"
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_d_1",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "definition",
+    "content": {
+      "term": "İlim",
+      "definition": "Gerçeğe uygun kesin bilgi ve bu süreç sonunda elde edilen zihinsel birikimdir."
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_c_2",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "concept",
+    "content": {
+      "text": "Âlim"
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_d_2",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "definition",
+    "content": {
+      "term": "Âlim",
+      "definition": "İlim sahibi olan, derin bilgiye erişmiş ve öğrendikleriyle hayatına yön veren kimsedir."
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_c_3",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "concept",
+    "content": {
+      "text": "Hikmet"
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_d_3",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "definition",
+    "content": {
+      "term": "Hikmet",
+      "definition": "Varlıkların arkasındaki derin anlamı kavrama ve doğru bilgiye ulaşma yetisidir."
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_c_4",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "concept",
+    "content": {
+      "text": "Tefekkür"
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_d_4",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "definition",
+    "content": {
+      "term": "Tefekkür",
+      "definition": "Allah'ın yarattığı evreni derinlemesine düşünerek ibret alma ibadetidir."
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_c_5",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "concept",
+    "content": {
+      "text": "Amel"
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_d_5",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "definition",
+    "content": {
+      "term": "Amel",
+      "definition": "Öğrenilen ilmin hayata geçirilmesi, eyleme ve ahlaki davranışlara dönüştürülmesidir."
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_c_6",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "concept",
+    "content": {
+      "text": "Sadaka-i Cariye"
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_d_6",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "definition",
+    "content": {
+      "term": "Sadaka-i Cariye",
+      "definition": "Kişi öldükten sonra da sevabı devam eden faydalı ilmi eserler bırakmaktır."
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_c_7",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "concept",
+    "content": {
+      "text": "Cehalet"
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_d_7",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "definition",
+    "content": {
+      "term": "Cehalet",
+      "definition": "Gerçeği bilmeme, bilgisizlik veya bilmediği halde biliyormuş gibi hareket etme durumudur."
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_c_8",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "concept",
+    "content": {
+      "text": "Beytülhikme"
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_d_8",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "definition",
+    "content": {
+      "term": "Beytülhikme",
+      "definition": "Bağdat'ta kurulan büyük kütüphane ve bilimsel araştırma merkezidir."
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_s_1",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "sentence",
+    "content": {
+      "text": "İlim insanı aydınlatan ve doğruyu gösteren sağlam bilgidir."
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_s_2",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "sentence",
+    "content": {
+      "text": "İmam Buhari ilim öğrenmek için şehirler arası yolculuk yapmıştır."
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_s_3",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "sentence",
+    "content": {
+      "text": "Doğru bilgiye ulaşmak için emek ve sabır harcamak gerekir."
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_s_4",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "sentence",
+    "content": {
+      "text": "Müslümanlar ilim öğrenmeye ve araştırmaya çok değer vermelidir."
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_s_5",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "sentence",
+    "content": {
+      "text": "İlim sahibi kimselere toplumda âlim denilmektedir."
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_s_6",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "sentence",
+    "content": {
+      "text": "Tefekkür etmek evrendeki ilahi düzeni derinlemesine düşünmektir."
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_s_7",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "sentence",
+    "content": {
+      "text": "Öğrenilen faydalı bilgileri amele dönüştürmek büyük önem taşır."
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_s_8",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "sentence",
+    "content": {
+      "text": "Sadaka-i cariye kişinin ölümünden sonra da sevap kazandırmaya devam eder."
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  }
+]

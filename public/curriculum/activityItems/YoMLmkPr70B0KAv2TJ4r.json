@@ -1,0 +1,274 @@
+[
+  {
+    "id": "tdb6_YoMLmkPr70B0KAv2TJ4r_c_1",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "YoMLmkPr70B0KAv2TJ4r",
+    "type": "concept",
+    "content": {
+      "text": "Din Kardeşliği"
+    },
+    "createdAt": "2026-12-27T11:56:01.236Z"
+  },
+  {
+    "id": "tdb6_YoMLmkPr70B0KAv2TJ4r_d_1",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "YoMLmkPr70B0KAv2TJ4r",
+    "type": "definition",
+    "content": {
+      "term": "Din Kardeşliği",
+      "definition": "Aynı inancı paylaşan müminlerin iman ortaklığı üzerinden kurdukları manevi bağdır."
+    },
+    "createdAt": "2026-12-27T11:56:01.236Z"
+  },
+  {
+    "id": "tdb6_YoMLmkPr70B0KAv2TJ4r_c_2",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "YoMLmkPr70B0KAv2TJ4r",
+    "type": "concept",
+    "content": {
+      "text": "İsâr"
+    },
+    "createdAt": "2026-12-27T11:56:01.236Z"
+  },
+  {
+    "id": "tdb6_YoMLmkPr70B0KAv2TJ4r_d_2",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "YoMLmkPr70B0KAv2TJ4r",
+    "type": "definition",
+    "content": {
+      "term": "İsâr",
+      "definition": "Kendisi ihtiyaç içinde olsa bile din kardeşini kendine tercih etme fedakarlığıdır."
+    },
+    "createdAt": "2026-12-27T11:56:01.236Z"
+  },
+  {
+    "id": "tdb6_YoMLmkPr70B0KAv2TJ4r_c_3",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "YoMLmkPr70B0KAv2TJ4r",
+    "type": "concept",
+    "content": {
+      "text": "İtidal"
+    },
+    "createdAt": "2026-12-27T11:56:01.236Z"
+  },
+  {
+    "id": "tdb6_YoMLmkPr70B0KAv2TJ4r_d_3",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "YoMLmkPr70B0KAv2TJ4r",
+    "type": "definition",
+    "content": {
+      "term": "İtidal",
+      "definition": "Tüm insani ilişkilerde aşırılıktan uzak durup dengeyi muhafaza etmektir."
+    },
+    "createdAt": "2026-12-27T11:56:01.236Z"
+  },
+  {
+    "id": "tdb6_YoMLmkPr70B0KAv2TJ4r_c_4",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "YoMLmkPr70B0KAv2TJ4r",
+    "type": "concept",
+    "content": {
+      "text": "Gıybet"
+    },
+    "createdAt": "2026-12-27T11:56:01.236Z"
+  },
+  {
+    "id": "tdb6_YoMLmkPr70B0KAv2TJ4r_d_4",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "YoMLmkPr70B0KAv2TJ4r",
+    "type": "definition",
+    "content": {
+      "term": "Gıybet",
+      "definition": "Bir din kardeşinin arkasından hoşlanmayacağı şeyleri konuşarak onu küçük düşürmektir."
+    },
+    "createdAt": "2026-12-27T11:56:01.236Z"
+  },
+  {
+    "id": "tdb6_YoMLmkPr70B0KAv2TJ4r_c_5",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "YoMLmkPr70B0KAv2TJ4r",
+    "type": "concept",
+    "content": {
+      "text": "Haset"
+    },
+    "createdAt": "2026-12-27T11:56:01.236Z"
+  },
+  {
+    "id": "tdb6_YoMLmkPr70B0KAv2TJ4r_d_5",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "YoMLmkPr70B0KAv2TJ4r",
+    "type": "definition",
+    "content": {
+      "term": "Haset",
+      "definition": "Başkasındaki bir nimetin onun elinden çıkmasını ve yok olmasını istemektir."
+    },
+    "createdAt": "2026-12-27T11:56:01.236Z"
+  },
+  {
+    "id": "tdb6_YoMLmkPr70B0KAv2TJ4r_c_6",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "YoMLmkPr70B0KAv2TJ4r",
+    "type": "concept",
+    "content": {
+      "text": "Teavün"
+    },
+    "createdAt": "2026-12-27T11:56:01.236Z"
+  },
+  {
+    "id": "tdb6_YoMLmkPr70B0KAv2TJ4r_d_6",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "YoMLmkPr70B0KAv2TJ4r",
+    "type": "definition",
+    "content": {
+      "term": "Teavün",
+      "definition": "Müslümanların iyilik ve takva hususunda birbiriyle yardımlaşması ile dayanışmasıdır."
+    },
+    "createdAt": "2026-12-27T11:56:01.236Z"
+  },
+  {
+    "id": "tdb6_YoMLmkPr70B0KAv2TJ4r_c_7",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "YoMLmkPr70B0KAv2TJ4r",
+    "type": "concept",
+    "content": {
+      "text": "Tecessüs"
+    },
+    "createdAt": "2026-12-27T11:56:01.236Z"
+  },
+  {
+    "id": "tdb6_YoMLmkPr70B0KAv2TJ4r_d_7",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "YoMLmkPr70B0KAv2TJ4r",
+    "type": "definition",
+    "content": {
+      "term": "Tecessüs",
+      "definition": "İnsanların gizli hallerini, ayıp ve kusurlarını merak edip araştırmaktır."
+    },
+    "createdAt": "2026-12-27T11:56:01.236Z"
+  },
+  {
+    "id": "tdb6_YoMLmkPr70B0KAv2TJ4r_c_8",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "YoMLmkPr70B0KAv2TJ4r",
+    "type": "concept",
+    "content": {
+      "text": "Muâhât"
+    },
+    "createdAt": "2026-12-27T11:56:01.236Z"
+  },
+  {
+    "id": "tdb6_YoMLmkPr70B0KAv2TJ4r_d_8",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "YoMLmkPr70B0KAv2TJ4r",
+    "type": "definition",
+    "content": {
+      "term": "Muâhât",
+      "definition": "Hz. Peygamber'in Muhacir ile Ensar arasında kurduğu tarihi kardeşlik bağıdır."
+    },
+    "createdAt": "2026-12-27T11:56:01.236Z"
+  },
+  {
+    "id": "tdb6_YoMLmkPr70B0KAv2TJ4r_s_1",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "YoMLmkPr70B0KAv2TJ4r",
+    "type": "sentence",
+    "content": {
+      "text": "Dinimizde kardeşliğin en temel ölçüsü iman bağıdır."
+    },
+    "createdAt": "2026-12-27T11:56:01.236Z"
+  },
+  {
+    "id": "tdb6_YoMLmkPr70B0KAv2TJ4r_s_2",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "YoMLmkPr70B0KAv2TJ4r",
+    "type": "sentence",
+    "content": {
+      "text": "Müslümanlar birbirine karşı dürüst olup asla aldatmaz."
+    },
+    "createdAt": "2026-12-27T11:56:01.236Z"
+  },
+  {
+    "id": "tdb6_YoMLmkPr70B0KAv2TJ4r_s_3",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "YoMLmkPr70B0KAv2TJ4r",
+    "type": "sentence",
+    "content": {
+      "text": "Kardeşliği ayakta tutan en önemli unsur sevgidir."
+    },
+    "createdAt": "2026-12-27T11:56:01.236Z"
+  },
+  {
+    "id": "tdb6_YoMLmkPr70B0KAv2TJ4r_s_4",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "YoMLmkPr70B0KAv2TJ4r",
+    "type": "sentence",
+    "content": {
+      "text": "Din kardeşimizin farklı düşüncelerine her zaman saygı duymalıyız."
+    },
+    "createdAt": "2026-12-27T11:56:01.236Z"
+  },
+  {
+    "id": "tdb6_YoMLmkPr70B0KAv2TJ4r_s_5",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "YoMLmkPr70B0KAv2TJ4r",
+    "type": "sentence",
+    "content": {
+      "text": "Müminler sıkıntıları paylaşarak bir beden gibi olmalıdır."
+    },
+    "createdAt": "2026-12-27T11:56:01.236Z"
+  },
+  {
+    "id": "tdb6_YoMLmkPr70B0KAv2TJ4r_s_6",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "YoMLmkPr70B0KAv2TJ4r",
+    "type": "sentence",
+    "content": {
+      "text": "Hicret sonrasında Medine'de muhacir ve ensar kardeş olmuştur."
+    },
+    "createdAt": "2026-12-27T11:56:01.236Z"
+  },
+  {
+    "id": "tdb6_YoMLmkPr70B0KAv2TJ4r_s_7",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "YoMLmkPr70B0KAv2TJ4r",
+    "type": "sentence",
+    "content": {
+      "text": "Yardımlaşma ve dayanışma kardeşlik bağını kuvvetlendirir."
+    },
+    "createdAt": "2026-12-27T11:56:01.236Z"
+  },
+  {
+    "id": "tdb6_YoMLmkPr70B0KAv2TJ4r_s_8",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "YoMLmkPr70B0KAv2TJ4r",
+    "type": "sentence",
+    "content": {
+      "text": "Adaletin olmadığı yerde birlik duygusu büyük zarar görür."
+    },
+    "createdAt": "2026-12-27T11:56:01.236Z"
+  }
+]

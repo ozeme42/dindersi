@@ -1,9 +1,543 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Musluğu açık bırakıp dişlerimizi fırçaladığımızda ya da gereksiz yere yaktığımız bir lambada doğaya ne kadar zarar verdiğimizi hiç düşündünüz mü?",
+    "thoughtStarter": "Günlük alışkanlıklarımızın çevre üzerindeki etkilerini ve Peygamberimizin bu konudaki hassasiyetini birlikte inceleyelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Yeryüzünün Allah'ın insanlığa bir emaneti olduğunu kavrayabileceksiniz.",
+      "Hz. Muhammed'in çevre bilinci konusundaki örnek tutumlarını ve öğütlerini açıklayabileceksiniz.",
+      "İsraftan kaçınmanın ve doğayı korumanın Müslüman ahlakının gereği olduğunu yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "İsraf",
+        "definition": ""
+      },
+      {
+        "concept": "Sadaka",
+        "definition": ""
+      },
+      {
+        "concept": "Vakıf",
+        "definition": ""
+      },
+      {
+        "concept": "Ahlak",
+        "definition": ""
+      },
+      {
+        "concept": "Fidan",
+        "definition": ""
+      },
+      {
+        "concept": "Temizlik",
+        "definition": ""
+      },
+      {
+        "concept": "Vicdan",
+        "definition": ""
+      },
+      {
+        "concept": "Emanet",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "03lmGqXTa8ejb174SiHt",
+    "topicId": "OrffTi3elMwxMs0kmH7Z",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Sunum: Peygamberimiz ve Çevre Bilinci",
     "pdfUrl": "/uploads/pdfs/notebooklm/6-siyer-4-2-cevre-bilinci.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Yeryüzü Allah'ın emanetidir ve doğayı korumak her Müslüman'ın ahlaki görevidir.",
+    "scrambledSentence": "her Allah'ın doğayı korumak emanetidir Müslüman'ın Yeryüzü ahlaki görevidir. ve",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. Peygamberimiz ve Çevre Bilinci - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Yeryüzü Emaneti ve Çevre Bilinci"
+      },
+      {
+        "number": 2,
+        "title": "2. Peygamberimizin Ağaç ve Doğa Sevgisi"
+      },
+      {
+        "number": 3,
+        "title": "3. Canlılara Merhamet ve İsraftan Kaçınma"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Yeryüzü Emaneti ve Çevre Bilinci",
+    "content": "<ul><li>Yeryüzü, Allah'ın insana yüklediği en büyük <mark>emanet</mark>tir.</li><li>İnsan, çevresindeki canlı ve cansız bütün varlıklara karşı sorumlu davranmalıdır.</li><li><mark>Vicdan</mark>, çevremizdeki varlıklara karşı davranışlarımızı düzenleyen önemli bir ahlaki ilkedir.</li><li>Doğal dengenin korunması, tabiatla uyumlu ve ölçülü bir hayat sürmekle mümkündür.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-OrffTi3elMwxMs0kmH7Z-10-1",
+        "question": "Yeryüzünün insana verilmesi ve onun korunması gerektiği durum hangi kavramla ifade edilir?",
+        "options": [
+          "İsraf",
+          "Emanet",
+          "Vakıf",
+          "Sadaka"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-OrffTi3elMwxMs0kmH7Z-10-2",
+        "question": "Hz. Peygamber'in kıyamet koparken bile dikilmesini tavsiye ettiği yeşil bitki nedir?",
+        "options": [
+          "Çiçek",
+          "Kaktüs",
+          "Fidan",
+          "Sarmaşık"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-OrffTi3elMwxMs0kmH7Z-10-3",
+        "question": "Çevremizdeki varlıklara karşı davranışlarımızı düzenleyen iç sesimiz hangisidir?",
+        "options": [
+          "Korku",
+          "Öfke",
+          "Hırs",
+          "Vicdan"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Peygamberimizin Ağaç ve Doğa Sevgisi",
+    "content": "<ul><li>Hz. Peygamber, ağaç dikmeyi teşvik etmiş ve <mark>fidan</mark> dikmenin önemini vurgulamıştır.</li><li>\"Kıyamet kopsa bile elinizdeki fidanı dikin\" buyurarak yeşil alanların korunmasını istemiştir.</li><li>Dikilen ağaçlardan insanların ve hayvanların yararlanmasının diken kişi için <mark>sadaka</mark> olduğunu belirtmiştir.</li><li>Geçerli bir sebep olmaksızın ağaçların kesilmesini kesin bir şekilde yasaklamıştır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Yeryüzü, Allah'ın insana yüklediği en büyük [1] bilincidir.\nSevgili Peygamberimiz her türlü koşulda [2] dikilmesini öğütlemiştir.\nKaynakların gereksiz yere harcanması ise dinimizde [3] olarak yasaklanmıştır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "emanet",
+        "hint": "İnsana yüklenen sorumluluk anlamındaki kavram."
+      },
+      {
+        "id": "2",
+        "targetWord": "fidan",
+        "hint": "Kıyamet koparken bile dikilmesi öğütlenen bitki."
+      },
+      {
+        "id": "3",
+        "targetWord": "israf",
+        "hint": "Kaynakların gereksiz yere harcanması."
+      }
+    ],
+    "distractors": [
+      "sadaka",
+      "vicdan"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Canlılara Merhamet ve İsraftan Kaçınma",
+    "content": "<ul><li>Peygamberimiz hayvanlara merhametle yaklaşmış, onlara taşıyabileceklerinden fazla yük yüklenmesini yasaklamıştır.</li><li>Su dahil tüm kaynakların kullanımında ölçülü olunmalı, <mark>israf</mark> kesinlikle yapılmamalıdır.</li><li>Çevre temizliğine büyük önem verilmiş, <mark>temizlik</mark> imanın yarısı kabul edilmiştir.</li><li>Gelecek nesillere yaşanabilir bir çevre bırakmak güzel <mark>ahlak</mark> sahibi olmanın gereğidir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-OrffTi3elMwxMs0kmH7Z-14-1",
+        "question": "Aşağıdakilerden hangisi Peygamberimizin çevre anlayışına uygundur?",
+        "options": [
+          "Açıkta kalan suları kirletmek",
+          "Suyu tasarruflu kullanmak",
+          "Gereksiz yere ağaç kesmek",
+          "Hayvanlara ağırlık yüklemek"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-OrffTi3elMwxMs0kmH7Z-14-2",
+        "question": "\"Temizlik imanın yarısıdır\" sözü neyi vurgular?",
+        "options": [
+          "Sadece ev temizliğini",
+          "Elbise ütülemeyi",
+          "Maddi ve manevi temizliğin önemini",
+          "Yemek pişirmeyi"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-OrffTi3elMwxMs0kmH7Z-14-3",
+        "question": "Hz. Peygamber'in develerinden biri olan Kasva'ya yaklaşımı nasıl olmuştur?",
+        "options": [
+          "Onu çok yormuştur",
+          "Yarışlara sokmamıştır",
+          "Başka birine satmıştır",
+          "Merhametle yaklaşmış ve gereğinden fazla yük yüklememiştir"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-OrffTi3elMwxMs0kmH7Z-14-4",
+        "question": "Aşağıdakilerden hangisi israfa örnek gösterilebilir?",
+        "options": [
+          "Musluğu açık bırakıp boşa su akıtmak",
+          "Işığı odadan çıkarken söndürmek",
+          "Bayat ekmekleri değerlendirmek",
+          "Fidan sulamak"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-OrffTi3elMwxMs0kmH7Z-14-5",
+        "question": "Dinimizde her canlıya yapılan iyiliğin karşılığı ne olarak değerlendirilir?",
+        "options": [
+          "Ceza",
+          "Sadaka",
+          "Borç",
+          "Zarar"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "İsraf",
+        "definition": "Kaynakların gereksiz yere harcanması eylemi."
+      },
+      {
+        "term": "Sadaka",
+        "definition": "Her canlıya iyilikte elde edilen sevap."
+      },
+      {
+        "term": "Vakıf",
+        "definition": "Topluma fayda sağlayan hayır kurumlarının adı."
+      },
+      {
+        "term": "Ahlak",
+        "definition": "Davranışlarda ölçülü ve dengeli olmayı ifade eden ilke."
+      },
+      {
+        "term": "Fidan",
+        "definition": "Kıyamet koparken bile dikilmesi öğütlenen bitki."
+      },
+      {
+        "term": "Temizlik",
+        "definition": "İmanın yarısı olarak kabul edilen durum."
+      },
+      {
+        "term": "Vicdan",
+        "definition": "Çevremizdeki canlılara davranışımızı düzenleyen iç ses."
+      },
+      {
+        "term": "Emanet",
+        "definition": "Yeryüzü ve üzerindeki her şeyin insana yüklediği sorumluluk."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İsraf\"",
+        "scrambledWord": "İFRSA",
+        "correctAnswer": "İsraf"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sadaka\"",
+        "scrambledWord": "KADASA",
+        "correctAnswer": "Sadaka"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vakıf\"",
+        "scrambledWord": "KAVFI",
+        "correctAnswer": "Vakıf"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ahlak\"",
+        "scrambledWord": "HLKAA",
+        "correctAnswer": "Ahlak"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Fidan\"",
+        "scrambledWord": "FNDİA",
+        "correctAnswer": "Fidan"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Temizlik\"",
+        "scrambledWord": "İLTKZEMİ",
+        "correctAnswer": "Temizlik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vicdan\"",
+        "scrambledWord": "DVİNAC",
+        "correctAnswer": "Vicdan"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Emanet\"",
+        "scrambledWord": "ATEENM",
+        "correctAnswer": "Emanet"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Peygamberimiz ve Çevre Bilinci - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Yeryüzü Allah'ın insana emanetidir; bu durum çevreye karşı sorumluluk yükler.",
+      "Hz. Peygamber ağaç dikmeyi teşvik etmiş, kıyamet kopsa bile fidan dikilmesini buyurmuştur.",
+      "Hayvanlara merhametli davranılmalı, onlara taşıyabileceklerinden fazla yük yüklenmemelidir.",
+      "Su israfından kesinlikle kaçınılmalı, su kaynakları temiz tutulmalıdır.",
+      "Temizlik imanın yarısıdır ve güzel ahlaklı Müslüman doğayla uyum içinde yaşar."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "İsraf",
+        "definition": "Kaynakların gereksiz yere harcanması eylemi."
+      },
+      {
+        "concept": "Sadaka",
+        "definition": "Her canlıya iyilikte elde edilen sevap."
+      },
+      {
+        "concept": "Vakıf",
+        "definition": "Topluma fayda sağlayan hayır kurumlarının adı."
+      },
+      {
+        "concept": "Ahlak",
+        "definition": "Davranışlarda ölçülü ve dengeli olmayı ifade eden ilke."
+      },
+      {
+        "concept": "Fidan",
+        "definition": "Kıyamet koparken bile dikilmesi öğütlenen bitki."
+      },
+      {
+        "concept": "Temizlik",
+        "definition": "İmanın yarısı olarak kabul edilen durum."
+      },
+      {
+        "concept": "Vicdan",
+        "definition": "Çevremizdeki canlılara davranışımızı düzenleyen iç ses."
+      },
+      {
+        "concept": "Emanet",
+        "definition": "Yeryüzü ve üzerindeki her şeyin insana yüklediği sorumluluk."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 2. Peygamberimiz ve Çevre Bilinci Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Çevre bilincinin temel unsurlarını ve Peygamberimizin uygulamalarını inceleyelim.",
+    "categories": [
+      {
+        "name": "Çevre Koruma",
+        "badge": "Tabiat",
+        "color": "emerald",
+        "items": [
+          "Fidan dikmek",
+          "Ağaçları korumak",
+          "Doğal dengeyi gözetmek"
+        ]
+      },
+      {
+        "name": "Canlılara Merhamet",
+        "badge": "Şefkat",
+        "color": "amber",
+        "items": [
+          "Hayvanları beslemek",
+          "Yük sınırına dikkat etmek",
+          "Sokak hayvanlarına yuva yapmak"
+        ]
+      },
+      {
+        "name": "Kaynak Yönetimi",
+        "badge": "Tasarruf",
+        "color": "indigo",
+        "items": [
+          "Su israfından kaçınmak",
+          "Toprağı verimli kullanmak",
+          "Temizliğe önem vermek"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Yeryüzü Allah'ın insana emanet ettiği bir değerdir.",
+    "scrambledSentence": "Yeryüzü bir ettiği emanet değerdir. Allah'ın insana",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Peygamberimiz kıyamet koparken bile fidan dikmeyi öğütlemiştir.",
+    "scrambledSentence": "kıyamet öğütlemiştir. bile fidan koparken Peygamberimiz dikmeyi",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Her canlıya yapılan merhamet ve iyilik sadakadır.",
+    "scrambledSentence": "Her merhamet sadakadır. canlıya yapılan iyilik ve",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Hz. Peygamber, hayvanlara taşıyabileceklerinden fazla yük yüklenmesini yasaklamıştır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Su kaynaklarını sınırsızca ve israf ederek kullanmak dinimizce teşvik edilmiştir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Dikilen bir ağaçtan hayvanların yararlanması ağacı diken kişi için sadaka kabul edilir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Hz. Muhammed'in çevre konusundaki uygulamalarından biri değildir?",
+    "options": [
+      "Ağaçların kesilmesini teşvik etmek",
+      "Fidan dikilmesini önermek",
+      "Hayvanlara merhametle yaklaşmak",
+      "Su israfını yasaklamak"
+    ],
+    "correctAnswer": "Ağaçların kesilmesini teşvik etmek",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Aşağıdaki kavramlardan hangisi 'kaynakların gereksiz yere harcanması' anlamına gelir?",
+    "options": [
+      "Vakıf",
+      "İsraf",
+      "Sadaka",
+      "Vicdan"
+    ],
+    "correctAnswer": "İsraf",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Aşağıdaki hadislerden hangisi temizliğin önemini vurgulamaktadır?",
+    "options": [
+      "Kıyamet kopsa bile fidan dikin",
+      "O yeryüzündekilere merhamet edin",
+      "Temizlik imanın yarısıdır",
+      "Her canlıya yapılan iyilikte sevap vardır"
+    ],
+    "correctAnswer": "Temizlik imanın yarısıdır",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Yeryüzü, Allah'ın insana yüklediği en büyük ___ bilincidir.",
+    "options": [
+      "israf",
+      "sadaka",
+      "vicdan",
+      "emanet"
+    ],
+    "correctAnswer": "emanet",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Hz. Peygamber kıyamet koparken bile ___ dikilmesini öğütlemiştir.",
+    "options": [
+      "fidan",
+      "çiçek",
+      "ot",
+      "diken"
+    ],
+    "correctAnswer": "fidan",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Kaynakların gereksiz yere harcanmasına dinimizde ___ denir.",
+    "options": [
+      "vakıf",
+      "israf",
+      "ahlak",
+      "temizlik"
+    ],
+    "correctAnswer": "israf",
     "isPublished": true
   }
 ]

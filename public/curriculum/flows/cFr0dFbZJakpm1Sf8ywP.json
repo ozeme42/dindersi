@@ -1,9 +1,543 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Sizce bir toplumun huzurlu ve güvende yaşamasının, aynı zamanda karnının doymasının arkasındaki en büyük güç nedir?",
+    "thoughtStarter": "Günlük hayatımızda sahip olduğumuz güvenlik ve rızık gibi nimetleri kimin bize verdiğini hiç düşündünüz mü? Gelin, Kureyş Suresi ile bu sorunun cevabını arayalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Kureyş Suresi'nin adını nereden aldığını ve ana konularını kavrayabileceksiniz.",
+      "Kureyş kabilesinin Mekke'deki önemini ve ticari seyahatlerini açıklayabileceksiniz.",
+      "Kureyş Suresi'nin tevhit inancı ve şükür bilinciyle olan ilişkisini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Nimet",
+        "definition": ""
+      },
+      {
+        "concept": "Ticaret (Seyahat)",
+        "definition": ""
+      },
+      {
+        "concept": "Tevhit",
+        "definition": ""
+      },
+      {
+        "concept": "Kureyş Suresi",
+        "definition": ""
+      },
+      {
+        "concept": "Beyt",
+        "definition": ""
+      },
+      {
+        "concept": "Kureyş",
+        "definition": ""
+      },
+      {
+        "concept": "Şükür",
+        "definition": ""
+      },
+      {
+        "concept": "Kabile",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "topicId": "cFr0dFbZJakpm1Sf8ywP",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Sunum: Kureyş Suresi",
     "pdfUrl": "/uploads/pdfs/notebooklm/5-4-4-kureys-suresi.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Kureyş Suresi, Allah'ın verdiği nimetleri hatırlatıp Kâbe'nin Rabbine kulluk etmemizi öğreteciktir.",
+    "scrambledSentence": "Allah'ın verdiği Kureyş nimetleri hatırlatıp Kâbe'nin öğreteciktir. Suresi, kulluk etmemizi Rabbine",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "4. Bir Sure Öğreniyorum: Kureyş Suresi - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Hz. Peygamber'in Ailesi ve Kureyş Kabilesi"
+      },
+      {
+        "number": 2,
+        "title": "2. Kureyş Suresi'nin Konusu ve Yolculuklar"
+      },
+      {
+        "number": 3,
+        "title": "3. Nimetler, Güvenlik ve Tevhit İnancı"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Hz. Peygamber'in Ailesi ve Kureyş Kabilesi",
+    "content": "<ul><li>Hz. Muhammed (sav), Kur’an-ı Kerim’de bahsedilen ülülazm peygamberlerden biridir ve ailesi <mark>Kureyş</mark> kabilesine mensuptur.</li><li>Kureyş kabilesi, aralarında kan bağı olan insanların oluşturduğu geniş bir <mark>kabile</mark>dir.</li><li>Mekke'nin yerli halkı olan bu kabile, Kâbe'nin bakımını üstlenmiş ve hacılara yemek ve su dağıtarak büyük saygı görmüştür.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-cFr0dFbZJakpm1Sf8ywP-10-1",
+        "question": "Kureyş Suresi adını nereden almaktadır?",
+        "options": [
+          "Hz. Muhammed'in mensup olduğu kabileden",
+          "Mekke şehrinin eski adından",
+          "Kâbe'yi inşa eden peygamberden",
+          "Yaz ve kış yolculuklarından"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-cFr0dFbZJakpm1Sf8ywP-10-2",
+        "question": "Kureyş kabilesinin Mekke'de üstlendiği önemli görev hangisidir?",
+        "options": [
+          "Tarım ve hayvancılığı geliştirmek",
+          "Kâbe'nin bakımını yapmak ve hacılara hizmet etmek",
+          "Yeni şehirler kurmak",
+          "Ordu komutanlığı yapmak"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-cFr0dFbZJakpm1Sf8ywP-10-3",
+        "question": "Surede geçen 'Beyt' kelimesi ne anlama gelmektedir?",
+        "options": [
+          "Ticaret yolu",
+          "Kış mevsimi",
+          "Kâbe",
+          "Geniş aile"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Kureyş Suresi'nin Konusu ve Yolculuklar",
+    "content": "<ul><li>Kur’an’daki surelerden biri ismini doğrudan <mark>Kureyş Suresi</mark> olarak bu kabileden almaktadır.</li><li>Sure, Kureyş kabilesinin kış ve yaz aylarında yaptığı <mark>ticaret (seyahat)</mark> yolculuklarının Allah tarafından kolaylaştırıldığını anlatır.</li><li>Yüce Allah, kabilenin geçimini bu ticari seyahatlerle sağladığına dikkat çekerek onlara lütuflarda bulunmuştur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Hz. Muhammed'in ailesinin mensup olduğu [1] kabilesi Mekke'de Kâbe'nin bakımını üstlenmiştir.\nKureyş Suresi, kabilenin yaz ve kış yaptığı ticaret seyahatlerinin [2] tarafından kolaylaştırıldığını belirtir.\nBu sure bizlere nimetlerin tek sahibine yönelip [3] inancına uygun şekilde yalnızca Allah'a kulluk etmemiz gerektiğini öğretir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Kureyş",
+        "hint": "Peygamberimizin kabilesi"
+      },
+      {
+        "id": "2",
+        "targetWord": "Allah",
+        "hint": "Yaratan ve kolaylaştıran yüce varlık"
+      },
+      {
+        "id": "3",
+        "targetWord": "tevhit",
+        "hint": "Allah'ın birliği inancı"
+      }
+    ],
+    "distractors": [
+      "Medine",
+      "şükür"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Nimetler, Güvenlik ve Tevhit İnancı",
+    "content": "<ul><li>Surede geçen <mark>Beyt</mark> ifadesi Kâbe'yi simgelemektedir.</li><li>Allah, Kureyş kabilesini açlıktan doyurmuş ve onları her çeşit korkudan emin kılıp <mark>nimet</mark> vermiştir.</li><li>Kureyş suresi, nimetlerin tek sahibinin Allah olduğunu vurgulayarak <mark>tevhit</mark> inancına dikkat çeker ve yalnızca O'na <mark>şükür</mark> edip kulluk etmemizi emreder.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-cFr0dFbZJakpm1Sf8ywP-14-1",
+        "question": "Kureyş Suresi'nin ana vurgusu aşağıdakilerden hangisidir?",
+        "options": [
+          "Allah'ın verdiği nimetlere karşılık O'na kulluk etmek",
+          "Ticaret yollarının haritasını çıkarımak",
+          "Kabileler arası savaşları önlemek",
+          "Kâbe'nin inşa tarihini anlatmak"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-cFr0dFbZJakpm1Sf8ywP-14-2",
+        "question": "Kureyş kabilesi geçimlerini çoğunlukla ne ile sağlamaktaydı?",
+        "options": [
+          "Deniz avcılığıyla",
+          "Yaz ve kış ticari seyahatleriyle",
+          "Büyük tarım tarlalarıyla",
+          "Madencilikle"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-cFr0dFbZJakpm1Sf8ywP-14-3",
+        "question": "Aşağıdakilerden hangisi Kureyş Suresi'nde Allah'ın kabileye verdiği lütuflar arasında yer almaz?",
+        "options": [
+          "Açlıktan doyurması",
+          "Korkudan emin kılması",
+          "Onları zengin birer kral yapması",
+          "Yolculuklarını kolaylaştırması"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-cFr0dFbZJakpm1Sf8ywP-14-4",
+        "question": "Kureyş suresini okuyan bir Müslümanın hangi bilince sahip olması beklenir?",
+        "options": [
+          "Sadece kış seyahatlerine çıkması",
+          "Kâbe'nin bakımını tek başına üstlenmesi",
+          "Kabile taassubu gütmesi",
+          "Nimet verenin yalnız Allah olduğunu bilip O'na şükretmesi"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-cFr0dFbZJakpm1Sf8ywP-14-5",
+        "question": "Aşağıdaki kavramlardan hangisi 'kan bağı olan insanların oluşturduğu geniş aile' anlamına gelir?",
+        "options": [
+          "Kabile",
+          "Beyt",
+          "Nimet",
+          "Tevhit"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Nimet",
+        "definition": "Allah’ın verdiği güvenlik, rızık ve kolaylıklar."
+      },
+      {
+        "term": "Ticaret (Seyahat)",
+        "definition": "Kureyş kabilesinin yaz ve kış yaptığı geçim yolculukları."
+      },
+      {
+        "term": "Tevhit",
+        "definition": "Sadece Kâbe’nin Rabbine kulluk edilmesini emreden ilke."
+      },
+      {
+        "term": "Kureyş Suresi",
+        "definition": "İsmini Peygamberimizin kabilesinden alan, nimetleri hatırlatan sure."
+      },
+      {
+        "term": "Beyt",
+        "definition": "Surenin içinde geçen, Kâbe anlamına gelen ifade."
+      },
+      {
+        "term": "Kureyş",
+        "definition": "Hz. Peygamber’in mensup olduğu, Kâbe’nin bakımını yapan kabile."
+      },
+      {
+        "term": "Şükür",
+        "definition": "Allah’ın verdiği nimetlere karşı yapılması gereken kulluk."
+      },
+      {
+        "term": "Kabile",
+        "definition": "Kan bağı olan insanların oluşturduğu geniş aile."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Nimet\"",
+        "scrambledWord": "İTMNE",
+        "correctAnswer": "Nimet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ticaret (Seyahat)\"",
+        "scrambledWord": "İCARETT T)SAHEYA(",
+        "correctAnswer": "Ticaret (Seyahat)"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevhit\"",
+        "scrambledWord": "İHTTVE",
+        "correctAnswer": "Tevhit"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kureyş Suresi\"",
+        "scrambledWord": "YŞERUK SİRESU",
+        "correctAnswer": "Kureyş Suresi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Beyt\"",
+        "scrambledWord": "BYTE",
+        "correctAnswer": "Beyt"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kureyş\"",
+        "scrambledWord": "UŞRKEY",
+        "correctAnswer": "Kureyş"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şükür\"",
+        "scrambledWord": "ÜŞRKÜ",
+        "correctAnswer": "Şükür"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kabile\"",
+        "scrambledWord": "LKİEAB",
+        "correctAnswer": "Kabile"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "4. Bir Sure Öğreniyorum: Kureyş Suresi - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Kureyş Suresi, adını Hz. Muhammed'in (sav) ailesinin mensup olduğu Kureyş kabilesinden alır.",
+      "Kureyş kabilesi Mekke'de Kâbe'nin bakımını üstlenmiş ve hacılara hizmet etmiştir.",
+      "Sure, kabilenin yaz ve kış yaptığı ticaret yolculuklarının Allah tarafından kolaylaştırıldığını hatırlatır.",
+      "Kureyş Suresi, insanları açlıktan doyuran ve korkudan emin kılan Kâbe'nin Rabbine kulluk etmeye davet eder.",
+      "Sure tevhit inancına dikkat çeker; nimetlerin tek sahibinin Allah olduğunu ve yalnızca O'na ibadet edilmesi gerektiğini öğretir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Nimet",
+        "definition": "Allah’ın verdiği güvenlik, rızık ve kolaylıklar."
+      },
+      {
+        "concept": "Ticaret (Seyahat)",
+        "definition": "Kureyş kabilesinin yaz ve kış yaptığı geçim yolculukları."
+      },
+      {
+        "concept": "Tevhit",
+        "definition": "Sadece Kâbe’nin Rabbine kulluk edilmesini emreden ilke."
+      },
+      {
+        "concept": "Kureyş Suresi",
+        "definition": "İsmini Peygamberimizin kabilesinden alan, nimetleri hatırlatan sure."
+      },
+      {
+        "concept": "Beyt",
+        "definition": "Surenin içinde geçen, Kâbe anlamına gelen ifade."
+      },
+      {
+        "concept": "Kureyş",
+        "definition": "Hz. Peygamber’in mensup olduğu, Kâbe’nin bakımını yapan kabile."
+      },
+      {
+        "concept": "Şükür",
+        "definition": "Allah’ın verdiği nimetlere karşı yapılması gereken kulluk."
+      },
+      {
+        "concept": "Kabile",
+        "definition": "Kan bağı olan insanların oluşturduğu geniş aile."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 4. Bir Sure Öğreniyorum: Kureyş Suresi Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Kureyş Suresi'nin ana hatlarını kavram ve konularına göre inceleyelim:",
+    "categories": [
+      {
+        "name": "Kabile ve Toplum",
+        "badge": "Sosyal Yapı",
+        "color": "emerald",
+        "items": [
+          "Kureyş",
+          "Kabile",
+          "Beyt"
+        ]
+      },
+      {
+        "name": "Nimet ve Geçim",
+        "badge": "İlahi Lütuf",
+        "color": "amber",
+        "items": [
+          "Ticaret (Seyahat)",
+          "Nimet",
+          "Güvenlik"
+        ]
+      },
+      {
+        "name": "İnanç ve İbadet",
+        "badge": "Dinî Görev",
+        "color": "indigo",
+        "items": [
+          "Tevhit",
+          "Şükür",
+          "Kulluk"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Kureyş Suresi adını Peygamberimizin kabilesinden alır.",
+    "scrambledSentence": "kabilesinden Suresi adını Peygamberimizin Kureyş alır.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Yüce Allah kabilenin ticaret yolculuklarını kolaylaştırmıştır.",
+    "scrambledSentence": "Allah kolaylaştırmıştır. Yüce kabilenin ticaret yolculuklarını",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Nimetlerin tek sahibi olan Allah'a kulluk etmeliyiz.",
+    "scrambledSentence": "tek etmeliyiz. kulluk Nimetlerin olan sahibi Allah'a",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Kureyş Suresi adını Hz. Muhammed'in mensup olduğu Kureyş kabilesinden almaktadır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Kureyş kabilesi geçimini sadece tarım yaparak ve meyve yetiştirerek sağlamıştır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Kureyş Suresi, tevhit inancına dikkat çekerek yalnızca Allah'a ibadet edilmesini emreder.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Kureyş Suresi'nin ele aldığı konulardan biri değildir?",
+    "options": [
+      "Kureyş kabilesinin ticaret yolculukları",
+      "Allah'ın sağladığı güvenlik ve rızık",
+      "Kâbe'nin Rabbine kulluk edilmesi gerektiği",
+      "Zekat vermenin ölçüleri"
+    ],
+    "correctAnswer": "Zekat vermenin ölçüleri",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Kureyş kabilesinin Mekke'de diğer kabileler arasında saygı görmesinin temel sebebi nedir?",
+    "options": [
+      "Kâbe'nin bakımını üstlenip ziyaretçilere hizmet etmeleri",
+      "Çok güçlü bir orduya sahip olmaları",
+      "Zengin madenleri işletmeleri",
+      "Geniş toprakları fethetmeleri"
+    ],
+    "correctAnswer": "Kâbe'nin bakımını üstlenip ziyaretçilere hizmet etmeleri",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Kureyş Suresi'nde geçen 'Kâbe'nin Rabbi'ne kulluk edin' emri hangi temel inanç ilkesiyle doğrudan ilgilidir?",
+    "options": [
+      "Kader",
+      "Tevhit",
+      "Ahiret",
+      "Kaza"
+    ],
+    "correctAnswer": "Tevhit",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kureyş Suresi adını Hz. Muhammed'in ailesinin mensup olduğu ___ kabilesinden alır.",
+    "options": [
+      "Medine",
+      "Haşimoğulları",
+      "Kureyş",
+      "Emevi"
+    ],
+    "correctAnswer": "Kureyş",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Surede Kureyş kabilesinin kış ve yaz yaptığı ___ yolculuklarına dikkat çekilir.",
+    "options": [
+      "göç",
+      "savaş",
+      "eğitim",
+      "ticaret"
+    ],
+    "correctAnswer": "ticaret",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Kureyş Suresi, nimetlerin tek sahibinin Allah olduğunu vurgulayarak ___ inancına dikkat çeker.",
+    "options": [
+      "tevhit",
+      "şirk",
+      "tevekkül",
+      "ahiret"
+    ],
+    "correctAnswer": "tevhit",
     "isPublished": true
   }
 ]

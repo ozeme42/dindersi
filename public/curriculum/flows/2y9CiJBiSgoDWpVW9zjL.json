@@ -1,9 +1,543 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Bir büyüğünüzün sizinle oyun oynaması veya bir işle meşgulken size zaman ayırması kendinizi nasıl hissettirir?",
+    "thoughtStarter": "Peygamber Efendimizin (sav) torunlarıyla ilişkisini inceleyerek harika bir dedenin ailedeki rolünü hep birlikte keşfedelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Peygamberimizin bir dede olarak torunlarına karşı tutum ve davranışlarını açıklayabileceksiniz.",
+      "Hz. Hasan ve Hz. Hüseyin başta olmak üzere Peygamberimizin torunlarıyla olan sevgi ve şefkat bağını kavrayabileceksiniz.",
+      "Peygamberimizin soyunun devamını sağlayan kavramları (seyit, şerif) ve torunlarına gösterdiği sünnetleri yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Hz. Hasan",
+        "definition": ""
+      },
+      {
+        "concept": "Hz. Hüseyin",
+        "definition": ""
+      },
+      {
+        "concept": "Reyhan",
+        "definition": ""
+      },
+      {
+        "concept": "Ümame",
+        "definition": ""
+      },
+      {
+        "concept": "Seyit",
+        "definition": ""
+      },
+      {
+        "concept": "Şerif",
+        "definition": ""
+      },
+      {
+        "concept": "Akika Kurbanı",
+        "definition": ""
+      },
+      {
+        "concept": "Muhassin",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "topicId": "2y9CiJBiSgoDWpVW9zjL",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Sunum: Dede Olarak Peygamberimiz",
     "pdfUrl": "/uploads/pdfs/notebooklm/5-siyer-4-4-dede-olarak-peygamberimiz.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Peygamberimiz torunlarına derin bir sevgi, şefkat ve merhametle yaklaşarak insanlığa örnek olmuştur.",
+    "scrambledSentence": "örnek olmuştur. derin ve Peygamberimiz şefkat merhametle torunlarına yaklaşarak bir sevgi, insanlığa",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "4. Dede Olarak Peygamberimiz - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Peygamberimizin Torunları ve Aile Bağları"
+      },
+      {
+        "number": 2,
+        "title": "2. Torunlarına Gösterdiği Sevgi, Şefkat ve Hoşgörü"
+      },
+      {
+        "number": 3,
+        "title": "3. Torunlarına Karşı Görevleri ve Sünnet Uygulamaları"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Peygamberimizin Torunları ve Aile Bağları",
+    "content": "<ul><li>Peygamberimizin kızları Hz. Zeyneb, Hz. Rukıyye ve Hz. Fatıma'dan toplam <mark>sekiz torunu</mark> dünyaya gelmiştir.</li><li>Hz. Fatıma ile Hz. Ali'nin evliliğinden Hasan, Hüseyin, Muhassin, Ümmü Gülsüm ve Zeyneb doğmuştur.</li><li>Peygamberimizin mübarek soyu Hz. Hasan ve Hz. Hüseyin üzerinden devam etmiş; Hz. Hüseyin'in soyuna <mark>seyit</mark>, Hz. Hasan'ın soyuna ise <mark>şerif</mark> denilmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-2y9CiJBiSgoDWpVW9zjL-10-1",
+        "question": "Hz. Hüseyin'in soyundan gelenlere saygı ifadesi olarak verilen unvan aşağıdakilerden hangisidir?",
+        "options": [
+          "Şerif",
+          "Seyit",
+          "Hafız",
+          "Sahabi"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-2y9CiJBiSgoDWpVW9zjL-10-2",
+        "question": "Peygamberimizin namaz kılarken zaman zaman omuzlarına aldığı, kızı Hz. Zeyneb'den olan torunu kimdir?",
+        "options": [
+          "Ümmü Gülsüm",
+          "Zeyneb",
+          "Ümame",
+          "Fatıma"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-2y9CiJBiSgoDWpVW9zjL-10-3",
+        "question": "Hz. Ali torunlarına 'Harp' ismini vermek istediğinde Peygamberimiz hangi isimleri tercih etmiştir?",
+        "options": [
+          "Ali ve Abdullah",
+          "Kasım ve İbrahim",
+          "Ömer ve Osman",
+          "Hasan ve Hüseyin"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Torunlarına Gösterdiği Sevgi, Şefkat ve Hoşgörü",
+    "content": "<ul><li>Peygamberimiz torunlarıyla oyunlar oynar, onları omuzlarında taşır ve onlara <mark>şefkatle</mark> yaklaşırdı.</li><li>Mescid-i Nebevi'de hutbe okurken kırmızı gömlekli torunlarının acemi adımlarla yürüdüğünü görünce konuşmasını kesip minberden inerek onları kucaklamıştır.</li><li>Namazda secde halindeyken torunları sırtına çıktığında sabırla inmelerini bekler, secde süresini onlar için uzatırdı.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Peygamber Efendimiz Hz. Hasan ve Hz. Hüseyin için [1] ifadesini kullanmıştır.\nHz. Hasan'ın soyundan gelen kişilere hürmet ifadesi olarak [2] unvanı verilir.\nYeni doğan çocuklar için Allah'a şükretmek amacıyla kesilen kurbana [3] denir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "reyhanım",
+        "hint": "Güzel kokulu çiçek anlamına gelen sevgi ifadesi"
+      },
+      {
+        "id": "2",
+        "targetWord": "şerif",
+        "hint": "Hz. Hasan'ın soyundan gelenlere verilen unvan"
+      },
+      {
+        "id": "3",
+        "targetWord": "akika kurbanı",
+        "hint": "Çocuğun doğumu vesilesiyle kesilen şükür kurbanı"
+      }
+    ],
+    "distractors": [
+      "seyit",
+      "sadaka"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Torunlarına Karşı Görevleri ve Sünnet Uygulamaları",
+    "content": "<ul><li>Hz. Ali çocuklarına 'savaş' anlamına gelen 'Harp' ismini vermek istediğinde Peygamberimiz buna engel olarak iyilik ve güzellik anlamına gelen <mark>Hasan ve Hüseyin</mark> isimlerini vermiştir.</li><li>Torunları doğduğunda onlar için <mark>akika kurbanı</mark> kesmiş ve saçlarının ağırlığınca gümüşü sadaka olarak dağıttırmıştır.</li><li>Hz. Hasan ve Hz. Hüseyin için <mark>\"Dünyadaki iki reyhanım\"</mark> ve \"Cennet gençlerinin iki efendisi\" buyurarak onlara sevgiyle dua etmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-2y9CiJBiSgoDWpVW9zjL-14-1",
+        "question": "Peygamber Efendimizin toplam kaç torunu olmuştur?",
+        "options": [
+          "5",
+          "8",
+          "3",
+          "12"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-2y9CiJBiSgoDWpVW9zjL-14-2",
+        "question": "Peygamberimiz Mescid-i Nebevi'de hutbeyi keserek minberden inip kucağına aldığı torunları kimlerdir?",
+        "options": [
+          "Hz. Ali ve Hz. Abdullah",
+          "Hz. Ümame ve Hz. Zeyneb",
+          "Hz. Hasan ve Hz. Hüseyin",
+          "Hz. İbrahim ve Hz. Kasım"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-2y9CiJBiSgoDWpVW9zjL-14-3",
+        "question": "Hz. Hüseyin'in soyundan gelenlere ne ad verilir?",
+        "options": [
+          "Şerif",
+          "Ensar",
+          "Muhacir",
+          "Seyit"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-2y9CiJBiSgoDWpVW9zjL-14-4",
+        "question": "Peygamberimiz torunları doğduğunda kesilen saçlarının ağırlığınca neyin sadaka olarak verilmesini istemiştir?",
+        "options": [
+          "Gümüş",
+          "Altın",
+          "Buğday",
+          "Hurma"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-2y9CiJBiSgoDWpVW9zjL-14-5",
+        "question": "Peygamberimiz Hz. Hasan ve Hz. Hüseyin için hangi müjdeyi vermiştir?",
+        "options": [
+          "Yeryüzünün iki meleği",
+          "Cennet gençlerinin iki efendisi",
+          "Medine'nin iki muhafızı",
+          "Mescidin iki kandili"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Hz. Hasan",
+        "definition": "Peygamberimizin Hz. Fatıma ve Hz. Ali’den olan büyük torunu."
+      },
+      {
+        "term": "Hz. Hüseyin",
+        "definition": "Peygamberimizin Hz. Fatıma ve Hz. Ali’den olan küçük torunu."
+      },
+      {
+        "term": "Reyhan",
+        "definition": "Güzel kokulu çiçek; Peygamberimizin torunları Hz. Hasan ve Hz. Hüseyin için kullandığı sevgi ifadesi (\"Dünyadaki iki reyhanım\")."
+      },
+      {
+        "term": "Ümame",
+        "definition": "Peygamberimizin kızı Zeyneb'in kızı olan, dedesinin namazda omuzuna aldığı torunu."
+      },
+      {
+        "term": "Seyit",
+        "definition": "Hz. Hüseyin'in soyundan gelenlere verilen, \"efendi, önder\" anlamına gelen unvan."
+      },
+      {
+        "term": "Şerif",
+        "definition": "Hz. Hasan'ın soyundan gelenlere verilen, \"şerefli, asaletli\" anlamına gelen unvan."
+      },
+      {
+        "term": "Akika Kurbanı",
+        "definition": "Yeni doğan çocuklar için şükür amacıyla kesilen kurban."
+      },
+      {
+        "term": "Muhassin",
+        "definition": "Hz. Fatıma ve Hz. Ali'nin küçük yaşta vefat eden üçüncü oğlu."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hz. Hasan\"",
+        "scrambledWord": "H.Z ANHSA",
+        "correctAnswer": "Hz. Hasan"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hz. Hüseyin\"",
+        "scrambledWord": "Z.H NSİÜYEH",
+        "correctAnswer": "Hz. Hüseyin"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Reyhan\"",
+        "scrambledWord": "EHRANY",
+        "correctAnswer": "Reyhan"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ümame\"",
+        "scrambledWord": "MEAÜM",
+        "correctAnswer": "Ümame"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Seyit\"",
+        "scrambledWord": "SYTEİ",
+        "correctAnswer": "Seyit"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şerif\"",
+        "scrambledWord": "EFŞRİ",
+        "correctAnswer": "Şerif"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Akika Kurbanı\"",
+        "scrambledWord": "AKİAK UNBRIKA",
+        "correctAnswer": "Akika Kurbanı"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Muhassin\"",
+        "scrambledWord": "SAHİMNSU",
+        "correctAnswer": "Muhassin"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "4. Dede Olarak Peygamberimiz - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Peygamberimizin toplam sekiz torunu olmuş, soyu Hz. Hasan ve Hz. Hüseyin ile devam etmiştir.",
+      "Hz. Hüseyin'in soyundan gelenlere 'seyit', Hz. Hasan'ın soyundan gelenlere 'şerif' denir.",
+      "Peygamberimiz torunlarına 'dünyadaki iki reyhanım' diyerek onlara şefkat ve sevgiyle yaklaşmıştır.",
+      "Torunları doğduğunda akika kurbanı kesmiş, onlara güzel isimler vererek Müslümanlara örnek bir dede olmuştur.",
+      "Namaz kılarken veya toplumsal hayat içerisinde torunlarının incinmesine asla müsaade etmemiştir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Hz. Hasan",
+        "definition": "Peygamberimizin Hz. Fatıma ve Hz. Ali’den olan büyük torunu."
+      },
+      {
+        "concept": "Hz. Hüseyin",
+        "definition": "Peygamberimizin Hz. Fatıma ve Hz. Ali’den olan küçük torunu."
+      },
+      {
+        "concept": "Reyhan",
+        "definition": "Güzel kokulu çiçek; Peygamberimizin torunları Hz. Hasan ve Hz. Hüseyin için kullandığı sevgi ifadesi (\"Dünyadaki iki reyhanım\")."
+      },
+      {
+        "concept": "Ümame",
+        "definition": "Peygamberimizin kızı Zeyneb'in kızı olan, dedesinin namazda omuzuna aldığı torunu."
+      },
+      {
+        "concept": "Seyit",
+        "definition": "Hz. Hüseyin'in soyundan gelenlere verilen, \"efendi, önder\" anlamına gelen unvan."
+      },
+      {
+        "concept": "Şerif",
+        "definition": "Hz. Hasan'ın soyundan gelenlere verilen, \"şerefli, asaletli\" anlamına gelen unvan."
+      },
+      {
+        "concept": "Akika Kurbanı",
+        "definition": "Yeni doğan çocuklar için şükür amacıyla kesilen kurban."
+      },
+      {
+        "concept": "Muhassin",
+        "definition": "Hz. Fatıma ve Hz. Ali'nin küçük yaşta vefat eden üçüncü oğlu."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 4. Dede Olarak Peygamberimiz Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Peygamberimizin dedelik rolünü, torunlarıyla ilişkisini ve konunun temel kavramlarını inceleyiniz:",
+    "categories": [
+      {
+        "name": "Sevgi ve Şefkat İfadeleri",
+        "badge": "Duygusal Bağ",
+        "color": "emerald",
+        "items": [
+          "Dünyadaki iki reyhanım",
+          "Cennet gençlerinin iki efendisi",
+          "Onları seven beni sevmiş demektir"
+        ]
+      },
+      {
+        "name": "Soy ve Unvan Kavramları",
+        "badge": "Kavramsal Bilgi",
+        "color": "amber",
+        "items": [
+          "Seyit (Hz. Hüseyin soyu)",
+          "Şerif (Hz. Hasan soyu)",
+          "Akika kurbanı sünneti"
+        ]
+      },
+      {
+        "name": "Örnek Davranış ve Hoşgörü",
+        "badge": "Uygulama",
+        "color": "indigo",
+        "items": [
+          "Namazda torunlarını beklemesi",
+          "Hutbeyi kesip torunlarını kucaklaması",
+          "Güzel isim koyma hassasiyeti"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Peygamberimiz torunlarına karşı çok merhametliydi.",
+    "scrambledSentence": "Peygamberimiz karşı merhametliydi. torunlarına çok",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Hz Hüseyin soyundan gelenlere seyit denir.",
+    "scrambledSentence": "soyundan Hüseyin Hz seyit gelenlere denir.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Peygamberimiz torunları için akika kurbanı kesti.",
+    "scrambledSentence": "akika Peygamberimiz torunları kesti. için kurbanı",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Peygamberimiz torunları Hz. Hasan ve Hz. Hüseyin için 'dünyadaki iki reyhanım' demiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Hz. Hasan'ın soyundan gelenlere 'seyit', Hz. Hüseyin'in soyundan gelenlere 'şerif' denilmektedir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Peygamberimiz namazda secde halindeyken sırtına çıkan torunlarının inmesini sabırla beklemiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Peygamberimizin torunlarına olan tutumuyla ilgili aşağıda verilen bilgilerden hangisi yanlıştır?",
+    "options": [
+      "Namaz kılarken torunları sırtına çıkınca onları azarlayıp hemen indirirdi.",
+      "Hutbe okurken minberden inip düşen torunlarını kucağına almıştır.",
+      "Torunlarına 'Harp' yerine iyilik anlamına gelen isimler vermiştir.",
+      "Torunları doğduğunda onlar için akika kurbanı kesmiştir."
+    ],
+    "correctAnswer": "Namaz kılarken torunları sırtına çıkınca onları azarlayıp hemen indirirdi.",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Hz. Zeyneb'in kızı olan ve Peygamberimizin namaz kılarken zaman zaman omuzlarına aldığı torunu kimdir?",
+    "options": [
+      "Ümmü Gülsüm",
+      "Ümame",
+      "Zeyneb",
+      "Fatıma"
+    ],
+    "correctAnswer": "Ümame",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Peygamberimiz torunları doğduğunda Hz. Fatıma'dan ne yapmasını istemiştir?",
+    "options": [
+      "Mescidde tatlı dağıtmasını",
+      "Kırk gün evden dışarı çıkmamasını",
+      "Saçlarının ağırlığınca gümüşü sadaka olarak vermesini",
+      "Torunlarını kimseye göstermemesini"
+    ],
+    "correctAnswer": "Saçlarının ağırlığınca gümüşü sadaka olarak vermesini",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Peygamberimizin Hz. Hüseyin soyundan gelen torunlarına saygı ifadesi olarak ___ unvanı verilir.",
+    "options": [
+      "Şerif",
+      "Hafız",
+      "Paşa",
+      "Seyit"
+    ],
+    "correctAnswer": "Seyit",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Peygamberimiz Hz. Hasan ve Hz. Hüseyin'i severken onlara güzel kokulu bir çiçeğe benzeterek ___ demiştir.",
+    "options": [
+      "reyhanım",
+      "lalem",
+      "gülüm",
+      "nergisim"
+    ],
+    "correctAnswer": "reyhanım",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Yeni doğan bebek için Allah'a şükretmek amacıyla kesilen kurbana ___ kurbanı denir.",
+    "options": [
+      "adak",
+      "akika",
+      "vacip",
+      "şifa"
+    ],
+    "correctAnswer": "akika",
     "isPublished": true
   }
 ]

@@ -1,9 +1,543 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "İstiklal Marşımızda geçen 'Hakk'a tapan millet' ifadesiyle ne anlatılmak istenmiş olabilir?",
+    "thoughtStarter": "Duygu ve düşüncelerimizi aktardığımız edebiyatın, inanç dünyamızla nasıl birleştiğini düşünelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Dinî motiflerin edebiyatımızdaki yerini ve önemini kavrayabileceksiniz.",
+      "Tevhit, münacat, naat ve mevlit gibi edebî türleri açıklayabileceksiniz.",
+      "Edebî eserlerdeki dinî kavramların kültürümüze katkısını yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Münacat",
+        "definition": ""
+      },
+      {
+        "concept": "Mevlit",
+        "definition": ""
+      },
+      {
+        "concept": "Tevhit",
+        "definition": ""
+      },
+      {
+        "concept": "Naat",
+        "definition": ""
+      },
+      {
+        "concept": "Edebiyat",
+        "definition": ""
+      },
+      {
+        "concept": "Dinî Motif",
+        "definition": ""
+      },
+      {
+        "concept": "Sözlü Edebiyat",
+        "definition": ""
+      },
+      {
+        "concept": "Vesiletü'n-Necat",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
+    "topicId": "RUvgcUXaGIA7uEnogtbA",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Sunum: Edebiyatımızda Dinin İzleri",
     "pdfUrl": "/uploads/pdfs/notebooklm/6-5-2-edebiyatimizda-dinin-izleri.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Din, edebiyatımızı zenginleştirerek yeni türlerin ve kavramların doğmasına kaynaklık etmiştir.",
+    "scrambledSentence": "edebiyatımızı ve yeni etmiştir. Din, türlerin zenginleştirerek kavramların doğmasına kaynaklık",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2.Edebiyatımızda Dinin İzleri - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Edebiyat ve Din İlişkisi"
+      },
+      {
+        "number": 2,
+        "title": "2. Dinî Edebî Türler"
+      },
+      {
+        "number": 3,
+        "title": "3. Önemli Şahsiyetler ve Eserler"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Edebiyat ve Din İlişkisi",
+    "content": "<ul><li>Dil, bir toplumun kültürünü ve değerlerini aktaran <mark>en temel araçtır</mark>.</li><li>Edebiyat, dinî kavramların (Allah, peygamber, cennet vb.) nesilden nesile aktarılmasını sağlar.</li><li>Dinî motifler hem yazılı eserlerde hem de atasözü ve deyim gibi <mark>sözlü edebiyat</mark> ürünlerinde yer alır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-RUvgcUXaGIA7uEnogtbA-10-1",
+        "question": "Allah'ın birliğini anlatan edebî tür hangisidir?",
+        "options": [
+          "Tevhit",
+          "Naat",
+          "Münacat",
+          "Mevlit"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-RUvgcUXaGIA7uEnogtbA-10-2",
+        "question": "Hz. Peygamber'i öven şiirlere ne ad verilir?",
+        "options": [
+          "Mevlit",
+          "Naat",
+          "Tevhit",
+          "Münacat"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-RUvgcUXaGIA7uEnogtbA-10-3",
+        "question": "Süleyman Çelebi'nin meşhur eseri hangisidir?",
+        "options": [
+          "Mesnevi",
+          "Divan-ı Hikmet",
+          "Vesiletü'n-Necat",
+          "Makalat"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Dinî Edebî Türler",
+    "content": "<ul><li>Tevhit: Allah'ın birliğini, Münacat: Allah'a duayı ifade eder.</li><li>Naat: Hz. Muhammed'i öven şiirlerdir; Mevlit ise onun <mark>doğumunu</mark> anlatan eserlerdir.</li><li>Süleyman Çelebi'nin Vesiletü'n-Necat'ı, edebiyatımızın en önemli mevlit örneğidir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Din, edebiyatımıza tevhit, münacat, naat ve [1] gibi yeni türler kazandırmıştır.\nAllah'a dua etmek amacıyla yazılan şiirlere [2] adı verilir.\nDinî motifler, masal ve [3] gibi sözlü edebiyat ürünlerinde de sıkça görülür.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "mevlit",
+        "hint": "Hz. Peygamber'in doğumunu anlatan eser."
+      },
+      {
+        "id": "2",
+        "targetWord": "münacat",
+        "hint": "Allah'a yakarış içeren şiir."
+      },
+      {
+        "id": "3",
+        "targetWord": "destan",
+        "hint": "Kahramanlıkları anlatan sözlü tür."
+      }
+    ],
+    "distractors": [
+      "roman",
+      "deneme"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Önemli Şahsiyetler ve Eserler",
+    "content": "<ul><li>Hoca Ahmet Yesevi'nin <mark>Divan-ı Hikmet</mark> eseri dinî edebiyatımızın temel taşlarındandır.</li><li>Yunus Emre, Mevlana ve Hacı Bektaş Veli gibi isimler eserleriyle kültürümüzü şekillendirmiştir.</li><li>İstiklal Marşı gibi millî metinlerimizde bile şüheda, mabed ve ezan gibi dinî ögeler bulunur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-RUvgcUXaGIA7uEnogtbA-14-1",
+        "question": "Aşağıdakilerden hangisi edebiyatın işlevlerinden biridir?",
+        "options": [
+          "Kültürü nesilden nesile aktarmak",
+          "Sadece bilimsel bilgi vermek",
+          "Sadece eğlendirmek",
+          "Yabancı dilleri öğretmek"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-RUvgcUXaGIA7uEnogtbA-14-2",
+        "question": "Hangisi bir dinî edebî tür değildir?",
+        "options": [
+          "Naat",
+          "Roman",
+          "Tevhit",
+          "Münacat"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-RUvgcUXaGIA7uEnogtbA-14-3",
+        "question": "Mevlana'nın meşhur eseri hangisidir?",
+        "options": [
+          "Divan-ı Hikmet",
+          "Makalat",
+          "Mesnevi",
+          "Vesiletü'n-Necat"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-RUvgcUXaGIA7uEnogtbA-14-4",
+        "question": "Dinî motifler hangi edebiyat türünde yer alabilir?",
+        "options": [
+          "Sadece şiir",
+          "Sadece roman",
+          "Sadece masal",
+          "Hepsi"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-RUvgcUXaGIA7uEnogtbA-14-5",
+        "question": "İstiklal Marşı'nda geçen 'şüheda' ne anlama gelir?",
+        "options": [
+          "Şehitler",
+          "Ezanlar",
+          "Mabedler",
+          "Dualar"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Münacat",
+        "definition": "Allah'a dua etmek amacıyla yazılan şiirlerdir."
+      },
+      {
+        "term": "Mevlit",
+        "definition": "Hz. Muhammed'in doğumunu ve hayatını anlatan eserlerdir."
+      },
+      {
+        "term": "Tevhit",
+        "definition": "Allah'ın varlığını ve birliğini konu alan eserlerdir."
+      },
+      {
+        "term": "Naat",
+        "definition": "Hz. Peygamber'i övmek için yazılan şiirlerdir."
+      },
+      {
+        "term": "Edebiyat",
+        "definition": "Duygu ve düşüncelerin sözlü veya yazılı ifade edilme sanatıdır."
+      },
+      {
+        "term": "Dinî Motif",
+        "definition": "Edebî metinlerde yer alan inanç ve ibadetle ilgili kavramlardır."
+      },
+      {
+        "term": "Sözlü Edebiyat",
+        "definition": "Atasözü, deyim ve destan gibi dilden dile aktarılan ürünlerdir."
+      },
+      {
+        "term": "Vesiletü'n-Necat",
+        "definition": "Süleyman Çelebi tarafından yazılan meşhur mevlit eseridir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Münacat\"",
+        "scrambledWord": "ÜMAANTC",
+        "correctAnswer": "Münacat"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mevlit\"",
+        "scrambledWord": "İLEMTV",
+        "correctAnswer": "Mevlit"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevhit\"",
+        "scrambledWord": "VHTİTE",
+        "correctAnswer": "Tevhit"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Naat\"",
+        "scrambledWord": "ATAN",
+        "correctAnswer": "Naat"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Edebiyat\"",
+        "scrambledWord": "AİBDETEY",
+        "correctAnswer": "Edebiyat"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dinî Motif\"",
+        "scrambledWord": "İÎDN OMFTİ",
+        "correctAnswer": "Dinî Motif"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sözlü Edebiyat\"",
+        "scrambledWord": "ÖÜSZL DEAEBTYİ",
+        "correctAnswer": "Sözlü Edebiyat"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vesiletü'n-Necat\"",
+        "scrambledWord": "EİECÜNLNASTTE-V'",
+        "correctAnswer": "Vesiletü'n-Necat"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2.Edebiyatımızda Dinin İzleri - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Edebiyat, toplumun kültür ve inanç değerlerini yansıtan bir aynadır.",
+      "Tevhit Allah'ın birliğini, münacat ise Allah'a yapılan duayı anlatır.",
+      "Naat, Hz. Muhammed'e duyulan sevginin edebî bir ifadesidir.",
+      "Mevlit, Hz. Peygamber'in doğumunu anlatan geleneksel bir türdür.",
+      "Sözlü ve yazılı edebiyatımız dinî kavramlarla zenginleşmiştir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Münacat",
+        "definition": "Allah'a dua etmek amacıyla yazılan şiirlerdir."
+      },
+      {
+        "concept": "Mevlit",
+        "definition": "Hz. Muhammed'in doğumunu ve hayatını anlatan eserlerdir."
+      },
+      {
+        "concept": "Tevhit",
+        "definition": "Allah'ın varlığını ve birliğini konu alan eserlerdir."
+      },
+      {
+        "concept": "Naat",
+        "definition": "Hz. Peygamber'i övmek için yazılan şiirlerdir."
+      },
+      {
+        "concept": "Edebiyat",
+        "definition": "Duygu ve düşüncelerin sözlü veya yazılı ifade edilme sanatıdır."
+      },
+      {
+        "concept": "Dinî Motif",
+        "definition": "Edebî metinlerde yer alan inanç ve ibadetle ilgili kavramlardır."
+      },
+      {
+        "concept": "Sözlü Edebiyat",
+        "definition": "Atasözü, deyim ve destan gibi dilden dile aktarılan ürünlerdir."
+      },
+      {
+        "concept": "Vesiletü'n-Necat",
+        "definition": "Süleyman Çelebi tarafından yazılan meşhur mevlit eseridir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 2.Edebiyatımızda Dinin İzleri Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Edebiyatımızdaki dinî türlerin ve kaynakların sınıflandırılması.",
+    "categories": [
+      {
+        "name": "Edebî Türler",
+        "badge": "Tür",
+        "color": "emerald",
+        "items": [
+          "Tevhit",
+          "Naat",
+          "Mevlit"
+        ]
+      },
+      {
+        "name": "Önemli Eserler",
+        "badge": "Eser",
+        "color": "amber",
+        "items": [
+          "Mesnevi",
+          "Divan-ı Hikmet",
+          "Vesiletü'n-Necat"
+        ]
+      },
+      {
+        "name": "Sözlü Ürünler",
+        "badge": "Sözlü",
+        "color": "indigo",
+        "items": [
+          "Atasözü",
+          "Deyim",
+          "Destan"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Din edebiyatımızı derinden etkilemiştir.",
+    "scrambledSentence": "Din etkilemiştir. derinden edebiyatımızı",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Mevlit Hz. Muhammed'in doğumunu anlatır.",
+    "scrambledSentence": "Muhammed'in Hz. Mevlit anlatır. doğumunu",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Edebiyat kültürümüzü gelecek nesillere aktarır.",
+    "scrambledSentence": "aktarır. Edebiyat kültürümüzü gelecek nesillere",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Tevhit, Allah'ın varlığını ve birliğini anlatan eserlerdir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Münacat, sadece Hz. Peygamber'i övmek için yazılır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Edebiyat, bir toplumun değerlerini ifade etme aracıdır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi dinî edebiyatın önemli isimlerinden biridir?",
+    "options": [
+      "Yunus Emre",
+      "Arif Nihat Asya",
+      "Mehmet Akif Ersoy",
+      "Hepsi"
+    ],
+    "correctAnswer": "Hepsi",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Hz. Muhammed'in doğumunu anlatan eserlere ne denir?",
+    "options": [
+      "Mevlit",
+      "Naat",
+      "Tevhit",
+      "Münacat"
+    ],
+    "correctAnswer": "Mevlit",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Edebiyatımızda dinin izleri hangi türlerde görülür?",
+    "options": [
+      "Sadece yazılı",
+      "Hem yazılı hem sözlü",
+      "Sadece sözlü",
+      "Hiçbirinde"
+    ],
+    "correctAnswer": "Hem yazılı hem sözlü",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Allah'ın birliğini anlatan eserlere ___ denir.",
+    "options": [
+      "naat",
+      "mevlit",
+      "tevhit",
+      "münacat"
+    ],
+    "correctAnswer": "tevhit",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Hz. Peygamber'i öven şiirlere ___ adı verilir.",
+    "options": [
+      "tevhit",
+      "münacat",
+      "destan",
+      "naat"
+    ],
+    "correctAnswer": "naat",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Edebiyat, toplumun kültürünü aktaran ___ bir araçtır.",
+    "options": [
+      "temel",
+      "zayıf",
+      "gereksiz",
+      "yabancı"
+    ],
+    "correctAnswer": "temel",
     "isPublished": true
   }
 ]

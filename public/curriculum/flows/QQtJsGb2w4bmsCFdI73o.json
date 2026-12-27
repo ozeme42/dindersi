@@ -1,9 +1,543 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Kantin sırasında önünüze birisi geçtiğinde sesinizi yükseltmeden, kimseyi kırmadan hakkınızı nasıl koruyabilirsiniz?",
+    "thoughtStarter": "Öğrencilerin günlük hayatta karşılaştıkları haksızlıklar karşısındaki tepkilerini ve hayâ/edep bilincini sorgulamalarını sağlar.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Hayâ ve edep kavramlarının İslam ahlakındaki yerini ve önemini kavrayabileceksiniz.",
+      "Müslüman hayatında hayânın tezahürlerini ve mahremiyet bilincini açıklayabileceksiniz.",
+      "Sanal ortamda ve sosyal hayatta nezaket ve hayâ kurallarına uygun davranmayı yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Hayâ",
+        "definition": ""
+      },
+      {
+        "concept": "Edep",
+        "definition": ""
+      },
+      {
+        "concept": "İffet",
+        "definition": ""
+      },
+      {
+        "concept": "Mahremiyet",
+        "definition": ""
+      },
+      {
+        "concept": "İhsan",
+        "definition": ""
+      },
+      {
+        "concept": "Murakabe",
+        "definition": ""
+      },
+      {
+        "concept": "İsti'zân",
+        "definition": ""
+      },
+      {
+        "concept": "Setr-i Avret",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "QQtJsGb2w4bmsCFdI73o",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Sunum: Müslüman Hayâ ile Güzelleşir",
     "pdfUrl": "/uploads/pdfs/notebooklm/6-tdb-4-3-haya-ile-guzellesen-musluman.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Müslüman, her davranışında hayâ ve edep bilinciyle hareket ederek hayatını güzelleştirir.",
+    "scrambledSentence": "Müslüman, ederek güzelleştirir. her davranışında hayâ bilinciyle edep ve hareket hayatını",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3. Müslüman Hayâ ile Güzelleşir - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Hayâ ve Edep Kavramları"
+      },
+      {
+        "number": 2,
+        "title": "2. Hayânın Kapsamı ve Boyutları"
+      },
+      {
+        "number": 3,
+        "title": "3. Dijital Dünyada ve Günlük Hayatta Mahremiyet"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Hayâ ve Edep Kavramları",
+    "content": "<ul><li><mark>Hayâ</mark>, sözlükte utanma anlamına gelirken terim olarak kişinin Allah'a duyduğu sevgi ve saygıyla çirkin davranışlardan kaçınmasıdır.</li><li><mark>Edep</mark>, iyi ahlak ve güzel terbiye olup söz ve davranışlarda zarif ve güzel olanı tercih etmektir.</li><li>Peygamberimiz 'Her dinin bir ahlakı vardır; İslam'ın ahlakı da hayâdır.' buyurmuştur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-QQtJsGb2w4bmsCFdI73o-10-1",
+        "question": "Aşağıdakilerden hangisi sözlükte utanma, terim olarak ise kötülüklerden uzak durma erdemidir?",
+        "options": [
+          "Hayâ",
+          "Cömertlik",
+          "Cesaret",
+          "Adalet"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-QQtJsGb2w4bmsCFdI73o-10-2",
+        "question": "Peygamberimizin 'Her dinin bir ahlakı vardır; İslam’ın ahlakı da ...' hadisinde boş bırakılan yere ne gelmelidir?",
+        "options": [
+          "sabırdır",
+          "hayâdır",
+          "dürüstlüktür",
+          "cömertliktir"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-QQtJsGb2w4bmsCFdI73o-10-3",
+        "question": "Hangisi iyi ahlak, nezaket ve güzel terbiye anlamına gelen kavramdır?",
+        "options": [
+          "İsraf",
+          "Tembellik",
+          "Edep",
+          "Kibir"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Hayânın Kapsamı ve Boyutları",
+    "content": "<ul><li>Hayâ; Allah'a karşı, insanlara karşı ve kişinin kendi vicdanına karşı olmak üzere üç boyutta yaşanır.</li><li>Kuldan utanmak ahlaki kurallara uyarak yanlış davranışlardan kaçınmak, Allah'tan hayâ etmek ise O'nun her an bizi gördüğünü bilmektir.</li><li>Hayâ imanın bir şubesidir ve bulunduğu her şeyi güzelleştirir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "İslam ahlakının en önemli temellerinden biri olan [1] insanı kötülüklerden alıkoyan ahlaki bir duygudur.\nSöz ve davranışlarda zarif olanı seçmek ise [2] kavramıyla ifade edilir.\nMüslüman, dijital ortamlarda bile [3] kurallarına riayet ederek mahremiyete özen gösterir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Hayâ",
+        "hint": "Utanma duygusu ve kötülükten sakınma"
+      },
+      {
+        "id": "2",
+        "targetWord": "Edep",
+        "hint": "Nezaket ve güzel terbiye kuralları"
+      },
+      {
+        "id": "3",
+        "targetWord": "mahremiyet",
+        "hint": "Özel hayatın dokunulmazlığı ve gizliliği"
+      }
+    ],
+    "distractors": [
+      "İhlas",
+      "Takva"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Dijital Dünyada ve Günlük Hayatta Mahremiyet",
+    "content": "<ul><li>Gerçek hayattaki hayâ ve edep kuralları <mark>sanal ortamda</mark> ve sosyal medyada da geçerlidir.</li><li><mark>Mahremiyet</mark> bilinciyle insanları küçük düşüren paylaşımlardan ve kırıcı yorumlardan uzak durulmalıdır.</li><li><mark>İsti'zân</mark> yani izin isteme kuralı özel alanlara saygı göstermenin temelidir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-QQtJsGb2w4bmsCFdI73o-14-1",
+        "question": "Aşağıdakilerden hangisi hayânın boyutlarından biri değildir?",
+        "options": [
+          "Mal biriktirme tutkusu",
+          "Allah'a karşı hayâ",
+          "İnsanlara karşı hayâ",
+          "Kişinin kendi vicdanına karşı hayâ"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-QQtJsGb2w4bmsCFdI73o-14-2",
+        "question": "Bir özel alana veya eve girmeden önce izin isteme kuralına ne denir?",
+        "options": [
+          "Setr-i Avret",
+          "İsti'zân",
+          "Murakabe",
+          "İhsan"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-QQtJsGb2w4bmsCFdI73o-14-3",
+        "question": "Aşağıdakilerden hangisi sosyal medyada hayâ ve edep kurallarına uygun bir davranıştır?",
+        "options": [
+          "İnsanlarla alay etmek",
+          "Hakaret içeren yorumlar yapmak",
+          "İnsanların özel hayatını ifşa etmemek",
+          "Mahremiyeti ihlal etmek"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-QQtJsGb2w4bmsCFdI73o-14-4",
+        "question": "'Bir baba, çocuğuna ... daha güzel bir miras bırakmaz.' hadisini tamamlayan kavram hangisidir?",
+        "options": [
+          "maldan",
+          "silahlardan",
+          "şöhretten",
+          "edepten"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-QQtJsGb2w4bmsCFdI73o-14-5",
+        "question": "Hangisi dinen örtülmesi gereken beden kısımlarını gizleme ilkesinin adıdır?",
+        "options": [
+          "Setr-i Avret",
+          "İsti'zân",
+          "Murakabe",
+          "İhsan"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Hayâ",
+        "definition": "Kişinin utanma duygusuyla kötülüklerden uzak durmasıdır."
+      },
+      {
+        "term": "Edep",
+        "definition": "Nezaket, saygı ve güzel ahlak kurallarının bütünüdür."
+      },
+      {
+        "term": "İffet",
+        "definition": "Bedenini ve namusunu haramdan koruma erdemidir."
+      },
+      {
+        "term": "Mahremiyet",
+        "definition": "Bireyin özel hayatının korunan dokunulmaz alanıdır."
+      },
+      {
+        "term": "İhsan",
+        "definition": "Allah'ı görüyormuşçasına bir bilinci taşıyarak yaşamaktır."
+      },
+      {
+        "term": "Murakabe",
+        "definition": "İnsanın kendi iç dünyasını ve davranışlarını denetlemesidir."
+      },
+      {
+        "term": "İsti'zân",
+        "definition": "Bir özel alana girmeden önce izin isteme kuralıdır."
+      },
+      {
+        "term": "Setr-i Avret",
+        "definition": "Dinen örtülmesi gereken beden kısımlarını gizleme ilkesidir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hayâ\"",
+        "scrambledWord": "HÂYA",
+        "correctAnswer": "Hayâ"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Edep\"",
+        "scrambledWord": "DEPE",
+        "correctAnswer": "Edep"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İffet\"",
+        "scrambledWord": "FİTFE",
+        "correctAnswer": "İffet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mahremiyet\"",
+        "scrambledWord": "AMRMYEHİTE",
+        "correctAnswer": "Mahremiyet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İhsan\"",
+        "scrambledWord": "HSNİA",
+        "correctAnswer": "İhsan"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Murakabe\"",
+        "scrambledWord": "AMEAKRUB",
+        "correctAnswer": "Murakabe"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İsti'zân\"",
+        "scrambledWord": "ÂZ'İTSİN",
+        "correctAnswer": "İsti'zân"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Setr-i Avret\"",
+        "scrambledWord": "RSETİ- VTRAE",
+        "correctAnswer": "Setr-i Avret"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "3. Müslüman Hayâ ile Güzelleşir - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Hayâ, kişinin utanma duygusuyla kötülüklerden uzak durmasını sağlayan temel bir ahlaki erdemdir.",
+      "Hz. Muhammed 'Her dinin bir ahlakı vardır; İslam’ın ahlakı da hayâdır.' buyurmuştur.",
+      "Hayâ yalnızca insanlara karşı değil, Allah'a ve kişinin kendi vicdanına karşı da duyulur.",
+      "Gerçek hayattaki edep ve hayâ kuralları sanal ortamda ve sosyal medyada da geçerlidir.",
+      "Müslüman; mahremiyete saygı gösteren, kaba ve çirkin sözlerden kaçınan necip bir insandır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Hayâ",
+        "definition": "Kişinin utanma duygusuyla kötülüklerden uzak durmasıdır."
+      },
+      {
+        "concept": "Edep",
+        "definition": "Nezaket, saygı ve güzel ahlak kurallarının bütünüdür."
+      },
+      {
+        "concept": "İffet",
+        "definition": "Bedenini ve namusunu haramdan koruma erdemidir."
+      },
+      {
+        "concept": "Mahremiyet",
+        "definition": "Bireyin özel hayatının korunan dokunulmaz alanıdır."
+      },
+      {
+        "concept": "İhsan",
+        "definition": "Allah'ı görüyormuşçasına bir bilinci taşıyarak yaşamaktır."
+      },
+      {
+        "concept": "Murakabe",
+        "definition": "İnsanın kendi iç dünyasını ve davranışlarını denetlemesidir."
+      },
+      {
+        "concept": "İsti'zân",
+        "definition": "Bir özel alana girmeden önce izin isteme kuralıdır."
+      },
+      {
+        "concept": "Setr-i Avret",
+        "definition": "Dinen örtülmesi gereken beden kısımlarını gizleme ilkesidir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 3. Müslüman Hayâ ile Güzelleşir Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Hayâ ve edep kavramlarının hayatımızdaki yansımalarını gösteren alanlar:",
+    "categories": [
+      {
+        "name": "Kişisel Hayâ",
+        "badge": "Bireysel",
+        "color": "emerald",
+        "items": [
+          "Vicdan muhasebesi",
+          "Setr-i avret",
+          "Kötü düşüncelerden korunma"
+        ]
+      },
+      {
+        "name": "Sosyal Edep",
+        "badge": "Toplumsal",
+        "color": "amber",
+        "items": [
+          "İsti'zân kuralları",
+          "Nezaketli konuşma",
+          "Hakkı hakkaniyetle koruma"
+        ]
+      },
+      {
+        "name": "Dijital Ahlak",
+        "badge": "Sanal Ortam",
+        "color": "indigo",
+        "items": [
+          "Mahremiyete saygı",
+          "Hakaretten kaçınma",
+          "Özel hayatı ifşa etmeme"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Hayâ imandan bir şube olarak kabul edilmiştir.",
+    "scrambledSentence": "imandan edilmiştir. kabul olarak bir Hayâ şube",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Müslüman her ortamda edep kurallarına uymalıdır.",
+    "scrambledSentence": "her uymalıdır. edep kurallarına ortamda Müslüman",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Sosyal medyada mahremiyete saygı göstermek gerekir.",
+    "scrambledSentence": "göstermek mahremiyete saygı medyada Sosyal gerekir.",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Hayâ duygusu insanı kötülüklerden alıkoyan en önemli ahlaki değerlerden biridir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Sanal ortamlarda insanları küçük düşürmek ve alay etmek dinimizce caizdir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "İsti'zân kavramı bir yere girmeden önce izin istemek anlamına gelir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdaki hadislerden hangisi hayânın önemini doğrudan vurgular?",
+    "options": [
+      "Temizlik imanın yarısıdır.",
+      "Ameller niyetlere göredir.",
+      "Komşusu açken tok yatan bizden değildir.",
+      "Hayâ ancak hayır getirir."
+    ],
+    "correctAnswer": "Hayâ ancak hayır getirir.",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Aşağıdakilerden hangisi sosyal medyada dikkat edilmesi gereken hayâ kurallarından biridir?",
+    "options": [
+      "Mahremiyete ve özel hayata saygı göstermek",
+      "İnsanların kusurlarını paylaşmak",
+      "Kırıcı ve kaba yorumlar yapmak",
+      "Alay edici paylaşımlar yaymak"
+    ],
+    "correctAnswer": "Mahremiyete ve özel hayata saygı göstermek",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Allah'tan korkmak ve kuldan utanmak tabiriyle ilgili aşağıdakilerden hangisi söylenebilir?",
+    "options": [
+      "Yalnızca insanlardan korkmak anlamına gelir.",
+      "İslam ahlakının özünü ve sorumluluk bilincini özetler.",
+      "Ahlaki kuralları hiçe saymaktır.",
+      "Dünya arzularına peşkeş çekmektir."
+    ],
+    "correctAnswer": "İslam ahlakının özünü ve sorumluluk bilincini özetler.",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "İslam ahlakının özünün ___ olduğu Peygamberimiz tarafından bildirilmiştir.",
+    "options": [
+      "mal",
+      "şöhret",
+      "hayâ",
+      "makam"
+    ],
+    "correctAnswer": "hayâ",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Bir başkasının evine veya özel alanına girmeden önce ___ kuralına uyulmalıdır.",
+    "options": [
+      "israf",
+      "gıybet",
+      "nifak",
+      "isti'zân"
+    ],
+    "correctAnswer": "isti'zân",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Dinen örtülmesi gereken beden kısımlarını gizleme kuralına ___ denir.",
+    "options": [
+      "setr-i avret",
+      "murakabe",
+      "ihsan",
+      "tevekkül"
+    ],
+    "correctAnswer": "setr-i avret",
     "isPublished": true
   }
 ]

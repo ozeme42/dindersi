@@ -1,9 +1,543 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Bir arkadaşınızın zor bir gününde ona nasıl destek olursunuz ve bu durum aranızdaki bağı nasıl etkiler?",
+    "thoughtStarter": "Kardeşlik sadece iyi günde değil, zor günde de birbirine kenetlenmektir; hadi bunun sınırlarını konuşalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Din kardeşliğinin temelinin iman bağı olduğunu kavrayabileceksiniz.",
+      "İslam'ın kardeşlik hukukuna dair getirdiği sorumlulukları açıklayabileceksiniz.",
+      "Ensar ve Muhacir örneği üzerinden yardımlaşma ve dayanışmanın toplumdaki yerini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Din Kardeşliği",
+        "definition": ""
+      },
+      {
+        "concept": "İsâr",
+        "definition": ""
+      },
+      {
+        "concept": "İtidal",
+        "definition": ""
+      },
+      {
+        "concept": "Gıybet",
+        "definition": ""
+      },
+      {
+        "concept": "Haset",
+        "definition": ""
+      },
+      {
+        "concept": "Teavün",
+        "definition": ""
+      },
+      {
+        "concept": "Tecessüs",
+        "definition": ""
+      },
+      {
+        "concept": "Muâhât",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "YoMLmkPr70B0KAv2TJ4r",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Sunum: Kardeşlikte Ölçümüz",
     "pdfUrl": "/uploads/pdfs/notebooklm/6-tdb-3-2-kardeslikte-olcumuz.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "İslam dini, tüm müminleri iman bağıyla birbirine kenetlenmiş kardeşler olarak kabul eder.",
+    "scrambledSentence": "müminleri İslam iman kabul dini, kardeşler kenetlenmiş eder. olarak birbirine bağıyla tüm",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. Kardeşlikte Ölçümüz - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Kardeşliğin Temeli: İman Bağı"
+      },
+      {
+        "number": 2,
+        "title": "2. Tarihi Bir Örnek: Muâhât"
+      },
+      {
+        "number": 3,
+        "title": "3. Kardeşlik Hukukunun Sorumlulukları"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Kardeşliğin Temeli: İman Bağı",
+    "content": "<ul><li>İslam'da kardeşliğin temeli kan bağı değil, <mark>ortak iman</mark> bağıdır.</li><li>Müminler, birbirini sevmede ve merhamet etmede tek bir <mark>beden</mark> gibidir.</li><li>Kardeşlik, sevgi, saygı, adalet ve paylaşma gibi değerlerle yaşatılır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-YoMLmkPr70B0KAv2TJ4r-10-1",
+        "question": "İslam'da kardeşliğin temel ölçüsü nedir?",
+        "options": [
+          "Aynı kabileden olmak",
+          "Zenginlik",
+          "İman bağı",
+          "Aynı şehirde yaşamak"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-YoMLmkPr70B0KAv2TJ4r-10-2",
+        "question": "Mekke'den Medine'ye göç eden Müslümanlara ne ad verilir?",
+        "options": [
+          "Ensar",
+          "Münafık",
+          "Müşrik",
+          "Muhacir"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-YoMLmkPr70B0KAv2TJ4r-10-3",
+        "question": "Peygamberimizin kurduğu kardeşlik bağına ne denir?",
+        "options": [
+          "Muâhât",
+          "İsâr",
+          "Tecessüs",
+          "Gıybet"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Tarihi Bir Örnek: Muâhât",
+    "content": "<ul><li>Mekke'den göç edenlere <mark>Muhacir</mark>, onlara kucak açan Medinelilere <mark>Ensar</mark> denir.</li><li>Peygamberimiz, Muhacir ile Ensar arasında <mark>Muâhât</mark> (kardeşlik) kurmuştur.</li><li>Bu kardeşlik, düşman kabileleri bile barıştırıp huzurlu bir toplum oluşturmuştur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Müslümanlar arasındaki kardeşlik bağını güçlendirmek için [1] yayılmalıdır.\nKardeşler arasında güveni zedeleyen [2] gibi davranışlardan uzak durulmalıdır.\nİslam'da en üstün ahlak, kardeşini kendine tercih etmek olan [3] erdemidir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "selam",
+        "hint": "Peygamberimizin 'Aranızda ... yayın' dediği ifade."
+      },
+      {
+        "id": "2",
+        "targetWord": "gıybet",
+        "hint": "Kardeşinin arkasından hoşlanmayacağı şeyleri konuşmak."
+      },
+      {
+        "id": "3",
+        "targetWord": "isâr",
+        "hint": "Kendi ihtiyacı olsa bile kardeşini kendine tercih etme."
+      }
+    ],
+    "distractors": [
+      "haset",
+      "tecessüs"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Kardeşlik Hukukunun Sorumlulukları",
+    "content": "<ul><li>Müslüman, kardeşinin elinden ve dilinden <mark>selamette</mark> olduğu kişidir.</li><li>Gıybet, haset ve tecessüs gibi davranışlar kardeşlik bağını zayıflatır.</li><li>Selamlaşmak, güzel söz söylemek ve yardımlaşmak kardeşliği güçlendiren <mark>temel görevlerdir</mark>.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-YoMLmkPr70B0KAv2TJ4r-14-1",
+        "question": "Bir Müslüman'ın kardeşinin arkasından konuşmasına ne denir?",
+        "options": [
+          "İsâr",
+          "Teavün",
+          "Gıybet",
+          "İtidal"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-YoMLmkPr70B0KAv2TJ4r-14-2",
+        "question": "Başkalarının gizli hallerini araştırmaya ne denir?",
+        "options": [
+          "İsâr",
+          "İtidal",
+          "Muâhât",
+          "Tecessüs"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-YoMLmkPr70B0KAv2TJ4r-14-3",
+        "question": "Müslümanların yardımlaşmasına ne ad verilir?",
+        "options": [
+          "Teavün",
+          "Gıybet",
+          "Haset",
+          "Tecessüs"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-YoMLmkPr70B0KAv2TJ4r-14-4",
+        "question": "Başkasının nimetinin yok olmasını istemeye ne denir?",
+        "options": [
+          "İsâr",
+          "Haset",
+          "İtidal",
+          "Teavün"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-YoMLmkPr70B0KAv2TJ4r-14-5",
+        "question": "İlişkilerde aşırılıktan kaçınıp dengeli olmaya ne denir?",
+        "options": [
+          "Gıybet",
+          "Haset",
+          "İtidal",
+          "Tecessüs"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Din Kardeşliği",
+        "definition": "Aynı inancı paylaşan müminlerin iman ortaklığı üzerinden kurdukları manevi bağdır."
+      },
+      {
+        "term": "İsâr",
+        "definition": "Kendisi ihtiyaç içinde olsa bile din kardeşini kendine tercih etme fedakarlığıdır."
+      },
+      {
+        "term": "İtidal",
+        "definition": "Tüm insani ilişkilerde aşırılıktan uzak durup dengeyi muhafaza etmektir."
+      },
+      {
+        "term": "Gıybet",
+        "definition": "Bir din kardeşinin arkasından hoşlanmayacağı şeyleri konuşarak onu küçük düşürmektir."
+      },
+      {
+        "term": "Haset",
+        "definition": "Başkasındaki bir nimetin onun elinden çıkmasını ve yok olmasını istemektir."
+      },
+      {
+        "term": "Teavün",
+        "definition": "Müslümanların iyilik ve takva hususunda birbiriyle yardımlaşması ile dayanışmasıdır."
+      },
+      {
+        "term": "Tecessüs",
+        "definition": "İnsanların gizli hallerini, ayıp ve kusurlarını merak edip araştırmaktır."
+      },
+      {
+        "term": "Muâhât",
+        "definition": "Hz. Peygamber'in Muhacir ile Ensar arasında kurduğu tarihi kardeşlik bağıdır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Din Kardeşliği\"",
+        "scrambledWord": "İND İKŞİDELRAĞ",
+        "correctAnswer": "Din Kardeşliği"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İsâr\"",
+        "scrambledWord": "ÂRSİ",
+        "correctAnswer": "İsâr"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İtidal\"",
+        "scrambledWord": "İİLDAT",
+        "correctAnswer": "İtidal"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gıybet\"",
+        "scrambledWord": "IEBTYG",
+        "correctAnswer": "Gıybet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Haset\"",
+        "scrambledWord": "AHTSE",
+        "correctAnswer": "Haset"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Teavün\"",
+        "scrambledWord": "EVNATÜ",
+        "correctAnswer": "Teavün"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tecessüs\"",
+        "scrambledWord": "TCESSÜSE",
+        "correctAnswer": "Tecessüs"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Muâhât\"",
+        "scrambledWord": "UTÂMHÂ",
+        "correctAnswer": "Muâhât"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Kardeşlikte Ölçümüz - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "İslam'da kardeşliğin temeli iman bağıdır.",
+      "Müminler birbirine karşı bir beden gibidir.",
+      "Ensar ve Muhacir kardeşliği en güzel örnektir.",
+      "Kardeşlik hukukunu korumak için gıybet ve hasetten kaçınmalıyız.",
+      "Selamlaşmak ve yardımlaşmak kardeşliği güçlendirir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Din Kardeşliği",
+        "definition": "Aynı inancı paylaşan müminlerin iman ortaklığı üzerinden kurdukları manevi bağdır."
+      },
+      {
+        "concept": "İsâr",
+        "definition": "Kendisi ihtiyaç içinde olsa bile din kardeşini kendine tercih etme fedakarlığıdır."
+      },
+      {
+        "concept": "İtidal",
+        "definition": "Tüm insani ilişkilerde aşırılıktan uzak durup dengeyi muhafaza etmektir."
+      },
+      {
+        "concept": "Gıybet",
+        "definition": "Bir din kardeşinin arkasından hoşlanmayacağı şeyleri konuşarak onu küçük düşürmektir."
+      },
+      {
+        "concept": "Haset",
+        "definition": "Başkasındaki bir nimetin onun elinden çıkmasını ve yok olmasını istemektir."
+      },
+      {
+        "concept": "Teavün",
+        "definition": "Müslümanların iyilik ve takva hususunda birbiriyle yardımlaşması ile dayanışmasıdır."
+      },
+      {
+        "concept": "Tecessüs",
+        "definition": "İnsanların gizli hallerini, ayıp ve kusurlarını merak edip araştırmaktır."
+      },
+      {
+        "concept": "Muâhât",
+        "definition": "Hz. Peygamber'in Muhacir ile Ensar arasında kurduğu tarihi kardeşlik bağıdır."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 2. Kardeşlikte Ölçümüz Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Kardeşlik hukukunu korumak için dikkat etmemiz gereken temel davranışlar:",
+    "categories": [
+      {
+        "name": "Olumlu Davranışlar",
+        "badge": "İyi",
+        "color": "emerald",
+        "items": [
+          "Selamlaşma",
+          "Teavün",
+          "İsâr"
+        ]
+      },
+      {
+        "name": "Kaçınılması Gerekenler",
+        "badge": "Kötü",
+        "color": "amber",
+        "items": [
+          "Gıybet",
+          "Haset",
+          "Tecessüs"
+        ]
+      },
+      {
+        "name": "Denge İlkeleri",
+        "badge": "Ölçü",
+        "color": "indigo",
+        "items": [
+          "İtidal",
+          "Adalet",
+          "Saygı"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Müslümanlar birbirinin kardeşidir.",
+    "scrambledSentence": "birbirinin Müslümanlar kardeşidir.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "İman bağı kardeşliğin temelidir.",
+    "scrambledSentence": "temelidir. İman bağı kardeşliğin",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Selamı aranızda yayınız.",
+    "scrambledSentence": "aranızda yayınız. Selamı",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Müslümanların kardeşliğinde kan bağı esastır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "İsar, kardeşini kendine tercih etme fedakarlığıdır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Din kardeşine üç günden fazla küs kalmak helal değildir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi kardeşlik bağını zayıflatır?",
+    "options": [
+      "Yardımlaşma",
+      "Gıybet",
+      "Selamlaşma",
+      "Adalet"
+    ],
+    "correctAnswer": "Gıybet",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Muhacir ve Ensar arasındaki kardeşlik bağına ne denir?",
+    "options": [
+      "İtidal",
+      "Teavün",
+      "Muâhât",
+      "İsâr"
+    ],
+    "correctAnswer": "Muâhât",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Müslümanlar arasındaki yardımlaşmaya ne denir?",
+    "options": [
+      "Gıybet",
+      "Haset",
+      "Tecessüs",
+      "Teavün"
+    ],
+    "correctAnswer": "Teavün",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "İslam'da kardeşliğin temeli ___ bağıdır.",
+    "options": [
+      "iman",
+      "kan",
+      "soy",
+      "zenginlik"
+    ],
+    "correctAnswer": "iman",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Bir Müslüman'ın kardeşinin arkasından konuşması ___ olarak adlandırılır.",
+    "options": [
+      "isâr",
+      "gıybet",
+      "teavün",
+      "itidal"
+    ],
+    "correctAnswer": "gıybet",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Müslümanlar birbirlerine karşı ___ gibidir.",
+    "options": [
+      "yabancı",
+      "rakip",
+      "beden",
+      "düşman"
+    ],
+    "correctAnswer": "beden",
     "isPublished": true
   }
 ]

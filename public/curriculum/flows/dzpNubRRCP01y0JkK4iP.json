@@ -1,9 +1,543 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Geçmişte yaşamış büyük zorluklarla karşılaşan kahramanların hikayelerinden bugün kendi hayatımız için hangi dersleri çıkarabiliriz?",
+    "thoughtStarter": "Peygamberlerin başından geçen olayların sadece birer tarihî hikaye olmadığını, bugünümüze ışık tutan ibretler barındırdığını düşünelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Peygamber kıssalarında verilen temel mesajları kavrayabileceksiniz.",
+      "Kıssaların insanları tevhide ve güzel ahlaka yönlendiren yönünü açıklayabileceksiniz.",
+      "Geçmiş toplumların düştüğü hatalardan çıkarılacak dersleri yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Firavun",
+        "definition": ""
+      },
+      {
+        "concept": "Beytülmakdis",
+        "definition": ""
+      },
+      {
+        "concept": "Cudi",
+        "definition": ""
+      },
+      {
+        "concept": "Tevhit Daveti",
+        "definition": ""
+      },
+      {
+        "concept": "Hanif",
+        "definition": ""
+      },
+      {
+        "concept": "Kızıldeniz",
+        "definition": ""
+      },
+      {
+        "concept": "Mucize",
+        "definition": ""
+      },
+      {
+        "concept": "Peygamber Kıssaları",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "topicId": "dzpNubRRCP01y0JkK4iP",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Sunum: Peygamber Kıssalarında Verilen Mesajlar",
     "pdfUrl": "/uploads/pdfs/notebooklm/5-4-3-kissalarda-verilen-mesajlar.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Peygamber kıssaları, insanlara doğru yolu gösteren ibret dolu hayat hikayeleridir.",
+    "scrambledSentence": "yolu hikayeleridir. ibret hayat insanlara gösteren Peygamber kıssaları, dolu doğru",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3. Peygamber Kıssalarında Verilen Mesajlar - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Tevhit Daveti ve İlahi Mesajlar"
+      },
+      {
+        "number": 2,
+        "title": "2. Sabır, Cesaret ve Güzel Ahlak"
+      },
+      {
+        "number": 3,
+        "title": "3. Geçmiş Hatalardan Ders Çıkarmak"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Tevhit Daveti ve İlahi Mesajlar",
+    "content": "<ul><li>Peygamber kıssalarının temel amacı insanları <mark>tevhit daveti</mark> etrafında birleştirmektir.</li><li>Yüce Allah, peygamberlerini desteklemek için çeşitli <mark>mucize</mark> örnekleri göndermiştir.</li><li>İyilik ve kötülüğün ne olduğu anlatılarak insanlar doğru yola teşvik edilir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-dzpNubRRCP01y0JkK4iP-10-1",
+        "question": "Peygamber kıssalarının temel amacı aşağıdakilerden hangisidir?",
+        "options": [
+          "Tarihi olayları kaydetmek",
+          "Coğrafi bilgi vermek",
+          "Sadece masal anlatmak",
+          "İnsanları tevhide davet etmek"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-dzpNubRRCP01y0JkK4iP-10-2",
+        "question": "Hz. Musa ve inananların kurtulması için yarılan deniz hangisidir?",
+        "options": [
+          "Kızıldeniz",
+          "Akdeniz",
+          "Nil Nehri",
+          "Seçenek 4"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-dzpNubRRCP01y0JkK4iP-10-3",
+        "question": "Büyük tufandan sonra Hz. Nuh'un gemisinin oturduğu dağ aşağıdakilerden hangisidir?",
+        "options": [
+          "Ağrı Dağı",
+          "Cudi Dağı",
+          "Toros Dağları",
+          "Nur Dağı"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Sabır, Cesaret ve Güzel Ahlak",
+    "content": "<ul><li>Kıssalar zorluklar karşısında <mark>sabırlı</mark> ve metanetli olmamız gerektiğini öğretir.</li><li>Peygamberler gibi cesaretle inancımız uğruna mücadele edebiliriz.</li><li>Doğruluk, dürüstlük ve güzel ahlak sahibi olmanın kıymeti bu hikayelerde vurgulanır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Peygamber kıssaları insanları her zaman [1] inancına ve doğru yola çağırır.\nZorluklar karşısında peygamberlerin gösterdiği [2] bizlere her zaman örnek olmalıdır.\nGeçmiş toplumların düştüğü hatalardan ders çıkararak [3] bilincimizi tazelemeliyiz.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "tevhit",
+        "hint": "Allah'ın birliği inancı"
+      },
+      {
+        "id": "2",
+        "targetWord": "sabır",
+        "hint": "Zorluklara dayanma gücü"
+      },
+      {
+        "id": "3",
+        "targetWord": "ibret",
+        "hint": "Alınması gereken ders"
+      }
+    ],
+    "distractors": [
+      "korku",
+      "isyan"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Geçmiş Hatalardan Ders Çıkarmak",
+    "content": "<ul><li>Geçmişte yaşamış toplumların düştüğü hatalar hatırlatılır ve bu hataların tekrar edilmemesi istenir.</li><li>Müslümanlar, peygamberlerin de sıkıntılar çektiklerini anlayarak onları örnek alırlar.</li><li>Tövbe etmenin ve hatalardan ders çıkararak doğru yola dönmenin önemine dikkat çekilir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-dzpNubRRCP01y0JkK4iP-14-1",
+        "question": "Aşağıdakilerden hangisi peygamber kıssalarından çıkarılacak derslerden biri olamaz?",
+        "options": [
+          "Sabırlı olmak",
+          "Adaletli davranmak",
+          "Güzel ahlaklı olmak",
+          "Bencillik yapmak"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-dzpNubRRCP01y0JkK4iP-14-2",
+        "question": "Hz. İbrahim’in temsil ettiği, Allah’ı birleyen hak inancın adı nedir?",
+        "options": [
+          "Hanif",
+          "Zalim",
+          "Tufan",
+          "Mabet"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-dzpNubRRCP01y0JkK4iP-14-3",
+        "question": "Hz. İsa ve Hz. Zekeriyya döneminde ibadet edilen kutsal mabet hangisidir?",
+        "options": [
+          "Kâbe",
+          "Beytülmakdis",
+          "Cudi",
+          "Mescid-i Nebevi"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-dzpNubRRCP01y0JkK4iP-14-4",
+        "question": "Allah’ın peygamberlerini desteklemek için yarattığı olağanüstü olaylara ne denir?",
+        "options": [
+          "Tevhit",
+          "Kıssa",
+          "Mucize",
+          "Zulüm"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-dzpNubRRCP01y0JkK4iP-14-5",
+        "question": "Hz. Musa döneminde Mısır’ı yöneten ve ilahlık taslayan zalim kral kimdir?",
+        "options": [
+          "Nemrut",
+          "Ebrehe",
+          "Câlût",
+          "Firavun"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Firavun",
+        "definition": "Hz. Musa döneminde Mısır’ı yöneten ve ilahlık taslayan zalim kral."
+      },
+      {
+        "term": "Beytülmakdis",
+        "definition": "Hz. İsa ve Hz. Zekeriyya döneminde ibadet edilen kutsal mabet."
+      },
+      {
+        "term": "Cudi",
+        "definition": "Büyük tufandan sonra Hz. Nuh’un gemisinin oturduğu dağ."
+      },
+      {
+        "term": "Tevhit Daveti",
+        "definition": "Peygamberlerin insanları Allah'ın birliğine ve doğru yola çağırması."
+      },
+      {
+        "term": "Hanif",
+        "definition": "Hz. İbrahim’in temsil ettiği, Allah’ı birleyen hak inanç."
+      },
+      {
+        "term": "Kızıldeniz",
+        "definition": "Hz. Musa ve inananların kurtulması için Allah’ın izniyle yarılan deniz."
+      },
+      {
+        "term": "Mucize",
+        "definition": "Allah’ın peygamberleri desteklemek için yarattığı olağanüstü olaylar."
+      },
+      {
+        "term": "Peygamber Kıssaları",
+        "definition": "İnsanlara öğüt vermek amacıyla anlatılan peygamberlerin ibretlik hayat hikâyeleri."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Firavun\"",
+        "scrambledWord": "NUFİVAR",
+        "correctAnswer": "Firavun"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Beytülmakdis\"",
+        "scrambledWord": "BLİÜAMTDYSKE",
+        "correctAnswer": "Beytülmakdis"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cudi\"",
+        "scrambledWord": "UİCD",
+        "correctAnswer": "Cudi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevhit Daveti\"",
+        "scrambledWord": "İHVETT AİTVED",
+        "correctAnswer": "Tevhit Daveti"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hanif\"",
+        "scrambledWord": "NAHFİ",
+        "correctAnswer": "Hanif"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kızıldeniz\"",
+        "scrambledWord": "İLENDIKZZI",
+        "correctAnswer": "Kızıldeniz"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mucize\"",
+        "scrambledWord": "ZEİMUC",
+        "correctAnswer": "Mucize"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Peygamber Kıssaları\"",
+        "scrambledWord": "RPEMGYABE SIKSALARI",
+        "correctAnswer": "Peygamber Kıssaları"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "3. Peygamber Kıssalarında Verilen Mesajlar - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Peygamber kıssaları Allah'ın birliğine inanmanın önemini vurgular.",
+      "Kıssalar zorluklar karşısında sabırlı olmayı öğretir.",
+      "İnsanlara karşı her zaman adaletli ve merhametli olunmalıdır.",
+      "Doğruluk, dürüstlük ve güzel ahlak kıssaların temel mesajlarındandır.",
+      "Geçmiş toplumların hatalarından ders çıkarılmalıdır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Firavun",
+        "definition": "Hz. Musa döneminde Mısır’ı yöneten ve ilahlık taslayan zalim kral."
+      },
+      {
+        "concept": "Beytülmakdis",
+        "definition": "Hz. İsa ve Hz. Zekeriyya döneminde ibadet edilen kutsal mabet."
+      },
+      {
+        "concept": "Cudi",
+        "definition": "Büyük tufandan sonra Hz. Nuh’un gemisinin oturduğu dağ."
+      },
+      {
+        "concept": "Tevhit Daveti",
+        "definition": "Peygamberlerin insanları Allah'ın birliğine ve doğru yola çağırması."
+      },
+      {
+        "concept": "Hanif",
+        "definition": "Hz. İbrahim’in temsil ettiği, Allah’ı birleyen hak inanç."
+      },
+      {
+        "concept": "Kızıldeniz",
+        "definition": "Hz. Musa ve inananların kurtulması için Allah’ın izniyle yarılan deniz."
+      },
+      {
+        "concept": "Mucize",
+        "definition": "Allah’ın peygamberleri desteklemek için yarattığı olağanüstü olaylar."
+      },
+      {
+        "concept": "Peygamber Kıssaları",
+        "definition": "İnsanlara öğüt vermek amacıyla anlatılan peygamberlerin ibretlik hayat hikâyeleri."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 3. Peygamber Kıssalarında Verilen Mesajlar Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Peygamber kıssalarında geçen temel kavramlar ve öğütler:",
+    "categories": [
+      {
+        "name": "Kavramlar",
+        "badge": "Terimler",
+        "color": "emerald",
+        "items": [
+          "Firavun",
+          "Beytülmakdis",
+          "Cudi"
+        ]
+      },
+      {
+        "name": "İnanç Esasları",
+        "badge": "Temel",
+        "color": "amber",
+        "items": [
+          "Tevhit Daveti",
+          "Hanif",
+          "Mucize"
+        ]
+      },
+      {
+        "name": "Ahlaki Değerler",
+        "badge": "Öğüt",
+        "color": "indigo",
+        "items": [
+          "Sabır",
+          "Adalet",
+          "Merhamet"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Peygamberler insanları tevhit inancına davet etmiştir.",
+    "scrambledSentence": "inancına Peygamberler insanları tevhit etmiştir. davet",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Kıssalar bize sabırlı olmayı öğretir.",
+    "scrambledSentence": "öğretir. Kıssalar bize sabırlı olmayı",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Geçmişlerin hatalarından ibret almalıyız.",
+    "scrambledSentence": "hatalarından almalıyız. Geçmişlerin ibret",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Peygamber kıssaları insanlara öğüt vermek amacıyla anlatılır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Peygamber kıssalarında sadece geçmişteki savaşlar anlatılır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Kıssalar zorluklar karşısında sabırlı olmamız gerektiğini öğretir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi peygamber kıssalarının ortak özelliklerinden biridir?",
+    "options": [
+      "Sadece eğlence amaçlı olması",
+      "Tarihi tarihler vermesi",
+      "İnsanları iyiliğe teşvik etmesi",
+      "Coğrafi keşifleri anlatması"
+    ],
+    "correctAnswer": "İnsanları iyiliğe teşvik etmesi",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Hz. İbrahim'in temsil ettiği hak inanç hangisidir?",
+    "options": [
+      "Firavun",
+      "Tufan",
+      "Mucize",
+      "Hanif"
+    ],
+    "correctAnswer": "Hanif",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Peygamber kıssalarında geçmiş toplumların hangi yönü vurgulanır?",
+    "options": [
+      "Düştükleri hatalar ve sonuçları",
+      "Zenginlikleri",
+      "Teknolojik başarıları",
+      "Sanat eserleri"
+    ],
+    "correctAnswer": "Düştükleri hatalar ve sonuçları",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Peygamber kıssaları insanları her zaman ___ davet eder.",
+    "options": [
+      "isyana",
+      "tevhide",
+      "zulme",
+      "yalana"
+    ],
+    "correctAnswer": "tevhide",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Zorluklar karşısında ___ ile hareket etmek gerekir.",
+    "options": [
+      "öfke",
+      "korku",
+      "sabır",
+      "acele"
+    ],
+    "correctAnswer": "sabır",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Geçmiş milletlerin hatalarından ___ çıkarmalıyız.",
+    "options": [
+      "zarar",
+      "gurur",
+      "eğlence",
+      "ibret"
+    ],
+    "correctAnswer": "ibret",
     "isPublished": true
   }
 ]

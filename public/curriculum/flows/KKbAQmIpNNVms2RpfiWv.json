@@ -1,9 +1,83 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Yeme içmeden harcamalarımıza, ilişkilerimizden mahremiyetimize kadar hayatımızın her alanında ölçülü olmak neden bu kadar önemlidir?",
+    "thoughtStarter": "Günlük hayatımızda aşırılığa kaçtığımız durumları ve bunların sonuçlarını birlikte düşünelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Mahremiyet ve özel hayatın gizliliği ile ilgili dinî ölçüleri kavrar.",
+      "Din kardeşliğinin sorumluluklarını ve önemini fark eder.",
+      "Sahip olunan imkânların bilinçli ve sorumlu bir şekilde kullanılması gerektiğini (tasarruf) öğrenir.",
+      "Yüce Allah’ın Hafiz, Vedud ve Kerim isimlerinin anlamlarını ve hayatımıza yansımalarını kavrar."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "İtidal",
+        "definition": ""
+      },
+      {
+        "concept": "Mahremiyet",
+        "definition": ""
+      },
+      {
+        "concept": "Setr-i Avret",
+        "definition": ""
+      },
+      {
+        "concept": "İstizân",
+        "definition": ""
+      },
+      {
+        "concept": "Hayâ",
+        "definition": ""
+      },
+      {
+        "concept": "Tecessüs",
+        "definition": ""
+      },
+      {
+        "concept": "Gadd-ı Basar",
+        "definition": ""
+      },
+      {
+        "concept": "İffet",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Ünite Sunumu: 3.ÜNİTE - İSLAM ÖLÇÜLÜ OLMAMIZI İSTER",
     "pdfUrl": "/uploads/pdfs/notebooklm/6-tdb-unite-3.pdf",
     "provider": "direct",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "İslam dini, inançtan ibadete ve günlük yaşama kadar her konuda ölçülü ve dengeli bir hayatı hedefler.",
+    "scrambledSentence": "dini, inançtan yaşama her konuda dengeli ibadete ölçülü günlük İslam ve bir hayatı hedefler. kadar ve",
     "isPublished": true
   },
   {
@@ -13,19 +87,19 @@
     "items": [
       {
         "number": 1,
-        "title": "Mahremiyette Ölçümüz"
+        "title": "1. Mahremiyette Ölçümüz"
       },
       {
         "number": 2,
-        "title": "Kardeşlikte Ölçümüz"
+        "title": "2. Kardeşlikte Ölçümüz"
       },
       {
         "number": 3,
-        "title": "Tasarrufta Ölçümüz"
+        "title": "3. Tasarrufta Ölçümüz"
       },
       {
         "number": 4,
-        "title": "Allah’ın Güzel İsimleri: Hafiz, Vedud, Kerim"
+        "title": "4. Allah’ın Güzel İsimleri: Hafiz, Vedud, Kerim"
       }
     ],
     "isPublished": true
@@ -33,25 +107,447 @@
   {
     "type": "content",
     "title": "1. Mahremiyette Ölçümüz",
-    "content": "<ul><li>Mahremiyet kavramının sizeçağrıştırdığı kelime veya kavramları bir dakika içinde aşağıdaki 2.</li><li>Yazdığınız her kelime veya kavramı mahremiyet kavramıyla birlikte kullanarak anlamlı birer Dinimiz bize bir hayat düzeni sunar.</li><li>Bu düzenin temelinde insanın dünyadaki görev ve sorumluluklarının bilincinde olarak dengeli bir hayat sürmesi vardır.</li><li>İslam’da bu denge, itidal kavramıyla karşılanır.</li><li>İtidal; insanın duygu, düşünce, inanç, ibadet, ahlak ve davranışlarındaki dengeyi ifade eder.1 Dengeli bir hayat sürdürebilmemiz için Kur’an-ı Kerim’i rehber edinmemiz ve Peygamber Efendimiz’in yaşantısınıörnek almamız gerekir.</li></ul>",
+    "content": "<ul><li>İslam'da hayatın her alanında dengeli olmayı ifade eden <mark>itidal</mark> kavramı esastır.</li><li>Kişinin özel hayatının gizliliğini korumak <mark>mahremiyet</mark> kavramıyla ifade edilir.</li><li>Başkalarının özel hayatını araştırmak yasaklanmış olup <mark>tecessüs</mark> olarak adlandırılır.</li></ul>",
     "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-u-KKbAQmIpNNVms2RpfiWv-10-1",
+        "question": "Aşırılıktan uzak, dengeli ve ölçülü hayat sürmeyi ifade eden kavram hangisidir?",
+        "options": [
+          "İtidal",
+          "Tecessüs",
+          "İstizân",
+          "Gadd-ı Basar"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-u-KKbAQmIpNNVms2RpfiWv-10-2",
+        "question": "Bir kimsenin evine girmeden önce izin istemesine ne ad verilir?",
+        "options": [
+          "Setr-i Avret",
+          "İstizân",
+          "Hayâ",
+          "İffet"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-u-KKbAQmIpNNVms2RpfiWv-10-3",
+        "question": "İnsanların gizli hallerini ve kusurlarını araştırmak anlamına gelen yasak davranış hangisidir?",
+        "options": [
+          "İtidal",
+          "Tasarruf",
+          "Tecessüs",
+          "Vedud"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
   },
   {
     "type": "content",
     "title": "2. Kardeşlikte Ölçümüz",
-    "content": "<ul><li>Ancak kardeşlik, sadece aile içindeki kan bağını ifade etmez.</li><li>Aralarında güçlü bir bağ ve ortaklık bulunan kişiler de kardeş olarak adlandırılır.26 Din kardeşliği bu bağlardan biridir.</li><li>Allah’a (cc) inanan, Kur’an-ı Kerim’i rehber kabul eden ve Peygamberimizin yolunu takip eden Müslümanlar din kardeşi kabul edilir.</li><li>Yüce Allah, “Müminler ancak kardeştirler...”27 buyurarak bu yakınlığı açıkça bildirmiştir.</li><li>Din kardeşliği, Müslümanların birbirine güven duymasını sağlar.</li></ul>",
+    "content": "<ul><li>Din kardeşliğinin temel ölçüsü <mark>iman bağı</mark> ve samimiyettir.</li><li>Müslüman, kardeşine zarar vermez ve onun <mark>ırzı, malı ve kanı</mark> saygındır.</li><li>Kardeşlik ilişkisi sevgi, saygı, adalet ve <mark>paylaşma</mark> değerleriyle yaşatılır.</li></ul>",
     "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "İslam dininde hayatın her alanında dengeli ve ölçülü olmak [1] kavramı ile ifade edilir.\nKişinin özel hayatının gizliliğine ve dokunulmazlığına [2] denir.\nKâinattaki her şeyi koruyup gözeten Yüce Allah'ın güzel ismi ise [3] olarak bilinir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "itidal",
+        "hint": "Denge ve ölçü kelimesi"
+      },
+      {
+        "id": "2",
+        "targetWord": "mahremiyet",
+        "hint": "Özel hayatın gizliliği"
+      },
+      {
+        "id": "3",
+        "targetWord": "Hafiz",
+        "hint": "Koruyup gözeten esma"
+      }
+    ],
+    "distractors": [
+      "tasarruf",
+      "tecessüs"
+    ]
   },
   {
     "type": "content",
     "title": "3. Tasarrufta Ölçümüz",
-    "content": "<ul><li>2.Cevaplarınızdan hareketle tasarrufunönemiyle ilgili verilen cümleyi uygunşekilde tamamlayınız.</li><li>Yüce Allah, Kur’an-ı Kerim’de “Allah’a ve Resulü’ne iman edin.</li><li>Siziüzerinde tasarrufa yetkili kıldığışeylerden harcayın...”49 buyurarak insana verilen imkânların O’nun rızasına uygunşekilde kullanılmasını emreder.</li><li>Bu ayet sahip olduğumuz imkânları bilinçli, ölçülü ve sorumluluk bilinciyle kullanmamızın yani tasarrufun dinî bir görev olduğunu gösterir.</li><li>Rabbimiz, dünyaya geldiğimiz andan itibaren bize pekçok imkân sunar.</li></ul>",
+    "content": "<ul><li>Sahip olduğumuz imkânları bilinçli ve ölçülü kullanmak <mark>tasarruf</mark> olarak tanımlanır.</li><li>Dünyadaki bütün imkânlar ve nimetler bize Yüce Allah'ın birer <mark>emanetidir</mark>.</li><li>İnsan, yeryüzünü imar etmekle ve <mark>çevreyi korumakla</mark> sorumludur.</li></ul>",
     "isPublished": true
   },
   {
     "type": "content",
-    "title": "4. Allah’ın Güzel İsimleri: Hafiz, Vedud, Kerim",
-    "content": "<ul><li>Her cümle için günlük hayatınızdan birerörnek yazınız.</li><li>Hafiz, Rabbimizin güzel isimlerinden biridir.</li><li>Korumak, görüp gözetmek anlamlarına gelen hıfz kelimesinden türemiştir.</li><li>Hafiz; yaratmış olduğu bütün varlıkları rızıklandıran, koruyan, görüp gözeten ve herşeyi ayrıntısıyla bilen demektir.64 Allah (cc), kâinattaki en küçük zerreden en büyük yıldıza kadar herşeyi gözetimi altında tutar.</li><li>Hiçbir varlık O’nun bilgisi ve koruması dışında kalamaz.</li></ul>",
+    "title": "4. Allah’ın Güzel İsimleri",
+    "content": "<ul><li>Her şeyi koruyan ve gözeten Yüce Allah'ın ismi <mark>Hafiz</mark>'dir.</li><li>Kullarını çok seven ve onlara merhamet eden Allah'ın ismi <mark>Vedud</mark>'dur.</li><li>Sonsuz cömertlik sahibi olan ve bol ikramda bulunan Allah'ın ismi <mark>Kerim</mark>'dir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-u-KKbAQmIpNNVms2RpfiWv-14-1",
+        "question": "Aşağıdakilerden hangisi İslam'ın tavsiye ettiği dengeli ve ölçülü yaşam biçimidir?",
+        "options": [
+          "İtidal",
+          "Tecessüs",
+          "İsraf",
+          "Cimrilik"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-u-KKbAQmIpNNVms2RpfiWv-14-2",
+        "question": "Dinen örtülmesi emredilen bölgelerin gizlenmesine ne denir?",
+        "options": [
+          "İstizân",
+          "Setr-i Avret",
+          "Gadd-ı Basar",
+          "Hayâ"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-u-KKbAQmIpNNVms2RpfiWv-14-3",
+        "question": "Din kardeşliğinin temel bağı aşağıdakilerden hangisidir?",
+        "options": [
+          "Akrabalık",
+          "Komşuluk",
+          "İman bağı",
+          "Hemşerilik"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-u-KKbAQmIpNNVms2RpfiWv-14-4",
+        "question": "Sahip olduğumuz imkânları yerli yerinde ve ölçülü kullanmaya ne ad verilir?",
+        "options": [
+          "Tecessüs",
+          "İsraf",
+          "Gadd-ı Basar",
+          "Tasarruf"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-u-KKbAQmIpNNVms2RpfiWv-14-5",
+        "question": "Sonsuz cömertlik sahibi olan ve kullarına bol bol nimetler veren Allah'ın ismi hangisidir?",
+        "options": [
+          "Kerim",
+          "Hafiz",
+          "Vedud",
+          "Cebbar"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 3.ÜNİTE - İSLAM ÖLÇÜLÜ OLMAMIZI İSTER – Kavram Kartları",
+    "cards": [
+      {
+        "term": "İtidal",
+        "definition": "İnsanın duygu, düşünce ve davranışlarında aşırılıktan uzak, dengeli ve ölçülü bir hayat sürmesidir."
+      },
+      {
+        "term": "Mahremiyet",
+        "definition": "Kişinin kendine ve ailesine ait özel hayat alanının gizliliği ve dokunulmazlığıdır."
+      },
+      {
+        "term": "Setr-i Avret",
+        "definition": "Dinen örtülmesi emredilen vücut bölgelerinin başkalarının bakışlarından usulüne uygun şekilde gizlenmesidir."
+      },
+      {
+        "term": "İstizân",
+        "definition": "Bir kimsenin evine veya özel mülküne girmeden önce haber vermek ve izin istemektir."
+      },
+      {
+        "term": "Hayâ",
+        "definition": "İnsanın çirkin ve ayıp davranışlardan kaçınmasını, Yüce Allah'tan ve insanlardan utanmasını sağlayan ahlaki duygudur."
+      },
+      {
+        "term": "Tecessüs",
+        "definition": "İnsanların gizli hallerini, kusurlarını ve özel hayatlarını merak edip araştırmak olup dinimizce yasaklanmıştır."
+      },
+      {
+        "term": "Gadd-ı Basar",
+        "definition": "Harama ve bakılması yasaklanan mahrem yerlere karşı gözü çevirmek ve bakışları sakınmaktır."
+      },
+      {
+        "term": "İffet",
+        "definition": "Bedenî ve ruhi arzuları dinin sınırları içinde tutarak haramdan ve aşırılıktan korunma erdemidir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İtidal\"",
+        "scrambledWord": "İTİALD",
+        "correctAnswer": "İtidal"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mahremiyet\"",
+        "scrambledWord": "İYRMHMATEE",
+        "correctAnswer": "Mahremiyet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Setr-i Avret\"",
+        "scrambledWord": "TRS-İE AVRTE",
+        "correctAnswer": "Setr-i Avret"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İstizân\"",
+        "scrambledWord": "TİİNZSÂ",
+        "correctAnswer": "İstizân"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hayâ\"",
+        "scrambledWord": "YÂHA",
+        "correctAnswer": "Hayâ"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tecessüs\"",
+        "scrambledWord": "ETSCSSEÜ",
+        "correctAnswer": "Tecessüs"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gadd-ı Basar\"",
+        "scrambledWord": "DIG-AD BSARA",
+        "correctAnswer": "Gadd-ı Basar"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İffet\"",
+        "scrambledWord": "İFFTE",
+        "correctAnswer": "İffet"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "3.ÜNİTE - İSLAM ÖLÇÜLÜ OLMAMIZI İSTER - Ünite Özeti & Anahtar Kavramlar",
+    "notes": [
+      "İslam dini inançta, ibadette ve ahlakta aşırılıktan uzak, itidalli bir yaşamı savunur.",
+      "Mahremiyet, bireyin özel hayatının gizliliğini ve dokunulmazlığını ifade eder.",
+      "Din kardeşliği iman bağına dayanır ve Müslümanlar birbirlerinin haklarına saygı duymak zorundadır.",
+      "Allah'ın bize verdiği nimetleri bilinçli kullanmak ve korumak dinî bir sorumluluktur.",
+      "Hafiz, Vedud ve Kerim isimleri Yüce Allah'ın kullarına olan sevgisini, korumasını ve cömertliğini gösterir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "İtidal",
+        "definition": "İnsanın duygu, düşünce ve davranışlarında aşırılıktan uzak, dengeli ve ölçülü bir hayat sürmesidir."
+      },
+      {
+        "concept": "Mahremiyet",
+        "definition": "Kişinin kendine ve ailesine ait özel hayat alanının gizliliği ve dokunulmazlığıdır."
+      },
+      {
+        "concept": "Setr-i Avret",
+        "definition": "Dinen örtülmesi emredilen vücut bölgelerinin başkalarının bakışlarından usulüne uygun şekilde gizlenmesidir."
+      },
+      {
+        "concept": "İstizân",
+        "definition": "Bir kimsenin evine veya özel mülküne girmeden önce haber vermek ve izin istemektir."
+      },
+      {
+        "concept": "Hayâ",
+        "definition": "İnsanın çirkin ve ayıp davranışlardan kaçınmasını, Yüce Allah'tan ve insanlardan utanmasını sağlayan ahlaki duygudur."
+      },
+      {
+        "concept": "Tecessüs",
+        "definition": "İnsanların gizli hallerini, kusurlarını ve özel hayatlarını merak edip araştırmak olup dinimizce yasaklanmıştır."
+      },
+      {
+        "concept": "Gadd-ı Basar",
+        "definition": "Harama ve bakılması yasaklanan mahrem yerlere karşı gözü çevirmek ve bakışları sakınmaktır."
+      },
+      {
+        "concept": "İffet",
+        "definition": "Bedenî ve ruhi arzuları dinin sınırları içinde tutarak haramdan ve aşırılıktan korunma erdemidir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 3. ÜNİTE - İSLAM ÖLÇÜLÜ OLMAMIZI İSTER Anlam Haritası",
+    "tableTitle": "Ünitenin Ana Temaları ve Değerleri",
+    "description": "Ünite konularını özetleyen temel kavramlar ve alanlar:",
+    "categories": [
+      {
+        "name": "Kişisel Sınırlar",
+        "badge": "Mahremiyet",
+        "color": "emerald",
+        "items": [
+          "İtidal",
+          "Setr-i Avret",
+          "İstizân"
+        ]
+      },
+      {
+        "name": "Toplumsal İlişkiler",
+        "badge": "Kardeşlik",
+        "color": "amber",
+        "items": [
+          "İman Bağı",
+          "Güven",
+          "Sorumluluk"
+        ]
+      },
+      {
+        "name": "İlahi İsimler",
+        "badge": "Esma-i Hüsna",
+        "color": "indigo",
+        "items": [
+          "Hafiz",
+          "Vedud",
+          "Kerim"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "İslam dini her konuda ölçülü olmayı emreder.",
+    "scrambledSentence": "emreder. konuda ölçülü her olmayı İslam dini",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Müslüman din kardeşine asla zarar vermez.",
+    "scrambledSentence": "zarar Müslüman din vermez. asla kardeşine",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Sahip olduğumuz tüm nimetler Allah'ın emanetidir.",
+    "scrambledSentence": "Sahip nimetler tüm Allah'ın emanetidir. olduğumuz",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "İtidal, duygu ve davranışlarda aşırılıktan uzak dengeli bir hayat sürmektir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Tecessüs etmek İslam dininde yasaklanan güzel ahlaki özelliklerden biridir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Kerim ismi Yüce Allah'ın sonsuz cömertlik sahibi olduğunu ifade eder.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi mahremiyeti korumak için alınan tedbirlerden biri değildir?",
+    "options": [
+      "İstizân etmek",
+      "Setr-i avrete dikkat etmek",
+      "Gadd-ı basar uygulamak",
+      "Tecessüs etmek"
+    ],
+    "correctAnswer": "Tecessüs etmek",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Aşağıdaki kavramlardan hangisi 'korumak, görüp gözetmek' anlamlarına gelen Yüce Allah'ın ismidir?",
+    "options": [
+      "Hafiz",
+      "Vedud",
+      "Kerim",
+      "Rahman"
+    ],
+    "correctAnswer": "Hafiz",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Din kardeşliği ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Müslüman din kardeşine hainlik yapmaz.",
+      "Din kardeşliği sadece kan bağına dayanır.",
+      "Müslümanlar birbirlerinin kardeşidir.",
+      "Kardeşlik sevgi ve güven temellidir."
+    ],
+    "correctAnswer": "Din kardeşliği sadece kan bağına dayanır.",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "İnsanın duygu ve davranışlarında dengeli olmasına ___ denir.",
+    "options": [
+      "israf",
+      "tecessüs",
+      "itidal",
+      "tasarruf"
+    ],
+    "correctAnswer": "itidal",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Bir eve girmeden önce izin istemeye ___ denir.",
+    "options": [
+      "hayâ",
+      "iffet",
+      "hıfz",
+      "istizân"
+    ],
+    "correctAnswer": "istizân",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Kullarını çok seven ve sevilmeye layık olan Allah'ın ismi ___'dur.",
+    "options": [
+      "Vedud",
+      "Hafiz",
+      "Kerim",
+      "Cebbar"
+    ],
+    "correctAnswer": "Vedud",
     "isPublished": true
   }
 ]

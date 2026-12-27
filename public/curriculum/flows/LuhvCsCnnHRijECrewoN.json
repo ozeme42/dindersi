@@ -1,9 +1,543 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Gün boyunca yaşadığınız onca anın ardından gece uykuya dalmadan önce Allah'a nasıl teşekkür edersiniz?",
+    "thoughtStarter": "Sevgili Peygamberimizin yatmadan önce ettiği duaları hatırlayarak günlük hayatımızdaki şükür bilincini tartışalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Peygamberimizin Allah'a olan sevgi ve bağlılığını hayatındaki örneklerle kavrayabileceksiniz.",
+      "İbadet, dua ve takva kavramlarının günlük yaşantımızdaki yerini açıklayabileceksiniz.",
+      "İhlas, ihsan ve riya kavramları bağlamında samimi bir kul bilincini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Amel",
+        "definition": ""
+      },
+      {
+        "concept": "Dua",
+        "definition": ""
+      },
+      {
+        "concept": "Takva",
+        "definition": ""
+      },
+      {
+        "concept": "Riya",
+        "definition": ""
+      },
+      {
+        "concept": "İhlas",
+        "definition": ""
+      },
+      {
+        "concept": "İhsan",
+        "definition": ""
+      },
+      {
+        "concept": "Vefa",
+        "definition": ""
+      },
+      {
+        "concept": "Sorumluluk",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "LuhvCsCnnHRijECrewoN",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Sunum: Peygamberimizin Allah’a Bağlılığı",
     "pdfUrl": "/uploads/pdfs/notebooklm/6-siyer-3-1-allaha-bagliligi.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Hz. Peygamber, Allah'a olan derin bağlılığını hayatının her anına yansıtmıştır.",
+    "scrambledSentence": "Peygamber, Allah'a olan bağlılığını hayatının yansıtmıştır. her Hz. derin anına",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1. Peygamberimizin Allah'a Bağlılığı - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Peygamberimizin Hayatında Allah'a Bağlılık ve Dua"
+      },
+      {
+        "number": 2,
+        "title": "2. Takva, Vefa ve Çevre Bilinci"
+      },
+      {
+        "number": 3,
+        "title": "3. İhlas, İhsan ve Riyadan Kaçınma"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Peygamberimizin Hayatında Allah'a Bağlılık ve Dua",
+    "content": "<ul><li>Hz. Muhammed, Allah'a olan sevgi ve bağlılığını yatmadan önceki dualarından günlük yaşamına kadar her alanda göstermiştir.</li><li>İnsan, <mark>dua</mark> yoluyla nimetlere şükreder ve zorluklarla başa çıkmak için Yüce Allah'tan yardım diler.</li><li>Peygamberimiz amcası Ebu Talib'in vefatında ve Taif'te yaşadığı zorluklarda yalnız Allah'a sığınmıştır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-LuhvCsCnnHRijECrewoN-10-1",
+        "question": "Hz. Peygamber'in sıkıntılı anlarında ve her daim Rabbine sığınarak O'ndan yardım istemesi hangi kavramla doğrudan ilgilidir?",
+        "options": [
+          "Riya",
+          "Takva",
+          "Dua",
+          "İhsan"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-LuhvCsCnnHRijECrewoN-10-2",
+        "question": "Aşağıdakilerden hangisi Peygamberimizin insanlara ve çevreye karşı hassas davranmasını sağlayan temel bilincidir?",
+        "options": [
+          "Riya",
+          "Şöhret",
+          "Menfaat",
+          "Takva"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-LuhvCsCnnHRijECrewoN-10-3",
+        "question": "Hz. Peygamber mescidin temizliğini yapan Ümmü Mihcen'e vefalı davranarak ne yapmıştır?",
+        "options": [
+          "Cenaze namazını kılıp kabri başında dua etmiştir",
+          "Onu unutmuştur",
+          "Mescide girişini yasaklamıştır",
+          "Önem vermemiştir"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Takva, Vefa ve Çevre Bilinci",
+    "content": "<ul><li>Hz. Peygamber, âlemlere rahmet olarak gönderildiği için insanlara, hayvanlara ve bitkilere karşı hassas davranarak <mark>takva</mark> sahibi olmuştur.</li><li>Müslüman, 'Sana yapılmasını istemediğin bir şeyi sen de başkasına yapma' ilkesiyle hareket eder.</li><li>Ümmü Mihcen'in Mescid-i Nebevi temizliği konusundaki hassasiyeti vefa ve değer bilmenin en güzel örneğidir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Sevgili Peygamberimiz Allah'a olan sevgisini ve bağlılığını her an [1] ederek göstermiştir.\nToplumda takva sahibi bir mümin olmak için [2] bilinciyle hareket etmek şarttır.\nYapılan bütün güzel amellerde [3] gözetilmeli ve gösterişten uzak durulmalıdır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "dua",
+        "hint": "Nimetlere şükretme ve yardım isteme ibadeti"
+      },
+      {
+        "id": "2",
+        "targetWord": "sorumluluk",
+        "hint": "Yaratıcıya karşı görev bilinci"
+      },
+      {
+        "id": "3",
+        "targetWord": "ihlas",
+        "hint": "Yalnızca Allah'ın rızasını istemek"
+      }
+    ],
+    "distractors": [
+      "riya",
+      "ibadet"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. İhlas, İhsan ve Riyadan Kaçınma",
+    "content": "<ul><li><mark>İhlas</mark>, insanın bütün davranışlarında ve ibadetlerinde yalnızca Allah'ın rızasını gözetmesidir.</li><li><mark>İhsan</mark>, kulun kendisinin Allah'ın huzurunda olduğunu hissederek O'nu görüyormuşçasına ibadet etmesidir.</li><li>Ameller yalnızca Allah rızası için yapılmalı, şöhret veya çıkar sağlayan <mark>riya</mark> yani gösterişten kesinlikle kaçınılmalıdır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-LuhvCsCnnHRijECrewoN-14-1",
+        "question": "İnsanın bütün söz ve eylemlerinde sadece Allah'ın rızasını aramasına ne denir?",
+        "options": [
+          "Riya",
+          "İsraf",
+          "İhlas",
+          "Kibir"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-LuhvCsCnnHRijECrewoN-14-2",
+        "question": "Kişinin Allah'ı görüyormuş gibi bir bilinçle ibadet etmesi hangi kavramla ifade edilir?",
+        "options": [
+          "Riya",
+          "Amel",
+          "Dua",
+          "İhsan"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-LuhvCsCnnHRijECrewoN-14-3",
+        "question": "Gösteriş için yapılan ibadetlere ve işlere ne ad verilir?",
+        "options": [
+          "Riya",
+          "Takva",
+          "İhlas",
+          "İhsan"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-LuhvCsCnnHRijECrewoN-14-4",
+        "question": "Dünya ve ahirette karşılığı olan her türlü güzel iş ve davranışın genel adı nedir?",
+        "options": [
+          "Riya",
+          "Amel",
+          "Takva",
+          "Dua"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-LuhvCsCnnHRijECrewoN-14-5",
+        "question": "Aşağıdakilerden hangisi Peygamberimizin Allah'a bağlılığını gösteren davranışlardan biri değildir?",
+        "options": [
+          "Yatmadan önce dua etmek",
+          "Her an Allah'ı anmak",
+          "Gösteriş için namaz kılmak",
+          "Sıkıntıda Rabbine sığınmak"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Amel",
+        "definition": "Hem bu dünyada hem de öteki dünyada karşılığı olan işler."
+      },
+      {
+        "term": "Dua",
+        "definition": "Nimetlere şükretme ve zorluklarda yardım dileme ibadeti."
+      },
+      {
+        "term": "Takva",
+        "definition": "Yaratıcı'ya karşı sorumluluk bilincinde olmak."
+      },
+      {
+        "term": "Riya",
+        "definition": "Gösteriş için yapılan ibadetler veya işler."
+      },
+      {
+        "term": "İhlas",
+        "definition": "Tüm eylem ve sözlerde yalnızca Yaratıcı'nın rızasını gözetmek."
+      },
+      {
+        "term": "İhsan",
+        "definition": "Kişinin, Yaratıcı'yı görüyormuş gibi ibadet etmesi."
+      },
+      {
+        "term": "Vefa",
+        "definition": "Sevgide ve dostlukta sadık kalıp ahde vefa göstermek."
+      },
+      {
+        "term": "Sorumluluk",
+        "definition": "İnsanın yaptığı eylemlerin bilincinde olması ve görevlerini yerine getirmesi."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Amel\"",
+        "scrambledWord": "EMAL",
+        "correctAnswer": "Amel"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dua\"",
+        "scrambledWord": "AUD",
+        "correctAnswer": "Dua"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Takva\"",
+        "scrambledWord": "AKATV",
+        "correctAnswer": "Takva"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Riya\"",
+        "scrambledWord": "İARY",
+        "correctAnswer": "Riya"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İhlas\"",
+        "scrambledWord": "HİSLA",
+        "correctAnswer": "İhlas"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İhsan\"",
+        "scrambledWord": "İNHAS",
+        "correctAnswer": "İhsan"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vefa\"",
+        "scrambledWord": "VAFE",
+        "correctAnswer": "Vefa"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sorumluluk\"",
+        "scrambledWord": "LULSOUUMKR",
+        "correctAnswer": "Sorumluluk"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1. Peygamberimizin Allah'a Bağlılığı - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Hz. Peygamber Allah'a olan bağlılığını hayatının her alanına yansıtmıştır.",
+      "Dua etmek, Allah'a olan sevgi ve bağlılığı göstermenin en güzel yollarından biridir.",
+      "İhlas, bütün ibadet ve davranışlarda yalnızca Allah'ın rızasını gözetmektir.",
+      "İhsan, Allah'ı görüyormuşçasına bir sorumluluk bilinciyle hareket etmektir.",
+      "Ameller yalnız Allah rızası için yapılmalı, riyadan kesinlikle kaçınılmalıdır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Amel",
+        "definition": "Hem bu dünyada hem de öteki dünyada karşılığı olan işler."
+      },
+      {
+        "concept": "Dua",
+        "definition": "Nimetlere şükretme ve zorluklarda yardım dileme ibadeti."
+      },
+      {
+        "concept": "Takva",
+        "definition": "Yaratıcı'ya karşı sorumluluk bilincinde olmak."
+      },
+      {
+        "concept": "Riya",
+        "definition": "Gösteriş için yapılan ibadetler veya işler."
+      },
+      {
+        "concept": "İhlas",
+        "definition": "Tüm eylem ve sözlerde yalnızca Yaratıcı'nın rızasını gözetmek."
+      },
+      {
+        "concept": "İhsan",
+        "definition": "Kişinin, Yaratıcı'yı görüyormuş gibi ibadet etmesi."
+      },
+      {
+        "concept": "Vefa",
+        "definition": "Sevgide ve dostlukta sadık kalıp ahde vefa göstermek."
+      },
+      {
+        "concept": "Sorumluluk",
+        "definition": "İnsanın yaptığı eylemlerin bilincinde olması ve görevlerini yerine getirmesi."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1. Peygamberimizin Allah'a Bağlılığı Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Peygamberimizin Allah'a bağlılığını gösteren temel kavramlar ve pratikler:",
+    "categories": [
+      {
+        "name": "İbadet ve Dua",
+        "badge": "Bağlılık",
+        "color": "emerald",
+        "items": [
+          "Günlük dualar",
+          "Namaz",
+          "Şükür"
+        ]
+      },
+      {
+        "name": "Ahlaki Bilinç",
+        "badge": "Değerler",
+        "color": "amber",
+        "items": [
+          "Takva",
+          "İhlas",
+          "İhsan"
+        ]
+      },
+      {
+        "name": "Kaçınılacaklar",
+        "badge": "Sakınma",
+        "color": "indigo",
+        "items": [
+          "Riya",
+          "Gösteriş",
+          "Çıkar"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Peygamberimiz Allah'a olan bağlılığını göstermiştir",
+    "scrambledSentence": "Allah'a Peygamberimiz bağlılığını göstermiştir olan",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "İhlas sadece Allah'ın rızasını aramaktır",
+    "scrambledSentence": "aramaktır rızasını İhlas sadece Allah'ın",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Riyadan kaçınıp amellerimizi samimi yapmalıyız",
+    "scrambledSentence": "yapmalıyız samimi kaçınıp Riyadan amellerimizi",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Hz. Peygamber, Allah'a olan bağlılığını sadece ibadet anlarında değil hayatının her alanında göstermiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "İbadetleri başkalarına gösteriş yapmak amacıyla (riya ile) yapmak dini açıdan makbul ve doğrudur.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "İhsan, kişinin Allah'ı görüyormuş gibi bir şuurla ibadetlerini yerine getirmesidir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi ihlas kavramının tanımıyla doğrudan uyuşur?",
+    "options": [
+      "Gösteriş için ibadet etmek",
+      "Tüm eylem ve sözlerde yalnızca Yaratıcı'nın rızasını gözetmek",
+      "Sadece insanları memnun etmek",
+      "Menfaat peşinde koşmak"
+    ],
+    "correctAnswer": "Tüm eylem ve sözlerde yalnızca Yaratıcı'nın rızasını gözetmek",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Hz. Muhammed'in Taif'te ve zor anlarında Allah'a sığınması hangi ibadetin önemini vurgular?",
+    "options": [
+      "Riya",
+      "Ticaret",
+      "Dua",
+      "Seyahat"
+    ],
+    "correctAnswer": "Dua",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Aşağıdaki tutum ve davranışlardan hangisi riyaya örnek olarak gösterilebilir?",
+    "options": [
+      "Gizlice hayır işlemek",
+      "İhlasla namaz kılmak",
+      "Yalnızca Allah rızasını istemek",
+      "İbadetleri başkaları övsün diye yapmak"
+    ],
+    "correctAnswer": "İbadetleri başkaları övsün diye yapmak",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Sevgili Peygamberimiz Allah'a olan sevgisini ifade etmek için sık sık ___ etmiştir.",
+    "options": [
+      "dua",
+      "riya",
+      "israf",
+      "kavga"
+    ],
+    "correctAnswer": "dua",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Bütün işlerde ve ibadetlerde yalnızca Allah'ın rızasını gözetmeye ___ denir.",
+    "options": [
+      "riya",
+      "ihlas",
+      "takva",
+      "amel"
+    ],
+    "correctAnswer": "ihlas",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Müslümanlar amellerini yaparken gösterişten yani ___ dan kesinlikle kaçınmalıdır.",
+    "options": [
+      "duadan",
+      "ihlastan",
+      "riyadan",
+      "ihsandan"
+    ],
+    "correctAnswer": "riyadan",
     "isPublished": true
   }
 ]

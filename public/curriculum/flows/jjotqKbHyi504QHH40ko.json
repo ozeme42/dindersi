@@ -1,50 +1,70 @@
 [
   {
-    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "type": "hookQuestion",
-    "question": "Yolda yürürken harika bir resim tablosu görseniz, 'Bu resim kendiliğinden oluştu' diyebilir misiniz? Peki evrendeki kusursuz denge ve güzellikler nasıl var olmuş olabilir?",
-    "thoughtStarter": "Bir kitabın yazarı, bir masanın ustası olduğu gibi kâinattaki muhteşem düzenin de bir yaratıcısı olduğunu arkadaşlarınızla tartışın.",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
+    "question": "Sizce gökyüzündeki yıldızların ve vücudumuzdaki sistemlerin tesadüfen oluşması mümkün müdür?",
+    "thoughtStarter": "Evrendeki mükemmel düzeni gözlemleyerek bir yaratıcının varlığına dair düşüncelerinizi paylaşın.",
     "isPublished": true
   },
   {
-    "type": "categoryTable",
-    "tableTitle": "Evrendeki Düzen, Allah'ın İsimleri ve İhlas Suresi",
-    "isPublished": true,
-    "description": "Bu ünitede öğrendiğimiz temel kavramlar ve konular 3 ana grupta sınıflandırılır.",
-    "title": "📊 Ünite Konuları ve Kavram Sınıflandırma Tablosu",
-    "categories": [
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Evrendeki mükemmel düzenin Allah'ın varlığına ve birliğine delil olduğunu kavrar.",
+      "Allah'ın güzel isimlerini (Esmâ-i Hüsnâ) örneklerle açıklar.",
+      "İhlas suresinin anlamını ve Allah'ın birliği konusundaki önemini kavrar.",
+      "Evrendeki varlıkların bir amaç için yaratıldığını fark eder."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
       {
-        "color": "emerald",
-        "name": "Evrendeki Düzen ve Tevhit",
-        "items": [
-          "Güneş, Ay ve gezegenlerin bir ahenk içinde hareket etmesi",
-          "Gece ve gündüzün birbirini takip etmesi, mevsimlerin oluşumu",
-          "Tevhit: Allah'ın (cc) bir ve tek olduğuna, ortağı olmadığına inanmak"
-        ],
-        "badge": "İnanç Esasları"
+        "concept": "Mevsimler",
+        "definition": ""
       },
       {
-        "name": "Allah'ın Güzel İsimleri (Esma-i Hüsna)",
-        "items": [
-          "Rahman ve Rahîm: Şefkat eden, merhamet gösteren ve bağışlayan",
-          "Âlim, Basir ve Semi: Her şeyi en ince ayrıntısına kadar bilen, gören ve işiten",
-          "Kadir: Her şeye gücü yeten, sonsuz kudret sahibi olan"
-        ],
-        "badge": "Yüce Allah'ın Sıfatları",
-        "color": "amber"
+        "concept": "Su Döngüsü",
+        "definition": ""
       },
       {
-        "color": "indigo",
-        "badge": "Kur'an-ı Kerim'den Mesajlar",
-        "name": "İhlas Suresi ve Temel Mesajları",
-        "items": [
-          "Ehad: Yüce Allah'ın bir ve tek olması",
-          "Samed: Her varlığın O'na muhtaç olması, O'nun hiçbir şeye muhtaç olmaması",
-          "İhlas: Dinî ibadetlerde ve davranışlarda samimiyetle Allah rızasını gözetmek"
-        ]
+        "concept": "Evren",
+        "definition": ""
+      },
+      {
+        "concept": "Gözlem",
+        "definition": ""
+      },
+      {
+        "concept": "Akıl",
+        "definition": ""
+      },
+      {
+        "concept": "Alem",
+        "definition": ""
+      },
+      {
+        "concept": "Yaratma",
+        "definition": ""
+      },
+      {
+        "concept": "Dua",
+        "definition": ""
       }
-    ]
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "isPublished": true
   },
   {
     "type": "pdfSlide",
@@ -60,147 +80,480 @@
     "isPublished": true
   },
   {
-    "type": "topicOutline",
-    "title": "1.Allah İnancı - Konu Başlıkları",
-    "isPublished": true,
-    "items": [
-      {
-        "title": "Evrendeki Mükemmel Düzen",
-        "number": 1
-      },
-      {
-        "number": 2,
-        "title": "Allah'ın Varlığı ve Birliği (Tevhit)"
-      },
-      {
-        "number": 3,
-        "title": "Allah'ın Güzel İsimleri (Esma-i Hüsna)"
-      },
-      {
-        "number": 4,
-        "title": "Bir Sure Öğreniyorum: İhlas Suresi"
-      }
-    ],
-    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)"
-  },
-  {
-    "isPublished": true,
-    "content": "<ul><li>Evren, üzerinde yaşadığımız dünya ile tüm gök cisimlerini kapsayan varlıklar bütünüdür.</li><li>İnsan, akıl sahibi bir varlık olarak çevresini gözlemler ve olaylar arasında ilişki kurar.</li><li>Gece ile gündüzün ardı ardına gelmesi evrendeki muazzam ölçü ve dengeyi gösterir.</li><li>Canlıların ihtiyaçlarına uygun özelliklerle donatılması her şeyin planlı yaratıldığını kanıtlar.</li></ul>",
-    "title": "1. Evrendeki Mükemmel Düzen",
-    "type": "content"
-  },
-  {
-    "title": "2. Allah'ın Varlığı ve Birliği (Tevhit)",
-    "type": "content",
-    "isPublished": true,
-    "content": "<ul><li>Her eserin bir ustası olduğu gibi kâinattaki mükemmel düzenin de bir yaratıcısı vardır.</li><li>Yüce Allah tüm varlıkları yoktan var etmiş ve kusursuz bir ahenk vermiştir.</li><li>Tevhit inancı, Allah'ın bir ve tek olduğuna, O'na hiçbir şeyi ortak koşmamaya inanmaktır.</li><li>Evrendeki uyum, Yüce Allah'ın tek ve benzersiz olduğunun en büyük delilidir.</li></ul>"
-  },
-  {
-    "title": "3. Allah'ın Güzel İsimleri (Esma-i Hüsna)",
-    "type": "content",
-    "isPublished": true,
-    "content": "<ul><li>Esma-i Hüsna, Yüce Allah'ın en güzel isimleri anlamına gelir.</li><li>Rahman ve Rahîm, Allah'ın yarattığı varlıklara merhamet ve şefkat göstermesini ifade eder.</li><li>Âlim Allah'ın her şeyi bilmesi, Basir görmesi, Semi ise her sesi işitmesidir.</li><li>Kadir ismi, Yüce Allah'ın sınırsız gücünü ve her şeye gücünün yettiğini anlatır.</li></ul>"
-  },
-  {
-    "content": "<ul><li>İhlas sözcüğü samimiyet, doğruluk ve katıksız bağlılık anlamlarına gelir.</li><li>İhlas suresi, İslam inancının temeli olan tevhit ilkesini açıkça özetler.</li><li>Surede geçen Ehad Allah'ın birliğini, Samed ise hiçbir şeye muhtaç olmadığını bildirir.</li><li>Allah doğurmamış, doğmamıştır ve O'nun hiçbir dengi ve benzeri yoktur.</li></ul>",
-    "title": "4. Bir Sure Öğreniyorum: İhlas Suresi",
-    "isPublished": true,
-    "type": "content"
-  },
-  {
-    "title": "📚 1. Konu Başlığı",
-    "type": "categoryTable",
-    "categories": [
-      {
-        "name": "Evrendeki Düzenin Özellikleri",
-        "color": "emerald",
-        "items": [
-          "İnsan akıl sahibi olması yönüyle diğer canlılardan ayrılır.",
-          "İnsan vücudundaki sistemler vücut dengesini korur.",
-          "Su döngüsü hiçbir şeyin tesadüfen olmadığını gösterir.",
-          "Varlıklar bir amaç için yaratılmıştır."
-        ],
-        "badge": "Ana Konu"
-      }
-    ],
-    "isPublished": true,
-    "description": "Evren, üzerinde yaşadığımız dünya ile tüm yıldız ve gezegenleri içine alan varlıklar bütünüdür. Her şey mükemmel bir uyum ve denge içindedir.",
-    "tableTitle": "1. Evrendeki Mükemmel Düzen"
-  },
-  {
-    "categories": [
-      {
-        "color": "blue",
-        "name": "Tevhit İnancı",
-        "badge": "Temel Esas",
-        "items": [
-          "Hiçbir varlık kendi kendine ya da tesadüfen var olmamıştır.",
-          "Allah gökleri ve yeri örneksiz yaratandır.",
-          "Tevhit; Allah’ın bir ve tek olduğuna, eşi ve benzeri olmadığına inanmaktır.",
-          "İslam dininin özü ve temel inanç esaslarından biridir."
-        ]
-      }
-    ],
-    "title": "📚 2. Konu Başlığı",
-    "description": "Kâinattaki bu mükemmel düzenin bir yaratıcısı ve sahibi vardır. Bu yüce yaratıcı Allah’tır (cc).",
-    "isPublished": true,
-    "tableTitle": "2. Allah’ın Varlığı ve Birliği",
-    "type": "categoryTable"
-  },
-  {
-    "categories": [
-      {
-        "color": "amber",
-        "name": "Esmasıhüsna ve Anlamları",
-        "badge": "Güzel İsimler",
-        "items": [
-          "Rahman ve Rahîm: Merhamet eden, şefkat gösteren ve nimetler veren.",
-          "Âlim: Gizli ve açık ne varsa her şeyi sonsuz ilmiyle bilen.",
-          "Semi ve Basir: Her şeyi en iyi işiten ve hakkıyla gören.",
-          "Kadir: Her şeye gücü yeten, kudreti sonsuz olan."
-        ]
-      }
-    ],
-    "title": "📚 3. Konu Başlığı",
-    "description": "Yüce Allah’ın O’nu en iyi şekilde tanımamıza yardımcı olacak güzel isimlerine esmayıhüsna denir.",
-    "isPublished": true,
-    "tableTitle": "3. Allah’ın Güzel İsimleri",
-    "type": "categoryTable"
-  },
-  {
-    "tableTitle": "4. Bir Sure Öğreniyorum: İhlas Suresi",
-    "description": "İhlas; samimiyet, doğruluk, temizlik ve saflık demektir. İhlas suresi Allah’ın birliğini ve hiçbir şeye muhtaç olmadığını bildirir.",
-    "isPublished": true,
-    "title": "📚 4. Konu Başlığı",
-    "categories": [
-      {
-        "name": "İhlas Suresinin Mesajları",
-        "items": [
-          "Kul hüvallâhü ehad: De ki: O, Allah’tır, tektir.",
-          "Allâhüssamed: Allah Samed’dir, hiçbir şeye muhtaç değildir.",
-          "Lem yelid ve lem yûled: O, doğurmamış ve doğmamıştır.",
-          "Ve lem yekün lehû küfüven ehad: O’nun hiçbir dengi ve benzeri yoktur."
-        ],
-        "badge": "Kısa Sure",
-        "color": "purple"
-      }
-    ],
-    "type": "categoryTable"
-  },
-  {
-    "type": "activityLink",
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "activityLabel": "Kavram Eşleştirme",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Evrendeki kusursuz düzen, yüce bir yaratıcının varlığına ve birliğine işaret eder.",
+    "scrambledSentence": "işaret Evrendeki eder. yaratıcının ve bir kusursuz düzen, yüce varlığına birliğine",
     "isPublished": true
   },
   {
-    "type": "activityLink",
-    "title": "🎮 Kavram Avı Etkinliği",
-    "activityType": "/oyunlar/kavram-avi/oyun",
-    "activityLabel": "Kavram Avı",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "topicOutline",
+    "title": "1.Allah İnancı - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "1.Evrendeki Mükemmel Düzen"
+      },
+      {
+        "number": 2,
+        "title": "2.Allah’ın Varlığı ve Birliği"
+      },
+      {
+        "number": 3,
+        "title": "3.Allah’ın Güzel İsimleri"
+      },
+      {
+        "number": 4,
+        "title": "4. Bir Sure Öğreniyorum: İhlas Suresi"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Evrendeki Mükemmel Düzen",
+    "content": "<ul><li><mark>Evren</mark>, tüm varlıkların uyum içinde olduğu bir bütündür.</li><li>İnsan vücudundaki sistemler ve doğadaki <mark>su döngüsü</mark> tesadüf değildir.</li><li>Her varlık kendi görevine uygun şekilde özel olarak tasarlanmıştır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-u-jjotqKbHyi504QHH40ko-10-1",
+        "question": "Evrendeki mükemmel düzen tesadüfen mi oluşmuştur?",
+        "options": [
+          "Evet, kendiliğinden oluştu",
+          "Hayır, bir yaratıcısı vardır",
+          "Bilmiyorum",
+          "Sadece doğa olaylarıdır"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-u-jjotqKbHyi504QHH40ko-10-2",
+        "question": "Allah'ın güzel isimlerine ne ad verilir?",
+        "options": [
+          "Kelime-i Şehadet",
+          "Sure",
+          "Esmâ-i Hüsnâ",
+          "Ayeti Kerime"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-u-jjotqKbHyi504QHH40ko-10-3",
+        "question": "İhlas suresi neyi anlatır?",
+        "options": [
+          "Namaz kılmayı",
+          "Oruç tutmayı",
+          "Hac etmeyi",
+          "Allah'ın birliğini"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Allah’ın Varlığı ve Birliği",
+    "content": "<ul><li>Kâinattaki her eserin bir ustası olduğu gibi evrenin de bir <mark>yaratıcısı</mark> vardır.</li><li>Allah, her şeyi örneksiz ve yoktan var edendir.</li><li>Akıl sahibi insan, gözlemleriyle Allah'ın varlığını ve birliğini kavrar.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Evrendeki mükemmel düzen [1] sayesinde anlaşılır.\nAllah'ın güzel isimlerine [2] denir.\nİhlas suresi Allah'ın [3] olduğunu vurgular.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "akıl",
+        "hint": "İnsanı diğer canlılardan ayıran yetenek"
+      },
+      {
+        "id": "2",
+        "targetWord": "Esmâ-i Hüsnâ",
+        "hint": "En güzel isimler"
+      },
+      {
+        "id": "3",
+        "targetWord": "tek",
+        "hint": "Ehad ismi"
+      }
+    ],
+    "distractors": [
+      "tesadüf",
+      "tabiat"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Allah’ın Güzel İsimleri",
+    "content": "<ul><li>Allah'ı tanımamıza yardımcı olan isimlere <mark>Esmâ-i Hüsnâ</mark> denir.</li><li>Rahman, Rahîm, Kadir, Âlim, Basir ve Semi isimleri Allah'ın sıfatlarını açıklar.</li><li>Allah'ı güzel isimleriyle anmak ve O'na <mark>dua</mark> etmek gerekir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "4. İhlas Suresi",
+    "content": "<ul><li>İhlas, samimiyet ve Allah'ın birliğini ifade eden <mark>tevhit</mark> suresidir.</li><li>Samed ismi, Allah'ın hiçbir şeye muhtaç olmadığını belirtir.</li><li>Sure, Allah'ın eşi ve benzeri olmadığını vurgular.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-u-jjotqKbHyi504QHH40ko-14-1",
+        "question": "Hangisi Allah'ın güzel isimlerinden biri değildir?",
+        "options": [
+          "Rahman",
+          "İhlas",
+          "Samed",
+          "Kadir"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-u-jjotqKbHyi504QHH40ko-14-2",
+        "question": "İhlas suresinde geçen 'Samed' ne anlama gelir?",
+        "options": [
+          "Her şeyi bilen",
+          "Her şeyi gören",
+          "Hiçbir şeye muhtaç olmayan",
+          "Güç sahibi"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-u-jjotqKbHyi504QHH40ko-14-3",
+        "question": "Evrendeki düzeni gözlemleyen insan neye ulaşır?",
+        "options": [
+          "Kaosa",
+          "Tesadüfe",
+          "Boşluğa",
+          "Yaratıcı fikrine"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-u-jjotqKbHyi504QHH40ko-14-4",
+        "question": "Aşağıdakilerden hangisi evrendeki düzenin bir parçasıdır?",
+        "options": [
+          "Su döngüsü",
+          "İnsan eliyle yapılanlar",
+          "Düzensizlik",
+          "Karmaşa"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-u-jjotqKbHyi504QHH40ko-14-5",
+        "question": "Allah'ın varlığı ve birliği inancına ne denir?",
+        "options": [
+          "Şirk",
+          "Tevhit",
+          "İhlas",
+          "Gözlem"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 1.Allah İnancı – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Mevsimler",
+        "definition": "Dünya'nın güneş etrafındaki dönüşünün sonucudur."
+      },
+      {
+        "term": "Su Döngüsü",
+        "definition": "Yeryüzündeki canlıların su ihtiyacını karşılayan doğal süreç."
+      },
+      {
+        "term": "Evren",
+        "definition": "İçerisinde dünyamız, yıldızlar ve gezegenler gibi tüm varlıkların bulunduğu sonsuz boşluk."
+      },
+      {
+        "term": "Gözlem",
+        "definition": "Çevremizdeki olayları dikkatlice izleyip inceleme."
+      },
+      {
+        "term": "Akıl",
+        "definition": "İnsanı diğer canlılardan ayıran, onu özel kılan yetenektir."
+      },
+      {
+        "term": "Alem",
+        "definition": "Yeryüzü ve gökyüzündeki nesnelerin oluşturduğu bütün evrenin adıdır."
+      },
+      {
+        "term": "Yaratma",
+        "definition": "Bir şeyi örneksiz ve yoktan var etmek; sadece Allah’a ait özellik."
+      },
+      {
+        "term": "Dua",
+        "definition": "Allah'a istek ve dileklerimizi iletmek için yaptığımız yalvarış."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mevsimler\"",
+        "scrambledWord": "İSVMMRLEE",
+        "correctAnswer": "Mevsimler"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Su Döngüsü\"",
+        "scrambledWord": "US DSÜÜNGÖ",
+        "correctAnswer": "Su Döngüsü"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Evren\"",
+        "scrambledWord": "ERVNE",
+        "correctAnswer": "Evren"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gözlem\"",
+        "scrambledWord": "ZMGELÖ",
+        "correctAnswer": "Gözlem"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Akıl\"",
+        "scrambledWord": "KALI",
+        "correctAnswer": "Akıl"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Alem\"",
+        "scrambledWord": "AELM",
+        "correctAnswer": "Alem"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Yaratma\"",
+        "scrambledWord": "RATMYAA",
+        "correctAnswer": "Yaratma"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dua\"",
+        "scrambledWord": "UAD",
+        "correctAnswer": "Dua"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "1.Allah İnancı - Ünite Özeti & Anahtar Kavramlar",
+    "notes": [
+      "Evren tesadüfen değil, Allah tarafından yaratılmıştır.",
+      "Akıl, Allah'ı bulmamıza yardımcı olan en büyük nimettir.",
+      "Esmâ-i Hüsnâ, Allah'ı tanımamızı sağlar.",
+      "İhlas suresi tevhit inancının temelidir.",
+      "Her varlık Allah'a muhtaçtır, Allah ise hiçbir şeye muhtaç değildir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Mevsimler",
+        "definition": "Dünya'nın güneş etrafındaki dönüşünün sonucudur."
+      },
+      {
+        "concept": "Su Döngüsü",
+        "definition": "Yeryüzündeki canlıların su ihtiyacını karşılayan doğal süreç."
+      },
+      {
+        "concept": "Evren",
+        "definition": "İçerisinde dünyamız, yıldızlar ve gezegenler gibi tüm varlıkların bulunduğu sonsuz boşluk."
+      },
+      {
+        "concept": "Gözlem",
+        "definition": "Çevremizdeki olayları dikkatlice izleyip inceleme."
+      },
+      {
+        "concept": "Akıl",
+        "definition": "İnsanı diğer canlılardan ayıran, onu özel kılan yetenektir."
+      },
+      {
+        "concept": "Alem",
+        "definition": "Yeryüzü ve gökyüzündeki nesnelerin oluşturduğu bütün evrenin adıdır."
+      },
+      {
+        "concept": "Yaratma",
+        "definition": "Bir şeyi örneksiz ve yoktan var etmek; sadece Allah’a ait özellik."
+      },
+      {
+        "concept": "Dua",
+        "definition": "Allah'a istek ve dileklerimizi iletmek için yaptığımız yalvarış."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1.Allah İnancı Anlam Haritası",
+    "tableTitle": "Ünitenin Ana Temaları ve Değerleri",
+    "description": "Ünite konularını özetleyen karşılaştırma tablosu:",
+    "categories": [
+      {
+        "name": "Evren",
+        "badge": "Düzen",
+        "color": "emerald",
+        "items": [
+          "Mevsimler",
+          "Su Döngüsü",
+          "Kâinat"
+        ]
+      },
+      {
+        "name": "İsimler",
+        "badge": "Esmâ-i Hüsnâ",
+        "color": "amber",
+        "items": [
+          "Rahman",
+          "Rahîm",
+          "Kadir"
+        ]
+      },
+      {
+        "name": "Sure",
+        "badge": "İhlas",
+        "color": "indigo",
+        "items": [
+          "Tevhit",
+          "Samimiyet",
+          "Samed"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Allah her şeyi mükemmel yaratmıştır.",
+    "scrambledSentence": "Allah yaratmıştır. şeyi her mükemmel",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "İhlas suresi Allah'ın birliğini anlatır.",
+    "scrambledSentence": "suresi Allah'ın anlatır. İhlas birliğini",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Evren bir düzen içindedir.",
+    "scrambledSentence": "bir düzen içindedir. Evren",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Evrendeki düzen tesadüfen oluşmuştur.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "İhlas suresi Allah'ın birliğini anlatır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Esmâ-i Hüsnâ Allah'ın güzel isimleridir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Hangisi evrendeki düzeni gösterir?",
+    "options": [
+      "Su döngüsü",
+      "A",
+      "B",
+      "C"
+    ],
+    "correctAnswer": "Su döngüsü",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Allah'ın tek olması ne ile ifade edilir?",
+    "options": [
+      "A",
+      "Tevhit",
+      "B",
+      "C"
+    ],
+    "correctAnswer": "Tevhit",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "İhlas suresinde hangi isim geçer?",
+    "options": [
+      "A",
+      "B",
+      "Samed",
+      "C"
+    ],
+    "correctAnswer": "Samed",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Evrendeki düzen ___ işaret eder.",
+    "options": [
+      "a",
+      "b",
+      "c",
+      "yaratıcıya"
+    ],
+    "correctAnswer": "yaratıcıya",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "İhlas suresi ___ anlamı taşır.",
+    "options": [
+      "samimiyet",
+      "a",
+      "b",
+      "c"
+    ],
+    "correctAnswer": "samimiyet",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Allah ___ muhtaç değildir.",
+    "options": [
+      "a",
+      "hiçbir şeye",
+      "b",
+      "c"
+    ],
+    "correctAnswer": "hiçbir şeye",
     "isPublished": true
   }
 ]

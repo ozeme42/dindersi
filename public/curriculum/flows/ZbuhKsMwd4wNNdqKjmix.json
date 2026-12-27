@@ -1,9 +1,543 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Sevdiklerimize değer verdiğimizi sadece sözle mi söyleriz, yoksa günlük küçük yardımlarla da gösterebilir miyiz?",
+    "thoughtStarter": "Peygamberimizin evdeki örnek davranışlarını düşünerek aile içi iletişimin önemini tartışalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Peygamberimizin eş olarak örnek ahlakını kavrayabileceksiniz.",
+      "Hz. Hatice ve Hz. Aişe ile olan ilişkilerindeki sevgi, saygı ve vefayı açıklayabileceksiniz.",
+      "Aile hayatında nezaket ve sorumluluk bilincinin önemini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Aile",
+        "definition": ""
+      },
+      {
+        "concept": "Nikah",
+        "definition": ""
+      },
+      {
+        "concept": "Hz. Hatice",
+        "definition": ""
+      },
+      {
+        "concept": "Vefa",
+        "definition": ""
+      },
+      {
+        "concept": "Hz. Aişe",
+        "definition": ""
+      },
+      {
+        "concept": "Nezaket",
+        "definition": ""
+      },
+      {
+        "concept": "Sorumluluk",
+        "definition": ""
+      },
+      {
+        "concept": "Ehlibeyt",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "topicId": "ZbuhKsMwd4wNNdqKjmix",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Sunum: Eş Olarak Peygamberimiz",
     "pdfUrl": "/uploads/pdfs/notebooklm/5-siyer-4-2-es-olarak-peygamberimiz.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Peygamberimiz eşlerine karşı daima sevgi, saygı, nezaket ve vefa ile davranmıştır.",
+    "scrambledSentence": "davranmıştır. karşı ile nezaket Peygamberimiz daima ve eşlerine sevgi, saygı, vefa",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. Eş Olarak Peygamberimiz - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Hz. Hatice ile Örnek Evlilik Hayatı"
+      },
+      {
+        "number": 2,
+        "title": "2. Hz. Aişe ile Sevgi ve Nezaket Dolu İletişim"
+      },
+      {
+        "number": 3,
+        "title": "3. Ev İşlerinde Yardımlaşma ve Sorumluluk"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Hz. Hatice ile Örnek Evlilik Hayatı",
+    "content": "<ul><li>Peygamberimiz ilk evliliğini <mark>Hz. Hatice</mark> ile gerçekleştirmiş ve onunla ömür boyu süren bir hayat arkadaşlığı kurmuştur.</li><li>İlk vahiy geldiğinde yaşanan heyecanı ilk olarak Hz. Hatice ile paylaşmış, ondan büyük bir <mark>vefa</mark> ve destek görmüştür.</li><li>Hz. Hatice'nin vefatından sonra bile onu her zaman rahmetle anmış, dostlarına ve akrabalarına ikramda bulunarak ahde vefa göstermiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-ZbuhKsMwd4wNNdqKjmix-10-1",
+        "question": "Peygamberimizin ilk eşi kimdir?",
+        "options": [
+          "Hz. Hatice",
+          "Hz. Aişe",
+          "Hz. Fatıma",
+          "Hz. Hatice binti Huveylid"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-ZbuhKsMwd4wNNdqKjmix-10-2",
+        "question": "Sevgi ve dostluk bağını sürdürmeye ne ad verilir?",
+        "options": [
+          "Nezaket",
+          "Vefa",
+          "Nikah",
+          "Sorumluluk"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-ZbuhKsMwd4wNNdqKjmix-10-3",
+        "question": "Peygamberimiz ilk vahiy heyecanını ilk olarak kiminle paylaşmıştır?",
+        "options": [
+          "Hz. Aişe",
+          "Hz. Ebubekir",
+          "Hz. Hatice",
+          "Hz. Ali"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Hz. Aişe ile Sevgi ve Nezaket Dolu İletişim",
+    "content": "<ul><li>Hz. Hatice'nin vefatından sonra <mark>Hz. Aişe</mark> ile dokuz yıl süren örnek bir evlilik hayatı yaşamıştır.</li><li>Eşine karşı son derece nazik davranmış, ona 'Uveyş' ve 'Hümeyra' gibi güzel ve tatlı sözlerle hitap etmiştir.</li><li>Eşlerinin isteklerine değer vermiş, Habeşlilerin gösterisini izlemek isteyen Hz. Aişe'nin bu isteğini geri çevirmemiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Peygamberimiz eşlerine karşı her zaman sevgi ve [1] ile yaklaşmıştır.\nEv içindeki sorumlulukları paylaşarak eşine [2] etmiştir.\nİnsanların en hayırlısının ailesine karşı en hayırlı olan kişi olduğunu [3]miştir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "vefa",
+        "hint": "Sevgi ve dostluk bağını sürdürme erdemidir."
+      },
+      {
+        "id": "2",
+        "targetWord": "yardım",
+        "hint": "Ev işlerinde eşine destek olma durumudur."
+      },
+      {
+        "id": "3",
+        "targetWord": "vurgula",
+        "hint": "Önemini belirtmek, altını çizmek anlamındadır."
+      }
+    ],
+    "distractors": [
+      "sabır",
+      "adalet"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Ev İşlerinde Yardımlaşma ve Sorumluluk",
+    "content": "<ul><li>Peygamberimiz evde oturan ve sadece emir veren biri olmamış, aksine <mark>sorumluluk</mark> bilinciyle hareket etmiştir.</li><li>Elbisesini temizler, koyununu sağıverir ve kendi işlerini bizzat kendisi görerek eşine ev işlerinde yardımcı olurdu.</li><li>'Sizin en hayırlınız ailesine karşı en hayırlı olanınızdır' hadisiyle aileye verilen değeri ve güzel ahlakı vurgulamıştır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-ZbuhKsMwd4wNNdqKjmix-14-1",
+        "question": "Aşağıdakilerden hangisi Peygamberimizin evdeki tutumlarından biri değildir?",
+        "options": [
+          "Sadece kendi isteklerinin yapılmasını istemek",
+          "Kendi işlerini kendisi görmek",
+          "Elbisesini temizlemek",
+          "Eşine ev işlerinde yardımcı olmak"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-ZbuhKsMwd4wNNdqKjmix-14-2",
+        "question": "Peygamberimiz Hz. Aişe'ye hitap ederken hangi sevgi sözcüklerini kullanmıştır?",
+        "options": [
+          "Tahire",
+          "Uveyş ve Hümeyra",
+          "Zehra",
+          "Ümmü Seleme"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-ZbuhKsMwd4wNNdqKjmix-14-3",
+        "question": "Peygamberimizin 'Sizin en hayırlınız ailesine karşı en hayırlı olanınızdır' sözü neyi vurgular?",
+        "options": [
+          "Ticarette dürüst olmayı",
+          "İlim öğrenmenin faziletini",
+          "Aileye verilen değeri ve güzel ahlakı",
+          "Yolculuk adabını"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-ZbuhKsMwd4wNNdqKjmix-14-4",
+        "question": "Hz. Hatice'nin vefatından sonra Peygamberimizin onun arkadaşlarını unutmamasını hangi kavram açıklar?",
+        "options": [
+          "İsraf",
+          "Kibir",
+          "Sabır",
+          "Vefa"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-ZbuhKsMwd4wNNdqKjmix-14-5",
+        "question": "Başkalarına karşı saygılı ve kibar davranma anlamına gelen kavram hangisidir?",
+        "options": [
+          "Nezaket",
+          "Cesaret",
+          "Cömertlik",
+          "Adalet"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Aile",
+        "definition": "Bireylerin sevgi, saygı ve güven temelinde bir araya geldiği topluluk"
+      },
+      {
+        "term": "Nikah",
+        "definition": "Evlilik bağı kurma"
+      },
+      {
+        "term": "Hz. Hatice",
+        "definition": "Peygamberimizin ilk eşi"
+      },
+      {
+        "term": "Vefa",
+        "definition": "Sevgi ve dostluk bağını sürdürme"
+      },
+      {
+        "term": "Hz. Aişe",
+        "definition": "Peygamberimizin Hz. Hatice'den sonraki eşi"
+      },
+      {
+        "term": "Nezaket",
+        "definition": "Başkalarına karşı saygılı ve kibar davranma"
+      },
+      {
+        "term": "Sorumluluk",
+        "definition": "Üstlenilen görevi yerine getirme yükümlülüğü"
+      },
+      {
+        "term": "Ehlibeyt",
+        "definition": "Peygamberimizin ev halkı ve aile bireyleri"
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Aile\"",
+        "scrambledWord": "AELİ",
+        "correctAnswer": "Aile"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Nikah\"",
+        "scrambledWord": "KHNİA",
+        "correctAnswer": "Nikah"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hz. Hatice\"",
+        "scrambledWord": ".HZ CHİEAT",
+        "correctAnswer": "Hz. Hatice"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vefa\"",
+        "scrambledWord": "EAFV",
+        "correctAnswer": "Vefa"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hz. Aişe\"",
+        "scrambledWord": "ZH. İAEŞ",
+        "correctAnswer": "Hz. Aişe"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Nezaket\"",
+        "scrambledWord": "NTEAZEK",
+        "correctAnswer": "Nezaket"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sorumluluk\"",
+        "scrambledWord": "UKSOUURLML",
+        "correctAnswer": "Sorumluluk"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ehlibeyt\"",
+        "scrambledWord": "HLİETEYB",
+        "correctAnswer": "Ehlibeyt"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Eş Olarak Peygamberimiz - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Peygamberimiz eşleriyle sevgi, saygı ve vefa dolu ilişkiler kurmuştur.",
+      "Ev işlerinde eşine yardımcı olmuş, kendi söküğünü dikip işlerini kendisi görmüştür.",
+      "Hz. Hatice ve Hz. Aişe'ye karşı her zaman nazik ve kibar davranmıştır.",
+      "Ailenin önemini 'Sizin en hayırlınız ailesine karşı en hayırlı olanınızdır' sözüyle vurgulamıştır.",
+      "Eşlerin birbirleri üzerindeki haklarına riayet etmiş ve kimseyi ihmal etmemiştir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Aile",
+        "definition": "Bireylerin sevgi, saygı ve güven temelinde bir araya geldiği topluluk"
+      },
+      {
+        "concept": "Nikah",
+        "definition": "Evlilik bağı kurma"
+      },
+      {
+        "concept": "Hz. Hatice",
+        "definition": "Peygamberimizin ilk eşi"
+      },
+      {
+        "concept": "Vefa",
+        "definition": "Sevgi ve dostluk bağını sürdürme"
+      },
+      {
+        "concept": "Hz. Aişe",
+        "definition": "Peygamberimizin Hz. Hatice'den sonraki eşi"
+      },
+      {
+        "concept": "Nezaket",
+        "definition": "Başkalarına karşı saygılı ve kibar davranma"
+      },
+      {
+        "concept": "Sorumluluk",
+        "definition": "Üstlenilen görevi yerine getirme yükümlülüğü"
+      },
+      {
+        "concept": "Ehlibeyt",
+        "definition": "Peygamberimizin ev halkı ve aile bireyleri"
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 2. Eş Olarak Peygamberimiz Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Peygamberimizin eş olma bilincini yansıtan temel özellikler:",
+    "categories": [
+      {
+        "name": "Güzel Ahlak ve Nezaket",
+        "badge": "Nezaket",
+        "color": "emerald",
+        "items": [
+          "Tatlı sözle hitap etme",
+          "Kibar davranma",
+          "İstekleri geri çevirmeme"
+        ]
+      },
+      {
+        "name": "Yardımlaşma ve Sorumluluk",
+        "badge": "Sorumluluk",
+        "color": "amber",
+        "items": [
+          "Ev işlerine yardım",
+          "Kendi işini görme",
+          "Haklara riayet etme"
+        ]
+      },
+      {
+        "name": "Vefa ve Sadakat",
+        "badge": "Vefa",
+        "color": "indigo",
+        "items": [
+          "Hz. Hatice'yi unutmama",
+          "Dostlarına ikramda bulunma",
+          "Anıları yaşatma"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Peygamberimiz ailesine karşı çok nazik davranırdı",
+    "scrambledSentence": "karşı nazik Peygamberimiz çok ailesine davranırdı",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Eşine ev işlerinde her zaman yardımcı olurdu",
+    "scrambledSentence": "olurdu işlerinde zaman ev yardımcı her Eşine",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Vefa göstermek aile bağlarını daima kuvvetlendirir",
+    "scrambledSentence": "aile daima Vefa göstermek kuvvetlendirir bağlarını",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Peygamberimiz ev işlerinde eşine asla yardım etmezdi.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Peygamberimiz Hz. Hatice'ye vefatından sonra bile vefa göstermiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Hz. Aişe mescitteki gösteriyi izlemek istediğinde Peygamberimiz ona izin vermemiştir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Peygamberimizin 'Bana onun sevgisi bahşedildi' diyerek övdüğü ilk eşi kimdir?",
+    "options": [
+      "Hz. Aişe",
+      "Hz. Hafsa",
+      "Hz. Zeynep",
+      "Hz. Hatice"
+    ],
+    "correctAnswer": "Hz. Hatice",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Aşağıdakilerden hangisi Peygamberimizin aile hayatı için söylenemez?",
+    "options": [
+      "Sert ve kuralcı bir tutumu vardı",
+      "Sevgi ve güven hakimdi",
+      "Eşlerine karşı çok vefalıydı",
+      "Hak ve adalete önem verirdi"
+    ],
+    "correctAnswer": "Sert ve kuralcı bir tutumu vardı",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Peygamberimiz gece ibadeti için eşi Hz. Aişe'den ne yapmıştır?",
+    "options": [
+      "Haber vermemiştir",
+      "İzin istemiştir",
+      "Sessizce çıkmıştır",
+      "Zorla uyandırmıştır"
+    ],
+    "correctAnswer": "İzin istemiştir",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Peygamberimiz ilk eşi ___ ile uzun yıllar huzurlu bir hayat yaşamıştır.",
+    "options": [
+      "Hz. Aişe",
+      "Hz. Fatıma",
+      "Hz. Hatice",
+      "Hz. Zeynep"
+    ],
+    "correctAnswer": "Hz. Hatice",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Sevgi ve dostluk bağını sürdürmeye ___ denir.",
+    "options": [
+      "nezaket",
+      "nikah",
+      "sorumluluk",
+      "vefa"
+    ],
+    "correctAnswer": "vefa",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Peygamberimiz eşlerine karşı daima ___ ve kibar davranmıştır.",
+    "options": [
+      "nazik",
+      "sert",
+      "soğuk",
+      "mesafeli"
+    ],
+    "correctAnswer": "nazik",
     "isPublished": true
   }
 ]

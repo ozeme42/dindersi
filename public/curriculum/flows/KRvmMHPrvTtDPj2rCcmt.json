@@ -1,9 +1,543 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "İnternette veya sosyal medyada gördüğümüz her bilgiyi hemen doğru kabul etmek neden tehlikelidir?",
+    "thoughtStarter": "Bilgi kirliliği karşısında doğru ve güvenilir bilgiye ulaşmanın İslam'daki yerini birlikte tartışalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "İslam'ın bilgiye verdiği önemi ve ilmin temel anlamını kavrayabileceksiniz.",
+      "İmam Buhari gibi büyük âlimlerin hayatından ilim yolculuğunu ve fedakarlıklarını açıklayabileceksiniz.",
+      "İlim ile amel arasındaki ilişkiyi kurarak doğru bilginin hayatımıza katacağı değerleri yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "İlim",
+        "definition": ""
+      },
+      {
+        "concept": "Âlim",
+        "definition": ""
+      },
+      {
+        "concept": "Hikmet",
+        "definition": ""
+      },
+      {
+        "concept": "Tefekkür",
+        "definition": ""
+      },
+      {
+        "concept": "Amel",
+        "definition": ""
+      },
+      {
+        "concept": "Sadaka-i Cariye",
+        "definition": ""
+      },
+      {
+        "concept": "Cehalet",
+        "definition": ""
+      },
+      {
+        "concept": "Beytülhikme",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Sunum: Müslüman İlim ile Yücelir",
     "pdfUrl": "/uploads/pdfs/notebooklm/6-tdb-4-2-ilim-ile-yucelen-musluman.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "İslam dini bilgiye büyük önem verir ve Müslüman ilimle yücelir.",
+    "scrambledSentence": "verir İslam büyük ve dini önem Müslüman yücelir. bilgiye ilimle",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. Müslüman İlim ile Yücelir - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. İslam'da İlmin Değeri ve Önemi"
+      },
+      {
+        "number": 2,
+        "title": "2. İmam Buhari'nin İlim Yolculuğu"
+      },
+      {
+        "number": 3,
+        "title": "3. İlim ile Amelin Birlikteliği"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. İslam'da İlmin Değeri ve Önemi",
+    "content": "<ul><li>İslam'ın ilk emri <mark>Oku!</mark> olmuştur; bu da dinimizin bilgiye dayandığını gösterir.</li><li>İlim öğrenmek kadın ve erkek her Müslümana <mark>farzdır</mark>.</li><li>Kur'an-ı Kerim'de bilenlerle bilmeyenlerin bir olmayacağı vurgulanarak ilim sahiplerinin derecesi yükseltilmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-KRvmMHPrvTtDPj2rCcmt-10-1",
+        "question": "Kur'an-ı Kerim'in ilk emri hangi kelimeyle başlar?",
+        "options": [
+          "Oku!",
+          "Yaz!",
+          "Düşün!",
+          "Çalış!"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-KRvmMHPrvTtDPj2rCcmt-10-2",
+        "question": "Aşağıdakilerden hangisi ilmin sözlük anlamları arasında yer almaz?",
+        "options": [
+          "Bilgi",
+          "Cehalet",
+          "Marifet",
+          "Haber"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-KRvmMHPrvTtDPj2rCcmt-10-3",
+        "question": "İslam dininde ilim öğrenmek kimler için farzdır?",
+        "options": [
+          "Sadece erkekler için",
+          "Sadece kadınlar için",
+          "Kadın ve erkek her Müslümana",
+          "Yalnızca alimler için"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. İmam Buhari'nin İlim Yolculuğu",
+    "content": "<ul><li>Büyük hadis âlimi <mark>İmam Buhari</mark> doğru bilgiye ulaşmak için şehir şehir dolaşmıştır.</li><li>1080 farklı hoca ile görüşmüş, duyduğu bilgileri titizlikle araştırarak <mark>Sahih-i Buhari</mark> eserini kaleme almıştır.</li><li>Onun hayatı ilmin ancak emek, sabır ve büyük bir <mark>fedakarlıkla</mark> elde edileceğini göstermektedir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "İslam'da gerçeğe uygun kesin bilgiye [1] denir ve bu bilgi insanı aydınlatır.\nÖğrenilen bilginin davranışa dönüştürülmesine ise [2] adı verilir.\nBilgisizlik durumunu ifade eden kavram ise [3] olarak tanımlanır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "ilim",
+        "hint": "Gerçeğe uygun kesin bilgi"
+      },
+      {
+        "id": "2",
+        "targetWord": "amel",
+        "hint": "Bilginin eyleme dönüşmesi"
+      },
+      {
+        "id": "3",
+        "targetWord": "cehalet",
+        "hint": "Bilgisizlik durumu"
+      }
+    ],
+    "distractors": [
+      "hikmet",
+      "tefekkür"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. İlim ile Amelin Birlikteliği",
+    "content": "<ul><li>Müslüman öğrendiği bilgiyi hayata geçirmeli, yani <mark>amel</mark> ile taçlandırmalıdır.</li><li>İlim insanı Rabbine karşı daha saygılı hale getirmeli ve <mark>ahlakını</mark> güzelleştirmelidir.</li><li>Faydalı ilim peşinden koşulmalı, <mark>cehalet</mark> ve faydasız bilgilerden sakınılmalıdır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-KRvmMHPrvTtDPj2rCcmt-14-1",
+        "question": "İmam Buhari'nin en meşhur eseri hangisidir?",
+        "options": [
+          "Sahih-i Buhari",
+          "Tefsir-i Kebir",
+          "El-Muvatta",
+          "Riyazü's-Salihin"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-KRvmMHPrvTtDPj2rCcmt-14-2",
+        "question": "Aşağıdakilerden hangisi İmam Buhari'nin özelliklerinden biri değildir?",
+        "options": [
+          "Güçlü hafıza",
+          "Aceleci kararlar verme",
+          "Titizlik ve araştırma",
+          "Sabırlı ilim yolculuğu"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-KRvmMHPrvTtDPj2rCcmt-14-3",
+        "question": "Öğrenilen bilginin hayata geçirilmesini ifade eden kavram aşağıdakilerden hangisidir?",
+        "options": [
+          "Cehalet",
+          "Tefekkür",
+          "Amel",
+          "Beytülhikme"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-KRvmMHPrvTtDPj2rCcmt-14-4",
+        "question": "İlim ile ilgili aşağıdaki ayet veya hadis yorumlarından hangisi yanlıştır?",
+        "options": [
+          "İlim öğrenmek ibadet sayılır.",
+          "Bilenlerle bilmeyenler bir değildir.",
+          "İlim insanı Allah'a yakınlaştırır.",
+          "İlim sadece dünyaya ait işler için öğrenilir."
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-KRvmMHPrvTtDPj2rCcmt-14-5",
+        "question": "İlim sahibi olan ve öğrendikleriyle hayatına yön veren kişiye ne denir?",
+        "options": [
+          "Âlim",
+          "Cahil",
+          "Gezgin",
+          "Tüccar"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "İlim",
+        "definition": "Gerçeğe uygun kesin bilgi ve bu süreç sonunda elde edilen zihinsel birikimdir."
+      },
+      {
+        "term": "Âlim",
+        "definition": "İlim sahibi olan, derin bilgiye erişmiş ve öğrendikleriyle hayatına yön veren kimsedir."
+      },
+      {
+        "term": "Hikmet",
+        "definition": "Varlıkların arkasındaki derin anlamı kavrama ve doğru bilgiye ulaşma yetisidir."
+      },
+      {
+        "term": "Tefekkür",
+        "definition": "Allah'ın yarattığı evreni derinlemesine düşünerek ibret alma ibadetidir."
+      },
+      {
+        "term": "Amel",
+        "definition": "Öğrenilen ilmin hayata geçirilmesi, eyleme ve ahlaki davranışlara dönüştürülmesidir."
+      },
+      {
+        "term": "Sadaka-i Cariye",
+        "definition": "Kişi öldükten sonra da sevabı devam eden faydalı ilmi eserler bırakmaktır."
+      },
+      {
+        "term": "Cehalet",
+        "definition": "Gerçeği bilmeme, bilgisizlik veya bilmediği halde biliyormuş gibi hareket etme durumudur."
+      },
+      {
+        "term": "Beytülhikme",
+        "definition": "Bağdat'ta kurulan büyük kütüphane ve bilimsel araştırma merkezidir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İlim\"",
+        "scrambledWord": "İMİL",
+        "correctAnswer": "İlim"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Âlim\"",
+        "scrambledWord": "LÂMİ",
+        "correctAnswer": "Âlim"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hikmet\"",
+        "scrambledWord": "HMEİKT",
+        "correctAnswer": "Hikmet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tefekkür\"",
+        "scrambledWord": "EKERFKÜT",
+        "correctAnswer": "Tefekkür"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Amel\"",
+        "scrambledWord": "AELM",
+        "correctAnswer": "Amel"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sadaka-i Cariye\"",
+        "scrambledWord": "-ASKAİAD CYEARİ",
+        "correctAnswer": "Sadaka-i Cariye"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cehalet\"",
+        "scrambledWord": "HEECTLA",
+        "correctAnswer": "Cehalet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Beytülhikme\"",
+        "scrambledWord": "HİYÜMKBLEET",
+        "correctAnswer": "Beytülhikme"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Müslüman İlim ile Yücelir - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "İslam'ın ilk emri 'Oku!' olup, dinimiz bilgiye ve ilme büyük önem vermiştir.",
+      "İlim öğrenmek kadın ve erkek her Müslümana farz kılınmıştır.",
+      "İmam Buhari doğru bilgiye ulaşmak için yüzlerce hoca ile görüşmüş ve fedakarlık yapmıştır.",
+      "İlim sadece bilmek değil, öğrenilen bilgiyi amel ile hayata geçirmektir.",
+      "Faydalı ilim insanı olgunlaştırır, ahlakını güzelleştirir ve Allah'a yakınlaştırır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "İlim",
+        "definition": "Gerçeğe uygun kesin bilgi ve bu süreç sonunda elde edilen zihinsel birikimdir."
+      },
+      {
+        "concept": "Âlim",
+        "definition": "İlim sahibi olan, derin bilgiye erişmiş ve öğrendikleriyle hayatına yön veren kimsedir."
+      },
+      {
+        "concept": "Hikmet",
+        "definition": "Varlıkların arkasındaki derin anlamı kavrama ve doğru bilgiye ulaşma yetisidir."
+      },
+      {
+        "concept": "Tefekkür",
+        "definition": "Allah'ın yarattığı evreni derinlemesine düşünerek ibret alma ibadetidir."
+      },
+      {
+        "concept": "Amel",
+        "definition": "Öğrenilen ilmin hayata geçirilmesi, eyleme ve ahlaki davranışlara dönüştürülmesidir."
+      },
+      {
+        "concept": "Sadaka-i Cariye",
+        "definition": "Kişi öldükten sonra da sevabı devam eden faydalı ilmi eserler bırakmaktır."
+      },
+      {
+        "concept": "Cehalet",
+        "definition": "Gerçeği bilmeme, bilgisizlik veya bilmediği halde biliyormuş gibi hareket etme durumudur."
+      },
+      {
+        "concept": "Beytülhikme",
+        "definition": "Bağdat'ta kurulan büyük kütüphane ve bilimsel araştırma merkezidir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 2. Müslüman İlim ile Yücelir Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "İlim yolculuğunun temel kavramlarını ve pratik yansımalarını inceleyelim:",
+    "categories": [
+      {
+        "name": "Bilgi Boyutu",
+        "badge": "İlim & Hikmet",
+        "color": "emerald",
+        "items": [
+          "İlim",
+          "Âlim",
+          "Hikmet"
+        ]
+      },
+      {
+        "name": "Uygulama Boyutu",
+        "badge": "Amel & Ahlak",
+        "color": "amber",
+        "items": [
+          "Amel",
+          "Tefekkür",
+          "Sadaka-i Cariye"
+        ]
+      },
+      {
+        "name": "Sakınılacaklar",
+        "badge": "Uzak Durma",
+        "color": "indigo",
+        "items": [
+          "Cehalet",
+          "Kibir",
+          "Faydasız Bilgi"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "İlim öğrenmek her Müslümana farzdır.",
+    "scrambledSentence": "öğrenmek her farzdır. İlim Müslümana",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "İmam Buhari hadis alanında çalışmıştır.",
+    "scrambledSentence": "İmam çalışmıştır. Buhari alanında hadis",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Müslüman öğrendiği bilgiyi hayata geçirmelidir.",
+    "scrambledSentence": "öğrendiği Müslüman hayata geçirmelidir. bilgiyi",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "İslam'da ilim tahsili ibadet sayılır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "İmam Buhari duyduğu her bilgiyi araştırmadan hemen kabul etmiştir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "İlim insanı Rabbine karşı daha bilinçli hale getirir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi ilmin insana kattığı değerlerden biri olamaz?",
+    "options": [
+      "Doğru ile yanlışı ayırt etmeyi sağlar.",
+      "İbadetleri bilinçli yapmaya yardımcı olur.",
+      "Davranışları güzelleştirir.",
+      "Kişiyi kibirli ve gururlu yapar."
+    ],
+    "correctAnswer": "Kişiyi kibirli ve gururlu yapar.",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "İmam Buhari'nin hayatından çıkarılacak en temel ders aşağıdakilerden hangisidir?",
+    "options": [
+      "İlim için emek, sabir ve gayret gerekir.",
+      "İlim kolay yoldan elde edilir.",
+      "Sadece bir hocadan ders almak yeterlidir.",
+      "Seyahat etmek ilme zarar verir."
+    ],
+    "correctAnswer": "İlim için emek, sabir ve gayret gerekir.",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Gerçeği bilmeme ve bilgisizlik durumu hangi kavramla ifade edilir?",
+    "options": [
+      "Tefekkür",
+      "Cehalet",
+      "Hikmet",
+      "Amel"
+    ],
+    "correctAnswer": "Cehalet",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "İslam dininde ilk vahiy ___ emriyle başlamıştır.",
+    "options": [
+      "Yaz!",
+      "Dinle!",
+      "Oku!",
+      "Konuş!"
+    ],
+    "correctAnswer": "Oku!",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Öğrenilen ilmin eyleme ve güzel ahlaka dönüştürülmesine ___ denir.",
+    "options": [
+      "cehalet",
+      "tefekkür",
+      "hikmet",
+      "amel"
+    ],
+    "correctAnswer": "amel",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "İmam Buhari'nin titizlikle kaleme aldığı güvenilir hadis kitabı ___ olarak bilinir.",
+    "options": [
+      "Sahih-i Buhari",
+      "El-Muvatta",
+      "Tefsir-i Kebir",
+      "Riyazü's-Salihin"
+    ],
+    "correctAnswer": "Sahih-i Buhari",
     "isPublished": true
   }
 ]

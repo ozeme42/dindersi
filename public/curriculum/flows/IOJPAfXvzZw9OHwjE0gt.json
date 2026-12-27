@@ -1,9 +1,543 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Sizce \"Bugünkü işi yarına bırakma.\" atasözü irade ve sorumluluk kavramlarıyla nasıl bir ilişki içindedir?",
+    "thoughtStarter": "Günlük hayatımızda erteleme alışkanlığının irademizi nasıl zayıflattığını düşünerek tartışalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "İrade ve cüzi irade kavramlarının insan hayatındaki yerini kavrayabileceksiniz.",
+      "Müslüman'ın iradesini bilinçli kullanması ile sorumluluk arasındaki ilişkiyi açıklayabileceksiniz.",
+      "Zaman, sağlık ve ibadetler konusunda iradeli davranmanın önemini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "İrade",
+        "definition": ""
+      },
+      {
+        "concept": "Cüzi İrade",
+        "definition": ""
+      },
+      {
+        "concept": "Külli İrade",
+        "definition": ""
+      },
+      {
+        "concept": "Akıl",
+        "definition": ""
+      },
+      {
+        "concept": "Özgürlük",
+        "definition": ""
+      },
+      {
+        "concept": "Sorumluluk",
+        "definition": ""
+      },
+      {
+        "concept": "Azim",
+        "definition": ""
+      },
+      {
+        "concept": "Tevekkül",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "isPublished": true
+  },
+  {
     "type": "pdfSlide",
     "title": "📓 NotebookLM Sunum: Müslüman İrade Sahibidir",
     "pdfUrl": "/uploads/pdfs/notebooklm/6-tdb-4-1-irade-sahibi-musluman.pdf",
     "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Müslüman akıl ve irade sahibi olarak eylemlerinden sorumlu bilinçli bir varlıktır.",
+    "scrambledSentence": "irade bir olarak ve akıl bilinçli sorumlu eylemlerinden sahibi varlıktır. Müslüman",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1. Müslüman İrade Sahibidir - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. İrade ve İnsan"
+      },
+      {
+        "number": 2,
+        "title": "2. Müslüman İradesine Sahip Çıkar"
+      },
+      {
+        "number": 3,
+        "title": "3. Zaman, Sağlık ve Emanet Bilinci"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. İrade ve İnsan",
+    "content": "<ul><li>İnsan; düşünebilen, karar veren ve davranışlarını seçen şerefli bir varlıktır.</li><li>Seçeneklerden birini bilinçli biçimde tercih etmeyi sağlayan zihinsel güce <mark>irade</mark> denir.</li><li>Yüce Allah insanı <mark>akıl ve irade</mark> sahibi yaratarak doğru yolu göstermiş ve tercihi ona bırakmıştır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-IOJPAfXvzZw9OHwjE0gt-10-1",
+        "question": "Aşağıdakilerden hangisi iradenin tanımı olarak doğrudur?",
+        "options": [
+          "Allah'ın her şeyi kuşatan sınırsız dilemesi",
+          "Dileme, seçme, karar verme ve tercihte bulunma gücü",
+          "İnsanın doğruyu yanlıştan ayırt edememesi durumu",
+          "Sadece fiziksel hareketleri yöneten kas gücü"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-IOJPAfXvzZw9OHwjE0gt-10-2",
+        "question": "İnsanı dinen sorumlu kılan iki temel unsur hangileridir?",
+        "options": [
+          "Zenginlik ve güç",
+          "Külli irade ve kader",
+          "Akıl ve cüzi irade",
+          "Yaş ve fiziksel boy"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-IOJPAfXvzZw9OHwjE0gt-10-3",
+        "question": "Aşağıdakilerden hangisi güçlü bir iradenin göstergesidir?",
+        "options": [
+          "Sorumlulukları sürekli ertelemek",
+          "Tembelliği alışkanlık hâline getirmek",
+          "Her isteğini anında yerine getirmek",
+          "Öfke anında kendine hâkim olmak"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Müslüman İradesine Sahip Çıkar",
+    "content": "<ul><li>Müslüman hayatını gelişigüzel değil değerlerine göre bilinçli yaşar.</li><li>Öfke anında kendine hâkim olmak ve nefsine uymamak güçlü bir iradenin göstergesidir.</li><li>İbadetleri düzenli yapmak ve sorumlulukları ertelememek iradeyi güçlendirir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Yüce Allah insanı akıl ve [1] sahibi olarak yaratmıştır.\nMüslüman hayatını anlık isteklerine göre değil, [2] göre yönlendirir.\nGüçlü bir irade, sabırla kazanılan güzel [3] sonucudur.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "irade",
+        "hint": "Dileme ve seçme yetisi"
+      },
+      {
+        "id": "2",
+        "targetWord": "değerlerine",
+        "hint": "Ahlaki ve dini ölçüler"
+      },
+      {
+        "id": "3",
+        "targetWord": "alışkanlıkların",
+        "hint": "Sürekli yapılan güzel davranışlar"
+      }
+    ],
+    "distractors": [
+      "külli",
+      "tembellik"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Zaman, Sağlık ve Emanet Bilinci",
+    "content": "<ul><li>Bedenimiz, sağlığımız ve boş vaktimiz Yüce Allah'ın bize emanetidir.</li><li>Peygamberimiz sağlık ve boş vaktin değerini bilmenin önemine dikkat çekmiştir.</li><li>Güzel alışkanlıklar küçük ama her gün sürdürülen düzenli davranışlarla kazanılır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-IOJPAfXvzZw9OHwjE0gt-14-1",
+        "question": "Allah'ın her şeyi kuşatan, sınırsız ve mutlak dileme yetisine ne denir?",
+        "options": [
+          "Cüzi İrade",
+          "Külli İrade",
+          "Özgürlük",
+          "Sorumluluk"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-IOJPAfXvzZw9OHwjE0gt-14-2",
+        "question": "Aşağıdaki hadislerin hangisinde asıl gücün nefse hâkim olmak olduğu vurgulanmıştır?",
+        "options": [
+          "İki nimet vardır ki insanların çoğu onların kıymetini bilme konusunda aldanmıştır.",
+          "İnsan ancak çabasının sonucunu elde eder.",
+          "Güçlü kimse güreşte rakibini yenen değil öfke anında kendisine hâkim olandır.",
+          "Allah katında en sevimli amel, az da olsa devamlı olanıdır."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-IOJPAfXvzZw9OHwjE0gt-14-3",
+        "question": "Müslüman'ın iradesini doğru kullanmasıyla ilgili aşağıdakilerden hangisi söylenemez?",
+        "options": [
+          "Ödevlerini vaktinde yapar.",
+          "Zamanını iyi değerlendirir.",
+          "Sorumluluklarının bilincindedir.",
+          "Görevlerini sürekli erteler ve zamana bırakır."
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-IOJPAfXvzZw9OHwjE0gt-14-4",
+        "question": "Peygamber Efendimizin kıymetinin bilinmesi konusunda uyardığı iki önemli nimet hangileridir?",
+        "options": [
+          "Sağlık ve boş vakit",
+          "Mal ve mülk",
+          "Gençlik ve yaşlılık",
+          "Akıl ve zeka"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-IOJPAfXvzZw9OHwjE0gt-14-5",
+        "question": "İnsanın iradeli tercihleri ve kendi eylemlerinin sonuçlarını üstlenmesine ne denir?",
+        "options": [
+          "Azim",
+          "Sorumluluk",
+          "Tevekkül",
+          "Külli irade"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "İrade",
+        "definition": "Dileme, seçme, karar verme ve tercihte bulunma gücünü ifade eden zihinsel yetidir."
+      },
+      {
+        "term": "Cüzi İrade",
+        "definition": "Allah tarafından insana verilen, eylemlerini seçme imkanı tanıyan sınırlı iradedir."
+      },
+      {
+        "term": "Külli İrade",
+        "definition": "Yüce Allah'ın her şeyi kuşatan, sınırsız ve mutlak dileme yetisidir."
+      },
+      {
+        "term": "Akıl",
+        "definition": "İnsanın doğruyu yanlıştan ayırt etmesini sağlayan temel zihinsel kabiliyettir."
+      },
+      {
+        "term": "Özgürlük",
+        "definition": "Bireyin dış baskı olmadan kendi istek ve tercihlerine göre karar verebilmesidir."
+      },
+      {
+        "term": "Sorumluluk",
+        "definition": "İnsanın iradeli tercihleri ve kendi eylemlerinin sonuçlarını üstlenmesidir."
+      },
+      {
+        "term": "Azim",
+        "definition": "Bir işi başarma ve iyilikte bulunma yolunda gösterilen sarsılmaz çabadır."
+      },
+      {
+        "term": "Tevekkül",
+        "definition": "Gerekli çabayı gösterdikten sonra sonucu Allah'a bırakıp O'na güvenmektir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İrade\"",
+        "scrambledWord": "İAERD",
+        "correctAnswer": "İrade"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cüzi İrade\"",
+        "scrambledWord": "ZÜCİ İARED",
+        "correctAnswer": "Cüzi İrade"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Külli İrade\"",
+        "scrambledWord": "KÜLİL RAEİD",
+        "correctAnswer": "Külli İrade"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Akıl\"",
+        "scrambledWord": "ALIK",
+        "correctAnswer": "Akıl"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Özgürlük\"",
+        "scrambledWord": "ÜÜZRKÖLG",
+        "correctAnswer": "Özgürlük"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sorumluluk\"",
+        "scrambledWord": "SMKLRUOLUU",
+        "correctAnswer": "Sorumluluk"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Azim\"",
+        "scrambledWord": "ZMİA",
+        "correctAnswer": "Azim"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevekkül\"",
+        "scrambledWord": "KLVEÜETK",
+        "correctAnswer": "Tevekkül"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1. Müslüman İrade Sahibidir - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "İrade, insanın seçeneklerden birini bilinçli biçimde tercih etmesini sağlayan önemli bir zihinsel yetidir.",
+      "İnsanı sorumlu kılan en temel özellikler akıl sahibi olması ve cüzi iradesidir.",
+      "Müslüman hayatını anlık heveslerine göre değil, dini ve ahlaki değerlerine göre şekillendirir.",
+      "Güçlü irade; öfkeyi kontrol etmek, ibadetleri düzenli yapmak ve sorumlulukları ertelememektir.",
+      "Sağlık ve boş vakit insanın en iyi şekilde değerlendirmesi gereken en kıymetli emanetlerdendir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "İrade",
+        "definition": "Dileme, seçme, karar verme ve tercihte bulunma gücünü ifade eden zihinsel yetidir."
+      },
+      {
+        "concept": "Cüzi İrade",
+        "definition": "Allah tarafından insana verilen, eylemlerini seçme imkanı tanıyan sınırlı iradedir."
+      },
+      {
+        "concept": "Külli İrade",
+        "definition": "Yüce Allah'ın her şeyi kuşatan, sınırsız ve mutlak dileme yetisidir."
+      },
+      {
+        "concept": "Akıl",
+        "definition": "İnsanın doğruyu yanlıştan ayırt etmesini sağlayan temel zihinsel kabiliyettir."
+      },
+      {
+        "concept": "Özgürlük",
+        "definition": "Bireyin dış baskı olmadan kendi istek ve tercihlerine göre karar verebilmesidir."
+      },
+      {
+        "concept": "Sorumluluk",
+        "definition": "İnsanın iradeli tercihleri ve kendi eylemlerinin sonuçlarını üstlenmesidir."
+      },
+      {
+        "concept": "Azim",
+        "definition": "Bir işi başarma ve iyilikte bulunma yolunda gösterilen sarsılmaz çabadır."
+      },
+      {
+        "concept": "Tevekkül",
+        "definition": "Gerekli çabayı gösterdikten sonra sonucu Allah'a bırakıp O'na güvenmektir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1. Müslüman İrade Sahibidir Anlam Haritası",
+    "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
+    "description": "Müslüman'ın iradi davranışlarını ve sorumluluklarını sınıflandıralım:",
+    "categories": [
+      {
+        "name": "Zihinsel Yetiler",
+        "badge": "Kavram",
+        "color": "emerald",
+        "items": [
+          "Akıl",
+          "İrade",
+          "Cüzi İrade"
+        ]
+      },
+      {
+        "name": "Güçlü İrade Davranışları",
+        "badge": "Uygulama",
+        "color": "amber",
+        "items": [
+          "Öfkeyi kontrol etmek",
+          "Ödevleri vaktinde yapmak",
+          "Düzenli ibadet etmek"
+        ]
+      },
+      {
+        "name": "Emanet Bilinci",
+        "badge": "Değer",
+        "color": "indigo",
+        "items": [
+          "Sağlığı korumak",
+          "Boş vakti değerlendirmek",
+          "Temizliğe özen göstermek"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "İnsan akıl ve irade sahibi bir varlıktır",
+    "scrambledSentence": "İnsan varlıktır bir sahibi irade akıl ve",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Müslüman iradesini güzel ve faydalı işlerde kullanır",
+    "scrambledSentence": "faydalı kullanır iradesini güzel ve Müslüman işlerde",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Güçlü irade sabırla kazanılan güzel alışkanlıkların sonucudur",
+    "scrambledSentence": "Güçlü güzel sabırla sonucudur kazanılan alışkanlıkların irade",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "İnsan, akıl ve cüzi iradesi sayesinde yaptıkları seçimlerden sorumludur.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Müslüman, hayatını anlık isteklerine ve heveslerine göre yönlendirmelidir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Peygamberimiz öfke anında kendine hâkim olan kişinin güçlü kimse olduğunu belirtmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Müslüman'ın iradesine sahip çıktığının göstergelerinden biri olamaz?",
+    "options": [
+      "Yapılması gereken işleri sürekli ertelemek",
+      "Ödevleri ve sorumlulukları vaktinde yapmak",
+      "Zamanı faydalı işlerle değerlendirmek",
+      "İbadetleri düzenli bir şekilde yerine getirmek"
+    ],
+    "correctAnswer": "Yapılması gereken işleri sürekli ertelemek",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "\"İnsan ancak çabasının sonucunu elde eder.\" mealindeki ayet hangi kavramla doğrudan ilişkilidir?",
+    "options": [
+      "Külli irade",
+      "İrade ve çaba",
+      "Zenginlik",
+      "Tesadüf"
+    ],
+    "correctAnswer": "İrade ve çaba",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Aşağıdakilerden hangisi beden ve ruh sağlığını korumak adına Müslüman'ın yapması gerekenlerden biridir?",
+    "options": [
+      "Vaktini sürekli boş şeylerle geçirmek",
+      "Sağlığına zarar verecek alışkanlıklar edinmek",
+      "Uyku ve dinlenme düzenine dikkat etmek",
+      "Temizliğe özen göstermemek"
+    ],
+    "correctAnswer": "Uyku ve dinlenme düzenine dikkat etmek",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "İnsan, önümüzdeki seçeneklerden birini bilinçli biçimde tercih etmesini sağlayan önemli özelliğe ___ denir.",
+    "options": [
+      "külli irade",
+      "tevekkül",
+      "azim",
+      "irade"
+    ],
+    "correctAnswer": "irade",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Müslüman, hayatını anlık isteklerine göre değil ___ göre yönlendirir.",
+    "options": [
+      "değerlerine",
+      "tesadüflere",
+      "korkularına",
+      "öfkesine"
+    ],
+    "correctAnswer": "değerlerine",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "İki nimet vardır ki insanların çoğu onların kıymetini bilme konusunda aldanmıştır: Sağlık ve ___.",
+    "options": [
+      "mal",
+      "boş vakit",
+      "makam",
+      "şöhret"
+    ],
+    "correctAnswer": "boş vakit",
     "isPublished": true
   }
 ]
