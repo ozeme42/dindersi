@@ -1,0 +1,360 @@
+[
+  {
+    "id": "8h3VB7EepKD25MczAKbi",
+    "type": "concept",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Yasin Suresi"
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "OuxK5Hfq56862zth2Szz",
+    "type": "concept",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Mukatta Harfleri"
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "6CLhAwH40xAPmvkhlJvE",
+    "type": "concept",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Mahreç"
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "JLyvXlO3bFIt48t1AJ4k",
+    "type": "concept",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tecvit"
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "TrZXG1mUP2GgS2ULqSNH",
+    "type": "concept",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İzhar"
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "Go4wvk08KrCdIvDqaYqH",
+    "type": "concept",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İhfa"
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "VNObnPkvDfz4oZsPJvN6",
+    "type": "concept",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İklap"
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "HMYyU63Ow6kXbG39l94g",
+    "type": "concept",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Yüzünden Okuma"
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "OJRMvkZ7xKSGuOBpRlKY",
+    "type": "concept",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Öz Değerlendirme"
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "b4usjvUKYcSH1dckJX3a",
+    "type": "concept",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Grup Çalışması"
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "aEbetjPoZH5JUGPwjkdn",
+    "type": "definition",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Yasin Suresi",
+      "definition": "Kur'an-ı Kerim'in otuz altıncı suresi olup Mekke döneminde inmiştir ve seksen üç ayetten oluşmaktadır."
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "ucWNb0ovJWxb1qR1q3jo",
+    "type": "definition",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Mukatta Harfleri",
+      "definition": "Kur'an-ı Kerim'in bazı surelerinin başında yer alan ve ayrı ayrı okunan huruf-ı mukattadan Y ve S harfleridir."
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "sZEMIZoDZKAPKDikWxca",
+    "type": "definition",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Mahreç",
+      "definition": "Kur'an harflerinin çıkış yerleri demektir ve harflerin doğru seslendirilmesi için büyük önem taşır."
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "2K3ahlLt1aezoNMwsqU1",
+    "type": "definition",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Tecvit",
+      "definition": "Kur'an-ı Kerim'in harflerinin mahreçlerine ve kurallarına uyularak güzel bir şekilde okunmasını sağlayan ilimdir."
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "tmD2oQfqRYv4tz8tZse4",
+    "type": "definition",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "İzhar",
+      "definition": "Teneviş veya sâkin nun harfinden sonra izhar harflerinden biri geldiğinde nun sesini belli ederek okuma kuralıdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "2ImumZLOSijB991b3o3F",
+    "type": "definition",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "İhfa",
+      "definition": "Sâkin nun veya tenvinden sonra ihfa harfleri geldiğinde sesi gizeleyerek ve tutarak okuma kuralıdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "8hMxVyx5x1sa18OZT7cQ",
+    "type": "definition",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "İklap",
+      "definition": "Sâkin nun veya tenvinden sonra ba harfi geldiğinde nun sesinin mim sesine çevrilerek okunmasıdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "MmRfHc8PANLtbY9ueYyn",
+    "type": "definition",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Yüzünden Okuma",
+      "definition": "Kur'an-ı Kerim'i Mushaf'tan yani Arapça harflere bakarak takip edip sesli bir şekilde okuma becerisidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "gOsHLm1UmrwW8rWd68Dw",
+    "type": "definition",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Öz Değerlendirme",
+      "definition": "Öğrencinin Yasin suresini okuma becerisini kendi kendine eleştirel bir gözle değerlendirmesi ve takip etmesidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "ZDQUFqq6xOg4CIChaCXi",
+    "type": "definition",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Grup Çalışması",
+      "definition": "Öğrencilerin bir araya gelerek birbirlerinin okumalarını takip etmesi, yardımlaşması ve birlikte öğrenmesidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "vMGN5Ar4Q0UA5Ov2nEFA",
+    "type": "sentence",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Yasin Suresi 36. suredir."
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "GZEnOBmAFQwbD1v18gl3",
+    "type": "sentence",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Yasin Suresi 83 ayettir."
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "tdHXfsPk00a8CPIBnZQX",
+    "type": "sentence",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Yasin Suresi Mekke'de inmiştir."
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "5P6V8D89nRc3ABT2lT3r",
+    "type": "sentence",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Yasin Suresi adını Ya ve Sin harflerinden alır."
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "ykE2AsaqB0u3uhIw9Ns9",
+    "type": "sentence",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Peygamberimiz Yasin'i Kur'an'ın kalbi olarak nitelendirmiştir."
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "uA6L3R2sk2QBGQDbiley",
+    "type": "sentence",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Yasin'i okumaya abdestli başlanır."
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "l82vEyOPwvGJbjRZj9jg",
+    "type": "sentence",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Okumaya euzübesmele ile başlanır."
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "EVlmCk6A9EjTAG4BXV5T",
+    "type": "sentence",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Harflerin çıkış yerine mahreç denir."
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  },
+  {
+    "id": "ES38udRuoiSgHyEVt9zR",
+    "type": "sentence",
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Yasin'de izhar, ihfa ve iklap kuralları uygulanır."
+    },
+    "createdAt": "2026-12-27T21:05:53.244Z",
+    "updatedAt": "2026-12-27T21:05:53.244Z"
+  }
+]

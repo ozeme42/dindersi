@@ -1,0 +1,81 @@
+{
+  "concepts": [
+    "Kureyş Suresi",
+    "Kureyş Kabilesi",
+    "Mekke",
+    "Yolculuk Güvenliği",
+    "Panayır",
+    "Kâbe",
+    "Ebrehe",
+    "Kulluk",
+    "Rızık ve Bereket",
+    "Tilavet"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Kureyş Suresi",
+      "definition": "Kur'an-ı Kerim'in yüz altıncı suresi olup Mekke'de indirilen ve dört ayetten oluşan bir suredir."
+    },
+    {
+      "concept": "Kureyş Kabilesi",
+      "definition": "Hz. Peygamber'in mensup olduğu, İslam'ın tebliğine ilk muhatap olan ve Kur'an'da adı geçen büyük bir Arap kabilesidir."
+    },
+    {
+      "concept": "Mekke",
+      "definition": "Tarım ve hayvancılığa elverişli olmayan, ticaret yolları üzerinde kurulmuş kutsal bir şehirdir."
+    },
+    {
+      "concept": "Yolculuk Güvenliği",
+      "definition": "Kureyşlilerin kışın Şam'a, yazın Yemen'e yaptığı ticari seyahatlerin emniyet içinde gerçekleşmesini ifade eder."
+    },
+    {
+      "concept": "Panayır",
+      "definition": "Ukaz, Mecenne ve Zülmecaz gibi Mekke çevresinde kurularak ticaretin canlanmasına katkı sağlayan büyük pazarlardır."
+    },
+    {
+      "concept": "Kâbe",
+      "definition": "Kureyş kabilesinin bakımını üstlendiği, hac işlerini yönettiği ve ibadet edilen mukaddes evdir."
+    },
+    {
+      "concept": "Ebrehe",
+      "definition": "Yemen'den büyük bir fil ordusuyla gelerek Kâbe'ye saldıran ancak Allah'ın yardımıyla bozguna uğratılan komutandır."
+    },
+    {
+      "concept": "Kulluk",
+      "definition": "Yüce Allah'ın insanlara verdiği sayısız nimetlere karşılık O'na ibadet edip şükretmektir."
+    },
+    {
+      "concept": "Rızık ve Bereket",
+      "definition": "Allah'ın insanları açlıktan kurtarıp beslemesini ve onlara helal kazanç yolları lütfetmesini belirtir."
+    },
+    {
+      "concept": "Tilavet",
+      "definition": "Kur'an-ı Kerim ayetlerini harf, hareke ve mahreç kurallarına dikkat ederek güzel bir şekilde okumaktır."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] KUREYŞ SURESI KIMLIĞI",
+    "1. Kureyş suresi Kur'an-ı Kerim'in 106. suresidir ve Mekke'de indirilmiştir.",
+    "2. Sure dört ayetten oluşmakta olup adını ilk ayette geçen Kureyş kelimesinden almıştır.",
+    "[BAŞLIK] EKONOMIK VE SOSYAL HAYAT",
+    "3. Mekke'de tarım yapılmadığı için halk kış ve yaz yolculuklarıyla ticaret yapardı.",
+    "4. Kureyşliler kışın Şam'a, yazın ise Yemen'e güvenli ticaret seyahatleri düzenlerdi.",
+    "5. Ukaz ve Mecenne gibi panayırlar Mekke ticaretinin canlanmasında önemli rol oynardı.",
+    "[BAŞLIK] İLAHI NIMETLER VE SORUMLULUK",
+    "6. Yüce Allah Kureyşlilere ticaret kolaylığı, güvenlik ve rızık bolluğu lütfetmiştir.",
+    "7. Allah insanları açlıktan kurtarmış ve onları her çeşit korkudan emin kılmıştır.",
+    "8. Verilen bu eşsiz nimetlere karşılık insanların yalnızca Kâbe'nin Rabbine kulluk etmesi gerekir."
+  ],
+  "activitySentences": [
+    "Kureyş Suresi dört ayettir.",
+    "Kureyş Suresi Mekke'de indirilmiştir.",
+    "Kureyş Suresi adını Kureyş kelimesinden alır.",
+    "Mekke halkı geçimini ticaretle sağlardı.",
+    "Kureyşliler kışın Şam'a yolculuk yapardı.",
+    "Kureyşliler yazın Yemen'e ticaret yolculuğu düzenlerdi.",
+    "Ukaz ve Mecenne panayırları ticareti canlandırırdı.",
+    "Allah Kureyşlilere güvenlik ve rızık vermiştir.",
+    "Müminler yalnızca Kâbe'nin Rabbine kulluk eder."
+  ],
+  "updatedAt": "2026-12-27T21:05:53.182Z"
+}

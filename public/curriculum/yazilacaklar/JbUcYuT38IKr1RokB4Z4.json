@@ -1,0 +1,81 @@
+{
+  "concepts": [
+    "Nâs Suresi",
+    "Nâs",
+    "Rab",
+    "Melik",
+    "İlah",
+    "Vesvese",
+    "Muavvizeteyn",
+    "Medine Dönemi",
+    "Hat",
+    "Ezberleme"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Nâs Suresi",
+      "definition": "Kur'an-ı Kerim'in yüz on dördüncü ve son suresidir. Medine Dönemi'nde indirilmiş olup altı ayetten oluşmaktadır."
+    },
+    {
+      "concept": "Nâs",
+      "definition": "Surenin adı olan nâs kelimesi sözlükte insanlar anlamına gelir. Surede insanlara yönelik ilahi uyarılara yer verilir."
+    },
+    {
+      "concept": "Rab",
+      "definition": "Yaratan, olgunlaştıran, besleyip büyüten demektir. Ayrıca tüm varlıkları gözeten ve onların rızkını veren anlamlarına gelir."
+    },
+    {
+      "concept": "Melik",
+      "definition": "Her şeyin sahibi ve varlıklar üzerinde her türlü hakka sahip olan anlamlarına gelir. Müslümanlar bu hakikate iman ederler."
+    },
+    {
+      "concept": "İlah",
+      "definition": "Tapınılan, yüceliği karşısında hayranlık duyulan, gönülden bağlanılıp sığınılan ve duyularla idrak edilemeyen varlık demektir."
+    },
+    {
+      "concept": "Vesvese",
+      "definition": "Şeytanın aldatması ve kötü insanların etkisiyle kalbe gelen olumsuz düşünceler anlamına gelir."
+    },
+    {
+      "concept": "Muavvizeteyn",
+      "definition": "Her türlü kötülükten Allah'a sığınmayla başlayan Felak ve Nâs surelerinin ikisine birden verilen ortak isimdir."
+    },
+    {
+      "concept": "Medine Dönemi",
+      "definition": "Hz. Muhammed'in Mekke'den Medine'ye hicretinden sonra başlayan ve Nâs suresinin de indirildiği kutsal zaman dilimidir."
+    },
+    {
+      "concept": "Hat",
+      "definition": "Kur'an-ı Kerim ayetlerinin estetik ve güzel bir yazı sanatı ile kağıda veya levhalara aktarılmasıdır."
+    },
+    {
+      "concept": "Ezberleme",
+      "definition": "Kur'an-ı Kerim ayetlerini mahreç ve tecvit kurallarına dikkat ederek hafızaya kaydetme sürecidir."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] NÂS SURESININ TEMEL KÜNYESI",
+    "1. Nâs suresi Kur'an-ı Kerim'in yüz on dördüncü ve son suresidir.",
+    "2. Medine Dönemi'nde indirilmiş olup altı ayetten meydana gelmektedir.",
+    "3. Surenin adı olan nâs kelimesi sözlükte insanlar anlamına gelir.",
+    "[BAŞLIK] İLAHÎ İSIMLER VE MANALARI",
+    "4. Rab kelimesi yaratan, besleyip büyüten ve gözeten demektir.",
+    "5. Melik kelimesi her şeyin sahibi ve mutlak hakim anlamını taşır.",
+    "6. İlah kelimesi tapınılan, gönülden bağlanılıp sığınılan varlıktır.",
+    "[BAŞLIK] KORUNMA VE SÜNNET",
+    "7. Felak ve Nâs surelerine birlikte Muavvizeteyn ismi verilmektedir.",
+    "8. Peygamberimiz her gece yatmadan önce bu iki sureyi okuyarak sığınmıştır."
+  ],
+  "activitySentences": [
+    "Nâs Suresi Kur'an'ın son suresidir.",
+    "Nâs Suresi 114. suredir.",
+    "Nâs Suresi altı ayettir.",
+    "Nâs Suresi Medine Dönemi'nde inmiştir.",
+    "Nâs kelimesi insanlar anlamına gelir.",
+    "Rab yaratan ve besleyen demektir.",
+    "Melik her şeyin sahibi demektir.",
+    "Vesvese kalbe gelen olumsuz düşüncedir.",
+    "Felak ve Nâs'a Muavvizeteyn denir."
+  ],
+  "updatedAt": "2026-12-27T21:05:53.264Z"
+}

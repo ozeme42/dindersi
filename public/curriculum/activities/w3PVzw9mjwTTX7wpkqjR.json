@@ -1,0 +1,410 @@
+[
+  {
+    "id": "OLkrB2fJkHmC3TSxoaQM",
+    "type": "concept",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Kıssa"
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "FsshoWrxAjHCgBjk9Pmt",
+    "type": "concept",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Hz. Yunus"
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "J5EEMK2vdWMYYPF3gML9",
+    "type": "concept",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Ninova"
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "XCOkYqJ1J2kcSNQgcA7f",
+    "type": "concept",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tövbe"
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "74uHHTOrMQvuJR76ksUn",
+    "type": "concept",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Zelle"
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "3gHP910QK86nILSKZu4d",
+    "type": "concept",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İsmet"
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "ACBBA7szFGaDLQAUzdUW",
+    "type": "concept",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tespih"
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "4D89K33pxKRrbMS495TF",
+    "type": "concept",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Metanet"
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "bb6HPBlWm2v5XKo7imuI",
+    "type": "concept",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Kura"
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "xCWEfL0xrsIAKRdkKFDZ",
+    "type": "concept",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Putperestlik"
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "yWE8DejdjbJ0AvqjxLlf",
+    "type": "concept",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Rahmet"
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "E0UonOP9RYfFiZXeTcQo",
+    "type": "concept",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Sorumluluk"
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "mKfsSsBCbjqmzbP4qpvD",
+    "type": "definition",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Kıssa",
+      "definition": "Kur'an-ı Kerim'de geçmişteki milletlerin ve peygamberlerin başından geçen ibret verici olayları anlatan gerçek tarihî anlatılardır."
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "bcsKA1lhRLEN91quSQoQ",
+    "type": "definition",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Hz. Yunus",
+      "definition": "Kur'an-ı Kerim'de adı geçen, soyu Hz. Yakub ve Hz. İbrahim'e dayanan ve Ninova halkına peygamber olarak gönderilen mübarek bir elçidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "mvWKPzn4e7Mco8aDNQlc",
+    "type": "definition",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Ninova",
+      "definition": "Hz. Yunus'un peygamber olarak görevlendirildiği, eski adı Ninova olan Musul şehrinin ve çevresindeki bölgenin tarihî adıdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "t2vOSgTsNOQUUMlAXOXy",
+    "type": "definition",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Tövbe",
+      "definition": "Müslümanların işledikleri günahlardan dolayı pişmanlık duyarak bir daha benzer hatalara düşmemek için Allah'tan af dilemesidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "XvMeHZRDrP32HaB1zKAT",
+    "type": "definition",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Zelle",
+      "definition": "Peygamberlerin kasıtlı olmaksızın unutma, yanılma veya hata şeklinde ortaya çıkan kusurlarıdır ve kasıtlı günah işlememeleri onların ismet sıfatıyla çelişmez."
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "J4dAh77M2Xa2snRwDwpP",
+    "type": "definition",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "İsmet",
+      "definition": "Peygamberlerin günahlardan korunmuş olmalarını, özellikle kasıtlı olarak hiçbir günah işlememelerini ifade eden ilahi sıfatlarıdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "EjslviyCyYhPwKT4O4Dr",
+    "type": "definition",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Tespih",
+      "definition": "Allah'ı her türlü noksanlıklardan uzak tutmak, O'nu yüceltmek, adını anmak ve O'nun şanını takdis etmek demektir."
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "dLvoY1CjHlrxtdvjJuUf",
+    "type": "definition",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Metanet",
+      "definition": "İnsanın zorluklar, sıkıntılar ve musibetler karşısında dirençli durması, sabırlı olması ve yılmadan mücadele etmesidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "erV6MYJCApXEpzbq4avR",
+    "type": "definition",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Kura",
+      "definition": "Eşit durumdaki kişiler veya seçenekler arasından şans veya talih yoluyla birini belirlemek amacıyla yapılan adil seçim işlemidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "twlFqZGeKI0QNjDoq1yM",
+    "type": "definition",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Putperestlik",
+      "definition": "Allah'tan başka varlıklara, taştan veya tahtadan yapılmış putlara ilahlık yakıştırarak onlara ibadet etme sapkınlığıdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "b9iFU77CoQRlJTUkX36e",
+    "type": "definition",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Rahmet",
+      "definition": "Yüce Allah'ın kullarına karşı gösterdiği sonsuz merhamet, şefkat, bağışlayıcılık ve lütuf dolu yardımıdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "iHvfagFRx9pMUs9IH448",
+    "type": "definition",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Sorumluluk",
+      "definition": "İnsanın kendi davranışlarının, görevlerinin ve seçimlerinin sonuçlarını üstlenmesi, bilincinde olması ve gereğini yerine getirmesidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "9VKlMIitlZ0F7c8MaAxx",
+    "type": "sentence",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Hz. Yunus Ninova halkına gönderilmiştir."
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "SQrIEtgL8VhWYF47iuRH",
+    "type": "sentence",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Ninova halkı putperest bir topluluktu."
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "A35ESx4gRN12l4rlcwco",
+    "type": "sentence",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Hz. Yunus bindiği gemide kura ile denize atılmıştır."
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "bAL3u98gG9ong4yPlkyD",
+    "type": "sentence",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Büyük balık Hz. Yunus'u yutmuştur."
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "3dtDderTK5FRXUS1oDGh",
+    "type": "sentence",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Hz. Yunus balığın karnında tövbe etmiştir."
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "RjerMdrRgTqnS5ALiede",
+    "type": "sentence",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tövbe pişmanlık duyup af dilemektir."
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "I9Uyi3BaVkEjRx73AzTw",
+    "type": "sentence",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Zelle peygamberlerin kasıtsız hatalarıdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "KeExgjaKDstOGYySevA5",
+    "type": "sentence",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Kıssalar ibret almak için anlatılır."
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  },
+  {
+    "id": "M3yoGdKvd6eWyzOc8wHN",
+    "type": "sentence",
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Allah tövbe edenleri bağışlar."
+    },
+    "createdAt": "2026-12-27T21:05:53.167Z",
+    "updatedAt": "2026-12-27T21:05:53.167Z"
+  }
+]

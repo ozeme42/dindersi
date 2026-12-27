@@ -1,0 +1,360 @@
+[
+  {
+    "id": "rUUCZM24l75VdLjQpUka",
+    "type": "concept",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Kureyş Suresi"
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "842ShiXhaEd3qw9HAgfF",
+    "type": "concept",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Kureyş Kabilesi"
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "jwmWq9RMcdnqcb8T1OxW",
+    "type": "concept",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Mekke"
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "xvJQDvw64gawVfq5HkWM",
+    "type": "concept",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Yolculuk Güvenliği"
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "qqhQUIoAGFTPVKs9Vbz6",
+    "type": "concept",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Panayır"
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "NyCujpKloKuudho7iReL",
+    "type": "concept",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Kâbe"
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "NHyXxcNtwCBoyIddefxc",
+    "type": "concept",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Ebrehe"
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "5VmOQi5aZYQCaiQTEdbd",
+    "type": "concept",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Kulluk"
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "eRXN1G7ZAvKUf9rkd6Ok",
+    "type": "concept",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Rızık ve Bereket"
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "6TJ1yjAzgp850nZTNCZz",
+    "type": "concept",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tilavet"
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "GIo9g4De3opHNinVlmQw",
+    "type": "definition",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Kureyş Suresi",
+      "definition": "Kur'an-ı Kerim'in yüz altıncı suresi olup Mekke'de indirilen ve dört ayetten oluşan bir suredir."
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "08vaq7rjtEJw4eLLMTB0",
+    "type": "definition",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Kureyş Kabilesi",
+      "definition": "Hz. Peygamber'in mensup olduğu, İslam'ın tebliğine ilk muhatap olan ve Kur'an'da adı geçen büyük bir Arap kabilesidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "zGEBk5iOo167vp89knLF",
+    "type": "definition",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Mekke",
+      "definition": "Tarım ve hayvancılığa elverişli olmayan, ticaret yolları üzerinde kurulmuş kutsal bir şehirdir."
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "KAXzPFjPvhbBlRgBqTUH",
+    "type": "definition",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Yolculuk Güvenliği",
+      "definition": "Kureyşlilerin kışın Şam'a, yazın Yemen'e yaptığı ticari seyahatlerin emniyet içinde gerçekleşmesini ifade eder."
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "hM3Y8Zz9pwzQ82nuoLor",
+    "type": "definition",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Panayır",
+      "definition": "Ukaz, Mecenne ve Zülmecaz gibi Mekke çevresinde kurularak ticaretin canlanmasına katkı sağlayan büyük pazarlardır."
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "AIo5k3204L6YbljNsetX",
+    "type": "definition",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Kâbe",
+      "definition": "Kureyş kabilesinin bakımını üstlendiği, hac işlerini yönettiği ve ibadet edilen mukaddes evdir."
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "gasH3YwQ5XxVJ4iExTJL",
+    "type": "definition",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Ebrehe",
+      "definition": "Yemen'den büyük bir fil ordusuyla gelerek Kâbe'ye saldıran ancak Allah'ın yardımıyla bozguna uğratılan komutandır."
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "yThUOaiAN3ORdZMtgB21",
+    "type": "definition",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Kulluk",
+      "definition": "Yüce Allah'ın insanlara verdiği sayısız nimetlere karşılık O'na ibadet edip şükretmektir."
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "FNqQPMkNNjs7LxhIT0X9",
+    "type": "definition",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Rızık ve Bereket",
+      "definition": "Allah'ın insanları açlıktan kurtarıp beslemesini ve onlara helal kazanç yolları lütfetmesini belirtir."
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "lUmcVnc8IPtP1QejjkOI",
+    "type": "definition",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Tilavet",
+      "definition": "Kur'an-ı Kerim ayetlerini harf, hareke ve mahreç kurallarına dikkat ederek güzel bir şekilde okumaktır."
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "dZZzO3EJhqCMkyouSiaa",
+    "type": "sentence",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Kureyş Suresi dört ayettir."
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "uDcIcBdk4O65UAcIQhvn",
+    "type": "sentence",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Kureyş Suresi Mekke'de indirilmiştir."
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "crxA19vUaQw2z4Y1RhsY",
+    "type": "sentence",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Kureyş Suresi adını Kureyş kelimesinden alır."
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "FLINkJbnbMh5TTL4xhby",
+    "type": "sentence",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Mekke halkı geçimini ticaretle sağlardı."
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "HzJekqjnYGNqqY4fq8vt",
+    "type": "sentence",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Kureyşliler kışın Şam'a yolculuk yapardı."
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "t6kUbsdR7fYJhHpAaTR9",
+    "type": "sentence",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Kureyşliler yazın Yemen'e ticaret yolculuğu düzenlerdi."
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "fbR4etpimO6XlMB7NTS1",
+    "type": "sentence",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Ukaz ve Mecenne panayırları ticareti canlandırırdı."
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "4CiAViiCbVEWXTHbhJ2U",
+    "type": "sentence",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Allah Kureyşlilere güvenlik ve rızık vermiştir."
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  },
+  {
+    "id": "GegoDUOQVQeBi5GpXdDA",
+    "type": "sentence",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Müminler yalnızca Kâbe'nin Rabbine kulluk eder."
+    },
+    "createdAt": "2026-12-27T21:05:53.182Z",
+    "updatedAt": "2026-12-27T21:05:53.182Z"
+  }
+]

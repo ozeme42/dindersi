@@ -1,0 +1,81 @@
+{
+  "concepts": [
+    "Felak",
+    "Şer",
+    "Haset",
+    "Meal",
+    "Mucize",
+    "Tilavet",
+    "Mahreç",
+    "Tecvit",
+    "Şükür",
+    "Mümin"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Felak",
+      "definition": "Sabah anlamına gelen ve terim olarak gecenin karanlığını yaran aydınlığı ifade eden Kur'an-ı Kerim kelimesidir."
+    },
+    {
+      "concept": "Şer",
+      "definition": "Kötü, fena, bela gibi anlamlara gelen ve her türlü zararlı durumu kapsayan dini ve ahlaki bir kavramdır."
+    },
+    {
+      "concept": "Haset",
+      "definition": "Başkasının elindeki maddi ve manevi imkânları kıskanıp bu imkânları kaybetmesini istemek demektir."
+    },
+    {
+      "concept": "Meal",
+      "definition": "Kur'an-ı Kerim ayetlerinin başka bir dildeki yaklaşık anlamını yansıtma ve açıklama çabasıdır."
+    },
+    {
+      "concept": "Mucize",
+      "definition": "Peygamberlerin Allah'ın izniyle gerçekleştirdiği, insan aklını aciz bırakan olağanüstü olaylardır."
+    },
+    {
+      "concept": "Tilavet",
+      "definition": "Kur'an-ı Kerim'i kurallarına, mahreçlerine ve tecvit kaidelerine uygun olarak güzel bir sesle okumaktır."
+    },
+    {
+      "concept": "Mahreç",
+      "definition": "Kur'an harflerinin ağız ve boğaz boşluğundan çıkış noktalarını belirleyen ses bilimi kuralıdır."
+    },
+    {
+      "concept": "Tecvit",
+      "definition": "Kur'an harflerinin haklarına uyarak ve mahreçlerine dikkat ederek düzgün okumayı sağlayan ilim dalıdır."
+    },
+    {
+      "concept": "Şükür",
+      "definition": "İnsanın kendisine verilen nimetlerin sahibini bilmesi, O'na teşekkür etmesi ve memnuniyet duymasıdır."
+    },
+    {
+      "concept": "Mümin",
+      "definition": "Yüce Allah'a, peygamberlere ve İslam'ın temel inanç esaslarına kalpten inanıp bağlanan kimselerdir."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] FELAK SURESI TEMEL BILGILER",
+    "1. Felak suresi adını sabah aydınlığı anlamına gelen felak kelimesinden alır.",
+    "2. Kur'an-ı Kerim'in 113. suresi olup Mekke'de inmiştir ve 5 ayettir.",
+    "3. Surede yaratılmışların şerrinden sadece Yüce Allah'a sığınmak emredilir.",
+    "[BAŞLIK] SIĞINILAN DURUMLAR VE HASET",
+    "4. Gece karanlığının, düğümlere üfürenlerin ve hasetçinin şerrinden Allah'a sığınılır.",
+    "5. Haset, başkasının nimetini kıskanmak ve onun bu nimetleri kaybetmesini istemektir.",
+    "6. Haset ateşin odunu yaktığı gibi insanın iyi amellerini ve sevaplarını tüketir.",
+    "[BAŞLIK] OKUNUŞ VE DUA ANLAMI",
+    "7. Felak suresi namazlarda okunduğu gibi gece yatmadan önce dua niyetiyle de okunur.",
+    "8. Hz. Peygamber yatmadan önce Felak ve Nâs surelerini okuyup avuçlarına üflerdi."
+  ],
+  "activitySentences": [
+    "Felak Suresi 113. suredir.",
+    "Felak Suresi Mekke'de inmiştir.",
+    "Felak Suresi beş ayettir.",
+    "Felak sabah aydınlığı anlamına gelir.",
+    "Surede gece karanlığının şerrinden Allah'a sığınılır.",
+    "Haset başkasının nimetini kıskanmaktır.",
+    "Haset iyi amelleri tüketir.",
+    "Felak ve Nâs surelerine Muavvizeteyn denir.",
+    "Hz. Peygamber yatmadan önce Felak ve Nâs okurdu."
+  ],
+  "updatedAt": "2026-12-27T21:05:53.224Z"
+}

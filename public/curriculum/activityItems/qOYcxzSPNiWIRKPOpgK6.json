@@ -1,0 +1,360 @@
+[
+  {
+    "id": "pTodsUsFzqVlRz8yUHZR",
+    "type": "concept",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Ankebut Suresi"
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "HFAoMcKFVxVEJ2rHkhpk",
+    "type": "concept",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Müşrik"
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "ljlIsX92b8HUumvSW2CD",
+    "type": "concept",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Veli"
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "ZzPdeZbyYd0qAUObeafN",
+    "type": "concept",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "El-Veli"
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "pEMvms8wvCCcp2eDPdjU",
+    "type": "concept",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tevekkül"
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "m2nKpGPBVblfShR1C7kR",
+    "type": "concept",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İhlas"
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "7OmCQ1jOHVQiDDLL4xNn",
+    "type": "concept",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Öz İrade"
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "ginuWSp6uRGosiUvEqQc",
+    "type": "concept",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tövbe"
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "Hd5YsbzPrbUrooM8e86p",
+    "type": "concept",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Rehberlik"
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "NcnBg6DWcyNajrIJ12IW",
+    "type": "concept",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Güven ve Teslimiyet"
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "26d1gnERZBTuPoreaShh",
+    "type": "definition",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Ankebut Suresi",
+      "definition": "Kur'an-ı Kerim'in yirmi dokuzuncu suresi olup adını içerisindeki örümcek anlamına gelen ankebut kelimesinden almıştır."
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "gfCnFjaZ17xp9cqiptru",
+    "type": "definition",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Müşrik",
+      "definition": "Allah'a inandığını söylediği halde O'nun dışındaki bazı güçleri yücelterek Allah'a eş, ortak ve yardımcılar koşan kimsedir."
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "hmCjV06bWn1jFjjCrhQF",
+    "type": "definition",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Veli",
+      "definition": "Birine yardım eden, birisinin işini üzerine alıp yürüten yönetici, sığınak ve koruyucu anlamına gelen güzel bir kavramdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "omDt5yEav92F3lCPe4bL",
+    "type": "definition",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "El-Veli",
+      "definition": "Yarattığı varlıkların tüm ihtiyaçlarını karşılayan, onları koruyup gözetleyen, seven ve işlerini idare eden Allah'ın güzel bir ismidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "uHb10DnDSUKwHgdBG9IC",
+    "type": "definition",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Tevekkül",
+      "definition": "İnsanın üzerine düşen tüm gayreti gösterdikten sonra işin sonucunu Yüce Allah'a bırakması ve O'na güvenmesidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "jTTpktYnEtjgqekouGux",
+    "type": "definition",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "İhlas",
+      "definition": "Bütün ibadetlerde ve davranışlarda yalnızca Yüce Allah'ın rızasını gözetmek ve dini yalnız O'na halis kılmaktır."
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "U2AbajsadQjgY6m5HcrF",
+    "type": "definition",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Öz İrade",
+      "definition": "İnsanın kendi akıl ve iradesiyle baskı altında kalmadan doğru kararlar alabilme ve seçim yapabilme yeteneğidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "biugHjooH9WbUI9uFoSu",
+    "type": "definition",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Tövbe",
+      "definition": "İnsanın yaptığı hata ve günahlardan pişmanlık duyarak Allah'tan bağışlanma dilemesi ve bir daha yapmamaya karar vermesidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "9kGRopdSqJ0vpsfIWLmU",
+    "type": "definition",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Rehberlik",
+      "definition": "Yüce Allah'ın peygamberler ve kutsal kitaplar aracılığıyla insanlara doğru yolu göstermesi ve yol aydınlığı sağlamasıdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "uQKW8aFT7ZjJQeNAxCsd",
+    "type": "definition",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Güven ve Teslimiyet",
+      "definition": "Müslümanın Allah'ın koruma ve gözetimi altında olduğuna inanarak hayatını O'nun emirlerine uygun şekilde sürdürmesidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "MwsVZU6jeRFhsQBbXFta",
+    "type": "sentence",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Ankebut Suresi 29. suredir."
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "OzJXgyPEEmJHzXAxJego",
+    "type": "sentence",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Ankebut kelimesi örümcek anlamına gelir."
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "aloX1MqV4jKa0aYpTYFM",
+    "type": "sentence",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Ankebut Suresi adını 41. ayetten alır."
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "fyC5XKNPJu4FHtvHDJsQ",
+    "type": "sentence",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Müşrik Allah'a ortak koşan kimsedir."
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "mpBXdGcShlo4jMAlDoOK",
+    "type": "sentence",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "El-Veli Allah'ın koruyucu ismidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "5e5ykNa80mZ4nukT4riX",
+    "type": "sentence",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tevekkül çalışıp sonucu Allah'a bırakmaktır."
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "MaODBQKInXs6mUtqDO0P",
+    "type": "sentence",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Örümcek ağı görünüşte güzel olsa da çürüktür."
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "tYqk3OYeVLmbXhA9N9GA",
+    "type": "sentence",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İhlas ibadetleri yalnız Allah için yapmaktır."
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  },
+  {
+    "id": "nr5WY53tl517GH4Dapjp",
+    "type": "sentence",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tövbe pişmanlık duyup af dilemektir."
+    },
+    "createdAt": "2026-12-27T21:05:53.215Z",
+    "updatedAt": "2026-12-27T21:05:53.215Z"
+  }
+]

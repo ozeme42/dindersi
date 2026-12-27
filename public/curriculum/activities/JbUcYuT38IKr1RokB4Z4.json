@@ -1,0 +1,360 @@
+[
+  {
+    "id": "l4Q5XS16fBOiSEcdYjp9",
+    "type": "concept",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Nâs Suresi"
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "uRAmfPlKv7cqaSH3GTH8",
+    "type": "concept",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Nâs"
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "OiVjx63d9huHOAExTpJj",
+    "type": "concept",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Rab"
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "B2PYVsM6GuN1OOjqrkUt",
+    "type": "concept",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Melik"
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "buYkhwJ7J1JNFoyWqjQh",
+    "type": "concept",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İlah"
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "InfywtrJdHKJuh5oB9fm",
+    "type": "concept",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Vesvese"
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "Tpe4xdAetKYuPZf76XJ3",
+    "type": "concept",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Muavvizeteyn"
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "4lFvTEfeLrGUg631zmz0",
+    "type": "concept",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Medine Dönemi"
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "fJhKy2NEb2evk6uyaiC2",
+    "type": "concept",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Hat"
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "JyMnWAgTggjjMesX77fW",
+    "type": "concept",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Ezberleme"
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "S3qFxB2SQJPzYD35h6jA",
+    "type": "definition",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Nâs Suresi",
+      "definition": "Kur'an-ı Kerim'in yüz on dördüncü ve son suresidir. Medine Dönemi'nde indirilmiş olup altı ayetten oluşmaktadır."
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "VI3YjpxJ72VZ8cIac2aJ",
+    "type": "definition",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Nâs",
+      "definition": "Surenin adı olan nâs kelimesi sözlükte insanlar anlamına gelir. Surede insanlara yönelik ilahi uyarılara yer verilir."
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "yGkt50h5ARdAAFezYe8K",
+    "type": "definition",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Rab",
+      "definition": "Yaratan, olgunlaştıran, besleyip büyüten demektir. Ayrıca tüm varlıkları gözeten ve onların rızkını veren anlamlarına gelir."
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "UgqIteE9lvjkAuN48TeL",
+    "type": "definition",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Melik",
+      "definition": "Her şeyin sahibi ve varlıklar üzerinde her türlü hakka sahip olan anlamlarına gelir. Müslümanlar bu hakikate iman ederler."
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "lNcBq11GtDSRJcT94b1r",
+    "type": "definition",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "İlah",
+      "definition": "Tapınılan, yüceliği karşısında hayranlık duyulan, gönülden bağlanılıp sığınılan ve duyularla idrak edilemeyen varlık demektir."
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "dzg6Lf7G8lqOiWPeA3Zf",
+    "type": "definition",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Vesvese",
+      "definition": "Şeytanın aldatması ve kötü insanların etkisiyle kalbe gelen olumsuz düşünceler anlamına gelir."
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "X4rNy1kFJNgv2yfk6zOs",
+    "type": "definition",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Muavvizeteyn",
+      "definition": "Her türlü kötülükten Allah'a sığınmayla başlayan Felak ve Nâs surelerinin ikisine birden verilen ortak isimdir."
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "QQtXpJxRKuaCRBklTKpi",
+    "type": "definition",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Medine Dönemi",
+      "definition": "Hz. Muhammed'in Mekke'den Medine'ye hicretinden sonra başlayan ve Nâs suresinin de indirildiği kutsal zaman dilimidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "nMju7fzr9V5iSz9WU1gF",
+    "type": "definition",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Hat",
+      "definition": "Kur'an-ı Kerim ayetlerinin estetik ve güzel bir yazı sanatı ile kağıda veya levhalara aktarılmasıdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "eCGQK2KS7KymHsaoATRy",
+    "type": "definition",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Ezberleme",
+      "definition": "Kur'an-ı Kerim ayetlerini mahreç ve tecvit kurallarına dikkat ederek hafızaya kaydetme sürecidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "lX3cYFAlX8W074gf4EIr",
+    "type": "sentence",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Nâs Suresi Kur'an'ın son suresidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "H1RYkMEDygRoikCPbv1X",
+    "type": "sentence",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Nâs Suresi 114. suredir."
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "rJTNfzYR9wSfV7OHpCLJ",
+    "type": "sentence",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Nâs Suresi altı ayettir."
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "u8zLp444gpBY9Nke5XVD",
+    "type": "sentence",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Nâs Suresi Medine Dönemi'nde inmiştir."
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "R9CZqb4XmnqYtrwwAm2g",
+    "type": "sentence",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Nâs kelimesi insanlar anlamına gelir."
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "ju3ye409svdgxS0kyZcn",
+    "type": "sentence",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Rab yaratan ve besleyen demektir."
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "CRRh89UbIZr7FBshuJhw",
+    "type": "sentence",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Melik her şeyin sahibi demektir."
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "0qGwg4BeHmUx4cNPnsyN",
+    "type": "sentence",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Vesvese kalbe gelen olumsuz düşüncedir."
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  },
+  {
+    "id": "OpdwIA76tCXpI7sM7PSX",
+    "type": "sentence",
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Felak ve Nâs'a Muavvizeteyn denir."
+    },
+    "createdAt": "2026-12-27T21:05:53.264Z",
+    "updatedAt": "2026-12-27T21:05:53.264Z"
+  }
+]

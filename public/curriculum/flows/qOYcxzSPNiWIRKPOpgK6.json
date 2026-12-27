@@ -1,0 +1,411 @@
+[
+  {
+    "type": "hookQuestion",
+    "isPublished": true,
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Sağlam sanılan bazı sığınaklar neden bizi gerçekten koruyamaz?",
+    "thoughtStarter": "Örümcek ağı benzetmesinin vermek istediği mesajı tartışın."
+  },
+  {
+    "type": "objectiveList",
+    "isPublished": true,
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "1. Ankebut Suresi ve Temel Konusu konusunu açıklayabileceksiniz.",
+      "2. Örümcek Ağı Benzetmesi ve Mesajı konusunu açıklayabileceksiniz.",
+      "3. Allah'ı Veli Edinen Müslümanın Tutumu konusunu açıklayabileceksiniz.",
+      "4. Örümcek Ağının Doğal Tasarımı konusunu açıklayabileceksiniz.",
+      "Konuyla ilgili temel kavramları ve kuralları günlük Kur'an okumamıza uygulayabileceksiniz."
+    ]
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Ankebut Suresi",
+        "definition": "Kur'an-ı Kerim'in yirmi dokuzuncu suresi olup adını içerisindeki örümcek anlamına gelen ankebut kelimesinden almıştır."
+      },
+      {
+        "concept": "Müşrik",
+        "definition": "Allah'a inandığını söylediği halde O'nun dışındaki bazı güçleri yücelterek Allah'a eş, ortak ve yardımcılar koşan kimsedir."
+      },
+      {
+        "concept": "Veli",
+        "definition": "Birine yardım eden, birisinin işini üzerine alıp yürüten yönetici, sığınak ve koruyucu anlamına gelen güzel bir kavramdır."
+      },
+      {
+        "concept": "El-Veli",
+        "definition": "Yarattığı varlıkların tüm ihtiyaçlarını karşılayan, onları koruyup gözetleyen, seven ve işlerini idare eden Allah'ın güzel bir ismidir."
+      },
+      {
+        "concept": "Tevekkül",
+        "definition": "İnsanın üzerine düşen tüm gayreti gösterdikten sonra işin sonucunu Yüce Allah'a bırakması ve O'na güvenmesidir."
+      },
+      {
+        "concept": "İhlas",
+        "definition": "Bütün ibadetlerde ve davranışlarda yalnızca Yüce Allah'ın rızasını gözetmek ve dini yalnız O'na halis kılmaktır."
+      },
+      {
+        "concept": "Öz İrade",
+        "definition": "İnsanın kendi akıl ve iradesiyle baskı altında kalmadan doğru kararlar alabilme ve seçim yapabilme yeteneğidir."
+      },
+      {
+        "concept": "Tövbe",
+        "definition": "İnsanın yaptığı hata ve günahlardan pişmanlık duyarak Allah'tan bağışlanma dilemesi ve bir daha yapmamaya karar vermesidir."
+      },
+      {
+        "concept": "Rehberlik",
+        "definition": "Yüce Allah'ın peygamberler ve kutsal kitaplar aracılığıyla insanlara doğru yolu göstermesi ve yol aydınlığı sağlamasıdır."
+      },
+      {
+        "concept": "Güven ve Teslimiyet",
+        "definition": "Müslümanın Allah'ın koruma ve gözetimi altında olduğuna inanarak hayatını O'nun emirlerine uygun şekilde sürdürmesidir."
+      }
+    ]
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "1. Ankebut Suresi ve Temel Konusu",
+    "content": "<ul><li><strong>Surenin İsmi ve Anlamı:</strong> Ankebut suresi adını kırk birinci ayetinde geçen ve örümcek anlamına gelen kelimeden alır. Bu surede müşriklerin inanç konusundaki yanılttıkları ve düştükleri hatalar eleştirilir.</li><li><strong>Mekkeli Müşriklerin Yanılgısı:</strong> Mekkeli müşrikler Yüce Allah&#x27;a doğrudan ulaşamayacaklarını düşünürlerdi. Bu sebeple putları kendilerini Allah&#x27;a yaklaştıran aracı varlıklar olarak görürlerdi ve bu inançlarını atalarından devralmışlardı.</li><li><strong>Kur&#x27;an&#x27;ın Müşriklere Cevabı:</strong> Kur&#x27;an-ı Kerim müşriklerin bu batıl inançlarına kesin bir dille karşı çıkar. Halis dinin yalnızca Allah&#x27;a ait olduğunu ve başka dostlar edinmenin yanlışlığını açıkça bildirir.</li><li><strong>Şüphelerin Cevaplanması:</strong> Ankebut suresinde müşriklerin Kur&#x27;an-ı Kerim ve Hz. Muhammed&#x27;in peygamberliği hakkındaki itirazlarına cevaplar verilir. Ayetler insanları doğru inanca ve akıl yoluyla düşünmeye davet eder.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "2. Örümcek Ağı Benzetmesi ve Mesajı",
+    "content": "<ul><li><strong>Ağ Tasarımı ve Estetik:</strong> Örümcek ağları tasarımsal olarak oldukça estetik ve zarif görünür. Ancak bu estetik yapı, onun yapısal olarak zayıf ve dayanıksız olduğu gerçeğini değiştirmez.</li><li><strong>Sahte Sığınaklar:</strong> Allah&#x27;tan başka yardım beklenilen tüm varlıklar örümceğin yaptığı çürük ağa benzer. Bu varlıklar da güçsüz, güvenilmez ve gelip geçici sahte sığınaklardır.</li><li><strong>Gerçek Dost ve Veli:</strong> Allah inananların gerçek velisidir ve onları koruyup gözetir. O, sadece inananlara değil tüm varlıklara merhamet eder ve rızıklarını verir.</li><li><strong>Karanlıktan Aydınlığa:</strong> Yüce Allah inananları karanlıklardan aydınlığa çıkarır ve onlara rehberlik eder. Gönderdiği peygamberler ile kutsal kitaplar insanların doğru yolu bulmasını sağlar.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "3. Allah'ı Veli Edinen Müslümanın Tutumu",
+    "content": "<ul><li><strong>Güven ve Teslimiyet:</strong> Müslümanlar işlerinde elinden gelen gayreti gösterip sonucu Allah&#x27;a bırakırlar. Bu durum insanın kendine olan güvenini artırır ve özgür iradesiyle karar almasını sağlar.</li><li><strong>Samimiyet ve İhlas:</strong> İbadetlerde ve günlük davranışlarda yalnızca Allah&#x27;ın rızası gözetilmelidir. Yapılan her güzel iş samimiyetle yapılmalı ve gösterişten uzak durulmalıdır.</li><li><strong>Güzel Ahlak Sergilemek:</strong> Allah&#x27;ı veli edinen insan adaleti, sevgiyi, saygıyı, merhameti ve cesareti hayatına yansıtır. Doğruluktan ayrılmayarak çevresine örnek bir insan olur.</li><li><strong>Tövbe ve Bağışlanma:</strong> İnsan ne kadar dikkat ederse etsin bazen hata yapabilir. Bu durumda hemen Allah&#x27;tan bağışlanma dilemeli ve O&#x27;nun sonsuz rahmetine sığınmalıdır.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "4. Örümcek Ağının Doğal Tasarımı",
+    "content": "<ul><li><strong>Doğadaki Örümcekler:</strong> Örümcekler dünyanın her tarafında yaşayan ve doğuştan ağ örme yeteneğine sahip canlılardır. Yavru bir örümcek daha önce hiç ağ görmemiş olsa bile kusursuz ağlar örebilir.</li><li><strong>Hassas ve Geometrik Yapı:</strong> Ağların yapımında her zaman dikkat çeken geometrik incelikler bulunur. Bu durum evrendeki kusursuz tasarımı ve Yüce Allah&#x27;ın benzersiz sanatını gözler önüne serer.</li><li><strong>İbret Almak:</strong> Örümcek ağının zayıf yapısı ile insanların Allah&#x27;tan başka sığındıkları güçsüz varlıklar arasında doğrudan bir ilişki kurulur. Ayet bu benzetmeyle insanları düşünmeye çağırır.</li><li><strong>Doğal Tasarımlar:</strong> Çevremizde gördüğümüz pek çok doğal tasarım Allah&#x27;ın yaratmasındaki eşsiz ölçüyü gösterir. Bu tasarımlar üzerine düşünen insan imanını ve inancını güçlendirir.</li></ul>"
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Ankebut Suresi",
+        "definition": "Kur'an-ı Kerim'in yirmi dokuzuncu suresi olup adını içerisindeki örümcek anlamına gelen ankebut kelimesinden almıştır."
+      },
+      {
+        "term": "Müşrik",
+        "definition": "Allah'a inandığını söylediği halde O'nun dışındaki bazı güçleri yücelterek Allah'a eş, ortak ve yardımcılar koşan kimsedir."
+      },
+      {
+        "term": "Veli",
+        "definition": "Birine yardım eden, birisinin işini üzerine alıp yürüten yönetici, sığınak ve koruyucu anlamına gelen güzel bir kavramdır."
+      },
+      {
+        "term": "El-Veli",
+        "definition": "Yarattığı varlıkların tüm ihtiyaçlarını karşılayan, onları koruyup gözetleyen, seven ve işlerini idare eden Allah'ın güzel bir ismidir."
+      },
+      {
+        "term": "Tevekkül",
+        "definition": "İnsanın üzerine düşen tüm gayreti gösterdikten sonra işin sonucunu Yüce Allah'a bırakması ve O'na güvenmesidir."
+      },
+      {
+        "term": "İhlas",
+        "definition": "Bütün ibadetlerde ve davranışlarda yalnızca Yüce Allah'ın rızasını gözetmek ve dini yalnız O'na halis kılmaktır."
+      },
+      {
+        "term": "Öz İrade",
+        "definition": "İnsanın kendi akıl ve iradesiyle baskı altında kalmadan doğru kararlar alabilme ve seçim yapabilme yeteneğidir."
+      },
+      {
+        "term": "Tövbe",
+        "definition": "İnsanın yaptığı hata ve günahlardan pişmanlık duyarak Allah'tan bağışlanma dilemesi ve bir daha yapmamaya karar vermesidir."
+      },
+      {
+        "term": "Rehberlik",
+        "definition": "Yüce Allah'ın peygamberler ve kutsal kitaplar aracılığıyla insanlara doğru yolu göstermesi ve yol aydınlığı sağlamasıdır."
+      },
+      {
+        "term": "Güven ve Teslimiyet",
+        "definition": "Müslümanın Allah'ın koruma ve gözetimi altında olduğuna inanarak hayatını O'nun emirlerine uygun şekilde sürdürmesidir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "correctAnswer": "MÜŞRIK",
+        "scrambledWord": "ŞÜIMRK",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Müşrik\""
+      },
+      {
+        "correctAnswer": "REHBERLIK",
+        "scrambledWord": "KREBEHILR",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rehberlik\""
+      },
+      {
+        "correctAnswer": "TEVEKKÜL",
+        "scrambledWord": "TLKEVKEÜ",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevekkül\""
+      },
+      {
+        "correctAnswer": "TÖVBE",
+        "scrambledWord": "EBTÖV",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tövbe\""
+      },
+      {
+        "correctAnswer": "VELI",
+        "scrambledWord": "VEIL",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Veli\""
+      },
+      {
+        "correctAnswer": "İHLAS",
+        "scrambledWord": "LSİHA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İhlas\""
+      },
+      {
+        "correctAnswer": "ANKEBUT SURESI",
+        "scrambledWord": " SRIUSEAUNEKBT",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ankebut Suresi\""
+      },
+      {
+        "correctAnswer": "GÜVEN VE TESLIMIYET",
+        "scrambledWord": "LVVSEMÜEYET  TIENGI",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Güven ve Teslimiyet\""
+      }
+    ]
+  },
+  {
+    "type": "categoryTable",
+    "isPublished": true,
+    "title": "3. Sureleri Tanıyorum: Ankebut Suresi - Sınıflandırma Tablosu",
+    "tableTitle": "3. Sureleri Tanıyorum: Ankebut Suresi Kavram ve Bilgi Tablosu",
+    "description": "Ankebut Suresi 41. Ayetin Anlamı, Örümcek Ağı Benzetmesi ve Müslümanın Sorumlulukları",
+    "categories": [
+      {
+        "name": "1. Ankebut Suresi ve Temel Konusu",
+        "badge": "Surenin adı, nüzul ortamı ve Mekkeli müşrikle",
+        "color": "emerald",
+        "items": [
+          "Surenin İsmi ve Anlamı: Ankebut suresi adını kırk birinci ayetinde geçen ve örümcek anlamına gelen kelimeden alır. Bu surede müşriklerin inanç konusundaki yanılttıkları ve düştükleri hatalar eleştirilir.",
+          "Mekkeli Müşriklerin Yanılgısı: Mekkeli müşrikler Yüce Allah'a doğrudan ulaşamayacaklarını düşünürlerdi. Bu sebeple putları kendilerini Allah'a yaklaştıran aracı varlıklar olarak görürlerdi ve bu inançlarını atalarından devralmışlardı."
+        ]
+      },
+      {
+        "name": "2. Örümcek Ağı Benzetmesi ve Mesajı",
+        "badge": "Ayetteki zayıflık vurgusu ve sahte sığınaklar",
+        "color": "amber",
+        "items": [
+          "Ağ Tasarımı ve Estetik: Örümcek ağları tasarımsal olarak oldukça estetik ve zarif görünür. Ancak bu estetik yapı, onun yapısal olarak zayıf ve dayanıksız olduğu gerçeğini değiştirmez.",
+          "Sahte Sığınaklar: Allah'tan başka yardım beklenilen tüm varlıklar örümceğin yaptığı çürük ağa benzer. Bu varlıklar da güçsüz, güvenilmez ve gelip geçici sahte sığınaklardır."
+        ]
+      },
+      {
+        "name": "3. Allah'ı Veli Edinen Müslümanın Tutumu",
+        "badge": "Müminin güven, teslimiyet ve ahlaki sorumlulu",
+        "color": "indigo",
+        "items": [
+          "Güven ve Teslimiyet: Müslümanlar işlerinde elinden gelen gayreti gösterip sonucu Allah'a bırakırlar. Bu durum insanın kendine olan güvenini artırır ve özgür iradesiyle karar almasını sağlar.",
+          "Samimiyet ve İhlas: İbadetlerde ve günlük davranışlarda yalnızca Allah'ın rızası gözetilmelidir. Yapılan her güzel iş samimiyetle yapılmalı ve gösterişten uzak durulmalıdır."
+        ]
+      }
+    ]
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Örümcek ağı görünüşte güzel olsa da çürüktür",
+    "scrambledSentence": "görünüşte çürüktür güzel olsa ağı da Örümcek"
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Ankebut Suresi adını 41. ayetten alır",
+    "scrambledSentence": "Ankebut ayetten alır 41. adını Suresi"
+  },
+  {
+    "type": "trueFalseList",
+    "isPublished": true,
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "questions": [
+      {
+        "statement": "Ankebut Suresi, Kur'an-ı Kerim'in 29. suresidir.",
+        "isTrue": true
+      },
+      {
+        "statement": "Ankebut kelimesi örümcek anlamına gelir.",
+        "isTrue": true
+      },
+      {
+        "statement": "Ankebut Suresi adını 10. ayetten alır.",
+        "isTrue": false
+      },
+      {
+        "statement": "Müşrikler Allah'ın varlığını hiç kabul etmeyen kişilerdir.",
+        "isTrue": false
+      }
+    ]
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 1",
+    "question": "Ankebut Suresi, Kur'an-ı Kerim'in kaçıncı suresidir?",
+    "options": [
+      "29.",
+      "36.",
+      "41.",
+      "106."
+    ],
+    "correctAnswer": "29."
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 2",
+    "question": "Ankebut kelimesi ne anlama gelir?",
+    "options": [
+      "Örümcek",
+      "Karınca",
+      "Balık",
+      "Arı"
+    ],
+    "correctAnswer": "Örümcek"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 3",
+    "question": "Ankebut Suresi adını kaçıncı ayette geçen kelimeden alır?",
+    "options": [
+      "41.",
+      "10.",
+      "29.",
+      "5."
+    ],
+    "correctAnswer": "41."
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kur'an-ı Kerim'in 29. suresi ___ Suresi'dir.",
+    "options": [
+      "Ankebut",
+      "Yasin",
+      "Kureyş",
+      "Felak"
+    ],
+    "correctAnswer": "Ankebut"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Ankebut kelimesi ___ anlamına gelir.",
+    "options": [
+      "örümcek",
+      "karınca",
+      "balık",
+      "arı"
+    ],
+    "correctAnswer": "örümcek"
+  },
+  {
+    "type": "notebookNote",
+    "isPublished": true,
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "3. Sureleri Tanıyorum: Ankebut Suresi - Önemli Ders Notları & Anahtar Kavramlar",
+    "suggestedMinutes": 6,
+    "notes": [
+      "[BAŞLIK] ANKEBUT SURESI NOTLARI",
+      "1. Ankebut suresi adını kırk birinci ayetinde geçen örümcek anlamına gelen kelimeden almıştır.",
+      "2. Surede Mekkeli müşriklerin batıl inançları eleştirilmekte ve uyarılmaktadır.",
+      "[BAŞLIK] AYETIN TEMEL MESAJI",
+      "3. Allah'tan başka varlıklardan yardım beklemek örümceğin çürük yuvasına sığınmaya benzer.",
+      "4. Yüce Allah inananların gerçek dostu, koruyucusu ve velisidir.",
+      "[BAŞLIK] MÜSLÜMANIN SORUMLULUKLARI",
+      "5. Müslüman yalnızca Allah'a güvenir ve özgür iradesiyle doğru kararlar alır.",
+      "6. İbadetlerde ihlaslı olunmalı, sabır ve dua ile güzel ahlak sergilenmelidir.",
+      "7. Hata yapıldığında tövbe edilerek Allah'ın rahmetine sığınılmalıdır.",
+      "8. Doğadaki kusursuz tasarımlar incelenerek Yüce Allah'ın gücü idrak edilmelidir.",
+      "9. Putlar ve sahte sığınaklar yerine yalnızca hak olan dine bağlanılmalıdır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Ankebut Suresi",
+        "definition": "Kur'an-ı Kerim'in yirmi dokuzuncu suresi olup adını içerisindeki örümcek anlamına gelen ankebut kelimesinden almıştır."
+      },
+      {
+        "concept": "Müşrik",
+        "definition": "Allah'a inandığını söylediği halde O'nun dışındaki bazı güçleri yücelterek Allah'a eş, ortak ve yardımcılar koşan kimsedir."
+      },
+      {
+        "concept": "Veli",
+        "definition": "Birine yardım eden, birisinin işini üzerine alıp yürüten yönetici, sığınak ve koruyucu anlamına gelen güzel bir kavramdır."
+      },
+      {
+        "concept": "El-Veli",
+        "definition": "Yarattığı varlıkların tüm ihtiyaçlarını karşılayan, onları koruyup gözetleyen, seven ve işlerini idare eden Allah'ın güzel bir ismidir."
+      },
+      {
+        "concept": "Tevekkül",
+        "definition": "İnsanın üzerine düşen tüm gayreti gösterdikten sonra işin sonucunu Yüce Allah'a bırakması ve O'na güvenmesidir."
+      },
+      {
+        "concept": "İhlas",
+        "definition": "Bütün ibadetlerde ve davranışlarda yalnızca Yüce Allah'ın rızasını gözetmek ve dini yalnız O'na halis kılmaktır."
+      },
+      {
+        "concept": "Öz İrade",
+        "definition": "İnsanın kendi akıl ve iradesiyle baskı altında kalmadan doğru kararlar alabilme ve seçim yapabilme yeteneğidir."
+      },
+      {
+        "concept": "Tövbe",
+        "definition": "İnsanın yaptığı hata ve günahlardan pişmanlık duyarak Allah'tan bağışlanma dilemesi ve bir daha yapmamaya karar vermesidir."
+      },
+      {
+        "concept": "Rehberlik",
+        "definition": "Yüce Allah'ın peygamberler ve kutsal kitaplar aracılığıyla insanlara doğru yolu göstermesi ve yol aydınlığı sağlamasıdır."
+      },
+      {
+        "concept": "Güven ve Teslimiyet",
+        "definition": "Müslümanın Allah'ın koruma ve gözetimi altında olduğuna inanarak hayatını O'nun emirlerine uygun şekilde sürdürmesidir."
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "💡 Anahtar Çıkarımlar & İpuçları",
+    "content": "<ul><li><strong>Veli Kelimesinin Anlamı:</strong> Veli kelimesi hem birine yardım eden koruyucu dost anlamına gelir hem de Allah&#x27;ın güzel isimlerinden biri olarak kullarını gözeteni ifade eder.</li><li><strong>Örümcek Ağı Benzetmesinin Yönü:</strong> Ayetteki benzetme ağın çirkinliğine değil, estetik görünmesine rağmen yapısal olarak çok zayıf ve çürük olmasına dikkat çekmektedir.</li><li><strong>Tevekkül ve Çalışma İlişkisi:</strong> Allah&#x27;a güvenmek asla çalışmayı bırakmak demek değildir; aksine elimizden gelen gayreti gösterip sonucu Allah&#x27;a havale etmektir.</li><li><strong>Müşriklerin Yanılgısı:</strong> Müşriklerin Allah&#x27;a inanmadıkları için değil, Allah ile birlikte başka varlıkları da aracı koştukları için uyarlandıkları unutulmamalıdır.</li></ul>"
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "topicId": "qOYcxzSPNiWIRKPOpgK6"
+  }
+]

@@ -1,0 +1,385 @@
+[
+  {
+    "id": "2cD8kLXKvmLpdRGHth8B",
+    "type": "concept",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tertil"
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "E6QKq7jziDHWIKgGoSkh",
+    "type": "concept",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Mahreç"
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "1k9Oecrg39GKawOlOp1T",
+    "type": "concept",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tecvit"
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "CkNNOP2rTBRuTFAk9j0O",
+    "type": "concept",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Meddi Arız"
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "DXNEYjwW8VSL5oFdNL8z",
+    "type": "concept",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Meddi Lazım"
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "boQfOsKFw1omb67Q61SQ",
+    "type": "concept",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Meddi Lin"
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "Jv7WnyqAMm48axUuGAtN",
+    "type": "concept",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Nesh"
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "UJApB9Xwso2KmdheD0Zs",
+    "type": "concept",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İslam"
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "svwjIIEEK9o1RSwCvoTI",
+    "type": "concept",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Mescit"
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "tUvgS7uhoovz8v9LAQua",
+    "type": "concept",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Kabe"
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "1Fygl7MSGaWuMWsPs9GT",
+    "type": "concept",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Öz Değerlendirme"
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "WoedgMoziuVRaBflybYd",
+    "type": "definition",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Tertil",
+      "definition": "Kur'an-ı Kerim'in harflerin çıkış bölgelerine dikkat edilerek ağır ağır ve tane tane okunmasıdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "Ifg2Qk9ONERaGsfAJ4TQ",
+    "type": "definition",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Mahreç",
+      "definition": "Kur'an harflerinin ağız ve boğaz boşluğunda çıktığı temel ses bölgeleridir."
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "PgAy7cQcYr1EAlZa6GvB",
+    "type": "definition",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Tecvit",
+      "definition": "Kur'an-ı Kerim'in kurallarına uygun olarak güzel, doğru ve hatasız okunmasını sağlayan ilim dalıdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "S8ika8F5yzs5udWRj56h",
+    "type": "definition",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Meddi Arız",
+      "definition": "Med harflerinden sonra sükün-ü ârız denilen geçici bir duruş sebebinin gelmesiyle oluşan med çeşididir."
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "tcw3Znq1JsUmldgYp8Ta",
+    "type": "definition",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Meddi Lazım",
+      "definition": "Med harfinden sonra aslî sükün veya şeddenin kelime içinde aynı hizada gelmesiyle yapılan uzatmadır."
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "qrOZUgFpbRniGmr3wzr6",
+    "type": "definition",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Meddi Lin",
+      "definition": "Vav ve ye harflerinden önce üstün harekeli bir harf gelip durulduğunda yapılan yumuşak uzatmadır."
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "deASEuHZxdTdZ4pHB28X",
+    "type": "definition",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Nesh",
+      "definition": "Bir ayet hükmünün Allah tarafından başka bir ayetle kaldırılması veya yürürlükten indirilmesidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "0cjoAcCDWtDDmMUdYLe4",
+    "type": "definition",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "İslam",
+      "definition": "Yüce Allah'ın emirlerine teslim olmak ve Hz. İbrahim'in tebliğ ettiği tevhit dinine bağlanmaktır."
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "UPzQS4uoSHmWwO5BnzSF",
+    "type": "definition",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Mescit",
+      "definition": "Allah'ın adının anıldığı, ibadet edilen ve Müslümanların bir araya geldiği kutsal mekânlardır."
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "S3BPavjDq7D48bXHiSgI",
+    "type": "definition",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Kabe",
+      "definition": "Hz. İbrahim ve Hz. İsmail tarafından temelleri yükseltilen Allah'ın ilk ibadet evidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "3om6rKFotrkZfGYAUFgb",
+    "type": "definition",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Öz Değerlendirme",
+      "definition": "Öğrencinin kendi okuma becerilerini ve kuralları uygulama durumunu bizzat kendisinin kontrol etmesidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "MnEn2whW8BdUrFsGnj7W",
+    "type": "sentence",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tertil Kur'an'ı ağır ağır ve tane tane okumaktır."
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "qvPTgtcFdDEkq26pH26q",
+    "type": "sentence",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Kur'an okumaya abdestli olarak başlanmalıdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "yuPJvcVL7MGsUrjv10ct",
+    "type": "sentence",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Kur'an okumaya euzübesmele çekilerek başlanır."
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "Orv85wLYQudXuntLrgjJ",
+    "type": "sentence",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Mahreç harflerin çıkış bölgeleridir."
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "0LgqSV0mrwRPfxnsiE17",
+    "type": "sentence",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tecvit kurallarına uymak doğru okumayı sağlar."
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "DxEPfSUq2BZg4ozf8cao",
+    "type": "sentence",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Meddi arız geçici sükûnla oluşur."
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "XDAweb7fVEYNRgbsUz0M",
+    "type": "sentence",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Meddi lazım kalıcı sükûnla oluşur."
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "qb11Q7Vn2WrLm0SoeO6P",
+    "type": "sentence",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Meddi lin yumuşak bir uzatmadır."
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  },
+  {
+    "id": "w7k3rBdPTfRczdCfjore",
+    "type": "sentence",
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Nesh bir ayet hükmünün kaldırılmasıdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.151Z",
+    "updatedAt": "2026-12-27T21:05:53.151Z"
+  }
+]

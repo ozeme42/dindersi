@@ -1,0 +1,92 @@
+{
+  "concepts": [
+    "Kıssa",
+    "Hz. Yunus",
+    "Ninova",
+    "Tövbe",
+    "Zelle",
+    "İsmet",
+    "Tespih",
+    "Metanet",
+    "Kura",
+    "Putperestlik",
+    "Rahmet",
+    "Sorumluluk"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Kıssa",
+      "definition": "Kur'an-ı Kerim'de geçmişteki milletlerin ve peygamberlerin başından geçen ibret verici olayları anlatan gerçek tarihî anlatılardır."
+    },
+    {
+      "concept": "Hz. Yunus",
+      "definition": "Kur'an-ı Kerim'de adı geçen, soyu Hz. Yakub ve Hz. İbrahim'e dayanan ve Ninova halkına peygamber olarak gönderilen mübarek bir elçidir."
+    },
+    {
+      "concept": "Ninova",
+      "definition": "Hz. Yunus'un peygamber olarak görevlendirildiği, eski adı Ninova olan Musul şehrinin ve çevresindeki bölgenin tarihî adıdır."
+    },
+    {
+      "concept": "Tövbe",
+      "definition": "Müslümanların işledikleri günahlardan dolayı pişmanlık duyarak bir daha benzer hatalara düşmemek için Allah'tan af dilemesidir."
+    },
+    {
+      "concept": "Zelle",
+      "definition": "Peygamberlerin kasıtlı olmaksızın unutma, yanılma veya hata şeklinde ortaya çıkan kusurlarıdır ve kasıtlı günah işlememeleri onların ismet sıfatıyla çelişmez."
+    },
+    {
+      "concept": "İsmet",
+      "definition": "Peygamberlerin günahlardan korunmuş olmalarını, özellikle kasıtlı olarak hiçbir günah işlememelerini ifade eden ilahi sıfatlarıdır."
+    },
+    {
+      "concept": "Tespih",
+      "definition": "Allah'ı her türlü noksanlıklardan uzak tutmak, O'nu yüceltmek, adını anmak ve O'nun şanını takdis etmek demektir."
+    },
+    {
+      "concept": "Metanet",
+      "definition": "İnsanın zorluklar, sıkıntılar ve musibetler karşısında dirençli durması, sabırlı olması ve yılmadan mücadele etmesidir."
+    },
+    {
+      "concept": "Kura",
+      "definition": "Eşit durumdaki kişiler veya seçenekler arasından şans veya talih yoluyla birini belirlemek amacıyla yapılan adil seçim işlemidir."
+    },
+    {
+      "concept": "Putperestlik",
+      "definition": "Allah'tan başka varlıklara, taştan veya tahtadan yapılmış putlara ilahlık yakıştırarak onlara ibadet etme sapkınlığıdır."
+    },
+    {
+      "concept": "Rahmet",
+      "definition": "Yüce Allah'ın kullarına karşı gösterdiği sonsuz merhamet, şefkat, bağışlayıcılık ve lütuf dolu yardımıdır."
+    },
+    {
+      "concept": "Sorumluluk",
+      "definition": "İnsanın kendi davranışlarının, görevlerinin ve seçimlerinin sonuçlarını üstlenmesi, bilincinde olması ve gereğini yerine getirmesidir."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] HZ. YUNUS'UN KIMLIĞI VE GÖREVI",
+    "1. Hz. Yunus, soyu Hz. Yakub'a dayanan ve Kur'an'da adı geçen peygamberlerdendir.",
+    "2. Peygamberlik görevi verildiğinde otuz yaşındaydı ve Ninova halkına gönderilmiştir.",
+    "3. Ninova halkı putperest bir topluluk olup ilk başta onun davetini reddetmiştir.",
+    "[BAŞLIK] GEMI YOLCULUĞU VE BALIK OLAYI",
+    "4. Hz. Yunus şehri terk edip bindiği yük dolu gemide kura sonucunda denize atılmıştır.",
+    "5. Yüce Allah'ın emriyle büyük bir balık Hz. Yunus'u yutarak karnında korumuştur.",
+    "6. Hz. Yunus balığın karnında Allah'ı tespih etmiş ve samimi bir şekilde tövbe etmiştir.",
+    "[BAŞLIK] KISSADAN ALINACAK TEMEL DERSLER",
+    "7. Hz. Yunus'un şehirden ayrılması zelle olarak değerlendirilen kasıtsız bir hatadır.",
+    "8. Ninova halkı azap korkusuyla tövbe etmiş ve Allah onların tövbesini kabul etmiştir.",
+    "9. Kıssa insanlara sabırlı olmayı, hatadan dönmeyi ve Allah'a güvenmeyi öğretir."
+  ],
+  "activitySentences": [
+    "Hz. Yunus Ninova halkına gönderilmiştir.",
+    "Ninova halkı putperest bir topluluktu.",
+    "Hz. Yunus bindiği gemide kura ile denize atılmıştır.",
+    "Büyük balık Hz. Yunus'u yutmuştur.",
+    "Hz. Yunus balığın karnında tövbe etmiştir.",
+    "Tövbe pişmanlık duyup af dilemektir.",
+    "Zelle peygamberlerin kasıtsız hatalarıdır.",
+    "Kıssalar ibret almak için anlatılır.",
+    "Allah tövbe edenleri bağışlar."
+  ],
+  "updatedAt": "2026-12-27T21:05:53.167Z"
+}

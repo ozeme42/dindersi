@@ -1,0 +1,86 @@
+{
+  "concepts": [
+    "Yüzünden Okuma",
+    "Mahreç",
+    "Tecvit",
+    "İdgam Mealgunne",
+    "İdgam Bilagunne",
+    "Kıble",
+    "Şefaat",
+    "Hac",
+    "Safa ve Merve",
+    "Şifa ve Rahmet",
+    "Sabır"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Yüzünden Okuma",
+      "definition": "Kur'an-ı Kerim'i Mushaf'tan yani yazılı metne bakarak harflerin mahreçlerine ve kurallarına uygun şekilde sesli okumaktır."
+    },
+    {
+      "concept": "Mahreç",
+      "definition": "Kur'an harflerinin çıkış yerleri olup her harfin ağız, boğaz veya dudaktaki ilgili noktadan doğru telaffuz edilmesini sağlar."
+    },
+    {
+      "concept": "Tecvit",
+      "definition": "Kur'an-ı Kerim'i kurallarına uygun, ses tonunu ve harf özelliklerini gözeterek güzel ve doğru bir şekilde okuma ilmidir."
+    },
+    {
+      "concept": "İdgam Mealgunne",
+      "definition": "Tenvin veya sakin nun harfinden sonra yə, nun, mim, vaw harflerinden biri geldiğinde sesi tizde bir miktar tutarak okumaktır."
+    },
+    {
+      "concept": "İdgam Bilagunne",
+      "definition": "Tenvin veya sakin nun harfinden sonra lam veya ra harfi geldiğinde sesi tutmadan ve idgam yaparak okuma kuralıdır."
+    },
+    {
+      "concept": "Kıble",
+      "definition": "Müslümanların namaz kılarken yöneldikleri yön olup Mekke şehrindeki Mescid-i Haram içinde bulunan Kabe'dir."
+    },
+    {
+      "concept": "Şefaat",
+      "definition": "Ahirette peygamberlerin veya izin verilen kişilerin inananların bağışlanması için Allah katında aracı olmasıdır."
+    },
+    {
+      "concept": "Hac",
+      "definition": "İslam'ın şartlarından biri olup belirlenen vakitte Mescid-i Haram'daki kutsal mekanların usulüne uygun olarak ziyaret edilmesidir."
+    },
+    {
+      "concept": "Safa ve Merve",
+      "definition": "Mekke'de Mescid-i Haram'ın yanında bulunan ve hac ile umre ibadetinde sa'y yapılan iki kutsal tepedir."
+    },
+    {
+      "concept": "Şifa ve Rahmet",
+      "definition": "Kur'an-ı Kerim'in inananların kalplerine huzur vermesi, manevi hastalıklarını iyileştirmesi ve ilahi merhamet sunmasıdır."
+    },
+    {
+      "concept": "Sabır",
+      "definition": "İnsanın zorluklar, musibetler ve ibadetler karşısında direnç göstermesi, acele etmeden Allah'a güvenerek sebat etmesidir."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] OKUMA VE TECVIT KURALLARI",
+    "1. Kur'an-ı Kerim euzübesmele çekilerek ve abdestli bir şekilde okunur.",
+    "2. Harflerin mahreçlerine dikkat edilerek doğru telaffuz sağlanır.",
+    "3. İdgam mealgunne ve idgam bilagunne kuralları yerinde uygulanır.",
+    "[BAŞLIK] AYETLERIN TEMEL MESAJLARI",
+    "4. Müslümanlar hayatın zorlukları karşısında sabır ve namazla direncini artırır.",
+    "5. Safa ve Merve tepeleri hac ve umre ibadetinin önemli mekanlarındandır.",
+    "6. Kıblenin Mescid-i Haram olarak belirlenmesi toplumsal yön birliği sağlar.",
+    "[BAŞLIK] TOPLUMSAL VE AHLAKI SORUMLULUKLAR",
+    "7. Müslümanlar Allah'ın emirlerine uyarak orta ümmet bilinciyle hareket eder.",
+    "8. Başa gelen musibetler karşısında sabır gösterip Allah'a yönelmek gerekir."
+  ],
+  "activitySentences": [
+    "Yüzünden okuma Mushaf'a bakarak okumaktır.",
+    "Kur'an okumaya euzübesmele ile başlanır.",
+    "Kıble Mescid-i Haram'daki Kâbe'dir.",
+    "Safa ve Merve hac ve umrede sa'y yapılan tepelerdir.",
+    "Kur'an müminler için şifa ve rahmettir.",
+    "Musibetler karşısında sabır gösterilmelidir.",
+    "İdgam mealgunne ve bilagunne kuralları uygulanmalıdır.",
+    "Sabır ve namaz zorluklara karşı direnç verir.",
+    "Hac İslam'ın şartlarından biridir."
+  ],
+  "updatedAt": "2026-12-27T21:05:53.204Z"
+}

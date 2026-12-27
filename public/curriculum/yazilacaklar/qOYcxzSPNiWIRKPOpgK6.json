@@ -1,0 +1,82 @@
+{
+  "concepts": [
+    "Ankebut Suresi",
+    "Müşrik",
+    "Veli",
+    "El-Veli",
+    "Tevekkül",
+    "İhlas",
+    "Öz İrade",
+    "Tövbe",
+    "Rehberlik",
+    "Güven ve Teslimiyet"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Ankebut Suresi",
+      "definition": "Kur'an-ı Kerim'in yirmi dokuzuncu suresi olup adını içerisindeki örümcek anlamına gelen ankebut kelimesinden almıştır."
+    },
+    {
+      "concept": "Müşrik",
+      "definition": "Allah'a inandığını söylediği halde O'nun dışındaki bazı güçleri yücelterek Allah'a eş, ortak ve yardımcılar koşan kimsedir."
+    },
+    {
+      "concept": "Veli",
+      "definition": "Birine yardım eden, birisinin işini üzerine alıp yürüten yönetici, sığınak ve koruyucu anlamına gelen güzel bir kavramdır."
+    },
+    {
+      "concept": "El-Veli",
+      "definition": "Yarattığı varlıkların tüm ihtiyaçlarını karşılayan, onları koruyup gözetleyen, seven ve işlerini idare eden Allah'ın güzel bir ismidir."
+    },
+    {
+      "concept": "Tevekkül",
+      "definition": "İnsanın üzerine düşen tüm gayreti gösterdikten sonra işin sonucunu Yüce Allah'a bırakması ve O'na güvenmesidir."
+    },
+    {
+      "concept": "İhlas",
+      "definition": "Bütün ibadetlerde ve davranışlarda yalnızca Yüce Allah'ın rızasını gözetmek ve dini yalnız O'na halis kılmaktır."
+    },
+    {
+      "concept": "Öz İrade",
+      "definition": "İnsanın kendi akıl ve iradesiyle baskı altında kalmadan doğru kararlar alabilme ve seçim yapabilme yeteneğidir."
+    },
+    {
+      "concept": "Tövbe",
+      "definition": "İnsanın yaptığı hata ve günahlardan pişmanlık duyarak Allah'tan bağışlanma dilemesi ve bir daha yapmamaya karar vermesidir."
+    },
+    {
+      "concept": "Rehberlik",
+      "definition": "Yüce Allah'ın peygamberler ve kutsal kitaplar aracılığıyla insanlara doğru yolu göstermesi ve yol aydınlığı sağlamasıdır."
+    },
+    {
+      "concept": "Güven ve Teslimiyet",
+      "definition": "Müslümanın Allah'ın koruma ve gözetimi altında olduğuna inanarak hayatını O'nun emirlerine uygun şekilde sürdürmesidir."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] ANKEBUT SURESI NOTLARI",
+    "1. Ankebut suresi adını kırk birinci ayetinde geçen örümcek anlamına gelen kelimeden almıştır.",
+    "2. Surede Mekkeli müşriklerin batıl inançları eleştirilmekte ve uyarılmaktadır.",
+    "[BAŞLIK] AYETIN TEMEL MESAJI",
+    "3. Allah'tan başka varlıklardan yardım beklemek örümceğin çürük yuvasına sığınmaya benzer.",
+    "4. Yüce Allah inananların gerçek dostu, koruyucusu ve velisidir.",
+    "[BAŞLIK] MÜSLÜMANIN SORUMLULUKLARI",
+    "5. Müslüman yalnızca Allah'a güvenir ve özgür iradesiyle doğru kararlar alır.",
+    "6. İbadetlerde ihlaslı olunmalı, sabır ve dua ile güzel ahlak sergilenmelidir.",
+    "7. Hata yapıldığında tövbe edilerek Allah'ın rahmetine sığınılmalıdır.",
+    "8. Doğadaki kusursuz tasarımlar incelenerek Yüce Allah'ın gücü idrak edilmelidir.",
+    "9. Putlar ve sahte sığınaklar yerine yalnızca hak olan dine bağlanılmalıdır."
+  ],
+  "activitySentences": [
+    "Ankebut Suresi 29. suredir.",
+    "Ankebut kelimesi örümcek anlamına gelir.",
+    "Ankebut Suresi adını 41. ayetten alır.",
+    "Müşrik Allah'a ortak koşan kimsedir.",
+    "El-Veli Allah'ın koruyucu ismidir.",
+    "Tevekkül çalışıp sonucu Allah'a bırakmaktır.",
+    "Örümcek ağı görünüşte güzel olsa da çürüktür.",
+    "İhlas ibadetleri yalnız Allah için yapmaktır.",
+    "Tövbe pişmanlık duyup af dilemektir."
+  ],
+  "updatedAt": "2026-12-27T21:05:53.215Z"
+}

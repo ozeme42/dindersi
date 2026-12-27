@@ -1,0 +1,360 @@
+[
+  {
+    "id": "bqKDmSy9Mx67TxkZFyF8",
+    "type": "concept",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tenvin"
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "SUzRAPO092pgf9dim0Wx",
+    "type": "concept",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Sakin Nun"
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "GnwBzShb2imGjiHAfDkF",
+    "type": "concept",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İdgam"
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "RGyjqPJortEy2iIUI8kQ",
+    "type": "concept",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İdgam Mealgunne"
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "GwicvGIDP3e8W42cYQnB",
+    "type": "concept",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İdgam Bilagunne"
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "0ZP1RM4E689lvnvmTYCO",
+    "type": "concept",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Gunne"
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "IHNCmB1rFoIqFtVCIal0",
+    "type": "concept",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Vakıf"
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "FKNlnpKpz6L18uekaZF4",
+    "type": "concept",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Şedde"
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "7unFfx7GccOR1IxuJoCa",
+    "type": "concept",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Vacip"
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "CKeA11aqMhMwYKXlNFqu",
+    "type": "concept",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Elif Miktarı"
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "umRSkyhnKBkYLIRmbWzm",
+    "type": "definition",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Tenvin",
+      "definition": "Kelimenin son harfinde bulunan ve nun sesi veren çift hareke işaretidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "Pzd9H2lyhP8jwLtxjmNZ",
+    "type": "definition",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Sakin Nun",
+      "definition": "Cezimli olan nun harfidir ve hem yazıda hem de okuyuşta açıkça yer alır."
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "SHCPSLftvvYhz430yaW9",
+    "type": "definition",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "İdgam",
+      "definition": "Sakin bir harfin, harekeli olan başka bir harfe katılarak şeddeli okunmasıdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "YuYdrwQjM9stzH45cWEC",
+    "type": "definition",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "İdgam Mealgunne",
+      "definition": "Sakin nun veya tenvinden sonra mim, nun, vaw, ya harflerinden birinin gelmesiyle oluşan İdgam Mealgunne kuralıdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "EUV3byEzPvyMmc6C9uZH",
+    "type": "definition",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "İdgam Bilagunne",
+      "definition": "Sakin nun veya tenvinden sonra ra veya lam harflerinden birinin gelmesiyle oluşan gunnesiz idgamdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "WssufF9CQ3g69uI0KVMQ",
+    "type": "definition",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Gunne",
+      "definition": "Genizden çıkarılan, yani boğazın burna açıldığı boşluktan seslendirilen nağmeli sestir."
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "awVk1gfEptX4gTTvHdl3",
+    "type": "definition",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Vakıf",
+      "definition": "Kur'an-ı Kerim okunurken durak yerlerinde durmaktır ve nefes almak veya anlamı pekiştirmek için yapılır."
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "Rzknk2LnCpZY9cZoZeux",
+    "type": "definition",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Şedde",
+      "definition": "Bir harfin iki kez okunmasını sağlayan ve yazıda harfin üzerine konulan işarettir."
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "BebfqqANn0Ki4xzyTkfR",
+    "type": "definition",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Vacip",
+      "definition": "Dinen yapılması kesin olarak emredilen ve tecvit kurallarında uygulanması gereken hükümlerdir."
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "hajbzxvUMjScyytwenFC",
+    "type": "definition",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Elif Miktarı",
+      "definition": "Sesin uzatılma ölçüsü olup bir parmağı kaldıracak veya indirecek kadar süredir."
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "iQ83pb5T1agZvcMC4lRd",
+    "type": "sentence",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tenvin kelimenin sonunda bulunur."
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "X4XDMYeND3wStNwrOFmr",
+    "type": "sentence",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Sakin nun cezimli nun harfidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "F4XrJRiZbvtREFlA5PM6",
+    "type": "sentence",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İdgam bir harfin diğerine katılmasıdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "UvFtMBqvWlQikwU5aI0e",
+    "type": "sentence",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İdgam mealgunne harfleri mim, nun, vav ve yadır."
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "b2AAfiDQF349IGwl9mdc",
+    "type": "sentence",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İdgam bilagunne harfleri ra ve lamdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "BUvH8G2qNP3W0vcTsjYe",
+    "type": "sentence",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Gunne genizden çıkarılan sestir."
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "6EDUgzH7hNrKO0IjjOBP",
+    "type": "sentence",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İdgam mealgunne kuralı vaciptir."
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "2aQdcT2aWqBzbhWUlg5s",
+    "type": "sentence",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Vakıfta tenvinin n sesi düşer."
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  },
+  {
+    "id": "UIGoHjrWYDHefksuUL0n",
+    "type": "sentence",
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Sakin nun yazıda ve okuyuşta açıkça bulunur."
+    },
+    "createdAt": "2026-12-27T21:05:53.193Z",
+    "updatedAt": "2026-12-27T21:05:53.193Z"
+  }
+]

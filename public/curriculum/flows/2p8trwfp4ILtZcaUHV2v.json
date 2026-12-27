@@ -1,0 +1,422 @@
+[
+  {
+    "type": "hookQuestion",
+    "isPublished": true,
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Kur'an'ı yavaş ve tane tane okumak neden önemlidir?",
+    "thoughtStarter": "Tertil üzere okumanın anlamayı nasıl kolaylaştırdığını arkadaşlarınızla tartışın."
+  },
+  {
+    "type": "objectiveList",
+    "isPublished": true,
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "1. Bakara Suresinin 106-134. Ayetlerini Okuma Çalışmaları konusunu açıklayabileceksiniz.",
+      "2. Arkadaşımı Takip Ediyorum Etkinliği ve Grup Çalışması konusunu açıklayabileceksiniz.",
+      "3. Tertil Üzere Okumanın Önemi konusunu açıklayabileceksiniz.",
+      "4. Bakara Suresi 106-134. Ayetlerin Tematik İçeriği konusunu açıklayabileceksiniz.",
+      "Konuyla ilgili temel kavramları ve kuralları günlük Kur'an okumamıza uygulayabileceksiniz."
+    ]
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Tertil",
+        "definition": "Kur'an-ı Kerim'in harflerin çıkış bölgelerine dikkat edilerek ağır ağır ve tane tane okunmasıdır."
+      },
+      {
+        "concept": "Mahreç",
+        "definition": "Kur'an harflerinin ağız ve boğaz boşluğunda çıktığı temel ses bölgeleridir."
+      },
+      {
+        "concept": "Tecvit",
+        "definition": "Kur'an-ı Kerim'in kurallarına uygun olarak güzel, doğru ve hatasız okunmasını sağlayan ilim dalıdır."
+      },
+      {
+        "concept": "Meddi Arız",
+        "definition": "Med harflerinden sonra sükün-ü ârız denilen geçici bir duruş sebebinin gelmesiyle oluşan med çeşididir."
+      },
+      {
+        "concept": "Meddi Lazım",
+        "definition": "Med harfinden sonra aslî sükün veya şeddenin kelime içinde aynı hizada gelmesiyle yapılan uzatmadır."
+      },
+      {
+        "concept": "Meddi Lin",
+        "definition": "Vav ve ye harflerinden önce üstün harekeli bir harf gelip durulduğunda yapılan yumuşak uzatmadır."
+      },
+      {
+        "concept": "Nesh",
+        "definition": "Bir ayet hükmünün Allah tarafından başka bir ayetle kaldırılması veya yürürlükten indirilmesidir."
+      },
+      {
+        "concept": "İslam",
+        "definition": "Yüce Allah'ın emirlerine teslim olmak ve Hz. İbrahim'in tebliğ ettiği tevhit dinine bağlanmaktır."
+      },
+      {
+        "concept": "Mescit",
+        "definition": "Allah'ın adının anıldığı, ibadet edilen ve Müslümanların bir araya geldiği kutsal mekânlardır."
+      },
+      {
+        "concept": "Kabe",
+        "definition": "Hz. İbrahim ve Hz. İsmail tarafından temelleri yükseltilen Allah'ın ilk ibadet evidir."
+      },
+      {
+        "concept": "Öz Değerlendirme",
+        "definition": "Öğrencinin kendi okuma becerilerini ve kuralları uygulama durumunu bizzat kendisinin kontrol etmesidir."
+      }
+    ]
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "topicId": "2p8trwfp4ILtZcaUHV2v"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "1. Bakara Suresinin 106-134. Ayetlerini Okuma Çalışmaları",
+    "content": "<ul><li><strong>Abdestli Okuma:</strong> Kur&#x27;an-ı Kerim&#x27;e duyulan saygının bir gereği olarak yüzünden okuma çalışmalarına abdestli olarak başlanmalıdır. Bu durum, okuyucunun manevi hazırlık yapmasını ve Kur&#x27;an&#x27;a olan bağlılığını güçlendirir.</li><li><strong>Dinleme ve Takip:</strong> Ayetler okunmadan önce öğretmenden veya güvenilir ses kayıtlarından dikkatlice dinlenmelidir. Dinleme aşaması, öğrencilerin kelimeleri doğru duymasını ve hatasız okumasını sağlar.</li><li><strong>Euzübesmele Çekme:</strong> Okumaya başlarken euzübesmele çekmek Kur&#x27;an geleneğinin temel bir parçasıdır. Euzübesmelenin kuralına uygun seslendirilmesi okumanın bereketini artırır.</li><li><strong>Mahreçlere Dikkat Etme:</strong> Ayetler seslendirilirken harflerin çıkış bölgelerine yani mahreçlerine titizlikle dikkat edilmelidir. Doğru telaffuz, anlamın bozulmasını önler ve kelimelerin aslına uygun okunmasını temin eder.</li><li><strong>Tecvit Kuralları:</strong> Öğrenilen meddi arız, meddi lazım ve meddi lin gibi tecvit kuralları ayet içinde tespit edilerek uygulanmalıdır. Bu kurallara uymak okuyuşa estetik ve kuralına uygunluk kazandırır.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "2. Arkadaşımı Takip Ediyorum Etkinliği ve Grup Çalışması",
+    "content": "<ul><li><strong>Grup Oluşturma:</strong> Öğretmen rehberliğinde sınıfta eşit üye sayılarına sahip çalışma grupları oluşturulur. Gruplar içerisindeki öğrenciler kendi aralarında okuma sırasını adil bir şekilde belirler.</li><li><strong>Kitaptan Takip:</strong> Bir öğrenci ayetleri yüzünden okurken diğer grup üyeleri kitabı dikkatle takip etmelidir. Takip etmek, dinleme becerisini geliştirir ve hataların anında fark edilmesini sağlar.</li><li><strong>Yapıcı Düzeltme:</strong> Okuma sırasında hata yapan arkadaşlara karşı her zaman yapıcı ve saygılı ifadeler kullanılmalıdır. Dostça yapılan uyarılar öğrenmeyi kolaylaştırır ve sınıf içi aidiyet duygusunu pekiştirir.</li><li><strong>Sabır ve Kararlılık:</strong> Yüzünden okuma pratiklerinde sorumlulukları yerine getirmek için kararlı ve sabırlı olmak gerekir. Sabırlı çalışma süreci, öğrencilerin Kur&#x27;an okuma sevgisini ve azmini artırır.</li><li><strong>Değerlendirme Formları:</strong> Etkinlik sonunda karekodlar yardımıyla öz değerlendirme ve grup değerlendirme formları doldurulur. Bu formlar öğrencilerin kendi gelişimlerini izlemelerine olanak tanır.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "3. Tertil Üzere Okumanın Önemi",
+    "content": "<ul><li><strong>Ağır ve Tane Tane:</strong> Yüce Allah Müzzemmil suresinde Kur&#x27;an&#x27;ın tertil ile yani ağır ağır okunmasını emretmiştir. Tertil, harflerin hakkını vererek acele etmeden seslendirme anlamına gelir.</li><li><strong>Anlamı Kavrama:</strong> Kur&#x27;an-ı Kerim&#x27;i tertil üzere okumak ayetlerin manasının daha iyi anlaşılmasına doğrudan yardımcı olur. Düşünerek okunan ayetler kalbe huzur ve zihne berraklık kazandırır.</li><li><strong>Bağlılığı Artırma:</strong> Güzel ve kurallara uygun okuyuş biçimi kitaba duyulan sevgi ve bağlılığı katbekat artırır. Okuyucu ile ilahi mesaj arasındaki manevi bağ bu sayede güçlenir.</li><li><strong>Okuma Disiplini:</strong> Tertil üzere okumak, okuyucunun Kur&#x27;an&#x27;a karşı disiplinli ve saygılı bir tutum geliştirmesini sağlar. Bu yöntem, Kur&#x27;an&#x27;ın nazil olduğu şekle en yakın okuma biçimidir.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "4. Bakara Suresi 106-134. Ayetlerin Tematik İçeriği",
+    "content": "<ul><li><strong>Nesh Olayı:</strong> Yüce Allah dilediği ayetin hükmünü kaldırır veya unutturur, yerine daha hayırlısını veya benzerini getirir. Bu durum Allah&#x27;ın her şeye gücünün yetttiğinin en büyük delilidir.</li><li><strong>Hz. İbrahim&#x27;in Öncülüğü:</strong> Hz. İbrahim ve Hz. İsmail Kabe&#x27;nin temellerini yükselterek Allah&#x27;tan ibadetleri kabul etmesini dilemiştir. Onlar nesillerinin müslüman bir ümmet olması için dua etmişlerdir.</li><li><strong>Kıble Bilinci:</strong> Doğu da batı da Allah&#x27;a aittir ve O&#x27;nun rahmeti her yeri kuşatmıştır. Mescitlerin korunması ve Allah&#x27;ın adının oralarda anılması büyük bir sorumluluktur.</li><li><strong>İman ve Teslimiyet:</strong> Hz. İbrahim, Rabbine teslim olmuş ve bu teslimiyeti nesline de miras bırakmıştır. Müslümanlar, Allah&#x27;a ve gönderdiği elçilere iman ederek O&#x27;nun yolundan ayrılmamalıdır.</li></ul>"
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Tertil",
+        "definition": "Kur'an-ı Kerim'in harflerin çıkış bölgelerine dikkat edilerek ağır ağır ve tane tane okunmasıdır."
+      },
+      {
+        "term": "Mahreç",
+        "definition": "Kur'an harflerinin ağız ve boğaz boşluğunda çıktığı temel ses bölgeleridir."
+      },
+      {
+        "term": "Tecvit",
+        "definition": "Kur'an-ı Kerim'in kurallarına uygun olarak güzel, doğru ve hatasız okunmasını sağlayan ilim dalıdır."
+      },
+      {
+        "term": "Meddi Arız",
+        "definition": "Med harflerinden sonra sükün-ü ârız denilen geçici bir duruş sebebinin gelmesiyle oluşan med çeşididir."
+      },
+      {
+        "term": "Meddi Lazım",
+        "definition": "Med harfinden sonra aslî sükün veya şeddenin kelime içinde aynı hizada gelmesiyle yapılan uzatmadır."
+      },
+      {
+        "term": "Meddi Lin",
+        "definition": "Vav ve ye harflerinden önce üstün harekeli bir harf gelip durulduğunda yapılan yumuşak uzatmadır."
+      },
+      {
+        "term": "Nesh",
+        "definition": "Bir ayet hükmünün Allah tarafından başka bir ayetle kaldırılması veya yürürlükten indirilmesidir."
+      },
+      {
+        "term": "İslam",
+        "definition": "Yüce Allah'ın emirlerine teslim olmak ve Hz. İbrahim'in tebliğ ettiği tevhit dinine bağlanmaktır."
+      },
+      {
+        "term": "Mescit",
+        "definition": "Allah'ın adının anıldığı, ibadet edilen ve Müslümanların bir araya geldiği kutsal mekânlardır."
+      },
+      {
+        "term": "Kabe",
+        "definition": "Hz. İbrahim ve Hz. İsmail tarafından temelleri yükseltilen Allah'ın ilk ibadet evidir."
+      },
+      {
+        "term": "Öz Değerlendirme",
+        "definition": "Öğrencinin kendi okuma becerilerini ve kuralları uygulama durumunu bizzat kendisinin kontrol etmesidir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "correctAnswer": "KABE",
+        "scrambledWord": "EKAB",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kabe\""
+      },
+      {
+        "correctAnswer": "MAHREÇ",
+        "scrambledWord": "EÇRMHA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mahreç\""
+      },
+      {
+        "correctAnswer": "MESCIT",
+        "scrambledWord": "ETIMSC",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mescit\""
+      },
+      {
+        "correctAnswer": "NESH",
+        "scrambledWord": "NSEH",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Nesh\""
+      },
+      {
+        "correctAnswer": "TECVIT",
+        "scrambledWord": "TIECTV",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tecvit\""
+      },
+      {
+        "correctAnswer": "TERTIL",
+        "scrambledWord": "RTETLI",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tertil\""
+      },
+      {
+        "correctAnswer": "İSLAM",
+        "scrambledWord": "SLAMİ",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İslam\""
+      },
+      {
+        "correctAnswer": "MEDDI ARIZ",
+        "scrambledWord": "EDDI MAIRZ",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Meddi Arız\""
+      }
+    ]
+  },
+  {
+    "type": "categoryTable",
+    "isPublished": true,
+    "title": "2. Bakara Suresinin 106-134. Ayetleri - Sınıflandırma Tablosu",
+    "tableTitle": "2. Bakara Suresinin 106-134. Ayetleri Kavram ve Bilgi Tablosu",
+    "description": "Bakara Suresinin 106-134. Ayetlerinin Yüzünden Okunması ve Kur'an-ı Kerim'in Tertil Üzere Seslendirilmesi",
+    "categories": [
+      {
+        "name": "1. Bakara Suresinin 106-134. Ayetlerini Okuma Çalışmaları",
+        "badge": "Yüzünden okuma etkinlikleri, abdest ve tertil",
+        "color": "emerald",
+        "items": [
+          "Abdestli Okuma: Kur'an-ı Kerim'e duyulan saygının bir gereği olarak yüzünden okuma çalışmalarına abdestli olarak başlanmalıdır. Bu durum, okuyucunun manevi hazırlık yapmasını ve Kur'an'a olan bağlılığını güçlendirir.",
+          "Dinleme ve Takip: Ayetler okunmadan önce öğretmenden veya güvenilir ses kayıtlarından dikkatlice dinlenmelidir. Dinleme aşaması, öğrencilerin kelimeleri doğru duymasını ve hatasız okumasını sağlar."
+        ]
+      },
+      {
+        "name": "2. Arkadaşımı Takip Ediyorum Etkinliği ve Grup Çalışması",
+        "badge": "Grup halinde okuma, takip etme ve yardımlaşma",
+        "color": "amber",
+        "items": [
+          "Grup Oluşturma: Öğretmen rehberliğinde sınıfta eşit üye sayılarına sahip çalışma grupları oluşturulur. Gruplar içerisindeki öğrenciler kendi aralarında okuma sırasını adil bir şekilde belirler.",
+          "Kitaptan Takip: Bir öğrenci ayetleri yüzünden okurken diğer grup üyeleri kitabı dikkatle takip etmelidir. Takip etmek, dinleme becerisini geliştirir ve hataların anında fark edilmesini sağlar."
+        ]
+      },
+      {
+        "name": "3. Tertil Üzere Okumanın Önemi",
+        "badge": "Kur'an'ı ağır ağır okumanın sağladığı manevi ",
+        "color": "indigo",
+        "items": [
+          "Ağır ve Tane Tane: Yüce Allah Müzzemmil suresinde Kur'an'ın tertil ile yani ağır ağır okunmasını emretmiştir. Tertil, harflerin hakkını vererek acele etmeden seslendirme anlamına gelir.",
+          "Anlamı Kavrama: Kur'an-ı Kerim'i tertil üzere okumak ayetlerin manasının daha iyi anlaşılmasına doğrudan yardımcı olur. Düşünerek okunan ayetler kalbe huzur ve zihne berraklık kazandırır."
+        ]
+      }
+    ]
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Tertil Kur'an'ı ağır ağır ve tane tane okumaktır",
+    "scrambledSentence": "ağır tane ağır Kur'an'ı okumaktır Tertil tane ve"
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Tecvit kurallarına uymak doğru okumayı sağlar",
+    "scrambledSentence": "okumayı kurallarına sağlar doğru uymak Tecvit"
+  },
+  {
+    "type": "trueFalseList",
+    "isPublished": true,
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "questions": [
+      {
+        "statement": "Tertil, Kur'an-ı Kerim'i harflerin çıkış bölgelerine dikkat ederek ağır ağır okumaktır.",
+        "isTrue": true
+      },
+      {
+        "statement": "Kur'an okumaya başlarken euzübesmele çekmek gerekmez.",
+        "isTrue": false
+      },
+      {
+        "statement": "Meddi arızda sükûn geçicidir.",
+        "isTrue": true
+      },
+      {
+        "statement": "Meddi lazım kalıcı sükûn veya şedde ile oluşur.",
+        "isTrue": true
+      }
+    ]
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 1",
+    "question": "Tertil kavramı aşağıdakilerden hangisini ifade eder?",
+    "options": [
+      "Kur'an'ı ağır ağır ve tane tane okumak",
+      "Kur'an'ı hızlıca bitirmek",
+      "Sadece ayet sonlarında durmak",
+      "Kur'an'ı ezberlemek için tekrar etmek"
+    ],
+    "correctAnswer": "Kur'an'ı ağır ağır ve tane tane okumak"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 2",
+    "question": "Kur'an-ı Kerim okumaya başlarken aşağıdakilerden hangisi yapılmalıdır?",
+    "options": [
+      "Abdest alıp euzübesmele çekmek",
+      "Yüksek sesle konuşmaya başlamak",
+      "Ayetleri hızlıca geçmek",
+      "Kitabı kapalı tutmak"
+    ],
+    "correctAnswer": "Abdest alıp euzübesmele çekmek"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 3",
+    "question": "Kur'an harflerinin ağız ve boğaz boşluğunda çıktığı temel ses bölgelerine ne denir?",
+    "options": [
+      "Mahreç",
+      "Tertil",
+      "Nesh",
+      "Mescit"
+    ],
+    "correctAnswer": "Mahreç"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kur'an-ı Kerim'i harflerin çıkış yerlerine dikkat ederek ağır ağır okumaya ___ denir.",
+    "options": [
+      "tertil",
+      "tecvit",
+      "nesh",
+      "mahreç"
+    ],
+    "correctAnswer": "tertil"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Harflerin ağız ve boğazda çıktığı ses bölgelerine ___ denir.",
+    "options": [
+      "mahreç",
+      "tertil",
+      "med",
+      "vakıf"
+    ],
+    "correctAnswer": "mahreç"
+  },
+  {
+    "type": "notebookNote",
+    "isPublished": true,
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Bakara Suresinin 106-134. Ayetleri - Önemli Ders Notları & Anahtar Kavramlar",
+    "suggestedMinutes": 6,
+    "notes": [
+      "[BAŞLIK] KUR'AN OKUMA ESASLARI",
+      "1. Kur'an-ı Kerim abdestli olarak ve euzübesmele çekilerek okunmalıdır.",
+      "2. Ayetler okunurken harflerin mahreçlerine ve tecvit kurallarına dikkat edilmelidir.",
+      "3. Okuma sırasında hatalar yapıcı bir dille düzeltilmelidir.",
+      "[BAŞLIK] TERTIL KAVRAMI",
+      "4. Tertil, Kur'an'ı harflerin çıkış bölgelerine dikkat ederek ağır ağır okumaktır.",
+      "5. Tertil üzere okumak ayetlerin anlamının daha iyi anlaşılmasını sağlar.",
+      "[BAŞLIK] ETKINLIK SORUMLULUKLARI",
+      "6. Arkadaşların okuyuşu kitaptan takip edilmeli ve hatalar yapıcı bir dille düzeltilmelidir.",
+      "7. Yüzünden okuma çalışmalarında sabırlı ve kararlı olmak başarıyı getirir.",
+      "8. Grup değerlendirme formları öğrenme sürecini takip etmeye yardımcı olur."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Tertil",
+        "definition": "Kur'an-ı Kerim'in harflerin çıkış bölgelerine dikkat edilerek ağır ağır ve tane tane okunmasıdır."
+      },
+      {
+        "concept": "Mahreç",
+        "definition": "Kur'an harflerinin ağız ve boğaz boşluğunda çıktığı temel ses bölgeleridir."
+      },
+      {
+        "concept": "Tecvit",
+        "definition": "Kur'an-ı Kerim'in kurallarına uygun olarak güzel, doğru ve hatasız okunmasını sağlayan ilim dalıdır."
+      },
+      {
+        "concept": "Meddi Arız",
+        "definition": "Med harflerinden sonra sükün-ü ârız denilen geçici bir duruş sebebinin gelmesiyle oluşan med çeşididir."
+      },
+      {
+        "concept": "Meddi Lazım",
+        "definition": "Med harfinden sonra aslî sükün veya şeddenin kelime içinde aynı hizada gelmesiyle yapılan uzatmadır."
+      },
+      {
+        "concept": "Meddi Lin",
+        "definition": "Vav ve ye harflerinden önce üstün harekeli bir harf gelip durulduğunda yapılan yumuşak uzatmadır."
+      },
+      {
+        "concept": "Nesh",
+        "definition": "Bir ayet hükmünün Allah tarafından başka bir ayetle kaldırılması veya yürürlükten indirilmesidir."
+      },
+      {
+        "concept": "İslam",
+        "definition": "Yüce Allah'ın emirlerine teslim olmak ve Hz. İbrahim'in tebliğ ettiği tevhit dinine bağlanmaktır."
+      },
+      {
+        "concept": "Mescit",
+        "definition": "Allah'ın adının anıldığı, ibadet edilen ve Müslümanların bir araya geldiği kutsal mekânlardır."
+      },
+      {
+        "concept": "Kabe",
+        "definition": "Hz. İbrahim ve Hz. İsmail tarafından temelleri yükseltilen Allah'ın ilk ibadet evidir."
+      },
+      {
+        "concept": "Öz Değerlendirme",
+        "definition": "Öğrencinin kendi okuma becerilerini ve kuralları uygulama durumunu bizzat kendisinin kontrol etmesidir."
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "💡 Anahtar Çıkarımlar & İpuçları",
+    "content": "<ul><li><strong>Tertil ve Tecvit İlişkisi:</strong> Tertil sadece yavaş okumak değil, aynı zamanda mahreç ve tecvit kurallarına tam anlamıyla riayet ederek okumaktır.</li><li><strong>Abdest ve Kur&#x27;an Okuma:</strong> Kur&#x27;an-ı Kerim&#x27;e saygı göstermek amacıyla yüzünden okuma çalışmalarına abdestli bir şekilde başlanması tavsiye edilir.</li><li><strong>Grup Çalışmalarında Yardımlaşma:</strong> Hata yapan arkadaşları eleştirmek yerine, yapıcı ve nazik ifadelerle uyarmak öğrenmeyi olumlu yönde destekler.</li><li><strong>Öz Değerlendirmenin Amacı:</strong> Kontrol listeleri ve formlar, öğrencinin kendi eksiklerini fark edip gelecekteki çalışmalarını planlamasını sağlar.</li></ul>"
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "topicId": "2p8trwfp4ILtZcaUHV2v"
+  }
+]

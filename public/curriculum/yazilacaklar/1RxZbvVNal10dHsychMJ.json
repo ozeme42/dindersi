@@ -1,0 +1,82 @@
+{
+  "concepts": [
+    "Peygamber",
+    "Dua",
+    "Tövbe",
+    "Tevhit İnancı",
+    "Tevekkül",
+    "Kıssa",
+    "Şükür",
+    "Hz. Yunus",
+    "Zünnun",
+    "Pişmanlık"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Peygamber",
+      "definition": "Yüce Allah'ın insanlar arasından seçtiği, insanlara ilahi mesajları ve emirleri ulaştırmakla görevli elçilerdir."
+    },
+    {
+      "concept": "Dua",
+      "definition": "İnsanın tüm benliğiyle Yüce Allah'a yönelerek O'ndan istekte bulunması, yardım talep etmesi ve seslenmesidir."
+    },
+    {
+      "concept": "Tövbe",
+      "definition": "İnsanın işlediği hatalardan ve günahlardan pişmanlık duyarak Allah'tan af dilemesi ve bir daha yapmamaya karar vermesidir."
+    },
+    {
+      "concept": "Tevhit İnancı",
+      "definition": "Yüce Allah'ın bir ve tek olduğuna, O'ndan başka ilah bulunmadığına inanmak ve yalnızca O'na kulluk etmektir."
+    },
+    {
+      "concept": "Tevekkül",
+      "definition": "İnsanın üzerine düşen görevleri yaptıktan sonra işin sonucunu Allah'a bırakması ve O'na güvenmesidir."
+    },
+    {
+      "concept": "Kıssa",
+      "definition": "Kur'an-ı Kerim'de yer alan, geçmişteki peygamberlerin hayatından ibret verici olayları anlatan gerçek hikayelerdir."
+    },
+    {
+      "concept": "Şükür",
+      "definition": "İnsanın Yüce Allah'ın verdiği sayısız nimete karşı memnuniyetini dile getirmesi ve O'na teşekkür etmesidir."
+    },
+    {
+      "concept": "Hz. Yunus",
+      "definition": "Kavmini terk edip denize açılan, balığın karnındayken yaptığı samimi duayla Allah tarafından affedilen peygamberdir."
+    },
+    {
+      "concept": "Zünnun",
+      "definition": "Balık sahibi anlamına gelen ve Kur'an-ı Kerim'de Hz. Yunus için kullanılan saygı ve hitap unvanıdır."
+    },
+    {
+      "concept": "Pişmanlık",
+      "definition": "Yapılan yanlış bir davranışın veya hatanın ardından duyulan derin üzüntü ve durumu düzeltme isteğidir."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] DUA VE ÖNEMI",
+    "1. Dua, insanın tüm benliğiyle Yüce Allah'a yönelerek istekte bulunmasıdır.",
+    "2. Yüce Allah dua edenlerin çağrısına karşılık vereceğini vadetmiştir.",
+    "3. Peygamberler de zor anlarında Allah'a dua ederek af dilemişlerdir.",
+    "[BAŞLIK] HZ. YUNUS'UN KISSASI",
+    "4. Hz. Yunus öfkeyle kavminden ayrılmış ve balığın karnında kalmıştır.",
+    "5. Balık karnındayken yaptığı dua ile tevhit inancını ve pişmanlığını dile getirmiştir.",
+    "6. Yüce Allah onun samimi duasını kabul ederek sıkıntıdan kurtarmıştır.",
+    "[BAŞLIK] PEYGAMBER DUALARINDAN ALINACAK DERSLER",
+    "7. Hata yaptığımızda Hz. Âdem gibi hemen pişman olup af dilemeliyiz.",
+    "8. Hastalık ve zorluk anında Hz. Eyyüb gibi sabredip Allah'tan şifa istemeliyiz.",
+    "9. Hayatın her anında Hz. Muhammed gibi yalnızca Allah'a güvenip tevekkül etmeliyız."
+  ],
+  "activitySentences": [
+    "Dua insanın Allah'a yönelip yardım istemesidir.",
+    "Allah dua edenlere karşılık vereceğini vaat etmiştir.",
+    "Peygamberler zor anlarda Allah'a dua etmiştir.",
+    "Hz. Yunus balığın karnında dua etmiştir.",
+    "Hz. Yunus'un duası tevhit inancını dile getirir.",
+    "Hz. Yunus'un unvanı Zünnun'dur.",
+    "Zünnun balık sahibi anlamına gelir.",
+    "Tövbe pişmanlık duyup af dilemektir.",
+    "Tevekkül Allah'a güvenmektir."
+  ],
+  "updatedAt": "2026-12-27T21:05:53.254Z"
+}

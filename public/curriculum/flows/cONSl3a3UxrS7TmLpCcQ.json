@@ -1,0 +1,374 @@
+[
+  {
+    "type": "hookQuestion",
+    "isPublished": true,
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Kur'an okumaya başlarken hangi sözleri söylemek bize yakışır?",
+    "thoughtStarter": "Bakara Suresi'ndeki ibretlik olaylardan çıkarılacak dersleri arkadaşlarınızla konuşun."
+  },
+  {
+    "type": "objectiveList",
+    "isPublished": true,
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "1. Kur'an Okuma Adabı konusunu açıklayabileceksiniz.",
+      "2. Bakara Suresi 84-105. Ayetlerin Mesajları konusunu açıklayabileceksiniz.",
+      "3. Kur'an Okurken Dikkat Edilecekler konusunu açıklayabileceksiniz.",
+      "Konuyla ilgili temel kavramları ve kuralları günlük Kur'an okumamıza uygulayabileceksiniz."
+    ]
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Abdest",
+        "definition": "Kur'an-ı Kerim okumadan veya namaz kılmadan önce belirli organları usulüne uygun olarak yıkamak ve meshetmek suretiyle yapılan ibadet temizliğidir."
+      },
+      {
+        "concept": "Euzübesmele",
+        "definition": "Kur'an okumaya başlarken kovulmuş şeytanın şerrinden Allah'a sığınmak ve O'nun adını anmak için söylenen ifadedir."
+      },
+      {
+        "concept": "Mahreç",
+        "definition": "Kur'an harflerinin ağız ve boğazdan doğru bir şekilde çıkarıldığı ses çıkış yeridir."
+      },
+      {
+        "concept": "Tecvit",
+        "definition": "Kur'an-ı Kerim'i harflerin çıkış yerlerine, uzunluk ve kısalıklarına dikkat ederek kuralına uygun, güzel okuma ilmidir."
+      },
+      {
+        "concept": "Cebrail",
+        "definition": "Allah'ın vahiylerini peygamberlere ulaştırmakla görevli olan dört büyük melekten biridir."
+      },
+      {
+        "concept": "Mikail",
+        "definition": "Doğa olaylarını ve rızıkları yönetmekle görevli olan dört büyük melekten biridir."
+      },
+      {
+        "concept": "Misak",
+        "definition": "Kur'an-ı Kerim'de geçen, Allah ile kulları arasında yapılan kesin sözleşme ve kuvvetli ahittir."
+      },
+      {
+        "concept": "Peltek Harfler",
+        "definition": "Dil ucunun ön dişlerin arasına hafifçe sıkıştırılmasıyla çıkarılan 'se', 'zel' ve 'zı' sesleridir."
+      }
+    ]
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "topicId": "cONSl3a3UxrS7TmLpCcQ"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "1. Kur'an Okuma Adabı",
+    "content": "<ul><li><strong>Euzübesmele:</strong> Kur&#x27;an okumaya başlarken kovulmuş şeytanın şerrinden Allah&#x27;a sığınmak için euzübesmele çekilir.</li><li><strong>Abdest:</strong> Kur&#x27;an-ı Kerim&#x27;e duyulan saygının bir gereği olarak okumaya abdestli başlanmalıdır.</li><li><strong>Mahreç ve Tecvit:</strong> Harflerin mahreçlerine ve tecvit kurallarına dikkat edilmelidir.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "2. Bakara Suresi 84-105. Ayetlerin Mesajları",
+    "content": "<ul><li><strong>Misak:</strong> Allah ile kulları arasında yapılan kesin sözleşme ve kuvvetli ahde misak denir.</li><li><strong>Sözlerini Bozmaları:</strong> Ayetlerde Yahudilerin Allah&#x27;a verdikleri sözleri bozmaları ve peygamberlerine karşı gelmeleri anlatılır.</li><li><strong>Meleklere Düşmanlık:</strong> Cebrail ve Mikail gibi meleklere düşmanlık beslemek onları görevlendiren Allah&#x27;a karşı gelmek demektir.</li><li><strong>Hârut ve Mârut:</strong> Bakara Suresi&#x27;nde Babil&#x27;de sihir öğrettiği bildirilen meleklerin adı Hârut ve Mârut olarak geçer.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "3. Kur'an Okurken Dikkat Edilecekler",
+    "content": "<ul><li><strong>Saygılı Yaklaşım:</strong> Kur&#x27;an-ı Kerim&#x27;e her zaman saygıyla yaklaşılmalı ve anlamı üzerinde düşünülmelidir.</li><li><strong>Doğru Seslendirme:</strong> Harflerin mahreçlerine ve tecvit kurallarına uygun okumak doğru anlamayı sağlar.</li><li><strong>Meleklere İman:</strong> Cebrail vahiy meleği, Mikail ise doğa olaylarını ve rızıkları yönetmekle görevli melektir.</li></ul>"
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Abdest",
+        "definition": "Kur'an-ı Kerim okumadan veya namaz kılmadan önce belirli organları usulüne uygun olarak yıkamak ve meshetmek suretiyle yapılan ibadet temizliğidir."
+      },
+      {
+        "term": "Euzübesmele",
+        "definition": "Kur'an okumaya başlarken kovulmuş şeytanın şerrinden Allah'a sığınmak ve O'nun adını anmak için söylenen ifadedir."
+      },
+      {
+        "term": "Mahreç",
+        "definition": "Kur'an harflerinin ağız ve boğazdan doğru bir şekilde çıkarıldığı ses çıkış yeridir."
+      },
+      {
+        "term": "Tecvit",
+        "definition": "Kur'an-ı Kerim'i harflerin çıkış yerlerine, uzunluk ve kısalıklarına dikkat ederek kuralına uygun, güzel okuma ilmidir."
+      },
+      {
+        "term": "Cebrail",
+        "definition": "Allah'ın vahiylerini peygamberlere ulaştırmakla görevli olan dört büyük melekten biridir."
+      },
+      {
+        "term": "Mikail",
+        "definition": "Doğa olaylarını ve rızıkları yönetmekle görevli olan dört büyük melekten biridir."
+      },
+      {
+        "term": "Misak",
+        "definition": "Kur'an-ı Kerim'de geçen, Allah ile kulları arasında yapılan kesin sözleşme ve kuvvetli ahittir."
+      },
+      {
+        "term": "Peltek Harfler",
+        "definition": "Dil ucunun ön dişlerin arasına hafifçe sıkıştırılmasıyla çıkarılan 'se', 'zel' ve 'zı' sesleridir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "correctAnswer": "ABDEST",
+        "scrambledWord": "DEBSTA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Abdest\""
+      },
+      {
+        "correctAnswer": "CEBRAIL",
+        "scrambledWord": "BRLCIAE",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cebrail\""
+      },
+      {
+        "correctAnswer": "EUZÜBESMELE",
+        "scrambledWord": "EMZEÜSLEEBU",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Euzübesmele\""
+      },
+      {
+        "correctAnswer": "MAHREÇ",
+        "scrambledWord": "HEMÇRA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mahreç\""
+      },
+      {
+        "correctAnswer": "MIKAIL",
+        "scrambledWord": "IMILAK",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mikail\""
+      },
+      {
+        "correctAnswer": "MISAK",
+        "scrambledWord": "IMSKA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Misak\""
+      },
+      {
+        "correctAnswer": "TECVIT",
+        "scrambledWord": "TTEVIC",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tecvit\""
+      },
+      {
+        "correctAnswer": "PELTEK HARFLER",
+        "scrambledWord": " HETLPELEKRFAR",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Peltek Harfler\""
+      }
+    ]
+  },
+  {
+    "type": "categoryTable",
+    "isPublished": true,
+    "title": "3. Bakara Suresinin 84-105. Ayetleri - Sınıflandırma Tablosu",
+    "tableTitle": "3. Bakara Suresinin 84-105. Ayetleri Kavram ve Bilgi Tablosu",
+    "description": "Kur'an okuma adabı ve Bakara Suresi 84-105. ayetlerin temel mesajları",
+    "categories": [
+      {
+        "name": "1. Kur'an Okuma Adabı",
+        "badge": "Grup 1",
+        "color": "emerald",
+        "items": [
+          "Euzübesmele: Kur'an okumaya başlarken kovulmuş şeytanın şerrinden Allah'a sığınmak için euzübesmele çekilir.",
+          "Abdest: Kur'an-ı Kerim'e duyulan saygının bir gereği olarak okumaya abdestli başlanmalıdır."
+        ]
+      },
+      {
+        "name": "2. Bakara Suresi 84-105. Ayetlerin Mesajları",
+        "badge": "Grup 2",
+        "color": "amber",
+        "items": [
+          "Misak: Allah ile kulları arasında yapılan kesin sözleşme ve kuvvetli ahde misak denir.",
+          "Sözlerini Bozmaları: Ayetlerde Yahudilerin Allah'a verdikleri sözleri bozmaları ve peygamberlerine karşı gelmeleri anlatılır."
+        ]
+      },
+      {
+        "name": "3. Kur'an Okurken Dikkat Edilecekler",
+        "badge": "Grup 3",
+        "color": "indigo",
+        "items": [
+          "Saygılı Yaklaşım: Kur'an-ı Kerim'e her zaman saygıyla yaklaşılmalı ve anlamı üzerinde düşünülmelidir.",
+          "Doğru Seslendirme: Harflerin mahreçlerine ve tecvit kurallarına uygun okumak doğru anlamayı sağlar."
+        ]
+      }
+    ]
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Müslümanlar Kur'an-ı Kerim'i saygıyla ve huşuyla dinler",
+    "scrambledSentence": "huşuyla Kur'an-ı Kerim'i ve saygıyla Müslümanlar dinler"
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Tecvit kuralları Kur'an'ı güzel okumamızı sağlar",
+    "scrambledSentence": "güzel Kur'an'ı Tecvit sağlar okumamızı kuralları"
+  },
+  {
+    "type": "trueFalseList",
+    "isPublished": true,
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "questions": [
+      {
+        "statement": "Bakara Suresi'nin ele alınan bölümlerinde melek düşmanlığı yapanların inkârcı oldukları vurgulanır.",
+        "isTrue": true
+      },
+      {
+        "statement": "Kur'an harflerinin doğru seslendirilmesi için mahreç kurallarına uyulması gereklidir.",
+        "isTrue": true
+      },
+      {
+        "statement": "İsriloğulları Allah ile yaptıkları ahitleri ve sözleşmeleri eksiksiz yerine getirmişlerdir.",
+        "isTrue": false
+      },
+      {
+        "statement": "Bakara Suresi 84-105. ayetleri yüzünden okurken peltek harflerin mahreçlerine dikkat edilmelidir.",
+        "isTrue": true
+      }
+    ]
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 1",
+    "question": "Kur'an-ı Kerim okunmaya başlanırken hangi ifade ile Allah'a sığınılması emredilmiştir?",
+    "options": [
+      "Besmele",
+      "Euzübesmele",
+      "Tövbe istiğfar",
+      "Salavat"
+    ],
+    "correctAnswer": "Euzübesmele"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 2",
+    "question": "Aşağıdakilerden hangisi Kur'an-ı Kerim'e gösterilen saygı davranışlarından biri değildir?",
+    "options": [
+      "Abdestli dokunmak",
+      "Temiz yerlerde bulundurmak",
+      "Yere yakın ve alçak seviyeye koymak",
+      "Euzübesmele ile başlamak"
+    ],
+    "correctAnswer": "Yere yakın ve alçak seviyeye koymak"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 3",
+    "question": "Bakara Suresi'nin incelenen ayetlerinde Yahudilerin Hz. Muhammed'e (sav) karşı tutumları hakkında ne vurgulanmaktadır?",
+    "options": [
+      "Ona hemen iman ettikleri",
+      "Kitabın bir kısmına inanıp bir kısmını inkâr ettikleri",
+      "Onu korudukları",
+      "Onunla ticaret yaptıkları"
+    ],
+    "correctAnswer": "Kitabın bir kısmına inanıp bir kısmını inkâr ettikleri"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Harflerin çıkış yerlerine ve doğru seslendirilmesine ___ denir.",
+    "options": [
+      "mahreç",
+      "tecvit",
+      "med",
+      "idغام"
+    ],
+    "correctAnswer": "mahreç"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Bakara Suresi 102. ayette Babil'de sihir öğrettiği bildirilen meleklerin adı ___ ve Mârut'tur.",
+    "options": [
+      "Hârut",
+      "Cebrail",
+      "Mikâil",
+      "İsrafil"
+    ],
+    "correctAnswer": "Hârut"
+  },
+  {
+    "type": "notebookNote",
+    "isPublished": true,
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "3. Bakara Suresinin 84-105. Ayetleri - Önemli Ders Notları & Anahtar Kavramlar",
+    "suggestedMinutes": 6,
+    "notes": [
+      "1. Kur'an-ı Kerim, Yüce Allah'ın sözlerinden oluşan kutsal bir kitap olduğu için ona her zaman saygıyla yaklaşılmalıdır.",
+      "2. Kur'an-ı Kerim okumaya başlarken euzübesmele çekerek kovulmuş şeytanın şerrinden Allah'a sığınmak gerekir.",
+      "3. Kur'an-ı Kerim'i doğru ve güzel okuyabilmek için harflerin mahreçlerine ve tecvit kurallarına dikkat edilmelidir.",
+      "4. Bakara suresinin ilgili ayetlerinde Yahudilerin Allah'a verdikleri sözleri (misak) bozmaları ve peygamberlerine karşı gelmeleri anlatılır.",
+      "5. Cebrail ve Mikail gibi meleklere düşmanlık beslemek, aslında onları görevlendiren Allah'a karşı gelmek demektir.",
+      "6. Müslümanlar Kur'an okurken abdestli olmaya özen göstermeli ve ayetlerin anlamları üzerinde derinlemesine düşünmelidir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Abdest",
+        "definition": "Kur'an-ı Kerim okumadan veya namaz kılmadan önce belirli organları usulüne uygun olarak yıkamak ve meshetmek suretiyle yapılan ibadet temizliğidir."
+      },
+      {
+        "concept": "Euzübesmele",
+        "definition": "Kur'an okumaya başlarken kovulmuş şeytanın şerrinden Allah'a sığınmak ve O'nun adını anmak için söylenen ifadedir."
+      },
+      {
+        "concept": "Mahreç",
+        "definition": "Kur'an harflerinin ağız ve boğazdan doğru bir şekilde çıkarıldığı ses çıkış yeridir."
+      },
+      {
+        "concept": "Tecvit",
+        "definition": "Kur'an-ı Kerim'i harflerin çıkış yerlerine, uzunluk ve kısalıklarına dikkat ederek kuralına uygun, güzel okuma ilmidir."
+      },
+      {
+        "concept": "Cebrail",
+        "definition": "Allah'ın vahiylerini peygamberlere ulaştırmakla görevli olan dört büyük melekten biridir."
+      },
+      {
+        "concept": "Mikail",
+        "definition": "Doğa olaylarını ve rızıkları yönetmekle görevli olan dört büyük melekten biridir."
+      },
+      {
+        "concept": "Misak",
+        "definition": "Kur'an-ı Kerim'de geçen, Allah ile kulları arasında yapılan kesin sözleşme ve kuvvetli ahittir."
+      },
+      {
+        "concept": "Peltek Harfler",
+        "definition": "Dil ucunun ön dişlerin arasına hafifçe sıkıştırılmasıyla çıkarılan 'se', 'zel' ve 'zı' sesleridir."
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "💡 Anahtar Çıkarımlar & İpuçları",
+    "content": "<ul><li><strong>Euzübesmele ile Başlamak:</strong> Kur&#x27;an okumaya kovulmuş şeytanın şerrinden Allah&#x27;a sığınarak başlanır.</li><li><strong>Sözü Tutmak:</strong> Allah&#x27;a verilen sözü tutmak ve peygamberlere uymak imanın gereğidir.</li><li><strong>Meleklere İman:</strong> Cebrail ve Mikail&#x27;e düşmanlık beslemek onları görevlendiren Allah&#x27;a karşı gelmek demektir.</li></ul>"
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "topicId": "cONSl3a3UxrS7TmLpCcQ"
+  }
+]

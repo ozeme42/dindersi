@@ -1,0 +1,86 @@
+{
+  "concepts": [
+    "Tertil",
+    "Mahreç",
+    "Tecvit",
+    "Meddi Arız",
+    "Meddi Lazım",
+    "Meddi Lin",
+    "Nesh",
+    "İslam",
+    "Mescit",
+    "Kabe",
+    "Öz Değerlendirme"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Tertil",
+      "definition": "Kur'an-ı Kerim'in harflerin çıkış bölgelerine dikkat edilerek ağır ağır ve tane tane okunmasıdır."
+    },
+    {
+      "concept": "Mahreç",
+      "definition": "Kur'an harflerinin ağız ve boğaz boşluğunda çıktığı temel ses bölgeleridir."
+    },
+    {
+      "concept": "Tecvit",
+      "definition": "Kur'an-ı Kerim'in kurallarına uygun olarak güzel, doğru ve hatasız okunmasını sağlayan ilim dalıdır."
+    },
+    {
+      "concept": "Meddi Arız",
+      "definition": "Med harflerinden sonra sükün-ü ârız denilen geçici bir duruş sebebinin gelmesiyle oluşan med çeşididir."
+    },
+    {
+      "concept": "Meddi Lazım",
+      "definition": "Med harfinden sonra aslî sükün veya şeddenin kelime içinde aynı hizada gelmesiyle yapılan uzatmadır."
+    },
+    {
+      "concept": "Meddi Lin",
+      "definition": "Vav ve ye harflerinden önce üstün harekeli bir harf gelip durulduğunda yapılan yumuşak uzatmadır."
+    },
+    {
+      "concept": "Nesh",
+      "definition": "Bir ayet hükmünün Allah tarafından başka bir ayetle kaldırılması veya yürürlükten indirilmesidir."
+    },
+    {
+      "concept": "İslam",
+      "definition": "Yüce Allah'ın emirlerine teslim olmak ve Hz. İbrahim'in tebliğ ettiği tevhit dinine bağlanmaktır."
+    },
+    {
+      "concept": "Mescit",
+      "definition": "Allah'ın adının anıldığı, ibadet edilen ve Müslümanların bir araya geldiği kutsal mekânlardır."
+    },
+    {
+      "concept": "Kabe",
+      "definition": "Hz. İbrahim ve Hz. İsmail tarafından temelleri yükseltilen Allah'ın ilk ibadet evidir."
+    },
+    {
+      "concept": "Öz Değerlendirme",
+      "definition": "Öğrencinin kendi okuma becerilerini ve kuralları uygulama durumunu bizzat kendisinin kontrol etmesidir."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] KUR'AN OKUMA ESASLARI",
+    "1. Kur'an-ı Kerim abdestli olarak ve euzübesmele çekilerek okunmalıdır.",
+    "2. Ayetler okunurken harflerin mahreçlerine ve tecvit kurallarına dikkat edilmelidir.",
+    "3. Okuma sırasında hatalar yapıcı bir dille düzeltilmelidir.",
+    "[BAŞLIK] TERTIL KAVRAMI",
+    "4. Tertil, Kur'an'ı harflerin çıkış bölgelerine dikkat ederek ağır ağır okumaktır.",
+    "5. Tertil üzere okumak ayetlerin anlamının daha iyi anlaşılmasını sağlar.",
+    "[BAŞLIK] ETKINLIK SORUMLULUKLARI",
+    "6. Arkadaşların okuyuşu kitaptan takip edilmeli ve hatalar yapıcı bir dille düzeltilmelidir.",
+    "7. Yüzünden okuma çalışmalarında sabırlı ve kararlı olmak başarıyı getirir.",
+    "8. Grup değerlendirme formları öğrenme sürecini takip etmeye yardımcı olur."
+  ],
+  "activitySentences": [
+    "Tertil Kur'an'ı ağır ağır ve tane tane okumaktır.",
+    "Kur'an okumaya abdestli olarak başlanmalıdır.",
+    "Kur'an okumaya euzübesmele çekilerek başlanır.",
+    "Mahreç harflerin çıkış bölgeleridir.",
+    "Tecvit kurallarına uymak doğru okumayı sağlar.",
+    "Meddi arız geçici sükûnla oluşur.",
+    "Meddi lazım kalıcı sükûnla oluşur.",
+    "Meddi lin yumuşak bir uzatmadır.",
+    "Nesh bir ayet hükmünün kaldırılmasıdır."
+  ],
+  "updatedAt": "2026-12-27T21:05:53.151Z"
+}

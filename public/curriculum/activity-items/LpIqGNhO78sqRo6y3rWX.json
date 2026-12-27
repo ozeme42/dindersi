@@ -1,0 +1,360 @@
+[
+  {
+    "id": "Dg54eBYkpJ8lpAZHnoN5",
+    "type": "concept",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Felak"
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "v5jORaKKO202UOHfPQxX",
+    "type": "concept",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Şer"
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "5Qkhcap2LXvkb3EatFIA",
+    "type": "concept",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Haset"
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "1BtqHcUPUdMpl18RgwHq",
+    "type": "concept",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Meal"
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "rvNVRTVtM0oa4zNM80ZY",
+    "type": "concept",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Mucize"
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "4ciht9opwNodORJDtILD",
+    "type": "concept",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tilavet"
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "mbtjKWsTBuqA0HHjJaCE",
+    "type": "concept",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Mahreç"
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "yClGiinLOjiTwulxleTu",
+    "type": "concept",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tecvit"
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "gNBuuAqQe6p1oGTvcVtX",
+    "type": "concept",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Şükür"
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "5jn2L0fSI5m5ymfYN8TY",
+    "type": "concept",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Mümin"
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "MyRFeBcka03k0H2JH6FH",
+    "type": "definition",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Felak",
+      "definition": "Sabah anlamına gelen ve terim olarak gecenin karanlığını yaran aydınlığı ifade eden Kur'an-ı Kerim kelimesidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "m1vCm3PN2VYRlQByHhTS",
+    "type": "definition",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Şer",
+      "definition": "Kötü, fena, bela gibi anlamlara gelen ve her türlü zararlı durumu kapsayan dini ve ahlaki bir kavramdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "zHoR4XCCANA5rsdlPALJ",
+    "type": "definition",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Haset",
+      "definition": "Başkasının elindeki maddi ve manevi imkânları kıskanıp bu imkânları kaybetmesini istemek demektir."
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "WaR024X9LwrIvnH1glDt",
+    "type": "definition",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Meal",
+      "definition": "Kur'an-ı Kerim ayetlerinin başka bir dildeki yaklaşık anlamını yansıtma ve açıklama çabasıdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "FmQtK5Rab3NVP8J7ozsA",
+    "type": "definition",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Mucize",
+      "definition": "Peygamberlerin Allah'ın izniyle gerçekleştirdiği, insan aklını aciz bırakan olağanüstü olaylardır."
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "9KLjxudRHsZTvAQgQffE",
+    "type": "definition",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Tilavet",
+      "definition": "Kur'an-ı Kerim'i kurallarına, mahreçlerine ve tecvit kaidelerine uygun olarak güzel bir sesle okumaktır."
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "FhVkMblByMhw9JUl7TC0",
+    "type": "definition",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Mahreç",
+      "definition": "Kur'an harflerinin ağız ve boğaz boşluğundan çıkış noktalarını belirleyen ses bilimi kuralıdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "Wllc9Wn3aH3IPLvpcgFd",
+    "type": "definition",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Tecvit",
+      "definition": "Kur'an harflerinin haklarına uyarak ve mahreçlerine dikkat ederek düzgün okumayı sağlayan ilim dalıdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "4MdxkCl4gbHmApxmecTo",
+    "type": "definition",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Şükür",
+      "definition": "İnsanın kendisine verilen nimetlerin sahibini bilmesi, O'na teşekkür etmesi ve memnuniyet duymasıdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "AFYmntMNxwVND6rptchG",
+    "type": "definition",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Mümin",
+      "definition": "Yüce Allah'a, peygamberlere ve İslam'ın temel inanç esaslarına kalpten inanıp bağlanan kimselerdir."
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "Vxfvltu0I57pA6nkWKlz",
+    "type": "sentence",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Felak Suresi 113. suredir."
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "MGDoeRQos0pppuxSUi5q",
+    "type": "sentence",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Felak Suresi Mekke'de inmiştir."
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "opFsOsEUkXCGTT9iuSES",
+    "type": "sentence",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Felak Suresi beş ayettir."
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "ih3lVldTF6UPa1GsaWXs",
+    "type": "sentence",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Felak sabah aydınlığı anlamına gelir."
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "IjbFszQLVAQLa3Mdf49I",
+    "type": "sentence",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Surede gece karanlığının şerrinden Allah'a sığınılır."
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "YU68509VLYAY0n1ZZQmx",
+    "type": "sentence",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Haset başkasının nimetini kıskanmaktır."
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "LqmFMBb8tKiuHVf380Oh",
+    "type": "sentence",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Haset iyi amelleri tüketir."
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "jEaqbUebJUqswGeACQp7",
+    "type": "sentence",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Felak ve Nâs surelerine Muavvizeteyn denir."
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  },
+  {
+    "id": "IB40htbJyxdIN4R7OvV2",
+    "type": "sentence",
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Hz. Peygamber yatmadan önce Felak ve Nâs okurdu."
+    },
+    "createdAt": "2026-12-27T21:05:53.224Z",
+    "updatedAt": "2026-12-27T21:05:53.224Z"
+  }
+]

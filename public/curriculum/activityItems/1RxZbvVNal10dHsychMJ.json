@@ -1,0 +1,360 @@
+[
+  {
+    "id": "ACFnHWA7YTdBwEq14DZE",
+    "type": "concept",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Peygamber"
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "KcNafZ3fbvBpHRDyHbvR",
+    "type": "concept",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Dua"
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "oroXbTOSJlfH8wg3vfPa",
+    "type": "concept",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tövbe"
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "pI1NxUIzlQ2xTd9ChdhI",
+    "type": "concept",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tevhit İnancı"
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "WAl2TAPzi9RdTs4a7SQg",
+    "type": "concept",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tevekkül"
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "wKzlKknRKc611LDhumsv",
+    "type": "concept",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Kıssa"
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "tjBSgwjI4ph6LzrNNO70",
+    "type": "concept",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Şükür"
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "z6JR3JTzGxDBoxA8dTXv",
+    "type": "concept",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Hz. Yunus"
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "nKe698nZspiGSL5cjPa4",
+    "type": "concept",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Zünnun"
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "1GGS2Ru61xqVV0vgZXsG",
+    "type": "concept",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Pişmanlık"
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "PdaetnDFhNirSJTbfFkX",
+    "type": "definition",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Peygamber",
+      "definition": "Yüce Allah'ın insanlar arasından seçtiği, insanlara ilahi mesajları ve emirleri ulaştırmakla görevli elçilerdir."
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "q3FmhZ4aY1gdid2k4taK",
+    "type": "definition",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Dua",
+      "definition": "İnsanın tüm benliğiyle Yüce Allah'a yönelerek O'ndan istekte bulunması, yardım talep etmesi ve seslenmesidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "0AhSwGEghgBZTsU7lqiG",
+    "type": "definition",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Tövbe",
+      "definition": "İnsanın işlediği hatalardan ve günahlardan pişmanlık duyarak Allah'tan af dilemesi ve bir daha yapmamaya karar vermesidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "cUcJEchf4HLQbSMLZv4C",
+    "type": "definition",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Tevhit İnancı",
+      "definition": "Yüce Allah'ın bir ve tek olduğuna, O'ndan başka ilah bulunmadığına inanmak ve yalnızca O'na kulluk etmektir."
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "QzSDPW62NzbOHjcgNJh4",
+    "type": "definition",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Tevekkül",
+      "definition": "İnsanın üzerine düşen görevleri yaptıktan sonra işin sonucunu Allah'a bırakması ve O'na güvenmesidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "j8HwZb7AroNI1T6znQap",
+    "type": "definition",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Kıssa",
+      "definition": "Kur'an-ı Kerim'de yer alan, geçmişteki peygamberlerin hayatından ibret verici olayları anlatan gerçek hikayelerdir."
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "vDqwEnYMvKJtlYmthUvb",
+    "type": "definition",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Şükür",
+      "definition": "İnsanın Yüce Allah'ın verdiği sayısız nimete karşı memnuniyetini dile getirmesi ve O'na teşekkür etmesidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "SwkDef7HR5wIw6Wpuztw",
+    "type": "definition",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Hz. Yunus",
+      "definition": "Kavmini terk edip denize açılan, balığın karnındayken yaptığı samimi duayla Allah tarafından affedilen peygamberdir."
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "BuXt7nhetzKk3riQFqTB",
+    "type": "definition",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Zünnun",
+      "definition": "Balık sahibi anlamına gelen ve Kur'an-ı Kerim'de Hz. Yunus için kullanılan saygı ve hitap unvanıdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "whwfF2aw47uia0HX0lgo",
+    "type": "definition",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Pişmanlık",
+      "definition": "Yapılan yanlış bir davranışın veya hatanın ardından duyulan derin üzüntü ve durumu düzeltme isteğidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "mu8o0LSk2nMLYcHJdSwa",
+    "type": "sentence",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Dua insanın Allah'a yönelip yardım istemesidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "TVhCvE2tEbh5iUkuYTI8",
+    "type": "sentence",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Allah dua edenlere karşılık vereceğini vaat etmiştir."
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "h4hhbut8iyxbgFdz2KGF",
+    "type": "sentence",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Peygamberler zor anlarda Allah'a dua etmiştir."
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "6sh1WPUkLyRQwSZ6FeuB",
+    "type": "sentence",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Hz. Yunus balığın karnında dua etmiştir."
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "xE5fWWyKtjbmsgtxdnkf",
+    "type": "sentence",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Hz. Yunus'un duası tevhit inancını dile getirir."
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "3HMtW8XQVsX4nXo7IE9S",
+    "type": "sentence",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Hz. Yunus'un unvanı Zünnun'dur."
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "vhl5BBvlWLxXVrhZCfEY",
+    "type": "sentence",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Zünnun balık sahibi anlamına gelir."
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "A3fRc5O4LGWghjUGuclR",
+    "type": "sentence",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tövbe pişmanlık duyup af dilemektir."
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  },
+  {
+    "id": "qgsicoJSmshNSPPWped4",
+    "type": "sentence",
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tevekkül Allah'a güvenmektir."
+    },
+    "createdAt": "2026-12-27T21:05:53.254Z",
+    "updatedAt": "2026-12-27T21:05:53.254Z"
+  }
+]

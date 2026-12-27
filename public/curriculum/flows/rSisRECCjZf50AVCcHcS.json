@@ -1,0 +1,494 @@
+[
+  {
+    "type": "hookQuestion",
+    "isPublished": true,
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Kur'an okurken bazı sesleri neden birkaç elif miktarı uzatarak okuruz?",
+    "thoughtStarter": "Med çeşitlerinin oluşumunda hemze ve sükûnun rolünü tartışın."
+  },
+  {
+    "type": "objectiveList",
+    "isPublished": true,
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "1. Med Kavramı ve Meddi Tabii konusunu açıklayabileceksiniz.",
+      "2. Meddi Muttasıl ve Meddi Munfasıl konusunu açıklayabileceksiniz.",
+      "3. Meddi Arız ve Sükûnu Arız konusunu açıklayabileceksiniz.",
+      "4. Meddi Lazım ve Sükûnu Lazım konusunu açıklayabileceksiniz.",
+      "5. Meddi Lin, Harfi Lin ve Okuyuş Şekilleri konusunu açıklayabileceksiniz.",
+      "Konuyla ilgili temel kavramları ve kuralları günlük Kur'an okumamıza uygulayabileceksiniz."
+    ]
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Meddi Tabii",
+        "definition": "Herhangi bir ekstra sebep olmaksızın bir elif miktarı yapılan temel uzatmadır."
+      },
+      {
+        "concept": "Hadr",
+        "definition": "Kur'an tilavetinde en hızlı okuyuş tarzıdır."
+      },
+      {
+        "concept": "Caiz",
+        "definition": "Uzatma miktarında okuyuş usulüne göre serbestlik tanıyan tecvit hükmüdür."
+      },
+      {
+        "concept": "Vakıf",
+        "definition": "Kelime sonunda sesin kesilmesi ve nefesin tutulması işlemidir."
+      },
+      {
+        "concept": "Meddi Lazım",
+        "definition": "Uzatma harfinden sonra kalıcı duraklama hali geldiğinde oluşan tecvit kuralıdır."
+      },
+      {
+        "concept": "Vacip",
+        "definition": "Tecvit uygulamasında yapılması zorunlu ve gerekli olan hükümdür."
+      },
+      {
+        "concept": "Hurufumukattaa",
+        "definition": "Sure başlarında yer alan ve isimleriyle tek tek okunan harflerdir."
+      },
+      {
+        "concept": "Tahkik",
+        "definition": "Kur'an tilavetinde en yavaş ve tane tane okuyuş tarzıdır."
+      },
+      {
+        "concept": "Sükûnu Arız",
+        "definition": "Durulduğunda ortaya çıkan ancak okumaya devam edildiğinde düşen geçici durak halidir."
+      },
+      {
+        "concept": "Sükûnu Lazım",
+        "definition": "Durulsa da geçilse de varlığını koruyan cezim veya şedde halidir."
+      },
+      {
+        "concept": "Âsar",
+        "definition": "Var olan gizli uzatma harfini temsil eden dik işarettir."
+      },
+      {
+        "concept": "Meddi Arız",
+        "definition": "Uzatma harfinden sonra geçici duraklama hali geldiğinde oluşan tecvit kuralıdır."
+      },
+      {
+        "concept": "Meddi Lin",
+        "definition": "Yumuşak harften sonra sükûn gelmesiyle oluşan tecvit kuralıdır."
+      },
+      {
+        "concept": "Tedvir",
+        "definition": "Kur'an tilavetinde orta hızdaki okuyuş tarzıdır."
+      },
+      {
+        "concept": "Sebebi Med",
+        "definition": "Harfi bir elif miktarından fazla uzatmaya yönelten hemze veya sükûn etkeni."
+      },
+      {
+        "concept": "Harfi Lin",
+        "definition": "Öncesi üstün harekeli olan cezimli vav ve ya sesleridir."
+      }
+    ]
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "topicId": "rSisRECCjZf50AVCcHcS"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "1. Med Kavramı ve Meddi Tabii",
+    "content": "<ul><li><strong>Med:</strong> Sesin harf-i med olan vav, ya ve elif ile uzatılmasıdır.</li><li><strong>Meddi Tabii:</strong> Sebebi med bulunmadan sadece med harfiyle yapılan ve bir elif miktarı uzatılan temel meddir.</li><li><strong>Sebebi Med:</strong> Med harfinden sonra gelip bir eliften fazla uzatmaya neden olan hemze veya sükûndur.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "2. Meddi Muttasıl ve Meddi Munfasıl",
+    "content": "<ul><li><strong>Meddi Muttasıl:</strong> Med harfinden sonra hemzenin aynı kelimede gelmesiyle oluşur ve dört elif uzatılır.</li><li><strong>Meddi Munfasıl:</strong> Med harfinden sonra hemzenin ayrı bir kelimede gelmesiyle oluşur ve dört elif uzatılır.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "3. Meddi Arız ve Sükûnu Arız",
+    "content": "<ul><li><strong>Sükûnu Arız:</strong> Kelime sonunda vakıf yapıldığında ortaya çıkan, okumaya devam edilince kalkan geçici sükûndur.</li><li><strong>Meddi Arız:</strong> Med harfinden sonra sükûnu arız gelmesiyle oluşan meddir; hükmü caizdir ve dört elif uzatılır.</li><li><strong>Vakıf:</strong> Kelime sonunda sesin kesilmesi ve nefesin tutulmasıdır.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "4. Meddi Lazım ve Sükûnu Lazım",
+    "content": "<ul><li><strong>Sükûnu Lazım:</strong> Cezim veya şedde ile oluşan, vakıf yapılsa da geçilse de kalan kalıcı sükûndur.</li><li><strong>Meddi Lazım:</strong> Med harfinden sonra sükûnu lazım gelmesiyle oluşur; dört elif uzatılır ve hükmü vaciptir.</li><li><strong>Hurufumukattaa:</strong> Sure başlarında yer alan ve isimleriyle tek tek okunan harflerdir; meddi lazım bazı harflerde de görülür.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "5. Meddi Lin, Harfi Lin ve Okuyuş Şekilleri",
+    "content": "<ul><li><strong>Harfi Lin:</strong> Kendisinden önce üstün harekeli harf bulunan cezimli vav veya ya harfidir.</li><li><strong>Meddi Lin:</strong> Harfi linden sonra sükûn gelmesiyle oluşan yumuşak uzatmaya denir; hükmü caizdir.</li><li><strong>Okuyuş Şekilleri:</strong> Hadr hızlı, tedvir orta, tahkik yavaş okuyuş tarzıdır.</li></ul>"
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Meddi Tabii",
+        "definition": "Herhangi bir ekstra sebep olmaksızın bir elif miktarı yapılan temel uzatmadır."
+      },
+      {
+        "term": "Hadr",
+        "definition": "Kur'an tilavetinde en hızlı okuyuş tarzıdır."
+      },
+      {
+        "term": "Caiz",
+        "definition": "Uzatma miktarında okuyuş usulüne göre serbestlik tanıyan tecvit hükmüdür."
+      },
+      {
+        "term": "Vakıf",
+        "definition": "Kelime sonunda sesin kesilmesi ve nefesin tutulması işlemidir."
+      },
+      {
+        "term": "Meddi Lazım",
+        "definition": "Uzatma harfinden sonra kalıcı duraklama hali geldiğinde oluşan tecvit kuralıdır."
+      },
+      {
+        "term": "Vacip",
+        "definition": "Tecvit uygulamasında yapılması zorunlu ve gerekli olan hükümdür."
+      },
+      {
+        "term": "Hurufumukattaa",
+        "definition": "Sure başlarında yer alan ve isimleriyle tek tek okunan harflerdir."
+      },
+      {
+        "term": "Tahkik",
+        "definition": "Kur'an tilavetinde en yavaş ve tane tane okuyuş tarzıdır."
+      },
+      {
+        "term": "Sükûnu Arız",
+        "definition": "Durulduğunda ortaya çıkan ancak okumaya devam edildiğinde düşen geçici durak halidir."
+      },
+      {
+        "term": "Sükûnu Lazım",
+        "definition": "Durulsa da geçilse de varlığını koruyan cezim veya şedde halidir."
+      },
+      {
+        "term": "Âsar",
+        "definition": "Var olan gizli uzatma harfini temsil eden dik işarettir."
+      },
+      {
+        "term": "Meddi Arız",
+        "definition": "Uzatma harfinden sonra geçici duraklama hali geldiğinde oluşan tecvit kuralıdır."
+      },
+      {
+        "term": "Meddi Lin",
+        "definition": "Yumuşak harften sonra sükûn gelmesiyle oluşan tecvit kuralıdır."
+      },
+      {
+        "term": "Tedvir",
+        "definition": "Kur'an tilavetinde orta hızdaki okuyuş tarzıdır."
+      },
+      {
+        "term": "Sebebi Med",
+        "definition": "Harfi bir elif miktarından fazla uzatmaya yönelten hemze veya sükûn etkeni."
+      },
+      {
+        "term": "Harfi Lin",
+        "definition": "Öncesi üstün harekeli olan cezimli vav ve ya sesleridir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "correctAnswer": "CAIZ",
+        "scrambledWord": "CAZI",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Caiz\""
+      },
+      {
+        "correctAnswer": "HADR",
+        "scrambledWord": "RAHD",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hadr\""
+      },
+      {
+        "correctAnswer": "HURUFUMUKATTAA",
+        "scrambledWord": "UATUFUUTMRAAKH",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hurufumukattaa\""
+      },
+      {
+        "correctAnswer": "TAHKIK",
+        "scrambledWord": "IKKTHA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tahkik\""
+      },
+      {
+        "correctAnswer": "TEDVIR",
+        "scrambledWord": "EVRDIT",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tedvir\""
+      },
+      {
+        "correctAnswer": "VACIP",
+        "scrambledWord": "AVIPC",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vacip\""
+      },
+      {
+        "correctAnswer": "VAKIF",
+        "scrambledWord": "FAKIV",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vakıf\""
+      },
+      {
+        "correctAnswer": "ÂSAR",
+        "scrambledWord": "ÂRSA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Âsar\""
+      }
+    ]
+  },
+  {
+    "type": "categoryTable",
+    "isPublished": true,
+    "title": "1. Med Çeşitleri - Sınıflandırma Tablosu",
+    "tableTitle": "1. Med Çeşitleri Kavram ve Bilgi Tablosu",
+    "description": "Med harfleri, sebebi med, meddi arız, meddi lazım, meddi lin ve okuyuş şekilleri",
+    "categories": [
+      {
+        "name": "1. Med Kavramı ve Meddi Tabii",
+        "badge": "Grup 1",
+        "color": "emerald",
+        "items": [
+          "Med: Sesin harf-i med olan vav, ya ve elif ile uzatılmasıdır.",
+          "Meddi Tabii: Sebebi med bulunmadan sadece med harfiyle yapılan ve bir elif miktarı uzatılan temel meddir."
+        ]
+      },
+      {
+        "name": "2. Meddi Muttasıl ve Meddi Munfasıl",
+        "badge": "Grup 2",
+        "color": "amber",
+        "items": [
+          "Meddi Muttasıl: Med harfinden sonra hemzenin aynı kelimede gelmesiyle oluşur ve dört elif uzatılır.",
+          "Meddi Munfasıl: Med harfinden sonra hemzenin ayrı bir kelimede gelmesiyle oluşur ve dört elif uzatılır."
+        ]
+      },
+      {
+        "name": "3. Meddi Arız ve Sükûnu Arız",
+        "badge": "Grup 3",
+        "color": "indigo",
+        "items": [
+          "Sükûnu Arız: Kelime sonunda vakıf yapıldığında ortaya çıkan, okumaya devam edilince kalkan geçici sükûndur.",
+          "Meddi Arız: Med harfinden sonra sükûnu arız gelmesiyle oluşan meddir; hükmü caizdir ve dört elif uzatılır."
+        ]
+      }
+    ]
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Hurufumukattaa sure başındaki bağımsız harflerdir",
+    "scrambledSentence": "harflerdir sure başındaki Hurufumukattaa bağımsız"
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Meddi arız geçici sükûnla oluşur",
+    "scrambledSentence": "Meddi oluşur sükûnla geçici arız"
+  },
+  {
+    "type": "trueFalseList",
+    "isPublished": true,
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "questions": [
+      {
+        "statement": "Meddi tabii bir elif miktarı uzatılır.",
+        "isTrue": true
+      },
+      {
+        "statement": "Meddi arız geçici sükûnla oluşur.",
+        "isTrue": true
+      },
+      {
+        "statement": "Sükûnu lazım sadece vakıf yapıldığında ortaya çıkar.",
+        "isTrue": false
+      },
+      {
+        "statement": "Meddi lazım dört elif miktarı uzatılır.",
+        "isTrue": true
+      }
+    ]
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 1",
+    "question": "Sesin harf-i med olan vav, ya ve elif ile uzatılmasına ne denir?",
+    "options": [
+      "Med",
+      "Vakıf",
+      "Gunne",
+      "İdgam"
+    ],
+    "correctAnswer": "Med"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 2",
+    "question": "Sadece med harfi bulunan, sebebi med gerektirmeyen ve bir elif uzatılan med çeşidi hangisidir?",
+    "options": [
+      "Meddi tabii",
+      "Meddi arız",
+      "Meddi lazım",
+      "Meddi lin"
+    ],
+    "correctAnswer": "Meddi tabii"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 3",
+    "question": "Med harfinden sonra hemze aynı kelimede gelirse hangi med çeşidi oluşur?",
+    "options": [
+      "Meddi muttasıl",
+      "Meddi munfasıl",
+      "Meddi arız",
+      "Meddi lin"
+    ],
+    "correctAnswer": "Meddi muttasıl"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Sesin harf-i med ile uzatılmasına ___ denir.",
+    "options": [
+      "med",
+      "vakıf",
+      "gunne",
+      "şedde"
+    ],
+    "correctAnswer": "med"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Sebebi med, ___ ve sükûn olmak üzere iki tanedir.",
+    "options": [
+      "hemze",
+      "vav",
+      "ya",
+      "elif"
+    ],
+    "correctAnswer": "hemze"
+  },
+  {
+    "type": "notebookNote",
+    "isPublished": true,
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1. Med Çeşitleri - Önemli Ders Notları & Anahtar Kavramlar",
+    "suggestedMinutes": 6,
+    "notes": [
+      "[BAŞLIK] MED VE SEBEBİ MED",
+      "1. Med, sesin harf-i med olan vav, ya ve elif ile uzatılmasıdır.",
+      "2. Meddi tabii, sebebi med bulunmadan sadece med harfiyle yapılan ve bir elif miktarı uzatılan temel meddir.",
+      "3. Sebebi med, med harfinden sonra gelip bir eliften fazla uzatmaya neden olan hemze veya sükûndur.",
+      "[BAŞLIK] MED ÇEŞİTLERİ",
+      "4. Meddi muttasıl, med harfinden sonra hemzenin aynı kelimede gelmesiyle oluşur ve dört elif uzatılır.",
+      "5. Meddi munfasıl, med harfinden sonra hemzenin ayrı bir kelimede gelmesiyle oluşur ve dört elif uzatılır.",
+      "6. Sükûnu arız, kelime sonunda vakıf yapıldığında ortaya çıkan ve okumaya devam edilince kalkan geçici sükûndur.",
+      "7. Meddi arız, med harfinden sonra sükûnu arız gelmesiyle oluşur; hükmü caizdir.",
+      "[BAŞLIK] MEDDİ LAZIM VE MEDDİ LİN",
+      "8. Sükûnu lazım, cezim veya şedde ile oluşan ve vakıf yapılsa da geçilse de kalan kalıcı sükûndur.",
+      "9. Meddi lazım, med harfinden sonra sükûnu lazım gelmesiyle oluşur; dört elif uzatılır ve hükmü vaciptir.",
+      "10. Harfi lin, kendisinden önce üstün harekeli harf bulunan cezimli vav veya ya harfidir.",
+      "11. Meddi lin, harfi linden sonra sükûn gelmesiyle oluşan yumuşak uzatmaya denir ve hükmü caizdir.",
+      "[BAŞLIK] OKUYUŞ ŞEKİLLERİ",
+      "12. Kur'an tilavetinde hadr hızlı, tedvir orta, tahkik ise yavaş okuyuş tarzıdır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Meddi Tabii",
+        "definition": "Herhangi bir ekstra sebep olmaksızın bir elif miktarı yapılan temel uzatmadır."
+      },
+      {
+        "concept": "Hadr",
+        "definition": "Kur'an tilavetinde en hızlı okuyuş tarzıdır."
+      },
+      {
+        "concept": "Caiz",
+        "definition": "Uzatma miktarında okuyuş usulüne göre serbestlik tanıyan tecvit hükmüdür."
+      },
+      {
+        "concept": "Vakıf",
+        "definition": "Kelime sonunda sesin kesilmesi ve nefesin tutulması işlemidir."
+      },
+      {
+        "concept": "Meddi Lazım",
+        "definition": "Uzatma harfinden sonra kalıcı duraklama hali geldiğinde oluşan tecvit kuralıdır."
+      },
+      {
+        "concept": "Vacip",
+        "definition": "Tecvit uygulamasında yapılması zorunlu ve gerekli olan hükümdür."
+      },
+      {
+        "concept": "Hurufumukattaa",
+        "definition": "Sure başlarında yer alan ve isimleriyle tek tek okunan harflerdir."
+      },
+      {
+        "concept": "Tahkik",
+        "definition": "Kur'an tilavetinde en yavaş ve tane tane okuyuş tarzıdır."
+      },
+      {
+        "concept": "Sükûnu Arız",
+        "definition": "Durulduğunda ortaya çıkan ancak okumaya devam edildiğinde düşen geçici durak halidir."
+      },
+      {
+        "concept": "Sükûnu Lazım",
+        "definition": "Durulsa da geçilse de varlığını koruyan cezim veya şedde halidir."
+      },
+      {
+        "concept": "Âsar",
+        "definition": "Var olan gizli uzatma harfini temsil eden dik işarettir."
+      },
+      {
+        "concept": "Meddi Arız",
+        "definition": "Uzatma harfinden sonra geçici duraklama hali geldiğinde oluşan tecvit kuralıdır."
+      },
+      {
+        "concept": "Meddi Lin",
+        "definition": "Yumuşak harften sonra sükûn gelmesiyle oluşan tecvit kuralıdır."
+      },
+      {
+        "concept": "Tedvir",
+        "definition": "Kur'an tilavetinde orta hızdaki okuyuş tarzıdır."
+      },
+      {
+        "concept": "Sebebi Med",
+        "definition": "Harfi bir elif miktarından fazla uzatmaya yönelten hemze veya sükûn etkeni."
+      },
+      {
+        "concept": "Harfi Lin",
+        "definition": "Öncesi üstün harekeli olan cezimli vav ve ya sesleridir."
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "💡 Anahtar Çıkarımlar & İpuçları",
+    "content": "<ul><li><strong>Meddi Arız ve Meddi Lazım Farkı:</strong> Meddi arızda sükûn geçici olup hükmü caizdir; meddi lazımda sükûn kalıcı olup hükmü vaciptir.</li><li><strong>Harfi Lin ile Med Harfi Farkı:</strong> Med harfi kendisinden önceki harfi uzatır; meddi linde harfi lin olan vav veya ya uzatılır.</li><li><strong>Sebebi Med:</strong> Hemze ve sükûn, bir eliften fazla uzatmaya sebep olan iki temel etkendir.</li><li><strong>Vakıf ve Sükûn:</strong> Vakıf yapıldığında sükûnu arız ortaya çıkar; sükûnu lazım ise cezim veya şedde ile kalıcıdır.</li></ul>"
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "topicId": "rSisRECCjZf50AVCcHcS"
+  }
+]

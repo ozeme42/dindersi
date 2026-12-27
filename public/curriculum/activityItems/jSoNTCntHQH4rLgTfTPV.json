@@ -1,0 +1,385 @@
+[
+  {
+    "id": "AUtQCLyQNa62plXA6w2M",
+    "type": "concept",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Yüzünden Okuma"
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "xqVdge78PwwCjPchfkGi",
+    "type": "concept",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Mahreç"
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "MU4k2zd7MhJrpedR7TB1",
+    "type": "concept",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tecvit"
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "c9gSeOwcpBRZnLWeIVwI",
+    "type": "concept",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İdgam Mealgunne"
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "Gn2WaDIWM2UgRNRTs10Q",
+    "type": "concept",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İdgam Bilagunne"
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "t3MsJUQygp8A3LdtUtKn",
+    "type": "concept",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Kıble"
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "3LolSQsMxTQBPqxBMM9w",
+    "type": "concept",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Şefaat"
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "JxoUyrN98bRrlqaxlvQH",
+    "type": "concept",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Hac"
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "mq6STXLFF2tj54GZ8p8m",
+    "type": "concept",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Safa ve Merve"
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "AgZsvPt9DN8jqJWQhYf5",
+    "type": "concept",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Şifa ve Rahmet"
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "hHQpbhUgX3GKAoyFJtof",
+    "type": "concept",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Sabır"
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "6F179Lg0Hr6kahBrUkMh",
+    "type": "definition",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Yüzünden Okuma",
+      "definition": "Kur'an-ı Kerim'i Mushaf'tan yani yazılı metne bakarak harflerin mahreçlerine ve kurallarına uygun şekilde sesli okumaktır."
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "aVdzoINWE9Vqukfpihdh",
+    "type": "definition",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Mahreç",
+      "definition": "Kur'an harflerinin çıkış yerleri olup her harfin ağız, boğaz veya dudaktaki ilgili noktadan doğru telaffuz edilmesini sağlar."
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "1TEdHLWmdEMQER6DVBsT",
+    "type": "definition",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Tecvit",
+      "definition": "Kur'an-ı Kerim'i kurallarına uygun, ses tonunu ve harf özelliklerini gözeterek güzel ve doğru bir şekilde okuma ilmidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "8KY7qTjkd8W2G0zSdo6h",
+    "type": "definition",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "İdgam Mealgunne",
+      "definition": "Tenvin veya sakin nun harfinden sonra yə, nun, mim, vaw harflerinden biri geldiğinde sesi tizde bir miktar tutarak okumaktır."
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "2YsusEJnZCP6ppa2xLMl",
+    "type": "definition",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "İdgam Bilagunne",
+      "definition": "Tenvin veya sakin nun harfinden sonra lam veya ra harfi geldiğinde sesi tutmadan ve idgam yaparak okuma kuralıdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "7NrDZ2Ah9uuw2sIJGMf5",
+    "type": "definition",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Kıble",
+      "definition": "Müslümanların namaz kılarken yöneldikleri yön olup Mekke şehrindeki Mescid-i Haram içinde bulunan Kabe'dir."
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "nVjbRPwUnbHOFiCI50R6",
+    "type": "definition",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Şefaat",
+      "definition": "Ahirette peygamberlerin veya izin verilen kişilerin inananların bağışlanması için Allah katında aracı olmasıdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "xwF37YJJZbA53T8fzqLX",
+    "type": "definition",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Hac",
+      "definition": "İslam'ın şartlarından biri olup belirlenen vakitte Mescid-i Haram'daki kutsal mekanların usulüne uygun olarak ziyaret edilmesidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "OCbKwYKQV9xP0UXLvmni",
+    "type": "definition",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Safa ve Merve",
+      "definition": "Mekke'de Mescid-i Haram'ın yanında bulunan ve hac ile umre ibadetinde sa'y yapılan iki kutsal tepedir."
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "q4l3VrrXLYhhHQ0qhbDj",
+    "type": "definition",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Şifa ve Rahmet",
+      "definition": "Kur'an-ı Kerim'in inananların kalplerine huzur vermesi, manevi hastalıklarını iyileştirmesi ve ilahi merhamet sunmasıdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "sGEu8152dziu7pGci3cY",
+    "type": "definition",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Sabır",
+      "definition": "İnsanın zorluklar, musibetler ve ibadetler karşısında direnç göstermesi, acele etmeden Allah'a güvenerek sebat etmesidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "DeBiSI9p9fGl622dXTKI",
+    "type": "sentence",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Yüzünden okuma Mushaf'a bakarak okumaktır."
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "8tGCSpGDhrIhW9YQZAbD",
+    "type": "sentence",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Kur'an okumaya euzübesmele ile başlanır."
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "3cco3uYG936c8vHlVm5H",
+    "type": "sentence",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Kıble Mescid-i Haram'daki Kâbe'dir."
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "c13b1scjWiPkegPhPQuG",
+    "type": "sentence",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Safa ve Merve hac ve umrede sa'y yapılan tepelerdir."
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "S54hGFERNLO7GI6504GP",
+    "type": "sentence",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Kur'an müminler için şifa ve rahmettir."
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "8FRJTEJ63F61LRwgBA1r",
+    "type": "sentence",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Musibetler karşısında sabır gösterilmelidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "F7H2hmkWrrop41JI6i8k",
+    "type": "sentence",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İdgam mealgunne ve bilagunne kuralları uygulanmalıdır."
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "FSQcQeeDSp08i7yIzoT8",
+    "type": "sentence",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Sabır ve namaz zorluklara karşı direnç verir."
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  },
+  {
+    "id": "YsJsE7ies3Cv1JwwSoe6",
+    "type": "sentence",
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Hac İslam'ın şartlarından biridir."
+    },
+    "createdAt": "2026-12-27T21:05:53.204Z",
+    "updatedAt": "2026-12-27T21:05:53.204Z"
+  }
+]

@@ -820,7 +820,7 @@
                   "id": "Lo5XBOdDV8gW1cIZh9GU",
                   "title": "2. Peltek Harfler",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
+                  "hasFlowContent": true,
                   "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
@@ -828,7 +828,7 @@
                   "id": "cONSl3a3UxrS7TmLpCcQ",
                   "title": "3. Bakara Suresinin 84-105. Ayetleri",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
+                  "hasFlowContent": true,
                   "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
@@ -852,7 +852,7 @@
                   "id": "rSisRECCjZf50AVCcHcS",
                   "title": "1. Med Çeşitleri",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
+                  "hasFlowContent": true,
                   "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
@@ -860,24 +860,24 @@
                   "id": "2p8trwfp4ILtZcaUHV2v",
                   "title": "2. Bakara Suresinin 106-134. Ayetleri",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasFlowContent": true,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "w3PVzw9mjwTTX7wpkqjR",
                   "title": "3. Kur'an Kıssalarından Hayata: Hz. Yunus",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasFlowContent": true,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "c8qmRrGpY6sMSlNz6gVI",
                   "title": "4. Kureyş Suresi ve Anlamı",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasFlowContent": true,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
               ]
@@ -892,32 +892,32 @@
                   "id": "swNeLL82Yk65SV3ym8fj",
                   "title": "1. Tenvin ve Sakin Nunun Hâlleri: İdgamlar",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasFlowContent": true,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "jSoNTCntHQH4rLgTfTPV",
                   "title": "2. Bakara Suresinin 135-163. Ayetleri",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasFlowContent": true,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "qOYcxzSPNiWIRKPOpgK6",
                   "title": "3. Sureleri Tanıyorum: Ankebut Suresi",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasFlowContent": true,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "LpIqGNhO78sqRo6y3rWX",
                   "title": "4. Felak Suresi ve Anlamı",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasFlowContent": true,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
               ]
@@ -932,32 +932,32 @@
                   "id": "rGG6SbRDxwNku77MBRLR",
                   "title": "1. Tenvin ve Sakin Nunun Hâlleri: İzhar, İhfa ve İklap",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasFlowContent": true,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "BEWmHPd2uuyqs3o6gWTc",
                   "title": "2. Yasin Suresi",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasFlowContent": true,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "1RxZbvVNal10dHsychMJ",
                   "title": "3. Peygamber Duaları: Hz. Yunus'un Duası",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasFlowContent": true,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "JbUcYuT38IKr1RokB4Z4",
                   "title": "4. Nâs Suresi ve Anlamı",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasFlowContent": true,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
               ]

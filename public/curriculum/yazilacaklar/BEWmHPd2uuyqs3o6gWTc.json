@@ -1,0 +1,81 @@
+{
+  "concepts": [
+    "Yasin Suresi",
+    "Mukatta Harfleri",
+    "Mahreç",
+    "Tecvit",
+    "İzhar",
+    "İhfa",
+    "İklap",
+    "Yüzünden Okuma",
+    "Öz Değerlendirme",
+    "Grup Çalışması"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Yasin Suresi",
+      "definition": "Kur'an-ı Kerim'in otuz altıncı suresi olup Mekke döneminde inmiştir ve seksen üç ayetten oluşmaktadır."
+    },
+    {
+      "concept": "Mukatta Harfleri",
+      "definition": "Kur'an-ı Kerim'in bazı surelerinin başında yer alan ve ayrı ayrı okunan huruf-ı mukattadan Y ve S harfleridir."
+    },
+    {
+      "concept": "Mahreç",
+      "definition": "Kur'an harflerinin çıkış yerleri demektir ve harflerin doğru seslendirilmesi için büyük önem taşır."
+    },
+    {
+      "concept": "Tecvit",
+      "definition": "Kur'an-ı Kerim'in harflerinin mahreçlerine ve kurallarına uyularak güzel bir şekilde okunmasını sağlayan ilimdir."
+    },
+    {
+      "concept": "İzhar",
+      "definition": "Teneviş veya sâkin nun harfinden sonra izhar harflerinden biri geldiğinde nun sesini belli ederek okuma kuralıdır."
+    },
+    {
+      "concept": "İhfa",
+      "definition": "Sâkin nun veya tenvinden sonra ihfa harfleri geldiğinde sesi gizeleyerek ve tutarak okuma kuralıdır."
+    },
+    {
+      "concept": "İklap",
+      "definition": "Sâkin nun veya tenvinden sonra ba harfi geldiğinde nun sesinin mim sesine çevrilerek okunmasıdır."
+    },
+    {
+      "concept": "Yüzünden Okuma",
+      "definition": "Kur'an-ı Kerim'i Mushaf'tan yani Arapça harflere bakarak takip edip sesli bir şekilde okuma becerisidir."
+    },
+    {
+      "concept": "Öz Değerlendirme",
+      "definition": "Öğrencinin Yasin suresini okuma becerisini kendi kendine eleştirel bir gözle değerlendirmesi ve takip etmesidir."
+    },
+    {
+      "concept": "Grup Çalışması",
+      "definition": "Öğrencilerin bir araya gelerek birbirlerinin okumalarını takip etmesi, yardımlaşması ve birlikte öğrenmesidir."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] YASIN SURESI'NIN KÜNYESI",
+    "1. Yasin suresi Kur'an-ı Kerim'in otuz altıncı suresidir ve Mekke döneminde inmiştir.",
+    "2. Sure seksen üç ayetten oluşmakta olup adını başındaki ya ve sin harflerinden almaktadır.",
+    "3. Sevgili Peygamberimiz bu surenin Kur'an'ın kalbi olduğunu vurgulamıştır.",
+    "[BAŞLIK] YÜZÜNDEN OKUMA ESASLARI",
+    "4. Yasin suresini okumaya başlamadan önce abdestli olmaya özen gösterilmelidir.",
+    "5. Ayetleri okurken harflerin mahreçlerine ve tecvit kurallarına tam uyulmalıdır.",
+    "6. Euzübesmele çekilerek öğretmen rehberliğinde doğru telaffuzla okunmalıdır.",
+    "[BAŞLIK] AKRAN VE ÖZ DEĞERLENDIRME",
+    "7. Öğrenciler grup içerisinde sırayla okuma yaparak birbirlerini dikkatle takip ederler.",
+    "8. Okuma esnasında yapılan hatalar yapıcı ve kibar bir dille düzeltilmelidir."
+  ],
+  "activitySentences": [
+    "Yasin Suresi 36. suredir.",
+    "Yasin Suresi 83 ayettir.",
+    "Yasin Suresi Mekke'de inmiştir.",
+    "Yasin Suresi adını Ya ve Sin harflerinden alır.",
+    "Peygamberimiz Yasin'i Kur'an'ın kalbi olarak nitelendirmiştir.",
+    "Yasin'i okumaya abdestli başlanır.",
+    "Okumaya euzübesmele ile başlanır.",
+    "Harflerin çıkış yerine mahreç denir.",
+    "Yasin'de izhar, ihfa ve iklap kuralları uygulanır."
+  ],
+  "updatedAt": "2026-12-27T21:05:53.244Z"
+}

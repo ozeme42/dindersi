@@ -1,0 +1,410 @@
+[
+  {
+    "type": "hookQuestion",
+    "isPublished": true,
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Bizi güvenlik ve rızık nimetleriyle besleyenin kim olduğunu hiç düşündünüz mü?",
+    "thoughtStarter": "Elimizdeki nimetler için şükrün nasıl gösterilebileceğini arkadaşlarınızla konuşun."
+  },
+  {
+    "type": "objectiveList",
+    "isPublished": true,
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "1. Kureyş Suresi'nin Kimliği ve Temel Özellikleri konusunu açıklayabileceksiniz.",
+      "2. Kureyş Kabilesinin Ekonomik ve Sosyal Hayatı konusunu açıklayabileceksiniz.",
+      "3. Kâbe ve Fil Olayının Kureyş'e Etkisi konusunu açıklayabileceksiniz.",
+      "4. Nimetlere Şükür ve Kulluk Bilinci konusunu açıklayabileceksiniz.",
+      "Konuyla ilgili temel kavramları ve kuralları günlük Kur'an okumamıza uygulayabileceksiniz."
+    ]
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Kureyş Suresi",
+        "definition": "Kur'an-ı Kerim'in yüz altıncı suresi olup Mekke'de indirilen ve dört ayetten oluşan bir suredir."
+      },
+      {
+        "concept": "Kureyş Kabilesi",
+        "definition": "Hz. Peygamber'in mensup olduğu, İslam'ın tebliğine ilk muhatap olan ve Kur'an'da adı geçen büyük bir Arap kabilesidir."
+      },
+      {
+        "concept": "Mekke",
+        "definition": "Tarım ve hayvancılığa elverişli olmayan, ticaret yolları üzerinde kurulmuş kutsal bir şehirdir."
+      },
+      {
+        "concept": "Yolculuk Güvenliği",
+        "definition": "Kureyşlilerin kışın Şam'a, yazın Yemen'e yaptığı ticari seyahatlerin emniyet içinde gerçekleşmesini ifade eder."
+      },
+      {
+        "concept": "Panayır",
+        "definition": "Ukaz, Mecenne ve Zülmecaz gibi Mekke çevresinde kurularak ticaretin canlanmasına katkı sağlayan büyük pazarlardır."
+      },
+      {
+        "concept": "Kâbe",
+        "definition": "Kureyş kabilesinin bakımını üstlendiği, hac işlerini yönettiği ve ibadet edilen mukaddes evdir."
+      },
+      {
+        "concept": "Ebrehe",
+        "definition": "Yemen'den büyük bir fil ordusuyla gelerek Kâbe'ye saldıran ancak Allah'ın yardımıyla bozguna uğratılan komutandır."
+      },
+      {
+        "concept": "Kulluk",
+        "definition": "Yüce Allah'ın insanlara verdiği sayısız nimetlere karşılık O'na ibadet edip şükretmektir."
+      },
+      {
+        "concept": "Rızık ve Bereket",
+        "definition": "Allah'ın insanları açlıktan kurtarıp beslemesini ve onlara helal kazanç yolları lütfetmesini belirtir."
+      },
+      {
+        "concept": "Tilavet",
+        "definition": "Kur'an-ı Kerim ayetlerini harf, hareke ve mahreç kurallarına dikkat ederek güzel bir şekilde okumaktır."
+      }
+    ]
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "1. Kureyş Suresi'nin Kimliği ve Temel Özellikleri",
+    "content": "<ul><li><strong>Sure Kimliği:</strong> Kureyş suresi Mekke&#x27;de indirilmiş olup toplam dört ayetten oluşan kısa bir suredir. İsmini surenin ilk ayetinde geçen Kureyş kelimesinden almaktadır.</li><li><strong>Kur&#x27;an&#x27;daki Yeri:</strong> Kur&#x27;an-ı Kerim sıralamasında yüz altıncı sırada yer alan sure, Mekke&#x27;de yaşayan Kureyş kabilesine verilen ilahi nimetleri konu edinir. Onlardan bu nimetleri veren Allah&#x27;a kulluk etmeleri istenir.</li><li><strong>İlahi Nimetler:</strong> Surede Allah&#x27;ın Kureyş kabilesine sağladığı ticari kolaylıklar, güvenlik ve zenginlik gibi büyük imkânlar hatırlatılır. İnsanların bu lütuflara karşı şükür bilinciyle hareket etmesi gerektiği vurgulanır.</li><li><strong>Kureyş Kabilesi:</strong> Hz. Peygamber&#x27;in mensup olduğu Kureyş kabilesi, İslam&#x27;ın tebliğine ilk muhatap olan önemli bir Arap topluluğudur. Bu kabile İslamiyet&#x27;ten önce de Kâbe&#x27;nin bakımı gibi önemli görevleri yürütürdü.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "2. Kureyş Kabilesinin Ekonomik ve Sosyal Hayatı",
+    "content": "<ul><li><strong>Ticari Faaliyetler:</strong> Mekke tarım ve hayvancılığa elverişli olmadığı için halkın en önemli geçim kaynağı ticaretti. Şehir, Yemen&#x27;den Akabe Körfezi&#x27;ne uzanan önemli ticaret yolu üzerinde bulunuyordu.</li><li><strong>Mevsimsel Yolculuklar:</strong> Kureyşliler kışın Şam&#x27;dan Yemen&#x27;e, yazın da Yemen&#x27;den Şam&#x27;a güvenli bir şekilde ticaret seyahatleri yaparlardı. Bu yolculuklar onların ekonomik refah düzeyini artırmaktaydı.</li><li><strong>Panayırlar ve Pazar:</strong> Şehrin çevresinde kurulan Ukaz, Mecenne ve Zülmecaz gibi panayırlar ticaretin canlanmasında büyük rol oynardı. Hac mevsiminde kurulan bu panayırlar sayesinde bölge dışından gelen gıda maddeleri satılırdı.</li><li><strong>Dostluk Antlaşmaları:</strong> Kureyşlilerin komşu topluluklarla dostluk anlaşmaları kurması kafilelerin ticari hayatlarını emniyet içinde sürdürmesini sağladı. Güven ortamı ticaretin kesintisiz devam etmesine zemin hazırladı.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "3. Kâbe ve Fil Olayının Kureyş'e Etkisi",
+    "content": "<ul><li><strong>Kâbe Hizmetleri:</strong> Kureyş kabilesi İslamiyet&#x27;ten önce Kâbe&#x27;nin bakımı, hac işlerinin yönetimi ve hacılara su dağıtımı gibi hizmetleri yürütürdü. Bu kutsal görevler onların Arap yarımadasındaki itibarını yükseltirdi.</li><li><strong>Ebrehe&#x27;nin Saldırısı:</strong> Yemen&#x27;den büyük bir fil ordusuyla gelen Ebrehe Mekke&#x27;ye ve Kâbe&#x27;ye saldırmıştı. Ancak Allah&#x27;ın yardımıyla bu ordu hezimete uğratılarak bozguna uğratıldı.</li><li><strong>Artan Saygınlık:</strong> Fil olayının mucizevi bir şekilde bertaraf edilmesi Kureyş halkının diğer Arap kabileleri arasındaki saygınlığını artırdı. Bu durum onların ticaret yollarında daha rahat hareket etmesini sağladı.</li><li><strong>Haşimoğulları Kolu:</strong> Hz. Muhammed Kureyş kabilesinin Benî Haşim yani Haşimoğulları koluna mensuptur. Bu soy birliği İslam&#x27;ın ilk yıllarında peygamberimizin toplumsal konumunu yakından ilgilendiriyordu.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "4. Nimetlere Şükür ve Kulluk Bilinci",
+    "content": "<ul><li><strong>Güven ve Kolaylık:</strong> Yüce Allah Kureyşlilere can ve mal güvenliği ile birlikte önemli ticari kolaylıklar lütfetmiştir. Bu ilahi lütuflar sayesinde halk korkudan emin bir hayat sürmüştür.</li><li><strong>Açlıktan Kurtuluş:</strong> Ayetlerde Allah&#x27;ın insanları besleyip açlıklarını giderdiği açıkça ifade edilmektedir. Maddi sıkıntıların giderilmesi ve rızık bolluğu ilahi rahmetin birer göstergesidir.</li><li><strong>Kulluk Görevi:</strong> Kendilerine bu kadar büyük nimetler verilen Kureyşlilerden sadece Kâbe&#x27;nin Rabbi olan Allah&#x27;a kulluk etmeleri istenmiştir. Nimet sahibi yaratıcıya ibadet etmek insanların en temel sorumluluğudur.</li><li><strong>Hayat Dersleri:</strong> İnsana verilen sağlık, rızık ve huzur gibi her türlü nimet şükrü gerektirir. Bireyler sahip oldukları imkânların kıymetini bilerek hayatlarını erdemli bir şekilde sürdürmelidir.</li></ul>"
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Kureyş Suresi",
+        "definition": "Kur'an-ı Kerim'in yüz altıncı suresi olup Mekke'de indirilen ve dört ayetten oluşan bir suredir."
+      },
+      {
+        "term": "Kureyş Kabilesi",
+        "definition": "Hz. Peygamber'in mensup olduğu, İslam'ın tebliğine ilk muhatap olan ve Kur'an'da adı geçen büyük bir Arap kabilesidir."
+      },
+      {
+        "term": "Mekke",
+        "definition": "Tarım ve hayvancılığa elverişli olmayan, ticaret yolları üzerinde kurulmuş kutsal bir şehirdir."
+      },
+      {
+        "term": "Yolculuk Güvenliği",
+        "definition": "Kureyşlilerin kışın Şam'a, yazın Yemen'e yaptığı ticari seyahatlerin emniyet içinde gerçekleşmesini ifade eder."
+      },
+      {
+        "term": "Panayır",
+        "definition": "Ukaz, Mecenne ve Zülmecaz gibi Mekke çevresinde kurularak ticaretin canlanmasına katkı sağlayan büyük pazarlardır."
+      },
+      {
+        "term": "Kâbe",
+        "definition": "Kureyş kabilesinin bakımını üstlendiği, hac işlerini yönettiği ve ibadet edilen mukaddes evdir."
+      },
+      {
+        "term": "Ebrehe",
+        "definition": "Yemen'den büyük bir fil ordusuyla gelerek Kâbe'ye saldıran ancak Allah'ın yardımıyla bozguna uğratılan komutandır."
+      },
+      {
+        "term": "Kulluk",
+        "definition": "Yüce Allah'ın insanlara verdiği sayısız nimetlere karşılık O'na ibadet edip şükretmektir."
+      },
+      {
+        "term": "Rızık ve Bereket",
+        "definition": "Allah'ın insanları açlıktan kurtarıp beslemesini ve onlara helal kazanç yolları lütfetmesini belirtir."
+      },
+      {
+        "term": "Tilavet",
+        "definition": "Kur'an-ı Kerim ayetlerini harf, hareke ve mahreç kurallarına dikkat ederek güzel bir şekilde okumaktır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "correctAnswer": "EBREHE",
+        "scrambledWord": "BEEEHR",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ebrehe\""
+      },
+      {
+        "correctAnswer": "KULLUK",
+        "scrambledWord": "KUKLLU",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kulluk\""
+      },
+      {
+        "correctAnswer": "KÂBE",
+        "scrambledWord": "EÂBK",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kâbe\""
+      },
+      {
+        "correctAnswer": "MEKKE",
+        "scrambledWord": "KMKEE",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mekke\""
+      },
+      {
+        "correctAnswer": "PANAYIR",
+        "scrambledWord": "NYRIAPA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Panayır\""
+      },
+      {
+        "correctAnswer": "TILAVET",
+        "scrambledWord": "IAEVTTL",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tilavet\""
+      },
+      {
+        "correctAnswer": "KUREYŞ KABILESI",
+        "scrambledWord": "UKYŞEIBIS RKELA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kureyş Kabilesi\""
+      },
+      {
+        "correctAnswer": "KUREYŞ SURESI",
+        "scrambledWord": "KYSRIEŞUS URE",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kureyş Suresi\""
+      }
+    ]
+  },
+  {
+    "type": "categoryTable",
+    "isPublished": true,
+    "title": "4. Kureyş Suresi ve Anlamı - Sınıflandırma Tablosu",
+    "tableTitle": "4. Kureyş Suresi ve Anlamı Kavram ve Bilgi Tablosu",
+    "description": "Kureyş Suresi'nin nüzul ortamı, ticari hayat, verilen ilahi nimetler ve surenin temel mesajları.",
+    "categories": [
+      {
+        "name": "1. Kureyş Suresi'nin Kimliği ve Temel Özellikleri",
+        "badge": "Surenin adı, nüzul yeri, ayet sayısı ve genel",
+        "color": "emerald",
+        "items": [
+          "Sure Kimliği: Kureyş suresi Mekke'de indirilmiş olup toplam dört ayetten oluşan kısa bir suredir. İsmini surenin ilk ayetinde geçen Kureyş kelimesinden almaktadır.",
+          "Kur'an'daki Yeri: Kur'an-ı Kerim sıralamasında yüz altıncı sırada yer alan sure, Mekke'de yaşayan Kureyş kabilesine verilen ilahi nimetleri konu edinir. Onlardan bu nimetleri veren Allah'a kulluk etmeleri istenir."
+        ]
+      },
+      {
+        "name": "2. Kureyş Kabilesinin Ekonomik ve Sosyal Hayatı",
+        "badge": "Ticaret yolları, panayırlar ve kabileler aras",
+        "color": "amber",
+        "items": [
+          "Ticari Faaliyetler: Mekke tarım ve hayvancılığa elverişli olmadığı için halkın en önemli geçim kaynağı ticaretti. Şehir, Yemen'den Akabe Körfezi'ne uzanan önemli ticaret yolu üzerinde bulunuyordu.",
+          "Mevsimsel Yolculuklar: Kureyşliler kışın Şam'dan Yemen'e, yazın da Yemen'den Şam'a güvenli bir şekilde ticaret seyahatleri yaparlardı. Bu yolculuklar onların ekonomik refah düzeyini artırmaktaydı."
+        ]
+      },
+      {
+        "name": "3. Kâbe ve Fil Olayının Kureyş'e Etkisi",
+        "badge": "Ebrehe'nin saldırısı ve Kureyş'in kabileler a",
+        "color": "indigo",
+        "items": [
+          "Kâbe Hizmetleri: Kureyş kabilesi İslamiyet'ten önce Kâbe'nin bakımı, hac işlerinin yönetimi ve hacılara su dağıtımı gibi hizmetleri yürütürdü. Bu kutsal görevler onların Arap yarımadasındaki itibarını yükseltirdi.",
+          "Ebrehe'nin Saldırısı: Yemen'den büyük bir fil ordusuyla gelen Ebrehe Mekke'ye ve Kâbe'ye saldırmıştı. Ancak Allah'ın yardımıyla bu ordu hezimete uğratılarak bozguna uğratıldı."
+        ]
+      }
+    ]
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Kureyş Suresi adını Kureyş kelimesinden alır",
+    "scrambledSentence": "kelimesinden Kureyş Kureyş Suresi alır adını"
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Kureyşliler yazın Yemen'e ticaret yolculuğu düzenlerdi",
+    "scrambledSentence": "yazın düzenlerdi ticaret yolculuğu Kureyşliler Yemen'e"
+  },
+  {
+    "type": "trueFalseList",
+    "isPublished": true,
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "questions": [
+      {
+        "statement": "Kureyş Suresi, Kur'an-ı Kerim'in 106. suresidir.",
+        "isTrue": true
+      },
+      {
+        "statement": "Kureyş Suresi dört ayetten oluşur.",
+        "isTrue": true
+      },
+      {
+        "statement": "Kureyş Suresi Medine'de indirilmiştir.",
+        "isTrue": false
+      },
+      {
+        "statement": "Mekke tarıma elverişli olduğu için halk çiftçilikle geçinirdi.",
+        "isTrue": false
+      }
+    ]
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 1",
+    "question": "Kureyş Suresi kaç ayetten oluşmaktadır?",
+    "options": [
+      "Dört",
+      "Beş",
+      "Altı",
+      "Üç"
+    ],
+    "correctAnswer": "Dört"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 2",
+    "question": "Kureyş Suresi hangi dönemde indirilmiştir?",
+    "options": [
+      "Mekke Dönemi'nde",
+      "Medine Dönemi'nde",
+      "Hicretten sonra",
+      "Miracta"
+    ],
+    "correctAnswer": "Mekke Dönemi'nde"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 3",
+    "question": "Kureyşliler kışın hangi şehre ticaret yolculuğu yapardı?",
+    "options": [
+      "Şam'a",
+      "Yemen'e",
+      "Medine'ye",
+      "Mısır'a"
+    ],
+    "correctAnswer": "Şam'a"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kureyş Suresi, Kur'an-ı Kerim'in ___ suresidir.",
+    "options": [
+      "106.",
+      "113.",
+      "114.",
+      "108."
+    ],
+    "correctAnswer": "106."
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Sure, adını ilk ayette geçen ___ kelimesinden almıştır.",
+    "options": [
+      "Kureyş",
+      "Kâbe",
+      "Mekke",
+      "Ebrehe"
+    ],
+    "correctAnswer": "Kureyş"
+  },
+  {
+    "type": "notebookNote",
+    "isPublished": true,
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "4. Kureyş Suresi ve Anlamı - Önemli Ders Notları & Anahtar Kavramlar",
+    "suggestedMinutes": 6,
+    "notes": [
+      "[BAŞLIK] KUREYŞ SURESI KIMLIĞI",
+      "1. Kureyş suresi Kur'an-ı Kerim'in 106. suresidir ve Mekke'de indirilmiştir.",
+      "2. Sure dört ayetten oluşmakta olup adını ilk ayette geçen Kureyş kelimesinden almıştır.",
+      "[BAŞLIK] EKONOMIK VE SOSYAL HAYAT",
+      "3. Mekke'de tarım yapılmadığı için halk kış ve yaz yolculuklarıyla ticaret yapardı.",
+      "4. Kureyşliler kışın Şam'a, yazın ise Yemen'e güvenli ticaret seyahatleri düzenlerdi.",
+      "5. Ukaz ve Mecenne gibi panayırlar Mekke ticaretinin canlanmasında önemli rol oynardı.",
+      "[BAŞLIK] İLAHI NIMETLER VE SORUMLULUK",
+      "6. Yüce Allah Kureyşlilere ticaret kolaylığı, güvenlik ve rızık bolluğu lütfetmiştir.",
+      "7. Allah insanları açlıktan kurtarmış ve onları her çeşit korkudan emin kılmıştır.",
+      "8. Verilen bu eşsiz nimetlere karşılık insanların yalnızca Kâbe'nin Rabbine kulluk etmesi gerekir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Kureyş Suresi",
+        "definition": "Kur'an-ı Kerim'in yüz altıncı suresi olup Mekke'de indirilen ve dört ayetten oluşan bir suredir."
+      },
+      {
+        "concept": "Kureyş Kabilesi",
+        "definition": "Hz. Peygamber'in mensup olduğu, İslam'ın tebliğine ilk muhatap olan ve Kur'an'da adı geçen büyük bir Arap kabilesidir."
+      },
+      {
+        "concept": "Mekke",
+        "definition": "Tarım ve hayvancılığa elverişli olmayan, ticaret yolları üzerinde kurulmuş kutsal bir şehirdir."
+      },
+      {
+        "concept": "Yolculuk Güvenliği",
+        "definition": "Kureyşlilerin kışın Şam'a, yazın Yemen'e yaptığı ticari seyahatlerin emniyet içinde gerçekleşmesini ifade eder."
+      },
+      {
+        "concept": "Panayır",
+        "definition": "Ukaz, Mecenne ve Zülmecaz gibi Mekke çevresinde kurularak ticaretin canlanmasına katkı sağlayan büyük pazarlardır."
+      },
+      {
+        "concept": "Kâbe",
+        "definition": "Kureyş kabilesinin bakımını üstlendiği, hac işlerini yönettiği ve ibadet edilen mukaddes evdir."
+      },
+      {
+        "concept": "Ebrehe",
+        "definition": "Yemen'den büyük bir fil ordusuyla gelerek Kâbe'ye saldıran ancak Allah'ın yardımıyla bozguna uğratılan komutandır."
+      },
+      {
+        "concept": "Kulluk",
+        "definition": "Yüce Allah'ın insanlara verdiği sayısız nimetlere karşılık O'na ibadet edip şükretmektir."
+      },
+      {
+        "concept": "Rızık ve Bereket",
+        "definition": "Allah'ın insanları açlıktan kurtarıp beslemesini ve onlara helal kazanç yolları lütfetmesini belirtir."
+      },
+      {
+        "concept": "Tilavet",
+        "definition": "Kur'an-ı Kerim ayetlerini harf, hareke ve mahreç kurallarına dikkat ederek güzel bir şekilde okumaktır."
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "💡 Anahtar Çıkarımlar & İpuçları",
+    "content": "<ul><li><strong>Surenin İniş Yeri:</strong> Kureyş suresi Mekke döneminde indirilmiştir ve Mekkî sureler sınıfına girmektedir.</li><li><strong>Ayet Sayısı:</strong> Sure toplam dört ayetten oluşur ve ezberlenmesi oldukça kolay kısa sureler arasındadır.</li><li><strong>Kureyş&#x27;in Geçimi:</strong> Mekke toprakları tarıma elverişli olmadığı için halkın temel geçim kaynağı ticaret idi.</li><li><strong>Kulluk Çağrısı:</strong> Surede doğrudan Kâbe&#x27;nin Rabbi olan Allah&#x27;a ibadet edilmesi ve O&#x27;na şükredilmesi emredilir.</li></ul>"
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "topicId": "c8qmRrGpY6sMSlNz6gVI"
+  }
+]

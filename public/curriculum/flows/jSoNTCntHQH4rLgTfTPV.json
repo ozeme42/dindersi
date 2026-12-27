@@ -1,0 +1,422 @@
+[
+  {
+    "type": "hookQuestion",
+    "isPublished": true,
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Kıble yönünün birliği Müslümanlar arasında nasıl bir bağ kurar?",
+    "thoughtStarter": "Sabır ve namazın zorluklar karşısındaki önemini arkadaşlarınızla paylaşın."
+  },
+  {
+    "type": "objectiveList",
+    "isPublished": true,
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "1. Bakara Suresi 135-163. Ayetlerinin Okunması ve Hazırlık konusunu açıklayabileceksiniz.",
+      "2. Tecvit Kurallarının Uygulanması konusunu açıklayabileceksiniz.",
+      "3. Kıble Değişikliği ve Toplumsal Denge konusunu açıklayabileceksiniz.",
+      "4. İbadetler, Safa ve Merve Tepeleri konusunu açıklayabileceksiniz.",
+      "Konuyla ilgili temel kavramları ve kuralları günlük Kur'an okumamıza uygulayabileceksiniz."
+    ]
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Yüzünden Okuma",
+        "definition": "Kur'an-ı Kerim'i Mushaf'tan yani yazılı metne bakarak harflerin mahreçlerine ve kurallarına uygun şekilde sesli okumaktır."
+      },
+      {
+        "concept": "Mahreç",
+        "definition": "Kur'an harflerinin çıkış yerleri olup her harfin ağız, boğaz veya dudaktaki ilgili noktadan doğru telaffuz edilmesini sağlar."
+      },
+      {
+        "concept": "Tecvit",
+        "definition": "Kur'an-ı Kerim'i kurallarına uygun, ses tonunu ve harf özelliklerini gözeterek güzel ve doğru bir şekilde okuma ilmidir."
+      },
+      {
+        "concept": "İdgam Mealgunne",
+        "definition": "Tenvin veya sakin nun harfinden sonra yə, nun, mim, vaw harflerinden biri geldiğinde sesi tizde bir miktar tutarak okumaktır."
+      },
+      {
+        "concept": "İdgam Bilagunne",
+        "definition": "Tenvin veya sakin nun harfinden sonra lam veya ra harfi geldiğinde sesi tutmadan ve idgam yaparak okuma kuralıdır."
+      },
+      {
+        "concept": "Kıble",
+        "definition": "Müslümanların namaz kılarken yöneldikleri yön olup Mekke şehrindeki Mescid-i Haram içinde bulunan Kabe'dir."
+      },
+      {
+        "concept": "Şefaat",
+        "definition": "Ahirette peygamberlerin veya izin verilen kişilerin inananların bağışlanması için Allah katında aracı olmasıdır."
+      },
+      {
+        "concept": "Hac",
+        "definition": "İslam'ın şartlarından biri olup belirlenen vakitte Mescid-i Haram'daki kutsal mekanların usulüne uygun olarak ziyaret edilmesidir."
+      },
+      {
+        "concept": "Safa ve Merve",
+        "definition": "Mekke'de Mescid-i Haram'ın yanında bulunan ve hac ile umre ibadetinde sa'y yapılan iki kutsal tepedir."
+      },
+      {
+        "concept": "Şifa ve Rahmet",
+        "definition": "Kur'an-ı Kerim'in inananların kalplerine huzur vermesi, manevi hastalıklarını iyileştirmesi ve ilahi merhamet sunmasıdır."
+      },
+      {
+        "concept": "Sabır",
+        "definition": "İnsanın zorluklar, musibetler ve ibadetler karşısında direnç göstermesi, acele etmeden Allah'a güvenerek sebat etmesidir."
+      }
+    ]
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "topicId": "jSoNTCntHQH4rLgTfTPV"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "1. Bakara Suresi 135-163. Ayetlerinin Okunması ve Hazırlık",
+    "content": "<ul><li><strong>Abdest Almak:</strong> Kur&#x27;an-ı Kerim&#x27;i yüzünden okumaya başlarken abdestli olmaya özen gösterilmelidir. Bu durum okunan kelimelere verilen önemi ve saygıyı gösterir.</li><li><strong>Euzübesmele Çekmek:</strong> Okumaya her zaman euzübesmele çekilerek başlanır. Bu uygulama şeytandan Allah&#x27;a sığınma ve doğru niyetle yola çıkma amacı taşır.</li><li><strong>Mahreçlere Dikkat Etmek:</strong> Ayetler okunurken harflerin mahreçlerine uygun olarak telaffuz edilmesine dikkat edilir. Her harfin hakkı verilerek doğru seslendirme yapılır.</li><li><strong>Dinleme ve Takip:</strong> Ayetler ses kayıtlarından veya öğretmenden dinlenerek takip edilir. Grup çalışmalarında arkadaşlar birbirinin okuyuşunu kitaptan izler.</li><li><strong>Yapıcı Eleştiri:</strong> Okuma sırasında hatası olan arkadaşlara yapıcı ve saygılı ifadelerle yardımcı olunur. Hataların düzeltilmesi sabırlı bir yaklaşımla desteklenir.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "2. Tecvit Kurallarının Uygulanması",
+    "content": "<ul><li><strong>Tecvit Bilinci:</strong> Kur&#x27;an-ı Kerim&#x27;i doğru ve güzel okumak için tecvit kurallarına uyulmalıdır. Öğrenilen kurallar okunan ayetlerde tek tek tespit edilip uygulanır.</li><li><strong>İdgam Mealgunne Uygulaması:</strong> Ayetlerde geçen idgam mealgunne kuralı usulüne uygun şekilde seslendirilir. Ses genizde bir miktar tutularak harfin geçişi sağlanır.</li><li><strong>İdgam Bilagunne Uygulaması:</strong> İdgam bilagunne kuralı gereği bazı harfler ses tutulmadan okunur. Bu kural okuyuşa akıcılık ve uyum kazandırır.</li><li><strong>Usulüne Uygun Okuma:</strong> Kur&#x27;an-ı Kerim usulüne uygun olarak yüzünden seslendirilir. Okuma esnasında acele edilmeden harf sürelerine riayet edilir.</li><li><strong>Düzenli Pratik:</strong> Tecvit kurallarının pekişmesi için ayetler üzerinde düzenli okuma çalışmaları yapılır. Düzenli tekrar kişinin okuyuşunu güzelleştirir.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "3. Kıble Değişikliği ve Toplumsal Denge",
+    "content": "<ul><li><strong>Kıblenin Tayini:</strong> Müslümanların namazda Mescid-i Haram&#x27;a yönelmesi ayetlerle emredilmiştir. Bu durum toplumsal birliği ve ortak yönü pekiştirir.</li><li><strong>Orta Ümmet Olmak:</strong> Allah insanları dengeli ve adil bir toplum olması için orta ümmet kılmıştır. Müslümanlar hayatın her alanında ölçülü ve örnek bir duruş sergiler.</li><li><strong>Peygamberin Örnekliği:</strong> Hz. Muhammed insanlara Allah&#x27;ın ayetlerini okur ve onları eğitir. Peygamberin rehberliği inananların doğru yolu bulmasını sağlar.</li><li><strong>İmtihan Bilinci:</strong> İnsanlar hayat boyunca çeşitli zorluklar ve ibadetlerle sınanır. Sabırlı davrananlar bu imtihanları başarıyla atlatan kullar olur.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "4. İbadetler, Safa ve Merve Tepeleri",
+    "content": "<ul><li><strong>Safa ve Merve&#x27;nin Önemi:</strong> Safa ile Merve tepeleri Allah&#x27;ın koyduğu nişanelerdendir. Bu alanlarda hac veya umre yapanların ibadet etmesinde herhangi bir sakınca yoktur.</li><li><strong>Sabır ve Namaz:</strong> İnananlar zorluklar karşısında sabır ve namazla Allah&#x27;tan yardım ister. Bu iki ibadet insanın ruhsal direncini artırır ve huzur verir.</li><li><strong>Gerçek İyilik:</strong> İyilik ve takva sahibi olmak Allah&#x27;ın emirlerine içtenlikle uymaktan geçer. İbadetler sadece Allah rızası gözetilerek yerine getirilir.</li><li><strong>Musibetlere Karşı Tutum:</strong> Başa gelen musibetler karşısında inananlar sabır gösterir. Zorluklar karşısında metanetli durmak müslümanın temel özelliğidir.</li></ul>"
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Yüzünden Okuma",
+        "definition": "Kur'an-ı Kerim'i Mushaf'tan yani yazılı metne bakarak harflerin mahreçlerine ve kurallarına uygun şekilde sesli okumaktır."
+      },
+      {
+        "term": "Mahreç",
+        "definition": "Kur'an harflerinin çıkış yerleri olup her harfin ağız, boğaz veya dudaktaki ilgili noktadan doğru telaffuz edilmesini sağlar."
+      },
+      {
+        "term": "Tecvit",
+        "definition": "Kur'an-ı Kerim'i kurallarına uygun, ses tonunu ve harf özelliklerini gözeterek güzel ve doğru bir şekilde okuma ilmidir."
+      },
+      {
+        "term": "İdgam Mealgunne",
+        "definition": "Tenvin veya sakin nun harfinden sonra yə, nun, mim, vaw harflerinden biri geldiğinde sesi tizde bir miktar tutarak okumaktır."
+      },
+      {
+        "term": "İdgam Bilagunne",
+        "definition": "Tenvin veya sakin nun harfinden sonra lam veya ra harfi geldiğinde sesi tutmadan ve idgam yaparak okuma kuralıdır."
+      },
+      {
+        "term": "Kıble",
+        "definition": "Müslümanların namaz kılarken yöneldikleri yön olup Mekke şehrindeki Mescid-i Haram içinde bulunan Kabe'dir."
+      },
+      {
+        "term": "Şefaat",
+        "definition": "Ahirette peygamberlerin veya izin verilen kişilerin inananların bağışlanması için Allah katında aracı olmasıdır."
+      },
+      {
+        "term": "Hac",
+        "definition": "İslam'ın şartlarından biri olup belirlenen vakitte Mescid-i Haram'daki kutsal mekanların usulüne uygun olarak ziyaret edilmesidir."
+      },
+      {
+        "term": "Safa ve Merve",
+        "definition": "Mekke'de Mescid-i Haram'ın yanında bulunan ve hac ile umre ibadetinde sa'y yapılan iki kutsal tepedir."
+      },
+      {
+        "term": "Şifa ve Rahmet",
+        "definition": "Kur'an-ı Kerim'in inananların kalplerine huzur vermesi, manevi hastalıklarını iyileştirmesi ve ilahi merhamet sunmasıdır."
+      },
+      {
+        "term": "Sabır",
+        "definition": "İnsanın zorluklar, musibetler ve ibadetler karşısında direnç göstermesi, acele etmeden Allah'a güvenerek sebat etmesidir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "correctAnswer": "KIBLE",
+        "scrambledWord": "IELKB",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kıble\""
+      },
+      {
+        "correctAnswer": "MAHREÇ",
+        "scrambledWord": "HAÇEMR",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mahreç\""
+      },
+      {
+        "correctAnswer": "SABIR",
+        "scrambledWord": "RABIS",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sabır\""
+      },
+      {
+        "correctAnswer": "TECVIT",
+        "scrambledWord": "IVETCT",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tecvit\""
+      },
+      {
+        "correctAnswer": "ŞEFAAT",
+        "scrambledWord": "TŞAAFE",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şefaat\""
+      },
+      {
+        "correctAnswer": "SAFA VE MERVE",
+        "scrambledWord": "MAREVVF SAEE ",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Safa ve Merve\""
+      },
+      {
+        "correctAnswer": "YÜZÜNDEN OKUMA",
+        "scrambledWord": "OAEUÜZÜKMDNNY ",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Yüzünden Okuma\""
+      },
+      {
+        "correctAnswer": "İDGAM BILAGUNNE",
+        "scrambledWord": "NMDGLBNGİI AAUE",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İdgam Bilagunne\""
+      }
+    ]
+  },
+  {
+    "type": "categoryTable",
+    "isPublished": true,
+    "title": "2. Bakara Suresinin 135-163. Ayetleri - Sınıflandırma Tablosu",
+    "tableTitle": "2. Bakara Suresinin 135-163. Ayetleri Kavram ve Bilgi Tablosu",
+    "description": "Bakara Suresi 135-163. ayetlerinin yüzünden okunması, tecvit kuralları ve ana tematik mesajları.",
+    "categories": [
+      {
+        "name": "1. Bakara Suresi 135-163. Ayetlerinin Okunması ve Hazırlık",
+        "badge": "Kur'an okumaya başlarken dikkat edilecek teme",
+        "color": "emerald",
+        "items": [
+          "Abdest Almak: Kur'an-ı Kerim'i yüzünden okumaya başlarken abdestli olmaya özen gösterilmelidir. Bu durum okunan kelimelere verilen önemi ve saygıyı gösterir.",
+          "Euzübesmele Çekmek: Okumaya her zaman euzübesmele çekilerek başlanır. Bu uygulama şeytandan Allah'a sığınma ve doğru niyetle yola çıkma amacı taşır."
+        ]
+      },
+      {
+        "name": "2. Tecvit Kurallarının Uygulanması",
+        "badge": "Bakara Suresi ayetlerinde geçen temel tecvit ",
+        "color": "amber",
+        "items": [
+          "Tecvit Bilinci: Kur'an-ı Kerim'i doğru ve güzel okumak için tecvit kurallarına uyulmalıdır. Öğrenilen kurallar okunan ayetlerde tek tek tespit edilip uygulanır.",
+          "İdgam Mealgunne Uygulaması: Ayetlerde geçen idgam mealgunne kuralı usulüne uygun şekilde seslendirilir. Ses genizde bir miktar tutularak harfin geçişi sağlanır."
+        ]
+      },
+      {
+        "name": "3. Kıble Değişikliği ve Toplumsal Denge",
+        "badge": "Müslümanların yöneldiği kıblenin Mescid-i Har",
+        "color": "indigo",
+        "items": [
+          "Kıblenin Tayini: Müslümanların namazda Mescid-i Haram'a yönelmesi ayetlerle emredilmiştir. Bu durum toplumsal birliği ve ortak yönü pekiştirir.",
+          "Orta Ümmet Olmak: Allah insanları dengeli ve adil bir toplum olması için orta ümmet kılmıştır. Müslümanlar hayatın her alanında ölçülü ve örnek bir duruş sergiler."
+        ]
+      }
+    ]
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Safa ve Merve hac ve umrede sa'y yapılan tepelerdir",
+    "scrambledSentence": "tepelerdir sa'y hac Safa umrede ve Merve ve yapılan"
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Sabır ve namaz zorluklara karşı direnç verir",
+    "scrambledSentence": "namaz verir ve zorluklara direnç Sabır karşı"
+  },
+  {
+    "type": "trueFalseList",
+    "isPublished": true,
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "questions": [
+      {
+        "statement": "Yüzünden okuma, Mushaf'a bakarak yapılan okumadır.",
+        "isTrue": true
+      },
+      {
+        "statement": "Mahreç, tecvit kurallarının tamamıdır.",
+        "isTrue": false
+      },
+      {
+        "statement": "Kıble, Mescid-i Haram içinde bulunan Kâbe'dir.",
+        "isTrue": true
+      },
+      {
+        "statement": "Safa ve Merve tepeleri hac ve umrede sa'y yapılan yerlerdir.",
+        "isTrue": true
+      }
+    ]
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 1",
+    "question": "Kur'an-ı Kerim'i Mushaf'a bakarak sesli okumaya ne denir?",
+    "options": [
+      "Yüzünden okuma",
+      "Ezberden okuma",
+      "Tilavet",
+      "Tecvit"
+    ],
+    "correctAnswer": "Yüzünden okuma"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 2",
+    "question": "Kur'an harflerinin çıkış yerlerine ne denir?",
+    "options": [
+      "Mahreç",
+      "Tecvit",
+      "Kıble",
+      "Şefaat"
+    ],
+    "correctAnswer": "Mahreç"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 3",
+    "question": "Tenvin veya sakin nundan sonra lam ya da ra harfi gelirse hangi kural oluşur?",
+    "options": [
+      "İdgam bilagunne",
+      "İdgam mealgunne",
+      "İzhar",
+      "İklap"
+    ],
+    "correctAnswer": "İdgam bilagunne"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kur'an-ı Kerim'i Mushaf'a bakarak okumaya ___ denir.",
+    "options": [
+      "yüzünden okuma",
+      "ezberden okuma",
+      "tecvit",
+      "tilavet"
+    ],
+    "correctAnswer": "yüzünden okuma"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Harflerin çıkış yerlerine ___ denir.",
+    "options": [
+      "mahreç",
+      "tecvit",
+      "kıble",
+      "şefaat"
+    ],
+    "correctAnswer": "mahreç"
+  },
+  {
+    "type": "notebookNote",
+    "isPublished": true,
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Bakara Suresinin 135-163. Ayetleri - Önemli Ders Notları & Anahtar Kavramlar",
+    "suggestedMinutes": 6,
+    "notes": [
+      "[BAŞLIK] OKUMA VE TECVIT KURALLARI",
+      "1. Kur'an-ı Kerim euzübesmele çekilerek ve abdestli bir şekilde okunur.",
+      "2. Harflerin mahreçlerine dikkat edilerek doğru telaffuz sağlanır.",
+      "3. İdgam mealgunne ve idgam bilagunne kuralları yerinde uygulanır.",
+      "[BAŞLIK] AYETLERIN TEMEL MESAJLARI",
+      "4. Müslümanlar hayatın zorlukları karşısında sabır ve namazla direncini artırır.",
+      "5. Safa ve Merve tepeleri hac ve umre ibadetinin önemli mekanlarındandır.",
+      "6. Kıblenin Mescid-i Haram olarak belirlenmesi toplumsal yön birliği sağlar.",
+      "[BAŞLIK] TOPLUMSAL VE AHLAKI SORUMLULUKLAR",
+      "7. Müslümanlar Allah'ın emirlerine uyarak orta ümmet bilinciyle hareket eder.",
+      "8. Başa gelen musibetler karşısında sabır gösterip Allah'a yönelmek gerekir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Yüzünden Okuma",
+        "definition": "Kur'an-ı Kerim'i Mushaf'tan yani yazılı metne bakarak harflerin mahreçlerine ve kurallarına uygun şekilde sesli okumaktır."
+      },
+      {
+        "concept": "Mahreç",
+        "definition": "Kur'an harflerinin çıkış yerleri olup her harfin ağız, boğaz veya dudaktaki ilgili noktadan doğru telaffuz edilmesini sağlar."
+      },
+      {
+        "concept": "Tecvit",
+        "definition": "Kur'an-ı Kerim'i kurallarına uygun, ses tonunu ve harf özelliklerini gözeterek güzel ve doğru bir şekilde okuma ilmidir."
+      },
+      {
+        "concept": "İdgam Mealgunne",
+        "definition": "Tenvin veya sakin nun harfinden sonra yə, nun, mim, vaw harflerinden biri geldiğinde sesi tizde bir miktar tutarak okumaktır."
+      },
+      {
+        "concept": "İdgam Bilagunne",
+        "definition": "Tenvin veya sakin nun harfinden sonra lam veya ra harfi geldiğinde sesi tutmadan ve idgam yaparak okuma kuralıdır."
+      },
+      {
+        "concept": "Kıble",
+        "definition": "Müslümanların namaz kılarken yöneldikleri yön olup Mekke şehrindeki Mescid-i Haram içinde bulunan Kabe'dir."
+      },
+      {
+        "concept": "Şefaat",
+        "definition": "Ahirette peygamberlerin veya izin verilen kişilerin inananların bağışlanması için Allah katında aracı olmasıdır."
+      },
+      {
+        "concept": "Hac",
+        "definition": "İslam'ın şartlarından biri olup belirlenen vakitte Mescid-i Haram'daki kutsal mekanların usulüne uygun olarak ziyaret edilmesidir."
+      },
+      {
+        "concept": "Safa ve Merve",
+        "definition": "Mekke'de Mescid-i Haram'ın yanında bulunan ve hac ile umre ibadetinde sa'y yapılan iki kutsal tepedir."
+      },
+      {
+        "concept": "Şifa ve Rahmet",
+        "definition": "Kur'an-ı Kerim'in inananların kalplerine huzur vermesi, manevi hastalıklarını iyileştirmesi ve ilahi merhamet sunmasıdır."
+      },
+      {
+        "concept": "Sabır",
+        "definition": "İnsanın zorluklar, musibetler ve ibadetler karşısında direnç göstermesi, acele etmeden Allah'a güvenerek sebat etmesidir."
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "💡 Anahtar Çıkarımlar & İpuçları",
+    "content": "<ul><li><strong>Abdest ve Kur&#x27;an Okuma:</strong> Kur&#x27;an-ı Kerim&#x27;i yüzünden okurken abdestli olmaya özen göstermek hem edep hem de kitaba duyulan saygının gereğidir.</li><li><strong>Tecvit ve Mahreç Ayrımı:</strong> Harflerin çıkış yeri olan mahreç ile kurallı okuyuşu sağlayan tecvit birbirinden farklı ama birbirini tamamlayan unsurlardır.</li><li><strong>Sabır ve Namaz Dengesi:</strong> Zorluklar karşısında acele etmek yerine sabretmek ve namazla destek aramak ayetlerde sıkça vurgulanan temel ilkedir.</li><li><strong>Kıble Yönü Birliği:</strong> Müslümanların ibadette Mescid-i Haram&#x27;a yönelmesi dünyadaki tüm inananlar arasında güçlü bir birlik ve beraberlik bağı kurar.</li></ul>"
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "topicId": "jSoNTCntHQH4rLgTfTPV"
+  }
+]

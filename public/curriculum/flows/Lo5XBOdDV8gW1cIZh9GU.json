@@ -1,0 +1,306 @@
+[
+  {
+    "type": "hookQuestion",
+    "isPublished": true,
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Aynı harfi farklı seslerle çıkarmak kelimenin anlamını nasıl etkiler?",
+    "thoughtStarter": "Peltek harflerin dilimizde bulunmamasının okumaya etkisini tartışın."
+  },
+  {
+    "type": "objectiveList",
+    "isPublished": true,
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "1. Mahreç ve Peltek Harfler konusunu açıklayabileceksiniz.",
+      "2. Peltek Harflerin Telaffuzu konusunu açıklayabileceksiniz.",
+      "3. Peltek Harflerin Özellikleri konusunu açıklayabileceksiniz.",
+      "Konuyla ilgili temel kavramları ve kuralları günlük Kur'an okumamıza uygulayabileceksiniz."
+    ]
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Mahreç",
+        "definition": "Kur'an harflerinin seslendirildiği, ağız ve boğaz içinde oluştukları ve çıkış yaptıkları özel yer veya bölge."
+      },
+      {
+        "concept": "Peltek Harfler",
+        "definition": "Dil ucunun üst ön dişlerin uçlarına değdirilmesiyle çıkarılan, Türkçede tam karşılığı bulunmayan üç özel harfe verilen genel ad."
+      },
+      {
+        "concept": "Hareke",
+        "definition": "Kur'an harflerinin sesli okunmasını sağlayan üstün, esre ve ötre gibi işaretlerdir."
+      },
+      {
+        "concept": "Tecvid",
+        "definition": "Kur'an-ı Kerim'i harflerin mahreçlerine ve kurallarına uygun olarak güzel, doğru ve hatasız bir şekilde okuma ilmi ve uygulaması."
+      }
+    ]
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "1. Mahreç ve Peltek Harfler",
+    "content": "<ul><li><strong>Mahreç:</strong> Kur&#x27;an harflerinin seslendirildiği, ağız ve boğaz içinde çıktığı yere mahreç denir.</li><li><strong>Peltek Harfler:</strong> ث (se), ذ (zel) ve ظ (za) harfleri dil (diş-damak) mahrecinden çıkarılan peltek harflerdir.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "2. Peltek Harflerin Telaffuzu",
+    "content": "<ul><li><strong>Dil Ucu:</strong> Doğru telaffuz için dil ucu üst ön dişlerin uçlarına hafifçe değdirilir.</li><li><strong>Türkçede Karşılığı:</strong> Türkçede peltek sesler bulunmadığı için bu harflerin seslendirilmesine özel bir özen gösterilmelidir.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "3. Peltek Harflerin Özellikleri",
+    "content": "<ul><li><strong>İnce ve Yumuşak Peltekler:</strong> ث (se) ve ذ (zel) harfleri ince ve yumuşak seslidir.</li><li><strong>Kalın ve Kuvvetli Peltek:</strong> ظ (za) harfi kalın ve kuvvetli bir sese sahiptir.</li><li><strong>Anlamın Korunması:</strong> Harfi yanlış mahreçten çıkarmak kelimenin anlamını değiştirebilir.</li></ul>"
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Mahreç",
+        "definition": "Kur'an harflerinin seslendirildiği, ağız ve boğaz içinde oluştukları ve çıkış yaptıkları özel yer veya bölge."
+      },
+      {
+        "term": "Peltek Harfler",
+        "definition": "Dil ucunun üst ön dişlerin uçlarına değdirilmesiyle çıkarılan, Türkçede tam karşılığı bulunmayan üç özel harfe verilen genel ad."
+      },
+      {
+        "term": "Hareke",
+        "definition": "Kur'an harflerinin sesli okunmasını sağlayan üstün, esre ve ötre gibi işaretlerdir."
+      },
+      {
+        "term": "Tecvid",
+        "definition": "Kur'an-ı Kerim'i harflerin mahreçlerine ve kurallarına uygun olarak güzel, doğru ve hatasız bir şekilde okuma ilmi ve uygulaması."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "correctAnswer": "HAREKE",
+        "scrambledWord": "KHAEER",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hareke\""
+      },
+      {
+        "correctAnswer": "MAHREÇ",
+        "scrambledWord": "EAHRÇM",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mahreç\""
+      },
+      {
+        "correctAnswer": "TECVID",
+        "scrambledWord": "VECIDT",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tecvid\""
+      },
+      {
+        "correctAnswer": "PELTEK HARFLER",
+        "scrambledWord": "KR PRATFLELHEE",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Peltek Harfler\""
+      }
+    ]
+  },
+  {
+    "type": "categoryTable",
+    "isPublished": true,
+    "title": "2. Peltek Harfler - Sınıflandırma Tablosu",
+    "tableTitle": "2. Peltek Harfler Kavram ve Bilgi Tablosu",
+    "description": "Peltek harflerin mahreçleri, telaffuz özellikleri ve doğru okunuşu",
+    "categories": [
+      {
+        "name": "1. Mahreç ve Peltek Harfler",
+        "badge": "Grup 1",
+        "color": "emerald",
+        "items": [
+          "Mahreç: Kur'an harflerinin seslendirildiği, ağız ve boğaz içinde çıktığı yere mahreç denir.",
+          "Peltek Harfler: ث (se), ذ (zel) ve ظ (za) harfleri dil (diş-damak) mahrecinden çıkarılan peltek harflerdir."
+        ]
+      },
+      {
+        "name": "2. Peltek Harflerin Telaffuzu",
+        "badge": "Grup 2",
+        "color": "amber",
+        "items": [
+          "Dil Ucu: Doğru telaffuz için dil ucu üst ön dişlerin uçlarına hafifçe değdirilir.",
+          "Türkçede Karşılığı: Türkçede peltek sesler bulunmadığı için bu harflerin seslendirilmesine özel bir özen gösterilmelidir."
+        ]
+      },
+      {
+        "name": "3. Peltek Harflerin Özellikleri",
+        "badge": "Grup 3",
+        "color": "indigo",
+        "items": [
+          "İnce ve Yumuşak Peltekler: ث (se) ve ذ (zel) harfleri ince ve yumuşak seslidir.",
+          "Kalın ve Kuvvetli Peltek: ظ (za) harfi kalın ve kuvvetli bir sese sahiptir."
+        ]
+      }
+    ]
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Se ve zel ince peltek harflerdir",
+    "scrambledSentence": "zel harflerdir peltek Se ince ve"
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Za harfi kalın ve kuvvetli okunur",
+    "scrambledSentence": "ve kuvvetli harfi Za okunur kalın"
+  },
+  {
+    "type": "trueFalseList",
+    "isPublished": true,
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "questions": [
+      {
+        "statement": "Dil (diş-damak) mahrecinden olan harflerden biri de ث harfidir.",
+        "isTrue": true
+      },
+      {
+        "statement": "Peltek harfleri yanlış seslendirmek cümlenin ve kelimenin anlamını değiştirmez.",
+        "isTrue": false
+      },
+      {
+        "statement": "ظ harfi seslendirilirken dil ucu ذ harfine göre daha az dışarı çıkarılır.",
+        "isTrue": true
+      },
+      {
+        "statement": "ظ harfi peltek harflerden biridir ve kalın seslidir.",
+        "isTrue": true
+      }
+    ]
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 1",
+    "question": "ذ harfi yerine yanlışlıkla ظ harfinin okunması kelimenin anlamını nasıl etkiler?",
+    "options": [
+      "Anlamı pekiştirir",
+      "Anlamı tamamen değiştirir",
+      "Hiçbir etkisi olmaz",
+      "Anlamı zenginleştirir"
+    ],
+    "correctAnswer": "Anlamı tamamen değiştirir"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 2",
+    "question": "Peltek harflerin telaffuzu sırasında dil ucu nereye değdirilir?",
+    "options": [
+      "Üst ön dişlerin ucuna",
+      "Alt dişlerin arkasına",
+      "Damak ortasına",
+      "Dudak dışına tamamen"
+    ],
+    "correctAnswer": "Üst ön dişlerin ucuna"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 3",
+    "question": "Aşağıdaki peltek harf ikililerinden hangisi ince ve yumuşak grupta yer alır?",
+    "options": [
+      "ظ - ذ",
+      "ث - ذ",
+      "ث - ظ",
+      "ر - ز"
+    ],
+    "correctAnswer": "ث - ذ"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Dil (diş-damak) mahrecinden olan ذ, ث ve ظ harflerine ___ harfler denir.",
+    "options": [
+      "peltek",
+      "uzun",
+      "kesik",
+      "sessiz"
+    ],
+    "correctAnswer": "peltek"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Peltek harflerden ___ harfi kalın ve kuvvetli bir özelliğe sahiptir.",
+    "options": [
+      "ث",
+      "ذ",
+      "ظ",
+      "ب"
+    ],
+    "correctAnswer": "ظ"
+  },
+  {
+    "type": "notebookNote",
+    "isPublished": true,
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Peltek Harfler - Önemli Ders Notları & Anahtar Kavramlar",
+    "suggestedMinutes": 6,
+    "notes": [
+      "1. Kur'an-ı Kerim okurken harflerin mahreçlerine ve harekelerine dikkat etmek kelimenin anlamının bozulmaması için çok önemlidir.",
+      "2. Kur'an alfabesindeki harfler çıkış yerlerine göre dudak, dil (diş-damak) ve boğaz harfleri olmak üzere üçe ayrılır.",
+      "3. Peltek harfler olan ث (se), ذ (zel) ve ظ (za) harfleri dil (diş-damak) mahrecinden çıkarılır.",
+      "4. Peltek harflerin doğru telaffuzu için dil ucu üst ön dişlerin uçlarına hafifçe değdirilmelidir.",
+      "5. Peltek harflerden ث ve ذ ince ve yumuşak sesliyken, ظ harfi kalın ve kuvvetli bir sese sahiptir.",
+      "6. Türkçede peltek sesler bulunmadığı için bu harflerin doğru telaffuzuna özel bir özen gösterilmelidir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Mahreç",
+        "definition": "Kur'an harflerinin seslendirildiği, ağız ve boğaz içinde oluştukları ve çıkış yaptıkları özel yer veya bölge."
+      },
+      {
+        "concept": "Peltek Harfler",
+        "definition": "Dil ucunun üst ön dişlerin uçlarına değdirilmesiyle çıkarılan, Türkçede tam karşılığı bulunmayan üç özel harfe verilen genel ad."
+      },
+      {
+        "concept": "Hareke",
+        "definition": "Kur'an harflerinin sesli okunmasını sağlayan üstün, esre ve ötre gibi işaretlerdir."
+      },
+      {
+        "concept": "Tecvid",
+        "definition": "Kur'an-ı Kerim'i harflerin mahreçlerine ve kurallarına uygun olarak güzel, doğru ve hatasız bir şekilde okuma ilmi ve uygulaması."
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "💡 Anahtar Çıkarımlar & İpuçları",
+    "content": "<ul><li><strong>Mahreç ve Anlam:</strong> Harflerin doğru mahreçten çıkarılması kelimenin anlamını korur.</li><li><strong>İnce ve Kalın Peltekler:</strong> ث ve ذ ince ve yumuşak, ظ ise kalın ve kuvvetlidir.</li><li><strong>Telaffuz Özeni:</strong> Türkçede peltek sesler bulunmadığı için doğru telaffuz özel bir dikkat gerektirir.</li></ul>"
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU"
+  }
+]

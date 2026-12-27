@@ -1,0 +1,360 @@
+[
+  {
+    "id": "bsdTS7Hve3IZfmMgTR0P",
+    "type": "concept",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Sakin Nun"
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "oqtak3somBs33IHhyILj",
+    "type": "concept",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tenvin"
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "8mCdxaYAJiWxSrvR9CRF",
+    "type": "concept",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tecvit"
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "vnmCPuUEhQatbgSgcR2h",
+    "type": "concept",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İzhar"
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "3xEAFnlITvAnxgGJoQlp",
+    "type": "concept",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İzhar Harfleri"
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "OSmebud3InARvVwQvWW4",
+    "type": "concept",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İhfa"
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "A69rtWIoNUIDGiJm4rHF",
+    "type": "concept",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Gunne"
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "fAWb3c0Py1bzZudaYyxx",
+    "type": "concept",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İklap"
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "79Po2OBf7RqkkGOwh91Z",
+    "type": "concept",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İklap Harfi"
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "h2Uo5y8P0rLWxD1sl4cD",
+    "type": "concept",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Elif Miktarı"
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "w66ynD4L2ZepmdG2kbcM",
+    "type": "definition",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Sakin Nun",
+      "definition": "Cezimli olan nûn harfine sakin nun denir ve kelime içinde hareketsiz olarak bulunur."
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "fIgKcXY1edEi4FSCfPzD",
+    "type": "definition",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Tenvin",
+      "definition": "İsimlerin sonuna gelen iki üstün, iki esre ve iki ötre seslerine tenvin adı verilir."
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "sclQvsXBpA53pGVo5s0q",
+    "type": "definition",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Tecvit",
+      "definition": "Kur'an-ı Kerim'i harflerin mahreçlerine ve kurallarına uyarak güzel okuma ilmidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "0Dg3arRle9AEaKaLZmFO",
+    "type": "definition",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "İzhar",
+      "definition": "Sözlükte açıklamak ve belli etmek demektir; tecvitte ise sakin nun veya tenvini gizlemeden açıkça okumaktır."
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "hlK4qsCpjukXhBoXnbsC",
+    "type": "definition",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "İzhar Harfleri",
+      "definition": "Boğaz harfleri olan hemze, he, ay, ha, hı ve gayn harfleridir."
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "9Tiah3cNyOdJZZgiFqLz",
+    "type": "definition",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "İhfa",
+      "definition": "Sözlükte örtmek ve gizlemek anlamına gelir; tecvitte sakin nun veya tenvin sesini gizleyerek okumaktır."
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "BIAMSHILRSt7uTtUuXfy",
+    "type": "definition",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Gunne",
+      "definition": "Genizden ve burundan gelen, inleme sesine benzer özel ses tonuna gunne denir."
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "6SL9WUmJaQHEbnX9B3rJ",
+    "type": "definition",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "İklap",
+      "definition": "Sözlükte çevirmek ve döndürmek demektir; sakin nun veya tenvini mim harfine çevirerek okumaktır."
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "kAXPA4sKu5BTA6C3jJTs",
+    "type": "definition",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "İklap Harfi",
+      "definition": "İklap kuralının oluşmasını sağlayan tek harf bâ harfidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "7lszHMzdPRbaeg0WAQ1x",
+    "type": "definition",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Elif Miktarı",
+      "definition": "Bir parmağı kaldıracak veya indirecek kadar olan kısa süre ölçüsüne denir."
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "y641NhYcbRCk4k1D3oWW",
+    "type": "sentence",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Sakin nun cezimli nun harfidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "hDWHLu5SrGBKS8frwgcv",
+    "type": "sentence",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tenvin kelime sonundaki çift harekelerdir."
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "wPcnsWyiDppREdQEbcv2",
+    "type": "sentence",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İzhar açıkça okumak demektir."
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "5zFg04BDs15CrfZvi3rv",
+    "type": "sentence",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İzhar harfleri boğaz harfleridir."
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "n6hhwy8zvtNOBZnjWYNH",
+    "type": "sentence",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İzharda gunne yapılmaz."
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "e39oRBjaV8wmtrz0tfFv",
+    "type": "sentence",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İhfa sesi gizleyerek okumaktır."
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "rnvBno6KHkYDczQeWbEh",
+    "type": "sentence",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İhfada gunne bir buçuk elif tutulur."
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "Xl2NVNNOUMrRFrQ0hL1B",
+    "type": "sentence",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İklap n sesini mim sesine çevirmektir."
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  },
+  {
+    "id": "kSKx8AfkqVzaKDW0CCt7",
+    "type": "sentence",
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "unitId": "ACNDvhlmgWO1ai3MBYxa",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "İklap harfi sadece ba harfidir."
+    },
+    "createdAt": "2026-12-27T21:05:53.235Z",
+    "updatedAt": "2026-12-27T21:05:53.235Z"
+  }
+]

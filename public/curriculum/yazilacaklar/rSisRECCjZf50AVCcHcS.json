@@ -1,0 +1,125 @@
+{
+  "concepts": [
+    "Meddi Tabii",
+    "Hadr",
+    "Caiz",
+    "Vakıf",
+    "Meddi Lazım",
+    "Vacip",
+    "Hurufumukattaa",
+    "Tahkik",
+    "Sükûnu Arız",
+    "Sükûnu Lazım",
+    "Âsar",
+    "Meddi Arız",
+    "Meddi Lin",
+    "Tedvir",
+    "Sebebi Med",
+    "Harfi Lin"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Meddi Tabii",
+      "definition": "Herhangi bir ekstra sebep olmaksızın bir elif miktarı yapılan temel uzatmadır."
+    },
+    {
+      "concept": "Hadr",
+      "definition": "Kur'an tilavetinde en hızlı okuyuş tarzıdır."
+    },
+    {
+      "concept": "Caiz",
+      "definition": "Uzatma miktarında okuyuş usulüne göre serbestlik tanıyan tecvit hükmüdür."
+    },
+    {
+      "concept": "Vakıf",
+      "definition": "Kelime sonunda sesin kesilmesi ve nefesin tutulması işlemidir."
+    },
+    {
+      "concept": "Meddi Lazım",
+      "definition": "Uzatma harfinden sonra kalıcı duraklama hali geldiğinde oluşan tecvit kuralıdır."
+    },
+    {
+      "concept": "Vacip",
+      "definition": "Tecvit uygulamasında yapılması zorunlu ve gerekli olan hükümdür."
+    },
+    {
+      "concept": "Hurufumukattaa",
+      "definition": "Sure başlarında yer alan ve isimleriyle tek tek okunan harflerdir."
+    },
+    {
+      "concept": "Tahkik",
+      "definition": "Kur'an tilavetinde en yavaş ve tane tane okuyuş tarzıdır."
+    },
+    {
+      "concept": "Sükûnu Arız",
+      "definition": "Durulduğunda ortaya çıkan ancak okumaya devam edildiğinde düşen geçici durak halidir."
+    },
+    {
+      "concept": "Sükûnu Lazım",
+      "definition": "Durulsa da geçilse de varlığını koruyan cezim veya şedde halidir."
+    },
+    {
+      "concept": "Âsar",
+      "definition": "Var olan gizli uzatma harfini temsil eden dik işarettir."
+    },
+    {
+      "concept": "Meddi Arız",
+      "definition": "Uzatma harfinden sonra geçici duraklama hali geldiğinde oluşan tecvit kuralıdır."
+    },
+    {
+      "concept": "Meddi Lin",
+      "definition": "Yumuşak harften sonra sükûn gelmesiyle oluşan tecvit kuralıdır."
+    },
+    {
+      "concept": "Tedvir",
+      "definition": "Kur'an tilavetinde orta hızdaki okuyuş tarzıdır."
+    },
+    {
+      "concept": "Sebebi Med",
+      "definition": "Harfi bir elif miktarından fazla uzatmaya yönelten hemze veya sükûn etkeni."
+    },
+    {
+      "concept": "Harfi Lin",
+      "definition": "Öncesi üstün harekeli olan cezimli vav ve ya sesleridir."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] MED VE SEBEBİ MED",
+    "1. Med, sesin harf-i med olan vav, ya ve elif ile uzatılmasıdır.",
+    "2. Meddi tabii, sebebi med bulunmadan sadece med harfiyle yapılan ve bir elif miktarı uzatılan temel meddir.",
+    "3. Sebebi med, med harfinden sonra gelip bir eliften fazla uzatmaya neden olan hemze veya sükûndur.",
+    "[BAŞLIK] MED ÇEŞİTLERİ",
+    "4. Meddi muttasıl, med harfinden sonra hemzenin aynı kelimede gelmesiyle oluşur ve dört elif uzatılır.",
+    "5. Meddi munfasıl, med harfinden sonra hemzenin ayrı bir kelimede gelmesiyle oluşur ve dört elif uzatılır.",
+    "6. Sükûnu arız, kelime sonunda vakıf yapıldığında ortaya çıkan ve okumaya devam edilince kalkan geçici sükûndur.",
+    "7. Meddi arız, med harfinden sonra sükûnu arız gelmesiyle oluşur; hükmü caizdir.",
+    "[BAŞLIK] MEDDİ LAZIM VE MEDDİ LİN",
+    "8. Sükûnu lazım, cezim veya şedde ile oluşan ve vakıf yapılsa da geçilse de kalan kalıcı sükûndur.",
+    "9. Meddi lazım, med harfinden sonra sükûnu lazım gelmesiyle oluşur; dört elif uzatılır ve hükmü vaciptir.",
+    "10. Harfi lin, kendisinden önce üstün harekeli harf bulunan cezimli vav veya ya harfidir.",
+    "11. Meddi lin, harfi linden sonra sükûn gelmesiyle oluşan yumuşak uzatmaya denir ve hükmü caizdir.",
+    "[BAŞLIK] OKUYUŞ ŞEKİLLERİ",
+    "12. Kur'an tilavetinde hadr hızlı, tedvir orta, tahkik ise yavaş okuyuş tarzıdır."
+  ],
+  "activitySentences": [
+    "Hurufumukattaa sure başındaki bağımsız harflerdir.",
+    "Meddi arız geçici sükûnla oluşur.",
+    "Sebebi med hemze ve sükûndur.",
+    "Tahkik en yavaş okuyuş şeklidir.",
+    "Meddi lin yumuşak uzatma demektir.",
+    "Harfi lin vav ve yadır.",
+    "Meddi tabii bir elif uzatılır.",
+    "Meddi lazım okumak vaciptir.",
+    "Şeddeli harflerde sükûnu lazım bulunur.",
+    "Tedvir orta hızda okuyuş şeklidir.",
+    "Hadr en hızlı okuyuş şeklidir.",
+    "Meddi arız okumak caizdir.",
+    "Meddi lin okumak caizdir.",
+    "Sükûnu lazım kalıcı sükûndur.",
+    "Kur'an'da üç okuyuş şekli vardır.",
+    "Vakıf kelime sonunda durmak demektir.",
+    "Sükûnu arız geçici sükûndur.",
+    "Meddi lazım kalıcı sükûnla oluşur."
+  ],
+  "updatedAt": "2026-12-27T21:05:53.273Z"
+}
