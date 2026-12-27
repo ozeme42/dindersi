@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1. Namazla İlgili Hükümler — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Temel Dini Bilgiler 2</div>
+      <div class="title-area">
+        <div class="title-banner">1. Namazla İlgili Hükümler</div>
+        <div class="subtitle-banner">✨ Namazın farzları, vacipleri, sünnetleri ve ibadetin yerine getirilme şartları</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Ayet Meali:</strong> “Müminler kurtuluşa ermişlerdir ki onlar namazlarında huşu içindedirler.” <em>(Müminun suresi, 1-2. ayetler)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">13 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Namaz</span>
+                <div>Kulun Rabbini günün beş vaktinde hatırlamak ve anmak için yerine getirdiği en önemli <mark>kulluk göstergesidir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Huşu</span>
+                <div>Namazın <mark>derin saygı</mark> ve tam bir teslimiyet içerisinde yerine getirilmesini ifade eden manevi haldir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Hadesten Taharet</span>
+                <div>Namaza hazırlanmak için abdest almak veya gerekiyorsa gusül abdesti alarak temizlenmektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Necasetten Taharet</span>
+                <div>Vücudun, giysilerin ve namaz kılınacak yerin dinen <mark>temiz olmasını sağlamaktır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Setriavret</span>
+                <div>Bedenin dinen <mark>örtülmesi gereken yerlerini</mark> usulüne uygun bir şekilde örtmektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">İstikbal-i Kıble</span>
+                <div>Kıblemiz olan <mark>Kâbe yönüne yönelmektir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">İftitah Tekbiri</span>
+                <div>Namaza <mark>Allahüekber sözüyle başlamayı</mark> ifade eden namazın içindeki ilk farzdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Kıyam</span>
+                <div>Namazın her rekâtında Kur&#39;an-ı Kerim okuma süresi kadar <mark>ayakta durmaktır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Kıraat</span>
+                <div>Namazın kıyam bölümünde ayakta dururken Kur&#39;an-ı Kerim&#39;den <mark>ayetler okumaktır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Rükû</span>
+                <div>Kıyamdan sonra <mark>elleri dizlerin üstüne koyarak</mark> eğilmeyi içeren namaz rüknüdür.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Secde</span>
+                <div>Yüzü, elleri, dizleri ve ayak parmaklarını yere koyarak gerçekleştirilen boyun eğme hareketidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Ka&#39;de-i Ahîre</span>
+                <div>Namazın sonunda teşehhüt miktarı kadar oturmayı ifade eden <mark>son oturuş</mark>tur.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Sehiv Secdesi</span>
+                <div>Namazın vaciplerinden birinin unutularak terk edilmesi durumunda yapılan secdedir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Namazın Önemi ve Anlamı</div>
+        <p class="sec-sub">Yüce Allah&#39;a kulluğun en temel göstergesi olan namazın manevi boyutu.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Kulluğun Göstergesi:</strong> Dinimiz İslam, Yüce Allah’a iman edip sadece O’na <mark>kulluk etmeyi</mark> emreder. Yaratıcımıza kulluğumuzun <mark>en önemli göstergesi</mark> namaz ibadetidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Rabbimizle Buluşma:</strong> Namaz, <mark>kulun Rabbiyle buluşması</mark>, konuşması ve O’na dua edip teslim olmasıdır. Bu ibadet kişiyi Allah’a yakınlaştırır ve <mark>kulluk bilinci</mark> kazandırır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Cennetin Anahtarı:</strong> Peygamberimiz namazın <mark>cennetin anahtarı</mark> ve Allah katında <mark>amellerin en faziletlisi</mark> olduğunu haber vermiştir. Müminlerin en temel özelliklerinden biri namaza devam etmektir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Kurtuluş Vesilesi:</strong> Müminun suresinde bildirildiği üzere müminler <mark>kurtuluşa ermişlerdir</mark> ki onlar namazlarında <mark>huşu içindedir</mark>ler. Namazın tam anlamıyla eda edilmesi için Peygamberimizin örnek alınması gerekir.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Namazın Dıştaki Farzları</div>
+        <p class="sec-sub">Namaza başlamadan önce yerine getirilmesi zorunlu olan altı hazırlık şartı.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Hadesten Taharet:</strong> Namaza hazırlanmak için gerekli olan <mark>abdest almaktır</mark>. Eğer gusül abdestini gerektiren bir durum varsa gusül, yoksa namaz abdesti alınmalıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Necasetten Taharet:</strong> <mark>Vücudun, elbisenin ve namaz kılınacak yerin</mark> <mark>temiz olmasını sağlamaktır</mark>. Bu şart ibadetin maddi temizlik boyutunu oluşturur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Setriavret ve İstikbal-i Kıble:</strong> Bedenimizin dinen <mark>örtülmesi gereken yerlerini</mark> örtmek setriavret olarak adlandırılır. Kıblemiz olan Kâbe’ye yönelmek ise istikbal-i kıble şartıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Vakit ve Niyet:</strong> <mark>Namazı kendi vakti içerisinde kılmak</mark> ve hangi namazı kılacağımızın bilincinde olarak <mark>niyet</mark> etmek gerekir. Bu şartlar namazın dışındaki hazırlık farzlerindendir.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Namazın İçindeki Farzlar</div>
+        <p class="sec-sub">Namaz kılarken bizzat yerine getirilmesi zorunlu olan altı rükün.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>İftitah Tekbiri ve Kıyam:</strong> Namaza <mark>Allahüekber</mark> sözüyle başlamak iftitah tekbiridir. Kıyam ise namazın her rekâtında kıraat süresi kadar <mark>ayakta durmaktır</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Kıraat ve Rükû:</strong> Kıyamdayken Kur’an-ı Kerim’den ayetler okumaya kıraat denir. Rükû ise elleri dizlerin üstüne koyarak eğilmeyi ifade eden iç rükündür.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Secde ve Ka&#39;de-i Ahîre:</strong> <mark>Yüzü, elleri, dizleri</mark> ve ayak parmaklarını yere koymak secdeyi oluşturur. Namazın sonunda teşehhüt miktarı kadar oturmaya ise ka’de-i ahîre denir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Tahiyyat Duası:</strong> <mark>Bilgi kutusuna göre teşehhüt kelime-i şehadeti içeren tahiyyat duasını okumayı ifade eder.</mark> İlk ve son oturuşlarda bu duanın okunması esastır.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Namazın Vacipleri</div>
+        <p class="sec-sub">Namaz içerisinde yapılması gereken ve ihmal edildiğinde sehiv secdesi gerektiren hususlar.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Sıralama ve Fatiha:</strong> Namazın <mark>rükünlerini sırasıyla yapmak</mark> ve her rekâtında <mark>Fatiha suresini okumak</mark> vacipler arasındadır. Farz namazların ilk iki rekâtında Fatiha&#39;dan sonra ayet okunur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Oturuşlar ve Selam:</strong> Üç ve dört rekâtlı namazlarda <mark>ikinci rekâtın sonunda oturmak</mark> ve ilk son oturuşlarda Tahiyyat duasını okumak vaciptir. Namazın sonunda sağa ve sola selam verilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Özel Vacipler:</strong> Vitir namazında <mark>Kunut dualarını okumak</mark> ve bayram namazlarında her rekâtta <mark>ilave üç tekbir almak</mark> vacip olan uygulamalardandır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Vaciplerin Terki:</strong> <mark>Namazın vaciplerinden birinin kasten terk edilmesi</mark> namazın yeniden kılınmasını gerektirir. Unutularak terk edilmesi durumunda ise sehiv secdesi yapılır.</div>
+              </div>
+        </div>
+      </section><section class="box box-green">
+        <div class="box-title">📌 5. Namazın Sünnetleri</div>
+        <p class="sec-sub">Peygamber Efendimizin namaz kılarken uyguladığı ve bizlere örnek bıraktığı fiiller.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>Başlangıç Sünnetleri:</strong> Peygamberimiz nasıl namaz kıldıysa bizim de öyle kılmamızı emretmiştir. İftitah tekbirinden sonra <mark>Sübhaneke duasını okumak</mark> ve Euzü besmele çekmek sünnettir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>Tekbir ve Dualar:</strong> Rükûya ve secdeye varırken <mark>Allahüekber demek</mark> sünnet uygulamalar arasındadır. Rükûda <mark>Sübhâne rabbiye’l-azîm</mark> denilir ve rükûdan kalkarken hamd ifade edilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>Doğrulma İfadeleri:</strong> Rükûdan doğrulurken <mark>Semiallahü li-men hamideh</mark> denir ve hemen ardından <mark>Rabbenâ leke’l-hamd</mark> ifadesi eklenir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>Secdeye Varış Düzeni:</strong> Secdeye varırken yere sırasıyla önce dizler, eller ve ardından yüz konulur. Bu uygulama Peygamberimizin sünnetine uygun hareket etmeyi sağlar.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Namazın Hükümlerinin Karşılaştırılması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Hüküm Türü</th><th>Tanımı ve Özelliği</th><th>Yerine Getirilmediğindeki Durum</th></tr></thead>
+              <tbody><tr><td>Farz</td><td>Ayetlerle kesin olarak emredilen ve namazın inşasında mutlaka yapılması gereken zorunlu unsurlardır.</td><td>Kasten veya unutularak terk edilmesi durumunda namaz geçersiz olur ve yeniden kılınır.</td></tr><tr><td>Vacip</td><td>Farz kadar kesin olmamakla birlikte delille sabit olan ve namazın tamamlayıcı niteliğindeki fiillerdir.</td><td>Kasten terk edilirse namaz tekrarlanır; unutularak terk edilirse sehiv secdesi ile telafi edilir.</td></tr><tr><td>Sünnet</td><td>Sevgili Peygamberimizin namaz kılarken yaptığı ve müminlere örnek olarak tavsiye ettiği güzel davranışlardır.</td><td>Unutulduğunda namaz batıl olmaz ancak sünnetin sevabı eksilmiş olur.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Farzların Dağılımı:</strong> Namazın on iki farzı vardır; bunların altısı namazdan önce yerine getirilen hazırlık şartları, altısı ise namazın içinde yapılan rükünlerdir.</div><div class="trap-card"><strong>Vacip ve Sünnet Farkı:</strong> Vaciplerin unutularak terk edilmesi sehiv secdesini gerektirirken, sünnetlerin terk edilmesi sehiv secdesini gerektirmez.</div><div class="trap-card"><strong>Secde Esasları:</strong> Secdeye varırken önce dizleri, ardından elleri ve yüzü yere koymak sünnet iken; secdede alınla beraber burnu da yere koymak vaciptir.</div><div class="trap-card"><strong>Hadesten ve Necasetten Taharet:</strong> Hadesten taharet abdest alarak manevi hazırlığı ifade ederken, necasetten taharet beden, elbise ve mekânın maddi temizliğini kapsar.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Namaz, kulun Rabbiyle en samimi buluşması ve huzura açılan en değerli kapısıdır.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"7. Sınıf","courseTitle":"Temel Dini Bilgiler 2","unitTitle":"3.ÜNİTE İSLAM'IN DİREĞİ NAMAZ","title":"1. Namazla İlgili Hükümler","subtitle":"Namazın farzları, vacipleri, sünnetleri ve ibadetin yerine getirilme şartları","mottoOrQuote":{"label":"Ayet Meali","text":"Müminler kurtuluşa ermişlerdir ki onlar namazlarında huşu içindedirler.","source":"Müminun suresi, 1-2. ayetler"}},"concepts":[{"term":"Namaz","definition":"Kulun Rabbini günün beş vaktinde hatırlamak ve anmak için yerine getirdiği en önemli kulluk göstergesidir.","highlightKeyword":"kulluk göstergesidir","color":"amber"},{"term":"Huşu","definition":"Namazın derin saygı ve tam bir teslimiyet içerisinde yerine getirilmesini ifade eden manevi haldir.","highlightKeyword":"derin saygı","color":"emerald"},{"term":"Hadesten Taharet","definition":"Namaza hazırlanmak için abdest almak veya gerekiyorsa gusül abdesti alarak temizlenmektir.","highlightKeyword":"abdest almaktır","color":"sky"},{"term":"Necasetten Taharet","definition":"Vücudun, giysilerin ve namaz kılınacak yerin dinen temiz olmasını sağlamaktır.","highlightKeyword":"temiz olmasını sağlamaktır","color":"rose"},{"term":"Setriavret","definition":"Bedenin dinen örtülmesi gereken yerlerini usulüne uygun bir şekilde örtmektir.","highlightKeyword":"örtülmesi gereken yerlerini","color":"violet"},{"term":"İstikbal-i Kıble","definition":"Kıblemiz olan Kâbe yönüne yönelmektir.","highlightKeyword":"Kâbe yönüne yönelmektir","color":"orange"},{"term":"İftitah Tekbiri","definition":"Namaza Allahüekber sözüyle başlamayı ifade eden namazın içindeki ilk farzdır.","highlightKeyword":"Allahüekber sözüyle başlamayı","color":"amber"},{"term":"Kıyam","definition":"Namazın her rekâtında Kur'an-ı Kerim okuma süresi kadar ayakta durmaktır.","highlightKeyword":"ayakta durmaktır","color":"emerald"},{"term":"Kıraat","definition":"Namazın kıyam bölümünde ayakta dururken Kur'an-ı Kerim'den ayetler okumaktır.","highlightKeyword":"ayetler okumaktır","color":"sky"},{"term":"Rükû","definition":"Kıyamdan sonra elleri dizlerin üstüne koyarak eğilmeyi içeren namaz rüknüdür.","highlightKeyword":"elleri dizlerin üstüne koyarak","color":"rose"},{"term":"Secde","definition":"Yüzü, elleri, dizleri ve ayak parmaklarını yere koyarak gerçekleştirilen boyun eğme hareketidir.","highlightKeyword":"yere koymaktır","color":"violet"},{"term":"Ka'de-i Ahîre","definition":"Namazın sonunda teşehhüt miktarı kadar oturmayı ifade eden son oturuştur.","highlightKeyword":"son oturuş","color":"orange"},{"term":"Sehiv Secdesi","definition":"Namazın vaciplerinden birinin unutularak terk edilmesi durumunda yapılan secdedir.","highlightKeyword":"sehiv secdesi","color":"amber"}],"sections":[{"title":"1. Namazın Önemi ve Anlamı","subtitle":"Yüce Allah'a kulluğun en temel göstergesi olan namazın manevi boyutu.","themeColor":"sky","items":[{"label":"Kulluğun Göstergesi","text":"Dinimiz İslam, Yüce Allah’a iman edip sadece O’na kulluk etmeyi emreder. Yaratıcımıza kulluğumuzun en önemli göstergesi namaz ibadetidir.","highlightWords":["kulluk etmeyi","en önemli göstergesi"]},{"label":"Rabbimizle Buluşma","text":"Namaz, kulun Rabbiyle buluşması, konuşması ve O’na dua edip teslim olmasıdır. Bu ibadet kişiyi Allah’a yakınlaştırır ve kulluk bilinci kazandırır.","highlightWords":["kulun Rabbiyle buluşması","kulluk bilinci"]},{"label":"Cennetin Anahtarı","text":"Peygamberimiz namazın cennetin anahtarı ve Allah katında amellerin en faziletlisi olduğunu haber vermiştir. Müminlerin en temel özelliklerinden biri namaza devam etmektir.","highlightWords":["cennetin anahtarı","amellerin en faziletlisi"]},{"label":"Kurtuluş Vesilesi","text":"Müminun suresinde bildirildiği üzere müminler kurtuluşa ermişlerdir ki onlar namazlarında huşu içindedirler. Namazın tam anlamıyla eda edilmesi için Peygamberimizin örnek alınması gerekir.","highlightWords":["kurtuluşa ermişlerdir","huşu içindedir"]}]},{"title":"2. Namazın Dıştaki Farzları","subtitle":"Namaza başlamadan önce yerine getirilmesi zorunlu olan altı hazırlık şartı.","themeColor":"rose","items":[{"label":"Hadesten Taharet","text":"Namaza hazırlanmak için gerekli olan abdest almaktır. Eğer gusül abdestini gerektiren bir durum varsa gusül, yoksa namaz abdesti alınmalıdır.","highlightWords":["Abdest almaktır"]},{"label":"Necasetten Taharet","text":"Vücudun, elbisenin ve namaz kılınacak yerin temiz olmasını sağlamaktır. Bu şart ibadetin maddi temizlik boyutunu oluşturur.","highlightWords":["vücudun","temiz olmasını sağlamaktır","Vücudun, elbisenin ve namaz kılınacak yerin"]},{"label":"Setriavret ve İstikbal-i Kıble","text":"Bedenimizin dinen örtülmesi gereken yerlerini örtmek setriavret olarak adlandırılır. Kıblemiz olan Kâbe’ye yönelmek ise istikbal-i kıble şartıdır.","highlightWords":["örtülmesi gereken yerlerini"]},{"label":"Vakit ve Niyet","text":"Namazı kendi vakti içerisinde kılmak ve hangi namazı kılacağımızın bilincinde olarak niyet etmek gerekir. Bu şartlar namazın dışındaki hazırlık farzlerindendir.","highlightWords":["kendi vakti içerisinde","Niyet","Namazı kendi vakti içerisinde kılmak"]}]},{"title":"3. Namazın İçindeki Farzlar","subtitle":"Namaz kılarken bizzat yerine getirilmesi zorunlu olan altı rükün.","themeColor":"violet","items":[{"label":"İftitah Tekbiri ve Kıyam","text":"Namaza Allahüekber sözüyle başlamak iftitah tekbiridir. Kıyam ise namazın her rekâtında kıraat süresi kadar ayakta durmaktır.","highlightWords":["Allahüekber","ayakta durmaktır"]},{"label":"Kıraat ve Rükû","text":"Kıyamdayken Kur’an-ı Kerim’den ayetler okumaya kıraat denir. Rükû ise elleri dizlerin üstüne koyarak eğilmeyi ifade eden iç rükündür."},{"label":"Secde ve Ka'de-i Ahîre","text":"Yüzü, elleri, dizleri ve ayak parmaklarını yere koymak secdeyi oluşturur. Namazın sonunda teşehhüt miktarı kadar oturmaya ise ka’de-i ahîre denir.","highlightWords":["yüzü, elleri, dizleri"]},{"label":"Tahiyyat Duası","text":"Bilgi kutusuna göre teşehhüt kelime-i şehadeti içeren tahiyyat duasını okumayı ifade eder. İlk ve son oturuşlarda bu duanın okunması esastır.","highlightWords":["tahiyyat duasını okumayı","Bilgi kutusuna göre teşehhüt kelime-i şehadeti içeren tahiyyat duasını okumayı ifade eder."]}]},{"title":"4. Namazın Vacipleri","subtitle":"Namaz içerisinde yapılması gereken ve ihmal edildiğinde sehiv secdesi gerektiren hususlar.","themeColor":"amber","items":[{"label":"Sıralama ve Fatiha","text":"Namazın rükünlerini sırasıyla yapmak ve her rekâtında Fatiha suresini okumak vacipler arasındadır. Farz namazların ilk iki rekâtında Fatiha'dan sonra ayet okunur.","highlightWords":["rükünlerini sırasıyla yapmak","Fatiha suresini okumak"]},{"label":"Oturuşlar ve Selam","text":"Üç ve dört rekâtlı namazlarda ikinci rekâtın sonunda oturmak ve ilk son oturuşlarda Tahiyyat duasını okumak vaciptir. Namazın sonunda sağa ve sola selam verilir.","highlightWords":["ikinci rekâtın sonunda oturmak"]},{"label":"Özel Vacipler","text":"Vitir namazında Kunut dualarını okumak ve bayram namazlarında her rekâtta ilave üç tekbir almak vacip olan uygulamalardandır.","highlightWords":["Kunut dualarını okumak","ilave üç tekbir almak"]},{"label":"Vaciplerin Terki","text":"Namazın vaciplerinden birinin kasten terk edilmesi namazın yeniden kılınmasını gerektirir. Unutularak terk edilmesi durumunda ise sehiv secdesi yapılır.","highlightWords":["kasten terk edilmesi","Namazın vaciplerinden birinin kasten terk edilmesi"]}]},{"title":"5. Namazın Sünnetleri","subtitle":"Peygamber Efendimizin namaz kılarken uyguladığı ve bizlere örnek bıraktığı fiiller.","themeColor":"emerald","items":[{"label":"Başlangıç Sünnetleri","text":"Peygamberimiz nasıl namaz kıldıysa bizim de öyle kılmamızı emretmiştir. İftitah tekbirinden sonra Sübhaneke duasını okumak ve Euzü besmele çekmek sünnettir.","highlightWords":["Sübhaneke duasını okumak"]},{"label":"Tekbir ve Dualar","text":"Rükûya ve secdeye varırken Allahüekber demek sünnet uygulamalar arasındadır. Rükûda Sübhâne rabbiye’l-azîm denilir ve rükûdan kalkarken hamd ifade edilir.","highlightWords":["Allahüekber demek","Sübhâne rabbiye’l-azîm"]},{"label":"Doğrulma İfadeleri","text":"Rükûdan doğrulurken Semiallahü li-men hamideh denir ve hemen ardından Rabbenâ leke’l-hamd ifadesi eklenir.","highlightWords":["Semiallahü li-men hamideh","Rabbenâ leke’l-hamd"]},{"label":"Secdeye Varış Düzeni","text":"Secdeye varırken yere sırasıyla önce dizler, eller ve ardından yüz konulur. Bu uygulama Peygamberimizin sünnetine uygun hareket etmeyi sağlar."}]}],"comparisonTable":{"title":"Namazın Hükümlerinin Karşılaştırılması","headers":["Hüküm Türü","Tanımı ve Özelliği","Yerine Getirilmediğindeki Durum"],"rows":[["Farz","Ayetlerle kesin olarak emredilen ve namazın inşasında mutlaka yapılması gereken zorunlu unsurlardır.","Kasten veya unutularak terk edilmesi durumunda namaz geçersiz olur ve yeniden kılınır."],["Vacip","Farz kadar kesin olmamakla birlikte delille sabit olan ve namazın tamamlayıcı niteliğindeki fiillerdir.","Kasten terk edilirse namaz tekrarlanır; unutularak terk edilirse sehiv secdesi ile telafi edilir."],["Sünnet","Sevgili Peygamberimizin namaz kılarken yaptığı ve müminlere örnek olarak tavsiye ettiği güzel davranışlardır.","Unutulduğunda namaz batıl olmaz ancak sünnetin sevabı eksilmiş olur."]]},"criticalPoints":[{"title":"Farzların Dağılımı","description":"Namazın on iki farzı vardır; bunların altısı namazdan önce yerine getirilen hazırlık şartları, altısı ise namazın içinde yapılan rükünlerdir."},{"title":"Vacip ve Sünnet Farkı","description":"Vaciplerin unutularak terk edilmesi sehiv secdesini gerektirirken, sünnetlerin terk edilmesi sehiv secdesini gerektirmez."},{"title":"Secde Esasları","description":"Secdeye varırken önce dizleri, ardından elleri ve yüzü yere koymak sünnet iken; secdede alınla beraber burnu da yere koymak vaciptir."},{"title":"Hadesten ve Necasetten Taharet","description":"Hadesten taharet abdest alarak manevi hazırlığı ifade ederken, necasetten taharet beden, elbise ve mekânın maddi temizliğini kapsar."}],"notebookNotes":[{"groupTitle":"Namazın Temel Esasları","points":["Namaz, Allah’a kulluğun en önemli göstergesi ve dinin direğidir.","Namaz ibadetinin tam ve doğru olabilmesi için on iki farzı eksiksiz yerine getirilmelidir."]},{"groupTitle":"Hazırlık ve İç Şartlar","points":["Namaza hazırlık şartları hadesten taharet, necasetten taharet, setriavret, istikbal-i kıble, vakit ve niyettir.","Namaza başladıktan sonra iftitah tekbiri, kıyam, kıraat, rükû, secde ve ka'de-i ahîre rükünleri yerine getirilir."]},{"groupTitle":"Vacipler ve Sehiv Secdesi","points":["Namazın vaciplerinin unutularak terk edilmesi durumunda sehiv secdesi yapılması gerekir.","Peygamberimizin namaz kılarken takip ettiği yöntemler namazın sünnetlerini oluşturur."]},{"groupTitle":"Namazda Huşu ve Devamlılık","points":["Müminler kurtuluşa ermişlerdir ki onlar namazlarında huşu ve derin saygı içerisindedirler.","Peygamberimiz namazı nasıl kıldıysa müminlerin de aynı şekilde kılmasını emretmiştir."]}],"footerQuote":"Namaz, kulun Rabbiyle en samimi buluşması ve huzura açılan en değerli kapısıdır."}</script>
+</body>
+</html>

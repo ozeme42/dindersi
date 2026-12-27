@@ -1,0 +1,421 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "topic",
+    "header": {
+      "grade": "7. Sınıf",
+      "courseTitle": "Temel Dini Bilgiler 2",
+      "unitTitle": "4.ÜNİTE İSLAM VE GÜNLÜK HAYAT",
+      "title": "4. Kul Hakkını Gözetmek",
+      "subtitle": "İslam'da Kul Hakkı, Toplumsal Düzen ve Haklara Riayet Bilinci",
+      "mottoOrQuote": {
+        "label": "Hadis-i Şerif",
+        "text": "Asıl müflis, kıyamet gününde kıldığı namaz, tuttuğu oruç ve verdiği zekâtla gelir. Ancak dünyada iken şuna sövmüş, buna iftira atmış, ötekinin malını yemiş, berikinin kanını dökmüş, bir başkasını da dövmüştür.",
+        "source": "Müslim, Birr, 59."
+      }
+    },
+    "concepts": [
+      {
+        "term": "Hak",
+        "definition": "Hak kelimesi gerçekte bir varlığı bulunan şey anlamına gelir. Terim olarak ise dinin ve hukuk düzeninin şahıslara tanıdığı yetki ve menfaatleri ifade eder.",
+        "highlightKeyword": "hukuk düzeninin şahıslara tanıdığı yetki",
+        "color": "amber"
+      },
+      {
+        "term": "Kul Hakkı",
+        "definition": "İnsanın diğer insanlarla olan hukukunu, birbirlerinin malına, canına ve onuruna zarar vermeme yükümlülüğünü ifade eden temel ahlaki ilkedir.",
+        "highlightKeyword": "diğer insanlarla olan hukukunu",
+        "color": "emerald"
+      },
+      {
+        "term": "Allah Hakkı",
+        "definition": "Allah’ın insan üzerindeki haklarını ve kulların O'na karşı yerine getirmesi gereken ibadet yükümlülüklerini kapsayan ilahi emirlerdir.",
+        "highlightKeyword": "Allah’ın insan üzerindeki haklarını",
+        "color": "sky"
+      },
+      {
+        "term": "Adalet",
+        "definition": "Her şeyi yerli yerine koymayı, hak sahibine hakkını vermeyi, dengeli bir tavra sahip olmayı ve hayatın her alanında ölçülü davranmayı ifade eder.",
+        "highlightKeyword": "her şeyi yerli yerine koymayı",
+        "color": "rose"
+      },
+      {
+        "term": "Müflis",
+        "definition": "Dünyada işlediği haksızlıklar ve kul hakları yüzünden kıyamet gününde kıldığı namaz ve ibadetlerin sevapları tükenen ve mağdurların günahları yüklenen kimsedir.",
+        "highlightKeyword": "kıyamet gününde kıldığı namaz",
+        "color": "violet"
+      },
+      {
+        "term": "Helalleşme",
+        "definition": "İşlenen bir haksızlık sonrasında hakkına girdiği kişiden de helallik alarak af dilemek, rızasını sağlamak ve aradaki borcu ortadan kaldırmak demektir.",
+        "highlightKeyword": "hakkına girdiği kişiden de helallik",
+        "color": "orange"
+      },
+      {
+        "term": "Emanet",
+        "definition": "Yüce Allah tarafından insana verilmiş olan, hayvanlar ve doğa dahil bütün varlıkların gözetilmesi gereken sorumluluk alanıdır.",
+        "highlightKeyword": "Allah tarafından insana verilmiş",
+        "color": "amber"
+      },
+      {
+        "term": "Tövbe",
+        "definition": "İşlenen günahlardan pişmanlığımızı dile getirerek Allah'tan bağışlanma dilemek ve kul haklarında ayrıca hak sahibinden özür dileyerek helallik almaktır.",
+        "highlightKeyword": "pişmanlığımızı dile getirerek",
+        "color": "emerald"
+      },
+      {
+        "term": "Toplumsal Düzen",
+        "definition": "Toplumu korumak ve sosyal düzeni sağlamak için koyulan kuralların ihlal edilmesi kul hakkı olduğu gibi aynı zamanda Allah hakkıdır.",
+        "highlightKeyword": "sosyal düzeni sağlamak için",
+        "color": "sky"
+      },
+      {
+        "term": "İyilik",
+        "definition": "Başkalarına yardım etmek, haklara riayet etmek ve salih ameller işleyerek Allah katında mükâfat kazanmak için gayret etmektir.",
+        "highlightKeyword": "Allah katında mükâfat kazanmak",
+        "color": "rose"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. İslam'da Hak Kavramı ve Çeşitleri",
+        "subtitle": "Hak kavramının tanımı ve İslam düşüncesindeki temel sınıflandırılması.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "Hak Kelimesinin Anlamı",
+            "text": "Hak kelimesi gerçekte bir varlığı bulunan şey anlamına gelir. Terim olarak ise dinin ve hukuk düzeninin şahıslara tanıdığı yetki ve menfaatleri ifade eder.",
+            "highlightWords": [
+              "hukuk düzeninin",
+              "yetki ve menfaatleri"
+            ]
+          },
+          {
+            "label": "Kur'an ve Hadislerde Haklar",
+            "text": "Kur’an-ı Kerim’de ve hadislerde insanların ve toplumların hak ve sorumlulukları çeşitli yönleriyle ele alınmıştır. Bazı hadislerde Allah'ın kulları üzerindeki hakkından söz edilir.",
+            "highlightWords": [
+              "hak ve sorumlulukları",
+              "Allah’ın kulları üzerindeki hakkından"
+            ]
+          },
+          {
+            "label": "Hakların İkiye Ayrılması",
+            "text": "İslam düşüncesinde haklar Allah’ın hakları ve kulların hakları şeklinde ikiye ayrılır. İlk kategori Allah’ın insan üzerindeki haklarını, ikincisi ise insanların birbirleriyle olan hukukunu ifade eder.",
+            "highlightWords": [
+              "Allah’ın hakları",
+              "kulların hakları"
+            ]
+          },
+          {
+            "label": "Muâz Bin Cebel Örneği",
+            "text": "Hz. Peygamber, Muâz bin Cebel ile yaptığı yolculukta kul ile Allah arasındaki hak ilişkisini anlatmıştır. Allah'ın kulları üzerindeki hakkı ortak koşmamak ve ibadet etmektir.",
+            "highlightWords": [
+              "Muâz bin Cebel"
+            ]
+          },
+          {
+            "label": "Kulların Allah Üzerindeki Hakkı",
+            "text": "Hz. Peygamber, kulların Allah'a ortak koşmadıkları ve ibadet ettikleri takdirde O'nun üzerindeki haklarının azap görmemek ve cennete girmek olduğunu müjdelemiştir."
+          },
+          {
+            "label": "Toplumsal Kurallar ve Haklar",
+            "text": "Toplumu korumak ve sosyal düzeni sağlamak için konulan kuralların ihlal edilmesi kul hakkı olduğu gibi aynı zamanda Allah hakkıdır. Bu nedenle kurallara uymak büyük önem taşır.",
+            "highlightWords": [
+              "sosyal düzeni sağlamak",
+              "kul hakkı"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Kul Hakkının Önemi ve Müflis Kavramı",
+        "subtitle": "Haksızlıkların ahiretteki sonuçları ve asıl müflisin kim olduğu.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "Müflis Kimdir?",
+            "text": "Peygamber Efendimiz ashabına müflis kimdir diye sormuş ve ashabın malı mülkü olmayan cevabına karşılık asıl müflis olan kimsenin durumunu açıklamıştır. Asıl müflis ahirete ibadetleriyle gelip kul hakkı yiyen kimsedir.",
+            "highlightWords": [
+              "Müflis kimdir",
+              "Asıl müflis"
+            ]
+          },
+          {
+            "label": "İyiliklerin Transferi",
+            "text": "Dünyada iken insanlara söven, iftira atan, mal yiyen ve haksızlık eden kişinin sevapları hak sahiplerine verilir. Şayet hesabı görülmeden iyilikleri biterse mağdurun günahları bunun üzerine yüklenir.",
+            "highlightWords": [
+              "sevapları",
+              "günahları"
+            ]
+          },
+          {
+            "label": "Cehenneme Atılma Tehlikesi",
+            "text": "Üzerine başkalarının günahları yüklenen hak yiyici kimse cehenneme atılır. Bu durum kul hakkının ne kadar tehlikeli ve ağır bir vebal olduğunu açıkça ortaya koymaktadır.",
+            "highlightWords": [
+              "cehenneme atılır",
+              "vebal"
+            ]
+          },
+          {
+            "label": "Müslümanın Müslüman Üzerindeki Hakları",
+            "text": "Müslümanın müslüman üzerindeki hakkı beştir: selamı almak, hastayı ziyaret etmek, cenazeye katılmak, davete icabet etmek ve aksırana dua etmek. Bu ibadetler toplumsal bağı güçlendirir.",
+            "highlightWords": [
+              "selamı almak",
+              "hastayı ziyaret etmek"
+            ]
+          },
+          {
+            "label": "Adalet İlkesi",
+            "text": "İslam'ın ana gayesi insanın Allah, diğer insanlar ve bütün varlıklar ile ilişkisini adalet üzere düzenlemektir. Kur'an'daki adalet emri her şeyi yerli yerine koymayı ifade eder.",
+            "highlightWords": [
+              "adalet üzere düzenlemektir",
+              "her şeyi yerli yerine koymayı"
+            ]
+          },
+          {
+            "label": "Ölçü ve Tartıda Adalet",
+            "text": "Yüce Rabbimiz ticaret alanında ölçüyü tam yapmayı ve doğru terazi ile tartmayı emretmiştir. Bu temel esaslar sadece ticaretle kalmayıp bütün toplumsal hayatı düzenler.",
+            "highlightWords": [
+              "ölçüyü tam yapmayı",
+              "doğru terazi"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Kul Hakkına Önem Verilen ve Verilmeyen Toplumlar",
+        "subtitle": "Hak bilincinin toplumsal hayata yansımaları.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Hakkın Gözetilmediği Toplum",
+            "text": "Kul hakkına önem verilmeyen bir toplumda insanlar kendilerini değersiz hisseder. Korku ve endişe yaygındır, can ve mal güvenliği yoktur.",
+            "highlightWords": [
+              "değersiz hisseder",
+              "Korku ve endişe yaygındır"
+            ]
+          },
+          {
+            "label": "Güven ve Huzurun Kaybı",
+            "text": "Hakkın gözetilmediği ortamlarda sevgi, saygı ve güven ortadan kalkar, birlik ve beraberlik sağlanamaz. Ayrılıklar, çatışma ve kargaşa ortaya çıkar.",
+            "highlightWords": [
+              "sevgi, saygı ve güven",
+              "çatışma ve kargaşa"
+            ]
+          },
+          {
+            "label": "Hakkın Gözetildiği Toplum",
+            "text": "Kul hakkına önem verilen bir toplumda insanlar kendilerini değerli hisseder. Can ve mal güvenliği vardır, insanlar mutlu ve huzurlu olur.",
+            "highlightWords": [
+              "değerli hisseder",
+              "Can ve mal güvenliği vardır"
+            ]
+          },
+          {
+            "label": "Dayanışma ve Huzur",
+            "text": "Hak bilincinin hâkim olduğu toplumlarda birlik ve beraberlik sağlanır. Zorluklara ve haksızlıklara karşı birlikte mücadele edilir, sevgi ve saygı gelişir.",
+            "highlightWords": [
+              "birlik ve beraberlik sağlanır"
+            ]
+          },
+          {
+            "label": "Kendini Kontrol Etmek",
+            "text": "İnsanın kendi üzerinde başkalarına ait hakların bulunduğunu kabul etmesi, onun daha adil davranmasını ve kendini kontrol etmesini sağlar.",
+            "highlightWords": [
+              "adil davranmasını",
+              "kendini kontrol etmesini"
+            ]
+          },
+          {
+            "label": "Toplumsal Sorumluluk",
+            "text": "Bireylerin haklara saygı göstermesi toplumsal barışın temelini oluşturur ve herkesin güven içinde yaşamasını temin eder.",
+            "highlightWords": [
+              "toplumsal barışın",
+              "güven içinde yaşamasını"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Canlılar, Doğa ve Yolların Hakları",
+        "subtitle": "Hayvanlar, ağaçlar, çevre ve kamusal alanlara karşı sorumluluklar.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "Hayvan Hakları ve Emanet",
+            "text": "Kul hakkı denince sadece insanlar akla gelmemelidir. İnsanın emrine verilen ve faydası için yaratılan hayvanların da bizim üzerimizde hakları vardır.",
+            "highlightWords": [
+              "hayvanların da bizim üzerimizde hakları"
+            ]
+          },
+          {
+            "label": "Hayvanlara Eziyet Etmemek",
+            "text": "Müslüman hayvanları Allah tarafından verilmiş bir emanet olarak görmelidir. Bir hayvana eziyet etmek sonuç itibarıyla Allah’ın hakkını çiğnemek demektir.",
+            "highlightWords": [
+              "Allah’ın hakkını çiğnemek"
+            ]
+          },
+          {
+            "label": "Doğayı ve Ağaçları Korumak",
+            "text": "Peygamberimiz kuraklık zamanında hayvanlar için sığınak olan ağaçların kesilmesini yasaklamıştır. Ordusunu yaşlılara, ibadethanelere ve ağaçlara zarar vermemeleri konusunda uyarmıştır.",
+            "highlightWords": [
+              "ağaçların kesilmesini yasaklamıştır"
+            ]
+          },
+          {
+            "label": "Genel Yolların Hakları",
+            "text": "Peygamberimiz genel kullanıma açık olan yolların bile bir hakkı olduğunu ifade etmiştir. Yol kenarında oturanların harama bakmamak ve gelip geçeni rahatsız etmemek sorumluluğu vardır.",
+            "highlightWords": [
+              "gelip geçeni rahatsız etmemek"
+            ]
+          },
+          {
+            "label": "Yolun Diğer Sorumlulukları",
+            "text": "Yol kenarında oturanların selam verenin selamını almak, iyiliğe yönlendirip kötülükten alıkoymak gibi kamusal sorumlulukları bulunmaktadır.",
+            "highlightWords": [
+              "selam verenin selamını almak",
+              "iyiliğe yönlendirip kötülükten alıkoymak"
+            ]
+          },
+          {
+            "label": "Çevre Bilinci",
+            "text": "Çevreyi kirletmemek ve doğadaki tüm canlıların yaşam hakkına saygı duymak İslam'ın çevre etiğinin temelini oluşturur.",
+            "highlightWords": [
+              "çevreyi kirletmemek",
+              "yaşam hakkına saygı duymak"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5. Kul Hakkından Arınma ve Helalleşme Yolları",
+        "subtitle": "Haksızlıklardan kurtulma, tövbe etme ve helalleşme bilinci.",
+        "themeColor": "emerald",
+        "items": [
+          {
+            "label": "Peygamberimizin Titizliği",
+            "text": "Allah katında azaptan kurtulmak için kul haklarından arınmış olmak gerekir. Peygamber Efendimizin Allah'ın huzuruna hiç kimseye haksızlık yapmadan çıkmayı umuyorum ifadesi onun bu konudaki titizliğini gösterir.",
+            "highlightWords": [
+              "kul haklarından arınmış",
+              "hiç kimseye haksızlık yapmadan"
+            ]
+          },
+          {
+            "label": "Vefat Hastalığındaki Çağrı",
+            "text": "Peygamberimiz vefatına sebep olan hastalığı sırasında mescide çıkıp ashabına nasihat etmiş ve kimin bende bir hakkı varsa altın ve gümüşün işe yaramadığı günde istemeden şimdi istesin buyurmuştur.",
+            "highlightWords": [
+              "kimin bende bir hakkı varsa"
+            ]
+          },
+          {
+            "label": "Tövbe ve Helalleşme Şartı",
+            "text": "Müslüman sadece tövbe ederek kul hakkından kurtulamaz. Yüce Allah'a tövbe etmenin yanında hakkına girdiği kişiden de helallik almalıdır.",
+            "highlightWords": [
+              "sadece tövbe ederek kul hakkından",
+              "hakkına girdiği kişiden de helallik"
+            ]
+          },
+          {
+            "label": "Helalleşme ve Affetmek",
+            "text": "Kul hakkına giren Müslümana düşen tövbe edip hak sahibiyle helalleşmektir. Hakkına girilen Müslümana yakışan da kardeşini affederek büyüklük göstermesidir.",
+            "highlightWords": [
+              "tövbe edip hak sahibiyle helalleşmek"
+            ]
+          },
+          {
+            "label": "İstemeden Yapılan Hatalar",
+            "text": "İstemeden de olsa herhangi birinin hakkına girdiğimizde yapmamız gereken pişmanlığımızı dile getirerek Rabbimize tövbe etmek ve insanlarla helalleşmektir.",
+            "highlightWords": [
+              "pişmanlığımızı dile getirerek",
+              "Rabbimize tövbe etmek"
+            ]
+          },
+          {
+            "label": "Kul Hakkı İhlali Örnekleri",
+            "text": "Hile yapmak, alay etmek, küçümsemek, lakap takmak, hakaret etmek, yere tükürmek, yalan söylemek, hırsızlık yapmak, çevreyi kirletmek ve dedikodu yapmak kul hakkına girer.",
+            "highlightWords": [
+              "Hile yapmak",
+              "hırsızlık yapmak",
+              "dedikodu yapmak"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Kul Hakkına Önem Verilen ve Verilmeyen Toplumların Karşılaştırılması",
+      "headers": [
+        "Toplumsal Durum",
+        "Kul Hakkına Önem Verilmeyen Toplum",
+        "Kul Hakkına Önem Verilen Toplum"
+      ],
+      "rows": [
+        [
+          "İnsan Psikolojisi",
+          "İnsanlar kendilerini değersiz hisseder ve korku yaygındır.",
+          "İnsanlar kendilerini değerli hisseder, mutlu ve huzurlu olur."
+        ],
+        [
+          "Güvenlik Ortamı",
+          "Can ve mal güvenliği yoktur, tedirginlik hâkimdir.",
+          "Can ve mal güvenliği vardır, huzur ortamı hâkimdir."
+        ],
+        [
+          "Sosyal İlişkiler",
+          "Sevgi, saygı ve güven ortadan kalkar, çatışma çıkar.",
+          "Sevgi, saygı ve dayanışma ortaya çıkar, birlik sağlanır."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "Tövbe Tek Başına Yetmez",
+        "description": "Kul hakkı günahından kurtulmak için sadece Allah'tan af dilemek yetmez; mutlaka hak sahibi kişiden de helallik alınmalıdır."
+      },
+      {
+        "title": "Sadece İnsan Değil",
+        "description": "Kul hakkı denince sadece insan ilişkileri akla gelmemelidir; hayvanlar, doğa ve kamusal yollar da bu kapsamdadır."
+      },
+      {
+        "title": "Asıl Müflis Gerçeği",
+        "description": "Ahirette iflas eden kişi malı mülkü olmayan değil, ibadetleri olup kul hakkı yedikleri için sevapları alınan kimsedir."
+      },
+      {
+        "title": "Sosyal Kuralların İhlali",
+        "description": "Toplumsal düzeni korumak için konulan kuralları çiğnemek hem kul hakkı hem de Allah hakkı ihlalidir."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Hak Kavramı ve Çeşitleri",
+        "points": [
+          "Hak, dinin ve hukuk düzeninin şahıslara tanıdığı yetki ve menfaatleri ifade eder.",
+          "İslam'da haklar Allah'ın hakları ve kulların hakları olmak üzere ikiye ayrılır.",
+          "Toplumsal düzeni korumak için konulan kuralların ihlali kul hakkı ve Allah hakkıdır."
+        ]
+      },
+      {
+        "groupTitle": "Ahiret ve Müflis Bilinci",
+        "points": [
+          "Asıl müflis, dünyada kul hakkı yediği için ahirette sevapları alınıp mağdurlara verilen kimsedir.",
+          "Kul hakkından kurtulmak için hem Allah'a tövbe edilmeli hem de hak sahibinden helallik alınmalıdır.",
+          "Hakkına girilen kişinin kardeşini affetmesi güzel bir erdemdir."
+        ]
+      },
+      {
+        "groupTitle": "Canlılar ve Doğa Hakları",
+        "points": [
+          "Hayvanlar Allah'ın insana emanetidir ve bizim üzerimizde hakları vardır.",
+          "Ağaçları kesmek, doğaya ve çevreye zarar vermek kul hakkına girer.",
+          "Genel yolların bile hakkı vardır; gelip geçeni rahatsız etmemek gerekir."
+        ]
+      }
+    ],
+    "footerQuote": "İnsanların, hayvanların ve bütün varlıkların haklarına riayet etmek, Rabbimizin rızasını kazanmanın temel yoludur."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>4. Kul Hakkını Gözetmek — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 7. Sınıf<br/>Temel Dini Bilgiler 2</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">4. Kul Hakkını Gözetmek</div>\n        <div class=\"subtitle-banner\">✨ İslam&#39;da Kul Hakkı, Toplumsal Düzen ve Haklara Riayet Bilinci</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Hadis-i Şerif:</strong> “Asıl müflis, kıyamet gününde kıldığı namaz, tuttuğu oruç ve verdiği zekâtla gelir. Ancak dünyada iken şuna sövmüş, buna iftira atmış, ötekinin malını yemiş, berikinin kanını dökmüş, bir başkasını da dövmüştür.” <em>(Müslim, Birr, 59.)</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">10 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Hak</span>\n                <div>Hak kelimesi gerçekte bir varlığı bulunan şey anlamına gelir. Terim olarak ise dinin ve <mark>hukuk düzeninin şahıslara tanıdığı yetki</mark> ve menfaatleri ifade eder.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Kul Hakkı</span>\n                <div>İnsanın <mark>diğer insanlarla olan hukukunu</mark>, birbirlerinin malına, canına ve onuruna zarar vermeme yükümlülüğünü ifade eden temel ahlaki ilkedir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Allah Hakkı</span>\n                <div><mark>Allah’ın insan üzerindeki haklarını</mark> ve kulların O&#39;na karşı yerine getirmesi gereken ibadet yükümlülüklerini kapsayan ilahi emirlerdir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Adalet</span>\n                <div><mark>Her şeyi yerli yerine koymayı</mark>, hak sahibine hakkını vermeyi, dengeli bir tavra sahip olmayı ve hayatın her alanında ölçülü davranmayı ifade eder.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Müflis</span>\n                <div>Dünyada işlediği haksızlıklar ve kul hakları yüzünden <mark>kıyamet gününde kıldığı namaz</mark> ve ibadetlerin sevapları tükenen ve mağdurların günahları yüklenen kimsedir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Helalleşme</span>\n                <div>İşlenen bir haksızlık sonrasında <mark>hakkına girdiği kişiden de helallik</mark> alarak af dilemek, rızasını sağlamak ve aradaki borcu ortadan kaldırmak demektir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Emanet</span>\n                <div>Yüce <mark>Allah tarafından insana verilmiş</mark> olan, hayvanlar ve doğa dahil bütün varlıkların gözetilmesi gereken sorumluluk alanıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Tövbe</span>\n                <div>İşlenen günahlardan <mark>pişmanlığımızı dile getirerek</mark> Allah&#39;tan bağışlanma dilemek ve kul haklarında ayrıca hak sahibinden özür dileyerek helallik almaktır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Toplumsal Düzen</span>\n                <div>Toplumu korumak ve <mark>sosyal düzeni sağlamak için</mark> koyulan kuralların ihlal edilmesi kul hakkı olduğu gibi aynı zamanda Allah hakkıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">İyilik</span>\n                <div>Başkalarına yardım etmek, haklara riayet etmek ve salih ameller işleyerek <mark>Allah katında mükâfat kazanmak</mark> için gayret etmektir.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. İslam&#39;da Hak Kavramı ve Çeşitleri</div>\n        <p class=\"sec-sub\">Hak kavramının tanımı ve İslam düşüncesindeki temel sınıflandırılması.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>Hak Kelimesinin Anlamı:</strong> Hak kelimesi gerçekte bir varlığı bulunan şey anlamına gelir. Terim olarak ise dinin ve <mark>hukuk düzeninin</mark> şahıslara tanıdığı <mark>yetki ve menfaatleri</mark> ifade eder.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>Kur&#39;an ve Hadislerde Haklar:</strong> Kur’an-ı Kerim’de ve hadislerde insanların ve toplumların <mark>hak ve sorumlulukları</mark> çeşitli yönleriyle ele alınmıştır. Bazı hadislerde Allah&#39;ın kulları üzerindeki hakkından söz edilir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Hakların İkiye Ayrılması:</strong> İslam düşüncesinde haklar <mark>Allah’ın hakları</mark> ve <mark>kulların hakları</mark> şeklinde ikiye ayrılır. İlk kategori Allah’ın insan üzerindeki haklarını, ikincisi ise insanların birbirleriyle olan hukukunu ifade eder.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Muâz Bin Cebel Örneği:</strong> Hz. Peygamber, <mark>Muâz bin Cebel</mark> ile yaptığı yolculukta kul ile Allah arasındaki hak ilişkisini anlatmıştır. Allah&#39;ın kulları üzerindeki hakkı ortak koşmamak ve ibadet etmektir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">5</div>\n                <div class=\"list-content\"><strong>Kulların Allah Üzerindeki Hakkı:</strong> Hz. Peygamber, kulların Allah&#39;a ortak koşmadıkları ve ibadet ettikleri takdirde O&#39;nun üzerindeki haklarının azap görmemek ve cennete girmek olduğunu müjdelemiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">6</div>\n                <div class=\"list-content\"><strong>Toplumsal Kurallar ve Haklar:</strong> Toplumu korumak ve <mark>sosyal düzeni sağlamak</mark> için konulan kuralların ihlal edilmesi <mark>kul hakkı</mark> olduğu gibi aynı zamanda Allah hakkıdır. Bu nedenle kurallara uymak büyük önem taşır.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. Kul Hakkının Önemi ve Müflis Kavramı</div>\n        <p class=\"sec-sub\">Haksızlıkların ahiretteki sonuçları ve asıl müflisin kim olduğu.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>Müflis Kimdir?:</strong> Peygamber Efendimiz ashabına <mark>müflis kimdir</mark> diye sormuş ve ashabın malı mülkü olmayan cevabına karşılık <mark>asıl müflis</mark> olan kimsenin durumunu açıklamıştır. <mark>Asıl müflis</mark> ahirete ibadetleriyle gelip kul hakkı yiyen kimsedir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>İyiliklerin Transferi:</strong> Dünyada iken insanlara söven, iftira atan, mal yiyen ve haksızlık eden kişinin <mark>sevapları</mark> hak sahiplerine verilir. Şayet hesabı görülmeden iyilikleri biterse mağdurun <mark>günahları</mark> bunun üzerine yüklenir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>Cehenneme Atılma Tehlikesi:</strong> Üzerine başkalarının günahları yüklenen hak yiyici kimse <mark>cehenneme atılır</mark>. Bu durum kul hakkının ne kadar tehlikeli ve ağır bir <mark>vebal</mark> olduğunu açıkça ortaya koymaktadır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>Müslümanın Müslüman Üzerindeki Hakları:</strong> Müslümanın müslüman üzerindeki hakkı beştir: <mark>selamı almak</mark>, <mark>hastayı ziyaret etmek</mark>, cenazeye katılmak, davete icabet etmek ve aksırana dua etmek. Bu ibadetler toplumsal bağı güçlendirir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">5</div>\n                <div class=\"list-content\"><strong>Adalet İlkesi:</strong> İslam&#39;ın ana gayesi insanın Allah, diğer insanlar ve bütün varlıklar ile ilişkisini <mark>adalet üzere düzenlemektir</mark>. Kur&#39;an&#39;daki adalet emri <mark>her şeyi yerli yerine koymayı</mark> ifade eder.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">6</div>\n                <div class=\"list-content\"><strong>Ölçü ve Tartıda Adalet:</strong> Yüce Rabbimiz ticaret alanında <mark>ölçüyü tam yapmayı</mark> ve <mark>doğru terazi</mark> ile tartmayı emretmiştir. Bu temel esaslar sadece ticaretle kalmayıp bütün toplumsal hayatı düzenler.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. Kul Hakkına Önem Verilen ve Verilmeyen Toplumlar</div>\n        <p class=\"sec-sub\">Hak bilincinin toplumsal hayata yansımaları.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>Hakkın Gözetilmediği Toplum:</strong> Kul hakkına önem verilmeyen bir toplumda insanlar kendilerini <mark>değersiz hisseder</mark>. <mark>Korku ve endişe yaygındır</mark>, can ve mal güvenliği yoktur.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Güven ve Huzurun Kaybı:</strong> Hakkın gözetilmediği ortamlarda <mark>sevgi, saygı ve güven</mark> ortadan kalkar, birlik ve beraberlik sağlanamaz. Ayrılıklar, <mark>çatışma ve kargaşa</mark> ortaya çıkar.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>Hakkın Gözetildiği Toplum:</strong> Kul hakkına önem verilen bir toplumda insanlar kendilerini <mark>değerli hisseder</mark>. <mark>Can ve mal güvenliği vardır</mark>, insanlar mutlu ve huzurlu olur.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>Dayanışma ve Huzur:</strong> Hak bilincinin hâkim olduğu toplumlarda <mark>birlik ve beraberlik sağlanır</mark>. Zorluklara ve haksızlıklara karşı birlikte mücadele edilir, sevgi ve saygı gelişir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">5</div>\n                <div class=\"list-content\"><strong>Kendini Kontrol Etmek:</strong> İnsanın kendi üzerinde başkalarına ait hakların bulunduğunu kabul etmesi, onun daha <mark>adil davranmasını</mark> ve <mark>kendini kontrol etmesini</mark> sağlar.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">6</div>\n                <div class=\"list-content\"><strong>Toplumsal Sorumluluk:</strong> Bireylerin haklara saygı göstermesi <mark>toplumsal barışın</mark> temelini oluşturur ve herkesin <mark>güven içinde yaşamasını</mark> temin eder.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. Canlılar, Doğa ve Yolların Hakları</div>\n        <p class=\"sec-sub\">Hayvanlar, ağaçlar, çevre ve kamusal alanlara karşı sorumluluklar.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>Hayvan Hakları ve Emanet:</strong> Kul hakkı denince sadece insanlar akla gelmemelidir. İnsanın emrine verilen ve faydası için yaratılan <mark>hayvanların da bizim üzerimizde hakları</mark> vardır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Hayvanlara Eziyet Etmemek:</strong> Müslüman hayvanları Allah tarafından verilmiş bir emanet olarak görmelidir. Bir hayvana eziyet etmek sonuç itibarıyla <mark>Allah’ın hakkını çiğnemek</mark> demektir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Doğayı ve Ağaçları Korumak:</strong> Peygamberimiz kuraklık zamanında hayvanlar için sığınak olan <mark>ağaçların kesilmesini yasaklamıştır</mark>. Ordusunu yaşlılara, ibadethanelere ve ağaçlara zarar vermemeleri konusunda uyarmıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>Genel Yolların Hakları:</strong> Peygamberimiz genel kullanıma açık olan yolların bile bir hakkı olduğunu ifade etmiştir. Yol kenarında oturanların harama bakmamak ve <mark>gelip geçeni rahatsız etmemek</mark> sorumluluğu vardır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">5</div>\n                <div class=\"list-content\"><strong>Yolun Diğer Sorumlulukları:</strong> Yol kenarında oturanların <mark>selam verenin selamını almak</mark>, <mark>iyiliğe yönlendirip kötülükten alıkoymak</mark> gibi kamusal sorumlulukları bulunmaktadır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">6</div>\n                <div class=\"list-content\"><strong>Çevre Bilinci:</strong> <mark>Çevreyi kirletmemek</mark> ve doğadaki tüm canlıların <mark>yaşam hakkına saygı duymak</mark> İslam&#39;ın çevre etiğinin temelini oluşturur.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-green\">\n        <div class=\"box-title\">📌 5. Kul Hakkından Arınma ve Helalleşme Yolları</div>\n        <p class=\"sec-sub\">Haksızlıklardan kurtulma, tövbe etme ve helalleşme bilinci.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">1</div>\n                <div class=\"list-content\"><strong>Peygamberimizin Titizliği:</strong> Allah katında azaptan kurtulmak için <mark>kul haklarından arınmış</mark> olmak gerekir. Peygamber Efendimizin Allah&#39;ın huzuruna <mark>hiç kimseye haksızlık yapmadan</mark> çıkmayı umuyorum ifadesi onun bu konudaki titizliğini gösterir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">2</div>\n                <div class=\"list-content\"><strong>Vefat Hastalığındaki Çağrı:</strong> Peygamberimiz vefatına sebep olan hastalığı sırasında mescide çıkıp ashabına nasihat etmiş ve <mark>kimin bende bir hakkı varsa</mark> altın ve gümüşün işe yaramadığı günde istemeden şimdi istesin buyurmuştur.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">3</div>\n                <div class=\"list-content\"><strong>Tövbe ve Helalleşme Şartı:</strong> Müslüman <mark>sadece tövbe ederek kul hakkından</mark> kurtulamaz. Yüce Allah&#39;a tövbe etmenin yanında <mark>hakkına girdiği kişiden de helallik</mark> almalıdır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">4</div>\n                <div class=\"list-content\"><strong>Helalleşme ve Affetmek:</strong> Kul hakkına giren Müslümana düşen <mark>tövbe edip hak sahibiyle helalleşmek</mark>tir. Hakkına girilen Müslümana yakışan da kardeşini affederek büyüklük göstermesidir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">5</div>\n                <div class=\"list-content\"><strong>İstemeden Yapılan Hatalar:</strong> İstemeden de olsa herhangi birinin hakkına girdiğimizde yapmamız gereken <mark>pişmanlığımızı dile getirerek</mark> <mark>Rabbimize tövbe etmek</mark> ve insanlarla helalleşmektir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">6</div>\n                <div class=\"list-content\"><strong>Kul Hakkı İhlali Örnekleri:</strong> <mark>Hile yapmak</mark>, alay etmek, küçümsemek, lakap takmak, hakaret etmek, yere tükürmek, yalan söylemek, <mark>hırsızlık yapmak</mark>, çevreyi kirletmek ve <mark>dedikodu yapmak</mark> kul hakkına girer.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 Kul Hakkına Önem Verilen ve Verilmeyen Toplumların Karşılaştırılması</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>Toplumsal Durum</th><th>Kul Hakkına Önem Verilmeyen Toplum</th><th>Kul Hakkına Önem Verilen Toplum</th></tr></thead>\n              <tbody><tr><td>İnsan Psikolojisi</td><td>İnsanlar kendilerini değersiz hisseder ve korku yaygındır.</td><td>İnsanlar kendilerini değerli hisseder, mutlu ve huzurlu olur.</td></tr><tr><td>Güvenlik Ortamı</td><td>Can ve mal güvenliği yoktur, tedirginlik hâkimdir.</td><td>Can ve mal güvenliği vardır, huzur ortamı hâkimdir.</td></tr><tr><td>Sosyal İlişkiler</td><td>Sevgi, saygı ve güven ortadan kalkar, çatışma çıkar.</td><td>Sevgi, saygı ve dayanışma ortaya çıkar, birlik sağlanır.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>Tövbe Tek Başına Yetmez:</strong> Kul hakkı günahından kurtulmak için sadece Allah&#39;tan af dilemek yetmez; mutlaka hak sahibi kişiden de helallik alınmalıdır.</div><div class=\"trap-card\"><strong>Sadece İnsan Değil:</strong> Kul hakkı denince sadece insan ilişkileri akla gelmemelidir; hayvanlar, doğa ve kamusal yollar da bu kapsamdadır.</div><div class=\"trap-card\"><strong>Asıl Müflis Gerçeği:</strong> Ahirette iflas eden kişi malı mülkü olmayan değil, ibadetleri olup kul hakkı yedikleri için sevapları alınan kimsedir.</div><div class=\"trap-card\"><strong>Sosyal Kuralların İhlali:</strong> Toplumsal düzeni korumak için konulan kuralları çiğnemek hem kul hakkı hem de Allah hakkı ihlalidir.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“İnsanların, hayvanların ve bütün varlıkların haklarına riayet etmek, Rabbimizin rızasını kazanmanın temel yoludur.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"topic\",\"header\":{\"grade\":\"7. Sınıf\",\"courseTitle\":\"Temel Dini Bilgiler 2\",\"unitTitle\":\"4.ÜNİTE İSLAM VE GÜNLÜK HAYAT\",\"title\":\"4. Kul Hakkını Gözetmek\",\"subtitle\":\"İslam'da Kul Hakkı, Toplumsal Düzen ve Haklara Riayet Bilinci\",\"mottoOrQuote\":{\"label\":\"Hadis-i Şerif\",\"text\":\"Asıl müflis, kıyamet gününde kıldığı namaz, tuttuğu oruç ve verdiği zekâtla gelir. Ancak dünyada iken şuna sövmüş, buna iftira atmış, ötekinin malını yemiş, berikinin kanını dökmüş, bir başkasını da dövmüştür.\",\"source\":\"Müslim, Birr, 59.\"}},\"concepts\":[{\"term\":\"Hak\",\"definition\":\"Hak kelimesi gerçekte bir varlığı bulunan şey anlamına gelir. Terim olarak ise dinin ve hukuk düzeninin şahıslara tanıdığı yetki ve menfaatleri ifade eder.\",\"highlightKeyword\":\"hukuk düzeninin şahıslara tanıdığı yetki\",\"color\":\"amber\"},{\"term\":\"Kul Hakkı\",\"definition\":\"İnsanın diğer insanlarla olan hukukunu, birbirlerinin malına, canına ve onuruna zarar vermeme yükümlülüğünü ifade eden temel ahlaki ilkedir.\",\"highlightKeyword\":\"diğer insanlarla olan hukukunu\",\"color\":\"emerald\"},{\"term\":\"Allah Hakkı\",\"definition\":\"Allah’ın insan üzerindeki haklarını ve kulların O'na karşı yerine getirmesi gereken ibadet yükümlülüklerini kapsayan ilahi emirlerdir.\",\"highlightKeyword\":\"Allah’ın insan üzerindeki haklarını\",\"color\":\"sky\"},{\"term\":\"Adalet\",\"definition\":\"Her şeyi yerli yerine koymayı, hak sahibine hakkını vermeyi, dengeli bir tavra sahip olmayı ve hayatın her alanında ölçülü davranmayı ifade eder.\",\"highlightKeyword\":\"her şeyi yerli yerine koymayı\",\"color\":\"rose\"},{\"term\":\"Müflis\",\"definition\":\"Dünyada işlediği haksızlıklar ve kul hakları yüzünden kıyamet gününde kıldığı namaz ve ibadetlerin sevapları tükenen ve mağdurların günahları yüklenen kimsedir.\",\"highlightKeyword\":\"kıyamet gününde kıldığı namaz\",\"color\":\"violet\"},{\"term\":\"Helalleşme\",\"definition\":\"İşlenen bir haksızlık sonrasında hakkına girdiği kişiden de helallik alarak af dilemek, rızasını sağlamak ve aradaki borcu ortadan kaldırmak demektir.\",\"highlightKeyword\":\"hakkına girdiği kişiden de helallik\",\"color\":\"orange\"},{\"term\":\"Emanet\",\"definition\":\"Yüce Allah tarafından insana verilmiş olan, hayvanlar ve doğa dahil bütün varlıkların gözetilmesi gereken sorumluluk alanıdır.\",\"highlightKeyword\":\"Allah tarafından insana verilmiş\",\"color\":\"amber\"},{\"term\":\"Tövbe\",\"definition\":\"İşlenen günahlardan pişmanlığımızı dile getirerek Allah'tan bağışlanma dilemek ve kul haklarında ayrıca hak sahibinden özür dileyerek helallik almaktır.\",\"highlightKeyword\":\"pişmanlığımızı dile getirerek\",\"color\":\"emerald\"},{\"term\":\"Toplumsal Düzen\",\"definition\":\"Toplumu korumak ve sosyal düzeni sağlamak için koyulan kuralların ihlal edilmesi kul hakkı olduğu gibi aynı zamanda Allah hakkıdır.\",\"highlightKeyword\":\"sosyal düzeni sağlamak için\",\"color\":\"sky\"},{\"term\":\"İyilik\",\"definition\":\"Başkalarına yardım etmek, haklara riayet etmek ve salih ameller işleyerek Allah katında mükâfat kazanmak için gayret etmektir.\",\"highlightKeyword\":\"Allah katında mükâfat kazanmak\",\"color\":\"rose\"}],\"sections\":[{\"title\":\"1. İslam'da Hak Kavramı ve Çeşitleri\",\"subtitle\":\"Hak kavramının tanımı ve İslam düşüncesindeki temel sınıflandırılması.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"Hak Kelimesinin Anlamı\",\"text\":\"Hak kelimesi gerçekte bir varlığı bulunan şey anlamına gelir. Terim olarak ise dinin ve hukuk düzeninin şahıslara tanıdığı yetki ve menfaatleri ifade eder.\",\"highlightWords\":[\"hukuk düzeninin\",\"yetki ve menfaatleri\"]},{\"label\":\"Kur'an ve Hadislerde Haklar\",\"text\":\"Kur’an-ı Kerim’de ve hadislerde insanların ve toplumların hak ve sorumlulukları çeşitli yönleriyle ele alınmıştır. Bazı hadislerde Allah'ın kulları üzerindeki hakkından söz edilir.\",\"highlightWords\":[\"hak ve sorumlulukları\",\"Allah’ın kulları üzerindeki hakkından\"]},{\"label\":\"Hakların İkiye Ayrılması\",\"text\":\"İslam düşüncesinde haklar Allah’ın hakları ve kulların hakları şeklinde ikiye ayrılır. İlk kategori Allah’ın insan üzerindeki haklarını, ikincisi ise insanların birbirleriyle olan hukukunu ifade eder.\",\"highlightWords\":[\"Allah’ın hakları\",\"kulların hakları\"]},{\"label\":\"Muâz Bin Cebel Örneği\",\"text\":\"Hz. Peygamber, Muâz bin Cebel ile yaptığı yolculukta kul ile Allah arasındaki hak ilişkisini anlatmıştır. Allah'ın kulları üzerindeki hakkı ortak koşmamak ve ibadet etmektir.\",\"highlightWords\":[\"Muâz bin Cebel\"]},{\"label\":\"Kulların Allah Üzerindeki Hakkı\",\"text\":\"Hz. Peygamber, kulların Allah'a ortak koşmadıkları ve ibadet ettikleri takdirde O'nun üzerindeki haklarının azap görmemek ve cennete girmek olduğunu müjdelemiştir.\"},{\"label\":\"Toplumsal Kurallar ve Haklar\",\"text\":\"Toplumu korumak ve sosyal düzeni sağlamak için konulan kuralların ihlal edilmesi kul hakkı olduğu gibi aynı zamanda Allah hakkıdır. Bu nedenle kurallara uymak büyük önem taşır.\",\"highlightWords\":[\"sosyal düzeni sağlamak\",\"kul hakkı\"]}]},{\"title\":\"2. Kul Hakkının Önemi ve Müflis Kavramı\",\"subtitle\":\"Haksızlıkların ahiretteki sonuçları ve asıl müflisin kim olduğu.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"Müflis Kimdir?\",\"text\":\"Peygamber Efendimiz ashabına müflis kimdir diye sormuş ve ashabın malı mülkü olmayan cevabına karşılık asıl müflis olan kimsenin durumunu açıklamıştır. Asıl müflis ahirete ibadetleriyle gelip kul hakkı yiyen kimsedir.\",\"highlightWords\":[\"Müflis kimdir\",\"Asıl müflis\"]},{\"label\":\"İyiliklerin Transferi\",\"text\":\"Dünyada iken insanlara söven, iftira atan, mal yiyen ve haksızlık eden kişinin sevapları hak sahiplerine verilir. Şayet hesabı görülmeden iyilikleri biterse mağdurun günahları bunun üzerine yüklenir.\",\"highlightWords\":[\"sevapları\",\"günahları\"]},{\"label\":\"Cehenneme Atılma Tehlikesi\",\"text\":\"Üzerine başkalarının günahları yüklenen hak yiyici kimse cehenneme atılır. Bu durum kul hakkının ne kadar tehlikeli ve ağır bir vebal olduğunu açıkça ortaya koymaktadır.\",\"highlightWords\":[\"cehenneme atılır\",\"vebal\"]},{\"label\":\"Müslümanın Müslüman Üzerindeki Hakları\",\"text\":\"Müslümanın müslüman üzerindeki hakkı beştir: selamı almak, hastayı ziyaret etmek, cenazeye katılmak, davete icabet etmek ve aksırana dua etmek. Bu ibadetler toplumsal bağı güçlendirir.\",\"highlightWords\":[\"selamı almak\",\"hastayı ziyaret etmek\"]},{\"label\":\"Adalet İlkesi\",\"text\":\"İslam'ın ana gayesi insanın Allah, diğer insanlar ve bütün varlıklar ile ilişkisini adalet üzere düzenlemektir. Kur'an'daki adalet emri her şeyi yerli yerine koymayı ifade eder.\",\"highlightWords\":[\"adalet üzere düzenlemektir\",\"her şeyi yerli yerine koymayı\"]},{\"label\":\"Ölçü ve Tartıda Adalet\",\"text\":\"Yüce Rabbimiz ticaret alanında ölçüyü tam yapmayı ve doğru terazi ile tartmayı emretmiştir. Bu temel esaslar sadece ticaretle kalmayıp bütün toplumsal hayatı düzenler.\",\"highlightWords\":[\"ölçüyü tam yapmayı\",\"doğru terazi\"]}]},{\"title\":\"3. Kul Hakkına Önem Verilen ve Verilmeyen Toplumlar\",\"subtitle\":\"Hak bilincinin toplumsal hayata yansımaları.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Hakkın Gözetilmediği Toplum\",\"text\":\"Kul hakkına önem verilmeyen bir toplumda insanlar kendilerini değersiz hisseder. Korku ve endişe yaygındır, can ve mal güvenliği yoktur.\",\"highlightWords\":[\"değersiz hisseder\",\"Korku ve endişe yaygındır\"]},{\"label\":\"Güven ve Huzurun Kaybı\",\"text\":\"Hakkın gözetilmediği ortamlarda sevgi, saygı ve güven ortadan kalkar, birlik ve beraberlik sağlanamaz. Ayrılıklar, çatışma ve kargaşa ortaya çıkar.\",\"highlightWords\":[\"sevgi, saygı ve güven\",\"çatışma ve kargaşa\"]},{\"label\":\"Hakkın Gözetildiği Toplum\",\"text\":\"Kul hakkına önem verilen bir toplumda insanlar kendilerini değerli hisseder. Can ve mal güvenliği vardır, insanlar mutlu ve huzurlu olur.\",\"highlightWords\":[\"değerli hisseder\",\"Can ve mal güvenliği vardır\"]},{\"label\":\"Dayanışma ve Huzur\",\"text\":\"Hak bilincinin hâkim olduğu toplumlarda birlik ve beraberlik sağlanır. Zorluklara ve haksızlıklara karşı birlikte mücadele edilir, sevgi ve saygı gelişir.\",\"highlightWords\":[\"birlik ve beraberlik sağlanır\"]},{\"label\":\"Kendini Kontrol Etmek\",\"text\":\"İnsanın kendi üzerinde başkalarına ait hakların bulunduğunu kabul etmesi, onun daha adil davranmasını ve kendini kontrol etmesini sağlar.\",\"highlightWords\":[\"adil davranmasını\",\"kendini kontrol etmesini\"]},{\"label\":\"Toplumsal Sorumluluk\",\"text\":\"Bireylerin haklara saygı göstermesi toplumsal barışın temelini oluşturur ve herkesin güven içinde yaşamasını temin eder.\",\"highlightWords\":[\"toplumsal barışın\",\"güven içinde yaşamasını\"]}]},{\"title\":\"4. Canlılar, Doğa ve Yolların Hakları\",\"subtitle\":\"Hayvanlar, ağaçlar, çevre ve kamusal alanlara karşı sorumluluklar.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"Hayvan Hakları ve Emanet\",\"text\":\"Kul hakkı denince sadece insanlar akla gelmemelidir. İnsanın emrine verilen ve faydası için yaratılan hayvanların da bizim üzerimizde hakları vardır.\",\"highlightWords\":[\"hayvanların da bizim üzerimizde hakları\"]},{\"label\":\"Hayvanlara Eziyet Etmemek\",\"text\":\"Müslüman hayvanları Allah tarafından verilmiş bir emanet olarak görmelidir. Bir hayvana eziyet etmek sonuç itibarıyla Allah’ın hakkını çiğnemek demektir.\",\"highlightWords\":[\"Allah’ın hakkını çiğnemek\"]},{\"label\":\"Doğayı ve Ağaçları Korumak\",\"text\":\"Peygamberimiz kuraklık zamanında hayvanlar için sığınak olan ağaçların kesilmesini yasaklamıştır. Ordusunu yaşlılara, ibadethanelere ve ağaçlara zarar vermemeleri konusunda uyarmıştır.\",\"highlightWords\":[\"ağaçların kesilmesini yasaklamıştır\"]},{\"label\":\"Genel Yolların Hakları\",\"text\":\"Peygamberimiz genel kullanıma açık olan yolların bile bir hakkı olduğunu ifade etmiştir. Yol kenarında oturanların harama bakmamak ve gelip geçeni rahatsız etmemek sorumluluğu vardır.\",\"highlightWords\":[\"gelip geçeni rahatsız etmemek\"]},{\"label\":\"Yolun Diğer Sorumlulukları\",\"text\":\"Yol kenarında oturanların selam verenin selamını almak, iyiliğe yönlendirip kötülükten alıkoymak gibi kamusal sorumlulukları bulunmaktadır.\",\"highlightWords\":[\"selam verenin selamını almak\",\"iyiliğe yönlendirip kötülükten alıkoymak\"]},{\"label\":\"Çevre Bilinci\",\"text\":\"Çevreyi kirletmemek ve doğadaki tüm canlıların yaşam hakkına saygı duymak İslam'ın çevre etiğinin temelini oluşturur.\",\"highlightWords\":[\"çevreyi kirletmemek\",\"yaşam hakkına saygı duymak\"]}]},{\"title\":\"5. Kul Hakkından Arınma ve Helalleşme Yolları\",\"subtitle\":\"Haksızlıklardan kurtulma, tövbe etme ve helalleşme bilinci.\",\"themeColor\":\"emerald\",\"items\":[{\"label\":\"Peygamberimizin Titizliği\",\"text\":\"Allah katında azaptan kurtulmak için kul haklarından arınmış olmak gerekir. Peygamber Efendimizin Allah'ın huzuruna hiç kimseye haksızlık yapmadan çıkmayı umuyorum ifadesi onun bu konudaki titizliğini gösterir.\",\"highlightWords\":[\"kul haklarından arınmış\",\"hiç kimseye haksızlık yapmadan\"]},{\"label\":\"Vefat Hastalığındaki Çağrı\",\"text\":\"Peygamberimiz vefatına sebep olan hastalığı sırasında mescide çıkıp ashabına nasihat etmiş ve kimin bende bir hakkı varsa altın ve gümüşün işe yaramadığı günde istemeden şimdi istesin buyurmuştur.\",\"highlightWords\":[\"kimin bende bir hakkı varsa\"]},{\"label\":\"Tövbe ve Helalleşme Şartı\",\"text\":\"Müslüman sadece tövbe ederek kul hakkından kurtulamaz. Yüce Allah'a tövbe etmenin yanında hakkına girdiği kişiden de helallik almalıdır.\",\"highlightWords\":[\"sadece tövbe ederek kul hakkından\",\"hakkına girdiği kişiden de helallik\"]},{\"label\":\"Helalleşme ve Affetmek\",\"text\":\"Kul hakkına giren Müslümana düşen tövbe edip hak sahibiyle helalleşmektir. Hakkına girilen Müslümana yakışan da kardeşini affederek büyüklük göstermesidir.\",\"highlightWords\":[\"tövbe edip hak sahibiyle helalleşmek\"]},{\"label\":\"İstemeden Yapılan Hatalar\",\"text\":\"İstemeden de olsa herhangi birinin hakkına girdiğimizde yapmamız gereken pişmanlığımızı dile getirerek Rabbimize tövbe etmek ve insanlarla helalleşmektir.\",\"highlightWords\":[\"pişmanlığımızı dile getirerek\",\"Rabbimize tövbe etmek\"]},{\"label\":\"Kul Hakkı İhlali Örnekleri\",\"text\":\"Hile yapmak, alay etmek, küçümsemek, lakap takmak, hakaret etmek, yere tükürmek, yalan söylemek, hırsızlık yapmak, çevreyi kirletmek ve dedikodu yapmak kul hakkına girer.\",\"highlightWords\":[\"Hile yapmak\",\"hırsızlık yapmak\",\"dedikodu yapmak\"]}]}],\"comparisonTable\":{\"title\":\"Kul Hakkına Önem Verilen ve Verilmeyen Toplumların Karşılaştırılması\",\"headers\":[\"Toplumsal Durum\",\"Kul Hakkına Önem Verilmeyen Toplum\",\"Kul Hakkına Önem Verilen Toplum\"],\"rows\":[[\"İnsan Psikolojisi\",\"İnsanlar kendilerini değersiz hisseder ve korku yaygındır.\",\"İnsanlar kendilerini değerli hisseder, mutlu ve huzurlu olur.\"],[\"Güvenlik Ortamı\",\"Can ve mal güvenliği yoktur, tedirginlik hâkimdir.\",\"Can ve mal güvenliği vardır, huzur ortamı hâkimdir.\"],[\"Sosyal İlişkiler\",\"Sevgi, saygı ve güven ortadan kalkar, çatışma çıkar.\",\"Sevgi, saygı ve dayanışma ortaya çıkar, birlik sağlanır.\"]]},\"criticalPoints\":[{\"title\":\"Tövbe Tek Başına Yetmez\",\"description\":\"Kul hakkı günahından kurtulmak için sadece Allah'tan af dilemek yetmez; mutlaka hak sahibi kişiden de helallik alınmalıdır.\"},{\"title\":\"Sadece İnsan Değil\",\"description\":\"Kul hakkı denince sadece insan ilişkileri akla gelmemelidir; hayvanlar, doğa ve kamusal yollar da bu kapsamdadır.\"},{\"title\":\"Asıl Müflis Gerçeği\",\"description\":\"Ahirette iflas eden kişi malı mülkü olmayan değil, ibadetleri olup kul hakkı yedikleri için sevapları alınan kimsedir.\"},{\"title\":\"Sosyal Kuralların İhlali\",\"description\":\"Toplumsal düzeni korumak için konulan kuralları çiğnemek hem kul hakkı hem de Allah hakkı ihlalidir.\"}],\"notebookNotes\":[{\"groupTitle\":\"Hak Kavramı ve Çeşitleri\",\"points\":[\"Hak, dinin ve hukuk düzeninin şahıslara tanıdığı yetki ve menfaatleri ifade eder.\",\"İslam'da haklar Allah'ın hakları ve kulların hakları olmak üzere ikiye ayrılır.\",\"Toplumsal düzeni korumak için konulan kuralların ihlali kul hakkı ve Allah hakkıdır.\"]},{\"groupTitle\":\"Ahiret ve Müflis Bilinci\",\"points\":[\"Asıl müflis, dünyada kul hakkı yediği için ahirette sevapları alınıp mağdurlara verilen kimsedir.\",\"Kul hakkından kurtulmak için hem Allah'a tövbe edilmeli hem de hak sahibinden helallik alınmalıdır.\",\"Hakkına girilen kişinin kardeşini affetmesi güzel bir erdemdir.\"]},{\"groupTitle\":\"Canlılar ve Doğa Hakları\",\"points\":[\"Hayvanlar Allah'ın insana emanetidir ve bizim üzerimizde hakları vardır.\",\"Ağaçları kesmek, doğaya ve çevreye zarar vermek kul hakkına girer.\",\"Genel yolların bile hakkı vardır; gelip geçeni rahatsız etmemek gerekir.\"]}],\"footerQuote\":\"İnsanların, hayvanların ve bütün varlıkların haklarına riayet etmek, Rabbimizin rızasını kazanmanın temel yoludur.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T19:16:20.513Z"
+}

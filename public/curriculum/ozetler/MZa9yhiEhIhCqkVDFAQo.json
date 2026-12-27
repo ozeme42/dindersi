@@ -1,0 +1,349 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "topic",
+    "header": {
+      "grade": "7. Sınıf",
+      "courseTitle": "Temel Dini Bilgiler 2",
+      "unitTitle": "3.ÜNİTE İSLAM'IN DİREĞİ NAMAZ",
+      "title": "4. Allah'ın Evleri: Mescitler",
+      "subtitle": "Mescit ve camilerin işlevleri, bölümleri ile İslam dünyasındaki kutsal mabetlerin tarihsel ve dini önemi.",
+      "mottoOrQuote": {
+        "label": "Ayet Meali",
+        "text": "Şüphesiz mescitler, Allah'ındır. O hâlde, Allah ile birlikte hiç kimseye kulluk etmeyin.",
+        "source": "Cin suresi, 18. ayet."
+      }
+    },
+    "concepts": [
+      {
+        "term": "Mescit",
+        "definition": "Sözlükte secde edilen yer anlamına gelen mescit, içerisinde ibadet edilen ve Müslümanların bir araya geldiği mukaddes mekânlardır.",
+        "highlightKeyword": "secde edilen yer",
+        "color": "amber"
+      },
+      {
+        "term": "Cami",
+        "definition": "Toplayan ve bir araya getiren demektir. Toplumumuzda genellikle büyük ibadet mekânları için bu isim kullanılmaktadır.",
+        "highlightKeyword": "toplayan ve bir araya getiren",
+        "color": "emerald"
+      },
+      {
+        "term": "Minare",
+        "definition": "Müezzinin ezan okuduğu ve sela verdiği yüksek ve ince yapılı mimari unsurdur.",
+        "highlightKeyword": "yüksek ve ince yapıya",
+        "color": "sky"
+      },
+      {
+        "term": "Şerefe",
+        "definition": "Minarenin etrafını çevreleyen, müezzinin ezan okumak için çıktığı balkon benzeri bölümdür.",
+        "highlightKeyword": "balkon gibi bölüme",
+        "color": "rose"
+      },
+      {
+        "term": "Kubbe",
+        "definition": "Mescitlerin ve camilerin üzerini örten yarım küre biçimindeki mimari örtü sistemidir.",
+        "highlightKeyword": "Yarım küre biçiminde",
+        "color": "violet"
+      },
+      {
+        "term": "Şadırvan",
+        "definition": "Cami avlularında bulunan ve cemaatin ibadet öncesinde abdest almasını sağlayan su yapısıdır.",
+        "highlightKeyword": "abdest alma yeridir",
+        "color": "orange"
+      },
+      {
+        "term": "Mihrap",
+        "definition": "Kâbe yönünü gösteren ve imamın cemaate namaz kıldırırken durduğu duvar nişidir.",
+        "highlightKeyword": "Kâbe yönünü",
+        "color": "amber"
+      },
+      {
+        "term": "Minber",
+        "definition": "Cuma ve bayram namazlarında hutbe okumak için çıkılan merdivenli ve yüksekçe yerdir.",
+        "highlightKeyword": "merdivenli, yüksekçe yerdir",
+        "color": "emerald"
+      },
+      {
+        "term": "Vaaz Kürsüsü",
+        "definition": "Camide vaaz verip cemaati dini konularda aydınlatan kişinin oturduğu yüksekçe yerdir.",
+        "highlightKeyword": "yüksekçe yerdir",
+        "color": "sky"
+      },
+      {
+        "term": "Mescid-i Haram",
+        "definition": "Tam ortasında Kâbe'nin yer aldığı, saygı gösterilmesi gereken geniş ve kutsal alandır.",
+        "highlightKeyword": "Kâbe'nin yer aldığı",
+        "color": "rose"
+      },
+      {
+        "term": "Mescid-i Nebi",
+        "definition": "Hz. Muhammed'in hicretten sonra ashabıyla birlikte inşa ettiği ve yapımında bizzat çalıştığı peygamber mescididir.",
+        "highlightKeyword": "Peygamber Mescidi",
+        "color": "violet"
+      },
+      {
+        "term": "Mescid-i Aksâ",
+        "definition": "Kudüs'te bulunan, Müslümanların ilk kıblesi olan ve uzak mescit anlamına gelen kutsal mabettir.",
+        "highlightKeyword": "uzak mescit",
+        "color": "orange"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Mescit ve Camilerin Toplumsal Hayattaki Yeri",
+        "subtitle": "Mescitlerin tanımı, isim kökenleri ve sosyal hayata kattığı değerler.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "Mescit ve Cami Kelimeleri",
+            "text": "Sözlükte secde edilen yer anlamına gelen mescit, Müslümanların ibadet mekânıdır. Toplumumuzda küçük ibadet yerlerine mescit, büyük mekânlara ise cami adı verilmektedir.",
+            "highlightWords": [
+              "secde edilen yer",
+              "ibadet mekânıdır"
+            ]
+          },
+          {
+            "label": "Yalnızca Allah'a İbadet",
+            "text": "Mescitler, yüce Allah'a ibadet edilen ve yalnızca O'nun adının anıldığı mukaddes mekânlardır. Kur'an-ı Kerim'de mescitlerde sadece Allah'a kulluk edilmesi gerektiği açıkça vurgulanmaktadır.",
+            "highlightWords": [
+              "Allah'a ibadet"
+            ]
+          },
+          {
+            "label": "Toplumsal Hayatın Merkezi",
+            "text": "Hz. Peygamber döneminden günümüze kadar mescitler toplumsal hayatın merkezinde yer almıştır. Buralarda toplumun her kesiminden insan bir araya gelerek sevinç ve üzüntülerini paylaşmaktadır.",
+            "highlightWords": [
+              "toplumsal hayatın merkezinde",
+              "sevinç ve üzüntülerini"
+            ]
+          },
+          {
+            "label": "İbadet ve Eğitim Yuvası",
+            "text": "Kur'an-ı Kerim ve dini ilimler tarih boyunca mescitlerde öğrenilmiş ve öğretilmiştir. Bu yönüyle mescitler hem ibadet yeri hem de önemli birer eğitim merkezi olarak faaliyet göstermiştir.",
+            "highlightWords": [
+              "merkezi olarak faaliyet"
+            ]
+          },
+          {
+            "label": "Sosyal Çözüm Mekânı",
+            "text": "Cami ve mescitler toplumsal sorunların konuşulup çözüldüğü buluşma noktalarıdır. Birlik ve beraberliği pekiştiren bu mekânlar huzur ve güven ortamının gelişmesine katkı sağlar.",
+            "highlightWords": [
+              "huzur ve güven"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Mescit ve Cami Mimarisi",
+        "subtitle": "Mescitlerin iç ve dış bölümleri ile temel mimari unsurları.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "Dış Bölümler ve Unsurlar",
+            "text": "Mescit mimarisinde işlevlerine göre dışarıda yer alan bazı önemli bölümler bulunmaktadır. Şadırvan, kubbe ve minare gibi yapılar camilerin dış görünümünü tamamlayan unsurlardır.",
+            "highlightWords": [
+              "Şadırvan, kubbe ve minare"
+            ]
+          },
+          {
+            "label": "Minare ve Şerefe",
+            "text": "Müezzinin ezan okuduğu ve sela verdiği yüksek ve ince yapıya minare adı verilir. Minarenin etrafını çevreleyen balkona benzer bölüme ise şerefe denilmektedir.",
+            "highlightWords": [
+              "Müezzinin ezan okuduğu"
+            ]
+          },
+          {
+            "label": "Kubbe ve Şadırvan",
+            "text": "Yarım küre biçiminde olan ve binanın üzerini örten mimari yapıya kubbe denir. Şadırvan ise cami avlularında bulunan ve abdest alma ihtiyacını karşılayan yapıdır.",
+            "highlightWords": [
+              "Yarım küre biçiminde"
+            ]
+          },
+          {
+            "label": "İç Bölümler ve Mihrap",
+            "text": "Mescitlerin içinde yer alan mihrap, Kâbe yönünü gösteren ve imamın cemaate namaz kıldırırken durduğu yerdir. Bu bölüm kıblenin tayin edilmesinde temel işlev görür.",
+            "highlightWords": [
+              "Kâbe yönünü",
+              "imamın cemaate namaz"
+            ]
+          },
+          {
+            "label": "Minber ve Vaaz Kürsüsü",
+            "text": "Cuma ve bayram namazlarında hutbe okumak için çıkılan merdivenli yüksekçe yere minber denir. Vaaz kürsüsü ise cemaati dini konularda aydınlatan kişinin oturduğu yerdir.",
+            "highlightWords": [
+              "hutbe okumak için",
+              "dini konularda aydınlatan"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Cemaatle İbadetin Önemi ve Faydaları",
+        "subtitle": "Cemaatle namaz kılmanın toplumsal bağları güçlendiren yönleri.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Cemaatle Namazın Teşviki",
+            "text": "İslam dini cemaat hâlinde ibadete büyük bir önem vermektedir. Cuma ve bayram namazları camide cemaatle eda edilirken beş vakit namaz da cemaatle kılınabilmektedir.",
+            "highlightWords": [
+              "cemaat hâlinde ibadete",
+              "Beş vakit namaz"
+            ]
+          },
+          {
+            "label": "Hadisi Şerif Vurgusu",
+            "text": "Hz. Peygamber cemaatle kılınan namazın yalnız kılınandan daha faziletli olduğunu belirtmiştir. Bu durum Müslümanların camide bir araya gelerek ibadet etmelerini teşvik etmektedir.",
+            "highlightWords": [
+              "Cemaatle kılınan namaz"
+            ]
+          },
+          {
+            "label": "Zaman Bilinci ve Düzen",
+            "text": "Ezan vakitlerine göre gündelik hayatını düzenleyen bir Müslüman zamanını daha verimli kullanır. Bu alışkanlık bireye disiplin ve düzenli yaşam bilinci kazandırır.",
+            "highlightWords": [
+              "gündelik hayatını",
+              "zamanını daha verimli"
+            ]
+          },
+          {
+            "label": "Ahlaki Değerlerin Gelişimi",
+            "text": "Cemaatle kılınan namazlar sayesinde bireylerde kardeşlik, sorumluluk ve empati duyguları gelişir. Ortak ibadet ortamı insanları birbirine yakınlaştıran erdemler kazandırır."
+          },
+          {
+            "label": "Toplumsal Dayanışma",
+            "text": "Namaz vakitlerinde buluşan Müslümanlar tanışıp kaynaşarak sevgi ve dayanışma ruhunu kuvvetlendirir. Herkes birbirinin durumundan haberdar olarak toplumda huzur ve güven ortamı oluşturur.",
+            "highlightWords": [
+              "sevgi ve dayanışma",
+              "huzur ve güven"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. İslam Dünyasındaki En Önemli Mescitler",
+        "subtitle": "Kâbe, Mescid-i Nebi ve Mescid-i Aksâ'nın dini ve tarihi önemi.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "İlk Mescit Kâbe",
+            "text": "Yeryüzünde inşa edilen ilk mescit, Hz. Âdem tarafından yapılan ve daha sonra Hz. İbrahim ile Hz. İsmail tarafından yenilenen Kâbe'dir. Kâbe Kur'an-ı Kerim'de Beytullah olarak anılmaktadır.",
+            "highlightWords": [
+              "Yeryüzünde inşa edilen ilk",
+              "Beytullah"
+            ]
+          },
+          {
+            "label": "Mescid-i Haram ve Kıble",
+            "text": "Tam ortasında Kâbe'nin yer aldığı geniş alan Mescid-i Haram adıyla bilinir. Bütün Müslümanların kıblesi olan bu kutsal mekân hac ve umre ibadetleri için ziyaret edilir.",
+            "highlightWords": [
+              "Mescid-i Haram"
+            ]
+          },
+          {
+            "label": "Mescid-i Nebi",
+            "text": "Mescid-i Nebi, Hz. Muhammed'in hicretten sonra inşa ettiği ve yapımında bizzat çalıştığı peygamber mescididir. Bu mescit hem ibadethane hem de devlet işlerinin yürütüldüğü merkez olmuştur.",
+            "highlightWords": [
+              "Mescid-i Nebi",
+              "Peygamber Mescidi"
+            ]
+          },
+          {
+            "label": "Suffe Eğitimi",
+            "text": "Mescid-i Nebi içerisinde sahabilerin ilim öğrendiği suffe adı verilen özel bir bölüm ayrılmıştır. Bu yönüyle mekân, İslam eğitim tarihinin en önemli merkezlerinden biridir.",
+            "highlightWords": [
+              "suffe",
+              "ilim öğrendiği"
+            ]
+          },
+          {
+            "label": "Mescid-i Aksâ",
+            "text": "Kudüs'te bulunan Mescid-i Aksâ, Müslümanların ilk kıblesidir ve uzak mescit anlamına gelir. İsrâ ve Miraç hadisesinin gerçekleştiği bu mabed pek çok peygambere ev sahipliği yapmıştır.",
+            "highlightWords": [
+              "Mescid-i Aksâ",
+              "ilk kıblesidir"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "İslam Dünyasındaki Üç Büyük Mescidin Karşılaştırması",
+      "headers": [
+        "Ölçüt",
+        "Mescid-i Haram",
+        "Mescid-i Nebi",
+        "Mescid-i Aksâ"
+      ],
+      "rows": [
+        [
+          "Konum ve Adı",
+          "Suudi Arabistan'ın Mekke şehrindedir.",
+          "Medine şehrinde yer alan peygamber mescididir.",
+          "Kudüs'te bulunan uzak mescittir."
+        ],
+        [
+          "Tarihçe ve Kurucu",
+          "Hz. Âdem tarafından ilk kez inşa edilmiştir.",
+          "Hz. Muhammed ve ashabı tarafından yapılmıştır.",
+          "Hz. Davud döneminde başlamış, Hz. Süleyman'da bitmiştir."
+        ],
+        [
+          "Öne Çıkan Özellik",
+          "İçerisinde Kâbe yer alır ve tüm Müslümanların kıblesidir.",
+          "İçerisinde ilim eğitimi için suffe bölümü barındırır.",
+          "Müslümanların ilk kıblesi olup İsrâ olayının merkezidir."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "Mescit ve Cami Ayrımı",
+        "description": "Toplumumuzda küçük ibadet mekânlarına mescit, büyük mekânlara ise cami denilmektedir; ancak ikisi de ibadet amacıyla kullanılan kutsal mabetlerdir."
+      },
+      {
+        "title": "Mihrap ve Minber Farkı",
+        "description": "Mihrap imamın cemaate namaz kıldırırken durduğu duvar nişidir, minber ise cuma ve bayramlarda hutbe okumak için çıkılan merdivenli yüksek yerdir."
+      },
+      {
+        "title": "İlk Kıble ve Son Kıble",
+        "description": "Müslümanların ilk kıblesi Kudüs'teki Mescid-i Aksâ iken, daha sonra kıble Mekke'deki Mescid-i Haram'da bulunan Kâbe olarak değiştirilmiştir."
+      },
+      {
+        "title": "Minare ve Şerefe İlişkisi",
+        "description": "Minare ezan okunan yüksek ince yapıdır, şerefe ise bu yapının üzerindeki balkon benzeri çıkıntılı kısımdır."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Mescitlerin Anlamı ve İşlevleri",
+        "points": [
+          "Mescit sözlükte secde edilen yer anlamına gelir ve ibadet ile ilim merkezidir.",
+          "Mescitler toplumun her kesiminden insanı bir araya getiren birlik mekânlarıdır.",
+          "Cami kelimesi insanları toplayan ve bir araya getiren manasını taşır."
+        ]
+      },
+      {
+        "groupTitle": "Mimaride Önemli Bölümler",
+        "points": [
+          "Şadırvan abdest alma yeri, kubbe ise caminin yarım küre şeklindeki örtüsüdür.",
+          "Minare ezan okunan yüksek yapı, şerefe ise minarenin balkonudur.",
+          "Mihrap kıbleyi gösterirken, minber hutbe okunan merdivenli yüksek yerdir."
+        ]
+      },
+      {
+        "groupTitle": "Kutsal Üç Mescit",
+        "points": [
+          "Mescid-i Haram içinde Kâbe'yi barındıran tüm Müslümanların kıblesidir.",
+          "Mescid-i Nebi hicretten sonra inşa edilen Peygamber Mescidi'dir.",
+          "Mescid-i Aksâ Kudüs'te yer alan ilk kıblemiz ve uzak mescittir."
+        ]
+      }
+    ],
+    "footerQuote": "Mescitler ve camiler, birlik ve beraberliğimizi pekiştiren, imanımızı tazeleyen mukaddes sığınaklarımızdır."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>4. Allah&#39;ın Evleri: Mescitler — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 7. Sınıf<br/>Temel Dini Bilgiler 2</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">4. Allah&#39;ın Evleri: Mescitler</div>\n        <div class=\"subtitle-banner\">✨ Mescit ve camilerin işlevleri, bölümleri ile İslam dünyasındaki kutsal mabetlerin tarihsel ve dini önemi.</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Ayet Meali:</strong> “Şüphesiz mescitler, Allah&#39;ındır. O hâlde, Allah ile birlikte hiç kimseye kulluk etmeyin.” <em>(Cin suresi, 18. ayet.)</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">12 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Mescit</span>\n                <div>Sözlükte <mark>secde edilen yer</mark> anlamına gelen mescit, içerisinde ibadet edilen ve Müslümanların bir araya geldiği mukaddes mekânlardır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Cami</span>\n                <div><mark>Toplayan ve bir araya getiren</mark> demektir. Toplumumuzda genellikle büyük ibadet mekânları için bu isim kullanılmaktadır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Minare</span>\n                <div>Müezzinin ezan okuduğu ve sela verdiği yüksek ve ince yapılı mimari unsurdur.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Şerefe</span>\n                <div>Minarenin etrafını çevreleyen, müezzinin ezan okumak için çıktığı balkon benzeri bölümdür.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Kubbe</span>\n                <div>Mescitlerin ve camilerin üzerini örten <mark>yarım küre biçiminde</mark>ki mimari örtü sistemidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Şadırvan</span>\n                <div>Cami avlularında bulunan ve cemaatin ibadet öncesinde abdest almasını sağlayan su yapısıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Mihrap</span>\n                <div><mark>Kâbe yönünü</mark> gösteren ve imamın cemaate namaz kıldırırken durduğu duvar nişidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Minber</span>\n                <div>Cuma ve bayram namazlarında hutbe okumak için çıkılan merdivenli ve yüksekçe yerdir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Vaaz Kürsüsü</span>\n                <div>Camide vaaz verip cemaati dini konularda aydınlatan kişinin oturduğu <mark>yüksekçe yerdir</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Mescid-i Haram</span>\n                <div>Tam ortasında <mark>Kâbe&#39;nin yer aldığı</mark>, saygı gösterilmesi gereken geniş ve kutsal alandır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Mescid-i Nebi</span>\n                <div>Hz. Muhammed&#39;in hicretten sonra ashabıyla birlikte inşa ettiği ve yapımında bizzat çalıştığı <mark>peygamber mescidi</mark>dir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Mescid-i Aksâ</span>\n                <div>Kudüs&#39;te bulunan, Müslümanların ilk kıblesi olan ve <mark>uzak mescit</mark> anlamına gelen kutsal mabettir.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. Mescit ve Camilerin Toplumsal Hayattaki Yeri</div>\n        <p class=\"sec-sub\">Mescitlerin tanımı, isim kökenleri ve sosyal hayata kattığı değerler.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>Mescit ve Cami Kelimeleri:</strong> Sözlükte <mark>secde edilen yer</mark> anlamına gelen mescit, Müslümanların <mark>ibadet mekânıdır</mark>. Toplumumuzda küçük ibadet yerlerine mescit, büyük mekânlara ise cami adı verilmektedir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>Yalnızca Allah&#39;a İbadet:</strong> Mescitler, yüce <mark>Allah&#39;a ibadet</mark> edilen ve yalnızca O&#39;nun adının anıldığı mukaddes mekânlardır. Kur&#39;an-ı Kerim&#39;de mescitlerde sadece Allah&#39;a kulluk edilmesi gerektiği açıkça vurgulanmaktadır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Toplumsal Hayatın Merkezi:</strong> Hz. Peygamber döneminden günümüze kadar mescitler <mark>toplumsal hayatın merkezinde</mark> yer almıştır. Buralarda toplumun her kesiminden insan bir araya gelerek <mark>sevinç ve üzüntülerini</mark> paylaşmaktadır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>İbadet ve Eğitim Yuvası:</strong> Kur&#39;an-ı Kerim ve dini ilimler tarih boyunca mescitlerde öğrenilmiş ve öğretilmiştir. Bu yönüyle mescitler hem ibadet yeri hem de önemli birer eğitim <mark>merkezi olarak faaliyet</mark> göstermiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">5</div>\n                <div class=\"list-content\"><strong>Sosyal Çözüm Mekânı:</strong> Cami ve mescitler toplumsal sorunların konuşulup çözüldüğü buluşma noktalarıdır. Birlik ve beraberliği pekiştiren bu mekânlar <mark>huzur ve güven</mark> ortamının gelişmesine katkı sağlar.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. Mescit ve Cami Mimarisi</div>\n        <p class=\"sec-sub\">Mescitlerin iç ve dış bölümleri ile temel mimari unsurları.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>Dış Bölümler ve Unsurlar:</strong> Mescit mimarisinde işlevlerine göre dışarıda yer alan bazı önemli bölümler bulunmaktadır. <mark>Şadırvan, kubbe ve minare</mark> gibi yapılar camilerin dış görünümünü tamamlayan unsurlardır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>Minare ve Şerefe:</strong> <mark>Müezzinin ezan okuduğu</mark> ve sela verdiği yüksek ve ince yapıya minare adı verilir. Minarenin etrafını çevreleyen balkona benzer bölüme ise şerefe denilmektedir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>Kubbe ve Şadırvan:</strong> <mark>Yarım küre biçiminde</mark> olan ve binanın üzerini örten mimari yapıya kubbe denir. Şadırvan ise cami avlularında bulunan ve abdest alma ihtiyacını karşılayan yapıdır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>İç Bölümler ve Mihrap:</strong> Mescitlerin içinde yer alan mihrap, <mark>Kâbe yönünü</mark> gösteren ve <mark>imamın cemaate namaz</mark> kıldırırken durduğu yerdir. Bu bölüm kıblenin tayin edilmesinde temel işlev görür.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">5</div>\n                <div class=\"list-content\"><strong>Minber ve Vaaz Kürsüsü:</strong> Cuma ve bayram namazlarında <mark>hutbe okumak için</mark> çıkılan merdivenli yüksekçe yere minber denir. Vaaz kürsüsü ise cemaati <mark>dini konularda aydınlatan</mark> kişinin oturduğu yerdir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. Cemaatle İbadetin Önemi ve Faydaları</div>\n        <p class=\"sec-sub\">Cemaatle namaz kılmanın toplumsal bağları güçlendiren yönleri.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>Cemaatle Namazın Teşviki:</strong> İslam dini <mark>cemaat hâlinde ibadete</mark> büyük bir önem vermektedir. Cuma ve bayram namazları camide cemaatle eda edilirken <mark>beş vakit namaz</mark> da cemaatle kılınabilmektedir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Hadisi Şerif Vurgusu:</strong> Hz. Peygamber <mark>cemaatle kılınan namaz</mark>ın yalnız kılınandan daha faziletli olduğunu belirtmiştir. Bu durum Müslümanların camide bir araya gelerek ibadet etmelerini teşvik etmektedir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>Zaman Bilinci ve Düzen:</strong> Ezan vakitlerine göre <mark>gündelik hayatını</mark> düzenleyen bir Müslüman <mark>zamanını daha verimli</mark> kullanır. Bu alışkanlık bireye disiplin ve düzenli yaşam bilinci kazandırır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>Ahlaki Değerlerin Gelişimi:</strong> Cemaatle kılınan namazlar sayesinde bireylerde kardeşlik, sorumluluk ve empati duyguları gelişir. Ortak ibadet ortamı insanları birbirine yakınlaştıran erdemler kazandırır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">5</div>\n                <div class=\"list-content\"><strong>Toplumsal Dayanışma:</strong> Namaz vakitlerinde buluşan Müslümanlar tanışıp kaynaşarak <mark>sevgi ve dayanışma</mark> ruhunu kuvvetlendirir. Herkes birbirinin durumundan haberdar olarak toplumda <mark>huzur ve güven</mark> ortamı oluşturur.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. İslam Dünyasındaki En Önemli Mescitler</div>\n        <p class=\"sec-sub\">Kâbe, Mescid-i Nebi ve Mescid-i Aksâ&#39;nın dini ve tarihi önemi.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>İlk Mescit Kâbe:</strong> <mark>Yeryüzünde inşa edilen ilk</mark> mescit, Hz. Âdem tarafından yapılan ve daha sonra Hz. İbrahim ile Hz. İsmail tarafından yenilenen Kâbe&#39;dir. Kâbe Kur&#39;an-ı Kerim&#39;de <mark>Beytullah</mark> olarak anılmaktadır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Mescid-i Haram ve Kıble:</strong> Tam ortasında Kâbe&#39;nin yer aldığı geniş alan <mark>Mescid-i Haram</mark> adıyla bilinir. Bütün Müslümanların kıblesi olan bu kutsal mekân hac ve umre ibadetleri için ziyaret edilir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Mescid-i Nebi:</strong> <mark>Mescid-i Nebi</mark>, Hz. Muhammed&#39;in hicretten sonra inşa ettiği ve yapımında bizzat çalıştığı <mark>peygamber mescidi</mark>dir. Bu mescit hem ibadethane hem de devlet işlerinin yürütüldüğü merkez olmuştur.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>Suffe Eğitimi:</strong> Mescid-i Nebi içerisinde sahabilerin <mark>ilim öğrendiği</mark> <mark>suffe</mark> adı verilen özel bir bölüm ayrılmıştır. Bu yönüyle mekân, İslam eğitim tarihinin en önemli merkezlerinden biridir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">5</div>\n                <div class=\"list-content\"><strong>Mescid-i Aksâ:</strong> Kudüs&#39;te bulunan <mark>Mescid-i Aksâ</mark>, Müslümanların <mark>ilk kıblesidir</mark> ve uzak mescit anlamına gelir. İsrâ ve Miraç hadisesinin gerçekleştiği bu mabed pek çok peygambere ev sahipliği yapmıştır.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 İslam Dünyasındaki Üç Büyük Mescidin Karşılaştırması</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>Ölçüt</th><th>Mescid-i Haram</th><th>Mescid-i Nebi</th><th>Mescid-i Aksâ</th></tr></thead>\n              <tbody><tr><td>Konum ve Adı</td><td>Suudi Arabistan&#39;ın Mekke şehrindedir.</td><td>Medine şehrinde yer alan peygamber mescididir.</td><td>Kudüs&#39;te bulunan uzak mescittir.</td></tr><tr><td>Tarihçe ve Kurucu</td><td>Hz. Âdem tarafından ilk kez inşa edilmiştir.</td><td>Hz. Muhammed ve ashabı tarafından yapılmıştır.</td><td>Hz. Davud döneminde başlamış, Hz. Süleyman&#39;da bitmiştir.</td></tr><tr><td>Öne Çıkan Özellik</td><td>İçerisinde Kâbe yer alır ve tüm Müslümanların kıblesidir.</td><td>İçerisinde ilim eğitimi için suffe bölümü barındırır.</td><td>Müslümanların ilk kıblesi olup İsrâ olayının merkezidir.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>Mescit ve Cami Ayrımı:</strong> Toplumumuzda küçük ibadet mekânlarına mescit, büyük mekânlara ise cami denilmektedir; ancak ikisi de ibadet amacıyla kullanılan kutsal mabetlerdir.</div><div class=\"trap-card\"><strong>Mihrap ve Minber Farkı:</strong> Mihrap imamın cemaate namaz kıldırırken durduğu duvar nişidir, minber ise cuma ve bayramlarda hutbe okumak için çıkılan merdivenli yüksek yerdir.</div><div class=\"trap-card\"><strong>İlk Kıble ve Son Kıble:</strong> Müslümanların ilk kıblesi Kudüs&#39;teki Mescid-i Aksâ iken, daha sonra kıble Mekke&#39;deki Mescid-i Haram&#39;da bulunan Kâbe olarak değiştirilmiştir.</div><div class=\"trap-card\"><strong>Minare ve Şerefe İlişkisi:</strong> Minare ezan okunan yüksek ince yapıdır, şerefe ise bu yapının üzerindeki balkon benzeri çıkıntılı kısımdır.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“Mescitler ve camiler, birlik ve beraberliğimizi pekiştiren, imanımızı tazeleyen mukaddes sığınaklarımızdır.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"topic\",\"header\":{\"grade\":\"7. Sınıf\",\"courseTitle\":\"Temel Dini Bilgiler 2\",\"unitTitle\":\"3.ÜNİTE İSLAM'IN DİREĞİ NAMAZ\",\"title\":\"4. Allah'ın Evleri: Mescitler\",\"subtitle\":\"Mescit ve camilerin işlevleri, bölümleri ile İslam dünyasındaki kutsal mabetlerin tarihsel ve dini önemi.\",\"mottoOrQuote\":{\"label\":\"Ayet Meali\",\"text\":\"Şüphesiz mescitler, Allah'ındır. O hâlde, Allah ile birlikte hiç kimseye kulluk etmeyin.\",\"source\":\"Cin suresi, 18. ayet.\"}},\"concepts\":[{\"term\":\"Mescit\",\"definition\":\"Sözlükte secde edilen yer anlamına gelen mescit, içerisinde ibadet edilen ve Müslümanların bir araya geldiği mukaddes mekânlardır.\",\"highlightKeyword\":\"secde edilen yer\",\"color\":\"amber\"},{\"term\":\"Cami\",\"definition\":\"Toplayan ve bir araya getiren demektir. Toplumumuzda genellikle büyük ibadet mekânları için bu isim kullanılmaktadır.\",\"highlightKeyword\":\"toplayan ve bir araya getiren\",\"color\":\"emerald\"},{\"term\":\"Minare\",\"definition\":\"Müezzinin ezan okuduğu ve sela verdiği yüksek ve ince yapılı mimari unsurdur.\",\"highlightKeyword\":\"yüksek ve ince yapıya\",\"color\":\"sky\"},{\"term\":\"Şerefe\",\"definition\":\"Minarenin etrafını çevreleyen, müezzinin ezan okumak için çıktığı balkon benzeri bölümdür.\",\"highlightKeyword\":\"balkon gibi bölüme\",\"color\":\"rose\"},{\"term\":\"Kubbe\",\"definition\":\"Mescitlerin ve camilerin üzerini örten yarım küre biçimindeki mimari örtü sistemidir.\",\"highlightKeyword\":\"Yarım küre biçiminde\",\"color\":\"violet\"},{\"term\":\"Şadırvan\",\"definition\":\"Cami avlularında bulunan ve cemaatin ibadet öncesinde abdest almasını sağlayan su yapısıdır.\",\"highlightKeyword\":\"abdest alma yeridir\",\"color\":\"orange\"},{\"term\":\"Mihrap\",\"definition\":\"Kâbe yönünü gösteren ve imamın cemaate namaz kıldırırken durduğu duvar nişidir.\",\"highlightKeyword\":\"Kâbe yönünü\",\"color\":\"amber\"},{\"term\":\"Minber\",\"definition\":\"Cuma ve bayram namazlarında hutbe okumak için çıkılan merdivenli ve yüksekçe yerdir.\",\"highlightKeyword\":\"merdivenli, yüksekçe yerdir\",\"color\":\"emerald\"},{\"term\":\"Vaaz Kürsüsü\",\"definition\":\"Camide vaaz verip cemaati dini konularda aydınlatan kişinin oturduğu yüksekçe yerdir.\",\"highlightKeyword\":\"yüksekçe yerdir\",\"color\":\"sky\"},{\"term\":\"Mescid-i Haram\",\"definition\":\"Tam ortasında Kâbe'nin yer aldığı, saygı gösterilmesi gereken geniş ve kutsal alandır.\",\"highlightKeyword\":\"Kâbe'nin yer aldığı\",\"color\":\"rose\"},{\"term\":\"Mescid-i Nebi\",\"definition\":\"Hz. Muhammed'in hicretten sonra ashabıyla birlikte inşa ettiği ve yapımında bizzat çalıştığı peygamber mescididir.\",\"highlightKeyword\":\"Peygamber Mescidi\",\"color\":\"violet\"},{\"term\":\"Mescid-i Aksâ\",\"definition\":\"Kudüs'te bulunan, Müslümanların ilk kıblesi olan ve uzak mescit anlamına gelen kutsal mabettir.\",\"highlightKeyword\":\"uzak mescit\",\"color\":\"orange\"}],\"sections\":[{\"title\":\"1. Mescit ve Camilerin Toplumsal Hayattaki Yeri\",\"subtitle\":\"Mescitlerin tanımı, isim kökenleri ve sosyal hayata kattığı değerler.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"Mescit ve Cami Kelimeleri\",\"text\":\"Sözlükte secde edilen yer anlamına gelen mescit, Müslümanların ibadet mekânıdır. Toplumumuzda küçük ibadet yerlerine mescit, büyük mekânlara ise cami adı verilmektedir.\",\"highlightWords\":[\"secde edilen yer\",\"ibadet mekânıdır\"]},{\"label\":\"Yalnızca Allah'a İbadet\",\"text\":\"Mescitler, yüce Allah'a ibadet edilen ve yalnızca O'nun adının anıldığı mukaddes mekânlardır. Kur'an-ı Kerim'de mescitlerde sadece Allah'a kulluk edilmesi gerektiği açıkça vurgulanmaktadır.\",\"highlightWords\":[\"Allah'a ibadet\"]},{\"label\":\"Toplumsal Hayatın Merkezi\",\"text\":\"Hz. Peygamber döneminden günümüze kadar mescitler toplumsal hayatın merkezinde yer almıştır. Buralarda toplumun her kesiminden insan bir araya gelerek sevinç ve üzüntülerini paylaşmaktadır.\",\"highlightWords\":[\"toplumsal hayatın merkezinde\",\"sevinç ve üzüntülerini\"]},{\"label\":\"İbadet ve Eğitim Yuvası\",\"text\":\"Kur'an-ı Kerim ve dini ilimler tarih boyunca mescitlerde öğrenilmiş ve öğretilmiştir. Bu yönüyle mescitler hem ibadet yeri hem de önemli birer eğitim merkezi olarak faaliyet göstermiştir.\",\"highlightWords\":[\"merkezi olarak faaliyet\"]},{\"label\":\"Sosyal Çözüm Mekânı\",\"text\":\"Cami ve mescitler toplumsal sorunların konuşulup çözüldüğü buluşma noktalarıdır. Birlik ve beraberliği pekiştiren bu mekânlar huzur ve güven ortamının gelişmesine katkı sağlar.\",\"highlightWords\":[\"huzur ve güven\"]}]},{\"title\":\"2. Mescit ve Cami Mimarisi\",\"subtitle\":\"Mescitlerin iç ve dış bölümleri ile temel mimari unsurları.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"Dış Bölümler ve Unsurlar\",\"text\":\"Mescit mimarisinde işlevlerine göre dışarıda yer alan bazı önemli bölümler bulunmaktadır. Şadırvan, kubbe ve minare gibi yapılar camilerin dış görünümünü tamamlayan unsurlardır.\",\"highlightWords\":[\"Şadırvan, kubbe ve minare\"]},{\"label\":\"Minare ve Şerefe\",\"text\":\"Müezzinin ezan okuduğu ve sela verdiği yüksek ve ince yapıya minare adı verilir. Minarenin etrafını çevreleyen balkona benzer bölüme ise şerefe denilmektedir.\",\"highlightWords\":[\"Müezzinin ezan okuduğu\"]},{\"label\":\"Kubbe ve Şadırvan\",\"text\":\"Yarım küre biçiminde olan ve binanın üzerini örten mimari yapıya kubbe denir. Şadırvan ise cami avlularında bulunan ve abdest alma ihtiyacını karşılayan yapıdır.\",\"highlightWords\":[\"Yarım küre biçiminde\"]},{\"label\":\"İç Bölümler ve Mihrap\",\"text\":\"Mescitlerin içinde yer alan mihrap, Kâbe yönünü gösteren ve imamın cemaate namaz kıldırırken durduğu yerdir. Bu bölüm kıblenin tayin edilmesinde temel işlev görür.\",\"highlightWords\":[\"Kâbe yönünü\",\"imamın cemaate namaz\"]},{\"label\":\"Minber ve Vaaz Kürsüsü\",\"text\":\"Cuma ve bayram namazlarında hutbe okumak için çıkılan merdivenli yüksekçe yere minber denir. Vaaz kürsüsü ise cemaati dini konularda aydınlatan kişinin oturduğu yerdir.\",\"highlightWords\":[\"hutbe okumak için\",\"dini konularda aydınlatan\"]}]},{\"title\":\"3. Cemaatle İbadetin Önemi ve Faydaları\",\"subtitle\":\"Cemaatle namaz kılmanın toplumsal bağları güçlendiren yönleri.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Cemaatle Namazın Teşviki\",\"text\":\"İslam dini cemaat hâlinde ibadete büyük bir önem vermektedir. Cuma ve bayram namazları camide cemaatle eda edilirken beş vakit namaz da cemaatle kılınabilmektedir.\",\"highlightWords\":[\"cemaat hâlinde ibadete\",\"Beş vakit namaz\"]},{\"label\":\"Hadisi Şerif Vurgusu\",\"text\":\"Hz. Peygamber cemaatle kılınan namazın yalnız kılınandan daha faziletli olduğunu belirtmiştir. Bu durum Müslümanların camide bir araya gelerek ibadet etmelerini teşvik etmektedir.\",\"highlightWords\":[\"Cemaatle kılınan namaz\"]},{\"label\":\"Zaman Bilinci ve Düzen\",\"text\":\"Ezan vakitlerine göre gündelik hayatını düzenleyen bir Müslüman zamanını daha verimli kullanır. Bu alışkanlık bireye disiplin ve düzenli yaşam bilinci kazandırır.\",\"highlightWords\":[\"gündelik hayatını\",\"zamanını daha verimli\"]},{\"label\":\"Ahlaki Değerlerin Gelişimi\",\"text\":\"Cemaatle kılınan namazlar sayesinde bireylerde kardeşlik, sorumluluk ve empati duyguları gelişir. Ortak ibadet ortamı insanları birbirine yakınlaştıran erdemler kazandırır.\"},{\"label\":\"Toplumsal Dayanışma\",\"text\":\"Namaz vakitlerinde buluşan Müslümanlar tanışıp kaynaşarak sevgi ve dayanışma ruhunu kuvvetlendirir. Herkes birbirinin durumundan haberdar olarak toplumda huzur ve güven ortamı oluşturur.\",\"highlightWords\":[\"sevgi ve dayanışma\",\"huzur ve güven\"]}]},{\"title\":\"4. İslam Dünyasındaki En Önemli Mescitler\",\"subtitle\":\"Kâbe, Mescid-i Nebi ve Mescid-i Aksâ'nın dini ve tarihi önemi.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"İlk Mescit Kâbe\",\"text\":\"Yeryüzünde inşa edilen ilk mescit, Hz. Âdem tarafından yapılan ve daha sonra Hz. İbrahim ile Hz. İsmail tarafından yenilenen Kâbe'dir. Kâbe Kur'an-ı Kerim'de Beytullah olarak anılmaktadır.\",\"highlightWords\":[\"Yeryüzünde inşa edilen ilk\",\"Beytullah\"]},{\"label\":\"Mescid-i Haram ve Kıble\",\"text\":\"Tam ortasında Kâbe'nin yer aldığı geniş alan Mescid-i Haram adıyla bilinir. Bütün Müslümanların kıblesi olan bu kutsal mekân hac ve umre ibadetleri için ziyaret edilir.\",\"highlightWords\":[\"Mescid-i Haram\"]},{\"label\":\"Mescid-i Nebi\",\"text\":\"Mescid-i Nebi, Hz. Muhammed'in hicretten sonra inşa ettiği ve yapımında bizzat çalıştığı peygamber mescididir. Bu mescit hem ibadethane hem de devlet işlerinin yürütüldüğü merkez olmuştur.\",\"highlightWords\":[\"Mescid-i Nebi\",\"Peygamber Mescidi\"]},{\"label\":\"Suffe Eğitimi\",\"text\":\"Mescid-i Nebi içerisinde sahabilerin ilim öğrendiği suffe adı verilen özel bir bölüm ayrılmıştır. Bu yönüyle mekân, İslam eğitim tarihinin en önemli merkezlerinden biridir.\",\"highlightWords\":[\"suffe\",\"ilim öğrendiği\"]},{\"label\":\"Mescid-i Aksâ\",\"text\":\"Kudüs'te bulunan Mescid-i Aksâ, Müslümanların ilk kıblesidir ve uzak mescit anlamına gelir. İsrâ ve Miraç hadisesinin gerçekleştiği bu mabed pek çok peygambere ev sahipliği yapmıştır.\",\"highlightWords\":[\"Mescid-i Aksâ\",\"ilk kıblesidir\"]}]}],\"comparisonTable\":{\"title\":\"İslam Dünyasındaki Üç Büyük Mescidin Karşılaştırması\",\"headers\":[\"Ölçüt\",\"Mescid-i Haram\",\"Mescid-i Nebi\",\"Mescid-i Aksâ\"],\"rows\":[[\"Konum ve Adı\",\"Suudi Arabistan'ın Mekke şehrindedir.\",\"Medine şehrinde yer alan peygamber mescididir.\",\"Kudüs'te bulunan uzak mescittir.\"],[\"Tarihçe ve Kurucu\",\"Hz. Âdem tarafından ilk kez inşa edilmiştir.\",\"Hz. Muhammed ve ashabı tarafından yapılmıştır.\",\"Hz. Davud döneminde başlamış, Hz. Süleyman'da bitmiştir.\"],[\"Öne Çıkan Özellik\",\"İçerisinde Kâbe yer alır ve tüm Müslümanların kıblesidir.\",\"İçerisinde ilim eğitimi için suffe bölümü barındırır.\",\"Müslümanların ilk kıblesi olup İsrâ olayının merkezidir.\"]]},\"criticalPoints\":[{\"title\":\"Mescit ve Cami Ayrımı\",\"description\":\"Toplumumuzda küçük ibadet mekânlarına mescit, büyük mekânlara ise cami denilmektedir; ancak ikisi de ibadet amacıyla kullanılan kutsal mabetlerdir.\"},{\"title\":\"Mihrap ve Minber Farkı\",\"description\":\"Mihrap imamın cemaate namaz kıldırırken durduğu duvar nişidir, minber ise cuma ve bayramlarda hutbe okumak için çıkılan merdivenli yüksek yerdir.\"},{\"title\":\"İlk Kıble ve Son Kıble\",\"description\":\"Müslümanların ilk kıblesi Kudüs'teki Mescid-i Aksâ iken, daha sonra kıble Mekke'deki Mescid-i Haram'da bulunan Kâbe olarak değiştirilmiştir.\"},{\"title\":\"Minare ve Şerefe İlişkisi\",\"description\":\"Minare ezan okunan yüksek ince yapıdır, şerefe ise bu yapının üzerindeki balkon benzeri çıkıntılı kısımdır.\"}],\"notebookNotes\":[{\"groupTitle\":\"Mescitlerin Anlamı ve İşlevleri\",\"points\":[\"Mescit sözlükte secde edilen yer anlamına gelir ve ibadet ile ilim merkezidir.\",\"Mescitler toplumun her kesiminden insanı bir araya getiren birlik mekânlarıdır.\",\"Cami kelimesi insanları toplayan ve bir araya getiren manasını taşır.\"]},{\"groupTitle\":\"Mimaride Önemli Bölümler\",\"points\":[\"Şadırvan abdest alma yeri, kubbe ise caminin yarım küre şeklindeki örtüsüdür.\",\"Minare ezan okunan yüksek yapı, şerefe ise minarenin balkonudur.\",\"Mihrap kıbleyi gösterirken, minber hutbe okunan merdivenli yüksek yerdir.\"]},{\"groupTitle\":\"Kutsal Üç Mescit\",\"points\":[\"Mescid-i Haram içinde Kâbe'yi barındıran tüm Müslümanların kıblesidir.\",\"Mescid-i Nebi hicretten sonra inşa edilen Peygamber Mescidi'dir.\",\"Mescid-i Aksâ Kudüs'te yer alan ilk kıblemiz ve uzak mescittir.\"]}],\"footerQuote\":\"Mescitler ve camiler, birlik ve beraberliğimizi pekiştiren, imanımızı tazeleyen mukaddes sığınaklarımızdır.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T19:18:59.287Z"
+}

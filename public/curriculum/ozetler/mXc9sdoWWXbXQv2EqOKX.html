@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3. İbadete Hazırlanıyorum — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Temel Dini Bilgiler 2</div>
+      <div class="title-area">
+        <div class="title-banner">3. İbadete Hazırlanıyorum</div>
+        <div class="subtitle-banner">✨ İbadete maddi ve manevi hazırlık aşamaları, abdest, gusül ve teyemmüm uygulamaları.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Hadis-i Şerif:</strong> “Allah temizdir, temizliği ve temiz olanları sever.” <em>(Hadis Kaynağı)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">10 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">İbadet</span>
+                <div>Yüce Allah’ın emrettiği, insanların sadece O’nun <mark>rızasını kazanmak</mark> için yapmakla mükellef olduğu güzel amellerdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Abdest</span>
+                <div>Yüzü, elleri, başı ve ayakları belirli ölçülerde yıkayıp mesh ederek yapılan <mark>dini bir temizlik</mark> şeklidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Gusül</span>
+                <div>Manevi kirlerden arınmak için ağız ve burun içi dâhil <mark>bütün vücudu</mark> hiç kuru yer kalmayacak şekilde yıkamaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Teyemmüm</span>
+                <div>Suyun bulunmadığı veya kullanılmadığı durumlarda temiz toprak veya toprak cinsi maddeyle yapılan <mark>manevi temizliktir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Mest</span>
+                <div>Ayakları bileklerin üstüne kadar kapatan, deri veya benzeri maddelerden yapılmış <mark>ince ayakkabı</mark> türüdür.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Salih Amel</span>
+                <div>Yüce Allah’ın rızasını kazandıracak her türlü <mark>iyi, güzel, yararlı</mark> iş ve davranışların genel adıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Manevi Temizlik</span>
+                <div>Hatalardan dönmek, tövbe etmek, <mark>kalbi kötü duygu</mark> ve düşüncelerden arındırarak erdemli davranışlar sergilemektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Hükmi Temizlik</span>
+                <div>Görünürde kir olmasa bile ibadete engel olan durumları ortadan kaldırmak için yapılan <mark>abdest ve gusül</mark> gibi temizliktir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Mesh Etmek</span>
+                <div><mark>Islak eli veya elleri</mark> belirli bir organın üzerine hafifçe sürerek yapılan temizlik veya uygulama işlemidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">İsraf</span>
+                <div>Kaynakların ve özellikle suyun <mark>gereksiz yere</mark>, ölçüsüzce ve saçıp savurularak harcanması dinimizde yasaklanmıştır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. İbadete Hazırlık ve Temizlik</div>
+        <p class="sec-sub">İbadet bilinci ve temizliğin dinimizdeki yeri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>İbadetin Anlamı:</strong> İbadet, Yüce Allah’ın emrettiği ve insanların sadece O’nun <mark>rızasını kazanmak</mark> için yaptığı amellerdir. Müslümanlar bu görevleri yerine getirirken hem bedensel hem de ruhsal olarak <mark>hazırlık yapmalıdır</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Maddi ve Manevi Temizlik:</strong> Dinimizde ibadetlerden önce <mark>maddi ve manevi</mark> olarak temizlenmek, giysileri kirden arındırmak gerekir. Nasıl ki sevdiğimiz birinin huzuruna çıkarken özen gösteriyorsak Allah’ın huzuruna çıkarken de aynı <mark>hassasiyeti taşımalıyız</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Salih Amel Bilinci:</strong> <mark>Salih amel</mark>, Allah’ın rızasını kazandıracak her türlü iyi, güzel ve yararlı işi kapsar. Bilerek veya bilmeyerek yapılan hatalardan tövbe etmek ve iyilik yolunu seçmek <mark>manevi temizlik</mark> için son derece önemlidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Peygamberimizin Örneği:</strong> Sevgili Peygamberimiz Allah’ın <mark>temizliği sevdiğini</mark> belirtmiş ve Müslümanların her zaman temiz olmasını öğütlemiştir. Kuba Mescidi halkı gibi namaz için abdest alıp temizliğe özen göstermek <mark>övgüye layık</mark> bir davranıştır.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Abdestin Anlamı, Farzları ve Alınışı</div>
+        <p class="sec-sub">Abdestin tanımı, farz kuralları ve doğru sıralaması.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Abdestin Tanımı:</strong> Abdest; yüzü, ağzı, burnu, elleri, kolları, başı ve ayakları belirli ölçülerde yıkayıp mesh ederek yapılan <mark>dini bir temizliktir</mark>. Kur’an okurken, namaz kılarken ve Kâbe’yi tavaf ederken <mark>abdestli olmak</mark> şarttır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Abdestin Farzları:</strong> Abdestin <mark>farzı dörttür</mark>: Yüzü yıkamak, elleri dirseklerle beraber yıkamak, başın dörtte birini mesh etmek ve ayakları topuklarla beraber yıkamak gerekir. Şafii mezhebinde ayrıca niyet etmek ve <mark>sıraya uymak</mark> da farzdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Abdestin Alınış Aşamaları:</strong> <mark>Niyet edip besmele</mark> çekildikten sonra eller bileklere kadar yıkanır, ağza ve burna üçer defa su verilir. Yüz, kollar dirseklere kadar yıkanır, baş ve kulaklar mesh edildikten sonra <mark>ayaklar topuklarla</mark> beraber yıkanarak tamamlanır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Abdest Alırken İsraf:</strong> Dinimizde her türlü <mark>israf yasaklandığı</mark> gibi abdest alırken suyu ölçülü kullanmak da oldukça önemlidir. Peygamberimiz akan bir nehir başında bile olunsa abdestte <mark>suyu israf etmemeyi</mark> emretmiştir.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Abdestin Faydaları ve Bozan Durumlar</div>
+        <p class="sec-sub">Abdestin sağlığa ve maneviyata etkileri ile bozulma sebepleri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Bedensel ve Manevi Faydalar:</strong> Abdest almak insanı mikroplardan koruyarak <mark>beden temizliği</mark> sağlar ve kişiyi ibadete hazırlar. Ayrıca abdest alan kişinin <mark>günahlarının döküleceği</mark> ve manevi olarak arınacağı müjdelenmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Mestler Üzerine Mesh:</strong> Mest, ayakları bileklere kadar kapatan <mark>deri ayakkabıdır</mark> ve abdest kolaylığı sağlar. Abdest alıp mest giyen kimse yeniden abdest alırken ayaklarını yıkamak zorunda kalmadan mestleri üzerine <mark>mesh edebilir</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Abdesti Bozan Durumlar:</strong> İdrar ve dışkı yollarından bir şeyin çıkması, <mark>vücuttan kan</mark> veya irin akması <mark>abdesti bozar</mark>. Ayrıca uyumak, bayılmak, ağız dolusu kusmak ve namazda sesli gülmek de abdesti bozan haller arasındadır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Mezhepsel Farklılıklar:</strong> <mark>Şafii mezhebine</mark> göre vücuttan kan ve irin akması abdesti bozmaz. Ayrıca namaz içinde sesli gülmek sadece <mark>namazı bozar</mark>, abdestin geçerliliğine zarar vermez.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Gusül (Boy Abdesti) ve Önemi</div>
+        <p class="sec-sub">Gusül abdestinin tanımı, farzları ve alınış şekli.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Guslün Tanımı:</strong> Sözlükte yıkanmak anlamına gelen gusül, manevi kirlerden arınmak için <mark>bütün vücudu</mark> hiç kuru yer kalmayacak şekilde yıkamaktır. Akıllı ve ergenlik çağına ulaşmış her Müslümanın bazı özel durumlarda alması <mark>farzdır</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Guslün Farzları:</strong> Gusül abdestinin <mark>farzı üçtür</mark>: Ağzı yıkamak, burnu yıkamak ve <mark>bütün bedeni</mark> iğne ucu kadar kuru yer kalmayacak şekilde yıkamaktır. Bu üç şartın yerine getirilmesi guslün geçerli olması için zorunludur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Guslün Alınışı:</strong> Gusül abdesti alırken <mark>niyet edilip</mark> besmele çekilir, ardından üçer defa ağız ve burun yıkanır. Sonrasında ise <mark>bütün vücut</mark> hiç kuru yer kalmayacak şekilde yıkanarak boy abdesti tamamlanır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Haftalık Temizlik Tavsiyesi:</strong> Peygamber Efendimiz her <mark>yedi günde bir</mark> yıkanmanın Allah’ın Müslüman üzerindeki hakkı olduğunu belirtmiştir. Bu tavsiye Müslümanların <mark>maddi ve manevi</mark> temizliği daima korumasını amaçlar.</div>
+              </div>
+        </div>
+      </section><section class="box box-green">
+        <div class="box-title">📌 5. Teyemmüm ve Uygulanışı</div>
+        <p class="sec-sub">Suyun bulunmadığı durumlarda yapılan manevi temizlik.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>Teyemmümün Tanımı:</strong> Teyemmüm, suyun bulunmadığı veya kullanılmasının mümkün olmadığı durumlarda <mark>toprakla yapılan</mark> manevi temizliktir. Bu ibadet Müslümanlar için büyük bir <mark>kolaylık</mark> ve ilahi bir rahmettir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>Teyemmümün Farzları:</strong> Teyemmümün <mark>farzı ikidir</mark>: Birincisi niyet etmek, ikincisi ise elleri temiz toprağa sürerek <mark>yüzü ve kolları</mark> mesh etmektir. Bu iki şart yerine getirildiğinde teyemmüm geçerli olur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>Teyemmümün Alınışı:</strong> <mark>Niyet edip</mark> besmele çekildikten sonra eller parmaklar açık şekilde toprağa vurulur, silkelenir ve yüz mesh edilir. Ardından eller tekrar toprağa vurulup <mark>kollar dirseklere</mark> kadar mesh edilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>Teyemmümü Bozan Haller:</strong> Abdest veya gusül almaya yetecek <mark>suyun bulunması</mark> teyemmümü bozar. Ayrıca teyemmüm gerektiren <mark>özür durumunun</mark> ortadan kalkması ve normal abdesti bozan durumlar teyemmümü de geçersiz kılar.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 İbadet Temizliği Çeşitlerinin Karşılaştırılması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Ölçüt</th><th>Abdest</th><th>Gusül (Boy Abdesti)</th><th>Teyemmüm</th></tr></thead>
+              <tbody><tr><td>Temel Tanımı</td><td>Belirli organları yıkayıp mesh ederek yapılan dini temizliktir.</td><td>Ağız ve burun dâhil bütün vücudu yıkayarak yapılan boy abdestidir.</td><td>Suyun bulunmadığı durumlarda toprakla yapılan manevi temizliktir.</td></tr><tr><td>Farz Sayısı</td><td>Dört temel organdan oluşmaktadır ve ayette açıkça belirtilmiştir.</td><td>Ağız, burun ve bütün bedenin yıkanması olmak üzere üç tanedir.</td><td>Niyet etmek ve yüz ile kolları toprakla mesh etmek olmak üzere ikidir.</td></tr><tr><td>Kullanım Amacı</td><td>Namaz kılmak, Kur’an okumak ve Kâbe’yi tavaf etmek için alınır.</td><td>Cünüpken veya özel durumlarda manevi kirlerden arınmak için yapılır.</td><td>Su bulunamadığında veya kullanılmadığında abdest ya da gusül yerine geçer.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Abdest ile Gusül Farkı:</strong> Abdest belirli organların yıkanmasıyla yapılırken, gusül abdestinde bütün vücudun hiç kuru yer kalmayacak şekilde yıkanması şarttır.</div><div class="trap-card"><strong>Teyemmümün Geçerlilik Şartı:</strong> Teyemmüm sadece suyun bulunmadığı ya da kullanılamayacağı zorunlu durumlarda su yerine geçen geçici bir temizlik yöntemidir.</div><div class="trap-card"><strong>Mezheplere Göre Abdest Hükümleri:</strong> Hanefi mezhebinde vücuttan kan akması abdesti bozarken, Şafii mezhebinde kan ve irin akması abdesti bozmamaktadır.</div><div class="trap-card"><strong>Su İsrafı Hassasiyeti:</strong> Abdest veya gusül alırken nehir kenarında bile olunsa suyun gereksiz harcanması dinimizce kesin olarak yasaklanmıştır.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Temizlik imanın yarısıdır ve ibadete hazırlık ruhun yücelmesini sağlar.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"7. Sınıf","courseTitle":"Temel Dini Bilgiler 2","unitTitle":"2.ÜNİTE İSLAM VE TEMİZLİK","title":"3. İbadete Hazırlanıyorum","subtitle":"İbadete maddi ve manevi hazırlık aşamaları, abdest, gusül ve teyemmüm uygulamaları.","mottoOrQuote":{"label":"Hadis-i Şerif","text":"Allah temizdir, temizliği ve temiz olanları sever.","source":"Hadis Kaynağı"}},"concepts":[{"term":"İbadet","definition":"Yüce Allah’ın emrettiği, insanların sadece O’nun rızasını kazanmak için yapmakla mükellef olduğu güzel amellerdir.","highlightKeyword":"rızasını kazanmak","color":"amber"},{"term":"Abdest","definition":"Yüzü, elleri, başı ve ayakları belirli ölçülerde yıkayıp mesh ederek yapılan dini bir temizlik şeklidir.","highlightKeyword":"dini bir temizlik","color":"emerald"},{"term":"Gusül","definition":"Manevi kirlerden arınmak için ağız ve burun içi dâhil bütün vücudu hiç kuru yer kalmayacak şekilde yıkamaktır.","highlightKeyword":"bütün vücudu","color":"sky"},{"term":"Teyemmüm","definition":"Suyun bulunmadığı veya kullanılmadığı durumlarda temiz toprak veya toprak cinsi maddeyle yapılan manevi temizliktir.","highlightKeyword":"manevi temizliktir","color":"rose"},{"term":"Mest","definition":"Ayakları bileklerin üstüne kadar kapatan, deri veya benzeri maddelerden yapılmış ince ayakkabı türüdür.","highlightKeyword":"ince ayakkabı","color":"violet"},{"term":"Salih Amel","definition":"Yüce Allah’ın rızasını kazandıracak her türlü iyi, güzel, yararlı iş ve davranışların genel adıdır.","highlightKeyword":"iyi, güzel, yararlı","color":"orange"},{"term":"Manevi Temizlik","definition":"Hatalardan dönmek, tövbe etmek, kalbi kötü duygu ve düşüncelerden arındırarak erdemli davranışlar sergilemektir.","highlightKeyword":"kalbi kötü duygu","color":"amber"},{"term":"Hükmi Temizlik","definition":"Görünürde kir olmasa bile ibadete engel olan durumları ortadan kaldırmak için yapılan abdest ve gusül gibi temizliktir.","highlightKeyword":"abdest ve gusül","color":"emerald"},{"term":"Mesh Etmek","definition":"Islak eli veya elleri belirli bir organın üzerine hafifçe sürerek yapılan temizlik veya uygulama işlemidir.","highlightKeyword":"Islak eli veya elleri","color":"sky"},{"term":"İsraf","definition":"Kaynakların ve özellikle suyun gereksiz yere, ölçüsüzce ve saçıp savurularak harcanması dinimizde yasaklanmıştır.","highlightKeyword":"gereksiz yere","color":"rose"}],"sections":[{"title":"1. İbadete Hazırlık ve Temizlik","subtitle":"İbadet bilinci ve temizliğin dinimizdeki yeri.","themeColor":"sky","items":[{"label":"İbadetin Anlamı","text":"İbadet, Yüce Allah’ın emrettiği ve insanların sadece O’nun rızasını kazanmak için yaptığı amellerdir. Müslümanlar bu görevleri yerine getirirken hem bedensel hem de ruhsal olarak hazırlık yapmalıdır.","highlightWords":["rızasını kazanmak","hazırlık yapmalıdır"]},{"label":"Maddi ve Manevi Temizlik","text":"Dinimizde ibadetlerden önce maddi ve manevi olarak temizlenmek, giysileri kirden arındırmak gerekir. Nasıl ki sevdiğimiz birinin huzuruna çıkarken özen gösteriyorsak Allah’ın huzuruna çıkarken de aynı hassasiyeti taşımalıyız.","highlightWords":["maddi ve manevi","hassasiyeti taşımalıyız"]},{"label":"Salih Amel Bilinci","text":"Salih amel, Allah’ın rızasını kazandıracak her türlü iyi, güzel ve yararlı işi kapsar. Bilerek veya bilmeyerek yapılan hatalardan tövbe etmek ve iyilik yolunu seçmek manevi temizlik için son derece önemlidir.","highlightWords":["Salih amel","manevi temizlik"]},{"label":"Peygamberimizin Örneği","text":"Sevgili Peygamberimiz Allah’ın temizliği sevdiğini belirtmiş ve Müslümanların her zaman temiz olmasını öğütlemiştir. Kuba Mescidi halkı gibi namaz için abdest alıp temizliğe özen göstermek övgüye layık bir davranıştır.","highlightWords":["temizliği sevdiğini","övgüye layık"]}]},{"title":"2. Abdestin Anlamı, Farzları ve Alınışı","subtitle":"Abdestin tanımı, farz kuralları ve doğru sıralaması.","themeColor":"rose","items":[{"label":"Abdestin Tanımı","text":"Abdest; yüzü, ağzı, burnu, elleri, kolları, başı ve ayakları belirli ölçülerde yıkayıp mesh ederek yapılan dini bir temizliktir. Kur’an okurken, namaz kılarken ve Kâbe’yi tavaf ederken abdestli olmak şarttır.","highlightWords":["dini bir temizliktir","abdestli olmak"]},{"label":"Abdestin Farzları","text":"Abdestin farzı dörttür: Yüzü yıkamak, elleri dirseklerle beraber yıkamak, başın dörtte birini mesh etmek ve ayakları topuklarla beraber yıkamak gerekir. Şafii mezhebinde ayrıca niyet etmek ve sıraya uymak da farzdır.","highlightWords":["farzı dörttür","sıraya uymak"]},{"label":"Abdestin Alınış Aşamaları","text":"Niyet edip besmele çekildikten sonra eller bileklere kadar yıkanır, ağza ve burna üçer defa su verilir. Yüz, kollar dirseklere kadar yıkanır, baş ve kulaklar mesh edildikten sonra ayaklar topuklarla beraber yıkanarak tamamlanır.","highlightWords":["Niyet edip besmele","ayaklar topuklarla"]},{"label":"Abdest Alırken İsraf","text":"Dinimizde her türlü israf yasaklandığı gibi abdest alırken suyu ölçülü kullanmak da oldukça önemlidir. Peygamberimiz akan bir nehir başında bile olunsa abdestte suyu israf etmemeyi emretmiştir.","highlightWords":["israf yasaklandığı","suyu israf etmemeyi"]}]},{"title":"3. Abdestin Faydaları ve Bozan Durumlar","subtitle":"Abdestin sağlığa ve maneviyata etkileri ile bozulma sebepleri.","themeColor":"violet","items":[{"label":"Bedensel ve Manevi Faydalar","text":"Abdest almak insanı mikroplardan koruyarak beden temizliği sağlar ve kişiyi ibadete hazırlar. Ayrıca abdest alan kişinin günahlarının döküleceği ve manevi olarak arınacağı müjdelenmiştir.","highlightWords":["beden temizliği","günahlarının döküleceği"]},{"label":"Mestler Üzerine Mesh","text":"Mest, ayakları bileklere kadar kapatan deri ayakkabıdır ve abdest kolaylığı sağlar. Abdest alıp mest giyen kimse yeniden abdest alırken ayaklarını yıkamak zorunda kalmadan mestleri üzerine mesh edebilir.","highlightWords":["deri ayakkabıdır","mesh edebilir"]},{"label":"Abdesti Bozan Durumlar","text":"İdrar ve dışkı yollarından bir şeyin çıkması, vücuttan kan veya irin akması abdesti bozar. Ayrıca uyumak, bayılmak, ağız dolusu kusmak ve namazda sesli gülmek de abdesti bozan haller arasındadır.","highlightWords":["vücuttan kan","abdesti bozar"]},{"label":"Mezhepsel Farklılıklar","text":"Şafii mezhebine göre vücuttan kan ve irin akması abdesti bozmaz. Ayrıca namaz içinde sesli gülmek sadece namazı bozar, abdestin geçerliliğine zarar vermez.","highlightWords":["Şafii mezhebine","namazı bozar"]}]},{"title":"4. Gusül (Boy Abdesti) ve Önemi","subtitle":"Gusül abdestinin tanımı, farzları ve alınış şekli.","themeColor":"amber","items":[{"label":"Guslün Tanımı","text":"Sözlükte yıkanmak anlamına gelen gusül, manevi kirlerden arınmak için bütün vücudu hiç kuru yer kalmayacak şekilde yıkamaktır. Akıllı ve ergenlik çağına ulaşmış her Müslümanın bazı özel durumlarda alması farzdır.","highlightWords":["bütün vücudu","farzdır"]},{"label":"Guslün Farzları","text":"Gusül abdestinin farzı üçtür: Ağzı yıkamak, burnu yıkamak ve bütün bedeni iğne ucu kadar kuru yer kalmayacak şekilde yıkamaktır. Bu üç şartın yerine getirilmesi guslün geçerli olması için zorunludur.","highlightWords":["farzı üçtür","bütün bedeni"]},{"label":"Guslün Alınışı","text":"Gusül abdesti alırken niyet edilip besmele çekilir, ardından üçer defa ağız ve burun yıkanır. Sonrasında ise bütün vücut hiç kuru yer kalmayacak şekilde yıkanarak boy abdesti tamamlanır.","highlightWords":["niyet edilip","bütün vücut"]},{"label":"Haftalık Temizlik Tavsiyesi","text":"Peygamber Efendimiz her yedi günde bir yıkanmanın Allah’ın Müslüman üzerindeki hakkı olduğunu belirtmiştir. Bu tavsiye Müslümanların maddi ve manevi temizliği daima korumasını amaçlar.","highlightWords":["yedi günde bir","maddi ve manevi"]}]},{"title":"5. Teyemmüm ve Uygulanışı","subtitle":"Suyun bulunmadığı durumlarda yapılan manevi temizlik.","themeColor":"emerald","items":[{"label":"Teyemmümün Tanımı","text":"Teyemmüm, suyun bulunmadığı veya kullanılmasının mümkün olmadığı durumlarda toprakla yapılan manevi temizliktir. Bu ibadet Müslümanlar için büyük bir kolaylık ve ilahi bir rahmettir.","highlightWords":["toprakla yapılan","kolaylık"]},{"label":"Teyemmümün Farzları","text":"Teyemmümün farzı ikidir: Birincisi niyet etmek, ikincisi ise elleri temiz toprağa sürerek yüzü ve kolları mesh etmektir. Bu iki şart yerine getirildiğinde teyemmüm geçerli olur.","highlightWords":["farzı ikidir","yüzü ve kolları"]},{"label":"Teyemmümün Alınışı","text":"Niyet edip besmele çekildikten sonra eller parmaklar açık şekilde toprağa vurulur, silkelenir ve yüz mesh edilir. Ardından eller tekrar toprağa vurulup kollar dirseklere kadar mesh edilir.","highlightWords":["Niyet edip","kollar dirseklere"]},{"label":"Teyemmümü Bozan Haller","text":"Abdest veya gusül almaya yetecek suyun bulunması teyemmümü bozar. Ayrıca teyemmüm gerektiren özür durumunun ortadan kalkması ve normal abdesti bozan durumlar teyemmümü de geçersiz kılar.","highlightWords":["suyun bulunması","özür durumunun"]}]}],"comparisonTable":{"title":"İbadet Temizliği Çeşitlerinin Karşılaştırılması","headers":["Ölçüt","Abdest","Gusül (Boy Abdesti)","Teyemmüm"],"rows":[["Temel Tanımı","Belirli organları yıkayıp mesh ederek yapılan dini temizliktir.","Ağız ve burun dâhil bütün vücudu yıkayarak yapılan boy abdestidir.","Suyun bulunmadığı durumlarda toprakla yapılan manevi temizliktir."],["Farz Sayısı","Dört temel organdan oluşmaktadır ve ayette açıkça belirtilmiştir.","Ağız, burun ve bütün bedenin yıkanması olmak üzere üç tanedir.","Niyet etmek ve yüz ile kolları toprakla mesh etmek olmak üzere ikidir."],["Kullanım Amacı","Namaz kılmak, Kur’an okumak ve Kâbe’yi tavaf etmek için alınır.","Cünüpken veya özel durumlarda manevi kirlerden arınmak için yapılır.","Su bulunamadığında veya kullanılmadığında abdest ya da gusül yerine geçer."]]},"criticalPoints":[{"title":"Abdest ile Gusül Farkı","description":"Abdest belirli organların yıkanmasıyla yapılırken, gusül abdestinde bütün vücudun hiç kuru yer kalmayacak şekilde yıkanması şarttır."},{"title":"Teyemmümün Geçerlilik Şartı","description":"Teyemmüm sadece suyun bulunmadığı ya da kullanılamayacağı zorunlu durumlarda su yerine geçen geçici bir temizlik yöntemidir."},{"title":"Mezheplere Göre Abdest Hükümleri","description":"Hanefi mezhebinde vücuttan kan akması abdesti bozarken, Şafii mezhebinde kan ve irin akması abdesti bozmamaktadır."},{"title":"Su İsrafı Hassasiyeti","description":"Abdest veya gusül alırken nehir kenarında bile olunsa suyun gereksiz harcanması dinimizce kesin olarak yasaklanmıştır."}],"notebookNotes":[{"groupTitle":"Temel Temizlik Bilgileri","points":["İbadetler, Yüce Allah’ın rızasını kazanmak için yerine getirilen güzel amellerdir.","Müslümanlar ibadete hazırlanırken maddi ve manevi temizliğe özen göstermelidir.","Salih amel, Allah’ın rızasını kazandıran her türlü iyi ve yararlı davranıştır."]},{"groupTitle":"Abdest ve Çeşitleri","points":["Abdestin farzı dörttür; yüz, eller, başın dörtte biri ve ayakların yıkanmasıdır.","Mestler üzerine mesh etmek Müslümanlara kolaylık sağlayan dini bir uygulamadır.","Gusül abdesti ağız, burun ve bütün bedenin yıkanmasıyla yerine getirilir."]},{"groupTitle":"Teyemmüm ve Kuralları","points":["Teyemmüm su bulunamadığı durumlarda temiz toprakla yapılan manevi temizliktir.","Teyemmümün farzı niyet etmek ve elleri toprağa vurup yüzü ile kolları mesh etmektir."]}],"footerQuote":"Temizlik imanın yarısıdır ve ibadete hazırlık ruhun yücelmesini sağlar."}</script>
+</body>
+</html>

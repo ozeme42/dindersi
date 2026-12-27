@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1. İslam Ahlakının Özü: Edep ve Hayâ — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Temel Dini Bilgiler 2</div>
+      <div class="title-area">
+        <div class="title-banner">1. İslam Ahlakının Özü: Edep ve Hayâ</div>
+        <div class="subtitle-banner">✨ Edep ve hayâ kavramlarının İslam ahlakındaki yeri, günlük hayata yansımaları ve örnek davranışlar.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Hadis-i Şerif:</strong> “Ben ancak güzel ahlakı tamamlamak için gönderildim.” <em>(İmam Malik, Hüsnü’l-hulk, 1)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">10 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Edep</span>
+                <div><mark>Toplumun iyi kabul ettiği</mark> davranışlarda bulunmak, görgülü ve erdemli olmak demektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Hayâ</span>
+                <div>Kişinin <mark>çirkin davranışlardan rahatsız olup</mark> onları terk etmesi ve utanma duyusudur.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Adabımuaşeret</span>
+                <div><mark>Görgü kuralları</mark> anlamına gelir ve edeb kelimesinin çoğulu olan adap sözcüğünden türetilmiştir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Takva</span>
+                <div><mark>Yüce Allah’a karşı gelmekten</mark> sakınmak ve O&#39;nun emirlerine titizlikle uymak demektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Ziynet</span>
+                <div>İnsanın <mark>ahlakını güzelleştiren</mark>, onu zarifleştiren ve Allah katında değerli kılan süstür.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Arsızlık</span>
+                <div><mark>Utanma duygusunu yitirmek</mark> anlamına gelir ve insanı çirkinleştirerek kötülüğe sürükler.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">İbadet</span>
+                <div><mark>Yüce Allah&#39;ın rızasını</mark> kazanmak amacıyla O&#39;nun koyduğu ilke ve prensiplere uymaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Hikmet</span>
+                <div>Kur&#39;an ve sünnet çizgisinde <mark>hayatı anlamlandırma</mark> ve doğru kararlar verme yeteneğidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Zayıf Karakter</span>
+                <div><mark>Kötülüğe kötülükle karşılık vermeyi</mark> ilke edinen kişilik yapısıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Hayâ Timsali</span>
+                <div>Davranışları ve sözleriyle utangaçlık ve <mark>iffet ölçülerini</mark> en üst düzeyde yaşayan örnek şahsiyettir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. İslam Ahlakının Temeli Olarak Edep</div>
+        <p class="sec-sub">Edebin tanımı, kapsamı ve Müslüman hayatındaki vazgeçilmez yeri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Yaratılış Gayesi:</strong> Yüce Allah insanı kendisine <mark>kulluk etmesi</mark> için yaratmış ve hayatın her alanında <mark>ahlaki kurallara</mark> uymasını istemiştir. Kur&#39;an-ı Kerim&#39;de sınanmak amacıyla hayatın ve ölümün yaratıldığı açıkça ifade edilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Edep Kavramının Anlamı:</strong> Edep kelimesi sözlükte <mark>iyi tutum</mark>, alışkanlık, incelik ve kibarlık gibi anlamlara gelir. Bir ahlak terimi olarak ise kişinin niyet, söz ve davranışlarının her haliyle <mark>güzel olmasını</mark> ifade eder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Toplumsal Düzen:</strong> Edep, toplumda <mark>uyulması gereken kuralları</mark> kapsar ve insanı utanılacak durumlara düşmekten korur. Bu erdem sayesinde insanlar arası ilişkiler hakkaniyet ve <mark>nezaket çerçevesinde</mark> yürütülür.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Adabımuaşeret Uyumu:</strong> Edep kavramı <mark>görgü kuralları</mark> veya <mark>adabımuaşeret</mark> ile eş anlamlılık gösterir. Adap kelimesi edebin çoğulu olarak günlük yaşamdaki nezaket kurallarını temsil eder.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Hayâ Duygusunun Ahlaki Değeri</div>
+        <p class="sec-sub">Hayânın tanımı, imanla bağları ve insanı kötülükten koruyan yönü.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Hayâ Tanımı:</strong> Hayâ sözlükte utangaçlık ve <mark>utanma</mark> anlamlarına gelirken ahlaki terim olarak <mark>çirkin davranışlardan rahatsız olup</mark> onları terk etmektir. Kişi kötü bir işi yapmaktan dolayı derin bir sıkıntı duyar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>İmanın Parçası:</strong> Hz. Muhammed imanın yetmiş küsur parça olduğunu ve hayânın da <mark>imandan bir parça</mark> olduğunu bildirmiştir. <mark>İslam ahlakının özü</mark>nün hayâ olduğu hadislerle açıkça vurgulanmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Zariflik ve Ziynet:</strong> Hayâ insanı <mark>zarifleştiren</mark> ve Allah katında değerli kılan <mark>manevi bir ziynettir</mark>. Arsızlık insanı çirkinleştirirken hayâ her nerede olursa olsun kişiye zariflik kazandırır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Takva Elbisesi:</strong> Kur&#39;an-ı Kerim&#39;de <mark>takva elbisesi</mark>nden bahsedilir ve İslam âlimleri bunu hayâ ile ilişkilendirmiştir. <mark>Takva elbisesi</mark>ne bürünen kimse edep sınırlarını koruyarak <mark>kötülüklerden uzak durur</mark>.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Hz. Muhammed&#39;in Edep ve Hayâ Örnekliği</div>
+        <p class="sec-sub">Peygamberimizin örnek ahlakı ve insan ilişkilerindeki nezaketi.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Güzel Ahlakın Tamamlayıcısı:</strong> Peygamberimiz ben ancak <mark>güzel ahlakı tamamlamak</mark> için gönderildim buyurarak misyonunu özetlemiştir. O, edep ve hayâ bakımından tüm insanlık için <mark>en güzel örneği</mark> teşkil eder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Kaba Sözden Uzak Durma:</strong> Enes b. Malik Peygamberimizin asla <mark>hakaret etmediğini</mark> ve kaba söz söylemediğini aktarmıştır. O, birini uyaracağı zaman bile kırıcı olmaktan kaçınarak <mark>nazik bir üslup</mark> kullanmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>İlahi Bilinçle Yaşamak:</strong> Peygamberimizin Yüce Allah’a karşı edebi, her an O’nun <mark>huzurunda bulunduğu</mark> bilincine dayanır. O, <mark>şah damarımızdan daha yakın</mark> olan Rabbimizin huzurunda daima edeple hareket etmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Ev Yaşamında Nezaket:</strong> Peygamberimiz evinde geç saatlere kadar oturan misafirlerine <mark>rahatsızlığını söylemekten</mark> hayâ ederdi. Bu durum <mark>vahiy yoluyla bildirilmiş</mark> ve toplumsal ilişkilerde ölçü konulmuştur.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Günlük Hayatta Adabımuaşeret Kuralları</div>
+        <p class="sec-sub">Toplumsal yaşamda uyulması gereken görgü ve nezaket esasları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Büyüklere ve Küçüklere Yaklaşım:</strong> Büyüklerimize <mark>saygılı</mark>, küçüklere ise <mark>şefkatli ve merhametli</mark> olmak İslam edebinin temel gereğidir. Komşu, akraba ve büyükleri ziyaret etmek toplumsal bağları kuvvetlendirir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Selamlaşma ve Güzel Söz:</strong> İnsanlarla <mark>selamlaşmak</mark>, onlarla iyi geçinmek ve güzel sözlerle hitap etmek iletişim kurallarındandır. Misafirleri <mark>güler yüz ve tatlı dille</mark> ağırlamak ev sahibinin edep göstergesidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Sözünde Durma ve Sıra Bekleme:</strong> Verilen sözlerin mutlaka yerine getirilmesi güvenilir Müslüman kimliğinin temelidir. Toplumsal alanlarda sıra varsa öne geçmeye çalışmadan <mark>sabırla beklemek</mark> görgü kuralıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Çevre ve Kişisel Temizlik:</strong> Evini ve çevresini <mark>temiz tutmak</mark>, yemekten önce ve sonra <mark>elleri yıkamak</mark> temizlik bilincini yansıtır. Bu kurallar hem bedensel sağlığı korur hem de kulluk bilincini tamamlar.</div>
+              </div>
+        </div>
+      </section><section class="box box-green">
+        <div class="box-title">📌 5. Hayâsızlığın Sonuçları ve Uyarılar</div>
+        <p class="sec-sub">Utanma duygusunun yitirilmesinin birey ve toplum üzerindeki tehlikeleri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>Utanma Duygusunun Evrenselliği:</strong> İnsanlık ilk günden beri <mark>bütün peygamberlerin</mark> üzerinde ittifak ettiği bir söz bilir. Şayet <mark>utanmıyorsan dilediğini yap</mark> hadisi şerifi hayâsızlığın getireceği kötülükleri bildirir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>Ar ve Hayâ Perdesinin Yırtılması:</strong> Hayâsı olmayan kişiler edebe aykırı davranışlardan <mark>rahatsızlık duymaz</mark> ve pişmanlık hissetmez. Atalarımız bu durumu Allah’tan korkmaz kuldan utanmaz şeklinde nitelendirmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>Nefsin Arzularına Boyun Eğme:</strong> Hayâdan uzaklaşan bir kimseyi kötülükten ve <mark>haramdan alıkoyacak</mark> hiçbir engel kalmaz. Bu tür kişiler sadece <mark>nefsinin arzularına</mark> boyun eğerek yanlış yollara saparlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>İyilik ve Kötülük Dengesi:</strong> Zayıf karakterli kimseler gibi <mark>kötülüğe kötülükle karşılık</mark> verilmemelidir. Bilakis iyilik yapanlara iyilikle, kötülük yapanlara ise <mark>zulmetmemeyle karşılık</mark> verilmesi emredilmiştir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Edep ve Arsızlık Kavramlarının Karşılaştırılması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Karşılaştırma Ölçütü</th><th>Edep ve Hayâ Sahibi Kişi</th><th>Hayâsız ve Arsız Kişi</th></tr></thead>
+              <tbody><tr><td>Davranış Tepkisi</td><td>Çirkin ve kaba davranışlardan rahatsız olur.</td><td>Kötü davranışlardan hiçbir rahatsızlık duymaz.</td></tr><tr><td>Toplumsal Uyum</td><td>Toplum kurallarına uyar ve erdemli yaşar.</td><td>Kuralları hiçe sayar ve bencilce hareket eder.</td></tr><tr><td>Pişmanlık Hissi</td><td>Yaptığı hatalardan dolayı vicdan azabı çeker.</td><td>Yüzü kızarmaz ve asla pişmanlık hissetmez.</td></tr><tr><td>Kötülükten Korunma</td><td>Takva elbisesi sayesinde kötülükten korunur.</td><td>Nefsinin arzularına boyun eğerek harama yönelir.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Edep ile Adabımuaşeret İlişkisi:</strong> Edep genel bir ahlak prensibi iken adabımuaşeret bu prensibin günlük yaşamdaki görgü kuralları olarak somutlaşmış halidir.</div><div class="trap-card"><strong>Zayıf Karakterli İnsan Tutumu:</strong> Sen bana kötülük yaparsan ben de sana zulmederim diyen kimseler İslam&#39;ın önerdiği erdemli duruşa sahip olamazlar.</div><div class="trap-card"><strong>Takva ve Hayâ Bağlantısı:</strong> Takva Allah&#39;a saygı duymak ve sakınmak demektir; bu bilinç insanı edep ve hayâ sahibi yaparak korur.</div><div class="trap-card"><strong>Hayânın İmandaki Yeri:</strong> Hayâ imanın bir parçasıdır ve hayâsızlık ile iman olgunluğu bir arada bulunamaz.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Edep ve hayâ, insanın ahlakını güzelleştiren ve onu Allah katında değerli kılan en güzel manevi ziynettir.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"7. Sınıf","courseTitle":"Temel Dini Bilgiler 2","unitTitle":"4.ÜNİTE İSLAM VE GÜNLÜK HAYAT","title":"1. İslam Ahlakının Özü: Edep ve Hayâ","subtitle":"Edep ve hayâ kavramlarının İslam ahlakındaki yeri, günlük hayata yansımaları ve örnek davranışlar.","mottoOrQuote":{"label":"Hadis-i Şerif","text":"Ben ancak güzel ahlakı tamamlamak için gönderildim.","source":"İmam Malik, Hüsnü’l-hulk, 1"}},"concepts":[{"term":"Edep","definition":"Toplumun iyi kabul ettiği davranışlarda bulunmak, görgülü ve erdemli olmak demektir.","highlightKeyword":"toplumun iyi kabul ettiği","color":"amber"},{"term":"Hayâ","definition":"Kişinin çirkin davranışlardan rahatsız olup onları terk etmesi ve utanma duyusudur.","highlightKeyword":"çirkin davranışlardan rahatsız olup","color":"emerald"},{"term":"Adabımuaşeret","definition":"Görgü kuralları anlamına gelir ve edeb kelimesinin çoğulu olan adap sözcüğünden türetilmiştir.","highlightKeyword":"Görgü kuralları","color":"sky"},{"term":"Takva","definition":"Yüce Allah’a karşı gelmekten sakınmak ve O'nun emirlerine titizlikle uymak demektir.","highlightKeyword":"Yüce Allah’a karşı gelmekten","color":"rose"},{"term":"Ziynet","definition":"İnsanın ahlakını güzelleştiren, onu zarifleştiren ve Allah katında değerli kılan süstür.","highlightKeyword":"ahlakını güzelleştiren","color":"violet"},{"term":"Arsızlık","definition":"Utanma duygusunu yitirmek anlamına gelir ve insanı çirkinleştirerek kötülüğe sürükler.","highlightKeyword":"Utanma duygusunu yitirmek","color":"orange"},{"term":"İbadet","definition":"Yüce Allah'ın rızasını kazanmak amacıyla O'nun koyduğu ilke ve prensiplere uymaktır.","highlightKeyword":"Yüce Allah'ın rızasını","color":"amber"},{"term":"Hikmet","definition":"Kur'an ve sünnet çizgisinde hayatı anlamlandırma ve doğru kararlar verme yeteneğidir.","highlightKeyword":"hayatı anlamlandırma","color":"emerald"},{"term":"Zayıf Karakter","definition":"Kötülüğe kötülükle karşılık vermeyi ilke edinen kişilik yapısıdır.","highlightKeyword":"Kötülüğe kötülükle karşılık vermeyi","color":"sky"},{"term":"Hayâ Timsali","definition":"Davranışları ve sözleriyle utangaçlık ve iffet ölçülerini en üst düzeyde yaşayan örnek şahsiyettir.","highlightKeyword":"iffet ölçülerini","color":"rose"}],"sections":[{"title":"1. İslam Ahlakının Temeli Olarak Edep","subtitle":"Edebin tanımı, kapsamı ve Müslüman hayatındaki vazgeçilmez yeri.","themeColor":"sky","items":[{"label":"Yaratılış Gayesi","text":"Yüce Allah insanı kendisine kulluk etmesi için yaratmış ve hayatın her alanında ahlaki kurallara uymasını istemiştir. Kur'an-ı Kerim'de sınanmak amacıyla hayatın ve ölümün yaratıldığı açıkça ifade edilir.","highlightWords":["kulluk etmesi","ahlaki kurallara"]},{"label":"Edep Kavramının Anlamı","text":"Edep kelimesi sözlükte iyi tutum, alışkanlık, incelik ve kibarlık gibi anlamlara gelir. Bir ahlak terimi olarak ise kişinin niyet, söz ve davranışlarının her haliyle güzel olmasını ifade eder.","highlightWords":["iyi tutum","güzel olmasını"]},{"label":"Toplumsal Düzen","text":"Edep, toplumda uyulması gereken kuralları kapsar ve insanı utanılacak durumlara düşmekten korur. Bu erdem sayesinde insanlar arası ilişkiler hakkaniyet ve nezaket çerçevesinde yürütülür.","highlightWords":["uyulması gereken kuralları","nezaket çerçevesinde"]},{"label":"Adabımuaşeret Uyumu","text":"Edep kavramı görgü kuralları veya adabımuaşeret ile eş anlamlılık gösterir. Adap kelimesi edebin çoğulu olarak günlük yaşamdaki nezaket kurallarını temsil eder.","highlightWords":["görgü kuralları","adabımuaşeret"]}]},{"title":"2. Hayâ Duygusunun Ahlaki Değeri","subtitle":"Hayânın tanımı, imanla bağları ve insanı kötülükten koruyan yönü.","themeColor":"rose","items":[{"label":"Hayâ Tanımı","text":"Hayâ sözlükte utangaçlık ve utanma anlamlarına gelirken ahlaki terim olarak çirkin davranışlardan rahatsız olup onları terk etmektir. Kişi kötü bir işi yapmaktan dolayı derin bir sıkıntı duyar.","highlightWords":["utanma","çirkin davranışlardan rahatsız olup"]},{"label":"İmanın Parçası","text":"Hz. Muhammed imanın yetmiş küsur parça olduğunu ve hayânın da imandan bir parça olduğunu bildirmiştir. İslam ahlakının özünün hayâ olduğu hadislerle açıkça vurgulanmıştır.","highlightWords":["imandan bir parça","İslam ahlakının özü"]},{"label":"Zariflik ve Ziynet","text":"Hayâ insanı zarifleştiren ve Allah katında değerli kılan manevi bir ziynettir. Arsızlık insanı çirkinleştirirken hayâ her nerede olursa olsun kişiye zariflik kazandırır.","highlightWords":["zarifleştiren","manevi bir ziynettir"]},{"label":"Takva Elbisesi","text":"Kur'an-ı Kerim'de takva elbisesinden bahsedilir ve İslam âlimleri bunu hayâ ile ilişkilendirmiştir. Takva elbisesine bürünen kimse edep sınırlarını koruyarak kötülüklerden uzak durur.","highlightWords":["takva elbisesi","kötülüklerden uzak durur"]}]},{"title":"3. Hz. Muhammed'in Edep ve Hayâ Örnekliği","subtitle":"Peygamberimizin örnek ahlakı ve insan ilişkilerindeki nezaketi.","themeColor":"violet","items":[{"label":"Güzel Ahlakın Tamamlayıcısı","text":"Peygamberimiz ben ancak güzel ahlakı tamamlamak için gönderildim buyurarak misyonunu özetlemiştir. O, edep ve hayâ bakımından tüm insanlık için en güzel örneği teşkil eder.","highlightWords":["güzel ahlakı tamamlamak","en güzel örneği"]},{"label":"Kaba Sözden Uzak Durma","text":"Enes b. Malik Peygamberimizin asla hakaret etmediğini ve kaba söz söylemediğini aktarmıştır. O, birini uyaracağı zaman bile kırıcı olmaktan kaçınarak nazik bir üslup kullanmıştır.","highlightWords":["hakaret etmediğini","nazik bir üslup"]},{"label":"İlahi Bilinçle Yaşamak","text":"Peygamberimizin Yüce Allah’a karşı edebi, her an O’nun huzurunda bulunduğu bilincine dayanır. O, şah damarımızdan daha yakın olan Rabbimizin huzurunda daima edeple hareket etmiştir.","highlightWords":["huzurunda bulunduğu","şah damarımızdan daha yakın"]},{"label":"Ev Yaşamında Nezaket","text":"Peygamberimiz evinde geç saatlere kadar oturan misafirlerine rahatsızlığını söylemekten hayâ ederdi. Bu durum vahiy yoluyla bildirilmiş ve toplumsal ilişkilerde ölçü konulmuştur.","highlightWords":["rahatsızlığını söylemekten","vahiy yoluyla bildirilmiş"]}]},{"title":"4. Günlük Hayatta Adabımuaşeret Kuralları","subtitle":"Toplumsal yaşamda uyulması gereken görgü ve nezaket esasları.","themeColor":"amber","items":[{"label":"Büyüklere ve Küçüklere Yaklaşım","text":"Büyüklerimize saygılı, küçüklere ise şefkatli ve merhametli olmak İslam edebinin temel gereğidir. Komşu, akraba ve büyükleri ziyaret etmek toplumsal bağları kuvvetlendirir.","highlightWords":["saygılı","şefkatli ve merhametli"]},{"label":"Selamlaşma ve Güzel Söz","text":"İnsanlarla selamlaşmak, onlarla iyi geçinmek ve güzel sözlerle hitap etmek iletişim kurallarındandır. Misafirleri güler yüz ve tatlı dille ağırlamak ev sahibinin edep göstergesidir.","highlightWords":["selamlaşmak","güler yüz ve tatlı dille"]},{"label":"Sözünde Durma ve Sıra Bekleme","text":"Verilen sözlerin mutlaka yerine getirilmesi güvenilir Müslüman kimliğinin temelidir. Toplumsal alanlarda sıra varsa öne geçmeye çalışmadan sabırla beklemek görgü kuralıdır.","highlightWords":["sabırla beklemek"]},{"label":"Çevre ve Kişisel Temizlik","text":"Evini ve çevresini temiz tutmak, yemekten önce ve sonra elleri yıkamak temizlik bilincini yansıtır. Bu kurallar hem bedensel sağlığı korur hem de kulluk bilincini tamamlar.","highlightWords":["temiz tutmak","elleri yıkamak"]}]},{"title":"5. Hayâsızlığın Sonuçları ve Uyarılar","subtitle":"Utanma duygusunun yitirilmesinin birey ve toplum üzerindeki tehlikeleri.","themeColor":"emerald","items":[{"label":"Utanma Duygusunun Evrenselliği","text":"İnsanlık ilk günden beri bütün peygamberlerin üzerinde ittifak ettiği bir söz bilir. Şayet utanmıyorsan dilediğini yap hadisi şerifi hayâsızlığın getireceği kötülükleri bildirir.","highlightWords":["utanmıyorsan dilediğini yap","bütün peygamberlerin"]},{"label":"Ar ve Hayâ Perdesinin Yırtılması","text":"Hayâsı olmayan kişiler edebe aykırı davranışlardan rahatsızlık duymaz ve pişmanlık hissetmez. Atalarımız bu durumu Allah’tan korkmaz kuldan utanmaz şeklinde nitelendirmiştir.","highlightWords":["rahatsızlık duymaz"]},{"label":"Nefsin Arzularına Boyun Eğme","text":"Hayâdan uzaklaşan bir kimseyi kötülükten ve haramdan alıkoyacak hiçbir engel kalmaz. Bu tür kişiler sadece nefsinin arzularına boyun eğerek yanlış yollara saparlar.","highlightWords":["haramdan alıkoyacak","nefsinin arzularına"]},{"label":"İyilik ve Kötülük Dengesi","text":"Zayıf karakterli kimseler gibi kötülüğe kötülükle karşılık verilmemelidir. Bilakis iyilik yapanlara iyilikle, kötülük yapanlara ise zulmetmemeyle karşılık verilmesi emredilmiştir.","highlightWords":["kötülüğe kötülükle karşılık","zulmetmemeyle karşılık"]}]}],"comparisonTable":{"title":"Edep ve Arsızlık Kavramlarının Karşılaştırılması","headers":["Karşılaştırma Ölçütü","Edep ve Hayâ Sahibi Kişi","Hayâsız ve Arsız Kişi"],"rows":[["Davranış Tepkisi","Çirkin ve kaba davranışlardan rahatsız olur.","Kötü davranışlardan hiçbir rahatsızlık duymaz."],["Toplumsal Uyum","Toplum kurallarına uyar ve erdemli yaşar.","Kuralları hiçe sayar ve bencilce hareket eder."],["Pişmanlık Hissi","Yaptığı hatalardan dolayı vicdan azabı çeker.","Yüzü kızarmaz ve asla pişmanlık hissetmez."],["Kötülükten Korunma","Takva elbisesi sayesinde kötülükten korunur.","Nefsinin arzularına boyun eğerek harama yönelir."]]},"criticalPoints":[{"title":"Edep ile Adabımuaşeret İlişkisi","description":"Edep genel bir ahlak prensibi iken adabımuaşeret bu prensibin günlük yaşamdaki görgü kuralları olarak somutlaşmış halidir."},{"title":"Zayıf Karakterli İnsan Tutumu","description":"Sen bana kötülük yaparsan ben de sana zulmederim diyen kimseler İslam'ın önerdiği erdemli duruşa sahip olamazlar."},{"title":"Takva ve Hayâ Bağlantısı","description":"Takva Allah'a saygı duymak ve sakınmak demektir; bu bilinç insanı edep ve hayâ sahibi yaparak korur."},{"title":"Hayânın İmandaki Yeri","description":"Hayâ imanın bir parçasıdır ve hayâsızlık ile iman olgunluğu bir arada bulunamaz."}],"notebookNotes":[{"groupTitle":"Edep ve Hayânın Temelleri","points":["İslam ahlakının özünü edep ve hayâ kavramları oluşturur.","Edep toplumun iyi kabul ettiği kurallara uygun davranma erdemidir.","Hayâ kişinin çirkin işlerden rahatsız olup utanma duyumuzu diri tutmasıdır."]},{"groupTitle":"Peygamberimizin Örnekliği","points":["Peygamberimiz güzel ahlakı tamamlamak için gönderilen en büyük hayâ timsalidir.","O, asla hakaret etmemiş ve kaba söz söylemeyerek en güzel üslubu kullanmıştır.","Müslümanlar ilişkilerinde Hz. Muhammed'in örnek ahlakını rehber edinmelidir."]},{"groupTitle":"Günlük Hayat Kuralları","points":["Adabımuaşeret kuralları toplumda huzuru ve karşılıklı saygıyı sağlar.","Büyüklere saygı, küçüklere şefkat göstermek İslam edebinin gereğidir.","Verilen sözleri tutmak ve temizliğe dikkat etmek Müslüman kimliğinin parçasıdır."]}],"footerQuote":"Edep ve hayâ, insanın ahlakını güzelleştiren ve onu Allah katında değerli kılan en güzel manevi ziynettir."}</script>
+</body>
+</html>

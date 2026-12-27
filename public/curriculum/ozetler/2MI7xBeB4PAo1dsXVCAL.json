@@ -1,0 +1,337 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "topic",
+    "header": {
+      "grade": "7. Sınıf",
+      "courseTitle": "Temel Dini Bilgiler 2",
+      "unitTitle": "4. ÜNİTE İSLAM VE GÜNLÜK HAYAT",
+      "title": "3. Nimetlerin Kadrini Bilmek: Şükür",
+      "subtitle": "Yüce Allah'ın verdiği sayısız nimete karşı kalp, dil ve beden ile gösterilen teşekkür bilinci.",
+      "mottoOrQuote": {
+        "label": "Ayet Meali",
+        "text": "Yalnız Allah’a ibadet et ve şükredenlerden ol.",
+        "source": "Zümer suresi, 66. ayet."
+      }
+    },
+    "concepts": [
+      {
+        "term": "Şükür",
+        "definition": "Allah’ın verdiği sayısız nimetin O’nun sonsuz iyiliğinin sonucu olduğunu fark ederek kalp, dil ve beden ile teşekkür etmektir.",
+        "highlightKeyword": "kalp, dil ve beden",
+        "color": "amber"
+      },
+      {
+        "term": "İnfak",
+        "definition": "Müslümanın Allah’ın rızasını kazanmak için servetinden ihtiyaç sahiplerine harcamada bulunması ve yardımlaşmasıdır.",
+        "highlightKeyword": "ihtiyaç sahiplerine harcamada",
+        "color": "emerald"
+      },
+      {
+        "term": "Sadaka",
+        "definition": "Allah’ın sevgisini kazanmak amacıyla yapılan her türlü maddi ve manevi iyilik, yardım ve güzel davranıştır.",
+        "highlightKeyword": "maddi ve manevi",
+        "color": "sky"
+      },
+      {
+        "term": "Nankörlük",
+        "definition": "Yüce Allah’ın verdiği nimetlerin asıl sahibini unutmak ve yapılan iyiliklerin kıymetini bilmeyerek inkâr etmektir.",
+        "highlightKeyword": "asıl sahibini unutmak",
+        "color": "rose"
+      },
+      {
+        "term": "Kulluk Bilinci",
+        "definition": "İnsanın kendisini yaratan ve yaşatan Rabbine karşı sorumluluklarının farkında olması ve O'na boyun eğmesidir.",
+        "highlightKeyword": "sorumluluklarının farkında",
+        "color": "violet"
+      },
+      {
+        "term": "Fıtrat",
+        "definition": "İnsanın doğuştan sahip olduğu saf, temiz yaratılış özellikleri ve hakikati kabul etme eğilimidir.",
+        "highlightKeyword": "doğuştan sahip olduğu",
+        "color": "orange"
+      },
+      {
+        "term": "Sabır",
+        "definition": "İnsanın başına gelen sıkıntılar karşısında sızlanmadan direnmesi ve Allah’ın rızasını gözetmesidir.",
+        "highlightKeyword": "sıkıntılar karşısında sızlanmadan",
+        "color": "amber"
+      },
+      {
+        "term": "Hamd",
+        "definition": "Bütün övgülerin ve şükrün yalnızca Yüce Allah’â mahsus olduğunu bilerek O’nu yüceltmektir.",
+        "highlightKeyword": "yalnızca Yüce Allah’a",
+        "color": "emerald"
+      },
+      {
+        "term": "Bereket",
+        "definition": "Nimetlerin kıymetinin bilinmesi ve yerinde harcanmasıyla birlikte artması, bolluk ve huzur bulmasıdır.",
+        "highlightKeyword": "artması, bolluk ve huzur",
+        "color": "sky"
+      },
+      {
+        "term": "Teşekkür",
+        "definition": "İyiliği ve ikramı görülen kişilere duyulan minnettarlığın sözlü veya fiili olarak ifade edilmesidir.",
+        "highlightKeyword": "minnettarlığın sözlü",
+        "color": "rose"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Şükrün Anlamı ve Kapsamı",
+        "subtitle": "Şükür kavramının tanımı, kapsamı ve Allah'a ibadetle olan ilişkisi.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "Şükrün Tanımı",
+            "text": "Şükür, Allah’ın verdiği sayısız nimetin O’nun sonsuz bağışının sonucu olduğunu bilerek kalp, dil ve beden ile teşekkür etmektir. Müslüman, kendisini yaratıp yaşatan Yüce Allah’a gönülden şükreder.",
+            "highlightWords": [
+              "sayısız nimetin",
+              "kalp, dil ve beden"
+            ]
+          },
+          {
+            "label": "İbadetlerle Şükür",
+            "text": "Müslümanlar namaz, oruç, zekât ve hac gibi ibadetler vesilesiyle Allah’a olan şükürlerini en güzel şekilde ifade ederler. Kur'an-ı Kerim'de şükretmenin yolunun sadece O'na ibadet etmekten geçtiği açıkça bildirilir.",
+            "highlightWords": [
+              "namaz, oruç, zekât ve hac",
+              "ibadet etmekten"
+            ]
+          },
+          {
+            "label": "Peygamberlerin Şükrü",
+            "text": "Kur'an-ı Kerim'de peygamberlerin en belirgin özelliklerinden birinin kendilerine verilen nimetler için şükretmeleri olduğu anlatılır. Örneğin Hz. Nuh çok şükreden bir kul olarak övülmüş, Hz. İbrahim, Hz. Davud ve Hz. Süleyman da nimetlere şükretmiştir.",
+            "highlightWords": [
+              "çok şükreden",
+              "nimetlere şükretmiştir"
+            ]
+          },
+          {
+            "label": "Şükrün Maddi ve Manevi Karşılığı",
+            "text": "Kim şükrederse kendi iyiliği için şükretmiş olur, nankörlük eden ise Allah'a zarar veremez çünkü O'nun lütuf ve keremi pek çoktur. Yüce Allah şükreden kullarına verdiği nimetleri artıracağını da vadetmektedir.",
+            "highlightWords": [
+              "kendi iyiliği",
+              "nimetleri artıracağını"
+            ]
+          },
+          {
+            "label": "Hz. Muhammed'in Örnekliği",
+            "text": "Peygamber Efendimiz kendisine bağışlama müjdesi verildiği hâlde geceleri ayakları şişinceye kadar ibadet etmiştir. Bu durumun sebebini soranlara Allah’a şükreden bir kul olmama gayesiyle cevap vermiştir.",
+            "highlightWords": [
+              "ayakları şişinceye kadar",
+              "şükreden bir kul"
+            ]
+          },
+          {
+            "label": "Kulluk Bilinci ve Fıtrat",
+            "text": "İnsan yaradılışı gereği şükretme ihtiyacı hisseder ve fıtratını koruduğu sürece kendisine yapılan küçük iyiliklere bile borçlu hisseder. Bütün nimetleri veren Rabbine karşı şükretmemek ise kulluk bilinciyle bağdaşmaz.",
+            "highlightWords": [
+              "yaradılışı gereği",
+              "kulluk bilinciyle"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. İnsanlara Teşekkür Etmek ve İyilik",
+        "subtitle": "İnsanlara teşekkür etmenin Allah'a şükürle olan doğrudan bağı.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "İnsanlara Teşekkür",
+            "text": "Müslüman, kendisine sayısız nimetler veren Rabbine şükretmenin yanında iyiliğini gördüğü insanlara da teşekkür etmelidir. İnsanlara teşekkür etmek ile Allah’a şükretmek arasında çok güçlü bir bağ bulunmaktadır.",
+            "highlightWords": [
+              "iyiliğini gördüğü insanlara",
+              "güçlü bir bağ"
+            ]
+          },
+          {
+            "label": "Hadis-i Şerif Vurgusu",
+            "text": "Hz. Peygamber bu konudaki hassasiyeti ifade ederken insanlara teşekkür etmeyenin Allah’a da şükretmeyeceğini belirtmiştir. İnsana iyilikte bulunana teşekkür etmek İslam ahlakının temel gerekliliklerinden biridir.",
+            "highlightWords": [
+              "insanlara teşekkür etmeyen",
+              "İslam ahlakının"
+            ]
+          },
+          {
+            "label": "Teşekkür Etme Yolu",
+            "text": "Peygamber Efendimiz, kendisine bir iyilik yapılan kimsenin iyiliği yapana hayır duada bulunmasını öğütlemiştir. İyilik yapan kişiye Allah seni hayırla mükâfatlandırsın demek en güzel övgü ve teşekkür şeklidir.",
+            "highlightWords": [
+              "hayır duada",
+              "Allah seni hayırla mükâfatlandırsın"
+            ]
+          },
+          {
+            "label": "Yardımlaşma İbadetleri",
+            "text": "Zekât, sadaka, kurban ve infak gibi yardımlaşma ibadetleri nimetleri veren Yüce Allah’a şükretme anlamını içinde barındırır. Bu ibadetler toplumsal dayanışmayı güçlendirirken şükür borcunu da ödemeyi sağlar.",
+            "highlightWords": [
+              "yardımlaşma ibadetleri",
+              "toplumsal dayanışmayı"
+            ]
+          },
+          {
+            "label": "Nankörlüğün Sonucu",
+            "text": "Kendisine bir ikramda bulunulan kişi karşılığını vermeli, bulamazsa övgüde bulunarak şükran borcunu yerine getirmelidir. İyiliği gizlemek ve teşekkür etmemek nankörlük olarak kabul edilmiştir.",
+            "highlightWords": [
+              "şükran borcunu",
+              "nankörlük olarak"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Nimete Şükür ve Belaya Sabır",
+        "subtitle": "Müminin hayatındaki sevinç ve sıkıntı dengesi.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Sabır ve Şükür Dengesi",
+            "text": "Peygamber Efendimiz belaya sabretmenin de nimete şükretmenin de mümine sevap kazandırdığını bildirmiştir. İnsan her zaman rahatlık içinde olmayabilir ve kimi zaman hayatında bazı sıkıntılarla karşılaşabilir.",
+            "highlightWords": [
+              "belaya sabretmenin",
+              "sevap kazandırdığını"
+            ]
+          },
+          {
+            "label": "Müminin Hayret Verici Hali",
+            "text": "Müminin işi gerçekten hayret vericidir çünkü onun her işi kendisi hakkında hayırlıdır. Sevindirici bir işle karşılaşınca şükreder, üzücü bir işle karşılaşınca ise sabreder ve bu durum onun için hayır olur.",
+            "highlightWords": [
+              "hayırlıdır",
+              "şükreder"
+            ]
+          },
+          {
+            "label": "Kâinatın Şükrü",
+            "text": "Aldığımız nefeste, işittiğimiz seste ve gördüğümüz güzellikte bu kabiliyetleri veren Allah’ı anmalıyız. Sadece biz değil göklerde ve yerde bulunan bütün varlıklar hamd ile Allah’a minnettarlıklarını dile getirmektedir.",
+            "highlightWords": [
+              "bütün varlıklar hamd ile",
+              "Allah’ı anmalıyız"
+            ]
+          },
+          {
+            "label": "Kâinatın Parçası Olmak",
+            "text": "Âcizliğimizin farkına varmalı ve bize bu hayatı lütfettiği için Yüce Allah’a derin bir şükran duymalıyız. Böylece Yüce Allah’a hamdeden kullar olarak bütün kâinatın anlamlı bir parçası hâline gelebiliriz.",
+            "highlightWords": [
+              "Âcizliğimizin farkına",
+              "anlamlı bir parçası"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Şükür Bilincinin Geliştirilmesi",
+        "subtitle": "Günlük hayatta şükür bilincini yaşatmanın yolları.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "Dil ile Şükretmek",
+            "text": "Müslüman insan, gün içinde Elhamdülillah ve Allah’a şükürler olsun diyerek dil ile daima şükrünü ifade eder. Bu güzel sözler kalpteki imanın ve nimete duyulan minnettarlığın dışa yansımasıdır.",
+            "highlightWords": [
+              "Elhamdülillah",
+              "dil ile daima"
+            ]
+          },
+          {
+            "label": "Beden ile Şükretmek",
+            "text": "Bedenî şükür, Allah'ın verdiği azaları ve sağlığı O'nun rızasına uygun yönlerde kullanmaktır. Namaz kılmak ve oruç tutmak bedenle yapılan şükrün en güzel örnekleri arasında yer alır.",
+            "highlightWords": [
+              "Bedenî şükür",
+              "O'nun rızasına"
+            ]
+          },
+          {
+            "label": "Nimetin Kıymeti",
+            "text": "Elindeki imkânların kıymetini bilmek ve onları israf etmeden kullanmak şükrün gereğidir. Nimetin kadrini bilen insan, sahip olduğu imkânları başkalarıyla paylaşarak çoğaltır.",
+            "highlightWords": [
+              "kıymetini bilmek",
+              "israf etmeden"
+            ]
+          },
+          {
+            "label": "Kul Bilinci",
+            "text": "Şükreden kul bilir ki sahip olduğu her şey kendisine emanet olarak verilmiştir. Emaneti veren sahibine karşı sorumluluk bilinciyle hareket etmek gerçek şükrün ta kendisidir.",
+            "highlightWords": [
+              "emanet olarak",
+              "sorumluluk bilinciyle"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Müminin Karşılaştığı Durumlar ve Tavırlar",
+      "headers": [
+        "Karşılaşma Durumu",
+        "Örnek Durum",
+        "Gösterilmesi Gereken Tavır"
+      ],
+      "rows": [
+        [
+          "Sevindirici Durum",
+          "Bir nimete kavuşma veya başarı elde etme.",
+          "Yüce Allah’a şükretmek ve nimetin kıymetini bilmek."
+        ],
+        [
+          "Üzücü Durum",
+          "Sıkıntı, hastalık veya zorluklarla karşılaşma.",
+          "Sabırlı olmak, ümidini kaybetmemek ve Allah'a sığınmak."
+        ],
+        [
+          "Genel Yaşam",
+          "Günlük rutin işler ve olağan hayat akışı.",
+          "Daima hamdetmek, kulluk bilincini korumak ve paylaşmak."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "Şükür ve İnsanlara Teşekkür İlişkisi",
+        "description": "İnsanlara teşekkür etmeyen kimse Allah'a da şükretmiş sayılmaz; çünkü iyiliği insandan bilip teşekkür etmek Allah'a şükretmenin bir basamağıdır."
+      },
+      {
+        "title": "Nimete Karşı Nankörlük",
+        "description": "Nimetin asıl sahibini unutmak ve O'nu anmamak nankörlüktür; bu durum insanın elindeki nimetin bereketini azaltır."
+      },
+      {
+        "title": "Sabır ve Şükrün Birlikteliği",
+        "description": "Mümin rahatlıkta şükür, sıkıntıda sabır göstererek her durumda sevap kazanır ve hayatını dengeli bir şekilde sürdürür."
+      },
+      {
+        "title": "İbadetlerin Şükür Anlamı",
+        "description": "Namaz, oruç, zekât ve infak gibi ibadetler sadece birer şekil değil, aynı zamanda Allah'ın verdiklerine karşı fiili şükür ifadeleridir."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Şükrün Mahiyeti",
+        "points": [
+          "Şükür, Allah'ın verdiği sayısız nimete kalp, dil ve beden ile teşekkür etmektir.",
+          "Müslüman ibadetler vasıtasıyla Allah'a olan şükrünü en güzel şekilde yerine getirir.",
+          "Peygamberler verdikleri nimetler için Allah'a çokça şükreden kullar olmuştur."
+        ]
+      },
+      {
+        "groupTitle": "İnsanlara Teşekkür ve Ahlak",
+        "points": [
+          "İnsanlara teşekkür etmeyen kimse Yüce Allah'a da şükretmiş olmaz.",
+          "İyilik yapana en güzel teşekkür hayır duada bulunmaktır.",
+          "Zekât, sadaka ve infak gibi yardımlaşmalar nimete karşı şükür anlamı taşır."
+        ]
+      },
+      {
+        "groupTitle": "Sabır ve Şükür Dengesi",
+        "points": [
+          "Mümin sevinçli anında şükreder, sıkıntılı anında ise sabreder.",
+          "Kâinattaki bütün varlıklar hamd ile Allah'a minnettarlık duymaktadır.",
+          "Her durumda Allah'a yönelmek müminin temel özelliğidir."
+        ]
+      }
+    ],
+    "footerQuote": "Verilen her nefes ve nimet için şükreden kul, kâinatın huzurlu ve anlamlı bir parçası olur."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>3. Nimetlerin Kadrini Bilmek: Şükür — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 7. Sınıf<br/>Temel Dini Bilgiler 2</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">3. Nimetlerin Kadrini Bilmek: Şükür</div>\n        <div class=\"subtitle-banner\">✨ Yüce Allah&#39;ın verdiği sayısız nimete karşı kalp, dil ve beden ile gösterilen teşekkür bilinci.</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Ayet Meali:</strong> “Yalnız Allah’a ibadet et ve şükredenlerden ol.” <em>(Zümer suresi, 66. ayet.)</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">10 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Şükür</span>\n                <div>Allah’ın verdiği sayısız nimetin O’nun sonsuz iyiliğinin sonucu olduğunu fark ederek <mark>kalp, dil ve beden</mark> ile teşekkür etmektir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">İnfak</span>\n                <div>Müslümanın Allah’ın rızasını kazanmak için servetinden <mark>ihtiyaç sahiplerine harcamada</mark> bulunması ve yardımlaşmasıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Sadaka</span>\n                <div>Allah’ın sevgisini kazanmak amacıyla yapılan her türlü <mark>maddi ve manevi</mark> iyilik, yardım ve güzel davranıştır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Nankörlük</span>\n                <div>Yüce Allah’ın verdiği nimetlerin <mark>asıl sahibini unutmak</mark> ve yapılan iyiliklerin kıymetini bilmeyerek inkâr etmektir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Kulluk Bilinci</span>\n                <div>İnsanın kendisini yaratan ve yaşatan Rabbine karşı <mark>sorumluluklarının farkında</mark> olması ve O&#39;na boyun eğmesidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Fıtrat</span>\n                <div>İnsanın <mark>doğuştan sahip olduğu</mark> saf, temiz yaratılış özellikleri ve hakikati kabul etme eğilimidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Sabır</span>\n                <div>İnsanın başına gelen <mark>sıkıntılar karşısında sızlanmadan</mark> direnmesi ve Allah’ın rızasını gözetmesidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Hamd</span>\n                <div>Bütün övgülerin ve şükrün yalnızca Yüce Allah’â mahsus olduğunu bilerek O’nu yüceltmektir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Bereket</span>\n                <div>Nimetlerin kıymetinin bilinmesi ve yerinde harcanmasıyla birlikte <mark>artması, bolluk ve huzur</mark> bulmasıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Teşekkür</span>\n                <div>İyiliği ve ikramı görülen kişilere duyulan <mark>minnettarlığın sözlü</mark> veya fiili olarak ifade edilmesidir.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. Şükrün Anlamı ve Kapsamı</div>\n        <p class=\"sec-sub\">Şükür kavramının tanımı, kapsamı ve Allah&#39;a ibadetle olan ilişkisi.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>Şükrün Tanımı:</strong> Şükür, Allah’ın verdiği <mark>sayısız nimetin</mark> O’nun sonsuz bağışının sonucu olduğunu bilerek <mark>kalp, dil ve beden</mark> ile teşekkür etmektir. Müslüman, kendisini yaratıp yaşatan Yüce Allah’a gönülden şükreder.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>İbadetlerle Şükür:</strong> Müslümanlar <mark>namaz, oruç, zekât ve hac</mark> gibi ibadetler vesilesiyle Allah’a olan şükürlerini en güzel şekilde ifade ederler. Kur&#39;an-ı Kerim&#39;de şükretmenin yolunun sadece O&#39;na <mark>ibadet etmekten</mark> geçtiği açıkça bildirilir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Peygamberlerin Şükrü:</strong> Kur&#39;an-ı Kerim&#39;de peygamberlerin en belirgin özelliklerinden birinin kendilerine verilen nimetler için şükretmeleri olduğu anlatılır. Örneğin Hz. Nuh <mark>çok şükreden</mark> bir kul olarak övülmüş, Hz. İbrahim, Hz. Davud ve Hz. Süleyman da <mark>nimetlere şükretmiştir</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Şükrün Maddi ve Manevi Karşılığı:</strong> Kim şükrederse <mark>kendi iyiliği</mark> için şükretmiş olur, nankörlük eden ise Allah&#39;a zarar veremez çünkü O&#39;nun lütuf ve keremi pek çoktur. Yüce Allah şükreden kullarına verdiği <mark>nimetleri artıracağını</mark> da vadetmektedir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">5</div>\n                <div class=\"list-content\"><strong>Hz. Muhammed&#39;in Örnekliği:</strong> Peygamber Efendimiz kendisine bağışlama müjdesi verildiği hâlde geceleri <mark>ayakları şişinceye kadar</mark> ibadet etmiştir. Bu durumun sebebini soranlara Allah’a <mark>şükreden bir kul</mark> olmama gayesiyle cevap vermiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">6</div>\n                <div class=\"list-content\"><strong>Kulluk Bilinci ve Fıtrat:</strong> İnsan <mark>yaradılışı gereği</mark> şükretme ihtiyacı hisseder ve fıtratını koruduğu sürece kendisine yapılan küçük iyiliklere bile borçlu hisseder. Bütün nimetleri veren Rabbine karşı şükretmemek ise <mark>kulluk bilinciyle</mark> bağdaşmaz.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. İnsanlara Teşekkür Etmek ve İyilik</div>\n        <p class=\"sec-sub\">İnsanlara teşekkür etmenin Allah&#39;a şükürle olan doğrudan bağı.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>İnsanlara Teşekkür:</strong> Müslüman, kendisine sayısız nimetler veren Rabbine şükretmenin yanında <mark>iyiliğini gördüğü insanlara</mark> da teşekkür etmelidir. İnsanlara teşekkür etmek ile Allah’a şükretmek arasında çok <mark>güçlü bir bağ</mark> bulunmaktadır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>Hadis-i Şerif Vurgusu:</strong> Hz. Peygamber bu konudaki hassasiyeti ifade ederken <mark>insanlara teşekkür etmeyen</mark>in Allah’a da şükretmeyeceğini belirtmiştir. İnsana iyilikte bulunana teşekkür etmek <mark>İslam ahlakının</mark> temel gerekliliklerinden biridir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>Teşekkür Etme Yolu:</strong> Peygamber Efendimiz, kendisine bir iyilik yapılan kimsenin iyiliği yapana <mark>hayır duada</mark> bulunmasını öğütlemiştir. İyilik yapan kişiye <mark>Allah seni hayırla mükâfatlandırsın</mark> demek en güzel övgü ve teşekkür şeklidir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>Yardımlaşma İbadetleri:</strong> Zekât, sadaka, kurban ve infak gibi <mark>yardımlaşma ibadetleri</mark> nimetleri veren Yüce Allah’a şükretme anlamını içinde barındırır. Bu ibadetler <mark>toplumsal dayanışmayı</mark> güçlendirirken şükür borcunu da ödemeyi sağlar.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">5</div>\n                <div class=\"list-content\"><strong>Nankörlüğün Sonucu:</strong> Kendisine bir ikramda bulunulan kişi karşılığını vermeli, bulamazsa övgüde bulunarak <mark>şükran borcunu</mark> yerine getirmelidir. İyiliği gizlemek ve teşekkür etmemek <mark>nankörlük olarak</mark> kabul edilmiştir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. Nimete Şükür ve Belaya Sabır</div>\n        <p class=\"sec-sub\">Müminin hayatındaki sevinç ve sıkıntı dengesi.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>Sabır ve Şükür Dengesi:</strong> Peygamber Efendimiz <mark>belaya sabretmenin</mark> de nimete şükretmenin de mümine <mark>sevap kazandırdığını</mark> bildirmiştir. İnsan her zaman rahatlık içinde olmayabilir ve kimi zaman hayatında bazı sıkıntılarla karşılaşabilir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Müminin Hayret Verici Hali:</strong> Müminin işi gerçekten hayret vericidir çünkü onun her işi kendisi hakkında <mark>hayırlıdır</mark>. Sevindirici bir işle karşılaşınca <mark>şükreder</mark>, üzücü bir işle karşılaşınca ise sabreder ve bu durum onun için hayır olur.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>Kâinatın Şükrü:</strong> Aldığımız nefeste, işittiğimiz seste ve gördüğümüz güzellikte bu kabiliyetleri veren <mark>Allah’ı anmalıyız</mark>. Sadece biz değil göklerde ve yerde bulunan <mark>bütün varlıklar hamd ile</mark> Allah’a minnettarlıklarını dile getirmektedir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>Kâinatın Parçası Olmak:</strong> <mark>Âcizliğimizin farkına</mark> varmalı ve bize bu hayatı lütfettiği için Yüce Allah’a derin bir şükran duymalıyız. Böylece Yüce Allah’a hamdeden kullar olarak bütün kâinatın <mark>anlamlı bir parçası</mark> hâline gelebiliriz.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. Şükür Bilincinin Geliştirilmesi</div>\n        <p class=\"sec-sub\">Günlük hayatta şükür bilincini yaşatmanın yolları.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>Dil ile Şükretmek:</strong> Müslüman insan, gün içinde <mark>Elhamdülillah</mark> ve Allah’a şükürler olsun diyerek <mark>dil ile daima</mark> şükrünü ifade eder. Bu güzel sözler kalpteki imanın ve nimete duyulan minnettarlığın dışa yansımasıdır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Beden ile Şükretmek:</strong> <mark>Bedenî şükür</mark>, Allah&#39;ın verdiği azaları ve sağlığı <mark>O&#39;nun rızasına</mark> uygun yönlerde kullanmaktır. Namaz kılmak ve oruç tutmak bedenle yapılan şükrün en güzel örnekleri arasında yer alır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Nimetin Kıymeti:</strong> Elindeki imkânların <mark>kıymetini bilmek</mark> ve onları <mark>israf etmeden</mark> kullanmak şükrün gereğidir. Nimetin kadrini bilen insan, sahip olduğu imkânları başkalarıyla paylaşarak çoğaltır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>Kul Bilinci:</strong> Şükreden kul bilir ki sahip olduğu her şey kendisine <mark>emanet olarak</mark> verilmiştir. Emaneti veren sahibine karşı <mark>sorumluluk bilinciyle</mark> hareket etmek gerçek şükrün ta kendisidir.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 Müminin Karşılaştığı Durumlar ve Tavırlar</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>Karşılaşma Durumu</th><th>Örnek Durum</th><th>Gösterilmesi Gereken Tavır</th></tr></thead>\n              <tbody><tr><td>Sevindirici Durum</td><td>Bir nimete kavuşma veya başarı elde etme.</td><td>Yüce Allah’a şükretmek ve nimetin kıymetini bilmek.</td></tr><tr><td>Üzücü Durum</td><td>Sıkıntı, hastalık veya zorluklarla karşılaşma.</td><td>Sabırlı olmak, ümidini kaybetmemek ve Allah&#39;a sığınmak.</td></tr><tr><td>Genel Yaşam</td><td>Günlük rutin işler ve olağan hayat akışı.</td><td>Daima hamdetmek, kulluk bilincini korumak ve paylaşmak.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>Şükür ve İnsanlara Teşekkür İlişkisi:</strong> İnsanlara teşekkür etmeyen kimse Allah&#39;a da şükretmiş sayılmaz; çünkü iyiliği insandan bilip teşekkür etmek Allah&#39;a şükretmenin bir basamağıdır.</div><div class=\"trap-card\"><strong>Nimete Karşı Nankörlük:</strong> Nimetin asıl sahibini unutmak ve O&#39;nu anmamak nankörlüktür; bu durum insanın elindeki nimetin bereketini azaltır.</div><div class=\"trap-card\"><strong>Sabır ve Şükrün Birlikteliği:</strong> Mümin rahatlıkta şükür, sıkıntıda sabır göstererek her durumda sevap kazanır ve hayatını dengeli bir şekilde sürdürür.</div><div class=\"trap-card\"><strong>İbadetlerin Şükür Anlamı:</strong> Namaz, oruç, zekât ve infak gibi ibadetler sadece birer şekil değil, aynı zamanda Allah&#39;ın verdiklerine karşı fiili şükür ifadeleridir.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“Verilen her nefes ve nimet için şükreden kul, kâinatın huzurlu ve anlamlı bir parçası olur.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"topic\",\"header\":{\"grade\":\"7. Sınıf\",\"courseTitle\":\"Temel Dini Bilgiler 2\",\"unitTitle\":\"4. ÜNİTE İSLAM VE GÜNLÜK HAYAT\",\"title\":\"3. Nimetlerin Kadrini Bilmek: Şükür\",\"subtitle\":\"Yüce Allah'ın verdiği sayısız nimete karşı kalp, dil ve beden ile gösterilen teşekkür bilinci.\",\"mottoOrQuote\":{\"label\":\"Ayet Meali\",\"text\":\"Yalnız Allah’a ibadet et ve şükredenlerden ol.\",\"source\":\"Zümer suresi, 66. ayet.\"}},\"concepts\":[{\"term\":\"Şükür\",\"definition\":\"Allah’ın verdiği sayısız nimetin O’nun sonsuz iyiliğinin sonucu olduğunu fark ederek kalp, dil ve beden ile teşekkür etmektir.\",\"highlightKeyword\":\"kalp, dil ve beden\",\"color\":\"amber\"},{\"term\":\"İnfak\",\"definition\":\"Müslümanın Allah’ın rızasını kazanmak için servetinden ihtiyaç sahiplerine harcamada bulunması ve yardımlaşmasıdır.\",\"highlightKeyword\":\"ihtiyaç sahiplerine harcamada\",\"color\":\"emerald\"},{\"term\":\"Sadaka\",\"definition\":\"Allah’ın sevgisini kazanmak amacıyla yapılan her türlü maddi ve manevi iyilik, yardım ve güzel davranıştır.\",\"highlightKeyword\":\"maddi ve manevi\",\"color\":\"sky\"},{\"term\":\"Nankörlük\",\"definition\":\"Yüce Allah’ın verdiği nimetlerin asıl sahibini unutmak ve yapılan iyiliklerin kıymetini bilmeyerek inkâr etmektir.\",\"highlightKeyword\":\"asıl sahibini unutmak\",\"color\":\"rose\"},{\"term\":\"Kulluk Bilinci\",\"definition\":\"İnsanın kendisini yaratan ve yaşatan Rabbine karşı sorumluluklarının farkında olması ve O'na boyun eğmesidir.\",\"highlightKeyword\":\"sorumluluklarının farkında\",\"color\":\"violet\"},{\"term\":\"Fıtrat\",\"definition\":\"İnsanın doğuştan sahip olduğu saf, temiz yaratılış özellikleri ve hakikati kabul etme eğilimidir.\",\"highlightKeyword\":\"doğuştan sahip olduğu\",\"color\":\"orange\"},{\"term\":\"Sabır\",\"definition\":\"İnsanın başına gelen sıkıntılar karşısında sızlanmadan direnmesi ve Allah’ın rızasını gözetmesidir.\",\"highlightKeyword\":\"sıkıntılar karşısında sızlanmadan\",\"color\":\"amber\"},{\"term\":\"Hamd\",\"definition\":\"Bütün övgülerin ve şükrün yalnızca Yüce Allah’â mahsus olduğunu bilerek O’nu yüceltmektir.\",\"highlightKeyword\":\"yalnızca Yüce Allah’a\",\"color\":\"emerald\"},{\"term\":\"Bereket\",\"definition\":\"Nimetlerin kıymetinin bilinmesi ve yerinde harcanmasıyla birlikte artması, bolluk ve huzur bulmasıdır.\",\"highlightKeyword\":\"artması, bolluk ve huzur\",\"color\":\"sky\"},{\"term\":\"Teşekkür\",\"definition\":\"İyiliği ve ikramı görülen kişilere duyulan minnettarlığın sözlü veya fiili olarak ifade edilmesidir.\",\"highlightKeyword\":\"minnettarlığın sözlü\",\"color\":\"rose\"}],\"sections\":[{\"title\":\"1. Şükrün Anlamı ve Kapsamı\",\"subtitle\":\"Şükür kavramının tanımı, kapsamı ve Allah'a ibadetle olan ilişkisi.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"Şükrün Tanımı\",\"text\":\"Şükür, Allah’ın verdiği sayısız nimetin O’nun sonsuz bağışının sonucu olduğunu bilerek kalp, dil ve beden ile teşekkür etmektir. Müslüman, kendisini yaratıp yaşatan Yüce Allah’a gönülden şükreder.\",\"highlightWords\":[\"sayısız nimetin\",\"kalp, dil ve beden\"]},{\"label\":\"İbadetlerle Şükür\",\"text\":\"Müslümanlar namaz, oruç, zekât ve hac gibi ibadetler vesilesiyle Allah’a olan şükürlerini en güzel şekilde ifade ederler. Kur'an-ı Kerim'de şükretmenin yolunun sadece O'na ibadet etmekten geçtiği açıkça bildirilir.\",\"highlightWords\":[\"namaz, oruç, zekât ve hac\",\"ibadet etmekten\"]},{\"label\":\"Peygamberlerin Şükrü\",\"text\":\"Kur'an-ı Kerim'de peygamberlerin en belirgin özelliklerinden birinin kendilerine verilen nimetler için şükretmeleri olduğu anlatılır. Örneğin Hz. Nuh çok şükreden bir kul olarak övülmüş, Hz. İbrahim, Hz. Davud ve Hz. Süleyman da nimetlere şükretmiştir.\",\"highlightWords\":[\"çok şükreden\",\"nimetlere şükretmiştir\"]},{\"label\":\"Şükrün Maddi ve Manevi Karşılığı\",\"text\":\"Kim şükrederse kendi iyiliği için şükretmiş olur, nankörlük eden ise Allah'a zarar veremez çünkü O'nun lütuf ve keremi pek çoktur. Yüce Allah şükreden kullarına verdiği nimetleri artıracağını da vadetmektedir.\",\"highlightWords\":[\"kendi iyiliği\",\"nimetleri artıracağını\"]},{\"label\":\"Hz. Muhammed'in Örnekliği\",\"text\":\"Peygamber Efendimiz kendisine bağışlama müjdesi verildiği hâlde geceleri ayakları şişinceye kadar ibadet etmiştir. Bu durumun sebebini soranlara Allah’a şükreden bir kul olmama gayesiyle cevap vermiştir.\",\"highlightWords\":[\"ayakları şişinceye kadar\",\"şükreden bir kul\"]},{\"label\":\"Kulluk Bilinci ve Fıtrat\",\"text\":\"İnsan yaradılışı gereği şükretme ihtiyacı hisseder ve fıtratını koruduğu sürece kendisine yapılan küçük iyiliklere bile borçlu hisseder. Bütün nimetleri veren Rabbine karşı şükretmemek ise kulluk bilinciyle bağdaşmaz.\",\"highlightWords\":[\"yaradılışı gereği\",\"kulluk bilinciyle\"]}]},{\"title\":\"2. İnsanlara Teşekkür Etmek ve İyilik\",\"subtitle\":\"İnsanlara teşekkür etmenin Allah'a şükürle olan doğrudan bağı.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"İnsanlara Teşekkür\",\"text\":\"Müslüman, kendisine sayısız nimetler veren Rabbine şükretmenin yanında iyiliğini gördüğü insanlara da teşekkür etmelidir. İnsanlara teşekkür etmek ile Allah’a şükretmek arasında çok güçlü bir bağ bulunmaktadır.\",\"highlightWords\":[\"iyiliğini gördüğü insanlara\",\"güçlü bir bağ\"]},{\"label\":\"Hadis-i Şerif Vurgusu\",\"text\":\"Hz. Peygamber bu konudaki hassasiyeti ifade ederken insanlara teşekkür etmeyenin Allah’a da şükretmeyeceğini belirtmiştir. İnsana iyilikte bulunana teşekkür etmek İslam ahlakının temel gerekliliklerinden biridir.\",\"highlightWords\":[\"insanlara teşekkür etmeyen\",\"İslam ahlakının\"]},{\"label\":\"Teşekkür Etme Yolu\",\"text\":\"Peygamber Efendimiz, kendisine bir iyilik yapılan kimsenin iyiliği yapana hayır duada bulunmasını öğütlemiştir. İyilik yapan kişiye Allah seni hayırla mükâfatlandırsın demek en güzel övgü ve teşekkür şeklidir.\",\"highlightWords\":[\"hayır duada\",\"Allah seni hayırla mükâfatlandırsın\"]},{\"label\":\"Yardımlaşma İbadetleri\",\"text\":\"Zekât, sadaka, kurban ve infak gibi yardımlaşma ibadetleri nimetleri veren Yüce Allah’a şükretme anlamını içinde barındırır. Bu ibadetler toplumsal dayanışmayı güçlendirirken şükür borcunu da ödemeyi sağlar.\",\"highlightWords\":[\"yardımlaşma ibadetleri\",\"toplumsal dayanışmayı\"]},{\"label\":\"Nankörlüğün Sonucu\",\"text\":\"Kendisine bir ikramda bulunulan kişi karşılığını vermeli, bulamazsa övgüde bulunarak şükran borcunu yerine getirmelidir. İyiliği gizlemek ve teşekkür etmemek nankörlük olarak kabul edilmiştir.\",\"highlightWords\":[\"şükran borcunu\",\"nankörlük olarak\"]}]},{\"title\":\"3. Nimete Şükür ve Belaya Sabır\",\"subtitle\":\"Müminin hayatındaki sevinç ve sıkıntı dengesi.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Sabır ve Şükür Dengesi\",\"text\":\"Peygamber Efendimiz belaya sabretmenin de nimete şükretmenin de mümine sevap kazandırdığını bildirmiştir. İnsan her zaman rahatlık içinde olmayabilir ve kimi zaman hayatında bazı sıkıntılarla karşılaşabilir.\",\"highlightWords\":[\"belaya sabretmenin\",\"sevap kazandırdığını\"]},{\"label\":\"Müminin Hayret Verici Hali\",\"text\":\"Müminin işi gerçekten hayret vericidir çünkü onun her işi kendisi hakkında hayırlıdır. Sevindirici bir işle karşılaşınca şükreder, üzücü bir işle karşılaşınca ise sabreder ve bu durum onun için hayır olur.\",\"highlightWords\":[\"hayırlıdır\",\"şükreder\"]},{\"label\":\"Kâinatın Şükrü\",\"text\":\"Aldığımız nefeste, işittiğimiz seste ve gördüğümüz güzellikte bu kabiliyetleri veren Allah’ı anmalıyız. Sadece biz değil göklerde ve yerde bulunan bütün varlıklar hamd ile Allah’a minnettarlıklarını dile getirmektedir.\",\"highlightWords\":[\"bütün varlıklar hamd ile\",\"Allah’ı anmalıyız\"]},{\"label\":\"Kâinatın Parçası Olmak\",\"text\":\"Âcizliğimizin farkına varmalı ve bize bu hayatı lütfettiği için Yüce Allah’a derin bir şükran duymalıyız. Böylece Yüce Allah’a hamdeden kullar olarak bütün kâinatın anlamlı bir parçası hâline gelebiliriz.\",\"highlightWords\":[\"Âcizliğimizin farkına\",\"anlamlı bir parçası\"]}]},{\"title\":\"4. Şükür Bilincinin Geliştirilmesi\",\"subtitle\":\"Günlük hayatta şükür bilincini yaşatmanın yolları.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"Dil ile Şükretmek\",\"text\":\"Müslüman insan, gün içinde Elhamdülillah ve Allah’a şükürler olsun diyerek dil ile daima şükrünü ifade eder. Bu güzel sözler kalpteki imanın ve nimete duyulan minnettarlığın dışa yansımasıdır.\",\"highlightWords\":[\"Elhamdülillah\",\"dil ile daima\"]},{\"label\":\"Beden ile Şükretmek\",\"text\":\"Bedenî şükür, Allah'ın verdiği azaları ve sağlığı O'nun rızasına uygun yönlerde kullanmaktır. Namaz kılmak ve oruç tutmak bedenle yapılan şükrün en güzel örnekleri arasında yer alır.\",\"highlightWords\":[\"Bedenî şükür\",\"O'nun rızasına\"]},{\"label\":\"Nimetin Kıymeti\",\"text\":\"Elindeki imkânların kıymetini bilmek ve onları israf etmeden kullanmak şükrün gereğidir. Nimetin kadrini bilen insan, sahip olduğu imkânları başkalarıyla paylaşarak çoğaltır.\",\"highlightWords\":[\"kıymetini bilmek\",\"israf etmeden\"]},{\"label\":\"Kul Bilinci\",\"text\":\"Şükreden kul bilir ki sahip olduğu her şey kendisine emanet olarak verilmiştir. Emaneti veren sahibine karşı sorumluluk bilinciyle hareket etmek gerçek şükrün ta kendisidir.\",\"highlightWords\":[\"emanet olarak\",\"sorumluluk bilinciyle\"]}]}],\"comparisonTable\":{\"title\":\"Müminin Karşılaştığı Durumlar ve Tavırlar\",\"headers\":[\"Karşılaşma Durumu\",\"Örnek Durum\",\"Gösterilmesi Gereken Tavır\"],\"rows\":[[\"Sevindirici Durum\",\"Bir nimete kavuşma veya başarı elde etme.\",\"Yüce Allah’a şükretmek ve nimetin kıymetini bilmek.\"],[\"Üzücü Durum\",\"Sıkıntı, hastalık veya zorluklarla karşılaşma.\",\"Sabırlı olmak, ümidini kaybetmemek ve Allah'a sığınmak.\"],[\"Genel Yaşam\",\"Günlük rutin işler ve olağan hayat akışı.\",\"Daima hamdetmek, kulluk bilincini korumak ve paylaşmak.\"]]},\"criticalPoints\":[{\"title\":\"Şükür ve İnsanlara Teşekkür İlişkisi\",\"description\":\"İnsanlara teşekkür etmeyen kimse Allah'a da şükretmiş sayılmaz; çünkü iyiliği insandan bilip teşekkür etmek Allah'a şükretmenin bir basamağıdır.\"},{\"title\":\"Nimete Karşı Nankörlük\",\"description\":\"Nimetin asıl sahibini unutmak ve O'nu anmamak nankörlüktür; bu durum insanın elindeki nimetin bereketini azaltır.\"},{\"title\":\"Sabır ve Şükrün Birlikteliği\",\"description\":\"Mümin rahatlıkta şükür, sıkıntıda sabır göstererek her durumda sevap kazanır ve hayatını dengeli bir şekilde sürdürür.\"},{\"title\":\"İbadetlerin Şükür Anlamı\",\"description\":\"Namaz, oruç, zekât ve infak gibi ibadetler sadece birer şekil değil, aynı zamanda Allah'ın verdiklerine karşı fiili şükür ifadeleridir.\"}],\"notebookNotes\":[{\"groupTitle\":\"Şükrün Mahiyeti\",\"points\":[\"Şükür, Allah'ın verdiği sayısız nimete kalp, dil ve beden ile teşekkür etmektir.\",\"Müslüman ibadetler vasıtasıyla Allah'a olan şükrünü en güzel şekilde yerine getirir.\",\"Peygamberler verdikleri nimetler için Allah'a çokça şükreden kullar olmuştur.\"]},{\"groupTitle\":\"İnsanlara Teşekkür ve Ahlak\",\"points\":[\"İnsanlara teşekkür etmeyen kimse Yüce Allah'a da şükretmiş olmaz.\",\"İyilik yapana en güzel teşekkür hayır duada bulunmaktır.\",\"Zekât, sadaka ve infak gibi yardımlaşmalar nimete karşı şükür anlamı taşır.\"]},{\"groupTitle\":\"Sabır ve Şükür Dengesi\",\"points\":[\"Mümin sevinçli anında şükreder, sıkıntılı anında ise sabreder.\",\"Kâinattaki bütün varlıklar hamd ile Allah'a minnettarlık duymaktadır.\",\"Her durumda Allah'a yönelmek müminin temel özelliğidir.\"]}],\"footerQuote\":\"Verilen her nefes ve nimet için şükreden kul, kâinatın huzurlu ve anlamlı bir parçası olur.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T19:15:56.142Z"
+}

@@ -1,0 +1,300 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "topic",
+    "header": {
+      "grade": "7. Sınıf",
+      "courseTitle": "Temel Dini Bilgiler 2",
+      "unitTitle": "4.ÜNİTE İSLAM VE GÜNLÜK HAYAT",
+      "title": "2. Dostluk ve Arkadaşlık",
+      "subtitle": "İslam ahlakında dostluk, kardeşlik hukuku, doğru arkadaş seçimi ve iyilik değerleri.",
+      "mottoOrQuote": {
+        "label": "Hadis-i Şerif",
+        "text": "Hiçbiriniz kendisi için istediğini kardeşi için de istemedikçe hakkıyla iman etmiş sayılmaz.",
+        "source": "Buhârî, Îmân, 7"
+      }
+    },
+    "concepts": [
+      {
+        "term": "Dostluk",
+        "definition": "İnsanların sevgi, güven, sadakat ve samimiyet temelinde kurdukları güçlü ve kalıcı bağdır.",
+        "highlightKeyword": "güçlü ve kalıcı bağdır",
+        "color": "amber"
+      },
+      {
+        "term": "Kardeşlik",
+        "definition": "Müslümanların aralarındaki bağın kan bağı kadar güçlü ve samimi olmasını ifade eden dini kavramdır.",
+        "highlightKeyword": "dini kavramdır",
+        "color": "emerald"
+      },
+      {
+        "term": "Ensar",
+        "definition": "Mekke'den göç eden muhacir Müslümanlara her şeylerini paylaşarak kucak açan Medineli Müslümanlardır.",
+        "highlightKeyword": "Medineli Müslümanlardır",
+        "color": "sky"
+      },
+      {
+        "term": "Muhacir",
+        "definition": "İslam'ı yaşamak uğruna Mekke'den Medine'ye göç eden ve her şeyini geride bırakan müminlerdir.",
+        "highlightKeyword": "Medine'ye göç eden",
+        "color": "rose"
+      },
+      {
+        "term": "Tevazu",
+        "definition": "Kibirden uzak durarak insanlarla sıcak, samimi ve alçakgönüllü ilişkiler kurma erdemidir.",
+        "highlightKeyword": "alçakgönüllü ilişkiler kurma",
+        "color": "violet"
+      },
+      {
+        "term": "Kibir",
+        "definition": "İnsanın kendini beğenmesi ve başkalarını küçük görerek yanına kimseyi yaklaştırmaması durumudur.",
+        "highlightKeyword": "kendini beğenmesi",
+        "color": "orange"
+      },
+      {
+        "term": "Takva",
+        "definition": "Allah'a karşı gelmekten sakınma, O'nun emirlerine uyup yasaklarından kaçınma duyarlılığıdır.",
+        "highlightKeyword": "Allah'a karşı gelmekten sakınma",
+        "color": "amber"
+      },
+      {
+        "term": "İyilik",
+        "definition": "İnsanın hayatının merkezine aldığı, her şartta karşılıksız olarak güzellik üretme çabasıdır.",
+        "highlightKeyword": "karşılıksız olarak",
+        "color": "emerald"
+      },
+      {
+        "term": "Zulüm",
+        "definition": "Haksızlık yapmak, başkalarının haklarına zarar vermek ve kötülük üzere yardımlaşmaktır.",
+        "highlightKeyword": "haksızlık yapmak",
+        "color": "sky"
+      },
+      {
+        "term": "Mazlum",
+        "definition": "Haksızlığa uğramış, zulüm görmüş ve yardıma ihtiyaç duyan masum insan demektir.",
+        "highlightKeyword": "Haksızlığa uğramış",
+        "color": "rose"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. İnsan ve Dostluk İhtiyacı",
+        "subtitle": "İnsanın yaratılışı gereği sosyal bir varlık olması ve dostluk bağlarının önemi.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "Yaratılış ve Toplum",
+            "text": "İnsan yaradılışı gereği hayatını bir topluluk içinde sürdürür ve tek başına bütün ihtiyaçlarını karşılayamaz. Toplum, insanlar arasındaki sevgi ve saygı bağlarıyla ayakta durur.",
+            "highlightWords": [
+              "yaradılışı gereği",
+              "sevgi ve saygı"
+            ]
+          },
+          {
+            "label": "Paylaşım ve Destek",
+            "text": "Hepimiz sırlarımızı, dertlerimizi ve sevinçlerimizi paylaşacağımız insanlara ihtiyaç duyarız. Canımız sıkıldığında dostlarımızı yanımızda bulmak hayatımızı güzelleştirir.",
+            "highlightWords": [
+              "sevinçlerimizi paylaşacağımız",
+              "hayatımızı güzelleştirir"
+            ]
+          },
+          {
+            "label": "Müminlerin Gerçek Dostu",
+            "text": "Kur'an-ı Kerim'de müminlerin gerçek dostunun Yüce Allah, Hz. Peygamber ve diğer müminler olduğu belirtilir. Allah iman edenleri karanlıklardan aydınlığa çıkarır.",
+            "highlightWords": [
+              "gerçek dostunun",
+              "karanlıklardan aydınlığa"
+            ]
+          },
+          {
+            "label": "İnkar Edenlerin Durumu",
+            "text": "Kur'an-ı Kerim inkârcıların dostunun ise şeytan olduğunu ve onların boş ümitlerle oyalandığını haber verir. Şeytan insanları peşinden sürükleyerek apaçık bir ziyana uğratır.",
+            "highlightWords": [
+              "inkârcıların dostunun",
+              "boş ümitlerle"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. İslam'da Kardeşlik Hukuku",
+        "subtitle": "Müslümanlar arasındaki kardeşlik bağı, İslam tarihi örnekleri ve fedakârlık bilinci.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "Müminler Kardeştir",
+            "text": "Kur'an-ı Kerim'de müminlerin ancak kardeş olduğu vurgulanarak aralarının düzeltilmesi emredilir. Bu durum dostluk bağının kan bağı kadar güçlü olması gerektiğini gösterir.",
+            "highlightWords": [
+              "kan bağı"
+            ]
+          },
+          {
+            "label": "Allah İçin Sevmek",
+            "text": "Müslümanlar birbirlerini sadece Allah rızası için severler ve Yüce Allah'ın hoşnutluğunu kazanmayı arzularlar. Hakiki iman, Müslüman kardeşlerimizi gözetmekten geçer."
+          },
+          {
+            "label": "Ensar ve Muhacir Kardeşliği",
+            "text": "Peygamberimiz Mekke Dönemi'ndeki zorluklardan sonra Medineli ensar ile Mekkeli muhacirler arasında kardeşlik bağı kurdu. Medineli Müslümanlar her şeyi paylaşarak destan yazdılar.",
+            "highlightWords": [
+              "ensar ile Mekkeli muhacirler"
+            ]
+          },
+          {
+            "label": "Yermük Savaşı Örneği",
+            "text": "Yermük Savaşı'nda yaralılar arasında su arayan Huzeyfe'nin şahit olduğu olay İslam ahlakının zirvesidir. Son nefesinde bile kardeşini kendine tercih eden bu insanlar bize örnek olur.",
+            "highlightWords": [
+              "Yermük Savaşı'nda",
+              "kardeşini kendine tercih"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Dost Seçimi ve Ahlaki Etki",
+        "subtitle": "Dostların insan üzerindeki etkileri, tevazu sahibi olma ve kötü alışkanlıklardan kaçınma.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Cana Yakınlık ve Tevazu",
+            "text": "Müslümanın güzel özelliklerinden biri cana yakın olmasıdır ve yakınlık kurulamayan kimsede hayır yoktur. İnsanlarla sıcak dostluk kurmak ancak tevazu sahibi olmakla mümkündür.",
+            "highlightWords": [
+              "tevazu sahibi"
+            ]
+          },
+          {
+            "label": "Dostların Birbirine Etkisi",
+            "text": "Dost insanı iyiliklere götürebileceği gibi kötülüklere de sürükleyebilir, bu yüzden dost seçimi çok önemlidir. Kişi dostunun dini üzerinedir hadisi kültürel kimlik etkisini vurgular.",
+            "highlightWords": [
+              "kötülüklere de sürükleyebilir",
+              "dostunun dini üzerinedir"
+            ]
+          },
+          {
+            "label": "Mümin Müminin Aynasıdır",
+            "text": "Peygamber Efendimiz müminlerin birbirleriyle benzeşmelerine dikkat çekmiştir. Arkadaşını söyle sana kim olduğunu söyleyeyim atasözü bu ahlaki benzeşmeyi açıklar.",
+            "highlightWords": [
+              "benzeşmelerine"
+            ]
+          },
+          {
+            "label": "Hatasız Dost Aramak",
+            "text": "Hiç kimsenin kusursuz olmadığını bilen Müslüman hatasız dost arayanın dostsuz kalacağını fark eder. Dostu hata yaptığında onu hem Allah sevgisinden dolayı nazikçe uyarır.",
+            "highlightWords": [
+              "kusursuz olmadığını",
+              "nazikçe uyarır"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Yardımlaşma ve İyilik Üzere Olmak",
+        "subtitle": "Günah ve düşmanlıkta yardımlaşmama, zalime yardım ilkesi ve iyiliğe iyilikle karşılık verme.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "İyilik ve Takva Üzere Olmak",
+            "text": "Müslümanlar iyilik ve takva üzere yardımlaşır ama günah ve düşmanlık üzere asla yardımlaşmazlar. Ayet gereği dostuna dahi günah işlerken yardım etmemesi gerektiğini bilir.",
+            "highlightWords": [
+              "İyilik ve takva",
+              "günah ve düşmanlık"
+            ]
+          },
+          {
+            "label": "Zalime ve Mazluma Yardım",
+            "text": "Peygamberimiz kardeşimiz zalimse onu engellememizi, mazlumsa ona yardım etmemizi emretmiştir. Zalimi yaptığı işten döndürmek ona yapılacak en büyük yardımdır."
+          },
+          {
+            "label": "Hayatın Merkezine İyilik",
+            "text": "Müslüman sadece iyiliğe karşılık olarak değil her durumda iyilik yapmaya gayret eder. Gönül zenginliğiyle başarılan bu erdem Kur'an-ı Kerim'de de öğütlenmiştir.",
+            "highlightWords": [
+              "gönül zenginliğiyle"
+            ]
+          },
+          {
+            "label": "Kötülüğe İyilikle Karşılık",
+            "text": "İyilikle kötülük bir olmaz ve kötülüğe iyiliğin en güzeliyle karşılık verilmesi tavsiye edilir. Bu erdem sayesinde aranızdaki düşmanlık sıcak bir dosta dönüşebilir.",
+            "highlightWords": [
+              "iyiliğin en güzeliyle",
+              "sıcak bir dost"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Arkadaşlık ve Dostluk İlişkileri Karşılaştırması",
+      "headers": [
+        "Ölçüt",
+        "İyi ve Faydalı Dost",
+        "Kötü ve Zararlı Dost"
+      ],
+      "rows": [
+        [
+          "Ahlaki Etki",
+          "İnsanı iyiliklere ve güzelliklere teşvik eder.",
+          "İnsanı kötülüklere ve ziyana sürükler."
+        ],
+        [
+          "Davranış Ölçüsü",
+          "Mümin müminin aynasıdır ilkesiyle uyumludur.",
+          "Kişi dostunun dini üzeredir sözünü doğrular."
+        ],
+        [
+          "Yardımlaşma Anlayışı",
+          "Takva ve iyilik üzere yardımlaşmayı sağlar.",
+          "Günah ve düşmanlık üzere yardımlaşmaya yol açar."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "Zalime Yardım Etmenin Anlamı",
+        "description": "Zalime yardım etmek onu desteklemek değil, zulmünü engelleyerek kötülükten döndürmektir."
+      },
+      {
+        "title": "Kusursuz Dost Arama Yanılgısı",
+        "description": "Hiç kimse kusursuz olmadığından hatasız dost arayan insan sonunda dostsuz kalacaktır."
+      },
+      {
+        "title": "Dostların Ahlaki Benzeşmesi",
+        "description": "Kişi dostunun dini üzeredir hadisi, arkadaşlarımızın inanç ve yaşantımızı doğrudan etkilediğini gösterir."
+      },
+      {
+        "title": "İyiliğin Karşılığı İlkesi",
+        "description": "Müslüman sadece kendisine iyilik yapılmasını beklemez, her durumda ve şartta iyilik üretir."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Dostluk ve Sosyal Hayat",
+        "points": [
+          "İnsan yaratılışı gereği sosyal bir varlıktır ve dostluk bağlarına ihtiyaç duyar.",
+          "Müminlerin gerçek dostu Allah, Hz. Peygamber ve diğer müminlerdir.",
+          "Müslümanlar birbirlerini sadece Allah rızası için severler."
+        ]
+      },
+      {
+        "groupTitle": "Kardeşlik ve Fedakârlık",
+        "points": [
+          "Müminler ancak kardeştir ve aralarındaki bağ kan bağı kadar güçlü olmalıdır.",
+          "Ensar ve muhacir kardeşliği İslam tarihinin en büyük fedakârlık örneğidir.",
+          "Yermük Savaşı'ndaki sahabeler son nefeslerinde bile kardeşlerini kendilerine tercih etmişlerdir."
+        ]
+      },
+      {
+        "groupTitle": "Dost Seçimi ve İyilik",
+        "points": [
+          "Kişi dostunun dini üzeredir ve arkadaş seçimi insan ahlakını doğrudan etkiler.",
+          "Müslüman günah ve düşmanlıkta değil iyilik ve takva üzere yardımlaşır.",
+          "Kötülüğe iyiliğin en güzeliyle karşılık vermek düşmanlığı dostluğa dönüştürür."
+        ]
+      }
+    ],
+    "footerQuote": "Gerçek dost, insanı dünyada iyiliğe ahirette ise kurtuluşa ulaştıran manevi rehberdir."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>2. Dostluk ve Arkadaşlık — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 7. Sınıf<br/>Temel Dini Bilgiler 2</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">2. Dostluk ve Arkadaşlık</div>\n        <div class=\"subtitle-banner\">✨ İslam ahlakında dostluk, kardeşlik hukuku, doğru arkadaş seçimi ve iyilik değerleri.</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Hadis-i Şerif:</strong> “Hiçbiriniz kendisi için istediğini kardeşi için de istemedikçe hakkıyla iman etmiş sayılmaz.” <em>(Buhârî, Îmân, 7)</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">10 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Dostluk</span>\n                <div>İnsanların sevgi, güven, sadakat ve samimiyet temelinde kurdukları <mark>güçlü ve kalıcı bağdır</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Kardeşlik</span>\n                <div>Müslümanların aralarındaki bağın kan bağı kadar güçlü ve samimi olmasını ifade eden <mark>dini kavramdır</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Ensar</span>\n                <div>Mekke&#39;den göç eden muhacir Müslümanlara her şeylerini paylaşarak kucak açan <mark>Medineli Müslümanlardır</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Muhacir</span>\n                <div>İslam&#39;ı yaşamak uğruna Mekke&#39;den <mark>Medine&#39;ye göç eden</mark> ve her şeyini geride bırakan müminlerdir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Tevazu</span>\n                <div>Kibirden uzak durarak insanlarla sıcak, samimi ve <mark>alçakgönüllü ilişkiler kurma</mark> erdemidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Kibir</span>\n                <div>İnsanın <mark>kendini beğenmesi</mark> ve başkalarını küçük görerek yanına kimseyi yaklaştırmaması durumudur.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Takva</span>\n                <div><mark>Allah&#39;a karşı gelmekten sakınma</mark>, O&#39;nun emirlerine uyup yasaklarından kaçınma duyarlılığıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">İyilik</span>\n                <div>İnsanın hayatının merkezine aldığı, her şartta <mark>karşılıksız olarak</mark> güzellik üretme çabasıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Zulüm</span>\n                <div><mark>Haksızlık yapmak</mark>, başkalarının haklarına zarar vermek ve kötülük üzere yardımlaşmaktır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Mazlum</span>\n                <div><mark>Haksızlığa uğramış</mark>, zulüm görmüş ve yardıma ihtiyaç duyan masum insan demektir.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. İnsan ve Dostluk İhtiyacı</div>\n        <p class=\"sec-sub\">İnsanın yaratılışı gereği sosyal bir varlık olması ve dostluk bağlarının önemi.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>Yaratılış ve Toplum:</strong> İnsan <mark>yaradılışı gereği</mark> hayatını bir topluluk içinde sürdürür ve tek başına bütün ihtiyaçlarını karşılayamaz. Toplum, insanlar arasındaki <mark>sevgi ve saygı</mark> bağlarıyla ayakta durur.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>Paylaşım ve Destek:</strong> Hepimiz sırlarımızı, dertlerimizi ve <mark>sevinçlerimizi paylaşacağımız</mark> insanlara ihtiyaç duyarız. Canımız sıkıldığında dostlarımızı yanımızda bulmak <mark>hayatımızı güzelleştirir</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Müminlerin Gerçek Dostu:</strong> Kur&#39;an-ı Kerim&#39;de müminlerin <mark>gerçek dostunun</mark> Yüce Allah, Hz. Peygamber ve diğer müminler olduğu belirtilir. Allah iman edenleri <mark>karanlıklardan aydınlığa</mark> çıkarır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>İnkar Edenlerin Durumu:</strong> Kur&#39;an-ı Kerim <mark>inkârcıların dostunun</mark> ise şeytan olduğunu ve onların <mark>boş ümitlerle</mark> oyalandığını haber verir. Şeytan insanları peşinden sürükleyerek apaçık bir ziyana uğratır.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. İslam&#39;da Kardeşlik Hukuku</div>\n        <p class=\"sec-sub\">Müslümanlar arasındaki kardeşlik bağı, İslam tarihi örnekleri ve fedakârlık bilinci.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>Müminler Kardeştir:</strong> Kur&#39;an-ı Kerim&#39;de müminlerin ancak kardeş olduğu vurgulanarak aralarının düzeltilmesi emredilir. Bu durum dostluk bağının <mark>kan bağı</mark> kadar güçlü olması gerektiğini gösterir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>Allah İçin Sevmek:</strong> Müslümanlar birbirlerini sadece Allah rızası için severler ve Yüce Allah&#39;ın hoşnutluğunu kazanmayı arzularlar. Hakiki iman, Müslüman kardeşlerimizi gözetmekten geçer.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>Ensar ve Muhacir Kardeşliği:</strong> Peygamberimiz Mekke Dönemi&#39;ndeki zorluklardan sonra Medineli <mark>ensar ile Mekkeli muhacirler</mark> arasında kardeşlik bağı kurdu. Medineli Müslümanlar her şeyi paylaşarak destan yazdılar.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>Yermük Savaşı Örneği:</strong> <mark>Yermük Savaşı&#39;nda</mark> yaralılar arasında su arayan Huzeyfe&#39;nin şahit olduğu olay İslam ahlakının zirvesidir. Son nefesinde bile <mark>kardeşini kendine tercih</mark> eden bu insanlar bize örnek olur.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. Dost Seçimi ve Ahlaki Etki</div>\n        <p class=\"sec-sub\">Dostların insan üzerindeki etkileri, tevazu sahibi olma ve kötü alışkanlıklardan kaçınma.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>Cana Yakınlık ve Tevazu:</strong> Müslümanın güzel özelliklerinden biri cana yakın olmasıdır ve yakınlık kurulamayan kimsede hayır yoktur. İnsanlarla sıcak dostluk kurmak ancak <mark>tevazu sahibi</mark> olmakla mümkündür.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Dostların Birbirine Etkisi:</strong> Dost insanı iyiliklere götürebileceği gibi <mark>kötülüklere de sürükleyebilir</mark>, bu yüzden dost seçimi çok önemlidir. Kişi <mark>dostunun dini üzerinedir</mark> hadisi kültürel kimlik etkisini vurgular.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>Mümin Müminin Aynasıdır:</strong> Peygamber Efendimiz müminlerin birbirleriyle <mark>benzeşmelerine</mark> dikkat çekmiştir. Arkadaşını söyle sana kim olduğunu söyleyeyim atasözü bu ahlaki benzeşmeyi açıklar.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>Hatasız Dost Aramak:</strong> Hiç kimsenin <mark>kusursuz olmadığını</mark> bilen Müslüman hatasız dost arayanın dostsuz kalacağını fark eder. Dostu hata yaptığında onu hem Allah sevgisinden dolayı <mark>nazikçe uyarır</mark>.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. Yardımlaşma ve İyilik Üzere Olmak</div>\n        <p class=\"sec-sub\">Günah ve düşmanlıkta yardımlaşmama, zalime yardım ilkesi ve iyiliğe iyilikle karşılık verme.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>İyilik ve Takva Üzere Olmak:</strong> Müslümanlar iyilik ve takva üzere yardımlaşır ama <mark>günah ve düşmanlık</mark> üzere asla yardımlaşmazlar. Ayet gereği dostuna dahi günah işlerken yardım etmemesi gerektiğini bilir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Zalime ve Mazluma Yardım:</strong> Peygamberimiz kardeşimiz zalimse onu engellememizi, mazlumsa ona yardım etmemizi emretmiştir. Zalimi yaptığı işten döndürmek ona yapılacak en büyük yardımdır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Hayatın Merkezine İyilik:</strong> Müslüman sadece iyiliğe karşılık olarak değil her durumda iyilik yapmaya gayret eder. <mark>Gönül zenginliğiyle</mark> başarılan bu erdem Kur&#39;an-ı Kerim&#39;de de öğütlenmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>Kötülüğe İyilikle Karşılık:</strong> İyilikle kötülük bir olmaz ve kötülüğe <mark>iyiliğin en güzeliyle</mark> karşılık verilmesi tavsiye edilir. Bu erdem sayesinde aranızdaki düşmanlık <mark>sıcak bir dost</mark>a dönüşebilir.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 Arkadaşlık ve Dostluk İlişkileri Karşılaştırması</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>Ölçüt</th><th>İyi ve Faydalı Dost</th><th>Kötü ve Zararlı Dost</th></tr></thead>\n              <tbody><tr><td>Ahlaki Etki</td><td>İnsanı iyiliklere ve güzelliklere teşvik eder.</td><td>İnsanı kötülüklere ve ziyana sürükler.</td></tr><tr><td>Davranış Ölçüsü</td><td>Mümin müminin aynasıdır ilkesiyle uyumludur.</td><td>Kişi dostunun dini üzeredir sözünü doğrular.</td></tr><tr><td>Yardımlaşma Anlayışı</td><td>Takva ve iyilik üzere yardımlaşmayı sağlar.</td><td>Günah ve düşmanlık üzere yardımlaşmaya yol açar.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>Zalime Yardım Etmenin Anlamı:</strong> Zalime yardım etmek onu desteklemek değil, zulmünü engelleyerek kötülükten döndürmektir.</div><div class=\"trap-card\"><strong>Kusursuz Dost Arama Yanılgısı:</strong> Hiç kimse kusursuz olmadığından hatasız dost arayan insan sonunda dostsuz kalacaktır.</div><div class=\"trap-card\"><strong>Dostların Ahlaki Benzeşmesi:</strong> Kişi dostunun dini üzeredir hadisi, arkadaşlarımızın inanç ve yaşantımızı doğrudan etkilediğini gösterir.</div><div class=\"trap-card\"><strong>İyiliğin Karşılığı İlkesi:</strong> Müslüman sadece kendisine iyilik yapılmasını beklemez, her durumda ve şartta iyilik üretir.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“Gerçek dost, insanı dünyada iyiliğe ahirette ise kurtuluşa ulaştıran manevi rehberdir.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"topic\",\"header\":{\"grade\":\"7. Sınıf\",\"courseTitle\":\"Temel Dini Bilgiler 2\",\"unitTitle\":\"4.ÜNİTE İSLAM VE GÜNLÜK HAYAT\",\"title\":\"2. Dostluk ve Arkadaşlık\",\"subtitle\":\"İslam ahlakında dostluk, kardeşlik hukuku, doğru arkadaş seçimi ve iyilik değerleri.\",\"mottoOrQuote\":{\"label\":\"Hadis-i Şerif\",\"text\":\"Hiçbiriniz kendisi için istediğini kardeşi için de istemedikçe hakkıyla iman etmiş sayılmaz.\",\"source\":\"Buhârî, Îmân, 7\"}},\"concepts\":[{\"term\":\"Dostluk\",\"definition\":\"İnsanların sevgi, güven, sadakat ve samimiyet temelinde kurdukları güçlü ve kalıcı bağdır.\",\"highlightKeyword\":\"güçlü ve kalıcı bağdır\",\"color\":\"amber\"},{\"term\":\"Kardeşlik\",\"definition\":\"Müslümanların aralarındaki bağın kan bağı kadar güçlü ve samimi olmasını ifade eden dini kavramdır.\",\"highlightKeyword\":\"dini kavramdır\",\"color\":\"emerald\"},{\"term\":\"Ensar\",\"definition\":\"Mekke'den göç eden muhacir Müslümanlara her şeylerini paylaşarak kucak açan Medineli Müslümanlardır.\",\"highlightKeyword\":\"Medineli Müslümanlardır\",\"color\":\"sky\"},{\"term\":\"Muhacir\",\"definition\":\"İslam'ı yaşamak uğruna Mekke'den Medine'ye göç eden ve her şeyini geride bırakan müminlerdir.\",\"highlightKeyword\":\"Medine'ye göç eden\",\"color\":\"rose\"},{\"term\":\"Tevazu\",\"definition\":\"Kibirden uzak durarak insanlarla sıcak, samimi ve alçakgönüllü ilişkiler kurma erdemidir.\",\"highlightKeyword\":\"alçakgönüllü ilişkiler kurma\",\"color\":\"violet\"},{\"term\":\"Kibir\",\"definition\":\"İnsanın kendini beğenmesi ve başkalarını küçük görerek yanına kimseyi yaklaştırmaması durumudur.\",\"highlightKeyword\":\"kendini beğenmesi\",\"color\":\"orange\"},{\"term\":\"Takva\",\"definition\":\"Allah'a karşı gelmekten sakınma, O'nun emirlerine uyup yasaklarından kaçınma duyarlılığıdır.\",\"highlightKeyword\":\"Allah'a karşı gelmekten sakınma\",\"color\":\"amber\"},{\"term\":\"İyilik\",\"definition\":\"İnsanın hayatının merkezine aldığı, her şartta karşılıksız olarak güzellik üretme çabasıdır.\",\"highlightKeyword\":\"karşılıksız olarak\",\"color\":\"emerald\"},{\"term\":\"Zulüm\",\"definition\":\"Haksızlık yapmak, başkalarının haklarına zarar vermek ve kötülük üzere yardımlaşmaktır.\",\"highlightKeyword\":\"haksızlık yapmak\",\"color\":\"sky\"},{\"term\":\"Mazlum\",\"definition\":\"Haksızlığa uğramış, zulüm görmüş ve yardıma ihtiyaç duyan masum insan demektir.\",\"highlightKeyword\":\"Haksızlığa uğramış\",\"color\":\"rose\"}],\"sections\":[{\"title\":\"1. İnsan ve Dostluk İhtiyacı\",\"subtitle\":\"İnsanın yaratılışı gereği sosyal bir varlık olması ve dostluk bağlarının önemi.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"Yaratılış ve Toplum\",\"text\":\"İnsan yaradılışı gereği hayatını bir topluluk içinde sürdürür ve tek başına bütün ihtiyaçlarını karşılayamaz. Toplum, insanlar arasındaki sevgi ve saygı bağlarıyla ayakta durur.\",\"highlightWords\":[\"yaradılışı gereği\",\"sevgi ve saygı\"]},{\"label\":\"Paylaşım ve Destek\",\"text\":\"Hepimiz sırlarımızı, dertlerimizi ve sevinçlerimizi paylaşacağımız insanlara ihtiyaç duyarız. Canımız sıkıldığında dostlarımızı yanımızda bulmak hayatımızı güzelleştirir.\",\"highlightWords\":[\"sevinçlerimizi paylaşacağımız\",\"hayatımızı güzelleştirir\"]},{\"label\":\"Müminlerin Gerçek Dostu\",\"text\":\"Kur'an-ı Kerim'de müminlerin gerçek dostunun Yüce Allah, Hz. Peygamber ve diğer müminler olduğu belirtilir. Allah iman edenleri karanlıklardan aydınlığa çıkarır.\",\"highlightWords\":[\"gerçek dostunun\",\"karanlıklardan aydınlığa\"]},{\"label\":\"İnkar Edenlerin Durumu\",\"text\":\"Kur'an-ı Kerim inkârcıların dostunun ise şeytan olduğunu ve onların boş ümitlerle oyalandığını haber verir. Şeytan insanları peşinden sürükleyerek apaçık bir ziyana uğratır.\",\"highlightWords\":[\"inkârcıların dostunun\",\"boş ümitlerle\"]}]},{\"title\":\"2. İslam'da Kardeşlik Hukuku\",\"subtitle\":\"Müslümanlar arasındaki kardeşlik bağı, İslam tarihi örnekleri ve fedakârlık bilinci.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"Müminler Kardeştir\",\"text\":\"Kur'an-ı Kerim'de müminlerin ancak kardeş olduğu vurgulanarak aralarının düzeltilmesi emredilir. Bu durum dostluk bağının kan bağı kadar güçlü olması gerektiğini gösterir.\",\"highlightWords\":[\"kan bağı\"]},{\"label\":\"Allah İçin Sevmek\",\"text\":\"Müslümanlar birbirlerini sadece Allah rızası için severler ve Yüce Allah'ın hoşnutluğunu kazanmayı arzularlar. Hakiki iman, Müslüman kardeşlerimizi gözetmekten geçer.\"},{\"label\":\"Ensar ve Muhacir Kardeşliği\",\"text\":\"Peygamberimiz Mekke Dönemi'ndeki zorluklardan sonra Medineli ensar ile Mekkeli muhacirler arasında kardeşlik bağı kurdu. Medineli Müslümanlar her şeyi paylaşarak destan yazdılar.\",\"highlightWords\":[\"ensar ile Mekkeli muhacirler\"]},{\"label\":\"Yermük Savaşı Örneği\",\"text\":\"Yermük Savaşı'nda yaralılar arasında su arayan Huzeyfe'nin şahit olduğu olay İslam ahlakının zirvesidir. Son nefesinde bile kardeşini kendine tercih eden bu insanlar bize örnek olur.\",\"highlightWords\":[\"Yermük Savaşı'nda\",\"kardeşini kendine tercih\"]}]},{\"title\":\"3. Dost Seçimi ve Ahlaki Etki\",\"subtitle\":\"Dostların insan üzerindeki etkileri, tevazu sahibi olma ve kötü alışkanlıklardan kaçınma.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Cana Yakınlık ve Tevazu\",\"text\":\"Müslümanın güzel özelliklerinden biri cana yakın olmasıdır ve yakınlık kurulamayan kimsede hayır yoktur. İnsanlarla sıcak dostluk kurmak ancak tevazu sahibi olmakla mümkündür.\",\"highlightWords\":[\"tevazu sahibi\"]},{\"label\":\"Dostların Birbirine Etkisi\",\"text\":\"Dost insanı iyiliklere götürebileceği gibi kötülüklere de sürükleyebilir, bu yüzden dost seçimi çok önemlidir. Kişi dostunun dini üzerinedir hadisi kültürel kimlik etkisini vurgular.\",\"highlightWords\":[\"kötülüklere de sürükleyebilir\",\"dostunun dini üzerinedir\"]},{\"label\":\"Mümin Müminin Aynasıdır\",\"text\":\"Peygamber Efendimiz müminlerin birbirleriyle benzeşmelerine dikkat çekmiştir. Arkadaşını söyle sana kim olduğunu söyleyeyim atasözü bu ahlaki benzeşmeyi açıklar.\",\"highlightWords\":[\"benzeşmelerine\"]},{\"label\":\"Hatasız Dost Aramak\",\"text\":\"Hiç kimsenin kusursuz olmadığını bilen Müslüman hatasız dost arayanın dostsuz kalacağını fark eder. Dostu hata yaptığında onu hem Allah sevgisinden dolayı nazikçe uyarır.\",\"highlightWords\":[\"kusursuz olmadığını\",\"nazikçe uyarır\"]}]},{\"title\":\"4. Yardımlaşma ve İyilik Üzere Olmak\",\"subtitle\":\"Günah ve düşmanlıkta yardımlaşmama, zalime yardım ilkesi ve iyiliğe iyilikle karşılık verme.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"İyilik ve Takva Üzere Olmak\",\"text\":\"Müslümanlar iyilik ve takva üzere yardımlaşır ama günah ve düşmanlık üzere asla yardımlaşmazlar. Ayet gereği dostuna dahi günah işlerken yardım etmemesi gerektiğini bilir.\",\"highlightWords\":[\"İyilik ve takva\",\"günah ve düşmanlık\"]},{\"label\":\"Zalime ve Mazluma Yardım\",\"text\":\"Peygamberimiz kardeşimiz zalimse onu engellememizi, mazlumsa ona yardım etmemizi emretmiştir. Zalimi yaptığı işten döndürmek ona yapılacak en büyük yardımdır.\"},{\"label\":\"Hayatın Merkezine İyilik\",\"text\":\"Müslüman sadece iyiliğe karşılık olarak değil her durumda iyilik yapmaya gayret eder. Gönül zenginliğiyle başarılan bu erdem Kur'an-ı Kerim'de de öğütlenmiştir.\",\"highlightWords\":[\"gönül zenginliğiyle\"]},{\"label\":\"Kötülüğe İyilikle Karşılık\",\"text\":\"İyilikle kötülük bir olmaz ve kötülüğe iyiliğin en güzeliyle karşılık verilmesi tavsiye edilir. Bu erdem sayesinde aranızdaki düşmanlık sıcak bir dosta dönüşebilir.\",\"highlightWords\":[\"iyiliğin en güzeliyle\",\"sıcak bir dost\"]}]}],\"comparisonTable\":{\"title\":\"Arkadaşlık ve Dostluk İlişkileri Karşılaştırması\",\"headers\":[\"Ölçüt\",\"İyi ve Faydalı Dost\",\"Kötü ve Zararlı Dost\"],\"rows\":[[\"Ahlaki Etki\",\"İnsanı iyiliklere ve güzelliklere teşvik eder.\",\"İnsanı kötülüklere ve ziyana sürükler.\"],[\"Davranış Ölçüsü\",\"Mümin müminin aynasıdır ilkesiyle uyumludur.\",\"Kişi dostunun dini üzeredir sözünü doğrular.\"],[\"Yardımlaşma Anlayışı\",\"Takva ve iyilik üzere yardımlaşmayı sağlar.\",\"Günah ve düşmanlık üzere yardımlaşmaya yol açar.\"]]},\"criticalPoints\":[{\"title\":\"Zalime Yardım Etmenin Anlamı\",\"description\":\"Zalime yardım etmek onu desteklemek değil, zulmünü engelleyerek kötülükten döndürmektir.\"},{\"title\":\"Kusursuz Dost Arama Yanılgısı\",\"description\":\"Hiç kimse kusursuz olmadığından hatasız dost arayan insan sonunda dostsuz kalacaktır.\"},{\"title\":\"Dostların Ahlaki Benzeşmesi\",\"description\":\"Kişi dostunun dini üzeredir hadisi, arkadaşlarımızın inanç ve yaşantımızı doğrudan etkilediğini gösterir.\"},{\"title\":\"İyiliğin Karşılığı İlkesi\",\"description\":\"Müslüman sadece kendisine iyilik yapılmasını beklemez, her durumda ve şartta iyilik üretir.\"}],\"notebookNotes\":[{\"groupTitle\":\"Dostluk ve Sosyal Hayat\",\"points\":[\"İnsan yaratılışı gereği sosyal bir varlıktır ve dostluk bağlarına ihtiyaç duyar.\",\"Müminlerin gerçek dostu Allah, Hz. Peygamber ve diğer müminlerdir.\",\"Müslümanlar birbirlerini sadece Allah rızası için severler.\"]},{\"groupTitle\":\"Kardeşlik ve Fedakârlık\",\"points\":[\"Müminler ancak kardeştir ve aralarındaki bağ kan bağı kadar güçlü olmalıdır.\",\"Ensar ve muhacir kardeşliği İslam tarihinin en büyük fedakârlık örneğidir.\",\"Yermük Savaşı'ndaki sahabeler son nefeslerinde bile kardeşlerini kendilerine tercih etmişlerdir.\"]},{\"groupTitle\":\"Dost Seçimi ve İyilik\",\"points\":[\"Kişi dostunun dini üzeredir ve arkadaş seçimi insan ahlakını doğrudan etkiler.\",\"Müslüman günah ve düşmanlıkta değil iyilik ve takva üzere yardımlaşır.\",\"Kötülüğe iyiliğin en güzeliyle karşılık vermek düşmanlığı dostluğa dönüştürür.\"]}],\"footerQuote\":\"Gerçek dost, insanı dünyada iyiliğe ahirette ise kurtuluşa ulaştıran manevi rehberdir.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T19:15:35.266Z"
+}

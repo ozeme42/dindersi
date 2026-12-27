@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>5. Esmayıhüsnayı Tanıyorum — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Temel Dini Bilgiler 2</div>
+      <div class="title-area">
+        <div class="title-banner">5. Esmayıhüsnayı Tanıyorum</div>
+        <div class="subtitle-banner">✨ Yüce Allah&#39;ın Afüv, Şekur ve Rauf isimlerinin anlamları, kâinattaki yansımaları ve Müslüman hayatına etkileri.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Örnek Dua:</strong> “Allah’ım! Şüphesiz sen affedicisin, cömertsin, affı seversin, beni affet.” <em>(Tirmizî, Deavât, 84.)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">10 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Esma-i Hüsna</span>
+                <div>Yüce Allah&#39;ın <mark>en güzel isimlerini</mark> ifade eden kavram olup O&#39;nun sonsuz sıfatlarını ve yüceliğini tanıtır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Afüv</span>
+                <div>Kullarını kolaylıkla affeden, <mark>günahların bütün izlerini</mark> silip yok eden ve cezalarını tamamen kaldıran demektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Şekur</span>
+                <div>Kullarının güzel amellerine <mark>çokça mükâfat veren</mark>, azıcık iyiliği bile karşılıksız bırakmayan cömert anlamındadır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Rauf</span>
+                <div><mark>Son derece şefkatli</mark> ve merhametli olan, rahmetin enginliğiyle bütün varlıkları kuşatan Yüce Yaratıcı&#39;nın ismidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Tövbe</span>
+                <div>Kulun işlediği hata ve günahlardan <mark>pişmanlık duyarak</mark> Yüce Allah&#39;tan af dilemesi ve bir daha yapmamaya karar vermesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Şükür</span>
+                <div>Allah&#39;ın verdiği sayılamayacak kadar çok nimete karşı kulun dil, kalp ve güzel davranışlarla <mark>minnettarlığını göstermesidir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Şefkat</span>
+                <div>İnsanlara ve bütün canlılara karşı duyulan <mark>derin sevgi</mark>, merhamet, koruma ve anlayış duygusudur.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">İhsan</span>
+                <div>Yüce Allah&#39;ın kullarına <mark>karşılıksız olarak</mark> verdiği lütuflar, iyilikler ve cömert ikramlardır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Merhamet</span>
+                <div>Acıma, <mark>bağışlama</mark>, zayıfları koruma ve kulların sıkıntılarını giderme arzusunu barındıran ilahi bir özelliktir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Amel</span>
+                <div>İnsanın dünya hayatında özgür iradesiyle gerçekleştirdiği her türlü iyi veya kötü <mark>söz ve davranışlardır</mark>.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Yüce Allah&#39;ın Affedici İsmi: El-Afüv</div>
+        <p class="sec-sub">Afüv isminin anlamı, günahları silme özelliği ve insan hayatına kazandırdığı umut.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Afüv İsminin Anlamı:</strong> Rabbimizin güzel isimlerinden biri olan Afüv, kullarını <mark>kolaylıkla affeden</mark> ve cezalarını kaldıran anlamına gelir. Yüce Allah bu ismiyle <mark>günahların bütün izlerini</mark> silip ortadan kaldırır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Tövbe ve Pişmanlık:</strong> Allah&#39;ın kullarını affetmesi onların hata ve günahlarından <mark>pişmanlık duyup</mark> af dilemeleriyle yakından ilgilidir. Müminler yanlışlarda ısrar etmeyerek hemen <mark>tövbe yolunu</mark> tutmalıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Ümitsizlikten Kurtuluş:</strong> Afüv ismi insanın akıl ve ruh sağlığını tehdit eden <mark>umutsuzluk bataklığına</mark> saplanmasına mâni olur. Bu ismi bilen bir mümin günahlarından dolayı asla <mark>ümitsizliğe düşmez</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Affedici Olmak:</strong> Rabbinin affına layık olmak isteyen insan aynı zamanda çevresindeki insanların <mark>hata ve kusurlarını</mark> affetmelidir. Kur&#39;an-ı Kerim&#39;de <mark>öfkelerini yenen</mark> ve insanları affeden müminler övülmektedir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">5</div>
+                <div class="list-content"><strong>Hz. Aişe&#39;nin Duası:</strong> Peygamber Efendimiz bin aydan daha hayırlı olan <mark>Kadir Gecesi&#39;nde</mark> Afüv isminin geçtiği özel duaların yapılmasını tavsiye etmiştir. Bu mübarek gecede Rabbimizin <mark>affediciliğine sığınmak</mark> gerekir.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Şükrün Karşılığı: El-Şekur İsmi</div>
+        <p class="sec-sub">Şekur isminin manası, iyilikleri ödüllendirmesi ve nimetlere karşı şükretme bilinci.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Şekur İsminin Anlamı:</strong> Şekur, kullarının güzel amellerine <mark>çokça mükâfat veren</mark> ve şükreden kullarını çok severek koruyan Yüce Yaratıcı demektir. O, yapılan iyi amelleri asla <mark>karşılıksız bırakmaz</mark> ve nimetlerini artırır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Küçük İyiliklerin Değeri:</strong> Şekur ismini kavrayan bir mümin <mark>en küçük amelinin</mark> bile Allah katında değerli olduğunun farkında olur. Yolda sarkan dikeni kenara itmek veya <mark>susamış bir köpeğe</mark> su vermek bile ödüllendirilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Nimetlere Şükretmek:</strong> Güneş, su, hava, sağlık ve aile gibi <mark>sayısız nimet</mark> Allah&#39;ın insana armağanıdır. İnsana düşen görev bu bunca nimete karşı dil, kalp ve davranışlarla <mark>şükretmektir</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>İnsanlara Teşekkür:</strong> Bize iyiliği dokunan insanlara <mark>teşekkür etmeyi</mark> asla ihmal etmememiz gerekir. İnsanlara teşekkür etmeyenin Allah&#39;a da <mark>şükretmeyeceği</mark> gerçeği asla unutulmamalıdır.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Sonsuz Şefkat Sahibi: Er-Rauf İsmi</div>
+        <p class="sec-sub">Rauf isminin anlamı, kâinattaki merhamet tecellileri ve Peygamberimizin şefkati.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Rauf İsminin Anlamı:</strong> Yüce Allah&#39;ın güzel isimlerinden biri olan Rauf, <mark>son derece şefkatli</mark> ve merhametli anlamına gelir. Bu isim Rabbimizin <mark>rahmet ve merhametinin</mark> enginliğini ve kuşatıcılığını ifade eder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Kâinattaki Yansımaları:</strong> Rabbimizin şefkat ve merhameti <mark>bütün varlıkları kuşatmakta</mark> ve hayatı yaşanılır kılmaktadır. İnsana akıl, beden ve ruh verilmesi ile kâinatın <mark>nimetlerle donatılması</mark> Rauf isminin eseridir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Peygamberimizin Şefkati:</strong> Rabbimizin sonsuz şefkatinin bir tecellisi olarak Peygamber Efendimiz de <mark>ümmetine karşı</mark> <mark>çok merhametlidir</mark>. O, insanların sıkıntıya uğramasından üzüntü duyar ve onlara en güzel yolu gösterir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Merhamet Etmek:</strong> Rauf ismini idrak eden bir mümin bütün mahlukata karşı <mark>merhametli ve şefkatli</mark> olmaya çalışır. Peygamberimizin buyurduğu gibi <mark>merhamet etmeyene</mark> merhamet edilmeyeceği unutulmamalıdır.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Esma-i Hüsna Bilincinin Hayata Etkisi</div>
+        <p class="sec-sub">Allah&#39;ın güzel isimlerini öğrenmenin ahlaki ve ruhsal sonuçları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Güven ve Huzur:</strong> Allah&#39;ın Afüv, Şekur ve Rauf isimlerini bilen insan O&#39;na karşı <mark>derin bir güven</mark> duyar. Bu bilinç insanı umutsuzluktan kurtararak kalbine <mark>ferahlık ve huzur</mark> verir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Ahlaki Güzellik:</strong> İlahi isimleri tanıyan müminler <mark>ahlaklarını bu güzel</mark> vasıflarla süslemeye gayret ederler. İnsanlara karşı <mark>merhametli, affedici</mark> ve cömert davranmak Müslüman&#39;ın temel özelliklerindendir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Sorumluluk Bilinci:</strong> Yapılan her güzel işin ve ibadetin <mark>karşılıksız kalmayacağını</mark> bilmek insanı ibadete teşvik eder. Hatalardan dönmek ve <mark>tövbe etmek</mark> kulun Rabbine olan sadakatini gösterir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>İbadet Bilinci:</strong> Esma-i Hüsna bilinciyle hareket eden bir mümin bütün amellerini <mark>Allah&#39;ın rızasını</mark> gözeterek yapar. Hayatın her anında <mark>ilahi denetim</mark> altında olduğunun bilinciyle yaşar.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Esma-i Hüsna Karşılaştırma Tablosu</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>İsim</th><th>Temel Anlamı</th><th>İlahi Tecellisi</th><th>Müslümana Etkisi</th></tr></thead>
+              <tbody><tr><td>Afüv</td><td>Günahları silen ve cezayı tamamen kaldıran ilahi isimdir.</td><td>Kulların tövbelerini kabul edip günahların izlerini tamamen yok etmesidir.</td><td>İnsanı ümitsizlikten kurtarıp hem bağışlayıcı hem de affedici yapar.</td></tr><tr><td>Şekur</td><td>Güzel amellere çokça mükâfat veren ve iyilikleri karşılıksız bırakmayandır.</td><td>Küçük iyilikleri bile büyük ödüllerle ödüllendirip nimetleri artırmasıdır.</td><td>Nimetlere şükretmeyi, cömert olmayı ve çevresine iyilik yapmayı öğretir.</td></tr><tr><td>Rauf</td><td>Son derece şefkatli, merhametli ve kullarının sıkıntılarını giderendir.</td><td>Bütün varlıkları rahmet, şefkat ve sayılamayacak nimetlerle kuşatmasıdır.</td><td>İnsanı bütün canlılara karşı şefkatli, merhametli ve koruyucu kılar.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Afüv ve Gaffar Farkı:</strong> Gaffar ismi günahları örtüp kapatırken, Afüv ismi günahların izlerini tamamen siler ve cezalandırmaktan tamamen vazgeçer.</div><div class="trap-card"><strong>Şükrün Kapsamı:</strong> Şükür sadece dille yapılan teşekkürden ibaret değildir; nimetleri yerinde kullanmak ve insanlarla paylaşmakla da yerine getirilir.</div><div class="trap-card"><strong>İnsanlara Teşekkür:</strong> Bize iyiliği dokunan insanlara teşekkür etmeyen kimselerin Allah&#39;a da tam anlamıyla şükredemeyeceği unutulmamalıdır.</div><div class="trap-card"><strong>Ümitsizlik Tuzağı:</strong> Allah&#39;ın af ve rahmetinden ümit kesmek ancak O&#39;nun güzel isimlerini tanımayan kimselerin düşebileceği bir yanlıştır.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Yüce Allah&#39;ın güzel isimlerini tanımak kalbimize huzur verir, hayatımıza merhamet ve şükür bilinci kazandırır.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"7. Sınıf","courseTitle":"Temel Dini Bilgiler 2","unitTitle":"4.ÜNİTE İSLAM VE GÜNLÜK HAYAT","title":"5. Esmayıhüsnayı Tanıyorum","subtitle":"Yüce Allah'ın Afüv, Şekur ve Rauf isimlerinin anlamları, kâinattaki yansımaları ve Müslüman hayatına etkileri.","mottoOrQuote":{"label":"Örnek Dua","text":"Allah’ım! Şüphesiz sen affedicisin, cömertsin, affı seversin, beni affet.","source":"Tirmizî, Deavât, 84."}},"concepts":[{"term":"Esma-i Hüsna","definition":"Yüce Allah'ın en güzel isimlerini ifade eden kavram olup O'nun sonsuz sıfatlarını ve yüceliğini tanıtır.","highlightKeyword":"en güzel isimlerini","color":"amber"},{"term":"Afüv","definition":"Kullarını kolaylıkla affeden, günahların bütün izlerini silip yok eden ve cezalarını tamamen kaldıran demektir.","highlightKeyword":"günahların bütün izlerini","color":"emerald"},{"term":"Şekur","definition":"Kullarının güzel amellerine çokça mükâfat veren, azıcık iyiliği bile karşılıksız bırakmayan cömert anlamındadır.","highlightKeyword":"çokça mükâfat veren","color":"sky"},{"term":"Rauf","definition":"Son derece şefkatli ve merhametli olan, rahmetin enginliğiyle bütün varlıkları kuşatan Yüce Yaratıcı'nın ismidir.","highlightKeyword":"son derece şefkatli","color":"rose"},{"term":"Tövbe","definition":"Kulun işlediği hata ve günahlardan pişmanlık duyarak Yüce Allah'tan af dilemesi ve bir daha yapmamaya karar vermesidir.","highlightKeyword":"pişmanlık duyarak","color":"violet"},{"term":"Şükür","definition":"Allah'ın verdiği sayılamayacak kadar çok nimete karşı kulun dil, kalp ve güzel davranışlarla minnettarlığını göstermesidir.","highlightKeyword":"minnettarlığını göstermesidir","color":"orange"},{"term":"Şefkat","definition":"İnsanlara ve bütün canlılara karşı duyulan derin sevgi, merhamet, koruma ve anlayış duygusudur.","highlightKeyword":"derin sevgi","color":"amber"},{"term":"İhsan","definition":"Yüce Allah'ın kullarına karşılıksız olarak verdiği lütuflar, iyilikler ve cömert ikramlardır.","highlightKeyword":"karşılıksız olarak","color":"emerald"},{"term":"Merhamet","definition":"Acıma, bağışlama, zayıfları koruma ve kulların sıkıntılarını giderme arzusunu barındıran ilahi bir özelliktir.","highlightKeyword":"bağışlama","color":"sky"},{"term":"Amel","definition":"İnsanın dünya hayatında özgür iradesiyle gerçekleştirdiği her türlü iyi veya kötü söz ve davranışlardır.","highlightKeyword":"söz ve davranışlardır","color":"rose"}],"sections":[{"title":"1. Yüce Allah'ın Affedici İsmi: El-Afüv","subtitle":"Afüv isminin anlamı, günahları silme özelliği ve insan hayatına kazandırdığı umut.","themeColor":"sky","items":[{"label":"Afüv İsminin Anlamı","text":"Rabbimizin güzel isimlerinden biri olan Afüv, kullarını kolaylıkla affeden ve cezalarını kaldıran anlamına gelir. Yüce Allah bu ismiyle günahların bütün izlerini silip ortadan kaldırır.","highlightWords":["kolaylıkla affeden","günahların bütün izlerini"]},{"label":"Tövbe ve Pişmanlık","text":"Allah'ın kullarını affetmesi onların hata ve günahlarından pişmanlık duyup af dilemeleriyle yakından ilgilidir. Müminler yanlışlarda ısrar etmeyerek hemen tövbe yolunu tutmalıdır.","highlightWords":["pişmanlık duyup","tövbe yolunu"]},{"label":"Ümitsizlikten Kurtuluş","text":"Afüv ismi insanın akıl ve ruh sağlığını tehdit eden umutsuzluk bataklığına saplanmasına mâni olur. Bu ismi bilen bir mümin günahlarından dolayı asla ümitsizliğe düşmez.","highlightWords":["umutsuzluk bataklığına","ümitsizliğe düşmez"]},{"label":"Affedici Olmak","text":"Rabbinin affına layık olmak isteyen insan aynı zamanda çevresindeki insanların hata ve kusurlarını affetmelidir. Kur'an-ı Kerim'de öfkelerini yenen ve insanları affeden müminler övülmektedir.","highlightWords":["hata ve kusurlarını","öfkelerini yenen"]},{"label":"Hz. Aişe'nin Duası","text":"Peygamber Efendimiz bin aydan daha hayırlı olan Kadir Gecesi'nde Afüv isminin geçtiği özel duaların yapılmasını tavsiye etmiştir. Bu mübarek gecede Rabbimizin affediciliğine sığınmak gerekir.","highlightWords":["Kadir Gecesi'nde","affediciliğine sığınmak"]}]},{"title":"2. Şükrün Karşılığı: El-Şekur İsmi","subtitle":"Şekur isminin manası, iyilikleri ödüllendirmesi ve nimetlere karşı şükretme bilinci.","themeColor":"rose","items":[{"label":"Şekur İsminin Anlamı","text":"Şekur, kullarının güzel amellerine çokça mükâfat veren ve şükreden kullarını çok severek koruyan Yüce Yaratıcı demektir. O, yapılan iyi amelleri asla karşılıksız bırakmaz ve nimetlerini artırır.","highlightWords":["çokça mükâfat veren","karşılıksız bırakmaz"]},{"label":"Küçük İyiliklerin Değeri","text":"Şekur ismini kavrayan bir mümin en küçük amelinin bile Allah katında değerli olduğunun farkında olur. Yolda sarkan dikeni kenara itmek veya susamış bir köpeğe su vermek bile ödüllendirilir.","highlightWords":["en küçük amelinin","susamış bir köpeğe"]},{"label":"Nimetlere Şükretmek","text":"Güneş, su, hava, sağlık ve aile gibi sayısız nimet Allah'ın insana armağanıdır. İnsana düşen görev bu bunca nimete karşı dil, kalp ve davranışlarla şükretmektir.","highlightWords":["sayısız nimet","şükretmektir"]},{"label":"İnsanlara Teşekkür","text":"Bize iyiliği dokunan insanlara teşekkür etmeyi asla ihmal etmememiz gerekir. İnsanlara teşekkür etmeyenin Allah'a da şükretmeyeceği gerçeği asla unutulmamalıdır.","highlightWords":["teşekkür etmeyi","şükretmeyeceği"]}]},{"title":"3. Sonsuz Şefkat Sahibi: Er-Rauf İsmi","subtitle":"Rauf isminin anlamı, kâinattaki merhamet tecellileri ve Peygamberimizin şefkati.","themeColor":"violet","items":[{"label":"Rauf İsminin Anlamı","text":"Yüce Allah'ın güzel isimlerinden biri olan Rauf, son derece şefkatli ve merhametli anlamına gelir. Bu isim Rabbimizin rahmet ve merhametinin enginliğini ve kuşatıcılığını ifade eder.","highlightWords":["son derece şefkatli","rahmet ve merhametinin"]},{"label":"Kâinattaki Yansımaları","text":"Rabbimizin şefkat ve merhameti bütün varlıkları kuşatmakta ve hayatı yaşanılır kılmaktadır. İnsana akıl, beden ve ruh verilmesi ile kâinatın nimetlerle donatılması Rauf isminin eseridir.","highlightWords":["bütün varlıkları kuşatmakta","nimetlerle donatılması"]},{"label":"Peygamberimizin Şefkati","text":"Rabbimizin sonsuz şefkatinin bir tecellisi olarak Peygamber Efendimiz de ümmetine karşı çok merhametlidir. O, insanların sıkıntıya uğramasından üzüntü duyar ve onlara en güzel yolu gösterir.","highlightWords":["ümmetine karşı","çok merhametlidir"]},{"label":"Merhamet Etmek","text":"Rauf ismini idrak eden bir mümin bütün mahlukata karşı merhametli ve şefkatli olmaya çalışır. Peygamberimizin buyurduğu gibi merhamet etmeyene merhamet edilmeyeceği unutulmamalıdır.","highlightWords":["merhametli ve şefkatli","merhamet etmeyene"]}]},{"title":"4. Esma-i Hüsna Bilincinin Hayata Etkisi","subtitle":"Allah'ın güzel isimlerini öğrenmenin ahlaki ve ruhsal sonuçları.","themeColor":"amber","items":[{"label":"Güven ve Huzur","text":"Allah'ın Afüv, Şekur ve Rauf isimlerini bilen insan O'na karşı derin bir güven duyar. Bu bilinç insanı umutsuzluktan kurtararak kalbine ferahlık ve huzur verir.","highlightWords":["derin bir güven","ferahlık ve huzur"]},{"label":"Ahlaki Güzellik","text":"İlahi isimleri tanıyan müminler ahlaklarını bu güzel vasıflarla süslemeye gayret ederler. İnsanlara karşı merhametli, affedici ve cömert davranmak Müslüman'ın temel özelliklerindendir.","highlightWords":["ahlaklarını bu güzel","merhametli, affedici"]},{"label":"Sorumluluk Bilinci","text":"Yapılan her güzel işin ve ibadetin karşılıksız kalmayacağını bilmek insanı ibadete teşvik eder. Hatalardan dönmek ve tövbe etmek kulun Rabbine olan sadakatini gösterir.","highlightWords":["karşılıksız kalmayacağını","tövbe etmek"]},{"label":"İbadet Bilinci","text":"Esma-i Hüsna bilinciyle hareket eden bir mümin bütün amellerini Allah'ın rızasını gözeterek yapar. Hayatın her anında ilahi denetim altında olduğunun bilinciyle yaşar.","highlightWords":["Allah'ın rızasını","ilahi denetim"]}]}],"comparisonTable":{"title":"Esma-i Hüsna Karşılaştırma Tablosu","headers":["İsim","Temel Anlamı","İlahi Tecellisi","Müslümana Etkisi"],"rows":[["Afüv","Günahları silen ve cezayı tamamen kaldıran ilahi isimdir.","Kulların tövbelerini kabul edip günahların izlerini tamamen yok etmesidir.","İnsanı ümitsizlikten kurtarıp hem bağışlayıcı hem de affedici yapar."],["Şekur","Güzel amellere çokça mükâfat veren ve iyilikleri karşılıksız bırakmayandır.","Küçük iyilikleri bile büyük ödüllerle ödüllendirip nimetleri artırmasıdır.","Nimetlere şükretmeyi, cömert olmayı ve çevresine iyilik yapmayı öğretir."],["Rauf","Son derece şefkatli, merhametli ve kullarının sıkıntılarını giderendir.","Bütün varlıkları rahmet, şefkat ve sayılamayacak nimetlerle kuşatmasıdır.","İnsanı bütün canlılara karşı şefkatli, merhametli ve koruyucu kılar."]]},"criticalPoints":[{"title":"Afüv ve Gaffar Farkı","description":"Gaffar ismi günahları örtüp kapatırken, Afüv ismi günahların izlerini tamamen siler ve cezalandırmaktan tamamen vazgeçer."},{"title":"Şükrün Kapsamı","description":"Şükür sadece dille yapılan teşekkürden ibaret değildir; nimetleri yerinde kullanmak ve insanlarla paylaşmakla da yerine getirilir."},{"title":"İnsanlara Teşekkür","description":"Bize iyiliği dokunan insanlara teşekkür etmeyen kimselerin Allah'a da tam anlamıyla şükredemeyeceği unutulmamalıdır."},{"title":"Ümitsizlik Tuzağı","description":"Allah'ın af ve rahmetinden ümit kesmek ancak O'nun güzel isimlerini tanımayan kimselerin düşebileceği bir yanlıştır."}],"notebookNotes":[{"groupTitle":"Afüv İsim Notları","points":["Afüv, Yüce Allah'ın kullarını kolaylıkla affettiğini ve günahların izlerini sildiğini ifade eder.","Müminler hata yaptıklarında ümitsizliğe düşmeden derhal tövbe yolunu tutmalıdır.","Allah'ın affına layık olmak için insanlar da birbirlerinin hatalarını affetmelidir."]},{"groupTitle":"Şekur İsim Notları","points":["Şekur, iyiliği karşılıksız bırakmayan ve küçük amellere bile kat kat mükâfat veren demektir.","Sahip olduğumuz güneş, su, sağlık gibi nimetler Allah'ın bizlere armağanıdır.","Şükür sadece sözle değil, nimetleri güzel kullanmak ve paylaşmakla da yapılır."]},{"groupTitle":"Rauf İsim Notları","points":["Rauf ismi Yüce Allah'ın son derece şefkatli ve merhametli olduğunu gösterir.","Peygamber Efendimiz de ümmetine karşı son derece şefkatli ve merhametli bir rehberdir.","Merhamet etmeyene merhamet edilmeyeceği ilkesiyle bütün varlıklara şefkatle yaklaşmalıyız."]}],"footerQuote":"Yüce Allah'ın güzel isimlerini tanımak kalbimize huzur verir, hayatımıza merhamet ve şükür bilinci kazandırır."}</script>
+</body>
+</html>

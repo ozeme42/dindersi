@@ -1,0 +1,312 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "topic",
+    "header": {
+      "grade": "7. Sınıf",
+      "courseTitle": "Temel Dini Bilgiler 2",
+      "unitTitle": "1. ÜNİTE İSLAM VE AHLAK",
+      "title": "2. Peygamberimize (sav) Karşı Ahlaki Sorumluluklarımız 3. Kur'an-ı Kerim'e Karşı Ahlaki Sorumluluklarımız",
+      "subtitle": "Peygamberimize ve son ilahi kitap Kur'an-ı Kerim'e karşı ahlaki ödevlerimiz, iman esaslarımız ve toplumsal sorumluluklarımız.",
+      "mottoOrQuote": {
+        "label": "Ayet Meali",
+        "text": "Ant olsun size kendinizden öyle bir peygamber gelmiştir ki sizin sıkıntıya uğramanız ona çok ağır gelir. O, size çok düşkün, müminlere karşı çok şefkatlidir, merhametlidir.",
+        "source": "Tevbe suresi, 128. ayet"
+      }
+    },
+    "concepts": [
+      {
+        "term": "Peygamber Sevgisi",
+        "definition": "Hz. Muhammed'i anne babadan ve bütün insanlardan daha çok sevmektir, imanın ayrılmaz bir parçasıdır.",
+        "highlightKeyword": "imanın ayrılmaz bir parçası",
+        "color": "amber"
+      },
+      {
+        "term": "Sünnet",
+        "definition": "Hz. Peygamber'in söz, fiil ve onaylarıdır; Müslümanların hayatını şekillendiren temel rehberdir.",
+        "highlightKeyword": "temel rehber",
+        "color": "emerald"
+      },
+      {
+        "term": "Şefkat",
+        "definition": "Zayıf ve zor durumda olanlara karşı duyulan derin merhamet, acıma ve koruma duygusudur.",
+        "highlightKeyword": "derin merhamet",
+        "color": "sky"
+      },
+      {
+        "term": "Vahiy",
+        "definition": "Yüce Allah'ın peygamberlere ilahi mesajlarını iletme yöntemidir, son halkası Kur'an-ı Kerim'dir.",
+        "highlightKeyword": "ilahi mesajlarını",
+        "color": "rose"
+      },
+      {
+        "term": "Kur'an-ı Kerim",
+        "definition": "Peygamberimize yirmi üç yılda indirilen son ilahi kitaptır, kıyamete kadar korunacaktır.",
+        "highlightKeyword": "son ilahi kitaptır",
+        "color": "violet"
+      },
+      {
+        "term": "İman",
+        "definition": "Kur'an-ı Kerim'in Allah tarafından gönderildiğine ve hükümlerinin doğruluğuna kalpten inanmaktır.",
+        "highlightKeyword": "kalpten inanmaktır",
+        "color": "orange"
+      },
+      {
+        "term": "Tefekkür",
+        "definition": "Kur'an ayetleri üzerinde derinlemesine düşünmek, manasını kavramak ve öğüt almaktır.",
+        "highlightKeyword": "derinlemesine düşünmek",
+        "color": "amber"
+      },
+      {
+        "term": "İlahi Kitap",
+        "definition": "Yüce Allah'ın insanlara doğru yolu göstermek için gönderdiği kutsal metinlerin genel adıdır.",
+        "highlightKeyword": "doğru yolu göstermek",
+        "color": "emerald"
+      },
+      {
+        "term": "Hüküm",
+        "definition": "Kur'an-ı Kerim'de yer alan ve bireysel ile toplumsal hayatı düzenleyen emir ve yasaklardır.",
+        "highlightKeyword": "emir ve yasaklardır",
+        "color": "sky"
+      },
+      {
+        "term": "Ahlaki Sorumluluk",
+        "definition": "Dinimizin bize yüklediği ödevleri güzel ahlak ilkeleri çerçevesinde yerine getirme bilincidir.",
+        "highlightKeyword": "güzel ahlak ilkeleri",
+        "color": "rose"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Peygamberimizi Sevmek ve Değer Vermek",
+        "subtitle": "Peygamber sevgisinin imandaki yeri ve önemi.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "İmanın Gereği Olarak Sevgi",
+            "text": "Hz. Peygamber'i çok sevmek hem ahlaki bir sorumluluk hem de imanın temel gereğidir. Herhangi bir kimse Peygamberimizi herkesten çok sevmedikçe gerçek anlamda iman etmiş olamaz.",
+            "highlightWords": [
+              "ahlaki bir sorumluluk",
+              "iman etmiş olamaz"
+            ]
+          },
+          {
+            "label": "Ümmetine Gösterdiği Merhamet",
+            "text": "Peygamber Efendimiz ümmetini çok sever, onların sevinçlerine ortak olur ve sıkıntılı anlarında onlarla birlikte üzülürdü. Kur'an-ı Kerim'de onun müminlere karşı çok şefkatli olduğu bildirilmiştir.",
+            "highlightWords": [
+              "sevinçlerine ortak olur",
+              "çok şefkatli"
+            ]
+          },
+          {
+            "label": "Sıkıntılara Duyarlılık",
+            "text": "Yüce Allah Kur'an-ı Kerim'de Peygamberimizin müminlerin sıkıntıya uğramasından büyük üzüntü duyduğunu belirtmiştir. O, ümmetinin dünya ve ahirette huzura ermesi için titizlikle çalışmıştır.",
+            "highlightWords": [
+              "büyük üzüntü duydu",
+              "titizlikle çalışmıştır"
+            ]
+          },
+          {
+            "label": "Ahlaki Örnek",
+            "text": "Hz. Muhammed'in ahlakı Kur'an idi; bu durum onun hayatını Kur'an ilkelerine göre şekillendirdiğini gösterir. Müslümanlar olarak ona karşı ahlaki sorumluluklarımızı örnek ahlakıyla yerine getiririz.",
+            "highlightWords": [
+              "ahlakı Kur'an idi",
+              "örnek ahlakıyla"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Kur'an-ı Kerim'in Kaynağı ve Özellikleri",
+        "subtitle": "Son ilahi kitabın indiriliş süreci ve evrensel mesajı.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "Son İlahi Kitap Bilinci",
+            "text": "Kur'an-ı Kerim, Peygamberimize yirmi üç yıllık zaman diliminde indirilen son ilahi kitaptır. Yüce Allah vahyin bu son halkasının kıyamete kadar korunacağını ve bozulmayacağını vadetmiştir.",
+            "highlightWords": [
+              "son ilahi kitaptır",
+              "korunacağını"
+            ]
+          },
+          {
+            "label": "Hayatı Düzenleyen Hükümler",
+            "text": "Kur'an-ı Kerim'de yer alan hükümler kıyamete kadar yaşayacak bütün insanlar için geçerlidir. Bu hükümler hem bireysel hem de toplumsal hayatı düzenleyerek insanları iyiliğe yönlendirir.",
+            "highlightWords": [
+              "bütün insanlar için",
+              "toplumsal hayatı düzenleyerek"
+            ]
+          },
+          {
+            "label": "İlahi Koruma Altında Olması",
+            "text": "Yüce Allah Kur'an-ı Kerim'in korunacağını ve bir harfinin dahi değiştirilemeyeceğini açıkça bildirmiştir. Bu durum kitabın ilahi kelam olarak eksiksiz şekilde günümüze ulaşmasını sağlamıştır.",
+            "highlightWords": [
+              "korunacağını",
+              "eksiksiz şekilde"
+            ]
+          },
+          {
+            "label": "Doğru Yola Yönlendirme",
+            "text": "İlahi mesaj insanlara doğru yolu gösterir ve onları her türlü kötülükten sakındırır. Bireyin Allah'a ve topluma karşı sorumluluklarını en güzel şekilde öğrenmesini temin eder.",
+            "highlightWords": [
+              "doğru yolu gösterir",
+              "kötülükten sakındırır"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Kur'an-ı Kerim'e İman Etmek",
+        "subtitle": "Son kitaba duyulan inancın temel esasları.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Kur'an'a İman Esası",
+            "text": "Kur'an-ı Kerim'e karşı sorumlulukların başında ona iman etmek gelir. Kur'an'a iman etmek, onun Yüce Allah tarafından vahyedildiğine ve içeriğinin tümüyle doğru olduğuna inanmaktır.",
+            "highlightWords": [
+              "ona iman etmek",
+              "tümüyle doğru"
+            ]
+          },
+          {
+            "label": "Değişmezliğe İnanmak",
+            "text": "Kur'an-ı Kerim'in hiçbir değişiklik ve bozulmaya uğramadan günümüze kadar ulaştığını kabul etmek gerekir. Onun verdiği hükümlerin doğruluğuna inanarak emirlerine tam bir teslimiyet gösterilir.",
+            "highlightWords": [
+              "bozulmaya uğramadan",
+              "tam bir teslimiyet"
+            ]
+          },
+          {
+            "label": "Hak Olarak Kabul Etmek",
+            "text": "Müslümanlar Kur'an'ın gönderiliş amacını ve hükümlerinin bağlayıcılığını gönülden tasdik ederler. Kitabın ilahi kaynaklı olduğuna inanmak iman esaslarının ayrılmaz bir parçasıdır.",
+            "highlightWords": [
+              "gönülden tasdik ederler",
+              "ilahi kaynaklı"
+            ]
+          },
+          {
+            "label": "Kıyamete Kadar Geçerlilik",
+            "text": "Kur'an'ın getirdiği mesajların evrensel olduğunu ve zaman aşımına uğramayacağını kabul etmek gerekir. Bütün çağların insanlığına hitap eden son hidayet rehberidir.",
+            "highlightWords": [
+              "evrensel olduğunu",
+              "hidayet rehberidir"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Kur'an'ı Okumak ve Anlamaya Çalışmak",
+        "subtitle": "Ayetleri okumanın ve anlamlandırmanın önemi.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "Tane Tane Okuma Emri",
+            "text": "Kur'an-ı Kerim'e iman ettikten sonra yerine getirilmesi gereken diğer sorumluluk onu okumaktır. Yüce Allah ayetlerinde Kur'an'ın ağır ağır, tane tane okunmasını emretmiştir.",
+            "highlightWords": [
+              "diğer sorumluluk",
+              "tane tane okunmasını"
+            ]
+          },
+          {
+            "label": "Ayetler Üzerinde Düşünmek",
+            "text": "Kur'an-ı Kerim'i okumak, ayetlerini özümsemek ve onlar üzerinde derinlemesine düşünmektir. Yüce Allah akıl sahiplerinin bu ayetlerden öğüt alması için kitabı indirdiğini vurgulamıştır.",
+            "highlightWords": [
+              "özümsemek",
+              "öğüt alması"
+            ]
+          },
+          {
+            "label": "Hayata Yansıtma Bilinci",
+            "text": "Kur'an ayetlerini sadece okumak yeterli değildir, hayatın her alanında uygulamak gerekir. Müslümanlar ilahi mesajı yaşam biçimi haline getirerek ahlaki sorumluluklarını tam anlamıyla yerine getirir.",
+            "highlightWords": [
+              "uygulamak gerekir",
+              "yaşam biçimi"
+            ]
+          },
+          {
+            "label": "İlahi Rızaya Uygunluk",
+            "text": "Kur'an bize Allah'ın emir ve yasaklarını öğretir ve ilişkilerimizde rızaya uygun davranmamızı sağlar. Bu doğrultuda gösterilen her çaba kişinin ahlaki olgunlaşmasına doğrudan katkı sunar.",
+            "highlightWords": [
+              "emir ve yasaklarını",
+              "ahlaki olgunlaşmasına"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Peygamberimize ve Kur'an-ı Kerim'e Karşı Sorumluluklar",
+      "headers": [
+        "Ölçüt",
+        "Hz. Peygamber'e Sorumluluk",
+        "Kur'an-ı Kerim'e Sorumluluk"
+      ],
+      "rows": [
+        [
+          "Temel Sevgi",
+          "Onu anne babadan ve herkesten çok sevmek.",
+          "Onun ilahi kelam olduğuna kalpten inanmak."
+        ],
+        [
+          "Uygulama Alanı",
+          "Sünnetini örnek alarak yaşantıya aktarmak.",
+          "Ayetlerini okumak, anlamak ve hayatımıza tatbik etmek."
+        ],
+        [
+          "Bağlılık Biçimi",
+          "Sevinç ve üzüntülerine ortak olup şefkat göstermek.",
+          "Hükümlerinin doğruluğuna teslim olmak ve korumak."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "Sevginin Derecesi",
+        "description": "Hz. Peygamber'e duyulan sevgi sıradan bir insan sevgisi değil, imanın temel şartı olan en üst düzey sevgidir."
+      },
+      {
+        "title": "Kur'an'a İman ile Okumak",
+        "description": "Kur'an'a iman etmek ilk adımdır; ardından ayetleri okumak, anlamak ve hayatımıza uygulamak ahlaki birer sorumluluktur."
+      },
+      {
+        "title": "Ahlak ile Kur'an İlişkisi",
+        "description": "Hz. Peygamber'in ahlakının Kur'an olması, ilahi emirlerin bizzat yaşanmış bir model olduğunu açıkça gösterir."
+      },
+      {
+        "title": "Hükümlerin Evrenselliği",
+        "description": "Kur'an-ı Kerim'in hükümleri sadece indirildiği döneme değil, kıyamete kadar yaşayacak tüm insanlığa hitap eder."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Peygamberimize Sorumluluklar",
+        "points": [
+          "Hz. Muhammed'i herkesten çok sevmek imanın ayrılmaz bir parçasıdır.",
+          "Peygamberimiz ümmetine karşı çok şefkatli ve merhametlidir.",
+          "Onun ahlakı Kur'an idi, bu nedenle sünnetini yaşamak önemlidir."
+        ]
+      },
+      {
+        "groupTitle": "Kur'an-ı Kerim'e Sorumluluklar",
+        "points": [
+          "Kur'an-ı Kerim, peygamberimize gönderilen son ilahi kitaptır.",
+          "Yüce Allah Kur'an'ın korunacağını ve değiştirilemeyeceğini bildirmiştir.",
+          "Kur'an'a iman etmek, onun doğruluğuna ve son kitap olduğuna inanmaktır."
+        ]
+      },
+      {
+        "groupTitle": "Okuma ve Uygulama Bilinci",
+        "points": [
+          "Kur'an ayetlerini ağır ağır, tane tane okumak ve anlamaya çalışmak gerekir.",
+          "Ayetler üzerinde düşünerek hayatımızın her alanında uygulamalıyız."
+        ]
+      }
+    ],
+    "footerQuote": "Peygamberimizi sevmek sünnetine uymakla, Kur'an'a bağlanmak ise onun ayetlerini hayatımıza yansıtmakla mümkündür."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>2. Peygamberimize (sav) Karşı Ahlaki Sorumluluklarımız 3. Kur&#39;an-ı Kerim&#39;e Karşı Ahlaki Sorumluluklarımız — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 7. Sınıf<br/>Temel Dini Bilgiler 2</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">2. Peygamberimize (sav) Karşı Ahlaki Sorumluluklarımız 3. Kur&#39;an-ı Kerim&#39;e Karşı Ahlaki Sorumluluklarımız</div>\n        <div class=\"subtitle-banner\">✨ Peygamberimize ve son ilahi kitap Kur&#39;an-ı Kerim&#39;e karşı ahlaki ödevlerimiz, iman esaslarımız ve toplumsal sorumluluklarımız.</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Ayet Meali:</strong> “Ant olsun size kendinizden öyle bir peygamber gelmiştir ki sizin sıkıntıya uğramanız ona çok ağır gelir. O, size çok düşkün, müminlere karşı çok şefkatlidir, merhametlidir.” <em>(Tevbe suresi, 128. ayet)</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">10 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Peygamber Sevgisi</span>\n                <div>Hz. Muhammed&#39;i anne babadan ve bütün insanlardan daha çok sevmektir, <mark>imanın ayrılmaz bir parçası</mark>dır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Sünnet</span>\n                <div>Hz. Peygamber&#39;in söz, fiil ve onaylarıdır; Müslümanların hayatını şekillendiren <mark>temel rehber</mark>dir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Şefkat</span>\n                <div>Zayıf ve zor durumda olanlara karşı duyulan <mark>derin merhamet</mark>, acıma ve koruma duygusudur.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Vahiy</span>\n                <div>Yüce Allah&#39;ın peygamberlere <mark>ilahi mesajlarını</mark> iletme yöntemidir, son halkası Kur&#39;an-ı Kerim&#39;dir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Kur&#39;an-ı Kerim</span>\n                <div>Peygamberimize yirmi üç yılda indirilen <mark>son ilahi kitaptır</mark>, kıyamete kadar korunacaktır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">İman</span>\n                <div>Kur&#39;an-ı Kerim&#39;in Allah tarafından gönderildiğine ve hükümlerinin doğruluğuna <mark>kalpten inanmaktır</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Tefekkür</span>\n                <div>Kur&#39;an ayetleri üzerinde <mark>derinlemesine düşünmek</mark>, manasını kavramak ve öğüt almaktır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">İlahi Kitap</span>\n                <div>Yüce Allah&#39;ın insanlara <mark>doğru yolu göstermek</mark> için gönderdiği kutsal metinlerin genel adıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Hüküm</span>\n                <div>Kur&#39;an-ı Kerim&#39;de yer alan ve bireysel ile toplumsal hayatı düzenleyen <mark>emir ve yasaklardır</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Ahlaki Sorumluluk</span>\n                <div>Dinimizin bize yüklediği ödevleri <mark>güzel ahlak ilkeleri</mark> çerçevesinde yerine getirme bilincidir.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. Peygamberimizi Sevmek ve Değer Vermek</div>\n        <p class=\"sec-sub\">Peygamber sevgisinin imandaki yeri ve önemi.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>İmanın Gereği Olarak Sevgi:</strong> Hz. Peygamber&#39;i çok sevmek hem <mark>ahlaki bir sorumluluk</mark> hem de imanın temel gereğidir. Herhangi bir kimse Peygamberimizi herkesten çok sevmedikçe gerçek anlamda <mark>iman etmiş olamaz</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>Ümmetine Gösterdiği Merhamet:</strong> Peygamber Efendimiz ümmetini çok sever, onların <mark>sevinçlerine ortak olur</mark> ve sıkıntılı anlarında onlarla birlikte üzülürdü. Kur&#39;an-ı Kerim&#39;de onun müminlere karşı <mark>çok şefkatli</mark> olduğu bildirilmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Sıkıntılara Duyarlılık:</strong> Yüce Allah Kur&#39;an-ı Kerim&#39;de Peygamberimizin müminlerin sıkıntıya uğramasından <mark>büyük üzüntü duydu</mark>ğunu belirtmiştir. O, ümmetinin dünya ve ahirette huzura ermesi için <mark>titizlikle çalışmıştır</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Ahlaki Örnek:</strong> Hz. Muhammed&#39;in <mark>ahlakı Kur&#39;an idi</mark>; bu durum onun hayatını Kur&#39;an ilkelerine göre şekillendirdiğini gösterir. Müslümanlar olarak ona karşı ahlaki sorumluluklarımızı <mark>örnek ahlakıyla</mark> yerine getiririz.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. Kur&#39;an-ı Kerim&#39;in Kaynağı ve Özellikleri</div>\n        <p class=\"sec-sub\">Son ilahi kitabın indiriliş süreci ve evrensel mesajı.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>Son İlahi Kitap Bilinci:</strong> Kur&#39;an-ı Kerim, Peygamberimize yirmi üç yıllık zaman diliminde indirilen <mark>son ilahi kitaptır</mark>. Yüce Allah vahyin bu son halkasının kıyamete kadar <mark>korunacağını</mark> ve bozulmayacağını vadetmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>Hayatı Düzenleyen Hükümler:</strong> Kur&#39;an-ı Kerim&#39;de yer alan hükümler kıyamete kadar yaşayacak <mark>bütün insanlar için</mark> geçerlidir. Bu hükümler hem bireysel hem de <mark>toplumsal hayatı düzenleyerek</mark> insanları iyiliğe yönlendirir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>İlahi Koruma Altında Olması:</strong> Yüce Allah Kur&#39;an-ı Kerim&#39;in <mark>korunacağını</mark> ve bir harfinin dahi değiştirilemeyeceğini açıkça bildirmiştir. Bu durum kitabın ilahi kelam olarak <mark>eksiksiz şekilde</mark> günümüze ulaşmasını sağlamıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>Doğru Yola Yönlendirme:</strong> İlahi mesaj insanlara <mark>doğru yolu gösterir</mark> ve onları her türlü <mark>kötülükten sakındırır</mark>. Bireyin Allah&#39;a ve topluma karşı sorumluluklarını en güzel şekilde öğrenmesini temin eder.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. Kur&#39;an-ı Kerim&#39;e İman Etmek</div>\n        <p class=\"sec-sub\">Son kitaba duyulan inancın temel esasları.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>Kur&#39;an&#39;a İman Esası:</strong> Kur&#39;an-ı Kerim&#39;e karşı sorumlulukların başında <mark>ona iman etmek</mark> gelir. Kur&#39;an&#39;a iman etmek, onun Yüce Allah tarafından vahyedildiğine ve içeriğinin <mark>tümüyle doğru</mark> olduğuna inanmaktır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Değişmezliğe İnanmak:</strong> Kur&#39;an-ı Kerim&#39;in hiçbir değişiklik ve <mark>bozulmaya uğramadan</mark> günümüze kadar ulaştığını kabul etmek gerekir. Onun verdiği hükümlerin doğruluğuna inanarak emirlerine <mark>tam bir teslimiyet</mark> gösterilir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>Hak Olarak Kabul Etmek:</strong> Müslümanlar Kur&#39;an&#39;ın gönderiliş amacını ve hükümlerinin bağlayıcılığını <mark>gönülden tasdik ederler</mark>. Kitabın <mark>ilahi kaynaklı</mark> olduğuna inanmak iman esaslarının ayrılmaz bir parçasıdır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>Kıyamete Kadar Geçerlilik:</strong> Kur&#39;an&#39;ın getirdiği mesajların <mark>evrensel olduğunu</mark> ve zaman aşımına uğramayacağını kabul etmek gerekir. Bütün çağların insanlığına hitap eden son <mark>hidayet rehberidir</mark>.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. Kur&#39;an&#39;ı Okumak ve Anlamaya Çalışmak</div>\n        <p class=\"sec-sub\">Ayetleri okumanın ve anlamlandırmanın önemi.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>Tane Tane Okuma Emri:</strong> Kur&#39;an-ı Kerim&#39;e iman ettikten sonra yerine getirilmesi gereken <mark>diğer sorumluluk</mark> onu okumaktır. Yüce Allah ayetlerinde Kur&#39;an&#39;ın ağır ağır, <mark>tane tane okunmasını</mark> emretmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Ayetler Üzerinde Düşünmek:</strong> Kur&#39;an-ı Kerim&#39;i okumak, ayetlerini <mark>özümsemek</mark> ve onlar üzerinde derinlemesine düşünmektir. Yüce Allah akıl sahiplerinin bu ayetlerden <mark>öğüt alması</mark> için kitabı indirdiğini vurgulamıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Hayata Yansıtma Bilinci:</strong> Kur&#39;an ayetlerini sadece okumak yeterli değildir, hayatın her alanında <mark>uygulamak gerekir</mark>. Müslümanlar ilahi mesajı <mark>yaşam biçimi</mark> haline getirerek ahlaki sorumluluklarını tam anlamıyla yerine getirir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>İlahi Rızaya Uygunluk:</strong> Kur&#39;an bize Allah&#39;ın <mark>emir ve yasaklarını</mark> öğretir ve ilişkilerimizde rızaya uygun davranmamızı sağlar. Bu doğrultuda gösterilen her çaba kişinin <mark>ahlaki olgunlaşmasına</mark> doğrudan katkı sunar.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 Peygamberimize ve Kur&#39;an-ı Kerim&#39;e Karşı Sorumluluklar</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>Ölçüt</th><th>Hz. Peygamber&#39;e Sorumluluk</th><th>Kur&#39;an-ı Kerim&#39;e Sorumluluk</th></tr></thead>\n              <tbody><tr><td>Temel Sevgi</td><td>Onu anne babadan ve herkesten çok sevmek.</td><td>Onun ilahi kelam olduğuna kalpten inanmak.</td></tr><tr><td>Uygulama Alanı</td><td>Sünnetini örnek alarak yaşantıya aktarmak.</td><td>Ayetlerini okumak, anlamak ve hayatımıza tatbik etmek.</td></tr><tr><td>Bağlılık Biçimi</td><td>Sevinç ve üzüntülerine ortak olup şefkat göstermek.</td><td>Hükümlerinin doğruluğuna teslim olmak ve korumak.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>Sevginin Derecesi:</strong> Hz. Peygamber&#39;e duyulan sevgi sıradan bir insan sevgisi değil, imanın temel şartı olan en üst düzey sevgidir.</div><div class=\"trap-card\"><strong>Kur&#39;an&#39;a İman ile Okumak:</strong> Kur&#39;an&#39;a iman etmek ilk adımdır; ardından ayetleri okumak, anlamak ve hayatımıza uygulamak ahlaki birer sorumluluktur.</div><div class=\"trap-card\"><strong>Ahlak ile Kur&#39;an İlişkisi:</strong> Hz. Peygamber&#39;in ahlakının Kur&#39;an olması, ilahi emirlerin bizzat yaşanmış bir model olduğunu açıkça gösterir.</div><div class=\"trap-card\"><strong>Hükümlerin Evrenselliği:</strong> Kur&#39;an-ı Kerim&#39;in hükümleri sadece indirildiği döneme değil, kıyamete kadar yaşayacak tüm insanlığa hitap eder.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“Peygamberimizi sevmek sünnetine uymakla, Kur&#39;an&#39;a bağlanmak ise onun ayetlerini hayatımıza yansıtmakla mümkündür.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"topic\",\"header\":{\"grade\":\"7. Sınıf\",\"courseTitle\":\"Temel Dini Bilgiler 2\",\"unitTitle\":\"1. ÜNİTE İSLAM VE AHLAK\",\"title\":\"2. Peygamberimize (sav) Karşı Ahlaki Sorumluluklarımız 3. Kur'an-ı Kerim'e Karşı Ahlaki Sorumluluklarımız\",\"subtitle\":\"Peygamberimize ve son ilahi kitap Kur'an-ı Kerim'e karşı ahlaki ödevlerimiz, iman esaslarımız ve toplumsal sorumluluklarımız.\",\"mottoOrQuote\":{\"label\":\"Ayet Meali\",\"text\":\"Ant olsun size kendinizden öyle bir peygamber gelmiştir ki sizin sıkıntıya uğramanız ona çok ağır gelir. O, size çok düşkün, müminlere karşı çok şefkatlidir, merhametlidir.\",\"source\":\"Tevbe suresi, 128. ayet\"}},\"concepts\":[{\"term\":\"Peygamber Sevgisi\",\"definition\":\"Hz. Muhammed'i anne babadan ve bütün insanlardan daha çok sevmektir, imanın ayrılmaz bir parçasıdır.\",\"highlightKeyword\":\"imanın ayrılmaz bir parçası\",\"color\":\"amber\"},{\"term\":\"Sünnet\",\"definition\":\"Hz. Peygamber'in söz, fiil ve onaylarıdır; Müslümanların hayatını şekillendiren temel rehberdir.\",\"highlightKeyword\":\"temel rehber\",\"color\":\"emerald\"},{\"term\":\"Şefkat\",\"definition\":\"Zayıf ve zor durumda olanlara karşı duyulan derin merhamet, acıma ve koruma duygusudur.\",\"highlightKeyword\":\"derin merhamet\",\"color\":\"sky\"},{\"term\":\"Vahiy\",\"definition\":\"Yüce Allah'ın peygamberlere ilahi mesajlarını iletme yöntemidir, son halkası Kur'an-ı Kerim'dir.\",\"highlightKeyword\":\"ilahi mesajlarını\",\"color\":\"rose\"},{\"term\":\"Kur'an-ı Kerim\",\"definition\":\"Peygamberimize yirmi üç yılda indirilen son ilahi kitaptır, kıyamete kadar korunacaktır.\",\"highlightKeyword\":\"son ilahi kitaptır\",\"color\":\"violet\"},{\"term\":\"İman\",\"definition\":\"Kur'an-ı Kerim'in Allah tarafından gönderildiğine ve hükümlerinin doğruluğuna kalpten inanmaktır.\",\"highlightKeyword\":\"kalpten inanmaktır\",\"color\":\"orange\"},{\"term\":\"Tefekkür\",\"definition\":\"Kur'an ayetleri üzerinde derinlemesine düşünmek, manasını kavramak ve öğüt almaktır.\",\"highlightKeyword\":\"derinlemesine düşünmek\",\"color\":\"amber\"},{\"term\":\"İlahi Kitap\",\"definition\":\"Yüce Allah'ın insanlara doğru yolu göstermek için gönderdiği kutsal metinlerin genel adıdır.\",\"highlightKeyword\":\"doğru yolu göstermek\",\"color\":\"emerald\"},{\"term\":\"Hüküm\",\"definition\":\"Kur'an-ı Kerim'de yer alan ve bireysel ile toplumsal hayatı düzenleyen emir ve yasaklardır.\",\"highlightKeyword\":\"emir ve yasaklardır\",\"color\":\"sky\"},{\"term\":\"Ahlaki Sorumluluk\",\"definition\":\"Dinimizin bize yüklediği ödevleri güzel ahlak ilkeleri çerçevesinde yerine getirme bilincidir.\",\"highlightKeyword\":\"güzel ahlak ilkeleri\",\"color\":\"rose\"}],\"sections\":[{\"title\":\"1. Peygamberimizi Sevmek ve Değer Vermek\",\"subtitle\":\"Peygamber sevgisinin imandaki yeri ve önemi.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"İmanın Gereği Olarak Sevgi\",\"text\":\"Hz. Peygamber'i çok sevmek hem ahlaki bir sorumluluk hem de imanın temel gereğidir. Herhangi bir kimse Peygamberimizi herkesten çok sevmedikçe gerçek anlamda iman etmiş olamaz.\",\"highlightWords\":[\"ahlaki bir sorumluluk\",\"iman etmiş olamaz\"]},{\"label\":\"Ümmetine Gösterdiği Merhamet\",\"text\":\"Peygamber Efendimiz ümmetini çok sever, onların sevinçlerine ortak olur ve sıkıntılı anlarında onlarla birlikte üzülürdü. Kur'an-ı Kerim'de onun müminlere karşı çok şefkatli olduğu bildirilmiştir.\",\"highlightWords\":[\"sevinçlerine ortak olur\",\"çok şefkatli\"]},{\"label\":\"Sıkıntılara Duyarlılık\",\"text\":\"Yüce Allah Kur'an-ı Kerim'de Peygamberimizin müminlerin sıkıntıya uğramasından büyük üzüntü duyduğunu belirtmiştir. O, ümmetinin dünya ve ahirette huzura ermesi için titizlikle çalışmıştır.\",\"highlightWords\":[\"büyük üzüntü duydu\",\"titizlikle çalışmıştır\"]},{\"label\":\"Ahlaki Örnek\",\"text\":\"Hz. Muhammed'in ahlakı Kur'an idi; bu durum onun hayatını Kur'an ilkelerine göre şekillendirdiğini gösterir. Müslümanlar olarak ona karşı ahlaki sorumluluklarımızı örnek ahlakıyla yerine getiririz.\",\"highlightWords\":[\"ahlakı Kur'an idi\",\"örnek ahlakıyla\"]}]},{\"title\":\"2. Kur'an-ı Kerim'in Kaynağı ve Özellikleri\",\"subtitle\":\"Son ilahi kitabın indiriliş süreci ve evrensel mesajı.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"Son İlahi Kitap Bilinci\",\"text\":\"Kur'an-ı Kerim, Peygamberimize yirmi üç yıllık zaman diliminde indirilen son ilahi kitaptır. Yüce Allah vahyin bu son halkasının kıyamete kadar korunacağını ve bozulmayacağını vadetmiştir.\",\"highlightWords\":[\"son ilahi kitaptır\",\"korunacağını\"]},{\"label\":\"Hayatı Düzenleyen Hükümler\",\"text\":\"Kur'an-ı Kerim'de yer alan hükümler kıyamete kadar yaşayacak bütün insanlar için geçerlidir. Bu hükümler hem bireysel hem de toplumsal hayatı düzenleyerek insanları iyiliğe yönlendirir.\",\"highlightWords\":[\"bütün insanlar için\",\"toplumsal hayatı düzenleyerek\"]},{\"label\":\"İlahi Koruma Altında Olması\",\"text\":\"Yüce Allah Kur'an-ı Kerim'in korunacağını ve bir harfinin dahi değiştirilemeyeceğini açıkça bildirmiştir. Bu durum kitabın ilahi kelam olarak eksiksiz şekilde günümüze ulaşmasını sağlamıştır.\",\"highlightWords\":[\"korunacağını\",\"eksiksiz şekilde\"]},{\"label\":\"Doğru Yola Yönlendirme\",\"text\":\"İlahi mesaj insanlara doğru yolu gösterir ve onları her türlü kötülükten sakındırır. Bireyin Allah'a ve topluma karşı sorumluluklarını en güzel şekilde öğrenmesini temin eder.\",\"highlightWords\":[\"doğru yolu gösterir\",\"kötülükten sakındırır\"]}]},{\"title\":\"3. Kur'an-ı Kerim'e İman Etmek\",\"subtitle\":\"Son kitaba duyulan inancın temel esasları.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Kur'an'a İman Esası\",\"text\":\"Kur'an-ı Kerim'e karşı sorumlulukların başında ona iman etmek gelir. Kur'an'a iman etmek, onun Yüce Allah tarafından vahyedildiğine ve içeriğinin tümüyle doğru olduğuna inanmaktır.\",\"highlightWords\":[\"ona iman etmek\",\"tümüyle doğru\"]},{\"label\":\"Değişmezliğe İnanmak\",\"text\":\"Kur'an-ı Kerim'in hiçbir değişiklik ve bozulmaya uğramadan günümüze kadar ulaştığını kabul etmek gerekir. Onun verdiği hükümlerin doğruluğuna inanarak emirlerine tam bir teslimiyet gösterilir.\",\"highlightWords\":[\"bozulmaya uğramadan\",\"tam bir teslimiyet\"]},{\"label\":\"Hak Olarak Kabul Etmek\",\"text\":\"Müslümanlar Kur'an'ın gönderiliş amacını ve hükümlerinin bağlayıcılığını gönülden tasdik ederler. Kitabın ilahi kaynaklı olduğuna inanmak iman esaslarının ayrılmaz bir parçasıdır.\",\"highlightWords\":[\"gönülden tasdik ederler\",\"ilahi kaynaklı\"]},{\"label\":\"Kıyamete Kadar Geçerlilik\",\"text\":\"Kur'an'ın getirdiği mesajların evrensel olduğunu ve zaman aşımına uğramayacağını kabul etmek gerekir. Bütün çağların insanlığına hitap eden son hidayet rehberidir.\",\"highlightWords\":[\"evrensel olduğunu\",\"hidayet rehberidir\"]}]},{\"title\":\"4. Kur'an'ı Okumak ve Anlamaya Çalışmak\",\"subtitle\":\"Ayetleri okumanın ve anlamlandırmanın önemi.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"Tane Tane Okuma Emri\",\"text\":\"Kur'an-ı Kerim'e iman ettikten sonra yerine getirilmesi gereken diğer sorumluluk onu okumaktır. Yüce Allah ayetlerinde Kur'an'ın ağır ağır, tane tane okunmasını emretmiştir.\",\"highlightWords\":[\"diğer sorumluluk\",\"tane tane okunmasını\"]},{\"label\":\"Ayetler Üzerinde Düşünmek\",\"text\":\"Kur'an-ı Kerim'i okumak, ayetlerini özümsemek ve onlar üzerinde derinlemesine düşünmektir. Yüce Allah akıl sahiplerinin bu ayetlerden öğüt alması için kitabı indirdiğini vurgulamıştır.\",\"highlightWords\":[\"özümsemek\",\"öğüt alması\"]},{\"label\":\"Hayata Yansıtma Bilinci\",\"text\":\"Kur'an ayetlerini sadece okumak yeterli değildir, hayatın her alanında uygulamak gerekir. Müslümanlar ilahi mesajı yaşam biçimi haline getirerek ahlaki sorumluluklarını tam anlamıyla yerine getirir.\",\"highlightWords\":[\"uygulamak gerekir\",\"yaşam biçimi\"]},{\"label\":\"İlahi Rızaya Uygunluk\",\"text\":\"Kur'an bize Allah'ın emir ve yasaklarını öğretir ve ilişkilerimizde rızaya uygun davranmamızı sağlar. Bu doğrultuda gösterilen her çaba kişinin ahlaki olgunlaşmasına doğrudan katkı sunar.\",\"highlightWords\":[\"emir ve yasaklarını\",\"ahlaki olgunlaşmasına\"]}]}],\"comparisonTable\":{\"title\":\"Peygamberimize ve Kur'an-ı Kerim'e Karşı Sorumluluklar\",\"headers\":[\"Ölçüt\",\"Hz. Peygamber'e Sorumluluk\",\"Kur'an-ı Kerim'e Sorumluluk\"],\"rows\":[[\"Temel Sevgi\",\"Onu anne babadan ve herkesten çok sevmek.\",\"Onun ilahi kelam olduğuna kalpten inanmak.\"],[\"Uygulama Alanı\",\"Sünnetini örnek alarak yaşantıya aktarmak.\",\"Ayetlerini okumak, anlamak ve hayatımıza tatbik etmek.\"],[\"Bağlılık Biçimi\",\"Sevinç ve üzüntülerine ortak olup şefkat göstermek.\",\"Hükümlerinin doğruluğuna teslim olmak ve korumak.\"]]},\"criticalPoints\":[{\"title\":\"Sevginin Derecesi\",\"description\":\"Hz. Peygamber'e duyulan sevgi sıradan bir insan sevgisi değil, imanın temel şartı olan en üst düzey sevgidir.\"},{\"title\":\"Kur'an'a İman ile Okumak\",\"description\":\"Kur'an'a iman etmek ilk adımdır; ardından ayetleri okumak, anlamak ve hayatımıza uygulamak ahlaki birer sorumluluktur.\"},{\"title\":\"Ahlak ile Kur'an İlişkisi\",\"description\":\"Hz. Peygamber'in ahlakının Kur'an olması, ilahi emirlerin bizzat yaşanmış bir model olduğunu açıkça gösterir.\"},{\"title\":\"Hükümlerin Evrenselliği\",\"description\":\"Kur'an-ı Kerim'in hükümleri sadece indirildiği döneme değil, kıyamete kadar yaşayacak tüm insanlığa hitap eder.\"}],\"notebookNotes\":[{\"groupTitle\":\"Peygamberimize Sorumluluklar\",\"points\":[\"Hz. Muhammed'i herkesten çok sevmek imanın ayrılmaz bir parçasıdır.\",\"Peygamberimiz ümmetine karşı çok şefkatli ve merhametlidir.\",\"Onun ahlakı Kur'an idi, bu nedenle sünnetini yaşamak önemlidir.\"]},{\"groupTitle\":\"Kur'an-ı Kerim'e Sorumluluklar\",\"points\":[\"Kur'an-ı Kerim, peygamberimize gönderilen son ilahi kitaptır.\",\"Yüce Allah Kur'an'ın korunacağını ve değiştirilemeyeceğini bildirmiştir.\",\"Kur'an'a iman etmek, onun doğruluğuna ve son kitap olduğuna inanmaktır.\"]},{\"groupTitle\":\"Okuma ve Uygulama Bilinci\",\"points\":[\"Kur'an ayetlerini ağır ağır, tane tane okumak ve anlamaya çalışmak gerekir.\",\"Ayetler üzerinde düşünerek hayatımızın her alanında uygulamalıyız.\"]}],\"footerQuote\":\"Peygamberimizi sevmek sünnetine uymakla, Kur'an'a bağlanmak ise onun ayetlerini hayatımıza yansıtmakla mümkündür.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T19:16:26.218Z"
+}

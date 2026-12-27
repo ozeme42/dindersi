@@ -1,0 +1,313 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "topic",
+    "header": {
+      "grade": "7. Sınıf",
+      "courseTitle": "Temel Dini Bilgiler 2",
+      "unitTitle": "1.ÜNİTE İSLAM VE AHLAK",
+      "title": "5. Esmayıhüsnayı Tanıyorum",
+      "subtitle": "Yüce Allah'ın Güzel İsimlerinden el-Azîz, er-Rahmân ve es-Selâm İsimlerinin Anlamları ve Hayata Yansımaları",
+      "mottoOrQuote": {
+        "label": "Ayet Meali",
+        "text": "Sizin ilahınız bir tek ilahtır. O’ndan başka ilah yoktur. O Rahman’dır, Rahîm’dir.",
+        "source": "Bakara suresi, 163. ayet"
+      }
+    },
+    "concepts": [
+      {
+        "term": "Esmayühüsna",
+        "definition": "Yüce Allah'ın güzel isimleri anlamına gelen bir tabirdir ve O'nun sıfatlarını en güzel şekilde ifade eder.",
+        "highlightKeyword": "güzel isimleri",
+        "color": "amber"
+      },
+      {
+        "term": "el-Azîz",
+        "definition": "Eşi ve benzeri bulunmayacak kadar değerli, karşı konulamaz derecede güçlü ve yenilmez anlamlarına gelir.",
+        "highlightKeyword": "güçlü ve yenilmez",
+        "color": "emerald"
+      },
+      {
+        "term": "er-Rahmân",
+        "definition": "Her varlığa merhamet eden, sonsuz şefkatiyle lütuf ve ihsanda bulunan yüce sıfatı ifade eder.",
+        "highlightKeyword": "her varlığa merhamet eden",
+        "color": "sky"
+      },
+      {
+        "term": "es-Selâm",
+        "definition": "Her türlü eksiklikten ve kusurdan uzak bulunan, yaratmasında kusursuz olan ve esenlik veren demektir.",
+        "highlightKeyword": "esenlik veren",
+        "color": "rose"
+      },
+      {
+        "term": "İzzet",
+        "definition": "Yüce Allah'ın mutlak güç, kuvvet ve şeref sahibi olması durumunu açıklayan temel ilahi özelliktir.",
+        "highlightKeyword": "mutlak güç",
+        "color": "violet"
+      },
+      {
+        "term": "Rahmet",
+        "definition": "Yüce Allah'ın yarattığı bütün canlılara gösterdiği şefkat, merhamet ve sürekli nimet verme lütfudur.",
+        "highlightKeyword": "şefkat, merhamet",
+        "color": "orange"
+      },
+      {
+        "term": "Selamet",
+        "definition": "Kulların her türlü tehlikeden uzak, huzur, güven ve emniyet içinde bir yaşam sürmesi halidir.",
+        "highlightKeyword": "huzur, güven",
+        "color": "amber"
+      },
+      {
+        "term": "İstiğfar",
+        "definition": "Günahların bağışlanmasını Allah'tan dilemek ve tövbe ederek O'nun rahmetine sığınmak demektir.",
+        "highlightKeyword": "bağışlanmasını",
+        "color": "emerald"
+      },
+      {
+        "term": "Münezzeh",
+        "definition": "Yüce Allah'ın her türlü eksiklikten, kusurdan ve yaratılmışlara mahsus özelliklerden uzak olmasıdır.",
+        "highlightKeyword": "eksiklikten, kusurdan",
+        "color": "sky"
+      },
+      {
+        "term": "Selamlaşma",
+        "definition": "İki Müslümanın birbirine esenlik ve güvenlik dilemesi, aralarındaki sevgiyi artıran güzel bir sünnettir.",
+        "highlightKeyword": "esenlik ve güvenlik",
+        "color": "rose"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Esmayühüsna Kavramı ve Önemi",
+        "subtitle": "Allah'ın en güzel isimlerinin genel anlamı ve hayatımızdaki yeri.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "Esmayühüsna Tanımı",
+            "text": "Esmayühüsna, Yüce Allah'ın güzel isimleri anlamına gelen bir tabirdir ve O'nu en doğru şekilde tanımamızı sağlar. Bu isimler sayesinde insanlar Yüce Yaratıcı'nın sıfatlarını daha iyi kavrar.",
+            "highlightWords": [
+              "güzel isimleri",
+              "doğru şekilde tanımamızı"
+            ]
+          },
+          {
+            "label": "Ahlaki Değerler Bağlantısı",
+            "text": "İslam ve ahlak ünitesi kapsamında doğruluk, sevgi, saygı, vefa, adalet ve sabır gibi değerler işlenir. Bu ahlaki değerlerin kaynağı Yüce Allah'ın güzel isimlerinde ve sıfatlarında tecelli eder.",
+            "highlightWords": [
+              "doğruluk, sevgi",
+              "adalet ve sabır"
+            ]
+          },
+          {
+            "label": "İlahi İsimleri Bilmek",
+            "text": "Yüce Allah'ın güzel isimlerini öğrenmek bir Müslüman'ın inancını güçlendirir ve ibadetlerinde bilinçli olmasını sağlar. İsimleri tanımak kul ile Yaratıcı arasındaki bağı kuvvetlendirir.",
+            "highlightWords": [
+              "inancını güçlendirir",
+              "bilinçli olmasını"
+            ]
+          },
+          {
+            "label": "Kur'an'daki Yeri",
+            "text": "Kur'an-ı Kerim'de Allah'ın sıfatlarını bildiren pek çok ayet yer alır ve bu ayetler O'nun yüceliğini tanıtır. İsimler aracılığıyla ilahi mesajlar insanlara en güzel şekilde aktarılır.",
+            "highlightWords": [
+              "Kur'an-ı Kerim'de",
+              "yüceliğini tanıtır"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. el-Azîz İsmi ve Anlamı",
+        "subtitle": "Mutlak güç ve şeref sahibi olan Allah'ın azametini anlamak.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "Aziz Kelimesinin Anlamı",
+            "text": "Aziz kelimesi sözlükte eşi ve benzeri bulunmayacak kadar değerli, karşı konulamaz derecede güçlü ve yenilmez anlamlarına gelir. Yüce Allah bu ismiyle kâinattaki en üstün otorite sahibidir.",
+            "highlightWords": [
+              "değerli",
+              "güçlü ve yenilmez"
+            ]
+          },
+          {
+            "label": "Kur'an'da Aziz İsmi",
+            "text": "Aziz ismi, Allah'ın Kur'an-ı Kerim'de en çok geçen isimlerinden biridir. Yüce Allah karşı konulamaz güç ve üstünlüğü ile her şeyi yerli yerinde yaratmıştır.",
+            "highlightWords": [
+              "Kur'an-ı Kerim'de",
+              "güç ve üstünlüğü"
+            ]
+          },
+          {
+            "label": "Mutlak İrade Sahibi",
+            "text": "Kâinattaki bütün varlıkların istek ve ihtiyaçlarını giderebilecek yegâne güç sahibidir. O istemedikçe kimseye bir fayda ya da zararın dokunması asla mümkün değildir.",
+            "highlightWords": [
+              "bütün varlıkların istek",
+              "yegâne güç"
+            ]
+          },
+          {
+            "label": "Müslümana Etkisi",
+            "text": "Aziz isminin bilincinde olan bir Müslüman, iyilik ve güzellikleri yalnızca Allah'tan ister ve sıkıntılardan O'na sığınır. Hiçbir varlığın O'nun iradesine karşı koyamayacağını bilir.",
+            "highlightWords": [
+              "bilincinde olan bir Müslüman",
+              "yalnızca Allah'tan ister"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. er-Rahmân İsmi ve Anlamı",
+        "subtitle": "Sonsuz merhamet ve şefkat sahibi olan Yüce Yaratıcı.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Rahman Kelimesinin Anlamı",
+            "text": "Rahman kelimesi sözlükte her varlığa merhamet eden, sonsuz şefkatiyle lütuf ve ihsanda bulunan anlamına gelir. Yüce Allah bütün canlılara merhamet eden ve her türlü nimeti sürekli verendir.",
+            "highlightWords": [
+              "her varlığa merhamet eden",
+              "sonsuz şefkatiyle"
+            ]
+          },
+          {
+            "label": "Ayrım Gözetmeyen Rahmet",
+            "text": "Rahman ismi, Yüce Allah'ın yarattığı varlıklara rahmetinin en büyük göstergesidir. O dünyada mümin veya kâfir, itaatkâr ya da günahkâr ayrımı yapmaksızın bütün varlıklara nimet verir.",
+            "highlightWords": [
+              "rahmetinin en büyük göstergesidir",
+              "mümin veya kâfir"
+            ]
+          },
+          {
+            "label": "Besmeledeki Yeri",
+            "text": "Müslümanların günlük hayatta işlerine başlarken söyledikleri besmele ifadesinde Rahman ismi geçer. Bu ifadeyle kullar Allah'ın şefkat ve merhametini dilerler.",
+            "highlightWords": [
+              "günlük hayatta",
+              "şefkat ve merhametini"
+            ]
+          },
+          {
+            "label": "Merhamet Göstermek",
+            "text": "Rahman ismini özümseyen bir Müslüman, diğer varlıklara merhametle yaklaşır ve ihtiyaç sahiplerine yardım eder. Peygamber Efendimiz yeryüzündekilere merhamet etmemizi emretmiştir.",
+            "highlightWords": [
+              "özümseyen bir Müslüman",
+              "merhametle yaklaşır"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. es-Selâm İsmi ve Anlamı",
+        "subtitle": "Güven, esenlik ve huzur kaynağı olan Yüce Allah.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "Selam Kelimesinin Anlamı",
+            "text": "Selam kelimesi sözlükte güven, esenlik, emniyet ve huzur anlamlarına gelir. Yüce Allah her türlü eksiklikten ve kusurdan uzak bulunan, yaratmasında kusursuz olandır.",
+            "highlightWords": [
+              "güven, esenlik",
+              "eksiklikten ve kusurdan uzak"
+            ]
+          },
+          {
+            "label": "Kusursuzluk ve Emniyet",
+            "text": "Bu güzel isim, Yüce Allah'ın yaratılmışlara özgü eksikliklerden uzak olduğunun ve esenlik kaynağı olduğunun ifadesidir. O kullarına güvenlik ve huzur bahşeder.",
+            "highlightWords": [
+              "eksikliklerden uzak",
+              "esenlik kaynağı"
+            ]
+          },
+          {
+            "label": "Güvenilir İnsan Olmak",
+            "text": "Selam isminin bilincinde olan bir Müslüman, herkesin kendisinden emin olduğu ve çevresindekilere kötülük yapmayan güvenilir bir kişi olmaya çabalar.",
+            "highlightWords": [
+              "bilincinde olan bir Müslüman",
+              "güvenilir bir kişi"
+            ]
+          },
+          {
+            "label": "Selamlaşmanın Önemi",
+            "text": "Güvenilir bir insan olmanın ilk aşaması Allah'ın selamını insanlar arasında yaymaktır. Dinimizde selamlaşmak karşılıklı esenlik, dua ve kardeşlik bağlarını güçlendirir.",
+            "highlightWords": [
+              "selamını insanlar arasında",
+              "esenlik, dua ve kardeşlik"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Yüce Allah'ın Üç Güzel İsminin Kıyaslanması",
+      "headers": [
+        "İsim",
+        "Sözlük Anlamı",
+        "Temel Vurgu ve Hayata Yansıması"
+      ],
+      "rows": [
+        [
+          "el-Azîz",
+          "Eşi benzeri olmayan, güçlü, üstün ve yenilmez olmak.",
+          "Kâinattaki mutlak otoriteyi kabul edip sadece Allah'a sığınmak."
+        ],
+        [
+          "er-Rahmân",
+          "Her varlığa merhamet eden, sonsuz şefkatle nimet veren.",
+          "Ayırım yapmaksızın canlılara merhamet etmek ve yardım etmek."
+        ],
+        [
+          "es-Selâm",
+          "Güven, esenlik veren ve eksiklikten uzak olan.",
+          "Çevresine güven vermek, selamı yaymak ve huzurlu yaşamak."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "el-Azîz İsminin Anlam Karışıklığı",
+        "description": "el-Azîz isminin sadece maddî güç anlamına gelmediği, aynı zamanda mutlak şeref, hikmet ve üstün irade sahibi olmayı ifade ettiği unutulmamalıdır."
+      },
+      {
+        "title": "er-Rahmân ve er-Rahîm Farkı",
+        "description": "er-Rahmân ismi dünyada hiçbir ayrım gözetmeden bütün yaratılmışlara nimet vermesini, er-Rahîm ise ahirette sadece müminlere merhamet etmesini ifade eder."
+      },
+      {
+        "title": "es-Selâm İsminin Pratik Karşılığı",
+        "description": "es-Selâm ismini anlamak sadece kelimeyi tekrarlamakla değil, günlük hayatta çevresine güven veren ve kötülükten uzak duran bir insan olmakla mümkündür."
+      },
+      {
+        "title": "İrade ve Güç Dengesi",
+        "description": "Hiçbir varlığın Yüce Allah'ın iradesine karşı koyamayacağı gerçeği, Müslümana hem sorumluluk bilinci kazandırır hem de yalnız O'na dayanma gücü verir."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Esmayühüsna ve el-Azîz Notları",
+        "points": [
+          "Esmayühüsna, Yüce Allah'ın en güzel isimlerini ifade eden temel bir kavramdır.",
+          "el-Azîz ismi Allah'ın güç, kuvvet, şeref sahibi ve mutlak galip olduğunu bildirir.",
+          "Aziz ismini bilen Müslüman, her işinde Allah'ın üstün iradesine teslim olur."
+        ]
+      },
+      {
+        "groupTitle": "er-Rahmân Notları",
+        "points": [
+          "er-Rahmân ismi dünyadaki bütün canlılara ayrım gözetmeksizin merhamet eden demektir.",
+          "Besmele çekerken Rahman ismiyle Allah'ın sonsuz şefkati ve merhameti istenir.",
+          "Canlılara merhamet eden kimselere Yüce Allah da rahmet ve merhametle muamele eder."
+        ]
+      },
+      {
+        "groupTitle": "es-Selâm Notları",
+        "points": [
+          "es-Selâm ismi her türlü eksiklikten uzak olan ve kullarına esenlik verendir.",
+          "Müslüman çevresine güven veren, kötülük yapmayan ve selamı yayan kişidir.",
+          "Selamlaşmak insanlar arasında sevgi, huzur ve kardeşlik bağlarını pekiştirir."
+        ]
+      }
+    ],
+    "footerQuote": "Yüce Allah'ın güzel isimlerini öğrenmek ve hayatımıza yansıtmak, O'nu en doğru şekilde tanımamızın anahtarıdır."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>5. Esmayıhüsnayı Tanıyorum — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 7. Sınıf<br/>Temel Dini Bilgiler 2</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">5. Esmayıhüsnayı Tanıyorum</div>\n        <div class=\"subtitle-banner\">✨ Yüce Allah&#39;ın Güzel İsimlerinden el-Azîz, er-Rahmân ve es-Selâm İsimlerinin Anlamları ve Hayata Yansımaları</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Ayet Meali:</strong> “Sizin ilahınız bir tek ilahtır. O’ndan başka ilah yoktur. O Rahman’dır, Rahîm’dir.” <em>(Bakara suresi, 163. ayet)</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">10 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Esmayühüsna</span>\n                <div>Yüce Allah&#39;ın <mark>güzel isimleri</mark> anlamına gelen bir tabirdir ve O&#39;nun sıfatlarını en güzel şekilde ifade eder.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">el-Azîz</span>\n                <div>Eşi ve benzeri bulunmayacak kadar değerli, karşı konulamaz derecede <mark>güçlü ve yenilmez</mark> anlamlarına gelir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">er-Rahmân</span>\n                <div><mark>Her varlığa merhamet eden</mark>, sonsuz şefkatiyle lütuf ve ihsanda bulunan yüce sıfatı ifade eder.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">es-Selâm</span>\n                <div>Her türlü eksiklikten ve kusurdan uzak bulunan, yaratmasında kusursuz olan ve <mark>esenlik veren</mark> demektir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">İzzet</span>\n                <div>Yüce Allah&#39;ın <mark>mutlak güç</mark>, kuvvet ve şeref sahibi olması durumunu açıklayan temel ilahi özelliktir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Rahmet</span>\n                <div>Yüce Allah&#39;ın yarattığı bütün canlılara gösterdiği <mark>şefkat, merhamet</mark> ve sürekli nimet verme lütfudur.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Selamet</span>\n                <div>Kulların her türlü tehlikeden uzak, <mark>huzur, güven</mark> ve emniyet içinde bir yaşam sürmesi halidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">İstiğfar</span>\n                <div>Günahların <mark>bağışlanmasını</mark> Allah&#39;tan dilemek ve tövbe ederek O&#39;nun rahmetine sığınmak demektir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Münezzeh</span>\n                <div>Yüce Allah&#39;ın her türlü <mark>eksiklikten, kusurdan</mark> ve yaratılmışlara mahsus özelliklerden uzak olmasıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Selamlaşma</span>\n                <div>İki Müslümanın birbirine <mark>esenlik ve güvenlik</mark> dilemesi, aralarındaki sevgiyi artıran güzel bir sünnettir.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. Esmayühüsna Kavramı ve Önemi</div>\n        <p class=\"sec-sub\">Allah&#39;ın en güzel isimlerinin genel anlamı ve hayatımızdaki yeri.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>Esmayühüsna Tanımı:</strong> Esmayühüsna, Yüce Allah&#39;ın <mark>güzel isimleri</mark> anlamına gelen bir tabirdir ve O&#39;nu en <mark>doğru şekilde tanımamızı</mark> sağlar. Bu isimler sayesinde insanlar Yüce Yaratıcı&#39;nın sıfatlarını daha iyi kavrar.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>Ahlaki Değerler Bağlantısı:</strong> İslam ve ahlak ünitesi kapsamında <mark>doğruluk, sevgi</mark>, saygı, vefa, <mark>adalet ve sabır</mark> gibi değerler işlenir. Bu ahlaki değerlerin kaynağı Yüce Allah&#39;ın güzel isimlerinde ve sıfatlarında tecelli eder.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>İlahi İsimleri Bilmek:</strong> Yüce Allah&#39;ın güzel isimlerini öğrenmek bir Müslüman&#39;ın <mark>inancını güçlendirir</mark> ve ibadetlerinde <mark>bilinçli olmasını</mark> sağlar. İsimleri tanımak kul ile Yaratıcı arasındaki bağı kuvvetlendirir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Kur&#39;an&#39;daki Yeri:</strong> <mark>Kur&#39;an-ı Kerim&#39;de</mark> Allah&#39;ın sıfatlarını bildiren pek çok ayet yer alır ve bu ayetler O&#39;nun <mark>yüceliğini tanıtır</mark>. İsimler aracılığıyla ilahi mesajlar insanlara en güzel şekilde aktarılır.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. el-Azîz İsmi ve Anlamı</div>\n        <p class=\"sec-sub\">Mutlak güç ve şeref sahibi olan Allah&#39;ın azametini anlamak.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>Aziz Kelimesinin Anlamı:</strong> Aziz kelimesi sözlükte eşi ve benzeri bulunmayacak kadar <mark>değerli</mark>, karşı konulamaz derecede <mark>güçlü ve yenilmez</mark> anlamlarına gelir. Yüce Allah bu ismiyle kâinattaki en üstün otorite sahibidir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>Kur&#39;an&#39;da Aziz İsmi:</strong> Aziz ismi, Allah&#39;ın <mark>Kur&#39;an-ı Kerim&#39;de</mark> en çok geçen isimlerinden biridir. Yüce Allah karşı konulamaz <mark>güç ve üstünlüğü</mark> ile her şeyi yerli yerinde yaratmıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>Mutlak İrade Sahibi:</strong> Kâinattaki <mark>bütün varlıkların istek</mark> ve ihtiyaçlarını giderebilecek <mark>yegâne güç</mark> sahibidir. O istemedikçe kimseye bir fayda ya da zararın dokunması asla mümkün değildir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>Müslümana Etkisi:</strong> Aziz isminin <mark>bilincinde olan bir Müslüman</mark>, iyilik ve güzellikleri <mark>yalnızca Allah&#39;tan ister</mark> ve sıkıntılardan O&#39;na sığınır. Hiçbir varlığın O&#39;nun iradesine karşı koyamayacağını bilir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. er-Rahmân İsmi ve Anlamı</div>\n        <p class=\"sec-sub\">Sonsuz merhamet ve şefkat sahibi olan Yüce Yaratıcı.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>Rahman Kelimesinin Anlamı:</strong> Rahman kelimesi sözlükte <mark>her varlığa merhamet eden</mark>, <mark>sonsuz şefkatiyle</mark> lütuf ve ihsanda bulunan anlamına gelir. Yüce Allah bütün canlılara merhamet eden ve her türlü nimeti sürekli verendir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Ayrım Gözetmeyen Rahmet:</strong> Rahman ismi, Yüce Allah&#39;ın yarattığı varlıklara <mark>rahmetinin en büyük göstergesidir</mark>. O dünyada <mark>mümin veya kâfir</mark>, itaatkâr ya da günahkâr ayrımı yapmaksızın bütün varlıklara nimet verir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>Besmeledeki Yeri:</strong> Müslümanların <mark>günlük hayatta</mark> işlerine başlarken söyledikleri besmele ifadesinde Rahman ismi geçer. Bu ifadeyle kullar Allah&#39;ın <mark>şefkat ve merhametini</mark> dilerler.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>Merhamet Göstermek:</strong> Rahman ismini <mark>özümseyen bir Müslüman</mark>, diğer varlıklara <mark>merhametle yaklaşır</mark> ve ihtiyaç sahiplerine yardım eder. Peygamber Efendimiz yeryüzündekilere merhamet etmemizi emretmiştir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. es-Selâm İsmi ve Anlamı</div>\n        <p class=\"sec-sub\">Güven, esenlik ve huzur kaynağı olan Yüce Allah.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>Selam Kelimesinin Anlamı:</strong> Selam kelimesi sözlükte <mark>güven, esenlik</mark>, emniyet ve huzur anlamlarına gelir. Yüce Allah her türlü <mark>eksiklikten ve kusurdan uzak</mark> bulunan, yaratmasında kusursuz olandır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Kusursuzluk ve Emniyet:</strong> Bu güzel isim, Yüce Allah&#39;ın yaratılmışlara özgü <mark>eksikliklerden uzak</mark> olduğunun ve <mark>esenlik kaynağı</mark> olduğunun ifadesidir. O kullarına güvenlik ve huzur bahşeder.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Güvenilir İnsan Olmak:</strong> Selam isminin <mark>bilincinde olan bir Müslüman</mark>, herkesin kendisinden emin olduğu ve çevresindekilere kötülük yapmayan <mark>güvenilir bir kişi</mark> olmaya çabalar.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>Selamlaşmanın Önemi:</strong> Güvenilir bir insan olmanın ilk aşaması Allah&#39;ın <mark>selamını insanlar arasında</mark> yaymaktır. Dinimizde selamlaşmak karşılıklı <mark>esenlik, dua ve kardeşlik</mark> bağlarını güçlendirir.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 Yüce Allah&#39;ın Üç Güzel İsminin Kıyaslanması</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>İsim</th><th>Sözlük Anlamı</th><th>Temel Vurgu ve Hayata Yansıması</th></tr></thead>\n              <tbody><tr><td>el-Azîz</td><td>Eşi benzeri olmayan, güçlü, üstün ve yenilmez olmak.</td><td>Kâinattaki mutlak otoriteyi kabul edip sadece Allah&#39;a sığınmak.</td></tr><tr><td>er-Rahmân</td><td>Her varlığa merhamet eden, sonsuz şefkatle nimet veren.</td><td>Ayırım yapmaksızın canlılara merhamet etmek ve yardım etmek.</td></tr><tr><td>es-Selâm</td><td>Güven, esenlik veren ve eksiklikten uzak olan.</td><td>Çevresine güven vermek, selamı yaymak ve huzurlu yaşamak.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>el-Azîz İsminin Anlam Karışıklığı:</strong> el-Azîz isminin sadece maddî güç anlamına gelmediği, aynı zamanda mutlak şeref, hikmet ve üstün irade sahibi olmayı ifade ettiği unutulmamalıdır.</div><div class=\"trap-card\"><strong>er-Rahmân ve er-Rahîm Farkı:</strong> er-Rahmân ismi dünyada hiçbir ayrım gözetmeden bütün yaratılmışlara nimet vermesini, er-Rahîm ise ahirette sadece müminlere merhamet etmesini ifade eder.</div><div class=\"trap-card\"><strong>es-Selâm İsminin Pratik Karşılığı:</strong> es-Selâm ismini anlamak sadece kelimeyi tekrarlamakla değil, günlük hayatta çevresine güven veren ve kötülükten uzak duran bir insan olmakla mümkündür.</div><div class=\"trap-card\"><strong>İrade ve Güç Dengesi:</strong> Hiçbir varlığın Yüce Allah&#39;ın iradesine karşı koyamayacağı gerçeği, Müslümana hem sorumluluk bilinci kazandırır hem de yalnız O&#39;na dayanma gücü verir.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“Yüce Allah&#39;ın güzel isimlerini öğrenmek ve hayatımıza yansıtmak, O&#39;nu en doğru şekilde tanımamızın anahtarıdır.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"topic\",\"header\":{\"grade\":\"7. Sınıf\",\"courseTitle\":\"Temel Dini Bilgiler 2\",\"unitTitle\":\"1.ÜNİTE İSLAM VE AHLAK\",\"title\":\"5. Esmayıhüsnayı Tanıyorum\",\"subtitle\":\"Yüce Allah'ın Güzel İsimlerinden el-Azîz, er-Rahmân ve es-Selâm İsimlerinin Anlamları ve Hayata Yansımaları\",\"mottoOrQuote\":{\"label\":\"Ayet Meali\",\"text\":\"Sizin ilahınız bir tek ilahtır. O’ndan başka ilah yoktur. O Rahman’dır, Rahîm’dir.\",\"source\":\"Bakara suresi, 163. ayet\"}},\"concepts\":[{\"term\":\"Esmayühüsna\",\"definition\":\"Yüce Allah'ın güzel isimleri anlamına gelen bir tabirdir ve O'nun sıfatlarını en güzel şekilde ifade eder.\",\"highlightKeyword\":\"güzel isimleri\",\"color\":\"amber\"},{\"term\":\"el-Azîz\",\"definition\":\"Eşi ve benzeri bulunmayacak kadar değerli, karşı konulamaz derecede güçlü ve yenilmez anlamlarına gelir.\",\"highlightKeyword\":\"güçlü ve yenilmez\",\"color\":\"emerald\"},{\"term\":\"er-Rahmân\",\"definition\":\"Her varlığa merhamet eden, sonsuz şefkatiyle lütuf ve ihsanda bulunan yüce sıfatı ifade eder.\",\"highlightKeyword\":\"her varlığa merhamet eden\",\"color\":\"sky\"},{\"term\":\"es-Selâm\",\"definition\":\"Her türlü eksiklikten ve kusurdan uzak bulunan, yaratmasında kusursuz olan ve esenlik veren demektir.\",\"highlightKeyword\":\"esenlik veren\",\"color\":\"rose\"},{\"term\":\"İzzet\",\"definition\":\"Yüce Allah'ın mutlak güç, kuvvet ve şeref sahibi olması durumunu açıklayan temel ilahi özelliktir.\",\"highlightKeyword\":\"mutlak güç\",\"color\":\"violet\"},{\"term\":\"Rahmet\",\"definition\":\"Yüce Allah'ın yarattığı bütün canlılara gösterdiği şefkat, merhamet ve sürekli nimet verme lütfudur.\",\"highlightKeyword\":\"şefkat, merhamet\",\"color\":\"orange\"},{\"term\":\"Selamet\",\"definition\":\"Kulların her türlü tehlikeden uzak, huzur, güven ve emniyet içinde bir yaşam sürmesi halidir.\",\"highlightKeyword\":\"huzur, güven\",\"color\":\"amber\"},{\"term\":\"İstiğfar\",\"definition\":\"Günahların bağışlanmasını Allah'tan dilemek ve tövbe ederek O'nun rahmetine sığınmak demektir.\",\"highlightKeyword\":\"bağışlanmasını\",\"color\":\"emerald\"},{\"term\":\"Münezzeh\",\"definition\":\"Yüce Allah'ın her türlü eksiklikten, kusurdan ve yaratılmışlara mahsus özelliklerden uzak olmasıdır.\",\"highlightKeyword\":\"eksiklikten, kusurdan\",\"color\":\"sky\"},{\"term\":\"Selamlaşma\",\"definition\":\"İki Müslümanın birbirine esenlik ve güvenlik dilemesi, aralarındaki sevgiyi artıran güzel bir sünnettir.\",\"highlightKeyword\":\"esenlik ve güvenlik\",\"color\":\"rose\"}],\"sections\":[{\"title\":\"1. Esmayühüsna Kavramı ve Önemi\",\"subtitle\":\"Allah'ın en güzel isimlerinin genel anlamı ve hayatımızdaki yeri.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"Esmayühüsna Tanımı\",\"text\":\"Esmayühüsna, Yüce Allah'ın güzel isimleri anlamına gelen bir tabirdir ve O'nu en doğru şekilde tanımamızı sağlar. Bu isimler sayesinde insanlar Yüce Yaratıcı'nın sıfatlarını daha iyi kavrar.\",\"highlightWords\":[\"güzel isimleri\",\"doğru şekilde tanımamızı\"]},{\"label\":\"Ahlaki Değerler Bağlantısı\",\"text\":\"İslam ve ahlak ünitesi kapsamında doğruluk, sevgi, saygı, vefa, adalet ve sabır gibi değerler işlenir. Bu ahlaki değerlerin kaynağı Yüce Allah'ın güzel isimlerinde ve sıfatlarında tecelli eder.\",\"highlightWords\":[\"doğruluk, sevgi\",\"adalet ve sabır\"]},{\"label\":\"İlahi İsimleri Bilmek\",\"text\":\"Yüce Allah'ın güzel isimlerini öğrenmek bir Müslüman'ın inancını güçlendirir ve ibadetlerinde bilinçli olmasını sağlar. İsimleri tanımak kul ile Yaratıcı arasındaki bağı kuvvetlendirir.\",\"highlightWords\":[\"inancını güçlendirir\",\"bilinçli olmasını\"]},{\"label\":\"Kur'an'daki Yeri\",\"text\":\"Kur'an-ı Kerim'de Allah'ın sıfatlarını bildiren pek çok ayet yer alır ve bu ayetler O'nun yüceliğini tanıtır. İsimler aracılığıyla ilahi mesajlar insanlara en güzel şekilde aktarılır.\",\"highlightWords\":[\"Kur'an-ı Kerim'de\",\"yüceliğini tanıtır\"]}]},{\"title\":\"2. el-Azîz İsmi ve Anlamı\",\"subtitle\":\"Mutlak güç ve şeref sahibi olan Allah'ın azametini anlamak.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"Aziz Kelimesinin Anlamı\",\"text\":\"Aziz kelimesi sözlükte eşi ve benzeri bulunmayacak kadar değerli, karşı konulamaz derecede güçlü ve yenilmez anlamlarına gelir. Yüce Allah bu ismiyle kâinattaki en üstün otorite sahibidir.\",\"highlightWords\":[\"değerli\",\"güçlü ve yenilmez\"]},{\"label\":\"Kur'an'da Aziz İsmi\",\"text\":\"Aziz ismi, Allah'ın Kur'an-ı Kerim'de en çok geçen isimlerinden biridir. Yüce Allah karşı konulamaz güç ve üstünlüğü ile her şeyi yerli yerinde yaratmıştır.\",\"highlightWords\":[\"Kur'an-ı Kerim'de\",\"güç ve üstünlüğü\"]},{\"label\":\"Mutlak İrade Sahibi\",\"text\":\"Kâinattaki bütün varlıkların istek ve ihtiyaçlarını giderebilecek yegâne güç sahibidir. O istemedikçe kimseye bir fayda ya da zararın dokunması asla mümkün değildir.\",\"highlightWords\":[\"bütün varlıkların istek\",\"yegâne güç\"]},{\"label\":\"Müslümana Etkisi\",\"text\":\"Aziz isminin bilincinde olan bir Müslüman, iyilik ve güzellikleri yalnızca Allah'tan ister ve sıkıntılardan O'na sığınır. Hiçbir varlığın O'nun iradesine karşı koyamayacağını bilir.\",\"highlightWords\":[\"bilincinde olan bir Müslüman\",\"yalnızca Allah'tan ister\"]}]},{\"title\":\"3. er-Rahmân İsmi ve Anlamı\",\"subtitle\":\"Sonsuz merhamet ve şefkat sahibi olan Yüce Yaratıcı.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Rahman Kelimesinin Anlamı\",\"text\":\"Rahman kelimesi sözlükte her varlığa merhamet eden, sonsuz şefkatiyle lütuf ve ihsanda bulunan anlamına gelir. Yüce Allah bütün canlılara merhamet eden ve her türlü nimeti sürekli verendir.\",\"highlightWords\":[\"her varlığa merhamet eden\",\"sonsuz şefkatiyle\"]},{\"label\":\"Ayrım Gözetmeyen Rahmet\",\"text\":\"Rahman ismi, Yüce Allah'ın yarattığı varlıklara rahmetinin en büyük göstergesidir. O dünyada mümin veya kâfir, itaatkâr ya da günahkâr ayrımı yapmaksızın bütün varlıklara nimet verir.\",\"highlightWords\":[\"rahmetinin en büyük göstergesidir\",\"mümin veya kâfir\"]},{\"label\":\"Besmeledeki Yeri\",\"text\":\"Müslümanların günlük hayatta işlerine başlarken söyledikleri besmele ifadesinde Rahman ismi geçer. Bu ifadeyle kullar Allah'ın şefkat ve merhametini dilerler.\",\"highlightWords\":[\"günlük hayatta\",\"şefkat ve merhametini\"]},{\"label\":\"Merhamet Göstermek\",\"text\":\"Rahman ismini özümseyen bir Müslüman, diğer varlıklara merhametle yaklaşır ve ihtiyaç sahiplerine yardım eder. Peygamber Efendimiz yeryüzündekilere merhamet etmemizi emretmiştir.\",\"highlightWords\":[\"özümseyen bir Müslüman\",\"merhametle yaklaşır\"]}]},{\"title\":\"4. es-Selâm İsmi ve Anlamı\",\"subtitle\":\"Güven, esenlik ve huzur kaynağı olan Yüce Allah.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"Selam Kelimesinin Anlamı\",\"text\":\"Selam kelimesi sözlükte güven, esenlik, emniyet ve huzur anlamlarına gelir. Yüce Allah her türlü eksiklikten ve kusurdan uzak bulunan, yaratmasında kusursuz olandır.\",\"highlightWords\":[\"güven, esenlik\",\"eksiklikten ve kusurdan uzak\"]},{\"label\":\"Kusursuzluk ve Emniyet\",\"text\":\"Bu güzel isim, Yüce Allah'ın yaratılmışlara özgü eksikliklerden uzak olduğunun ve esenlik kaynağı olduğunun ifadesidir. O kullarına güvenlik ve huzur bahşeder.\",\"highlightWords\":[\"eksikliklerden uzak\",\"esenlik kaynağı\"]},{\"label\":\"Güvenilir İnsan Olmak\",\"text\":\"Selam isminin bilincinde olan bir Müslüman, herkesin kendisinden emin olduğu ve çevresindekilere kötülük yapmayan güvenilir bir kişi olmaya çabalar.\",\"highlightWords\":[\"bilincinde olan bir Müslüman\",\"güvenilir bir kişi\"]},{\"label\":\"Selamlaşmanın Önemi\",\"text\":\"Güvenilir bir insan olmanın ilk aşaması Allah'ın selamını insanlar arasında yaymaktır. Dinimizde selamlaşmak karşılıklı esenlik, dua ve kardeşlik bağlarını güçlendirir.\",\"highlightWords\":[\"selamını insanlar arasında\",\"esenlik, dua ve kardeşlik\"]}]}],\"comparisonTable\":{\"title\":\"Yüce Allah'ın Üç Güzel İsminin Kıyaslanması\",\"headers\":[\"İsim\",\"Sözlük Anlamı\",\"Temel Vurgu ve Hayata Yansıması\"],\"rows\":[[\"el-Azîz\",\"Eşi benzeri olmayan, güçlü, üstün ve yenilmez olmak.\",\"Kâinattaki mutlak otoriteyi kabul edip sadece Allah'a sığınmak.\"],[\"er-Rahmân\",\"Her varlığa merhamet eden, sonsuz şefkatle nimet veren.\",\"Ayırım yapmaksızın canlılara merhamet etmek ve yardım etmek.\"],[\"es-Selâm\",\"Güven, esenlik veren ve eksiklikten uzak olan.\",\"Çevresine güven vermek, selamı yaymak ve huzurlu yaşamak.\"]]},\"criticalPoints\":[{\"title\":\"el-Azîz İsminin Anlam Karışıklığı\",\"description\":\"el-Azîz isminin sadece maddî güç anlamına gelmediği, aynı zamanda mutlak şeref, hikmet ve üstün irade sahibi olmayı ifade ettiği unutulmamalıdır.\"},{\"title\":\"er-Rahmân ve er-Rahîm Farkı\",\"description\":\"er-Rahmân ismi dünyada hiçbir ayrım gözetmeden bütün yaratılmışlara nimet vermesini, er-Rahîm ise ahirette sadece müminlere merhamet etmesini ifade eder.\"},{\"title\":\"es-Selâm İsminin Pratik Karşılığı\",\"description\":\"es-Selâm ismini anlamak sadece kelimeyi tekrarlamakla değil, günlük hayatta çevresine güven veren ve kötülükten uzak duran bir insan olmakla mümkündür.\"},{\"title\":\"İrade ve Güç Dengesi\",\"description\":\"Hiçbir varlığın Yüce Allah'ın iradesine karşı koyamayacağı gerçeği, Müslümana hem sorumluluk bilinci kazandırır hem de yalnız O'na dayanma gücü verir.\"}],\"notebookNotes\":[{\"groupTitle\":\"Esmayühüsna ve el-Azîz Notları\",\"points\":[\"Esmayühüsna, Yüce Allah'ın en güzel isimlerini ifade eden temel bir kavramdır.\",\"el-Azîz ismi Allah'ın güç, kuvvet, şeref sahibi ve mutlak galip olduğunu bildirir.\",\"Aziz ismini bilen Müslüman, her işinde Allah'ın üstün iradesine teslim olur.\"]},{\"groupTitle\":\"er-Rahmân Notları\",\"points\":[\"er-Rahmân ismi dünyadaki bütün canlılara ayrım gözetmeksizin merhamet eden demektir.\",\"Besmele çekerken Rahman ismiyle Allah'ın sonsuz şefkati ve merhameti istenir.\",\"Canlılara merhamet eden kimselere Yüce Allah da rahmet ve merhametle muamele eder.\"]},{\"groupTitle\":\"es-Selâm Notları\",\"points\":[\"es-Selâm ismi her türlü eksiklikten uzak olan ve kullarına esenlik verendir.\",\"Müslüman çevresine güven veren, kötülük yapmayan ve selamı yayan kişidir.\",\"Selamlaşmak insanlar arasında sevgi, huzur ve kardeşlik bağlarını pekiştirir.\"]}],\"footerQuote\":\"Yüce Allah'ın güzel isimlerini öğrenmek ve hayatımıza yansıtmak, O'nu en doğru şekilde tanımamızın anahtarıdır.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T19:16:55.026Z"
+}

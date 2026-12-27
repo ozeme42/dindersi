@@ -1,0 +1,318 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "topic",
+    "header": {
+      "grade": "7. Sınıf",
+      "courseTitle": "Temel Dini Bilgiler 2",
+      "unitTitle": "3.ÜNİTE İSLAM'IN DİREĞİ NAMAZ",
+      "title": "5. Esmayıhüsnayı Tanıyorum",
+      "subtitle": "Allah'ın güzel isimleri olan er-Rab, el-Mucîb, el-Ğafûr ve el-Câmi isimlerinin anlamları ile hayatımıza yansımaları.",
+      "mottoOrQuote": {
+        "label": "Ayet Meali",
+        "text": "Kullarım sana beni sorduklarında bilsinler ki şüphesiz ben yakınım, bana dua ettiğinde dua edenin dileğine karşılık veririm.",
+        "source": "Bakara suresi, 186. ayet"
+      }
+    },
+    "concepts": [
+      {
+        "term": "Esmayühüsnâ",
+        "definition": "Yüce Allah'ın en güzel isimlerini ifade eden ve O'nun sıfatlarını anlamamızı sağlayan ilahi kavramdır.",
+        "highlightKeyword": "en güzel isimlerini",
+        "color": "amber"
+      },
+      {
+        "term": "Rab",
+        "definition": "Sözlükte yaratan, terbiye eden, düzene koyan, rızık veren ve bütün varlıkları görüp gözeten anlamlarına gelir.",
+        "highlightKeyword": "terbiye eden",
+        "color": "emerald"
+      },
+      {
+        "term": "Mucîb",
+        "definition": "Yüce Allah'ın kullarının dua ve dileklerine olumlu cevap vermesi ve onları işitip karşılık getirmesidir.",
+        "highlightKeyword": "olumlu cevap",
+        "color": "sky"
+      },
+      {
+        "term": "Gâfûr",
+        "definition": "Kusurları örten, suçları bağışlayan, tövbe eden kullarının günahlarını temizleyen güzel bir ilahi isimdir.",
+        "highlightKeyword": "kusurları örten",
+        "color": "rose"
+      },
+      {
+        "term": "Câmi",
+        "definition": "Bütün varlıkları bir araya toplayan, buluşturup birleştiren ve güzellikleri kendisinde bulunduran demektir.",
+        "highlightKeyword": "bir araya toplayan",
+        "color": "violet"
+      },
+      {
+        "term": "İstiğfar",
+        "definition": "Kişinin kusurunun bağışlanmasını Allah'tan talep etmesi ve günahlardan kaçınarak iyi amellerini artırmasıdır.",
+        "highlightKeyword": "bağışlanmasını Allah'tan",
+        "color": "orange"
+      },
+      {
+        "term": "Tevekkül",
+        "definition": "İsteklerin gerçekleşmesi için gereken sebepleri yerine getirdikten sonra işin sonucunu Allah'a bırakmaktır.",
+        "highlightKeyword": "sonucu Allah'a bırakmaktır",
+        "color": "amber"
+      },
+      {
+        "term": "Mağfiret",
+        "definition": "Yüce Allah'ın günahları bağışlaması, kulun ahirette azap görmesini engelleyen merhamet tecellisidir.",
+        "highlightKeyword": "günahları bağışlaması",
+        "color": "emerald"
+      },
+      {
+        "term": "Tövbe",
+        "definition": "İşlenen bir hatadan pişmanlık duyarak aynı hataya dönmemeye karar vermek ve Allah'tan af dilemektir.",
+        "highlightKeyword": "pişmanlık duyarak",
+        "color": "sky"
+      },
+      {
+        "term": "Cemaat",
+        "definition": "Müslümanların ibadetleri birlikte yerine getirmesini sağlayan ve aralarındaki dayanışma bağlarını güçlendiren topluluktur.",
+        "highlightKeyword": "birlikte yerine getirmesini",
+        "color": "rose"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. er-Rab İsmi ve Hayattaki Yansımaları",
+        "subtitle": "Yaratan, koruyan, terbiye eden ve rızıklandıran Rab sıfatının hayatımızdaki izleri.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "Rab İsminin Sözlük Anlamı",
+            "text": "Rab sözlükte yaratan, terbiye eden, düzene koyan, rızık veren ve ihtiyaçları gideren anlamlarına gelir. Yüce Allah yarattığı tüm varlıkları görüp gözeterek onların yaşamlarını sağlar.",
+            "highlightWords": [
+              "terbiye eden",
+              "görüp gözeterek"
+            ]
+          },
+          {
+            "label": "Kur'an'da Rab Kavramı",
+            "text": "Kur'an-ı Kerim'de âlemlerin Rabbi olan Allah'ın insanları yarattığı, hidayet ettiği ve şifa verdiği bildirilmektedir. Hz. Peygamber zor zamanlarında ve dualarında Rab ismini anmaya özen gösterirdi.",
+            "highlightWords": [
+              "âlemlerin Rabbi",
+              "şifa verdiği"
+            ]
+          },
+          {
+            "label": "Kâinattaki İlahi Düzen",
+            "text": "Kâinatı gözlemlediğimizde her varlığın belli bir düzen ve amaç içerisinde var olduğunu şahit oluruz. Mevsimlerin değişmesi ve tohumun ağaca dönüşmesi Rab sıfatının hayatımızdaki yansımalarıdır.",
+            "highlightWords": [
+              "düzen ve amaç",
+              "Rab sıfatının"
+            ]
+          },
+          {
+            "label": "Müslümanın Bilinci",
+            "text": "Rab isminin anlamını kavrayan bir Müslüman başıboş ve amaçsız yaratılmadığını çok iyi bilir. Zor zamanlarında ümitsizliğe kapılmaz ve yalnızca Yüce Allah'a kulluk eder.",
+            "highlightWords": [
+              "amaçsız yaratılmadığını",
+              "yalnızca Yüce Allah'a"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. el-Mucîb İsmi ve Dualara Cevap",
+        "subtitle": "Kullarının dualarını işiten, onlara olumlu karşılık veren Mucîb sıfatının sırları.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "Mucîb İsminin Anlamı",
+            "text": "Mucîb sözlükte kesmek ve birinin susmasını sağlamak demektir, terim olarak ise dua ve dileklere olumlu cevap veren manasına gelir. Yüce Allah kullarının dualarını işiterek onlara karşılık verir.",
+            "highlightWords": [
+              "olumlu cevap",
+              "dualarını işiterek"
+            ]
+          },
+          {
+            "label": "Duaların Kabulü",
+            "text": "Yüce Allah insanların zihinlerinden ve kalplerinden geçen her türlü niyeti eksiksiz bilir. Darda ve sıkıntıda oldukları zaman onları bu sıkıntılardan kurtarır ve tövbelerini kabul eder.",
+            "highlightWords": [
+              "her türlü niyeti",
+              "tövbelerini kabul eder"
+            ]
+          },
+          {
+            "label": "İnsanın Acziyeti",
+            "text": "Fıtrat olarak aciz ve zayıf yaratılan insan daima Rabbine muhtaçtır ve maddi manevi isteklerini O'na arz eder. Müslümanlar her zaman Allah'ı zikreder ve dua vesilesiyle Rabbi ile irtibatı sürdürür.",
+            "highlightWords": [
+              "daima Rabbine muhtaçtır",
+              "dua vesilesiyle"
+            ]
+          },
+          {
+            "label": "Duaların Karşılığı",
+            "text": "Allah kendisine yapılan dualara mutlaka cevap verir ancak bu cevaplar her zaman istediğimiz gibi olmayabilir. Kulun vazifesi duam kabul olmuyor hissine kapılmadan Allah'ın en iyisini seçeceğini bilmesidir.",
+            "highlightWords": [
+              "mutlaka cevap verir",
+              "en iyisini seçeceğini"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. el-Ğafûr İsmi ve Mağfiret Bilinci",
+        "subtitle": "Kusurları örten, bağışlayan ve merhametiyle kuşatan Ğafûr ismi.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Ğafûr İsminin Tanımı",
+            "text": "Yüce Allah'ın güzel isimlerinden biri olan Gafur birinin kusurunu örten ve suçunu bağışlayan anlamına gelir. Allah kendisinden af dileyen kullarının hallerini düzeltir ve günahlarını temizler.",
+            "highlightWords": [
+              "kusurunu örten",
+              "suçunu bağışlayan"
+            ]
+          },
+          {
+            "label": "Rahîm ile Birlikte Anlamı",
+            "text": "Gafur ismi Kur'an-ı Kerim'de çoğunlukla Rahim ismi ile birlikte geçer ve bu durum ilahi merhametin büyüklüğünü gösterir. Cahillikle günah işleyip ardından tövbe edenleri Allah affedeceğini bildirir.",
+            "highlightWords": [
+              "Rahim ismi",
+              "merhametin büyüklüğünü"
+            ]
+          },
+          {
+            "label": "İstiğfar Etmenin Önemi",
+            "text": "İstiğfar kişinin kusurunun bağışlanmasını talep etmesi, hatalardan kaçınması ve iyi amellerini artırmasıdır. Peygamberimiz kötülük yaptıklarında bağışlanma dileyen kullardan olmayı dilemiştir.",
+            "highlightWords": [
+              "bağışlanmasını talep etmesi",
+              "iyi amellerini artırmasıdır"
+            ]
+          },
+          {
+            "label": "Ayıp Örtme Erdemi",
+            "text": "Gafur ismini hayatına yansıtan bir mümin insanların kusurlarını araştırmaz ve kimsenin ayıbını yüzüne vurmaz. Hz. Peygamber dünyada bir Müslümanın ayıbını örtmenin kıyamet günü ödüllendirileceğini müjdelemiştir.",
+            "highlightWords": [
+              "kusurlarını araştırmaz",
+              "ayıbını örtmenin"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. el-Câmi İsmi ve Birlik Ruhu",
+        "subtitle": "Varlıkları bir araya toplayan, kalpleri birleştiren Câmi isminin hikmeti.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "Câmi İsminin Sözlük Anlamı",
+            "text": "Cami sözlükte toplayan, buluşturup birleştiren ve bütün güzellikleri kendisinde toplayan manasına gelir. Yüce Allah bu ismiyle ahirette insanları yeniden dirilterek hesap için bir araya getirecektir.",
+            "highlightWords": [
+              "toplayan",
+              "buluşturup birleştiren"
+            ]
+          },
+          {
+            "label": "Tevhid ve Cemaat Bilinci",
+            "text": "Cami olan Allah tevhid inancı etrafında insanları birleştirir ve ibadetler vesilesiyle cemaat olma bilinci kazandırır. Cemaatle kılınan namaz tek başına kılınandan yirmi yedi kat daha faziletlidir.",
+            "highlightWords": [
+              "tevhid inancı",
+              "cemaat olma bilinci"
+            ]
+          },
+          {
+            "label": "Gönüllerin Birleşmesi",
+            "text": "Allah Cami ismiyle anne, baba, kardeş ve eşlerin gönüllerini birbirine ısındırır ve onları muhabbet bağıyla bir arada tutar. Kâinattaki zıtlıklara rağmen varlıklar arasında ahenk oluşturur.",
+            "highlightWords": [
+              "gönüllerini birbirine ısındırır",
+              "muhabbet bağıyla"
+            ]
+          },
+          {
+            "label": "Kardeşlik Bağı",
+            "text": "Al-i İmran suresi 103. ayette hep birlikte Allah'ın ipine sımsıkı sarılmamız ve kardeş olmamız emredilir. Allah birbirine düşman olan gönülleri birleştirerek doğru yolu bulmamızı sağlar.",
+            "highlightWords": [
+              "Allah'ın ipine",
+              "kardeş olmamız"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Esmayühüsna İsimleri ve Temel Anlamları",
+      "headers": [
+        "İsim",
+        "Sözlük Anlamı",
+        "Hayattaki Yansımaları"
+      ],
+      "rows": [
+        [
+          "er-Rab",
+          "Yaratan, terbiye eden ve rızık veren.",
+          "Amaçsız yaratılmadığını bilmek ve ümitsizliğe kapılmamak."
+        ],
+        [
+          "el-Mucîb",
+          "Dua ve dileklere olumlu cevap veren.",
+          "Samimi şekilde dua etmek ve Allah'ın icabet edeceğine inanmak."
+        ],
+        [
+          "el-Ğafûr",
+          "Kusurları örten ve suçları bağışlayan.",
+          "İnsanların kusurlarını araştırmamak ve hataları affetmek."
+        ],
+        [
+          "el-Câmi",
+          "Toplayan, buluşturup birleştiren.",
+          "Cemaatle ibadet etmek ve insanlar arasında birlik kurmak."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "Duaların Kabulü Yanılgısı",
+        "description": "Allah'ın Mucîb ismi her duaya karşılık verdiğini gösterir ancak bu karşılık her zaman bizim istediğimiz şekilde sonuçlanmayabilir."
+      },
+      {
+        "title": "İstiğfar ve Tövbe Farkı",
+        "description": "Tövbe işlenen günahtan pişmanlık duyup dönüş yapmaktır, istiğfar ise Allah'tan sürekli bağışlanma talep etme ve iyi amelleri artırma çabasıdır."
+      },
+      {
+        "title": "Cami İsminin Geniş Anlamı",
+        "description": "Câmi ismi sadece ibadet edilen mescitleri değil, tüm mahlukatı kıyamette bir araya getiren ve kalpleri birleştiren ilahi sıfatı ifade eder."
+      },
+      {
+        "title": "Rab Sıfatının Kapsamı",
+        "description": "Rab ismi sadece yaratmayı değil, aynı zamanda terbiye etmeyi, düzene koymayı ve bütün yaratılmışların ihtiyaçlarını gidermeyi kapsar."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Esmayühüsna Temel İlkeleri",
+        "points": [
+          "Esmayühüsna Yüce Allah'ın en güzel isimlerini ifade eder.",
+          "Rab ismi Allah'ın her varlığı terbiye edip gözettiğini bildirir.",
+          "Mucîb ismi kulların dualarına Allah'ın mutlaka karşılık vereceğini vurgular."
+        ]
+      },
+      {
+        "groupTitle": "Af ve Birlik Bilinci",
+        "points": [
+          "Gafur ismi Allah'ın affedici olduğunu ve müminlerin de başkalarının kusurlarını örtmesi gerektiğini öğretir.",
+          "Cami ismi varlıkları bir araya toplayan ve cemaat bilinci oluşturan ilahi sıfattır.",
+          "Müslümanlar toplumsal dayanışmayı artırmak için cemaatle ibadete önem vermelidir."
+        ]
+      },
+      {
+        "groupTitle": "Dua ve Tevekkül Esasları",
+        "points": [
+          "İnsan aciz bir varlık olarak daima Yüce Allah'a muhtaçtır.",
+          "İsteklerin gerçekleşmesi için sebepler göz ardı edilmeyip Allah'a tevekkül edilmelidir.",
+          "İstiğfar etmek insanın manevi olarak arınmasını ve iyiliklere yönelmesini sağlar."
+        ]
+      }
+    ],
+    "footerQuote": "Yüce Allah'ın güzel isimlerini öğrenmek ve hayatımıza yansıtmak O'na olan sevgimizi ve bağlılığımızı artırır."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>5. Esmayıhüsnayı Tanıyorum — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 7. Sınıf<br/>Temel Dini Bilgiler 2</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">5. Esmayıhüsnayı Tanıyorum</div>\n        <div class=\"subtitle-banner\">✨ Allah&#39;ın güzel isimleri olan er-Rab, el-Mucîb, el-Ğafûr ve el-Câmi isimlerinin anlamları ile hayatımıza yansımaları.</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Ayet Meali:</strong> “Kullarım sana beni sorduklarında bilsinler ki şüphesiz ben yakınım, bana dua ettiğinde dua edenin dileğine karşılık veririm.” <em>(Bakara suresi, 186. ayet)</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">10 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Esmayühüsnâ</span>\n                <div>Yüce Allah&#39;ın <mark>en güzel isimlerini</mark> ifade eden ve O&#39;nun sıfatlarını anlamamızı sağlayan ilahi kavramdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Rab</span>\n                <div>Sözlükte yaratan, <mark>terbiye eden</mark>, düzene koyan, rızık veren ve bütün varlıkları görüp gözeten anlamlarına gelir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Mucîb</span>\n                <div>Yüce Allah&#39;ın kullarının dua ve dileklerine <mark>olumlu cevap</mark> vermesi ve onları işitip karşılık getirmesidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Gâfûr</span>\n                <div><mark>Kusurları örten</mark>, suçları bağışlayan, tövbe eden kullarının günahlarını temizleyen güzel bir ilahi isimdir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Câmi</span>\n                <div>Bütün varlıkları <mark>bir araya toplayan</mark>, buluşturup birleştiren ve güzellikleri kendisinde bulunduran demektir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">İstiğfar</span>\n                <div>Kişinin kusurunun <mark>bağışlanmasını Allah&#39;tan</mark> talep etmesi ve günahlardan kaçınarak iyi amellerini artırmasıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Tevekkül</span>\n                <div>İsteklerin gerçekleşmesi için gereken sebepleri yerine getirdikten sonra işin sonucunu Allah&#39;a bırakmaktır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Mağfiret</span>\n                <div>Yüce Allah&#39;ın <mark>günahları bağışlaması</mark>, kulun ahirette azap görmesini engelleyen merhamet tecellisidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Tövbe</span>\n                <div>İşlenen bir hatadan <mark>pişmanlık duyarak</mark> aynı hataya dönmemeye karar vermek ve Allah&#39;tan af dilemektir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Cemaat</span>\n                <div>Müslümanların ibadetleri <mark>birlikte yerine getirmesini</mark> sağlayan ve aralarındaki dayanışma bağlarını güçlendiren topluluktur.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. er-Rab İsmi ve Hayattaki Yansımaları</div>\n        <p class=\"sec-sub\">Yaratan, koruyan, terbiye eden ve rızıklandıran Rab sıfatının hayatımızdaki izleri.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>Rab İsminin Sözlük Anlamı:</strong> Rab sözlükte yaratan, <mark>terbiye eden</mark>, düzene koyan, rızık veren ve ihtiyaçları gideren anlamlarına gelir. Yüce Allah yarattığı tüm varlıkları <mark>görüp gözeterek</mark> onların yaşamlarını sağlar.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>Kur&#39;an&#39;da Rab Kavramı:</strong> Kur&#39;an-ı Kerim&#39;de <mark>âlemlerin Rabbi</mark> olan Allah&#39;ın insanları yarattığı, hidayet ettiği ve <mark>şifa verdiği</mark> bildirilmektedir. Hz. Peygamber zor zamanlarında ve dualarında Rab ismini anmaya özen gösterirdi.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Kâinattaki İlahi Düzen:</strong> Kâinatı gözlemlediğimizde her varlığın belli bir <mark>düzen ve amaç</mark> içerisinde var olduğunu şahit oluruz. Mevsimlerin değişmesi ve tohumun ağaca dönüşmesi <mark>Rab sıfatının</mark> hayatımızdaki yansımalarıdır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Müslümanın Bilinci:</strong> Rab isminin anlamını kavrayan bir Müslüman başıboş ve <mark>amaçsız yaratılmadığını</mark> çok iyi bilir. Zor zamanlarında ümitsizliğe kapılmaz ve <mark>yalnızca Yüce Allah&#39;a</mark> kulluk eder.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. el-Mucîb İsmi ve Dualara Cevap</div>\n        <p class=\"sec-sub\">Kullarının dualarını işiten, onlara olumlu karşılık veren Mucîb sıfatının sırları.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>Mucîb İsminin Anlamı:</strong> Mucîb sözlükte kesmek ve birinin susmasını sağlamak demektir, terim olarak ise dua ve dileklere <mark>olumlu cevap</mark> veren manasına gelir. Yüce Allah kullarının <mark>dualarını işiterek</mark> onlara karşılık verir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>Duaların Kabulü:</strong> Yüce Allah insanların zihinlerinden ve kalplerinden geçen <mark>her türlü niyeti</mark> eksiksiz bilir. Darda ve sıkıntıda oldukları zaman onları bu sıkıntılardan kurtarır ve <mark>tövbelerini kabul eder</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>İnsanın Acziyeti:</strong> Fıtrat olarak aciz ve zayıf yaratılan insan <mark>daima Rabbine muhtaçtır</mark> ve maddi manevi isteklerini O&#39;na arz eder. Müslümanlar her zaman Allah&#39;ı zikreder ve <mark>dua vesilesiyle</mark> Rabbi ile irtibatı sürdürür.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>Duaların Karşılığı:</strong> Allah kendisine yapılan dualara <mark>mutlaka cevap verir</mark> ancak bu cevaplar her zaman istediğimiz gibi olmayabilir. Kulun vazifesi duam kabul olmuyor hissine kapılmadan Allah&#39;ın <mark>en iyisini seçeceğini</mark> bilmesidir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. el-Ğafûr İsmi ve Mağfiret Bilinci</div>\n        <p class=\"sec-sub\">Kusurları örten, bağışlayan ve merhametiyle kuşatan Ğafûr ismi.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>Ğafûr İsminin Tanımı:</strong> Yüce Allah&#39;ın güzel isimlerinden biri olan Gafur birinin <mark>kusurunu örten</mark> ve <mark>suçunu bağışlayan</mark> anlamına gelir. Allah kendisinden af dileyen kullarının hallerini düzeltir ve günahlarını temizler.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Rahîm ile Birlikte Anlamı:</strong> Gafur ismi Kur&#39;an-ı Kerim&#39;de çoğunlukla <mark>Rahim ismi</mark> ile birlikte geçer ve bu durum ilahi <mark>merhametin büyüklüğünü</mark> gösterir. Cahillikle günah işleyip ardından tövbe edenleri Allah affedeceğini bildirir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>İstiğfar Etmenin Önemi:</strong> İstiğfar kişinin kusurunun <mark>bağışlanmasını talep etmesi</mark>, hatalardan kaçınması ve <mark>iyi amellerini artırmasıdır</mark>. Peygamberimiz kötülük yaptıklarında bağışlanma dileyen kullardan olmayı dilemiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>Ayıp Örtme Erdemi:</strong> Gafur ismini hayatına yansıtan bir mümin insanların <mark>kusurlarını araştırmaz</mark> ve kimsenin ayıbını yüzüne vurmaz. Hz. Peygamber dünyada bir Müslümanın <mark>ayıbını örtmenin</mark> kıyamet günü ödüllendirileceğini müjdelemiştir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. el-Câmi İsmi ve Birlik Ruhu</div>\n        <p class=\"sec-sub\">Varlıkları bir araya toplayan, kalpleri birleştiren Câmi isminin hikmeti.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>Câmi İsminin Sözlük Anlamı:</strong> Cami sözlükte <mark>toplayan</mark>, <mark>buluşturup birleştiren</mark> ve bütün güzellikleri kendisinde <mark>toplayan</mark> manasına gelir. Yüce Allah bu ismiyle ahirette insanları yeniden dirilterek hesap için bir araya getirecektir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Tevhid ve Cemaat Bilinci:</strong> Cami olan Allah <mark>tevhid inancı</mark> etrafında insanları birleştirir ve ibadetler vesilesiyle <mark>cemaat olma bilinci</mark> kazandırır. Cemaatle kılınan namaz tek başına kılınandan yirmi yedi kat daha faziletlidir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Gönüllerin Birleşmesi:</strong> Allah Cami ismiyle anne, baba, kardeş ve eşlerin <mark>gönüllerini birbirine ısındırır</mark> ve onları <mark>muhabbet bağıyla</mark> bir arada tutar. Kâinattaki zıtlıklara rağmen varlıklar arasında ahenk oluşturur.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>Kardeşlik Bağı:</strong> Al-i İmran suresi 103. ayette hep birlikte <mark>Allah&#39;ın ipine</mark> sımsıkı sarılmamız ve <mark>kardeş olmamız</mark> emredilir. Allah birbirine düşman olan gönülleri birleştirerek doğru yolu bulmamızı sağlar.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 Esmayühüsna İsimleri ve Temel Anlamları</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>İsim</th><th>Sözlük Anlamı</th><th>Hayattaki Yansımaları</th></tr></thead>\n              <tbody><tr><td>er-Rab</td><td>Yaratan, terbiye eden ve rızık veren.</td><td>Amaçsız yaratılmadığını bilmek ve ümitsizliğe kapılmamak.</td></tr><tr><td>el-Mucîb</td><td>Dua ve dileklere olumlu cevap veren.</td><td>Samimi şekilde dua etmek ve Allah&#39;ın icabet edeceğine inanmak.</td></tr><tr><td>el-Ğafûr</td><td>Kusurları örten ve suçları bağışlayan.</td><td>İnsanların kusurlarını araştırmamak ve hataları affetmek.</td></tr><tr><td>el-Câmi</td><td>Toplayan, buluşturup birleştiren.</td><td>Cemaatle ibadet etmek ve insanlar arasında birlik kurmak.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>Duaların Kabulü Yanılgısı:</strong> Allah&#39;ın Mucîb ismi her duaya karşılık verdiğini gösterir ancak bu karşılık her zaman bizim istediğimiz şekilde sonuçlanmayabilir.</div><div class=\"trap-card\"><strong>İstiğfar ve Tövbe Farkı:</strong> Tövbe işlenen günahtan pişmanlık duyup dönüş yapmaktır, istiğfar ise Allah&#39;tan sürekli bağışlanma talep etme ve iyi amelleri artırma çabasıdır.</div><div class=\"trap-card\"><strong>Cami İsminin Geniş Anlamı:</strong> Câmi ismi sadece ibadet edilen mescitleri değil, tüm mahlukatı kıyamette bir araya getiren ve kalpleri birleştiren ilahi sıfatı ifade eder.</div><div class=\"trap-card\"><strong>Rab Sıfatının Kapsamı:</strong> Rab ismi sadece yaratmayı değil, aynı zamanda terbiye etmeyi, düzene koymayı ve bütün yaratılmışların ihtiyaçlarını gidermeyi kapsar.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“Yüce Allah&#39;ın güzel isimlerini öğrenmek ve hayatımıza yansıtmak O&#39;na olan sevgimizi ve bağlılığımızı artırır.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"topic\",\"header\":{\"grade\":\"7. Sınıf\",\"courseTitle\":\"Temel Dini Bilgiler 2\",\"unitTitle\":\"3.ÜNİTE İSLAM'IN DİREĞİ NAMAZ\",\"title\":\"5. Esmayıhüsnayı Tanıyorum\",\"subtitle\":\"Allah'ın güzel isimleri olan er-Rab, el-Mucîb, el-Ğafûr ve el-Câmi isimlerinin anlamları ile hayatımıza yansımaları.\",\"mottoOrQuote\":{\"label\":\"Ayet Meali\",\"text\":\"Kullarım sana beni sorduklarında bilsinler ki şüphesiz ben yakınım, bana dua ettiğinde dua edenin dileğine karşılık veririm.\",\"source\":\"Bakara suresi, 186. ayet\"}},\"concepts\":[{\"term\":\"Esmayühüsnâ\",\"definition\":\"Yüce Allah'ın en güzel isimlerini ifade eden ve O'nun sıfatlarını anlamamızı sağlayan ilahi kavramdır.\",\"highlightKeyword\":\"en güzel isimlerini\",\"color\":\"amber\"},{\"term\":\"Rab\",\"definition\":\"Sözlükte yaratan, terbiye eden, düzene koyan, rızık veren ve bütün varlıkları görüp gözeten anlamlarına gelir.\",\"highlightKeyword\":\"terbiye eden\",\"color\":\"emerald\"},{\"term\":\"Mucîb\",\"definition\":\"Yüce Allah'ın kullarının dua ve dileklerine olumlu cevap vermesi ve onları işitip karşılık getirmesidir.\",\"highlightKeyword\":\"olumlu cevap\",\"color\":\"sky\"},{\"term\":\"Gâfûr\",\"definition\":\"Kusurları örten, suçları bağışlayan, tövbe eden kullarının günahlarını temizleyen güzel bir ilahi isimdir.\",\"highlightKeyword\":\"kusurları örten\",\"color\":\"rose\"},{\"term\":\"Câmi\",\"definition\":\"Bütün varlıkları bir araya toplayan, buluşturup birleştiren ve güzellikleri kendisinde bulunduran demektir.\",\"highlightKeyword\":\"bir araya toplayan\",\"color\":\"violet\"},{\"term\":\"İstiğfar\",\"definition\":\"Kişinin kusurunun bağışlanmasını Allah'tan talep etmesi ve günahlardan kaçınarak iyi amellerini artırmasıdır.\",\"highlightKeyword\":\"bağışlanmasını Allah'tan\",\"color\":\"orange\"},{\"term\":\"Tevekkül\",\"definition\":\"İsteklerin gerçekleşmesi için gereken sebepleri yerine getirdikten sonra işin sonucunu Allah'a bırakmaktır.\",\"highlightKeyword\":\"sonucu Allah'a bırakmaktır\",\"color\":\"amber\"},{\"term\":\"Mağfiret\",\"definition\":\"Yüce Allah'ın günahları bağışlaması, kulun ahirette azap görmesini engelleyen merhamet tecellisidir.\",\"highlightKeyword\":\"günahları bağışlaması\",\"color\":\"emerald\"},{\"term\":\"Tövbe\",\"definition\":\"İşlenen bir hatadan pişmanlık duyarak aynı hataya dönmemeye karar vermek ve Allah'tan af dilemektir.\",\"highlightKeyword\":\"pişmanlık duyarak\",\"color\":\"sky\"},{\"term\":\"Cemaat\",\"definition\":\"Müslümanların ibadetleri birlikte yerine getirmesini sağlayan ve aralarındaki dayanışma bağlarını güçlendiren topluluktur.\",\"highlightKeyword\":\"birlikte yerine getirmesini\",\"color\":\"rose\"}],\"sections\":[{\"title\":\"1. er-Rab İsmi ve Hayattaki Yansımaları\",\"subtitle\":\"Yaratan, koruyan, terbiye eden ve rızıklandıran Rab sıfatının hayatımızdaki izleri.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"Rab İsminin Sözlük Anlamı\",\"text\":\"Rab sözlükte yaratan, terbiye eden, düzene koyan, rızık veren ve ihtiyaçları gideren anlamlarına gelir. Yüce Allah yarattığı tüm varlıkları görüp gözeterek onların yaşamlarını sağlar.\",\"highlightWords\":[\"terbiye eden\",\"görüp gözeterek\"]},{\"label\":\"Kur'an'da Rab Kavramı\",\"text\":\"Kur'an-ı Kerim'de âlemlerin Rabbi olan Allah'ın insanları yarattığı, hidayet ettiği ve şifa verdiği bildirilmektedir. Hz. Peygamber zor zamanlarında ve dualarında Rab ismini anmaya özen gösterirdi.\",\"highlightWords\":[\"âlemlerin Rabbi\",\"şifa verdiği\"]},{\"label\":\"Kâinattaki İlahi Düzen\",\"text\":\"Kâinatı gözlemlediğimizde her varlığın belli bir düzen ve amaç içerisinde var olduğunu şahit oluruz. Mevsimlerin değişmesi ve tohumun ağaca dönüşmesi Rab sıfatının hayatımızdaki yansımalarıdır.\",\"highlightWords\":[\"düzen ve amaç\",\"Rab sıfatının\"]},{\"label\":\"Müslümanın Bilinci\",\"text\":\"Rab isminin anlamını kavrayan bir Müslüman başıboş ve amaçsız yaratılmadığını çok iyi bilir. Zor zamanlarında ümitsizliğe kapılmaz ve yalnızca Yüce Allah'a kulluk eder.\",\"highlightWords\":[\"amaçsız yaratılmadığını\",\"yalnızca Yüce Allah'a\"]}]},{\"title\":\"2. el-Mucîb İsmi ve Dualara Cevap\",\"subtitle\":\"Kullarının dualarını işiten, onlara olumlu karşılık veren Mucîb sıfatının sırları.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"Mucîb İsminin Anlamı\",\"text\":\"Mucîb sözlükte kesmek ve birinin susmasını sağlamak demektir, terim olarak ise dua ve dileklere olumlu cevap veren manasına gelir. Yüce Allah kullarının dualarını işiterek onlara karşılık verir.\",\"highlightWords\":[\"olumlu cevap\",\"dualarını işiterek\"]},{\"label\":\"Duaların Kabulü\",\"text\":\"Yüce Allah insanların zihinlerinden ve kalplerinden geçen her türlü niyeti eksiksiz bilir. Darda ve sıkıntıda oldukları zaman onları bu sıkıntılardan kurtarır ve tövbelerini kabul eder.\",\"highlightWords\":[\"her türlü niyeti\",\"tövbelerini kabul eder\"]},{\"label\":\"İnsanın Acziyeti\",\"text\":\"Fıtrat olarak aciz ve zayıf yaratılan insan daima Rabbine muhtaçtır ve maddi manevi isteklerini O'na arz eder. Müslümanlar her zaman Allah'ı zikreder ve dua vesilesiyle Rabbi ile irtibatı sürdürür.\",\"highlightWords\":[\"daima Rabbine muhtaçtır\",\"dua vesilesiyle\"]},{\"label\":\"Duaların Karşılığı\",\"text\":\"Allah kendisine yapılan dualara mutlaka cevap verir ancak bu cevaplar her zaman istediğimiz gibi olmayabilir. Kulun vazifesi duam kabul olmuyor hissine kapılmadan Allah'ın en iyisini seçeceğini bilmesidir.\",\"highlightWords\":[\"mutlaka cevap verir\",\"en iyisini seçeceğini\"]}]},{\"title\":\"3. el-Ğafûr İsmi ve Mağfiret Bilinci\",\"subtitle\":\"Kusurları örten, bağışlayan ve merhametiyle kuşatan Ğafûr ismi.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Ğafûr İsminin Tanımı\",\"text\":\"Yüce Allah'ın güzel isimlerinden biri olan Gafur birinin kusurunu örten ve suçunu bağışlayan anlamına gelir. Allah kendisinden af dileyen kullarının hallerini düzeltir ve günahlarını temizler.\",\"highlightWords\":[\"kusurunu örten\",\"suçunu bağışlayan\"]},{\"label\":\"Rahîm ile Birlikte Anlamı\",\"text\":\"Gafur ismi Kur'an-ı Kerim'de çoğunlukla Rahim ismi ile birlikte geçer ve bu durum ilahi merhametin büyüklüğünü gösterir. Cahillikle günah işleyip ardından tövbe edenleri Allah affedeceğini bildirir.\",\"highlightWords\":[\"Rahim ismi\",\"merhametin büyüklüğünü\"]},{\"label\":\"İstiğfar Etmenin Önemi\",\"text\":\"İstiğfar kişinin kusurunun bağışlanmasını talep etmesi, hatalardan kaçınması ve iyi amellerini artırmasıdır. Peygamberimiz kötülük yaptıklarında bağışlanma dileyen kullardan olmayı dilemiştir.\",\"highlightWords\":[\"bağışlanmasını talep etmesi\",\"iyi amellerini artırmasıdır\"]},{\"label\":\"Ayıp Örtme Erdemi\",\"text\":\"Gafur ismini hayatına yansıtan bir mümin insanların kusurlarını araştırmaz ve kimsenin ayıbını yüzüne vurmaz. Hz. Peygamber dünyada bir Müslümanın ayıbını örtmenin kıyamet günü ödüllendirileceğini müjdelemiştir.\",\"highlightWords\":[\"kusurlarını araştırmaz\",\"ayıbını örtmenin\"]}]},{\"title\":\"4. el-Câmi İsmi ve Birlik Ruhu\",\"subtitle\":\"Varlıkları bir araya toplayan, kalpleri birleştiren Câmi isminin hikmeti.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"Câmi İsminin Sözlük Anlamı\",\"text\":\"Cami sözlükte toplayan, buluşturup birleştiren ve bütün güzellikleri kendisinde toplayan manasına gelir. Yüce Allah bu ismiyle ahirette insanları yeniden dirilterek hesap için bir araya getirecektir.\",\"highlightWords\":[\"toplayan\",\"buluşturup birleştiren\"]},{\"label\":\"Tevhid ve Cemaat Bilinci\",\"text\":\"Cami olan Allah tevhid inancı etrafında insanları birleştirir ve ibadetler vesilesiyle cemaat olma bilinci kazandırır. Cemaatle kılınan namaz tek başına kılınandan yirmi yedi kat daha faziletlidir.\",\"highlightWords\":[\"tevhid inancı\",\"cemaat olma bilinci\"]},{\"label\":\"Gönüllerin Birleşmesi\",\"text\":\"Allah Cami ismiyle anne, baba, kardeş ve eşlerin gönüllerini birbirine ısındırır ve onları muhabbet bağıyla bir arada tutar. Kâinattaki zıtlıklara rağmen varlıklar arasında ahenk oluşturur.\",\"highlightWords\":[\"gönüllerini birbirine ısındırır\",\"muhabbet bağıyla\"]},{\"label\":\"Kardeşlik Bağı\",\"text\":\"Al-i İmran suresi 103. ayette hep birlikte Allah'ın ipine sımsıkı sarılmamız ve kardeş olmamız emredilir. Allah birbirine düşman olan gönülleri birleştirerek doğru yolu bulmamızı sağlar.\",\"highlightWords\":[\"Allah'ın ipine\",\"kardeş olmamız\"]}]}],\"comparisonTable\":{\"title\":\"Esmayühüsna İsimleri ve Temel Anlamları\",\"headers\":[\"İsim\",\"Sözlük Anlamı\",\"Hayattaki Yansımaları\"],\"rows\":[[\"er-Rab\",\"Yaratan, terbiye eden ve rızık veren.\",\"Amaçsız yaratılmadığını bilmek ve ümitsizliğe kapılmamak.\"],[\"el-Mucîb\",\"Dua ve dileklere olumlu cevap veren.\",\"Samimi şekilde dua etmek ve Allah'ın icabet edeceğine inanmak.\"],[\"el-Ğafûr\",\"Kusurları örten ve suçları bağışlayan.\",\"İnsanların kusurlarını araştırmamak ve hataları affetmek.\"],[\"el-Câmi\",\"Toplayan, buluşturup birleştiren.\",\"Cemaatle ibadet etmek ve insanlar arasında birlik kurmak.\"]]},\"criticalPoints\":[{\"title\":\"Duaların Kabulü Yanılgısı\",\"description\":\"Allah'ın Mucîb ismi her duaya karşılık verdiğini gösterir ancak bu karşılık her zaman bizim istediğimiz şekilde sonuçlanmayabilir.\"},{\"title\":\"İstiğfar ve Tövbe Farkı\",\"description\":\"Tövbe işlenen günahtan pişmanlık duyup dönüş yapmaktır, istiğfar ise Allah'tan sürekli bağışlanma talep etme ve iyi amelleri artırma çabasıdır.\"},{\"title\":\"Cami İsminin Geniş Anlamı\",\"description\":\"Câmi ismi sadece ibadet edilen mescitleri değil, tüm mahlukatı kıyamette bir araya getiren ve kalpleri birleştiren ilahi sıfatı ifade eder.\"},{\"title\":\"Rab Sıfatının Kapsamı\",\"description\":\"Rab ismi sadece yaratmayı değil, aynı zamanda terbiye etmeyi, düzene koymayı ve bütün yaratılmışların ihtiyaçlarını gidermeyi kapsar.\"}],\"notebookNotes\":[{\"groupTitle\":\"Esmayühüsna Temel İlkeleri\",\"points\":[\"Esmayühüsna Yüce Allah'ın en güzel isimlerini ifade eder.\",\"Rab ismi Allah'ın her varlığı terbiye edip gözettiğini bildirir.\",\"Mucîb ismi kulların dualarına Allah'ın mutlaka karşılık vereceğini vurgular.\"]},{\"groupTitle\":\"Af ve Birlik Bilinci\",\"points\":[\"Gafur ismi Allah'ın affedici olduğunu ve müminlerin de başkalarının kusurlarını örtmesi gerektiğini öğretir.\",\"Cami ismi varlıkları bir araya toplayan ve cemaat bilinci oluşturan ilahi sıfattır.\",\"Müslümanlar toplumsal dayanışmayı artırmak için cemaatle ibadete önem vermelidir.\"]},{\"groupTitle\":\"Dua ve Tevekkül Esasları\",\"points\":[\"İnsan aciz bir varlık olarak daima Yüce Allah'a muhtaçtır.\",\"İsteklerin gerçekleşmesi için sebepler göz ardı edilmeyip Allah'a tevekkül edilmelidir.\",\"İstiğfar etmek insanın manevi olarak arınmasını ve iyiliklere yönelmesini sağlar.\"]}],\"footerQuote\":\"Yüce Allah'ın güzel isimlerini öğrenmek ve hayatımıza yansıtmak O'na olan sevgimizi ve bağlılığımızı artırır.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T19:19:10.277Z"
+}

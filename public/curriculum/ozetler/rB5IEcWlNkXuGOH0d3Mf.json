@@ -1,0 +1,318 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "topic",
+    "header": {
+      "grade": "7. Sınıf",
+      "courseTitle": "Temel Dini Bilgiler 2",
+      "unitTitle": "3.ÜNİTE İSLAM'IN DİREĞİ NAMAZ",
+      "title": "2. Sehiv ve Tilavet Secdesi",
+      "subtitle": "Namazda yapılan yanılgıların sehiv secdesiyle telafisi ve Kur'an okurken tilavet secdesinin edası.",
+      "mottoOrQuote": {
+        "label": "Hadis-i Şerif",
+        "text": "Yanılarak, unutarak ve zor kullanılarak yaptıklarından dolayı ümmetimi Allah sorumlu tutmaz.",
+        "source": "İbn Mâce, Talâk, 16."
+      }
+    },
+    "concepts": [
+      {
+        "term": "Sehiv Secdesi",
+        "definition": "Namaz fiillerinde oluşan fazlalık, eksiklik veya yanlışlıkları telafi etmek amacıyla namazın sonunda yapılan iki secdedir.",
+        "highlightKeyword": "iki secdedir",
+        "color": "amber"
+      },
+      {
+        "term": "Tilavet Secdesi",
+        "definition": "Kur'an-ı Kerim'de on dört yerde geçen secde ayetlerinin okunması veya işitilmesi durumunda yapılan özel bir secdedir.",
+        "highlightKeyword": "secde ayetlerinin",
+        "color": "emerald"
+      },
+      {
+        "term": "Sehven",
+        "definition": "İstemeden, yanılarak, unutarak veya dalgınlık sonucu yapılan eylemleri ifade eden dini ve hukuki bir kavramdır.",
+        "highlightKeyword": "unutarak",
+        "color": "sky"
+      },
+      {
+        "term": "Namazı Bozan Durumlar",
+        "definition": "Namazın şartlarından veya rükünlerinden birinin eksik olması ya da namaz dışı fiillerin işlenmesiyle namazın geçersiz hâle gelmesidir.",
+        "highlightKeyword": "geçersiz hâle gelmesidir",
+        "color": "rose"
+      },
+      {
+        "term": "Necaset",
+        "definition": "Dinen pis sayılan ve namazın geçerliliğine engel olan maddelerin elbise veya namaz kılınan yer üzerinde bulunmasıdır.",
+        "highlightKeyword": "pis sayılan",
+        "color": "violet"
+      },
+      {
+        "term": "Setr-i Avret",
+        "definition": "Namazda erkeklerin ve kadınların dinen örtmesi zorunlu olan bölgelerini örtmesi kuralıdır.",
+        "highlightKeyword": "örtmesi zorunlu olan",
+        "color": "orange"
+      },
+      {
+        "term": "Kıraat",
+        "definition": "Namazda ayet veya sure okumak anlamına gelir ve namazın farz rükünleri arasında yer alır.",
+        "highlightKeyword": "ayet veya sure okumak",
+        "color": "amber"
+      },
+      {
+        "term": "Ka'de-i Ahîre",
+        "definition": "Namazın sonunda Tahiyyat duası okumak üzere oturulan son oturuş aşamasıdır.",
+        "highlightKeyword": "son oturuş",
+        "color": "emerald"
+      },
+      {
+        "term": "Tilavet",
+        "definition": "Kur'an-ı Kerim'i sesli olarak okumak, okunan ayetlere tabi olmak ve uymak anlamlarına gelir.",
+        "highlightKeyword": "Kur'an-ı Kerim'i sesli olarak okumak",
+        "color": "sky"
+      },
+      {
+        "term": "Şüphe",
+        "definition": "Namazın kaç rekât kılındığı konusunda kararsızlık yaşanması ve tereddüt edilmesi durumudur.",
+        "highlightKeyword": "kararsızlık yaşanması",
+        "color": "rose"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Namazı Bozan Durumlar ve Hükümleri",
+        "subtitle": "Namazın geçerliliğini ortadan kaldıran iç ve dış unsurlar.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "Rükün ve Şart Eksikliği",
+            "text": "Namazın rükünleri veya şartlarından birinin eksik ya da hatalı olması durumunda namaz bozulur. Ayrıca namaz dışı fiiller de ibadetin geçerliliğini ortadan kaldırır.",
+            "highlightWords": [
+              "eksik ya da hatalı",
+              "namaz dışı fiiller"
+            ]
+          },
+          {
+            "label": "İç Hâller ve Abdest",
+            "text": "Namaz sırasında abdestin bozulması, yönün kıbleden çevrilmesi veya kıraatte anlamı değiştirecek şekilde yanlış okuma yapılması namazı bozar. Bu tür durumlarda namaz yeniden kılınmalıdır.",
+            "highlightWords": [
+              "abdestin bozulması",
+              "kıbleden çevrilmesi"
+            ]
+          },
+          {
+            "label": "Necaset ve Avret Yeri",
+            "text": "Elbisede veya namaz kılınan yerde necaset olduğunun sonradan fark edilmesi namazı bozan etkenler arasındadır. Aynı şekilde namazda örtülmesi gereken yerlerin açılması da ibadeti geçersiz kılar.",
+            "highlightWords": [
+              "necaset olduğunun",
+              "örtülmesi gereken yerlerin"
+            ]
+          },
+          {
+            "label": "Konuşma ve Besin Tüketimi",
+            "text": "Namazda konuşmak, gülmek, selam alıp vermek veya bir şey yiyip içmek namazı bozan dış fiillerdendir. İbadet esnasında dünya kelamı etmek ve gıda tüketmek kesinlikle yasaktır.",
+            "highlightWords": [
+              "yiyip içmek"
+            ]
+          },
+          {
+            "label": "Cemaat ve Davranışlar",
+            "text": "Cemaatle namaz kılarken imama uymamak veya özürsüz olarak öksürüp ah vah tüh sesleri çıkarmak namazı bozar. Dışarıdan bakan kişide namazda olunmadığı izlenimi verecek davranışlardan kaçınılmalıdır.",
+            "highlightWords": [
+              "imama uymamak"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Sehiv Secdesinin Anlamı ve Meşruiyeti",
+        "subtitle": "İslam'ın kolaylık dini olması ve yanılma durumlarına yaklaşımı.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "İnsan Olarak Yanılmak",
+            "text": "Namaz kılarken dikkat ve hassasiyet göstermek esas olsa da insan olmanın özelliklerinden biri de yanılmak ve unutmaktır. Yanılma durumlarında karamsarlığa düşerek namazı baştan almak gerekmez.",
+            "highlightWords": [
+              "yanılmak ve unutmaktır",
+              "karamsarlığa düşerek"
+            ]
+          },
+          {
+            "label": "İslam'ın Kolaylık İlkesi",
+            "text": "İslam kolaylık dinidir ve insanın iradesinde olmayan unutma ile yanılma halleri mazeret sayılır. Sevgili Peygamberimiz istemeden yapılan fiiller sebebiyle kullara sorumluluk yüklenmediğini müjdelemiştir.",
+            "highlightWords": [
+              "kolaylık dinidir"
+            ]
+          },
+          {
+            "label": "Sehiv Kelime Anlamı",
+            "text": "Sehiv kelimesi sözlükte yanılma, unutma ve dalgınlık gibi anlamlara gelmektedir. Fıkhi terim olarak ise ibadet esnasındaki istemeden yapılan hataların telafisini ifade eder.",
+            "highlightWords": [
+              "yanılma, unutma",
+              "dalgınlık"
+            ]
+          },
+          {
+            "label": "Peygamberimizin Uygulaması",
+            "text": "Peygamberimiz namazda meydana gelen eksikliğin ya da fazlalığın iki secdeyle telafi edilebileceğini haber vermiştir. Bu uygulama ümmet için büyük bir kolaylık ve rahmet vesilesidir.",
+            "highlightWords": [
+              "iki secdeyle telafi",
+              "haber vermiştir"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Sehiv Secdesinin Yapılış Durumları ve Uygulaması",
+        "subtitle": "Sehiv secdesini gerektiren durumlar ve adım adım uygulanışı.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Sehiv Secdesini Gerektiren Haller",
+            "text": "Sehiv secdesi, farzlardan birinin geciktirilmesi, vaciplerden birinin terk edilmesi veya geciktirilmesi durumunda yapılır. Şüpheye düşmek ve sıralamayı karıştırmak da bu kapsamdadır.",
+            "highlightWords": [
+              "vaciplerden birinin",
+              "şüpheye düşmek"
+            ]
+          },
+          {
+            "label": "Örnek Yanılma Durumları",
+            "text": "Kişinin namazı kaç rekât kıldığı hususunda şüpheye düşmesi sehiv secdesini gerektirir. Ayrıca rükû ve secde gibi rükünlerin fazla yapılması ya da geciktirilmesi de bu kurala dahildir.",
+            "highlightWords": [
+              "kaç rekât kıldığı",
+              "şüpheye düşmesi"
+            ]
+          },
+          {
+            "label": "Uygulama Adımları",
+            "text": "Namazın son oturuşunda Tahiyyat okunduktan sonra sağa ve sola ya da sadece sağa selam verilir. Bu selamın ardından namazdaki gibi iki kez secde yapılır ve ikinci secdeden sonra oturulur.",
+            "highlightWords": [
+              "son oturuşunda",
+              "iki kez secde"
+            ]
+          },
+          {
+            "label": "Namazın Tamamlanması",
+            "text": "İkinci secdeden sonra oturularak Tahiyyat, Salavat ve Rabbena duaları okunur. Ardından sağa ve sola selam verilerek namaz bitirilir.",
+            "highlightWords": [
+              "Tahiyyat, Salavat ve Rabbena",
+              "selam verilerek"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Tilavet Secdesinin Anlamı ve Şartları",
+        "subtitle": "Kur'an-ı Kerim'deki secde ayetleri ve ifa kuralları.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "Tilavet Kelime Anlamı",
+            "text": "Tilavet okumak, tabi olmak ve uymak anlamına gelen bir kelimedir ve genel olarak Kur'an-ı Kerim'i okumak demektir. Secde ayetlerinin okunmasıyla bu ibadet yerine getirilir.",
+            "highlightWords": [
+              "okumak, tabi olmak",
+              "Kur'an-ı Kerim'i"
+            ]
+          },
+          {
+            "label": "Secde Ayetlerinin Mahiyeti",
+            "text": "Tilavet secdesi Kur'an-ı Kerim'de on dört yerde geçen secde ayetlerinin okunması ve işitilmesi durumunda yapılır. Bu ayetlerde Rabbimiz secde etmeyi emreder ve etmeyenleri kınar.",
+            "highlightWords": [
+              "on dört yerde",
+              "secde ayetlerinin"
+            ]
+          },
+          {
+            "label": "Secde Etme Yükümlülüğü",
+            "text": "Secde ayetini okuyan veya işiten her mümin secde etmekle yükümlüdür. Bütün varlıkların Yüce Allah'a secde ettiği bilinciyle bu görev yerine getirilir.",
+            "highlightWords": [
+              "okuyan veya işiten",
+              "mümin secde etmekle"
+            ]
+          },
+          {
+            "label": "Yerine Getirme Şartları",
+            "text": "Tilavet secdesi yapacak kişinin abdestli olması gerekir. Ayrıca elbiselerinin temiz ve setr-i avret şartına uygun örtünmüş olması aranan ön koşullar arasındadır.",
+            "highlightWords": [
+              "abdestli olması",
+              "elbiselerinin temiz"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Sehiv ve Tilavet Secdesinin Karşılaştırılması",
+      "headers": [
+        "Karşılaştırma Ölçütü",
+        "Sehiv Secdesi",
+        "Tilavet Secdesi"
+      ],
+      "rows": [
+        [
+          "Yapılış Sebebi",
+          "Namazda yapılan unutma, yanılma veya hata durumlarının telafisi.",
+          "Kur'an-ı Kerim'de yer alan secde ayetlerinin okunması veya işitilmesi."
+        ],
+        [
+          "İcra Zamanı",
+          "Namazın son oturuşunda selam verdikten hemen sonra yapılır.",
+          "Secde ayeti okunduğunda veya işitildiğinde namaz içi veya dışında yapılır."
+        ],
+        [
+          "Tekrar Miktarı",
+          "Namazın sonunda art arda yapılan iki adet secdeden oluşur.",
+          "Secdeyi gerektiren ayet okunduğunda tek bir secde yapılarak kalkılır."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "Sehiv Secdesinin Yeri",
+        "description": "Sehiv secdesi namazın başında veya ortasında değil, son oturuşta Tahiyyat okunduktan sonra selam verilerek yapılır."
+      },
+      {
+        "title": "Tilavet Secdesi Şartları",
+        "description": "Tilavet secdesini yerine getirmek için tıpkı namazda olduğu gibi abdestli olmak ve avret yerlerini örtmek zorunludur."
+      },
+      {
+        "title": "Namazın Bozuluşu",
+        "description": "Namazda sesli olarak gülmek veya konuşmak namazı tamamen bozar ve sehiv secdesiyle telafi edilemez, namazın yeniden kılınması gerekir."
+      },
+      {
+        "title": "Unutma ve Mazeret",
+        "description": "İslam dininde irade dışı unutma ve yanılmalar mazeret sayılır; bu nedenle karamsarlığa düşmeden sehiv secdesiyle namaz tamamlanır."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Namazı Bozan Haller",
+        "points": [
+          "Namazda abdestin bozulması veya kıbleden dönülmesi namazı bozar.",
+          "Namaz içinde konuşmak, gülmek veya bir şey yiyip içmek yasaktır.",
+          "Elbisede necaset olduğunun fark edilmesi ibadeti geçersiz kılar."
+        ]
+      },
+      {
+        "groupTitle": "Sehiv Secdesi Esasları",
+        "points": [
+          "Sehiv secdesi yanılma ve unutma hallerini telafi etmek için yapılır.",
+          "Namazın son oturuşunda selam verildikten sonra iki secde yapılır.",
+          "Secdeden sonra Tahiyyat, Salavat ve Rabbena okunarak selam verilir."
+        ]
+      },
+      {
+        "groupTitle": "Tilavet Secdesi Bilgileri",
+        "points": [
+          "Tilavet secdesi Kur'an'daki on dört secde ayeti için yapılır.",
+          "Secde ayetini okuyan veya işiten her müminin secde etmesi gerekir.",
+          "Tilavet secdesi için abdestli olmak ve uygun örtünmek şarttır."
+        ]
+      }
+    ],
+    "footerQuote": "İslam kolaylık dinidir; unutma ve yanılma hallerinde sehiv ve tilavet secdeleri ibadetlerimizi eksiksiz tamamlamamızı sağlar."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>2. Sehiv ve Tilavet Secdesi — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 7. Sınıf<br/>Temel Dini Bilgiler 2</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">2. Sehiv ve Tilavet Secdesi</div>\n        <div class=\"subtitle-banner\">✨ Namazda yapılan yanılgıların sehiv secdesiyle telafisi ve Kur&#39;an okurken tilavet secdesinin edası.</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Hadis-i Şerif:</strong> “Yanılarak, unutarak ve zor kullanılarak yaptıklarından dolayı ümmetimi Allah sorumlu tutmaz.” <em>(İbn Mâce, Talâk, 16.)</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">10 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Sehiv Secdesi</span>\n                <div>Namaz fiillerinde oluşan fazlalık, eksiklik veya yanlışlıkları telafi etmek amacıyla namazın sonunda yapılan <mark>iki secdedir</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Tilavet Secdesi</span>\n                <div>Kur&#39;an-ı Kerim&#39;de on dört yerde geçen <mark>secde ayetlerinin</mark> okunması veya işitilmesi durumunda yapılan özel bir secdedir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Sehven</span>\n                <div>İstemeden, yanılarak, <mark>unutarak</mark> veya dalgınlık sonucu yapılan eylemleri ifade eden dini ve hukuki bir kavramdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Namazı Bozan Durumlar</span>\n                <div>Namazın şartlarından veya rükünlerinden birinin eksik olması ya da namaz dışı fiillerin işlenmesiyle namazın <mark>geçersiz hâle gelmesidir</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Necaset</span>\n                <div>Dinen <mark>pis sayılan</mark> ve namazın geçerliliğine engel olan maddelerin elbise veya namaz kılınan yer üzerinde bulunmasıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Setr-i Avret</span>\n                <div>Namazda erkeklerin ve kadınların dinen <mark>örtmesi zorunlu olan</mark> bölgelerini örtmesi kuralıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Kıraat</span>\n                <div>Namazda <mark>ayet veya sure okumak</mark> anlamına gelir ve namazın farz rükünleri arasında yer alır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Ka&#39;de-i Ahîre</span>\n                <div>Namazın sonunda Tahiyyat duası okumak üzere oturulan <mark>son oturuş</mark> aşamasıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Tilavet</span>\n                <div><mark>Kur&#39;an-ı Kerim&#39;i sesli olarak okumak</mark>, okunan ayetlere tabi olmak ve uymak anlamlarına gelir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Şüphe</span>\n                <div>Namazın kaç rekât kılındığı konusunda <mark>kararsızlık yaşanması</mark> ve tereddüt edilmesi durumudur.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. Namazı Bozan Durumlar ve Hükümleri</div>\n        <p class=\"sec-sub\">Namazın geçerliliğini ortadan kaldıran iç ve dış unsurlar.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>Rükün ve Şart Eksikliği:</strong> Namazın rükünleri veya şartlarından birinin <mark>eksik ya da hatalı</mark> olması durumunda namaz bozulur. Ayrıca <mark>namaz dışı fiiller</mark> de ibadetin geçerliliğini ortadan kaldırır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>İç Hâller ve Abdest:</strong> Namaz sırasında <mark>abdestin bozulması</mark>, yönün <mark>kıbleden çevrilmesi</mark> veya kıraatte anlamı değiştirecek şekilde yanlış okuma yapılması namazı bozar. Bu tür durumlarda namaz yeniden kılınmalıdır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Necaset ve Avret Yeri:</strong> Elbisede veya namaz kılınan yerde <mark>necaset olduğunun</mark> sonradan fark edilmesi namazı bozan etkenler arasındadır. Aynı şekilde namazda <mark>örtülmesi gereken yerlerin</mark> açılması da ibadeti geçersiz kılar.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Konuşma ve Besin Tüketimi:</strong> Namazda konuşmak, gülmek, selam alıp vermek veya bir şey <mark>yiyip içmek</mark> namazı bozan dış fiillerdendir. İbadet esnasında dünya kelamı etmek ve gıda tüketmek kesinlikle yasaktır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">5</div>\n                <div class=\"list-content\"><strong>Cemaat ve Davranışlar:</strong> Cemaatle namaz kılarken <mark>imama uymamak</mark> veya özürsüz olarak öksürüp ah vah tüh sesleri çıkarmak namazı bozar. Dışarıdan bakan kişide namazda olunmadığı izlenimi verecek davranışlardan kaçınılmalıdır.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. Sehiv Secdesinin Anlamı ve Meşruiyeti</div>\n        <p class=\"sec-sub\">İslam&#39;ın kolaylık dini olması ve yanılma durumlarına yaklaşımı.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>İnsan Olarak Yanılmak:</strong> Namaz kılarken dikkat ve hassasiyet göstermek esas olsa da insan olmanın özelliklerinden biri de <mark>yanılmak ve unutmaktır</mark>. Yanılma durumlarında <mark>karamsarlığa düşerek</mark> namazı baştan almak gerekmez.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>İslam&#39;ın Kolaylık İlkesi:</strong> İslam <mark>kolaylık dinidir</mark> ve insanın iradesinde olmayan unutma ile yanılma halleri mazeret sayılır. Sevgili Peygamberimiz istemeden yapılan fiiller sebebiyle kullara sorumluluk yüklenmediğini müjdelemiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>Sehiv Kelime Anlamı:</strong> Sehiv kelimesi sözlükte <mark>yanılma, unutma</mark> ve <mark>dalgınlık</mark> gibi anlamlara gelmektedir. Fıkhi terim olarak ise ibadet esnasındaki istemeden yapılan hataların telafisini ifade eder.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>Peygamberimizin Uygulaması:</strong> Peygamberimiz namazda meydana gelen eksikliğin ya da fazlalığın <mark>iki secdeyle telafi</mark> edilebileceğini <mark>haber vermiştir</mark>. Bu uygulama ümmet için büyük bir kolaylık ve rahmet vesilesidir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. Sehiv Secdesinin Yapılış Durumları ve Uygulaması</div>\n        <p class=\"sec-sub\">Sehiv secdesini gerektiren durumlar ve adım adım uygulanışı.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>Sehiv Secdesini Gerektiren Haller:</strong> Sehiv secdesi, farzlardan birinin geciktirilmesi, <mark>vaciplerden birinin</mark> terk edilmesi veya geciktirilmesi durumunda yapılır. <mark>Şüpheye düşmek</mark> ve sıralamayı karıştırmak da bu kapsamdadır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Örnek Yanılma Durumları:</strong> Kişinin namazı <mark>kaç rekât kıldığı</mark> hususunda <mark>şüpheye düşmesi</mark> sehiv secdesini gerektirir. Ayrıca rükû ve secde gibi rükünlerin fazla yapılması ya da geciktirilmesi de bu kurala dahildir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>Uygulama Adımları:</strong> Namazın <mark>son oturuşunda</mark> Tahiyyat okunduktan sonra sağa ve sola ya da sadece sağa selam verilir. Bu selamın ardından namazdaki gibi <mark>iki kez secde</mark> yapılır ve ikinci secdeden sonra oturulur.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>Namazın Tamamlanması:</strong> İkinci secdeden sonra oturularak <mark>Tahiyyat, Salavat ve Rabbena</mark> duaları okunur. Ardından sağa ve sola <mark>selam verilerek</mark> namaz bitirilir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. Tilavet Secdesinin Anlamı ve Şartları</div>\n        <p class=\"sec-sub\">Kur&#39;an-ı Kerim&#39;deki secde ayetleri ve ifa kuralları.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>Tilavet Kelime Anlamı:</strong> Tilavet <mark>okumak, tabi olmak</mark> ve uymak anlamına gelen bir kelimedir ve genel olarak <mark>Kur&#39;an-ı Kerim&#39;i</mark> okumak demektir. Secde ayetlerinin okunmasıyla bu ibadet yerine getirilir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Secde Ayetlerinin Mahiyeti:</strong> Tilavet secdesi Kur&#39;an-ı Kerim&#39;de <mark>on dört yerde</mark> geçen <mark>secde ayetlerinin</mark> okunması ve işitilmesi durumunda yapılır. Bu ayetlerde Rabbimiz secde etmeyi emreder ve etmeyenleri kınar.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Secde Etme Yükümlülüğü:</strong> Secde ayetini <mark>okuyan veya işiten</mark> her <mark>mümin secde etmekle</mark> yükümlüdür. Bütün varlıkların Yüce Allah&#39;a secde ettiği bilinciyle bu görev yerine getirilir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>Yerine Getirme Şartları:</strong> Tilavet secdesi yapacak kişinin <mark>abdestli olması</mark> gerekir. Ayrıca <mark>elbiselerinin temiz</mark> ve setr-i avret şartına uygun örtünmüş olması aranan ön koşullar arasındadır.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 Sehiv ve Tilavet Secdesinin Karşılaştırılması</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>Karşılaştırma Ölçütü</th><th>Sehiv Secdesi</th><th>Tilavet Secdesi</th></tr></thead>\n              <tbody><tr><td>Yapılış Sebebi</td><td>Namazda yapılan unutma, yanılma veya hata durumlarının telafisi.</td><td>Kur&#39;an-ı Kerim&#39;de yer alan secde ayetlerinin okunması veya işitilmesi.</td></tr><tr><td>İcra Zamanı</td><td>Namazın son oturuşunda selam verdikten hemen sonra yapılır.</td><td>Secde ayeti okunduğunda veya işitildiğinde namaz içi veya dışında yapılır.</td></tr><tr><td>Tekrar Miktarı</td><td>Namazın sonunda art arda yapılan iki adet secdeden oluşur.</td><td>Secdeyi gerektiren ayet okunduğunda tek bir secde yapılarak kalkılır.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>Sehiv Secdesinin Yeri:</strong> Sehiv secdesi namazın başında veya ortasında değil, son oturuşta Tahiyyat okunduktan sonra selam verilerek yapılır.</div><div class=\"trap-card\"><strong>Tilavet Secdesi Şartları:</strong> Tilavet secdesini yerine getirmek için tıpkı namazda olduğu gibi abdestli olmak ve avret yerlerini örtmek zorunludur.</div><div class=\"trap-card\"><strong>Namazın Bozuluşu:</strong> Namazda sesli olarak gülmek veya konuşmak namazı tamamen bozar ve sehiv secdesiyle telafi edilemez, namazın yeniden kılınması gerekir.</div><div class=\"trap-card\"><strong>Unutma ve Mazeret:</strong> İslam dininde irade dışı unutma ve yanılmalar mazeret sayılır; bu nedenle karamsarlığa düşmeden sehiv secdesiyle namaz tamamlanır.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“İslam kolaylık dinidir; unutma ve yanılma hallerinde sehiv ve tilavet secdeleri ibadetlerimizi eksiksiz tamamlamamızı sağlar.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"topic\",\"header\":{\"grade\":\"7. Sınıf\",\"courseTitle\":\"Temel Dini Bilgiler 2\",\"unitTitle\":\"3.ÜNİTE İSLAM'IN DİREĞİ NAMAZ\",\"title\":\"2. Sehiv ve Tilavet Secdesi\",\"subtitle\":\"Namazda yapılan yanılgıların sehiv secdesiyle telafisi ve Kur'an okurken tilavet secdesinin edası.\",\"mottoOrQuote\":{\"label\":\"Hadis-i Şerif\",\"text\":\"Yanılarak, unutarak ve zor kullanılarak yaptıklarından dolayı ümmetimi Allah sorumlu tutmaz.\",\"source\":\"İbn Mâce, Talâk, 16.\"}},\"concepts\":[{\"term\":\"Sehiv Secdesi\",\"definition\":\"Namaz fiillerinde oluşan fazlalık, eksiklik veya yanlışlıkları telafi etmek amacıyla namazın sonunda yapılan iki secdedir.\",\"highlightKeyword\":\"iki secdedir\",\"color\":\"amber\"},{\"term\":\"Tilavet Secdesi\",\"definition\":\"Kur'an-ı Kerim'de on dört yerde geçen secde ayetlerinin okunması veya işitilmesi durumunda yapılan özel bir secdedir.\",\"highlightKeyword\":\"secde ayetlerinin\",\"color\":\"emerald\"},{\"term\":\"Sehven\",\"definition\":\"İstemeden, yanılarak, unutarak veya dalgınlık sonucu yapılan eylemleri ifade eden dini ve hukuki bir kavramdır.\",\"highlightKeyword\":\"unutarak\",\"color\":\"sky\"},{\"term\":\"Namazı Bozan Durumlar\",\"definition\":\"Namazın şartlarından veya rükünlerinden birinin eksik olması ya da namaz dışı fiillerin işlenmesiyle namazın geçersiz hâle gelmesidir.\",\"highlightKeyword\":\"geçersiz hâle gelmesidir\",\"color\":\"rose\"},{\"term\":\"Necaset\",\"definition\":\"Dinen pis sayılan ve namazın geçerliliğine engel olan maddelerin elbise veya namaz kılınan yer üzerinde bulunmasıdır.\",\"highlightKeyword\":\"pis sayılan\",\"color\":\"violet\"},{\"term\":\"Setr-i Avret\",\"definition\":\"Namazda erkeklerin ve kadınların dinen örtmesi zorunlu olan bölgelerini örtmesi kuralıdır.\",\"highlightKeyword\":\"örtmesi zorunlu olan\",\"color\":\"orange\"},{\"term\":\"Kıraat\",\"definition\":\"Namazda ayet veya sure okumak anlamına gelir ve namazın farz rükünleri arasında yer alır.\",\"highlightKeyword\":\"ayet veya sure okumak\",\"color\":\"amber\"},{\"term\":\"Ka'de-i Ahîre\",\"definition\":\"Namazın sonunda Tahiyyat duası okumak üzere oturulan son oturuş aşamasıdır.\",\"highlightKeyword\":\"son oturuş\",\"color\":\"emerald\"},{\"term\":\"Tilavet\",\"definition\":\"Kur'an-ı Kerim'i sesli olarak okumak, okunan ayetlere tabi olmak ve uymak anlamlarına gelir.\",\"highlightKeyword\":\"Kur'an-ı Kerim'i sesli olarak okumak\",\"color\":\"sky\"},{\"term\":\"Şüphe\",\"definition\":\"Namazın kaç rekât kılındığı konusunda kararsızlık yaşanması ve tereddüt edilmesi durumudur.\",\"highlightKeyword\":\"kararsızlık yaşanması\",\"color\":\"rose\"}],\"sections\":[{\"title\":\"1. Namazı Bozan Durumlar ve Hükümleri\",\"subtitle\":\"Namazın geçerliliğini ortadan kaldıran iç ve dış unsurlar.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"Rükün ve Şart Eksikliği\",\"text\":\"Namazın rükünleri veya şartlarından birinin eksik ya da hatalı olması durumunda namaz bozulur. Ayrıca namaz dışı fiiller de ibadetin geçerliliğini ortadan kaldırır.\",\"highlightWords\":[\"eksik ya da hatalı\",\"namaz dışı fiiller\"]},{\"label\":\"İç Hâller ve Abdest\",\"text\":\"Namaz sırasında abdestin bozulması, yönün kıbleden çevrilmesi veya kıraatte anlamı değiştirecek şekilde yanlış okuma yapılması namazı bozar. Bu tür durumlarda namaz yeniden kılınmalıdır.\",\"highlightWords\":[\"abdestin bozulması\",\"kıbleden çevrilmesi\"]},{\"label\":\"Necaset ve Avret Yeri\",\"text\":\"Elbisede veya namaz kılınan yerde necaset olduğunun sonradan fark edilmesi namazı bozan etkenler arasındadır. Aynı şekilde namazda örtülmesi gereken yerlerin açılması da ibadeti geçersiz kılar.\",\"highlightWords\":[\"necaset olduğunun\",\"örtülmesi gereken yerlerin\"]},{\"label\":\"Konuşma ve Besin Tüketimi\",\"text\":\"Namazda konuşmak, gülmek, selam alıp vermek veya bir şey yiyip içmek namazı bozan dış fiillerdendir. İbadet esnasında dünya kelamı etmek ve gıda tüketmek kesinlikle yasaktır.\",\"highlightWords\":[\"yiyip içmek\"]},{\"label\":\"Cemaat ve Davranışlar\",\"text\":\"Cemaatle namaz kılarken imama uymamak veya özürsüz olarak öksürüp ah vah tüh sesleri çıkarmak namazı bozar. Dışarıdan bakan kişide namazda olunmadığı izlenimi verecek davranışlardan kaçınılmalıdır.\",\"highlightWords\":[\"imama uymamak\"]}]},{\"title\":\"2. Sehiv Secdesinin Anlamı ve Meşruiyeti\",\"subtitle\":\"İslam'ın kolaylık dini olması ve yanılma durumlarına yaklaşımı.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"İnsan Olarak Yanılmak\",\"text\":\"Namaz kılarken dikkat ve hassasiyet göstermek esas olsa da insan olmanın özelliklerinden biri de yanılmak ve unutmaktır. Yanılma durumlarında karamsarlığa düşerek namazı baştan almak gerekmez.\",\"highlightWords\":[\"yanılmak ve unutmaktır\",\"karamsarlığa düşerek\"]},{\"label\":\"İslam'ın Kolaylık İlkesi\",\"text\":\"İslam kolaylık dinidir ve insanın iradesinde olmayan unutma ile yanılma halleri mazeret sayılır. Sevgili Peygamberimiz istemeden yapılan fiiller sebebiyle kullara sorumluluk yüklenmediğini müjdelemiştir.\",\"highlightWords\":[\"kolaylık dinidir\"]},{\"label\":\"Sehiv Kelime Anlamı\",\"text\":\"Sehiv kelimesi sözlükte yanılma, unutma ve dalgınlık gibi anlamlara gelmektedir. Fıkhi terim olarak ise ibadet esnasındaki istemeden yapılan hataların telafisini ifade eder.\",\"highlightWords\":[\"yanılma, unutma\",\"dalgınlık\"]},{\"label\":\"Peygamberimizin Uygulaması\",\"text\":\"Peygamberimiz namazda meydana gelen eksikliğin ya da fazlalığın iki secdeyle telafi edilebileceğini haber vermiştir. Bu uygulama ümmet için büyük bir kolaylık ve rahmet vesilesidir.\",\"highlightWords\":[\"iki secdeyle telafi\",\"haber vermiştir\"]}]},{\"title\":\"3. Sehiv Secdesinin Yapılış Durumları ve Uygulaması\",\"subtitle\":\"Sehiv secdesini gerektiren durumlar ve adım adım uygulanışı.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Sehiv Secdesini Gerektiren Haller\",\"text\":\"Sehiv secdesi, farzlardan birinin geciktirilmesi, vaciplerden birinin terk edilmesi veya geciktirilmesi durumunda yapılır. Şüpheye düşmek ve sıralamayı karıştırmak da bu kapsamdadır.\",\"highlightWords\":[\"vaciplerden birinin\",\"şüpheye düşmek\"]},{\"label\":\"Örnek Yanılma Durumları\",\"text\":\"Kişinin namazı kaç rekât kıldığı hususunda şüpheye düşmesi sehiv secdesini gerektirir. Ayrıca rükû ve secde gibi rükünlerin fazla yapılması ya da geciktirilmesi de bu kurala dahildir.\",\"highlightWords\":[\"kaç rekât kıldığı\",\"şüpheye düşmesi\"]},{\"label\":\"Uygulama Adımları\",\"text\":\"Namazın son oturuşunda Tahiyyat okunduktan sonra sağa ve sola ya da sadece sağa selam verilir. Bu selamın ardından namazdaki gibi iki kez secde yapılır ve ikinci secdeden sonra oturulur.\",\"highlightWords\":[\"son oturuşunda\",\"iki kez secde\"]},{\"label\":\"Namazın Tamamlanması\",\"text\":\"İkinci secdeden sonra oturularak Tahiyyat, Salavat ve Rabbena duaları okunur. Ardından sağa ve sola selam verilerek namaz bitirilir.\",\"highlightWords\":[\"Tahiyyat, Salavat ve Rabbena\",\"selam verilerek\"]}]},{\"title\":\"4. Tilavet Secdesinin Anlamı ve Şartları\",\"subtitle\":\"Kur'an-ı Kerim'deki secde ayetleri ve ifa kuralları.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"Tilavet Kelime Anlamı\",\"text\":\"Tilavet okumak, tabi olmak ve uymak anlamına gelen bir kelimedir ve genel olarak Kur'an-ı Kerim'i okumak demektir. Secde ayetlerinin okunmasıyla bu ibadet yerine getirilir.\",\"highlightWords\":[\"okumak, tabi olmak\",\"Kur'an-ı Kerim'i\"]},{\"label\":\"Secde Ayetlerinin Mahiyeti\",\"text\":\"Tilavet secdesi Kur'an-ı Kerim'de on dört yerde geçen secde ayetlerinin okunması ve işitilmesi durumunda yapılır. Bu ayetlerde Rabbimiz secde etmeyi emreder ve etmeyenleri kınar.\",\"highlightWords\":[\"on dört yerde\",\"secde ayetlerinin\"]},{\"label\":\"Secde Etme Yükümlülüğü\",\"text\":\"Secde ayetini okuyan veya işiten her mümin secde etmekle yükümlüdür. Bütün varlıkların Yüce Allah'a secde ettiği bilinciyle bu görev yerine getirilir.\",\"highlightWords\":[\"okuyan veya işiten\",\"mümin secde etmekle\"]},{\"label\":\"Yerine Getirme Şartları\",\"text\":\"Tilavet secdesi yapacak kişinin abdestli olması gerekir. Ayrıca elbiselerinin temiz ve setr-i avret şartına uygun örtünmüş olması aranan ön koşullar arasındadır.\",\"highlightWords\":[\"abdestli olması\",\"elbiselerinin temiz\"]}]}],\"comparisonTable\":{\"title\":\"Sehiv ve Tilavet Secdesinin Karşılaştırılması\",\"headers\":[\"Karşılaştırma Ölçütü\",\"Sehiv Secdesi\",\"Tilavet Secdesi\"],\"rows\":[[\"Yapılış Sebebi\",\"Namazda yapılan unutma, yanılma veya hata durumlarının telafisi.\",\"Kur'an-ı Kerim'de yer alan secde ayetlerinin okunması veya işitilmesi.\"],[\"İcra Zamanı\",\"Namazın son oturuşunda selam verdikten hemen sonra yapılır.\",\"Secde ayeti okunduğunda veya işitildiğinde namaz içi veya dışında yapılır.\"],[\"Tekrar Miktarı\",\"Namazın sonunda art arda yapılan iki adet secdeden oluşur.\",\"Secdeyi gerektiren ayet okunduğunda tek bir secde yapılarak kalkılır.\"]]},\"criticalPoints\":[{\"title\":\"Sehiv Secdesinin Yeri\",\"description\":\"Sehiv secdesi namazın başında veya ortasında değil, son oturuşta Tahiyyat okunduktan sonra selam verilerek yapılır.\"},{\"title\":\"Tilavet Secdesi Şartları\",\"description\":\"Tilavet secdesini yerine getirmek için tıpkı namazda olduğu gibi abdestli olmak ve avret yerlerini örtmek zorunludur.\"},{\"title\":\"Namazın Bozuluşu\",\"description\":\"Namazda sesli olarak gülmek veya konuşmak namazı tamamen bozar ve sehiv secdesiyle telafi edilemez, namazın yeniden kılınması gerekir.\"},{\"title\":\"Unutma ve Mazeret\",\"description\":\"İslam dininde irade dışı unutma ve yanılmalar mazeret sayılır; bu nedenle karamsarlığa düşmeden sehiv secdesiyle namaz tamamlanır.\"}],\"notebookNotes\":[{\"groupTitle\":\"Namazı Bozan Haller\",\"points\":[\"Namazda abdestin bozulması veya kıbleden dönülmesi namazı bozar.\",\"Namaz içinde konuşmak, gülmek veya bir şey yiyip içmek yasaktır.\",\"Elbisede necaset olduğunun fark edilmesi ibadeti geçersiz kılar.\"]},{\"groupTitle\":\"Sehiv Secdesi Esasları\",\"points\":[\"Sehiv secdesi yanılma ve unutma hallerini telafi etmek için yapılır.\",\"Namazın son oturuşunda selam verildikten sonra iki secde yapılır.\",\"Secdeden sonra Tahiyyat, Salavat ve Rabbena okunarak selam verilir.\"]},{\"groupTitle\":\"Tilavet Secdesi Bilgileri\",\"points\":[\"Tilavet secdesi Kur'an'daki on dört secde ayeti için yapılır.\",\"Secde ayetini okuyan veya işiten her müminin secde etmesi gerekir.\",\"Tilavet secdesi için abdestli olmak ve uygun örtünmek şarttır.\"]}],\"footerQuote\":\"İslam kolaylık dinidir; unutma ve yanılma hallerinde sehiv ve tilavet secdeleri ibadetlerimizi eksiksiz tamamlamamızı sağlar.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T19:16:37.207Z"
+}

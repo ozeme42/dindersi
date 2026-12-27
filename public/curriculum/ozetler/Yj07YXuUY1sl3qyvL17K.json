@@ -1,0 +1,312 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "topic",
+    "header": {
+      "grade": "7. Sınıf",
+      "courseTitle": "Temel Dini Bilgiler 2",
+      "unitTitle": "2.ÜNİTE İSLAM VE TEMİZLİK",
+      "title": "1. Temizlik İmanın Yarısıdır",
+      "subtitle": "İslam dininde temizliğin manevi boyutu, ibadetlerle ilişkisi ve hayatımızdaki yeri.",
+      "mottoOrQuote": {
+        "label": "Hadis-i Şerif",
+        "text": "Temizlik imanın yarısıdır.",
+        "source": "Tirmizî, Deavât, 86"
+      }
+    },
+    "concepts": [
+      {
+        "term": "Temizlik",
+        "definition": "Bedenin, elbisenin ve çevrenin kirlerden arındırılması, ayrıca akıl ve kalbin kötü duygu ve düşüncelerden uzak tutulmasıdır.",
+        "highlightKeyword": "kirlerden arındırılması",
+        "color": "amber"
+      },
+      {
+        "term": "Taharet",
+        "definition": "Temizlik kelimesiyle aynı anlama gelen, maddî ve manevî kirlerden arınma durumunu ifade eden dinî bir terimdir.",
+        "highlightKeyword": "maddî ve manevî",
+        "color": "emerald"
+      },
+      {
+        "term": "Nezafet",
+        "definition": "Temizlik ve paklık anlamlarına gelen, kişinin dış görünüşünde ve çevresinde gösterdiği düzen ve titizliktir.",
+        "highlightKeyword": "düzen ve titizliktir",
+        "color": "sky"
+      },
+      {
+        "term": "İman",
+        "definition": "Yüce Allah'ın varlığına ve birliğine kalben inanmak, dinin hükümlerini içtenlikle kabul edip uygulamaktır.",
+        "highlightKeyword": "kalben inanmak",
+        "color": "rose"
+      },
+      {
+        "term": "İbadet",
+        "definition": "Yüce Allah'ın rızasını kazanmak amacıyla yapılan ve dinen güzel kabul edilen her türlü davranış ve kulluk görevleridir.",
+        "highlightKeyword": "rızasını kazanmak",
+        "color": "violet"
+      },
+      {
+        "term": "Manevî Temizlik",
+        "definition": "Kalbin ve ahlakın kötü huylardan, günahlardan, kötü düşüncelerden arındırılarak erdemli bir hale getirilmesidir.",
+        "highlightKeyword": "günahlardan arındırılarak",
+        "color": "orange"
+      },
+      {
+        "term": "Maddî Temizlik",
+        "definition": "Bedenin, giysilerin ve yaşanılan çevrenin gözle görülen kir ve pisliklerden su ve benzeri maddelerle yıkanarak temizlenmesidir.",
+        "highlightKeyword": "gözle görülen kir",
+        "color": "amber"
+      },
+      {
+        "term": "Ayet",
+        "definition": "Kur'an-ı Kerim surelerini oluşturan, Allah'ın kelamı olan cümleler veya harfler bütünüdür.",
+        "highlightKeyword": "Allah'ın kelamı",
+        "color": "emerald"
+      },
+      {
+        "term": "Hadis",
+        "definition": "Sevgili Peygamberimiz Hz. Muhammed'in sözleri, fiilleri ve onayladığı davranışların bütünüdür.",
+        "highlightKeyword": "Peygamberimiz Hz. Muhammed'in",
+        "color": "sky"
+      },
+      {
+        "term": "Örneklık",
+        "definition": "Hz. Peygamber'in hayatı boyunca her konuda Müslümanlara rehberlik etmesi ve güzel davranışlarıyla model olmasıdır.",
+        "highlightKeyword": "rehberlik etmesi",
+        "color": "rose"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Temizliğin Tanımı ve Kapsamı",
+        "subtitle": "Temizlik kavramının maddî ve manevî boyutlarıyla açıklanması.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "Temel Tanım",
+            "text": "Temizlik; bedenin, elbisenin ve çevrenin her türlü kirlerden arındırılması anlamına gelir. Bu tanım, dinimizin maddî temizliğe verdiğimiz önemi açıkça gözler önüne serer.",
+            "highlightWords": [
+              "bedenin, elbisenin",
+              "kirlerden arındırılması"
+            ]
+          },
+          {
+            "label": "İç Boyut",
+            "text": "Akıl ve kalbin kötü duygu ve düşüncelerden uzak tutulması da temizlik kapsamına girer. Böylece temizlik sadece dış görünüşü değil, iç dünyamızı da kuşatır.",
+            "highlightWords": [
+              "kalbin kötü duygu",
+              "temizlik kapsamına"
+            ]
+          },
+          {
+            "label": "Benzer Kavramlar",
+            "text": "Taharet ve nezafet gibi kavramlar temizlikle aynı anlama gelen kelimelerdir. Bu zengin kelime hazinesi, dinimizin temizliğe verdiği geniş anlamı gösterir.",
+            "highlightWords": [
+              "Taharet ve nezafet",
+              "aynı anlama"
+            ]
+          },
+          {
+            "label": "Hayatın Parçası",
+            "text": "Temizlik, bazı ibadetler için şart olduğu gibi Müslümanların hayatının da vazgeçilmez bir parçasıdır. İnsan gün boyunca temizliğe dikkat ederek huzurlu bir yaşam sürer.",
+            "highlightWords": [
+              "ibadetler için şart",
+              "vazgeçilmez bir parçasıdır"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Kur'an-ı Kerim'de Temizlik",
+        "subtitle": "Yüce Allah'ın ayetlerde temizliğe verdiği önemin vurgulanması.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "İlahi Emir",
+            "text": "Yüce Allah Müslümanların temiz olmasını kesin olarak emreder. Kur'an-ı Kerim'de geçen ayetler bu konunun dinimizdeki vazgeçilmez yerini açıklar.",
+            "highlightWords": [
+              "Müslümanların temiz olmasını",
+              "emreder"
+            ]
+          },
+          {
+            "label": "Allah'ın Sevgisi",
+            "text": "Ayet-i kerimede buyrularak Müslümanların Yüce Allah'ın sevgisini kazanmak için temiz olması gerektiği vurgulanır. Allah tertemiz olan kullarını sever.",
+            "highlightWords": [
+              "sevgisini kazanmak",
+              "tertemiz"
+            ]
+          },
+          {
+            "label": "Nefsi Arındırma",
+            "text": "Yüce Allah bir ayette elbiseyi temiz tutmayı ve nefsi arındırıp günahlardan uzak durmayı emreder. Bu durum maddî temizlikle manevî arınmanın birlikte ele alındığını gösterir.",
+            "highlightWords": [
+              "günahlardan uzak dur"
+            ]
+          },
+          {
+            "label": "İlahi İlke",
+            "text": "Kur'an-ı Kerim'de temizliğin önemine dikkat çekilerek kulların hem bedenlerini hem de ahlaklarını korumaları istenir. Temiz olan insan toplumda da saygın bir yer edinir.",
+            "highlightWords": [
+              "önemine dikkat",
+              "korumaları"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Hadislerde Temizlik",
+        "subtitle": "Hz. Peygamber'in temizlik hakkındaki sözleri ve uygulamaları.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "İmanın Yarısı",
+            "text": "Hz. Peygamber temizlik imanın yarısıdır hadisiyle temizlikle iman arasındaki güçlü irtibata dikkat çekmiştir. Bu söz, temizliğin inancımızın ayrılmaz bir parçası olduğunu belirtir.",
+            "highlightWords": [
+              "Temizlik imanın yarısıdır",
+              "irtibata"
+            ]
+          },
+          {
+            "label": "İlahi Kelam",
+            "text": "Peygamber Efendimiz bir diğer sözünde Allah temizdir, temizliği sever buyurarak bu hususun önemini pekiştirmiştir. Müminler bu ölçüye göre hayatlarını düzenler.",
+            "highlightWords": [
+              "Allah temizdir",
+              "temizliği sever"
+            ]
+          },
+          {
+            "label": "Örnek Davranış",
+            "text": "Etrafındaki insanlara temizlik alışkanlığı kazandırmaya çalışan Peygamber Efendimiz, hayatı boyunca bu konuda Müslümanlara örnek olmuştur. O her zaman temiz ve titiz bir yaşam sürmüştür.",
+            "highlightWords": [
+              "temizlik alışkanlığı",
+              "örnek olmuştur"
+            ]
+          },
+          {
+            "label": "Güzel Alışkanlık",
+            "text": "Hz. Muhammed'in sünnetine uyan Müslümanlar kişisel bakımına özen gösterir. Çevresine zarar vermeyen, temizliğe düşkün nesiller bu bilincin yayılmasını sağlar.",
+            "highlightWords": [
+              "kişisel bakımına",
+              "bilincin yayılmasını"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Dinimizin Temizliğe Verdiği Değer",
+        "subtitle": "İslam dininin temizliği hayatın merkezine koyması.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "Genel İlke",
+            "text": "Dinimiz temizliğe çok önem verir ve bunu ibadetlerin kabulünün temel şartı sayar. Temiz olmayan bireylerin bazı ibadetleri yerine getirmesi geçerli olmaz.",
+            "highlightWords": [
+              "Dinimiz temizliğe çok",
+              "temel şartı"
+            ]
+          },
+          {
+            "label": "Sağlık ve Hijyen",
+            "text": "İslam'da temizlik sadece ibadet için değil sağlıklı bir yaşam sürmek için de gereklidir. Temiz bir çevre salgın hastalıkların yayılmasını önler.",
+            "highlightWords": [
+              "sağlıklı bir yaşam",
+              "çevre salgın hastalıkların"
+            ]
+          },
+          {
+            "label": "Toplumsal Düzen",
+            "text": "Temizliğe önem veren bireylerin oluşturduğu toplumlar huzurlu ve güvenlidir. Herkes kendi alanını temiz tuttuğunda ortak yaşam alanları güzelleşir.",
+            "highlightWords": [
+              "toplumlar huzurlu",
+              "ortak yaşam alanları"
+            ]
+          },
+          {
+            "label": "Ahlaki Arınma",
+            "text": "Maddî kirlerin yanı sıra kötü huylardan arınmak da dinimizin temel gayesidir. Kalp temizliği insanı olgunlaştırır ve güzel ahlak sahibi yapar.",
+            "highlightWords": [
+              "kötü huylardan arınmak",
+              "Kalp temizliği"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Temizlik Türlerinin Karşılaştırılması",
+      "headers": [
+        "Ölçüt",
+        "Maddî Temizlik",
+        "Manevî Temizlik"
+      ],
+      "rows": [
+        [
+          "Uygulama Alanı",
+          "Beden, elbise, ev ve çevre gibi somut alanlar.",
+          "Kalp, niyet, düşünce ve ahlak gibi soyut alanlar."
+        ],
+        [
+          "Arınma Aracı",
+          "Su, sabun ve temizleyici maddeler kullanılarak yapılır.",
+          "Tövbe, ibadet, güzel ahlak ve iyi niyetle gerçekleşir."
+        ],
+        [
+          "Temel Amacı",
+          "Sağlığı korumak ve ibadetlere hazırlık yapmaktır.",
+          "Ruhu arındırmak ve Allah'ın sevgisini kazanmaktır."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "Maddî ve Manevî Temizlik Ayrımı",
+        "description": "Temizlik sadece abdest almak veya elbiseyi yıkamak değildir; aynı zamanda kalbi kötü düşüncelerden arındırmayı da kapsar."
+      },
+      {
+        "title": "İman ile Temizlik İlişkisi",
+        "description": "Hadis-i şerifte geçen ifade, temizliğin imanın değerini ve derecesini artıran çok önemli bir unsur olduğunu vurgular."
+      },
+      {
+        "title": "Taharet ve Nezafet Kavramları",
+        "description": "Taharet ve nezafet kelimeleri temizlik ile eş anlamlı olup dinî metinlerde arınma anlamında sıklıkla kullanılır."
+      },
+      {
+        "title": "Peygamberimizin Örnekliği",
+        "description": "Hz. Muhammed sadece tebliğ etmekle kalmamış, temiz yaşamıyla da Müslümanlara bizzat rehberlik etmiştir."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Temel Kavramlar",
+        "points": [
+          "Temizlik; bedenin, elbisenin, çevrenin kirlerden arındırılması ve kalbin kötü düşüncelerden uzak tutulmasıdır.",
+          "Taharet ve nezafet kelimeleri temizlik ile aynı anlama gelir.",
+          "Müslümanlar Allah'ın sevgisini kazanmak için temiz olmak zorundadır."
+        ]
+      },
+      {
+        "groupTitle": "Ayet ve Hadisler",
+        "points": [
+          "Yüce Allah Tevbe suresi 108. ayette Allah tertemiz olanları sever buyurmuştur.",
+          "Müddessir suresi 4 ve 5. ayetlerde elbiseyi temiz tutma ve günahlardan uzak durma emredilmiştir.",
+          "Hz. Peygamber Temizlik imanın yarısıdır hadisiyle temizliğin önemini belirtmiştir."
+        ]
+      },
+      {
+        "groupTitle": "Hayatımızdaki Yeri",
+        "points": [
+          "Temizlik bazı ibadetlerin geçerli olması için kesin bir şarttır.",
+          "Peygamber Efendimiz hayatı boyunca temizlik konusunda ümmetine örnek olmuştur.",
+          "Maddî ve manevî temizlik bir bütün olarak Müslüman karakterini oluşturur."
+        ]
+      }
+    ],
+    "footerQuote": "Temiz bir beden, arınmış bir kalp ve güzel bir ahlak müminin en güzel süsüdür."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>1. Temizlik İmanın Yarısıdır — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 7. Sınıf<br/>Temel Dini Bilgiler 2</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">1. Temizlik İmanın Yarısıdır</div>\n        <div class=\"subtitle-banner\">✨ İslam dininde temizliğin manevi boyutu, ibadetlerle ilişkisi ve hayatımızdaki yeri.</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Hadis-i Şerif:</strong> “Temizlik imanın yarısıdır.” <em>(Tirmizî, Deavât, 86)</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">10 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Temizlik</span>\n                <div>Bedenin, elbisenin ve çevrenin <mark>kirlerden arındırılması</mark>, ayrıca akıl ve kalbin kötü duygu ve düşüncelerden uzak tutulmasıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Taharet</span>\n                <div>Temizlik kelimesiyle aynı anlama gelen, <mark>maddî ve manevî</mark> kirlerden arınma durumunu ifade eden dinî bir terimdir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Nezafet</span>\n                <div>Temizlik ve paklık anlamlarına gelen, kişinin dış görünüşünde ve çevresinde gösterdiği <mark>düzen ve titizliktir</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">İman</span>\n                <div>Yüce Allah&#39;ın varlığına ve birliğine <mark>kalben inanmak</mark>, dinin hükümlerini içtenlikle kabul edip uygulamaktır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">İbadet</span>\n                <div>Yüce Allah&#39;ın <mark>rızasını kazanmak</mark> amacıyla yapılan ve dinen güzel kabul edilen her türlü davranış ve kulluk görevleridir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Manevî Temizlik</span>\n                <div>Kalbin ve ahlakın kötü huylardan, günahlardan, kötü düşüncelerden arındırılarak erdemli bir hale getirilmesidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Maddî Temizlik</span>\n                <div>Bedenin, giysilerin ve yaşanılan çevrenin <mark>gözle görülen kir</mark> ve pisliklerden su ve benzeri maddelerle yıkanarak temizlenmesidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Ayet</span>\n                <div>Kur&#39;an-ı Kerim surelerini oluşturan, <mark>Allah&#39;ın kelamı</mark> olan cümleler veya harfler bütünüdür.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Hadis</span>\n                <div>Sevgili <mark>Peygamberimiz Hz. Muhammed&#39;in</mark> sözleri, fiilleri ve onayladığı davranışların bütünüdür.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Örneklık</span>\n                <div>Hz. Peygamber&#39;in hayatı boyunca her konuda Müslümanlara <mark>rehberlik etmesi</mark> ve güzel davranışlarıyla model olmasıdır.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. Temizliğin Tanımı ve Kapsamı</div>\n        <p class=\"sec-sub\">Temizlik kavramının maddî ve manevî boyutlarıyla açıklanması.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>Temel Tanım:</strong> Temizlik; <mark>bedenin, elbisenin</mark> ve çevrenin her türlü <mark>kirlerden arındırılması</mark> anlamına gelir. Bu tanım, dinimizin maddî temizliğe verdiğimiz önemi açıkça gözler önüne serer.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>İç Boyut:</strong> Akıl ve <mark>kalbin kötü duygu</mark> ve düşüncelerden uzak tutulması da <mark>temizlik kapsamına</mark> girer. Böylece temizlik sadece dış görünüşü değil, iç dünyamızı da kuşatır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Benzer Kavramlar:</strong> <mark>Taharet ve nezafet</mark> gibi kavramlar temizlikle <mark>aynı anlama</mark> gelen kelimelerdir. Bu zengin kelime hazinesi, dinimizin temizliğe verdiği geniş anlamı gösterir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Hayatın Parçası:</strong> Temizlik, bazı <mark>ibadetler için şart</mark> olduğu gibi Müslümanların hayatının da <mark>vazgeçilmez bir parçasıdır</mark>. İnsan gün boyunca temizliğe dikkat ederek huzurlu bir yaşam sürer.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. Kur&#39;an-ı Kerim&#39;de Temizlik</div>\n        <p class=\"sec-sub\">Yüce Allah&#39;ın ayetlerde temizliğe verdiği önemin vurgulanması.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>İlahi Emir:</strong> Yüce Allah <mark>Müslümanların temiz olmasını</mark> kesin olarak <mark>emreder</mark>. Kur&#39;an-ı Kerim&#39;de geçen ayetler bu konunun dinimizdeki vazgeçilmez yerini açıklar.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>Allah&#39;ın Sevgisi:</strong> Ayet-i kerimede buyrularak Müslümanların Yüce Allah&#39;ın <mark>sevgisini kazanmak</mark> için temiz olması gerektiği vurgulanır. Allah <mark>tertemiz</mark> olan kullarını sever.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>Nefsi Arındırma:</strong> Yüce Allah bir ayette elbiseyi temiz tutmayı ve nefsi arındırıp <mark>günahlardan uzak dur</mark>mayı emreder. Bu durum maddî temizlikle manevî arınmanın birlikte ele alındığını gösterir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>İlahi İlke:</strong> Kur&#39;an-ı Kerim&#39;de temizliğin <mark>önemine dikkat</mark> çekilerek kulların hem bedenlerini hem de ahlaklarını <mark>korumaları</mark> istenir. Temiz olan insan toplumda da saygın bir yer edinir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. Hadislerde Temizlik</div>\n        <p class=\"sec-sub\">Hz. Peygamber&#39;in temizlik hakkındaki sözleri ve uygulamaları.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>İmanın Yarısı:</strong> Hz. Peygamber <mark>temizlik imanın yarısıdır</mark> hadisiyle temizlikle iman arasındaki güçlü <mark>irtibata</mark> dikkat çekmiştir. Bu söz, temizliğin inancımızın ayrılmaz bir parçası olduğunu belirtir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>İlahi Kelam:</strong> Peygamber Efendimiz bir diğer sözünde <mark>Allah temizdir</mark>, <mark>temizliği sever</mark> buyurarak bu hususun önemini pekiştirmiştir. Müminler bu ölçüye göre hayatlarını düzenler.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>Örnek Davranış:</strong> Etrafındaki insanlara <mark>temizlik alışkanlığı</mark> kazandırmaya çalışan Peygamber Efendimiz, hayatı boyunca bu konuda Müslümanlara <mark>örnek olmuştur</mark>. O her zaman temiz ve titiz bir yaşam sürmüştür.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>Güzel Alışkanlık:</strong> Hz. Muhammed&#39;in sünnetine uyan Müslümanlar <mark>kişisel bakımına</mark> özen gösterir. Çevresine zarar vermeyen, temizliğe düşkün nesiller bu <mark>bilincin yayılmasını</mark> sağlar.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. Dinimizin Temizliğe Verdiği Değer</div>\n        <p class=\"sec-sub\">İslam dininin temizliği hayatın merkezine koyması.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>Genel İlke:</strong> <mark>Dinimiz temizliğe çok</mark> önem verir ve bunu ibadetlerin kabulünün <mark>temel şartı</mark> sayar. Temiz olmayan bireylerin bazı ibadetleri yerine getirmesi geçerli olmaz.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Sağlık ve Hijyen:</strong> İslam&#39;da temizlik sadece ibadet için değil <mark>sağlıklı bir yaşam</mark> sürmek için de gereklidir. Temiz bir <mark>çevre salgın hastalıkların</mark> yayılmasını önler.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Toplumsal Düzen:</strong> Temizliğe önem veren bireylerin oluşturduğu <mark>toplumlar huzurlu</mark> ve güvenlidir. Herkes kendi alanını temiz tuttuğunda <mark>ortak yaşam alanları</mark> güzelleşir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>Ahlaki Arınma:</strong> Maddî kirlerin yanı sıra <mark>kötü huylardan arınmak</mark> da dinimizin temel gayesidir. <mark>Kalp temizliği</mark> insanı olgunlaştırır ve güzel ahlak sahibi yapar.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 Temizlik Türlerinin Karşılaştırılması</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>Ölçüt</th><th>Maddî Temizlik</th><th>Manevî Temizlik</th></tr></thead>\n              <tbody><tr><td>Uygulama Alanı</td><td>Beden, elbise, ev ve çevre gibi somut alanlar.</td><td>Kalp, niyet, düşünce ve ahlak gibi soyut alanlar.</td></tr><tr><td>Arınma Aracı</td><td>Su, sabun ve temizleyici maddeler kullanılarak yapılır.</td><td>Tövbe, ibadet, güzel ahlak ve iyi niyetle gerçekleşir.</td></tr><tr><td>Temel Amacı</td><td>Sağlığı korumak ve ibadetlere hazırlık yapmaktır.</td><td>Ruhu arındırmak ve Allah&#39;ın sevgisini kazanmaktır.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>Maddî ve Manevî Temizlik Ayrımı:</strong> Temizlik sadece abdest almak veya elbiseyi yıkamak değildir; aynı zamanda kalbi kötü düşüncelerden arındırmayı da kapsar.</div><div class=\"trap-card\"><strong>İman ile Temizlik İlişkisi:</strong> Hadis-i şerifte geçen ifade, temizliğin imanın değerini ve derecesini artıran çok önemli bir unsur olduğunu vurgular.</div><div class=\"trap-card\"><strong>Taharet ve Nezafet Kavramları:</strong> Taharet ve nezafet kelimeleri temizlik ile eş anlamlı olup dinî metinlerde arınma anlamında sıklıkla kullanılır.</div><div class=\"trap-card\"><strong>Peygamberimizin Örnekliği:</strong> Hz. Muhammed sadece tebliğ etmekle kalmamış, temiz yaşamıyla da Müslümanlara bizzat rehberlik etmiştir.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“Temiz bir beden, arınmış bir kalp ve güzel bir ahlak müminin en güzel süsüdür.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"topic\",\"header\":{\"grade\":\"7. Sınıf\",\"courseTitle\":\"Temel Dini Bilgiler 2\",\"unitTitle\":\"2.ÜNİTE İSLAM VE TEMİZLİK\",\"title\":\"1. Temizlik İmanın Yarısıdır\",\"subtitle\":\"İslam dininde temizliğin manevi boyutu, ibadetlerle ilişkisi ve hayatımızdaki yeri.\",\"mottoOrQuote\":{\"label\":\"Hadis-i Şerif\",\"text\":\"Temizlik imanın yarısıdır.\",\"source\":\"Tirmizî, Deavât, 86\"}},\"concepts\":[{\"term\":\"Temizlik\",\"definition\":\"Bedenin, elbisenin ve çevrenin kirlerden arındırılması, ayrıca akıl ve kalbin kötü duygu ve düşüncelerden uzak tutulmasıdır.\",\"highlightKeyword\":\"kirlerden arındırılması\",\"color\":\"amber\"},{\"term\":\"Taharet\",\"definition\":\"Temizlik kelimesiyle aynı anlama gelen, maddî ve manevî kirlerden arınma durumunu ifade eden dinî bir terimdir.\",\"highlightKeyword\":\"maddî ve manevî\",\"color\":\"emerald\"},{\"term\":\"Nezafet\",\"definition\":\"Temizlik ve paklık anlamlarına gelen, kişinin dış görünüşünde ve çevresinde gösterdiği düzen ve titizliktir.\",\"highlightKeyword\":\"düzen ve titizliktir\",\"color\":\"sky\"},{\"term\":\"İman\",\"definition\":\"Yüce Allah'ın varlığına ve birliğine kalben inanmak, dinin hükümlerini içtenlikle kabul edip uygulamaktır.\",\"highlightKeyword\":\"kalben inanmak\",\"color\":\"rose\"},{\"term\":\"İbadet\",\"definition\":\"Yüce Allah'ın rızasını kazanmak amacıyla yapılan ve dinen güzel kabul edilen her türlü davranış ve kulluk görevleridir.\",\"highlightKeyword\":\"rızasını kazanmak\",\"color\":\"violet\"},{\"term\":\"Manevî Temizlik\",\"definition\":\"Kalbin ve ahlakın kötü huylardan, günahlardan, kötü düşüncelerden arındırılarak erdemli bir hale getirilmesidir.\",\"highlightKeyword\":\"günahlardan arındırılarak\",\"color\":\"orange\"},{\"term\":\"Maddî Temizlik\",\"definition\":\"Bedenin, giysilerin ve yaşanılan çevrenin gözle görülen kir ve pisliklerden su ve benzeri maddelerle yıkanarak temizlenmesidir.\",\"highlightKeyword\":\"gözle görülen kir\",\"color\":\"amber\"},{\"term\":\"Ayet\",\"definition\":\"Kur'an-ı Kerim surelerini oluşturan, Allah'ın kelamı olan cümleler veya harfler bütünüdür.\",\"highlightKeyword\":\"Allah'ın kelamı\",\"color\":\"emerald\"},{\"term\":\"Hadis\",\"definition\":\"Sevgili Peygamberimiz Hz. Muhammed'in sözleri, fiilleri ve onayladığı davranışların bütünüdür.\",\"highlightKeyword\":\"Peygamberimiz Hz. Muhammed'in\",\"color\":\"sky\"},{\"term\":\"Örneklık\",\"definition\":\"Hz. Peygamber'in hayatı boyunca her konuda Müslümanlara rehberlik etmesi ve güzel davranışlarıyla model olmasıdır.\",\"highlightKeyword\":\"rehberlik etmesi\",\"color\":\"rose\"}],\"sections\":[{\"title\":\"1. Temizliğin Tanımı ve Kapsamı\",\"subtitle\":\"Temizlik kavramının maddî ve manevî boyutlarıyla açıklanması.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"Temel Tanım\",\"text\":\"Temizlik; bedenin, elbisenin ve çevrenin her türlü kirlerden arındırılması anlamına gelir. Bu tanım, dinimizin maddî temizliğe verdiğimiz önemi açıkça gözler önüne serer.\",\"highlightWords\":[\"bedenin, elbisenin\",\"kirlerden arındırılması\"]},{\"label\":\"İç Boyut\",\"text\":\"Akıl ve kalbin kötü duygu ve düşüncelerden uzak tutulması da temizlik kapsamına girer. Böylece temizlik sadece dış görünüşü değil, iç dünyamızı da kuşatır.\",\"highlightWords\":[\"kalbin kötü duygu\",\"temizlik kapsamına\"]},{\"label\":\"Benzer Kavramlar\",\"text\":\"Taharet ve nezafet gibi kavramlar temizlikle aynı anlama gelen kelimelerdir. Bu zengin kelime hazinesi, dinimizin temizliğe verdiği geniş anlamı gösterir.\",\"highlightWords\":[\"Taharet ve nezafet\",\"aynı anlama\"]},{\"label\":\"Hayatın Parçası\",\"text\":\"Temizlik, bazı ibadetler için şart olduğu gibi Müslümanların hayatının da vazgeçilmez bir parçasıdır. İnsan gün boyunca temizliğe dikkat ederek huzurlu bir yaşam sürer.\",\"highlightWords\":[\"ibadetler için şart\",\"vazgeçilmez bir parçasıdır\"]}]},{\"title\":\"2. Kur'an-ı Kerim'de Temizlik\",\"subtitle\":\"Yüce Allah'ın ayetlerde temizliğe verdiği önemin vurgulanması.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"İlahi Emir\",\"text\":\"Yüce Allah Müslümanların temiz olmasını kesin olarak emreder. Kur'an-ı Kerim'de geçen ayetler bu konunun dinimizdeki vazgeçilmez yerini açıklar.\",\"highlightWords\":[\"Müslümanların temiz olmasını\",\"emreder\"]},{\"label\":\"Allah'ın Sevgisi\",\"text\":\"Ayet-i kerimede buyrularak Müslümanların Yüce Allah'ın sevgisini kazanmak için temiz olması gerektiği vurgulanır. Allah tertemiz olan kullarını sever.\",\"highlightWords\":[\"sevgisini kazanmak\",\"tertemiz\"]},{\"label\":\"Nefsi Arındırma\",\"text\":\"Yüce Allah bir ayette elbiseyi temiz tutmayı ve nefsi arındırıp günahlardan uzak durmayı emreder. Bu durum maddî temizlikle manevî arınmanın birlikte ele alındığını gösterir.\",\"highlightWords\":[\"günahlardan uzak dur\"]},{\"label\":\"İlahi İlke\",\"text\":\"Kur'an-ı Kerim'de temizliğin önemine dikkat çekilerek kulların hem bedenlerini hem de ahlaklarını korumaları istenir. Temiz olan insan toplumda da saygın bir yer edinir.\",\"highlightWords\":[\"önemine dikkat\",\"korumaları\"]}]},{\"title\":\"3. Hadislerde Temizlik\",\"subtitle\":\"Hz. Peygamber'in temizlik hakkındaki sözleri ve uygulamaları.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"İmanın Yarısı\",\"text\":\"Hz. Peygamber temizlik imanın yarısıdır hadisiyle temizlikle iman arasındaki güçlü irtibata dikkat çekmiştir. Bu söz, temizliğin inancımızın ayrılmaz bir parçası olduğunu belirtir.\",\"highlightWords\":[\"Temizlik imanın yarısıdır\",\"irtibata\"]},{\"label\":\"İlahi Kelam\",\"text\":\"Peygamber Efendimiz bir diğer sözünde Allah temizdir, temizliği sever buyurarak bu hususun önemini pekiştirmiştir. Müminler bu ölçüye göre hayatlarını düzenler.\",\"highlightWords\":[\"Allah temizdir\",\"temizliği sever\"]},{\"label\":\"Örnek Davranış\",\"text\":\"Etrafındaki insanlara temizlik alışkanlığı kazandırmaya çalışan Peygamber Efendimiz, hayatı boyunca bu konuda Müslümanlara örnek olmuştur. O her zaman temiz ve titiz bir yaşam sürmüştür.\",\"highlightWords\":[\"temizlik alışkanlığı\",\"örnek olmuştur\"]},{\"label\":\"Güzel Alışkanlık\",\"text\":\"Hz. Muhammed'in sünnetine uyan Müslümanlar kişisel bakımına özen gösterir. Çevresine zarar vermeyen, temizliğe düşkün nesiller bu bilincin yayılmasını sağlar.\",\"highlightWords\":[\"kişisel bakımına\",\"bilincin yayılmasını\"]}]},{\"title\":\"4. Dinimizin Temizliğe Verdiği Değer\",\"subtitle\":\"İslam dininin temizliği hayatın merkezine koyması.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"Genel İlke\",\"text\":\"Dinimiz temizliğe çok önem verir ve bunu ibadetlerin kabulünün temel şartı sayar. Temiz olmayan bireylerin bazı ibadetleri yerine getirmesi geçerli olmaz.\",\"highlightWords\":[\"Dinimiz temizliğe çok\",\"temel şartı\"]},{\"label\":\"Sağlık ve Hijyen\",\"text\":\"İslam'da temizlik sadece ibadet için değil sağlıklı bir yaşam sürmek için de gereklidir. Temiz bir çevre salgın hastalıkların yayılmasını önler.\",\"highlightWords\":[\"sağlıklı bir yaşam\",\"çevre salgın hastalıkların\"]},{\"label\":\"Toplumsal Düzen\",\"text\":\"Temizliğe önem veren bireylerin oluşturduğu toplumlar huzurlu ve güvenlidir. Herkes kendi alanını temiz tuttuğunda ortak yaşam alanları güzelleşir.\",\"highlightWords\":[\"toplumlar huzurlu\",\"ortak yaşam alanları\"]},{\"label\":\"Ahlaki Arınma\",\"text\":\"Maddî kirlerin yanı sıra kötü huylardan arınmak da dinimizin temel gayesidir. Kalp temizliği insanı olgunlaştırır ve güzel ahlak sahibi yapar.\",\"highlightWords\":[\"kötü huylardan arınmak\",\"Kalp temizliği\"]}]}],\"comparisonTable\":{\"title\":\"Temizlik Türlerinin Karşılaştırılması\",\"headers\":[\"Ölçüt\",\"Maddî Temizlik\",\"Manevî Temizlik\"],\"rows\":[[\"Uygulama Alanı\",\"Beden, elbise, ev ve çevre gibi somut alanlar.\",\"Kalp, niyet, düşünce ve ahlak gibi soyut alanlar.\"],[\"Arınma Aracı\",\"Su, sabun ve temizleyici maddeler kullanılarak yapılır.\",\"Tövbe, ibadet, güzel ahlak ve iyi niyetle gerçekleşir.\"],[\"Temel Amacı\",\"Sağlığı korumak ve ibadetlere hazırlık yapmaktır.\",\"Ruhu arındırmak ve Allah'ın sevgisini kazanmaktır.\"]]},\"criticalPoints\":[{\"title\":\"Maddî ve Manevî Temizlik Ayrımı\",\"description\":\"Temizlik sadece abdest almak veya elbiseyi yıkamak değildir; aynı zamanda kalbi kötü düşüncelerden arındırmayı da kapsar.\"},{\"title\":\"İman ile Temizlik İlişkisi\",\"description\":\"Hadis-i şerifte geçen ifade, temizliğin imanın değerini ve derecesini artıran çok önemli bir unsur olduğunu vurgular.\"},{\"title\":\"Taharet ve Nezafet Kavramları\",\"description\":\"Taharet ve nezafet kelimeleri temizlik ile eş anlamlı olup dinî metinlerde arınma anlamında sıklıkla kullanılır.\"},{\"title\":\"Peygamberimizin Örnekliği\",\"description\":\"Hz. Muhammed sadece tebliğ etmekle kalmamış, temiz yaşamıyla da Müslümanlara bizzat rehberlik etmiştir.\"}],\"notebookNotes\":[{\"groupTitle\":\"Temel Kavramlar\",\"points\":[\"Temizlik; bedenin, elbisenin, çevrenin kirlerden arındırılması ve kalbin kötü düşüncelerden uzak tutulmasıdır.\",\"Taharet ve nezafet kelimeleri temizlik ile aynı anlama gelir.\",\"Müslümanlar Allah'ın sevgisini kazanmak için temiz olmak zorundadır.\"]},{\"groupTitle\":\"Ayet ve Hadisler\",\"points\":[\"Yüce Allah Tevbe suresi 108. ayette Allah tertemiz olanları sever buyurmuştur.\",\"Müddessir suresi 4 ve 5. ayetlerde elbiseyi temiz tutma ve günahlardan uzak durma emredilmiştir.\",\"Hz. Peygamber Temizlik imanın yarısıdır hadisiyle temizliğin önemini belirtmiştir.\"]},{\"groupTitle\":\"Hayatımızdaki Yeri\",\"points\":[\"Temizlik bazı ibadetlerin geçerli olması için kesin bir şarttır.\",\"Peygamber Efendimiz hayatı boyunca temizlik konusunda ümmetine örnek olmuştur.\",\"Maddî ve manevî temizlik bir bütün olarak Müslüman karakterini oluşturur.\"]}],\"footerQuote\":\"Temiz bir beden, arınmış bir kalp ve güzel bir ahlak müminin en güzel süsüdür.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T19:17:05.614Z"
+}
