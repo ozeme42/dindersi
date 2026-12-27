@@ -20,6 +20,13 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 1. Ünite: Gençlik Yıllarında Peygamberimiz",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-siyer-unite-1.pdf",
+    "provider": "direct",
+    "isPublished": true
+  },
+  {
     "type": "topicOutline",
     "title": "1. Ünite: Gençlik Yıllarında Peygamberimiz - Konu Başlıkları",
     "description": "Bu ünitede yer alan konuların bütüncül akışı:",

@@ -1,5 +1,12 @@
 [
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 3. Ünite: Rehberim Peygamberim",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-siyer-unite-3.pdf",
+    "provider": "direct",
+    "isPublished": true
+  },
+  {
     "type": "htmlSlide",
     "title": "İnteraktif Sunum",
     "content": {
