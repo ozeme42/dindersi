@@ -1,151 +1,401 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>7. Sınıf Din Kültürü - Nâs Suresi İnteraktif Ders Özeti</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- FontAwesome Icons CDN -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-    <!-- Google Fonts Arabic & Inter -->
-    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        .font-arabic { font-family: 'Amiri', serif; }
-        body { font-family: 'Inter', sans-serif; }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4. Bir Sure Öğreniyorum: Nâs Suresi — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
 </head>
-<body class="bg-gradient-to-br from-emerald-50 via-teal-50 to-cyan-100 min-t-screen text-slate-800 p-4 md:p-8">
-
-    <div class="max-w-5xl mx-auto space-y-8">
-
-        <!-- BAŞLIK KARTI -->
-        <header class="bg-white/80 backdrop-blur-md border border-emerald-100 shadow-xl rounded-3xl p-6 md:p-8 text-center relative overflow-hidden">
-            <div class="absolute -right-10 -top-10 w-40 h-40 bg-emerald-200 rounded-full blur-3xl opacity-50"></div>
-            <div class="absolute -left-10 -bottom-10 w-40 h-40 bg-teal-200 rounded-full blur-3xl opacity-50"></div>
-            
-            <div class="inline-flex items-center gap-2 bg-emerald-100 text-emerald-800 px-4 py-1.5 rounded-full text-sm font-semibold mb-4">
-                <i class="fa-solid fa-book-open"></i> 7. Sınıf | 1. Ünite: Melek ve Ahiret İnancı
-            </div>
-            <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight">
-                4. Bir Sure Öğreniyorum: <span class="text-emerald-700">Nâs Suresi</span>
-            </h1>
-            <p class="text-slate-600 mt-2 max-w-2xl mx-auto">
-                Kur'an-ı Kerim'in son suresi olan Nâs suresinin anlamı, fazileti ve hayatımızdaki yeri.
-            </p>
-        </header>
-
-        <!-- KİLİT KAVRAMLAR (GRID) -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-            
-            <!-- Kavram 1 -->
-            <div class="bg-white rounded-2xl p-6 shadow-md border-l-4 border-emerald-500 hover:shadow-lg transition-shadow">
-                <div class="flex items-center gap-3 mb-2">
-                    <div class="w-10 h-10 rounded-xl bg-emerald-100 flex items-center justify-center text-emerald-600 font-bold">
-                        <i class="fa-solid fa-book"></i>
-                    </div>
-                    <h3 class="text-lg font-bold text-slate-800">Nâs Suresi Adını Nereden Alır?</h3>
-                </div>
-                <p class="text-slate-600 text-sm leading-relaxed">
-                    Sure, adını ayetlerinde geçen ve <strong>"insanlar"</strong> anlamına gelen <strong>"nâs"</strong> kelimesinden alır. Namazlarda okunan kısa surelerden biridir.
-                </p>
-            </div>
-
-            <!-- Kavram 2 -->
-            <div class="bg-white rounded-2xl p-6 shadow-md border-l-4 border-teal-500 hover:shadow-lg transition-shadow">
-                <div class="flex items-center gap-3 mb-2">
-                    <div class="w-10 h-10 rounded-xl bg-teal-100 flex items-center justify-center text-teal-600 font-bold">
-                        <i class="fa-solid fa-shield-halved"></i>
-                    </div>
-                    <h3 class="text-lg font-bold text-slate-800">Muavvizeteyn Sureleri</h3>
-                </div>
-                <p class="text-slate-600 text-sm leading-relaxed">
-                    Nâs suresi, <strong>Felak suresiyle</strong> birlikte her türlü kötülüğün şerrinden Allah’a (cc) sığınmak için okunan ortak ad olan <strong>"Muavvizeteyn"</strong> olarak adlandırılır.
-                </p>
-            </div>
-
-        </div>
-
-        <!-- ANA FİKİR VE KAZANIM MADDELERİ -->
-        <section class="bg-white rounded-3xl p-6 md:p-8 shadow-md border border-slate-100">
-            <h2 class="text-2xl font-bold text-slate-800 mb-6 flex items-center gap-3">
-                <i class="fa-solid fa-lightbulb text-amber-500"></i> Nâs Suresinin Temel Mesajı ve Kazandırdıkları
-            </h2>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                <div class="bg-emerald-50/60 p-5 rounded-2xl border border-emerald-100">
-                    <div class="text-emerald-600 text-xl mb-2"><i class="fa-solid fa-hands-praying"></i></div>
-                    <h4 class="font-bold text-slate-800 mb-1">Allah'a Sığınma</h4>
-                    <p class="text-xs text-slate-600 leading-relaxed">İnsanları doğrudan, güzelden ve iyiden saptırmak isteyen şeytanın şerrinden yalnızca Allah’a (cc) sığınılması tavsiye edilir.</p>
-                </div>
-                <div class="bg-teal-50/60 p-5 rounded-2xl border border-teal-100">
-                    <div class="text-teal-600 text-xl mb-2"><i class="fa-solid fa-triangle-exclamation"></i></div>
-                    <h4 class="font-bold text-slate-800 mb-1">Vesveseye Karşı Önlem</h4>
-                    <p class="text-xs text-slate-600 leading-relaxed">Vesvesenin insanın anlayışını ve davranışlarını etkileyen bir alışkanlık hâline gelmesinden önce Müslümanların önlem alması önerilir.</p>
-                </div>
-                <div class="bg-cyan-50/60 p-5 rounded-2xl border border-cyan-100">
-                    <div class="text-cyan-600 text-xl mb-2"><i class="fa-solid fa-moon"></i></div>
-                    <h4 class="font-bold text-slate-800 mb-1">Sünnete Uygunluk</h4>
-                    <p class="text-xs text-slate-600 leading-relaxed">Hz. Muhammed (sav) her gün yatmadan önce Felak ve Nâs surelerini okuyarak Allah’a sığınmış ve her namazdan sonra okunmasını tavsiye etmiştir.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- AYET VE MEAL BÖLÜMÜ -->
-        <section class="bg-gradient-to-r from-emerald-900 to-teal-900 text-white rounded-3xl p-6 md:p-8 shadow-xl">
-            <div class="flex items-center justify-between mb-6 border-b border-emerald-800 pb-4">
-                <h2 class="text-xl md:text-2xl font-bold flex items-center gap-3">
-                    <i class="fa-solid fa-quran text-amber-400"></i> Nâs Suresi Okunuşu ve Anlamı
-                </h2>
-                <span class="bg-emerald-800 text-amber-300 text-xs px-3 py-1 rounded-full font-medium">Kur'an-ı Kerim</span>
-            </div>
-
-            <!-- Arapça Metin -->
-            <div class="bg-emerald-950/50 p-6 rounded-2xl mb-6 text-center border border-emerald-800/50">
-                <p class="font-arabic text-2xl md:text-3xl leading-loose text-amber-100" dir="rtl">
-                    بِسْمِ اللَّهِ الرَّحْمٰنِ الرَّحِيمِ<br>
-                    قُلْ أَعُوذُ بِرَبِّ النَّاسِ ﴿١﴾ مَلِكِ النَّاسِ ﴿٢﴾ إِلٰهِ النَّاسِ ﴿٣﴾ مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ﴿٤﴾ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ﴿٥﴾ مِنَ الْجِنَّةِ وَالنَّاسِ ﴿٦﴾
-                </p>
-            </div>
-
-            <!-- Türkçe Meali -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm bg-emerald-950/30 p-6 rounded-2xl border border-emerald-800/50">
-                <div>
-                    <span class="text-amber-400 font-bold block mb-1">Rahman ve Rahîm olan Allah’ın adıyla</span>
-                    <p class="text-emerald-100 leading-relaxed">
-                        1-6. De ki: “Cinlerden ve insanlardan; insanların kalplerine vesvese veren sinsi vesvesecinin kötülüğünden, insanların Rabbine, insanların Melik’ine, insanların İlah’ına sığınırım.”
-                    </p>
-                </div>
-                <div class="border-t md:border-t-0 md:border-l border-emerald-800 pt-4 md:pt-0 md:pl-4">
-                    <span class="text-amber-400 font-bold block mb-1">Suredeki Temel Kavramlar:</span>
-                    <ul class="space-y-1 text-emerald-100 text-xs">
-                        <li><strong>Rab:</strong> Eğitip geliştiren, koruyan, sahibi.</li>
-                        <li><strong>Melik:</strong> Mülkün sahibi, mutlak hükümdarı.</li>
-                        <li><strong>İlah:</strong> Kendisine ibadet edilen tek gerçek mabut.</li>
-                        <li><strong>Vesvese:</strong> İnsanın içine atılan kötü düşünce, şüphe.</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <!-- PÜF NOKTA / SINIF İPUCU -->
-        <div class="bg-amber-50 border-2 border-amber-300/60 rounded-3xl p-6 shadow-sm flex flex-col md:flex-row items-center gap-5">
-            <div class="w-14 h-14 rounded-2xl bg-amber-400 text-white flex items-center justify-center text-2xl shrink-0 shadow-md">
-                <i class="fa-solid fa-star"></i>
-            </div>
-            <div>
-                <h3 class="text-lg font-bold text-amber-900 mb-1">💡 Unutmayalım! Peygamberimizin Tavsiyesi</h3>
-                <p class="text-amber-800/90 text-sm leading-relaxed">
-                    Hz. Muhammed (sav) Felak ve Nâs sureleri hakkında: <em>“İnsanlar bu iki duadan daha faziletli başka bir dua ile Allah’a sığınmış olmazlar.”</em> buyurmuş ve her namazdan sonra okunmasını tavsiye etmiştir.
-                </p>
-            </div>
-        </div>
-
-        <!-- FOOTER / BİLGİLENDİRME -->
-        <footer class="text-center text-xs text-slate-500 py-4">
-            <p>MEB Din Kültürü ve Ahlak Bilgisi 7. Sınıf Ders Kitabı Kaynak Metnine Sadık Kalınarak Hazırlanmıştır.</p>
-        </footer>
-
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
     </div>
-
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Din Kültürü ve Ahlak Bilgisi</div>
+      <div class="title-area">
+        <div class="title-banner">4. Bir Sure Öğreniyorum: Nâs Suresi</div>
+        <div class="subtitle-banner">✨ Nâs Suresinin Okunuşu, Anlamı, Muavvizeteyn Kavramı ve İlahi Mesajları</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Hadis-i Şerif:</strong> “İnsanlar bu iki duadan (Felak ve Nâs) daha faziletli başka bir dua ile Allah&#39;a sığınmış olmazlar.” <em>(Hz. Muhammed (sav) (Tirmizî, Sevâbü&#39;l-Kur&#39;ân, 12))</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">12 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Nâs</span>
+                <div>Nâs suresine adını veren ve Kur&#39;an-ı Kerim&#39;de <mark>insanlar</mark> anlamına gelen temel dini terimdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Muavvizeteyn</span>
+                <div>Kur&#39;an-ı Kerim&#39;de yer alan Felak ve Nâs surelerine verilen, Allah&#39;a <mark>sığınma sureleri</mark> anlamına gelen ortak isimdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Sığınma</span>
+                <div>İnsanın her türlü kötülükten ve şerden Yüce Allah&#39;ın <mark>koruyuculuğuna yönelme</mark> ve O&#39;ndan yardım isteme durumudur.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Vesvese</span>
+                <div>İnsanın zihnine ve kalbine gizlice gelerek onu saptırmaya çalışan <mark>sinsi şüphe</mark>, kışkırtma ve kötü düşüncelerdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Hannâs</span>
+                <div>İnsanı iyilikten ve doğrudan vazgeçirmek için kalplere <mark>sinsi düşünceler</mark> fısıldayan gizli kışkırtıcı varlıktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Rab</span>
+                <div>Bütün varlıkları <mark>yaratan</mark>, eğiten, besleyen ve onları sürekli gözetip koruyan Yüce Allah&#39;tır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Melik</span>
+                <div>Bütün kâinatın, canlıların ve insanların tek sahibi, hâkimi ve <mark>mutlak yöneticisi</mark> olan Allah&#39;ın güzel ismidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">İlah</span>
+                <div>Kendisinden başka ibadet edilecek hiçbir varlık bulunmayan, yalnız kendisine <mark>kulluk edilmeye layık</mark> Yüce Tanrı&#39;dır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Şer</span>
+                <div>İnsana zarar veren, onu doğru yoldan ve iyilikten uzaklaştıran her türlü <mark>kötü tutum</mark> ve davranıştır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Sudûr</span>
+                <div>Ayetlerde insanın <mark>iç dünyasını</mark>, kalbini ve göğsünü ifade etmek amacıyla kullanılan Kur&#39;an-ı Kerim kavramıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Dua</span>
+                <div>Kulun Yüce Allah ile bağ kurarak O&#39;na halini arz etmesi ve yalnız O&#39;ndan <mark>koruma dilemesidir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Cinne</span>
+                <div>Gözle görülmeyen ve tıpkı insanlar gibi Allah&#39;a kulluk etmekle yükümlü tutulan <mark>ruhani varlık</mark> sınıfıdır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Nâs Suresinin Temel Özellikleri ve Sünnetteki Yeri</div>
+        <p class="sec-sub">Surenin tanımı, Muavvizeteyn kavramı ve Hz. Peygamber&#39;in tavsiyeleri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Adını İnsanlardan Alan Sure:</strong> Nâs suresi adını içinde geçen ve <mark>insanlar</mark> anlamına gelen kelimeden almıştır. Kur&#39;an-ı Kerim&#39;in son suresi olan bu mübarek metin, günlük yaşamda namazlarda okunan <mark>kısa sureler</mark> arasında yer alır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Muavvizeteyn Kavramı:</strong> Nâs suresi, bir önceki sure olan Felak suresi ile birleşerek <mark>Muavvizeteyn</mark> ismini alır. Müslümanlar her türlü kötülükten Allah&#39;a <mark>sığınmak</mark> amacıyla bu iki koruyucu sureyi birlikte okurlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Peygamberimizin Gece Uygulaması:</strong> <mark>Hz. Muhammed</mark> her gün gece yatmadan önce Felak ve Nâs surelerini okuyarak Allah&#39;a sığınmıştır. Ayrıca Peygamberimiz, her farz namazın ardından bu surelerin okunmasını ümmetine <mark>tavsiye etmiştir</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>En Faziletli Sığınma Duası:</strong> Peygamber Efendimiz bir hadisinde insanların bu iki sureden daha <mark>faziletli bir dua</mark> ile Allah&#39;a sığınamayacağını ifade etmiştir. Bu açıklama, Nâs suresinin <mark>manevi koruyuculuğunun</mark> büyüklüğünü gösterir.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Nâs Suresinin Ayet Ayet Anlamı ve İçeriği</div>
+        <p class="sec-sub">Allah&#39;ın yüce sıfatları ve vesvesenin şerrinden korunma yolları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>İlahi Sıfatlara Sığınma:</strong> Surenin ilk üç ayetinde insanların <mark>Rabbine</mark>, insanların <mark>Melik&#39;ine</mark> ve insanların <mark>İlah&#39;ına</mark> sığınılması emredilir. Bu ifadeler Yüce Allah&#39;ın mutlak otorite ve yaratıcı gücünü ilan eder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Vesvesenin Şerrinden Korunma:</strong> Surenin dördüncü ve beşinci ayetlerinde kalplere <mark>vesvese veren</mark> sinsi kışkırtıcıların <mark>kötülüğünden</mark> Allah&#39;a sığınılır. İnsanın zihnine kötü düşünceler sokmaya çalışan gizli tehlikelere dikkat çekilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Sinsi Kötülüğün Kaynakları:</strong> Surenin son ayeti olan altıncı ayette vesvese veren varlıkların hem <mark>cinlerden</mark> hem de <mark>insanlardan</mark> olabileceği açıkça belirtilir. Böylece müminler görünür ve görünmeyen her türlü şerre karşı uyarılır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Kötülüğe Karşı Önlem Alma:</strong> Vesvesenin insanın duygu ve davranışlarını olumsuz etkileyen bir alışkanlığa dönüşmesinden önce <mark>tedbir alınması</mark> gerekir. Nâs suresi Müslümanlara manevi bir <mark>sığınma kapısı</mark> sunar.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Nâs Suresinin Günlük Hayata Yansımaları</div>
+        <p class="sec-sub">Doğru okunuş, kişisel gelişim ve öz değerlendirme süreçleri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>İbadet Hayatında Nâs Suresi:</strong> Nâs suresi <mark>beş vakit namazın</mark> ayakta durulan kıyam bölümünde okunduğu gibi günlük <mark>korunma duası</mark> olarak da tercih edilir. Çocuklar bu sureyi ezberleyerek ibadet yaşamlarını güçlendirirler.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Doğru Telaffuz ve Dinleme:</strong> Surenin <mark>doğru bir şekilde</mark> okunması için dijital içerikler ve ses kayıtları dikkatle dinlenmelidir. Öğretmen rehberliğinde yapılan <mark>grup tekrarları</mark> telaffuz hatalarını düzeltmeye yardımcı olur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Manevi Huzur ve Güven:</strong> Öğrenciler Nâs suresinin anlamını öğrendiklerinde zorluk ve korku anlarında <mark>Allah&#39;a sığınacaklarını</mark> kavrarlar. Yüce Allah&#39;a yönelmek insana zihinsel rahatlama ve <mark>içsel bir huzur</mark> kazandırır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Öz Değerlendirme Süreci:</strong> Öğrenme sürecinde <mark>Öz Değerlendirme</mark> formları kullanılarak öğrencilerin kendi <mark>öğrenmelerini değerlendirmesi</mark> sağlanır. Ayet sıralama ve anlam özetleme etkinlikleri bilgiyi kalıcı hale getirir.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Ünite Kavram Sözlüğü Hazırlama Görevi</div>
+        <p class="sec-sub">Performans görevi aşamaları ve bilimsel çalışma yöntemleri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Kavramların Belirlenmesi:</strong> <mark>Melek ve Ahiret İnancı</mark> ünitesinde geçen <mark>temel dini terimler</mark> çalışma sürecinin başında eksiksiz olarak tespit edilmelidir. Bu aşama ünitenin kavramsal çerçevesini oturtmaya yardımcı olur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Güvenilir Kaynak İncelemesi:</strong> Belirlenen kavramların tanımları MEB ders kitabı veya Diyanet İşleri Başkanlığı&#39;nın <mark>Dinî Terimler Sözlüğü</mark> gibi <mark>güvenilir kaynaklardan</mark> araştırılmalıdır. Araştırma sonunda kullanılan kaynaklar sözlüğe yazılmalıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Alfabetik Düzen Oluşturma:</strong> Hazırlanacak sözlükteki terimler kullanım kolaylığı sağlamak adına <mark>alfabetik düzene</mark> göre dizilmelidir. Bu süreç öğrencilerin <mark>bilimsel çalışma</mark> disiplini kazanmalarına katkı sağlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Değerlendirme Ölçütleri:</strong> Hazırlanan sözlükler iki haftalık sürecin sonunda sınıfta sunulur ve <mark>dereceli puanlama anahtarı</mark> ile puanlanır. Öğrenciler çalışma sonrasında <mark>öz değerlendirme</mark> formunu doldurarak emeklerini değerlendirirler.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Nâs Suresindeki İlahi İsim ve Sıfatların Karşılaştırılması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>İlahi Sıfat</th><th>Kelime Anlamı ve Kapsamı</th><th>İnsanın İmanına ve Yaşamına Yansıması</th></tr></thead>
+              <tbody><tr><td>Rab</td><td>İnsanları yaratan, eğiten, büyüten ve aşama aşama olgunlaştıran Yüce Allah&#39;tır.</td><td>İnsanın Allah&#39;ın şefkatine, koruyuculuğuna ve terbiyesine sığınmasını sağlar.</td></tr><tr><td>Melik</td><td>Bütün evrenin, insanların ve mülkün tek hâkimi ve mutlak yöneticisidir.</td><td>İnsanın yalnızca Allah&#39;ın kurallarına uymasını ve O&#39;nun otoritesini tanımasını öğretir.</td></tr><tr><td>İlah</td><td>Kendisinden başka ibadet edilecek hiçbir varlık bulunmayan tek ilah&#39;tır.</td><td>İnsanın ibadet ve sevgisini sadece Allah&#39;a yöneltmesini ve yalnız O&#39;na kulluk etmesini sağlar.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Rab, Melik ve İlah Ayrımı:</strong> Nâs suresinde Allah&#39;ın üç farklı sıfatı sırasıyla anılır. Rab terbiye eden, Melik mülkün tek sahibi ve yöneticisi olan, İlah ise yalnız kendisine ibadet edilen demektir.</div><div class="trap-card"><strong>Muavvizeteyn Surelerinin Ortak Amacı:</strong> Felak ve Nâs sureleri birlikte Muavvizeteyn olarak adlandırılır. Her iki sure de insanı görünen ve görünmeyen her türlü şer ve kötülükten Allah&#39;a sındırmak amacını taşır.</div><div class="trap-card"><strong>Vesvesenin Çift Yönlü Kaynağı:</strong> Nâs suresinin son ayeti vesvesenin sadece şeytandan değil, insan ve cinlerden de gelebileceğini bildirir. Bu nedenle kötü niyetli insan ilişkilerine karşı uyanık olunmalıdır.</div><div class="trap-card"><strong>Aktif Önlem Alma İlkesi:</strong> Sadece dua etmek yeterli değildir; kötülük ve vesvese bir davranış alışkanlığına dönüşmeden önce zihinsel ve ahlaki önlemler almak temel bir sorumluluktur.</div><div class="trap-card"><strong>Muavvizeteyn Okuma Sünneti:</strong> Hz. Muhammed&#39;in (sav) bu iki sureyi gece yatmadan önce ve farz namazların ardından okuma alışkanlığı bir sünnettir; sadece tehlike anlarında değil sürekli okunmalıdır.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Her türlü sinsi kötülükten ve vesveseden korunmanın en güvenli yolu, alemlerin Rabbine, Melik&#39;ine ve İlah&#39;ına sığınmaktır.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"7. Sınıf","courseTitle":"Din Kültürü ve Ahlak Bilgisi","unitTitle":"1.ÜNİTE – Melek ve Ahiret İnancı","title":"4. Bir Sure Öğreniyorum: Nâs Suresi","subtitle":"Nâs Suresinin Okunuşu, Anlamı, Muavvizeteyn Kavramı ve İlahi Mesajları","mottoOrQuote":{"label":"Hadis-i Şerif","text":"İnsanlar bu iki duadan (Felak ve Nâs) daha faziletli başka bir dua ile Allah'a sığınmış olmazlar.","source":"Hz. Muhammed (sav) (Tirmizî, Sevâbü'l-Kur'ân, 12)"}},"concepts":[{"term":"Nâs","definition":"Nâs suresine adını veren ve Kur'an-ı Kerim'de insanlar anlamına gelen temel dini terimdir.","highlightKeyword":"insanlar","color":"amber"},{"term":"Muavvizeteyn","definition":"Kur'an-ı Kerim'de yer alan Felak ve Nâs surelerine verilen, Allah'a sığınma sureleri anlamına gelen ortak isimdir.","highlightKeyword":"sığınma sureleri","color":"emerald"},{"term":"Sığınma","definition":"İnsanın her türlü kötülükten ve şerden Yüce Allah'ın koruyuculuğuna yönelme ve O'ndan yardım isteme durumudur.","highlightKeyword":"koruyuculuğuna yönelme","color":"sky"},{"term":"Vesvese","definition":"İnsanın zihnine ve kalbine gizlice gelerek onu saptırmaya çalışan sinsi şüphe, kışkırtma ve kötü düşüncelerdir.","highlightKeyword":"sinsi şüphe","color":"rose"},{"term":"Hannâs","definition":"İnsanı iyilikten ve doğrudan vazgeçirmek için kalplere sinsi düşünceler fısıldayan gizli kışkırtıcı varlıktır.","highlightKeyword":"sinsi düşünceler","color":"violet"},{"term":"Rab","definition":"Bütün varlıkları yaratan, eğiten, besleyen ve onları sürekli gözetip koruyan Yüce Allah'tır.","highlightKeyword":"yaratan","color":"orange"},{"term":"Melik","definition":"Bütün kâinatın, canlıların ve insanların tek sahibi, hâkimi ve mutlak yöneticisi olan Allah'ın güzel ismidir.","highlightKeyword":"mutlak yöneticisi","color":"amber"},{"term":"İlah","definition":"Kendisinden başka ibadet edilecek hiçbir varlık bulunmayan, yalnız kendisine kulluk edilmeye layık Yüce Tanrı'dır.","highlightKeyword":"kulluk edilmeye layık","color":"emerald"},{"term":"Şer","definition":"İnsana zarar veren, onu doğru yoldan ve iyilikten uzaklaştıran her türlü kötü tutum ve davranıştır.","highlightKeyword":"kötü tutum","color":"sky"},{"term":"Sudûr","definition":"Ayetlerde insanın iç dünyasını, kalbini ve göğsünü ifade etmek amacıyla kullanılan Kur'an-ı Kerim kavramıdır.","highlightKeyword":"iç dünyasını","color":"rose"},{"term":"Dua","definition":"Kulun Yüce Allah ile bağ kurarak O'na halini arz etmesi ve yalnız O'ndan koruma dilemesidir.","highlightKeyword":"koruma dilemesidir","color":"violet"},{"term":"Cinne","definition":"Gözle görülmeyen ve tıpkı insanlar gibi Allah'a kulluk etmekle yükümlü tutulan ruhani varlık sınıfıdır.","highlightKeyword":"ruhani varlık","color":"orange"}],"sections":[{"title":"1. Nâs Suresinin Temel Özellikleri ve Sünnetteki Yeri","subtitle":"Surenin tanımı, Muavvizeteyn kavramı ve Hz. Peygamber'in tavsiyeleri.","themeColor":"sky","items":[{"label":"Adını İnsanlardan Alan Sure","text":"Nâs suresi adını içinde geçen ve insanlar anlamına gelen kelimeden almıştır. Kur'an-ı Kerim'in son suresi olan bu mübarek metin, günlük yaşamda namazlarda okunan kısa sureler arasında yer alır.","highlightWords":["insanlar","kısa sureler"]},{"label":"Muavvizeteyn Kavramı","text":"Nâs suresi, bir önceki sure olan Felak suresi ile birleşerek Muavvizeteyn ismini alır. Müslümanlar her türlü kötülükten Allah'a sığınmak amacıyla bu iki koruyucu sureyi birlikte okurlar.","highlightWords":["Muavvizeteyn","sığınmak"]},{"label":"Peygamberimizin Gece Uygulaması","text":"Hz. Muhammed her gün gece yatmadan önce Felak ve Nâs surelerini okuyarak Allah'a sığınmıştır. Ayrıca Peygamberimiz, her farz namazın ardından bu surelerin okunmasını ümmetine tavsiye etmiştir.","highlightWords":["Hz. Muhammed","tavsiye etmiştir"]},{"label":"En Faziletli Sığınma Duası","text":"Peygamber Efendimiz bir hadisinde insanların bu iki sureden daha faziletli bir dua ile Allah'a sığınamayacağını ifade etmiştir. Bu açıklama, Nâs suresinin manevi koruyuculuğunun büyüklüğünü gösterir.","highlightWords":["faziletli bir dua","manevi koruyuculuğunun"]}]},{"title":"2. Nâs Suresinin Ayet Ayet Anlamı ve İçeriği","subtitle":"Allah'ın yüce sıfatları ve vesvesenin şerrinden korunma yolları.","themeColor":"rose","items":[{"label":"İlahi Sıfatlara Sığınma","text":"Surenin ilk üç ayetinde insanların Rabbine, insanların Melik'ine ve insanların İlah'ına sığınılması emredilir. Bu ifadeler Yüce Allah'ın mutlak otorite ve yaratıcı gücünü ilan eder.","highlightWords":["Rabbine","Melik'ine","İlah'ına"]},{"label":"Vesvesenin Şerrinden Korunma","text":"Surenin dördüncü ve beşinci ayetlerinde kalplere vesvese veren sinsi kışkırtıcıların kötülüğünden Allah'a sığınılır. İnsanın zihnine kötü düşünceler sokmaya çalışan gizli tehlikelere dikkat çekilir.","highlightWords":["vesvese veren","kötülüğünden"]},{"label":"Sinsi Kötülüğün Kaynakları","text":"Surenin son ayeti olan altıncı ayette vesvese veren varlıkların hem cinlerden hem de insanlardan olabileceği açıkça belirtilir. Böylece müminler görünür ve görünmeyen her türlü şerre karşı uyarılır.","highlightWords":["cinlerden","insanlardan"]},{"label":"Kötülüğe Karşı Önlem Alma","text":"Vesvesenin insanın duygu ve davranışlarını olumsuz etkileyen bir alışkanlığa dönüşmesinden önce tedbir alınması gerekir. Nâs suresi Müslümanlara manevi bir sığınma kapısı sunar.","highlightWords":["tedbir alınması","sığınma kapısı"]}]},{"title":"3. Nâs Suresinin Günlük Hayata Yansımaları","subtitle":"Doğru okunuş, kişisel gelişim ve öz değerlendirme süreçleri.","themeColor":"violet","items":[{"label":"İbadet Hayatında Nâs Suresi","text":"Nâs suresi beş vakit namazın ayakta durulan kıyam bölümünde okunduğu gibi günlük korunma duası olarak da tercih edilir. Çocuklar bu sureyi ezberleyerek ibadet yaşamlarını güçlendirirler.","highlightWords":["beş vakit namazın","korunma duası"]},{"label":"Doğru Telaffuz ve Dinleme","text":"Surenin doğru bir şekilde okunması için dijital içerikler ve ses kayıtları dikkatle dinlenmelidir. Öğretmen rehberliğinde yapılan grup tekrarları telaffuz hatalarını düzeltmeye yardımcı olur.","highlightWords":["doğru bir şekilde","grup tekrarları"]},{"label":"Manevi Huzur ve Güven","text":"Öğrenciler Nâs suresinin anlamını öğrendiklerinde zorluk ve korku anlarında Allah'a sığınacaklarını kavrarlar. Yüce Allah'a yönelmek insana zihinsel rahatlama ve içsel bir huzur kazandırır.","highlightWords":["Allah'a sığınacaklarını","içsel bir huzur"]},{"label":"Öz Değerlendirme Süreci","text":"Öğrenme sürecinde Öz Değerlendirme formları kullanılarak öğrencilerin kendi öğrenmelerini değerlendirmesi sağlanır. Ayet sıralama ve anlam özetleme etkinlikleri bilgiyi kalıcı hale getirir.","highlightWords":["Öz Değerlendirme","öğrenmelerini değerlendirmesi"]}]},{"title":"4. Ünite Kavram Sözlüğü Hazırlama Görevi","subtitle":"Performans görevi aşamaları ve bilimsel çalışma yöntemleri.","themeColor":"amber","items":[{"label":"Kavramların Belirlenmesi","text":"Melek ve Ahiret İnancı ünitesinde geçen temel dini terimler çalışma sürecinin başında eksiksiz olarak tespit edilmelidir. Bu aşama ünitenin kavramsal çerçevesini oturtmaya yardımcı olur.","highlightWords":["Melek ve Ahiret İnancı","temel dini terimler"]},{"label":"Güvenilir Kaynak İncelemesi","text":"Belirlenen kavramların tanımları MEB ders kitabı veya Diyanet İşleri Başkanlığı'nın Dinî Terimler Sözlüğü gibi güvenilir kaynaklardan araştırılmalıdır. Araştırma sonunda kullanılan kaynaklar sözlüğe yazılmalıdır.","highlightWords":["Dinî Terimler Sözlüğü","güvenilir kaynaklardan"]},{"label":"Alfabetik Düzen Oluşturma","text":"Hazırlanacak sözlükteki terimler kullanım kolaylığı sağlamak adına alfabetik düzene göre dizilmelidir. Bu süreç öğrencilerin bilimsel çalışma disiplini kazanmalarına katkı sağlar.","highlightWords":["alfabetik düzene","bilimsel çalışma"]},{"label":"Değerlendirme Ölçütleri","text":"Hazırlanan sözlükler iki haftalık sürecin sonunda sınıfta sunulur ve dereceli puanlama anahtarı ile puanlanır. Öğrenciler çalışma sonrasında öz değerlendirme formunu doldurarak emeklerini değerlendirirler.","highlightWords":["dereceli puanlama anahtarı","öz değerlendirme"]}]}],"comparisonTable":{"title":"Nâs Suresindeki İlahi İsim ve Sıfatların Karşılaştırılması","headers":["İlahi Sıfat","Kelime Anlamı ve Kapsamı","İnsanın İmanına ve Yaşamına Yansıması"],"rows":[["Rab","İnsanları yaratan, eğiten, büyüten ve aşama aşama olgunlaştıran Yüce Allah'tır.","İnsanın Allah'ın şefkatine, koruyuculuğuna ve terbiyesine sığınmasını sağlar."],["Melik","Bütün evrenin, insanların ve mülkün tek hâkimi ve mutlak yöneticisidir.","İnsanın yalnızca Allah'ın kurallarına uymasını ve O'nun otoritesini tanımasını öğretir."],["İlah","Kendisinden başka ibadet edilecek hiçbir varlık bulunmayan tek ilah'tır.","İnsanın ibadet ve sevgisini sadece Allah'a yöneltmesini ve yalnız O'na kulluk etmesini sağlar."]]},"criticalPoints":[{"title":"Rab, Melik ve İlah Ayrımı","description":"Nâs suresinde Allah'ın üç farklı sıfatı sırasıyla anılır. Rab terbiye eden, Melik mülkün tek sahibi ve yöneticisi olan, İlah ise yalnız kendisine ibadet edilen demektir."},{"title":"Muavvizeteyn Surelerinin Ortak Amacı","description":"Felak ve Nâs sureleri birlikte Muavvizeteyn olarak adlandırılır. Her iki sure de insanı görünen ve görünmeyen her türlü şer ve kötülükten Allah'a sındırmak amacını taşır."},{"title":"Vesvesenin Çift Yönlü Kaynağı","description":"Nâs suresinin son ayeti vesvesenin sadece şeytandan değil, insan ve cinlerden de gelebileceğini bildirir. Bu nedenle kötü niyetli insan ilişkilerine karşı uyanık olunmalıdır."},{"title":"Aktif Önlem Alma İlkesi","description":"Sadece dua etmek yeterli değildir; kötülük ve vesvese bir davranış alışkanlığına dönüşmeden önce zihinsel ve ahlaki önlemler almak temel bir sorumluluktur."},{"title":"Muavvizeteyn Okuma Sünneti","description":"Hz. Muhammed'in (sav) bu iki sureyi gece yatmadan önce ve farz namazların ardından okuma alışkanlığı bir sünnettir; sadece tehlike anlarında değil sürekli okunmalıdır."}],"notebookNotes":[{"groupTitle":"Nâs Suresinin Genel Özellikleri","points":["Nâs suresi adını insan anlamına gelen kelimeden almıştır ve Kur'an-ı Kerim'in son suresidir.","Felak ve Nâs surelerine birlikte Allah'a sığınma sureleri anlamına gelen Muavvizeteyn denir.","Peygamberimiz Hz. Muhammed (sav) her gece yatmadan önce ve namazlardan sonra Nâs suresini okumuştur."]},{"groupTitle":"Nâs Suresindeki İlahi İsimler","points":["Surede Yüce Allah'ın Rab, Melik ve İlah sıfatları vurgulanarak O'nun mutlak gücüne sığınılır.","Rab sıfatı Allah'ın insanları yaratan ve terbiye eden koruyucu gücünü ifade eder.","Melik sıfatı Allah'ın evrenin ve insanların tek yöneticisi olduğunu açıklar."]},{"groupTitle":"Surenin Mesajı ve Korunma İlkeleri","points":["Nâs suresi insana vesvese veren sinsi kışkırtıcıların kötülüğünden Allah'a sığınmayı emreder.","Vesvesenin kaynağı hem görünen insan unsurları hem de görünmeyen cinler olabilir.","Olumsuz düşünceler alışkanlık hâline gelmeden önce manevi tedbirler alınmalıdır."]}],"footerQuote":"Her türlü sinsi kötülükten ve vesveseden korunmanın en güvenli yolu, alemlerin Rabbine, Melik'ine ve İlah'ına sığınmaktır."}</script>
 </body>
 </html>

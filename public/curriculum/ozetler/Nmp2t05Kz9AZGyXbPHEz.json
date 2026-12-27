@@ -1,0 +1,346 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "topic",
+    "header": {
+      "grade": "7. Sınıf",
+      "courseTitle": "Din Kültürü ve Ahlak Bilgisi",
+      "unitTitle": "3. ÜNİTE – İslam Düşüncesinde Yorumlar",
+      "title": "2. İslam Düşüncesinde Yorum Biçimleri",
+      "subtitle": "İslam düşüncesinde inanç, ibadet ve ahlak alanlarında ortaya çıkan itikadi, fıkhi ve tasavvufi yorum biçimleri.",
+      "mottoOrQuote": {
+        "label": "Hadis-i Şerif",
+        "text": "Müminlerin iman açısından en mükemmel olanı, ahlakı en iyi olanıdır.",
+        "source": "Buhari, Edeb, 39"
+      }
+    },
+    "concepts": [
+      {
+        "term": "Mezhep",
+        "definition": "Sözlükte gidilecek yol ve takip edilen yöntem anlamına gelir. Terim olarak ise âlimlerin dinin ayrıntılarına ilişkin konularda oluşturdukları görüşler toplamıdır.",
+        "highlightKeyword": "gidilecek yol",
+        "color": "amber"
+      },
+      {
+        "term": "İtikat",
+        "definition": "Gönülden bağlanma, kesin karar verme ve samimi olarak inanma demektir. İman kavramı ile eş anlamlı olarak kullanılmaktadır.",
+        "highlightKeyword": "samimi olarak inanma",
+        "color": "emerald"
+      },
+      {
+        "term": "Fıkıh",
+        "definition": "İnananların Allah'a, insanlara ve diğer varlıklara karşı hak ve sorumluluklarını ayrıntılı biçimde ele alan ilim dalıdır.",
+        "highlightKeyword": "hak ve sorumluluklarını",
+        "color": "sky"
+      },
+      {
+        "term": "Tasavvuf",
+        "definition": "İnsana kulluk bilinci kazandırmayı hedefleyen ve İslam'ın manevi yönünü öne çıkaran bir yorum biçimidir.",
+        "highlightKeyword": "manevi yönünü",
+        "color": "rose"
+      },
+      {
+        "term": "Eşarilik",
+        "definition": "Ebülhasan Eşari'nin inançla ilgili konulardaki görüşlerine dayanan ve günümüzde de varlığını sürdüren itikadi mezheptir.",
+        "highlightKeyword": "itikadi mezheptir",
+        "color": "violet"
+      },
+      {
+        "term": "Matüridilik",
+        "definition": "Ebu Mansur Matüridi'nin görüşleri çerçevesinde oluşan, inanç konularında akli delilleri ön plana çıkaran itikadi mezheptir.",
+        "highlightKeyword": "akli delilleri",
+        "color": "orange"
+      },
+      {
+        "term": "Hanefilik",
+        "definition": "Ebu Hanife'nin görüşlerine dayanan, aklı kullanarak pratik ve uygulanabilir çözümler üretmeye önem veren fıkhi mezheptir.",
+        "highlightKeyword": "fıkhi mezheptir",
+        "color": "amber"
+      },
+      {
+        "term": "Malikilik",
+        "definition": "Malik bin Enes'in görüşlerine dayanan ve fıkhi anlayışının oluşmasında Medine halkının uygulamalarının önemli yeri olan mezheptir.",
+        "highlightKeyword": "Medine halkının",
+        "color": "emerald"
+      },
+      {
+        "term": "Şafiilik",
+        "definition": "Muhammed bin İdris Şafii'nin görüşlerine dayanan, ilim merkezlerindeki eğitim süreciyle şekillenen fıkhi yorum biçimidir.",
+        "highlightKeyword": "fıkhi yorum biçimidir",
+        "color": "sky"
+      },
+      {
+        "term": "Hanbelilik",
+        "definition": "Ahmed bin Hanbel'in görüşlerini esas alan ve hayatının büyük bölümünde hadis ilmiyle meşgul olmasıyla şekillenen fıkhi mezheptir.",
+        "highlightKeyword": "hadis ilmiyle",
+        "color": "rose"
+      },
+      {
+        "term": "Yesevilik",
+        "definition": "Ahmed Yesevi'nin görüşlerine dayalı olan, hikmet adlı şiirlerle Anadolu'nun İslamlaşmasında önemli rol oynayan tasavvufi yorumdur.",
+        "highlightKeyword": "tasavvufi yorumdur",
+        "color": "violet"
+      },
+      {
+        "term": "Kadirilik",
+        "definition": "Abdülkadir Geylani'nin görüşlerine dayalı olarak ortaya çıkmış ve İslam dünyasının hemen her coğrafyasında kabul görmüş tasavvufi yoldur.",
+        "highlightKeyword": "Abdülkadir Geylani'nin",
+        "color": "orange"
+      },
+      {
+        "term": "Mevlevilik",
+        "definition": "Mevlana Celaleddin Rumi'nin görüşleri çerçevesinde oluşan, sema ve çile gibi kavramlarıyla bilinen tasavvufi yorum biçimidir.",
+        "highlightKeyword": "tasavvufi yorum biçimidir",
+        "color": "amber"
+      },
+      {
+        "term": "Nakşibendilik",
+        "definition": "Bahaeddin Nakşibend'in düşünceleri çerçevesinde oluşan ve Orta Asya başta olmak üzere İslam dünyasına yayılan tasavvufi akımdır.",
+        "highlightKeyword": "tasavvufi akımdır",
+        "color": "emerald"
+      },
+      {
+        "term": "Alevilik Bektaşilik",
+        "definition": "Hz. Ali ve Ehlibeyt sevgisini merkeze alan, Horasan'dan Anadolu'ya gelen Hacı Bektaş Veli'nin kültürüyle zenginleşen tasavvufi anlayıştır.",
+        "highlightKeyword": "tasavvufi anlayıştır",
+        "color": "sky"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. İslam Düşüncesinde Yorum Biçimlerinin Ortaya Çıkışı",
+        "subtitle": "İslam'ın temel konularındaki farklı yorumların mezhepleşme sürecine dönüşmesi.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "Yorumların Ortaya Çıkışı",
+            "text": "İslam'ın inanç, ibadet ve ahlakla ilgili konularında zamanla farklı yorumlar ortaya çıkmıştır. Bu yorumlar sistematik hale getirilerek mezhep olarak isimlendirilmiştir.",
+            "highlightWords": [
+              "farklı yorumlar",
+              "mezhep olarak isimlendirilmiştir"
+            ]
+          },
+          {
+            "label": "Mezhebin Anlamı",
+            "text": "Sözlükte mezhep gidilecek yol ve takip edilen yöntem anlamına gelir. Terim olarak ise âlimlerin dinin ayrıntılarına ilişkin kurallarla oluşturdukları görüşler toplamıdır.",
+            "highlightWords": [
+              "gidilecek yol",
+              "görüşler toplamıdır"
+            ]
+          },
+          {
+            "label": "Yorum Biçimlerinin Grupları",
+            "text": "İslam düşüncesindeki yorum biçimleri ele aldıkları konulara göre üç gruba ayrılmaktadır. İnançla ilgili itikadi, ibadetle ilgili fıkhi ve ahlakla ilgili tasavvufi yorumlardır.",
+            "highlightWords": [
+              "üç gruba ayrılmaktadır"
+            ]
+          },
+          {
+            "label": "Yorumların Amacı",
+            "text": "İtikadi yorumlar inanç esaslarını daha iyi anlamayı amaçlar. Fıkhi yorumlar ibadetlerin hükümlerini açıklar, tasavvufi yorumlar ise ahlakı geliştirerek İslam'ı güzel yaşamayı hedefler.",
+            "highlightWords": [
+              "inanç esaslarını",
+              "ibadetlerin hükümlerini"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. İtikadi Yorumlar ve Başlıca Mezhepler",
+        "subtitle": "İnanç esaslarını açıklayan ve akıl-nakil dengesini kuran itikadi yorum biçimleri.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "İtikat Kavramı",
+            "text": "İtikat sözlükte gönülden bağlanma ve samimi olarak inanma anlamına gelir. İslam itikadı temelde Allah'ın varlığı ve birliği yani tevhit inancına dayanır.",
+            "highlightWords": [
+              "gönülden bağlanma",
+              "tevhit inancına"
+            ]
+          },
+          {
+            "label": "İtikadın Konuları",
+            "text": "Allah'a, meleklere, kitaplara, peygamberlere, ahiret gününe, kader ve kazaya inanmak itikadın konuları arasındadır. Müslümanlar arasında temel konularda görüş farklılığı bulunmamaktadır.",
+            "highlightWords": [
+              "itikadın konuları",
+              "görüş farklılığı bulunmamaktadır"
+            ]
+          },
+          {
+            "label": "Eşarilik Mezhebi",
+            "text": "Ebülhasan Eşari'nin görüşleri çerçevesinde oluşan itikadi mezheptir. Eşarilik, iyilik ve kötülüğün ancak vahiy yoluyla bilinebileceğini savunmuştur.",
+            "highlightWords": [
+              "Ebülhasan Eşari'nin",
+              "vahiy yoluyla bilinebileceğini"
+            ]
+          },
+          {
+            "label": "Matüridilik Mezhebi",
+            "text": "Ebu Mansur Matüridi'nin görüşlerine dayanan itikadi mezheptir. Matüridilik inanç konularını ele alırken akli delilleri ön planda tutmaktadır.",
+            "highlightWords": [
+              "Ebu Mansur Matüridi'nin",
+              "akli delilleri ön planda tutmaktadır"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Fıkhi Yorumlar ve Başlıca Mezhepler",
+        "subtitle": "İbadetleri, helal ve haramları düzenleyen fıkhi yorum biçimleri.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Fıkıh İlminin Kapsamı",
+            "text": "Fıkıh, inananların hak ve sorumluluklarını ayrıntılı biçimde ele alan ilimdir. İslam âlimleri Kur'an ve sünnete dayanarak dinî hükümleri bu çerçevede açıklamıştır.",
+            "highlightWords": [
+              "hak ve sorumluluklarını",
+              "Kur'an ve sünnete"
+            ]
+          },
+          {
+            "label": "Hanefilik Mezhebi",
+            "text": "Ebu Hanife'nin görüşlerine dayanan ve İmam-ı Azam olarak tanınan âlimin adıyla anılan fıkhi mezheptir. Bu yorum biçiminde aklı kullanarak pratik çözümler üretmeye önem verilir.",
+            "highlightWords": [
+              "Ebu Hanife'nin",
+              "pratik çözümler üretmeye"
+            ]
+          },
+          {
+            "label": "Malikilik ve Şafiilik",
+            "text": "Malikilik, Malik bin Enes'in görüşlerine dayanır ve Medine halkının uygulamalarına önem verir. Şafiilik ise Muhammed bin İdris Şafii'nin görüşlerini esas alır.",
+            "highlightWords": [
+              "Malik bin Enes'in",
+              "Muhammed bin İdris Şafii'nin"
+            ]
+          },
+          {
+            "label": "Hanbelilik Mezhebi",
+            "text": "Ahmed bin Hanbel'in görüşlerini esas alan fıkhi mezheptir. Kurucusunun hayatının büyük bölümünde hadis ilmiyle meşgul olması bu mezhebin görüşlerini etkilemiştir.",
+            "highlightWords": [
+              "Ahmed bin Hanbel'in",
+              "hadis ilmiyle meşgul olması"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Tasavvufi Yorumlar ve Başlıca Anlayışlar",
+        "subtitle": "İslam'ın manevi yönünü ve güzel ahlakı önceleyen tasavvufi yorum biçimleri.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "Tasavvufun Anlamı",
+            "text": "Tasavvuf insana kulluk bilinci kazandırmayı hedefleyen ve İslam'ın manevi yönünü öne çıkaran bir yorum biçimidir. Merkezinde kötü davranışları terk etmek yer alır.",
+            "highlightWords": [
+              "kulluk bilinci",
+              "manevi yönünü öne çıkaran"
+            ]
+          },
+          {
+            "label": "Yesevilik ve Kadirilik",
+            "text": "Ahmed Yesevi'nin hikmet adlı şiirleriyle yayılan Yesevilik Anadolu'nun İslamlaşmasında rol oynamıştır. Kadirilik ise Abdülkadir Geylani'nin görüşlerine dayanan tasavvufi yoldur.",
+            "highlightWords": [
+              "Ahmed Yesevi'nin",
+              "Abdülkadir Geylani'nin"
+            ]
+          },
+          {
+            "label": "Mevlevilik ve Nakşibendilik",
+            "text": "Mevlevilik Mevlana Celaleddin Rumi'nin görüşleriyle oluşmuş sema gibi kavramları barındırır. Nakşibendilik ise Bahaeddin Nakşibend'in düşünce sistemine dayanmaktadır.",
+            "highlightWords": [
+              "Mevlana Celaleddin Rumi'nin",
+              "Bahaeddin Nakşibend'in"
+            ]
+          },
+          {
+            "label": "Alevilik Bektaşilik",
+            "text": "Hz. Ali sevgisini ve Ehlibeyt anlayışını merkeze alan Alevilik ile Hacı Bektaş Veli'nin görüşlerine dayanan Bektaşilik zamanla birleşerek ortak bir tasavvufi anlayış olmuştur.",
+            "highlightWords": [
+              "Hz. Ali sevgisini",
+              "Hacı Bektaş Veli'nin"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "İslam Düşüncesindeki Yorum Biçimlerinin Karşılaştırılması",
+      "headers": [
+        "Karşılaştırma Ölçütü",
+        "İtikadi Yorumlar",
+        "Fıkhi Yorumlar",
+        "Tasavvufi Yorumlar"
+      ],
+      "rows": [
+        [
+          "Ele Aldığı Konu",
+          "İnanç ve iman esasları",
+          "İbadetler, helal ve haramlar",
+          "Ahlak ve maneviyat konularını ele alır."
+        ],
+        [
+          "Temel Amacı",
+          "İnanç konularını akli ve nakli delillerle açıklamak ve savunmaktır.",
+          "Günlük ibadetleri, helal ve haramları düzenleyerek pratik hayatı kolaylaştırmaktır.",
+          "Güzel ahlak kazanmak, kalbi arındırmak ve Allah'a kulluk bilincini derinleştirmektir."
+        ],
+        [
+          "Örnek Mezhepler",
+          "Eşarilik ve Matüridilik mezhepleridir.",
+          "Hanefilik, Şafiilik, Malikilik ve Hanbelilik mezhepleridir.",
+          "Yesevilik, Mevlevilik ve Kadirilik akımlarıdır."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "İtikat ve Fıkıh Farkı",
+        "description": "İtikadi yorumlar inanç esasları ve iman konularıyla ilgiliyken, fıkhi yorumlar ibadetler ile günlük yaşamdaki hukuki ve ameli hükümleri ele alır."
+      },
+      {
+        "title": "Tasavvufun Temel Odak Noktası",
+        "description": "Tasavvufi yorumlar yeni bir dinî hüküm koymaz; aksine ibadetlerin ve inancın ihlasla, yani güzel ahlak ve manevi derinlikle yaşanmasını amaçlar."
+      },
+      {
+        "title": "Mezheplerin Ortaya Çıkış Nedeni",
+        "description": "Mezhepler dinin temel inançlarında ayrılığa düşmek için değil, dinin ayrıntı niteliğindeki hükümlerini anlamada izlenen farklı yöntemler sebebiyle oluşmuştur."
+      },
+      {
+        "title": "Alevilik Bektaşilik Anlayışı",
+        "description": "Alevilik ve Bektaşilik tarihsel süreçte birbirine yaklaşarak Anadolu ve Balkanlar'da İslam'ın tasavvufi ve kültürel yorumu olarak yer edinmiştir."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Mezhep ve Yorum Biçimleri",
+        "points": [
+          "Mezhep, âlimlerin dinin ayrıntılarına ilişkin kurallarla oluşturdukları görüşler toplamıdır.",
+          "İslam düşüncesindeki yorumlar itikadi, fıkhi ve tasavvufi olmak üzere üç gruba ayrılır.",
+          "İtikadi yorumlar inanç esaslarını, fıkhi yorumlar ibadetleri, tasavvufi yorumlar ise ahlakı inceler."
+        ]
+      },
+      {
+        "groupTitle": "İtikadi ve Fıkhi Mezhepler",
+        "points": [
+          "Günümüzde varlığını sürdüren başlıca itikadi yorumlar Eşarilik ve Matüridilik mezhepleridir.",
+          "Hanefilik, Şafiilik, Malikilik ve Hanbelilik İslam dünyasındaki yaygın fıkhi mezheplerdir.",
+          "Ebu Hanife fıkıh alanındaki yetkinliği sebebiyle İmam-ı Azam unvanıyla tanınmıştır."
+        ]
+      },
+      {
+        "groupTitle": "Tasavvufi Yorumlar",
+        "points": [
+          "Tasavvuf, insanın kötü davranışları terk ederek güzel huylar edinmesini hedefler.",
+          "Yesevilik, Kadirilik, Mevlevilik, Nakşibendilik ve Alevilik Bektaşilik başlıca tasavvufi yorumlardır.",
+          "Ahmed Yesevi yazdığı hikmet adlı şiirlerle Anadolu'nun İslamlaşmasında önemli rol oynamıştır."
+        ]
+      }
+    ],
+    "footerQuote": "İslam düşüncesindeki zengin yorum biçimleri, farklı coğrafyalarda Müslümanların hayatını kolaylaştıran ilmi ve manevi zenginliklerdir."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>2. İslam Düşüncesinde Yorum Biçimleri — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 7. Sınıf<br/>Din Kültürü ve Ahlak Bilgisi</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">2. İslam Düşüncesinde Yorum Biçimleri</div>\n        <div class=\"subtitle-banner\">✨ İslam düşüncesinde inanç, ibadet ve ahlak alanlarında ortaya çıkan itikadi, fıkhi ve tasavvufi yorum biçimleri.</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Hadis-i Şerif:</strong> “Müminlerin iman açısından en mükemmel olanı, ahlakı en iyi olanıdır.” <em>(Buhari, Edeb, 39)</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">15 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Mezhep</span>\n                <div>Sözlükte <mark>gidilecek yol</mark> ve takip edilen yöntem anlamına gelir. Terim olarak ise âlimlerin dinin ayrıntılarına ilişkin konularda oluşturdukları görüşler toplamıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">İtikat</span>\n                <div>Gönülden bağlanma, kesin karar verme ve <mark>samimi olarak inanma</mark> demektir. İman kavramı ile eş anlamlı olarak kullanılmaktadır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Fıkıh</span>\n                <div>İnananların Allah&#39;a, insanlara ve diğer varlıklara karşı <mark>hak ve sorumluluklarını</mark> ayrıntılı biçimde ele alan ilim dalıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Tasavvuf</span>\n                <div>İnsana kulluk bilinci kazandırmayı hedefleyen ve İslam&#39;ın <mark>manevi yönünü</mark> öne çıkaran bir yorum biçimidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Eşarilik</span>\n                <div>Ebülhasan Eşari&#39;nin inançla ilgili konulardaki görüşlerine dayanan ve günümüzde de varlığını sürdüren <mark>itikadi mezheptir</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Matüridilik</span>\n                <div>Ebu Mansur Matüridi&#39;nin görüşleri çerçevesinde oluşan, inanç konularında <mark>akli delilleri</mark> ön plana çıkaran itikadi mezheptir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Hanefilik</span>\n                <div>Ebu Hanife&#39;nin görüşlerine dayanan, aklı kullanarak pratik ve uygulanabilir çözümler üretmeye önem veren <mark>fıkhi mezheptir</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Malikilik</span>\n                <div>Malik bin Enes&#39;in görüşlerine dayanan ve fıkhi anlayışının oluşmasında <mark>Medine halkının</mark> uygulamalarının önemli yeri olan mezheptir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Şafiilik</span>\n                <div>Muhammed bin İdris Şafii&#39;nin görüşlerine dayanan, ilim merkezlerindeki eğitim süreciyle şekillenen <mark>fıkhi yorum biçimidir</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Hanbelilik</span>\n                <div>Ahmed bin Hanbel&#39;in görüşlerini esas alan ve hayatının büyük bölümünde <mark>hadis ilmiyle</mark> meşgul olmasıyla şekillenen fıkhi mezheptir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Yesevilik</span>\n                <div>Ahmed Yesevi&#39;nin görüşlerine dayalı olan, hikmet adlı şiirlerle Anadolu&#39;nun İslamlaşmasında önemli rol oynayan <mark>tasavvufi yorumdur</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Kadirilik</span>\n                <div><mark>Abdülkadir Geylani&#39;nin</mark> görüşlerine dayalı olarak ortaya çıkmış ve İslam dünyasının hemen her coğrafyasında kabul görmüş tasavvufi yoldur.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Mevlevilik</span>\n                <div>Mevlana Celaleddin Rumi&#39;nin görüşleri çerçevesinde oluşan, sema ve çile gibi kavramlarıyla bilinen <mark>tasavvufi yorum biçimidir</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Nakşibendilik</span>\n                <div>Bahaeddin Nakşibend&#39;in düşünceleri çerçevesinde oluşan ve Orta Asya başta olmak üzere İslam dünyasına yayılan <mark>tasavvufi akımdır</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Alevilik Bektaşilik</span>\n                <div>Hz. Ali ve Ehlibeyt sevgisini merkeze alan, Horasan&#39;dan Anadolu&#39;ya gelen Hacı Bektaş Veli&#39;nin kültürüyle zenginleşen <mark>tasavvufi anlayıştır</mark>.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. İslam Düşüncesinde Yorum Biçimlerinin Ortaya Çıkışı</div>\n        <p class=\"sec-sub\">İslam&#39;ın temel konularındaki farklı yorumların mezhepleşme sürecine dönüşmesi.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>Yorumların Ortaya Çıkışı:</strong> İslam&#39;ın inanç, ibadet ve ahlakla ilgili konularında zamanla <mark>farklı yorumlar</mark> ortaya çıkmıştır. Bu yorumlar sistematik hale getirilerek <mark>mezhep olarak isimlendirilmiştir</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>Mezhebin Anlamı:</strong> Sözlükte mezhep <mark>gidilecek yol</mark> ve takip edilen yöntem anlamına gelir. Terim olarak ise âlimlerin dinin ayrıntılarına ilişkin kurallarla oluşturdukları <mark>görüşler toplamıdır</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Yorum Biçimlerinin Grupları:</strong> İslam düşüncesindeki yorum biçimleri ele aldıkları konulara göre <mark>üç gruba ayrılmaktadır</mark>. İnançla ilgili itikadi, ibadetle ilgili fıkhi ve ahlakla ilgili tasavvufi yorumlardır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Yorumların Amacı:</strong> İtikadi yorumlar <mark>inanç esaslarını</mark> daha iyi anlamayı amaçlar. Fıkhi yorumlar <mark>ibadetlerin hükümlerini</mark> açıklar, tasavvufi yorumlar ise ahlakı geliştirerek İslam&#39;ı güzel yaşamayı hedefler.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. İtikadi Yorumlar ve Başlıca Mezhepler</div>\n        <p class=\"sec-sub\">İnanç esaslarını açıklayan ve akıl-nakil dengesini kuran itikadi yorum biçimleri.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>İtikat Kavramı:</strong> İtikat sözlükte <mark>gönülden bağlanma</mark> ve samimi olarak inanma anlamına gelir. İslam itikadı temelde Allah&#39;ın varlığı ve birliği yani <mark>tevhit inancına</mark> dayanır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>İtikadın Konuları:</strong> Allah&#39;a, meleklere, kitaplara, peygamberlere, ahiret gününe, kader ve kazaya inanmak <mark>itikadın konuları</mark> arasındadır. Müslümanlar arasında temel konularda <mark>görüş farklılığı bulunmamaktadır</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>Eşarilik Mezhebi:</strong> <mark>Ebülhasan Eşari&#39;nin</mark> görüşleri çerçevesinde oluşan itikadi mezheptir. Eşarilik, iyilik ve kötülüğün ancak <mark>vahiy yoluyla bilinebileceğini</mark> savunmuştur.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>Matüridilik Mezhebi:</strong> <mark>Ebu Mansur Matüridi&#39;nin</mark> görüşlerine dayanan itikadi mezheptir. Matüridilik inanç konularını ele alırken <mark>akli delilleri ön planda tutmaktadır</mark>.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. Fıkhi Yorumlar ve Başlıca Mezhepler</div>\n        <p class=\"sec-sub\">İbadetleri, helal ve haramları düzenleyen fıkhi yorum biçimleri.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>Fıkıh İlminin Kapsamı:</strong> Fıkıh, inananların <mark>hak ve sorumluluklarını</mark> ayrıntılı biçimde ele alan ilimdir. İslam âlimleri <mark>Kur&#39;an ve sünnete</mark> dayanarak dinî hükümleri bu çerçevede açıklamıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Hanefilik Mezhebi:</strong> <mark>Ebu Hanife&#39;nin</mark> görüşlerine dayanan ve İmam-ı Azam olarak tanınan âlimin adıyla anılan fıkhi mezheptir. Bu yorum biçiminde aklı kullanarak <mark>pratik çözümler üretmeye</mark> önem verilir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>Malikilik ve Şafiilik:</strong> Malikilik, <mark>Malik bin Enes&#39;in</mark> görüşlerine dayanır ve Medine halkının uygulamalarına önem verir. Şafiilik ise <mark>Muhammed bin İdris Şafii&#39;nin</mark> görüşlerini esas alır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>Hanbelilik Mezhebi:</strong> <mark>Ahmed bin Hanbel&#39;in</mark> görüşlerini esas alan fıkhi mezheptir. Kurucusunun hayatının büyük bölümünde <mark>hadis ilmiyle meşgul olması</mark> bu mezhebin görüşlerini etkilemiştir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. Tasavvufi Yorumlar ve Başlıca Anlayışlar</div>\n        <p class=\"sec-sub\">İslam&#39;ın manevi yönünü ve güzel ahlakı önceleyen tasavvufi yorum biçimleri.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>Tasavvufun Anlamı:</strong> Tasavvuf insana <mark>kulluk bilinci</mark> kazandırmayı hedefleyen ve İslam&#39;ın <mark>manevi yönünü öne çıkaran</mark> bir yorum biçimidir. Merkezinde kötü davranışları terk etmek yer alır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Yesevilik ve Kadirilik:</strong> <mark>Ahmed Yesevi&#39;nin</mark> hikmet adlı şiirleriyle yayılan Yesevilik Anadolu&#39;nun İslamlaşmasında rol oynamıştır. Kadirilik ise <mark>Abdülkadir Geylani&#39;nin</mark> görüşlerine dayanan tasavvufi yoldur.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Mevlevilik ve Nakşibendilik:</strong> Mevlevilik <mark>Mevlana Celaleddin Rumi&#39;nin</mark> görüşleriyle oluşmuş sema gibi kavramları barındırır. Nakşibendilik ise <mark>Bahaeddin Nakşibend&#39;in</mark> düşünce sistemine dayanmaktadır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>Alevilik Bektaşilik:</strong> <mark>Hz. Ali sevgisini</mark> ve Ehlibeyt anlayışını merkeze alan Alevilik ile <mark>Hacı Bektaş Veli&#39;nin</mark> görüşlerine dayanan Bektaşilik zamanla birleşerek ortak bir tasavvufi anlayış olmuştur.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 İslam Düşüncesindeki Yorum Biçimlerinin Karşılaştırılması</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>Karşılaştırma Ölçütü</th><th>İtikadi Yorumlar</th><th>Fıkhi Yorumlar</th><th>Tasavvufi Yorumlar</th></tr></thead>\n              <tbody><tr><td>Ele Aldığı Konu</td><td>İnanç ve iman esasları</td><td>İbadetler, helal ve haramlar</td><td>Ahlak ve maneviyat konularını ele alır.</td></tr><tr><td>Temel Amacı</td><td>İnanç konularını akli ve nakli delillerle açıklamak ve savunmaktır.</td><td>Günlük ibadetleri, helal ve haramları düzenleyerek pratik hayatı kolaylaştırmaktır.</td><td>Güzel ahlak kazanmak, kalbi arındırmak ve Allah&#39;a kulluk bilincini derinleştirmektir.</td></tr><tr><td>Örnek Mezhepler</td><td>Eşarilik ve Matüridilik mezhepleridir.</td><td>Hanefilik, Şafiilik, Malikilik ve Hanbelilik mezhepleridir.</td><td>Yesevilik, Mevlevilik ve Kadirilik akımlarıdır.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>İtikat ve Fıkıh Farkı:</strong> İtikadi yorumlar inanç esasları ve iman konularıyla ilgiliyken, fıkhi yorumlar ibadetler ile günlük yaşamdaki hukuki ve ameli hükümleri ele alır.</div><div class=\"trap-card\"><strong>Tasavvufun Temel Odak Noktası:</strong> Tasavvufi yorumlar yeni bir dinî hüküm koymaz; aksine ibadetlerin ve inancın ihlasla, yani güzel ahlak ve manevi derinlikle yaşanmasını amaçlar.</div><div class=\"trap-card\"><strong>Mezheplerin Ortaya Çıkış Nedeni:</strong> Mezhepler dinin temel inançlarında ayrılığa düşmek için değil, dinin ayrıntı niteliğindeki hükümlerini anlamada izlenen farklı yöntemler sebebiyle oluşmuştur.</div><div class=\"trap-card\"><strong>Alevilik Bektaşilik Anlayışı:</strong> Alevilik ve Bektaşilik tarihsel süreçte birbirine yaklaşarak Anadolu ve Balkanlar&#39;da İslam&#39;ın tasavvufi ve kültürel yorumu olarak yer edinmiştir.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“İslam düşüncesindeki zengin yorum biçimleri, farklı coğrafyalarda Müslümanların hayatını kolaylaştıran ilmi ve manevi zenginliklerdir.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"topic\",\"header\":{\"grade\":\"7. Sınıf\",\"courseTitle\":\"Din Kültürü ve Ahlak Bilgisi\",\"unitTitle\":\"3. ÜNİTE – İslam Düşüncesinde Yorumlar\",\"title\":\"2. İslam Düşüncesinde Yorum Biçimleri\",\"subtitle\":\"İslam düşüncesinde inanç, ibadet ve ahlak alanlarında ortaya çıkan itikadi, fıkhi ve tasavvufi yorum biçimleri.\",\"mottoOrQuote\":{\"label\":\"Hadis-i Şerif\",\"text\":\"Müminlerin iman açısından en mükemmel olanı, ahlakı en iyi olanıdır.\",\"source\":\"Buhari, Edeb, 39\"}},\"concepts\":[{\"term\":\"Mezhep\",\"definition\":\"Sözlükte gidilecek yol ve takip edilen yöntem anlamına gelir. Terim olarak ise âlimlerin dinin ayrıntılarına ilişkin konularda oluşturdukları görüşler toplamıdır.\",\"highlightKeyword\":\"gidilecek yol\",\"color\":\"amber\"},{\"term\":\"İtikat\",\"definition\":\"Gönülden bağlanma, kesin karar verme ve samimi olarak inanma demektir. İman kavramı ile eş anlamlı olarak kullanılmaktadır.\",\"highlightKeyword\":\"samimi olarak inanma\",\"color\":\"emerald\"},{\"term\":\"Fıkıh\",\"definition\":\"İnananların Allah'a, insanlara ve diğer varlıklara karşı hak ve sorumluluklarını ayrıntılı biçimde ele alan ilim dalıdır.\",\"highlightKeyword\":\"hak ve sorumluluklarını\",\"color\":\"sky\"},{\"term\":\"Tasavvuf\",\"definition\":\"İnsana kulluk bilinci kazandırmayı hedefleyen ve İslam'ın manevi yönünü öne çıkaran bir yorum biçimidir.\",\"highlightKeyword\":\"manevi yönünü\",\"color\":\"rose\"},{\"term\":\"Eşarilik\",\"definition\":\"Ebülhasan Eşari'nin inançla ilgili konulardaki görüşlerine dayanan ve günümüzde de varlığını sürdüren itikadi mezheptir.\",\"highlightKeyword\":\"itikadi mezheptir\",\"color\":\"violet\"},{\"term\":\"Matüridilik\",\"definition\":\"Ebu Mansur Matüridi'nin görüşleri çerçevesinde oluşan, inanç konularında akli delilleri ön plana çıkaran itikadi mezheptir.\",\"highlightKeyword\":\"akli delilleri\",\"color\":\"orange\"},{\"term\":\"Hanefilik\",\"definition\":\"Ebu Hanife'nin görüşlerine dayanan, aklı kullanarak pratik ve uygulanabilir çözümler üretmeye önem veren fıkhi mezheptir.\",\"highlightKeyword\":\"fıkhi mezheptir\",\"color\":\"amber\"},{\"term\":\"Malikilik\",\"definition\":\"Malik bin Enes'in görüşlerine dayanan ve fıkhi anlayışının oluşmasında Medine halkının uygulamalarının önemli yeri olan mezheptir.\",\"highlightKeyword\":\"Medine halkının\",\"color\":\"emerald\"},{\"term\":\"Şafiilik\",\"definition\":\"Muhammed bin İdris Şafii'nin görüşlerine dayanan, ilim merkezlerindeki eğitim süreciyle şekillenen fıkhi yorum biçimidir.\",\"highlightKeyword\":\"fıkhi yorum biçimidir\",\"color\":\"sky\"},{\"term\":\"Hanbelilik\",\"definition\":\"Ahmed bin Hanbel'in görüşlerini esas alan ve hayatının büyük bölümünde hadis ilmiyle meşgul olmasıyla şekillenen fıkhi mezheptir.\",\"highlightKeyword\":\"hadis ilmiyle\",\"color\":\"rose\"},{\"term\":\"Yesevilik\",\"definition\":\"Ahmed Yesevi'nin görüşlerine dayalı olan, hikmet adlı şiirlerle Anadolu'nun İslamlaşmasında önemli rol oynayan tasavvufi yorumdur.\",\"highlightKeyword\":\"tasavvufi yorumdur\",\"color\":\"violet\"},{\"term\":\"Kadirilik\",\"definition\":\"Abdülkadir Geylani'nin görüşlerine dayalı olarak ortaya çıkmış ve İslam dünyasının hemen her coğrafyasında kabul görmüş tasavvufi yoldur.\",\"highlightKeyword\":\"Abdülkadir Geylani'nin\",\"color\":\"orange\"},{\"term\":\"Mevlevilik\",\"definition\":\"Mevlana Celaleddin Rumi'nin görüşleri çerçevesinde oluşan, sema ve çile gibi kavramlarıyla bilinen tasavvufi yorum biçimidir.\",\"highlightKeyword\":\"tasavvufi yorum biçimidir\",\"color\":\"amber\"},{\"term\":\"Nakşibendilik\",\"definition\":\"Bahaeddin Nakşibend'in düşünceleri çerçevesinde oluşan ve Orta Asya başta olmak üzere İslam dünyasına yayılan tasavvufi akımdır.\",\"highlightKeyword\":\"tasavvufi akımdır\",\"color\":\"emerald\"},{\"term\":\"Alevilik Bektaşilik\",\"definition\":\"Hz. Ali ve Ehlibeyt sevgisini merkeze alan, Horasan'dan Anadolu'ya gelen Hacı Bektaş Veli'nin kültürüyle zenginleşen tasavvufi anlayıştır.\",\"highlightKeyword\":\"tasavvufi anlayıştır\",\"color\":\"sky\"}],\"sections\":[{\"title\":\"1. İslam Düşüncesinde Yorum Biçimlerinin Ortaya Çıkışı\",\"subtitle\":\"İslam'ın temel konularındaki farklı yorumların mezhepleşme sürecine dönüşmesi.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"Yorumların Ortaya Çıkışı\",\"text\":\"İslam'ın inanç, ibadet ve ahlakla ilgili konularında zamanla farklı yorumlar ortaya çıkmıştır. Bu yorumlar sistematik hale getirilerek mezhep olarak isimlendirilmiştir.\",\"highlightWords\":[\"farklı yorumlar\",\"mezhep olarak isimlendirilmiştir\"]},{\"label\":\"Mezhebin Anlamı\",\"text\":\"Sözlükte mezhep gidilecek yol ve takip edilen yöntem anlamına gelir. Terim olarak ise âlimlerin dinin ayrıntılarına ilişkin kurallarla oluşturdukları görüşler toplamıdır.\",\"highlightWords\":[\"gidilecek yol\",\"görüşler toplamıdır\"]},{\"label\":\"Yorum Biçimlerinin Grupları\",\"text\":\"İslam düşüncesindeki yorum biçimleri ele aldıkları konulara göre üç gruba ayrılmaktadır. İnançla ilgili itikadi, ibadetle ilgili fıkhi ve ahlakla ilgili tasavvufi yorumlardır.\",\"highlightWords\":[\"üç gruba ayrılmaktadır\"]},{\"label\":\"Yorumların Amacı\",\"text\":\"İtikadi yorumlar inanç esaslarını daha iyi anlamayı amaçlar. Fıkhi yorumlar ibadetlerin hükümlerini açıklar, tasavvufi yorumlar ise ahlakı geliştirerek İslam'ı güzel yaşamayı hedefler.\",\"highlightWords\":[\"inanç esaslarını\",\"ibadetlerin hükümlerini\"]}]},{\"title\":\"2. İtikadi Yorumlar ve Başlıca Mezhepler\",\"subtitle\":\"İnanç esaslarını açıklayan ve akıl-nakil dengesini kuran itikadi yorum biçimleri.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"İtikat Kavramı\",\"text\":\"İtikat sözlükte gönülden bağlanma ve samimi olarak inanma anlamına gelir. İslam itikadı temelde Allah'ın varlığı ve birliği yani tevhit inancına dayanır.\",\"highlightWords\":[\"gönülden bağlanma\",\"tevhit inancına\"]},{\"label\":\"İtikadın Konuları\",\"text\":\"Allah'a, meleklere, kitaplara, peygamberlere, ahiret gününe, kader ve kazaya inanmak itikadın konuları arasındadır. Müslümanlar arasında temel konularda görüş farklılığı bulunmamaktadır.\",\"highlightWords\":[\"itikadın konuları\",\"görüş farklılığı bulunmamaktadır\"]},{\"label\":\"Eşarilik Mezhebi\",\"text\":\"Ebülhasan Eşari'nin görüşleri çerçevesinde oluşan itikadi mezheptir. Eşarilik, iyilik ve kötülüğün ancak vahiy yoluyla bilinebileceğini savunmuştur.\",\"highlightWords\":[\"Ebülhasan Eşari'nin\",\"vahiy yoluyla bilinebileceğini\"]},{\"label\":\"Matüridilik Mezhebi\",\"text\":\"Ebu Mansur Matüridi'nin görüşlerine dayanan itikadi mezheptir. Matüridilik inanç konularını ele alırken akli delilleri ön planda tutmaktadır.\",\"highlightWords\":[\"Ebu Mansur Matüridi'nin\",\"akli delilleri ön planda tutmaktadır\"]}]},{\"title\":\"3. Fıkhi Yorumlar ve Başlıca Mezhepler\",\"subtitle\":\"İbadetleri, helal ve haramları düzenleyen fıkhi yorum biçimleri.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Fıkıh İlminin Kapsamı\",\"text\":\"Fıkıh, inananların hak ve sorumluluklarını ayrıntılı biçimde ele alan ilimdir. İslam âlimleri Kur'an ve sünnete dayanarak dinî hükümleri bu çerçevede açıklamıştır.\",\"highlightWords\":[\"hak ve sorumluluklarını\",\"Kur'an ve sünnete\"]},{\"label\":\"Hanefilik Mezhebi\",\"text\":\"Ebu Hanife'nin görüşlerine dayanan ve İmam-ı Azam olarak tanınan âlimin adıyla anılan fıkhi mezheptir. Bu yorum biçiminde aklı kullanarak pratik çözümler üretmeye önem verilir.\",\"highlightWords\":[\"Ebu Hanife'nin\",\"pratik çözümler üretmeye\"]},{\"label\":\"Malikilik ve Şafiilik\",\"text\":\"Malikilik, Malik bin Enes'in görüşlerine dayanır ve Medine halkının uygulamalarına önem verir. Şafiilik ise Muhammed bin İdris Şafii'nin görüşlerini esas alır.\",\"highlightWords\":[\"Malik bin Enes'in\",\"Muhammed bin İdris Şafii'nin\"]},{\"label\":\"Hanbelilik Mezhebi\",\"text\":\"Ahmed bin Hanbel'in görüşlerini esas alan fıkhi mezheptir. Kurucusunun hayatının büyük bölümünde hadis ilmiyle meşgul olması bu mezhebin görüşlerini etkilemiştir.\",\"highlightWords\":[\"Ahmed bin Hanbel'in\",\"hadis ilmiyle meşgul olması\"]}]},{\"title\":\"4. Tasavvufi Yorumlar ve Başlıca Anlayışlar\",\"subtitle\":\"İslam'ın manevi yönünü ve güzel ahlakı önceleyen tasavvufi yorum biçimleri.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"Tasavvufun Anlamı\",\"text\":\"Tasavvuf insana kulluk bilinci kazandırmayı hedefleyen ve İslam'ın manevi yönünü öne çıkaran bir yorum biçimidir. Merkezinde kötü davranışları terk etmek yer alır.\",\"highlightWords\":[\"kulluk bilinci\",\"manevi yönünü öne çıkaran\"]},{\"label\":\"Yesevilik ve Kadirilik\",\"text\":\"Ahmed Yesevi'nin hikmet adlı şiirleriyle yayılan Yesevilik Anadolu'nun İslamlaşmasında rol oynamıştır. Kadirilik ise Abdülkadir Geylani'nin görüşlerine dayanan tasavvufi yoldur.\",\"highlightWords\":[\"Ahmed Yesevi'nin\",\"Abdülkadir Geylani'nin\"]},{\"label\":\"Mevlevilik ve Nakşibendilik\",\"text\":\"Mevlevilik Mevlana Celaleddin Rumi'nin görüşleriyle oluşmuş sema gibi kavramları barındırır. Nakşibendilik ise Bahaeddin Nakşibend'in düşünce sistemine dayanmaktadır.\",\"highlightWords\":[\"Mevlana Celaleddin Rumi'nin\",\"Bahaeddin Nakşibend'in\"]},{\"label\":\"Alevilik Bektaşilik\",\"text\":\"Hz. Ali sevgisini ve Ehlibeyt anlayışını merkeze alan Alevilik ile Hacı Bektaş Veli'nin görüşlerine dayanan Bektaşilik zamanla birleşerek ortak bir tasavvufi anlayış olmuştur.\",\"highlightWords\":[\"Hz. Ali sevgisini\",\"Hacı Bektaş Veli'nin\"]}]}],\"comparisonTable\":{\"title\":\"İslam Düşüncesindeki Yorum Biçimlerinin Karşılaştırılması\",\"headers\":[\"Karşılaştırma Ölçütü\",\"İtikadi Yorumlar\",\"Fıkhi Yorumlar\",\"Tasavvufi Yorumlar\"],\"rows\":[[\"Ele Aldığı Konu\",\"İnanç ve iman esasları\",\"İbadetler, helal ve haramlar\",\"Ahlak ve maneviyat konularını ele alır.\"],[\"Temel Amacı\",\"İnanç konularını akli ve nakli delillerle açıklamak ve savunmaktır.\",\"Günlük ibadetleri, helal ve haramları düzenleyerek pratik hayatı kolaylaştırmaktır.\",\"Güzel ahlak kazanmak, kalbi arındırmak ve Allah'a kulluk bilincini derinleştirmektir.\"],[\"Örnek Mezhepler\",\"Eşarilik ve Matüridilik mezhepleridir.\",\"Hanefilik, Şafiilik, Malikilik ve Hanbelilik mezhepleridir.\",\"Yesevilik, Mevlevilik ve Kadirilik akımlarıdır.\"]]},\"criticalPoints\":[{\"title\":\"İtikat ve Fıkıh Farkı\",\"description\":\"İtikadi yorumlar inanç esasları ve iman konularıyla ilgiliyken, fıkhi yorumlar ibadetler ile günlük yaşamdaki hukuki ve ameli hükümleri ele alır.\"},{\"title\":\"Tasavvufun Temel Odak Noktası\",\"description\":\"Tasavvufi yorumlar yeni bir dinî hüküm koymaz; aksine ibadetlerin ve inancın ihlasla, yani güzel ahlak ve manevi derinlikle yaşanmasını amaçlar.\"},{\"title\":\"Mezheplerin Ortaya Çıkış Nedeni\",\"description\":\"Mezhepler dinin temel inançlarında ayrılığa düşmek için değil, dinin ayrıntı niteliğindeki hükümlerini anlamada izlenen farklı yöntemler sebebiyle oluşmuştur.\"},{\"title\":\"Alevilik Bektaşilik Anlayışı\",\"description\":\"Alevilik ve Bektaşilik tarihsel süreçte birbirine yaklaşarak Anadolu ve Balkanlar'da İslam'ın tasavvufi ve kültürel yorumu olarak yer edinmiştir.\"}],\"notebookNotes\":[{\"groupTitle\":\"Mezhep ve Yorum Biçimleri\",\"points\":[\"Mezhep, âlimlerin dinin ayrıntılarına ilişkin kurallarla oluşturdukları görüşler toplamıdır.\",\"İslam düşüncesindeki yorumlar itikadi, fıkhi ve tasavvufi olmak üzere üç gruba ayrılır.\",\"İtikadi yorumlar inanç esaslarını, fıkhi yorumlar ibadetleri, tasavvufi yorumlar ise ahlakı inceler.\"]},{\"groupTitle\":\"İtikadi ve Fıkhi Mezhepler\",\"points\":[\"Günümüzde varlığını sürdüren başlıca itikadi yorumlar Eşarilik ve Matüridilik mezhepleridir.\",\"Hanefilik, Şafiilik, Malikilik ve Hanbelilik İslam dünyasındaki yaygın fıkhi mezheplerdir.\",\"Ebu Hanife fıkıh alanındaki yetkinliği sebebiyle İmam-ı Azam unvanıyla tanınmıştır.\"]},{\"groupTitle\":\"Tasavvufi Yorumlar\",\"points\":[\"Tasavvuf, insanın kötü davranışları terk ederek güzel huylar edinmesini hedefler.\",\"Yesevilik, Kadirilik, Mevlevilik, Nakşibendilik ve Alevilik Bektaşilik başlıca tasavvufi yorumlardır.\",\"Ahmed Yesevi yazdığı hikmet adlı şiirlerle Anadolu'nun İslamlaşmasında önemli rol oynamıştır.\"]}],\"footerQuote\":\"İslam düşüncesindeki zengin yorum biçimleri, farklı coğrafyalarda Müslümanların hayatını kolaylaştıran ilmi ve manevi zenginliklerdir.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T15:11:12.889Z"
+}

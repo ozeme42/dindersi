@@ -1,0 +1,328 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "topic",
+    "header": {
+      "grade": "7. Sınıf",
+      "courseTitle": "Din Kültürü ve Ahlak Bilgisi",
+      "unitTitle": "3.ÜNİTE – İslam Düşüncesinde Yorumlar",
+      "title": "3. Kültürümüzdeki Tasavvufi Yorumlar",
+      "subtitle": "Kültürümüzün şekillenmesinde rol oynayan tasavvufi yorumlar, mutasavvıflar ve toplumsal etkileri",
+      "mottoOrQuote": {
+        "label": "Mevlana'nın Öğüdü",
+        "text": "Ya olduğun gibi görün, ya göründüğün gibi ol.",
+        "source": "Mevlana Celaleddin Rumi"
+      }
+    },
+    "concepts": [
+      {
+        "term": "Tasavvuf",
+        "definition": "İnsanın kalbini kötü duygu ve düşüncelerden temizlemesini, Allah'a sevgi ve samimiyetle bağlanmasını amaçlayan bir yorum biçimidir.",
+        "highlightKeyword": "yorum biçimidir",
+        "color": "amber"
+      },
+      {
+        "term": "Mutasavvıf",
+        "definition": "İslam'ın ahlaki değerlerini ön plana çıkaran, insanları kötü davranışlardan uzaklaştırmaya ve böylece ahlaklı bireyler yetiştirmeye çalışan kimselerdir.",
+        "highlightKeyword": "ahlaklı bireyler",
+        "color": "emerald"
+      },
+      {
+        "term": "Mevlevilik",
+        "definition": "Mevlana Celaleddin Rumi'nin düşüncelerine dayanan, sema ayini ve hoşgörü temeliyle öne çıkan köklü bir tasavvufi yorumdur.",
+        "highlightKeyword": "tasavvufi yorumdur",
+        "color": "sky"
+      },
+      {
+        "term": "Yesevilik",
+        "definition": "Ahmed Yesevi'nin görüşlerine dayanan, Anadolu'nun İslamlaşmasında ve Türkistan coğrafyasında kültürel kimliğin oluşmasında belirleyici rol oynayan ekoldür.",
+        "highlightKeyword": "belirleyici rol",
+        "color": "rose"
+      },
+      {
+        "term": "Alevilik Bektaşilik",
+        "definition": "Hacı Bektaş Veli'nin düşünce mirasıyla şekillenen, sevgiyi, hoşgörüyü ve cem ibadetini esas alan önemli tasavvufi geleneklerden biridir.",
+        "highlightKeyword": "tasavvufi geleneklerden",
+        "color": "violet"
+      },
+      {
+        "term": "Kadirilik",
+        "definition": "Abdülkadir Geylani'nin öğretilerine dayanan, zikir ve manevi arınma pratikleriyle öne çıkan köklü tasavvufi akımlardan biridir.",
+        "highlightKeyword": "tasavvufi akımlardan",
+        "color": "orange"
+      },
+      {
+        "term": "Nakşibendilik",
+        "definition": "Kalbin Allah anılarak arındırılmasını amaçlayan, nefs terbiyesine ve sünnete bağlılığa büyük önem veren yaygın bir tasavvufi yoldur.",
+        "highlightKeyword": "tasavvufi yoldur",
+        "color": "amber"
+      },
+      {
+        "term": "Tekke",
+        "definition": "Tasavvufi görüşleri benimseyen insanların bir araya geldiği, ahlak ve adap kuralları ile dinî bilgilerin öğretildiği eğitim ve irfan kurumudur.",
+        "highlightKeyword": "irfan kurumudur",
+        "color": "emerald"
+      },
+      {
+        "term": "Dergâh",
+        "definition": "Mutasavvıfların ders verdiği, misafirlerin ağırlandığı ve toplumsal dayanışmanın en güzel örneklerinin sergilendiği huzur mekânlarıdır.",
+        "highlightKeyword": "huzur mekânlarıdır",
+        "color": "sky"
+      },
+      {
+        "term": "Aşevi",
+        "definition": "İhtiyaç sahibi insanlara her zaman ücretsiz sıcak yemek imkânı sunarak sosyal yardımlaşma geleneğini yaşatan tasavvufi kurumlardandır.",
+        "highlightKeyword": "sosyal yardımlaşma",
+        "color": "rose"
+      },
+      {
+        "term": "Şebiarus",
+        "definition": "Mevlana'nın ölüm gününü Yüce Allah'a kavuşma zamanı olarak gördüğü için düğün gecesi anlamında kullandığı özel anma törenidir.",
+        "highlightKeyword": "düğün gecesi",
+        "color": "violet"
+      },
+      {
+        "term": "Mesnevi",
+        "definition": "Mevlana Celaleddin Rumi tarafından yazılan, edebi ve tasavvufi hikayelerle ahlaki dersler veren en önemli eserlerden biridir.",
+        "highlightKeyword": "ahlaki dersler",
+        "color": "orange"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Tasavvuf ve Tasavvufi Yorumların Anlamı",
+        "subtitle": "Tasavvuf kavramının tanımı, amacı ve kültürümüzdeki temel yansımaları.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "Tasavvufun Temel Amacı",
+            "text": "Tasavvuf, insanın kalbini kötü duygu ve düşüncelerden temizlemesini, Yüce Allah'a sevgi ve samimiyetle bağlanmasını amaçlayan bir yorum biçimidir. Bu anlayış, bireylerin iç dünyasını arındırarak onları olgunlaşmaya yönlendirir.",
+            "highlightWords": [
+              "kalbini kötü duygu",
+              "sevgi ve samimiyetle"
+            ]
+          },
+          {
+            "label": "Kültürümüzdeki Etkin Kolları",
+            "text": "Kültürümüzde etkin olan tasavvufi yorumlar arasında Yesevilik, Kadirilik, Mevlevilik, Nakşibendilik ve Alevilik Bektaşilik yer alır. Bu kollar, farklı uygulama biçimleriyle toplumun manevi hayatına zenginlik katmıştır.",
+            "highlightWords": [
+              "Yesevilik, Kadirilik, Mevlevilik",
+              "Nakşibendilik ve Alevilik"
+            ]
+          },
+          {
+            "label": "Sanat ve Edebiyata Etkisi",
+            "text": "Kültürümüzde edebiyat, mimari ve musiki gibi pek çok alanda tasavvufi yorumların derin izleri açıkça görülür. Sanatçılar eserlerinde ilahi aşkı, pevgamber sevgisini ve güzel ahlakı işlemişlerdir.",
+            "highlightWords": [
+              "edebiyat, mimari ve musiki",
+              "derin izleri"
+            ]
+          },
+          {
+            "label": "Anadolu'nun İslamlaşması",
+            "text": "Ahmed Yesevi, Hacı Bektaş Veli ve Mevlana gibi mutasavvıfların görüşleri Anadolu'nun İslamlaşmasında belirleyici rol oynamıştır. Bu değerli şahsiyetler bölgenin kültürel kimliğinin oluşmasında da öncülük etmişlerdir.",
+            "highlightWords": [
+              "Ahmed Yesevi, Hacı Bektaş Veli",
+              "Mevlana gibi mutasavvıfların"
+            ]
+          },
+          {
+            "label": "Ahlaki Gelişime Katkısı",
+            "text": "Ahlaklı bireyler yetiştirmeyi temel prensip kabul eden tasavvufi yorumlar, çeşitli uygulamalarla insanları iyiye ve güzele yönlendirmişlerdir. Bu çerçevede Mevlevilikteki sema ve Alevilik Bektaşilikteki semah önemli ritüellerdir.",
+            "highlightWords": [
+              "Ahlaklı bireyler yetiştirmeyi"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Tasavvufi Yorumların Kültürümüze Etkileri ve Kurumlar",
+        "subtitle": "Tekke, zaviye, dergâh gibi mekânların toplumsal yardımlaşma ve eğitimdeki rolü.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "Manevi Eğitim Mekânları",
+            "text": "Tasavvufi yorumların toplum hayatı üzerinde çok yönlü ve kalıcı etkileri olmuştur. Bu etkinin en çok görüldüğü yerler, aynı tasavvufi görüşleri benimseyen insanların bir araya geldiği tekke, zaviye ve dergâhlardır.",
+            "highlightWords": [
+              "toplum hayatı"
+            ]
+          },
+          {
+            "label": "Ahlak ve Adap Eğitimi",
+            "text": "Ahlak ve adap kurallarının öğretildiği bu kurumlar, toplumun manevi gelişimine ve birlik ruhuna büyük katkı sağlamıştır. İnsanlar buralarda görgü kurallarını ve kardeşlik bilincini uygulamalı olarak öğrenmişlerdir.",
+            "highlightWords": [
+              "Ahlak ve adap kurallarının",
+              "manevi gelişimine"
+            ]
+          },
+          {
+            "label": "Sosyal Yardımlaşma ve İhtiyaç Sahipleri",
+            "text": "Müslüman olsun ya da olmasın ihtiyaç sahibi insanlar her zaman bu kurumlarda ücretsiz sıcak yemek ve barınma imkânı bulabilmiştir. Bu durum toplumsal dayanışma kültürünün güçlenmesini sağlamıştır.",
+            "highlightWords": [
+              "ücretsiz sıcak yemek"
+            ]
+          },
+          {
+            "label": "Sosyal Hizmet Kurumları",
+            "text": "Tasavvufi yorumlar; aşevi, misafirhane ve şifahane gibi mekânlar yoluyla önemli sosyal hizmetler üstlenmiştir. Bu kurumlar sayesinde kimsesizler korunmuş, hastalar tedavi edilmiş ve misafirler en iyi şekilde ağırlanmıştır."
+          }
+        ]
+      },
+      {
+        "title": "3. Tasavvufi Düşüncenin Aktarılmasında Edebî Eserler",
+        "subtitle": "Mesnevi, Divan-ı Hikmet ve Makalat gibi eserlerin kültürümüze katkıları.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Edebi Eserlerin Rolü",
+            "text": "Tasavvufi düşüncelerin halka aktarılmasında edebi eserler son derece önemli bir rol üstlenmiştir. Bu eserler sayesinde derin tasavvufi konular herkesin anlayabileceği sade ve etkileyici bir dille anlatılmıştır.",
+            "highlightWords": [
+              "halka aktarılmasında"
+            ]
+          },
+          {
+            "label": "Özel Nazım Biçimleri",
+            "text": "Tasavvufi eserlerde ilahi, münacat ve naat gibi özel nazım biçimleri yaygın olarak kullanılmıştır. Bu nazım biçimleri aracılığıyla Allah ve peygamber sevgisi ile güzel ahlaka dair tavsiyeler dile getirilmiştir.",
+            "highlightWords": [
+              "peygamber sevgisi"
+            ]
+          },
+          {
+            "label": "Önemli Tasavvufi Eserler",
+            "text": "Mevlana'nın Mesnevi adlı eseri, Ahmed Yesevi'nin Divan-ı Hikmet'i, Hacı Bektaş Veli'nin Makalat'ı ve Abdülkadir Geylani'nin Fütûhu'l-Gayb adlı eserleri en çok bilinenler arasındadır. Bu eserler nesiller boyu insanlara rehberlik etmiştir.",
+            "highlightWords": [
+              "Mesnevi",
+              "Divan-ı Hikmet",
+              "Makalat"
+            ]
+          },
+          {
+            "label": "Ahlaki Değerlerin Yerleşmesi",
+            "text": "Yazılan bu kıymetli eserlerin ahlaki değerlerin toplumda kökleşmesine çok önemli katkıları olmuştur. İnsanlar bu kitaplardaki kıssalar ve öğütler vasıtasıyla kötü alışkanlıklardan uzak durmayı öğrenmişlerdir.",
+            "highlightWords": [
+              "ahlaki değerlerin toplumda",
+              "önemli katkıları"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Mevlana Haftası ve Şebiarus Törenleri",
+        "subtitle": "Mevlana Celaleddin Rumi'yi anma etkinlikleri ve Şebiarus'un anlamı.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "Mevlana Haftası Etkinlikleri",
+            "text": "Mevlana Celaleddin Rumi, kültürümüzde derin izler bırakan en önemli mutasavvıflardandır. Onu anmak ve anlamak için ülkemizde her yıl 7-17 Aralık tarihleri arasında çeşitli kültürel etkinlikler düzenlenir.",
+            "highlightWords": [
+              "Mevlana Celaleddin Rumi",
+              "7-17 Aralık tarihleri"
+            ]
+          },
+          {
+            "label": "Hafta Boyunca Yapılanlar",
+            "text": "Konferanslar, paneller ve sergiler aracılığıyla Mevlana'nın hayatı, düşünceleri ve evrensel mesajları anlatılır. Ayrıca Mesnevi okumaları, sema gösterileri yapılır ve belgeseller izlenir.",
+            "highlightWords": [
+              "Mesnevi okumaları",
+              "sema gösterileri"
+            ]
+          },
+          {
+            "label": "Şebiarus Gecesi",
+            "text": "Mevlana, ölüm gününü Yüce Allah'a kavuşma zamanı olarak gördüğü için bu geceyi düğün gecesi anlamına gelen Şebiarus ismiyle ifade eder. Bu özel gece, onun felsefesindeki vuslat ve aşk anlayışını özetler.",
+            "highlightWords": [
+              "düğün gecesi",
+              "Şebiarus"
+            ]
+          },
+          {
+            "label": "Uluslararası Katılım",
+            "text": "Mevlana Haftası'nda düzenlenen etkinliklerin başında 17 Aralık tarihinde yapılan Şebiarus töreni gelir. Dünyanın dört bir yanından gelen misafirler barış, sevgi ve insanlık üzerine sözleriyle tanınan Mevlana'yı anmak için bu törene katılır.",
+            "highlightWords": [
+              "Şebiarus töreni"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Önemli Tasavvufi Yorumlar ve Kurucuları / Örnekleri Tablosu",
+      "headers": [
+        "Tasavvufi Yorum",
+        "Öncü Şahsiyet",
+        "Önemli Eser / Temel Uygulama"
+      ],
+      "rows": [
+        [
+          "Mevlevilik",
+          "Mevlana Celaleddin Rumi",
+          "Mesnevi eseri ve sema ayini uygulaması."
+        ],
+        [
+          "Yesevilik",
+          "Ahmed Yesevi",
+          "Divan-ı Hikmet eseri ve hikmetli sözler."
+        ],
+        [
+          "Alevilik Bektaşilik",
+          "Hacı Bektaş Veli",
+          "Makalat eseri ve cem ile semah uygulaması."
+        ],
+        [
+          "Kadirilik",
+          "Abdülkadir Geylani",
+          "Fütûhu'l-Gayb eseri ve zikir pratikleri."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "Tasavvufun Temel Amacı",
+        "description": "Tasavvufi yorumların temel hedefi şekilsel ibadetlerin ötesinde kalbi temizlemek, ahlaklı bireyler yetiştirmek ve Allah sevgisini pekiştirmektir."
+      },
+      {
+        "title": "Şebiarus Kelime Anlamı",
+        "description": "Şebiarus bir yas günü değil, Mevlana'nın ölümünü Hakk'a kavuşma yani düğün gecesi olarak gördüğü neşeli bir vuslat gecesidir."
+      },
+      {
+        "title": "Kurumların Çok Yönlülüğü",
+        "description": "Tekke ve dergâhlar sadece dinî eğitim verilen yerler olmayıp aynı zamanda aşevi ve misafirhane gibi sosyal yardımlaşma işlevleri de görmüştür."
+      },
+      {
+        "title": "Eserlerin Toplumsal Rolü",
+        "description": "Mesnevi, Makalat ve Divan-ı Hikmet gibi eserler tasavvufi düşünceleri halka yayarak ahlaki değerlerin toplumda yerleşmesini sağlamıştır."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Tasavvuf ve Temel Kavramlar",
+        "points": [
+          "Tasavvuf, kalbi kötü duygulardan arındırarak Allah'a sevgiyle bağlanmayı amaçlar.",
+          "Mutasavvıf, İslam ahlakını yayan ve iyi insan yetiştirmeyi amaçlayan kimsedir.",
+          "Yesevilik, Mevlevilik, Kadirilik, Nakşibendilik kültürümüzdeki tasavvufi yorumlardır."
+        ]
+      },
+      {
+        "groupTitle": "Tasavvufi Eserler ve Kurumlar",
+        "points": [
+          "Mevlana'nın Mesnevi, Ahmed Yesevi'nin Divan-ı Hikmet eseri çok önemlidir.",
+          "Tekke ve dergâhlarda ahlak, adap kuralları öğretilir ve yardımlaşma yapılır.",
+          "Aşevi ve misafirhaneler toplumsal dayanışmayı güçlendiren kurumlardır."
+        ]
+      },
+      {
+        "groupTitle": "Mevlana ve Şebiarus",
+        "points": [
+          "Her yıl 7-17 Aralık tarihleri arasında Mevlana Haftası etkinlikleri düzenlenir.",
+          "Şebiarus, Mevlana'nın ölüm günü olan ve düğün gecesi anlamına gelen törendir."
+        ]
+      }
+    ],
+    "footerQuote": "Tasavvufi yorumlar, sevgi, hoşgörü ve güzel ahlak ilkeleriyle kültürümüzü zenginleştiren manevi rehberlerimizdir."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>3. Kültürümüzdeki Tasavvufi Yorumlar — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 7. Sınıf<br/>Din Kültürü ve Ahlak Bilgisi</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">3. Kültürümüzdeki Tasavvufi Yorumlar</div>\n        <div class=\"subtitle-banner\">✨ Kültürümüzün şekillenmesinde rol oynayan tasavvufi yorumlar, mutasavvıflar ve toplumsal etkileri</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Mevlana&#39;nın Öğüdü:</strong> “Ya olduğun gibi görün, ya göründüğün gibi ol.” <em>(Mevlana Celaleddin Rumi)</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">12 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Tasavvuf</span>\n                <div>İnsanın kalbini kötü duygu ve düşüncelerden temizlemesini, Allah&#39;a sevgi ve samimiyetle bağlanmasını amaçlayan bir <mark>yorum biçimidir</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Mutasavvıf</span>\n                <div>İslam&#39;ın ahlaki değerlerini ön plana çıkaran, insanları kötü davranışlardan uzaklaştırmaya ve böylece <mark>ahlaklı bireyler</mark> yetiştirmeye çalışan kimselerdir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Mevlevilik</span>\n                <div>Mevlana Celaleddin Rumi&#39;nin düşüncelerine dayanan, sema ayini ve hoşgörü temeliyle öne çıkan köklü bir <mark>tasavvufi yorumdur</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Yesevilik</span>\n                <div>Ahmed Yesevi&#39;nin görüşlerine dayanan, Anadolu&#39;nun İslamlaşmasında ve Türkistan coğrafyasında kültürel kimliğin oluşmasında <mark>belirleyici rol</mark> oynayan ekoldür.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Alevilik Bektaşilik</span>\n                <div>Hacı Bektaş Veli&#39;nin düşünce mirasıyla şekillenen, sevgiyi, hoşgörüyü ve cem ibadetini esas alan önemli <mark>tasavvufi geleneklerden</mark> biridir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Kadirilik</span>\n                <div>Abdülkadir Geylani&#39;nin öğretilerine dayanan, zikir ve manevi arınma pratikleriyle öne çıkan köklü <mark>tasavvufi akımlardan</mark> biridir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Nakşibendilik</span>\n                <div>Kalbin Allah anılarak arındırılmasını amaçlayan, nefs terbiyesine ve sünnete bağlılığa büyük önem veren yaygın bir <mark>tasavvufi yoldur</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Tekke</span>\n                <div>Tasavvufi görüşleri benimseyen insanların bir araya geldiği, ahlak ve adap kuralları ile dinî bilgilerin öğretildiği eğitim ve <mark>irfan kurumudur</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Dergâh</span>\n                <div>Mutasavvıfların ders verdiği, misafirlerin ağırlandığı ve toplumsal dayanışmanın en güzel örneklerinin sergilendiği <mark>huzur mekânlarıdır</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Aşevi</span>\n                <div>İhtiyaç sahibi insanlara her zaman ücretsiz sıcak yemek imkânı sunarak <mark>sosyal yardımlaşma</mark> geleneğini yaşatan tasavvufi kurumlardandır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Şebiarus</span>\n                <div>Mevlana&#39;nın ölüm gününü Yüce Allah&#39;a kavuşma zamanı olarak gördüğü için <mark>düğün gecesi</mark> anlamında kullandığı özel anma törenidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Mesnevi</span>\n                <div>Mevlana Celaleddin Rumi tarafından yazılan, edebi ve tasavvufi hikayelerle <mark>ahlaki dersler</mark> veren en önemli eserlerden biridir.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. Tasavvuf ve Tasavvufi Yorumların Anlamı</div>\n        <p class=\"sec-sub\">Tasavvuf kavramının tanımı, amacı ve kültürümüzdeki temel yansımaları.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>Tasavvufun Temel Amacı:</strong> Tasavvuf, insanın <mark>kalbini kötü duygu</mark> ve düşüncelerden temizlemesini, Yüce Allah&#39;a <mark>sevgi ve samimiyetle</mark> bağlanmasını amaçlayan bir yorum biçimidir. Bu anlayış, bireylerin iç dünyasını arındırarak onları olgunlaşmaya yönlendirir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>Kültürümüzdeki Etkin Kolları:</strong> Kültürümüzde etkin olan tasavvufi yorumlar arasında <mark>Yesevilik, Kadirilik, Mevlevilik</mark>, <mark>Nakşibendilik ve Alevilik</mark> Bektaşilik yer alır. Bu kollar, farklı uygulama biçimleriyle toplumun manevi hayatına zenginlik katmıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Sanat ve Edebiyata Etkisi:</strong> Kültürümüzde <mark>edebiyat, mimari ve musiki</mark> gibi pek çok alanda tasavvufi yorumların <mark>derin izleri</mark> açıkça görülür. Sanatçılar eserlerinde ilahi aşkı, pevgamber sevgisini ve güzel ahlakı işlemişlerdir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Anadolu&#39;nun İslamlaşması:</strong> <mark>Ahmed Yesevi, Hacı Bektaş Veli</mark> ve <mark>Mevlana gibi mutasavvıfların</mark> görüşleri Anadolu&#39;nun İslamlaşmasında belirleyici rol oynamıştır. Bu değerli şahsiyetler bölgenin kültürel kimliğinin oluşmasında da öncülük etmişlerdir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">5</div>\n                <div class=\"list-content\"><strong>Ahlaki Gelişime Katkısı:</strong> <mark>Ahlaklı bireyler yetiştirmeyi</mark> temel prensip kabul eden tasavvufi yorumlar, çeşitli uygulamalarla insanları iyiye ve güzele yönlendirmişlerdir. Bu çerçevede Mevlevilikteki sema ve Alevilik Bektaşilikteki semah önemli ritüellerdir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. Tasavvufi Yorumların Kültürümüze Etkileri ve Kurumlar</div>\n        <p class=\"sec-sub\">Tekke, zaviye, dergâh gibi mekânların toplumsal yardımlaşma ve eğitimdeki rolü.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>Manevi Eğitim Mekânları:</strong> Tasavvufi yorumların <mark>toplum hayatı</mark> üzerinde çok yönlü ve kalıcı etkileri olmuştur. Bu etkinin en çok görüldüğü yerler, aynı tasavvufi görüşleri benimseyen insanların bir araya geldiği tekke, zaviye ve dergâhlardır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>Ahlak ve Adap Eğitimi:</strong> <mark>Ahlak ve adap kurallarının</mark> öğretildiği bu kurumlar, toplumun <mark>manevi gelişimine</mark> ve birlik ruhuna büyük katkı sağlamıştır. İnsanlar buralarda görgü kurallarını ve kardeşlik bilincini uygulamalı olarak öğrenmişlerdir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>Sosyal Yardımlaşma ve İhtiyaç Sahipleri:</strong> Müslüman olsun ya da olmasın ihtiyaç sahibi insanlar her zaman bu kurumlarda <mark>ücretsiz sıcak yemek</mark> ve barınma imkânı bulabilmiştir. Bu durum toplumsal dayanışma kültürünün güçlenmesini sağlamıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>Sosyal Hizmet Kurumları:</strong> Tasavvufi yorumlar; aşevi, misafirhane ve şifahane gibi mekânlar yoluyla önemli sosyal hizmetler üstlenmiştir. Bu kurumlar sayesinde kimsesizler korunmuş, hastalar tedavi edilmiş ve misafirler en iyi şekilde ağırlanmıştır.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. Tasavvufi Düşüncenin Aktarılmasında Edebî Eserler</div>\n        <p class=\"sec-sub\">Mesnevi, Divan-ı Hikmet ve Makalat gibi eserlerin kültürümüze katkıları.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>Edebi Eserlerin Rolü:</strong> Tasavvufi düşüncelerin <mark>halka aktarılmasında</mark> edebi eserler son derece önemli bir rol üstlenmiştir. Bu eserler sayesinde derin tasavvufi konular herkesin anlayabileceği sade ve etkileyici bir dille anlatılmıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Özel Nazım Biçimleri:</strong> Tasavvufi eserlerde ilahi, münacat ve naat gibi özel nazım biçimleri yaygın olarak kullanılmıştır. Bu nazım biçimleri aracılığıyla Allah ve <mark>peygamber sevgisi</mark> ile güzel ahlaka dair tavsiyeler dile getirilmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>Önemli Tasavvufi Eserler:</strong> Mevlana&#39;nın <mark>Mesnevi</mark> adlı eseri, Ahmed Yesevi&#39;nin <mark>Divan-ı Hikmet</mark>&#39;i, Hacı Bektaş Veli&#39;nin <mark>Makalat</mark>&#39;ı ve Abdülkadir Geylani&#39;nin Fütûhu&#39;l-Gayb adlı eserleri en çok bilinenler arasındadır. Bu eserler nesiller boyu insanlara rehberlik etmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>Ahlaki Değerlerin Yerleşmesi:</strong> Yazılan bu kıymetli eserlerin <mark>ahlaki değerlerin toplumda</mark> kökleşmesine çok <mark>önemli katkıları</mark> olmuştur. İnsanlar bu kitaplardaki kıssalar ve öğütler vasıtasıyla kötü alışkanlıklardan uzak durmayı öğrenmişlerdir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. Mevlana Haftası ve Şebiarus Törenleri</div>\n        <p class=\"sec-sub\">Mevlana Celaleddin Rumi&#39;yi anma etkinlikleri ve Şebiarus&#39;un anlamı.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>Mevlana Haftası Etkinlikleri:</strong> <mark>Mevlana Celaleddin Rumi</mark>, kültürümüzde derin izler bırakan en önemli mutasavvıflardandır. Onu anmak ve anlamak için ülkemizde her yıl <mark>7-17 Aralık tarihleri</mark> arasında çeşitli kültürel etkinlikler düzenlenir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Hafta Boyunca Yapılanlar:</strong> Konferanslar, paneller ve sergiler aracılığıyla Mevlana&#39;nın hayatı, düşünceleri ve evrensel mesajları anlatılır. Ayrıca <mark>Mesnevi okumaları</mark>, <mark>sema gösterileri</mark> yapılır ve belgeseller izlenir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Şebiarus Gecesi:</strong> Mevlana, ölüm gününü Yüce Allah&#39;a kavuşma zamanı olarak gördüğü için bu geceyi <mark>düğün gecesi</mark> anlamına gelen <mark>Şebiarus</mark> ismiyle ifade eder. Bu özel gece, onun felsefesindeki vuslat ve aşk anlayışını özetler.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>Uluslararası Katılım:</strong> Mevlana Haftası&#39;nda düzenlenen etkinliklerin başında 17 Aralık tarihinde yapılan <mark>Şebiarus töreni</mark> gelir. Dünyanın dört bir yanından gelen misafirler barış, sevgi ve insanlık üzerine sözleriyle tanınan Mevlana&#39;yı anmak için bu törene katılır.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 Önemli Tasavvufi Yorumlar ve Kurucuları / Örnekleri Tablosu</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>Tasavvufi Yorum</th><th>Öncü Şahsiyet</th><th>Önemli Eser / Temel Uygulama</th></tr></thead>\n              <tbody><tr><td>Mevlevilik</td><td>Mevlana Celaleddin Rumi</td><td>Mesnevi eseri ve sema ayini uygulaması.</td></tr><tr><td>Yesevilik</td><td>Ahmed Yesevi</td><td>Divan-ı Hikmet eseri ve hikmetli sözler.</td></tr><tr><td>Alevilik Bektaşilik</td><td>Hacı Bektaş Veli</td><td>Makalat eseri ve cem ile semah uygulaması.</td></tr><tr><td>Kadirilik</td><td>Abdülkadir Geylani</td><td>Fütûhu&#39;l-Gayb eseri ve zikir pratikleri.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>Tasavvufun Temel Amacı:</strong> Tasavvufi yorumların temel hedefi şekilsel ibadetlerin ötesinde kalbi temizlemek, ahlaklı bireyler yetiştirmek ve Allah sevgisini pekiştirmektir.</div><div class=\"trap-card\"><strong>Şebiarus Kelime Anlamı:</strong> Şebiarus bir yas günü değil, Mevlana&#39;nın ölümünü Hakk&#39;a kavuşma yani düğün gecesi olarak gördüğü neşeli bir vuslat gecesidir.</div><div class=\"trap-card\"><strong>Kurumların Çok Yönlülüğü:</strong> Tekke ve dergâhlar sadece dinî eğitim verilen yerler olmayıp aynı zamanda aşevi ve misafirhane gibi sosyal yardımlaşma işlevleri de görmüştür.</div><div class=\"trap-card\"><strong>Eserlerin Toplumsal Rolü:</strong> Mesnevi, Makalat ve Divan-ı Hikmet gibi eserler tasavvufi düşünceleri halka yayarak ahlaki değerlerin toplumda yerleşmesini sağlamıştır.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“Tasavvufi yorumlar, sevgi, hoşgörü ve güzel ahlak ilkeleriyle kültürümüzü zenginleştiren manevi rehberlerimizdir.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"topic\",\"header\":{\"grade\":\"7. Sınıf\",\"courseTitle\":\"Din Kültürü ve Ahlak Bilgisi\",\"unitTitle\":\"3.ÜNİTE – İslam Düşüncesinde Yorumlar\",\"title\":\"3. Kültürümüzdeki Tasavvufi Yorumlar\",\"subtitle\":\"Kültürümüzün şekillenmesinde rol oynayan tasavvufi yorumlar, mutasavvıflar ve toplumsal etkileri\",\"mottoOrQuote\":{\"label\":\"Mevlana'nın Öğüdü\",\"text\":\"Ya olduğun gibi görün, ya göründüğün gibi ol.\",\"source\":\"Mevlana Celaleddin Rumi\"}},\"concepts\":[{\"term\":\"Tasavvuf\",\"definition\":\"İnsanın kalbini kötü duygu ve düşüncelerden temizlemesini, Allah'a sevgi ve samimiyetle bağlanmasını amaçlayan bir yorum biçimidir.\",\"highlightKeyword\":\"yorum biçimidir\",\"color\":\"amber\"},{\"term\":\"Mutasavvıf\",\"definition\":\"İslam'ın ahlaki değerlerini ön plana çıkaran, insanları kötü davranışlardan uzaklaştırmaya ve böylece ahlaklı bireyler yetiştirmeye çalışan kimselerdir.\",\"highlightKeyword\":\"ahlaklı bireyler\",\"color\":\"emerald\"},{\"term\":\"Mevlevilik\",\"definition\":\"Mevlana Celaleddin Rumi'nin düşüncelerine dayanan, sema ayini ve hoşgörü temeliyle öne çıkan köklü bir tasavvufi yorumdur.\",\"highlightKeyword\":\"tasavvufi yorumdur\",\"color\":\"sky\"},{\"term\":\"Yesevilik\",\"definition\":\"Ahmed Yesevi'nin görüşlerine dayanan, Anadolu'nun İslamlaşmasında ve Türkistan coğrafyasında kültürel kimliğin oluşmasında belirleyici rol oynayan ekoldür.\",\"highlightKeyword\":\"belirleyici rol\",\"color\":\"rose\"},{\"term\":\"Alevilik Bektaşilik\",\"definition\":\"Hacı Bektaş Veli'nin düşünce mirasıyla şekillenen, sevgiyi, hoşgörüyü ve cem ibadetini esas alan önemli tasavvufi geleneklerden biridir.\",\"highlightKeyword\":\"tasavvufi geleneklerden\",\"color\":\"violet\"},{\"term\":\"Kadirilik\",\"definition\":\"Abdülkadir Geylani'nin öğretilerine dayanan, zikir ve manevi arınma pratikleriyle öne çıkan köklü tasavvufi akımlardan biridir.\",\"highlightKeyword\":\"tasavvufi akımlardan\",\"color\":\"orange\"},{\"term\":\"Nakşibendilik\",\"definition\":\"Kalbin Allah anılarak arındırılmasını amaçlayan, nefs terbiyesine ve sünnete bağlılığa büyük önem veren yaygın bir tasavvufi yoldur.\",\"highlightKeyword\":\"tasavvufi yoldur\",\"color\":\"amber\"},{\"term\":\"Tekke\",\"definition\":\"Tasavvufi görüşleri benimseyen insanların bir araya geldiği, ahlak ve adap kuralları ile dinî bilgilerin öğretildiği eğitim ve irfan kurumudur.\",\"highlightKeyword\":\"irfan kurumudur\",\"color\":\"emerald\"},{\"term\":\"Dergâh\",\"definition\":\"Mutasavvıfların ders verdiği, misafirlerin ağırlandığı ve toplumsal dayanışmanın en güzel örneklerinin sergilendiği huzur mekânlarıdır.\",\"highlightKeyword\":\"huzur mekânlarıdır\",\"color\":\"sky\"},{\"term\":\"Aşevi\",\"definition\":\"İhtiyaç sahibi insanlara her zaman ücretsiz sıcak yemek imkânı sunarak sosyal yardımlaşma geleneğini yaşatan tasavvufi kurumlardandır.\",\"highlightKeyword\":\"sosyal yardımlaşma\",\"color\":\"rose\"},{\"term\":\"Şebiarus\",\"definition\":\"Mevlana'nın ölüm gününü Yüce Allah'a kavuşma zamanı olarak gördüğü için düğün gecesi anlamında kullandığı özel anma törenidir.\",\"highlightKeyword\":\"düğün gecesi\",\"color\":\"violet\"},{\"term\":\"Mesnevi\",\"definition\":\"Mevlana Celaleddin Rumi tarafından yazılan, edebi ve tasavvufi hikayelerle ahlaki dersler veren en önemli eserlerden biridir.\",\"highlightKeyword\":\"ahlaki dersler\",\"color\":\"orange\"}],\"sections\":[{\"title\":\"1. Tasavvuf ve Tasavvufi Yorumların Anlamı\",\"subtitle\":\"Tasavvuf kavramının tanımı, amacı ve kültürümüzdeki temel yansımaları.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"Tasavvufun Temel Amacı\",\"text\":\"Tasavvuf, insanın kalbini kötü duygu ve düşüncelerden temizlemesini, Yüce Allah'a sevgi ve samimiyetle bağlanmasını amaçlayan bir yorum biçimidir. Bu anlayış, bireylerin iç dünyasını arındırarak onları olgunlaşmaya yönlendirir.\",\"highlightWords\":[\"kalbini kötü duygu\",\"sevgi ve samimiyetle\"]},{\"label\":\"Kültürümüzdeki Etkin Kolları\",\"text\":\"Kültürümüzde etkin olan tasavvufi yorumlar arasında Yesevilik, Kadirilik, Mevlevilik, Nakşibendilik ve Alevilik Bektaşilik yer alır. Bu kollar, farklı uygulama biçimleriyle toplumun manevi hayatına zenginlik katmıştır.\",\"highlightWords\":[\"Yesevilik, Kadirilik, Mevlevilik\",\"Nakşibendilik ve Alevilik\"]},{\"label\":\"Sanat ve Edebiyata Etkisi\",\"text\":\"Kültürümüzde edebiyat, mimari ve musiki gibi pek çok alanda tasavvufi yorumların derin izleri açıkça görülür. Sanatçılar eserlerinde ilahi aşkı, pevgamber sevgisini ve güzel ahlakı işlemişlerdir.\",\"highlightWords\":[\"edebiyat, mimari ve musiki\",\"derin izleri\"]},{\"label\":\"Anadolu'nun İslamlaşması\",\"text\":\"Ahmed Yesevi, Hacı Bektaş Veli ve Mevlana gibi mutasavvıfların görüşleri Anadolu'nun İslamlaşmasında belirleyici rol oynamıştır. Bu değerli şahsiyetler bölgenin kültürel kimliğinin oluşmasında da öncülük etmişlerdir.\",\"highlightWords\":[\"Ahmed Yesevi, Hacı Bektaş Veli\",\"Mevlana gibi mutasavvıfların\"]},{\"label\":\"Ahlaki Gelişime Katkısı\",\"text\":\"Ahlaklı bireyler yetiştirmeyi temel prensip kabul eden tasavvufi yorumlar, çeşitli uygulamalarla insanları iyiye ve güzele yönlendirmişlerdir. Bu çerçevede Mevlevilikteki sema ve Alevilik Bektaşilikteki semah önemli ritüellerdir.\",\"highlightWords\":[\"Ahlaklı bireyler yetiştirmeyi\"]}]},{\"title\":\"2. Tasavvufi Yorumların Kültürümüze Etkileri ve Kurumlar\",\"subtitle\":\"Tekke, zaviye, dergâh gibi mekânların toplumsal yardımlaşma ve eğitimdeki rolü.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"Manevi Eğitim Mekânları\",\"text\":\"Tasavvufi yorumların toplum hayatı üzerinde çok yönlü ve kalıcı etkileri olmuştur. Bu etkinin en çok görüldüğü yerler, aynı tasavvufi görüşleri benimseyen insanların bir araya geldiği tekke, zaviye ve dergâhlardır.\",\"highlightWords\":[\"toplum hayatı\"]},{\"label\":\"Ahlak ve Adap Eğitimi\",\"text\":\"Ahlak ve adap kurallarının öğretildiği bu kurumlar, toplumun manevi gelişimine ve birlik ruhuna büyük katkı sağlamıştır. İnsanlar buralarda görgü kurallarını ve kardeşlik bilincini uygulamalı olarak öğrenmişlerdir.\",\"highlightWords\":[\"Ahlak ve adap kurallarının\",\"manevi gelişimine\"]},{\"label\":\"Sosyal Yardımlaşma ve İhtiyaç Sahipleri\",\"text\":\"Müslüman olsun ya da olmasın ihtiyaç sahibi insanlar her zaman bu kurumlarda ücretsiz sıcak yemek ve barınma imkânı bulabilmiştir. Bu durum toplumsal dayanışma kültürünün güçlenmesini sağlamıştır.\",\"highlightWords\":[\"ücretsiz sıcak yemek\"]},{\"label\":\"Sosyal Hizmet Kurumları\",\"text\":\"Tasavvufi yorumlar; aşevi, misafirhane ve şifahane gibi mekânlar yoluyla önemli sosyal hizmetler üstlenmiştir. Bu kurumlar sayesinde kimsesizler korunmuş, hastalar tedavi edilmiş ve misafirler en iyi şekilde ağırlanmıştır.\"}]},{\"title\":\"3. Tasavvufi Düşüncenin Aktarılmasında Edebî Eserler\",\"subtitle\":\"Mesnevi, Divan-ı Hikmet ve Makalat gibi eserlerin kültürümüze katkıları.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Edebi Eserlerin Rolü\",\"text\":\"Tasavvufi düşüncelerin halka aktarılmasında edebi eserler son derece önemli bir rol üstlenmiştir. Bu eserler sayesinde derin tasavvufi konular herkesin anlayabileceği sade ve etkileyici bir dille anlatılmıştır.\",\"highlightWords\":[\"halka aktarılmasında\"]},{\"label\":\"Özel Nazım Biçimleri\",\"text\":\"Tasavvufi eserlerde ilahi, münacat ve naat gibi özel nazım biçimleri yaygın olarak kullanılmıştır. Bu nazım biçimleri aracılığıyla Allah ve peygamber sevgisi ile güzel ahlaka dair tavsiyeler dile getirilmiştir.\",\"highlightWords\":[\"peygamber sevgisi\"]},{\"label\":\"Önemli Tasavvufi Eserler\",\"text\":\"Mevlana'nın Mesnevi adlı eseri, Ahmed Yesevi'nin Divan-ı Hikmet'i, Hacı Bektaş Veli'nin Makalat'ı ve Abdülkadir Geylani'nin Fütûhu'l-Gayb adlı eserleri en çok bilinenler arasındadır. Bu eserler nesiller boyu insanlara rehberlik etmiştir.\",\"highlightWords\":[\"Mesnevi\",\"Divan-ı Hikmet\",\"Makalat\"]},{\"label\":\"Ahlaki Değerlerin Yerleşmesi\",\"text\":\"Yazılan bu kıymetli eserlerin ahlaki değerlerin toplumda kökleşmesine çok önemli katkıları olmuştur. İnsanlar bu kitaplardaki kıssalar ve öğütler vasıtasıyla kötü alışkanlıklardan uzak durmayı öğrenmişlerdir.\",\"highlightWords\":[\"ahlaki değerlerin toplumda\",\"önemli katkıları\"]}]},{\"title\":\"4. Mevlana Haftası ve Şebiarus Törenleri\",\"subtitle\":\"Mevlana Celaleddin Rumi'yi anma etkinlikleri ve Şebiarus'un anlamı.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"Mevlana Haftası Etkinlikleri\",\"text\":\"Mevlana Celaleddin Rumi, kültürümüzde derin izler bırakan en önemli mutasavvıflardandır. Onu anmak ve anlamak için ülkemizde her yıl 7-17 Aralık tarihleri arasında çeşitli kültürel etkinlikler düzenlenir.\",\"highlightWords\":[\"Mevlana Celaleddin Rumi\",\"7-17 Aralık tarihleri\"]},{\"label\":\"Hafta Boyunca Yapılanlar\",\"text\":\"Konferanslar, paneller ve sergiler aracılığıyla Mevlana'nın hayatı, düşünceleri ve evrensel mesajları anlatılır. Ayrıca Mesnevi okumaları, sema gösterileri yapılır ve belgeseller izlenir.\",\"highlightWords\":[\"Mesnevi okumaları\",\"sema gösterileri\"]},{\"label\":\"Şebiarus Gecesi\",\"text\":\"Mevlana, ölüm gününü Yüce Allah'a kavuşma zamanı olarak gördüğü için bu geceyi düğün gecesi anlamına gelen Şebiarus ismiyle ifade eder. Bu özel gece, onun felsefesindeki vuslat ve aşk anlayışını özetler.\",\"highlightWords\":[\"düğün gecesi\",\"Şebiarus\"]},{\"label\":\"Uluslararası Katılım\",\"text\":\"Mevlana Haftası'nda düzenlenen etkinliklerin başında 17 Aralık tarihinde yapılan Şebiarus töreni gelir. Dünyanın dört bir yanından gelen misafirler barış, sevgi ve insanlık üzerine sözleriyle tanınan Mevlana'yı anmak için bu törene katılır.\",\"highlightWords\":[\"Şebiarus töreni\"]}]}],\"comparisonTable\":{\"title\":\"Önemli Tasavvufi Yorumlar ve Kurucuları / Örnekleri Tablosu\",\"headers\":[\"Tasavvufi Yorum\",\"Öncü Şahsiyet\",\"Önemli Eser / Temel Uygulama\"],\"rows\":[[\"Mevlevilik\",\"Mevlana Celaleddin Rumi\",\"Mesnevi eseri ve sema ayini uygulaması.\"],[\"Yesevilik\",\"Ahmed Yesevi\",\"Divan-ı Hikmet eseri ve hikmetli sözler.\"],[\"Alevilik Bektaşilik\",\"Hacı Bektaş Veli\",\"Makalat eseri ve cem ile semah uygulaması.\"],[\"Kadirilik\",\"Abdülkadir Geylani\",\"Fütûhu'l-Gayb eseri ve zikir pratikleri.\"]]},\"criticalPoints\":[{\"title\":\"Tasavvufun Temel Amacı\",\"description\":\"Tasavvufi yorumların temel hedefi şekilsel ibadetlerin ötesinde kalbi temizlemek, ahlaklı bireyler yetiştirmek ve Allah sevgisini pekiştirmektir.\"},{\"title\":\"Şebiarus Kelime Anlamı\",\"description\":\"Şebiarus bir yas günü değil, Mevlana'nın ölümünü Hakk'a kavuşma yani düğün gecesi olarak gördüğü neşeli bir vuslat gecesidir.\"},{\"title\":\"Kurumların Çok Yönlülüğü\",\"description\":\"Tekke ve dergâhlar sadece dinî eğitim verilen yerler olmayıp aynı zamanda aşevi ve misafirhane gibi sosyal yardımlaşma işlevleri de görmüştür.\"},{\"title\":\"Eserlerin Toplumsal Rolü\",\"description\":\"Mesnevi, Makalat ve Divan-ı Hikmet gibi eserler tasavvufi düşünceleri halka yayarak ahlaki değerlerin toplumda yerleşmesini sağlamıştır.\"}],\"notebookNotes\":[{\"groupTitle\":\"Tasavvuf ve Temel Kavramlar\",\"points\":[\"Tasavvuf, kalbi kötü duygulardan arındırarak Allah'a sevgiyle bağlanmayı amaçlar.\",\"Mutasavvıf, İslam ahlakını yayan ve iyi insan yetiştirmeyi amaçlayan kimsedir.\",\"Yesevilik, Mevlevilik, Kadirilik, Nakşibendilik kültürümüzdeki tasavvufi yorumlardır.\"]},{\"groupTitle\":\"Tasavvufi Eserler ve Kurumlar\",\"points\":[\"Mevlana'nın Mesnevi, Ahmed Yesevi'nin Divan-ı Hikmet eseri çok önemlidir.\",\"Tekke ve dergâhlarda ahlak, adap kuralları öğretilir ve yardımlaşma yapılır.\",\"Aşevi ve misafirhaneler toplumsal dayanışmayı güçlendiren kurumlardır.\"]},{\"groupTitle\":\"Mevlana ve Şebiarus\",\"points\":[\"Her yıl 7-17 Aralık tarihleri arasında Mevlana Haftası etkinlikleri düzenlenir.\",\"Şebiarus, Mevlana'nın ölüm günü olan ve düğün gecesi anlamına gelen törendir.\"]}],\"footerQuote\":\"Tasavvufi yorumlar, sevgi, hoşgörü ve güzel ahlak ilkeleriyle kültürümüzü zenginleştiren manevi rehberlerimizdir.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T15:11:24.550Z"
+}

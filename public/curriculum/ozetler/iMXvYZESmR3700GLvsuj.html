@@ -1,821 +1,419 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>7. Sınıf Din Kültürü - Varlıklar Âlemi ve Melekler</title>
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- FontAwesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        meb: {
-                            50: '#f0fdf4',
-                            100: '#dcfce7',
-                            500: '#10b981',
-                            600: '#059669',
-                            700: '#047857',
-                            800: '#065f46',
-                            900: '#064e3b',
-                        },
-                        gold: {
-                            400: '#fbbf24',
-                            500: '#f59e0b',
-                            600: '#d97706',
-                        }
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        arabic: ['Amiri', 'serif'],
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        .custom-scrollbar::-webkit-scrollbar {
-            width: 6px;
-            height: 6px;
-        }
-        .custom-scrollbar::-webkit-scrollbar-track {
-            background: #f1f1f1;
-            border-radius: 4px;
-        }
-        .custom-scrollbar::-webkit-scrollbar-thumb {
-            background: #10b981;
-            border-radius: 4px;
-        }
-        .tab-btn.active {
-            background-color: #047857;
-            color: white;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1. Varlıklar Âlemi — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
 </head>
-<body class="bg-slate-50 text-slate-800 font-sans min-h-screen flex flex-col justify-between selection:bg-emerald-200 selection:text-emerald-900">
-
-    <!-- HEADER / AKILLI TAHTA BAŞLIĞI -->
-    <header class="bg-gradient-to-r from-meb-900 via-meb-800 to-meb-700 text-white shadow-lg border-b-4 border-gold-500 sticky top-0 z-50">
-        <div class="max-w-7xl mx-auto px-4 py-3 sm:px-6 lg:px-8 flex flex-wrap justify-between items-center">
-            <div class="flex items-center space-x-3">
-                <div class="bg-white/10 p-2.5 rounded-xl backdrop-blur-md border border-white/20">
-                    <i class="fa-solid font-bold text-2xl text-gold-400 fa-book-quran"></i>
-                </div>
-                <div>
-                    <div class="flex items-center space-x-2">
-                        <span class="bg-gold-500 text-slate-900 text-xs font-bold px-2 py-0.5 rounded uppercase tracking-wider">7. SINIF</span>
-                        <span class="text-xs text-emerald-200 font-medium">1. Ünite: Melek ve Ahiret İnancı</span>
-                    </div>
-                    <h1 class="text-xl sm:text-2xl font-bold tracking-tight text-white">1.1. VARLIKLAR ÂLEMİ</h1>
-                </div>
-            </div>
-            
-            <!-- Hızlı Bilgi Rozetleri -->
-            <div class="hidden md:flex items-center space-x-3 text-xs">
-                <span class="bg-emerald-950/60 text-emerald-200 px-3 py-1.5 rounded-lg border border-emerald-500/30 flex items-center">
-                    <i class="fa-solid fa-eye-slash mr-1.5 text-gold-400"></i> Gayb Âlemi
-                </span>
-                <span class="bg-emerald-950/60 text-emerald-200 px-3 py-1.5 rounded-lg border border-emerald-500/30 flex items-center">
-                    <i class="fa-solid fa-feather-pointed mr-1.5 text-gold-400"></i> Melekler & Görevleri
-                </span>
-            </div>
-        </div>
-
-        <!-- İNTERAKTİF NAVİGASYON SEKME BAR --->
-        <div class="bg-meb-950/80 backdrop-blur-md px-4 py-2 border-t border-emerald-800/50">
-            <div class="max-w-7xl mx-auto flex space-x-2 overflow-x-auto custom-scrollbar pb-1 sm:pb-0">
-                <button onclick="switchTab('ozet')" id="tab-ozet" class="tab-btn active px-4 py-2 rounded-lg text-sm font-semibold whitespace-nowrap transition-all flex items-center space-x-2">
-                    <i class="fa-solid fa-layer-group"></i> <span>Varlıklar Âlemi & Gayb</span>
-                </button>
-                <button onclick="switchTab('melekler')" id="tab-melekler" class="tab-btn bg-white/5 text-emerald-100 hover:bg-white/10 px-4 py-2 rounded-lg text-sm font-semibold whitespace-nowrap transition-all flex items-center space-x-2">
-                    <i class="fa-solid fa-wand-magic-sparkles"></i> <span>Melekler ve Özellikleri</span>
-                </button>
-                <button onclick="switchTab('dort-melek')" id="tab-dort-melek" class="tab-btn bg-white/5 text-emerald-100 hover:bg-white/10 px-4 py-2 rounded-lg text-sm font-semibold whitespace-nowrap transition-all flex items-center space-x-2">
-                    <i class="fa-solid fa-hands-praying"></i> <span>Dört Büyük Melek ve Diğerleri</span>
-                </button>
-                <button onclick="switchTab('adem-kissasi')" id="tab-adem-kissasi" class="tab-btn bg-white/5 text-emerald-100 hover:bg-white/10 px-4 py-2 rounded-lg text-sm font-semibold whitespace-nowrap transition-all flex items-center space-x-2">
-                    <i class="fa-solid fa-scroll"></i> <span>Hz. Âdem Kıssası & Şeytan</span>
-                </button>
-                <button onclick="switchTab('ayethadis')" id="tab-ayethadis" class="tab-btn bg-white/5 text-emerald-100 hover:bg-white/10 px-4 py-2 rounded-lg text-sm font-semibold whitespace-nowrap transition-all flex items-center space-x-2">
-                    <i class="fa-solid fa-quote-left"></i> <span>Ayet ve Hadis Kutusu</span>
-                </button>
-                <button onclick="switchTab('interaktif')" id="tab-interaktif" class="tab-btn bg-gold-500/20 text-gold-400 hover:bg-gold-500/30 border border-gold-500/30 px-4 py-2 rounded-lg text-sm font-semibold whitespace-nowrap transition-all flex items-center space-x-2">
-                    <i class="fa-solid fa-gamepad"></i> <span>Akıllı Tahta Etkinliği</span>
-                </button>
-            </div>
-        </div>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Din Kültürü ve Ahlak Bilgisi</div>
+      <div class="title-area">
+        <div class="title-banner">1. Varlıklar Âlemi</div>
+        <div class="subtitle-banner">✨ Kâinattaki görünen ve görünmeyen varlıklar ile melekler ve cinler âleminin yapısı</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Ayet Meali:</strong> “Gaybın anahtarları yalnızca O&#39;nun katındadır. Onları ancak O bilir. Karada ve denizde olanı da bilir.” <em>(Enam suresi, 59. ayet)</em></div>
     </header>
-
-    <!-- ANA İÇERİK ALANI -->
-    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex-grow">
-
-        <!-- SEKME 1: VARLIKLAR ÂLEMİ VE GAYB -->
-        <section id="sec-ozet" class="space-y-6">
-            
-            <!-- KAZANIM MADDELERİ -->
-            <div class="bg-white rounded-2xl p-5 shadow-sm border border-emerald-100 flex flex-col md:flex-row items-stretch gap-4">
-                <div class="bg-emerald-50 text-emerald-800 rounded-xl p-4 flex items-center justify-center min-w-[180px] border border-emerald-200">
-                    <div class="text-center">
-                        <i class="fa-solid fa-bullseye text-3xl text-emerald-600 mb-1"></i>
-                        <h3 class="font-bold text-sm">ÜNİTE KAZANIMLARI</h3>
-                    </div>
-                </div>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-3 flex-grow">
-                    <div class="flex items-start space-x-3 bg-slate-50 p-3 rounded-xl">
-                        <i class="fa-solid fa-check-circle text-emerald-600 mt-1"></i>
-                        <span class="text-xs font-medium text-slate-700">Varlıklar âlemini görülebilen ve görülemeyen (gayb) olarak sınıflandırır.</span>
-                    </div>
-                    <div class="flex items-start space-x-3 bg-slate-50 p-3 rounded-xl">
-                        <i class="fa-solid fa-check-circle text-emerald-600 mt-1"></i>
-                        <span class="text-xs font-medium text-slate-700">Melek, cin ve şeytanın varlık yapılarını Kur'an ve hadislere göre açıklar.</span>
-                    </div>
-                    <div class="flex items-start space-x-3 bg-slate-50 p-3 rounded-xl">
-                        <i class="fa-solid fa-check-circle text-emerald-600 mt-1"></i>
-                        <span class="text-xs font-medium text-slate-700">Meleklerin özelliklerini ve görevlerini temel kaynaklara dayanarak öğrenir.</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- VARLIK KAVRAMI VE SINIFLANDIRMA KARTLARI -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
-                
-                <!-- Kategori 1 -->
-                <div class="bg-white rounded-2xl p-5 shadow-sm border-t-4 border-blue-500 flex flex-col justify-between hover:shadow-md transition">
-                    <div>
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-xs font-bold text-blue-600 bg-blue-50 px-2.5 py-1 rounded-full uppercase">1. Doğrudan Algılanan</span>
-                            <i class="fa-solid fa-eye text-blue-500 text-xl"></i>
-                        </div>
-                        <h3 class="font-bold text-slate-800 text-base mb-2">Gözle Görülebilen Varlıklar</h3>
-                        <p class="text-xs text-slate-600 mb-4">Beş duyu organımızla doğrudan algılayabildiğimiz somut varlıklardır.</p>
-                        <div class="flex flex-wrap gap-1.5">
-                            <span class="bg-slate-100 text-slate-700 text-xs px-2.5 py-1 rounded-md font-medium">Güneş / Ay</span>
-                            <span class="bg-slate-100 text-slate-700 text-xs px-2.5 py-1 rounded-md font-medium">Dağlar / Denizler</span>
-                            <span class="bg-slate-100 text-slate-700 text-xs px-2.5 py-1 rounded-md font-medium">Bitkiler</span>
-                            <span class="bg-slate-100 text-slate-700 text-xs px-2.5 py-1 rounded-md font-medium">Hayvanlar (Kedi)</span>
-                            <span class="bg-slate-100 text-slate-700 text-xs px-2.5 py-1 rounded-md font-medium">İnsan</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Kategori 2 -->
-                <div class="bg-white rounded-2xl p-5 shadow-sm border-t-4 border-indigo-500 flex flex-col justify-between hover:shadow-md transition">
-                    <div>
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-xs font-bold text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded-full uppercase">2. Araçlarla Algılanan</span>
-                            <i class="fa-solid fa-microscope text-indigo-500 text-xl"></i>
-                        </div>
-                        <h3 class="font-bold text-slate-800 text-base mb-2">Teknoloji ile Tespit Edilenler</h3>
-                        <p class="text-xs text-slate-600 mb-4">Gözle doğrudan görülemeyip teknolojik araçlarla algılananlar.</p>
-                        <div class="space-y-2 text-xs">
-                            <div class="bg-indigo-50/50 p-2 rounded-lg flex items-center space-x-2">
-                                <i class="fa-solid fa-bacteria text-indigo-600"></i>
-                                <span><b>Mikroskop:</b> Mikroorganizmalar (Mikroplar)</span>
-                            </div>
-                            <div class="bg-indigo-50/50 p-2 rounded-lg flex items-center space-x-2">
-                                <i class="fa-solid fa-user-astronaut text-indigo-600"></i>
-                                <span><b>Teleskop:</b> Uzaktaki Yıldızlar</span>
-                            </div>
-                            <div class="bg-indigo-50/50 p-2 rounded-lg flex items-center space-x-2">
-                                <i class="fa-solid fa-wifi text-indigo-600"></i>
-                                <span><b>Cihazlar:</b> Kablosuz Ağ Dalgaları</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Kategori 3 -->
-                <div class="bg-white rounded-2xl p-5 shadow-sm border-t-4 border-purple-500 flex flex-col justify-between hover:shadow-md transition">
-                    <div>
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-xs font-bold text-purple-600 bg-purple-50 px-2.5 py-1 rounded-full uppercase">3. Hissedilen Duygular</span>
-                            <i class="fa-solid fa-heart text-purple-500 text-xl"></i>
-                        </div>
-                        <h3 class="font-bold text-slate-800 text-base mb-2">Soyut Kavramlar</h3>
-                        <p class="text-xs text-slate-600 mb-4">Gözle görülemediği halde akıl ve duygu ile varlığı kabul edilenler.</p>
-                        <div class="flex flex-wrap gap-1.5">
-                            <span class="bg-purple-50 text-purple-700 text-xs px-2.5 py-1 rounded-md font-medium">Akıl</span>
-                            <span class="bg-purple-50 text-purple-700 text-xs px-2.5 py-1 rounded-md font-medium">Sevgi</span>
-                            <span class="bg-purple-50 text-purple-700 text-xs px-2.5 py-1 rounded-md font-medium">Merhamet</span>
-                            <span class="bg-purple-50 text-purple-700 text-xs px-2.5 py-1 rounded-md font-medium">Zekâ</span>
-                        </div>
-                        <p class="text-[11px] text-slate-400 mt-3 italic">* Bir şeyin var olması için mutlaka gözle görülmesi gerekmez.</p>
-                    </div>
-                </div>
-
-                <!-- Kategori 4 -->
-                <div class="bg-white rounded-2xl p-5 shadow-sm border-t-4 border-emerald-600 flex flex-col justify-between hover:shadow-md transition bg-gradient-to-b from-emerald-50/30 to-white">
-                    <div>
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-xs font-bold text-emerald-700 bg-emerald-100 px-2.5 py-1 rounded-full uppercase">4. Gayb Âlemi</span>
-                            <i class="fa-solid fa-eye-slash text-emerald-600 text-xl"></i>
-                        </div>
-                        <h3 class="font-bold text-slate-800 text-base mb-2">Görülemeyen Varlıklar</h3>
-                        <p class="text-xs text-slate-600 mb-4">Duyularla ve teknolojiyle algılanamayan, bilgisi vahiyden alınan varlıklar.</p>
-                        <div class="space-y-1.5">
-                            <div class="bg-emerald-600 text-white text-xs px-3 py-1.5 rounded-lg font-bold flex justify-between items-center">
-                                <span>MELEKLER</span> <span class="text-[10px] font-normal bg-emerald-800 px-1.5 py-0.5 rounded">Nurdan</span>
-                            </div>
-                            <div class="bg-emerald-700 text-white text-xs px-3 py-1.5 rounded-lg font-bold flex justify-between items-center">
-                                <span>CİNLER</span> <span class="text-[10px] font-normal bg-emerald-900 px-1.5 py-0.5 rounded">Ateşten</span>
-                            </div>
-                            <div class="bg-slate-800 text-white text-xs px-3 py-1.5 rounded-lg font-bold flex justify-between items-center">
-                                <span>ŞEYTAN</span> <span class="text-[10px] font-normal bg-slate-950 px-1.5 py-0.5 rounded">Aslen Cin</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- DETAY KUTUSU: GAYB KAVRAMI VE ÂLEM TANIMI -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <!-- Âlem Tanımı -->
-                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
-                    <div class="w-12 h-12 bg-emerald-100 text-emerald-700 rounded-xl flex items-center justify-center text-xl mb-4 font-bold">
-                        Â
-                    </div>
-                    <h3 class="text-lg font-bold text-slate-800 mb-2">Âlem Nedir?</h3>
-                    <p class="text-sm text-slate-600 leading-relaxed">
-                        Allah'ın (c.c.) yarattığı, <b>duyu organları ve akılla bilinebilen</b> veya <b>var olduğu düşünülebilen</b> bütün varlıklara <span class="text-emerald-700 font-bold">âlem</span> adı verilir.
-                    </p>
-                </div>
-
-                <!-- Gayb Kavramı -->
-                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
-                    <div class="w-12 h-12 bg-amber-100 text-amber-700 rounded-xl flex items-center justify-center text-xl mb-4 font-bold">
-                        G
-                    </div>
-                    <h3 class="text-lg font-bold text-slate-800 mb-2">Gayb (Gaip) Nedir?</h3>
-                    <p class="text-sm text-slate-600 leading-relaxed">
-                        Sözlükte <b>"görünmez âlem, göz önünde olmayan, nerede olduğu bilinmeyen"</b> anlamlarına gelir. Gelecek zaman ve gelecekte gerçekleşecek olaylar da gayb olarak adlandırılır.
-                    </p>
-                </div>
-
-                <!-- Gaybın Bilgisi -->
-                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
-                    <div class="w-12 h-12 bg-blue-100 text-blue-700 rounded-xl flex items-center justify-center text-xl mb-4 font-bold">
-                        <i class="fa-solid fa-key"></i>
-                    </div>
-                    <h3 class="text-lg font-bold text-slate-800 mb-2">Gaybın Bilgi Kaynağı</h3>
-                    <p class="text-sm text-slate-600 leading-relaxed">
-                        Gaybı <b>yalnızca Allah (c.c.) bilir.</b> İnsanlar bilemez. Peygamberler ancak Allah'ın bildirdiği kadarıyla haberdar olur. Gayb âlemi hakkındaki temel kaynağımız <b>Kur'an ve Sünnettir.</b>
-                    </p>
-                </div>
-            </div>
-
-            <!-- SINAV İPUCU / UNUTMAYALIM -->
-            <div class="bg-gradient-to-r from-amber-500 to-gold-500 rounded-2xl p-5 text-white shadow-md flex items-center space-x-4">
-                <div class="bg-white/20 p-4 rounded-xl text-3xl shrink-0">
-                    <i class="fa-solid fa-lightbulb"></i>
-                </div>
-                <div>
-                    <h4 class="font-bold text-lg">💡 Unutmayalım! (Önemli Sınav Notu)</h4>
-                    <p class="text-sm text-amber-50">
-                        Cinler tıpkı insanlar gibi <b>Allah'a kulluk etmekle yükümlüdürler</b> (Zariyat 56). İnkar edenleri ve iman edenleri vardır. <b>"Cinlerle iletişim kurup gelecekten haber aldığını iddia eden kişilere inanmak doğru değildir."</b>
-                    </p>
-                </div>
-            </div>
-
-        </section>
-
-        <!-- SEKME 2: MELEKLER VE ÖZELLİKLERİ -->
-        <section id="sec-melekler" class="hidden space-y-6">
-            <div class="bg-white rounded-2xl p-6 shadow-sm border border-emerald-100">
-                <div class="flex items-center space-x-3 mb-6">
-                    <div class="bg-emerald-100 text-emerald-700 p-3 rounded-xl">
-                        <i class="fa-solid fa-wand-magic-sparkles text-2xl"></i>
-                    </div>
-                    <div>
-                        <h2 class="text-xl font-bold text-slate-800">Meleklerin Temel Özellikleri</h2>
-                        <p class="text-xs text-slate-500">Ayet ve Hadislere göre meleklerin yaratılış ve yaşam özellikleri</p>
-                    </div>
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                    
-                    <!-- Özellik 1 -->
-                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex items-start space-x-3">
-                        <div class="bg-emerald-600 text-white rounded-lg p-2.5 shrink-0">
-                            <i class="fa-solid fa-sun text-lg"></i>
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-sm text-slate-800">Nurdan Yaratılmışlardır</h4>
-                            <p class="text-xs text-slate-600 mt-1">İnsanlar topraktan, cinler yalın ateşten, melekler ise nurdan yaratılmıştır (Müslim).</p>
-                        </div>
-                    </div>
-
-                    <!-- Özellik 2 -->
-                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex items-start space-x-3">
-                        <div class="bg-emerald-600 text-white rounded-lg p-2.5 shrink-0">
-                            <i class="fa-solid fa-bolt text-lg"></i>
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-sm text-slate-800">Çok Hızlı ve Güçlüdürler</h4>
-                            <p class="text-xs text-slate-600 mt-1">Allah'ın emrettiği görevleri anında ve büyük bir güçle yerine getirirler.</p>
-                        </div>
-                    </div>
-
-                    <!-- Özellik 3 -->
-                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex items-start space-x-3">
-                        <div class="bg-emerald-600 text-white rounded-lg p-2.5 shrink-0">
-                            <i class="fa-solid fa-ban text-lg"></i>
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-sm text-slate-800">Yeme-İçme İhtiyaçları Yoktur</h4>
-                            <p class="text-xs text-slate-600 mt-1">Uyuma, dinlenme, acıkma, susama gibi insani fizyolojik ihtiyaçları bulunmaz.</p>
-                        </div>
-                    </div>
-
-                    <!-- Özellik 4 -->
-                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex items-start space-x-3">
-                        <div class="bg-emerald-600 text-white rounded-lg p-2.5 shrink-0">
-                            <i class="fa-solid fa-venus-mars text-lg"></i>
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-sm text-slate-800">Cinsiyetleri Yoktur</h4>
-                            <p class="text-xs text-slate-600 mt-1">Meleklerde erkeklik veya dişilik gibi cinsiyet kavramları bulunmaz.</p>
-                        </div>
-                    </div>
-
-                    <!-- Özellik 5 -->
-                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex items-start space-x-3">
-                        <div class="bg-emerald-600 text-white rounded-lg p-2.5 shrink-0">
-                            <i class="fa-solid fa-code-branch text-lg"></i>
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-sm text-slate-800">İradeleri Yoktur (Günah İşlemezler)</h4>
-                            <p class="text-xs text-slate-600 mt-1">Kendi iradeleriyle karar veremezler. Allah ne emrederse aynen yaparlar (Tahrim 6).</p>
-                        </div>
-                    </div>
-
-                    <!-- Özellik 6 -->
-                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex items-start space-x-3">
-                        <div class="bg-emerald-600 text-white rounded-lg p-2.5 shrink-0">
-                            <i class="fa-solid fa-calculator text-lg"></i>
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-sm text-slate-800">Sayılarını Yalnızca Allah Bilir</h4>
-                            <p class="text-xs text-slate-600 mt-1">Evrende meleklerin sayısını tam olarak ancak Yüce Allah bilir.</p>
-                        </div>
-                    </div>
-
-                    <!-- Özellik 7 -->
-                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex items-start space-x-3">
-                        <div class="bg-emerald-600 text-white rounded-lg p-2.5 shrink-0">
-                            <i class="fa-solid fa-user-gear text-lg"></i>
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-sm text-slate-800">Farklı Suretlere Bürünebilirler</h4>
-                            <p class="text-xs text-slate-600 mt-1">Allah'ın izniyle insan kılığına girebilirler (Örn: Cebrail'in Hz. Meryem'e insan şeklinde görünmesi).</p>
-                        </div>
-                    </div>
-
-                    <!-- Özellik 8 -->
-                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex items-start space-x-3">
-                        <div class="bg-emerald-600 text-white rounded-lg p-2.5 shrink-0">
-                            <i class="fa-solid fa-hands-holding-child text-lg"></i>
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-sm text-slate-800">Müminlere Dua Ederler</h4>
-                            <p class="text-xs text-slate-600 mt-1">İnanan insanların iyiliği, bağışlanması ve ilim öğrenenler için rıza kanatlarını indirirler.</p>
-                        </div>
-                    </div>
-
-                    <!-- Özellik 9 -->
-                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex items-start space-x-3">
-                        <div class="bg-emerald-600 text-white rounded-lg p-2.5 shrink-0">
-                            <i class="fa-solid fa-hourglass-start text-lg"></i>
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-sm text-slate-800">İnsanlardan Önce Yaratılmışlardır</h4>
-                            <p class="text-xs text-slate-600 mt-1">Hz. Âdem yaratılmadan önce melekler var idiler ve Allah'ı tespih ediyorlardı.</p>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- SEKME 3: DÖRT BÜYÜK MELEK VE DİĞERLERİ -->
-        <section id="sec-dort-melek" class="hidden space-y-6">
-            
-            <h2 class="text-lg font-bold text-slate-800 border-l-4 border-gold-500 pl-3">Dört Büyük Melek ve Özel Görevleri</h2>
-
-            <!-- DÖRT BÜYÜK MELEK İNTERAKTİF KARTLARI -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
-                
-                <!-- CEBRAİL (AS) -->
-                <div class="bg-white rounded-2xl p-5 shadow-sm border border-emerald-200 flex flex-col justify-between hover:border-emerald-500 transition">
-                    <div>
-                        <div class="w-12 h-12 bg-emerald-100 text-emerald-800 rounded-xl flex items-center justify-center font-bold text-xl mb-3">
-                            <i class="fa-solid fa-envelope-open-text"></i>
-                        </div>
-                        <h3 class="text-lg font-bold text-emerald-950">CEBRAİL (a.s.)</h3>
-                        <span class="inline-block bg-emerald-100 text-emerald-800 text-[11px] font-bold px-2 py-0.5 rounded mb-3">Vahiy Meleği</span>
-                        <p class="text-xs text-slate-600 leading-relaxed mb-4">
-                            Allah'ın (c.c.) emir ve yasaklarını peygamberlere bildirmekle görevli melektir.
-                        </p>
-                    </div>
-                    <div class="bg-slate-50 p-3 rounded-xl border border-slate-100">
-                        <span class="text-[11px] text-slate-500 font-semibold block mb-1">Kur'an'daki Diğer İsimleri:</span>
-                        <div class="flex flex-wrap gap-1">
-                            <span class="text-[10px] bg-white border border-slate-200 px-2 py-0.5 rounded font-medium text-slate-700">Cibril</span>
-                            <span class="text-[10px] bg-white border border-slate-200 px-2 py-0.5 rounded font-medium text-slate-700">Ruhulkudüs</span>
-                            <span class="text-[10px] bg-white border border-slate-200 px-2 py-0.5 rounded font-medium text-slate-700">Ruhulemin</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- AZRAİL (AS) -->
-                <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200 flex flex-col justify-between hover:border-slate-400 transition">
-                    <div>
-                        <div class="w-12 h-12 bg-slate-100 text-slate-800 rounded-xl flex items-center justify-center font-bold text-xl mb-3">
-                            <i class="fa-solid fa-heart-pulse"></i>
-                        </div>
-                        <h3 class="text-lg font-bold text-slate-900">AZRAİL (a.s.)</h3>
-                        <span class="inline-block bg-slate-100 text-slate-800 text-[11px] font-bold px-2 py-0.5 rounded mb-3">Ölüm Meleği</span>
-                        <p class="text-xs text-slate-600 leading-relaxed mb-4">
-                            Ölüm vakti (ecreli) gelen canlıların ruhunu ve canını almakla görevlidir.
-                        </p>
-                    </div>
-                    <div class="bg-slate-50 p-3 rounded-xl border border-slate-100">
-                        <span class="text-[11px] text-slate-500 font-semibold block mb-1">Kur'an ve Hadislerdeki Adı:</span>
-                        <span class="text-[11px] bg-white border border-slate-200 px-2 py-0.5 rounded font-bold text-slate-700">Melekülmevt</span>
-                    </div>
-                </div>
-
-                <!-- MİKÂİL (AS) -->
-                <div class="bg-white rounded-2xl p-5 shadow-sm border border-blue-200 flex flex-col justify-between hover:border-blue-500 transition">
-                    <div>
-                        <div class="w-12 h-12 bg-blue-100 text-blue-800 rounded-xl flex items-center justify-center font-bold text-xl mb-3">
-                            <i class="fa-solid fa-cloud-sun-rain"></i>
-                        </div>
-                        <h3 class="text-lg font-bold text-blue-950">MİKÂİL (a.s.)</h3>
-                        <span class="inline-block bg-blue-100 text-blue-800 text-[11px] font-bold px-2 py-0.5 rounded mb-3">Tabiat ve Rızık Meleği</span>
-                        <p class="text-xs text-slate-600 leading-relaxed mb-4">
-                            Tüm canlıların rızıklarının dağıtılması, yağmur yağması, bitkilerin gelişmesi gibi doğa olaylarıyla görevlidir.
-                        </p>
-                    </div>
-                    <div class="bg-slate-50 p-3 rounded-xl border border-slate-100 text-[11px] text-slate-600">
-                        <i class="fa-solid fa-wheat-awn text-amber-500 mr-1"></i> Rızık ve Tabiat Olayları
-                    </div>
-                </div>
-
-                <!-- İSRAFİL (AS) -->
-                <div class="bg-white rounded-2xl p-5 shadow-sm border border-amber-200 flex flex-col justify-between hover:border-amber-500 transition">
-                    <div>
-                        <div class="w-12 h-12 bg-amber-100 text-amber-800 rounded-xl flex items-center justify-center font-bold text-xl mb-3">
-                            <i class="fa-solid fa-bullhorn"></i>
-                        </div>
-                        <h3 class="text-lg font-bold text-amber-950">İSRAFİL (a.s.)</h3>
-                        <span class="inline-block bg-amber-100 text-amber-800 text-[11px] font-bold px-2 py-0.5 rounded mb-3">Sûr Meleği</span>
-                        <p class="text-xs text-slate-600 leading-relaxed mb-4">
-                            Kıyametin kopması ve ölümden sonra diriliş (haşr) esnasında olmak üzere <b>iki kez Sûra üflemekle</b> görevlidir.
-                        </p>
-                    </div>
-                    <div class="bg-slate-50 p-3 rounded-xl border border-slate-100 text-[11px] text-slate-600">
-                        <i class="fa-solid fa-rotate-right text-amber-600 mr-1"></i> 2 Kez Sûra Üfler
-                    </div>
-                </div>
-
-            </div>
-
-            <h2 class="text-lg font-bold text-slate-800 border-l-4 border-emerald-500 pl-3 pt-4">Diğer Görevli Melekler</h2>
-
-            <!-- DİĞER MELEKLER -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-                
-                <!-- Kiramen Katibin -->
-                <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-200 flex items-start space-x-4">
-                    <div class="bg-purple-100 text-purple-700 p-4 rounded-xl text-2xl shrink-0">
-                        <i class="fa-solid fa-pen-fancy"></i>
-                    </div>
-                    <div>
-                        <div class="flex items-center space-x-2">
-                            <h3 class="font-bold text-slate-800 text-base">Kiramen Kâtibin</h3>
-                            <span class="text-xs bg-purple-50 text-purple-700 px-2 py-0.5 rounded font-semibold">Değerli Yazıcılar</span>
-                        </div>
-                        <p class="text-xs text-slate-600 mt-2 leading-relaxed">
-                            İnsanın <b>sağında ve solında</b> bulunurlar. Kişinin yaptığı bütün iyi (sevap) ve kötü (günah) davranışları kayıt altına alarak <b>amel defterine</b> yazmakla görevlidirler.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Münker ve Nekir -->
-                <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-200 flex items-start space-x-4">
-                    <div class="bg-rose-100 text-rose-700 p-4 rounded-xl text-2xl shrink-0">
-                        <i class="fa-solid fa-clipboard-question"></i>
-                    </div>
-                    <div>
-                        <div class="flex items-center space-x-2">
-                            <h3 class="font-bold text-slate-800 text-base">Münker ve Nekir</h3>
-                            <span class="text-xs bg-rose-50 text-rose-700 px-2 py-0.5 rounded font-semibold">Sorgu Melekleri</span>
-                        </div>
-                        <p class="text-xs text-slate-600 mt-2 leading-relaxed">
-                            Vefat edip kabre konulan insanları, kabir hayatında <b>sorguya çekmekle görevli</b> meleklerdir. İman ve ameller hakkında sorular sorarlar.
-                        </p>
-                    </div>
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- SEKME 4: HZ. ÂDEM KISSASI VE ŞEYTAN -->
-        <section id="sec-adem-kissasi" class="hidden space-y-6">
-            <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
-                <div class="flex items-center space-x-3 mb-6 border-b pb-4">
-                    <div class="bg-amber-100 text-amber-800 p-3 rounded-xl">
-                        <i class="fa-solid fa-monument text-2xl"></i>
-                    </div>
-                    <div>
-                        <h2 class="text-xl font-bold text-slate-800">Hz. Âdem Kıssası ve İblis'in İsyanı</h2>
-                        <p class="text-xs text-slate-500">İnsanın yaratılışı, meleklerin saygısı ve Şeytan'ın kibirlenmesi</p>
-                    </div>
-                </div>
-
-                <!-- AKIŞ ÇİZELGESİ / ADIMLAR -->
-                <div class="relative border-l-2 border-emerald-500 ml-4 pl-6 space-y-8">
-                    
-                    <!-- Adım 1 -->
-                    <div class="relative">
-                        <span class="absolute -left-9 top-0 w-6 h-6 rounded-full bg-emerald-600 text-white flex items-center justify-center text-xs font-bold">1</span>
-                        <h4 class="font-bold text-slate-800 text-sm">İnsanın Halife Olarak Yaratılışı</h4>
-                        <p class="text-xs text-slate-600 mt-1">
-                            Allah (c.c.) ilk insan ve ilk peygamber olan Hz. Âdem'i <b>topraktan yarattı</b>. Meleklere: <i>"Ben yeryüzünde bir halife yaratacağım"</i> dedi.
-                        </p>
-                    </div>
-
-                    <!-- Adım 2 -->
-                    <div class="relative">
-                        <span class="absolute -left-9 top-0 w-6 h-6 rounded-full bg-emerald-600 text-white flex items-center justify-center text-xs font-bold">2</span>
-                        <h4 class="font-bold text-slate-800 text-sm">Meleklerin Sorusu ve İsimlerin Öğretilmesi</h4>
-                        <p class="text-xs text-slate-600 mt-1">
-                            Melekler hikmetini kavramak için: <i>"Bozgunculuk yapacak birini mi yaratacaksın?"</i> diye sordular. Allah, Hz. Âdem'e <b>bütün varlıkların isimlerini öğretti</b>. Melekler bunu bilemeyince insanın üstünlüğünü ve ilmini kabul ettiler.
-                        </p>
-                    </div>
-
-                    <!-- Adım 3 -->
-                    <div class="relative">
-                        <span class="absolute -left-9 top-0 w-6 h-6 rounded-full bg-emerald-600 text-white flex items-center justify-center text-xs font-bold">3</span>
-                        <h4 class="font-bold text-slate-800 text-sm">Saygı Emri ve İblis'in Kibri</h4>
-                        <p class="text-xs text-slate-600 mt-1">
-                            Allah meleklere Hz. Âdem'e saygı ile eğilmelerini emretti. Bütün melekler eğildi, ancak <b>İblis (Şeytan) büyüklük taslayarak karşı çıktı.</b>
-                        </p>
-                    </div>
-
-                    <!-- Adım 4 -->
-                    <div class="relative">
-                        <span class="absolute -left-9 top-0 w-6 h-6 rounded-full font-bold bg-rose-600 text-white flex items-center justify-center text-xs">4</span>
-                        <h4 class="font-bold text-slate-800 text-sm">Ateş ve Çamur Kıyaslaması (İblis'in Bahanesi)</h4>
-                        <div class="bg-rose-50 border-l-4 border-rose-500 p-3 rounded-r-lg mt-2">
-                            <p class="text-xs text-rose-900 font-semibold">
-                                Şeytan şöyle dedi: <i>"Ben ondan hayırlıyım. Çünkü beni ATEŞTEN yarattın, onu ise ÇAMURDAN yarattın."</i> (A'râf Suresi 12)
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Adım 5 -->
-                    <div class="relative">
-                        <span class="absolute -left-9 top-0 w-6 h-6 rounded-full font-bold bg-slate-800 text-white flex items-center justify-center text-xs">5</span>
-                        <h4 class="font-bold text-slate-800 text-sm">Cennetten Kovulma ve Düşmanlık</h4>
-                        <p class="text-xs text-slate-600 mt-1">
-                            Kibirlenen şeytan cennetten kovuldu. İnsanı suçlayarak kıyamete kadar inanan insanlara <b>düşman</b> olmaya ant içti.
-                        </p>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- SEKME 5: AYET VE HADİS KUTUSU -->
-        <section id="sec-ayethadis" class="hidden space-y-6">
-            
-            <h2 class="text-lg font-bold text-slate-800 border-l-4 border-emerald-600 pl-3">Ders Kitabında Geçen Temel Ayet ve Hadisler</h2>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                
-                <!-- Ayet 1: En'am 59 -->
-                <div class="bg-white rounded-2xl p-5 shadow-sm border border-emerald-200 flex flex-col justify-between">
-                    <div>
-                        <div class="flex justify-between items-center mb-3">
-                            <span class="bg-emerald-100 text-emerald-800 text-xs font-bold px-2.5 py-1 rounded">En'âm Suresi 59. Ayet</span>
-                            <i class="fa-solid fa-key text-emerald-600"></i>
-                        </div>
-                        <p class="font-arabic text-xl text-emerald-950 text-right leading-loose mb-3" dir="rtl">
-                            وَعِنْدَهُ مَفَاتِحُ الْغَيْبِ لَا يَعْلَمُهَا اِلَّا هُوَۜ...
-                        </p>
-                        <p class="text-xs text-slate-700 italic bg-slate-50 p-3 rounded-xl border border-slate-100">
-                            "Gaybın anahtarları yalnızca O'nun katındadır. Onları ancak O bilir. Karada ve denizde olanı da bilir. Hiçbir yaprak düşmez ki onu bilmesin..."
-                        </p>
-                    </div>
-                    <div class="mt-3 text-[11px] text-emerald-700 font-semibold">
-                        📌 Konu: Gayb bilgisinin yalnızca Allah'a ait olması.
-                    </div>
-                </div>
-
-                <!-- Ayet 2: Zariyat 56 -->
-                <div class="bg-white rounded-2xl p-5 shadow-sm border border-emerald-200 flex flex-col justify-between">
-                    <div>
-                        <div class="flex justify-between items-center mb-3">
-                            <span class="bg-emerald-100 text-emerald-800 text-xs font-bold px-2.5 py-1 rounded">Zâriyât Suresi 56. Ayet</span>
-                            <i class="fa-solid fa-users text-emerald-600"></i>
-                        </div>
-                        <p class="font-arabic text-xl text-emerald-950 text-right leading-loose mb-3" dir="rtl">
-                            وَمَا خَلَقْتُ الْجِنَّ وَالْاِنْسَ اِلَّا لِيَعْبُدُونِ
-                        </p>
-                        <p class="text-xs text-slate-700 italic bg-slate-50 p-3 rounded-xl border border-slate-100">
-                            "Ben cinleri ve insanları ancak bana kulluk etsinler diye yarattım."
-                        </p>
-                    </div>
-                    <div class="mt-3 text-[11px] text-emerald-700 font-semibold">
-                        📌 Konu: Cinlerin de insanlar gibi ibadet ve sorumluluk için yaratılması.
-                    </div>
-                </div>
-
-                <!-- Hadis 1: Müslim Zühd 60 -->
-                <div class="bg-white rounded-2xl p-5 shadow-sm border border-amber-200 flex flex-col justify-between">
-                    <div>
-                        <div class="flex justify-between items-center mb-3">
-                            <span class="bg-amber-100 text-amber-900 text-xs font-bold px-2.5 py-1 rounded">Hadis-i Şerif (Müslim)</span>
-                            <i class="fa-solid fa-quote-right text-amber-600"></i>
-                        </div>
-                        <p class="text-xs text-slate-700 italic bg-amber-50/50 p-3 rounded-xl border border-amber-100 mb-2">
-                            "Melekler <b>nurdan</b>, cinler <b>yalın ateşten</b>, Âdem ise (topraktan) yaratıldı."
-                        </p>
-                    </div>
-                    <div class="mt-2 text-[11px] text-amber-800 font-semibold">
-                        📌 Konu: Varlıkların hammadde/yaratılış kökenleri.
-                    </div>
-                </div>
-
-                <!-- Hadis 2: İlim Talebesi -->
-                <div class="bg-white rounded-2xl p-5 shadow-sm border border-amber-200 flex flex-col justify-between">
-                    <div>
-                        <div class="flex justify-between items-center mb-3">
-                            <span class="bg-amber-100 text-amber-900 text-xs font-bold px-2.5 py-1 rounded">Hadis-i Şerif (Ebu Davud)</span>
-                            <i class="fa-solid fa-graduation-cap text-amber-600"></i>
-                        </div>
-                        <p class="text-xs text-slate-700 italic bg-amber-50/50 p-3 rounded-xl border border-amber-100 mb-2">
-                            "İlim talebi uğrunda evinden çıkan herkesin bu davranışından melekler rıza ve hoşnutluklarını açıklamak üzere kanatlarını onun için indirdiler."
-                        </p>
-                    </div>
-                    <div class="mt-2 text-[11px] text-amber-800 font-semibold">
-                        📌 Konu: Meleklerin ilim öğrenen müminlere olan duası ve sevgisi.
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- SEKME 6: AKILLI TAHTA İNTERAKTİF UYGULAMASI -->
-        <section id="sec-interaktif" class="hidden space-y-6">
-            <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
-                <div class="flex items-center justify-between mb-6">
-                    <div>
-                        <h2 class="text-xl font-bold text-slate-800 flex items-center gap-2">
-                            <i class="fa-solid fa-gamepad text-gold-500"></i> Akıllı Tahta Sınıflandırma Oyunu
-                        </h2>
-                        <p class="text-xs text-slate-500">Kavramın hangi varlık türüne ait olduğunu doğru eşleştirin!</p>
-                    </div>
-                    <span id="score-counter" class="bg-emerald-600 text-white font-bold text-sm px-4 py-1.5 rounded-full shadow">
-                        Skor: 0 / 6
-                    </span>
-                </div>
-
-                <!-- SORULAR KARTI -->
-                <div id="quiz-container" class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                    
-                    <!-- Soru 1 -->
-                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex flex-col justify-between">
-                        <span class="font-bold text-slate-800 text-sm mb-2">1. Kiramen Kâtibin meleklerinin görevi nedir?</span>
-                        <div class="space-y-2 text-xs">
-                            <button onclick="checkAnswer(this, false)" class="w-full text-left p-2.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-100">A) Tabiat olaylarını idare etmek</button>
-                            <button onclick="checkAnswer(this, true)" class="w-full text-left p-2.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-100">B) İnsanın iyi ve kötü amellerini yazmak</button>
-                            <button onclick="checkAnswer(this, false)" class="w-full text-left p-2.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-100">C) Kabirde insanları sorgulamak</button>
-                        </div>
-                    </div>
-
-                    <!-- Soru 2 -->
-                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex flex-col justify-between">
-                        <span class="font-bold text-slate-800 text-sm mb-2">2. Hangisi Gayb âlemine ait duyularla algılanamayan bir varlıktır?</span>
-                        <div class="space-y-2 text-xs">
-                            <button onclick="checkAnswer(this, false)" class="w-full text-left p-2.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-100">A) Mikrop (Mikroorganizma)</button>
-                            <button onclick="checkAnswer(this, false)" class="w-full text-left p-2.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-100">B) Uzaktaki Yıldızlar</button>
-                            <button onclick="checkAnswer(this, true)" class="w-full text-left p-2.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-100">C) Melekler ve Cinler</button>
-                        </div>
-                    </div>
-
-                    <!-- Soru 3 -->
-                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex flex-col justify-between">
-                        <span class="font-bold text-slate-800 text-sm mb-2">3. Şeytan (İblis) niçin Hz. Âdem'e saygı göstermeyip isyan etti?</span>
-                        <div class="space-y-2 text-xs">
-                            <button onclick="checkAnswer(this, true)" class="w-full text-left p-2.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-100">A) Kendisinin ateşten yaratıldığını savunup kibirlendiği için</button>
-                            <button onclick="checkAnswer(this, false)" class="w-full text-left p-2.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-100">B) Meleklerden güçlü olduğunu düşündüğü için</button>
-                            <button onclick="checkAnswer(this, false)" class="w-full text-left p-2.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-100">C) Unuttuğu için</button>
-                        </div>
-                    </div>
-
-                    <!-- Soru 4 -->
-                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex flex-col justify-between">
-                        <span class="font-bold text-slate-800 text-sm mb-2">4. Sûra üflemekle görevli dördüncü büyük melek hangisidir?</span>
-                        <div class="space-y-2 text-xs">
-                            <button onclick="checkAnswer(this, false)" class="w-full text-left p-2.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-100">A) Azrail (a.s.)</button>
-                            <button onclick="checkAnswer(this, true)" class="w-full text-left p-2.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-100">B) İsrafil (a.s.)</button>
-                            <button onclick="checkAnswer(this, false)" class="w-full text-left p-2.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-100">C) Mikâil (a.s.)</button>
-                        </div>
-                    </div>
-
-                    <!-- Soru 5 -->
-                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex flex-col justify-between">
-                        <span class="font-bold text-slate-800 text-sm mb-2">5. Melekler hakkındaki bilgilerden hangisi YANLIŞTIR?</span>
-                        <div class="space-y-2 text-xs">
-                            <button onclick="checkAnswer(this, false)" class="w-full text-left p-2.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-100">A) Nurdan yaratılmışlardır.</button>
-                            <button onclick="checkAnswer(this, true)" class="w-full text-left p-2.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-100">B) Özgür iradeleriyle günah işleyebilirler.</button>
-                            <button onclick="checkAnswer(this, false)" class="w-full text-left p-2.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-100">C) Yeme, içme ve cinsiyetleri yoktur.</button>
-                        </div>
-                    </div>
-
-                    <!-- Soru 6 -->
-                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex flex-col justify-between">
-                        <span class="font-bold text-slate-800 text-sm mb-2">6. Kur'an-ı Kerim'de Cebrail (a.s.) için kullanılan unvan hangisidir?</span>
-                        <div class="space-y-2 text-xs">
-                            <button onclick="checkAnswer(this, false)" class="w-full text-left p-2.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-100">A) Melekülmevt</button>
-                            <button onclick="checkAnswer(this, false)" class="w-full text-left p-2.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-100">B) Münker</button>
-                            <button onclick="checkAnswer(this, true)" class="w-full text-left p-2.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-100">C) Ruhulkudüs / Ruhulemin</button>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- FOOTER -->
-    <footer class="bg-slate-900 text-slate-400 py-4 border-t border-slate-800 text-center text-xs">
-        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-2">
-            <div>MEB Din Kültürü ve Ahlak Bilgisi - 7. Sınıf Ders Kitabı Özet Sunum Pedagojik Materyali</div>
-            <div class="text-gold-400 font-semibold">%100 Müfredata Sadık Akıllı Tahta İçeriği</div>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">12 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Âlem</span>
+                <div>Allah&#39;ın yarattığı, duyu organları ve akılla bilinebilen ya da var olduğu düşünülebilen <mark>bütün varlıklara</mark> âlem adı verilir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Gayb</span>
+                <div>Sözlükte <mark>görünmez âlem</mark>, göz önünde olmayan ve nerede olduğu bilinmeyen anlamlarına gelen gayb, duyularla algılanamayan varlıkları kapsar.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Melek</span>
+                <div>Gözle görülemeyen, <mark>nurdan yaratılmış</mark> olan ve Allah&#39;ın emirlerine tamamen itaat etmekle görevli bulunan manevi varlıklardır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Cin</span>
+                <div><mark>Ateşten yaratılmış</mark> olan, gözle görülemeyen ve insanlar gibi Allah&#39;ın emir ve yasaklarından sorumlu tutulan iradeli varlıklardır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Şeytan</span>
+                <div>Allah&#39;ın emrine <mark>isyan ederek</mark> büyüklük taslayan, bu yüzden cennetten kovulan ve insanlığa kıyamete kadar düşman olan varlıktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Hz. Âdem</span>
+                <div>İlk insan ve ilk peygamber olan Hz. Âdem, Yüce Allah tarafından topraktan yaratılmış ve yeryüzünün ilk halifesi kılınmıştır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Cebrail</span>
+                <div>Allah&#39;ın emir ve yasaklarını peygamberlere bildirmekle görevli olan dört büyük melekten biri ve <mark>vahiy meleğidir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Azrail</span>
+                <div>Eceli gelen ve ölüm vakti gelen canlıların canını almakla görevli olan <mark>ölüm meleğidir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Mikâil</span>
+                <div>Tüm canlıların rızıklarının dağıtılması, yağmur yağması ve bitki gelişimi gibi <mark>tabiat olaylarını</mark> yönetmekle görevli melektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">İsrafil</span>
+                <div>Kıyametin kopması ve ölümden sonra yeniden diriliş esnasında olmak üzere <mark>sûra üflemekle</mark> görevli olan büyük melektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Kiramen Kâtibin</span>
+                <div>İnsanın sağında ve solunda yer alarak onun bütün sevap ve günahlarını amel defterine kaydetmekle görevli <mark>yazıcı melekler</mark>dir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Münker ve Nekir</span>
+                <div>İnsanları kabirde <mark>sorguya çekmekle</mark> görevlendirilmiş olan özel meleklerdir.</div>
+              </div>
         </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Varlıklar Âleminin Sınıflandırılması</div>
+        <p class="sec-sub">Kâinattaki varlıkların görünürlük durumlarına göre incelenmesi</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Görülebilen Varlıklar:</strong> Güneş, ay, dağlar, denizler, bitkiler ve hayvanlar <mark>duyu organlarımızla</mark> doğrudan algılayabildiğimiz varlıklardır. Bu varlıklar evrenin <mark>maddi boyutunu</mark> oluşturur ve herkes tarafından kolayca fark edilebilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Teknolojik Araçlarla Bilinenler:</strong> Dünya üzerindeki mikroorganizmalar <mark>mikroskopla</mark>, uzaktaki yıldızlar ise <mark>teleskop</mark> yardımıyla tespit edilir. Gözle doğrudan görülemeyen bu varlıklar bilimsel araçlar sayesinde incelenebilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Soyut Kavramlar:</strong> İnsanlar tarafından gözle görülemediği hâlde varlığı <mark>akıl</mark> ve his yoluyla kabul edilen <mark>akıl</mark>, <mark>sevgi</mark> ve merhamet gibi kavramlar bulunur. Bir şeyin var olması için mutlaka fiziksel olarak görülmesi gerekmez.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Gayb Âlemi ve Bilgi Kaynağı:</strong> Duyularla veya teknolojik aletlerle algılanamayan melek, cin ve şeytan gibi varlıklar <mark>gayb âlemine</mark> dâhildir. Bu varlıklar hakkındaki doğru ve güvenilir bilgilerin temel kaynağı <mark>ayet ve hadislerdir</mark>.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Gözle Görülemeyen Varlıklar: Melekler ve Cinler</div>
+        <p class="sec-sub">Nur ve ateşten yaratılan manevi varlıkların genel özellikleri</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Meleklerin Özellikleri:</strong> Melekler <mark>nurdan yaratılmış</mark>, yeme, içme, uyuma ve yorulma gibi ihtiyaçları olmayan tertemiz varlıklardır. Onların cinsiyeti yoktur, <mark>iradeleri bulunmadığı</mark> için daima Allah&#39;ın emirlerine itaat ederler.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Şekil Değiştirme Yeteneği:</strong> Melekler Allah&#39;ın izniyle <mark>farklı suretlere</mark> bürünebilme yeteneğine sahip olan varlıklardır. Örneğin Cebrail aleyhisselam Hz. Meryem&#39;e <mark>insan kılığıyla</mark> görünmüştür.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Cinlerin Yaradılışı ve Sorumluluğu:</strong> Cinler <mark>yalın ateşten</mark> yaratılmış olan ve gözle görülmeyen diğer bir varlık türüdür. Onlar da insanlar gibi Allah&#39;a <mark>kulluk etmekle</mark> yükümlüdür ve irade sahibi oldukları için inananları ile inkâr edenleri vardır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Şeytanın Durumu:</strong> Şeytan cinlerden biri olup Allah&#39;ın emrine <mark>isyan etmiş</mark> ve kibirlenmiştir. Ateşten yaratılmasını üstünlük görerek Hz. Âdem&#39;e saygı ile eğilme emrine karşı çıktığı için rahmetten <mark>kovulmuştur</mark>.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Hz. Âdem&#39;in Yaratılışı ve Kıssası</div>
+        <p class="sec-sub">İlk insan ve ilk peygamberin yaratılış süreci ile meleklerin konumu</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Topraktan Yaratılış:</strong> İlk insan ve ilk peygamber olan Hz. Âdem <mark>topraktan yaratılmış</mark> ve nesli diğer tüm varlıklardan üstün kılınmıştır. Yüce Allah onu yeryüzünde <mark>halife</mark> olarak görevlendireceğini meleklere bildirmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Meleklerin Soru Sorması:</strong> Melekler insanın yeryüzünde <mark>bozgunculuk çıkaracağını</mark> düşünerek <mark>hikmetini</mark> öğrenmek amacıyla Allah&#39;a soru yöneltmiştir. Allah ise onlara kendi bildiği hikmetleri onların bilmediğini ifade etmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>İsimlerin Öğretilmesi:</strong> Yüce Allah Hz. Âdem&#39;e <mark>varlıkların isimlerini</mark> öğretmiş ve meleklerden bu isimleri bildirmelerini istemiştir. Melekler Allah&#39;ın öğrettiklerinden başka bilgileri olmadığını itiraf ederek <mark>acziyetlerini</mark> bildirmişlerdir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>İblis&#39;in İsyanı:</strong> Allah meleklerden Hz. Âdem&#39;e saygı ile eğilmelerini istediğinde <mark>İblis hariç</mark> bütün melekler bu emre uymuştur. İblis <mark>kibirlenip</mark> topraktan yaratılan insana secde etmeyi reddettiği için ilahi huzurdan uzaklaştırılmıştır.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Dört Büyük Melek ve Görevleri</div>
+        <p class="sec-sub">İslam inancında öne çıkan büyük melekler ve sorumluluk alanları</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Cebrail Aleyhisselam:</strong> Cebrail Allah&#39;ın emir ve yasaklarını peygamberlere ulaştırmakla görevli olan <mark>vahiy meleğidir</mark>. Kur&#39;an-ı Kerim&#39;de Cibril, <mark>Ruhulkudüs</mark> ve Ruhulemin gibi farklı isimlerle de anılmaktadır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Azrail Aleyhisselam:</strong> Azrail eceli gelen ve ölüm vakti gelen kişilerin <mark>canını almakla</mark> görevlendirilen melektir. Dini kaynaklarda kendisine Melekülmevt yani <mark>ölüm meleği</mark> denilmektedir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Mikâil Aleyhisselam:</strong> Mikâil <mark>tabiat olaylarını</mark> idare etmek, yağmurların yağmasını sağlamak ve <mark>rızıkları</mark> paylaştırmakla görevli melektir. Bütün canlıların maddi geçim düzeni onun vesilesiyle yürütülür.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>İsrafil Aleyhisselam:</strong> İsrafil kıyametin kopması ve ölümden sonra yeniden diriliş gerçekleşmesi anında <mark>sûra üflemekle</mark> görevlidir. Allah&#39;ın emriyle bu boruya <mark>iki kez</mark> üfleme gerçekleştirecektir.</div>
+              </div>
+        </div>
+      </section><section class="box box-green">
+        <div class="box-title">📌 5. Diğer Bazı Melekler ve Görevleri</div>
+        <p class="sec-sub">Yazıcı ve sorgulayıcı meleklerin görev dağılımı</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>Kiramen Kâtibin Melekleri:</strong> İnsanın sağında ve solunda oturan Kiramen Kâtibin <mark>değerli yazıcılar</mark> olarak bilinen meleklerdir. Bu melekler kişinin bütün iyilik ve kötülüklerini <mark>amel defterine</mark> eksiksiz kaydeder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>Münker ve Nekir:</strong> Münker ve Nekir insanları vefatından sonra <mark>kabirde sorguya</mark> çekmekle görevlendirilmiş olan meleklerdir. Kabir hayatının ilk aşamasında insanlara inançları hakkında <mark>sorular sorarlar</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>İman Sorumluluğu:</strong> Her mümin Allah&#39;a iman ettiği gibi gözle görülemeyen <mark>meleklerin varlığına</mark> da kalpten inanmak zorundadır. Meleklerin varlığı <mark>inanç esaslarının</mark> temel şartları arasında yer alır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>Allah&#39;ı Tespih Eden Melekler:</strong> Melekler gece gündüz usanmaksızın Allah&#39;a hamd ederek O&#39;nu <mark>tespih ve takdis</mark> ederler. Kendi iradeleriyle günah işleme yetenekleri bulunmayan bu varlıklar <mark>ilahi emirlere</mark> eksiksiz boyun eğerler.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Varlık Türlerinin Karşılaştırma Tablosu</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Özellik</th><th>Melekler</th><th>Cinler</th><th>İnsanlar</th></tr></thead>
+              <tbody><tr><td>Yaratılış Maddesi</td><td>Nurdan yaratılmış manevi varlıklardır.</td><td>Yalın ateşten yaratılmış varlıklardır.</td><td>Topraktan ve sudan yaratılmış varlıklardır.</td></tr><tr><td>İrade ve Sorumluluk</td><td>İradeleri yoktur, sadece Allah&#39;a itaat ederler.</td><td>İradeleri vardır, iyisi ve kötüsü bulunur.</td><td>İradeleri vardır, emir ve yasaklardan sorumludurlar.</td></tr><tr><td>Fiziksel İhtiyaçlar</td><td>Yeme, içme ve uyuma gibi ihtiyaçları yoktur.</td><td>Yeme ve içme gibi bazı fiziki özellikleri bulunur.</td><td>Yeme, içme, uyuma ve barınma ihtiyaçları vardır.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Gayb Bilgisi Ayrımı:</strong> Gayb yalnızca Allah&#39;ın bildiği gizli âlemdir ve insanlar gaybı bilemez; ancak peygamberler Allah&#39;ın bildirdiği kadarıyla gaipten haberdar olabilirler.</div><div class="trap-card"><strong>Şeytanın Aslı:</strong> Şeytan melek değil cinler sınıfındandır; ancak meleklerle birlikte bulunduğu sırada emre karşı gelerek isyan etmiştir.</div><div class="trap-card"><strong>Meleklerin İradesi:</strong> Meleklerin iradesi ve cinsiyeti yoktur; günah işleme kapasiteleri bulunmadığı için yalnızca Allah&#39;ın emirlerini uygularlar.</div><div class="trap-card"><strong>Cinlerden Haber Alma:</strong> Cinlerle iletişim kurarak gelecekten haber aldığını iddia eden kişilere inanmak dinen doğru değildir ve bu iddialar gerçeği yansıtmaz.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Kâinattaki her varlık Yüce Allah&#39;ın eşsiz yaratma sanatının ve sonsuz ilminin birer delilidir.”</em></div>
     </footer>
-
-    <!-- INTERFAZ SCRIPT -->
-    <script>
-        function switchTab(tabId) {
-            // Tüm içerik bölümlerini gizle
-            const sections = ['ozet', 'melekler', 'dort-melek', 'adem-kissasi', 'ayethadis', 'interaktif'];
-            sections.forEach(sec => {
-                document.getElementById('sec-' + sec).classList.add('hidden');
-            });
-
-            // Tüm sekme butonlarının aktiflik durumunu kaldır
-            const tabs = document.querySelectorAll('.tab-btn');
-            tabs.forEach(tab => {
-                tab.classList.remove('active');
-                tab.classList.add('bg-white/5', 'text-emerald-100');
-            });
-
-            // Seçilen sekmeyi göster ve butonunu aktif yap
-            document.getElementById('sec-' + tabId).classList.remove('hidden');
-            const activeBtn = document.getElementById('tab-' + tabId);
-            activeBtn.classList.add('active');
-            activeBtn.classList.remove('bg-white/5', 'text-emerald-100');
-        }
-
-        let score = 0;
-        function checkAnswer(btn, isCorrect) {
-            const parent = btn.parentElement;
-            const buttons = parent.querySelectorAll('button');
-            
-            // Aynı soruda tekrar tıklanmayı engelle
-            buttons.forEach(b => b.disabled = true);
-
-            if (isCorrect) {
-                btn.classList.remove('bg-white', 'hover:bg-slate-100');
-                btn.classList.add('bg-emerald-600', 'text-white', 'font-bold');
-                score++;
-            } else {
-                btn.classList.remove('bg-white', 'hover:bg-slate-100');
-                btn.classList.add('bg-rose-600', 'text-white', 'font-bold');
-                
-                // Doğru olanı yeşil göster
-                buttons.forEach(b => {
-                    if (b.getAttribute('onclick').includes('true')) {
-                        b.classList.add('bg-emerald-100', 'text-emerald-800', 'font-bold');
-                    }
-                });
-            }
-
-            document.getElementById('score-counter').innerText = `Skor: ${score} / 6`;
-        }
-    </script>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"7. Sınıf","courseTitle":"Din Kültürü ve Ahlak Bilgisi","unitTitle":"1.ÜNİTE – Melek ve Ahiret İnancı","title":"1. Varlıklar Âlemi","subtitle":"Kâinattaki görünen ve görünmeyen varlıklar ile melekler ve cinler âleminin yapısı","mottoOrQuote":{"label":"Ayet Meali","text":"Gaybın anahtarları yalnızca O'nun katındadır. Onları ancak O bilir. Karada ve denizde olanı da bilir.","source":"Enam suresi, 59. ayet"}},"concepts":[{"term":"Âlem","definition":"Allah'ın yarattığı, duyu organları ve akılla bilinebilen ya da var olduğu düşünülebilen bütün varlıklara âlem adı verilir.","highlightKeyword":"bütün varlıklara","color":"amber"},{"term":"Gayb","definition":"Sözlükte görünmez âlem, göz önünde olmayan ve nerede olduğu bilinmeyen anlamlarına gelen gayb, duyularla algılanamayan varlıkları kapsar.","highlightKeyword":"görünmez âlem","color":"emerald"},{"term":"Melek","definition":"Gözle görülemeyen, nurdan yaratılmış olan ve Allah'ın emirlerine tamamen itaat etmekle görevli bulunan manevi varlıklardır.","highlightKeyword":"nurdan yaratılmış","color":"sky"},{"term":"Cin","definition":"Ateşten yaratılmış olan, gözle görülemeyen ve insanlar gibi Allah'ın emir ve yasaklarından sorumlu tutulan iradeli varlıklardır.","highlightKeyword":"ateşten yaratılmış","color":"rose"},{"term":"Şeytan","definition":"Allah'ın emrine isyan ederek büyüklük taslayan, bu yüzden cennetten kovulan ve insanlığa kıyamete kadar düşman olan varlıktır.","highlightKeyword":"isyan ederek","color":"violet"},{"term":"Hz. Âdem","definition":"İlk insan ve ilk peygamber olan Hz. Âdem, Yüce Allah tarafından topraktan yaratılmış ve yeryüzünün ilk halifesi kılınmıştır.","highlightKeyword":"ilk insan ve ilk peygamber","color":"orange"},{"term":"Cebrail","definition":"Allah'ın emir ve yasaklarını peygamberlere bildirmekle görevli olan dört büyük melekten biri ve vahiy meleğidir.","highlightKeyword":"vahiy meleğidir","color":"amber"},{"term":"Azrail","definition":"Eceli gelen ve ölüm vakti gelen canlıların canını almakla görevli olan ölüm meleğidir.","highlightKeyword":"ölüm meleğidir","color":"emerald"},{"term":"Mikâil","definition":"Tüm canlıların rızıklarının dağıtılması, yağmur yağması ve bitki gelişimi gibi tabiat olaylarını yönetmekle görevli melektir.","highlightKeyword":"tabiat olaylarını","color":"sky"},{"term":"İsrafil","definition":"Kıyametin kopması ve ölümden sonra yeniden diriliş esnasında olmak üzere sûra üflemekle görevli olan büyük melektir.","highlightKeyword":"sûra üflemekle","color":"rose"},{"term":"Kiramen Kâtibin","definition":"İnsanın sağında ve solunda yer alarak onun bütün sevap ve günahlarını amel defterine kaydetmekle görevli yazıcı meleklerdir.","highlightKeyword":"yazıcı melekler","color":"violet"},{"term":"Münker ve Nekir","definition":"İnsanları kabirde sorguya çekmekle görevlendirilmiş olan özel meleklerdir.","highlightKeyword":"sorguya çekmekle","color":"orange"}],"sections":[{"title":"1. Varlıklar Âleminin Sınıflandırılması","subtitle":"Kâinattaki varlıkların görünürlük durumlarına göre incelenmesi","themeColor":"sky","items":[{"label":"Görülebilen Varlıklar","text":"Güneş, ay, dağlar, denizler, bitkiler ve hayvanlar duyu organlarımızla doğrudan algılayabildiğimiz varlıklardır. Bu varlıklar evrenin maddi boyutunu oluşturur ve herkes tarafından kolayca fark edilebilir.","highlightWords":["duyu organlarımızla","maddi boyutunu"]},{"label":"Teknolojik Araçlarla Bilinenler","text":"Dünya üzerindeki mikroorganizmalar mikroskopla, uzaktaki yıldızlar ise teleskop yardımıyla tespit edilir. Gözle doğrudan görülemeyen bu varlıklar bilimsel araçlar sayesinde incelenebilir.","highlightWords":["mikroskopla","teleskop"]},{"label":"Soyut Kavramlar","text":"İnsanlar tarafından gözle görülemediği hâlde varlığı akıl ve his yoluyla kabul edilen akıl, sevgi ve merhamet gibi kavramlar bulunur. Bir şeyin var olması için mutlaka fiziksel olarak görülmesi gerekmez.","highlightWords":["akıl","sevgi"]},{"label":"Gayb Âlemi ve Bilgi Kaynağı","text":"Duyularla veya teknolojik aletlerle algılanamayan melek, cin ve şeytan gibi varlıklar gayb âlemine dâhildir. Bu varlıklar hakkındaki doğru ve güvenilir bilgilerin temel kaynağı ayet ve hadislerdir.","highlightWords":["gayb âlemine","ayet ve hadislerdir"]}]},{"title":"2. Gözle Görülemeyen Varlıklar: Melekler ve Cinler","subtitle":"Nur ve ateşten yaratılan manevi varlıkların genel özellikleri","themeColor":"rose","items":[{"label":"Meleklerin Özellikleri","text":"Melekler nurdan yaratılmış, yeme, içme, uyuma ve yorulma gibi ihtiyaçları olmayan tertemiz varlıklardır. Onların cinsiyeti yoktur, iradeleri bulunmadığı için daima Allah'ın emirlerine itaat ederler.","highlightWords":["nurdan yaratılmış","iradeleri bulunmadığı"]},{"label":"Şekil Değiştirme Yeteneği","text":"Melekler Allah'ın izniyle farklı suretlere bürünebilme yeteneğine sahip olan varlıklardır. Örneğin Cebrail aleyhisselam Hz. Meryem'e insan kılığıyla görünmüştür.","highlightWords":["farklı suretlere","insan kılığıyla"]},{"label":"Cinlerin Yaradılışı ve Sorumluluğu","text":"Cinler yalın ateşten yaratılmış olan ve gözle görülmeyen diğer bir varlık türüdür. Onlar da insanlar gibi Allah'a kulluk etmekle yükümlüdür ve irade sahibi oldukları için inananları ile inkâr edenleri vardır.","highlightWords":["yalın ateşten","kulluk etmekle"]},{"label":"Şeytanın Durumu","text":"Şeytan cinlerden biri olup Allah'ın emrine isyan etmiş ve kibirlenmiştir. Ateşten yaratılmasını üstünlük görerek Hz. Âdem'e saygı ile eğilme emrine karşı çıktığı için rahmetten kovulmuştur.","highlightWords":["isyan etmiş","kovulmuştur"]}]},{"title":"3. Hz. Âdem'in Yaratılışı ve Kıssası","subtitle":"İlk insan ve ilk peygamberin yaratılış süreci ile meleklerin konumu","themeColor":"violet","items":[{"label":"Topraktan Yaratılış","text":"İlk insan ve ilk peygamber olan Hz. Âdem topraktan yaratılmış ve nesli diğer tüm varlıklardan üstün kılınmıştır. Yüce Allah onu yeryüzünde halife olarak görevlendireceğini meleklere bildirmiştir.","highlightWords":["topraktan yaratılmış","halife"]},{"label":"Meleklerin Soru Sorması","text":"Melekler insanın yeryüzünde bozgunculuk çıkaracağını düşünerek hikmetini öğrenmek amacıyla Allah'a soru yöneltmiştir. Allah ise onlara kendi bildiği hikmetleri onların bilmediğini ifade etmiştir.","highlightWords":["bozgunculuk çıkaracağını","hikmetini"]},{"label":"İsimlerin Öğretilmesi","text":"Yüce Allah Hz. Âdem'e varlıkların isimlerini öğretmiş ve meleklerden bu isimleri bildirmelerini istemiştir. Melekler Allah'ın öğrettiklerinden başka bilgileri olmadığını itiraf ederek acziyetlerini bildirmişlerdir.","highlightWords":["varlıkların isimlerini","acziyetlerini"]},{"label":"İblis'in İsyanı","text":"Allah meleklerden Hz. Âdem'e saygı ile eğilmelerini istediğinde İblis hariç bütün melekler bu emre uymuştur. İblis kibirlenip topraktan yaratılan insana secde etmeyi reddettiği için ilahi huzurdan uzaklaştırılmıştır.","highlightWords":["İblis hariç","kibirlenip"]}]},{"title":"4. Dört Büyük Melek ve Görevleri","subtitle":"İslam inancında öne çıkan büyük melekler ve sorumluluk alanları","themeColor":"amber","items":[{"label":"Cebrail Aleyhisselam","text":"Cebrail Allah'ın emir ve yasaklarını peygamberlere ulaştırmakla görevli olan vahiy meleğidir. Kur'an-ı Kerim'de Cibril, Ruhulkudüs ve Ruhulemin gibi farklı isimlerle de anılmaktadır.","highlightWords":["vahiy meleğidir","Ruhulkudüs"]},{"label":"Azrail Aleyhisselam","text":"Azrail eceli gelen ve ölüm vakti gelen kişilerin canını almakla görevlendirilen melektir. Dini kaynaklarda kendisine Melekülmevt yani ölüm meleği denilmektedir.","highlightWords":["canını almakla","ölüm meleği"]},{"label":"Mikâil Aleyhisselam","text":"Mikâil tabiat olaylarını idare etmek, yağmurların yağmasını sağlamak ve rızıkları paylaştırmakla görevli melektir. Bütün canlıların maddi geçim düzeni onun vesilesiyle yürütülür.","highlightWords":["tabiat olaylarını","rızıkları"]},{"label":"İsrafil Aleyhisselam","text":"İsrafil kıyametin kopması ve ölümden sonra yeniden diriliş gerçekleşmesi anında sûra üflemekle görevlidir. Allah'ın emriyle bu boruya iki kez üfleme gerçekleştirecektir.","highlightWords":["sûra üflemekle","iki kez"]}]},{"title":"5. Diğer Bazı Melekler ve Görevleri","subtitle":"Yazıcı ve sorgulayıcı meleklerin görev dağılımı","themeColor":"emerald","items":[{"label":"Kiramen Kâtibin Melekleri","text":"İnsanın sağında ve solunda oturan Kiramen Kâtibin değerli yazıcılar olarak bilinen meleklerdir. Bu melekler kişinin bütün iyilik ve kötülüklerini amel defterine eksiksiz kaydeder.","highlightWords":["değerli yazıcılar","amel defterine"]},{"label":"Münker ve Nekir","text":"Münker ve Nekir insanları vefatından sonra kabirde sorguya çekmekle görevlendirilmiş olan meleklerdir. Kabir hayatının ilk aşamasında insanlara inançları hakkında sorular sorarlar.","highlightWords":["kabirde sorguya","sorular sorarlar"]},{"label":"İman Sorumluluğu","text":"Her mümin Allah'a iman ettiği gibi gözle görülemeyen meleklerin varlığına da kalpten inanmak zorundadır. Meleklerin varlığı inanç esaslarının temel şartları arasında yer alır.","highlightWords":["meleklerin varlığına","inanç esaslarının"]},{"label":"Allah'ı Tespih Eden Melekler","text":"Melekler gece gündüz usanmaksızın Allah'a hamd ederek O'nu tespih ve takdis ederler. Kendi iradeleriyle günah işleme yetenekleri bulunmayan bu varlıklar ilahi emirlere eksiksiz boyun eğerler.","highlightWords":["tespih ve takdis","ilahi emirlere"]}]}],"comparisonTable":{"title":"Varlık Türlerinin Karşılaştırma Tablosu","headers":["Özellik","Melekler","Cinler","İnsanlar"],"rows":[["Yaratılış Maddesi","Nurdan yaratılmış manevi varlıklardır.","Yalın ateşten yaratılmış varlıklardır.","Topraktan ve sudan yaratılmış varlıklardır."],["İrade ve Sorumluluk","İradeleri yoktur, sadece Allah'a itaat ederler.","İradeleri vardır, iyisi ve kötüsü bulunur.","İradeleri vardır, emir ve yasaklardan sorumludurlar."],["Fiziksel İhtiyaçlar","Yeme, içme ve uyuma gibi ihtiyaçları yoktur.","Yeme ve içme gibi bazı fiziki özellikleri bulunur.","Yeme, içme, uyuma ve barınma ihtiyaçları vardır."]]},"criticalPoints":[{"title":"Gayb Bilgisi Ayrımı","description":"Gayb yalnızca Allah'ın bildiği gizli âlemdir ve insanlar gaybı bilemez; ancak peygamberler Allah'ın bildirdiği kadarıyla gaipten haberdar olabilirler."},{"title":"Şeytanın Aslı","description":"Şeytan melek değil cinler sınıfındandır; ancak meleklerle birlikte bulunduğu sırada emre karşı gelerek isyan etmiştir."},{"title":"Meleklerin İradesi","description":"Meleklerin iradesi ve cinsiyeti yoktur; günah işleme kapasiteleri bulunmadığı için yalnızca Allah'ın emirlerini uygularlar."},{"title":"Cinlerden Haber Alma","description":"Cinlerle iletişim kurarak gelecekten haber aldığını iddia eden kişilere inanmak dinen doğru değildir ve bu iddialar gerçeği yansıtmaz."}],"notebookNotes":[{"groupTitle":"Varlıklar Âlemi ve Gayb","points":["Duyu organlarıyla bilinen varlıklara görünen âlem denir.","Duyularla algılanamayan varlıklar alanı gayb olarak adlandırılır.","Melek, cin ve şeytan gayb âlemine ait varlıklardır."]},{"groupTitle":"Meleklerin Özellikleri","points":["Melekler nurdan yaratılmış ve cinsiyetsiz varlıklardır.","Yeme, içme, uyuma gibi fiziki ihtiyaçları bulunmaz.","Allah'ın izniyle farklı şekillere bürünebilirler."]},{"groupTitle":"Dört Büyük Melek","points":["Cebrail vahiy getirmekle görevli melektir.","Azrail ölüm vakti gelenlerin canını alır.","Mikâil tabiat olayları ve rızıkları idare eder.","İsrafil kıyamette sûra üflemekle görevlidir."]}],"footerQuote":"Kâinattaki her varlık Yüce Allah'ın eşsiz yaratma sanatının ve sonsuz ilminin birer delilidir."}</script>
 </body>
 </html>

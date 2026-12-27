@@ -1,0 +1,382 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "topic",
+    "header": {
+      "grade": "7. Sınıf",
+      "courseTitle": "Din Kültürü ve Ahlak Bilgisi",
+      "unitTitle": "5.ÜNİTE – Yaşayan Dünya Dinleri",
+      "title": "1. Yahudilik",
+      "subtitle": "Yahudiliğin Tarihsel Gelişimi, Tanrı Tasavvuru, Kutsal Metinleri ve İbadet Mekânları Özeti",
+      "mottoOrQuote": {
+        "label": "Temel Dua ve İnanç İfadesi",
+        "text": "Dinle ey İsrail! Tanrımız olan Rab tektir.",
+        "source": "Tevrat (Şema Yisrael Duası)"
+      }
+    },
+    "concepts": [
+      {
+        "term": "Yahudilik (Musevilik)",
+        "definition": "Allah'ın Hz. Musa aracılığıyla İsrailoğulları'na göndermiş olduğu, dinî kimliğin yanı sıra bir millete mensup olmayı da ifade eden ilahî kaynaklı dindir.",
+        "highlightKeyword": "bir millete mensup olmayı",
+        "color": "amber"
+      },
+      {
+        "term": "Tevrat (Tora)",
+        "definition": "Sina Dağı'nda Hz. Musa'ya vahyedildiğine inanılan ve Tanah'ın ilk ve en önemli bölümünü oluşturan kutsal kitaptır.",
+        "highlightKeyword": "kutsal kitaptır",
+        "color": "emerald"
+      },
+      {
+        "term": "Tanah",
+        "definition": "Tevrat, Neviim ve Ketuvim olmak üzere üç ana bölüm ve yirmi dört kitaptan oluşan yazılı kutsal metinler bütünüdür.",
+        "highlightKeyword": "yazılı kutsal metinler",
+        "color": "sky"
+      },
+      {
+        "term": "Talmud",
+        "definition": "Yahudi din bilgini ve hahamlarının Tevrat metinleri üzerine yaptığı detaylı yorum ve açıklamalardan oluşan sözlü kutsal metinlerdir.",
+        "highlightKeyword": "yorum ve açıklamalardan",
+        "color": "rose"
+      },
+      {
+        "term": "Yehova",
+        "definition": "Yahudi inancında Tanrı'nın merhamet ve rahmet yönünü temsil eden özel ismidir.",
+        "highlightKeyword": "rahmet yönünü",
+        "color": "violet"
+      },
+      {
+        "term": "Elohim",
+        "definition": "Yahudilikte kutsal metinlerde geçen ve Tanrı'nın adalet veya gazap yönünü temsil eden isimdir.",
+        "highlightKeyword": "gazap yönünü",
+        "color": "orange"
+      },
+      {
+        "term": "Şabat",
+        "definition": "Cuma ikindi vaktinden cumartesi akşamına kadar süren, dinlenme ve Tanrı'yı anmaya ayrılan haftalık kutsal ritüel günüdür.",
+        "highlightKeyword": "dinlenme ve Tanrı'yı anmaya",
+        "color": "amber"
+      },
+      {
+        "term": "Sinagog (Havra)",
+        "definition": "Yahudilerin bir araya gelerek ibadet ettikleri, dinî emirleri ve kutsal kitapları öğrendikleri ibadet mekânıdır.",
+        "highlightKeyword": "ibadet mekânıdır",
+        "color": "emerald"
+      },
+      {
+        "term": "Haham",
+        "definition": "Yahudilikte cemaat ibadetlerini yöneten, kutsal metinleri okuyup açıklayan din görevlisidir.",
+        "highlightKeyword": "din görevlisidir",
+        "color": "sky"
+      },
+      {
+        "term": "Batı Duvarı",
+        "definition": "Tarihteki Süleyman Mabedi'nden günümüze ulaşan ve Ağlama Duvarı olarak da adlandırılan kutsal kalıntıdır.",
+        "highlightKeyword": "kutsal kalıntıdır",
+        "color": "rose"
+      },
+      {
+        "term": "Menora",
+        "definition": "Yahudiliğin en yaygın dinsel simgelerinden biri olan yedi kollu şamdandır.",
+        "highlightKeyword": "yedi kollu şamdandır",
+        "color": "violet"
+      },
+      {
+        "term": "Kipa",
+        "definition": "Yahudi erkeklerinin ibadet esnasında veya günlük hayatta başlarına taktıkları takke benzeri başlıktır.",
+        "highlightKeyword": "takke benzeri başlıktır",
+        "color": "orange"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Yahudiliğin Tarihsel Gelişimi ve Yaygın Olduğu Bölgeler",
+        "subtitle": "Dinin kökeni, İsrailoğulları soyu ve coğrafi dağılımı.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "Dinin Kökeni ve Tanımı",
+            "text": "Yahudilik, Yüce Allah'ın Hz. Musa aracılığıyla İsrailoğulları'na göndermiş olduğu ilahî dinin adıdır. Bu din tarihsel süreçte kurucusuna nispetle Musevilik olarak da isimlendirilmiştir.",
+            "highlightWords": [
+              "Hz. Musa aracılığıyla",
+              "Musevilik"
+            ]
+          },
+          {
+            "label": "Etnik ve Dinî Kimlik Bağlantısı",
+            "text": "Yahudilik sadece bir inanç sistemi değil, aynı zamanda soy merkezli bir milli kimliktir. Bu nedenle Yahudi kabul edilmek için İsrailoğulları'nın soyundan gelmek gerektiğine inanılır.",
+            "highlightWords": [
+              "milli kimliktir",
+              "soyundan gelmek"
+            ]
+          },
+          {
+            "label": "Tarihsel Değişim",
+            "text": "Yahudilik başlangıçta ilahı vahye dayalı bir din olmasına karşın zamanla asli şeklini kaybetmiştir. Tarihsel süreç içerisinde metinlerin ve uygulamaların insani müdahalelerle değişime uğramıştır.",
+            "highlightWords": [
+              "asli şeklini kaybetmiştir",
+              "değişime uğramıştır"
+            ]
+          },
+          {
+            "label": "Coğrafi Dağılımı",
+            "text": "Günümüzde Yahudiler yoğun olarak İsrail, Amerika Birleşik Devletleri ve Batı Avrupa ülkelerinde yaşamaktadır. Dünyanın çeşitli bölgelerinde de küçük Yahudi toplulukları bulunmaktadır.",
+            "highlightWords": [
+              "İsrail",
+              "Amerika Birleşik Devletleri"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Tanrı Tasavvuru ve İnanç Esasları",
+        "subtitle": "Yahudi tanrı inancı, insani vasıflar ve İbn Meymun'un esasları.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "Milli Tanrı İnancı",
+            "text": "Yahudilik tek Tanrı inancına dayanır. Ancak Tanrı, tüm insanların yaratıcısı olmakla birlikte özel olarak İsrailoğulları'nın rehberi, koruyucusu ve kurtarıcısı kabul edilir.",
+            "highlightWords": [
+              "tek Tanrı inancına",
+              "koruyucusu"
+            ]
+          },
+          {
+            "label": "Tevrat'taki Tanrı Tasviri",
+            "text": "Tevrat'ta Tanrı sıklıkla insana ait niteliklerle anlatılır. Metinlerde Tanrı'nın acı çektiği, acıktığı, öfkelendiği, yorulduğu veya pişmanlık duyduğu ifadelerine yer verilir.",
+            "highlightWords": [
+              "insana ait niteliklerle",
+              "öfkelendiği"
+            ]
+          },
+          {
+            "label": "İnanç Esaslarının Belirlenmesi",
+            "text": "Kutsal metinlerde inanç esasları toplu olarak bulunmaz. 13. yüzyılda yaşamış Yahudi din bilgini İbn Meymun tarafından belirlenen on üç maddelik liste dinin temel inançlarını oluşturmuştur.",
+            "highlightWords": [
+              "İbn Meymun",
+              "on üç maddelik"
+            ]
+          },
+          {
+            "label": "Temel İman Maddeleri",
+            "text": "Bu esaslar arasında Tanrı'nın varlığı ve ezeliliği, Hz. Musa'nın peygamberliği, Tanrı'nın tüm işleri bilmesi, ahiret hayatı ve ölümden sonra dirilme yer almaktadır.",
+            "highlightWords": [
+              "Hz. Musa'nın peygamberliği",
+              "ölümden sonra dirilme"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Kutsal Metinler ve Tevrat'taki On Emir",
+        "subtitle": "Yazılı ve sözlü metin yapısı ile ahlaki ilkeler.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Yazılı Kutsal Metin (Tanah)",
+            "text": "Yahudiliğin yazılı kutsal metinlerine Tanah denir. Tanah yirmi dört kitaptan oluşur ve Tevrat (Tora), Neviim ve Ketuvim olmak üzere üç ana bölüme ayrılır.",
+            "highlightWords": [
+              "Tanah",
+              "üç ana bölüme"
+            ]
+          },
+          {
+            "label": "Sözlü Kutsal Metin (Talmud)",
+            "text": "Tanah'ın en önemli bölümü Hz. Musa'ya Sina Dağı'nda vahyedilen Tevrat'tır. Talmud ise Tevrat üzerinde hahamlarca yapılan yorum ve açıklamalardan oluşan sözlü gelenek metinleridir.",
+            "highlightWords": [
+              "Tevrat",
+              "sözlü gelenek metinleridir"
+            ]
+          },
+          {
+            "label": "On Emir'in Önemi",
+            "text": "Tevrat'ta yer alan On Emir, Yahudi dinî ve toplumsal hayatının temel ilkesidir. Bu emirler inanç esaslarından ahlaki yükümlülüklere kadar geniş bir alanı düzenler.",
+            "highlightWords": [
+              "On Emir"
+            ]
+          },
+          {
+            "label": "On Emir'in Temel İlkeleri",
+            "text": "Emirler arasında tek Tanrı'ya inanmak, put yapmamak, Şabat'a riayet etmek, anaya babaya hürmet göstermek, öldürmemek, zina etmemek, çalmamak ve yalancı şahitlik yapmamak bulunur.",
+            "highlightWords": [
+              "anaya babaya hürmet",
+              "yalancı şahitlik"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Ritüeller, Bayramlar ve Kutsal Mekânlar",
+        "subtitle": "İbadet vakitleri, Şabat günü, bayramlar ve mabet yapısı.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "Günlük İbadetler",
+            "text": "Yahudiler günlük ritüellerini sabah, ikindi ve akşam olmak üzere üç vakit yerine getirirler. İbadetlerde Tevrat'tan bölümler ve en önemli duaları olan Şema Yisrael okunur.",
+            "highlightWords": [
+              "üç vakit",
+              "Şema Yisrael"
+            ]
+          },
+          {
+            "label": "Haftalık Kutsal Gün (Şabat)",
+            "text": "Haftalık ritüel günü olan Şabat, cuma ikindiden sonra başlayıp cumartesi akşamına kadar sürer. Bugün Yahudiler hiçbir dünya işi yapmaz, dinlenir ve Tanrı'yı anarlar.",
+            "highlightWords": [
+              "Şabat",
+              "dinlenir ve Tanrı'yı anarlar"
+            ]
+          },
+          {
+            "label": "Yıllık Ritüeller ve Bayramlar",
+            "text": "Yahudilikte yıllık ritüeller dinî bayramlarda gerçekleştirilir. Roş Haşana (yılbaşı), Yom Kipur (tövbe günü), Sukkot, Simha Tora ve Hanuka başlıca bayramlardandır.",
+            "highlightWords": [
+              "Roş Haşana",
+              "Hanuka"
+            ]
+          },
+          {
+            "label": "Makâm ve Din Görevlileri",
+            "text": "Yahudilerin topluca ibadet ettikleri yerlere sinagog veya havra denir. Bu mekânlarda kutsal kitapları okuyan ve cemaati bilgilendiren din görevlilerine haham adı verilir.",
+            "highlightWords": [
+              "sinagog veya havra",
+              "haham"
+            ]
+          },
+          {
+            "label": "Süleyman Mabedi ve Batı Duvarı",
+            "text": "Yahudiliğin en önemli tarihî ibadet yeri Süleyman Mabedi'dir. Bu mabatten günümüze kalan tek kısım, Ağlama Duvarı olarak da bilinen Batı Duvarı alanıdır.",
+            "highlightWords": [
+              "Süleyman Mabedi",
+              "Batı Duvarı"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5. Yahudilikte Ahlak Anlayışı ve Semboller",
+        "subtitle": "Ahlakın boyutları ve sembolik dinsel nesneler.",
+        "themeColor": "emerald",
+        "items": [
+          {
+            "label": "Ahlakın Tanrısal Boyutu",
+            "text": "Yahudi ahlakı doğrudan tek Tanrı inancına dayanır. Dinî emirler ve ahlak kuralları Tanrı'nın iradesine itaat etmek ve O'nun koyduğu kanunlara uymak esasına göre şekillenir.",
+            "highlightWords": [
+              "tek Tanrı inancına",
+              "Tanrı'nın iradesine"
+            ]
+          },
+          {
+            "label": "Ahlakın Toplumsal Boyutu",
+            "text": "Toplumsal boyutta ahlaki ve dinî emirler öncelikle bireyi değil, topluluğu esas alır. Amaç, bütün İsrail toplumuna ortak dinsel ve ahlaki bir kimlik kazandırmaktır.",
+            "highlightWords": [
+              "topluluğu esas alır"
+            ]
+          },
+          {
+            "label": "Başlık ve Şal Sembolleri",
+            "text": "Yahudi erkeklerinin ibadette ve günlük yaşamda taktığı takkeye kipa adı verilir. Sabah ritüellerinde erkeklerin omuzlarına attıkları mavi şeritli beyaz şala ise tallit denir.",
+            "highlightWords": [
+              "kipa",
+              "tallit"
+            ]
+          },
+          {
+            "label": "Kutsal Şamdan (Menora)",
+            "text": "Menora, Yahudiliğin sembolü olan yedi kollu bir şamdandır. Tapınak döneminden beri dinî ayinlerin ve Yahudi kimliğinin en belirgin simgelerinden biridir.",
+            "highlightWords": [
+              "Menora",
+              "yedi kollu bir şamdandır"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Yahudiliğin Yazılı ve Sözlü Kutsal Metinlerinin Karşılaştırılması",
+      "headers": [
+        "Ölçüt",
+        "Tanah (Yazılı Metinler)",
+        "Talmud (Sözlü Metinler)"
+      ],
+      "rows": [
+        [
+          "İçerik Yapısı",
+          "Tevrat, Neviim ve Ketuvim bölümlerinden oluşan 24 kitaptır.",
+          "Tevrat ilkelerinin yorumlanması ve açıklanmasından oluşur."
+        ],
+        [
+          "Kutsallık Derecesi",
+          "Sina Dağı'nda Hz. Musa'ya vahyedilen doğrudan ilahî metin sayılır.",
+          "Din bilginlerinin ve hahamların içtihat ve yorum metinleridir."
+        ],
+        [
+          "Aktarım Biçimi",
+          "İlahı vahiyle peygamberlere yazılı ve vahiy yoluyla ulaştırılmıştır.",
+          "Yüzyıllar boyunca hahamlarca nesilden nesile sözlü aktarılmıştır."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "Din ve Irk Özdeşliği",
+        "description": "Yahudilik sadece bir inanç biçimi değil, etnik bir kimliktir. Yahudi olabilmek için İsrailoğulları soyundan gelmek temel kural kabul edilir."
+      },
+      {
+        "title": "Tanrı Tasavvurundaki İnsani Nitelikler",
+        "description": "Yahudilik monoteist bir din olmasına rağmen Tevrat'ta Tanrı acıkma, yorulma ve pişmanlık duyma gibi beşerî niteliklerle anlatılır."
+      },
+      {
+        "title": "Tanah ile Tevrat Ayrımı",
+        "description": "Tevrat, yazılı metinler bütünü olan Tanah'ın tamamı değil; onun yalnızca ilk ve en kutsal bölümüdür."
+      },
+      {
+        "title": "Şabat Günü Yasağı",
+        "description": "Şabat sadece camide/havrada ibadet etme günü değil, cuma ikindiden cumartesi akşamına kadar tüm günlük işlerin durdurulduğu dinlenme günüdür."
+      },
+      {
+        "title": "Batı Duvarı'nın Mahiyeti",
+        "description": "Ağlama Duvarı olarak da bilinen Batı Duvarı müstakil bir yapı olmayıp, yıkılan tarihi Süleyman Mabedi'nden geriye kalan dış duvar kalıntısıdır."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Yahudiliğin Temel Niteliği ve Tarihi",
+        "points": [
+          "Yahudilik, Allah'ın Hz. Musa aracılığıyla İsrailoğulları'na gönderdiği ilahî kaynaklı bir dindir.",
+          "Yahudi olabilmek için İsrailoğulları soyundan gelmek şart koşulur.",
+          "Günümüzde Yahudiler çoğunlukla İsrail, ABD ve Batı Avrupa'da yaşamaktadır."
+        ]
+      },
+      {
+        "groupTitle": "Kutsal Metinler ve İnanç Esasları",
+        "points": [
+          "Yazılı kutsal metinlere Tanah (Tevrat, Neviim, Ketuvim), sözlü yorumlara ise Talmud adı verilir.",
+          "Yahudiliğin 13 maddelik inanç esasları 13. yüzyılda İbn Meymun tarafından derlenmiştir.",
+          "Tevrat'taki On Emir, Yahudi ahlakının ve dinî hukukunun ana kural setidir."
+        ]
+      },
+      {
+        "groupTitle": "İbadetler, Mekânlar ve Bayramlar",
+        "points": [
+          "Günde üç vakit ibadet edilir ve temel dua Şema Yisrael duasıdır.",
+          "Cuma ikindiden cumartesi akşamına kadar süren Şabat, dinlenme ve ibadet günüdür.",
+          "İbadet mekânına sinagog (havra), din görevlisine haham denir.",
+          "Süleyman Mabedi'nden günümüze yalnızca Batı Duvarı (Ağlama Duvarı) kalmıştır."
+        ]
+      },
+      {
+        "groupTitle": "Dinsel Semboller",
+        "points": [
+          "Menora, yedi kollu kutsal şamdandır.",
+          "Kipa erkeklerin taktığı takke, tallit ise ibadette omuza atılan şaldır."
+        ]
+      }
+    ],
+    "footerQuote": "Yahudilik, İlahi Vahiy Kökenli Olmakla Birlikte Tarihsel Süreçte Soy Merkezli Bir Yapıya Dönüşmüş Yaşayan Bir Dünya Dinidir."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>1. Yahudilik — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 7. Sınıf<br/>Din Kültürü ve Ahlak Bilgisi</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">1. Yahudilik</div>\n        <div class=\"subtitle-banner\">✨ Yahudiliğin Tarihsel Gelişimi, Tanrı Tasavvuru, Kutsal Metinleri ve İbadet Mekânları Özeti</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Temel Dua ve İnanç İfadesi:</strong> “Dinle ey İsrail! Tanrımız olan Rab tektir.” <em>(Tevrat (Şema Yisrael Duası))</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">12 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Yahudilik (Musevilik)</span>\n                <div>Allah&#39;ın Hz. Musa aracılığıyla İsrailoğulları&#39;na göndermiş olduğu, dinî kimliğin yanı sıra <mark>bir millete mensup olmayı</mark> da ifade eden ilahî kaynaklı dindir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Tevrat (Tora)</span>\n                <div>Sina Dağı&#39;nda Hz. Musa&#39;ya vahyedildiğine inanılan ve Tanah&#39;ın ilk ve en önemli bölümünü oluşturan <mark>kutsal kitaptır</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Tanah</span>\n                <div>Tevrat, Neviim ve Ketuvim olmak üzere üç ana bölüm ve yirmi dört kitaptan oluşan <mark>yazılı kutsal metinler</mark> bütünüdür.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Talmud</span>\n                <div>Yahudi din bilgini ve hahamlarının Tevrat metinleri üzerine yaptığı detaylı <mark>yorum ve açıklamalardan</mark> oluşan sözlü kutsal metinlerdir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Yehova</span>\n                <div>Yahudi inancında Tanrı&#39;nın merhamet ve <mark>rahmet yönünü</mark> temsil eden özel ismidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Elohim</span>\n                <div>Yahudilikte kutsal metinlerde geçen ve Tanrı&#39;nın adalet veya <mark>gazap yönünü</mark> temsil eden isimdir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Şabat</span>\n                <div>Cuma ikindi vaktinden cumartesi akşamına kadar süren, <mark>dinlenme ve Tanrı&#39;yı anmaya</mark> ayrılan haftalık kutsal ritüel günüdür.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Sinagog (Havra)</span>\n                <div>Yahudilerin bir araya gelerek ibadet ettikleri, dinî emirleri ve kutsal kitapları öğrendikleri <mark>ibadet mekânıdır</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Haham</span>\n                <div>Yahudilikte cemaat ibadetlerini yöneten, kutsal metinleri okuyup açıklayan <mark>din görevlisidir</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Batı Duvarı</span>\n                <div>Tarihteki Süleyman Mabedi&#39;nden günümüze ulaşan ve Ağlama Duvarı olarak da adlandırılan <mark>kutsal kalıntıdır</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Menora</span>\n                <div>Yahudiliğin en yaygın dinsel simgelerinden biri olan <mark>yedi kollu şamdandır</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Kipa</span>\n                <div>Yahudi erkeklerinin ibadet esnasında veya günlük hayatta başlarına taktıkları <mark>takke benzeri başlıktır</mark>.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. Yahudiliğin Tarihsel Gelişimi ve Yaygın Olduğu Bölgeler</div>\n        <p class=\"sec-sub\">Dinin kökeni, İsrailoğulları soyu ve coğrafi dağılımı.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>Dinin Kökeni ve Tanımı:</strong> Yahudilik, Yüce Allah&#39;ın <mark>Hz. Musa aracılığıyla</mark> İsrailoğulları&#39;na göndermiş olduğu ilahî dinin adıdır. Bu din tarihsel süreçte kurucusuna nispetle <mark>Musevilik</mark> olarak da isimlendirilmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>Etnik ve Dinî Kimlik Bağlantısı:</strong> Yahudilik sadece bir inanç sistemi değil, aynı zamanda soy merkezli bir <mark>milli kimliktir</mark>. Bu nedenle Yahudi kabul edilmek için İsrailoğulları&#39;nın <mark>soyundan gelmek</mark> gerektiğine inanılır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Tarihsel Değişim:</strong> Yahudilik başlangıçta ilahı vahye dayalı bir din olmasına karşın zamanla <mark>asli şeklini kaybetmiştir</mark>. Tarihsel süreç içerisinde metinlerin ve uygulamaların insani müdahalelerle <mark>değişime uğramıştır</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Coğrafi Dağılımı:</strong> Günümüzde Yahudiler yoğun olarak <mark>İsrail</mark>, <mark>Amerika Birleşik Devletleri</mark> ve Batı Avrupa ülkelerinde yaşamaktadır. Dünyanın çeşitli bölgelerinde de küçük Yahudi toplulukları bulunmaktadır.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. Tanrı Tasavvuru ve İnanç Esasları</div>\n        <p class=\"sec-sub\">Yahudi tanrı inancı, insani vasıflar ve İbn Meymun&#39;un esasları.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>Milli Tanrı İnancı:</strong> Yahudilik <mark>tek Tanrı inancına</mark> dayanır. Ancak Tanrı, tüm insanların yaratıcısı olmakla birlikte özel olarak İsrailoğulları&#39;nın rehberi, <mark>koruyucusu</mark> ve kurtarıcısı kabul edilir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>Tevrat&#39;taki Tanrı Tasviri:</strong> Tevrat&#39;ta Tanrı sıklıkla <mark>insana ait niteliklerle</mark> anlatılır. Metinlerde Tanrı&#39;nın acı çektiği, acıktığı, <mark>öfkelendiği</mark>, yorulduğu veya pişmanlık duyduğu ifadelerine yer verilir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>İnanç Esaslarının Belirlenmesi:</strong> Kutsal metinlerde inanç esasları toplu olarak bulunmaz. 13. yüzyılda yaşamış Yahudi din bilgini <mark>İbn Meymun</mark> tarafından belirlenen <mark>on üç maddelik</mark> liste dinin temel inançlarını oluşturmuştur.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>Temel İman Maddeleri:</strong> Bu esaslar arasında Tanrı&#39;nın varlığı ve ezeliliği, <mark>Hz. Musa&#39;nın peygamberliği</mark>, Tanrı&#39;nın tüm işleri bilmesi, ahiret hayatı ve <mark>ölümden sonra dirilme</mark> yer almaktadır.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. Kutsal Metinler ve Tevrat&#39;taki On Emir</div>\n        <p class=\"sec-sub\">Yazılı ve sözlü metin yapısı ile ahlaki ilkeler.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>Yazılı Kutsal Metin (Tanah):</strong> Yahudiliğin yazılı kutsal metinlerine <mark>Tanah</mark> denir. <mark>Tanah</mark> yirmi dört kitaptan oluşur ve Tevrat (Tora), Neviim ve Ketuvim olmak üzere <mark>üç ana bölüme</mark> ayrılır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Sözlü Kutsal Metin (Talmud):</strong> Tanah&#39;ın en önemli bölümü Hz. Musa&#39;ya Sina Dağı&#39;nda vahyedilen <mark>Tevrat</mark>&#39;tır. Talmud ise <mark>Tevrat</mark> üzerinde hahamlarca yapılan yorum ve açıklamalardan oluşan <mark>sözlü gelenek metinleridir</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>On Emir&#39;in Önemi:</strong> Tevrat&#39;ta yer alan <mark>On Emir</mark>, Yahudi dinî ve toplumsal hayatının temel ilkesidir. Bu emirler inanç esaslarından ahlaki yükümlülüklere kadar geniş bir alanı düzenler.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>On Emir&#39;in Temel İlkeleri:</strong> Emirler arasında tek Tanrı&#39;ya inanmak, put yapmamak, Şabat&#39;a riayet etmek, <mark>anaya babaya hürmet</mark> göstermek, öldürmemek, zina etmemek, çalmamak ve <mark>yalancı şahitlik</mark> yapmamak bulunur.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. Ritüeller, Bayramlar ve Kutsal Mekânlar</div>\n        <p class=\"sec-sub\">İbadet vakitleri, Şabat günü, bayramlar ve mabet yapısı.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>Günlük İbadetler:</strong> Yahudiler günlük ritüellerini sabah, ikindi ve akşam olmak üzere <mark>üç vakit</mark> yerine getirirler. İbadetlerde Tevrat&#39;tan bölümler ve en önemli duaları olan <mark>Şema Yisrael</mark> okunur.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Haftalık Kutsal Gün (Şabat):</strong> Haftalık ritüel günü olan <mark>Şabat</mark>, cuma ikindiden sonra başlayıp cumartesi akşamına kadar sürer. Bugün Yahudiler hiçbir dünya işi yapmaz, <mark>dinlenir ve Tanrı&#39;yı anarlar</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Yıllık Ritüeller ve Bayramlar:</strong> Yahudilikte yıllık ritüeller dinî bayramlarda gerçekleştirilir. <mark>Roş Haşana</mark> (yılbaşı), Yom Kipur (tövbe günü), Sukkot, Simha Tora ve <mark>Hanuka</mark> başlıca bayramlardandır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>Makâm ve Din Görevlileri:</strong> Yahudilerin topluca ibadet ettikleri yerlere <mark>sinagog veya havra</mark> denir. Bu mekânlarda kutsal kitapları okuyan ve cemaati bilgilendiren din görevlilerine <mark>haham</mark> adı verilir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">5</div>\n                <div class=\"list-content\"><strong>Süleyman Mabedi ve Batı Duvarı:</strong> Yahudiliğin en önemli tarihî ibadet yeri <mark>Süleyman Mabedi</mark>&#39;dir. Bu mabatten günümüze kalan tek kısım, Ağlama Duvarı olarak da bilinen <mark>Batı Duvarı</mark> alanıdır.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-green\">\n        <div class=\"box-title\">📌 5. Yahudilikte Ahlak Anlayışı ve Semboller</div>\n        <p class=\"sec-sub\">Ahlakın boyutları ve sembolik dinsel nesneler.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">1</div>\n                <div class=\"list-content\"><strong>Ahlakın Tanrısal Boyutu:</strong> Yahudi ahlakı doğrudan <mark>tek Tanrı inancına</mark> dayanır. Dinî emirler ve ahlak kuralları <mark>Tanrı&#39;nın iradesine</mark> itaat etmek ve O&#39;nun koyduğu kanunlara uymak esasına göre şekillenir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">2</div>\n                <div class=\"list-content\"><strong>Ahlakın Toplumsal Boyutu:</strong> Toplumsal boyutta ahlaki ve dinî emirler öncelikle bireyi değil, <mark>topluluğu esas alır</mark>. Amaç, bütün İsrail toplumuna ortak dinsel ve ahlaki bir kimlik kazandırmaktır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">3</div>\n                <div class=\"list-content\"><strong>Başlık ve Şal Sembolleri:</strong> Yahudi erkeklerinin ibadette ve günlük yaşamda taktığı takkeye <mark>kipa</mark> adı verilir. Sabah ritüellerinde erkeklerin omuzlarına attıkları mavi şeritli beyaz şala ise <mark>tallit</mark> denir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">4</div>\n                <div class=\"list-content\"><strong>Kutsal Şamdan (Menora):</strong> <mark>Menora</mark>, Yahudiliğin sembolü olan <mark>yedi kollu bir şamdandır</mark>. Tapınak döneminden beri dinî ayinlerin ve Yahudi kimliğinin en belirgin simgelerinden biridir.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 Yahudiliğin Yazılı ve Sözlü Kutsal Metinlerinin Karşılaştırılması</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>Ölçüt</th><th>Tanah (Yazılı Metinler)</th><th>Talmud (Sözlü Metinler)</th></tr></thead>\n              <tbody><tr><td>İçerik Yapısı</td><td>Tevrat, Neviim ve Ketuvim bölümlerinden oluşan 24 kitaptır.</td><td>Tevrat ilkelerinin yorumlanması ve açıklanmasından oluşur.</td></tr><tr><td>Kutsallık Derecesi</td><td>Sina Dağı&#39;nda Hz. Musa&#39;ya vahyedilen doğrudan ilahî metin sayılır.</td><td>Din bilginlerinin ve hahamların içtihat ve yorum metinleridir.</td></tr><tr><td>Aktarım Biçimi</td><td>İlahı vahiyle peygamberlere yazılı ve vahiy yoluyla ulaştırılmıştır.</td><td>Yüzyıllar boyunca hahamlarca nesilden nesile sözlü aktarılmıştır.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>Din ve Irk Özdeşliği:</strong> Yahudilik sadece bir inanç biçimi değil, etnik bir kimliktir. Yahudi olabilmek için İsrailoğulları soyundan gelmek temel kural kabul edilir.</div><div class=\"trap-card\"><strong>Tanrı Tasavvurundaki İnsani Nitelikler:</strong> Yahudilik monoteist bir din olmasına rağmen Tevrat&#39;ta Tanrı acıkma, yorulma ve pişmanlık duyma gibi beşerî niteliklerle anlatılır.</div><div class=\"trap-card\"><strong>Tanah ile Tevrat Ayrımı:</strong> Tevrat, yazılı metinler bütünü olan Tanah&#39;ın tamamı değil; onun yalnızca ilk ve en kutsal bölümüdür.</div><div class=\"trap-card\"><strong>Şabat Günü Yasağı:</strong> Şabat sadece camide/havrada ibadet etme günü değil, cuma ikindiden cumartesi akşamına kadar tüm günlük işlerin durdurulduğu dinlenme günüdür.</div><div class=\"trap-card\"><strong>Batı Duvarı&#39;nın Mahiyeti:</strong> Ağlama Duvarı olarak da bilinen Batı Duvarı müstakil bir yapı olmayıp, yıkılan tarihi Süleyman Mabedi&#39;nden geriye kalan dış duvar kalıntısıdır.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“Yahudilik, İlahi Vahiy Kökenli Olmakla Birlikte Tarihsel Süreçte Soy Merkezli Bir Yapıya Dönüşmüş Yaşayan Bir Dünya Dinidir.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"topic\",\"header\":{\"grade\":\"7. Sınıf\",\"courseTitle\":\"Din Kültürü ve Ahlak Bilgisi\",\"unitTitle\":\"5.ÜNİTE – Yaşayan Dünya Dinleri\",\"title\":\"1. Yahudilik\",\"subtitle\":\"Yahudiliğin Tarihsel Gelişimi, Tanrı Tasavvuru, Kutsal Metinleri ve İbadet Mekânları Özeti\",\"mottoOrQuote\":{\"label\":\"Temel Dua ve İnanç İfadesi\",\"text\":\"Dinle ey İsrail! Tanrımız olan Rab tektir.\",\"source\":\"Tevrat (Şema Yisrael Duası)\"}},\"concepts\":[{\"term\":\"Yahudilik (Musevilik)\",\"definition\":\"Allah'ın Hz. Musa aracılığıyla İsrailoğulları'na göndermiş olduğu, dinî kimliğin yanı sıra bir millete mensup olmayı da ifade eden ilahî kaynaklı dindir.\",\"highlightKeyword\":\"bir millete mensup olmayı\",\"color\":\"amber\"},{\"term\":\"Tevrat (Tora)\",\"definition\":\"Sina Dağı'nda Hz. Musa'ya vahyedildiğine inanılan ve Tanah'ın ilk ve en önemli bölümünü oluşturan kutsal kitaptır.\",\"highlightKeyword\":\"kutsal kitaptır\",\"color\":\"emerald\"},{\"term\":\"Tanah\",\"definition\":\"Tevrat, Neviim ve Ketuvim olmak üzere üç ana bölüm ve yirmi dört kitaptan oluşan yazılı kutsal metinler bütünüdür.\",\"highlightKeyword\":\"yazılı kutsal metinler\",\"color\":\"sky\"},{\"term\":\"Talmud\",\"definition\":\"Yahudi din bilgini ve hahamlarının Tevrat metinleri üzerine yaptığı detaylı yorum ve açıklamalardan oluşan sözlü kutsal metinlerdir.\",\"highlightKeyword\":\"yorum ve açıklamalardan\",\"color\":\"rose\"},{\"term\":\"Yehova\",\"definition\":\"Yahudi inancında Tanrı'nın merhamet ve rahmet yönünü temsil eden özel ismidir.\",\"highlightKeyword\":\"rahmet yönünü\",\"color\":\"violet\"},{\"term\":\"Elohim\",\"definition\":\"Yahudilikte kutsal metinlerde geçen ve Tanrı'nın adalet veya gazap yönünü temsil eden isimdir.\",\"highlightKeyword\":\"gazap yönünü\",\"color\":\"orange\"},{\"term\":\"Şabat\",\"definition\":\"Cuma ikindi vaktinden cumartesi akşamına kadar süren, dinlenme ve Tanrı'yı anmaya ayrılan haftalık kutsal ritüel günüdür.\",\"highlightKeyword\":\"dinlenme ve Tanrı'yı anmaya\",\"color\":\"amber\"},{\"term\":\"Sinagog (Havra)\",\"definition\":\"Yahudilerin bir araya gelerek ibadet ettikleri, dinî emirleri ve kutsal kitapları öğrendikleri ibadet mekânıdır.\",\"highlightKeyword\":\"ibadet mekânıdır\",\"color\":\"emerald\"},{\"term\":\"Haham\",\"definition\":\"Yahudilikte cemaat ibadetlerini yöneten, kutsal metinleri okuyup açıklayan din görevlisidir.\",\"highlightKeyword\":\"din görevlisidir\",\"color\":\"sky\"},{\"term\":\"Batı Duvarı\",\"definition\":\"Tarihteki Süleyman Mabedi'nden günümüze ulaşan ve Ağlama Duvarı olarak da adlandırılan kutsal kalıntıdır.\",\"highlightKeyword\":\"kutsal kalıntıdır\",\"color\":\"rose\"},{\"term\":\"Menora\",\"definition\":\"Yahudiliğin en yaygın dinsel simgelerinden biri olan yedi kollu şamdandır.\",\"highlightKeyword\":\"yedi kollu şamdandır\",\"color\":\"violet\"},{\"term\":\"Kipa\",\"definition\":\"Yahudi erkeklerinin ibadet esnasında veya günlük hayatta başlarına taktıkları takke benzeri başlıktır.\",\"highlightKeyword\":\"takke benzeri başlıktır\",\"color\":\"orange\"}],\"sections\":[{\"title\":\"1. Yahudiliğin Tarihsel Gelişimi ve Yaygın Olduğu Bölgeler\",\"subtitle\":\"Dinin kökeni, İsrailoğulları soyu ve coğrafi dağılımı.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"Dinin Kökeni ve Tanımı\",\"text\":\"Yahudilik, Yüce Allah'ın Hz. Musa aracılığıyla İsrailoğulları'na göndermiş olduğu ilahî dinin adıdır. Bu din tarihsel süreçte kurucusuna nispetle Musevilik olarak da isimlendirilmiştir.\",\"highlightWords\":[\"Hz. Musa aracılığıyla\",\"Musevilik\"]},{\"label\":\"Etnik ve Dinî Kimlik Bağlantısı\",\"text\":\"Yahudilik sadece bir inanç sistemi değil, aynı zamanda soy merkezli bir milli kimliktir. Bu nedenle Yahudi kabul edilmek için İsrailoğulları'nın soyundan gelmek gerektiğine inanılır.\",\"highlightWords\":[\"milli kimliktir\",\"soyundan gelmek\"]},{\"label\":\"Tarihsel Değişim\",\"text\":\"Yahudilik başlangıçta ilahı vahye dayalı bir din olmasına karşın zamanla asli şeklini kaybetmiştir. Tarihsel süreç içerisinde metinlerin ve uygulamaların insani müdahalelerle değişime uğramıştır.\",\"highlightWords\":[\"asli şeklini kaybetmiştir\",\"değişime uğramıştır\"]},{\"label\":\"Coğrafi Dağılımı\",\"text\":\"Günümüzde Yahudiler yoğun olarak İsrail, Amerika Birleşik Devletleri ve Batı Avrupa ülkelerinde yaşamaktadır. Dünyanın çeşitli bölgelerinde de küçük Yahudi toplulukları bulunmaktadır.\",\"highlightWords\":[\"İsrail\",\"Amerika Birleşik Devletleri\"]}]},{\"title\":\"2. Tanrı Tasavvuru ve İnanç Esasları\",\"subtitle\":\"Yahudi tanrı inancı, insani vasıflar ve İbn Meymun'un esasları.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"Milli Tanrı İnancı\",\"text\":\"Yahudilik tek Tanrı inancına dayanır. Ancak Tanrı, tüm insanların yaratıcısı olmakla birlikte özel olarak İsrailoğulları'nın rehberi, koruyucusu ve kurtarıcısı kabul edilir.\",\"highlightWords\":[\"tek Tanrı inancına\",\"koruyucusu\"]},{\"label\":\"Tevrat'taki Tanrı Tasviri\",\"text\":\"Tevrat'ta Tanrı sıklıkla insana ait niteliklerle anlatılır. Metinlerde Tanrı'nın acı çektiği, acıktığı, öfkelendiği, yorulduğu veya pişmanlık duyduğu ifadelerine yer verilir.\",\"highlightWords\":[\"insana ait niteliklerle\",\"öfkelendiği\"]},{\"label\":\"İnanç Esaslarının Belirlenmesi\",\"text\":\"Kutsal metinlerde inanç esasları toplu olarak bulunmaz. 13. yüzyılda yaşamış Yahudi din bilgini İbn Meymun tarafından belirlenen on üç maddelik liste dinin temel inançlarını oluşturmuştur.\",\"highlightWords\":[\"İbn Meymun\",\"on üç maddelik\"]},{\"label\":\"Temel İman Maddeleri\",\"text\":\"Bu esaslar arasında Tanrı'nın varlığı ve ezeliliği, Hz. Musa'nın peygamberliği, Tanrı'nın tüm işleri bilmesi, ahiret hayatı ve ölümden sonra dirilme yer almaktadır.\",\"highlightWords\":[\"Hz. Musa'nın peygamberliği\",\"ölümden sonra dirilme\"]}]},{\"title\":\"3. Kutsal Metinler ve Tevrat'taki On Emir\",\"subtitle\":\"Yazılı ve sözlü metin yapısı ile ahlaki ilkeler.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Yazılı Kutsal Metin (Tanah)\",\"text\":\"Yahudiliğin yazılı kutsal metinlerine Tanah denir. Tanah yirmi dört kitaptan oluşur ve Tevrat (Tora), Neviim ve Ketuvim olmak üzere üç ana bölüme ayrılır.\",\"highlightWords\":[\"Tanah\",\"üç ana bölüme\"]},{\"label\":\"Sözlü Kutsal Metin (Talmud)\",\"text\":\"Tanah'ın en önemli bölümü Hz. Musa'ya Sina Dağı'nda vahyedilen Tevrat'tır. Talmud ise Tevrat üzerinde hahamlarca yapılan yorum ve açıklamalardan oluşan sözlü gelenek metinleridir.\",\"highlightWords\":[\"Tevrat\",\"sözlü gelenek metinleridir\"]},{\"label\":\"On Emir'in Önemi\",\"text\":\"Tevrat'ta yer alan On Emir, Yahudi dinî ve toplumsal hayatının temel ilkesidir. Bu emirler inanç esaslarından ahlaki yükümlülüklere kadar geniş bir alanı düzenler.\",\"highlightWords\":[\"On Emir\"]},{\"label\":\"On Emir'in Temel İlkeleri\",\"text\":\"Emirler arasında tek Tanrı'ya inanmak, put yapmamak, Şabat'a riayet etmek, anaya babaya hürmet göstermek, öldürmemek, zina etmemek, çalmamak ve yalancı şahitlik yapmamak bulunur.\",\"highlightWords\":[\"anaya babaya hürmet\",\"yalancı şahitlik\"]}]},{\"title\":\"4. Ritüeller, Bayramlar ve Kutsal Mekânlar\",\"subtitle\":\"İbadet vakitleri, Şabat günü, bayramlar ve mabet yapısı.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"Günlük İbadetler\",\"text\":\"Yahudiler günlük ritüellerini sabah, ikindi ve akşam olmak üzere üç vakit yerine getirirler. İbadetlerde Tevrat'tan bölümler ve en önemli duaları olan Şema Yisrael okunur.\",\"highlightWords\":[\"üç vakit\",\"Şema Yisrael\"]},{\"label\":\"Haftalık Kutsal Gün (Şabat)\",\"text\":\"Haftalık ritüel günü olan Şabat, cuma ikindiden sonra başlayıp cumartesi akşamına kadar sürer. Bugün Yahudiler hiçbir dünya işi yapmaz, dinlenir ve Tanrı'yı anarlar.\",\"highlightWords\":[\"Şabat\",\"dinlenir ve Tanrı'yı anarlar\"]},{\"label\":\"Yıllık Ritüeller ve Bayramlar\",\"text\":\"Yahudilikte yıllık ritüeller dinî bayramlarda gerçekleştirilir. Roş Haşana (yılbaşı), Yom Kipur (tövbe günü), Sukkot, Simha Tora ve Hanuka başlıca bayramlardandır.\",\"highlightWords\":[\"Roş Haşana\",\"Hanuka\"]},{\"label\":\"Makâm ve Din Görevlileri\",\"text\":\"Yahudilerin topluca ibadet ettikleri yerlere sinagog veya havra denir. Bu mekânlarda kutsal kitapları okuyan ve cemaati bilgilendiren din görevlilerine haham adı verilir.\",\"highlightWords\":[\"sinagog veya havra\",\"haham\"]},{\"label\":\"Süleyman Mabedi ve Batı Duvarı\",\"text\":\"Yahudiliğin en önemli tarihî ibadet yeri Süleyman Mabedi'dir. Bu mabatten günümüze kalan tek kısım, Ağlama Duvarı olarak da bilinen Batı Duvarı alanıdır.\",\"highlightWords\":[\"Süleyman Mabedi\",\"Batı Duvarı\"]}]},{\"title\":\"5. Yahudilikte Ahlak Anlayışı ve Semboller\",\"subtitle\":\"Ahlakın boyutları ve sembolik dinsel nesneler.\",\"themeColor\":\"emerald\",\"items\":[{\"label\":\"Ahlakın Tanrısal Boyutu\",\"text\":\"Yahudi ahlakı doğrudan tek Tanrı inancına dayanır. Dinî emirler ve ahlak kuralları Tanrı'nın iradesine itaat etmek ve O'nun koyduğu kanunlara uymak esasına göre şekillenir.\",\"highlightWords\":[\"tek Tanrı inancına\",\"Tanrı'nın iradesine\"]},{\"label\":\"Ahlakın Toplumsal Boyutu\",\"text\":\"Toplumsal boyutta ahlaki ve dinî emirler öncelikle bireyi değil, topluluğu esas alır. Amaç, bütün İsrail toplumuna ortak dinsel ve ahlaki bir kimlik kazandırmaktır.\",\"highlightWords\":[\"topluluğu esas alır\"]},{\"label\":\"Başlık ve Şal Sembolleri\",\"text\":\"Yahudi erkeklerinin ibadette ve günlük yaşamda taktığı takkeye kipa adı verilir. Sabah ritüellerinde erkeklerin omuzlarına attıkları mavi şeritli beyaz şala ise tallit denir.\",\"highlightWords\":[\"kipa\",\"tallit\"]},{\"label\":\"Kutsal Şamdan (Menora)\",\"text\":\"Menora, Yahudiliğin sembolü olan yedi kollu bir şamdandır. Tapınak döneminden beri dinî ayinlerin ve Yahudi kimliğinin en belirgin simgelerinden biridir.\",\"highlightWords\":[\"Menora\",\"yedi kollu bir şamdandır\"]}]}],\"comparisonTable\":{\"title\":\"Yahudiliğin Yazılı ve Sözlü Kutsal Metinlerinin Karşılaştırılması\",\"headers\":[\"Ölçüt\",\"Tanah (Yazılı Metinler)\",\"Talmud (Sözlü Metinler)\"],\"rows\":[[\"İçerik Yapısı\",\"Tevrat, Neviim ve Ketuvim bölümlerinden oluşan 24 kitaptır.\",\"Tevrat ilkelerinin yorumlanması ve açıklanmasından oluşur.\"],[\"Kutsallık Derecesi\",\"Sina Dağı'nda Hz. Musa'ya vahyedilen doğrudan ilahî metin sayılır.\",\"Din bilginlerinin ve hahamların içtihat ve yorum metinleridir.\"],[\"Aktarım Biçimi\",\"İlahı vahiyle peygamberlere yazılı ve vahiy yoluyla ulaştırılmıştır.\",\"Yüzyıllar boyunca hahamlarca nesilden nesile sözlü aktarılmıştır.\"]]},\"criticalPoints\":[{\"title\":\"Din ve Irk Özdeşliği\",\"description\":\"Yahudilik sadece bir inanç biçimi değil, etnik bir kimliktir. Yahudi olabilmek için İsrailoğulları soyundan gelmek temel kural kabul edilir.\"},{\"title\":\"Tanrı Tasavvurundaki İnsani Nitelikler\",\"description\":\"Yahudilik monoteist bir din olmasına rağmen Tevrat'ta Tanrı acıkma, yorulma ve pişmanlık duyma gibi beşerî niteliklerle anlatılır.\"},{\"title\":\"Tanah ile Tevrat Ayrımı\",\"description\":\"Tevrat, yazılı metinler bütünü olan Tanah'ın tamamı değil; onun yalnızca ilk ve en kutsal bölümüdür.\"},{\"title\":\"Şabat Günü Yasağı\",\"description\":\"Şabat sadece camide/havrada ibadet etme günü değil, cuma ikindiden cumartesi akşamına kadar tüm günlük işlerin durdurulduğu dinlenme günüdür.\"},{\"title\":\"Batı Duvarı'nın Mahiyeti\",\"description\":\"Ağlama Duvarı olarak da bilinen Batı Duvarı müstakil bir yapı olmayıp, yıkılan tarihi Süleyman Mabedi'nden geriye kalan dış duvar kalıntısıdır.\"}],\"notebookNotes\":[{\"groupTitle\":\"Yahudiliğin Temel Niteliği ve Tarihi\",\"points\":[\"Yahudilik, Allah'ın Hz. Musa aracılığıyla İsrailoğulları'na gönderdiği ilahî kaynaklı bir dindir.\",\"Yahudi olabilmek için İsrailoğulları soyundan gelmek şart koşulur.\",\"Günümüzde Yahudiler çoğunlukla İsrail, ABD ve Batı Avrupa'da yaşamaktadır.\"]},{\"groupTitle\":\"Kutsal Metinler ve İnanç Esasları\",\"points\":[\"Yazılı kutsal metinlere Tanah (Tevrat, Neviim, Ketuvim), sözlü yorumlara ise Talmud adı verilir.\",\"Yahudiliğin 13 maddelik inanç esasları 13. yüzyılda İbn Meymun tarafından derlenmiştir.\",\"Tevrat'taki On Emir, Yahudi ahlakının ve dinî hukukunun ana kural setidir.\"]},{\"groupTitle\":\"İbadetler, Mekânlar ve Bayramlar\",\"points\":[\"Günde üç vakit ibadet edilir ve temel dua Şema Yisrael duasıdır.\",\"Cuma ikindiden cumartesi akşamına kadar süren Şabat, dinlenme ve ibadet günüdür.\",\"İbadet mekânına sinagog (havra), din görevlisine haham denir.\",\"Süleyman Mabedi'nden günümüze yalnızca Batı Duvarı (Ağlama Duvarı) kalmıştır.\"]},{\"groupTitle\":\"Dinsel Semboller\",\"points\":[\"Menora, yedi kollu kutsal şamdandır.\",\"Kipa erkeklerin taktığı takke, tallit ise ibadette omuza atılan şaldır.\"]}],\"footerQuote\":\"Yahudilik, İlahi Vahiy Kökenli Olmakla Birlikte Tarihsel Süreçte Soy Merkezli Bir Yapıya Dönüşmüş Yaşayan Bir Dünya Dinidir.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T15:08:12.888Z"
+}

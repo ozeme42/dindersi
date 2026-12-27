@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4. Alevilik Bektaşilik ile İlgili Temel Kavramlar ve Cem Erkânları — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Din Kültürü ve Ahlak Bilgisi</div>
+      <div class="title-area">
+        <div class="title-banner">4. Alevilik Bektaşilik ile İlgili Temel Kavramlar ve Cem Erkânları</div>
+        <div class="subtitle-banner">✨ Cem ibadeti, erkânlar, temel kavramlar, dua gelenekleri ve toplumsal dayanışma ilkeleri</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Kardeşlik ve Dayanışma:</strong> “Müminler ancak kardeştirler. Öyleyse kardeşlerinizin arasını düzeltin ve Allah&#39;a karşı gelmekten sakının ki size merhamet edilsin.” <em>(Hucurât suresi, 10. ayet)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">13 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Cem</span>
+                <div>Alevilik Bektaşilikte insanların bir araya gelip ibadet etmesi, toplanması ve manevi birlik kurması anlamına gelen <mark>temel erkândır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Cemevi</span>
+                <div>Cem ayinlerinin icra edildiği, yol ve adabın öğrenildiği, aynı zamanda sosyal ve <mark>kültürel etkinliklerin</mark> düzenlendiği mekândır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Erkân</span>
+                <div>Cem ibadetinin ve Alevi Bektaşi yolunun kendine has <mark>kural, usul</mark>, yöntem ve adabına verilen genel isimdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Dede</span>
+                <div>Alevi Bektaşi toplumunda <mark>manevi önderlik</mark> yapan, ocakların başında bulunan ve cem erkânını sevk ve idare eden kişidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">On İki Hizmet</span>
+                <div>Cem esnasında <mark>On İki İmam&#39;a nispetle</mark> görevlendirilen kişilerin belirli kurallar çerçevesinde yerine getirdiği hizmetlerdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Görgü Cemi</span>
+                <div>Yol kardeşlerinin yılda bir kez bir araya gelerek bir <mark>yılın muhasebesini</mark> yaptığı ve toplumsal düzeni pekiştirdiği cemaat toplantısıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">İkrar Cemi</span>
+                <div>Alevilik Bektaşilik yoluna girmek isteyen kişilerin dede ve topluluk önünde yola bağlı kalacağına <mark>söz verdiği cem</mark> türüdür.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Abdal Musa Cemi</span>
+                <div>Toplumda dargın olan kişilerin <mark>barıştırılması ve birlik</mark> beraberliğin sağlanması amacıyla düzenlenen ibadet toplantısıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Gülbank</span>
+                <div>Alevilik Bektaşilikte hayırlı işler ve dualar için Bismişah sözüyle başlayıp Hû ile biten <mark>kalıplaşmış dua metinleridir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Lokma Duası</span>
+                <div>Yemeklerden önce veya sonra <mark>sofra bereketi</mark> ve hizmetlerin kabulü amacıyla dede veya yetkili kişilerce okunan özel duadır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Ocak Kültürü</span>
+                <div><mark>Dede soylarını</mark> ve ailelerini niteleyen, kişilerin bağlılık duyduğu ve toplumsal düzenin sağlandığı köklü gelenektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Musahiplik</span>
+                <div>Hz. Peygamber&#39;in ensar ve muhacir kardeşliğine dayanan, yol kardeşliği ve ömür boyu süren <mark>dayanışma kurumudur</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Abdal</span>
+                <div>Allah&#39;a <mark>içtenlikle ibadet eden</mark>, samimi ve dindar kişilere Alevilik Bektaşilik geleneğinde verilen manevi ünvandır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Cem ve Cemevi Kavramı</div>
+        <p class="sec-sub">Alevilik Bektaşilikte toplanma, ibadet mekânı ve kurumsal yapı</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Cemin Tanımı ve Anlamı:</strong> Cem kelimesi sözlükte <mark>bir araya gelmek</mark> ve toplanmak anlamlarına gelir. Alevilik Bektaşilikte bu ibadete aynı zamanda <mark>ayin-i cem</mark> adı da verilmektedir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Cemevinin İşlevi:</strong> Cemevi sadece cem ibadetinin yapıldığı bir mekân değildir. Buralarda Alevi Bektaşi adabı öğretilir, <mark>sosyal ve kültürel etkinlikler</mark> icra edilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Cemlerin Yönetimi:</strong> Cem ibadeti genellikle <mark>dede</mark> adı verilen <mark>manevi önderler</mark> rehberliğinde gerçekleştirilir. <mark>Dede</mark>, cemin usulüne uygun şekilde tamamlanmasını sağlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Kurumsal Hizmetler:</strong> Ülkemizde cemevlerinin bakım, onarım ve diğer ihtiyaçları Kültür ve Turizm Bakanlığı bünyesindeki <mark>Alevi-Bektaşi Kültür ve Cemevi Başkanlığı</mark> tarafından yürütülmektedir.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. On İki Hizmet ve Görevliler</div>
+        <p class="sec-sub">Cem esnasında On İki İmam&#39;a nispetle yürütülen görevler</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>On İki Hizmetin Esası:</strong> Cem erkânının ayrılmaz bir parçası olan On İki Hizmet, <mark>On İki İmam&#39;a nispetle</mark> yerine getirilir. Bu görevlerin isim ve sıralaması bölgelere göre farklılık gösterebilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Manevi Önder ve Rehber:</strong> Cemi yöneten kişiye <mark>dede</mark>, ceme katılanlara yol gösteren ve <mark>dede</mark>ye yardımcı olan görevliye ise <mark>rehber</mark> adı verilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Düzen ve Aydınlatma Görevlileri:</strong> Cemde güvenliği ve düzeni sağlayan kişiye <mark>gözcü</mark>, çerağ yakıp aydınlatmayı sağlayan görevliye ise <mark>çerağcı</mark> denir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Musiki ve Temizlik Görevlileri:</strong> Deyiş ve nefesleri saz eşliğinde söyleyen kişiye <mark>zakir</mark>, cemevinin temizliğini ve düzenini sağlayan kişiye ise <mark>ferraş</mark> denmektedir.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Cem Çeşitleri ve Özellikleri</div>
+        <p class="sec-sub">Farklı amaçlarla düzenlenen özel cemler</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Görgü Cemi:</strong> Alevilik Bektaşilikte toplum düzenini korumak için yılda bir kez yapılan görgü ceminde, yola girenler <mark>yıllık muhasebelerini</mark> verirler. Bu cemde ayrıca <mark>görgü kurbanı</mark> kesilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>İkrar Cemi:</strong> İkrar kelimesi <mark>açıkça söylemek</mark> ve kabul etmek anlamına gelir. Bu cemde kişi dede ve toplum önünde yola girdiğini <mark>sözlü olarak beyan</mark> eder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Abdal Musa Cemi:</strong> Toplumda <mark>dargın olan kişileri barıştırmak</mark> ve birlik beraberliği sağlamak amacıyla yapılan cem türüdür. Bu cemde yola kabul veya görgü amacı bulunmaz.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Cem Zamanları:</strong> Alevilik Bektaşilikte cemler her zaman yapılabilir. Ancak görgü, ikrar ve Abdal Musa cemleri <mark>özel amaçlarla</mark> düzenlenen belli başlı cemlerdendir.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Gülbank ve Lokma Geleneği</div>
+        <p class="sec-sub">Alevi Bektaşi kültüründe dua adabı ve sofra kültürü</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Gülbank Metinlerinin Anlamı:</strong> Farsça kökenli gülbank sözcüğü <mark>bülbül şakıması</mark> anlamına gelir. Allah&#39;a yalvarıp yakarmak amacıyla söylenen <mark>kalıplaşmış dua</mark> metinleridir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Gülbank Okuma Adabı:</strong> Gülbankler <mark>Bismişah</mark> sözleriyle başlar ve dualar tamamlandıktan sonra Allah kabul etsin anlamında <mark>Hû</mark> veya Allah Allah denilerek sonlandırılır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Lokma Kavramı ve Duası:</strong> Alevilik Bektaşilikte paylaşılan yemeklere <mark>lokma</mark> denir. <mark>Lokma</mark> yenilmeden önce veya sonra dede tarafından özel <mark>lokma duası</mark> okunur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Şah Kelimesinin Manası:</strong> Gülbanklerde geçen Bismişah Allah Allah ifadesindeki Şah kelimesi, evrenin mutlak ve yegâne yöneticisi olan <mark>Yüce Allah&#39;ı</mark> temsil eder.</div>
+              </div>
+        </div>
+      </section><section class="box box-green">
+        <div class="box-title">📌 5. Ocak Kültürü ve Musahiplik</div>
+        <p class="sec-sub">Soy bağı, yol bağlılığı ve dinî kardeşlik müessesesi</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>Ocak Kültürünün Temeli:</strong> Ocak kavramı <mark>ev, aile ve soy</mark> anlamlarına gelir. Alevi Bektaşi dedelerinin ailelerini ve soylarını nitelemek için kullanılan köklü bir kurumdur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>El Ele, El Hakk&#39;a Bağlılığı:</strong> Ocak kültüründe <mark>el ele, el Hakk&#39;a ikrarı</mark> esas alınır. Bu anlayış kişinin dedesine ve dolayısıyla ilahi yola olan gönüllü bağlılığını gösterir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>Musahiplik Kardeşliği:</strong> Musahiplik sohbet arkadaşı ve dost anlamına gelen <mark>manevi bir kardeşlik</mark> kurumudur. Alevilik Bektaşilik yoluna girmenin temel şartlarından biridir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>Sünnet Dayanlığı:</strong> Musahiplik geleneği Hz. Peygamber&#39;in Medine&#39;ye hicret ettikten sonra Mekkeli <mark>muhacir</mark>ler ile Medineli <mark>ensar</mark>ı kardeş ilan etmesi sünnetine dayanır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Cem Çeşitlerinin Karşılaştırılması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Özellik / Ölçüt</th><th>Görgü Cemi</th><th>İkrar Cemi</th><th>Abdal Musa Cemi</th></tr></thead>
+              <tbody><tr><td>Temel Amacı</td><td>Toplumda birlik ve yıllık özdenetimi sağlamak.</td><td>Alevilik Bektaşilik yoluna resmen girmek.</td><td>Dargınları barıştırmak ve birliği korumak.</td></tr><tr><td>Yapılış Zamanı</td><td>Yılda bir kez düzenlenir.</td><td>Yola girme kararı alındığında yapılır.</td><td>Toplumsal ihtiyaç ve kırgınlık durumunda yapılır.</td></tr><tr><td>Öne Çıkan Özellik</td><td>Kişi bir yıllık muhasebesini verir ve kurban kesilir.</td><td>Dede ve topluluk önünde sözlü ikrar verilir.</td><td>Bir yola alınma veya görgü amacı barındırmaz.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Cem ve Cemevi Ayrımı:</strong> Cem, toplanıp icra edilen ibadetin ve erkânın adıyken; cemevi bu ibadetin ve sosyal etkinliklerin yapıldığı mekânın adıdır.</div><div class="trap-card"><strong>Görgü Cemi ile İkrar Cemi Farkı:</strong> İkrar cemi yola ilk kez girerken verilen sözü ifade ederken; görgü cemi yola girmiş kişilerin yılda bir kez yıllık muhasebe yapmasıdır.</div><div class="trap-card"><strong>Abdal Musa Cemi Katılım Amacı:</strong> Abdal Musa ceminde yeni bir yola alınma veya yıllık görgü verme amacı yoktur; temel amaç kırgınlıkları gidermektir.</div><div class="trap-card"><strong>Gülbanklerde Geçen Şah İfadesi:</strong> Gülbank metinlerindeki Bismişah ifadesindeki Şah kelimesi, evrenin tek ve mutlak sahibi olan Yüce Allah&#39;ı işaret eder.</div><div class="trap-card"><strong>Musahiplik Kurumunun Kaynağı:</strong> Musahiplik geleneği sosyal bir sözleşme olmanın ötesinde Hz. Peygamber&#39;in Ensar ve Muhacir arasında kurduğu muahat (kardeşlik) sünnetine dayanır.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Alevilik Bektaşilik adabı; sevgi, kardeşlik, paylaşma ve Yüce Allah&#39;a samimi bir bağlılık üzerine kurulmuş köklü bir irfan geleneğidir.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"7. Sınıf","courseTitle":"Din Kültürü ve Ahlak Bilgisi","unitTitle":"3.ÜNİTE – İslam Düşüncesinde Yorumlar","title":"4. Alevilik Bektaşilik ile İlgili Temel Kavramlar ve Cem Erkânları","subtitle":"Cem ibadeti, erkânlar, temel kavramlar, dua gelenekleri ve toplumsal dayanışma ilkeleri","mottoOrQuote":{"label":"Kardeşlik ve Dayanışma","text":"Müminler ancak kardeştirler. Öyleyse kardeşlerinizin arasını düzeltin ve Allah'a karşı gelmekten sakının ki size merhamet edilsin.","source":"Hucurât suresi, 10. ayet"}},"concepts":[{"term":"Cem","definition":"Alevilik Bektaşilikte insanların bir araya gelip ibadet etmesi, toplanması ve manevi birlik kurması anlamına gelen temel erkândır.","highlightKeyword":"temel erkândır","color":"amber"},{"term":"Cemevi","definition":"Cem ayinlerinin icra edildiği, yol ve adabın öğrenildiği, aynı zamanda sosyal ve kültürel etkinliklerin düzenlendiği mekândır.","highlightKeyword":"kültürel etkinliklerin","color":"emerald"},{"term":"Erkân","definition":"Cem ibadetinin ve Alevi Bektaşi yolunun kendine has kural, usul, yöntem ve adabına verilen genel isimdir.","highlightKeyword":"kural, usul","color":"sky"},{"term":"Dede","definition":"Alevi Bektaşi toplumunda manevi önderlik yapan, ocakların başında bulunan ve cem erkânını sevk ve idare eden kişidir.","highlightKeyword":"manevi önderlik","color":"rose"},{"term":"On İki Hizmet","definition":"Cem esnasında On İki İmam'a nispetle görevlendirilen kişilerin belirli kurallar çerçevesinde yerine getirdiği hizmetlerdir.","highlightKeyword":"On İki İmam'a nispetle","color":"violet"},{"term":"Görgü Cemi","definition":"Yol kardeşlerinin yılda bir kez bir araya gelerek bir yılın muhasebesini yaptığı ve toplumsal düzeni pekiştirdiği cemaat toplantısıdır.","highlightKeyword":"yılın muhasebesini","color":"orange"},{"term":"İkrar Cemi","definition":"Alevilik Bektaşilik yoluna girmek isteyen kişilerin dede ve topluluk önünde yola bağlı kalacağına söz verdiği cem türüdür.","highlightKeyword":"söz verdiği cem","color":"amber"},{"term":"Abdal Musa Cemi","definition":"Toplumda dargın olan kişilerin barıştırılması ve birlik beraberliğin sağlanması amacıyla düzenlenen ibadet toplantısıdır.","highlightKeyword":"barıştırılması ve birlik","color":"emerald"},{"term":"Gülbank","definition":"Alevilik Bektaşilikte hayırlı işler ve dualar için Bismişah sözüyle başlayıp Hû ile biten kalıplaşmış dua metinleridir.","highlightKeyword":"kalıplaşmış dua metinleridir","color":"sky"},{"term":"Lokma Duası","definition":"Yemeklerden önce veya sonra sofra bereketi ve hizmetlerin kabulü amacıyla dede veya yetkili kişilerce okunan özel duadır.","highlightKeyword":"sofra bereketi","color":"rose"},{"term":"Ocak Kültürü","definition":"Dede soylarını ve ailelerini niteleyen, kişilerin bağlılık duyduğu ve toplumsal düzenin sağlandığı köklü gelenektir.","highlightKeyword":"Dede soylarını","color":"violet"},{"term":"Musahiplik","definition":"Hz. Peygamber'in ensar ve muhacir kardeşliğine dayanan, yol kardeşliği ve ömür boyu süren dayanışma kurumudur.","highlightKeyword":"dayanışma kurumudur","color":"orange"},{"term":"Abdal","definition":"Allah'a içtenlikle ibadet eden, samimi ve dindar kişilere Alevilik Bektaşilik geleneğinde verilen manevi ünvandır.","highlightKeyword":"içtenlikle ibadet eden","color":"amber"}],"sections":[{"title":"1. Cem ve Cemevi Kavramı","subtitle":"Alevilik Bektaşilikte toplanma, ibadet mekânı ve kurumsal yapı","themeColor":"sky","items":[{"label":"Cemin Tanımı ve Anlamı","text":"Cem kelimesi sözlükte bir araya gelmek ve toplanmak anlamlarına gelir. Alevilik Bektaşilikte bu ibadete aynı zamanda ayin-i cem adı da verilmektedir.","highlightWords":["bir araya gelmek","ayin-i cem"]},{"label":"Cemevinin İşlevi","text":"Cemevi sadece cem ibadetinin yapıldığı bir mekân değildir. Buralarda Alevi Bektaşi adabı öğretilir, sosyal ve kültürel etkinlikler icra edilir.","highlightWords":["sosyal ve kültürel etkinlikler"]},{"label":"Cemlerin Yönetimi","text":"Cem ibadeti genellikle dede adı verilen manevi önderler rehberliğinde gerçekleştirilir. Dede, cemin usulüne uygun şekilde tamamlanmasını sağlar.","highlightWords":["dede","manevi önderler"]},{"label":"Kurumsal Hizmetler","text":"Ülkemizde cemevlerinin bakım, onarım ve diğer ihtiyaçları Kültür ve Turizm Bakanlığı bünyesindeki Alevi-Bektaşi Kültür ve Cemevi Başkanlığı tarafından yürütülmektedir.","highlightWords":["Alevi-Bektaşi Kültür ve Cemevi Başkanlığı"]}]},{"title":"2. On İki Hizmet ve Görevliler","subtitle":"Cem esnasında On İki İmam'a nispetle yürütülen görevler","themeColor":"rose","items":[{"label":"On İki Hizmetin Esası","text":"Cem erkânının ayrılmaz bir parçası olan On İki Hizmet, On İki İmam'a nispetle yerine getirilir. Bu görevlerin isim ve sıralaması bölgelere göre farklılık gösterebilir.","highlightWords":["On İki İmam'a nispetle"]},{"label":"Manevi Önder ve Rehber","text":"Cemi yöneten kişiye dede, ceme katılanlara yol gösteren ve dedeye yardımcı olan görevliye ise rehber adı verilir.","highlightWords":["dede","rehber"]},{"label":"Düzen ve Aydınlatma Görevlileri","text":"Cemde güvenliği ve düzeni sağlayan kişiye gözcü, çerağ yakıp aydınlatmayı sağlayan görevliye ise çerağcı denir.","highlightWords":["gözcü","çerağcı"]},{"label":"Musiki ve Temizlik Görevlileri","text":"Deyiş ve nefesleri saz eşliğinde söyleyen kişiye zakir, cemevinin temizliğini ve düzenini sağlayan kişiye ise ferraş denmektedir.","highlightWords":["zakir","ferraş"]}]},{"title":"3. Cem Çeşitleri ve Özellikleri","subtitle":"Farklı amaçlarla düzenlenen özel cemler","themeColor":"violet","items":[{"label":"Görgü Cemi","text":"Alevilik Bektaşilikte toplum düzenini korumak için yılda bir kez yapılan görgü ceminde, yola girenler yıllık muhasebelerini verirler. Bu cemde ayrıca görgü kurbanı kesilir.","highlightWords":["yıllık muhasebelerini","görgü kurbanı"]},{"label":"İkrar Cemi","text":"İkrar kelimesi açıkça söylemek ve kabul etmek anlamına gelir. Bu cemde kişi dede ve toplum önünde yola girdiğini sözlü olarak beyan eder.","highlightWords":["açıkça söylemek","sözlü olarak beyan"]},{"label":"Abdal Musa Cemi","text":"Toplumda dargın olan kişileri barıştırmak ve birlik beraberliği sağlamak amacıyla yapılan cem türüdür. Bu cemde yola kabul veya görgü amacı bulunmaz.","highlightWords":["dargın olan kişileri barıştırmak"]},{"label":"Cem Zamanları","text":"Alevilik Bektaşilikte cemler her zaman yapılabilir. Ancak görgü, ikrar ve Abdal Musa cemleri özel amaçlarla düzenlenen belli başlı cemlerdendir.","highlightWords":["özel amaçlarla"]}]},{"title":"4. Gülbank ve Lokma Geleneği","subtitle":"Alevi Bektaşi kültüründe dua adabı ve sofra kültürü","themeColor":"amber","items":[{"label":"Gülbank Metinlerinin Anlamı","text":"Farsça kökenli gülbank sözcüğü bülbül şakıması anlamına gelir. Allah'a yalvarıp yakarmak amacıyla söylenen kalıplaşmış dua metinleridir.","highlightWords":["bülbül şakıması","kalıplaşmış dua"]},{"label":"Gülbank Okuma Adabı","text":"Gülbankler Bismişah sözleriyle başlar ve dualar tamamlandıktan sonra Allah kabul etsin anlamında Hû veya Allah Allah denilerek sonlandırılır.","highlightWords":["Bismişah","Hû"]},{"label":"Lokma Kavramı ve Duası","text":"Alevilik Bektaşilikte paylaşılan yemeklere lokma denir. Lokma yenilmeden önce veya sonra dede tarafından özel lokma duası okunur.","highlightWords":["lokma","lokma duası"]},{"label":"Şah Kelimesinin Manası","text":"Gülbanklerde geçen Bismişah Allah Allah ifadesindeki Şah kelimesi, evrenin mutlak ve yegâne yöneticisi olan Yüce Allah'ı temsil eder.","highlightWords":["Yüce Allah'ı"]}]},{"title":"5. Ocak Kültürü ve Musahiplik","subtitle":"Soy bağı, yol bağlılığı ve dinî kardeşlik müessesesi","themeColor":"emerald","items":[{"label":"Ocak Kültürünün Temeli","text":"Ocak kavramı ev, aile ve soy anlamlarına gelir. Alevi Bektaşi dedelerinin ailelerini ve soylarını nitelemek için kullanılan köklü bir kurumdur.","highlightWords":["ev, aile ve soy"]},{"label":"El Ele, El Hakk'a Bağlılığı","text":"Ocak kültüründe el ele, el Hakk'a ikrarı esas alınır. Bu anlayış kişinin dedesine ve dolayısıyla ilahi yola olan gönüllü bağlılığını gösterir.","highlightWords":["el ele, el Hakk'a ikrarı"]},{"label":"Musahiplik Kardeşliği","text":"Musahiplik sohbet arkadaşı ve dost anlamına gelen manevi bir kardeşlik kurumudur. Alevilik Bektaşilik yoluna girmenin temel şartlarından biridir.","highlightWords":["manevi bir kardeşlik"]},{"label":"Sünnet Dayanlığı","text":"Musahiplik geleneği Hz. Peygamber'in Medine'ye hicret ettikten sonra Mekkeli muhacirler ile Medineli ensarı kardeş ilan etmesi sünnetine dayanır.","highlightWords":["ensar","muhacir"]}]}],"comparisonTable":{"title":"Cem Çeşitlerinin Karşılaştırılması","headers":["Özellik / Ölçüt","Görgü Cemi","İkrar Cemi","Abdal Musa Cemi"],"rows":[["Temel Amacı","Toplumda birlik ve yıllık özdenetimi sağlamak.","Alevilik Bektaşilik yoluna resmen girmek.","Dargınları barıştırmak ve birliği korumak."],["Yapılış Zamanı","Yılda bir kez düzenlenir.","Yola girme kararı alındığında yapılır.","Toplumsal ihtiyaç ve kırgınlık durumunda yapılır."],["Öne Çıkan Özellik","Kişi bir yıllık muhasebesini verir ve kurban kesilir.","Dede ve topluluk önünde sözlü ikrar verilir.","Bir yola alınma veya görgü amacı barındırmaz."]]},"criticalPoints":[{"title":"Cem ve Cemevi Ayrımı","description":"Cem, toplanıp icra edilen ibadetin ve erkânın adıyken; cemevi bu ibadetin ve sosyal etkinliklerin yapıldığı mekânın adıdır."},{"title":"Görgü Cemi ile İkrar Cemi Farkı","description":"İkrar cemi yola ilk kez girerken verilen sözü ifade ederken; görgü cemi yola girmiş kişilerin yılda bir kez yıllık muhasebe yapmasıdır."},{"title":"Abdal Musa Cemi Katılım Amacı","description":"Abdal Musa ceminde yeni bir yola alınma veya yıllık görgü verme amacı yoktur; temel amaç kırgınlıkları gidermektir."},{"title":"Gülbanklerde Geçen Şah İfadesi","description":"Gülbank metinlerindeki Bismişah ifadesindeki Şah kelimesi, evrenin tek ve mutlak sahibi olan Yüce Allah'ı işaret eder."},{"title":"Musahiplik Kurumunun Kaynağı","description":"Musahiplik geleneği sosyal bir sözleşme olmanın ötesinde Hz. Peygamber'in Ensar ve Muhacir arasında kurduğu muahat (kardeşlik) sünnetine dayanır."}],"notebookNotes":[{"groupTitle":"Cem ve İbadet Mekânı","points":["Cem sözlükte toplanmak demektir; cemlerin yapıldığı, adap ve erkânın öğrenildiği yerlere cemevi denir.","Cem ibadetini idare eden manevi önderlere dede adı verilir.","Cemlerde On İki İmam'a nispetle On İki Hizmet adı verilen görevler icra edilir."]},{"groupTitle":"Cem Çeşitleri ve İşlevleri","points":["İkrar cemi, Alevilik Bektaşilik yoluna girerken söz verilen cem türüdür.","Görgü cemi, yola girenlerin yılda bir kez bir yıllık muhasebelerini yaptığı cemdir.","Abdal Musa cemi, dargın kimseleri barıştırmak ve toplumsal birliği sağlamak amacıyla yapılır."]},{"groupTitle":"Gülbank ve Sosyal Gelenekler","points":["Gülbank, Bismişah ile başlayıp Hû ile biten kalıplaşmış dua metinleridir.","Lokma, paylaşılan yemeklere denir ve yemek öncesinde lokma duası okunur.","Musahiplik, Hz. Peygamber'in Ensar ve Muhacir kardeşliği sünnetine dayanan manevi yol kardeşliğidir."]}],"footerQuote":"Alevilik Bektaşilik adabı; sevgi, kardeşlik, paylaşma ve Yüce Allah'a samimi bir bağlılık üzerine kurulmuş köklü bir irfan geleneğidir."}</script>
+</body>
+</html>

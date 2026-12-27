@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3. Hinduizm — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Din Kültürü ve Ahlak Bilgisi</div>
+      <div class="title-area">
+        <div class="title-banner">3. Hinduizm</div>
+        <div class="subtitle-banner">✨ Tarihsel kökenleri, inanç esasları, kast sistemi ve ritüelleriyle dünyanın en eski inançlarından biri olan Hinduizm&#39;in yapısı.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Temel İlke:</strong> “Her canlının düşünce, söz ve eylemleri gelecekteki yaşamının şartlarını belirler.” <em>(Hinduizm İnanç ve Felsefe Geleneği)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">11 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Sanatana Dharma</span>
+                <div>Hinduların kendi dinleri için kullandıkları ve <mark>ezeli yasa</mark> anlamına gelen geleneksel terimdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Reenkarnasyon</span>
+                <div>İnsanoğlunun ve diğer tüm canlıların doğum, ölüm ve <mark>yeniden doğum</mark> şeklinde bir döngüye bağlı olduğuna inanılmasıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Samsara</span>
+                <div>Dünyaya tekrar tekrar gelme sürecini ve bu kesintisiz <mark>varoluş döngüsü</mark>nü ifade eden kavramdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Karma</span>
+                <div>Kişinin bu dünyada yaptığı düşünce, söz veya eylemlerin onun <mark>gelecekteki yaşam</mark> durumunu belirlemesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Kast Sistemi</span>
+                <div>Toplumun <mark>doğumla belirlenen</mark> ve sınıflar arası geçişe izin verilmeyen katı sınıfsal yapılara ayrılmasıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Brahminler</span>
+                <div>Kast sisteminin en üst basamağını oluşturan ve <mark>din adamlarından</mark> oluşan toplumsal sınıftır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Paryalar</span>
+                <div><mark>Kast sistemi dışına itilen</mark> ve kamusal alanlarda ciddi kısıtlamalara maruz kalan en alt gruptur.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Vedalar</span>
+                <div>Rahiplere ilham edilen ve Hinduizm&#39;in <mark>en eski kutsal metinleri</mark> olarak kabul edilen eserlerdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Yoga</span>
+                <div>Çile ve meditasyon usullerini içeren, bedeni ve zihni kontrol ederek <mark>ebedî kurtuluşa ulaşma</mark> tekniğidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Mandir</span>
+                <div>Hinduizm&#39;de <mark>tapınaklara verilen ad</mark> olup kurban sunma ve bayram kutlama gibi ritüellerin yapıldığı mekândır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Divali</span>
+                <div>Ekim ve kasım ayılarında kutlanan ve <mark>ışık bayramı</mark> olarak bilinen önemli Hindu festivallerinden biridir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Tarihsel Gelişimi ve Yaygın Olduğu Bölgeler</div>
+        <p class="sec-sub">Hinduizm&#39;in doğuş süreci ve coğrafi dağılımı.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Ortaya Çıkışı:</strong> Hinduizm, Orta Asya&#39;dan Hindistan&#39;a göç eden <mark>Aryanların dinî inançları</mark> ile yerli halkın inançlarının karışımından doğmuştur. Bu din, kendinden sonra ortaya çıkan <mark>Budizm dinine</mark> de kaynaklık etmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Geleneksel İsim:</strong> Hindular kendi dinleri için Hinduizm adını kullanmaktan ziyade <mark>ezeli yasa</mark> anlamına gelen <mark>Sanatana Dharma</mark> ifadesini tercih ederler. Bu kavram günümüzde aynı zamanda sadece Dharma olarak da anılmaktadır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Tarihsel Süreç:</strong> Hinduizm diğer bazı dinler gibi tarihin belirli bir anında tek bir kurucuyla ortaya çıkmamıştır. Çok uzun bir <mark>tarihî süreç</mark> içerisinde <mark>farklı kültürlerin</mark> ve inançların birleşmesiyle meydana gelmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Yayılım Alanları:</strong> Bu inanç sistemi günümüzde özellikle <mark>Hindistan başta olmak üzere</mark> Nepal, Malezya, Endonezya ve Pakistan gibi <mark>Asya ülkelerinde</mark> yaygındır. Ayrıca Afrika ve Amerika kıtalarının çeşitli bölgelerinde de mensupları bulunmaktadır.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Tanrı Tasavvuru ve İnanç Esasları</div>
+        <p class="sec-sub">Tanrı inancı, kast sistemi, samsara ve karma ilkeleri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Çok Tanrılı Yapı:</strong> <mark>Çok tanrılı</mark> bir inanç olan Hinduizm&#39;de yaklaşık 330 milyon tanrı veya tanrıça tasavvuru bulunmaktadır. Halk arasında özellikle <mark>Brahma, Vişnu ve Şiva</mark> üçlüsünden oluşan tanrı inancı oldukça yaygındır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Tanrıların Görevleri:</strong> Üçlü tanrı inancına göre <mark>Brahma yaratıcı</mark> niteliğe sahipken Vişnu koruyucu görevini üstlenmektedir. Şiva ise yok edici niteliği barındıran tanrı figürü olarak inanç sisteminde yer almaktadır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Kast Sistemi:</strong> Toplum brahminler, kşatriyalar, vaisyalar ve sudralar olmak üzere katı bir şekilde dört ana sınıfa ayrılır. Bu sınıfların dışında kalanlar paryalar grubunu oluşturur ve <mark>doğumla kazanıldığı</mark> için sınıflar arası geçiş yasaktır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Reenkarnasyon ve Karma:</strong> Hindular tüm canlıların doğum ve ölüm döngüsüne bağlı olduğuna ve <mark>ruh göçü</mark> yaşandığına inanırlar. Kişinin bu dünyadaki eylemleri yani <mark>karması</mark>, onun sonraki yaşamındaki durumunu ve hangi kastta doğacağını belirler.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Ahlak Anlayışı, Kutsal Metinler ve Ritüeller</div>
+        <p class="sec-sub">Ahlaki değerler, kutsal kitaplar ve ibadet biçimleri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Ahlakın Temeli:</strong> Hinduizm ahlak anlayışının temelini <mark>karma inancı</mark> oluşturur çünkü her eylemin sonucu gelecek yaşamı etkiler. <mark>Bilgelik ve iyilik</mark> değerlerine bağlı kalan Hindular kast kurallarına uyarak ahlaki açıdan ideal insan olurlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Kutsal Metinler:</strong> Kutsal kitaplar rahiplere ilham edilenler ve gelenek içinde şekillenenler olarak iki ana gruba ayrılır. İlham edilen metinler arasında yer alan <mark>Vedalar</mark>, inancın <mark>en eski kutsal metinleri</mark> kabul edilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Ritüel Uygulamaları:</strong> Ritüeller evde yapılanlar ve mabette yapılanlar şeklinde ayrılır ve cemaat zorunluluğu bulunmaz. Evdeki ritüeller ilk üç kast mensuplarınca <mark>günde üç kez</mark> heykeller önünde adak sunularak gerçekleştirilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Yoga ve Kurtuluş:</strong> Yoga her türlü çile ve <mark>meditasyon usullerini</mark> içeren bedeni ve zihni kontrol etme tekniğidir. Yogada asıl amaç zihinsel bağlardan kurtulup <mark>ebedî kurtuluşa ulaşmaktır</mark>.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Kutsal Mekânlar, Bayramlar ve Semboller</div>
+        <p class="sec-sub">Tapınaklar, ölü yakma gelenekleri ve temel semboller.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Ölü Yakma Geleneği:</strong> <mark>Ateşin arındırıcı özelliği</mark> olduğuna inanıldığı için Hinduizm&#39;de ölüler yakılmaktadır. Bu uygulama ile bedenden ayrılan ruhun başka bir bedende varlığını sürdürmesine yardım edildiği düşünülür.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Hac ve Tapınaklar:</strong> Hindular hayatlarında en az bir defa <mark>Benares ve Allahabad</mark> gibi kutsal şehirleri hac amacıyla ziyaret etmeye çalışır. Tapınaklara <mark>mandir adı verilir</mark> ve buralarda kurban sunma ritüelleri yapılır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Önemli Bayramlar:</strong> Yüzlerce festivalin bulunduğu bu inançta en önemli iki bayram <mark>Divali ve Holi</mark>&#39;dir. Ekim ve kasım aylarında kutlanan Divali <mark>ışık bayramı</mark> iken şubat ayında kutlanan Holi bahar bayramıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Başlıca Semboller:</strong> Yaratılan her şeyin ibaret olduğuna inanılan <mark>Om hecesi</mark> yoga yaparken söylenir. <mark>İnek doğurganlık</mark> ve bereket sembolüyken svastika sembolünün ise mutluluk ve şans getirdiğine inanılır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Kast Sistemi Sınıfları ve Görevleri</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Kast Grubu</th><th>Toplumsal Statü</th><th>Temel Görev veya Özellik</th></tr></thead>
+              <tbody><tr><td>Brahminler</td><td>En üst basamak</td><td>Din adamlarından oluşur.</td></tr><tr><td>Kşatriyalar</td><td>İkinci basamak</td><td>Savaşçılar ve politikacılardır.</td></tr><tr><td>Vaisyalar</td><td>Üçüncü basamak</td><td>Çiftçiler ve tüccarlardan oluşur.</td></tr><tr><td>Sudralar</td><td>Dördüncü basamak</td><td>İşçiler ve hizmetçilerdir.</td></tr><tr><td>Paryalar</td><td>Kast dışı grup</td><td>Kamuya girişleri kısıtlanmıştır.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Kastlar Arası Geçişin Olmaması:</strong> Kast sistemine mensubiyet doğumla kazanıldığı için sınıflar arası geçiş kesinlikle yasaktır.</div><div class="trap-card"><strong>Samsara ve Karma İlişkisi:</strong> Samsara yeniden doğum döngüsünü ifade ederken karma bu döngüdeki durumun eylemlerle belirlenmesini sağlar.</div><div class="trap-card"><strong>Cemaat Ritüelleri Kısıtı:</strong> Tapınaklardaki cemaatle yapılan ritüellere dördüncü kast, paryalar ve kadınlar katılamaz.</div><div class="trap-card"><strong>Kutsal Metinlerin Sınıflandırılması:</strong> Kutsal kitaplar rahiplere ilham edilenler ve gelenek içinde şekillenenler olarak iki gruba ayrılır.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Farklı inanç ve felsefelerin sentezi olan Hinduizm, insanın dünya üzerindeki eylemlerinin sonucunu yeniden doğum döngüsüyle açıklayan köklü bir gelenektir.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"7. Sınıf","courseTitle":"Din Kültürü ve Ahlak Bilgisi","unitTitle":"5.ÜNİTE – Yaşayan Dünya Dinleri","title":"3. Hinduizm","subtitle":"Tarihsel kökenleri, inanç esasları, kast sistemi ve ritüelleriyle dünyanın en eski inançlarından biri olan Hinduizm'in yapısı.","mottoOrQuote":{"label":"Temel İlke","text":"Her canlının düşünce, söz ve eylemleri gelecekteki yaşamının şartlarını belirler.","source":"Hinduizm İnanç ve Felsefe Geleneği"}},"concepts":[{"term":"Sanatana Dharma","definition":"Hinduların kendi dinleri için kullandıkları ve ezeli yasa anlamına gelen geleneksel terimdir.","highlightKeyword":"ezeli yasa","color":"amber"},{"term":"Reenkarnasyon","definition":"İnsanoğlunun ve diğer tüm canlıların doğum, ölüm ve yeniden doğum şeklinde bir döngüye bağlı olduğuna inanılmasıdır.","highlightKeyword":"yeniden doğum","color":"emerald"},{"term":"Samsara","definition":"Dünyaya tekrar tekrar gelme sürecini ve bu kesintisiz varoluş döngüsünü ifade eden kavramdır.","highlightKeyword":"varoluş döngüsü","color":"sky"},{"term":"Karma","definition":"Kişinin bu dünyada yaptığı düşünce, söz veya eylemlerin onun gelecekteki yaşam durumunu belirlemesidir.","highlightKeyword":"gelecekteki yaşam","color":"rose"},{"term":"Kast Sistemi","definition":"Toplumun doğumla belirlenen ve sınıflar arası geçişe izin verilmeyen katı sınıfsal yapılara ayrılmasıdır.","highlightKeyword":"doğumla belirlenen","color":"violet"},{"term":"Brahminler","definition":"Kast sisteminin en üst basamağını oluşturan ve din adamlarından oluşan toplumsal sınıftır.","highlightKeyword":"din adamlarından","color":"orange"},{"term":"Paryalar","definition":"Kast sistemi dışına itilen ve kamusal alanlarda ciddi kısıtlamalara maruz kalan en alt gruptur.","highlightKeyword":"kast sistemi dışına itilen","color":"amber"},{"term":"Vedalar","definition":"Rahiplere ilham edilen ve Hinduizm'in en eski kutsal metinleri olarak kabul edilen eserlerdir.","highlightKeyword":"en eski kutsal metinleri","color":"emerald"},{"term":"Yoga","definition":"Çile ve meditasyon usullerini içeren, bedeni ve zihni kontrol ederek ebedî kurtuluşa ulaşma tekniğidir.","highlightKeyword":"ebedî kurtuluşa ulaşma","color":"sky"},{"term":"Mandir","definition":"Hinduizm'de tapınaklara verilen ad olup kurban sunma ve bayram kutlama gibi ritüellerin yapıldığı mekândır.","highlightKeyword":"tapınaklara verilen ad","color":"rose"},{"term":"Divali","definition":"Ekim ve kasım ayılarında kutlanan ve ışık bayramı olarak bilinen önemli Hindu festivallerinden biridir.","highlightKeyword":"ışık bayramı","color":"violet"}],"sections":[{"title":"1. Tarihsel Gelişimi ve Yaygın Olduğu Bölgeler","subtitle":"Hinduizm'in doğuş süreci ve coğrafi dağılımı.","themeColor":"sky","items":[{"label":"Ortaya Çıkışı","text":"Hinduizm, Orta Asya'dan Hindistan'a göç eden Aryanların dinî inançları ile yerli halkın inançlarının karışımından doğmuştur. Bu din, kendinden sonra ortaya çıkan Budizm dinine de kaynaklık etmiştir.","highlightWords":["Aryanların dinî inançları","Budizm dinine"]},{"label":"Geleneksel İsim","text":"Hindular kendi dinleri için Hinduizm adını kullanmaktan ziyade ezeli yasa anlamına gelen Sanatana Dharma ifadesini tercih ederler. Bu kavram günümüzde aynı zamanda sadece Dharma olarak da anılmaktadır.","highlightWords":["Sanatana Dharma","ezeli yasa"]},{"label":"Tarihsel Süreç","text":"Hinduizm diğer bazı dinler gibi tarihin belirli bir anında tek bir kurucuyla ortaya çıkmamıştır. Çok uzun bir tarihî süreç içerisinde farklı kültürlerin ve inançların birleşmesiyle meydana gelmiştir.","highlightWords":["tarihî süreç","farklı kültürlerin"]},{"label":"Yayılım Alanları","text":"Bu inanç sistemi günümüzde özellikle Hindistan başta olmak üzere Nepal, Malezya, Endonezya ve Pakistan gibi Asya ülkelerinde yaygındır. Ayrıca Afrika ve Amerika kıtalarının çeşitli bölgelerinde de mensupları bulunmaktadır.","highlightWords":["Hindistan başta olmak üzere","Asya ülkelerinde"]}]},{"title":"2. Tanrı Tasavvuru ve İnanç Esasları","subtitle":"Tanrı inancı, kast sistemi, samsara ve karma ilkeleri.","themeColor":"rose","items":[{"label":"Çok Tanrılı Yapı","text":"Çok tanrılı bir inanç olan Hinduizm'de yaklaşık 330 milyon tanrı veya tanrıça tasavvuru bulunmaktadır. Halk arasında özellikle Brahma, Vişnu ve Şiva üçlüsünden oluşan tanrı inancı oldukça yaygındır.","highlightWords":["Çok tanrılı","Brahma, Vişnu ve Şiva"]},{"label":"Tanrıların Görevleri","text":"Üçlü tanrı inancına göre Brahma yaratıcı niteliğe sahipken Vişnu koruyucu görevini üstlenmektedir. Şiva ise yok edici niteliği barındıran tanrı figürü olarak inanç sisteminde yer almaktadır.","highlightWords":["Brahma yaratıcı"]},{"label":"Kast Sistemi","text":"Toplum brahminler, kşatriyalar, vaisyalar ve sudralar olmak üzere katı bir şekilde dört ana sınıfa ayrılır. Bu sınıfların dışında kalanlar paryalar grubunu oluşturur ve doğumla kazanıldığı için sınıflar arası geçiş yasaktır.","highlightWords":["doğumla kazanıldığı"]},{"label":"Reenkarnasyon ve Karma","text":"Hindular tüm canlıların doğum ve ölüm döngüsüne bağlı olduğuna ve ruh göçü yaşandığına inanırlar. Kişinin bu dünyadaki eylemleri yani karması, onun sonraki yaşamındaki durumunu ve hangi kastta doğacağını belirler.","highlightWords":["ruh göçü","karması"]}]},{"title":"3. Ahlak Anlayışı, Kutsal Metinler ve Ritüeller","subtitle":"Ahlaki değerler, kutsal kitaplar ve ibadet biçimleri.","themeColor":"violet","items":[{"label":"Ahlakın Temeli","text":"Hinduizm ahlak anlayışının temelini karma inancı oluşturur çünkü her eylemin sonucu gelecek yaşamı etkiler. Bilgelik ve iyilik değerlerine bağlı kalan Hindular kast kurallarına uyarak ahlaki açıdan ideal insan olurlar.","highlightWords":["karma inancı","bilgelik ve iyilik"]},{"label":"Kutsal Metinler","text":"Kutsal kitaplar rahiplere ilham edilenler ve gelenek içinde şekillenenler olarak iki ana gruba ayrılır. İlham edilen metinler arasında yer alan Vedalar, inancın en eski kutsal metinleri kabul edilir.","highlightWords":["Vedalar","en eski kutsal metinleri"]},{"label":"Ritüel Uygulamaları","text":"Ritüeller evde yapılanlar ve mabette yapılanlar şeklinde ayrılır ve cemaat zorunluluğu bulunmaz. Evdeki ritüeller ilk üç kast mensuplarınca günde üç kez heykeller önünde adak sunularak gerçekleştirilir.","highlightWords":["günde üç kez"]},{"label":"Yoga ve Kurtuluş","text":"Yoga her türlü çile ve meditasyon usullerini içeren bedeni ve zihni kontrol etme tekniğidir. Yogada asıl amaç zihinsel bağlardan kurtulup ebedî kurtuluşa ulaşmaktır.","highlightWords":["meditasyon usullerini","ebedî kurtuluşa ulaşmaktır"]}]},{"title":"4. Kutsal Mekânlar, Bayramlar ve Semboller","subtitle":"Tapınaklar, ölü yakma gelenekleri ve temel semboller.","themeColor":"amber","items":[{"label":"Ölü Yakma Geleneği","text":"Ateşin arındırıcı özelliği olduğuna inanıldığı için Hinduizm'de ölüler yakılmaktadır. Bu uygulama ile bedenden ayrılan ruhun başka bir bedende varlığını sürdürmesine yardım edildiği düşünülür.","highlightWords":["ateşin arındırıcı özelliği"]},{"label":"Hac ve Tapınaklar","text":"Hindular hayatlarında en az bir defa Benares ve Allahabad gibi kutsal şehirleri hac amacıyla ziyaret etmeye çalışır. Tapınaklara mandir adı verilir ve buralarda kurban sunma ritüelleri yapılır.","highlightWords":["Benares ve Allahabad","mandir adı verilir"]},{"label":"Önemli Bayramlar","text":"Yüzlerce festivalin bulunduğu bu inançta en önemli iki bayram Divali ve Holi'dir. Ekim ve kasım aylarında kutlanan Divali ışık bayramı iken şubat ayında kutlanan Holi bahar bayramıdır.","highlightWords":["Divali ve Holi","ışık bayramı"]},{"label":"Başlıca Semboller","text":"Yaratılan her şeyin ibaret olduğuna inanılan Om hecesi yoga yaparken söylenir. İnek doğurganlık ve bereket sembolüyken svastika sembolünün ise mutluluk ve şans getirdiğine inanılır.","highlightWords":["Om hecesi","İnek doğurganlık"]}]}],"comparisonTable":{"title":"Kast Sistemi Sınıfları ve Görevleri","headers":["Kast Grubu","Toplumsal Statü","Temel Görev veya Özellik"],"rows":[["Brahminler","En üst basamak","Din adamlarından oluşur."],["Kşatriyalar","İkinci basamak","Savaşçılar ve politikacılardır."],["Vaisyalar","Üçüncü basamak","Çiftçiler ve tüccarlardan oluşur."],["Sudralar","Dördüncü basamak","İşçiler ve hizmetçilerdir."],["Paryalar","Kast dışı grup","Kamuya girişleri kısıtlanmıştır."]]},"criticalPoints":[{"title":"Kastlar Arası Geçişin Olmaması","description":"Kast sistemine mensubiyet doğumla kazanıldığı için sınıflar arası geçiş kesinlikle yasaktır."},{"title":"Samsara ve Karma İlişkisi","description":"Samsara yeniden doğum döngüsünü ifade ederken karma bu döngüdeki durumun eylemlerle belirlenmesini sağlar."},{"title":"Cemaat Ritüelleri Kısıtı","description":"Tapınaklardaki cemaatle yapılan ritüellere dördüncü kast, paryalar ve kadınlar katılamaz."},{"title":"Kutsal Metinlerin Sınıflandırılması","description":"Kutsal kitaplar rahiplere ilham edilenler ve gelenek içinde şekillenenler olarak iki gruba ayrılır."}],"notebookNotes":[{"groupTitle":"Hinduizm'in Temel Özellikleri","points":["Hinduizm Aryanların ve yerli halkın inançlarının karışımıyla doğmuştur.","Hindular kendi dinleri için Sanatana Dharma ifadesini kullanırlar.","Din belirli bir kurucuya sahip olmayıp uzun bir süreçte oluşmuştur."]},{"groupTitle":"İnanç ve Kast Yapısı","points":["Tanrı inancında Brahma yaratıcı, Vişnu koruyucu, Şiva yok edicidir.","Kast sistemi doğumla kazanılır ve sınıflar arası geçiş yoktur.","Reenkarnasyon ruhun yeniden doğum döngüsünü ifade eder."]},{"groupTitle":"İbadet ve Kültürel Unsurlar","points":["Vedalar inancın en eski kutsal metinleri arasında yer alır.","Tapınaklara mandir denir ve ölüler ateşle arınma amacıyla yakılır.","Divali ışık bayramı, Holi ise bahar bayramı olarak kutlanır."]}],"footerQuote":"Farklı inanç ve felsefelerin sentezi olan Hinduizm, insanın dünya üzerindeki eylemlerinin sonucunu yeniden doğum döngüsüyle açıklayan köklü bir gelenektir."}</script>
+</body>
+</html>

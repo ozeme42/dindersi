@@ -1,0 +1,331 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "topic",
+    "header": {
+      "grade": "7. Sınıf",
+      "courseTitle": "Din Kültürü ve Ahlak Bilgisi",
+      "unitTitle": "2.ÜNİTE – Hac, Umre ve Kurban",
+      "title": "3. Hac ve Kurban İbadetinin Kültürümüze Yansımaları",
+      "subtitle": "Hac ve kurban ibadetlerinin toplumsal dayanışma, gelenek ve günlük yaşam üzerindeki köklü izleri.",
+      "mottoOrQuote": {
+        "label": "Günün İlkesi",
+        "text": "Biz her ümmete, Allah’ın kendilerine rızık olarak verdiği kurbanlık hayvanlar üzerine O’nun adını ansınlar diye kurban kesmeyi meşru kıldık.",
+        "source": "Hac suresi, 34. ayet"
+      }
+    },
+    "concepts": [
+      {
+        "term": "Helallik Alma",
+        "definition": "Hac yolculuğuna çıkacak kişilerin yola koyulmadan önce akraba, komşu ve dostlarıyla helalleşerek maddi ve manevi olarak sürece hazırlanması geleneğidir.",
+        "highlightKeyword": "helalleşerek",
+        "color": "amber"
+      },
+      {
+        "term": "Hacı Kapısı",
+        "definition": "Ülkemizin bazı yörelerinde hacca giden kişinin ailesi tarafından ev kapısının dinî motiflerle süslenip boyanmasıyla yaşatılan bir gelenektir.",
+        "highlightKeyword": "dinî motiflerle süslenip",
+        "color": "emerald"
+      },
+      {
+        "term": "Zemzem ve Hurma",
+        "definition": "Kutsal topraklardan dönen hacıların kendilerini ziyarete gelen misafirlerine ikram ettikleri geleneksel ve manevi değeri yüksek ikramlıklardır.",
+        "highlightKeyword": "kutsal topraklardan dönen",
+        "color": "sky"
+      },
+      {
+        "term": "Arife Günü",
+        "definition": "Kurban Bayramı'ndan bir gün önce olan, ibadet ve bayram hazırlıklarının yoğun bir şekilde yapıldığı özel gündür.",
+        "highlightKeyword": "bayram hazırlıklarının",
+        "color": "rose"
+      },
+      {
+        "term": "Teşrik Tekbiri",
+        "definition": "Arife günü sabah namazından başlayıp bayramın dördüncü günü ikindi namazına kadar farz namazların ardından getirilen özel tekbirdir.",
+        "highlightKeyword": "farz namazların ardından",
+        "color": "violet"
+      },
+      {
+        "term": "Bayram Namazı",
+        "definition": "Bayramın ilk günü sabahı camilerde kılınan, erkekler için vacip olan, kadın ve çocukların da katılabildiği cemaat namazıdır.",
+        "highlightKeyword": "camilerde kılınan",
+        "color": "orange"
+      },
+      {
+        "term": "Arife Çiçeği",
+        "definition": "Bazı yörelerde yeni bayramlık kıyafetlerini sabırsızlanarak Arife Günü'nden giyen çocuklara verilen sevgi dolu isimdir.",
+        "highlightKeyword": "Arife Günü'nden giyen",
+        "color": "amber"
+      },
+      {
+        "term": "Akika Kurbanı",
+        "definition": "Yeni bir çocuk dünyaya geldiğinde Allah'a şükretmek amacıyla kesilen, hükmü sünnet olan kurban türüdür.",
+        "highlightKeyword": "yeni bir çocuk",
+        "color": "emerald"
+      },
+      {
+        "term": "Adak Kurbanı",
+        "definition": "Bir dileğin veya arzunun gerçekleşmesi şartına bağlı olarak kesilmesi dinen vacip hâle gelen kurbandır.",
+        "highlightKeyword": "vacip hâle gelen",
+        "color": "sky"
+      },
+      {
+        "term": "Şükür Kurbanı",
+        "definition": "Ulaşılan bir nimet veya sevindirici bir gelişme sebebiyle Allah'a teşekkür etmek amacıyla kesilen müstehap kurbandır.",
+        "highlightKeyword": "teşekkür etmek amacıyla",
+        "color": "rose"
+      },
+      {
+        "term": "Kontenjan ve Kura",
+        "definition": "Hac ibadetinde kutsal mekânlardaki kalabalığı düzenli yönetebilmek amacıyla ülkelere tanınan sayı sınırı ve bu sınıra göre katılımcıları belirleme yöntemidir.",
+        "highlightKeyword": "sayı sınırı",
+        "color": "violet"
+      },
+      {
+        "term": "Hacı Ziyareti",
+        "definition": "Hac ibadetini tamamlayıp yurda dönen kişilerin evlerinde ziyaret edilerek tebrik edilmesi ve dualarının alınması geleneğidir.",
+        "highlightKeyword": "tebrik edilmesi",
+        "color": "orange"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Hac İbadetinin Kültürümüze Yansımaları ve Hazırlık Süreci",
+        "subtitle": "Kutsal yolculuk öncesindeki toplumsal dayanışma, eğitim ve uğurlama gelenekleri.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "Kontenjan ve Kura Sistemi",
+            "text": "Dünyanın dört bir yanından gelen Müslümanların kutsal mekânlarda düzen içinde ibadet edebilmeleri için ülkelere kontenjan verilir. Ülkemizde hacca gitmek isteyenlerin sayısı fazla olduğundan adaylar kura ile belirlenir.",
+            "highlightWords": [
+              "düzen içinde",
+              "kura ile belirlenir"
+            ]
+          },
+          {
+            "label": "Maddi ve Manevi Hazırlık",
+            "text": "Kurada adı çıkan hacı adayları Diyanet İşleri Başkanlığı tarafından düzenlenen uygulamalı hac eğitimlerine katılır ve sağlık kontrollerini yaptırır. Hacı adayları yola çıkmadan önce eş, dost, akraba ve komşularından helallik alarak helalleşir.",
+            "highlightWords": [
+              "uygulamalı hac eğitimlerine",
+              "helallik alarak"
+            ]
+          },
+          {
+            "label": "Dualarla Uğurlama Merasimi",
+            "text": "Hacca gidecek kişilerin heyecanını paylaşmak kültürümüzde çok önemli bir yere sahiptir. Hacı adayları dualarla ve sevdiklerinin iyi dilekleriyle kutsal topraklara uğurlanır.",
+            "highlightWords": [
+              "dualarla",
+              "uğurlanır"
+            ]
+          },
+          {
+            "label": "Kültürel Bağların Güçlenmesi",
+            "text": "Hac yolculuğu öncesi yapılan vedalaşmalar ve buluşmalar, akrabalık ve komşuluk bağlarını pekiştirir. Bu gelenekler sayesinde kırgınlıklar sona erer ve toplumsal helalleşme sağlanır.",
+            "highlightWords": [
+              "akrabalık ve komşuluk",
+              "kırgınlıklar sona erer"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Hac Dönüşü Gelenekleri ve Toplumsal Paylaşım",
+        "subtitle": "Hac ibadeti sonrasında evlerde yaşanan sevinç ve ikram gelenekleri.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "Hacı Kapısı Geleneği",
+            "text": "Hac yolculuğuna çıkan kişinin ailesi tarafından ev kapısı dinî motiflerle süslenip boyanır. Hacılar dönüşte bu özel kapının önünde sevinçle karşılanır ve bu gelenek bazı yörelerimizde hâlen yaşatılmaktadır.",
+            "highlightWords": [
+              "dinî motiflerle",
+              "sevinçle karşılanır"
+            ]
+          },
+          {
+            "label": "Hacı Ziyaretleri ve Tebrik",
+            "text": "Kutsal topraklardan dönen kişiler akrabaları ve komşuları tarafından evlerinde ziyaret edilir. Bu ziyaretlerde kişinin hac ibadetini sağlıkla tamamlamış olması tebrik edilir.",
+            "highlightWords": [
+              "evlerinde ziyaret edilir",
+              "tebrik edilir"
+            ]
+          },
+          {
+            "label": "Zemzem ve Hurma İkramı",
+            "text": "Hacı ziyarete gelen misafirlerine Mekke ve Medine'den getirdikleri meşhur zemzem suyunu ve hurmayı ikram ederler. Bu ikram manevi bir paylaşım simgesidir.",
+            "highlightWords": [
+              "zemzem suyunu ve hurmayı",
+              "manevi bir paylaşım"
+            ]
+          },
+          {
+            "label": "Manevi Kazanımların Aktarılması",
+            "text": "Hacdan dönen Müslümanlar sadece maddi ikramlar değil; birlik bilinci, sabır, anlayış ve hoşgörü gibi manevi değerleri de toplumla paylaşırlar.",
+            "highlightWords": [
+              "birlik bilinci",
+              "sabır, anlayış"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Kurban Bayramı, Teşrik Tekbiri ve Bayram Gelenekleri",
+        "subtitle": "Bayram coşkusu, ibadetler, yardımlaşma ve çocuk sevinçleri.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Arife Günü ve Hazırlıklar",
+            "text": "Kurban Bayramı'ndan bir önceki güne Arife Günü denir. Bugün evlerde bayram temizliği ve özel bayram yemekleri, baklavalar hazırlanarak bayrama neşeyle girilir.",
+            "highlightWords": [
+              "Arife Günü",
+              "bayram yemekleri"
+            ]
+          },
+          {
+            "label": "Teşrik Tekbirleri",
+            "text": "Arife günü sabah namazından başlayarak bayramın dördüncü günü ikindi namazına kadar farz namazların ardından teşrik tekbiri getirilir. Bu ibadet yüce Allah'ın büyüklüğünü anmak ve şükretmek için yapılır.",
+            "highlightWords": [
+              "farz namazların ardından",
+              "teşrik tekbiri"
+            ]
+          },
+          {
+            "label": "Bayram Namazı ve Bayramlaşma",
+            "text": "Bayramın ilk günü camilerde bayram namazı kılınır. Namaz sonrasında cami avlusunda ve evlerde büyüklerin elleri öpülerek bayramlaşma geleneği gerçekleştirilir.",
+            "highlightWords": [
+              "bayram namazı",
+              "elleri öpülerek"
+            ]
+          },
+          {
+            "label": "Çocukları Sevindirme ve Arife Çiçeği",
+            "text": "Bayramlarda çocuklara şeker, harçlık ve hediyeler verilir. Bayramlıklarını Arife Günü'nden giyen çocuklara kültürümüzde şefkatle Arife Çiçeği denmektedir.",
+            "highlightWords": [
+              "şeker, harçlık",
+              "Arife Çiçeği"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Kurban Çeşitleri ve Toplumsal Dayanışma",
+        "subtitle": "Akika, adak, şükür kurbanları ve et paylaşımının cömertliğe katkısı.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "Farklı Kurban Türleri",
+            "text": "Kurban denince akla ilk olarak Kurban Bayramı gelse de kültürümüzde akika, adak ve şükür kurbanları da yaygın biçimde kesilmektedir.",
+            "highlightWords": [
+              "akika, adak ve şükür",
+              "yaygın biçimde"
+            ]
+          },
+          {
+            "label": "Özel Günlerde Kurban Geleneği",
+            "text": "Kültürümüzde asker uğurlamaları, düğün, sünnet merasimleri ve hayırlı açılışlarda Allah'a sığınmak ve hayır dilemek amacıyla kurban kesme geleneği bulunmaktadır.",
+            "highlightWords": [
+              "asker uğurlamaları",
+              "kurban kesme geleneği"
+            ]
+          },
+          {
+            "label": "Et Dağıtımı ve Paylaşım",
+            "text": "Kurban etlerinin en güzel kısımları özenle paketlenerek ihtiyaç sahiplerine, komşulara ve akrabalara dağıtılır. Bu davranış toplumda cömertliği ve kardeşliği pekiştirir.",
+            "highlightWords": [
+              "cömertliği ve kardeşliği"
+            ]
+          },
+          {
+            "label": "Görüntülü Arama ve Sıla-i Rahim",
+            "text": "Uzaktaki aile büyükleri ve akrabalar telefonla veya görüntülü aramalarla aranarak bayramları kutlanır. Böylece mesafeler aşılır ve sıla-i rahim ibadeti yaşatılır.",
+            "highlightWords": [
+              "görüntülü aramalarla",
+              "sıla-i rahim"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Kültürümüzde Kesilen Bazı Kurban Çeşitlerinin Karşılaştırılması",
+      "headers": [
+        "Karşılaştırma Ölçütü",
+        "Akika Kurbanı",
+        "Adak Kurbanı",
+        "Şükür Kurbanı"
+      ],
+      "rows": [
+        [
+          "Niçin Kesilir?",
+          "Yeni bir çocuk dünyaya geldiğinde Allah'a şükretmek amacıyla kesilir.",
+          "Arzulanan bir dileğin veya şartın gerçekleşmesi sebebiyle kesilir.",
+          "Elde edilen sevindirici bir nimet için Allah'a teşekkür amacıyla kesilir."
+        ],
+        [
+          "Dindeki Hükmü Nedir?",
+          "Peygamberimizin sünneti olarak kabul edilen bir kurbandır.",
+          "Kişi kendi isteğiyle söz verdiği için kesilmesi vaciptir.",
+          "Dinî bakımdan kesilmesi güzel görülen müstehap bir ibadettir."
+        ],
+        [
+          "Etinden Kimler Yiyebilir?",
+          "Kurbanı kesen kişi, ailesi ve ihtiyaç sahibi herkes yiyebilir.",
+          "Adak sahibi, eşi, çocukları, anne ve babası bu etten yiyemez.",
+          "Kurbanı kesen kişinin kendisi, ailesi ve tüm misafirleri yiyebilir."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "Adak Kurbanı Etinin Yeme Sınırı",
+        "description": "Adak kurbanının etinden kurbanı adayan kişinin kendisi, eşi, çocukları, torunları, anne, baba, dede ve ninesi yiyemez; etin tamamı fakirlere dağıtılmalıdır."
+      },
+      {
+        "title": "Teşrik Tekbirinin Zaman Aralığı",
+        "description": "Teşrik tekbirleri Arife Günü sabah namazından başlar ve Kurban Bayramı'nın dördüncü günü ikindi namazı dâhil olmak üzere toplam 23 farz namazın ardından getirilir."
+      },
+      {
+        "title": "Bayram Namazının Hükmü ve Katılımı",
+        "description": "Bayram namazı akıl sağlığı yerinde ve ergenlik çağına ermiş erkekler için vaciptir; ancak kadınlar ve çocuklar da bayram namazına katılabilirler."
+      },
+      {
+        "title": "Hac Kontenjanı ve Kura Nedeni",
+        "description": "Hac kontenjanı ve kura uygulaması keyfi bir uygulama değil, Mekke'deki kutsal mekânlarda insan güvenliğini ve ibadet düzenini sağlamak için zorunlu bir düzenlemedir."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Hac İbadeti ve Kültürel Geleneklerimiz",
+        "points": [
+          "Hacca gitmeden önce komşu ve akrabalar ziyaret edilerek helallik alınır.",
+          "Hacı adayları kutsal topraklara dualar ve iyi dileklerle uğurlanır.",
+          "Hac dönüşünde misafirlere zemzem suyu ve hurma ikram etmek köklü bir gelenektir.",
+          "Bazı yörelerimizde hacının evi dinî motiflerle süslenerek 'Hacı Kapısı' geleneği yaşatılır."
+        ]
+      },
+      {
+        "groupTitle": "Kurban Bayramı ve Teşrik Tekbiri",
+        "points": [
+          "Arife günü sabah namazından bayramın 4. günü ikindi namazına kadar teşrik tekbiri getirilir.",
+          "Teşrik tekbiri: 'Allahu ekber Allahu ekber, Lâ ilâhe illallahu vallahu ekber. Allahu ekber ve lillahi’l-hamd' şeklindedir.",
+          "Bayram namazı erkeklere vacip olup bayramın ilk günü camide cemaatle kılınır.",
+          "Arife Günü heyecanla bayramlıklarını giyen çocuklara 'Arife Çiçeği' adı verilir."
+        ]
+      },
+      {
+        "groupTitle": "Kurban Çeşitleri ve Paylaşım Esasları",
+        "points": [
+          "Akika kurbanı yeni doğan çocuk için şükür amacıyla kesilen sünnet bir kurbandır.",
+          "Adak kurbanı bir dileğin gerçekleşmesi şartıyla kesilmesi vacip olan kurbandır ve adak sahibi etinden yiyemez.",
+          "Şükür kurbanı ulaşılan güzel bir nimet için Allah'a teşekkür etmek üzere kesilen müstehap kurbandır.",
+          "Kurban etlerinin ihtiyaç sahiplerine dağıtılması toplumda cömertlik ve dayanışmayı artırır."
+        ]
+      }
+    ],
+    "footerQuote": "Hac ve kurban ibadetleri, toplumsal bağlarımızı güçlendiren, cömertliği ve kardeşliği nesilden nesile aktaran manevi miraslarımızdır."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>3. Hac ve Kurban İbadetinin Kültürümüze Yansımaları — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 7. Sınıf<br/>Din Kültürü ve Ahlak Bilgisi</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">3. Hac ve Kurban İbadetinin Kültürümüze Yansımaları</div>\n        <div class=\"subtitle-banner\">✨ Hac ve kurban ibadetlerinin toplumsal dayanışma, gelenek ve günlük yaşam üzerindeki köklü izleri.</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Günün İlkesi:</strong> “Biz her ümmete, Allah’ın kendilerine rızık olarak verdiği kurbanlık hayvanlar üzerine O’nun adını ansınlar diye kurban kesmeyi meşru kıldık.” <em>(Hac suresi, 34. ayet)</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">12 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Helallik Alma</span>\n                <div>Hac yolculuğuna çıkacak kişilerin yola koyulmadan önce akraba, komşu ve dostlarıyla <mark>helalleşerek</mark> maddi ve manevi olarak sürece hazırlanması geleneğidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Hacı Kapısı</span>\n                <div>Ülkemizin bazı yörelerinde hacca giden kişinin ailesi tarafından ev kapısının <mark>dinî motiflerle süslenip</mark> boyanmasıyla yaşatılan bir gelenektir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Zemzem ve Hurma</span>\n                <div><mark>Kutsal topraklardan dönen</mark> hacıların kendilerini ziyarete gelen misafirlerine ikram ettikleri geleneksel ve manevi değeri yüksek ikramlıklardır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Arife Günü</span>\n                <div>Kurban Bayramı&#39;ndan bir gün önce olan, ibadet ve <mark>bayram hazırlıklarının</mark> yoğun bir şekilde yapıldığı özel gündür.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Teşrik Tekbiri</span>\n                <div>Arife günü sabah namazından başlayıp bayramın dördüncü günü ikindi namazına kadar <mark>farz namazların ardından</mark> getirilen özel tekbirdir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Bayram Namazı</span>\n                <div>Bayramın ilk günü sabahı <mark>camilerde kılınan</mark>, erkekler için vacip olan, kadın ve çocukların da katılabildiği cemaat namazıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Arife Çiçeği</span>\n                <div>Bazı yörelerde yeni bayramlık kıyafetlerini sabırsızlanarak <mark>Arife Günü&#39;nden giyen</mark> çocuklara verilen sevgi dolu isimdir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Akika Kurbanı</span>\n                <div><mark>Yeni bir çocuk</mark> dünyaya geldiğinde Allah&#39;a şükretmek amacıyla kesilen, hükmü sünnet olan kurban türüdür.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Adak Kurbanı</span>\n                <div>Bir dileğin veya arzunun gerçekleşmesi şartına bağlı olarak kesilmesi dinen <mark>vacip hâle gelen</mark> kurbandır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Şükür Kurbanı</span>\n                <div>Ulaşılan bir nimet veya sevindirici bir gelişme sebebiyle Allah&#39;a <mark>teşekkür etmek amacıyla</mark> kesilen müstehap kurbandır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Kontenjan ve Kura</span>\n                <div>Hac ibadetinde kutsal mekânlardaki kalabalığı düzenli yönetebilmek amacıyla ülkelere tanınan <mark>sayı sınırı</mark> ve bu sınıra göre katılımcıları belirleme yöntemidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Hacı Ziyareti</span>\n                <div>Hac ibadetini tamamlayıp yurda dönen kişilerin evlerinde ziyaret edilerek <mark>tebrik edilmesi</mark> ve dualarının alınması geleneğidir.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. Hac İbadetinin Kültürümüze Yansımaları ve Hazırlık Süreci</div>\n        <p class=\"sec-sub\">Kutsal yolculuk öncesindeki toplumsal dayanışma, eğitim ve uğurlama gelenekleri.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>Kontenjan ve Kura Sistemi:</strong> Dünyanın dört bir yanından gelen Müslümanların kutsal mekânlarda <mark>düzen içinde</mark> ibadet edebilmeleri için ülkelere kontenjan verilir. Ülkemizde hacca gitmek isteyenlerin sayısı fazla olduğundan adaylar <mark>kura ile belirlenir</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>Maddi ve Manevi Hazırlık:</strong> Kurada adı çıkan hacı adayları Diyanet İşleri Başkanlığı tarafından düzenlenen <mark>uygulamalı hac eğitimlerine</mark> katılır ve sağlık kontrollerini yaptırır. Hacı adayları yola çıkmadan önce eş, dost, akraba ve komşularından <mark>helallik alarak</mark> helalleşir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Dualarla Uğurlama Merasimi:</strong> Hacca gidecek kişilerin heyecanını paylaşmak kültürümüzde çok önemli bir yere sahiptir. Hacı adayları <mark>dualarla</mark> ve sevdiklerinin iyi dilekleriyle kutsal topraklara <mark>uğurlanır</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Kültürel Bağların Güçlenmesi:</strong> Hac yolculuğu öncesi yapılan vedalaşmalar ve buluşmalar, <mark>akrabalık ve komşuluk</mark> bağlarını pekiştirir. Bu gelenekler sayesinde <mark>kırgınlıklar sona erer</mark> ve toplumsal helalleşme sağlanır.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. Hac Dönüşü Gelenekleri ve Toplumsal Paylaşım</div>\n        <p class=\"sec-sub\">Hac ibadeti sonrasında evlerde yaşanan sevinç ve ikram gelenekleri.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>Hacı Kapısı Geleneği:</strong> Hac yolculuğuna çıkan kişinin ailesi tarafından ev kapısı <mark>dinî motiflerle</mark> süslenip boyanır. Hacılar dönüşte bu özel kapının önünde <mark>sevinçle karşılanır</mark> ve bu gelenek bazı yörelerimizde hâlen yaşatılmaktadır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>Hacı Ziyaretleri ve Tebrik:</strong> Kutsal topraklardan dönen kişiler akrabaları ve komşuları tarafından <mark>evlerinde ziyaret edilir</mark>. Bu ziyaretlerde kişinin hac ibadetini sağlıkla tamamlamış olması <mark>tebrik edilir</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>Zemzem ve Hurma İkramı:</strong> Hacı ziyarete gelen misafirlerine Mekke ve Medine&#39;den getirdikleri meşhur <mark>zemzem suyunu ve hurmayı</mark> ikram ederler. Bu ikram <mark>manevi bir paylaşım</mark> simgesidir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>Manevi Kazanımların Aktarılması:</strong> Hacdan dönen Müslümanlar sadece maddi ikramlar değil; <mark>birlik bilinci</mark>, <mark>sabır, anlayış</mark> ve hoşgörü gibi manevi değerleri de toplumla paylaşırlar.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. Kurban Bayramı, Teşrik Tekbiri ve Bayram Gelenekleri</div>\n        <p class=\"sec-sub\">Bayram coşkusu, ibadetler, yardımlaşma ve çocuk sevinçleri.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>Arife Günü ve Hazırlıklar:</strong> Kurban Bayramı&#39;ndan bir önceki güne <mark>Arife Günü</mark> denir. Bugün evlerde bayram temizliği ve özel <mark>bayram yemekleri</mark>, baklavalar hazırlanarak bayrama neşeyle girilir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Teşrik Tekbirleri:</strong> Arife günü sabah namazından başlayarak bayramın dördüncü günü ikindi namazına kadar <mark>farz namazların ardından</mark> <mark>teşrik tekbiri</mark> getirilir. Bu ibadet yüce Allah&#39;ın büyüklüğünü anmak ve şükretmek için yapılır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>Bayram Namazı ve Bayramlaşma:</strong> Bayramın ilk günü camilerde <mark>bayram namazı</mark> kılınır. Namaz sonrasında cami avlusunda ve evlerde büyüklerin <mark>elleri öpülerek</mark> bayramlaşma geleneği gerçekleştirilir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>Çocukları Sevindirme ve Arife Çiçeği:</strong> Bayramlarda çocuklara <mark>şeker, harçlık</mark> ve hediyeler verilir. Bayramlıklarını Arife Günü&#39;nden giyen çocuklara kültürümüzde şefkatle <mark>Arife Çiçeği</mark> denmektedir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. Kurban Çeşitleri ve Toplumsal Dayanışma</div>\n        <p class=\"sec-sub\">Akika, adak, şükür kurbanları ve et paylaşımının cömertliğe katkısı.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>Farklı Kurban Türleri:</strong> Kurban denince akla ilk olarak Kurban Bayramı gelse de kültürümüzde <mark>akika, adak ve şükür</mark> kurbanları da <mark>yaygın biçimde</mark> kesilmektedir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Özel Günlerde Kurban Geleneği:</strong> Kültürümüzde <mark>asker uğurlamaları</mark>, düğün, sünnet merasimleri ve hayırlı açılışlarda Allah&#39;a sığınmak ve hayır dilemek amacıyla <mark>kurban kesme geleneği</mark> bulunmaktadır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Et Dağıtımı ve Paylaşım:</strong> Kurban etlerinin en güzel kısımları özenle paketlenerek ihtiyaç sahiplerine, komşulara ve akrabalara dağıtılır. Bu davranış toplumda <mark>cömertliği ve kardeşliği</mark> pekiştirir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>Görüntülü Arama ve Sıla-i Rahim:</strong> Uzaktaki aile büyükleri ve akrabalar telefonla veya <mark>görüntülü aramalarla</mark> aranarak bayramları kutlanır. Böylece mesafeler aşılır ve <mark>sıla-i rahim</mark> ibadeti yaşatılır.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 Kültürümüzde Kesilen Bazı Kurban Çeşitlerinin Karşılaştırılması</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>Karşılaştırma Ölçütü</th><th>Akika Kurbanı</th><th>Adak Kurbanı</th><th>Şükür Kurbanı</th></tr></thead>\n              <tbody><tr><td>Niçin Kesilir?</td><td>Yeni bir çocuk dünyaya geldiğinde Allah&#39;a şükretmek amacıyla kesilir.</td><td>Arzulanan bir dileğin veya şartın gerçekleşmesi sebebiyle kesilir.</td><td>Elde edilen sevindirici bir nimet için Allah&#39;a teşekkür amacıyla kesilir.</td></tr><tr><td>Dindeki Hükmü Nedir?</td><td>Peygamberimizin sünneti olarak kabul edilen bir kurbandır.</td><td>Kişi kendi isteğiyle söz verdiği için kesilmesi vaciptir.</td><td>Dinî bakımdan kesilmesi güzel görülen müstehap bir ibadettir.</td></tr><tr><td>Etinden Kimler Yiyebilir?</td><td>Kurbanı kesen kişi, ailesi ve ihtiyaç sahibi herkes yiyebilir.</td><td>Adak sahibi, eşi, çocukları, anne ve babası bu etten yiyemez.</td><td>Kurbanı kesen kişinin kendisi, ailesi ve tüm misafirleri yiyebilir.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>Adak Kurbanı Etinin Yeme Sınırı:</strong> Adak kurbanının etinden kurbanı adayan kişinin kendisi, eşi, çocukları, torunları, anne, baba, dede ve ninesi yiyemez; etin tamamı fakirlere dağıtılmalıdır.</div><div class=\"trap-card\"><strong>Teşrik Tekbirinin Zaman Aralığı:</strong> Teşrik tekbirleri Arife Günü sabah namazından başlar ve Kurban Bayramı&#39;nın dördüncü günü ikindi namazı dâhil olmak üzere toplam 23 farz namazın ardından getirilir.</div><div class=\"trap-card\"><strong>Bayram Namazının Hükmü ve Katılımı:</strong> Bayram namazı akıl sağlığı yerinde ve ergenlik çağına ermiş erkekler için vaciptir; ancak kadınlar ve çocuklar da bayram namazına katılabilirler.</div><div class=\"trap-card\"><strong>Hac Kontenjanı ve Kura Nedeni:</strong> Hac kontenjanı ve kura uygulaması keyfi bir uygulama değil, Mekke&#39;deki kutsal mekânlarda insan güvenliğini ve ibadet düzenini sağlamak için zorunlu bir düzenlemedir.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“Hac ve kurban ibadetleri, toplumsal bağlarımızı güçlendiren, cömertliği ve kardeşliği nesilden nesile aktaran manevi miraslarımızdır.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"topic\",\"header\":{\"grade\":\"7. Sınıf\",\"courseTitle\":\"Din Kültürü ve Ahlak Bilgisi\",\"unitTitle\":\"2.ÜNİTE – Hac, Umre ve Kurban\",\"title\":\"3. Hac ve Kurban İbadetinin Kültürümüze Yansımaları\",\"subtitle\":\"Hac ve kurban ibadetlerinin toplumsal dayanışma, gelenek ve günlük yaşam üzerindeki köklü izleri.\",\"mottoOrQuote\":{\"label\":\"Günün İlkesi\",\"text\":\"Biz her ümmete, Allah’ın kendilerine rızık olarak verdiği kurbanlık hayvanlar üzerine O’nun adını ansınlar diye kurban kesmeyi meşru kıldık.\",\"source\":\"Hac suresi, 34. ayet\"}},\"concepts\":[{\"term\":\"Helallik Alma\",\"definition\":\"Hac yolculuğuna çıkacak kişilerin yola koyulmadan önce akraba, komşu ve dostlarıyla helalleşerek maddi ve manevi olarak sürece hazırlanması geleneğidir.\",\"highlightKeyword\":\"helalleşerek\",\"color\":\"amber\"},{\"term\":\"Hacı Kapısı\",\"definition\":\"Ülkemizin bazı yörelerinde hacca giden kişinin ailesi tarafından ev kapısının dinî motiflerle süslenip boyanmasıyla yaşatılan bir gelenektir.\",\"highlightKeyword\":\"dinî motiflerle süslenip\",\"color\":\"emerald\"},{\"term\":\"Zemzem ve Hurma\",\"definition\":\"Kutsal topraklardan dönen hacıların kendilerini ziyarete gelen misafirlerine ikram ettikleri geleneksel ve manevi değeri yüksek ikramlıklardır.\",\"highlightKeyword\":\"kutsal topraklardan dönen\",\"color\":\"sky\"},{\"term\":\"Arife Günü\",\"definition\":\"Kurban Bayramı'ndan bir gün önce olan, ibadet ve bayram hazırlıklarının yoğun bir şekilde yapıldığı özel gündür.\",\"highlightKeyword\":\"bayram hazırlıklarının\",\"color\":\"rose\"},{\"term\":\"Teşrik Tekbiri\",\"definition\":\"Arife günü sabah namazından başlayıp bayramın dördüncü günü ikindi namazına kadar farz namazların ardından getirilen özel tekbirdir.\",\"highlightKeyword\":\"farz namazların ardından\",\"color\":\"violet\"},{\"term\":\"Bayram Namazı\",\"definition\":\"Bayramın ilk günü sabahı camilerde kılınan, erkekler için vacip olan, kadın ve çocukların da katılabildiği cemaat namazıdır.\",\"highlightKeyword\":\"camilerde kılınan\",\"color\":\"orange\"},{\"term\":\"Arife Çiçeği\",\"definition\":\"Bazı yörelerde yeni bayramlık kıyafetlerini sabırsızlanarak Arife Günü'nden giyen çocuklara verilen sevgi dolu isimdir.\",\"highlightKeyword\":\"Arife Günü'nden giyen\",\"color\":\"amber\"},{\"term\":\"Akika Kurbanı\",\"definition\":\"Yeni bir çocuk dünyaya geldiğinde Allah'a şükretmek amacıyla kesilen, hükmü sünnet olan kurban türüdür.\",\"highlightKeyword\":\"yeni bir çocuk\",\"color\":\"emerald\"},{\"term\":\"Adak Kurbanı\",\"definition\":\"Bir dileğin veya arzunun gerçekleşmesi şartına bağlı olarak kesilmesi dinen vacip hâle gelen kurbandır.\",\"highlightKeyword\":\"vacip hâle gelen\",\"color\":\"sky\"},{\"term\":\"Şükür Kurbanı\",\"definition\":\"Ulaşılan bir nimet veya sevindirici bir gelişme sebebiyle Allah'a teşekkür etmek amacıyla kesilen müstehap kurbandır.\",\"highlightKeyword\":\"teşekkür etmek amacıyla\",\"color\":\"rose\"},{\"term\":\"Kontenjan ve Kura\",\"definition\":\"Hac ibadetinde kutsal mekânlardaki kalabalığı düzenli yönetebilmek amacıyla ülkelere tanınan sayı sınırı ve bu sınıra göre katılımcıları belirleme yöntemidir.\",\"highlightKeyword\":\"sayı sınırı\",\"color\":\"violet\"},{\"term\":\"Hacı Ziyareti\",\"definition\":\"Hac ibadetini tamamlayıp yurda dönen kişilerin evlerinde ziyaret edilerek tebrik edilmesi ve dualarının alınması geleneğidir.\",\"highlightKeyword\":\"tebrik edilmesi\",\"color\":\"orange\"}],\"sections\":[{\"title\":\"1. Hac İbadetinin Kültürümüze Yansımaları ve Hazırlık Süreci\",\"subtitle\":\"Kutsal yolculuk öncesindeki toplumsal dayanışma, eğitim ve uğurlama gelenekleri.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"Kontenjan ve Kura Sistemi\",\"text\":\"Dünyanın dört bir yanından gelen Müslümanların kutsal mekânlarda düzen içinde ibadet edebilmeleri için ülkelere kontenjan verilir. Ülkemizde hacca gitmek isteyenlerin sayısı fazla olduğundan adaylar kura ile belirlenir.\",\"highlightWords\":[\"düzen içinde\",\"kura ile belirlenir\"]},{\"label\":\"Maddi ve Manevi Hazırlık\",\"text\":\"Kurada adı çıkan hacı adayları Diyanet İşleri Başkanlığı tarafından düzenlenen uygulamalı hac eğitimlerine katılır ve sağlık kontrollerini yaptırır. Hacı adayları yola çıkmadan önce eş, dost, akraba ve komşularından helallik alarak helalleşir.\",\"highlightWords\":[\"uygulamalı hac eğitimlerine\",\"helallik alarak\"]},{\"label\":\"Dualarla Uğurlama Merasimi\",\"text\":\"Hacca gidecek kişilerin heyecanını paylaşmak kültürümüzde çok önemli bir yere sahiptir. Hacı adayları dualarla ve sevdiklerinin iyi dilekleriyle kutsal topraklara uğurlanır.\",\"highlightWords\":[\"dualarla\",\"uğurlanır\"]},{\"label\":\"Kültürel Bağların Güçlenmesi\",\"text\":\"Hac yolculuğu öncesi yapılan vedalaşmalar ve buluşmalar, akrabalık ve komşuluk bağlarını pekiştirir. Bu gelenekler sayesinde kırgınlıklar sona erer ve toplumsal helalleşme sağlanır.\",\"highlightWords\":[\"akrabalık ve komşuluk\",\"kırgınlıklar sona erer\"]}]},{\"title\":\"2. Hac Dönüşü Gelenekleri ve Toplumsal Paylaşım\",\"subtitle\":\"Hac ibadeti sonrasında evlerde yaşanan sevinç ve ikram gelenekleri.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"Hacı Kapısı Geleneği\",\"text\":\"Hac yolculuğuna çıkan kişinin ailesi tarafından ev kapısı dinî motiflerle süslenip boyanır. Hacılar dönüşte bu özel kapının önünde sevinçle karşılanır ve bu gelenek bazı yörelerimizde hâlen yaşatılmaktadır.\",\"highlightWords\":[\"dinî motiflerle\",\"sevinçle karşılanır\"]},{\"label\":\"Hacı Ziyaretleri ve Tebrik\",\"text\":\"Kutsal topraklardan dönen kişiler akrabaları ve komşuları tarafından evlerinde ziyaret edilir. Bu ziyaretlerde kişinin hac ibadetini sağlıkla tamamlamış olması tebrik edilir.\",\"highlightWords\":[\"evlerinde ziyaret edilir\",\"tebrik edilir\"]},{\"label\":\"Zemzem ve Hurma İkramı\",\"text\":\"Hacı ziyarete gelen misafirlerine Mekke ve Medine'den getirdikleri meşhur zemzem suyunu ve hurmayı ikram ederler. Bu ikram manevi bir paylaşım simgesidir.\",\"highlightWords\":[\"zemzem suyunu ve hurmayı\",\"manevi bir paylaşım\"]},{\"label\":\"Manevi Kazanımların Aktarılması\",\"text\":\"Hacdan dönen Müslümanlar sadece maddi ikramlar değil; birlik bilinci, sabır, anlayış ve hoşgörü gibi manevi değerleri de toplumla paylaşırlar.\",\"highlightWords\":[\"birlik bilinci\",\"sabır, anlayış\"]}]},{\"title\":\"3. Kurban Bayramı, Teşrik Tekbiri ve Bayram Gelenekleri\",\"subtitle\":\"Bayram coşkusu, ibadetler, yardımlaşma ve çocuk sevinçleri.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Arife Günü ve Hazırlıklar\",\"text\":\"Kurban Bayramı'ndan bir önceki güne Arife Günü denir. Bugün evlerde bayram temizliği ve özel bayram yemekleri, baklavalar hazırlanarak bayrama neşeyle girilir.\",\"highlightWords\":[\"Arife Günü\",\"bayram yemekleri\"]},{\"label\":\"Teşrik Tekbirleri\",\"text\":\"Arife günü sabah namazından başlayarak bayramın dördüncü günü ikindi namazına kadar farz namazların ardından teşrik tekbiri getirilir. Bu ibadet yüce Allah'ın büyüklüğünü anmak ve şükretmek için yapılır.\",\"highlightWords\":[\"farz namazların ardından\",\"teşrik tekbiri\"]},{\"label\":\"Bayram Namazı ve Bayramlaşma\",\"text\":\"Bayramın ilk günü camilerde bayram namazı kılınır. Namaz sonrasında cami avlusunda ve evlerde büyüklerin elleri öpülerek bayramlaşma geleneği gerçekleştirilir.\",\"highlightWords\":[\"bayram namazı\",\"elleri öpülerek\"]},{\"label\":\"Çocukları Sevindirme ve Arife Çiçeği\",\"text\":\"Bayramlarda çocuklara şeker, harçlık ve hediyeler verilir. Bayramlıklarını Arife Günü'nden giyen çocuklara kültürümüzde şefkatle Arife Çiçeği denmektedir.\",\"highlightWords\":[\"şeker, harçlık\",\"Arife Çiçeği\"]}]},{\"title\":\"4. Kurban Çeşitleri ve Toplumsal Dayanışma\",\"subtitle\":\"Akika, adak, şükür kurbanları ve et paylaşımının cömertliğe katkısı.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"Farklı Kurban Türleri\",\"text\":\"Kurban denince akla ilk olarak Kurban Bayramı gelse de kültürümüzde akika, adak ve şükür kurbanları da yaygın biçimde kesilmektedir.\",\"highlightWords\":[\"akika, adak ve şükür\",\"yaygın biçimde\"]},{\"label\":\"Özel Günlerde Kurban Geleneği\",\"text\":\"Kültürümüzde asker uğurlamaları, düğün, sünnet merasimleri ve hayırlı açılışlarda Allah'a sığınmak ve hayır dilemek amacıyla kurban kesme geleneği bulunmaktadır.\",\"highlightWords\":[\"asker uğurlamaları\",\"kurban kesme geleneği\"]},{\"label\":\"Et Dağıtımı ve Paylaşım\",\"text\":\"Kurban etlerinin en güzel kısımları özenle paketlenerek ihtiyaç sahiplerine, komşulara ve akrabalara dağıtılır. Bu davranış toplumda cömertliği ve kardeşliği pekiştirir.\",\"highlightWords\":[\"cömertliği ve kardeşliği\"]},{\"label\":\"Görüntülü Arama ve Sıla-i Rahim\",\"text\":\"Uzaktaki aile büyükleri ve akrabalar telefonla veya görüntülü aramalarla aranarak bayramları kutlanır. Böylece mesafeler aşılır ve sıla-i rahim ibadeti yaşatılır.\",\"highlightWords\":[\"görüntülü aramalarla\",\"sıla-i rahim\"]}]}],\"comparisonTable\":{\"title\":\"Kültürümüzde Kesilen Bazı Kurban Çeşitlerinin Karşılaştırılması\",\"headers\":[\"Karşılaştırma Ölçütü\",\"Akika Kurbanı\",\"Adak Kurbanı\",\"Şükür Kurbanı\"],\"rows\":[[\"Niçin Kesilir?\",\"Yeni bir çocuk dünyaya geldiğinde Allah'a şükretmek amacıyla kesilir.\",\"Arzulanan bir dileğin veya şartın gerçekleşmesi sebebiyle kesilir.\",\"Elde edilen sevindirici bir nimet için Allah'a teşekkür amacıyla kesilir.\"],[\"Dindeki Hükmü Nedir?\",\"Peygamberimizin sünneti olarak kabul edilen bir kurbandır.\",\"Kişi kendi isteğiyle söz verdiği için kesilmesi vaciptir.\",\"Dinî bakımdan kesilmesi güzel görülen müstehap bir ibadettir.\"],[\"Etinden Kimler Yiyebilir?\",\"Kurbanı kesen kişi, ailesi ve ihtiyaç sahibi herkes yiyebilir.\",\"Adak sahibi, eşi, çocukları, anne ve babası bu etten yiyemez.\",\"Kurbanı kesen kişinin kendisi, ailesi ve tüm misafirleri yiyebilir.\"]]},\"criticalPoints\":[{\"title\":\"Adak Kurbanı Etinin Yeme Sınırı\",\"description\":\"Adak kurbanının etinden kurbanı adayan kişinin kendisi, eşi, çocukları, torunları, anne, baba, dede ve ninesi yiyemez; etin tamamı fakirlere dağıtılmalıdır.\"},{\"title\":\"Teşrik Tekbirinin Zaman Aralığı\",\"description\":\"Teşrik tekbirleri Arife Günü sabah namazından başlar ve Kurban Bayramı'nın dördüncü günü ikindi namazı dâhil olmak üzere toplam 23 farz namazın ardından getirilir.\"},{\"title\":\"Bayram Namazının Hükmü ve Katılımı\",\"description\":\"Bayram namazı akıl sağlığı yerinde ve ergenlik çağına ermiş erkekler için vaciptir; ancak kadınlar ve çocuklar da bayram namazına katılabilirler.\"},{\"title\":\"Hac Kontenjanı ve Kura Nedeni\",\"description\":\"Hac kontenjanı ve kura uygulaması keyfi bir uygulama değil, Mekke'deki kutsal mekânlarda insan güvenliğini ve ibadet düzenini sağlamak için zorunlu bir düzenlemedir.\"}],\"notebookNotes\":[{\"groupTitle\":\"Hac İbadeti ve Kültürel Geleneklerimiz\",\"points\":[\"Hacca gitmeden önce komşu ve akrabalar ziyaret edilerek helallik alınır.\",\"Hacı adayları kutsal topraklara dualar ve iyi dileklerle uğurlanır.\",\"Hac dönüşünde misafirlere zemzem suyu ve hurma ikram etmek köklü bir gelenektir.\",\"Bazı yörelerimizde hacının evi dinî motiflerle süslenerek 'Hacı Kapısı' geleneği yaşatılır.\"]},{\"groupTitle\":\"Kurban Bayramı ve Teşrik Tekbiri\",\"points\":[\"Arife günü sabah namazından bayramın 4. günü ikindi namazına kadar teşrik tekbiri getirilir.\",\"Teşrik tekbiri: 'Allahu ekber Allahu ekber, Lâ ilâhe illallahu vallahu ekber. Allahu ekber ve lillahi’l-hamd' şeklindedir.\",\"Bayram namazı erkeklere vacip olup bayramın ilk günü camide cemaatle kılınır.\",\"Arife Günü heyecanla bayramlıklarını giyen çocuklara 'Arife Çiçeği' adı verilir.\"]},{\"groupTitle\":\"Kurban Çeşitleri ve Paylaşım Esasları\",\"points\":[\"Akika kurbanı yeni doğan çocuk için şükür amacıyla kesilen sünnet bir kurbandır.\",\"Adak kurbanı bir dileğin gerçekleşmesi şartıyla kesilmesi vacip olan kurbandır ve adak sahibi etinden yiyemez.\",\"Şükür kurbanı ulaşılan güzel bir nimet için Allah'a teşekkür etmek üzere kesilen müstehap kurbandır.\",\"Kurban etlerinin ihtiyaç sahiplerine dağıtılması toplumda cömertlik ve dayanışmayı artırır.\"]}],\"footerQuote\":\"Hac ve kurban ibadetleri, toplumsal bağlarımızı güçlendiren, cömertliği ve kardeşliği nesilden nesile aktaran manevi miraslarımızdır.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T15:07:47.572Z"
+}

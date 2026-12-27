@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2. Hristiyanlık — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Din Kültürü ve Ahlak Bilgisi</div>
+      <div class="title-area">
+        <div class="title-banner">2. Hristiyanlık</div>
+        <div class="subtitle-banner">✨ Tarihsel gelişimi, inanç esasları, kutsal metinleri ve temel ibadet ritüelleriyle Hristiyanlık dini.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Önemli Bilgi:</strong> “Hristiyanlık, Allah’ın Hz. İsa aracılığıyla insanlara göndermiş olduğu ilahi esaslara dayanan bir dinin adıdır.” <em>(Dinler Tarihi ve Kaynak Metin Bilgisi)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">16 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Nasrani</span>
+                <div><mark>Hristiyanlık dinine inanan</mark> kimselere verilen ilk dönem ve tarihi adlandırmalardan biridir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Havari</span>
+                <div><mark>Hz. İsa’nın üç yıllık peygamberliği</mark> süresince inananlar arasından seçtiği ve tebliğinde kendisine yardımcı olan on iki kişidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Misyonerlik</span>
+                <div><mark>İnsanları Hristiyanlaştırmak</mark> ve dini yaymak amacıyla yapılan her türlü faaliyet ve çalışmalardır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Teslis</span>
+                <div>Hristiyanlıkta Baba, Oğul ve Kutsal Ruh adı altında <mark>üç kişilikte tek bir Tanrı&#39;nın</mark> varlığını savunan üçleme inancıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Vaftiz</span>
+                <div>Yeni doğan çocukların ilk haftasında ya da sonradan Hristiyan olanların suya daldırılması veya su serpilmesiyle <mark>günahlardan arındırıldığı törendir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Kitab-ı Mukaddes</span>
+                <div>Hristiyanlığın <mark>Eski Ahit ve Yeni Ahit</mark> olmak üzere iki ana bölümden oluşan kutsal metinlerinin bütünüdür.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Eski Ahit</span>
+                <div>Kitab-ı Mukaddes&#39;in Yahudilerle ortak olan <mark>Mezmurlar ve Tevrat’ın yer aldığı</mark> ilk bölümüdür.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Yeni Ahit</span>
+                <div>Hz. İsa’nın hayatı, öğretileri ve havarilerin yazdığı metinlerin bulunduğu <mark>İncil&#39;i de kapsayan</mark> ikinci bölümdür.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">İncil</span>
+                <div>Hz. İsa&#39;ya verilen ilahi kitabın <mark>Kur’an-ı Kerim’deki adı</mark> olup vefatından sonra yazılan dört metin bu isimle kabul edilmiştir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Ruhbanlık</span>
+                <div><mark>Dünya işlerinden uzaklaşılarak</mark> manastır veya kiliselerde ahiret işleriyle meşgul olunan yaşayış ve anlayış tarzıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Kilise</span>
+                <div>Hristiyanların günlük, haftalık ve yıllık ritüellerini gerçekleştirdikleri <mark>ibadet mekânlarına verilen</mark> genel addır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Katedral</span>
+                <div>Hristiyanlıkta <mark>büyük kiliselere verilen</mark> mimari ve idari yapı adıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Şapel</span>
+                <div>Hristiyanlık inancında <mark>çok küçük kiliselere</mark> verilen özel ibadet mekânı adıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Manastır</span>
+                <div>Rahiplerin dünya ile ilişkilerini keserek içerisinde yaşadıkları ve <mark>dinî eğitim verdikleri</mark> genellikle şehir dışındaki yerlerdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Noel</span>
+                <div><mark>Hz. İsa’nın doğum günü</mark> vesilesiyle yılın farklı günlerinde kutlanan önemli dinî bayramlardan biridir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Paskalya</span>
+                <div>Hristiyanlar tarafından bahar döneminde kutlanan geleneksel ve <mark>dinî bayramlardan biridir</mark>.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Tarihsel Gelişimi ve Yaygın Olduğu Bölgeler</div>
+        <p class="sec-sub">Hz. İsa&#39;nın hayatı, havariler ve Hristiyanlığın dünyaya yayılış süreçleri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Kelime Anlamı:</strong> Batı misyonerlik dillerinde Christian şeklinde kullanılan <mark>Hristiyan kelimesi</mark> <mark>Mesih yanlısı</mark> anlamına gelir. Bu dine inanan kimselere Hristiyan veya Nasrani adı verilmektedir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Hz. İsa&#39;nın Hayatı:</strong> Hz. İsa Yahudi toplumu içinde yaşamış ve insanlara Allah sevgisini, <mark>barışı ve adaleti</mark> anlatmıştır. Üç yıllık peygamberliği süresince yanında havari adı verilen <mark>on iki yardımcı</mark> seçmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Havarilerin Rolü:</strong> Hz. İsa&#39;nın vefatının ardından havarileri onun <mark>mesajlarını yaymaya</mark> devam etmiştir. Bu tebliğ faaliyetleri dinin coğrafi olarak genişlemesinde <mark>temel rol oynamıştır</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Küresel Yayılım:</strong> Günümüzde Hristiyanlık <mark>Kuzey-Güney Amerika</mark> ve <mark>Avrupa kıtasının</mark> tamamında yaygındır. Ayrıca Asya ve Afrika&#39;nın birçok ülkesinde de mensupları bulunmaktadır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">5</div>
+                <div class="list-content"><strong>Misyonerlik Etkisi:</strong> Hristiyanlığın dünyada geniş coğrafyalara yayılmasında <mark>misyonerlik faaliyetlerinin</mark> <mark>önemli bir etkisi</mark> vardır. İnsanları Hristiyanlaştırmak için sistemli çalışmalar yürütülmüştür.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Tanrı Tasavvuru ve İnanç Esasları</div>
+        <p class="sec-sub">Teslis inancı, vaftiz ritüeli ve Hristiyanlık inancının yapısal özellikleri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Teslis İnancı:</strong> Hristiyanlar Baba, Oğul ve Kutsal Ruh adı altında <mark>üç kişilikte tek bir</mark> Tanrı&#39;nın varlığına inanırlar. Bu inanç sistemi <mark>teslis yani üçleme</mark> olarak adlandırılmaktadır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Teslisin Unsurları:</strong> <mark>Baba Tanrı&#39;yı</mark>, Oğul Hz. İsa&#39;yı, Kutsal Ruh ise ilahi sevgiyi kalplere yerleştiren <mark>manevi gücü</mark> simgeler. Hz. İsa hem Tanrı&#39;nın oğlu hem de insanlığın kurtarıcısı olarak kabul edilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Tarihsel Dönüşüm:</strong> Hz. İsa&#39;nın getirdiği din zamanla <mark>tevhit inancından uzaklaşmıştır</mark>. Bugünkü Hristiyanlık <mark>Pavlus&#39;un düşünceleri</mark> çerçevesinde Yahudi ve Yunan-Roma kültürlerinin birleşmesiyle oluşmuştur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Vaftiz Geleneği:</strong> Hristiyanlık inancına göre her çocuk Hz. Âdem ile Hz. Havva&#39;nın hatasından dolayı <mark>günahkâr doğar</mark>. Çocukları bu günahtan arındırmak için doğumun ilk haftasında <mark>vaftiz etmek gerekir</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">5</div>
+                <div class="list-content"><strong>Vaftizin Uygulanışı:</strong> Vaftiz yeni doğan bebeğin veya sonradan Hristiyan olan kişinin <mark>suya daldırılması</mark> ya da üzerine su serpilmesiyle yapılır. Bu sayede kişinin <mark>günahlarının affedildiğine</mark> inanılır.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Ahlak Anlayışı ve Kutsal Metinleri</div>
+        <p class="sec-sub">İncil&#39;in yazılış süreci, Kitab-ı Mukaddes bölümleri ve temel ahlaki ilkeler.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Ahlaki İlkeler:</strong> Hristiyanlar İncil’de bildirilen <mark>ahlaki ilkelere</mark> ve Hz. İsa’nın öğretilerine bağlı kalmakla sorumludurlar. Bu öğretiler insanlara <mark>sevgi, saygı ve merhametle</mark> yaklaşmayı esas alır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Sosyal Hayat:</strong> <mark>Komşuluk hukukuna riayet</mark> etmek, dürüst davranmak ve yalandan uzak durmak ahlak anlayışının unsurlarıdır. <mark>Başkasının hakkına</mark> el uzatmamak da bu öğretiler arasında yer alır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Kitab-ı Mukaddes:</strong> Hristiyanlığın kutsal metinlerine <mark>Kitab-ı Mukaddes adı</mark> verilir ve bu eser Eski Ahit ile Yeni Ahit olmak üzere <mark>iki ana bölümden</mark> oluşur. Eski Ahit Tevrat ve Mezmurları kapsar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Yeni Ahit ve İncil:</strong> <mark>Yeni Ahit yani İncil</mark> Hz. İsa&#39;nın hayatı, öğretileri ve havarilerin yazdığı metinleri içerir. Hz. İsa hayattayken İncil <mark>yazıya geçirilmemiş</mark>, vefatından sonra pek çok metin yazılmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">5</div>
+                <div class="list-content"><strong>Dört İncil:</strong> Hristiyan din adamları yazılan metinler arasından <mark>dördünü İncil</mark> olarak kabul etmiştir. Bunlar <mark>Markos, Matta, Luka</mark> ve Yuhanna isimleriyle anılan metinlerdir.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Dinî Ritüelleri, Kutsal Mekânları ve Sembolleri</div>
+        <p class="sec-sub">Kilise yapıları, ibadet şekilleri, önemli mekânlar ve inanç sembolleri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Haftalık Ayinler:</strong> Hristiyanlıkta günlük, haftalık ve yıllık ritüeller bulunmaktadır ve <mark>haftalık ayinler pazar</mark> günleri yapılır. Ayinler <mark>ilahi söylenerek</mark>, vaaz verilerek ve cemaatle dua edilerek yerine getirilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Mabet Çeşitleri:</strong> Hristiyanların ibadet yeri olan kiliselerin <mark>büyüklerine katedral</mark>, çok küçüklerine ise şapel denir. <mark>Papaz veya rahip</mark> denilen din adamları buralarda vaaz ve günah çıkarma görevini yürütür.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Önemli Mekânlar:</strong> Kudüs&#39;teki <mark>Kıyamet Kilisesi</mark>, İzmir Selçuk&#39;taki Meryem Ana Kilisesi ve Vatikan&#39;daki Aziz Petrus Kilisesi önemli mekânlardandır. Ayrıca rahiplerin yaşadığı Trabzon&#39;daki <mark>Sümela Manastırı</mark> da örnek gösterilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Dinî Bayramlar:</strong> Yılın farklı günlerinde kutlanan dinî gün ve bayramlar arasında <mark>Noel ile Paskalya</mark> öne çıkar. Noel Hz. İsa&#39;nın <mark>doğum günü vesilesiyle</mark> kutlanan önemli bir bayramdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">5</div>
+                <div class="list-content"><strong>Başlıca Semboller:</strong> Hz. İsa&#39;nın çarmıha gerilmesini sembolize eden haç en bilinen işarettir. Balık Hz. İsa&#39;nın Tanrı&#39;nın oğlu olduğunu, <mark>kuzu ise kendisini</mark> kurban etmesini temsil eder.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Kitab-ı Mukaddes Bölümleri Karşılaştırması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Ölçüt</th><th>Eski Ahit</th><th>Yeni Ahit (İncil)</th></tr></thead>
+              <tbody><tr><td>Kapsam</td><td>Yahudilerle ortak olan Mezmurlar ve Tevrat yer alır.</td><td>Hz. İsa&#39;nın hayatı, öğretileri ve havarilerin metinleri bulunur.</td></tr><tr><td>Konu Odaklılığı</td><td>Geçmiş peygamberlerin kıssaları ve şeriat hükümleri ağırlıklıdır.</td><td>Hz. İsa&#39;nın tebliği, ahlaki öğütleri ve havarilerin mektupları yer alır.</td></tr><tr><td>Oluşum Süreci</td><td>Tarihsel süreçte farklı peygamberler döneminde yazılmıştır.</td><td>Hz. İsa&#39;nın vefatından sonra kaleme alınan dört İncil ile oluşmuştur.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Teslis İnancı:</strong> Teslis inancı Baba, Oğul ve Kutsal Ruh üçlemesini ifade eder; İslam&#39;daki tevhit inancından tamamen farklıdır.</div><div class="trap-card"><strong>Vaftiz Anlamı:</strong> Vaftiz her çocuğun ilk günahtan arındırılması amacıyla bebeklik döneminde suya daldırma veya su serpme ile yapılan törendir.</div><div class="trap-card"><strong>İncil&#39;in Yazılışı:</strong> Hz. İsa hayattayken İncil yazıya geçirilmemiş, vefatından sonra yazılan pek çok metinden dördü resmi kabul görmüştür.</div><div class="trap-card"><strong>Kilise ve Manastır:</strong> Kilise genel ibadet ve ayin yeriyken manastır rahiplerin dünya ilişkisini kesip eğitim verdiği ve yaşadığı yerdir.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Hristiyanlık tarihi, inanç esasları ve ibadet ritüelleriyle yaşayan dünya dinleri arasında önemli bir yere sahiptir.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"7. Sınıf","courseTitle":"Din Kültürü ve Ahlak Bilgisi","unitTitle":"5.ÜNİTE – Yaşayan Dünya Dinleri","title":"2. Hristiyanlık","subtitle":"Tarihsel gelişimi, inanç esasları, kutsal metinleri ve temel ibadet ritüelleriyle Hristiyanlık dini.","mottoOrQuote":{"label":"Önemli Bilgi","text":"Hristiyanlık, Allah’ın Hz. İsa aracılığıyla insanlara göndermiş olduğu ilahi esaslara dayanan bir dinin adıdır.","source":"Dinler Tarihi ve Kaynak Metin Bilgisi"}},"concepts":[{"term":"Nasrani","definition":"Hristiyanlık dinine inanan kimselere verilen ilk dönem ve tarihi adlandırmalardan biridir.","highlightKeyword":"Hristiyanlık dinine inanan","color":"amber"},{"term":"Havari","definition":"Hz. İsa’nın üç yıllık peygamberliği süresince inananlar arasından seçtiği ve tebliğinde kendisine yardımcı olan on iki kişidir.","highlightKeyword":"Hz. İsa’nın üç yıllık peygamberliği","color":"emerald"},{"term":"Misyonerlik","definition":"İnsanları Hristiyanlaştırmak ve dini yaymak amacıyla yapılan her türlü faaliyet ve çalışmalardır.","highlightKeyword":"İnsanları Hristiyanlaştırmak","color":"sky"},{"term":"Teslis","definition":"Hristiyanlıkta Baba, Oğul ve Kutsal Ruh adı altında üç kişilikte tek bir Tanrı'nın varlığını savunan üçleme inancıdır.","highlightKeyword":"üç kişilikte tek bir Tanrı'nın","color":"rose"},{"term":"Vaftiz","definition":"Yeni doğan çocukların ilk haftasında ya da sonradan Hristiyan olanların suya daldırılması veya su serpilmesiyle günahlardan arındırıldığı törendir.","highlightKeyword":"günahlardan arındırıldığı törendir","color":"violet"},{"term":"Kitab-ı Mukaddes","definition":"Hristiyanlığın Eski Ahit ve Yeni Ahit olmak üzere iki ana bölümden oluşan kutsal metinlerinin bütünüdür.","highlightKeyword":"Eski Ahit ve Yeni Ahit","color":"orange"},{"term":"Eski Ahit","definition":"Kitab-ı Mukaddes'in Yahudilerle ortak olan Mezmurlar ve Tevrat’ın yer aldığı ilk bölümüdür.","highlightKeyword":"Mezmurlar ve Tevrat’ın yer aldığı","color":"amber"},{"term":"Yeni Ahit","definition":"Hz. İsa’nın hayatı, öğretileri ve havarilerin yazdığı metinlerin bulunduğu İncil'i de kapsayan ikinci bölümdür.","highlightKeyword":"İncil'i de kapsayan","color":"emerald"},{"term":"İncil","definition":"Hz. İsa'ya verilen ilahi kitabın Kur’an-ı Kerim’deki adı olup vefatından sonra yazılan dört metin bu isimle kabul edilmiştir.","highlightKeyword":"Kur’an-ı Kerim’deki adı","color":"sky"},{"term":"Ruhbanlık","definition":"Dünya işlerinden uzaklaşılarak manastır veya kiliselerde ahiret işleriyle meşgul olunan yaşayış ve anlayış tarzıdır.","highlightKeyword":"dünya işlerinden uzaklaşılarak","color":"rose"},{"term":"Kilise","definition":"Hristiyanların günlük, haftalık ve yıllık ritüellerini gerçekleştirdikleri ibadet mekânlarına verilen genel addır.","highlightKeyword":"ibadet mekânlarına verilen","color":"violet"},{"term":"Katedral","definition":"Hristiyanlıkta büyük kiliselere verilen mimari ve idari yapı adıdır.","highlightKeyword":"büyük kiliselere verilen","color":"orange"},{"term":"Şapel","definition":"Hristiyanlık inancında çok küçük kiliselere verilen özel ibadet mekânı adıdır.","highlightKeyword":"çok küçük kiliselere","color":"amber"},{"term":"Manastır","definition":"Rahiplerin dünya ile ilişkilerini keserek içerisinde yaşadıkları ve dinî eğitim verdikleri genellikle şehir dışındaki yerlerdir.","highlightKeyword":"dinî eğitim verdikleri","color":"emerald"},{"term":"Noel","definition":"Hz. İsa’nın doğum günü vesilesiyle yılın farklı günlerinde kutlanan önemli dinî bayramlardan biridir.","highlightKeyword":"Hz. İsa’nın doğum günü","color":"sky"},{"term":"Paskalya","definition":"Hristiyanlar tarafından bahar döneminde kutlanan geleneksel ve dinî bayramlardan biridir.","highlightKeyword":"dinî bayramlardan biridir","color":"rose"}],"sections":[{"title":"1. Tarihsel Gelişimi ve Yaygın Olduğu Bölgeler","subtitle":"Hz. İsa'nın hayatı, havariler ve Hristiyanlığın dünyaya yayılış süreçleri.","themeColor":"sky","items":[{"label":"Kelime Anlamı","text":"Batı misyonerlik dillerinde Christian şeklinde kullanılan Hristiyan kelimesi Mesih yanlısı anlamına gelir. Bu dine inanan kimselere Hristiyan veya Nasrani adı verilmektedir.","highlightWords":["Mesih yanlısı","Hristiyan kelimesi"]},{"label":"Hz. İsa'nın Hayatı","text":"Hz. İsa Yahudi toplumu içinde yaşamış ve insanlara Allah sevgisini, barışı ve adaleti anlatmıştır. Üç yıllık peygamberliği süresince yanında havari adı verilen on iki yardımcı seçmiştir.","highlightWords":["barışı ve adaleti","on iki yardımcı"]},{"label":"Havarilerin Rolü","text":"Hz. İsa'nın vefatının ardından havarileri onun mesajlarını yaymaya devam etmiştir. Bu tebliğ faaliyetleri dinin coğrafi olarak genişlemesinde temel rol oynamıştır.","highlightWords":["mesajlarını yaymaya","temel rol oynamıştır"]},{"label":"Küresel Yayılım","text":"Günümüzde Hristiyanlık Kuzey-Güney Amerika ve Avrupa kıtasının tamamında yaygındır. Ayrıca Asya ve Afrika'nın birçok ülkesinde de mensupları bulunmaktadır.","highlightWords":["Kuzey-Güney Amerika","Avrupa kıtasının"]},{"label":"Misyonerlik Etkisi","text":"Hristiyanlığın dünyada geniş coğrafyalara yayılmasında misyonerlik faaliyetlerinin önemli bir etkisi vardır. İnsanları Hristiyanlaştırmak için sistemli çalışmalar yürütülmüştür.","highlightWords":["misyonerlik faaliyetlerinin","önemli bir etkisi"]}]},{"title":"2. Tanrı Tasavvuru ve İnanç Esasları","subtitle":"Teslis inancı, vaftiz ritüeli ve Hristiyanlık inancının yapısal özellikleri.","themeColor":"rose","items":[{"label":"Teslis İnancı","text":"Hristiyanlar Baba, Oğul ve Kutsal Ruh adı altında üç kişilikte tek bir Tanrı'nın varlığına inanırlar. Bu inanç sistemi teslis yani üçleme olarak adlandırılmaktadır.","highlightWords":["üç kişilikte tek bir","teslis yani üçleme"]},{"label":"Teslisin Unsurları","text":"Baba Tanrı'yı, Oğul Hz. İsa'yı, Kutsal Ruh ise ilahi sevgiyi kalplere yerleştiren manevi gücü simgeler. Hz. İsa hem Tanrı'nın oğlu hem de insanlığın kurtarıcısı olarak kabul edilir.","highlightWords":["Baba Tanrı'yı","manevi gücü"]},{"label":"Tarihsel Dönüşüm","text":"Hz. İsa'nın getirdiği din zamanla tevhit inancından uzaklaşmıştır. Bugünkü Hristiyanlık Pavlus'un düşünceleri çerçevesinde Yahudi ve Yunan-Roma kültürlerinin birleşmesiyle oluşmuştur.","highlightWords":["tevhit inancından uzaklaşmıştır","Pavlus'un düşünceleri"]},{"label":"Vaftiz Geleneği","text":"Hristiyanlık inancına göre her çocuk Hz. Âdem ile Hz. Havva'nın hatasından dolayı günahkâr doğar. Çocukları bu günahtan arındırmak için doğumun ilk haftasında vaftiz etmek gerekir.","highlightWords":["günahkâr doğar","vaftiz etmek gerekir"]},{"label":"Vaftizin Uygulanışı","text":"Vaftiz yeni doğan bebeğin veya sonradan Hristiyan olan kişinin suya daldırılması ya da üzerine su serpilmesiyle yapılır. Bu sayede kişinin günahlarının affedildiğine inanılır.","highlightWords":["suya daldırılması","günahlarının affedildiğine"]}]},{"title":"3. Ahlak Anlayışı ve Kutsal Metinleri","subtitle":"İncil'in yazılış süreci, Kitab-ı Mukaddes bölümleri ve temel ahlaki ilkeler.","themeColor":"violet","items":[{"label":"Ahlaki İlkeler","text":"Hristiyanlar İncil’de bildirilen ahlaki ilkelere ve Hz. İsa’nın öğretilerine bağlı kalmakla sorumludurlar. Bu öğretiler insanlara sevgi, saygı ve merhametle yaklaşmayı esas alır.","highlightWords":["ahlaki ilkelere","sevgi, saygı ve merhametle"]},{"label":"Sosyal Hayat","text":"Komşuluk hukukuna riayet etmek, dürüst davranmak ve yalandan uzak durmak ahlak anlayışının unsurlarıdır. Başkasının hakkına el uzatmamak da bu öğretiler arasında yer alır.","highlightWords":["Komşuluk hukukuna riayet","başkasının hakkına"]},{"label":"Kitab-ı Mukaddes","text":"Hristiyanlığın kutsal metinlerine Kitab-ı Mukaddes adı verilir ve bu eser Eski Ahit ile Yeni Ahit olmak üzere iki ana bölümden oluşur. Eski Ahit Tevrat ve Mezmurları kapsar.","highlightWords":["Kitab-ı Mukaddes adı","iki ana bölümden"]},{"label":"Yeni Ahit ve İncil","text":"Yeni Ahit yani İncil Hz. İsa'nın hayatı, öğretileri ve havarilerin yazdığı metinleri içerir. Hz. İsa hayattayken İncil yazıya geçirilmemiş, vefatından sonra pek çok metin yazılmıştır.","highlightWords":["Yeni Ahit yani İncil","yazıya geçirilmemiş"]},{"label":"Dört İncil","text":"Hristiyan din adamları yazılan metinler arasından dördünü İncil olarak kabul etmiştir. Bunlar Markos, Matta, Luka ve Yuhanna isimleriyle anılan metinlerdir.","highlightWords":["dördünü İncil","Markos, Matta, Luka"]}]},{"title":"4. Dinî Ritüelleri, Kutsal Mekânları ve Sembolleri","subtitle":"Kilise yapıları, ibadet şekilleri, önemli mekânlar ve inanç sembolleri.","themeColor":"amber","items":[{"label":"Haftalık Ayinler","text":"Hristiyanlıkta günlük, haftalık ve yıllık ritüeller bulunmaktadır ve haftalık ayinler pazar günleri yapılır. Ayinler ilahi söylenerek, vaaz verilerek ve cemaatle dua edilerek yerine getirilir.","highlightWords":["haftalık ayinler pazar","ilahi söylenerek"]},{"label":"Mabet Çeşitleri","text":"Hristiyanların ibadet yeri olan kiliselerin büyüklerine katedral, çok küçüklerine ise şapel denir. Papaz veya rahip denilen din adamları buralarda vaaz ve günah çıkarma görevini yürütür.","highlightWords":["büyüklerine katedral","papaz veya rahip"]},{"label":"Önemli Mekânlar","text":"Kudüs'teki Kıyamet Kilisesi, İzmir Selçuk'taki Meryem Ana Kilisesi ve Vatikan'daki Aziz Petrus Kilisesi önemli mekânlardandır. Ayrıca rahiplerin yaşadığı Trabzon'daki Sümela Manastırı da örnek gösterilir.","highlightWords":["Kıyamet Kilisesi","Sümela Manastırı"]},{"label":"Dinî Bayramlar","text":"Yılın farklı günlerinde kutlanan dinî gün ve bayramlar arasında Noel ile Paskalya öne çıkar. Noel Hz. İsa'nın doğum günü vesilesiyle kutlanan önemli bir bayramdır.","highlightWords":["Noel ile Paskalya","doğum günü vesilesiyle"]},{"label":"Başlıca Semboller","text":"Hz. İsa'nın çarmıha gerilmesini sembolize eden haç en bilinen işarettir. Balık Hz. İsa'nın Tanrı'nın oğlu olduğunu, kuzu ise kendisini kurban etmesini temsil eder.","highlightWords":["kuzu ise kendisini"]}]}],"comparisonTable":{"title":"Kitab-ı Mukaddes Bölümleri Karşılaştırması","headers":["Ölçüt","Eski Ahit","Yeni Ahit (İncil)"],"rows":[["Kapsam","Yahudilerle ortak olan Mezmurlar ve Tevrat yer alır.","Hz. İsa'nın hayatı, öğretileri ve havarilerin metinleri bulunur."],["Konu Odaklılığı","Geçmiş peygamberlerin kıssaları ve şeriat hükümleri ağırlıklıdır.","Hz. İsa'nın tebliği, ahlaki öğütleri ve havarilerin mektupları yer alır."],["Oluşum Süreci","Tarihsel süreçte farklı peygamberler döneminde yazılmıştır.","Hz. İsa'nın vefatından sonra kaleme alınan dört İncil ile oluşmuştur."]]},"criticalPoints":[{"title":"Teslis İnancı","description":"Teslis inancı Baba, Oğul ve Kutsal Ruh üçlemesini ifade eder; İslam'daki tevhit inancından tamamen farklıdır."},{"title":"Vaftiz Anlamı","description":"Vaftiz her çocuğun ilk günahtan arındırılması amacıyla bebeklik döneminde suya daldırma veya su serpme ile yapılan törendir."},{"title":"İncil'in Yazılışı","description":"Hz. İsa hayattayken İncil yazıya geçirilmemiş, vefatından sonra yazılan pek çok metinden dördü resmi kabul görmüştür."},{"title":"Kilise ve Manastır","description":"Kilise genel ibadet ve ayin yeriyken manastır rahiplerin dünya ilişkisini kesip eğitim verdiği ve yaşadığı yerdir."}],"notebookNotes":[{"groupTitle":"Tarihsel Gelişim ve Yayılım","points":["Hristiyanlık Hz. İsa aracılığıyla gönderilmiş ilahi temelli bir dindir.","Hz. İsa'nın on iki yardımcısına havari adı verilmiştir.","Günümüzde Avrupa ve Amerika kıtasında oldukça yaygındır."]},{"groupTitle":"İnanç ve Kutsal Kitap","points":["Hristiyanlıkta teslis yani Baba, Oğul ve Kutsal Ruh inancı vardır.","Kutsal metinleri Kitab-ı Mukaddes adını taşıyıp iki ana bölümden oluşur.","Yeni Ahit bölümünde Markos, Matta, Luka ve Yuhanna İncilleri yer alır."]},{"groupTitle":"İbadet ve Mekânlar","points":["Hristiyanların ibadet mekânı kilise olup büyüklerine katedral denir.","Haftalık ayinler pazar günleri yapılır ve rahip vaaz verir.","Haç, balık ve kuzu dinin bilinen başlıca sembolleridir."]}],"footerQuote":"Hristiyanlık tarihi, inanç esasları ve ibadet ritüelleriyle yaşayan dünya dinleri arasında önemli bir yere sahiptir."}</script>
+</body>
+</html>

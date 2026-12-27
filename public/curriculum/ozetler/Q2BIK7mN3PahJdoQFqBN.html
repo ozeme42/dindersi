@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4. Bir Sure Öğreniyorum: Kâfirun Suresi — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Din Kültürü ve Ahlak Bilgisi</div>
+      <div class="title-area">
+        <div class="title-banner">4. Bir Sure Öğreniyorum: Kâfirun Suresi</div>
+        <div class="subtitle-banner">✨ Kâfirun suresinin nüzul sebebi, anlamı, tevhit ilkesi ve inançta net duruş vurgusu.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Yüce İlke:</strong> “Sizin dininiz size, benim dinim de banadır.” <em>(Kâfirun Suresi, 6. Ayet)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">10 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Kâfirun Suresi</span>
+                <div><mark>Kur&#39;an-ı Kerim&#39;in 109. suresi</mark> olup Mekke döneminde inmiştir ve toplam altı ayetten oluşmaktadır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Kâfir</span>
+                <div><mark>Allah&#39;ın varlığını ve birliğini inkâr eden</mark>, Allah&#39;ı tek ve eşsiz kabul etmeyen kimse demektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Tevhit</span>
+                <div>Allah&#39;ın inancında <mark>bir ve eşsiz olduğunu</mark>, hiçbir ortağı bulunmadığını kalben ve lisanen kabul etmektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Müşrik</span>
+                <div><mark>Allah&#39;a ortak koşan</mark>, O&#39;nun yanında başka varlıkları da ilah edinen kimselere verilen isimdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">İbadet</span>
+                <div><mark>Yüce Allah&#39;ın rızasını kazanmak</mark> amacıyla yapılan her türlü güzel, hayırlı ve ameli davranışlardır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">İnanç</span>
+                <div>Bir fikre, dine veya ilahi esaslara <mark>hiçbir kuşku duymadan</mark> yürekten bağlanmak ve tasdik etmektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Vahiy</span>
+                <div>Yüce Allah&#39;ın peygamberlerine <mark>ilahi mesajlarını</mark> Cebrail aleyhisselam aracılığıyla bildirmesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Mümin</span>
+                <div>Allah&#39;a, peygamberlerine ve İslam&#39;ın temel inanç esaslarına <mark>gönülden inanıp güvenen</mark> kimsedir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Uzlaşma</span>
+                <div>Temel inanç esaslarında tarafların <mark>ortak bir noktada buluşması</mark> ve taviz vermesi demektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">İhlas</span>
+                <div>Bütün ibadetleri ve davranışları <mark>yalnızca Allah rızası için</mark> yapıp hiçbir riya karıştırmamaktır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Kâfirun Suresi&#39;nin Tanıtımı ve Özellikleri</div>
+        <p class="sec-sub">Surenin adı, nüzul yeri, ayet sayısı ve günlük hayattaki yeri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Surenin Adını Alış Sebebi:</strong> Kâfirun suresi, Allah&#39;ın varlığını ve birliğini <mark>inkâr eden kişilere</mark> hitap ederek başladığı için <mark>bu adı almıştır</mark>. Sure boyunca hak ile batıl arasındaki kesin çizgi vurgulanmaktadır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Günlük Hayattaki Yeri:</strong> Bu mübarek sure hem <mark>namazlarda Fatiha suresinden sonra</mark> okunur hem de dua niyetiyle <mark>günlük hayatta</mark> sıkça okunmaktadır. Müslümanlar bu sureyi ezberleyerek ibadetlerinde sesli veya sessiz okurlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Sureye Genel Bakış:</strong> <mark>Mekke döneminde inen</mark> Kâfirun suresi <mark>altı ayetten</mark> oluşmaktadır. Kısa ve akıcı yapısıyla ezberlenmesi oldukça kolay olan sureler arasındadır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Okunuş Amacı:</strong> Sure, inançta <mark>tavizsiz duruş</mark> sergilemek ve <mark>tevhit inancını</mark> kalbe yerleştirmek amacıyla okunur. Müslümanlar bu sureyle imanlarını tazelerler.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Kâfirun Suresi&#39;nin İndiriliş Sebebi (Nüzul Sebebi)</div>
+        <p class="sec-sub">Müşriklerin teklifi ve Peygamberimizin kararlı tutumu.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Müşriklerin Teklifi:</strong> Rivayete göre <mark>Mekkeli müşrikler</mark> Hz. Muhammed&#39;e gelerek <mark>bir sene Allah&#39;a ibadet etmeyi</mark>, bir sene de kendilerinin putlarına tapmayı teklif etmişlerdir. Bu teklif İslam&#39;ın temel özüne tamamen aykırıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Teklifin Reddedilmesi:</strong> Müşriklerin bu <mark>batıl isteğini kesin</mark> bir dille reddetmek ve müminler ile kâfirler arasındaki inanç farkını ortaya koymak için <mark>Kâfirun suresi indirilmiştir</mark>. Allah Teâlâ peygamberine en net cevabı bildirmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Geleceğe Yönelik Mesaj:</strong> Böyle bir inanç takası teklifinin <mark>ne o gün</mark> ne de <mark>gelecekte hiçbir şekilde</mark> kabul edilemeyeceği bu sure ile kesin olarak bildirilmiştir. Hak ile batıl hiçbir zaman birleşemez.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Peygamberimizin Tavrı:</strong> Sevgili Peygamberimiz müşriklerin bu haksız ve inanç dışı teklifini <mark>ilahi emir doğrultusunda</mark> elinin tersiyle çevirmiştir. O, her zaman <mark>tevhit çizgisinde</mark> sabırla yürümüştür.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Surede Vurgulanan Temel İlkeler ve Tevhit</div>
+        <p class="sec-sub">İnançta taviz vermeme ve İslam ile küfrün ayrılması.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Tevhidden Taviz Vermeme:</strong> Surede tevhit dışındaki her türlü batıl inanç reddedilerek <mark>tevhitten asla taviz verilmeyeceği</mark> güçlü bir şekilde vurgulanmıştır. Müslüman sadece <mark>tek olan Allah&#39;a</mark> kulluk eder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Küfür ile İslam&#39;ın Ayrımı:</strong> <mark>Küfür ile İslam</mark> arasında <mark>hiçbir benzerliğin</mark> ve ortak noktanın olmadığı çok açık bir şekilde açıklanmıştır. İki yol birbirinden tamamen keskin çizgilerle ayrılmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>İnançta Uzlaşma Olmaz:</strong> Hz. Muhammed&#39;in getirmiş olduğu ilahi vahye inanmadıkları sürece kâfirlerle müminler arasında <mark>inanç konusunda hiçbir şekilde</mark> <mark>uzlaşma olmayacağı</mark> vurgulanmıştır. Hakikat tektir ve değişmez.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Din Hürriyeti ve Sınırlar:</strong> Sure <mark>inanç özgürlüğüne</mark> saygı duyulurken kendi inancından da asla vazgeçilmeyeceğini netleştirir. Herkes kendi inancının <mark>sorumluluğunu taşır</mark>.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Sure-i Şerif&#39;in Okunuşu ve Anlamı</div>
+        <p class="sec-sub">Kâfirun suresi ayetlerinin Arapça okunuşu, meali ve temel mesajı.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Besmele ve Birinci Ayet:</strong> Bismillâhirraḥmânirraḥîm. <mark>Kul yâ eyyühel kâfirûn</mark> mealen De ki <mark>Ey Kâfirler</mark> anlamını taşır. Bu hitap müşriklerin iddialarını kökten çürüten bir başlangıçtır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>İkinci ve Üçüncü Ayetler:</strong> <mark>Lâ a’büdü mâ ta’büdûn</mark> ve velâ entüm âbidûne mâ a’büd ayetleri <mark>Ben sizin kulluk ettiklerinize</mark> kulluk etmem, siz de benim kulluk ettiğime kulluk edecek değilsiniz manasındadır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Dördüncü ve Beşinci Ayetler:</strong> <mark>Velâ ene âbidümmâ abettüm</mark> ve velâ entüm âbidûne mâ a’büd ayetleriyle inanç konusundaki bu <mark>kararlılık ve ayrılık</mark> tekrar pekiştirilmiştir. Tekrar tekit maksadıyla okunmaktadır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Son Ayet ve Kapanış:</strong> <mark>Leküm dînüküm veliye dîn</mark> ayeti <mark>Sizin dininiz size</mark>, benim dinim banadır diyerek surenin ana fikrini mühürler. Kimse kimsenin inancına zorlanamaz.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Mümin ile Müşriğin İbadet Anlayışı Karşılaştırması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Ölçüt</th><th>Müminlerin Tutumu</th><th>Müşriklerin Tutumu</th></tr></thead>
+              <tbody><tr><td>İbadet Edilen Varlık</td><td>Yalnızca bir ve eşsiz olan yüce Allah&#39;a ibadet ederler.</td><td>Allah&#39;ın yanına başka putları ve sahte ilahları ortak koşarlar.</td></tr><tr><td>İnançta Taviz</td><td>Tevhit inancından ve hakikatten asla taviz vermezler.</td><td>Çıkar ve baskılar doğrultusunda inançları takas etmeye çalışırlar.</td></tr><tr><td>Sonuç ve Hedef</td><td>Yalnızca Allah&#39;ın rızasını ve ahiret mutluluğunu hedeflerler.</td><td>Dünyevi çıkarlar ve atalardan kalma batıl gelenekleri sürdürürler.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Tevhit ve Şirk Ayrımı:</strong> Kâfirun suresi, Allah&#39;ı bir bilmek ile O&#39;na ortak koşmak arasında hiçbir uzlaşma olamayacağını çok net gösterir.</div><div class="trap-card"><strong>Hoşgörü ile Taviz Karışıklığı:</strong> Surenin son ayetindeki ifade başkalarının inancına hakaret etmek değil, inançta bağımsızlığı ve net duruşu ifade eder.</div><div class="trap-card"><strong>Tekrar Ayetlerinin Hikmeti:</strong> Suredeki bazı ifadelerin tekrarlanması, inanç konusundaki kararlılığın ve tavizsiz duruşun önemini vurgulamak içindir.</div><div class="trap-card"><strong>Mekki Sure Olma Özelliği:</strong> Mekke döneminde nazil olduğu için iman esaslarını ve müşriklere karşı duruşu konu edinir.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Kâfirun suresi, tevhit inancından asla ödün vermeden hakikat üzere yaşamanın şiarıdır.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"7. Sınıf","courseTitle":"Din Kültürü ve Ahlak Bilgisi","unitTitle":"2.ÜNİTE – Hac, Umre ve Kurban","title":"4. Bir Sure Öğreniyorum: Kâfirun Suresi","subtitle":"Kâfirun suresinin nüzul sebebi, anlamı, tevhit ilkesi ve inançta net duruş vurgusu.","mottoOrQuote":{"label":"Yüce İlke","text":"Sizin dininiz size, benim dinim de banadır.","source":"Kâfirun Suresi, 6. Ayet"}},"concepts":[{"term":"Kâfirun Suresi","definition":"Kur'an-ı Kerim'in 109. suresi olup Mekke döneminde inmiştir ve toplam altı ayetten oluşmaktadır.","highlightKeyword":"Kur'an-ı Kerim'in 109. suresi","color":"amber"},{"term":"Kâfir","definition":"Allah'ın varlığını ve birliğini inkâr eden, Allah'ı tek ve eşsiz kabul etmeyen kimse demektir.","highlightKeyword":"Allah'ın varlığını ve birliğini inkâr eden","color":"emerald"},{"term":"Tevhit","definition":"Allah'ın inancında bir ve eşsiz olduğunu, hiçbir ortağı bulunmadığını kalben ve lisanen kabul etmektir.","highlightKeyword":"bir ve eşsiz olduğunu","color":"sky"},{"term":"Müşrik","definition":"Allah'a ortak koşan, O'nun yanında başka varlıkları da ilah edinen kimselere verilen isimdir.","highlightKeyword":"Allah'a ortak koşan","color":"rose"},{"term":"İbadet","definition":"Yüce Allah'ın rızasını kazanmak amacıyla yapılan her türlü güzel, hayırlı ve ameli davranışlardır.","highlightKeyword":"Yüce Allah'ın rızasını kazanmak","color":"violet"},{"term":"İnanç","definition":"Bir fikre, dine veya ilahi esaslara hiçbir kuşku duymadan yürekten bağlanmak ve tasdik etmektir.","highlightKeyword":"hiçbir kuşku duymadan","color":"orange"},{"term":"Vahiy","definition":"Yüce Allah'ın peygamberlerine ilahi mesajlarını Cebrail aleyhisselam aracılığıyla bildirmesidir.","highlightKeyword":"ilahi mesajlarını","color":"amber"},{"term":"Mümin","definition":"Allah'a, peygamberlerine ve İslam'ın temel inanç esaslarına gönülden inanıp güvenen kimsedir.","highlightKeyword":"gönülden inanıp güvenen","color":"emerald"},{"term":"Uzlaşma","definition":"Temel inanç esaslarında tarafların ortak bir noktada buluşması ve taviz vermesi demektir.","highlightKeyword":"ortak bir noktada buluşması","color":"sky"},{"term":"İhlas","definition":"Bütün ibadetleri ve davranışları yalnızca Allah rızası için yapıp hiçbir riya karıştırmamaktır.","highlightKeyword":"yalnızca Allah rızası için","color":"rose"}],"sections":[{"title":"1. Kâfirun Suresi'nin Tanıtımı ve Özellikleri","subtitle":"Surenin adı, nüzul yeri, ayet sayısı ve günlük hayattaki yeri.","themeColor":"sky","items":[{"label":"Surenin Adını Alış Sebebi","text":"Kâfirun suresi, Allah'ın varlığını ve birliğini inkâr eden kişilere hitap ederek başladığı için bu adı almıştır. Sure boyunca hak ile batıl arasındaki kesin çizgi vurgulanmaktadır.","highlightWords":["inkâr eden kişilere","bu adı almıştır"]},{"label":"Günlük Hayattaki Yeri","text":"Bu mübarek sure hem namazlarda Fatiha suresinden sonra okunur hem de dua niyetiyle günlük hayatta sıkça okunmaktadır. Müslümanlar bu sureyi ezberleyerek ibadetlerinde sesli veya sessiz okurlar.","highlightWords":["namazlarda Fatiha suresinden sonra","günlük hayatta"]},{"label":"Sureye Genel Bakış","text":"Mekke döneminde inen Kâfirun suresi altı ayetten oluşmaktadır. Kısa ve akıcı yapısıyla ezberlenmesi oldukça kolay olan sureler arasındadır.","highlightWords":["Mekke döneminde inen","altı ayetten"]},{"label":"Okunuş Amacı","text":"Sure, inançta tavizsiz duruş sergilemek ve tevhit inancını kalbe yerleştirmek amacıyla okunur. Müslümanlar bu sureyle imanlarını tazelerler.","highlightWords":["tavizsiz duruş","tevhit inancını"]}]},{"title":"2. Kâfirun Suresi'nin İndiriliş Sebebi (Nüzul Sebebi)","subtitle":"Müşriklerin teklifi ve Peygamberimizin kararlı tutumu.","themeColor":"rose","items":[{"label":"Müşriklerin Teklifi","text":"Rivayete göre Mekkeli müşrikler Hz. Muhammed'e gelerek bir sene Allah'a ibadet etmeyi, bir sene de kendilerinin putlarına tapmayı teklif etmişlerdir. Bu teklif İslam'ın temel özüne tamamen aykırıdır.","highlightWords":["Mekkeli müşrikler","bir sene Allah'a ibadet etmeyi"]},{"label":"Teklifin Reddedilmesi","text":"Müşriklerin bu batıl isteğini kesin bir dille reddetmek ve müminler ile kâfirler arasındaki inanç farkını ortaya koymak için Kâfirun suresi indirilmiştir. Allah Teâlâ peygamberine en net cevabı bildirmiştir.","highlightWords":["batıl isteğini kesin","Kâfirun suresi indirilmiştir"]},{"label":"Geleceğe Yönelik Mesaj","text":"Böyle bir inanç takası teklifinin ne o gün ne de gelecekte hiçbir şekilde kabul edilemeyeceği bu sure ile kesin olarak bildirilmiştir. Hak ile batıl hiçbir zaman birleşemez.","highlightWords":["ne o gün","gelecekte hiçbir şekilde"]},{"label":"Peygamberimizin Tavrı","text":"Sevgili Peygamberimiz müşriklerin bu haksız ve inanç dışı teklifini ilahi emir doğrultusunda elinin tersiyle çevirmiştir. O, her zaman tevhit çizgisinde sabırla yürümüştür.","highlightWords":["ilahi emir doğrultusunda","tevhit çizgisinde"]}]},{"title":"3. Surede Vurgulanan Temel İlkeler ve Tevhit","subtitle":"İnançta taviz vermeme ve İslam ile küfrün ayrılması.","themeColor":"violet","items":[{"label":"Tevhidden Taviz Vermeme","text":"Surede tevhit dışındaki her türlü batıl inanç reddedilerek tevhitten asla taviz verilmeyeceği güçlü bir şekilde vurgulanmıştır. Müslüman sadece tek olan Allah'a kulluk eder.","highlightWords":["tevhitten asla taviz verilmeyeceği","tek olan Allah'a"]},{"label":"Küfür ile İslam'ın Ayrımı","text":"Küfür ile İslam arasında hiçbir benzerliğin ve ortak noktanın olmadığı çok açık bir şekilde açıklanmıştır. İki yol birbirinden tamamen keskin çizgilerle ayrılmıştır.","highlightWords":["Küfür ile İslam","hiçbir benzerliğin"]},{"label":"İnançta Uzlaşma Olmaz","text":"Hz. Muhammed'in getirmiş olduğu ilahi vahye inanmadıkları sürece kâfirlerle müminler arasında inanç konusunda hiçbir şekilde uzlaşma olmayacağı vurgulanmıştır. Hakikat tektir ve değişmez.","highlightWords":["inanç konusunda hiçbir şekilde","uzlaşma olmayacağı"]},{"label":"Din Hürriyeti ve Sınırlar","text":"Sure inanç özgürlüğüne saygı duyulurken kendi inancından da asla vazgeçilmeyeceğini netleştirir. Herkes kendi inancının sorumluluğunu taşır.","highlightWords":["inanç özgürlüğüne","sorumluluğunu taşır"]}]},{"title":"4. Sure-i Şerif'in Okunuşu ve Anlamı","subtitle":"Kâfirun suresi ayetlerinin Arapça okunuşu, meali ve temel mesajı.","themeColor":"amber","items":[{"label":"Besmele ve Birinci Ayet","text":"Bismillâhirraḥmânirraḥîm. Kul yâ eyyühel kâfirûn mealen De ki Ey Kâfirler anlamını taşır. Bu hitap müşriklerin iddialarını kökten çürüten bir başlangıçtır.","highlightWords":["Kul yâ eyyühel kâfirûn","Ey Kâfirler"]},{"label":"İkinci ve Üçüncü Ayetler","text":"Lâ a’büdü mâ ta’büdûn ve velâ entüm âbidûne mâ a’büd ayetleri Ben sizin kulluk ettiklerinize kulluk etmem, siz de benim kulluk ettiğime kulluk edecek değilsiniz manasındadır.","highlightWords":["Lâ a’büdü mâ ta’büdûn","Ben sizin kulluk ettiklerinize"]},{"label":"Dördüncü ve Beşinci Ayetler","text":"Velâ ene âbidümmâ abettüm ve velâ entüm âbidûne mâ a’büd ayetleriyle inanç konusundaki bu kararlılık ve ayrılık tekrar pekiştirilmiştir. Tekrar tekit maksadıyla okunmaktadır.","highlightWords":["Velâ ene âbidümmâ abettüm","kararlılık ve ayrılık"]},{"label":"Son Ayet ve Kapanış","text":"Leküm dînüküm veliye dîn ayeti Sizin dininiz size, benim dinim banadır diyerek surenin ana fikrini mühürler. Kimse kimsenin inancına zorlanamaz.","highlightWords":["Leküm dînüküm veliye dîn","Sizin dininiz size"]}]}],"comparisonTable":{"title":"Mümin ile Müşriğin İbadet Anlayışı Karşılaştırması","headers":["Ölçüt","Müminlerin Tutumu","Müşriklerin Tutumu"],"rows":[["İbadet Edilen Varlık","Yalnızca bir ve eşsiz olan yüce Allah'a ibadet ederler.","Allah'ın yanına başka putları ve sahte ilahları ortak koşarlar."],["İnançta Taviz","Tevhit inancından ve hakikatten asla taviz vermezler.","Çıkar ve baskılar doğrultusunda inançları takas etmeye çalışırlar."],["Sonuç ve Hedef","Yalnızca Allah'ın rızasını ve ahiret mutluluğunu hedeflerler.","Dünyevi çıkarlar ve atalardan kalma batıl gelenekleri sürdürürler."]]},"criticalPoints":[{"title":"Tevhit ve Şirk Ayrımı","description":"Kâfirun suresi, Allah'ı bir bilmek ile O'na ortak koşmak arasında hiçbir uzlaşma olamayacağını çok net gösterir."},{"title":"Hoşgörü ile Taviz Karışıklığı","description":"Surenin son ayetindeki ifade başkalarının inancına hakaret etmek değil, inançta bağımsızlığı ve net duruşu ifade eder."},{"title":"Tekrar Ayetlerinin Hikmeti","description":"Suredeki bazı ifadelerin tekrarlanması, inanç konusundaki kararlılığın ve tavizsiz duruşun önemini vurgulamak içindir."},{"title":"Mekki Sure Olma Özelliği","description":"Mekke döneminde nazil olduğu için iman esaslarını ve müşriklere karşı duruşu konu edinir."}],"notebookNotes":[{"groupTitle":"Kâfirun Suresi Temel Bilgiler","points":["Kâfirun suresi Mekke döneminde inmiş olup toplam altı ayetten oluşmaktadır.","Adını, Allah'ın varlığını inkâr eden kâfirlerden ve onlara hitap etmesinden almıştır.","Namazlarda Fatiha suresinden sonra sıklıkla okunan kısa sureler arasındadır."]},{"groupTitle":"Nüzul Sebebi ve Anlamı","points":["Müşriklerin bir sene Allah'a bir sene putlara ibadet etme teklifi üzerine indirilmiştir.","Sure, İslam dini ile küfür arasında hiçbir benzerlik olmadığını açıkça ortaya koymaktadır.","Surenin son ayeti Sizin dininiz size, benim dinim banadır hükmünü bildirir."]},{"groupTitle":"Çıkarılacak Dersler","points":["Müslüman inancında ve ibadetinde asla taviz vermemeli, tevhidi korumalıdır.","Hak ile batıl hiçbir zaman uzlaşamaz; herkes kendi inancından sorumludur."]}],"footerQuote":"Kâfirun suresi, tevhit inancından asla ödün vermeden hakikat üzere yaşamanın şiarıdır."}</script>
+</body>
+</html>

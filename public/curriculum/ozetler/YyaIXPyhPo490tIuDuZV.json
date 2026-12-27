@@ -1,0 +1,374 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "topic",
+    "header": {
+      "grade": "7. Sınıf",
+      "courseTitle": "Din Kültürü ve Ahlak Bilgisi",
+      "unitTitle": "4.ÜNİTE – Peygamber Olarak Hz. Muhammed",
+      "title": "3. Hz. Muhammed'in (SAV) Daveti: Medine Dönemi",
+      "subtitle": "Hicret sonrasında Medine'de gerçekleştirilen toplumsal, idari, hukuki ve askerî düzenlemelerin kapsamlı özeti.",
+      "mottoOrQuote": {
+        "label": "Kur'an'dan Mesaj",
+        "text": "İman edip hicret eden ve Allah yolunda cihad edenler ve (muhacirleri) barındırıp (onlara) yardım edenler var ya; işte onlar gerçek müminlerdir. Onlar için bağışlanma ve bol bir rızık vardır.",
+        "source": "Enfâl suresi, 74. ayet"
+      }
+    },
+    "concepts": [
+      {
+        "term": "Yesrib",
+        "definition": "Medine şehrinin İslâmiyet'ten önceki eski adı olup Hz. Muhammed'in yaptığı düzenlemelerle Medinetü'r-Resul adını almıştır.",
+        "highlightKeyword": "eski adı",
+        "color": "amber"
+      },
+      {
+        "term": "Muhacir",
+        "definition": "Müslüman oldukları için Mekkeli müşriklerin baskılarına maruz kalarak Mekke'den Medine'ye göç eden Müslümanlara verilen isimdir.",
+        "highlightKeyword": "Mekke'den Medine'ye göç eden",
+        "color": "emerald"
+      },
+      {
+        "term": "Ensar",
+        "definition": "Mekke'den gelen muhacir kardeşlerine evlerini, imkânlarını açarak her konuda yardım eden Medineli Müslümanlardır.",
+        "highlightKeyword": "yardım eden Medineli Müslümanlardır",
+        "color": "sky"
+      },
+      {
+        "term": "Muahat",
+        "definition": "Hz. Muhammed'in toplumsal barışı ve ekonomik dayanışmayı sağlamak amacıyla ensar ile muhacir arasında kurduğu kardeşlik antlaşmasıdır.",
+        "highlightKeyword": "kardeşlik antlaşmasıdır",
+        "color": "rose"
+      },
+      {
+        "term": "Medine Sözleşmesi",
+        "definition": "Hz. Muhammed'in Medine'deki tüm inanç gruplarının hak ve özgürlüklerini güvence altına alarak imzaladığı yazılı toplumsal sözleşmedir.",
+        "highlightKeyword": "yazılı toplumsal sözleşmedir",
+        "color": "violet"
+      },
+      {
+        "term": "Mescid-i Nebevi",
+        "definition": "Hz. Muhammed'in Medine'ye hicretinden sonra inşa ettiği ve ibadet merkezi olmanın yanı sıra birçok idari işlev gören mescittir.",
+        "highlightKeyword": "inşa ettiği",
+        "color": "orange"
+      },
+      {
+        "term": "Suffe",
+        "definition": "Mescid-i Nebevi'nin bitişiğinde yer alan, kimsesiz ve ilim tahsil etmek isteyen sahabilerin barınıp eğitim gördüğü bölümdür.",
+        "highlightKeyword": "barınıp eğitim gördüğü",
+        "color": "amber"
+      },
+      {
+        "term": "Ehlisuffe",
+        "definition": "Mescid-i Nebevi bitişindeki Suffe bölümünde kalarak hem ibadet eden hem de İslamî ilimleri öğrenen sahabilerdir.",
+        "highlightKeyword": "Suffe bölümünde kalarak",
+        "color": "emerald"
+      },
+      {
+        "term": "Hudeybiye Antlaşması",
+        "definition": "Müslümanlar ile Mekkeli müşrikler arasında 628 yılında yapılan ve İslamiyet'in barış yoluyla hızla yayılmasını sağlayan antlaşmadır.",
+        "highlightKeyword": "628 yılında yapılan",
+        "color": "sky"
+      },
+      {
+        "term": "Veda Haccı",
+        "definition": "Hz. Muhammed'in hicretin onuncu yılında hayatında ilk ve son kez yaptığı, ashabı ile vedalaştığı hac ibadetidir.",
+        "highlightKeyword": "hicretin onuncu yılında",
+        "color": "rose"
+      },
+      {
+        "term": "Veda Hutbesi",
+        "definition": "Hz. Muhammed'in Veda Haccı sırasında irat ettiği, insan hakları ve evrensel mesajlar içeren tarihi konuşmasıdır.",
+        "highlightKeyword": "evrensel mesajlar içeren",
+        "color": "violet"
+      },
+      {
+        "term": "Ehlibeyt",
+        "definition": "Hz. Muhammed'in aile bireylerini, ev halkını ve soyunu ifade etmek için kullanılan köklü bir terimdir.",
+        "highlightKeyword": "ev halkını",
+        "color": "orange"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Medine'de Toplumsal Düzenlemeler ve Kardeşlik",
+        "subtitle": "Hicret sonrasında Yesrib'in Medine'ye dönüşümü ve toplumsal barışın tesisi.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "Yesrib'in Medine Oluşu",
+            "text": "Medine şehrinin eski adı Yesrib idi. Hz. Muhammed'in yaptığı köklü düzenlemeler burayı modern bir şehir hâline getirdiği için buraya peygamber şehri anlamına gelen Medinetü'r-Resul de denilmiştir.",
+            "highlightWords": [
+              "eski adı Yesrib",
+              "Medinetü'r-Resul"
+            ]
+          },
+          {
+            "label": "Ensar ve Muhacir Kardeşliği",
+            "text": "Hz. Muhammed Medine'de toplumsal huzuru sağlamak için Mekke'den göç eden muhacirler ile Medineli Müslümanlar olan ensar arasında muahat adı verilen kardeşliği kurdu. Bu sayede kabilecilik anlayışının yerini din kardeşliği aldı.",
+            "highlightWords": [
+              "muahat",
+              "din kardeşliği"
+            ]
+          },
+          {
+            "label": "Örnek Fedakârlıklar",
+            "text": "Medineli ensar, evlerini ve mallarını muhacir kardeşleriyle içtenlikle paylaştı. Örneğin zengin sahabilerden Sad bin Rebi mal varlığının yarısını bağışlamayı teklif etmiş, ancak Abdurrahman bin Avf bunu kabul etmeyerek ticaret yapmayı tercih etmiştir.",
+            "highlightWords": [
+              "Sad bin Rebi",
+              "Abdurrahman bin Avf"
+            ]
+          },
+          {
+            "label": "Medine Sözleşmesi",
+            "text": "Hz. Muhammed Medine'deki Evs ve Hazrec kabileleri ile Yahudi grupları barıştırarak şehirdeki tüm inanç topluluklarını kapsayan yazılı bir antlaşma yaptı. Medine Sözleşmesi şehrin güvenliğini ve ortak savunmasını güvence altına aldı.",
+            "highlightWords": [
+              "Medine Sözleşmesi",
+              "güvenliğini"
+            ]
+          },
+          {
+            "label": "Hukuki Güvence",
+            "text": "Medine Sözleşmesi ile şehirde yaşayan her topluluğun inanç ve yaşam hürriyeti teminat altına alındı. Bu sözleşme, farklı din ve kabilelerin bir arada barış içinde yaşamasının en somut tarihi belgesidir.",
+            "highlightWords": [
+              "Medine Sözleşmesi",
+              "barış içinde"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Mescid-i Nebevi ve Eğitim Faaliyetleri",
+        "subtitle": "İslam toplumunun kalbi olan Mescid-i Nebevi'nin inşası ve çok yönlü işlevleri.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "Mescid-i Nebevi'nin İnşası",
+            "text": "Hz. Muhammed Medine'ye ulaştıktan sonra Müslümanların ibadet edebileceği bir mescit yaptırmak istedi. Devenin çöktüğü arsa yetim çocuklardan satın alınarak yapımına başlandı ve yedi ay süren inşaatında Hz. Peygamber bizzat çalıştı.",
+            "highlightWords": [
+              "devenin çöktüğü",
+              "yedi ay süren"
+            ]
+          },
+          {
+            "label": "Suffe ve İlim Eğitimi",
+            "text": "Medine'de evi olmayan ve ilim öğrenmek isteyen sahabilerin barınması için mescidin bitişiğine Suffe adı verilen bir bölüm yapıldı. Burada kalan ehlisuffe hem ibadet etti hem de İslam'ı öğrenerek civar kabilelere öğretmen olarak gönderildi.",
+            "highlightWords": [
+              "Suffe",
+              "ehlisuffe"
+            ]
+          },
+          {
+            "label": "Çok Yönlü İşlevler",
+            "text": "Mescid-i Nebevi yalnızca ibadet edilen bir yer olmayıp aynı zamanda eğitim, yönetim, adalet ve sağlık merkezi olarak kullanıldı. Yaralıların tedavisi yapıldı, elçiler ağırlandı ve siyasi kararlar bu merkezde alındı.",
+            "highlightWords": [
+              "ibadet edilen",
+              "eğitim, yönetim"
+            ]
+          },
+          {
+            "label": "Hz. Peygamber'in Odaları",
+            "text": "Mescid-i Nebevi'nin duvarına bitişik şekilde Hz. Muhammed ve ailesi için odalar inşa edildi. Hicretin ilk günlerinde Ebu Eyyüb Ensari'nin evinde misafir kalan Resulullah, mescidin tamamlanmasıyla bu odalara taşındı.",
+            "highlightWords": [
+              "Mescid-i Nebevi",
+              "Ebu Eyyüb Ensari"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Mekkeli Müşriklerle Yapılan Savaşlar ve Hudeybiye",
+        "subtitle": "Müslümanların haklarını savunmak için gerçekleştirdiği kritik askerî ve diplomatik adımlar.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Bedir Savaşı",
+            "text": "Mekkeli müşriklerin Müslümanların mallarına el koyması üzerine 624 yılında 305 kişilik Müslüman ordusu ile müşrikler arasında Bedir Savaşı yapıldı. Müslümanların zaferiyle sonuçlanan bu savaşta düşman ağır kayıplar verdi.",
+            "highlightWords": [
+              "624 yılında",
+              "Bedir Savaşı"
+            ]
+          },
+          {
+            "label": "Uhud ve Hendek Savaşları",
+            "text": "Bedir'in intikamını almak isteyen müşriklerle 625 yılında Uhud Savaşı yapıldı ve okçuların hatası sebebiyle kayıp verildi. 627 yılında ise Medine'yi kuşatan müşriklere karşı Selman Farisi'nin teklifiyle hendekler kazılarak başarılı bir savunma yapıldı.",
+            "highlightWords": [
+              "Uhud Savaşı"
+            ]
+          },
+          {
+            "label": "Hudeybiye Antlaşması",
+            "text": "Müslümanlar 628 yılında Kâbe'yi ziyaret etmek amacıyla yola çıktı ve Hudeybiye'de müşriklerle barış antlaşması imzaladı. İlk bakışta aleyhe gibi görünen bu antlaşma sayesinde İslamiyet Arap Yarımadası'nda hızla yayıldı.",
+            "highlightWords": [
+              "628 yılında"
+            ]
+          },
+          {
+            "label": "Askerî Güvenliğin Sağlanması",
+            "text": "Medine Dönemi'nde gerçekleşen bu gazveler, İslam toplumunun dış tehditlere karşı korunmasında ve siyasi varlığının resmen tanınmasında hayati bir rol oynamıştır. Müslümanlar her zorlukta birlik ve beraberlik içinde hareket etmiştir.",
+            "highlightWords": [
+              "Medine Dönemi",
+              "siyasi varlığının"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Mekke'nin Fethi ve İslam'a Davet Mektupları",
+        "subtitle": "Mekke'nin kan dökülmeden alınması ve çevre devletlere gönderilen evrensel elçiler.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "Mektuplar ve Diplomatik Adımlar",
+            "text": "Hudeybiye'den sonra Hz. Muhammed devlet başkanlarına Muhammed Resulullah mühürlü davet mektupları gönderdi. Sasani, Bizans, Habeşistan ve Mısır gibi merkezlere ulaşan bu mektuplara bazı liderler olumlu cevap verirken bazıları reddetti.",
+            "highlightWords": [
+              "Muhammed Resulullah",
+              "davet mektupları"
+            ]
+          },
+          {
+            "label": "Mekke'nin Fethi",
+            "text": "Müşriklerin Hudeybiye Antlaşması'nı bozması üzerine Hz. Muhammed 630 yılında 10 bin kişilik orduyla Mekke'ye yürüdü. Şehir neredeyse hiç dirençle karşılaşılmadan fethedildi ve Kâbe putlardan temizlenerek genel af ilan edildi.",
+            "highlightWords": [
+              "630 yılında",
+              "genel af ilan edildi"
+            ]
+          },
+          {
+            "label": "Kâbe'nin Temizlenmesi",
+            "text": "Mekke'nin fethinden hemen sonra Hz. Peygamber Kâbe'yi putlardan arındırarak tevhit inancını yeniden hâkim kıldı. Müşriklere karşı büyük bir hoşgörü gösterilerek intikam alınmadı ve tüm halka güven ortamı sağlandı.",
+            "highlightWords": [
+              "Mekke'nin fethinden",
+              "tevhit inancını"
+            ]
+          },
+          {
+            "label": "Evrensel Mesajın Yayılması",
+            "text": "Mekke'nin fethi ile birlikte İslamiyet Arap Yarımadası'nda en güçlü dönemine ulaştı. Çevre kabileler kitleler hâlinde İslam'ı seçerek Medine'deki merkezi yönetime bağlılıklarını bildirdiler.",
+            "highlightWords": [
+              "Mekke'nin fethi",
+              "İslamiyet"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5. Veda Haccı, Veda Hutbesi ve Hz. Muhammed'in Vefatı",
+        "subtitle": "Son hac ibadeti, evrensel ilkeler içeren hutbe ve Resulullah'ın ahirete irtihali.",
+        "themeColor": "emerald",
+        "items": [
+          {
+            "label": "Veda Haccı ve Hutbesi",
+            "text": "Hz. Muhammed hicretin onuncu yılında hac ibadetini yerine getirdi ve irat ettiği Veda Hutbesi ile evrensel mesajlar verdi. Kan davalarının yasaklandığı, insan haklarının ve kadın haklarının korunduğu bu hutbede birlik vurgusu yapıldı.",
+            "highlightWords": [
+              "hicretin onuncu yılında",
+              "Veda Hutbesi"
+            ]
+          },
+          {
+            "label": "İki Emanet",
+            "text": "Veda Hutbesi'nde Müslümanlara sıkı sarılmaları gereken iki emanet bırakıldığı duyuruldu. Hz. Muhammed ümmetine Allah'ın kitabı Kur'an-ı Kerim'i ve kendi sünnetini emanet ettiğini belirtti.",
+            "highlightWords": [
+              "iki emanet",
+              "Kur'an-ı Kerim'i ve kendi sünnetini"
+            ]
+          },
+          {
+            "label": "Vefatı ve Defni",
+            "text": "Veda Haccı'ndan sonra Medine'ye dönen Hz. Muhammed hastalandı ve 8 Haziran 632 tarihinde vefat etti. Sahabilerin derin üzüntü yaşadığı bu vefatın ardından Hz. Ebubekir'in teselli konuşmasıyla topluluk sakinleştirildi.",
+            "highlightWords": [
+              "8 Haziran 632",
+              "Hz. Ebubekir"
+            ]
+          },
+          {
+            "label": "Ahirete İrtihal",
+            "text": "Peygamber Efendimizin vefatıyla birlikte İslam'ın tebliğ süreci tamamlanmış oldu. Bıraktığı yüce miras, ashabı ve inananlar tarafından dünyevi ve ahiret saadetinin rehberi olarak sonraki nesillere aktarıldı.",
+            "highlightWords": [
+              "Peygamber Efendimizin",
+              "tebliğ süreci"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Medine Dönemindeki Başlıca Savaşların Karşılaştırması",
+      "headers": [
+        "Savaş Adı",
+        "Yılı",
+        "Taraflar ve Ordu",
+        "Sonucu ve Önemi"
+      ],
+      "rows": [
+        [
+          "Bedir Savaşı",
+          "624 yılı",
+          "305 Müslüman ile müşrik ordusu",
+          "Müslümanların zaferiyle sonuçlandı, yetmiş müşrik etkisiz hâle getirildi."
+        ],
+        [
+          "Uhud Savaşı",
+          "625 yılı",
+          "Müslümanlar ile 3000 kişilik Kureyş ordusu",
+          "Okçuların hatası sebebiyle zorluk yaşandı ve şehitler verildi."
+        ],
+        [
+          "Hendek Savaşı",
+          "627 yılı",
+          "İslam ordusu ile 10-12 bin kişilik müşrik birliği",
+          "Medine çevresine hendekler kazılarak başarılı bir savunma yapıldı."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "Muhacir ve Ensar Ayrımı",
+        "description": "Mekke'den Medine'ye göç eden müminlere muhacir, onlara evini ve malını açarak yardım eden Medineli yerlilere ise ensar denir."
+      },
+      {
+        "title": "Mescid-i Nebevi'nin İşlevleri",
+        "description": "Mescid-i Nebevi sadece ibadet edilen bir mabet olmayıp eğitim, adalet, sağlık ve devlet işlerinin yürütüldüğü çok yönlü bir merkezdir."
+      },
+      {
+        "title": "Hudeybiye Antlaşması'nın Niteliği",
+        "description": "İlk bakışta Müslümanların aleyhine gibi görünen Hudeybiye Antlaşması, müşriklerin İslam'ın gücünü tanımasını sağlayarak lehine dönmüştür."
+      },
+      {
+        "title": "Veda Hutbesi'nin Önemi",
+        "description": "Veda Hutbesi sadece bir veda konuşması değil; insan hakları, eşitlik, adalet ve kardeşlik ilkelerini içeren evrensel bir insanlık bildirgesidir."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Medine'ye Hicret ve Kardeşlik",
+        "points": [
+          "Yesrib şehri Hz. Muhammed'in düzenlemeleriyle Medine adını almıştır.",
+          "Muhacir ile ensar arasında muahat adı verilen kardeşlik bağı kurulmuştur.",
+          "Medine Sözleşmesi ile şehirdeki farklı inanç grupları barış içinde yaşamıştır."
+        ]
+      },
+      {
+        "groupTitle": "Eğitim ve Askerî Mücadeleler",
+        "points": [
+          "Mescid-i Nebevi ve Suffe bölümü ilim ve ibadet merkezi olarak hizmet vermiştir.",
+          "Mekkeli müşriklerle Bedir, Uhud ve Hendek savaşları yapılmıştır.",
+          "Hudeybiye Antlaşması ile İslamiyet'in yayılışı hız kazanmıştır."
+        ]
+      },
+      {
+        "groupTitle": "Fetih, Veda ve Vefat",
+        "points": [
+          "Mekke 630 yılında kan dökülmeden fethedilmiş ve genel af ilan edilmiştir.",
+          "Veda Hutbesi'nde Kur'an ve sünnet müminlere emanet olarak bırakılmıştır.",
+          "Hz. Muhammed 8 Haziran 632 tarihinde Medine'de vefat etmiştir."
+        ]
+      }
+    ],
+    "footerQuote": "Medine Dönemi; kardeşliğin, adaletin, ilimin ve barışın toplumsal hayata nasıl rehberlik ettiğinin en güzel örneğidir."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>3. Hz. Muhammed&#39;in (SAV) Daveti: Medine Dönemi — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 7. Sınıf<br/>Din Kültürü ve Ahlak Bilgisi</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">3. Hz. Muhammed&#39;in (SAV) Daveti: Medine Dönemi</div>\n        <div class=\"subtitle-banner\">✨ Hicret sonrasında Medine&#39;de gerçekleştirilen toplumsal, idari, hukuki ve askerî düzenlemelerin kapsamlı özeti.</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Kur&#39;an&#39;dan Mesaj:</strong> “İman edip hicret eden ve Allah yolunda cihad edenler ve (muhacirleri) barındırıp (onlara) yardım edenler var ya; işte onlar gerçek müminlerdir. Onlar için bağışlanma ve bol bir rızık vardır.” <em>(Enfâl suresi, 74. ayet)</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">12 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Yesrib</span>\n                <div>Medine şehrinin İslâmiyet&#39;ten önceki <mark>eski adı</mark> olup Hz. Muhammed&#39;in yaptığı düzenlemelerle Medinetü&#39;r-Resul adını almıştır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Muhacir</span>\n                <div>Müslüman oldukları için Mekkeli müşriklerin baskılarına maruz kalarak <mark>Mekke&#39;den Medine&#39;ye göç eden</mark> Müslümanlara verilen isimdir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Ensar</span>\n                <div>Mekke&#39;den gelen muhacir kardeşlerine evlerini, imkânlarını açarak her konuda <mark>yardım eden Medineli Müslümanlardır</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Muahat</span>\n                <div>Hz. Muhammed&#39;in toplumsal barışı ve ekonomik dayanışmayı sağlamak amacıyla ensar ile muhacir arasında kurduğu <mark>kardeşlik antlaşmasıdır</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Medine Sözleşmesi</span>\n                <div>Hz. Muhammed&#39;in Medine&#39;deki tüm inanç gruplarının hak ve özgürlüklerini güvence altına alarak imzaladığı <mark>yazılı toplumsal sözleşmedir</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Mescid-i Nebevi</span>\n                <div>Hz. Muhammed&#39;in Medine&#39;ye hicretinden sonra <mark>inşa ettiği</mark> ve ibadet merkezi olmanın yanı sıra birçok idari işlev gören mescittir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Suffe</span>\n                <div>Mescid-i Nebevi&#39;nin bitişiğinde yer alan, kimsesiz ve ilim tahsil etmek isteyen sahabilerin <mark>barınıp eğitim gördüğü</mark> bölümdür.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Ehlisuffe</span>\n                <div>Mescid-i Nebevi bitişindeki <mark>Suffe bölümünde kalarak</mark> hem ibadet eden hem de İslamî ilimleri öğrenen sahabilerdir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Hudeybiye Antlaşması</span>\n                <div>Müslümanlar ile Mekkeli müşrikler arasında <mark>628 yılında yapılan</mark> ve İslamiyet&#39;in barış yoluyla hızla yayılmasını sağlayan antlaşmadır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Veda Haccı</span>\n                <div>Hz. Muhammed&#39;in <mark>hicretin onuncu yılında</mark> hayatında ilk ve son kez yaptığı, ashabı ile vedalaştığı hac ibadetidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Veda Hutbesi</span>\n                <div>Hz. Muhammed&#39;in Veda Haccı sırasında irat ettiği, insan hakları ve <mark>evrensel mesajlar içeren</mark> tarihi konuşmasıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Ehlibeyt</span>\n                <div>Hz. Muhammed&#39;in aile bireylerini, <mark>ev halkını</mark> ve soyunu ifade etmek için kullanılan köklü bir terimdir.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. Medine&#39;de Toplumsal Düzenlemeler ve Kardeşlik</div>\n        <p class=\"sec-sub\">Hicret sonrasında Yesrib&#39;in Medine&#39;ye dönüşümü ve toplumsal barışın tesisi.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>Yesrib&#39;in Medine Oluşu:</strong> Medine şehrinin <mark>eski adı Yesrib</mark> idi. Hz. Muhammed&#39;in yaptığı köklü düzenlemeler burayı modern bir şehir hâline getirdiği için buraya peygamber şehri anlamına gelen <mark>Medinetü&#39;r-Resul</mark> de denilmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>Ensar ve Muhacir Kardeşliği:</strong> Hz. Muhammed Medine&#39;de toplumsal huzuru sağlamak için Mekke&#39;den göç eden muhacirler ile Medineli Müslümanlar olan ensar arasında <mark>muahat</mark> adı verilen kardeşliği kurdu. Bu sayede kabilecilik anlayışının yerini <mark>din kardeşliği</mark> aldı.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Örnek Fedakârlıklar:</strong> Medineli ensar, evlerini ve mallarını muhacir kardeşleriyle içtenlikle paylaştı. Örneğin zengin sahabilerden <mark>Sad bin Rebi</mark> mal varlığının yarısını bağışlamayı teklif etmiş, ancak <mark>Abdurrahman bin Avf</mark> bunu kabul etmeyerek ticaret yapmayı tercih etmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Medine Sözleşmesi:</strong> Hz. Muhammed Medine&#39;deki Evs ve Hazrec kabileleri ile Yahudi grupları barıştırarak şehirdeki tüm inanç topluluklarını kapsayan yazılı bir antlaşma yaptı. <mark>Medine Sözleşmesi</mark> şehrin <mark>güvenliğini</mark> ve ortak savunmasını güvence altına aldı.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">5</div>\n                <div class=\"list-content\"><strong>Hukuki Güvence:</strong> <mark>Medine Sözleşmesi</mark> ile şehirde yaşayan her topluluğun inanç ve yaşam hürriyeti teminat altına alındı. Bu sözleşme, farklı din ve kabilelerin bir arada <mark>barış içinde</mark> yaşamasının en somut tarihi belgesidir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. Mescid-i Nebevi ve Eğitim Faaliyetleri</div>\n        <p class=\"sec-sub\">İslam toplumunun kalbi olan Mescid-i Nebevi&#39;nin inşası ve çok yönlü işlevleri.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>Mescid-i Nebevi&#39;nin İnşası:</strong> Hz. Muhammed Medine&#39;ye ulaştıktan sonra Müslümanların ibadet edebileceği bir mescit yaptırmak istedi. <mark>Devenin çöktüğü</mark> arsa yetim çocuklardan satın alınarak yapımına başlandı ve <mark>yedi ay süren</mark> inşaatında Hz. Peygamber bizzat çalıştı.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>Suffe ve İlim Eğitimi:</strong> Medine&#39;de evi olmayan ve ilim öğrenmek isteyen sahabilerin barınması için mescidin bitişiğine <mark>Suffe</mark> adı verilen bir bölüm yapıldı. Burada kalan <mark>ehlisuffe</mark> hem ibadet etti hem de İslam&#39;ı öğrenerek civar kabilelere öğretmen olarak gönderildi.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>Çok Yönlü İşlevler:</strong> Mescid-i Nebevi yalnızca <mark>ibadet edilen</mark> bir yer olmayıp aynı zamanda <mark>eğitim, yönetim</mark>, adalet ve sağlık merkezi olarak kullanıldı. Yaralıların tedavisi yapıldı, elçiler ağırlandı ve siyasi kararlar bu merkezde alındı.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>Hz. Peygamber&#39;in Odaları:</strong> <mark>Mescid-i Nebevi</mark>&#39;nin duvarına bitişik şekilde Hz. Muhammed ve ailesi için odalar inşa edildi. Hicretin ilk günlerinde <mark>Ebu Eyyüb Ensari</mark>&#39;nin evinde misafir kalan Resulullah, mescidin tamamlanmasıyla bu odalara taşındı.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. Mekkeli Müşriklerle Yapılan Savaşlar ve Hudeybiye</div>\n        <p class=\"sec-sub\">Müslümanların haklarını savunmak için gerçekleştirdiği kritik askerî ve diplomatik adımlar.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>Bedir Savaşı:</strong> Mekkeli müşriklerin Müslümanların mallarına el koyması üzerine <mark>624 yılında</mark> 305 kişilik Müslüman ordusu ile müşrikler arasında <mark>Bedir Savaşı</mark> yapıldı. Müslümanların zaferiyle sonuçlanan bu savaşta düşman ağır kayıplar verdi.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Uhud ve Hendek Savaşları:</strong> Bedir&#39;in intikamını almak isteyen müşriklerle 625 yılında <mark>Uhud Savaşı</mark> yapıldı ve okçuların hatası sebebiyle kayıp verildi. 627 yılında ise Medine&#39;yi kuşatan müşriklere karşı Selman Farisi&#39;nin teklifiyle hendekler kazılarak başarılı bir savunma yapıldı.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>Hudeybiye Antlaşması:</strong> Müslümanlar <mark>628 yılında</mark> Kâbe&#39;yi ziyaret etmek amacıyla yola çıktı ve Hudeybiye&#39;de müşriklerle barış antlaşması imzaladı. İlk bakışta aleyhe gibi görünen bu antlaşma sayesinde İslamiyet Arap Yarımadası&#39;nda hızla yayıldı.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>Askerî Güvenliğin Sağlanması:</strong> <mark>Medine Dönemi</mark>&#39;nde gerçekleşen bu gazveler, İslam toplumunun dış tehditlere karşı korunmasında ve <mark>siyasi varlığının</mark> resmen tanınmasında hayati bir rol oynamıştır. Müslümanlar her zorlukta birlik ve beraberlik içinde hareket etmiştir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. Mekke&#39;nin Fethi ve İslam&#39;a Davet Mektupları</div>\n        <p class=\"sec-sub\">Mekke&#39;nin kan dökülmeden alınması ve çevre devletlere gönderilen evrensel elçiler.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>Mektuplar ve Diplomatik Adımlar:</strong> Hudeybiye&#39;den sonra Hz. Muhammed devlet başkanlarına <mark>Muhammed Resulullah</mark> mühürlü <mark>davet mektupları</mark> gönderdi. Sasani, Bizans, Habeşistan ve Mısır gibi merkezlere ulaşan bu mektuplara bazı liderler olumlu cevap verirken bazıları reddetti.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Mekke&#39;nin Fethi:</strong> Müşriklerin Hudeybiye Antlaşması&#39;nı bozması üzerine Hz. Muhammed <mark>630 yılında</mark> 10 bin kişilik orduyla Mekke&#39;ye yürüdü. Şehir neredeyse hiç dirençle karşılaşılmadan fethedildi ve Kâbe putlardan temizlenerek <mark>genel af ilan edildi</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Kâbe&#39;nin Temizlenmesi:</strong> <mark>Mekke&#39;nin fethinden</mark> hemen sonra Hz. Peygamber Kâbe&#39;yi putlardan arındırarak <mark>tevhit inancını</mark> yeniden hâkim kıldı. Müşriklere karşı büyük bir hoşgörü gösterilerek intikam alınmadı ve tüm halka güven ortamı sağlandı.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>Evrensel Mesajın Yayılması:</strong> <mark>Mekke&#39;nin fethi</mark> ile birlikte <mark>İslamiyet</mark> Arap Yarımadası&#39;nda en güçlü dönemine ulaştı. Çevre kabileler kitleler hâlinde İslam&#39;ı seçerek Medine&#39;deki merkezi yönetime bağlılıklarını bildirdiler.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-green\">\n        <div class=\"box-title\">📌 5. Veda Haccı, Veda Hutbesi ve Hz. Muhammed&#39;in Vefatı</div>\n        <p class=\"sec-sub\">Son hac ibadeti, evrensel ilkeler içeren hutbe ve Resulullah&#39;ın ahirete irtihali.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">1</div>\n                <div class=\"list-content\"><strong>Veda Haccı ve Hutbesi:</strong> Hz. Muhammed <mark>hicretin onuncu yılında</mark> hac ibadetini yerine getirdi ve irat ettiği <mark>Veda Hutbesi</mark> ile evrensel mesajlar verdi. Kan davalarının yasaklandığı, insan haklarının ve kadın haklarının korunduğu bu hutbede birlik vurgusu yapıldı.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">2</div>\n                <div class=\"list-content\"><strong>İki Emanet:</strong> Veda Hutbesi&#39;nde Müslümanlara sıkı sarılmaları gereken <mark>iki emanet</mark> bırakıldığı duyuruldu. Hz. Muhammed ümmetine Allah&#39;ın kitabı <mark>Kur&#39;an-ı Kerim&#39;i ve kendi sünnetini</mark> emanet ettiğini belirtti.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">3</div>\n                <div class=\"list-content\"><strong>Vefatı ve Defni:</strong> Veda Haccı&#39;ndan sonra Medine&#39;ye dönen Hz. Muhammed hastalandı ve <mark>8 Haziran 632</mark> tarihinde vefat etti. Sahabilerin derin üzüntü yaşadığı bu vefatın ardından <mark>Hz. Ebubekir</mark>&#39;in teselli konuşmasıyla topluluk sakinleştirildi.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">4</div>\n                <div class=\"list-content\"><strong>Ahirete İrtihal:</strong> <mark>Peygamber Efendimizin</mark> vefatıyla birlikte İslam&#39;ın <mark>tebliğ süreci</mark> tamamlanmış oldu. Bıraktığı yüce miras, ashabı ve inananlar tarafından dünyevi ve ahiret saadetinin rehberi olarak sonraki nesillere aktarıldı.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 Medine Dönemindeki Başlıca Savaşların Karşılaştırması</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>Savaş Adı</th><th>Yılı</th><th>Taraflar ve Ordu</th><th>Sonucu ve Önemi</th></tr></thead>\n              <tbody><tr><td>Bedir Savaşı</td><td>624 yılı</td><td>305 Müslüman ile müşrik ordusu</td><td>Müslümanların zaferiyle sonuçlandı, yetmiş müşrik etkisiz hâle getirildi.</td></tr><tr><td>Uhud Savaşı</td><td>625 yılı</td><td>Müslümanlar ile 3000 kişilik Kureyş ordusu</td><td>Okçuların hatası sebebiyle zorluk yaşandı ve şehitler verildi.</td></tr><tr><td>Hendek Savaşı</td><td>627 yılı</td><td>İslam ordusu ile 10-12 bin kişilik müşrik birliği</td><td>Medine çevresine hendekler kazılarak başarılı bir savunma yapıldı.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>Muhacir ve Ensar Ayrımı:</strong> Mekke&#39;den Medine&#39;ye göç eden müminlere muhacir, onlara evini ve malını açarak yardım eden Medineli yerlilere ise ensar denir.</div><div class=\"trap-card\"><strong>Mescid-i Nebevi&#39;nin İşlevleri:</strong> Mescid-i Nebevi sadece ibadet edilen bir mabet olmayıp eğitim, adalet, sağlık ve devlet işlerinin yürütüldüğü çok yönlü bir merkezdir.</div><div class=\"trap-card\"><strong>Hudeybiye Antlaşması&#39;nın Niteliği:</strong> İlk bakışta Müslümanların aleyhine gibi görünen Hudeybiye Antlaşması, müşriklerin İslam&#39;ın gücünü tanımasını sağlayarak lehine dönmüştür.</div><div class=\"trap-card\"><strong>Veda Hutbesi&#39;nin Önemi:</strong> Veda Hutbesi sadece bir veda konuşması değil; insan hakları, eşitlik, adalet ve kardeşlik ilkelerini içeren evrensel bir insanlık bildirgesidir.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“Medine Dönemi; kardeşliğin, adaletin, ilimin ve barışın toplumsal hayata nasıl rehberlik ettiğinin en güzel örneğidir.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"topic\",\"header\":{\"grade\":\"7. Sınıf\",\"courseTitle\":\"Din Kültürü ve Ahlak Bilgisi\",\"unitTitle\":\"4.ÜNİTE – Peygamber Olarak Hz. Muhammed\",\"title\":\"3. Hz. Muhammed'in (SAV) Daveti: Medine Dönemi\",\"subtitle\":\"Hicret sonrasında Medine'de gerçekleştirilen toplumsal, idari, hukuki ve askerî düzenlemelerin kapsamlı özeti.\",\"mottoOrQuote\":{\"label\":\"Kur'an'dan Mesaj\",\"text\":\"İman edip hicret eden ve Allah yolunda cihad edenler ve (muhacirleri) barındırıp (onlara) yardım edenler var ya; işte onlar gerçek müminlerdir. Onlar için bağışlanma ve bol bir rızık vardır.\",\"source\":\"Enfâl suresi, 74. ayet\"}},\"concepts\":[{\"term\":\"Yesrib\",\"definition\":\"Medine şehrinin İslâmiyet'ten önceki eski adı olup Hz. Muhammed'in yaptığı düzenlemelerle Medinetü'r-Resul adını almıştır.\",\"highlightKeyword\":\"eski adı\",\"color\":\"amber\"},{\"term\":\"Muhacir\",\"definition\":\"Müslüman oldukları için Mekkeli müşriklerin baskılarına maruz kalarak Mekke'den Medine'ye göç eden Müslümanlara verilen isimdir.\",\"highlightKeyword\":\"Mekke'den Medine'ye göç eden\",\"color\":\"emerald\"},{\"term\":\"Ensar\",\"definition\":\"Mekke'den gelen muhacir kardeşlerine evlerini, imkânlarını açarak her konuda yardım eden Medineli Müslümanlardır.\",\"highlightKeyword\":\"yardım eden Medineli Müslümanlardır\",\"color\":\"sky\"},{\"term\":\"Muahat\",\"definition\":\"Hz. Muhammed'in toplumsal barışı ve ekonomik dayanışmayı sağlamak amacıyla ensar ile muhacir arasında kurduğu kardeşlik antlaşmasıdır.\",\"highlightKeyword\":\"kardeşlik antlaşmasıdır\",\"color\":\"rose\"},{\"term\":\"Medine Sözleşmesi\",\"definition\":\"Hz. Muhammed'in Medine'deki tüm inanç gruplarının hak ve özgürlüklerini güvence altına alarak imzaladığı yazılı toplumsal sözleşmedir.\",\"highlightKeyword\":\"yazılı toplumsal sözleşmedir\",\"color\":\"violet\"},{\"term\":\"Mescid-i Nebevi\",\"definition\":\"Hz. Muhammed'in Medine'ye hicretinden sonra inşa ettiği ve ibadet merkezi olmanın yanı sıra birçok idari işlev gören mescittir.\",\"highlightKeyword\":\"inşa ettiği\",\"color\":\"orange\"},{\"term\":\"Suffe\",\"definition\":\"Mescid-i Nebevi'nin bitişiğinde yer alan, kimsesiz ve ilim tahsil etmek isteyen sahabilerin barınıp eğitim gördüğü bölümdür.\",\"highlightKeyword\":\"barınıp eğitim gördüğü\",\"color\":\"amber\"},{\"term\":\"Ehlisuffe\",\"definition\":\"Mescid-i Nebevi bitişindeki Suffe bölümünde kalarak hem ibadet eden hem de İslamî ilimleri öğrenen sahabilerdir.\",\"highlightKeyword\":\"Suffe bölümünde kalarak\",\"color\":\"emerald\"},{\"term\":\"Hudeybiye Antlaşması\",\"definition\":\"Müslümanlar ile Mekkeli müşrikler arasında 628 yılında yapılan ve İslamiyet'in barış yoluyla hızla yayılmasını sağlayan antlaşmadır.\",\"highlightKeyword\":\"628 yılında yapılan\",\"color\":\"sky\"},{\"term\":\"Veda Haccı\",\"definition\":\"Hz. Muhammed'in hicretin onuncu yılında hayatında ilk ve son kez yaptığı, ashabı ile vedalaştığı hac ibadetidir.\",\"highlightKeyword\":\"hicretin onuncu yılında\",\"color\":\"rose\"},{\"term\":\"Veda Hutbesi\",\"definition\":\"Hz. Muhammed'in Veda Haccı sırasında irat ettiği, insan hakları ve evrensel mesajlar içeren tarihi konuşmasıdır.\",\"highlightKeyword\":\"evrensel mesajlar içeren\",\"color\":\"violet\"},{\"term\":\"Ehlibeyt\",\"definition\":\"Hz. Muhammed'in aile bireylerini, ev halkını ve soyunu ifade etmek için kullanılan köklü bir terimdir.\",\"highlightKeyword\":\"ev halkını\",\"color\":\"orange\"}],\"sections\":[{\"title\":\"1. Medine'de Toplumsal Düzenlemeler ve Kardeşlik\",\"subtitle\":\"Hicret sonrasında Yesrib'in Medine'ye dönüşümü ve toplumsal barışın tesisi.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"Yesrib'in Medine Oluşu\",\"text\":\"Medine şehrinin eski adı Yesrib idi. Hz. Muhammed'in yaptığı köklü düzenlemeler burayı modern bir şehir hâline getirdiği için buraya peygamber şehri anlamına gelen Medinetü'r-Resul de denilmiştir.\",\"highlightWords\":[\"eski adı Yesrib\",\"Medinetü'r-Resul\"]},{\"label\":\"Ensar ve Muhacir Kardeşliği\",\"text\":\"Hz. Muhammed Medine'de toplumsal huzuru sağlamak için Mekke'den göç eden muhacirler ile Medineli Müslümanlar olan ensar arasında muahat adı verilen kardeşliği kurdu. Bu sayede kabilecilik anlayışının yerini din kardeşliği aldı.\",\"highlightWords\":[\"muahat\",\"din kardeşliği\"]},{\"label\":\"Örnek Fedakârlıklar\",\"text\":\"Medineli ensar, evlerini ve mallarını muhacir kardeşleriyle içtenlikle paylaştı. Örneğin zengin sahabilerden Sad bin Rebi mal varlığının yarısını bağışlamayı teklif etmiş, ancak Abdurrahman bin Avf bunu kabul etmeyerek ticaret yapmayı tercih etmiştir.\",\"highlightWords\":[\"Sad bin Rebi\",\"Abdurrahman bin Avf\"]},{\"label\":\"Medine Sözleşmesi\",\"text\":\"Hz. Muhammed Medine'deki Evs ve Hazrec kabileleri ile Yahudi grupları barıştırarak şehirdeki tüm inanç topluluklarını kapsayan yazılı bir antlaşma yaptı. Medine Sözleşmesi şehrin güvenliğini ve ortak savunmasını güvence altına aldı.\",\"highlightWords\":[\"Medine Sözleşmesi\",\"güvenliğini\"]},{\"label\":\"Hukuki Güvence\",\"text\":\"Medine Sözleşmesi ile şehirde yaşayan her topluluğun inanç ve yaşam hürriyeti teminat altına alındı. Bu sözleşme, farklı din ve kabilelerin bir arada barış içinde yaşamasının en somut tarihi belgesidir.\",\"highlightWords\":[\"Medine Sözleşmesi\",\"barış içinde\"]}]},{\"title\":\"2. Mescid-i Nebevi ve Eğitim Faaliyetleri\",\"subtitle\":\"İslam toplumunun kalbi olan Mescid-i Nebevi'nin inşası ve çok yönlü işlevleri.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"Mescid-i Nebevi'nin İnşası\",\"text\":\"Hz. Muhammed Medine'ye ulaştıktan sonra Müslümanların ibadet edebileceği bir mescit yaptırmak istedi. Devenin çöktüğü arsa yetim çocuklardan satın alınarak yapımına başlandı ve yedi ay süren inşaatında Hz. Peygamber bizzat çalıştı.\",\"highlightWords\":[\"devenin çöktüğü\",\"yedi ay süren\"]},{\"label\":\"Suffe ve İlim Eğitimi\",\"text\":\"Medine'de evi olmayan ve ilim öğrenmek isteyen sahabilerin barınması için mescidin bitişiğine Suffe adı verilen bir bölüm yapıldı. Burada kalan ehlisuffe hem ibadet etti hem de İslam'ı öğrenerek civar kabilelere öğretmen olarak gönderildi.\",\"highlightWords\":[\"Suffe\",\"ehlisuffe\"]},{\"label\":\"Çok Yönlü İşlevler\",\"text\":\"Mescid-i Nebevi yalnızca ibadet edilen bir yer olmayıp aynı zamanda eğitim, yönetim, adalet ve sağlık merkezi olarak kullanıldı. Yaralıların tedavisi yapıldı, elçiler ağırlandı ve siyasi kararlar bu merkezde alındı.\",\"highlightWords\":[\"ibadet edilen\",\"eğitim, yönetim\"]},{\"label\":\"Hz. Peygamber'in Odaları\",\"text\":\"Mescid-i Nebevi'nin duvarına bitişik şekilde Hz. Muhammed ve ailesi için odalar inşa edildi. Hicretin ilk günlerinde Ebu Eyyüb Ensari'nin evinde misafir kalan Resulullah, mescidin tamamlanmasıyla bu odalara taşındı.\",\"highlightWords\":[\"Mescid-i Nebevi\",\"Ebu Eyyüb Ensari\"]}]},{\"title\":\"3. Mekkeli Müşriklerle Yapılan Savaşlar ve Hudeybiye\",\"subtitle\":\"Müslümanların haklarını savunmak için gerçekleştirdiği kritik askerî ve diplomatik adımlar.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Bedir Savaşı\",\"text\":\"Mekkeli müşriklerin Müslümanların mallarına el koyması üzerine 624 yılında 305 kişilik Müslüman ordusu ile müşrikler arasında Bedir Savaşı yapıldı. Müslümanların zaferiyle sonuçlanan bu savaşta düşman ağır kayıplar verdi.\",\"highlightWords\":[\"624 yılında\",\"Bedir Savaşı\"]},{\"label\":\"Uhud ve Hendek Savaşları\",\"text\":\"Bedir'in intikamını almak isteyen müşriklerle 625 yılında Uhud Savaşı yapıldı ve okçuların hatası sebebiyle kayıp verildi. 627 yılında ise Medine'yi kuşatan müşriklere karşı Selman Farisi'nin teklifiyle hendekler kazılarak başarılı bir savunma yapıldı.\",\"highlightWords\":[\"Uhud Savaşı\"]},{\"label\":\"Hudeybiye Antlaşması\",\"text\":\"Müslümanlar 628 yılında Kâbe'yi ziyaret etmek amacıyla yola çıktı ve Hudeybiye'de müşriklerle barış antlaşması imzaladı. İlk bakışta aleyhe gibi görünen bu antlaşma sayesinde İslamiyet Arap Yarımadası'nda hızla yayıldı.\",\"highlightWords\":[\"628 yılında\"]},{\"label\":\"Askerî Güvenliğin Sağlanması\",\"text\":\"Medine Dönemi'nde gerçekleşen bu gazveler, İslam toplumunun dış tehditlere karşı korunmasında ve siyasi varlığının resmen tanınmasında hayati bir rol oynamıştır. Müslümanlar her zorlukta birlik ve beraberlik içinde hareket etmiştir.\",\"highlightWords\":[\"Medine Dönemi\",\"siyasi varlığının\"]}]},{\"title\":\"4. Mekke'nin Fethi ve İslam'a Davet Mektupları\",\"subtitle\":\"Mekke'nin kan dökülmeden alınması ve çevre devletlere gönderilen evrensel elçiler.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"Mektuplar ve Diplomatik Adımlar\",\"text\":\"Hudeybiye'den sonra Hz. Muhammed devlet başkanlarına Muhammed Resulullah mühürlü davet mektupları gönderdi. Sasani, Bizans, Habeşistan ve Mısır gibi merkezlere ulaşan bu mektuplara bazı liderler olumlu cevap verirken bazıları reddetti.\",\"highlightWords\":[\"Muhammed Resulullah\",\"davet mektupları\"]},{\"label\":\"Mekke'nin Fethi\",\"text\":\"Müşriklerin Hudeybiye Antlaşması'nı bozması üzerine Hz. Muhammed 630 yılında 10 bin kişilik orduyla Mekke'ye yürüdü. Şehir neredeyse hiç dirençle karşılaşılmadan fethedildi ve Kâbe putlardan temizlenerek genel af ilan edildi.\",\"highlightWords\":[\"630 yılında\",\"genel af ilan edildi\"]},{\"label\":\"Kâbe'nin Temizlenmesi\",\"text\":\"Mekke'nin fethinden hemen sonra Hz. Peygamber Kâbe'yi putlardan arındırarak tevhit inancını yeniden hâkim kıldı. Müşriklere karşı büyük bir hoşgörü gösterilerek intikam alınmadı ve tüm halka güven ortamı sağlandı.\",\"highlightWords\":[\"Mekke'nin fethinden\",\"tevhit inancını\"]},{\"label\":\"Evrensel Mesajın Yayılması\",\"text\":\"Mekke'nin fethi ile birlikte İslamiyet Arap Yarımadası'nda en güçlü dönemine ulaştı. Çevre kabileler kitleler hâlinde İslam'ı seçerek Medine'deki merkezi yönetime bağlılıklarını bildirdiler.\",\"highlightWords\":[\"Mekke'nin fethi\",\"İslamiyet\"]}]},{\"title\":\"5. Veda Haccı, Veda Hutbesi ve Hz. Muhammed'in Vefatı\",\"subtitle\":\"Son hac ibadeti, evrensel ilkeler içeren hutbe ve Resulullah'ın ahirete irtihali.\",\"themeColor\":\"emerald\",\"items\":[{\"label\":\"Veda Haccı ve Hutbesi\",\"text\":\"Hz. Muhammed hicretin onuncu yılında hac ibadetini yerine getirdi ve irat ettiği Veda Hutbesi ile evrensel mesajlar verdi. Kan davalarının yasaklandığı, insan haklarının ve kadın haklarının korunduğu bu hutbede birlik vurgusu yapıldı.\",\"highlightWords\":[\"hicretin onuncu yılında\",\"Veda Hutbesi\"]},{\"label\":\"İki Emanet\",\"text\":\"Veda Hutbesi'nde Müslümanlara sıkı sarılmaları gereken iki emanet bırakıldığı duyuruldu. Hz. Muhammed ümmetine Allah'ın kitabı Kur'an-ı Kerim'i ve kendi sünnetini emanet ettiğini belirtti.\",\"highlightWords\":[\"iki emanet\",\"Kur'an-ı Kerim'i ve kendi sünnetini\"]},{\"label\":\"Vefatı ve Defni\",\"text\":\"Veda Haccı'ndan sonra Medine'ye dönen Hz. Muhammed hastalandı ve 8 Haziran 632 tarihinde vefat etti. Sahabilerin derin üzüntü yaşadığı bu vefatın ardından Hz. Ebubekir'in teselli konuşmasıyla topluluk sakinleştirildi.\",\"highlightWords\":[\"8 Haziran 632\",\"Hz. Ebubekir\"]},{\"label\":\"Ahirete İrtihal\",\"text\":\"Peygamber Efendimizin vefatıyla birlikte İslam'ın tebliğ süreci tamamlanmış oldu. Bıraktığı yüce miras, ashabı ve inananlar tarafından dünyevi ve ahiret saadetinin rehberi olarak sonraki nesillere aktarıldı.\",\"highlightWords\":[\"Peygamber Efendimizin\",\"tebliğ süreci\"]}]}],\"comparisonTable\":{\"title\":\"Medine Dönemindeki Başlıca Savaşların Karşılaştırması\",\"headers\":[\"Savaş Adı\",\"Yılı\",\"Taraflar ve Ordu\",\"Sonucu ve Önemi\"],\"rows\":[[\"Bedir Savaşı\",\"624 yılı\",\"305 Müslüman ile müşrik ordusu\",\"Müslümanların zaferiyle sonuçlandı, yetmiş müşrik etkisiz hâle getirildi.\"],[\"Uhud Savaşı\",\"625 yılı\",\"Müslümanlar ile 3000 kişilik Kureyş ordusu\",\"Okçuların hatası sebebiyle zorluk yaşandı ve şehitler verildi.\"],[\"Hendek Savaşı\",\"627 yılı\",\"İslam ordusu ile 10-12 bin kişilik müşrik birliği\",\"Medine çevresine hendekler kazılarak başarılı bir savunma yapıldı.\"]]},\"criticalPoints\":[{\"title\":\"Muhacir ve Ensar Ayrımı\",\"description\":\"Mekke'den Medine'ye göç eden müminlere muhacir, onlara evini ve malını açarak yardım eden Medineli yerlilere ise ensar denir.\"},{\"title\":\"Mescid-i Nebevi'nin İşlevleri\",\"description\":\"Mescid-i Nebevi sadece ibadet edilen bir mabet olmayıp eğitim, adalet, sağlık ve devlet işlerinin yürütüldüğü çok yönlü bir merkezdir.\"},{\"title\":\"Hudeybiye Antlaşması'nın Niteliği\",\"description\":\"İlk bakışta Müslümanların aleyhine gibi görünen Hudeybiye Antlaşması, müşriklerin İslam'ın gücünü tanımasını sağlayarak lehine dönmüştür.\"},{\"title\":\"Veda Hutbesi'nin Önemi\",\"description\":\"Veda Hutbesi sadece bir veda konuşması değil; insan hakları, eşitlik, adalet ve kardeşlik ilkelerini içeren evrensel bir insanlık bildirgesidir.\"}],\"notebookNotes\":[{\"groupTitle\":\"Medine'ye Hicret ve Kardeşlik\",\"points\":[\"Yesrib şehri Hz. Muhammed'in düzenlemeleriyle Medine adını almıştır.\",\"Muhacir ile ensar arasında muahat adı verilen kardeşlik bağı kurulmuştur.\",\"Medine Sözleşmesi ile şehirdeki farklı inanç grupları barış içinde yaşamıştır.\"]},{\"groupTitle\":\"Eğitim ve Askerî Mücadeleler\",\"points\":[\"Mescid-i Nebevi ve Suffe bölümü ilim ve ibadet merkezi olarak hizmet vermiştir.\",\"Mekkeli müşriklerle Bedir, Uhud ve Hendek savaşları yapılmıştır.\",\"Hudeybiye Antlaşması ile İslamiyet'in yayılışı hız kazanmıştır.\"]},{\"groupTitle\":\"Fetih, Veda ve Vefat\",\"points\":[\"Mekke 630 yılında kan dökülmeden fethedilmiş ve genel af ilan edilmiştir.\",\"Veda Hutbesi'nde Kur'an ve sünnet müminlere emanet olarak bırakılmıştır.\",\"Hz. Muhammed 8 Haziran 632 tarihinde Medine'de vefat etmiştir.\"]}],\"footerQuote\":\"Medine Dönemi; kardeşliğin, adaletin, ilimin ve barışın toplumsal hayata nasıl rehberlik ettiğinin en güzel örneğidir.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T15:15:16.053Z"
+}

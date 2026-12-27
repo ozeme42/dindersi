@@ -1,525 +1,401 @@
 <!DOCTYPE html>
-<html lang="tr" class="scroll-smooth">
+<html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>7. Sınıf Din Kültürü - Melek ve Ahiret İnancının İnsana Kazandırdıkları</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- FontAwesome CDN -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Plus Jakarta Sans', 'sans-serif'],
-                        arabic: ['Amiri', 'serif'],
-                    },
-                    colors: {
-                        meb: {
-                            blue: '#003366',
-                            red: '#e30613',
-                            gold: '#d4af37',
-                            emerald: '#059669',
-                            teal: '#0d9488',
-                            slate: '#0f172a'
-                        }
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        .glass-card {
-            background: rgba(255, 255, 255, 0.95);
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(226, 232, 240, 0.8);
-        }
-        .active-tab {
-            background-color: #0d9488 !important;
-            color: #ffffff !important;
-            box-shadow: 0 4px 12px rgba(13, 148, 136, 0.3);
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3. Melek ve Ahiret İnancının İnsana Kazandırdıkları — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
 </head>
-<body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col justify-between selection:bg-teal-500 selection:text-white">
-
-    <!-- HEADER / AKILLI TAHTA ÜST BARI -->
-    <header class="bg-gradient-to-r from-teal-900 via-teal-800 to-slate-900 text-white shadow-xl sticky top-0 z-50 border-b border-teal-600/30">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
-                <div class="flex items-center space-x-4">
-                    <div class="w-12 h-12 rounded-2xl bg-teal-500/20 border border-teal-400/30 flex items-center justify-center text-teal-300 text-2xl shadow-inner">
-                        <i class="fa-solid font-bold fa-book-quran"></i>
-                    </div>
-                    <div>
-                        <div class="flex items-center space-x-2 text-xs font-semibold tracking-wider text-teal-300 uppercase">
-                            <span>MEB 7. Sınıf</span>
-                            <span>•</span>
-                            <span>1. Ünite: Melek ve Ahiret İnancı</span>
-                        </div>
-                        <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight text-white">
-                            1.3. Melek ve Ahiret İnancının İnsana Kazandırdıkları
-                        </h1>
-                    </div>
-                </div>
-                
-                <!-- Hızlı Bilgi Rozetleri -->
-                <div class="flex items-center gap-2 text-xs font-medium">
-                    <span class="px-3 py-1.5 rounded-xl bg-teal-950/80 border border-teal-700/50 text-teal-200 flex items-center gap-1.5">
-                        <i class="fa-solid fa-chalkboard-user text-teal-400"></i> Akıllı Tahta Modu
-                    </span>
-                    <span class="px-3 py-1.5 rounded-xl bg-amber-500/20 border border-amber-500/40 text-amber-200 flex items-center gap-1.5">
-                        <i class="fa-solid fa-star text-amber-400"></i> DERS ÖZETİ
-                    </span>
-                </div>
-            </div>
-        </div>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Din Kültürü ve Ahlak Bilgisi</div>
+      <div class="title-area">
+        <div class="title-banner">3. Melek ve Ahiret İnancının İnsana Kazandırdıkları</div>
+        <div class="subtitle-banner">✨ Melek ve ahiret inancının insan davranışlarına, ahlakına ve iç huzuruna olumlu etkileri.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Temel İlke:</strong> “Ey iman edenler! Allah için hakkı titizlikle ayakta tutan, adalet ile şahitlik eden kimseler olun. Bir topluma olan kininiz, sakın ha sizi adaletsizliğe itmesin.” <em>(Mâide suresi, 8. ayet)</em></div>
     </header>
-
-    <!-- ANA İÇERİK KONTEYNERİ -->
-    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-grow space-y-8">
-
-        <!-- NAVİGASYON SEKMELERİ -->
-        <div class="flex flex-wrap gap-2 p-1.5 bg-slate-200/80 rounded-2xl border border-slate-300/70 shadow-inner">
-            <button onclick="switchTab('ozet')" id="tab-ozet" class="tab-btn active-tab flex-1 min-w-[140px] sm:min-w-0 py-3 px-4 rounded-xl font-bold text-sm transition-all duration-200 flex items-center justify-center gap-2 text-slate-700">
-                <i class="fa-solid fa-layer-group"></i> 1. Konu Özeti
-            </button>
-            <button onclick="switchTab('ayet-hadis')" id="tab-ayet-hadis" class="tab-btn flex-1 min-w-[140px] sm:min-w-0 py-3 px-4 rounded-xl font-bold text-sm transition-all duration-200 flex items-center justify-center gap-2 text-slate-700 hover:bg-white/60">
-                <i class="fa-solid fa-quote-left"></i> 2. Ayet & Hadis Kutusu
-            </button>
-            <button onclick="switchTab('ornek-olay')" id="tab-ornek-olay" class="tab-btn flex-1 min-w-[140px] sm:min-w-0 py-3 px-4 rounded-xl font-bold text-sm transition-all duration-200 flex items-center justify-center gap-2 text-slate-700 hover:bg-white/60">
-                <i class="fa-solid fa-newspaper"></i> 3. Örnek Olay (Almanya)
-            </button>
-            <button onclick="switchTab('etkinlikler')" id="tab-etkinlikler" class="tab-btn flex-1 min-w-[140px] sm:min-w-0 py-3 px-4 rounded-xl font-bold text-sm transition-all duration-200 flex items-center justify-center gap-2 text-slate-700 hover:bg-white/60">
-                <i class="fa-solid fa-pen-to-square"></i> 4. Akıl Yürütme & Tamamlama
-            </button>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">12 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Melek İnancı</span>
+                <div>Allah&#39;ın melekleri yarattığına ve onların insan davranışlarını kaydettiğine inanmaktır. Bu inanç insanı <mark>kötülüklerden korur</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Ahiret İnancı</span>
+                <div>Dünya hayatından sonra başlayacak olan sonsuz yaşama inanmayı ifade eder. İnsanın <mark>yaşamını anlamlandırarak</mark> ona gelecek ümidi verir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Sorumluluk Bilinci</span>
+                <div>Kişinin yaptığı her davranışın melekler tarafından kaydedildiğini ve hesabının verileceğini fark etmesidir. İnsanı <mark>otokontrol sahibi</mark> yapar.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">İhsan</span>
+                <div>İşini ve ibadetini <mark>en güzel şekilde</mark>, Allah&#39;ın gördüğü bilinciyle yapma durumudur. Yüce Allah iyi işleri en güzel yapanları sever.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Adalet</span>
+                <div>Her konuda <mark>hakkı gözetmek</mark>, tarafsız olmak ve kin tuttuğu kimselere karşı bile haksızlık yapmamaktır. Ahiret bilinci adaleti güçlendirir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Emanet</span>
+                <div>İnsana koruması için teslim edilen maddi ve manevi değerleri ifade eder. Ahiret inancı emanete kesinlikle <mark>hıyanet etmemeyi</mark> gerektirir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Sabır</span>
+                <div>Başa gelen musibet ve zorluklar karşısında <mark>direnç gösterip</mark> Allah&#39;a sığınmaktır. İmtihan bilinci insana sabır gücü kazandırır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">İç Huzuru</span>
+                <div>Ahiret günü sevdikleriyle yeniden bir araya geleceğine inanan insanın hissettiği manevi ferahlıktır. İnsanı <mark>yok olma endişesinden</mark> kurtarır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">İmtihan Bilinci</span>
+                <div>Dünya hayatının <mark>geçici bir deneme</mark> alanı olduğunu idrak etmektir. Karşılaşılan güçlüklerin ahirette mükâfatlandırılacağı bilincini sağlar.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Komşu ve Misafir Hakkı</span>
+                <div>Peygamberimizin hadislerinde vurguladığı, Allah&#39;a ve ahirete iman eden kişilerin gözetmesi gereken temel <mark>ahlaki sorumluluklardır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Güzellikle Dua Etmek</span>
+                <div>Meleklerin inanan kimseler için Allah&#39;tan bağışlanma dilemesi durumudur. İnsana yalnız olmadığını hissettirir ve <mark>manevi güç verir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Otodenetim</span>
+                <div>İnsanın meleklerin varlığı sayesinde <mark>kendi davranışlarını denetleyebilmesidir</mark>. Kötü söz ve haksızlıklardan engel olur.</div>
+              </div>
         </div>
-
-        <!-- TAB 1: KONU ÖZETİ (MELEK VE AHİRET İNANCININ ETKİLERİ) -->
-        <section id="sec-ozet" class="tab-content space-y-6">
-            
-            <!-- Üst Banner: Ana Kazanımlar -->
-            <div class="bg-gradient-to-r from-teal-600 to-emerald-700 rounded-3xl p-6 sm:p-8 text-white shadow-xl relative overflow-hidden">
-                <div class="absolute -right-10 -bottom-10 opacity-10 text-9xl">
-                    <i class="fa-solid fa-hands-holding-child"></i>
-                </div>
-                <h2 class="text-xl sm:text-2xl font-bold mb-3 flex items-center gap-3">
-                    <i class="fa-solid fa-bullseye text-amber-300"></i> Konunun Temel Kazanımı
-                </h2>
-                <p class="text-teal-50 text-base sm:text-lg leading-relaxed max-w-4xl">
-                    Melek ve ahiret inancı, insanın davranışlarını güzelleştiren, ona sorumluluk yükleyen, hayatını anlamlandıran ve zorluklar karşısında ona manevi güç ile huzur veren en temel inanç esaslarındandır.
-                </p>
-            </div>
-
-            <!-- 2 Sütunlu Karşılaştırmalı Kart Yapısı -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                
-                <!-- MELEK İNANCININ İNSANA KAZANDIRDIKLARI -->
-                <div class="glass-card rounded-3xl p-6 sm:p-8 shadow-lg border-t-4 border-t-teal-500 hover:shadow-xl transition">
-                    <div class="flex items-center space-x-4 mb-6">
-                        <div class="w-14 h-14 rounded-2xl bg-teal-100 text-teal-700 flex items-center justify-center text-2xl font-bold">
-                            <i class="fa-solid fa-feather-pointed"></i>
-                        </div>
-                        <div>
-                            <span class="text-xs font-bold text-teal-600 uppercase tracking-wider">Metin Özeti 1</span>
-                            <h3 class="text-xl font-bold text-slate-900">Meleklere İmanın Etkileri</h3>
-                        </div>
-                    </div>
-
-                    <ul class="space-y-4">
-                        <li class="flex items-start gap-3 p-3 rounded-xl bg-teal-50/60 border border-teal-100">
-                            <i class="fa-solid fa-circle-check text-teal-600 mt-1"></i>
-                            <div>
-                                <strong class="text-slate-900 block">Kötülükten Kaçınma ve İyiliğe Yönelme:</strong>
-                                <span class="text-sm text-slate-600">Davranışlarının melekler tarafından kaydedildiğini bilen insan yalandan ve haksızlıktan uzak durur.</span>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-3 p-3 rounded-xl bg-teal-50/60 border border-teal-100">
-                            <i class="fa-solid fa-circle-check text-teal-600 mt-1"></i>
-                            <div>
-                                <strong class="text-slate-900 block">Güzel Ahlak Sahibi Olma:</strong>
-                                <span class="text-sm text-slate-600">Doğruluk, yardımseverlik, sevgi ve merhamet gibi değerleri benimser.</span>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-3 p-3 rounded-xl bg-teal-50/60 border border-teal-100">
-                            <i class="fa-solid fa-circle-check text-teal-600 mt-1"></i>
-                            <div>
-                                <strong class="text-slate-900 block">Manevi Destek ve Güç:</strong>
-                                <span class="text-sm text-slate-600">Meleklerin Allah'ın izniyle kendisini koruduğunu, onun için dua ettiğini ve güzel işlerde desteklediğini bilerek manevi güç kazanır.</span>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-3 p-3 rounded-xl bg-teal-50/60 border border-teal-100">
-                            <i class="fa-solid fa-circle-check text-teal-600 mt-1"></i>
-                            <div>
-                                <strong class="text-slate-900 block">Allah'ın Sevgisine Layık Olma:</strong>
-                                <span class="text-sm text-slate-600">Allah'ın sevgisini hisseder ve bu sevgiye layık olmaya çalışır.</span>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-
-                <!-- AHİRET İNANCININ İNSANA KAZANDIRDIKLARI -->
-                <div class="glass-card rounded-3xl p-6 sm:p-8 shadow-lg border-t-4 border-t-emerald-500 hover:shadow-xl transition">
-                    <div class="flex items-center space-x-4 mb-6">
-                        <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-2xl font-bold">
-                            <i class="fa-solid fa-scale-balanced"></i>
-                        </div>
-                        <div>
-                            <span class="text-xs font-bold text-emerald-600 uppercase tracking-wider">Metin Özeti 2</span>
-                            <h3 class="text-xl font-bold text-slate-900">Ahirete İmanın Etkileri</h3>
-                        </div>
-                    </div>
-
-                    <ul class="space-y-4">
-                        <li class="flex items-start gap-3 p-3 rounded-xl bg-emerald-50/60 border border-emerald-100">
-                            <i class="fa-solid fa-circle-check text-emerald-600 mt-1"></i>
-                            <div>
-                                <strong class="text-slate-900 block">Hayatı Anlamlandırma:</strong>
-                                <span class="text-sm text-slate-600">Dünyanın bir imtihan yeri olduğunu kavrar; kainattaki her şeyin bir yaratılış amacı olduğunu anlar.</span>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-3 p-3 rounded-xl bg-emerald-50/60 border border-emerald-100">
-                            <i class="fa-solid fa-circle-check text-emerald-600 mt-1"></i>
-                            <div>
-                                <strong class="text-slate-900 block">Sorumluluk ve Görev Bilinci:</strong>
-                                <span class="text-sm text-slate-600">Ailesine, çevresine ve tüm canlılara karşı sorumluluk taşır. Sorumluluk, çalışkanlık ve görev bilinci kazanır.</span>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-3 p-3 rounded-xl bg-emerald-50/60 border border-emerald-100">
-                            <i class="fa-solid fa-circle-check text-emerald-600 mt-1"></i>
-                            <div>
-                                <strong class="text-slate-900 block">Yok Olma Endişesinden Kurtulma & Huzur:</strong>
-                                <span class="text-sm text-slate-600">Hayatın ölümle son bulmayacağını, ahirette sevdikleriyle birlikte olacağını bilerek huzur bulur.</span>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-3 p-3 rounded-xl bg-emerald-50/60 border border-emerald-100">
-                            <i class="fa-solid fa-circle-check text-emerald-600 mt-1"></i>
-                            <div>
-                                <strong class="text-slate-900 block">Sabır ve Mücadele:</strong>
-                                <span class="text-sm text-slate-600">Başına gelen musibetlere karşı sabırla mücadele eder, zorlukların üstesinden gelmeye çalışır.</span>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-
-            <!-- PIN KUTUSU: UNUTMAYALIM -->
-            <div class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-6 flex flex-col sm:flex-row items-center gap-5 shadow-sm">
-                <div class="w-16 h-16 rounded-2xl bg-amber-400 text-amber-900 flex-shrink-0 flex items-center justify-center text-3xl shadow-md">
-                    <i class="fa-solid fa-lightbulb"></i>
-                </div>
-                <div>
-                    <h4 class="text-lg font-bold text-amber-950 flex items-center gap-2">
-                        🎯 Sınav İpucu & Unutmayalım!
-                    </h4>
-                    <p class="text-amber-900 text-sm sm:text-base leading-relaxed mt-1">
-                        <strong>Melek ve Ahiret İnancı</strong> insanda yalnızlık hissini yok eder. İnsanın <em>doğruluk, dürüstlük, adalet, yardımseverlik, akraba ve komşu ilişkilerine özen gösterme, sorumluluk ve çalışkanlık</em> gibi temel ahlaki değerleri hayatına yansıtmasını sağlar.
-                    </p>
-                </div>
-            </div>
-
-        </section>
-
-        <!-- TAB 2: AYET VE HADİS KUTUSU -->
-        <section id="sec-ayet-hadis" class="tab-content hidden space-y-6">
-            
-            <div class="text-center max-w-2xl mx-auto mb-4">
-                <h2 class="text-2xl font-bold text-slate-900">Ders Kitabındaki Ayet-i Kerimeler ve Hadis-i Şerif</h2>
-                <p class="text-slate-600 text-sm">Bu deliller meleklerin dualarını, adil olmayı, iyilik yapmayı ve toplumsal ahlakı vurgulamaktadır.</p>
-            </div>
-
-            <!-- AYET 1: Mümin Suresi 7. Ayet (Kitaptaki Özel Ayet Kutusu) -->
-            <div class="glass-card rounded-3xl p-6 sm:p-8 border-l-8 border-l-teal-600 shadow-lg relative overflow-hidden">
-                <div class="flex items-center justify-between mb-4">
-                    <span class="px-3 py-1 rounded-full bg-teal-100 text-teal-800 text-xs font-bold uppercase tracking-wide">
-                        <i class="fa-solid fa-book-open"></i> Ayet Kutusu (Sayfa 34)
-                    </span>
-                    <span class="text-xs text-slate-500 font-semibold">Mümin suresi 7. ayet</span>
-                </div>
-                
-                <div class="bg-teal-50/50 p-4 rounded-2xl mb-4 text-right">
-                    <p class="font-arabic text-2xl sm:text-3xl text-teal-950 leading-loose">
-                        الَّذِينَ يَحْمِلُونَ الْعَرْشَ وَمَنْ حَوْلَهُ يُسَبِّحُونَ بِحَمْدِ رَبِّهِمْ وَيُؤْمِنُونَ بِهِ وَيَسْتَغْفِرُونَ لِلَّذِينَ آمَنُوا رَبَّنَا وَسِعْتَ كُلَّ شَيْءٍ رَحْمَةً وَعِلْمًا فَاغْفِرْ لِلَّذِينَ تَابُوا وَاتَّبَعُوا سَبِيلَكَ وَقِهِمْ عَذَابَ الْجَحِيمِ
-                    </p>
-                </div>
-
-                <div class="text-slate-800 leading-relaxed text-base sm:text-lg italic font-medium">
-                    “Arş’ı taşıyanlar ve onun çevresinde bulunanlar (melekler) Rablerini hamd ederek tespih ederler, O’na inanırlar ve inananlar için (şöyle diyerek) bağışlanma dilerler: <strong class="text-teal-800 font-semibold">‘Ey Rabbimiz! Senin rahmetin ve ilmin her şeyi kuşatmıştır. O hâlde tövbe eden ve senin yoluna uyanları bağışla ve onları cehennem azâbından koru.’</strong>”
-                </div>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <!-- AYET 2: Bakara 195 -->
-                <div class="glass-card rounded-3xl p-6 border-l-8 border-l-emerald-600 shadow-md">
-                    <div class="flex items-center justify-between mb-3">
-                        <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">Bakara Suresi 195. Ayet</span>
-                        <i class="fa-solid fa-kaaba text-emerald-600"></i>
-                    </div>
-                    <blockquote class="text-slate-800 text-base italic leading-relaxed">
-                        “… İyi ve yararlı işleri en güzel şekilde yapın. Şüphesiz, Allah iyi ve yararlı işleri en güzel şekilde yapanları sever.”
-                    </blockquote>
-                </div>
-
-                <!-- AYET 3: Maide 8 -->
-                <div class="glass-card rounded-3xl p-6 border-l-8 border-l-blue-600 shadow-md">
-                    <div class="flex items-center justify-between mb-3">
-                        <span class="px-3 py-1 rounded-full bg-blue-100 text-blue-800 text-xs font-bold">Maide Suresi 8. Ayet</span>
-                        <i class="fa-solid fa-scale-balanced text-blue-600"></i>
-                    </div>
-                    <blockquote class="text-slate-800 text-base italic leading-relaxed">
-                        “Ey iman edenler! Allah için hakkı titizlikle ayakta tutan, adalet ile şahitlik eden kimseler olun. Bir topluma olan kininiz, sakın ha sizi adaletsizliğe itmesin. Âdil olun. Bu, Allah’a karşı gelmekten sakınmaya daha yakındır. Allah’a karşı gelmekten sakının. Şüphesiz Allah, yaptıklarınızdan hakkıyla haberdardır.”
-                    </blockquote>
-                </div>
-            </div>
-
-            <!-- HADİS KUTUSU -->
-            <div class="glass-card rounded-3xl p-6 sm:p-8 border-l-8 border-l-amber-500 shadow-lg bg-gradient-to-r from-amber-50/30 to-white">
-                <div class="flex items-center justify-between mb-4">
-                    <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-bold uppercase tracking-wider flex items-center gap-2">
-                        <i class="fa-solid fa-scroll"></i> Hadis-i Şerif
-                    </span>
-                    <span class="text-xs text-slate-500 font-medium">Ebu Davud, “Edeb”, 122-123</span>
-                </div>
-                <div class="text-slate-900 text-lg sm:text-xl font-medium leading-relaxed italic">
-                    “Allah’a ve ahiret gününe iman eden kişi misafirine ikram etsin. Allah’a ve ahiret gününe iman eden kişi komşusunu rahatsız etmesin. Allah’a ve ahiret gününe iman eden kişi ya hayır söylesin ya da sussun.”
-                </div>
-                <div class="mt-4 pt-4 border-t border-amber-200/60 flex flex-wrap gap-2 text-xs font-semibold text-amber-900">
-                    <span class="bg-amber-100/80 px-3 py-1 rounded-lg"># Misafire İkram</span>
-                    <span class="bg-amber-100/80 px-3 py-1 rounded-lg"># Komşu Hakkı</span>
-                    <span class="bg-amber-100/80 px-3 py-1 rounded-lg"># Dilin Korunması (Hayır Söylemek)</span>
-                </div>
-            </div>
-
-        </section>
-
-        <!-- TAB 3: ÖRNEK OLAY (ALMANYA GURBETÇİ H.E.) -->
-        <section id="sec-ornek-olay" class="tab-content hidden space-y-6">
-            
-            <div class="glass-card rounded-3xl p-6 sm:p-8 shadow-xl border border-slate-200">
-                <div class="flex flex-col md:flex-row gap-6 items-start">
-                    
-                    <div class="w-full md:w-1/3 bg-slate-900 text-white rounded-2xl p-6 flex flex-col justify-between min-h-[240px] relative overflow-hidden">
-                        <div class="absolute -right-6 -top-6 text-slate-800 text-8xl opacity-40">
-                            <i class="fa-solid fa-hand-holding-dollar"></i>
-                        </div>
-                        <div>
-                            <span class="px-2.5 py-1 rounded bg-teal-500/30 text-teal-300 text-xs font-bold uppercase tracking-wider">Gerçek Yaşam Öyküsü</span>
-                            <h3 class="text-2xl font-bold mt-2 text-white">Örnek Davranış: Dürüstlük Örneği</h3>
-                            <p class="text-slate-400 text-sm mt-1">Almanya'da Yaşayan Gurbetçi H.E.</p>
-                        </div>
-                        <div class="mt-6 pt-4 border-t border-slate-800 text-xs text-slate-300">
-                            <i class="fa-solid fa-location-dot text-teal-400"></i> Sinop'tan Almanya'ya (24 yıllık gurbetçi)
-                        </div>
-                    </div>
-
-                    <div class="w-full md:w-2/3 space-y-4">
-                        <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200">
-                            <h4 class="font-bold text-slate-900 mb-2 flex items-center gap-2">
-                                <i class="fa-solid fa-circle-info text-teal-600"></i> Olayın Özeti:
-                            </h4>
-                            <p class="text-slate-700 text-sm sm:text-base leading-relaxed">
-                                Almanya'da ölen insanların evlerini boşaltma işi yapan H.E., e-posta ile aldığı bir sipariş üzerine vefat eden bir adamın evini boşaltırken dolapta içi para dolu bir çanta buldu. Gurbetçi H.E., parayı sahibine (ölen adamın kızına) ulaştırarak teslim etti. Bu para, Avrupa'da bulunup iade edilen en yüksek miktarda para oldu.
-                            </p>
-                        </div>
-
-                        <!-- Altın Cümle Kutusu -->
-                        <div class="bg-teal-900 text-white p-5 rounded-2xl shadow-md border-l-4 border-l-amber-400">
-                            <span class="text-amber-300 text-xs font-bold uppercase tracking-widest block mb-1">Gurbetçinin Açıklaması:</span>
-                            <p class="text-base sm:text-lg font-serif italic">
-                                “Bizi buraya getiren gücün adının İslam olduğunu ve sahibinin rızası olmadan paranın bir kuruşuna dahi dokunamayacağımızı ona söyledim.”
-                            </p>
-                        </div>
-
-                        <!-- Vurgulanan Değerler -->
-                        <div>
-                            <h4 class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Örnek Olayda Vurgulanan Temel Değerler:</h4>
-                            <div class="flex flex-wrap gap-2">
-                                <span class="px-3 py-1.5 rounded-xl bg-teal-100 text-teal-900 text-xs font-bold flex items-center gap-1.5">
-                                    <i class="fa-solid fa-shield-halved text-teal-600"></i> Dürüstlük & Doğruluk
-                                </span>
-                                <span class="px-3 py-1.5 rounded-xl bg-emerald-100 text-emerald-900 text-xs font-bold flex items-center gap-1.5">
-                                    <i class="fa-solid fa-balance-scale text-emerald-600"></i> Kul Hakkı Bilinci
-                                </span>
-                                <span class="px-3 py-1.5 rounded-xl bg-amber-100 text-amber-900 text-xs font-bold flex items-center gap-1.5">
-                                    <i class="fa-solid fa-heart text-amber-600"></i> İslam Ahlakı & Sorumluluk
-                                </span>
-                                <span class="px-3 py-1.5 rounded-xl bg-blue-100 text-blue-900 text-xs font-bold flex items-center gap-1.5">
-                                    <i class="fa-solid fa-eye text-blue-600"></i> Allah'ın Görüp Kaydettiği Bilinci
-                                </span>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-            </div>
-
-        </section>
-
-        <!-- TAB 4: ETKİNLİKLER VE AKIL YÜRÜTME -->
-        <section id="sec-etkinlikler" class="tab-content hidden space-y-8">
-            
-            <!-- ETKİNLİK 7: YAZMAN SORUSU KARTI -->
-            <div class="glass-card rounded-3xl p-6 sm:p-8 shadow-lg border-t-4 border-t-teal-600">
-                <div class="flex items-center justify-between mb-4">
-                    <span class="px-3 py-1 rounded-full bg-teal-100 text-teal-800 text-xs font-bold">7. Etkinlik • İnanç ve Hayat</span>
-                    <span class="text-xs text-slate-400 font-semibold"><i class="fa-regular fa-clock"></i> 20 dk</span>
-                </div>
-                <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-3">
-                    ❓ Tartışma Sorusu: “Yaptığı her şeyin kaydedildiği ve bunların hesabını vereceği bilincine sahip olan biri nasıl yaşar?”
-                </h3>
-                
-                <p class="text-sm text-slate-600 mb-4">Aşağıdaki kartlara tıklayarak derste tahtaya yazılacak uygun cevapları inceleyebilirsiniz:</p>
-
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                    <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm hover:border-teal-500 transition cursor-default">
-                        <div class="text-teal-600 mb-2"><i class="fa-solid fa-user-check text-xl"></i></div>
-                        <h4 class="font-bold text-slate-800 text-sm">Adil ve Dürüst Olur</h4>
-                        <p class="text-xs text-slate-500 mt-1">Yalandan, hileden ve insanların hakkını yemekten titizlikle kaçınır.</p>
-                    </div>
-
-                    <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm hover:border-teal-500 transition cursor-default">
-                        <div class="text-emerald-600 mb-2"><i class="fa-solid fa-hand-holding-heart text-xl"></i></div>
-                        <h4 class="font-bold text-slate-800 text-sm">İyilik ve Yardımseverlik Yapar</h4>
-                        <p class="text-xs text-slate-500 mt-1">Yaptığı güzel işlerin karşılığını Allah'tan bekleyerek topluma faydalı olur.</p>
-                    </div>
-
-                    <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm hover:border-teal-500 transition cursor-default">
-                        <div class="text-amber-600 mb-2"><i class="fa-solid fa-clipboard-check text-xl"></i></div>
-                        <h4 class="font-bold text-slate-800 text-sm">Sorumluluk Bilinciyle Hareket Eder</h4>
-                        <p class="text-xs text-slate-500 mt-1">Ailesine, çevresine ve canlılara karşı görevlerini aksatmaz.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- ETKİNLİK 9: İNANIYORUM ÇÜNKÜ... (CÜMLE TAMAMLAMA) -->
-            <div class="glass-card rounded-3xl p-6 sm:p-8 shadow-lg border-t-4 border-t-emerald-600">
-                <div class="flex items-center justify-between mb-4">
-                    <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">9. Etkinlik • İnanıyorum Çünkü</span>
-                    <span class="text-xs text-slate-400 font-semibold"><i class="fa-regular fa-clock"></i> 20 dk</span>
-                </div>
-                <h3 class="text-lg font-bold text-slate-900 mb-6">Cümle Tamamlama ve Gerekçe Belirleme</h3>
-
-                <div class="space-y-4">
-                    <!-- Cümle 1 -->
-                    <div class="bg-slate-50 p-4 sm:p-5 rounded-2xl border border-slate-200">
-                        <p class="font-bold text-slate-800 text-base mb-2">
-                            1. Meleklerin varlığına inanmak davranışlarımı düzeltmemde motivasyon sağlar. <span class="text-emerald-700 font-extrabold">Çünkü;</span>
-                        </p>
-                        <div class="p-3 bg-white rounded-xl border border-emerald-200 text-sm text-slate-700">
-                            <i class="fa-solid fa-pen text-emerald-600 mr-2"></i> Davranışlarımın melekler tarafından kaydedildiğini ve Allah'ın beni her an desteklediğini bilmek beni iyiliğe yöneltir.
-                        </div>
-                    </div>
-
-                    <!-- Cümle 2 -->
-                    <div class="bg-slate-50 p-4 sm:p-5 rounded-2xl border border-slate-200">
-                        <p class="font-bold text-slate-800 text-base mb-2">
-                            2. Ahiret inancı hayatıma anlam katar. <span class="text-emerald-700 font-extrabold">Çünkü;</span>
-                        </p>
-                        <div class="p-3 bg-white rounded-xl border border-emerald-200 text-sm text-slate-700">
-                            <i class="fa-solid fa-pen text-emerald-600 mr-2"></i> Dünya hayatının bir imtihan olduğunu, yok olup gitmeyeceğimi ve sevdiklerimle ahirette buluşacağımı kavramamı sağlar.
-                        </div>
-                    </div>
-
-                    <!-- Cümle 3 -->
-                    <div class="bg-slate-50 p-4 sm:p-5 rounded-2xl border border-slate-200">
-                        <p class="font-bold text-slate-800 text-base mb-2">
-                            3. Ahiret inancı bana sorumluluk ve hesap verme bilinci kazandırır. <span class="text-emerald-700 font-extrabold">Çünkü;</span>
-                        </p>
-                        <div class="p-3 bg-white rounded-xl border border-emerald-200 text-sm text-slate-700">
-                            <i class="fa-solid fa-pen text-emerald-600 mr-2"></i> Dünyada yaptığım her güzel işin veya kötülüğün ahirette bir karşılığı olacağını bilirim.
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- KONTROL NOKTASI: BİLGİ HARİTASI -->
-            <div class="bg-slate-900 text-white rounded-3xl p-6 sm:p-8 shadow-xl">
-                <div class="flex items-center justify-between mb-6">
-                    <div>
-                        <span class="px-3 py-1 rounded-full bg-amber-400/20 text-amber-300 text-xs font-bold">Sayfa 36 • Kontrol Noktası</span>
-                        <h3 class="text-xl font-bold text-white mt-1">Meleklere ve Ahirete İman Eden İnsanın Özellikleri</h3>
-                    </div>
-                    <i class="fa-solid fa-sitemap text-3xl text-amber-400"></i>
-                </div>
-
-                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
-                    <div class="bg-slate-800/80 p-3.5 rounded-xl border border-slate-700 text-xs font-medium text-slate-200 flex items-center gap-2">
-                        <i class="fa-solid fa-check text-amber-400"></i> Arkadaşlarına iyi davranır.
-                    </div>
-                    <div class="bg-slate-800/80 p-3.5 rounded-xl border border-slate-700 text-xs font-medium text-slate-200 flex items-center gap-2">
-                        <i class="fa-solid fa-check text-amber-400"></i> Yalandan ve haksızlıktan uzak durur.
-                    </div>
-                    <div class="bg-slate-800/80 p-3.5 rounded-xl border border-slate-700 text-xs font-medium text-slate-200 flex items-center gap-2">
-                        <i class="fa-solid fa-check text-amber-400"></i> Komşularını rahatsız etmez.
-                    </div>
-                    <div class="bg-slate-800/80 p-3.5 rounded-xl border border-slate-700 text-xs font-medium text-slate-200 flex items-center gap-2">
-                        <i class="fa-solid fa-check text-amber-400"></i> Ya hayır söyler ya da susar.
-                    </div>
-                    <div class="bg-slate-800/80 p-3.5 rounded-xl border border-slate-700 text-xs font-medium text-slate-200 flex items-center gap-2">
-                        <i class="fa-solid fa-check text-amber-400"></i> Zorluklara karşı sabreder.
-                    </div>
-                    <div class="bg-slate-800/80 p-3.5 rounded-xl border border-slate-700 text-xs font-medium text-slate-200 flex items-center gap-2">
-                        <i class="fa-solid fa-check text-amber-400"></i> Kul hakkına özen gösterir.
-                    </div>
-                    <div class="bg-slate-800/80 p-3.5 rounded-xl border border-slate-700 text-xs font-medium text-slate-200 flex items-center gap-2">
-                        <i class="fa-solid fa-check text-amber-400"></i> İhtiyaç sahiplerine yardım eder.
-                    </div>
-                    <div class="bg-slate-800/80 p-3.5 rounded-xl border border-slate-700 text-xs font-medium text-slate-200 flex items-center gap-2">
-                        <i class="fa-solid fa-check text-amber-400"></i> Sorumluluk bilinciyle çalışır.
-                    </div>
-                </div>
-
-                <!-- Etkinlik Değerlendirme Sözü -->
-                <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
-                    <span>Örnek Özlü Söz: <em>“Meleklere iman, huzur ve mutluluk verir inan.”</em></span>
-                </div>
-            </div>
-
-        </section>
-
-    </main>
-
-    <!-- FOOTER -->
-    <footer class="bg-slate-900 text-slate-400 text-xs py-6 border-t border-slate-800 mt-12">
-        <div class="max-w-7xl mx-auto px-4 text-center space-y-2">
-            <p>Milli Eğitim Bakanlığı (MEB) 7. Sınıf Din Kültürü ve Ahlak Bilgisi Ders Kitabı Kaynak Alınarak Hazırlanmıştır.</p>
-            <p class="text-slate-500">%100 Müfredata Sadık Akıllı Tahta İnteraktif Ders Özeti</p>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Melek İnancının İnsana Kazandırdıkları</div>
+        <p class="sec-sub">Meleklere inanmanın davranışlar ve maneviyat üzerindeki olumlu etkileri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Kötülüklerden Uzak Durma:</strong> Davranışlarının melekler tarafından anbean kaydedildiğini bilen insan <mark>yalandan ve haksızlıktan</mark> uzak durur. Bu farkındalık kişiye güçlü bir <mark>otokontrol duygusu</mark> aşılar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Manevi Güç ve Destek:</strong> Melekler Allah&#39;ın izniyle inananları korur, onlar için dua eder ve güzel işlerinde onları destekler. İnançlı insan bu destek sayesinde <mark>manevi olarak</mark> kendisini daima <mark>güçlü hisseder</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Güzel Ahlak Gelişimi:</strong> Meleklerin varlığına inanmak bireyi doğruluk, <mark>yardımseverlik</mark>, sevgi ve merhamet gibi niteliklere yönlendirir. İnsan Allah&#39;ın sevgisini kazanmak için <mark>ahlakını sürekli güzelleştirir</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Meleklerin Duasına Mazhar Olma:</strong> Arş&#39;ı taşıyan ve onun çevresinde bulunan melekler tövbe eden müminler için <mark>bağışlanma dilerler</mark>. Bu durum inanan insanı ümitsizlikten koruyarak <mark>tövbeye yöneltir</mark>.</div>
+              </div>
         </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Ahiret İnancının Hayata Anlam Katması</div>
+        <p class="sec-sub">Ahirete inanmanın insana verdiği sorumluluk, amaç ve iç huzuru.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Varoluşu Anlamlandırma:</strong> Ahiret inancı insanın dünya hayatındaki amaçsızlık ve boşluk duygusundan kurtulmasını sağlar. Kainattaki her şeyin bir <mark>yaratılış amacı</mark> olduğunu kavrayan birey <mark>hayatına anlam katar</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Yok Olma Korkusundan Kurtuluş:</strong> Hayatın ölümle son bulmayacağına inanan insan <mark>yok olma kaygısından</mark> tamamen kurtulur. Ahirette sevdikleriyle tekrar bir araya geleceğini bilmek kişiye büyük bir <mark>iç huzuru</mark> verir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Sorumluluk Bilinci:</strong> Ahirete inanan birey ailesine, çevresine ve tüm canlılara karşı <mark>sorumluluklarının bilincine</mark> varır. Yaptığı her iyi veya kötü davranışın <mark>karşılığını göreceğini</mark> bilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Hakkı ve Adaleti Gözetme:</strong> Hesap gününe inanan kişi bir topluluğa olan kini yüzünden bile <mark>adaletsizlik yapmaz</mark>. Allah için <mark>hakkı titizlikle</mark> ayakta tutarak dürüst davranmayı ilke edinir.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Günlük Hayat ve Toplumsal İlişkilere Etkisi</div>
+        <p class="sec-sub">İnancın sosyal hayat, dürüstlük ve komşuluk ilişkilerine yansıması.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Emanete Sadakat ve Dürüstlük:</strong> Örnek olaydaki gurbetçi vatandaş gibi ahiret inancı taşıyan insan <mark>helal rızık</mark> anlayışına önem verir. Sahibinin rızası olmadan <mark>başkasının malına</mark> asla dokunmaz.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Komşuluk ve Misafirperverlik:</strong> Peygamberimizin hadisi doğrultusunda ahirete iman eden kimse <mark>misafirine ikramda</mark> bulunur. <mark>Komşusunu rahatsız</mark> edecek davranışlardan titizlikle kaçınır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Dilin Korunması ve Hayır Konuşma:</strong> Ahiret bilincine sahip insan <mark>ya hayır söyler</mark> ya da susmayı tercih eder. Yalan ve dedikodu gibi kötü sözlerden dilini koruyarak <mark>toplumsal huzura</mark> katkı sunar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>İhtiyaç Sahiplerine Yardım Etme:</strong> Güzel davranışlarının karşılığını ahirette alacağını bilen mümin <mark>yardımseverliği</mark> bir yaşam biçimi haline getirir. Akraba ve ihtiyaç sahiplerine <mark>destek olmaktan</mark> mutluluk duyar.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. İmtihan Bilinci ve Zorluklarla Mücadele</div>
+        <p class="sec-sub">Zorluklar karşısında sabır, kararlılık ve ihsan şuuru kazanma.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Dünyanın İmtihan Yeri Olması:</strong> Ahirete inanan insan bu dünyanın bir <mark>imtihan alanı</mark> olduğunu kabul eder. Karşılaştığı sıkıntıların geçici olduğunu bilerek <mark>sabır ve azimle</mark> mücadele eder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Musibetler Karşısında Sabır:</strong> Başına gelen felaket ve acılar karşısında <mark>ümitsizliğe düşmez</mark>. Zorlukların üstesinden gelmek için <mark>Allah&#39;a sığınır</mark> ve sorumluluklarını eksiksiz yerine getirmeye çalışır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>İhsan Şuurunda Yaşamak:</strong> Bakara suresinde buyrulduğu gibi işlerini en güzel ve <mark>faydalı şekilde</mark> yapmaya gayret eder. Allah&#39;ın iyi iş yapanları sevdiğini bilerek <mark>çalışkanlık gösterir</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Hesap Verme Bilinciyle Yaşama:</strong> Tüm amellerinin melekler tarafından <mark>kayda alındığı</mark> bilinciyle yaşayan insan <mark>adımlarını dikkatli</mark> atar. Haksızlık yaptığında hemen tövbe ederek durumunu düzeltir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Melek ve Ahiret İnancının Kazandırdıklarının Karşılaştırması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Karşılaştırma Boyutu</th><th>Melek İnancının Kazandırdıkları</th><th>Ahiret İnancının Kazandırdıkları</th></tr></thead>
+              <tbody><tr><td>Temel İşlevi</td><td>İnsana her an gözetlendiğini ve yalnız olmadığını hissettirir.</td><td>İnsanın varoluşunu ve dünya hayatını anlamlandırmasını sağlar.</td></tr><tr><td>Davranış Kontrolü</td><td>Amellerin kaydedildiği bilinciyle anlık kötülüklerden alıkoyar.</td><td>Hesap verme bilinciyle uzun vadeli adalet ve sorumluluk kazandırır.</td></tr><tr><td>Duygusal Katkısı</td><td>Allah&#39;ın sevgisini ve korumasını hissettirerek manevi güç verir.</td><td>Ölüm korkusu ve yok olma endişesini gidererek iç huzuru sağlar.</td></tr><tr><td>Toplumsal Boyutu</td><td>Bireye dürüstlük, sevgi ve merhamet duyguları katar.</td><td>Kul hakkını gözetme, komşuluk ve yardımlaşma bilincini pekiştirir.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Otokontrol ile Dış Baskı Farkı:</strong> Melek inancı insanı başkaları görürken değil, yalnızken de dürüst davranmaya yönlendirir. Ahlaki gelişim dış zorlamayla değil içsel sorumlulukla gerçekleşir.</div><div class="trap-card"><strong>Ölümün Bir Sonu Olmadığı Bilinci:</strong> Ahiret inancı ölümü bir yok oluş değil, sonsuz hayata geçiş olarak kavratır. Bu durum insanı karamsarlıktan korur ve huzur verir.</div><div class="trap-card"><strong>Kişisel Sorumluluk ve Adalet İlkesi:</strong> Maide suresinde belirtildiği gibi bir gruba duyulan kin bile adaletsizlik yapmaya gerekçe olamaz. Ahiret inancı adil olmayı her koşulda zorunlu kılar.</div><div class="trap-card"><strong>İhsan Kavramının Ameli Değeri:</strong> İyi ve yararlı işleri öylesine değil, en güzel şekilde yapmak İslam&#39;ın temel ilkesidir. Yüce Allah işini titizlikle yapanları ödüllendirir.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Meleklerin kaydettiği ve ahirette hesabının verileceği bilinciyle yaşayan insan, dünyada huzuru, ahirette ise sonsuz mutluluğu kazanır.”</em></div>
     </footer>
-
-    <!-- INTERACTIVITY JAVASCRIPT -->
-    <script>
-        function switchTab(tabId) {
-            // Hide all tab contents
-            const contents = document.querySelectorAll('.tab-content');
-            contents.forEach(content => content.classList.add('hidden'));
-
-            // Deactivate all tab buttons
-            const buttons = document.querySelectorAll('.tab-btn');
-            buttons.forEach(btn => {
-                btn.classList.remove('active-tab');
-                btn.classList.add('hover:bg-white/60');
-            });
-
-            // Show selected tab content
-            const targetSection = document.getElementById('sec-' + tabId);
-            if(targetSection) {
-                targetSection.classList.remove('hidden');
-            }
-
-            // Activate selected tab button
-            const targetBtn = document.getElementById('tab-' + tabId);
-            if(targetBtn) {
-                targetBtn.classList.add('active-tab');
-                targetBtn.classList.remove('hover:bg-white/60');
-            }
-        }
-    </script>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"7. Sınıf","courseTitle":"Din Kültürü ve Ahlak Bilgisi","unitTitle":"1.ÜNİTE – Melek ve Ahiret İnancı","title":"3. Melek ve Ahiret İnancının İnsana Kazandırdıkları","subtitle":"Melek ve ahiret inancının insan davranışlarına, ahlakına ve iç huzuruna olumlu etkileri.","mottoOrQuote":{"label":"Temel İlke","text":"Ey iman edenler! Allah için hakkı titizlikle ayakta tutan, adalet ile şahitlik eden kimseler olun. Bir topluma olan kininiz, sakın ha sizi adaletsizliğe itmesin.","source":"Mâide suresi, 8. ayet"}},"concepts":[{"term":"Melek İnancı","definition":"Allah'ın melekleri yarattığına ve onların insan davranışlarını kaydettiğine inanmaktır. Bu inanç insanı kötülüklerden korur.","highlightKeyword":"kötülüklerden korur","color":"amber"},{"term":"Ahiret İnancı","definition":"Dünya hayatından sonra başlayacak olan sonsuz yaşama inanmayı ifade eder. İnsanın yaşamını anlamlandırarak ona gelecek ümidi verir.","highlightKeyword":"yaşamını anlamlandırarak","color":"emerald"},{"term":"Sorumluluk Bilinci","definition":"Kişinin yaptığı her davranışın melekler tarafından kaydedildiğini ve hesabının verileceğini fark etmesidir. İnsanı otokontrol sahibi yapar.","highlightKeyword":"otokontrol sahibi","color":"sky"},{"term":"İhsan","definition":"İşini ve ibadetini en güzel şekilde, Allah'ın gördüğü bilinciyle yapma durumudur. Yüce Allah iyi işleri en güzel yapanları sever.","highlightKeyword":"en güzel şekilde","color":"rose"},{"term":"Adalet","definition":"Her konuda hakkı gözetmek, tarafsız olmak ve kin tuttuğu kimselere karşı bile haksızlık yapmamaktır. Ahiret bilinci adaleti güçlendirir.","highlightKeyword":"hakkı gözetmek","color":"violet"},{"term":"Emanet","definition":"İnsana koruması için teslim edilen maddi ve manevi değerleri ifade eder. Ahiret inancı emanete kesinlikle hıyanet etmemeyi gerektirir.","highlightKeyword":"hıyanet etmemeyi","color":"orange"},{"term":"Sabır","definition":"Başa gelen musibet ve zorluklar karşısında direnç gösterip Allah'a sığınmaktır. İmtihan bilinci insana sabır gücü kazandırır.","highlightKeyword":"direnç gösterip","color":"amber"},{"term":"İç Huzuru","definition":"Ahiret günü sevdikleriyle yeniden bir araya geleceğine inanan insanın hissettiği manevi ferahlıktır. İnsanı yok olma endişesinden kurtarır.","highlightKeyword":"yok olma endişesinden","color":"emerald"},{"term":"İmtihan Bilinci","definition":"Dünya hayatının geçici bir deneme alanı olduğunu idrak etmektir. Karşılaşılan güçlüklerin ahirette mükâfatlandırılacağı bilincini sağlar.","highlightKeyword":"geçici bir deneme","color":"sky"},{"term":"Komşu ve Misafir Hakkı","definition":"Peygamberimizin hadislerinde vurguladığı, Allah'a ve ahirete iman eden kişilerin gözetmesi gereken temel ahlaki sorumluluklardır.","highlightKeyword":"ahlaki sorumluluklardır","color":"rose"},{"term":"Güzellikle Dua Etmek","definition":"Meleklerin inanan kimseler için Allah'tan bağışlanma dilemesi durumudur. İnsana yalnız olmadığını hissettirir ve manevi güç verir.","highlightKeyword":"manevi güç verir","color":"violet"},{"term":"Otodenetim","definition":"İnsanın meleklerin varlığı sayesinde kendi davranışlarını denetleyebilmesidir. Kötü söz ve haksızlıklardan engel olur.","highlightKeyword":"kendi davranışlarını denetleyebilmesidir","color":"orange"}],"sections":[{"title":"1. Melek İnancının İnsana Kazandırdıkları","subtitle":"Meleklere inanmanın davranışlar ve maneviyat üzerindeki olumlu etkileri.","themeColor":"sky","items":[{"label":"Kötülüklerden Uzak Durma","text":"Davranışlarının melekler tarafından anbean kaydedildiğini bilen insan yalandan ve haksızlıktan uzak durur. Bu farkındalık kişiye güçlü bir otokontrol duygusu aşılar.","highlightWords":["yalandan ve haksızlıktan","otokontrol duygusu"]},{"label":"Manevi Güç ve Destek","text":"Melekler Allah'ın izniyle inananları korur, onlar için dua eder ve güzel işlerinde onları destekler. İnançlı insan bu destek sayesinde manevi olarak kendisini daima güçlü hisseder.","highlightWords":["manevi olarak","güçlü hisseder"]},{"label":"Güzel Ahlak Gelişimi","text":"Meleklerin varlığına inanmak bireyi doğruluk, yardımseverlik, sevgi ve merhamet gibi niteliklere yönlendirir. İnsan Allah'ın sevgisini kazanmak için ahlakını sürekli güzelleştirir.","highlightWords":["yardımseverlik","ahlakını sürekli güzelleştirir"]},{"label":"Meleklerin Duasına Mazhar Olma","text":"Arş'ı taşıyan ve onun çevresinde bulunan melekler tövbe eden müminler için bağışlanma dilerler. Bu durum inanan insanı ümitsizlikten koruyarak tövbeye yöneltir.","highlightWords":["bağışlanma dilerler","tövbeye yöneltir"]}]},{"title":"2. Ahiret İnancının Hayata Anlam Katması","subtitle":"Ahirete inanmanın insana verdiği sorumluluk, amaç ve iç huzuru.","themeColor":"rose","items":[{"label":"Varoluşu Anlamlandırma","text":"Ahiret inancı insanın dünya hayatındaki amaçsızlık ve boşluk duygusundan kurtulmasını sağlar. Kainattaki her şeyin bir yaratılış amacı olduğunu kavrayan birey hayatına anlam katar.","highlightWords":["yaratılış amacı","hayatına anlam katar"]},{"label":"Yok Olma Korkusundan Kurtuluş","text":"Hayatın ölümle son bulmayacağına inanan insan yok olma kaygısından tamamen kurtulur. Ahirette sevdikleriyle tekrar bir araya geleceğini bilmek kişiye büyük bir iç huzuru verir.","highlightWords":["yok olma kaygısından","iç huzuru"]},{"label":"Sorumluluk Bilinci","text":"Ahirete inanan birey ailesine, çevresine ve tüm canlılara karşı sorumluluklarının bilincine varır. Yaptığı her iyi veya kötü davranışın karşılığını göreceğini bilir.","highlightWords":["sorumluluklarının bilincine","karşılığını göreceğini"]},{"label":"Hakkı ve Adaleti Gözetme","text":"Hesap gününe inanan kişi bir topluluğa olan kini yüzünden bile adaletsizlik yapmaz. Allah için hakkı titizlikle ayakta tutarak dürüst davranmayı ilke edinir.","highlightWords":["adaletsizlik yapmaz","hakkı titizlikle"]}]},{"title":"3. Günlük Hayat ve Toplumsal İlişkilere Etkisi","subtitle":"İnancın sosyal hayat, dürüstlük ve komşuluk ilişkilerine yansıması.","themeColor":"violet","items":[{"label":"Emanete Sadakat ve Dürüstlük","text":"Örnek olaydaki gurbetçi vatandaş gibi ahiret inancı taşıyan insan helal rızık anlayışına önem verir. Sahibinin rızası olmadan başkasının malına asla dokunmaz.","highlightWords":["helal rızık","başkasının malına"]},{"label":"Komşuluk ve Misafirperverlik","text":"Peygamberimizin hadisi doğrultusunda ahirete iman eden kimse misafirine ikramda bulunur. Komşusunu rahatsız edecek davranışlardan titizlikle kaçınır.","highlightWords":["misafirine ikramda","Komşusunu rahatsız"]},{"label":"Dilin Korunması ve Hayır Konuşma","text":"Ahiret bilincine sahip insan ya hayır söyler ya da susmayı tercih eder. Yalan ve dedikodu gibi kötü sözlerden dilini koruyarak toplumsal huzura katkı sunar.","highlightWords":["ya hayır söyler","toplumsal huzura"]},{"label":"İhtiyaç Sahiplerine Yardım Etme","text":"Güzel davranışlarının karşılığını ahirette alacağını bilen mümin yardımseverliği bir yaşam biçimi haline getirir. Akraba ve ihtiyaç sahiplerine destek olmaktan mutluluk duyar.","highlightWords":["yardımseverliği","destek olmaktan"]}]},{"title":"4. İmtihan Bilinci ve Zorluklarla Mücadele","subtitle":"Zorluklar karşısında sabır, kararlılık ve ihsan şuuru kazanma.","themeColor":"amber","items":[{"label":"Dünyanın İmtihan Yeri Olması","text":"Ahirete inanan insan bu dünyanın bir imtihan alanı olduğunu kabul eder. Karşılaştığı sıkıntıların geçici olduğunu bilerek sabır ve azimle mücadele eder.","highlightWords":["imtihan alanı","sabır ve azimle"]},{"label":"Musibetler Karşısında Sabır","text":"Başına gelen felaket ve acılar karşısında ümitsizliğe düşmez. Zorlukların üstesinden gelmek için Allah'a sığınır ve sorumluluklarını eksiksiz yerine getirmeye çalışır.","highlightWords":["ümitsizliğe düşmez","Allah'a sığınır"]},{"label":"İhsan Şuurunda Yaşamak","text":"Bakara suresinde buyrulduğu gibi işlerini en güzel ve faydalı şekilde yapmaya gayret eder. Allah'ın iyi iş yapanları sevdiğini bilerek çalışkanlık gösterir.","highlightWords":["faydalı şekilde","çalışkanlık gösterir"]},{"label":"Hesap Verme Bilinciyle Yaşama","text":"Tüm amellerinin melekler tarafından kayda alındığı bilinciyle yaşayan insan adımlarını dikkatli atar. Haksızlık yaptığında hemen tövbe ederek durumunu düzeltir.","highlightWords":["kayda alındığı","adımlarını dikkatli"]}]}],"comparisonTable":{"title":"Melek ve Ahiret İnancının Kazandırdıklarının Karşılaştırması","headers":["Karşılaştırma Boyutu","Melek İnancının Kazandırdıkları","Ahiret İnancının Kazandırdıkları"],"rows":[["Temel İşlevi","İnsana her an gözetlendiğini ve yalnız olmadığını hissettirir.","İnsanın varoluşunu ve dünya hayatını anlamlandırmasını sağlar."],["Davranış Kontrolü","Amellerin kaydedildiği bilinciyle anlık kötülüklerden alıkoyar.","Hesap verme bilinciyle uzun vadeli adalet ve sorumluluk kazandırır."],["Duygusal Katkısı","Allah'ın sevgisini ve korumasını hissettirerek manevi güç verir.","Ölüm korkusu ve yok olma endişesini gidererek iç huzuru sağlar."],["Toplumsal Boyutu","Bireye dürüstlük, sevgi ve merhamet duyguları katar.","Kul hakkını gözetme, komşuluk ve yardımlaşma bilincini pekiştirir."]]},"criticalPoints":[{"title":"Otokontrol ile Dış Baskı Farkı","description":"Melek inancı insanı başkaları görürken değil, yalnızken de dürüst davranmaya yönlendirir. Ahlaki gelişim dış zorlamayla değil içsel sorumlulukla gerçekleşir."},{"title":"Ölümün Bir Sonu Olmadığı Bilinci","description":"Ahiret inancı ölümü bir yok oluş değil, sonsuz hayata geçiş olarak kavratır. Bu durum insanı karamsarlıktan korur ve huzur verir."},{"title":"Kişisel Sorumluluk ve Adalet İlkesi","description":"Maide suresinde belirtildiği gibi bir gruba duyulan kin bile adaletsizlik yapmaya gerekçe olamaz. Ahiret inancı adil olmayı her koşulda zorunlu kılar."},{"title":"İhsan Kavramının Ameli Değeri","description":"İyi ve yararlı işleri öylesine değil, en güzel şekilde yapmak İslam'ın temel ilkesidir. Yüce Allah işini titizlikle yapanları ödüllendirir."}],"notebookNotes":[{"groupTitle":"Melek İnancının Kişisel Faydaları","points":["Meleklerin davranışları kaydettiğini bilmek insanı kötülükten alıkoyar.","İnançlı insan meleklerin duası ve desteğiyle manevi olarak güçlenir.","Melek inancı insana yalnız olmadığını ve korunduğunu hissettirir."]},{"groupTitle":"Ahiret İnancının Kişisel Faydaları","points":["Ahiret inancı hayatı anlamlandırır ve yok olma kaygısını ortadan kaldırır.","Dünya hayatının bir imtihan olduğunu kavrayan insan zorluklara sabreder.","Ahirette sevdikleriyle buluşacağını bilmek kişiye iç huzuru sağlar."]},{"groupTitle":"Ahiret ve Melek İnancının Ahlaki Yansımaları","points":["Hesap bilinci insanı adaletli olmaya ve kul hakkını gözetmeye sevk eder.","Emanete sadakat göstermek ve helal rızık aramak ahiret inancının gereğidir.","Hadisler gereği ahirete inanan kimse komşusuna iyi davranır ve hayır konuşur."]}],"footerQuote":"Meleklerin kaydettiği ve ahirette hesabının verileceği bilinciyle yaşayan insan, dünyada huzuru, ahirette ise sonsuz mutluluğu kazanır."}</script>
 </body>
 </html>

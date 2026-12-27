@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4. Budizm — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Din Kültürü ve Ahlak Bilgisi</div>
+      <div class="title-area">
+        <div class="title-banner">4. Budizm</div>
+        <div class="subtitle-banner">✨ Siddharta Gautama’nın öğretilerine dayanan Budizm dininin tarihi, inanç esasları, kutsal metinleri ve ritüelleri.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Temel İlke:</strong> “Acı ve sıkıntıların temel nedeni arzular ve isteklerdir. Bu acıların üstesinden gelmek ve iç huzura ulaşmak sekiz dilimli yolu izlemekle mümkündür.” <em>(Budizm Öğretileri ve Dört Temel Hakikat)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">14 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Buda</span>
+                <div>Siddharta Gautama’nın incir ağacının altında düşünce halindeyken aydınlanmaya ulaştıktan sonra aldığı <mark>uyanmış veya aydınlanmış</mark> anlamına gelen unvandır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Nirvana</span>
+                <div>İnsanın tüm acılardan, isteklerden ve karma çarkından kurtulmasını sembolize eden Budizm’in <mark>nihai hedefi</mark>dir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Karma</span>
+                <div>Bireyin dünyadaki varoluşunun onun davranışlarının <mark>ahlaki sonuçlarına</mark> göre belirlenmesine ve kaderinin kendi iradesiyle çizilmesine denir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Tripitaka</span>
+                <div>Buda’nın ölümünün ardından onun sözlerinin ve öğretilerinin muhafaza edilmesi için yazılan Budizm’in kutsal metinleridir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Sangha</span>
+                <div>Buda tarafından kurulan ve öğretilerin çok geniş bir alana yayılmasını sağlayan <mark>rahipler topluluğudur</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Triratna</span>
+                <div>Budizm’de Buda’ya, Dharma’ya ve Sangha’ya sığınmayı ifade eden <mark>üç iman esası</mark>ndan oluşan kavramdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Dharma</span>
+                <div>Budizm inancında <mark>Buda’nın öğretilerini</mark> ve evrensel yasaları ifade eden kutsal kavramlardan biridir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Vihara</span>
+                <div>Budizm’e ait <mark>dinî yapıların</mark> ve ibadethanelerin genellikle adlandırıldığı genel isimdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Stupa</span>
+                <div>Budizm dinine ait mimari özellikler taşıyan <mark>kutsal yapılardan</mark> ve anıtsal yapılardan biridir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Pagoda</span>
+                <div>Uzakyol ve Asya kültüründe Budizm inancına hizmet eden <mark>çok katlı kule</mark> şeklindeki dinî yapılardır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Dharmaçakra</span>
+                <div>Budizm’in en önemli sembollerinden biri olan ve sekiz dilimli yolu temsil eden dharma çarkıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Vajra</span>
+                <div>Budist ritüellerde ve ibadetlerde kullanılan geleneksel meditasyon aletlerinden biridir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Mandala</span>
+                <div><mark>Evrenin başlangıcı</mark>nı ve sonunun olmadığını anlatan geometrik şekilli Budist sembolüdür.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Vesak</span>
+                <div>Dünya genelinde Budistler tarafından kutlanan önemli festivallerden biridir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Tarihsel Gelişimi ve Yaygın Olduğu Bölgeler</div>
+        <p class="sec-sub">Budizm’in ortaya çıkış süreci, kurucusu Siddharta Gautama ve coğrafi yayılım alanları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Ortaya Çıkışı:</strong> Budizm, <mark>MÖ 6. yüzyılda</mark> Hindistan’da <mark>Hinduizm’e tepki</mark> olarak ortaya çıkmış bir dindir. Bu dinin kurucusu olduğuna inanılan kişinin adı Siddharta Gautama’dır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Buda’nın Hayatı:</strong> Siddharta Gautama, kast sistemindeki <mark>kşatriyalar sınıfında</mark> yer alan bir prens olarak dünyaya gelmiştir. Maddi açıdan rahat bir hayat sürmesine rağmen <mark>mutluluk arayışında</mark> olan bir gençtir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Aydınlanma Süreci:</strong> Saray hayatını terk ederek <mark>münzevi bir yaşam</mark> süren Siddharta Gautama, incir ağacının altında düşünce halindeyken <mark>aydınlanmaya ulaşmıştır</mark>. Bu olaydan sonra kendisine uyanmış veya aydınlanmış anlamına gelen Buda ismi verilmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Yayılım Alanları:</strong> Buda, kurduğu <mark>Sangha adlı topluluk</mark> sayesinde öğretilerini çok geniş bir alana yaymayı başarmıştır. Günümüzde Çin, Tayland, Tibet, Japonya ve Kore gibi <mark>Uzak Doğu ülkelerinde</mark> yaygın olarak yaşanmaktadır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">5</div>
+                <div class="list-content"><strong>Küresel Nüfus:</strong> Güney Asya ve Uzak Doğu ülkelerinin yanı sıra Batı Avrupa, <mark>Amerika Birleşik Devletleri</mark> ve Avustralya gibi bölgelerde de Budizm mensupları bulunmaktadır. Günümüzde tahmini olarak 450 milyon Budist mensup olduğu bilinmektedir.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Tanrı Tasavvuru ve İnanç Esasları</div>
+        <p class="sec-sub">Budizm’in inanç esasları, dört temel hakikat, karma ve nirvana anlayışı.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Yaratıcı İnancı:</strong> Budizm’in ilk dönemlerinde <mark>yaratıcı bir tanrı</mark> inancı kesinlikle bulunmamaktadır. Ancak zaman geçtikçe Buda, zaman içinde <mark>tanrısal bir figür</mark> haline getirilmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Üç Cevher:</strong> Budizm inancında triratna yani üç cevher denilen üç temel iman esası yer alır. Bunlar Buda’ya, Dharma’ya ve Sangha’ya sığınırım şeklinde ifade edilmektedir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Dört Temel Hakikat:</strong> Budizm’e göre hayatın temel özelliği <mark>acı ve ıstırap</mark>tır. Acı ve sıkıntıların nedeni <mark>temel arzulardır</mark> ve bu sıkıntıların üstesinden gelmek tamamen mümkündür.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Sekiz Dilimli Yol:</strong> Acı ve sıkıntıların sona erdirilmesi <mark>sekiz dilimli yolu</mark> izlemekle doğrudan bağlıdır. Bu yol; <mark>doğru bilgi</mark>, doğru çaba, doğru davranış ve doğru konuşma gibi basamaklardan oluşur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">5</div>
+                <div class="list-content"><strong>Karma ve Nirvana:</strong> Karma inancına göre bireyin kaderi tanrı tarafından değil <mark>kendi iradesiyle</mark> çizilir. Budizm’in <mark>nihai hedefi</mark> olan nirvana ise insanın tüm acılardan ve karma çarkından kurtulmasını sembolize eder.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Ahlak Anlayışı ve Kutsal Metinler</div>
+        <p class="sec-sub">Budizm ahlakının temel ilkeleri ve Tripitaka adı verilen kutsal metinler.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Ahlakın Amacı:</strong> Budizm’de ahlakın temel amacı insanın davranışlarını düzelterek onu <mark>iç huzura</mark> ulaştırmasıdır. Buda’nın ortaya koyduğu <mark>sekiz dilimli yol</mark> aynı zamanda ahlak anlayışını da şekillendirir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Temel Ahlaki İlkeler:</strong> Budizm ahlakında <mark>duyguları dizginleme</mark>, ahlaken temizlenme ve insanları eşit görme ilkeleri ön plana çıkar. Ayrıca tüm canlılara karşı <mark>sevgi ve şefkatle</mark> davranılmasına büyük önem verilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Kutsal Metinlerin Doğuşu:</strong> Buda, yaşamı boyunca geride herhangi bir kutsal metin bırakmamıştır. Buda’nın ölümünün ardından onun sözlerinin <mark>muhafaza edilmesi</mark> amacıyla kutsal metinler yazılmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Tripitaka:</strong> Budizm’in kutsal metinlerine <mark>Tripitaka</mark> adı verilmektedir ve bu kelime <mark>üç sepet</mark> anlamına gelir. Bu metinler dinin temel öğretilerini sonraki nesillere aktarmaktadır.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Ritüelleri, Kutsal Mekânları ve Sembolleri</div>
+        <p class="sec-sub">Budist ritüelleri, vihara ve stupa gibi kutsal mekânlar ile temel dinî semboller.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Ritüellerin Yapısı:</strong> Budizm’de ritüellerin nesnesi genellikle Buda’dır ve bu uygulamalar çoğunlukla bireysel olarak yerine getirilir. Budistlerin belirlenmiş ve toplu yapılan <mark>haftalık bir ritüel</mark> günü bulunmamaktadır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Meditasyon ve Yoga:</strong> Budistler istedikleri vakit <mark>Buda heykelinin</mark> önüne gelerek kutsal metinlerden bölümler okurlar. Hinduizm’deki <mark>yoga uygulaması</mark> da Budizm ritüelleri arasında önemli bir yer tutar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Kutsal Mekânlar:</strong> Budizm’e ait dinî yapılar genellikle <mark>vihara olarak</mark> adlandırılmaktadır ve bunun yanında stupa ile pagoda diğer dinî yapılardır. Buda’nın doğduğu, aydınlandığı, ilk vaazını verdiği ve öldüğü yerler <mark>en kutsal dört mekân</mark>dır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Temel Semboller:</strong> <mark>Dharmaçakra</mark> yani dharma çarkı sekiz dilimli yolun sembolü olarak bilinir. Vajra bir meditasyon aletiyken, mandala ise evrenin başlangıcını ve sonunun olmadığını anlatan önemli bir semboldür.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Budizm ve Hinduizm Karşılaştırma Tablosu</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Ölçüt</th><th>Budizm</th><th>Hinduizm</th></tr></thead>
+              <tbody><tr><td>Ortaya Çıkış Nedeni</td><td>Hinduizm’e tepki olarak MÖ 6. yüzyılda ortaya çıkmıştır.</td><td>Kökeni Vedik döneme dayanan Hindistan’ın kadim inancıdır.</td></tr><tr><td>Yaratıcı Tasavvuru</td><td>İlk dönemlerinde yaratıcı bir tanrı inancı yer almaz.</td><td>Brahman adı verilen yüce ve yaratıcı bir ilke bulunur.</td></tr><tr><td>Kutsal Metinler</td><td>Buda’nın sözlerini içeren Tripitaka adlı üç sepet metinleridir.</td><td>Veda metinleri, Upanişadlar ve epik destanlar temel alınır.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Tanrı İnancı Ayrımı:</strong> Budizm’in ilk dönemlerinde yaratıcı bir tanrı inancı bulunmazken, zaman içinde Buda tanrısal bir figür haline getirilmiştir.</div><div class="trap-card"><strong>Haftalık İbadet Günü:</strong> İslamiyet veya Hristiyanlık gibi dinlerin aksine Budistlerin belirlenmiş ve zorunlu haftalık bir ritüel günü bulunmamaktadır.</div><div class="trap-card"><strong>Kutsal Metinlerin Yazılış Zamanı:</strong> Buda sağlığında hiçbir kutsal metin bırakmamış, Tripitaka adlı eserler onun ölümünden sonra yazılmıştır.</div><div class="trap-card"><strong>Sekiz Dilimli Yolun Amacı:</strong> Sekiz dilimli yol hem Budizm’in ahlak anlayışını belirler hem de insanları acılardan kurtarıp nirvanaya ulaştırır.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Budizm, insanın iç huzura ulaşması ve tüm acılardan kurtulması için ahlaki erdemleri ve sekiz dilimli yolu rehber edinir.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"7. Sınıf","courseTitle":"Din Kültürü ve Ahlak Bilgisi","unitTitle":"5.ÜNİTE – Yaşayan Dünya Dinleri","title":"4. Budizm","subtitle":"Siddharta Gautama’nın öğretilerine dayanan Budizm dininin tarihi, inanç esasları, kutsal metinleri ve ritüelleri.","mottoOrQuote":{"label":"Temel İlke","text":"Acı ve sıkıntıların temel nedeni arzular ve isteklerdir. Bu acıların üstesinden gelmek ve iç huzura ulaşmak sekiz dilimli yolu izlemekle mümkündür.","source":"Budizm Öğretileri ve Dört Temel Hakikat"}},"concepts":[{"term":"Buda","definition":"Siddharta Gautama’nın incir ağacının altında düşünce halindeyken aydınlanmaya ulaştıktan sonra aldığı uyanmış veya aydınlanmış anlamına gelen unvandır.","highlightKeyword":"uyanmış veya aydınlanmış","color":"amber"},{"term":"Nirvana","definition":"İnsanın tüm acılardan, isteklerden ve karma çarkından kurtulmasını sembolize eden Budizm’in nihai hedefidir.","highlightKeyword":"nihai hedefi","color":"emerald"},{"term":"Karma","definition":"Bireyin dünyadaki varoluşunun onun davranışlarının ahlaki sonuçlarına göre belirlenmesine ve kaderinin kendi iradesiyle çizilmesine denir.","highlightKeyword":"ahlaki sonuçlarına","color":"sky"},{"term":"Tripitaka","definition":"Buda’nın ölümünün ardından onun sözlerinin ve öğretilerinin muhafaza edilmesi için yazılan Budizm’in kutsal metinleridir.","highlightKeyword":"üç sepet","color":"rose"},{"term":"Sangha","definition":"Buda tarafından kurulan ve öğretilerin çok geniş bir alana yayılmasını sağlayan rahipler topluluğudur.","highlightKeyword":"rahipler topluluğudur","color":"violet"},{"term":"Triratna","definition":"Budizm’de Buda’ya, Dharma’ya ve Sangha’ya sığınmayı ifade eden üç iman esasından oluşan kavramdır.","highlightKeyword":"üç iman esası","color":"orange"},{"term":"Dharma","definition":"Budizm inancında Buda’nın öğretilerini ve evrensel yasaları ifade eden kutsal kavramlardan biridir.","highlightKeyword":"Buda’nın öğretilerini","color":"amber"},{"term":"Vihara","definition":"Budizm’e ait dinî yapıların ve ibadethanelerin genellikle adlandırıldığı genel isimdir.","highlightKeyword":"dinî yapıların","color":"emerald"},{"term":"Stupa","definition":"Budizm dinine ait mimari özellikler taşıyan kutsal yapılardan ve anıtsal yapılardan biridir.","highlightKeyword":"kutsal yapılardan","color":"sky"},{"term":"Pagoda","definition":"Uzakyol ve Asya kültüründe Budizm inancına hizmet eden çok katlı kule şeklindeki dinî yapılardır.","highlightKeyword":"çok katlı kule","color":"rose"},{"term":"Dharmaçakra","definition":"Budizm’in en önemli sembollerinden biri olan ve sekiz dilimli yolu temsil eden dharma çarkıdır.","highlightKeyword":"sekiz dilimli yolun","color":"violet"},{"term":"Vajra","definition":"Budist ritüellerde ve ibadetlerde kullanılan geleneksel meditasyon aletlerinden biridir.","highlightKeyword":"meditasyon aletidir","color":"orange"},{"term":"Mandala","definition":"Evrenin başlangıcını ve sonunun olmadığını anlatan geometrik şekilli Budist sembolüdür.","highlightKeyword":"evrenin başlangıcı","color":"amber"},{"term":"Vesak","definition":"Dünya genelinde Budistler tarafından kutlanan önemli festivallerden biridir.","highlightKeyword":"kutlanan üç festival","color":"emerald"}],"sections":[{"title":"1. Tarihsel Gelişimi ve Yaygın Olduğu Bölgeler","subtitle":"Budizm’in ortaya çıkış süreci, kurucusu Siddharta Gautama ve coğrafi yayılım alanları.","themeColor":"sky","items":[{"label":"Ortaya Çıkışı","text":"Budizm, MÖ 6. yüzyılda Hindistan’da Hinduizm’e tepki olarak ortaya çıkmış bir dindir. Bu dinin kurucusu olduğuna inanılan kişinin adı Siddharta Gautama’dır.","highlightWords":["MÖ 6. yüzyılda","Hinduizm’e tepki"]},{"label":"Buda’nın Hayatı","text":"Siddharta Gautama, kast sistemindeki kşatriyalar sınıfında yer alan bir prens olarak dünyaya gelmiştir. Maddi açıdan rahat bir hayat sürmesine rağmen mutluluk arayışında olan bir gençtir.","highlightWords":["kşatriyalar sınıfında","mutluluk arayışında"]},{"label":"Aydınlanma Süreci","text":"Saray hayatını terk ederek münzevi bir yaşam süren Siddharta Gautama, incir ağacının altında düşünce halindeyken aydınlanmaya ulaşmıştır. Bu olaydan sonra kendisine uyanmış veya aydınlanmış anlamına gelen Buda ismi verilmiştir.","highlightWords":["münzevi bir yaşam","aydınlanmaya ulaşmıştır"]},{"label":"Yayılım Alanları","text":"Buda, kurduğu Sangha adlı topluluk sayesinde öğretilerini çok geniş bir alana yaymayı başarmıştır. Günümüzde Çin, Tayland, Tibet, Japonya ve Kore gibi Uzak Doğu ülkelerinde yaygın olarak yaşanmaktadır.","highlightWords":["Sangha adlı topluluk","Uzak Doğu ülkelerinde"]},{"label":"Küresel Nüfus","text":"Güney Asya ve Uzak Doğu ülkelerinin yanı sıra Batı Avrupa, Amerika Birleşik Devletleri ve Avustralya gibi bölgelerde de Budizm mensupları bulunmaktadır. Günümüzde tahmini olarak 450 milyon Budist mensup olduğu bilinmektedir.","highlightWords":["Amerika Birleşik Devletleri"]}]},{"title":"2. Tanrı Tasavvuru ve İnanç Esasları","subtitle":"Budizm’in inanç esasları, dört temel hakikat, karma ve nirvana anlayışı.","themeColor":"rose","items":[{"label":"Yaratıcı İnancı","text":"Budizm’in ilk dönemlerinde yaratıcı bir tanrı inancı kesinlikle bulunmamaktadır. Ancak zaman geçtikçe Buda, zaman içinde tanrısal bir figür haline getirilmiştir.","highlightWords":["yaratıcı bir tanrı","tanrısal bir figür"]},{"label":"Üç Cevher","text":"Budizm inancında triratna yani üç cevher denilen üç temel iman esası yer alır. Bunlar Buda’ya, Dharma’ya ve Sangha’ya sığınırım şeklinde ifade edilmektedir."},{"label":"Dört Temel Hakikat","text":"Budizm’e göre hayatın temel özelliği acı ve ıstıraptır. Acı ve sıkıntıların nedeni temel arzulardır ve bu sıkıntıların üstesinden gelmek tamamen mümkündür.","highlightWords":["acı ve ıstırap","temel arzulardır"]},{"label":"Sekiz Dilimli Yol","text":"Acı ve sıkıntıların sona erdirilmesi sekiz dilimli yolu izlemekle doğrudan bağlıdır. Bu yol; doğru bilgi, doğru çaba, doğru davranış ve doğru konuşma gibi basamaklardan oluşur.","highlightWords":["sekiz dilimli yolu","doğru bilgi"]},{"label":"Karma ve Nirvana","text":"Karma inancına göre bireyin kaderi tanrı tarafından değil kendi iradesiyle çizilir. Budizm’in nihai hedefi olan nirvana ise insanın tüm acılardan ve karma çarkından kurtulmasını sembolize eder.","highlightWords":["kendi iradesiyle","nihai hedefi"]}]},{"title":"3. Ahlak Anlayışı ve Kutsal Metinler","subtitle":"Budizm ahlakının temel ilkeleri ve Tripitaka adı verilen kutsal metinler.","themeColor":"violet","items":[{"label":"Ahlakın Amacı","text":"Budizm’de ahlakın temel amacı insanın davranışlarını düzelterek onu iç huzura ulaştırmasıdır. Buda’nın ortaya koyduğu sekiz dilimli yol aynı zamanda ahlak anlayışını da şekillendirir.","highlightWords":["iç huzura","sekiz dilimli yol"]},{"label":"Temel Ahlaki İlkeler","text":"Budizm ahlakında duyguları dizginleme, ahlaken temizlenme ve insanları eşit görme ilkeleri ön plana çıkar. Ayrıca tüm canlılara karşı sevgi ve şefkatle davranılmasına büyük önem verilir.","highlightWords":["duyguları dizginleme","sevgi ve şefkatle"]},{"label":"Kutsal Metinlerin Doğuşu","text":"Buda, yaşamı boyunca geride herhangi bir kutsal metin bırakmamıştır. Buda’nın ölümünün ardından onun sözlerinin muhafaza edilmesi amacıyla kutsal metinler yazılmıştır.","highlightWords":["muhafaza edilmesi"]},{"label":"Tripitaka","text":"Budizm’in kutsal metinlerine Tripitaka adı verilmektedir ve bu kelime üç sepet anlamına gelir. Bu metinler dinin temel öğretilerini sonraki nesillere aktarmaktadır.","highlightWords":["Tripitaka","üç sepet"]}]},{"title":"4. Ritüelleri, Kutsal Mekânları ve Sembolleri","subtitle":"Budist ritüelleri, vihara ve stupa gibi kutsal mekânlar ile temel dinî semboller.","themeColor":"amber","items":[{"label":"Ritüellerin Yapısı","text":"Budizm’de ritüellerin nesnesi genellikle Buda’dır ve bu uygulamalar çoğunlukla bireysel olarak yerine getirilir. Budistlerin belirlenmiş ve toplu yapılan haftalık bir ritüel günü bulunmamaktadır.","highlightWords":["haftalık bir ritüel"]},{"label":"Meditasyon ve Yoga","text":"Budistler istedikleri vakit Buda heykelinin önüne gelerek kutsal metinlerden bölümler okurlar. Hinduizm’deki yoga uygulaması da Budizm ritüelleri arasında önemli bir yer tutar.","highlightWords":["buda heykelinin","yoga uygulaması"]},{"label":"Kutsal Mekânlar","text":"Budizm’e ait dinî yapılar genellikle vihara olarak adlandırılmaktadır ve bunun yanında stupa ile pagoda diğer dinî yapılardır. Buda’nın doğduğu, aydınlandığı, ilk vaazını verdiği ve öldüğü yerler en kutsal dört mekândır.","highlightWords":["vihara olarak","en kutsal dört mekân"]},{"label":"Temel Semboller","text":"Dharmaçakra yani dharma çarkı sekiz dilimli yolun sembolü olarak bilinir. Vajra bir meditasyon aletiyken, mandala ise evrenin başlangıcını ve sonunun olmadığını anlatan önemli bir semboldür.","highlightWords":["Dharmaçakra"]}]}],"comparisonTable":{"title":"Budizm ve Hinduizm Karşılaştırma Tablosu","headers":["Ölçüt","Budizm","Hinduizm"],"rows":[["Ortaya Çıkış Nedeni","Hinduizm’e tepki olarak MÖ 6. yüzyılda ortaya çıkmıştır.","Kökeni Vedik döneme dayanan Hindistan’ın kadim inancıdır."],["Yaratıcı Tasavvuru","İlk dönemlerinde yaratıcı bir tanrı inancı yer almaz.","Brahman adı verilen yüce ve yaratıcı bir ilke bulunur."],["Kutsal Metinler","Buda’nın sözlerini içeren Tripitaka adlı üç sepet metinleridir.","Veda metinleri, Upanişadlar ve epik destanlar temel alınır."]]},"criticalPoints":[{"title":"Tanrı İnancı Ayrımı","description":"Budizm’in ilk dönemlerinde yaratıcı bir tanrı inancı bulunmazken, zaman içinde Buda tanrısal bir figür haline getirilmiştir."},{"title":"Haftalık İbadet Günü","description":"İslamiyet veya Hristiyanlık gibi dinlerin aksine Budistlerin belirlenmiş ve zorunlu haftalık bir ritüel günü bulunmamaktadır."},{"title":"Kutsal Metinlerin Yazılış Zamanı","description":"Buda sağlığında hiçbir kutsal metin bırakmamış, Tripitaka adlı eserler onun ölümünden sonra yazılmıştır."},{"title":"Sekiz Dilimli Yolun Amacı","description":"Sekiz dilimli yol hem Budizm’in ahlak anlayışını belirler hem de insanları acılardan kurtarıp nirvanaya ulaştırır."}],"notebookNotes":[{"groupTitle":"Kuruluş ve Tarih","points":["Budizm, MÖ 6. yüzyılda Hindistan’da Siddharta Gautama tarafından kurulmuştur.","Siddharta Gautama, aydınlandıktan sonra uyanmış anlamına gelen Buda unvanını almıştır.","Kurduğu Sangha adlı topluluk sayesinde öğretileri geniş alanlara yayılmıştır."]},{"groupTitle":"İnanç ve Ahlak Esasları","points":["Budizm’de üç iman esasına triratna adı verilir ve bunlar Buda, Dharma ile Sangha’dır.","Hayatın temel acılarının nedeni arzular ve isteklerdir.","Sekiz dilimli yol, insanın ahlaklı ve huzurlu bir yaşam sürmesini sağlar."]},{"groupTitle":"Kutsal Metin ve İbadetler","points":["Budizm’in kutsal metinlerine üç sepet anlamına gelen Tripitaka denir.","Budistlerin ibadethaneleri vihara, stupa ve pagoda olarak adlandırılır.","Dharmaçakra, vajra ve mandala Budizm’in bilinen temel sembolleridir."]}],"footerQuote":"Budizm, insanın iç huzura ulaşması ve tüm acılardan kurtulması için ahlaki erdemleri ve sekiz dilimli yolu rehber edinir."}</script>
+</body>
+</html>

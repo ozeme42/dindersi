@@ -1,567 +1,398 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>7. Sınıf DKAB - Dünya ve Ahiret Hayatı İnteraktif Özeti</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- FontAwesome CDN -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Amiri:wght@700&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            background-color: #f8fafc;
-        }
-        .font-arabic {
-            font-family: 'Amiri', serif;
-        }
-        .tab-btn.active {
-            background-color: #059669;
-            color: #ffffff;
-            box-shadow: 0 4px 12px rgba(5, 150, 105, 0.25);
-        }
-        .step-card.active {
-            border-color: #059669;
-            background-color: #ecfdf5;
-        }
-        /* Custom Scrollbar for Smartboards */
-        ::-webkit-scrollbar {
-            width: 8px;
-            height: 8px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #f1f5f9;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #cbd5e1;
-            border-radius: 4px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: #94a3b8;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2. Dünya ve Ahiret Hayatı — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
 </head>
-<body class="text-slate-800 antialiased min-h-screen flex flex-col">
-
-    <!-- ÜST BİLGİ VE BAŞLIK BAR (Akıllı Tahta Uyumlu) -->
-    <header class="bg-gradient-to-r from-emerald-800 via-teal-700 to-emerald-900 text-white shadow-lg sticky top-0 z-50">
-        <div class="max-w-7xl mx-auto px-4 py-3 sm:px-6 lg:px-8 flex flex-wrap justify-between items-center gap-2">
-            <div class="flex items-center space-x-3">
-                <div class="bg-emerald-600/50 p-2.5 rounded-xl border border-emerald-400/30">
-                    <i class="fa-solid fa-book-quran text-2xl text-emerald-200"></i>
-                </div>
-                <div>
-                    <span class="text-xs font-semibold uppercase tracking-wider text-emerald-300">MEB 7. Sınıf Din Kültürü ve Ahlak Bilgisi</span>
-                    <h1 class="text-xl sm:text-2xl font-bold leading-tight">1. Ünite: 1.2. Dünya ve Ahiret Hayatı</h1>
-                </div>
-            </div>
-            <div class="flex items-center gap-2 bg-emerald-950/40 px-3 py-1.5 rounded-lg border border-emerald-500/20 text-xs sm:text-sm">
-                <i class="fa-solid fa-laptop-code text-emerald-400"></i>
-                <span class="font-medium text-emerald-100">İnteraktif Akıllı Tahta Özeti</span>
-            </div>
-        </div>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Din Kültürü ve Ahlak Bilgisi</div>
+      <div class="title-area">
+        <div class="title-banner">2. Dünya ve Ahiret Hayatı</div>
+        <div class="subtitle-banner">✨ Dünya hayatının geçici yapısı, ahiret inancı ve ahiret hayatının aşamaları hakkında kapsamlı inceleme.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Ayet Meali:</strong> “O, hanginizin daha güzel amel yapacağını sınamak için ölümü ve hayatı yaratandır. O, mutlak güç sahibidir, çok bağışlayandır.” <em>(Mülk suresi, 2. ayet.)</em></div>
     </header>
-
-    <!-- ANA İÇERİK KONTEYNERİ -->
-    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex-grow w-full">
-
-        <!-- KAZANIM ÖZETİ & HIZLI BAKIŞ -->
-        <section class="bg-white rounded-2xl p-4 sm:p-6 shadow-sm border border-slate-200/80 mb-6">
-            <div class="flex items-center gap-2 mb-3 text-emerald-800 font-bold text-lg">
-                <i class="fa-solid fa-bullseye text-emerald-600"></i>
-                <h2>Konu Özetinin Ana Kazanımları</h2>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                <div class="flex items-start gap-3 bg-emerald-50/60 p-3.5 rounded-xl border border-emerald-100">
-                    <i class="fa-solid fa-seedling text-emerald-600 text-lg mt-0.5"></i>
-                    <p class="text-xs sm:text-sm text-slate-700 font-medium"><strong>Yaratılış Amacı:</strong> İnsanın ve kâinatın bir amaçla yaratıldığını, dünya hayatının bir imtihan olduğunu kavrar.</p>
-                </div>
-                <div class="flex items-start gap-3 bg-teal-50/60 p-3.5 rounded-xl border border-teal-100">
-                    <i class="fa-solid fa-timeline text-teal-600 text-lg mt-0.5"></i>
-                    <p class="text-xs sm:text-sm text-slate-700 font-medium"><strong>Ahiret Aşamaları:</strong> Ölümle başlayan ve ebediyen sürecek olan ahiret hayatının evrelerini öğrenir.</p>
-                </div>
-                <div class="flex items-start gap-3 bg-amber-50/60 p-3.5 rounded-xl border border-amber-100">
-                    <i class="fa-solid fa-scale-balanced text-amber-600 text-lg mt-0.5"></i>
-                    <p class="text-xs sm:text-sm text-slate-700 font-medium"><strong>İlahî Adalet:</strong> Dünya hayatında yapılan tüm amellerin karşılığının ahirette eksiksiz verileceğine inanır.</p>
-                </div>
-            </div>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">11 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Ahiret</span>
+                <div>Dünya hayatının sona ermesiyle başlayan ve sonsuza kadar devam edecek olan <mark>ebedî hayattır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Ömür</span>
+                <div>Her canlının doğumundan ölümüne kadar sahip olduğu <mark>yaşam süresini</mark> ifade eden kavramdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Ecel</span>
+                <div>Ölüm için Allah katında belirlenen ve <mark>takdir edilen zaman</mark>ın gelmesi, hayatın son bulmasıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Kıyamet</span>
+                <div>Kâinattaki her şeyin son bulması ve insanların yaptıklarının hesabını vermek üzere <mark>diriltilecekleri zamandır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Baas</span>
+                <div>Kıyametten sonra İsrafil&#39;in sura ikinci defa üflemesiyle insanların Allah tarafından <mark>yeniden diriltilmesidir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Berzah</span>
+                <div>Dünya ile ahiret hayatı arasında yer alan ve ölümle başlayan <mark>kabir hayatı</mark> dönemidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Mahşer</span>
+                <div>Tüm insanların yeniden diriltildikten sonra dünyada yaptıklarının hesabını vermek üzere <mark>toplanacakları yerdir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Amel Defteri</span>
+                <div>İnsanların dünya hayatında yapmış oldukları tüm iyilik ve kötülüklerin <mark>yazılı olduğu defterdir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Mizan</span>
+                <div>İnsanların günah ve sevaplarının, iyilik ve kötülüklerinin adaletle tartılacağı <mark>manevi terazidir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Cennet</span>
+                <div>Müminlerin, ahiret hayatında sonsuza kadar kalacakları ve içinden ırmaklar akan <mark>mükâfat yeridir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Cehennem</span>
+                <div>İslam inanç esaslarını benimsemeyenlerin veya kötülük yapanların ahirette <mark>cezalarını çekecekleri yerdir</mark>.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Dünya Hayatının Sonu ve Ahiret İnancı</div>
+        <p class="sec-sub">Dünya hayatının geçiciliği ve ahiret inancının İslam&#39;daki yeri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Hayatın Amaçlı Yaratılışı:</strong> Hayatı ve ölümü yaratan Yüce Allah, evrendeki her şeyi <mark>bir amaçla</mark> yaratmıştır. İnsanın yaratılış gayesi, dünya hayatında <mark>güzel ameller</mark> yaparak imtihanı kazanmaktır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Dünya Hayatının Geçiciliği:</strong> İnsan ömrü tıpkı sonbaharda yapraklarını döküp kışın canlılığını yitiren, baharda ise yeniden yeşeren ağaçlara benzer. <mark>Ölüm</mark> dünya hayatının sonu değil, <mark>yeni bir başlangıçtır</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Ahiret İnancının Önemi:</strong> Ahirete iman, İslam&#39;ın temel <mark>inanç esasları</mark> arasında yer alır. Allah&#39;a inanan her Müslüman, dünya hayatının bir sonu olduğuna ve ahiret hayatının <mark>sonsuzluğuna</mark> inanır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Peygamberlerin Tebliği:</strong> Hz. Adem&#39;den itibaren bütün <mark>peygamberler</mark> insanlara <mark>ahiret hayatının varlığını</mark> bildirmiştir. Hz. Muhammed de pek çok hadisinde insanlara ahiretle ilgili önemli bilgiler vermiştir.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Ahiret Hayatının Başlıca Aşamaları</div>
+        <p class="sec-sub">Ölümden başlayıp cennet ve cehenneme kadar uzanan ilahi süreç.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Ölüm ve Berzah Âlemi:</strong> Her nefis ölümü tadacak ve insan için belirlenen <mark>ecel</mark> gelince dünya hayatı sona erecektir. Ölümle birlikte insanlar için kabir hayatı olarak bilinen <mark>berzah âlemi</mark> başlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Kıyametin Kopması:</strong> Dünya için takdir edilen süre dolunca <mark>İsrafil&#39;in sura üflemesiyle</mark> <mark>kıyamet kopacak</mark> ve evrendeki düzen sona erecektir. Kıyametin ne zaman kopacağı yalnızca Allah katındadır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Baas ve Yeniden Diriliş:</strong> Sura ikinci defa üflendiğinde insanlar Yüce Allah tarafından <mark>yeniden diriltilecektir</mark>. Ölümden sonra yeniden diriliş anlamına gelen bu aşama <mark>baas</mark> olarak adlandırılmaktadır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Mahşerde Toplanma:</strong> Öldükten sonra dirilmenin ardından tüm insanlar <mark>hesap vermek</mark> üzere bir araya getirilecektir. İnsanların toplandığı bu alana <mark>mahşer</mark> adı verilir ve kimse kaçamaz.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Hesap, Mizan ve Son Durak</div>
+        <p class="sec-sub">Amel defterlerinin verilmesi, adalet terazisi ve ebedî yurdun belirlenmesi.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Amel Defterlerinin Verilmesi:</strong> Mahşerde insanlara dünya hayatında yaptıklarının en küçük detayına kadar yazıldığı <mark>amel defterleri</mark> verilecektir. Hiç kimseye zerre kadar zulmedilmeyecek ve <mark>adalet</mark> sağlanacaktır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Mizan ve Tartı:</strong> Amel defterlerinin verilmesinden sonra <mark>mizan</mark> adı verilen manevi terazide <mark>sevap ve günahlar</mark> tartılacaktır. Sevapları ağır gelenler mükâfatlandırılacak, hafif gelenler ise cezalandırılacaktır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Cennet Ebedî Mükâfat Yeri:</strong> Hesabın görülmesinin ardından <mark>müminler</mark> içinden ırmaklar akan, muhteşem köşklerin ve ebedî mutluluğun bulunduğu <mark>cennete</mark> gönderilecektir. Cennet, iyilik yapanların mükâfat yeridir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Cehennem Cezalandırma Yeri:</strong> İslam inanç esaslarını <mark>inkâr edenlerin</mark> ve dünyada kötülük işleyenlerin cezalarını çekecekleri yer ise <mark>cehennemdir</mark>. Kâfirler cehennem ateşinde ebedî olarak kalacaklardır.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Dünya ve Ahiret Hayatının İlişkisi</div>
+        <p class="sec-sub">Dünyadaki davranışların ahiret hayatına olan doğrudan etkisi.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Mutlak Adaletin Tecellisi:</strong> Dünya hayatında her zaman tam adalet sağlanamadığı için haksızlıklar yaşanmaktadır. Adaletin mutlak anlamda gerçekleşeceği ve herkesin hakkını alacağı yer <mark>ahirettir</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Sıkı Bir Bağlantı:</strong> Dünya ve ahiret hayatı arasında <mark>sıkı bir bağ</mark> vardır çünkü ahiret hayatı insanların <mark>dünyada yaptıklarına göre</mark> şekillenecektir. Akıllı insan ölümden sonrası için çalışandır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>İlahi Merhamet ve Tövbe:</strong> Yüce Allah <mark>iyilikleri kat kat ödüllendirirken</mark> kötülüğe sadece hak ettiği kadar karşılık verir. Allah kullarına <mark>tövbe etmeleri</mark> ve yanlışlarından dönmeleri için fırsat tanır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Hesap ve Sorumluluk Bilinci:</strong> İnsan ahirette ömrünü nerede tükettiğinden, gençliğini nasıl geçirdiğinden, malını nereden kazanıp nereye harcadığından ve bilgisiyle <mark>amel edip etmediğinden</mark> <mark>hesaba çekilecektir</mark>.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Dünya ve Ahiret Hayatının Karşılaştırılması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Ölçüt</th><th>Dünya Hayatı</th><th>Ahiret Hayatı</th></tr></thead>
+              <tbody><tr><td>Süreç ve Süre</td><td>Sınırlı ve geçici bir yaşam süresidir.</td><td>Sonsuz ve ebedî bir varlık âlemidir.</td></tr><tr><td>Amacı</td><td>İmtihan yeri olup amel işleme zamanıdır.</td><td>Hesap verme ve karşılık görme yeridir.</td></tr><tr><td>Koşullar</td><td>Çeşitli sıkıntıların ve imtihanların bulunduğu yerdir.</td><td>Asıl, gerçek ve kusursuz hayatın yaşandığı yerdir.</td></tr></tbody>
+            </table>
+          </div>
         </section>
-
-        <!-- SEKMELİ MÖNÜ (TAB NAVIGATION) -->
-        <div class="flex flex-wrap gap-2 mb-6 border-b border-slate-200 pb-3">
-            <button onclick="switchTab('tab-giris')" id="btn-tab-giris" class="tab-btn active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all flex items-center gap-2">
-                <i class="fa-solid fa-compass"></i> 1. Giriş ve İnanç Esası
-            </button>
-            <button onclick="switchTab('tab-asamalar')" id="btn-tab-asamalar" class="tab-btn bg-white text-slate-600 hover:bg-slate-100 border border-slate-200 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all flex items-center gap-2">
-                <i class="fa-solid fa-bars-staggered"></i> 2. Ahiret Hayatının Aşamaları
-            </button>
-            <button onclick="switchTab('tab-kavramlar')" id="btn-tab-kavramlar" class="tab-btn bg-white text-slate-600 hover:bg-slate-100 border border-slate-200 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all flex items-center gap-2">
-                <i class="fa-solid fa-book"></i> 3. Temel Kavramlar & Cennet İsimleri
-            </button>
-            <button onclick="switchTab('tab-ayet-hadis')" id="btn-tab-ayet-hadis" class="tab-btn bg-white text-slate-600 hover:bg-slate-100 border border-slate-200 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all flex items-center gap-2">
-                <i class="fa-solid fa-quote-left"></i> 4. Ayet ve Hadis Kutusu
-            </button>
-            <button onclick="switchTab('tab-adalet')" id="btn-tab-adalet" class="tab-btn bg-white text-slate-600 hover:bg-slate-100 border border-slate-200 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all flex items-center gap-2">
-                <i class="fa-solid fa-balance-scale"></i> 5. Allah'ın Adaleti ve İpuçları
-            </button>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Ölüm ve Berzah İlişkisi:</strong> Ölüm, dünya hayatının sonu ve ahiret hayatının başlangıcıdır. Kabir hayatı olarak bilinen berzah ise dünya ile ahiret arasındaki bekleme süresidir.</div><div class="trap-card"><strong>Kıyamet ile Baas Farkı:</strong> Kıyamet kâinattaki düzenin tamamen sona ermesini ifade ederken, baas ise sura ikinci üflenişte insanların yeniden diriltilmesini ifade eder.</div><div class="trap-card"><strong>Mahşer ve Mizan Sıralaması:</strong> İnsanlar dirildikten sonra mahşerde toplanır, amel defterleri verilir ve ardından mizan adı verilen manevi terazide tartılırlar.</div><div class="trap-card"><strong>Dünyanın İmtihan Yeri Olması:</strong> Dünya hayatı çalışmak ve amel işlemek için verilmiş geçici bir fırsattır; ahiret ise bu amellerin karşılığının eksiksiz alınacağı yerdir.</div>
         </div>
-
-        <!-- SEKME 1: GİRİŞ VE İNANÇ ESASI -->
-        <div id="tab-giris" class="tab-content space-y-6">
-            <!-- Hikaye / Benzetme Kutusu -->
-            <div class="bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-200 rounded-2xl p-5 shadow-sm">
-                <div class="flex items-center gap-3 mb-2 text-amber-900 font-bold">
-                    <span class="bg-amber-200 text-amber-900 p-2 rounded-lg"><i class="fa-solid fa-tree"></i></span>
-                    <h3 class="text-base sm:text-lg">Konuya Başlarken: Yaprak ve İnsan Hayatının Benzerliği</h3>
-                </div>
-                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                    Sonbaharda kuruyup dökülen bir çınar yaprağı ile insanın hayat macerası birbirine benzer. İnsan da bir ağaç gibi önce doğar (fidan), büyür ve güçlenir (yapraklarla bezenmiş ağaç), ardından yaşlanır ve yapraklarını dökerek kış mevsimine girer. Ancak ağaç nasıl kışın yapraklarını döküp baharda yeniden yeşeriyorsa; insan da öldükten sonra <strong>ahiret mevsimi</strong> geldiğinde yeniden diriltilecektir.
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <!-- Ahiret İnancı Nedir? -->
-                <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-3">
-                    <div class="flex items-center gap-2 text-emerald-800 font-bold border-b border-slate-100 pb-2">
-                        <i class="fa-solid fa-kaaba text-emerald-600"></i>
-                        <h3>Ahiret Sözlük ve Terim Anlamı</h3>
-                    </div>
-                    <ul class="space-y-2 text-xs sm:text-sm text-slate-700">
-                        <li class="flex items-start gap-2">
-                            <i class="fa-solid fa-check text-emerald-500 mt-1"></i>
-                            <span><strong>Sözlük Anlamı:</strong> "Son, sonra olan ve son gün" anlamlarına gelir.</span>
-                        </li>
-                        <li class="flex items-start gap-2">
-                            <i class="fa-solid fa-check text-emerald-500 mt-1"></i>
-                            <span><strong>Terim Anlamı:</strong> Dünya hayatının sona ermesiyle başlayan ebedî (sonsuz) hayattır.</span>
-                        </li>
-                        <li class="flex items-start gap-2">
-                            <i class="fa-solid fa-check text-emerald-500 mt-1"></i>
-                            <span><strong>İnanç Esası:</strong> Ahirete iman, İslam’ın temel inanç esasları arasında yer alır. Allah’a iman eden her Müslüman ahirete kesin olarak inanır.</span>
-                        </li>
-                        <li class="flex items-start gap-2">
-                            <i class="fa-solid fa-check text-emerald-500 mt-1"></i>
-                            <span><strong>Peygamberlerin Tebliğ Adımı:</strong> Hz. Âdem’den itibaren bütün peygamberler ve Hz. Muhammed (sav) ahiret hayatının varlığını insanlara bildirmiştir.</span>
-                        </li>
-                    </ul>
-                </div>
-
-                <!-- Yaratılış ve İmtihan Amacı -->
-                <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-3">
-                    <div class="flex items-center gap-2 text-teal-800 font-bold border-b border-slate-100 pb-2">
-                        <i class="fa-solid fa-hand-holding-heart text-teal-600"></i>
-                        <h3>Hayatın ve Ölümün Var Ediliş Amacı</h3>
-                    </div>
-                    <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                        Hayatı ve ölümü yaratan Allah (cc), yer ile gök arasındaki her şeyi bir amaçla yaratmıştır. İnsanın yaratılış amacı da sınanmaktır.
-                    </p>
-                    <div class="bg-emerald-900 text-emerald-50 p-4 rounded-xl space-y-2 text-xs sm:text-sm shadow-inner">
-                        <div class="flex justify-between items-center text-emerald-300 font-semibold border-b border-emerald-800 pb-1">
-                            <span><i class="fa-solid fa-book-open"></i> Mülk Suresi, 2. Ayet</span>
-                            <span class="text-xs bg-emerald-800 text-emerald-200 px-2 py-0.5 rounded">Ayet-i Kerime</span>
-                        </div>
-                        <p class="italic text-emerald-100">
-                            "O, hanginizin daha güzel amel yapacağını sınamak için ölümü ve hayatı yaratandır. O, mutlak güç sahibidir, çok bağışlayandır."
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- SEKME 2: AHİRET HAYATININ AŞAMALARI -->
-        <div id="tab-asamalar" class="tab-content hidden space-y-6">
-            <div class="bg-slate-900 text-white p-4 rounded-2xl text-center">
-                <h3 class="text-base sm:text-lg font-bold text-emerald-400">Ahiret Hayatının Sıralı Aşamaları</h3>
-                <p class="text-xs text-slate-300">Aşağıdaki adımlara tıklayarak veya dokunarak her bir aşamanın ayrıntılarını inceleyebilirsiniz.</p>
-            </div>
-
-            <!-- Adım Adım Aşamalar İnteraktif Kartları -->
-            <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-8 gap-2">
-                <button onclick="selectStep(1)" id="step-btn-1" class="step-card active border-2 border-slate-200 bg-white p-3 rounded-xl text-center hover:border-emerald-500 transition-all">
-                    <div class="text-lg font-bold text-emerald-600">1</div>
-                    <div class="text-xs font-semibold text-slate-800">Ölüm</div>
-                </button>
-                <button onclick="selectStep(2)" id="step-btn-2" class="step-card border-2 border-slate-200 bg-white p-3 rounded-xl text-center hover:border-emerald-500 transition-all">
-                    <div class="text-lg font-bold text-emerald-600">2</div>
-                    <div class="text-xs font-semibold text-slate-800">Berzah</div>
-                </button>
-                <button onclick="selectStep(3)" id="step-btn-3" class="step-card border-2 border-slate-200 bg-white p-3 rounded-xl text-center hover:border-emerald-500 transition-all">
-                    <div class="text-lg font-bold text-emerald-600">3</div>
-                    <div class="text-xs font-semibold text-slate-800">Kıyamet</div>
-                </button>
-                <button onclick="selectStep(4)" id="step-btn-4" class="step-card border-2 border-slate-200 bg-white p-3 rounded-xl text-center hover:border-emerald-500 transition-all">
-                    <div class="text-lg font-bold text-emerald-600">4</div>
-                    <div class="text-xs font-semibold text-slate-800">Baas</div>
-                </button>
-                <button onclick="selectStep(5)" id="step-btn-5" class="step-card border-2 border-slate-200 bg-white p-3 rounded-xl text-center hover:border-emerald-500 transition-all">
-                    <div class="text-lg font-bold text-emerald-600">5</div>
-                    <div class="text-xs font-semibold text-slate-800">Mahşer</div>
-                </button>
-                <button onclick="selectStep(6)" id="step-btn-6" class="step-card border-2 border-slate-200 bg-white p-3 rounded-xl text-center hover:border-emerald-500 transition-all">
-                    <div class="text-lg font-bold text-emerald-600">6</div>
-                    <div class="text-xs font-semibold text-slate-800">Amel Defteri</div>
-                </button>
-                <button onclick="selectStep(7)" id="step-btn-7" class="step-card border-2 border-slate-200 bg-white p-3 rounded-xl text-center hover:border-emerald-500 transition-all">
-                    <div class="text-lg font-bold text-emerald-600">7</div>
-                    <div class="text-xs font-semibold text-slate-800">Mizan</div>
-                </button>
-                <button onclick="selectStep(8)" id="step-btn-8" class="step-card border-2 border-slate-200 bg-white p-3 rounded-xl text-center hover:border-emerald-500 transition-all">
-                    <div class="text-lg font-bold text-emerald-600">8</div>
-                    <div class="text-xs font-semibold text-slate-800">Cennet/Cehennem</div>
-                </button>
-            </div>
-
-            <!-- Detay Gösterim Alanı -->
-            <div id="step-detail-box" class="bg-white p-6 rounded-2xl border border-emerald-200 shadow-md">
-                <!-- JS dinamik dolduracak -->
-            </div>
-        </div>
-
-        <!-- SEKME 3: TEMEL KAVRAMLAR & CENNET İSİMLERİ -->
-        <div id="tab-kavramlar" class="tab-content hidden space-y-6">
-            <div class="flex items-center justify-between border-b border-slate-200 pb-2">
-                <h3 class="text-base sm:text-lg font-bold text-slate-800"><i class="fa-solid fa-book-bookmark text-emerald-600"></i> Ahiret Hayatıyla İlgili Temel Kavramlar</h3>
-                <span class="text-xs bg-emerald-100 text-emerald-800 px-2.5 py-1 rounded-full font-semibold">9 Kilit Terim</span>
-            </div>
-
-            <!-- Kavram Kartları Izgarası -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                <div class="bg-white p-4 rounded-xl border-l-4 border-emerald-500 shadow-sm border-y border-r border-slate-200 space-y-1">
-                    <h4 class="font-bold text-emerald-700 text-sm">Ömür</h4>
-                    <p class="text-xs text-slate-600">Her canlının doğumundan ölümüne kadar sahip olduğu yaşam süresidir.</p>
-                </div>
-                <div class="bg-white p-4 rounded-xl border-l-4 border-emerald-500 shadow-sm border-y border-r border-slate-200 space-y-1">
-                    <h4 class="font-bold text-emerald-700 text-sm">Ecel</h4>
-                    <p class="text-xs text-slate-600">Ölüm için belirlenen ve takdir edilen zaman, hayatın son bulması, ölüm vaktinin gelmesidir.</p>
-                </div>
-                <div class="bg-white p-4 rounded-xl border-l-4 border-teal-500 shadow-sm border-y border-r border-slate-200 space-y-1">
-                    <h4 class="font-bold text-teal-700 text-sm">Kıyamet</h4>
-                    <p class="text-xs text-slate-600">Kâinattaki her şeyin son bulması ve insanların yaptıklarının hesabını vermek üzere diriltilecekleri zamandır.</p>
-                </div>
-                <div class="bg-white p-4 rounded-xl border-l-4 border-teal-500 shadow-sm border-y border-r border-slate-200 space-y-1">
-                    <h4 class="font-bold text-teal-700 text-sm">Baas (Bas'u Ba'del Mevt)</h4>
-                    <p class="text-xs text-slate-600">Kıyametten sonra İsrafil’in (as) sûra ikinci defa üflemesiyle insanların Allah tarafından yeniden diriltilmesidir.</p>
-                </div>
-                <div class="bg-white p-4 rounded-xl border-l-4 border-cyan-500 shadow-sm border-y border-r border-slate-200 space-y-1">
-                    <h4 class="font-bold text-cyan-700 text-sm">Mahşer (ve Haşir)</h4>
-                    <p class="text-xs text-slate-600">İnsanların diriltildikten sonra bir araya toplanmalarına <strong>haşir</strong>, toplanacakları yere ise <strong>mahşer</strong> denir.</p>
-                </div>
-                <div class="bg-white p-4 rounded-xl border-l-4 border-cyan-500 shadow-sm border-y border-r border-slate-200 space-y-1">
-                    <h4 class="font-bold text-cyan-700 text-sm">Amel Defteri (Kitap)</h4>
-                    <p class="text-xs text-slate-600">İnsanların dünya hayatında tüm yaptıklarının kaydedildiği defterdir. En küçük ayrıntı bile yer alır.</p>
-                </div>
-                <div class="bg-white p-4 rounded-xl border-l-4 border-amber-500 shadow-sm border-y border-r border-slate-200 space-y-1">
-                    <h4 class="font-bold text-amber-700 text-sm">Mizan</h4>
-                    <p class="text-xs text-slate-600">İnsanların günah ve sevaplarının, iyilik ve kötülüklerinin tartılacağı manevi adalet terazisidir.</p>
-                </div>
-                <div class="bg-white p-4 rounded-xl border-l-4 border-green-500 shadow-sm border-y border-r border-slate-200 space-y-1">
-                    <h4 class="font-bold text-green-700 text-sm">Cennet</h4>
-                    <p class="text-xs text-slate-600">Müminlerin, ahiret hayatında sonsuza kadar kalacakları nimetlerle dolu mükâfat yeridir.</p>
-                </div>
-                <div class="bg-white p-4 rounded-xl border-l-4 border-rose-500 shadow-sm border-y border-r border-slate-200 space-y-1">
-                    <h4 class="font-bold text-rose-700 text-sm">Cehennem</h4>
-                    <p class="text-xs text-slate-600">İslam inanç esaslarını benimsemeyen ya da bu inançlara uygun yaşamayanların cezalarını çekecekleri yerdir.</p>
-                </div>
-            </div>
-
-            <!-- Kur'an-ı Kerim'de Geçen Cennet İsimleri -->
-            <div class="bg-gradient-to-br from-emerald-900 to-teal-900 text-white p-5 rounded-2xl shadow-md">
-                <div class="flex items-center gap-2 mb-3 border-b border-emerald-700/60 pb-2">
-                    <i class="fa-solid fa-kaaba text-amber-300 text-lg"></i>
-                    <h3 class="font-bold text-base sm:text-lg text-emerald-100">Kur'an-ı Kerim'de Geçen Cennet İsimleri (Bilgi Görseli 1.4)</h3>
-                </div>
-                <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-7 gap-2 text-center">
-                    <div class="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 hover:bg-white/20 transition-all">
-                        <div class="text-amber-300 font-bold text-sm">Firdevs</div>
-                    </div>
-                    <div class="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 hover:bg-white/20 transition-all">
-                        <div class="text-amber-300 font-bold text-sm">Adn</div>
-                    </div>
-                    <div class="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 hover:bg-white/20 transition-all">
-                        <div class="text-amber-300 font-bold text-sm">Meva</div>
-                    </div>
-                    <div class="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 hover:bg-white/20 transition-all">
-                        <div class="text-amber-300 font-bold text-sm">Hüsna</div>
-                    </div>
-                    <div class="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 hover:bg-white/20 transition-all">
-                        <div class="text-amber-300 font-bold text-sm">Darüsselam</div>
-                    </div>
-                    <div class="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 hover:bg-white/20 transition-all">
-                        <div class="text-amber-300 font-bold text-xs sm:text-sm">Darülmukame</div>
-                    </div>
-                    <div class="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 hover:bg-white/20 transition-all">
-                        <div class="text-amber-300 font-bold text-sm">Naim</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- SEKME 4: AYET VE HADİS KUTUSU -->
-        <div id="tab-ayet-hadis" class="tab-content hidden space-y-6">
-            <div class="bg-emerald-50 border border-emerald-200 p-4 rounded-2xl flex items-center gap-3">
-                <i class="fa-solid fa-scroll text-emerald-700 text-2xl"></i>
-                <p class="text-xs sm:text-sm text-emerald-900 font-medium">
-                    Ders kitabında geçen tüm ayet-i kerimeler ve hadis-i şerifler konusuyla eşleştirilerek aşağıda derlenmiştir.
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <!-- Ayet Kartı 1 -->
-                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm space-y-2">
-                    <div class="flex justify-between items-center text-xs text-emerald-700 font-bold border-b border-slate-100 pb-1">
-                        <span><i class="fa-solid fa-book-open"></i> İsra Suresi 13-14. Ayetler</span>
-                        <span class="bg-emerald-100 px-2 py-0.5 rounded">Amel Defteri</span>
-                    </div>
-                    <p class="text-xs sm:text-sm text-slate-700 italic">
-                        "Her insanın amelini boynuna yükledik. Kıyamet günü kendisine, açılmış olarak karşılaşacağı bir kitap çıkaracağız. 'Oku kitabını! Bugün hesap sorucu olarak sana nefsin yeter.' denilecektir."
-                    </p>
-                </div>
-
-                <!-- Ayet Kartı 2 -->
-                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm space-y-2">
-                    <div class="flex justify-between items-center text-xs text-emerald-700 font-bold border-b border-slate-100 pb-1">
-                        <span><i class="fa-solid fa-book-open"></i> Enbiya Suresi 47. Ayet</span>
-                        <span class="bg-emerald-100 px-2 py-0.5 rounded">Mizan & Adalet</span>
-                    </div>
-                    <p class="text-xs sm:text-sm text-slate-700 italic">
-                        "Kıyamet günü için adalet terazileri kuracağız. Öyle ki hiçbir kimseye zerre kadar zulmedilmeyecek. (Yapılan iş) bir hardal tanesi ağırlığınca da olsa, onu getirip ortaya koyacağız. Hesap görücü olarak biz yeteriz."
-                    </p>
-                </div>
-
-                <!-- Ayet Kartı 3 -->
-                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm space-y-2">
-                    <div class="flex justify-between items-center text-xs text-emerald-700 font-bold border-b border-slate-100 pb-1">
-                        <span><i class="fa-solid fa-book-open"></i> Lokman Suresi 34. Ayet</span>
-                        <span class="bg-emerald-100 px-2 py-0.5 rounded">Kıyamet Vakti</span>
-                    </div>
-                    <p class="text-xs sm:text-sm text-slate-700 italic">
-                        "Kıyametin ne zaman kopacağı bilgisi şüphesiz yalnızca Allah katındadır..."
-                    </p>
-                </div>
-
-                <!-- Ayet Kartı 4 -->
-                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm space-y-2">
-                    <div class="flex justify-between items-center text-xs text-emerald-700 font-bold border-b border-slate-100 pb-1">
-                        <span><i class="fa-solid fa-book-open"></i> Yasin Suresi 65. Ayet</span>
-                        <span class="bg-emerald-100 px-2 py-0.5 rounded">Mahşer Hesabı</span>
-                    </div>
-                    <p class="text-xs sm:text-sm text-slate-700 italic">
-                        "O gün onların ağızlarını mühürleriz; yapmış olduklarını elleri bize anlatır, ayakları da tanıklık eder."
-                    </p>
-                </div>
-
-                <!-- Hadis Kartı 1 -->
-                <div class="bg-amber-50/70 p-4 rounded-xl border border-amber-200 shadow-sm space-y-2">
-                    <div class="flex justify-between items-center text-xs text-amber-800 font-bold border-b border-amber-200/60 pb-1">
-                        <span><i class="fa-solid fa-quote-left"></i> Hadis-i Şerif (Tirmizî)</span>
-                        <span class="bg-amber-200 text-amber-900 px-2 py-0.5 rounded">5 Şeyden Hesap</span>
-                    </div>
-                    <p class="text-xs sm:text-sm text-amber-950 italic">
-                        "Kıyamet gününde insanoğlu beş şeyden hesaba çekilmedikçe Rabbinin huzurundan bir yere kımıldayamaz: Ömrünü nerede ve nasıl geçirdiğinden, gençliğini nerede yıprattığından, malını nereden kazanıp nerede harcadığından, bildiği ile amel edip etmediğinden."
-                    </p>
-                </div>
-
-                <!-- Hadis Kartı 2 -->
-                <div class="bg-amber-50/70 p-4 rounded-xl border border-amber-200 shadow-sm space-y-2">
-                    <div class="flex justify-between items-center text-xs text-amber-800 font-bold border-b border-amber-200/60 pb-1">
-                        <span><i class="fa-solid fa-quote-left"></i> Hadis-i Şerif (Buhârî)</span>
-                        <span class="bg-amber-200 text-amber-900 px-2 py-0.5 rounded">Ecel Çizgisi</span>
-                    </div>
-                    <p class="text-xs sm:text-sm text-amber-950 italic">
-                        Hz. Peygamber yere birtakım çizgiler çizdi ve şöyle buyurdu: "Bunlar insanın istek ve arzuları, şu da onun ecelidir. İnsan hayal içinde yaşayıp giderken bir de bakar ki en yakın ölüm çizgisi karşısına gelivermiş."
-                    </p>
-                </div>
-            </div>
-        </div>
-
-        <!-- SEKME 5: ALLAH'IN ADALETİ VE İPUÇLARI -->
-        <div id="tab-adalet" class="tab-content hidden space-y-6">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <!-- İlahî Adalet ve Merhamet -->
-                <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-4">
-                    <div class="flex items-center gap-2 text-emerald-800 font-bold border-b border-slate-100 pb-2">
-                        <i class="fa-solid fa-scale-balanced text-emerald-600"></i>
-                        <h3>Mutlak Adalet ve Merhamet Dengesi</h3>
-                    </div>
-                    <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                        Dünya hayatında adalet her zaman tam sağlanamayabilir. Adaletin mutlak anlamda gerçekleşeceği yer ahirettir. Allah (cc); adil, merhametli ve affedicidir.
-                    </p>
-                    <div class="bg-emerald-50 p-3.5 rounded-xl border border-emerald-200 space-y-2 text-xs sm:text-sm">
-                        <div class="font-bold text-emerald-800"><i class="fa-solid fa-gift"></i> Bire Ten (1'e 10) Ödül İlkesi:</div>
-                        <p class="text-slate-700">
-                            "Kim bir iyilik yaparsa ona <strong>on katı</strong> vardır. Kim de bir kötülük yaparsa o da sadece o kötülüğün <strong>misliyle (bire bir)</strong> cezalandırılır ve onlara zulmedilmez." <em>(En'âm Suresi 160. Ayet / Metin İçi Ref)</em>
-                        </p>
-                    </div>
-                    <div class="bg-blue-50 p-3.5 rounded-xl border border-blue-200 space-y-1 text-xs sm:text-sm">
-                        <div class="font-bold text-blue-800"><i class="fa-solid fa-rotate-left"></i> Tövbe Kapısı:</div>
-                        <p class="text-slate-700">
-                            Allah günah işleyenlere hemen ceza vermez. Pişman olup tövbe etmeleri için fırsat tanır. İnsan Allah'ın rahmetinden ümidini kesmez.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Sınav İpuçları ve Unutmayalım Kutusu -->
-                <div class="space-y-4">
-                    <!-- Akılda Kalıcı Püf Nokta -->
-                    <div class="bg-gradient-to-r from-amber-500 to-amber-600 text-white p-5 rounded-2xl shadow-md space-y-3">
-                        <div class="flex items-center gap-2 text-amber-100 font-bold text-base">
-                            <i class="fa-solid fa-lightbulb text-amber-200 text-xl"></i>
-                            <h4>💡 Sınav İpucu & Unutmayalım!</h4>
-                        </div>
-                        <ul class="space-y-2 text-xs sm:text-sm text-amber-50">
-                            <li class="flex items-start gap-2">
-                                <i class="fa-solid fa-circle-dot mt-1 text-amber-200"></i>
-                                <span><strong>Kıyametin Zamanı:</strong> Peygamberler dâhil hiçbir insan kıyametin ne zaman kopacağını bilemez. Bu bilgi yalnızca Allah katındadır.</span>
-                            </li>
-                            <li class="flex items-start gap-2">
-                                <i class="fa-solid fa-circle-dot mt-1 text-amber-200"></i>
-                                <span><strong>Sûr Borusu Görevi:</strong> Sûra iki defa üflemekle görevli melek <strong>İsrafil (as)</strong>'dır. 1. üfleyişte Kıyamet kopar, 2. üfleyişte Baas (diriliş) gerçekleşir.</span>
-                            </li>
-                            <li class="flex items-start gap-2">
-                                <i class="fa-solid fa-circle-dot mt-1 text-amber-200"></i>
-                                <span><strong>Akıllı Kişi Kimdir?:</strong> Hz. Peygamber'in hadisine göre akıllı kişi, "kendini hesaba çeken ve ölüm sonrası için çalışandır."</span>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <!-- Fıkra / Düşünelim Kutusu (Nasreddin Hoca) -->
-                    <div class="bg-slate-100 border border-slate-300 p-4 rounded-2xl space-y-2">
-                        <div class="flex items-center gap-2 font-bold text-slate-800 text-xs sm:text-sm">
-                            <i class="fa-solid fa-face-smile text-amber-600"></i>
-                            <span>Düşünüyorum: Nasreddin Hoca Fıkrası</span>
-                        </div>
-                        <p class="text-xs text-slate-600 italic">
-                            Nasreddin Hoca'ya "Dünyanın kaç arşın ettiğini bilir misin?" diye sormuşlar. Hoca o sırada yoldan geçen cenazeyi göstererek: "O bilir, bakın, ölçmüş, biçmiş, gidiyor!" demiş.
-                        </p>
-                        <p class="text-xs font-semibold text-emerald-800">
-                            👉 Ana Mesaj: İnsanın dünya hayatı sınırlıdır; gerçek ölçüm ve hesap ölümle birlikte başlar.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-    </main>
-
-    <!-- ALT BİLGİ (FOOTER) -->
-    <footer class="bg-slate-900 text-slate-400 text-xs py-4 border-t border-slate-800 text-center mt-auto">
-        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-2">
-            <div>MEB Din Kültürü ve Ahlak Bilgisi Ders Kitabı Kaynak Metnine %100 Sadık Kalınarak Tasarlanmıştır.</div>
-            <div class="text-slate-500">7. Sınıf 1. Ünite 2. Konu Özeti</div>
-        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Dünya hayatında yapılan her güzel davranış, ahiret yurdunun ebedî mutluluğu için atılmış değerli bir adımdır.”</em></div>
     </footer>
-
-    <!-- İNTERAKTİF SCRIPT KODLARI -->
-    <script>
-        // Sekme Değiştirme Fonksiyonu
-        function switchTab(tabId) {
-            // Tüm sekme içeriklerini gizle
-            document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
-            // Tüm sekme butonlarının aktifliğini kaldır
-            document.querySelectorAll('.tab-btn').forEach(btn => {
-                btn.classList.remove('active');
-                btn.classList.add('bg-white', 'text-slate-600');
-            });
-
-            // Seçilen sekmeyi göster
-            document.getElementById(tabId).classList.remove('hidden');
-            // Seçilen butona aktif stili ekle
-            const activeBtn = document.getElementById('btn-' + tabId);
-            activeBtn.classList.add('active');
-            activeBtn.classList.remove('bg-white', 'text-slate-600');
-        }
-
-        // Ahiret Aşamaları Verisi (Metne %100 Sadık)
-        const stepsData = {
-            1: {
-                title: "1. Ölüm",
-                subtitle: "Dünya hayatının sonu, Ahiretin başlangıcı",
-                desc: "İnsanın dünya hayatının sona ermesidir. İnsanlar belirli bir süre yaşadıktan sonra dünyadan ayrılırlar. Kur'an-ı Kerim'de 'Her nefis ölümü tadacaktır...' buyrulur. Ölüm bir yok oluş değil, yeni ve sonsuz bir hayatın başlangıcıdır.",
-                verse: "Her nefis ölümü tadacaktır...",
-                badge: "Başlangıç"
-            },
-            2: {
-                title: "2. Berzah (Kabir Hayatı)",
-                subtitle: "Dünya ile Ahiret Arasındaki Âlem",
-                desc: "Ölümle başlayıp yeniden dirilme gününe (kıyamete/baasa) kadar süren kabir hayatıdır. Dünya hayatı ile ahiret hayatı arasında bir engel/perde görevi görür.",
-                badge: "Geçiş Âlemi"
-            },
-            3: {
-                title: "3. Kıyamet",
-                subtitle: "Kâinatın Sonu ve İkinci Hayatın Başlangıcı",
-                desc: "Dünya için takdir edilen süre dolunca Allah'ın emriyle İsrafil (as) sûra 1. defa üfleyecek ve kâinattaki her şey yok olacaktır. Ne zaman kopacağını yalnızca Allah bilir.",
-                verse: "Gök yarıldığı, yıldızlar saçıldığı, denizler kaynayıp fışkırtıldığı, kabirlerin içindekiler dışarı çıkarıldığı zaman... (İnfitar Suresi)",
-                badge: "Evrenin Sonu"
-            },
-            4: {
-                title: "4. Baas (Yeniden Diriliş)",
-                subtitle: "Bas'u Ba'del Mevt",
-                desc: "İsrafil (as) sûra 2. defa üflediğinde, tüm insanların Allah tarafından yeniden diriltilmesidir. Allah'ın vaad ettiği kesin bir gerçektir.",
-                verse: "Onlar 'Allah ölen bir kimseyi diriltmez' diye yemin ettiler. Hayır, diriltecek! Bu Allah'ın üzerine aldığı bir vaaddir.",
-                badge: "Diriliş"
-            },
-            5: {
-                title: "5. Mahşer (Toplanma Yeri)",
-                subtitle: "Haşir Olunma ve İlahî Huzur",
-                desc: "Yeniden diriltilen tüm insanların bir araya toplanmasına 'haşir', toplanacakları büyük alana ise 'mahşer' adı verilir. Burada herkes dünyada yaptıklarından hesaba çekilecektir.",
-                badge: "Toplanma"
-            },
-            6: {
-                title: "6. Amel Defteri (Kitap)",
-                subtitle: "Dünya Hayatının Kayıt Defteri",
-                desc: "İnsanlara dünyada yaptıkları en küçük iyilik ve kötülüğün bile yazılı olduğu amel defterleri verilecektir. Kişiye 'Oku kitabını! Bugün hesap sorucu olarak sana nefsin yeter' denilecektir.",
-                badge: "Hesap Kaydı"
-            },
-            7: {
-                title: "7. Mizan",
-                subtitle: "Manevi Adalet Terazisi",
-                desc: "Amel defterleri verildikten sonra sevap ve günahların tartıldığı adalet terazisidir. Tartıları ağır gelenler kurtuluşa erecek, hafif gelenler cezalandırılacaktır.",
-                badge: "Adalet Terazisi"
-            },
-            8: {
-                title: "8. Cennet ve Cehennem",
-                subtitle: "Sonsuz Varış Yerleri (Mükâfat ve Ceza)",
-                desc: "Hesabın görülmesinin ardından müminler ebedî mükâfat yeri olan Cennet'e; inkâr edenler ve günahkârlar ise ceza yeri olan Cehennem'e gideceklerdir.",
-                badge: "Ebedî Yurt"
-            }
-        };
-
-        // Adım Seçimi Gösterim Fonksiyonu
-        function selectStep(stepNum) {
-            // Buton aktifliklerini ayarla
-            document.querySelectorAll('.step-card').forEach(btn => btn.classList.remove('active'));
-            document.getElementById('step-btn-' + stepNum).classList.add('active');
-
-            const data = stepsData[stepNum];
-            const detailBox = document.getElementById('step-detail-box');
-
-            detailBox.innerHTML = `
-                <div class="space-y-3 animate-fadeIn">
-                    <div class="flex justify-between items-start">
-                        <div>
-                            <span class="text-xs bg-emerald-100 text-emerald-800 font-bold px-2.5 py-1 rounded-full">${data.badge}</span>
-                            <h3 class="text-xl font-bold text-slate-800 mt-2">${data.title}</h3>
-                            <p class="text-xs font-semibold text-emerald-700">${data.subtitle}</p>
-                        </div>
-                        <div class="text-2xl text-emerald-300 font-bold">Aşama 0${stepNum}</div>
-                    </div>
-                    <p class="text-xs sm:text-sm text-slate-700 leading-relaxed border-t border-slate-100 pt-3">${data.desc}</p>
-                    ${data.verse ? `
-                        <div class="bg-emerald-50 border-l-4 border-emerald-600 p-3 rounded-r-xl text-xs sm:text-sm text-emerald-950 italic">
-                            <i class="fa-solid fa-quote-left text-emerald-500 mr-1"></i> "${data.verse}"
-                        </div>
-                    ` : ''}
-                </div>
-            `;
-        }
-
-        // Sayfa Yüklendiğinde 1. Aşama Detayını Yükle
-        document.addEventListener('DOMContentLoaded', () => {
-            selectStep(1);
-        });
-    </script>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"7. Sınıf","courseTitle":"Din Kültürü ve Ahlak Bilgisi","unitTitle":"1.ÜNİTE – Melek ve Ahiret İnancı","title":"2. Dünya ve Ahiret Hayatı","subtitle":"Dünya hayatının geçici yapısı, ahiret inancı ve ahiret hayatının aşamaları hakkında kapsamlı inceleme.","mottoOrQuote":{"label":"Ayet Meali","text":"O, hanginizin daha güzel amel yapacağını sınamak için ölümü ve hayatı yaratandır. O, mutlak güç sahibidir, çok bağışlayandır.","source":"Mülk suresi, 2. ayet."}},"concepts":[{"term":"Ahiret","definition":"Dünya hayatının sona ermesiyle başlayan ve sonsuza kadar devam edecek olan ebedî hayattır.","highlightKeyword":"ebedî hayattır","color":"amber"},{"term":"Ömür","definition":"Her canlının doğumundan ölümüne kadar sahip olduğu yaşam süresini ifade eden kavramdır.","highlightKeyword":"yaşam süresini","color":"emerald"},{"term":"Ecel","definition":"Ölüm için Allah katında belirlenen ve takdir edilen zamanın gelmesi, hayatın son bulmasıdır.","highlightKeyword":"takdir edilen zaman","color":"sky"},{"term":"Kıyamet","definition":"Kâinattaki her şeyin son bulması ve insanların yaptıklarının hesabını vermek üzere diriltilecekleri zamandır.","highlightKeyword":"diriltilecekleri zamandır","color":"rose"},{"term":"Baas","definition":"Kıyametten sonra İsrafil'in sura ikinci defa üflemesiyle insanların Allah tarafından yeniden diriltilmesidir.","highlightKeyword":"yeniden diriltilmesidir","color":"violet"},{"term":"Berzah","definition":"Dünya ile ahiret hayatı arasında yer alan ve ölümle başlayan kabir hayatı dönemidir.","highlightKeyword":"kabir hayatı","color":"orange"},{"term":"Mahşer","definition":"Tüm insanların yeniden diriltildikten sonra dünyada yaptıklarının hesabını vermek üzere toplanacakları yerdir.","highlightKeyword":"toplanacakları yerdir","color":"amber"},{"term":"Amel Defteri","definition":"İnsanların dünya hayatında yapmış oldukları tüm iyilik ve kötülüklerin yazılı olduğu defterdir.","highlightKeyword":"yazılı olduğu defterdir","color":"emerald"},{"term":"Mizan","definition":"İnsanların günah ve sevaplarının, iyilik ve kötülüklerinin adaletle tartılacağı manevi terazidir.","highlightKeyword":"manevi terazidir","color":"sky"},{"term":"Cennet","definition":"Müminlerin, ahiret hayatında sonsuza kadar kalacakları ve içinden ırmaklar akan mükâfat yeridir.","highlightKeyword":"mükâfat yeridir","color":"rose"},{"term":"Cehennem","definition":"İslam inanç esaslarını benimsemeyenlerin veya kötülük yapanların ahirette cezalarını çekecekleri yerdir.","highlightKeyword":"cezalarını çekecekleri yerdir","color":"violet"}],"sections":[{"title":"1. Dünya Hayatının Sonu ve Ahiret İnancı","subtitle":"Dünya hayatının geçiciliği ve ahiret inancının İslam'daki yeri.","themeColor":"sky","items":[{"label":"Hayatın Amaçlı Yaratılışı","text":"Hayatı ve ölümü yaratan Yüce Allah, evrendeki her şeyi bir amaçla yaratmıştır. İnsanın yaratılış gayesi, dünya hayatında güzel ameller yaparak imtihanı kazanmaktır.","highlightWords":["bir amaçla","güzel ameller"]},{"label":"Dünya Hayatının Geçiciliği","text":"İnsan ömrü tıpkı sonbaharda yapraklarını döküp kışın canlılığını yitiren, baharda ise yeniden yeşeren ağaçlara benzer. Ölüm dünya hayatının sonu değil, yeni bir başlangıçtır.","highlightWords":["ölüm","yeni bir başlangıçtır"]},{"label":"Ahiret İnancının Önemi","text":"Ahirete iman, İslam'ın temel inanç esasları arasında yer alır. Allah'a inanan her Müslüman, dünya hayatının bir sonu olduğuna ve ahiret hayatının sonsuzluğuna inanır.","highlightWords":["inanç esasları","sonsuzluğuna"]},{"label":"Peygamberlerin Tebliği","text":"Hz. Adem'den itibaren bütün peygamberler insanlara ahiret hayatının varlığını bildirmiştir. Hz. Muhammed de pek çok hadisinde insanlara ahiretle ilgili önemli bilgiler vermiştir.","highlightWords":["peygamberler","ahiret hayatının varlığını"]}]},{"title":"2. Ahiret Hayatının Başlıca Aşamaları","subtitle":"Ölümden başlayıp cennet ve cehenneme kadar uzanan ilahi süreç.","themeColor":"rose","items":[{"label":"Ölüm ve Berzah Âlemi","text":"Her nefis ölümü tadacak ve insan için belirlenen ecel gelince dünya hayatı sona erecektir. Ölümle birlikte insanlar için kabir hayatı olarak bilinen berzah âlemi başlar.","highlightWords":["ecel","berzah âlemi"]},{"label":"Kıyametin Kopması","text":"Dünya için takdir edilen süre dolunca İsrafil'in sura üflemesiyle kıyamet kopacak ve evrendeki düzen sona erecektir. Kıyametin ne zaman kopacağı yalnızca Allah katındadır.","highlightWords":["İsrafil'in sura üflemesiyle","kıyamet kopacak"]},{"label":"Baas ve Yeniden Diriliş","text":"Sura ikinci defa üflendiğinde insanlar Yüce Allah tarafından yeniden diriltilecektir. Ölümden sonra yeniden diriliş anlamına gelen bu aşama baas olarak adlandırılmaktadır.","highlightWords":["yeniden diriltilecektir","baas"]},{"label":"Mahşerde Toplanma","text":"Öldükten sonra dirilmenin ardından tüm insanlar hesap vermek üzere bir araya getirilecektir. İnsanların toplandığı bu alana mahşer adı verilir ve kimse kaçamaz.","highlightWords":["hesap vermek","mahşer"]}]},{"title":"3. Hesap, Mizan ve Son Durak","subtitle":"Amel defterlerinin verilmesi, adalet terazisi ve ebedî yurdun belirlenmesi.","themeColor":"violet","items":[{"label":"Amel Defterlerinin Verilmesi","text":"Mahşerde insanlara dünya hayatında yaptıklarının en küçük detayına kadar yazıldığı amel defterleri verilecektir. Hiç kimseye zerre kadar zulmedilmeyecek ve adalet sağlanacaktır.","highlightWords":["amel defterleri","adalet"]},{"label":"Mizan ve Tartı","text":"Amel defterlerinin verilmesinden sonra mizan adı verilen manevi terazide sevap ve günahlar tartılacaktır. Sevapları ağır gelenler mükâfatlandırılacak, hafif gelenler ise cezalandırılacaktır.","highlightWords":["mizan","sevap ve günahlar"]},{"label":"Cennet Ebedî Mükâfat Yeri","text":"Hesabın görülmesinin ardından müminler içinden ırmaklar akan, muhteşem köşklerin ve ebedî mutluluğun bulunduğu cennete gönderilecektir. Cennet, iyilik yapanların mükâfat yeridir.","highlightWords":["müminler","cennete"]},{"label":"Cehennem Cezalandırma Yeri","text":"İslam inanç esaslarını inkâr edenlerin ve dünyada kötülük işleyenlerin cezalarını çekecekleri yer ise cehennemdir. Kâfirler cehennem ateşinde ebedî olarak kalacaklardır.","highlightWords":["inkâr edenlerin","cehennemdir"]}]},{"title":"4. Dünya ve Ahiret Hayatının İlişkisi","subtitle":"Dünyadaki davranışların ahiret hayatına olan doğrudan etkisi.","themeColor":"amber","items":[{"label":"Mutlak Adaletin Tecellisi","text":"Dünya hayatında her zaman tam adalet sağlanamadığı için haksızlıklar yaşanmaktadır. Adaletin mutlak anlamda gerçekleşeceği ve herkesin hakkını alacağı yer ahirettir.","highlightWords":["ahirettir"]},{"label":"Sıkı Bir Bağlantı","text":"Dünya ve ahiret hayatı arasında sıkı bir bağ vardır çünkü ahiret hayatı insanların dünyada yaptıklarına göre şekillenecektir. Akıllı insan ölümden sonrası için çalışandır.","highlightWords":["sıkı bir bağ","dünyada yaptıklarına göre"]},{"label":"İlahi Merhamet ve Tövbe","text":"Yüce Allah iyilikleri kat kat ödüllendirirken kötülüğe sadece hak ettiği kadar karşılık verir. Allah kullarına tövbe etmeleri ve yanlışlarından dönmeleri için fırsat tanır.","highlightWords":["iyilikleri kat kat ödüllendirirken","tövbe etmeleri"]},{"label":"Hesap ve Sorumluluk Bilinci","text":"İnsan ahirette ömrünü nerede tükettiğinden, gençliğini nasıl geçirdiğinden, malını nereden kazanıp nereye harcadığından ve bilgisiyle amel edip etmediğinden hesaba çekilecektir.","highlightWords":["hesaba çekilecektir","amel edip etmediğinden"]}]}],"comparisonTable":{"title":"Dünya ve Ahiret Hayatının Karşılaştırılması","headers":["Ölçüt","Dünya Hayatı","Ahiret Hayatı"],"rows":[["Süreç ve Süre","Sınırlı ve geçici bir yaşam süresidir.","Sonsuz ve ebedî bir varlık âlemidir."],["Amacı","İmtihan yeri olup amel işleme zamanıdır.","Hesap verme ve karşılık görme yeridir."],["Koşullar","Çeşitli sıkıntıların ve imtihanların bulunduğu yerdir.","Asıl, gerçek ve kusursuz hayatın yaşandığı yerdir."]]},"criticalPoints":[{"title":"Ölüm ve Berzah İlişkisi","description":"Ölüm, dünya hayatının sonu ve ahiret hayatının başlangıcıdır. Kabir hayatı olarak bilinen berzah ise dünya ile ahiret arasındaki bekleme süresidir."},{"title":"Kıyamet ile Baas Farkı","description":"Kıyamet kâinattaki düzenin tamamen sona ermesini ifade ederken, baas ise sura ikinci üflenişte insanların yeniden diriltilmesini ifade eder."},{"title":"Mahşer ve Mizan Sıralaması","description":"İnsanlar dirildikten sonra mahşerde toplanır, amel defterleri verilir ve ardından mizan adı verilen manevi terazide tartılırlar."},{"title":"Dünyanın İmtihan Yeri Olması","description":"Dünya hayatı çalışmak ve amel işlemek için verilmiş geçici bir fırsattır; ahiret ise bu amellerin karşılığının eksiksiz alınacağı yerdir."}],"notebookNotes":[{"groupTitle":"Ahiret İnancının Temelleri","points":["Ahiret, dünya hayatının sona ermesiyle başlayan ebedî hayattır.","İslam'ın inanç esaslarından biri de ahiret gününe kesin olarak inanmaktır.","Bütün peygamberler insanlara ahiret hayatının varlığını bildirmiştir."]},{"groupTitle":"Ahiret Hayatının Aşamaları","points":["Ahiret süreci ölüm, kıyamet, baas, mahşer, mizan, cennet ve cehennem aşamalarından oluşur.","Ölümle birlikte kabir hayatı yani berzah âlemi başlar.","Mizan, insanların iyilik ve kötülüklerinin tartıldığı manevi terazidir."]},{"groupTitle":"Dünya ve Ahiret Dengesi","points":["Dünya ahiretin tarlasıdır ve insan dünyada ne ekerse ahirette onu biçer.","Yüce Allah adaleti gereği hiç kimseye zerre kadar zulmetmez."]}],"footerQuote":"Dünya hayatında yapılan her güzel davranış, ahiret yurdunun ebedî mutluluğu için atılmış değerli bir adımdır."}</script>
 </body>
 </html>
