@@ -1,5 +1,12 @@
 [
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 4.ÜNİTE - İSLAM’LA DEĞERLENEN HAYATIMIZ",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-tdb-unite-4.pdf",
+    "provider": "direct",
+    "isPublished": true
+  },
+  {
     "type": "topicOutline",
     "title": "4.ÜNİTE - İSLAM’LA DEĞERLENEN HAYATIMIZ - Konu Başlıkları",
     "description": "Bu ünitede yer alan konuların bütüncül akışı:",

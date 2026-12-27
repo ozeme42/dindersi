@@ -144,6 +144,13 @@
     ]
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 1.ÜNİTE - DİNİMİZ İSLAM",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-tdb-unite-1.pdf",
+    "provider": "direct",
+    "isPublished": true
+  },
+  {
     "type": "topicOutline",
     "items": [
       {

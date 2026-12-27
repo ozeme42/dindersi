@@ -21,6 +21,13 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 2.ÜNİTE - HAYATIMIZ İBADET",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-tdb-unite-2.pdf",
+    "provider": "direct",
+    "isPublished": true
+  },
+  {
     "type": "topicOutline",
     "title": "2.ÜNİTE - HAYATIMIZ İBADET - Konu Başlıkları",
     "description": "Bu ünitede yer alan konuların bütüncül akışı:",

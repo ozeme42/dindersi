@@ -1,5 +1,12 @@
 [
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 3.ÜNİTE - İSLAM ÖLÇÜLÜ OLMAMIZI İSTER",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-tdb-unite-3.pdf",
+    "provider": "direct",
+    "isPublished": true
+  },
+  {
     "type": "topicOutline",
     "title": "3.ÜNİTE - İSLAM ÖLÇÜLÜ OLMAMIZI İSTER - Konu Başlıkları",
     "description": "Bu ünitede yer alan konuların bütüncül akışı:",
