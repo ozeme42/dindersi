@@ -1,15 +1,15 @@
 [
   {
-    "question": "Mekke'nin haksızlık ve güvensizlik dolu ortamında, Peygamberimiz neden yalnız kalıp düşünmeyi tercih etmiş olabilir?",
     "type": "hookQuestion",
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "question": "Mekke'nin haksızlık ve güvensizlik dolu ortamında, Peygamberimiz neden yalnız kalıp düşünmeyi tercih etmiş olabilir?",
+    "thoughtStarter": "Siz de çevrenizdeki sorunlar hakkında düşünüp bunlara çözümler arar mısınız? Fikirlerinizi paylaşın.",
     "tag": "Merak & Düşünce Sorusu",
-    "isPublished": true,
-    "thoughtStarter": "Siz de çevrenizdeki sorunlar hakkında düşünüp bunlara çözümler arar mısınız? Fikirlerinizi paylaşın."
+    "isPublished": true
   },
   {
+    "type": "objectiveList",
     "title": "🎯 Öğrenme Hedefleri",
-    "isPublished": true,
     "items": [
       "Peygamberimizin peygamberlik öncesi Mekke toplumundaki sorunlara karşı nasıl çözümler aradığını kavrayabileceksiniz.",
       "İlk vahyin geliş sürecini, tefekkürün önemini ve risalet görevinin başlangıcını açıklayabileceksiniz.",
@@ -17,7 +17,7 @@
       "Medine döneminde kardeşlik, eğitim ve toplumsal barış için yapılan çalışmaları ayırt edebileceksiniz.",
       "Veda Hutbesi'ndeki evrensel insan hakları ilkelerini günümüz değerleriyle ilişkilendirebileceksiniz."
     ],
-    "type": "objectiveList"
+    "isPublished": true
   },
   {
     "type": "video",
@@ -25,34 +25,36 @@
     "url": "https://youtu.be/59iNGrAnE3w"
   },
   {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
     "items": [
       {
         "concept": "Cafer bin Ebu Talib",
         "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Hendek Savaşı"
+        "concept": "Hendek Savaşı",
+        "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Suffe"
+        "concept": "Suffe",
+        "definition": ""
       },
       {
         "concept": "Medine",
         "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Tevhit"
+        "concept": "Tevhit",
+        "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Medine Vesikası"
+        "concept": "Medine Vesikası",
+        "definition": ""
       },
       {
-        "definition": "",
-        "concept": "İlk inananlar"
+        "concept": "İlk inananlar",
+        "definition": ""
       },
       {
         "concept": "Erkam bin Ebilerkam",
@@ -63,32 +65,32 @@
         "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Kâbe"
+        "concept": "Kâbe",
+        "definition": ""
       },
       {
         "concept": "Akabe Biatı",
         "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Tefekkür"
+        "concept": "Tefekkür",
+        "definition": ""
       },
       {
         "concept": "İlk vahiy",
         "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Davet mektupları"
+        "concept": "Davet mektupları",
+        "definition": ""
       },
       {
         "concept": "Habeşistan",
         "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Tevhit"
+        "concept": "Tevhit",
+        "definition": ""
       },
       {
         "concept": "Mescid-i Nebevi",
@@ -107,24 +109,24 @@
         "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Veda Hutbesi"
+        "concept": "Veda Hutbesi",
+        "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Boykot Yılları"
+        "concept": "Boykot Yılları",
+        "definition": ""
       },
       {
         "concept": "Taif",
         "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Kâbe Hakemliği"
+        "concept": "Kâbe Hakemliği",
+        "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Cebrail"
+        "concept": "Cebrail",
+        "definition": ""
       },
       {
         "concept": "Uhud Savaşı",
@@ -139,12 +141,12 @@
         "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Hanif"
+        "concept": "Hanif",
+        "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Hüzün Yılı"
+        "concept": "Hüzün Yılı",
+        "definition": ""
       },
       {
         "concept": "Kadir Gecesi",
@@ -155,45 +157,49 @@
         "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Muhacir"
+        "concept": "Muhacir",
+        "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Hudeybiye Antlaşması"
+        "concept": "Hudeybiye Antlaşması",
+        "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Ensar"
+        "concept": "Ensar",
+        "definition": ""
       }
-    ],
-    "type": "conceptExplanation",
-    "title": "Anahtar Kavramlar"
+    ]
   },
   {
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "isPublished": true,
     "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityType": "/oyunlar/kelime-avi/oyun",
     "activityLabel": "Kelime Avı",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "title": "🎮 Kelime Avı Etkinliği",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "activityType": "/oyunlar/kelime-avi/oyun"
+    "isPublished": true
   },
   {
     "type": "pdfSlide",
-    "pdfUrl": "https://drive.google.com/file/d/1FSepJ1-7nfaXl-4VAj_Aj3MwX-QYPaJb/view?usp=drive_link",
-    "title": "PDF / Sunu Slaytı"
+    "title": "📓 NotebookLM Sunum: Vahyin Gelişi",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-siyer-1-2-vahyin-gelisi.pdf",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
   },
   {
-    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
-    "title": "2. Vahyin Gelişi - Konu Başlıkları",
-    "isPublished": true,
+    "type": "pdfSlide",
+    "title": "PDF / Sunu Slaytı",
+    "pdfUrl": "https://drive.google.com/file/d/1FSepJ1-7nfaXl-4VAj_Aj3MwX-QYPaJb/view?usp=drive_link"
+  },
+  {
     "type": "topicOutline",
+    "title": "2. Vahyin Gelişi - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
     "items": [
       {
-        "title": "Vahyin Gelişi ve İlk Vahiy Süreci",
-        "number": 1
+        "number": 1,
+        "title": "Vahyin Gelişi ve İlk Vahiy Süreci"
       },
       {
         "number": 2,
@@ -203,55 +209,57 @@
         "number": 3,
         "title": "Medine Dönemi Savaşları, Fetih ve Veda"
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
-    "isPublished": true,
-    "content": "<ul><li>Mekke'deki ahlaki çöküntü ve putperestlik Peygamberimizi derinden üzüyordu.</li><li>Bu kötü ortamdan uzaklaşmak için Hira Mağarası'nda inzivaya çekilip tefekkür ediyordu.</li><li>610 yılı Ramazan ayında Cebrail (as) aracılığıyla ilk vahiy olan Alak suresi indirildi.</li><li>İlk vahiy ile Hz. Muhammed'in (sav) peygamberlik (risalet) görevi başlamış oldu.</li><li>Peygamberimiz yaşadığı heyecanı eşi Hz. Hatice ve bilgin Varaka bin Nevfel ile paylaştı.</li></ul>",
     "type": "content",
-    "title": "Vahyin Gelişi ve İlk Vahiy Süreci"
+    "title": "Vahyin Gelişi ve İlk Vahiy Süreci",
+    "content": "<ul><li>Mekke'deki ahlaki çöküntü ve putperestlik Peygamberimizi derinden üzüyordu.</li><li>Bu kötü ortamdan uzaklaşmak için Hira Mağarası'nda inzivaya çekilip tefekkür ediyordu.</li><li>610 yılı Ramazan ayında Cebrail (as) aracılığıyla ilk vahiy olan Alak suresi indirildi.</li><li>İlk vahiy ile Hz. Muhammed'in (sav) peygamberlik (risalet) görevi başlamış oldu.</li><li>Peygamberimiz yaşadığı heyecanı eşi Hz. Hatice ve bilgin Varaka bin Nevfel ile paylaştı.</li></ul>",
+    "isPublished": true
   },
   {
-    "htmlContent": "<!DOCTYPE html><html lang='tr'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><script src='https://cdn.tailwindcss.com'></script><link href='https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap' rel='stylesheet'><style>body { font-family: 'Plus Jakarta Sans', sans-serif; } .arabic-text { font-family: 'Amiri', serif; direction: rtl; }</style></head><body class='bg-slate-950 text-slate-100 p-4 md:p-8 min-h-screen flex flex-col items-center justify-center'><div class='max-w-4xl w-full bg-slate-900/80 border border-slate-800 rounded-2xl p-6 shadow-2xl backdrop-blur-sm'><div class='text-center mb-6'><span class='bg-emerald-500/10 text-emerald-400 text-xs font-semibold px-3 py-1 rounded-full border border-emerald-500/20 uppercase tracking-wider'>İlk Vahiy • 610 Ramazan (Kadir Gecesi)</span><h1 class='text-2xl md:text-3xl font-bold mt-2 text-white'>Alak Suresi (1-5. Ayetler)</h1><p class='text-slate-400 text-sm mt-1'>Ayetlerin üzerine tıklayarak sesli tilavetini dinleyebilirsiniz. Arka planda otomatik olarak çalacaktır.</p></div><div class='flex flex-wrap justify-center gap-3 mb-6'><button id='playAllBtn' onclick='playAll()' class='bg-emerald-600 hover:bg-emerald-500 text-white font-semibold px-5 py-2.5 rounded-xl transition-all duration-200 flex items-center gap-2 shadow-lg shadow-emerald-900/30'><svg xmlns='http://www.w3.org/2000/svg' class='h-5 w-5' viewBox='0 0 20 20' fill='currentColor'><path fill-rule='evenodd' d='M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z' clip-rule='evenodd'/></svg> Hepsini Sırayla Oynat</button><button id='stopBtn' onclick='stopAudio()' class='bg-rose-600/20 hover:bg-rose-600/30 text-rose-400 font-semibold px-5 py-2.5 rounded-xl transition-all duration-200 flex items-center gap-2 border border-rose-500/30'><svg xmlns='http://www.w3.org/2000/svg' class='h-5 w-5' viewBox='0 0 20 20' fill='currentColor'><path fill-rule='evenodd' d='M18 10a8 8 0 11-16 0 8 8 0 0116 0zM7 8a1 1 0 012 0v4a1 1 0 11-2 0V8zm5-1a1 1 0 00-1 1v4a1 1 0 102 0V8a1 1 0 00-1-1z' clip-rule='evenodd'/></svg> Durdur</button></div><div class='space-y-4' id='versesContainer'><div id='verse-1' onclick='playVerse(1)' class='group cursor-pointer bg-slate-950/50 hover:bg-slate-800/50 border border-slate-800/80 hover:border-emerald-500/50 p-5 rounded-xl transition-all duration-300 flex flex-col md:flex-row items-end md:items-center justify-between gap-4'><div class='flex items-center gap-3 w-full md:w-auto'><span class='w-8 h-8 rounded-full bg-slate-800 group-hover:bg-emerald-500/20 text-slate-400 group-hover:text-emerald-400 flex items-center justify-center font-bold text-sm border border-slate-700 transition-colors'>1</span><p class='text-slate-300 text-base md:text-lg font-medium leading-relaxed'>\"Yaratan Rabbinin adıyla oku!\"</p></div><div class='arabic-text text-2xl md:text-3xl text-emerald-300 group-hover:text-emerald-200 transition-colors tracking-wide'>اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ</div></div><div id='verse-2' onclick='playVerse(2)' class='group cursor-pointer bg-slate-950/50 hover:bg-slate-800/50 border border-slate-800/80 hover:border-emerald-500/50 p-5 rounded-xl transition-all duration-300 flex flex-col md:flex-row items-end md:items-center justify-between gap-4'><div class='flex items-center gap-3 w-full md:w-auto'><span class='w-8 h-8 rounded-full bg-slate-800 group-hover:bg-emerald-500/20 text-slate-400 group-hover:text-emerald-400 flex items-center justify-center font-bold text-sm border border-slate-700 transition-colors'>2</span><p class='text-slate-300 text-base md:text-lg font-medium leading-relaxed'>\"O, insanı ‘alak’tan yarattı.\"</p></div><div class='arabic-text text-2xl md:text-3xl text-emerald-300 group-hover:text-emerald-200 transition-colors tracking-wide'>خَلَقَ الْإِنْسَانَ مِنْ عَلَقٍ</div></div><div id='verse-3' onclick='playVerse(3)' class='group cursor-pointer bg-slate-950/50 hover:bg-slate-800/50 border border-slate-800/80 hover:border-emerald-500/50 p-5 rounded-xl transition-all duration-300 flex flex-col md:flex-row items-end md:items-center justify-between gap-4'><div class='flex items-center gap-3 w-full md:w-auto'><span class='w-8 h-8 rounded-full bg-slate-800 group-hover:bg-emerald-500/20 text-slate-400 group-hover:text-emerald-400 flex items-center justify-center font-bold text-sm border border-slate-700 transition-colors'>3</span><p class='text-slate-300 text-base md:text-lg font-medium leading-relaxed'>\"Oku! Senin Rabbin en cömert olandır.\"</p></div><div class='arabic-text text-2xl md:text-3xl text-emerald-300 group-hover:text-emerald-200 transition-colors tracking-wide'>اقْرَأْ وَرَبُّكَ الْأَكْرَمُ</div></div><div id='verse-4' onclick='playVerse(4)' class='group cursor-pointer bg-slate-950/50 hover:bg-slate-800/50 border border-slate-800/80 hover:border-emerald-500/50 p-5 rounded-xl transition-all duration-300 flex flex-col md:flex-row items-end md:items-center justify-between gap-4'><div class='flex items-center gap-3 w-full md:w-auto'><span class='w-8 h-8 rounded-full bg-slate-800 group-hover:bg-emerald-500/20 text-slate-400 group-hover:text-emerald-400 flex items-center justify-center font-bold text-sm border border-slate-700 transition-colors'>4</span><p class='text-slate-300 text-base md:text-lg font-medium leading-relaxed'>\"O, kalemle yazmayı öğretendir;\"</p></div><div class='arabic-text text-2xl md:text-3xl text-emerald-300 group-hover:text-emerald-200 transition-colors tracking-wide'>الَّذِي عَلَّمَ بِالْقَلَمِ</div></div><div id='verse-5' onclick='playVerse(5)' class='group cursor-pointer bg-slate-950/50 hover:bg-slate-800/50 border border-slate-800/80 hover:border-emerald-500/50 p-5 rounded-xl transition-all duration-300 flex flex-col md:flex-row items-end md:items-center justify-between gap-4'><div class='flex items-center gap-3 w-full md:w-auto'><span class='w-8 h-8 rounded-full bg-slate-800 group-hover:bg-emerald-500/20 text-slate-400 group-hover:text-emerald-400 flex items-center justify-center font-bold text-sm border border-slate-700 transition-colors'>5</span><p class='text-slate-300 text-base md:text-lg font-medium leading-relaxed'>\"insana bilmediğini öğretendir.\"</p></div><div class='arabic-text text-2xl md:text-3xl text-emerald-300 group-hover:text-emerald-200 transition-colors tracking-wide'>عَلَّمَ الْإِنْسَانَ مَا لَمْ يَعْلَمْ</div></div></div><div class='mt-6 pt-4 border-t border-slate-800 text-center text-xs text-slate-500 flex justify-between items-center'><p>Kaynak: MEB Din Kültürü ve Ahlak Bilgisi Ders Kitabı</p><p id='statusText' class='text-emerald-400 font-medium'></p></div></div><script>const audioUrls = { 1: 'https://cdn.islamic.network/quran/audio/128/ar.alafasy/6107.mp3', 2: 'https://cdn.islamic.network/quran/audio/128/ar.alafasy/6108.mp3', 3: 'https://cdn.islamic.network/quran/audio/128/ar.alafasy/6109.mp3', 4: 'https://cdn.islamic.network/quran/audio/128/ar.alafasy/6110.mp3', 5: 'https://cdn.islamic.network/quran/audio/128/ar.alafasy/6111.mp3' }; let currentAudio = null; let isPlayingAll = false; let currentPlayAllIndex = 1; function stopAudio() { if (currentAudio) { currentAudio.pause(); currentAudio.currentTime = 0; } isPlayingAll = false; document.querySelectorAll('[id^=\"verse-\"]').forEach(el => { el.classList.remove('bg-emerald-950/40', 'border-emerald-500'); el.classList.add('bg-slate-950/50', 'border-slate-800/80'); }); document.getElementById('statusText').innerText = ''; } function playVerse(index) { stopAudio(); highlightVerse(index); document.getElementById('statusText').innerText = index + '. Ayet oynatılıyor...'; currentAudio = new Audio(audioUrls[index]); currentAudio.play().catch(e => { console.log('Ses oynatılamadı:', e); document.getElementById('statusText').innerText = 'Ses yüklenemedi veya tarayıcı engelledi.'; }); currentAudio.onended = () => { document.getElementById('verse-' + index).classList.remove('bg-emerald-950/40', 'border-emerald-500'); document.getElementById('statusText').innerText = ''; }; } function highlightVerse(index) { document.querySelectorAll('[id^=\"verse-\"]').forEach(el => { el.classList.remove('bg-emerald-950/40', 'border-emerald-500'); el.classList.add('bg-slate-950/50', 'border-slate-800/80'); }); const activeVerse = document.getElementById('verse-' + index); activeVerse.classList.remove('bg-slate-950/50', 'border-slate-800/80'); activeVerse.classList.add('bg-emerald-950/40', 'border-emerald-500'); } function playAll() { stopAudio(); isPlayingAll = true; currentPlayAllIndex = 1; playNextInSequence(); } function playNextInSequence() { if (!isPlayingAll || currentPlayAllIndex > 5) { stopAudio(); return; } highlightVerse(currentPlayAllIndex); document.getElementById('statusText').innerText = 'Sırayla Oynatılıyor: ' + currentPlayAllIndex + '. Ayet'; currentAudio = new Audio(audioUrls[currentPlayAllIndex]); currentAudio.play().catch(e => { console.log('Ses oynatılamadı:', e); }); currentAudio.onended = () => { currentPlayAllIndex++; playNextInSequence(); }; }</script></body></html>",
+    "type": "htmlSlide",
     "title": "📖 Alak Suresi İlk 5 Ayet (Sesli ve İnteraktif)",
-    "isPublished": true,
-    "type": "htmlSlide"
+    "htmlContent": "<!DOCTYPE html><html lang='tr'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><script src='https://cdn.tailwindcss.com'></script><link href='https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap' rel='stylesheet'><style>body { font-family: 'Plus Jakarta Sans', sans-serif; } .arabic-text { font-family: 'Amiri', serif; direction: rtl; }</style></head><body class='bg-slate-950 text-slate-100 p-4 md:p-8 min-h-screen flex flex-col items-center justify-center'><div class='max-w-4xl w-full bg-slate-900/80 border border-slate-800 rounded-2xl p-6 shadow-2xl backdrop-blur-sm'><div class='text-center mb-6'><span class='bg-emerald-500/10 text-emerald-400 text-xs font-semibold px-3 py-1 rounded-full border border-emerald-500/20 uppercase tracking-wider'>İlk Vahiy • 610 Ramazan (Kadir Gecesi)</span><h1 class='text-2xl md:text-3xl font-bold mt-2 text-white'>Alak Suresi (1-5. Ayetler)</h1><p class='text-slate-400 text-sm mt-1'>Ayetlerin üzerine tıklayarak sesli tilavetini dinleyebilirsiniz. Arka planda otomatik olarak çalacaktır.</p></div><div class='flex flex-wrap justify-center gap-3 mb-6'><button id='playAllBtn' onclick='playAll()' class='bg-emerald-600 hover:bg-emerald-500 text-white font-semibold px-5 py-2.5 rounded-xl transition-all duration-200 flex items-center gap-2 shadow-lg shadow-emerald-900/30'><svg xmlns='http://www.w3.org/2000/svg' class='h-5 w-5' viewBox='0 0 20 20' fill='currentColor'><path fill-rule='evenodd' d='M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z' clip-rule='evenodd'/></svg> Hepsini Sırayla Oynat</button><button id='stopBtn' onclick='stopAudio()' class='bg-rose-600/20 hover:bg-rose-600/30 text-rose-400 font-semibold px-5 py-2.5 rounded-xl transition-all duration-200 flex items-center gap-2 border border-rose-500/30'><svg xmlns='http://www.w3.org/2000/svg' class='h-5 w-5' viewBox='0 0 20 20' fill='currentColor'><path fill-rule='evenodd' d='M18 10a8 8 0 11-16 0 8 8 0 0116 0zM7 8a1 1 0 012 0v4a1 1 0 11-2 0V8zm5-1a1 1 0 00-1 1v4a1 1 0 102 0V8a1 1 0 00-1-1z' clip-rule='evenodd'/></svg> Durdur</button></div><div class='space-y-4' id='versesContainer'><div id='verse-1' onclick='playVerse(1)' class='group cursor-pointer bg-slate-950/50 hover:bg-slate-800/50 border border-slate-800/80 hover:border-emerald-500/50 p-5 rounded-xl transition-all duration-300 flex flex-col md:flex-row items-end md:items-center justify-between gap-4'><div class='flex items-center gap-3 w-full md:w-auto'><span class='w-8 h-8 rounded-full bg-slate-800 group-hover:bg-emerald-500/20 text-slate-400 group-hover:text-emerald-400 flex items-center justify-center font-bold text-sm border border-slate-700 transition-colors'>1</span><p class='text-slate-300 text-base md:text-lg font-medium leading-relaxed'>\"Yaratan Rabbinin adıyla oku!\"</p></div><div class='arabic-text text-2xl md:text-3xl text-emerald-300 group-hover:text-emerald-200 transition-colors tracking-wide'>اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ</div></div><div id='verse-2' onclick='playVerse(2)' class='group cursor-pointer bg-slate-950/50 hover:bg-slate-800/50 border border-slate-800/80 hover:border-emerald-500/50 p-5 rounded-xl transition-all duration-300 flex flex-col md:flex-row items-end md:items-center justify-between gap-4'><div class='flex items-center gap-3 w-full md:w-auto'><span class='w-8 h-8 rounded-full bg-slate-800 group-hover:bg-emerald-500/20 text-slate-400 group-hover:text-emerald-400 flex items-center justify-center font-bold text-sm border border-slate-700 transition-colors'>2</span><p class='text-slate-300 text-base md:text-lg font-medium leading-relaxed'>\"O, insanı ‘alak’tan yarattı.\"</p></div><div class='arabic-text text-2xl md:text-3xl text-emerald-300 group-hover:text-emerald-200 transition-colors tracking-wide'>خَلَقَ الْإِنْسَانَ مِنْ عَلَقٍ</div></div><div id='verse-3' onclick='playVerse(3)' class='group cursor-pointer bg-slate-950/50 hover:bg-slate-800/50 border border-slate-800/80 hover:border-emerald-500/50 p-5 rounded-xl transition-all duration-300 flex flex-col md:flex-row items-end md:items-center justify-between gap-4'><div class='flex items-center gap-3 w-full md:w-auto'><span class='w-8 h-8 rounded-full bg-slate-800 group-hover:bg-emerald-500/20 text-slate-400 group-hover:text-emerald-400 flex items-center justify-center font-bold text-sm border border-slate-700 transition-colors'>3</span><p class='text-slate-300 text-base md:text-lg font-medium leading-relaxed'>\"Oku! Senin Rabbin en cömert olandır.\"</p></div><div class='arabic-text text-2xl md:text-3xl text-emerald-300 group-hover:text-emerald-200 transition-colors tracking-wide'>اقْرَأْ وَرَبُّكَ الْأَكْرَمُ</div></div><div id='verse-4' onclick='playVerse(4)' class='group cursor-pointer bg-slate-950/50 hover:bg-slate-800/50 border border-slate-800/80 hover:border-emerald-500/50 p-5 rounded-xl transition-all duration-300 flex flex-col md:flex-row items-end md:items-center justify-between gap-4'><div class='flex items-center gap-3 w-full md:w-auto'><span class='w-8 h-8 rounded-full bg-slate-800 group-hover:bg-emerald-500/20 text-slate-400 group-hover:text-emerald-400 flex items-center justify-center font-bold text-sm border border-slate-700 transition-colors'>4</span><p class='text-slate-300 text-base md:text-lg font-medium leading-relaxed'>\"O, kalemle yazmayı öğretendir;\"</p></div><div class='arabic-text text-2xl md:text-3xl text-emerald-300 group-hover:text-emerald-200 transition-colors tracking-wide'>الَّذِي عَلَّمَ بِالْقَلَمِ</div></div><div id='verse-5' onclick='playVerse(5)' class='group cursor-pointer bg-slate-950/50 hover:bg-slate-800/50 border border-slate-800/80 hover:border-emerald-500/50 p-5 rounded-xl transition-all duration-300 flex flex-col md:flex-row items-end md:items-center justify-between gap-4'><div class='flex items-center gap-3 w-full md:w-auto'><span class='w-8 h-8 rounded-full bg-slate-800 group-hover:bg-emerald-500/20 text-slate-400 group-hover:text-emerald-400 flex items-center justify-center font-bold text-sm border border-slate-700 transition-colors'>5</span><p class='text-slate-300 text-base md:text-lg font-medium leading-relaxed'>\"insana bilmediğini öğretendir.\"</p></div><div class='arabic-text text-2xl md:text-3xl text-emerald-300 group-hover:text-emerald-200 transition-colors tracking-wide'>عَلَّمَ الْإِنْسَانَ مَا لَمْ يَعْلَمْ</div></div></div><div class='mt-6 pt-4 border-t border-slate-800 text-center text-xs text-slate-500 flex justify-between items-center'><p>Kaynak: MEB Din Kültürü ve Ahlak Bilgisi Ders Kitabı</p><p id='statusText' class='text-emerald-400 font-medium'></p></div></div><script>const audioUrls = { 1: 'https://cdn.islamic.network/quran/audio/128/ar.alafasy/6107.mp3', 2: 'https://cdn.islamic.network/quran/audio/128/ar.alafasy/6108.mp3', 3: 'https://cdn.islamic.network/quran/audio/128/ar.alafasy/6109.mp3', 4: 'https://cdn.islamic.network/quran/audio/128/ar.alafasy/6110.mp3', 5: 'https://cdn.islamic.network/quran/audio/128/ar.alafasy/6111.mp3' }; let currentAudio = null; let isPlayingAll = false; let currentPlayAllIndex = 1; function stopAudio() { if (currentAudio) { currentAudio.pause(); currentAudio.currentTime = 0; } isPlayingAll = false; document.querySelectorAll('[id^=\"verse-\"]').forEach(el => { el.classList.remove('bg-emerald-950/40', 'border-emerald-500'); el.classList.add('bg-slate-950/50', 'border-slate-800/80'); }); document.getElementById('statusText').innerText = ''; } function playVerse(index) { stopAudio(); highlightVerse(index); document.getElementById('statusText').innerText = index + '. Ayet oynatılıyor...'; currentAudio = new Audio(audioUrls[index]); currentAudio.play().catch(e => { console.log('Ses oynatılamadı:', e); document.getElementById('statusText').innerText = 'Ses yüklenemedi veya tarayıcı engelledi.'; }); currentAudio.onended = () => { document.getElementById('verse-' + index).classList.remove('bg-emerald-950/40', 'border-emerald-500'); document.getElementById('statusText').innerText = ''; }; } function highlightVerse(index) { document.querySelectorAll('[id^=\"verse-\"]').forEach(el => { el.classList.remove('bg-emerald-950/40', 'border-emerald-500'); el.classList.add('bg-slate-950/50', 'border-slate-800/80'); }); const activeVerse = document.getElementById('verse-' + index); activeVerse.classList.remove('bg-slate-950/50', 'border-slate-800/80'); activeVerse.classList.add('bg-emerald-950/40', 'border-emerald-500'); } function playAll() { stopAudio(); isPlayingAll = true; currentPlayAllIndex = 1; playNextInSequence(); } function playNextInSequence() { if (!isPlayingAll || currentPlayAllIndex > 5) { stopAudio(); return; } highlightVerse(currentPlayAllIndex); document.getElementById('statusText').innerText = 'Sırayla Oynatılıyor: ' + currentPlayAllIndex + '. Ayet'; currentAudio = new Audio(audioUrls[currentPlayAllIndex]); currentAudio.play().catch(e => { console.log('Ses oynatılamadı:', e); }); currentAudio.onended = () => { currentPlayAllIndex++; playNextInSequence(); }; }</script></body></html>",
+    "isPublished": true
   },
   {
     "type": "content",
     "title": "Mekke'deki Zor Yıllar ve Hicret",
-    "isPublished": true,
-    "content": "<ul><li>Peygamberimiz İslam davetine yakın çevresinden başlayarak insanları gizlice Darülerkam'da topladı.</li><li>Zulüm gören ilk Müslümanlara adil bir hükümdarı olan Habeşistan'a hicret etmelerini tavsiye etti.</li><li>Müşriklerin üç yıl süren boykotunun ardından en büyük destekçileri vefat edince o yıla Hüzün Yılı dendi.</li><li>Medineliler ile yapılan Akabe Biatleri sonucunda Müslümanlar 622 yılında Medine'ye hicret etti.</li><li>Medine'de dinî, sosyal ve siyasi birliği kurmak için ünlü Medine Vesikası antlaşması yapıldı.</li></ul>"
+    "content": "<ul><li>Peygamberimiz İslam davetine yakın çevresinden başlayarak insanları gizlice Darülerkam'da topladı.</li><li>Zulüm gören ilk Müslümanlara adil bir hükümdarı olan Habeşistan'a hicret etmelerini tavsiye etti.</li><li>Müşriklerin üç yıl süren boykotunun ardından en büyük destekçileri vefat edince o yıla Hüzün Yılı dendi.</li><li>Medineliler ile yapılan Akabe Biatleri sonucunda Müslümanlar 622 yılında Medine'ye hicret etti.</li><li>Medine'de dinî, sosyal ve siyasi birliği kurmak için ünlü Medine Vesikası antlaşması yapıldı.</li></ul>",
+    "isPublished": true
   },
   {
     "type": "content",
+    "title": "Medine Dönemi Savaşları, Fetih ve Veda",
     "content": "<ul><li>Müslümanlar varlıklarını korumak için Bedir, Uhud ve Hendek savaşlarında mücadele ettiler.</li><li>Hudeybiye Antlaşması ile Mekkeli müşrikler Müslümanları resmen siyasi bir güç olarak tanıdı.</li><li>630 yılında Mekke savaşsız fethedildi ve Peygamberimiz herkese merhamet ederek genel af ilan etti.</li><li>Peygamberimiz vefatından önce binlerce Müslümana seslendiği tarihi Veda Hutbesi'ni okudu.</li><li>Son ilahi elçi olan Peygamberimiz 8 Haziran 632 tarihinde Medine'de vefat etti.</li></ul>",
-    "isPublished": true,
-    "title": "Medine Dönemi Savaşları, Fetih ve Veda"
+    "isPublished": true
   },
   {
+    "type": "visual",
     "title": "Görsel İnceleme",
-    "imageUrl": "https://lh3.googleusercontent.com/d/1fI1eARsCJXICLhb-02kgGVCzSBpsz462",
-    "type": "visual"
+    "imageUrl": "https://lh3.googleusercontent.com/d/1fI1eARsCJXICLhb-02kgGVCzSBpsz462"
   },
   {
     "type": "flashcard",
+    "title": "Bilgi Kartları",
     "cards": [
       {
         "term": "Bedir Savaşı",
         "definition": "Müşriklerle yapılan ilk savaş"
       },
       {
-        "definition": "Mekke müşrikleri, Müslümanlar ve Haşimoğulları ile sosyal ilişkileri kesme ve ticareti yasaklama kararı almıştır.3 yıl sürdü.",
-        "term": "Boykot Yılları"
+        "term": "Boykot Yılları",
+        "definition": "Mekke müşrikleri, Müslümanlar ve Haşimoğulları ile sosyal ilişkileri kesme ve ticareti yasaklama kararı almıştır.3 yıl sürdü."
       },
       {
-        "definition": "Peygamberimizin hicret sırasında gizlendiği yer.",
-        "term": "Sevr Mağarası"
+        "term": "Sevr Mağarası",
+        "definition": "Peygamberimizin hicret sırasında gizlendiği yer."
       },
       {
-        "definition": "Peygamberimizin ilk ve son haccına verilen isim",
-        "term": "Veda Haccı"
+        "term": "Veda Haccı",
+        "definition": "Peygamberimizin ilk ve son haccına verilen isim"
       },
       {
         "term": "Mescid-i Nebevi",
@@ -262,8 +270,8 @@
         "definition": "Ramazan ayında bulunan ve bin aydan daha hayırlı olan gece"
       },
       {
-        "definition": "İlk vahyin geldiği mağara",
-        "term": "Hira"
+        "term": "Hira",
+        "definition": "İlk vahyin geldiği mağara"
       },
       {
         "term": "İlk inananlar",
@@ -274,16 +282,16 @@
         "definition": "Medinelilerin müslüman olup söz verdiği yer."
       },
       {
-        "definition": "Peygamberimizin amcasının oğlu",
-        "term": "Cafer bin Ebu Talib"
+        "term": "Cafer bin Ebu Talib",
+        "definition": "Peygamberimizin amcasının oğlu"
       },
       {
         "term": "Medine Vesikası",
         "definition": "Medine’de yaşayan müşrik Araplar ve Yahudilerle yapılan antlaşma"
       },
       {
-        "definition": "Mekke'de bulunan Müslümanların kutsal yapısı",
-        "term": "Kâbe"
+        "term": "Kâbe",
+        "definition": "Mekke'de bulunan Müslümanların kutsal yapısı"
       },
       {
         "term": "Medine",
@@ -318,8 +326,8 @@
         "definition": "Göç etmek"
       },
       {
-        "definition": "Vahiy getiren melek",
-        "term": "Cebrail"
+        "term": "Cebrail",
+        "definition": "Vahiy getiren melek"
       },
       {
         "term": "İlk vahiy",
@@ -330,105 +338,105 @@
         "definition": "Hz. Hatice ve Ebu Talib'in vefat ettiği yıl"
       },
       {
-        "definition": "Mescid-i Nebevi'de bulunan eğitim verilen bölüm.",
-        "term": "Suffe"
+        "term": "Suffe",
+        "definition": "Mescid-i Nebevi'de bulunan eğitim verilen bölüm."
       },
       {
-        "definition": "İslama evini açan sahabi",
-        "term": "Erkam bin Ebülerkam"
+        "term": "Erkam bin Ebülerkam",
+        "definition": "İslama evini açan sahabi"
       },
       {
-        "definition": "Allah'ın bir ve tek olduğuna inanmak",
-        "term": "Tevhit"
+        "term": "Tevhit",
+        "definition": "Allah'ın bir ve tek olduğuna inanmak"
       },
       {
-        "definition": "Mekkeli müslümanlar",
-        "term": "Muhacir"
+        "term": "Muhacir",
+        "definition": "Mekkeli müslümanlar"
       },
       {
-        "definition": "Hac sırasında yaptığı konuşma",
-        "term": "Veda Hutbesi"
+        "term": "Veda Hutbesi",
+        "definition": "Hac sırasında yaptığı konuşma"
       },
       {
-        "definition": "Medineli Müslümanlar",
-        "term": "Ensar"
+        "term": "Ensar",
+        "definition": "Medineli Müslümanlar"
       },
       {
         "term": "Darülerkâm",
         "definition": "İslamın ilkokulu"
       },
       {
-        "definition": "Üçüncü büyük savaş",
-        "term": "Hendek Savaşı"
+        "term": "Hendek Savaşı",
+        "definition": "Üçüncü büyük savaş"
       },
       {
-        "definition": "İkinci büyük savaş",
-        "term": "Uhud Savaşı"
+        "term": "Uhud Savaşı",
+        "definition": "İkinci büyük savaş"
       },
       {
         "term": "Mescid-i Nebevi",
         "definition": "Hz. Muhammed (s.a.v.) tarafından Medine'de inşa ettirilen mescit"
       }
-    ],
-    "title": "Bilgi Kartları"
+    ]
   },
   {
+    "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "scrambledWord": "EFRAC İNB UBE İTLAB",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cafer bin Ebu Talib\"",
-        "correctAnswer": "CAFER BİN EBU TALİB"
+        "correctAnswer": "CAFER BİN EBU TALİB",
+        "scrambledWord": "EFRAC İNB UBE İTLAB"
       },
       {
-        "scrambledWord": "HDEKNE VASŞAI",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hendek Savaşı\"",
-        "correctAnswer": "HENDEK SAVAŞI"
+        "correctAnswer": "HENDEK SAVAŞI",
+        "scrambledWord": "HDEKNE VASŞAI"
       },
       {
-        "correctAnswer": "SUFFE",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Suffe\"",
+        "correctAnswer": "SUFFE",
         "scrambledWord": "ESFFU"
       },
       {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Medine\"",
         "correctAnswer": "MEDİNE",
-        "scrambledWord": "MEENİD",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Medine\""
+        "scrambledWord": "MEENİD"
       },
       {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevhit\"",
         "correctAnswer": "TEVHİT",
-        "scrambledWord": "TEVTİH",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevhit\""
+        "scrambledWord": "TEVTİH"
       },
       {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Medine Vesikası\"",
         "correctAnswer": "MEDİNE VESİKASI",
-        "scrambledWord": "NEEİMD AVEKSİIS",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Medine Vesikası\""
+        "scrambledWord": "NEEİMD AVEKSİIS"
       },
       {
-        "scrambledWord": "İKL NNAALRAİN",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İlk inananlar\"",
         "correctAnswer": "İLK İNANANLAR",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İlk inananlar\""
+        "scrambledWord": "İKL NNAALRAİN"
       },
       {
-        "scrambledWord": "RKMAE NİB LKBRİMAEE",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Erkam bin Ebilerkam\"",
         "correctAnswer": "ERKAM BİN EBİLERKAM",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Erkam bin Ebilerkam\""
+        "scrambledWord": "RKMAE NİB LKBRİMAEE"
       },
       {
-        "scrambledWord": "RBDEİ VSŞAAI",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Bedir Savaşı\"",
-        "correctAnswer": "BEDİR SAVAŞI"
+        "correctAnswer": "BEDİR SAVAŞI",
+        "scrambledWord": "RBDEİ VSŞAAI"
       },
       {
-        "scrambledWord": "KEÂB",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kâbe\"",
-        "correctAnswer": "KÂBE"
+        "correctAnswer": "KÂBE",
+        "scrambledWord": "KEÂB"
       },
       {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Akabe Biatı\"",
         "correctAnswer": "AKABE BİATI",
-        "scrambledWord": "KAEBA ABITİ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Akabe Biatı\""
+        "scrambledWord": "KAEBA ABITİ"
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tefekkür\"",
@@ -436,48 +444,48 @@
         "scrambledWord": "REÜTKKFE"
       },
       {
-        "correctAnswer": "İLK VAHİY",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İlk vahiy\"",
+        "correctAnswer": "İLK VAHİY",
         "scrambledWord": "KİL YVİAH"
       },
       {
-        "scrambledWord": "DETAV UTRAMELKPI",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Davet mektupları\"",
         "correctAnswer": "DAVET MEKTUPLARI",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Davet mektupları\""
+        "scrambledWord": "DETAV UTRAMELKPI"
       },
       {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Habeşistan\"",
         "correctAnswer": "HABEŞİSTAN",
-        "scrambledWord": "HAŞEBAİTNS",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Habeşistan\""
+        "scrambledWord": "HAŞEBAİTNS"
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevhit\"",
-        "scrambledWord": "TİTEVH",
-        "correctAnswer": "TEVHİT"
+        "correctAnswer": "TEVHİT",
+        "scrambledWord": "TİTEVH"
       },
       {
-        "correctAnswer": "MESCİDİ NEBEVİ",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mescid-i Nebevi\"",
+        "correctAnswer": "MESCİDİ NEBEVİ",
         "scrambledWord": "CMİESDİ ENİBEV"
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Veda Haccı\"",
-        "scrambledWord": "EVAD HAICC",
-        "correctAnswer": "VEDA HACCI"
+        "correctAnswer": "VEDA HACCI",
+        "scrambledWord": "EVAD HAICC"
       },
       {
-        "scrambledWord": "İHRA AĞMARASI",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hira Mağarası\"",
-        "correctAnswer": "HİRA MAĞARASI"
+        "correctAnswer": "HİRA MAĞARASI",
+        "scrambledWord": "İHRA AĞMARASI"
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Darülerkam\"",
-        "scrambledWord": "RAÜRDLKEAM",
-        "correctAnswer": "DARÜLERKAM"
+        "correctAnswer": "DARÜLERKAM",
+        "scrambledWord": "RAÜRDLKEAM"
       },
       {
-        "correctAnswer": "VEDA HUTBESİ",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Veda Hutbesi\"",
+        "correctAnswer": "VEDA HUTBESİ",
         "scrambledWord": "AEVD ESHİTUB"
       },
       {
@@ -486,19 +494,19 @@
         "scrambledWord": "KBOOTY AYIILLR"
       },
       {
-        "scrambledWord": "İFAT",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Taif\"",
         "correctAnswer": "TAİF",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Taif\""
+        "scrambledWord": "İFAT"
       },
       {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kâbe Hakemliği\"",
         "correctAnswer": "KÂBE HAKEMLİĞİ",
-        "scrambledWord": "BEKÂ ĞHAİLEİMK",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kâbe Hakemliği\""
+        "scrambledWord": "BEKÂ ĞHAİLEİMK"
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cebrail\"",
-        "scrambledWord": "BCARELİ",
-        "correctAnswer": "CEBRAİL"
+        "correctAnswer": "CEBRAİL",
+        "scrambledWord": "BCARELİ"
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Uhud Savaşı\"",
@@ -506,19 +514,19 @@
         "scrambledWord": "DUUH SAIAŞV"
       },
       {
-        "correctAnswer": "SEVR MAĞARASI",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sevr Mağarası\"",
+        "correctAnswer": "SEVR MAĞARASI",
         "scrambledWord": "SVRE ĞRSAIAAM"
       },
       {
-        "scrambledWord": "AKLA UİSSER",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Alak suresi\"",
         "correctAnswer": "ALAK SURESİ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Alak suresi\""
+        "scrambledWord": "AKLA UİSSER"
       },
       {
-        "scrambledWord": "HAİFN",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hanif\"",
-        "correctAnswer": "HANİF"
+        "correctAnswer": "HANİF",
+        "scrambledWord": "HAİFN"
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hüzün Yılı\"",
@@ -526,50 +534,54 @@
         "scrambledWord": "ÜZNHÜ YIIL"
       },
       {
-        "scrambledWord": "İAKDR EEİGSC",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kadir Gecesi\"",
         "correctAnswer": "KADİR GECESİ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kadir Gecesi\""
+        "scrambledWord": "İAKDR EEİGSC"
       },
       {
-        "correctAnswer": "HİCRET",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hicret\"",
+        "correctAnswer": "HİCRET",
         "scrambledWord": "RETHİC"
       },
       {
-        "scrambledWord": "MUACİRH",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Muhacir\"",
-        "correctAnswer": "MUHACİR"
+        "correctAnswer": "MUHACİR",
+        "scrambledWord": "MUACİRH"
       },
       {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hudeybiye Antlaşması\"",
         "correctAnswer": "HUDEYBİYE ANTLAŞMASI",
-        "scrambledWord": "DEUYEYİHB ŞAMTAANLSI",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hudeybiye Antlaşması\""
+        "scrambledWord": "DEUYEYİHB ŞAMTAANLSI"
       },
       {
-        "scrambledWord": "SNARE",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ensar\"",
-        "correctAnswer": "ENSAR"
+        "correctAnswer": "ENSAR",
+        "scrambledWord": "SNARE"
       }
-    ],
-    "type": "anagramFlashcard"
+    ]
   },
   {
+    "type": "categoryTable",
+    "title": "📊 Peygamberliğin Mekke ve Medine Dönemleri Sınıflandırılması",
+    "tableTitle": "Risalet Dönemi Önemli Olayları ve Gelişmeleri",
     "description": "Peygamberimizin elçilik görevi, yaşanan olaylar ve mücadeleler bakımından iki ana döneme ayrılır.",
     "categories": [
       {
+        "name": "Mekke Dönemi (610 - 622)",
+        "badge": "Sabır ve Tebliğ Dönemi",
+        "color": "amber",
         "items": [
           "Hira Mağarası'nda ilk vahyin gelişi (610 yılı Kadir Gecesi)",
           "Habeşistan'a yapılan ilk hicretler ve Darülerkam davetleri",
           "Müşriklerin uyguladığı 3 yıllık ağır sosyal ve ekonomik boykot",
           "Hz. Hatice ile Ebu Talib'in vefat ettiği Hüzün Yılı (620)",
           "Taif Yolculuğu ve Medinelilerle yapılan I. ve II. Akabe Biatleri"
-        ],
-        "name": "Mekke Dönemi (610 - 622)",
-        "color": "amber",
-        "badge": "Sabır ve Tebliğ Dönemi"
+        ]
       },
       {
         "name": "Medine Dönemi (622 - 632)",
+        "badge": "Toplumsal İnşa ve Devletleşme",
+        "color": "emerald",
         "items": [
           "Mekke'den Medine'ye büyük hicret (622)",
           "Mescid-i Nebevi'nin inşası ve Suffe eğitim okulunun açılması",
@@ -577,23 +589,19 @@
           "Kendini savunma savaşları (Bedir, Uhud ve Hendek Savaşları)",
           "Müşriklerle yapılan Hudeybiye Antlaşması ve Mekke'nin Fethi (630)",
           "Veda Haccı, Veda Hutbesi ve Peygamberimizin vefatı (632)"
-        ],
-        "color": "emerald",
-        "badge": "Toplumsal İnşa ve Devletleşme"
+        ]
       }
     ],
-    "type": "categoryTable",
-    "isPublished": true,
-    "title": "📊 Peygamberliğin Mekke ve Medine Dönemleri Sınıflandırılması",
-    "tableTitle": "Risalet Dönemi Önemli Olayları ve Gelişmeleri"
+    "isPublished": true
   },
   {
-    "scrambledSentence": "vahiy, Mağarası'nda Hira İlk ayında gelmiştir. Ramazan Gecesi'nde (a.s.) Cebrail Kadir aracılığıyla",
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
-    "correctSentence": "İlk vahiy, Ramazan ayında Kadir Gecesi'nde Hira Mağarası'nda Cebrail (a.s.) aracılığıyla gelmiştir."
+    "correctSentence": "İlk vahiy, Ramazan ayında Kadir Gecesi'nde Hira Mağarası'nda Cebrail (a.s.) aracılığıyla gelmiştir.",
+    "scrambledSentence": "vahiy, Mağarası'nda Hira İlk ayında gelmiştir. Ramazan Gecesi'nde (a.s.) Cebrail Kadir aracılığıyla"
   },
   {
+    "type": "trueFalseList",
     "title": "✓/✗ Doğru - Yanlış Alıştırması",
     "questions": [
       {
@@ -601,104 +609,102 @@
         "isTrue": true
       },
       {
-        "isTrue": false,
-        "statement": "İslam tarihindeki ilk hicret Habeşistan yerine doğrudan Medine şehrine yapılmıştır."
+        "statement": "İslam tarihindeki ilk hicret Habeşistan yerine doğrudan Medine şehrine yapılmıştır.",
+        "isTrue": false
       },
       {
         "statement": "Bedir Savaşı, Müslümanlar ile Mekkeli müşrikler arasında yapılan ilk savaştır.",
         "isTrue": true
       },
       {
-        "isTrue": false,
-        "statement": "Peygamberimiz ve Hz. Ebu Bekir, hicret yolculuğu sırasında Hira Mağarası'nda üç gün boyunca gizlenmişlerdir."
+        "statement": "Peygamberimiz ve Hz. Ebu Bekir, hicret yolculuğu sırasında Hira Mağarası'nda üç gün boyunca gizlenmişlerdir.",
+        "isTrue": false
       }
     ],
-    "type": "trueFalseList",
     "isPublished": true
   },
   {
-    "correctAnswer": "Oku!",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 1",
     "type": "mcq",
+    "title": "❓ Kontrol Sorusu 1",
+    "question": "Peygamber Efendimiz'e Hira Mağarası'nda gelen ilk vahyin ilk emri aşağıdakilerden hangisidir?",
     "options": [
       "Oku!",
       "Yaz!",
       "Düşün!",
       "Konuş!"
     ],
-    "question": "Peygamber Efendimiz'e Hira Mağarası'nda gelen ilk vahyin ilk emri aşağıdakilerden hangisidir?"
+    "correctAnswer": "Oku!",
+    "isPublished": true
   },
   {
-    "isPublished": true,
+    "type": "mcq",
     "title": "❓ Kontrol Sorusu 2",
     "question": "Mekke'den Medine'ye dinlerini daha rahat yaşamak için göç eden Müslümanlara ne ad verilir?",
-    "correctAnswer": "Muhacir",
     "options": [
       "Ensar",
       "Muhacir",
       "Hanif",
       "Sahabe"
     ],
-    "type": "mcq"
+    "correctAnswer": "Muhacir",
+    "isPublished": true
   },
   {
+    "type": "mcq",
+    "title": "❓ Kontrol Sorusu 3",
+    "question": "Peygamber Efendimiz'in sevgili eşi Hz. Hatice ve kendisine her zaman destek olan amcası Ebu Talib'in vefat ettiği yıla ne ad verilmiştir?",
     "options": [
       "Hicret Yılı",
       "Boykot Yılı",
       "Hüzün Yılı",
       "Fetih Yılı"
     ],
-    "type": "mcq",
     "correctAnswer": "Hüzün Yılı",
-    "title": "❓ Kontrol Sorusu 3",
-    "isPublished": true,
-    "question": "Peygamber Efendimiz'in sevgili eşi Hz. Hatice ve kendisine her zaman destek olan amcası Ebu Talib'in vefat ettiği yıla ne ad verilmiştir?"
+    "isPublished": true
   },
   {
+    "type": "fitb",
+    "title": "✍️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Allah'ı tek ve bir olarak kabul etmeye, O'nun eşi ve benzeri olmadığına inanmaya ___ inancı denir.",
     "options": [
       "Tevhit",
       "Risalet",
       "Tefekkür",
       "Hicret"
     ],
-    "title": "✍️ Boşluk Doldurma 1",
-    "type": "fitb",
-    "sentenceWithBlank": "Allah'ı tek ve bir olarak kabul etmeye, O'nun eşi ve benzeri olmadığına inanmaya ___ inancı denir.",
-    "isPublished": true,
-    "correctAnswer": "Tevhit"
+    "correctAnswer": "Tevhit",
+    "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✍️ Boşluk Doldurma 2",
     "sentenceWithBlank": "Peygamber Efendimiz'in hicretten sonra Medine'de yaptırdığı, eğitim ve ibadet merkezi olan mescidin adı ___'dir.",
-    "correctAnswer": "Mescid-i Nebevi",
-    "isPublished": true,
     "options": [
       "Mescid-i Nebevi",
       "Kuba Mescidi",
       "Mescid-i Aksa",
       "Mescid-i Haram"
-    ]
+    ],
+    "correctAnswer": "Mescid-i Nebevi",
+    "isPublished": true
   },
   {
+    "type": "fitb",
     "title": "✍️ Boşluk Doldurma 3",
     "sentenceWithBlank": "Peygamber Efendimiz'in hayatında ilk ve son kez gerçekleştirdiği hacca ___ denir.",
-    "correctAnswer": "Veda Haccı",
-    "isPublished": true,
-    "type": "fitb",
     "options": [
       "Veda Haccı",
       "Kıran Haccı",
       "İfrad Haccı",
       "Temettü Haccı"
-    ]
+    ],
+    "correctAnswer": "Veda Haccı",
+    "isPublished": true
   },
   {
-    "suggestedMinutes": 9,
-    "isPublished": true,
-    "noteTitle": "2. Vahyin Gelişi - Önemli Ders Notları & Anahtar Kavramlar",
+    "type": "notebookNote",
     "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Vahyin Gelişi - Önemli Ders Notları & Anahtar Kavramlar",
     "notes": [
       "Hz. Muhammed (sav), Mekke toplumundaki putperestlik, haksızlıklar ve sosyal sorunlar karşısında çözüm arayışı içindeydi.",
       "Toplumdaki kötülüklerden uzaklaşmak ve çözüm bulmak için Hira Mağarası'nda tefekkür ederdi.",
@@ -714,40 +720,40 @@
     ],
     "conceptDefinitions": [
       {
-        "definition": "Müşriklerle yapılan ilk savaş",
-        "concept": "Bedir Savaşı"
+        "concept": "Bedir Savaşı",
+        "definition": "Müşriklerle yapılan ilk savaş"
       },
       {
-        "concept": "Boykot Yılları",
-        "definition": "Mekke müşrikleri, Müslümanlar ve Haşimoğulları ile sosyal ilişkileri kesme ve ticareti yasaklama kararı almıştır.3 yıl sürdü."
+        "definition": "Mekke müşrikleri, Müslümanlar ve Haşimoğulları ile sosyal ilişkileri kesme ve ticareti yasaklama kararı almıştır.3 yıl sürdü.",
+        "concept": "Boykot Yılları"
       },
       {
-        "definition": "Peygamberimizin hicret sırasında gizlendiği yer.",
-        "concept": "Sevr Mağarası"
+        "concept": "Sevr Mağarası",
+        "definition": "Peygamberimizin hicret sırasında gizlendiği yer."
       },
       {
         "definition": "Peygamberimizin ilk ve son haccına verilen isim",
         "concept": "Veda Haccı"
       },
       {
-        "concept": "Mescid-i Nebevi",
-        "definition": "İslam’ın öğretildiği, ibadetlerin topluca yapıldığı ve devlet işlerinin görüşüldüğü, Medine'de bulunan cami."
+        "definition": "İslam’ın öğretildiği, ibadetlerin topluca yapıldığı ve devlet işlerinin görüşüldüğü, Medine'de bulunan cami.",
+        "concept": "Mescid-i Nebevi"
       },
       {
         "definition": "Ramazan ayında bulunan ve bin aydan daha hayırlı olan gece",
         "concept": "Kadir Gecesi"
       },
       {
-        "concept": "Hira",
-        "definition": "İlk vahyin geldiği mağara"
+        "definition": "İlk vahyin geldiği mağara",
+        "concept": "Hira"
       },
       {
-        "concept": "İlk inananlar",
-        "definition": "Hz.Hatice, Zeyd bin Harise, Hz.Ali, Hz.Ebubekir, Osman bin Affan, Zü­beyr bin Avvam ve Sad bin Ebu Vakkas"
+        "definition": "Hz.Hatice, Zeyd bin Harise, Hz.Ali, Hz.Ebubekir, Osman bin Affan, Zü­beyr bin Avvam ve Sad bin Ebu Vakkas",
+        "concept": "İlk inananlar"
       },
       {
-        "concept": "Akabe Biati",
-        "definition": "Medinelilerin müslüman olup söz verdiği yer."
+        "definition": "Medinelilerin müslüman olup söz verdiği yer.",
+        "concept": "Akabe Biati"
       },
       {
         "concept": "Cafer bin Ebu Talib",
@@ -778,12 +784,12 @@
         "definition": "Düşünme, derin düşünme"
       },
       {
-        "concept": "Habeşistan",
-        "definition": "İlk Hicret"
+        "definition": "İlk Hicret",
+        "concept": "Habeşistan"
       },
       {
-        "definition": "Peygamberimizin İslam'ı tebliğ için gittiği şehir.",
-        "concept": "Taif"
+        "concept": "Taif",
+        "definition": "Peygamberimizin İslam'ı tebliğ için gittiği şehir."
       },
       {
         "concept": "Hudeybiye Antlaşması",
@@ -794,78 +800,79 @@
         "concept": "Hicret"
       },
       {
-        "definition": "Vahiy getiren melek",
-        "concept": "Cebrail"
+        "concept": "Cebrail",
+        "definition": "Vahiy getiren melek"
       },
       {
-        "definition": "Alak Suresi 1-5 ayetler",
-        "concept": "İlk vahiy"
+        "concept": "İlk vahiy",
+        "definition": "Alak Suresi 1-5 ayetler"
       },
       {
         "concept": "Hüzün Yılı",
         "definition": "Hz. Hatice ve Ebu Talib'in vefat ettiği yıl"
       },
       {
-        "definition": "Mescid-i Nebevi'de bulunan eğitim verilen bölüm.",
-        "concept": "Suffe"
+        "concept": "Suffe",
+        "definition": "Mescid-i Nebevi'de bulunan eğitim verilen bölüm."
       },
       {
         "definition": "İslama evini açan sahabi",
         "concept": "Erkam bin Ebülerkam"
       },
       {
-        "definition": "Allah'ın bir ve tek olduğuna inanmak",
-        "concept": "Tevhit"
+        "concept": "Tevhit",
+        "definition": "Allah'ın bir ve tek olduğuna inanmak"
       },
       {
         "definition": "Mekkeli müslümanlar",
         "concept": "Muhacir"
       },
       {
-        "concept": "Veda Hutbesi",
-        "definition": "Hac sırasında yaptığı konuşma"
+        "definition": "Hac sırasında yaptığı konuşma",
+        "concept": "Veda Hutbesi"
       },
       {
-        "definition": "Medineli Müslümanlar",
-        "concept": "Ensar"
+        "concept": "Ensar",
+        "definition": "Medineli Müslümanlar"
       },
       {
         "concept": "Darülerkâm",
         "definition": "İslamın ilkokulu"
       },
       {
-        "definition": "Üçüncü büyük savaş",
-        "concept": "Hendek Savaşı"
+        "concept": "Hendek Savaşı",
+        "definition": "Üçüncü büyük savaş"
       },
       {
         "definition": "İkinci büyük savaş",
         "concept": "Uhud Savaşı"
       },
       {
-        "definition": "Hz. Muhammed (s.a.v.) tarafından Medine'de inşa ettirilen mescit",
-        "concept": "Mescid-i Nebevi"
+        "concept": "Mescid-i Nebevi",
+        "definition": "Hz. Muhammed (s.a.v.) tarafından Medine'de inşa ettirilen mescit"
       }
     ],
-    "type": "notebookNote"
+    "suggestedMinutes": 9,
+    "isPublished": true
   },
   {
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "isPublished": true,
+    "type": "activityLink",
+    "title": "🎮 Kavram Avı Etkinliği",
     "activityType": "/oyunlar/kavram-avi/oyun",
     "activityLabel": "Kavram Avı",
-    "type": "activityLink",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "title": "🎮 Kavram Avı Etkinliği"
-  },
-  {
-    "activityLabel": "Kavram Eşleştirme",
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "isPublished": true
+  },
+  {
     "type": "activityLink",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "activityType": "/oyunlar/eslestirme/oyun",
     "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "activityLabel": "Kavram Eşleştirme",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
     "isPublished": true
   }
 ]
