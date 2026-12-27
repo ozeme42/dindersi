@@ -11,7 +11,7 @@
     "type": "objectiveList",
     "title": "🎯 Öğrenme Hedefleri",
     "items": [
-      "Esmâ-i Hüsnâ kavramını ve Yüce Allah'ın en güzel isimlerini kavrayabileceksiniz.",
+      "Esmayıhüsna kavramını ve Yüce Allah'ın en güzel isimlerini kavrayabileceksiniz.",
       "El-Hafîz, El-Vedûd ve El-Kerîm isimlerinin anlamlarını ve hayatımızdaki yansımalarını açıklayabileceksiniz.",
       "Kâinattaki düzen, sevgi ve sonsuz cömertlik arasındaki dengeyi yorumlayabileceksiniz."
     ],
@@ -22,7 +22,7 @@
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Esmâ-i Hüsnâ",
+        "concept": "Esmayıhüsna",
         "definition": "Yüce Allah'ın Kur'an ve hadislerde geçen en güzel isimleridir."
       },
       {
@@ -199,7 +199,7 @@
           "El-Vedûd",
           "El-Hafîz",
           "El-Kerîm",
-          "Esmâ-i Hüsnâ"
+          "Esmayıhüsna"
         ],
         "correctAnswerIndex": 0
       },
@@ -220,7 +220,7 @@
         "options": [
           "Muhafaza",
           "İtidal",
-          "Esmâ-i Hüsnâ",
+          "Esmayıhüsna",
           "Emanet"
         ],
         "correctAnswerIndex": 2
@@ -243,7 +243,7 @@
           "El-Kerîm",
           "El-Hafîz",
           "El-Vedûd",
-          "Esmâ-i Hüsnâ"
+          "Esmayıhüsna"
         ],
         "correctAnswerIndex": 0
       }
@@ -254,7 +254,7 @@
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Esmâ-i Hüsnâ",
+        "term": "Esmayıhüsna",
         "definition": "Yüce Allah'ın Kur'an ve hadislerde geçen en güzel isimleridir."
       },
       {
@@ -292,9 +292,9 @@
     "title": "Anagram Kartları",
     "cards": [
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Esmâ-i Hüsnâ\"",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Esmayıhüsna\"",
         "scrambledWord": "MİE-ÂS HÂSÜN",
-        "correctAnswer": "Esmâ-i Hüsnâ"
+        "correctAnswer": "Esmayıhüsna"
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"El-Hafîz\"",
@@ -341,12 +341,12 @@
       "El-Hafîz; varlıkları koruyup gözeten, kâinattaki düzeni muhafaza eden ve hiçbir ameli zayi etmeyen demektir.",
       "El-Vedûd; kullarını çok seven, sevilmeye en layık olan ve kalplerde sevgi bağı yaratan Allah'tır.",
       "El-Kerîm; lütuf ve ihsanı sınırsız olan, karşılıksız cömertçe ikramlarda bulunan yüce varlıktır.",
-      "Yüce Allah'ın Kur'an ve hadislerde geçen en güzel isimlerine Esmâ-i Hüsnâ denir.",
+      "Yüce Allah'ın Kur'an ve hadislerde geçen en güzel isimlerine Esmayıhüsna denir.",
       "Kâinattaki her türlü güzellik ve intizam Rabbimizin korumasını, sevgisini ve cömertliğini hatırlatır."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Esmâ-i Hüsnâ",
+        "concept": "Esmayıhüsna",
         "definition": "Yüce Allah'ın Kur'an ve hadislerde geçen en güzel isimleridir."
       },
       {
@@ -496,7 +496,7 @@
       "El-Hafîz -> Koruyup gözeten",
       "El-Kerîm -> Cezalandırmayı seven",
       "El-Vedûd -> Karşılıksız seven",
-      "Esmâ-i Hüsnâ -> En güzel isimler"
+      "Esmayıhüsna -> En güzel isimler"
     ],
     "correctAnswer": "El-Kerîm -> Cezalandırmayı seven",
     "isPublished": true

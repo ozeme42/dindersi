@@ -12,7 +12,7 @@
     "title": "🎯 Ünite Öğrenme Hedefleri",
     "items": [
       "Evrendeki mükemmel düzenin Allah'ın varlığına ve birliğine delil olduğunu kavrar.",
-      "Allah'ın güzel isimlerini (Esmâ-i Hüsnâ) örneklerle açıklar.",
+      "Allah'ın güzel isimlerini (Esmayıhüsna) örneklerle açıklar.",
       "İhlas suresinin anlamını ve Allah'ın birliği konusundaki önemini kavrar.",
       "Evrendeki varlıkların bir amaç için yaratıldığını fark eder."
     ],
@@ -139,7 +139,7 @@
         "options": [
           "Kelime-i Şehadet",
           "Sure",
-          "Esmâ-i Hüsnâ",
+          "Esmayıhüsna",
           "Ayeti Kerime"
         ],
         "correctAnswerIndex": 2
@@ -176,7 +176,7 @@
       },
       {
         "id": "2",
-        "targetWord": "Esmâ-i Hüsnâ",
+        "targetWord": "Esmayıhüsna",
         "hint": "En güzel isimler"
       },
       {
@@ -193,7 +193,7 @@
   {
     "type": "content",
     "title": "3. Allah’ın Güzel İsimleri",
-    "content": "<ul><li>Allah'ı tanımamıza yardımcı olan isimlere <mark>Esmâ-i Hüsnâ</mark> denir.</li><li>Rahman, Rahîm, Kadir, Âlim, Basir ve Semi isimleri Allah'ın sıfatlarını açıklar.</li><li>Allah'ı güzel isimleriyle anmak ve O'na <mark>dua</mark> etmek gerekir.</li></ul>",
+    "content": "<ul><li>Allah'ı tanımamıza yardımcı olan isimlere <mark>Esmayıhüsna</mark> denir.</li><li>Rahman, Rahîm, Kadir, Âlim, Basir ve Semi isimleri Allah'ın sıfatlarını açıklar.</li><li>Allah'ı güzel isimleriyle anmak ve O'na <mark>dua</mark> etmek gerekir.</li></ul>",
     "isPublished": true
   },
   {
@@ -356,7 +356,7 @@
     "notes": [
       "Evren tesadüfen değil, Allah tarafından yaratılmıştır.",
       "Akıl, Allah'ı bulmamıza yardımcı olan en büyük nimettir.",
-      "Esmâ-i Hüsnâ, Allah'ı tanımamızı sağlar.",
+      "Esmayıhüsna, Allah'ı tanımamızı sağlar.",
       "İhlas suresi tevhit inancının temelidir.",
       "Her varlık Allah'a muhtaçtır, Allah ise hiçbir şeye muhtaç değildir."
     ],
@@ -415,7 +415,7 @@
       },
       {
         "name": "İsimler",
-        "badge": "Esmâ-i Hüsnâ",
+        "badge": "Esmayıhüsna",
         "color": "amber",
         "items": [
           "Rahman",
@@ -474,7 +474,7 @@
   {
     "type": "tf",
     "title": "❓ Doğru / Yanlış 3",
-    "statement": "Esmâ-i Hüsnâ Allah'ın güzel isimleridir.",
+    "statement": "Esmayıhüsna Allah'ın güzel isimleridir.",
     "isTrue": true,
     "isPublished": true
   },

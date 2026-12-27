@@ -11,7 +11,7 @@
     "type": "objectiveList",
     "items": [
       "Allah'ın güzel isimlerinden Hâdi, Selam ve Vekîl'in anlamlarını öğrenebileceksiniz.",
-      "Esma-i hüsna bilincinin bir Müslümanın günlük hayatına ve davranışlarına nasıl yön verdiğini fark edebileceksiniz.",
+      "Esmayıhüsna bilincinin bir Müslümanın günlük hayatına ve davranışlarına nasıl yön verdiğini fark edebileceksiniz.",
       "Tevekkül kavramı ile Vekîl ismi arasındaki ilişkiyi açıklayabileceksiniz."
     ],
     "isPublished": true,
@@ -34,7 +34,7 @@
       },
       {
         "definition": "Yüce Allah'ın Kur'an-ı Kerim'de ve hadislerde geçen en güzel isimlerinin genel adıdır.",
-        "concept": "Esma-i Hüsna"
+        "concept": "Esmayıhüsna"
       },
       {
         "definition": "Yüce Allah'ın en güzel isimlerinin genel adıdır.",
@@ -116,8 +116,8 @@
         "color": "indigo"
       }
     ],
-    "title": "📊 Allah'ın Güzel İsimleri (Esma-i Hüsna) Sınıflandırma Tablosu",
-    "description": "Yüce Allah'ın güzel isimleri (Esma-i Hüsna) O'nu tanımamızı ve O'na doğru şekilde dua etmemizi sağlar.",
+    "title": "📊 Allah'ın Güzel İsimleri (Esmayıhüsna) Sınıflandırma Tablosu",
+    "description": "Yüce Allah'ın güzel isimleri (Esmayıhüsna) O'nu tanımamızı ve O'na doğru şekilde dua etmemizi sağlar.",
     "isPublished": true,
     "type": "categoryTable"
   },
@@ -127,7 +127,7 @@
     "items": [
       {
         "number": 1,
-        "title": "Allah'ı Tanımak ve Esma-i Hüsna"
+        "title": "Allah'ı Tanımak ve Esmayıhüsna"
       },
       {
         "number": 2,
@@ -135,7 +135,7 @@
       },
       {
         "number": 3,
-        "title": "Esma-i Hüsna'nın Hayatımıza Yansıması"
+        "title": "Esmayıhüsna'nın Hayatımıza Yansıması"
       }
     ],
     "isPublished": true,
@@ -143,8 +143,8 @@
   },
   {
     "type": "content",
-    "title": "Allah'ı Tanımak ve Esma-i Hüsna",
-    "content": "<ul><li>Yüce Allah'ın en güzel isimleri esma-i hüsna olarak adlandırılır.</li><li>Allah'ın isimlerini öğrenmek O'nu tanımamızı ve O'na doğru şekilde dua etmemizi sağlar.</li><li>Peygamberimiz, Allah'ın doksan dokuz ismini öğrenip gereğiyle amel edenlerin cennete gireceğini müjdelemiştir.</li></ul>",
+    "title": "Allah'ı Tanımak ve Esmayıhüsna",
+    "content": "<ul><li>Yüce Allah'ın en güzel isimleri esmayıhüsna olarak adlandırılır.</li><li>Allah'ın isimlerini öğrenmek O'nu tanımamızı ve O'na doğru şekilde dua etmemizi sağlar.</li><li>Peygamberimiz, Allah'ın doksan dokuz ismini öğrenip gereğiyle amel edenlerin cennete gireceğini müjdelemiştir.</li></ul>",
     "isPublished": true
   },
   {
@@ -157,7 +157,7 @@
     "type": "content",
     "isPublished": true,
     "content": "<ul><li>Hâdi ismini bilen bir insan, doğru yolu bulmak için sürekli Allah'tan yardım ister.</li><li>Selam ismini bilen bir Müslüman, çevresine güven verir ve insanlarla güzel ilişkiler kurar.</li><li>Vekîl ismini bilen bir kişi, üzerine düşen görevi yaptıktan sonra işin sonucunu Allah'a bırakarak tevekkül eder.</li></ul>",
-    "title": "Esma-i Hüsna'nın Hayatımıza Yansıması"
+    "title": "Esmayıhüsna'nın Hayatımıza Yansıması"
   },
   {
     "type": "visual",
@@ -173,7 +173,7 @@
         "definition": "Kulun bütün benliğiyle Yüce Yaratıcıya yönelerek isteklerini, sıkıntılarını arz etmesi, O'ndan yardım ve bağışlanma dilemesidir."
       },
       {
-        "term": "Esma-i Hüsna",
+        "term": "Esmayıhüsna",
         "definition": "Yüce Allah'ın Kur'an-ı Kerim'de ve hadislerde geçen en güzel isimlerinin genel adıdır."
       },
       {
@@ -222,8 +222,8 @@
         "scrambledWord": "EKÜETVKL"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Esma-i Hüsna\"",
-        "correctAnswer": "ESMAİ HÜSNA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Esmayıhüsna\"",
+        "correctAnswer": "ESMAYIHÜSNA",
         "scrambledWord": "EMİAS NSHÜA"
       },
       {
@@ -255,7 +255,7 @@
     "questions": [
       {
         "isTrue": true,
-        "statement": "Yüce Allah'ın en güzel isimleri 'Esma-i Hüsna' olarak adlandırılır."
+        "statement": "Yüce Allah'ın en güzel isimleri 'Esmayıhüsna' olarak adlandırılır."
       },
       {
         "isTrue": false,
@@ -293,7 +293,7 @@
     "options": [
       "Tevekkül",
       "Hidayet",
-      "Esma-i Hüsna",
+      "Esmayıhüsna",
       "Selamet"
     ]
   },

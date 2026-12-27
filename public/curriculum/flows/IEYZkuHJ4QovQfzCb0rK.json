@@ -11,10 +11,10 @@
     "type": "objectiveList",
     "title": "Öğrenme Hedefleri",
     "items": [
-      "Esmâ-i Hüsnâ kavramını tanımlayabileceksiniz.",
+      "Esmayıhüsna kavramını tanımlayabileceksiniz.",
       "Allah'ın (c.c.) güzel isimlerinden Rahman, Rahîm, Âlim, Basîr, Semi' ve Kadîr'in anlamlarını açıklayabileceksiniz.",
       "Allah'ın (c.c.) güzel isimleri hakkında Kur'an-ı Kerim ve Hz. Muhammed'in (s.a.v.) hadislerinden bilgi edinebileceksiniz.",
-      "Esmâ-i Hüsnâ'yı öğrenmenin önemini ifade edebileceksiniz.",
+      "Esmayıhüsna'yı öğrenmenin önemini ifade edebileceksiniz.",
       "Allah'a (c.c.) güzel isimleriyle dua etmenin ve O'nu anmanın gerekliliğini açıklayabileceksiniz.",
       "\"Bismillâhirrahmânirrahîm\" ifadesinin anlamını ve günlük hayattaki yerini açıklayabileceksiniz.",
       "Allah'ın (c.c.) ilminin sonsuzluğunu ve her şeyi kuşattığını örneklerle açıklayabileceksiniz.",
@@ -39,7 +39,7 @@
         "definition": "Sallallahu aleyhi ve sellem: Allah (cc) ona salat ve selam eylesin demektir."
       },
       {
-        "concept": "Esmâyıhüsnâ",
+        "concept": "Esmayıhüsna",
         "definition": "Allah'ın Kur'an ve hadislerde geçen en güzel isimlerini ifade eden, O'nun sıfat ve özelliklerini anlatan isimlerdir."
       },
       {
@@ -97,8 +97,8 @@
     "imageUrl": "https://lh3.googleusercontent.com/d/1HXWZtpv0CCemjZa7F0A5-B0KzMpGjYDY"
   },
   {
-    "title": "Esmâü'l-Hüsnâ'nın Anlamı ve Önemi",
-    "content": "<ul><ul><li>Esmâü'l-Hüsnâ, Yüce Allah'ı en iyi şekilde tanımamıza yardımcı olan güzel isimlerdir.</li><li>Arapçada 'en güzel isimler' anlamına gelir.</li><li>Kur'an-ı Kerim ve Hz. Muhammed'in hadisleri bu isimler hakkında güvenilir bilgiler sunar.</li><li>Esmâü'l-Hüsnâ'yı öğrenmek, Allah'ın yüceliğini, merhametini ve adaletini daha iyi anlamamızı sağlar.</li><li>Müslümanlar, Allah'ı güzel isimleriyle anar ve O'na bu isimlerle dua ederler.</li></ul></ul>",
+    "title": "Esmayıhüsna'nın Anlamı ve Önemi",
+    "content": "<ul><ul><li>Esmayıhüsna, Yüce Allah'ı en iyi şekilde tanımamıza yardımcı olan güzel isimlerdir.</li><li>Arapçada 'en güzel isimler' anlamına gelir.</li><li>Kur'an-ı Kerim ve Hz. Muhammed'in hadisleri bu isimler hakkında güvenilir bilgiler sunar.</li><li>Esmayıhüsna'yı öğrenmek, Allah'ın yüceliğini, merhametini ve adaletini daha iyi anlamamızı sağlar.</li><li>Müslümanlar, Allah'ı güzel isimleriyle anar ve O'na bu isimlerle dua ederler.</li></ul></ul>",
     "type": "content"
   },
   {
@@ -119,7 +119,7 @@
   {
     "cards": [
       {
-        "term": "Esmâyıhüsnâ",
+        "term": "Esmayıhüsna",
         "definition": "Allah'ın Kur'an ve hadislerde geçen en güzel isimlerini ifade eden, O'nun sıfat ve özelliklerini anlatan isimlerdir."
       },
       {
@@ -265,7 +265,7 @@
     "isPublished": true,
     "conceptDefinitions": [
       {
-        "concept": "Esmâyıhüsnâ",
+        "concept": "Esmayıhüsna",
         "definition": "Allah'ın Kur'an ve hadislerde geçen en güzel isimlerini ifade eden, O'nun sıfat ve özelliklerini anlatan isimlerdir."
       },
       {
@@ -304,14 +304,14 @@
     "type": "notebookNote",
     "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
     "notes": [
-      "Allah'ın güzel isimlerine \"Esmâ-i Hüsnâ\" denir ve O'nun gücünü, mükemmelliğini anlatır.",
-      "Esmâ-i Hüsnâ'yı Kur'an-ı Kerim ve Hz. Muhammed'in (sav) hadislerinden öğreniriz.",
+      "Allah'ın güzel isimlerine \"Esmayıhüsna\" denir ve O'nun gücünü, mükemmelliğini anlatır.",
+      "Esmayıhüsna'yı Kur'an-ı Kerim ve Hz. Muhammed'in (sav) hadislerinden öğreniriz.",
       "Rahman, Allah'ın bu dünyada tüm varlıklara merhamet etmesi; Rahîm ise ahirette inananlara özel ikramda bulunmasıdır.",
       "Günlük hayatta kullandığımız \"Bismillâhirrahmânirrahîm\" ifadesi, Rahman ve Rahîm isimlerini barındırır.",
       "Âlim, Allah'ın gizli veya açık, geçmiş, şimdiki ve gelecek her şeyi sonsuz ilmiyle bilmesidir.",
       "Basîr, Allah'ın her şeyi görmesi; Semi ise her sesi işitmesidir. O'nun görmek ve duymak için organa ihtiyacı yoktur.",
       "Kadîr, Allah'ın her şeye sınırsız gücünün yetmesi ve istediği her şeyi kolayca yaratması demektir.",
-      "Esmâ-i Hüsnâ'yı öğrenmek, Allah'ı daha iyi anlamamızı ve O'na bu güzel isimleriyle dua etmemizi sağlar."
+      "Esmayıhüsna'yı öğrenmek, Allah'ı daha iyi anlamamızı ve O'na bu güzel isimleriyle dua etmemizi sağlar."
     ]
   },
   {
@@ -323,7 +323,7 @@
   {
     "isTrue": true,
     "title": "Doğru/Yanlış",
-    "statement": "Esmâ-i Hüsnâ, Allah'ın (c.c.) gücünü, mükemmelliğini ve benzersizliğini anlatan isimlerdir.",
+    "statement": "Esmayıhüsna, Allah'ın (c.c.) gücünü, mükemmelliğini ve benzersizliğini anlatan isimlerdir.",
     "type": "tf"
   },
   {
@@ -363,9 +363,9 @@
     "title": "Cümle Düzeltme"
   },
   {
-    "correctAnswer": "Esma-ül Hüsna",
+    "correctAnswer": "Esmayıhüsna",
     "options": [
-      "Esma-ül Hüsna",
+      "Esmayıhüsna",
       "Esmalar",
       "İsim-i Azam",
       "Hüsna-i Şerif"
@@ -413,11 +413,11 @@
   {
     "title": "Kontrol Sorusu",
     "question": "\"Allah, kendisinden başka ilah olmayandır. En güzel isimler O’na mahsustur.\" ayeti hangi konuya dikkat çekmektedir?",
-    "correctAnswer": "Esma-ül Hüsna'nın Allah'a ait olduğuna",
+    "correctAnswer": "Esmayıhüsna'nın Allah'a ait olduğuna",
     "options": [
       "Rahman isminin üstünlüğüne",
       "Allah'ın birliğine",
-      "Esma-ül Hüsna'nın Allah'a ait olduğuna",
+      "Esmayıhüsna'nın Allah'a ait olduğuna",
       "Besmele çekmenin önemine"
     ],
     "type": "mcq"
@@ -474,7 +474,7 @@
     "type": "mcq",
     "title": "Kontrol Sorusu",
     "correctAnswer": "Kur'an-ı Kerim ve Hz. Muhammed'in (sav) hadislerinden",
-    "question": "Esma-ül Hüsna hakkında güvenilir bilgilere nereden ulaşılır?",
+    "question": "Esmayıhüsna hakkında güvenilir bilgilere nereden ulaşılır?",
     "options": [
       "Eski medeniyetlerin yazıtlarından",
       "İncil'den ve Tevrat'tan",
