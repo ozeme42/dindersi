@@ -1,5 +1,12 @@
 [
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 4️⃣ Peygamberliğinden Önce Hz. Muhammed",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-dkab-unite-4.pdf",
+    "provider": "direct",
+    "isPublished": true
+  },
+  {
     "type": "topicOutline",
     "title": "4️⃣ Peygamberliğinden Önce Hz. Muhammed - Konu Başlıkları",
     "description": "Bu ünitede yer alan konuların bütüncül akışı:",

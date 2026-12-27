@@ -6,6 +6,13 @@
     "isPublished": false
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 2️⃣ Ramazan ve Oruç",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-dkab-unite-2.pdf",
+    "provider": "direct",
+    "isPublished": true
+  },
+  {
     "content": {
       "definition": "",
       "categories": [],

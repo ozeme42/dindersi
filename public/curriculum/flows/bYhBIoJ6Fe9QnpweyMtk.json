@@ -1,5 +1,12 @@
 [
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 5️⃣ Kültürümüzdeki Dinî Motifler",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-dkab-unite-5.pdf",
+    "provider": "direct",
+    "isPublished": true
+  },
+  {
     "type": "topicOutline",
     "title": "5️⃣ Kültürümüzdeki Dinî Motifler - Konu Başlıkları",
     "description": "Bu ünitede yer alan konuların bütüncül akışı:",

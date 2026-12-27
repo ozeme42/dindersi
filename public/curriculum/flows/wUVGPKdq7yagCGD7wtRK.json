@@ -13,6 +13,13 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 3️⃣ Ahlaki Davranışlar",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-dkab-unite-3.pdf",
+    "provider": "direct",
+    "isPublished": true
+  },
+  {
     "type": "topicOutline",
     "title": "3️⃣ Ahlaki Davranışlar - Konu Başlıkları",
     "description": "Bu ünitede yer alan konuların bütüncül akışı:",
