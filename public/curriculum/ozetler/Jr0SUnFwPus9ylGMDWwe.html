@@ -1,166 +1,398 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>7. Sınıf Peygamberimizin Hayatı - Hicret Yolculuğu</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- FontAwesome CDN -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        body { font-family: 'Outfit', sans-serif; }
-        .arabic-text { font-family: 'Amiri', serif; }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>5. Hicret Yolculuğu — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
 </head>
-<body class="bg-slate-50 text-slate-800 min-h-screen p-4 md:p-8">
-
-    <div class="max-w-6xl mx-auto space-y-8">
-
-        <!-- BAŞLIK KARTI -->
-        <header class="bg-gradient-to-r from-emerald-800 via-emerald-700 to-teal-800 text-white p-6 md:p-8 rounded-3xl shadow-xl flex flex-col md:flex-row justify-between items-center gap-6">
-            <div class="space-y-2 text-center md:text-left">
-                <span class="bg-emerald-600/60 text-emerald-100 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider border border-emerald-500/30">
-                    7. Sınıf • Peygamberimizin Hayatı • 1. Ünite
-                </span>
-                <h1 class="text-3xl md:text-4xl font-bold tracking-tight">1.5. Hicret Yolculuğu</h1>
-                <p class="text-emerald-100 text-sm md:text-base max-w-xl">
-                    Mekke'den Medine'ye uzanan kutlu yolculuk, fedakârlık ve kardeşliğin yeniden doğuşu.
-                </p>
-            </div>
-            <div class="bg-white/10 backdrop-blur-md p-4 rounded-2xl border border-white/20 text-center min-w-[140px]">
-                <span class="block text-3xl font-bold">622</span>
-                <span class="text-xs uppercase tracking-widest text-emerald-200">Hicri Milat</span>
-            </div>
-        </header>
-
-        <!-- KAVRAMLAR KARTI -->
-        <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div class="bg-white p-6 rounded-3xl shadow-md border border-slate-100 flex items-start gap-4 transition hover:shadow-lg">
-                <div class="bg-emerald-100 text-emerald-700 p-4 rounded-2xl text-xl">
-                    <i class="fa-solid fa-people-carry-box"></i>
-                </div>
-                <div>
-                    <span class="text-xs font-bold text-emerald-600 uppercase tracking-wider">Kritik Kavram</span>
-                    <h3 class="text-xl font-bold text-slate-900 mt-1">Muhacir</h3>
-                    <p class="text-slate-600 text-sm mt-2 leading-relaxed">
-                        Mekkeli müşriklerin baskılarına rağmen zor şartlar altında İslam'ı yaşayan ve Mekke'den Medine'ye göç eden Müslümanlara denir.
-                    </p>
-                </div>
-            </div>
-
-            <div class="bg-white p-6 rounded-3xl shadow-md border border-slate-100 flex items-start gap-4 transition hover:shadow-lg">
-                <div class="bg-amber-100 text-amber-700 p-4 rounded-2xl text-xl">
-                    <i class="fa-solid fa-hands-holding-child"></i>
-                </div>
-                <div>
-                    <span class="text-xs font-bold text-amber-600 uppercase tracking-wider">Kritik Kavram</span>
-                    <h3 class="text-xl font-bold text-slate-900 mt-1">Ensar</h3>
-                    <p class="text-slate-600 text-sm mt-2 leading-relaxed">
-                        Muhacirlere kucak açan, onlara her konuda destek olan, Medine'den önce bu yurda yerleşmiş ve gönülden inanmış Medineli Müslümanlara denir.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ANA KAZANIMLAR / HİCRETİN AŞAMALARI -->
-        <section class="bg-white p-6 md:p-8 rounded-3xl shadow-md border border-slate-100 space-y-6">
-            <h2 class="text-2xl font-bold text-slate-900 flex items-center gap-3">
-                <i class="fa-solid fa-route text-emerald-600"></i> Hicret Yolculuğunun Aşamaları ve Önemli Olaylar
-            </h2>
-            
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <!-- Adım 1 -->
-                <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200/60 space-y-3">
-                    <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-bold">1</div>
-                    <h4 class="font-bold text-slate-900 text-lg">Hazırlık ve Suikast Planı</h4>
-                    <p class="text-sm text-slate-600 leading-relaxed">
-                        İkinci Akabe Biati'nden sonra Müslümanlar gruplar hâlinde Medine'ye göç etti. Mekkeliler suikast planı yaptı. Hz. Muhammed (sav), Hz. Ali'yi yatağına yatırdı ve emanetleri sahiplerine vermesini istedi.
-                    </p>
-                </div>
-
-                <!-- Adım 2 -->
-                <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200/60 space-y-3">
-                    <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-bold">2</div>
-                    <h4 class="font-bold text-slate-900 text-lg">Sevr Mağarası</h4>
-                    <p class="text-sm text-slate-600 leading-relaxed">
-                        Hz. Muhammed (sav) ve Hz. Ebubekir, Medine'nin ters istikametine giderek Sevr Dağı'ndaki Sevr Mağarası'nda 3 gün kaldılar. Müşrikler mağaranın önüne kadar gelse de Allah'ın yardımıyla onları fark edemediler.
-                    </p>
-                </div>
-
-                <!-- Adım 3 -->
-                <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200/60 space-y-3">
-                    <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-bold">3</div>
-                    <h4 class="font-bold text-slate-900 text-lg">Kuba ve Medine'ye Varış</h4>
-                    <p class="text-sm text-slate-600 leading-relaxed">
-                        Medine yakınlarındaki Kuba köyünde ilk mescit (Kuba Mescidi) inşa edildi. Ranuna Vadisi'nde ilk cuma namazı kılındı. 12 Rebiyülevvel 622 Cuma günü Medine'ye ulaşıldı.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- AYET VE HADİS KUTULARI -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-            
-            <!-- Ayet Kutusu 1 -->
-            <div class="bg-emerald-900 text-white p-6 md:p-8 rounded-3xl shadow-xl flex flex-col justify-between space-y-6 relative overflow-hidden">
-                <div class="absolute right-[-20px] bottom-[-20px] text-white/5 text-9xl font-bold pointer-events-none">
-                    <i class="fa-solid fa-book-quran"></i>
-                </div>
-                <div class="space-y-4">
-                    <span class="bg-emerald-800 text-emerald-200 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider border border-emerald-700">
-                        İlahi Müjde (Tevbe Suresi / Benzeri Ayetler Bağlamı)
-                    </span>
-                    <p class="arabic-text text-2xl md:text-3xl text-emerald-100 text-right leading-loose">
-                        "...Tasalanma! Allah bizimle beraberdir..."
-                    </p>
-                    <p class="text-sm text-emerald-200 italic border-l-2 border-emerald-500 pl-4">
-                        Hz. Muhammed'in (sav) Sevr Mağarası'nda telaşlanan Hz. Ebubekir'e söylediği kutlu söz ve Kur'an'da övülen muhacirlerin durumu.
-                    </p>
-                </div>
-            </div>
-
-            <!-- Hadis Kutusu -->
-            <div class="bg-teal-900 text-white p-6 md:p-8 rounded-3xl shadow-xl flex flex-col justify-between space-y-6 relative overflow-hidden">
-                <div class="absolute right-[-20px] bottom-[-20px] text-white/5 text-9xl font-bold pointer-events-none">
-                    <i class="fa-solid fa-comment-dots"></i>
-                </div>
-                <div class="space-y-4">
-                    <span class="bg-teal-800 text-teal-200 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider border border-teal-700">
-                        Bir Hadis Öğreniyorum (Buhârî, "Temennî", 9)
-                    </span>
-                    <p class="text-base md:text-lg text-teal-100 leading-relaxed font-medium">
-                        "Eğer hicret olmasaydı ben mutlaka ensardan biri olurdum. Eğer insanlar bir dere ya da dağ yoluna girseler, ben ensarın gittiği dere veya dağ yoluna girerdim."
-                    </p>
-                    <p class="text-xs text-teal-300 uppercase tracking-widest font-semibold">
-                        Peygamber Efendimiz (sav)
-                    </p>
-                </div>
-            </div>
-
-        </div>
-
-        <!-- PÜF NOKTA VE SINIF İÇİ ETKİNLİK ÖZETİ -->
-        <section class="bg-amber-50 border border-amber-200/80 p-6 md:p-8 rounded-3xl shadow-sm flex flex-col md:flex-row items-center gap-6">
-            <div class="bg-amber-500 text-white p-4 rounded-2xl text-2xl shrink-0">
-                <i class="fa-solid fa-lightbulb"></i>
-            </div>
-            <div class="space-y-2">
-                <h3 class="text-lg font-bold text-amber-900">💡 Unutmayalım! / Sınav İpucu</h3>
-                <p class="text-amber-800 text-sm md:text-base leading-relaxed">
-                    Hicret; sadece bir yer değiştirme değil, İslam'ın yayılması, özgürlüğe kavuşulması ve Medine'de medeniyetin inşasıdır. Hz. Ali emanetleri teslim ederek sorumluluk ve görev bilincinin en güzel örneğini sergilemiştir. Ensar ve muhacir kardeşliği ise İslam toplumundaki yardımlaşma ve fedakârlığın zirvesidir.
-                </p>
-            </div>
-        </section>
-
-        <!-- FOOTER / BİLGİLENDİRME -->
-        <footer class="text-center text-slate-400 text-xs py-4">
-            MEB Din Kültürü ve Ahlak Bilgisi • 7. Sınıf Peygamberimizin Hayatı Ders Kitabı Kaynak Metnine Sadık Kalınarak Hazırlanmıştır.
-        </footer>
-
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
     </div>
-
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Peygamberimizin Hayatı</div>
+      <div class="title-area">
+        <div class="title-banner">5. Hicret Yolculuğu</div>
+        <div class="subtitle-banner">✨ Sevr Mağarası&#39;ndan Medine&#39;ye uzanan kutlu yolculuk, kardeşlik bilinci ve İslam tarihinin dönüm noktası.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 İlahi Müjde:</strong> “Tasalanma! Allah bizimle beraberdir.” <em>(Tevbe Suresi, 40. ayet)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">10 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Hicret</span>
+                <div>Hz. Muhammed&#39;in ve Müslümanların İslam&#39;ı yaşamak ve müşriklerin zulmünden kurtulmak amacıyla <mark>Mekke&#39;den Medine&#39;ye</mark> yaptıkları göçtür.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Muhacir</span>
+                <div>Mekkeli müşriklerin baskılarına dayanamayarak dinlerini korumak için <mark>Mekke&#39;den Medine&#39;ye göç</mark> eden Müslümanlara verilen isimdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Ensar</span>
+                <div>Medine&#39;ye hicret eden Müslüman kardeşlerine kucak açan, onlara her konuda maddi ve manevi destek olan <mark>Medineli Müslümanlar</mark>dır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Akabe Biati</span>
+                <div>Medineli Müslümanların Hz. Muhammed ile Akabe mevkiinde buluşarak ona <mark>bağlılık sözü</mark> verdikleri ve İslam&#39;ı koruyacaklarına yemin ettikleri anlaşmalardır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Kuba Mescidi</span>
+                <div>Hz. Muhammed&#39;in Medine yakınlarındaki Kuba köyünde konakladığı sırada inşa ettirdiği, İslam tarihinde inşa edilen <mark>ilk mescit</mark>tir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Ranuna Vadisi</span>
+                <div>Hz. Muhammed&#39;in Kuba&#39;dan Medine&#39;ye hareket ederken Cuma günü konaklayıp Müslümanlara İslam tarihindeki <mark>ilk Cuma namazını</mark> kıldırdığı yerdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Sevr Mağarası</span>
+                <div>Hz. Muhammed ve Hz. Ebubekir&#39;in hicret yolculuğu sırasında müşriklerden saklanmak amacıyla <mark>üç gün boyunca</mark> gizlendikleri mağaradır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Emanet</span>
+                <div>Peygamberimizin Mekke&#39;de bırakmak zorunda kaldığı ve sahiplerine verilmek üzere <mark>Hz. Ali&#39;ye teslim</mark> ettiği değerli eşyalardır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Suikast</span>
+                <div>Mekkeli müşriklerin İslam&#39;ın yayılmasını durdurmak amacıyla her kabileden bir kişinin katılımıyla Hz. Muhammed&#39;e düzenlemeyi planladıkları <mark>gizli saldırıdır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">İz Sürücü</span>
+                <div>Müşriklerin Hz. Muhammed ve Hz. Ebubekir&#39;i bulabilmek için tuttukları ve ayak izlerini takip ederek <mark>Sevr Mağarası&#39;nın önüne</mark> kadar gelen kişilerdir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Hicret&#39;in Sebepleri ve Hazırlık Süreci</div>
+        <p class="sec-sub">Hicret kararının alınması, müşriklerin suikast planı ve alınan tedbirler.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Hicretin Anlamı:</strong> Hicret terim olarak <mark>terk etmek</mark> ve ayrılmak anlamına gelir. Müslümanlar İslam&#39;ı özgürce yaşamak ve müşriklerin baskılarından kurtulmak için <mark>Medine&#39;ye göç</mark> etmişlerdir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Müşriklerin Endişesi:</strong> Mekkeli müşrikler İslamiyet&#39;in Medine&#39;de yayılmasından ve <mark>Şam ticaret yolu</mark> üzerinde <mark>tehlike oluşturmasından</mark> korkuyorlardı. Bu durum onların Müslümanlara karşı daha sert tedbirler almasına neden oldu.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Suikast Kararı:</strong> Müşriklerin ileri gelenleri toplanarak İslam&#39;ın yayılmasını önlemek için Hz. Muhammed&#39;e <mark>suikast düzenlemeye</mark> karar verdiler. Her kabileden bir kişinin katıldığı bu planla <mark>kan davası</mark> gütmemeyi amaçladılar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>İlahi Haber ve Tedbir:</strong> <mark>Cebrail aleyhisselam</mark> vasıtasıyla müşriklerin planı Peygamberimize bildirildi. Hz. Muhammed gecenin karanlığında yola çıkmadan önce <mark>Hz. Ali&#39;yi kendi yatağına</mark> yatırarak emanetleri sahiplerine vermesini istedi.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">5</div>
+                <div class="list-content"><strong>Mucizevi Ayrılış:</strong> Peygamber Efendimiz evinin etrafında bekleyen müşriklerin üzerine <mark>Yasin suresinden ayetler</mark> okuyarak <mark>toprak savurdu</mark>. Allah&#39;ın yardımıyla müşriklere hiç görünmeden oradan ayrılarak Hz. Ebubekir ile buluştu.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Sevr Mağarası ve Yolculuk Detayları</div>
+        <p class="sec-sub">Sevr Mağarası&#39;ndaki üç günlük saklanma süreci ve ilahi koruma.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Ters İstikamet Stratejisi:</strong> Hz. Muhammed ve Hz. Ebubekir müşriklerin kendilerini takip edeceğini bildiklerinden Medine&#39;nin <mark>ters istikametine</mark> doğru yol aldılar. Bu <mark>stratejik hamle</mark> müşriklerin takip mekanizmasını bir süre yanıltmayı başardı.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Sevr Mağarası&#39;nda Gizleniş:</strong> İki yoldaş Sevr Dağı&#39;nda bulunan <mark>Sevr Mağarası&#39;nda</mark> <mark>üç gün</mark> boyunca gizlendiler. Bu süreçte Mekkeliler her yerde onları arıyor ve bulana büyük ödüller vaat ediyorlardı.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Mağaranın Önündeki Tehlike:</strong> İz sürücüler Sevr Mağarası&#39;nın önüne kadar geldiler ve içeriden <mark>ayak sesleri</mark> duyuluyordu. Bu durum karşısında Hz. Ebubekir endişelendi ve telaşlandı.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Tasalanma Vurgusu:</strong> Peygamber Efendimiz telaşlanan Hz. Ebubekir&#39;e tasalanmamasını ve Allah&#39;ın bizimle beraber olduğunu söyledi. İlahi koruma sayesinde müşrikler <mark>mağaranın içine</mark> bakmadan geri döndüler.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Medine&#39;ye Varış ve İlk Eserler</div>
+        <p class="sec-sub">Kuba köyü, Kuba Mescidi&#39;nin inşası ve Ranuna Vadisi&#39;ndeki ilk Cuma namazı.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Kuba Mescidi&#39;nin İnşası:</strong> Sevr Mağarası&#39;ndan ayrılan Hz. Muhammed ve Hz. Ebubekir Medine yakınlarındaki <mark>Kuba köyünde</mark> konakladılar. Hz. Ali de burada onlara yetişti ve Kuba&#39;da İslam tarihinin <mark>ilk mescidi</mark> inşa edildi.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>İlk Cuma Namazı:</strong> Hz. Muhammed bir cuma günü Kuba&#39;dan Medine&#39;ye doğru hareket etti. Ranuna Vadisi&#39;ne ulaşıldığında İslam tarihindeki <mark>ilk Cuma namazını</mark> kıldırdı ve ardından Medine&#39;ye doğru yolculuğunu sürdürdü.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Medine&#39;ye Coşkulu Karşılama:</strong> Medineli Müslümanlar günlerdir yolları gözledikleri Peygamber Efendimiz&#39;i <mark>büyük bir coşku</mark> ve sevgiyle karşıladılar. Hicret 622 yılının <mark>12 Rebiyülevvel</mark> ayında büyük bir başarıyla tamamlandı.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Kardeşliğin Başlangıcı:</strong> Medine&#39;ye varışla birlikte Mekkeli ve Medineli Müslümanlar arasında köklü bir <mark>kardeşlik bağı</mark> kuruldu. Bu bağ, İslam toplumunun <mark>birlik ve beraberliğini</mark> pekiştiren en önemli adım oldu.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Muhacir ve Ensar Kardeşliği</div>
+        <p class="sec-sub">Mekke&#39;den göç edenler ile Medineli Müslümanlar arasındaki eşsiz dayanışma.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Muhacirlerin Fedakarlığı:</strong> Mekke&#39;de servetlerini ve evlerini bırakarak Medine&#39;ye göç eden Müslümanlara <mark>muhacir denildi</mark>. Bu süreçte Ebu Seleme ve hanımı Ümmü Seleme gibi pek çok aile <mark>büyük zorluklar</mark> ve ayrılıklar yaşadı.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Ensarın Kucak Açışı:</strong> Muhacirlere her konuda maddi ve manevi destek olan Medineli Müslümanlara <mark>ensar adı verildi</mark>. Ensar, varlıklarını kardeşleriyle paylaşarak eşsiz bir <mark>misafirperverlik</mark> örneği sergiledi.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>İlahi Övgü ve Kardeşlik:</strong> <mark>Kur&#39;an-ı Kerim&#39;de</mark> ensar ve muhacir kardeşliği övülmüş, birbirlerini kendi nefislerine tercih edenlerin <mark>kurtuluşa ereceği</mark> bildirilmiştir. Bu kardeşlik İslam toplumundaki dayanışmanın temel taşı olmuştur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Toplumsal Dayanışma Ruhu:</strong> Kurulan bu <mark>kardeşlik köprüsü</mark> sayesinde Mekke&#39;den gelen kimsesiz ve yardıma muhtaç Müslümanlar kısa sürede sosyal hayata adapte oldular. Medine toplumu örnek bir <mark>yardımlaşma merkezi</mark> haline geldi.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Muhacir ve Ensar Karşılaştırması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Özellik</th><th>Muhacir</th><th>Ensar</th></tr></thead>
+              <tbody><tr><td>Tanımı</td><td>Mekke&#39;den Medine&#39;ye göç eden Müslümanlardır.</td><td>Medineli olup muhacirlere yardım eden Müslümanlardır.</td></tr><tr><td>Durumu</td><td>Tüm mal varlıklarını ve evlerini Mekke&#39;de bırakmışlardır.</td><td>Medine&#39;deki imkanlarını Mekkeli kardeşleriyle paylaşmışlardır.</td></tr><tr><td>Toplumsal Rolü</td><td>İslam&#39;ı yaşamak için büyük fedakarlıklar yapmışlardır.</td><td>Misafirperverlik ve yardımlaşmada en güzel örneği sergilemişlerdir.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Hicret Yılı ve Tarihi:</strong> Hicret olayı miladi 622 yılında gerçekleşmiş olup İslam takviminin (Hicri Takvim) başlangıcı kabul edilmiştir.</div><div class="trap-card"><strong>İlk Mescit Ayrımı:</strong> İslam tarihinde inşa edilen ilk mescit Medine girişindeki Kuba Mescidi&#39;dir, Medine içindeki Mescid-i Nebevi daha sonra inşa edilmiştir.</div><div class="trap-card"><strong>Hz. Ali&#39;nin Rolü:</strong> Hz. Ali hicret gecesi Peygamberimizin yatağında yatmış ve emanetleri sahiplerine teslim ettikten sonra Medine&#39;ye hareket etmiştir.</div><div class="trap-card"><strong>Kardeşliğin Boyutu:</strong> Ensar ve muhacir kardeşliği sadece maddi paylaşım değil, kalbi bir bağ ve toplumsal dayanışmanın en üstün göstergesidir.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Hicret; iman uğruna her şeyi geride bırakabilmenin, fedakârlığın ve kardeşliğin asr-ı saadetteki en parlak nişanesidir.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"7. Sınıf","courseTitle":"Peygamberimizin Hayatı","unitTitle":"1.ÜNİTE – Hicret'ten Önce Peygamberimiz","title":"5. Hicret Yolculuğu","subtitle":"Sevr Mağarası'ndan Medine'ye uzanan kutlu yolculuk, kardeşlik bilinci ve İslam tarihinin dönüm noktası.","mottoOrQuote":{"label":"İlahi Müjde","text":"Tasalanma! Allah bizimle beraberdir.","source":"Tevbe Suresi, 40. ayet"}},"concepts":[{"term":"Hicret","definition":"Hz. Muhammed'in ve Müslümanların İslam'ı yaşamak ve müşriklerin zulmünden kurtulmak amacıyla Mekke'den Medine'ye yaptıkları göçtür.","highlightKeyword":"Mekke'den Medine'ye","color":"amber"},{"term":"Muhacir","definition":"Mekkeli müşriklerin baskılarına dayanamayarak dinlerini korumak için Mekke'den Medine'ye göç eden Müslümanlara verilen isimdir.","highlightKeyword":"Mekke'den Medine'ye göç","color":"emerald"},{"term":"Ensar","definition":"Medine'ye hicret eden Müslüman kardeşlerine kucak açan, onlara her konuda maddi ve manevi destek olan Medineli Müslümanlardır.","highlightKeyword":"Medineli Müslümanlar","color":"sky"},{"term":"Akabe Biati","definition":"Medineli Müslümanların Hz. Muhammed ile Akabe mevkiinde buluşarak ona bağlılık sözü verdikleri ve İslam'ı koruyacaklarına yemin ettikleri anlaşmalardır.","highlightKeyword":"bağlılık sözü","color":"rose"},{"term":"Kuba Mescidi","definition":"Hz. Muhammed'in Medine yakınlarındaki Kuba köyünde konakladığı sırada inşa ettirdiği, İslam tarihinde inşa edilen ilk mescittir.","highlightKeyword":"ilk mescit","color":"violet"},{"term":"Ranuna Vadisi","definition":"Hz. Muhammed'in Kuba'dan Medine'ye hareket ederken Cuma günü konaklayıp Müslümanlara İslam tarihindeki ilk Cuma namazını kıldırdığı yerdir.","highlightKeyword":"ilk Cuma namazını","color":"orange"},{"term":"Sevr Mağarası","definition":"Hz. Muhammed ve Hz. Ebubekir'in hicret yolculuğu sırasında müşriklerden saklanmak amacıyla üç gün boyunca gizlendikleri mağaradır.","highlightKeyword":"üç gün boyunca","color":"amber"},{"term":"Emanet","definition":"Peygamberimizin Mekke'de bırakmak zorunda kaldığı ve sahiplerine verilmek üzere Hz. Ali'ye teslim ettiği değerli eşyalardır.","highlightKeyword":"Hz. Ali'ye teslim","color":"emerald"},{"term":"Suikast","definition":"Mekkeli müşriklerin İslam'ın yayılmasını durdurmak amacıyla her kabileden bir kişinin katılımıyla Hz. Muhammed'e düzenlemeyi planladıkları gizli saldırıdır.","highlightKeyword":"gizli saldırıdır","color":"sky"},{"term":"İz Sürücü","definition":"Müşriklerin Hz. Muhammed ve Hz. Ebubekir'i bulabilmek için tuttukları ve ayak izlerini takip ederek Sevr Mağarası'nın önüne kadar gelen kişilerdir.","highlightKeyword":"Sevr Mağarası'nın önüne","color":"rose"}],"sections":[{"title":"1. Hicret'in Sebepleri ve Hazırlık Süreci","subtitle":"Hicret kararının alınması, müşriklerin suikast planı ve alınan tedbirler.","themeColor":"sky","items":[{"label":"Hicretin Anlamı","text":"Hicret terim olarak terk etmek ve ayrılmak anlamına gelir. Müslümanlar İslam'ı özgürce yaşamak ve müşriklerin baskılarından kurtulmak için Medine'ye göç etmişlerdir.","highlightWords":["terk etmek","Medine'ye göç"]},{"label":"Müşriklerin Endişesi","text":"Mekkeli müşrikler İslamiyet'in Medine'de yayılmasından ve Şam ticaret yolu üzerinde tehlike oluşturmasından korkuyorlardı. Bu durum onların Müslümanlara karşı daha sert tedbirler almasına neden oldu.","highlightWords":["Şam ticaret yolu","tehlike oluşturmasından"]},{"label":"Suikast Kararı","text":"Müşriklerin ileri gelenleri toplanarak İslam'ın yayılmasını önlemek için Hz. Muhammed'e suikast düzenlemeye karar verdiler. Her kabileden bir kişinin katıldığı bu planla kan davası gütmemeyi amaçladılar.","highlightWords":["suikast düzenlemeye","kan davası"]},{"label":"İlahi Haber ve Tedbir","text":"Cebrail aleyhisselam vasıtasıyla müşriklerin planı Peygamberimize bildirildi. Hz. Muhammed gecenin karanlığında yola çıkmadan önce Hz. Ali'yi kendi yatağına yatırarak emanetleri sahiplerine vermesini istedi.","highlightWords":["Cebrail aleyhisselam","Hz. Ali'yi kendi yatağına"]},{"label":"Mucizevi Ayrılış","text":"Peygamber Efendimiz evinin etrafında bekleyen müşriklerin üzerine Yasin suresinden ayetler okuyarak toprak savurdu. Allah'ın yardımıyla müşriklere hiç görünmeden oradan ayrılarak Hz. Ebubekir ile buluştu.","highlightWords":["Yasin suresinden ayetler","toprak savurdu"]}]},{"title":"2. Sevr Mağarası ve Yolculuk Detayları","subtitle":"Sevr Mağarası'ndaki üç günlük saklanma süreci ve ilahi koruma.","themeColor":"rose","items":[{"label":"Ters İstikamet Stratejisi","text":"Hz. Muhammed ve Hz. Ebubekir müşriklerin kendilerini takip edeceğini bildiklerinden Medine'nin ters istikametine doğru yol aldılar. Bu stratejik hamle müşriklerin takip mekanizmasını bir süre yanıltmayı başardı.","highlightWords":["ters istikametine","stratejik hamle"]},{"label":"Sevr Mağarası'nda Gizleniş","text":"İki yoldaş Sevr Dağı'nda bulunan Sevr Mağarası'nda üç gün boyunca gizlendiler. Bu süreçte Mekkeliler her yerde onları arıyor ve bulana büyük ödüller vaat ediyorlardı.","highlightWords":["Sevr Mağarası'nda","üç gün"]},{"label":"Mağaranın Önündeki Tehlike","text":"İz sürücüler Sevr Mağarası'nın önüne kadar geldiler ve içeriden ayak sesleri duyuluyordu. Bu durum karşısında Hz. Ebubekir endişelendi ve telaşlandı.","highlightWords":["iz sürücüler","ayak sesleri"]},{"label":"Tasalanma Vurgusu","text":"Peygamber Efendimiz telaşlanan Hz. Ebubekir'e tasalanmamasını ve Allah'ın bizimle beraber olduğunu söyledi. İlahi koruma sayesinde müşrikler mağaranın içine bakmadan geri döndüler.","highlightWords":["mağaranın içine"]}]},{"title":"3. Medine'ye Varış ve İlk Eserler","subtitle":"Kuba köyü, Kuba Mescidi'nin inşası ve Ranuna Vadisi'ndeki ilk Cuma namazı.","themeColor":"violet","items":[{"label":"Kuba Mescidi'nin İnşası","text":"Sevr Mağarası'ndan ayrılan Hz. Muhammed ve Hz. Ebubekir Medine yakınlarındaki Kuba köyünde konakladılar. Hz. Ali de burada onlara yetişti ve Kuba'da İslam tarihinin ilk mescidi inşa edildi.","highlightWords":["Kuba köyünde","ilk mescidi"]},{"label":"İlk Cuma Namazı","text":"Hz. Muhammed bir cuma günü Kuba'dan Medine'ye doğru hareket etti. Ranuna Vadisi'ne ulaşıldığında İslam tarihindeki ilk Cuma namazını kıldırdı ve ardından Medine'ye doğru yolculuğunu sürdürdü.","highlightWords":["ilk Cuma namazını"]},{"label":"Medine'ye Coşkulu Karşılama","text":"Medineli Müslümanlar günlerdir yolları gözledikleri Peygamber Efendimiz'i büyük bir coşku ve sevgiyle karşıladılar. Hicret 622 yılının 12 Rebiyülevvel ayında büyük bir başarıyla tamamlandı.","highlightWords":["büyük bir coşku","12 Rebiyülevvel"]},{"label":"Kardeşliğin Başlangıcı","text":"Medine'ye varışla birlikte Mekkeli ve Medineli Müslümanlar arasında köklü bir kardeşlik bağı kuruldu. Bu bağ, İslam toplumunun birlik ve beraberliğini pekiştiren en önemli adım oldu.","highlightWords":["kardeşlik bağı","birlik ve beraberliğini"]}]},{"title":"4. Muhacir ve Ensar Kardeşliği","subtitle":"Mekke'den göç edenler ile Medineli Müslümanlar arasındaki eşsiz dayanışma.","themeColor":"amber","items":[{"label":"Muhacirlerin Fedakarlığı","text":"Mekke'de servetlerini ve evlerini bırakarak Medine'ye göç eden Müslümanlara muhacir denildi. Bu süreçte Ebu Seleme ve hanımı Ümmü Seleme gibi pek çok aile büyük zorluklar ve ayrılıklar yaşadı.","highlightWords":["muhacir denildi","büyük zorluklar"]},{"label":"Ensarın Kucak Açışı","text":"Muhacirlere her konuda maddi ve manevi destek olan Medineli Müslümanlara ensar adı verildi. Ensar, varlıklarını kardeşleriyle paylaşarak eşsiz bir misafirperverlik örneği sergiledi.","highlightWords":["ensar adı verildi","misafirperverlik"]},{"label":"İlahi Övgü ve Kardeşlik","text":"Kur'an-ı Kerim'de ensar ve muhacir kardeşliği övülmüş, birbirlerini kendi nefislerine tercih edenlerin kurtuluşa ereceği bildirilmiştir. Bu kardeşlik İslam toplumundaki dayanışmanın temel taşı olmuştur.","highlightWords":["Kur'an-ı Kerim'de","kurtuluşa ereceği"]},{"label":"Toplumsal Dayanışma Ruhu","text":"Kurulan bu kardeşlik köprüsü sayesinde Mekke'den gelen kimsesiz ve yardıma muhtaç Müslümanlar kısa sürede sosyal hayata adapte oldular. Medine toplumu örnek bir yardımlaşma merkezi haline geldi.","highlightWords":["kardeşlik köprüsü","yardımlaşma merkezi"]}]}],"comparisonTable":{"title":"Muhacir ve Ensar Karşılaştırması","headers":["Özellik","Muhacir","Ensar"],"rows":[["Tanımı","Mekke'den Medine'ye göç eden Müslümanlardır.","Medineli olup muhacirlere yardım eden Müslümanlardır."],["Durumu","Tüm mal varlıklarını ve evlerini Mekke'de bırakmışlardır.","Medine'deki imkanlarını Mekkeli kardeşleriyle paylaşmışlardır."],["Toplumsal Rolü","İslam'ı yaşamak için büyük fedakarlıklar yapmışlardır.","Misafirperverlik ve yardımlaşmada en güzel örneği sergilemişlerdir."]]},"criticalPoints":[{"title":"Hicret Yılı ve Tarihi","description":"Hicret olayı miladi 622 yılında gerçekleşmiş olup İslam takviminin (Hicri Takvim) başlangıcı kabul edilmiştir."},{"title":"İlk Mescit Ayrımı","description":"İslam tarihinde inşa edilen ilk mescit Medine girişindeki Kuba Mescidi'dir, Medine içindeki Mescid-i Nebevi daha sonra inşa edilmiştir."},{"title":"Hz. Ali'nin Rolü","description":"Hz. Ali hicret gecesi Peygamberimizin yatağında yatmış ve emanetleri sahiplerine teslim ettikten sonra Medine'ye hareket etmiştir."},{"title":"Kardeşliğin Boyutu","description":"Ensar ve muhacir kardeşliği sadece maddi paylaşım değil, kalbi bir bağ ve toplumsal dayanışmanın en üstün göstergesidir."}],"notebookNotes":[{"groupTitle":"Hicret Yolculuğu Temel Notları","points":["Hicret, 622 yılında Müslümanların Mekke'den Medine'ye gerçekleştirdiği kutsal göçtür.","Müşriklerin suikast planı Cebrail aleyhisselam vasıtasıyla Peygamberimize bildirilmiştir.","Hz. Ali, Hz. Muhammed'in yatağına yatarak emanetleri sahiplerine eksiksiz teslim etmiştir."]},{"groupTitle":"Sevr Mağarası ve Medine'ye Varış","points":["Hz. Muhammed ve Hz. Ebubekir Sevr Mağarası'nda üç gün boyunca gizlenmişlerdir.","Kuba köyünde inşa edilen Kuba Mescidi İslam tarihindeki ilk mescit olma özelliğini taşır.","Ranuna Vadisi'nde İslam tarihindeki ilk Cuma namazı kılınmıştır."]},{"groupTitle":"Toplumsal Bütünleşme","points":["Mekke'den göç eden Müslümanlara muhacir, onlara kucak açan Medineli Müslümanlara ensar denir.","Ensar ve muhacir kardeşliği Kur'an-ı Kerim'de övülmüş ve yardımlaşmanın zirvesi olmuştur."]}],"footerQuote":"Hicret; iman uğruna her şeyi geride bırakabilmenin, fedakârlığın ve kardeşliğin asr-ı saadetteki en parlak nişanesidir."}</script>
 </body>
 </html>

@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2. Peygamberimizin Hayatında Oruç — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Peygamberimizin Hayatı</div>
+      <div class="title-area">
+        <div class="title-banner">2. Peygamberimizin Hayatında Oruç</div>
+        <div class="subtitle-banner">✨ Peygamberimizin oruç ibadetine bakışı, nafile oruç uygulamaları ve ahlaki boyutu.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Hadis-i Şerif:</strong> “Kim inanarak ve karşılığını Allah’tan bekleyerek ramazan orucunu tutarsa geçmiş günahları bağışlanır.” <em>(Buhari, Îmân, 28)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">10 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Oruç</span>
+                <div>Tan yerinin ağarmasından güneşin batmasına kadar <mark>ibadet niyetiyle</mark> yeme, içme ve bazı bedensel istekleri terk etmektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Nafile Oruç</span>
+                <div>Farz ve vacip dışında <mark>sevap kazanmak</mark> amacıyla yapılan ve Hz. Peygamber’in de yapmış olduğu ibadetler ve davranışlardır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Sahur</span>
+                <div>Oruç tutacak kimselerin imsak vaktinden önce gece yedikleri yemeğe denir ve <mark>bereket</mark>li bir uygulama olarak kabul edilir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">İftar</span>
+                <div>Oruçlu kimsenin güneşin batmasıyla birlikte yeme ve içmeye başlamasıdır ve Peygamberimiz tarafından <mark>sade</mark> bir şekilde yapılmıştır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">İhlas</span>
+                <div>İbadetleri sadece <mark>Allah rızası</mark> için yapma ve yapılan işlerde samimi olma durumudur.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Aşure Günü</span>
+                <div>Muharrem ayının onuncu günü olup Peygamberimizin oruç tuttuğu ve öncesi veya sonrası ile birlikte tutulmasını <mark>tavsiye ettiği</mark> gündür.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">İrade</span>
+                <div>İnsanın kendi davranışlarını <mark>kontrol edebilme</mark>, kötü söz ve davranışlardan uzak durabilme yeteneğidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Sabır</span>
+                <div>Zorluklar karşısında direnç gösterme, <mark>öfkeyi kontrol etme</mark> ve Allah&#39;ın emrine uygun davranma erdemidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Hidayet</span>
+                <div>İnsanların <mark>doğru yolu</mark> bulması ve hak ile batılı birbirinden ayırması için gönderilen rehberliktir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Farz</span>
+                <div>Allah&#39;ın Müslümanlara <mark>kesin olarak emrettiği</mark>, yerine getirilmesi zorunlu olan ibadetlerdir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Orucun Mahiyeti ve Tarihsel Temeli</div>
+        <p class="sec-sub">Oruç ibadetinin sözlük ve terim anlamı ile geçmiş ümmetlerdeki yeri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Orucun Anlamı:</strong> Sözlükte bir şeyden <mark>uzak durmak</mark> ve kendini tutmak anlamına gelir. Terim olarak ise tan yerinin ağarmasından güneşin batmasına kadar yeme, içme ve bedensel istekleri <mark>terk etmektir</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Farz Kılınması:</strong> Kur&#39;an-ı Kerim&#39;de orucun Allah&#39;a karşı gelmekten sakınmak amacıyla <mark>farz kılındığı</mark> bildirilir. Bu ibadetin geçmiş ümmetlere de emredilmiş olması onun ne kadar <mark>önemli</mark> olduğunu ortaya koymaktadır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Ayetlerin Mesajı:</strong> Bakara suresi 183-185. ayetlerde orucun sayılı günlerde olduğu ve <mark>Ramazan ayı</mark>nda tutulması gerektiği vurgulanır. <mark>Ramazan ayı</mark>, Kur&#39;an&#39;ın indirildiği ve <mark>hidayet rehberi</mark> olan mübarek bir aydır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Tarihsel Süreklilik:</strong> Oruç ibadeti sadece İslam ümmetine değil önceki ilahi dinlere mensup topluluklara da farz kılınmıştır. Bu durum ibadetin <mark>insanlık tarihi</mark> boyunca ahlaki gelişimdeki merkezi rolünü gösterir.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Peygamberimizin Oruç Uygulamaları</div>
+        <p class="sec-sub">Hz. Muhammed&#39;in nafile oruç tutma biçimleri ve tavsiyeleri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Nafile Oruçlar:</strong> Peygamber Efendimiz farz olan ramazan orucu haricinde hassasiyet göstermiştir. <mark>Pazartesi ve perşembe</mark> günlerinde amellerin Allah&#39;a arz olunduğunu belirterek bu günlerde <mark>nafile oruç</mark> tutmuştur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Şaban Ayı Orucu:</strong> Ramazan ayından sonra en fazla <mark>şaban ayında</mark> oruç tuttuğu bilinmektedir. Ayrıca hicri ayların <mark>on üç, on dört</mark> ve on beşinci günlerini de oruçlu geçirmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Aşure Günü Orucu:</strong> Peygamberimiz <mark>Aşure Günü</mark>&#39;yle beraber bir gün öncesi veya bir gün sonrasında da oruç tutmuştur. Bu uygulamayı ümmetine de tavsiye ederek sünnet hâline getirmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Amellerin Arzı:</strong> Hz. Peygamber, <mark>amellerin</mark> pazartesi ve perşembe günleri Allah&#39;a sunulduğunu ifade etmiştir. Bu arz sırasında kendisinin de <mark>oruçlu olmayı</mark> arzuladığını dile getirmiştir.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Oruç ve Ahlaki Güzellikler</div>
+        <p class="sec-sub">Orucun insana kazandırdığı sabır, irade ve ahlaki erdemler.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Manevi Kalkan:</strong> Oruç insan davranışlarını düzenleyen ve doğruya yönlendiren bir ibadettir. Peygamberimiz orucun bir <mark>kalkan</mark> olduğunu belirterek <mark>kötü sözlerden</mark> ve kavgalardan uzak durulmasını istemiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>İrade Hâkimiyeti:</strong> Oruçlu insan, kendisine yapılan kötü davranışlar karşısında <mark>iradesine hâkim</mark> olmalıdır. Birisi kendisine sövdüğünde veya kavga etmek istediğinde ben oruçluyum diyerek <mark>sabırlı</mark> davranmalıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Yalanı Terk Etmek:</strong> Hz. Muhammed oruç tutmanın kişinin <mark>ahlakını güzelleştirmesi</mark> gerektiğini belirtmiştir. <mark>Yalanı</mark> ve yalana göre hareket etmeyi terk etmeyenin orucuna Allah&#39;ın ihtiyacı olmadığını vurgulamıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Manevi Değer:</strong> Oruçlu kimse yalan, <mark>dedikodu</mark> ve iftira gibi kötü sözlerden uzak durmalıdır. Bu sayede ibadetin <mark>manevi değeri</mark> korunmuş olur ve ahlaki olgunluk elde edilir.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Sahur, İftar ve Örnek Yaşam</div>
+        <p class="sec-sub">Peygamberimizin sahur, iftar sünnetleri ve ibadet hayatı.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Sahurun Önemi:</strong> Sevgili Peygamberimiz sahura kalkılmasını öğütlemiş ve <mark>sahurda bereket</mark> olduğunu belirtmiştir. Az bir şeyle de olsa sahur yapılmasının önemine dikkat çekmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Sade İftar Sofrası:</strong> Peygamberimiz iftar edeceği zaman yemek ayrımı yapmamış ve özel yiyecekler aramamıştır. Onun iftar sofrası <mark>israftan uzak</mark> ve son derece <mark>sade</mark> olmuştur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>İftar Duaları:</strong> Hz. Peygamber bazen birkaç taze hurma bazen kuru <mark>hurma veya su</mark> ile orucunu açmıştır. Orucunu açarken Allah&#39;ın rızası için oruç tuttuğunu belirten dualar etmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Kur&#39;an Tilaveti:</strong> Ramazan ayında ibadetlerini daha da artıran Peygamberimiz gündüz ve geceleri çokça <mark>Kur&#39;an-ı Kerim</mark> okumuştur. Bu uygulamalar müminler için en güzel <mark>rehber</mark> niteliğindedir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Oruç İbadetinde Ölçü ve Uygulama</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Ölçüt</th><th>Peygamberimizin Tavsiyesi</th><th>İdeal Mümin Davranışı</th></tr></thead>
+              <tbody><tr><td>İftar Sofrası</td><td>Sade ve israftan uzak.</td><td>Yoksulları davet ederek paylaşmak.</td></tr><tr><td>İbadet Süresi</td><td>Ölçülü ve dengeli tutmak.</td><td>İhlasla ve devamlılık göstererek tutmak.</td></tr><tr><td>Söz ve Davranış</td><td>Kötü sözden uzak durmak.</td><td>Yalan ve dedikodudan kaçınmak.</td></tr><tr><td>Sahur Vakti</td><td>Bereket için kalkmak.</td><td>Az bir şeyle de olsa yapmak.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Farz ve Nafile Ayrımı:</strong> Ramazan orucu Allah&#39;ın farz kıldığı bir ibadet iken, pazartesi ve perşembe günleri tutulan oruçlar nafile ibadetlerdir.</div><div class="trap-card"><strong>Orucun Gerçek Anlamı:</strong> Oruç sadece aç kalmak değil, aynı zamanda kötü söz ve davranışlardan uzak durarak ahlakı güzelleştirmektir.</div><div class="trap-card"><strong>İbadette Ölçü:</strong> Peygamberimiz sürekli oruç tutmak yerine, nafile oruçları belirli günlerde tutmayı ve dengeli olmayı tavsiye etmiştir.</div><div class="trap-card"><strong>İftarın Sadelik İlkesi:</strong> Peygamberimiz iftar sofrasında özel yiyecekler aramamış, hurma veya su gibi basit gıdalarla orucunu açmıştır.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Oruç, sadece bedeni değil, ruhu da kötülüklerden arındıran bir sabır ve şükür ibadetidir.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"7. Sınıf","courseTitle":"Peygamberimizin Hayatı","unitTitle":"3. ÜNİTE – Rehberim Peygamberim","title":"2. Peygamberimizin Hayatında Oruç","subtitle":"Peygamberimizin oruç ibadetine bakışı, nafile oruç uygulamaları ve ahlaki boyutu.","mottoOrQuote":{"label":"Hadis-i Şerif","text":"Kim inanarak ve karşılığını Allah’tan bekleyerek ramazan orucunu tutarsa geçmiş günahları bağışlanır.","source":"Buhari, Îmân, 28"}},"concepts":[{"term":"Oruç","definition":"Tan yerinin ağarmasından güneşin batmasına kadar ibadet niyetiyle yeme, içme ve bazı bedensel istekleri terk etmektir.","highlightKeyword":"ibadet niyetiyle","color":"amber"},{"term":"Nafile Oruç","definition":"Farz ve vacip dışında sevap kazanmak amacıyla yapılan ve Hz. Peygamber’in de yapmış olduğu ibadetler ve davranışlardır.","highlightKeyword":"sevap kazanmak","color":"emerald"},{"term":"Sahur","definition":"Oruç tutacak kimselerin imsak vaktinden önce gece yedikleri yemeğe denir ve bereketli bir uygulama olarak kabul edilir.","highlightKeyword":"bereket","color":"sky"},{"term":"İftar","definition":"Oruçlu kimsenin güneşin batmasıyla birlikte yeme ve içmeye başlamasıdır ve Peygamberimiz tarafından sade bir şekilde yapılmıştır.","highlightKeyword":"sade","color":"rose"},{"term":"İhlas","definition":"İbadetleri sadece Allah rızası için yapma ve yapılan işlerde samimi olma durumudur.","highlightKeyword":"Allah rızası","color":"violet"},{"term":"Aşure Günü","definition":"Muharrem ayının onuncu günü olup Peygamberimizin oruç tuttuğu ve öncesi veya sonrası ile birlikte tutulmasını tavsiye ettiği gündür.","highlightKeyword":"tavsiye ettiği","color":"orange"},{"term":"İrade","definition":"İnsanın kendi davranışlarını kontrol edebilme, kötü söz ve davranışlardan uzak durabilme yeteneğidir.","highlightKeyword":"kontrol edebilme","color":"amber"},{"term":"Sabır","definition":"Zorluklar karşısında direnç gösterme, öfkeyi kontrol etme ve Allah'ın emrine uygun davranma erdemidir.","highlightKeyword":"öfkeyi kontrol etme","color":"emerald"},{"term":"Hidayet","definition":"İnsanların doğru yolu bulması ve hak ile batılı birbirinden ayırması için gönderilen rehberliktir.","highlightKeyword":"doğru yolu","color":"sky"},{"term":"Farz","definition":"Allah'ın Müslümanlara kesin olarak emrettiği, yerine getirilmesi zorunlu olan ibadetlerdir.","highlightKeyword":"kesin olarak emrettiği","color":"rose"}],"sections":[{"title":"1. Orucun Mahiyeti ve Tarihsel Temeli","subtitle":"Oruç ibadetinin sözlük ve terim anlamı ile geçmiş ümmetlerdeki yeri.","themeColor":"sky","items":[{"label":"Orucun Anlamı","text":"Sözlükte bir şeyden uzak durmak ve kendini tutmak anlamına gelir. Terim olarak ise tan yerinin ağarmasından güneşin batmasına kadar yeme, içme ve bedensel istekleri terk etmektir.","highlightWords":["uzak durmak","terk etmektir"]},{"label":"Farz Kılınması","text":"Kur'an-ı Kerim'de orucun Allah'a karşı gelmekten sakınmak amacıyla farz kılındığı bildirilir. Bu ibadetin geçmiş ümmetlere de emredilmiş olması onun ne kadar önemli olduğunu ortaya koymaktadır.","highlightWords":["farz kılındığı","önemli"]},{"label":"Ayetlerin Mesajı","text":"Bakara suresi 183-185. ayetlerde orucun sayılı günlerde olduğu ve Ramazan ayında tutulması gerektiği vurgulanır. Ramazan ayı, Kur'an'ın indirildiği ve hidayet rehberi olan mübarek bir aydır.","highlightWords":["Ramazan ayı","hidayet rehberi"]},{"label":"Tarihsel Süreklilik","text":"Oruç ibadeti sadece İslam ümmetine değil önceki ilahi dinlere mensup topluluklara da farz kılınmıştır. Bu durum ibadetin insanlık tarihi boyunca ahlaki gelişimdeki merkezi rolünü gösterir.","highlightWords":["insanlık tarihi"]}]},{"title":"2. Peygamberimizin Oruç Uygulamaları","subtitle":"Hz. Muhammed'in nafile oruç tutma biçimleri ve tavsiyeleri.","themeColor":"rose","items":[{"label":"Nafile Oruçlar","text":"Peygamber Efendimiz farz olan ramazan orucu haricinde hassasiyet göstermiştir. Pazartesi ve perşembe günlerinde amellerin Allah'a arz olunduğunu belirterek bu günlerde nafile oruç tutmuştur.","highlightWords":["pazartesi ve perşembe","nafile oruç"]},{"label":"Şaban Ayı Orucu","text":"Ramazan ayından sonra en fazla şaban ayında oruç tuttuğu bilinmektedir. Ayrıca hicri ayların on üç, on dört ve on beşinci günlerini de oruçlu geçirmiştir.","highlightWords":["şaban ayında","on üç, on dört"]},{"label":"Aşure Günü Orucu","text":"Peygamberimiz Aşure Günü'yle beraber bir gün öncesi veya bir gün sonrasında da oruç tutmuştur. Bu uygulamayı ümmetine de tavsiye ederek sünnet hâline getirmiştir.","highlightWords":["Aşure Günü"]},{"label":"Amellerin Arzı","text":"Hz. Peygamber, amellerin pazartesi ve perşembe günleri Allah'a sunulduğunu ifade etmiştir. Bu arz sırasında kendisinin de oruçlu olmayı arzuladığını dile getirmiştir.","highlightWords":["amellerin","oruçlu olmayı"]}]},{"title":"3. Oruç ve Ahlaki Güzellikler","subtitle":"Orucun insana kazandırdığı sabır, irade ve ahlaki erdemler.","themeColor":"violet","items":[{"label":"Manevi Kalkan","text":"Oruç insan davranışlarını düzenleyen ve doğruya yönlendiren bir ibadettir. Peygamberimiz orucun bir kalkan olduğunu belirterek kötü sözlerden ve kavgalardan uzak durulmasını istemiştir.","highlightWords":["kalkan","kötü sözlerden"]},{"label":"İrade Hâkimiyeti","text":"Oruçlu insan, kendisine yapılan kötü davranışlar karşısında iradesine hâkim olmalıdır. Birisi kendisine sövdüğünde veya kavga etmek istediğinde ben oruçluyum diyerek sabırlı davranmalıdır.","highlightWords":["iradesine hâkim","sabırlı"]},{"label":"Yalanı Terk Etmek","text":"Hz. Muhammed oruç tutmanın kişinin ahlakını güzelleştirmesi gerektiğini belirtmiştir. Yalanı ve yalana göre hareket etmeyi terk etmeyenin orucuna Allah'ın ihtiyacı olmadığını vurgulamıştır.","highlightWords":["ahlakını güzelleştirmesi","yalanı"]},{"label":"Manevi Değer","text":"Oruçlu kimse yalan, dedikodu ve iftira gibi kötü sözlerden uzak durmalıdır. Bu sayede ibadetin manevi değeri korunmuş olur ve ahlaki olgunluk elde edilir.","highlightWords":["dedikodu","manevi değeri"]}]},{"title":"4. Sahur, İftar ve Örnek Yaşam","subtitle":"Peygamberimizin sahur, iftar sünnetleri ve ibadet hayatı.","themeColor":"amber","items":[{"label":"Sahurun Önemi","text":"Sevgili Peygamberimiz sahura kalkılmasını öğütlemiş ve sahurda bereket olduğunu belirtmiştir. Az bir şeyle de olsa sahur yapılmasının önemine dikkat çekmiştir.","highlightWords":["sahurda bereket"]},{"label":"Sade İftar Sofrası","text":"Peygamberimiz iftar edeceği zaman yemek ayrımı yapmamış ve özel yiyecekler aramamıştır. Onun iftar sofrası israftan uzak ve son derece sade olmuştur.","highlightWords":["israftan uzak","sade"]},{"label":"İftar Duaları","text":"Hz. Peygamber bazen birkaç taze hurma bazen kuru hurma veya su ile orucunu açmıştır. Orucunu açarken Allah'ın rızası için oruç tuttuğunu belirten dualar etmiştir.","highlightWords":["hurma veya su"]},{"label":"Kur'an Tilaveti","text":"Ramazan ayında ibadetlerini daha da artıran Peygamberimiz gündüz ve geceleri çokça Kur'an-ı Kerim okumuştur. Bu uygulamalar müminler için en güzel rehber niteliğindedir.","highlightWords":["Kur'an-ı Kerim","rehber"]}]}],"comparisonTable":{"title":"Oruç İbadetinde Ölçü ve Uygulama","headers":["Ölçüt","Peygamberimizin Tavsiyesi","İdeal Mümin Davranışı"],"rows":[["İftar Sofrası","Sade ve israftan uzak.","Yoksulları davet ederek paylaşmak."],["İbadet Süresi","Ölçülü ve dengeli tutmak.","İhlasla ve devamlılık göstererek tutmak."],["Söz ve Davranış","Kötü sözden uzak durmak.","Yalan ve dedikodudan kaçınmak."],["Sahur Vakti","Bereket için kalkmak.","Az bir şeyle de olsa yapmak."]]},"criticalPoints":[{"title":"Farz ve Nafile Ayrımı","description":"Ramazan orucu Allah'ın farz kıldığı bir ibadet iken, pazartesi ve perşembe günleri tutulan oruçlar nafile ibadetlerdir."},{"title":"Orucun Gerçek Anlamı","description":"Oruç sadece aç kalmak değil, aynı zamanda kötü söz ve davranışlardan uzak durarak ahlakı güzelleştirmektir."},{"title":"İbadette Ölçü","description":"Peygamberimiz sürekli oruç tutmak yerine, nafile oruçları belirli günlerde tutmayı ve dengeli olmayı tavsiye etmiştir."},{"title":"İftarın Sadelik İlkesi","description":"Peygamberimiz iftar sofrasında özel yiyecekler aramamış, hurma veya su gibi basit gıdalarla orucunu açmıştır."}],"notebookNotes":[{"groupTitle":"Oruç ve Ahlak","points":["Oruç, insanı kötü söz ve davranışlardan koruyan bir kalkandır.","Yalanı ve yalana göre hareket etmeyi terk etmeyen kimsenin orucu eksik kalır.","Oruçlu kimse öfkelendiğinde sabırlı davranmalı ve iradesine hakim olmalıdır."]},{"groupTitle":"Peygamberimizin Sünnetleri","points":["Sahura kalkmak sünnettir ve sahurda bereket vardır.","İftarı hurma veya su ile açmak Peygamberimizin örnek uygulamasıdır.","Ramazan ayında Kur'an-ı Kerim'i çokça okumak orucun manevi değerini artırır."]},{"groupTitle":"Sosyal Sorumluluk","points":["Oruç tutan kişi yoksulların durumunu anlamalı ve onlara yardım etmelidir.","Bir oruçluya iftar ettirmek, o kişinin sevabından eksilmeden sevap kazandırır."]}],"footerQuote":"Oruç, sadece bedeni değil, ruhu da kötülüklerden arındıran bir sabır ve şükür ibadetidir."}</script>
+</body>
+</html>

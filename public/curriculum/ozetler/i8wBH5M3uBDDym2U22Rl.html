@@ -1,404 +1,395 @@
 <!DOCTYPE html>
-<html lang="tr" class="h-full bg-slate-50">
+<html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>İsra ve Miraç - Interaktif Ders Özeti</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- FontAwesome CDN -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-    <!-- Google Fonts for Arabic & Modern Typography -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Plus Jakarta Sans', 'sans-serif'],
-                        arabic: ['Amiri', 'serif'],
-                    },
-                    colors: {
-                        meb: {
-                            50: '#f0fdf4',
-                            100: '#dcfce7',
-                            600: '#16a34a',
-                            700: '#15803d',
-                            800: '#166534',
-                            900: '#14532d',
-                        }
-                    }
-                }
-            }
-        }
-    </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3. İsra ve Miraç — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
 </head>
-<body class="font-sans antialiased text-slate-800 bg-slate-100 min-h-full flex flex-col justify-between">
-
-    <!-- ÜST BİLGİ BARI (SMARTBOARD HEADER) -->
-    <header class="bg-emerald-900 text-white shadow-lg sticky top-0 z-50 border-b-4 border-amber-400">
-        <div class="max-w-7xl mx-auto px-4 py-3 sm:px-6 lg:px-8 flex flex-wrap justify-between items-center gap-2">
-            <div class="flex items-center space-x-3">
-                <div class="bg-amber-400 text-emerald-950 p-2.5 rounded-xl font-extrabold text-xl flex items-center justify-center w-10 h-10 shadow">
-                    <i class="fa-solid font-bold">7</i>
-                </div>
-                <div>
-                    <span class="text-xs font-semibold uppercase tracking-widest text-emerald-300 block">Peygamberimizin Hayatı • 1. Ünite</span>
-                    <h1 class="text-xl sm:text-2xl font-bold tracking-tight text-white flex items-center gap-2">
-                        <span>1.3. İSRA VE MİRAÇ</span>
-                    </h1>
-                </div>
-            </div>
-            
-            <div class="flex items-center gap-2">
-                <span class="bg-emerald-800/80 text-emerald-200 text-xs px-3 py-1.5 rounded-lg font-medium border border-emerald-700/50">
-                    <i class="fa-solid text-amber-300 fa-book-open mr-1"></i> MEB Ders Kitabı Birebir Uyumlu
-                </span>
-            </div>
-        </div>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Peygamberimizin Hayatı</div>
+      <div class="title-area">
+        <div class="title-banner">3. İsra ve Miraç</div>
+        <div class="subtitle-banner">✨ Sevgili Peygamberimizin Mekke&#39;den Kudüs&#39;e gece yürüyüşü ve göğe yükseliş mucizesi.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Ayet Meali:</strong> “Bir gece, kendisine bazı ayetlerimizi gösterelim diye kulunu Mescid-i Haram’dan çevresini mübarek kıldığımız Mescid-i Aksa’ya götüren Allah eksikliklerden münezzehtir. O, gerçekten her şeyi işitmekte ve görmektedir.” <em>(İsra Suresi, 1. ayet)</em></div>
     </header>
-
-    <!-- ANA İÇERİK KONTEYNERİ -->
-    <main class="max-w-7xl mx-auto px-4 py-6 sm:px-6 lg:px-8 flex-grow w-full">
-
-        <!-- AKILLI TAHTA TAB GEZİNTİSİ -->
-        <div class="flex flex-wrap gap-2 mb-6 bg-white p-2 rounded-2xl shadow-sm border border-slate-200">
-            <button onclick="switchTab('tab-kavramlar')" id="btn-tab-kavramlar" class="tab-btn active-tab flex-1 min-w-[140px] py-3 px-4 rounded-xl font-bold text-sm sm:text-base transition-all duration-200 flex items-center justify-center gap-2 bg-emerald-700 text-white shadow-sm">
-                <i class="fa-solid fa-key text-amber-300"></i> Temel Kavramlar
-            </button>
-            <button onclick="switchTab('tab-nass')" id="btn-tab-nass" class="tab-btn flex-1 min-w-[140px] py-3 px-4 rounded-xl font-bold text-sm sm:text-base text-slate-600 hover:bg-slate-100 transition-all duration-200 flex items-center justify-center gap-2">
-                <i class="fa-solid fa-book-quran text-emerald-600"></i> Ayet ve Hadis
-            </button>
-            <button onclick="switchTab('tab-olay')" id="btn-tab-olay" class="tab-btn flex-1 min-w-[140px] py-3 px-4 rounded-xl font-bold text-sm sm:text-base text-slate-600 hover:bg-slate-100 transition-all duration-200 flex items-center justify-center gap-2">
-                <i class="fa-solid fa-route text-emerald-600"></i> Olayın Gelişimi
-            </button>
-            <button onclick="switchTab('tab-anlam')" id="btn-tab-anlam" class="tab-btn flex-1 min-w-[140px] py-3 px-4 rounded-xl font-bold text-sm sm:text-base text-slate-600 hover:bg-slate-100 transition-all duration-200 flex items-center justify-center gap-2">
-                <i class="fa-solid fa-heart-pulse text-emerald-600"></i> Önemi ve Mesajı
-            </button>
-            <button onclick="switchTab('tab-etkilesim')" id="btn-tab-etkilesim" class="tab-btn flex-1 min-w-[140px] py-3 px-4 rounded-xl font-bold text-sm sm:text-base text-slate-600 hover:bg-slate-100 transition-all duration-200 flex items-center justify-center gap-2">
-                <i class="fa-solid fa-gamepad text-emerald-600"></i> Bilmece ve Etkinlik
-            </button>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">10 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">İsra</span>
+                <div>Hz. Muhammed’in Mekke’deki Mescid-i Haram’dan Kudüs’teki Mescid-i Aksa’ya Allah’ın izniyle <mark>gece götürülmesi</mark> olayıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Miraç</span>
+                <div>Hz. Muhammed’in Mescid-i Aksa’dan <mark>göklere yükseltilerek</mark> Allah’ın ayetlerinin ve olağanüstü nimetlerinin gösterilmesi mucizesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Mescid-i Haram</span>
+                <div>Mekke&#39;de bulunan ve Kabe&#39;yi içine alan Müslümanların <mark>en kutsal mabedidir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Mescid-i Aksa</span>
+                <div>Kudüs&#39;te bulunan ve İslam&#39;ın <mark>ilk kıblesi</mark> kabul edilen mübarek mescittir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Hüzün Yılı</span>
+                <div>Hz. Muhammed&#39;in hem amcası Ebu Talip&#39;i hem de eşi Hz. Hatice&#39;yi kaybettiği <mark>zorlu yıldır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Taif</span>
+                <div>Peygamberimizin İslam&#39;ı anlatmak için gittiği ancak zulüm ve <mark>taşlanmayla karşılaştığı</mark> şehirdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Mucize</span>
+                <div>Peygamberlerin Allah&#39;ın izniyle gerçekleştirdiği insan aklını aciz bırakan <mark>olağanüstü olaylardır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Miraç Kandili</span>
+                <div>İsra ve miraç mucizelerinin gerçekleştiği geceye atfedilen <mark>mübarek kandil gecesidir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Amenerresulü</span>
+                <div>Miraç gecesinde Hz. Peygamber&#39;e verilen Bakara suresinin <mark>son iki ayetidir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Beytülmakdis</span>
+                <div><mark>Mescid-i Aksa&#39;nın</mark> diğer adı olup Kudüs&#39;teki mukaddes mabedi ifade eder.</div>
+              </div>
         </div>
-
-        <!-- SEKMELERİN İÇERİKLERİ -->
-
-        <!-- TAB 1: KAVRAMLAR -->
-        <div id="tab-kavramlar" class="tab-content block space-y-6">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <!-- İSRA KARTI -->
-                <div class="bg-white rounded-3xl p-6 shadow-sm border border-emerald-100 hover:shadow-md transition flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between mb-4">
-                            <span class="bg-emerald-100 text-emerald-800 font-extrabold text-xs px-3 py-1 rounded-full uppercase tracking-wider">Kavram 1</span>
-                            <span class="text-xs text-slate-500 font-medium">Lügat: Gece Yürüyüşü</span>
-                        </div>
-                        <h2 class="text-2xl font-extrabold text-emerald-950 mb-3 flex items-center gap-2">
-                            <i class="fa-solid fa-moon text-amber-500"></i> İSRA
-                        </h2>
-                        <p class="text-slate-700 leading-relaxed text-lg">
-                            Hz. Muhammed’in (sav) Mekke’de bulunan <strong class="text-emerald-900 font-bold">Mescid-i Haram’dan</strong> Kudüs’teki <strong class="text-emerald-900 font-bold">Mescid-i Aksa’ya</strong> Allah’ın (cc) izniyle götürülmesi olayıdır.
-                        </p>
-                    </div>
-                    <div class="mt-6 pt-4 border-t border-slate-100 flex items-center gap-3 text-sm text-slate-500">
-                        <i class="fa-solid fa-map-marker-alt text-emerald-600 text-lg"></i>
-                        <span>Mekke (Mescid-i Haram) ➔ Kudüs (Mescid-i Aksa)</span>
-                    </div>
-                </div>
-
-                <!-- MİRAÇ KARTI -->
-                <div class="bg-white rounded-3xl p-6 shadow-sm border border-emerald-100 hover:shadow-md transition flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between mb-4">
-                            <span class="bg-amber-100 text-amber-800 font-extrabold text-xs px-3 py-1 rounded-full uppercase tracking-wider">Kavram 2</span>
-                            <span class="text-xs text-slate-500 font-medium">Lügat: Göğe Çıkma, Yükselme</span>
-                        </div>
-                        <h2 class="text-2xl font-extrabold text-emerald-950 mb-3 flex items-center gap-2">
-                            <i class="fa-solid fa-angles-up text-amber-500"></i> MİRAÇ
-                        </h2>
-                        <p class="text-slate-700 leading-relaxed text-lg">
-                            İsra olayının gerçekleştiği <strong class="text-emerald-900 font-bold">Recep ayının 27. gecesinde</strong>, Hz. Muhammed’in (sav) Mescid-i Aksa’dan göklere yükseltilerek kendisine Allah’ın (cc) ayetlerinin ve olağanüstü nimetlerinin gösterilmesi olayıdır.
-                        </p>
-                    </div>
-                    <div class="mt-6 pt-4 border-t border-slate-100 flex items-center gap-3 text-sm text-slate-500">
-                        <i class="fa-solid fa-calendar-alt text-emerald-600 text-lg"></i>
-                        <span>Zaman: Recep Ayının 27. Gecesi</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- MEKÂN BİLGİ KUTUSU -->
-            <div class="bg-gradient-to-r from-emerald-900 to-teal-800 rounded-3xl p-6 text-white shadow-md flex flex-col sm:flex-row items-center gap-6">
-                <div class="bg-white/10 p-4 rounded-2xl text-amber-300 text-3xl sm:text-4xl text-center shrink-0">
-                    <i class="fa-solid fa-mosque"></i>
-                </div>
-                <div>
-                    <h3 class="font-bold text-lg text-amber-300 mb-1">Mescid-i Aksa ve Mescid-i Haram Bağlantısı</h3>
-                    <p class="text-emerald-100 text-sm sm:text-base leading-relaxed">
-                        İsra ve Miraç, Mekke'deki Mescid-i Haram ile Kudüs'teki Mescid-i Aksa arasında gerçekleşmiş mucizelerdir. İsra olayının Mescid-i Aksa’da noktalanması, Müslümanlar ile önceki peygamberlerin ümmetleri arasındaki ortak bağa işaret eder.
-                    </p>
-                </div>
-            </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. İsra ve Miraç Olaylarının Anlamı</div>
+        <p class="sec-sub">Gece yürüyüşü ve göğe yükseliş kavramlarının tanımı.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>İsra Olayının Tanımı:</strong> İsra, Hz. Muhammed’in Mekke’de bulunan <mark>Mescid-i Haram’dan</mark> Kudüs’teki <mark>Mescid-i Aksa’ya</mark> Allah’ın izniyle götürülmesi olayına denir. Bu kelime sözlükte <mark>gece yürüyüşü</mark> anlamına gelmektedir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Miraç Olayının Tanımı:</strong> Miraç ise isra olayının gerçekleştiği Recep ayının yirmi yedinci gecesinde meydana gelmiştir. Peygamber Efendimiz Mescid-i Aksa’dan <mark>göklere yükseltilerek</mark> <mark>ilahi ayetler</mark> ve nimetlerle şereflendirilmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Kur&#39;an&#39;daki Yeri:</strong> Allah Teala isra mucizesini Kur&#39;an-ı Kerim&#39;de <mark>İsra suresinin ilk ayetiyle</mark> bildirmektedir. Ayette bu yolculuğun kulun <mark>Mescid-i Haram&#39;dan</mark> Mescid-i Aksa&#39;ya götürülmesiyle gerçekleştiği açıkça ifade edilmektedir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Zaman Dilimi:</strong> İsra ve miraç mucizeleri, Hz. Peygamber&#39;in hayatında büyük üzüntüler yaşadığı <mark>Hüzün Yılı</mark> ve <mark>Taif olayından sonra</mark> gerçekleşmiştir. Bu zamanlama olayın manevi destek yönünü güçlendirmiştir.</div>
+              </div>
         </div>
-
-        <!-- TAB 2: AYET VE HADİS -->
-        <div id="tab-nass" class="tab-content hidden space-y-6">
-            <!-- AYET KUTUSU -->
-            <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-emerald-200">
-                <div class="flex items-center gap-3 mb-4">
-                    <span class="bg-emerald-700 text-white p-2 rounded-xl text-lg"><i class="fa-solid fa-quran"></i></span>
-                    <div>
-                        <h3 class="font-bold text-lg text-emerald-950">İsra Suresi, 1. Ayet</h3>
-                        <span class="text-xs text-slate-500">Kur'an-ı Kerim'de İsra Mucizesi</span>
-                    </div>
-                </div>
-
-                <!-- ARAPÇA YAZI -->
-                <div class="bg-emerald-50/60 p-6 rounded-2xl border border-emerald-100 text-right mb-4">
-                    <p class="font-arabic text-2xl sm:text-3xl text-emerald-950 leading-loose">
-                        سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا مِّنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الْأَقْصَى الَّذِي بَارَكْنَا حَوْلَهُ لِنُرِيَهُ مِنْ آيَاتِنَا ۚ إِنَّهُ هُوَ السَّمِيعُ الْبَصِيرُ
-                    </p>
-                </div>
-
-                <!-- TÜRKÇE MEAL -->
-                <div class="bg-slate-50 p-5 rounded-2xl border-l-4 border-emerald-600 text-slate-800 text-base sm:text-lg italic leading-relaxed">
-                    "Bir gece, kendisine bazı ayetlerimizi gösterelim diye kulunu Mescid-i Haram’dan çevresini mübarek kıldığımız Mescid-i Aksa’ya götüren Allah eksikliklerden münezzehtir. O, gerçekten her şeyi işitmekte ve görmektedir."
-                </div>
-            </div>
-
-            <!-- HADİS KUTUSU (MİRAÇ HEDİYELERİ) -->
-            <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-amber-200">
-                <div class="flex items-center justify-between mb-4">
-                    <div class="flex items-center gap-3">
-                        <span class="bg-amber-500 text-white p-2 rounded-xl text-lg"><i class="fa-solid fa-gift"></i></span>
-                        <div>
-                            <h3 class="font-bold text-lg text-slate-900">Bir Hadis Öğreniyorum: Miraç Hediyeleri</h3>
-                            <span class="text-xs text-slate-500">Kaynak: Müslim, "İman", 279</span>
-                        </div>
-                    </div>
-                </div>
-
-                <blockquote class="text-slate-700 text-base sm:text-lg mb-6 leading-relaxed">
-                    "Miraç olayı gerçekleştiğinde Hz. Peygamber’e üç şey verilmiştir:"
-                </blockquote>
-
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                    <div class="bg-amber-50 p-4 rounded-2xl border border-amber-200 text-center flex flex-col items-center justify-center">
-                        <div class="w-10 h-10 bg-amber-500 text-white rounded-full flex items-center justify-center font-bold text-lg mb-2">1</div>
-                        <h4 class="font-extrabold text-amber-950 mb-1">Beş Vakit Namaz</h4>
-                        <p class="text-xs text-amber-800">Dinin direği kabul edilen namaz ibadeti emredilmiştir.</p>
-                    </div>
-
-                    <div class="bg-amber-50 p-4 rounded-2xl border border-amber-200 text-center flex flex-col items-center justify-center">
-                        <div class="w-10 h-10 bg-amber-500 text-white rounded-full flex items-center justify-center font-bold text-lg mb-2">2</div>
-                        <h4 class="font-extrabold text-amber-950 mb-1">Amenerresulü</h4>
-                        <p class="text-xs text-amber-800">Bakara suresinin son iki ayeti hediye edilmiştir.</p>
-                    </div>
-
-                    <div class="bg-amber-50 p-4 rounded-2xl border border-amber-200 text-center flex flex-col items-center justify-center">
-                        <div class="w-10 h-10 bg-amber-500 text-white rounded-full flex items-center justify-center font-bold text-lg mb-2">3</div>
-                        <h4 class="font-extrabold text-amber-950 mb-1">Bağışlanma Müjdesi</h4>
-                        <p class="text-xs text-amber-800">Allah'a şirk koşmadan ölenlerin günahlarının bağışlanacağı müjdesi.</p>
-                    </div>
-                </div>
-            </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Müşriklerin Tepkisi ve İmtihan</div>
+        <p class="sec-sub">Peygamberimizin yaşadıklarını anlatması ve müşriklerin inkârı.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Sabah Anlatılanlar:</strong> Peygamber Efendimiz, isra ve miraç olaylarının gerçekleştiği gecenin sabahında yaşadıklarını <mark>Mekkelilere samimiyetle</mark> anlattı. Mekkeli Müslümanlar bu haberi hiç tereddüt etmeden <mark>tasdik ettiler</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Müşriklerin Tutumu:</strong> Müşrikler ise bu olağanüstü olayı <mark>kesin bir dille inkâr</mark> ettiler. Bir gecede <mark>Kudüs’e gidip gelmenin</mark> insan imkânlarıyla asla mümkün olmadığını iddia ederek alay etmeye çalıştılar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Detaylı Sorular:</strong> Müşriklerden daha önce Kudüs’e gitmiş ve <mark>Mescid-i Aksa’yı görmüş</mark> olanlar Peygamber Efendimiz&#39;e sorular sordular. Mescid-i Aksa’nın <mark>kaç kapısı olduğu</mark> gibi detaylarla onu zorlamaya çalıştılar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>İlahi Yardım:</strong> <mark>Cenab-ı Hak</mark> Hz. Peygamber ile Mescid-i Aksa arasındaki mesafeyi kaldırarak orayı gözünün önüne getirdi. Peygamberimiz ne sordularsaoraya bakarak doğru bir şekilde cevap verdi.</div>
+              </div>
         </div>
-
-        <!-- TAB 3: OLAYIN GELİŞİMİ VE MÜŞRİKLER -->
-        <div id="tab-olay" class="tab-content hidden space-y-6">
-            <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-200 space-y-6">
-                <h3 class="text-xl font-extrabold text-emerald-950 flex items-center gap-2 border-b pb-3">
-                    <i class="fa-solid fa-comments text-emerald-600"></i>
-                    Mucize Sonrası Mekke'de Yaşananlar
-                </h3>
-
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <div class="bg-emerald-50 p-5 rounded-2xl border border-emerald-200">
-                        <h4 class="font-bold text-emerald-900 text-lg mb-2 flex items-center gap-2">
-                            <i class="fa-solid fa-circle-check text-emerald-600"></i> Müslümanların Tutumu
-                        </h4>
-                        <p class="text-slate-700 text-sm leading-relaxed">
-                            Peygamber Efendimiz (sav), yaşadıklarını sabah Mekkelilere anlattığında Mekkeli Müslümanlar tereddüt etmeden Peygamber Efendimiz'i <strong>tasdik ettiler</strong>.
-                        </p>
-                    </div>
-
-                    <div class="bg-rose-50 p-5 rounded-2xl border border-rose-200">
-                        <h4 class="font-bold text-rose-900 text-lg mb-2 flex items-center gap-2">
-                            <i class="fa-solid fa-circle-xmark text-rose-600"></i> Müşriklerin Tutumu
-                        </h4>
-                        <p class="text-slate-700 text-sm leading-relaxed">
-                            Müşrikler ise inkâr ettiler. Bir gecede Kudüs’e gidip gelmenin imkânsız olduğunu iddia ettiler ve Peygamberimizi sınamak istediler.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- MÜŞRİKLERİN SORULARI VE CEVAP -->
-                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 space-y-4">
-                    <h4 class="font-bold text-slate-900 text-base flex items-center gap-2">
-                        <i class="fa-solid fa-circle-question text-amber-500"></i>
-                        Müşriklerin Mescid-i Aksa İmtihanı ve Hz. Peygamber'in Yanıtı
-                    </h4>
-                    <p class="text-slate-700 text-sm leading-relaxed">
-                        Müşriklerden daha önce Kudüs’e gitmiş ve Mescid-i Aksa’yı görmüş olanlar: <em>"Mescid-i Aksa’nın kaç kapısı var? Şurası nasıl, burasında ne var?"</em> gibi detaylı sorular sordular.
-                    </p>
-
-                    <div class="bg-white p-4 rounded-xl border-l-4 border-amber-400 text-slate-800 text-sm sm:text-base italic">
-                        <strong>Hz. Muhammed (sav) bu durum hakkında şöyle buyurmuştur:</strong><br>
-                        "Kureyşliler seyahat ettiğim yerler, özellikle Mescid-i Aksa ile ilgili öyle sorular sordular ki, İsra Gecesi bunlara hiç dikkat etmemiştim. Fakat Cenab-ı Hak, benimle Beytülmakdis (Mescid-i Aksa) arasındaki mesafeyi kaldırdı. Ne sordularsa, oraya bakarak cevap verdim."
-                    </div>
-                </div>
-            </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Peygamberimize Sağlanan Manevi Destek</div>
+        <p class="sec-sub">Zor dönemlerde gelen ilahi teselli ve moral.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Manevi Moral:</strong> Bu mucize Hüzün Yılı ve Taif’te yaşanan üzücü olaylardan sonra Hz. Muhammed’e <mark>büyük bir moral</mark> olmuştur. Müşriklerin eziyetlerine karşı Allah Teala peygamberine <mark>manevi destekte</mark> bulunmuştur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Müslümanların Durumu:</strong> Müslümanlar da bu büyük mucize ile <mark>Allah’ın lütfunu</mark> ve yardımını yakından hissetmişlerdir. Peygamber Efendimiz&#39;e olan saygı, sevgi ve <mark>bağlılıkları</mark> bu olaydan sonra daha da artmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Önceki Peygamberlerle Bağ:</strong> İsra olayının Mescid-i Haram’dan başlayıp Kudüs’te noktalanması <mark>önceki peygamberlerin ümmetleriyle</mark> <mark>ortak bağa</mark> işaret eder. Bu durum Allah&#39;ın tüm insanlığa aynı kaynaktan mesaj gönderdiğini hatırlatır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Kandil Kutlamaları:</strong> Müslümanlar isra ve miraç mucizelerinin gerçekleştiği mübarek geceyi her yıl <mark>Miraç Kandili</mark> olarak idrak ederler. Bu gecede camilerde <mark>ibadetler yapılarak</mark> dualar edilir ve manevi atmosfer yaşanır.</div>
+              </div>
         </div>
-
-        <!-- TAB 4: HİKMETİ VE ANLAMI -->
-        <div id="tab-anlam" class="tab-content hidden space-y-6">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <!-- MORAL VE DESTEK -->
-                <div class="bg-white p-6 rounded-3xl shadow-sm border border-slate-200">
-                    <div class="w-12 h-12 bg-emerald-100 text-emerald-800 rounded-2xl flex items-center justify-center text-xl font-bold mb-4">
-                        <i class="fa-solid fa-hand-holding-heart"></i>
-                    </div>
-                    <h3 class="font-extrabold text-lg text-emerald-950 mb-2">Hüzün Yılı ve Manevi Destek</h3>
-                    <p class="text-slate-600 text-sm leading-relaxed">
-                        İsra ve Miraç mucizesi, <strong class="text-emerald-900">Hüzün Yılı ve Taif’te yaşanan zorluklardan sonra</strong> Hz. Muhammed’e (sav) büyük bir moral ve manevi destek olmuştur. Mekkeli müşriklerin eziyetlerine karşı Allah (cc), bu olayla kulunu şereflendirmiş; Müslümanların da Allah'ın lütfunu hissederek bağlılıklarını artırmıştır.
-                    </p>
-                </div>
-
-                <!-- ORTAK BAĞ VE TEVHİD MESAJI -->
-                <div class="bg-white p-6 rounded-3xl shadow-sm border border-slate-200">
-                    <div class="w-12 h-12 bg-teal-100 text-teal-800 rounded-2xl flex items-center justify-center text-xl font-bold mb-4">
-                        <i class="fa-solid fa-link"></i>
-                    </div>
-                    <h3 class="font-extrabold text-lg text-emerald-950 mb-2">Peygamberler Arası Ortak Bağ</h3>
-                    <p class="text-slate-600 text-sm leading-relaxed">
-                        İsra olayının Mescid-i Haram’dan başlayıp Kudüs’te Mescid-i Aksa’da noktalanması, <strong class="text-emerald-900">Müslümanlar ile önceki peygamberlerin ümmetleri arasındaki ortak bağa</strong> işaret eder. Bu durum, Allah’ın (cc) tüm insanlığa aynı kaynaktan mesajlar gönderdiğini hatırlatır.
-                    </p>
-                </div>
-            </div>
-
-            <!-- MİRAÇ KANDİLİ İHYASI -->
-            <div class="bg-amber-50 border border-amber-200 p-6 rounded-3xl flex flex-col sm:flex-row items-center gap-4">
-                <div class="text-amber-600 text-4xl shrink-0">
-                    <i class="fa-solid fa-star-and-crescent"></i>
-                </div>
-                <div>
-                    <h4 class="font-extrabold text-amber-950 text-base mb-1">Görsel / Kültürel Not: Miraç Kandili</h4>
-                    <p class="text-amber-900 text-sm leading-relaxed">
-                        Müslümanlar, isra ve miraç mucizelerinin gerçekleştiği geceyi her yıl <strong>Miraç Kandili</strong> olarak kutlar. Kandil gecelerinde Müslümanlar ibadetlerini camilerde yapmaya özel bir özen gösterirler.
-                    </p>
-                </div>
-            </div>
-
-            <!-- AKILDA KALICI PÜF NOKTA -->
-            <div class="bg-slate-900 text-white p-6 rounded-3xl shadow-md border-l-8 border-amber-400 flex items-start gap-4">
-                <div class="text-amber-400 text-2xl shrink-0 mt-1">
-                    <i class="fa-solid fa-lightbulb"></i>
-                </div>
-                <div>
-                    <h4 class="font-bold text-amber-400 text-base mb-1">💡 Unutmayalım! (Sınav İpucu)</h4>
-                    <p class="text-slate-300 text-sm leading-relaxed">
-                        İsra ve Miraç, Allah'ın kudretini ve Hz. Peygamber'e manevi desteğini gösterir. Bu gecede hediye edilen <strong>5 vakit namaz</strong>, müminin miracı olarak kabul edilir. Ayrıca Bakara suresinin son iki ayeti (Amenerresulü) ve şirk koşmayanların bağışlanacağı müjdesi bu mucizede verilmiştir.
-                    </p>
-                </div>
-            </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Miraç Gecesinin Hediyeleri ve İbadet</div>
+        <p class="sec-sub">Miraç olayında ümmete verilen ilahi müjdeler.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Beş Vakit Namaz:</strong> Miraç olayında Hz. Peygamber’e ümmeti için en büyük hediye olarak <mark>beş vakit namaz</mark> farz kılınmıştır. Namaz, <mark>müminin miracı</mark> kabul edilerek Allah ile buluşma ve ibadet aracı olmuştur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Amenerresulü Ayetleri:</strong> Miraçta Peygamberimize verilen hediyelerden biri de <mark>Bakara suresinin son iki ayeti</mark> olan <mark>Amenerresulü</mark>&#39;dür. Bu ayetler iman esaslarını ve Allah&#39;a yönelişi en güzel şekilde özetlemektedir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Bağışlanma Müjdesi:</strong> Bu mübarek gecede bu ümmetten Allah’a <mark>şirk koşmadan ölen</mark> kimselerin <mark>günahlarının bağışlanacağı</mark> müjdesi verilmiştir. Bu müjde günah işleyen ancak tövbe eden kullar için büyük bir umut kaynağıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Hadis Kaynağı:</strong> Miraç gecesinde verilen bu <mark>üç önemli hediye</mark> sahih hadis kaynaklarında detaylıca yer alır. <mark>Müslim</mark>&#39;in İman bölümünde rivayet edilen bu hadisler konunun sağlam dini dayanağını oluşturur.</div>
+              </div>
         </div>
-
-        <!-- TAB 5: ETKİLEŞİMLİ ALAN (BİLMECE & KONTROL NOKTASI) -->
-        <div id="tab-etkilesim" class="tab-content hidden space-y-6">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <!-- BİLMECE KÖŞESİ (KİTAPTAKİ BİLMECE) -->
-                <div class="bg-gradient-to-br from-amber-50 to-amber-100/60 p-6 rounded-3xl border border-amber-200 shadow-sm flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center gap-2 text-amber-800 font-extrabold text-sm mb-4">
-                            <i class="fa-solid fa-puzzle-piece text-amber-600"></i> BİLMECE KÖŞESİ
-                        </div>
-                        <div class="bg-white/80 p-5 rounded-2xl border border-amber-200 text-amber-950 font-serif text-lg leading-relaxed mb-4 italic text-center">
-                            "Hüzün yılındaydı,<br>
-                            Yedi kat göğü aştı,<br>
-                            En yüksek makama ulaştı,<br>
-                            Hediyesi namazdı."
-                        </div>
-                    </div>
-                    
-                    <div class="text-center">
-                        <div id="bilmece-cevap" class="hidden bg-emerald-700 text-white font-bold text-xl py-3 px-6 rounded-2xl shadow-inner mb-3 transition-all duration-300">
-                            Cevap: İsra ve Miraç
-                        </div>
-                        <button onclick="toggleBilmece()" id="bilmece-btn" class="w-full bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-4 rounded-2xl transition duration-200 shadow">
-                            Cevabı Göster / Gizle
-                        </button>
-                    </div>
-                </div>
-
-                <!-- ÖZ DEĞERLENDİRME CHECKLIST -->
-                <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm space-y-4">
-                    <h3 class="font-extrabold text-emerald-950 text-base flex items-center gap-2">
-                        <i class="fa-solid fa-list-check text-emerald-600"></i> Kendini Kontrol Et (Öz Değerlendirme)
-                    </h3>
-                    <p class="text-xs text-slate-500">Öğrendiklerinizi kontrol etmek için kutucuklara tıklayınız:</p>
-
-                    <div class="space-y-3">
-                        <label class="flex items-start gap-3 p-3 rounded-xl bg-slate-50 hover:bg-emerald-50 cursor-pointer transition border border-slate-100">
-                            <input type="checkbox" class="mt-1 w-5 h-5 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500">
-                            <span class="text-sm text-slate-700 font-medium">İsra ve Miraç kavramlarının anlamlarını açıklayabilirim.</span>
-                        </label>
-
-                        <label class="flex items-start gap-3 p-3 rounded-xl bg-slate-50 hover:bg-emerald-50 cursor-pointer transition border border-slate-100">
-                            <input type="checkbox" class="mt-1 w-5 h-5 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500">
-                            <span class="text-sm text-slate-700 font-medium">Miraç gecesinde Peygamberimize verilen üç hediyeyi sayabilirim.</span>
-                        </label>
-
-                        <label class="flex items-start gap-3 p-3 rounded-xl bg-slate-50 hover:bg-emerald-50 cursor-pointer transition border border-slate-100">
-                            <input type="checkbox" class="mt-1 w-5 h-5 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500">
-                            <span class="text-sm text-slate-700 font-medium">Bu mucizenin Hüzün Yılı sonrası Peygamberimiz için ne anlam ifade ettiğini bilirim.</span>
-                        </label>
-                    </div>
-                </div>
-            </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 İsra ve Miraç Olaylarının Karşılaştırması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Ölçüt</th><th>İsra Olayı</th><th>Miraç Olayı</th></tr></thead>
+              <tbody><tr><td>Anlamı</td><td>Gece yürüyüşü anlamına gelir ve yatay hareketi ifade eder.</td><td>Göğe yükselme anlamına gelir ve dikey hareketi ifade eder.</td></tr><tr><td>Mekânı</td><td>Mekke&#39;deki Mescid-i Haram&#39;dan Kudüs&#39;teki Mescid-i Aksa&#39;ya gerçekleşmiştir.</td><td>Mescid-i Aksa&#39;dan başlayarak yedi kat göklere ve ötesine uzanmıştır.</td></tr><tr><td>Verilen Hediyeler</td><td>Önceki peygamberlerin ortak mirası ve insanlığa evrensel mesaj sunmuştur.</td><td>Beş vakit namaz, Amenerresulü ve bağışlanma müjdesi verilmiştir.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>İsra ve Miraç Farkı:</strong> İsra Mekke&#39;den Kudüs&#39;e yapılan yatay gece yürüyüşüyken, Miraç Kudüs&#39;ten göklere yapılan dikey yükseliştir.</div><div class="trap-card"><strong>Müminlerin ve Müşriklerin Tavrı:</strong> Müslümanlar Peygamberimizin sözlerini hiç tereddüt etmeden tasdik ederken, müşrikler inkâr edip sorularla sınamaya çalışmıştır.</div><div class="trap-card"><strong>Zamanlama İlişkisi:</strong> Bu büyük mucize Hüzün Yılı ve Taif sıkıntılarından hemen sonra gerçekleşerek Peygamberimize manevi moral olmuştur.</div><div class="trap-card"><strong>En Büyük Hediye:</strong> Miraç gecesinin en önemli hediyesi müminin miracı olan beş vakit namazın farz kılınmasıdır.</div>
         </div>
-
-    </main>
-
-    <!-- ALT BİLGİ (FOOTER) -->
-    <footer class="bg-slate-800 text-slate-400 text-center py-4 text-xs border-t border-slate-700 mt-6">
-        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-2">
-            <span>Milli Eğitim Bakanlığı (MEB) 7. Sınıf Peygamberimizin Hayatı Müfredatı</span>
-            <span>Akıllı Tahta İntaktik Özet Tasarımı</span>
-        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“İsra ve Miraç, zorluklar karşısında sabreden inançlı kalplere inen ilahi rahmetin ve namazla kurulan ebedi bağın adıdır.”</em></div>
     </footer>
-
-    <!-- INTERACTIVE JAVASCRIPT LOGIC -->
-    <script>
-        function switchTab(tabId) {
-            // Hide all contents
-            const contents = document.querySelectorAll('.tab-content');
-            contents.forEach(content => content.classList.add('hidden'));
-
-            // Reset active states on buttons
-            const buttons = document.querySelectorAll('.tab-btn');
-            buttons.forEach(btn => {
-                btn.classList.remove('bg-emerald-700', 'text-white', 'shadow-sm');
-                btn.classList.add('text-slate-600', 'hover:bg-slate-100');
-            });
-
-            // Show selected content
-            document.getElementById(tabId).classList.remove('hidden');
-
-            // Set active state on clicked tab button
-            const activeBtn = document.getElementById('btn-' + tabId);
-            activeBtn.classList.remove('text-slate-600', 'hover:bg-slate-100');
-            activeBtn.classList.add('bg-emerald-700', 'text-white', 'shadow-sm');
-        }
-
-        function toggleBilmece() {
-            const cevap = document.getElementById('bilmece-cevap');
-            if (cevap.classList.contains('hidden')) {
-                cevap.classList.remove('hidden');
-            } else {
-                cevap.classList.add('hidden');
-            }
-        }
-    </script>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"7. Sınıf","courseTitle":"Peygamberimizin Hayatı","unitTitle":"1.ÜNİTE – Hicret'ten Önce Peygamberimiz","title":"3. İsra ve Miraç","subtitle":"Sevgili Peygamberimizin Mekke'den Kudüs'e gece yürüyüşü ve göğe yükseliş mucizesi.","mottoOrQuote":{"label":"Ayet Meali","text":"Bir gece, kendisine bazı ayetlerimizi gösterelim diye kulunu Mescid-i Haram’dan çevresini mübarek kıldığımız Mescid-i Aksa’ya götüren Allah eksikliklerden münezzehtir. O, gerçekten her şeyi işitmekte ve görmektedir.","source":"İsra Suresi, 1. ayet"}},"concepts":[{"term":"İsra","definition":"Hz. Muhammed’in Mekke’deki Mescid-i Haram’dan Kudüs’teki Mescid-i Aksa’ya Allah’ın izniyle gece götürülmesi olayıdır.","highlightKeyword":"gece götürülmesi","color":"amber"},{"term":"Miraç","definition":"Hz. Muhammed’in Mescid-i Aksa’dan göklere yükseltilerek Allah’ın ayetlerinin ve olağanüstü nimetlerinin gösterilmesi mucizesidir.","highlightKeyword":"göklere yükseltilerek","color":"emerald"},{"term":"Mescid-i Haram","definition":"Mekke'de bulunan ve Kabe'yi içine alan Müslümanların en kutsal mabedidir.","highlightKeyword":"en kutsal mabedidir","color":"sky"},{"term":"Mescid-i Aksa","definition":"Kudüs'te bulunan ve İslam'ın ilk kıblesi kabul edilen mübarek mescittir.","highlightKeyword":"ilk kıblesi","color":"rose"},{"term":"Hüzün Yılı","definition":"Hz. Muhammed'in hem amcası Ebu Talip'i hem de eşi Hz. Hatice'yi kaybettiği zorlu yıldır.","highlightKeyword":"zorlu yıldır","color":"violet"},{"term":"Taif","definition":"Peygamberimizin İslam'ı anlatmak için gittiği ancak zulüm ve taşlanmayla karşılaştığı şehirdir.","highlightKeyword":"taşlanmayla karşılaştığı","color":"orange"},{"term":"Mucize","definition":"Peygamberlerin Allah'ın izniyle gerçekleştirdiği insan aklını aciz bırakan olağanüstü olaylardır.","highlightKeyword":"olağanüstü olaylardır","color":"amber"},{"term":"Miraç Kandili","definition":"İsra ve miraç mucizelerinin gerçekleştiği geceye atfedilen mübarek kandil gecesidir.","highlightKeyword":"mübarek kandil gecesidir","color":"emerald"},{"term":"Amenerresulü","definition":"Miraç gecesinde Hz. Peygamber'e verilen Bakara suresinin son iki ayetidir.","highlightKeyword":"son iki ayetidir","color":"sky"},{"term":"Beytülmakdis","definition":"Mescid-i Aksa'nın diğer adı olup Kudüs'teki mukaddes mabedi ifade eder.","highlightKeyword":"Mescid-i Aksa'nın","color":"rose"}],"sections":[{"title":"1. İsra ve Miraç Olaylarının Anlamı","subtitle":"Gece yürüyüşü ve göğe yükseliş kavramlarının tanımı.","themeColor":"sky","items":[{"label":"İsra Olayının Tanımı","text":"İsra, Hz. Muhammed’in Mekke’de bulunan Mescid-i Haram’dan Kudüs’teki Mescid-i Aksa’ya Allah’ın izniyle götürülmesi olayına denir. Bu kelime sözlükte gece yürüyüşü anlamına gelmektedir.","highlightWords":["Mescid-i Haram’dan","Mescid-i Aksa’ya","gece yürüyüşü"]},{"label":"Miraç Olayının Tanımı","text":"Miraç ise isra olayının gerçekleştiği Recep ayının yirmi yedinci gecesinde meydana gelmiştir. Peygamber Efendimiz Mescid-i Aksa’dan göklere yükseltilerek ilahi ayetler ve nimetlerle şereflendirilmiştir.","highlightWords":["göklere yükseltilerek","ilahi ayetler"]},{"label":"Kur'an'daki Yeri","text":"Allah Teala isra mucizesini Kur'an-ı Kerim'de İsra suresinin ilk ayetiyle bildirmektedir. Ayette bu yolculuğun kulun Mescid-i Haram'dan Mescid-i Aksa'ya götürülmesiyle gerçekleştiği açıkça ifade edilmektedir.","highlightWords":["İsra suresinin ilk ayetiyle","Mescid-i Haram'dan"]},{"label":"Zaman Dilimi","text":"İsra ve miraç mucizeleri, Hz. Peygamber'in hayatında büyük üzüntüler yaşadığı Hüzün Yılı ve Taif olayından sonra gerçekleşmiştir. Bu zamanlama olayın manevi destek yönünü güçlendirmiştir.","highlightWords":["Hüzün Yılı","Taif olayından sonra"]}]},{"title":"2. Müşriklerin Tepkisi ve İmtihan","subtitle":"Peygamberimizin yaşadıklarını anlatması ve müşriklerin inkârı.","themeColor":"rose","items":[{"label":"Sabah Anlatılanlar","text":"Peygamber Efendimiz, isra ve miraç olaylarının gerçekleştiği gecenin sabahında yaşadıklarını Mekkelilere samimiyetle anlattı. Mekkeli Müslümanlar bu haberi hiç tereddüt etmeden tasdik ettiler.","highlightWords":["Mekkelilere samimiyetle","tasdik ettiler"]},{"label":"Müşriklerin Tutumu","text":"Müşrikler ise bu olağanüstü olayı kesin bir dille inkâr ettiler. Bir gecede Kudüs’e gidip gelmenin insan imkânlarıyla asla mümkün olmadığını iddia ederek alay etmeye çalıştılar.","highlightWords":["kesin bir dille inkâr","Kudüs’e gidip gelmenin"]},{"label":"Detaylı Sorular","text":"Müşriklerden daha önce Kudüs’e gitmiş ve Mescid-i Aksa’yı görmüş olanlar Peygamber Efendimiz'e sorular sordular. Mescid-i Aksa’nın kaç kapısı olduğu gibi detaylarla onu zorlamaya çalıştılar.","highlightWords":["Mescid-i Aksa’yı görmüş","kaç kapısı olduğu"]},{"label":"İlahi Yardım","text":"Cenab-ı Hak Hz. Peygamber ile Mescid-i Aksa arasındaki mesafeyi kaldırarak orayı gözünün önüne getirdi. Peygamberimiz ne sordularsaoraya bakarak doğru bir şekilde cevap verdi.","highlightWords":["Cenab-ı Hak"]}]},{"title":"3. Peygamberimize Sağlanan Manevi Destek","subtitle":"Zor dönemlerde gelen ilahi teselli ve moral.","themeColor":"violet","items":[{"label":"Manevi Moral","text":"Bu mucize Hüzün Yılı ve Taif’te yaşanan üzücü olaylardan sonra Hz. Muhammed’e büyük bir moral olmuştur. Müşriklerin eziyetlerine karşı Allah Teala peygamberine manevi destekte bulunmuştur.","highlightWords":["büyük bir moral","manevi destekte"]},{"label":"Müslümanların Durumu","text":"Müslümanlar da bu büyük mucize ile Allah’ın lütfunu ve yardımını yakından hissetmişlerdir. Peygamber Efendimiz'e olan saygı, sevgi ve bağlılıkları bu olaydan sonra daha da artmıştır.","highlightWords":["Allah’ın lütfunu","bağlılıkları"]},{"label":"Önceki Peygamberlerle Bağ","text":"İsra olayının Mescid-i Haram’dan başlayıp Kudüs’te noktalanması önceki peygamberlerin ümmetleriyle ortak bağa işaret eder. Bu durum Allah'ın tüm insanlığa aynı kaynaktan mesaj gönderdiğini hatırlatır.","highlightWords":["önceki peygamberlerin ümmetleriyle","ortak bağa"]},{"label":"Kandil Kutlamaları","text":"Müslümanlar isra ve miraç mucizelerinin gerçekleştiği mübarek geceyi her yıl Miraç Kandili olarak idrak ederler. Bu gecede camilerde ibadetler yapılarak dualar edilir ve manevi atmosfer yaşanır.","highlightWords":["Miraç Kandili","ibadetler yapılarak"]}]},{"title":"4. Miraç Gecesinin Hediyeleri ve İbadet","subtitle":"Miraç olayında ümmete verilen ilahi müjdeler.","themeColor":"amber","items":[{"label":"Beş Vakit Namaz","text":"Miraç olayında Hz. Peygamber’e ümmeti için en büyük hediye olarak beş vakit namaz farz kılınmıştır. Namaz, müminin miracı kabul edilerek Allah ile buluşma ve ibadet aracı olmuştur.","highlightWords":["beş vakit namaz","müminin miracı"]},{"label":"Amenerresulü Ayetleri","text":"Miraçta Peygamberimize verilen hediyelerden biri de Bakara suresinin son iki ayeti olan Amenerresulü'dür. Bu ayetler iman esaslarını ve Allah'a yönelişi en güzel şekilde özetlemektedir.","highlightWords":["Bakara suresinin son iki ayeti","Amenerresulü"]},{"label":"Bağışlanma Müjdesi","text":"Bu mübarek gecede bu ümmetten Allah’a şirk koşmadan ölen kimselerin günahlarının bağışlanacağı müjdesi verilmiştir. Bu müjde günah işleyen ancak tövbe eden kullar için büyük bir umut kaynağıdır.","highlightWords":["şirk koşmadan ölen","günahlarının bağışlanacağı"]},{"label":"Hadis Kaynağı","text":"Miraç gecesinde verilen bu üç önemli hediye sahih hadis kaynaklarında detaylıca yer alır. Müslim'in İman bölümünde rivayet edilen bu hadisler konunun sağlam dini dayanağını oluşturur.","highlightWords":["üç önemli hediye","Müslim"]}]}],"comparisonTable":{"title":"İsra ve Miraç Olaylarının Karşılaştırması","headers":["Ölçüt","İsra Olayı","Miraç Olayı"],"rows":[["Anlamı","Gece yürüyüşü anlamına gelir ve yatay hareketi ifade eder.","Göğe yükselme anlamına gelir ve dikey hareketi ifade eder."],["Mekânı","Mekke'deki Mescid-i Haram'dan Kudüs'teki Mescid-i Aksa'ya gerçekleşmiştir.","Mescid-i Aksa'dan başlayarak yedi kat göklere ve ötesine uzanmıştır."],["Verilen Hediyeler","Önceki peygamberlerin ortak mirası ve insanlığa evrensel mesaj sunmuştur.","Beş vakit namaz, Amenerresulü ve bağışlanma müjdesi verilmiştir."]]},"criticalPoints":[{"title":"İsra ve Miraç Farkı","description":"İsra Mekke'den Kudüs'e yapılan yatay gece yürüyüşüyken, Miraç Kudüs'ten göklere yapılan dikey yükseliştir."},{"title":"Müminlerin ve Müşriklerin Tavrı","description":"Müslümanlar Peygamberimizin sözlerini hiç tereddüt etmeden tasdik ederken, müşrikler inkâr edip sorularla sınamaya çalışmıştır."},{"title":"Zamanlama İlişkisi","description":"Bu büyük mucize Hüzün Yılı ve Taif sıkıntılarından hemen sonra gerçekleşerek Peygamberimize manevi moral olmuştur."},{"title":"En Büyük Hediye","description":"Miraç gecesinin en önemli hediyesi müminin miracı olan beş vakit namazın farz kılınmasıdır."}],"notebookNotes":[{"groupTitle":"İsra ve Miraç Kavramları","points":["İsra, Peygamberimizin Mescid-i Haram'dan Mescid-i Aksa'ya gece götürülmesidir.","Miraç, Mescid-i Aksa'dan göklere yükseltilerek ilahi nimetlerin gösterilmesi olayıdır.","Bu iki olay Allah'ın kudretini ve peygamberine verdiği desteği gösteren mucizelerdir."]},{"groupTitle":"Tepkiler ve Sonuçlar","points":["Mekkeli Müslümanlar olayı hemen tasdik ederken müşrikler inkâr etmiştir.","Müşrikler Mescid-i Aksa hakkında sorular sorarak Peygamberimizi sınamak istemiştir.","Allah Teala aradaki mesafeyi kaldırarak Peygamberimizin doğru cevap vermesini sağlamıştır."]},{"groupTitle":"Miraç Hediyeleri","points":["Miraç gecesinde ümmete beş vakit namaz farz kılınmıştır.","Bakara suresinin son iki ayeti olan Amenerresulü bu gecede verilmiştir.","Şirk koşmadan ölen müminlerin günahlarının bağışlanacağı müjdelenmiştir."]}],"footerQuote":"İsra ve Miraç, zorluklar karşısında sabreden inançlı kalplere inen ilahi rahmetin ve namazla kurulan ebedi bağın adıdır."}</script>
 </body>
 </html>

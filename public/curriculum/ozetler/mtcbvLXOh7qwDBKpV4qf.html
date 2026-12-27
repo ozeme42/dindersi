@@ -1,377 +1,395 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>7. Sınıf - Yeni Yurt Arayışı Özet</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- FontAwesome CDN -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Plus Jakarta Sans', 'sans-serif'],
-                        arabic: ['Amiri', 'serif'],
-                    },
-                    colors: {
-                        meb: {
-                            50: '#f0fdf4',
-                            100: '#dcfce7',
-                            500: '#10b981',
-                            700: '#047857',
-                            800: '#065f46',
-                            900: '#064e3b',
-                        }
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        .arabic-font { font-family: 'Amiri', serif; }
-        .board-card { transition: all 0.3s ease; }
-        .board-card:hover { transform: translateY(-3px); }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4. Yeni Yurt Arayışı — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
 </head>
-<body class="bg-slate-100 text-slate-800 font-sans antialiased min-h-screen pb-12 select-none">
-
-    <!-- HEADER / AKILLI TAHTA BAŞLIĞI -->
-    <header class="bg-gradient-to-r from-meb-900 via-meb-800 to-teal-900 text-white shadow-xl border-b-4 border-amber-400">
-        <div class="max-w-7xl mx-auto px-4 py-6 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row justify-between items-center gap-4">
-                <div class="flex items-center gap-4 text-center md:text-left">
-                    <div class="bg-white/10 p-4 rounded-2xl backdrop-blur-md border border-white/20 hidden sm:block">
-                        <i class="fa-solid fa-compass-drafting text-3xl text-amber-300"></i>
-                    </div>
-                    <div>
-                        <div class="flex flex-wrap gap-2 justify-center md:justify-start mb-1">
-                            <span class="bg-amber-400 text-slate-900 text-xs px-2.5 py-0.5 rounded-full font-bold uppercase tracking-wide">7. Sınıf</span>
-                            <span class="bg-emerald-700 text-emerald-100 text-xs px-2.5 py-0.5 rounded-full font-medium">Peygamberimizin Hayatı</span>
-                            <span class="bg-emerald-900/60 text-emerald-200 text-xs px-2.5 py-0.5 rounded-full border border-emerald-500/30">1. Ünite: Hicret'ten Önce Peygamberimiz</span>
-                        </div>
-                        <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">4. YENİ YURT ARAYIŞI</h1>
-                    </div>
-                </div>
-                <div class="bg-emerald-950/50 px-4 py-2 rounded-xl border border-emerald-500/30 text-right text-xs text-emerald-200 flex items-center gap-3">
-                    <i class="fa-solid fa-book-open text-amber-400 text-xl"></i>
-                    <div>
-                        <p class="font-semibold text-white">MEB Ders Kitabı</p>
-                        <p>Interaktif Konu Özeti</p>
-                    </div>
-                </div>
-            </div>
-        </div>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Peygamberimizin Hayatı</div>
+      <div class="title-area">
+        <div class="title-banner">4. Yeni Yurt Arayışı</div>
+        <div class="subtitle-banner">✨ Mekke&#39;deki baskıların ardından İslam&#39;ı yaymak ve güvenli bir liman bulmak amacıyla gerçekleştirilen yeni yurt arayışları ve Akabe Biatleri.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Hadis-i Şerif:</strong> “Ameller niyetlere göredir. Herkese ancak niyet ettiği şey vardır. Kimin hicreti Allah&#39;a ve Resulü&#39;ne yönelikse onun hicreti Allah&#39;a ve Resulü&#39;nedir.” <em>(Buhârî, Îmân, 41)</em></div>
     </header>
-
-    <!-- ANA İÇERİK -->
-    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8 space-y-8">
-
-        <!-- KAVRAM DURAĞI / TEMEL KAVRAMLAR -->
-        <section>
-            <div class="flex items-center gap-2 mb-4">
-                <i class="fa-solid fa-key text-meb-700 text-xl"></i>
-                <h2 class="text-xl font-bold text-slate-900">Temel Kavramlar</h2>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-                
-                <!-- Kavram 1 -->
-                <div class="board-card bg-white p-5 rounded-2xl shadow-sm border-l-4 border-emerald-500 border-y border-r border-slate-200">
-                    <div class="flex items-center justify-between mb-2">
-                        <span class="text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg">Kavram 1</span>
-                        <i class="fa-solid fa-route text-emerald-600"></i>
-                    </div>
-                    <h3 class="font-bold text-lg text-slate-900 mb-1">Hicret</h3>
-                    <p class="text-sm text-slate-600 leading-relaxed">
-                        Peygamberimizin ve Müslümanların Mekke'den Medine'ye göç etmelerine denir.
-                    </p>
-                </div>
-
-                <!-- Kavram 2 -->
-                <div class="board-card bg-white p-5 rounded-2xl shadow-sm border-l-4 border-amber-500 border-y border-r border-slate-200">
-                    <div class="flex items-center justify-between mb-2">
-                        <span class="text-xs font-bold text-amber-700 bg-amber-50 px-2.5 py-1 rounded-lg">Kavram 2</span>
-                        <i class="fa-solid fa-handshake text-amber-600"></i>
-                    </div>
-                    <h3 class="font-bold text-lg text-slate-900 mb-1">Biat</h3>
-                    <p class="text-sm text-slate-600 leading-relaxed">
-                        Söz verme, birinin hâkimiyetini kabul etme ve emirlerine bağlılığını bildirme demektir.
-                    </p>
-                </div>
-
-                <!-- Kavram 3 -->
-                <div class="board-card bg-white p-5 rounded-2xl shadow-sm border-l-4 border-blue-500 border-y border-r border-slate-200">
-                    <div class="flex items-center justify-between mb-2">
-                        <span class="text-xs font-bold text-blue-700 bg-blue-50 px-2.5 py-1 rounded-lg">Kavram 3</span>
-                        <i class="fa-solid fa-city text-blue-600"></i>
-                    </div>
-                    <h3 class="font-bold text-lg text-slate-900 mb-1">Yesrib &rarr; Medine</h3>
-                    <p class="text-sm text-slate-600 leading-relaxed">
-                        Medine'nin eski adı <strong>Yesrib</strong>'dir. Hicret'ten sonra <em>"Medinetü'r-Resul"</em> (Peygamber Şehri) denilmiş ve Medine adını almıştır.
-                    </p>
-                </div>
-
-                <!-- Kavram 4 -->
-                <div class="board-card bg-white p-5 rounded-2xl shadow-sm border-l-4 border-purple-500 border-y border-r border-slate-200">
-                    <div class="flex items-center justify-between mb-2">
-                        <span class="text-xs font-bold text-purple-700 bg-purple-50 px-2.5 py-1 rounded-lg">Kavram 4</span>
-                        <i class="fa-solid fa-location-dot text-purple-600"></i>
-                    </div>
-                    <h3 class="font-bold text-lg text-slate-900 mb-1">Akabe Vadisi</h3>
-                    <p class="text-sm text-slate-600 leading-relaxed">
-                        Mekke'de, Mescid-i Haram'a yaklaşık <strong>3 kilometre</strong> uzaklıkta bulunan bir vadidir.
-                    </p>
-                </div>
-
-            </div>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">10 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Hicret</span>
+                <div>Müslümanların Hz. Muhammed önderliğinde baskı ve zulümlerden kurtulmak amacıyla <mark>Mekke&#39;den Medine&#39;ye göç</mark> etmeleridir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Yesrib</span>
+                <div><mark>Medine şehrinin</mark> Hz. Muhammed&#39;in hicretinden önceki eski adıdır ve bu isim daha sonra Medinetü&#39;r-Resul olarak değiştirilmiştir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Medinetü&#39;r-Resul</span>
+                <div>Hicretten sonra Yesrib şehrine verilen ve <mark>Peygamber Şehri</mark> anlamına gelen güzel bir unvandır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Biat</span>
+                <div>Söz verme, birinin <mark>hâkimiyetini kabul etme</mark> ve emirlerine bağlılığını bildirme manasına gelen İslami bir terimdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Akabe</span>
+                <div>Mekke&#39;de <mark>Mescid-i Haram&#39;a</mark> üç kilometre kadar uzaklıkta bulunan ve Hz. Peygamber&#39;in Medinelilerle buluştuğu vadidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Birinci Akabe Biati</span>
+                <div>621 yılında <mark>Medineli on iki kişinin</mark> Hz. Muhammed&#39;e ahlaki ve dini konularda söz vererek biat etmeleridir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">İkinci Akabe Biati</span>
+                <div>622 yılında yetmiş beş Medineli Müslümanın katıldığı, Hz. Peygamber&#39;i koruma sözü verdikleri <mark>toplumsal antlaşmadır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Musab bin Umeyr</span>
+                <div>Hz. Muhammed tarafından Medine halkına İslam&#39;ı öğretmek ve tebliğ faaliyetlerini yürütmekle görevlendirilen <mark>ilk muallimdir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Tebliğ</span>
+                <div>Peygamberlerin Allah&#39;tan aldıkları <mark>ilahi mesajları</mark> insanlara hiçbir eksiltme yapmadan ulaştırma görevini ifade eder.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Panayır</span>
+                <div>Mekke döneminde dış bölgelerden insanların ticaret ve iletişim için geldiği, Hz. Peygamber&#39;in İslam&#39;ı anlattığı <mark>buluşma alanlarıdır</mark>.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Mekke&#39;de Zorlaşan Yaşam ve Yeni Arayışlar</div>
+        <p class="sec-sub">Müslümanların maruz kaldığı baskılar ve Hz. Peygamber&#39;in yeni yurt arayışı.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Baskıların Artması:</strong> Mekkeli müşrikler İsra ve Miraç mucizelerinden sonra Müslümanlara karşı uyguladıkları <mark>baskı ve zulümleri</mark> daha da artırdılar. Müslümanların inançlarını özgürce yaşama imkânı kalmadığı gibi can ve mal <mark>güvenlikleri de büyük bir tehlike altındaydı</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Tebliğ Kararlılığı:</strong> Yapılan bütün zulümlere ve tehditlere rağmen Hz. Peygamber <mark>davasından asla vazgeçmedi</mark>. Tebliğ vazifesine hiçbir <mark>tereddüt duymadan</mark> büyük bir cesaretle devam etti.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Panayır Ziyaretleri:</strong> Mekke&#39;de artan baskılar ve İslam&#39;ı dış bölgelere ulaştırma arzusu Hz. Muhammed&#39;i <mark>yeni yurt arayışlarına</mark> sevk etti. Bu sebeple Mekke dışından gelen insanların katıldığı <mark>panayırlara giderek</mark> onlara İslam&#39;ı anlattı.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Müşriklerin Engellemeleri:</strong> Hz. Muhammed panayırlarda insanlarla görüşüp İslam&#39;ı anlatırken Mekkeli müşrikler de onu <mark>yakından takip ediyorlardı</mark>. Müşrikler Peygamberimizin insanlara İslam&#39;ı anlatmasına ve bu davanın yayılmasına <mark>engel olmaya</mark> çalışıyorlardı.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Medine Yolunda İlk Adım: Akabe Görüşmeleri</div>
+        <p class="sec-sub">Medineli altı kişi ile başlayan tarihi görüşmeler ve İslam&#39;ın yayılışı.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Yesrib&#39;in Durumu:</strong> Medine&#39;nin Hicret&#39;ten önceki adı <mark>Yesrib idi</mark> ve Hicret sonrasında Peygamber Şehri anlamına gelen <mark>Medinetü&#39;r-Resul</mark> olarak anılmaya başlandı. İslam&#39;ın bu şehirde yayılmasında ve hicretin zemin hazırlanmasında Akabe&#39;de yapılan görüşmeler çok önemli bir yere sahiptir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Akabe Vadisi:</strong> Akabe, Mekke&#39;de <mark>Mescid-i Haram&#39;a</mark> yaklaşık üç kilometre uzaklıkta bulunan mütevazı bir vadidir. Hz. Muhammed 620 yılında bu vadide Mekke&#39;ye gelen <mark>Medineli altı kişiye</mark> İslam&#39;ı anlatmış ve onlar da Müslüman olmuşlardır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>İlk Temas ve Sözleşme:</strong> Müslüman olan altı Medineli genç <mark>ertesi yıl aynı yerde buluşmak</mark> üzere Peygamber Efendimize söz vererek memleketlerine döndüler. Medineli altı kişi ile Peygamberimiz arasında geçen bu ilk buluşma <mark>Akabe Görüşmesi</mark> olarak tarihe geçti.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Arkadaşlarına Anlattılar:</strong> Müslüman olan bu altı kişi Medine&#39;ye döndüklerinde <mark>yakın arkadaşlarına</mark> Hz. Muhammed&#39;i ve İslam&#39;ın güzelliklerini anlattılar. Bu samimi anlatımlar sayesinde Medine&#39;de İslam&#39;a olan <mark>ilgi hızla artmaya</mark> başladı.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Birinci Akabe Biati ve Musab bin Umeyr</div>
+        <p class="sec-sub">On iki kişinin biat etmesi ve Medine&#39;ye gönderilen ilk muallim.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>On İki Kişilik Grup:</strong> 621 yılında aralarında ilk görüşmedeki altı kişinin de bulunduğu <mark>on iki kişilik bir grup</mark> Akabe&#39;de Hz. Muhammed ile <mark>yeniden bir araya geldi</mark>. Bu heyet İslam&#39;ın temel ilkelerini yaşayacaklarına dair Peygamberimize söz verdiler.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Biat Şartları:</strong> Müslümanlar <mark>Allah&#39;a ortak koşmayacaklarına</mark>, hırsızlık ve iffetsizlik yapmayacaklarına dair söz verdiler. Ayrıca insanlara iftira atmayacaklarına ve Allah&#39;ın emir ve yasaklarına bağlı kalacaklarına yemin ederek <mark>biat ettiler</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Tarihi Biat:</strong> İslam tarihinde gerçekleşen bu anlamlı ve önemli olaya <mark>Birinci Akabe Biati</mark> adı verilmektedir. Bu biat ile Müslümanlar dinî ve ahlaki konularda Hz. Peygamber&#39;e <mark>bağlılıklarını</mark> açıkça ifade etmişlerdir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Musab bin Umeyr&#39;in Görevi:</strong> Hz. Muhammed Medine halkına İslam&#39;ı anlatması ve öğretmesi için <mark>Musab bin Umeyr&#39;i</mark> özel olarak görevlendirdi. Musab bin Umeyr bir yıl boyunca yaptığı başarılı <mark>tebliğ faaliyetleriyle</mark> İslamiyet&#39;in Medine&#39;de hızla yayılmasını sağladı.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. İkinci Akabe Biati ve Hicret Kararı</div>
+        <p class="sec-sub">Yetmiş beş kişinin katıldığı büyük antlaşma ve Medine&#39;ye göç süreci.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Yetmiş Beş Kişilik Heyet:</strong> 622 yılında Medineli Müslümanlardan oluşan <mark>yetmiş beş kişilik</mark> kalabalık bir grup Peygamber Efendimiz ile görüşmek için Mekke&#39;ye geldi. Akabe&#39;de buluşan bu vefalı grup Peygamberimizi ve Mekkeli Müslümanları <mark>kendi şehirlerine davet ettiler</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Canları Gibi Koruma Sözü:</strong> Medineli Müslümanlar Hz. Muhammed&#39;i kendi <mark>canları gibi koruyacaklarına</mark> ve ona her türlü desteği vereceklerine söz verdiler. Ayrıca iyiliği emredip hakkı savunacaklarına ve her şartta kendisine <mark>itaat edeceklerine</mark> dair yemin ettiler.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Toplumsal Sözleşme:</strong> Birinci Akabe Biati&#39;nde daha çok <mark>bireysel dini konular</mark> ele alınırken İkinci Akabe Biati&#39;nde <mark>toplumsal ve siyasi sorumluluklar</mark> öne çıktı. Bu biat İslam devletinin kurulması yolunda atılan en büyük ve en kritik adımlardan biri oldu.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Hicretin Başlaması:</strong> Hz. Muhammed İkinci Akabe Biati sonrasında Müslümanların <mark>Medine&#39;ye göç etmelerine</mark> izin verdi. Bunun üzerine Müslümanlar <mark>küçük gruplar hâlinde</mark> gizli bir şekilde Medine&#39;ye hicret etmeye başladılar.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Birinci ve İkinci Akabe Biatlerinin Karşılaştırması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Karşılaştırma Ölçütü</th><th>Birinci Akabe Biati</th><th>İkinci Akabe Biati</th></tr></thead>
+              <tbody><tr><td>Gerçekleştiği Yıl</td><td>Miladi 621 yılında gerçekleşmiştir.</td><td>Miladi 622 yılında gerçekleşmiştir.</td></tr><tr><td>Katılımcı Sayısı</td><td>On iki kişilik Müslüman heyet katılmıştır.</td><td>Yetmiş beş kişilik kalabalık grup katılmıştır.</td></tr><tr><td>Verilen Sözlerin Niteliği</td><td>Dini ve bireysel ahlaki kuralları kapsar.</td><td>Toplumsal koruma ve siyasi desteği kapsar.</td></tr><tr><td>Sonrasındaki Gelişme</td><td>Musab bin Umeyr Medine&#39;ye öğretmen olarak gönderilmiştir.</td><td>Müslümanların Medine&#39;ye gizli hicreti başlamıştır.</td></tr></tbody>
+            </table>
+          </div>
         </section>
-
-        <!-- YENİ YURT ARAYIŞININ NEDENLERİ -->
-        <section class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200">
-            <div class="flex items-center gap-3 mb-6 border-b border-slate-100 pb-4">
-                <div class="bg-red-100 text-red-600 p-3 rounded-xl">
-                    <i class="fa-solid fa-triangle-exclamation text-xl"></i>
-                </div>
-                <div>
-                    <h2 class="text-xl font-bold text-slate-900">Hz. Muhammed'i (s.a.v.) Yeni Yurt Arayışına Yönelten Sebepler</h2>
-                    <p class="text-xs text-slate-500">Mekke'de artan baskılar ve tebliğ arzusu</p>
-                </div>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 flex gap-4 items-start">
-                    <div class="bg-red-500 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold flex-shrink-0">1</div>
-                    <div>
-                        <h4 class="font-bold text-slate-900 mb-1">Baskı ve Zulümlerin Artması</h4>
-                        <p class="text-sm text-slate-600">İsra ve Miraç mucizelerinden sonra Mekkeli müşriklerin Müslümanlara karşı baskı ve tehditlerini iyice artırması.</p>
-                    </div>
-                </div>
-
-                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 flex gap-4 items-start">
-                    <div class="bg-red-500 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold flex-shrink-0">2</div>
-                    <div>
-                        <h4 class="font-bold text-slate-900 mb-1">Güvenliğin Kalmaması</h4>
-                        <p class="text-sm text-slate-600">Müslümanların dinlerini özgürce yaşama imkânının kalmaması, can ve mal güvenliklerinin tehlikeye girmesi.</p>
-                    </div>
-                </div>
-
-                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 flex gap-4 items-start">
-                    <div class="bg-red-500 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold flex-shrink-0">3</div>
-                    <div>
-                        <h4 class="font-bold text-slate-900 mb-1">İslam'ı Yayma Arzusu</h4>
-                        <p class="text-sm text-slate-600">İslam'ı Mekke dışındaki bölgelere ulaştırma arzusu. Hz. Peygamber panayırlara katılarak dışarıdan gelenlere İslam'ı anlatmıştır.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- KRONOLOJİK ADIMLAR: AKABE GÖRÜŞMELERİ VE BİATLERİ -->
-        <section class="bg-gradient-to-br from-slate-900 to-meb-900 text-white rounded-3xl p-6 sm:p-8 shadow-lg">
-            <div class="flex items-center gap-3 mb-8">
-                <div class="bg-amber-400 text-slate-900 p-3 rounded-xl font-bold">
-                    <i class="fa-solid fa-timeline text-xl"></i>
-                </div>
-                <div>
-                    <h2 class="text-xl sm:text-2xl font-bold">İslam'ın Medine'de Yayılışı: Akabe Biatleri Süreci</h2>
-                    <p class="text-xs text-emerald-300">Medine'ye hicretin zeminini hazırlayan tarihsel süreç</p>
-                </div>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative">
-                
-                <!-- Adım 1 -->
-                <div class="bg-white/10 backdrop-blur-md p-5 rounded-2xl border border-white/10 flex flex-col justify-between">
-                    <div>
-                        <div class="flex justify-between items-center mb-3">
-                            <span class="bg-amber-400 text-slate-900 font-extrabold text-sm px-3 py-1 rounded-full">620 Yılı</span>
-                            <i class="fa-solid fa-users text-amber-300 text-xl"></i>
-                        </div>
-                        <h3 class="font-bold text-lg text-amber-300 mb-2">İlk Görüşme</h3>
-                        <p class="text-sm text-slate-200 leading-relaxed mb-4">
-                            Hz. Muhammed (s.a.v.), Mekke'ye gelen <strong>6 Medineliye</strong> Akabe'de İslam'ı anlattı. Bu kişiler Müslüman oldu ve ertesi yıl aynı yerde buluşmak üzere söz verdiler.
-                        </p>
-                    </div>
-                    <div class="text-xs bg-black/20 p-2.5 rounded-xl border border-white/5 text-slate-300">
-                        <i class="fa-solid fa-circle-info text-amber-400 mr-1"></i> Medine'ye dönüp Hz. Peygamber'i yakınlarına anlattılar.
-                    </div>
-                </div>
-
-                <!-- Adım 2 -->
-                <div class="bg-white/10 backdrop-blur-md p-5 rounded-2xl border border-white/10 flex flex-col justify-between">
-                    <div>
-                        <div class="flex justify-between items-center mb-3">
-                            <span class="bg-emerald-400 text-slate-900 font-extrabold text-sm px-3 py-1 rounded-full">621 Yılı</span>
-                            <i class="fa-solid fa-file-contract text-emerald-300 text-xl"></i>
-                        </div>
-                        <h3 class="font-bold text-lg text-emerald-300 mb-2">1. Akabe Biati</h3>
-                        <p class="text-sm text-slate-200 leading-relaxed mb-4">
-                            <strong>12 Medineli</strong> Akabe'de buluştu. Allah'a ortak koşmayacaklarına, hırsızlık ve iffetsizlik yapmayacaklarına, iftira atmayacaklarına, emirlere uyacaklarına biat ettiler.
-                        </p>
-                    </div>
-                    <div class="text-xs bg-emerald-950/60 p-2.5 rounded-xl border border-emerald-500/30 text-emerald-200">
-                        <i class="fa-solid fa-user-graduate text-emerald-400 mr-1"></i> <strong>Musab bin Umeyr (r.a.)</strong> Medine'ye öğretmen olarak görevlendirildi.
-                    </div>
-                </div>
-
-                <!-- Adım 3 -->
-                <div class="bg-white/10 backdrop-blur-md p-5 rounded-2xl border border-white/10 flex flex-col justify-between">
-                    <div>
-                        <div class="flex justify-between items-center mb-3">
-                            <span class="bg-teal-300 text-slate-900 font-extrabold text-sm px-3 py-1 rounded-full">622 Yılı</span>
-                            <i class="fa-solid fa-shield-halved text-teal-300 text-xl"></i>
-                        </div>
-                        <h3 class="font-bold text-lg text-teal-300 mb-2">2. Akabe Biati</h3>
-                        <p class="text-sm text-slate-200 leading-relaxed mb-4">
-                            <strong>75 kişilik</strong> Medineli grup, Peygamberimizi canları gibi koruyacaklarına, her türlü desteği vereceklerine, itaat edeceklerine söz verip onları Medine'ye davet ettiler.
-                        </p>
-                    </div>
-                    <div class="text-xs bg-teal-950/60 p-2.5 rounded-xl border border-teal-500/30 text-teal-200">
-                        <i class="fa-solid fa-door-open text-teal-300 mr-1"></i> Hicret izni verildi, Müslümanlar gizlice Medine'ye hicret etmeye başladı.
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- AKABE BİATLERİ KARŞILAŞTIRMASI -->
-        <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
-            
-            <div class="bg-white p-6 rounded-3xl shadow-sm border border-slate-200 flex flex-col justify-between">
-                <div>
-                    <div class="flex items-center gap-3 mb-4">
-                        <span class="p-2 bg-emerald-100 text-emerald-700 rounded-xl font-bold text-sm">1. Biat</span>
-                        <h3 class="font-bold text-slate-900 text-lg">Bireysel ve Dinî Nitellikli Sözler</h3>
-                    </div>
-                    <ul class="space-y-2.5 text-sm text-slate-600">
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-600"></i> Allah'a ortak koşmamak</li>
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-600"></i> Hırsızlık yapmamak</li>
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-600"></i> İffetsizlik yapmamak</li>
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-600"></i> İnsanlara iftira atmamak</li>
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-600"></i> Allah'ın emir ve yasaklarına uymak</li>
-                    </ul>
-                </div>
-                <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-semibold text-emerald-800 bg-emerald-50 p-3 rounded-xl">
-                    📌 Özellik: Hz. Peygamber Medinelilerden <strong>dinî konularda bireysel</strong> sözler almıştır.
-                </div>
-            </div>
-
-            <div class="bg-white p-6 rounded-3xl shadow-sm border border-slate-200 flex flex-col justify-between">
-                <div>
-                    <div class="flex items-center gap-3 mb-4">
-                        <span class="p-2 bg-teal-100 text-teal-700 rounded-xl font-bold text-sm">2. Biat</span>
-                        <h3 class="font-bold text-slate-900 text-lg">Toplumsal ve Siyasi Nitellikli Sözler</h3>
-                    </div>
-                    <ul class="space-y-2.5 text-sm text-slate-600">
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-600"></i> Hz. Peygamber'i ve Müslümanları Medine'ye davet etmek</li>
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-600"></i> Onları kendi canları gibi korumak</li>
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-600"></i> Her türlü desteği vermek</li>
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-600"></i> İyiliği emredip hakkı savunmak ve itaat etmek</li>
-                    </ul>
-                </div>
-                <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-semibold text-teal-800 bg-teal-50 p-3 rounded-xl">
-                    📌 Özellik: Hz. Peygamber Medinelilerden daha çok <strong>toplumsal konularda</strong> sözler almıştır.
-                </div>
-            </div>
-
-        </section>
-
-        <!-- HADİS-İ ŞERİF KUTUSU -->
-        <section class="bg-gradient-to-r from-amber-500/10 via-emerald-500/10 to-teal-500/10 p-1 rounded-3xl border-2 border-emerald-600/30 shadow-md">
-            <div class="bg-white p-6 sm:p-8 rounded-[22px]">
-                <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-100">
-                    <div class="flex items-center gap-2">
-                        <span class="bg-emerald-800 text-white p-2 rounded-lg text-xs font-bold uppercase tracking-wider">
-                            <i class="fa-solid fa-quote-left mr-1"></i> Bir Hadis Öğreniyorum
-                        </span>
-                    </div>
-                    <span class="text-xs font-semibold text-slate-400">Buhârî, "İman", 41</span>
-                </div>
-
-                <!-- Arapça Font Görünümü -->
-                <div class="text-center my-4">
-                    <p class="arabic-font text-2xl sm:text-3xl text-emerald-950 leading-loose font-bold" dir="rtl">
-                        «إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى...»
-                    </p>
-                </div>
-
-                <!-- Türkçe Meali -->
-                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200">
-                    <p class="text-slate-800 italic text-base sm:text-lg leading-relaxed text-center font-medium">
-                        "Ameller niyetlere göredir. Herkese ancak niyet ettiği şey vardır. Kimin hicreti Allah’a ve Resulü’ne yönelikse onun hicreti Allah’a ve Resulü’nedir. Kimin de hicreti elde edeceği bir dünyalıktan dolayı ise onun hicreti, hicret ettiği şeyedir."
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- AKILDA KALICI PÜF NOKTA VE SINAV İPUCU -->
-        <section class="bg-amber-50 border-2 border-amber-300 rounded-3xl p-6 flex flex-col md:flex-row items-start md:items-center gap-5">
-            <div class="bg-amber-400 text-slate-900 p-4 rounded-2xl font-black text-2xl flex-shrink-0">
-                💡 Unutmayalım!
-            </div>
-            <div class="space-y-2 text-sm text-slate-800">
-                <p>
-                    <strong>Musab bin Umeyr (r.a.) Rolü:</strong> 1. Akabe Biati'nden sonra Medine halkına İslam'ı öğretmek üzere görevlendirilmiş ve 1 yıl içinde İslam'ın Medine'de hızla yayılmasını sağlamıştır.
-                </p>
-                <p>
-                    <strong>Akabe Biatlerinin Önemi:</strong> Akabe Biatleri, İslam'ın Mekke dışına yayılmasını sağlamış ve Müslümanların can/mal güvenliği içinde yaşayacakları Medine'ye <strong>Hicret'in zeminini hazırlamıştır.</strong>
-                </p>
-            </div>
-        </section>
-
-        <!-- ETKİNLİK SINIFFLANDIRMASI (HİCRET'İN SEBEPLERİ) -->
-        <section class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200">
-            <h3 class="font-bold text-slate-900 text-lg mb-4 flex items-center gap-2">
-                <i class="fa-solid fa-list-check text-meb-700"></i>
-                Hicret'i Gerekli Kılan Sebeplerin Sınıflandırılması
-            </h3>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                
-                <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200">
-                    <div class="font-bold text-emerald-900 mb-2 flex items-center gap-2">
-                        <i class="fa-solid fa-kaaba text-emerald-700"></i> Dinî Sebepler
-                    </div>
-                    <ul class="text-xs text-slate-700 space-y-1.5 list-disc pl-4">
-                        <li>İnançları özgürce yaşama imkânının kalmaması.</li>
-                        <li>İslam'ı Mekke dışındaki bölgelere yayma arzusu.</li>
-                        <li>Tebliğ vazifesini engelsiz sürdürme isteği.</li>
-                    </ul>
-                </div>
-
-                <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200">
-                    <div class="font-bold text-amber-900 mb-2 flex items-center gap-2">
-                        <i class="fa-solid fa-coins text-amber-700"></i> Ekonomik Sebepler
-                    </div>
-                    <ul class="text-xs text-slate-700 space-y-1.5 list-disc pl-4">
-                        <li>Müslümanların mal güvenliklerinin tehlikede olması.</li>
-                        <li>Müşriklerin baskıları nedeniyle ticaret ve geçim imkânlarının kısıtlanması.</li>
-                    </ul>
-                </div>
-
-                <div class="p-4 rounded-2xl bg-blue-50 border border-blue-200">
-                    <div class="font-bold text-blue-900 mb-2 flex items-center gap-2">
-                        <i class="fa-solid fa-users text-blue-700"></i> Sosyal Sebepler
-                    </div>
-                    <ul class="text-xs text-slate-700 space-y-1.5 list-disc pl-4">
-                        <li>Müslümanların can güvenliklerinin olmaması.</li>
-                        <li>Mekke'nin yaşanması zor bir şehir hâline gelmesi.</li>
-                        <li>Medineli Müslümanların daveti ve koruma taahhüdü.</li>
-                    </ul>
-                </div>
-
-            </div>
-        </section>
-
-    </main>
-
-    <!-- FOOTER -->
-    <footer class="max-w-7xl mx-auto px-4 mt-12 text-center text-xs text-slate-500">
-        <p>© MEB Din Kültürü ve Ahlak Bilgisi - Akıllı Tahta İnteraktif Ders Materyali</p>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Yesrib ve Medine Adı:</strong> Yesrib şehrinin adı Hicret&#39;ten sonra Peygamber Şehri anlamına gelen Medinetü&#39;r-Resul olarak değiştirilmiş ve daha sonra Medine adıyla anılmıştır.</div><div class="trap-card"><strong>Biatlerin İçerik Farkı:</strong> Birinci Akabe Biati&#39;nde daha çok bireysel ahlaki kurallar ve ibadetler konuşulurken, İkinci Akabe Biati&#39;nde koruma ve savunma gibi toplumsal konular yer almıştır.</div><div class="trap-card"><strong>Musab bin Umeyr&#39;in Rolü:</strong> Musab bin Umeyr İslam&#39;ı öğretmek amacıyla Medine&#39;ye ilk gönderilen muallimdir ve onun çalışmaları ikinci biatin zeminini hazırlamıştır.</div><div class="trap-card"><strong>Yeni Yurt Arayışının Temel Sebebi:</strong> Mekke&#39;de artan baskılar ve zulümler nedeniyle can ve mal güvenliği kalmayan Müslümanlar için yeni bir yurt arayışı zorunlu hâle gelmiştir.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“İslam&#39;ı yaşamak ve yaymak için gösterilen sabırlı gayretler, tarihin akışını değiştiren kutlu bir medeniyetin temelini atmıştır.”</em></div>
     </footer>
-
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"7. Sınıf","courseTitle":"Peygamberimizin Hayatı","unitTitle":"1.ÜNİTE – Hicret'ten Önce Peygamberimiz","title":"4. Yeni Yurt Arayışı","subtitle":"Mekke'deki baskıların ardından İslam'ı yaymak ve güvenli bir liman bulmak amacıyla gerçekleştirilen yeni yurt arayışları ve Akabe Biatleri.","mottoOrQuote":{"label":"Hadis-i Şerif","text":"Ameller niyetlere göredir. Herkese ancak niyet ettiği şey vardır. Kimin hicreti Allah'a ve Resulü'ne yönelikse onun hicreti Allah'a ve Resulü'nedir.","source":"Buhârî, Îmân, 41"}},"concepts":[{"term":"Hicret","definition":"Müslümanların Hz. Muhammed önderliğinde baskı ve zulümlerden kurtulmak amacıyla Mekke'den Medine'ye göç etmeleridir.","highlightKeyword":"Mekke'den Medine'ye göç","color":"amber"},{"term":"Yesrib","definition":"Medine şehrinin Hz. Muhammed'in hicretinden önceki eski adıdır ve bu isim daha sonra Medinetü'r-Resul olarak değiştirilmiştir.","highlightKeyword":"Medine şehrinin","color":"emerald"},{"term":"Medinetü'r-Resul","definition":"Hicretten sonra Yesrib şehrine verilen ve Peygamber Şehri anlamına gelen güzel bir unvandır.","highlightKeyword":"Peygamber Şehri","color":"sky"},{"term":"Biat","definition":"Söz verme, birinin hâkimiyetini kabul etme ve emirlerine bağlılığını bildirme manasına gelen İslami bir terimdir.","highlightKeyword":"hâkimiyetini kabul etme","color":"rose"},{"term":"Akabe","definition":"Mekke'de Mescid-i Haram'a üç kilometre kadar uzaklıkta bulunan ve Hz. Peygamber'in Medinelilerle buluştuğu vadidir.","highlightKeyword":"Mescid-i Haram'a","color":"violet"},{"term":"Birinci Akabe Biati","definition":"621 yılında Medineli on iki kişinin Hz. Muhammed'e ahlaki ve dini konularda söz vererek biat etmeleridir.","highlightKeyword":"Medineli on iki kişinin","color":"orange"},{"term":"İkinci Akabe Biati","definition":"622 yılında yetmiş beş Medineli Müslümanın katıldığı, Hz. Peygamber'i koruma sözü verdikleri toplumsal antlaşmadır.","highlightKeyword":"toplumsal antlaşmadır","color":"amber"},{"term":"Musab bin Umeyr","definition":"Hz. Muhammed tarafından Medine halkına İslam'ı öğretmek ve tebliğ faaliyetlerini yürütmekle görevlendirilen ilk muallimdir.","highlightKeyword":"ilk muallimdir","color":"emerald"},{"term":"Tebliğ","definition":"Peygamberlerin Allah'tan aldıkları ilahi mesajları insanlara hiçbir eksiltme yapmadan ulaştırma görevini ifade eder.","highlightKeyword":"ilahi mesajları","color":"sky"},{"term":"Panayır","definition":"Mekke döneminde dış bölgelerden insanların ticaret ve iletişim için geldiği, Hz. Peygamber'in İslam'ı anlattığı buluşma alanlarıdır.","highlightKeyword":"buluşma alanlarıdır","color":"rose"}],"sections":[{"title":"1. Mekke'de Zorlaşan Yaşam ve Yeni Arayışlar","subtitle":"Müslümanların maruz kaldığı baskılar ve Hz. Peygamber'in yeni yurt arayışı.","themeColor":"sky","items":[{"label":"Baskıların Artması","text":"Mekkeli müşrikler İsra ve Miraç mucizelerinden sonra Müslümanlara karşı uyguladıkları baskı ve zulümleri daha da artırdılar. Müslümanların inançlarını özgürce yaşama imkânı kalmadığı gibi can ve mal güvenlikleri de büyük bir tehlike altındaydı.","highlightWords":["baskı ve zulümleri","güvenlikleri de büyük bir tehlike altındaydı"]},{"label":"Tebliğ Kararlılığı","text":"Yapılan bütün zulümlere ve tehditlere rağmen Hz. Peygamber davasından asla vazgeçmedi. Tebliğ vazifesine hiçbir tereddüt duymadan büyük bir cesaretle devam etti.","highlightWords":["davasından asla vazgeçmedi","tereddüt duymadan"]},{"label":"Panayır Ziyaretleri","text":"Mekke'de artan baskılar ve İslam'ı dış bölgelere ulaştırma arzusu Hz. Muhammed'i yeni yurt arayışlarına sevk etti. Bu sebeple Mekke dışından gelen insanların katıldığı panayırlara giderek onlara İslam'ı anlattı.","highlightWords":["yeni yurt arayışlarına","panayırlara giderek"]},{"label":"Müşriklerin Engellemeleri","text":"Hz. Muhammed panayırlarda insanlarla görüşüp İslam'ı anlatırken Mekkeli müşrikler de onu yakından takip ediyorlardı. Müşrikler Peygamberimizin insanlara İslam'ı anlatmasına ve bu davanın yayılmasına engel olmaya çalışıyorlardı.","highlightWords":["yakından takip ediyorlardı","engel olmaya"]}]},{"title":"2. Medine Yolunda İlk Adım: Akabe Görüşmeleri","subtitle":"Medineli altı kişi ile başlayan tarihi görüşmeler ve İslam'ın yayılışı.","themeColor":"rose","items":[{"label":"Yesrib'in Durumu","text":"Medine'nin Hicret'ten önceki adı Yesrib idi ve Hicret sonrasında Peygamber Şehri anlamına gelen Medinetü'r-Resul olarak anılmaya başlandı. İslam'ın bu şehirde yayılmasında ve hicretin zemin hazırlanmasında Akabe'de yapılan görüşmeler çok önemli bir yere sahiptir.","highlightWords":["Yesrib idi","Medinetü'r-Resul"]},{"label":"Akabe Vadisi","text":"Akabe, Mekke'de Mescid-i Haram'a yaklaşık üç kilometre uzaklıkta bulunan mütevazı bir vadidir. Hz. Muhammed 620 yılında bu vadide Mekke'ye gelen Medineli altı kişiye İslam'ı anlatmış ve onlar da Müslüman olmuşlardır.","highlightWords":["Mescid-i Haram'a","Medineli altı kişiye"]},{"label":"İlk Temas ve Sözleşme","text":"Müslüman olan altı Medineli genç ertesi yıl aynı yerde buluşmak üzere Peygamber Efendimize söz vererek memleketlerine döndüler. Medineli altı kişi ile Peygamberimiz arasında geçen bu ilk buluşma Akabe Görüşmesi olarak tarihe geçti.","highlightWords":["ertesi yıl aynı yerde buluşmak","Akabe Görüşmesi"]},{"label":"Arkadaşlarına Anlattılar","text":"Müslüman olan bu altı kişi Medine'ye döndüklerinde yakın arkadaşlarına Hz. Muhammed'i ve İslam'ın güzelliklerini anlattılar. Bu samimi anlatımlar sayesinde Medine'de İslam'a olan ilgi hızla artmaya başladı.","highlightWords":["yakın arkadaşlarına","ilgi hızla artmaya"]}]},{"title":"3. Birinci Akabe Biati ve Musab bin Umeyr","subtitle":"On iki kişinin biat etmesi ve Medine'ye gönderilen ilk muallim.","themeColor":"violet","items":[{"label":"On İki Kişilik Grup","text":"621 yılında aralarında ilk görüşmedeki altı kişinin de bulunduğu on iki kişilik bir grup Akabe'de Hz. Muhammed ile yeniden bir araya geldi. Bu heyet İslam'ın temel ilkelerini yaşayacaklarına dair Peygamberimize söz verdiler.","highlightWords":["on iki kişilik bir grup","yeniden bir araya geldi"]},{"label":"Biat Şartları","text":"Müslümanlar Allah'a ortak koşmayacaklarına, hırsızlık ve iffetsizlik yapmayacaklarına dair söz verdiler. Ayrıca insanlara iftira atmayacaklarına ve Allah'ın emir ve yasaklarına bağlı kalacaklarına yemin ederek biat ettiler.","highlightWords":["Allah'a ortak koşmayacaklarına","biat ettiler"]},{"label":"Tarihi Biat","text":"İslam tarihinde gerçekleşen bu anlamlı ve önemli olaya Birinci Akabe Biati adı verilmektedir. Bu biat ile Müslümanlar dinî ve ahlaki konularda Hz. Peygamber'e bağlılıklarını açıkça ifade etmişlerdir.","highlightWords":["Birinci Akabe Biati","bağlılıklarını"]},{"label":"Musab bin Umeyr'in Görevi","text":"Hz. Muhammed Medine halkına İslam'ı anlatması ve öğretmesi için Musab bin Umeyr'i özel olarak görevlendirdi. Musab bin Umeyr bir yıl boyunca yaptığı başarılı tebliğ faaliyetleriyle İslamiyet'in Medine'de hızla yayılmasını sağladı.","highlightWords":["Musab bin Umeyr'i","tebliğ faaliyetleriyle"]}]},{"title":"4. İkinci Akabe Biati ve Hicret Kararı","subtitle":"Yetmiş beş kişinin katıldığı büyük antlaşma ve Medine'ye göç süreci.","themeColor":"amber","items":[{"label":"Yetmiş Beş Kişilik Heyet","text":"622 yılında Medineli Müslümanlardan oluşan yetmiş beş kişilik kalabalık bir grup Peygamber Efendimiz ile görüşmek için Mekke'ye geldi. Akabe'de buluşan bu vefalı grup Peygamberimizi ve Mekkeli Müslümanları kendi şehirlerine davet ettiler.","highlightWords":["yetmiş beş kişilik","kendi şehirlerine davet ettiler"]},{"label":"Canları Gibi Koruma Sözü","text":"Medineli Müslümanlar Hz. Muhammed'i kendi canları gibi koruyacaklarına ve ona her türlü desteği vereceklerine söz verdiler. Ayrıca iyiliği emredip hakkı savunacaklarına ve her şartta kendisine itaat edeceklerine dair yemin ettiler.","highlightWords":["canları gibi koruyacaklarına","itaat edeceklerine"]},{"label":"Toplumsal Sözleşme","text":"Birinci Akabe Biati'nde daha çok bireysel dini konular ele alınırken İkinci Akabe Biati'nde toplumsal ve siyasi sorumluluklar öne çıktı. Bu biat İslam devletinin kurulması yolunda atılan en büyük ve en kritik adımlardan biri oldu.","highlightWords":["bireysel dini konular","toplumsal ve siyasi sorumluluklar"]},{"label":"Hicretin Başlaması","text":"Hz. Muhammed İkinci Akabe Biati sonrasında Müslümanların Medine'ye göç etmelerine izin verdi. Bunun üzerine Müslümanlar küçük gruplar hâlinde gizli bir şekilde Medine'ye hicret etmeye başladılar.","highlightWords":["Medine'ye göç etmelerine","küçük gruplar hâlinde"]}]}],"comparisonTable":{"title":"Birinci ve İkinci Akabe Biatlerinin Karşılaştırması","headers":["Karşılaştırma Ölçütü","Birinci Akabe Biati","İkinci Akabe Biati"],"rows":[["Gerçekleştiği Yıl","Miladi 621 yılında gerçekleşmiştir.","Miladi 622 yılında gerçekleşmiştir."],["Katılımcı Sayısı","On iki kişilik Müslüman heyet katılmıştır.","Yetmiş beş kişilik kalabalık grup katılmıştır."],["Verilen Sözlerin Niteliği","Dini ve bireysel ahlaki kuralları kapsar.","Toplumsal koruma ve siyasi desteği kapsar."],["Sonrasındaki Gelişme","Musab bin Umeyr Medine'ye öğretmen olarak gönderilmiştir.","Müslümanların Medine'ye gizli hicreti başlamıştır."]]},"criticalPoints":[{"title":"Yesrib ve Medine Adı","description":"Yesrib şehrinin adı Hicret'ten sonra Peygamber Şehri anlamına gelen Medinetü'r-Resul olarak değiştirilmiş ve daha sonra Medine adıyla anılmıştır."},{"title":"Biatlerin İçerik Farkı","description":"Birinci Akabe Biati'nde daha çok bireysel ahlaki kurallar ve ibadetler konuşulurken, İkinci Akabe Biati'nde koruma ve savunma gibi toplumsal konular yer almıştır."},{"title":"Musab bin Umeyr'in Rolü","description":"Musab bin Umeyr İslam'ı öğretmek amacıyla Medine'ye ilk gönderilen muallimdir ve onun çalışmaları ikinci biatin zeminini hazırlamıştır."},{"title":"Yeni Yurt Arayışının Temel Sebebi","description":"Mekke'de artan baskılar ve zulümler nedeniyle can ve mal güvenliği kalmayan Müslümanlar için yeni bir yurt arayışı zorunlu hâle gelmiştir."}],"notebookNotes":[{"groupTitle":"Yeni Yurt Arayışının Sebepleri","points":["Mekkeli müşriklerin Müslümanlara uyguladığı baskı ve zulümlerin artması.","Müslümanların can, mal ve inanç güvenliklerinin tamamen tehlikeye girmesi.","İslam dini mesajını Mekke dışındaki insanlara ulaştırma isteği."]},{"groupTitle":"Akabe Biatleri Özet Notları","points":["Akabe, Mekke yakınlarında Medinelilerle buluşulan tarihi bir vadidir.","Birinci Akabe Biati ile on iki kişi dine bağlılık sözü vermiştir.","Musab bin Umeyr Medine'ye öğretmen olarak gönderilerek İslam yayılmıştır.","İkinci Akabe Biati ile yetmiş beş kişi Peygamberimizi koruma sözü vermiştir.","İkinci biat sonrasında Müslümanlar küçük gruplar hâlinde Medine'ye göç etmiştir."]},{"groupTitle":"Hicret Öncesi Medine Hazırlıkları","points":["Medine'nin eski adı Yesrib olup hicret sonrasında Medinetü'r-Resul denilmiştir.","Mekke'deki panayırlar İslam'ı farklı bölgelerden gelen insanlara anlatmak için fırsat olmuştur.","Medineli Müslümanlar Peygamberimizi kendi canları gibi koruyacaklarına söz vermişlerdir."]}],"footerQuote":"İslam'ı yaşamak ve yaymak için gösterilen sabırlı gayretler, tarihin akışını değiştiren kutlu bir medeniyetin temelini atmıştır."}</script>
 </body>
 </html>

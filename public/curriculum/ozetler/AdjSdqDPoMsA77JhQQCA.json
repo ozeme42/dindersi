@@ -1,0 +1,308 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "topic",
+    "header": {
+      "grade": "7. Sınıf",
+      "courseTitle": "Peygamberimizin Hayatı",
+      "unitTitle": "3.ÜNİTE – Rehberim Peygamberim",
+      "title": "1. Peygamberimizin Hayatında Sabır",
+      "subtitle": "Peygamberimizin hayatındaki örnek sabır anlayışı, musibetler karşısındaki metaneti ve sabrın hayatımıza rehberliği.",
+      "mottoOrQuote": {
+        "label": "Ayet Meali",
+        "text": "Kim sabrederse, Allah ona dayanma gücü verir. Kimseye sabırdan daha hayırlı ve daha geniş bir ikram verilmemiştir.",
+        "source": "Buhârî, Cenâiz 31"
+      }
+    },
+    "concepts": [
+      {
+        "term": "Sabır",
+        "definition": "Sözlükte engellemek ve hapsetmek anlamına gelir. Terim olarak üzüntü, başa gelen sıkıntı ve belalar karşısında direnç göstermektir.",
+        "highlightKeyword": "direnç göstermektir",
+        "color": "amber"
+      },
+      {
+        "term": "Cahiliye Dönemi",
+        "definition": "Arap Yarımadası'nın İslamiyet'ten önceki dönemi olup bilgi, düzen ve barıştan uzak; adaletin olmadığı, zulmün yoğun olduğu dönemdir.",
+        "highlightKeyword": "adaletin olmadığı",
+        "color": "emerald"
+      },
+      {
+        "term": "Hilfülfudul",
+        "definition": "Arap toplumunda zayıf ve güçsüzlerin korunması, zulmün önlenmesi amacıyla kurulan ve Peygamberimizin de üyesi olduğu barış birliğidir.",
+        "highlightKeyword": "barış birliğidir",
+        "color": "sky"
+      },
+      {
+        "term": "Muhammedülesmin",
+        "definition": "Güvenilen, hıyanet etmeyen ve sözünde duran anlamlarına gelir. Hz. Muhammed'e ahlakının güzelliği sebebiyle güvenilen unvanı verilmiştir.",
+        "highlightKeyword": "Güvenilen",
+        "color": "rose"
+      },
+      {
+        "term": "Tevekkül",
+        "definition": "İnsanın yapacağı işlerde elinden geleni tam olarak yerine getirip her türlü tedbiri aldıktan sonra sonucu Allah'tan beklemesidir.",
+        "highlightKeyword": "sonucu Allah'tan beklemesidir",
+        "color": "violet"
+      },
+      {
+        "term": "Es-Sabur",
+        "definition": "Cezalandırma konusunda acele edip lütfuyla muamele eden ve günahkarların kâfatını zayi etmeyen Allah'ın güzel isimlerinden biridir.",
+        "highlightKeyword": "lütfuyla muamele eden",
+        "color": "orange"
+      },
+      {
+        "term": "Musibet",
+        "definition": "İnsanın hayatı boyunca karşılaştığı hastalık, yoksulluk, sevdiklerinin kaybı ve benzeri sıkıntılı durumların genel adıdır.",
+        "highlightKeyword": "sıkıntılı durumların",
+        "color": "amber"
+      },
+      {
+        "term": "Metanet",
+        "definition": "Zorluklar ve acılar karşısında sarsılmadan, ümitsizliğe kapılmadan güçlü ve dirençli durma iradesini ortaya koymaktır.",
+        "highlightKeyword": "dirençli durma",
+        "color": "emerald"
+      },
+      {
+        "term": "Boykot",
+        "definition": "İslamiyet'in ilk dönemlerinde Müslümanların bir mahallede abluka altına alınarak temel ihtiyaçlardan mahrum bırakıldığı üç yıllık süreçtir.",
+        "highlightKeyword": "üç yıllık süreçtir",
+        "color": "sky"
+      },
+      {
+        "term": "Taif Olayı",
+        "definition": "Peygamberimizin İslam'ı anlatmak üzere gittiği Taif şehrinde Sakif kabilesi tarafından taşlandığı ve sabırla karşıladığı olaydır.",
+        "highlightKeyword": "taşlandığı",
+        "color": "rose"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Sabır Kavramı ve Önemi",
+        "subtitle": "Sabrın sözlük ve terim anlamları ile hayatımızdaki yeri.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "Sabrın Anlamı",
+            "text": "Sabır sözlükte engellemek, hapsetmek ve güçlü olmak demektir. Terim olarak ise üzüntü, sıkıntı ve belalar karşısında direnç göstermek anlamına gelir.",
+            "highlightWords": [
+              "direnç göstermek",
+              "engellemek"
+            ]
+          },
+          {
+            "label": "Olgunlaşma Süreci",
+            "text": "İnsan hayatı boyunca hastalık, yoksulluk ve sevdiklerinin kaybı gibi zorluklarla karşılaşır. Sabır, insanın olgunlaşmasını sağlar ve karşısına çıkan engellerle mücadele yeteneğini artırır.",
+            "highlightWords": [
+              "olgunlaşmasını",
+              "mücadele yeteneğini"
+            ]
+          },
+          {
+            "label": "Allah'ın Sevgisi",
+            "text": "Sabırlı olmak hedeflerimize odaklanmamızı ve yılmadan gayret göstermemizi sağlar. Bununla beraber Allah'ın sevgisini kazanmaya da vesile olur.",
+            "highlightWords": [
+              "hedeflerimize",
+              "Allah'ın sevgisini"
+            ]
+          },
+          {
+            "label": "Es-Sabur İsmi",
+            "text": "Es-Sabur, cezalandırma konusunda acele etmeyip lütfuyla muamele eden demektir. Allah sabredenleri sever ve iyi işler yapanların mükâfatını zayi etmez.",
+            "highlightWords": [
+              "lütfuyla",
+              "mükâfatını zayi etmez"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Peygamberimizin Hayatında Sabır Örnekleri",
+        "subtitle": "Hz. Muhammed'in zorluklar karşısındaki örnek duruşu.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "Yetim ve Öksüz Büyüme",
+            "text": "Hz. Muhammed anne karnındayken babasını, altı yaşına geldiğinde ise annesini kaybetmiştir. Yetim ve öksüz büyüyen Peygamberimiz hayatı boyunca birçok zorlukla karşılaşmış ve sabretmiştir.",
+            "highlightWords": [
+              "yetim ve öksüz",
+              "sabretmiştir"
+            ]
+          },
+          {
+            "label": "Cahiliye Dönemi Mücadelesi",
+            "text": "Ahlaki bozulmanın yoğun olduğu Cahiliye Dönemi'nde yaşayan Hz. Muhammed kendi kişiliğini muhafaza etmiştir. Ahlakının güzelliği sayesinde kendisine Muhammedülesmin denmiştir.",
+            "highlightWords": [
+              "kişiliğini muhafaza",
+              "Muhammedülesmin"
+            ]
+          },
+          {
+            "label": "Hilfülfudul Birliği",
+            "text": "Gençliğinde Hilfülfudul birliğine dâhil olan Peygamberimiz toplumdaki ahlaki yozlaşmaya karşı mücadele etmiştir. Böylece sabırlı olmanın kötülükler karşısında tepkisiz kalmamak olduğunu göstermiştir.",
+            "highlightWords": [
+              "Hilfülfudul",
+              "tepkisiz kalmamak"
+            ]
+          },
+          {
+            "label": "Evlat Acısı ve Metanet",
+            "text": "Peygamberimiz kızı Fatıma dışındaki bütün çocuklarını kendisinden önce kaybetmiştir. Oğlu İbrahim'in vefatında ağlamanın sabra engel olmadığını, kalbin hüzünleneceğini ancak razı olunacak şeylerin söyleneceğini belirtmiştir.",
+            "highlightWords": [
+              "sabra engel olmadığını"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Müşriklerin Eziyetleri ve Boykot Süreci",
+        "subtitle": "İslam'ın yayılış sürecinde göğüs gerilen büyük sıkıntılar.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Müşriklerin Saldırıları",
+            "text": "Putperestliğin yaygın olduğu toplumda İslam'ı anlatan Peygamberimiz hakaret ve zulümlere maruz kalmıştır. Kâbe'de namaz kılarken başına deve işkembesi konulmuş ve alay edilmiştir.",
+            "highlightWords": [
+              "hakaret ve zulümlere",
+              "deve işkembesi"
+            ]
+          },
+          {
+            "label": "Yakın Akraba Düşmanlığı",
+            "text": "Peygamberimize düşmanlık edenler arasında amcası Ebu Leheb ve karısı Ümmü Cemil de vardır. Yollarına dikenler atan ve kapısına çöp döken bu kişiler hakkında Tebbet suresi nazil olmuştur.",
+            "highlightWords": [
+              "Ebu Leheb",
+              "Tebbet suresi"
+            ]
+          },
+          {
+            "label": "Boykot Süreci",
+            "text": "Müslümanlar üç yıl devam eden boykot sürecinde bir mahallede abluka altına alınmıştır. Temel ihtiyaçlarını bile karşılayamayacak durumda bırakılan Müslümanlara Peygamberimiz sabrı ile örnek olmuştur.",
+            "highlightWords": [
+              "boykot süreci",
+              "abluka altına"
+            ]
+          },
+          {
+            "label": "İmtihan Bilinci",
+            "text": "Peygamberimiz ve ashabı hayatın bir imtihan olduğu bilinciyle hareket etmişlerdir. Korku, açlık ve mallardan eksiltilme gibi denemeler karşısında sabredenler müjdelenmiştir.",
+            "highlightWords": [
+              "imtihan olduğu"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. İbadetlerde ve Sosyal Hayatta Sabır",
+        "subtitle": "İbadetlerin sürdürülmesinde ve insan ilişkilerinde sabırlı olmak.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "İbadetleri Sürdürmek",
+            "text": "Sabır sadece musibetlere karşı değil, ibadetleri yerine getirirken de gereklidir. Namaz, oruç ve hac gibi ibadetler sabırla yapılabilir; Allah katında en sevilen amel az da olsa devamlı olanıdır.",
+            "highlightWords": [
+              "ibadetleri yerine getirirken",
+              "devamlı olanıdır"
+            ]
+          },
+          {
+            "label": "Oruç ve Sabır",
+            "text": "Oruç ibadeti insanı sabır konusunda eğitir ve olgunlaştırır. Peygamberimiz orucun sabrın yarısı olduğunu belirterek bu ibadetin sabırla olan kuvvetli bağını vurgulamıştır.",
+            "highlightWords": [
+              "eğitir ve olgunlaştırır"
+            ]
+          },
+          {
+            "label": "Sosyal Hayatta Sabır",
+            "text": "Peygamberimiz insanlarla ilişkilerinde de sabırlı davranmış ve öfkeyle hareket etmemiştir. Mescitte uygunsuz hareket eden bedeviye hoşgörüyle yaklaşmış ve kolaylaştırıcı olmayı öğütlemiştir.",
+            "highlightWords": [
+              "kolaylaştırıcı"
+            ]
+          },
+          {
+            "label": "Taif'te Sabır ve Dua",
+            "text": "Taif'te Sakif kabilesi tarafından taşlanan Peygamberimiz canı yandığı hâlde sabretmiştir. Onlara beddua etmek yerine Allah'ım Sakif'e hidayet et diyerek dua etmiştir.",
+            "highlightWords": [
+              "Taif'te",
+              "hidayet et"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Sabır Türleri ve Uygulama Alanları",
+      "headers": [
+        "Sabır Türü",
+        "Uygulama Alanı",
+        "Örnek Durum"
+      ],
+      "rows": [
+        [
+          "Musibetlere Karşı Sabır",
+          "Hastalık, yoksulluk ve sevdiklerinin kaybı gibi hayatın zorluklarına karşı direnmek.",
+          "Evlat acısı ve boykot sürecinde metanetli durmak."
+        ],
+        [
+          "İbadetlere Karşı Sabır",
+          "Namaz, oruç ve hac gibi ilahi emirleri yerine getirmede kararlı olmak.",
+          "Günde beş vakit namazı ve ramazan orucunu aksatmamak."
+        ],
+        [
+          "Kötülüklere Karşı Sabır",
+          "Müşriklerin eziyetleri ve sosyal ilişkilerde karşılaşılan haksızlıklarla mücadele etmek.",
+          "Taif'te taşlandığında Sakif kabilesine dua etmek."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "İlk Anda Gösterilen Sabır",
+        "description": "Esas sabır musibetin ilk başa geldiği anda gösterilendir; sonradan gösterilen sabır ise bir tür teselli bulma halidir."
+      },
+      {
+        "title": "Sabır ve Atalet Ayrımı",
+        "description": "Sabır kötülükler karşısında pasif kalmak veya tepkisiz durmak değildir; aksine haksızlıkla mücadele etme direncidir."
+      },
+      {
+        "title": "İbadette Devamlılık",
+        "description": "İbadetlerde sabır sadece zorluklara katlanmak değil, az da olsa amelleri sürekli bir şekilde sürdürmektir."
+      },
+      {
+        "title": "Zorluklarla Mücadele Bilinci",
+        "description": "Peygamberimiz hayatı boyunca karşılaştığı sıkıntılara teslim olmamış, her zaman aktif bir mücadele ortaya koymuştur."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Sabrın Temel Esasları",
+        "points": [
+          "Sabır, sıkıntılar karşısında direnç göstermek ve ümitsizliğe kapılmamaktır.",
+          "Peygamberimiz hayatı boyunca karşılaştığı zorlukları sabırla aşmıştır.",
+          "Esas sabır, musibetin ilk başa geldiği anda gösterilen sabırdır."
+        ]
+      },
+      {
+        "groupTitle": "Sabrın Çeşitleri ve Sonuçları",
+        "points": [
+          "Sabır sadece musibetlere karşı değil, ibadetleri yerine getirirken de gereklidir.",
+          "Oruç ibadeti sabrın yarısı olarak nitelendirilmiş ve insanı eğitmiştir.",
+          "Peygamberimiz insan ilişkilerinde kolaylaştırıcı olmuş, öfkesine hâkim olmuştur."
+        ]
+      },
+      {
+        "groupTitle": "Toplumsal ve Manevi Hayat",
+        "points": [
+          "Dünya hayatı bir imtihan yeridir ve mümin her şeyin Allah'tan geldiğini bilir.",
+          "Güçlü kimse insanları güreşte yenen değil öfke anında kendine hâkim olandır."
+        ]
+      }
+    ],
+    "footerQuote": "Sabır, insanı olgunlaştıran, zorluklar karşısında direncimizi artıran ve Allah'ın sevgisini kazandıran en güzel erdemdir."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>1. Peygamberimizin Hayatında Sabır — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 7. Sınıf<br/>Peygamberimizin Hayatı</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">1. Peygamberimizin Hayatında Sabır</div>\n        <div class=\"subtitle-banner\">✨ Peygamberimizin hayatındaki örnek sabır anlayışı, musibetler karşısındaki metaneti ve sabrın hayatımıza rehberliği.</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Ayet Meali:</strong> “Kim sabrederse, Allah ona dayanma gücü verir. Kimseye sabırdan daha hayırlı ve daha geniş bir ikram verilmemiştir.” <em>(Buhârî, Cenâiz 31)</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">10 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Sabır</span>\n                <div>Sözlükte engellemek ve hapsetmek anlamına gelir. Terim olarak üzüntü, başa gelen sıkıntı ve belalar karşısında <mark>direnç göstermektir</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Cahiliye Dönemi</span>\n                <div>Arap Yarımadası&#39;nın İslamiyet&#39;ten önceki dönemi olup bilgi, düzen ve barıştan uzak; <mark>adaletin olmadığı</mark>, zulmün yoğun olduğu dönemdir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Hilfülfudul</span>\n                <div>Arap toplumunda zayıf ve güçsüzlerin korunması, zulmün önlenmesi amacıyla kurulan ve Peygamberimizin de üyesi olduğu <mark>barış birliğidir</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Muhammedülesmin</span>\n                <div><mark>Güvenilen</mark>, hıyanet etmeyen ve sözünde duran anlamlarına gelir. Hz. Muhammed&#39;e ahlakının güzelliği sebebiyle <mark>güvenilen</mark> unvanı verilmiştir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Tevekkül</span>\n                <div>İnsanın yapacağı işlerde elinden geleni tam olarak yerine getirip her türlü tedbiri aldıktan sonra <mark>sonucu Allah&#39;tan beklemesidir</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Es-Sabur</span>\n                <div>Cezalandırma konusunda acele edip <mark>lütfuyla muamele eden</mark> ve günahkarların kâfatını zayi etmeyen Allah&#39;ın güzel isimlerinden biridir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Musibet</span>\n                <div>İnsanın hayatı boyunca karşılaştığı hastalık, yoksulluk, sevdiklerinin kaybı ve benzeri <mark>sıkıntılı durumların</mark> genel adıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Metanet</span>\n                <div>Zorluklar ve acılar karşısında sarsılmadan, ümitsizliğe kapılmadan güçlü ve <mark>dirençli durma</mark> iradesini ortaya koymaktır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Boykot</span>\n                <div>İslamiyet&#39;in ilk dönemlerinde Müslümanların bir mahallede abluka altına alınarak temel ihtiyaçlardan mahrum bırakıldığı <mark>üç yıllık süreçtir</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Taif Olayı</span>\n                <div>Peygamberimizin İslam&#39;ı anlatmak üzere gittiği Taif şehrinde Sakif kabilesi tarafından <mark>taşlandığı</mark> ve sabırla karşıladığı olaydır.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. Sabır Kavramı ve Önemi</div>\n        <p class=\"sec-sub\">Sabrın sözlük ve terim anlamları ile hayatımızdaki yeri.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>Sabrın Anlamı:</strong> Sabır sözlükte <mark>engellemek</mark>, hapsetmek ve güçlü olmak demektir. Terim olarak ise üzüntü, sıkıntı ve belalar karşısında <mark>direnç göstermek</mark> anlamına gelir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>Olgunlaşma Süreci:</strong> İnsan hayatı boyunca hastalık, yoksulluk ve sevdiklerinin kaybı gibi zorluklarla karşılaşır. Sabır, insanın <mark>olgunlaşmasını</mark> sağlar ve karşısına çıkan engellerle <mark>mücadele yeteneğini</mark> artırır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Allah&#39;ın Sevgisi:</strong> Sabırlı olmak <mark>hedeflerimize</mark> odaklanmamızı ve yılmadan gayret göstermemizi sağlar. Bununla beraber <mark>Allah&#39;ın sevgisini</mark> kazanmaya da vesile olur.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Es-Sabur İsmi:</strong> Es-Sabur, cezalandırma konusunda acele etmeyip <mark>lütfuyla</mark> muamele eden demektir. Allah sabredenleri sever ve iyi işler yapanların <mark>mükâfatını zayi etmez</mark>.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. Peygamberimizin Hayatında Sabır Örnekleri</div>\n        <p class=\"sec-sub\">Hz. Muhammed&#39;in zorluklar karşısındaki örnek duruşu.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>Yetim ve Öksüz Büyüme:</strong> Hz. Muhammed anne karnındayken babasını, altı yaşına geldiğinde ise annesini kaybetmiştir. <mark>Yetim ve öksüz</mark> büyüyen Peygamberimiz hayatı boyunca birçok zorlukla karşılaşmış ve <mark>sabretmiştir</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>Cahiliye Dönemi Mücadelesi:</strong> Ahlaki bozulmanın yoğun olduğu Cahiliye Dönemi&#39;nde yaşayan Hz. Muhammed kendi <mark>kişiliğini muhafaza</mark> etmiştir. Ahlakının güzelliği sayesinde kendisine <mark>Muhammedülesmin</mark> denmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>Hilfülfudul Birliği:</strong> Gençliğinde <mark>Hilfülfudul</mark> birliğine dâhil olan Peygamberimiz toplumdaki ahlaki yozlaşmaya karşı mücadele etmiştir. Böylece sabırlı olmanın kötülükler karşısında <mark>tepkisiz kalmamak</mark> olduğunu göstermiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>Evlat Acısı ve Metanet:</strong> Peygamberimiz kızı Fatıma dışındaki bütün çocuklarını kendisinden önce kaybetmiştir. Oğlu İbrahim&#39;in vefatında ağlamanın <mark>sabra engel olmadığını</mark>, kalbin hüzünleneceğini ancak razı olunacak şeylerin söyleneceğini belirtmiştir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. Müşriklerin Eziyetleri ve Boykot Süreci</div>\n        <p class=\"sec-sub\">İslam&#39;ın yayılış sürecinde göğüs gerilen büyük sıkıntılar.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>Müşriklerin Saldırıları:</strong> Putperestliğin yaygın olduğu toplumda İslam&#39;ı anlatan Peygamberimiz <mark>hakaret ve zulümlere</mark> maruz kalmıştır. Kâbe&#39;de namaz kılarken başına <mark>deve işkembesi</mark> konulmuş ve alay edilmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Yakın Akraba Düşmanlığı:</strong> Peygamberimize düşmanlık edenler arasında amcası <mark>Ebu Leheb</mark> ve karısı Ümmü Cemil de vardır. Yollarına dikenler atan ve kapısına çöp döken bu kişiler hakkında <mark>Tebbet suresi</mark> nazil olmuştur.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>Boykot Süreci:</strong> Müslümanlar üç yıl devam eden <mark>boykot süreci</mark>nde bir mahallede <mark>abluka altına</mark> alınmıştır. Temel ihtiyaçlarını bile karşılayamayacak durumda bırakılan Müslümanlara Peygamberimiz sabrı ile örnek olmuştur.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>İmtihan Bilinci:</strong> Peygamberimiz ve ashabı hayatın bir <mark>imtihan olduğu</mark> bilinciyle hareket etmişlerdir. Korku, açlık ve mallardan eksiltilme gibi denemeler karşısında sabredenler müjdelenmiştir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. İbadetlerde ve Sosyal Hayatta Sabır</div>\n        <p class=\"sec-sub\">İbadetlerin sürdürülmesinde ve insan ilişkilerinde sabırlı olmak.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>İbadetleri Sürdürmek:</strong> Sabır sadece musibetlere karşı değil, <mark>ibadetleri yerine getirirken</mark> de gereklidir. Namaz, oruç ve hac gibi ibadetler sabırla yapılabilir; Allah katında en sevilen amel az da olsa <mark>devamlı olanıdır</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Oruç ve Sabır:</strong> Oruç ibadeti insanı sabır konusunda <mark>eğitir ve olgunlaştırır</mark>. Peygamberimiz orucun sabrın yarısı olduğunu belirterek bu ibadetin sabırla olan kuvvetli bağını vurgulamıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Sosyal Hayatta Sabır:</strong> Peygamberimiz insanlarla ilişkilerinde de sabırlı davranmış ve öfkeyle hareket etmemiştir. Mescitte uygunsuz hareket eden bedeviye hoşgörüyle yaklaşmış ve <mark>kolaylaştırıcı</mark> olmayı öğütlemiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>Taif&#39;te Sabır ve Dua:</strong> <mark>Taif&#39;te</mark> Sakif kabilesi tarafından taşlanan Peygamberimiz canı yandığı hâlde sabretmiştir. Onlara beddua etmek yerine Allah&#39;ım Sakif&#39;e <mark>hidayet et</mark> diyerek dua etmiştir.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 Sabır Türleri ve Uygulama Alanları</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>Sabır Türü</th><th>Uygulama Alanı</th><th>Örnek Durum</th></tr></thead>\n              <tbody><tr><td>Musibetlere Karşı Sabır</td><td>Hastalık, yoksulluk ve sevdiklerinin kaybı gibi hayatın zorluklarına karşı direnmek.</td><td>Evlat acısı ve boykot sürecinde metanetli durmak.</td></tr><tr><td>İbadetlere Karşı Sabır</td><td>Namaz, oruç ve hac gibi ilahi emirleri yerine getirmede kararlı olmak.</td><td>Günde beş vakit namazı ve ramazan orucunu aksatmamak.</td></tr><tr><td>Kötülüklere Karşı Sabır</td><td>Müşriklerin eziyetleri ve sosyal ilişkilerde karşılaşılan haksızlıklarla mücadele etmek.</td><td>Taif&#39;te taşlandığında Sakif kabilesine dua etmek.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>İlk Anda Gösterilen Sabır:</strong> Esas sabır musibetin ilk başa geldiği anda gösterilendir; sonradan gösterilen sabır ise bir tür teselli bulma halidir.</div><div class=\"trap-card\"><strong>Sabır ve Atalet Ayrımı:</strong> Sabır kötülükler karşısında pasif kalmak veya tepkisiz durmak değildir; aksine haksızlıkla mücadele etme direncidir.</div><div class=\"trap-card\"><strong>İbadette Devamlılık:</strong> İbadetlerde sabır sadece zorluklara katlanmak değil, az da olsa amelleri sürekli bir şekilde sürdürmektir.</div><div class=\"trap-card\"><strong>Zorluklarla Mücadele Bilinci:</strong> Peygamberimiz hayatı boyunca karşılaştığı sıkıntılara teslim olmamış, her zaman aktif bir mücadele ortaya koymuştur.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“Sabır, insanı olgunlaştıran, zorluklar karşısında direncimizi artıran ve Allah&#39;ın sevgisini kazandıran en güzel erdemdir.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"topic\",\"header\":{\"grade\":\"7. Sınıf\",\"courseTitle\":\"Peygamberimizin Hayatı\",\"unitTitle\":\"3.ÜNİTE – Rehberim Peygamberim\",\"title\":\"1. Peygamberimizin Hayatında Sabır\",\"subtitle\":\"Peygamberimizin hayatındaki örnek sabır anlayışı, musibetler karşısındaki metaneti ve sabrın hayatımıza rehberliği.\",\"mottoOrQuote\":{\"label\":\"Ayet Meali\",\"text\":\"Kim sabrederse, Allah ona dayanma gücü verir. Kimseye sabırdan daha hayırlı ve daha geniş bir ikram verilmemiştir.\",\"source\":\"Buhârî, Cenâiz 31\"}},\"concepts\":[{\"term\":\"Sabır\",\"definition\":\"Sözlükte engellemek ve hapsetmek anlamına gelir. Terim olarak üzüntü, başa gelen sıkıntı ve belalar karşısında direnç göstermektir.\",\"highlightKeyword\":\"direnç göstermektir\",\"color\":\"amber\"},{\"term\":\"Cahiliye Dönemi\",\"definition\":\"Arap Yarımadası'nın İslamiyet'ten önceki dönemi olup bilgi, düzen ve barıştan uzak; adaletin olmadığı, zulmün yoğun olduğu dönemdir.\",\"highlightKeyword\":\"adaletin olmadığı\",\"color\":\"emerald\"},{\"term\":\"Hilfülfudul\",\"definition\":\"Arap toplumunda zayıf ve güçsüzlerin korunması, zulmün önlenmesi amacıyla kurulan ve Peygamberimizin de üyesi olduğu barış birliğidir.\",\"highlightKeyword\":\"barış birliğidir\",\"color\":\"sky\"},{\"term\":\"Muhammedülesmin\",\"definition\":\"Güvenilen, hıyanet etmeyen ve sözünde duran anlamlarına gelir. Hz. Muhammed'e ahlakının güzelliği sebebiyle güvenilen unvanı verilmiştir.\",\"highlightKeyword\":\"Güvenilen\",\"color\":\"rose\"},{\"term\":\"Tevekkül\",\"definition\":\"İnsanın yapacağı işlerde elinden geleni tam olarak yerine getirip her türlü tedbiri aldıktan sonra sonucu Allah'tan beklemesidir.\",\"highlightKeyword\":\"sonucu Allah'tan beklemesidir\",\"color\":\"violet\"},{\"term\":\"Es-Sabur\",\"definition\":\"Cezalandırma konusunda acele edip lütfuyla muamele eden ve günahkarların kâfatını zayi etmeyen Allah'ın güzel isimlerinden biridir.\",\"highlightKeyword\":\"lütfuyla muamele eden\",\"color\":\"orange\"},{\"term\":\"Musibet\",\"definition\":\"İnsanın hayatı boyunca karşılaştığı hastalık, yoksulluk, sevdiklerinin kaybı ve benzeri sıkıntılı durumların genel adıdır.\",\"highlightKeyword\":\"sıkıntılı durumların\",\"color\":\"amber\"},{\"term\":\"Metanet\",\"definition\":\"Zorluklar ve acılar karşısında sarsılmadan, ümitsizliğe kapılmadan güçlü ve dirençli durma iradesini ortaya koymaktır.\",\"highlightKeyword\":\"dirençli durma\",\"color\":\"emerald\"},{\"term\":\"Boykot\",\"definition\":\"İslamiyet'in ilk dönemlerinde Müslümanların bir mahallede abluka altına alınarak temel ihtiyaçlardan mahrum bırakıldığı üç yıllık süreçtir.\",\"highlightKeyword\":\"üç yıllık süreçtir\",\"color\":\"sky\"},{\"term\":\"Taif Olayı\",\"definition\":\"Peygamberimizin İslam'ı anlatmak üzere gittiği Taif şehrinde Sakif kabilesi tarafından taşlandığı ve sabırla karşıladığı olaydır.\",\"highlightKeyword\":\"taşlandığı\",\"color\":\"rose\"}],\"sections\":[{\"title\":\"1. Sabır Kavramı ve Önemi\",\"subtitle\":\"Sabrın sözlük ve terim anlamları ile hayatımızdaki yeri.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"Sabrın Anlamı\",\"text\":\"Sabır sözlükte engellemek, hapsetmek ve güçlü olmak demektir. Terim olarak ise üzüntü, sıkıntı ve belalar karşısında direnç göstermek anlamına gelir.\",\"highlightWords\":[\"direnç göstermek\",\"engellemek\"]},{\"label\":\"Olgunlaşma Süreci\",\"text\":\"İnsan hayatı boyunca hastalık, yoksulluk ve sevdiklerinin kaybı gibi zorluklarla karşılaşır. Sabır, insanın olgunlaşmasını sağlar ve karşısına çıkan engellerle mücadele yeteneğini artırır.\",\"highlightWords\":[\"olgunlaşmasını\",\"mücadele yeteneğini\"]},{\"label\":\"Allah'ın Sevgisi\",\"text\":\"Sabırlı olmak hedeflerimize odaklanmamızı ve yılmadan gayret göstermemizi sağlar. Bununla beraber Allah'ın sevgisini kazanmaya da vesile olur.\",\"highlightWords\":[\"hedeflerimize\",\"Allah'ın sevgisini\"]},{\"label\":\"Es-Sabur İsmi\",\"text\":\"Es-Sabur, cezalandırma konusunda acele etmeyip lütfuyla muamele eden demektir. Allah sabredenleri sever ve iyi işler yapanların mükâfatını zayi etmez.\",\"highlightWords\":[\"lütfuyla\",\"mükâfatını zayi etmez\"]}]},{\"title\":\"2. Peygamberimizin Hayatında Sabır Örnekleri\",\"subtitle\":\"Hz. Muhammed'in zorluklar karşısındaki örnek duruşu.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"Yetim ve Öksüz Büyüme\",\"text\":\"Hz. Muhammed anne karnındayken babasını, altı yaşına geldiğinde ise annesini kaybetmiştir. Yetim ve öksüz büyüyen Peygamberimiz hayatı boyunca birçok zorlukla karşılaşmış ve sabretmiştir.\",\"highlightWords\":[\"yetim ve öksüz\",\"sabretmiştir\"]},{\"label\":\"Cahiliye Dönemi Mücadelesi\",\"text\":\"Ahlaki bozulmanın yoğun olduğu Cahiliye Dönemi'nde yaşayan Hz. Muhammed kendi kişiliğini muhafaza etmiştir. Ahlakının güzelliği sayesinde kendisine Muhammedülesmin denmiştir.\",\"highlightWords\":[\"kişiliğini muhafaza\",\"Muhammedülesmin\"]},{\"label\":\"Hilfülfudul Birliği\",\"text\":\"Gençliğinde Hilfülfudul birliğine dâhil olan Peygamberimiz toplumdaki ahlaki yozlaşmaya karşı mücadele etmiştir. Böylece sabırlı olmanın kötülükler karşısında tepkisiz kalmamak olduğunu göstermiştir.\",\"highlightWords\":[\"Hilfülfudul\",\"tepkisiz kalmamak\"]},{\"label\":\"Evlat Acısı ve Metanet\",\"text\":\"Peygamberimiz kızı Fatıma dışındaki bütün çocuklarını kendisinden önce kaybetmiştir. Oğlu İbrahim'in vefatında ağlamanın sabra engel olmadığını, kalbin hüzünleneceğini ancak razı olunacak şeylerin söyleneceğini belirtmiştir.\",\"highlightWords\":[\"sabra engel olmadığını\"]}]},{\"title\":\"3. Müşriklerin Eziyetleri ve Boykot Süreci\",\"subtitle\":\"İslam'ın yayılış sürecinde göğüs gerilen büyük sıkıntılar.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Müşriklerin Saldırıları\",\"text\":\"Putperestliğin yaygın olduğu toplumda İslam'ı anlatan Peygamberimiz hakaret ve zulümlere maruz kalmıştır. Kâbe'de namaz kılarken başına deve işkembesi konulmuş ve alay edilmiştir.\",\"highlightWords\":[\"hakaret ve zulümlere\",\"deve işkembesi\"]},{\"label\":\"Yakın Akraba Düşmanlığı\",\"text\":\"Peygamberimize düşmanlık edenler arasında amcası Ebu Leheb ve karısı Ümmü Cemil de vardır. Yollarına dikenler atan ve kapısına çöp döken bu kişiler hakkında Tebbet suresi nazil olmuştur.\",\"highlightWords\":[\"Ebu Leheb\",\"Tebbet suresi\"]},{\"label\":\"Boykot Süreci\",\"text\":\"Müslümanlar üç yıl devam eden boykot sürecinde bir mahallede abluka altına alınmıştır. Temel ihtiyaçlarını bile karşılayamayacak durumda bırakılan Müslümanlara Peygamberimiz sabrı ile örnek olmuştur.\",\"highlightWords\":[\"boykot süreci\",\"abluka altına\"]},{\"label\":\"İmtihan Bilinci\",\"text\":\"Peygamberimiz ve ashabı hayatın bir imtihan olduğu bilinciyle hareket etmişlerdir. Korku, açlık ve mallardan eksiltilme gibi denemeler karşısında sabredenler müjdelenmiştir.\",\"highlightWords\":[\"imtihan olduğu\"]}]},{\"title\":\"4. İbadetlerde ve Sosyal Hayatta Sabır\",\"subtitle\":\"İbadetlerin sürdürülmesinde ve insan ilişkilerinde sabırlı olmak.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"İbadetleri Sürdürmek\",\"text\":\"Sabır sadece musibetlere karşı değil, ibadetleri yerine getirirken de gereklidir. Namaz, oruç ve hac gibi ibadetler sabırla yapılabilir; Allah katında en sevilen amel az da olsa devamlı olanıdır.\",\"highlightWords\":[\"ibadetleri yerine getirirken\",\"devamlı olanıdır\"]},{\"label\":\"Oruç ve Sabır\",\"text\":\"Oruç ibadeti insanı sabır konusunda eğitir ve olgunlaştırır. Peygamberimiz orucun sabrın yarısı olduğunu belirterek bu ibadetin sabırla olan kuvvetli bağını vurgulamıştır.\",\"highlightWords\":[\"eğitir ve olgunlaştırır\"]},{\"label\":\"Sosyal Hayatta Sabır\",\"text\":\"Peygamberimiz insanlarla ilişkilerinde de sabırlı davranmış ve öfkeyle hareket etmemiştir. Mescitte uygunsuz hareket eden bedeviye hoşgörüyle yaklaşmış ve kolaylaştırıcı olmayı öğütlemiştir.\",\"highlightWords\":[\"kolaylaştırıcı\"]},{\"label\":\"Taif'te Sabır ve Dua\",\"text\":\"Taif'te Sakif kabilesi tarafından taşlanan Peygamberimiz canı yandığı hâlde sabretmiştir. Onlara beddua etmek yerine Allah'ım Sakif'e hidayet et diyerek dua etmiştir.\",\"highlightWords\":[\"Taif'te\",\"hidayet et\"]}]}],\"comparisonTable\":{\"title\":\"Sabır Türleri ve Uygulama Alanları\",\"headers\":[\"Sabır Türü\",\"Uygulama Alanı\",\"Örnek Durum\"],\"rows\":[[\"Musibetlere Karşı Sabır\",\"Hastalık, yoksulluk ve sevdiklerinin kaybı gibi hayatın zorluklarına karşı direnmek.\",\"Evlat acısı ve boykot sürecinde metanetli durmak.\"],[\"İbadetlere Karşı Sabır\",\"Namaz, oruç ve hac gibi ilahi emirleri yerine getirmede kararlı olmak.\",\"Günde beş vakit namazı ve ramazan orucunu aksatmamak.\"],[\"Kötülüklere Karşı Sabır\",\"Müşriklerin eziyetleri ve sosyal ilişkilerde karşılaşılan haksızlıklarla mücadele etmek.\",\"Taif'te taşlandığında Sakif kabilesine dua etmek.\"]]},\"criticalPoints\":[{\"title\":\"İlk Anda Gösterilen Sabır\",\"description\":\"Esas sabır musibetin ilk başa geldiği anda gösterilendir; sonradan gösterilen sabır ise bir tür teselli bulma halidir.\"},{\"title\":\"Sabır ve Atalet Ayrımı\",\"description\":\"Sabır kötülükler karşısında pasif kalmak veya tepkisiz durmak değildir; aksine haksızlıkla mücadele etme direncidir.\"},{\"title\":\"İbadette Devamlılık\",\"description\":\"İbadetlerde sabır sadece zorluklara katlanmak değil, az da olsa amelleri sürekli bir şekilde sürdürmektir.\"},{\"title\":\"Zorluklarla Mücadele Bilinci\",\"description\":\"Peygamberimiz hayatı boyunca karşılaştığı sıkıntılara teslim olmamış, her zaman aktif bir mücadele ortaya koymuştur.\"}],\"notebookNotes\":[{\"groupTitle\":\"Sabrın Temel Esasları\",\"points\":[\"Sabır, sıkıntılar karşısında direnç göstermek ve ümitsizliğe kapılmamaktır.\",\"Peygamberimiz hayatı boyunca karşılaştığı zorlukları sabırla aşmıştır.\",\"Esas sabır, musibetin ilk başa geldiği anda gösterilen sabırdır.\"]},{\"groupTitle\":\"Sabrın Çeşitleri ve Sonuçları\",\"points\":[\"Sabır sadece musibetlere karşı değil, ibadetleri yerine getirirken de gereklidir.\",\"Oruç ibadeti sabrın yarısı olarak nitelendirilmiş ve insanı eğitmiştir.\",\"Peygamberimiz insan ilişkilerinde kolaylaştırıcı olmuş, öfkesine hâkim olmuştur.\"]},{\"groupTitle\":\"Toplumsal ve Manevi Hayat\",\"points\":[\"Dünya hayatı bir imtihan yeridir ve mümin her şeyin Allah'tan geldiğini bilir.\",\"Güçlü kimse insanları güreşte yenen değil öfke anında kendine hâkim olandır.\"]}],\"footerQuote\":\"Sabır, insanı olgunlaştıran, zorluklar karşısında direncimizi artıran ve Allah'ın sevgisini kazandıran en güzel erdemdir.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T19:06:20.001Z"
+}

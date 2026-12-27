@@ -1,0 +1,304 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "topic",
+    "header": {
+      "grade": "7. Sınıf",
+      "courseTitle": "Peygamberimizin Hayatı",
+      "unitTitle": "3.ÜNİTE – Rehberim Peygamberim",
+      "title": "3. Peygamberimizin Hayatında İnfak ve Sadaka",
+      "subtitle": "Peygamber Efendimizin örnek hayatında infak, sadaka ve cömertlik bilinci.",
+      "mottoOrQuote": {
+        "label": "Hadis-i Şerif",
+        "text": "Yarım hurma sadaka ile bile olsa cehennemden korunun. Eğer bunu da bulamazsanız güzel bir sözle korunun.",
+        "source": "Buhari, Zekât, 9; Müslim, Zekât, 68."
+      }
+    },
+    "concepts": [
+      {
+        "term": "İnfak",
+        "definition": "Allah'ın rızasını kazanmak amacıyla kişinin kendi servetinden harcama yapması ve muhtaçlara maddi yardımlarda bulunmasıdır.",
+        "highlightKeyword": "kendi servetinden harcama yapması",
+        "color": "amber"
+      },
+      {
+        "term": "Sadaka",
+        "definition": "Yalnızca maddi imkânlarla sınırlı olmayıp, insanlara tebessüm etmek, güzel söz söylemek ve iyilik yapmak gibi davranışların tümüdür.",
+        "highlightKeyword": "yalnızca maddi imkânlarla sınırlı olmayıp",
+        "color": "emerald"
+      },
+      {
+        "term": "Emanet",
+        "definition": "İnsanlara verilen geçici dünya nimetlerinin asıl sahibinin Yüce Allah olduğunu ve bunların sorumlulukla korunması gerektiğini ifade eder.",
+        "highlightKeyword": "geçici dünya nimetlerinin",
+        "color": "sky"
+      },
+      {
+        "term": "Cömertlik",
+        "definition": "Sahip olunan imkânları başkalarıyla paylaşmaktan mutluluk duymak ve Allah'ın sevgisini kazanmak için fedakârlık yapabilmektir.",
+        "highlightKeyword": "başkalarıyla paylaşmaktan mutluluk duymak",
+        "color": "rose"
+      },
+      {
+        "term": "Sılayırahim",
+        "definition": "Akrabalık bağlarını gözetmek, akrabaları ziyaret etmek ve onlara maddi manevi yardımda bulunarak iyilik yapmaktır.",
+        "highlightKeyword": "Akrabalık bağlarını gözetmek",
+        "color": "violet"
+      },
+      {
+        "term": "el-Kerim",
+        "definition": "Yüce Allah'ın cömert olan, lütuf ve ihsanda bulunan, affedip bağışlayan güzel isimlerinden biridir.",
+        "highlightKeyword": "lütuf ve ihsanda bulunan",
+        "color": "orange"
+      },
+      {
+        "term": "Bereket",
+        "definition": "Allah yolunda yapılan harcamaların ve paylaşılan malların azalmak yerine manevi olarak çoğalması ve bolluk getirmesidir.",
+        "highlightKeyword": "manevi olarak çoğalması",
+        "color": "amber"
+      },
+      {
+        "term": "Güzel Söz",
+        "definition": "Maddi durumu elverişli olmayan kişilerin başkalarına verebileceği ve sadaka hükmüne geçen tatlı dilli ve yapıcı konuşmalardır.",
+        "highlightKeyword": "sadaka hükmüne geçen",
+        "color": "emerald"
+      },
+      {
+        "term": "Süreklilik",
+        "definition": "İbadetlerin belirli bir zamanda sınırlı kalmayıp, bir Müslümanın ömrü boyunca imkânları ölçüsünde devam ettirilmesidir.",
+        "highlightKeyword": "ömrü boyunca imkânları ölçüsünde",
+        "color": "sky"
+      },
+      {
+        "term": "Mazlum",
+        "definition": "Haksızlığa uğramış, darda kalmış ve yardıma muhtaç olan savunmasız insanları ifade eden bir kavramdır.",
+        "highlightKeyword": "darda kalmış ve yardıma muhtaç",
+        "color": "rose"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. İnfak ve Sadaka Kavramlarının Anlamı",
+        "subtitle": "İslam dininde yardımlaşma ibadetlerinin sözlük ve terim anlamları.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "İnfakın Tanımı",
+            "text": "İslam dini, ihtiyaç sahiplerine yardım etmeye büyük önem vermiştir. İnfak kelimesi sözlükte para veya malı elden çıkarmak anlamına gelirken, terim olarak Allah'ın rızasını kazanmak amacıyla kişinin kendi servetinden harcama yapması demektir.",
+            "highlightWords": [
+              "para veya malı elden çıkarmak",
+              "kendi servetinden harcama yapması"
+            ]
+          },
+          {
+            "label": "Sadakanın Kapsamı",
+            "text": "Sadaka sadece maddi imkânlarla yapılan bir ibadet değildir. Selam vermek, ağaç dikmek, misafire ikramda bulunmak, güzel söz söylemek ve güler yüz göstermek gibi iyi davranışların tümü sadaka olarak nitelendirilmektedir.",
+            "highlightWords": [
+              "maddi imkânlarla yapılan bir ibadet",
+              "iyi davranışların tümü"
+            ]
+          },
+          {
+            "label": "Gıda ve Eşya Yardımı",
+            "text": "İnfak ibadeti, Allah'ın hoşnutluğunu kazanmak için yapılan bütün maddi yardımları kapsamaktadır. Gıda, giysi, ilaç ve eşya yardımı gibi farklı şekillerde uygulanan infak, parasal yardım olarak da gerçekleştirilmektedir.",
+            "highlightWords": [
+              "bütün maddi yardımları",
+              "Gıda, giysi, ilaç"
+            ]
+          },
+          {
+            "label": "Kur'an'da İnfak",
+            "text": "İslam dini müminlerden, kendilerine verilen nimetleri Allah yolunda harcamalarını istemiştir. Bu durum Kur'an-ı Kerim'de inananların gaybe inandığını ve kendilerine verilen rızktan Allah yolunda harcadıklarını bildiren ayetle ifade edilmiştir.",
+            "highlightWords": [
+              "Allah yolunda harcamalarını"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Peygamberimizin Hayatından İnfak Örnekleri",
+        "subtitle": "Hz. Muhammed'in infak etme konusundaki hassasiyeti ve uygulamaları.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "Teşvik Edici Tavır",
+            "text": "Hz. Peygamber her zaman Allah'ın kendisine verdiği nimetleri infak etmeye özen göstermiş ve çevresindekileri teşvik etmiştir. Ailesi için kestiği koyundan geriye ne kaldığını sorduğunda Hz. Aişe sadece kürek kemiğinin kaldığını belirtmiştir.",
+            "highlightWords": [
+              "infak etmeye özen göstermiş",
+              "kürek kemiğinin"
+            ]
+          },
+          {
+            "label": "Ahirete Gönderilenler",
+            "text": "Peygamberimiz kürek kemiği dışındakilerin bize kaldığını buyurarak Allah yolunda harcananların boşa gitmediğini vurgulamıştır. Âdemoğlu malım dediklerinde, yiyip tükettiği, giyip eskittiği ve sadaka verip ahirete gönderdiği dışında malı olmadığını hatırlatmıştır.",
+            "highlightWords": [
+              "boşa gitmediğini",
+              "ahirete"
+            ]
+          },
+          {
+            "label": "İhtiyaç Sahiplerinin Hakkı",
+            "text": "Dinimiz imkânı olanların varlıklarında ihtiyaç sahiplerinin hakkı olduğunu belirtmektedir. Kur'an-ı Kerim'de mallarında yardım isteyen ve iffetinden dolayı isteyemeyip mahrum olanlar için bir hak olduğu açıkça bildirilmiştir.",
+            "highlightWords": [
+              "ihtiyaç sahiplerinin hakkı",
+              "isteyemeyip mahrum olanlar"
+            ]
+          },
+          {
+            "label": "Zekâtın Emredilmesi",
+            "text": "Peygamberimiz Yemen'e vali olarak gönderdiği bir sahabiye Allah'ın zenginlerinden alınıp fakirlerine verilmek üzere mallarına zekâtı farz kıldığını bildirmesini istemiştir. Bu sebeple imkânı olanlar dinimizin emirlerine uygun davranmalıdır.",
+            "highlightWords": [
+              "zenginlerinden alınıp fakirlerine",
+              "zekâtı farz kıldığını"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Sadakanın Sürekliliği ve Çeşitleri",
+        "subtitle": "Her Müslümanın yapabileceği sadaka çeşitleri ve sürekli olması gerekliliği.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Süreklilik İlkesi",
+            "text": "İnfak ve sadaka belirli bir sürede yerine getirilerek tamamlanan ibadetler değildir. Bir Müslüman ömrü boyunca imkânları ölçüsünde infak etmeyi ve sadaka vermeyi sürdürmelidir.",
+            "highlightWords": [
+              "belirli bir sürede",
+              "ömrü boyunca imkânları ölçüsünde"
+            ]
+          },
+          {
+            "label": "Miktar Değil Süreklilik",
+            "text": "Hz. Peygamber sadaka verilirken miktarın az veya çok olmasının bir öneminin olmadığını vurgulamıştır. Sadakada asıl olanın miktar değil, süreklilik olduğunu her fırsatta ifade etmiştir.",
+            "highlightWords": [
+              "miktarın az veya çok",
+              "süreklilik"
+            ]
+          },
+          {
+            "label": "Her Müslümanın Sadakası",
+            "text": "Maddi durumu sadaka verecek kadar iyi olmayan bir sahabe ne yapacağını sorduğunda Peygamberimiz eliyle çalışıp hem kendisine faydalanacağını hem de sadaka vereceğini buyurmuştur."
+          },
+          {
+            "label": "Alternatif Sadaka Yolları",
+            "text": "Gücü yetmeyen kimse darda kalmış mazlumlara yardımcı olur, iyiliği ister, kötülükten uzak durur. Peygamberimiz kötülükten uzak durmanın da bir sadaka olduğunu ifade etmiştir.",
+            "highlightWords": [
+              "Kötülükten uzak durur"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. İnfak ve Sadakanın Önemi ve Cömertlik",
+        "subtitle": "Cömertlik bilinci ve sadaka verilirken dikkat edilmesi gereken kurallar.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "Cömertlik Duygusu",
+            "text": "İnfak ve sadaka müminlerdeki cömertlik duygusunu geliştirir ve toplumsal dayanışmayı artırır. Bu duygunun en güzel örnekleri Hz. Peygamber'in hayatında açıkça görülmektedir.",
+            "highlightWords": [
+              "cömertlik duygusunu",
+              "Hz. Peygamber'in hayatında"
+            ]
+          },
+          {
+            "label": "Hırka Örneği",
+            "text": "Hz. Peygamber kendisinden bir şey istenildiğinde kimseyi geri çevirmemiştir. Bir defasında kendisine hediye edilen hırkayı isteyen sahabiye hırkasını üzerinden çıkararak hediye etmiştir.",
+            "highlightWords": [
+              "kimseyi geri çevirmemiştir"
+            ]
+          },
+          {
+            "label": "Allah Cömerttir",
+            "text": "Peygamberimizin davranışlarını dikkate alan her mümin paylaşmaya değer vermelidir. İhtiyaç sahiplerine karşı cömert olmaya ve Allah cömerttir cömertliği sever hadisine göre yaşamaya özen göstermelidir.",
+            "highlightWords": [
+              "Allah cömerttir"
+            ]
+          },
+          {
+            "label": "Yardımda Dikkat Edilecekler",
+            "text": "Yardım edilen kişinin gerçekten ihtiyaç sahibi olmasına dikkat edilmelidir. Maddi ihtiyacı olanlara yardımda malın iyisi tercih edilmeli, gösterişten uzak durularak başa kakılmadan verilmelidir.",
+            "highlightWords": [
+              "ihtiyaç sahibi"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "İnfak ve Sadaka İbadetlerinin Karşılaştırılması",
+      "headers": [
+        "Ölçüt",
+        "İnfak",
+        "Sadaka"
+      ],
+      "rows": [
+        [
+          "Kapsam ve İçerik",
+          "Genellikle maddi yardımları ve servetten harcamayı kapsar.",
+          "Hem maddi yardımları hem de her türlü güzel davranışı kapsar."
+        ],
+        [
+          "Uygulama Biçimi",
+          "Para, gıda, giysi ve çeşitli eşya yardımları şeklinde yapılır.",
+          "Tebessüm etmek, selam vermek, yol kaldırmak gibi amellerle yapılır."
+        ],
+        [
+          "Zorunluluk Durumu",
+          "Allah'ın rızasını kazanmak için gönüllü yapılan harcamalardır.",
+          "Her Müslümanın maddi imkânı olmasa bile yapabileceği ibadettir."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "Maddi ve Manevi Ayrımı",
+        "description": "Sadaka sadece para verilerek yapılan bir ibadet değildir; güzel söz söylemek ve güler yüz göstermek de sadaka sayılır."
+      },
+      {
+        "title": "Akrabaya Öncelik Kuralı",
+        "description": "Yoksula verilen sadaka bir sevapken, akrabaya verilen hem sadaka hem de sılayırahim olduğu için iki kat sevap kazandırır."
+      },
+      {
+        "title": "Gösterişten Kaçınma",
+        "description": "Yapılan infak ve sadakalar başa kakılmamalı, gösterişten uzak durulmalı ve her zaman malın iyisi tercih edilmelidir."
+      },
+      {
+        "title": "Sürekliliğin Önemi",
+        "description": "Sadakada önemli olan verilen malın çokluğu değil, az da olsa düzenli ve sürekli bir şekilde yapılmaya devam edilmesidir."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "İnfak ve Sadakanın Temelleri",
+        "points": [
+          "İslam dini yardımlaşmayı ibadet bilinciyle yerine getirmemizi ister.",
+          "İnfak, Allah rızası için kişinin kendi servetinden harcama yapmasıdır.",
+          "Sadaka sadece maddi değil, her türlü iyi davranışı içine alır."
+        ]
+      },
+      {
+        "groupTitle": "Peygamberimizin Örnekliği",
+        "points": [
+          "Hz. Muhammed infakta bulunmayı her zaman teşvik etmiştir.",
+          "Peygamberimiz cömertliğin en güzel örneklerini hayatıyla sergilemiştir.",
+          "Malı veren ve ahirete gönderen insanın kazançlı çıkacağı vurgulanmıştır."
+        ]
+      },
+      {
+        "groupTitle": "Uygulama Kuralları ve Çeşitlilik",
+        "points": [
+          "Maddi durumu olmayanlar emekleriyle çalışarak da sadaka verebilir.",
+          "Sadaka verilirken miktardan ziyade süreklilik esas alınmalıdır.",
+          "Akrabaya yardım etmek hem sadaka hem sılayırahim sevabı kazandırır."
+        ]
+      }
+    ],
+    "footerQuote": "İnfak ve sadaka müminlerin cömertliğini artırır, kalpleri birbirine yaklaştırarak toplumsal huzuru sağlar."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>3. Peygamberimizin Hayatında İnfak ve Sadaka — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 7. Sınıf<br/>Peygamberimizin Hayatı</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">3. Peygamberimizin Hayatında İnfak ve Sadaka</div>\n        <div class=\"subtitle-banner\">✨ Peygamber Efendimizin örnek hayatında infak, sadaka ve cömertlik bilinci.</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Hadis-i Şerif:</strong> “Yarım hurma sadaka ile bile olsa cehennemden korunun. Eğer bunu da bulamazsanız güzel bir sözle korunun.” <em>(Buhari, Zekât, 9; Müslim, Zekât, 68.)</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">10 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">İnfak</span>\n                <div>Allah&#39;ın rızasını kazanmak amacıyla kişinin <mark>kendi servetinden harcama yapması</mark> ve muhtaçlara maddi yardımlarda bulunmasıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Sadaka</span>\n                <div><mark>Yalnızca maddi imkânlarla sınırlı olmayıp</mark>, insanlara tebessüm etmek, güzel söz söylemek ve iyilik yapmak gibi davranışların tümüdür.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Emanet</span>\n                <div>İnsanlara verilen <mark>geçici dünya nimetlerinin</mark> asıl sahibinin Yüce Allah olduğunu ve bunların sorumlulukla korunması gerektiğini ifade eder.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Cömertlik</span>\n                <div>Sahip olunan imkânları <mark>başkalarıyla paylaşmaktan mutluluk duymak</mark> ve Allah&#39;ın sevgisini kazanmak için fedakârlık yapabilmektir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Sılayırahim</span>\n                <div><mark>Akrabalık bağlarını gözetmek</mark>, akrabaları ziyaret etmek ve onlara maddi manevi yardımda bulunarak iyilik yapmaktır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">el-Kerim</span>\n                <div>Yüce Allah&#39;ın cömert olan, <mark>lütuf ve ihsanda bulunan</mark>, affedip bağışlayan güzel isimlerinden biridir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Bereket</span>\n                <div>Allah yolunda yapılan harcamaların ve paylaşılan malların azalmak yerine <mark>manevi olarak çoğalması</mark> ve bolluk getirmesidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Güzel Söz</span>\n                <div>Maddi durumu elverişli olmayan kişilerin başkalarına verebileceği ve <mark>sadaka hükmüne geçen</mark> tatlı dilli ve yapıcı konuşmalardır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Süreklilik</span>\n                <div>İbadetlerin belirli bir zamanda sınırlı kalmayıp, bir Müslümanın <mark>ömrü boyunca imkânları ölçüsünde</mark> devam ettirilmesidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Mazlum</span>\n                <div>Haksızlığa uğramış, <mark>darda kalmış ve yardıma muhtaç</mark> olan savunmasız insanları ifade eden bir kavramdır.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. İnfak ve Sadaka Kavramlarının Anlamı</div>\n        <p class=\"sec-sub\">İslam dininde yardımlaşma ibadetlerinin sözlük ve terim anlamları.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>İnfakın Tanımı:</strong> İslam dini, ihtiyaç sahiplerine yardım etmeye büyük önem vermiştir. İnfak kelimesi sözlükte <mark>para veya malı elden çıkarmak</mark> anlamına gelirken, terim olarak Allah&#39;ın rızasını kazanmak amacıyla kişinin <mark>kendi servetinden harcama yapması</mark> demektir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>Sadakanın Kapsamı:</strong> Sadaka sadece <mark>maddi imkânlarla yapılan bir ibadet</mark> değildir. Selam vermek, ağaç dikmek, misafire ikramda bulunmak, güzel söz söylemek ve güler yüz göstermek gibi <mark>iyi davranışların tümü</mark> sadaka olarak nitelendirilmektedir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Gıda ve Eşya Yardımı:</strong> İnfak ibadeti, Allah&#39;ın hoşnutluğunu kazanmak için yapılan <mark>bütün maddi yardımları</mark> kapsamaktadır. <mark>Gıda, giysi, ilaç</mark> ve eşya yardımı gibi farklı şekillerde uygulanan infak, parasal yardım olarak da gerçekleştirilmektedir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Kur&#39;an&#39;da İnfak:</strong> İslam dini müminlerden, kendilerine verilen nimetleri <mark>Allah yolunda harcamalarını</mark> istemiştir. Bu durum Kur&#39;an-ı Kerim&#39;de inananların gaybe inandığını ve kendilerine verilen rızktan Allah yolunda harcadıklarını bildiren ayetle ifade edilmiştir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. Peygamberimizin Hayatından İnfak Örnekleri</div>\n        <p class=\"sec-sub\">Hz. Muhammed&#39;in infak etme konusundaki hassasiyeti ve uygulamaları.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>Teşvik Edici Tavır:</strong> Hz. Peygamber her zaman Allah&#39;ın kendisine verdiği nimetleri <mark>infak etmeye özen göstermiş</mark> ve çevresindekileri teşvik etmiştir. Ailesi için kestiği koyundan geriye ne kaldığını sorduğunda Hz. Aişe sadece <mark>kürek kemiğinin</mark> kaldığını belirtmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>Ahirete Gönderilenler:</strong> Peygamberimiz kürek kemiği dışındakilerin bize kaldığını buyurarak Allah yolunda harcananların <mark>boşa gitmediğini</mark> vurgulamıştır. Âdemoğlu malım dediklerinde, yiyip tükettiği, giyip eskittiği ve sadaka verip <mark>ahirete</mark> gönderdiği dışında malı olmadığını hatırlatmıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>İhtiyaç Sahiplerinin Hakkı:</strong> Dinimiz imkânı olanların varlıklarında <mark>ihtiyaç sahiplerinin hakkı</mark> olduğunu belirtmektedir. Kur&#39;an-ı Kerim&#39;de mallarında yardım isteyen ve iffetinden dolayı <mark>isteyemeyip mahrum olanlar</mark> için bir hak olduğu açıkça bildirilmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>Zekâtın Emredilmesi:</strong> Peygamberimiz Yemen&#39;e vali olarak gönderdiği bir sahabiye Allah&#39;ın <mark>zenginlerinden alınıp fakirlerine</mark> verilmek üzere mallarına <mark>zekâtı farz kıldığını</mark> bildirmesini istemiştir. Bu sebeple imkânı olanlar dinimizin emirlerine uygun davranmalıdır.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. Sadakanın Sürekliliği ve Çeşitleri</div>\n        <p class=\"sec-sub\">Her Müslümanın yapabileceği sadaka çeşitleri ve sürekli olması gerekliliği.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>Süreklilik İlkesi:</strong> İnfak ve sadaka <mark>belirli bir sürede</mark> yerine getirilerek tamamlanan ibadetler değildir. Bir Müslüman <mark>ömrü boyunca imkânları ölçüsünde</mark> infak etmeyi ve sadaka vermeyi sürdürmelidir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Miktar Değil Süreklilik:</strong> Hz. Peygamber sadaka verilirken <mark>miktarın az veya çok</mark> olmasının bir öneminin olmadığını vurgulamıştır. Sadakada asıl olanın miktar değil, <mark>süreklilik</mark> olduğunu her fırsatta ifade etmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>Her Müslümanın Sadakası:</strong> Maddi durumu sadaka verecek kadar iyi olmayan bir sahabe ne yapacağını sorduğunda Peygamberimiz eliyle çalışıp hem kendisine faydalanacağını hem de sadaka vereceğini buyurmuştur.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>Alternatif Sadaka Yolları:</strong> Gücü yetmeyen kimse darda kalmış mazlumlara yardımcı olur, iyiliği ister, <mark>kötülükten uzak durur</mark>. Peygamberimiz kötülükten uzak durmanın da bir sadaka olduğunu ifade etmiştir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. İnfak ve Sadakanın Önemi ve Cömertlik</div>\n        <p class=\"sec-sub\">Cömertlik bilinci ve sadaka verilirken dikkat edilmesi gereken kurallar.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>Cömertlik Duygusu:</strong> İnfak ve sadaka müminlerdeki <mark>cömertlik duygusunu</mark> geliştirir ve toplumsal dayanışmayı artırır. Bu duygunun en güzel örnekleri <mark>Hz. Peygamber&#39;in hayatında</mark> açıkça görülmektedir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Hırka Örneği:</strong> Hz. Peygamber kendisinden bir şey istenildiğinde <mark>kimseyi geri çevirmemiştir</mark>. Bir defasında kendisine hediye edilen hırkayı isteyen sahabiye hırkasını üzerinden çıkararak hediye etmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Allah Cömerttir:</strong> Peygamberimizin davranışlarını dikkate alan her mümin paylaşmaya değer vermelidir. İhtiyaç sahiplerine karşı cömert olmaya ve <mark>Allah cömerttir</mark> cömertliği sever hadisine göre yaşamaya özen göstermelidir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>Yardımda Dikkat Edilecekler:</strong> Yardım edilen kişinin gerçekten <mark>ihtiyaç sahibi</mark> olmasına dikkat edilmelidir. Maddi ihtiyacı olanlara yardımda malın iyisi tercih edilmeli, gösterişten uzak durularak başa kakılmadan verilmelidir.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 İnfak ve Sadaka İbadetlerinin Karşılaştırılması</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>Ölçüt</th><th>İnfak</th><th>Sadaka</th></tr></thead>\n              <tbody><tr><td>Kapsam ve İçerik</td><td>Genellikle maddi yardımları ve servetten harcamayı kapsar.</td><td>Hem maddi yardımları hem de her türlü güzel davranışı kapsar.</td></tr><tr><td>Uygulama Biçimi</td><td>Para, gıda, giysi ve çeşitli eşya yardımları şeklinde yapılır.</td><td>Tebessüm etmek, selam vermek, yol kaldırmak gibi amellerle yapılır.</td></tr><tr><td>Zorunluluk Durumu</td><td>Allah&#39;ın rızasını kazanmak için gönüllü yapılan harcamalardır.</td><td>Her Müslümanın maddi imkânı olmasa bile yapabileceği ibadettir.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>Maddi ve Manevi Ayrımı:</strong> Sadaka sadece para verilerek yapılan bir ibadet değildir; güzel söz söylemek ve güler yüz göstermek de sadaka sayılır.</div><div class=\"trap-card\"><strong>Akrabaya Öncelik Kuralı:</strong> Yoksula verilen sadaka bir sevapken, akrabaya verilen hem sadaka hem de sılayırahim olduğu için iki kat sevap kazandırır.</div><div class=\"trap-card\"><strong>Gösterişten Kaçınma:</strong> Yapılan infak ve sadakalar başa kakılmamalı, gösterişten uzak durulmalı ve her zaman malın iyisi tercih edilmelidir.</div><div class=\"trap-card\"><strong>Sürekliliğin Önemi:</strong> Sadakada önemli olan verilen malın çokluğu değil, az da olsa düzenli ve sürekli bir şekilde yapılmaya devam edilmesidir.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“İnfak ve sadaka müminlerin cömertliğini artırır, kalpleri birbirine yaklaştırarak toplumsal huzuru sağlar.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"topic\",\"header\":{\"grade\":\"7. Sınıf\",\"courseTitle\":\"Peygamberimizin Hayatı\",\"unitTitle\":\"3.ÜNİTE – Rehberim Peygamberim\",\"title\":\"3. Peygamberimizin Hayatında İnfak ve Sadaka\",\"subtitle\":\"Peygamber Efendimizin örnek hayatında infak, sadaka ve cömertlik bilinci.\",\"mottoOrQuote\":{\"label\":\"Hadis-i Şerif\",\"text\":\"Yarım hurma sadaka ile bile olsa cehennemden korunun. Eğer bunu da bulamazsanız güzel bir sözle korunun.\",\"source\":\"Buhari, Zekât, 9; Müslim, Zekât, 68.\"}},\"concepts\":[{\"term\":\"İnfak\",\"definition\":\"Allah'ın rızasını kazanmak amacıyla kişinin kendi servetinden harcama yapması ve muhtaçlara maddi yardımlarda bulunmasıdır.\",\"highlightKeyword\":\"kendi servetinden harcama yapması\",\"color\":\"amber\"},{\"term\":\"Sadaka\",\"definition\":\"Yalnızca maddi imkânlarla sınırlı olmayıp, insanlara tebessüm etmek, güzel söz söylemek ve iyilik yapmak gibi davranışların tümüdür.\",\"highlightKeyword\":\"yalnızca maddi imkânlarla sınırlı olmayıp\",\"color\":\"emerald\"},{\"term\":\"Emanet\",\"definition\":\"İnsanlara verilen geçici dünya nimetlerinin asıl sahibinin Yüce Allah olduğunu ve bunların sorumlulukla korunması gerektiğini ifade eder.\",\"highlightKeyword\":\"geçici dünya nimetlerinin\",\"color\":\"sky\"},{\"term\":\"Cömertlik\",\"definition\":\"Sahip olunan imkânları başkalarıyla paylaşmaktan mutluluk duymak ve Allah'ın sevgisini kazanmak için fedakârlık yapabilmektir.\",\"highlightKeyword\":\"başkalarıyla paylaşmaktan mutluluk duymak\",\"color\":\"rose\"},{\"term\":\"Sılayırahim\",\"definition\":\"Akrabalık bağlarını gözetmek, akrabaları ziyaret etmek ve onlara maddi manevi yardımda bulunarak iyilik yapmaktır.\",\"highlightKeyword\":\"Akrabalık bağlarını gözetmek\",\"color\":\"violet\"},{\"term\":\"el-Kerim\",\"definition\":\"Yüce Allah'ın cömert olan, lütuf ve ihsanda bulunan, affedip bağışlayan güzel isimlerinden biridir.\",\"highlightKeyword\":\"lütuf ve ihsanda bulunan\",\"color\":\"orange\"},{\"term\":\"Bereket\",\"definition\":\"Allah yolunda yapılan harcamaların ve paylaşılan malların azalmak yerine manevi olarak çoğalması ve bolluk getirmesidir.\",\"highlightKeyword\":\"manevi olarak çoğalması\",\"color\":\"amber\"},{\"term\":\"Güzel Söz\",\"definition\":\"Maddi durumu elverişli olmayan kişilerin başkalarına verebileceği ve sadaka hükmüne geçen tatlı dilli ve yapıcı konuşmalardır.\",\"highlightKeyword\":\"sadaka hükmüne geçen\",\"color\":\"emerald\"},{\"term\":\"Süreklilik\",\"definition\":\"İbadetlerin belirli bir zamanda sınırlı kalmayıp, bir Müslümanın ömrü boyunca imkânları ölçüsünde devam ettirilmesidir.\",\"highlightKeyword\":\"ömrü boyunca imkânları ölçüsünde\",\"color\":\"sky\"},{\"term\":\"Mazlum\",\"definition\":\"Haksızlığa uğramış, darda kalmış ve yardıma muhtaç olan savunmasız insanları ifade eden bir kavramdır.\",\"highlightKeyword\":\"darda kalmış ve yardıma muhtaç\",\"color\":\"rose\"}],\"sections\":[{\"title\":\"1. İnfak ve Sadaka Kavramlarının Anlamı\",\"subtitle\":\"İslam dininde yardımlaşma ibadetlerinin sözlük ve terim anlamları.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"İnfakın Tanımı\",\"text\":\"İslam dini, ihtiyaç sahiplerine yardım etmeye büyük önem vermiştir. İnfak kelimesi sözlükte para veya malı elden çıkarmak anlamına gelirken, terim olarak Allah'ın rızasını kazanmak amacıyla kişinin kendi servetinden harcama yapması demektir.\",\"highlightWords\":[\"para veya malı elden çıkarmak\",\"kendi servetinden harcama yapması\"]},{\"label\":\"Sadakanın Kapsamı\",\"text\":\"Sadaka sadece maddi imkânlarla yapılan bir ibadet değildir. Selam vermek, ağaç dikmek, misafire ikramda bulunmak, güzel söz söylemek ve güler yüz göstermek gibi iyi davranışların tümü sadaka olarak nitelendirilmektedir.\",\"highlightWords\":[\"maddi imkânlarla yapılan bir ibadet\",\"iyi davranışların tümü\"]},{\"label\":\"Gıda ve Eşya Yardımı\",\"text\":\"İnfak ibadeti, Allah'ın hoşnutluğunu kazanmak için yapılan bütün maddi yardımları kapsamaktadır. Gıda, giysi, ilaç ve eşya yardımı gibi farklı şekillerde uygulanan infak, parasal yardım olarak da gerçekleştirilmektedir.\",\"highlightWords\":[\"bütün maddi yardımları\",\"Gıda, giysi, ilaç\"]},{\"label\":\"Kur'an'da İnfak\",\"text\":\"İslam dini müminlerden, kendilerine verilen nimetleri Allah yolunda harcamalarını istemiştir. Bu durum Kur'an-ı Kerim'de inananların gaybe inandığını ve kendilerine verilen rızktan Allah yolunda harcadıklarını bildiren ayetle ifade edilmiştir.\",\"highlightWords\":[\"Allah yolunda harcamalarını\"]}]},{\"title\":\"2. Peygamberimizin Hayatından İnfak Örnekleri\",\"subtitle\":\"Hz. Muhammed'in infak etme konusundaki hassasiyeti ve uygulamaları.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"Teşvik Edici Tavır\",\"text\":\"Hz. Peygamber her zaman Allah'ın kendisine verdiği nimetleri infak etmeye özen göstermiş ve çevresindekileri teşvik etmiştir. Ailesi için kestiği koyundan geriye ne kaldığını sorduğunda Hz. Aişe sadece kürek kemiğinin kaldığını belirtmiştir.\",\"highlightWords\":[\"infak etmeye özen göstermiş\",\"kürek kemiğinin\"]},{\"label\":\"Ahirete Gönderilenler\",\"text\":\"Peygamberimiz kürek kemiği dışındakilerin bize kaldığını buyurarak Allah yolunda harcananların boşa gitmediğini vurgulamıştır. Âdemoğlu malım dediklerinde, yiyip tükettiği, giyip eskittiği ve sadaka verip ahirete gönderdiği dışında malı olmadığını hatırlatmıştır.\",\"highlightWords\":[\"boşa gitmediğini\",\"ahirete\"]},{\"label\":\"İhtiyaç Sahiplerinin Hakkı\",\"text\":\"Dinimiz imkânı olanların varlıklarında ihtiyaç sahiplerinin hakkı olduğunu belirtmektedir. Kur'an-ı Kerim'de mallarında yardım isteyen ve iffetinden dolayı isteyemeyip mahrum olanlar için bir hak olduğu açıkça bildirilmiştir.\",\"highlightWords\":[\"ihtiyaç sahiplerinin hakkı\",\"isteyemeyip mahrum olanlar\"]},{\"label\":\"Zekâtın Emredilmesi\",\"text\":\"Peygamberimiz Yemen'e vali olarak gönderdiği bir sahabiye Allah'ın zenginlerinden alınıp fakirlerine verilmek üzere mallarına zekâtı farz kıldığını bildirmesini istemiştir. Bu sebeple imkânı olanlar dinimizin emirlerine uygun davranmalıdır.\",\"highlightWords\":[\"zenginlerinden alınıp fakirlerine\",\"zekâtı farz kıldığını\"]}]},{\"title\":\"3. Sadakanın Sürekliliği ve Çeşitleri\",\"subtitle\":\"Her Müslümanın yapabileceği sadaka çeşitleri ve sürekli olması gerekliliği.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Süreklilik İlkesi\",\"text\":\"İnfak ve sadaka belirli bir sürede yerine getirilerek tamamlanan ibadetler değildir. Bir Müslüman ömrü boyunca imkânları ölçüsünde infak etmeyi ve sadaka vermeyi sürdürmelidir.\",\"highlightWords\":[\"belirli bir sürede\",\"ömrü boyunca imkânları ölçüsünde\"]},{\"label\":\"Miktar Değil Süreklilik\",\"text\":\"Hz. Peygamber sadaka verilirken miktarın az veya çok olmasının bir öneminin olmadığını vurgulamıştır. Sadakada asıl olanın miktar değil, süreklilik olduğunu her fırsatta ifade etmiştir.\",\"highlightWords\":[\"miktarın az veya çok\",\"süreklilik\"]},{\"label\":\"Her Müslümanın Sadakası\",\"text\":\"Maddi durumu sadaka verecek kadar iyi olmayan bir sahabe ne yapacağını sorduğunda Peygamberimiz eliyle çalışıp hem kendisine faydalanacağını hem de sadaka vereceğini buyurmuştur.\"},{\"label\":\"Alternatif Sadaka Yolları\",\"text\":\"Gücü yetmeyen kimse darda kalmış mazlumlara yardımcı olur, iyiliği ister, kötülükten uzak durur. Peygamberimiz kötülükten uzak durmanın da bir sadaka olduğunu ifade etmiştir.\",\"highlightWords\":[\"Kötülükten uzak durur\"]}]},{\"title\":\"4. İnfak ve Sadakanın Önemi ve Cömertlik\",\"subtitle\":\"Cömertlik bilinci ve sadaka verilirken dikkat edilmesi gereken kurallar.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"Cömertlik Duygusu\",\"text\":\"İnfak ve sadaka müminlerdeki cömertlik duygusunu geliştirir ve toplumsal dayanışmayı artırır. Bu duygunun en güzel örnekleri Hz. Peygamber'in hayatında açıkça görülmektedir.\",\"highlightWords\":[\"cömertlik duygusunu\",\"Hz. Peygamber'in hayatında\"]},{\"label\":\"Hırka Örneği\",\"text\":\"Hz. Peygamber kendisinden bir şey istenildiğinde kimseyi geri çevirmemiştir. Bir defasında kendisine hediye edilen hırkayı isteyen sahabiye hırkasını üzerinden çıkararak hediye etmiştir.\",\"highlightWords\":[\"kimseyi geri çevirmemiştir\"]},{\"label\":\"Allah Cömerttir\",\"text\":\"Peygamberimizin davranışlarını dikkate alan her mümin paylaşmaya değer vermelidir. İhtiyaç sahiplerine karşı cömert olmaya ve Allah cömerttir cömertliği sever hadisine göre yaşamaya özen göstermelidir.\",\"highlightWords\":[\"Allah cömerttir\"]},{\"label\":\"Yardımda Dikkat Edilecekler\",\"text\":\"Yardım edilen kişinin gerçekten ihtiyaç sahibi olmasına dikkat edilmelidir. Maddi ihtiyacı olanlara yardımda malın iyisi tercih edilmeli, gösterişten uzak durularak başa kakılmadan verilmelidir.\",\"highlightWords\":[\"ihtiyaç sahibi\"]}]}],\"comparisonTable\":{\"title\":\"İnfak ve Sadaka İbadetlerinin Karşılaştırılması\",\"headers\":[\"Ölçüt\",\"İnfak\",\"Sadaka\"],\"rows\":[[\"Kapsam ve İçerik\",\"Genellikle maddi yardımları ve servetten harcamayı kapsar.\",\"Hem maddi yardımları hem de her türlü güzel davranışı kapsar.\"],[\"Uygulama Biçimi\",\"Para, gıda, giysi ve çeşitli eşya yardımları şeklinde yapılır.\",\"Tebessüm etmek, selam vermek, yol kaldırmak gibi amellerle yapılır.\"],[\"Zorunluluk Durumu\",\"Allah'ın rızasını kazanmak için gönüllü yapılan harcamalardır.\",\"Her Müslümanın maddi imkânı olmasa bile yapabileceği ibadettir.\"]]},\"criticalPoints\":[{\"title\":\"Maddi ve Manevi Ayrımı\",\"description\":\"Sadaka sadece para verilerek yapılan bir ibadet değildir; güzel söz söylemek ve güler yüz göstermek de sadaka sayılır.\"},{\"title\":\"Akrabaya Öncelik Kuralı\",\"description\":\"Yoksula verilen sadaka bir sevapken, akrabaya verilen hem sadaka hem de sılayırahim olduğu için iki kat sevap kazandırır.\"},{\"title\":\"Gösterişten Kaçınma\",\"description\":\"Yapılan infak ve sadakalar başa kakılmamalı, gösterişten uzak durulmalı ve her zaman malın iyisi tercih edilmelidir.\"},{\"title\":\"Sürekliliğin Önemi\",\"description\":\"Sadakada önemli olan verilen malın çokluğu değil, az da olsa düzenli ve sürekli bir şekilde yapılmaya devam edilmesidir.\"}],\"notebookNotes\":[{\"groupTitle\":\"İnfak ve Sadakanın Temelleri\",\"points\":[\"İslam dini yardımlaşmayı ibadet bilinciyle yerine getirmemizi ister.\",\"İnfak, Allah rızası için kişinin kendi servetinden harcama yapmasıdır.\",\"Sadaka sadece maddi değil, her türlü iyi davranışı içine alır.\"]},{\"groupTitle\":\"Peygamberimizin Örnekliği\",\"points\":[\"Hz. Muhammed infakta bulunmayı her zaman teşvik etmiştir.\",\"Peygamberimiz cömertliğin en güzel örneklerini hayatıyla sergilemiştir.\",\"Malı veren ve ahirete gönderen insanın kazançlı çıkacağı vurgulanmıştır.\"]},{\"groupTitle\":\"Uygulama Kuralları ve Çeşitlilik\",\"points\":[\"Maddi durumu olmayanlar emekleriyle çalışarak da sadaka verebilir.\",\"Sadaka verilirken miktardan ziyade süreklilik esas alınmalıdır.\",\"Akrabaya yardım etmek hem sadaka hem sılayırahim sevabı kazandırır.\"]}],\"footerQuote\":\"İnfak ve sadaka müminlerin cömertliğini artırır, kalpleri birbirine yaklaştırarak toplumsal huzuru sağlar.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T19:06:31.347Z"
+}

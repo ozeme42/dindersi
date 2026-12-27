@@ -1,0 +1,320 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "topic",
+    "header": {
+      "grade": "7. Sınıf",
+      "courseTitle": "Peygamberimizin Hayatı",
+      "unitTitle": "2. ÜNİTE – Peygamberimizin Mekkeli Arkadaşları",
+      "title": "1. Peygamberimizin Mekkeli Sahabilerle İletişimi",
+      "subtitle": "Sevgili Peygamberimizin Mekkeli sahabilerle kurduğu etkili, güven veren ve örnek iletişim metotları.",
+      "mottoOrQuote": {
+        "label": "Hadis-i Şerif",
+        "text": "Resulullah’ın (sav) konuşması, işiten herkesin anlayabileceği kadar açık seçikti.",
+        "source": "Hz. Aişe (ra)"
+      }
+    },
+    "concepts": [
+      {
+        "term": "İletişim",
+        "definition": "İnsanların duygu, düşünce veya bilgilerini akla gelebilecek her türlü yolla birbirine aktarması sürecidir.",
+        "highlightKeyword": "duygu, düşünce veya bilgilerini",
+        "color": "amber"
+      },
+      {
+        "term": "Sahabi",
+        "definition": "Hz. Muhammed'i İslam döneminde gören, ona inanan ve Müslüman olarak ölen kimselere verilen isimdir.",
+        "highlightKeyword": "İslam döneminde gören",
+        "color": "emerald"
+      },
+      {
+        "term": "Ashap",
+        "definition": "Arkadaş anlamına gelen sahip kelimesinin çoğulu olup Hz. Peygamber'in arkadaşlarını ifade eder.",
+        "highlightKeyword": "arkadaş anlamına gelen",
+        "color": "sky"
+      },
+      {
+        "term": "Emin",
+        "definition": "Güvenilir, kendisine emniyet edilen ve emanetleri hakkıyla koruyup sahiplerine ulaştıran kimse demektir.",
+        "highlightKeyword": "Güvenilir, kendisine emniyet edilen",
+        "color": "rose"
+      },
+      {
+        "term": "İtimat",
+        "definition": "Bir kişiye karşı duyulan güven duygusu ve emniyet etme anlamlarına gelen temel bir erdemdir.",
+        "highlightKeyword": "güven duygusu",
+        "color": "violet"
+      },
+      {
+        "term": "Jest ve Mimik",
+        "definition": "Konuşurken anlamı pekiştirmek amacıyla el, kol ve yüz hareketlerinden yararlanma durumudur.",
+        "highlightKeyword": "yüz hareketlerinden yararlanma",
+        "color": "orange"
+      },
+      {
+        "term": "Samimiyet",
+        "definition": "Gösterişten uzak, içten ve dürüst duygularla davranarak karşısındaki insanla bağ kurmaktır.",
+        "highlightKeyword": "Gösterişten uzak, içten",
+        "color": "amber"
+      },
+      {
+        "term": "Dostluk",
+        "definition": "İnsanların zor zamanlarda dahi birbirine destek olduğu, güven ve sevgiye dayalı yakın ilişkisidir.",
+        "highlightKeyword": "zor zamanlarda dahi",
+        "color": "emerald"
+      },
+      {
+        "term": "Emanet",
+        "definition": "Korunması veya sahibine verilmesi üzere bir kimseye güvenilerek bırakılan değerli eşyadır.",
+        "highlightKeyword": "güvenilerek bırakılan",
+        "color": "sky"
+      },
+      {
+        "term": "Üslup",
+        "definition": "Konuşurken veya yazarken kullanılan ifade biçimi, anlatım tarzı ve hitap etme tarzıdır.",
+        "highlightKeyword": "ifade biçimi",
+        "color": "rose"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Peygamberimizin İletişim Dili ve Üslubu",
+        "subtitle": "Hz. Muhammed'in insanlarla iletişim kurarken tercih ettiği sade ve yapıcı dil.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "Sağlıklı İletişim",
+            "text": "Huzurlu bir toplum inşa etmenin en önemli unsurlarından biri insanlar arasında sağlıklı iletişim kurmaktır. Sevgili Peygamberimiz de yaşadığı toplumda iletişime büyük bir önem vermiştir.",
+            "highlightWords": [
+              "sağlıklı iletişim",
+              "önem vermiştir"
+            ]
+          },
+          {
+            "label": "Yapıcı ve Sade Dil",
+            "text": "Peygamber Efendimiz olumsuz ifadelerden uzak bir iletişim dili kullanmıştır. O, insanlarla konuşurken son derece sade, anlaşılır ve akıcı bir üslup tercih etmiştir.",
+            "highlightWords": [
+              "olumsuz ifadelerden uzak",
+              "sade, anlaşılır ve akıcı"
+            ]
+          },
+          {
+            "label": "Tüm İnsanlara Yönelik",
+            "text": "Hz. Muhammed bu yapıcı dili sadece sahabilere karşı değil, başkalarına ve tüm insanlara karşı göstermiştir. Onun konuşması işiten herkesin anlayabileceği kadar açık seçikti.",
+            "highlightWords": [
+              "tüm insanlara karşı",
+              "açık seçikti"
+            ]
+          },
+          {
+            "label": "Konuları Tekrar Etme",
+            "text": "Enes bin Malik, Peygamberimizin önem verdiği konuların iyi anlaşılmasını sağlamak için genellikle üçer defa tekrar ettiğini rivayet etmiştir. Bu yöntem konuların zihinlerde kalıcılığını artırmıştır.",
+            "highlightWords": [
+              "üçer defa tekrar ettiğini",
+              "kalıcılığını"
+            ]
+          },
+          {
+            "label": "Sohbet Günleri",
+            "text": "Hz. Peygamber sahabilerin öğrenme isteklerini canlı tutmak için haftanın belli günlerinde onlarla bir araya gelmiştir. Her gün sohbet yapılmasını talep eden sahabilerin bu isteklerini geri çevirmiştir.",
+            "highlightWords": [
+              "haftanın belli günlerinde",
+              "öğrenme isteklerini"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Beden Dili ve Muhatabın Durumu",
+        "subtitle": "Jestlerin kullanımı ve sorulara kişiye özel cevap verme yöntemi.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "Beden Dilinin Yeri",
+            "text": "Hz. Peygamber sahabilerle iletişim kurarken yeri geldikçe beden dilinden yararlanmıştır. Konuşmalarında jest ve mimiklerin önemli bir yeri vardır ve sahabiler bunu rahatlıkla anlamıştır.",
+            "highlightWords": [
+              "beden dilinden",
+              "jest ve mimiklerin"
+            ]
+          },
+          {
+            "label": "Yüz İfadesine Yansıma",
+            "text": "Peygamber Efendimizin sevinci yüzünden okunduğu gibi kızgınlığı da yüzüne yansımıştır. Kab bin Malik, sevindiği zaman Peygamberimizin yüzünün ay gibi parladığını ifade etmiştir.",
+            "highlightWords": [
+              "sevinci yüzünden okunduğu",
+              "ay gibi parladığını"
+            ]
+          },
+          {
+            "label": "Muhatabın İhtiyacı",
+            "text": "Hz. Peygamber sahabilerin durumlarını dikkate alarak mesajlarını iletmiştir. Farklı sahabilerden gelen aynı soruya onların bireysel ihtiyaçlarını gözeterek farklı cevaplar vermiştir.",
+            "highlightWords": [
+              "durumlarını dikkate alarak",
+              "ihtiyaçlarını gözeterek"
+            ]
+          },
+          {
+            "label": "Farklı Cevap Örnekleri",
+            "text": "En üstün amelin ne olduğunu soran bir sahabiye vaktinde kılınan namaz şeklinde cevap verirken, aynı soruyu soran başka bir sahabiye ana babaya iyilik şeklinde karşılık vermiştir.",
+            "highlightWords": [
+              "Vaktinde kılınan namaz",
+              "Ana babaya iyilik"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Samimiyet, Sevgi ve Nezaket Örnekleri",
+        "subtitle": "Ashaba karşı gösterilen içten tutumlar ve çocuklarla iletişim.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Nezaket ve Eğitim",
+            "text": "Namazda hapşıran bir sahabiye başkası yerhamükellah deyince Peygamberimiz namaz sonrası onu hiç incitmemiştir. Sadece bu namazdır namaz kılarken konuşulmaz diyerek nazikçe uyarmıştır.",
+            "highlightWords": [
+              "incitmemiştir",
+              "namaz kılarken konuşulmaz"
+            ]
+          },
+          {
+            "label": "Samimi ve Güleryüzlü Tavır",
+            "text": "Ashabını çok seven Hz. Peygamber onlarla kurduğu iletişimde samimi bir üslup kullanmıştır. Ashaptan biriyle karşılaştığında mutlaka gülümsemiş, selam vermeden yanından ayrılmamıştır.",
+            "highlightWords": [
+              "samimi bir üslup",
+              "mutlaka gülümsemiş"
+            ]
+          },
+          {
+            "label": "Çocuklarla İletişim",
+            "text": "Hz. Peygamber çocukların seviyesine uygun bir dille konuşmuş, dünyalarına girerek sevgi dolu bir yaklaşım benimsemiştir. Hayvanları seven Ebu Umeyr ile her karşılaştığında kuşunun hâlini sormuştur.",
+            "highlightWords": [
+              "çocukların seviyesine uygun",
+              "kuşunun hâlini sormuştur"
+            ]
+          },
+          {
+            "label": "Güler Yüz ve İlgi",
+            "text": "Hz. Muhammed insanlara karşı her zaman güler yüzlü bir tutum sergilemiş, onların değer verdiği şeyleri önemsemiştir. Bu yaklaşım toplum içinde sevgi ve saygı bağlarını güçlendirmiştir.",
+            "highlightWords": [
+              "güler yüzlü bir tutum",
+              "sevgi ve saygı"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Güven Sembolü Olarak Hz. Muhammed",
+        "subtitle": "Mekkeli müşriklerin bile emanetlerini teslim ettiği El-Emin sıfatı.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "Zor Zamanda Dostluk",
+            "text": "Peygamberimiz kendisine inanan ashabı için eşsiz bir dost olmuştur. Müslümanların maruz kaldığı hakaret ve zulümlere rağmen ashap Peygamberimize olan güvenini asla kaybetmemiştir.",
+            "highlightWords": [
+              "eşsiz bir dost",
+              "güvenini asla kaybetmemiştir"
+            ]
+          },
+          {
+            "label": "Müşriklerin Güveni",
+            "text": "Peygamberimiz Mekke toplumunda güvenilir bir kişi olarak biliniyordu. Sadece sahabiler değil Mekkeli müşrikler de ona tereddütsüz itimat ediyor ve en değerli mallarını emanet ediyorlardı.",
+            "highlightWords": [
+              "güvenilir bir kişi",
+              "tereddütsüz itimat ediyor"
+            ]
+          },
+          {
+            "label": "Emanetlerin Teslimi",
+            "text": "Hicret edeceği zorlu süreçte bile elindeki emanetleri sahiplerine ulaştırmayı ihmal etmemiştir. Kendisinde bulunan emanetleri sahiplerine ulaştırması için Hz. Ali'ye teslim etmiştir.",
+            "highlightWords": [
+              "zorlu süreçte bile",
+              "Hz. Ali'ye teslim etmiştir"
+            ]
+          },
+          {
+            "label": "Evrensel Güvenilirlik",
+            "text": "O, inanç farkı gözetmeksizin herkese karşı dürüst ve güvenilir olmuştur. Düşmanları bile onun bu dürüstlüğünü kabul etmek zorunda kalmış ve en kıymetli eşyalarını ona emanet etmiştir.",
+            "highlightWords": [
+              "dürüst ve güvenilir",
+              "en kıymetli eşyalarını"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Hz. Peygamber'in İletişim Yöntemleri ve Amaçları",
+      "headers": [
+        "İletişim Unsuru",
+        "Uygulama Şekli",
+        "Eğitsel Amacı"
+      ],
+      "rows": [
+        [
+          "Konuları Tekrar Etme",
+          "Önemli hususları genellikle üçer defa tekrarlardı.",
+          "Bilginin zihinlerde kalıcı olmasını sağlamak."
+        ],
+        [
+          "Beden Dili Kullanımı",
+          "Konuşurken jest ve mimiklerden yararlanır, yüz ifadesini yansıtırdı.",
+          "Anlatımı pekiştirmek ve duyguyu karşı tarafa geçirmek."
+        ],
+        [
+          "Bireysel Yaklaşım",
+          "Aynı soruya muhatabın ihtiyacına göre farklı cevaplar verirdi.",
+          "Kişinin durumuna ve öğrenme ihtiyacına uygun rehberlik etmek."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "Aynı Soruya Farklı Cevaplar",
+        "description": "Hz. Peygamber'in aynı soruya farklı cevaplar vermesi çelişki değil, muhatabın o anki manevi ihtiyacına yönelik en doğru yönlendirmeyi yapma ilkesidir."
+      },
+      {
+        "title": "Samimiyet ve Otorite Dengesi",
+        "description": "Hz. Muhammed ashabıyla son derece samimi ve güleryüzlü iletişim kurmuş, ancak bu durum onun peygamberlik haysiyetine ve eğitsel otoritesine asla gölge düşürmemiştir."
+      },
+      {
+        "title": "Emanet Bilinci",
+        "description": "Kendisine zulmeden Mekkeli müşriklerin bile emanetlerini koruması, onun güvenilirliğinin inanç farkı gözetmeyen evrensel bir ilke olduğunu gösterir."
+      },
+      {
+        "title": "Etkili İletişim İlkeleri",
+        "description": "Peygamberimiz sözlü anlatımı beden dili ve samimi bir üslupla destekleyerek muhataplarının kalbine hitap etmiştir."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "İletişim Kuralları ve Üslup",
+        "points": [
+          "Hz. Peygamber insanlarla iletişim kurarken her zaman sade, anlaşılır ve akıcı bir üslup tercih etmiştir.",
+          "Önemli konuların daha iyi anlaşılmasını sağlamak için açıklamalarını genellikle üç defa tekrarlamıştır.",
+          "Konuşmalarında beden dilini, jest ve mimikleri etkili bir şekilde kullanmıştır."
+        ]
+      },
+      {
+        "groupTitle": "Örnek Davranışlar ve Dostluk",
+        "points": [
+          "Ashabıyla karşılaştığında mutlaka gülümsemiş, selam vermiş ve hatırlarını sormuştur.",
+          "Çocukların dünyasına inerek onlarla sevgi dolu ve anlayışlı bir iletişim kurmuştur.",
+          "Mekkeli müşriklerin bile düşmanlıklarına rağmen güvenip emanetlerini teslim ettiği El-Emin sıfatına sahiptir."
+        ]
+      },
+      {
+        "groupTitle": "Muhataba Göre Yaklaşım",
+        "points": [
+          "Hz. Muhammed aynı soruyu soran farklı kişilere onların ihtiyaçlarına göre çeşitli cevaplar vermiştir.",
+          "Eğitim ve iletişim sürecinde bireysel farklılıkları gözetmek en temel sünnetlerdendir."
+        ]
+      }
+    ],
+    "footerQuote": "Etkili iletişim ve güven, huzurlu bir toplumun temel taşıdır."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>1. Peygamberimizin Mekkeli Sahabilerle İletişimi — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 7. Sınıf<br/>Peygamberimizin Hayatı</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">1. Peygamberimizin Mekkeli Sahabilerle İletişimi</div>\n        <div class=\"subtitle-banner\">✨ Sevgili Peygamberimizin Mekkeli sahabilerle kurduğu etkili, güven veren ve örnek iletişim metotları.</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Hadis-i Şerif:</strong> “Resulullah’ın (sav) konuşması, işiten herkesin anlayabileceği kadar açık seçikti.” <em>(Hz. Aişe (ra))</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">10 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">İletişim</span>\n                <div>İnsanların <mark>duygu, düşünce veya bilgilerini</mark> akla gelebilecek her türlü yolla birbirine aktarması sürecidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Sahabi</span>\n                <div>Hz. Muhammed&#39;i <mark>İslam döneminde gören</mark>, ona inanan ve Müslüman olarak ölen kimselere verilen isimdir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Ashap</span>\n                <div><mark>Arkadaş anlamına gelen</mark> sahip kelimesinin çoğulu olup Hz. Peygamber&#39;in arkadaşlarını ifade eder.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Emin</span>\n                <div><mark>Güvenilir, kendisine emniyet edilen</mark> ve emanetleri hakkıyla koruyup sahiplerine ulaştıran kimse demektir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">İtimat</span>\n                <div>Bir kişiye karşı duyulan <mark>güven duygusu</mark> ve emniyet etme anlamlarına gelen temel bir erdemdir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Jest ve Mimik</span>\n                <div>Konuşurken anlamı pekiştirmek amacıyla el, kol ve <mark>yüz hareketlerinden yararlanma</mark> durumudur.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Samimiyet</span>\n                <div><mark>Gösterişten uzak, içten</mark> ve dürüst duygularla davranarak karşısındaki insanla bağ kurmaktır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Dostluk</span>\n                <div>İnsanların <mark>zor zamanlarda dahi</mark> birbirine destek olduğu, güven ve sevgiye dayalı yakın ilişkisidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Emanet</span>\n                <div>Korunması veya sahibine verilmesi üzere bir kimseye <mark>güvenilerek bırakılan</mark> değerli eşyadır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Üslup</span>\n                <div>Konuşurken veya yazarken kullanılan <mark>ifade biçimi</mark>, anlatım tarzı ve hitap etme tarzıdır.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. Peygamberimizin İletişim Dili ve Üslubu</div>\n        <p class=\"sec-sub\">Hz. Muhammed&#39;in insanlarla iletişim kurarken tercih ettiği sade ve yapıcı dil.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>Sağlıklı İletişim:</strong> Huzurlu bir toplum inşa etmenin en önemli unsurlarından biri insanlar arasında <mark>sağlıklı iletişim</mark> kurmaktır. Sevgili Peygamberimiz de yaşadığı toplumda iletişime büyük bir <mark>önem vermiştir</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>Yapıcı ve Sade Dil:</strong> Peygamber Efendimiz <mark>olumsuz ifadelerden uzak</mark> bir iletişim dili kullanmıştır. O, insanlarla konuşurken son derece <mark>sade, anlaşılır ve akıcı</mark> bir üslup tercih etmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Tüm İnsanlara Yönelik:</strong> Hz. Muhammed bu yapıcı dili sadece sahabilere karşı değil, başkalarına ve <mark>tüm insanlara karşı</mark> göstermiştir. Onun konuşması işiten herkesin anlayabileceği kadar <mark>açık seçikti</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Konuları Tekrar Etme:</strong> Enes bin Malik, Peygamberimizin önem verdiği konuların iyi anlaşılmasını sağlamak için genellikle <mark>üçer defa tekrar ettiğini</mark> rivayet etmiştir. Bu yöntem konuların zihinlerde <mark>kalıcılığını</mark> artırmıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">5</div>\n                <div class=\"list-content\"><strong>Sohbet Günleri:</strong> Hz. Peygamber sahabilerin <mark>öğrenme isteklerini</mark> canlı tutmak için <mark>haftanın belli günlerinde</mark> onlarla bir araya gelmiştir. Her gün sohbet yapılmasını talep eden sahabilerin bu isteklerini geri çevirmiştir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. Beden Dili ve Muhatabın Durumu</div>\n        <p class=\"sec-sub\">Jestlerin kullanımı ve sorulara kişiye özel cevap verme yöntemi.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>Beden Dilinin Yeri:</strong> Hz. Peygamber sahabilerle iletişim kurarken yeri geldikçe <mark>beden dilinden</mark> yararlanmıştır. Konuşmalarında <mark>jest ve mimiklerin</mark> önemli bir yeri vardır ve sahabiler bunu rahatlıkla anlamıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>Yüz İfadesine Yansıma:</strong> Peygamber Efendimizin <mark>sevinci yüzünden okunduğu</mark> gibi kızgınlığı da yüzüne yansımıştır. Kab bin Malik, sevindiği zaman Peygamberimizin yüzünün <mark>ay gibi parladığını</mark> ifade etmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>Muhatabın İhtiyacı:</strong> Hz. Peygamber sahabilerin <mark>durumlarını dikkate alarak</mark> mesajlarını iletmiştir. Farklı sahabilerden gelen aynı soruya onların bireysel <mark>ihtiyaçlarını gözeterek</mark> farklı cevaplar vermiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>Farklı Cevap Örnekleri:</strong> En üstün amelin ne olduğunu soran bir sahabiye <mark>vaktinde kılınan namaz</mark> şeklinde cevap verirken, aynı soruyu soran başka bir sahabiye <mark>ana babaya iyilik</mark> şeklinde karşılık vermiştir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. Samimiyet, Sevgi ve Nezaket Örnekleri</div>\n        <p class=\"sec-sub\">Ashaba karşı gösterilen içten tutumlar ve çocuklarla iletişim.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>Nezaket ve Eğitim:</strong> Namazda hapşıran bir sahabiye başkası yerhamükellah deyince Peygamberimiz namaz sonrası onu hiç <mark>incitmemiştir</mark>. Sadece bu namazdır <mark>namaz kılarken konuşulmaz</mark> diyerek nazikçe uyarmıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Samimi ve Güleryüzlü Tavır:</strong> Ashabını çok seven Hz. Peygamber onlarla kurduğu iletişimde <mark>samimi bir üslup</mark> kullanmıştır. Ashaptan biriyle karşılaştığında <mark>mutlaka gülümsemiş</mark>, selam vermeden yanından ayrılmamıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>Çocuklarla İletişim:</strong> Hz. Peygamber <mark>çocukların seviyesine uygun</mark> bir dille konuşmuş, dünyalarına girerek sevgi dolu bir yaklaşım benimsemiştir. Hayvanları seven Ebu Umeyr ile her karşılaştığında <mark>kuşunun hâlini sormuştur</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>Güler Yüz ve İlgi:</strong> Hz. Muhammed insanlara karşı her zaman <mark>güler yüzlü bir tutum</mark> sergilemiş, onların değer verdiği şeyleri önemsemiştir. Bu yaklaşım toplum içinde <mark>sevgi ve saygı</mark> bağlarını güçlendirmiştir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. Güven Sembolü Olarak Hz. Muhammed</div>\n        <p class=\"sec-sub\">Mekkeli müşriklerin bile emanetlerini teslim ettiği El-Emin sıfatı.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>Zor Zamanda Dostluk:</strong> Peygamberimiz kendisine inanan ashabı için <mark>eşsiz bir dost</mark> olmuştur. Müslümanların maruz kaldığı hakaret ve zulümlere rağmen ashap Peygamberimize olan <mark>güvenini asla kaybetmemiştir</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Müşriklerin Güveni:</strong> Peygamberimiz Mekke toplumunda <mark>güvenilir bir kişi</mark> olarak biliniyordu. Sadece sahabiler değil Mekkeli müşrikler de ona <mark>tereddütsüz itimat ediyor</mark> ve en değerli mallarını emanet ediyorlardı.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Emanetlerin Teslimi:</strong> Hicret edeceği <mark>zorlu süreçte bile</mark> elindeki emanetleri sahiplerine ulaştırmayı ihmal etmemiştir. Kendisinde bulunan emanetleri sahiplerine ulaştırması için <mark>Hz. Ali&#39;ye teslim etmiştir</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>Evrensel Güvenilirlik:</strong> O, inanç farkı gözetmeksizin herkese karşı <mark>dürüst ve güvenilir</mark> olmuştur. Düşmanları bile onun bu dürüstlüğünü kabul etmek zorunda kalmış ve <mark>en kıymetli eşyalarını</mark> ona emanet etmiştir.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 Hz. Peygamber&#39;in İletişim Yöntemleri ve Amaçları</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>İletişim Unsuru</th><th>Uygulama Şekli</th><th>Eğitsel Amacı</th></tr></thead>\n              <tbody><tr><td>Konuları Tekrar Etme</td><td>Önemli hususları genellikle üçer defa tekrarlardı.</td><td>Bilginin zihinlerde kalıcı olmasını sağlamak.</td></tr><tr><td>Beden Dili Kullanımı</td><td>Konuşurken jest ve mimiklerden yararlanır, yüz ifadesini yansıtırdı.</td><td>Anlatımı pekiştirmek ve duyguyu karşı tarafa geçirmek.</td></tr><tr><td>Bireysel Yaklaşım</td><td>Aynı soruya muhatabın ihtiyacına göre farklı cevaplar verirdi.</td><td>Kişinin durumuna ve öğrenme ihtiyacına uygun rehberlik etmek.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>Aynı Soruya Farklı Cevaplar:</strong> Hz. Peygamber&#39;in aynı soruya farklı cevaplar vermesi çelişki değil, muhatabın o anki manevi ihtiyacına yönelik en doğru yönlendirmeyi yapma ilkesidir.</div><div class=\"trap-card\"><strong>Samimiyet ve Otorite Dengesi:</strong> Hz. Muhammed ashabıyla son derece samimi ve güleryüzlü iletişim kurmuş, ancak bu durum onun peygamberlik haysiyetine ve eğitsel otoritesine asla gölge düşürmemiştir.</div><div class=\"trap-card\"><strong>Emanet Bilinci:</strong> Kendisine zulmeden Mekkeli müşriklerin bile emanetlerini koruması, onun güvenilirliğinin inanç farkı gözetmeyen evrensel bir ilke olduğunu gösterir.</div><div class=\"trap-card\"><strong>Etkili İletişim İlkeleri:</strong> Peygamberimiz sözlü anlatımı beden dili ve samimi bir üslupla destekleyerek muhataplarının kalbine hitap etmiştir.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“Etkili iletişim ve güven, huzurlu bir toplumun temel taşıdır.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"topic\",\"header\":{\"grade\":\"7. Sınıf\",\"courseTitle\":\"Peygamberimizin Hayatı\",\"unitTitle\":\"2. ÜNİTE – Peygamberimizin Mekkeli Arkadaşları\",\"title\":\"1. Peygamberimizin Mekkeli Sahabilerle İletişimi\",\"subtitle\":\"Sevgili Peygamberimizin Mekkeli sahabilerle kurduğu etkili, güven veren ve örnek iletişim metotları.\",\"mottoOrQuote\":{\"label\":\"Hadis-i Şerif\",\"text\":\"Resulullah’ın (sav) konuşması, işiten herkesin anlayabileceği kadar açık seçikti.\",\"source\":\"Hz. Aişe (ra)\"}},\"concepts\":[{\"term\":\"İletişim\",\"definition\":\"İnsanların duygu, düşünce veya bilgilerini akla gelebilecek her türlü yolla birbirine aktarması sürecidir.\",\"highlightKeyword\":\"duygu, düşünce veya bilgilerini\",\"color\":\"amber\"},{\"term\":\"Sahabi\",\"definition\":\"Hz. Muhammed'i İslam döneminde gören, ona inanan ve Müslüman olarak ölen kimselere verilen isimdir.\",\"highlightKeyword\":\"İslam döneminde gören\",\"color\":\"emerald\"},{\"term\":\"Ashap\",\"definition\":\"Arkadaş anlamına gelen sahip kelimesinin çoğulu olup Hz. Peygamber'in arkadaşlarını ifade eder.\",\"highlightKeyword\":\"arkadaş anlamına gelen\",\"color\":\"sky\"},{\"term\":\"Emin\",\"definition\":\"Güvenilir, kendisine emniyet edilen ve emanetleri hakkıyla koruyup sahiplerine ulaştıran kimse demektir.\",\"highlightKeyword\":\"Güvenilir, kendisine emniyet edilen\",\"color\":\"rose\"},{\"term\":\"İtimat\",\"definition\":\"Bir kişiye karşı duyulan güven duygusu ve emniyet etme anlamlarına gelen temel bir erdemdir.\",\"highlightKeyword\":\"güven duygusu\",\"color\":\"violet\"},{\"term\":\"Jest ve Mimik\",\"definition\":\"Konuşurken anlamı pekiştirmek amacıyla el, kol ve yüz hareketlerinden yararlanma durumudur.\",\"highlightKeyword\":\"yüz hareketlerinden yararlanma\",\"color\":\"orange\"},{\"term\":\"Samimiyet\",\"definition\":\"Gösterişten uzak, içten ve dürüst duygularla davranarak karşısındaki insanla bağ kurmaktır.\",\"highlightKeyword\":\"Gösterişten uzak, içten\",\"color\":\"amber\"},{\"term\":\"Dostluk\",\"definition\":\"İnsanların zor zamanlarda dahi birbirine destek olduğu, güven ve sevgiye dayalı yakın ilişkisidir.\",\"highlightKeyword\":\"zor zamanlarda dahi\",\"color\":\"emerald\"},{\"term\":\"Emanet\",\"definition\":\"Korunması veya sahibine verilmesi üzere bir kimseye güvenilerek bırakılan değerli eşyadır.\",\"highlightKeyword\":\"güvenilerek bırakılan\",\"color\":\"sky\"},{\"term\":\"Üslup\",\"definition\":\"Konuşurken veya yazarken kullanılan ifade biçimi, anlatım tarzı ve hitap etme tarzıdır.\",\"highlightKeyword\":\"ifade biçimi\",\"color\":\"rose\"}],\"sections\":[{\"title\":\"1. Peygamberimizin İletişim Dili ve Üslubu\",\"subtitle\":\"Hz. Muhammed'in insanlarla iletişim kurarken tercih ettiği sade ve yapıcı dil.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"Sağlıklı İletişim\",\"text\":\"Huzurlu bir toplum inşa etmenin en önemli unsurlarından biri insanlar arasında sağlıklı iletişim kurmaktır. Sevgili Peygamberimiz de yaşadığı toplumda iletişime büyük bir önem vermiştir.\",\"highlightWords\":[\"sağlıklı iletişim\",\"önem vermiştir\"]},{\"label\":\"Yapıcı ve Sade Dil\",\"text\":\"Peygamber Efendimiz olumsuz ifadelerden uzak bir iletişim dili kullanmıştır. O, insanlarla konuşurken son derece sade, anlaşılır ve akıcı bir üslup tercih etmiştir.\",\"highlightWords\":[\"olumsuz ifadelerden uzak\",\"sade, anlaşılır ve akıcı\"]},{\"label\":\"Tüm İnsanlara Yönelik\",\"text\":\"Hz. Muhammed bu yapıcı dili sadece sahabilere karşı değil, başkalarına ve tüm insanlara karşı göstermiştir. Onun konuşması işiten herkesin anlayabileceği kadar açık seçikti.\",\"highlightWords\":[\"tüm insanlara karşı\",\"açık seçikti\"]},{\"label\":\"Konuları Tekrar Etme\",\"text\":\"Enes bin Malik, Peygamberimizin önem verdiği konuların iyi anlaşılmasını sağlamak için genellikle üçer defa tekrar ettiğini rivayet etmiştir. Bu yöntem konuların zihinlerde kalıcılığını artırmıştır.\",\"highlightWords\":[\"üçer defa tekrar ettiğini\",\"kalıcılığını\"]},{\"label\":\"Sohbet Günleri\",\"text\":\"Hz. Peygamber sahabilerin öğrenme isteklerini canlı tutmak için haftanın belli günlerinde onlarla bir araya gelmiştir. Her gün sohbet yapılmasını talep eden sahabilerin bu isteklerini geri çevirmiştir.\",\"highlightWords\":[\"haftanın belli günlerinde\",\"öğrenme isteklerini\"]}]},{\"title\":\"2. Beden Dili ve Muhatabın Durumu\",\"subtitle\":\"Jestlerin kullanımı ve sorulara kişiye özel cevap verme yöntemi.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"Beden Dilinin Yeri\",\"text\":\"Hz. Peygamber sahabilerle iletişim kurarken yeri geldikçe beden dilinden yararlanmıştır. Konuşmalarında jest ve mimiklerin önemli bir yeri vardır ve sahabiler bunu rahatlıkla anlamıştır.\",\"highlightWords\":[\"beden dilinden\",\"jest ve mimiklerin\"]},{\"label\":\"Yüz İfadesine Yansıma\",\"text\":\"Peygamber Efendimizin sevinci yüzünden okunduğu gibi kızgınlığı da yüzüne yansımıştır. Kab bin Malik, sevindiği zaman Peygamberimizin yüzünün ay gibi parladığını ifade etmiştir.\",\"highlightWords\":[\"sevinci yüzünden okunduğu\",\"ay gibi parladığını\"]},{\"label\":\"Muhatabın İhtiyacı\",\"text\":\"Hz. Peygamber sahabilerin durumlarını dikkate alarak mesajlarını iletmiştir. Farklı sahabilerden gelen aynı soruya onların bireysel ihtiyaçlarını gözeterek farklı cevaplar vermiştir.\",\"highlightWords\":[\"durumlarını dikkate alarak\",\"ihtiyaçlarını gözeterek\"]},{\"label\":\"Farklı Cevap Örnekleri\",\"text\":\"En üstün amelin ne olduğunu soran bir sahabiye vaktinde kılınan namaz şeklinde cevap verirken, aynı soruyu soran başka bir sahabiye ana babaya iyilik şeklinde karşılık vermiştir.\",\"highlightWords\":[\"Vaktinde kılınan namaz\",\"Ana babaya iyilik\"]}]},{\"title\":\"3. Samimiyet, Sevgi ve Nezaket Örnekleri\",\"subtitle\":\"Ashaba karşı gösterilen içten tutumlar ve çocuklarla iletişim.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Nezaket ve Eğitim\",\"text\":\"Namazda hapşıran bir sahabiye başkası yerhamükellah deyince Peygamberimiz namaz sonrası onu hiç incitmemiştir. Sadece bu namazdır namaz kılarken konuşulmaz diyerek nazikçe uyarmıştır.\",\"highlightWords\":[\"incitmemiştir\",\"namaz kılarken konuşulmaz\"]},{\"label\":\"Samimi ve Güleryüzlü Tavır\",\"text\":\"Ashabını çok seven Hz. Peygamber onlarla kurduğu iletişimde samimi bir üslup kullanmıştır. Ashaptan biriyle karşılaştığında mutlaka gülümsemiş, selam vermeden yanından ayrılmamıştır.\",\"highlightWords\":[\"samimi bir üslup\",\"mutlaka gülümsemiş\"]},{\"label\":\"Çocuklarla İletişim\",\"text\":\"Hz. Peygamber çocukların seviyesine uygun bir dille konuşmuş, dünyalarına girerek sevgi dolu bir yaklaşım benimsemiştir. Hayvanları seven Ebu Umeyr ile her karşılaştığında kuşunun hâlini sormuştur.\",\"highlightWords\":[\"çocukların seviyesine uygun\",\"kuşunun hâlini sormuştur\"]},{\"label\":\"Güler Yüz ve İlgi\",\"text\":\"Hz. Muhammed insanlara karşı her zaman güler yüzlü bir tutum sergilemiş, onların değer verdiği şeyleri önemsemiştir. Bu yaklaşım toplum içinde sevgi ve saygı bağlarını güçlendirmiştir.\",\"highlightWords\":[\"güler yüzlü bir tutum\",\"sevgi ve saygı\"]}]},{\"title\":\"4. Güven Sembolü Olarak Hz. Muhammed\",\"subtitle\":\"Mekkeli müşriklerin bile emanetlerini teslim ettiği El-Emin sıfatı.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"Zor Zamanda Dostluk\",\"text\":\"Peygamberimiz kendisine inanan ashabı için eşsiz bir dost olmuştur. Müslümanların maruz kaldığı hakaret ve zulümlere rağmen ashap Peygamberimize olan güvenini asla kaybetmemiştir.\",\"highlightWords\":[\"eşsiz bir dost\",\"güvenini asla kaybetmemiştir\"]},{\"label\":\"Müşriklerin Güveni\",\"text\":\"Peygamberimiz Mekke toplumunda güvenilir bir kişi olarak biliniyordu. Sadece sahabiler değil Mekkeli müşrikler de ona tereddütsüz itimat ediyor ve en değerli mallarını emanet ediyorlardı.\",\"highlightWords\":[\"güvenilir bir kişi\",\"tereddütsüz itimat ediyor\"]},{\"label\":\"Emanetlerin Teslimi\",\"text\":\"Hicret edeceği zorlu süreçte bile elindeki emanetleri sahiplerine ulaştırmayı ihmal etmemiştir. Kendisinde bulunan emanetleri sahiplerine ulaştırması için Hz. Ali'ye teslim etmiştir.\",\"highlightWords\":[\"zorlu süreçte bile\",\"Hz. Ali'ye teslim etmiştir\"]},{\"label\":\"Evrensel Güvenilirlik\",\"text\":\"O, inanç farkı gözetmeksizin herkese karşı dürüst ve güvenilir olmuştur. Düşmanları bile onun bu dürüstlüğünü kabul etmek zorunda kalmış ve en kıymetli eşyalarını ona emanet etmiştir.\",\"highlightWords\":[\"dürüst ve güvenilir\",\"en kıymetli eşyalarını\"]}]}],\"comparisonTable\":{\"title\":\"Hz. Peygamber'in İletişim Yöntemleri ve Amaçları\",\"headers\":[\"İletişim Unsuru\",\"Uygulama Şekli\",\"Eğitsel Amacı\"],\"rows\":[[\"Konuları Tekrar Etme\",\"Önemli hususları genellikle üçer defa tekrarlardı.\",\"Bilginin zihinlerde kalıcı olmasını sağlamak.\"],[\"Beden Dili Kullanımı\",\"Konuşurken jest ve mimiklerden yararlanır, yüz ifadesini yansıtırdı.\",\"Anlatımı pekiştirmek ve duyguyu karşı tarafa geçirmek.\"],[\"Bireysel Yaklaşım\",\"Aynı soruya muhatabın ihtiyacına göre farklı cevaplar verirdi.\",\"Kişinin durumuna ve öğrenme ihtiyacına uygun rehberlik etmek.\"]]},\"criticalPoints\":[{\"title\":\"Aynı Soruya Farklı Cevaplar\",\"description\":\"Hz. Peygamber'in aynı soruya farklı cevaplar vermesi çelişki değil, muhatabın o anki manevi ihtiyacına yönelik en doğru yönlendirmeyi yapma ilkesidir.\"},{\"title\":\"Samimiyet ve Otorite Dengesi\",\"description\":\"Hz. Muhammed ashabıyla son derece samimi ve güleryüzlü iletişim kurmuş, ancak bu durum onun peygamberlik haysiyetine ve eğitsel otoritesine asla gölge düşürmemiştir.\"},{\"title\":\"Emanet Bilinci\",\"description\":\"Kendisine zulmeden Mekkeli müşriklerin bile emanetlerini koruması, onun güvenilirliğinin inanç farkı gözetmeyen evrensel bir ilke olduğunu gösterir.\"},{\"title\":\"Etkili İletişim İlkeleri\",\"description\":\"Peygamberimiz sözlü anlatımı beden dili ve samimi bir üslupla destekleyerek muhataplarının kalbine hitap etmiştir.\"}],\"notebookNotes\":[{\"groupTitle\":\"İletişim Kuralları ve Üslup\",\"points\":[\"Hz. Peygamber insanlarla iletişim kurarken her zaman sade, anlaşılır ve akıcı bir üslup tercih etmiştir.\",\"Önemli konuların daha iyi anlaşılmasını sağlamak için açıklamalarını genellikle üç defa tekrarlamıştır.\",\"Konuşmalarında beden dilini, jest ve mimikleri etkili bir şekilde kullanmıştır.\"]},{\"groupTitle\":\"Örnek Davranışlar ve Dostluk\",\"points\":[\"Ashabıyla karşılaştığında mutlaka gülümsemiş, selam vermiş ve hatırlarını sormuştur.\",\"Çocukların dünyasına inerek onlarla sevgi dolu ve anlayışlı bir iletişim kurmuştur.\",\"Mekkeli müşriklerin bile düşmanlıklarına rağmen güvenip emanetlerini teslim ettiği El-Emin sıfatına sahiptir.\"]},{\"groupTitle\":\"Muhataba Göre Yaklaşım\",\"points\":[\"Hz. Muhammed aynı soruyu soran farklı kişilere onların ihtiyaçlarına göre çeşitli cevaplar vermiştir.\",\"Eğitim ve iletişim sürecinde bireysel farklılıkları gözetmek en temel sünnetlerdendir.\"]}],\"footerQuote\":\"Etkili iletişim ve güven, huzurlu bir toplumun temel taşıdır.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T19:06:23.436Z"
+}
