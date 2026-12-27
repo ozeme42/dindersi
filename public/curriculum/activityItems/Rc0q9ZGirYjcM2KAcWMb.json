@@ -1,0 +1,331 @@
+[
+  {
+    "id": "concept_Rc0q9ZGirYjcM2KAcWMb_0",
+    "type": "concept",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Dostluk"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Rc0q9ZGirYjcM2KAcWMb_1",
+    "type": "concept",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kardeşlik"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Rc0q9ZGirYjcM2KAcWMb_2",
+    "type": "concept",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Ensar"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Rc0q9ZGirYjcM2KAcWMb_3",
+    "type": "concept",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Muhacir"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Rc0q9ZGirYjcM2KAcWMb_4",
+    "type": "concept",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Tevazu"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Rc0q9ZGirYjcM2KAcWMb_5",
+    "type": "concept",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kibir"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Rc0q9ZGirYjcM2KAcWMb_6",
+    "type": "concept",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Takva"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Rc0q9ZGirYjcM2KAcWMb_7",
+    "type": "concept",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İyilik"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Rc0q9ZGirYjcM2KAcWMb_8",
+    "type": "concept",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Zulüm"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Rc0q9ZGirYjcM2KAcWMb_9",
+    "type": "concept",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Mazlum"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Rc0q9ZGirYjcM2KAcWMb_0",
+    "type": "definition",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Dostluk",
+      "definition": "İnsanların sevgi, güven, sadakat ve samimiyet temelinde kurdukları güçlü ve kalıcı bağdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Rc0q9ZGirYjcM2KAcWMb_1",
+    "type": "definition",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Kardeşlik",
+      "definition": "Müslümanların aralarındaki bağın kan bağı kadar güçlü ve samimi olmasını ifade eden dini kavramdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Rc0q9ZGirYjcM2KAcWMb_2",
+    "type": "definition",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Ensar",
+      "definition": "Mekke'den göç eden muhacir Müslümanlara her şeylerini paylaşarak kucak açan Medineli Müslümanlardır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Rc0q9ZGirYjcM2KAcWMb_3",
+    "type": "definition",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Muhacir",
+      "definition": "İslam'ı yaşamak uğruna Mekke'den Medine'ye göç eden ve her şeyini geride bırakan müminlerdir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Rc0q9ZGirYjcM2KAcWMb_4",
+    "type": "definition",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Tevazu",
+      "definition": "Kibirden uzak durarak insanlarla sıcak, samimi ve alçakgönüllü ilişkiler kurma erdemidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Rc0q9ZGirYjcM2KAcWMb_5",
+    "type": "definition",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Kibir",
+      "definition": "İnsanın kendini beğenmesi ve başkalarını küçük görerek yanına kimseyi yaklaştırmaması durumudur."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Rc0q9ZGirYjcM2KAcWMb_6",
+    "type": "definition",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Takva",
+      "definition": "Allah'a karşı gelmekten sakınma, O'nun emirlerine uyup yasaklarından kaçınma duyarlılığıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Rc0q9ZGirYjcM2KAcWMb_7",
+    "type": "definition",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "İyilik",
+      "definition": "İnsanın hayatının merkezine aldığı, her şartta karşılıksız olarak güzellik üretme çabasıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Rc0q9ZGirYjcM2KAcWMb_8",
+    "type": "definition",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Zulüm",
+      "definition": "Haksızlık yapmak, başkalarının haklarına zarar vermek ve kötülük üzere yardımlaşmaktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Rc0q9ZGirYjcM2KAcWMb_9",
+    "type": "definition",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Mazlum",
+      "definition": "Haksızlığa uğramış, zulüm görmüş ve yardıma ihtiyaç duyan masum insan demektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Rc0q9ZGirYjcM2KAcWMb_0",
+    "type": "sentence",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İnsan sosyal bir varlıktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Rc0q9ZGirYjcM2KAcWMb_1",
+    "type": "sentence",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Dostluk sevgi ve güven üzerine kurulur."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Rc0q9ZGirYjcM2KAcWMb_2",
+    "type": "sentence",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Müminler birbirlerinin kardeşidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Rc0q9ZGirYjcM2KAcWMb_3",
+    "type": "sentence",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Ensar ve muhacir kardeşliği fedakârlık örneğidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Rc0q9ZGirYjcM2KAcWMb_4",
+    "type": "sentence",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Tevazu, alçakgönüllü olmak demektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Rc0q9ZGirYjcM2KAcWMb_5",
+    "type": "sentence",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kibir, kendini beğenmek ve başkalarını küçümsemektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Rc0q9ZGirYjcM2KAcWMb_6",
+    "type": "sentence",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Arkadaş seçimi insanın ahlakını etkiler."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Rc0q9ZGirYjcM2KAcWMb_7",
+    "type": "sentence",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Müslüman iyilik ve takva üzere yardımlaşır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Rc0q9ZGirYjcM2KAcWMb_8",
+    "type": "sentence",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kötülüğe iyilikle karşılık vermek güzel ahlaktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  }
+]

@@ -1,0 +1,331 @@
+[
+  {
+    "id": "concept_qLGr7GhVnyzQXkz7VjOH_0",
+    "type": "concept",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Esma-i Hüsna"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_qLGr7GhVnyzQXkz7VjOH_1",
+    "type": "concept",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kerim"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_qLGr7GhVnyzQXkz7VjOH_2",
+    "type": "concept",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kuddüs"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_qLGr7GhVnyzQXkz7VjOH_3",
+    "type": "concept",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Tevvab"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_qLGr7GhVnyzQXkz7VjOH_4",
+    "type": "concept",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Tövbe"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_qLGr7GhVnyzQXkz7VjOH_5",
+    "type": "concept",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Rızık"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_qLGr7GhVnyzQXkz7VjOH_6",
+    "type": "concept",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İhsan"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_qLGr7GhVnyzQXkz7VjOH_7",
+    "type": "concept",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Münezzeh"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_qLGr7GhVnyzQXkz7VjOH_8",
+    "type": "concept",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Şükür"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_qLGr7GhVnyzQXkz7VjOH_9",
+    "type": "concept",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Helallik"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_qLGr7GhVnyzQXkz7VjOH_0",
+    "type": "definition",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Esma-i Hüsna",
+      "definition": "Yüce Allah'ın en güzel isimlerini ifade eden kavram olup O'nun sonsuz sıfatlarını ve yüceliğini tanıtır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_qLGr7GhVnyzQXkz7VjOH_1",
+    "type": "definition",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Kerim",
+      "definition": "Yüce Allah'ın cömert olan, yarattıklarını rızıklandıran ve nimetlerini karşılıksız veren güzel ismidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_qLGr7GhVnyzQXkz7VjOH_2",
+    "type": "definition",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Kuddüs",
+      "definition": "Her türlü eksiklikten, kusurdan ve hatadan uzak olan, kemal ve güzellik sahibi anlamına gelen ilahi isimdir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_qLGr7GhVnyzQXkz7VjOH_3",
+    "type": "definition",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Tevvab",
+      "definition": "Kullarını bağışlayan, onların günahlarından pişmanlık duyup yaptığı tövbeleri çokça kabul eden demektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_qLGr7GhVnyzQXkz7VjOH_4",
+    "type": "definition",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Tövbe",
+      "definition": "Kulun işlediği hata ve günahlardan pişmanlık duyarak Allah'tan bağışlanma dilemesi ve O'na yönelmesidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_qLGr7GhVnyzQXkz7VjOH_5",
+    "type": "definition",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Rızık",
+      "definition": "Yüce Allah'ın yarattığı bütün canlılara maddi ve manevi olarak verdiği her türlü nimet ve lütufdur."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_qLGr7GhVnyzQXkz7VjOH_6",
+    "type": "definition",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "İhsan",
+      "definition": "Allah'ın kullarına karşılıksız olarak yaptığı iyilikler, ikramlar ve lütuflar anlamına gelmektedir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_qLGr7GhVnyzQXkz7VjOH_7",
+    "type": "definition",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Münezzeh",
+      "definition": "Her türlü eksiklikten, noksanlıktan ve kusurdan uzak ve arınmış olan manasına gelen ilahi sıfattır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_qLGr7GhVnyzQXkz7VjOH_8",
+    "type": "definition",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Şükür",
+      "definition": "Yüce Allah'ın verdiği sayısız nimetlere karşı kulun duyduğu memnuniyeti dile getirmesi ve O'na teşekkür etmesidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_qLGr7GhVnyzQXkz7VjOH_9",
+    "type": "definition",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Helallik",
+      "definition": "Başka bir insanın hakkını ihlal eden kişinin o kimseden özür dileyerek rızasını alması durumudur."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_qLGr7GhVnyzQXkz7VjOH_0",
+    "type": "sentence",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Esma-i Hüsna Allah'ın güzel isimleridir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_qLGr7GhVnyzQXkz7VjOH_1",
+    "type": "sentence",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kerim, Allah'ın cömert olduğunu gösterir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_qLGr7GhVnyzQXkz7VjOH_2",
+    "type": "sentence",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Allah nimetlerini karşılıksız verir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_qLGr7GhVnyzQXkz7VjOH_3",
+    "type": "sentence",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kuddüs, her türlü eksiklikten uzak olan demektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_qLGr7GhVnyzQXkz7VjOH_4",
+    "type": "sentence",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Tevvab, tövbeleri çokça kabul eden demektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_qLGr7GhVnyzQXkz7VjOH_5",
+    "type": "sentence",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Tövbe, günahlardan pişmanlık duymaktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_qLGr7GhVnyzQXkz7VjOH_6",
+    "type": "sentence",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Allah'ın rızkı bütün canlıları kuşatır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_qLGr7GhVnyzQXkz7VjOH_7",
+    "type": "sentence",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Şükür, nimetlere karşı teşekkür etmektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_qLGr7GhVnyzQXkz7VjOH_8",
+    "type": "sentence",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Müslüman cömert ve paylaşımcı olmalıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  }
+]

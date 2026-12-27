@@ -1,0 +1,82 @@
+{
+  "concepts": [
+    "Edep",
+    "Hayâ",
+    "Adabımuaşeret",
+    "Takva",
+    "Ziynet",
+    "Arsızlık",
+    "İbadet",
+    "Hikmet",
+    "Zayıf Karakter",
+    "Hayâ Timsali"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Edep",
+      "definition": "Toplumun iyi kabul ettiği davranışlarda bulunmak, görgülü ve erdemli olmak demektir."
+    },
+    {
+      "concept": "Hayâ",
+      "definition": "Kişinin çirkin davranışlardan rahatsız olup onları terk etmesi ve utanma duyusudur."
+    },
+    {
+      "concept": "Adabımuaşeret",
+      "definition": "Görgü kuralları anlamına gelir ve edeb kelimesinin çoğulu olan adap sözcüğünden türetilmiştir."
+    },
+    {
+      "concept": "Takva",
+      "definition": "Yüce Allah’a karşı gelmekten sakınmak ve O'nun emirlerine titizlikle uymak demektir."
+    },
+    {
+      "concept": "Ziynet",
+      "definition": "İnsanın ahlakını güzelleştiren, onu zarifleştiren ve Allah katında değerli kılan süstür."
+    },
+    {
+      "concept": "Arsızlık",
+      "definition": "Utanma duygusunu yitirmek anlamına gelir ve insanı çirkinleştirerek kötülüğe sürükler."
+    },
+    {
+      "concept": "İbadet",
+      "definition": "Yüce Allah'ın rızasını kazanmak amacıyla O'nun koyduğu ilke ve prensiplere uymaktır."
+    },
+    {
+      "concept": "Hikmet",
+      "definition": "Kur'an ve sünnet çizgisinde hayatı anlamlandırma ve doğru kararlar verme yeteneğidir."
+    },
+    {
+      "concept": "Zayıf Karakter",
+      "definition": "Kötülüğe kötülükle karşılık vermeyi ilke edinen kişilik yapısıdır."
+    },
+    {
+      "concept": "Hayâ Timsali",
+      "definition": "Davranışları ve sözleriyle utangaçlık ve iffet ölçülerini en üst düzeyde yaşayan örnek şahsiyettir."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] EDEP VE HAYÂNIN TEMELLERİ",
+    "1. İslam ahlakının özünü edep ve hayâ kavramları oluşturur.",
+    "2. Edep toplumun iyi kabul ettiği kurallara uygun davranma erdemidir.",
+    "3. Hayâ kişinin çirkin işlerden rahatsız olup utanma duyumuzu diri tutmasıdır.",
+    "[BAŞLIK] PEYGAMBERİMİZİN ÖRNEKLİĞİ",
+    "4. Peygamberimiz güzel ahlakı tamamlamak için gönderilen en büyük hayâ timsalidir.",
+    "5. O, asla hakaret etmemiş ve kaba söz söylemeyerek en güzel üslubu kullanmıştır.",
+    "6. Müslümanlar ilişkilerinde Hz. Muhammed'in örnek ahlakını rehber edinmelidir.",
+    "[BAŞLIK] GÜNLÜK HAYAT KURALLARI",
+    "7. Adabımuaşeret kuralları toplumda huzuru ve karşılıklı saygıyı sağlar.",
+    "8. Büyüklere saygı, küçüklere şefkat göstermek İslam edebinin gereğidir.",
+    "9. Verilen sözleri tutmak ve temizliğe dikkat etmek Müslüman kimliğinin parçasıdır."
+  ],
+  "activitySentences": [
+    "İslam ahlakının özü edep ve hayâdır.",
+    "Edep, güzel davranışlarda bulunmaktır.",
+    "Hayâ, çirkin davranışlardan utanmaktır.",
+    "Adabımuaşeret görgü kuralları demektir.",
+    "Takva, Allah'a karşı gelmekten sakınmaktır.",
+    "Peygamberimiz en güzel ahlak örneğidir.",
+    "Büyüklere saygı göstermek edebin gereğidir.",
+    "Verilen sözü tutmak Müslümanlığın parçasıdır.",
+    "Kaba söz ve hakaret İslam ahlakına aykırıdır."
+  ],
+  "updatedAt": "2026-12-27T20:31:29.064Z"
+}

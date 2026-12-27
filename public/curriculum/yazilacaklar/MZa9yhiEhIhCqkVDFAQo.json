@@ -1,0 +1,94 @@
+{
+  "concepts": [
+    "Mescit",
+    "Cami",
+    "Minare",
+    "Şerefe",
+    "Kubbe",
+    "Şadırvan",
+    "Mihrap",
+    "Minber",
+    "Vaaz Kürsüsü",
+    "Mescid-i Haram",
+    "Mescid-i Nebi",
+    "Mescid-i Aksâ"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Mescit",
+      "definition": "Sözlükte secde edilen yer anlamına gelen mescit, içerisinde ibadet edilen ve Müslümanların bir araya geldiği mukaddes mekânlardır."
+    },
+    {
+      "concept": "Cami",
+      "definition": "Toplayan ve bir araya getiren demektir. Toplumumuzda genellikle büyük ibadet mekânları için bu isim kullanılmaktadır."
+    },
+    {
+      "concept": "Minare",
+      "definition": "Müezzinin ezan okuduğu ve sela verdiği yüksek ve ince yapılı mimari unsurdur."
+    },
+    {
+      "concept": "Şerefe",
+      "definition": "Minarenin etrafını çevreleyen, müezzinin ezan okumak için çıktığı balkon benzeri bölümdür."
+    },
+    {
+      "concept": "Kubbe",
+      "definition": "Mescitlerin ve camilerin üzerini örten yarım küre biçimindeki mimari örtü sistemidir."
+    },
+    {
+      "concept": "Şadırvan",
+      "definition": "Cami avlularında bulunan ve cemaatin ibadet öncesinde abdest almasını sağlayan su yapısıdır."
+    },
+    {
+      "concept": "Mihrap",
+      "definition": "Kâbe yönünü gösteren ve imamın cemaate namaz kıldırırken durduğu duvar nişidir."
+    },
+    {
+      "concept": "Minber",
+      "definition": "Cuma ve bayram namazlarında hutbe okumak için çıkılan merdivenli ve yüksekçe yerdir."
+    },
+    {
+      "concept": "Vaaz Kürsüsü",
+      "definition": "Camide vaaz verip cemaati dini konularda aydınlatan kişinin oturduğu yüksekçe yerdir."
+    },
+    {
+      "concept": "Mescid-i Haram",
+      "definition": "Tam ortasında Kâbe'nin yer aldığı, saygı gösterilmesi gereken geniş ve kutsal alandır."
+    },
+    {
+      "concept": "Mescid-i Nebi",
+      "definition": "Hz. Muhammed'in hicretten sonra ashabıyla birlikte inşa ettiği ve yapımında bizzat çalıştığı peygamber mescididir."
+    },
+    {
+      "concept": "Mescid-i Aksâ",
+      "definition": "Kudüs'te bulunan, Müslümanların ilk kıblesi olan ve uzak mescit anlamına gelen kutsal mabettir."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] MESCİTLERİN ANLAMI VE İŞLEVLERİ",
+    "1. Mescit sözlükte secde edilen yer anlamına gelir ve ibadet ile ilim merkezidir.",
+    "2. Mescitler toplumun her kesiminden insanı bir araya getiren birlik mekânlarıdır.",
+    "3. Cami kelimesi insanları toplayan ve bir araya getiren manasını taşır.",
+    "[BAŞLIK] MİMARİDE ÖNEMLİ BÖLÜMLER",
+    "4. Şadırvan abdest alma yeri, kubbe ise caminin yarım küre şeklindeki örtüsüdür.",
+    "5. Minare ezan okunan yüksek yapı, şerefe ise minarenin balkonudur.",
+    "6. Mihrap kıbleyi gösterirken, minber hutbe okunan merdivenli yüksek yerdir.",
+    "[BAŞLIK] KUTSAL ÜÇ MESCİT",
+    "7. Mescid-i Haram içinde Kâbe'yi barındıran tüm Müslümanların kıblesidir.",
+    "8. Mescid-i Nebi hicretten sonra inşa edilen Peygamber Mescidi'dir.",
+    "9. Mescid-i Aksâ Kudüs'te yer alan ilk kıblemiz ve uzak mescittir."
+  ],
+  "activitySentences": [
+    "Mescit, secde edilen yer demektir.",
+    "Cami, insanları bir araya getiren mekândır.",
+    "Minare, ezan okunan yüksek yapıdır.",
+    "Şerefe, minarenin ezan okunan balkonudur.",
+    "Kubbe, caminin yarım küre şeklindeki örtüsüdür.",
+    "Şadırvanda abdest alınır.",
+    "Mihrap kıble yönünü gösterir.",
+    "Minber, hutbe okunan yüksek yerdir.",
+    "Mescid-i Haram içinde Kâbe bulunur.",
+    "Mescid-i Nebi, Peygamberimizin mescididir.",
+    "Mescid-i Aksâ, Müslümanların ilk kıblesidir."
+  ],
+  "updatedAt": "2026-12-27T20:31:29.064Z"
+}

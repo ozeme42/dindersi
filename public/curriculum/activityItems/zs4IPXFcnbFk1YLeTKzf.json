@@ -1,0 +1,331 @@
+[
+  {
+    "id": "concept_zs4IPXFcnbFk1YLeTKzf_0",
+    "type": "concept",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Hak"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_zs4IPXFcnbFk1YLeTKzf_1",
+    "type": "concept",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kul Hakkı"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_zs4IPXFcnbFk1YLeTKzf_2",
+    "type": "concept",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Allah Hakkı"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_zs4IPXFcnbFk1YLeTKzf_3",
+    "type": "concept",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Adalet"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_zs4IPXFcnbFk1YLeTKzf_4",
+    "type": "concept",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Müflis"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_zs4IPXFcnbFk1YLeTKzf_5",
+    "type": "concept",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Helalleşme"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_zs4IPXFcnbFk1YLeTKzf_6",
+    "type": "concept",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Emanet"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_zs4IPXFcnbFk1YLeTKzf_7",
+    "type": "concept",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Tövbe"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_zs4IPXFcnbFk1YLeTKzf_8",
+    "type": "concept",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Toplumsal Düzen"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_zs4IPXFcnbFk1YLeTKzf_9",
+    "type": "concept",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İyilik"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_zs4IPXFcnbFk1YLeTKzf_0",
+    "type": "definition",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Hak",
+      "definition": "Hak kelimesi gerçekte bir varlığı bulunan şey anlamına gelir. Terim olarak ise dinin ve hukuk düzeninin şahıslara tanıdığı yetki ve menfaatleri ifade eder."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_zs4IPXFcnbFk1YLeTKzf_1",
+    "type": "definition",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Kul Hakkı",
+      "definition": "İnsanın diğer insanlarla olan hukukunu, birbirlerinin malına, canına ve onuruna zarar vermeme yükümlülüğünü ifade eden temel ahlaki ilkedir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_zs4IPXFcnbFk1YLeTKzf_2",
+    "type": "definition",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Allah Hakkı",
+      "definition": "Allah’ın insan üzerindeki haklarını ve kulların O'na karşı yerine getirmesi gereken ibadet yükümlülüklerini kapsayan ilahi emirlerdir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_zs4IPXFcnbFk1YLeTKzf_3",
+    "type": "definition",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Adalet",
+      "definition": "Her şeyi yerli yerine koymayı, hak sahibine hakkını vermeyi, dengeli bir tavra sahip olmayı ve hayatın her alanında ölçülü davranmayı ifade eder."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_zs4IPXFcnbFk1YLeTKzf_4",
+    "type": "definition",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Müflis",
+      "definition": "Dünyada işlediği haksızlıklar ve kul hakları yüzünden kıyamet gününde kıldığı namaz ve ibadetlerin sevapları tükenen ve mağdurların günahları yüklenen kimsedir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_zs4IPXFcnbFk1YLeTKzf_5",
+    "type": "definition",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Helalleşme",
+      "definition": "İşlenen bir haksızlık sonrasında hakkına girdiği kişiden de helallik alarak af dilemek, rızasını sağlamak ve aradaki borcu ortadan kaldırmak demektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_zs4IPXFcnbFk1YLeTKzf_6",
+    "type": "definition",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Emanet",
+      "definition": "Yüce Allah tarafından insana verilmiş olan, hayvanlar ve doğa dahil bütün varlıkların gözetilmesi gereken sorumluluk alanıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_zs4IPXFcnbFk1YLeTKzf_7",
+    "type": "definition",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Tövbe",
+      "definition": "İşlenen günahlardan pişmanlığımızı dile getirerek Allah'tan bağışlanma dilemek ve kul haklarında ayrıca hak sahibinden özür dileyerek helallik almaktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_zs4IPXFcnbFk1YLeTKzf_8",
+    "type": "definition",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Toplumsal Düzen",
+      "definition": "Toplumu korumak ve sosyal düzeni sağlamak için koyulan kuralların ihlal edilmesi kul hakkı olduğu gibi aynı zamanda Allah hakkıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_zs4IPXFcnbFk1YLeTKzf_9",
+    "type": "definition",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "İyilik",
+      "definition": "Başkalarına yardım etmek, haklara riayet etmek ve salih ameller işleyerek Allah katında mükâfat kazanmak için gayret etmektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_zs4IPXFcnbFk1YLeTKzf_0",
+    "type": "sentence",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Hak, hak sahibine ait olan değerdir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_zs4IPXFcnbFk1YLeTKzf_1",
+    "type": "sentence",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Haklar Allah hakkı ve kul hakkı olmak üzere ikiye ayrılır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_zs4IPXFcnbFk1YLeTKzf_2",
+    "type": "sentence",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kul hakkı yemek büyük günahtır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_zs4IPXFcnbFk1YLeTKzf_3",
+    "type": "sentence",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kul hakkı için helallik almak gerekir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_zs4IPXFcnbFk1YLeTKzf_4",
+    "type": "sentence",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Müflis, kul hakları yüzünden sevaplarını kaybedendir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_zs4IPXFcnbFk1YLeTKzf_5",
+    "type": "sentence",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Emanet, korunması gereken sorumluluktur."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_zs4IPXFcnbFk1YLeTKzf_6",
+    "type": "sentence",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Hayvanların ve doğanın da hakları vardır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_zs4IPXFcnbFk1YLeTKzf_7",
+    "type": "sentence",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Tövbe, kul hakkına karşı pişmanlık duymaktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_zs4IPXFcnbFk1YLeTKzf_8",
+    "type": "sentence",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Adalet, herkese hakkını vermektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  }
+]

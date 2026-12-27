@@ -1,0 +1,82 @@
+{
+  "concepts": [
+    "Temizlik",
+    "Taharet",
+    "Nezafet",
+    "İman",
+    "İbadet",
+    "Manevî Temizlik",
+    "Maddî Temizlik",
+    "Ayet",
+    "Hadis",
+    "Örneklik"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Temizlik",
+      "definition": "Bedenin, elbisenin ve çevrenin kirlerden arındırılması, ayrıca akıl ve kalbin kötü duygu ve düşüncelerden uzak tutulmasıdır."
+    },
+    {
+      "concept": "Taharet",
+      "definition": "Temizlik kelimesiyle aynı anlama gelen, maddî ve manevî kirlerden arınma durumunu ifade eden dinî bir terimdir."
+    },
+    {
+      "concept": "Nezafet",
+      "definition": "Temizlik ve paklık anlamlarına gelen, kişinin dış görünüşünde ve çevresinde gösterdiği düzen ve titizliktir."
+    },
+    {
+      "concept": "İman",
+      "definition": "Yüce Allah'ın varlığına ve birliğine kalben inanmak, dinin hükümlerini içtenlikle kabul edip uygulamaktır."
+    },
+    {
+      "concept": "İbadet",
+      "definition": "Yüce Allah'ın rızasını kazanmak amacıyla yapılan ve dinen güzel kabul edilen her türlü davranış ve kulluk görevleridir."
+    },
+    {
+      "concept": "Manevî Temizlik",
+      "definition": "Kalbin ve ahlakın kötü huylardan, günahlardan, kötü düşüncelerden arındırılarak erdemli bir hale getirilmesidir."
+    },
+    {
+      "concept": "Maddî Temizlik",
+      "definition": "Bedenin, giysilerin ve yaşanılan çevrenin gözle görülen kir ve pisliklerden su ve benzeri maddelerle yıkanarak temizlenmesidir."
+    },
+    {
+      "concept": "Ayet",
+      "definition": "Kur'an-ı Kerim surelerini oluşturan, Allah'ın kelamı olan cümleler veya harfler bütünüdür."
+    },
+    {
+      "concept": "Hadis",
+      "definition": "Sevgili Peygamberimiz Hz. Muhammed'in sözleri, fiilleri ve onayladığı davranışların bütünüdür."
+    },
+    {
+      "concept": "Örneklik",
+      "definition": "Hz. Peygamber'in hayatı boyunca her konuda Müslümanlara rehberlik etmesi ve güzel davranışlarıyla model olmasıdır."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] TEMEL KAVRAMLAR",
+    "1. Temizlik; bedenin, elbisenin, çevrenin kirlerden arındırılması ve kalbin kötü düşüncelerden uzak tutulmasıdır.",
+    "2. Taharet ve nezafet kelimeleri temizlik ile aynı anlama gelir.",
+    "3. Müslümanlar Allah'ın sevgisini kazanmak için temiz olmak zorundadır.",
+    "[BAŞLIK] AYET VE HADİSLER",
+    "4. Yüce Allah Tevbe suresi 108. ayette Allah tertemiz olanları sever buyurmuştur.",
+    "5. Müddessir suresi 4 ve 5. ayetlerde elbiseyi temiz tutma ve günahlardan uzak durma emredilmiştir.",
+    "6. Hz. Peygamber Temizlik imanın yarısıdır hadisiyle temizliğin önemini belirtmiştir.",
+    "[BAŞLIK] HAYATIMIZDAKİ YERİ",
+    "7. Temizlik bazı ibadetlerin geçerli olması için kesin bir şarttır.",
+    "8. Peygamber Efendimiz hayatı boyunca temizlik konusunda ümmetine örnek olmuştur.",
+    "9. Maddî ve manevî temizlik bir bütün olarak Müslüman karakterini oluşturur."
+  ],
+  "activitySentences": [
+    "Temizlik imanın yarısıdır.",
+    "Temizlik, beden ve çevrenin kirlerden arındırılmasıdır.",
+    "Taharet ve nezafet temizlik anlamına gelir.",
+    "Temizlik bazı ibadetlerin geçerli olması için şarttır.",
+    "Manevi temizlik kalbin kötü duygulardan arınmasıdır.",
+    "Müslüman maddi ve manevi olarak temiz olmalıdır.",
+    "Hz. Peygamber temizlikte ümmetine örnek olmuştur.",
+    "Allah tertemiz olanları sever.",
+    "Temizlik Müslüman karakterinin önemli parçasıdır."
+  ],
+  "updatedAt": "2026-12-27T20:31:29.064Z"
+}

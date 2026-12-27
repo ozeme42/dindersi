@@ -1,0 +1,331 @@
+[
+  {
+    "id": "concept_GrqDCAz8LUXtlOtpRvMo_0",
+    "type": "concept",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Esma-i Hüsna"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_GrqDCAz8LUXtlOtpRvMo_1",
+    "type": "concept",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "el-Azîz"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_GrqDCAz8LUXtlOtpRvMo_2",
+    "type": "concept",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "er-Rahmân"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_GrqDCAz8LUXtlOtpRvMo_3",
+    "type": "concept",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "es-Selâm"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_GrqDCAz8LUXtlOtpRvMo_4",
+    "type": "concept",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İzzet"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_GrqDCAz8LUXtlOtpRvMo_5",
+    "type": "concept",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Rahmet"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_GrqDCAz8LUXtlOtpRvMo_6",
+    "type": "concept",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Selamet"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_GrqDCAz8LUXtlOtpRvMo_7",
+    "type": "concept",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İstiğfar"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_GrqDCAz8LUXtlOtpRvMo_8",
+    "type": "concept",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Münezzeh"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_GrqDCAz8LUXtlOtpRvMo_9",
+    "type": "concept",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Selamlaşma"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_GrqDCAz8LUXtlOtpRvMo_0",
+    "type": "definition",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Esma-i Hüsna",
+      "definition": "Yüce Allah'ın güzel isimleri anlamına gelen bir tabirdir ve O'nun sıfatlarını en güzel şekilde ifade eder."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_GrqDCAz8LUXtlOtpRvMo_1",
+    "type": "definition",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "el-Azîz",
+      "definition": "Eşi ve benzeri bulunmayacak kadar değerli, karşı konulamaz derecede güçlü ve yenilmez anlamlarına gelir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_GrqDCAz8LUXtlOtpRvMo_2",
+    "type": "definition",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "er-Rahmân",
+      "definition": "Her varlığa merhamet eden, sonsuz şefkatiyle lütuf ve ihsanda bulunan yüce sıfatı ifade eder."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_GrqDCAz8LUXtlOtpRvMo_3",
+    "type": "definition",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "es-Selâm",
+      "definition": "Her türlü eksiklikten ve kusurdan uzak bulunan, yaratmasında kusursuz olan ve esenlik veren demektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_GrqDCAz8LUXtlOtpRvMo_4",
+    "type": "definition",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "İzzet",
+      "definition": "Yüce Allah'ın mutlak güç, kuvvet ve şeref sahibi olması durumunu açıklayan temel ilahi özelliktir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_GrqDCAz8LUXtlOtpRvMo_5",
+    "type": "definition",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Rahmet",
+      "definition": "Yüce Allah'ın yarattığı bütün canlılara gösterdiği şefkat, merhamet ve sürekli nimet verme lütfudur."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_GrqDCAz8LUXtlOtpRvMo_6",
+    "type": "definition",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Selamet",
+      "definition": "Kulların her türlü tehlikeden uzak, huzur, güven ve emniyet içinde bir yaşam sürmesi halidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_GrqDCAz8LUXtlOtpRvMo_7",
+    "type": "definition",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "İstiğfar",
+      "definition": "Günahların bağışlanmasını Allah'tan dilemek ve tövbe ederek O'nun rahmetine sığınmak demektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_GrqDCAz8LUXtlOtpRvMo_8",
+    "type": "definition",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Münezzeh",
+      "definition": "Yüce Allah'ın her türlü eksiklikten, kusurdan ve yaratılmışlara mahsus özelliklerden uzak olmasıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_GrqDCAz8LUXtlOtpRvMo_9",
+    "type": "definition",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Selamlaşma",
+      "definition": "İki Müslümanın birbirine esenlik ve güvenlik dilemesi, aralarındaki sevgiyi artıran güzel bir sünnettir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_GrqDCAz8LUXtlOtpRvMo_0",
+    "type": "sentence",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Esmayıhüsna Allah'ın güzel isimleridir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_GrqDCAz8LUXtlOtpRvMo_1",
+    "type": "sentence",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "el-Azîz, Allah'ın mutlak güç ve şeref sahibi olduğunu ifade eder."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_GrqDCAz8LUXtlOtpRvMo_2",
+    "type": "sentence",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "er-Rahmân, bütün canlılara merhamet eden demektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_GrqDCAz8LUXtlOtpRvMo_3",
+    "type": "sentence",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "es-Selâm, her türlü eksiklikten uzak olan demektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_GrqDCAz8LUXtlOtpRvMo_4",
+    "type": "sentence",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Allah'ın rahmeti bütün varlıkları kuşatır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_GrqDCAz8LUXtlOtpRvMo_5",
+    "type": "sentence",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Selamlaşmak insanlar arasındaki sevgiyi artırır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_GrqDCAz8LUXtlOtpRvMo_6",
+    "type": "sentence",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İstiğfar, bağışlanma dilemek demektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_GrqDCAz8LUXtlOtpRvMo_7",
+    "type": "sentence",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Allah her türlü kusurdan münezzehtir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_GrqDCAz8LUXtlOtpRvMo_8",
+    "type": "sentence",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Müslümanlar selam vererek esenlik dilerler."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  }
+]

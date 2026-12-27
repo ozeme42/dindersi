@@ -1,0 +1,82 @@
+{
+  "concepts": [
+    "Şükür",
+    "İnfak",
+    "Sadaka",
+    "Nankörlük",
+    "Kulluk Bilinci",
+    "Fıtrat",
+    "Sabır",
+    "Hamd",
+    "Bereket",
+    "Teşekkür"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Şükür",
+      "definition": "Allah’ın verdiği sayısız nimetin O’nun sonsuz iyiliğinin sonucu olduğunu fark ederek kalp, dil ve beden ile teşekkür etmektir."
+    },
+    {
+      "concept": "İnfak",
+      "definition": "Müslümanın Allah’ın rızasını kazanmak için servetinden ihtiyaç sahiplerine harcamada bulunması ve yardımlaşmasıdır."
+    },
+    {
+      "concept": "Sadaka",
+      "definition": "Allah’ın sevgisini kazanmak amacıyla yapılan her türlü maddi ve manevi iyilik, yardım ve güzel davranıştır."
+    },
+    {
+      "concept": "Nankörlük",
+      "definition": "Yüce Allah’ın verdiği nimetlerin asıl sahibini unutmak ve yapılan iyiliklerin kıymetini bilmeyerek inkâr etmektir."
+    },
+    {
+      "concept": "Kulluk Bilinci",
+      "definition": "İnsanın kendisini yaratan ve yaşatan Rabbine karşı sorumluluklarının farkında olması ve O'na boyun eğmesidir."
+    },
+    {
+      "concept": "Fıtrat",
+      "definition": "İnsanın doğuştan sahip olduğu saf, temiz yaratılış özellikleri ve hakikati kabul etme eğilimidir."
+    },
+    {
+      "concept": "Sabır",
+      "definition": "İnsanın başına gelen sıkıntılar karşısında sızlanmadan direnmesi ve Allah’ın rızasını gözetmesidir."
+    },
+    {
+      "concept": "Hamd",
+      "definition": "Bütün övgülerin ve şükrün yalnızca Yüce Allah’a mahsus olduğunu bilerek O’nu yüceltmektir."
+    },
+    {
+      "concept": "Bereket",
+      "definition": "Nimetlerin kıymetinin bilinmesi ve yerinde harcanmasıyla birlikte artması, bolluk ve huzur bulmasıdır."
+    },
+    {
+      "concept": "Teşekkür",
+      "definition": "İyiliği ve ikramı görülen kişilere duyulan minnettarlığın sözlü veya fiili olarak ifade edilmesidir."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] ŞÜKRÜN MAHİYETİ",
+    "1. Şükür, Allah'ın verdiği sayısız nimete kalp, dil ve beden ile teşekkür etmektir.",
+    "2. Müslüman ibadetler vasıtasıyla Allah'a olan şükrünü en güzel şekilde yerine getirir.",
+    "3. Peygamberler verdikleri nimetler için Allah'a çokça şükreden kullar olmuştur.",
+    "[BAŞLIK] İNSANLARA TEŞEKKÜR VE AHLAK",
+    "4. İnsanlara teşekkür etmeyen kimse Yüce Allah'a da şükretmiş olmaz.",
+    "5. İyilik yapana en güzel teşekkür hayır duada bulunmaktır.",
+    "6. Zekât, sadaka ve infak gibi yardımlaşmalar nimete karşı şükür anlamı taşır.",
+    "[BAŞLIK] SABIR VE ŞÜKÜR DENGESİ",
+    "7. Mümin sevinçli anında şükreder, sıkıntılı anında ise sabreder.",
+    "8. Kâinattaki bütün varlıklar hamd ile Allah'a minnettarlık duymaktadır.",
+    "9. Her durumda Allah'a yönelmek müminin temel özelliğidir."
+  ],
+  "activitySentences": [
+    "Şükür, nimetlere teşekkür etmektir.",
+    "Şükür kalp, dil ve bedenle yapılır.",
+    "Nimetleri veren Allah'tır.",
+    "İnfak, servetten ihtiyaç sahiplerine harcamaktır.",
+    "Sadaka, maddi ve manevi her türlü iyiliktir.",
+    "Nankörlük, nimetlerin kıymetini bilmemektir.",
+    "İnsanlara teşekkür etmek gerekir.",
+    "Mümin sıkıntıda sabreder, sevinçte şükreder.",
+    "Zekât ve sadaka birer şükür göstergesidir."
+  ],
+  "updatedAt": "2026-12-27T20:31:29.064Z"
+}

@@ -1,0 +1,331 @@
+[
+  {
+    "id": "concept_2MI7xBeB4PAo1dsXVCAL_0",
+    "type": "concept",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Şükür"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_2MI7xBeB4PAo1dsXVCAL_1",
+    "type": "concept",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İnfak"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_2MI7xBeB4PAo1dsXVCAL_2",
+    "type": "concept",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Sadaka"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_2MI7xBeB4PAo1dsXVCAL_3",
+    "type": "concept",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Nankörlük"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_2MI7xBeB4PAo1dsXVCAL_4",
+    "type": "concept",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kulluk Bilinci"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_2MI7xBeB4PAo1dsXVCAL_5",
+    "type": "concept",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Fıtrat"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_2MI7xBeB4PAo1dsXVCAL_6",
+    "type": "concept",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Sabır"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_2MI7xBeB4PAo1dsXVCAL_7",
+    "type": "concept",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Hamd"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_2MI7xBeB4PAo1dsXVCAL_8",
+    "type": "concept",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Bereket"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_2MI7xBeB4PAo1dsXVCAL_9",
+    "type": "concept",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Teşekkür"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_2MI7xBeB4PAo1dsXVCAL_0",
+    "type": "definition",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Şükür",
+      "definition": "Allah’ın verdiği sayısız nimetin O’nun sonsuz iyiliğinin sonucu olduğunu fark ederek kalp, dil ve beden ile teşekkür etmektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_2MI7xBeB4PAo1dsXVCAL_1",
+    "type": "definition",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "İnfak",
+      "definition": "Müslümanın Allah’ın rızasını kazanmak için servetinden ihtiyaç sahiplerine harcamada bulunması ve yardımlaşmasıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_2MI7xBeB4PAo1dsXVCAL_2",
+    "type": "definition",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Sadaka",
+      "definition": "Allah’ın sevgisini kazanmak amacıyla yapılan her türlü maddi ve manevi iyilik, yardım ve güzel davranıştır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_2MI7xBeB4PAo1dsXVCAL_3",
+    "type": "definition",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Nankörlük",
+      "definition": "Yüce Allah’ın verdiği nimetlerin asıl sahibini unutmak ve yapılan iyiliklerin kıymetini bilmeyerek inkâr etmektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_2MI7xBeB4PAo1dsXVCAL_4",
+    "type": "definition",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Kulluk Bilinci",
+      "definition": "İnsanın kendisini yaratan ve yaşatan Rabbine karşı sorumluluklarının farkında olması ve O'na boyun eğmesidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_2MI7xBeB4PAo1dsXVCAL_5",
+    "type": "definition",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Fıtrat",
+      "definition": "İnsanın doğuştan sahip olduğu saf, temiz yaratılış özellikleri ve hakikati kabul etme eğilimidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_2MI7xBeB4PAo1dsXVCAL_6",
+    "type": "definition",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Sabır",
+      "definition": "İnsanın başına gelen sıkıntılar karşısında sızlanmadan direnmesi ve Allah’ın rızasını gözetmesidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_2MI7xBeB4PAo1dsXVCAL_7",
+    "type": "definition",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Hamd",
+      "definition": "Bütün övgülerin ve şükrün yalnızca Yüce Allah’a mahsus olduğunu bilerek O’nu yüceltmektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_2MI7xBeB4PAo1dsXVCAL_8",
+    "type": "definition",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Bereket",
+      "definition": "Nimetlerin kıymetinin bilinmesi ve yerinde harcanmasıyla birlikte artması, bolluk ve huzur bulmasıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_2MI7xBeB4PAo1dsXVCAL_9",
+    "type": "definition",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Teşekkür",
+      "definition": "İyiliği ve ikramı görülen kişilere duyulan minnettarlığın sözlü veya fiili olarak ifade edilmesidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_2MI7xBeB4PAo1dsXVCAL_0",
+    "type": "sentence",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Şükür, nimetlere teşekkür etmektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_2MI7xBeB4PAo1dsXVCAL_1",
+    "type": "sentence",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Şükür kalp, dil ve bedenle yapılır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_2MI7xBeB4PAo1dsXVCAL_2",
+    "type": "sentence",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Nimetleri veren Allah'tır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_2MI7xBeB4PAo1dsXVCAL_3",
+    "type": "sentence",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İnfak, servetten ihtiyaç sahiplerine harcamaktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_2MI7xBeB4PAo1dsXVCAL_4",
+    "type": "sentence",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Sadaka, maddi ve manevi her türlü iyiliktir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_2MI7xBeB4PAo1dsXVCAL_5",
+    "type": "sentence",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Nankörlük, nimetlerin kıymetini bilmemektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_2MI7xBeB4PAo1dsXVCAL_6",
+    "type": "sentence",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İnsanlara teşekkür etmek gerekir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_2MI7xBeB4PAo1dsXVCAL_7",
+    "type": "sentence",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Mümin sıkıntıda sabreder, sevinçte şükreder."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_2MI7xBeB4PAo1dsXVCAL_8",
+    "type": "sentence",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Zekât ve sadaka birer şükür göstergesidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  }
+]

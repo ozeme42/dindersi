@@ -1,0 +1,331 @@
+[
+  {
+    "id": "concept_KhvGIlv4YUYprlzrrzBb_0",
+    "type": "concept",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Esma-i Hüsna"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_KhvGIlv4YUYprlzrrzBb_1",
+    "type": "concept",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Rab"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_KhvGIlv4YUYprlzrrzBb_2",
+    "type": "concept",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Mucîb"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_KhvGIlv4YUYprlzrrzBb_3",
+    "type": "concept",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Gâfûr"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_KhvGIlv4YUYprlzrrzBb_4",
+    "type": "concept",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Câmi"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_KhvGIlv4YUYprlzrrzBb_5",
+    "type": "concept",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İstiğfar"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_KhvGIlv4YUYprlzrrzBb_6",
+    "type": "concept",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Tevekkül"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_KhvGIlv4YUYprlzrrzBb_7",
+    "type": "concept",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Mağfiret"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_KhvGIlv4YUYprlzrrzBb_8",
+    "type": "concept",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Tövbe"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_KhvGIlv4YUYprlzrrzBb_9",
+    "type": "concept",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Cemaat"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_KhvGIlv4YUYprlzrrzBb_0",
+    "type": "definition",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Esma-i Hüsna",
+      "definition": "Yüce Allah'ın en güzel isimlerini ifade eden ve O'nun sıfatlarını anlamamızı sağlayan ilahi kavramdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_KhvGIlv4YUYprlzrrzBb_1",
+    "type": "definition",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Rab",
+      "definition": "Sözlükte yaratan, terbiye eden, düzene koyan, rızık veren ve bütün varlıkları görüp gözeten anlamlarına gelir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_KhvGIlv4YUYprlzrrzBb_2",
+    "type": "definition",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Mucîb",
+      "definition": "Yüce Allah'ın kullarının dua ve dileklerine olumlu cevap vermesi ve onları işitip karşılık getirmesidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_KhvGIlv4YUYprlzrrzBb_3",
+    "type": "definition",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Gâfûr",
+      "definition": "Kusurları örten, suçları bağışlayan, tövbe eden kullarının günahlarını temizleyen güzel bir ilahi isimdir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_KhvGIlv4YUYprlzrrzBb_4",
+    "type": "definition",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Câmi",
+      "definition": "Bütün varlıkları bir araya toplayan, buluşturup birleştiren ve güzellikleri kendisinde bulunduran demektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_KhvGIlv4YUYprlzrrzBb_5",
+    "type": "definition",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "İstiğfar",
+      "definition": "Kişinin kusurunun bağışlanmasını Allah'tan talep etmesi ve günahlardan kaçınarak iyi amellerini artırmasıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_KhvGIlv4YUYprlzrrzBb_6",
+    "type": "definition",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Tevekkül",
+      "definition": "İsteklerin gerçekleşmesi için gereken sebepleri yerine getirdikten sonra işin sonucunu Allah'a bırakmaktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_KhvGIlv4YUYprlzrrzBb_7",
+    "type": "definition",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Mağfiret",
+      "definition": "Yüce Allah'ın günahları bağışlaması, kulun ahirette azap görmesini engelleyen merhamet tecellisidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_KhvGIlv4YUYprlzrrzBb_8",
+    "type": "definition",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Tövbe",
+      "definition": "İşlenen bir hatadan pişmanlık duyarak aynı hataya dönmemeye karar vermek ve Allah'tan af dilemektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_KhvGIlv4YUYprlzrrzBb_9",
+    "type": "definition",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Cemaat",
+      "definition": "Müslümanların ibadetleri birlikte yerine getirmesini sağlayan ve aralarındaki dayanışma bağlarını güçlendiren topluluktur."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_KhvGIlv4YUYprlzrrzBb_0",
+    "type": "sentence",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Rab, yaratan ve gözeten anlamına gelir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_KhvGIlv4YUYprlzrrzBb_1",
+    "type": "sentence",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Allah bütün varlıkları terbiye eder."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_KhvGIlv4YUYprlzrrzBb_2",
+    "type": "sentence",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Mucîb, dualara karşılık veren demektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_KhvGIlv4YUYprlzrrzBb_3",
+    "type": "sentence",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Gâfûr, kusurları bağışlayan demektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_KhvGIlv4YUYprlzrrzBb_4",
+    "type": "sentence",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Câmi, varlıkları bir araya toplayandır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_KhvGIlv4YUYprlzrrzBb_5",
+    "type": "sentence",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Tevekkül, sonucu Allah'a bırakmaktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_KhvGIlv4YUYprlzrrzBb_6",
+    "type": "sentence",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İstiğfar, bağışlanma dilemektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_KhvGIlv4YUYprlzrrzBb_7",
+    "type": "sentence",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Müslümanlar cemaatle ibadete önem verir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_KhvGIlv4YUYprlzrrzBb_8",
+    "type": "sentence",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Allah kullarının tövbelerini kabul eder."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  }
+]

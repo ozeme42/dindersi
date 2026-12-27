@@ -1,0 +1,331 @@
+[
+  {
+    "id": "concept_folMQtu31qJ3uSUErK9X_0",
+    "type": "concept",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Sorumluluk"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_folMQtu31qJ3uSUErK9X_1",
+    "type": "concept",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İman"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_folMQtu31qJ3uSUErK9X_2",
+    "type": "concept",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İbadet"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_folMQtu31qJ3uSUErK9X_3",
+    "type": "concept",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Dua"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_folMQtu31qJ3uSUErK9X_4",
+    "type": "concept",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Zikir"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_folMQtu31qJ3uSUErK9X_5",
+    "type": "concept",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Şükür"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_folMQtu31qJ3uSUErK9X_6",
+    "type": "concept",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İhlas"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_folMQtu31qJ3uSUErK9X_7",
+    "type": "concept",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Sünnet"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_folMQtu31qJ3uSUErK9X_8",
+    "type": "concept",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Salavat"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_folMQtu31qJ3uSUErK9X_9",
+    "type": "concept",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Saygı"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_folMQtu31qJ3uSUErK9X_0",
+    "type": "definition",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Sorumluluk",
+      "definition": "Kişinin kendi davranışlarının sonuçlarını üstlenmesi ve görevlerini bilerek yerine getirmesidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_folMQtu31qJ3uSUErK9X_1",
+    "type": "definition",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "İman",
+      "definition": "Yüce Allah'ın varlığını, birliğini, eşi ve ortağı olmadığını kalben tasdik edip kabul etmektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_folMQtu31qJ3uSUErK9X_2",
+    "type": "definition",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "İbadet",
+      "definition": "Allah'ın rızasını kazandıracak her türlü güzel davranış, duygu ve düşünceyi yerine getirmektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_folMQtu31qJ3uSUErK9X_3",
+    "type": "definition",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Dua",
+      "definition": "Kulun Allah'a yalvarması, O'ndan istekte bulunması ve O'nunla iletişim kurmasıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_folMQtu31qJ3uSUErK9X_4",
+    "type": "definition",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Zikir",
+      "definition": "Allah'ı anmak, yüceliğini ifade etmek ve O'nu her an kalpte hatırda tutmaktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_folMQtu31qJ3uSUErK9X_5",
+    "type": "definition",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Şükür",
+      "definition": "Allah'ın vermiş olduğu sayısız nimetleri fark ederek söz ve davranışlarla teşekkür etmektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_folMQtu31qJ3uSUErK9X_6",
+    "type": "definition",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "İhlas",
+      "definition": "Kişinin bütün söz ve davranışlarında sadece Allah'ın rızasını gözetmesi ve samimi olmasıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_folMQtu31qJ3uSUErK9X_7",
+    "type": "definition",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Sünnet",
+      "definition": "Peygamber Efendimizin sözleri, uygulamaları ve sahabilerin yaptığı davranışları onaylamasıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_folMQtu31qJ3uSUErK9X_8",
+    "type": "definition",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Salavat",
+      "definition": "Hz. Peygamber'i anmak, ona selam göndermek ve rahmet dilemek amacıyla okunan dualardır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_folMQtu31qJ3uSUErK9X_9",
+    "type": "definition",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Saygı",
+      "definition": "Kişinin varlıklara karşı özenli ve dikkatli davranarak onlara değer vermesidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_folMQtu31qJ3uSUErK9X_0",
+    "type": "sentence",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Allah'a iman etmek temel sorumluluğumuzdur."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_folMQtu31qJ3uSUErK9X_1",
+    "type": "sentence",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İbadetler Allah'ın rızasını kazanmak için yapılır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_folMQtu31qJ3uSUErK9X_2",
+    "type": "sentence",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Dua, kulun Allah'a yönelmesini sağlar."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_folMQtu31qJ3uSUErK9X_3",
+    "type": "sentence",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Zikir, Allah'ı her an hatırlamaktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_folMQtu31qJ3uSUErK9X_4",
+    "type": "sentence",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Şükür, nimetlere teşekkür etmektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_folMQtu31qJ3uSUErK9X_5",
+    "type": "sentence",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İhlas, ibadetlerde sadece Allah'ın rızasını gözetmektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_folMQtu31qJ3uSUErK9X_6",
+    "type": "sentence",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Hz. Peygamber'in sünneti örnek alınmalıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_folMQtu31qJ3uSUErK9X_7",
+    "type": "sentence",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Peygamberimize sevgi göstermek salavat getirmekle olur."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_folMQtu31qJ3uSUErK9X_8",
+    "type": "sentence",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Allah'a karşı saygı ve sorumluluk bilinciyle yaşamalıyız."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  }
+]

@@ -1,0 +1,82 @@
+{
+  "concepts": [
+    "Ahlaki Sorumluluk",
+    "Temel Haklar",
+    "Doğruluk",
+    "Adalet",
+    "Yardımlaşma",
+    "İnfak",
+    "Ensar",
+    "Muhacir",
+    "İyiliği Emretmek",
+    "Kötülükten Sakındırmak"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Ahlaki Sorumluluk",
+      "definition": "İnsanın sosyal bir varlık olarak toplum içinde uyması gereken, insan ilişkilerini düzenleyen ve huzur sağlayan kurallardır."
+    },
+    {
+      "concept": "Temel Haklar",
+      "definition": "Dinimizin korunmasını emrettiği can, mal, din, akıl ve nesil gibi doğuştan gelen vazgeçilmez insani değerlerdir."
+    },
+    {
+      "concept": "Doğruluk",
+      "definition": "Söz ve davranışlarda gerçeği gözetmek, yalandan sakınmak, haksızlıktan uzak durarak adaletle muamele etmektir."
+    },
+    {
+      "concept": "Adalet",
+      "definition": "Bir şeyi yerli yerine koymak, hak sahibine hakkını vermek ve insan ilişkilerinde eşitliği gözetmektir."
+    },
+    {
+      "concept": "Yardımlaşma",
+      "definition": "İnsanlar arasındaki bağı güçlendiren, kardeşlik duygusunu oluşturan maddi ve manevi dayanışma bilincidir."
+    },
+    {
+      "concept": "İnfak",
+      "definition": "Kişinin Allah'ın rızasını kazanmak amacıyla kendi servetinden ihtiyaç sahiplerine harcama yapmasıdır."
+    },
+    {
+      "concept": "Ensar",
+      "definition": "Mekke'den Medine'ye göç eden muhacirlere yardım eden ve onlara kucak açan Medineli Müslümanlardır."
+    },
+    {
+      "concept": "Muhacir",
+      "definition": "İslam'ı yaşamak uğruna Mekke'deki yurtlarını terk ederek Medine'ye göç eden Müslümanlardır."
+    },
+    {
+      "concept": "İyiliği Emretmek",
+      "definition": "Toplumda güzel ahlakın, doğruluk ve erdemin yaygınlaşması için insanları hayırlı işlere teşvik etmektir."
+    },
+    {
+      "concept": "Kötülükten Sakındırmak",
+      "definition": "Toplumsal huzuru bozan zararlı davranışların önlenmesi ve bireylerin kötülükten uzak tutulmasıdır."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] TEMEL HAKLAR VE SORUMLULUKLAR",
+    "1. Dinimizin korumayı emrettiği temel haklar can, mal, din, akıl ve nesildir.",
+    "2. Topluma karşı ahlaki sorumluluklarımızı ailemizden öğrenir ve sosyal hayatta uygularız.",
+    "[BAŞLIK] DOĞRULUK VE ADALET",
+    "3. Doğruluk, söz ve davranışlarda gerçeği gözetip yalandan sakınmaktır.",
+    "4. Adalet; bir şeyi yerli yerine koymak ve hak sahibine hakkını eksiksiz vermektir.",
+    "[BAŞLIK] YARDIMLAŞMA ESASLARI",
+    "5. Yardımlaşma toplumsal bağı güçlendirir; zekât, sadaka ve infakla desteklenir.",
+    "6. Müslümanlar sadece iyilik ve takva üzere yardımlaşmakla yükümlüdür.",
+    "[BAŞLIK] SEVGİ, SAYGI VE AHLAK DÜZENİ",
+    "7. Büyüklere saygı göstermek ve küçüklere merhamet etmek dinimizin temel emridir.",
+    "8. İyiliği emretmek ve kötülükten sakındırmak toplumsal huzurun teminatıdır."
+  ],
+  "activitySentences": [
+    "Can, mal, din, akıl ve nesil temel haklardır.",
+    "Doğruluk, söz ve davranışlarda gerçeği gözetmektir.",
+    "Adalet, hak sahibine hakkını vermektir.",
+    "Yardımlaşma toplumsal dayanışmayı güçlendirir.",
+    "İnfak, ihtiyaç sahiplerine yardım etmektir.",
+    "Ensar, muhacirlere yardım eden Medinelilerdir.",
+    "İyiliği emretmek güzel ahlakın yayılmasını sağlar.",
+    "Kötülükten sakındırmak toplumsal huzuru korur.",
+    "Büyüklere saygı, küçüklere merhamet göstermeliyiz."
+  ],
+  "updatedAt": "2026-12-27T20:31:29.064Z"
+}

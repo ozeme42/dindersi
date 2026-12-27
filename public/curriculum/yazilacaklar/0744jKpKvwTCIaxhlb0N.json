@@ -1,0 +1,82 @@
+{
+  "concepts": [
+    "Dua",
+    "Tesbih",
+    "Tilavet Secdesi",
+    "Sübhaneke",
+    "Tahiyyat",
+    "Salavat",
+    "Rabbena Duaları",
+    "Kunut Duaları",
+    "Huşu",
+    "İftitah Tekbiri"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Dua",
+      "definition": "Kulun Yüce Allah'a yönelmesi, O'ndan dilekte ve istekte bulunmasıdır."
+    },
+    {
+      "concept": "Tesbih",
+      "definition": "Allah'ı anmak, O'nun yüceliğini hatırlamak ve her türlü noksanlıktan münezzeh olduğuna teslim olmaktır."
+    },
+    {
+      "concept": "Tilavet Secdesi",
+      "definition": "Kur'an-ı Kerim'de geçen secde ayetlerini okuyan veya işiten kişinin yapması gereken özel bir secdedir."
+    },
+    {
+      "concept": "Sübhaneke",
+      "definition": "Namaza tekbirle başladıktan sonra Yüce Allah'ı hamd ve tesbih etmek için okunan duadır."
+    },
+    {
+      "concept": "Tahiyyat",
+      "definition": "Namazların ilk ve son oturuşlarında okunan, Allah'a hamd ve sena içeren duadır."
+    },
+    {
+      "concept": "Salavat",
+      "definition": "Namazın son oturuşunda Tahiyyat duasından sonra Peygamberimize selam ve rahmet dilemek için okunur."
+    },
+    {
+      "concept": "Rabbena Duaları",
+      "definition": "Ka'de-i ahîrede Salavat dualarından sonra okunan, Allah'ım bize dünyada da ahirette de iyilik ve güzellik ver mealindeki dualardır."
+    },
+    {
+      "concept": "Kunut Duaları",
+      "definition": "Vitir namazının üçüncü rekâtında kıraatten sonra tekbir alınıp rükûya eğilmeden önce okunan dualardır."
+    },
+    {
+      "concept": "Huşu",
+      "definition": "Namazda kulun Allah'ın huzurunda olduğunun bilinciyle teslimiyet ve niyaz içinde olmasıdır."
+    },
+    {
+      "concept": "İftitah Tekbiri",
+      "definition": "Namazın başlangıcında eller kaldırılmadan veya kaldırılarak alınan ve namaza giriş sağlayan tekbirdir."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] NAMAZIN TEMEL TESBİHLERİ",
+    "1. Rükûdayken üç kez Sübhâne Rabbiye'l azîm denilir.",
+    "2. Secdedeyken üç kez Sübhâne Rabbiye'l a'lâ denilir.",
+    "3. Rükûdan doğrulurken Semiallahü limen hamideh söylenir.",
+    "[BAŞLIK] NAMAZ SONRASI ZİKİRLER",
+    "4. Namaz bitiminde Sübhânallah, Elhamdülillâh ve Allahüekber denilir.",
+    "5. Peygamberimize namaz sonrasında salavat getirilmesi tavsiye edilmiştir.",
+    "[BAŞLIK] TİLAVET SECDESİ NOTLARI",
+    "6. Kur'an'da 14 yerde secde ayeti geçmektedir.",
+    "7. Tilavet secdesi için kıbleye dönülür ve tekbir alınır.",
+    "8. Secde ayetine secde etmek cenneti kazanmaya vesiledir."
+  ],
+  "activitySentences": [
+    "Namazda rükûda üç kez tesbih edilir.",
+    "Secdede Sübhâne Rabbiye'l-a'lâ denir.",
+    "Rükûdan doğrulurken Semiallahü limen hamideh denir.",
+    "Sübhaneke namaza başlarken okunur.",
+    "Tahiyyat namazın oturuşlarında okunur.",
+    "Salavat, Peygamberimize selam göndermektir.",
+    "Rabbena duaları namazın sonunda okunur.",
+    "Kunut duaları vitir namazında okunur.",
+    "Namazdan sonra Allah'ı zikretmeliyiz.",
+    "Tilavet secdesi kıbleye dönülerek yapılır."
+  ],
+  "updatedAt": "2026-12-27T20:31:29.064Z"
+}

@@ -1,0 +1,342 @@
+[
+  {
+    "id": "concept_0744jKpKvwTCIaxhlb0N_0",
+    "type": "concept",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Dua"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_0744jKpKvwTCIaxhlb0N_1",
+    "type": "concept",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Tesbih"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_0744jKpKvwTCIaxhlb0N_2",
+    "type": "concept",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Tilavet Secdesi"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_0744jKpKvwTCIaxhlb0N_3",
+    "type": "concept",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Sübhaneke"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_0744jKpKvwTCIaxhlb0N_4",
+    "type": "concept",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Tahiyyat"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_0744jKpKvwTCIaxhlb0N_5",
+    "type": "concept",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Salavat"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_0744jKpKvwTCIaxhlb0N_6",
+    "type": "concept",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Rabbena Duaları"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_0744jKpKvwTCIaxhlb0N_7",
+    "type": "concept",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kunut Duaları"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_0744jKpKvwTCIaxhlb0N_8",
+    "type": "concept",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Huşu"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_0744jKpKvwTCIaxhlb0N_9",
+    "type": "concept",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İftitah Tekbiri"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_0744jKpKvwTCIaxhlb0N_0",
+    "type": "definition",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Dua",
+      "definition": "Kulun Yüce Allah'a yönelmesi, O'ndan dilekte ve istekte bulunmasıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_0744jKpKvwTCIaxhlb0N_1",
+    "type": "definition",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Tesbih",
+      "definition": "Allah'ı anmak, O'nun yüceliğini hatırlamak ve her türlü noksanlıktan münezzeh olduğuna teslim olmaktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_0744jKpKvwTCIaxhlb0N_2",
+    "type": "definition",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Tilavet Secdesi",
+      "definition": "Kur'an-ı Kerim'de geçen secde ayetlerini okuyan veya işiten kişinin yapması gereken özel bir secdedir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_0744jKpKvwTCIaxhlb0N_3",
+    "type": "definition",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Sübhaneke",
+      "definition": "Namaza tekbirle başladıktan sonra Yüce Allah'ı hamd ve tesbih etmek için okunan duadır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_0744jKpKvwTCIaxhlb0N_4",
+    "type": "definition",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Tahiyyat",
+      "definition": "Namazların ilk ve son oturuşlarında okunan, Allah'a hamd ve sena içeren duadır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_0744jKpKvwTCIaxhlb0N_5",
+    "type": "definition",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Salavat",
+      "definition": "Namazın son oturuşunda Tahiyyat duasından sonra Peygamberimize selam ve rahmet dilemek için okunur."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_0744jKpKvwTCIaxhlb0N_6",
+    "type": "definition",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Rabbena Duaları",
+      "definition": "Ka'de-i ahîrede Salavat dualarından sonra okunan, Allah'ım bize dünyada da ahirette de iyilik ve güzellik ver mealindeki dualardır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_0744jKpKvwTCIaxhlb0N_7",
+    "type": "definition",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Kunut Duaları",
+      "definition": "Vitir namazının üçüncü rekâtında kıraatten sonra tekbir alınıp rükûya eğilmeden önce okunan dualardır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_0744jKpKvwTCIaxhlb0N_8",
+    "type": "definition",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Huşu",
+      "definition": "Namazda kulun Allah'ın huzurunda olduğunun bilinciyle teslimiyet ve niyaz içinde olmasıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_0744jKpKvwTCIaxhlb0N_9",
+    "type": "definition",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "İftitah Tekbiri",
+      "definition": "Namazın başlangıcında eller kaldırılmadan veya kaldırılarak alınan ve namaza giriş sağlayan tekbirdir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_0744jKpKvwTCIaxhlb0N_0",
+    "type": "sentence",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Namazda rükûda üç kez tesbih edilir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_0744jKpKvwTCIaxhlb0N_1",
+    "type": "sentence",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Secdede Sübhâne Rabbiye'l-a'lâ denir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_0744jKpKvwTCIaxhlb0N_2",
+    "type": "sentence",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Rükûdan doğrulurken Semiallahü limen hamideh denir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_0744jKpKvwTCIaxhlb0N_3",
+    "type": "sentence",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Sübhaneke namaza başlarken okunur."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_0744jKpKvwTCIaxhlb0N_4",
+    "type": "sentence",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Tahiyyat namazın oturuşlarında okunur."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_0744jKpKvwTCIaxhlb0N_5",
+    "type": "sentence",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Salavat, Peygamberimize selam göndermektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_0744jKpKvwTCIaxhlb0N_6",
+    "type": "sentence",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Rabbena duaları namazın sonunda okunur."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_0744jKpKvwTCIaxhlb0N_7",
+    "type": "sentence",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kunut duaları vitir namazında okunur."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_0744jKpKvwTCIaxhlb0N_8",
+    "type": "sentence",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Namazdan sonra Allah'ı zikretmeliyiz."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_0744jKpKvwTCIaxhlb0N_9",
+    "type": "sentence",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Tilavet secdesi kıbleye dönülerek yapılır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  }
+]

@@ -1,0 +1,411 @@
+[
+  {
+    "id": "concept_PmP1bxtgRKZCKlt3R7DU_0",
+    "type": "concept",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Namaz"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_PmP1bxtgRKZCKlt3R7DU_1",
+    "type": "concept",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Huşu"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_PmP1bxtgRKZCKlt3R7DU_2",
+    "type": "concept",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Hadesten Taharet"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_PmP1bxtgRKZCKlt3R7DU_3",
+    "type": "concept",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Necasetten Taharet"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_PmP1bxtgRKZCKlt3R7DU_4",
+    "type": "concept",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Setriavret"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_PmP1bxtgRKZCKlt3R7DU_5",
+    "type": "concept",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İstikbal-i Kıble"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_PmP1bxtgRKZCKlt3R7DU_6",
+    "type": "concept",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İftitah Tekbiri"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_PmP1bxtgRKZCKlt3R7DU_7",
+    "type": "concept",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kıyam"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_PmP1bxtgRKZCKlt3R7DU_8",
+    "type": "concept",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kıraat"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_PmP1bxtgRKZCKlt3R7DU_9",
+    "type": "concept",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Rükû"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_PmP1bxtgRKZCKlt3R7DU_10",
+    "type": "concept",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Secde"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_PmP1bxtgRKZCKlt3R7DU_11",
+    "type": "concept",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Ka'de-i Ahîre"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_PmP1bxtgRKZCKlt3R7DU_12",
+    "type": "concept",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Sehiv Secdesi"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_PmP1bxtgRKZCKlt3R7DU_0",
+    "type": "definition",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Namaz",
+      "definition": "Kulun Rabbini günün beş vaktinde hatırlamak ve anmak için yerine getirdiği en önemli kulluk göstergesidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_PmP1bxtgRKZCKlt3R7DU_1",
+    "type": "definition",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Huşu",
+      "definition": "Namazın derin saygı ve tam bir teslimiyet içerisinde yerine getirilmesini ifade eden manevi haldir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_PmP1bxtgRKZCKlt3R7DU_2",
+    "type": "definition",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Hadesten Taharet",
+      "definition": "Namaza hazırlanmak için abdest almak veya gerekiyorsa gusül abdesti alarak temizlenmektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_PmP1bxtgRKZCKlt3R7DU_3",
+    "type": "definition",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Necasetten Taharet",
+      "definition": "Vücudun, giysilerin ve namaz kılınacak yerin dinen temiz olmasını sağlamaktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_PmP1bxtgRKZCKlt3R7DU_4",
+    "type": "definition",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Setriavret",
+      "definition": "Bedenin dinen örtülmesi gereken yerlerini usulüne uygun bir şekilde örtmektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_PmP1bxtgRKZCKlt3R7DU_5",
+    "type": "definition",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "İstikbal-i Kıble",
+      "definition": "Kıblemiz olan Kâbe yönüne yönelmektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_PmP1bxtgRKZCKlt3R7DU_6",
+    "type": "definition",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "İftitah Tekbiri",
+      "definition": "Namaza Allahüekber sözüyle başlamayı ifade eden namazın içindeki ilk farzdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_PmP1bxtgRKZCKlt3R7DU_7",
+    "type": "definition",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Kıyam",
+      "definition": "Namazın her rekâtında Kur'an-ı Kerim okuma süresi kadar ayakta durmaktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_PmP1bxtgRKZCKlt3R7DU_8",
+    "type": "definition",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Kıraat",
+      "definition": "Namazın kıyam bölümünde ayakta dururken Kur'an-ı Kerim'den ayetler okumaktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_PmP1bxtgRKZCKlt3R7DU_9",
+    "type": "definition",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Rükû",
+      "definition": "Kıyamdan sonra elleri dizlerin üstüne koyarak eğilmeyi içeren namaz rüknüdür."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_PmP1bxtgRKZCKlt3R7DU_10",
+    "type": "definition",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Secde",
+      "definition": "Yüzü, elleri, dizleri ve ayak parmaklarını yere koyarak gerçekleştirilen boyun eğme hareketidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_PmP1bxtgRKZCKlt3R7DU_11",
+    "type": "definition",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Ka'de-i Ahîre",
+      "definition": "Namazın sonunda teşehhüt miktarı kadar oturmayı ifade eden son oturuştur."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_PmP1bxtgRKZCKlt3R7DU_12",
+    "type": "definition",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Sehiv Secdesi",
+      "definition": "Namazın vaciplerinden birinin unutularak terk edilmesi durumunda yapılan secdedir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_PmP1bxtgRKZCKlt3R7DU_0",
+    "type": "sentence",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Namaz dinin direğidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_PmP1bxtgRKZCKlt3R7DU_1",
+    "type": "sentence",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Namaz Allah'a kulluğun en önemli göstergesidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_PmP1bxtgRKZCKlt3R7DU_2",
+    "type": "sentence",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Namazın on iki farzı vardır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_PmP1bxtgRKZCKlt3R7DU_3",
+    "type": "sentence",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Namaza hazırlık şartları altı tanedir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_PmP1bxtgRKZCKlt3R7DU_4",
+    "type": "sentence",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Abdest, namazın hazırlık şartlarındandır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_PmP1bxtgRKZCKlt3R7DU_5",
+    "type": "sentence",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İftitah tekbiri namaza başlamak demektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_PmP1bxtgRKZCKlt3R7DU_6",
+    "type": "sentence",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kıraat, namazda Kur'an okumaktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_PmP1bxtgRKZCKlt3R7DU_7",
+    "type": "sentence",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Rükû ve secde namazın rükünlerindendir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_PmP1bxtgRKZCKlt3R7DU_8",
+    "type": "sentence",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Ka'de-i ahîre namazın son oturuşudur."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_PmP1bxtgRKZCKlt3R7DU_9",
+    "type": "sentence",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Namaz huşu içinde kılınmalıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  }
+]

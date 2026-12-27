@@ -1,0 +1,81 @@
+{
+  "concepts": [
+    "Sorumluluk",
+    "İman",
+    "İbadet",
+    "Dua",
+    "Zikir",
+    "Şükür",
+    "İhlas",
+    "Sünnet",
+    "Salavat",
+    "Saygı"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Sorumluluk",
+      "definition": "Kişinin kendi davranışlarının sonuçlarını üstlenmesi ve görevlerini bilerek yerine getirmesidir."
+    },
+    {
+      "concept": "İman",
+      "definition": "Yüce Allah'ın varlığını, birliğini, eşi ve ortağı olmadığını kalben tasdik edip kabul etmektir."
+    },
+    {
+      "concept": "İbadet",
+      "definition": "Allah'ın rızasını kazandıracak her türlü güzel davranış, duygu ve düşünceyi yerine getirmektir."
+    },
+    {
+      "concept": "Dua",
+      "definition": "Kulun Allah'a yalvarması, O'ndan istekte bulunması ve O'nunla iletişim kurmasıdır."
+    },
+    {
+      "concept": "Zikir",
+      "definition": "Allah'ı anmak, yüceliğini ifade etmek ve O'nu her an kalpte hatırda tutmaktır."
+    },
+    {
+      "concept": "Şükür",
+      "definition": "Allah'ın vermiş olduğu sayısız nimetleri fark ederek söz ve davranışlarla teşekkür etmektir."
+    },
+    {
+      "concept": "İhlas",
+      "definition": "Kişinin bütün söz ve davranışlarında sadece Allah'ın rızasını gözetmesi ve samimi olmasıdır."
+    },
+    {
+      "concept": "Sünnet",
+      "definition": "Peygamber Efendimizin sözleri, uygulamaları ve sahabilerin yaptığı davranışları onaylamasıdır."
+    },
+    {
+      "concept": "Salavat",
+      "definition": "Hz. Peygamber'i anmak, ona selam göndermek ve rahmet dilemek amacıyla okunan dualardır."
+    },
+    {
+      "concept": "Saygı",
+      "definition": "Kişinin varlıklara karşı özenli ve dikkatli davranarak onlara değer vermesidir."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] ALLAH'A KARŞI SORUMLULUKLAR",
+    "1. İnsanı yaratan ve koruyan Yüce Allah'a karşı kulluk bilinciyle hareket etmeliyiz.",
+    "2. Allah'a iman etmek, emirlerine uymak ve yasaklarından kaçınmak temel sorumluluktur.",
+    "3. İbadet etmek, dua ile O'na yönelmek ve zikretmek kalbe huzur verir.",
+    "[BAŞLIK] ŞÜKÜR VE İHLAS BİLİNCİ",
+    "4. Verilen sayısız nimetlere dil, kalp ve beden ile şükretmeliyiz.",
+    "5. Bütün ibadetlerimizde ve davranışlarımızda sadece Allah'ın rızasını gözeterek ihlaslı olmalıyız.",
+    "[BAŞLIK] PEYGAMBERİMİZE KARŞI SORUMLULUKLAR",
+    "6. Hz. Muhammed'in peygamberliğine inanarak onun sünnetini kendimize örnek almalıyız.",
+    "7. Peygamberimizi herkesten çok sevmeli, adına salavat getirmeli ve saygı duymalıyız.",
+    "8. Peygamberimizin sünneti dinimizi doğru anlamak için en temel rehberimizdir."
+  ],
+  "activitySentences": [
+    "Allah'a iman etmek temel sorumluluğumuzdur.",
+    "İbadetler Allah'ın rızasını kazanmak için yapılır.",
+    "Dua, kulun Allah'a yönelmesini sağlar.",
+    "Zikir, Allah'ı her an hatırlamaktır.",
+    "Şükür, nimetlere teşekkür etmektir.",
+    "İhlas, ibadetlerde sadece Allah'ın rızasını gözetmektir.",
+    "Hz. Peygamber'in sünneti örnek alınmalıdır.",
+    "Peygamberimize sevgi göstermek salavat getirmekle olur.",
+    "Allah'a karşı saygı ve sorumluluk bilinciyle yaşamalıyız."
+  ],
+  "updatedAt": "2026-12-27T20:31:29.064Z"
+}

@@ -1,0 +1,331 @@
+[
+  {
+    "id": "concept_ZVf10xcglKgoZpsSK4aA_0",
+    "type": "concept",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Ahlaki Sorumluluk"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_ZVf10xcglKgoZpsSK4aA_1",
+    "type": "concept",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Temel Haklar"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_ZVf10xcglKgoZpsSK4aA_2",
+    "type": "concept",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Doğruluk"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_ZVf10xcglKgoZpsSK4aA_3",
+    "type": "concept",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Adalet"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_ZVf10xcglKgoZpsSK4aA_4",
+    "type": "concept",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Yardımlaşma"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_ZVf10xcglKgoZpsSK4aA_5",
+    "type": "concept",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İnfak"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_ZVf10xcglKgoZpsSK4aA_6",
+    "type": "concept",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Ensar"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_ZVf10xcglKgoZpsSK4aA_7",
+    "type": "concept",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Muhacir"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_ZVf10xcglKgoZpsSK4aA_8",
+    "type": "concept",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İyiliği Emretmek"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_ZVf10xcglKgoZpsSK4aA_9",
+    "type": "concept",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kötülükten Sakındırmak"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_ZVf10xcglKgoZpsSK4aA_0",
+    "type": "definition",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Ahlaki Sorumluluk",
+      "definition": "İnsanın sosyal bir varlık olarak toplum içinde uyması gereken, insan ilişkilerini düzenleyen ve huzur sağlayan kurallardır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_ZVf10xcglKgoZpsSK4aA_1",
+    "type": "definition",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Temel Haklar",
+      "definition": "Dinimizin korunmasını emrettiği can, mal, din, akıl ve nesil gibi doğuştan gelen vazgeçilmez insani değerlerdir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_ZVf10xcglKgoZpsSK4aA_2",
+    "type": "definition",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Doğruluk",
+      "definition": "Söz ve davranışlarda gerçeği gözetmek, yalandan sakınmak, haksızlıktan uzak durarak adaletle muamele etmektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_ZVf10xcglKgoZpsSK4aA_3",
+    "type": "definition",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Adalet",
+      "definition": "Bir şeyi yerli yerine koymak, hak sahibine hakkını vermek ve insan ilişkilerinde eşitliği gözetmektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_ZVf10xcglKgoZpsSK4aA_4",
+    "type": "definition",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Yardımlaşma",
+      "definition": "İnsanlar arasındaki bağı güçlendiren, kardeşlik duygusunu oluşturan maddi ve manevi dayanışma bilincidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_ZVf10xcglKgoZpsSK4aA_5",
+    "type": "definition",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "İnfak",
+      "definition": "Kişinin Allah'ın rızasını kazanmak amacıyla kendi servetinden ihtiyaç sahiplerine harcama yapmasıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_ZVf10xcglKgoZpsSK4aA_6",
+    "type": "definition",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Ensar",
+      "definition": "Mekke'den Medine'ye göç eden muhacirlere yardım eden ve onlara kucak açan Medineli Müslümanlardır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_ZVf10xcglKgoZpsSK4aA_7",
+    "type": "definition",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Muhacir",
+      "definition": "İslam'ı yaşamak uğruna Mekke'deki yurtlarını terk ederek Medine'ye göç eden Müslümanlardır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_ZVf10xcglKgoZpsSK4aA_8",
+    "type": "definition",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "İyiliği Emretmek",
+      "definition": "Toplumda güzel ahlakın, doğruluk ve erdemin yaygınlaşması için insanları hayırlı işlere teşvik etmektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_ZVf10xcglKgoZpsSK4aA_9",
+    "type": "definition",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Kötülükten Sakındırmak",
+      "definition": "Toplumsal huzuru bozan zararlı davranışların önlenmesi ve bireylerin kötülükten uzak tutulmasıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_ZVf10xcglKgoZpsSK4aA_0",
+    "type": "sentence",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Can, mal, din, akıl ve nesil temel haklardır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_ZVf10xcglKgoZpsSK4aA_1",
+    "type": "sentence",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Doğruluk, söz ve davranışlarda gerçeği gözetmektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_ZVf10xcglKgoZpsSK4aA_2",
+    "type": "sentence",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Adalet, hak sahibine hakkını vermektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_ZVf10xcglKgoZpsSK4aA_3",
+    "type": "sentence",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Yardımlaşma toplumsal dayanışmayı güçlendirir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_ZVf10xcglKgoZpsSK4aA_4",
+    "type": "sentence",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İnfak, ihtiyaç sahiplerine yardım etmektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_ZVf10xcglKgoZpsSK4aA_5",
+    "type": "sentence",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Ensar, muhacirlere yardım eden Medinelilerdir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_ZVf10xcglKgoZpsSK4aA_6",
+    "type": "sentence",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İyiliği emretmek güzel ahlakın yayılmasını sağlar."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_ZVf10xcglKgoZpsSK4aA_7",
+    "type": "sentence",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kötülükten sakındırmak toplumsal huzuru korur."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_ZVf10xcglKgoZpsSK4aA_8",
+    "type": "sentence",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Büyüklere saygı, küçüklere merhamet göstermeliyiz."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  }
+]

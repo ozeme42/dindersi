@@ -1,0 +1,82 @@
+{
+  "concepts": [
+    "Hak",
+    "Kul Hakkı",
+    "Allah Hakkı",
+    "Adalet",
+    "Müflis",
+    "Helalleşme",
+    "Emanet",
+    "Tövbe",
+    "Toplumsal Düzen",
+    "İyilik"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Hak",
+      "definition": "Hak kelimesi gerçekte bir varlığı bulunan şey anlamına gelir. Terim olarak ise dinin ve hukuk düzeninin şahıslara tanıdığı yetki ve menfaatleri ifade eder."
+    },
+    {
+      "concept": "Kul Hakkı",
+      "definition": "İnsanın diğer insanlarla olan hukukunu, birbirlerinin malına, canına ve onuruna zarar vermeme yükümlülüğünü ifade eden temel ahlaki ilkedir."
+    },
+    {
+      "concept": "Allah Hakkı",
+      "definition": "Allah’ın insan üzerindeki haklarını ve kulların O'na karşı yerine getirmesi gereken ibadet yükümlülüklerini kapsayan ilahi emirlerdir."
+    },
+    {
+      "concept": "Adalet",
+      "definition": "Her şeyi yerli yerine koymayı, hak sahibine hakkını vermeyi, dengeli bir tavra sahip olmayı ve hayatın her alanında ölçülü davranmayı ifade eder."
+    },
+    {
+      "concept": "Müflis",
+      "definition": "Dünyada işlediği haksızlıklar ve kul hakları yüzünden kıyamet gününde kıldığı namaz ve ibadetlerin sevapları tükenen ve mağdurların günahları yüklenen kimsedir."
+    },
+    {
+      "concept": "Helalleşme",
+      "definition": "İşlenen bir haksızlık sonrasında hakkına girdiği kişiden de helallik alarak af dilemek, rızasını sağlamak ve aradaki borcu ortadan kaldırmak demektir."
+    },
+    {
+      "concept": "Emanet",
+      "definition": "Yüce Allah tarafından insana verilmiş olan, hayvanlar ve doğa dahil bütün varlıkların gözetilmesi gereken sorumluluk alanıdır."
+    },
+    {
+      "concept": "Tövbe",
+      "definition": "İşlenen günahlardan pişmanlığımızı dile getirerek Allah'tan bağışlanma dilemek ve kul haklarında ayrıca hak sahibinden özür dileyerek helallik almaktır."
+    },
+    {
+      "concept": "Toplumsal Düzen",
+      "definition": "Toplumu korumak ve sosyal düzeni sağlamak için koyulan kuralların ihlal edilmesi kul hakkı olduğu gibi aynı zamanda Allah hakkıdır."
+    },
+    {
+      "concept": "İyilik",
+      "definition": "Başkalarına yardım etmek, haklara riayet etmek ve salih ameller işleyerek Allah katında mükâfat kazanmak için gayret etmektir."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] HAK KAVRAMI VE ÇEŞİTLERİ",
+    "1. Hak, dinin ve hukuk düzeninin şahıslara tanıdığı yetki ve menfaatleri ifade eder.",
+    "2. İslam'da haklar Allah'ın hakları ve kulların hakları olmak üzere ikiye ayrılır.",
+    "3. Toplumsal düzeni korumak için konulan kuralların ihlali kul hakkı ve Allah hakkıdır.",
+    "[BAŞLIK] AHİRET VE MÜFLİS BİLİNCİ",
+    "4. Asıl müflis, dünyada kul hakkı yediği için ahirette sevapları alınıp mağdurlara verilen kimsedir.",
+    "5. Kul hakkından kurtulmak için hem Allah'a tövbe edilmeli hem de hak sahibinden helallik alınmalıdır.",
+    "6. Hakkına girilen kişinin kardeşini affetmesi güzel bir erdemdir.",
+    "[BAŞLIK] CANLILAR VE DOĞA HAKLARI",
+    "7. Hayvanlar Allah'ın insana emanetidir ve bizim üzerimizde hakları vardır.",
+    "8. Ağaçları kesmek, doğaya ve çevreye zarar vermek kul hakkına girer.",
+    "9. Genel yolların bile hakkı vardır; gelip geçeni rahatsız etmemek gerekir."
+  ],
+  "activitySentences": [
+    "Hak, hak sahibine ait olan değerdir.",
+    "Haklar Allah hakkı ve kul hakkı olmak üzere ikiye ayrılır.",
+    "Kul hakkı yemek büyük günahtır.",
+    "Kul hakkı için helallik almak gerekir.",
+    "Müflis, kul hakları yüzünden sevaplarını kaybedendir.",
+    "Emanet, korunması gereken sorumluluktur.",
+    "Hayvanların ve doğanın da hakları vardır.",
+    "Tövbe, kul hakkına karşı pişmanlık duymaktır.",
+    "Adalet, herkese hakkını vermektir."
+  ],
+  "updatedAt": "2026-12-27T20:31:29.064Z"
+}

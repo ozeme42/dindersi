@@ -1,0 +1,82 @@
+{
+  "concepts": [
+    "Necaset",
+    "Necasetten Taharet",
+    "Misvak",
+    "Hades",
+    "Hadesten Taharet",
+    "Maddi Temizlik",
+    "Hükmi Temizlik",
+    "Manevi Temizlik",
+    "Teyemmüm",
+    "Salih Amel"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Necaset",
+      "definition": "Dinen pis ve murdar sayılan, ibadetlere engel olan maddesel kirlerin genel adıdır."
+    },
+    {
+      "concept": "Necasetten Taharet",
+      "definition": "Bedenin, elbisenin ve ibadet alanlarının dinen pis kabul edilen şeylerden temizlenmesidir."
+    },
+    {
+      "concept": "Misvak",
+      "definition": "Erak ağacının dallarından elde edilen, ağız ve diş temizliğinde kullanılan doğal dal parçasıdır."
+    },
+    {
+      "concept": "Hades",
+      "definition": "Dinî açıdan ibadetleri yerine getirmeye engel olan abdestin olmama hâlidir."
+    },
+    {
+      "concept": "Hadesten Taharet",
+      "definition": "Abdestsizlik hâlini gidermek için abdest almak veya gusül abdesti yapmak demektir."
+    },
+    {
+      "concept": "Maddi Temizlik",
+      "definition": "Bedenin, elbiselerin ve yaşam çevrelerinin görünür kirlerden arındırılması sürecidir."
+    },
+    {
+      "concept": "Hükmi Temizlik",
+      "definition": "Su veya su bulunmadığında toprak kullanılarak yapılan ibadete hazırlık temizliğidir."
+    },
+    {
+      "concept": "Manevi Temizlik",
+      "definition": "Kalbin yalan, dedikodu ve kıskançlık gibi kötü duygulardan arındırılmasıdır."
+    },
+    {
+      "concept": "Teyemmüm",
+      "definition": "Su bulunmadığı durumlarda toprak veya toprak cinsinden maddelerle yapılan hükmi temizliktir."
+    },
+    {
+      "concept": "Salih Amel",
+      "definition": "Allah'ın rızasını kazanmak amacıyla yapılan güzel, faydalı ve iyi işlerin tamamıdır."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] TEMİZLİK ÇEŞİTLERİ DEFTER NOTLARI",
+    "1. Dinimiz insanların hem maddeten hem de maneten temiz olmasını emreder.",
+    "2. İslam'da temizlik maddi, hükmi ve manevi olmak üzere üç başlıkta incelenir.",
+    "3. Dinen pis sayılan maddelere necaset denir ve bunların temizlenmesine necasetten taharet denir.",
+    "[BAŞLIK] BEDEN VE ÇEVRE NOTLARI",
+    "4. Dişleri fırçalamak, elleri yıkamak ve banyo yapmak beden temizliği kapsamına girer.",
+    "5. Peygamberimiz diş temizliğinde misvak kullanımına büyük bir önem vermiştir.",
+    "6. Çevre, Allah'ın bize emanet ettiği nimetlerdendir ve ortak yaşam alanları temiz tutulmalıdır.",
+    "[BAŞLIK] HÜKMİ VE MANEVİ TEMİZLİK NOTLARI",
+    "7. Hükmi temizlik abdest almak veya gusletmek demektir ve hadesten taharet olarak bilinir.",
+    "8. Manevi temizlik kalbin kötü duygulardan arındırılmasıdır ve yolu tövbe etmektir.",
+    "9. Yüce Allah insanların dış görünüşüne değil, kalplerine ve amellerine bakar."
+  ],
+  "activitySentences": [
+    "Temizlik maddi, hükmi ve manevi olmak üzere üçe ayrılır.",
+    "Necaset, dinen pis sayılan maddelerdir.",
+    "Necasetten taharet, pisliklerden temizlenmektir.",
+    "Hükmi temizlik abdest ve gusülle yapılır.",
+    "Abdest almak hadesten taharettir.",
+    "Teyemmüm su bulunmadığında toprakla yapılır.",
+    "Manevi temizlik tövbe ile kalbi arındırmaktır.",
+    "Peygamberimiz diş temizliğinde misvak kullanmıştır.",
+    "Salih amel, Allah'ın rızasını kazandıran iyi işlerdir."
+  ],
+  "updatedAt": "2026-12-27T20:31:29.064Z"
+}

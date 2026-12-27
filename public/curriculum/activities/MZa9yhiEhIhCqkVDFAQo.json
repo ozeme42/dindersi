@@ -1,0 +1,399 @@
+[
+  {
+    "id": "concept_MZa9yhiEhIhCqkVDFAQo_0",
+    "type": "concept",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Mescit"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_MZa9yhiEhIhCqkVDFAQo_1",
+    "type": "concept",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Cami"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_MZa9yhiEhIhCqkVDFAQo_2",
+    "type": "concept",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Minare"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_MZa9yhiEhIhCqkVDFAQo_3",
+    "type": "concept",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Şerefe"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_MZa9yhiEhIhCqkVDFAQo_4",
+    "type": "concept",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kubbe"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_MZa9yhiEhIhCqkVDFAQo_5",
+    "type": "concept",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Şadırvan"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_MZa9yhiEhIhCqkVDFAQo_6",
+    "type": "concept",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Mihrap"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_MZa9yhiEhIhCqkVDFAQo_7",
+    "type": "concept",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Minber"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_MZa9yhiEhIhCqkVDFAQo_8",
+    "type": "concept",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Vaaz Kürsüsü"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_MZa9yhiEhIhCqkVDFAQo_9",
+    "type": "concept",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Mescid-i Haram"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_MZa9yhiEhIhCqkVDFAQo_10",
+    "type": "concept",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Mescid-i Nebi"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_MZa9yhiEhIhCqkVDFAQo_11",
+    "type": "concept",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Mescid-i Aksâ"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_MZa9yhiEhIhCqkVDFAQo_0",
+    "type": "definition",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Mescit",
+      "definition": "Sözlükte secde edilen yer anlamına gelen mescit, içerisinde ibadet edilen ve Müslümanların bir araya geldiği mukaddes mekânlardır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_MZa9yhiEhIhCqkVDFAQo_1",
+    "type": "definition",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Cami",
+      "definition": "Toplayan ve bir araya getiren demektir. Toplumumuzda genellikle büyük ibadet mekânları için bu isim kullanılmaktadır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_MZa9yhiEhIhCqkVDFAQo_2",
+    "type": "definition",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Minare",
+      "definition": "Müezzinin ezan okuduğu ve sela verdiği yüksek ve ince yapılı mimari unsurdur."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_MZa9yhiEhIhCqkVDFAQo_3",
+    "type": "definition",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Şerefe",
+      "definition": "Minarenin etrafını çevreleyen, müezzinin ezan okumak için çıktığı balkon benzeri bölümdür."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_MZa9yhiEhIhCqkVDFAQo_4",
+    "type": "definition",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Kubbe",
+      "definition": "Mescitlerin ve camilerin üzerini örten yarım küre biçimindeki mimari örtü sistemidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_MZa9yhiEhIhCqkVDFAQo_5",
+    "type": "definition",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Şadırvan",
+      "definition": "Cami avlularında bulunan ve cemaatin ibadet öncesinde abdest almasını sağlayan su yapısıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_MZa9yhiEhIhCqkVDFAQo_6",
+    "type": "definition",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Mihrap",
+      "definition": "Kâbe yönünü gösteren ve imamın cemaate namaz kıldırırken durduğu duvar nişidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_MZa9yhiEhIhCqkVDFAQo_7",
+    "type": "definition",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Minber",
+      "definition": "Cuma ve bayram namazlarında hutbe okumak için çıkılan merdivenli ve yüksekçe yerdir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_MZa9yhiEhIhCqkVDFAQo_8",
+    "type": "definition",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Vaaz Kürsüsü",
+      "definition": "Camide vaaz verip cemaati dini konularda aydınlatan kişinin oturduğu yüksekçe yerdir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_MZa9yhiEhIhCqkVDFAQo_9",
+    "type": "definition",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Mescid-i Haram",
+      "definition": "Tam ortasında Kâbe'nin yer aldığı, saygı gösterilmesi gereken geniş ve kutsal alandır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_MZa9yhiEhIhCqkVDFAQo_10",
+    "type": "definition",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Mescid-i Nebi",
+      "definition": "Hz. Muhammed'in hicretten sonra ashabıyla birlikte inşa ettiği ve yapımında bizzat çalıştığı peygamber mescididir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_MZa9yhiEhIhCqkVDFAQo_11",
+    "type": "definition",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Mescid-i Aksâ",
+      "definition": "Kudüs'te bulunan, Müslümanların ilk kıblesi olan ve uzak mescit anlamına gelen kutsal mabettir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_MZa9yhiEhIhCqkVDFAQo_0",
+    "type": "sentence",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Mescit, secde edilen yer demektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_MZa9yhiEhIhCqkVDFAQo_1",
+    "type": "sentence",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Cami, insanları bir araya getiren mekândır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_MZa9yhiEhIhCqkVDFAQo_2",
+    "type": "sentence",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Minare, ezan okunan yüksek yapıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_MZa9yhiEhIhCqkVDFAQo_3",
+    "type": "sentence",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Şerefe, minarenin ezan okunan balkonudur."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_MZa9yhiEhIhCqkVDFAQo_4",
+    "type": "sentence",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kubbe, caminin yarım küre şeklindeki örtüsüdür."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_MZa9yhiEhIhCqkVDFAQo_5",
+    "type": "sentence",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Şadırvanda abdest alınır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_MZa9yhiEhIhCqkVDFAQo_6",
+    "type": "sentence",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Mihrap kıble yönünü gösterir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_MZa9yhiEhIhCqkVDFAQo_7",
+    "type": "sentence",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Minber, hutbe okunan yüksek yerdir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_MZa9yhiEhIhCqkVDFAQo_8",
+    "type": "sentence",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Mescid-i Haram içinde Kâbe bulunur."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_MZa9yhiEhIhCqkVDFAQo_9",
+    "type": "sentence",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Mescid-i Nebi, Peygamberimizin mescididir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_MZa9yhiEhIhCqkVDFAQo_10",
+    "type": "sentence",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Mescid-i Aksâ, Müslümanların ilk kıblesidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  }
+]

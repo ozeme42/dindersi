@@ -1,0 +1,81 @@
+{
+  "concepts": [
+    "İbadet",
+    "Abdest",
+    "Gusül",
+    "Teyemmüm",
+    "Mest",
+    "Salih Amel",
+    "Manevi Temizlik",
+    "Hükmi Temizlik",
+    "Mesh Etmek",
+    "İsraf"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "İbadet",
+      "definition": "Yüce Allah’ın emrettiği, insanların sadece O’nun rızasını kazanmak için yapmakla mükellef olduğu güzel amellerdir."
+    },
+    {
+      "concept": "Abdest",
+      "definition": "Yüzü, elleri, başı ve ayakları belirli ölçülerde yıkayıp mesh ederek yapılan dini bir temizlik şeklidir."
+    },
+    {
+      "concept": "Gusül",
+      "definition": "Manevi kirlerden arınmak için ağız ve burun içi dâhil bütün vücudu hiç kuru yer kalmayacak şekilde yıkamaktır."
+    },
+    {
+      "concept": "Teyemmüm",
+      "definition": "Suyun bulunmadığı veya kullanılmadığı durumlarda temiz toprak veya toprak cinsi maddeyle yapılan manevi temizliktir."
+    },
+    {
+      "concept": "Mest",
+      "definition": "Ayakları bileklerin üstüne kadar kapatan, deri veya benzeri maddelerden yapılmış özel bir ayakkabı veya çoraptır."
+    },
+    {
+      "concept": "Salih Amel",
+      "definition": "Yüce Allah’ın rızasını kazandıracak her türlü iyi, güzel, yararlı iş ve davranışların genel adıdır."
+    },
+    {
+      "concept": "Manevi Temizlik",
+      "definition": "Hatalardan dönmek, tövbe etmek, kalbi kötü duygu ve düşüncelerden arındırarak erdemli davranışlar sergilemektir."
+    },
+    {
+      "concept": "Hükmi Temizlik",
+      "definition": "Görünürde kir olmasa bile ibadete engel olan durumları ortadan kaldırmak için yapılan abdest ve gusül gibi temizliktir."
+    },
+    {
+      "concept": "Mesh Etmek",
+      "definition": "Islak eli veya elleri belirli bir organın üzerine hafifçe sürerek yapılan temizlik veya uygulama işlemidir."
+    },
+    {
+      "concept": "İsraf",
+      "definition": "Kaynakların ve özellikle suyun gereksiz yere, ölçüsüzce ve saçıp savurularak harcanması dinimizde yasaklanmıştır."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] TEMEL TEMİZLİK BİLGİLERİ",
+    "1. İbadetler, Yüce Allah’ın rızasını kazanmak için yerine getirilen güzel amellerdir.",
+    "2. Müslümanlar ibadete hazırlanırken maddi ve manevi temizliğe özen göstermelidir.",
+    "3. Salih amel, Allah’ın rızasını kazandıran her türlü iyi ve yararlı davranıştır.",
+    "[BAŞLIK] ABDEST VE ÇEŞİTLERİ",
+    "4. Abdestin farzı dörttür; yüz, eller, başın dörtte biri ve ayakların yıkanmasıdır.",
+    "5. Mestler üzerine mesh etmek Müslümanlara kolaylık sağlayan dini bir uygulamadır.",
+    "6. Gusül abdesti ağız, burun ve bütün bedenin yıkanmasıyla yerine getirilir.",
+    "[BAŞLIK] TEYEMMÜM VE KURALLARI",
+    "7. Teyemmüm su bulunamadığı durumlarda temiz toprakla yapılan manevi temizliktir.",
+    "8. Teyemmümün farzı niyet etmek ve elleri toprağa vurup yüzü ile kolları mesh etmektir."
+  ],
+  "activitySentences": [
+    "İbadetler Allah'ın rızasını kazanmak için yapılır.",
+    "Abdestin farzı dörttür.",
+    "Abdestte yüz, kollar, baş ve ayaklar yıkanır.",
+    "Gusülde ağız, burun ve bütün beden yıkanır.",
+    "Mestler üzerine mesh etmek kolaylık sağlar.",
+    "Teyemmüm su bulunmadığında yapılır.",
+    "Teyemmüm temiz toprakla yapılan manevi temizliktir.",
+    "İbadete hazırlanırken maddi ve manevi temizliğe dikkat edilir.",
+    "Suyu israf etmemek dinimizin emridir."
+  ],
+  "updatedAt": "2026-12-27T20:31:29.064Z"
+}

@@ -1,0 +1,98 @@
+{
+  "concepts": [
+    "Namaz",
+    "Huşu",
+    "Hadesten Taharet",
+    "Necasetten Taharet",
+    "Setriavret",
+    "İstikbal-i Kıble",
+    "İftitah Tekbiri",
+    "Kıyam",
+    "Kıraat",
+    "Rükû",
+    "Secde",
+    "Ka'de-i Ahîre",
+    "Sehiv Secdesi"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Namaz",
+      "definition": "Kulun Rabbini günün beş vaktinde hatırlamak ve anmak için yerine getirdiği en önemli kulluk göstergesidir."
+    },
+    {
+      "concept": "Huşu",
+      "definition": "Namazın derin saygı ve tam bir teslimiyet içerisinde yerine getirilmesini ifade eden manevi haldir."
+    },
+    {
+      "concept": "Hadesten Taharet",
+      "definition": "Namaza hazırlanmak için abdest almak veya gerekiyorsa gusül abdesti alarak temizlenmektir."
+    },
+    {
+      "concept": "Necasetten Taharet",
+      "definition": "Vücudun, giysilerin ve namaz kılınacak yerin dinen temiz olmasını sağlamaktır."
+    },
+    {
+      "concept": "Setriavret",
+      "definition": "Bedenin dinen örtülmesi gereken yerlerini usulüne uygun bir şekilde örtmektir."
+    },
+    {
+      "concept": "İstikbal-i Kıble",
+      "definition": "Kıblemiz olan Kâbe yönüne yönelmektir."
+    },
+    {
+      "concept": "İftitah Tekbiri",
+      "definition": "Namaza Allahüekber sözüyle başlamayı ifade eden namazın içindeki ilk farzdır."
+    },
+    {
+      "concept": "Kıyam",
+      "definition": "Namazın her rekâtında Kur'an-ı Kerim okuma süresi kadar ayakta durmaktır."
+    },
+    {
+      "concept": "Kıraat",
+      "definition": "Namazın kıyam bölümünde ayakta dururken Kur'an-ı Kerim'den ayetler okumaktır."
+    },
+    {
+      "concept": "Rükû",
+      "definition": "Kıyamdan sonra elleri dizlerin üstüne koyarak eğilmeyi içeren namaz rüknüdür."
+    },
+    {
+      "concept": "Secde",
+      "definition": "Yüzü, elleri, dizleri ve ayak parmaklarını yere koyarak gerçekleştirilen boyun eğme hareketidir."
+    },
+    {
+      "concept": "Ka'de-i Ahîre",
+      "definition": "Namazın sonunda teşehhüt miktarı kadar oturmayı ifade eden son oturuştur."
+    },
+    {
+      "concept": "Sehiv Secdesi",
+      "definition": "Namazın vaciplerinden birinin unutularak terk edilmesi durumunda yapılan secdedir."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] NAMAZIN TEMEL ESASLARI",
+    "1. Namaz, Allah’a kulluğun en önemli göstergesi ve dinin direğidir.",
+    "2. Namaz ibadetinin tam ve doğru olabilmesi için on iki farzı eksiksiz yerine getirilmelidir.",
+    "[BAŞLIK] HAZIRLIK VE İÇ ŞARTLAR",
+    "3. Namaza hazırlık şartları hadesten taharet, necasetten taharet, setriavret, istikbal-i kıble, vakit ve niyettir.",
+    "4. Namaza başladıktan sonra iftitah tekbiri, kıyam, kıraat, rükû, secde ve ka'de-i ahîre rükünleri yerine getirilir.",
+    "[BAŞLIK] VACİPLER VE SEHİV SECDESİ",
+    "5. Namazın vaciplerinin unutularak terk edilmesi durumunda sehiv secdesi yapılması gerekir.",
+    "6. Peygamberimizin namaz kılarken takip ettiği yöntemler namazın sünnetlerini oluşturur.",
+    "[BAŞLIK] NAMAZDA HUŞU VE DEVAMLILIK",
+    "7. Müminler kurtuluşa ermişlerdir ki onlar namazlarında huşu ve derin saygı içerisindedirler.",
+    "8. Peygamberimiz namazı nasıl kıldıysa müminlerin de aynı şekilde kılmasını emretmiştir."
+  ],
+  "activitySentences": [
+    "Namaz dinin direğidir.",
+    "Namaz Allah'a kulluğun en önemli göstergesidir.",
+    "Namazın on iki farzı vardır.",
+    "Namaza hazırlık şartları altı tanedir.",
+    "Abdest, namazın hazırlık şartlarındandır.",
+    "İftitah tekbiri namaza başlamak demektir.",
+    "Kıraat, namazda Kur'an okumaktır.",
+    "Rükû ve secde namazın rükünlerindendir.",
+    "Ka'de-i ahîre namazın son oturuşudur.",
+    "Namaz huşu içinde kılınmalıdır."
+  ],
+  "updatedAt": "2026-12-27T20:31:29.064Z"
+}

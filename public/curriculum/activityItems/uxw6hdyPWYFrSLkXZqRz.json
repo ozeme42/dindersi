@@ -1,0 +1,331 @@
+[
+  {
+    "id": "concept_uxw6hdyPWYFrSLkXZqRz_0",
+    "type": "concept",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Peygamber Sevgisi"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_uxw6hdyPWYFrSLkXZqRz_1",
+    "type": "concept",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Sünnet"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_uxw6hdyPWYFrSLkXZqRz_2",
+    "type": "concept",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Şefkat"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_uxw6hdyPWYFrSLkXZqRz_3",
+    "type": "concept",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Vahiy"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_uxw6hdyPWYFrSLkXZqRz_4",
+    "type": "concept",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kur'an-ı Kerim"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_uxw6hdyPWYFrSLkXZqRz_5",
+    "type": "concept",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İman"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_uxw6hdyPWYFrSLkXZqRz_6",
+    "type": "concept",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Tefekkür"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_uxw6hdyPWYFrSLkXZqRz_7",
+    "type": "concept",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İlahi Kitap"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_uxw6hdyPWYFrSLkXZqRz_8",
+    "type": "concept",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Hüküm"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_uxw6hdyPWYFrSLkXZqRz_9",
+    "type": "concept",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Ahlaki Sorumluluk"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_uxw6hdyPWYFrSLkXZqRz_0",
+    "type": "definition",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Peygamber Sevgisi",
+      "definition": "Hz. Muhammed'i anne babadan ve bütün insanlardan daha çok sevmektir, imanın ayrılmaz bir parçasıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_uxw6hdyPWYFrSLkXZqRz_1",
+    "type": "definition",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Sünnet",
+      "definition": "Hz. Peygamber'in söz, fiil ve onaylarıdır; Müslümanların hayatını şekillendiren temel rehberdir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_uxw6hdyPWYFrSLkXZqRz_2",
+    "type": "definition",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Şefkat",
+      "definition": "Zayıf ve zor durumda olanlara karşı duyulan derin merhamet, acıma ve koruma duygusudur."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_uxw6hdyPWYFrSLkXZqRz_3",
+    "type": "definition",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Vahiy",
+      "definition": "Yüce Allah'ın peygamberlere ilahi mesajlarını iletme yöntemidir, son halkası Kur'an-ı Kerim'dir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_uxw6hdyPWYFrSLkXZqRz_4",
+    "type": "definition",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Kur'an-ı Kerim",
+      "definition": "Peygamberimize yirmi üç yılda indirilen son ilahi kitaptır, kıyamete kadar korunacaktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_uxw6hdyPWYFrSLkXZqRz_5",
+    "type": "definition",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "İman",
+      "definition": "Kur'an-ı Kerim'in Allah tarafından gönderildiğine ve hükümlerinin doğruluğuna kalpten inanmaktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_uxw6hdyPWYFrSLkXZqRz_6",
+    "type": "definition",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Tefekkür",
+      "definition": "Kur'an ayetleri üzerinde derinlemesine düşünmek, manasını kavramak ve öğüt almaktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_uxw6hdyPWYFrSLkXZqRz_7",
+    "type": "definition",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "İlahi Kitap",
+      "definition": "Yüce Allah'ın insanlara doğru yolu göstermek için gönderdiği kutsal metinlerin genel adıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_uxw6hdyPWYFrSLkXZqRz_8",
+    "type": "definition",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Hüküm",
+      "definition": "Kur'an-ı Kerim'de yer alan ve bireysel ile toplumsal hayatı düzenleyen emir ve yasaklardır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_uxw6hdyPWYFrSLkXZqRz_9",
+    "type": "definition",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Ahlaki Sorumluluk",
+      "definition": "Dinimizin bize yüklediği ödevleri güzel ahlak ilkeleri çerçevesinde yerine getirme bilincidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_uxw6hdyPWYFrSLkXZqRz_0",
+    "type": "sentence",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Hz. Peygamber'i herkesten çok sevmeliyiz."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_uxw6hdyPWYFrSLkXZqRz_1",
+    "type": "sentence",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Peygamberimizin sünneti dinimizin temel rehberidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_uxw6hdyPWYFrSLkXZqRz_2",
+    "type": "sentence",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Peygamberimiz ümmetine karşı çok şefkatlidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_uxw6hdyPWYFrSLkXZqRz_3",
+    "type": "sentence",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kur'an-ı Kerim son ilahi kitaptır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_uxw6hdyPWYFrSLkXZqRz_4",
+    "type": "sentence",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kur'an-ı Kerim kıyamete kadar korunacaktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_uxw6hdyPWYFrSLkXZqRz_5",
+    "type": "sentence",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kur'an'ı anlamak için ayetler üzerinde düşünmeliyiz."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_uxw6hdyPWYFrSLkXZqRz_6",
+    "type": "sentence",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Vahiy, Allah'ın peygamberlere mesajıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_uxw6hdyPWYFrSLkXZqRz_7",
+    "type": "sentence",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kur'an'ın hükümlerine kalpten inanmalıyız."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_uxw6hdyPWYFrSLkXZqRz_8",
+    "type": "sentence",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Ayetleri okuyup anlayarak hayatımıza uygulamalıyız."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  }
+]

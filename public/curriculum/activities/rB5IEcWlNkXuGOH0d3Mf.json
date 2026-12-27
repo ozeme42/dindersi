@@ -1,0 +1,331 @@
+[
+  {
+    "id": "concept_rB5IEcWlNkXuGOH0d3Mf_0",
+    "type": "concept",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Sehiv Secdesi"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_rB5IEcWlNkXuGOH0d3Mf_1",
+    "type": "concept",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Tilavet Secdesi"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_rB5IEcWlNkXuGOH0d3Mf_2",
+    "type": "concept",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Sehven"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_rB5IEcWlNkXuGOH0d3Mf_3",
+    "type": "concept",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Namazı Bozan Durumlar"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_rB5IEcWlNkXuGOH0d3Mf_4",
+    "type": "concept",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Necaset"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_rB5IEcWlNkXuGOH0d3Mf_5",
+    "type": "concept",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Setr-i Avret"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_rB5IEcWlNkXuGOH0d3Mf_6",
+    "type": "concept",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kıraat"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_rB5IEcWlNkXuGOH0d3Mf_7",
+    "type": "concept",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Ka'de-i Ahîre"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_rB5IEcWlNkXuGOH0d3Mf_8",
+    "type": "concept",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Tilavet"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_rB5IEcWlNkXuGOH0d3Mf_9",
+    "type": "concept",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Şüphe"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_rB5IEcWlNkXuGOH0d3Mf_0",
+    "type": "definition",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Sehiv Secdesi",
+      "definition": "Namaz fiillerinde oluşan fazlalık, eksiklik veya yanlışlıkları telafi etmek amacıyla namazın sonunda yapılan iki secdedir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_rB5IEcWlNkXuGOH0d3Mf_1",
+    "type": "definition",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Tilavet Secdesi",
+      "definition": "Kur'an-ı Kerim'de on dört yerde geçen secde ayetlerinin okunması veya işitilmesi durumunda yapılan özel bir secdedir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_rB5IEcWlNkXuGOH0d3Mf_2",
+    "type": "definition",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Sehven",
+      "definition": "İstemeden, yanılarak, unutarak veya dalgınlık sonucu yapılan eylemleri ifade eden dini ve hukuki bir kavramdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_rB5IEcWlNkXuGOH0d3Mf_3",
+    "type": "definition",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Namazı Bozan Durumlar",
+      "definition": "Namazın şartlarından veya rükünlerinden birinin eksik olması ya da namaz dışı fiillerin işlenmesiyle namazın geçersiz hâle gelmesidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_rB5IEcWlNkXuGOH0d3Mf_4",
+    "type": "definition",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Necaset",
+      "definition": "Dinen pis sayılan ve namazın geçerliliğine engel olan maddelerin elbise veya namaz kılınan yer üzerinde bulunmasıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_rB5IEcWlNkXuGOH0d3Mf_5",
+    "type": "definition",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Setr-i Avret",
+      "definition": "Namazda erkeklerin ve kadınların dinen örtmesi zorunlu olan bölgelerini örtmesi kuralıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_rB5IEcWlNkXuGOH0d3Mf_6",
+    "type": "definition",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Kıraat",
+      "definition": "Namazda ayet veya sure okumak anlamına gelir ve namazın farz rükünleri arasında yer alır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_rB5IEcWlNkXuGOH0d3Mf_7",
+    "type": "definition",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Ka'de-i Ahîre",
+      "definition": "Namazın sonunda Tahiyyat duası okumak üzere oturulan son oturuş aşamasıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_rB5IEcWlNkXuGOH0d3Mf_8",
+    "type": "definition",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Tilavet",
+      "definition": "Kur'an-ı Kerim'i sesli olarak okumak, okunan ayetlere tabi olmak ve uymak anlamlarına gelir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_rB5IEcWlNkXuGOH0d3Mf_9",
+    "type": "definition",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Şüphe",
+      "definition": "Namazın kaç rekât kılındığı konusunda kararsızlık yaşanması ve tereddüt edilmesi durumudur."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_rB5IEcWlNkXuGOH0d3Mf_0",
+    "type": "sentence",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Sehiv secdesi namazdaki yanılmayı telafi eder."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_rB5IEcWlNkXuGOH0d3Mf_1",
+    "type": "sentence",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Sehiv secdesi namazın sonunda yapılır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_rB5IEcWlNkXuGOH0d3Mf_2",
+    "type": "sentence",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Namazda konuşmak namazı bozar."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_rB5IEcWlNkXuGOH0d3Mf_3",
+    "type": "sentence",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Namazda abdestin bozulması namazı bozar."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_rB5IEcWlNkXuGOH0d3Mf_4",
+    "type": "sentence",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Tilavet secdesi secde ayeti için yapılır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_rB5IEcWlNkXuGOH0d3Mf_5",
+    "type": "sentence",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kur'an'da on dört secde ayeti vardır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_rB5IEcWlNkXuGOH0d3Mf_6",
+    "type": "sentence",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Secde ayetini okuyan veya işiten secde eder."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_rB5IEcWlNkXuGOH0d3Mf_7",
+    "type": "sentence",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Tilavet secdesi için abdestli olmak gerekir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_rB5IEcWlNkXuGOH0d3Mf_8",
+    "type": "sentence",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Namazda kıbleden dönmek namazı bozar."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  }
+]

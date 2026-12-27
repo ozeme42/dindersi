@@ -1,0 +1,331 @@
+[
+  {
+    "id": "concept_Sn5pOrXNTaf5SA4UWxQI_0",
+    "type": "concept",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Edep"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Sn5pOrXNTaf5SA4UWxQI_1",
+    "type": "concept",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Hayâ"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Sn5pOrXNTaf5SA4UWxQI_2",
+    "type": "concept",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Adabımuaşeret"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Sn5pOrXNTaf5SA4UWxQI_3",
+    "type": "concept",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Takva"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Sn5pOrXNTaf5SA4UWxQI_4",
+    "type": "concept",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Ziynet"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Sn5pOrXNTaf5SA4UWxQI_5",
+    "type": "concept",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Arsızlık"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Sn5pOrXNTaf5SA4UWxQI_6",
+    "type": "concept",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İbadet"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Sn5pOrXNTaf5SA4UWxQI_7",
+    "type": "concept",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Hikmet"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Sn5pOrXNTaf5SA4UWxQI_8",
+    "type": "concept",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Zayıf Karakter"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Sn5pOrXNTaf5SA4UWxQI_9",
+    "type": "concept",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Hayâ Timsali"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Sn5pOrXNTaf5SA4UWxQI_0",
+    "type": "definition",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Edep",
+      "definition": "Toplumun iyi kabul ettiği davranışlarda bulunmak, görgülü ve erdemli olmak demektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Sn5pOrXNTaf5SA4UWxQI_1",
+    "type": "definition",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Hayâ",
+      "definition": "Kişinin çirkin davranışlardan rahatsız olup onları terk etmesi ve utanma duyusudur."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Sn5pOrXNTaf5SA4UWxQI_2",
+    "type": "definition",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Adabımuaşeret",
+      "definition": "Görgü kuralları anlamına gelir ve edeb kelimesinin çoğulu olan adap sözcüğünden türetilmiştir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Sn5pOrXNTaf5SA4UWxQI_3",
+    "type": "definition",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Takva",
+      "definition": "Yüce Allah’a karşı gelmekten sakınmak ve O'nun emirlerine titizlikle uymak demektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Sn5pOrXNTaf5SA4UWxQI_4",
+    "type": "definition",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Ziynet",
+      "definition": "İnsanın ahlakını güzelleştiren, onu zarifleştiren ve Allah katında değerli kılan süstür."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Sn5pOrXNTaf5SA4UWxQI_5",
+    "type": "definition",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Arsızlık",
+      "definition": "Utanma duygusunu yitirmek anlamına gelir ve insanı çirkinleştirerek kötülüğe sürükler."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Sn5pOrXNTaf5SA4UWxQI_6",
+    "type": "definition",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "İbadet",
+      "definition": "Yüce Allah'ın rızasını kazanmak amacıyla O'nun koyduğu ilke ve prensiplere uymaktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Sn5pOrXNTaf5SA4UWxQI_7",
+    "type": "definition",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Hikmet",
+      "definition": "Kur'an ve sünnet çizgisinde hayatı anlamlandırma ve doğru kararlar verme yeteneğidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Sn5pOrXNTaf5SA4UWxQI_8",
+    "type": "definition",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Zayıf Karakter",
+      "definition": "Kötülüğe kötülükle karşılık vermeyi ilke edinen kişilik yapısıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Sn5pOrXNTaf5SA4UWxQI_9",
+    "type": "definition",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Hayâ Timsali",
+      "definition": "Davranışları ve sözleriyle utangaçlık ve iffet ölçülerini en üst düzeyde yaşayan örnek şahsiyettir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Sn5pOrXNTaf5SA4UWxQI_0",
+    "type": "sentence",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İslam ahlakının özü edep ve hayâdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Sn5pOrXNTaf5SA4UWxQI_1",
+    "type": "sentence",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Edep, güzel davranışlarda bulunmaktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Sn5pOrXNTaf5SA4UWxQI_2",
+    "type": "sentence",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Hayâ, çirkin davranışlardan utanmaktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Sn5pOrXNTaf5SA4UWxQI_3",
+    "type": "sentence",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Adabımuaşeret görgü kuralları demektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Sn5pOrXNTaf5SA4UWxQI_4",
+    "type": "sentence",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Takva, Allah'a karşı gelmekten sakınmaktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Sn5pOrXNTaf5SA4UWxQI_5",
+    "type": "sentence",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Peygamberimiz en güzel ahlak örneğidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Sn5pOrXNTaf5SA4UWxQI_6",
+    "type": "sentence",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Büyüklere saygı göstermek edebin gereğidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Sn5pOrXNTaf5SA4UWxQI_7",
+    "type": "sentence",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Verilen sözü tutmak Müslümanlığın parçasıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Sn5pOrXNTaf5SA4UWxQI_8",
+    "type": "sentence",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Kaba söz ve hakaret İslam ahlakına aykırıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  }
+]

@@ -1,0 +1,331 @@
+[
+  {
+    "id": "concept_mXc9sdoWWXbXQv2EqOKX_0",
+    "type": "concept",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İbadet"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_mXc9sdoWWXbXQv2EqOKX_1",
+    "type": "concept",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Abdest"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_mXc9sdoWWXbXQv2EqOKX_2",
+    "type": "concept",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Gusül"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_mXc9sdoWWXbXQv2EqOKX_3",
+    "type": "concept",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Teyemmüm"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_mXc9sdoWWXbXQv2EqOKX_4",
+    "type": "concept",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Mest"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_mXc9sdoWWXbXQv2EqOKX_5",
+    "type": "concept",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Salih Amel"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_mXc9sdoWWXbXQv2EqOKX_6",
+    "type": "concept",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Manevi Temizlik"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_mXc9sdoWWXbXQv2EqOKX_7",
+    "type": "concept",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Hükmi Temizlik"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_mXc9sdoWWXbXQv2EqOKX_8",
+    "type": "concept",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Mesh Etmek"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_mXc9sdoWWXbXQv2EqOKX_9",
+    "type": "concept",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İsraf"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_mXc9sdoWWXbXQv2EqOKX_0",
+    "type": "definition",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "İbadet",
+      "definition": "Yüce Allah’ın emrettiği, insanların sadece O’nun rızasını kazanmak için yapmakla mükellef olduğu güzel amellerdir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_mXc9sdoWWXbXQv2EqOKX_1",
+    "type": "definition",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Abdest",
+      "definition": "Yüzü, elleri, başı ve ayakları belirli ölçülerde yıkayıp mesh ederek yapılan dini bir temizlik şeklidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_mXc9sdoWWXbXQv2EqOKX_2",
+    "type": "definition",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Gusül",
+      "definition": "Manevi kirlerden arınmak için ağız ve burun içi dâhil bütün vücudu hiç kuru yer kalmayacak şekilde yıkamaktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_mXc9sdoWWXbXQv2EqOKX_3",
+    "type": "definition",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Teyemmüm",
+      "definition": "Suyun bulunmadığı veya kullanılmadığı durumlarda temiz toprak veya toprak cinsi maddeyle yapılan manevi temizliktir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_mXc9sdoWWXbXQv2EqOKX_4",
+    "type": "definition",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Mest",
+      "definition": "Ayakları bileklerin üstüne kadar kapatan, deri veya benzeri maddelerden yapılmış özel bir ayakkabı veya çoraptır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_mXc9sdoWWXbXQv2EqOKX_5",
+    "type": "definition",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Salih Amel",
+      "definition": "Yüce Allah’ın rızasını kazandıracak her türlü iyi, güzel, yararlı iş ve davranışların genel adıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_mXc9sdoWWXbXQv2EqOKX_6",
+    "type": "definition",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Manevi Temizlik",
+      "definition": "Hatalardan dönmek, tövbe etmek, kalbi kötü duygu ve düşüncelerden arındırarak erdemli davranışlar sergilemektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_mXc9sdoWWXbXQv2EqOKX_7",
+    "type": "definition",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Hükmi Temizlik",
+      "definition": "Görünürde kir olmasa bile ibadete engel olan durumları ortadan kaldırmak için yapılan abdest ve gusül gibi temizliktir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_mXc9sdoWWXbXQv2EqOKX_8",
+    "type": "definition",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Mesh Etmek",
+      "definition": "Islak eli veya elleri belirli bir organın üzerine hafifçe sürerek yapılan temizlik veya uygulama işlemidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_mXc9sdoWWXbXQv2EqOKX_9",
+    "type": "definition",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "İsraf",
+      "definition": "Kaynakların ve özellikle suyun gereksiz yere, ölçüsüzce ve saçıp savurularak harcanması dinimizde yasaklanmıştır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_mXc9sdoWWXbXQv2EqOKX_0",
+    "type": "sentence",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İbadetler Allah'ın rızasını kazanmak için yapılır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_mXc9sdoWWXbXQv2EqOKX_1",
+    "type": "sentence",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Abdestin farzı dörttür."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_mXc9sdoWWXbXQv2EqOKX_2",
+    "type": "sentence",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Abdestte yüz, kollar, baş ve ayaklar yıkanır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_mXc9sdoWWXbXQv2EqOKX_3",
+    "type": "sentence",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Gusülde ağız, burun ve bütün beden yıkanır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_mXc9sdoWWXbXQv2EqOKX_4",
+    "type": "sentence",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Mestler üzerine mesh etmek kolaylık sağlar."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_mXc9sdoWWXbXQv2EqOKX_5",
+    "type": "sentence",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Teyemmüm su bulunmadığında yapılır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_mXc9sdoWWXbXQv2EqOKX_6",
+    "type": "sentence",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Teyemmüm temiz toprakla yapılan manevi temizliktir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_mXc9sdoWWXbXQv2EqOKX_7",
+    "type": "sentence",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İbadete hazırlanırken maddi ve manevi temizliğe dikkat edilir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_mXc9sdoWWXbXQv2EqOKX_8",
+    "type": "sentence",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Suyu israf etmemek dinimizin emridir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  }
+]

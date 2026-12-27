@@ -1,0 +1,81 @@
+{
+  "concepts": [
+    "Peygamber Sevgisi",
+    "Sünnet",
+    "Şefkat",
+    "Vahiy",
+    "Kur'an-ı Kerim",
+    "İman",
+    "Tefekkür",
+    "İlahi Kitap",
+    "Hüküm",
+    "Ahlaki Sorumluluk"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Peygamber Sevgisi",
+      "definition": "Hz. Muhammed'i anne babadan ve bütün insanlardan daha çok sevmektir, imanın ayrılmaz bir parçasıdır."
+    },
+    {
+      "concept": "Sünnet",
+      "definition": "Hz. Peygamber'in söz, fiil ve onaylarıdır; Müslümanların hayatını şekillendiren temel rehberdir."
+    },
+    {
+      "concept": "Şefkat",
+      "definition": "Zayıf ve zor durumda olanlara karşı duyulan derin merhamet, acıma ve koruma duygusudur."
+    },
+    {
+      "concept": "Vahiy",
+      "definition": "Yüce Allah'ın peygamberlere ilahi mesajlarını iletme yöntemidir, son halkası Kur'an-ı Kerim'dir."
+    },
+    {
+      "concept": "Kur'an-ı Kerim",
+      "definition": "Peygamberimize yirmi üç yılda indirilen son ilahi kitaptır, kıyamete kadar korunacaktır."
+    },
+    {
+      "concept": "İman",
+      "definition": "Kur'an-ı Kerim'in Allah tarafından gönderildiğine ve hükümlerinin doğruluğuna kalpten inanmaktır."
+    },
+    {
+      "concept": "Tefekkür",
+      "definition": "Kur'an ayetleri üzerinde derinlemesine düşünmek, manasını kavramak ve öğüt almaktır."
+    },
+    {
+      "concept": "İlahi Kitap",
+      "definition": "Yüce Allah'ın insanlara doğru yolu göstermek için gönderdiği kutsal metinlerin genel adıdır."
+    },
+    {
+      "concept": "Hüküm",
+      "definition": "Kur'an-ı Kerim'de yer alan ve bireysel ile toplumsal hayatı düzenleyen emir ve yasaklardır."
+    },
+    {
+      "concept": "Ahlaki Sorumluluk",
+      "definition": "Dinimizin bize yüklediği ödevleri güzel ahlak ilkeleri çerçevesinde yerine getirme bilincidir."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] PEYGAMBERİMİZE SORUMLULUKLAR",
+    "1. Hz. Muhammed'i herkesten çok sevmek imanın ayrılmaz bir parçasıdır.",
+    "2. Peygamberimiz ümmetine karşı çok şefkatli ve merhametlidir.",
+    "3. Onun ahlakı Kur'an idi, bu nedenle sünnetini yaşamak önemlidir.",
+    "[BAŞLIK] KUR'AN-I KERİM'E SORUMLULUKLAR",
+    "4. Kur'an-ı Kerim, peygamberimize gönderilen son ilahi kitaptır.",
+    "5. Yüce Allah Kur'an'ın korunacağını ve değiştirilemeyeceğini bildirmiştir.",
+    "6. Kur'an'a iman etmek, onun doğruluğuna ve son kitap olduğuna inanmaktır.",
+    "[BAŞLIK] OKUMA VE UYGULAMA BİLİNCİ",
+    "7. Kur'an ayetlerini ağır ağır, tane tane okumak ve anlamaya çalışmak gerekir.",
+    "8. Ayetler üzerinde düşünerek hayatımızın her alanında uygulamalıyız."
+  ],
+  "activitySentences": [
+    "Hz. Peygamber'i herkesten çok sevmeliyiz.",
+    "Peygamberimizin sünneti dinimizin temel rehberidir.",
+    "Peygamberimiz ümmetine karşı çok şefkatlidir.",
+    "Kur'an-ı Kerim son ilahi kitaptır.",
+    "Kur'an-ı Kerim kıyamete kadar korunacaktır.",
+    "Kur'an'ı anlamak için ayetler üzerinde düşünmeliyiz.",
+    "Vahiy, Allah'ın peygamberlere mesajıdır.",
+    "Kur'an'ın hükümlerine kalpten inanmalıyız.",
+    "Ayetleri okuyup anlayarak hayatımıza uygulamalıyız."
+  ],
+  "updatedAt": "2026-12-27T20:31:29.064Z"
+}

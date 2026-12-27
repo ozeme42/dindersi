@@ -1,0 +1,331 @@
+[
+  {
+    "id": "concept_a0rtsGqJk3uMhqhVhhG8_0",
+    "type": "concept",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Necaset"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_a0rtsGqJk3uMhqhVhhG8_1",
+    "type": "concept",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Necasetten Taharet"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_a0rtsGqJk3uMhqhVhhG8_2",
+    "type": "concept",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Misvak"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_a0rtsGqJk3uMhqhVhhG8_3",
+    "type": "concept",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Hades"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_a0rtsGqJk3uMhqhVhhG8_4",
+    "type": "concept",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Hadesten Taharet"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_a0rtsGqJk3uMhqhVhhG8_5",
+    "type": "concept",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Maddi Temizlik"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_a0rtsGqJk3uMhqhVhhG8_6",
+    "type": "concept",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Hükmi Temizlik"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_a0rtsGqJk3uMhqhVhhG8_7",
+    "type": "concept",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Manevi Temizlik"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_a0rtsGqJk3uMhqhVhhG8_8",
+    "type": "concept",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Teyemmüm"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_a0rtsGqJk3uMhqhVhhG8_9",
+    "type": "concept",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Salih Amel"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_a0rtsGqJk3uMhqhVhhG8_0",
+    "type": "definition",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Necaset",
+      "definition": "Dinen pis ve murdar sayılan, ibadetlere engel olan maddesel kirlerin genel adıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_a0rtsGqJk3uMhqhVhhG8_1",
+    "type": "definition",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Necasetten Taharet",
+      "definition": "Bedenin, elbisenin ve ibadet alanlarının dinen pis kabul edilen şeylerden temizlenmesidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_a0rtsGqJk3uMhqhVhhG8_2",
+    "type": "definition",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Misvak",
+      "definition": "Erak ağacının dallarından elde edilen, ağız ve diş temizliğinde kullanılan doğal dal parçasıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_a0rtsGqJk3uMhqhVhhG8_3",
+    "type": "definition",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Hades",
+      "definition": "Dinî açıdan ibadetleri yerine getirmeye engel olan abdestin olmama hâlidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_a0rtsGqJk3uMhqhVhhG8_4",
+    "type": "definition",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Hadesten Taharet",
+      "definition": "Abdestsizlik hâlini gidermek için abdest almak veya gusül abdesti yapmak demektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_a0rtsGqJk3uMhqhVhhG8_5",
+    "type": "definition",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Maddi Temizlik",
+      "definition": "Bedenin, elbiselerin ve yaşam çevrelerinin görünür kirlerden arındırılması sürecidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_a0rtsGqJk3uMhqhVhhG8_6",
+    "type": "definition",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Hükmi Temizlik",
+      "definition": "Su veya su bulunmadığında toprak kullanılarak yapılan ibadete hazırlık temizliğidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_a0rtsGqJk3uMhqhVhhG8_7",
+    "type": "definition",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Manevi Temizlik",
+      "definition": "Kalbin yalan, dedikodu ve kıskançlık gibi kötü duygulardan arındırılmasıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_a0rtsGqJk3uMhqhVhhG8_8",
+    "type": "definition",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Teyemmüm",
+      "definition": "Su bulunmadığı durumlarda toprak veya toprak cinsinden maddelerle yapılan hükmi temizliktir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_a0rtsGqJk3uMhqhVhhG8_9",
+    "type": "definition",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Salih Amel",
+      "definition": "Allah'ın rızasını kazanmak amacıyla yapılan güzel, faydalı ve iyi işlerin tamamıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_a0rtsGqJk3uMhqhVhhG8_0",
+    "type": "sentence",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Temizlik maddi, hükmi ve manevi olmak üzere üçe ayrılır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_a0rtsGqJk3uMhqhVhhG8_1",
+    "type": "sentence",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Necaset, dinen pis sayılan maddelerdir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_a0rtsGqJk3uMhqhVhhG8_2",
+    "type": "sentence",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Necasetten taharet, pisliklerden temizlenmektir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_a0rtsGqJk3uMhqhVhhG8_3",
+    "type": "sentence",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Hükmi temizlik abdest ve gusülle yapılır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_a0rtsGqJk3uMhqhVhhG8_4",
+    "type": "sentence",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Abdest almak hadesten taharettir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_a0rtsGqJk3uMhqhVhhG8_5",
+    "type": "sentence",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Teyemmüm su bulunmadığında toprakla yapılır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_a0rtsGqJk3uMhqhVhhG8_6",
+    "type": "sentence",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Manevi temizlik tövbe ile kalbi arındırmaktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_a0rtsGqJk3uMhqhVhhG8_7",
+    "type": "sentence",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Peygamberimiz diş temizliğinde misvak kullanmıştır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_a0rtsGqJk3uMhqhVhhG8_8",
+    "type": "sentence",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Salih amel, Allah'ın rızasını kazandıran iyi işlerdir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  }
+]

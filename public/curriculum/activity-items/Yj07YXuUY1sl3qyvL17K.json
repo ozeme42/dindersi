@@ -1,0 +1,331 @@
+[
+  {
+    "id": "concept_Yj07YXuUY1sl3qyvL17K_0",
+    "type": "concept",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Temizlik"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Yj07YXuUY1sl3qyvL17K_1",
+    "type": "concept",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Taharet"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Yj07YXuUY1sl3qyvL17K_2",
+    "type": "concept",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Nezafet"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Yj07YXuUY1sl3qyvL17K_3",
+    "type": "concept",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İman"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Yj07YXuUY1sl3qyvL17K_4",
+    "type": "concept",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "İbadet"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Yj07YXuUY1sl3qyvL17K_5",
+    "type": "concept",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Manevî Temizlik"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Yj07YXuUY1sl3qyvL17K_6",
+    "type": "concept",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Maddî Temizlik"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Yj07YXuUY1sl3qyvL17K_7",
+    "type": "concept",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Ayet"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Yj07YXuUY1sl3qyvL17K_8",
+    "type": "concept",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Hadis"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "concept_Yj07YXuUY1sl3qyvL17K_9",
+    "type": "concept",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Örneklik"
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Yj07YXuUY1sl3qyvL17K_0",
+    "type": "definition",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Temizlik",
+      "definition": "Bedenin, elbisenin ve çevrenin kirlerden arındırılması, ayrıca akıl ve kalbin kötü duygu ve düşüncelerden uzak tutulmasıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Yj07YXuUY1sl3qyvL17K_1",
+    "type": "definition",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Taharet",
+      "definition": "Temizlik kelimesiyle aynı anlama gelen, maddî ve manevî kirlerden arınma durumunu ifade eden dinî bir terimdir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Yj07YXuUY1sl3qyvL17K_2",
+    "type": "definition",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Nezafet",
+      "definition": "Temizlik ve paklık anlamlarına gelen, kişinin dış görünüşünde ve çevresinde gösterdiği düzen ve titizliktir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Yj07YXuUY1sl3qyvL17K_3",
+    "type": "definition",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "İman",
+      "definition": "Yüce Allah'ın varlığına ve birliğine kalben inanmak, dinin hükümlerini içtenlikle kabul edip uygulamaktır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Yj07YXuUY1sl3qyvL17K_4",
+    "type": "definition",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "İbadet",
+      "definition": "Yüce Allah'ın rızasını kazanmak amacıyla yapılan ve dinen güzel kabul edilen her türlü davranış ve kulluk görevleridir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Yj07YXuUY1sl3qyvL17K_5",
+    "type": "definition",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Manevî Temizlik",
+      "definition": "Kalbin ve ahlakın kötü huylardan, günahlardan, kötü düşüncelerden arındırılarak erdemli bir hale getirilmesidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Yj07YXuUY1sl3qyvL17K_6",
+    "type": "definition",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Maddî Temizlik",
+      "definition": "Bedenin, giysilerin ve yaşanılan çevrenin gözle görülen kir ve pisliklerden su ve benzeri maddelerle yıkanarak temizlenmesidir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Yj07YXuUY1sl3qyvL17K_7",
+    "type": "definition",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Ayet",
+      "definition": "Kur'an-ı Kerim surelerini oluşturan, Allah'ın kelamı olan cümleler veya harfler bütünüdür."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Yj07YXuUY1sl3qyvL17K_8",
+    "type": "definition",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Hadis",
+      "definition": "Sevgili Peygamberimiz Hz. Muhammed'in sözleri, fiilleri ve onayladığı davranışların bütünüdür."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "def_Yj07YXuUY1sl3qyvL17K_9",
+    "type": "definition",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "term": "Örneklik",
+      "definition": "Hz. Peygamber'in hayatı boyunca her konuda Müslümanlara rehberlik etmesi ve güzel davranışlarıyla model olmasıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Yj07YXuUY1sl3qyvL17K_0",
+    "type": "sentence",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Temizlik imanın yarısıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Yj07YXuUY1sl3qyvL17K_1",
+    "type": "sentence",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Temizlik, beden ve çevrenin kirlerden arındırılmasıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Yj07YXuUY1sl3qyvL17K_2",
+    "type": "sentence",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Taharet ve nezafet temizlik anlamına gelir."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Yj07YXuUY1sl3qyvL17K_3",
+    "type": "sentence",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Temizlik bazı ibadetlerin geçerli olması için şarttır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Yj07YXuUY1sl3qyvL17K_4",
+    "type": "sentence",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Manevi temizlik kalbin kötü duygulardan arınmasıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Yj07YXuUY1sl3qyvL17K_5",
+    "type": "sentence",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Müslüman maddi ve manevi olarak temiz olmalıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Yj07YXuUY1sl3qyvL17K_6",
+    "type": "sentence",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Hz. Peygamber temizlikte ümmetine örnek olmuştur."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Yj07YXuUY1sl3qyvL17K_7",
+    "type": "sentence",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Allah tertemiz olanları sever."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  },
+  {
+    "id": "sentence_Yj07YXuUY1sl3qyvL17K_8",
+    "type": "sentence",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "content": {
+      "text": "Temizlik Müslüman karakterinin önemli parçasıdır."
+    },
+    "updatedAt": "2026-12-27T20:31:29.064Z"
+  }
+]

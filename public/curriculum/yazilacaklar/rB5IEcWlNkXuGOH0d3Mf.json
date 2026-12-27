@@ -1,0 +1,82 @@
+{
+  "concepts": [
+    "Sehiv Secdesi",
+    "Tilavet Secdesi",
+    "Sehven",
+    "Namazı Bozan Durumlar",
+    "Necaset",
+    "Setr-i Avret",
+    "Kıraat",
+    "Ka'de-i Ahîre",
+    "Tilavet",
+    "Şüphe"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Sehiv Secdesi",
+      "definition": "Namaz fiillerinde oluşan fazlalık, eksiklik veya yanlışlıkları telafi etmek amacıyla namazın sonunda yapılan iki secdedir."
+    },
+    {
+      "concept": "Tilavet Secdesi",
+      "definition": "Kur'an-ı Kerim'de on dört yerde geçen secde ayetlerinin okunması veya işitilmesi durumunda yapılan özel bir secdedir."
+    },
+    {
+      "concept": "Sehven",
+      "definition": "İstemeden, yanılarak, unutarak veya dalgınlık sonucu yapılan eylemleri ifade eden dini ve hukuki bir kavramdır."
+    },
+    {
+      "concept": "Namazı Bozan Durumlar",
+      "definition": "Namazın şartlarından veya rükünlerinden birinin eksik olması ya da namaz dışı fiillerin işlenmesiyle namazın geçersiz hâle gelmesidir."
+    },
+    {
+      "concept": "Necaset",
+      "definition": "Dinen pis sayılan ve namazın geçerliliğine engel olan maddelerin elbise veya namaz kılınan yer üzerinde bulunmasıdır."
+    },
+    {
+      "concept": "Setr-i Avret",
+      "definition": "Namazda erkeklerin ve kadınların dinen örtmesi zorunlu olan bölgelerini örtmesi kuralıdır."
+    },
+    {
+      "concept": "Kıraat",
+      "definition": "Namazda ayet veya sure okumak anlamına gelir ve namazın farz rükünleri arasında yer alır."
+    },
+    {
+      "concept": "Ka'de-i Ahîre",
+      "definition": "Namazın sonunda Tahiyyat duası okumak üzere oturulan son oturuş aşamasıdır."
+    },
+    {
+      "concept": "Tilavet",
+      "definition": "Kur'an-ı Kerim'i sesli olarak okumak, okunan ayetlere tabi olmak ve uymak anlamlarına gelir."
+    },
+    {
+      "concept": "Şüphe",
+      "definition": "Namazın kaç rekât kılındığı konusunda kararsızlık yaşanması ve tereddüt edilmesi durumudur."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] NAMAZI BOZAN HALLER",
+    "1. Namazda abdestin bozulması veya kıbleden dönülmesi namazı bozar.",
+    "2. Namaz içinde konuşmak, gülmek veya bir şey yiyip içmek yasaktır.",
+    "3. Elbisede necaset olduğunun fark edilmesi ibadeti geçersiz kılar.",
+    "[BAŞLIK] SEHİV SECDESİ ESASLARI",
+    "4. Sehiv secdesi yanılma ve unutma hallerini telafi etmek için yapılır.",
+    "5. Namazın son oturuşunda selam verildikten sonra iki secde yapılır.",
+    "6. Secdeden sonra Tahiyyat, Salavat ve Rabbena okunarak selam verilir.",
+    "[BAŞLIK] TİLAVET SECDESİ BİLGİLERİ",
+    "7. Tilavet secdesi Kur'an'daki on dört secde ayeti için yapılır.",
+    "8. Secde ayetini okuyan veya işiten her müminin secde etmesi gerekir.",
+    "9. Tilavet secdesi için abdestli olmak ve uygun örtünmek şarttır."
+  ],
+  "activitySentences": [
+    "Sehiv secdesi namazdaki yanılmayı telafi eder.",
+    "Sehiv secdesi namazın sonunda yapılır.",
+    "Namazda konuşmak namazı bozar.",
+    "Namazda abdestin bozulması namazı bozar.",
+    "Tilavet secdesi secde ayeti için yapılır.",
+    "Kur'an'da on dört secde ayeti vardır.",
+    "Secde ayetini okuyan veya işiten secde eder.",
+    "Tilavet secdesi için abdestli olmak gerekir.",
+    "Namazda kıbleden dönmek namazı bozar."
+  ],
+  "updatedAt": "2026-12-27T20:31:29.064Z"
+}

@@ -1,0 +1,82 @@
+{
+  "concepts": [
+    "Dostluk",
+    "Kardeşlik",
+    "Ensar",
+    "Muhacir",
+    "Tevazu",
+    "Kibir",
+    "Takva",
+    "İyilik",
+    "Zulüm",
+    "Mazlum"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Dostluk",
+      "definition": "İnsanların sevgi, güven, sadakat ve samimiyet temelinde kurdukları güçlü ve kalıcı bağdır."
+    },
+    {
+      "concept": "Kardeşlik",
+      "definition": "Müslümanların aralarındaki bağın kan bağı kadar güçlü ve samimi olmasını ifade eden dini kavramdır."
+    },
+    {
+      "concept": "Ensar",
+      "definition": "Mekke'den göç eden muhacir Müslümanlara her şeylerini paylaşarak kucak açan Medineli Müslümanlardır."
+    },
+    {
+      "concept": "Muhacir",
+      "definition": "İslam'ı yaşamak uğruna Mekke'den Medine'ye göç eden ve her şeyini geride bırakan müminlerdir."
+    },
+    {
+      "concept": "Tevazu",
+      "definition": "Kibirden uzak durarak insanlarla sıcak, samimi ve alçakgönüllü ilişkiler kurma erdemidir."
+    },
+    {
+      "concept": "Kibir",
+      "definition": "İnsanın kendini beğenmesi ve başkalarını küçük görerek yanına kimseyi yaklaştırmaması durumudur."
+    },
+    {
+      "concept": "Takva",
+      "definition": "Allah'a karşı gelmekten sakınma, O'nun emirlerine uyup yasaklarından kaçınma duyarlılığıdır."
+    },
+    {
+      "concept": "İyilik",
+      "definition": "İnsanın hayatının merkezine aldığı, her şartta karşılıksız olarak güzellik üretme çabasıdır."
+    },
+    {
+      "concept": "Zulüm",
+      "definition": "Haksızlık yapmak, başkalarının haklarına zarar vermek ve kötülük üzere yardımlaşmaktır."
+    },
+    {
+      "concept": "Mazlum",
+      "definition": "Haksızlığa uğramış, zulüm görmüş ve yardıma ihtiyaç duyan masum insan demektir."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] DOSTLUK VE SOSYAL HAYAT",
+    "1. İnsan yaratılışı gereği sosyal bir varlıktır ve dostluk bağlarına ihtiyaç duyar.",
+    "2. Müminlerin gerçek dostu Allah, Hz. Peygamber ve diğer müminlerdir.",
+    "3. Müslümanlar birbirlerini sadece Allah rızası için severler.",
+    "[BAŞLIK] KARDEŞLİK VE FEDAKÂRLIK",
+    "4. Müminler ancak kardeştir ve aralarındaki bağ kan bağı kadar güçlü olmalıdır.",
+    "5. Ensar ve muhacir kardeşliği İslam tarihinin en büyük fedakârlık örneğidir.",
+    "6. Yermük Savaşı'ndaki sahabeler son nefeslerinde bile kardeşlerini kendilerine tercih etmişlerdir.",
+    "[BAŞLIK] DOST SEÇİMİ VE İYİLİK",
+    "7. Kişi dostunun dini üzeredir ve arkadaş seçimi insan ahlakını doğrudan etkiler.",
+    "8. Müslüman günah ve düşmanlıkta değil iyilik ve takva üzere yardımlaşır.",
+    "9. Kötülüğe iyiliğin en güzeliyle karşılık vermek düşmanlığı dostluğa dönüştürür."
+  ],
+  "activitySentences": [
+    "İnsan sosyal bir varlıktır.",
+    "Dostluk sevgi ve güven üzerine kurulur.",
+    "Müminler birbirlerinin kardeşidir.",
+    "Ensar ve muhacir kardeşliği fedakârlık örneğidir.",
+    "Tevazu, alçakgönüllü olmak demektir.",
+    "Kibir, kendini beğenmek ve başkalarını küçümsemektir.",
+    "Arkadaş seçimi insanın ahlakını etkiler.",
+    "Müslüman iyilik ve takva üzere yardımlaşır.",
+    "Kötülüğe iyilikle karşılık vermek güzel ahlaktır."
+  ],
+  "updatedAt": "2026-12-27T20:31:29.064Z"
+}
