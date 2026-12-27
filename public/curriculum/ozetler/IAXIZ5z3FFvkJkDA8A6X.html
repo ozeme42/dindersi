@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4.ÜNİTE – İlim Hayatında Peygamberimiz — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Peygamberimizin Hayatı</div>
+      <div class="title-area">
+        <div class="title-banner">4.ÜNİTE – İlim Hayatında Peygamberimiz</div>
+        <div class="subtitle-banner">✨ Peygamberimizin ilme verdiği önem, eğitim ilkeleri ve öne çıkan sahabiler.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Hadis-i Şerif:</strong> “İlim öğrenmek her Müslüman&#39;a farzdır.” <em>(İbn Mâce, Mukaddime, 17)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">12 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">İlim</span>
+                <div>Sözlükte bilmek ve bir şeyi gerçek yönüyle kavramak anlamına gelen ilim, genel olarak <mark>doğru bilgi</mark> demektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Muallim</span>
+                <div>Öğretmen ve eğitici anlamlarına gelen muallim kelimesi, Hz. Peygamber&#39;in <mark>eğitimci yönünü</mark> ifade eder.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Suffe</span>
+                <div>Mescid-i Nebevi&#39;nin bitişiğinde yoksul sahabilerin barındığı ve eğitim gördüğü <mark>yatılı eğitim kurumudur</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Darülerkâm</span>
+                <div>İslamiyet&#39;in ilk yıllarında Hz. Muhammed&#39;in Mekke&#39;de insanlara gizlice dini öğrettiği <mark>ilk eğitim merkezidir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Mushaf</span>
+                <div>Kur&#39;an-ı Kerim ayetlerinin iki kapak arasında toplanarak <mark>kitap haline getirilmiş</mark> nüshasıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Tebliğ</span>
+                <div>Allah&#39;ın buyruklarını insanlara eksiksiz ve anlaşılır bir şekilde <mark>iletme ve anlatma</mark> metodudur.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Temsil</span>
+                <div>Soyut konuları günlük hayattan <mark>somut örnekler vererek</mark> ve yaşantılarla açıklama yöntemidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Fiili Sünnet</span>
+                <div>Hz. Peygamber&#39;in bir davranışı veya ibadeti bizzat yaparak sahabilere <mark>uygulamalı olarak göstermesidir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Tebşir</span>
+                <div>Güzel davranışların faydalarını vurgulayarak <mark>insanları iyiliğe yönlendirme</mark> ve müjdeleme metodudur.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">İnzar</span>
+                <div>İnsanların yanlış davranışlardan uzak durması için yapılan <mark>uyarıcılık ve sakındırma</mark> metodudur.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Vahiy Katibi</span>
+                <div>Hz. Muhammed&#39;e gelen <mark>ilahi ayetleri yazmakla</mark> görevlendirilen seçkin sahabilerdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Hafız</span>
+                <div>Kur&#39;an-ı Kerim&#39;in tamamını <mark>ezbere bilen</mark> ve hafızasında muhafaza eden kimselerdir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Peygamberimizin İlme Verdiği Önem</div>
+        <p class="sec-sub">İslam dininin bilgiye verdiği değer ve Hz. Muhammed&#39;in eğitim anlayışı.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Kur&#39;an ve Bilgi:</strong> Kur&#39;an-ı Kerim&#39;in <mark>ilk emrinin oku</mark> olması İslamiyet&#39;in bilgiye verdiği yüce değeri açıkça göstermektedir. Ayrıca <mark>bilenlerle bilmeyenlerin</mark> bir olmayacağını belirten ayetler ilmin üstünlüğünü vurgular.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Öğrenmenin Önemi:</strong> Sevgili Peygamberimiz ilim öğrenmenin <mark>her Müslüman&#39;a farz</mark> olduğunu belirterek ilim yolculuğunu desteklemiştir. Elde edilen bilginin <mark>hayata tatbik edilmesiyle</mark> asıl değerine kavuşacağını ifade etmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Muallim Kimliği:</strong> İnsan yaratılışı gereği <mark>öğrenmeye ve eğitime</mark> ihtiyaç duyan bir varlık olarak yaratılmıştır. Hz. Muhammed ben ancak <mark>bir muallim</mark> olarak gönderildim diyerek eğitime verdiği önemi belirtmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Amel Vurgusu:</strong> Peygamber Efendimiz öğrenilen ilimle <mark>amel edilmesi</mark> gerektiğini vurgulayarak bilginin <mark>tek başına yeterli</mark> olmadığını belirtmiştir. Bilgi ancak yaşantıya aktarıldığında insan için gerçek bir değer kazanır.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Hz. Peygamber&#39;in Eğitim İlkeleri</div>
+        <p class="sec-sub">Eğitim ve öğretim faaliyetlerinde takip edilen temel ilkeler.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Eşitlik İlkesi:</strong> Hz. Peygamber eğitim faaliyetlerinde zengin fakir veya kadın erkek ayrımı yapmadan <mark>herkese eşit</mark> davranmıştır. Toplumun her kesiminin dini öğrenmesi için <mark>özel vakitler ayırmıştır</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Bireysel Farklılıklar:</strong> Eğitim sürecinde bireylerin yeteneklerini ve durumlarını dikkate alarak farklı cevaplar vermiştir. İnsanların <mark>seviyelerine uygun</mark> bir şekilde bilgi paylaşımında bulunarak kalıcı öğrenme sağlamıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Hoşgörülü Yaklaşım:</strong> Hatalı davranışları cezalandırmak yerine <mark>hoşgörüyle karşılayarak</mark> eğitsel bir fırsata dönüştürmüştür. Kaba ve katı kalpli olmamak suretiyle insan kazanmayı ve <mark>örnek almayı</mark> kolaylaştırmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>İyiliği Emir ve Yasak:</strong> Eğitim ilkelerinin temelinde <mark>iyiliği emretmek</mark> ve kötülükten sakındırmak yer almaktadır. Yanlış yapan kişileri incitmeden uyarmış ve <mark>doğru olan davranışları</mark> sabırla öğretmiştir.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Peygamberimizin Kullandığı Öğretim Metotları</div>
+        <p class="sec-sub">Tebliğ, soru-cevap, temsil, fiili sünnet, tebşir ve inzar yöntemleri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Tebliğ Metodu:</strong> Peygamber Efendimiz eğitimde en çok tebliğ yani <mark>anlatım metodundan</mark> yararlanmıştır. Konuyu açıklarken ses tonunu ve <mark>vurguları çok iyi</mark> ayarlayarak dinleyicilerin anlamasını kolaylaştırmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Soru-Cevap Metodu:</strong> Dinleyicilerin dikkatini canlı tutmak ve konuları pekiştirmek için <mark>soru-cevap yöntemini</mark> kullanmıştır. Bazen kendisi sorular sormuş bazen de sahabilerden gelen sorulara <mark>hikmetli yanıtlar</mark> vermiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Temsil Metodu:</strong> Soyut gerçekleri insanların günlük hayatta bildikleri ve tattıkları <mark>örneklerle somutlaştırmıştır</mark>. <mark>Benzetmeler yaparak</mark> yakın çevreleri ile bağ kurmalarını ve konuları kavramalarını sağlamıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Fiili Sünnet Metodu:</strong> Yapılacak ibadetleri veya güzel davranışları önce <mark>bizzat kendisi yaparak</mark> uygulamıştır. Sahabiler bu sayede dini bilgileri sadece işitmekle kalmamış, <mark>görerek öğrenme</mark> imkanı bulmuşlardır.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. İlim Öğrenilen Merkezler: Darülerkâm ve Suffe</div>
+        <p class="sec-sub">İslamiyet&#39;in ilk dönemlerinde eğitim ve öğretimin gerçekleştirildiği mekanlar.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Darülerkâm&#39;ın Önemi:</strong> <mark>Darülerkâm</mark>, Mekke döneminde İslam&#39;ın gizlice tebliğ edildiği ve eğitim görülen <mark>ilk evdir</mark>. Hz. Muhammed burada Müslümanlara dini öğretmiş ve insanları İslam&#39;a davet etmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Suffe&#39;nin Kurum Niteliği:</strong> <mark>Suffe</mark>, Medine döneminde Mescid-i Nebevi&#39;nin bitişiğinde yer alan <mark>yatılı bir eğitim</mark> kurumudur. Kimsesiz sahabilerin barındığı bu merkez ilim öğrenmek isteyenlerin buluşma noktası olmuştur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Eğitim Faaliyetleri:</strong> Suffe&#39;de kalan sahabilerin eğitimiyle Hz. Peygamber <mark>bizzat yakından</mark> ilgilenmiştir. <mark>Okuma yazma öğretilmesi</mark> için özel görevliler tayin edilmiş ve ilmi çalışmalar sürekli kılınmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Eğitim Yuvaları:</strong> Bu merkezler İslam toplumunun <mark>ilim ve irfan</mark> yuvaları olarak görev yapmıştır. Sahabiler buralarda vahyi <mark>en doğru şekilde</mark> öğrenip yaşantılarına aktararak sonraki nesillere aktarmışlardır.</div>
+              </div>
+        </div>
+      </section><section class="box box-green">
+        <div class="box-title">📌 5. İlmiyle Öne Çıkan Sahabiler</div>
+        <p class="sec-sub">Hz. Aişe, Abdullah bin Mesud ve Zeyd bin Sabit&#39;in ilmi hayatı.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>Hz. Aişe&#39;nin İlmi Yönü:</strong> Zekası ve güçlü hafızası sayesinde dini konularda derinleşen <mark>Hz. Aişe</mark> <mark>birçok öğrenci yetiştirmiştir</mark>. Özellikle kadın sahabilerin eğitimiyle ilgilenmiş ve peygamberimizin vefatından sonra ilim merkezi olmuştur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>Abdullah bin Mesud:</strong> Kur&#39;an-ı Kerim&#39;i en iyi anlayan öncü hafız sahabilerden biri olan <mark>Abdullah bin Mesud</mark>&#39;dur. <mark>Kufe şehrinde</mark> uzun yıllar ilmî faaliyetlerde bulunarak bölgenin ilim hayatına büyük katkı sağlamıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>Zeyd bin Sabit:</strong> Vahiy katipliği yapan <mark>Zeyd bin Sabit</mark> miras hukuku alanında ümmetin en bilgili kişisidir. Hz. Ebubekir ve Hz. Osman dönemlerinde Kur&#39;an-ı Kerim&#39;in <mark>Mushaf haline getirilmesi</mark> komisyonuna başkanlık etmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>Öncü Şahsiyetler:</strong> Bu seçkin sahabiler ilim alanında ümmete <mark>rehberlik ederek</mark> İslam kültürünün kökleşmesini sağlamışlardır. Onların gayretleri sayesinde Hz. Muhammed&#39;in <mark>ilim mirası</mark> günümüze kadar kesintisiz ulaşmıştır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 İlmiyle Öne Çıkan Sahabilerin Karşılaştırması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Öncü Sahabi</th><th>Temel Uzmanlık Alanı</th><th>Eğitim ve Katkı Faaliyetleri</th></tr></thead>
+              <tbody><tr><td>Hz. Aişe</td><td>Hadis rivayeti ve fıkhi konular</td><td>Kadınların eğitimi ile ilgilenmiş ve evini bir ilim meclisi haline getirmiştir.</td></tr><tr><td>Abdullah bin Mesud</td><td>Kur&#39;an tefsiri ve kıraat ilmi</td><td>Kufe&#39;de ders halkaları kurup çok sayıda öğrenci yetiştirmiştir.</td></tr><tr><td>Zeyd bin Sabit</td><td>Vahiy katipliği ve miras hukuku</td><td>Mushaf&#39;ın derlenmesi ve çoğaltılması komisyonunda başkanlık yapmıştır.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Tebliğ ve Temsil Farkı:</strong> Tebliğ metodunda bilgiler sözlü olarak anlatılırken, temsil metodunda somut örnekler ve benzetmeler kullanılır.</div><div class="trap-card"><strong>Tebşir ve İnzar Ayrımı:</strong> Tebşir metodu güzel davranışları müjdeleyerek teşvik ederken, inzar metodu yanlışlardan sakındırmak için uyarır.</div><div class="trap-card"><strong>Darülerkâm ve Suffe:</strong> Darülerkâm Mekke dönemindeki gizli eğitim merkezi iken, Suffe Medine dönemindeki yatılı ilim kurumudur.</div><div class="trap-card"><strong>İlim ve Amel İlişkisi:</strong> Bilgi tek başına yeterli olmayıp, öğrenilen ilmin mutlaka hayata tatbik edilmesi ve yaşanması gerekir.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“İlim öğrenmek aydınlığa açılan en güvenli kapıdır; bu yolda yürüyenler hem dünyalarını hem ahiretlerini mamur ederler.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"unit","header":{"grade":"7. Sınıf","courseTitle":"Peygamberimizin Hayatı","unitTitle":"4.ÜNİTE – İlim Hayatında Peygamberimiz","title":"4.ÜNİTE – İlim Hayatında Peygamberimiz","subtitle":"Peygamberimizin ilme verdiği önem, eğitim ilkeleri ve öne çıkan sahabiler.","mottoOrQuote":{"label":"Hadis-i Şerif","text":"İlim öğrenmek her Müslüman'a farzdır.","source":"İbn Mâce, Mukaddime, 17"}},"concepts":[{"term":"İlim","definition":"Sözlükte bilmek ve bir şeyi gerçek yönüyle kavramak anlamına gelen ilim, genel olarak doğru bilgi demektir.","highlightKeyword":"doğru bilgi","color":"amber"},{"term":"Muallim","definition":"Öğretmen ve eğitici anlamlarına gelen muallim kelimesi, Hz. Peygamber'in eğitimci yönünü ifade eder.","highlightKeyword":"eğitimci yönünü","color":"emerald"},{"term":"Suffe","definition":"Mescid-i Nebevi'nin bitişiğinde yoksul sahabilerin barındığı ve eğitim gördüğü yatılı eğitim kurumudur.","highlightKeyword":"yatılı eğitim kurumudur","color":"sky"},{"term":"Darülerkâm","definition":"İslamiyet'in ilk yıllarında Hz. Muhammed'in Mekke'de insanlara gizlice dini öğrettiği ilk eğitim merkezidir.","highlightKeyword":"ilk eğitim merkezidir","color":"rose"},{"term":"Mushaf","definition":"Kur'an-ı Kerim ayetlerinin iki kapak arasında toplanarak kitap haline getirilmiş nüshasıdır.","highlightKeyword":"kitap haline getirilmiş","color":"violet"},{"term":"Tebliğ","definition":"Allah'ın buyruklarını insanlara eksiksiz ve anlaşılır bir şekilde iletme ve anlatma metodudur.","highlightKeyword":"iletme ve anlatma","color":"orange"},{"term":"Temsil","definition":"Soyut konuları günlük hayattan somut örnekler vererek ve yaşantılarla açıklama yöntemidir.","highlightKeyword":"somut örnekler vererek","color":"amber"},{"term":"Fiili Sünnet","definition":"Hz. Peygamber'in bir davranışı veya ibadeti bizzat yaparak sahabilere uygulamalı olarak göstermesidir.","highlightKeyword":"uygulamalı olarak göstermesidir","color":"emerald"},{"term":"Tebşir","definition":"Güzel davranışların faydalarını vurgulayarak insanları iyiliğe yönlendirme ve müjdeleme metodudur.","highlightKeyword":"insanları iyiliğe yönlendirme","color":"sky"},{"term":"İnzar","definition":"İnsanların yanlış davranışlardan uzak durması için yapılan uyarıcılık ve sakındırma metodudur.","highlightKeyword":"uyarıcılık ve sakındırma","color":"rose"},{"term":"Vahiy Katibi","definition":"Hz. Muhammed'e gelen ilahi ayetleri yazmakla görevlendirilen seçkin sahabilerdir.","highlightKeyword":"ilahi ayetleri yazmakla","color":"violet"},{"term":"Hafız","definition":"Kur'an-ı Kerim'in tamamını ezbere bilen ve hafızasında muhafaza eden kimselerdir.","highlightKeyword":"ezbere bilen","color":"orange"}],"sections":[{"title":"1. Peygamberimizin İlme Verdiği Önem","subtitle":"İslam dininin bilgiye verdiği değer ve Hz. Muhammed'in eğitim anlayışı.","themeColor":"sky","items":[{"label":"Kur'an ve Bilgi","text":"Kur'an-ı Kerim'in ilk emrinin oku olması İslamiyet'in bilgiye verdiği yüce değeri açıkça göstermektedir. Ayrıca bilenlerle bilmeyenlerin bir olmayacağını belirten ayetler ilmin üstünlüğünü vurgular.","highlightWords":["ilk emrinin oku","bilenlerle bilmeyenlerin"]},{"label":"Öğrenmenin Önemi","text":"Sevgili Peygamberimiz ilim öğrenmenin her Müslüman'a farz olduğunu belirterek ilim yolculuğunu desteklemiştir. Elde edilen bilginin hayata tatbik edilmesiyle asıl değerine kavuşacağını ifade etmiştir.","highlightWords":["her Müslüman'a farz","hayata tatbik edilmesiyle"]},{"label":"Muallim Kimliği","text":"İnsan yaratılışı gereği öğrenmeye ve eğitime ihtiyaç duyan bir varlık olarak yaratılmıştır. Hz. Muhammed ben ancak bir muallim olarak gönderildim diyerek eğitime verdiği önemi belirtmiştir.","highlightWords":["öğrenmeye ve eğitime","bir muallim"]},{"label":"Amel Vurgusu","text":"Peygamber Efendimiz öğrenilen ilimle amel edilmesi gerektiğini vurgulayarak bilginin tek başına yeterli olmadığını belirtmiştir. Bilgi ancak yaşantıya aktarıldığında insan için gerçek bir değer kazanır.","highlightWords":["amel edilmesi","tek başına yeterli"]}]},{"title":"2. Hz. Peygamber'in Eğitim İlkeleri","subtitle":"Eğitim ve öğretim faaliyetlerinde takip edilen temel ilkeler.","themeColor":"rose","items":[{"label":"Eşitlik İlkesi","text":"Hz. Peygamber eğitim faaliyetlerinde zengin fakir veya kadın erkek ayrımı yapmadan herkese eşit davranmıştır. Toplumun her kesiminin dini öğrenmesi için özel vakitler ayırmıştır.","highlightWords":["herkese eşit","özel vakitler ayırmıştır"]},{"label":"Bireysel Farklılıklar","text":"Eğitim sürecinde bireylerin yeteneklerini ve durumlarını dikkate alarak farklı cevaplar vermiştir. İnsanların seviyelerine uygun bir şekilde bilgi paylaşımında bulunarak kalıcı öğrenme sağlamıştır.","highlightWords":["seviyelerine uygun"]},{"label":"Hoşgörülü Yaklaşım","text":"Hatalı davranışları cezalandırmak yerine hoşgörüyle karşılayarak eğitsel bir fırsata dönüştürmüştür. Kaba ve katı kalpli olmamak suretiyle insan kazanmayı ve örnek almayı kolaylaştırmıştır.","highlightWords":["hoşgörüyle karşılayarak","örnek almayı"]},{"label":"İyiliği Emir ve Yasak","text":"Eğitim ilkelerinin temelinde iyiliği emretmek ve kötülükten sakındırmak yer almaktadır. Yanlış yapan kişileri incitmeden uyarmış ve doğru olan davranışları sabırla öğretmiştir.","highlightWords":["iyiliği emretmek","doğru olan davranışları"]}]},{"title":"3. Peygamberimizin Kullandığı Öğretim Metotları","subtitle":"Tebliğ, soru-cevap, temsil, fiili sünnet, tebşir ve inzar yöntemleri.","themeColor":"violet","items":[{"label":"Tebliğ Metodu","text":"Peygamber Efendimiz eğitimde en çok tebliğ yani anlatım metodundan yararlanmıştır. Konuyu açıklarken ses tonunu ve vurguları çok iyi ayarlayarak dinleyicilerin anlamasını kolaylaştırmıştır.","highlightWords":["anlatım metodundan","vurguları çok iyi"]},{"label":"Soru-Cevap Metodu","text":"Dinleyicilerin dikkatini canlı tutmak ve konuları pekiştirmek için soru-cevap yöntemini kullanmıştır. Bazen kendisi sorular sormuş bazen de sahabilerden gelen sorulara hikmetli yanıtlar vermiştir.","highlightWords":["soru-cevap yöntemini","hikmetli yanıtlar"]},{"label":"Temsil Metodu","text":"Soyut gerçekleri insanların günlük hayatta bildikleri ve tattıkları örneklerle somutlaştırmıştır. Benzetmeler yaparak yakın çevreleri ile bağ kurmalarını ve konuları kavramalarını sağlamıştır.","highlightWords":["örneklerle somutlaştırmıştır","benzetmeler yaparak"]},{"label":"Fiili Sünnet Metodu","text":"Yapılacak ibadetleri veya güzel davranışları önce bizzat kendisi yaparak uygulamıştır. Sahabiler bu sayede dini bilgileri sadece işitmekle kalmamış, görerek öğrenme imkanı bulmuşlardır.","highlightWords":["bizzat kendisi yaparak","görerek öğrenme"]}]},{"title":"4. İlim Öğrenilen Merkezler: Darülerkâm ve Suffe","subtitle":"İslamiyet'in ilk dönemlerinde eğitim ve öğretimin gerçekleştirildiği mekanlar.","themeColor":"amber","items":[{"label":"Darülerkâm'ın Önemi","text":"Darülerkâm, Mekke döneminde İslam'ın gizlice tebliğ edildiği ve eğitim görülen ilk evdir. Hz. Muhammed burada Müslümanlara dini öğretmiş ve insanları İslam'a davet etmiştir.","highlightWords":["Darülerkâm","ilk evdir"]},{"label":"Suffe'nin Kurum Niteliği","text":"Suffe, Medine döneminde Mescid-i Nebevi'nin bitişiğinde yer alan yatılı bir eğitim kurumudur. Kimsesiz sahabilerin barındığı bu merkez ilim öğrenmek isteyenlerin buluşma noktası olmuştur.","highlightWords":["Suffe","yatılı bir eğitim"]},{"label":"Eğitim Faaliyetleri","text":"Suffe'de kalan sahabilerin eğitimiyle Hz. Peygamber bizzat yakından ilgilenmiştir. Okuma yazma öğretilmesi için özel görevliler tayin edilmiş ve ilmi çalışmalar sürekli kılınmıştır.","highlightWords":["bizzat yakından","Okuma yazma öğretilmesi"]},{"label":"Eğitim Yuvaları","text":"Bu merkezler İslam toplumunun ilim ve irfan yuvaları olarak görev yapmıştır. Sahabiler buralarda vahyi en doğru şekilde öğrenip yaşantılarına aktararak sonraki nesillere aktarmışlardır.","highlightWords":["ilim ve irfan","en doğru şekilde"]}]},{"title":"5. İlmiyle Öne Çıkan Sahabiler","subtitle":"Hz. Aişe, Abdullah bin Mesud ve Zeyd bin Sabit'in ilmi hayatı.","themeColor":"emerald","items":[{"label":"Hz. Aişe'nin İlmi Yönü","text":"Zekası ve güçlü hafızası sayesinde dini konularda derinleşen Hz. Aişe birçok öğrenci yetiştirmiştir. Özellikle kadın sahabilerin eğitimiyle ilgilenmiş ve peygamberimizin vefatından sonra ilim merkezi olmuştur.","highlightWords":["Hz. Aişe","birçok öğrenci yetiştirmiştir"]},{"label":"Abdullah bin Mesud","text":"Kur'an-ı Kerim'i en iyi anlayan öncü hafız sahabilerden biri olan Abdullah bin Mesud'dur. Kufe şehrinde uzun yıllar ilmî faaliyetlerde bulunarak bölgenin ilim hayatına büyük katkı sağlamıştır.","highlightWords":["Abdullah bin Mesud","Kufe şehrinde"]},{"label":"Zeyd bin Sabit","text":"Vahiy katipliği yapan Zeyd bin Sabit miras hukuku alanında ümmetin en bilgili kişisidir. Hz. Ebubekir ve Hz. Osman dönemlerinde Kur'an-ı Kerim'in Mushaf haline getirilmesi komisyonuna başkanlık etmiştir.","highlightWords":["Zeyd bin Sabit","Mushaf haline getirilmesi"]},{"label":"Öncü Şahsiyetler","text":"Bu seçkin sahabiler ilim alanında ümmete rehberlik ederek İslam kültürünün kökleşmesini sağlamışlardır. Onların gayretleri sayesinde Hz. Muhammed'in ilim mirası günümüze kadar kesintisiz ulaşmıştır.","highlightWords":["rehberlik ederek","ilim mirası"]}]}],"comparisonTable":{"title":"İlmiyle Öne Çıkan Sahabilerin Karşılaştırması","headers":["Öncü Sahabi","Temel Uzmanlık Alanı","Eğitim ve Katkı Faaliyetleri"],"rows":[["Hz. Aişe","Hadis rivayeti ve fıkhi konular","Kadınların eğitimi ile ilgilenmiş ve evini bir ilim meclisi haline getirmiştir."],["Abdullah bin Mesud","Kur'an tefsiri ve kıraat ilmi","Kufe'de ders halkaları kurup çok sayıda öğrenci yetiştirmiştir."],["Zeyd bin Sabit","Vahiy katipliği ve miras hukuku","Mushaf'ın derlenmesi ve çoğaltılması komisyonunda başkanlık yapmıştır."]]},"criticalPoints":[{"title":"Tebliğ ve Temsil Farkı","description":"Tebliğ metodunda bilgiler sözlü olarak anlatılırken, temsil metodunda somut örnekler ve benzetmeler kullanılır."},{"title":"Tebşir ve İnzar Ayrımı","description":"Tebşir metodu güzel davranışları müjdeleyerek teşvik ederken, inzar metodu yanlışlardan sakındırmak için uyarır."},{"title":"Darülerkâm ve Suffe","description":"Darülerkâm Mekke dönemindeki gizli eğitim merkezi iken, Suffe Medine dönemindeki yatılı ilim kurumudur."},{"title":"İlim ve Amel İlişkisi","description":"Bilgi tek başına yeterli olmayıp, öğrenilen ilmin mutlaka hayata tatbik edilmesi ve yaşanması gerekir."}],"notebookNotes":[{"groupTitle":"Peygamberimizin İlme Verdiği Değer","points":["Kur'an-ı Kerim'in ilk emrinin oku olması ilme verilen önemi gösterir.","Hz. Muhammed kendisini ilim öğretmek üzere bir muallim olarak göndermiştir.","İlim öğrenmek her Müslüman kadın ve erkek üzerine farz kılınmıştır."]},{"groupTitle":"Eğitim İlke ve Metotları","points":["Eğitim ve öğretimde eşitlik ile bireysel farklılıklar temel ilkelerdir.","Hoşgörü ve anlayışlı yaklaşım öğrenme ortamındaki iletişimi güçlendirir.","Tebliğ, soru-cevap, temsil ve fiili sünnet kullanılan başlıca metotlardır."]},{"groupTitle":"Önemli İlim Merkezleri ve Sahabiler","points":["Mekke'de Darülerkâm, Medine'de ise Suffe önemli birer eğitim kurumudur.","Hz. Aişe, Abdullah bin Mesud ve Zeyd bin Sabit ilimle öne çıkan sahabilerdir.","Zeyd bin Sabit Kur'an'ın Mushaflaşması komisyonuna başkanlık etmiştir."]}],"footerQuote":"İlim öğrenmek aydınlığa açılan en güvenli kapıdır; bu yolda yürüyenler hem dünyalarını hem ahiretlerini mamur ederler."}</script>
+</body>
+</html>

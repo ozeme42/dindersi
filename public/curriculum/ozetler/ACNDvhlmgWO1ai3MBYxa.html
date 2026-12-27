@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4. KUR&#39;AN-I KERİM&#39;İ OKUYORUM — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 6. Sınıf<br/>Kur&#39;an-ı Kerim</div>
+      <div class="title-area">
+        <div class="title-banner">4. KUR&#39;AN-I KERİM&#39;İ OKUYORUM</div>
+        <div class="subtitle-banner">✨ Tecvit Kuralları, Yasin Suresi, Peygamber Duaları ve Nâs Suresi İncelemesi</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Yasin Suresi:</strong> “Her şeyin bir kalbi vardır, Kur&#39;an&#39;ın kalbi de Yasin&#39;dir.” <em>(Hadis-i Şerif)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">12 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Tecvit</span>
+                <div>Kur&#39;an-ı Kerim&#39;i harflerin çıkış yerlerine ve kurallarına uyarak <mark>güzel bir şekilde okuma</mark> ilmidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Tenvin</span>
+                <div>Arapça kelimelerin sonundaki üstün, esre ve ötre tenvinleri olarak bilinen <mark>çift harekelerdir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Sakin Nun</span>
+                <div>Üzerinde hareketi olmayan, <mark>cezimli bulunan nun</mark> harfine verilen teknik addır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">İzhar</span>
+                <div>Sakin nun veya tenvinden sonra izhar harflerinden biri geldiğinde harfi <mark>açıkça okuma kuralıdır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">İhfa</span>
+                <div>Sakin nun veya tenvinden sonra ihfa harfleri geldiğinde sesi genizden <mark>gizleyerek okuma kuralıdır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">İklap</span>
+                <div>Sakin nun veya tenvinden sonra ba harfi geldiğinde nun sesini <mark>mim sesine çevirerek</mark> okumaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Gunne</span>
+                <div>İhfa ve iklap kurallarında <mark>genizden ve burundan</mark> gelen ses ile bir buçuk elif tutarak okumaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Dua</span>
+                <div>İnsanın tüm benliğiyle Yüce Allah&#39;a yönelerek O&#39;ndan <mark>yardım ve istekte</mark> bulunmasıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Muavvizeteyn</span>
+                <div>Felak ve Nâs surelerine verilen, <mark>Allah&#39;a sığınma</mark> amacı taşıyan ortak isimdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Vesvese</span>
+                <div>Şeytanın aldatması ve kötü etkilerle insanın kalbine gelen <mark>olumsuz düşüncelerdir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Rab</span>
+                <div><mark>Yaratan, besleyip büyüten</mark>, evreni gözeten ve rızık veren Yüce Allah&#39;ın sıfatıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Melik</span>
+                <div>Evrendeki <mark>her şeyin sahibi</mark> olan ve varlıklar üzerinde mutlak hakka sahip olandır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Tenvin ve Sakin Nunun Hâlleri: İzhar, İhfa ve İklap</div>
+        <p class="sec-sub">Kur&#39;an tilavetinde uygulanan temel tecvit kurallarının incelenmesi.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Tecvit Kurallarının Yeri:</strong> Kur&#39;an-ı Kerim&#39;i hatasız ve usulüne uygun okumak için <mark>tecvit kurallarını öğrenmek</mark> büyük önem taşır. Tenvin veya sakin nundan sonra gelen harflere göre <mark>farklı tecvit kuralları</mark> uygulanır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>İzhar Kuralının Özellikleri:</strong> İzhar kelime anlamı olarak bir şeyi açıklamak ve <mark>açıkça okumak demektir</mark>. Sakin nun veya tenvinden sonra boğaz harflerinden biri geldiğinde izhar kuralı uygulanır ve nun sesi <mark>açıkça seslendirilir</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>İhfa Kuralının Uygulanışı:</strong> İhfa sözlükte örtmek ve gizlemek anlamına gelir ve bu kuralda sakin nun sesi <mark>genizden gizlenerek okunur</mark>. Gunneli okuyuş sırasında ses <mark>bir buçuk elif miktarı</mark> tutularak telaffuz edilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>İklap Kuralının Yapısı:</strong> İklap, sakin nun veya tenvinden sonra <mark>ba harfi geldiğinde</mark> ortaya çıkan bir tecvit kuralıdır. Bu kuralda nun harfi <mark>mim sesine dönüştürülerek</mark> gunneli bir şekilde okunur ve uygulanması vaciptir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">5</div>
+                <div class="list-content"><strong>Uygulama Çalışmaları:</strong> Öğrenciler <mark>çeşitli etkinlikler</mark> ve çalışma yaprakları vasıtasıyla tecvit kurallarını pekiştirirler. Ayetler içerisindeki izhar, ihfa ve iklap örneklerini bularak <mark>doğru seslendirme becerisi</mark> kazanırlar.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Yasin Suresi</div>
+        <p class="sec-sub">Kur&#39;an&#39;ın kalbi olarak nitelendirilen mübarek Yasin suresinin özellikleri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Surenin Genel Tanıtımı:</strong> Yasin suresi Kur&#39;an-ı Kerim&#39;in <mark>otuz altıncı suresi</mark> olup Mekke döneminde indirilmiştir. <mark>Seksen üç ayetten</mark> oluşan bu sure adını ilk ayetinde yer alan kesik harflerden alır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Kur&#39;an&#39;ın Kalbi:</strong> Sevgili Peygamberimiz her şeyin bir <mark>kalbi olduğunu</mark> ve Kur&#39;an&#39;ın kalbinin de Yasin suresi olduğunu belirtmiştir. Bu niteleme surenin İslam kültüründeki ve iman esaslarındaki <mark>değerini gösterir</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Surede İşlenen Konular:</strong> Yasin suresinde <mark>tevhit inancı</mark>, ahiret hayatı, diriliş ve peygamberlerin mücadeleleri anlatılır. İnsanların evrendeki <mark>ilahi delilleri düşünmesi</mark> ve ibret alması öğütlenir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Yüzünden Okuma Pratikleri:</strong> Öğrenciler öğretmen rehberliğinde Yasin suresini <mark>abdestli bir şekilde</mark> ve kuralına uygun okurlar. Ayetleri <mark>mahreçlerine dikkat ederek</mark> seslendirir ve öğrendikleri tecvit kurallarını uygularlar.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Peygamber Duaları: Hz. Yunus&#39;un Duası</div>
+        <p class="sec-sub">Zorluklar karşısında peygamberlerin sığınma ve af dileme duaları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Peygamberlerin Duaları:</strong> Peygamberler de insan olmaları sebebiyle bazen <mark>zorluklar yaşamış</mark> ve hatalardan arınmak için dua etmişlerdir. Kur&#39;an-ı Kerim&#39;de onların <mark>samimi yakarışları</mark> insanlara örnek olarak aktarılır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Hz. Yunus&#39;un Kıssası:</strong> Hz. Yunus kavminden öfkeyle ayrıldıktan sonra <mark>balığın karnında</mark> karanlıklar içinde kalmıştır. Yaşadığı pişmanlık sonucunda Yüce Allah&#39;a yönelerek <mark>samimi bir şekilde</mark> af dilemiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Mübarek Dua Cümlesi:</strong> Hz. Yunus karanlıklar içinde <mark>Senden başka hiçbir ilah yoktur</mark>, seni eksikliklerden uzak tutarım demiştir. Kendisinin zulmedenlerden olduğunu itiraf ederek Allah&#39;ın <mark>rahmetine sığınmıştır</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Diğer Peygamber Duaları:</strong> Kur&#39;an&#39;da <mark>Hz. Âdem</mark>, Hz. Eyyüp ve Hz. Muhammed gibi peygamberlerin de dualarına yer verilir. Bu dualar müminlerin her durumda <mark>yalnız Allah&#39;a güvenmesi</mark> gerektiğini bizlere öğretir.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Nâs Suresi ve Anlamı</div>
+        <p class="sec-sub">İnsanları her türlü kötülükten koruyan Muavvizeteyn surelerinden Nâs suresi.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Nâs Suresinin Kimliği:</strong> Nâs suresi Kur&#39;an-ı Kerim&#39;in yüz on dördüncü ve <mark>son suresi olma</mark> özelliğini taşır. Medine döneminde inen bu sure <mark>altı ayetten</mark> oluşur ve adını insanlar anlamına gelen kelimeden alır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Allah&#39;ın Sıfatları:</strong> Surenin ilk ayetlerinde Yüce Allah&#39;ın insanların <mark>Rabbi, Meliki ve İlahı</mark> olduğu vurgulanır. Bu sıfatlar Allah&#39;ın <mark>her şeyin sahibi</mark> ve yaratıcısı olduğunu zihinlere yerleştirir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Vesveseden Korunma:</strong> Nâs suresinde insanları kötülüğe sevk eden cin ve insan <mark>vesvesecilerinin şerrinden</mark> <mark>Allah&#39;a sığılır</mark>. Müslümanlar bu sureyi okuyarak her türlü iç ve dış tehlikeden korunmayı dilerler.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Muavvizeteyn Bilinci:</strong> Felak ve Nâs sureleri birlikte <mark>Muavvizeteyn olarak adlandırılır</mark> ve sığınma dualarının <mark>en faziletlisidir</mark>. Peygamberimiz her gece yatmadan önce bu iki sureyi okuyarak Allah&#39;a sığınmıştır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Tecvit Kurallarının Karşılaştırma Tablosu</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Tecvit Kuralı</th><th>Uygulama Şekli</th><th>Harf Durumu ve Hükmü</th></tr></thead>
+              <tbody><tr><td>İzhar</td><td>Sakin nun veya tenvin sesleri hiç gizlenmeden boğazdan açıkça okunur.</td><td>İzhar harfleri gelir ve kuralın uygulanması vaciptir.</td></tr><tr><td>İhfa</td><td>Sakin nun veya tenvin sesleri genizden gizlenerek gunneli okunur.</td><td>İhfa harfleri gelir ve bir buçuk elif tutulur.</td></tr><tr><td>İklap</td><td>Sakin nun veya tenvin sesi mim harfine dönüştürülerek okunur.</td><td>Ba harfi gelir ve genizden seslendirilmesi vaciptir.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>İzhar ve İhfa Ayrımı:</strong> İzhar kuralında sakin nun sesi açıkça okunurken ihfa kuralında genizden gizlenerek okunur.</div><div class="trap-card"><strong>Gunne Uygulaması:</strong> Gunne sadece izhar kuralında yapılmaz; ihfa ve iklap kurallarında genizden ses verilerek uygulanır.</div><div class="trap-card"><strong>İklap Harfi:</strong> İklap kuralının oluşması için sakin nun veya tenvinden sonra sadece ba harfinin gelmesi gerekir.</div><div class="trap-card"><strong>Nâs Suresinin Yeri:</strong> Nâs suresi Kur&#39;an-ı Kerim&#39;in son suresidir ve Felak suresiyle birlikte Muavvizeteyn adını alır.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Kur&#39;an-ı Kerim&#39;i güzel okumak ve anlamak kalpleri huzurla dolduran en güzel ibadettir.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"unit","header":{"grade":"6. Sınıf","courseTitle":"Kur'an-ı Kerim","unitTitle":"4. KUR'AN-I KERİM'İ OKUYORUM","title":"4. KUR'AN-I KERİM'İ OKUYORUM","subtitle":"Tecvit Kuralları, Yasin Suresi, Peygamber Duaları ve Nâs Suresi İncelemesi","mottoOrQuote":{"label":"Yasin Suresi","text":"Her şeyin bir kalbi vardır, Kur'an'ın kalbi de Yasin'dir.","source":"Hadis-i Şerif"}},"concepts":[{"term":"Tecvit","definition":"Kur'an-ı Kerim'i harflerin çıkış yerlerine ve kurallarına uyarak güzel bir şekilde okuma ilmidir.","highlightKeyword":"güzel bir şekilde okuma","color":"amber"},{"term":"Tenvin","definition":"Arapça kelimelerin sonundaki üstün, esre ve ötre tenvinleri olarak bilinen çift harekelerdir.","highlightKeyword":"çift harekelerdir","color":"emerald"},{"term":"Sakin Nun","definition":"Üzerinde hareketi olmayan, cezimli bulunan nun harfine verilen teknik addır.","highlightKeyword":"cezimli bulunan nun","color":"sky"},{"term":"İzhar","definition":"Sakin nun veya tenvinden sonra izhar harflerinden biri geldiğinde harfi açıkça okuma kuralıdır.","highlightKeyword":"açıkça okuma kuralıdır","color":"rose"},{"term":"İhfa","definition":"Sakin nun veya tenvinden sonra ihfa harfleri geldiğinde sesi genizden gizleyerek okuma kuralıdır.","highlightKeyword":"gizleyerek okuma kuralıdır","color":"violet"},{"term":"İklap","definition":"Sakin nun veya tenvinden sonra ba harfi geldiğinde nun sesini mim sesine çevirerek okumaktır.","highlightKeyword":"mim sesine çevirerek","color":"orange"},{"term":"Gunne","definition":"İhfa ve iklap kurallarında genizden ve burundan gelen ses ile bir buçuk elif tutarak okumaktır.","highlightKeyword":"genizden ve burundan","color":"amber"},{"term":"Dua","definition":"İnsanın tüm benliğiyle Yüce Allah'a yönelerek O'ndan yardım ve istekte bulunmasıdır.","highlightKeyword":"yardım ve istekte","color":"emerald"},{"term":"Muavvizeteyn","definition":"Felak ve Nâs surelerine verilen, Allah'a sığınma amacı taşıyan ortak isimdir.","highlightKeyword":"Allah'a sığınma","color":"sky"},{"term":"Vesvese","definition":"Şeytanın aldatması ve kötü etkilerle insanın kalbine gelen olumsuz düşüncelerdir.","highlightKeyword":"olumsuz düşüncelerdir","color":"rose"},{"term":"Rab","definition":"Yaratan, besleyip büyüten, evreni gözeten ve rızık veren Yüce Allah'ın sıfatıdır.","highlightKeyword":"Yaratan, besleyip büyüten","color":"violet"},{"term":"Melik","definition":"Evrendeki her şeyin sahibi olan ve varlıklar üzerinde mutlak hakka sahip olandır.","highlightKeyword":"her şeyin sahibi","color":"orange"}],"sections":[{"title":"1. Tenvin ve Sakin Nunun Hâlleri: İzhar, İhfa ve İklap","subtitle":"Kur'an tilavetinde uygulanan temel tecvit kurallarının incelenmesi.","themeColor":"sky","items":[{"label":"Tecvit Kurallarının Yeri","text":"Kur'an-ı Kerim'i hatasız ve usulüne uygun okumak için tecvit kurallarını öğrenmek büyük önem taşır. Tenvin veya sakin nundan sonra gelen harflere göre farklı tecvit kuralları uygulanır.","highlightWords":["tecvit kurallarını öğrenmek","farklı tecvit kuralları"]},{"label":"İzhar Kuralının Özellikleri","text":"İzhar kelime anlamı olarak bir şeyi açıklamak ve açıkça okumak demektir. Sakin nun veya tenvinden sonra boğaz harflerinden biri geldiğinde izhar kuralı uygulanır ve nun sesi açıkça seslendirilir.","highlightWords":["açıkça okumak demektir","açıkça seslendirilir"]},{"label":"İhfa Kuralının Uygulanışı","text":"İhfa sözlükte örtmek ve gizlemek anlamına gelir ve bu kuralda sakin nun sesi genizden gizlenerek okunur. Gunneli okuyuş sırasında ses bir buçuk elif miktarı tutularak telaffuz edilir.","highlightWords":["genizden gizlenerek okunur","bir buçuk elif miktarı"]},{"label":"İklap Kuralının Yapısı","text":"İklap, sakin nun veya tenvinden sonra ba harfi geldiğinde ortaya çıkan bir tecvit kuralıdır. Bu kuralda nun harfi mim sesine dönüştürülerek gunneli bir şekilde okunur ve uygulanması vaciptir.","highlightWords":["ba harfi geldiğinde","mim sesine dönüştürülerek"]},{"label":"Uygulama Çalışmaları","text":"Öğrenciler çeşitli etkinlikler ve çalışma yaprakları vasıtasıyla tecvit kurallarını pekiştirirler. Ayetler içerisindeki izhar, ihfa ve iklap örneklerini bularak doğru seslendirme becerisi kazanırlar.","highlightWords":["çeşitli etkinlikler","doğru seslendirme becerisi"]}]},{"title":"2. Yasin Suresi","subtitle":"Kur'an'ın kalbi olarak nitelendirilen mübarek Yasin suresinin özellikleri.","themeColor":"rose","items":[{"label":"Surenin Genel Tanıtımı","text":"Yasin suresi Kur'an-ı Kerim'in otuz altıncı suresi olup Mekke döneminde indirilmiştir. Seksen üç ayetten oluşan bu sure adını ilk ayetinde yer alan kesik harflerden alır.","highlightWords":["otuz altıncı suresi","seksen üç ayetten"]},{"label":"Kur'an'ın Kalbi","text":"Sevgili Peygamberimiz her şeyin bir kalbi olduğunu ve Kur'an'ın kalbinin de Yasin suresi olduğunu belirtmiştir. Bu niteleme surenin İslam kültüründeki ve iman esaslarındaki değerini gösterir.","highlightWords":["kalbi olduğunu","değerini gösterir"]},{"label":"Surede İşlenen Konular","text":"Yasin suresinde tevhit inancı, ahiret hayatı, diriliş ve peygamberlerin mücadeleleri anlatılır. İnsanların evrendeki ilahi delilleri düşünmesi ve ibret alması öğütlenir.","highlightWords":["tevhit inancı","ilahi delilleri düşünmesi"]},{"label":"Yüzünden Okuma Pratikleri","text":"Öğrenciler öğretmen rehberliğinde Yasin suresini abdestli bir şekilde ve kuralına uygun okurlar. Ayetleri mahreçlerine dikkat ederek seslendirir ve öğrendikleri tecvit kurallarını uygularlar.","highlightWords":["abdestli bir şekilde","mahreçlerine dikkat ederek"]}]},{"title":"3. Peygamber Duaları: Hz. Yunus'un Duası","subtitle":"Zorluklar karşısında peygamberlerin sığınma ve af dileme duaları.","themeColor":"violet","items":[{"label":"Peygamberlerin Duaları","text":"Peygamberler de insan olmaları sebebiyle bazen zorluklar yaşamış ve hatalardan arınmak için dua etmişlerdir. Kur'an-ı Kerim'de onların samimi yakarışları insanlara örnek olarak aktarılır.","highlightWords":["zorluklar yaşamış","samimi yakarışları"]},{"label":"Hz. Yunus'un Kıssası","text":"Hz. Yunus kavminden öfkeyle ayrıldıktan sonra balığın karnında karanlıklar içinde kalmıştır. Yaşadığı pişmanlık sonucunda Yüce Allah'a yönelerek samimi bir şekilde af dilemiştir.","highlightWords":["balığın karnında","samimi bir şekilde"]},{"label":"Mübarek Dua Cümlesi","text":"Hz. Yunus karanlıklar içinde Senden başka hiçbir ilah yoktur, seni eksikliklerden uzak tutarım demiştir. Kendisinin zulmedenlerden olduğunu itiraf ederek Allah'ın rahmetine sığınmıştır.","highlightWords":["Senden başka hiçbir ilah yoktur","rahmetine sığınmıştır"]},{"label":"Diğer Peygamber Duaları","text":"Kur'an'da Hz. Âdem, Hz. Eyyüp ve Hz. Muhammed gibi peygamberlerin de dualarına yer verilir. Bu dualar müminlerin her durumda yalnız Allah'a güvenmesi gerektiğini bizlere öğretir.","highlightWords":["Hz. Âdem","yalnız Allah'a güvenmesi"]}]},{"title":"4. Nâs Suresi ve Anlamı","subtitle":"İnsanları her türlü kötülükten koruyan Muavvizeteyn surelerinden Nâs suresi.","themeColor":"amber","items":[{"label":"Nâs Suresinin Kimliği","text":"Nâs suresi Kur'an-ı Kerim'in yüz on dördüncü ve son suresi olma özelliğini taşır. Medine döneminde inen bu sure altı ayetten oluşur ve adını insanlar anlamına gelen kelimeden alır.","highlightWords":["son suresi olma","altı ayetten"]},{"label":"Allah'ın Sıfatları","text":"Surenin ilk ayetlerinde Yüce Allah'ın insanların Rabbi, Meliki ve İlahı olduğu vurgulanır. Bu sıfatlar Allah'ın her şeyin sahibi ve yaratıcısı olduğunu zihinlere yerleştirir.","highlightWords":["Rabbi, Meliki ve İlahı","her şeyin sahibi"]},{"label":"Vesveseden Korunma","text":"Nâs suresinde insanları kötülüğe sevk eden cin ve insan vesvesecilerinin şerrinden Allah'a sığılır. Müslümanlar bu sureyi okuyarak her türlü iç ve dış tehlikeden korunmayı dilerler.","highlightWords":["vesvesecilerinin şerrinden","Allah'a sığılır"]},{"label":"Muavvizeteyn Bilinci","text":"Felak ve Nâs sureleri birlikte Muavvizeteyn olarak adlandırılır ve sığınma dualarının en faziletlisidir. Peygamberimiz her gece yatmadan önce bu iki sureyi okuyarak Allah'a sığınmıştır.","highlightWords":["Muavvizeteyn olarak adlandırılır","en faziletlisidir"]}]}],"comparisonTable":{"title":"Tecvit Kurallarının Karşılaştırma Tablosu","headers":["Tecvit Kuralı","Uygulama Şekli","Harf Durumu ve Hükmü"],"rows":[["İzhar","Sakin nun veya tenvin sesleri hiç gizlenmeden boğazdan açıkça okunur.","İzhar harfleri gelir ve kuralın uygulanması vaciptir."],["İhfa","Sakin nun veya tenvin sesleri genizden gizlenerek gunneli okunur.","İhfa harfleri gelir ve bir buçuk elif tutulur."],["İklap","Sakin nun veya tenvin sesi mim harfine dönüştürülerek okunur.","Ba harfi gelir ve genizden seslendirilmesi vaciptir."]]},"criticalPoints":[{"title":"İzhar ve İhfa Ayrımı","description":"İzhar kuralında sakin nun sesi açıkça okunurken ihfa kuralında genizden gizlenerek okunur."},{"title":"Gunne Uygulaması","description":"Gunne sadece izhar kuralında yapılmaz; ihfa ve iklap kurallarında genizden ses verilerek uygulanır."},{"title":"İklap Harfi","description":"İklap kuralının oluşması için sakin nun veya tenvinden sonra sadece ba harfinin gelmesi gerekir."},{"title":"Nâs Suresinin Yeri","description":"Nâs suresi Kur'an-ı Kerim'in son suresidir ve Felak suresiyle birlikte Muavvizeteyn adını alır."}],"notebookNotes":[{"groupTitle":"Tecvit Kuralları Notları","points":["Tenvin ve sakin nun kuralları Kur'an'ı doğru okumayı sağlar.","İzhar harfleri boğazdan çıkar ve ses açıkça okunur.","İhfa kuralında gunne yapılır ve ses bir buçuk elif tutulur.","İklap kuralında nun sesi mim harfine dönüştürülerek okunur."]},{"groupTitle":"Sure ve Dualar Notları","points":["Yasin suresi Kur'an'ın kalbi olarak kabul edilen önemli bir suredir.","Hz. Yunus balığın karnında Yüce Allah'a dua ederek af dilemiştir.","Nâs suresi insanların kalbine vesvese verenlerden Allah'a sığınmayı öğretir.","Felak ve Nâs surelerine Muavvizeteyn ismi verilmiştir."]},{"groupTitle":"Temel İlke ve Kavramlar","points":["Kur'an-ı Kerim hatasız ve usulüne uygun okunmalıdır.","Peygamberlerin duaları insanlara en güzel örnekleri sunar.","Müminler her durumda yalnız Allah'a sığınmalıdır."]}],"footerQuote":"Kur'an-ı Kerim'i güzel okumak ve anlamak kalpleri huzurla dolduran en güzel ibadettir."}</script>
+</body>
+</html>

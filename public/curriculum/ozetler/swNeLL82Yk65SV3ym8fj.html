@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1. Tenvin ve Sakin Nunun Hâlleri: İdgamlar — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 6. Sınıf<br/>Kur&#39;an-ı Kerim</div>
+      <div class="title-area">
+        <div class="title-banner">1. Tenvin ve Sakin Nunun Hâlleri: İdgamlar</div>
+        <div class="subtitle-banner">✨ Kur&#39;an-ı Kerim okurken uygulanan tecvit kurallarından tenvin, sakin nun ve idgam çeşitleri.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Kur&#39;an Okuma Adabı:</strong> “Kur&#39;an&#39;ı tahrif etmeden, harflerin hakkını vererek ve tecvit kurallarına uyarak tertil üzere okuyunuz.” <em>(Müzemmil Suresi, 4. Ayet Meali)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">10 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Tenvin</span>
+                <div>Kelimenin son harfinde bulunan ve nun sesi veren <mark>çift hareke işareti</mark>dir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Sakin Nun</span>
+                <div><mark>Cezimli olan nun</mark> harfidir ve hem yazıda hem de okuyuşta açıkça yer alır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">İdgam</span>
+                <div>Sakin bir harfin, harekeli olan başka bir harfe katılarak <mark>şeddeli okunması</mark>dır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">İdgam Mealgunne</span>
+                <div>Sakin nun veya tenvinden sonra mim, nun, vaw, ya harflerinden birinin gelmesiyle oluşan <mark>İdgam Mealgunne</mark> kuralıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">İdgam Bilagunne</span>
+                <div>Sakin nun veya tenvinden sonra ra veya lam harflerinden birinin gelmesiyle oluşan <mark>gunnesiz idgamdır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Gunne</span>
+                <div><mark>Genizden çıkarılan</mark>, yani boğazın burna açıldığı boşluktan seslendirilen nağmeli sestir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Vakıf</span>
+                <div>Kur&#39;an-ı Kerim okunurken <mark>durak yerlerinde durmaktır</mark> ve nefes almak veya anlamı pekiştirmek için yapılır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Şedde</span>
+                <div>Bir harfin <mark>iki kez okunmasını</mark> sağlayan ve yazıda harfin üzerine konulan işarettir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Vacip</span>
+                <div>Dinen yapılması kesin olarak emredilen ve tecvit kurallarında <mark>uygulanması gereken hükümlerdir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Elif Miktarı</span>
+                <div>Sesin <mark>uzatılma ölçüsü</mark> olup bir parmağı kaldıracak veya indirecek kadar süredir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Tenvin ve Sakin Nun Kavramları</div>
+        <p class="sec-sub">Tenvin ve sakin nunun tanımları ile aralarındaki temel benzerlik ve farklar.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Tenvinin Tanımı:</strong> Tenvin, kelimenin sadece son harfinde bulunabilen ve <mark>cezimli nun harfinin</mark> işlevini gören özel bir okuyuş kuralıdır. Yazıda ayrı bir harf olarak yer almaz, iki üstün, iki esre veya iki ötre işaretiyle gösterilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Tenvin Sesleri:</strong> Üstün harekesinin verdiği sese <mark>eklenen ek n sesi</mark> ince harflerde en, kalın harflerde ise an sesiyle okunur. Esre ve ötre harekelerinde de benzer şekilde n sesi kelimenin okunuşuna eklenir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Sakin Nun:</strong> Cezimli olan nun harfine sakin nun denir ve bu harf <mark>hem yazıda hem de okuyuşta</mark> açıkça yer alır. Sakin nun kelime içinde veya kelimenin sonunda bulunabilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Vakıf Hâli:</strong> Kur&#39;an-ı Kerim&#39;i okurken durak yapıldığında <mark>tenvindeki n sesi kaybolur</mark> ancak vakıf hâlinde <mark>sakin nun sesini korumaya devam eder</mark>. Bu durum iki kavram arasındaki en belirgin okuyuş farklarından biridir.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. İdgamın Anlamı ve Çeşitleri</div>
+        <p class="sec-sub">İdgam kelimesinin sözlük anlamı ve tecvit ilmindeki genel yeri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>İdgam Kelimesi:</strong> İdgam, <mark>bir şeyi diğer bir şeyin içine katmak</mark> ve eritmek demektir. Tecvit ilminde ise sakin olan bir harfin, harekeli olan başka bir harfe katılarak okunmasını ifade eder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Tecvit Kuralları:</strong> Sakin nun ve tenvin birçok önemli tecvit kuralının temelini oluşturur. <mark>İdgamın farklı çeşitleri</mark> bulunmaktadır ve bunlardan bazıları doğrudan sakin nun ve tenvin ile ilgilidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>İlgili Harfler:</strong> <mark>Sakin nun ve tenvinden</mark> sonra gelen harflerin mahreç ve sıfat özelliklerine göre idgam kuralları şekillenir. Bu kurallar <mark>okuyuşa ahenk</mark> ve güzellik katar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Temel Amacı:</strong> İdgam kuralları sayesinde Kur&#39;an-ı Kerim harfleri birbirine <mark>daha akıcı</mark> ve <mark>kusursuz bir şekilde</mark> bağlanır. Okuyuş esnasında seslerin birbirine karışması kuralına göre düzenlenir.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. İdgam Mealgunne</div>
+        <p class="sec-sub">Gunneli idgam kuralının tanımı, şartları ve uygulama biçimi.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Gunneli Okuyuş:</strong> İdgam mealgunne, <mark>gunneli idgam anlamına gelir</mark> ve bu kuralda sakin nun ile tenvindeki ek n sesi gizlenerek okunur. Gunne, genizden çıkarılan ve nağmeli bir ses olarak seslendirilen bir özelliktir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>İdgam Harfleri:</strong> İdgam mealgunne kuralı, tenvin ya da sakin nundan sonra <mark>mim, nun, vaw, ya harflerinden</mark> birinin gelmesiyle oluşur. Tenvin veya sakin nun bu idgam harfine katılarak <mark>şeddeli okunur</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Uygulama Süresi:</strong> Gunneli okuyuş esnasında <mark>dil ucu dişlere ve damağa değdirilmeden</mark> arada hafif bir boşluk bırakılır. Bu okuyuş <mark>bir buçuk elif miktarı</mark> tutularak yerine getirilir ve okuyuşa büyük bir güzellik katar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Aynı Kelime Kuralı:</strong> İdgam mealgunne kuralı <mark>iki ayrı kelime arasında meydana gelir</mark>. Aynı kelimede sakin nundan sonra idgam harfi gelirse <mark>idgam yapılmaz</mark> ve sakin nun açıkça okunur.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. İdgam Bilagunne</div>
+        <p class="sec-sub">Gunnesiz idgam kuralının özellikleri ve uygulama esasları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Gunnesiz İdgam:</strong> İdgam bilagunne, <mark>gunnesiz idgam demektir</mark> ve sakin nun ya da tenvinden sonra ra veya lam harflerinden birinin gelmesiyle oluşur. Bu kural uygulanırken genizden ses getirilmez.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Uygulama Esasları:</strong> İdgam bilagunne kuralı uygulanırken sakin nun veya tenvindeki n sesi ra veya lam harfine katılır. Bu okuyuş sırasında <mark>gunne yapılmaz</mark> ve ra veya lam harfi şeddeli olarak seslendirilen bir biçimde okunur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Kelime Durumu:</strong> İdgam bilagunne daima <mark>iki kelime arasında meydana gelir</mark>. Kur&#39;an-ı Kerim&#39;de <mark>aynı kelime içinde</mark> sakin nundan hemen sonra ra veya lam harfinin geldiği bir örnek bulunmamaktadır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Akıcı Okuma:</strong> Bu kural sayesinde okuyuşta duraksamalar önlenir ve ses ra veya lam harfine <mark>pürüzsüz bir şekilde</mark> bağlanır. Kur&#39;an tilavetinin <mark>akıcılığını artıran</mark> önemli tecvit kaidelerinden biridir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 İdgam Mealgunne ve İdgam Bilagunne Karşılaştırması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Ölçüt</th><th>İdgam Mealgunne</th><th>İdgam Bilagunne</th></tr></thead>
+              <tbody><tr><td>Anlamı</td><td>Gunneli idgam anlamına gelen ve sesin genizden çıkarıldığı kuraldır.</td><td>Gunnesiz idgam anlamına gelen ve geniz sesinin kullanılmadığı kuraldır.</td></tr><tr><td>Harfleri</td><td>Mim, nun, vaw ve ya harfleriyle birlikte meydana gelir.</td><td>Sadece ra ve lam harfleriyle birlikte meydana gelir.</td></tr><tr><td>Gunne Durumu</td><td>Okuyuş esnasında bir buçuk elif miktarı gunne yapılır.</td><td>Okuyuş sırasında kesinlikle gunne yapılmaz.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Aynı Kelime İstisnası:</strong> İdgam mealgunne harfleri ile sakin nun aynı kelime içerisinde yan yana gelirse idgam kuralı uygulanmaz, sakin nun açıkça okunur.</div><div class="trap-card"><strong>Vakıf Hâli Farkı:</strong> Durak yapıldığında tenvindeki n sesi düşerken, sakin nun kendi aslî yapısını korumaya devam eder.</div><div class="trap-card"><strong>Gunne Uygulaması:</strong> İdgam mealgunnede ses genizden verilip nağmeli okunurken, idgam bilagunbede ses genze götürülmeden doğrudan harfe katılır.</div><div class="trap-card"><strong>Hüküm Durumu:</strong> İdgam mealgunne kurallarının Kur&#39;an okuyuşunda uygulanması dinen vacip olarak kabul edilmiştir.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Kur&#39;an-ı Kerim&#39;i tecvit kurallarına uygun ve güzel bir sesle okumak kalplere huzur verir.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"6. Sınıf","courseTitle":"Kur'an-ı Kerim","unitTitle":"3. KUR'AN-I KERİM'İ ÖĞRENİYORUM","title":"1. Tenvin ve Sakin Nunun Hâlleri: İdgamlar","subtitle":"Kur'an-ı Kerim okurken uygulanan tecvit kurallarından tenvin, sakin nun ve idgam çeşitleri.","mottoOrQuote":{"label":"Kur'an Okuma Adabı","text":"Kur'an'ı tahrif etmeden, harflerin hakkını vererek ve tecvit kurallarına uyarak tertil üzere okuyunuz.","source":"Müzemmil Suresi, 4. Ayet Meali"}},"concepts":[{"term":"Tenvin","definition":"Kelimenin son harfinde bulunan ve nun sesi veren çift hareke işaretidir.","highlightKeyword":"çift hareke işareti","color":"amber"},{"term":"Sakin Nun","definition":"Cezimli olan nun harfidir ve hem yazıda hem de okuyuşta açıkça yer alır.","highlightKeyword":"Cezimli olan nun","color":"emerald"},{"term":"İdgam","definition":"Sakin bir harfin, harekeli olan başka bir harfe katılarak şeddeli okunmasıdır.","highlightKeyword":"şeddeli okunması","color":"sky"},{"term":"İdgam Mealgunne","definition":"Sakin nun veya tenvinden sonra mim, nun, vaw, ya harflerinden birinin gelmesiyle oluşan İdgam Mealgunne kuralıdır.","highlightKeyword":"İdgam Mealgunne","color":"rose"},{"term":"İdgam Bilagunne","definition":"Sakin nun veya tenvinden sonra ra veya lam harflerinden birinin gelmesiyle oluşan gunnesiz idgamdır.","highlightKeyword":"gunnesiz idgamdır","color":"violet"},{"term":"Gunne","definition":"Genizden çıkarılan, yani boğazın burna açıldığı boşluktan seslendirilen nağmeli sestir.","highlightKeyword":"Genizden çıkarılan","color":"orange"},{"term":"Vakıf","definition":"Kur'an-ı Kerim okunurken durak yerlerinde durmaktır ve nefes almak veya anlamı pekiştirmek için yapılır.","highlightKeyword":"durak yerlerinde durmaktır","color":"amber"},{"term":"Şedde","definition":"Bir harfin iki kez okunmasını sağlayan ve yazıda harfin üzerine konulan işarettir.","highlightKeyword":"iki kez okunmasını","color":"emerald"},{"term":"Vacip","definition":"Dinen yapılması kesin olarak emredilen ve tecvit kurallarında uygulanması gereken hükümlerdir.","highlightKeyword":"uygulanması gereken hükümlerdir","color":"sky"},{"term":"Elif Miktarı","definition":"Sesin uzatılma ölçüsü olup bir parmağı kaldıracak veya indirecek kadar süredir.","highlightKeyword":"uzatılma ölçüsü","color":"rose"}],"sections":[{"title":"1. Tenvin ve Sakin Nun Kavramları","subtitle":"Tenvin ve sakin nunun tanımları ile aralarındaki temel benzerlik ve farklar.","themeColor":"sky","items":[{"label":"Tenvinin Tanımı","text":"Tenvin, kelimenin sadece son harfinde bulunabilen ve cezimli nun harfinin işlevini gören özel bir okuyuş kuralıdır. Yazıda ayrı bir harf olarak yer almaz, iki üstün, iki esre veya iki ötre işaretiyle gösterilir.","highlightWords":["cezimli nun harfinin"]},{"label":"Tenvin Sesleri","text":"Üstün harekesinin verdiği sese eklenen ek n sesi ince harflerde en, kalın harflerde ise an sesiyle okunur. Esre ve ötre harekelerinde de benzer şekilde n sesi kelimenin okunuşuna eklenir.","highlightWords":["eklenen ek n sesi"]},{"label":"Sakin Nun","text":"Cezimli olan nun harfine sakin nun denir ve bu harf hem yazıda hem de okuyuşta açıkça yer alır. Sakin nun kelime içinde veya kelimenin sonunda bulunabilir.","highlightWords":["hem yazıda hem de okuyuşta"]},{"label":"Vakıf Hâli","text":"Kur'an-ı Kerim'i okurken durak yapıldığında tenvindeki n sesi kaybolur ancak vakıf hâlinde sakin nun sesini korumaya devam eder. Bu durum iki kavram arasındaki en belirgin okuyuş farklarından biridir.","highlightWords":["tenvindeki n sesi kaybolur","sakin nun sesini korumaya devam eder"]}]},{"title":"2. İdgamın Anlamı ve Çeşitleri","subtitle":"İdgam kelimesinin sözlük anlamı ve tecvit ilmindeki genel yeri.","themeColor":"rose","items":[{"label":"İdgam Kelimesi","text":"İdgam, bir şeyi diğer bir şeyin içine katmak ve eritmek demektir. Tecvit ilminde ise sakin olan bir harfin, harekeli olan başka bir harfe katılarak okunmasını ifade eder.","highlightWords":["bir şeyi diğer bir şeyin içine katmak"]},{"label":"Tecvit Kuralları","text":"Sakin nun ve tenvin birçok önemli tecvit kuralının temelini oluşturur. İdgamın farklı çeşitleri bulunmaktadır ve bunlardan bazıları doğrudan sakin nun ve tenvin ile ilgilidir.","highlightWords":["İdgamın farklı çeşitleri"]},{"label":"İlgili Harfler","text":"Sakin nun ve tenvinden sonra gelen harflerin mahreç ve sıfat özelliklerine göre idgam kuralları şekillenir. Bu kurallar okuyuşa ahenk ve güzellik katar.","highlightWords":["Sakin nun ve tenvinden","okuyuşa ahenk"]},{"label":"Temel Amacı","text":"İdgam kuralları sayesinde Kur'an-ı Kerim harfleri birbirine daha akıcı ve kusursuz bir şekilde bağlanır. Okuyuş esnasında seslerin birbirine karışması kuralına göre düzenlenir.","highlightWords":["daha akıcı","kusursuz bir şekilde"]}]},{"title":"3. İdgam Mealgunne","subtitle":"Gunneli idgam kuralının tanımı, şartları ve uygulama biçimi.","themeColor":"violet","items":[{"label":"Gunneli Okuyuş","text":"İdgam mealgunne, gunneli idgam anlamına gelir ve bu kuralda sakin nun ile tenvindeki ek n sesi gizlenerek okunur. Gunne, genizden çıkarılan ve nağmeli bir ses olarak seslendirilen bir özelliktir.","highlightWords":["Gunneli idgam anlamına gelir"]},{"label":"İdgam Harfleri","text":"İdgam mealgunne kuralı, tenvin ya da sakin nundan sonra mim, nun, vaw, ya harflerinden birinin gelmesiyle oluşur. Tenvin veya sakin nun bu idgam harfine katılarak şeddeli okunur.","highlightWords":["mim, nun, vaw, ya harflerinden","şeddeli okunur"]},{"label":"Uygulama Süresi","text":"Gunneli okuyuş esnasında dil ucu dişlere ve damağa değdirilmeden arada hafif bir boşluk bırakılır. Bu okuyuş bir buçuk elif miktarı tutularak yerine getirilir ve okuyuşa büyük bir güzellik katar.","highlightWords":["bir buçuk elif miktarı","dil ucu dişlere ve damağa değdirilmeden"]},{"label":"Aynı Kelime Kuralı","text":"İdgam mealgunne kuralı iki ayrı kelime arasında meydana gelir. Aynı kelimede sakin nundan sonra idgam harfi gelirse idgam yapılmaz ve sakin nun açıkça okunur.","highlightWords":["iki ayrı kelime arasında meydana gelir","idgam yapılmaz"]}]},{"title":"4. İdgam Bilagunne","subtitle":"Gunnesiz idgam kuralının özellikleri ve uygulama esasları.","themeColor":"amber","items":[{"label":"Gunnesiz İdgam","text":"İdgam bilagunne, gunnesiz idgam demektir ve sakin nun ya da tenvinden sonra ra veya lam harflerinden birinin gelmesiyle oluşur. Bu kural uygulanırken genizden ses getirilmez.","highlightWords":["Gunnesiz idgam demektir"]},{"label":"Uygulama Esasları","text":"İdgam bilagunne kuralı uygulanırken sakin nun veya tenvindeki n sesi ra veya lam harfine katılır. Bu okuyuş sırasında gunne yapılmaz ve ra veya lam harfi şeddeli olarak seslendirilen bir biçimde okunur.","highlightWords":["gunne yapılmaz"]},{"label":"Kelime Durumu","text":"İdgam bilagunne daima iki kelime arasında meydana gelir. Kur'an-ı Kerim'de aynı kelime içinde sakin nundan hemen sonra ra veya lam harfinin geldiği bir örnek bulunmamaktadır.","highlightWords":["iki kelime arasında meydana gelir","aynı kelime içinde"]},{"label":"Akıcı Okuma","text":"Bu kural sayesinde okuyuşta duraksamalar önlenir ve ses ra veya lam harfine pürüzsüz bir şekilde bağlanır. Kur'an tilavetinin akıcılığını artıran önemli tecvit kaidelerinden biridir.","highlightWords":["pürüzsüz bir şekilde","akıcılığını artıran"]}]}],"comparisonTable":{"title":"İdgam Mealgunne ve İdgam Bilagunne Karşılaştırması","headers":["Ölçüt","İdgam Mealgunne","İdgam Bilagunne"],"rows":[["Anlamı","Gunneli idgam anlamına gelen ve sesin genizden çıkarıldığı kuraldır.","Gunnesiz idgam anlamına gelen ve geniz sesinin kullanılmadığı kuraldır."],["Harfleri","Mim, nun, vaw ve ya harfleriyle birlikte meydana gelir.","Sadece ra ve lam harfleriyle birlikte meydana gelir."],["Gunne Durumu","Okuyuş esnasında bir buçuk elif miktarı gunne yapılır.","Okuyuş sırasında kesinlikle gunne yapılmaz."]]},"criticalPoints":[{"title":"Aynı Kelime İstisnası","description":"İdgam mealgunne harfleri ile sakin nun aynı kelime içerisinde yan yana gelirse idgam kuralı uygulanmaz, sakin nun açıkça okunur."},{"title":"Vakıf Hâli Farkı","description":"Durak yapıldığında tenvindeki n sesi düşerken, sakin nun kendi aslî yapısını korumaya devam eder."},{"title":"Gunne Uygulaması","description":"İdgam mealgunnede ses genizden verilip nağmeli okunurken, idgam bilagunbede ses genze götürülmeden doğrudan harfe katılır."},{"title":"Hüküm Durumu","description":"İdgam mealgunne kurallarının Kur'an okuyuşunda uygulanması dinen vacip olarak kabul edilmiştir."}],"notebookNotes":[{"groupTitle":"Tenvin ve Sakin Nun Notları","points":["Tenvin kelimenin sadece son harfinde yer alır ve iki hareke ile gösterilir.","Sakin nun cezimli nun harfidir ve hem yazıda hem okunuşta bulunur."]},{"groupTitle":"İdgam Mealgunne Notları","points":["Mim, nun, vaw ve ya harfleri idgam mealgunne harfleridir.","Bu kuralda gunne yapılır ve ses bir buçuk elif miktarı tutulur."]},{"groupTitle":"İdgam Bilagunne Notları","points":["Ra ve lam harfleri idgam bilagunne harflerini oluşturur.","Bu idgam çeşidinde asla gunne yapılmaz ve harfler şeddeli okunur."]},{"groupTitle":"Tecvit ve Vakıf Notları","points":["İdgam kelimesi bir harfin diğerine katılması anlamına gelir.","Vakıf yapıldığında tenvindeki n sesi düşer ancak sakin nun korunur."]}],"footerQuote":"Kur'an-ı Kerim'i tecvit kurallarına uygun ve güzel bir sesle okumak kalplere huzur verir."}</script>
+</body>
+</html>

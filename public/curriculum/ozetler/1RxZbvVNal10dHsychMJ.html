@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3. Peygamber Duaları: Hz. Yunus&#39;un Duası — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 6. Sınıf<br/>Kur&#39;an-ı Kerim</div>
+      <div class="title-area">
+        <div class="title-banner">3. Peygamber Duaları: Hz. Yunus&#39;un Duası</div>
+        <div class="subtitle-banner">✨ Kur&#39;an-ı Kerim&#39;de geçen peygamber duaları ve Hz. Yunus&#39;un tövbe kıssası.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Ayet Meali:</strong> “Senden başka hiçbir ilah yoktur. Seni eksikliklerden uzak tutarım. Ben gerçekten nefsine zulmedenlerden oldum.” <em>(Enbiya suresi, 87. ayet)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">10 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Peygamber</span>
+                <div>Yüce Allah&#39;ın insanlar arasından <mark>seçtiği, insanlara</mark> ilahi mesajları ve emirleri ulaştırmakla görevli elçilerdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Dua</span>
+                <div>İnsanın <mark>tüm benliğiyle</mark> Yüce Allah&#39;a yönelerek O&#39;ndan istekte bulunması, yardım talep etmesi ve seslenmesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Tövbe</span>
+                <div>İnsanın işlediği hatalardan ve günahlardan <mark>pişmanlık duyarak</mark> Allah&#39;tan af dilemesi ve bir daha yapmamaya karar vermesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Tevhit İnancı</span>
+                <div>Yüce Allah&#39;ın <mark>bir ve tek</mark> olduğuna, O&#39;ndan başka ilah bulunmadığına inanmak ve yalnızca O&#39;na kulluk etmektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Tevekkül</span>
+                <div>İnsanın üzerine düşen görevleri yaptıktan sonra işin sonucunu Allah&#39;a bırakması ve O&#39;na güvenmesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Kıssa</span>
+                <div>Kur&#39;an-ı Kerim&#39;de yer alan, geçmişteki peygamberlerin hayatından <mark>ibret verici olayları</mark> anlatan gerçek hikayelerdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Şükür</span>
+                <div>İnsanın Yüce Allah&#39;ın <mark>verdiği sayısız nimete</mark> karşı memnuniyetini dile getirmesi ve O&#39;na teşekkür etmesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Hz. Yunus</span>
+                <div>Kavmini terk edip denize açılan, <mark>balığın karnındayken</mark> yaptığı samimi duayla Allah tarafından affedilen peygamberdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Zünnun</span>
+                <div><mark>Balık sahibi</mark> anlamına gelen ve Kur&#39;an-ı Kerim&#39;de Hz. Yunus için kullanılan saygı ve hitap unvanıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Pişmanlık</span>
+                <div>Yapılan yanlış bir davranışın veya hatanın ardından duyulan <mark>derin üzüntü</mark> ve durumu düzeltme isteğidir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Dua Kavramı ve Önemi</div>
+        <p class="sec-sub">Duanın sözlük ve terim anlamı ile insan hayatındaki yeri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Duanın Sözlük Anlamı:</strong> Dua kelimesi sözlükte <mark>çağırmak, seslenmek</mark>, <mark>istemek, yalvarmak</mark> ve yardım talep etmek gibi anlamlara gelmektedir. İnsan acizliğini hissederek Yüce Yaratıcı&#39;ya bu şekilde yönelir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Duanın Terim Anlamı:</strong> Terim olarak dua, insanın <mark>tüm benliğiyle</mark> Allah&#39;a yönelerek O&#39;ndan <mark>istekte bulunması</mark> ve dileklerini iletmesidir. Aynı zamanda verilen nimetlere karşılık Rabb&#39;ine şükretmesidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>İlahi Çağrı ve Karşılık:</strong> Yüce Rabbimiz Kur&#39;an-ı Kerim&#39;de <mark>bana dua edin</mark>, <mark>duanızı kabul edeyim</mark> buyurarak inananların kendisine yönelmesine karşılık vereceğini bildirmiştir. Bu durum Allah ile kul arasındaki bağı güçlendirir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Peygamberlerin Duaları:</strong> Peygamberler de diğer insanlar gibi birer insan olup bazen <mark>yanılgıya düşebilirler</mark>. Böyle zor anlarda hemen Allah&#39;a (cc) dua ederek O&#39;ndan <mark>bağışlanma ve af dilerler</mark>.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Hz. Yunus&#39;un Kıssası ve Duası</div>
+        <p class="sec-sub">Hz. Yunus&#39;un yaşadığı olaylar ve Enbiya suresi 87. ayet.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Öfkeyle Ayrılış:</strong> Yüce Allah&#39;ın izni olmadan kavmini terk eden Hz. Yunus <mark>öfkelenerek halkından</mark> uzaklaşmıştır. Kendisini asla sıkıştırmayacağını sanarak oradan ayrılması onun için büyük bir imtihan olmuştur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Karanlıklar İçinde Sığınış:</strong> Yaşadığı olaylar sonucunda balığın karnında <mark>karanlıklar içinde</mark> kalan Hz. Yunus hatasının farkına varmıştır. <mark>Senden başka hiçbir ilah yoktur</mark> diyerek Yüce Allah&#39;a sığınmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Nefse Zulüm İtirafı:</strong> Hz. Yunus duasında <mark>Seni eksikliklerden uzak</mark> tutarım, ben gerçekten <mark>nefsine zulmedenlerden oldum</mark> ifadelerini kullanmıştır. Bu sözler onun derin pişmanlığını açıkça göstermektedir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Kurtuluş ve Tevhit:</strong> Yaşadığı tüm zorluklara rağmen <mark>tevhit inancından</mark> asla vazgeçmeyen Hz. Yunus&#39;un duası kabul edilmiştir. Yüce Allah onu hapsolduğu <mark>balığın karnından</mark> sağ salim kurtarmıştır.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Kur&#39;an-ı Kerim&#39;de Diğer Peygamber Duaları</div>
+        <p class="sec-sub">Hz. Âdem, Hz. Eyyüb ve Hz. Muhammed&#39;in örnek duaları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Hz. Âdem ve Hz. Havva&#39;nın Tövbesi:</strong> Şeytanın aldatmasıyla hataya düşen Hz. Âdem ve eşi Hz. Havva <mark>büyük bir pişmanlık</mark> yaşamıştır. <mark>Ey Rabbimiz</mark>, biz kendimize zulmettik diyerek bağışlanma dilemişlerdir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Hz. Eyyüb&#39;ün Şifa Duası:</strong> Hz. Eyyüb de ağır hastalığından kurtulmak için Rabb&#39;ine sığınmıştır. Şüphesiz ki ben <mark>derde uğradım</mark>, sen ise <mark>merhametlilerin en merhametlisisin</mark> diyerek şifa istemiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Hz. Muhammed&#39;in Tevekkülü:</strong> Hz. Muhammed zorluklara göğüs gererken dayanağının yalnızca Allah olduğunu belirtmiştir. <mark>Bana Allah yeter</mark>, O&#39;ndan başka ilah yoktur diyerek yalnızca O&#39;na tevekkül etmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Duaların Ortak Yönü:</strong> Kur&#39;an&#39;da yer alan tüm peygamber duaları <mark>samimiyet, teslimiyet</mark> ve <mark>pişmanlık örnekleriyle</mark> doludur. İnsanlar bu duaları okuyarak kendi hayatlarına yön vermektedir.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Etkinlikler ve Çıkarılacak İlkeler</div>
+        <p class="sec-sub">Ders kitabındaki etkinlikler ve yaşamımız için çıkarılacak dersler.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Öfke ile Hareket Etmek:</strong> Hz. Yunus&#39;un kıssasından hareketle <mark>öfke ile karar</mark> vermenin <mark>yanlış sonuçlar</mark> doğurabileceği anlaşılır. İnsan öfkelendiğinde sakinleşmeli ve sabırlı davranmalıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Yanlıştan Dönme Erdemi:</strong> Yapılan bir yanlıştan <mark>duyulan pişmanlık</mark> insanı olgunlaştırır ve <mark>doğru yolu bulmasını</mark> sağlar. Hata yapmak insana mahsustur önemli olan hemen af dilemektir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>3-2-1 Çıkış Kartları:</strong> Öğrenciler ders sonunda öğrendikleri <mark>iki mesaj</mark>, akıllarında kalan bir soru ve çıkardıkları <mark>üç ilke</mark>yi özetler. Bu yöntem öğrenmenin kalıcılığını artırır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Öz Değerlendirme Süreci:</strong> Etkinlikler sonrasında kullanılan <mark>öz değerlendirme</mark> formları öğrencilerin <mark>kendi gelişimlerini</mark> izlemelerini sağlar. Böylece bireyler eksik yönlerini fark edip kapatabilir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Kur&#39;an-ı Kerim&#39;de Geçen Peygamber Duaları Tablosu</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Peygamber Adı</th><th>Karşılaştığı Durum</th><th>Ettiği Dua ve İçerik</th></tr></thead>
+              <tbody><tr><td>Hz. Yunus</td><td>Öfkeyle kavmini terk edip balığın karnında karanlıkta kalması.</td><td>Senden başka ilah yoktur, ben nefsime zulmedenlerden oldum.</td></tr><tr><td>Hz. Âdem</td><td>Şeytanın aldatmasıyla yasak meyve konusunda hataya düşmesi.</td><td>Ey Rabbimiz, biz kendimize zulmettik, bizi bağışla.</td></tr><tr><td>Hz. Eyyüb</td><td>Zorlu ve uzun süren ağır bir hastalığa maruz kalması.</td><td>Şüphesiz ben derde uğradım, sen merhametlilerin en merhametlisisin.</td></tr><tr><td>Hz. Muhammed</td><td>Tebliğ sürecinde karşılaştığı zorluklar ve müşrik baskıları.</td><td>Bana Allah yeter, O&#39;ndan başka ilah yoktur, ben O&#39;na tevekkül ettim.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Öfkenin Sonuçları:</strong> Öfke ile hareket eden insanların aceleci kararlar alabileceğini ve bunun sonucunda zor durumlarla karşılaşabileceğini unutmamalıyız.</div><div class="trap-card"><strong>Tövbe ve Af Dileme:</strong> Hata yapmak insanlara mahsus bir durumdur; önemli olan hatayı anladığı an samimi bir şekilde Allah&#39;tan af dilemektir.</div><div class="trap-card"><strong>Zorlukta Tevekkül:</strong> Başımıza gelen sıkıntılar ne kadar büyük olursa olsun, tevhit inancından ayrılmadan yalnızca Allah&#39;a sığınmalıyız.</div><div class="trap-card"><strong>Duanın Anlamı:</strong> Duanın sadece kelimeleri ezberlemek değil, tüm benlikle Allah&#39;a yönelmek ve O&#39;ndan yardım istemek olduğunu bilmeliyiz.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Samimi bir kalp ve pişmanlıkla yapılan her dua, karanlıkları aydınlığa çıkaran ilahi bir rahmet kapısıdır.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"6. Sınıf","courseTitle":"Kur'an-ı Kerim","unitTitle":"4. KUR'AN-I KERİM'İ OKUYORUM","title":"3. Peygamber Duaları: Hz. Yunus'un Duası","subtitle":"Kur'an-ı Kerim'de geçen peygamber duaları ve Hz. Yunus'un tövbe kıssası.","mottoOrQuote":{"label":"Ayet Meali","text":"Senden başka hiçbir ilah yoktur. Seni eksikliklerden uzak tutarım. Ben gerçekten nefsine zulmedenlerden oldum.","source":"Enbiya suresi, 87. ayet"}},"concepts":[{"term":"Peygamber","definition":"Yüce Allah'ın insanlar arasından seçtiği, insanlara ilahi mesajları ve emirleri ulaştırmakla görevli elçilerdir.","highlightKeyword":"seçtiği, insanlara","color":"amber"},{"term":"Dua","definition":"İnsanın tüm benliğiyle Yüce Allah'a yönelerek O'ndan istekte bulunması, yardım talep etmesi ve seslenmesidir.","highlightKeyword":"tüm benliğiyle","color":"emerald"},{"term":"Tövbe","definition":"İnsanın işlediği hatalardan ve günahlardan pişmanlık duyarak Allah'tan af dilemesi ve bir daha yapmamaya karar vermesidir.","highlightKeyword":"pişmanlık duyarak","color":"sky"},{"term":"Tevhit İnancı","definition":"Yüce Allah'ın bir ve tek olduğuna, O'ndan başka ilah bulunmadığına inanmak ve yalnızca O'na kulluk etmektir.","highlightKeyword":"bir ve tek","color":"rose"},{"term":"Tevekkül","definition":"İnsanın üzerine düşen görevleri yaptıktan sonra işin sonucunu Allah'a bırakması ve O'na güvenmesidir.","highlightKeyword":"sonucu Allah'a bırakması","color":"violet"},{"term":"Kıssa","definition":"Kur'an-ı Kerim'de yer alan, geçmişteki peygamberlerin hayatından ibret verici olayları anlatan gerçek hikayelerdir.","highlightKeyword":"ibret verici olayları","color":"orange"},{"term":"Şükür","definition":"İnsanın Yüce Allah'ın verdiği sayısız nimete karşı memnuniyetini dile getirmesi ve O'na teşekkür etmesidir.","highlightKeyword":"verdiği sayısız nimete","color":"amber"},{"term":"Hz. Yunus","definition":"Kavmini terk edip denize açılan, balığın karnındayken yaptığı samimi duayla Allah tarafından affedilen peygamberdir.","highlightKeyword":"balığın karnındayken","color":"emerald"},{"term":"Zünnun","definition":"Balık sahibi anlamına gelen ve Kur'an-ı Kerim'de Hz. Yunus için kullanılan saygı ve hitap unvanıdır.","highlightKeyword":"Balık sahibi","color":"sky"},{"term":"Pişmanlık","definition":"Yapılan yanlış bir davranışın veya hatanın ardından duyulan derin üzüntü ve durumu düzeltme isteğidir.","highlightKeyword":"derin üzüntü","color":"rose"}],"sections":[{"title":"1. Dua Kavramı ve Önemi","subtitle":"Duanın sözlük ve terim anlamı ile insan hayatındaki yeri.","themeColor":"sky","items":[{"label":"Duanın Sözlük Anlamı","text":"Dua kelimesi sözlükte çağırmak, seslenmek, istemek, yalvarmak ve yardım talep etmek gibi anlamlara gelmektedir. İnsan acizliğini hissederek Yüce Yaratıcı'ya bu şekilde yönelir.","highlightWords":["çağırmak, seslenmek","istemek, yalvarmak"]},{"label":"Duanın Terim Anlamı","text":"Terim olarak dua, insanın tüm benliğiyle Allah'a yönelerek O'ndan istekte bulunması ve dileklerini iletmesidir. Aynı zamanda verilen nimetlere karşılık Rabb'ine şükretmesidir.","highlightWords":["tüm benliğiyle","istekte bulunması"]},{"label":"İlahi Çağrı ve Karşılık","text":"Yüce Rabbimiz Kur'an-ı Kerim'de bana dua edin, duanızı kabul edeyim buyurarak inananların kendisine yönelmesine karşılık vereceğini bildirmiştir. Bu durum Allah ile kul arasındaki bağı güçlendirir.","highlightWords":["bana dua edin","duanızı kabul edeyim"]},{"label":"Peygamberlerin Duaları","text":"Peygamberler de diğer insanlar gibi birer insan olup bazen yanılgıya düşebilirler. Böyle zor anlarda hemen Allah'a (cc) dua ederek O'ndan bağışlanma ve af dilerler.","highlightWords":["yanılgıya düşebilirler","bağışlanma ve af dilerler"]}]},{"title":"2. Hz. Yunus'un Kıssası ve Duası","subtitle":"Hz. Yunus'un yaşadığı olaylar ve Enbiya suresi 87. ayet.","themeColor":"rose","items":[{"label":"Öfkeyle Ayrılış","text":"Yüce Allah'ın izni olmadan kavmini terk eden Hz. Yunus öfkelenerek halkından uzaklaşmıştır. Kendisini asla sıkıştırmayacağını sanarak oradan ayrılması onun için büyük bir imtihan olmuştur.","highlightWords":["öfkelenerek halkından"]},{"label":"Karanlıklar İçinde Sığınış","text":"Yaşadığı olaylar sonucunda balığın karnında karanlıklar içinde kalan Hz. Yunus hatasının farkına varmıştır. Senden başka hiçbir ilah yoktur diyerek Yüce Allah'a sığınmıştır.","highlightWords":["karanlıklar içinde","Senden başka hiçbir ilah yoktur"]},{"label":"Nefse Zulüm İtirafı","text":"Hz. Yunus duasında Seni eksikliklerden uzak tutarım, ben gerçekten nefsine zulmedenlerden oldum ifadelerini kullanmıştır. Bu sözler onun derin pişmanlığını açıkça göstermektedir.","highlightWords":["Seni eksikliklerden uzak","nefsine zulmedenlerden oldum"]},{"label":"Kurtuluş ve Tevhit","text":"Yaşadığı tüm zorluklara rağmen tevhit inancından asla vazgeçmeyen Hz. Yunus'un duası kabul edilmiştir. Yüce Allah onu hapsolduğu balığın karnından sağ salim kurtarmıştır.","highlightWords":["tevhit inancından","balığın karnından"]}]},{"title":"3. Kur'an-ı Kerim'de Diğer Peygamber Duaları","subtitle":"Hz. Âdem, Hz. Eyyüb ve Hz. Muhammed'in örnek duaları.","themeColor":"violet","items":[{"label":"Hz. Âdem ve Hz. Havva'nın Tövbesi","text":"Şeytanın aldatmasıyla hataya düşen Hz. Âdem ve eşi Hz. Havva büyük bir pişmanlık yaşamıştır. Ey Rabbimiz, biz kendimize zulmettik diyerek bağışlanma dilemişlerdir.","highlightWords":["büyük bir pişmanlık","Ey Rabbimiz"]},{"label":"Hz. Eyyüb'ün Şifa Duası","text":"Hz. Eyyüb de ağır hastalığından kurtulmak için Rabb'ine sığınmıştır. Şüphesiz ki ben derde uğradım, sen ise merhametlilerin en merhametlisisin diyerek şifa istemiştir.","highlightWords":["derde uğradım","merhametlilerin en merhametlisisin"]},{"label":"Hz. Muhammed'in Tevekkülü","text":"Hz. Muhammed zorluklara göğüs gererken dayanağının yalnızca Allah olduğunu belirtmiştir. Bana Allah yeter, O'ndan başka ilah yoktur diyerek yalnızca O'na tevekkül etmiştir.","highlightWords":["Bana Allah yeter"]},{"label":"Duaların Ortak Yönü","text":"Kur'an'da yer alan tüm peygamber duaları samimiyet, teslimiyet ve pişmanlık örnekleriyle doludur. İnsanlar bu duaları okuyarak kendi hayatlarına yön vermektedir.","highlightWords":["samimiyet, teslimiyet","pişmanlık örnekleriyle"]}]},{"title":"4. Etkinlikler ve Çıkarılacak İlkeler","subtitle":"Ders kitabındaki etkinlikler ve yaşamımız için çıkarılacak dersler.","themeColor":"amber","items":[{"label":"Öfke ile Hareket Etmek","text":"Hz. Yunus'un kıssasından hareketle öfke ile karar vermenin yanlış sonuçlar doğurabileceği anlaşılır. İnsan öfkelendiğinde sakinleşmeli ve sabırlı davranmalıdır.","highlightWords":["öfke ile karar","yanlış sonuçlar"]},{"label":"Yanlıştan Dönme Erdemi","text":"Yapılan bir yanlıştan duyulan pişmanlık insanı olgunlaştırır ve doğru yolu bulmasını sağlar. Hata yapmak insana mahsustur önemli olan hemen af dilemektir.","highlightWords":["duyulan pişmanlık","doğru yolu bulmasını"]},{"label":"3-2-1 Çıkış Kartları","text":"Öğrenciler ders sonunda öğrendikleri iki mesaj, akıllarında kalan bir soru ve çıkardıkları üç ilkeyi özetler. Bu yöntem öğrenmenin kalıcılığını artırır.","highlightWords":["iki mesaj","üç ilke"]},{"label":"Öz Değerlendirme Süreci","text":"Etkinlikler sonrasında kullanılan öz değerlendirme formları öğrencilerin kendi gelişimlerini izlemelerini sağlar. Böylece bireyler eksik yönlerini fark edip kapatabilir.","highlightWords":["öz değerlendirme","kendi gelişimlerini"]}]}],"comparisonTable":{"title":"Kur'an-ı Kerim'de Geçen Peygamber Duaları Tablosu","headers":["Peygamber Adı","Karşılaştığı Durum","Ettiği Dua ve İçerik"],"rows":[["Hz. Yunus","Öfkeyle kavmini terk edip balığın karnında karanlıkta kalması.","Senden başka ilah yoktur, ben nefsime zulmedenlerden oldum."],["Hz. Âdem","Şeytanın aldatmasıyla yasak meyve konusunda hataya düşmesi.","Ey Rabbimiz, biz kendimize zulmettik, bizi bağışla."],["Hz. Eyyüb","Zorlu ve uzun süren ağır bir hastalığa maruz kalması.","Şüphesiz ben derde uğradım, sen merhametlilerin en merhametlisisin."],["Hz. Muhammed","Tebliğ sürecinde karşılaştığı zorluklar ve müşrik baskıları.","Bana Allah yeter, O'ndan başka ilah yoktur, ben O'na tevekkül ettim."]]},"criticalPoints":[{"title":"Öfkenin Sonuçları","description":"Öfke ile hareket eden insanların aceleci kararlar alabileceğini ve bunun sonucunda zor durumlarla karşılaşabileceğini unutmamalıyız."},{"title":"Tövbe ve Af Dileme","description":"Hata yapmak insanlara mahsus bir durumdur; önemli olan hatayı anladığı an samimi bir şekilde Allah'tan af dilemektir."},{"title":"Zorlukta Tevekkül","description":"Başımıza gelen sıkıntılar ne kadar büyük olursa olsun, tevhit inancından ayrılmadan yalnızca Allah'a sığınmalıyız."},{"title":"Duanın Anlamı","description":"Duanın sadece kelimeleri ezberlemek değil, tüm benlikle Allah'a yönelmek ve O'ndan yardım istemek olduğunu bilmeliyiz."}],"notebookNotes":[{"groupTitle":"Dua ve Önemi","points":["Dua, insanın tüm benliğiyle Yüce Allah'a yönelerek istekte bulunmasıdır.","Yüce Allah dua edenlerin çağrısına karşılık vereceğini vadetmiştir.","Peygamberler de zor anlarında Allah'a dua ederek af dilemişlerdir."]},{"groupTitle":"Hz. Yunus'un Kıssası","points":["Hz. Yunus öfkeyle kavminden ayrılmış ve balığın karnında kalmıştır.","Balık karnındayken yaptığı dua ile tevhit inancını ve pişmanlığını dile getirmiştir.","Yüce Allah onun samimi duasını kabul ederek sıkıntıdan kurtarmıştır."]},{"groupTitle":"Peygamber Dualarından Alınacak Dersler","points":["Hata yaptığımızda Hz. Âdem gibi hemen pişman olup af dilemeliyiz.","Hastalık ve zorluk anında Hz. Eyyüb gibi sabredip Allah'tan şifa istemeliyiz.","Hayatın her anında Hz. Muhammed gibi yalnızca Allah'a güvenip tevekkül etmeliyız."]}],"footerQuote":"Samimi bir kalp ve pişmanlıkla yapılan her dua, karanlıkları aydınlığa çıkaran ilahi bir rahmet kapısıdır."}</script>
+</body>
+</html>

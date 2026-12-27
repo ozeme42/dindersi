@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4.ÜNİTE – Peygamber Olarak Hz. Muhammed — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Din Kültürü ve Ahlak Bilgisi</div>
+      <div class="title-area">
+        <div class="title-banner">4.ÜNİTE – Peygamber Olarak Hz. Muhammed</div>
+        <div class="subtitle-banner">✨ Mekke ve Medine dönemleri, hicret, savaşlar ve Nasr suresi ışığında Hz. Muhammed&#39;in peygamberlik mücadelesi.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Ayet Meali:</strong> “Ey Muhammed! Şimdi sen, sana emrolunanı açıkça ortaya koy ve Allah’a ortak koşanlara aldırış etme.” <em>(Hicr suresi, 94. ayet.)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">13 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Cahiliye Dönemi</span>
+                <div>Hz. Muhammed&#39;in peygamberliğinden önce Mekke&#39;de <mark>toplumsal yozlaşmanın</mark>, putperestliğin ve batıl inançların hâkim olduğu sosyal ve kültürel ortamdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Fetretülvahiy</span>
+                <div>İlk vahyin gelişinden sonra bir süre <mark>vahyin kesildiği</mark> ve Hz. Muhammed&#39;in yeni vahiy beklediği döneme verilen isimdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Hicret</span>
+                <div>Hz. Peygamber ve Müslümanların baskı ve zulümlerden kurtulmak amacıyla 622 yılında <mark>Mekke&#39;den Medine&#39;ye göç</mark> etmesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Muhacir</span>
+                <div>İslam&#39;ı özgürce yaşamak ve baskılardan kurtulmak için <mark>Mekke&#39;den Medine&#39;ye hicret</mark> eden Müslümanlara verilen unvandır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Ensar</span>
+                <div>Mekke&#39;den gelen muhacir kardeşlerine evlerini, mallarını ve imkânlarını açarak <mark>yardım eden Medineli Müslümanlardır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Ehlisuffe</span>
+                <div>Mescid-i Nebevi&#39;nin bitişiğinde kalan, evleri olmayan ve kendilerini <mark>ilim tahsiline adayan</mark> sahabilerdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">İsra</span>
+                <div>Hz. Muhammed&#39;in bir gece Mescid-i Haram&#39;dan Mescid-i Aksa&#39;ya götürülmesini ifade eden <mark>gece yürüyüşüdür</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Miraç</span>
+                <div>Hz. Muhammed&#39;in Mescid-i Aksa&#39;dan <mark>Allah katına yükseltilmesi</mark> olayına verilen addır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Muahat</span>
+                <div>Hz. Peygamber&#39;in Medine&#39;de toplumsal barışı sağlamak için ensar ile muhacir arasında kurduğu <mark>kardeşlik antlaşmasıdır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Suffe</span>
+                <div>Mescid-i Nebevi&#39;nin yanında kimsesiz ve ilim öğrenmek isteyen Müslümanların barındığı <mark>eğitim bölümüdür</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Hüzün Yılı</span>
+                <div>Hz. Hatice ile Ebu Talib&#39;in kısa süre arayla vefat ettiği ve Hz. Peygamber&#39;in <mark>büyük üzüntü yaşadığı</mark> yıldır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Tespih</span>
+                <div>Allah&#39;ı her türlü <mark>eksiklikten uzak tutmak</mark>, O&#39;nun yüceliğini dile getirmek ve O&#39;nu övmektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">İstiğfar</span>
+                <div>İnsanın işlediği hatalardan dolayı Allah&#39;tan <mark>bağışlanma ve af</mark> dileğinde bulunmasıdır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Hz. Muhammed&#39;in (SAV) Daveti: Mekke Dönemi</div>
+        <p class="sec-sub">İlk vahiy, gizli ve açıktan davet süreci ile Mekke dönemindeki başlıca olaylar.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>İlk Vahyin Gelişi:</strong> Hz. Muhammed, Cahiliye döneminin toplumsal yozlaşmasından uzaklaşmak için Nur Dağı&#39;ndaki <mark>Hira Mağarası</mark>&#39;nda inzivaya çekiliyordu. 610 yılı Kadir Gecesi&#39;nde Cebrail gelerek <mark>Alak suresinin ilk beş ayetini</mark> okumuş ve peygamberlik görevini tebliğ etmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Gizli Davet Süreci:</strong> Vahyin bir süre kesildiği <mark>fetretülvahiy</mark> döneminden sonra Müddessir suresinin ayetleri nazil oldu. Hz. Peygamber yakın çevresinden başlayarak İslam&#39;ı üç yıl boyunca <mark>gizli bir şekilde</mark> davet etti ve ilk Müslümanlar Erkam&#39;ın evinde toplandı.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Açıktan Davet ve Tepkiler:</strong> Peygamberliğin dördüncü yılından itibaren İslam <mark>açıktan anlatılmaya</mark> başlandı ve Safa Tepesi&#39;nden Mekkelilere seslenildi. Müşrikler çıkarlarının zedelenmesinden korkarak <mark>baskılarını artırdı</mark>, ancak Hz. Peygamber davasından asla vazgeçmedi.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Habeşistan&#39;a Hicret:</strong> Müslümanlara yönelik baskı ve işkencelerin artması üzerine Hz. Muhammed, adil bir kral olan Necaşi&#39;nin yönettiği <mark>Habeşistan&#39;a hicret</mark> izni verdi. Bu olay İslam tarihindeki <mark>ilk hicret</mark> olarak kayıtlara geçti ve Müslümanlar koruma altına alındı.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">5</div>
+                <div class="list-content"><strong>Hüzün Yılı ve Taif:</strong> Boykot yıllarının ardından Hz. Hatice ve Ebu Talib&#39;in vefat etmesiyle Hz. Peygamber büyük bir üzüntü yaşadı ve bu yıla <mark>Hüzün Yılı</mark> denildi. Davetini sürdürmek için gittiği <mark>Taif&#39;te taşlanan</mark> Hz. Peygamber, onlara beddua etmeyerek dua etti.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">6</div>
+                <div class="list-content"><strong>İsra, Miraç ve Akabe Biatleri:</strong> Zorlu geçen bu olayların ardından teselli amacıyla <mark>İsra ve Miraç</mark> mucizesi gerçekleşerek Mescid-i Aksa&#39;dan Allah katına yükselindi. Medinelilerle Akabe&#39;de yapılan biatler sonucunda Yesrib&#39;e göç yolu açıldı ve İslam için yeni bir merkez belirlendi.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Hicret</div>
+        <p class="sec-sub">Mekke&#39;den Medine&#39;ye göçün sebepleri, Sevr Mağarası yolculuğu ve sonuçları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Hicretin Sebepleri:</strong> İslamiyet&#39;in yayılmasının engellenmek istenmesi, Müslümanlara yapılan <mark>baskı ve işkencelerin</mark> artması hicreti zorunlu kıldı. Ayrıca can güvenliğinin kalmaması ve <mark>Medineli Müslümanların daveti</mark> bu kutlu göçün temel gerekçelerini oluşturdu.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Sevr Mağarası&#39;nda Gizlenme:</strong> Müşriklerin <mark>Darünnedve&#39;de</mark> Hz. Peygamber&#39;i öldürme kararı alması üzerine Mekke&#39;den çıkış emri verildi. Hz. Muhammed ve Hz. Ebu Bekir, takipçileri şaşırtmak amacıyla güneybatıdaki <mark>Sevr Mağarası&#39;na sığınarak</mark> birkaç gün burada gizlendi.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Medine&#39;ye Varış:</strong> Sevr Mağarası&#39;ndan ayrılan yolcular <mark>Kuba&#39;ya ulaştı</mark> ve burada İslam tarihinin <mark>ilk mescidi</mark> inşa edildi. Ranuna Vadisi&#39;nde ilk cuma namazı kılındıktan sonra Medine&#39;ye varıldı ve halk Hz. Peygamber&#39;i büyük bir coşkuyla karşıladı.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Hicretin Sonuçları:</strong> Hicret sayesinde İslam&#39;ın <mark>tebliğ süreci hız kazandı</mark> ve Müslümanlar baskılardan kurtulup özgürce ibadet etme imkânı buldu. Hz. Muhammed&#39;in önderliğinde Medine&#39;de <mark>İslam devletinin temelleri</mark> atıldı ve bu olay hicri takvimin başlangıcı kabul edildi.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Hz. Muhammed&#39;in (SAV) Daveti: Medine Dönemi</div>
+        <p class="sec-sub">Kardeşlik antlaşması, Mescid-i Nebevi, savaşlar, fetihler ve Veda Hutbesi.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Ensar ve Muhacir Kardeşliği:</strong> Hz. Muhammed Medine&#39;de toplumsal barışı sağlamak için muhacir ile ensar arasında <mark>muahat</mark> adı verilen kardeşliği kurdu. Bu uygulama kabilecilik anlayışını bitirerek güçlü bir dayanışma ve <mark>din kardeşliği</mark> ruhunu inşa etti.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Medine Sözleşmesi:</strong> Şehirdeki tüm inanç gruplarının hak ve özgürlüklerini <mark>güvence altına almak</mark> için <mark>Medine Sözleşmesi</mark> imzalandı. Bu sözleşme ile şehir güvenliği sağlandı ve farklı toplulukların barış içinde bir arada yaşaması amaçlandı.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Mescid-i Nebevi ve Suffe:</strong> Müslümanların ibadet etmesi ve ortak faaliyetler yürütmesi için <mark>Mescid-i Nebevi</mark> inşa edildi. Mescidin bitişiğinde yer alan <mark>Suffe</mark> bölümü ise kimsesiz ve ilim öğrenmek isteyen Ashabı<mark>suffe</mark> için bir eğitim merkezi oldu.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Mekkeli Müşriklerle Savaşlar:</strong> Müslümanlar ile müşrikler arasında <mark>Bedir, Uhud ve Hendek</mark> savaşları gerçekleşti. Müslümanlar bu <mark>savunma ve mücadele</mark> süreçlerinde büyük fedakârlıklar göstererek Medine&#39;yi ve İslam davasını korumayı başardı.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">5</div>
+                <div class="list-content"><strong>Hudeybiye ve Mekke&#39;nin Fethi:</strong> <mark>Hudeybiye Antlaşması</mark> ile müşrikler Müslümanların hukuki varlığını resmen tanıdı ve İslam barış ortamında hızla yayıldı. Antlaşmanın bozulması üzerine 630 yılında <mark>Mekke kan dökülmeden fethedildi</mark> ve putlardan temizlendi.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">6</div>
+                <div class="list-content"><strong>Veda Haccı ve Vefatı:</strong> Hicretin onuncu yılında yapılan Veda Haccı sırasında okunan <mark>Veda Hutbesi</mark> insan hakları ve evrensel ilkeleri duyurdu. Hastalığı ağırlaşan Hz. Muhammed <mark>8 Haziran 632</mark> tarihinde vefat ederek vefat ettiği yere defnedildi.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Bir Sure Öğreniyorum: Nasr Suresi</div>
+        <p class="sec-sub">Nasr suresinin anlamı, Mekke&#39;nin Fethi müjdesi ve tespih kavramı.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Nasr Suresinin Nüzulü:</strong> Nasr suresi adını ilk ayetinde geçen ve <mark>yardım anlamına gelen</mark> nasr kelimesinden alır ve <mark>Mekke&#39;nin Fethi&#39;ni müjdeler</mark>. Sure, insanların bölük bölük İslam&#39;a girdiğini bildirerek Hz. Peygamber&#39;e şükür ve istiğfarda bulunmasını emreder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Tespih ve İstiğfar Bilinci:</strong> Surede geçen <mark>tespih kavramı</mark> Allah&#39;ı eksikliklerden uzak tutmayı, hamt O&#39;nu övmeyi ifade eder. <mark>İstiğfar ise kulun</mark> işlediği hatalar için Allah&#39;tan bağışlanma dilemesi anlamına gelir ve müminlere örnek bir ibadet bilinci kazandırır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>İbadet ve Şükür Esasları:</strong> İslam&#39;ın zafer kazandığı dönemlerde <mark>kibre kapılmamak</mark> ve yalnız Allah&#39;a yönelmek gerekir. Nasr suresi, zaferin ardından Allah&#39;ı yüceltmeyi ve O&#39;ndan af dilemeyi öğreterek müminlere <mark>kulluk bilincini</mark> hatırlatır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Peygamberimizin Vefat İşareti:</strong> İslam âlimleri Nasr suresinin nüzulünü Hz. Muhammed&#39;in <mark>görevini tamamladığının</mark> ve <mark>vefatının yakın</mark> olduğunun bir işareti olarak değerlendirmiştir. Bu nedenle sure Peygamber Efendimizin ömrünün son dönemindeki ibadet yoğunluğunu artırmasını sağlamıştır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 İslam Tarihinde Mekke and Medine Dönemlerinin Kıyaslanması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Karşılaştırma Ölçütü</th><th>Mekke Dönemi</th><th>Medine Dönemi</th></tr></thead>
+              <tbody><tr><td>Temel Karakteristik</td><td>Baskı, zulüm, sabır ve tevhit inancının ilk tebliğ yıllaradır.</td><td>Devletleşme, toplumsal düzen, hukuk ve barış antlaşmaları dönemidir.</td></tr><tr><td>Müslümanların Durumu</td><td>Azınlıkta olan, işkence gören ve savunmasız bir konumdaydılar.</td><td>Örgütlenmiş, kendi şehrini savunan ve teşkilatlanan bir toplumdu.</td></tr><tr><td>İbadet ve Sosyal Hayat</td><td>İbadetler genellikle gizli yapılır ve sosyal hayatta kısıtlamalar vardı.</td><td>Mescit merkezli eğitim, ibadet, adalet ve sosyal yardımlaşma kurumsallaştı.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Hicret ve Yesrib Kavramları:</strong> Hicret, Müslümanların Mekke&#39;den Medine&#39;ye göç etmesidir; Medine&#39;nin hicretten önceki eski adı ise Yesrib&#39;dir.</div><div class="trap-card"><strong>Muhacir and Ensar Ayrımı:</strong> Mekke&#39;den Medine&#39;ye göç eden Müslümanlara muhacir, onlara evini and malını açan Medineli Müslümanlara ise ensar denir.</div><div class="trap-card"><strong>İsra and Miraç Olayı:</strong> Hz. Muhammed&#39;in Mescid-i Haram&#39;dan Mescid-i Aksa&#39;ya götürülmesi İsra, oradan Allah katına yükseltilmesi ise Miraç&#39;tır.</div><div class="trap-card"><strong>Tespih and İstiğfar Farkı:</strong> Tespih Allah&#39;ı yüceltmek ve eksik sıfatlardan tenzih etmekyken, istiğfar Allah&#39;tan bağışlanma and af dilemektir.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“İslam&#39;ın hakikatini kalbinde taşıyan her mümin, Peygamberimizin örnek ahlakıyla yaşar and insanlığa barış yayar.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"unit","header":{"grade":"7. Sınıf","courseTitle":"Din Kültürü ve Ahlak Bilgisi","unitTitle":"4.ÜNİTE – Peygamber Olarak Hz. Muhammed","title":"4.ÜNİTE – Peygamber Olarak Hz. Muhammed","subtitle":"Mekke ve Medine dönemleri, hicret, savaşlar ve Nasr suresi ışığında Hz. Muhammed'in peygamberlik mücadelesi.","mottoOrQuote":{"label":"Ayet Meali","text":"Ey Muhammed! Şimdi sen, sana emrolunanı açıkça ortaya koy ve Allah’a ortak koşanlara aldırış etme.","source":"Hicr suresi, 94. ayet."}},"concepts":[{"term":"Cahiliye Dönemi","definition":"Hz. Muhammed'in peygamberliğinden önce Mekke'de toplumsal yozlaşmanın, putperestliğin ve batıl inançların hâkim olduğu sosyal ve kültürel ortamdır.","highlightKeyword":"toplumsal yozlaşmanın","color":"amber"},{"term":"Fetretülvahiy","definition":"İlk vahyin gelişinden sonra bir süre vahyin kesildiği ve Hz. Muhammed'in yeni vahiy beklediği döneme verilen isimdir.","highlightKeyword":"vahyin kesildiği","color":"emerald"},{"term":"Hicret","definition":"Hz. Peygamber ve Müslümanların baskı ve zulümlerden kurtulmak amacıyla 622 yılında Mekke'den Medine'ye göç etmesidir.","highlightKeyword":"Mekke'den Medine'ye göç","color":"sky"},{"term":"Muhacir","definition":"İslam'ı özgürce yaşamak ve baskılardan kurtulmak için Mekke'den Medine'ye hicret eden Müslümanlara verilen unvandır.","highlightKeyword":"Mekke'den Medine'ye hicret","color":"rose"},{"term":"Ensar","definition":"Mekke'den gelen muhacir kardeşlerine evlerini, mallarını ve imkânlarını açarak yardım eden Medineli Müslümanlardır.","highlightKeyword":"yardım eden Medineli Müslümanlardır","color":"violet"},{"term":"Ehlisuffe","definition":"Mescid-i Nebevi'nin bitişiğinde kalan, evleri olmayan ve kendilerini ilim tahsiline adayan sahabilerdir.","highlightKeyword":"ilim tahsiline adayan","color":"orange"},{"term":"İsra","definition":"Hz. Muhammed'in bir gece Mescid-i Haram'dan Mescid-i Aksa'ya götürülmesini ifade eden gece yürüyüşüdür.","highlightKeyword":"gece yürüyüşüdür","color":"amber"},{"term":"Miraç","definition":"Hz. Muhammed'in Mescid-i Aksa'dan Allah katına yükseltilmesi olayına verilen addır.","highlightKeyword":"Allah katına yükseltilmesi","color":"emerald"},{"term":"Muahat","definition":"Hz. Peygamber'in Medine'de toplumsal barışı sağlamak için ensar ile muhacir arasında kurduğu kardeşlik antlaşmasıdır.","highlightKeyword":"kardeşlik antlaşmasıdır","color":"sky"},{"term":"Suffe","definition":"Mescid-i Nebevi'nin yanında kimsesiz ve ilim öğrenmek isteyen Müslümanların barındığı eğitim bölümüdür.","highlightKeyword":"eğitim bölümüdür","color":"rose"},{"term":"Hüzün Yılı","definition":"Hz. Hatice ile Ebu Talib'in kısa süre arayla vefat ettiği ve Hz. Peygamber'in büyük üzüntü yaşadığı yıldır.","highlightKeyword":"büyük üzüntü yaşadığı","color":"violet"},{"term":"Tespih","definition":"Allah'ı her türlü eksiklikten uzak tutmak, O'nun yüceliğini dile getirmek ve O'nu övmektir.","highlightKeyword":"eksiklikten uzak tutmak","color":"orange"},{"term":"İstiğfar","definition":"İnsanın işlediği hatalardan dolayı Allah'tan bağışlanma ve af dileğinde bulunmasıdır.","highlightKeyword":"bağışlanma ve af","color":"amber"}],"sections":[{"title":"1. Hz. Muhammed'in (SAV) Daveti: Mekke Dönemi","subtitle":"İlk vahiy, gizli ve açıktan davet süreci ile Mekke dönemindeki başlıca olaylar.","themeColor":"sky","items":[{"label":"İlk Vahyin Gelişi","text":"Hz. Muhammed, Cahiliye döneminin toplumsal yozlaşmasından uzaklaşmak için Nur Dağı'ndaki Hira Mağarası'nda inzivaya çekiliyordu. 610 yılı Kadir Gecesi'nde Cebrail gelerek Alak suresinin ilk beş ayetini okumuş ve peygamberlik görevini tebliğ etmiştir.","highlightWords":["Hira Mağarası","Alak suresinin ilk beş ayetini"]},{"label":"Gizli Davet Süreci","text":"Vahyin bir süre kesildiği fetretülvahiy döneminden sonra Müddessir suresinin ayetleri nazil oldu. Hz. Peygamber yakın çevresinden başlayarak İslam'ı üç yıl boyunca gizli bir şekilde davet etti ve ilk Müslümanlar Erkam'ın evinde toplandı.","highlightWords":["fetretülvahiy","gizli bir şekilde"]},{"label":"Açıktan Davet ve Tepkiler","text":"Peygamberliğin dördüncü yılından itibaren İslam açıktan anlatılmaya başlandı ve Safa Tepesi'nden Mekkelilere seslenildi. Müşrikler çıkarlarının zedelenmesinden korkarak baskılarını artırdı, ancak Hz. Peygamber davasından asla vazgeçmedi.","highlightWords":["açıktan anlatılmaya","baskılarını artırdı"]},{"label":"Habeşistan'a Hicret","text":"Müslümanlara yönelik baskı ve işkencelerin artması üzerine Hz. Muhammed, adil bir kral olan Necaşi'nin yönettiği Habeşistan'a hicret izni verdi. Bu olay İslam tarihindeki ilk hicret olarak kayıtlara geçti ve Müslümanlar koruma altına alındı.","highlightWords":["Habeşistan'a hicret","ilk hicret"]},{"label":"Hüzün Yılı ve Taif","text":"Boykot yıllarının ardından Hz. Hatice ve Ebu Talib'in vefat etmesiyle Hz. Peygamber büyük bir üzüntü yaşadı ve bu yıla Hüzün Yılı denildi. Davetini sürdürmek için gittiği Taif'te taşlanan Hz. Peygamber, onlara beddua etmeyerek dua etti.","highlightWords":["Hüzün Yılı","Taif'te taşlanan"]},{"label":"İsra, Miraç ve Akabe Biatleri","text":"Zorlu geçen bu olayların ardından teselli amacıyla İsra ve Miraç mucizesi gerçekleşerek Mescid-i Aksa'dan Allah katına yükselindi. Medinelilerle Akabe'de yapılan biatler sonucunda Yesrib'e göç yolu açıldı ve İslam için yeni bir merkez belirlendi.","highlightWords":["İsra ve Miraç"]}]},{"title":"2. Hicret","subtitle":"Mekke'den Medine'ye göçün sebepleri, Sevr Mağarası yolculuğu ve sonuçları.","themeColor":"rose","items":[{"label":"Hicretin Sebepleri","text":"İslamiyet'in yayılmasının engellenmek istenmesi, Müslümanlara yapılan baskı ve işkencelerin artması hicreti zorunlu kıldı. Ayrıca can güvenliğinin kalmaması ve Medineli Müslümanların daveti bu kutlu göçün temel gerekçelerini oluşturdu.","highlightWords":["baskı ve işkencelerin","Medineli Müslümanların daveti"]},{"label":"Sevr Mağarası'nda Gizlenme","text":"Müşriklerin Darünnedve'de Hz. Peygamber'i öldürme kararı alması üzerine Mekke'den çıkış emri verildi. Hz. Muhammed ve Hz. Ebu Bekir, takipçileri şaşırtmak amacıyla güneybatıdaki Sevr Mağarası'na sığınarak birkaç gün burada gizlendi.","highlightWords":["Darünnedve'de","Sevr Mağarası'na sığınarak"]},{"label":"Medine'ye Varış","text":"Sevr Mağarası'ndan ayrılan yolcular Kuba'ya ulaştı ve burada İslam tarihinin ilk mescidi inşa edildi. Ranuna Vadisi'nde ilk cuma namazı kılındıktan sonra Medine'ye varıldı ve halk Hz. Peygamber'i büyük bir coşkuyla karşıladı.","highlightWords":["Kuba'ya ulaştı","ilk mescidi"]},{"label":"Hicretin Sonuçları","text":"Hicret sayesinde İslam'ın tebliğ süreci hız kazandı ve Müslümanlar baskılardan kurtulup özgürce ibadet etme imkânı buldu. Hz. Muhammed'in önderliğinde Medine'de İslam devletinin temelleri atıldı ve bu olay hicri takvimin başlangıcı kabul edildi.","highlightWords":["tebliğ süreci hız kazandı","İslam devletinin temelleri"]}]},{"title":"3. Hz. Muhammed'in (SAV) Daveti: Medine Dönemi","subtitle":"Kardeşlik antlaşması, Mescid-i Nebevi, savaşlar, fetihler ve Veda Hutbesi.","themeColor":"violet","items":[{"label":"Ensar ve Muhacir Kardeşliği","text":"Hz. Muhammed Medine'de toplumsal barışı sağlamak için muhacir ile ensar arasında muahat adı verilen kardeşliği kurdu. Bu uygulama kabilecilik anlayışını bitirerek güçlü bir dayanışma ve din kardeşliği ruhunu inşa etti.","highlightWords":["muahat","din kardeşliği"]},{"label":"Medine Sözleşmesi","text":"Şehirdeki tüm inanç gruplarının hak ve özgürlüklerini güvence altına almak için Medine Sözleşmesi imzalandı. Bu sözleşme ile şehir güvenliği sağlandı ve farklı toplulukların barış içinde bir arada yaşaması amaçlandı.","highlightWords":["Medine Sözleşmesi","güvence altına almak"]},{"label":"Mescid-i Nebevi ve Suffe","text":"Müslümanların ibadet etmesi ve ortak faaliyetler yürütmesi için Mescid-i Nebevi inşa edildi. Mescidin bitişiğinde yer alan Suffe bölümü ise kimsesiz ve ilim öğrenmek isteyen Ashabısuffe için bir eğitim merkezi oldu.","highlightWords":["Mescid-i Nebevi","Suffe"]},{"label":"Mekkeli Müşriklerle Savaşlar","text":"Müslümanlar ile müşrikler arasında Bedir, Uhud ve Hendek savaşları gerçekleşti. Müslümanlar bu savunma ve mücadele süreçlerinde büyük fedakârlıklar göstererek Medine'yi ve İslam davasını korumayı başardı.","highlightWords":["Bedir, Uhud ve Hendek","savunma ve mücadele"]},{"label":"Hudeybiye ve Mekke'nin Fethi","text":"Hudeybiye Antlaşması ile müşrikler Müslümanların hukuki varlığını resmen tanıdı ve İslam barış ortamında hızla yayıldı. Antlaşmanın bozulması üzerine 630 yılında Mekke kan dökülmeden fethedildi ve putlardan temizlendi.","highlightWords":["Hudeybiye Antlaşması","Mekke kan dökülmeden fethedildi"]},{"label":"Veda Haccı ve Vefatı","text":"Hicretin onuncu yılında yapılan Veda Haccı sırasında okunan Veda Hutbesi insan hakları ve evrensel ilkeleri duyurdu. Hastalığı ağırlaşan Hz. Muhammed 8 Haziran 632 tarihinde vefat ederek vefat ettiği yere defnedildi.","highlightWords":["Veda Hutbesi","8 Haziran 632"]}]},{"title":"4. Bir Sure Öğreniyorum: Nasr Suresi","subtitle":"Nasr suresinin anlamı, Mekke'nin Fethi müjdesi ve tespih kavramı.","themeColor":"amber","items":[{"label":"Nasr Suresinin Nüzulü","text":"Nasr suresi adını ilk ayetinde geçen ve yardım anlamına gelen nasr kelimesinden alır ve Mekke'nin Fethi'ni müjdeler. Sure, insanların bölük bölük İslam'a girdiğini bildirerek Hz. Peygamber'e şükür ve istiğfarda bulunmasını emreder.","highlightWords":["yardım anlamına gelen","Mekke'nin Fethi'ni müjdeler"]},{"label":"Tespih ve İstiğfar Bilinci","text":"Surede geçen tespih kavramı Allah'ı eksikliklerden uzak tutmayı, hamt O'nu övmeyi ifade eder. İstiğfar ise kulun işlediği hatalar için Allah'tan bağışlanma dilemesi anlamına gelir ve müminlere örnek bir ibadet bilinci kazandırır.","highlightWords":["tespih kavramı","İstiğfar ise kulun"]},{"label":"İbadet ve Şükür Esasları","text":"İslam'ın zafer kazandığı dönemlerde kibre kapılmamak ve yalnız Allah'a yönelmek gerekir. Nasr suresi, zaferin ardından Allah'ı yüceltmeyi ve O'ndan af dilemeyi öğreterek müminlere kulluk bilincini hatırlatır.","highlightWords":["kibre kapılmamak","kulluk bilincini"]},{"label":"Peygamberimizin Vefat İşareti","text":"İslam âlimleri Nasr suresinin nüzulünü Hz. Muhammed'in görevini tamamladığının ve vefatının yakın olduğunun bir işareti olarak değerlendirmiştir. Bu nedenle sure Peygamber Efendimizin ömrünün son dönemindeki ibadet yoğunluğunu artırmasını sağlamıştır.","highlightWords":["görevini tamamladığının","vefatının yakın"]}]}],"comparisonTable":{"title":"İslam Tarihinde Mekke and Medine Dönemlerinin Kıyaslanması","headers":["Karşılaştırma Ölçütü","Mekke Dönemi","Medine Dönemi"],"rows":[["Temel Karakteristik","Baskı, zulüm, sabır ve tevhit inancının ilk tebliğ yıllaradır.","Devletleşme, toplumsal düzen, hukuk ve barış antlaşmaları dönemidir."],["Müslümanların Durumu","Azınlıkta olan, işkence gören ve savunmasız bir konumdaydılar.","Örgütlenmiş, kendi şehrini savunan ve teşkilatlanan bir toplumdu."],["İbadet ve Sosyal Hayat","İbadetler genellikle gizli yapılır ve sosyal hayatta kısıtlamalar vardı.","Mescit merkezli eğitim, ibadet, adalet ve sosyal yardımlaşma kurumsallaştı."]]},"criticalPoints":[{"title":"Hicret ve Yesrib Kavramları","description":"Hicret, Müslümanların Mekke'den Medine'ye göç etmesidir; Medine'nin hicretten önceki eski adı ise Yesrib'dir."},{"title":"Muhacir and Ensar Ayrımı","description":"Mekke'den Medine'ye göç eden Müslümanlara muhacir, onlara evini and malını açan Medineli Müslümanlara ise ensar denir."},{"title":"İsra and Miraç Olayı","description":"Hz. Muhammed'in Mescid-i Haram'dan Mescid-i Aksa'ya götürülmesi İsra, oradan Allah katına yükseltilmesi ise Miraç'tır."},{"title":"Tespih and İstiğfar Farkı","description":"Tespih Allah'ı yüceltmek ve eksik sıfatlardan tenzih etmekyken, istiğfar Allah'tan bağışlanma and af dilemektir."}],"notebookNotes":[{"groupTitle":"Mekke Dönemi Notları","points":["Hz. Muhammed'e ilk vahiy 610 yılında Hira Mağarası'nda Alak suresinin ilk beş ayetiyle gelmiştir.","İslam'a ilk yıllarda gizli davet edilmis, ilk Müslümanlar Darülerkâm'da toplanmıştır.","Baskıların artması üzerine ilk hicret 615 yılında Habeşistan'a gerçekleştirilmiştir."]},{"groupTitle":"Hicret ve Medine Dönemi Notları","points":["Hicret, 622 yılında Mekke'den Medine'ye gerçekleştirilmiş olup hicri takvimin başlangıcı kabul edilmiştir.","Medine'de muhacir ile ensar arasında muahat adı verilen kardeşlik bağı kurulmuştur.","Mescid-i Nebevi inşa edilmiş and yanındaki Suffe bölümünde Ehlisuffe adı verilen sahabeler eğitim görmüştür."]},{"groupTitle":"Savaşlar ve Veda Hutbesi Notları","points":["Mekkeli müşriklerle Bedir, Uhud and Hendek savaşları yapılmıştır.","Hudeybiye Antlaşması ile müşrikler Müslümanların hukuki varlığını resmen tanımıştır.","Veda Hutbesi'nde evrensel mesajlar verilmiş, insan hakları and kul hakları güvence altına alınmıştır."]}],"footerQuote":"İslam'ın hakikatini kalbinde taşıyan her mümin, Peygamberimizin örnek ahlakıyla yaşar and insanlığa barış yayar."}</script>
+</body>
+</html>

@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4.ÜNİTE İSLAM VE GÜNLÜK HAYAT — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Temel Dini Bilgiler 2</div>
+      <div class="title-area">
+        <div class="title-banner">4.ÜNİTE İSLAM VE GÜNLÜK HAYAT</div>
+        <div class="subtitle-banner">✨ İslam ahlakının özü, dostluk, şükür, kul hakkı ve Esmayühüsna ilkeleriyle günlük hayatı güzelleştirme rehberi.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Hadis-i Şerif:</strong> “Ben ancak güzel ahlakı tamamlamak için gönderildim.” <em>(İmam Malik, Hüsnü’l-hulk, 1.)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">12 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Edep</span>
+                <div>Toplumun iyi kabul ettiği davranışlarda bulunmak, görgülü ve <mark>erdemli olmak</mark> demektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Hayâ</span>
+                <div>Kişinin çirkin davranışlardan rahatsız olup onları terk etmesi ve <mark>utanma duyarak</mark> sıkıntı duymasıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Adabımuaşeret</span>
+                <div>Toplum içinde uyulması gereken <mark>görgü kuralları</mark> ve karşılıklı ilişkilerde nezaket esaslarıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Şükür</span>
+                <div>Allah’ın verdiği sayısız nimetin O’nun sonsuz ikramı olduğunu fark ederek <mark>kalp, dil ve beden</mark> ile teşekkür etmektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Kul Hakkı</span>
+                <div>İnsanın diğer insanlarla olan ilişkilerinde onların malına, canına ve onuruna karşı <mark>sorumluluklarını</mark> ifade eder.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Müflis</span>
+                <div>Kıyamet gününde ibadetleri olsa bile başkalarının haklarını ihlal ettiği için <mark>iyilikleri tükenen</mark> kimsedir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Takva</span>
+                <div>Yüce Allah’a karşı gelmekten <mark>sakınmak</mark>, emirlerine uyup yasaklarından kaçınarak duyarlı bir hayat yaşamaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Afüv</span>
+                <div>Yüce Allah’ın kullarını <mark>kolaylıkla affeden</mark>, günahların bütün izlerini silen ve cezalarını kaldıran güzel ismidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Şekur</span>
+                <div>Yüce Allah’ın kullarının güzel amellerine çokça <mark>mükâfat veren</mark> ve şükürlerini karşılıksız bırakmayan ismidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Rauf</span>
+                <div>Yüce Allah’ın son derece <mark>şefkatli ve merhametli</mark> olduğunu, bütün varlıkları rahmetiyle kuşattığını belirten ismidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">İnfak</span>
+                <div>Müslümanın Allah’ın rızasını kazanmak için maddi imkânlarını ihtiyaç sahipleriyle <mark>paylaşmasıdır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Adalet</span>
+                <div>Her şeyi yerli yerine koymayı, <mark>hak sahibine hakkını</mark> eksiksiz vermeyi ve dengeli bir tavra sahip olmayı ifade eder.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. İslam Ahlakının Özü: Edep ve Hayâ</div>
+        <p class="sec-sub">Edep ve hayâ kavramlarının anlamı, Peygamberimizin örnekliği ve toplum hayatındaki yeri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Edep ve Hayânın Önemi:</strong> İslam ahlakının özünde <mark>edep ve hayâ</mark> kavramları yer alır. Edep kişinin <mark>niyet, söz ve davranışlarının</mark> güzel olmasını sağlarken hayâ ise çirkin işlerden uzak durma bilinci kazandırır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Peygamberimizin Örnekliği:</strong> Peygamber Efendimiz edep ve hayâ konusunda bizim için <mark>en güzel örnektir</mark>. O, hayatı boyunca <mark>kaba sözden uzak</mark> durmuş, merhamet ve dürüstlük gibi erdemleri en güzel şekilde yaşamıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Hayânın İmanla Bağı:</strong> Hz. Peygamber iman ile hayâ arasında doğrudan bir bağ kurarak hayânın <mark>imandan bir parça</mark> olduğunu belirtmiştir. Hayâ perdesi yırtılan kimselerde <mark>utanma duygusu</mark> kaybolur ve her türlü fenalık görülebilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Adabımuaşeret Kuralları:</strong> Toplum içinde huzurlu yaşamak için bazı <mark>adabımuaşeret kurallarına</mark> uymak gerekir. Büyüklere saygı göstermek, misafirleri güler yüzle ağırlamak ve çevreye zarar vermemek <mark>İslam edebinin</mark> gereğidir.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Dostluk ve Arkadaşlık</div>
+        <p class="sec-sub">İyi dost seçimi, kardeşlik bilinci ve Müslümanların birbirleriyle olan ilişkileri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Dostluk ve Sosyal Hayat:</strong> İnsan yaratılışı gereği hayatını bir <mark>topluluk içinde</mark> sürdürür ve güven duyacağı dostlara ihtiyaç duyar. Sağlam <mark>dostluk bağları</mark> toplumun geleceğe güvenle yürümesini sağlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>İslam Kardeşliği:</strong> Kur’an-ı Kerim’de <mark>müminlerin ancak kardeş</mark> olduğu vurgulanmıştır. Müslümanlar birbirlerini <mark>Allah için</mark> sever ve Peygamberimizin öğrettiği gibi kendisi için istediğini kardeşi için de ister.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Dost Seçiminin Önemi:</strong> Dost insanı iyiliğe götürebileceği gibi kötülüğe de sürükleyebilir. Kişi <mark>dostunun dini</mark> üzere yaşayacağı için arkadaşlarını <mark>iyi seçmeli</mark> ve iyilik ile takva üzere yardımlaşmalıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Zor Durumlarda Dayanışma:</strong> İslam tarihi Medineli ensar ile Mekkeli muhacirler arasındaki eşsiz <mark>kardeşlik örnekleriyle</mark> doludur. Gerçek dostlar zor anlarda bile kardeşlerini <mark>kendi nefislerine</mark> tercih ederler.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Nimetlerin Kadrini Bilmek: Şükür</div>
+        <p class="sec-sub">Allah’ın verdiği nimetlere şükretme bilinci ve ibadetlerle şükrün ifadesi.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Şükrün Anlamı:</strong> Şükür, Allah’ın verdiği <mark>sayısız nimetin</mark> O’nun sonsuz ikramı olduğunu fark ederek <mark>kalp, dil ve beden</mark> ile teşekkür etmektir. Namaz ve oruç gibi ibadetler şükrün en somut ifadesidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Nimetlerin Artması:</strong> Yüce Allah kim şükrederse <mark>nimetlerini artıracağını</mark> Kur’an-ı Kerim’de müjdelemiştir. Nimeti vereni unutup <mark>nankörlük etmek</mark> ise nimetin bereketini ortadan kaldırır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>İnsanlara Teşekkür:</strong> Müslüman sadece Allah’a şükretmekle kalmaz, iyiliğini gördüğü <mark>insanlara da teşekkür</mark> eder. Peygamberimiz insanlara teşekkür etmeyen kimsenin Allah’a da şükretmeyeceğini bildirmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Sabır ve Şükür Dengesi:</strong> Mümin sevindirici bir işle karşılaşınca <mark>şükreder, üzücü</mark> bir durumla karşılaşınca <mark>sabreder</mark>. Her iki durum da mümin için hayırlı bir kazanç vesilesidir.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Kul Hakkını Gözetmek</div>
+        <p class="sec-sub">Adalet bilinci, kul hakkının önemi ve toplumsal yaşamda haklara riayet etme.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Kul Hakkının Tanımı:</strong> Kul hakkı insanın diğer insanlarla olan ilişkilerinde onların <mark>malına, canına</mark> ve onuruna zarar vermemesini gerektirir. İslam <mark>adaleti</mark> esas alarak herkesin hakkını korumayı amaçlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Asıl Müflis Durumu:</strong> Peygamberimiz kul hakkı yiyen ve kıyamet günü iyilikleri tükenip başkalarının günahları üzerine yüklenen kimseyi <mark>asıl müflis</mark> olarak tanımlamıştır. Bu durum kul hakkının ne kadar tehlikeli olduğunu gösterir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Çevre ve Hayvan Hakları:</strong> Kul hakkı sadece insanlarla sınırlı değildir; <mark>hayvanların ve doğanın</mark> da üzerimizde hakları vardır. Yolları kirletmemek ve hayvanlara eziyet etmemek <mark>kul hakkı bilincinin</mark> gereğidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Helalleşmenin Önemi:</strong> İşlenen kul haklarından kurtulmak için sadece <mark>tövbe etmek yetmez</mark>; hak sahibinden mutlaka <mark>helallik alınmalıdır</mark>. Peygamberimiz vefatından önce bile ashabına haklarını sormuştur.</div>
+              </div>
+        </div>
+      </section><section class="box box-green">
+        <div class="box-title">📌 5. Esmayıhüsnayı Tanıyorum</div>
+        <p class="sec-sub">Yüce Allah’ın Afüv, Şekur ve Rauf isimlerinin anlamları ve hayata yansımaları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>el-Afüv İsmi:</strong> Afüv ismi Yüce Allah’ın kullarını <mark>kolaylıkla affettiğini</mark> ve günahların izlerini silerek cezaları kaldırdığını ifade eder. Bu ismi bilen mümin <mark>ümitsizliğe düşmez</mark> ve başkalarını affeder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>eş-Şekûr İsmi:</strong> Şekur ismi Allah’ın kullarının güzel amellerine <mark>çokça mükâfat</mark> verdiğini ve en küçük iyiliği bile <mark>karşılıksız bırakmadığını</mark> belirtir. Mümin bu bilinçle her an şükür halinde olur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>er-Raûf İsmi:</strong> Rauf ismi Allah’ın son derece <mark>şefkatli ve merhametli</mark> olduğunu, bütün varlıkları rahmetiyle kuşattığını gösterir. Müslüman bu şefkati örnek alarak çevresine <mark>merhametle yaklaşır</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>Güzel İsimlerin Bilinci:</strong> Yüce Allah’ı <mark>güzel isimleriyle tanımak</mark> insanın O’na olan <mark>güvenini artırır</mark>. Bu isimlerin anlamını kavrayan kimse hem ibadetlerinde titiz olur hem de ahlakını güzelleştirir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 İslam Ahlakında Hak ve Şükür Dengesi</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Karşılaştırma Ölçütü</th><th>Allah Hakları ve Şükrü</th><th>Kul Hakları ve Adaleti</th></tr></thead>
+              <tbody><tr><td>Temel Odak Noktası</td><td>Yüce Allah’a ibadet etmek ve O’nun verdiği nimetlere kalpten şükretmektir.</td><td>İnsanların malına, canına ve onuruna zarar vermeden adil davranmaktır.</td></tr><tr><td>Hataların Telafisi</td><td>Samimi bir tövbe ve istiğfar ile Yüce Allah’tan af dilemek yeterlidir.</td><td>Tövbe etmenin yanı sıra hak sahibinden mutlaka helallik alınmalıdır.</td></tr><tr><td>İbadet Boyutu</td><td>Namaz, oruç, hac ve zekât gibi temel ibadetlerle doğrudan yerine getirilir.</td><td>Güzel ahlak, dürüstlük, kimseyi incitmeme ve haklara riayet etme ile sağlanır.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Edep ile Hayâ Farkı:</strong> Edep toplumun iyi kabul ettiği güzel davranışlarda bulunma erdemiyken, hayâ çirkin işlerden utanç duyup onları terk etme bilincidir.</div><div class="trap-card"><strong>Şükür ile Teşekkür İlişkisi:</strong> Yüce Allah’a yapılan teşekkür şükür olarak adlandırılırken insanlara yapılan teşekkür ahlaki bir sorumluluktur ve Allah’a şükrün bir gereğidir.</div><div class="trap-card"><strong>Kul Hakkında Tövbe Yeterliliği:</strong> Günah işleyen kişi Allah’a tövbe ederek bağışlanma diler ancak kul hakkından kurtulmak için mutlaka hak sahibinden helallik alması şarttır.</div><div class="trap-card"><strong>Afüv ve Gaffar İsimleri:</strong> Gaffar ismi günahları örtüp kapatırken Afüv ismi günahların izlerini tamamen silerek cezayı ortadan kaldırma anlamı taşır.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Edep ve hayâ ile süslenen, kul hakkına riayet eden ve nimetlere şükreden mümin iki cihanda huzur bulur.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"unit","header":{"grade":"7. Sınıf","courseTitle":"Temel Dini Bilgiler 2","unitTitle":"4.ÜNİTE İSLAM VE GÜNLÜK HAYAT","title":"4.ÜNİTE İSLAM VE GÜNLÜK HAYAT","subtitle":"İslam ahlakının özü, dostluk, şükür, kul hakkı ve Esmayühüsna ilkeleriyle günlük hayatı güzelleştirme rehberi.","mottoOrQuote":{"label":"Hadis-i Şerif","text":"Ben ancak güzel ahlakı tamamlamak için gönderildim.","source":"İmam Malik, Hüsnü’l-hulk, 1."}},"concepts":[{"term":"Edep","definition":"Toplumun iyi kabul ettiği davranışlarda bulunmak, görgülü ve erdemli olmak demektir.","highlightKeyword":"erdemli olmak","color":"amber"},{"term":"Hayâ","definition":"Kişinin çirkin davranışlardan rahatsız olup onları terk etmesi ve utanma duyarak sıkıntı duymasıdır.","highlightKeyword":"utanma duyarak","color":"emerald"},{"term":"Adabımuaşeret","definition":"Toplum içinde uyulması gereken görgü kuralları ve karşılıklı ilişkilerde nezaket esaslarıdır.","highlightKeyword":"görgü kuralları","color":"sky"},{"term":"Şükür","definition":"Allah’ın verdiği sayısız nimetin O’nun sonsuz ikramı olduğunu fark ederek kalp, dil ve beden ile teşekkür etmektir.","highlightKeyword":"kalp, dil ve beden","color":"rose"},{"term":"Kul Hakkı","definition":"İnsanın diğer insanlarla olan ilişkilerinde onların malına, canına ve onuruna karşı sorumluluklarını ifade eder.","highlightKeyword":"sorumluluklarını","color":"violet"},{"term":"Müflis","definition":"Kıyamet gününde ibadetleri olsa bile başkalarının haklarını ihlal ettiği için iyilikleri tükenen kimsedir.","highlightKeyword":"iyilikleri tükenen","color":"orange"},{"term":"Takva","definition":"Yüce Allah’a karşı gelmekten sakınmak, emirlerine uyup yasaklarından kaçınarak duyarlı bir hayat yaşamaktır.","highlightKeyword":"sakınmak","color":"amber"},{"term":"Afüv","definition":"Yüce Allah’ın kullarını kolaylıkla affeden, günahların bütün izlerini silen ve cezalarını kaldıran güzel ismidir.","highlightKeyword":"kolaylıkla affeden","color":"emerald"},{"term":"Şekur","definition":"Yüce Allah’ın kullarının güzel amellerine çokça mükâfat veren ve şükürlerini karşılıksız bırakmayan ismidir.","highlightKeyword":"mükâfat veren","color":"sky"},{"term":"Rauf","definition":"Yüce Allah’ın son derece şefkatli ve merhametli olduğunu, bütün varlıkları rahmetiyle kuşattığını belirten ismidir.","highlightKeyword":"şefkatli ve merhametli","color":"rose"},{"term":"İnfak","definition":"Müslümanın Allah’ın rızasını kazanmak için maddi imkânlarını ihtiyaç sahipleriyle paylaşmasıdır.","highlightKeyword":"paylaşmasıdır","color":"violet"},{"term":"Adalet","definition":"Her şeyi yerli yerine koymayı, hak sahibine hakkını eksiksiz vermeyi ve dengeli bir tavra sahip olmayı ifade eder.","highlightKeyword":"hak sahibine hakkını","color":"orange"}],"sections":[{"title":"1. İslam Ahlakının Özü: Edep ve Hayâ","subtitle":"Edep ve hayâ kavramlarının anlamı, Peygamberimizin örnekliği ve toplum hayatındaki yeri.","themeColor":"sky","items":[{"label":"Edep ve Hayânın Önemi","text":"İslam ahlakının özünde edep ve hayâ kavramları yer alır. Edep kişinin niyet, söz ve davranışlarının güzel olmasını sağlarken hayâ ise çirkin işlerden uzak durma bilinci kazandırır.","highlightWords":["edep ve hayâ","niyet, söz ve davranışlarının"]},{"label":"Peygamberimizin Örnekliği","text":"Peygamber Efendimiz edep ve hayâ konusunda bizim için en güzel örnektir. O, hayatı boyunca kaba sözden uzak durmuş, merhamet ve dürüstlük gibi erdemleri en güzel şekilde yaşamıştır.","highlightWords":["en güzel örnektir","kaba sözden uzak"]},{"label":"Hayânın İmanla Bağı","text":"Hz. Peygamber iman ile hayâ arasında doğrudan bir bağ kurarak hayânın imandan bir parça olduğunu belirtmiştir. Hayâ perdesi yırtılan kimselerde utanma duygusu kaybolur ve her türlü fenalık görülebilir.","highlightWords":["imandan bir parça","utanma duygusu"]},{"label":"Adabımuaşeret Kuralları","text":"Toplum içinde huzurlu yaşamak için bazı adabımuaşeret kurallarına uymak gerekir. Büyüklere saygı göstermek, misafirleri güler yüzle ağırlamak ve çevreye zarar vermemek İslam edebinin gereğidir.","highlightWords":["adabımuaşeret kurallarına","İslam edebinin"]}]},{"title":"2. Dostluk ve Arkadaşlık","subtitle":"İyi dost seçimi, kardeşlik bilinci ve Müslümanların birbirleriyle olan ilişkileri.","themeColor":"rose","items":[{"label":"Dostluk ve Sosyal Hayat","text":"İnsan yaratılışı gereği hayatını bir topluluk içinde sürdürür ve güven duyacağı dostlara ihtiyaç duyar. Sağlam dostluk bağları toplumun geleceğe güvenle yürümesini sağlar.","highlightWords":["topluluk içinde","dostluk bağları"]},{"label":"İslam Kardeşliği","text":"Kur’an-ı Kerim’de müminlerin ancak kardeş olduğu vurgulanmıştır. Müslümanlar birbirlerini Allah için sever ve Peygamberimizin öğrettiği gibi kendisi için istediğini kardeşi için de ister.","highlightWords":["müminlerin ancak kardeş","Allah için"]},{"label":"Dost Seçiminin Önemi","text":"Dost insanı iyiliğe götürebileceği gibi kötülüğe de sürükleyebilir. Kişi dostunun dini üzere yaşayacağı için arkadaşlarını iyi seçmeli ve iyilik ile takva üzere yardımlaşmalıdır.","highlightWords":["dostunun dini","iyi seçmeli"]},{"label":"Zor Durumlarda Dayanışma","text":"İslam tarihi Medineli ensar ile Mekkeli muhacirler arasındaki eşsiz kardeşlik örnekleriyle doludur. Gerçek dostlar zor anlarda bile kardeşlerini kendi nefislerine tercih ederler.","highlightWords":["kardeşlik örnekleriyle","kendi nefislerine"]}]},{"title":"3. Nimetlerin Kadrini Bilmek: Şükür","subtitle":"Allah’ın verdiği nimetlere şükretme bilinci ve ibadetlerle şükrün ifadesi.","themeColor":"violet","items":[{"label":"Şükrün Anlamı","text":"Şükür, Allah’ın verdiği sayısız nimetin O’nun sonsuz ikramı olduğunu fark ederek kalp, dil ve beden ile teşekkür etmektir. Namaz ve oruç gibi ibadetler şükrün en somut ifadesidir.","highlightWords":["sayısız nimetin","kalp, dil ve beden"]},{"label":"Nimetlerin Artması","text":"Yüce Allah kim şükrederse nimetlerini artıracağını Kur’an-ı Kerim’de müjdelemiştir. Nimeti vereni unutup nankörlük etmek ise nimetin bereketini ortadan kaldırır.","highlightWords":["nimetlerini artıracağını","nankörlük etmek"]},{"label":"İnsanlara Teşekkür","text":"Müslüman sadece Allah’a şükretmekle kalmaz, iyiliğini gördüğü insanlara da teşekkür eder. Peygamberimiz insanlara teşekkür etmeyen kimsenin Allah’a da şükretmeyeceğini bildirmiştir.","highlightWords":["insanlara da teşekkür"]},{"label":"Sabır ve Şükür Dengesi","text":"Mümin sevindirici bir işle karşılaşınca şükreder, üzücü bir durumla karşılaşınca sabreder. Her iki durum da mümin için hayırlı bir kazanç vesilesidir.","highlightWords":["şükreder, üzücü","sabreder"]}]},{"title":"4. Kul Hakkını Gözetmek","subtitle":"Adalet bilinci, kul hakkının önemi ve toplumsal yaşamda haklara riayet etme.","themeColor":"amber","items":[{"label":"Kul Hakkının Tanımı","text":"Kul hakkı insanın diğer insanlarla olan ilişkilerinde onların malına, canına ve onuruna zarar vermemesini gerektirir. İslam adaleti esas alarak herkesin hakkını korumayı amaçlar.","highlightWords":["malına, canına","adaleti"]},{"label":"Asıl Müflis Durumu","text":"Peygamberimiz kul hakkı yiyen ve kıyamet günü iyilikleri tükenip başkalarının günahları üzerine yüklenen kimseyi asıl müflis olarak tanımlamıştır. Bu durum kul hakkının ne kadar tehlikeli olduğunu gösterir.","highlightWords":["asıl müflis"]},{"label":"Çevre ve Hayvan Hakları","text":"Kul hakkı sadece insanlarla sınırlı değildir; hayvanların ve doğanın da üzerimizde hakları vardır. Yolları kirletmemek ve hayvanlara eziyet etmemek kul hakkı bilincinin gereğidir.","highlightWords":["hayvanların ve doğanın","kul hakkı bilincinin"]},{"label":"Helalleşmenin Önemi","text":"İşlenen kul haklarından kurtulmak için sadece tövbe etmek yetmez; hak sahibinden mutlaka helallik alınmalıdır. Peygamberimiz vefatından önce bile ashabına haklarını sormuştur.","highlightWords":["tövbe etmek yetmez","helallik alınmalıdır"]}]},{"title":"5. Esmayıhüsnayı Tanıyorum","subtitle":"Yüce Allah’ın Afüv, Şekur ve Rauf isimlerinin anlamları ve hayata yansımaları.","themeColor":"emerald","items":[{"label":"el-Afüv İsmi","text":"Afüv ismi Yüce Allah’ın kullarını kolaylıkla affettiğini ve günahların izlerini silerek cezaları kaldırdığını ifade eder. Bu ismi bilen mümin ümitsizliğe düşmez ve başkalarını affeder.","highlightWords":["kolaylıkla affettiğini","ümitsizliğe düşmez"]},{"label":"eş-Şekûr İsmi","text":"Şekur ismi Allah’ın kullarının güzel amellerine çokça mükâfat verdiğini ve en küçük iyiliği bile karşılıksız bırakmadığını belirtir. Mümin bu bilinçle her an şükür halinde olur.","highlightWords":["çokça mükâfat","karşılıksız bırakmadığını"]},{"label":"er-Raûf İsmi","text":"Rauf ismi Allah’ın son derece şefkatli ve merhametli olduğunu, bütün varlıkları rahmetiyle kuşattığını gösterir. Müslüman bu şefkati örnek alarak çevresine merhametle yaklaşır.","highlightWords":["şefkatli ve merhametli","merhametle yaklaşır"]},{"label":"Güzel İsimlerin Bilinci","text":"Yüce Allah’ı güzel isimleriyle tanımak insanın O’na olan güvenini artırır. Bu isimlerin anlamını kavrayan kimse hem ibadetlerinde titiz olur hem de ahlakını güzelleştirir.","highlightWords":["güzel isimleriyle tanımak","güvenini artırır"]}]}],"comparisonTable":{"title":"İslam Ahlakında Hak ve Şükür Dengesi","headers":["Karşılaştırma Ölçütü","Allah Hakları ve Şükrü","Kul Hakları ve Adaleti"],"rows":[["Temel Odak Noktası","Yüce Allah’a ibadet etmek ve O’nun verdiği nimetlere kalpten şükretmektir.","İnsanların malına, canına ve onuruna zarar vermeden adil davranmaktır."],["Hataların Telafisi","Samimi bir tövbe ve istiğfar ile Yüce Allah’tan af dilemek yeterlidir.","Tövbe etmenin yanı sıra hak sahibinden mutlaka helallik alınmalıdır."],["İbadet Boyutu","Namaz, oruç, hac ve zekât gibi temel ibadetlerle doğrudan yerine getirilir.","Güzel ahlak, dürüstlük, kimseyi incitmeme ve haklara riayet etme ile sağlanır."]]},"criticalPoints":[{"title":"Edep ile Hayâ Farkı","description":"Edep toplumun iyi kabul ettiği güzel davranışlarda bulunma erdemiyken, hayâ çirkin işlerden utanç duyup onları terk etme bilincidir."},{"title":"Şükür ile Teşekkür İlişkisi","description":"Yüce Allah’a yapılan teşekkür şükür olarak adlandırılırken insanlara yapılan teşekkür ahlaki bir sorumluluktur ve Allah’a şükrün bir gereğidir."},{"title":"Kul Hakkında Tövbe Yeterliliği","description":"Günah işleyen kişi Allah’a tövbe ederek bağışlanma diler ancak kul hakkından kurtulmak için mutlaka hak sahibinden helallik alması şarttır."},{"title":"Afüv ve Gaffar İsimleri","description":"Gaffar ismi günahları örtüp kapatırken Afüv ismi günahların izlerini tamamen silerek cezayı ortadan kaldırma anlamı taşır."}],"notebookNotes":[{"groupTitle":"Edep ve Hayâ Notları","points":["İslam ahlakının özünü edep ve hayâ kavramları oluşturur.","Peygamber Efendimiz edep ve hayâ konusunda bizim en güzel rehberimizdir.","Hayâ imandan bir parçadır ve insanı kötülüklerden korur."]},{"groupTitle":"Dostluk ve Şükür Notları","points":["Müminler kardeştir ve dostlarımızı Allah rızası gözeterek seçmeliyiz.","Yüce Allah’ın verdiği nimetlere şükretmek inancımızın gereğidir.","İnsanlara teşekkür etmeyen kimse Allah’a da şükretmiş sayılmaz."]},{"groupTitle":"Kul Hakkı ve Esmayühüsna Notları","points":["Kul hakkına giren kimse ahirette müflis duruma düşebilir.","Kul hakkından kurtulmak için tövbe edip hak sahibiyle helalleşmeliyiz.","Afüv, Şekur ve Rauf isimleri Allah’ın merhametini ve cömertliğini gösterir."]}],"footerQuote":"Edep ve hayâ ile süslenen, kul hakkına riayet eden ve nimetlere şükreden mümin iki cihanda huzur bulur."}</script>
+</body>
+</html>

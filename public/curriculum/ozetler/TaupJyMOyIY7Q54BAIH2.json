@@ -1,0 +1,317 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "topic",
+    "header": {
+      "grade": "8. Sınıf",
+      "courseTitle": "Peygamberimizin Hayatı",
+      "unitTitle": "4. ÜNİTE En Güzel Örnek Peygamberimiz",
+      "title": "3. Peygamberimizin Hayatında Sadelik",
+      "subtitle": "Hz. Muhammed'in (s.a.v.) mütevazı yaşam tarzı, örnek ahlakı ve sadelik anlayışı.",
+      "mottoOrQuote": {
+        "label": "Hadis-i Şerif",
+        "text": "Dünya ile benim misalim, bir ağacın altında gölgelenip sonra yoluna devam eden yolcu gibidir.",
+        "source": "Tirmizi, Zühd, 44."
+      }
+    },
+    "concepts": [
+      {
+        "term": "Sadelik",
+        "definition": "İnsanların gösterişten uzak, doğal, ölçülü ve mütevazı bir yaşam sürmesini ifade eden ahlaki bir değerdir.",
+        "highlightKeyword": "mütevazı bir yaşam",
+        "color": "amber"
+      },
+      {
+        "term": "Tevazu",
+        "definition": "Kişinin alçakgönüllü olması, büyüklük taslamaması ve insanlara karşı daima hoşgörülü yaklaşması demektir.",
+        "highlightKeyword": "alçakgönüllü olması",
+        "color": "emerald"
+      },
+      {
+        "term": "İsraf",
+        "definition": "Kaynakların, malların ve zamanın gereksiz yere, ölçüsüz ve savurganca harcanarak tüketilmesidir.",
+        "highlightKeyword": "savurganca harcanarak",
+        "color": "sky"
+      },
+      {
+        "term": "Kanaat",
+        "definition": "Sahip olunan imkanlarla yetinmek, eldekilerden memnun olmak ve açgözlülükten kaçınmaktır.",
+        "highlightKeyword": "sahip olunan imkanlarla yetinmek",
+        "color": "rose"
+      },
+      {
+        "term": "Zühd",
+        "definition": "Dünya malına ve geçici zevklere aşırı derecede bağlanmamak, ahireti dünya hayatına tercih etmektir.",
+        "highlightKeyword": "geçici zevklere aşırı derecede bağlanmamak",
+        "color": "violet"
+      },
+      {
+        "term": "Mütevekkil",
+        "definition": "Üzerine düşen görevleri yaptıktan sonra Allah'a güvenen ve O'nun takdirine razı olan kimsedir.",
+        "highlightKeyword": "Allah'a güvenen",
+        "color": "orange"
+      },
+      {
+        "term": "Ashab-ı Suffe",
+        "definition": "Mescid-i Nebevi'nin bitişiğinde kalan, ilim öğrenen ve sade bir hayat yaşayan yoksul sahabilerdir.",
+        "highlightKeyword": "sade bir hayat yaşayan",
+        "color": "amber"
+      },
+      {
+        "term": "Mütevazı",
+        "definition": "Kendini diğer insanlardan üstün görmeyen, kibirden arınmış ve yumuşak başlı olan kimsedir.",
+        "highlightKeyword": "kibirden arınmış",
+        "color": "emerald"
+      },
+      {
+        "term": "İnfak",
+        "definition": "Allah'ın rızasını kazanmak amacıyla kişinin kendi servetinden ihtiyaç sahiplerine harcama yapmasıdır.",
+        "highlightKeyword": "ihtiyaç sahiplerine harcama yapması",
+        "color": "sky"
+      },
+      {
+        "term": "Örnek",
+        "definition": "Kendisinden feyz alınan, tutum ve davranışları başkaları tarafından model olarak benimsenen kimsedir.",
+        "highlightKeyword": "model olarak benimsenen",
+        "color": "rose"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Peygamberimizin Yaşam Tarzında Sadelik",
+        "subtitle": "Hz. Muhammed'in (s.a.v.) günlük hayatındaki mütevazı tutumu.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "Ev Yaşamı ve Eşyalar",
+            "text": "Peygamber Efendimiz son derece sade bir evde yaşamış ve evindeki eşyaları en zaruri ihtiyaçlarına göre seçmiştir. Evindeki hasır yatak vücudunda iz bırakacak kadar sadedir ve bu durum onun dünyaya verdiği değeri gösterir.",
+            "highlightWords": [
+              "sade bir evde",
+              "hasır yatak"
+            ]
+          },
+          {
+            "label": "Giyim Kuşam Anlayışı",
+            "text": "Hz. Muhammed (s.a.v.) giyiminde lükse ve gösterişe asla yer vermemiştir. Temiz, sade ve o günkü toplumun giydiği sıradan kıyafetleri tercih etmiş, övünme vesilesi olacak elbiselerden kaçınmıştır.",
+            "highlightWords": [
+              "giyiminde lükse",
+              "Temiz, sade"
+            ]
+          },
+          {
+            "label": "Yeme İçme Alışkanlıkları",
+            "text": "Sofrasında bulunan yemekleri beğenmemezlik yapmaz, bulduğu ile yetinir ve azla kanaat ederdi. Kuru ekmek ve hurma gibi sade gıdalarla beslenmiş, hiçbir zaman aşırıya kaçan ziyafetler talep etmemiştir.",
+            "highlightWords": [
+              "azla kanaat",
+              "sade gıdalarla"
+            ]
+          },
+          {
+            "label": "Halkla İlişkiler",
+            "text": "Toplum içinde kendisini sıradan bir insan olarak görür, diğer insanlardan ayrıcalıklı bir muamele beklemezdi. Mecliste boş kalan bir yere oturur ve ashabilen biri gibi davranarak eşitliğe önem verirdi.",
+            "highlightWords": [
+              "sıradan bir insan",
+              "eşitliğe önem"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Sadelik ve İsraftan Kaçınma İlkesi",
+        "subtitle": "Müslümanların tüketim alışkanlıklarında dikkat etmesi gereken ölçüler.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "İsrafın Yasaklanması",
+            "text": "İslam dini her türlü aşırılığı ve israfı kesin bir şekilde yasaklamıştır. Peygamberimiz su tüketiminde bile ölçülü olunmasını emretmiş, nehir kenarında abdest alırken dahi suyu boşa harcamamaya özen göstermiştir.",
+            "highlightWords": [
+              "israfı kesin",
+              "ölçülü olunmasını"
+            ]
+          },
+          {
+            "label": "Düzenli Tüketim",
+            "text": "İhtiyaç fazlası mal biriktirmek yerine ihtiyaç sahipleriyle paylaşmak sadeliğin temel gereğidir. Peygamberimiz eline geçen imkanları hemen dağıtmış, geleceğe yönelik büyük yığınaklar yapmamıştır.",
+            "highlightWords": [
+              "İhtiyaç fazlası",
+              "paylaşmak"
+            ]
+          },
+          {
+            "label": "Zamanın Verimli Kullanımı",
+            "text": "Sadece mal ve eşya konusunda değil, zaman konusunda da israftan kaçınmak gerekir. Peygamberimiz her anını topluma faydalı işlerle değerlendirmiş ve boş ve hedefsiz vakit geçirmemiştir.",
+            "highlightWords": [
+              "zaman konusunda",
+              "faydalı işlerle"
+            ]
+          },
+          {
+            "label": "Doğal Yaşam",
+            "text": "Tabiatı korumak ve doğal dengenin bozulmasına engel olmak peygamberimizin sünnetidir. Ağaç dikmeye büyük önem vermiş, bitki ve hayvanlara zarar verilmesini asla onaylamamıştır.",
+            "highlightWords": [
+              "Doğal dengenin",
+              "Ağaç dikmeye"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Tevazu ve Alçakgönüllülük",
+        "subtitle": "Hz. Muhammed'in insan ilişkilerindeki kibirden uzak duruşu.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Ev İçi Yardımlaşma",
+            "text": "Peygamberimiz ev işlerinde ailesine her zaman yardımcı olmuştur. Kendi söküğünü diker, elbisesini yamar, evini süpürür ve ev halkının işlerini kendi elleriyle görerek tevazunun en güzel örneğini sergilemiştir.",
+            "highlightWords": [
+              "ailesine her zaman",
+              "kendi söküğünü"
+            ]
+          },
+          {
+            "label": "Çocuklarla İletişim",
+            "text": "Çocuklara değer verir, onlarla aynı seviyeye gelerek konuşur ve onlara selam verirdi. Büyük veya küçük ayrımı yapmadan herkese aynı nezaketle yaklaşırdı.",
+            "highlightWords": [
+              "Çocuklara değer",
+              "aynı nezaketle"
+            ]
+          },
+          {
+            "label": "Hizmetkarlarla Muamele",
+            "text": "Yanında çalışan hizmetkarlara asla kötü davranmamış, onlara yediklerinden yedirmiş ve giydiklerinden giydirmiştir. İnsanlar arasında sosyal statü farkı gözetmeden adil davranmıştır.",
+            "highlightWords": [
+              "hizmetkarlara asla",
+              "sosyal statü"
+            ]
+          },
+          {
+            "label": "İstişare Kültürü",
+            "text": "Kendi fikrinin en doğru olduğunu dayatmamış, önemli konularda ashabının görüşlerine başvurmuştur. Kararları ortak akılla almış ve kibirden uzak bir liderlik sergilemiştir.",
+            "highlightWords": [
+              "fikrinin en doğru",
+              "ortak akılla"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Günlük Hayatta Sadelik ve Örnek Alınması",
+        "subtitle": "Peygamberimizin sadelik anlayışını modern hayata uyarlamak.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "Gösterişten Uzak Durmak",
+            "text": "Günümüz dünyasında tüketim çılgınlığına karşı sadelik en büyük kalkandır. İnsanların sahip oldukları zenginliği sergilemekten kaçınması ve daha mütevazı bir yaşam sürmesi gerekir.",
+            "highlightWords": [
+              "tüketim çılgınlığına",
+              "mütevazı bir yaşam"
+            ]
+          },
+          {
+            "label": "Çevre Bilinci",
+            "text": "Çevreyi kirletmemek ve doğaya saygılı olmak peygamberimizin hayatındaki sadeliğin yansımasıdır. Plastik atıkların azaltılması ve doğal kaynakların korunması bu anlayışın gereğidir.",
+            "highlightWords": [
+              "Çevreyi kirletmemek",
+              "doğaya saygılı"
+            ]
+          },
+          {
+            "label": "Kanaatkar Olmak",
+            "text": "Elindeki imkanlarla mutlu olmayı bilmek ruh huzurunu artırır. Sürekli daha fazlasını istemek yerine mevcut nimetlere şükretmek gerekir.",
+            "highlightWords": [
+              "mutlu olmayı",
+              "mevcut nimetlere"
+            ]
+          },
+          {
+            "label": "İnsanlara Değer Vermek",
+            "text": "Maddi varlıklara değil insan kalbine önem vermek esastır. Peygamberimizin ahlakını benimseyen bir müslüman zenginliğiyle değil güzel ahlakıyla övünür.",
+            "highlightWords": [
+              "insan kalbine",
+              "güzel ahlakıyla"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Sadelik ve İsraf Karşılaştırması",
+      "headers": [
+        "Ölçüt",
+        "Sadelik (Mütevazı Yaşam)",
+        "İsraf (Savurganlık)"
+      ],
+      "rows": [
+        [
+          "Tüketim Anlayışı",
+          "İhtiyaçlar doğrultusunda ölçülü ve dengeli harcama yapılır.",
+          "Gereksiz yere aşırı mal ve ürün tüketilerek harcama yapılır."
+        ],
+        [
+          "Malın Değeri",
+          "Sahip olunmayanlar için üzülmez, eldekilerle şükredilir.",
+          "Daha fazlasına sahip olma hırsı ve açgözlülük ön plandadır."
+        ],
+        [
+          "Çevreye Etkisi",
+          "Doğal kaynaklar korunur ve gelecek nesillere aktarılır.",
+          "Kaynaklar hızla tüketilerek çevreye ve doğaya zarar verilir."
+        ],
+        [
+          "Ahlaki Boyutu",
+          "Tevazu, kanaat ve huzur kazandırarak kişiyi olgunlaştırır.",
+          "Kibir, bencillik ve manevi huzursuzluk hissi yaratır."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "Fakirlikle Sadelik Arasındaki Fark",
+        "description": "Sadelik kişinin imkanı varken bilinçli olarak gösterişten kaçınmasıdır; fakirlik ise maddi imkansızlıklar nedeniyle elde var olmamasıdır."
+      },
+      {
+        "title": "Cimrilik ile Kanaat Ayrımı",
+        "description": "Kanaat eldekilerle mutlu olmak ve ölçülü harcamaktır; cimrilik ise hakkı olan yerlere bile harcama yapmaktan kaçınmaktır."
+      },
+      {
+        "title": "İsraf ve Helal Sınırlar",
+        "description": "Helal olan nimetleri tüketmek suç değildir ancak bunları ölçüsüz ve saçıp savurarak tüketmek israf olarak değerlendirilir."
+      },
+      {
+        "title": "Zühd Hayatının Anlamı",
+        "description": "Zühd dünyayı tamamen terk etmek değil, dünya sevgisini kalbe sokmamak ve ahiret bilinciyle yaşamaktır."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Peygamberimizin Sadelik Anlayışı",
+        "points": [
+          "Peygamber Efendimiz hayatı boyunca lükse ve gösterişe asla yer vermemiştir.",
+          "Ev eşyalarını ve giyimini her zaman en sade şekilde tercih etmiştir.",
+          "Yemek konusunda seçici olmamış, bulduğu ile kanaat etmiştir."
+        ]
+      },
+      {
+        "groupTitle": "Tevazu ve İsraftan Kaçınma",
+        "points": [
+          "Tevazu sahibini yücelten, kibir ise insanı alçaltan kötü bir huydur.",
+          "İslam dini su tüketiminde bile israf edilmesini yasaklamıştır.",
+          "Geleceğe yönelik yığınaklar yapmak yerine paylaşmak esastır."
+        ]
+      },
+      {
+        "groupTitle": "Günlük Hayatta Uygulama",
+        "points": [
+          "Modern hayatta tüketim çılgınlığına karşı sade bir duruş sergilemeliyiz.",
+          "Çevremizi korumalı ve doğal kaynakları boşa harcamaktan kaçınmalıyız."
+        ]
+      }
+    ],
+    "footerQuote": "Sadelik ve tevazu, insanın dünyadaki en değerli zenginliği ve ahlaki süsüdür."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>3. Peygamberimizin Hayatında Sadelik — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 8. Sınıf<br/>Peygamberimizin Hayatı</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">3. Peygamberimizin Hayatında Sadelik</div>\n        <div class=\"subtitle-banner\">✨ Hz. Muhammed&#39;in (s.a.v.) mütevazı yaşam tarzı, örnek ahlakı ve sadelik anlayışı.</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Hadis-i Şerif:</strong> “Dünya ile benim misalim, bir ağacın altında gölgelenip sonra yoluna devam eden yolcu gibidir.” <em>(Tirmizi, Zühd, 44.)</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">10 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Sadelik</span>\n                <div>İnsanların gösterişten uzak, doğal, ölçülü ve <mark>mütevazı bir yaşam</mark> sürmesini ifade eden ahlaki bir değerdir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Tevazu</span>\n                <div>Kişinin <mark>alçakgönüllü olması</mark>, büyüklük taslamaması ve insanlara karşı daima hoşgörülü yaklaşması demektir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">İsraf</span>\n                <div>Kaynakların, malların ve zamanın gereksiz yere, ölçüsüz ve <mark>savurganca harcanarak</mark> tüketilmesidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Kanaat</span>\n                <div><mark>Sahip olunan imkanlarla yetinmek</mark>, eldekilerden memnun olmak ve açgözlülükten kaçınmaktır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Zühd</span>\n                <div>Dünya malına ve <mark>geçici zevklere aşırı derecede bağlanmamak</mark>, ahireti dünya hayatına tercih etmektir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Mütevekkil</span>\n                <div>Üzerine düşen görevleri yaptıktan sonra <mark>Allah&#39;a güvenen</mark> ve O&#39;nun takdirine razı olan kimsedir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Ashab-ı Suffe</span>\n                <div>Mescid-i Nebevi&#39;nin bitişiğinde kalan, ilim öğrenen ve <mark>sade bir hayat yaşayan</mark> yoksul sahabilerdir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Mütevazı</span>\n                <div>Kendini diğer insanlardan üstün görmeyen, <mark>kibirden arınmış</mark> ve yumuşak başlı olan kimsedir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">İnfak</span>\n                <div>Allah&#39;ın rızasını kazanmak amacıyla kişinin kendi servetinden <mark>ihtiyaç sahiplerine harcama yapması</mark>dır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Örnek</span>\n                <div>Kendisinden feyz alınan, tutum ve davranışları başkaları tarafından <mark>model olarak benimsenen</mark> kimsedir.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. Peygamberimizin Yaşam Tarzında Sadelik</div>\n        <p class=\"sec-sub\">Hz. Muhammed&#39;in (s.a.v.) günlük hayatındaki mütevazı tutumu.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>Ev Yaşamı ve Eşyalar:</strong> Peygamber Efendimiz son derece <mark>sade bir evde</mark> yaşamış ve evindeki eşyaları en zaruri ihtiyaçlarına göre seçmiştir. Evindeki <mark>hasır yatak</mark> vücudunda iz bırakacak kadar sadedir ve bu durum onun dünyaya verdiği değeri gösterir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>Giyim Kuşam Anlayışı:</strong> Hz. Muhammed (s.a.v.) <mark>giyiminde lükse</mark> ve gösterişe asla yer vermemiştir. <mark>Temiz, sade</mark> ve o günkü toplumun giydiği sıradan kıyafetleri tercih etmiş, övünme vesilesi olacak elbiselerden kaçınmıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Yeme İçme Alışkanlıkları:</strong> Sofrasında bulunan yemekleri beğenmemezlik yapmaz, bulduğu ile yetinir ve <mark>azla kanaat</mark> ederdi. Kuru ekmek ve hurma gibi <mark>sade gıdalarla</mark> beslenmiş, hiçbir zaman aşırıya kaçan ziyafetler talep etmemiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Halkla İlişkiler:</strong> Toplum içinde kendisini <mark>sıradan bir insan</mark> olarak görür, diğer insanlardan ayrıcalıklı bir muamele beklemezdi. Mecliste boş kalan bir yere oturur ve ashabilen biri gibi davranarak <mark>eşitliğe önem</mark> verirdi.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. Sadelik ve İsraftan Kaçınma İlkesi</div>\n        <p class=\"sec-sub\">Müslümanların tüketim alışkanlıklarında dikkat etmesi gereken ölçüler.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>İsrafın Yasaklanması:</strong> İslam dini her türlü aşırılığı ve <mark>israfı kesin</mark> bir şekilde yasaklamıştır. Peygamberimiz su tüketiminde bile <mark>ölçülü olunmasını</mark> emretmiş, nehir kenarında abdest alırken dahi suyu boşa harcamamaya özen göstermiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>Düzenli Tüketim:</strong> <mark>İhtiyaç fazlası</mark> mal biriktirmek yerine ihtiyaç sahipleriyle <mark>paylaşmak</mark> sadeliğin temel gereğidir. Peygamberimiz eline geçen imkanları hemen dağıtmış, geleceğe yönelik büyük yığınaklar yapmamıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>Zamanın Verimli Kullanımı:</strong> Sadece mal ve eşya konusunda değil, <mark>zaman konusunda</mark> da israftan kaçınmak gerekir. Peygamberimiz her anını topluma <mark>faydalı işlerle</mark> değerlendirmiş ve boş ve hedefsiz vakit geçirmemiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>Doğal Yaşam:</strong> Tabiatı korumak ve <mark>doğal dengenin</mark> bozulmasına engel olmak peygamberimizin sünnetidir. <mark>Ağaç dikmeye</mark> büyük önem vermiş, bitki ve hayvanlara zarar verilmesini asla onaylamamıştır.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. Tevazu ve Alçakgönüllülük</div>\n        <p class=\"sec-sub\">Hz. Muhammed&#39;in insan ilişkilerindeki kibirden uzak duruşu.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>Ev İçi Yardımlaşma:</strong> Peygamberimiz ev işlerinde <mark>ailesine her zaman</mark> yardımcı olmuştur. <mark>Kendi söküğünü</mark> diker, elbisesini yamar, evini süpürür ve ev halkının işlerini kendi elleriyle görerek tevazunun en güzel örneğini sergilemiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Çocuklarla İletişim:</strong> <mark>Çocuklara değer</mark> verir, onlarla aynı seviyeye gelerek konuşur ve onlara selam verirdi. Büyük veya küçük ayrımı yapmadan herkese <mark>aynı nezaketle</mark> yaklaşırdı.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>Hizmetkarlarla Muamele:</strong> Yanında çalışan <mark>hizmetkarlara asla</mark> kötü davranmamış, onlara yediklerinden yedirmiş ve giydiklerinden giydirmiştir. İnsanlar arasında <mark>sosyal statü</mark> farkı gözetmeden adil davranmıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>İstişare Kültürü:</strong> Kendi <mark>fikrinin en doğru</mark> olduğunu dayatmamış, önemli konularda ashabının görüşlerine başvurmuştur. Kararları <mark>ortak akılla</mark> almış ve kibirden uzak bir liderlik sergilemiştir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. Günlük Hayatta Sadelik ve Örnek Alınması</div>\n        <p class=\"sec-sub\">Peygamberimizin sadelik anlayışını modern hayata uyarlamak.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>Gösterişten Uzak Durmak:</strong> Günümüz dünyasında <mark>tüketim çılgınlığına</mark> karşı sadelik en büyük kalkandır. İnsanların sahip oldukları zenginliği sergilemekten kaçınması ve daha <mark>mütevazı bir yaşam</mark> sürmesi gerekir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Çevre Bilinci:</strong> <mark>Çevreyi kirletmemek</mark> ve <mark>doğaya saygılı</mark> olmak peygamberimizin hayatındaki sadeliğin yansımasıdır. Plastik atıkların azaltılması ve doğal kaynakların korunması bu anlayışın gereğidir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Kanaatkar Olmak:</strong> Elindeki imkanlarla <mark>mutlu olmayı</mark> bilmek ruh huzurunu artırır. Sürekli daha fazlasını istemek yerine <mark>mevcut nimetlere</mark> şükretmek gerekir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>İnsanlara Değer Vermek:</strong> Maddi varlıklara değil <mark>insan kalbine</mark> önem vermek esastır. Peygamberimizin ahlakını benimseyen bir müslüman zenginliğiyle değil <mark>güzel ahlakıyla</mark> övünür.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 Sadelik ve İsraf Karşılaştırması</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>Ölçüt</th><th>Sadelik (Mütevazı Yaşam)</th><th>İsraf (Savurganlık)</th></tr></thead>\n              <tbody><tr><td>Tüketim Anlayışı</td><td>İhtiyaçlar doğrultusunda ölçülü ve dengeli harcama yapılır.</td><td>Gereksiz yere aşırı mal ve ürün tüketilerek harcama yapılır.</td></tr><tr><td>Malın Değeri</td><td>Sahip olunmayanlar için üzülmez, eldekilerle şükredilir.</td><td>Daha fazlasına sahip olma hırsı ve açgözlülük ön plandadır.</td></tr><tr><td>Çevreye Etkisi</td><td>Doğal kaynaklar korunur ve gelecek nesillere aktarılır.</td><td>Kaynaklar hızla tüketilerek çevreye ve doğaya zarar verilir.</td></tr><tr><td>Ahlaki Boyutu</td><td>Tevazu, kanaat ve huzur kazandırarak kişiyi olgunlaştırır.</td><td>Kibir, bencillik ve manevi huzursuzluk hissi yaratır.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>Fakirlikle Sadelik Arasındaki Fark:</strong> Sadelik kişinin imkanı varken bilinçli olarak gösterişten kaçınmasıdır; fakirlik ise maddi imkansızlıklar nedeniyle elde var olmamasıdır.</div><div class=\"trap-card\"><strong>Cimrilik ile Kanaat Ayrımı:</strong> Kanaat eldekilerle mutlu olmak ve ölçülü harcamaktır; cimrilik ise hakkı olan yerlere bile harcama yapmaktan kaçınmaktır.</div><div class=\"trap-card\"><strong>İsraf ve Helal Sınırlar:</strong> Helal olan nimetleri tüketmek suç değildir ancak bunları ölçüsüz ve saçıp savurarak tüketmek israf olarak değerlendirilir.</div><div class=\"trap-card\"><strong>Zühd Hayatının Anlamı:</strong> Zühd dünyayı tamamen terk etmek değil, dünya sevgisini kalbe sokmamak ve ahiret bilinciyle yaşamaktır.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“Sadelik ve tevazu, insanın dünyadaki en değerli zenginliği ve ahlaki süsüdür.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"topic\",\"header\":{\"grade\":\"8. Sınıf\",\"courseTitle\":\"Peygamberimizin Hayatı\",\"unitTitle\":\"4. ÜNİTE En Güzel Örnek Peygamberimiz\",\"title\":\"3. Peygamberimizin Hayatında Sadelik\",\"subtitle\":\"Hz. Muhammed'in (s.a.v.) mütevazı yaşam tarzı, örnek ahlakı ve sadelik anlayışı.\",\"mottoOrQuote\":{\"label\":\"Hadis-i Şerif\",\"text\":\"Dünya ile benim misalim, bir ağacın altında gölgelenip sonra yoluna devam eden yolcu gibidir.\",\"source\":\"Tirmizi, Zühd, 44.\"}},\"concepts\":[{\"term\":\"Sadelik\",\"definition\":\"İnsanların gösterişten uzak, doğal, ölçülü ve mütevazı bir yaşam sürmesini ifade eden ahlaki bir değerdir.\",\"highlightKeyword\":\"mütevazı bir yaşam\",\"color\":\"amber\"},{\"term\":\"Tevazu\",\"definition\":\"Kişinin alçakgönüllü olması, büyüklük taslamaması ve insanlara karşı daima hoşgörülü yaklaşması demektir.\",\"highlightKeyword\":\"alçakgönüllü olması\",\"color\":\"emerald\"},{\"term\":\"İsraf\",\"definition\":\"Kaynakların, malların ve zamanın gereksiz yere, ölçüsüz ve savurganca harcanarak tüketilmesidir.\",\"highlightKeyword\":\"savurganca harcanarak\",\"color\":\"sky\"},{\"term\":\"Kanaat\",\"definition\":\"Sahip olunan imkanlarla yetinmek, eldekilerden memnun olmak ve açgözlülükten kaçınmaktır.\",\"highlightKeyword\":\"sahip olunan imkanlarla yetinmek\",\"color\":\"rose\"},{\"term\":\"Zühd\",\"definition\":\"Dünya malına ve geçici zevklere aşırı derecede bağlanmamak, ahireti dünya hayatına tercih etmektir.\",\"highlightKeyword\":\"geçici zevklere aşırı derecede bağlanmamak\",\"color\":\"violet\"},{\"term\":\"Mütevekkil\",\"definition\":\"Üzerine düşen görevleri yaptıktan sonra Allah'a güvenen ve O'nun takdirine razı olan kimsedir.\",\"highlightKeyword\":\"Allah'a güvenen\",\"color\":\"orange\"},{\"term\":\"Ashab-ı Suffe\",\"definition\":\"Mescid-i Nebevi'nin bitişiğinde kalan, ilim öğrenen ve sade bir hayat yaşayan yoksul sahabilerdir.\",\"highlightKeyword\":\"sade bir hayat yaşayan\",\"color\":\"amber\"},{\"term\":\"Mütevazı\",\"definition\":\"Kendini diğer insanlardan üstün görmeyen, kibirden arınmış ve yumuşak başlı olan kimsedir.\",\"highlightKeyword\":\"kibirden arınmış\",\"color\":\"emerald\"},{\"term\":\"İnfak\",\"definition\":\"Allah'ın rızasını kazanmak amacıyla kişinin kendi servetinden ihtiyaç sahiplerine harcama yapmasıdır.\",\"highlightKeyword\":\"ihtiyaç sahiplerine harcama yapması\",\"color\":\"sky\"},{\"term\":\"Örnek\",\"definition\":\"Kendisinden feyz alınan, tutum ve davranışları başkaları tarafından model olarak benimsenen kimsedir.\",\"highlightKeyword\":\"model olarak benimsenen\",\"color\":\"rose\"}],\"sections\":[{\"title\":\"1. Peygamberimizin Yaşam Tarzında Sadelik\",\"subtitle\":\"Hz. Muhammed'in (s.a.v.) günlük hayatındaki mütevazı tutumu.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"Ev Yaşamı ve Eşyalar\",\"text\":\"Peygamber Efendimiz son derece sade bir evde yaşamış ve evindeki eşyaları en zaruri ihtiyaçlarına göre seçmiştir. Evindeki hasır yatak vücudunda iz bırakacak kadar sadedir ve bu durum onun dünyaya verdiği değeri gösterir.\",\"highlightWords\":[\"sade bir evde\",\"hasır yatak\"]},{\"label\":\"Giyim Kuşam Anlayışı\",\"text\":\"Hz. Muhammed (s.a.v.) giyiminde lükse ve gösterişe asla yer vermemiştir. Temiz, sade ve o günkü toplumun giydiği sıradan kıyafetleri tercih etmiş, övünme vesilesi olacak elbiselerden kaçınmıştır.\",\"highlightWords\":[\"giyiminde lükse\",\"Temiz, sade\"]},{\"label\":\"Yeme İçme Alışkanlıkları\",\"text\":\"Sofrasında bulunan yemekleri beğenmemezlik yapmaz, bulduğu ile yetinir ve azla kanaat ederdi. Kuru ekmek ve hurma gibi sade gıdalarla beslenmiş, hiçbir zaman aşırıya kaçan ziyafetler talep etmemiştir.\",\"highlightWords\":[\"azla kanaat\",\"sade gıdalarla\"]},{\"label\":\"Halkla İlişkiler\",\"text\":\"Toplum içinde kendisini sıradan bir insan olarak görür, diğer insanlardan ayrıcalıklı bir muamele beklemezdi. Mecliste boş kalan bir yere oturur ve ashabilen biri gibi davranarak eşitliğe önem verirdi.\",\"highlightWords\":[\"sıradan bir insan\",\"eşitliğe önem\"]}]},{\"title\":\"2. Sadelik ve İsraftan Kaçınma İlkesi\",\"subtitle\":\"Müslümanların tüketim alışkanlıklarında dikkat etmesi gereken ölçüler.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"İsrafın Yasaklanması\",\"text\":\"İslam dini her türlü aşırılığı ve israfı kesin bir şekilde yasaklamıştır. Peygamberimiz su tüketiminde bile ölçülü olunmasını emretmiş, nehir kenarında abdest alırken dahi suyu boşa harcamamaya özen göstermiştir.\",\"highlightWords\":[\"israfı kesin\",\"ölçülü olunmasını\"]},{\"label\":\"Düzenli Tüketim\",\"text\":\"İhtiyaç fazlası mal biriktirmek yerine ihtiyaç sahipleriyle paylaşmak sadeliğin temel gereğidir. Peygamberimiz eline geçen imkanları hemen dağıtmış, geleceğe yönelik büyük yığınaklar yapmamıştır.\",\"highlightWords\":[\"İhtiyaç fazlası\",\"paylaşmak\"]},{\"label\":\"Zamanın Verimli Kullanımı\",\"text\":\"Sadece mal ve eşya konusunda değil, zaman konusunda da israftan kaçınmak gerekir. Peygamberimiz her anını topluma faydalı işlerle değerlendirmiş ve boş ve hedefsiz vakit geçirmemiştir.\",\"highlightWords\":[\"zaman konusunda\",\"faydalı işlerle\"]},{\"label\":\"Doğal Yaşam\",\"text\":\"Tabiatı korumak ve doğal dengenin bozulmasına engel olmak peygamberimizin sünnetidir. Ağaç dikmeye büyük önem vermiş, bitki ve hayvanlara zarar verilmesini asla onaylamamıştır.\",\"highlightWords\":[\"Doğal dengenin\",\"Ağaç dikmeye\"]}]},{\"title\":\"3. Tevazu ve Alçakgönüllülük\",\"subtitle\":\"Hz. Muhammed'in insan ilişkilerindeki kibirden uzak duruşu.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Ev İçi Yardımlaşma\",\"text\":\"Peygamberimiz ev işlerinde ailesine her zaman yardımcı olmuştur. Kendi söküğünü diker, elbisesini yamar, evini süpürür ve ev halkının işlerini kendi elleriyle görerek tevazunun en güzel örneğini sergilemiştir.\",\"highlightWords\":[\"ailesine her zaman\",\"kendi söküğünü\"]},{\"label\":\"Çocuklarla İletişim\",\"text\":\"Çocuklara değer verir, onlarla aynı seviyeye gelerek konuşur ve onlara selam verirdi. Büyük veya küçük ayrımı yapmadan herkese aynı nezaketle yaklaşırdı.\",\"highlightWords\":[\"Çocuklara değer\",\"aynı nezaketle\"]},{\"label\":\"Hizmetkarlarla Muamele\",\"text\":\"Yanında çalışan hizmetkarlara asla kötü davranmamış, onlara yediklerinden yedirmiş ve giydiklerinden giydirmiştir. İnsanlar arasında sosyal statü farkı gözetmeden adil davranmıştır.\",\"highlightWords\":[\"hizmetkarlara asla\",\"sosyal statü\"]},{\"label\":\"İstişare Kültürü\",\"text\":\"Kendi fikrinin en doğru olduğunu dayatmamış, önemli konularda ashabının görüşlerine başvurmuştur. Kararları ortak akılla almış ve kibirden uzak bir liderlik sergilemiştir.\",\"highlightWords\":[\"fikrinin en doğru\",\"ortak akılla\"]}]},{\"title\":\"4. Günlük Hayatta Sadelik ve Örnek Alınması\",\"subtitle\":\"Peygamberimizin sadelik anlayışını modern hayata uyarlamak.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"Gösterişten Uzak Durmak\",\"text\":\"Günümüz dünyasında tüketim çılgınlığına karşı sadelik en büyük kalkandır. İnsanların sahip oldukları zenginliği sergilemekten kaçınması ve daha mütevazı bir yaşam sürmesi gerekir.\",\"highlightWords\":[\"tüketim çılgınlığına\",\"mütevazı bir yaşam\"]},{\"label\":\"Çevre Bilinci\",\"text\":\"Çevreyi kirletmemek ve doğaya saygılı olmak peygamberimizin hayatındaki sadeliğin yansımasıdır. Plastik atıkların azaltılması ve doğal kaynakların korunması bu anlayışın gereğidir.\",\"highlightWords\":[\"Çevreyi kirletmemek\",\"doğaya saygılı\"]},{\"label\":\"Kanaatkar Olmak\",\"text\":\"Elindeki imkanlarla mutlu olmayı bilmek ruh huzurunu artırır. Sürekli daha fazlasını istemek yerine mevcut nimetlere şükretmek gerekir.\",\"highlightWords\":[\"mutlu olmayı\",\"mevcut nimetlere\"]},{\"label\":\"İnsanlara Değer Vermek\",\"text\":\"Maddi varlıklara değil insan kalbine önem vermek esastır. Peygamberimizin ahlakını benimseyen bir müslüman zenginliğiyle değil güzel ahlakıyla övünür.\",\"highlightWords\":[\"insan kalbine\",\"güzel ahlakıyla\"]}]}],\"comparisonTable\":{\"title\":\"Sadelik ve İsraf Karşılaştırması\",\"headers\":[\"Ölçüt\",\"Sadelik (Mütevazı Yaşam)\",\"İsraf (Savurganlık)\"],\"rows\":[[\"Tüketim Anlayışı\",\"İhtiyaçlar doğrultusunda ölçülü ve dengeli harcama yapılır.\",\"Gereksiz yere aşırı mal ve ürün tüketilerek harcama yapılır.\"],[\"Malın Değeri\",\"Sahip olunmayanlar için üzülmez, eldekilerle şükredilir.\",\"Daha fazlasına sahip olma hırsı ve açgözlülük ön plandadır.\"],[\"Çevreye Etkisi\",\"Doğal kaynaklar korunur ve gelecek nesillere aktarılır.\",\"Kaynaklar hızla tüketilerek çevreye ve doğaya zarar verilir.\"],[\"Ahlaki Boyutu\",\"Tevazu, kanaat ve huzur kazandırarak kişiyi olgunlaştırır.\",\"Kibir, bencillik ve manevi huzursuzluk hissi yaratır.\"]]},\"criticalPoints\":[{\"title\":\"Fakirlikle Sadelik Arasındaki Fark\",\"description\":\"Sadelik kişinin imkanı varken bilinçli olarak gösterişten kaçınmasıdır; fakirlik ise maddi imkansızlıklar nedeniyle elde var olmamasıdır.\"},{\"title\":\"Cimrilik ile Kanaat Ayrımı\",\"description\":\"Kanaat eldekilerle mutlu olmak ve ölçülü harcamaktır; cimrilik ise hakkı olan yerlere bile harcama yapmaktan kaçınmaktır.\"},{\"title\":\"İsraf ve Helal Sınırlar\",\"description\":\"Helal olan nimetleri tüketmek suç değildir ancak bunları ölçüsüz ve saçıp savurarak tüketmek israf olarak değerlendirilir.\"},{\"title\":\"Zühd Hayatının Anlamı\",\"description\":\"Zühd dünyayı tamamen terk etmek değil, dünya sevgisini kalbe sokmamak ve ahiret bilinciyle yaşamaktır.\"}],\"notebookNotes\":[{\"groupTitle\":\"Peygamberimizin Sadelik Anlayışı\",\"points\":[\"Peygamber Efendimiz hayatı boyunca lükse ve gösterişe asla yer vermemiştir.\",\"Ev eşyalarını ve giyimini her zaman en sade şekilde tercih etmiştir.\",\"Yemek konusunda seçici olmamış, bulduğu ile kanaat etmiştir.\"]},{\"groupTitle\":\"Tevazu ve İsraftan Kaçınma\",\"points\":[\"Tevazu sahibini yücelten, kibir ise insanı alçaltan kötü bir huydur.\",\"İslam dini su tüketiminde bile israf edilmesini yasaklamıştır.\",\"Geleceğe yönelik yığınaklar yapmak yerine paylaşmak esastır.\"]},{\"groupTitle\":\"Günlük Hayatta Uygulama\",\"points\":[\"Modern hayatta tüketim çılgınlığına karşı sade bir duruş sergilemeliyiz.\",\"Çevremizi korumalı ve doğal kaynakları boşa harcamaktan kaçınmalıyız.\"]}],\"footerQuote\":\"Sadelik ve tevazu, insanın dünyadaki en değerli zenginliği ve ahlaki süsüdür.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T19:50:27.303Z"
+}

@@ -1,0 +1,341 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "unit",
+    "header": {
+      "grade": "7. Sınıf",
+      "courseTitle": "Temel Dini Bilgiler 2",
+      "unitTitle": "2.ÜNİTE İSLAM VE TEMİZLİK",
+      "title": "2.ÜNİTE İSLAM VE TEMİZLİK",
+      "subtitle": "İslam dininde maddi, hükmi ve manevi temizlik esasları, ibadete hazırlık aşamaları ve Esmayühüsna.",
+      "mottoOrQuote": {
+        "label": "Hadis-i Şerif",
+        "text": "Temizlik imanın yarısıdır.",
+        "source": "Tirmizî, Deavât, 86."
+      }
+    },
+    "concepts": [
+      {
+        "term": "Taharet",
+        "definition": "Temizlik ile aynı anlama gelen, maddî ve manevî kirlerden arınma halidir. İbadetlerin geçerli olması için yerine getirilmesi gereken temel şartlardan biridir.",
+        "highlightKeyword": "maddî ve manevî kirlerden",
+        "color": "amber"
+      },
+      {
+        "term": "Necaset",
+        "definition": "Dinen pis sayılan ve ibadetlere engel olan maddeler ile kirlilik durumudur. Bedenin, elbisenin ve ibadet yerlerinin bu tür pisliklerden arındırılması gerekir.",
+        "highlightKeyword": "dinen pis sayılan",
+        "color": "emerald"
+      },
+      {
+        "term": "Hadesten Taharet",
+        "definition": "Dinî açıdan ibadetleri yerine getirmeye engel olan abdestsizlik hâlinin giderilmesidir. Abdest, gusül veya teyemmüm alarak gerçekleştirilen bir arınma türüdür.",
+        "highlightKeyword": "abdestsizlik hâlinin",
+        "color": "sky"
+      },
+      {
+        "term": "Hükmi Temizlik",
+        "definition": "Abdest, gusül veya teyemmüm alarak yapılan dinî ve manevî temizlik türüdür. Görünmeyen kirlerin ve abdestsizlik durumunun ortadan kaldırılmasını sağlar.",
+        "highlightKeyword": "dinî ve manevî temizlik",
+        "color": "rose"
+      },
+      {
+        "term": "Maddi Temizlik",
+        "definition": "Bedenin, elbiselerin ve yaşadığımız çevrenin görünür kirlerden ve pisliklerden arındırılmasıdır. Sağlığı korumak ve ferah bir yaşam sürmek için oldukça önemlidir.",
+        "highlightKeyword": "görünür kirlerden",
+        "color": "violet"
+      },
+      {
+        "term": "Manevi Temizlik",
+        "definition": "Kalbin yalan, dedikodu, kıskançlık ve kötü duygulardan arındırılmasıdır. Günahlardan tövbe ederek ahlaki olgunluğa ulaşmayı ve erdemli bir insan olmayı hedefler.",
+        "highlightKeyword": "kalbin yalan, dedikodu",
+        "color": "orange"
+      },
+      {
+        "term": "Misvak",
+        "definition": "Hz. Peygamber Dönemi'nde erak ağacının dallarından elde edilen diş temizliği aracıdır. Peygamberimiz ağız ve diş sağlığına büyük önem vermiş ve misvak kullanmıştır.",
+        "highlightKeyword": "diş temizliği aracıdır",
+        "color": "amber"
+      },
+      {
+        "term": "Salih Amel",
+        "definition": "Yüce Allah'ın rızasını kazandıracak her türlü iyi, güzel ve yararlı işlerdir. Temiz bir hayat süren ve imanını güzel amellerle destekleyen müminlerin gerçekleştirdiği eylemlerdir.",
+        "highlightKeyword": "iyi, güzel ve yararlı",
+        "color": "emerald"
+      },
+      {
+        "term": "Gusül",
+        "definition": "Manevi kirlerden ve cünüplük halinden arınmak için bütün vücudu hiç kuru yer kalmadan yıkamaktır. İslam dininde büyük hükmi temizlik olarak kabul edilen önemli bir ibadettir.",
+        "highlightKeyword": "bütün vücudu hiç kuru yer",
+        "color": "sky"
+      },
+      {
+        "term": "Teyemmüm",
+        "definition": "Suyun bulunmadığı veya su kullanmanın imkansız olduğu durumlarda temiz toprakla yapılan hükmi temizlik işlemidir. Abdest ve gusül yerine geçebilen alternatif bir arınma yoludur.",
+        "highlightKeyword": "temiz toprakla yapılan",
+        "color": "rose"
+      },
+      {
+        "term": "Mest",
+        "definition": "Ayakları bileklerin üstüne kadar kapatan ince deri ayakkabıdır. Abdest alırken ayakları yıkamak yerine mestler üzerine meshetme kolaylığı dinimiz tarafından tanınmıştır.",
+        "highlightKeyword": "ince deri ayakkabıdır",
+        "color": "violet"
+      },
+      {
+        "term": "Kerim",
+        "definition": "Yarattıklarını rızıklandıran, cömert, büyük ve karşılıksız ikramlarda bulunan anlamındaki ilahi isimdir. Yüce Allah'ın kullarına karşı sonsuz lütfunu ve keremini ifade eder.",
+        "highlightKeyword": "cömert, büyük ve karşılıksız",
+        "color": "orange"
+      },
+      {
+        "term": "Kuddüs",
+        "definition": "Her türlü eksiklikten, kusurdan ve hatadan uzak olan kemal ve güzellik sahibidir. Yüce Allah'ın her yönüyle tertemiz, kusursuz ve yüce olduğunu vurgulayan ilahi bir isimdir.",
+        "highlightKeyword": "her türlü eksiklikten",
+        "color": "amber"
+      },
+      {
+        "term": "Tevvab",
+        "definition": "Günahlardan pişmanlık duyan kulların tövbelerini çokça kabul eden ve bağışlayan demektir. Allah kullarının samimi pişmanlıklarını ve af dileklerini memnuniyetle karşılar.",
+        "highlightKeyword": "tövbelerini çokça kabul eden",
+        "color": "emerald"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Temizlik İmanın Yarısıdır",
+        "subtitle": "İslam dininde temizliğin önemi, kapsamı ve hayatımızdaki yeri.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "Temizliğin Kapsamı",
+            "text": "Temizlik bedenin, elbiselerin ve çevrenin kirlerden arındırılması anlamına gelir. Akıl ve kalbin kötü duygu ile düşüncelerden uzak tutulması da dinî temizlik kapsamına girer.",
+            "highlightWords": [
+              "bedenin, elbiselerin",
+              "kötü duygu"
+            ]
+          },
+          {
+            "label": "İlahi Emir ve Sevgi",
+            "text": "Yüce Allah Müslümanların temiz olmasını emreder ve tertemiz olanları sever. Temizlik bazı ibadetler için şart olduğu gibi Müslümanların hayatının da vazgeçilmez bir parçasıdır.",
+            "highlightWords": [
+              "tertemiz olanları sever",
+              "bazı ibadetler için şart"
+            ]
+          },
+          {
+            "label": "Peygamberimizin Örneği",
+            "text": "Hz. Peygamber temizlik imanın yarısıdır hadisiyle temizlikle iman arasındaki irtibata dikkat çekmiştir. Hayatı boyunca çevresine temizlik alışkanlığı kazandırmaya çalışmıştır.",
+            "highlightWords": [
+              "imanın yarısıdır",
+              "irtibata dikkat çekmiştir"
+            ]
+          },
+          {
+            "label": "Toplumsal Hedef",
+            "text": "Dinimiz insanların madden ve manen temiz olmasını ister. Böylece temiz, ahlaklı, dürüst insanlardan ve erdemli bireylerden oluşan huzurlu bir toplum hedeflenmektedir.",
+            "highlightWords": [
+              "madden ve manen",
+              "erdemli bireylerden"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Temizlik Çeşitleri",
+        "subtitle": "Maddi, hükmi ve manevi temizlik türlerinin detayları.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "Maddi Temizlik",
+            "text": "Maddi temizlik bedenin, elbiselerin, ibadet edilen yerlerin ve yaşadığımız çevrenin görünür kirlerden arındırılmasıdır. Günlük hayatımızda sağlığımızı korumak için beden temizliğine dikkat etmeliyiz.",
+            "highlightWords": [
+              "görünür kirlerden",
+              "beden temizliğine"
+            ]
+          },
+          {
+            "label": "Necasetten Taharet",
+            "text": "Bazı nesnelerin dinen pis sayılmasına necaset denir. Necasetten taharet ise bedenin, elbisenin ve ibadet alanlarının dinen pis kabul edilen şeylerden temizlenmesi anlamına gelir.",
+            "highlightWords": [
+              "dinen pis sayılmasına",
+              "ibadet alanlarının"
+            ]
+          },
+          {
+            "label": "Hükmi Temizlik",
+            "text": "Dinimize göre temizlik maddi, hükmi ve manevi olmak üzere üç başlıkta ele alınır. Hükmi temizlik ibadetleri yerine getirebilmek için abdest, gusül veya teyemmüm alarak yapılır.",
+            "highlightWords": [
+              "maddi, hükmi ve manevi",
+              "abdest, gusül"
+            ]
+          },
+          {
+            "label": "Manevi Temizlik",
+            "text": "Manevi temizlik kalbin yalan, dedikodu ve kıskançlık gibi kötü duygulardan arındırılmasıdır. Bu kirlerden arınmanın en temel yolu samimi bir şekilde tövbe edip iyi ameller işlemektir.",
+            "highlightWords": [
+              "kötü duygulardan arındırılmasıdır",
+              "samimi bir şekilde"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. İbadete Hazırlanıyorum",
+        "subtitle": "Abdest, gusül, teyemmüm ve ibadet temizliği esasları.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Abdestin Önemi ve Sünnetleri",
+            "text": "Abdest belirli uzuvları yıkamak ve başı mesh etmek şeklinde yapılan dinî temizliktir. Sevgili Peygamberimiz diş temizliğine ve abdest alırken sünnetlere riayet etmeye büyük önem vermiştir.",
+            "highlightWords": [
+              "belirli uzuvları yıkamak",
+              "diş temizliğine"
+            ]
+          },
+          {
+            "label": "Abdestin Alınışı",
+            "text": "Abdest niyet edip besmele çekerek başlar ve ellerin yıkanmasıyla devam eder. Ağız, burun, yüz, kollar, başın mesh edilmesi ve ayakların yıkanmasıyla eksiksiz olarak tamamlanır.",
+            "highlightWords": [
+              "niyet edip besmele",
+              "ayakların yıkanmasıyla"
+            ]
+          },
+          {
+            "label": "İsrafın Yasaklanması",
+            "text": "İslam dininde her türlü israf ve gösteriş kesinlikle yasaklanmıştır. Sevgili Peygamberimiz akan bir nehir başında bile olunsa abdest alırken suyun israf edilmemesini emretmiştir.",
+            "highlightWords": [
+              "her türlü israf",
+              "suyun israf edilmemesini"
+            ]
+          },
+          {
+            "label": "Gusül ve Teyemmüm",
+            "text": "Gusül bütün vücudu kuru yer kalmayacak şekilde yıkamaktır. Su bulunmadığı durumlarda ise temiz toprakla teyemmüm alınarak hükmi temizlik ihtiyacı eksiksiz bir şekilde yerine getirilir.",
+            "highlightWords": [
+              "bütün vücudu kuru yer",
+              "temiz toprakla teyemmüm"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Esmayühüsnayı Tanıyorum",
+        "subtitle": "Kerim, Kuddüs ve Tevvab isimlerinin anlamları ve hayatımıza yansıması.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "el-Kerim İsmi",
+            "text": "Kerim kelimesi cömert ve şerefli anlamlarına gelir. Yüce Allah'ın bu ismi yarattıklarını rızıklandıran, nimetleri karşılıksız veren ve çok ikram eden demektir.",
+            "highlightWords": [
+              "cömert ve şerefli",
+              "nimetleri karşılıksız"
+            ]
+          },
+          {
+            "label": "el-Kuddüs İsmi",
+            "text": "Kuddüs kelimesi tertemiz ve kusurdan arınmış demektir. Yüce Allah her türlü eksiklikten uzak olan, kemal ve güzellik sahibi tek ve eşsiz yaratıcıdır.",
+            "highlightWords": [
+              "tertemiz ve kusurdan",
+              "her türlü eksiklikten"
+            ]
+          },
+          {
+            "label": "et-Tevvab İsmi",
+            "text": "Tevvab günahlardan pişmanlık duyan kullarını bağışlayan ve tövbeleri çokça kabul eden demektir. Allah kullarının tövbe etmesinden büyük bir memnuniyet duyar.",
+            "highlightWords": [
+              "pişmanlık duyan kullarını",
+              "tövbeleri çokça kabul eden"
+            ]
+          },
+          {
+            "label": "İsimlerin Hayata Yansıması",
+            "text": "Müslümanlar bu güzel isimlerin anlamlarını kavrayarak hayatlarını düzenlerler. Günahlardan kaçınır, tövbe eder, cömert davranır ve kalplerini saf tutmaya çalışırlar.",
+            "highlightWords": [
+              "anlamlarını kavrayarak",
+              "kalplerini saf tutmaya"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Temizlik Türlerinin Karşılaştırılması",
+      "headers": [
+        "Ölçüt",
+        "Maddi Temizlik",
+        "Hükmi Temizlik",
+        "Manevi Temizlik"
+      ],
+      "rows": [
+        [
+          "Uygulama Alanı",
+          "Beden, elbise ve çevrenin görünür kirlerden arındırılmasıdır.",
+          "Abdest, gusül ve teyemmüm alarak abdestsizlik halinin giderilmesidir.",
+          "Kalbin yalan, kıskançlık ve kötü huylardan arındırılmasıdır."
+        ],
+        [
+          "Temel Amaç",
+          "Sağlığı korumak, ferah ve temiz bir çevrede yaşamaktır.",
+          "İbadetleri yerine getirebilmek için gerekli hazırlığı yapmaktır.",
+          "Ahlaki olgunluğa ulaşmak ve ilahi sevgiyi kazanmaktır."
+        ],
+        [
+          "Arınma Yöntemi",
+          "Su, sabun ve benzeri temizlik maddeleri kullanılarak yıkanılır.",
+          "Su ile abdest alınır, su yoksa temiz toprakla teyemmüm edilir.",
+          "Tövbe etmek, salih amel işlemek ve güzel ahlakla donanmaktır."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "Maddi ve Hükmi Temizlik Farkı",
+        "description": "Maddi temizlik görünür kirlerin giderilmesidir; hükmi temizlik ise abdest ve gusül gibi ibadete engel durumu ortadan kaldıran dinî arınmadır."
+      },
+      {
+        "title": "Necasetten Taharet Kapsamı",
+        "description": "Necasetten taharet; bedenimizin, elbisemizin ve ibadet edeceğimiz alanların dinen pis kabul edilen maddelerden arındırılmasını ifade eder."
+      },
+      {
+        "title": "Abdestin Farzları ile Sünnetleri",
+        "description": "Abdestin farzı dört tanedir ve Kur'an-ı Kerim'de belirtilmiştir. Misvak kullanmak ve elleri yıkamak gibi uygulamalar ise sünnet kapsamında yer alır."
+      },
+      {
+        "title": "Kerim İsminin Kapsamı",
+        "description": "Kerim ismi sadece cömertlik değil, aynı zamanda Allah'ın kullarına hiçbir karşılık beklemeden sonsuz ikramlarda bulunması anlamına gelir."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Temel Temizlik İlkeleri",
+        "points": [
+          "Temizlik imanın yarısıdır hadisi dinimizin temizliğe verdiği değeri gösterir.",
+          "Dinimiz maddi, hükmi ve manevi olmak üzere temizliği üç başlıkta inceler.",
+          "Necasetten taharet beden, elbise ve ibadet yerlerinin pislikten arınmasıdır."
+        ]
+      },
+      {
+        "groupTitle": "İbadete Hazırlık Notları",
+        "points": [
+          "Abdest yüzü, kolları, başı ve ayakları belirli ölçüde yıkamakla yapılır.",
+          "Abdest alırken akan nehirde bile olsa suyun israf edilmesi yasaktır.",
+          "Gusül abdesti ağız ve burun dahil bütün vücudun yıkanmasıyla alınır."
+        ]
+      },
+      {
+        "groupTitle": "Esmayühüsna Notları",
+        "points": [
+          "Kerim ismi Allah'ın cömertliğini ve karşılıksız ikramlarını ifade eder.",
+          "Kuddüs ismi Yüce Allah'ın her türlü eksiklikten uzak olduğunu belirtir.",
+          "Tevvab ismi Allah'ın tövbeleri çokça kabul edip bağışladığını gösterir."
+        ]
+      }
+    ],
+    "footerQuote": "Temizlik, bedeni kirlerden arındırırken kalbi ve ruhu Yüce Allah'ın sevgisine hazırlar."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>2.ÜNİTE İSLAM VE TEMİZLİK — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 7. Sınıf<br/>Temel Dini Bilgiler 2</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">2.ÜNİTE İSLAM VE TEMİZLİK</div>\n        <div class=\"subtitle-banner\">✨ İslam dininde maddi, hükmi ve manevi temizlik esasları, ibadete hazırlık aşamaları ve Esmayühüsna.</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Hadis-i Şerif:</strong> “Temizlik imanın yarısıdır.” <em>(Tirmizî, Deavât, 86.)</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">14 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Taharet</span>\n                <div>Temizlik ile aynı anlama gelen, <mark>maddî ve manevî kirlerden</mark> arınma halidir. İbadetlerin geçerli olması için yerine getirilmesi gereken temel şartlardan biridir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Necaset</span>\n                <div><mark>Dinen pis sayılan</mark> ve ibadetlere engel olan maddeler ile kirlilik durumudur. Bedenin, elbisenin ve ibadet yerlerinin bu tür pisliklerden arındırılması gerekir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Hadesten Taharet</span>\n                <div>Dinî açıdan ibadetleri yerine getirmeye engel olan <mark>abdestsizlik hâlinin</mark> giderilmesidir. Abdest, gusül veya teyemmüm alarak gerçekleştirilen bir arınma türüdür.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Hükmi Temizlik</span>\n                <div>Abdest, gusül veya teyemmüm alarak yapılan <mark>dinî ve manevî temizlik</mark> türüdür. Görünmeyen kirlerin ve abdestsizlik durumunun ortadan kaldırılmasını sağlar.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Maddi Temizlik</span>\n                <div>Bedenin, elbiselerin ve yaşadığımız çevrenin <mark>görünür kirlerden</mark> ve pisliklerden arındırılmasıdır. Sağlığı korumak ve ferah bir yaşam sürmek için oldukça önemlidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Manevi Temizlik</span>\n                <div><mark>Kalbin yalan, dedikodu</mark>, kıskançlık ve kötü duygulardan arındırılmasıdır. Günahlardan tövbe ederek ahlaki olgunluğa ulaşmayı ve erdemli bir insan olmayı hedefler.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Misvak</span>\n                <div>Hz. Peygamber Dönemi&#39;nde erak ağacının dallarından elde edilen <mark>diş temizliği aracıdır</mark>. Peygamberimiz ağız ve diş sağlığına büyük önem vermiş ve misvak kullanmıştır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Salih Amel</span>\n                <div>Yüce Allah&#39;ın rızasını kazandıracak her türlü <mark>iyi, güzel ve yararlı</mark> işlerdir. Temiz bir hayat süren ve imanını güzel amellerle destekleyen müminlerin gerçekleştirdiği eylemlerdir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Gusül</span>\n                <div>Manevi kirlerden ve cünüplük halinden arınmak için <mark>bütün vücudu hiç kuru yer</mark> kalmadan yıkamaktır. İslam dininde büyük hükmi temizlik olarak kabul edilen önemli bir ibadettir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Teyemmüm</span>\n                <div>Suyun bulunmadığı veya su kullanmanın imkansız olduğu durumlarda <mark>temiz toprakla yapılan</mark> hükmi temizlik işlemidir. Abdest ve gusül yerine geçebilen alternatif bir arınma yoludur.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Mest</span>\n                <div>Ayakları bileklerin üstüne kadar kapatan <mark>ince deri ayakkabıdır</mark>. Abdest alırken ayakları yıkamak yerine mestler üzerine meshetme kolaylığı dinimiz tarafından tanınmıştır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Kerim</span>\n                <div>Yarattıklarını rızıklandıran, <mark>cömert, büyük ve karşılıksız</mark> ikramlarda bulunan anlamındaki ilahi isimdir. Yüce Allah&#39;ın kullarına karşı sonsuz lütfunu ve keremini ifade eder.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Kuddüs</span>\n                <div><mark>Her türlü eksiklikten</mark>, kusurdan ve hatadan uzak olan kemal ve güzellik sahibidir. Yüce Allah&#39;ın her yönüyle tertemiz, kusursuz ve yüce olduğunu vurgulayan ilahi bir isimdir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Tevvab</span>\n                <div>Günahlardan pişmanlık duyan kulların <mark>tövbelerini çokça kabul eden</mark> ve bağışlayan demektir. Allah kullarının samimi pişmanlıklarını ve af dileklerini memnuniyetle karşılar.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. Temizlik İmanın Yarısıdır</div>\n        <p class=\"sec-sub\">İslam dininde temizliğin önemi, kapsamı ve hayatımızdaki yeri.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>Temizliğin Kapsamı:</strong> Temizlik <mark>bedenin, elbiselerin</mark> ve çevrenin kirlerden arındırılması anlamına gelir. Akıl ve kalbin <mark>kötü duygu</mark> ile düşüncelerden uzak tutulması da dinî temizlik kapsamına girer.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>İlahi Emir ve Sevgi:</strong> Yüce Allah Müslümanların temiz olmasını emreder ve <mark>tertemiz olanları sever</mark>. Temizlik <mark>bazı ibadetler için şart</mark> olduğu gibi Müslümanların hayatının da vazgeçilmez bir parçasıdır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Peygamberimizin Örneği:</strong> Hz. Peygamber temizlik <mark>imanın yarısıdır</mark> hadisiyle temizlikle iman arasındaki <mark>irtibata dikkat çekmiştir</mark>. Hayatı boyunca çevresine temizlik alışkanlığı kazandırmaya çalışmıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Toplumsal Hedef:</strong> Dinimiz insanların <mark>madden ve manen</mark> temiz olmasını ister. Böylece temiz, ahlaklı, dürüst insanlardan ve <mark>erdemli bireylerden</mark> oluşan huzurlu bir toplum hedeflenmektedir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. Temizlik Çeşitleri</div>\n        <p class=\"sec-sub\">Maddi, hükmi ve manevi temizlik türlerinin detayları.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>Maddi Temizlik:</strong> Maddi temizlik bedenin, elbiselerin, ibadet edilen yerlerin ve yaşadığımız çevrenin <mark>görünür kirlerden</mark> arındırılmasıdır. Günlük hayatımızda sağlığımızı korumak için <mark>beden temizliğine</mark> dikkat etmeliyiz.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>Necasetten Taharet:</strong> Bazı nesnelerin <mark>dinen pis sayılmasına</mark> necaset denir. Necasetten taharet ise bedenin, elbisenin ve <mark>ibadet alanlarının</mark> dinen pis kabul edilen şeylerden temizlenmesi anlamına gelir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>Hükmi Temizlik:</strong> Dinimize göre temizlik <mark>maddi, hükmi ve manevi</mark> olmak üzere üç başlıkta ele alınır. Hükmi temizlik ibadetleri yerine getirebilmek için <mark>abdest, gusül</mark> veya teyemmüm alarak yapılır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>Manevi Temizlik:</strong> Manevi temizlik kalbin yalan, dedikodu ve kıskançlık gibi <mark>kötü duygulardan arındırılmasıdır</mark>. Bu kirlerden arınmanın en temel yolu <mark>samimi bir şekilde</mark> tövbe edip iyi ameller işlemektir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. İbadete Hazırlanıyorum</div>\n        <p class=\"sec-sub\">Abdest, gusül, teyemmüm ve ibadet temizliği esasları.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>Abdestin Önemi ve Sünnetleri:</strong> Abdest <mark>belirli uzuvları yıkamak</mark> ve başı mesh etmek şeklinde yapılan dinî temizliktir. Sevgili Peygamberimiz <mark>diş temizliğine</mark> ve abdest alırken sünnetlere riayet etmeye büyük önem vermiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Abdestin Alınışı:</strong> Abdest <mark>niyet edip besmele</mark> çekerek başlar ve ellerin yıkanmasıyla devam eder. Ağız, burun, yüz, kollar, başın mesh edilmesi ve <mark>ayakların yıkanmasıyla</mark> eksiksiz olarak tamamlanır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>İsrafın Yasaklanması:</strong> İslam dininde <mark>her türlü israf</mark> ve gösteriş kesinlikle yasaklanmıştır. Sevgili Peygamberimiz akan bir nehir başında bile olunsa abdest alırken <mark>suyun israf edilmemesini</mark> emretmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>Gusül ve Teyemmüm:</strong> Gusül <mark>bütün vücudu kuru yer</mark> kalmayacak şekilde yıkamaktır. Su bulunmadığı durumlarda ise <mark>temiz toprakla teyemmüm</mark> alınarak hükmi temizlik ihtiyacı eksiksiz bir şekilde yerine getirilir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. Esmayühüsnayı Tanıyorum</div>\n        <p class=\"sec-sub\">Kerim, Kuddüs ve Tevvab isimlerinin anlamları ve hayatımıza yansıması.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>el-Kerim İsmi:</strong> Kerim kelimesi <mark>cömert ve şerefli</mark> anlamlarına gelir. Yüce Allah&#39;ın bu ismi yarattıklarını rızıklandıran, <mark>nimetleri karşılıksız</mark> veren ve çok ikram eden demektir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>el-Kuddüs İsmi:</strong> Kuddüs kelimesi <mark>tertemiz ve kusurdan</mark> arınmış demektir. Yüce Allah <mark>her türlü eksiklikten</mark> uzak olan, kemal ve güzellik sahibi tek ve eşsiz yaratıcıdır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>et-Tevvab İsmi:</strong> Tevvab günahlardan <mark>pişmanlık duyan kullarını</mark> bağışlayan ve <mark>tövbeleri çokça kabul eden</mark> demektir. Allah kullarının tövbe etmesinden büyük bir memnuniyet duyar.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>İsimlerin Hayata Yansıması:</strong> Müslümanlar bu güzel isimlerin <mark>anlamlarını kavrayarak</mark> hayatlarını düzenlerler. Günahlardan kaçınır, tövbe eder, cömert davranır ve <mark>kalplerini saf tutmaya</mark> çalışırlar.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 Temizlik Türlerinin Karşılaştırılması</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>Ölçüt</th><th>Maddi Temizlik</th><th>Hükmi Temizlik</th><th>Manevi Temizlik</th></tr></thead>\n              <tbody><tr><td>Uygulama Alanı</td><td>Beden, elbise ve çevrenin görünür kirlerden arındırılmasıdır.</td><td>Abdest, gusül ve teyemmüm alarak abdestsizlik halinin giderilmesidir.</td><td>Kalbin yalan, kıskançlık ve kötü huylardan arındırılmasıdır.</td></tr><tr><td>Temel Amaç</td><td>Sağlığı korumak, ferah ve temiz bir çevrede yaşamaktır.</td><td>İbadetleri yerine getirebilmek için gerekli hazırlığı yapmaktır.</td><td>Ahlaki olgunluğa ulaşmak ve ilahi sevgiyi kazanmaktır.</td></tr><tr><td>Arınma Yöntemi</td><td>Su, sabun ve benzeri temizlik maddeleri kullanılarak yıkanılır.</td><td>Su ile abdest alınır, su yoksa temiz toprakla teyemmüm edilir.</td><td>Tövbe etmek, salih amel işlemek ve güzel ahlakla donanmaktır.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>Maddi ve Hükmi Temizlik Farkı:</strong> Maddi temizlik görünür kirlerin giderilmesidir; hükmi temizlik ise abdest ve gusül gibi ibadete engel durumu ortadan kaldıran dinî arınmadır.</div><div class=\"trap-card\"><strong>Necasetten Taharet Kapsamı:</strong> Necasetten taharet; bedenimizin, elbisemizin ve ibadet edeceğimiz alanların dinen pis kabul edilen maddelerden arındırılmasını ifade eder.</div><div class=\"trap-card\"><strong>Abdestin Farzları ile Sünnetleri:</strong> Abdestin farzı dört tanedir ve Kur&#39;an-ı Kerim&#39;de belirtilmiştir. Misvak kullanmak ve elleri yıkamak gibi uygulamalar ise sünnet kapsamında yer alır.</div><div class=\"trap-card\"><strong>Kerim İsminin Kapsamı:</strong> Kerim ismi sadece cömertlik değil, aynı zamanda Allah&#39;ın kullarına hiçbir karşılık beklemeden sonsuz ikramlarda bulunması anlamına gelir.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“Temizlik, bedeni kirlerden arındırırken kalbi ve ruhu Yüce Allah&#39;ın sevgisine hazırlar.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"unit\",\"header\":{\"grade\":\"7. Sınıf\",\"courseTitle\":\"Temel Dini Bilgiler 2\",\"unitTitle\":\"2.ÜNİTE İSLAM VE TEMİZLİK\",\"title\":\"2.ÜNİTE İSLAM VE TEMİZLİK\",\"subtitle\":\"İslam dininde maddi, hükmi ve manevi temizlik esasları, ibadete hazırlık aşamaları ve Esmayühüsna.\",\"mottoOrQuote\":{\"label\":\"Hadis-i Şerif\",\"text\":\"Temizlik imanın yarısıdır.\",\"source\":\"Tirmizî, Deavât, 86.\"}},\"concepts\":[{\"term\":\"Taharet\",\"definition\":\"Temizlik ile aynı anlama gelen, maddî ve manevî kirlerden arınma halidir. İbadetlerin geçerli olması için yerine getirilmesi gereken temel şartlardan biridir.\",\"highlightKeyword\":\"maddî ve manevî kirlerden\",\"color\":\"amber\"},{\"term\":\"Necaset\",\"definition\":\"Dinen pis sayılan ve ibadetlere engel olan maddeler ile kirlilik durumudur. Bedenin, elbisenin ve ibadet yerlerinin bu tür pisliklerden arındırılması gerekir.\",\"highlightKeyword\":\"dinen pis sayılan\",\"color\":\"emerald\"},{\"term\":\"Hadesten Taharet\",\"definition\":\"Dinî açıdan ibadetleri yerine getirmeye engel olan abdestsizlik hâlinin giderilmesidir. Abdest, gusül veya teyemmüm alarak gerçekleştirilen bir arınma türüdür.\",\"highlightKeyword\":\"abdestsizlik hâlinin\",\"color\":\"sky\"},{\"term\":\"Hükmi Temizlik\",\"definition\":\"Abdest, gusül veya teyemmüm alarak yapılan dinî ve manevî temizlik türüdür. Görünmeyen kirlerin ve abdestsizlik durumunun ortadan kaldırılmasını sağlar.\",\"highlightKeyword\":\"dinî ve manevî temizlik\",\"color\":\"rose\"},{\"term\":\"Maddi Temizlik\",\"definition\":\"Bedenin, elbiselerin ve yaşadığımız çevrenin görünür kirlerden ve pisliklerden arındırılmasıdır. Sağlığı korumak ve ferah bir yaşam sürmek için oldukça önemlidir.\",\"highlightKeyword\":\"görünür kirlerden\",\"color\":\"violet\"},{\"term\":\"Manevi Temizlik\",\"definition\":\"Kalbin yalan, dedikodu, kıskançlık ve kötü duygulardan arındırılmasıdır. Günahlardan tövbe ederek ahlaki olgunluğa ulaşmayı ve erdemli bir insan olmayı hedefler.\",\"highlightKeyword\":\"kalbin yalan, dedikodu\",\"color\":\"orange\"},{\"term\":\"Misvak\",\"definition\":\"Hz. Peygamber Dönemi'nde erak ağacının dallarından elde edilen diş temizliği aracıdır. Peygamberimiz ağız ve diş sağlığına büyük önem vermiş ve misvak kullanmıştır.\",\"highlightKeyword\":\"diş temizliği aracıdır\",\"color\":\"amber\"},{\"term\":\"Salih Amel\",\"definition\":\"Yüce Allah'ın rızasını kazandıracak her türlü iyi, güzel ve yararlı işlerdir. Temiz bir hayat süren ve imanını güzel amellerle destekleyen müminlerin gerçekleştirdiği eylemlerdir.\",\"highlightKeyword\":\"iyi, güzel ve yararlı\",\"color\":\"emerald\"},{\"term\":\"Gusül\",\"definition\":\"Manevi kirlerden ve cünüplük halinden arınmak için bütün vücudu hiç kuru yer kalmadan yıkamaktır. İslam dininde büyük hükmi temizlik olarak kabul edilen önemli bir ibadettir.\",\"highlightKeyword\":\"bütün vücudu hiç kuru yer\",\"color\":\"sky\"},{\"term\":\"Teyemmüm\",\"definition\":\"Suyun bulunmadığı veya su kullanmanın imkansız olduğu durumlarda temiz toprakla yapılan hükmi temizlik işlemidir. Abdest ve gusül yerine geçebilen alternatif bir arınma yoludur.\",\"highlightKeyword\":\"temiz toprakla yapılan\",\"color\":\"rose\"},{\"term\":\"Mest\",\"definition\":\"Ayakları bileklerin üstüne kadar kapatan ince deri ayakkabıdır. Abdest alırken ayakları yıkamak yerine mestler üzerine meshetme kolaylığı dinimiz tarafından tanınmıştır.\",\"highlightKeyword\":\"ince deri ayakkabıdır\",\"color\":\"violet\"},{\"term\":\"Kerim\",\"definition\":\"Yarattıklarını rızıklandıran, cömert, büyük ve karşılıksız ikramlarda bulunan anlamındaki ilahi isimdir. Yüce Allah'ın kullarına karşı sonsuz lütfunu ve keremini ifade eder.\",\"highlightKeyword\":\"cömert, büyük ve karşılıksız\",\"color\":\"orange\"},{\"term\":\"Kuddüs\",\"definition\":\"Her türlü eksiklikten, kusurdan ve hatadan uzak olan kemal ve güzellik sahibidir. Yüce Allah'ın her yönüyle tertemiz, kusursuz ve yüce olduğunu vurgulayan ilahi bir isimdir.\",\"highlightKeyword\":\"her türlü eksiklikten\",\"color\":\"amber\"},{\"term\":\"Tevvab\",\"definition\":\"Günahlardan pişmanlık duyan kulların tövbelerini çokça kabul eden ve bağışlayan demektir. Allah kullarının samimi pişmanlıklarını ve af dileklerini memnuniyetle karşılar.\",\"highlightKeyword\":\"tövbelerini çokça kabul eden\",\"color\":\"emerald\"}],\"sections\":[{\"title\":\"1. Temizlik İmanın Yarısıdır\",\"subtitle\":\"İslam dininde temizliğin önemi, kapsamı ve hayatımızdaki yeri.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"Temizliğin Kapsamı\",\"text\":\"Temizlik bedenin, elbiselerin ve çevrenin kirlerden arındırılması anlamına gelir. Akıl ve kalbin kötü duygu ile düşüncelerden uzak tutulması da dinî temizlik kapsamına girer.\",\"highlightWords\":[\"bedenin, elbiselerin\",\"kötü duygu\"]},{\"label\":\"İlahi Emir ve Sevgi\",\"text\":\"Yüce Allah Müslümanların temiz olmasını emreder ve tertemiz olanları sever. Temizlik bazı ibadetler için şart olduğu gibi Müslümanların hayatının da vazgeçilmez bir parçasıdır.\",\"highlightWords\":[\"tertemiz olanları sever\",\"bazı ibadetler için şart\"]},{\"label\":\"Peygamberimizin Örneği\",\"text\":\"Hz. Peygamber temizlik imanın yarısıdır hadisiyle temizlikle iman arasındaki irtibata dikkat çekmiştir. Hayatı boyunca çevresine temizlik alışkanlığı kazandırmaya çalışmıştır.\",\"highlightWords\":[\"imanın yarısıdır\",\"irtibata dikkat çekmiştir\"]},{\"label\":\"Toplumsal Hedef\",\"text\":\"Dinimiz insanların madden ve manen temiz olmasını ister. Böylece temiz, ahlaklı, dürüst insanlardan ve erdemli bireylerden oluşan huzurlu bir toplum hedeflenmektedir.\",\"highlightWords\":[\"madden ve manen\",\"erdemli bireylerden\"]}]},{\"title\":\"2. Temizlik Çeşitleri\",\"subtitle\":\"Maddi, hükmi ve manevi temizlik türlerinin detayları.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"Maddi Temizlik\",\"text\":\"Maddi temizlik bedenin, elbiselerin, ibadet edilen yerlerin ve yaşadığımız çevrenin görünür kirlerden arındırılmasıdır. Günlük hayatımızda sağlığımızı korumak için beden temizliğine dikkat etmeliyiz.\",\"highlightWords\":[\"görünür kirlerden\",\"beden temizliğine\"]},{\"label\":\"Necasetten Taharet\",\"text\":\"Bazı nesnelerin dinen pis sayılmasına necaset denir. Necasetten taharet ise bedenin, elbisenin ve ibadet alanlarının dinen pis kabul edilen şeylerden temizlenmesi anlamına gelir.\",\"highlightWords\":[\"dinen pis sayılmasına\",\"ibadet alanlarının\"]},{\"label\":\"Hükmi Temizlik\",\"text\":\"Dinimize göre temizlik maddi, hükmi ve manevi olmak üzere üç başlıkta ele alınır. Hükmi temizlik ibadetleri yerine getirebilmek için abdest, gusül veya teyemmüm alarak yapılır.\",\"highlightWords\":[\"maddi, hükmi ve manevi\",\"abdest, gusül\"]},{\"label\":\"Manevi Temizlik\",\"text\":\"Manevi temizlik kalbin yalan, dedikodu ve kıskançlık gibi kötü duygulardan arındırılmasıdır. Bu kirlerden arınmanın en temel yolu samimi bir şekilde tövbe edip iyi ameller işlemektir.\",\"highlightWords\":[\"kötü duygulardan arındırılmasıdır\",\"samimi bir şekilde\"]}]},{\"title\":\"3. İbadete Hazırlanıyorum\",\"subtitle\":\"Abdest, gusül, teyemmüm ve ibadet temizliği esasları.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Abdestin Önemi ve Sünnetleri\",\"text\":\"Abdest belirli uzuvları yıkamak ve başı mesh etmek şeklinde yapılan dinî temizliktir. Sevgili Peygamberimiz diş temizliğine ve abdest alırken sünnetlere riayet etmeye büyük önem vermiştir.\",\"highlightWords\":[\"belirli uzuvları yıkamak\",\"diş temizliğine\"]},{\"label\":\"Abdestin Alınışı\",\"text\":\"Abdest niyet edip besmele çekerek başlar ve ellerin yıkanmasıyla devam eder. Ağız, burun, yüz, kollar, başın mesh edilmesi ve ayakların yıkanmasıyla eksiksiz olarak tamamlanır.\",\"highlightWords\":[\"niyet edip besmele\",\"ayakların yıkanmasıyla\"]},{\"label\":\"İsrafın Yasaklanması\",\"text\":\"İslam dininde her türlü israf ve gösteriş kesinlikle yasaklanmıştır. Sevgili Peygamberimiz akan bir nehir başında bile olunsa abdest alırken suyun israf edilmemesini emretmiştir.\",\"highlightWords\":[\"her türlü israf\",\"suyun israf edilmemesini\"]},{\"label\":\"Gusül ve Teyemmüm\",\"text\":\"Gusül bütün vücudu kuru yer kalmayacak şekilde yıkamaktır. Su bulunmadığı durumlarda ise temiz toprakla teyemmüm alınarak hükmi temizlik ihtiyacı eksiksiz bir şekilde yerine getirilir.\",\"highlightWords\":[\"bütün vücudu kuru yer\",\"temiz toprakla teyemmüm\"]}]},{\"title\":\"4. Esmayühüsnayı Tanıyorum\",\"subtitle\":\"Kerim, Kuddüs ve Tevvab isimlerinin anlamları ve hayatımıza yansıması.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"el-Kerim İsmi\",\"text\":\"Kerim kelimesi cömert ve şerefli anlamlarına gelir. Yüce Allah'ın bu ismi yarattıklarını rızıklandıran, nimetleri karşılıksız veren ve çok ikram eden demektir.\",\"highlightWords\":[\"cömert ve şerefli\",\"nimetleri karşılıksız\"]},{\"label\":\"el-Kuddüs İsmi\",\"text\":\"Kuddüs kelimesi tertemiz ve kusurdan arınmış demektir. Yüce Allah her türlü eksiklikten uzak olan, kemal ve güzellik sahibi tek ve eşsiz yaratıcıdır.\",\"highlightWords\":[\"tertemiz ve kusurdan\",\"her türlü eksiklikten\"]},{\"label\":\"et-Tevvab İsmi\",\"text\":\"Tevvab günahlardan pişmanlık duyan kullarını bağışlayan ve tövbeleri çokça kabul eden demektir. Allah kullarının tövbe etmesinden büyük bir memnuniyet duyar.\",\"highlightWords\":[\"pişmanlık duyan kullarını\",\"tövbeleri çokça kabul eden\"]},{\"label\":\"İsimlerin Hayata Yansıması\",\"text\":\"Müslümanlar bu güzel isimlerin anlamlarını kavrayarak hayatlarını düzenlerler. Günahlardan kaçınır, tövbe eder, cömert davranır ve kalplerini saf tutmaya çalışırlar.\",\"highlightWords\":[\"anlamlarını kavrayarak\",\"kalplerini saf tutmaya\"]}]}],\"comparisonTable\":{\"title\":\"Temizlik Türlerinin Karşılaştırılması\",\"headers\":[\"Ölçüt\",\"Maddi Temizlik\",\"Hükmi Temizlik\",\"Manevi Temizlik\"],\"rows\":[[\"Uygulama Alanı\",\"Beden, elbise ve çevrenin görünür kirlerden arındırılmasıdır.\",\"Abdest, gusül ve teyemmüm alarak abdestsizlik halinin giderilmesidir.\",\"Kalbin yalan, kıskançlık ve kötü huylardan arındırılmasıdır.\"],[\"Temel Amaç\",\"Sağlığı korumak, ferah ve temiz bir çevrede yaşamaktır.\",\"İbadetleri yerine getirebilmek için gerekli hazırlığı yapmaktır.\",\"Ahlaki olgunluğa ulaşmak ve ilahi sevgiyi kazanmaktır.\"],[\"Arınma Yöntemi\",\"Su, sabun ve benzeri temizlik maddeleri kullanılarak yıkanılır.\",\"Su ile abdest alınır, su yoksa temiz toprakla teyemmüm edilir.\",\"Tövbe etmek, salih amel işlemek ve güzel ahlakla donanmaktır.\"]]},\"criticalPoints\":[{\"title\":\"Maddi ve Hükmi Temizlik Farkı\",\"description\":\"Maddi temizlik görünür kirlerin giderilmesidir; hükmi temizlik ise abdest ve gusül gibi ibadete engel durumu ortadan kaldıran dinî arınmadır.\"},{\"title\":\"Necasetten Taharet Kapsamı\",\"description\":\"Necasetten taharet; bedenimizin, elbisemizin ve ibadet edeceğimiz alanların dinen pis kabul edilen maddelerden arındırılmasını ifade eder.\"},{\"title\":\"Abdestin Farzları ile Sünnetleri\",\"description\":\"Abdestin farzı dört tanedir ve Kur'an-ı Kerim'de belirtilmiştir. Misvak kullanmak ve elleri yıkamak gibi uygulamalar ise sünnet kapsamında yer alır.\"},{\"title\":\"Kerim İsminin Kapsamı\",\"description\":\"Kerim ismi sadece cömertlik değil, aynı zamanda Allah'ın kullarına hiçbir karşılık beklemeden sonsuz ikramlarda bulunması anlamına gelir.\"}],\"notebookNotes\":[{\"groupTitle\":\"Temel Temizlik İlkeleri\",\"points\":[\"Temizlik imanın yarısıdır hadisi dinimizin temizliğe verdiği değeri gösterir.\",\"Dinimiz maddi, hükmi ve manevi olmak üzere temizliği üç başlıkta inceler.\",\"Necasetten taharet beden, elbise ve ibadet yerlerinin pislikten arınmasıdır.\"]},{\"groupTitle\":\"İbadete Hazırlık Notları\",\"points\":[\"Abdest yüzü, kolları, başı ve ayakları belirli ölçüde yıkamakla yapılır.\",\"Abdest alırken akan nehirde bile olsa suyun israf edilmesi yasaktır.\",\"Gusül abdesti ağız ve burun dahil bütün vücudun yıkanmasıyla alınır.\"]},{\"groupTitle\":\"Esmayühüsna Notları\",\"points\":[\"Kerim ismi Allah'ın cömertliğini ve karşılıksız ikramlarını ifade eder.\",\"Kuddüs ismi Yüce Allah'ın her türlü eksiklikten uzak olduğunu belirtir.\",\"Tevvab ismi Allah'ın tövbeleri çokça kabul edip bağışladığını gösterir.\"]}],\"footerQuote\":\"Temizlik, bedeni kirlerden arındırırken kalbi ve ruhu Yüce Allah'ın sevgisine hazırlar.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T19:47:23.433Z"
+}

@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3. Fatiha Suresi ve Bakara Suresinin 1-24. Ayetleri — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 5. Sınıf<br/>Kur&#39;an-ı Kerim</div>
+      <div class="title-area">
+        <div class="title-banner">3. Fatiha Suresi ve Bakara Suresinin 1-24. Ayetleri</div>
+        <div class="subtitle-banner">✨ Fatiha Suresi ile Bakara Suresi&#39;nin ilk yirmi dört ayetinin anlamı ve okunması.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Kur&#39;an&#39;ın Özü:</strong> “Elif, Lâm, Mîm. Kendisinde şüphe olmayan bu kitap, taktva sahipleri için bir hidayet rehberidir.” <em>(Bakara Suresi, 1-2 sure ayetleri)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">11 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Fatiha Suresi</span>
+                <div>Kur&#39;an-ı Kerim&#39;in ilk suresi olup <mark>yedi ayetten oluşan</mark> ve namazların her rekatında okunan temel duadır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Bakara Suresi</span>
+                <div>Kur&#39;an-ı Kerim&#39;in <mark>en uzun suresi</mark> olan ve Medine döneminde nazil olan mukaddes bir sure metnidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Mahreç</span>
+                <div>Kur&#39;an harflerinin ağız, boğaz ve dudaklardaki <mark>çıkış yerlerine</mark> verilen temel telaffuz adıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Tecvit</span>
+                <div>Kur&#39;an-ı Kerim&#39;i harflerin haklarını vererek kurallarına uygun bir şekilde <mark>güzel okuma ilmidir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Takva</span>
+                <div>Allah&#39;ın emirlerine uyup yasaklarından kaçınarak <mark>sorumluluk bilinciyle</mark> yaşama halidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Hidayet</span>
+                <div>İnsanları <mark>hak yola ulaştıran</mark>, onlara doğru ile yanlışı ayırt etme yeteneği kazandıran ilahi rehberliktir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Geyb</span>
+                <div>İnsan <mark>duyularıyla algılayamadığı</mark>, ancak iman yoluyla kabul ettiği gayb alemi ve gizli hakikatlerdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">İnfak</span>
+                <div>Müslümanların Allah&#39;ın rızasını kazanmak için <mark>mallarından ihtiyaç sahiplerine</mark> harcama yapmasıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Muttaki</span>
+                <div>Günahlardan sakınan, Allah&#39;ın emirlerine titizlikle uyan ve <mark>bilinçli bir iman</mark> yaşayan kimsedir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Euzübesmele</span>
+                <div>Kur&#39;an okumaya başlarken <mark>sığınma ve Allah&#39;ın adı</mark> ile işe başlama amacıyla okunan kutsal formüldür.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Müflis</span>
+                <div>Dünya ve ahiret hayatında ilahi rehberliğe uyarak <mark>kurtuluşa eren</mark> ve saadete kavuşan kimsedir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Kur&#39;an Okuma ve Öğrenme Süreci</div>
+        <p class="sec-sub">Kur&#39;an okumanın önemi, hazırlık aşamaları ve temel sorumluluklar.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Önemli Sorumluluk:</strong> Kur&#39;an-ı Kerim&#39;i okumayı öğrenmek Müslümanlar için hem önemli bir <mark>sorumluluk</mark> hem de <mark>sabır ve kararlılık</mark> gerektiren bir süreçtir. Bu süreci başarıyla tamamlamak kişiye huzur ve manevi güç kazandırır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Dinleme ve Takip:</strong> Fatiha suresi ile Bakara suresinin ilk yirmi dört ayetini öğretmeninizden veya güvenilir kaynaklardan <mark>dikkatlice dinlemelisiniz</mark>. <mark>Doğru okuyuşu</mark> öğrenmek için sesli dinleme yapmak oldukça etkilidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Yüzünden Okuma:</strong> Ayetleri Mushaf üzerinden euzübesmele çekerek <mark>yüzünden okumaya</mark> özen göstermelisiniz. Okuma sırasında <mark>acele etmeden</mark> harflerin haklarını vererek tilavet gerçekleştirmek gerekir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Mahreç Kuralları:</strong> Ayetleri okurken harfleri <mark>mahreçlerine uygun</mark> olarak <mark>telaffuz etmeye</mark> büyük bir dikkat göstermelisiniz. Doğru telaffuz, kelimelerin anlamlarının bozulmaması için temel şarttır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">5</div>
+                <div class="list-content"><strong>Tecvit Uygulaması:</strong> Temada öğrendiğiniz <mark>tecvit kurallarını</mark> okuduğunuz ayetlerde tespit ederek <mark>aktif bir şekilde</mark> uygulamalısınız. Kuralları bilmek Kur&#39;an&#39;ı daha güzel ve hatasız okumanızı sağlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">6</div>
+                <div class="list-content"><strong>Sabır ve Kararlılık:</strong> Yüzünden okuma sırasındaki <mark>sorumluluklarınızı</mark> yerine getirmek için her zaman <mark>kararlı ve sabırlı</mark> olmaya gayret etmelisiniz. Öğrenme yolunda karşılaşılan zorluklar sabırla aşılır.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Bakara Suresinin Başlangıç Ayetleri</div>
+        <p class="sec-sub">Bakara suresi 1-5. ayetlerin muhtevası ve müminlerin özellikleri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Mukatta Harfleri:</strong> Bakara suresi <mark>Elif, Lâm, Mîm</mark> harfleri ile başlamaktadır. Bu harflerin anlamı ve hikmeti Yüce Allah katında mahfuz olup Kur&#39;an&#39;ın <mark>eşsizliğine</mark> işaret eder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Şüphe Olmayan Kitap:</strong> Ayetlerde Kur&#39;an-ı Kerim&#39;in kendisinde hiçbir <mark>şüphe olmayan</mark> ilahi bir kitap olduğu açıkça vurgulanır. Bu kitap insanlık için kusursuz bir <mark>hidayet kaynağıdır</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Gaybe İman:</strong> Müttakiler <mark>gaybe inanır</mark>, yani duyu organlarıyla algılayamadıkları ancak Allah&#39;ın bildirdiği hakikatleri <mark>kalpten tasdik ederler</mark>. İmanın temeli görünmeyene inanma bilincidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Namaz ve İnfak:</strong> Gerçek müminler <mark>namazı dosdoğru kılarlar</mark> ve kendilerine rızık olarak verilen <mark>mallardan Allah yolunda</mark> harcama yaparlar. İbadet ile yardımlaşma her zaman birlikte anılır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">5</div>
+                <div class="list-content"><strong>Ahiret Bilinci:</strong> Müminler kendilerine <mark>indirilen vahye</mark> ve kendilerinden önce indirilen ilahi mesajlara inandıkları gibi ahiret gününe de <mark>kesin olarak iman</mark> ederler.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">6</div>
+                <div class="list-content"><strong>Kurtuluşa Erenler:</strong> Rablerinin gösterdiği <mark>hidayet yolunda</mark> ilerleyen bu erdemli topluluk, dünya ve ahirette <mark>kurtuluşa erenlerin</mark> ta kendileridir.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. İnananlar, İnkarcılar ve Münafıklar</div>
+        <p class="sec-sub">Bakara suresinin devamındaki ayetlerde insan gruplarının nitelikleri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>İnkarcıların Durumu:</strong> Kuran&#39;ın mesajına karşı <mark>inkâr tutumu</mark> sergileyenler için uyarılar yapılmış olup kalplerinin mühürlendiği ifade edilmiştir. Onlar için <mark>büyük bir azap</mark> hazırlanmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Münafık Karakteri:</strong> İnsanlar arasında inandıklarını söyleyip kalben <mark>inanmayan münafık</mark> grupları da detaylıca anlatılmaktadır. Onlar Allah&#39;ı ve müminleri aldatmaya çalışırlar ancak yalnızca <mark>kendilerini kandırırlar</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Kalplerdeki Hastalık:</strong> Münafıkların <mark>kalplerinde manevi</mark> bir hastalık bulunur ve yalan söyledikleri için Allah onların hastalıklarını artırır. Onlar yeryüzünde <mark>bozguncu oldukları</mark> halde kendilerini ıslahatçı sanırlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Hakikat Karşısındaki Tavır:</strong> Gerçek inananlarla karşılaştıklarında <mark>iman ettiklerini</mark> söylerler, ancak kendi şeytanlarıyla baş başa kaldıklarında <mark>alay ettiklerini</mark> belirtirler. Allah da onların bu tutumlarıyla istihza eder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">5</div>
+                <div class="list-content"><strong>Zararlı Ticaret:</strong> Bu kimseler <mark>hidayet karşılığında</mark> <mark>dalaleti satın almışlardır</mark> ki bu ticaretleri asla kâr getirmemiş ve hidayete erememişlerdir. Yanlış tercihler insana sadece zarar getirir.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Fatiha Suresinin Anlamı ve Muhtevası</div>
+        <p class="sec-sub">Kur&#39;an&#39;ın özü olan Fatiha Suresi&#39;nin temel kavramları ve duaları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Besmele ve Hamt:</strong> Fatiha suresi rahim olan Allah&#39;ın adıyla başlar ve <mark>Alemlerin Rabbi</mark> olan Allah&#39;a <mark>hamd ile devam</mark> eder. Bütün övgüler ve şükürler alemleri yaratan Yüce Allah&#39;a mahsustur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Rahmet ve Adalet:</strong> Surede Allah&#39;ın <mark>merhamet sahibi</mark> olduğu ve <mark>hesap gününün maliki</mark> bulunduğu açıkça zikredilir. Bu durum insanın sorumluluk bilincini daima canlı tutar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>İbadet ve Yardım:</strong> <mark>Yalnızca Allah&#39;a kulluk</mark> edeceğimizi ve yalnızca O&#39;ndan <mark>yardım dileyeceğimizi</mark> bu suredeki ayetle ikrar ederiz. Kulluk bilinci hayatımızın merkezinde yer alır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Hidayet Talebi:</strong> Bizi <mark>dosdoğru yola</mark> iletmesi için Rabbimize yönelir ve bu yolda sebat isteriz. Doğru yol, <mark>nimete erdirdiği</mark> kulların yoludur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">5</div>
+                <div class="list-content"><strong>Doğru Yolun Yolcuları:</strong> <mark>Gazaba uğrayanların</mark> ve sapıtanların yolundan uzak durmayı dileyerek hayatımızı ilahi ölçülere göre tanzim ederiz. Fatiha her namazda okunan en <mark>kapsamlı duadır</mark>.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Fatiha Suresi ile Bakara Suresinin Temel Özellikleri</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Özellik</th><th>Fatiha Suresi</th><th>Bakara Suresi</th></tr></thead>
+              <tbody><tr><td>İniş Yeri</td><td>Mekke döneminde nazil olmuştur.</td><td>Medine döneminde nazil olmuştur.</td></tr><tr><td>Ayet Sayısı</td><td>Yedi ayetten oluşan kısa bir suredir.</td><td>İki yüz seksen altı ayetten oluşan en uzun suredir.</td></tr><tr><td>Temel Konu</td><td>Hamt, ibadet, kulluk ve hidayet duasıdır.</td><td>İman esasları, ibadetler, ahlak ve toplumsal hayattır.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Fatiha ve Bakara Farkı:</strong> Fatiha suresi Mekke&#39;de inmiş yedi ayetlik bir dua suresiyken, Bakara suresi Medine&#39;de inmiş uzun bir teşrii suredir.</div><div class="trap-card"><strong>Mümin ve Münafık Ayrımı:</strong> Müminler kalpten inanıp bunu amelleriyle gösterirken, münafıklar iki yüzlü bir tutum sergileyerek içindekini gizlerler.</div><div class="trap-card"><strong>Mahreç ve Tecvit İlişkisi:</strong> Mahreç harflerin çıkış yerini belirlerken tecvit o harflerin okuyuş kurallarını ve niteliklerini düzenler.</div><div class="trap-card"><strong>Gaybe İman Bilinci:</strong> Gaybe iman, gözle görülmeyen ilahi hakikatleri akıl ve vahiy rehberliğinde şeksiz şüphesiz kabul etmek demektir.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Kur&#39;an-ı Kerim&#39;i okumak, anlamak ve hayatımıza tatbik etmek kalplerimizi aydınlatan en büyük rehberimizdir.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"5. Sınıf","courseTitle":"Kur'an-ı Kerim","unitTitle":"3.Kur'an-ı Kerim'i Öğreniyorum","title":"3. Fatiha Suresi ve Bakara Suresinin 1-24. Ayetleri","subtitle":"Fatiha Suresi ile Bakara Suresi'nin ilk yirmi dört ayetinin anlamı ve okunması.","mottoOrQuote":{"label":"Kur'an'ın Özü","text":"Elif, Lâm, Mîm. Kendisinde şüphe olmayan bu kitap, taktva sahipleri için bir hidayet rehberidir.","source":"Bakara Suresi, 1-2 sure ayetleri"}},"concepts":[{"term":"Fatiha Suresi","definition":"Kur'an-ı Kerim'in ilk suresi olup yedi ayetten oluşan ve namazların her rekatında okunan temel duadır.","highlightKeyword":"yedi ayetten oluşan","color":"amber"},{"term":"Bakara Suresi","definition":"Kur'an-ı Kerim'in en uzun suresi olan ve Medine döneminde nazil olan mukaddes bir sure metnidir.","highlightKeyword":"en uzun suresi","color":"emerald"},{"term":"Mahreç","definition":"Kur'an harflerinin ağız, boğaz ve dudaklardaki çıkış yerlerine verilen temel telaffuz adıdır.","highlightKeyword":"çıkış yerlerine","color":"sky"},{"term":"Tecvit","definition":"Kur'an-ı Kerim'i harflerin haklarını vererek kurallarına uygun bir şekilde güzel okuma ilmidir.","highlightKeyword":"güzel okuma ilmidir","color":"rose"},{"term":"Takva","definition":"Allah'ın emirlerine uyup yasaklarından kaçınarak sorumluluk bilinciyle yaşama halidir.","highlightKeyword":"sorumluluk bilinciyle","color":"violet"},{"term":"Hidayet","definition":"İnsanları hak yola ulaştıran, onlara doğru ile yanlışı ayırt etme yeteneği kazandıran ilahi rehberliktir.","highlightKeyword":"hak yola ulaştıran","color":"orange"},{"term":"Geyb","definition":"İnsan duyularıyla algılayamadığı, ancak iman yoluyla kabul ettiği gayb alemi ve gizli hakikatlerdir.","highlightKeyword":"duyularıyla algılayamadığı","color":"amber"},{"term":"İnfak","definition":"Müslümanların Allah'ın rızasını kazanmak için mallarından ihtiyaç sahiplerine harcama yapmasıdır.","highlightKeyword":"mallarından ihtiyaç sahiplerine","color":"emerald"},{"term":"Muttaki","definition":"Günahlardan sakınan, Allah'ın emirlerine titizlikle uyan ve bilinçli bir iman yaşayan kimsedir.","highlightKeyword":"bilinçli bir iman","color":"sky"},{"term":"Euzübesmele","definition":"Kur'an okumaya başlarken sığınma ve Allah'ın adı ile işe başlama amacıyla okunan kutsal formüldür.","highlightKeyword":"sığınma ve Allah'ın adı","color":"rose"},{"term":"Müflis","definition":"Dünya ve ahiret hayatında ilahi rehberliğe uyarak kurtuluşa eren ve saadete kavuşan kimsedir.","highlightKeyword":"kurtuluşa eren","color":"violet"}],"sections":[{"title":"1. Kur'an Okuma ve Öğrenme Süreci","subtitle":"Kur'an okumanın önemi, hazırlık aşamaları ve temel sorumluluklar.","themeColor":"sky","items":[{"label":"Önemli Sorumluluk","text":"Kur'an-ı Kerim'i okumayı öğrenmek Müslümanlar için hem önemli bir sorumluluk hem de sabır ve kararlılık gerektiren bir süreçtir. Bu süreci başarıyla tamamlamak kişiye huzur ve manevi güç kazandırır.","highlightWords":["sorumluluk","sabır ve kararlılık"]},{"label":"Dinleme ve Takip","text":"Fatiha suresi ile Bakara suresinin ilk yirmi dört ayetini öğretmeninizden veya güvenilir kaynaklardan dikkatlice dinlemelisiniz. Doğru okuyuşu öğrenmek için sesli dinleme yapmak oldukça etkilidir.","highlightWords":["dikkatlice dinlemelisiniz","doğru okuyuşu"]},{"label":"Yüzünden Okuma","text":"Ayetleri Mushaf üzerinden euzübesmele çekerek yüzünden okumaya özen göstermelisiniz. Okuma sırasında acele etmeden harflerin haklarını vererek tilavet gerçekleştirmek gerekir.","highlightWords":["yüzünden okumaya","acele etmeden"]},{"label":"Mahreç Kuralları","text":"Ayetleri okurken harfleri mahreçlerine uygun olarak telaffuz etmeye büyük bir dikkat göstermelisiniz. Doğru telaffuz, kelimelerin anlamlarının bozulmaması için temel şarttır.","highlightWords":["mahreçlerine uygun","telaffuz etmeye"]},{"label":"Tecvit Uygulaması","text":"Temada öğrendiğiniz tecvit kurallarını okuduğunuz ayetlerde tespit ederek aktif bir şekilde uygulamalısınız. Kuralları bilmek Kur'an'ı daha güzel ve hatasız okumanızı sağlar.","highlightWords":["tecvit kurallarını","aktif bir şekilde"]},{"label":"Sabır ve Kararlılık","text":"Yüzünden okuma sırasındaki sorumluluklarınızı yerine getirmek için her zaman kararlı ve sabırlı olmaya gayret etmelisiniz. Öğrenme yolunda karşılaşılan zorluklar sabırla aşılır.","highlightWords":["sorumluluklarınızı","kararlı ve sabırlı"]}]},{"title":"2. Bakara Suresinin Başlangıç Ayetleri","subtitle":"Bakara suresi 1-5. ayetlerin muhtevası ve müminlerin özellikleri.","themeColor":"rose","items":[{"label":"Mukatta Harfleri","text":"Bakara suresi Elif, Lâm, Mîm harfleri ile başlamaktadır. Bu harflerin anlamı ve hikmeti Yüce Allah katında mahfuz olup Kur'an'ın eşsizliğine işaret eder.","highlightWords":["Elif, Lâm, Mîm","eşsizliğine"]},{"label":"Şüphe Olmayan Kitap","text":"Ayetlerde Kur'an-ı Kerim'in kendisinde hiçbir şüphe olmayan ilahi bir kitap olduğu açıkça vurgulanır. Bu kitap insanlık için kusursuz bir hidayet kaynağıdır.","highlightWords":["şüphe olmayan","hidayet kaynağıdır"]},{"label":"Gaybe İman","text":"Müttakiler gaybe inanır, yani duyu organlarıyla algılayamadıkları ancak Allah'ın bildirdiği hakikatleri kalpten tasdik ederler. İmanın temeli görünmeyene inanma bilincidir.","highlightWords":["gaybe inanır","kalpten tasdik ederler"]},{"label":"Namaz ve İnfak","text":"Gerçek müminler namazı dosdoğru kılarlar ve kendilerine rızık olarak verilen mallardan Allah yolunda harcama yaparlar. İbadet ile yardımlaşma her zaman birlikte anılır.","highlightWords":["namazı dosdoğru kılarlar","mallardan Allah yolunda"]},{"label":"Ahiret Bilinci","text":"Müminler kendilerine indirilen vahye ve kendilerinden önce indirilen ilahi mesajlara inandıkları gibi ahiret gününe de kesin olarak iman ederler.","highlightWords":["indirilen vahye","kesin olarak iman"]},{"label":"Kurtuluşa Erenler","text":"Rablerinin gösterdiği hidayet yolunda ilerleyen bu erdemli topluluk, dünya ve ahirette kurtuluşa erenlerin ta kendileridir.","highlightWords":["hidayet yolunda","kurtuluşa erenlerin"]}]},{"title":"3. İnananlar, İnkarcılar ve Münafıklar","subtitle":"Bakara suresinin devamındaki ayetlerde insan gruplarının nitelikleri.","themeColor":"violet","items":[{"label":"İnkarcıların Durumu","text":"Kuran'ın mesajına karşı inkâr tutumu sergileyenler için uyarılar yapılmış olup kalplerinin mühürlendiği ifade edilmiştir. Onlar için büyük bir azap hazırlanmıştır.","highlightWords":["inkâr tutumu","büyük bir azap"]},{"label":"Münafık Karakteri","text":"İnsanlar arasında inandıklarını söyleyip kalben inanmayan münafık grupları da detaylıca anlatılmaktadır. Onlar Allah'ı ve müminleri aldatmaya çalışırlar ancak yalnızca kendilerini kandırırlar.","highlightWords":["inanmayan münafık","kendilerini kandırırlar"]},{"label":"Kalplerdeki Hastalık","text":"Münafıkların kalplerinde manevi bir hastalık bulunur ve yalan söyledikleri için Allah onların hastalıklarını artırır. Onlar yeryüzünde bozguncu oldukları halde kendilerini ıslahatçı sanırlar.","highlightWords":["kalplerinde manevi","bozguncu oldukları"]},{"label":"Hakikat Karşısındaki Tavır","text":"Gerçek inananlarla karşılaştıklarında iman ettiklerini söylerler, ancak kendi şeytanlarıyla baş başa kaldıklarında alay ettiklerini belirtirler. Allah da onların bu tutumlarıyla istihza eder.","highlightWords":["iman ettiklerini","alay ettiklerini"]},{"label":"Zararlı Ticaret","text":"Bu kimseler hidayet karşılığında dalaleti satın almışlardır ki bu ticaretleri asla kâr getirmemiş ve hidayete erememişlerdir. Yanlış tercihler insana sadece zarar getirir.","highlightWords":["hidayet karşılığında","dalaleti satın almışlardır"]}]},{"title":"4. Fatiha Suresinin Anlamı ve Muhtevası","subtitle":"Kur'an'ın özü olan Fatiha Suresi'nin temel kavramları ve duaları.","themeColor":"amber","items":[{"label":"Besmele ve Hamt","text":"Fatiha suresi rahim olan Allah'ın adıyla başlar ve Alemlerin Rabbi olan Allah'a hamd ile devam eder. Bütün övgüler ve şükürler alemleri yaratan Yüce Allah'a mahsustur.","highlightWords":["Alemlerin Rabbi","hamd ile devam"]},{"label":"Rahmet ve Adalet","text":"Surede Allah'ın merhamet sahibi olduğu ve hesap gününün maliki bulunduğu açıkça zikredilir. Bu durum insanın sorumluluk bilincini daima canlı tutar.","highlightWords":["merhamet sahibi","hesap gününün maliki"]},{"label":"İbadet ve Yardım","text":"Yalnızca Allah'a kulluk edeceğimizi ve yalnızca O'ndan yardım dileyeceğimizi bu suredeki ayetle ikrar ederiz. Kulluk bilinci hayatımızın merkezinde yer alır.","highlightWords":["Yalnızca Allah'a kulluk","yardım dileyeceğimizi"]},{"label":"Hidayet Talebi","text":"Bizi dosdoğru yola iletmesi için Rabbimize yönelir ve bu yolda sebat isteriz. Doğru yol, nimete erdirdiği kulların yoludur.","highlightWords":["dosdoğru yola","nimete erdirdiği"]},{"label":"Doğru Yolun Yolcuları","text":"Gazaba uğrayanların ve sapıtanların yolundan uzak durmayı dileyerek hayatımızı ilahi ölçülere göre tanzim ederiz. Fatiha her namazda okunan en kapsamlı duadır.","highlightWords":["Gazaba uğrayanların","kapsamlı duadır"]}]}],"comparisonTable":{"title":"Fatiha Suresi ile Bakara Suresinin Temel Özellikleri","headers":["Özellik","Fatiha Suresi","Bakara Suresi"],"rows":[["İniş Yeri","Mekke döneminde nazil olmuştur.","Medine döneminde nazil olmuştur."],["Ayet Sayısı","Yedi ayetten oluşan kısa bir suredir.","İki yüz seksen altı ayetten oluşan en uzun suredir."],["Temel Konu","Hamt, ibadet, kulluk ve hidayet duasıdır.","İman esasları, ibadetler, ahlak ve toplumsal hayattır."]]},"criticalPoints":[{"title":"Fatiha ve Bakara Farkı","description":"Fatiha suresi Mekke'de inmiş yedi ayetlik bir dua suresiyken, Bakara suresi Medine'de inmiş uzun bir teşrii suredir."},{"title":"Mümin ve Münafık Ayrımı","description":"Müminler kalpten inanıp bunu amelleriyle gösterirken, münafıklar iki yüzlü bir tutum sergileyerek içindekini gizlerler."},{"title":"Mahreç ve Tecvit İlişkisi","description":"Mahreç harflerin çıkış yerini belirlerken tecvit o harflerin okuyuş kurallarını ve niteliklerini düzenler."},{"title":"Gaybe İman Bilinci","description":"Gaybe iman, gözle görülmeyen ilahi hakikatleri akıl ve vahiy rehberliğinde şeksiz şüphesiz kabul etmek demektir."}],"notebookNotes":[{"groupTitle":"Kur'an Okuma Kuralları","points":["Kur'an okumaya başlarken mutlaka euzübesmele çekilmeli ve sesli okunmalıdır.","Harflerin mahreçlerine uyarak ve tecvit kurallarına dikkat ederek okunmalıdır.","Okuma sürecinde sabırlı ve kararlı olunarak sorumluluklar yerine getirilmelidir."]},{"groupTitle":"Fatiha Suresinin Özellikleri","points":["Fatiha Suresi yedi ayetten oluşur ve Kur'an'ın açılış suresidir.","Her namazın her rekatında okunması farz olan temel bir duadır.","İnsanı Allah'a yönelten, kulluk bilincini ve hidayet isteğini öğreten metindir."]},{"groupTitle":"Bakara Suresi İlk Ayetleri","points":["Bakara Suresi Medine'de inen Kur'an'ın en uzun suresi olma özelliğini taşır.","İlk ayetlerde müttakilerin özellikleri; gaybe iman, namaz ve infak olarak sayılmıştır.","Ayetlerde inananlar, inkarcılar ve münafıklar olmak üzere üç insan tipi anlatılır."]}],"footerQuote":"Kur'an-ı Kerim'i okumak, anlamak ve hayatımıza tatbik etmek kalplerimizi aydınlatan en büyük rehberimizdir."}</script>
+</body>
+</html>

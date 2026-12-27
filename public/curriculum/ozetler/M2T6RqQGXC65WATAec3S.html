@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2. Peygamberimizin Hayatında İnfak ve Sadaka — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 8. Sınıf<br/>Peygamberimizin Hayatı</div>
+      <div class="title-area">
+        <div class="title-banner">2. Peygamberimizin Hayatında İnfak ve Sadaka</div>
+        <div class="subtitle-banner">✨ Hz. Muhammed&#39;in cömertlik, paylaşma ve yardımlaşma dolu örnek hayatı.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Ayet Meali:</strong> “Sevdiğiniz şeylerden Allah yolunda harcamadıkça iyiliğe eremezsiniz. Her ne harcarsanız, şüphesiz Allah onu bilir.” <em>(Âl-i İmrân suresi, 92. ayet.)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">10 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">İnfak</span>
+                <div>Müslümanın Allah&#39;ın rızasını kazanmak amacıyla malından ve servetinden ihtiyaç sahiplerine <mark>harcama yapmasıdır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Sadaka</span>
+                <div>Bir müslümanın Allah rızası için maddi veya manevi olarak yaptığı her türlü <mark>güzel iş ve yardımdır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Zekat</span>
+                <div>İslam dininde belli bir zenginlik ölçüsüne ulaşan kişilerin yılda bir kez malından <mark>belirli bir oranı vermesidir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Cömertlik</span>
+                <div>İnsanın malını, imkânlarını ve sevgisini başkalarıyla hiçbir karşılık beklemeden <mark>paylaşabilme erdemidir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Ashab-ı Suffa</span>
+                <div>Mescid-i Nebevi&#39;nin bitişiğinde kalan, ilim öğrenen ve barınma imkânı olmayan <mark>yoksul sahabi grubudur</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">İsar</span>
+                <div>Bir kişinin kendisinin de ihtiyaç duymasına rağmen kendi payını kardeşine vererek onu <mark>kendisine tercih etmesidir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Hicret</span>
+                <div>Müslümanların baskı ve zulümden kaçarak Mekke&#39;den <mark>Medine&#39;ye göç etmesi</mark> ve yeni bir medeniyet kurmasıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Ensar</span>
+                <div>Mekke&#39;den gelen muhacir kardeşlerine evlerini, mallarını ve her türlü imkânlarını açan <mark>Medineli Müslümanlardır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Muhacir</span>
+                <div>Allah yolunda ve inançları uğruna Mekke&#39;yi terk ederek <mark>Medine&#39;ye hicret eden</mark> fedakâr Müslümanlardır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Tebessüm</span>
+                <div>Hz. Muhammed&#39;in sadaka kapsamında değerlendirdiği, insanlara karşı <mark>güler yüzlü</mark> ve tatlı dilli olma halidir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Peygamberimizin Cömertlik Anlayışı</div>
+        <p class="sec-sub">Hz. Muhammed&#39;in hayatında infak ve cömertliğin yeri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Örnek Cömertlik:</strong> Hz. Muhammed hayatı boyunca <mark>hiçbir zaman</mark> elindekileri kendisi için saklamamış, her zaman yoksullarla paylaşmıştır. Kendisinden bir şey istendiğinde asla <mark>geri çevirmez</mark>, verecek bir şeyi yoksa ödünç alarak yardım ederdi.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Maddi ve Manevi Paylaşım:</strong> Peygamberimiz sadece <mark>maddi mallarını</mark> değil, sevgisini, bilgisini ve tebessümünü de çevresindeki insanlarla paylaşırdı. O, <mark>veren el</mark>in alan elden her zaman daha hayırlı olduğunu hem söylemiş hem de yaşayarak göstermiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>İhtiyaç Sahiplerine Öncelik:</strong> Peygamberimiz kendi evindeki <mark>yoksulluğu</mark> ve açlığı dert etmez, eline geçen imkânları hemen <mark>muhtaç insanlara</mark> dağıtırdı. Evinde günlerce yemek pişmediği olur, ancak o her zaman misafirlerin ve fakirlerin karnını doyurmaya öncelik verirdi.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Ramazan Ayında Cömertlik:</strong> Hz. Muhammed özellikle mübarek <mark>Ramazan ayında</mark> rüzgâr gibi esen <mark>cömert bir tutum</mark> sergilerdi. Cebrail ile buluştuğunda Kur&#39;an okur ve hayırda bulunma konusunda zamandan bağımsız olarak sınırsız bir cömertlik gösterirdi.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Medine Dönemi ve Kardeşlik Hukuku</div>
+        <p class="sec-sub">Muhacir ve Ensar arasındaki yardımlaşma modeli.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Kardeşlik Sözleşmesi:</strong> Hicret sonrasında Hz. Muhammed Mekkeli muhacirler ile Medineli ensarı <mark>kardeş ilan etmiştir</mark>. Bu kardeşlik hukuku sayesinde yurtsuz kalan müslümanlar Medine&#39;de <mark>güven ve huzur</mark> içinde yaşama imkânı bulmuştur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Ensarın Fedakârlığı:</strong> Medineli ensar, Mekke&#39;den gelen kardeşleriyle <mark>evlerini</mark>, tarlalarını ve mallarını büyük bir memnuniyetle paylaşmıştır. Onlar hiçbir ayrım yapmaksızın ellerindeki imkânları muhacirlerle bölüşerek <mark>örnek bir dayanışma</mark> sergilemişlerdir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>İsar Bilinci:</strong> Ensar, kendi ihtiyaçları olmasına rağmen muhacir kardeşlerini kendilerine tercih ederek büyük bir <mark>isar</mark> örneği göstermiştir. Bu <mark>fedakârlık</mark> İslam tarihinde toplumsal dayanışmanın ve kardeşliğin en muazzam tablosunu oluşturmuştur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Ekonomik Hayatın Canlanması:</strong> Kurulan bu güçlü infak ve yardımlaşma ağı sayesinde Medine&#39;de kısa sürede <mark>ekonomik denge</mark> sağlanmıştır. Çalışkan ensar ile ticaret ehli muhacirlerin ortaklığı şehre <mark>bereket</mark> ve huzur getirmiştir.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Suffa Ehli ve Toplumsal Destek</div>
+        <p class="sec-sub">Mescid-i Nebevi&#39;de ilim ve yardımlaşma merkezi.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Suffa Ashabının Durumu:</strong> Mescid-i Nebevi&#39;nin bir köşesinde kalan suffa ashabı, <mark>maddi durumu yetersiz</mark> olan ve kendilerini tamamen ilme adayan yoksul kimselerdi. Hz. Muhammed bu insanların iaşe ve ibate sorunlarıyla bizzat ilgilenirdi.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Toplumsal Yardımlaşma:</strong> Sahabeler suffa ehline hurma, ekmek ve kıyafet gibi <mark>temel ihtiyaç</mark> malzemelerini sürekli olarak ulaştırırlardı. Peygamberimiz de evine gelen her türlü yiyeceği öncelikle bu yoksul <mark>ilim talebelerine</mark> gönderirdi.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>İlim ve İnfakın Buluşması:</strong> Suffa ashabı sadece <mark>yardım alan</mark> değil, aynı zamanda İslam&#39;ı öğrenen ve çevre kabilelere öğreten <mark>öğretmenlerdi</mark>. İnfak sayesinde geçinen bu gençler İslam&#39;ın yayılmasında çok önemli roller üstlenmişlerdir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Peygamberimizin İlgi ve Desteği:</strong> Hz. Muhammed suffa ashabını hiçbir zaman <mark>yalnız bırakmamış</mark>, onların maddi ve manevi tüm ihtiyaçlarıyla yakından ilgilenmiştir. Onların <mark>eğitim almasını</mark> sağlayarak İslam toplumunun geleceğine yön vermiştir.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Hz. Muhammed&#39;in Sadaka Anlayışı ve Geniş Kapsamı</div>
+        <p class="sec-sub">Maddi imkânı olmayanlar için sadaka çeşitleri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Tebessüm ve Güler Yüz:</strong> Hz. Muhammed sadakanın sadece parayla veya malla yapılan bir ibadet olmadığını öğremiştir. Din kardeşine <mark>tebessüm etmenin</mark>, güler yüz göstermenin bile <mark>sadaka sayıldığını</mark> müjdelemiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Güzel Söz ve İyilik:</strong> İnsanlara tatlı dille hitap etmek, onları rahatlatmak ve <mark>güzel söz</mark> söylemek sadaka olarak kabul edilmiştir. Peygamberimiz diliyle insanları incitmeyen ve onlara faydalı olan herkesin <mark>sadaka sevabı</mark> alacağını belirtmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Yoldan Taşı Kaldırmak:</strong> İnsanların geçiş yolu üzerindeki taş, diken veya zararlı bir nesneyi kenara çekmek sadaka olarak değerlendirilmiştir. Bu yaklaşım İslam&#39;ın toplumsal <mark>çevre bilincine</mark> ve kamu malına verdiği değeri açıkça göstermektedir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Amme Hizmetleri:</strong> Yolunu kaybetmiş birine <mark>rehberlik etmek</mark>, kör bir kişiye kılavuzluk etmek sadaka ibadeti kapsamındadır. Her Müslümanın her gün gücü oranında bu tür iyilikleri yaparak <mark>şükür borcunu</mark> ödemesi tavsiye edilmiştir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 İnfak, Sadaka ve Zekat Kavramlarının Karşılaştırılması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Ölçüt</th><th>İnfak</th><th>Sadaka</th><th>Zekat</th></tr></thead>
+              <tbody><tr><td>Farziyet Durumu</td><td>Genellikle gönüllülük esasına dayanan bir ibadettir.</td><td>Tamamen isteğe bağlı ve nafile ibadet türüdür.</td><td>Şartları taşıyan zengin Müslümanlar için farzdır.</td></tr><tr><td>Kapsamı ve Ölçüsü</td><td>Her türlü maddi harcamayı ve mal varlığını kapsar.</td><td>Maddi ve manevi her türlü iyilik ve yardımı kapsar.</td><td>Belirli bir nisap miktarı ve oranla sınırlıdır.</td></tr><tr><td>Zamanlaması</td><td>Yılın her günü ve istenilen zamanda yapılabilir.</td><td>Her an, her saniye ve günün her saatinde yapılabilir.</td><td>Yılda bir kez ve kameri takvime göre ödenir.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>İnfak ve Zekat Ayrımı:</strong> Zekat belli şartlara bağlı ve farz bir ibadet iken, infak hem farz harcamaları hem de gönüllü bağışları içine alan daha geniş bir kavramdır.</div><div class="trap-card"><strong>Sadakanın Geniş Anlamı:</strong> Sadaka kelimesi sadece para veya gıda yardımını ifade etmez; tebessüm etmek, yol ortasındaki taşı kaldırmak ve güzel söz söylemek de sadakadır.</div><div class="trap-card"><strong>Muhacir ve Ensar İlişkisi:</strong> Muhacirler Mekke&#39;den hicret eden yurtsuz Müslümanlardır, ensar ise onlara kucak açan ve evlerini paylaşan Medineli yerli halktır.</div><div class="trap-card"><strong>İsar ile Cömertlik Farkı:</strong> Cömertlik elindekini paylaşmak iken, isar kişinin kendisinin de çok ihtiyaç duymasına rağmen payını kardeşine vererek onu tercih etmesidir.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Peygamberimizin izinden giderek paylaşmayı ve yardımlaşmayı hayatımızın merkezine koymalıyız.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"8. Sınıf","courseTitle":"Peygamberimizin Hayatı","unitTitle":"4. ÜNİTE En Güzel Örnek Peygamberimiz","title":"2. Peygamberimizin Hayatında İnfak ve Sadaka","subtitle":"Hz. Muhammed'in cömertlik, paylaşma ve yardımlaşma dolu örnek hayatı.","mottoOrQuote":{"label":"Ayet Meali","text":"Sevdiğiniz şeylerden Allah yolunda harcamadıkça iyiliğe eremezsiniz. Her ne harcarsanız, şüphesiz Allah onu bilir.","source":"Âl-i İmrân suresi, 92. ayet."}},"concepts":[{"term":"İnfak","definition":"Müslümanın Allah'ın rızasını kazanmak amacıyla malından ve servetinden ihtiyaç sahiplerine harcama yapmasıdır.","highlightKeyword":"harcama yapmasıdır","color":"amber"},{"term":"Sadaka","definition":"Bir müslümanın Allah rızası için maddi veya manevi olarak yaptığı her türlü güzel iş ve yardımdır.","highlightKeyword":"güzel iş ve yardımdır","color":"emerald"},{"term":"Zekat","definition":"İslam dininde belli bir zenginlik ölçüsüne ulaşan kişilerin yılda bir kez malından belirli bir oranı vermesidir.","highlightKeyword":"belirli bir oranı vermesidir","color":"sky"},{"term":"Cömertlik","definition":"İnsanın malını, imkânlarını ve sevgisini başkalarıyla hiçbir karşılık beklemeden paylaşabilme erdemidir.","highlightKeyword":"paylaşabilme erdemidir","color":"rose"},{"term":"Ashab-ı Suffa","definition":"Mescid-i Nebevi'nin bitişiğinde kalan, ilim öğrenen ve barınma imkânı olmayan yoksul sahabi grubudur.","highlightKeyword":"yoksul sahabi grubudur","color":"violet"},{"term":"İsar","definition":"Bir kişinin kendisinin de ihtiyaç duymasına rağmen kendi payını kardeşine vererek onu kendisine tercih etmesidir.","highlightKeyword":"kendisine tercih etmesidir","color":"orange"},{"term":"Hicret","definition":"Müslümanların baskı ve zulümden kaçarak Mekke'den Medine'ye göç etmesi ve yeni bir medeniyet kurmasıdır.","highlightKeyword":"Medine'ye göç etmesi","color":"amber"},{"term":"Ensar","definition":"Mekke'den gelen muhacir kardeşlerine evlerini, mallarını ve her türlü imkânlarını açan Medineli Müslümanlardır.","highlightKeyword":"Medineli Müslümanlardır","color":"emerald"},{"term":"Muhacir","definition":"Allah yolunda ve inançları uğruna Mekke'yi terk ederek Medine'ye hicret eden fedakâr Müslümanlardır.","highlightKeyword":"Medine'ye hicret eden","color":"sky"},{"term":"Tebessüm","definition":"Hz. Muhammed'in sadaka kapsamında değerlendirdiği, insanlara karşı güler yüzlü ve tatlı dilli olma halidir.","highlightKeyword":"güler yüzlü","color":"rose"}],"sections":[{"title":"1. Peygamberimizin Cömertlik Anlayışı","subtitle":"Hz. Muhammed'in hayatında infak ve cömertliğin yeri.","themeColor":"sky","items":[{"label":"Örnek Cömertlik","text":"Hz. Muhammed hayatı boyunca hiçbir zaman elindekileri kendisi için saklamamış, her zaman yoksullarla paylaşmıştır. Kendisinden bir şey istendiğinde asla geri çevirmez, verecek bir şeyi yoksa ödünç alarak yardım ederdi.","highlightWords":["hiçbir zaman","geri çevirmez"]},{"label":"Maddi ve Manevi Paylaşım","text":"Peygamberimiz sadece maddi mallarını değil, sevgisini, bilgisini ve tebessümünü de çevresindeki insanlarla paylaşırdı. O, veren elin alan elden her zaman daha hayırlı olduğunu hem söylemiş hem de yaşayarak göstermiştir.","highlightWords":["maddi mallarını","veren el"]},{"label":"İhtiyaç Sahiplerine Öncelik","text":"Peygamberimiz kendi evindeki yoksulluğu ve açlığı dert etmez, eline geçen imkânları hemen muhtaç insanlara dağıtırdı. Evinde günlerce yemek pişmediği olur, ancak o her zaman misafirlerin ve fakirlerin karnını doyurmaya öncelik verirdi.","highlightWords":["yoksulluğu","muhtaç insanlara"]},{"label":"Ramazan Ayında Cömertlik","text":"Hz. Muhammed özellikle mübarek Ramazan ayında rüzgâr gibi esen cömert bir tutum sergilerdi. Cebrail ile buluştuğunda Kur'an okur ve hayırda bulunma konusunda zamandan bağımsız olarak sınırsız bir cömertlik gösterirdi.","highlightWords":["Ramazan ayında","cömert bir tutum"]}]},{"title":"2. Medine Dönemi ve Kardeşlik Hukuku","subtitle":"Muhacir ve Ensar arasındaki yardımlaşma modeli.","themeColor":"rose","items":[{"label":"Kardeşlik Sözleşmesi","text":"Hicret sonrasında Hz. Muhammed Mekkeli muhacirler ile Medineli ensarı kardeş ilan etmiştir. Bu kardeşlik hukuku sayesinde yurtsuz kalan müslümanlar Medine'de güven ve huzur içinde yaşama imkânı bulmuştur.","highlightWords":["kardeş ilan etmiştir","güven ve huzur"]},{"label":"Ensarın Fedakârlığı","text":"Medineli ensar, Mekke'den gelen kardeşleriyle evlerini, tarlalarını ve mallarını büyük bir memnuniyetle paylaşmıştır. Onlar hiçbir ayrım yapmaksızın ellerindeki imkânları muhacirlerle bölüşerek örnek bir dayanışma sergilemişlerdir.","highlightWords":["evlerini","örnek bir dayanışma"]},{"label":"İsar Bilinci","text":"Ensar, kendi ihtiyaçları olmasına rağmen muhacir kardeşlerini kendilerine tercih ederek büyük bir isar örneği göstermiştir. Bu fedakârlık İslam tarihinde toplumsal dayanışmanın ve kardeşliğin en muazzam tablosunu oluşturmuştur.","highlightWords":["isar","fedakârlık"]},{"label":"Ekonomik Hayatın Canlanması","text":"Kurulan bu güçlü infak ve yardımlaşma ağı sayesinde Medine'de kısa sürede ekonomik denge sağlanmıştır. Çalışkan ensar ile ticaret ehli muhacirlerin ortaklığı şehre bereket ve huzur getirmiştir.","highlightWords":["ekonomik denge","bereket"]}]},{"title":"3. Suffa Ehli ve Toplumsal Destek","subtitle":"Mescid-i Nebevi'de ilim ve yardımlaşma merkezi.","themeColor":"violet","items":[{"label":"Suffa Ashabının Durumu","text":"Mescid-i Nebevi'nin bir köşesinde kalan suffa ashabı, maddi durumu yetersiz olan ve kendilerini tamamen ilme adayan yoksul kimselerdi. Hz. Muhammed bu insanların iaşe ve ibate sorunlarıyla bizzat ilgilenirdi.","highlightWords":["maddi durumu yetersiz"]},{"label":"Toplumsal Yardımlaşma","text":"Sahabeler suffa ehline hurma, ekmek ve kıyafet gibi temel ihtiyaç malzemelerini sürekli olarak ulaştırırlardı. Peygamberimiz de evine gelen her türlü yiyeceği öncelikle bu yoksul ilim talebelerine gönderirdi.","highlightWords":["temel ihtiyaç","ilim talebelerine"]},{"label":"İlim ve İnfakın Buluşması","text":"Suffa ashabı sadece yardım alan değil, aynı zamanda İslam'ı öğrenen ve çevre kabilelere öğreten öğretmenlerdi. İnfak sayesinde geçinen bu gençler İslam'ın yayılmasında çok önemli roller üstlenmişlerdir.","highlightWords":["yardım alan","öğretmenlerdi"]},{"label":"Peygamberimizin İlgi ve Desteği","text":"Hz. Muhammed suffa ashabını hiçbir zaman yalnız bırakmamış, onların maddi ve manevi tüm ihtiyaçlarıyla yakından ilgilenmiştir. Onların eğitim almasını sağlayarak İslam toplumunun geleceğine yön vermiştir.","highlightWords":["yalnız bırakmamış","eğitim almasını"]}]},{"title":"4. Hz. Muhammed'in Sadaka Anlayışı ve Geniş Kapsamı","subtitle":"Maddi imkânı olmayanlar için sadaka çeşitleri.","themeColor":"amber","items":[{"label":"Tebessüm ve Güler Yüz","text":"Hz. Muhammed sadakanın sadece parayla veya malla yapılan bir ibadet olmadığını öğremiştir. Din kardeşine tebessüm etmenin, güler yüz göstermenin bile sadaka sayıldığını müjdelemiştir.","highlightWords":["tebessüm etmenin","sadaka sayıldığını"]},{"label":"Güzel Söz ve İyilik","text":"İnsanlara tatlı dille hitap etmek, onları rahatlatmak ve güzel söz söylemek sadaka olarak kabul edilmiştir. Peygamberimiz diliyle insanları incitmeyen ve onlara faydalı olan herkesin sadaka sevabı alacağını belirtmiştir.","highlightWords":["güzel söz","sadaka sevabı"]},{"label":"Yoldan Taşı Kaldırmak","text":"İnsanların geçiş yolu üzerindeki taş, diken veya zararlı bir nesneyi kenara çekmek sadaka olarak değerlendirilmiştir. Bu yaklaşım İslam'ın toplumsal çevre bilincine ve kamu malına verdiği değeri açıkça göstermektedir.","highlightWords":["çevre bilincine"]},{"label":"Amme Hizmetleri","text":"Yolunu kaybetmiş birine rehberlik etmek, kör bir kişiye kılavuzluk etmek sadaka ibadeti kapsamındadır. Her Müslümanın her gün gücü oranında bu tür iyilikleri yaparak şükür borcunu ödemesi tavsiye edilmiştir.","highlightWords":["rehberlik etmek","şükür borcunu"]}]}],"comparisonTable":{"title":"İnfak, Sadaka ve Zekat Kavramlarının Karşılaştırılması","headers":["Ölçüt","İnfak","Sadaka","Zekat"],"rows":[["Farziyet Durumu","Genellikle gönüllülük esasına dayanan bir ibadettir.","Tamamen isteğe bağlı ve nafile ibadet türüdür.","Şartları taşıyan zengin Müslümanlar için farzdır."],["Kapsamı ve Ölçüsü","Her türlü maddi harcamayı ve mal varlığını kapsar.","Maddi ve manevi her türlü iyilik ve yardımı kapsar.","Belirli bir nisap miktarı ve oranla sınırlıdır."],["Zamanlaması","Yılın her günü ve istenilen zamanda yapılabilir.","Her an, her saniye ve günün her saatinde yapılabilir.","Yılda bir kez ve kameri takvime göre ödenir."]]},"criticalPoints":[{"title":"İnfak ve Zekat Ayrımı","description":"Zekat belli şartlara bağlı ve farz bir ibadet iken, infak hem farz harcamaları hem de gönüllü bağışları içine alan daha geniş bir kavramdır."},{"title":"Sadakanın Geniş Anlamı","description":"Sadaka kelimesi sadece para veya gıda yardımını ifade etmez; tebessüm etmek, yol ortasındaki taşı kaldırmak ve güzel söz söylemek de sadakadır."},{"title":"Muhacir ve Ensar İlişkisi","description":"Muhacirler Mekke'den hicret eden yurtsuz Müslümanlardır, ensar ise onlara kucak açan ve evlerini paylaşan Medineli yerli halktır."},{"title":"İsar ile Cömertlik Farkı","description":"Cömertlik elindekini paylaşmak iken, isar kişinin kendisinin de çok ihtiyaç duymasına rağmen payını kardeşine vererek onu tercih etmesidir."}],"notebookNotes":[{"groupTitle":"Peygamberimizin Cömertliği","points":["Hz. Muhammed hayatı boyunca fakirleri gözetmiş ve elindeki her şeyi paylaşmıştır.","Ramazan aylarında cömertliği rüzgâr gibi esen bir rahmete dönüşürdü.","İsteyen hiç kimseyi elinden geldiğince geri çevirmezdi."]},{"groupTitle":"İnfak ve Sadaka Bilinci","points":["İnfak, Allah rızası için maldan yapılan her türlü harcamayı ifade eder.","Sadaka sadece maddi yardımla sınırlı olmayıp tebessüm ve iyilikleri de kapsar.","Yol üzerindeki engelleri kaldırmak bile sadaka sevabı kazandırır."]},{"groupTitle":"Kardeşlik ve Yardımlaşma","points":["Muhacir ile ensar arasındaki kardeşlik köprüsü İslam tarihinin en büyük dayanışmasıdır.","Ensar, mallarını ve evlerini Mekkeli kardeşleriyle eşit şekilde paylaşmıştır."]}],"footerQuote":"Peygamberimizin izinden giderek paylaşmayı ve yardımlaşmayı hayatımızın merkezine koymalıyız."}</script>
+</body>
+</html>

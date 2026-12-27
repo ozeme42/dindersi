@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1.ÜNİTE İSLAM VE AHLAK — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Temel Dini Bilgiler 2</div>
+      <div class="title-area">
+        <div class="title-banner">1.ÜNİTE İSLAM VE AHLAK</div>
+        <div class="subtitle-banner">✨ İslam ahlakının temelleri, Yüce Allah&#39;a, Peygamberimize, Kur&#39;an-ı Kerim&#39;e ve topluma karşı sorumluluklarımız ile Esmayihüsna.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Ayet Meali:</strong> “Ant olsun, Allah&#39;ın Resulü&#39;nde sizin için; Allah&#39;a ve ahiret gününe kavuşmayı uman, Allah&#39;ı çok zikreden kimseler için güzel bir örnek vardır.” <em>(Ahzab suresi, 21. ayet.)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">13 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Sorumluluk</span>
+                <div>Kişinin kendi <mark>davranışlarının sonuçlarını üstlenmesi</mark> ve bu bilince uygun şekilde hareket etmeye çabalamasıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">İbadet</span>
+                <div>Allah&#39;ın <mark>rızasını kazandıracak</mark> her türlü davranış, duygu ve düşünceyi yerine getirerek kulluk görevini yapmaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Dua</span>
+                <div>İnsanın Allah&#39;a yalvarması, O&#39;ndan <mark>istekte ve dilekte bulunması</mark> suretiyle kurduğu samimi iletişim yoludur.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Zikir</span>
+                <div>Allah&#39;ın yüceliğini ifade etmek, O&#39;na duyulan sevgi ve saygıyı dile getirmek için <mark>O&#39;nu anmak</mark> ve hatırda tutmaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Şükür</span>
+                <div>Allah&#39;ın vermiş olduğu sayısız nimetleri fark ederek söz ve davranışlarımızla O&#39;na <mark>teşekkür etmektir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">İhlas</span>
+                <div>Kişinin bütün söz ve davranışlarında <mark>samimi olması</mark> ve sadece Allah&#39;ın rızasını gözetmesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Sünnet</span>
+                <div>Peygamberimizin <mark>sözleri, uygulamaları</mark> ve sahabilerin yapmış olduğu davranışları onaylaması şeklindeki rehberliğidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Salavat</span>
+                <div>Hz. Peygamber&#39;i anmak, ona <mark>selam göndermek</mark> ve onun için rahmet ile bereket dilemek amacıyla okunan dualardır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Adalet</span>
+                <div>Bir şeyi yerli yerine koymak, <mark>hak sahibine hakkını vermek</mark> ve insan ilişkilerinde eşitliği gözetmektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Ensar</span>
+                <div>Mekke&#39;den Medine&#39;ye hicret eden Müslümanlara <mark>yardımcı olan</mark> ve yurtlarını açan Medineli Müslümanlardır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Aziz</span>
+                <div>Eşi ve benzeri bulunmayacak kadar değerli, karşı konulamaz derecede <mark>güç ve şeref sahibi</mark> olan Yüce Allah&#39;ın ismidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Rahman</span>
+                <div>Bütün canlılara <mark>merhamet eden</mark>, dünyada hiçbir ayrım yapmaksızın her türlü nimeti sürekli veren Yüce Allah&#39;ın ismidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Selam</span>
+                <div>Her türlü eksiklikten uzak olan, yaratmasında kusursuz olan ve kullarına <mark>güvenlik ile esenlik veren</mark> Yüce Allah&#39;ın ismidir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Allah&#39;a (cc) Karşı Ahlaki Sorumluluklarımız</div>
+        <p class="sec-sub">Yüce Yaratıcı&#39;ya karşı iman, ibadet, sevgi, şükür ve ihlas bilinciyle hareket etmek.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Allah&#39;a İman Etmek:</strong> Allah&#39;a iman etmek O&#39;nun <mark>varlığını, birliğini</mark>, eşi ve benzeri olmadığını kabul etmektir. Kâinattaki <mark>mükemmel düzen</mark> Yüce Allah&#39;ın varlığının en önemli işaretidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Emirlere Uymak:</strong> Müslümanlar Allah&#39;ın <mark>emirlerine uymak</mark> ve yasaklarından kaçınmak suretiyle <mark>itaat ederler</mark>. Bu sorumluluk insanları cehennem azabından koruyan temel bir kulluk görevidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>İbadet Etmek:</strong> İbadet, insanın <mark>yaratılış amacını</mark> ifade eder ve Allah&#39;ın rızasını kazandıracak her türlü davranıştır. İbadetler insanda <mark>sorumluluk bilinci</mark> geliştirir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Sevmek ve Zikretmek:</strong> <mark>Allah&#39;ı sevmek</mark> bütün iyiliklerin O&#39;ndan gelmesi sebebiyle en doğal sorumluluktur. Zikir ise Allah&#39;ın <mark>yüceliğini anmak</mark> ve kalplere huzur vermektir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">5</div>
+                <div class="list-content"><strong>Şükretmek ve İhlas:</strong> Verilen <mark>sayısız nimete</mark> dil, kalp ve beden ile şükredilir. İhlas ise bütün söz ve davranışlarda sadece Allah&#39;ın rızasını gözeterek <mark>samimi olmaktır</mark>.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Peygamberimize (cc) Karşı Ahlaki Sorumluluklarımız</div>
+        <p class="sec-sub">Sevgili Peygamberimize iman etmek, sünnetine uymak ve onu herkesten çok sevmek.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Peygamberimize İman:</strong> Hz. Muhammed&#39;in Allah&#39;ın <mark>son peygamberi</mark> olduğuna ve bildirdiklerine <mark>iman etmek</mark> temel sorumluluktur. Bu iman O&#39;na itaati de doğrudan beraberinde getirir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Samimiyetle Teslim Olmak:</strong> Peygamberimizin tebliğ ettiği hükümlerin doğru olduğuna <mark>içtenlikle inanılır</mark>. O bir konuda hüküm verdiğinde hiçbir sıkıntı duymadan <mark>tam bir teslimiyet</mark> gösterilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Örnek Almak ve Sünnet:</strong> Peygamber Efendimiz ahlaki özellikleri ve aile yaşantısıyla Müslümanlara <mark>en güzel örnektir</mark>. Onun <mark>sünnetine uymak</mark> hayatın her alanında yol gösterir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Salavat Getirmek:</strong> Müslümanlar Peygamberimize olan sevgilerini ifade etmek için <mark>salavat getirirler</mark>. Namazlarda okunan dualar ve selam ifadeleri ile bağlılık gösterilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">5</div>
+                <div class="list-content"><strong>Herkesten Çok Sevmek:</strong> Hz. Peygamber&#39;i anne babamızdan ve bütün insanlardan <mark>daha çok sevmek</mark> imanın bir gereğidir. O, müminlere karşı çok <mark>şefkatli ve merhametlidir</mark>.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Kur&#39;an-ı Kerim&#39;e Karşı Ahlaki Sorumluluklarımız</div>
+        <p class="sec-sub">Son ilahi kitabı anlamak, okumak, düşünmek ve hayatımıza rehber edinmek.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Kur&#39;an&#39;a İman Etmek:</strong> Kur&#39;an-ı Kerim&#39;in Yüce Allah tarafından gönderilen <mark>son ilahi kitap</mark> olduğuna inanılır. Onun hiçbir <mark>değişikliğe uğramadan</mark> günümüze ulaştığı kabul edilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Okumak ve Anlamak:</strong> Kur&#39;an&#39;ı ağır ağır, <mark>tane tane okumak</mark> ve ayetler üzerinde düşünmek emredilmiştir. Ayetleri <mark>anlamaya çalışmak</mark> insana huzur ve manevi güç kazandırır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Hayata Yansıtmak:</strong> Kur&#39;an sadece okunmak için değil <mark>hayatın tüm alanlarını</mark> düzenlemek için indirilmiştir. Müslümanlar okudukları ayetleri yaşantılarına <mark>rehber yaparlar</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Hürmet Göstermek:</strong> Kur&#39;an-ı Kerim okunurken <mark>kulak verilip susulması</mark> ve <mark>hürmet gösterilmesi</mark> gerekir. Bu saygı kitaba olan bağlılığın ve teslimiyetin en somut göstergesidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">5</div>
+                <div class="list-content"><strong>Hıfz Etmek:</strong> Kur&#39;an <mark>ayetlerini ezberlemek</mark> ve <mark>hafızlık geleneğini</mark> sürdürmek toplumsal bir sorumluluktur. Nesilden nesile aktarılan bu süreç kitabın korunmasını sağlar.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Topluma Karşı Ahlaki Sorumluluklarımız</div>
+        <p class="sec-sub">Doğruluk, adalet, yardımlaşma ve toplumsal değerlerle huzur içinde yaşamak.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Doğruluk ve Dürüstlük:</strong> Doğruluk söz ve davranışlarda <mark>gerçeği gözetmek</mark>, yalandan sakınmaktır. Verdiği sözü tutmak doğru kimselerin toplumda <mark>güven kazanmasını</mark> sağlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Adaleti Gözetmek:</strong> Adalet bir şeyi yerli yerine koymak ve <mark>hak sahibine hakkını vermek</mark>tir. Müslümanlar şartlar ne olursa olsun her zaman <mark>adaletten ayrılmazlar</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Yardımlaşma ve Dayanışma:</strong> <mark>Yardımlaşma</mark> toplum içinde bir arada yaşamanın zorunlu kıldığı ahlaki sorumluluktur. Zekât, sadaka ve infak gibi ibadetler <mark>kardeşlik bağını</mark> güçlendirir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Büyüğe Saygı Küçüğe Sevgi:</strong> Toplumda <mark>büyüklere saygı</mark> göstermek ve küçükleri sevmek ayrılmaz iki ilkedir. Bu değerler nesiller arasındaki <mark>sevgi köprüsünü</mark> sağlamlaştırır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">5</div>
+                <div class="list-content"><strong>İyiliği Emretmek:</strong> Toplumda <mark>iyiliklerin yaygınlaşması</mark> ve kötülüklerin önlenmesi herkese düşen sorumluluktur. İnsanlar elleriyle, dilleriyle veya kalpleriyle <mark>kötülüğe karşı</mark> dururlar.</div>
+              </div>
+        </div>
+      </section><section class="box box-green">
+        <div class="box-title">📌 5. Esmayihüsrayı Tanıyorum</div>
+        <p class="sec-sub">Yüce Allah&#39;ın güzel isimleri olan Aziz, Rahman ve Selam&#39;ın anlamları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>Aziz İsmi:</strong> Aziz, eşi ve benzeri bulunmayan, karşı konulamaz <mark>güç ve şeref sahibi</mark> demektir. Kâinattaki hiçbir varlığın Allah&#39;ın <mark>iradesine karşı koyması</mark> mümkün değildir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>Rahman İsmi:</strong> Rahman bütün canlılara <mark>merhamet eden</mark> ve sürekli lütuf ve ihsanda bulunan demektir. Bu isim Allah&#39;ın dünyada hiçbir <mark>ayrım yapmadan nimet</mark> vermesini ifade eder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>Selam İsmi:</strong> Selam her türlü <mark>eksiklikten uzak olan</mark> ve kullarına esenlik veren demektir. Bu ismin bilincindeki Müslümanlar çevrelerine <mark>güven veren</mark> güvenilir kişilerdir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>Esmaülhüna Bilinci:</strong> Yüce Allah&#39;ın <mark>güzel isimlerini</mark> öğrenmek O&#39;nu <mark>daha iyi tanımamızı</mark> sağlar. İsimlerin anlamlarını kavrayan müminler hayatlarını bu ilkelere göre düzenlerler.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Allah&#39;ın Aziz, Rahman ve Selam İsimlerinin Kıyaslanması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Ölçüt</th><th>Aziz</th><th>Rahman</th><th>Selam</th></tr></thead>
+              <tbody><tr><td>Temel Anlamı</td><td>Güç, kuvvet ve şeref sahibi olmak.</td><td>Sonsuz merhamet ve şefkatle lütfetmek.</td><td>Kusursuzluk, esenlik ve güvenlik kaynağı olmak.</td></tr><tr><td>Kâinattaki Yansıması</td><td>Hiçbir varlığın iradesine karşı koyamayacağı mutlak otorite.</td><td>Bütün canlılara ayrım yapmaksızın rızık ve nimet verilmesi.</td><td>Yaratılışta kusur bulunmaması ve huzur ortamı sağlanması.</td></tr><tr><td>İnsana Yüklediği Sorumluluk</td><td>Güç ve kudreti yalnızca Allah&#39;tan bilerek O&#39;na sığınmak.</td><td>Yaratılan diğer varlıklara ve insanlara merhametle yaklaşmak.</td><td>Çevresine güven veren, selamı yayan huzurlu bir insan olmak.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>İbadet ve İhlas İlişkisi:</strong> İbadetlerin geçerli ve değerli olması için sadece Allah rızası gözetilerek ihlas ile yapılması şarttır; gösterişten uzak durulmalıdır.</div><div class="trap-card"><strong>Sünnetin Bağlayıcılığı:</strong> Hz. Peygamber&#39;in sünneti Kur&#39;an hükümlerini açıklayan ve uygulayan en temel rehberdir; ona uymak imanın ve itaatin bir gereğidir.</div><div class="trap-card"><strong>Rahman ve Rahim Farkı:</strong> Rahman ismi dünyada hiçbir ayrım yapmaksızın tüm canlılara merhamet etmeyi ifade ederken, Rahim ahirette sadece müminlere merhamet etmesini ifade eder.</div><div class="trap-card"><strong>Kul Hakkı ve Adalet:</strong> Toplumsal sorumlulukların başında gelen adalet, başkalarının haklarına riayet etmeyi ve kul hakkı oluşturacak davranışlardan kaçınmayı gerektirir.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“İslam ahlakı; Allah&#39;a imanla başlar, Peygamber sevgisiyle olgunlaşır, Kur&#39;an rehberliğinde yaşanır ve topluma yayılan adaletle taçlanır.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"unit","header":{"grade":"7. Sınıf","courseTitle":"Temel Dini Bilgiler 2","unitTitle":"1.ÜNİTE İSLAM VE AHLAK","title":"1.ÜNİTE İSLAM VE AHLAK","subtitle":"İslam ahlakının temelleri, Yüce Allah'a, Peygamberimize, Kur'an-ı Kerim'e ve topluma karşı sorumluluklarımız ile Esmayihüsna.","mottoOrQuote":{"label":"Ayet Meali","text":"Ant olsun, Allah'ın Resulü'nde sizin için; Allah'a ve ahiret gününe kavuşmayı uman, Allah'ı çok zikreden kimseler için güzel bir örnek vardır.","source":"Ahzab suresi, 21. ayet."}},"concepts":[{"term":"Sorumluluk","definition":"Kişinin kendi davranışlarının sonuçlarını üstlenmesi ve bu bilince uygun şekilde hareket etmeye çabalamasıdır.","highlightKeyword":"davranışlarının sonuçlarını üstlenmesi","color":"amber"},{"term":"İbadet","definition":"Allah'ın rızasını kazandıracak her türlü davranış, duygu ve düşünceyi yerine getirerek kulluk görevini yapmaktır.","highlightKeyword":"rızasını kazandıracak","color":"emerald"},{"term":"Dua","definition":"İnsanın Allah'a yalvarması, O'ndan istekte ve dilekte bulunması suretiyle kurduğu samimi iletişim yoludur.","highlightKeyword":"istekte ve dilekte bulunması","color":"sky"},{"term":"Zikir","definition":"Allah'ın yüceliğini ifade etmek, O'na duyulan sevgi ve saygıyı dile getirmek için O'nu anmak ve hatırda tutmaktır.","highlightKeyword":"O'nu anmak","color":"rose"},{"term":"Şükür","definition":"Allah'ın vermiş olduğu sayısız nimetleri fark ederek söz ve davranışlarımızla O'na teşekkür etmektir.","highlightKeyword":"teşekkür etmektir","color":"violet"},{"term":"İhlas","definition":"Kişinin bütün söz ve davranışlarında samimi olması ve sadece Allah'ın rızasını gözetmesidir.","highlightKeyword":"samimi olması","color":"orange"},{"term":"Sünnet","definition":"Peygamberimizin sözleri, uygulamaları ve sahabilerin yapmış olduğu davranışları onaylaması şeklindeki rehberliğidir.","highlightKeyword":"sözleri, uygulamaları","color":"amber"},{"term":"Salavat","definition":"Hz. Peygamber'i anmak, ona selam göndermek ve onun için rahmet ile bereket dilemek amacıyla okunan dualardır.","highlightKeyword":"selam göndermek","color":"emerald"},{"term":"Adalet","definition":"Bir şeyi yerli yerine koymak, hak sahibine hakkını vermek ve insan ilişkilerinde eşitliği gözetmektir.","highlightKeyword":"hak sahibine hakkını vermek","color":"sky"},{"term":"Ensar","definition":"Mekke'den Medine'ye hicret eden Müslümanlara yardımcı olan ve yurtlarını açan Medineli Müslümanlardır.","highlightKeyword":"yardımcı olan","color":"rose"},{"term":"Aziz","definition":"Eşi ve benzeri bulunmayacak kadar değerli, karşı konulamaz derecede güç ve şeref sahibi olan Yüce Allah'ın ismidir.","highlightKeyword":"güç ve şeref sahibi","color":"violet"},{"term":"Rahman","definition":"Bütün canlılara merhamet eden, dünyada hiçbir ayrım yapmaksızın her türlü nimeti sürekli veren Yüce Allah'ın ismidir.","highlightKeyword":"merhamet eden","color":"orange"},{"term":"Selam","definition":"Her türlü eksiklikten uzak olan, yaratmasında kusursuz olan ve kullarına güvenlik ile esenlik veren Yüce Allah'ın ismidir.","highlightKeyword":"güvenlik ile esenlik veren","color":"amber"}],"sections":[{"title":"1. Allah'a (cc) Karşı Ahlaki Sorumluluklarımız","subtitle":"Yüce Yaratıcı'ya karşı iman, ibadet, sevgi, şükür ve ihlas bilinciyle hareket etmek.","themeColor":"sky","items":[{"label":"Allah'a İman Etmek","text":"Allah'a iman etmek O'nun varlığını, birliğini, eşi ve benzeri olmadığını kabul etmektir. Kâinattaki mükemmel düzen Yüce Allah'ın varlığının en önemli işaretidir.","highlightWords":["varlığını, birliğini","mükemmel düzen"]},{"label":"Emirlere Uymak","text":"Müslümanlar Allah'ın emirlerine uymak ve yasaklarından kaçınmak suretiyle itaat ederler. Bu sorumluluk insanları cehennem azabından koruyan temel bir kulluk görevidir.","highlightWords":["emirlerine uymak","itaat ederler"]},{"label":"İbadet Etmek","text":"İbadet, insanın yaratılış amacını ifade eder ve Allah'ın rızasını kazandıracak her türlü davranıştır. İbadetler insanda sorumluluk bilinci geliştirir.","highlightWords":["yaratılış amacını","sorumluluk bilinci"]},{"label":"Sevmek ve Zikretmek","text":"Allah'ı sevmek bütün iyiliklerin O'ndan gelmesi sebebiyle en doğal sorumluluktur. Zikir ise Allah'ın yüceliğini anmak ve kalplere huzur vermektir.","highlightWords":["Allah'ı sevmek","yüceliğini anmak"]},{"label":"Şükretmek ve İhlas","text":"Verilen sayısız nimete dil, kalp ve beden ile şükredilir. İhlas ise bütün söz ve davranışlarda sadece Allah'ın rızasını gözeterek samimi olmaktır.","highlightWords":["sayısız nimete","samimi olmaktır"]}]},{"title":"2. Peygamberimize (cc) Karşı Ahlaki Sorumluluklarımız","subtitle":"Sevgili Peygamberimize iman etmek, sünnetine uymak ve onu herkesten çok sevmek.","themeColor":"rose","items":[{"label":"Peygamberimize İman","text":"Hz. Muhammed'in Allah'ın son peygamberi olduğuna ve bildirdiklerine iman etmek temel sorumluluktur. Bu iman O'na itaati de doğrudan beraberinde getirir.","highlightWords":["iman etmek","son peygamberi"]},{"label":"Samimiyetle Teslim Olmak","text":"Peygamberimizin tebliğ ettiği hükümlerin doğru olduğuna içtenlikle inanılır. O bir konuda hüküm verdiğinde hiçbir sıkıntı duymadan tam bir teslimiyet gösterilir.","highlightWords":["içtenlikle inanılır","tam bir teslimiyet"]},{"label":"Örnek Almak ve Sünnet","text":"Peygamber Efendimiz ahlaki özellikleri ve aile yaşantısıyla Müslümanlara en güzel örnektir. Onun sünnetine uymak hayatın her alanında yol gösterir.","highlightWords":["sünnetine uymak","en güzel örnektir"]},{"label":"Salavat Getirmek","text":"Müslümanlar Peygamberimize olan sevgilerini ifade etmek için salavat getirirler. Namazlarda okunan dualar ve selam ifadeleri ile bağlılık gösterilir.","highlightWords":["salavat getirirler"]},{"label":"Herkesten Çok Sevmek","text":"Hz. Peygamber'i anne babamızdan ve bütün insanlardan daha çok sevmek imanın bir gereğidir. O, müminlere karşı çok şefkatli ve merhametlidir.","highlightWords":["daha çok sevmek","şefkatli ve merhametlidir"]}]},{"title":"3. Kur'an-ı Kerim'e Karşı Ahlaki Sorumluluklarımız","subtitle":"Son ilahi kitabı anlamak, okumak, düşünmek ve hayatımıza rehber edinmek.","themeColor":"violet","items":[{"label":"Kur'an'a İman Etmek","text":"Kur'an-ı Kerim'in Yüce Allah tarafından gönderilen son ilahi kitap olduğuna inanılır. Onun hiçbir değişikliğe uğramadan günümüze ulaştığı kabul edilir.","highlightWords":["son ilahi kitap","değişikliğe uğramadan"]},{"label":"Okumak ve Anlamak","text":"Kur'an'ı ağır ağır, tane tane okumak ve ayetler üzerinde düşünmek emredilmiştir. Ayetleri anlamaya çalışmak insana huzur ve manevi güç kazandırır.","highlightWords":["tane tane okumak","anlamaya çalışmak"]},{"label":"Hayata Yansıtmak","text":"Kur'an sadece okunmak için değil hayatın tüm alanlarını düzenlemek için indirilmiştir. Müslümanlar okudukları ayetleri yaşantılarına rehber yaparlar.","highlightWords":["hayatın tüm alanlarını","rehber yaparlar"]},{"label":"Hürmet Göstermek","text":"Kur'an-ı Kerim okunurken kulak verilip susulması ve hürmet gösterilmesi gerekir. Bu saygı kitaba olan bağlılığın ve teslimiyetin en somut göstergesidir.","highlightWords":["kulak verilip susulması","hürmet gösterilmesi"]},{"label":"Hıfz Etmek","text":"Kur'an ayetlerini ezberlemek ve hafızlık geleneğini sürdürmek toplumsal bir sorumluluktur. Nesilden nesile aktarılan bu süreç kitabın korunmasını sağlar.","highlightWords":["ayetlerini ezberlemek","hafızlık geleneğini"]}]},{"title":"4. Topluma Karşı Ahlaki Sorumluluklarımız","subtitle":"Doğruluk, adalet, yardımlaşma ve toplumsal değerlerle huzur içinde yaşamak.","themeColor":"amber","items":[{"label":"Doğruluk ve Dürüstlük","text":"Doğruluk söz ve davranışlarda gerçeği gözetmek, yalandan sakınmaktır. Verdiği sözü tutmak doğru kimselerin toplumda güven kazanmasını sağlar.","highlightWords":["gerçeği gözetmek","güven kazanmasını"]},{"label":"Adaleti Gözetmek","text":"Adalet bir şeyi yerli yerine koymak ve hak sahibine hakkını vermektir. Müslümanlar şartlar ne olursa olsun her zaman adaletten ayrılmazlar.","highlightWords":["hak sahibine hakkını vermek","adaletten ayrılmazlar"]},{"label":"Yardımlaşma ve Dayanışma","text":"Yardımlaşma toplum içinde bir arada yaşamanın zorunlu kıldığı ahlaki sorumluluktur. Zekât, sadaka ve infak gibi ibadetler kardeşlik bağını güçlendirir.","highlightWords":["yardımlaşma","kardeşlik bağını"]},{"label":"Büyüğe Saygı Küçüğe Sevgi","text":"Toplumda büyüklere saygı göstermek ve küçükleri sevmek ayrılmaz iki ilkedir. Bu değerler nesiller arasındaki sevgi köprüsünü sağlamlaştırır.","highlightWords":["büyüklere saygı","sevgi köprüsünü"]},{"label":"İyiliği Emretmek","text":"Toplumda iyiliklerin yaygınlaşması ve kötülüklerin önlenmesi herkese düşen sorumluluktur. İnsanlar elleriyle, dilleriyle veya kalpleriyle kötülüğe karşı dururlar.","highlightWords":["iyiliklerin yaygınlaşması","kötülüğe karşı"]}]},{"title":"5. Esmayihüsrayı Tanıyorum","subtitle":"Yüce Allah'ın güzel isimleri olan Aziz, Rahman ve Selam'ın anlamları.","themeColor":"emerald","items":[{"label":"Aziz İsmi","text":"Aziz, eşi ve benzeri bulunmayan, karşı konulamaz güç ve şeref sahibi demektir. Kâinattaki hiçbir varlığın Allah'ın iradesine karşı koyması mümkün değildir.","highlightWords":["güç ve şeref sahibi","iradesine karşı koyması"]},{"label":"Rahman İsmi","text":"Rahman bütün canlılara merhamet eden ve sürekli lütuf ve ihsanda bulunan demektir. Bu isim Allah'ın dünyada hiçbir ayrım yapmadan nimet vermesini ifade eder.","highlightWords":["merhamet eden","ayrım yapmadan nimet"]},{"label":"Selam İsmi","text":"Selam her türlü eksiklikten uzak olan ve kullarına esenlik veren demektir. Bu ismin bilincindeki Müslümanlar çevrelerine güven veren güvenilir kişilerdir.","highlightWords":["eksiklikten uzak olan","güven veren"]},{"label":"Esmaülhüna Bilinci","text":"Yüce Allah'ın güzel isimlerini öğrenmek O'nu daha iyi tanımamızı sağlar. İsimlerin anlamlarını kavrayan müminler hayatlarını bu ilkelere göre düzenlerler.","highlightWords":["güzel isimlerini","daha iyi tanımamızı"]}]}],"comparisonTable":{"title":"Allah'ın Aziz, Rahman ve Selam İsimlerinin Kıyaslanması","headers":["Ölçüt","Aziz","Rahman","Selam"],"rows":[["Temel Anlamı","Güç, kuvvet ve şeref sahibi olmak.","Sonsuz merhamet ve şefkatle lütfetmek.","Kusursuzluk, esenlik ve güvenlik kaynağı olmak."],["Kâinattaki Yansıması","Hiçbir varlığın iradesine karşı koyamayacağı mutlak otorite.","Bütün canlılara ayrım yapmaksızın rızık ve nimet verilmesi.","Yaratılışta kusur bulunmaması ve huzur ortamı sağlanması."],["İnsana Yüklediği Sorumluluk","Güç ve kudreti yalnızca Allah'tan bilerek O'na sığınmak.","Yaratılan diğer varlıklara ve insanlara merhametle yaklaşmak.","Çevresine güven veren, selamı yayan huzurlu bir insan olmak."]]},"criticalPoints":[{"title":"İbadet ve İhlas İlişkisi","description":"İbadetlerin geçerli ve değerli olması için sadece Allah rızası gözetilerek ihlas ile yapılması şarttır; gösterişten uzak durulmalıdır."},{"title":"Sünnetin Bağlayıcılığı","description":"Hz. Peygamber'in sünneti Kur'an hükümlerini açıklayan ve uygulayan en temel rehberdir; ona uymak imanın ve itaatin bir gereğidir."},{"title":"Rahman ve Rahim Farkı","description":"Rahman ismi dünyada hiçbir ayrım yapmaksızın tüm canlılara merhamet etmeyi ifade ederken, Rahim ahirette sadece müminlere merhamet etmesini ifade eder."},{"title":"Kul Hakkı ve Adalet","description":"Toplumsal sorumlulukların başında gelen adalet, başkalarının haklarına riayet etmeyi ve kul hakkı oluşturacak davranışlardan kaçınmayı gerektirir."}],"notebookNotes":[{"groupTitle":"Allah'a Karşı Sorumluluklar","points":["Allah'a iman etmek, O'nun varlığını ve birliğini kabul etmektir.","İbadet etmek insanın yaratılış gayesini ve varoluş amacını yerine getirmesidir.","Verilen sayısız nimetlere dil, kalp ve beden ile şükredilmelidir.","Zikir, Allah'ı anmak ve kalplerin yalnızca O'nu anmakla huzur bulacağını bilmektir."]},{"groupTitle":"Peygamberimize ve Kur'an'a Karşı Sorumluluklar","points":["Hz. Muhammed'e iman etmek ve sünnetini hayatımızda örnek almak gerekir.","Peygamberimize salavat getirmek O'na olan sevgi ve bağlılığın göstergesidir.","Kur'an-ı Kerim son ilahi kitaptır ve ayetleri düşünülerek okunmalıdır."]},{"groupTitle":"Toplumsal Ahlak ve Esmayihüsna","points":["Doğruluk ve adalet toplumsal huzurun ve insan ilişkilerinin temel taşıdır.","Büyüklere saygı göstermek ve küçükleri sevmek dini ve ahlaki bir sorumluluktur.","Aziz, Rahman ve Selam isimleri Yüce Allah'ın sıfatlarını ve merhametini tanıtır."]}],"footerQuote":"İslam ahlakı; Allah'a imanla başlar, Peygamber sevgisiyle olgunlaşır, Kur'an rehberliğinde yaşanır ve topluma yayılan adaletle taçlanır."}</script>
+</body>
+</html>

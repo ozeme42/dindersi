@@ -1,0 +1,308 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "topic",
+    "header": {
+      "grade": "8. Sınıf",
+      "courseTitle": "Peygamberimizin Hayatı",
+      "unitTitle": "1. ÜNİTE Peygamberimizin Medine Yılları",
+      "title": "1. Peygamberimizin Çocukluk ve Gençlik Yılları",
+      "subtitle": "İslam öncesi Mekke ortamında Hz. Muhammed'in örnek kişiliğinin şekillenmesi.",
+      "mottoOrQuote": {
+        "label": "Kur'an-ı Kerim",
+        "text": "Sen elbette yüce bir ahlak üzeresin.",
+        "source": "Kalem Suresi, 4. ayet."
+      }
+    },
+    "concepts": [
+      {
+        "term": "Yetim",
+        "definition": "Babası hayattayken vefat etmiş olan çocuklara yetim denir. Peygamberimiz de dünyaya gelmeden önce babasını kaybetmiştir.",
+        "highlightKeyword": "babası hayattayken vefat etmiş",
+        "color": "amber"
+      },
+      {
+        "term": "Sütanne",
+        "definition": "Arap geleneklerine göre çocukların sağlıklı büyümesi ve düzgün Arapça öğrenmesi için gönderildikleri aileye sütanne denir.",
+        "highlightKeyword": "düzgün Arapça öğrenmesi",
+        "color": "emerald"
+      },
+      {
+        "term": "Muhammedü'l-Emin",
+        "definition": "Peygamberimizin güvenilirliği ve dürüstlüğü sebebiyle Mekkeliler tarafından kendisine verilen lakaptır. Güvenilir Muhammed anlamına gelir.",
+        "highlightKeyword": "Güvenilir Muhammed",
+        "color": "sky"
+      },
+      {
+        "term": "Hilfü'l-Fudûl",
+        "definition": "Mekke'de haksızlığa uğrayanları korumak ve adaleti sağlamak amacıyla kurulan Erdemliler Topluluğu'dur. Peygamberimiz de bu birliğe katılmıştır.",
+        "highlightKeyword": "Erdemliler Topluluğu",
+        "color": "rose"
+      },
+      {
+        "term": "Kureyş",
+        "definition": "Mekke'nin en güçlü ve saygın kabilesidir. Peygamberimiz bu kabilenin Haşimoğulları koluna mensuptur.",
+        "highlightKeyword": "en güçlü ve saygın",
+        "color": "violet"
+      },
+      {
+        "term": "Cahiliye Dönemi",
+        "definition": "İslam öncesi Arap toplumunda inanç, ahlak ve sosyal yaşam bakımından bilgisizlik ve haksızlıkların hakim olduğu dönemdir.",
+        "highlightKeyword": "bilgisizlik ve haksızlıkların",
+        "color": "orange"
+      },
+      {
+        "term": "Ficar Savaşları",
+        "definition": "Haram aylarda yapılan ve Araplar arasında uzun süren çatışmalardır. Peygamberimiz bu savaşlarda aktif savaşmamış, sadece amcalarına destek olmuştur.",
+        "highlightKeyword": "Haram aylarda yapılan",
+        "color": "amber"
+      },
+      {
+        "term": "Hacerü'l-Esved",
+        "definition": "Kabe'nin köşesinde bulunan ve kutsal kabul edilen siyah taştır. Peygamberimiz bu taşın yerleştirilmesinde hakemlik yapmıştır.",
+        "highlightKeyword": "kutsal kabul edilen",
+        "color": "emerald"
+      },
+      {
+        "term": "Ticaret",
+        "definition": "Peygamberimizin gençlik yıllarında geçimini sağlamak için yaptığı ana meslektir. Dürüstlüğü sayesinde bu alanda büyük başarı kazanmıştır.",
+        "highlightKeyword": "geçimini sağlamak",
+        "color": "sky"
+      },
+      {
+        "term": "Erdem",
+        "definition": "Ahlaki açıdan iyilik, doğruluk ve fazilet sahibi olma durumudur. Peygamberimiz çocukluktan itibaren bu özelliklerle tanınmıştır.",
+        "highlightKeyword": "iyilik, doğruluk ve fazilet",
+        "color": "rose"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Dünyaya Gelişi ve Aile Hayatı",
+        "subtitle": "Peygamberimizin doğduğu çevre ve aile ortamı.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "Mekke'de Doğumu",
+            "text": "Peygamberimiz 571 yılında Mekke'de dünyaya gelmiştir. O dönemde Mekke, Kureyş kabilesinin kontrolünde önemli bir ticaret ve inanç merkezidir.",
+            "highlightWords": [
+              "571 yılında",
+              "Mekke'de"
+            ]
+          },
+          {
+            "label": "Anne ve Babası",
+            "text": "Sevgili Peygamberimizin babasının adı Abdullah, annesinin adı ise Amine'dir. Dünyaya gelmeden kısa süre önce babasını kaybederek yetim kalmıştır.",
+            "highlightWords": [
+              "Abdullah",
+              "Amine'dir"
+            ]
+          },
+          {
+            "label": "Kabile Mensubiyeti",
+            "text": "Mekke'nin en köklü ve saygın kabilesi olan Kureyş'e mensuptur. Kabilenin Haşimoğulları kolundan gelmektedir.",
+            "highlightWords": [
+              "Kureyş'e",
+              "Haşimoğulları"
+            ]
+          },
+          {
+            "label": "Cahiliye Ortamı",
+            "text": "İslam öncesi dönemde Mekke'de putperestlik yaygındır ve ahlaki değerler zayıflamıştır. Peygamberimiz ise bu batıl inançlardan uzak yetişmiştir.",
+            "highlightWords": [
+              "putperestlik"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Sütanne ve Çocukluk Dönemi",
+        "subtitle": "Çöl hayatı ve aile büyüklerinin himayesi.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "Sütanne Geleneği",
+            "text": "Mekke geleneklerine göre bebekler sağlıklı büyüsün ve düzgün Arapça öğrensin diye çölde yaşayan ailelere verilirdi. Peygamberimiz de sütannesi Halime'ye teslim edilmiştir.",
+            "highlightWords": [
+              "sütannesi Halime'ye",
+              "düzgün Arapça"
+            ]
+          },
+          {
+            "label": "Bereketli Yıllar",
+            "text": "Halime'nin ailesi Hz. Muhammed'in evlerine gelmesiyle birlikte büyük bir bereket yaşamıştır. Çöl hayatı sayesinde hem bedenen güçlü hem de fasih Arapça bilen biri olarak yetişmiştir.",
+            "highlightWords": [
+              "büyük bir bereket",
+              "çöl hayatı"
+            ]
+          },
+          {
+            "label": "Aile Kayıpları",
+            "text": "Altı yaşında annesi Amine'yi kaybeden Peygamberimiz öksüz kalmıştır. Ardından dedesi Abdülmuttalib'in yanında kalmaya başlamıştır.",
+            "highlightWords": [
+              "Altı yaşında",
+              "dedesi Abdülmuttalib'in"
+            ]
+          },
+          {
+            "label": "Ebu Talib'in Himayesi",
+            "text": "Dedesinin vefatı üzerine amcası Ebu Talib'in yanında yaşamını sürdürmüştür. Amcası ona kendi çocuklarından bile daha fazla değer vermiştir.",
+            "highlightWords": [
+              "amcası Ebu Talib'in"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Gençlik Yılları ve Çalışma Hayatı",
+        "subtitle": "Çobanlık, ticaret ve erdemli davranışlar.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Çobanlık Mesleği",
+            "text": "Gençlik yıllarında aile bütçesine katkı sağlamak amacıyla çobanlık yapmıştır. Bu meslek ona doğayla baş başa kalma, sabırlı olma ve sorumluluk bilinci kazandırmıştır.",
+            "highlightWords": [
+              "çobanlık yapmıştır",
+              "sorumluluk bilinci"
+            ]
+          },
+          {
+            "label": "Ticaret Kervanları",
+            "text": "Amcası Ebu Talib ile birlikte ticaret kervanlarına katılarak uzak bölgelere seyahat etmiştir. Ticari hayattaki dürüstlüğü ve güvenilirliği ile herkesin takdirini kazanmıştır.",
+            "highlightWords": [
+              "ticaret kervanlarına",
+              "dürüstlüğü ve güvenilirliği"
+            ]
+          },
+          {
+            "label": "Muhammedü'l-Emin",
+            "text": "Mekkeliler O'nun hiçbir zaman yalan söylemediğini ve emanetleri en iyi şekilde koruduğunu biliyordu. Bu sebeple kendisine Güvenilir Muhammed anlamına gelen Muhammedü'l-Emin lakabını vermişlerdir.",
+            "highlightWords": [
+              "Muhammedü'l-Emin",
+              "Güvenilir Muhammed"
+            ]
+          },
+          {
+            "label": "Ficar Savaşları",
+            "text": "Haram aylarda yapılan ve Araplar arasında uzun süren Ficar Savaşlarına katılmıştır. Ancak bu savaşlarda aktif olarak savaşmamış, sadece amcalarına ok taşıyarak destek olmuştur.",
+            "highlightWords": [
+              "Ficar Savaşlarına",
+              "ok taşıyarak destek"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Toplumsal Olaylar ve Hakemlik",
+        "subtitle": "Hilfü'l-Fudûl ve Kabe hakemliği olayları.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "Hilfü'l-Fudûl",
+            "text": "Mekke'de mazlumların hakkını korumak ve adaleti tesis etmek amacıyla kurulan Erdemliler Topluluğu'na katılmıştır. Bu birliğin çalışmalarında aktif rol oynamıştır.",
+            "highlightWords": [
+              "Erdemliler Topluluğu"
+            ]
+          },
+          {
+            "label": "Kabe'nin Tamiri",
+            "text": "Kabe binası sel felaketi nedeniyle zarar gördüğünde Mekkeli kabileler tarafından yeniden inşa edilmiştir. İnşaat bittikten sonra Hacerü'l-Esved taşının yerine konulması konusunda anlaşmazlık çıkmıştır.",
+            "highlightWords": [
+              "Hacerü'l-Esved"
+            ]
+          },
+          {
+            "label": "Adil Hakemlik",
+            "text": "Kabilelerin kavgaya tutuşmak üzere olduğu sırada kapıdan ilk giren kişinin hakem olması kararlaştırılmıştır. İçeri giren Hz. Muhammed'in adil çözümü sayesinde büyük bir kan dökülmesi önlenmiştir.",
+            "highlightWords": [
+              "ilk giren kişi",
+              "adil çözümü"
+            ]
+          },
+          {
+            "label": "Örnek Kişilik",
+            "text": "Çocukluğundan gençliğine kadar her zaman güzel ahlakı ile tanınmıştır. Toplumdaki kötülüklerden uzak durarak peygamberlik öncesi dönemde dahi en güvenilir insan olmuştur.",
+            "highlightWords": [
+              "güzel ahlakı",
+              "güvenilir insan"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Peygamberimizin Hayatındaki Dönemler",
+      "headers": [
+        "Ölçüt",
+        "Çocukluk Dönemi",
+        "Gençlik Dönemi"
+      ],
+      "rows": [
+        [
+          "Sorumluluk",
+          "Aile büyüklerinin himayesinde yetişmiştir.",
+          "Ticaretle uğraşarak geçimini sağlamıştır."
+        ],
+        [
+          "Sosyal Katkı",
+          "Sütanne yanında dilini geliştirmiştir.",
+          "Erdemliler Birliği ile adaleti savunmuştur."
+        ],
+        [
+          "Karakter",
+          "Yetimlik ile olgunlaşmıştır.",
+          "Güvenilirliği ile tanınmıştır."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "Yetim ve Öksüz Ayrımı",
+        "description": "Babası vefat eden çocuk yetim, annesi vefat eden çocuk ise öksüz olarak adlandırılır."
+      },
+      {
+        "title": "Sütanne Gönderme Nedeni",
+        "description": "Sadece bakım için değil, aynı zamanda temiz bir Arapça öğrenmek için şehirden uzaklaşılırdı."
+      },
+      {
+        "title": "Ficar Savaşları Katılımı",
+        "description": "Peygamberimiz bu savaşlarda bizzat savaşmamış, sadece amcalarına ok taşıyarak destek olmuştur."
+      },
+      {
+        "title": "Muhammedü'l-Emin Anlamı",
+        "description": "Bu lakap sadece dürüstlüğü değil, aynı zamanda emanete sahip çıkma özelliğini de kapsar."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Çocukluk Dönemi Notları",
+        "points": [
+          "Peygamberimiz 571 yılında Mekke'de doğmuştur.",
+          "Sütannesi Halime'nin yanında Arapçayı en güzel şekilde öğrenmiştir.",
+          "Annesini ve dedesini küçük yaşta kaybederek yetim kalmıştır."
+        ]
+      },
+      {
+        "groupTitle": "Gençlik Dönemi Notları",
+        "points": [
+          "Gençliğinde çobanlık yaparak sabır ve sorumluluk kazanmıştır.",
+          "Ticari hayatındaki dürüstlüğü ile Muhammedü'l-Emin lakabını almıştır.",
+          "Hilfü'l-Fudûl topluluğuna katılarak adaleti savunmuştur."
+        ]
+      },
+      {
+        "groupTitle": "Karakter Özellikleri",
+        "points": [
+          "Peygamberimiz her zaman güvenilir ve dürüst bir kişiliğe sahipti.",
+          "Haksızlığa karşı her zaman mazlumun yanında yer almıştır."
+        ]
+      }
+    ],
+    "footerQuote": "Peygamberimizin gençliği, dürüstlük ve adaletin her türlü zorluğa karşı en büyük rehber olduğunu göstermektedir."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>1. Peygamberimizin Çocukluk ve Gençlik Yılları — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 8. Sınıf<br/>Peygamberimizin Hayatı</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">1. Peygamberimizin Çocukluk ve Gençlik Yılları</div>\n        <div class=\"subtitle-banner\">✨ İslam öncesi Mekke ortamında Hz. Muhammed&#39;in örnek kişiliğinin şekillenmesi.</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Kur&#39;an-ı Kerim:</strong> “Sen elbette yüce bir ahlak üzeresin.” <em>(Kalem Suresi, 4. ayet.)</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">10 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Yetim</span>\n                <div><mark>Babası hayattayken vefat etmiş</mark> olan çocuklara yetim denir. Peygamberimiz de dünyaya gelmeden önce babasını kaybetmiştir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Sütanne</span>\n                <div>Arap geleneklerine göre çocukların sağlıklı büyümesi ve <mark>düzgün Arapça öğrenmesi</mark> için gönderildikleri aileye sütanne denir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Muhammedü&#39;l-Emin</span>\n                <div>Peygamberimizin güvenilirliği ve dürüstlüğü sebebiyle Mekkeliler tarafından kendisine verilen lakaptır. <mark>Güvenilir Muhammed</mark> anlamına gelir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Hilfü&#39;l-Fudûl</span>\n                <div>Mekke&#39;de haksızlığa uğrayanları korumak ve adaleti sağlamak amacıyla kurulan <mark>Erdemliler Topluluğu</mark>&#39;dur. Peygamberimiz de bu birliğe katılmıştır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Kureyş</span>\n                <div>Mekke&#39;nin <mark>en güçlü ve saygın</mark> kabilesidir. Peygamberimiz bu kabilenin Haşimoğulları koluna mensuptur.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Cahiliye Dönemi</span>\n                <div>İslam öncesi Arap toplumunda inanç, ahlak ve sosyal yaşam bakımından <mark>bilgisizlik ve haksızlıkların</mark> hakim olduğu dönemdir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Ficar Savaşları</span>\n                <div><mark>Haram aylarda yapılan</mark> ve Araplar arasında uzun süren çatışmalardır. Peygamberimiz bu savaşlarda aktif savaşmamış, sadece amcalarına destek olmuştur.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Hacerü&#39;l-Esved</span>\n                <div>Kabe&#39;nin köşesinde bulunan ve <mark>kutsal kabul edilen</mark> siyah taştır. Peygamberimiz bu taşın yerleştirilmesinde hakemlik yapmıştır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Ticaret</span>\n                <div>Peygamberimizin gençlik yıllarında <mark>geçimini sağlamak</mark> için yaptığı ana meslektir. Dürüstlüğü sayesinde bu alanda büyük başarı kazanmıştır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Erdem</span>\n                <div>Ahlaki açıdan <mark>iyilik, doğruluk ve fazilet</mark> sahibi olma durumudur. Peygamberimiz çocukluktan itibaren bu özelliklerle tanınmıştır.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. Dünyaya Gelişi ve Aile Hayatı</div>\n        <p class=\"sec-sub\">Peygamberimizin doğduğu çevre ve aile ortamı.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>Mekke&#39;de Doğumu:</strong> Peygamberimiz <mark>571 yılında</mark> <mark>Mekke&#39;de</mark> dünyaya gelmiştir. O dönemde Mekke, Kureyş kabilesinin kontrolünde önemli bir ticaret ve inanç merkezidir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>Anne ve Babası:</strong> Sevgili Peygamberimizin babasının adı <mark>Abdullah</mark>, annesinin adı ise <mark>Amine&#39;dir</mark>. Dünyaya gelmeden kısa süre önce babasını kaybederek yetim kalmıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Kabile Mensubiyeti:</strong> Mekke&#39;nin en köklü ve saygın kabilesi olan <mark>Kureyş&#39;e</mark> mensuptur. Kabilenin <mark>Haşimoğulları</mark> kolundan gelmektedir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Cahiliye Ortamı:</strong> İslam öncesi dönemde Mekke&#39;de <mark>putperestlik</mark> yaygındır ve ahlaki değerler zayıflamıştır. Peygamberimiz ise bu batıl inançlardan uzak yetişmiştir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. Sütanne ve Çocukluk Dönemi</div>\n        <p class=\"sec-sub\">Çöl hayatı ve aile büyüklerinin himayesi.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>Sütanne Geleneği:</strong> Mekke geleneklerine göre bebekler sağlıklı büyüsün ve <mark>düzgün Arapça</mark> öğrensin diye çölde yaşayan ailelere verilirdi. Peygamberimiz de <mark>sütannesi Halime&#39;ye</mark> teslim edilmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>Bereketli Yıllar:</strong> Halime&#39;nin ailesi Hz. Muhammed&#39;in evlerine gelmesiyle birlikte <mark>büyük bir bereket</mark> yaşamıştır. <mark>Çöl hayatı</mark> sayesinde hem bedenen güçlü hem de fasih Arapça bilen biri olarak yetişmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>Aile Kayıpları:</strong> <mark>Altı yaşında</mark> annesi Amine&#39;yi kaybeden Peygamberimiz öksüz kalmıştır. Ardından <mark>dedesi Abdülmuttalib&#39;in</mark> yanında kalmaya başlamıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>Ebu Talib&#39;in Himayesi:</strong> Dedesinin vefatı üzerine <mark>amcası Ebu Talib&#39;in</mark> yanında yaşamını sürdürmüştür. Amcası ona kendi çocuklarından bile daha fazla değer vermiştir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. Gençlik Yılları ve Çalışma Hayatı</div>\n        <p class=\"sec-sub\">Çobanlık, ticaret ve erdemli davranışlar.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>Çobanlık Mesleği:</strong> Gençlik yıllarında aile bütçesine katkı sağlamak amacıyla <mark>çobanlık yapmıştır</mark>. Bu meslek ona doğayla baş başa kalma, sabırlı olma ve <mark>sorumluluk bilinci</mark> kazandırmıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Ticaret Kervanları:</strong> Amcası Ebu Talib ile birlikte <mark>ticaret kervanlarına</mark> katılarak uzak bölgelere seyahat etmiştir. Ticari hayattaki <mark>dürüstlüğü ve güvenilirliği</mark> ile herkesin takdirini kazanmıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>Muhammedü&#39;l-Emin:</strong> Mekkeliler O&#39;nun hiçbir zaman yalan söylemediğini ve emanetleri en iyi şekilde koruduğunu biliyordu. Bu sebeple kendisine <mark>Güvenilir Muhammed</mark> anlamına gelen <mark>Muhammedü&#39;l-Emin</mark> lakabını vermişlerdir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>Ficar Savaşları:</strong> Haram aylarda yapılan ve Araplar arasında uzun süren <mark>Ficar Savaşlarına</mark> katılmıştır. Ancak bu savaşlarda aktif olarak savaşmamış, sadece amcalarına <mark>ok taşıyarak destek</mark> olmuştur.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. Toplumsal Olaylar ve Hakemlik</div>\n        <p class=\"sec-sub\">Hilfü&#39;l-Fudûl ve Kabe hakemliği olayları.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>Hilfü&#39;l-Fudûl:</strong> Mekke&#39;de mazlumların hakkını korumak ve adaleti tesis etmek amacıyla kurulan <mark>Erdemliler Topluluğu</mark>&#39;na katılmıştır. Bu birliğin çalışmalarında aktif rol oynamıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Kabe&#39;nin Tamiri:</strong> Kabe binası sel felaketi nedeniyle zarar gördüğünde Mekkeli kabileler tarafından yeniden inşa edilmiştir. İnşaat bittikten sonra <mark>Hacerü&#39;l-Esved</mark> taşının yerine konulması konusunda anlaşmazlık çıkmıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Adil Hakemlik:</strong> Kabilelerin kavgaya tutuşmak üzere olduğu sırada kapıdan <mark>ilk giren kişi</mark>nin hakem olması kararlaştırılmıştır. İçeri giren Hz. Muhammed&#39;in <mark>adil çözümü</mark> sayesinde büyük bir kan dökülmesi önlenmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>Örnek Kişilik:</strong> Çocukluğundan gençliğine kadar her zaman <mark>güzel ahlakı</mark> ile tanınmıştır. Toplumdaki kötülüklerden uzak durarak peygamberlik öncesi dönemde dahi en <mark>güvenilir insan</mark> olmuştur.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 Peygamberimizin Hayatındaki Dönemler</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>Ölçüt</th><th>Çocukluk Dönemi</th><th>Gençlik Dönemi</th></tr></thead>\n              <tbody><tr><td>Sorumluluk</td><td>Aile büyüklerinin himayesinde yetişmiştir.</td><td>Ticaretle uğraşarak geçimini sağlamıştır.</td></tr><tr><td>Sosyal Katkı</td><td>Sütanne yanında dilini geliştirmiştir.</td><td>Erdemliler Birliği ile adaleti savunmuştur.</td></tr><tr><td>Karakter</td><td>Yetimlik ile olgunlaşmıştır.</td><td>Güvenilirliği ile tanınmıştır.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>Yetim ve Öksüz Ayrımı:</strong> Babası vefat eden çocuk yetim, annesi vefat eden çocuk ise öksüz olarak adlandırılır.</div><div class=\"trap-card\"><strong>Sütanne Gönderme Nedeni:</strong> Sadece bakım için değil, aynı zamanda temiz bir Arapça öğrenmek için şehirden uzaklaşılırdı.</div><div class=\"trap-card\"><strong>Ficar Savaşları Katılımı:</strong> Peygamberimiz bu savaşlarda bizzat savaşmamış, sadece amcalarına ok taşıyarak destek olmuştur.</div><div class=\"trap-card\"><strong>Muhammedü&#39;l-Emin Anlamı:</strong> Bu lakap sadece dürüstlüğü değil, aynı zamanda emanete sahip çıkma özelliğini de kapsar.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“Peygamberimizin gençliği, dürüstlük ve adaletin her türlü zorluğa karşı en büyük rehber olduğunu göstermektedir.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"topic\",\"header\":{\"grade\":\"8. Sınıf\",\"courseTitle\":\"Peygamberimizin Hayatı\",\"unitTitle\":\"1. ÜNİTE Peygamberimizin Medine Yılları\",\"title\":\"1. Peygamberimizin Çocukluk ve Gençlik Yılları\",\"subtitle\":\"İslam öncesi Mekke ortamında Hz. Muhammed'in örnek kişiliğinin şekillenmesi.\",\"mottoOrQuote\":{\"label\":\"Kur'an-ı Kerim\",\"text\":\"Sen elbette yüce bir ahlak üzeresin.\",\"source\":\"Kalem Suresi, 4. ayet.\"}},\"concepts\":[{\"term\":\"Yetim\",\"definition\":\"Babası hayattayken vefat etmiş olan çocuklara yetim denir. Peygamberimiz de dünyaya gelmeden önce babasını kaybetmiştir.\",\"highlightKeyword\":\"babası hayattayken vefat etmiş\",\"color\":\"amber\"},{\"term\":\"Sütanne\",\"definition\":\"Arap geleneklerine göre çocukların sağlıklı büyümesi ve düzgün Arapça öğrenmesi için gönderildikleri aileye sütanne denir.\",\"highlightKeyword\":\"düzgün Arapça öğrenmesi\",\"color\":\"emerald\"},{\"term\":\"Muhammedü'l-Emin\",\"definition\":\"Peygamberimizin güvenilirliği ve dürüstlüğü sebebiyle Mekkeliler tarafından kendisine verilen lakaptır. Güvenilir Muhammed anlamına gelir.\",\"highlightKeyword\":\"Güvenilir Muhammed\",\"color\":\"sky\"},{\"term\":\"Hilfü'l-Fudûl\",\"definition\":\"Mekke'de haksızlığa uğrayanları korumak ve adaleti sağlamak amacıyla kurulan Erdemliler Topluluğu'dur. Peygamberimiz de bu birliğe katılmıştır.\",\"highlightKeyword\":\"Erdemliler Topluluğu\",\"color\":\"rose\"},{\"term\":\"Kureyş\",\"definition\":\"Mekke'nin en güçlü ve saygın kabilesidir. Peygamberimiz bu kabilenin Haşimoğulları koluna mensuptur.\",\"highlightKeyword\":\"en güçlü ve saygın\",\"color\":\"violet\"},{\"term\":\"Cahiliye Dönemi\",\"definition\":\"İslam öncesi Arap toplumunda inanç, ahlak ve sosyal yaşam bakımından bilgisizlik ve haksızlıkların hakim olduğu dönemdir.\",\"highlightKeyword\":\"bilgisizlik ve haksızlıkların\",\"color\":\"orange\"},{\"term\":\"Ficar Savaşları\",\"definition\":\"Haram aylarda yapılan ve Araplar arasında uzun süren çatışmalardır. Peygamberimiz bu savaşlarda aktif savaşmamış, sadece amcalarına destek olmuştur.\",\"highlightKeyword\":\"Haram aylarda yapılan\",\"color\":\"amber\"},{\"term\":\"Hacerü'l-Esved\",\"definition\":\"Kabe'nin köşesinde bulunan ve kutsal kabul edilen siyah taştır. Peygamberimiz bu taşın yerleştirilmesinde hakemlik yapmıştır.\",\"highlightKeyword\":\"kutsal kabul edilen\",\"color\":\"emerald\"},{\"term\":\"Ticaret\",\"definition\":\"Peygamberimizin gençlik yıllarında geçimini sağlamak için yaptığı ana meslektir. Dürüstlüğü sayesinde bu alanda büyük başarı kazanmıştır.\",\"highlightKeyword\":\"geçimini sağlamak\",\"color\":\"sky\"},{\"term\":\"Erdem\",\"definition\":\"Ahlaki açıdan iyilik, doğruluk ve fazilet sahibi olma durumudur. Peygamberimiz çocukluktan itibaren bu özelliklerle tanınmıştır.\",\"highlightKeyword\":\"iyilik, doğruluk ve fazilet\",\"color\":\"rose\"}],\"sections\":[{\"title\":\"1. Dünyaya Gelişi ve Aile Hayatı\",\"subtitle\":\"Peygamberimizin doğduğu çevre ve aile ortamı.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"Mekke'de Doğumu\",\"text\":\"Peygamberimiz 571 yılında Mekke'de dünyaya gelmiştir. O dönemde Mekke, Kureyş kabilesinin kontrolünde önemli bir ticaret ve inanç merkezidir.\",\"highlightWords\":[\"571 yılında\",\"Mekke'de\"]},{\"label\":\"Anne ve Babası\",\"text\":\"Sevgili Peygamberimizin babasının adı Abdullah, annesinin adı ise Amine'dir. Dünyaya gelmeden kısa süre önce babasını kaybederek yetim kalmıştır.\",\"highlightWords\":[\"Abdullah\",\"Amine'dir\"]},{\"label\":\"Kabile Mensubiyeti\",\"text\":\"Mekke'nin en köklü ve saygın kabilesi olan Kureyş'e mensuptur. Kabilenin Haşimoğulları kolundan gelmektedir.\",\"highlightWords\":[\"Kureyş'e\",\"Haşimoğulları\"]},{\"label\":\"Cahiliye Ortamı\",\"text\":\"İslam öncesi dönemde Mekke'de putperestlik yaygındır ve ahlaki değerler zayıflamıştır. Peygamberimiz ise bu batıl inançlardan uzak yetişmiştir.\",\"highlightWords\":[\"putperestlik\"]}]},{\"title\":\"2. Sütanne ve Çocukluk Dönemi\",\"subtitle\":\"Çöl hayatı ve aile büyüklerinin himayesi.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"Sütanne Geleneği\",\"text\":\"Mekke geleneklerine göre bebekler sağlıklı büyüsün ve düzgün Arapça öğrensin diye çölde yaşayan ailelere verilirdi. Peygamberimiz de sütannesi Halime'ye teslim edilmiştir.\",\"highlightWords\":[\"sütannesi Halime'ye\",\"düzgün Arapça\"]},{\"label\":\"Bereketli Yıllar\",\"text\":\"Halime'nin ailesi Hz. Muhammed'in evlerine gelmesiyle birlikte büyük bir bereket yaşamıştır. Çöl hayatı sayesinde hem bedenen güçlü hem de fasih Arapça bilen biri olarak yetişmiştir.\",\"highlightWords\":[\"büyük bir bereket\",\"çöl hayatı\"]},{\"label\":\"Aile Kayıpları\",\"text\":\"Altı yaşında annesi Amine'yi kaybeden Peygamberimiz öksüz kalmıştır. Ardından dedesi Abdülmuttalib'in yanında kalmaya başlamıştır.\",\"highlightWords\":[\"Altı yaşında\",\"dedesi Abdülmuttalib'in\"]},{\"label\":\"Ebu Talib'in Himayesi\",\"text\":\"Dedesinin vefatı üzerine amcası Ebu Talib'in yanında yaşamını sürdürmüştür. Amcası ona kendi çocuklarından bile daha fazla değer vermiştir.\",\"highlightWords\":[\"amcası Ebu Talib'in\"]}]},{\"title\":\"3. Gençlik Yılları ve Çalışma Hayatı\",\"subtitle\":\"Çobanlık, ticaret ve erdemli davranışlar.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Çobanlık Mesleği\",\"text\":\"Gençlik yıllarında aile bütçesine katkı sağlamak amacıyla çobanlık yapmıştır. Bu meslek ona doğayla baş başa kalma, sabırlı olma ve sorumluluk bilinci kazandırmıştır.\",\"highlightWords\":[\"çobanlık yapmıştır\",\"sorumluluk bilinci\"]},{\"label\":\"Ticaret Kervanları\",\"text\":\"Amcası Ebu Talib ile birlikte ticaret kervanlarına katılarak uzak bölgelere seyahat etmiştir. Ticari hayattaki dürüstlüğü ve güvenilirliği ile herkesin takdirini kazanmıştır.\",\"highlightWords\":[\"ticaret kervanlarına\",\"dürüstlüğü ve güvenilirliği\"]},{\"label\":\"Muhammedü'l-Emin\",\"text\":\"Mekkeliler O'nun hiçbir zaman yalan söylemediğini ve emanetleri en iyi şekilde koruduğunu biliyordu. Bu sebeple kendisine Güvenilir Muhammed anlamına gelen Muhammedü'l-Emin lakabını vermişlerdir.\",\"highlightWords\":[\"Muhammedü'l-Emin\",\"Güvenilir Muhammed\"]},{\"label\":\"Ficar Savaşları\",\"text\":\"Haram aylarda yapılan ve Araplar arasında uzun süren Ficar Savaşlarına katılmıştır. Ancak bu savaşlarda aktif olarak savaşmamış, sadece amcalarına ok taşıyarak destek olmuştur.\",\"highlightWords\":[\"Ficar Savaşlarına\",\"ok taşıyarak destek\"]}]},{\"title\":\"4. Toplumsal Olaylar ve Hakemlik\",\"subtitle\":\"Hilfü'l-Fudûl ve Kabe hakemliği olayları.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"Hilfü'l-Fudûl\",\"text\":\"Mekke'de mazlumların hakkını korumak ve adaleti tesis etmek amacıyla kurulan Erdemliler Topluluğu'na katılmıştır. Bu birliğin çalışmalarında aktif rol oynamıştır.\",\"highlightWords\":[\"Erdemliler Topluluğu\"]},{\"label\":\"Kabe'nin Tamiri\",\"text\":\"Kabe binası sel felaketi nedeniyle zarar gördüğünde Mekkeli kabileler tarafından yeniden inşa edilmiştir. İnşaat bittikten sonra Hacerü'l-Esved taşının yerine konulması konusunda anlaşmazlık çıkmıştır.\",\"highlightWords\":[\"Hacerü'l-Esved\"]},{\"label\":\"Adil Hakemlik\",\"text\":\"Kabilelerin kavgaya tutuşmak üzere olduğu sırada kapıdan ilk giren kişinin hakem olması kararlaştırılmıştır. İçeri giren Hz. Muhammed'in adil çözümü sayesinde büyük bir kan dökülmesi önlenmiştir.\",\"highlightWords\":[\"ilk giren kişi\",\"adil çözümü\"]},{\"label\":\"Örnek Kişilik\",\"text\":\"Çocukluğundan gençliğine kadar her zaman güzel ahlakı ile tanınmıştır. Toplumdaki kötülüklerden uzak durarak peygamberlik öncesi dönemde dahi en güvenilir insan olmuştur.\",\"highlightWords\":[\"güzel ahlakı\",\"güvenilir insan\"]}]}],\"comparisonTable\":{\"title\":\"Peygamberimizin Hayatındaki Dönemler\",\"headers\":[\"Ölçüt\",\"Çocukluk Dönemi\",\"Gençlik Dönemi\"],\"rows\":[[\"Sorumluluk\",\"Aile büyüklerinin himayesinde yetişmiştir.\",\"Ticaretle uğraşarak geçimini sağlamıştır.\"],[\"Sosyal Katkı\",\"Sütanne yanında dilini geliştirmiştir.\",\"Erdemliler Birliği ile adaleti savunmuştur.\"],[\"Karakter\",\"Yetimlik ile olgunlaşmıştır.\",\"Güvenilirliği ile tanınmıştır.\"]]},\"criticalPoints\":[{\"title\":\"Yetim ve Öksüz Ayrımı\",\"description\":\"Babası vefat eden çocuk yetim, annesi vefat eden çocuk ise öksüz olarak adlandırılır.\"},{\"title\":\"Sütanne Gönderme Nedeni\",\"description\":\"Sadece bakım için değil, aynı zamanda temiz bir Arapça öğrenmek için şehirden uzaklaşılırdı.\"},{\"title\":\"Ficar Savaşları Katılımı\",\"description\":\"Peygamberimiz bu savaşlarda bizzat savaşmamış, sadece amcalarına ok taşıyarak destek olmuştur.\"},{\"title\":\"Muhammedü'l-Emin Anlamı\",\"description\":\"Bu lakap sadece dürüstlüğü değil, aynı zamanda emanete sahip çıkma özelliğini de kapsar.\"}],\"notebookNotes\":[{\"groupTitle\":\"Çocukluk Dönemi Notları\",\"points\":[\"Peygamberimiz 571 yılında Mekke'de doğmuştur.\",\"Sütannesi Halime'nin yanında Arapçayı en güzel şekilde öğrenmiştir.\",\"Annesini ve dedesini küçük yaşta kaybederek yetim kalmıştır.\"]},{\"groupTitle\":\"Gençlik Dönemi Notları\",\"points\":[\"Gençliğinde çobanlık yaparak sabır ve sorumluluk kazanmıştır.\",\"Ticari hayatındaki dürüstlüğü ile Muhammedü'l-Emin lakabını almıştır.\",\"Hilfü'l-Fudûl topluluğuna katılarak adaleti savunmuştur.\"]},{\"groupTitle\":\"Karakter Özellikleri\",\"points\":[\"Peygamberimiz her zaman güvenilir ve dürüst bir kişiliğe sahipti.\",\"Haksızlığa karşı her zaman mazlumun yanında yer almıştır.\"]}],\"footerQuote\":\"Peygamberimizin gençliği, dürüstlük ve adaletin her türlü zorluğa karşı en büyük rehber olduğunu göstermektedir.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T19:45:23.475Z"
+}

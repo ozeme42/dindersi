@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3.ÜNİTE – İslam Düşüncesinde Yorumlar — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Din Kültürü ve Ahlak Bilgisi</div>
+      <div class="title-area">
+        <div class="title-banner">3.ÜNİTE – İslam Düşüncesinde Yorumlar</div>
+        <div class="subtitle-banner">✨ Din anlayışındaki yorum farkları, itikadi, fıkhi ve tasavvufi yorum biçimleri ile Alevilik Bektaşilik kültürü.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Ayet Meali:</strong> “Bu Kur’an, âyetlerini düşünsünler ve akıl sahipleri öğüt alsınlar diye sana indirdiğimiz mübarek bir kitaptır.” <em>(Sad suresi, 29. ayet.)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">12 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Din</span>
+                <div>Allah tarafından peygamberler aracılığıyla gönderilen, insanları kendi özgür iradeleriyle iyiye ve doğru olana yöneltmeyi amaçlayan <mark>ilahi kurallar bütünüdür</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Din Anlayışı</span>
+                <div>İnsanların ilahi mesajı <mark>anlama ve yorumlama sürecinde</mark> ortaya koydukları görüşlerin bütünüdür. Kişiye ve zamana göre değişiklik gösterebilir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Mezhep</span>
+                <div>Sözlükte yol ve metot anlamına gelir. Terim olarak ise âlimlerin dinin ayrıntılarına ilişkin konularında kendine özgü kural ve metotlarla oluşturdukları <mark>görüşler toplamıdır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">İtikat</span>
+                <div><mark>Gönülden bağlanma</mark>, kesin karar verme ve samimi olarak inanma anlamına gelir. İslam inanç esaslarının tamamını kapsar ve iman kavramı ile eş anlamlı olarak kullanılır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Fıkıh</span>
+                <div>İnananların Allah&#39;a, insanlara ve diğer varlıklara karşı <mark>hak ve sorumluluklarını</mark> ayrıntılı biçimde ele alan, ibadet ve muamelat kurallarını inceleyen ilim dalıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Tasavvuf</span>
+                <div>İnsana kulluk bilinci kazandırmayı hedefleyen, İslam&#39;ın <mark>manevi yönünü öne çıkaran</mark> ve güzel ahlak sahibi olmayı amaçlayan bir yorum biçimidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Cem</span>
+                <div>Alevilik Bektaşiliğin temel erkânlarından olup sözlükte <mark>bir araya gelmek</mark> ve toplanmak anlamına gelir. Cemevlerinde dedeler rehberliğinde gerçekleştirilir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Semah</span>
+                <div>Alevilik Bektaşilikte müzik eşliğinde yapılan, ilahi aşkı ve coşkuyu simgeleyen <mark>özgün hareketler bütünüdür</mark>. On iki hizmetin önemli bir parçasıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Musahiplik</span>
+                <div>Sohbet arkadaşı ve dost anlamına gelir. <mark>Dayanışma ve paylaşmaya dayalı</mark> bir kardeşlik olup Alevilik Bektaşilik yoluna girmenin temel şartı olarak kabul edilir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Gülbank</span>
+                <div>Farsça kökenli bir kelime olup yapılacak işin hayırlı olması dileğiyle Allah&#39;a yalvarıp yakarmayı dile getiren <mark>kalıplaşmış dua metinleridir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Lokma</span>
+                <div>Alevi Bektaşi kültüründe hazırlanan <mark>yemeklerin genel adıdır</mark>. Bu yemekler yenmeden önce dede veya görevli tarafından lokma duası okunur.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Ocak Kültürü</span>
+                <div>Ev, aile ve soy gibi anlamlara gelen ocak kavramı, Alevi Bektaşi <mark>dedelerinin ailelerini ve soylarını</mark> nitelemek üzere kullanılan köklü bir gelenektir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Din Anlayışındaki Yorum Farklılıkları</div>
+        <p class="sec-sub">Din ile din anlayışı arasındaki farklar ve yorum farklılıklarının ortaya çıkış nedenleri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Din ve Din Anlayışı:</strong> Din, Allah tarafından gönderilen ve değiştirilemeyen <mark>ilahi kurallar bütünüdür</mark>. Din anlayışı ise insanların bu ilahi mesajı akıl ve iradeleriyle yorumlaması sonucu oluşur ve <mark>zamana göre değişebilir</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Coğrafi ve Kültürel Etkenler:</strong> Hz. Muhammed&#39;in vefatından sonra İslamiyet <mark>farklı coğrafyalara hızla yayılmıştır</mark>. Yeni Müslüman olan toplumların kendi kültürlerini koruması, dinin anlaşılmasında <mark>farklı yorumların doğmasına</mark> yol açmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>İnsan Yaratılışındaki Çeşitlilik:</strong> İnsanların zevkleri, bilgi birikimi, meslekleri ve yetenekleri birbirinden farklıdır. Bu <mark>bireysel farklılıklar</mark>, ayetlerin ve hadislerin anlaşılmasında <mark>çeşitli bakış açılarının</mark> ortaya çıkmasını doğrudan etkilemiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Yorumların Toplumsal Değeri:</strong> Dinin temel ilkelerine bağlı kalınarak yapılan yorumlar birer ayrılık değil, aksine düşünce özgürlüğünü geliştiren <mark>zenginliklerdir</mark>. Bu yorumlar toplumda <mark>farklılıklara saygı kültürünün</mark> oluşmasını sağlamıştır.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. İslam Düşüncesinde Yorum Biçimleri</div>
+        <p class="sec-sub">İtikadi, fıkhi ve tasavvufi olmak üzere üç temel yorum biçimi ve mezhepler.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>İtikadi Yorumlar:</strong> İslam&#39;ın <mark>inanç esaslarını</mark> daha iyi anlamak ve açıklamak amacıyla ortaya çıkan yorum biçimidir. <mark>Eşarilik ve Matüridilik</mark> günümüzde de varlığını sürdüren başlıca inanç merkezli ekoller arasında yer alır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Fıkhi Yorumlar:</strong> İbadetlerin şartlarını, hükümlerini ve günlük hayatın kurallarını açıklayan <mark>amelî yorumlardır</mark>. Hanefilik, Şafiilik, Malikilik ve Hanbelilik Müslümanlar arasında yaygın olarak bilinen <mark>dört hak mezheptir</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Tasavvufi Yorumlar:</strong> Müslümanların İslam&#39;ı daha güzel bir şekilde yaşamasını, ahlaklarını güzelleştirmesini ve <mark>manevi yönlerini</mark> geliştirmesini amaçlar. <mark>Yesevilik, Kadirilik</mark>, Mevlevilik ve Nakşibendilik bunlardandır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Mezheplerin Doğuşu:</strong> Zaman içinde sistematik hâle gelen bu yorumlar <mark>mezhep adını almıştır</mark>. Âlimlerin dinin ayrıntılarına ilişkin konuları kendine özgü <mark>metodolojilerle incelemesi</mark> sonucu bu ekoller inkişaf etmiştir.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Kültürümüzdeki Tasavvufi Yorumlar</div>
+        <p class="sec-sub">Tasavvufun kültürümüze, edebiyata, mimariye ve toplumsal yardımlaşmaya katkıları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Tasavvufin Temel Amacı:</strong> Tasavvuf, insanın kalbini <mark>kötü duygu ve düşüncelerden</mark> temizlemesini ve Allah&#39;a sevgiyle bağlanmasını amaçlar. <mark>Ahlaklı bireyler yetiştirmeyi</mark> temel prensip kabul ederek insanları güzele yönlendirir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Edebi Eserlerin Rolü:</strong> Tasavvufi düşüncelerin aktarılmasında ilahi, naat ve münacat gibi nazım biçimleri kullanılmıştır. Mevlana&#39;nın <mark>Mesnevi&#39;si</mark> ve Ahmed Yesevi&#39;nin <mark>Divan-ı Hikmet&#39;i</mark> bu alandaki en önemli eserlerdir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Sosyal Yardımlaşma Kurumları:</strong> <mark>Tekke, zaviye ve dergâh</mark> gibi mekânlar ahlak kurallarının öğretilmesinin yanı sıra aşevi ve misafirhane işlevi görmüştür. Bu kurumlar toplumda <mark>sosyal yardımlaşma ve dayanışmayı</mark> güçlendirmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Mevlana Haftası ve Şebiarus:</strong> Kültürümüzde iz bırakan mutasavvıflardan olan <mark>Mevlana</mark>, ölüm gününü yeniden doğuş ve Allah&#39;a kavuşma olarak görmüştür. Her yıl Aralık ayında <mark>Şebiarus törenleri</mark> ile evrensel sevgi mesajları anılmaktadır.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Alevilik Bektaşilik ile İlgili Temel Kavramlar ve Cem Erkânları</div>
+        <p class="sec-sub">Alevi Bektaşi kültürü, cemevleri, on iki hizmet ve temel gelenekler.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Cem ve Cemevi:</strong> Cem, Alevilik Bektaşiliğin temel erkânlarından olup <mark>bir araya gelmek</mark> anlamına gelir. Ayin-i cem adı verilen bu ibadetler ve kültürel etkinlikler dedeler rehberliğinde <mark>cemevlerinde gerçekleştirilir</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>On İki Hizmet:</strong> Cem erkânında On İmam&#39;a nispetle gerçekleştirilen <mark>on iki temel hizmet</mark> bulunur. <mark>Dede, rehber, gözcü</mark>, çerağcı ve zakir gibi görevliler bu erkânın düzenli ve kurallı bir şekilde yürütülmesini sağlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Cem Çeşitleri:</strong> Alevilik Bektaşilikte yılın belli zamanlarında yapılan özel cem çeşitleri bulunmaktadır. <mark>Görgü cemi</mark> toplumsal düzeni sağlarken, <mark>ikrar cemi</mark> yola girişi, <mark>Abdal Musa cemi</mark> ise dargınların barışmasını amaçlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Musahiplik ve Ocak Kültürü:</strong> Musahiplik dayanışmaya dayalı bir <mark>kardeşlik bağı</mark> olup yolun temel şartıdır. <mark>Ocak kültürü</mark> ise dedelerin soyunu ve aile geleneğini niteleyerek el ele el Hakk&#39;a inancını yaşatmaktadır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 İslam Düşüncesindeki Yorum Biçimlerinin Karşılaştırılması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Yorum Biçimi</th><th>İlgili Olduğu Temel Alan</th><th>Amacı ve Özelliği</th><th>Başlıca Örnekleri</th></tr></thead>
+              <tbody><tr><td>İtikadi Yorumlar</td><td>İnanç ve iman esasları</td><td>İslam&#39;ın inanç konularını akli ve nakli delillerle açıklamak.</td><td>Eşarilik ve Matüridilik</td></tr><tr><td>Fıkhi Yorumlar</td><td>İbadetler ve günlük hayat</td><td>Dinin ameli hükümlerini ve hukuki ayrıntılarını düzenlemek.</td><td>Hanefilik, Şafiilik, Malikilik ve Hanbelilik mezhepleridir.</td></tr><tr><td>Tasavvufi Yorumlar</td><td>Ahlak ve maneviyat</td><td>İnsana kulluk bilinci kazandırarak güzel ahlak sahibi yapmak.</td><td>Yesevilik, Kadirilik, Mevlevilik ve Nakşibendilik tarikatlarıdır.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Din ile Din Anlayışı Ayrımı:</strong> Din ilahi kaynaklıdır ve asla değişmez; din anlayışı ise insana dayalıdır ve zamana, mekâna göre değişebilir.</div><div class="trap-card"><strong>İtikadi ve Fıkhi Mezhep Farkı:</strong> İtikadi yorumlar inanç esaslarını ve iman konularını incelerken, fıkhi yorumlar ibadetlerin yapılış biçimlerini ve ameli hükümleri ele alır.</div><div class="trap-card"><strong>Alevilik Bektaşilik ve Tasavvuf İlişkisi:</strong> Alevilik Bektaşilik, İslam düşüncesindeki tasavvufi yorum biçimleri arasında yer alır ve kendine has erkânlara sahiptir.</div><div class="trap-card"><strong>Yorum Farklılıklarının Zenginliği:</strong> İslam düşüncesinde ortaya çıkan yorum farklılıkları birer ayrılık unsuru değil, aksine dini anlamada düşünce zenginliğidir.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“İslam düşüncesindeki yorum zenginlikleri, dini daha iyi anlamamızı ve toplumda kardeşlik kültürünü yaşatmamızı sağlar.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"unit","header":{"grade":"7. Sınıf","courseTitle":"Din Kültürü ve Ahlak Bilgisi","unitTitle":"3.ÜNİTE – İslam Düşüncesinde Yorumlar","title":"3.ÜNİTE – İslam Düşüncesinde Yorumlar","subtitle":"Din anlayışındaki yorum farkları, itikadi, fıkhi ve tasavvufi yorum biçimleri ile Alevilik Bektaşilik kültürü.","mottoOrQuote":{"label":"Ayet Meali","text":"Bu Kur’an, âyetlerini düşünsünler ve akıl sahipleri öğüt alsınlar diye sana indirdiğimiz mübarek bir kitaptır.","source":"Sad suresi, 29. ayet."}},"concepts":[{"term":"Din","definition":"Allah tarafından peygamberler aracılığıyla gönderilen, insanları kendi özgür iradeleriyle iyiye ve doğru olana yöneltmeyi amaçlayan ilahi kurallar bütünüdür.","highlightKeyword":"ilahi kurallar bütünüdür","color":"amber"},{"term":"Din Anlayışı","definition":"İnsanların ilahi mesajı anlama ve yorumlama sürecinde ortaya koydukları görüşlerin bütünüdür. Kişiye ve zamana göre değişiklik gösterebilir.","highlightKeyword":"anlama ve yorumlama sürecinde","color":"emerald"},{"term":"Mezhep","definition":"Sözlükte yol ve metot anlamına gelir. Terim olarak ise âlimlerin dinin ayrıntılarına ilişkin konularında kendine özgü kural ve metotlarla oluşturdukları görüşler toplamıdır.","highlightKeyword":"görüşler toplamıdır","color":"sky"},{"term":"İtikat","definition":"Gönülden bağlanma, kesin karar verme ve samimi olarak inanma anlamına gelir. İslam inanç esaslarının tamamını kapsar ve iman kavramı ile eş anlamlı olarak kullanılır.","highlightKeyword":"gönülden bağlanma","color":"rose"},{"term":"Fıkıh","definition":"İnananların Allah'a, insanlara ve diğer varlıklara karşı hak ve sorumluluklarını ayrıntılı biçimde ele alan, ibadet ve muamelat kurallarını inceleyen ilim dalıdır.","highlightKeyword":"hak ve sorumluluklarını","color":"violet"},{"term":"Tasavvuf","definition":"İnsana kulluk bilinci kazandırmayı hedefleyen, İslam'ın manevi yönünü öne çıkaran ve güzel ahlak sahibi olmayı amaçlayan bir yorum biçimidir.","highlightKeyword":"manevi yönünü öne çıkaran","color":"orange"},{"term":"Cem","definition":"Alevilik Bektaşiliğin temel erkânlarından olup sözlükte bir araya gelmek ve toplanmak anlamına gelir. Cemevlerinde dedeler rehberliğinde gerçekleştirilir.","highlightKeyword":"bir araya gelmek","color":"amber"},{"term":"Semah","definition":"Alevilik Bektaşilikte müzik eşliğinde yapılan, ilahi aşkı ve coşkuyu simgeleyen özgün hareketler bütünüdür. On iki hizmetin önemli bir parçasıdır.","highlightKeyword":"özgün hareketler bütünüdür","color":"emerald"},{"term":"Musahiplik","definition":"Sohbet arkadaşı ve dost anlamına gelir. Dayanışma ve paylaşmaya dayalı bir kardeşlik olup Alevilik Bektaşilik yoluna girmenin temel şartı olarak kabul edilir.","highlightKeyword":"dayanışma ve paylaşmaya dayalı","color":"sky"},{"term":"Gülbank","definition":"Farsça kökenli bir kelime olup yapılacak işin hayırlı olması dileğiyle Allah'a yalvarıp yakarmayı dile getiren kalıplaşmış dua metinleridir.","highlightKeyword":"kalıplaşmış dua metinleridir","color":"rose"},{"term":"Lokma","definition":"Alevi Bektaşi kültüründe hazırlanan yemeklerin genel adıdır. Bu yemekler yenmeden önce dede veya görevli tarafından lokma duası okunur.","highlightKeyword":"yemeklerin genel adıdır","color":"violet"},{"term":"Ocak Kültürü","definition":"Ev, aile ve soy gibi anlamlara gelen ocak kavramı, Alevi Bektaşi dedelerinin ailelerini ve soylarını nitelemek üzere kullanılan köklü bir gelenektir.","highlightKeyword":"dedelerinin ailelerini ve soylarını","color":"orange"}],"sections":[{"title":"1. Din Anlayışındaki Yorum Farklılıkları","subtitle":"Din ile din anlayışı arasındaki farklar ve yorum farklılıklarının ortaya çıkış nedenleri.","themeColor":"sky","items":[{"label":"Din ve Din Anlayışı","text":"Din, Allah tarafından gönderilen ve değiştirilemeyen ilahi kurallar bütünüdür. Din anlayışı ise insanların bu ilahi mesajı akıl ve iradeleriyle yorumlaması sonucu oluşur ve zamana göre değişebilir.","highlightWords":["ilahi kurallar bütünüdür","zamana göre değişebilir"]},{"label":"Coğrafi ve Kültürel Etkenler","text":"Hz. Muhammed'in vefatından sonra İslamiyet farklı coğrafyalara hızla yayılmıştır. Yeni Müslüman olan toplumların kendi kültürlerini koruması, dinin anlaşılmasında farklı yorumların doğmasına yol açmıştır.","highlightWords":["farklı coğrafyalara hızla yayılmıştır","farklı yorumların doğmasına"]},{"label":"İnsan Yaratılışındaki Çeşitlilik","text":"İnsanların zevkleri, bilgi birikimi, meslekleri ve yetenekleri birbirinden farklıdır. Bu bireysel farklılıklar, ayetlerin ve hadislerin anlaşılmasında çeşitli bakış açılarının ortaya çıkmasını doğrudan etkilemiştir.","highlightWords":["bireysel farklılıklar","çeşitli bakış açılarının"]},{"label":"Yorumların Toplumsal Değeri","text":"Dinin temel ilkelerine bağlı kalınarak yapılan yorumlar birer ayrılık değil, aksine düşünce özgürlüğünü geliştiren zenginliklerdir. Bu yorumlar toplumda farklılıklara saygı kültürünün oluşmasını sağlamıştır.","highlightWords":["zenginliklerdir","farklılıklara saygı kültürünün"]}]},{"title":"2. İslam Düşüncesinde Yorum Biçimleri","subtitle":"İtikadi, fıkhi ve tasavvufi olmak üzere üç temel yorum biçimi ve mezhepler.","themeColor":"rose","items":[{"label":"İtikadi Yorumlar","text":"İslam'ın inanç esaslarını daha iyi anlamak ve açıklamak amacıyla ortaya çıkan yorum biçimidir. Eşarilik ve Matüridilik günümüzde de varlığını sürdüren başlıca inanç merkezli ekoller arasında yer alır.","highlightWords":["inanç esaslarını","Eşarilik ve Matüridilik"]},{"label":"Fıkhi Yorumlar","text":"İbadetlerin şartlarını, hükümlerini ve günlük hayatın kurallarını açıklayan amelî yorumlardır. Hanefilik, Şafiilik, Malikilik ve Hanbelilik Müslümanlar arasında yaygın olarak bilinen dört hak mezheptir.","highlightWords":["amelî yorumlardır","dört hak mezheptir"]},{"label":"Tasavvufi Yorumlar","text":"Müslümanların İslam'ı daha güzel bir şekilde yaşamasını, ahlaklarını güzelleştirmesini ve manevi yönlerini geliştirmesini amaçlar. Yesevilik, Kadirilik, Mevlevilik ve Nakşibendilik bunlardandır.","highlightWords":["manevi yönlerini","Yesevilik, Kadirilik"]},{"label":"Mezheplerin Doğuşu","text":"Zaman içinde sistematik hâle gelen bu yorumlar mezhep adını almıştır. Âlimlerin dinin ayrıntılarına ilişkin konuları kendine özgü metodolojilerle incelemesi sonucu bu ekoller inkişaf etmiştir.","highlightWords":["mezhep adını almıştır","metodolojilerle incelemesi"]}]},{"title":"3. Kültürümüzdeki Tasavvufi Yorumlar","subtitle":"Tasavvufun kültürümüze, edebiyata, mimariye ve toplumsal yardımlaşmaya katkıları.","themeColor":"violet","items":[{"label":"Tasavvufin Temel Amacı","text":"Tasavvuf, insanın kalbini kötü duygu ve düşüncelerden temizlemesini ve Allah'a sevgiyle bağlanmasını amaçlar. Ahlaklı bireyler yetiştirmeyi temel prensip kabul ederek insanları güzele yönlendirir.","highlightWords":["kötü duygu ve düşüncelerden","Ahlaklı bireyler yetiştirmeyi"]},{"label":"Edebi Eserlerin Rolü","text":"Tasavvufi düşüncelerin aktarılmasında ilahi, naat ve münacat gibi nazım biçimleri kullanılmıştır. Mevlana'nın Mesnevi'si ve Ahmed Yesevi'nin Divan-ı Hikmet'i bu alandaki en önemli eserlerdir.","highlightWords":["Mesnevi'si","Divan-ı Hikmet'i"]},{"label":"Sosyal Yardımlaşma Kurumları","text":"Tekke, zaviye ve dergâh gibi mekânlar ahlak kurallarının öğretilmesinin yanı sıra aşevi ve misafirhane işlevi görmüştür. Bu kurumlar toplumda sosyal yardımlaşma ve dayanışmayı güçlendirmiştir.","highlightWords":["tekke, zaviye ve dergâh","sosyal yardımlaşma ve dayanışmayı"]},{"label":"Mevlana Haftası ve Şebiarus","text":"Kültürümüzde iz bırakan mutasavvıflardan olan Mevlana, ölüm gününü yeniden doğuş ve Allah'a kavuşma olarak görmüştür. Her yıl Aralık ayında Şebiarus törenleri ile evrensel sevgi mesajları anılmaktadır.","highlightWords":["Mevlana","Şebiarus törenleri"]}]},{"title":"4. Alevilik Bektaşilik ile İlgili Temel Kavramlar ve Cem Erkânları","subtitle":"Alevi Bektaşi kültürü, cemevleri, on iki hizmet ve temel gelenekler.","themeColor":"amber","items":[{"label":"Cem ve Cemevi","text":"Cem, Alevilik Bektaşiliğin temel erkânlarından olup bir araya gelmek anlamına gelir. Ayin-i cem adı verilen bu ibadetler ve kültürel etkinlikler dedeler rehberliğinde cemevlerinde gerçekleştirilir.","highlightWords":["bir araya gelmek","cemevlerinde gerçekleştirilir"]},{"label":"On İki Hizmet","text":"Cem erkânında On İmam'a nispetle gerçekleştirilen on iki temel hizmet bulunur. Dede, rehber, gözcü, çerağcı ve zakir gibi görevliler bu erkânın düzenli ve kurallı bir şekilde yürütülmesini sağlar.","highlightWords":["on iki temel hizmet","Dede, rehber, gözcü"]},{"label":"Cem Çeşitleri","text":"Alevilik Bektaşilikte yılın belli zamanlarında yapılan özel cem çeşitleri bulunmaktadır. Görgü cemi toplumsal düzeni sağlarken, ikrar cemi yola girişi, Abdal Musa cemi ise dargınların barışmasını amaçlar.","highlightWords":["Görgü cemi","ikrar cemi","Abdal Musa cemi"]},{"label":"Musahiplik ve Ocak Kültürü","text":"Musahiplik dayanışmaya dayalı bir kardeşlik bağı olup yolun temel şartıdır. Ocak kültürü ise dedelerin soyunu ve aile geleneğini niteleyerek el ele el Hakk'a inancını yaşatmaktadır.","highlightWords":["kardeşlik bağı","Ocak kültürü"]}]}],"comparisonTable":{"title":"İslam Düşüncesindeki Yorum Biçimlerinin Karşılaştırılması","headers":["Yorum Biçimi","İlgili Olduğu Temel Alan","Amacı ve Özelliği","Başlıca Örnekleri"],"rows":[["İtikadi Yorumlar","İnanç ve iman esasları","İslam'ın inanç konularını akli ve nakli delillerle açıklamak.","Eşarilik ve Matüridilik"],["Fıkhi Yorumlar","İbadetler ve günlük hayat","Dinin ameli hükümlerini ve hukuki ayrıntılarını düzenlemek.","Hanefilik, Şafiilik, Malikilik ve Hanbelilik mezhepleridir."],["Tasavvufi Yorumlar","Ahlak ve maneviyat","İnsana kulluk bilinci kazandırarak güzel ahlak sahibi yapmak.","Yesevilik, Kadirilik, Mevlevilik ve Nakşibendilik tarikatlarıdır."]]},"criticalPoints":[{"title":"Din ile Din Anlayışı Ayrımı","description":"Din ilahi kaynaklıdır ve asla değişmez; din anlayışı ise insana dayalıdır ve zamana, mekâna göre değişebilir."},{"title":"İtikadi ve Fıkhi Mezhep Farkı","description":"İtikadi yorumlar inanç esaslarını ve iman konularını incelerken, fıkhi yorumlar ibadetlerin yapılış biçimlerini ve ameli hükümleri ele alır."},{"title":"Alevilik Bektaşilik ve Tasavvuf İlişkisi","description":"Alevilik Bektaşilik, İslam düşüncesindeki tasavvufi yorum biçimleri arasında yer alır ve kendine has erkânlara sahiptir."},{"title":"Yorum Farklılıklarının Zenginliği","description":"İslam düşüncesinde ortaya çıkan yorum farklılıkları birer ayrılık unsuru değil, aksine dini anlamada düşünce zenginliğidir."}],"notebookNotes":[{"groupTitle":"Din ve Yorum Farklılıkları","points":["Din ilahi kaynaklı olup evrensel ve sabittir.","Din anlayışı ise insan unsuru içerdiği için çeşitlilik gösterir.","Farklı din anlayışları İslam dünyası için birer zenginliktir."]},{"groupTitle":"İslam Düşüncesindeki Yorum Biçimleri","points":["İtikadi yorumlar inanç konularını açıklamayı hedefler.","Fıkhi yorumlar ibadet ve muamelat alanındaki kuralları düzenler.","Tasavvufi yorumlar ise ahlaki olgunlaşmayı ve kalbi temizliği amaçlar."]},{"groupTitle":"Kültürel Tasavvuf ve Alevilik Bektaşilik","points":["Tasavvufi yorumlar edebiyat, mimari ve musiki alanlarını derinlemesine etkilemiştir.","Cemevleri Alevi Bektaşi kültüründe ibadet ve toplumsal eğitimin merkezidir.","Musahiplik ve lokma geleneği toplumsal birlik ve dayanışmayı güçlendirir."]}],"footerQuote":"İslam düşüncesindeki yorum zenginlikleri, dini daha iyi anlamamızı ve toplumda kardeşlik kültürünü yaşatmamızı sağlar."}</script>
+</body>
+</html>

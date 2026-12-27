@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2. Kur&#39;an-ı Kerim&#39;i Okumaya Giriş — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 5. Sınıf<br/>Kur&#39;an-ı Kerim</div>
+      <div class="title-area">
+        <div class="title-banner">2. Kur&#39;an-ı Kerim&#39;i Okumaya Giriş</div>
+        <div class="subtitle-banner">✨ Cezim, şedde, tenvin işaretleri ve Tahiyyat duasının okunuş kuralları.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Hadis-i Şerif:</strong> “Sizden biriniz namaz kılarken son oturuşa geldiğinde Allah&#39;a hamd ve sena ile başlasın. Ardından Peygamber&#39;e salat ve selam getirsin.” <em>(Buhari, Ezân, 148.)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">12 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Cezim</span>
+                <div>Harfin üzerine konan yuvarlak ve küçük bir işaret olup, üzerinde bulunduğu harfi <mark>harekesiz okutur</mark> ve kendinden önceki harfe bağlar.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Şedde</span>
+                <div>Ters m şekline benzeyen ve harfin üstüne yazılan işaret, üzerinde bulunduğu harfin <mark>iki defa okunmasını</mark> sağlar.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Tenvin</span>
+                <div>Kelimelerin sonlarında bulunan ve harekenin sesine <mark>n sesi ilave</mark> eden iki üstün, iki esre veya iki ötre işaretlerinin ortak adıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">İki Üstün</span>
+                <div>Harfin üzerine konan, sol taraftan aşağı doğru hafif eğik, üst üste ve <mark>küçük çift çizgi</mark> şeklinde olan tenvin işaretidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">İki Esre</span>
+                <div><mark>Harfin altına konan</mark>, sol taraftan aşağı doğru hafif eğik, üst üste ve küçük çift çizgi şeklinde olan tenvin işaretidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">İki Ötre</span>
+                <div>Harfin üzerine konan ve <mark>şapkalı vav şekline</mark> benzeyen ya da birbirine eklenmiş iki ötre şeklinde kullanılan tenvin işaretidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Tahiyyat Duası</span>
+                <div>Hz. Muhammed&#39;in <mark>Miraç Gecesi&#39;nde</mark> Allah ile selamlaşmasını konu edinen ve namazların son oturuşunda okunan mübarek bir duadır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Rahmet</span>
+                <div><mark>Sevgi, şefkat</mark>, merhamet, bütün varlıkların iyiliğini arzu etme ve onlara her türlü yardımda bulunma isteğini ifade eder.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Tahiyye</span>
+                <div><mark>Selamlama, sağlık</mark> ve esenlik temennisi ile Allah&#39;tan hayırlı ömür dileme anlamlarına gelen kur&#39;ani bir kavramdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Kul</span>
+                <div>Allah&#39;ın yarattığı, O&#39;na inanan ve O&#39;na ibadet etmekle <mark>sorumlu olan insanı</mark> tanımlayan değerli bir unvandır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Elçi</span>
+                <div>Allah&#39;ın emir ve yasaklarını insanlara bildirmek üzere <mark>seçtiği peygamber</mark> anlamına gelen resul kelimesinin karşılığıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Mahreç</span>
+                <div>Kur&#39;an harflerinin ağız içerisinde <mark>çıkış yerlerini</mark> doğru tespit ederek telaffuz etmeyi sağlayan temel okuma kuralıdır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Cezim İşareti ve Okunuşu</div>
+        <p class="sec-sub">Sakin harflerin okunuş özellikleri ve bağlantı kuralları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Cezim Tanımı:</strong> Cezim harfin üzerine konan <mark>küçük yuvarlak</mark> bir işarettir. Üzerinde bulunduğu harfi <mark>harekesiz okutur</mark> ve kendinden önceki harfe bağlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Sakin Harf:</strong> Cezimli harf aynı zamanda <mark>sakin harf</mark> olarak da ifade edilir. Bu harfler tek başına hareke almadığı için <mark>kendinden önceki harfle</mark> birlikte okunur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Telaffuz Çalışması:</strong> Cezim işareti bulunan harf ve kelimeler <mark>öğretmen eşliğinde</mark> dinlenir ve <mark>koro halinde</mark> seslendirilir. Öğrenciler bireysel okumalarla telaffuzlarını geliştirir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Doğru Okuma:</strong> Cezimli ifadeleri okurken harflerin <mark>çıkış yerlerine</mark> dikkat edilmelidir. Kelime içerisindeki geçişler <mark>akıcı bir şekilde</mark> yapılmalıdır.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Şedde İşareti ve Okunuşu</div>
+        <p class="sec-sub">İki defa okunan şeddeli harflerin özellikleri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Şedde Tanımı:</strong> Şedde işareti <mark>ters m şekline</mark> benzer ve harfin üstüne yazılır. Üzerinde bulunduğu harfin kelime içerisinde <mark>iki defa okunmasını</mark> sağlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Okunuş Kuralı:</strong> Şeddeli harflerden birincisi <mark>cezimli ikincisi</mark> ise kendi <mark>harekesi ile</mark> okunur. Şedde bulunan harfte ayrıca üstün, esre veya ötre harekelerinden biri yer alır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Kelime Başı Durumu:</strong> Şeddeli harf <mark>kelimenin başında bulunmaz</mark>, daima <mark>ortasında veya sonunda</mark> yer alır. Bu kural Kur&#39;an okuma esnasında ses uyumunu sağlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Uygulama Adımları:</strong> Şeddeli harf ve kelimeler <mark>dinleme ve koro</mark> çalışmalarıyla pekiştirilir. Öğrenciler <mark>bireysel seslendirme</mark> çalışmaları yaparak doğru telaffuz becerisi kazanır.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Tenvin İşaretleri ve Çeşitleri</div>
+        <p class="sec-sub">İki üstün, iki esre ve iki ötre ile okuma kuralları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Tenvin Tanımı:</strong> Tenvin harekenin sesine <mark>n sesi ilave</mark> eder ve <mark>kelimelerin sonlarında</mark> bulunur. İki üstün, iki esre veya iki ötre şeklinde yazılır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>İki Üstün:</strong> İki üstün işareti harfin üzerine konan <mark>küçük çift çizgi</mark> şeklindedir. İnce harfleri en, kalın harfleri an sesiyle okutur ve <mark>elif desteği</mark> ile yazılır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>İki Esre:</strong> İki esre işareti <mark>harfin altına konan</mark> küçük çift çizgi şeklindedir. İnce harfleri <mark>in sesiyle</mark>, kalın harfleri ise in-ın arası bir sesle okutur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>İki Ötre:</strong> İki ötre işareti harfin üzerine konur ve <mark>şapkalı vav</mark> şeklindedir. İnce harfleri <mark>ün-un arası</mark>, kalın harfleri ise un sesiyle okutur.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Tahiyyat Duası ve Anlamı</div>
+        <p class="sec-sub">Miraç hatırası ve namazların son oturuş duası.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Miracın Hatırası:</strong> Tahiyyat duası, Hz. Muhammed&#39;in <mark>Miraç Gecesi&#39;nde</mark> Allah ile <mark>selamlaşmasını</mark> konu edinir. Bu manevi hitapta Peygamberimiz Allah&#39;a tazimde bulunmuştur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Karşılıklı Selam:</strong> Yüce Allah Peygamber Efendimiz&#39;e <mark>selam, rahmet</mark> ve bereket ile karşılık vermiştir. Hz. Muhammed de bu selamın <mark>salih kulların</mark> üzerine olmasını temenni etmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Meleklerin Şahadeti:</strong> Bütün melekler Allah&#39;tan <mark>başka ilah olmadığına</mark> ve Hz. Muhammed&#39;in O&#39;nun <mark>kulu ve elçisi</mark> olduğuna Tahiyyat duası ile şehadet etmişlerdir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Namazdaki Yeri:</strong> Hz. Muhammed <mark>namazlarda Tahiyyat</mark> duasının okunmasını istemiş ve bunu sahabeye Kur&#39;an&#39;dan bir <mark>sure öğretir gibi</mark> öğretmiştir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Cezim, Şedde ve Tenvin İşaretlerinin Karşılaştırılması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Ölçüt</th><th>Cezim</th><th>Şedde</th><th>Tenvin</th></tr></thead>
+              <tbody><tr><td>Yazılış Konumu</td><td>Harfin üzerine konan küçük yuvarlak işarettir.</td><td>Harfin üzerine yazılan ters m şeklindeki işarettir.</td><td>Kelimelerin en son harfinin üzerinde veya altında bulunur.</td></tr><tr><td>Okunuş Özelliği</td><td>Harfi harekesiz okutarak önceki harfe bağlar.</td><td>Harfi iki defa okutur; birincisi cezimli ikincisi harekelidir.</td><td>Harfin sesine ek olarak n sesi ilave edilmesini sağlar.</td></tr><tr><td>Çeşitleri</td><td>Tek bir formda küçük daire olarak kullanılır.</td><td>Tek bir formda şedde işareti olarak uygulanır.</td><td>İki üstün, iki esre ve iki ötre olmak üzere üçe ayrılır.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Cezim ve Şedde Farkı:</strong> Cezim harfi harekesiz okuturken şedde harfin iki kez okunmasını sağlar. Şeddeli harfin birincisi cezimli ikincisi harekelidir.</div><div class="trap-card"><strong>Tenvin Yerleşimi:</strong> Tenvin işaretleri kelimelerin yalnızca sonunda bulunur. Kelime ortasında veya başında tenvin yer almaz.</div><div class="trap-card"><strong>Elif Desteği Kuralı:</strong> İki üstün tenvini yazılırken ta-i merbuta hariç diğer harflerde elif desteği ile birlikte kullanılır.</div><div class="trap-card"><strong>Tahiyyat Duasının Okunduğu Yer:</strong> Tahiyyat duası Kur&#39;an ayeti değil bir duadır ve namazların son oturuşlarında okunur.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Kur&#39;an harflerini kurallarına uygun okumak ve anlamını kavramak kalpleri huzurla doldurur.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"unit","header":{"grade":"5. Sınıf","courseTitle":"Kur'an-ı Kerim","unitTitle":"2. Kur'an-ı Kerim'i Okumaya Giriş","title":"2. Kur'an-ı Kerim'i Okumaya Giriş","subtitle":"Cezim, şedde, tenvin işaretleri ve Tahiyyat duasının okunuş kuralları.","mottoOrQuote":{"label":"Hadis-i Şerif","text":"Sizden biriniz namaz kılarken son oturuşa geldiğinde Allah'a hamd ve sena ile başlasın. Ardından Peygamber'e salat ve selam getirsin.","source":"Buhari, Ezân, 148."}},"concepts":[{"term":"Cezim","definition":"Harfin üzerine konan yuvarlak ve küçük bir işaret olup, üzerinde bulunduğu harfi harekesiz okutur ve kendinden önceki harfe bağlar.","highlightKeyword":"harekesiz okutur","color":"amber"},{"term":"Şedde","definition":"Ters m şekline benzeyen ve harfin üstüne yazılan işaret, üzerinde bulunduğu harfin iki defa okunmasını sağlar.","highlightKeyword":"iki defa okunmasını","color":"emerald"},{"term":"Tenvin","definition":"Kelimelerin sonlarında bulunan ve harekenin sesine n sesi ilave eden iki üstün, iki esre veya iki ötre işaretlerinin ortak adıdır.","highlightKeyword":"n sesi ilave","color":"sky"},{"term":"İki Üstün","definition":"Harfin üzerine konan, sol taraftan aşağı doğru hafif eğik, üst üste ve küçük çift çizgi şeklinde olan tenvin işaretidir.","highlightKeyword":"küçük çift çizgi","color":"rose"},{"term":"İki Esre","definition":"Harfin altına konan, sol taraftan aşağı doğru hafif eğik, üst üste ve küçük çift çizgi şeklinde olan tenvin işaretidir.","highlightKeyword":"Harfin altına konan","color":"violet"},{"term":"İki Ötre","definition":"Harfin üzerine konan ve şapkalı vav şekline benzeyen ya da birbirine eklenmiş iki ötre şeklinde kullanılan tenvin işaretidir.","highlightKeyword":"şapkalı vav şekline","color":"orange"},{"term":"Tahiyyat Duası","definition":"Hz. Muhammed'in Miraç Gecesi'nde Allah ile selamlaşmasını konu edinen ve namazların son oturuşunda okunan mübarek bir duadır.","highlightKeyword":"Miraç Gecesi'nde","color":"amber"},{"term":"Rahmet","definition":"Sevgi, şefkat, merhamet, bütün varlıkların iyiliğini arzu etme ve onlara her türlü yardımda bulunma isteğini ifade eder.","highlightKeyword":"Sevgi, şefkat","color":"emerald"},{"term":"Tahiyye","definition":"Selamlama, sağlık ve esenlik temennisi ile Allah'tan hayırlı ömür dileme anlamlarına gelen kur'ani bir kavramdır.","highlightKeyword":"Selamlama, sağlık","color":"sky"},{"term":"Kul","definition":"Allah'ın yarattığı, O'na inanan ve O'na ibadet etmekle sorumlu olan insanı tanımlayan değerli bir unvandır.","highlightKeyword":"sorumlu olan insanı","color":"rose"},{"term":"Elçi","definition":"Allah'ın emir ve yasaklarını insanlara bildirmek üzere seçtiği peygamber anlamına gelen resul kelimesinin karşılığıdır.","highlightKeyword":"seçtiği peygamber","color":"violet"},{"term":"Mahreç","definition":"Kur'an harflerinin ağız içerisinde çıkış yerlerini doğru tespit ederek telaffuz etmeyi sağlayan temel okuma kuralıdır.","highlightKeyword":"çıkış yerlerini","color":"orange"}],"sections":[{"title":"1. Cezim İşareti ve Okunuşu","subtitle":"Sakin harflerin okunuş özellikleri ve bağlantı kuralları.","themeColor":"sky","items":[{"label":"Cezim Tanımı","text":"Cezim harfin üzerine konan küçük yuvarlak bir işarettir. Üzerinde bulunduğu harfi harekesiz okutur ve kendinden önceki harfe bağlar.","highlightWords":["küçük yuvarlak","harekesiz okutur"]},{"label":"Sakin Harf","text":"Cezimli harf aynı zamanda sakin harf olarak da ifade edilir. Bu harfler tek başına hareke almadığı için kendinden önceki harfle birlikte okunur.","highlightWords":["sakin harf","kendinden önceki harfle"]},{"label":"Telaffuz Çalışması","text":"Cezim işareti bulunan harf ve kelimeler öğretmen eşliğinde dinlenir ve koro halinde seslendirilir. Öğrenciler bireysel okumalarla telaffuzlarını geliştirir.","highlightWords":["öğretmen eşliğinde","koro halinde"]},{"label":"Doğru Okuma","text":"Cezimli ifadeleri okurken harflerin çıkış yerlerine dikkat edilmelidir. Kelime içerisindeki geçişler akıcı bir şekilde yapılmalıdır.","highlightWords":["çıkış yerlerine","akıcı bir şekilde"]}]},{"title":"2. Şedde İşareti ve Okunuşu","subtitle":"İki defa okunan şeddeli harflerin özellikleri.","themeColor":"rose","items":[{"label":"Şedde Tanımı","text":"Şedde işareti ters m şekline benzer ve harfin üstüne yazılır. Üzerinde bulunduğu harfin kelime içerisinde iki defa okunmasını sağlar.","highlightWords":["ters m şekline","iki defa okunmasını"]},{"label":"Okunuş Kuralı","text":"Şeddeli harflerden birincisi cezimli ikincisi ise kendi harekesi ile okunur. Şedde bulunan harfte ayrıca üstün, esre veya ötre harekelerinden biri yer alır.","highlightWords":["cezimli ikincisi","harekesi ile"]},{"label":"Kelime Başı Durumu","text":"Şeddeli harf kelimenin başında bulunmaz, daima ortasında veya sonunda yer alır. Bu kural Kur'an okuma esnasında ses uyumunu sağlar.","highlightWords":["kelimenin başında bulunmaz","ortasında veya sonunda"]},{"label":"Uygulama Adımları","text":"Şeddeli harf ve kelimeler dinleme ve koro çalışmalarıyla pekiştirilir. Öğrenciler bireysel seslendirme çalışmaları yaparak doğru telaffuz becerisi kazanır.","highlightWords":["dinleme ve koro","bireysel seslendirme"]}]},{"title":"3. Tenvin İşaretleri ve Çeşitleri","subtitle":"İki üstün, iki esre ve iki ötre ile okuma kuralları.","themeColor":"violet","items":[{"label":"Tenvin Tanımı","text":"Tenvin harekenin sesine n sesi ilave eder ve kelimelerin sonlarında bulunur. İki üstün, iki esre veya iki ötre şeklinde yazılır.","highlightWords":["n sesi ilave","kelimelerin sonlarında"]},{"label":"İki Üstün","text":"İki üstün işareti harfin üzerine konan küçük çift çizgi şeklindedir. İnce harfleri en, kalın harfleri an sesiyle okutur ve elif desteği ile yazılır.","highlightWords":["küçük çift çizgi","elif desteği"]},{"label":"İki Esre","text":"İki esre işareti harfin altına konan küçük çift çizgi şeklindedir. İnce harfleri in sesiyle, kalın harfleri ise in-ın arası bir sesle okutur.","highlightWords":["harfin altına konan","in sesiyle"]},{"label":"İki Ötre","text":"İki ötre işareti harfin üzerine konur ve şapkalı vav şeklindedir. İnce harfleri ün-un arası, kalın harfleri ise un sesiyle okutur.","highlightWords":["şapkalı vav","ün-un arası"]}]},{"title":"4. Tahiyyat Duası ve Anlamı","subtitle":"Miraç hatırası ve namazların son oturuş duası.","themeColor":"amber","items":[{"label":"Miracın Hatırası","text":"Tahiyyat duası, Hz. Muhammed'in Miraç Gecesi'nde Allah ile selamlaşmasını konu edinir. Bu manevi hitapta Peygamberimiz Allah'a tazimde bulunmuştur.","highlightWords":["Miraç Gecesi'nde","selamlaşmasını"]},{"label":"Karşılıklı Selam","text":"Yüce Allah Peygamber Efendimiz'e selam, rahmet ve bereket ile karşılık vermiştir. Hz. Muhammed de bu selamın salih kulların üzerine olmasını temenni etmiştir.","highlightWords":["selam, rahmet","salih kulların"]},{"label":"Meleklerin Şahadeti","text":"Bütün melekler Allah'tan başka ilah olmadığına ve Hz. Muhammed'in O'nun kulu ve elçisi olduğuna Tahiyyat duası ile şehadet etmişlerdir.","highlightWords":["başka ilah olmadığına","kulu ve elçisi"]},{"label":"Namazdaki Yeri","text":"Hz. Muhammed namazlarda Tahiyyat duasının okunmasını istemiş ve bunu sahabeye Kur'an'dan bir sure öğretir gibi öğretmiştir.","highlightWords":["namazlarda Tahiyyat","sure öğretir gibi"]}]}],"comparisonTable":{"title":"Cezim, Şedde ve Tenvin İşaretlerinin Karşılaştırılması","headers":["Ölçüt","Cezim","Şedde","Tenvin"],"rows":[["Yazılış Konumu","Harfin üzerine konan küçük yuvarlak işarettir.","Harfin üzerine yazılan ters m şeklindeki işarettir.","Kelimelerin en son harfinin üzerinde veya altında bulunur."],["Okunuş Özelliği","Harfi harekesiz okutarak önceki harfe bağlar.","Harfi iki defa okutur; birincisi cezimli ikincisi harekelidir.","Harfin sesine ek olarak n sesi ilave edilmesini sağlar."],["Çeşitleri","Tek bir formda küçük daire olarak kullanılır.","Tek bir formda şedde işareti olarak uygulanır.","İki üstün, iki esre ve iki ötre olmak üzere üçe ayrılır."]]},"criticalPoints":[{"title":"Cezim ve Şedde Farkı","description":"Cezim harfi harekesiz okuturken şedde harfin iki kez okunmasını sağlar. Şeddeli harfin birincisi cezimli ikincisi harekelidir."},{"title":"Tenvin Yerleşimi","description":"Tenvin işaretleri kelimelerin yalnızca sonunda bulunur. Kelime ortasında veya başında tenvin yer almaz."},{"title":"Elif Desteği Kuralı","description":"İki üstün tenvini yazılırken ta-i merbuta hariç diğer harflerde elif desteği ile birlikte kullanılır."},{"title":"Tahiyyat Duasının Okunduğu Yer","description":"Tahiyyat duası Kur'an ayeti değil bir duadır ve namazların son oturuşlarında okunur."}],"notebookNotes":[{"groupTitle":"Harf İşaretleri Notları","points":["Cezim harfi harekesiz okutur ve kendinden önceki harfe bağlar.","Şedde harfin iki defa okunmasını sağlar ve kelime başında bulunmaz.","Tenvin kelime sonunda bulunur ve n sesi ilave eder."]},{"groupTitle":"Tenvin Çeşitleri Notları","points":["İki üstün ince harfleri en kalın harfleri an sesiyle okutur.","İki esre ince harfleri in kalın harfleri in-ın arası okutur.","İki ötre şapkalı vav şeklindedir ve un sesi verir."]},{"groupTitle":"Tahiyyat Duası Notları","points":["Tahiyyat duası Hz. Muhammed'in Miraç Gecesi'ndeki konuşmalarını içerir.","Namazların son oturuşlarında Tahiyyat duası okunması sünnettir.","Rahmet kavramı Allah'ın kullarına sevgi ve merhametle muamelesidir."]}],"footerQuote":"Kur'an harflerini kurallarına uygun okumak ve anlamını kavramak kalpleri huzurla doldurur."}</script>
+</body>
+</html>

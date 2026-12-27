@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2. Bakara Suresinin 25-83. Ayetleri — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 5. Sınıf<br/>Kur&#39;an-ı Kerim</div>
+      <div class="title-area">
+        <div class="title-banner">2. Bakara Suresinin 25-83. Ayetleri</div>
+        <div class="subtitle-banner">✨ Bakara Suresi 25-83. ayetlerinin ana temaları, İsrailoğulları&#39;nın kıssaları, inanç esasları ve ahlaki sorumluluklar.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Yüce Kelam:</strong> “İman edip salih ameller işleyenler var ya, işte onlar cennet efradıdırlar; onlar orada ebedî olarak kalacaklardır.” <em>(Bakara Suresi, 82. Ayet)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">10 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Ayet</span>
+                <div>Kur&#39;an-ı Kerim surelerini oluşturan, bir veya birden fazla kelimeden oluşan <mark>ilahi sözlerdir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Sure</span>
+                <div>Kur&#39;an-ı Kerim&#39;in ayetlerden oluşan <mark>belirli bölümlerinden</mark> her birine verilen addır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Bakara Suresi</span>
+                <div>Kur&#39;an-ı Kerim&#39;in <mark>en uzun suresi</mark> olup Medine döneminde inmiştir ve pek çok hukuki ile ahlaki hüküm içerir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Salih Amel</span>
+                <div>Allah&#39;ın rızasını kazanmak amacıyla yapılan her türlü <mark>güzel, faydalı</mark> ve iyi işlerdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">İsrailoğulları</span>
+                <div><mark>Hz. Yakup&#39;un soyundan</mark> gelen ve Kur&#39;an&#39;da geçmişteki durumları ile peygamberleriyle olan ilişkileri anlatılan topluluktur.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Misaq</span>
+                <div>Allah ile kulları arasında yapılan <mark>güçlü ahit</mark>, sözleşme ve ilahi söz verme durumudur.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Tevhit</span>
+                <div>Allah&#39;ın <mark>varlığına ve birliğine</mark> inanmak, O&#39;na hiçbir şeyi ortak koşmamak inancıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">İbadet</span>
+                <div>İnsanın Allah&#39;a olan sevgi ve saygısını göstermek için yaptığı her türlü güzel ve <mark>itaate yönelik</mark> davranıştır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Hidayet</span>
+                <div>Allah&#39;ın insanlara <mark>doğru yolu</mark> göstermesi ve kulun bu yolu benimseyip uygulamasıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Peygamber</span>
+                <div>Allah&#39;ın emir ve yasaklarını insanlara tebliğ etmekle görevlendirdiği <mark>seçkin elçilerdir</mark>.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Kur&#39;an Okuma ve Mahreç Çalışmaları</div>
+        <p class="sec-sub">Kur&#39;an-ı Kerim&#39;i doğru ve güzel okumanın temelleri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Doğru Okuma Çalışmaları:</strong> Kur&#39;an-ı Kerim&#39;i doğru ve güzel bir şekilde okuyabilmek için <mark>düzenli okuma çalışmaları</mark> yapmak ve onu güzel okuyan birinden dinlemek gerekir. Bu çalışmalar büyük bir sabır ve <mark>süreklilik</mark> gerektirir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Mahreç Uygunluğu:</strong> Ayetleri yüzünden okurken harflerin çıkış yerlerine yani <mark>mahreçlerine</mark> dikkat etmek şarttır. Her harfi kendi çıkış organından <mark>telaffuz etmek</mark> okumanın doğruluğunu artırır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Tecvit Kuralları:</strong> Kur&#39;an okuma sürecinde öğrenilen <mark>tecvit kurallarını</mark> ayetler üzerinde uygulamak büyük önem taşır. Tecvit kuralları <mark>tilavetin</mark> güzelleşmesini ve anlamın korunmasını sağlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Sürekliliğin Önemi:</strong> Taşı delen suyun gücü değil <mark>damlaların sürekliliğidir</mark> sözü Kur&#39;an okumayı geliştirme süreciyle doğrudan ilişkilidir. <mark>Düzenli ve sabırlı</mark> tekrarlar okuma becerisini zamanla mükemmel hale getirir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">5</div>
+                <div class="list-content"><strong>Öz Değerlendirme:</strong> Öğrenciler okuma çalışmalarından sonra <mark>öz değerlendirme formunu</mark> doldurarak kendi <mark>gelişimlerini</mark> takip ederler. Bu sayede eksik yönlerini fark edip daha iyi çalışabilirler.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Cennet Nimetleri ve İnananların Durumu</div>
+        <p class="sec-sub">Bakara Suresi 25. ayetin müjdelediği cennet hayatı.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>İman ve Amel Müjdesi:</strong> İman edip <mark>salih ameller</mark> işleyen kimselere <mark>altından ırmaklar akan</mark> cennetler müjdelenmiştir. Bu kimseler dünya hayatında yaptıkları güzelliklerin karşılığını ahirette en güzel şekilde alacaklardır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Cennet Meyveleri:</strong> Cennet sakinlerine oradaki <mark>meyvelerden</mark> bir rızık verildikçe daha önce dünyada tattığımız rızıklardandır derler. Onlara <mark>benzer biçimde</mark> sunulan bu nimetler cennetin eşsiz güzelliklerini gösterir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Temiz Eşler:</strong> Müminler için cennet hayatında her türlü kusurdan arındırılmış <mark>tertemiz eşler</mark> bulunmaktadır. Onlar bu mutluluk yurdunda <mark>ebedi olarak</mark> kalacak ve hiçbir zaman ayrılmayacaklardır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Hakikat ve Sapkınlık:</strong> Allah Teala <mark>sivrisinek</mark> gibi küçük varlıkları dahi örnek vermekten çekinmez; inananlar bunun Rablerinden gelen bir <mark>hakikat olduğunu</mark> bilir. İnkarcılar ise bu tür örneklerle ne amaçlandığını sorgulayarak şüpheye düşerler.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. İsrailoğulları&#39;nın Ahdi ve İmtihanları</div>
+        <p class="sec-sub">Geçmiş kavimlerin yaşadığı olaylar ve ilahi uyarılar.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Sözleşme ve Misaq:</strong> Allah Teala İsrailoğulları&#39;ndan <mark>yalnız kendisine kulluk</mark> etmeleri, anne babaya, akrabaya, yetimlere ve yoksullara iyilikte bulunmaları konusunda söz almıştır. Onlara insanlarla <mark>güzel konuşmaları</mark> ve namazı kılıp zekatı vermeleri emredilmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>İnek Kıssası:</strong> <mark>Hz. Musa</mark> kavmine Allah&#39;ın bir <mark>sığır kesmelerini</mark> emrettiğini söylediğinde onlar bunu bir alay konusu sanmışlardır. Yapılan ısrarlı sorular sonucunda istenilen nitelikteki sığır kesilmiş ve ilahi hikmetler ortaya çıkmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Kalplerin Katılığı:</strong> İsrailoğulları yaşadıkları bunca mucizeye ve uyarılara rağmen zamanla <mark>kalplerini katılaştırmışlardır</mark>. Öyle ki onların kalpleri <mark>taşlardan bile daha sert</mark> bir duruma gelmiştir çünkü taşlardan nehirler kaynamaktadır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Nankörlük ve İsyankar Tavır:</strong> Bıkıp usanmadan <mark>tek bir yemeğe</mark> razı olmayıp çölde bakkaliye ürünleri istediklerinde Hz. Musa onlara tepki göstermiştir. Onlar peygamberleri <mark>haksız yere öldürmüş</mark> ve ilahi sınırlamalara karşı gelerek isyan etmişlerdir.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Emanete Hıyanet ve Kitabın Tahrifi</div>
+        <p class="sec-sub">İlahi mesajın gizlenmesi ve gerçeğin saptırılması.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Kitabı Kendi Elleriyle Yazmak:</strong> Aralarında okuma yazma bilmeyen ümmiler de vardır ki onlar ellerindeki kitabı bilmezler ve sadece birtakım <mark>kuruntulardan</mark> ibaret sanırlar. Kitabı <mark>kendi elleriyle yazıp</mark> sonra da bunu Allah katından geldiğini söyleyenler büyük bir vebal altındadır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Azap ve Kazanç:</strong> <mark>Elleriyle yazdıkları</mark> şeyler ve elde ettikleri kazançlar yüzünden o kimselere yazıklar olsun. Onlar <mark>dünyevi çıkarlar</mark> uğruna ilahi hükümleri değiştirerek büyük bir azaba hazırlık yapmışlardır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Asılsız İddialar:</strong> İnkar edenler bize ateş ancak <mark>sayılı birkaç gün</mark> dokunacaktır şeklinde <mark>asılsız iddialarda</mark> bulunmuşlardır. Hz. Muhammed onlara Allah katından böyle bir söz alıp almadıklarını sorarak bu iddianınersiz olduğunu belirtmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Kötülüğün Kuşatması:</strong> Kim bir <mark>kötülük işler</mark> de günahı her yanını kuşatırsa işte o kimseler <mark>cehennem halkıdır</mark> ve orada sürekli kalacaklardır. İman edip salih ameller işleyenler ise cennetin ebedi sakinleri olacaklardır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 İsrailoğulları&#39;nın Tutumu ve Müminlerin Özellikleri</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Karşılaştırma Ölçütü</th><th>İsrailoğulları&#39;nın Tutumu</th><th>İmân Edenlerin Tutumu</th></tr></thead>
+              <tbody><tr><td>Ahde Sadakat</td><td>Verilen sözleri unutmuşlar ve ilahi ahitleri zamanla bozmuşlardır.</td><td>Allah&#39;a verdikleri sözü tutarak ahitlerine sadık kalmışlardır.</td></tr><tr><td>Peygamberlere Yaklaşım</td><td>Peygamberlere karşı çıkmış ve hatta bazılarını haksız yere şehit etmişlerdir.</td><td>Peygamberlerin tebliğ ettiği ilahi mesajları boyun eğerek kabul etmişlerdir.</td></tr><tr><td>İlahi Kitap</td><td>Kitabı kendi çıkarları doğrultusunda değiştirip tahrif etmişlerdir.</td><td>Kitaba hırsla sarılıp onun emirlerini hayatlarında uygulamışlardır.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Ayetlerin Nüzul Bağlamı:</strong> Bakara Suresi&#39;nin 25-83. ayetleri hem geçmişteki İsrailoğulları&#39;nın hatalarını eleştirmekte hem de Müslümanlara rehberlik etmektedir.</div><div class="trap-card"><strong>Salih Amel ve İman Dengesi:</strong> Kur&#39;an-ı Kerim&#39;de iman kavramı tek başına bırakılmamış, her zaman salih amellerle desteklenerek kurtuluşun anahtarı kılınmıştır.</div><div class="trap-card"><strong>Tecvit ve Mahreç Bilinci:</strong> Yüzünden okuma çalışmalarında sadece kelimeleri seslendirmek yetmez; harflerin mahreçlerine ve tecvit kurallarına mutlaka uyulmalıdır.</div><div class="trap-card"><strong>Tahrif ve Hakikat Ayrımı:</strong> Geçmiş toplulukların ilahi kitapları kendi menfaatleri doğrultusunda değiştirmesi Kur&#39;an tarafından açıkça kınanmıştır.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Kur&#39;an-ı Kerim&#39;i okumak, anlamak ve hayatımıza rehber edinmek hem dünyamızı hem de ahiretimizi mamur eder.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"5. Sınıf","courseTitle":"Kur'an-ı Kerim","unitTitle":"4.Kur'an-ı Kerim'i Okuyorum","title":"2. Bakara Suresinin 25-83. Ayetleri","subtitle":"Bakara Suresi 25-83. ayetlerinin ana temaları, İsrailoğulları'nın kıssaları, inanç esasları ve ahlaki sorumluluklar.","mottoOrQuote":{"label":"Yüce Kelam","text":"İman edip salih ameller işleyenler var ya, işte onlar cennet efradıdırlar; onlar orada ebedî olarak kalacaklardır.","source":"Bakara Suresi, 82. Ayet"}},"concepts":[{"term":"Ayet","definition":"Kur'an-ı Kerim surelerini oluşturan, bir veya birden fazla kelimeden oluşan ilahi sözlerdir.","highlightKeyword":"ilahi sözlerdir","color":"amber"},{"term":"Sure","definition":"Kur'an-ı Kerim'in ayetlerden oluşan belirli bölümlerinden her birine verilen addır.","highlightKeyword":"belirli bölümlerinden","color":"emerald"},{"term":"Bakara Suresi","definition":"Kur'an-ı Kerim'in en uzun suresi olup Medine döneminde inmiştir ve pek çok hukuki ile ahlaki hüküm içerir.","highlightKeyword":"en uzun suresi","color":"sky"},{"term":"Salih Amel","definition":"Allah'ın rızasını kazanmak amacıyla yapılan her türlü güzel, faydalı ve iyi işlerdir.","highlightKeyword":"güzel, faydalı","color":"rose"},{"term":"İsrailoğulları","definition":"Hz. Yakup'un soyundan gelen ve Kur'an'da geçmişteki durumları ile peygamberleriyle olan ilişkileri anlatılan topluluktur.","highlightKeyword":"Hz. Yakup'un soyundan","color":"violet"},{"term":"Misaq","definition":"Allah ile kulları arasında yapılan güçlü ahit, sözleşme ve ilahi söz verme durumudur.","highlightKeyword":"güçlü ahit","color":"orange"},{"term":"Tevhit","definition":"Allah'ın varlığına ve birliğine inanmak, O'na hiçbir şeyi ortak koşmamak inancıdır.","highlightKeyword":"varlığına ve birliğine","color":"amber"},{"term":"İbadet","definition":"İnsanın Allah'a olan sevgi ve saygısını göstermek için yaptığı her türlü güzel ve itaate yönelik davranıştır.","highlightKeyword":"itaate yönelik","color":"emerald"},{"term":"Hidayet","definition":"Allah'ın insanlara doğru yolu göstermesi ve kulun bu yolu benimseyip uygulamasıdır.","highlightKeyword":"doğru yolu","color":"sky"},{"term":"Peygamber","definition":"Allah'ın emir ve yasaklarını insanlara tebliğ etmekle görevlendirdiği seçkin elçilerdir.","highlightKeyword":"seçkin elçilerdir","color":"rose"}],"sections":[{"title":"1. Kur'an Okuma ve Mahreç Çalışmaları","subtitle":"Kur'an-ı Kerim'i doğru ve güzel okumanın temelleri.","themeColor":"sky","items":[{"label":"Doğru Okuma Çalışmaları","text":"Kur'an-ı Kerim'i doğru ve güzel bir şekilde okuyabilmek için düzenli okuma çalışmaları yapmak ve onu güzel okuyan birinden dinlemek gerekir. Bu çalışmalar büyük bir sabır ve süreklilik gerektirir.","highlightWords":["düzenli okuma çalışmaları","süreklilik"]},{"label":"Mahreç Uygunluğu","text":"Ayetleri yüzünden okurken harflerin çıkış yerlerine yani mahreçlerine dikkat etmek şarttır. Her harfi kendi çıkış organından telaffuz etmek okumanın doğruluğunu artırır.","highlightWords":["mahreçlerine","telaffuz etmek"]},{"label":"Tecvit Kuralları","text":"Kur'an okuma sürecinde öğrenilen tecvit kurallarını ayetler üzerinde uygulamak büyük önem taşır. Tecvit kuralları tilavetin güzelleşmesini ve anlamın korunmasını sağlar.","highlightWords":["tecvit kurallarını","tilavetin"]},{"label":"Sürekliliğin Önemi","text":"Taşı delen suyun gücü değil damlaların sürekliliğidir sözü Kur'an okumayı geliştirme süreciyle doğrudan ilişkilidir. Düzenli ve sabırlı tekrarlar okuma becerisini zamanla mükemmel hale getirir.","highlightWords":["damlaların sürekliliğidir","Düzenli ve sabırlı"]},{"label":"Öz Değerlendirme","text":"Öğrenciler okuma çalışmalarından sonra öz değerlendirme formunu doldurarak kendi gelişimlerini takip ederler. Bu sayede eksik yönlerini fark edip daha iyi çalışabilirler.","highlightWords":["öz değerlendirme formunu","gelişimlerini"]}]},{"title":"2. Cennet Nimetleri ve İnananların Durumu","subtitle":"Bakara Suresi 25. ayetin müjdelediği cennet hayatı.","themeColor":"rose","items":[{"label":"İman ve Amel Müjdesi","text":"İman edip salih ameller işleyen kimselere altından ırmaklar akan cennetler müjdelenmiştir. Bu kimseler dünya hayatında yaptıkları güzelliklerin karşılığını ahirette en güzel şekilde alacaklardır.","highlightWords":["altından ırmaklar akan","salih ameller"]},{"label":"Cennet Meyveleri","text":"Cennet sakinlerine oradaki meyvelerden bir rızık verildikçe daha önce dünyada tattığımız rızıklardandır derler. Onlara benzer biçimde sunulan bu nimetler cennetin eşsiz güzelliklerini gösterir.","highlightWords":["meyvelerden","benzer biçimde"]},{"label":"Temiz Eşler","text":"Müminler için cennet hayatında her türlü kusurdan arındırılmış tertemiz eşler bulunmaktadır. Onlar bu mutluluk yurdunda ebedi olarak kalacak ve hiçbir zaman ayrılmayacaklardır.","highlightWords":["tertemiz eşler","ebedi olarak"]},{"label":"Hakikat ve Sapkınlık","text":"Allah Teala sivrisinek gibi küçük varlıkları dahi örnek vermekten çekinmez; inananlar bunun Rablerinden gelen bir hakikat olduğunu bilir. İnkarcılar ise bu tür örneklerle ne amaçlandığını sorgulayarak şüpheye düşerler.","highlightWords":["hakikat olduğunu","sivrisinek"]}]},{"title":"3. İsrailoğulları'nın Ahdi ve İmtihanları","subtitle":"Geçmiş kavimlerin yaşadığı olaylar ve ilahi uyarılar.","themeColor":"violet","items":[{"label":"Sözleşme ve Misaq","text":"Allah Teala İsrailoğulları'ndan yalnız kendisine kulluk etmeleri, anne babaya, akrabaya, yetimlere ve yoksullara iyilikte bulunmaları konusunda söz almıştır. Onlara insanlarla güzel konuşmaları ve namazı kılıp zekatı vermeleri emredilmiştir.","highlightWords":["yalnız kendisine kulluk","güzel konuşmaları"]},{"label":"İnek Kıssası","text":"Hz. Musa kavmine Allah'ın bir sığır kesmelerini emrettiğini söylediğinde onlar bunu bir alay konusu sanmışlardır. Yapılan ısrarlı sorular sonucunda istenilen nitelikteki sığır kesilmiş ve ilahi hikmetler ortaya çıkmıştır.","highlightWords":["sığır kesmelerini","Hz. Musa"]},{"label":"Kalplerin Katılığı","text":"İsrailoğulları yaşadıkları bunca mucizeye ve uyarılara rağmen zamanla kalplerini katılaştırmışlardır. Öyle ki onların kalpleri taşlardan bile daha sert bir duruma gelmiştir çünkü taşlardan nehirler kaynamaktadır.","highlightWords":["kalplerini katılaştırmışlardır","taşlardan bile daha sert"]},{"label":"Nankörlük ve İsyankar Tavır","text":"Bıkıp usanmadan tek bir yemeğe razı olmayıp çölde bakkaliye ürünleri istediklerinde Hz. Musa onlara tepki göstermiştir. Onlar peygamberleri haksız yere öldürmüş ve ilahi sınırlamalara karşı gelerek isyan etmişlerdir.","highlightWords":["tek bir yemeğe","haksız yere öldürmüş"]}]},{"title":"4. Emanete Hıyanet ve Kitabın Tahrifi","subtitle":"İlahi mesajın gizlenmesi ve gerçeğin saptırılması.","themeColor":"amber","items":[{"label":"Kitabı Kendi Elleriyle Yazmak","text":"Aralarında okuma yazma bilmeyen ümmiler de vardır ki onlar ellerindeki kitabı bilmezler ve sadece birtakım kuruntulardan ibaret sanırlar. Kitabı kendi elleriyle yazıp sonra da bunu Allah katından geldiğini söyleyenler büyük bir vebal altındadır.","highlightWords":["kendi elleriyle yazıp","kuruntulardan"]},{"label":"Azap ve Kazanç","text":"Elleriyle yazdıkları şeyler ve elde ettikleri kazançlar yüzünden o kimselere yazıklar olsun. Onlar dünyevi çıkarlar uğruna ilahi hükümleri değiştirerek büyük bir azaba hazırlık yapmışlardır.","highlightWords":["elleriyle yazdıkları","dünyevi çıkarlar"]},{"label":"Asılsız İddialar","text":"İnkar edenler bize ateş ancak sayılı birkaç gün dokunacaktır şeklinde asılsız iddialarda bulunmuşlardır. Hz. Muhammed onlara Allah katından böyle bir söz alıp almadıklarını sorarak bu iddianınersiz olduğunu belirtmiştir.","highlightWords":["sayılı birkaç gün","asılsız iddialarda"]},{"label":"Kötülüğün Kuşatması","text":"Kim bir kötülük işler de günahı her yanını kuşatırsa işte o kimseler cehennem halkıdır ve orada sürekli kalacaklardır. İman edip salih ameller işleyenler ise cennetin ebedi sakinleri olacaklardır.","highlightWords":["kötülük işler","cehennem halkıdır"]}]}],"comparisonTable":{"title":"İsrailoğulları'nın Tutumu ve Müminlerin Özellikleri","headers":["Karşılaştırma Ölçütü","İsrailoğulları'nın Tutumu","İmân Edenlerin Tutumu"],"rows":[["Ahde Sadakat","Verilen sözleri unutmuşlar ve ilahi ahitleri zamanla bozmuşlardır.","Allah'a verdikleri sözü tutarak ahitlerine sadık kalmışlardır."],["Peygamberlere Yaklaşım","Peygamberlere karşı çıkmış ve hatta bazılarını haksız yere şehit etmişlerdir.","Peygamberlerin tebliğ ettiği ilahi mesajları boyun eğerek kabul etmişlerdir."],["İlahi Kitap","Kitabı kendi çıkarları doğrultusunda değiştirip tahrif etmişlerdir.","Kitaba hırsla sarılıp onun emirlerini hayatlarında uygulamışlardır."]]},"criticalPoints":[{"title":"Ayetlerin Nüzul Bağlamı","description":"Bakara Suresi'nin 25-83. ayetleri hem geçmişteki İsrailoğulları'nın hatalarını eleştirmekte hem de Müslümanlara rehberlik etmektedir."},{"title":"Salih Amel ve İman Dengesi","description":"Kur'an-ı Kerim'de iman kavramı tek başına bırakılmamış, her zaman salih amellerle desteklenerek kurtuluşun anahtarı kılınmıştır."},{"title":"Tecvit ve Mahreç Bilinci","description":"Yüzünden okuma çalışmalarında sadece kelimeleri seslendirmek yetmez; harflerin mahreçlerine ve tecvit kurallarına mutlaka uyulmalıdır."},{"title":"Tahrif ve Hakikat Ayrımı","description":"Geçmiş toplulukların ilahi kitapları kendi menfaatleri doğrultusunda değiştirmesi Kur'an tarafından açıkça kınanmıştır."}],"notebookNotes":[{"groupTitle":"Kur'an Okuma ve Tecvit","points":["Kur'an-ı Kerim'i doğru okumak için sabırlı çalışmalar yapmak ve dinlemek şarttır.","Harfleri mahreçlerine uygun telaffuz etmek tilavetin en temel kuralıdır.","Taşı delen suyun gücü değil damlaların sürekliliğidir sözü okuma gelişimini açıklar."]},{"groupTitle":"İsrailoğulları Kıssaları","points":["İsrailoğulları Allah ile yaptıkları sözleşmelere ve ahitlere uymamışlardır.","İnek kıssası ve benzeri olaylar onların inatçı tutumlarını gözler önüne serer.","Geçmiş kavimlerin hatalarından ders çıkarmak her müminin görevidir."]},{"groupTitle":"İman ve Cennet","points":["İman edip salih ameller işleyenler cennet nimetleriyle müjdelenmiştir.","Dünya hayatındaki imtihanlar insanın gerçek karakterini ortaya çıkarır.","Allah'ın emirlerine uymak insanı dünya ve ahirette huzura ulaştırır."]}],"footerQuote":"Kur'an-ı Kerim'i okumak, anlamak ve hayatımıza rehber edinmek hem dünyamızı hem de ahiretimizi mamur eder."}</script>
+</body>
+</html>

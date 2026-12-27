@@ -1,0 +1,402 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "unit",
+    "header": {
+      "grade": "7. Sınıf",
+      "courseTitle": "Peygamberimizin Hayatı",
+      "unitTitle": "3.ÜNİTE – Rehberim Peygamberim",
+      "title": "3.ÜNİTE – Rehberim Peygamberim",
+      "subtitle": "Peygamberimizin hayatında sabır, oruç, infak ve sadaka örnekleri.",
+      "mottoOrQuote": {
+        "label": "Sabır ve Şükür",
+        "text": "Müminin hâli ne hoştur! Her hâli kendisi için hayırlıdır ve bu durum yalnız mümine mahsustur. Başına sevinecek bir hâl geldiğinde şükreder, bu onun için hayır olur. Başına bir sıkıntı geldiğinde ona da sabreder, bu da onun için hayır olur.",
+        "source": "Müslim, Zühd, 64."
+      }
+    },
+    "concepts": [
+      {
+        "term": "Sabır",
+        "definition": "Üzüntü, başa gelen sıkıntı ve belalar karşısında insanın direnç göstermesidir.",
+        "highlightKeyword": "direnç göstermesidir",
+        "color": "amber"
+      },
+      {
+        "term": "Cahiliye Dönemi",
+        "definition": "Arap Yarımadası'nın İslamiyet'ten önceki döneme verilen addır.",
+        "highlightKeyword": "İslamiyet'ten önceki döneme",
+        "color": "emerald"
+      },
+      {
+        "term": "Hilfülfudul",
+        "definition": "Arap toplumunda zayıf ve güçsüzlerin korunması, zulmün önlenmesi amacıyla kurulan barış birliğidir.",
+        "highlightKeyword": "barış birliğidir",
+        "color": "sky"
+      },
+      {
+        "term": "Es-Sabur",
+        "definition": "Suçlarda acele etmeyip lütfuyla muamele eden, günahkarları cezalandırma konusunda acele etmeyen Allah'ın ismidir.",
+        "highlightKeyword": "Allah'ın ismidir",
+        "color": "rose"
+      },
+      {
+        "term": "Tevekkül",
+        "definition": "İnsanın, yapacağı işlerde elinden gelen gayreti gösterip her türlü tedbiri aldıktan sonra sonucu Allah'tan beklemesidir.",
+        "highlightKeyword": "sonucu Allah'tan beklemesidir",
+        "color": "violet"
+      },
+      {
+        "term": "Oruç",
+        "definition": "Tan yerinin ağarmasından güneşin batmasına kadar ibadet niyetiyle yeme, içme ve bazı bedensel istekleri terk etmektir.",
+        "highlightKeyword": "terk etmektir",
+        "color": "orange"
+      },
+      {
+        "term": "Nafile",
+        "definition": "Farz ve vacip dışında Hz. Peygamber'in yapmış olduğu ibadetler ve davranışlardır.",
+        "highlightKeyword": "ibadetler ve davranışlardır",
+        "color": "amber"
+      },
+      {
+        "term": "İnfak",
+        "definition": "Allah'ın rızasını kazanmak amacıyla kişinin kendi servetinden harcama yapması ve muhtaçlara maddi yardımdan bulunmasıdır.",
+        "highlightKeyword": "maddi yardımdan bulunmasıdır",
+        "color": "emerald"
+      },
+      {
+        "term": "Sadaka",
+        "definition": "Allah'ın hoşnutluğunu elde etmek için yapılan bütün maddi yardımlar ile her türlü güzel söz ve eylemdir.",
+        "highlightKeyword": "türlü güzel söz ve eylemdir",
+        "color": "sky"
+      },
+      {
+        "term": "El-Kerim",
+        "definition": "Cömert olan, lütuf ve ihsanda bulunan, affedip bağışlayan Allah'ın ismidir.",
+        "highlightKeyword": "Allah'ın ismidir",
+        "color": "rose"
+      },
+      {
+        "term": "Sılayırahim",
+        "definition": "Akrabalık bağlarını gözetmek, akrabaları ziyaret edip onlara iyilik ve yardımda bulunmaktır.",
+        "highlightKeyword": "akrabalık bağlarını gözetmek",
+        "color": "violet"
+      },
+      {
+        "term": "İhlas",
+        "definition": "Bütün ibadetleri ve iyi davranışları yalnızca Allah'ın rızasını gözeterek yapmaktır.",
+        "highlightKeyword": "yalnızca Allah'ın rızasını gözeterek",
+        "color": "orange"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Peygamberimizin Hayatında Sabır",
+        "subtitle": "Hz. Muhammed'in hayatında zorluklar karşısında gösterdiği örnek sabır tutumları.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "Sabrın Anlamı",
+            "text": "Sözlükte engellemek, hapsetmek ve güçlü olmak anlamına gelen sabır terim olarak üzüntü ve sıkıntılar karşısında direnç göstermektir. Peygamber Efendimiz kimseye sabırdan daha hayırlı bir ikram verilmediğini bildirmiştir.",
+            "highlightWords": [
+              "direnç göstermektir",
+              "hayırlı bir ikram"
+            ]
+          },
+          {
+            "label": "Yetim ve Öksüz Büyümesi",
+            "text": "Hz. Muhammed henüz anne karnındayken babasını, altı yaşında ise annesini kaybetmiştir. Yetim ve öksüz büyümesine rağmen ahlaki değerlerine sahip çıkmış ve Cahiliye Dönemi'nin kötülüklerinden uzak durmuştur.",
+            "highlightWords": [
+              "Yetim ve öksüz",
+              "Cahiliye Dönemi'nin"
+            ]
+          },
+          {
+            "label": "Muhammedülsemin Unvanı",
+            "text": "Güvenilen, hıyanet etmeyen ve sözünde duran anlamına gelen Muhammedülsemin unvanı Peygamberimize verilmiştir. Gençliğinde Hilfülfudul birliğine dâhil olarak toplumsal yozlaşmaya karşı mücadele etmiştir.",
+            "highlightWords": [
+              "Muhammedülsemin",
+              "Hilfülfudul birliğine"
+            ]
+          },
+          {
+            "label": "Musibetler Karşısında Metanet",
+            "text": "Peygamber Efendimiz Hz. Fatıma dışındaki bütün çocuklarının vefat etmesini sabırla karşılamıştır. Oğlu İbrahim'in vefatında gözün ağladığını kalbin hüzünlendiğini ancak sadece Allah'ın razı olacağı şeyleri söylediklerini belirtmiştir.",
+            "highlightWords": [
+              "Allah'ın razı olacağı"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Peygamberimizin Hayatında Zorluklar",
+        "subtitle": "Müşriklerin eziyetleri ve tebliğ sürecinde gösterilen metanet.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "Müşriklerin Eziyetleri",
+            "text": "İslamiyet'i anlatırken müşriklerin hakaretlerine, saldırılarına ve boykot süreçlerine maruz kalmıştır. Kâbe'de namaz kılarken başına deve işkembesi konulmasına rağmen tebliğ görevinden asla vazgeçmemiştir.",
+            "highlightWords": [
+              "tebliğ görevinden"
+            ]
+          },
+          {
+            "label": "İbadet ve Sosyal Hayatta Sabır",
+            "text": "Sabır sadece musibetlere karşı değil namaz ve oruç gibi ibadetlerin sürdürülmesinde de gereklidir. İnsanlarla ilişkilerde öfkeyle hareket edilmemeli, mescitteki bedeviye oradaki sahabilerin yaptığı gibi zorlaştırıcı değil kolaylaştırıcı olunmalıdır.",
+            "highlightWords": [
+              "ibadetlerin sürdürülmesinde",
+              "kolaylaştırıcı"
+            ]
+          },
+          {
+            "label": "Zorluklar Karşısında Direnç",
+            "text": "Hayat boyunca karşılaşılan sıkıntılar insanın olgunlaşmasını sağlar ve dirençli olmasını destekler. Ümitsizliğe kapılmadan mücadele eden insan hayatın getirdiği engelleri aşma gücü elde eder.",
+            "highlightWords": [
+              "dirençli olmasını"
+            ]
+          },
+          {
+            "label": "Es-Sabur İsminin Manası",
+            "text": "Es-Sabur ismi Allah'ın suçlarda acele etmeyip lütfuyla muamele etmesini ifade eder. Günahkarları cezalandırma konusunda acele etmeyen Yüce Yaratıcı sabreden kullarını sever.",
+            "highlightWords": [
+              "lütfuyla muamele",
+              "sabreden kullarını"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Peygamberimizin Hayatında Oruç",
+        "subtitle": "Oruç ibadetinin önemi, Peygamberimizin uygulamaları ve bireysel ile toplumsal faydaları.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Oruç İbadetinin Farz Kılınması",
+            "text": "Oruç, tan yerinin ağarmasından güneşin batmasına kadar ibadet niyetiyle yeme ve içmeyi terk etmektir. Bakara suresindeki ayetlerle geçmiş ümmetlere olduğu gibi müminlere de farz kılındığı bildirilmiştir.",
+            "highlightWords": [
+              "farz kılındığı",
+              "ibadet niyetiyle"
+            ]
+          },
+          {
+            "label": "Peygamberimizin Nafile Oruçları",
+            "text": "Peygamber Efendimiz ramazan orucu haricinde pazartesi ve perşembe günleri oruç tutmuştur. Amellerin Allah'a arz edildiği sırada oruçlu olmayı arzu etmiş, şaban ayında ve hicri ayların bazı günlerinde oruç tutmaya özen göstermiştir.",
+            "highlightWords": [
+              "pazartesi ve perşembe",
+              "şaban ayında"
+            ]
+          },
+          {
+            "label": "Orucun Kalkan Olma Özelliği",
+            "text": "Oruç insan davranışlarını düzenleyen ve kişiyi kötü sözlerden koruyan bir kalkandır. Oruçlu bir kimseye kötülük yapıldığında iradesine hâkim olmalı ve ben oruçluyum diyerek sabırlı davranmalıdır.",
+            "highlightWords": [
+              "bir kalkandır",
+              "ben oruçluyum"
+            ]
+          },
+          {
+            "label": "Sahur ve İftar Sadeligi",
+            "text": "Peygamberimiz sahurda bereket olduğunu belirtmiş ve az bir şeyle de olsa sahur yapılmasını öğütlemiştir. İftar sofrasında özel yiyecekler aramamış, hurma veya su ile orucunu sade bir şekilde açmıştır.",
+            "highlightWords": [
+              "sade bir şekilde"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. İbadette Ölçü ve Oruç Uygulamaları",
+        "subtitle": "Oruç ibadetinde ölçülü olma prensibi ve dengeli yaşam tavsiyeleri.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "Ölçülü Olma Tavsiyesi",
+            "text": "Peygamberimiz bütün ömrünü oruç tutarak geçirmek isteyen sahabiye ölçülü olmasını tavsiye etmiştir. Bir gün oruç tutup bir gün tutmamanın Davud aleyhisselamın orucu olduğunu ve en faziletli oruç biçimi olduğunu belirtmiştir.",
+            "highlightWords": [
+              "ölçülü olmasını",
+              "Davud aleyhisselamın orucu"
+            ]
+          },
+          {
+            "label": "Nefis Terbiyesi ve Oruç",
+            "text": "Oruç ibadeti sadece mideyi aç bırakmakla sınırlı olmayıp bütün organların nefse karşı eğitilmesini sağlar. İnsanın iradesini güçlendirerek kötü alışkanlıklardan uzak durmasında önemli bir rol oynamaktadır.",
+            "highlightWords": [
+              "nefse karşı",
+              "iradesini güçlendirerek"
+            ]
+          },
+          {
+            "label": "Toplumsal Empati Boyutu",
+            "text": "Oruç tutmak toplumdaki yoksulların ve ihtiyaç sahiplerinin durumunu daha iyi anlamaya vesile olur. Açlık ve susuzluk tecrübesi insanlarda yardımlaşma duygusunu ve merhamet hissini canlı tutar.",
+            "highlightWords": [
+              "ihtiyaç sahiplerinin",
+              "yardımlaşma duygusunu"
+            ]
+          },
+          {
+            "label": "Ramazan Ayının Önemi",
+            "text": "Ramazan ayı Kur'an'ın indirildiği ve içerisinde bin hayırlı aydan daha hayırlı olan Kadir gecesini barındırır. Bu mübarek ayda ibadetler artırılır, mukabeleler okunur ve toplumsal dayanışma en üst seviyeye çıkar.",
+            "highlightWords": [
+              "Kur'an'ın indirildiği",
+              "Kadir gecesini"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5. Peygamberimizin Hayatında İnfak ve Sadaka",
+        "subtitle": "İnfak ve sadaka ibadetlerinin anlamı, çeşitleri ve toplumsal dayanışmaya katkısı.",
+        "themeColor": "emerald",
+        "items": [
+          {
+            "label": "İnfakın Tanımı ve Kapsamı",
+            "text": "İnfak, Allah'ın rızasını kazanmak için kişinin kendi servetinden harcama yapmasıdır. Gıda, giysi ve eşya yardımlarının yanı sıra parasal anlamda yapılan bütün maddi yardımları kapsamaktadır.",
+            "highlightWords": [
+              "servetinden harcama",
+              "maddi yardımları"
+            ]
+          },
+          {
+            "label": "Sadakanın Geniş Anlamı",
+            "text": "Sadaka sadece maddi imkânlarla sınırlı olmayıp her türlü iyilik ve güzel davranışı içerir. Selam vermek, ağaç dikmek, güzel söz söylemek ve zararlı nesneyi yoldan kaldırmak sadaka olarak değerlendirilir.",
+            "highlightWords": [
+              "türlü iyilik",
+              "güzel davranışı"
+            ]
+          },
+          {
+            "label": "Miktar Değil Süreklilik",
+            "text": "Sadaka verilirken miktarın az veya çok olmasından ziyade süreklilik esastır. Yarım hurma ile bile olsa cehennem azabından korunulabileceği, bunun da bulunamaması hâlinde güzel söz söylenmesi gerektiği belirtilmiştir.",
+            "highlightWords": [
+              "miktarın az veya çok",
+              "Yarım hurma"
+            ]
+          },
+          {
+            "label": "Mal Bulamayanların Sadakası",
+            "text": "Maddi durumu sadaka vermeye elverişli olmayan kimseler elleriyle çalışıp hem kendilerine fayda sağlayabilirler hem de sadaka verebilirler. Buna da güçleri yetmezse mazlumlara yardım ederler veya kötülükten uzak dururlar.",
+            "highlightWords": [
+              "kötülükten uzak durur"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "6. Akrabalık Bağları ve Yardımlaşma",
+        "subtitle": "Sılayırahim uygulamaları ve yardımlaşmada gözetilmesi gereken ölçütler.",
+        "themeColor": "indigo",
+        "items": [
+          {
+            "label": "Akrabaya Verilen Sadaka",
+            "text": "İnfak ve sadaka verilirken yakınlara öncelik verilmesi dinimizin tavsiye ettiği önemli bir husustur. Yoksula verilen sadaka bir iken akrabaya verilen hem sadaka hem de sılayırahim olmak üzere iki sadaka sayılmaktadır.",
+            "highlightWords": [
+              "yakınlara öncelik",
+              "hem sadaka hem de sılayırahim"
+            ]
+          },
+          {
+            "label": "İhlas ve Gizlilik İlkesi",
+            "text": "Yapılan infak ve sadakaların sadece Allah rızası gözetilerek gösterişten uzak bir şekilde verilmesi gerekir. İyilikleri başa kakmak yapılan yardımların manevi değerini ve sevabını zedelemektedir.",
+            "highlightWords": [
+              "Allah rızası",
+              "gösterişten uzak"
+            ]
+          },
+          {
+            "label": "Toplumsal Dayanışma Ruhu",
+            "text": "İnfak ve sadaka uygulamaları toplumda zengin ile fakir arasındaki uçurumu kapatarak sevgiyi artırır. İnsanlar arasında kardeşlik bağlarını güçlendiren bu ibadetler huzurlu bir toplum oluşturur.",
+            "highlightWords": [
+              "uçurumu kapatarak",
+              "kardeşlik bağlarını"
+            ]
+          },
+          {
+            "label": "Peygamberimizin Cömertliği",
+            "text": "Hz. Muhammed hayatı boyunca elinde bulunan imkânları muhtaçlarla paylaşmada eşsiz bir cömertlik göstermiştir. Kendisinden bir şey istendiğinde asla yok dememiş, esen rüzgardan daha cömert bir tutum sergilemiştir.",
+            "highlightWords": [
+              "eşsiz bir cömertlik",
+              "asla yok dememiş"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Sabır, Oruç ve İnfak/Sadaka İbadetlerinin Karşılaştırılması",
+      "headers": [
+        "Ölçüt",
+        "Sabır İbadeti",
+        "Oruç İbadeti",
+        "İnfak ve Sadaka İbadeti"
+      ],
+      "rows": [
+        [
+          "Temel Anlamı",
+          "Zorluklar karşısında direnç göstermektir.",
+          "Yeme ve içmeyi ibadet niyetiyle terk etmektir.",
+          "Allah rızası için maddi ve manevi yardımdır."
+        ],
+        [
+          "Uygulama Şekli",
+          "Hayatın her anında ve musibetler karşısında uygulanır.",
+          "Belirli bir vakit aralığında ve şartlara bağlıdır.",
+          "Ömür boyu her an ve imkân ölçüsünde yapılabilir."
+        ],
+        [
+          "Toplumsal Katkısı",
+          "Toplumsal barışı korur ve öfkeyi kontrol altına alır.",
+          "Yoksulların hâlini anlamayı ve empatiyi geliştirir.",
+          "Toplumsal yardımlaşmayı ve cömertliği artırır."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "Sabır ve İlk Tepki",
+        "description": "Gerçek sabır musibetin ilk geldiği anda gösterilen metanettir; sonradan gösterilen sabır ise mecburiyetten kaynaklanabilir."
+      },
+      {
+        "title": "Orucun Sosyal Boyutu",
+        "description": "Oruç sadece aç kalmak olmayıp dili ve davranışı kötü sözlerden korumayı, yoksullara yardım etmeyi de kapsar."
+      },
+      {
+        "title": "Sadakanın Çeşitliliği",
+        "description": "Sadaka vermek için zengin olmak şart değildir; güzel bir söz söylemek veya yoldaki taşı kaldırmak da sadakadır."
+      },
+      {
+        "title": "İbadette Ölçü",
+        "description": "İbadetlerde daimi ve ölçülü olmak esastır; aşırı yüklenerek ibadetten bıkmak yerine az ama sürekli ameller tercih edilmelidir."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Sabır Bilinci",
+        "points": [
+          "Sabır, üzüntü ve belalar karşısında insanın direncini artıran erdemdir.",
+          "Peygamberimiz evlat acısı dâhil her durumda sabrederek ümmetine örnek olmuştur.",
+          "İbadetlerin ve sosyal ilişkilerin sürdürülmesinde sabır vazgeçilmezdir."
+        ]
+      },
+      {
+        "groupTitle": "Oruç İbadeti",
+        "points": [
+          "Oruç insanı kötülüklerden koruyan manevi bir kalkandır.",
+          "Oruç tutan mümin kötü sözden uzak durmalı ve ölçülü davranmalıdır.",
+          "Peygamberimiz ramazan dışında da nafile oruçlar tutmaya özen göstermiştir."
+        ]
+      },
+      {
+        "groupTitle": "İnfak ve Sadaka",
+        "points": [
+          "İnfak Allah'ın rızası için servetten yapılan maddi harcamalardır.",
+          "Sadaka sadece mal ile değil güzel söz ve her türlü iyilikle de yapılabilir.",
+          "Akrabaya verilen sadaka hem sadaka hem sılayırahim sevabı kazandırır."
+        ]
+      }
+    ],
+    "footerQuote": "Sabreden, oruçla nefsini eğiten ve infakla paylaşan mümin Allah'ın sevgisini ve rızasını kazanır."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>3.ÜNİTE – Rehberim Peygamberim — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 7. Sınıf<br/>Peygamberimizin Hayatı</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">3.ÜNİTE – Rehberim Peygamberim</div>\n        <div class=\"subtitle-banner\">✨ Peygamberimizin hayatında sabır, oruç, infak ve sadaka örnekleri.</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Sabır ve Şükür:</strong> “Müminin hâli ne hoştur! Her hâli kendisi için hayırlıdır ve bu durum yalnız mümine mahsustur. Başına sevinecek bir hâl geldiğinde şükreder, bu onun için hayır olur. Başına bir sıkıntı geldiğinde ona da sabreder, bu da onun için hayır olur.” <em>(Müslim, Zühd, 64.)</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">12 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Sabır</span>\n                <div>Üzüntü, başa gelen sıkıntı ve belalar karşısında insanın <mark>direnç göstermesidir</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Cahiliye Dönemi</span>\n                <div>Arap Yarımadası&#39;nın <mark>İslamiyet&#39;ten önceki döneme</mark> verilen addır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Hilfülfudul</span>\n                <div>Arap toplumunda zayıf ve güçsüzlerin korunması, zulmün önlenmesi amacıyla kurulan <mark>barış birliğidir</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Es-Sabur</span>\n                <div>Suçlarda acele etmeyip lütfuyla muamele eden, günahkarları cezalandırma konusunda acele etmeyen <mark>Allah&#39;ın ismidir</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Tevekkül</span>\n                <div>İnsanın, yapacağı işlerde elinden gelen gayreti gösterip her türlü tedbiri aldıktan sonra <mark>sonucu Allah&#39;tan beklemesidir</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Oruç</span>\n                <div>Tan yerinin ağarmasından güneşin batmasına kadar ibadet niyetiyle yeme, içme ve bazı bedensel istekleri <mark>terk etmektir</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Nafile</span>\n                <div>Farz ve vacip dışında Hz. Peygamber&#39;in yapmış olduğu <mark>ibadetler ve davranışlardır</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">İnfak</span>\n                <div>Allah&#39;ın rızasını kazanmak amacıyla kişinin kendi servetinden harcama yapması ve muhtaçlara <mark>maddi yardımdan bulunmasıdır</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Sadaka</span>\n                <div>Allah&#39;ın hoşnutluğunu elde etmek için yapılan bütün maddi yardımlar ile her <mark>türlü güzel söz ve eylemdir</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">El-Kerim</span>\n                <div>Cömert olan, lütuf ve ihsanda bulunan, affedip bağışlayan <mark>Allah&#39;ın ismidir</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Sılayırahim</span>\n                <div><mark>Akrabalık bağlarını gözetmek</mark>, akrabaları ziyaret edip onlara iyilik ve yardımda bulunmaktır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">İhlas</span>\n                <div>Bütün ibadetleri ve iyi davranışları <mark>yalnızca Allah&#39;ın rızasını gözeterek</mark> yapmaktır.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. Peygamberimizin Hayatında Sabır</div>\n        <p class=\"sec-sub\">Hz. Muhammed&#39;in hayatında zorluklar karşısında gösterdiği örnek sabır tutumları.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>Sabrın Anlamı:</strong> Sözlükte engellemek, hapsetmek ve güçlü olmak anlamına gelen sabır terim olarak üzüntü ve sıkıntılar karşısında <mark>direnç göstermektir</mark>. Peygamber Efendimiz kimseye sabırdan daha <mark>hayırlı bir ikram</mark> verilmediğini bildirmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>Yetim ve Öksüz Büyümesi:</strong> Hz. Muhammed henüz anne karnındayken babasını, altı yaşında ise annesini kaybetmiştir. <mark>Yetim ve öksüz</mark> büyümesine rağmen ahlaki değerlerine sahip çıkmış ve <mark>Cahiliye Dönemi&#39;nin</mark> kötülüklerinden uzak durmuştur.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Muhammedülsemin Unvanı:</strong> Güvenilen, hıyanet etmeyen ve sözünde duran anlamına gelen <mark>Muhammedülsemin</mark> unvanı Peygamberimize verilmiştir. Gençliğinde <mark>Hilfülfudul birliğine</mark> dâhil olarak toplumsal yozlaşmaya karşı mücadele etmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Musibetler Karşısında Metanet:</strong> Peygamber Efendimiz Hz. Fatıma dışındaki bütün çocuklarının vefat etmesini sabırla karşılamıştır. Oğlu İbrahim&#39;in vefatında gözün ağladığını kalbin hüzünlendiğini ancak sadece <mark>Allah&#39;ın razı olacağı</mark> şeyleri söylediklerini belirtmiştir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. Peygamberimizin Hayatında Zorluklar</div>\n        <p class=\"sec-sub\">Müşriklerin eziyetleri ve tebliğ sürecinde gösterilen metanet.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>Müşriklerin Eziyetleri:</strong> İslamiyet&#39;i anlatırken müşriklerin hakaretlerine, saldırılarına ve boykot süreçlerine maruz kalmıştır. Kâbe&#39;de namaz kılarken başına deve işkembesi konulmasına rağmen <mark>tebliğ görevinden</mark> asla vazgeçmemiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>İbadet ve Sosyal Hayatta Sabır:</strong> Sabır sadece musibetlere karşı değil namaz ve oruç gibi <mark>ibadetlerin sürdürülmesinde</mark> de gereklidir. İnsanlarla ilişkilerde öfkeyle hareket edilmemeli, mescitteki bedeviye oradaki sahabilerin yaptığı gibi zorlaştırıcı değil <mark>kolaylaştırıcı</mark> olunmalıdır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>Zorluklar Karşısında Direnç:</strong> Hayat boyunca karşılaşılan sıkıntılar insanın olgunlaşmasını sağlar ve <mark>dirençli olmasını</mark> destekler. Ümitsizliğe kapılmadan mücadele eden insan hayatın getirdiği engelleri aşma gücü elde eder.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>Es-Sabur İsminin Manası:</strong> Es-Sabur ismi Allah&#39;ın suçlarda acele etmeyip <mark>lütfuyla muamele</mark> etmesini ifade eder. Günahkarları cezalandırma konusunda acele etmeyen Yüce Yaratıcı <mark>sabreden kullarını</mark> sever.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. Peygamberimizin Hayatında Oruç</div>\n        <p class=\"sec-sub\">Oruç ibadetinin önemi, Peygamberimizin uygulamaları ve bireysel ile toplumsal faydaları.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>Oruç İbadetinin Farz Kılınması:</strong> Oruç, tan yerinin ağarmasından güneşin batmasına kadar <mark>ibadet niyetiyle</mark> yeme ve içmeyi terk etmektir. Bakara suresindeki ayetlerle geçmiş ümmetlere olduğu gibi müminlere de <mark>farz kılındığı</mark> bildirilmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Peygamberimizin Nafile Oruçları:</strong> Peygamber Efendimiz ramazan orucu haricinde <mark>pazartesi ve perşembe</mark> günleri oruç tutmuştur. Amellerin Allah&#39;a arz edildiği sırada oruçlu olmayı arzu etmiş, <mark>şaban ayında</mark> ve hicri ayların bazı günlerinde oruç tutmaya özen göstermiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>Orucun Kalkan Olma Özelliği:</strong> Oruç insan davranışlarını düzenleyen ve kişiyi kötü sözlerden koruyan <mark>bir kalkandır</mark>. Oruçlu bir kimseye kötülük yapıldığında iradesine hâkim olmalı ve <mark>ben oruçluyum</mark> diyerek sabırlı davranmalıdır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>Sahur ve İftar Sadeligi:</strong> Peygamberimiz sahurda bereket olduğunu belirtmiş ve az bir şeyle de olsa sahur yapılmasını öğütlemiştir. İftar sofrasında özel yiyecekler aramamış, hurma veya su ile orucunu <mark>sade bir şekilde</mark> açmıştır.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. İbadette Ölçü ve Oruç Uygulamaları</div>\n        <p class=\"sec-sub\">Oruç ibadetinde ölçülü olma prensibi ve dengeli yaşam tavsiyeleri.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>Ölçülü Olma Tavsiyesi:</strong> Peygamberimiz bütün ömrünü oruç tutarak geçirmek isteyen sahabiye <mark>ölçülü olmasını</mark> tavsiye etmiştir. Bir gün oruç tutup bir gün tutmamanın <mark>Davud aleyhisselamın orucu</mark> olduğunu ve en faziletli oruç biçimi olduğunu belirtmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Nefis Terbiyesi ve Oruç:</strong> Oruç ibadeti sadece mideyi aç bırakmakla sınırlı olmayıp bütün organların <mark>nefse karşı</mark> eğitilmesini sağlar. İnsanın <mark>iradesini güçlendirerek</mark> kötü alışkanlıklardan uzak durmasında önemli bir rol oynamaktadır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Toplumsal Empati Boyutu:</strong> Oruç tutmak toplumdaki yoksulların ve <mark>ihtiyaç sahiplerinin</mark> durumunu daha iyi anlamaya vesile olur. Açlık ve susuzluk tecrübesi insanlarda <mark>yardımlaşma duygusunu</mark> ve merhamet hissini canlı tutar.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>Ramazan Ayının Önemi:</strong> Ramazan ayı <mark>Kur&#39;an&#39;ın indirildiği</mark> ve içerisinde bin hayırlı aydan daha hayırlı olan <mark>Kadir gecesini</mark> barındırır. Bu mübarek ayda ibadetler artırılır, mukabeleler okunur ve toplumsal dayanışma en üst seviyeye çıkar.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-green\">\n        <div class=\"box-title\">📌 5. Peygamberimizin Hayatında İnfak ve Sadaka</div>\n        <p class=\"sec-sub\">İnfak ve sadaka ibadetlerinin anlamı, çeşitleri ve toplumsal dayanışmaya katkısı.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">1</div>\n                <div class=\"list-content\"><strong>İnfakın Tanımı ve Kapsamı:</strong> İnfak, Allah&#39;ın rızasını kazanmak için kişinin kendi <mark>servetinden harcama</mark> yapmasıdır. Gıda, giysi ve eşya yardımlarının yanı sıra parasal anlamda yapılan bütün <mark>maddi yardımları</mark> kapsamaktadır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">2</div>\n                <div class=\"list-content\"><strong>Sadakanın Geniş Anlamı:</strong> Sadaka sadece maddi imkânlarla sınırlı olmayıp her <mark>türlü iyilik</mark> ve <mark>güzel davranışı</mark> içerir. Selam vermek, ağaç dikmek, güzel söz söylemek ve zararlı nesneyi yoldan kaldırmak sadaka olarak değerlendirilir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">3</div>\n                <div class=\"list-content\"><strong>Miktar Değil Süreklilik:</strong> Sadaka verilirken <mark>miktarın az veya çok</mark> olmasından ziyade süreklilik esastır. <mark>Yarım hurma</mark> ile bile olsa cehennem azabından korunulabileceği, bunun da bulunamaması hâlinde güzel söz söylenmesi gerektiği belirtilmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">4</div>\n                <div class=\"list-content\"><strong>Mal Bulamayanların Sadakası:</strong> Maddi durumu sadaka vermeye elverişli olmayan kimseler elleriyle çalışıp hem kendilerine fayda sağlayabilirler hem de sadaka verebilirler. Buna da güçleri yetmezse mazlumlara yardım ederler veya <mark>kötülükten uzak durur</mark>lar.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 6. Akrabalık Bağları ve Yardımlaşma</div>\n        <p class=\"sec-sub\">Sılayırahim uygulamaları ve yardımlaşmada gözetilmesi gereken ölçütler.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>Akrabaya Verilen Sadaka:</strong> İnfak ve sadaka verilirken <mark>yakınlara öncelik</mark> verilmesi dinimizin tavsiye ettiği önemli bir husustur. Yoksula verilen sadaka bir iken akrabaya verilen <mark>hem sadaka hem de sılayırahim</mark> olmak üzere iki sadaka sayılmaktadır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>İhlas ve Gizlilik İlkesi:</strong> Yapılan infak ve sadakaların sadece <mark>Allah rızası</mark> gözetilerek <mark>gösterişten uzak</mark> bir şekilde verilmesi gerekir. İyilikleri başa kakmak yapılan yardımların manevi değerini ve sevabını zedelemektedir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Toplumsal Dayanışma Ruhu:</strong> İnfak ve sadaka uygulamaları toplumda zengin ile fakir arasındaki <mark>uçurumu kapatarak</mark> sevgiyi artırır. İnsanlar arasında <mark>kardeşlik bağlarını</mark> güçlendiren bu ibadetler huzurlu bir toplum oluşturur.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Peygamberimizin Cömertliği:</strong> Hz. Muhammed hayatı boyunca elinde bulunan imkânları muhtaçlarla paylaşmada <mark>eşsiz bir cömertlik</mark> göstermiştir. Kendisinden bir şey istendiğinde <mark>asla yok dememiş</mark>, esen rüzgardan daha cömert bir tutum sergilemiştir.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 Sabır, Oruç ve İnfak/Sadaka İbadetlerinin Karşılaştırılması</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>Ölçüt</th><th>Sabır İbadeti</th><th>Oruç İbadeti</th><th>İnfak ve Sadaka İbadeti</th></tr></thead>\n              <tbody><tr><td>Temel Anlamı</td><td>Zorluklar karşısında direnç göstermektir.</td><td>Yeme ve içmeyi ibadet niyetiyle terk etmektir.</td><td>Allah rızası için maddi ve manevi yardımdır.</td></tr><tr><td>Uygulama Şekli</td><td>Hayatın her anında ve musibetler karşısında uygulanır.</td><td>Belirli bir vakit aralığında ve şartlara bağlıdır.</td><td>Ömür boyu her an ve imkân ölçüsünde yapılabilir.</td></tr><tr><td>Toplumsal Katkısı</td><td>Toplumsal barışı korur ve öfkeyi kontrol altına alır.</td><td>Yoksulların hâlini anlamayı ve empatiyi geliştirir.</td><td>Toplumsal yardımlaşmayı ve cömertliği artırır.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>Sabır ve İlk Tepki:</strong> Gerçek sabır musibetin ilk geldiği anda gösterilen metanettir; sonradan gösterilen sabır ise mecburiyetten kaynaklanabilir.</div><div class=\"trap-card\"><strong>Orucun Sosyal Boyutu:</strong> Oruç sadece aç kalmak olmayıp dili ve davranışı kötü sözlerden korumayı, yoksullara yardım etmeyi de kapsar.</div><div class=\"trap-card\"><strong>Sadakanın Çeşitliliği:</strong> Sadaka vermek için zengin olmak şart değildir; güzel bir söz söylemek veya yoldaki taşı kaldırmak da sadakadır.</div><div class=\"trap-card\"><strong>İbadette Ölçü:</strong> İbadetlerde daimi ve ölçülü olmak esastır; aşırı yüklenerek ibadetten bıkmak yerine az ama sürekli ameller tercih edilmelidir.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“Sabreden, oruçla nefsini eğiten ve infakla paylaşan mümin Allah&#39;ın sevgisini ve rızasını kazanır.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"unit\",\"header\":{\"grade\":\"7. Sınıf\",\"courseTitle\":\"Peygamberimizin Hayatı\",\"unitTitle\":\"3.ÜNİTE – Rehberim Peygamberim\",\"title\":\"3.ÜNİTE – Rehberim Peygamberim\",\"subtitle\":\"Peygamberimizin hayatında sabır, oruç, infak ve sadaka örnekleri.\",\"mottoOrQuote\":{\"label\":\"Sabır ve Şükür\",\"text\":\"Müminin hâli ne hoştur! Her hâli kendisi için hayırlıdır ve bu durum yalnız mümine mahsustur. Başına sevinecek bir hâl geldiğinde şükreder, bu onun için hayır olur. Başına bir sıkıntı geldiğinde ona da sabreder, bu da onun için hayır olur.\",\"source\":\"Müslim, Zühd, 64.\"}},\"concepts\":[{\"term\":\"Sabır\",\"definition\":\"Üzüntü, başa gelen sıkıntı ve belalar karşısında insanın direnç göstermesidir.\",\"highlightKeyword\":\"direnç göstermesidir\",\"color\":\"amber\"},{\"term\":\"Cahiliye Dönemi\",\"definition\":\"Arap Yarımadası'nın İslamiyet'ten önceki döneme verilen addır.\",\"highlightKeyword\":\"İslamiyet'ten önceki döneme\",\"color\":\"emerald\"},{\"term\":\"Hilfülfudul\",\"definition\":\"Arap toplumunda zayıf ve güçsüzlerin korunması, zulmün önlenmesi amacıyla kurulan barış birliğidir.\",\"highlightKeyword\":\"barış birliğidir\",\"color\":\"sky\"},{\"term\":\"Es-Sabur\",\"definition\":\"Suçlarda acele etmeyip lütfuyla muamele eden, günahkarları cezalandırma konusunda acele etmeyen Allah'ın ismidir.\",\"highlightKeyword\":\"Allah'ın ismidir\",\"color\":\"rose\"},{\"term\":\"Tevekkül\",\"definition\":\"İnsanın, yapacağı işlerde elinden gelen gayreti gösterip her türlü tedbiri aldıktan sonra sonucu Allah'tan beklemesidir.\",\"highlightKeyword\":\"sonucu Allah'tan beklemesidir\",\"color\":\"violet\"},{\"term\":\"Oruç\",\"definition\":\"Tan yerinin ağarmasından güneşin batmasına kadar ibadet niyetiyle yeme, içme ve bazı bedensel istekleri terk etmektir.\",\"highlightKeyword\":\"terk etmektir\",\"color\":\"orange\"},{\"term\":\"Nafile\",\"definition\":\"Farz ve vacip dışında Hz. Peygamber'in yapmış olduğu ibadetler ve davranışlardır.\",\"highlightKeyword\":\"ibadetler ve davranışlardır\",\"color\":\"amber\"},{\"term\":\"İnfak\",\"definition\":\"Allah'ın rızasını kazanmak amacıyla kişinin kendi servetinden harcama yapması ve muhtaçlara maddi yardımdan bulunmasıdır.\",\"highlightKeyword\":\"maddi yardımdan bulunmasıdır\",\"color\":\"emerald\"},{\"term\":\"Sadaka\",\"definition\":\"Allah'ın hoşnutluğunu elde etmek için yapılan bütün maddi yardımlar ile her türlü güzel söz ve eylemdir.\",\"highlightKeyword\":\"türlü güzel söz ve eylemdir\",\"color\":\"sky\"},{\"term\":\"El-Kerim\",\"definition\":\"Cömert olan, lütuf ve ihsanda bulunan, affedip bağışlayan Allah'ın ismidir.\",\"highlightKeyword\":\"Allah'ın ismidir\",\"color\":\"rose\"},{\"term\":\"Sılayırahim\",\"definition\":\"Akrabalık bağlarını gözetmek, akrabaları ziyaret edip onlara iyilik ve yardımda bulunmaktır.\",\"highlightKeyword\":\"akrabalık bağlarını gözetmek\",\"color\":\"violet\"},{\"term\":\"İhlas\",\"definition\":\"Bütün ibadetleri ve iyi davranışları yalnızca Allah'ın rızasını gözeterek yapmaktır.\",\"highlightKeyword\":\"yalnızca Allah'ın rızasını gözeterek\",\"color\":\"orange\"}],\"sections\":[{\"title\":\"1. Peygamberimizin Hayatında Sabır\",\"subtitle\":\"Hz. Muhammed'in hayatında zorluklar karşısında gösterdiği örnek sabır tutumları.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"Sabrın Anlamı\",\"text\":\"Sözlükte engellemek, hapsetmek ve güçlü olmak anlamına gelen sabır terim olarak üzüntü ve sıkıntılar karşısında direnç göstermektir. Peygamber Efendimiz kimseye sabırdan daha hayırlı bir ikram verilmediğini bildirmiştir.\",\"highlightWords\":[\"direnç göstermektir\",\"hayırlı bir ikram\"]},{\"label\":\"Yetim ve Öksüz Büyümesi\",\"text\":\"Hz. Muhammed henüz anne karnındayken babasını, altı yaşında ise annesini kaybetmiştir. Yetim ve öksüz büyümesine rağmen ahlaki değerlerine sahip çıkmış ve Cahiliye Dönemi'nin kötülüklerinden uzak durmuştur.\",\"highlightWords\":[\"Yetim ve öksüz\",\"Cahiliye Dönemi'nin\"]},{\"label\":\"Muhammedülsemin Unvanı\",\"text\":\"Güvenilen, hıyanet etmeyen ve sözünde duran anlamına gelen Muhammedülsemin unvanı Peygamberimize verilmiştir. Gençliğinde Hilfülfudul birliğine dâhil olarak toplumsal yozlaşmaya karşı mücadele etmiştir.\",\"highlightWords\":[\"Muhammedülsemin\",\"Hilfülfudul birliğine\"]},{\"label\":\"Musibetler Karşısında Metanet\",\"text\":\"Peygamber Efendimiz Hz. Fatıma dışındaki bütün çocuklarının vefat etmesini sabırla karşılamıştır. Oğlu İbrahim'in vefatında gözün ağladığını kalbin hüzünlendiğini ancak sadece Allah'ın razı olacağı şeyleri söylediklerini belirtmiştir.\",\"highlightWords\":[\"Allah'ın razı olacağı\"]}]},{\"title\":\"2. Peygamberimizin Hayatında Zorluklar\",\"subtitle\":\"Müşriklerin eziyetleri ve tebliğ sürecinde gösterilen metanet.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"Müşriklerin Eziyetleri\",\"text\":\"İslamiyet'i anlatırken müşriklerin hakaretlerine, saldırılarına ve boykot süreçlerine maruz kalmıştır. Kâbe'de namaz kılarken başına deve işkembesi konulmasına rağmen tebliğ görevinden asla vazgeçmemiştir.\",\"highlightWords\":[\"tebliğ görevinden\"]},{\"label\":\"İbadet ve Sosyal Hayatta Sabır\",\"text\":\"Sabır sadece musibetlere karşı değil namaz ve oruç gibi ibadetlerin sürdürülmesinde de gereklidir. İnsanlarla ilişkilerde öfkeyle hareket edilmemeli, mescitteki bedeviye oradaki sahabilerin yaptığı gibi zorlaştırıcı değil kolaylaştırıcı olunmalıdır.\",\"highlightWords\":[\"ibadetlerin sürdürülmesinde\",\"kolaylaştırıcı\"]},{\"label\":\"Zorluklar Karşısında Direnç\",\"text\":\"Hayat boyunca karşılaşılan sıkıntılar insanın olgunlaşmasını sağlar ve dirençli olmasını destekler. Ümitsizliğe kapılmadan mücadele eden insan hayatın getirdiği engelleri aşma gücü elde eder.\",\"highlightWords\":[\"dirençli olmasını\"]},{\"label\":\"Es-Sabur İsminin Manası\",\"text\":\"Es-Sabur ismi Allah'ın suçlarda acele etmeyip lütfuyla muamele etmesini ifade eder. Günahkarları cezalandırma konusunda acele etmeyen Yüce Yaratıcı sabreden kullarını sever.\",\"highlightWords\":[\"lütfuyla muamele\",\"sabreden kullarını\"]}]},{\"title\":\"3. Peygamberimizin Hayatında Oruç\",\"subtitle\":\"Oruç ibadetinin önemi, Peygamberimizin uygulamaları ve bireysel ile toplumsal faydaları.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Oruç İbadetinin Farz Kılınması\",\"text\":\"Oruç, tan yerinin ağarmasından güneşin batmasına kadar ibadet niyetiyle yeme ve içmeyi terk etmektir. Bakara suresindeki ayetlerle geçmiş ümmetlere olduğu gibi müminlere de farz kılındığı bildirilmiştir.\",\"highlightWords\":[\"farz kılındığı\",\"ibadet niyetiyle\"]},{\"label\":\"Peygamberimizin Nafile Oruçları\",\"text\":\"Peygamber Efendimiz ramazan orucu haricinde pazartesi ve perşembe günleri oruç tutmuştur. Amellerin Allah'a arz edildiği sırada oruçlu olmayı arzu etmiş, şaban ayında ve hicri ayların bazı günlerinde oruç tutmaya özen göstermiştir.\",\"highlightWords\":[\"pazartesi ve perşembe\",\"şaban ayında\"]},{\"label\":\"Orucun Kalkan Olma Özelliği\",\"text\":\"Oruç insan davranışlarını düzenleyen ve kişiyi kötü sözlerden koruyan bir kalkandır. Oruçlu bir kimseye kötülük yapıldığında iradesine hâkim olmalı ve ben oruçluyum diyerek sabırlı davranmalıdır.\",\"highlightWords\":[\"bir kalkandır\",\"ben oruçluyum\"]},{\"label\":\"Sahur ve İftar Sadeligi\",\"text\":\"Peygamberimiz sahurda bereket olduğunu belirtmiş ve az bir şeyle de olsa sahur yapılmasını öğütlemiştir. İftar sofrasında özel yiyecekler aramamış, hurma veya su ile orucunu sade bir şekilde açmıştır.\",\"highlightWords\":[\"sade bir şekilde\"]}]},{\"title\":\"4. İbadette Ölçü ve Oruç Uygulamaları\",\"subtitle\":\"Oruç ibadetinde ölçülü olma prensibi ve dengeli yaşam tavsiyeleri.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"Ölçülü Olma Tavsiyesi\",\"text\":\"Peygamberimiz bütün ömrünü oruç tutarak geçirmek isteyen sahabiye ölçülü olmasını tavsiye etmiştir. Bir gün oruç tutup bir gün tutmamanın Davud aleyhisselamın orucu olduğunu ve en faziletli oruç biçimi olduğunu belirtmiştir.\",\"highlightWords\":[\"ölçülü olmasını\",\"Davud aleyhisselamın orucu\"]},{\"label\":\"Nefis Terbiyesi ve Oruç\",\"text\":\"Oruç ibadeti sadece mideyi aç bırakmakla sınırlı olmayıp bütün organların nefse karşı eğitilmesini sağlar. İnsanın iradesini güçlendirerek kötü alışkanlıklardan uzak durmasında önemli bir rol oynamaktadır.\",\"highlightWords\":[\"nefse karşı\",\"iradesini güçlendirerek\"]},{\"label\":\"Toplumsal Empati Boyutu\",\"text\":\"Oruç tutmak toplumdaki yoksulların ve ihtiyaç sahiplerinin durumunu daha iyi anlamaya vesile olur. Açlık ve susuzluk tecrübesi insanlarda yardımlaşma duygusunu ve merhamet hissini canlı tutar.\",\"highlightWords\":[\"ihtiyaç sahiplerinin\",\"yardımlaşma duygusunu\"]},{\"label\":\"Ramazan Ayının Önemi\",\"text\":\"Ramazan ayı Kur'an'ın indirildiği ve içerisinde bin hayırlı aydan daha hayırlı olan Kadir gecesini barındırır. Bu mübarek ayda ibadetler artırılır, mukabeleler okunur ve toplumsal dayanışma en üst seviyeye çıkar.\",\"highlightWords\":[\"Kur'an'ın indirildiği\",\"Kadir gecesini\"]}]},{\"title\":\"5. Peygamberimizin Hayatında İnfak ve Sadaka\",\"subtitle\":\"İnfak ve sadaka ibadetlerinin anlamı, çeşitleri ve toplumsal dayanışmaya katkısı.\",\"themeColor\":\"emerald\",\"items\":[{\"label\":\"İnfakın Tanımı ve Kapsamı\",\"text\":\"İnfak, Allah'ın rızasını kazanmak için kişinin kendi servetinden harcama yapmasıdır. Gıda, giysi ve eşya yardımlarının yanı sıra parasal anlamda yapılan bütün maddi yardımları kapsamaktadır.\",\"highlightWords\":[\"servetinden harcama\",\"maddi yardımları\"]},{\"label\":\"Sadakanın Geniş Anlamı\",\"text\":\"Sadaka sadece maddi imkânlarla sınırlı olmayıp her türlü iyilik ve güzel davranışı içerir. Selam vermek, ağaç dikmek, güzel söz söylemek ve zararlı nesneyi yoldan kaldırmak sadaka olarak değerlendirilir.\",\"highlightWords\":[\"türlü iyilik\",\"güzel davranışı\"]},{\"label\":\"Miktar Değil Süreklilik\",\"text\":\"Sadaka verilirken miktarın az veya çok olmasından ziyade süreklilik esastır. Yarım hurma ile bile olsa cehennem azabından korunulabileceği, bunun da bulunamaması hâlinde güzel söz söylenmesi gerektiği belirtilmiştir.\",\"highlightWords\":[\"miktarın az veya çok\",\"Yarım hurma\"]},{\"label\":\"Mal Bulamayanların Sadakası\",\"text\":\"Maddi durumu sadaka vermeye elverişli olmayan kimseler elleriyle çalışıp hem kendilerine fayda sağlayabilirler hem de sadaka verebilirler. Buna da güçleri yetmezse mazlumlara yardım ederler veya kötülükten uzak dururlar.\",\"highlightWords\":[\"kötülükten uzak durur\"]}]},{\"title\":\"6. Akrabalık Bağları ve Yardımlaşma\",\"subtitle\":\"Sılayırahim uygulamaları ve yardımlaşmada gözetilmesi gereken ölçütler.\",\"themeColor\":\"indigo\",\"items\":[{\"label\":\"Akrabaya Verilen Sadaka\",\"text\":\"İnfak ve sadaka verilirken yakınlara öncelik verilmesi dinimizin tavsiye ettiği önemli bir husustur. Yoksula verilen sadaka bir iken akrabaya verilen hem sadaka hem de sılayırahim olmak üzere iki sadaka sayılmaktadır.\",\"highlightWords\":[\"yakınlara öncelik\",\"hem sadaka hem de sılayırahim\"]},{\"label\":\"İhlas ve Gizlilik İlkesi\",\"text\":\"Yapılan infak ve sadakaların sadece Allah rızası gözetilerek gösterişten uzak bir şekilde verilmesi gerekir. İyilikleri başa kakmak yapılan yardımların manevi değerini ve sevabını zedelemektedir.\",\"highlightWords\":[\"Allah rızası\",\"gösterişten uzak\"]},{\"label\":\"Toplumsal Dayanışma Ruhu\",\"text\":\"İnfak ve sadaka uygulamaları toplumda zengin ile fakir arasındaki uçurumu kapatarak sevgiyi artırır. İnsanlar arasında kardeşlik bağlarını güçlendiren bu ibadetler huzurlu bir toplum oluşturur.\",\"highlightWords\":[\"uçurumu kapatarak\",\"kardeşlik bağlarını\"]},{\"label\":\"Peygamberimizin Cömertliği\",\"text\":\"Hz. Muhammed hayatı boyunca elinde bulunan imkânları muhtaçlarla paylaşmada eşsiz bir cömertlik göstermiştir. Kendisinden bir şey istendiğinde asla yok dememiş, esen rüzgardan daha cömert bir tutum sergilemiştir.\",\"highlightWords\":[\"eşsiz bir cömertlik\",\"asla yok dememiş\"]}]}],\"comparisonTable\":{\"title\":\"Sabır, Oruç ve İnfak/Sadaka İbadetlerinin Karşılaştırılması\",\"headers\":[\"Ölçüt\",\"Sabır İbadeti\",\"Oruç İbadeti\",\"İnfak ve Sadaka İbadeti\"],\"rows\":[[\"Temel Anlamı\",\"Zorluklar karşısında direnç göstermektir.\",\"Yeme ve içmeyi ibadet niyetiyle terk etmektir.\",\"Allah rızası için maddi ve manevi yardımdır.\"],[\"Uygulama Şekli\",\"Hayatın her anında ve musibetler karşısında uygulanır.\",\"Belirli bir vakit aralığında ve şartlara bağlıdır.\",\"Ömür boyu her an ve imkân ölçüsünde yapılabilir.\"],[\"Toplumsal Katkısı\",\"Toplumsal barışı korur ve öfkeyi kontrol altına alır.\",\"Yoksulların hâlini anlamayı ve empatiyi geliştirir.\",\"Toplumsal yardımlaşmayı ve cömertliği artırır.\"]]},\"criticalPoints\":[{\"title\":\"Sabır ve İlk Tepki\",\"description\":\"Gerçek sabır musibetin ilk geldiği anda gösterilen metanettir; sonradan gösterilen sabır ise mecburiyetten kaynaklanabilir.\"},{\"title\":\"Orucun Sosyal Boyutu\",\"description\":\"Oruç sadece aç kalmak olmayıp dili ve davranışı kötü sözlerden korumayı, yoksullara yardım etmeyi de kapsar.\"},{\"title\":\"Sadakanın Çeşitliliği\",\"description\":\"Sadaka vermek için zengin olmak şart değildir; güzel bir söz söylemek veya yoldaki taşı kaldırmak da sadakadır.\"},{\"title\":\"İbadette Ölçü\",\"description\":\"İbadetlerde daimi ve ölçülü olmak esastır; aşırı yüklenerek ibadetten bıkmak yerine az ama sürekli ameller tercih edilmelidir.\"}],\"notebookNotes\":[{\"groupTitle\":\"Sabır Bilinci\",\"points\":[\"Sabır, üzüntü ve belalar karşısında insanın direncini artıran erdemdir.\",\"Peygamberimiz evlat acısı dâhil her durumda sabrederek ümmetine örnek olmuştur.\",\"İbadetlerin ve sosyal ilişkilerin sürdürülmesinde sabır vazgeçilmezdir.\"]},{\"groupTitle\":\"Oruç İbadeti\",\"points\":[\"Oruç insanı kötülüklerden koruyan manevi bir kalkandır.\",\"Oruç tutan mümin kötü sözden uzak durmalı ve ölçülü davranmalıdır.\",\"Peygamberimiz ramazan dışında da nafile oruçlar tutmaya özen göstermiştir.\"]},{\"groupTitle\":\"İnfak ve Sadaka\",\"points\":[\"İnfak Allah'ın rızası için servetten yapılan maddi harcamalardır.\",\"Sadaka sadece mal ile değil güzel söz ve her türlü iyilikle de yapılabilir.\",\"Akrabaya verilen sadaka hem sadaka hem sılayırahim sevabı kazandırır.\"]}],\"footerQuote\":\"Sabreden, oruçla nefsini eğiten ve infakla paylaşan mümin Allah'ın sevgisini ve rızasını kazanır.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T19:48:53.613Z"
+}

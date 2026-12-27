@@ -1,0 +1,341 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "topic",
+    "header": {
+      "grade": "5. Sınıf",
+      "courseTitle": "Kur'an-ı Kerim",
+      "unitTitle": "4.Kur'an-ı Kerim'i Okuyorum",
+      "title": "4. İhlas ve Kevser Sureleri ile Anlamları",
+      "subtitle": "İhlas ve Kevser surelerinin okunuşları, anlamları ve hayatımıza kattığı temel değerler.",
+      "mottoOrQuote": {
+        "label": "Hadis-i Şerif",
+        "text": "Bu sure Kur'an'ın üçte birine denktir.",
+        "source": "Hz. Muhammed (sav)"
+      }
+    },
+    "concepts": [
+      {
+        "term": "İhlas",
+        "definition": "Sözlükte samimiyet, içtenlik, karşılıksız sevgi, doğruluk ve gösterişsizlik anlamına gelen temel bir ahlaki kavramdır.",
+        "highlightKeyword": "samimiyet",
+        "color": "amber"
+      },
+      {
+        "term": "Tevhit",
+        "definition": "Yüce Allah'ın tek ve eşsiz olduğuna inanmak, O'na hiçbir şeyi şirk koşmadan ibadeti yalnızca Allah için yapmaktır.",
+        "highlightKeyword": "tek ve eşsiz",
+        "color": "emerald"
+      },
+      {
+        "term": "Samed",
+        "definition": "Her şeyin O'na muhtaç olduğu, ancak kendisinin hiçbir şeye muhtaç bulunmadığı anlamındaki ilahi bir sıfattır.",
+        "highlightKeyword": "hiçbir şeye muhtaç değildir",
+        "color": "sky"
+      },
+      {
+        "term": "Kevser",
+        "definition": "Sözlükte sınırsız bolluk ve maddi manevi çokluk anlamına gelirken terim olarak cennette verilecek ırmak demektir.",
+        "highlightKeyword": "cennette verilecek ırmak",
+        "color": "rose"
+      },
+      {
+        "term": "Ebter",
+        "definition": "Soyu kesik ve nesli devam etmeyecek anlamında müşriklerin Peygamber Efendimiz için kullandıkları haksız bir ifadedir.",
+        "highlightKeyword": "soyu kesik",
+        "color": "violet"
+      },
+      {
+        "term": "Tilavet",
+        "definition": "Kur'an-ı Kerim ayetlerini harf, hareke ve tecvit kurallarına tam olarak dikkat ederek güzel bir sesle okumaktır.",
+        "highlightKeyword": "tecvit kurallarına",
+        "color": "orange"
+      },
+      {
+        "term": "Şirk",
+        "definition": "Yüce Allah'ın zatında, sıfatlarında veya ibadette O'na ortak koşmak anlamına gelen en büyük inanç yanlışlığıdır.",
+        "highlightKeyword": "ortak koşmak",
+        "color": "amber"
+      },
+      {
+        "term": "Mahreç",
+        "definition": "Kur'an harflerinin ağız ve boğaz içerisindeki çıkış yerlerini doğru tespit ederek telaffuz etme ilmidir.",
+        "highlightKeyword": "çıkış yerlerini",
+        "color": "emerald"
+      },
+      {
+        "term": "Namaz",
+        "definition": "İnsanın Yüce Allah'a yönelmesini sağlayan, tevhit inancını güçlendiren ve en temel şükür ibadetlerinden biridir.",
+        "highlightKeyword": "en temel şükür",
+        "color": "sky"
+      },
+      {
+        "term": "Kurban",
+        "definition": "Müslümanın Allah'a olan şükür ve bağlılığını gösteren, aynı zamanda toplumsal yardımlaşmayı artıran malî bir ibadettir.",
+        "highlightKeyword": "şükür ve bağlılığını",
+        "color": "rose"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. İhlas Suresi ve Anlamı",
+        "subtitle": "İhlas suresinin kelime anlamı, tevhit inancı ve ayetlerin içerdiği temel gerçekler.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "Surenin Yeri ve Anlamı",
+            "text": "İhlas suresi Kur'an-ı Kerim'in yüz on ikinci suresidir. İhlas kelimesi samimiyet, içtenlik, doğruluk ve gösterişsizlik anlamlarına gelmektedir.",
+            "highlightWords": [
+              "yüz on ikinci suresidir",
+              "samimiyet"
+            ]
+          },
+          {
+            "label": "Tevhit İnancının Özü",
+            "text": "Surede yer alan De ki O Allah'tır bir tektir ayeti tevhit kavramının özünü ortaya koyar. Tevhit inancı Allah'ın tek ve eşsiz olduğuna inanmayı gerektirir.",
+            "highlightWords": [
+              "tevhit kavramının özünü",
+              "tek ve eşsiz"
+            ]
+          },
+          {
+            "label": "Allah'ın Sıfatları",
+            "text": "İhlas suresi Allah'ın Samed olduğunu, hiçbir şeye muhtaç olmadığını ve her şeyin O'na muhtaç bulunduğunu bildirir. O doğmamış ve doğurmamıştır.",
+            "highlightWords": [
+              "Samed olduğunu",
+              "doğmamış ve doğurmamıştır"
+            ]
+          },
+          {
+            "label": "Eşsiz Olma Durumu",
+            "text": "Surenin son ayetinde hiçbir şeyin Allah'a denk ve benzer olmadığı vurgulanır. Bu durum O'nun benzersizliğini ve yüceliğini açıkça ortaya koyar.",
+            "highlightWords": [
+              "denk ve benzer olmadığı",
+              "benzersizliğini"
+            ]
+          },
+          {
+            "label": "Surenin Önemi",
+            "text": "İhlas suresi vakit namazlarda ve günlük dualarda sıklıkla okunan kısa sureler arasındadır. Hz. Muhammed bu surenin Kur'an'ın üçte birine denk olduğunu belirtmiştir.",
+            "highlightWords": [
+              "vakit namazlarda",
+              "üçte birine denk"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. İhlas Suresinin Ezberlenmesi",
+        "subtitle": "İhlas suresini doğru telaffuz ederek ezberleme adımları ve pratik yöntemleri.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "Dinleme ve Hazırlık",
+            "text": "Ezberleme sürecine başlamadan önce sureyi ses kaydından veya karekod içerisinden dikkatle dinlemek gerekir. Harf ve hareke özelliklerine dikkat edilmelidir.",
+            "highlightWords": [
+              "dikkatle dinlemek gerekir",
+              "harf ve hareke"
+            ]
+          },
+          {
+            "label": "Koro Halinde Okuma",
+            "text": "Dinlenen okuyuştaki telaffuz özellikleri belirlendikten sonra sure koro halinde tekrar edilir. Bu yöntem öğrencilerin kelimeleri daha rahat kavramasını sağlar.",
+            "highlightWords": [
+              "koro halinde",
+              "telaffuz özellikleri"
+            ]
+          },
+          {
+            "label": "Yüzünden Okuma",
+            "text": "Sureyi ezberlemeden önce harfleri mahreçlerine göre telaffuz etmeye özen gösterilerek yüzünden okunmalıdır. Okumaya başlamadan önce euzübesmele çekilmesi unutulmamalıdır.",
+            "highlightWords": [
+              "mahreçlerine göre",
+              "euzübesmele çekilmesi"
+            ]
+          },
+          {
+            "label": "Adım Adım Ezberleme",
+            "text": "Ezberleme aşamasında ayetler sırasıyla ele alınır ve önce tek tek ezberlenir. Ardından önceki ayetlerle birleştirilerek hafızada kalıcılık artırılır.",
+            "highlightWords": [
+              "sırasıyla ele alınır",
+              "birleştirilerek"
+            ]
+          },
+          {
+            "label": "Öğretmene Sunma",
+            "text": "Ezberlenen sure tecvit kurallarına uygun olarak sınıfta öğretmene okunur. Alınan öneriler doğrultusunda ezberden tekrar edilerek eksikler giderilir.",
+            "highlightWords": [
+              "tecvit kurallarına uygun",
+              "öğretmene okunur"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Kevser Suresi ve Anlamı",
+        "subtitle": "Kevser suresinin nüzul ortamı, kelime anlamı ve insanlara sunduğu mesajlar.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Surenin Tanımı",
+            "text": "Kevser suresi Kur'an-ı Kerim'in yüz sekizinci suresidir ve adını ilk ayette geçen kevser kelimesinden alır. Sure Peygamberimize verilen büyük nimetleri müjdeler.",
+            "highlightWords": [
+              "yüz sekizinci suresidir",
+              "kevser kelimesinden"
+            ]
+          },
+          {
+            "label": "Kevser Kelimesinin Anlamı",
+            "text": "Kevser kelimesi sözlükte sınırsız bolluk ve maddi manevi çokluk anlamına gelir. Terim anlamı ise Hz. Peygamber'e cennette verilecek olan ırmak demektir.",
+            "highlightWords": [
+              "sınırsız bolluk",
+              "cennette verilecek olan ırmak"
+            ]
+          },
+          {
+            "label": "Namaz ve Kurban Emri",
+            "text": "Kevser suresinde Peygamber Efendimiz'e yalnızca Allah için namaz kılması ve kurban kesmesi buyrulur. Namaz kulun Allah'a yönelmesini sağlayan en güzel ibadettir.",
+            "highlightWords": [
+              "namaz kılması ve kurban kesmesi",
+              "yönelmesini"
+            ]
+          },
+          {
+            "label": "Müşriklerin İddiası",
+            "text": "Hz. Muhammed'in erkek çocukları yaşamadığı için müşrikler onunla ebter diyerek alay etmişlerdir. Kevser suresi asıl nesli kesik olanların düşmanlar olduğunu bildirir.",
+            "highlightWords": [
+              "ebter diyerek",
+              "asıl nesli kesik"
+            ]
+          },
+          {
+            "label": "Kalıcı Değer",
+            "text": "Müşrikler o dönemde kalabalık olsalar da bugün isimleri unutulup gitmiştir. Oysa Peygamber Efendimiz kıyamete kadar rahmet ve sevgiyle anılmaya devam etmektedir.",
+            "highlightWords": [
+              "isimleri unutulup gitmiştir",
+              "rahmet ve sevgiyle"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Kevser Suresinin Ezberlenmesi ve Pratik Hayat",
+        "subtitle": "Kevser suresinin ezber aşamaları ile ibadetlerin toplumsal ve bireysel faydaları.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "Ezberleme Adımları",
+            "text": "Kevser suresi de İhlas suresi gibi euzübesmele çekilerek ve ayetler sırasıyla birleştirilerek ezberlenir. Doğru telaffuz için dinleme çalışmaları yapılmalıdır.",
+            "highlightWords": [
+              "euzübesmele çekilerek",
+              "sırasıyla birleştirilerek"
+            ]
+          },
+          {
+            "label": "Şükür Bilinci",
+            "text": "Kurban ibadeti Allah'a olan şükür ve bağlılığın en somut göstergelerindendir. Aynı zamanda insanlar arasında yardımlaşma ve paylaşma duygularını güçlendirir.",
+            "highlightWords": [
+              "şükür ve bağlılığın",
+              "yardımlaşma ve paylaşma"
+            ]
+          },
+          {
+            "label": "Toplumsal Dayanışma",
+            "text": "Surede hem Allah'a kulluk bilincinin yerleşmesi hem de toplumsal dayanışmanın artırılması amaçlanır. Yapılan ibadetler insanları birbirine yakınlaştırır.",
+            "highlightWords": [
+              "kulluk bilincinin yerleşmesi",
+              "toplumsal dayanışmanın"
+            ]
+          },
+          {
+            "label": "Öz Değerlendirme",
+            "text": "Surelerin ezber sürecinde öğrenciler öz değerlendirme formları doldurarak eksiklerini fark eder. Öğretmen rehberliğinde yapılan tekrarlar öğrenmeyi kalıcı hale getirir.",
+            "highlightWords": [
+              "öz değerlendirme formları",
+              "kalıcı hale getirir"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "İhlas ve Kevser Surelerinin Karşılaştırmalı Özellikleri",
+      "headers": [
+        "Karşılaştırma Ölçütü",
+        "İhlas Suresi",
+        "Kevser Suresi"
+      ],
+      "rows": [
+        [
+          "Kur'an'daki Yeri",
+          "Kur'an-ı Kerim'in yüz on ikinci suresidir.",
+          "Kur'an-ı Kerim'in yüz sekizinci suresidir."
+        ],
+        [
+          "Temel Konusu",
+          "Allah'ın birliği, tevhit inancı ve sıfatları.",
+          "Peygambere verilen nimetler, namaz ve kurban."
+        ],
+        [
+          "İsmini Aldığı Yer",
+          "İhlas kelimesinin ifade ettiği samimiyet anlamı.",
+          "İlk ayette geçen kevser kelimesi."
+        ],
+        [
+          "Vurgulanan Değer",
+          "Allah'ın eşsiz ve benzersiz olması.",
+          "Şükür bilinci ve düşmanların kalıcı olmaması."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "İhlas Kelimesinin Anlamı",
+        "description": "İhlas kelimesi sadece sure adı olmayıp samimiyet, içtenlik ve gösterişsizlik gibi ahlaki erdemleri de ifade eder."
+      },
+      {
+        "title": "Samed Sıfatının Anlamı",
+        "description": "Samed kelimesi her şeyin O'na muhtaç olduğunu, kendisinin ise hiçbir şeye muhtaç bulunmadığını net bir şekilde belirtir."
+      },
+      {
+        "title": "Ebter Kelimesinin Hedefi",
+        "description": "Ebter kelimesi Peygamberimizle alay eden müşrikler için kullanılmış olup asıl nesli kesik olanların onlar olduğu vurgulanmıştır."
+      },
+      {
+        "title": "Kevser Irmağının Niteliği",
+        "description": "Kevser sözlükte sınırsız bolluk anlamını taşırken terim olarak cennette Hz. Peygamber'e verilecek özel bir ırmak demektir."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "İhlas Suresi Notları",
+        "points": [
+          "İhlas suresi Kur'an'ın yüz on ikinci suresidir ve tevhit inancının özünü açıklar.",
+          "Allah birdir, Samed'dir, doğmamış ve doğurmamıştır, hiçbir şey O'na denk değildir.",
+          "Hz. Muhammed bu surenin Kur'an'ın üçte birine denk olduğunu belirtmiştir."
+        ]
+      },
+      {
+        "groupTitle": "Kevser Suresi Notları",
+        "points": [
+          "Kevser suresi Kur'an'ın yüz sekizinci suresi olup adını ilk ayetten alır.",
+          "Surede Peygamberimize namaz kılmak ve kurban kesmek emredilmiştir.",
+          "Müşriklerin ebter diyerek alay ettiği kişilerin aksine Hz. Peygamber rahmetle anılmaktadır."
+        ]
+      },
+      {
+        "groupTitle": "Temel Kavramlar",
+        "points": [
+          "Tevhit inancı Allah'ın tek ve eşsiz olduğuna inanıp ibadeti yalnızca O'na yapmaktır.",
+          "Kevser kelimesi cennette verilecek ırmak ve sınırsız bolluk anlamlarına gelir."
+        ]
+      }
+    ],
+    "footerQuote": "İhlas ve Kevser sureleri tevhit bilincini kalbe yerleştirirken bizlere şükür ve samimiyet dolu bir hayatı öğretir."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>4. İhlas ve Kevser Sureleri ile Anlamları — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 5. Sınıf<br/>Kur&#39;an-ı Kerim</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">4. İhlas ve Kevser Sureleri ile Anlamları</div>\n        <div class=\"subtitle-banner\">✨ İhlas ve Kevser surelerinin okunuşları, anlamları ve hayatımıza kattığı temel değerler.</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Hadis-i Şerif:</strong> “Bu sure Kur&#39;an&#39;ın üçte birine denktir.” <em>(Hz. Muhammed (sav))</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">10 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">İhlas</span>\n                <div>Sözlükte <mark>samimiyet</mark>, içtenlik, karşılıksız sevgi, doğruluk ve gösterişsizlik anlamına gelen temel bir ahlaki kavramdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Tevhit</span>\n                <div>Yüce Allah&#39;ın <mark>tek ve eşsiz</mark> olduğuna inanmak, O&#39;na hiçbir şeyi şirk koşmadan ibadeti yalnızca Allah için yapmaktır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Samed</span>\n                <div>Her şeyin O&#39;na muhtaç olduğu, ancak kendisinin hiçbir şeye muhtaç bulunmadığı anlamındaki ilahi bir sıfattır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Kevser</span>\n                <div>Sözlükte sınırsız bolluk ve maddi manevi çokluk anlamına gelirken terim olarak <mark>cennette verilecek ırmak</mark> demektir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Ebter</span>\n                <div><mark>Soyu kesik</mark> ve nesli devam etmeyecek anlamında müşriklerin Peygamber Efendimiz için kullandıkları haksız bir ifadedir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Tilavet</span>\n                <div>Kur&#39;an-ı Kerim ayetlerini harf, hareke ve <mark>tecvit kurallarına</mark> tam olarak dikkat ederek güzel bir sesle okumaktır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Şirk</span>\n                <div>Yüce Allah&#39;ın zatında, sıfatlarında veya ibadette O&#39;na <mark>ortak koşmak</mark> anlamına gelen en büyük inanç yanlışlığıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Mahreç</span>\n                <div>Kur&#39;an harflerinin ağız ve boğaz içerisindeki <mark>çıkış yerlerini</mark> doğru tespit ederek telaffuz etme ilmidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Namaz</span>\n                <div>İnsanın Yüce Allah&#39;a yönelmesini sağlayan, tevhit inancını güçlendiren ve <mark>en temel şükür</mark> ibadetlerinden biridir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Kurban</span>\n                <div>Müslümanın Allah&#39;a olan <mark>şükür ve bağlılığını</mark> gösteren, aynı zamanda toplumsal yardımlaşmayı artıran malî bir ibadettir.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. İhlas Suresi ve Anlamı</div>\n        <p class=\"sec-sub\">İhlas suresinin kelime anlamı, tevhit inancı ve ayetlerin içerdiği temel gerçekler.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>Surenin Yeri ve Anlamı:</strong> İhlas suresi Kur&#39;an-ı Kerim&#39;in <mark>yüz on ikinci suresidir</mark>. İhlas kelimesi <mark>samimiyet</mark>, içtenlik, doğruluk ve gösterişsizlik anlamlarına gelmektedir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>Tevhit İnancının Özü:</strong> Surede yer alan De ki O Allah&#39;tır bir tektir ayeti <mark>tevhit kavramının özünü</mark> ortaya koyar. Tevhit inancı Allah&#39;ın <mark>tek ve eşsiz</mark> olduğuna inanmayı gerektirir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Allah&#39;ın Sıfatları:</strong> İhlas suresi Allah&#39;ın <mark>Samed olduğunu</mark>, hiçbir şeye muhtaç olmadığını ve her şeyin O&#39;na muhtaç bulunduğunu bildirir. O <mark>doğmamış ve doğurmamıştır</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Eşsiz Olma Durumu:</strong> Surenin son ayetinde hiçbir şeyin Allah&#39;a <mark>denk ve benzer olmadığı</mark> vurgulanır. Bu durum O&#39;nun <mark>benzersizliğini</mark> ve yüceliğini açıkça ortaya koyar.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">5</div>\n                <div class=\"list-content\"><strong>Surenin Önemi:</strong> İhlas suresi <mark>vakit namazlarda</mark> ve günlük dualarda sıklıkla okunan kısa sureler arasındadır. Hz. Muhammed bu surenin Kur&#39;an&#39;ın <mark>üçte birine denk</mark> olduğunu belirtmiştir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. İhlas Suresinin Ezberlenmesi</div>\n        <p class=\"sec-sub\">İhlas suresini doğru telaffuz ederek ezberleme adımları ve pratik yöntemleri.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>Dinleme ve Hazırlık:</strong> Ezberleme sürecine başlamadan önce sureyi ses kaydından veya karekod içerisinden <mark>dikkatle dinlemek gerekir</mark>. <mark>Harf ve hareke</mark> özelliklerine dikkat edilmelidir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>Koro Halinde Okuma:</strong> Dinlenen okuyuştaki <mark>telaffuz özellikleri</mark> belirlendikten sonra sure <mark>koro halinde</mark> tekrar edilir. Bu yöntem öğrencilerin kelimeleri daha rahat kavramasını sağlar.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>Yüzünden Okuma:</strong> Sureyi ezberlemeden önce harfleri <mark>mahreçlerine göre</mark> telaffuz etmeye özen gösterilerek yüzünden okunmalıdır. Okumaya başlamadan önce <mark>euzübesmele çekilmesi</mark> unutulmamalıdır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>Adım Adım Ezberleme:</strong> Ezberleme aşamasında ayetler <mark>sırasıyla ele alınır</mark> ve önce tek tek ezberlenir. Ardından önceki ayetlerle <mark>birleştirilerek</mark> hafızada kalıcılık artırılır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">5</div>\n                <div class=\"list-content\"><strong>Öğretmene Sunma:</strong> Ezberlenen sure <mark>tecvit kurallarına uygun</mark> olarak sınıfta <mark>öğretmene okunur</mark>. Alınan öneriler doğrultusunda ezberden tekrar edilerek eksikler giderilir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. Kevser Suresi ve Anlamı</div>\n        <p class=\"sec-sub\">Kevser suresinin nüzul ortamı, kelime anlamı ve insanlara sunduğu mesajlar.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>Surenin Tanımı:</strong> Kevser suresi Kur&#39;an-ı Kerim&#39;in <mark>yüz sekizinci suresidir</mark> ve adını ilk ayette geçen <mark>kevser kelimesinden</mark> alır. Sure Peygamberimize verilen büyük nimetleri müjdeler.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Kevser Kelimesinin Anlamı:</strong> Kevser kelimesi sözlükte <mark>sınırsız bolluk</mark> ve maddi manevi çokluk anlamına gelir. Terim anlamı ise Hz. Peygamber&#39;e <mark>cennette verilecek olan ırmak</mark> demektir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>Namaz ve Kurban Emri:</strong> Kevser suresinde Peygamber Efendimiz&#39;e yalnızca Allah için <mark>namaz kılması ve kurban kesmesi</mark> buyrulur. Namaz kulun Allah&#39;a <mark>yönelmesini</mark> sağlayan en güzel ibadettir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>Müşriklerin İddiası:</strong> Hz. Muhammed&#39;in erkek çocukları yaşamadığı için müşrikler onunla <mark>ebter diyerek</mark> alay etmişlerdir. Kevser suresi <mark>asıl nesli kesik</mark> olanların düşmanlar olduğunu bildirir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">5</div>\n                <div class=\"list-content\"><strong>Kalıcı Değer:</strong> Müşrikler o dönemde kalabalık olsalar da bugün <mark>isimleri unutulup gitmiştir</mark>. Oysa Peygamber Efendimiz kıyamete kadar <mark>rahmet ve sevgiyle</mark> anılmaya devam etmektedir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. Kevser Suresinin Ezberlenmesi ve Pratik Hayat</div>\n        <p class=\"sec-sub\">Kevser suresinin ezber aşamaları ile ibadetlerin toplumsal ve bireysel faydaları.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>Ezberleme Adımları:</strong> Kevser suresi de İhlas suresi gibi <mark>euzübesmele çekilerek</mark> ve ayetler <mark>sırasıyla birleştirilerek</mark> ezberlenir. Doğru telaffuz için dinleme çalışmaları yapılmalıdır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Şükür Bilinci:</strong> Kurban ibadeti Allah&#39;a olan <mark>şükür ve bağlılığın</mark> en somut göstergelerindendir. Aynı zamanda insanlar arasında <mark>yardımlaşma ve paylaşma</mark> duygularını güçlendirir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Toplumsal Dayanışma:</strong> Surede hem Allah&#39;a <mark>kulluk bilincinin yerleşmesi</mark> hem de <mark>toplumsal dayanışmanın</mark> artırılması amaçlanır. Yapılan ibadetler insanları birbirine yakınlaştırır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>Öz Değerlendirme:</strong> Surelerin ezber sürecinde öğrenciler <mark>öz değerlendirme formları</mark> doldurarak eksiklerini fark eder. Öğretmen rehberliğinde yapılan tekrarlar öğrenmeyi <mark>kalıcı hale getirir</mark>.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 İhlas ve Kevser Surelerinin Karşılaştırmalı Özellikleri</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>Karşılaştırma Ölçütü</th><th>İhlas Suresi</th><th>Kevser Suresi</th></tr></thead>\n              <tbody><tr><td>Kur&#39;an&#39;daki Yeri</td><td>Kur&#39;an-ı Kerim&#39;in yüz on ikinci suresidir.</td><td>Kur&#39;an-ı Kerim&#39;in yüz sekizinci suresidir.</td></tr><tr><td>Temel Konusu</td><td>Allah&#39;ın birliği, tevhit inancı ve sıfatları.</td><td>Peygambere verilen nimetler, namaz ve kurban.</td></tr><tr><td>İsmini Aldığı Yer</td><td>İhlas kelimesinin ifade ettiği samimiyet anlamı.</td><td>İlk ayette geçen kevser kelimesi.</td></tr><tr><td>Vurgulanan Değer</td><td>Allah&#39;ın eşsiz ve benzersiz olması.</td><td>Şükür bilinci ve düşmanların kalıcı olmaması.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>İhlas Kelimesinin Anlamı:</strong> İhlas kelimesi sadece sure adı olmayıp samimiyet, içtenlik ve gösterişsizlik gibi ahlaki erdemleri de ifade eder.</div><div class=\"trap-card\"><strong>Samed Sıfatının Anlamı:</strong> Samed kelimesi her şeyin O&#39;na muhtaç olduğunu, kendisinin ise hiçbir şeye muhtaç bulunmadığını net bir şekilde belirtir.</div><div class=\"trap-card\"><strong>Ebter Kelimesinin Hedefi:</strong> Ebter kelimesi Peygamberimizle alay eden müşrikler için kullanılmış olup asıl nesli kesik olanların onlar olduğu vurgulanmıştır.</div><div class=\"trap-card\"><strong>Kevser Irmağının Niteliği:</strong> Kevser sözlükte sınırsız bolluk anlamını taşırken terim olarak cennette Hz. Peygamber&#39;e verilecek özel bir ırmak demektir.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“İhlas ve Kevser sureleri tevhit bilincini kalbe yerleştirirken bizlere şükür ve samimiyet dolu bir hayatı öğretir.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"topic\",\"header\":{\"grade\":\"5. Sınıf\",\"courseTitle\":\"Kur'an-ı Kerim\",\"unitTitle\":\"4.Kur'an-ı Kerim'i Okuyorum\",\"title\":\"4. İhlas ve Kevser Sureleri ile Anlamları\",\"subtitle\":\"İhlas ve Kevser surelerinin okunuşları, anlamları ve hayatımıza kattığı temel değerler.\",\"mottoOrQuote\":{\"label\":\"Hadis-i Şerif\",\"text\":\"Bu sure Kur'an'ın üçte birine denktir.\",\"source\":\"Hz. Muhammed (sav)\"}},\"concepts\":[{\"term\":\"İhlas\",\"definition\":\"Sözlükte samimiyet, içtenlik, karşılıksız sevgi, doğruluk ve gösterişsizlik anlamına gelen temel bir ahlaki kavramdır.\",\"highlightKeyword\":\"samimiyet\",\"color\":\"amber\"},{\"term\":\"Tevhit\",\"definition\":\"Yüce Allah'ın tek ve eşsiz olduğuna inanmak, O'na hiçbir şeyi şirk koşmadan ibadeti yalnızca Allah için yapmaktır.\",\"highlightKeyword\":\"tek ve eşsiz\",\"color\":\"emerald\"},{\"term\":\"Samed\",\"definition\":\"Her şeyin O'na muhtaç olduğu, ancak kendisinin hiçbir şeye muhtaç bulunmadığı anlamındaki ilahi bir sıfattır.\",\"highlightKeyword\":\"hiçbir şeye muhtaç değildir\",\"color\":\"sky\"},{\"term\":\"Kevser\",\"definition\":\"Sözlükte sınırsız bolluk ve maddi manevi çokluk anlamına gelirken terim olarak cennette verilecek ırmak demektir.\",\"highlightKeyword\":\"cennette verilecek ırmak\",\"color\":\"rose\"},{\"term\":\"Ebter\",\"definition\":\"Soyu kesik ve nesli devam etmeyecek anlamında müşriklerin Peygamber Efendimiz için kullandıkları haksız bir ifadedir.\",\"highlightKeyword\":\"soyu kesik\",\"color\":\"violet\"},{\"term\":\"Tilavet\",\"definition\":\"Kur'an-ı Kerim ayetlerini harf, hareke ve tecvit kurallarına tam olarak dikkat ederek güzel bir sesle okumaktır.\",\"highlightKeyword\":\"tecvit kurallarına\",\"color\":\"orange\"},{\"term\":\"Şirk\",\"definition\":\"Yüce Allah'ın zatında, sıfatlarında veya ibadette O'na ortak koşmak anlamına gelen en büyük inanç yanlışlığıdır.\",\"highlightKeyword\":\"ortak koşmak\",\"color\":\"amber\"},{\"term\":\"Mahreç\",\"definition\":\"Kur'an harflerinin ağız ve boğaz içerisindeki çıkış yerlerini doğru tespit ederek telaffuz etme ilmidir.\",\"highlightKeyword\":\"çıkış yerlerini\",\"color\":\"emerald\"},{\"term\":\"Namaz\",\"definition\":\"İnsanın Yüce Allah'a yönelmesini sağlayan, tevhit inancını güçlendiren ve en temel şükür ibadetlerinden biridir.\",\"highlightKeyword\":\"en temel şükür\",\"color\":\"sky\"},{\"term\":\"Kurban\",\"definition\":\"Müslümanın Allah'a olan şükür ve bağlılığını gösteren, aynı zamanda toplumsal yardımlaşmayı artıran malî bir ibadettir.\",\"highlightKeyword\":\"şükür ve bağlılığını\",\"color\":\"rose\"}],\"sections\":[{\"title\":\"1. İhlas Suresi ve Anlamı\",\"subtitle\":\"İhlas suresinin kelime anlamı, tevhit inancı ve ayetlerin içerdiği temel gerçekler.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"Surenin Yeri ve Anlamı\",\"text\":\"İhlas suresi Kur'an-ı Kerim'in yüz on ikinci suresidir. İhlas kelimesi samimiyet, içtenlik, doğruluk ve gösterişsizlik anlamlarına gelmektedir.\",\"highlightWords\":[\"yüz on ikinci suresidir\",\"samimiyet\"]},{\"label\":\"Tevhit İnancının Özü\",\"text\":\"Surede yer alan De ki O Allah'tır bir tektir ayeti tevhit kavramının özünü ortaya koyar. Tevhit inancı Allah'ın tek ve eşsiz olduğuna inanmayı gerektirir.\",\"highlightWords\":[\"tevhit kavramının özünü\",\"tek ve eşsiz\"]},{\"label\":\"Allah'ın Sıfatları\",\"text\":\"İhlas suresi Allah'ın Samed olduğunu, hiçbir şeye muhtaç olmadığını ve her şeyin O'na muhtaç bulunduğunu bildirir. O doğmamış ve doğurmamıştır.\",\"highlightWords\":[\"Samed olduğunu\",\"doğmamış ve doğurmamıştır\"]},{\"label\":\"Eşsiz Olma Durumu\",\"text\":\"Surenin son ayetinde hiçbir şeyin Allah'a denk ve benzer olmadığı vurgulanır. Bu durum O'nun benzersizliğini ve yüceliğini açıkça ortaya koyar.\",\"highlightWords\":[\"denk ve benzer olmadığı\",\"benzersizliğini\"]},{\"label\":\"Surenin Önemi\",\"text\":\"İhlas suresi vakit namazlarda ve günlük dualarda sıklıkla okunan kısa sureler arasındadır. Hz. Muhammed bu surenin Kur'an'ın üçte birine denk olduğunu belirtmiştir.\",\"highlightWords\":[\"vakit namazlarda\",\"üçte birine denk\"]}]},{\"title\":\"2. İhlas Suresinin Ezberlenmesi\",\"subtitle\":\"İhlas suresini doğru telaffuz ederek ezberleme adımları ve pratik yöntemleri.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"Dinleme ve Hazırlık\",\"text\":\"Ezberleme sürecine başlamadan önce sureyi ses kaydından veya karekod içerisinden dikkatle dinlemek gerekir. Harf ve hareke özelliklerine dikkat edilmelidir.\",\"highlightWords\":[\"dikkatle dinlemek gerekir\",\"harf ve hareke\"]},{\"label\":\"Koro Halinde Okuma\",\"text\":\"Dinlenen okuyuştaki telaffuz özellikleri belirlendikten sonra sure koro halinde tekrar edilir. Bu yöntem öğrencilerin kelimeleri daha rahat kavramasını sağlar.\",\"highlightWords\":[\"koro halinde\",\"telaffuz özellikleri\"]},{\"label\":\"Yüzünden Okuma\",\"text\":\"Sureyi ezberlemeden önce harfleri mahreçlerine göre telaffuz etmeye özen gösterilerek yüzünden okunmalıdır. Okumaya başlamadan önce euzübesmele çekilmesi unutulmamalıdır.\",\"highlightWords\":[\"mahreçlerine göre\",\"euzübesmele çekilmesi\"]},{\"label\":\"Adım Adım Ezberleme\",\"text\":\"Ezberleme aşamasında ayetler sırasıyla ele alınır ve önce tek tek ezberlenir. Ardından önceki ayetlerle birleştirilerek hafızada kalıcılık artırılır.\",\"highlightWords\":[\"sırasıyla ele alınır\",\"birleştirilerek\"]},{\"label\":\"Öğretmene Sunma\",\"text\":\"Ezberlenen sure tecvit kurallarına uygun olarak sınıfta öğretmene okunur. Alınan öneriler doğrultusunda ezberden tekrar edilerek eksikler giderilir.\",\"highlightWords\":[\"tecvit kurallarına uygun\",\"öğretmene okunur\"]}]},{\"title\":\"3. Kevser Suresi ve Anlamı\",\"subtitle\":\"Kevser suresinin nüzul ortamı, kelime anlamı ve insanlara sunduğu mesajlar.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Surenin Tanımı\",\"text\":\"Kevser suresi Kur'an-ı Kerim'in yüz sekizinci suresidir ve adını ilk ayette geçen kevser kelimesinden alır. Sure Peygamberimize verilen büyük nimetleri müjdeler.\",\"highlightWords\":[\"yüz sekizinci suresidir\",\"kevser kelimesinden\"]},{\"label\":\"Kevser Kelimesinin Anlamı\",\"text\":\"Kevser kelimesi sözlükte sınırsız bolluk ve maddi manevi çokluk anlamına gelir. Terim anlamı ise Hz. Peygamber'e cennette verilecek olan ırmak demektir.\",\"highlightWords\":[\"sınırsız bolluk\",\"cennette verilecek olan ırmak\"]},{\"label\":\"Namaz ve Kurban Emri\",\"text\":\"Kevser suresinde Peygamber Efendimiz'e yalnızca Allah için namaz kılması ve kurban kesmesi buyrulur. Namaz kulun Allah'a yönelmesini sağlayan en güzel ibadettir.\",\"highlightWords\":[\"namaz kılması ve kurban kesmesi\",\"yönelmesini\"]},{\"label\":\"Müşriklerin İddiası\",\"text\":\"Hz. Muhammed'in erkek çocukları yaşamadığı için müşrikler onunla ebter diyerek alay etmişlerdir. Kevser suresi asıl nesli kesik olanların düşmanlar olduğunu bildirir.\",\"highlightWords\":[\"ebter diyerek\",\"asıl nesli kesik\"]},{\"label\":\"Kalıcı Değer\",\"text\":\"Müşrikler o dönemde kalabalık olsalar da bugün isimleri unutulup gitmiştir. Oysa Peygamber Efendimiz kıyamete kadar rahmet ve sevgiyle anılmaya devam etmektedir.\",\"highlightWords\":[\"isimleri unutulup gitmiştir\",\"rahmet ve sevgiyle\"]}]},{\"title\":\"4. Kevser Suresinin Ezberlenmesi ve Pratik Hayat\",\"subtitle\":\"Kevser suresinin ezber aşamaları ile ibadetlerin toplumsal ve bireysel faydaları.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"Ezberleme Adımları\",\"text\":\"Kevser suresi de İhlas suresi gibi euzübesmele çekilerek ve ayetler sırasıyla birleştirilerek ezberlenir. Doğru telaffuz için dinleme çalışmaları yapılmalıdır.\",\"highlightWords\":[\"euzübesmele çekilerek\",\"sırasıyla birleştirilerek\"]},{\"label\":\"Şükür Bilinci\",\"text\":\"Kurban ibadeti Allah'a olan şükür ve bağlılığın en somut göstergelerindendir. Aynı zamanda insanlar arasında yardımlaşma ve paylaşma duygularını güçlendirir.\",\"highlightWords\":[\"şükür ve bağlılığın\",\"yardımlaşma ve paylaşma\"]},{\"label\":\"Toplumsal Dayanışma\",\"text\":\"Surede hem Allah'a kulluk bilincinin yerleşmesi hem de toplumsal dayanışmanın artırılması amaçlanır. Yapılan ibadetler insanları birbirine yakınlaştırır.\",\"highlightWords\":[\"kulluk bilincinin yerleşmesi\",\"toplumsal dayanışmanın\"]},{\"label\":\"Öz Değerlendirme\",\"text\":\"Surelerin ezber sürecinde öğrenciler öz değerlendirme formları doldurarak eksiklerini fark eder. Öğretmen rehberliğinde yapılan tekrarlar öğrenmeyi kalıcı hale getirir.\",\"highlightWords\":[\"öz değerlendirme formları\",\"kalıcı hale getirir\"]}]}],\"comparisonTable\":{\"title\":\"İhlas ve Kevser Surelerinin Karşılaştırmalı Özellikleri\",\"headers\":[\"Karşılaştırma Ölçütü\",\"İhlas Suresi\",\"Kevser Suresi\"],\"rows\":[[\"Kur'an'daki Yeri\",\"Kur'an-ı Kerim'in yüz on ikinci suresidir.\",\"Kur'an-ı Kerim'in yüz sekizinci suresidir.\"],[\"Temel Konusu\",\"Allah'ın birliği, tevhit inancı ve sıfatları.\",\"Peygambere verilen nimetler, namaz ve kurban.\"],[\"İsmini Aldığı Yer\",\"İhlas kelimesinin ifade ettiği samimiyet anlamı.\",\"İlk ayette geçen kevser kelimesi.\"],[\"Vurgulanan Değer\",\"Allah'ın eşsiz ve benzersiz olması.\",\"Şükür bilinci ve düşmanların kalıcı olmaması.\"]]},\"criticalPoints\":[{\"title\":\"İhlas Kelimesinin Anlamı\",\"description\":\"İhlas kelimesi sadece sure adı olmayıp samimiyet, içtenlik ve gösterişsizlik gibi ahlaki erdemleri de ifade eder.\"},{\"title\":\"Samed Sıfatının Anlamı\",\"description\":\"Samed kelimesi her şeyin O'na muhtaç olduğunu, kendisinin ise hiçbir şeye muhtaç bulunmadığını net bir şekilde belirtir.\"},{\"title\":\"Ebter Kelimesinin Hedefi\",\"description\":\"Ebter kelimesi Peygamberimizle alay eden müşrikler için kullanılmış olup asıl nesli kesik olanların onlar olduğu vurgulanmıştır.\"},{\"title\":\"Kevser Irmağının Niteliği\",\"description\":\"Kevser sözlükte sınırsız bolluk anlamını taşırken terim olarak cennette Hz. Peygamber'e verilecek özel bir ırmak demektir.\"}],\"notebookNotes\":[{\"groupTitle\":\"İhlas Suresi Notları\",\"points\":[\"İhlas suresi Kur'an'ın yüz on ikinci suresidir ve tevhit inancının özünü açıklar.\",\"Allah birdir, Samed'dir, doğmamış ve doğurmamıştır, hiçbir şey O'na denk değildir.\",\"Hz. Muhammed bu surenin Kur'an'ın üçte birine denk olduğunu belirtmiştir.\"]},{\"groupTitle\":\"Kevser Suresi Notları\",\"points\":[\"Kevser suresi Kur'an'ın yüz sekizinci suresi olup adını ilk ayetten alır.\",\"Surede Peygamberimize namaz kılmak ve kurban kesmek emredilmiştir.\",\"Müşriklerin ebter diyerek alay ettiği kişilerin aksine Hz. Peygamber rahmetle anılmaktadır.\"]},{\"groupTitle\":\"Temel Kavramlar\",\"points\":[\"Tevhit inancı Allah'ın tek ve eşsiz olduğuna inanıp ibadeti yalnızca O'na yapmaktır.\",\"Kevser kelimesi cennette verilecek ırmak ve sınırsız bolluk anlamlarına gelir.\"]}],\"footerQuote\":\"İhlas ve Kevser sureleri tevhit bilincini kalbe yerleştirirken bizlere şükür ve samimiyet dolu bir hayatı öğretir.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T19:47:12.281Z"
+}

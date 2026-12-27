@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2.ÜNİTE – Hac, Umre ve Kurban — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Din Kültürü ve Ahlak Bilgisi</div>
+      <div class="title-area">
+        <div class="title-banner">2.ÜNİTE – Hac, Umre ve Kurban</div>
+        <div class="subtitle-banner">✨ Hac, umre ve kurban ibadetlerinin anlamı, yapılışı ve toplumsal yansımaları.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Ayet Meali:</strong> “Onların etleri ve kanları asla Allah’a ulaşmaz. Fakat O’na sizin takvanız ulaşır.” <em>(Hac suresi, 37. ayet.)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">12 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Hac</span>
+                <div>İmkânı olan Müslümanların belirli zaman diliminde Kâbe ve çevresindeki <mark>kutsal mekânları usulüne uygun</mark> olarak ziyaret etmesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Umre</span>
+                <div>Hac vakti dışında ihrama girerek <mark>Kâbe&#39;yi tavaf etmek</mark> ve Safa ile Merve arasında say yapmaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Kurban</span>
+                <div>Belli nitelikleri taşıyan bir hayvanı <mark>belirli günlerde ibadet niyetiyle</mark> usulüne uygun biçimde kesmektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">İhram</span>
+                <div>Hac veya umreye niyet eden kişinin <mark>bazı davranışlardan kaçınması</mark> ve erkeklerin giydiği dikişsiz örtüdür.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Tavaf</span>
+                <div>Kâbe&#39;nin etrafında <mark>saat yönünün tersine</mark> yedi kez dönmek suretiyle gerçekleştirilen temel ibadettir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Say</span>
+                <div><mark>Safa ve Merve tepeleri</mark> arasında dördü gidiş, üçü dönüş olmak üzere toplam yedi defa gidip gelmektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Vakfe</span>
+                <div>Hac ibadeti sırasında arife günü <mark>Arafat&#39;ta bir müddet durmak</mark> ve beklemek suretiyle yapılan farz görevdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Mikat</span>
+                <div>Hac ve umre yolculuğuna çıkan kişilerin <mark>ihrama girmek zorunda oldukları</mark> belirlenen sınır yerleridir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Telbiye</span>
+                <div>Hac ve umre için ihrama giren kişilerin dilbiseleriyle okudukları ve <mark>Allah&#39;ın yüceliğini belirten</mark> duadır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Şavt</span>
+                <div>Kâbe&#39;nin etrafında dönülürken <mark>tamamlanan her bir tur</mark> veya devre verilen özel dinî terimdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Teşrik Tekbiri</span>
+                <div>Kurban bayramı <mark>arife günü sabah namazından</mark> dördüncü gün ikindi namazına kadar getirilen özel tekbirdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Kâfirun Suresi</span>
+                <div><mark>Tevhit inancından asla taviz</mark> verilmeyeceğini ve inanç konusunda uzlaşma olmayacağını vurgulayan suredir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Hac ve Umre İbadeti</div>
+        <p class="sec-sub">Kutsal mekânların ziyareti ve hac ile umrenin temel unsurları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Haccın Anlamı ve Önemi:</strong> Arapçada gitmek, yönelmek ve ziyaret etmek anlamına gelen hac, <mark>hem mal hem beden</mark> ile yapılan <mark>farz bir ibadettir</mark>. Ömründe bir defa yerine getirilen bu ibadet insanın manevi yönünü geliştirir ve Allah&#39;a bağlılığını artırır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Haccın Farzları ve Vacipleri:</strong> Haccın temel farzları <mark>ihrama girmek</mark>, <mark>Arafat&#39;ta vakfe yapmak</mark> ve Kâbe&#39;yi tavaf etmektir. Müzdelife&#39;de vakfe yapmak, şeytan taşlamak ve veda tavafı yapmak ise hac ibadetinin vacipleri arasında yer alır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Haccın Yapılış Aşamaları:</strong> Hacı adayları <mark>mikat sınırında</mark> ihrama girer, Kâbe&#39;yi kudüm tavafı ile selamlar ve safa ile merve arasında say yapar. Ardından arife günü <mark>Arafat&#39;ta vakfe yapılır</mark>, mездelife ve mina duraklarından sonra kurban kesilerek tıraş olunur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Umre İbadeti:</strong> Umre, <mark>hac vakti dışında</mark> yılın herhangi bir zamanında ihrama girilerek Kâbe&#39;nin tavaf edilmesi ve say yapılmasıdır. Müslümanların <mark>sünnet olarak</mark> yerine getirdiği bu ibadet kutsal toprakların her mevsim ziyaret edilmesini sağlar.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Kurban İbadeti</div>
+        <p class="sec-sub">Kurban ibadetinin anlamı, şartları ve etlerin paylaşılması.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Kurbanın Tanımı ve Hükmü:</strong> Sözlükte <mark>Allah&#39;a yaklaşmak</mark> anlamına gelen kurban, belirli nitelikleri taşıyan hayvanları ibadet niyetiyle kesmektir. Mal ile yapılan <mark>vacip bir ibadet</mark> olan kurban, Hicret&#39;in ikinci yılında Müslümanlara emredilmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Kurban Kesmekle Yükümlülük:</strong> Kurban kesmekle yükümlü olmak için müslüman, akıl sağlığı yerinde, <mark>ergenlik çağına gelmiş</mark> ve hür olmak gerekir. Ayrıca kişinin mukim olması ve kurban kesebilecek <mark>yeterli maddi imkâna</mark> sahip olması şarttır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Kurbanlık Hayvanlar ve Yaşları:</strong> <mark>Koyun, keçi</mark>, sığır, manda ve deve kurban edilebilecek başlıca hayvan türleri arasında yer alır. Küçükbaş hayvanlar bir yaşını, sığır ile manda <mark>iki yaşını</mark>, deve ise beş yaşını doldurmuş olmalıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Kurban Etinin Paylaşımı:</strong> Kurban kesen kişi etten yiyebilir ve ailesine yedirebilir ancak <mark>etin bir kısmının</mark> dağıtılması gerekir. Peygamberimizin tavsiyesine göre et <mark>üçe bölünerek</mark> yoksullara, akraba ve komşulara dağıtılır, kalanı evde bırakılır.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Hac ve Kurban İbadetinin Kültürümüze Yansımaları</div>
+        <p class="sec-sub">Toplumsal dayanışma, gelenekler ve kültürel değerlerin aktarımı.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Hac Uğurlama ve Karşılama Gelenekleri:</strong> Hacca gidecek olan adaylar dualar ve ilahilerle <mark>coşku içinde</mark> kutsal topraklara uğurlanır. Hacdan dönen vatandaşlar ziyaret edilerek tebrik edilir ve misafirlere geleneksel olarak <mark>zemzem ile hurma</mark> ikram edilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Kurban Bayramı ve Teşrik Tekbirleri:</strong> Kurban Bayramı arife günü sabah namazından itibaren bayramın dördüncü günü ikindi namazına kadar <mark>teşrik tekbirleri</mark> getirilir. Müslümanlar <mark>bayram namazında</mark> camilerde bir araya gelerek toplumsal birlikteliği ve kaynaşmayı pekiştirir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Kurban Çeşitleri ve Sosyal Yardımlaşma:</strong> Kültürümüzde Kurban Bayramı dışında <mark>akika, adak ve şükür</mark> kurbanları gibi farklı kurban türleri de kesilir. Bu ibadetler toplumda <mark>yardımlaşma ruhunu</mark> canlı tutar, cömertliği yaygınlaştırır ve birlik beraberliği güçlendirir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Alevi Bektaşi Geleneğinde Kurban:</strong> Alevi Bektaşi kültüründe kurban ibadeti önemli bir yere sahiptir ve <mark>kurban tığlama</mark> adı ile anılır. Kesim öncesinde hayvana <mark>tuz ile su</mark> verilir, saffat suresinin ilgili ayetleri okunarak dualar eşliğinde kurban kesilir.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Bir Sure Öğreniyorum: Kâfirun Suresi</div>
+        <p class="sec-sub">Kâfirun suresinin anlamı, nüzul sebebi ve inancı koruma bilinci.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Kâfirun Suresinin Konusu:</strong> Kâfirun suresi, Allah&#39;ın varlığını ve birliğini inkâr eden kimselere hitaben <mark>Mekke döneminde</mark> indirilmiştir. Sure, <mark>tevhit inancından</mark> asla taviz verilmeyeceğini ve inanç konusunda uzlaşma olmayacağını çok net bir şekilde vurgular.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Surenin İndiriliş Sebebi:</strong> Mekkeli müşrikler Hz. Peygamber&#39;e bir sene kendi <mark>putlarına bir sene</mark> de Allah&#39;a ibadet etmeyi teklif etmiştir. Müşriklerin bu <mark>batıl teklifini</mark> reddetmek ve inançları birbirinden ayırmak amacıyla Kâfirun suresi indirilmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Surenin Temel Mesajı:</strong> Surede yer alan <mark>sizin dininiz size</mark> benim dinim banadır ayeti inançta <mark>tavizsiz duruşu</mark> ifade eder. Müslümanların kendi inançlarını korumaları ve başka inançları benimseme gibi bir durumun olamayacağı açıkça belirtilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Günlük Hayattaki Yeri:</strong> Kâfirun suresi namazlarda fatiha suresinden sonra okunan <mark>kısa sureler</mark> arasında önemli bir yere sahiptir. Müslümanlar bu sureyi okuyarak inançlarında samimi olduklarını ve <mark>yalnız Allah&#39;a kulluk</mark> ettiklerini hatırlarlar.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Hac ve Umre İbadetlerinin Karşılaştırılması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Ölçüt</th><th>Hac İbadeti</th><th>Umre İbadeti</th></tr></thead>
+              <tbody><tr><td>Hükmü</td><td>İmkânı olan Müslümanlara farz olan temel bir ibadettir.</td><td>İmkânı olan Müslümanlar için kuvvetli bir sünnettir.</td></tr><tr><td>Zamanı</td><td>Yılın belirli günlerinde ve Zilhicce ayında yapılır.</td><td>Hac ayları dışındaki herhangi bir vakitte yapılabilir.</td></tr><tr><td>Farz Görevleri</td><td>İhram, Arafat vakfesi ve Kâbe&#39;yi tavaf etmektir.</td><td>İhram, Kâbe tavafı ve Safa-Merve sayidir.</td></tr><tr><td>Vakfe Unsuru</td><td>Arafat&#39;ta vakfe yapmak haccın en önemli farzıdır.</td><td>Umre ibadetinde vakfe yapma zorunluluğu yoktur.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Hac ve Umre Arasındaki Zaman Farkı:</strong> Hac yalnızca Zilhicce ayının belirli günlerinde yapılabilirken, umre hac ayları dışında yılın her zamanı yapılabilir.</div><div class="trap-card"><strong>Kurbanın Hükmü ve Bağışı:</strong> Kurban ibadeti vaciptir ve parasını bağışlamak kurban kesme ibadetinin yerini asla tutmaz, bizzat kesilmelidir.</div><div class="trap-card"><strong>Vakfe Yapılan Yerler:</strong> Hacda arife günü Arafat&#39;ta vakfe yapmak farzdır, Müzdelife&#39;de vakfe yapmak ise hac ibadetinin vaciplerindendir.</div><div class="trap-card"><strong>Tavaf Çeşitleri:</strong> Kâbe&#39;ye ilk varıldığında yapılan kudüm tavafı sünnet, hac esnasında yapılan ziyaret tavafı ise haccın farzıdır.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“İbadetler samimiyetle ve bilinçle yerine getirildiğinde insanı yüce Allah&#39;a yakınlaştırır.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"unit","header":{"grade":"7. Sınıf","courseTitle":"Din Kültürü ve Ahlak Bilgisi","unitTitle":"2.ÜNİTE – Hac, Umre ve Kurban","title":"2.ÜNİTE – Hac, Umre ve Kurban","subtitle":"Hac, umre ve kurban ibadetlerinin anlamı, yapılışı ve toplumsal yansımaları.","mottoOrQuote":{"label":"Ayet Meali","text":"Onların etleri ve kanları asla Allah’a ulaşmaz. Fakat O’na sizin takvanız ulaşır.","source":"Hac suresi, 37. ayet."}},"concepts":[{"term":"Hac","definition":"İmkânı olan Müslümanların belirli zaman diliminde Kâbe ve çevresindeki kutsal mekânları usulüne uygun olarak ziyaret etmesidir.","highlightKeyword":"kutsal mekânları usulüne uygun","color":"amber"},{"term":"Umre","definition":"Hac vakti dışında ihrama girerek Kâbe'yi tavaf etmek ve Safa ile Merve arasında say yapmaktır.","highlightKeyword":"Kâbe'yi tavaf etmek","color":"emerald"},{"term":"Kurban","definition":"Belli nitelikleri taşıyan bir hayvanı belirli günlerde ibadet niyetiyle usulüne uygun biçimde kesmektir.","highlightKeyword":"belirli günlerde ibadet niyetiyle","color":"sky"},{"term":"İhram","definition":"Hac veya umreye niyet eden kişinin bazı davranışlardan kaçınması ve erkeklerin giydiği dikişsiz örtüdür.","highlightKeyword":"bazı davranışlardan kaçınması","color":"rose"},{"term":"Tavaf","definition":"Kâbe'nin etrafında saat yönünün tersine yedi kez dönmek suretiyle gerçekleştirilen temel ibadettir.","highlightKeyword":"saat yönünün tersine","color":"violet"},{"term":"Say","definition":"Safa ve Merve tepeleri arasında dördü gidiş, üçü dönüş olmak üzere toplam yedi defa gidip gelmektir.","highlightKeyword":"Safa ve Merve tepeleri","color":"orange"},{"term":"Vakfe","definition":"Hac ibadeti sırasında arife günü Arafat'ta bir müddet durmak ve beklemek suretiyle yapılan farz görevdir.","highlightKeyword":"Arafat'ta bir müddet durmak","color":"amber"},{"term":"Mikat","definition":"Hac ve umre yolculuğuna çıkan kişilerin ihrama girmek zorunda oldukları belirlenen sınır yerleridir.","highlightKeyword":"ihrama girmek zorunda oldukları","color":"emerald"},{"term":"Telbiye","definition":"Hac ve umre için ihrama giren kişilerin dilbiseleriyle okudukları ve Allah'ın yüceliğini belirten duadır.","highlightKeyword":"Allah'ın yüceliğini belirten","color":"sky"},{"term":"Şavt","definition":"Kâbe'nin etrafında dönülürken tamamlanan her bir tur veya devre verilen özel dinî terimdir.","highlightKeyword":"tamamlanan her bir tur","color":"rose"},{"term":"Teşrik Tekbiri","definition":"Kurban bayramı arife günü sabah namazından dördüncü gün ikindi namazına kadar getirilen özel tekbirdir.","highlightKeyword":"arife günü sabah namazından","color":"violet"},{"term":"Kâfirun Suresi","definition":"Tevhit inancından asla taviz verilmeyeceğini ve inanç konusunda uzlaşma olmayacağını vurgulayan suredir.","highlightKeyword":"Tevhit inancından asla taviz","color":"orange"}],"sections":[{"title":"1. Hac ve Umre İbadeti","subtitle":"Kutsal mekânların ziyareti ve hac ile umrenin temel unsurları.","themeColor":"sky","items":[{"label":"Haccın Anlamı ve Önemi","text":"Arapçada gitmek, yönelmek ve ziyaret etmek anlamına gelen hac, hem mal hem beden ile yapılan farz bir ibadettir. Ömründe bir defa yerine getirilen bu ibadet insanın manevi yönünü geliştirir ve Allah'a bağlılığını artırır.","highlightWords":["hem mal hem beden","farz bir ibadettir"]},{"label":"Haccın Farzları ve Vacipleri","text":"Haccın temel farzları ihrama girmek, Arafat'ta vakfe yapmak ve Kâbe'yi tavaf etmektir. Müzdelife'de vakfe yapmak, şeytan taşlamak ve veda tavafı yapmak ise hac ibadetinin vacipleri arasında yer alır.","highlightWords":["ihrama girmek","Arafat'ta vakfe yapmak"]},{"label":"Haccın Yapılış Aşamaları","text":"Hacı adayları mikat sınırında ihrama girer, Kâbe'yi kudüm tavafı ile selamlar ve safa ile merve arasında say yapar. Ardından arife günü Arafat'ta vakfe yapılır, mездelife ve mina duraklarından sonra kurban kesilerek tıraş olunur.","highlightWords":["mikat sınırında","Arafat'ta vakfe yapılır"]},{"label":"Umre İbadeti","text":"Umre, hac vakti dışında yılın herhangi bir zamanında ihrama girilerek Kâbe'nin tavaf edilmesi ve say yapılmasıdır. Müslümanların sünnet olarak yerine getirdiği bu ibadet kutsal toprakların her mevsim ziyaret edilmesini sağlar.","highlightWords":["hac vakti dışında","sünnet olarak"]}]},{"title":"2. Kurban İbadeti","subtitle":"Kurban ibadetinin anlamı, şartları ve etlerin paylaşılması.","themeColor":"rose","items":[{"label":"Kurbanın Tanımı ve Hükmü","text":"Sözlükte Allah'a yaklaşmak anlamına gelen kurban, belirli nitelikleri taşıyan hayvanları ibadet niyetiyle kesmektir. Mal ile yapılan vacip bir ibadet olan kurban, Hicret'in ikinci yılında Müslümanlara emredilmiştir.","highlightWords":["Allah'a yaklaşmak","vacip bir ibadet"]},{"label":"Kurban Kesmekle Yükümlülük","text":"Kurban kesmekle yükümlü olmak için müslüman, akıl sağlığı yerinde, ergenlik çağına gelmiş ve hür olmak gerekir. Ayrıca kişinin mukim olması ve kurban kesebilecek yeterli maddi imkâna sahip olması şarttır.","highlightWords":["ergenlik çağına gelmiş","yeterli maddi imkâna"]},{"label":"Kurbanlık Hayvanlar ve Yaşları","text":"Koyun, keçi, sığır, manda ve deve kurban edilebilecek başlıca hayvan türleri arasında yer alır. Küçükbaş hayvanlar bir yaşını, sığır ile manda iki yaşını, deve ise beş yaşını doldurmuş olmalıdır.","highlightWords":["Koyun, keçi","iki yaşını"]},{"label":"Kurban Etinin Paylaşımı","text":"Kurban kesen kişi etten yiyebilir ve ailesine yedirebilir ancak etin bir kısmının dağıtılması gerekir. Peygamberimizin tavsiyesine göre et üçe bölünerek yoksullara, akraba ve komşulara dağıtılır, kalanı evde bırakılır.","highlightWords":["etin bir kısmının","üçe bölünerek"]}]},{"title":"3. Hac ve Kurban İbadetinin Kültürümüze Yansımaları","subtitle":"Toplumsal dayanışma, gelenekler ve kültürel değerlerin aktarımı.","themeColor":"violet","items":[{"label":"Hac Uğurlama ve Karşılama Gelenekleri","text":"Hacca gidecek olan adaylar dualar ve ilahilerle coşku içinde kutsal topraklara uğurlanır. Hacdan dönen vatandaşlar ziyaret edilerek tebrik edilir ve misafirlere geleneksel olarak zemzem ile hurma ikram edilir.","highlightWords":["coşku içinde","zemzem ile hurma"]},{"label":"Kurban Bayramı ve Teşrik Tekbirleri","text":"Kurban Bayramı arife günü sabah namazından itibaren bayramın dördüncü günü ikindi namazına kadar teşrik tekbirleri getirilir. Müslümanlar bayram namazında camilerde bir araya gelerek toplumsal birlikteliği ve kaynaşmayı pekiştirir.","highlightWords":["teşrik tekbirleri","bayram namazında"]},{"label":"Kurban Çeşitleri ve Sosyal Yardımlaşma","text":"Kültürümüzde Kurban Bayramı dışında akika, adak ve şükür kurbanları gibi farklı kurban türleri de kesilir. Bu ibadetler toplumda yardımlaşma ruhunu canlı tutar, cömertliği yaygınlaştırır ve birlik beraberliği güçlendirir.","highlightWords":["akika, adak ve şükür","yardımlaşma ruhunu"]},{"label":"Alevi Bektaşi Geleneğinde Kurban","text":"Alevi Bektaşi kültüründe kurban ibadeti önemli bir yere sahiptir ve kurban tığlama adı ile anılır. Kesim öncesinde hayvana tuz ile su verilir, saffat suresinin ilgili ayetleri okunarak dualar eşliğinde kurban kesilir.","highlightWords":["kurban tığlama","tuz ile su"]}]},{"title":"4. Bir Sure Öğreniyorum: Kâfirun Suresi","subtitle":"Kâfirun suresinin anlamı, nüzul sebebi ve inancı koruma bilinci.","themeColor":"amber","items":[{"label":"Kâfirun Suresinin Konusu","text":"Kâfirun suresi, Allah'ın varlığını ve birliğini inkâr eden kimselere hitaben Mekke döneminde indirilmiştir. Sure, tevhit inancından asla taviz verilmeyeceğini ve inanç konusunda uzlaşma olmayacağını çok net bir şekilde vurgular.","highlightWords":["Mekke döneminde","tevhit inancından"]},{"label":"Surenin İndiriliş Sebebi","text":"Mekkeli müşrikler Hz. Peygamber'e bir sene kendi putlarına bir sene de Allah'a ibadet etmeyi teklif etmiştir. Müşriklerin bu batıl teklifini reddetmek ve inançları birbirinden ayırmak amacıyla Kâfirun suresi indirilmiştir.","highlightWords":["putlarına bir sene","batıl teklifini"]},{"label":"Surenin Temel Mesajı","text":"Surede yer alan sizin dininiz size benim dinim banadır ayeti inançta tavizsiz duruşu ifade eder. Müslümanların kendi inançlarını korumaları ve başka inançları benimseme gibi bir durumun olamayacağı açıkça belirtilir.","highlightWords":["sizin dininiz size","tavizsiz duruşu"]},{"label":"Günlük Hayattaki Yeri","text":"Kâfirun suresi namazlarda fatiha suresinden sonra okunan kısa sureler arasında önemli bir yere sahiptir. Müslümanlar bu sureyi okuyarak inançlarında samimi olduklarını ve yalnız Allah'a kulluk ettiklerini hatırlarlar.","highlightWords":["kısa sureler","yalnız Allah'a kulluk"]}]}],"comparisonTable":{"title":"Hac ve Umre İbadetlerinin Karşılaştırılması","headers":["Ölçüt","Hac İbadeti","Umre İbadeti"],"rows":[["Hükmü","İmkânı olan Müslümanlara farz olan temel bir ibadettir.","İmkânı olan Müslümanlar için kuvvetli bir sünnettir."],["Zamanı","Yılın belirli günlerinde ve Zilhicce ayında yapılır.","Hac ayları dışındaki herhangi bir vakitte yapılabilir."],["Farz Görevleri","İhram, Arafat vakfesi ve Kâbe'yi tavaf etmektir.","İhram, Kâbe tavafı ve Safa-Merve sayidir."],["Vakfe Unsuru","Arafat'ta vakfe yapmak haccın en önemli farzıdır.","Umre ibadetinde vakfe yapma zorunluluğu yoktur."]]},"criticalPoints":[{"title":"Hac ve Umre Arasındaki Zaman Farkı","description":"Hac yalnızca Zilhicce ayının belirli günlerinde yapılabilirken, umre hac ayları dışında yılın her zamanı yapılabilir."},{"title":"Kurbanın Hükmü ve Bağışı","description":"Kurban ibadeti vaciptir ve parasını bağışlamak kurban kesme ibadetinin yerini asla tutmaz, bizzat kesilmelidir."},{"title":"Vakfe Yapılan Yerler","description":"Hacda arife günü Arafat'ta vakfe yapmak farzdır, Müzdelife'de vakfe yapmak ise hac ibadetinin vaciplerindendir."},{"title":"Tavaf Çeşitleri","description":"Kâbe'ye ilk varıldığında yapılan kudüm tavafı sünnet, hac esnasında yapılan ziyaret tavafı ise haccın farzıdır."}],"notebookNotes":[{"groupTitle":"Hac ve Umre Esasları","points":["Hac, imkânı olan Müslümanlara ömründe bir defa farz olan ibadettir.","İhrama mikat sınırlarında girilir ve telbiye duası okunur.","Kâbe etrafındaki her bir dönüşe şavt, yedi tura ise tavaf denir."]},{"groupTitle":"Kurban İbadeti Kuralları","points":["Kurban mal ile yapılan vacip bir ibadettir ve Hicret'in ikinci yılında emredilmiştir.","Koyun ve keçi birer yaşını doldurmuş olmalıdır.","Kurban etinin üçte biri yoksullara dağıtılmalıdır."]},{"groupTitle":"Kültürel Yansımalar ve Kâfirun Suresi","points":["Hac ibadeti Müslümanlar arasındaki birlik ve kardeşliği pekiştirir.","Kurban bayramında arife gününden itibaren teşrik tekbirleri getirilir.","Kâfirun suresi tevhit inancından taviz verilmeyeceğini vurgular."]}],"footerQuote":"İbadetler samimiyetle ve bilinçle yerine getirildiğinde insanı yüce Allah'a yakınlaştırır."}</script>
+</body>
+</html>

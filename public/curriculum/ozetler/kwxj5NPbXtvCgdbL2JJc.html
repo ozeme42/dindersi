@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1. Cezim ve Şedde — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 5. Sınıf<br/>Kur&#39;an-ı Kerim</div>
+      <div class="title-area">
+        <div class="title-banner">1. Cezim ve Şedde</div>
+        <div class="subtitle-banner">✨ Kur&#39;an harflerini doğru ve akıcı okumayı sağlayan cezim ve şedde işaretlerinin özellikleri.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Kur&#39;an Okuma İlkesi:</strong> “Kur&#39;an&#39;ı ağır ağır, tane tane ve kurallarına uyarak oku.” <em>(Müzzemmil Suresi, 4. ayet.)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">10 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Cezim</span>
+                <div>Harflerin harekesiz okunmasını sağlayan ve kendinden önceki harfe bağlayan <mark>yuvarlak ve küçük bir işarettir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Sakin Harf</span>
+                <div>Cezim işareti alan harflerin aldığı diğer bir isimdir ve harekesiz olduklarını ifade eder.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Şedde</span>
+                <div>Ters m harfine benzeyen, harfin üzerine yazılan ve o harfin <mark>iki defa okunmasını sağlayan</mark> özel bir işarettir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Şeddeli Harf</span>
+                <div>Birincisi cezimli ikincisi kendi harekesi ile okunan ve <mark>kelime başında bulunmayan</mark> harf çeşididir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Hareke</span>
+                <div>Harflerin doğru seslendirilmesini sağlayan <mark>üstün, esre ve ötre</mark> gibi sesli harf görevindeki işaretlerdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Telaffuz</span>
+                <div>Kur&#39;an-ı Kerim harflerini, kelimelerini ve işaretlerini kurallarına uygun olarak <mark>doğru bir şekilde seslendirmektir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Üstün</span>
+                <div>Harflerin <mark>üzerine konulan</mark> ve ince harfleri e-a, kalın harfleri a-ı sesleriyle okutan bir harekedir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Esre</span>
+                <div>Harflerin <mark>altına konulan</mark> ve ince harfleri i, kalın harfleri ı-i sesleriyle okutan bir harekedir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Ötre</span>
+                <div>Harflerin üzerine konulan ve <mark>harflere u, ü, o, ö seslerini veren</mark> bir hareke çeşididir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Öz Değerlendirme</span>
+                <div>Öğrencinin Kur&#39;an okuma çalışmalarındaki eksiklerini fark etmesi ve <mark>kendi gelişimini izlemesi</mark> sürecidir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Cezim İşaretinin Tanımı ve Özellikleri</div>
+        <p class="sec-sub">Cezim işaretinin şekli, görevi ve okunuş kuralları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Cezim İşaretinin Şekli:</strong> Cezim, harfin üstüne konulan <mark>yuvarlak ve küçük</mark> bir işarettir. Bu işaret harfin <mark>harekesiz okunmasını</mark> sağlar ve kendinden önceki harfe bağlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Sakin Harf Kavramı:</strong> Cezimli olan harfler için <mark>sakin harf</mark> ifadesi de kullanılır. <mark>Sakin harf</mark>ler <mark>tek başına seslendirilemez</mark> ve kendinden önceki harekeli harfle birlikte okunur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Cezimli Harflerin Okunuşu:</strong> Cezim işareti bulunan harfler ve kelimeler <mark>doğru bir şekilde telaffuz edilir</mark>. Öğrenciler bu harfleri öğretmenlerinden dinleyip <mark>koro halinde tekrar ederler</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Kelimelerde Cezim Uygulaması:</strong> Kelimeler içerisinde yer alan cezimli harfler, <mark>okuyuşa akıcılık kazandırır</mark>. Öğrenciler karışık verilen kelimeleri bireysel olarak seslendirerek pratik yaparlar.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Şedde İşaretinin Tanımı ve Özellikleri</div>
+        <p class="sec-sub">Şedde işaretinin yapısı ve iki kez okunma kuralı.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Şeddenin Şekli ve Konumu:</strong> Şedde işareti <mark>ters m şekline benzer</mark> ve harflerin üzerine yazılır. Üzerinde bulunduğu harfin <mark>iki defa okunmasını sağlayan</mark> önemli bir özel işarettir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Şeddeli Harflerin Okunuş Kuralı:</strong> Şedde bulunan bir harf okunurken iki kere seslendirilir. Bunlardan <mark>birincisi cezimli</mark> olarak kendinden önceki harfe bağlanır, <mark>ikincisi ise kendi harekesiyle</mark> okunur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Şedde ile Hareke İlişkisi:</strong> Şedde bulunan harf üzerinde ayrıca <mark>üstün, esre veya ötre</mark> harekelerinden biri de yer alır. Bu hareke, şeddeli harfin <mark>ikinci kez okunurken</mark> alacağı sesi belirler.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Şeddeli Harfin Yeri:</strong> Şeddeli harf <mark>kelimelerin başında asla bulunmaz</mark>, kelimenin <mark>ortasında veya sonunda</mark> yer alır. Kelime içerisindeki şedde uygulaması okumayı daha net hale getirir.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Cezim ve Şedde Uygulama Çalışmaları</div>
+        <p class="sec-sub">Etkinlikler, alıştırmalar ve doğru telaffuz esasları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Harf ve Kelime Etkinlikleri:</strong> Öğrenciler hazırlanan <mark>etkinlik adımlarını takip ederek</mark> cezimli ve şeddeli harfleri seslendirirler. Öğretmen rehberliğinde yapılan tekrarlar <mark>doğru telaffuzu pekiştirir</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Çalışma Yaprakları:</strong> Çalışma yapraklarında yer alan kelimeler <mark>cezim ve şedde işaretlerine</mark> dikkat edilerek okunur. Bu çalışmalar öğrencilerin <mark>okuma becerilerini</mark> hızla geliştirir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Öz Değerlendirme Süreci:</strong> Öğrenciler karekodları kullanarak <mark>öz değerlendirme formlarını</mark> doldururlar. Bu sayede <mark>kendi öğrenme durumlarını</mark> ve başarılarını denetleme fırsatı bulurlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Telaffuz Hassasiyeti:</strong> Cezim ve şedde içeren kelimeler telaffuz edilirken harflerin <mark>mahreçlerine dikkat edilir</mark>. Yanlış okumalardan kaçınmak için <mark>öğretmen uyarıları</mark> dikkate alınmalıdır.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Kontrol Noktası ve Değerlendirme</div>
+        <p class="sec-sub">Öğrenilen bilgilerin pekiştirilmesi ve işaretlerin ayırt edilmesi.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Doğru Yanlış Yönlendirmeleri:</strong> Kontrol noktasında yer alan ifadelerin <mark>doğru veya yanlış olma</mark> durumuna göre oklar takip edilir. Bu çalışma <mark>bilgilerin kalıcı olmasını</mark> sağlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>İşaretlerin Sınıflandırılması:</strong> Kelimelerdeki işaretlere göre cezimli olanlara <mark>C, şeddeli olanlara Ş</mark>, her ikisinin birlikte kullanıldığı durumlara ise <mark>CŞ harfleri yazılır</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Cevap Anahtarı Kontrolü:</strong> Öğrenciler karekod yardımıyla kontrol noktasının <mark>cevap anahtarına</mark> ulaşabilirler. Böylece yaptıkları çalışmaları <mark>kendileri denetleme imkânı</mark> elde ederler.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Kur&#39;an Okuma Bilinci:</strong> Kur&#39;an-ı Kerim&#39;i <mark>kurallarına uygun</mark> ve güzel bir şekilde okumak her <mark>Müslümanın vazifesidir</mark>. Cezim ve şedde kuralları bu vazifenin doğru yerine getirilmesini sağlar.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Cezim ve Şedde İşaretlerinin Karşılaştırılması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Özellik</th><th>Cezim</th><th>Şedde</th></tr></thead>
+              <tbody><tr><td>İşaret Şekli</td><td>Yuvarlak ve küçük bir daire şeklindedir.</td><td>Ters m harfine benzer.</td></tr><tr><td>Yazıldığı Yer</td><td>Harflerin üzerine yazılır.</td><td>Harflerin üzerine yazılır.</td></tr><tr><td>Temel Görevi</td><td>Harfi harekesiz okutur ve öncekine bağlar.</td><td>Harfin iki defa okunmasını sağlar.</td></tr><tr><td>Kelime Başında Bulunma</td><td>Kelime başında bulunabilir.</td><td>Kelime başında asla bulunmaz.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Cezim ve Şedde Farkı:</strong> Cezim harfi sadece bir kez ve hareketsiz okuturken, şedde harfi biri cezimli diğeri harekeli olmak üzere iki kez okutur.</div><div class="trap-card"><strong>Kelime Başı Durumu:</strong> Cezimli harfler kelime başında yer alabilirken, şeddeli harfler kelimenin başında kesinlikle bulunmaz.</div><div class="trap-card"><strong>Hareke Birlikteliği:</strong> Şeddeli harfler üzerinde mutlaka üstün, esre veya ötre harekesinden biri de bulunur.</div><div class="trap-card"><strong>Sakin Harf Tanımı:</strong> Cezim işareti alan harfler sakin harf olarak adlandırılır ve tek başına seslendirilemez.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Cezim ve şedde kurallarını öğrenmek, Kur&#39;an-ı Kerim&#39;i doğru ve güzel okumanın anahtarıdır.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"5. Sınıf","courseTitle":"Kur'an-ı Kerim","unitTitle":"2.Kur'an-ı Kerim'i Okumaya Giriş","title":"1. Cezim ve Şedde","subtitle":"Kur'an harflerini doğru ve akıcı okumayı sağlayan cezim ve şedde işaretlerinin özellikleri.","mottoOrQuote":{"label":"Kur'an Okuma İlkesi","text":"Kur'an'ı ağır ağır, tane tane ve kurallarına uyarak oku.","source":"Müzzemmil Suresi, 4. ayet."}},"concepts":[{"term":"Cezim","definition":"Harflerin harekesiz okunmasını sağlayan ve kendinden önceki harfe bağlayan yuvarlak ve küçük bir işarettir.","highlightKeyword":"yuvarlak ve küçük bir işarettir","color":"amber"},{"term":"Sakin Harf","definition":"Cezim işareti alan harflerin aldığı diğer bir isimdir ve harekesiz olduklarını ifade eder.","highlightKeyword":"sakin harf","color":"emerald"},{"term":"Şedde","definition":"Ters m harfine benzeyen, harfin üzerine yazılan ve o harfin iki defa okunmasını sağlayan özel bir işarettir.","highlightKeyword":"iki defa okunmasını sağlayan","color":"sky"},{"term":"Şeddeli Harf","definition":"Birincisi cezimli ikincisi kendi harekesi ile okunan ve kelime başında bulunmayan harf çeşididir.","highlightKeyword":"kelime başında bulunmayan","color":"rose"},{"term":"Hareke","definition":"Harflerin doğru seslendirilmesini sağlayan üstün, esre ve ötre gibi sesli harf görevindeki işaretlerdir.","highlightKeyword":"üstün, esre ve ötre","color":"violet"},{"term":"Telaffuz","definition":"Kur'an-ı Kerim harflerini, kelimelerini ve işaretlerini kurallarına uygun olarak doğru bir şekilde seslendirmektir.","highlightKeyword":"doğru bir şekilde seslendirmektir","color":"orange"},{"term":"Üstün","definition":"Harflerin üzerine konulan ve ince harfleri e-a, kalın harfleri a-ı sesleriyle okutan bir harekedir.","highlightKeyword":"üzerine konulan","color":"amber"},{"term":"Esre","definition":"Harflerin altına konulan ve ince harfleri i, kalın harfleri ı-i sesleriyle okutan bir harekedir.","highlightKeyword":"altına konulan","color":"emerald"},{"term":"Ötre","definition":"Harflerin üzerine konulan ve harflere u, ü, o, ö seslerini veren bir hareke çeşididir.","highlightKeyword":"harflere u, ü, o, ö seslerini veren","color":"sky"},{"term":"Öz Değerlendirme","definition":"Öğrencinin Kur'an okuma çalışmalarındaki eksiklerini fark etmesi ve kendi gelişimini izlemesi sürecidir.","highlightKeyword":"kendi gelişimini izlemesi","color":"rose"}],"sections":[{"title":"1. Cezim İşaretinin Tanımı ve Özellikleri","subtitle":"Cezim işaretinin şekli, görevi ve okunuş kuralları.","themeColor":"sky","items":[{"label":"Cezim İşaretinin Şekli","text":"Cezim, harfin üstüne konulan yuvarlak ve küçük bir işarettir. Bu işaret harfin harekesiz okunmasını sağlar ve kendinden önceki harfe bağlar.","highlightWords":["yuvarlak ve küçük","harekesiz okunmasını"]},{"label":"Sakin Harf Kavramı","text":"Cezimli olan harfler için sakin harf ifadesi de kullanılır. Sakin harfler tek başına seslendirilemez ve kendinden önceki harekeli harfle birlikte okunur.","highlightWords":["sakin harf","tek başına seslendirilemez"]},{"label":"Cezimli Harflerin Okunuşu","text":"Cezim işareti bulunan harfler ve kelimeler doğru bir şekilde telaffuz edilir. Öğrenciler bu harfleri öğretmenlerinden dinleyip koro halinde tekrar ederler.","highlightWords":["doğru bir şekilde telaffuz edilir","koro halinde tekrar ederler"]},{"label":"Kelimelerde Cezim Uygulaması","text":"Kelimeler içerisinde yer alan cezimli harfler, okuyuşa akıcılık kazandırır. Öğrenciler karışık verilen kelimeleri bireysel olarak seslendirerek pratik yaparlar.","highlightWords":["okuyuşa akıcılık kazandırır"]}]},{"title":"2. Şedde İşaretinin Tanımı ve Özellikleri","subtitle":"Şedde işaretinin yapısı ve iki kez okunma kuralı.","themeColor":"rose","items":[{"label":"Şeddenin Şekli ve Konumu","text":"Şedde işareti ters m şekline benzer ve harflerin üzerine yazılır. Üzerinde bulunduğu harfin iki defa okunmasını sağlayan önemli bir özel işarettir.","highlightWords":["ters m şekline benzer","iki defa okunmasını sağlayan"]},{"label":"Şeddeli Harflerin Okunuş Kuralı","text":"Şedde bulunan bir harf okunurken iki kere seslendirilir. Bunlardan birincisi cezimli olarak kendinden önceki harfe bağlanır, ikincisi ise kendi harekesiyle okunur.","highlightWords":["birincisi cezimli","ikincisi ise kendi harekesiyle"]},{"label":"Şedde ile Hareke İlişkisi","text":"Şedde bulunan harf üzerinde ayrıca üstün, esre veya ötre harekelerinden biri de yer alır. Bu hareke, şeddeli harfin ikinci kez okunurken alacağı sesi belirler.","highlightWords":["üstün, esre veya ötre","ikinci kez okunurken"]},{"label":"Şeddeli Harfin Yeri","text":"Şeddeli harf kelimelerin başında asla bulunmaz, kelimenin ortasında veya sonunda yer alır. Kelime içerisindeki şedde uygulaması okumayı daha net hale getirir.","highlightWords":["kelimelerin başında asla bulunmaz","ortasında veya sonunda"]}]},{"title":"3. Cezim ve Şedde Uygulama Çalışmaları","subtitle":"Etkinlikler, alıştırmalar ve doğru telaffuz esasları.","themeColor":"violet","items":[{"label":"Harf ve Kelime Etkinlikleri","text":"Öğrenciler hazırlanan etkinlik adımlarını takip ederek cezimli ve şeddeli harfleri seslendirirler. Öğretmen rehberliğinde yapılan tekrarlar doğru telaffuzu pekiştirir.","highlightWords":["etkinlik adımlarını takip ederek","doğru telaffuzu pekiştirir"]},{"label":"Çalışma Yaprakları","text":"Çalışma yapraklarında yer alan kelimeler cezim ve şedde işaretlerine dikkat edilerek okunur. Bu çalışmalar öğrencilerin okuma becerilerini hızla geliştirir.","highlightWords":["cezim ve şedde işaretlerine","okuma becerilerini"]},{"label":"Öz Değerlendirme Süreci","text":"Öğrenciler karekodları kullanarak öz değerlendirme formlarını doldururlar. Bu sayede kendi öğrenme durumlarını ve başarılarını denetleme fırsatı bulurlar.","highlightWords":["öz değerlendirme formlarını","kendi öğrenme durumlarını"]},{"label":"Telaffuz Hassasiyeti","text":"Cezim ve şedde içeren kelimeler telaffuz edilirken harflerin mahreçlerine dikkat edilir. Yanlış okumalardan kaçınmak için öğretmen uyarıları dikkate alınmalıdır.","highlightWords":["mahreçlerine dikkat edilir","öğretmen uyarıları"]}]},{"title":"4. Kontrol Noktası ve Değerlendirme","subtitle":"Öğrenilen bilgilerin pekiştirilmesi ve işaretlerin ayırt edilmesi.","themeColor":"amber","items":[{"label":"Doğru Yanlış Yönlendirmeleri","text":"Kontrol noktasında yer alan ifadelerin doğru veya yanlış olma durumuna göre oklar takip edilir. Bu çalışma bilgilerin kalıcı olmasını sağlar.","highlightWords":["doğru veya yanlış olma","bilgilerin kalıcı olmasını"]},{"label":"İşaretlerin Sınıflandırılması","text":"Kelimelerdeki işaretlere göre cezimli olanlara C, şeddeli olanlara Ş, her ikisinin birlikte kullanıldığı durumlara ise CŞ harfleri yazılır.","highlightWords":["C, şeddeli olanlara Ş","CŞ harfleri yazılır"]},{"label":"Cevap Anahtarı Kontrolü","text":"Öğrenciler karekod yardımıyla kontrol noktasının cevap anahtarına ulaşabilirler. Böylece yaptıkları çalışmaları kendileri denetleme imkânı elde ederler.","highlightWords":["cevap anahtarına","kendileri denetleme imkânı"]},{"label":"Kur'an Okuma Bilinci","text":"Kur'an-ı Kerim'i kurallarına uygun ve güzel bir şekilde okumak her Müslümanın vazifesidir. Cezim ve şedde kuralları bu vazifenin doğru yerine getirilmesini sağlar.","highlightWords":["kurallarına uygun","Müslümanın vazifesidir"]}]}],"comparisonTable":{"title":"Cezim ve Şedde İşaretlerinin Karşılaştırılması","headers":["Özellik","Cezim","Şedde"],"rows":[["İşaret Şekli","Yuvarlak ve küçük bir daire şeklindedir.","Ters m harfine benzer."],["Yazıldığı Yer","Harflerin üzerine yazılır.","Harflerin üzerine yazılır."],["Temel Görevi","Harfi harekesiz okutur ve öncekine bağlar.","Harfin iki defa okunmasını sağlar."],["Kelime Başında Bulunma","Kelime başında bulunabilir.","Kelime başında asla bulunmaz."]]},"criticalPoints":[{"title":"Cezim ve Şedde Farkı","description":"Cezim harfi sadece bir kez ve hareketsiz okuturken, şedde harfi biri cezimli diğeri harekeli olmak üzere iki kez okutur."},{"title":"Kelime Başı Durumu","description":"Cezimli harfler kelime başında yer alabilirken, şeddeli harfler kelimenin başında kesinlikle bulunmaz."},{"title":"Hareke Birlikteliği","description":"Şeddeli harfler üzerinde mutlaka üstün, esre veya ötre harekesinden biri de bulunur."},{"title":"Sakin Harf Tanımı","description":"Cezim işareti alan harfler sakin harf olarak adlandırılır ve tek başına seslendirilemez."}],"notebookNotes":[{"groupTitle":"Cezim İşareti Notları","points":["Cezim harfin üstüne konulan yuvarlak ve küçük bir işarettir.","Cezimli harfler sakin harf olarak da ifade edilir ve harekesiz okunur.","Cezimli harf tek başına okunmaz, kendinden önceki harfe bağlanır."]},{"groupTitle":"Şedde İşareti Notları","points":["Şedde işareti ters m harfine benzer ve harfin üzerine yazılır.","Şeddeli harf iki defa okunur; birincisi cezimli, ikincisi kendi harekesi iledir.","Şeddeli harfler kelimenin başında asla bulunmaz."]},{"groupTitle":"Okuma ve Uygulama Notları","points":["Kur'an harflerini kurallarına uygun okumak doğru telaffuz için çok önemlidir.","Cezim ve şedde kurallarına dikkat etmek Kur'an okumayı akıcı hale getirir."]}],"footerQuote":"Cezim ve şedde kurallarını öğrenmek, Kur'an-ı Kerim'i doğru ve güzel okumanın anahtarıdır."}</script>
+</body>
+</html>

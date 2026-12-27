@@ -1,0 +1,365 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "unit",
+    "header": {
+      "grade": "7. Sınıf",
+      "courseTitle": "Din Kültürü ve Ahlak Bilgisi",
+      "unitTitle": "1.ÜNİTE – Melek ve Ahiret İnancı",
+      "title": "1.ÜNİTE – Melek ve Ahiret İnancı",
+      "subtitle": "Varlıklar âleminden ahiret hayatının aşamalarına uzanan inanç esasları özeti.",
+      "mottoOrQuote": {
+        "label": "Yüce Yaratıcının Mesajı",
+        "text": "O, hanginizin daha güzel amel yapacağını sınamak için ölümü ve hayatı yaratandır. O, mutlak güç sahibidir, çok bağışlayandır.",
+        "source": "Mülk suresi, 2. ayet"
+      }
+    },
+    "concepts": [
+      {
+        "term": "Âlem",
+        "definition": "Allah'ın yarattığı, duyu organları ve akılla bilinebilen veya var olduğu düşünülebilen bütün varlıklara verilen genel addır.",
+        "highlightKeyword": "bütün varlıklara",
+        "color": "amber"
+      },
+      {
+        "term": "Gayb",
+        "definition": "Sözlükte görünmez âlem, göz önünde olmayan ve nerede olduğu bilinmeyen anlamlarına gelen, duyu organlarıyla algılanamayan varlık alanıdır.",
+        "highlightKeyword": "görünmez âlem",
+        "color": "emerald"
+      },
+      {
+        "term": "Melek",
+        "definition": "Nurdan yaratılmış, iradeleri bulunmayan, yeme içme gibi ihtiyaçları olmayan ve Allah'ın emirlerine itaat eden soyut varlıklardır.",
+        "highlightKeyword": "nurdan yaratılmış",
+        "color": "sky"
+      },
+      {
+        "term": "Cin",
+        "definition": "Yalın ateşten yaratılmış, insanların aksine gözle görülemeyen, sorumluluk sahibi olan ve inananları ile inkâr edenleri bulunan varlıklardır.",
+        "highlightKeyword": "yalın ateşten",
+        "color": "rose"
+      },
+      {
+        "term": "Şeytan",
+        "definition": "Cinlerden olan, Allah'ın emrine isyan ederek büyüklük tasladığı için rahmetten kovulan ve insanlığa kıyamete kadar düşman olan varlıktır.",
+        "highlightKeyword": "isyan ederek",
+        "color": "violet"
+      },
+      {
+        "term": "Dört Büyük Melek",
+        "definition": "Cebrail, Azrail, Mikâil ve İsrafil adlı, Kur'an ve hadislerde özel görevlerle belirtilen en önemli melekler topluluğudur.",
+        "highlightKeyword": "Cebrail, Azrail, Mikâil ve İsrafil",
+        "color": "orange"
+      },
+      {
+        "term": "Ahiret",
+        "definition": "Dünya hayatının sona ermesiyle başlayan, sonu olmayan ve insanların yaptıklarının hesabını vereceği ebedî hayat merhalesidir.",
+        "highlightKeyword": "ebedî hayat",
+        "color": "amber"
+      },
+      {
+        "term": "Ölüm",
+        "definition": "İnsan için bir yok oluş değil, dünya hayatının son bulması ve berzah denilen yeni kabir hayatının başlangıcıdır.",
+        "highlightKeyword": "başlangıcıdır",
+        "color": "emerald"
+      },
+      {
+        "term": "Kıyamet",
+        "definition": "Kâinattaki her şeyin son bulması, düzenin bozulması ve İsrafil'in sura ilk defa üflemesiyle gerçekleşecek olan büyük olaydır.",
+        "highlightKeyword": "sura ilk defa",
+        "color": "sky"
+      },
+      {
+        "term": "Baas",
+        "definition": "Kıyametten sonra İsrafil'in sura ikinci defa üflemesiyle birlikte insanların Allah tarafından yeniden diriltilmesi olayıdır.",
+        "highlightKeyword": "yeniden diriltilmesi",
+        "color": "rose"
+      },
+      {
+        "term": "Mahşer",
+        "definition": "Tüm insanların yeniden diriltildikten sonra dünyada yaptıklarının hesabını vermek üzere toplandıkları büyük buluşma yeridir.",
+        "highlightKeyword": "büyük buluşma yeridir",
+        "color": "violet"
+      },
+      {
+        "term": "Mizan",
+        "definition": "İnsanların dünya hayatındaki günah ve sevaplarının, iyilik ve kötülüklerinin adaletle tartılacağı manevi bir terazidir.",
+        "highlightKeyword": "manevi bir terazidir",
+        "color": "orange"
+      },
+      {
+        "term": "Cennet",
+        "definition": "İman edip salih amel işleyen müminlerin ahiret hayatında ebedî olarak kalacakları mükâfat ve mutluluk yurdudur.",
+        "highlightKeyword": "mükâfat ve mutluluk",
+        "color": "amber"
+      },
+      {
+        "term": "Cehennem",
+        "definition": "İslam inanç esaslarını inkâr edenlerin ve günahkar olanların ahirette cezalarını çekecekleri azap yeridir.",
+        "highlightKeyword": "cezalarını çekecekleri",
+        "color": "emerald"
+      },
+      {
+        "term": "Muavvizeteyn",
+        "definition": "Her türlü kötülüğün şerrinden Allah'a sığınmak amacıyla okunan Felak ve Nâs surelerine verilen ortak addır.",
+        "highlightKeyword": "Felak ve Nâs surelerine",
+        "color": "sky"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Varlıklar Âlemi ve Gayb Bilgisi",
+        "subtitle": "Kâinattaki görünen ve görünmeyen varlıkların sınıflandırılması.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "Görülebilen Varlıklar",
+            "text": "Kâinatta yer alan güneş, ay, yıldızlar, bitkiler, dağlar ve hayvanlar duyu organlarımızla kolayca algılayabildiğimiz varlıklardır. Bunların dışında mikroskopla görülebilen mikroorganizmalar da bu gruba dâhildir.",
+            "highlightWords": [
+              "duyu organlarımızla",
+              "mikroorganizmalar"
+            ]
+          },
+          {
+            "label": "Gayb Âlemi",
+            "text": "Duyularla veya teknolojik aletlerle algılanamayan, varlığı sadece ayet and hadislerle bilinen alana gayb denir. Melek, cin ve şeytan bu gruba giren başlıca varlıklardır.",
+            "highlightWords": [
+              "Melek, cin ve şeytan"
+            ]
+          },
+          {
+            "label": "Meleklerin Özellikleri",
+            "text": "Nurdan yaratılmış olan meleklerin yeme, içme, uyuma gibi fiziki ihtiyaçları ve cinsiyetleri yoktur. Allah'ın emirlerine kesinlikle itaat ederler ve iradeleri bulunmaz.",
+            "highlightWords": [
+              "Nurdan yaratılmış",
+              "iradeleri bulunmaz"
+            ]
+          },
+          {
+            "label": "Cinler ve Şeytan",
+            "text": "Yalın ateşten yaratılmış olan cinler de insanlar gibi ibadet etmekle yükümlüdür ve onların da iyileri ile kötülük yapanları vardır. Şeytan ise cinlerden olup isyan etmiştir.",
+            "highlightWords": [
+              "Yalın ateşten",
+              "isyan etmiştir"
+            ]
+          },
+          {
+            "label": "Dört Büyük Melek",
+            "text": "Vahiy getiren Cebrail, ölüm olaylarıyla görevli Azrail, tabiat olaylarını yöneten Mikâil ve sura üfleyen İsrafil en bilinen büyük meleklerdir.",
+            "highlightWords": [
+              "Cebrail",
+              "Azrail",
+              "Mikâil",
+              "İsrafil"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Dünya ve Ahiret Hayatı",
+        "subtitle": "Dünya hayatının geçiciliği ve ebedi ahiret merhaleleri.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "Ahiret İnancının Yeri",
+            "text": "İslam'ın inanç esaslarından biri olan ahirete iman, dünya hayatının bir sonu olduğuna ve sonsuz bir hayatın başlayacağına inanmaktır. Bütün peygamberler bu gerçeği bildirmiştir.",
+            "highlightWords": [
+              "inanç esaslarından",
+              "sonsuz bir hayatın"
+            ]
+          },
+          {
+            "label": "Ölüm ve Berzah",
+            "text": "İnsanın dünya hayatının son bulması ölüm olarak adlandırılır ve bu olay yok oluş değil yeni bir alemin başlangıcıdır. Kabir hayatı olarak bilinen berzah dönemi ölümle başlar.",
+            "highlightWords": [
+              "yok oluş değil",
+              "berzah dönemi"
+            ]
+          },
+          {
+            "label": "Kıyamet ve Baas",
+            "text": "Dünya için takdir edilen sürenin dolmasıyla kâinatın düzeni bozulacak ve kıyamet kopacaktır. Sura ikinci kez üflenmesiyle de baas yani yeniden diriliş gerçekleşecektir.",
+            "highlightWords": [
+              "kâinatın düzeni",
+              "yeniden diriliş"
+            ]
+          },
+          {
+            "label": "Mahşer ve Mizan",
+            "text": "Diriltilen tüm insanların hesap vermek üzere bir araya geldikleri yere mahşer adı verilir. Amel defterlerinin verilmesinin ardından mizan adı verilen manevi terazide tartım yapılır.",
+            "highlightWords": [
+              "mahşer adı verilir",
+              "mizan adı verilen"
+            ]
+          },
+          {
+            "label": "Cennet ve Cehennem",
+            "text": "Hesap sonrasında müminler ebedi mutluluk yeri olan cennete, inkârcılar ve günahkarlar ise cehennem ateşine sevk edilecektir. Cennet, içinden ırmaklar akan mükâfat yurdudur.",
+            "highlightWords": [
+              "ebedi mutluluk",
+              "mükâfat yurdudur"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Melek ve Ahiret İnancının İnsana Kazandırdıkları",
+        "subtitle": "İnancın insan davranışlarına ve ahlaki gelişime olan olumlu etkileri.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Sorumluluk Bilinci",
+            "text": "Yaptığı her davranışın yazıcı melekler tarafından kaydedildiğini bilen insan, sorumluluk bilinciyle hareket eder. Yalandan, haksızlıktan ve kötülükten uzak durmaya özen gösterir.",
+            "highlightWords": [
+              "yazıcı melekler",
+              "sorumluluk bilinciyle"
+            ]
+          },
+          {
+            "label": "Ahlaki Değerler",
+            "text": "Melek ve ahiret inancı insanın doğruluk, yardımseverlik, merhamet ve adalet gibi güzel ahlak özelliklerini kazanmasını sağlar. Toplumda güven ve huzur ortamı pekişir.",
+            "highlightWords": [
+              "doğruluk, yardımseverlik",
+              "güven ve huzur"
+            ]
+          },
+          {
+            "label": "Musibetlere Sabır",
+            "text": "Dünyanın bir imtihan yeri olduğunu bilen mümin, başına gelen zorluklar karşısında ümitsizliğe kapılmaz. Sabırla mücadele ederek olayların üstesinden gelmeye çalışır.",
+            "highlightWords": [
+              "imtihan yeri",
+              "sabırla mücadele"
+            ]
+          },
+          {
+            "label": "Huzur ve Güven",
+            "text": "Ölümün son olmadığını ve sevdikleriyle ahirette yeniden buluşacağını bilen insan, yok olma korkusundan kurtulur. Bu inanç ruhsal olarak güçlü ve huzurlu olmasını sağlar.",
+            "highlightWords": [
+              "yok olma korkusundan",
+              "ruhsal olarak güçlü"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Bir Sure Öğreniyorum: Nâs Suresi",
+        "subtitle": "Kötülüklerden korunmak için okunan Nâs suresinin anlamı ve önemi.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "Nâs Suresinin Özellikleri",
+            "text": "Adını içerisinde geçen insan anlamına gelen nâs kelimesinden alan Nâs suresi namazlarda okunan kısa surelerdendir. Felak suresiyle birlikte Muavvizeteyn olarak anılır.",
+            "highlightWords": [
+              "insan anlamına gelen",
+              "Muavvizeteyn"
+            ]
+          },
+          {
+            "label": "Surenin İçeriği ve Mesajı",
+            "text": "Surede insanların kalplerine vesvese veren sinsi vesvesecinin ve cinlerin şerrinden sadece insanların Rabbi, Meliki ve İlahı olan Allah'a sığınılması gerektiği bildirilir.",
+            "highlightWords": [
+              "vesvese veren",
+              "Allah'a sığınılması"
+            ]
+          },
+          {
+            "label": "Peygamberimizin Uygulaması",
+            "text": "Hz. Muhammed her gece yatmadan önce Felak ve Nâs surelerini okuyarak Allah'a sığınmıştır. Ayrıca bu iki surenin her namazdan sonra okunmasını tavsiye etmiştir.",
+            "highlightWords": [
+              "her gece",
+              "okunmasını tavsiye"
+            ]
+          },
+          {
+            "label": "Kötülükten Korunma Yolu",
+            "text": "Yüce Allah, Nâs suresi vesilesiyle kullarına her türlü içsel ve dışsal kötü fısıltılara karşı kendisine sığınmalarını öğretmektedir. Bu sure manevi bir koruma kalkanı işlevi görür.",
+            "highlightWords": [
+              "kötü fısıltılara",
+              "koruma kalkanı"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Melekler ve Cinler Karşılaştırma Tablosu",
+      "headers": [
+        "Ölçüt",
+        "Melekler",
+        "Cinler"
+      ],
+      "rows": [
+        [
+          "Yaratılış Maddesi",
+          "Nurdan yaratılmış soyut varlıklardır.",
+          "Yalın ateşten yaratılmış varlıklardır."
+        ],
+        [
+          "Gözle Görülme",
+          "Normal şartlarda gözle görülmezler.",
+          "Normal şartlarda gözle görülmezler."
+        ],
+        [
+          "İrade ve Sorumluluk",
+          "İradeleri yoktur, sadece emre itaat ederler.",
+          "İradeleri vardır, sorumluluk taşırlar."
+        ],
+        [
+          "Yeme ve İçme",
+          "Yeme, içme ve uyuma ihtiyaçları yoktur.",
+          "Yeme, içme ve çoğalma özellikleri vardır."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "Gayb Bilgisi Ayrımı",
+        "description": "Gaybın anahtarları yalnızca Allah katındadır ve insanlar gaybı kesin olarak bilemezler; ancak peygamberler Allah'ın bildirdiği kadarıyla gaipten haberdar olabilirler."
+      },
+      {
+        "title": "Ölümün Mahiyeti",
+        "description": "Ölüm asla bir yok oluş veya son bulma değildir; aksine dünya hayatından ahiret hayatına geçişi sağlayan yeni ve sonsuz bir merhalenin başlangıcıdır."
+      },
+      {
+        "title": "Kıyamet ve Baas Farkı",
+        "description": "Kıyamet kâinattaki düzenin son bulması ve her şeyin yok olmasıdır; baas ise sura ikinci kez üflenmesiyle insanların yeniden diriltilmesi olayıdır."
+      },
+      {
+        "title": "Muavvizeteyn Kavramı",
+        "description": "Muavvizeteyn tabiri sadece Nâs suresini değil, hem Felak hem de Nâs surelerini ifade eden ortak bir koruma ve sığınma duaları adıdır."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Varlıklar Âlemi Notları",
+        "points": [
+          "Allah'ın yarattığı her şeyin genel ad٠ına âlem denir.",
+          "Gözle görülemeyen melek, cin ve şeytan gayb âlemine dâhildir.",
+          "Melekler nurdan yaratılmış olup yeme ve içme gibi ihtiyaçları yoktur."
+        ]
+      },
+      {
+        "groupTitle": "Ahiret Aşamaları Notları",
+        "points": [
+          "Ahiret hayatı ölümle başlayıp ebediyen devam eden sonsuz hayattır.",
+          "Kıyamet kopması, baas diriliş, mahşer toplanma ve mizan tartı yeridir.",
+          "Hesap sonrasında müminler cennete, inkârcılar ise cehenneme gidecektir."
+        ]
+      },
+      {
+        "groupTitle": "İnanç ve Sure Notları",
+        "points": [
+          "Melek ve ahiret inancı insana sorumluluk ve adalet bilinci kazandırır.",
+          "Felak ve Nâs surelerine sığınma anlamında Muavvizeteyn denir.",
+          "Nâs suresi vesvese veren kötülerin şerrinden Allah'a sığınmayı öğretir."
+        ]
+      }
+    ],
+    "footerQuote": "Melek ve ahiret inancı, insanın dünya hayatını anlamlı kılan en sağlam erdem pusulasıdır."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>1.ÜNİTE – Melek ve Ahiret İnancı — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 7. Sınıf<br/>Din Kültürü ve Ahlak Bilgisi</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">1.ÜNİTE – Melek ve Ahiret İnancı</div>\n        <div class=\"subtitle-banner\">✨ Varlıklar âleminden ahiret hayatının aşamalarına uzanan inanç esasları özeti.</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Yüce Yaratıcının Mesajı:</strong> “O, hanginizin daha güzel amel yapacağını sınamak için ölümü ve hayatı yaratandır. O, mutlak güç sahibidir, çok bağışlayandır.” <em>(Mülk suresi, 2. ayet)</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">15 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Âlem</span>\n                <div>Allah&#39;ın yarattığı, duyu organları ve akılla bilinebilen veya var olduğu düşünülebilen <mark>bütün varlıklara</mark> verilen genel addır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Gayb</span>\n                <div>Sözlükte <mark>görünmez âlem</mark>, göz önünde olmayan ve nerede olduğu bilinmeyen anlamlarına gelen, duyu organlarıyla algılanamayan varlık alanıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Melek</span>\n                <div><mark>Nurdan yaratılmış</mark>, iradeleri bulunmayan, yeme içme gibi ihtiyaçları olmayan ve Allah&#39;ın emirlerine itaat eden soyut varlıklardır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Cin</span>\n                <div><mark>Yalın ateşten</mark> yaratılmış, insanların aksine gözle görülemeyen, sorumluluk sahibi olan ve inananları ile inkâr edenleri bulunan varlıklardır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Şeytan</span>\n                <div>Cinlerden olan, Allah&#39;ın emrine <mark>isyan ederek</mark> büyüklük tasladığı için rahmetten kovulan ve insanlığa kıyamete kadar düşman olan varlıktır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Dört Büyük Melek</span>\n                <div><mark>Cebrail, Azrail, Mikâil ve İsrafil</mark> adlı, Kur&#39;an ve hadislerde özel görevlerle belirtilen en önemli melekler topluluğudur.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Ahiret</span>\n                <div>Dünya hayatının sona ermesiyle başlayan, sonu olmayan ve insanların yaptıklarının hesabını vereceği <mark>ebedî hayat</mark> merhalesidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Ölüm</span>\n                <div>İnsan için bir yok oluş değil, dünya hayatının son bulması ve berzah denilen yeni kabir hayatının <mark>başlangıcıdır</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Kıyamet</span>\n                <div>Kâinattaki her şeyin son bulması, düzenin bozulması ve İsrafil&#39;in <mark>sura ilk defa</mark> üflemesiyle gerçekleşecek olan büyük olaydır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Baas</span>\n                <div>Kıyametten sonra İsrafil&#39;in sura ikinci defa üflemesiyle birlikte insanların Allah tarafından <mark>yeniden diriltilmesi</mark> olayıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Mahşer</span>\n                <div>Tüm insanların yeniden diriltildikten sonra dünyada yaptıklarının hesabını vermek üzere toplandıkları <mark>büyük buluşma yeridir</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Mizan</span>\n                <div>İnsanların dünya hayatındaki günah ve sevaplarının, iyilik ve kötülüklerinin adaletle tartılacağı <mark>manevi bir terazidir</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Cennet</span>\n                <div>İman edip salih amel işleyen müminlerin ahiret hayatında ebedî olarak kalacakları <mark>mükâfat ve mutluluk</mark> yurdudur.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Cehennem</span>\n                <div>İslam inanç esaslarını inkâr edenlerin ve günahkar olanların ahirette <mark>cezalarını çekecekleri</mark> azap yeridir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Muavvizeteyn</span>\n                <div>Her türlü kötülüğün şerrinden Allah&#39;a sığınmak amacıyla okunan <mark>Felak ve Nâs surelerine</mark> verilen ortak addır.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. Varlıklar Âlemi ve Gayb Bilgisi</div>\n        <p class=\"sec-sub\">Kâinattaki görünen ve görünmeyen varlıkların sınıflandırılması.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>Görülebilen Varlıklar:</strong> Kâinatta yer alan güneş, ay, yıldızlar, bitkiler, dağlar ve hayvanlar <mark>duyu organlarımızla</mark> kolayca algılayabildiğimiz varlıklardır. Bunların dışında mikroskopla görülebilen <mark>mikroorganizmalar</mark> da bu gruba dâhildir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>Gayb Âlemi:</strong> Duyularla veya teknolojik aletlerle algılanamayan, varlığı sadece ayet and hadislerle bilinen alana gayb denir. <mark>Melek, cin ve şeytan</mark> bu gruba giren başlıca varlıklardır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Meleklerin Özellikleri:</strong> <mark>Nurdan yaratılmış</mark> olan meleklerin yeme, içme, uyuma gibi fiziki ihtiyaçları ve cinsiyetleri yoktur. Allah&#39;ın emirlerine kesinlikle itaat ederler ve <mark>iradeleri bulunmaz</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Cinler ve Şeytan:</strong> <mark>Yalın ateşten</mark> yaratılmış olan cinler de insanlar gibi ibadet etmekle yükümlüdür ve onların da iyileri ile kötülük yapanları vardır. Şeytan ise cinlerden olup <mark>isyan etmiştir</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">5</div>\n                <div class=\"list-content\"><strong>Dört Büyük Melek:</strong> Vahiy getiren <mark>Cebrail</mark>, ölüm olaylarıyla görevli <mark>Azrail</mark>, tabiat olaylarını yöneten <mark>Mikâil</mark> ve sura üfleyen <mark>İsrafil</mark> en bilinen büyük meleklerdir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. Dünya ve Ahiret Hayatı</div>\n        <p class=\"sec-sub\">Dünya hayatının geçiciliği ve ebedi ahiret merhaleleri.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>Ahiret İnancının Yeri:</strong> İslam&#39;ın <mark>inanç esaslarından</mark> biri olan ahirete iman, dünya hayatının bir sonu olduğuna ve <mark>sonsuz bir hayatın</mark> başlayacağına inanmaktır. Bütün peygamberler bu gerçeği bildirmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>Ölüm ve Berzah:</strong> İnsanın dünya hayatının son bulması ölüm olarak adlandırılır ve bu olay <mark>yok oluş değil</mark> yeni bir alemin başlangıcıdır. Kabir hayatı olarak bilinen <mark>berzah dönemi</mark> ölümle başlar.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>Kıyamet ve Baas:</strong> Dünya için takdir edilen sürenin dolmasıyla <mark>kâinatın düzeni</mark> bozulacak ve kıyamet kopacaktır. Sura ikinci kez üflenmesiyle de baas yani <mark>yeniden diriliş</mark> gerçekleşecektir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>Mahşer ve Mizan:</strong> Diriltilen tüm insanların hesap vermek üzere bir araya geldikleri yere <mark>mahşer adı verilir</mark>. Amel defterlerinin verilmesinin ardından <mark>mizan adı verilen</mark> manevi terazide tartım yapılır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">5</div>\n                <div class=\"list-content\"><strong>Cennet ve Cehennem:</strong> Hesap sonrasında müminler <mark>ebedi mutluluk</mark> yeri olan cennete, inkârcılar ve günahkarlar ise cehennem ateşine sevk edilecektir. Cennet, içinden ırmaklar akan <mark>mükâfat yurdudur</mark>.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. Melek ve Ahiret İnancının İnsana Kazandırdıkları</div>\n        <p class=\"sec-sub\">İnancın insan davranışlarına ve ahlaki gelişime olan olumlu etkileri.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>Sorumluluk Bilinci:</strong> Yaptığı her davranışın <mark>yazıcı melekler</mark> tarafından kaydedildiğini bilen insan, <mark>sorumluluk bilinciyle</mark> hareket eder. Yalandan, haksızlıktan ve kötülükten uzak durmaya özen gösterir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Ahlaki Değerler:</strong> Melek ve ahiret inancı insanın <mark>doğruluk, yardımseverlik</mark>, merhamet ve adalet gibi güzel ahlak özelliklerini kazanmasını sağlar. Toplumda <mark>güven ve huzur</mark> ortamı pekişir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>Musibetlere Sabır:</strong> Dünyanın bir <mark>imtihan yeri</mark> olduğunu bilen mümin, başına gelen zorluklar karşısında ümitsizliğe kapılmaz. <mark>Sabırla mücadele</mark> ederek olayların üstesinden gelmeye çalışır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>Huzur ve Güven:</strong> Ölümün son olmadığını ve sevdikleriyle ahirette yeniden buluşacağını bilen insan, <mark>yok olma korkusundan</mark> kurtulur. Bu inanç <mark>ruhsal olarak güçlü</mark> ve huzurlu olmasını sağlar.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. Bir Sure Öğreniyorum: Nâs Suresi</div>\n        <p class=\"sec-sub\">Kötülüklerden korunmak için okunan Nâs suresinin anlamı ve önemi.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>Nâs Suresinin Özellikleri:</strong> Adını içerisinde geçen <mark>insan anlamına gelen</mark> nâs kelimesinden alan Nâs suresi namazlarda okunan kısa surelerdendir. Felak suresiyle birlikte <mark>Muavvizeteyn</mark> olarak anılır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Surenin İçeriği ve Mesajı:</strong> Surede insanların kalplerine <mark>vesvese veren</mark> sinsi vesvesecinin ve cinlerin şerrinden sadece insanların Rabbi, Meliki ve İlahı olan <mark>Allah&#39;a sığınılması</mark> gerektiği bildirilir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Peygamberimizin Uygulaması:</strong> Hz. Muhammed <mark>her gece</mark> yatmadan önce Felak ve Nâs surelerini okuyarak Allah&#39;a sığınmıştır. Ayrıca bu iki surenin her namazdan sonra <mark>okunmasını tavsiye</mark> etmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>Kötülükten Korunma Yolu:</strong> Yüce Allah, Nâs suresi vesilesiyle kullarına her türlü içsel ve dışsal <mark>kötü fısıltılara</mark> karşı kendisine sığınmalarını öğretmektedir. Bu sure manevi bir <mark>koruma kalkanı</mark> işlevi görür.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 Melekler ve Cinler Karşılaştırma Tablosu</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>Ölçüt</th><th>Melekler</th><th>Cinler</th></tr></thead>\n              <tbody><tr><td>Yaratılış Maddesi</td><td>Nurdan yaratılmış soyut varlıklardır.</td><td>Yalın ateşten yaratılmış varlıklardır.</td></tr><tr><td>Gözle Görülme</td><td>Normal şartlarda gözle görülmezler.</td><td>Normal şartlarda gözle görülmezler.</td></tr><tr><td>İrade ve Sorumluluk</td><td>İradeleri yoktur, sadece emre itaat ederler.</td><td>İradeleri vardır, sorumluluk taşırlar.</td></tr><tr><td>Yeme ve İçme</td><td>Yeme, içme ve uyuma ihtiyaçları yoktur.</td><td>Yeme, içme ve çoğalma özellikleri vardır.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>Gayb Bilgisi Ayrımı:</strong> Gaybın anahtarları yalnızca Allah katındadır ve insanlar gaybı kesin olarak bilemezler; ancak peygamberler Allah&#39;ın bildirdiği kadarıyla gaipten haberdar olabilirler.</div><div class=\"trap-card\"><strong>Ölümün Mahiyeti:</strong> Ölüm asla bir yok oluş veya son bulma değildir; aksine dünya hayatından ahiret hayatına geçişi sağlayan yeni ve sonsuz bir merhalenin başlangıcıdır.</div><div class=\"trap-card\"><strong>Kıyamet ve Baas Farkı:</strong> Kıyamet kâinattaki düzenin son bulması ve her şeyin yok olmasıdır; baas ise sura ikinci kez üflenmesiyle insanların yeniden diriltilmesi olayıdır.</div><div class=\"trap-card\"><strong>Muavvizeteyn Kavramı:</strong> Muavvizeteyn tabiri sadece Nâs suresini değil, hem Felak hem de Nâs surelerini ifade eden ortak bir koruma ve sığınma duaları adıdır.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“Melek ve ahiret inancı, insanın dünya hayatını anlamlı kılan en sağlam erdem pusulasıdır.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"unit\",\"header\":{\"grade\":\"7. Sınıf\",\"courseTitle\":\"Din Kültürü ve Ahlak Bilgisi\",\"unitTitle\":\"1.ÜNİTE – Melek ve Ahiret İnancı\",\"title\":\"1.ÜNİTE – Melek ve Ahiret İnancı\",\"subtitle\":\"Varlıklar âleminden ahiret hayatının aşamalarına uzanan inanç esasları özeti.\",\"mottoOrQuote\":{\"label\":\"Yüce Yaratıcının Mesajı\",\"text\":\"O, hanginizin daha güzel amel yapacağını sınamak için ölümü ve hayatı yaratandır. O, mutlak güç sahibidir, çok bağışlayandır.\",\"source\":\"Mülk suresi, 2. ayet\"}},\"concepts\":[{\"term\":\"Âlem\",\"definition\":\"Allah'ın yarattığı, duyu organları ve akılla bilinebilen veya var olduğu düşünülebilen bütün varlıklara verilen genel addır.\",\"highlightKeyword\":\"bütün varlıklara\",\"color\":\"amber\"},{\"term\":\"Gayb\",\"definition\":\"Sözlükte görünmez âlem, göz önünde olmayan ve nerede olduğu bilinmeyen anlamlarına gelen, duyu organlarıyla algılanamayan varlık alanıdır.\",\"highlightKeyword\":\"görünmez âlem\",\"color\":\"emerald\"},{\"term\":\"Melek\",\"definition\":\"Nurdan yaratılmış, iradeleri bulunmayan, yeme içme gibi ihtiyaçları olmayan ve Allah'ın emirlerine itaat eden soyut varlıklardır.\",\"highlightKeyword\":\"nurdan yaratılmış\",\"color\":\"sky\"},{\"term\":\"Cin\",\"definition\":\"Yalın ateşten yaratılmış, insanların aksine gözle görülemeyen, sorumluluk sahibi olan ve inananları ile inkâr edenleri bulunan varlıklardır.\",\"highlightKeyword\":\"yalın ateşten\",\"color\":\"rose\"},{\"term\":\"Şeytan\",\"definition\":\"Cinlerden olan, Allah'ın emrine isyan ederek büyüklük tasladığı için rahmetten kovulan ve insanlığa kıyamete kadar düşman olan varlıktır.\",\"highlightKeyword\":\"isyan ederek\",\"color\":\"violet\"},{\"term\":\"Dört Büyük Melek\",\"definition\":\"Cebrail, Azrail, Mikâil ve İsrafil adlı, Kur'an ve hadislerde özel görevlerle belirtilen en önemli melekler topluluğudur.\",\"highlightKeyword\":\"Cebrail, Azrail, Mikâil ve İsrafil\",\"color\":\"orange\"},{\"term\":\"Ahiret\",\"definition\":\"Dünya hayatının sona ermesiyle başlayan, sonu olmayan ve insanların yaptıklarının hesabını vereceği ebedî hayat merhalesidir.\",\"highlightKeyword\":\"ebedî hayat\",\"color\":\"amber\"},{\"term\":\"Ölüm\",\"definition\":\"İnsan için bir yok oluş değil, dünya hayatının son bulması ve berzah denilen yeni kabir hayatının başlangıcıdır.\",\"highlightKeyword\":\"başlangıcıdır\",\"color\":\"emerald\"},{\"term\":\"Kıyamet\",\"definition\":\"Kâinattaki her şeyin son bulması, düzenin bozulması ve İsrafil'in sura ilk defa üflemesiyle gerçekleşecek olan büyük olaydır.\",\"highlightKeyword\":\"sura ilk defa\",\"color\":\"sky\"},{\"term\":\"Baas\",\"definition\":\"Kıyametten sonra İsrafil'in sura ikinci defa üflemesiyle birlikte insanların Allah tarafından yeniden diriltilmesi olayıdır.\",\"highlightKeyword\":\"yeniden diriltilmesi\",\"color\":\"rose\"},{\"term\":\"Mahşer\",\"definition\":\"Tüm insanların yeniden diriltildikten sonra dünyada yaptıklarının hesabını vermek üzere toplandıkları büyük buluşma yeridir.\",\"highlightKeyword\":\"büyük buluşma yeridir\",\"color\":\"violet\"},{\"term\":\"Mizan\",\"definition\":\"İnsanların dünya hayatındaki günah ve sevaplarının, iyilik ve kötülüklerinin adaletle tartılacağı manevi bir terazidir.\",\"highlightKeyword\":\"manevi bir terazidir\",\"color\":\"orange\"},{\"term\":\"Cennet\",\"definition\":\"İman edip salih amel işleyen müminlerin ahiret hayatında ebedî olarak kalacakları mükâfat ve mutluluk yurdudur.\",\"highlightKeyword\":\"mükâfat ve mutluluk\",\"color\":\"amber\"},{\"term\":\"Cehennem\",\"definition\":\"İslam inanç esaslarını inkâr edenlerin ve günahkar olanların ahirette cezalarını çekecekleri azap yeridir.\",\"highlightKeyword\":\"cezalarını çekecekleri\",\"color\":\"emerald\"},{\"term\":\"Muavvizeteyn\",\"definition\":\"Her türlü kötülüğün şerrinden Allah'a sığınmak amacıyla okunan Felak ve Nâs surelerine verilen ortak addır.\",\"highlightKeyword\":\"Felak ve Nâs surelerine\",\"color\":\"sky\"}],\"sections\":[{\"title\":\"1. Varlıklar Âlemi ve Gayb Bilgisi\",\"subtitle\":\"Kâinattaki görünen ve görünmeyen varlıkların sınıflandırılması.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"Görülebilen Varlıklar\",\"text\":\"Kâinatta yer alan güneş, ay, yıldızlar, bitkiler, dağlar ve hayvanlar duyu organlarımızla kolayca algılayabildiğimiz varlıklardır. Bunların dışında mikroskopla görülebilen mikroorganizmalar da bu gruba dâhildir.\",\"highlightWords\":[\"duyu organlarımızla\",\"mikroorganizmalar\"]},{\"label\":\"Gayb Âlemi\",\"text\":\"Duyularla veya teknolojik aletlerle algılanamayan, varlığı sadece ayet and hadislerle bilinen alana gayb denir. Melek, cin ve şeytan bu gruba giren başlıca varlıklardır.\",\"highlightWords\":[\"Melek, cin ve şeytan\"]},{\"label\":\"Meleklerin Özellikleri\",\"text\":\"Nurdan yaratılmış olan meleklerin yeme, içme, uyuma gibi fiziki ihtiyaçları ve cinsiyetleri yoktur. Allah'ın emirlerine kesinlikle itaat ederler ve iradeleri bulunmaz.\",\"highlightWords\":[\"Nurdan yaratılmış\",\"iradeleri bulunmaz\"]},{\"label\":\"Cinler ve Şeytan\",\"text\":\"Yalın ateşten yaratılmış olan cinler de insanlar gibi ibadet etmekle yükümlüdür ve onların da iyileri ile kötülük yapanları vardır. Şeytan ise cinlerden olup isyan etmiştir.\",\"highlightWords\":[\"Yalın ateşten\",\"isyan etmiştir\"]},{\"label\":\"Dört Büyük Melek\",\"text\":\"Vahiy getiren Cebrail, ölüm olaylarıyla görevli Azrail, tabiat olaylarını yöneten Mikâil ve sura üfleyen İsrafil en bilinen büyük meleklerdir.\",\"highlightWords\":[\"Cebrail\",\"Azrail\",\"Mikâil\",\"İsrafil\"]}]},{\"title\":\"2. Dünya ve Ahiret Hayatı\",\"subtitle\":\"Dünya hayatının geçiciliği ve ebedi ahiret merhaleleri.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"Ahiret İnancının Yeri\",\"text\":\"İslam'ın inanç esaslarından biri olan ahirete iman, dünya hayatının bir sonu olduğuna ve sonsuz bir hayatın başlayacağına inanmaktır. Bütün peygamberler bu gerçeği bildirmiştir.\",\"highlightWords\":[\"inanç esaslarından\",\"sonsuz bir hayatın\"]},{\"label\":\"Ölüm ve Berzah\",\"text\":\"İnsanın dünya hayatının son bulması ölüm olarak adlandırılır ve bu olay yok oluş değil yeni bir alemin başlangıcıdır. Kabir hayatı olarak bilinen berzah dönemi ölümle başlar.\",\"highlightWords\":[\"yok oluş değil\",\"berzah dönemi\"]},{\"label\":\"Kıyamet ve Baas\",\"text\":\"Dünya için takdir edilen sürenin dolmasıyla kâinatın düzeni bozulacak ve kıyamet kopacaktır. Sura ikinci kez üflenmesiyle de baas yani yeniden diriliş gerçekleşecektir.\",\"highlightWords\":[\"kâinatın düzeni\",\"yeniden diriliş\"]},{\"label\":\"Mahşer ve Mizan\",\"text\":\"Diriltilen tüm insanların hesap vermek üzere bir araya geldikleri yere mahşer adı verilir. Amel defterlerinin verilmesinin ardından mizan adı verilen manevi terazide tartım yapılır.\",\"highlightWords\":[\"mahşer adı verilir\",\"mizan adı verilen\"]},{\"label\":\"Cennet ve Cehennem\",\"text\":\"Hesap sonrasında müminler ebedi mutluluk yeri olan cennete, inkârcılar ve günahkarlar ise cehennem ateşine sevk edilecektir. Cennet, içinden ırmaklar akan mükâfat yurdudur.\",\"highlightWords\":[\"ebedi mutluluk\",\"mükâfat yurdudur\"]}]},{\"title\":\"3. Melek ve Ahiret İnancının İnsana Kazandırdıkları\",\"subtitle\":\"İnancın insan davranışlarına ve ahlaki gelişime olan olumlu etkileri.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Sorumluluk Bilinci\",\"text\":\"Yaptığı her davranışın yazıcı melekler tarafından kaydedildiğini bilen insan, sorumluluk bilinciyle hareket eder. Yalandan, haksızlıktan ve kötülükten uzak durmaya özen gösterir.\",\"highlightWords\":[\"yazıcı melekler\",\"sorumluluk bilinciyle\"]},{\"label\":\"Ahlaki Değerler\",\"text\":\"Melek ve ahiret inancı insanın doğruluk, yardımseverlik, merhamet ve adalet gibi güzel ahlak özelliklerini kazanmasını sağlar. Toplumda güven ve huzur ortamı pekişir.\",\"highlightWords\":[\"doğruluk, yardımseverlik\",\"güven ve huzur\"]},{\"label\":\"Musibetlere Sabır\",\"text\":\"Dünyanın bir imtihan yeri olduğunu bilen mümin, başına gelen zorluklar karşısında ümitsizliğe kapılmaz. Sabırla mücadele ederek olayların üstesinden gelmeye çalışır.\",\"highlightWords\":[\"imtihan yeri\",\"sabırla mücadele\"]},{\"label\":\"Huzur ve Güven\",\"text\":\"Ölümün son olmadığını ve sevdikleriyle ahirette yeniden buluşacağını bilen insan, yok olma korkusundan kurtulur. Bu inanç ruhsal olarak güçlü ve huzurlu olmasını sağlar.\",\"highlightWords\":[\"yok olma korkusundan\",\"ruhsal olarak güçlü\"]}]},{\"title\":\"4. Bir Sure Öğreniyorum: Nâs Suresi\",\"subtitle\":\"Kötülüklerden korunmak için okunan Nâs suresinin anlamı ve önemi.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"Nâs Suresinin Özellikleri\",\"text\":\"Adını içerisinde geçen insan anlamına gelen nâs kelimesinden alan Nâs suresi namazlarda okunan kısa surelerdendir. Felak suresiyle birlikte Muavvizeteyn olarak anılır.\",\"highlightWords\":[\"insan anlamına gelen\",\"Muavvizeteyn\"]},{\"label\":\"Surenin İçeriği ve Mesajı\",\"text\":\"Surede insanların kalplerine vesvese veren sinsi vesvesecinin ve cinlerin şerrinden sadece insanların Rabbi, Meliki ve İlahı olan Allah'a sığınılması gerektiği bildirilir.\",\"highlightWords\":[\"vesvese veren\",\"Allah'a sığınılması\"]},{\"label\":\"Peygamberimizin Uygulaması\",\"text\":\"Hz. Muhammed her gece yatmadan önce Felak ve Nâs surelerini okuyarak Allah'a sığınmıştır. Ayrıca bu iki surenin her namazdan sonra okunmasını tavsiye etmiştir.\",\"highlightWords\":[\"her gece\",\"okunmasını tavsiye\"]},{\"label\":\"Kötülükten Korunma Yolu\",\"text\":\"Yüce Allah, Nâs suresi vesilesiyle kullarına her türlü içsel ve dışsal kötü fısıltılara karşı kendisine sığınmalarını öğretmektedir. Bu sure manevi bir koruma kalkanı işlevi görür.\",\"highlightWords\":[\"kötü fısıltılara\",\"koruma kalkanı\"]}]}],\"comparisonTable\":{\"title\":\"Melekler ve Cinler Karşılaştırma Tablosu\",\"headers\":[\"Ölçüt\",\"Melekler\",\"Cinler\"],\"rows\":[[\"Yaratılış Maddesi\",\"Nurdan yaratılmış soyut varlıklardır.\",\"Yalın ateşten yaratılmış varlıklardır.\"],[\"Gözle Görülme\",\"Normal şartlarda gözle görülmezler.\",\"Normal şartlarda gözle görülmezler.\"],[\"İrade ve Sorumluluk\",\"İradeleri yoktur, sadece emre itaat ederler.\",\"İradeleri vardır, sorumluluk taşırlar.\"],[\"Yeme ve İçme\",\"Yeme, içme ve uyuma ihtiyaçları yoktur.\",\"Yeme, içme ve çoğalma özellikleri vardır.\"]]},\"criticalPoints\":[{\"title\":\"Gayb Bilgisi Ayrımı\",\"description\":\"Gaybın anahtarları yalnızca Allah katındadır ve insanlar gaybı kesin olarak bilemezler; ancak peygamberler Allah'ın bildirdiği kadarıyla gaipten haberdar olabilirler.\"},{\"title\":\"Ölümün Mahiyeti\",\"description\":\"Ölüm asla bir yok oluş veya son bulma değildir; aksine dünya hayatından ahiret hayatına geçişi sağlayan yeni ve sonsuz bir merhalenin başlangıcıdır.\"},{\"title\":\"Kıyamet ve Baas Farkı\",\"description\":\"Kıyamet kâinattaki düzenin son bulması ve her şeyin yok olmasıdır; baas ise sura ikinci kez üflenmesiyle insanların yeniden diriltilmesi olayıdır.\"},{\"title\":\"Muavvizeteyn Kavramı\",\"description\":\"Muavvizeteyn tabiri sadece Nâs suresini değil, hem Felak hem de Nâs surelerini ifade eden ortak bir koruma ve sığınma duaları adıdır.\"}],\"notebookNotes\":[{\"groupTitle\":\"Varlıklar Âlemi Notları\",\"points\":[\"Allah'ın yarattığı her şeyin genel ad٠ına âlem denir.\",\"Gözle görülemeyen melek, cin ve şeytan gayb âlemine dâhildir.\",\"Melekler nurdan yaratılmış olup yeme ve içme gibi ihtiyaçları yoktur.\"]},{\"groupTitle\":\"Ahiret Aşamaları Notları\",\"points\":[\"Ahiret hayatı ölümle başlayıp ebediyen devam eden sonsuz hayattır.\",\"Kıyamet kopması, baas diriliş, mahşer toplanma ve mizan tartı yeridir.\",\"Hesap sonrasında müminler cennete, inkârcılar ise cehenneme gidecektir.\"]},{\"groupTitle\":\"İnanç ve Sure Notları\",\"points\":[\"Melek ve ahiret inancı insana sorumluluk ve adalet bilinci kazandırır.\",\"Felak ve Nâs surelerine sığınma anlamında Muavvizeteyn denir.\",\"Nâs suresi vesvese veren kötülerin şerrinden Allah'a sığınmayı öğretir.\"]}],\"footerQuote\":\"Melek ve ahiret inancı, insanın dünya hayatını anlamlı kılan en sağlam erdem pusulasıdır.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T19:45:14.070Z"
+}

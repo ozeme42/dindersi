@@ -1,0 +1,372 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "unit",
+    "header": {
+      "grade": "7. Sınıf",
+      "courseTitle": "Peygamberimizin Hayatı",
+      "unitTitle": "1.ÜNİTE – Hicret'ten Önce Peygamberimiz",
+      "title": "1.ÜNİTE – Hicret'ten Önce Peygamberimiz",
+      "subtitle": "İslam'ın doğuşu, davet süreçleri, Taif yolculuğu, İsra ve Miraç mucizesi ile Hicret hazırlıkları.",
+      "mottoOrQuote": {
+        "label": "Ayet Meali",
+        "text": "Bir gece, kendisine bazı ayetlerimizi gösterelim diye kulunu Mescid-i Haram’dan çevresini mübarek kıldığımız Mescid-i Aksa’ya götüren Allah eksikliklerden münezzehtir. O, gerçekten her şeyi işitmekte ve görmektedir.",
+        "source": "İsrâ Suresi, 1. Ayet"
+      }
+    },
+    "concepts": [
+      {
+        "term": "Vahiy",
+        "definition": "Yüce Allah'ın peygamberlerine emir ve yasaklarını bildirmek amacıyla gönderdiği ilahi mesajların bütünüdür.",
+        "highlightKeyword": "ilahi mesajların",
+        "color": "amber"
+      },
+      {
+        "term": "Fetretülvahiy",
+        "definition": "İlk vahyin gelmesinden sonra bir süre vahyin kesildiği ve yeni ayetlerin inmediği dönemi ifade eder.",
+        "highlightKeyword": "vahyin kesildiği",
+        "color": "emerald"
+      },
+      {
+        "term": "Gizli Davet",
+        "definition": "İslamiyet'in ilk yıllarında müşriklerin tepkilerinden korunmak amacıyla tebliğin yakın çevreye gizlice yapılmasıdır.",
+        "highlightKeyword": "gizlice yapılmasıdır",
+        "color": "sky"
+      },
+      {
+        "term": "Açık Davet",
+        "definition": "Peygamber Efendimizin İslam'ı yakın akrabalarından başlayarak tüm Mekke halkına açıktan anlatmaya başlamasıdır.",
+        "highlightKeyword": "açıktan anlatmaya",
+        "color": "rose"
+      },
+      {
+        "term": "Boykot",
+        "definition": "Mekkeli müşriklerin Müslümanlarla her türlü iletişimi, alışverişi ve evliliği tamamen kesme kararını uygulamasıdır.",
+        "highlightKeyword": "iletişimi",
+        "color": "violet"
+      },
+      {
+        "term": "Hüzün Yılı",
+        "definition": "Hz. Hatice ve Ebu Talib'in peygamberliğin onuncu yılında arka arkaya vefat etmesi nedeniyle hüzünlü geçen yıldır.",
+        "highlightKeyword": "vefat etmesi",
+        "color": "orange"
+      },
+      {
+        "term": "İsra",
+        "definition": "Hz. Muhammed'in bir gece Mescid-i Haram'dan Kudüs'teki Mescid-i Aksa'ya götürülmesini anlatan mucizevi yürüyüştür.",
+        "highlightKeyword": "mucizevi yürüyüştür",
+        "color": "amber"
+      },
+      {
+        "term": "Miraç",
+        "definition": "Hz. Muhammed'in Mescid-i Aksa'dan göklere yükseltilerek Allah'ın katındaki yüce makamlara çıkarılması olayıdır.",
+        "highlightKeyword": "göklere yükseltilerek",
+        "color": "emerald"
+      },
+      {
+        "term": "Yesrib",
+        "definition": "Medine şehrinin İslam'ın gelişi ve hicretten önceki antik dönemdeki tarihi adıdır.",
+        "highlightKeyword": "tarihi adıdır",
+        "color": "sky"
+      },
+      {
+        "term": "Akabe Biatleri",
+        "definition": "Medineli Müslümanların Mekke yakınındaki Akabe vadisinde Hz. Muhammed'e bağlılık sözü vererek anlaşmalarıdır.",
+        "highlightKeyword": "bağlılık sözü",
+        "color": "rose"
+      },
+      {
+        "term": "Muhacir",
+        "definition": "Müslümanlar için yaşanmaz hâle gelen Mekke'den Allah yolunda Medine'ye göç eden Müslümanlardır.",
+        "highlightKeyword": "Medine'ye göç eden",
+        "color": "violet"
+      },
+      {
+        "term": "Ensar",
+        "definition": "Mekke'den gelen muhacir kardeşlerine evlerini açan, her konuda yardımcı olan Medineli yerli Müslümanlardır.",
+        "highlightKeyword": "Medineli yerli Müslümanlardır",
+        "color": "orange"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. İslam'a Davet",
+        "subtitle": "Vahyin başlangıcı, gizli ve açık davet süreci ile Müslümanların yaşadığı zorluklar.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "İlk Vahyin Gelişi",
+            "text": "Hz. Muhammed'e 610 yılı Ramazan ayında Hira Mağarası'nda Cebrail aracılığıyla Alak suresinin ilk beş ayeti indirildi. Bu olay peygamberlik sürecinin başlangıcı olmuş ve ardından bir süre vahiy kesintiye uğramıştır.",
+            "highlightWords": [
+              "Hira Mağarası'nda",
+              "Alak suresinin ilk beş ayeti"
+            ]
+          },
+          {
+            "label": "Gizli Davet Dönemi",
+            "text": "Peygamber Efendimiz, Müddessir suresinin ilk ayetlerinin ardından ilk olarak yakın çevresini İslam'a davet etti. Müşriklerin baskılarından korunmak amacıyla üç yıl boyunca tebliğ faaliyetleri gizli olarak yürütüldü.",
+            "highlightWords": [
+              "Müddessir suresinin",
+              "gizli olarak yürütüldü"
+            ]
+          },
+          {
+            "label": "İlk Müslümanlar",
+            "text": "İslamiyet'e ilk iman eden kişi Hz. Hatice oldu. Ardından evlatlığı Zeyd bin Harise, amcasının oğlu Hz. Ali ve samimi dostu Hz. Ebu Bekir ilk Müslümanlar arasında yerlerini aldılar.",
+            "highlightWords": [
+              "Hz. Hatice",
+              "ilk Müslümanlar"
+            ]
+          },
+          {
+            "label": "Açık Davet Dönemi",
+            "text": "Peygamberliğin dördüncü yılında inen ayetlerle yakın akrabalarını ve ardından tüm Mekkelileri İslam'a açıkça davet etmeye başladı. Safa Tepesi'nde yapılan çağrı ile İslamiyet Mekke halkına duyuruldu.",
+            "highlightWords": [
+              "açıkça davet",
+              "Safa Tepesi'nde"
+            ]
+          },
+          {
+            "label": "Boykot ve Hüzün Yılı",
+            "text": "Mekkeli müşrikler İslam'ın yayılmasını engelleyemeyince Müslümanlara üç yıl süren ağır bir boykot uyguladılar. Boykotun bitiminden kısa süre sonra Hz. Hatice ve Ebu Talib'in vefat etmesi Hüzün Yılı olarak adlandırıldı.",
+            "highlightWords": [
+              "ağır bir boykot",
+              "Hüzün Yılı"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Taif Yolculuğu",
+        "subtitle": "İslam'ı Mekke dışında yayma çabası ve Taif'te yaşanan zorlu imtihan.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "Taif Ziyareti",
+            "text": "Ebu Talib'in vefatından sonra artan baskılar üzerine Hz. Muhammed, İslam'ı anlatmak ve yeni yurt aramak için Zeyd bin Harise ile birlikte Taif'e gitti. Taif'in önde gelenleri İslam çağrısını reddettiler.",
+            "highlightWords": [
+              "Zeyd bin Harise",
+              "Taif'e gitti"
+            ]
+          },
+          {
+            "label": "Zorluklar ve Taşlanma",
+            "text": "Taifliler şehirden ayrılmasını istedikleri Peygamber Efendimiz'i çocuklara taşlattılar ve şehrin dışına çıkmaya zorladılar. Zeyd bin Harise, Peygamberimizi korumak için kendini siper etti fakat yaralanmasına engel olamadı.",
+            "highlightWords": [
+              "çocuklara taşlattılar",
+              "Zeyd bin Harise"
+            ]
+          },
+          {
+            "label": "Peygamberimizin Merhameti",
+            "text": "Yol üzerinde bir bahçeye sığınan Peygamberimize melekler dağları Taiflilerin üzerine yıkmayı teklif etti. Hz. Muhammed ise bu teklifi reddederek onların soyundan Allah'a ibadet eden nesiller çıkmasını diledi.",
+            "highlightWords": [
+              "bir bahçeye",
+              "nesiller çıkmasını diledi"
+            ]
+          },
+          {
+            "label": "Addas'ın Müslüman Olması",
+            "text": "Sığındıkları bağın sahipleri olan Utbe ve Şeybe kardeşler köleleri Addas ile üzüm ikram ettiler. Hz. Muhammed'in besmele çekmesi ve Hz. Yunus hakkında konuşması üzerine Addas İslamiyet'i seçti.",
+            "highlightWords": [
+              "Addas",
+              "üzüm ikram ettiler"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. İsra ve Miraç",
+        "subtitle": "Manevi destek ve sabrın mükâfatı olarak gerçekleşen ilahi mucize.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "İsra Mucizesi",
+            "text": "İsra, Peygamber Efendimizin bir gece Mescid-i Haram'dan Kudüs'teki Mescid-i Aksa'ya Allah'ın izniyle götürülmesidir. Bu olay Kur'an-ı Kerim'de ayetlerle açıkça bildirilmiş ve önceki peygamberlerle olan bağa işaret etmiştir.",
+            "highlightWords": [
+              "Mescid-i Haram'dan",
+              "Mescid-i Aksa'ya"
+            ]
+          },
+          {
+            "label": "Miraç Olayı",
+            "text": "Miraç ise Mescid-i Aksa'dan göklere yükseltilerek Allah'ın ayetlerinin ve olağanüstü nimetlerinin gösterilmesidir. Bu mucize Hüzün Yılı'nın ardından Peygamberimize büyük bir manevi moral olmuştur.",
+            "highlightWords": [
+              "göklere yükseltilerek",
+              "manevi moral"
+            ]
+          },
+          {
+            "label": "Müşriklerin Tepkisi",
+            "text": "Peygamberimiz sabah yaşananları Mekkelilere anlattığında Müslümanlar tasdik ederken müşrikler inkar ettiler. Müşrikler Mescid-i Aksa hakkında sorular sorarak Hz. Muhammed'i sınamaya çalıştılar.",
+            "highlightWords": [
+              "Müslümanlar tasdik",
+              "müşrikler inkar ettiler"
+            ]
+          },
+          {
+            "label": "Miraç'ın Hediyeleri",
+            "text": "Miraç gecesinde ümmete beş vakit namaz farz kılınmış, Bakara suresinin son iki ayeti verilmiş ve şirk koşmayanların bağışlanacağı müjdelenmiştir. Bu gece Müslümanlar tarafından kandil olarak idrak edilir.",
+            "highlightWords": [
+              "beş vakit namaz",
+              "şirk koşmayanların"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Yeni Yurt Arayışı ve Akabe Biatleri",
+        "subtitle": "Medine'ye göçün zeminini hazırlayan görüşmeler ve Akabe biatleri.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "Yeni Yurt Arayışı",
+            "text": "Mekke'de artan baskılar ve İslam'ı başka bölgelere ulaştırma arzusu Peygamberimizi yeni yurt arayışına yöneltti. Panayırlara gelen insanlarla görüşülerek İslamiyet anlatıldı ve Yesribli gruplarla temas kur കുruldu.",
+            "highlightWords": [
+              "yeni yurt arayışına",
+              "Yesribli gruplarla"
+            ]
+          },
+          {
+            "label": "Birinci Akabe Biati",
+            "text": "620 ve 621 yıllarında Mekke'ye gelen Medineli gruplarla Akabe'de görüşmeler yapıldı. On iki kişi Allah'a ortak koşmayacaklarına, ahlaklı davranacaklarına ve emirliğe uyacaklarına dair Peygamberimize söz verdiler.",
+            "highlightWords": [
+              "Akabe'de görüşmeler",
+              "On iki kişi"
+            ]
+          },
+          {
+            "label": "Musab bin Umeyr'in Faaliyeti",
+            "text": "Birinci Akabe Biati'nin ardından Hz. Muhammed, Medine'ye İslam'ı öğretmek için Musab bin Umeyr'i görevlendirdi. Musab bin Umeyr'in çalışmaları sayesinde İslamiyet Medine'de hızla yayıldı.",
+            "highlightWords": [
+              "Musab bin Umeyr'i",
+              "Medine'de hızla yayıldı"
+            ]
+          },
+          {
+            "label": "İkinci Akabe Biati",
+            "text": "622 yılında yetmiş beş kişilik Medineli grup Mekke'ye gelerek İkinci Akabe Biati'ni gerçekleştirdi. Medineliler Peygamberimizi kendi canları gibi koruyacaklarına söz vererek hicretin zeminini hazırladılar.",
+            "highlightWords": [
+              "İkinci Akabe Biati'ni",
+              "canları gibi koruyacaklarına"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5. Hicret Yolculuğu",
+        "subtitle": "Mekke'den Medine'ye kutlu göç, Sevr Mağarası ve kardeşlik hukuku.",
+        "themeColor": "emerald",
+        "items": [
+          {
+            "label": "Suikast Girişimi ve Hazırlık",
+            "text": "Mekkeli müşrikler Müslümanların güçlenmesinden korkarak Hz. Muhammed'e suikast düzenleme kararı aldılar. Allah'ın haberdar etmesiyle Peygamberimiz Hz. Ali'yi yatağına bırakarak Hz. Ebubekir ile birlikte yola çıktı.",
+            "highlightWords": [
+              "suikast düzenleme",
+              "Hz. Ali'yi yatağına"
+            ]
+          },
+          {
+            "label": "Sevr Mağarası'nda Saklanma",
+            "text": "Müşriklerin takibinden kurtulmak için Sevr Dağı'ndaki mağarada üç gün saklandılar. Arayanların mağaranın önüne kadar gelmesi üzerine Peygamberimiz üzülen Hz. Ebubekir'e Allah'ın bizimle beraber olduğunu söyledi.",
+            "highlightWords": [
+              "Sevr Dağı'ndaki",
+              "Allah'ın bizimle beraber"
+            ]
+          },
+          {
+            "label": "Kuba Mescidi ve Medine'ye Varış",
+            "text": "Yolculuk sırasında Kuba köyünde konaklayan Peygamberimiz İslam tarihinin ilk mescidi olan Kuba Mescidi'ni inşa etti. Ranuna Vadisi'nde ilk cuma namazını kıldırdıktan sonra 622 yılı Eylül ayında Medine'ye ulaştı.",
+            "highlightWords": [
+              "Kuba Mescidi'ni",
+              "Medine'ye ulaştı"
+            ]
+          },
+          {
+            "label": "Muhacir ve Ensar Kardeşliği",
+            "text": "Mekke'den göç eden Müslümanlara muhacir, onlara kucak açan Medineli Müslümanlara ise ensar denildi. Kurulan kardeşlik bağı İslam toplumundaki dayanışma ve fedakârlığın en güzel örneğini oluşturdu.",
+            "highlightWords": [
+              "muhacir",
+              "ensar denildi"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Gizli Davet ile Açık Davet Dönemlerinin Karşılaştırılması",
+      "headers": [
+        "Karşılaştırma Ölçütü",
+        "Gizli Davet Dönemi",
+        "Açık Davet Dönemi"
+      ],
+      "rows": [
+        [
+          "Süresi ve Başlangıcı",
+          "İlk vahiyden sonraki ilk üç yıllık dönemi kapsar.",
+          "Peygamberliğin dördüncü yılında inen ayetlerle başlar."
+        ],
+        [
+          "Uygulama Yöntemi",
+          "Sadece yakın çevreye ve çok güvenilen kişilere anlatıldı.",
+          "Safa Tepesi'nde halka açık çağrı ile tüm Mekkelilere duyuruldu."
+        ],
+        [
+          "Müşriklerin Tepkisi",
+          "Başlangıçta şaşkınlıkla karşılandı, büyük çaplı şiddet henüz başlamadı.",
+          "Şiddet, hakaret, iftira, boykot ve suikast girişimlerine dönüştü."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "İsra ve Miraç Farkı",
+        "description": "İsra, Mescid-i Haram'dan Kudüs'e yapılan gece yürüyüşüdür; Miraç ise Kudüs'ten göklere yükselme olayıdır."
+      },
+      {
+        "title": "Birinci ve İkinci Akabe Biatleri",
+        "description": "Birinci Akabe'de bireysel ahlaki sözler alınırken, İkinci Akabe'de toplumsal koruma ve Medine'ye davet kararı alınmıştır."
+      },
+      {
+        "title": "Muhacir ve Ensar Tanımı",
+        "description": "Muhacir Mekke'den göç eden Müslümanları, ensar ise onlara Medine'de kucak açan yerli halkı ifade eder."
+      },
+      {
+        "title": "Kuba Mescidi ve Mescid-i Nebevi",
+        "description": "Kuba Mescidi hicret yolunda inşa edilen ilk mescittir; Mescid-i Nebevi ise Medine'ye varıldıktan sonra kurulmuştur."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Vahiy ve Davet Süreci",
+        "points": [
+          "İlk vahiy 610 yılı Ramazan ayında Hira Mağarası'nda Alak suresinin ilk beş ayetiyle inmiştir.",
+          "İlk vahyin ardından vahyin kesildiği döneme fetretülvahiy adı verilmiştir.",
+          "İslam'ın ilk yıllarında müşrik baskısından korunmak için gizli davet yöntemi uygulanmıştır."
+        ]
+      },
+      {
+        "groupTitle": "Zorluklar ve Mucizeler",
+        "points": [
+          "Taif yolculuğunda Peygamberimiz taşlanmış fakat büyü bir merhamet örneği sergilemiştir.",
+          "İsra ve Miraç mucizeleri Hüzün Yılı'nın ardından Müslümanlara büyük moral olmuştur.",
+          "Miraç gecesinde Müslümanlara beş vakit namaz farz kılınmıştır."
+        ]
+      },
+      {
+        "groupTitle": "Hicret ve Kardeşlik",
+        "points": [
+          "Medineli Müslümanlarla yapılan Akabe Biatleri hicretin yolunu açmıştır.",
+          "Peygamberimiz ve Hz. Ebubekir Sevr Mağarası'nda üç gün müşriklerden saklanmıştır.",
+          "Mekke'den göç edenlere muhacir, onlara yardım eden Medineli Müslümanlara ensar denilmiştir."
+        ]
+      }
+    ],
+    "footerQuote": "Hicret; batıldan hakka, zulmetten nura ve zorluklardan kardeşliğe açılan inanç dolu kutlu bir yoldur."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>1.ÜNİTE – Hicret&#39;ten Önce Peygamberimiz — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 7. Sınıf<br/>Peygamberimizin Hayatı</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">1.ÜNİTE – Hicret&#39;ten Önce Peygamberimiz</div>\n        <div class=\"subtitle-banner\">✨ İslam&#39;ın doğuşu, davet süreçleri, Taif yolculuğu, İsra ve Miraç mucizesi ile Hicret hazırlıkları.</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Ayet Meali:</strong> “Bir gece, kendisine bazı ayetlerimizi gösterelim diye kulunu Mescid-i Haram’dan çevresini mübarek kıldığımız Mescid-i Aksa’ya götüren Allah eksikliklerden münezzehtir. O, gerçekten her şeyi işitmekte ve görmektedir.” <em>(İsrâ Suresi, 1. Ayet)</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">12 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Vahiy</span>\n                <div>Yüce Allah&#39;ın peygamberlerine emir ve yasaklarını bildirmek amacıyla gönderdiği <mark>ilahi mesajların</mark> bütünüdür.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Fetretülvahiy</span>\n                <div>İlk vahyin gelmesinden sonra bir süre <mark>vahyin kesildiği</mark> ve yeni ayetlerin inmediği dönemi ifade eder.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Gizli Davet</span>\n                <div>İslamiyet&#39;in ilk yıllarında müşriklerin tepkilerinden korunmak amacıyla tebliğin yakın çevreye <mark>gizlice yapılmasıdır</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Açık Davet</span>\n                <div>Peygamber Efendimizin İslam&#39;ı yakın akrabalarından başlayarak tüm Mekke halkına <mark>açıktan anlatmaya</mark> başlamasıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Boykot</span>\n                <div>Mekkeli müşriklerin Müslümanlarla her türlü <mark>iletişimi</mark>, alışverişi ve evliliği tamamen kesme kararını uygulamasıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Hüzün Yılı</span>\n                <div>Hz. Hatice ve Ebu Talib&#39;in peygamberliğin onuncu yılında arka arkaya <mark>vefat etmesi</mark> nedeniyle hüzünlü geçen yıldır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">İsra</span>\n                <div>Hz. Muhammed&#39;in bir gece Mescid-i Haram&#39;dan Kudüs&#39;teki Mescid-i Aksa&#39;ya götürülmesini anlatan <mark>mucizevi yürüyüştür</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Miraç</span>\n                <div>Hz. Muhammed&#39;in Mescid-i Aksa&#39;dan <mark>göklere yükseltilerek</mark> Allah&#39;ın katındaki yüce makamlara çıkarılması olayıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Yesrib</span>\n                <div>Medine şehrinin İslam&#39;ın gelişi ve hicretten önceki antik dönemdeki <mark>tarihi adıdır</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Akabe Biatleri</span>\n                <div>Medineli Müslümanların Mekke yakınındaki Akabe vadisinde Hz. Muhammed&#39;e <mark>bağlılık sözü</mark> vererek anlaşmalarıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Muhacir</span>\n                <div>Müslümanlar için yaşanmaz hâle gelen Mekke&#39;den Allah yolunda <mark>Medine&#39;ye göç eden</mark> Müslümanlardır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Ensar</span>\n                <div>Mekke&#39;den gelen muhacir kardeşlerine evlerini açan, her konuda yardımcı olan <mark>Medineli yerli Müslümanlardır</mark>.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. İslam&#39;a Davet</div>\n        <p class=\"sec-sub\">Vahyin başlangıcı, gizli ve açık davet süreci ile Müslümanların yaşadığı zorluklar.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>İlk Vahyin Gelişi:</strong> Hz. Muhammed&#39;e 610 yılı Ramazan ayında <mark>Hira Mağarası&#39;nda</mark> Cebrail aracılığıyla <mark>Alak suresinin ilk beş ayeti</mark> indirildi. Bu olay peygamberlik sürecinin başlangıcı olmuş ve ardından bir süre vahiy kesintiye uğramıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>Gizli Davet Dönemi:</strong> Peygamber Efendimiz, <mark>Müddessir suresinin</mark> ilk ayetlerinin ardından ilk olarak yakın çevresini İslam&#39;a davet etti. Müşriklerin baskılarından korunmak amacıyla üç yıl boyunca tebliğ faaliyetleri <mark>gizli olarak yürütüldü</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>İlk Müslümanlar:</strong> İslamiyet&#39;e ilk iman eden kişi <mark>Hz. Hatice</mark> oldu. Ardından evlatlığı Zeyd bin Harise, amcasının oğlu Hz. Ali ve samimi dostu Hz. Ebu Bekir <mark>ilk Müslümanlar</mark> arasında yerlerini aldılar.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Açık Davet Dönemi:</strong> Peygamberliğin dördüncü yılında inen ayetlerle yakın akrabalarını ve ardından tüm Mekkelileri İslam&#39;a <mark>açıkça davet</mark> etmeye başladı. <mark>Safa Tepesi&#39;nde</mark> yapılan çağrı ile İslamiyet Mekke halkına duyuruldu.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">5</div>\n                <div class=\"list-content\"><strong>Boykot ve Hüzün Yılı:</strong> Mekkeli müşrikler İslam&#39;ın yayılmasını engelleyemeyince Müslümanlara üç yıl süren <mark>ağır bir boykot</mark> uyguladılar. Boykotun bitiminden kısa süre sonra Hz. Hatice ve Ebu Talib&#39;in vefat etmesi <mark>Hüzün Yılı</mark> olarak adlandırıldı.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. Taif Yolculuğu</div>\n        <p class=\"sec-sub\">İslam&#39;ı Mekke dışında yayma çabası ve Taif&#39;te yaşanan zorlu imtihan.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>Taif Ziyareti:</strong> Ebu Talib&#39;in vefatından sonra artan baskılar üzerine Hz. Muhammed, İslam&#39;ı anlatmak ve yeni yurt aramak için <mark>Zeyd bin Harise</mark> ile birlikte <mark>Taif&#39;e gitti</mark>. Taif&#39;in önde gelenleri İslam çağrısını reddettiler.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>Zorluklar ve Taşlanma:</strong> Taifliler şehirden ayrılmasını istedikleri Peygamber Efendimiz&#39;i <mark>çocuklara taşlattılar</mark> ve şehrin dışına çıkmaya zorladılar. <mark>Zeyd bin Harise</mark>, Peygamberimizi korumak için kendini siper etti fakat yaralanmasına engel olamadı.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>Peygamberimizin Merhameti:</strong> Yol üzerinde <mark>bir bahçeye</mark> sığınan Peygamberimize melekler dağları Taiflilerin üzerine yıkmayı teklif etti. Hz. Muhammed ise bu teklifi reddederek onların soyundan Allah&#39;a ibadet eden <mark>nesiller çıkmasını diledi</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>Addas&#39;ın Müslüman Olması:</strong> Sığındıkları bağın sahipleri olan Utbe ve Şeybe kardeşler köleleri <mark>Addas</mark> ile <mark>üzüm ikram ettiler</mark>. Hz. Muhammed&#39;in besmele çekmesi ve Hz. Yunus hakkında konuşması üzerine <mark>Addas</mark> İslamiyet&#39;i seçti.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. İsra ve Miraç</div>\n        <p class=\"sec-sub\">Manevi destek ve sabrın mükâfatı olarak gerçekleşen ilahi mucize.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>İsra Mucizesi:</strong> İsra, Peygamber Efendimizin bir gece <mark>Mescid-i Haram&#39;dan</mark> Kudüs&#39;teki <mark>Mescid-i Aksa&#39;ya</mark> Allah&#39;ın izniyle götürülmesidir. Bu olay Kur&#39;an-ı Kerim&#39;de ayetlerle açıkça bildirilmiş ve önceki peygamberlerle olan bağa işaret etmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Miraç Olayı:</strong> Miraç ise Mescid-i Aksa&#39;dan <mark>göklere yükseltilerek</mark> Allah&#39;ın ayetlerinin ve olağanüstü nimetlerinin gösterilmesidir. Bu mucize Hüzün Yılı&#39;nın ardından Peygamberimize büyük bir <mark>manevi moral</mark> olmuştur.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>Müşriklerin Tepkisi:</strong> Peygamberimiz sabah yaşananları Mekkelilere anlattığında <mark>Müslümanlar tasdik</mark> ederken <mark>müşrikler inkar ettiler</mark>. Müşrikler Mescid-i Aksa hakkında sorular sorarak Hz. Muhammed&#39;i sınamaya çalıştılar.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>Miraç&#39;ın Hediyeleri:</strong> Miraç gecesinde ümmete <mark>beş vakit namaz</mark> farz kılınmış, Bakara suresinin son iki ayeti verilmiş ve <mark>şirk koşmayanların</mark> bağışlanacağı müjdelenmiştir. Bu gece Müslümanlar tarafından kandil olarak idrak edilir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. Yeni Yurt Arayışı ve Akabe Biatleri</div>\n        <p class=\"sec-sub\">Medine&#39;ye göçün zeminini hazırlayan görüşmeler ve Akabe biatleri.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>Yeni Yurt Arayışı:</strong> Mekke&#39;de artan baskılar ve İslam&#39;ı başka bölgelere ulaştırma arzusu Peygamberimizi <mark>yeni yurt arayışına</mark> yöneltti. Panayırlara gelen insanlarla görüşülerek İslamiyet anlatıldı ve <mark>Yesribli gruplarla</mark> temas kur കുruldu.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Birinci Akabe Biati:</strong> 620 ve 621 yıllarında Mekke&#39;ye gelen Medineli gruplarla <mark>Akabe&#39;de görüşmeler</mark> yapıldı. <mark>On iki kişi</mark> Allah&#39;a ortak koşmayacaklarına, ahlaklı davranacaklarına ve emirliğe uyacaklarına dair Peygamberimize söz verdiler.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Musab bin Umeyr&#39;in Faaliyeti:</strong> Birinci Akabe Biati&#39;nin ardından Hz. Muhammed, Medine&#39;ye İslam&#39;ı öğretmek için <mark>Musab bin Umeyr&#39;i</mark> görevlendirdi. <mark>Musab bin Umeyr&#39;i</mark>n çalışmaları sayesinde İslamiyet <mark>Medine&#39;de hızla yayıldı</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>İkinci Akabe Biati:</strong> 622 yılında yetmiş beş kişilik Medineli grup Mekke&#39;ye gelerek <mark>İkinci Akabe Biati&#39;ni</mark> gerçekleştirdi. Medineliler Peygamberimizi kendi <mark>canları gibi koruyacaklarına</mark> söz vererek hicretin zeminini hazırladılar.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-green\">\n        <div class=\"box-title\">📌 5. Hicret Yolculuğu</div>\n        <p class=\"sec-sub\">Mekke&#39;den Medine&#39;ye kutlu göç, Sevr Mağarası ve kardeşlik hukuku.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">1</div>\n                <div class=\"list-content\"><strong>Suikast Girişimi ve Hazırlık:</strong> Mekkeli müşrikler Müslümanların güçlenmesinden korkarak Hz. Muhammed&#39;e <mark>suikast düzenleme</mark> kararı aldılar. Allah&#39;ın haberdar etmesiyle Peygamberimiz <mark>Hz. Ali&#39;yi yatağına</mark> bırakarak Hz. Ebubekir ile birlikte yola çıktı.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">2</div>\n                <div class=\"list-content\"><strong>Sevr Mağarası&#39;nda Saklanma:</strong> Müşriklerin takibinden kurtulmak için <mark>Sevr Dağı&#39;ndaki</mark> mağarada üç gün saklandılar. Arayanların mağaranın önüne kadar gelmesi üzerine Peygamberimiz üzülen Hz. Ebubekir&#39;e <mark>Allah&#39;ın bizimle beraber</mark> olduğunu söyledi.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">3</div>\n                <div class=\"list-content\"><strong>Kuba Mescidi ve Medine&#39;ye Varış:</strong> Yolculuk sırasında Kuba köyünde konaklayan Peygamberimiz İslam tarihinin ilk mescidi olan <mark>Kuba Mescidi&#39;ni</mark> inşa etti. Ranuna Vadisi&#39;nde ilk cuma namazını kıldırdıktan sonra 622 yılı Eylül ayında <mark>Medine&#39;ye ulaştı</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">4</div>\n                <div class=\"list-content\"><strong>Muhacir ve Ensar Kardeşliği:</strong> Mekke&#39;den göç eden Müslümanlara <mark>muhacir</mark>, onlara kucak açan Medineli Müslümanlara ise <mark>ensar denildi</mark>. Kurulan kardeşlik bağı İslam toplumundaki dayanışma ve fedakârlığın en güzel örneğini oluşturdu.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 Gizli Davet ile Açık Davet Dönemlerinin Karşılaştırılması</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>Karşılaştırma Ölçütü</th><th>Gizli Davet Dönemi</th><th>Açık Davet Dönemi</th></tr></thead>\n              <tbody><tr><td>Süresi ve Başlangıcı</td><td>İlk vahiyden sonraki ilk üç yıllık dönemi kapsar.</td><td>Peygamberliğin dördüncü yılında inen ayetlerle başlar.</td></tr><tr><td>Uygulama Yöntemi</td><td>Sadece yakın çevreye ve çok güvenilen kişilere anlatıldı.</td><td>Safa Tepesi&#39;nde halka açık çağrı ile tüm Mekkelilere duyuruldu.</td></tr><tr><td>Müşriklerin Tepkisi</td><td>Başlangıçta şaşkınlıkla karşılandı, büyük çaplı şiddet henüz başlamadı.</td><td>Şiddet, hakaret, iftira, boykot ve suikast girişimlerine dönüştü.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>İsra ve Miraç Farkı:</strong> İsra, Mescid-i Haram&#39;dan Kudüs&#39;e yapılan gece yürüyüşüdür; Miraç ise Kudüs&#39;ten göklere yükselme olayıdır.</div><div class=\"trap-card\"><strong>Birinci ve İkinci Akabe Biatleri:</strong> Birinci Akabe&#39;de bireysel ahlaki sözler alınırken, İkinci Akabe&#39;de toplumsal koruma ve Medine&#39;ye davet kararı alınmıştır.</div><div class=\"trap-card\"><strong>Muhacir ve Ensar Tanımı:</strong> Muhacir Mekke&#39;den göç eden Müslümanları, ensar ise onlara Medine&#39;de kucak açan yerli halkı ifade eder.</div><div class=\"trap-card\"><strong>Kuba Mescidi ve Mescid-i Nebevi:</strong> Kuba Mescidi hicret yolunda inşa edilen ilk mescittir; Mescid-i Nebevi ise Medine&#39;ye varıldıktan sonra kurulmuştur.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“Hicret; batıldan hakka, zulmetten nura ve zorluklardan kardeşliğe açılan inanç dolu kutlu bir yoldur.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"unit\",\"header\":{\"grade\":\"7. Sınıf\",\"courseTitle\":\"Peygamberimizin Hayatı\",\"unitTitle\":\"1.ÜNİTE – Hicret'ten Önce Peygamberimiz\",\"title\":\"1.ÜNİTE – Hicret'ten Önce Peygamberimiz\",\"subtitle\":\"İslam'ın doğuşu, davet süreçleri, Taif yolculuğu, İsra ve Miraç mucizesi ile Hicret hazırlıkları.\",\"mottoOrQuote\":{\"label\":\"Ayet Meali\",\"text\":\"Bir gece, kendisine bazı ayetlerimizi gösterelim diye kulunu Mescid-i Haram’dan çevresini mübarek kıldığımız Mescid-i Aksa’ya götüren Allah eksikliklerden münezzehtir. O, gerçekten her şeyi işitmekte ve görmektedir.\",\"source\":\"İsrâ Suresi, 1. Ayet\"}},\"concepts\":[{\"term\":\"Vahiy\",\"definition\":\"Yüce Allah'ın peygamberlerine emir ve yasaklarını bildirmek amacıyla gönderdiği ilahi mesajların bütünüdür.\",\"highlightKeyword\":\"ilahi mesajların\",\"color\":\"amber\"},{\"term\":\"Fetretülvahiy\",\"definition\":\"İlk vahyin gelmesinden sonra bir süre vahyin kesildiği ve yeni ayetlerin inmediği dönemi ifade eder.\",\"highlightKeyword\":\"vahyin kesildiği\",\"color\":\"emerald\"},{\"term\":\"Gizli Davet\",\"definition\":\"İslamiyet'in ilk yıllarında müşriklerin tepkilerinden korunmak amacıyla tebliğin yakın çevreye gizlice yapılmasıdır.\",\"highlightKeyword\":\"gizlice yapılmasıdır\",\"color\":\"sky\"},{\"term\":\"Açık Davet\",\"definition\":\"Peygamber Efendimizin İslam'ı yakın akrabalarından başlayarak tüm Mekke halkına açıktan anlatmaya başlamasıdır.\",\"highlightKeyword\":\"açıktan anlatmaya\",\"color\":\"rose\"},{\"term\":\"Boykot\",\"definition\":\"Mekkeli müşriklerin Müslümanlarla her türlü iletişimi, alışverişi ve evliliği tamamen kesme kararını uygulamasıdır.\",\"highlightKeyword\":\"iletişimi\",\"color\":\"violet\"},{\"term\":\"Hüzün Yılı\",\"definition\":\"Hz. Hatice ve Ebu Talib'in peygamberliğin onuncu yılında arka arkaya vefat etmesi nedeniyle hüzünlü geçen yıldır.\",\"highlightKeyword\":\"vefat etmesi\",\"color\":\"orange\"},{\"term\":\"İsra\",\"definition\":\"Hz. Muhammed'in bir gece Mescid-i Haram'dan Kudüs'teki Mescid-i Aksa'ya götürülmesini anlatan mucizevi yürüyüştür.\",\"highlightKeyword\":\"mucizevi yürüyüştür\",\"color\":\"amber\"},{\"term\":\"Miraç\",\"definition\":\"Hz. Muhammed'in Mescid-i Aksa'dan göklere yükseltilerek Allah'ın katındaki yüce makamlara çıkarılması olayıdır.\",\"highlightKeyword\":\"göklere yükseltilerek\",\"color\":\"emerald\"},{\"term\":\"Yesrib\",\"definition\":\"Medine şehrinin İslam'ın gelişi ve hicretten önceki antik dönemdeki tarihi adıdır.\",\"highlightKeyword\":\"tarihi adıdır\",\"color\":\"sky\"},{\"term\":\"Akabe Biatleri\",\"definition\":\"Medineli Müslümanların Mekke yakınındaki Akabe vadisinde Hz. Muhammed'e bağlılık sözü vererek anlaşmalarıdır.\",\"highlightKeyword\":\"bağlılık sözü\",\"color\":\"rose\"},{\"term\":\"Muhacir\",\"definition\":\"Müslümanlar için yaşanmaz hâle gelen Mekke'den Allah yolunda Medine'ye göç eden Müslümanlardır.\",\"highlightKeyword\":\"Medine'ye göç eden\",\"color\":\"violet\"},{\"term\":\"Ensar\",\"definition\":\"Mekke'den gelen muhacir kardeşlerine evlerini açan, her konuda yardımcı olan Medineli yerli Müslümanlardır.\",\"highlightKeyword\":\"Medineli yerli Müslümanlardır\",\"color\":\"orange\"}],\"sections\":[{\"title\":\"1. İslam'a Davet\",\"subtitle\":\"Vahyin başlangıcı, gizli ve açık davet süreci ile Müslümanların yaşadığı zorluklar.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"İlk Vahyin Gelişi\",\"text\":\"Hz. Muhammed'e 610 yılı Ramazan ayında Hira Mağarası'nda Cebrail aracılığıyla Alak suresinin ilk beş ayeti indirildi. Bu olay peygamberlik sürecinin başlangıcı olmuş ve ardından bir süre vahiy kesintiye uğramıştır.\",\"highlightWords\":[\"Hira Mağarası'nda\",\"Alak suresinin ilk beş ayeti\"]},{\"label\":\"Gizli Davet Dönemi\",\"text\":\"Peygamber Efendimiz, Müddessir suresinin ilk ayetlerinin ardından ilk olarak yakın çevresini İslam'a davet etti. Müşriklerin baskılarından korunmak amacıyla üç yıl boyunca tebliğ faaliyetleri gizli olarak yürütüldü.\",\"highlightWords\":[\"Müddessir suresinin\",\"gizli olarak yürütüldü\"]},{\"label\":\"İlk Müslümanlar\",\"text\":\"İslamiyet'e ilk iman eden kişi Hz. Hatice oldu. Ardından evlatlığı Zeyd bin Harise, amcasının oğlu Hz. Ali ve samimi dostu Hz. Ebu Bekir ilk Müslümanlar arasında yerlerini aldılar.\",\"highlightWords\":[\"Hz. Hatice\",\"ilk Müslümanlar\"]},{\"label\":\"Açık Davet Dönemi\",\"text\":\"Peygamberliğin dördüncü yılında inen ayetlerle yakın akrabalarını ve ardından tüm Mekkelileri İslam'a açıkça davet etmeye başladı. Safa Tepesi'nde yapılan çağrı ile İslamiyet Mekke halkına duyuruldu.\",\"highlightWords\":[\"açıkça davet\",\"Safa Tepesi'nde\"]},{\"label\":\"Boykot ve Hüzün Yılı\",\"text\":\"Mekkeli müşrikler İslam'ın yayılmasını engelleyemeyince Müslümanlara üç yıl süren ağır bir boykot uyguladılar. Boykotun bitiminden kısa süre sonra Hz. Hatice ve Ebu Talib'in vefat etmesi Hüzün Yılı olarak adlandırıldı.\",\"highlightWords\":[\"ağır bir boykot\",\"Hüzün Yılı\"]}]},{\"title\":\"2. Taif Yolculuğu\",\"subtitle\":\"İslam'ı Mekke dışında yayma çabası ve Taif'te yaşanan zorlu imtihan.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"Taif Ziyareti\",\"text\":\"Ebu Talib'in vefatından sonra artan baskılar üzerine Hz. Muhammed, İslam'ı anlatmak ve yeni yurt aramak için Zeyd bin Harise ile birlikte Taif'e gitti. Taif'in önde gelenleri İslam çağrısını reddettiler.\",\"highlightWords\":[\"Zeyd bin Harise\",\"Taif'e gitti\"]},{\"label\":\"Zorluklar ve Taşlanma\",\"text\":\"Taifliler şehirden ayrılmasını istedikleri Peygamber Efendimiz'i çocuklara taşlattılar ve şehrin dışına çıkmaya zorladılar. Zeyd bin Harise, Peygamberimizi korumak için kendini siper etti fakat yaralanmasına engel olamadı.\",\"highlightWords\":[\"çocuklara taşlattılar\",\"Zeyd bin Harise\"]},{\"label\":\"Peygamberimizin Merhameti\",\"text\":\"Yol üzerinde bir bahçeye sığınan Peygamberimize melekler dağları Taiflilerin üzerine yıkmayı teklif etti. Hz. Muhammed ise bu teklifi reddederek onların soyundan Allah'a ibadet eden nesiller çıkmasını diledi.\",\"highlightWords\":[\"bir bahçeye\",\"nesiller çıkmasını diledi\"]},{\"label\":\"Addas'ın Müslüman Olması\",\"text\":\"Sığındıkları bağın sahipleri olan Utbe ve Şeybe kardeşler köleleri Addas ile üzüm ikram ettiler. Hz. Muhammed'in besmele çekmesi ve Hz. Yunus hakkında konuşması üzerine Addas İslamiyet'i seçti.\",\"highlightWords\":[\"Addas\",\"üzüm ikram ettiler\"]}]},{\"title\":\"3. İsra ve Miraç\",\"subtitle\":\"Manevi destek ve sabrın mükâfatı olarak gerçekleşen ilahi mucize.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"İsra Mucizesi\",\"text\":\"İsra, Peygamber Efendimizin bir gece Mescid-i Haram'dan Kudüs'teki Mescid-i Aksa'ya Allah'ın izniyle götürülmesidir. Bu olay Kur'an-ı Kerim'de ayetlerle açıkça bildirilmiş ve önceki peygamberlerle olan bağa işaret etmiştir.\",\"highlightWords\":[\"Mescid-i Haram'dan\",\"Mescid-i Aksa'ya\"]},{\"label\":\"Miraç Olayı\",\"text\":\"Miraç ise Mescid-i Aksa'dan göklere yükseltilerek Allah'ın ayetlerinin ve olağanüstü nimetlerinin gösterilmesidir. Bu mucize Hüzün Yılı'nın ardından Peygamberimize büyük bir manevi moral olmuştur.\",\"highlightWords\":[\"göklere yükseltilerek\",\"manevi moral\"]},{\"label\":\"Müşriklerin Tepkisi\",\"text\":\"Peygamberimiz sabah yaşananları Mekkelilere anlattığında Müslümanlar tasdik ederken müşrikler inkar ettiler. Müşrikler Mescid-i Aksa hakkında sorular sorarak Hz. Muhammed'i sınamaya çalıştılar.\",\"highlightWords\":[\"Müslümanlar tasdik\",\"müşrikler inkar ettiler\"]},{\"label\":\"Miraç'ın Hediyeleri\",\"text\":\"Miraç gecesinde ümmete beş vakit namaz farz kılınmış, Bakara suresinin son iki ayeti verilmiş ve şirk koşmayanların bağışlanacağı müjdelenmiştir. Bu gece Müslümanlar tarafından kandil olarak idrak edilir.\",\"highlightWords\":[\"beş vakit namaz\",\"şirk koşmayanların\"]}]},{\"title\":\"4. Yeni Yurt Arayışı ve Akabe Biatleri\",\"subtitle\":\"Medine'ye göçün zeminini hazırlayan görüşmeler ve Akabe biatleri.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"Yeni Yurt Arayışı\",\"text\":\"Mekke'de artan baskılar ve İslam'ı başka bölgelere ulaştırma arzusu Peygamberimizi yeni yurt arayışına yöneltti. Panayırlara gelen insanlarla görüşülerek İslamiyet anlatıldı ve Yesribli gruplarla temas kur കുruldu.\",\"highlightWords\":[\"yeni yurt arayışına\",\"Yesribli gruplarla\"]},{\"label\":\"Birinci Akabe Biati\",\"text\":\"620 ve 621 yıllarında Mekke'ye gelen Medineli gruplarla Akabe'de görüşmeler yapıldı. On iki kişi Allah'a ortak koşmayacaklarına, ahlaklı davranacaklarına ve emirliğe uyacaklarına dair Peygamberimize söz verdiler.\",\"highlightWords\":[\"Akabe'de görüşmeler\",\"On iki kişi\"]},{\"label\":\"Musab bin Umeyr'in Faaliyeti\",\"text\":\"Birinci Akabe Biati'nin ardından Hz. Muhammed, Medine'ye İslam'ı öğretmek için Musab bin Umeyr'i görevlendirdi. Musab bin Umeyr'in çalışmaları sayesinde İslamiyet Medine'de hızla yayıldı.\",\"highlightWords\":[\"Musab bin Umeyr'i\",\"Medine'de hızla yayıldı\"]},{\"label\":\"İkinci Akabe Biati\",\"text\":\"622 yılında yetmiş beş kişilik Medineli grup Mekke'ye gelerek İkinci Akabe Biati'ni gerçekleştirdi. Medineliler Peygamberimizi kendi canları gibi koruyacaklarına söz vererek hicretin zeminini hazırladılar.\",\"highlightWords\":[\"İkinci Akabe Biati'ni\",\"canları gibi koruyacaklarına\"]}]},{\"title\":\"5. Hicret Yolculuğu\",\"subtitle\":\"Mekke'den Medine'ye kutlu göç, Sevr Mağarası ve kardeşlik hukuku.\",\"themeColor\":\"emerald\",\"items\":[{\"label\":\"Suikast Girişimi ve Hazırlık\",\"text\":\"Mekkeli müşrikler Müslümanların güçlenmesinden korkarak Hz. Muhammed'e suikast düzenleme kararı aldılar. Allah'ın haberdar etmesiyle Peygamberimiz Hz. Ali'yi yatağına bırakarak Hz. Ebubekir ile birlikte yola çıktı.\",\"highlightWords\":[\"suikast düzenleme\",\"Hz. Ali'yi yatağına\"]},{\"label\":\"Sevr Mağarası'nda Saklanma\",\"text\":\"Müşriklerin takibinden kurtulmak için Sevr Dağı'ndaki mağarada üç gün saklandılar. Arayanların mağaranın önüne kadar gelmesi üzerine Peygamberimiz üzülen Hz. Ebubekir'e Allah'ın bizimle beraber olduğunu söyledi.\",\"highlightWords\":[\"Sevr Dağı'ndaki\",\"Allah'ın bizimle beraber\"]},{\"label\":\"Kuba Mescidi ve Medine'ye Varış\",\"text\":\"Yolculuk sırasında Kuba köyünde konaklayan Peygamberimiz İslam tarihinin ilk mescidi olan Kuba Mescidi'ni inşa etti. Ranuna Vadisi'nde ilk cuma namazını kıldırdıktan sonra 622 yılı Eylül ayında Medine'ye ulaştı.\",\"highlightWords\":[\"Kuba Mescidi'ni\",\"Medine'ye ulaştı\"]},{\"label\":\"Muhacir ve Ensar Kardeşliği\",\"text\":\"Mekke'den göç eden Müslümanlara muhacir, onlara kucak açan Medineli Müslümanlara ise ensar denildi. Kurulan kardeşlik bağı İslam toplumundaki dayanışma ve fedakârlığın en güzel örneğini oluşturdu.\",\"highlightWords\":[\"muhacir\",\"ensar denildi\"]}]}],\"comparisonTable\":{\"title\":\"Gizli Davet ile Açık Davet Dönemlerinin Karşılaştırılması\",\"headers\":[\"Karşılaştırma Ölçütü\",\"Gizli Davet Dönemi\",\"Açık Davet Dönemi\"],\"rows\":[[\"Süresi ve Başlangıcı\",\"İlk vahiyden sonraki ilk üç yıllık dönemi kapsar.\",\"Peygamberliğin dördüncü yılında inen ayetlerle başlar.\"],[\"Uygulama Yöntemi\",\"Sadece yakın çevreye ve çok güvenilen kişilere anlatıldı.\",\"Safa Tepesi'nde halka açık çağrı ile tüm Mekkelilere duyuruldu.\"],[\"Müşriklerin Tepkisi\",\"Başlangıçta şaşkınlıkla karşılandı, büyük çaplı şiddet henüz başlamadı.\",\"Şiddet, hakaret, iftira, boykot ve suikast girişimlerine dönüştü.\"]]},\"criticalPoints\":[{\"title\":\"İsra ve Miraç Farkı\",\"description\":\"İsra, Mescid-i Haram'dan Kudüs'e yapılan gece yürüyüşüdür; Miraç ise Kudüs'ten göklere yükselme olayıdır.\"},{\"title\":\"Birinci ve İkinci Akabe Biatleri\",\"description\":\"Birinci Akabe'de bireysel ahlaki sözler alınırken, İkinci Akabe'de toplumsal koruma ve Medine'ye davet kararı alınmıştır.\"},{\"title\":\"Muhacir ve Ensar Tanımı\",\"description\":\"Muhacir Mekke'den göç eden Müslümanları, ensar ise onlara Medine'de kucak açan yerli halkı ifade eder.\"},{\"title\":\"Kuba Mescidi ve Mescid-i Nebevi\",\"description\":\"Kuba Mescidi hicret yolunda inşa edilen ilk mescittir; Mescid-i Nebevi ise Medine'ye varıldıktan sonra kurulmuştur.\"}],\"notebookNotes\":[{\"groupTitle\":\"Vahiy ve Davet Süreci\",\"points\":[\"İlk vahiy 610 yılı Ramazan ayında Hira Mağarası'nda Alak suresinin ilk beş ayetiyle inmiştir.\",\"İlk vahyin ardından vahyin kesildiği döneme fetretülvahiy adı verilmiştir.\",\"İslam'ın ilk yıllarında müşrik baskısından korunmak için gizli davet yöntemi uygulanmıştır.\"]},{\"groupTitle\":\"Zorluklar ve Mucizeler\",\"points\":[\"Taif yolculuğunda Peygamberimiz taşlanmış fakat büyü bir merhamet örneği sergilemiştir.\",\"İsra ve Miraç mucizeleri Hüzün Yılı'nın ardından Müslümanlara büyük moral olmuştur.\",\"Miraç gecesinde Müslümanlara beş vakit namaz farz kılınmıştır.\"]},{\"groupTitle\":\"Hicret ve Kardeşlik\",\"points\":[\"Medineli Müslümanlarla yapılan Akabe Biatleri hicretin yolunu açmıştır.\",\"Peygamberimiz ve Hz. Ebubekir Sevr Mağarası'nda üç gün müşriklerden saklanmıştır.\",\"Mekke'den göç edenlere muhacir, onlara yardım eden Medineli Müslümanlara ensar denilmiştir.\"]}],\"footerQuote\":\"Hicret; batıldan hakka, zulmetten nura ve zorluklardan kardeşliğe açılan inanç dolu kutlu bir yoldur.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T19:48:11.309Z"
+}

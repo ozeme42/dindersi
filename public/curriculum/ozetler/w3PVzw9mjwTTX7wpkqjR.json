@@ -1,0 +1,369 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "topic",
+    "header": {
+      "grade": "6. Sınıf",
+      "courseTitle": "Kur'an-ı Kerim",
+      "unitTitle": "2. KUR'AN-I KERİM'İ OKUMAYA GİRİŞ",
+      "title": "3. Kur'an Kıssalarından Hayata: Hz. Yunus",
+      "subtitle": "Hz. Yunus'un peygamberlik mücadelesi, gemi yolculuğu, balığın karnındaki tövbesi ve kıssadan çıkarılacak temel yaşam dersleri.",
+      "mottoOrQuote": {
+        "label": "Ayet Meali",
+        "text": "Eğer o, Allah'ı tespih edip yüceltenlerden olmasaydı mutlaka insanların diriltileceği güne kadar balığın karnında kalırdı.",
+        "source": "Saffat Suresi, 143-144. ayetler."
+      }
+    },
+    "concepts": [
+      {
+        "term": "Kıssa",
+        "definition": "Kur'an-ı Kerim'de geçmişteki milletlerin ve peygamberlerin başından geçen ibret verici olayları anlatan gerçek tarihî anlatılardır.",
+        "highlightKeyword": "ibret verici olayları",
+        "color": "amber"
+      },
+      {
+        "term": "Hz. Yunus",
+        "definition": "Kur'an-ı Kerim'de adı geçen, soyu Hz. Yakub ve Hz. İbrahim'e dayanan ve Ninova halkına peygamber olarak gönderilen mübarek bir elçidir.",
+        "highlightKeyword": "Ninova halkına peygamber",
+        "color": "emerald"
+      },
+      {
+        "term": "Ninova",
+        "definition": "Hz. Yunus'un peygamber olarak görevlendirildiği, eski adı Ninova olan Musul şehrinin ve çevresindeki bölgenin tarihî adıdır.",
+        "highlightKeyword": "Musul şehrinin",
+        "color": "sky"
+      },
+      {
+        "term": "Tövbe",
+        "definition": "Müslümanların işledikleri günahlardan dolayı pişmanlık duyarak bir daha benzer hatalara düşmemek için Allah'tan af dilemesidir.",
+        "highlightKeyword": "pişmanlık duyarak",
+        "color": "rose"
+      },
+      {
+        "term": "Zelle",
+        "definition": "Peygamberlerin kasıtlı olmaksızın unutma, yanılma veya hata şeklinde ortaya çıkan kusurlarıdır ve kasıtlı günah işlememeleri onların ismet sıfatıyla çelişmez.",
+        "highlightKeyword": "kasıtlı olmaksızın",
+        "color": "violet"
+      },
+      {
+        "term": "İsmet",
+        "definition": "Peygamberlerin günahlardan korunmuş olmalarını, özellikle kasıtlı olarak hiçbir günah işlememelerini ifade eden ilahi sıfatlarıdır.",
+        "highlightKeyword": "günahlardan korunmuş",
+        "color": "orange"
+      },
+      {
+        "term": "Tespih",
+        "definition": "Allah'ı her türlü noksanlıklardan uzak tutmak, O'nu yüceltmek, adını anmak ve O'nun şanını takdis etmek demektir.",
+        "highlightKeyword": "noksanlıklardan uzak tutmak",
+        "color": "amber"
+      },
+      {
+        "term": "Metanet",
+        "definition": "İnsanın zorluklar, sıkıntılar ve musibetler karşısında dirençli durması, sabırlı olması ve yılmadan mücadele etmesidir.",
+        "highlightKeyword": "dirençli durması",
+        "color": "emerald"
+      },
+      {
+        "term": "Kura",
+        "definition": "Eşit durumdaki kişiler veya seçenekler arasından şans veya talih yoluyla birini belirlemek amacıyla yapılan adil seçim işlemidir.",
+        "highlightKeyword": "şans veya talih",
+        "color": "sky"
+      },
+      {
+        "term": "Putperestlik",
+        "definition": "Allah'tan başka varlıklara, taştan veya tahtadan yapılmış putlara ilahlık yakıştırarak onlara ibadet etme sapkınlığıdır.",
+        "highlightKeyword": "başka varlıklara",
+        "color": "rose"
+      },
+      {
+        "term": "Rahmet",
+        "definition": "Yüce Allah'ın kullarına karşı gösterdiği sonsuz merhamet, şefkat, bağışlayıcılık ve lütuf dolu yardımıdır.",
+        "highlightKeyword": "sonsuz merhamet",
+        "color": "violet"
+      },
+      {
+        "term": "Sorumluluk",
+        "definition": "İnsanın kendi davranışlarının, görevlerinin ve seçimlerinin sonuçlarını üstlenmesi, bilincinde olması ve gereğini yerine getirmesidir.",
+        "highlightKeyword": "davranışlarının",
+        "color": "orange"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Hz. Yunus'un Peygamberlik Görevi ve Ninova Halkı",
+        "subtitle": "Hz. Yunus'un kim olduğu, gönderildiği şehir ve ilk tebliğ faaliyetleri.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "Hz. Yunus'un Soyu ve Yaşı",
+            "text": "Hz. Yunus, Kur'an-ı Kerim'de adı geçen seçkin peygamberlerden biridir. Kendisine peygamberlik görevi verildiğinde otuz yaşındaydı ve soyu Bünyamin aracılığıyla Hz. Yakub ve Hz. İbrahim'e dayanmaktadır.",
+            "highlightWords": [
+              "otuz yaşındaydı",
+              "seçkin peygamberlerden"
+            ]
+          },
+          {
+            "label": "Ninova Şehrine Görevlendirme",
+            "text": "Hz. Yunus, eski adı Ninova olan günümüzdeki Musul şehrine ve bu bölgenin etrafındaki halklara peygamber olarak gönderilmiştir. O dönemde bu şehirde yaşayan halk putlara tapan putperest bir topluluktu.",
+            "highlightWords": [
+              "Ninova olan",
+              "putperest bir topluluktu"
+            ]
+          },
+          {
+            "label": "Tevhit Daveti ve Sabır",
+            "text": "Hz. Yunus, putlara tapan Ninova halkını tek olan Allah'a iman etmeye ve O'na ibadet etmeye çağırdı. Halkın kendisine kötü davranmasına rağmen sabır göstererek tevhit inancını anlatmaya devam etti.",
+            "highlightWords": [
+              "tek olan Allah'a",
+              "sabır göstererek"
+            ]
+          },
+          {
+            "label": "Halkın Uyarıyı Dikkate Almaması",
+            "text": "Hz. Yunus, Allah'ın emirlerine uymazlarsa başlarına büyük bir felaket geleceğini halkına açıkça bildirdi. Ancak halk ilk başta bu uyarılara kulak asmıyor ve peygamberlerinin davetini reddediyordu.",
+            "highlightWords": [
+              "büyük bir felaket",
+              "uyarılara kulak asmıyor"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Gemi Yolculuğu ve Kura Çekimi Olayı",
+        "subtitle": "Hz. Yunus'un şehirden ayrılması ve denizde yaşadığı zorlu imtihan.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "Şehirden Ayrılma Kararı",
+            "text": "Hz. Yunus, halkının iman etmeyeceğine ve başlarına azap geleceğine inandığı için izinsiz bir şekilde şehri terk etti. Bir limana giderek oradan hareket eden yük dolu bir gemiye bindi.",
+            "highlightWords": [
+              "izinsiz bir şekilde",
+              "yük dolu bir gemiye"
+            ]
+          },
+          {
+            "label": "Geminin Batma Tehlikesi",
+            "text": "Hz. Yunus'un bindiği gemi, taşıdığı yükün fazlalığı ve denizde çıkan olumsuz şartlar nedeniyle batma tehlikesiyle karşı karşıya kaldı. Yolcular gemiyi hafifletmek için bazı eşyaları denize atmak zorunda kaldılar.",
+            "highlightWords": [
+              "batma tehlikesiyle",
+              "gemiyi hafifletmek"
+            ]
+          },
+          {
+            "label": "Kura Çekilmesi ve Sonucu",
+            "text": "Yolcular gemiyi kurtarmak amacıyla aralarında kura çekmeye karar verdiler ve kura sonucunda adı çıkan kişi denize atılacaktı. Yapılan kura çekilişinde Hz. Yunus çıktı ve kaybedenlerden oldu.",
+            "highlightWords": [
+              "kura çekmeye",
+              "Hz. Yunus çıktı"
+            ]
+          },
+          {
+            "label": "Balığın Yutması Olayı",
+            "text": "Yolcuların arasından denize atılan Hz. Yunus'u, Yüce Allah'ın özel emriyle büyük bir balık yuttu. Kur'an-ı Kerim'de bu olay peygamberin kendi kendini kınayarak balığın karnına girmesi şeklinde anlatılır.",
+            "highlightWords": [
+              "büyük bir balık yuttu",
+              "kendi kendini kınayarak"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Balığın Karnında Tövbe ve Zelle Kavramı",
+        "subtitle": "Balığın karnındaki tespih, samimi tövbe ve peygamberlerin zelle durumu.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Balığın Karnında Dua",
+            "text": "Hz. Yunus, balığın karnındayken büyük bir pişmanlık duyarak Yüce Allah'a yöneldi ve bağışlanması için samimi bir şekilde dua etti. O, karanlıklar içinde Allah'ı tespih ederek affedilmesini diledi.",
+            "highlightWords": [
+              "büyük bir pişmanlık",
+              "samimi bir şekilde"
+            ]
+          },
+          {
+            "label": "Tespih Edenlerin Kurtuluşu",
+            "text": "Yüce Allah, Hz. Yunus'un duasını kabul etti ve Kur'an'da onun tespih edenlerden olmasaydı kıyamete kadar balığın karnında kalacağını bildirdi. Sabır ve dua ile yapılan bu yakarış onun kurtuluşunu sağladı.",
+            "highlightWords": [
+              "duasını kabul etti",
+              "tespih edenlerden"
+            ]
+          },
+          {
+            "label": "Zelle Nedir ve Anlamı",
+            "text": "Hz. Yunus'un Allah'tan izin almadan halkını bırakıp gitmesi bir zelle örneğidir. Zelle, peygamberlerde kasıt olmaksızın meydana gelen küçük unutma veya yanılma türündeki kusurlardır.",
+            "highlightWords": [
+              "zelle örneğidir",
+              "kasıt olmaksızın"
+            ]
+          },
+          {
+            "label": "İsmet Sıfatı ile İlişkisi",
+            "text": "Peygamberlerin kasıtlı olarak günah işlemeleri asla mümkün değildir çünkü onların günahlardan korunmuş olmalarını sağlayan ismet sıfatı vardır. Zelle asla kasıtlı bir isyan veya büyük günah anlamına gelmez.",
+            "highlightWords": [
+              "ismet sıfatı",
+              "kasıtlı bir isyan"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Ninova Halkının Tövbesi ve Kıssanın Sonu",
+        "subtitle": "Halkın tövbe etmesi, sahile çıkış ve kıssanın başarıyla tamamlanışı.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "Şehir Üzerindeki Kara Bulutlar",
+            "text": "Hz. Yunus şehri terk ettikten bir süre sonra Ninova halkı gökyüzünün kara bulutlarla kaplandığını gördü. Bu durumun peygamberlerine inanmadıkları için başlarına geleceğini anlayarak korktular.",
+            "highlightWords": [
+              "kara bulutlarla kaplandığını",
+              "korktular"
+            ]
+          },
+          {
+            "label": "Halkın Samimi Tövbesi",
+            "text": "Başlarına gelecek felaketten kurtulmak isteyen Ninova halkı pişmanlık duyarak Allah'a tövbe etti. Yüce Allah halkın bu samimi tövbesini kabul ederek üzerlerindeki kara bulutları kaldırdı.",
+            "highlightWords": [
+              "samimi tövbesini",
+              "kara bulutları kaldırdı"
+            ]
+          },
+          {
+            "label": "Sahile Bırakılma ve İyileşme",
+            "text": "Büyük balık, Hz. Yunus'u zayıflamış ve hasta bir hâlde Ninova sahiline bıraktı. Üzerine bitirilen geniş yapraklı bir ağacın gölgesinde dinlenen Hz. Yunus kısa sürede eski sağlığına kavuştu.",
+            "highlightWords": [
+              "hasta bir hâlde",
+              "geniş yapraklı bir ağacın"
+            ]
+          },
+          {
+            "label": "Halkına Geri Dönüş ve İman",
+            "text": "İyileştikten sonra halkına geri dönen Hz. Yunus, onların putperestlikten tamamen vazgeçip Allah'a iman ettiklerini gördü. Böylece peygamberlik görevini başarıyla tamamlamış ve toplumu kurtuluşa ermiştir.",
+            "highlightWords": [
+              "halkına geri dönen",
+              "iman ettiklerini gördü"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5. Hz. Yunus Kıssasından Çıkarılacak Evrensel Dersler",
+        "subtitle": "Kıssanın günümüz insanına ve bireysel hayatımıza sunduğu temel mesajlar.",
+        "themeColor": "emerald",
+        "items": [
+          {
+            "label": "Sabır ve Metanet Bilinci",
+            "text": "Hz. Yunus kıssası insanlara karşılaşılan zorluklar karşısında sabırlı, dirençli ve metin olmanın önemini öğretir. Müslüman insan davetinde ve hayatında sabırla hareket etmelidir.",
+            "highlightWords": [
+              "sabırlı",
+              "metin olmanın"
+            ]
+          },
+          {
+            "label": "Hatasını Kabul Etme Erdemi",
+            "text": "İnsan ne kadar üstün konumda olursa olsun hata yapabilir; önemli olan bu hatayı fark edip inat etmeden hemen düzeltmektir. Hz. Yunus yaptığı hatadan ders çıkararak Yüce Allah'a sığınmıştır.",
+            "highlightWords": [
+              "hata yapabilir",
+              "hatayı fark edip"
+            ]
+          },
+          {
+            "label": "Tövbe ve Bağışlanma Kapısı",
+            "text": "Samimi bir şekilde yapılan tövbe, bireylerin ve toplumların hatalarından arınmasını sağlar. Ninova halkının ve Hz. Yunus'un tövbesi Allah'ın merhametine ulaştırmıştır.",
+            "highlightWords": [
+              "samimi bir şekilde",
+              "Allah'ın merhametine"
+            ]
+          },
+          {
+            "label": "Dua ve Teslimiyetin Gücü",
+            "text": "Sıkıntılı anlarda Allah'a yönelmek, O'na güvenmek ve samimi dua etmek insanın iç huzurunu sağlar. Dua ve teslimiyet, en karanlık anlarda bile umut ışığı olmaktadır.",
+            "highlightWords": [
+              "Allah'a yönelmek",
+              "samimi dua etmek"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Hz. Yunus Kıssasında Hz. Yunus ve Ninova Halkının Durumu",
+      "headers": [
+        "Karşılaştırma Ölçütü",
+        "Hz. Yunus'un Durumu",
+        "Ninova Halkının Durumu"
+      ],
+      "rows": [
+        [
+          "Başlangıçtaki Tutum",
+          "Halkının inanmaması üzerine şehri terk ederek gemiye bindi.",
+          "Putperest bir hayat sürerek peygamberin tevhit davetini reddetti."
+        ],
+        [
+          "Yaşanan Sıkıntı",
+          "Denizde kura sonucu denize atılarak büyük bir balık tarafından yutuldu.",
+          "Şehirlerinin üzerini kaplayan kara bulutlar nedeniyle azap korkusu yaşadı."
+        ],
+        [
+          "Tövbe ve Yöneliş",
+          "Balığın karnında hatasını anlayarak Allah'ı tespih etti ve bağışlandı.",
+          "Pişmanlık duyarak topluca Allah'a tövbe etti ve af diledi."
+        ],
+        [
+          "Sonuç ve Kurtuluş",
+          "Sahile çıkarak sağlığına kavuştu ve peygamberlik görevini tamamladı.",
+          "Tövbeleri kabul edilerek iman ettiler ve bir süre refah içinde yaşadılar."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "Zelle ile Günahın Farkı",
+        "description": "Zelle, peygamberlerin kasıtsız olarak yaptıkları küçük yanılmaları ifade eder; peygamberlerin asla kasıtlı günah işlememeleri onların ismet sıfatının bir gereğidir."
+      },
+      {
+        "title": "Tövbenin Kabul Edilmesi",
+        "description": "Ninova halkının tövbesi samimi olduğu için Yüce Allah üzerlerindeki azabın kalkmasını sağlamış ve onları bağışlamıştır."
+      },
+      {
+        "title": "Kıssaların Amaçları",
+        "description": "Kur'an'daki kıssalar sadece tarihî hikâye anlatmak için değil, insanlara ahlaki dersler vermek ve doğru yolu göstermek için yer alır."
+      },
+      {
+        "title": "Sabır ve Dualı Bekleyiş",
+        "description": "Hz. Yunus'un balığın karnından kurtuluşu sadece tespih ve sabır sayesinde gerçekleşmiş olup tüm inananlara örnek bir davranıştır."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Hz. Yunus'un Kimliği ve Görevi",
+        "points": [
+          "Hz. Yunus, soyu Hz. Yakub'a dayanan ve Kur'an'da adı geçen peygamberlerdendir.",
+          "Peygamberlik görevi verildiğinde otuz yaşındaydı ve Ninova halkına gönderilmiştir.",
+          "Ninova halkı putperest bir topluluk olup ilk başta onun davetini reddetmiştir."
+        ]
+      },
+      {
+        "groupTitle": "Gemi Yolculuğu ve Balık Olayı",
+        "points": [
+          "Hz. Yunus şehri terk edip bindiği yük dolu gemide kura sonucunda denize atılmıştır.",
+          "Yüce Allah'ın emriyle büyük bir balık Hz. Yunus'u yutarak karnında korumuştur.",
+          "Hz. Yunus balığın karnında Allah'ı tespih etmiş ve samimi bir şekilde tövbe etmiştir."
+        ]
+      },
+      {
+        "groupTitle": "Kıssadan Alınacak Temel Dersler",
+        "points": [
+          "Hz. Yunus'un şehirden ayrılması zelle olarak değerlendirilen kasıtsız bir hatadır.",
+          "Ninova halkı azap korkusuyla tövbe etmiş ve Allah onların tövbesini kabul etmiştir.",
+          "Kıssa insanlara sabırlı olmayı, hatadan dönmeyi ve Allah'a güvenmeyi öğretir."
+        ]
+      }
+    ],
+    "footerQuote": "Kur'an kıssaları geçmişin hikâyesi değil, bugünün hayatına tutulan rehber ışıklardır."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>3. Kur&#39;an Kıssalarından Hayata: Hz. Yunus — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 6. Sınıf<br/>Kur&#39;an-ı Kerim</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">3. Kur&#39;an Kıssalarından Hayata: Hz. Yunus</div>\n        <div class=\"subtitle-banner\">✨ Hz. Yunus&#39;un peygamberlik mücadelesi, gemi yolculuğu, balığın karnındaki tövbesi ve kıssadan çıkarılacak temel yaşam dersleri.</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Ayet Meali:</strong> “Eğer o, Allah&#39;ı tespih edip yüceltenlerden olmasaydı mutlaka insanların diriltileceği güne kadar balığın karnında kalırdı.” <em>(Saffat Suresi, 143-144. ayetler.)</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">12 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Kıssa</span>\n                <div>Kur&#39;an-ı Kerim&#39;de geçmişteki milletlerin ve peygamberlerin başından geçen <mark>ibret verici olayları</mark> anlatan gerçek tarihî anlatılardır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Hz. Yunus</span>\n                <div>Kur&#39;an-ı Kerim&#39;de adı geçen, soyu Hz. Yakub ve Hz. İbrahim&#39;e dayanan ve <mark>Ninova halkına peygamber</mark> olarak gönderilen mübarek bir elçidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Ninova</span>\n                <div>Hz. Yunus&#39;un peygamber olarak görevlendirildiği, eski adı Ninova olan <mark>Musul şehrinin</mark> ve çevresindeki bölgenin tarihî adıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Tövbe</span>\n                <div>Müslümanların işledikleri günahlardan dolayı <mark>pişmanlık duyarak</mark> bir daha benzer hatalara düşmemek için Allah&#39;tan af dilemesidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Zelle</span>\n                <div>Peygamberlerin <mark>kasıtlı olmaksızın</mark> unutma, yanılma veya hata şeklinde ortaya çıkan kusurlarıdır ve kasıtlı günah işlememeleri onların ismet sıfatıyla çelişmez.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">İsmet</span>\n                <div>Peygamberlerin <mark>günahlardan korunmuş</mark> olmalarını, özellikle kasıtlı olarak hiçbir günah işlememelerini ifade eden ilahi sıfatlarıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Tespih</span>\n                <div>Allah&#39;ı her türlü <mark>noksanlıklardan uzak tutmak</mark>, O&#39;nu yüceltmek, adını anmak ve O&#39;nun şanını takdis etmek demektir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Metanet</span>\n                <div>İnsanın zorluklar, sıkıntılar ve musibetler karşısında <mark>dirençli durması</mark>, sabırlı olması ve yılmadan mücadele etmesidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Kura</span>\n                <div>Eşit durumdaki kişiler veya seçenekler arasından <mark>şans veya talih</mark> yoluyla birini belirlemek amacıyla yapılan adil seçim işlemidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Putperestlik</span>\n                <div>Allah&#39;tan <mark>başka varlıklara</mark>, taştan veya tahtadan yapılmış putlara ilahlık yakıştırarak onlara ibadet etme sapkınlığıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Rahmet</span>\n                <div>Yüce Allah&#39;ın kullarına karşı gösterdiği <mark>sonsuz merhamet</mark>, şefkat, bağışlayıcılık ve lütuf dolu yardımıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Sorumluluk</span>\n                <div>İnsanın kendi <mark>davranışlarının</mark>, görevlerinin ve seçimlerinin sonuçlarını üstlenmesi, bilincinde olması ve gereğini yerine getirmesidir.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. Hz. Yunus&#39;un Peygamberlik Görevi ve Ninova Halkı</div>\n        <p class=\"sec-sub\">Hz. Yunus&#39;un kim olduğu, gönderildiği şehir ve ilk tebliğ faaliyetleri.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>Hz. Yunus&#39;un Soyu ve Yaşı:</strong> Hz. Yunus, Kur&#39;an-ı Kerim&#39;de adı geçen <mark>seçkin peygamberlerden</mark> biridir. Kendisine peygamberlik görevi verildiğinde <mark>otuz yaşındaydı</mark> ve soyu Bünyamin aracılığıyla Hz. Yakub ve Hz. İbrahim&#39;e dayanmaktadır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>Ninova Şehrine Görevlendirme:</strong> Hz. Yunus, eski adı <mark>Ninova olan</mark> günümüzdeki Musul şehrine ve bu bölgenin etrafındaki halklara peygamber olarak gönderilmiştir. O dönemde bu şehirde yaşayan halk putlara tapan <mark>putperest bir topluluktu</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Tevhit Daveti ve Sabır:</strong> Hz. Yunus, putlara tapan Ninova halkını <mark>tek olan Allah&#39;a</mark> iman etmeye ve O&#39;na ibadet etmeye çağırdı. Halkın kendisine kötü davranmasına rağmen <mark>sabır göstererek</mark> tevhit inancını anlatmaya devam etti.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Halkın Uyarıyı Dikkate Almaması:</strong> Hz. Yunus, Allah&#39;ın emirlerine uymazlarsa başlarına <mark>büyük bir felaket</mark> geleceğini halkına açıkça bildirdi. Ancak halk ilk başta bu <mark>uyarılara kulak asmıyor</mark> ve peygamberlerinin davetini reddediyordu.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. Gemi Yolculuğu ve Kura Çekimi Olayı</div>\n        <p class=\"sec-sub\">Hz. Yunus&#39;un şehirden ayrılması ve denizde yaşadığı zorlu imtihan.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>Şehirden Ayrılma Kararı:</strong> Hz. Yunus, halkının iman etmeyeceğine ve başlarına azap geleceğine inandığı için <mark>izinsiz bir şekilde</mark> şehri terk etti. Bir limana giderek oradan hareket eden <mark>yük dolu bir gemiye</mark> bindi.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>Geminin Batma Tehlikesi:</strong> Hz. Yunus&#39;un bindiği gemi, taşıdığı yükün fazlalığı ve denizde çıkan olumsuz şartlar nedeniyle <mark>batma tehlikesiyle</mark> karşı karşıya kaldı. Yolcular <mark>gemiyi hafifletmek</mark> için bazı eşyaları denize atmak zorunda kaldılar.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>Kura Çekilmesi ve Sonucu:</strong> Yolcular gemiyi kurtarmak amacıyla aralarında <mark>kura çekmeye</mark> karar verdiler ve kura sonucunda adı çıkan kişi denize atılacaktı. Yapılan kura çekilişinde <mark>Hz. Yunus çıktı</mark> ve kaybedenlerden oldu.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>Balığın Yutması Olayı:</strong> Yolcuların arasından denize atılan Hz. Yunus&#39;u, Yüce Allah&#39;ın özel emriyle <mark>büyük bir balık yuttu</mark>. Kur&#39;an-ı Kerim&#39;de bu olay peygamberin <mark>kendi kendini kınayarak</mark> balığın karnına girmesi şeklinde anlatılır.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. Balığın Karnında Tövbe ve Zelle Kavramı</div>\n        <p class=\"sec-sub\">Balığın karnındaki tespih, samimi tövbe ve peygamberlerin zelle durumu.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>Balığın Karnında Dua:</strong> Hz. Yunus, balığın karnındayken <mark>büyük bir pişmanlık</mark> duyarak Yüce Allah&#39;a yöneldi ve bağışlanması için <mark>samimi bir şekilde</mark> dua etti. O, karanlıklar içinde Allah&#39;ı tespih ederek affedilmesini diledi.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Tespih Edenlerin Kurtuluşu:</strong> Yüce Allah, Hz. Yunus&#39;un <mark>duasını kabul etti</mark> ve Kur&#39;an&#39;da onun <mark>tespih edenlerden</mark> olmasaydı kıyamete kadar balığın karnında kalacağını bildirdi. Sabır ve dua ile yapılan bu yakarış onun kurtuluşunu sağladı.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>Zelle Nedir ve Anlamı:</strong> Hz. Yunus&#39;un Allah&#39;tan izin almadan halkını bırakıp gitmesi bir <mark>zelle örneğidir</mark>. Zelle, peygamberlerde <mark>kasıt olmaksızın</mark> meydana gelen küçük unutma veya yanılma türündeki kusurlardır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>İsmet Sıfatı ile İlişkisi:</strong> Peygamberlerin kasıtlı olarak günah işlemeleri asla mümkün değildir çünkü onların günahlardan korunmuş olmalarını sağlayan <mark>ismet sıfatı</mark> vardır. Zelle asla <mark>kasıtlı bir isyan</mark> veya büyük günah anlamına gelmez.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. Ninova Halkının Tövbesi ve Kıssanın Sonu</div>\n        <p class=\"sec-sub\">Halkın tövbe etmesi, sahile çıkış ve kıssanın başarıyla tamamlanışı.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>Şehir Üzerindeki Kara Bulutlar:</strong> Hz. Yunus şehri terk ettikten bir süre sonra Ninova halkı gökyüzünün <mark>kara bulutlarla kaplandığını</mark> gördü. Bu durumun peygamberlerine inanmadıkları için başlarına geleceğini anlayarak <mark>korktular</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Halkın Samimi Tövbesi:</strong> Başlarına gelecek felaketten kurtulmak isteyen Ninova halkı pişmanlık duyarak Allah&#39;a tövbe etti. Yüce Allah halkın bu <mark>samimi tövbesini</mark> kabul ederek üzerlerindeki <mark>kara bulutları kaldırdı</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Sahile Bırakılma ve İyileşme:</strong> Büyük balık, Hz. Yunus&#39;u zayıflamış ve <mark>hasta bir hâlde</mark> Ninova sahiline bıraktı. Üzerine bitirilen <mark>geniş yapraklı bir ağacın</mark> gölgesinde dinlenen Hz. Yunus kısa sürede eski sağlığına kavuştu.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>Halkına Geri Dönüş ve İman:</strong> İyileştikten sonra <mark>halkına geri dönen</mark> Hz. Yunus, onların putperestlikten tamamen vazgeçip Allah&#39;a <mark>iman ettiklerini gördü</mark>. Böylece peygamberlik görevini başarıyla tamamlamış ve toplumu kurtuluşa ermiştir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-green\">\n        <div class=\"box-title\">📌 5. Hz. Yunus Kıssasından Çıkarılacak Evrensel Dersler</div>\n        <p class=\"sec-sub\">Kıssanın günümüz insanına ve bireysel hayatımıza sunduğu temel mesajlar.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">1</div>\n                <div class=\"list-content\"><strong>Sabır ve Metanet Bilinci:</strong> Hz. Yunus kıssası insanlara karşılaşılan zorluklar karşısında <mark>sabırlı</mark>, dirençli ve <mark>metin olmanın</mark> önemini öğretir. Müslüman insan davetinde ve hayatında sabırla hareket etmelidir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">2</div>\n                <div class=\"list-content\"><strong>Hatasını Kabul Etme Erdemi:</strong> İnsan ne kadar üstün konumda olursa olsun <mark>hata yapabilir</mark>; önemli olan bu <mark>hatayı fark edip</mark> inat etmeden hemen düzeltmektir. Hz. Yunus yaptığı hatadan ders çıkararak Yüce Allah&#39;a sığınmıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">3</div>\n                <div class=\"list-content\"><strong>Tövbe ve Bağışlanma Kapısı:</strong> <mark>Samimi bir şekilde</mark> yapılan tövbe, bireylerin ve toplumların hatalarından arınmasını sağlar. Ninova halkının ve Hz. Yunus&#39;un tövbesi <mark>Allah&#39;ın merhametine</mark> ulaştırmıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">4</div>\n                <div class=\"list-content\"><strong>Dua ve Teslimiyetin Gücü:</strong> Sıkıntılı anlarda <mark>Allah&#39;a yönelmek</mark>, O&#39;na güvenmek ve <mark>samimi dua etmek</mark> insanın iç huzurunu sağlar. Dua ve teslimiyet, en karanlık anlarda bile umut ışığı olmaktadır.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 Hz. Yunus Kıssasında Hz. Yunus ve Ninova Halkının Durumu</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>Karşılaştırma Ölçütü</th><th>Hz. Yunus&#39;un Durumu</th><th>Ninova Halkının Durumu</th></tr></thead>\n              <tbody><tr><td>Başlangıçtaki Tutum</td><td>Halkının inanmaması üzerine şehri terk ederek gemiye bindi.</td><td>Putperest bir hayat sürerek peygamberin tevhit davetini reddetti.</td></tr><tr><td>Yaşanan Sıkıntı</td><td>Denizde kura sonucu denize atılarak büyük bir balık tarafından yutuldu.</td><td>Şehirlerinin üzerini kaplayan kara bulutlar nedeniyle azap korkusu yaşadı.</td></tr><tr><td>Tövbe ve Yöneliş</td><td>Balığın karnında hatasını anlayarak Allah&#39;ı tespih etti ve bağışlandı.</td><td>Pişmanlık duyarak topluca Allah&#39;a tövbe etti ve af diledi.</td></tr><tr><td>Sonuç ve Kurtuluş</td><td>Sahile çıkarak sağlığına kavuştu ve peygamberlik görevini tamamladı.</td><td>Tövbeleri kabul edilerek iman ettiler ve bir süre refah içinde yaşadılar.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>Zelle ile Günahın Farkı:</strong> Zelle, peygamberlerin kasıtsız olarak yaptıkları küçük yanılmaları ifade eder; peygamberlerin asla kasıtlı günah işlememeleri onların ismet sıfatının bir gereğidir.</div><div class=\"trap-card\"><strong>Tövbenin Kabul Edilmesi:</strong> Ninova halkının tövbesi samimi olduğu için Yüce Allah üzerlerindeki azabın kalkmasını sağlamış ve onları bağışlamıştır.</div><div class=\"trap-card\"><strong>Kıssaların Amaçları:</strong> Kur&#39;an&#39;daki kıssalar sadece tarihî hikâye anlatmak için değil, insanlara ahlaki dersler vermek ve doğru yolu göstermek için yer alır.</div><div class=\"trap-card\"><strong>Sabır ve Dualı Bekleyiş:</strong> Hz. Yunus&#39;un balığın karnından kurtuluşu sadece tespih ve sabır sayesinde gerçekleşmiş olup tüm inananlara örnek bir davranıştır.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“Kur&#39;an kıssaları geçmişin hikâyesi değil, bugünün hayatına tutulan rehber ışıklardır.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"topic\",\"header\":{\"grade\":\"6. Sınıf\",\"courseTitle\":\"Kur'an-ı Kerim\",\"unitTitle\":\"2. KUR'AN-I KERİM'İ OKUMAYA GİRİŞ\",\"title\":\"3. Kur'an Kıssalarından Hayata: Hz. Yunus\",\"subtitle\":\"Hz. Yunus'un peygamberlik mücadelesi, gemi yolculuğu, balığın karnındaki tövbesi ve kıssadan çıkarılacak temel yaşam dersleri.\",\"mottoOrQuote\":{\"label\":\"Ayet Meali\",\"text\":\"Eğer o, Allah'ı tespih edip yüceltenlerden olmasaydı mutlaka insanların diriltileceği güne kadar balığın karnında kalırdı.\",\"source\":\"Saffat Suresi, 143-144. ayetler.\"}},\"concepts\":[{\"term\":\"Kıssa\",\"definition\":\"Kur'an-ı Kerim'de geçmişteki milletlerin ve peygamberlerin başından geçen ibret verici olayları anlatan gerçek tarihî anlatılardır.\",\"highlightKeyword\":\"ibret verici olayları\",\"color\":\"amber\"},{\"term\":\"Hz. Yunus\",\"definition\":\"Kur'an-ı Kerim'de adı geçen, soyu Hz. Yakub ve Hz. İbrahim'e dayanan ve Ninova halkına peygamber olarak gönderilen mübarek bir elçidir.\",\"highlightKeyword\":\"Ninova halkına peygamber\",\"color\":\"emerald\"},{\"term\":\"Ninova\",\"definition\":\"Hz. Yunus'un peygamber olarak görevlendirildiği, eski adı Ninova olan Musul şehrinin ve çevresindeki bölgenin tarihî adıdır.\",\"highlightKeyword\":\"Musul şehrinin\",\"color\":\"sky\"},{\"term\":\"Tövbe\",\"definition\":\"Müslümanların işledikleri günahlardan dolayı pişmanlık duyarak bir daha benzer hatalara düşmemek için Allah'tan af dilemesidir.\",\"highlightKeyword\":\"pişmanlık duyarak\",\"color\":\"rose\"},{\"term\":\"Zelle\",\"definition\":\"Peygamberlerin kasıtlı olmaksızın unutma, yanılma veya hata şeklinde ortaya çıkan kusurlarıdır ve kasıtlı günah işlememeleri onların ismet sıfatıyla çelişmez.\",\"highlightKeyword\":\"kasıtlı olmaksızın\",\"color\":\"violet\"},{\"term\":\"İsmet\",\"definition\":\"Peygamberlerin günahlardan korunmuş olmalarını, özellikle kasıtlı olarak hiçbir günah işlememelerini ifade eden ilahi sıfatlarıdır.\",\"highlightKeyword\":\"günahlardan korunmuş\",\"color\":\"orange\"},{\"term\":\"Tespih\",\"definition\":\"Allah'ı her türlü noksanlıklardan uzak tutmak, O'nu yüceltmek, adını anmak ve O'nun şanını takdis etmek demektir.\",\"highlightKeyword\":\"noksanlıklardan uzak tutmak\",\"color\":\"amber\"},{\"term\":\"Metanet\",\"definition\":\"İnsanın zorluklar, sıkıntılar ve musibetler karşısında dirençli durması, sabırlı olması ve yılmadan mücadele etmesidir.\",\"highlightKeyword\":\"dirençli durması\",\"color\":\"emerald\"},{\"term\":\"Kura\",\"definition\":\"Eşit durumdaki kişiler veya seçenekler arasından şans veya talih yoluyla birini belirlemek amacıyla yapılan adil seçim işlemidir.\",\"highlightKeyword\":\"şans veya talih\",\"color\":\"sky\"},{\"term\":\"Putperestlik\",\"definition\":\"Allah'tan başka varlıklara, taştan veya tahtadan yapılmış putlara ilahlık yakıştırarak onlara ibadet etme sapkınlığıdır.\",\"highlightKeyword\":\"başka varlıklara\",\"color\":\"rose\"},{\"term\":\"Rahmet\",\"definition\":\"Yüce Allah'ın kullarına karşı gösterdiği sonsuz merhamet, şefkat, bağışlayıcılık ve lütuf dolu yardımıdır.\",\"highlightKeyword\":\"sonsuz merhamet\",\"color\":\"violet\"},{\"term\":\"Sorumluluk\",\"definition\":\"İnsanın kendi davranışlarının, görevlerinin ve seçimlerinin sonuçlarını üstlenmesi, bilincinde olması ve gereğini yerine getirmesidir.\",\"highlightKeyword\":\"davranışlarının\",\"color\":\"orange\"}],\"sections\":[{\"title\":\"1. Hz. Yunus'un Peygamberlik Görevi ve Ninova Halkı\",\"subtitle\":\"Hz. Yunus'un kim olduğu, gönderildiği şehir ve ilk tebliğ faaliyetleri.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"Hz. Yunus'un Soyu ve Yaşı\",\"text\":\"Hz. Yunus, Kur'an-ı Kerim'de adı geçen seçkin peygamberlerden biridir. Kendisine peygamberlik görevi verildiğinde otuz yaşındaydı ve soyu Bünyamin aracılığıyla Hz. Yakub ve Hz. İbrahim'e dayanmaktadır.\",\"highlightWords\":[\"otuz yaşındaydı\",\"seçkin peygamberlerden\"]},{\"label\":\"Ninova Şehrine Görevlendirme\",\"text\":\"Hz. Yunus, eski adı Ninova olan günümüzdeki Musul şehrine ve bu bölgenin etrafındaki halklara peygamber olarak gönderilmiştir. O dönemde bu şehirde yaşayan halk putlara tapan putperest bir topluluktu.\",\"highlightWords\":[\"Ninova olan\",\"putperest bir topluluktu\"]},{\"label\":\"Tevhit Daveti ve Sabır\",\"text\":\"Hz. Yunus, putlara tapan Ninova halkını tek olan Allah'a iman etmeye ve O'na ibadet etmeye çağırdı. Halkın kendisine kötü davranmasına rağmen sabır göstererek tevhit inancını anlatmaya devam etti.\",\"highlightWords\":[\"tek olan Allah'a\",\"sabır göstererek\"]},{\"label\":\"Halkın Uyarıyı Dikkate Almaması\",\"text\":\"Hz. Yunus, Allah'ın emirlerine uymazlarsa başlarına büyük bir felaket geleceğini halkına açıkça bildirdi. Ancak halk ilk başta bu uyarılara kulak asmıyor ve peygamberlerinin davetini reddediyordu.\",\"highlightWords\":[\"büyük bir felaket\",\"uyarılara kulak asmıyor\"]}]},{\"title\":\"2. Gemi Yolculuğu ve Kura Çekimi Olayı\",\"subtitle\":\"Hz. Yunus'un şehirden ayrılması ve denizde yaşadığı zorlu imtihan.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"Şehirden Ayrılma Kararı\",\"text\":\"Hz. Yunus, halkının iman etmeyeceğine ve başlarına azap geleceğine inandığı için izinsiz bir şekilde şehri terk etti. Bir limana giderek oradan hareket eden yük dolu bir gemiye bindi.\",\"highlightWords\":[\"izinsiz bir şekilde\",\"yük dolu bir gemiye\"]},{\"label\":\"Geminin Batma Tehlikesi\",\"text\":\"Hz. Yunus'un bindiği gemi, taşıdığı yükün fazlalığı ve denizde çıkan olumsuz şartlar nedeniyle batma tehlikesiyle karşı karşıya kaldı. Yolcular gemiyi hafifletmek için bazı eşyaları denize atmak zorunda kaldılar.\",\"highlightWords\":[\"batma tehlikesiyle\",\"gemiyi hafifletmek\"]},{\"label\":\"Kura Çekilmesi ve Sonucu\",\"text\":\"Yolcular gemiyi kurtarmak amacıyla aralarında kura çekmeye karar verdiler ve kura sonucunda adı çıkan kişi denize atılacaktı. Yapılan kura çekilişinde Hz. Yunus çıktı ve kaybedenlerden oldu.\",\"highlightWords\":[\"kura çekmeye\",\"Hz. Yunus çıktı\"]},{\"label\":\"Balığın Yutması Olayı\",\"text\":\"Yolcuların arasından denize atılan Hz. Yunus'u, Yüce Allah'ın özel emriyle büyük bir balık yuttu. Kur'an-ı Kerim'de bu olay peygamberin kendi kendini kınayarak balığın karnına girmesi şeklinde anlatılır.\",\"highlightWords\":[\"büyük bir balık yuttu\",\"kendi kendini kınayarak\"]}]},{\"title\":\"3. Balığın Karnında Tövbe ve Zelle Kavramı\",\"subtitle\":\"Balığın karnındaki tespih, samimi tövbe ve peygamberlerin zelle durumu.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Balığın Karnında Dua\",\"text\":\"Hz. Yunus, balığın karnındayken büyük bir pişmanlık duyarak Yüce Allah'a yöneldi ve bağışlanması için samimi bir şekilde dua etti. O, karanlıklar içinde Allah'ı tespih ederek affedilmesini diledi.\",\"highlightWords\":[\"büyük bir pişmanlık\",\"samimi bir şekilde\"]},{\"label\":\"Tespih Edenlerin Kurtuluşu\",\"text\":\"Yüce Allah, Hz. Yunus'un duasını kabul etti ve Kur'an'da onun tespih edenlerden olmasaydı kıyamete kadar balığın karnında kalacağını bildirdi. Sabır ve dua ile yapılan bu yakarış onun kurtuluşunu sağladı.\",\"highlightWords\":[\"duasını kabul etti\",\"tespih edenlerden\"]},{\"label\":\"Zelle Nedir ve Anlamı\",\"text\":\"Hz. Yunus'un Allah'tan izin almadan halkını bırakıp gitmesi bir zelle örneğidir. Zelle, peygamberlerde kasıt olmaksızın meydana gelen küçük unutma veya yanılma türündeki kusurlardır.\",\"highlightWords\":[\"zelle örneğidir\",\"kasıt olmaksızın\"]},{\"label\":\"İsmet Sıfatı ile İlişkisi\",\"text\":\"Peygamberlerin kasıtlı olarak günah işlemeleri asla mümkün değildir çünkü onların günahlardan korunmuş olmalarını sağlayan ismet sıfatı vardır. Zelle asla kasıtlı bir isyan veya büyük günah anlamına gelmez.\",\"highlightWords\":[\"ismet sıfatı\",\"kasıtlı bir isyan\"]}]},{\"title\":\"4. Ninova Halkının Tövbesi ve Kıssanın Sonu\",\"subtitle\":\"Halkın tövbe etmesi, sahile çıkış ve kıssanın başarıyla tamamlanışı.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"Şehir Üzerindeki Kara Bulutlar\",\"text\":\"Hz. Yunus şehri terk ettikten bir süre sonra Ninova halkı gökyüzünün kara bulutlarla kaplandığını gördü. Bu durumun peygamberlerine inanmadıkları için başlarına geleceğini anlayarak korktular.\",\"highlightWords\":[\"kara bulutlarla kaplandığını\",\"korktular\"]},{\"label\":\"Halkın Samimi Tövbesi\",\"text\":\"Başlarına gelecek felaketten kurtulmak isteyen Ninova halkı pişmanlık duyarak Allah'a tövbe etti. Yüce Allah halkın bu samimi tövbesini kabul ederek üzerlerindeki kara bulutları kaldırdı.\",\"highlightWords\":[\"samimi tövbesini\",\"kara bulutları kaldırdı\"]},{\"label\":\"Sahile Bırakılma ve İyileşme\",\"text\":\"Büyük balık, Hz. Yunus'u zayıflamış ve hasta bir hâlde Ninova sahiline bıraktı. Üzerine bitirilen geniş yapraklı bir ağacın gölgesinde dinlenen Hz. Yunus kısa sürede eski sağlığına kavuştu.\",\"highlightWords\":[\"hasta bir hâlde\",\"geniş yapraklı bir ağacın\"]},{\"label\":\"Halkına Geri Dönüş ve İman\",\"text\":\"İyileştikten sonra halkına geri dönen Hz. Yunus, onların putperestlikten tamamen vazgeçip Allah'a iman ettiklerini gördü. Böylece peygamberlik görevini başarıyla tamamlamış ve toplumu kurtuluşa ermiştir.\",\"highlightWords\":[\"halkına geri dönen\",\"iman ettiklerini gördü\"]}]},{\"title\":\"5. Hz. Yunus Kıssasından Çıkarılacak Evrensel Dersler\",\"subtitle\":\"Kıssanın günümüz insanına ve bireysel hayatımıza sunduğu temel mesajlar.\",\"themeColor\":\"emerald\",\"items\":[{\"label\":\"Sabır ve Metanet Bilinci\",\"text\":\"Hz. Yunus kıssası insanlara karşılaşılan zorluklar karşısında sabırlı, dirençli ve metin olmanın önemini öğretir. Müslüman insan davetinde ve hayatında sabırla hareket etmelidir.\",\"highlightWords\":[\"sabırlı\",\"metin olmanın\"]},{\"label\":\"Hatasını Kabul Etme Erdemi\",\"text\":\"İnsan ne kadar üstün konumda olursa olsun hata yapabilir; önemli olan bu hatayı fark edip inat etmeden hemen düzeltmektir. Hz. Yunus yaptığı hatadan ders çıkararak Yüce Allah'a sığınmıştır.\",\"highlightWords\":[\"hata yapabilir\",\"hatayı fark edip\"]},{\"label\":\"Tövbe ve Bağışlanma Kapısı\",\"text\":\"Samimi bir şekilde yapılan tövbe, bireylerin ve toplumların hatalarından arınmasını sağlar. Ninova halkının ve Hz. Yunus'un tövbesi Allah'ın merhametine ulaştırmıştır.\",\"highlightWords\":[\"samimi bir şekilde\",\"Allah'ın merhametine\"]},{\"label\":\"Dua ve Teslimiyetin Gücü\",\"text\":\"Sıkıntılı anlarda Allah'a yönelmek, O'na güvenmek ve samimi dua etmek insanın iç huzurunu sağlar. Dua ve teslimiyet, en karanlık anlarda bile umut ışığı olmaktadır.\",\"highlightWords\":[\"Allah'a yönelmek\",\"samimi dua etmek\"]}]}],\"comparisonTable\":{\"title\":\"Hz. Yunus Kıssasında Hz. Yunus ve Ninova Halkının Durumu\",\"headers\":[\"Karşılaştırma Ölçütü\",\"Hz. Yunus'un Durumu\",\"Ninova Halkının Durumu\"],\"rows\":[[\"Başlangıçtaki Tutum\",\"Halkının inanmaması üzerine şehri terk ederek gemiye bindi.\",\"Putperest bir hayat sürerek peygamberin tevhit davetini reddetti.\"],[\"Yaşanan Sıkıntı\",\"Denizde kura sonucu denize atılarak büyük bir balık tarafından yutuldu.\",\"Şehirlerinin üzerini kaplayan kara bulutlar nedeniyle azap korkusu yaşadı.\"],[\"Tövbe ve Yöneliş\",\"Balığın karnında hatasını anlayarak Allah'ı tespih etti ve bağışlandı.\",\"Pişmanlık duyarak topluca Allah'a tövbe etti ve af diledi.\"],[\"Sonuç ve Kurtuluş\",\"Sahile çıkarak sağlığına kavuştu ve peygamberlik görevini tamamladı.\",\"Tövbeleri kabul edilerek iman ettiler ve bir süre refah içinde yaşadılar.\"]]},\"criticalPoints\":[{\"title\":\"Zelle ile Günahın Farkı\",\"description\":\"Zelle, peygamberlerin kasıtsız olarak yaptıkları küçük yanılmaları ifade eder; peygamberlerin asla kasıtlı günah işlememeleri onların ismet sıfatının bir gereğidir.\"},{\"title\":\"Tövbenin Kabul Edilmesi\",\"description\":\"Ninova halkının tövbesi samimi olduğu için Yüce Allah üzerlerindeki azabın kalkmasını sağlamış ve onları bağışlamıştır.\"},{\"title\":\"Kıssaların Amaçları\",\"description\":\"Kur'an'daki kıssalar sadece tarihî hikâye anlatmak için değil, insanlara ahlaki dersler vermek ve doğru yolu göstermek için yer alır.\"},{\"title\":\"Sabır ve Dualı Bekleyiş\",\"description\":\"Hz. Yunus'un balığın karnından kurtuluşu sadece tespih ve sabır sayesinde gerçekleşmiş olup tüm inananlara örnek bir davranıştır.\"}],\"notebookNotes\":[{\"groupTitle\":\"Hz. Yunus'un Kimliği ve Görevi\",\"points\":[\"Hz. Yunus, soyu Hz. Yakub'a dayanan ve Kur'an'da adı geçen peygamberlerdendir.\",\"Peygamberlik görevi verildiğinde otuz yaşındaydı ve Ninova halkına gönderilmiştir.\",\"Ninova halkı putperest bir topluluk olup ilk başta onun davetini reddetmiştir.\"]},{\"groupTitle\":\"Gemi Yolculuğu ve Balık Olayı\",\"points\":[\"Hz. Yunus şehri terk edip bindiği yük dolu gemide kura sonucunda denize atılmıştır.\",\"Yüce Allah'ın emriyle büyük bir balık Hz. Yunus'u yutarak karnında korumuştur.\",\"Hz. Yunus balığın karnında Allah'ı tespih etmiş ve samimi bir şekilde tövbe etmiştir.\"]},{\"groupTitle\":\"Kıssadan Alınacak Temel Dersler\",\"points\":[\"Hz. Yunus'un şehirden ayrılması zelle olarak değerlendirilen kasıtsız bir hatadır.\",\"Ninova halkı azap korkusuyla tövbe etmiş ve Allah onların tövbesini kabul etmiştir.\",\"Kıssa insanlara sabırlı olmayı, hatadan dönmeyi ve Allah'a güvenmeyi öğretir.\"]}],\"footerQuote\":\"Kur'an kıssaları geçmişin hikâyesi değil, bugünün hayatına tutulan rehber ışıklardır.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T19:46:41.240Z"
+}

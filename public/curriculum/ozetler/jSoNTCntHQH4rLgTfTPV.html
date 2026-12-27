@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2. Bakara Suresinin 135-163. Ayetleri — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 6. Sınıf<br/>Kur&#39;an-ı Kerim</div>
+      <div class="title-area">
+        <div class="title-banner">2. Bakara Suresinin 135-163. Ayetleri</div>
+        <div class="subtitle-banner">✨ Bakara Suresi 135-163. ayetlerinin yüzünden okunması, tecvit kuralları ve ana tematik mesajları.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Ayet Meali:</strong> “Ey iman edenler! Sabır ve namazla yardım dileyin. Şüphesiz Allah sabredenlerle beraberdir.” <em>(Bakara Suresi, 153. Ayet)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">11 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Yüzünden Okuma</span>
+                <div>Kur&#39;an-ı Kerim&#39;i Mushaf&#39;tan yani <mark>yazılı metne bakarak</mark> harflerin mahreçlerine ve kurallarına uygun şekilde sesli okumaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Mahreç</span>
+                <div>Kur&#39;an harflerinin <mark>çıkış yerleri</mark> olup her harfin ağız, boğaz veya dudaktaki ilgili noktadan doğru telaffuz edilmesini sağlar.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Tecvit</span>
+                <div>Kur&#39;an-ı Kerim&#39;i <mark>kurallarına uygun</mark>, ses tonunu ve harf özelliklerini gözeterek güzel ve doğru bir şekilde okuma ilmidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">İdgam Mealgunne</span>
+                <div>Tenvin veya sakin nun harfinden sonra yə, nun, mim, vaw harflerinden biri geldiğinde <mark>sesi tizde</mark> bir miktar tutarak okumaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">İdgam Bilagunne</span>
+                <div>Tenvin veya sakin nun harfinden sonra lam veya ra harfi geldiğinde <mark>sesi tutmadan</mark> ve idgam yaparak okuma kuralıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Kıble</span>
+                <div>Müslümanların namaz kılarken yöneldikleri yön olup Mekke şehrindeki <mark>Mescid-i Haram</mark> içinde bulunan Kabe&#39;dir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Şefaat</span>
+                <div>Ahirette peygamberlerin veya izin verilen kişilerin inananların bağışlanması için Allah katında <mark>aracı olması</mark>dır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Hac</span>
+                <div>İslam&#39;ın şartlarından biri olup belirlenen vakitte Mescid-i Haram&#39;daki <mark>kutsal mekanların</mark> usulüne uygun olarak ziyaret edilmesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Safa ve Merve</span>
+                <div>Mekke&#39;de Mescid-i Haram&#39;ın yanında bulunan ve hac ile umre ibadetinde sa&#39;y yapılan <mark>iki kutsal tepedir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Şifa ve Rahmet</span>
+                <div>Kur&#39;an-ı Kerim&#39;in inananların kalplerine huzur vermesi, manevi hastalıklarını iyileştirmesi ve <mark>ilahi merhamet</mark> sunmasıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Sabır</span>
+                <div>İnsanın zorluklar, musibetler ve ibadetler karşısında <mark>direnç göstermesi</mark>, acele etmeden Allah&#39;a güvenerek sebat etmesidir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Bakara Suresi 135-163. Ayetlerinin Okunması ve Hazırlık</div>
+        <p class="sec-sub">Kur&#39;an okumaya başlarken dikkat edilecek temel adımlar ve kurallar.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Abdest Almak:</strong> Kur&#39;an-ı Kerim&#39;i yüzünden okumaya başlarken <mark>abdestli olmaya</mark> özen gösterilmelidir. Bu durum okunan kelimelere verilen önemi ve <mark>saygıyı gösterir</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Euzübesmele Çekmek:</strong> Okumaya her zaman <mark>euzübesmele çekilerek</mark> başlanır. Bu uygulama şeytandan Allah&#39;a sığınma ve <mark>doğru niyetle</mark> yola çıkma amacı taşır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Mahreçlere Dikkat Etmek:</strong> Ayetler okunurken harflerin <mark>mahreçlerine uygun</mark> olarak telaffuz edilmesine dikkat edilir. Her harfin hakkı verilerek <mark>doğru seslendirme</mark> yapılır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Dinleme ve Takip:</strong> Ayetler ses kayıtlarından veya öğretmenden <mark>dinlenerek takip</mark> edilir. <mark>Grup çalışmalarında</mark> arkadaşlar birbirinin okuyuşunu kitaptan izler.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">5</div>
+                <div class="list-content"><strong>Yapıcı Eleştiri:</strong> Okuma sırasında hatası olan arkadaşlara <mark>yapıcı ve saygılı</mark> ifadelerle yardımcı olunur. Hataların düzeltilmesi <mark>sabırlı bir yaklaşımla</mark> desteklenir.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Tecvit Kurallarının Uygulanması</div>
+        <p class="sec-sub">Bakara Suresi ayetlerinde geçen temel tecvit kural uygulamaları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Tecvit Bilinci:</strong> Kur&#39;an-ı Kerim&#39;i doğru ve güzel okumak için <mark>tecvit kurallarına</mark> uyulmalıdır. Öğrenilen kurallar okunan ayetlerde tek tek tespit edilip uygulanır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>İdgam Mealgunne Uygulaması:</strong> Ayetlerde geçen <mark>idgam mealgunne</mark> kuralı usulüne uygun şekilde seslendirilir. <mark>Ses genizde</mark> bir miktar tutularak harfin geçişi sağlanır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>İdgam Bilagunne Uygulaması:</strong> İdgam bilagunne kuralı gereği bazı harfler ses tutulmadan okunur. Bu kural okuyuşa <mark>akıcılık ve uyum</mark> kazandırır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Usulüne Uygun Okuma:</strong> Kur&#39;an-ı Kerim <mark>usulüne uygun</mark> olarak yüzünden seslendirilir. Okuma esnasında <mark>acele edilmeden</mark> harf sürelerine riayet edilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">5</div>
+                <div class="list-content"><strong>Düzenli Pratik:</strong> Tecvit kurallarının pekişmesi için ayetler üzerinde <mark>düzenli okuma</mark> çalışmaları yapılır. <mark>Düzenli tekrar</mark> kişinin okuyuşunu güzelleştirir.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Kıble Değişikliği ve Toplumsal Denge</div>
+        <p class="sec-sub">Müslümanların yöneldiği kıblenin Mescid-i Haram olarak belirlenmesi.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Kıblenin Tayini:</strong> Müslümanların namazda <mark>Mescid-i Haram&#39;a</mark> yönelmesi ayetlerle emredilmiştir. Bu durum <mark>toplumsal birliği</mark> ve ortak yönü pekiştirir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Orta Ümmet Olmak:</strong> Allah insanları dengeli ve adil bir toplum olması için <mark>orta ümmet</mark> kılmıştır. Müslümanlar hayatın her alanında <mark>ölçülü ve örnek</mark> bir duruş sergiler.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Peygamberin Örnekliği:</strong> <mark>Hz. Muhammed</mark> insanlara Allah&#39;ın ayetlerini okur ve onları eğitir. Peygamberin rehberliği inananların <mark>doğru yolu</mark> bulmasını sağlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>İmtihan Bilinci:</strong> İnsanlar hayat boyunca <mark>çeşitli zorluklar</mark> ve ibadetlerle sınanır. <mark>Sabırlı davrananlar</mark> bu imtihanları başarıyla atlatan kullar olur.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. İbadetler, Safa ve Merve Tepeleri</div>
+        <p class="sec-sub">Hac, umre ibadetleri ve sabır ile namazın önemi.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Safa ve Merve&#39;nin Önemi:</strong> <mark>Safa ile Merve</mark> tepeleri Allah&#39;ın koyduğu <mark>nişanelerdendir</mark>. Bu alanlarda hac veya umre yapanların ibadet etmesinde herhangi bir sakınca yoktur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Sabır ve Namaz:</strong> İnananlar zorluklar karşısında <mark>sabır ve namaz</mark>la Allah&#39;tan yardım ister. Bu iki ibadet insanın <mark>ruhsal direncini</mark> artırır ve huzur verir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Gerçek İyilik:</strong> İyilik ve <mark>takva sahibi</mark> olmak Allah&#39;ın emirlerine içtenlikle uymaktan geçer. İbadetler sadece <mark>Allah rızası</mark> gözetilerek yerine getirilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Musibetlere Karşı Tutum:</strong> Başa gelen <mark>musibetler karşısında</mark> inananlar <mark>sabır gösterir</mark>. Zorluklar karşısında metanetli durmak müslümanın temel özelliğidir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Tecvit Kuralları Karşılaştırması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Ölçüt</th><th>İdgam Mealgunne</th><th>İdgam Bilagunne</th></tr></thead>
+              <tbody><tr><td>Uygulama Biçimi</td><td>Sesi genizde bir miktar tutarak okuma yapılır.</td><td>Sesi hiç tutmadan direkt geçiş yapılır.</td></tr><tr><td>Harf Grubu</td><td>Yə, nun, mim ve vaw harfleri ile gerçekleşir.</td><td>Lam ve ra harfleri ile gerçekleşir.</td></tr><tr><td>Okuyuş Etkisi</td><td>Okuyuşta yumuşak bir tını ve ses tutulumu sağlar.</td><td>Okuyuşa hız, netlik ve akıcılık kazandırır.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Abdest ve Kur&#39;an Okuma:</strong> Kur&#39;an-ı Kerim&#39;i yüzünden okurken abdestli olmaya özen göstermek hem edep hem de kitaba duyulan saygının gereğidir.</div><div class="trap-card"><strong>Tecvit ve Mahreç Ayrımı:</strong> Harflerin çıkış yeri olan mahreç ile kurallı okuyuşu sağlayan tecvit birbirinden farklı ama birbirini tamamlayan unsurlardır.</div><div class="trap-card"><strong>Sabır ve Namaz Dengesi:</strong> Zorluklar karşısında acele etmek yerine sabretmek ve namazla destek aramak ayetlerde sıkça vurgulanan temel ilkedir.</div><div class="trap-card"><strong>Kıble Yönü Birliği:</strong> Müslümanların ibadette Mescid-i Haram&#39;a yönelmesi dünyadaki tüm inananlar arasında güçlü bir birlik ve beraberlik bağı kurar.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Kur&#39;an-ı Kerim&#39;i okumak, anlamak ve kurallarına uygun yaşamak insanın kalbine huzur veren en büyük rehberdir.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"6. Sınıf","courseTitle":"Kur'an-ı Kerim","unitTitle":"3. KUR'AN-I KERİM'İ ÖĞRENİYORUM","title":"2. Bakara Suresinin 135-163. Ayetleri","subtitle":"Bakara Suresi 135-163. ayetlerinin yüzünden okunması, tecvit kuralları ve ana tematik mesajları.","mottoOrQuote":{"label":"Ayet Meali","text":"Ey iman edenler! Sabır ve namazla yardım dileyin. Şüphesiz Allah sabredenlerle beraberdir.","source":"Bakara Suresi, 153. Ayet"}},"concepts":[{"term":"Yüzünden Okuma","definition":"Kur'an-ı Kerim'i Mushaf'tan yani yazılı metne bakarak harflerin mahreçlerine ve kurallarına uygun şekilde sesli okumaktır.","highlightKeyword":"yazılı metne bakarak","color":"amber"},{"term":"Mahreç","definition":"Kur'an harflerinin çıkış yerleri olup her harfin ağız, boğaz veya dudaktaki ilgili noktadan doğru telaffuz edilmesini sağlar.","highlightKeyword":"çıkış yerleri","color":"emerald"},{"term":"Tecvit","definition":"Kur'an-ı Kerim'i kurallarına uygun, ses tonunu ve harf özelliklerini gözeterek güzel ve doğru bir şekilde okuma ilmidir.","highlightKeyword":"kurallarına uygun","color":"sky"},{"term":"İdgam Mealgunne","definition":"Tenvin veya sakin nun harfinden sonra yə, nun, mim, vaw harflerinden biri geldiğinde sesi tizde bir miktar tutarak okumaktır.","highlightKeyword":"sesi tizde","color":"rose"},{"term":"İdgam Bilagunne","definition":"Tenvin veya sakin nun harfinden sonra lam veya ra harfi geldiğinde sesi tutmadan ve idgam yaparak okuma kuralıdır.","highlightKeyword":"sesi tutmadan","color":"violet"},{"term":"Kıble","definition":"Müslümanların namaz kılarken yöneldikleri yön olup Mekke şehrindeki Mescid-i Haram içinde bulunan Kabe'dir.","highlightKeyword":"Mescid-i Haram","color":"orange"},{"term":"Şefaat","definition":"Ahirette peygamberlerin veya izin verilen kişilerin inananların bağışlanması için Allah katında aracı olmasıdır.","highlightKeyword":"aracı olması","color":"amber"},{"term":"Hac","definition":"İslam'ın şartlarından biri olup belirlenen vakitte Mescid-i Haram'daki kutsal mekanların usulüne uygun olarak ziyaret edilmesidir.","highlightKeyword":"kutsal mekanların","color":"emerald"},{"term":"Safa ve Merve","definition":"Mekke'de Mescid-i Haram'ın yanında bulunan ve hac ile umre ibadetinde sa'y yapılan iki kutsal tepedir.","highlightKeyword":"iki kutsal tepedir","color":"sky"},{"term":"Şifa ve Rahmet","definition":"Kur'an-ı Kerim'in inananların kalplerine huzur vermesi, manevi hastalıklarını iyileştirmesi ve ilahi merhamet sunmasıdır.","highlightKeyword":"ilahi merhamet","color":"rose"},{"term":"Sabır","definition":"İnsanın zorluklar, musibetler ve ibadetler karşısında direnç göstermesi, acele etmeden Allah'a güvenerek sebat etmesidir.","highlightKeyword":"direnç göstermesi","color":"violet"}],"sections":[{"title":"1. Bakara Suresi 135-163. Ayetlerinin Okunması ve Hazırlık","subtitle":"Kur'an okumaya başlarken dikkat edilecek temel adımlar ve kurallar.","themeColor":"sky","items":[{"label":"Abdest Almak","text":"Kur'an-ı Kerim'i yüzünden okumaya başlarken abdestli olmaya özen gösterilmelidir. Bu durum okunan kelimelere verilen önemi ve saygıyı gösterir.","highlightWords":["abdestli olmaya","saygıyı gösterir"]},{"label":"Euzübesmele Çekmek","text":"Okumaya her zaman euzübesmele çekilerek başlanır. Bu uygulama şeytandan Allah'a sığınma ve doğru niyetle yola çıkma amacı taşır.","highlightWords":["euzübesmele çekilerek","doğru niyetle"]},{"label":"Mahreçlere Dikkat Etmek","text":"Ayetler okunurken harflerin mahreçlerine uygun olarak telaffuz edilmesine dikkat edilir. Her harfin hakkı verilerek doğru seslendirme yapılır.","highlightWords":["mahreçlerine uygun","doğru seslendirme"]},{"label":"Dinleme ve Takip","text":"Ayetler ses kayıtlarından veya öğretmenden dinlenerek takip edilir. Grup çalışmalarında arkadaşlar birbirinin okuyuşunu kitaptan izler.","highlightWords":["dinlenerek takip","grup çalışmalarında"]},{"label":"Yapıcı Eleştiri","text":"Okuma sırasında hatası olan arkadaşlara yapıcı ve saygılı ifadelerle yardımcı olunur. Hataların düzeltilmesi sabırlı bir yaklaşımla desteklenir.","highlightWords":["yapıcı ve saygılı","sabırlı bir yaklaşımla"]}]},{"title":"2. Tecvit Kurallarının Uygulanması","subtitle":"Bakara Suresi ayetlerinde geçen temel tecvit kural uygulamaları.","themeColor":"rose","items":[{"label":"Tecvit Bilinci","text":"Kur'an-ı Kerim'i doğru ve güzel okumak için tecvit kurallarına uyulmalıdır. Öğrenilen kurallar okunan ayetlerde tek tek tespit edilip uygulanır.","highlightWords":["tecvit kurallarına"]},{"label":"İdgam Mealgunne Uygulaması","text":"Ayetlerde geçen idgam mealgunne kuralı usulüne uygun şekilde seslendirilir. Ses genizde bir miktar tutularak harfin geçişi sağlanır.","highlightWords":["idgam mealgunne","ses genizde"]},{"label":"İdgam Bilagunne Uygulaması","text":"İdgam bilagunne kuralı gereği bazı harfler ses tutulmadan okunur. Bu kural okuyuşa akıcılık ve uyum kazandırır.","highlightWords":["idgam bilagunne","akıcılık ve uyum"]},{"label":"Usulüne Uygun Okuma","text":"Kur'an-ı Kerim usulüne uygun olarak yüzünden seslendirilir. Okuma esnasında acele edilmeden harf sürelerine riayet edilir.","highlightWords":["usulüne uygun","acele edilmeden"]},{"label":"Düzenli Pratik","text":"Tecvit kurallarının pekişmesi için ayetler üzerinde düzenli okuma çalışmaları yapılır. Düzenli tekrar kişinin okuyuşunu güzelleştirir.","highlightWords":["düzenli okuma","düzenli tekrar"]}]},{"title":"3. Kıble Değişikliği ve Toplumsal Denge","subtitle":"Müslümanların yöneldiği kıblenin Mescid-i Haram olarak belirlenmesi.","themeColor":"violet","items":[{"label":"Kıblenin Tayini","text":"Müslümanların namazda Mescid-i Haram'a yönelmesi ayetlerle emredilmiştir. Bu durum toplumsal birliği ve ortak yönü pekiştirir.","highlightWords":["Mescid-i Haram'a","toplumsal birliği"]},{"label":"Orta Ümmet Olmak","text":"Allah insanları dengeli ve adil bir toplum olması için orta ümmet kılmıştır. Müslümanlar hayatın her alanında ölçülü ve örnek bir duruş sergiler.","highlightWords":["orta ümmet","ölçülü ve örnek"]},{"label":"Peygamberin Örnekliği","text":"Hz. Muhammed insanlara Allah'ın ayetlerini okur ve onları eğitir. Peygamberin rehberliği inananların doğru yolu bulmasını sağlar.","highlightWords":["Hz. Muhammed","doğru yolu"]},{"label":"İmtihan Bilinci","text":"İnsanlar hayat boyunca çeşitli zorluklar ve ibadetlerle sınanır. Sabırlı davrananlar bu imtihanları başarıyla atlatan kullar olur.","highlightWords":["çeşitli zorluklar","Sabırlı davrananlar"]}]},{"title":"4. İbadetler, Safa ve Merve Tepeleri","subtitle":"Hac, umre ibadetleri ve sabır ile namazın önemi.","themeColor":"amber","items":[{"label":"Safa ve Merve'nin Önemi","text":"Safa ile Merve tepeleri Allah'ın koyduğu nişanelerdendir. Bu alanlarda hac veya umre yapanların ibadet etmesinde herhangi bir sakınca yoktur.","highlightWords":["Safa ile Merve","nişanelerdendir"]},{"label":"Sabır ve Namaz","text":"İnananlar zorluklar karşısında sabır ve namazla Allah'tan yardım ister. Bu iki ibadet insanın ruhsal direncini artırır ve huzur verir.","highlightWords":["sabır ve namaz","ruhsal direncini"]},{"label":"Gerçek İyilik","text":"İyilik ve takva sahibi olmak Allah'ın emirlerine içtenlikle uymaktan geçer. İbadetler sadece Allah rızası gözetilerek yerine getirilir.","highlightWords":["takva sahibi","Allah rızası"]},{"label":"Musibetlere Karşı Tutum","text":"Başa gelen musibetler karşısında inananlar sabır gösterir. Zorluklar karşısında metanetli durmak müslümanın temel özelliğidir.","highlightWords":["musibetler karşısında","sabır gösterir"]}]}],"comparisonTable":{"title":"Tecvit Kuralları Karşılaştırması","headers":["Ölçüt","İdgam Mealgunne","İdgam Bilagunne"],"rows":[["Uygulama Biçimi","Sesi genizde bir miktar tutarak okuma yapılır.","Sesi hiç tutmadan direkt geçiş yapılır."],["Harf Grubu","Yə, nun, mim ve vaw harfleri ile gerçekleşir.","Lam ve ra harfleri ile gerçekleşir."],["Okuyuş Etkisi","Okuyuşta yumuşak bir tını ve ses tutulumu sağlar.","Okuyuşa hız, netlik ve akıcılık kazandırır."]]},"criticalPoints":[{"title":"Abdest ve Kur'an Okuma","description":"Kur'an-ı Kerim'i yüzünden okurken abdestli olmaya özen göstermek hem edep hem de kitaba duyulan saygının gereğidir."},{"title":"Tecvit ve Mahreç Ayrımı","description":"Harflerin çıkış yeri olan mahreç ile kurallı okuyuşu sağlayan tecvit birbirinden farklı ama birbirini tamamlayan unsurlardır."},{"title":"Sabır ve Namaz Dengesi","description":"Zorluklar karşısında acele etmek yerine sabretmek ve namazla destek aramak ayetlerde sıkça vurgulanan temel ilkedir."},{"title":"Kıble Yönü Birliği","description":"Müslümanların ibadette Mescid-i Haram'a yönelmesi dünyadaki tüm inananlar arasında güçlü bir birlik ve beraberlik bağı kurar."}],"notebookNotes":[{"groupTitle":"Okuma ve Tecvit Kuralları","points":["Kur'an-ı Kerim euzübesmele çekilerek ve abdestli bir şekilde okunur.","Harflerin mahreçlerine dikkat edilerek doğru telaffuz sağlanır.","İdgam mealgunne ve idgam bilagunne kuralları yerinde uygulanır."]},{"groupTitle":"Ayetlerin Temel Mesajları","points":["Müslümanlar hayatın zorlukları karşısında sabır ve namazla direncini artırır.","Safa ve Merve tepeleri hac ve umre ibadetinin önemli mekanlarındandır.","Kıblenin Mescid-i Haram olarak belirlenmesi toplumsal yön birliği sağlar."]},{"groupTitle":"Toplumsal ve Ahlaki Sorumluluklar","points":["Müslümanlar Allah'ın emirlerine uyarak orta ümmet bilinciyle hareket eder.","Başa gelen musibetler karşısında sabır gösterip Allah'a yönelmek gerekir."]}],"footerQuote":"Kur'an-ı Kerim'i okumak, anlamak ve kurallarına uygun yaşamak insanın kalbine huzur veren en büyük rehberdir."}</script>
+</body>
+</html>

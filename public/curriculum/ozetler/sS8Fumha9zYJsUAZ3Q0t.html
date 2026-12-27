@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>5.ÜNİTE – Yaşayan Dünya Dinleri — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Din Kültürü ve Ahlak Bilgisi</div>
+      <div class="title-area">
+        <div class="title-banner">5.ÜNİTE – Yaşayan Dünya Dinleri</div>
+        <div class="subtitle-banner">✨ Yahudilik, Hristiyanlık, Hinduizm ve Budizm dinlerinin inanç, ibadet, kutsal metin ve kültürel özellikleri.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Temel İlke:</strong> “Tarihin her döneminde olduğu gibi günümüzde de din, akıl sahiplerini kendi istek ve hür iradeleri ile hayırlı olan şeylere sevk eden ilahî emirler bütünüdür.” <em>(Din Kültürü ve Ahlak Bilgisi 7. Sınıf Ders Kitabı, 5. Ünite Giriş Metni.)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">15 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Yahudilik</span>
+                <div><mark>Allah&#39;ın Hz. Musa aracılığıyla</mark> İsrailoğulları&#39;na göndermiş olduğu ilahi dinin adıdır ve Musevilik olarak da bilinir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Tanah</span>
+                <div>Yahudiliğin Tora, Neviim ve Ketuvim olmak üzere üç bölümden ve yirmi dört kitaptan oluşan <mark>yazılı kutsal metinleridir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Talmud</span>
+                <div>Tevrat ile ilgili yapılan yorum ve açıklamalardan oluşan Yahudiliğin <mark>sözlü kutsal metin</mark> külliyatıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Şabat</span>
+                <div>Cuma günü ikindiden sonra başlayıp cumartesi akşamına kadar devam eden Yahudilerin <mark>dinlenme ve ibadet günü</mark>dür.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Hristiyanlık</span>
+                <div>Allah&#39;ın <mark>Hz. İsa aracılığıyla</mark> insanlığa göndermiş olduğu ilahi dinin adıdır ve mensuplarına Hristiyan denir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Teslis</span>
+                <div>Hristiyanlık inancında yer alan Baba, Oğul ve Kutsal Ruh adı verilen <mark>üç kişilikte tek Tanrı</mark> anlayışıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Vaftiz</span>
+                <div>Yeni doğan çocukları <mark>asli günahtan arındırmak</mark> amacıyla suya daldırma veya su serpiştirme suretiyle yapılan törendir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Kitab-ı Mukaddes</span>
+                <div><mark>Eski Ahit ve Yeni Ahit</mark> olmak üzere iki ana bölümden oluşan Hristiyanlığın kutsal kitabıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Hinduizm</span>
+                <div>Hindistan&#39;da Aryanların inançları ile yerli kültürün kaynaşmasından doğan ve <mark>çok tanrılı bir yapı</mark> sergileyen dindir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Kast Sistemi</span>
+                <div>Hindu toplumunu <mark>doğumla belirlenen</mark> ve sınıflar arası geçişe izin vermeyen katı sosyal sınıflara ayıran sistemdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Reenkarnasyon</span>
+                <div>İnsanın ve tüm canlıların doğum, ölüm ve <mark>yeniden doğum döngüsüyle</mark> başka bedenlerde dünyaya gelmesi inancıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Karma</span>
+                <div>Kişinin bu dünyadaki <mark>düşünce, söz ve eylemlerinin sonraki yaşamını belirlemesi</mark> ilkesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Budizm</span>
+                <div>MÖ 6. yüzyılda <mark>Siddharta Gautama&#39;nın aydınlanma düşüncesine</mark> dayanarak Hinduizm&#39;e tepki olarak kurduğu dindir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Nirvana</span>
+                <div>Budizm&#39;de insanın tüm acılardan, arzuhallerden ve karma çarkından kurtulmasını simgeleyen <mark>nihai hedef kurtuluştur</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Tripitaka</span>
+                <div>Buda&#39;nın ölümünün ardından sözlerinin muhafaza edilmesi amacıyla yazılan <mark>Budizm&#39;in kutsal metinleridir</mark>.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Yahudilik</div>
+        <p class="sec-sub">İsrailoğulları tarihi, Tevrat ve Yahudiliğin temel inanç esasları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Tarihsel Gelişim:</strong> Yahudilik, Allah&#39;ın <mark>Hz. Musa</mark> aracılığıyla <mark>İsrailoğulları&#39;na</mark> göndermiş olduğu ilahi bir dindir. <mark>Musevilik</mark> olarak da bilinir ve dinî kimliğin yanı sıra millete mensup olmayı da ifade eder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Tanrı Tasavvuru:</strong> Yahudilik <mark>tek Tanrı inancına</mark> dayanır ve Tanrı&#39;nın eşi veya benzeri olmadığı kabul edilir. <mark>Tevrat&#39;ta</mark> Tanrı genellikle insani özelliklerle tasvir edilmekte olup özel olarak <mark>İsrailoğulları&#39;nın</mark> koruyucusudur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Kutsal Metinler:</strong> Yahudiliğin kutsal metinleri yazılı olan <mark>Tanah</mark> ile sözlü açıklamaları içeren <mark>Talmud</mark>&#39;dan oluşur. <mark>Tanah</mark>; Tora yani <mark>Tevrat</mark>, Neviim ve Ketuvim adlı üç temel bölümden meydana gelmektedir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Ritüel ve İbadet:</strong> Yahudiler günde üç vakit ibadet ederler ve en önemli duaları <mark>Şema Yisrael</mark>&#39;dir. Haftalık ibadet günü cuma ikindiden cumartesi akşamına kadar süren <mark>Şabat</mark>&#39;tır ve bu gün <mark>dinlenme</mark> kabul edilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">5</div>
+                <div class="list-content"><strong>Semboller ve Mekânlar:</strong> Yahudiliğin başlıca sembolleri arasında yedi kollu şamdan olan <mark>Menora</mark>, kipa ve tallit yer alır. İbadetler <mark>sinagog</mark> veya havra adı verilen mekânlarda <mark>hahamlar</mark> liderliğinde gerçekleştirilir.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Hristiyanlık</div>
+        <p class="sec-sub">Hz. İsa&#39;nın tebliği, teslis inancı ve Kitab-ı Mukaddes kültürü.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Tarihsel Gelişim:</strong> Hristiyanlık, Allah&#39;ın <mark>Hz. İsa</mark> aracılığıyla <mark>insanlığa</mark> göndermiş olduğu ilahi dinin adıdır. <mark>Hz. İsa</mark>&#39;nın üç yıllık peygamberliği süresince seçtiği <mark>havariler</mark> onun mesajlarını dünyaya yaymıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Tanrı İnancı:</strong> Hristiyanlıkta <mark>Baba, Oğul ve Kutsal Ruh</mark> olmak üzere üç unsurlu tek Tanrı inancına <mark>teslis</mark> denir. Bu inanca göre Hz. İsa hem Tanrı&#39;nın oğlu hem de insanlığın <mark>kurtarıcısı</mark> olarak kabul edilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Kutsal Metinler:</strong> Hristiyanlığın kutsal metinleri <mark>Eski Ahit ve Yeni Ahit</mark> bölümlerinden oluşan <mark>Kitab-ı Mukaddes</mark>&#39;tir. Yeni Ahit kısmında Matta, Markos, Luka ve Yuhanna adlarıyla bilinen dört resmi <mark>İncil</mark> yer alır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Ritüeller:</strong> Hristiyanlar yeni doğan çocukları asli günahtan arındırmak için <mark>vaftiz</mark> töreni uygularlar. Haftalık ayinler <mark>pazar günleri</mark> <mark>kiliselerde</mark> ilahiler söylenerek, vaaz verilerek ve cemaatle dua edilerek yapılır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">5</div>
+                <div class="list-content"><strong>Semboller ve Mekânlar:</strong> Hristiyanlığın en yaygın sembolleri <mark>haç</mark>, balık ve kuzudur. İbadethanelere <mark>kilise</mark> denirken büyüklerine katedral, <mark>manastırlara</mark> ise ruhbanların dünya işlerinden uzaklaşıp yaşadığı yerler denir.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Hinduizm</div>
+        <p class="sec-sub">Sanatana Dharma, kast sistemi, reenkarnasyon ve karma döngüsü.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Tarihsel Gelişim:</strong> Hinduizm, Orta Asya&#39;dan <mark>Hindistan&#39;a</mark> göç eden <mark>Aryanların</mark> inançları ile yerli halkın kültürünün karışmasından doğmuştur. Hindular kendi dinleri için ezeli yasa anlamındaki <mark>Sanatana Dharma</mark> ifadesini kullanırlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Tanrı Tasavvuru:</strong> <mark>Çok tanrılı</mark> bir din olan Hinduizm&#39;de milyonlarca tanrı tasavvuru bulunmakla birlikte <mark>Brahma, Vişnu ve Şiva</mark> üçlüsü yaygındır. Bu tanrılar sırasıyla <mark>yaratıcı</mark>, koruyucu ve yok edici niteliklere sahiptir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Kast ve Karma:</strong> Hindu toplumunu <mark>brahminler</mark>, kşatriyalar, vaisyalar ve sudralar olarak dört sınıfa ayıran <mark>kast sistemi</mark> vardır. İnsanların bu dünyadaki eylemlerinin sonraki yaşamlarını belirlemesine ise <mark>karma inancı</mark> denir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Ritüel ve Uygulamalar:</strong> Hindular <mark>samsara</mark> adı verilen yeniden doğum döngüsüne inanırlar ve <mark>ölülerini ateşin</mark> arındırıcı gücüyle yakarlar. Beden ve zihni kontrol etme teknikleri içeren <mark>yoga</mark>, dinî ritüellerin önemli bir parçasıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">5</div>
+                <div class="list-content"><strong>Semboller ve Mekânlar:</strong> Hinduizm&#39;in başlıca sembolleri <mark>Om hecesi</mark>, inek ve svastikadır. İbadetler <mark>mandir</mark> adı verilen tapınaklarda gerçekleştirilir ve <mark>Ganj Nehri&#39;nde</mark> yıkanmanın günahlardan arındırdığına inanılır.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Budizm</div>
+        <p class="sec-sub">Siddharta Gautama, sekiz dilimli yol, nirvana ve kutsal metinler.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Tarihsel Gelişim:</strong> Budizm, MÖ 6. yüzyılda <mark>Siddharta Gautama</mark>&#39;nın görüşlerine dayanarak <mark>Hinduizm&#39;e tepki</mark> olarak ortaya çıkmıştır. Kurucusu incir ağacı altında aydınlanmaya ulaştıktan sonra uyanmış anlamına gelen <mark>Buda</mark> unvanını almıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>İnanç Esasları:</strong> Budizm&#39;in ilk dönemlerinde <mark>yaratıcı tanrı inancı</mark> bulunmamakla birlikte zamanla Buda figürsellaşmıştır. <mark>Dört temel hakikat</mark>, sekiz dilimli yol ve <mark>nirmanaya</mark> ulaşma inanç sisteminin temelini oluşturur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Ahlak ve Yol:</strong> Budizm&#39;in <mark>ahlak anlayışı</mark> insanın arzularını dizginleyerek <mark>iç huzura</mark> ulaşmasını hedefler. <mark>Sekiz dilimli yol</mark>; doğru bilgi, doğru çaba, doğru davranış ve doğru konsantrasyon gibi ilkelerden oluşur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Kutsal Metinler:</strong> Buda geride <mark>yazılı metin</mark> bırakmamış olup ölümünden sonra sözleri <mark>Tripitaka</mark> yani <mark>üç sepet</mark> adıyla derlenmiştir. Bu metinler Budist toplulukların inanç ve ibadet esaslarını korumasını sağlamıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">5</div>
+                <div class="list-content"><strong>Ritüeller ve Mekânlar:</strong> Budist ritüelleri çoğunlukla Buda heykelleri önünde bireysel olarak ve <mark>meditasyon</mark> şeklinde yapılır. Dinî yapılar <mark>vihara</mark>, stupa ve pagoda olarak adlandırılırken <mark>Dharmaçarka</mark> ise sekiz dilimli yolun sembolüdür.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Yaşayan Dünya Dinleri Karşılaştırma Tablosu</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Ölçüt</th><th>Yahudilik</th><th>Hristiyanlık</th><th>Hinduizm</th></tr></thead>
+              <tbody><tr><td>Kurucu veya Önder</td><td>Hz. Musa peygamber.</td><td>Hz. İsa peygamber.</td><td>Belirli bir kurucusu yoktur.</td></tr><tr><td>Kutsal Kitap</td><td>Tanah ve Tevrat metinleri.</td><td>Kitab-ı Mukaddes ve İncil.</td><td>Vedalar ve ilham metinleri.</td></tr><tr><td>İbadet Yeri</td><td>Sinagog veya havra mekânı.</td><td>Kilise, katedral ve şapel.</td><td>Mandir adı verilen tapınak.</td></tr><tr><td>Temel Özellik</td><td>İsrailoğulları soyuna özeldir.</td><td>Teslis ve vaftiz inancı vardır.</td><td>Kast sistemi ve reenkarnasyon.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Yahudilikte Millî Kimlik:</strong> Yahudilik hem bir dinî inanç hem de İsrailoğulları soyuna mensup olmayı gerektiren millî bir kimlik özelliği taşır.</div><div class="trap-card"><strong>Hristiyanlıkta Teslis Anlayışı:</strong> Hristiyanlıkta yer alan teslis inancı Baba, Oğul ve Kutsal Ruh olmak üzere üç kişilikte tek Tanrı kabulünü ifade eder.</div><div class="trap-card"><strong>Hinduizmde Kast Sistemi:</strong> Hinduizm&#39;de toplumu sınıflara ayıran kast sistemi doğumla kazanılır ve sınıflar arasında geçiş kesinlikle yasaktır.</div><div class="trap-card"><strong>Budizmde Yaratıcı Tanrı:</strong> Budizm&#39;in ilk dönemlerinde kişisel ve yaratıcı bir tanrı inancı yer almaz; nihai hedef nirmanaya ulaşmaktır.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Yaşayan dünya dinlerini tanımak, farklı inanç dünyalarını anlamayı ve insanî değerlerde buluşmayı sağlar.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"unit","header":{"grade":"7. Sınıf","courseTitle":"Din Kültürü ve Ahlak Bilgisi","unitTitle":"5.ÜNİTE – Yaşayan Dünya Dinleri","title":"5.ÜNİTE – Yaşayan Dünya Dinleri","subtitle":"Yahudilik, Hristiyanlık, Hinduizm ve Budizm dinlerinin inanç, ibadet, kutsal metin ve kültürel özellikleri.","mottoOrQuote":{"label":"Temel İlke","text":"Tarihin her döneminde olduğu gibi günümüzde de din, akıl sahiplerini kendi istek ve hür iradeleri ile hayırlı olan şeylere sevk eden ilahî emirler bütünüdür.","source":"Din Kültürü ve Ahlak Bilgisi 7. Sınıf Ders Kitabı, 5. Ünite Giriş Metni."}},"concepts":[{"term":"Yahudilik","definition":"Allah'ın Hz. Musa aracılığıyla İsrailoğulları'na göndermiş olduğu ilahi dinin adıdır ve Musevilik olarak da bilinir.","highlightKeyword":"Allah'ın Hz. Musa aracılığıyla","color":"amber"},{"term":"Tanah","definition":"Yahudiliğin Tora, Neviim ve Ketuvim olmak üzere üç bölümden ve yirmi dört kitaptan oluşan yazılı kutsal metinleridir.","highlightKeyword":"yazılı kutsal metinleridir","color":"emerald"},{"term":"Talmud","definition":"Tevrat ile ilgili yapılan yorum ve açıklamalardan oluşan Yahudiliğin sözlü kutsal metin külliyatıdır.","highlightKeyword":"sözlü kutsal metin","color":"sky"},{"term":"Şabat","definition":"Cuma günü ikindiden sonra başlayıp cumartesi akşamına kadar devam eden Yahudilerin dinlenme ve ibadet günüdür.","highlightKeyword":"dinlenme ve ibadet günü","color":"rose"},{"term":"Hristiyanlık","definition":"Allah'ın Hz. İsa aracılığıyla insanlığa göndermiş olduğu ilahi dinin adıdır ve mensuplarına Hristiyan denir.","highlightKeyword":"Hz. İsa aracılığıyla","color":"violet"},{"term":"Teslis","definition":"Hristiyanlık inancında yer alan Baba, Oğul ve Kutsal Ruh adı verilen üç kişilikte tek Tanrı anlayışıdır.","highlightKeyword":"üç kişilikte tek Tanrı","color":"orange"},{"term":"Vaftiz","definition":"Yeni doğan çocukları asli günahtan arındırmak amacıyla suya daldırma veya su serpiştirme suretiyle yapılan törendir.","highlightKeyword":"asli günahtan arındırmak","color":"amber"},{"term":"Kitab-ı Mukaddes","definition":"Eski Ahit ve Yeni Ahit olmak üzere iki ana bölümden oluşan Hristiyanlığın kutsal kitabıdır.","highlightKeyword":"Eski Ahit ve Yeni Ahit","color":"emerald"},{"term":"Hinduizm","definition":"Hindistan'da Aryanların inançları ile yerli kültürün kaynaşmasından doğan ve çok tanrılı bir yapı sergileyen dindir.","highlightKeyword":"çok tanrılı bir yapı","color":"sky"},{"term":"Kast Sistemi","definition":"Hindu toplumunu doğumla belirlenen ve sınıflar arası geçişe izin vermeyen katı sosyal sınıflara ayıran sistemdir.","highlightKeyword":"doğumla belirlenen","color":"rose"},{"term":"Reenkarnasyon","definition":"İnsanın ve tüm canlıların doğum, ölüm ve yeniden doğum döngüsüyle başka bedenlerde dünyaya gelmesi inancıdır.","highlightKeyword":"yeniden doğum döngüsüyle","color":"violet"},{"term":"Karma","definition":"Kişinin bu dünyadaki düşünce, söz ve eylemlerinin sonraki yaşamını belirlemesi ilkesidir.","highlightKeyword":"düşünce, söz ve eylemlerinin sonraki yaşamını belirlemesi","color":"orange"},{"term":"Budizm","definition":"MÖ 6. yüzyılda Siddharta Gautama'nın aydınlanma düşüncesine dayanarak Hinduizm'e tepki olarak kurduğu dindir.","highlightKeyword":"Siddharta Gautama'nın aydınlanma düşüncesine","color":"amber"},{"term":"Nirvana","definition":"Budizm'de insanın tüm acılardan, arzuhallerden ve karma çarkından kurtulmasını simgeleyen nihai hedef kurtuluştur.","highlightKeyword":"nihai hedef kurtuluştur","color":"emerald"},{"term":"Tripitaka","definition":"Buda'nın ölümünün ardından sözlerinin muhafaza edilmesi amacıyla yazılan Budizm'in kutsal metinleridir.","highlightKeyword":"Budizm'in kutsal metinleridir","color":"sky"}],"sections":[{"title":"1. Yahudilik","subtitle":"İsrailoğulları tarihi, Tevrat ve Yahudiliğin temel inanç esasları.","themeColor":"sky","items":[{"label":"Tarihsel Gelişim","text":"Yahudilik, Allah'ın Hz. Musa aracılığıyla İsrailoğulları'na göndermiş olduğu ilahi bir dindir. Musevilik olarak da bilinir ve dinî kimliğin yanı sıra millete mensup olmayı da ifade eder.","highlightWords":["Hz. Musa","İsrailoğulları'na","Musevilik"]},{"label":"Tanrı Tasavvuru","text":"Yahudilik tek Tanrı inancına dayanır ve Tanrı'nın eşi veya benzeri olmadığı kabul edilir. Tevrat'ta Tanrı genellikle insani özelliklerle tasvir edilmekte olup özel olarak İsrailoğulları'nın koruyucusudur.","highlightWords":["tek Tanrı inancına","Tevrat'ta","İsrailoğulları'nın"]},{"label":"Kutsal Metinler","text":"Yahudiliğin kutsal metinleri yazılı olan Tanah ile sözlü açıklamaları içeren Talmud'dan oluşur. Tanah; Tora yani Tevrat, Neviim ve Ketuvim adlı üç temel bölümden meydana gelmektedir.","highlightWords":["Tanah","Talmud","Tevrat"]},{"label":"Ritüel ve İbadet","text":"Yahudiler günde üç vakit ibadet ederler ve en önemli duaları Şema Yisrael'dir. Haftalık ibadet günü cuma ikindiden cumartesi akşamına kadar süren Şabat'tır ve bu gün dinlenme kabul edilir.","highlightWords":["Şema Yisrael","Şabat","dinlenme"]},{"label":"Semboller ve Mekânlar","text":"Yahudiliğin başlıca sembolleri arasında yedi kollu şamdan olan Menora, kipa ve tallit yer alır. İbadetler sinagog veya havra adı verilen mekânlarda hahamlar liderliğinde gerçekleştirilir.","highlightWords":["Menora","sinagog","hahamlar"]}]},{"title":"2. Hristiyanlık","subtitle":"Hz. İsa'nın tebliği, teslis inancı ve Kitab-ı Mukaddes kültürü.","themeColor":"rose","items":[{"label":"Tarihsel Gelişim","text":"Hristiyanlık, Allah'ın Hz. İsa aracılığıyla insanlığa göndermiş olduğu ilahi dinin adıdır. Hz. İsa'nın üç yıllık peygamberliği süresince seçtiği havariler onun mesajlarını dünyaya yaymıştır.","highlightWords":["Hz. İsa","havariler","insanlığa"]},{"label":"Tanrı İnancı","text":"Hristiyanlıkta Baba, Oğul ve Kutsal Ruh olmak üzere üç unsurlu tek Tanrı inancına teslis denir. Bu inanca göre Hz. İsa hem Tanrı'nın oğlu hem de insanlığın kurtarıcısı olarak kabul edilir.","highlightWords":["Baba, Oğul ve Kutsal Ruh","teslis","kurtarıcısı"]},{"label":"Kutsal Metinler","text":"Hristiyanlığın kutsal metinleri Eski Ahit ve Yeni Ahit bölümlerinden oluşan Kitab-ı Mukaddes'tir. Yeni Ahit kısmında Matta, Markos, Luka ve Yuhanna adlarıyla bilinen dört resmi İncil yer alır.","highlightWords":["Kitab-ı Mukaddes","Eski Ahit ve Yeni Ahit","İncil"]},{"label":"Ritüeller","text":"Hristiyanlar yeni doğan çocukları asli günahtan arındırmak için vaftiz töreni uygularlar. Haftalık ayinler pazar günleri kiliselerde ilahiler söylenerek, vaaz verilerek ve cemaatle dua edilerek yapılır.","highlightWords":["vaftiz","pazar günleri","kiliselerde"]},{"label":"Semboller ve Mekânlar","text":"Hristiyanlığın en yaygın sembolleri haç, balık ve kuzudur. İbadethanelere kilise denirken büyüklerine katedral, manastırlara ise ruhbanların dünya işlerinden uzaklaşıp yaşadığı yerler denir.","highlightWords":["haç","kilise","manastırlara"]}]},{"title":"3. Hinduizm","subtitle":"Sanatana Dharma, kast sistemi, reenkarnasyon ve karma döngüsü.","themeColor":"violet","items":[{"label":"Tarihsel Gelişim","text":"Hinduizm, Orta Asya'dan Hindistan'a göç eden Aryanların inançları ile yerli halkın kültürünün karışmasından doğmuştur. Hindular kendi dinleri için ezeli yasa anlamındaki Sanatana Dharma ifadesini kullanırlar.","highlightWords":["Aryanların","Sanatana Dharma","Hindistan'a"]},{"label":"Tanrı Tasavvuru","text":"Çok tanrılı bir din olan Hinduizm'de milyonlarca tanrı tasavvuru bulunmakla birlikte Brahma, Vişnu ve Şiva üçlüsü yaygındır. Bu tanrılar sırasıyla yaratıcı, koruyucu ve yok edici niteliklere sahiptir.","highlightWords":["Çok tanrılı","Brahma, Vişnu ve Şiva","yaratıcı"]},{"label":"Kast ve Karma","text":"Hindu toplumunu brahminler, kşatriyalar, vaisyalar ve sudralar olarak dört sınıfa ayıran kast sistemi vardır. İnsanların bu dünyadaki eylemlerinin sonraki yaşamlarını belirlemesine ise karma inancı denir.","highlightWords":["kast sistemi","brahminler","karma inancı"]},{"label":"Ritüel ve Uygulamalar","text":"Hindular samsara adı verilen yeniden doğum döngüsüne inanırlar ve ölülerini ateşin arındırıcı gücüyle yakarlar. Beden ve zihni kontrol etme teknikleri içeren yoga, dinî ritüellerin önemli bir parçasıdır.","highlightWords":["samsara","ölülerini ateşin","yoga"]},{"label":"Semboller ve Mekânlar","text":"Hinduizm'in başlıca sembolleri Om hecesi, inek ve svastikadır. İbadetler mandir adı verilen tapınaklarda gerçekleştirilir ve Ganj Nehri'nde yıkanmanın günahlardan arındırdığına inanılır.","highlightWords":["Om hecesi","mandir","Ganj Nehri'nde"]}]},{"title":"4. Budizm","subtitle":"Siddharta Gautama, sekiz dilimli yol, nirvana ve kutsal metinler.","themeColor":"amber","items":[{"label":"Tarihsel Gelişim","text":"Budizm, MÖ 6. yüzyılda Siddharta Gautama'nın görüşlerine dayanarak Hinduizm'e tepki olarak ortaya çıkmıştır. Kurucusu incir ağacı altında aydınlanmaya ulaştıktan sonra uyanmış anlamına gelen Buda unvanını almıştır.","highlightWords":["Siddharta Gautama","Hinduizm'e tepki","Buda"]},{"label":"İnanç Esasları","text":"Budizm'in ilk dönemlerinde yaratıcı tanrı inancı bulunmamakla birlikte zamanla Buda figürsellaşmıştır. Dört temel hakikat, sekiz dilimli yol ve nirmanaya ulaşma inanç sisteminin temelini oluşturur.","highlightWords":["yaratıcı tanrı inancı","Dört temel hakikat","nirmanaya"]},{"label":"Ahlak ve Yol","text":"Budizm'in ahlak anlayışı insanın arzularını dizginleyerek iç huzura ulaşmasını hedefler. Sekiz dilimli yol; doğru bilgi, doğru çaba, doğru davranış ve doğru konsantrasyon gibi ilkelerden oluşur.","highlightWords":["ahlak anlayışı","Sekiz dilimli yol","iç huzura"]},{"label":"Kutsal Metinler","text":"Buda geride yazılı metin bırakmamış olup ölümünden sonra sözleri Tripitaka yani üç sepet adıyla derlenmiştir. Bu metinler Budist toplulukların inanç ve ibadet esaslarını korumasını sağlamıştır.","highlightWords":["Tripitaka","üç sepet","yazılı metin"]},{"label":"Ritüeller ve Mekânlar","text":"Budist ritüelleri çoğunlukla Buda heykelleri önünde bireysel olarak ve meditasyon şeklinde yapılır. Dinî yapılar vihara, stupa ve pagoda olarak adlandırılırken Dharmaçarka ise sekiz dilimli yolun sembolüdür.","highlightWords":["meditasyon","vihara","Dharmaçarka"]}]}],"comparisonTable":{"title":"Yaşayan Dünya Dinleri Karşılaştırma Tablosu","headers":["Ölçüt","Yahudilik","Hristiyanlık","Hinduizm"],"rows":[["Kurucu veya Önder","Hz. Musa peygamber.","Hz. İsa peygamber.","Belirli bir kurucusu yoktur."],["Kutsal Kitap","Tanah ve Tevrat metinleri.","Kitab-ı Mukaddes ve İncil.","Vedalar ve ilham metinleri."],["İbadet Yeri","Sinagog veya havra mekânı.","Kilise, katedral ve şapel.","Mandir adı verilen tapınak."],["Temel Özellik","İsrailoğulları soyuna özeldir.","Teslis ve vaftiz inancı vardır.","Kast sistemi ve reenkarnasyon."]]},"criticalPoints":[{"title":"Yahudilikte Millî Kimlik","description":"Yahudilik hem bir dinî inanç hem de İsrailoğulları soyuna mensup olmayı gerektiren millî bir kimlik özelliği taşır."},{"title":"Hristiyanlıkta Teslis Anlayışı","description":"Hristiyanlıkta yer alan teslis inancı Baba, Oğul ve Kutsal Ruh olmak üzere üç kişilikte tek Tanrı kabulünü ifade eder."},{"title":"Hinduizmde Kast Sistemi","description":"Hinduizm'de toplumu sınıflara ayıran kast sistemi doğumla kazanılır ve sınıflar arasında geçiş kesinlikle yasaktır."},{"title":"Budizmde Yaratıcı Tanrı","description":"Budizm'in ilk dönemlerinde kişisel ve yaratıcı bir tanrı inancı yer almaz; nihai hedef nirmanaya ulaşmaktır."}],"notebookNotes":[{"groupTitle":"Yahudilik Defter Notları","points":["Yahudilik, Hz. Musa aracılığıyla İsrailoğulları'na gönderilen ve Musevilik olarak da bilinen ilahi bir dindir.","Yahudiliğin yazılı kutsal metinlerine Tanah, sözlü metinlerine ise Talmud adı verilmektedir.","Yahudilerde haftalık ibadet ve dinlenme günü cumartesi günü kutlanan Şabat'tır."]},{"groupTitle":"Hristiyanlık Defter Notları","points":["Hristiyanlık, Hz. İsa aracılığıyla gönderilmiş olup kutsal kitabına Kitab-ı Mukaddes denir.","Hristiyanlıkta Baba, Oğul ve Kutsal Ruh inancına teslis, günahlardan arınma törenine ise vaftiz denir.","Hristiyanların ibadethaneleri kilise olarak adlandırılır ve ayinler genellikle pazar günleri yapılır."]},{"groupTitle":"Hinduizm ve Budizm Defter Notları","points":["Hinduizm, Aryan inançlarıyla yerli kültürün birleşmesinden doğan çok tanrılı bir yaşam tarzı dinidir.","Hinduizm'de doğumla belirlenen katı sosyal sınıflara kast sistemi, ruh göçüne ise reenkarnasyon denir.","Budizm, MÖ 6. yüzyılda Siddharta Gautama tarafından kurulmuş olup nihai hedefi insanı nirmanaya ulaştırmaktır."]}],"footerQuote":"Yaşayan dünya dinlerini tanımak, farklı inanç dünyalarını anlamayı ve insanî değerlerde buluşmayı sağlar."}</script>
+</body>
+</html>

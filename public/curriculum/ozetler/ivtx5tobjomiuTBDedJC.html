@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2. Sosyal Sorunların Çözümünde Peygamberimiz — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 8. Sınıf<br/>Peygamberimizin Hayatı</div>
+      <div class="title-area">
+        <div class="title-banner">2. Sosyal Sorunların Çözümünde Peygamberimiz</div>
+        <div class="subtitle-banner">✨ Peygamberimizin adalet, ehliyet, istişare ve dürüstlük ilkeleriyle toplumsal sorunlara getirdiği kalıcı çözümler.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Adalet İlkesi:</strong> “Sizden öncekiler aralarında soylu biri hırsızlık yaptığında onu bırakıvermeleri, zayıf biri hırsızlık yaptığında ise onu cezalandırmaları sebebiyle helak olmuştur.” <em>(Müslim, Hudud, 8.)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">11 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Adalet</span>
+                <div>Hak ve hukuka uygunluk, her şeye hak ettiği değeri verme ve <mark>kanunlar önünde herkesin eşit olmasını</mark> sağlama erdemidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">İltimas</span>
+                <div>Bir kişiye yakınlığından veya ayrıcalıklı konumundan ötürü hak etmediği bir konuda <mark>kayırma ve ayrıcalık tanıma</mark> haksızlığıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Ehliyet</span>
+                <div>Bir görevi veya işi yapabilmek için <mark>gerekli bilgi, beceri</mark>, yetenek ve yeterliliğe sahip olma durumunu ifade eder.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Liyakat</span>
+                <div>Bir makam veya görev için o işe <mark>en uygun ve layık olan kişinin</mark> seçilmesi ve görevlendirilmesi ilkesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">İstişare</span>
+                <div>Önemli işlerde doğru karara ulaşmak amacıyla uzman kişilere danışmak ve <mark>karşılıklı görüş alışverişinde bulunmaktır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Şûra</span>
+                <div>Toplumsal ve yönetsel konularda danışma meclisi niteliği taşıyan ve <mark>ortak akılla karar almayı</mark> sağlayan İslami kavramdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Vekalet</span>
+                <div>Bir görevi veya yetkiyi başka birine devretme ve onun adına bu <mark>sorumluluğu yerine getirme yetkisidir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Vebal</span>
+                <div>Yapılan kötü işlerin, haksızlıkların veya görev ihmallerinin ahlaki ve dini açıdan taşıdığı <mark>ağır sorumluluktur</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Hamis</span>
+                <div>Yönetim gücünü elinde bulunduran, halkı <mark>koruyup gözeten</mark>, hak ve adaletle muamele eden koruyucu otoritedir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Musab bin Umeyr</span>
+                <div>Peygamberimiz tarafından Birinci Akabe Biati sonrasında Medine&#39;ye İslam&#39;ı öğretmekle görevlendirilen <mark>ilk öğretmen sahabidir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Muaz bin Cebel</span>
+                <div>Sevgili Peygamberimiz tarafından İslam&#39;ı öğretmek ve adil yönetim uygulamak üzere <mark>Yemen&#39;e vali olarak gönderilen</mark> sahabidir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Kanun Önünde Eşitlik ve Adalet</div>
+        <p class="sec-sub">Peygamberimizin adalet anlayışı ve hukukun üstünlüğü ilkesi.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Herkes İçin Eşitlik:</strong> Adil bir yönetici olarak Peygamberimiz, zengin olsun fakir olsun Yüce Allah’ın <mark>kanunları önünde herkese eşit davranmıştır</mark>. Kimseye karşı herhangi bir <mark>ayrıcalık veya kayırma</mark> yapmamıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Mekke&#39;deki Hırsızlık Olayı:</strong> Mekke’nin <mark>soylu kadınlarından biri hırsızlık yapınca</mark> yakınları cezadan kurtulması için Üsame&#39;yi aracı olarak göndermiştir. Peygamberimiz bu durumu kesinlikle reddederek <mark>adaletten taviz vermemiştir</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Hz. Fatıma Örneği:</strong> Sevgili Peygamberimiz <mark>hukukun üstünlüğünü</mark> vurgulamak için <mark>kendi kızı Fatıma dahi</mark> suç işlese cezasını vereceğini belirtmiştir. Bu tutum, İslam toplumunda adaletin sarsılmaz temelini oluşturmuştur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Geçmiş Milletlerin Helakı:</strong> Peygamberimiz soyluların kayrılıp zayıfların cezalandırıldığı <mark>geçmiş toplumların</mark> bu adaletsizlik yüzünden <mark>helak olduğunu bildirmiştir</mark>. Kanun önünde imtiyaz tanınmaması toplumsal barışın en büyük teminatıdır.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. İşi Ehline Vermek ve Liyakat</div>
+        <p class="sec-sub">Yönetimde ehliyet, görev dağılımı ve yetki sorumluluğu.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Ehline Teslim Edilen Görevler:</strong> <mark>İşi ehline vermek</mark> adil bir yönetim için vazgeçilmez şartlardan biridir. Peygamber Efendimiz yönetimle ilgili vazifeleri o görevi yapmaya <mark>en uygun olan sahabilerine</mark> vermiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Musab bin Umeyr&#39;in Görevlendirilmesi:</strong> Birinci Akabe Biati’nden sonra <mark>Medinelilere İslam’ı öğretmek</mark> üzere genç sahabi <mark>Musab bin Umeyr</mark> görevlendirilmiştir. Musab&#39;ın samimi çalışmaları pek çok Medinelinin Müslüman olmasına vesile olmuştur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Muaz bin Cebel&#39;in Valiliği:</strong> Hz. Peygamber, <mark>Muaz bin Cebel’i Yemen’e vali</mark> olarak göndererek bölgedeki idari ve dini işleri düzenlemiştir. Muaz orada son derece <mark>faydalı çalışmalar</mark> yaparak halka İslam&#39;ı öğretmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Yöneticilerin Sorumluluğu:</strong> Yönetim gücünü elinde bulunduran kimse <mark>en büyük hamidir</mark> ve haksızlıklara karşı hukuk yoluyla mücadele eder. Şayet yöneticiler <mark>adaletle hükmederse</mark> sevap kazanır, aksi takdirde ağır bir vebal yüklenir.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Kişisel Menfaat ve Rüşvetin Önlenmesi</div>
+        <p class="sec-sub">Kamu malının korunması ve hediye kisvesi altındaki haksız kazançlar.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Menfaat Yasakları:</strong> Peygamberimiz yönetim gücünü elinde bulunduran kimselerin görevlerini kötüye kullanarak <mark>kişisel menfaat sağlamalarını</mark> <mark>kesinlikle yasaklamıştır</mark>. Kamu görevlilerinin bu tür faaliyetlerden uzak durması gerekir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Zekât Memuru Olayı:</strong> Bir <mark>zekât memuru</mark> topladığı mallarla gelip bunların bir kısmının kendisine <mark>hediye verildiğini söylemiştir</mark>. Hz. Peygamber bu durumu asla hoş görmemiş ve memurun hediye almasını engellemiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Hak Edilmeyen Kazançlar:</strong> Peygamberimiz memura anne babasının evinde otursaydı o hediyenin kendisine verilip verilmeyeceğini sormuştur. <mark>Hak etmeyen kimselerin</mark> aldığı her şey <mark>kıyamet günü sırtına vebal</mark> olarak yüklenecektir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Rüşvet Yolunun Kapatılması:</strong> Devlet memurlarının yürüttükleri işler karşılığında hediye veya <mark>rüşvet alması</mark> bu uyarılarla <mark>tamamen engellenmiştir</mark>. Bu uygulama, dürüst ve güvenilir bir kamu yönetiminin temelini atmıştır.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. İstişare Etmek ve Ortak Akıl</div>
+        <p class="sec-sub">Kararlarda danışma kültürü ve ashabın görüşlerine verilen değer.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>İstişarenin Anlamı:</strong> İstişare <mark>danışmak</mark> ve <mark>karşılıklı görüş alışverişinde bulunmak</mark> anlamına gelir. Kur&#39;an-ı Kerim&#39;de Müslümanların işlerini istişare ederek yürüttükleri övülmektedir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Önemli Savaşlarda Danışma:</strong> Peygamber Efendimiz alacağı <mark>kritik kararlarda</mark> sahabilerine danışmış ve son kararını istişare neticesine göre vermiştir. <mark>Bedir, Uhud ve Hendek</mark> savaşlarında bu ilkeyi titizlikle uygulamıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Uhud Savaşı Örneği:</strong> Peygamberimiz Medine&#39;de kalıp <mark>savunma savaşı yapmayı</mark> istemesine rağmen <mark>genç sahabilerin meydan savaşı</mark> teklifini kabul etmiştir. Bu durum onun istişareye ve gençlerin görüşüne verdiği değeri gösterir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Ebu Hüreyre&#39;nin Şahitliği:</strong> Ebu Hüreyre Peygamberimizden daha çok <mark>arkadaşlarıyla istişare eden</mark> başka bir kimse görmediğini ifade etmiştir. Bu özellik onun yöneticilikte <mark>ortak akla ne kadar güvendiğini</mark> kanıtlar.</div>
+              </div>
+        </div>
+      </section><section class="box box-green">
+        <div class="box-title">📌 5. Yöneticilerin Temel Sorumlulukları</div>
+        <p class="sec-sub">Peygamberimizin ilkeleri ışığında ideal yönetici profili.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>Sorumluluk ve İyi Davranış:</strong> Peygamberimizin belirlediği ilkeler ışığında yöneticiler <mark>sorumluluk bilinciyle</mark> hareket etmelidir. Yönetimi altındakilere daima <mark>iyi davranmalı</mark> ve hoş muamele sergilemelidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>Koruma ve Gözetme Görevi:</strong> İdeal bir yönetici halkını <mark>koruyup gözetmeli</mark> ve onların karşılaştığı sorunlarla yakından ilgilenmelidir. İyiliği emredip kötülüğe engel olmak yöneticilerin temel vazifesidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>Güvenilirlik ve Dürüstlük:</strong> Yöneticiler işlerinde daima <mark>istişareyi esas almalı</mark>, <mark>dürüst olmalı</mark> ve halkına güven vermelidir. Topluma zorluk çıkaran yöneticiler manevi olarak sorumlu olacaktır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>Yöneticiler İçin Dua:</strong> Peygamberimiz ümmetin yönetimi konusunda görev alıp <mark>halka zorluk çıkaranlara</mark> zorluk, <mark>kolaylık gösterenlere</mark> ise kolaylık verilmesi için dua etmiştir. Bu hadis yöneticilerin ahlaki sınırlarını çizer.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Yönetimde Doğru ve Yanlış Tutumlar</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Yönetsel Alan</th><th>Peygamberimizin Örnek Tutumu</th><th>Kaçınılması Gereken Durumlar</th></tr></thead>
+              <tbody><tr><td>Hukuk ve Ceza</td><td>Kanun önünde herkesin eşit olduğunu savunarak kimseye iltimas geçmemiştir.</td><td>Soylu veya zayıf ayrımı yaparak suçluları kayırmak ve adaletsizlik yapmak.</td></tr><tr><td>Görev Dağılımı</td><td>İşleri o göreve en uygun, liyakatli ve yetenekli sahabilerine vermiştir.</td><td>Akrabalık veya yakınlık bağlarına dayanarak ehliyetsiz kişileri görevlendirmek.</td></tr><tr><td>Kamu Malları</td><td>Zekât memurlarının hediye almasını yasaklayarak menfaat yolunu kapatmıştır.</td><td>Görevi kötüye kullanıp hediye kisvesi altında haksız kazanç ve rüşvet almak.</td></tr><tr><td>Karar Alma</td><td>Önemli konularda ashabıyla istişare ederek ortak akılla hareket etmiştir.</td><td>Kendi başına buyruk davranıp çevresindeki bilgili insanların görüşlerini dışlamak.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Adalet ve İltimas Ayrımı:</strong> Adalet suçlunun kimliğine bakmadan hükmetmektir; iltimas ise yakınlık duyulan kişileri suçlu olsalar bile kayırmaktır.</div><div class="trap-card"><strong>Ehliyet ve Liyakat Farkı:</strong> Ehliyet bir işi yapabilme yetkinliğine sahip olmak, liyakat ise o işe en layık kişinin getirilmesidir.</div><div class="trap-card"><strong>Hediye ile Rüşvet Sınırı:</strong> Normal zamanlarda verilen hediyeler meşrudur; ancak kamu görevi dolayısıyla alınan hediyeler rüşvet ve haksız kazanç sayılır.</div><div class="trap-card"><strong>İstişare ve Emir İlişkisi:</strong> İstişare ortak akıl üretir; Peygamberimiz peygamber olmasına rağmen ashabıyla istişareye büyük önem vermiştir.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Adalet mülkün temelidir; Peygamberimizin yönetim ilkeleri toplumsal huzurun ve kardeşliğin en güvenli kılavuzudur.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"8. Sınıf","courseTitle":"Peygamberimizin Hayatı","unitTitle":"3. ÜNİTE Peygamberimiz ve Sosyal Hayat","title":"2. Sosyal Sorunların Çözümünde Peygamberimiz","subtitle":"Peygamberimizin adalet, ehliyet, istişare ve dürüstlük ilkeleriyle toplumsal sorunlara getirdiği kalıcı çözümler.","mottoOrQuote":{"label":"Adalet İlkesi","text":"Sizden öncekiler aralarında soylu biri hırsızlık yaptığında onu bırakıvermeleri, zayıf biri hırsızlık yaptığında ise onu cezalandırmaları sebebiyle helak olmuştur.","source":"Müslim, Hudud, 8."}},"concepts":[{"term":"Adalet","definition":"Hak ve hukuka uygunluk, her şeye hak ettiği değeri verme ve kanunlar önünde herkesin eşit olmasını sağlama erdemidir.","highlightKeyword":"kanunlar önünde herkesin eşit olmasını","color":"amber"},{"term":"İltimas","definition":"Bir kişiye yakınlığından veya ayrıcalıklı konumundan ötürü hak etmediği bir konuda kayırma ve ayrıcalık tanıma haksızlığıdır.","highlightKeyword":"kayırma ve ayrıcalık tanıma","color":"emerald"},{"term":"Ehliyet","definition":"Bir görevi veya işi yapabilmek için gerekli bilgi, beceri, yetenek ve yeterliliğe sahip olma durumunu ifade eder.","highlightKeyword":"gerekli bilgi, beceri","color":"sky"},{"term":"Liyakat","definition":"Bir makam veya görev için o işe en uygun ve layık olan kişinin seçilmesi ve görevlendirilmesi ilkesidir.","highlightKeyword":"en uygun ve layık olan kişinin","color":"rose"},{"term":"İstişare","definition":"Önemli işlerde doğru karara ulaşmak amacıyla uzman kişilere danışmak ve karşılıklı görüş alışverişinde bulunmaktır.","highlightKeyword":"karşılıklı görüş alışverişinde bulunmaktır","color":"violet"},{"term":"Şûra","definition":"Toplumsal ve yönetsel konularda danışma meclisi niteliği taşıyan ve ortak akılla karar almayı sağlayan İslami kavramdır.","highlightKeyword":"ortak akılla karar almayı","color":"orange"},{"term":"Vekalet","definition":"Bir görevi veya yetkiyi başka birine devretme ve onun adına bu sorumluluğu yerine getirme yetkisidir.","highlightKeyword":"sorumluluğu yerine getirme yetkisidir","color":"amber"},{"term":"Vebal","definition":"Yapılan kötü işlerin, haksızlıkların veya görev ihmallerinin ahlaki ve dini açıdan taşıdığı ağır sorumluluktur.","highlightKeyword":"ağır sorumluluktur","color":"emerald"},{"term":"Hamis","definition":"Yönetim gücünü elinde bulunduran, halkı koruyup gözeten, hak ve adaletle muamele eden koruyucu otoritedir.","highlightKeyword":"koruyup gözeten","color":"sky"},{"term":"Musab bin Umeyr","definition":"Peygamberimiz tarafından Birinci Akabe Biati sonrasında Medine'ye İslam'ı öğretmekle görevlendirilen ilk öğretmen sahabidir.","highlightKeyword":"ilk öğretmen sahabidir","color":"rose"},{"term":"Muaz bin Cebel","definition":"Sevgili Peygamberimiz tarafından İslam'ı öğretmek ve adil yönetim uygulamak üzere Yemen'e vali olarak gönderilen sahabidir.","highlightKeyword":"Yemen'e vali olarak gönderilen","color":"violet"}],"sections":[{"title":"1. Kanun Önünde Eşitlik ve Adalet","subtitle":"Peygamberimizin adalet anlayışı ve hukukun üstünlüğü ilkesi.","themeColor":"sky","items":[{"label":"Herkes İçin Eşitlik","text":"Adil bir yönetici olarak Peygamberimiz, zengin olsun fakir olsun Yüce Allah’ın kanunları önünde herkese eşit davranmıştır. Kimseye karşı herhangi bir ayrıcalık veya kayırma yapmamıştır.","highlightWords":["kanunları önünde herkese eşit davranmıştır","ayrıcalık veya kayırma"]},{"label":"Mekke'deki Hırsızlık Olayı","text":"Mekke’nin soylu kadınlarından biri hırsızlık yapınca yakınları cezadan kurtulması için Üsame'yi aracı olarak göndermiştir. Peygamberimiz bu durumu kesinlikle reddederek adaletten taviz vermemiştir.","highlightWords":["soylu kadınlarından biri hırsızlık yapınca","adaletten taviz vermemiştir"]},{"label":"Hz. Fatıma Örneği","text":"Sevgili Peygamberimiz hukukun üstünlüğünü vurgulamak için kendi kızı Fatıma dahi suç işlese cezasını vereceğini belirtmiştir. Bu tutum, İslam toplumunda adaletin sarsılmaz temelini oluşturmuştur.","highlightWords":["kendi kızı Fatıma dahi","hukukun üstünlüğünü"]},{"label":"Geçmiş Milletlerin Helakı","text":"Peygamberimiz soyluların kayrılıp zayıfların cezalandırıldığı geçmiş toplumların bu adaletsizlik yüzünden helak olduğunu bildirmiştir. Kanun önünde imtiyaz tanınmaması toplumsal barışın en büyük teminatıdır.","highlightWords":["geçmiş toplumların","helak olduğunu bildirmiştir"]}]},{"title":"2. İşi Ehline Vermek ve Liyakat","subtitle":"Yönetimde ehliyet, görev dağılımı ve yetki sorumluluğu.","themeColor":"rose","items":[{"label":"Ehline Teslim Edilen Görevler","text":"İşi ehline vermek adil bir yönetim için vazgeçilmez şartlardan biridir. Peygamber Efendimiz yönetimle ilgili vazifeleri o görevi yapmaya en uygun olan sahabilerine vermiştir.","highlightWords":["İşi ehline vermek","en uygun olan sahabilerine"]},{"label":"Musab bin Umeyr'in Görevlendirilmesi","text":"Birinci Akabe Biati’nden sonra Medinelilere İslam’ı öğretmek üzere genç sahabi Musab bin Umeyr görevlendirilmiştir. Musab'ın samimi çalışmaları pek çok Medinelinin Müslüman olmasına vesile olmuştur.","highlightWords":["Medinelilere İslam’ı öğretmek","Musab bin Umeyr"]},{"label":"Muaz bin Cebel'in Valiliği","text":"Hz. Peygamber, Muaz bin Cebel’i Yemen’e vali olarak göndererek bölgedeki idari ve dini işleri düzenlemiştir. Muaz orada son derece faydalı çalışmalar yaparak halka İslam'ı öğretmiştir.","highlightWords":["Muaz bin Cebel’i Yemen’e vali","faydalı çalışmalar"]},{"label":"Yöneticilerin Sorumluluğu","text":"Yönetim gücünü elinde bulunduran kimse en büyük hamidir ve haksızlıklara karşı hukuk yoluyla mücadele eder. Şayet yöneticiler adaletle hükmederse sevap kazanır, aksi takdirde ağır bir vebal yüklenir.","highlightWords":["en büyük hamidir","adaletle hükmederse"]}]},{"title":"3. Kişisel Menfaat ve Rüşvetin Önlenmesi","subtitle":"Kamu malının korunması ve hediye kisvesi altındaki haksız kazançlar.","themeColor":"violet","items":[{"label":"Menfaat Yasakları","text":"Peygamberimiz yönetim gücünü elinde bulunduran kimselerin görevlerini kötüye kullanarak kişisel menfaat sağlamalarını kesinlikle yasaklamıştır. Kamu görevlilerinin bu tür faaliyetlerden uzak durması gerekir.","highlightWords":["kişisel menfaat sağlamalarını","kesinlikle yasaklamıştır"]},{"label":"Zekât Memuru Olayı","text":"Bir zekât memuru topladığı mallarla gelip bunların bir kısmının kendisine hediye verildiğini söylemiştir. Hz. Peygamber bu durumu asla hoş görmemiş ve memurun hediye almasını engellemiştir.","highlightWords":["zekât memuru","hediye verildiğini söylemiştir"]},{"label":"Hak Edilmeyen Kazançlar","text":"Peygamberimiz memura anne babasının evinde otursaydı o hediyenin kendisine verilip verilmeyeceğini sormuştur. Hak etmeyen kimselerin aldığı her şey kıyamet günü sırtına vebal olarak yüklenecektir.","highlightWords":["Hak etmeyen kimselerin","kıyamet günü sırtına vebal"]},{"label":"Rüşvet Yolunun Kapatılması","text":"Devlet memurlarının yürüttükleri işler karşılığında hediye veya rüşvet alması bu uyarılarla tamamen engellenmiştir. Bu uygulama, dürüst ve güvenilir bir kamu yönetiminin temelini atmıştır.","highlightWords":["rüşvet alması","tamamen engellenmiştir"]}]},{"title":"4. İstişare Etmek ve Ortak Akıl","subtitle":"Kararlarda danışma kültürü ve ashabın görüşlerine verilen değer.","themeColor":"amber","items":[{"label":"İstişarenin Anlamı","text":"İstişare danışmak ve karşılıklı görüş alışverişinde bulunmak anlamına gelir. Kur'an-ı Kerim'de Müslümanların işlerini istişare ederek yürüttükleri övülmektedir.","highlightWords":["danışmak","karşılıklı görüş alışverişinde bulunmak"]},{"label":"Önemli Savaşlarda Danışma","text":"Peygamber Efendimiz alacağı kritik kararlarda sahabilerine danışmış ve son kararını istişare neticesine göre vermiştir. Bedir, Uhud ve Hendek savaşlarında bu ilkeyi titizlikle uygulamıştır.","highlightWords":["kritik kararlarda","Bedir, Uhud ve Hendek"]},{"label":"Uhud Savaşı Örneği","text":"Peygamberimiz Medine'de kalıp savunma savaşı yapmayı istemesine rağmen genç sahabilerin meydan savaşı teklifini kabul etmiştir. Bu durum onun istişareye ve gençlerin görüşüne verdiği değeri gösterir.","highlightWords":["savunma savaşı yapmayı","genç sahabilerin meydan savaşı"]},{"label":"Ebu Hüreyre'nin Şahitliği","text":"Ebu Hüreyre Peygamberimizden daha çok arkadaşlarıyla istişare eden başka bir kimse görmediğini ifade etmiştir. Bu özellik onun yöneticilikte ortak akla ne kadar güvendiğini kanıtlar.","highlightWords":["arkadaşlarıyla istişare eden","ortak akla ne kadar güvendiğini"]}]},{"title":"5. Yöneticilerin Temel Sorumlulukları","subtitle":"Peygamberimizin ilkeleri ışığında ideal yönetici profili.","themeColor":"emerald","items":[{"label":"Sorumluluk ve İyi Davranış","text":"Peygamberimizin belirlediği ilkeler ışığında yöneticiler sorumluluk bilinciyle hareket etmelidir. Yönetimi altındakilere daima iyi davranmalı ve hoş muamele sergilemelidir.","highlightWords":["sorumluluk bilinciyle","iyi davranmalı"]},{"label":"Koruma ve Gözetme Görevi","text":"İdeal bir yönetici halkını koruyup gözetmeli ve onların karşılaştığı sorunlarla yakından ilgilenmelidir. İyiliği emredip kötülüğe engel olmak yöneticilerin temel vazifesidir.","highlightWords":["koruyup gözetmeli"]},{"label":"Güvenilirlik ve Dürüstlük","text":"Yöneticiler işlerinde daima istişareyi esas almalı, dürüst olmalı ve halkına güven vermelidir. Topluma zorluk çıkaran yöneticiler manevi olarak sorumlu olacaktır.","highlightWords":["istişareyi esas almalı","dürüst olmalı"]},{"label":"Yöneticiler İçin Dua","text":"Peygamberimiz ümmetin yönetimi konusunda görev alıp halka zorluk çıkaranlara zorluk, kolaylık gösterenlere ise kolaylık verilmesi için dua etmiştir. Bu hadis yöneticilerin ahlaki sınırlarını çizer.","highlightWords":["halka zorluk çıkaranlara","kolaylık gösterenlere"]}]}],"comparisonTable":{"title":"Yönetimde Doğru ve Yanlış Tutumlar","headers":["Yönetsel Alan","Peygamberimizin Örnek Tutumu","Kaçınılması Gereken Durumlar"],"rows":[["Hukuk ve Ceza","Kanun önünde herkesin eşit olduğunu savunarak kimseye iltimas geçmemiştir.","Soylu veya zayıf ayrımı yaparak suçluları kayırmak ve adaletsizlik yapmak."],["Görev Dağılımı","İşleri o göreve en uygun, liyakatli ve yetenekli sahabilerine vermiştir.","Akrabalık veya yakınlık bağlarına dayanarak ehliyetsiz kişileri görevlendirmek."],["Kamu Malları","Zekât memurlarının hediye almasını yasaklayarak menfaat yolunu kapatmıştır.","Görevi kötüye kullanıp hediye kisvesi altında haksız kazanç ve rüşvet almak."],["Karar Alma","Önemli konularda ashabıyla istişare ederek ortak akılla hareket etmiştir.","Kendi başına buyruk davranıp çevresindeki bilgili insanların görüşlerini dışlamak."]]},"criticalPoints":[{"title":"Adalet ve İltimas Ayrımı","description":"Adalet suçlunun kimliğine bakmadan hükmetmektir; iltimas ise yakınlık duyulan kişileri suçlu olsalar bile kayırmaktır."},{"title":"Ehliyet ve Liyakat Farkı","description":"Ehliyet bir işi yapabilme yetkinliğine sahip olmak, liyakat ise o işe en layık kişinin getirilmesidir."},{"title":"Hediye ile Rüşvet Sınırı","description":"Normal zamanlarda verilen hediyeler meşrudur; ancak kamu görevi dolayısıyla alınan hediyeler rüşvet ve haksız kazanç sayılır."},{"title":"İstişare ve Emir İlişkisi","description":"İstişare ortak akıl üretir; Peygamberimiz peygamber olmasına rağmen ashabıyla istişareye büyük önem vermiştir."}],"notebookNotes":[{"groupTitle":"Adalet ve Eşitlik İlkeleri","points":["Peygamberimiz kanunlar önünde zengin fakir ayrımı yapmadan herkese eşit davranmıştır.","Mekke'deki hırsızlık olayında soylu kadın için aracı olanlara karşı adaletten asla taviz vermemiştir.","Hz. Fatıma hırsızlık yapsa bile cezasını vereceğini söyleyerek hukukun üstünlüğünü vurgulamıştır."]},{"groupTitle":"Yönetim ve Ehliyet Esasları","points":["Peygamberimiz yönetim görevlerini o işe en uygun ve ehil olan kişilere vermiştir.","Musab bin Umeyr Medine'ye öğretmen, Muaz bin Cebel ise Yemen'e vali olarak gönderilmiştir.","Yönetim gücünü elinde bulunduranlar adaletle hükmetmeli, aksi takdirde vebal yüklenmelidir."]},{"groupTitle":"İstişare ve Ortak Akıl","points":["İstişare önemli işlerde danışmak ve görüş alışverişinde bulunmak demektir.","Peygamberimiz Bedir, Uhud ve Hendek savaşlarında ashabıyla istişare etmiştir.","Uhud Savaşı'nda kendi görüşü olmasa bile genç sahabilerin teklifini kabul etmiştir."]}],"footerQuote":"Adalet mülkün temelidir; Peygamberimizin yönetim ilkeleri toplumsal huzurun ve kardeşliğin en güvenli kılavuzudur."}</script>
+</body>
+</html>

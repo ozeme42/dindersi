@@ -1,0 +1,313 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "topic",
+    "header": {
+      "grade": "6. Sınıf",
+      "courseTitle": "Kur'an-ı Kerim",
+      "unitTitle": "3. KUR'AN-I KERİM'İ ÖĞRENİYORUM",
+      "title": "3. Sureleri Tanıyorum: Ankebut Suresi",
+      "subtitle": "Ankebut Suresi 41. Ayetin Anlamı, Örümcek Ağı Benzetmesi ve Müslümanın Sorumlulukları",
+      "mottoOrQuote": {
+        "label": "Ayet Meali",
+        "text": "Allah'tan başka varlıkların korumasına sığınanların durumu, örümceğin durumuna benzer: Örümcek, kendine bir yuva edinir ama yuvaların en çürüğü de örümceğin yuvasıdır. Keşke bilselerdi!",
+        "source": "Ankebut suresi, 41. ayet"
+      }
+    },
+    "concepts": [
+      {
+        "term": "Ankebut Suresi",
+        "definition": "Kur'an-ı Kerim'in yirmi dokuzuncu suresi olup adını içerisindeki örümcek anlamına gelen ankebut kelimesinden almıştır.",
+        "highlightKeyword": "örümcek anlamına gelen ankebut kelimesinden",
+        "color": "amber"
+      },
+      {
+        "term": "Müşrik",
+        "definition": "Allah'a inandığını söylediği halde O'nun dışındaki bazı güçleri yücelterek Allah'a eş, ortak ve yardımcılar koşan kimsedir.",
+        "highlightKeyword": "Allah'a eş, ortak",
+        "color": "emerald"
+      },
+      {
+        "term": "Veli",
+        "definition": "Birine yardım eden, birisinin işini üzerine alıp yürüten yönetici, sığınak ve koruyucu anlamına gelen güzel bir kavramdır.",
+        "highlightKeyword": "sığınak ve koruyucu",
+        "color": "sky"
+      },
+      {
+        "term": "El-Veli",
+        "definition": "Yarattığı varlıkların tüm ihtiyaçlarını karşılayan, onları koruyup gözetleyen, seven ve işlerini idare eden Allah'ın güzel bir ismidir.",
+        "highlightKeyword": "ihtiyaçlarını karşılayan, onları koruyup gözetleyen",
+        "color": "rose"
+      },
+      {
+        "term": "Tevekkül",
+        "definition": "İnsanın üzerine düşen tüm gayreti gösterdikten sonra işin sonucunu Yüce Allah'a bırakması ve O'na güvenmesidir.",
+        "highlightKeyword": "sonucunu Yüce Allah'a bırakması",
+        "color": "violet"
+      },
+      {
+        "term": "İhlas",
+        "definition": "Bütün ibadetlerde ve davranışlarda yalnızca Yüce Allah'ın rızasını gözetmek ve dini yalnız O'na halis kılmaktır.",
+        "highlightKeyword": "yalnızca Yüce Allah'ın rızasını gözetmek",
+        "color": "orange"
+      },
+      {
+        "term": "Öz İrade",
+        "definition": "İnsanın kendi akıl ve iradesiyle baskı altında kalmadan doğru kararlar alabilme ve seçim yapabilme yeteneğidir.",
+        "highlightKeyword": "kendi akıl ve iradesiyle",
+        "color": "amber"
+      },
+      {
+        "term": "Tövbe",
+        "definition": "İnsanın yaptığı hata ve günahlardan pişmanlık duyarak Allah'tan bağışlanma dilemesi ve bir daha yapmamaya karar vermesidir.",
+        "highlightKeyword": "pişmanlık duyarak Allah'tan bağışlanma dilemesi",
+        "color": "emerald"
+      },
+      {
+        "term": "Rehberlik",
+        "definition": "Yüce Allah'ın peygamberler ve kutsal kitaplar aracılığıyla insanlara doğru yolu göstermesi ve yol aydınlığı sağlamasıdır.",
+        "highlightKeyword": "doğru yolu göstermesi",
+        "color": "sky"
+      },
+      {
+        "term": "Güven ve Teslimiyet",
+        "definition": "Müslümanın Allah'ın koruma ve gözetimi altında olduğuna inanarak hayatını O'nun emirlerine uygun şekilde sürdürmesidir.",
+        "highlightKeyword": "koruma ve gözetimi altında",
+        "color": "rose"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Ankebut Suresi ve Temel Konusu",
+        "subtitle": "Surenin adı, nüzul ortamı ve Mekkeli müşriklerin yanılgıları.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "Surenin İsmi ve Anlamı",
+            "text": "Ankebut suresi adını kırk birinci ayetinde geçen ve örümcek anlamına gelen kelimeden alır. Bu surede müşriklerin inanç konusundaki yanılttıkları ve düştükleri hatalar eleştirilir.",
+            "highlightWords": [
+              "örümcek anlamına gelen",
+              "müşriklerin inanç konusundaki"
+            ]
+          },
+          {
+            "label": "Mekkeli Müşriklerin Yanılgısı",
+            "text": "Mekkeli müşrikler Yüce Allah'a doğrudan ulaşamayacaklarını düşünürlerdi. Bu sebeple putları kendilerini Allah'a yaklaştıran aracı varlıklar olarak görürlerdi ve bu inançlarını atalarından devralmışlardı.",
+            "highlightWords": [
+              "doğrudan ulaşamayacaklarını",
+              "aracı varlıklar"
+            ]
+          },
+          {
+            "label": "Kur'an'ın Müşriklere Cevabı",
+            "text": "Kur'an-ı Kerim müşriklerin bu batıl inançlarına kesin bir dille karşı çıkar. Halis dinin yalnızca Allah'a ait olduğunu ve başka dostlar edinmenin yanlışlığını açıkça bildirir.",
+            "highlightWords": [
+              "batıl inançlarına",
+              "Halis dinin"
+            ]
+          },
+          {
+            "label": "Şüphelerin Cevaplanması",
+            "text": "Ankebut suresinde müşriklerin Kur'an-ı Kerim ve Hz. Muhammed'in peygamberliği hakkındaki itirazlarına cevaplar verilir. Ayetler insanları doğru inanca ve akıl yoluyla düşünmeye davet eder.",
+            "highlightWords": [
+              "itirazlarına cevaplar",
+              "doğru inanca"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Örümcek Ağı Benzetmesi ve Mesajı",
+        "subtitle": "Ayetteki zayıflık vurgusu ve sahte sığınakların durumu.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "Ağ Tasarımı ve Estetik",
+            "text": "Örümcek ağları tasarımsal olarak oldukça estetik ve zarif görünür. Ancak bu estetik yapı, onun yapısal olarak zayıf ve dayanıksız olduğu gerçeğini değiştirmez.",
+            "highlightWords": [
+              "estetik ve zarif",
+              "zayıf ve dayanıksız"
+            ]
+          },
+          {
+            "label": "Sahte Sığınaklar",
+            "text": "Allah'tan başka yardım beklenilen tüm varlıklar örümceğin yaptığı çürük ağa benzer. Bu varlıklar da güçsüz, güvenilmez ve gelip geçici sahte sığınaklardır.",
+            "highlightWords": [
+              "çürük ağa",
+              "güvenilmez ve gelip geçici"
+            ]
+          },
+          {
+            "label": "Gerçek Dost ve Veli",
+            "text": "Allah inananların gerçek velisidir ve onları koruyup gözetir. O, sadece inananlara değil tüm varlıklara merhamet eder ve rızıklarını verir.",
+            "highlightWords": [
+              "gerçek velisidir",
+              "koruyup gözetir"
+            ]
+          },
+          {
+            "label": "Karanlıktan Aydınlığa",
+            "text": "Yüce Allah inananları karanlıklardan aydınlığa çıkarır ve onlara rehberlik eder. Gönderdiği peygamberler ile kutsal kitaplar insanların doğru yolu bulmasını sağlar.",
+            "highlightWords": [
+              "karanlıklardan aydınlığa",
+              "rehberlik eder"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Allah'ı Veli Edinen Müslümanın Tutumu",
+        "subtitle": "Müminin güven, teslimiyet ve ahlaki sorumlulukları.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Güven ve Teslimiyet",
+            "text": "Müslümanlar işlerinde elinden gelen gayreti gösterip sonucu Allah'a bırakırlar. Bu durum insanın kendine olan güvenini artırır ve özgür iradesiyle karar almasını sağlar.",
+            "highlightWords": [
+              "gayreti gösterip",
+              "özgür iradesiyle karar"
+            ]
+          },
+          {
+            "label": "Samimiyet ve İhlas",
+            "text": "İbadetlerde ve günlük davranışlarda yalnızca Allah'ın rızası gözetilmelidir. Yapılan her güzel iş samimiyetle yapılmalı ve gösterişten uzak durulmalıdır.",
+            "highlightWords": [
+              "yalnızca Allah'ın rızası",
+              "samimiyetle"
+            ]
+          },
+          {
+            "label": "Güzel Ahlak Sergilemek",
+            "text": "Allah'ı veli edinen insan adaleti, sevgiyi, saygıyı, merhameti ve cesareti hayatına yansıtır. Doğruluktan ayrılmayarak çevresine örnek bir insan olur.",
+            "highlightWords": [
+              "adaleti, sevgiyi",
+              "Doğruluktan ayrılmayarak"
+            ]
+          },
+          {
+            "label": "Tövbe ve Bağışlanma",
+            "text": "İnsan ne kadar dikkat ederse etsin bazen hata yapabilir. Bu durumda hemen Allah'tan bağışlanma dilemeli ve O'nun sonsuz rahmetine sığınmalıdır.",
+            "highlightWords": [
+              "bağışlanma dilemeli",
+              "sonsuz rahmetine sığınmalıdır"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Örümcek Ağının Doğal Tasarımı",
+        "subtitle": "Tabiat içerisindeki mükemmel uyum ve ilahi sanat.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "Doğadaki Örümcekler",
+            "text": "Örümcekler dünyanın her tarafında yaşayan ve doğuştan ağ örme yeteneğine sahip canlılardır. Yavru bir örümcek daha önce hiç ağ görmemiş olsa bile kusursuz ağlar örebilir.",
+            "highlightWords": [
+              "doğuştan ağ örme",
+              "kusursuz ağlar örebilir"
+            ]
+          },
+          {
+            "label": "Hassas ve Geometrik Yapı",
+            "text": "Ağların yapımında her zaman dikkat çeken geometrik incelikler bulunur. Bu durum evrendeki kusursuz tasarımı ve Yüce Allah'ın benzersiz sanatını gözler önüne serer.",
+            "highlightWords": [
+              "geometrik incelikler",
+              "kusursuz tasarımı"
+            ]
+          },
+          {
+            "label": "İbret Almak",
+            "text": "Örümcek ağının zayıf yapısı ile insanların Allah'tan başka sığındıkları güçsüz varlıklar arasında doğrudan bir ilişki kurulur. Ayet bu benzetmeyle insanları düşünmeye çağırır.",
+            "highlightWords": [
+              "zayıf yapısı",
+              "güçsüz varlıklar"
+            ]
+          },
+          {
+            "label": "Doğal Tasarımlar",
+            "text": "Çevremizde gördüğümüz pek çok doğal tasarım Allah'ın yaratmasındaki eşsiz ölçüyü gösterir. Bu tasarımlar üzerine düşünen insan imanını ve inancını güçlendirir.",
+            "highlightWords": [
+              "doğal tasarım",
+              "eşsiz ölçüyü"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Güvenilen Varlıkların Karşılaştırması",
+      "headers": [
+        "Karşılaştırma Ölçütü",
+        "Allah'a (cc) Güvenmek",
+        "Sahte Varlıklara Sığınmak"
+      ],
+      "rows": [
+        [
+          "Dayanıklılık",
+          "Sonsuz kudret sahibi olan Yüce Allah'ın koruması asla sarsılmaz ve daimidir.",
+          "Örümcek ağı gibi son derece zayıf, dayanıksız ve geçici bir güvencedir."
+        ],
+        [
+          "Sonuç",
+          "İnsana dünya ve ahirette huzur, gerçek güven ve mutluluk kazandırır.",
+          "Kişiyi hayal kırıklığına uğratır ve hüsrana sürükler."
+        ],
+        [
+          "Kaynak",
+          "Gerçek veli olan ve tüm evreni idare eden Yüce Yaratıcıdır.",
+          "İnsanın kendi kuruntularından ibaret olan aciz ve yaratılmış varlıklardır."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "Veli Kelimesinin Anlamı",
+        "description": "Veli kelimesi hem birine yardım eden koruyucu dost anlamına gelir hem de Allah'ın güzel isimlerinden biri olarak kullarını gözeteni ifade eder."
+      },
+      {
+        "title": "Örümcek Ağı Benzetmesinin Yönü",
+        "description": "Ayetteki benzetme ağın çirkinliğine değil, estetik görünmesine rağmen yapısal olarak çok zayıf ve çürük olmasına dikkat çekmektedir."
+      },
+      {
+        "title": "Tevekkül ve Çalışma İlişkisi",
+        "description": "Allah'a güvenmek asla çalışmayı bırakmak demek değildir; aksine elimizden gelen gayreti gösterip sonucu Allah'a havale etmektir."
+      },
+      {
+        "title": "Müşriklerin Yanılgısı",
+        "description": "Müşriklerin Allah'a inanmadıkları için değil, Allah ile birlikte başka varlıkları da aracı koştukları için uyarlandıkları unutulmamalıdır."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Ankebut Suresi Notları",
+        "points": [
+          "Ankebut suresi adını kırk birinci ayetinde geçen örümcek anlamına gelen kelimeden almıştır.",
+          "Surede Mekkeli müşriklerin batıl inançları eleştirilmekte ve uyarılmaktadır."
+        ]
+      },
+      {
+        "groupTitle": "Ayetin Temel Mesajı",
+        "points": [
+          "Allah'tan başka varlıklardan yardım beklemek örümceğin çürük yuvasına sığınmaya benzer.",
+          "Yüce Allah inananların gerçek dostu, koruyucusu ve velisidir."
+        ]
+      },
+      {
+        "groupTitle": "Müslümanın Sorumlulukları",
+        "points": [
+          "Müslüman yalnızca Allah'a güvenir ve özgür iradesiyle doğru kararlar alır.",
+          "İbadetlerde ihlaslı olunmalı, sabır ve dua ile güzel ahlak sergilenmelidir.",
+          "Hata yapıldığında tövbe edilerek Allah'ın rahmetine sığınılmalıdır.",
+          "Doğadaki kusursuz tasarımlar incelenerek Yüce Allah'ın gücü idrak edilmelidir.",
+          "Putlar ve sahte sığınaklar yerine yalnızca hak olan dine bağlanılmalıdır."
+        ]
+      }
+    ],
+    "footerQuote": "Yalnızca Yüce Allah'a güvenen ve O'nu veli edinen insan, hayatını huzur ve güven içinde sürdürür."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>3. Sureleri Tanıyorum: Ankebut Suresi — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 6. Sınıf<br/>Kur&#39;an-ı Kerim</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">3. Sureleri Tanıyorum: Ankebut Suresi</div>\n        <div class=\"subtitle-banner\">✨ Ankebut Suresi 41. Ayetin Anlamı, Örümcek Ağı Benzetmesi ve Müslümanın Sorumlulukları</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Ayet Meali:</strong> “Allah&#39;tan başka varlıkların korumasına sığınanların durumu, örümceğin durumuna benzer: Örümcek, kendine bir yuva edinir ama yuvaların en çürüğü de örümceğin yuvasıdır. Keşke bilselerdi!” <em>(Ankebut suresi, 41. ayet)</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">10 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Ankebut Suresi</span>\n                <div>Kur&#39;an-ı Kerim&#39;in yirmi dokuzuncu suresi olup adını içerisindeki <mark>örümcek anlamına gelen ankebut kelimesinden</mark> almıştır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Müşrik</span>\n                <div>Allah&#39;a inandığını söylediği halde O&#39;nun dışındaki bazı güçleri yücelterek <mark>Allah&#39;a eş, ortak</mark> ve yardımcılar koşan kimsedir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Veli</span>\n                <div>Birine yardım eden, birisinin işini üzerine alıp yürüten yönetici, <mark>sığınak ve koruyucu</mark> anlamına gelen güzel bir kavramdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">El-Veli</span>\n                <div>Yarattığı varlıkların tüm <mark>ihtiyaçlarını karşılayan, onları koruyup gözetleyen</mark>, seven ve işlerini idare eden Allah&#39;ın güzel bir ismidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Tevekkül</span>\n                <div>İnsanın üzerine düşen tüm gayreti gösterdikten sonra işin <mark>sonucunu Yüce Allah&#39;a bırakması</mark> ve O&#39;na güvenmesidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">İhlas</span>\n                <div>Bütün ibadetlerde ve davranışlarda <mark>yalnızca Yüce Allah&#39;ın rızasını gözetmek</mark> ve dini yalnız O&#39;na halis kılmaktır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Öz İrade</span>\n                <div>İnsanın <mark>kendi akıl ve iradesiyle</mark> baskı altında kalmadan doğru kararlar alabilme ve seçim yapabilme yeteneğidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Tövbe</span>\n                <div>İnsanın yaptığı hata ve günahlardan <mark>pişmanlık duyarak Allah&#39;tan bağışlanma dilemesi</mark> ve bir daha yapmamaya karar vermesidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Rehberlik</span>\n                <div>Yüce Allah&#39;ın peygamberler ve kutsal kitaplar aracılığıyla insanlara <mark>doğru yolu göstermesi</mark> ve yol aydınlığı sağlamasıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Güven ve Teslimiyet</span>\n                <div>Müslümanın Allah&#39;ın <mark>koruma ve gözetimi altında</mark> olduğuna inanarak hayatını O&#39;nun emirlerine uygun şekilde sürdürmesidir.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. Ankebut Suresi ve Temel Konusu</div>\n        <p class=\"sec-sub\">Surenin adı, nüzul ortamı ve Mekkeli müşriklerin yanılgıları.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>Surenin İsmi ve Anlamı:</strong> Ankebut suresi adını kırk birinci ayetinde geçen ve <mark>örümcek anlamına gelen</mark> kelimeden alır. Bu surede <mark>müşriklerin inanç konusundaki</mark> yanılttıkları ve düştükleri hatalar eleştirilir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>Mekkeli Müşriklerin Yanılgısı:</strong> Mekkeli müşrikler Yüce Allah&#39;a <mark>doğrudan ulaşamayacaklarını</mark> düşünürlerdi. Bu sebeple putları kendilerini Allah&#39;a yaklaştıran <mark>aracı varlıklar</mark> olarak görürlerdi ve bu inançlarını atalarından devralmışlardı.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Kur&#39;an&#39;ın Müşriklere Cevabı:</strong> Kur&#39;an-ı Kerim müşriklerin bu <mark>batıl inançlarına</mark> kesin bir dille karşı çıkar. <mark>Halis dinin</mark> yalnızca Allah&#39;a ait olduğunu ve başka dostlar edinmenin yanlışlığını açıkça bildirir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Şüphelerin Cevaplanması:</strong> Ankebut suresinde müşriklerin Kur&#39;an-ı Kerim ve Hz. Muhammed&#39;in peygamberliği hakkındaki <mark>itirazlarına cevaplar</mark> verilir. Ayetler insanları <mark>doğru inanca</mark> ve akıl yoluyla düşünmeye davet eder.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. Örümcek Ağı Benzetmesi ve Mesajı</div>\n        <p class=\"sec-sub\">Ayetteki zayıflık vurgusu ve sahte sığınakların durumu.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>Ağ Tasarımı ve Estetik:</strong> Örümcek ağları tasarımsal olarak oldukça <mark>estetik ve zarif</mark> görünür. Ancak bu estetik yapı, onun yapısal olarak <mark>zayıf ve dayanıksız</mark> olduğu gerçeğini değiştirmez.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>Sahte Sığınaklar:</strong> Allah&#39;tan başka yardım beklenilen tüm varlıklar örümceğin yaptığı <mark>çürük ağa</mark> benzer. Bu varlıklar da güçsüz, <mark>güvenilmez ve gelip geçici</mark> sahte sığınaklardır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>Gerçek Dost ve Veli:</strong> Allah inananların <mark>gerçek velisidir</mark> ve onları <mark>koruyup gözetir</mark>. O, sadece inananlara değil tüm varlıklara merhamet eder ve rızıklarını verir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>Karanlıktan Aydınlığa:</strong> Yüce Allah inananları <mark>karanlıklardan aydınlığa</mark> çıkarır ve onlara <mark>rehberlik eder</mark>. Gönderdiği peygamberler ile kutsal kitaplar insanların doğru yolu bulmasını sağlar.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. Allah&#39;ı Veli Edinen Müslümanın Tutumu</div>\n        <p class=\"sec-sub\">Müminin güven, teslimiyet ve ahlaki sorumlulukları.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>Güven ve Teslimiyet:</strong> Müslümanlar işlerinde elinden gelen <mark>gayreti gösterip</mark> sonucu Allah&#39;a bırakırlar. Bu durum insanın kendine olan güvenini artırır ve <mark>özgür iradesiyle karar</mark> almasını sağlar.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Samimiyet ve İhlas:</strong> İbadetlerde ve günlük davranışlarda <mark>yalnızca Allah&#39;ın rızası</mark> gözetilmelidir. Yapılan her güzel iş <mark>samimiyetle</mark> yapılmalı ve gösterişten uzak durulmalıdır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>Güzel Ahlak Sergilemek:</strong> Allah&#39;ı veli edinen insan <mark>adaleti, sevgiyi</mark>, saygıyı, merhameti ve cesareti hayatına yansıtır. <mark>Doğruluktan ayrılmayarak</mark> çevresine örnek bir insan olur.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>Tövbe ve Bağışlanma:</strong> İnsan ne kadar dikkat ederse etsin bazen hata yapabilir. Bu durumda hemen Allah&#39;tan <mark>bağışlanma dilemeli</mark> ve O&#39;nun <mark>sonsuz rahmetine sığınmalıdır</mark>.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. Örümcek Ağının Doğal Tasarımı</div>\n        <p class=\"sec-sub\">Tabiat içerisindeki mükemmel uyum ve ilahi sanat.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>Doğadaki Örümcekler:</strong> Örümcekler dünyanın her tarafında yaşayan ve <mark>doğuştan ağ örme</mark> yeteneğine sahip canlılardır. Yavru bir örümcek daha önce hiç ağ görmemiş olsa bile <mark>kusursuz ağlar örebilir</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Hassas ve Geometrik Yapı:</strong> Ağların yapımında her zaman dikkat çeken <mark>geometrik incelikler</mark> bulunur. Bu durum evrendeki <mark>kusursuz tasarımı</mark> ve Yüce Allah&#39;ın benzersiz sanatını gözler önüne serer.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>İbret Almak:</strong> Örümcek ağının <mark>zayıf yapısı</mark> ile insanların Allah&#39;tan başka sığındıkları <mark>güçsüz varlıklar</mark> arasında doğrudan bir ilişki kurulur. Ayet bu benzetmeyle insanları düşünmeye çağırır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>Doğal Tasarımlar:</strong> Çevremizde gördüğümüz pek çok <mark>doğal tasarım</mark> Allah&#39;ın yaratmasındaki <mark>eşsiz ölçüyü</mark> gösterir. Bu tasarımlar üzerine düşünen insan imanını ve inancını güçlendirir.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 Güvenilen Varlıkların Karşılaştırması</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>Karşılaştırma Ölçütü</th><th>Allah&#39;a (cc) Güvenmek</th><th>Sahte Varlıklara Sığınmak</th></tr></thead>\n              <tbody><tr><td>Dayanıklılık</td><td>Sonsuz kudret sahibi olan Yüce Allah&#39;ın koruması asla sarsılmaz ve daimidir.</td><td>Örümcek ağı gibi son derece zayıf, dayanıksız ve geçici bir güvencedir.</td></tr><tr><td>Sonuç</td><td>İnsana dünya ve ahirette huzur, gerçek güven ve mutluluk kazandırır.</td><td>Kişiyi hayal kırıklığına uğratır ve hüsrana sürükler.</td></tr><tr><td>Kaynak</td><td>Gerçek veli olan ve tüm evreni idare eden Yüce Yaratıcıdır.</td><td>İnsanın kendi kuruntularından ibaret olan aciz ve yaratılmış varlıklardır.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>Veli Kelimesinin Anlamı:</strong> Veli kelimesi hem birine yardım eden koruyucu dost anlamına gelir hem de Allah&#39;ın güzel isimlerinden biri olarak kullarını gözeteni ifade eder.</div><div class=\"trap-card\"><strong>Örümcek Ağı Benzetmesinin Yönü:</strong> Ayetteki benzetme ağın çirkinliğine değil, estetik görünmesine rağmen yapısal olarak çok zayıf ve çürük olmasına dikkat çekmektedir.</div><div class=\"trap-card\"><strong>Tevekkül ve Çalışma İlişkisi:</strong> Allah&#39;a güvenmek asla çalışmayı bırakmak demek değildir; aksine elimizden gelen gayreti gösterip sonucu Allah&#39;a havale etmektir.</div><div class=\"trap-card\"><strong>Müşriklerin Yanılgısı:</strong> Müşriklerin Allah&#39;a inanmadıkları için değil, Allah ile birlikte başka varlıkları da aracı koştukları için uyarlandıkları unutulmamalıdır.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“Yalnızca Yüce Allah&#39;a güvenen ve O&#39;nu veli edinen insan, hayatını huzur ve güven içinde sürdürür.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"topic\",\"header\":{\"grade\":\"6. Sınıf\",\"courseTitle\":\"Kur'an-ı Kerim\",\"unitTitle\":\"3. KUR'AN-I KERİM'İ ÖĞRENİYORUM\",\"title\":\"3. Sureleri Tanıyorum: Ankebut Suresi\",\"subtitle\":\"Ankebut Suresi 41. Ayetin Anlamı, Örümcek Ağı Benzetmesi ve Müslümanın Sorumlulukları\",\"mottoOrQuote\":{\"label\":\"Ayet Meali\",\"text\":\"Allah'tan başka varlıkların korumasına sığınanların durumu, örümceğin durumuna benzer: Örümcek, kendine bir yuva edinir ama yuvaların en çürüğü de örümceğin yuvasıdır. Keşke bilselerdi!\",\"source\":\"Ankebut suresi, 41. ayet\"}},\"concepts\":[{\"term\":\"Ankebut Suresi\",\"definition\":\"Kur'an-ı Kerim'in yirmi dokuzuncu suresi olup adını içerisindeki örümcek anlamına gelen ankebut kelimesinden almıştır.\",\"highlightKeyword\":\"örümcek anlamına gelen ankebut kelimesinden\",\"color\":\"amber\"},{\"term\":\"Müşrik\",\"definition\":\"Allah'a inandığını söylediği halde O'nun dışındaki bazı güçleri yücelterek Allah'a eş, ortak ve yardımcılar koşan kimsedir.\",\"highlightKeyword\":\"Allah'a eş, ortak\",\"color\":\"emerald\"},{\"term\":\"Veli\",\"definition\":\"Birine yardım eden, birisinin işini üzerine alıp yürüten yönetici, sığınak ve koruyucu anlamına gelen güzel bir kavramdır.\",\"highlightKeyword\":\"sığınak ve koruyucu\",\"color\":\"sky\"},{\"term\":\"El-Veli\",\"definition\":\"Yarattığı varlıkların tüm ihtiyaçlarını karşılayan, onları koruyup gözetleyen, seven ve işlerini idare eden Allah'ın güzel bir ismidir.\",\"highlightKeyword\":\"ihtiyaçlarını karşılayan, onları koruyup gözetleyen\",\"color\":\"rose\"},{\"term\":\"Tevekkül\",\"definition\":\"İnsanın üzerine düşen tüm gayreti gösterdikten sonra işin sonucunu Yüce Allah'a bırakması ve O'na güvenmesidir.\",\"highlightKeyword\":\"sonucunu Yüce Allah'a bırakması\",\"color\":\"violet\"},{\"term\":\"İhlas\",\"definition\":\"Bütün ibadetlerde ve davranışlarda yalnızca Yüce Allah'ın rızasını gözetmek ve dini yalnız O'na halis kılmaktır.\",\"highlightKeyword\":\"yalnızca Yüce Allah'ın rızasını gözetmek\",\"color\":\"orange\"},{\"term\":\"Öz İrade\",\"definition\":\"İnsanın kendi akıl ve iradesiyle baskı altında kalmadan doğru kararlar alabilme ve seçim yapabilme yeteneğidir.\",\"highlightKeyword\":\"kendi akıl ve iradesiyle\",\"color\":\"amber\"},{\"term\":\"Tövbe\",\"definition\":\"İnsanın yaptığı hata ve günahlardan pişmanlık duyarak Allah'tan bağışlanma dilemesi ve bir daha yapmamaya karar vermesidir.\",\"highlightKeyword\":\"pişmanlık duyarak Allah'tan bağışlanma dilemesi\",\"color\":\"emerald\"},{\"term\":\"Rehberlik\",\"definition\":\"Yüce Allah'ın peygamberler ve kutsal kitaplar aracılığıyla insanlara doğru yolu göstermesi ve yol aydınlığı sağlamasıdır.\",\"highlightKeyword\":\"doğru yolu göstermesi\",\"color\":\"sky\"},{\"term\":\"Güven ve Teslimiyet\",\"definition\":\"Müslümanın Allah'ın koruma ve gözetimi altında olduğuna inanarak hayatını O'nun emirlerine uygun şekilde sürdürmesidir.\",\"highlightKeyword\":\"koruma ve gözetimi altında\",\"color\":\"rose\"}],\"sections\":[{\"title\":\"1. Ankebut Suresi ve Temel Konusu\",\"subtitle\":\"Surenin adı, nüzul ortamı ve Mekkeli müşriklerin yanılgıları.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"Surenin İsmi ve Anlamı\",\"text\":\"Ankebut suresi adını kırk birinci ayetinde geçen ve örümcek anlamına gelen kelimeden alır. Bu surede müşriklerin inanç konusundaki yanılttıkları ve düştükleri hatalar eleştirilir.\",\"highlightWords\":[\"örümcek anlamına gelen\",\"müşriklerin inanç konusundaki\"]},{\"label\":\"Mekkeli Müşriklerin Yanılgısı\",\"text\":\"Mekkeli müşrikler Yüce Allah'a doğrudan ulaşamayacaklarını düşünürlerdi. Bu sebeple putları kendilerini Allah'a yaklaştıran aracı varlıklar olarak görürlerdi ve bu inançlarını atalarından devralmışlardı.\",\"highlightWords\":[\"doğrudan ulaşamayacaklarını\",\"aracı varlıklar\"]},{\"label\":\"Kur'an'ın Müşriklere Cevabı\",\"text\":\"Kur'an-ı Kerim müşriklerin bu batıl inançlarına kesin bir dille karşı çıkar. Halis dinin yalnızca Allah'a ait olduğunu ve başka dostlar edinmenin yanlışlığını açıkça bildirir.\",\"highlightWords\":[\"batıl inançlarına\",\"Halis dinin\"]},{\"label\":\"Şüphelerin Cevaplanması\",\"text\":\"Ankebut suresinde müşriklerin Kur'an-ı Kerim ve Hz. Muhammed'in peygamberliği hakkındaki itirazlarına cevaplar verilir. Ayetler insanları doğru inanca ve akıl yoluyla düşünmeye davet eder.\",\"highlightWords\":[\"itirazlarına cevaplar\",\"doğru inanca\"]}]},{\"title\":\"2. Örümcek Ağı Benzetmesi ve Mesajı\",\"subtitle\":\"Ayetteki zayıflık vurgusu ve sahte sığınakların durumu.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"Ağ Tasarımı ve Estetik\",\"text\":\"Örümcek ağları tasarımsal olarak oldukça estetik ve zarif görünür. Ancak bu estetik yapı, onun yapısal olarak zayıf ve dayanıksız olduğu gerçeğini değiştirmez.\",\"highlightWords\":[\"estetik ve zarif\",\"zayıf ve dayanıksız\"]},{\"label\":\"Sahte Sığınaklar\",\"text\":\"Allah'tan başka yardım beklenilen tüm varlıklar örümceğin yaptığı çürük ağa benzer. Bu varlıklar da güçsüz, güvenilmez ve gelip geçici sahte sığınaklardır.\",\"highlightWords\":[\"çürük ağa\",\"güvenilmez ve gelip geçici\"]},{\"label\":\"Gerçek Dost ve Veli\",\"text\":\"Allah inananların gerçek velisidir ve onları koruyup gözetir. O, sadece inananlara değil tüm varlıklara merhamet eder ve rızıklarını verir.\",\"highlightWords\":[\"gerçek velisidir\",\"koruyup gözetir\"]},{\"label\":\"Karanlıktan Aydınlığa\",\"text\":\"Yüce Allah inananları karanlıklardan aydınlığa çıkarır ve onlara rehberlik eder. Gönderdiği peygamberler ile kutsal kitaplar insanların doğru yolu bulmasını sağlar.\",\"highlightWords\":[\"karanlıklardan aydınlığa\",\"rehberlik eder\"]}]},{\"title\":\"3. Allah'ı Veli Edinen Müslümanın Tutumu\",\"subtitle\":\"Müminin güven, teslimiyet ve ahlaki sorumlulukları.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Güven ve Teslimiyet\",\"text\":\"Müslümanlar işlerinde elinden gelen gayreti gösterip sonucu Allah'a bırakırlar. Bu durum insanın kendine olan güvenini artırır ve özgür iradesiyle karar almasını sağlar.\",\"highlightWords\":[\"gayreti gösterip\",\"özgür iradesiyle karar\"]},{\"label\":\"Samimiyet ve İhlas\",\"text\":\"İbadetlerde ve günlük davranışlarda yalnızca Allah'ın rızası gözetilmelidir. Yapılan her güzel iş samimiyetle yapılmalı ve gösterişten uzak durulmalıdır.\",\"highlightWords\":[\"yalnızca Allah'ın rızası\",\"samimiyetle\"]},{\"label\":\"Güzel Ahlak Sergilemek\",\"text\":\"Allah'ı veli edinen insan adaleti, sevgiyi, saygıyı, merhameti ve cesareti hayatına yansıtır. Doğruluktan ayrılmayarak çevresine örnek bir insan olur.\",\"highlightWords\":[\"adaleti, sevgiyi\",\"Doğruluktan ayrılmayarak\"]},{\"label\":\"Tövbe ve Bağışlanma\",\"text\":\"İnsan ne kadar dikkat ederse etsin bazen hata yapabilir. Bu durumda hemen Allah'tan bağışlanma dilemeli ve O'nun sonsuz rahmetine sığınmalıdır.\",\"highlightWords\":[\"bağışlanma dilemeli\",\"sonsuz rahmetine sığınmalıdır\"]}]},{\"title\":\"4. Örümcek Ağının Doğal Tasarımı\",\"subtitle\":\"Tabiat içerisindeki mükemmel uyum ve ilahi sanat.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"Doğadaki Örümcekler\",\"text\":\"Örümcekler dünyanın her tarafında yaşayan ve doğuştan ağ örme yeteneğine sahip canlılardır. Yavru bir örümcek daha önce hiç ağ görmemiş olsa bile kusursuz ağlar örebilir.\",\"highlightWords\":[\"doğuştan ağ örme\",\"kusursuz ağlar örebilir\"]},{\"label\":\"Hassas ve Geometrik Yapı\",\"text\":\"Ağların yapımında her zaman dikkat çeken geometrik incelikler bulunur. Bu durum evrendeki kusursuz tasarımı ve Yüce Allah'ın benzersiz sanatını gözler önüne serer.\",\"highlightWords\":[\"geometrik incelikler\",\"kusursuz tasarımı\"]},{\"label\":\"İbret Almak\",\"text\":\"Örümcek ağının zayıf yapısı ile insanların Allah'tan başka sığındıkları güçsüz varlıklar arasında doğrudan bir ilişki kurulur. Ayet bu benzetmeyle insanları düşünmeye çağırır.\",\"highlightWords\":[\"zayıf yapısı\",\"güçsüz varlıklar\"]},{\"label\":\"Doğal Tasarımlar\",\"text\":\"Çevremizde gördüğümüz pek çok doğal tasarım Allah'ın yaratmasındaki eşsiz ölçüyü gösterir. Bu tasarımlar üzerine düşünen insan imanını ve inancını güçlendirir.\",\"highlightWords\":[\"doğal tasarım\",\"eşsiz ölçüyü\"]}]}],\"comparisonTable\":{\"title\":\"Güvenilen Varlıkların Karşılaştırması\",\"headers\":[\"Karşılaştırma Ölçütü\",\"Allah'a (cc) Güvenmek\",\"Sahte Varlıklara Sığınmak\"],\"rows\":[[\"Dayanıklılık\",\"Sonsuz kudret sahibi olan Yüce Allah'ın koruması asla sarsılmaz ve daimidir.\",\"Örümcek ağı gibi son derece zayıf, dayanıksız ve geçici bir güvencedir.\"],[\"Sonuç\",\"İnsana dünya ve ahirette huzur, gerçek güven ve mutluluk kazandırır.\",\"Kişiyi hayal kırıklığına uğratır ve hüsrana sürükler.\"],[\"Kaynak\",\"Gerçek veli olan ve tüm evreni idare eden Yüce Yaratıcıdır.\",\"İnsanın kendi kuruntularından ibaret olan aciz ve yaratılmış varlıklardır.\"]]},\"criticalPoints\":[{\"title\":\"Veli Kelimesinin Anlamı\",\"description\":\"Veli kelimesi hem birine yardım eden koruyucu dost anlamına gelir hem de Allah'ın güzel isimlerinden biri olarak kullarını gözeteni ifade eder.\"},{\"title\":\"Örümcek Ağı Benzetmesinin Yönü\",\"description\":\"Ayetteki benzetme ağın çirkinliğine değil, estetik görünmesine rağmen yapısal olarak çok zayıf ve çürük olmasına dikkat çekmektedir.\"},{\"title\":\"Tevekkül ve Çalışma İlişkisi\",\"description\":\"Allah'a güvenmek asla çalışmayı bırakmak demek değildir; aksine elimizden gelen gayreti gösterip sonucu Allah'a havale etmektir.\"},{\"title\":\"Müşriklerin Yanılgısı\",\"description\":\"Müşriklerin Allah'a inanmadıkları için değil, Allah ile birlikte başka varlıkları da aracı koştukları için uyarlandıkları unutulmamalıdır.\"}],\"notebookNotes\":[{\"groupTitle\":\"Ankebut Suresi Notları\",\"points\":[\"Ankebut suresi adını kırk birinci ayetinde geçen örümcek anlamına gelen kelimeden almıştır.\",\"Surede Mekkeli müşriklerin batıl inançları eleştirilmekte ve uyarılmaktadır.\"]},{\"groupTitle\":\"Ayetin Temel Mesajı\",\"points\":[\"Allah'tan başka varlıklardan yardım beklemek örümceğin çürük yuvasına sığınmaya benzer.\",\"Yüce Allah inananların gerçek dostu, koruyucusu ve velisidir.\"]},{\"groupTitle\":\"Müslümanın Sorumlulukları\",\"points\":[\"Müslüman yalnızca Allah'a güvenir ve özgür iradesiyle doğru kararlar alır.\",\"İbadetlerde ihlaslı olunmalı, sabır ve dua ile güzel ahlak sergilenmelidir.\",\"Hata yapıldığında tövbe edilerek Allah'ın rahmetine sığınılmalıdır.\",\"Doğadaki kusursuz tasarımlar incelenerek Yüce Allah'ın gücü idrak edilmelidir.\",\"Putlar ve sahte sığınaklar yerine yalnızca hak olan dine bağlanılmalıdır.\"]}],\"footerQuote\":\"Yalnızca Yüce Allah'a güvenen ve O'nu veli edinen insan, hayatını huzur ve güven içinde sürdürür.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T19:50:57.511Z"
+}

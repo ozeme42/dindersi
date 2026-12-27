@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4. Felak Suresi ve Anlamı — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 6. Sınıf<br/>Kur&#39;an-ı Kerim</div>
+      <div class="title-area">
+        <div class="title-banner">4. Felak Suresi ve Anlamı</div>
+        <div class="subtitle-banner">✨ Felak Suresinin kimliği, anlamı, içerdiği sığınma dualeri ve günlük hayattaki yeri.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Ayet Meali:</strong> “De ki: Sabahın Rabb&#39;ine sığınırım, yarattığı şeylerden gelebilecek kötülüklerden, karanlığı çöktüğü zaman gecenin şerrinden, düğümlere üfürenlerin şerrinden, bir de kıskandığı vakit kıskanç kişinin şerrinden!” <em>(Felak Suresi, 1-5. ayetler)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">10 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Felak</span>
+                <div><mark>Sabah anlamına gelen</mark> ve terim olarak gecenin karanlığını yaran aydınlığı ifade eden Kur&#39;an-ı Kerim kelimesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Şer</span>
+                <div><mark>Kötü, fena, bela</mark> gibi anlamlara gelen ve her türlü zararlı durumu kapsayan dini ve ahlaki bir kavramdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Haset</span>
+                <div>Başkasının elindeki maddi ve manevi imkânları <mark>kıskanıp bu imkânları</mark> kaybetmesini istemek demektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Meal</span>
+                <div>Kur&#39;an-ı Kerim ayetlerinin başka bir dildeki <mark>yaklaşık anlamını</mark> yansıtma ve açıklama çabasıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Mucize</span>
+                <div>Peygamberlerin Allah&#39;ın izniyle gerçekleştirdiği, insan aklını aciz bırakan <mark>olağanüstü olaylardır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Tilavet</span>
+                <div>Kur&#39;an-ı Kerim&#39;i kurallarına, mahreçlerine ve <mark>tecvit kaidelerine uygun</mark> olarak güzel bir sesle okumaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Mahreç</span>
+                <div>Kur&#39;an harflerinin ağız ve boğaz boşluğundan <mark>çıkış noktalarını</mark> belirleyen ses bilimi kuralıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Tecvit</span>
+                <div>Kur&#39;an harflerinin haklarına uyarak ve mahreçlerine dikkat ederek <mark>düzgün okumayı sağlayan</mark> ilim dalıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Şükür</span>
+                <div>İnsanın kendisine verilen nimetlerin sahibini bilmesi, O&#39;na <mark>teşekkür etmesi</mark> ve memnuniyet duymasıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Mümin</span>
+                <div>Yüce Allah&#39;a, peygamberlere ve İslam&#39;ın temel inanç esaslarına <mark>kalpten inanıp</mark> bağlanan kimselerdir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Felak Suresinin Kimliği ve Genel Özellikleri</div>
+        <p class="sec-sub">Surenin iniş yeri, ayet sayısı ve isminin kökeni.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>İsminin Kaynağı:</strong> Felak suresi adını <mark>sabah anlamına gelen</mark> <mark>felak kelimesinden</mark> alır ve gecenin karanlığını yaran aydınlığı ifade eder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Temel Vurgu:</strong> Surede yaratılmışların verebileceği her türlü <mark>zararlardan ve şerlerden</mark> sadece Yüce <mark>Allah&#39;a sığınmanın</mark> gereği vurgulanır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Sure Bilgileri:</strong> Kur&#39;an-ı Kerim&#39;in <mark>yüz on üçüncü</mark> suresi olan Felak suresi Mekke&#39;de inmiştir ve toplam <mark>beş ayetten</mark> oluşur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Koruyucu Nitelik:</strong> Felak suresi namazlarda okunmasının yanında gece yatmadan önce <mark>hastalık ve korku</mark> gibi durumlarda <mark>koruyucu dua</mark> niyetiyle okunur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">5</div>
+                <div class="list-content"><strong>Peygamberimizin Uygulaması:</strong> Hz. Peygamber rahatsızlık anında ve gece yatağına gireceği sırada <mark>İhlas, Felak ve Nâs</mark> surelerini okuyup <mark>avuçlarına üflerdi</mark>.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Felak Suresinin Anlamı ve İçerdiği Sığınma Konuları</div>
+        <p class="sec-sub">Ayetlerin teker teker açıkladığı kötülük çeşitleri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Sabahın Rabb&#39;i:</strong> Sure başlangıcında Müslümanların her türlü tehlikeden kurtulması için <mark>Sabahın Rabb&#39;ine sığınması</mark> gerektiği açıkça <mark>emredilir</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Yaratılmışların Şerri:</strong> İkinci ayette Allah&#39;ın <mark>yarattığı bütün mahlûkatın</mark> ve varlıkların olası zararlarından ve <mark>kötülüklerinden</mark> korunmak istenmektedir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Gecenin Karanlığı:</strong> Üçüncü ayette <mark>karanlığı çöktüğü zaman</mark> <mark>gecenin şerrinden</mark> ve gece ortaya çıkan tehlikelerden Allah&#39;a sığınıldığı vurgulanır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Sihir ve Büyü:</strong> Dördüncü ayette <mark>düğümlere üfürenlerin</mark>, <mark>sihir ve büyü</mark> yapan kişilerin şerrinden ve zararlarından korunma amacı güdülür.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">5</div>
+                <div class="list-content"><strong>Kıskançlık Şerri:</strong> Beşinci ayette ise <mark>haset ettiği</mark>, yani kıskançlık duyduğu vakit <mark>kıskanç kişinin şerrinden</mark> Allah&#39;a sığınılması emredilir.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Haset Kavramı ve Ahlaki Boyutu</div>
+        <p class="sec-sub">Kıskançlığın insan ruhuna ve toplumsal yaşama zararları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Hasetin Anlamı:</strong> Haset, <mark>kıskançlık ve çekememezlik</mark> anlamına gelir; <mark>başkasının sahip olduğu</mark> imkânların yok olmasını istemektir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Dinimizin Bakışı:</strong> İslam dini hasedi <mark>çirkin bir davranış</mark> olarak kabul eder ve haset etmeyi <mark>inkârcı kimselerin</mark> niteliklerinden sayar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Amelleri Tüketmesi:</strong> Hadisişeriflerde <mark>ateşin odunu</mark> yakıp tükettiği gibi haset de <mark>iyi amelleri</mark> ve güzel işleri yakıp bitirir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Mutsuzluk Kaynağı:</strong> Sürekli başkalarıyla <mark>kıyaslama yapmak</mark> ve kıskançlık duygusu beslemek insanı <mark>mutsuzluğa iter</mark> ve iç huzurunu bozar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">5</div>
+                <div class="list-content"><strong>Şükür İlacı:</strong> Hasetten kurtulmanın en etkili yolu <mark>tövbe etmek</mark>, kişinin kendine odaklanması ve sahip olduğu <mark>nimetlere şükretmesidir</mark>.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Felak Suresini Ezberleme ve Tilavet Yöntemi</div>
+        <p class="sec-sub">Surenin doğru okunması için dikkat edilecek kurallar.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Abdest ve Hazırlık:</strong> Felak suresini ezberleme ve okuma çalışması yaparken <mark>abdestli olmaya</mark> ve Kur&#39;an <mark>edep kurallarına</mark> özen gösterilmelidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Dinleme ve Tekrar:</strong> Surenin okunuşu harf, hareke ve işaretlerin <mark>telaffuz özelliklerine</mark> dikkat edilerek <mark>ses kayıtlarından</mark> dinlenmelidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Mahreç Uyumu:</strong> Sure yüzünden okunurken ve ezberlenirken <mark>harflerin mahreçlerine</mark> uygun olarak <mark>doğru telaffuz</mark> edilmesine dikkat edilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Adım Adım Ezber:</strong> Ezberleme aşamasında <mark>euzübesmele çekilir</mark>, <mark>ayetler tek tek</mark> ezberlenip ardından önceki ayetlerle birleştirilerek okunur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">5</div>
+                <div class="list-content"><strong>Tecvit Kuralları:</strong> Sure içinde yer alan <mark>tecvit kuralları</mark> tespit edilerek bu kurallara uygun biçimde <mark>öğretmen huzurunda</mark> okunmalıdır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Felak ve Nâs Surelerinin Karşılaştırma Tablosu</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Karşılaştırma Ölçütü</th><th>Felak Suresi</th><th>Nâs Suresi</th></tr></thead>
+              <tbody><tr><td>İsmini Aldığı Kelime</td><td>Sabah aydınlığı anlamına gelen felak kelimesinden adını alır.</td><td>İnsanlar anlamına gelen nâs kelimesinden ismini almıştır.</td></tr><tr><td>Sığınılan Varlık</td><td>Sabahın Rabb&#39;ine ve yaratılmışların şerrine karşı sığınılır.</td><td>İnsanların Rabbi, Meliki ve İlahı olan Yüce Allah&#39;a sığınılır.</td></tr><tr><td>Korunma Amacı</td><td>Gecenin karanlığı, büyücüler ve hasetçilerin şerrinden korunmaktır.</td><td>İnsanların kalbine vesvese veren sinsi vesvesecinin şerrinden korunmaktır.</td></tr><tr><td>Ayet Sayısı</td><td>Beş ayetten oluşan kısa ve koruyucu bir sure-i celiledir.</td><td>Altı ayetten oluşan ve Muavvizeteyn içinde yer alan suredir.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Felak Suresinin Temel Amacı:</strong> Felak suresi sadece kelimeleri ezberlemek için değil, yaratılmışların şerrinden yalnızca Yüce Allah&#39;a sığınma bilincini kazanmak için okunur.</div><div class="trap-card"><strong>Haset ve Kıskançlık Ayrımı:</strong> Haset, başkasındaki nimetin yok olmasını istemek olduğu için İslam&#39;da yasaklanmıştır; gıpta ise kişinin nimetin kendisinde de olmasını istemesidir.</div><div class="trap-card"><strong>Muavvizeteyn Kavramı:</strong> Felak ve Nâs surelerine insanları kötülüklerden koruduğu için sığınma sureleri anlamına gelen Muavvizeteyn adı verilmektedir.</div><div class="trap-card"><strong>Ezber Sırasında Dikkat:</strong> Sure ezberlenirken harflerin mahreçlerine ve hareke uzatmalarına dikkat edilmeli, acele etmeden tecvit kurallarına uyulmalıdır.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Felak suresini okuyup anlamını hayatımıza rehber edinmek, bizi her türlü kötülükten korur ve kalbimize huzur verir.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"6. Sınıf","courseTitle":"Kur'an-ı Kerim","unitTitle":"3. KUR'AN-I KERİM'İ ÖĞRENİYORUM","title":"4. Felak Suresi ve Anlamı","subtitle":"Felak Suresinin kimliği, anlamı, içerdiği sığınma dualeri ve günlük hayattaki yeri.","mottoOrQuote":{"label":"Ayet Meali","text":"De ki: Sabahın Rabb'ine sığınırım, yarattığı şeylerden gelebilecek kötülüklerden, karanlığı çöktüğü zaman gecenin şerrinden, düğümlere üfürenlerin şerrinden, bir de kıskandığı vakit kıskanç kişinin şerrinden!","source":"Felak Suresi, 1-5. ayetler"}},"concepts":[{"term":"Felak","definition":"Sabah anlamına gelen ve terim olarak gecenin karanlığını yaran aydınlığı ifade eden Kur'an-ı Kerim kelimesidir.","highlightKeyword":"sabah anlamına gelen","color":"amber"},{"term":"Şer","definition":"Kötü, fena, bela gibi anlamlara gelen ve her türlü zararlı durumu kapsayan dini ve ahlaki bir kavramdır.","highlightKeyword":"Kötü, fena, bela","color":"emerald"},{"term":"Haset","definition":"Başkasının elindeki maddi ve manevi imkânları kıskanıp bu imkânları kaybetmesini istemek demektir.","highlightKeyword":"kıskanıp bu imkânları","color":"sky"},{"term":"Meal","definition":"Kur'an-ı Kerim ayetlerinin başka bir dildeki yaklaşık anlamını yansıtma ve açıklama çabasıdır.","highlightKeyword":"yaklaşık anlamını","color":"rose"},{"term":"Mucize","definition":"Peygamberlerin Allah'ın izniyle gerçekleştirdiği, insan aklını aciz bırakan olağanüstü olaylardır.","highlightKeyword":"olağanüstü olaylardır","color":"violet"},{"term":"Tilavet","definition":"Kur'an-ı Kerim'i kurallarına, mahreçlerine ve tecvit kaidelerine uygun olarak güzel bir sesle okumaktır.","highlightKeyword":"tecvit kaidelerine uygun","color":"orange"},{"term":"Mahreç","definition":"Kur'an harflerinin ağız ve boğaz boşluğundan çıkış noktalarını belirleyen ses bilimi kuralıdır.","highlightKeyword":"çıkış noktalarını","color":"amber"},{"term":"Tecvit","definition":"Kur'an harflerinin haklarına uyarak ve mahreçlerine dikkat ederek düzgün okumayı sağlayan ilim dalıdır.","highlightKeyword":"düzgün okumayı sağlayan","color":"emerald"},{"term":"Şükür","definition":"İnsanın kendisine verilen nimetlerin sahibini bilmesi, O'na teşekkür etmesi ve memnuniyet duymasıdır.","highlightKeyword":"teşekkür etmesi","color":"sky"},{"term":"Mümin","definition":"Yüce Allah'a, peygamberlere ve İslam'ın temel inanç esaslarına kalpten inanıp bağlanan kimselerdir.","highlightKeyword":"kalpten inanıp","color":"rose"}],"sections":[{"title":"1. Felak Suresinin Kimliği ve Genel Özellikleri","subtitle":"Surenin iniş yeri, ayet sayısı ve isminin kökeni.","themeColor":"sky","items":[{"label":"İsminin Kaynağı","text":"Felak suresi adını sabah anlamına gelen felak kelimesinden alır ve gecenin karanlığını yaran aydınlığı ifade eder.","highlightWords":["sabah anlamına gelen","felak kelimesinden"]},{"label":"Temel Vurgu","text":"Surede yaratılmışların verebileceği her türlü zararlardan ve şerlerden sadece Yüce Allah'a sığınmanın gereği vurgulanır.","highlightWords":["zararlardan ve şerlerden","Allah'a sığınmanın"]},{"label":"Sure Bilgileri","text":"Kur'an-ı Kerim'in yüz on üçüncü suresi olan Felak suresi Mekke'de inmiştir ve toplam beş ayetten oluşur.","highlightWords":["yüz on üçüncü","beş ayetten"]},{"label":"Koruyucu Nitelik","text":"Felak suresi namazlarda okunmasının yanında gece yatmadan önce hastalık ve korku gibi durumlarda koruyucu dua niyetiyle okunur.","highlightWords":["koruyucu dua","hastalık ve korku"]},{"label":"Peygamberimizin Uygulaması","text":"Hz. Peygamber rahatsızlık anında ve gece yatağına gireceği sırada İhlas, Felak ve Nâs surelerini okuyup avuçlarına üflerdi.","highlightWords":["İhlas, Felak ve Nâs","avuçlarına üflerdi"]}]},{"title":"2. Felak Suresinin Anlamı ve İçerdiği Sığınma Konuları","subtitle":"Ayetlerin teker teker açıkladığı kötülük çeşitleri.","themeColor":"rose","items":[{"label":"Sabahın Rabb'i","text":"Sure başlangıcında Müslümanların her türlü tehlikeden kurtulması için Sabahın Rabb'ine sığınması gerektiği açıkça emredilir.","highlightWords":["Sabahın Rabb'ine sığınması","emredilir"]},{"label":"Yaratılmışların Şerri","text":"İkinci ayette Allah'ın yarattığı bütün mahlûkatın ve varlıkların olası zararlarından ve kötülüklerinden korunmak istenmektedir.","highlightWords":["yarattığı bütün mahlûkatın","kötülüklerinden"]},{"label":"Gecenin Karanlığı","text":"Üçüncü ayette karanlığı çöktüğü zaman gecenin şerrinden ve gece ortaya çıkan tehlikelerden Allah'a sığınıldığı vurgulanır.","highlightWords":["karanlığı çöktüğü zaman","gecenin şerrinden"]},{"label":"Sihir ve Büyü","text":"Dördüncü ayette düğümlere üfürenlerin, sihir ve büyü yapan kişilerin şerrinden ve zararlarından korunma amacı güdülür.","highlightWords":["düğümlere üfürenlerin","sihir ve büyü"]},{"label":"Kıskançlık Şerri","text":"Beşinci ayette ise haset ettiği, yani kıskançlık duyduğu vakit kıskanç kişinin şerrinden Allah'a sığınılması emredilir.","highlightWords":["haset ettiği","kıskanç kişinin şerrinden"]}]},{"title":"3. Haset Kavramı ve Ahlaki Boyutu","subtitle":"Kıskançlığın insan ruhuna ve toplumsal yaşama zararları.","themeColor":"violet","items":[{"label":"Hasetin Anlamı","text":"Haset, kıskançlık ve çekememezlik anlamına gelir; başkasının sahip olduğu imkânların yok olmasını istemektir.","highlightWords":["kıskançlık ve çekememezlik","başkasının sahip olduğu"]},{"label":"Dinimizin Bakışı","text":"İslam dini hasedi çirkin bir davranış olarak kabul eder ve haset etmeyi inkârcı kimselerin niteliklerinden sayar.","highlightWords":["çirkin bir davranış","inkârcı kimselerin"]},{"label":"Amelleri Tüketmesi","text":"Hadisişeriflerde ateşin odunu yakıp tükettiği gibi haset de iyi amelleri ve güzel işleri yakıp bitirir.","highlightWords":["ateşin odunu","iyi amelleri"]},{"label":"Mutsuzluk Kaynağı","text":"Sürekli başkalarıyla kıyaslama yapmak ve kıskançlık duygusu beslemek insanı mutsuzluğa iter ve iç huzurunu bozar.","highlightWords":["kıyaslama yapmak","mutsuzluğa iter"]},{"label":"Şükür İlacı","text":"Hasetten kurtulmanın en etkili yolu tövbe etmek, kişinin kendine odaklanması ve sahip olduğu nimetlere şükretmesidir.","highlightWords":["tövbe etmek","nimetlere şükretmesidir"]}]},{"title":"4. Felak Suresini Ezberleme ve Tilavet Yöntemi","subtitle":"Surenin doğru okunması için dikkat edilecek kurallar.","themeColor":"amber","items":[{"label":"Abdest ve Hazırlık","text":"Felak suresini ezberleme ve okuma çalışması yaparken abdestli olmaya ve Kur'an edep kurallarına özen gösterilmelidir.","highlightWords":["abdestli olmaya","edep kurallarına"]},{"label":"Dinleme ve Tekrar","text":"Surenin okunuşu harf, hareke ve işaretlerin telaffuz özelliklerine dikkat edilerek ses kayıtlarından dinlenmelidir.","highlightWords":["telaffuz özelliklerine","ses kayıtlarından"]},{"label":"Mahreç Uyumu","text":"Sure yüzünden okunurken ve ezberlenirken harflerin mahreçlerine uygun olarak doğru telaffuz edilmesine dikkat edilir.","highlightWords":["harflerin mahreçlerine","doğru telaffuz"]},{"label":"Adım Adım Ezber","text":"Ezberleme aşamasında euzübesmele çekilir, ayetler tek tek ezberlenip ardından önceki ayetlerle birleştirilerek okunur.","highlightWords":["euzübesmele çekilir","ayetler tek tek"]},{"label":"Tecvit Kuralları","text":"Sure içinde yer alan tecvit kuralları tespit edilerek bu kurallara uygun biçimde öğretmen huzurunda okunmalıdır.","highlightWords":["tecvit kuralları","öğretmen huzurunda"]}]}],"comparisonTable":{"title":"Felak ve Nâs Surelerinin Karşılaştırma Tablosu","headers":["Karşılaştırma Ölçütü","Felak Suresi","Nâs Suresi"],"rows":[["İsmini Aldığı Kelime","Sabah aydınlığı anlamına gelen felak kelimesinden adını alır.","İnsanlar anlamına gelen nâs kelimesinden ismini almıştır."],["Sığınılan Varlık","Sabahın Rabb'ine ve yaratılmışların şerrine karşı sığınılır.","İnsanların Rabbi, Meliki ve İlahı olan Yüce Allah'a sığınılır."],["Korunma Amacı","Gecenin karanlığı, büyücüler ve hasetçilerin şerrinden korunmaktır.","İnsanların kalbine vesvese veren sinsi vesvesecinin şerrinden korunmaktır."],["Ayet Sayısı","Beş ayetten oluşan kısa ve koruyucu bir sure-i celiledir.","Altı ayetten oluşan ve Muavvizeteyn içinde yer alan suredir."]]},"criticalPoints":[{"title":"Felak Suresinin Temel Amacı","description":"Felak suresi sadece kelimeleri ezberlemek için değil, yaratılmışların şerrinden yalnızca Yüce Allah'a sığınma bilincini kazanmak için okunur."},{"title":"Haset ve Kıskançlık Ayrımı","description":"Haset, başkasındaki nimetin yok olmasını istemek olduğu için İslam'da yasaklanmıştır; gıpta ise kişinin nimetin kendisinde de olmasını istemesidir."},{"title":"Muavvizeteyn Kavramı","description":"Felak ve Nâs surelerine insanları kötülüklerden koruduğu için sığınma sureleri anlamına gelen Muavvizeteyn adı verilmektedir."},{"title":"Ezber Sırasında Dikkat","description":"Sure ezberlenirken harflerin mahreçlerine ve hareke uzatmalarına dikkat edilmeli, acele etmeden tecvit kurallarına uyulmalıdır."}],"notebookNotes":[{"groupTitle":"Felak Suresi Temel Bilgiler","points":["Felak suresi adını sabah aydınlığı anlamına gelen felak kelimesinden alır.","Kur'an-ı Kerim'in 113. suresi olup Mekke'de inmiştir ve 5 ayettir.","Surede yaratılmışların şerrinden sadece Yüce Allah'a sığınmak emredilir."]},{"groupTitle":"Sığınılan Durumlar ve Haset","points":["Gece karanlığının, düğümlere üfürenlerin ve hasetçinin şerrinden Allah'a sığınılır.","Haset, başkasının nimetini kıskanmak ve onun bu nimetleri kaybetmesini istemektir.","Haset ateşin odunu yaktığı gibi insanın iyi amellerini ve sevaplarını tüketir."]},{"groupTitle":"Okunuş ve Dua Anlamı","points":["Felak suresi namazlarda okunduğu gibi gece yatmadan önce dua niyetiyle de okunur.","Hz. Peygamber yatmadan önce Felak ve Nâs surelerini okuyup avuçlarına üflerdi."]}],"footerQuote":"Felak suresini okuyup anlamını hayatımıza rehber edinmek, bizi her türlü kötülükten korur ve kalbimize huzur verir."}</script>
+</body>
+</html>

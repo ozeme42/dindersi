@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2. Tecvit Bilgisi — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Kur&#39;an-ı Kerim</div>
+      <div class="title-area">
+        <div class="title-banner">2. Tecvit Bilgisi</div>
+        <div class="subtitle-banner">✨ Kur&#39;an-ı Kerim&#39;i kuralına uygun, güzel ve doğru okumayı sağlayan tecvit kurallarının kapsamlı özeti.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Kur&#39;an Ayeti:</strong> “Kur&#39;an&#39;ı tahril ile (tane tane, hakkını vererek) oku.” <em>(Müzzemmil Suresi, 4. ayet)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">14 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Tecvit</span>
+                <div>Kur&#39;an-ı Kerim&#39;i <mark>harflerin mahreçlerine</mark> ve kurallarına uyarak güzel okumayı öğreten ilim dalıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Med</span>
+                <div>Med harfleri olan elif, vav ve ye ile <mark>sesin uzatılarak okunması</mark> işlemidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Arızi Sükûn</span>
+                <div>Kur&#39;an okunurken durulduğunda ortaya çıkan, geçildiğinde ise kaybolan <mark>geçici sükûndur</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Lazımi Sükûn</span>
+                <div>Durulduğunda da geçildiğinde de var olan cezimli veya şeddeli <mark>kalıcı sükûndur</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Meddiarız</span>
+                <div>Med harflerinden sonra <mark>arızi sükûn gelmesi</mark> durumunda oluşan uzatma kuralıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Meddilazım</span>
+                <div>Med harflerinden sonra <mark>lazımi sükûn gelmesi</mark> durumunda yapılan uzun uzatmadır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Lin Harfi</span>
+                <div>Üstün harekeli bir harften sonra gelen <mark>cezimli vav</mark> veya cezimli ye harfleridir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Meddilin</span>
+                <div>Lin harflerinden sonra sükûn gelmesiyle oluşan <mark>yumuşak sesli</mark> uzatma kuralıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Tenvin</span>
+                <div>Kelime sonlarında bulunan <mark>iki üstün</mark>, iki esre ve iki ötre ses veren eklerdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Sakin Nun</span>
+                <div>Kelimenin ortasında veya sonunda yer alan <mark>cezimli nun</mark> harfi demektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">İhfa</span>
+                <div>Tenvin veya sakin nundan sonra on beş ihfa harfinden biri geldiğinde n <mark>sesini gizlemektir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">İzhar</span>
+                <div>Sakin nun veya tenvinden sonra boğaz harfleri gelince nun sesini <mark>açıkça okumaktır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">İklap</span>
+                <div>Tenvin veya sakin nundan sonra be harfi gelince nun sesini <mark>mim sesine</mark> çevirmektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Gunne</span>
+                <div>Sesin <mark>genizden getirilerek</mark> belirli bir miktar tutulması ve seslendirilmesidir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Meddiarız ve Özellikleri</div>
+        <p class="sec-sub">Geçici sükûn sebebiyle oluşan uzatma kuralları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Meddiarızın Tanımı:</strong> <mark>Med harfleri</mark> olan elif, vav ve ye harflerinden sonra <mark>arızi yani geçici sükûn</mark> gelirse meddiarız meydana gelir. Bu durum genellikle ayet sonlarında veya durak işaretlerinde ortaya çıkar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Arızi Sükûnun Anlamı:</strong> Arızi sükûn, Kur&#39;an-ı Kerim&#39;i okurken <mark>durulduğu zaman</mark> ortaya çıkan ama <mark>geçildiği zaman kaybolan</mark> ses özelliğidir. Normal okumalarda bu sükûn geçici olarak seslendirilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Uzatma Miktarları:</strong> Bir kelimede meddiarız varsa o harf normal okuyuşta <mark>dört elif miktarı</mark> kadar uzatılmalıdır. Kur&#39;an hızlı okunduğu durumlarda ise <mark>en az bir elif</mark> miktarı uzatılması gerekir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Örnek Uygulama:</strong> Alemin kelimesinde med harfi olan ye harfinden sonra durulduğunda arızi sükûn oluşur. Lâm harfi <mark>dört elif miktarı</mark> uzatılarak okunur ancak geçilirse harekeli okunmaya devam edilir.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Meddilazım ve Çeşitleri</div>
+        <p class="sec-sub">Kalıcı sükûn ile yapılan uzun uzatmalar.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Meddilazımın Tanımı:</strong> Med harfinden sonra <mark>lazımi sükûn</mark> gelirse meddilazım kuralı gerçekleşir. Başka bir ifadeyle med harfinden sonra <mark>cezimli veya şeddeli</mark> bir harf gelmesiyle bu kural ortaya çıkar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Lazımi Sükûn Özelliği:</strong> Lazımi sükûn, Kur&#39;an okurken bir kelimede <mark>durulduğunda da</mark> geçildiğinde de var olan <mark>kalıcı sükûndur</mark>. Cezimli ve şeddeli harflerde bulunan bu sükûn hiçbir zaman kaybolmaz.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Uzatma Ölçüleri:</strong> Meddilazım, normal okuma hızında <mark>dört elif miktarı</mark> kadar uzatılarak seslendirilir. Kur&#39;an&#39;ın hızlı okuyuşlarında ise bu uzatma miktarı <mark>en az üç elif</mark> miktarı olmalıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Mukattaa Harfleri Örneği:</strong> Yasin suresinin başında yer alan <mark>mukattaa harflerinden</mark> sin harfinde <mark>lazımi sükûn vardır</mark>. Bu örnekte med harfinden sonra cezimli nun gelmiş ve meddilazım kuralı uygulanmıştır.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Meddilin ve Lin Harfleri</div>
+        <p class="sec-sub">Yumuşak sesle yapılan özel uzatma kuralı.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Lin Harflerinin Anlamı:</strong> Lin kelimesi sözlükte <mark>yumuşak anlamına gelir</mark> ve okuyuşa yumuşaklık katar. Üstün harekeli bir harften sonra gelen <mark>cezimli vav</mark> veya cezimli ye harflerine lin harfi denir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Meddilinin Sükûnu:</strong> Meddilinin sükûnu <mark>hem lazımi</mark> <mark>hem de arızi</mark> nitelikte olabilir. Kur&#39;an-ı Kerim&#39;de sadece iki yerde <mark>hem lazımi</mark> sükûn hem de meddilin bir arada bulunmaktadır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Uzatma Miktarı:</strong> Meddilinde lin harfi genellikle <mark>üç elif miktarı</mark> kadar uzatılır. Uzatma harekede değil doğrudan <mark>lin harfinde</mark> yapılır ve okuyuş hızına göre miktarda değişiklik olabilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Örnek Kelime İncelemesi:</strong> Korku anlamına gelen havf kelimesinde vav <mark>lin harfidir</mark> ve kelime sonunda durulduğunda arızi sükûn oluşur. Bu durumda lin harfi üç elif miktarı uzatılarak okunur.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Tenvin, Sakin Nun ve İhfa</div>
+        <p class="sec-sub">Nun sesinin gizlenerek gunneli okunması.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Tenvin ve Sakin Nun:</strong> Kelime sonuna gelen ve <mark>cezimli nun</mark> sesi veren <mark>iki üstün</mark>, iki esre ve iki ötreye tenvin denir. Kelimenin ortasında veya sonunda bulunan <mark>cezimli nun</mark>a ise sakin nun adı verilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>İhfanın Anlamı:</strong> İhfa sözlükte <mark>gizlemek anlamına gelir</mark> ve tecvit ilminde önemli bir yer tutar. Tenvin veya sakin nundan sonra <mark>on beş ihfa</mark> harfinden biri gelirse ihfa kuralı gerçekleşir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>İhfa Uygulama Esasları:</strong> İhfalı okuyuş sırasında dil ucu <mark>serbest bırakılır</mark> ve üst damak ya da dişlere değmez. Tenvin veya sakin nun genizden gelen bir sesle <mark>bir elif miktarı</mark> gunneli tutulur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Örnek Açıklama:</strong> Selamun kavlen kelimesinde tenvinden sonra <mark>kaf harfi</mark> gelmiştir ve burada ihfa meydana gelir. Tenvinin nunu gizlenir ve ses <mark>genizden getirilerek</mark> bir elif miktarı tutulur.</div>
+              </div>
+        </div>
+      </section><section class="box box-green">
+        <div class="box-title">📌 5. İzhar ve İklap Kuralları</div>
+        <p class="sec-sub">Nun sesinin açık okunması ve mim harfine çevrilmesi.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>İzharın Tanımı:</strong> İzhar sözlükte <mark>açığa çıkarmak</mark> anlamına gelir ve tecvitte nun sesini <mark>açıkça okumaktır</mark>. Tenvin veya sakin nun, altı boğaz harfinden biriyle karşılaşınca izhar kuralı uygulanır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>İzharın Okuyuş Özelliği:</strong> İzharlı okuyuşta nun sesi <mark>asıl mahrecinden</mark> çıkarılır ve kesinlikle <mark>gunne yapılmaz</mark>. Nun sesi hiç tutulmadan doğrudan bir sonraki boğaz harfine geçiş yapılarak okunur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>İklabın Tanımı:</strong> İklap sözlükte çevirmek ve dönüştürmek gibi anlamlar taşır. Tenvin veya sakin nondan sonra be harfi geldiğinde nun sesinin <mark>mim sesine</mark> <mark>çevrilerek okunmasına</mark> iklap denir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>İklap Uygulama Detayı:</strong> İklablı okuyuşta dil doğal hâlindeyken <mark>mim sesi</mark> genizden getirilerek gunneli okunur. Bu okuyuş sırasında dudaklar birbirine bastırılmadan <mark>bir buçuk elif</mark> miktarı tutulur.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Sakin Nun ve Tenvin Hallerinin Karşılaştırma Tablosu</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Tecvit Kuralı</th><th>Karşılaşan Harf Türü</th><th>Okuyuş Özelliği ve Miktarı</th></tr></thead>
+              <tbody><tr><td>İhfa</td><td>15 İhfa Harfi</td><td>Nun sesi gizlenir, dil serbest bırakılır ve bir elif miktarı gunneli okunur.</td></tr><tr><td>İzhar</td><td>6 Boğaz Harfi</td><td>Nun sesi açıkça okunur, mahrecinden çıkarılır ve kesinlikle gunne yapılmaz.</td></tr><tr><td>İklap</td><td>Be Harfi</td><td>Nun sesi mim sesine çevrilir, dudaklar bastırılmadan bir buçuk elif tutulur.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Arızi ve Lazımi Sükûn Farkı:</strong> Arızi sükûn sadece durulduğunda ortaya çıkarken, lazımi sükûn hem durulduğunda hem geçildiğinde var olan kalıcı sükûndur.</div><div class="trap-card"><strong>Meddiarız ve Meddilazım Süreleri:</strong> Meddiarız genellikle dört elif miktarı uzatılırken hızlı okumada bire iner; meddilazım ise normalde dört, hızlı okumada en az üç elif uzatılır.</div><div class="trap-card"><strong>İhfa ve İzhar Okuyuş Ayrımı:</strong> İhfa kuralında ses genizden tutularak gizlenir, izhar kuralında ise nun sesi net ve açık bir şekilde bekletilmeden okunur.</div><div class="trap-card"><strong>İklabın Dudak Hareketi:</strong> İklap yapılırken nun sesi mim harfine dönüştürülür ve dudaklar birbirine kuvvetlice bastırılmadan bir buçuk elif miktarı tutulur.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Kur&#39;an-ı Kerim&#39;i tecvit kurallarına uygun okumak, onun manasını kalbimize en güzel şekilde taşır.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"7. Sınıf","courseTitle":"Kur'an-ı Kerim","unitTitle":"2. ÜNİTE: KUR'AN-I KERİM'İ GÜZEL OKUMA","title":"2. Tecvit Bilgisi","subtitle":"Kur'an-ı Kerim'i kuralına uygun, güzel ve doğru okumayı sağlayan tecvit kurallarının kapsamlı özeti.","mottoOrQuote":{"label":"Kur'an Ayeti","text":"Kur'an'ı tahril ile (tane tane, hakkını vererek) oku.","source":"Müzzemmil Suresi, 4. ayet"}},"concepts":[{"term":"Tecvit","definition":"Kur'an-ı Kerim'i harflerin mahreçlerine ve kurallarına uyarak güzel okumayı öğreten ilim dalıdır.","highlightKeyword":"harflerin mahreçlerine","color":"amber"},{"term":"Med","definition":"Med harfleri olan elif, vav ve ye ile sesin uzatılarak okunması işlemidir.","highlightKeyword":"sesin uzatılarak okunması","color":"emerald"},{"term":"Arızi Sükûn","definition":"Kur'an okunurken durulduğunda ortaya çıkan, geçildiğinde ise kaybolan geçici sükûndur.","highlightKeyword":"geçici sükûndur","color":"sky"},{"term":"Lazımi Sükûn","definition":"Durulduğunda da geçildiğinde de var olan cezimli veya şeddeli kalıcı sükûndur.","highlightKeyword":"kalıcı sükûndur","color":"rose"},{"term":"Meddiarız","definition":"Med harflerinden sonra arızi sükûn gelmesi durumunda oluşan uzatma kuralıdır.","highlightKeyword":"arızi sükûn gelmesi","color":"violet"},{"term":"Meddilazım","definition":"Med harflerinden sonra lazımi sükûn gelmesi durumunda yapılan uzun uzatmadır.","highlightKeyword":"lazımi sükûn gelmesi","color":"orange"},{"term":"Lin Harfi","definition":"Üstün harekeli bir harften sonra gelen cezimli vav veya cezimli ye harfleridir.","highlightKeyword":"cezimli vav","color":"amber"},{"term":"Meddilin","definition":"Lin harflerinden sonra sükûn gelmesiyle oluşan yumuşak sesli uzatma kuralıdır.","highlightKeyword":"yumuşak sesli","color":"emerald"},{"term":"Tenvin","definition":"Kelime sonlarında bulunan iki üstün, iki esre ve iki ötre ses veren eklerdir.","highlightKeyword":"iki üstün","color":"sky"},{"term":"Sakin Nun","definition":"Kelimenin ortasında veya sonunda yer alan cezimli nun harfi demektir.","highlightKeyword":"cezimli nun","color":"rose"},{"term":"İhfa","definition":"Tenvin veya sakin nundan sonra on beş ihfa harfinden biri geldiğinde n sesini gizlemektir.","highlightKeyword":"sesini gizlemektir","color":"violet"},{"term":"İzhar","definition":"Sakin nun veya tenvinden sonra boğaz harfleri gelince nun sesini açıkça okumaktır.","highlightKeyword":"açıkça okumaktır","color":"orange"},{"term":"İklap","definition":"Tenvin veya sakin nundan sonra be harfi gelince nun sesini mim sesine çevirmektir.","highlightKeyword":"mim sesine","color":"amber"},{"term":"Gunne","definition":"Sesin genizden getirilerek belirli bir miktar tutulması ve seslendirilmesidir.","highlightKeyword":"genizden getirilerek","color":"emerald"}],"sections":[{"title":"1. Meddiarız ve Özellikleri","subtitle":"Geçici sükûn sebebiyle oluşan uzatma kuralları.","themeColor":"sky","items":[{"label":"Meddiarızın Tanımı","text":"Med harfleri olan elif, vav ve ye harflerinden sonra arızi yani geçici sükûn gelirse meddiarız meydana gelir. Bu durum genellikle ayet sonlarında veya durak işaretlerinde ortaya çıkar.","highlightWords":["med harfleri","arızi yani geçici sükûn"]},{"label":"Arızi Sükûnun Anlamı","text":"Arızi sükûn, Kur'an-ı Kerim'i okurken durulduğu zaman ortaya çıkan ama geçildiği zaman kaybolan ses özelliğidir. Normal okumalarda bu sükûn geçici olarak seslendirilir.","highlightWords":["durulduğu zaman","geçildiği zaman kaybolan"]},{"label":"Uzatma Miktarları","text":"Bir kelimede meddiarız varsa o harf normal okuyuşta dört elif miktarı kadar uzatılmalıdır. Kur'an hızlı okunduğu durumlarda ise en az bir elif miktarı uzatılması gerekir.","highlightWords":["dört elif miktarı","en az bir elif"]},{"label":"Örnek Uygulama","text":"Alemin kelimesinde med harfi olan ye harfinden sonra durulduğunda arızi sükûn oluşur. Lâm harfi dört elif miktarı uzatılarak okunur ancak geçilirse harekeli okunmaya devam edilir.","highlightWords":["dört elif miktarı"]}]},{"title":"2. Meddilazım ve Çeşitleri","subtitle":"Kalıcı sükûn ile yapılan uzun uzatmalar.","themeColor":"rose","items":[{"label":"Meddilazımın Tanımı","text":"Med harfinden sonra lazımi sükûn gelirse meddilazım kuralı gerçekleşir. Başka bir ifadeyle med harfinden sonra cezimli veya şeddeli bir harf gelmesiyle bu kural ortaya çıkar.","highlightWords":["lazımi sükûn","cezimli veya şeddeli"]},{"label":"Lazımi Sükûn Özelliği","text":"Lazımi sükûn, Kur'an okurken bir kelimede durulduğunda da geçildiğinde de var olan kalıcı sükûndur. Cezimli ve şeddeli harflerde bulunan bu sükûn hiçbir zaman kaybolmaz.","highlightWords":["durulduğunda da","kalıcı sükûndur"]},{"label":"Uzatma Ölçüleri","text":"Meddilazım, normal okuma hızında dört elif miktarı kadar uzatılarak seslendirilir. Kur'an'ın hızlı okuyuşlarında ise bu uzatma miktarı en az üç elif miktarı olmalıdır.","highlightWords":["dört elif miktarı","en az üç elif"]},{"label":"Mukattaa Harfleri Örneği","text":"Yasin suresinin başında yer alan mukattaa harflerinden sin harfinde lazımi sükûn vardır. Bu örnekte med harfinden sonra cezimli nun gelmiş ve meddilazım kuralı uygulanmıştır.","highlightWords":["mukattaa harflerinden","lazımi sükûn vardır"]}]},{"title":"3. Meddilin ve Lin Harfleri","subtitle":"Yumuşak sesle yapılan özel uzatma kuralı.","themeColor":"violet","items":[{"label":"Lin Harflerinin Anlamı","text":"Lin kelimesi sözlükte yumuşak anlamına gelir ve okuyuşa yumuşaklık katar. Üstün harekeli bir harften sonra gelen cezimli vav veya cezimli ye harflerine lin harfi denir.","highlightWords":["yumuşak anlamına gelir","cezimli vav"]},{"label":"Meddilinin Sükûnu","text":"Meddilinin sükûnu hem lazımi hem de arızi nitelikte olabilir. Kur'an-ı Kerim'de sadece iki yerde hem lazımi sükûn hem de meddilin bir arada bulunmaktadır.","highlightWords":["hem lazımi","hem de arızi"]},{"label":"Uzatma Miktarı","text":"Meddilinde lin harfi genellikle üç elif miktarı kadar uzatılır. Uzatma harekede değil doğrudan lin harfinde yapılır ve okuyuş hızına göre miktarda değişiklik olabilir.","highlightWords":["üç elif miktarı","lin harfinde"]},{"label":"Örnek Kelime İncelemesi","text":"Korku anlamına gelen havf kelimesinde vav lin harfidir ve kelime sonunda durulduğunda arızi sükûn oluşur. Bu durumda lin harfi üç elif miktarı uzatılarak okunur.","highlightWords":["lin harfidir"]}]},{"title":"4. Tenvin, Sakin Nun ve İhfa","subtitle":"Nun sesinin gizlenerek gunneli okunması.","themeColor":"amber","items":[{"label":"Tenvin ve Sakin Nun","text":"Kelime sonuna gelen ve cezimli nun sesi veren iki üstün, iki esre ve iki ötreye tenvin denir. Kelimenin ortasında veya sonunda bulunan cezimli nuna ise sakin nun adı verilir.","highlightWords":["iki üstün","cezimli nun"]},{"label":"İhfanın Anlamı","text":"İhfa sözlükte gizlemek anlamına gelir ve tecvit ilminde önemli bir yer tutar. Tenvin veya sakin nundan sonra on beş ihfa harfinden biri gelirse ihfa kuralı gerçekleşir.","highlightWords":["gizlemek anlamına gelir","on beş ihfa"]},{"label":"İhfa Uygulama Esasları","text":"İhfalı okuyuş sırasında dil ucu serbest bırakılır ve üst damak ya da dişlere değmez. Tenvin veya sakin nun genizden gelen bir sesle bir elif miktarı gunneli tutulur.","highlightWords":["serbest bırakılır","bir elif miktarı"]},{"label":"Örnek Açıklama","text":"Selamun kavlen kelimesinde tenvinden sonra kaf harfi gelmiştir ve burada ihfa meydana gelir. Tenvinin nunu gizlenir ve ses genizden getirilerek bir elif miktarı tutulur.","highlightWords":["kaf harfi","genizden getirilerek"]}]},{"title":"5. İzhar ve İklap Kuralları","subtitle":"Nun sesinin açık okunması ve mim harfine çevrilmesi.","themeColor":"emerald","items":[{"label":"İzharın Tanımı","text":"İzhar sözlükte açığa çıkarmak anlamına gelir ve tecvitte nun sesini açıkça okumaktır. Tenvin veya sakin nun, altı boğaz harfinden biriyle karşılaşınca izhar kuralı uygulanır.","highlightWords":["açığa çıkarmak","açıkça okumaktır"]},{"label":"İzharın Okuyuş Özelliği","text":"İzharlı okuyuşta nun sesi asıl mahrecinden çıkarılır ve kesinlikle gunne yapılmaz. Nun sesi hiç tutulmadan doğrudan bir sonraki boğaz harfine geçiş yapılarak okunur.","highlightWords":["asıl mahrecinden","gunne yapılmaz"]},{"label":"İklabın Tanımı","text":"İklap sözlükte çevirmek ve dönüştürmek gibi anlamlar taşır. Tenvin veya sakin nondan sonra be harfi geldiğinde nun sesinin mim sesine çevrilerek okunmasına iklap denir.","highlightWords":["mim sesine","çevrilerek okunmasına"]},{"label":"İklap Uygulama Detayı","text":"İklablı okuyuşta dil doğal hâlindeyken mim sesi genizden getirilerek gunneli okunur. Bu okuyuş sırasında dudaklar birbirine bastırılmadan bir buçuk elif miktarı tutulur.","highlightWords":["mim sesi","bir buçuk elif"]}]}],"comparisonTable":{"title":"Sakin Nun ve Tenvin Hallerinin Karşılaştırma Tablosu","headers":["Tecvit Kuralı","Karşılaşan Harf Türü","Okuyuş Özelliği ve Miktarı"],"rows":[["İhfa","15 İhfa Harfi","Nun sesi gizlenir, dil serbest bırakılır ve bir elif miktarı gunneli okunur."],["İzhar","6 Boğaz Harfi","Nun sesi açıkça okunur, mahrecinden çıkarılır ve kesinlikle gunne yapılmaz."],["İklap","Be Harfi","Nun sesi mim sesine çevrilir, dudaklar bastırılmadan bir buçuk elif tutulur."]]},"criticalPoints":[{"title":"Arızi ve Lazımi Sükûn Farkı","description":"Arızi sükûn sadece durulduğunda ortaya çıkarken, lazımi sükûn hem durulduğunda hem geçildiğinde var olan kalıcı sükûndur."},{"title":"Meddiarız ve Meddilazım Süreleri","description":"Meddiarız genellikle dört elif miktarı uzatılırken hızlı okumada bire iner; meddilazım ise normalde dört, hızlı okumada en az üç elif uzatılır."},{"title":"İhfa ve İzhar Okuyuş Ayrımı","description":"İhfa kuralında ses genizden tutularak gizlenir, izhar kuralında ise nun sesi net ve açık bir şekilde bekletilmeden okunur."},{"title":"İklabın Dudak Hareketi","description":"İklap yapılırken nun sesi mim harfine dönüştürülür ve dudaklar birbirine kuvvetlice bastırılmadan bir buçuk elif miktarı tutulur."}],"notebookNotes":[{"groupTitle":"Med Çeşitleri ve Uzatmalar","points":["Meddiarız, med harfinden sonra arızi sükûn gelmesiyle oluşur ve dört elif miktarı uzatılır.","Meddilazım, med harfinden sonra lazımi sükûn gelmesiyle meydana gelir ve uzun uzatılır.","Meddilin, üstün harften sonra gelen cezimli vav veya ye harflerinden sonra sükûnla yapılır."]},{"groupTitle":"Tenvin ve Sakin Nun Kuralları","points":["Tenvin, kelime sonlarında ses veren iki üstün, iki esre ve iki ötre işaretleridir.","Sakin nun, kelimenin ortasında veya sonunda yer alan cezimli nun harfi demektir.","İhfa, sakin nun veya tenvinden sonra on beş harf gelince nun sesini gizleyerek okumaktır."]},{"groupTitle":"İzhar ve İklap Esasları","points":["İzhar, boğaz harfleri gelince nun sesini açıkça ve gunnesiz okuma kuralıdır.","İklap, sakin nun veya tenvinden sonra be harfi gelince mim sesine çevrilerek okunmasıdır."]}],"footerQuote":"Kur'an-ı Kerim'i tecvit kurallarına uygun okumak, onun manasını kalbimize en güzel şekilde taşır."}</script>
+</body>
+</html>

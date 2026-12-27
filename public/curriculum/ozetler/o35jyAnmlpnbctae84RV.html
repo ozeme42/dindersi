@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3. Ezberlenecek Dualar, Sureler ve Anlamları — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Kur&#39;an-ı Kerim</div>
+      <div class="title-area">
+        <div class="title-banner">3. Ezberlenecek Dualar, Sureler ve Anlamları</div>
+        <div class="subtitle-banner">✨ Kâfirun, Fil, Kureyş ve Maun surelerinin okunuşları, mealleri, çıkarılacak temel ilke ve mesajlar.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Kur&#39;an&#39;ın Rehberliği:</strong> “Sizin dininiz size, benim dinim de banadır.” <em>(Kâfirun Suresi, 6. ayet.)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">10 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Kâfirun Suresi</span>
+                <div>İslam dininin inanç esaslarında asla taviz verilemeyeceğini, <mark>hak ile batıl</mark>ın birbirinden tamamen ayrıldığını bildiren altı ayetlik kısa bir suredir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Fil Suresi</span>
+                <div>Kâbe&#39;yi yıkmak üzere gelen Ebrehe ve fil ordusunun ilahi bir azapla nasıl bozguna uğratıldığını konu edinen beş ayetlik bir <mark>ibret suresidir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Kureyş Suresi</span>
+                <div>Kureyş kabilesine verilen güvenlik, ticari kolaylık ve rızık nimetlerini hatırlatarak onların <mark>sadece Allah&#39;a kulluk</mark> etmelerini emreden dört ayetlik bir suredir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Maun Suresi</span>
+                <div>Ahiret gününü yalanlayanları, namazı ciddiyetsiz kılanları, gösteriş yapanları ve yoksula yardım etmeyenleri eleştiren yedi ayetlik bir <mark>sosyal sorumluluk</mark> suresidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Meal</span>
+                <div>Kur&#39;an-ı Kerim ayetlerinin başka bir dildeki <mark>yaklaşık anlamlarını</mark> ifade etmek için kullanılan kelimedir, tam birebir çeviri anlamına gelmez.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">İhlas</span>
+                <div>Bütün ibadetleri ve davranışları yalnızca Allah&#39;ın rızasını gözeterek hiçbir gösteriş ve çıkar karıştırmadan <mark>samimiyetle yerine getirmektir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Tenvin</span>
+                <div>Arapça yazıda kelime sonlarında bulunan ve cezimli nun sesi veren <mark>iki üstün</mark>, iki esre ve iki ötre işaretlerinin ortak adıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">İhfa</span>
+                <div>Sakin nun veya tenvinden sonra ihfa harfleri geldiğinde nun sesini nûn ile mîm arasında <mark>hafif bir tını</mark> ve geniz sesleriyle gizleyerek okumaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">İzhar</span>
+                <div>Sakin nun veya tenvinden sonra boğaz harflerinden biri geldiğinde nun sesini hiçbir tutulma veya genizleşme yapmadan <mark>açıkça okumaktır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Meddiarız</span>
+                <div>Med harflerinden sonra geçici bir durulma sebebiyle sükün arızi meydana geldiğinde harfin dört elif miktarı kadar <mark>uzatılarak okunması</mark> kuralıdır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Kâfirun Suresi ve Anlamı</div>
+        <p class="sec-sub">İnançta kararlılık ve inanç özgürlüğünün temel ilkeleri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Sureye Giriş ve Hitap:</strong> Kâfirun suresi Mekke döneminde indirilmiş olup toplam <mark>altı ayetten</mark> oluşmaktadır. Sure, Hz. Muhammed&#39;e inkârcılara karşı net ve <mark>tavizsiz bir duruş</mark> sergilemesini emreder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>İnançta Uzlaşmazlık:</strong> Müslümanlar asla <mark>batıl inançlara</mark> ve sahte ilahlara kulluk etmezler. Ayetler, Peygamberimizin ve müminlerin inançlarında kınayıcıların kınamasından korkmadan <mark>kararlı olduklarını</mark> vurgular.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>İbadet Esaslarında Ayrılık:</strong> Müslümanların ibadet anlayışı ile müşriklerin tapınma biçimleri <mark>tamamen birbirinden farklıdır</mark>. İbadet yalnızca âlemlerin Rabbi olan <mark>Yüce Allah&#39;a yapılır</mark> ve başka ortak kabul edilmez.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Din ve Vicdan Özgürlüğü:</strong> Sürenin son ayetinde yer alan ifaden herkese kendi <mark>inancının sonucunu</mark> yaşayacağını bildirir. Sizin dininiz size, benim dinim de banadır ilkesi <mark>inanç özgürlüğünün temelidir</mark>.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Fil Suresi ve Anlamı</div>
+        <p class="sec-sub">Kâbe&#39;nin korunması ve ilahi adaletin tecellisi.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Fil Olayının Arka Planı:</strong> Fil suresi, Yemen Valisi <mark>Ebrehe&#39;nin büyük bir ordu</mark> ve fillerle Kâbe&#39;yi yıkmak üzere Mekke&#39;ye gelişini konu alır. Yüce Allah bu saldırıyı <mark>mucizevi bir şekilde</mark> engellemiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>İlahi Tuzak ve Bozgun:</strong> Zalimlerin ve kibirli yöneticilerin <mark>kurdukları tuzaklar</mark> Allah&#39;ın iradesi karşısında tamamen boşa çıkarılmıştır. Gücüne güvenen zalimler en zayıf varlıklar aracılığıyla <mark>mağlup edilmiştir</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Ebabil Kuşlarının Rolü:</strong> Allah Teâlâ o zalim ordunun üzerine <mark>sürü sürü kuşlar</mark> göndererek onlara <mark>pişkin tuğladan yapılmış</mark> taşlar atmıştır. Bu taşlar düşman ordusunu perişan hale getirmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>İbretlik Sonuç:</strong> Nihayetinde ordu, <mark>yenilmiş ekin yaprakları</mark> veya kurt yenmiş yaprak yığınları gibi tamamen etkisiz hale getirilmiştir. Bu sure insanlara <mark>kibirden uzak durmayı</mark> ve ilahi gücü hatırlatır.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Kureyş Suresi ve Anlamı</div>
+        <p class="sec-sub">Nimetlerin kadri ve güven ortamına şükür bilinci.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Kureyş Kabilesinin Durumu:</strong> Kureyş suresi Mekke&#39;nin koruyucusu ve <mark>ticaretle uğraşan</mark> Kureyş kabilesine verilen ilahi lütufları hatırlatır. Onların <mark>kış ve yaz yolculuklarında</mark> güvenle seyahat etmeleri sağlanmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Güvenlik ve Rızık Nimetleri:</strong> Yüce Allah insanları <mark>açlıktan kurtararak</mark> doyurmuş ve onları <mark>her türlü tehlikeden</mark> emin kılmıştır. Bu büyük nimetler toplumların huzuru ve refahı için hayati önem taşır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Kâbe&#39;nin Rabbine Kulluk:</strong> Kendilerine bu eşsiz nimetleri veren <mark>Kâbe&#39;nin Rabbine</mark> karşı şükür olarak kulluk edilmesi emredilir. <mark>Şükür, verilen nimetleri</mark> sahibinin yolunda harcamak ve emirlerine uymaktır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Şükür Bilincinin Gelişimi:</strong> Günümüzde insanların sahip oldukları <mark>maddi ve manevi</mark> imkânlara karşı duyarlı olmaları gerekir. Nimetlerin kıymetini bilmek ve paylaşmak <mark>toplumsal dayanışmayı</mark> güçlendirir.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Maun Suresi ve Anlamı</div>
+        <p class="sec-sub">Samimiyet, yetim koruma ve yardımlaşma bilinci.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Ahiret İnancını Yalanlayanlar:</strong> Maun suresi <mark>hesap gününü</mark> ve ahireti inkâr eden kimselerin <mark>ahlaki çöküntüsünü</mark> gözler önüne serer. Bu kişiler inançsızlıklarını günlük hayatlarındaki kötü davranışlarıyla belli ederler.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Zayıflara Karşı Tutum:</strong> <mark>Yetimi itip kakan</mark> ve yoksullara yemek yedirmeyi özendirmeyen kimseler ağır bir şekilde eleştirilir. Toplumdaki zayıf ve <mark>kimsesiz kişileri korumak</mark> her Müslümanın temel görevidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Gösterişli ve Duyarsız İbadet:</strong> Namazlarını <mark>ciddiye almayan</mark> ve ibadetlerini sadece insanlara <mark>gösteriş yapmak</mark> için yerine getirenler kınanır. İbadetlerde samimiyet esastır ve Allah rızası her şeyin üzerindedir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Yardımlaşmaya Engel Olmak:</strong> Ufacık bir <mark>yardıma bile engel</mark> olanlar ve komşuluk haklarını gözetmeyenler <mark>manevi olarak kaybetmiştir</mark>. Maun kelimesi zekât, yardım ve ev eşyası gibi faydalı şeyleri ifade eder.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Ezberlenen Surelerin Temel Özellikleri</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Sure Adı</th><th>Ayet Sayısı</th><th>Temel Konusu ve Mesajı</th></tr></thead>
+              <tbody><tr><td>Kâfirun Suresi</td><td>Altı ayettir.</td><td>İnançta tavizsiz duruş ve hak ile batılın ayrılması.</td></tr><tr><td>Fil Suresi</td><td>Beş ayettir.</td><td>Ebrehe&#39;nin ordusunun bozguna uğratılması ve ilahi kudret.</td></tr><tr><td>Kureyş Suresi</td><td>Dört ayettir.</td><td>Güvenlik ve rızık nimetlerine karşılık Allah&#39;a kulluk.</td></tr><tr><td>Maun Suresi</td><td>Yedi ayettir.</td><td>Yetimi koruma, gösterişten uzak ibadet ve yardımlaşma.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>İnançta Tavizsuz Olmak:</strong> Kâfirun suresi dini konularda asla uzlaşma olmayacağını, inancın başka bir inançla karıştırılamayacağını kesin bir dille ortaya koyar.</div><div class="trap-card"><strong>İbadet ve Samimiyet:</strong> Maun suresi ibadetlerin şekilsel olarak yapılmasının yetmediğini, gösterişten uzak ve samimi bir ihlasla yapılması gerektiğini vurgular.</div><div class="trap-card"><strong>Nimetlerin Değeri:</strong> Kureyş ve Fil sureleri verilen maddi güvenlik ve rızık gibi nimetlerin unutulmamasını, sahibine şükredilmesi gerektiğini hatırlatır.</div><div class="trap-card"><strong>Toplumsal Sorumluluk:</strong> Yetimi gözetmek, yoksula yedirmek ve yardımlaşmaya engel olmamak İslam&#39;ın sosyal adalet anlayışının temelini oluşturur.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Kur&#39;an-ı Kerim&#39;in surelerini ezberlemek ve anlamlarını hayatımıza rehber kılmak en büyük kazançtır.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"7. Sınıf","courseTitle":"Kur'an-ı Kerim","unitTitle":"2. ÜNİTE: KUR'AN-I KERİM'İ GÜZEL OKUMA","title":"3. Ezberlenecek Dualar, Sureler ve Anlamları","subtitle":"Kâfirun, Fil, Kureyş ve Maun surelerinin okunuşları, mealleri, çıkarılacak temel ilke ve mesajlar.","mottoOrQuote":{"label":"Kur'an'ın Rehberliği","text":"Sizin dininiz size, benim dinim de banadır.","source":"Kâfirun Suresi, 6. ayet."}},"concepts":[{"term":"Kâfirun Suresi","definition":"İslam dininin inanç esaslarında asla taviz verilemeyeceğini, hak ile batılın birbirinden tamamen ayrıldığını bildiren altı ayetlik kısa bir suredir.","highlightKeyword":"hak ile batıl","color":"amber"},{"term":"Fil Suresi","definition":"Kâbe'yi yıkmak üzere gelen Ebrehe ve fil ordusunun ilahi bir azapla nasıl bozguna uğratıldığını konu edinen beş ayetlik bir ibret suresidir.","highlightKeyword":"ibret suresidir","color":"emerald"},{"term":"Kureyş Suresi","definition":"Kureyş kabilesine verilen güvenlik, ticari kolaylık ve rızık nimetlerini hatırlatarak onların sadece Allah'a kulluk etmelerini emreden dört ayetlik bir suredir.","highlightKeyword":"sadece Allah'a kulluk","color":"sky"},{"term":"Maun Suresi","definition":"Ahiret gününü yalanlayanları, namazı ciddiyetsiz kılanları, gösteriş yapanları ve yoksula yardım etmeyenleri eleştiren yedi ayetlik bir sosyal sorumluluk suresidir.","highlightKeyword":"sosyal sorumluluk","color":"rose"},{"term":"Meal","definition":"Kur'an-ı Kerim ayetlerinin başka bir dildeki yaklaşık anlamlarını ifade etmek için kullanılan kelimedir, tam birebir çeviri anlamına gelmez.","highlightKeyword":"yaklaşık anlamlarını","color":"violet"},{"term":"İhlas","definition":"Bütün ibadetleri ve davranışları yalnızca Allah'ın rızasını gözeterek hiçbir gösteriş ve çıkar karıştırmadan samimiyetle yerine getirmektir.","highlightKeyword":"samimiyetle yerine getirmektir","color":"orange"},{"term":"Tenvin","definition":"Arapça yazıda kelime sonlarında bulunan ve cezimli nun sesi veren iki üstün, iki esre ve iki ötre işaretlerinin ortak adıdır.","highlightKeyword":"iki üstün","color":"amber"},{"term":"İhfa","definition":"Sakin nun veya tenvinden sonra ihfa harfleri geldiğinde nun sesini nûn ile mîm arasında hafif bir tını ve geniz sesleriyle gizleyerek okumaktır.","highlightKeyword":"hafif bir tını","color":"emerald"},{"term":"İzhar","definition":"Sakin nun veya tenvinden sonra boğaz harflerinden biri geldiğinde nun sesini hiçbir tutulma veya genizleşme yapmadan açıkça okumaktır.","highlightKeyword":"açıkça okumaktır","color":"sky"},{"term":"Meddiarız","definition":"Med harflerinden sonra geçici bir durulma sebebiyle sükün arızi meydana geldiğinde harfin dört elif miktarı kadar uzatılarak okunması kuralıdır.","highlightKeyword":"uzatılarak okunması","color":"rose"}],"sections":[{"title":"1. Kâfirun Suresi ve Anlamı","subtitle":"İnançta kararlılık ve inanç özgürlüğünün temel ilkeleri.","themeColor":"sky","items":[{"label":"Sureye Giriş ve Hitap","text":"Kâfirun suresi Mekke döneminde indirilmiş olup toplam altı ayetten oluşmaktadır. Sure, Hz. Muhammed'e inkârcılara karşı net ve tavizsiz bir duruş sergilemesini emreder.","highlightWords":["altı ayetten","tavizsiz bir duruş"]},{"label":"İnançta Uzlaşmazlık","text":"Müslümanlar asla batıl inançlara ve sahte ilahlara kulluk etmezler. Ayetler, Peygamberimizin ve müminlerin inançlarında kınayıcıların kınamasından korkmadan kararlı olduklarını vurgular.","highlightWords":["batıl inançlara","kararlı olduklarını"]},{"label":"İbadet Esaslarında Ayrılık","text":"Müslümanların ibadet anlayışı ile müşriklerin tapınma biçimleri tamamen birbirinden farklıdır. İbadet yalnızca âlemlerin Rabbi olan Yüce Allah'a yapılır ve başka ortak kabul edilmez.","highlightWords":["tamamen birbirinden farklıdır","Yüce Allah'a yapılır"]},{"label":"Din ve Vicdan Özgürlüğü","text":"Sürenin son ayetinde yer alan ifaden herkese kendi inancının sonucunu yaşayacağını bildirir. Sizin dininiz size, benim dinim de banadır ilkesi inanç özgürlüğünün temelidir.","highlightWords":["inancının sonucunu","inanç özgürlüğünün temelidir"]}]},{"title":"2. Fil Suresi ve Anlamı","subtitle":"Kâbe'nin korunması ve ilahi adaletin tecellisi.","themeColor":"rose","items":[{"label":"Fil Olayının Arka Planı","text":"Fil suresi, Yemen Valisi Ebrehe'nin büyük bir ordu ve fillerle Kâbe'yi yıkmak üzere Mekke'ye gelişini konu alır. Yüce Allah bu saldırıyı mucizevi bir şekilde engellemiştir.","highlightWords":["Ebrehe'nin büyük bir ordu","mucizevi bir şekilde"]},{"label":"İlahi Tuzak ve Bozgun","text":"Zalimlerin ve kibirli yöneticilerin kurdukları tuzaklar Allah'ın iradesi karşısında tamamen boşa çıkarılmıştır. Gücüne güvenen zalimler en zayıf varlıklar aracılığıyla mağlup edilmiştir.","highlightWords":["kurdukları tuzaklar","mağlup edilmiştir"]},{"label":"Ebabil Kuşlarının Rolü","text":"Allah Teâlâ o zalim ordunun üzerine sürü sürü kuşlar göndererek onlara pişkin tuğladan yapılmış taşlar atmıştır. Bu taşlar düşman ordusunu perişan hale getirmiştir.","highlightWords":["sürü sürü kuşlar","pişkin tuğladan yapılmış"]},{"label":"İbretlik Sonuç","text":"Nihayetinde ordu, yenilmiş ekin yaprakları veya kurt yenmiş yaprak yığınları gibi tamamen etkisiz hale getirilmiştir. Bu sure insanlara kibirden uzak durmayı ve ilahi gücü hatırlatır.","highlightWords":["yenilmiş ekin yaprakları","kibirden uzak durmayı"]}]},{"title":"3. Kureyş Suresi ve Anlamı","subtitle":"Nimetlerin kadri ve güven ortamına şükür bilinci.","themeColor":"violet","items":[{"label":"Kureyş Kabilesinin Durumu","text":"Kureyş suresi Mekke'nin koruyucusu ve ticaretle uğraşan Kureyş kabilesine verilen ilahi lütufları hatırlatır. Onların kış ve yaz yolculuklarında güvenle seyahat etmeleri sağlanmıştır.","highlightWords":["ticaretle uğraşan","kış ve yaz yolculuklarında"]},{"label":"Güvenlik ve Rızık Nimetleri","text":"Yüce Allah insanları açlıktan kurtararak doyurmuş ve onları her türlü tehlikeden emin kılmıştır. Bu büyük nimetler toplumların huzuru ve refahı için hayati önem taşır.","highlightWords":["açlıktan kurtararak","her türlü tehlikeden"]},{"label":"Kâbe'nin Rabbine Kulluk","text":"Kendilerine bu eşsiz nimetleri veren Kâbe'nin Rabbine karşı şükür olarak kulluk edilmesi emredilir. Şükür, verilen nimetleri sahibinin yolunda harcamak ve emirlerine uymaktır.","highlightWords":["Kâbe'nin Rabbine","Şükür, verilen nimetleri"]},{"label":"Şükür Bilincinin Gelişimi","text":"Günümüzde insanların sahip oldukları maddi ve manevi imkânlara karşı duyarlı olmaları gerekir. Nimetlerin kıymetini bilmek ve paylaşmak toplumsal dayanışmayı güçlendirir.","highlightWords":["maddi ve manevi","toplumsal dayanışmayı"]}]},{"title":"4. Maun Suresi ve Anlamı","subtitle":"Samimiyet, yetim koruma ve yardımlaşma bilinci.","themeColor":"amber","items":[{"label":"Ahiret İnancını Yalanlayanlar","text":"Maun suresi hesap gününü ve ahireti inkâr eden kimselerin ahlaki çöküntüsünü gözler önüne serer. Bu kişiler inançsızlıklarını günlük hayatlarındaki kötü davranışlarıyla belli ederler.","highlightWords":["hesap gününü","ahlaki çöküntüsünü"]},{"label":"Zayıflara Karşı Tutum","text":"Yetimi itip kakan ve yoksullara yemek yedirmeyi özendirmeyen kimseler ağır bir şekilde eleştirilir. Toplumdaki zayıf ve kimsesiz kişileri korumak her Müslümanın temel görevidir.","highlightWords":["Yetimi itip kakan","kimsesiz kişileri korumak"]},{"label":"Gösterişli ve Duyarsız İbadet","text":"Namazlarını ciddiye almayan ve ibadetlerini sadece insanlara gösteriş yapmak için yerine getirenler kınanır. İbadetlerde samimiyet esastır ve Allah rızası her şeyin üzerindedir.","highlightWords":["ciddiye almayan","gösteriş yapmak"]},{"label":"Yardımlaşmaya Engel Olmak","text":"Ufacık bir yardıma bile engel olanlar ve komşuluk haklarını gözetmeyenler manevi olarak kaybetmiştir. Maun kelimesi zekât, yardım ve ev eşyası gibi faydalı şeyleri ifade eder.","highlightWords":["yardıma bile engel","Manevi olarak kaybetmiştir"]}]}],"comparisonTable":{"title":"Ezberlenen Surelerin Temel Özellikleri","headers":["Sure Adı","Ayet Sayısı","Temel Konusu ve Mesajı"],"rows":[["Kâfirun Suresi","Altı ayettir.","İnançta tavizsiz duruş ve hak ile batılın ayrılması."],["Fil Suresi","Beş ayettir.","Ebrehe'nin ordusunun bozguna uğratılması ve ilahi kudret."],["Kureyş Suresi","Dört ayettir.","Güvenlik ve rızık nimetlerine karşılık Allah'a kulluk."],["Maun Suresi","Yedi ayettir.","Yetimi koruma, gösterişten uzak ibadet ve yardımlaşma."]]},"criticalPoints":[{"title":"İnançta Tavizsuz Olmak","description":"Kâfirun suresi dini konularda asla uzlaşma olmayacağını, inancın başka bir inançla karıştırılamayacağını kesin bir dille ortaya koyar."},{"title":"İbadet ve Samimiyet","description":"Maun suresi ibadetlerin şekilsel olarak yapılmasının yetmediğini, gösterişten uzak ve samimi bir ihlasla yapılması gerektiğini vurgular."},{"title":"Nimetlerin Değeri","description":"Kureyş ve Fil sureleri verilen maddi güvenlik ve rızık gibi nimetlerin unutulmamasını, sahibine şükredilmesi gerektiğini hatırlatır."},{"title":"Toplumsal Sorumluluk","description":"Yetimi gözetmek, yoksula yedirmek ve yardımlaşmaya engel olmamak İslam'ın sosyal adalet anlayışının temelini oluşturur."}],"notebookNotes":[{"groupTitle":"Kâfirun ve Fil Sureleri Notları","points":["Kâfirun suresi Mekke'de inmiştir ve altı ayetten oluşmaktadır.","Sure inançta taviz vermemeyi ve hak ile batılın ayrılmasını öğreder.","Fil suresi Kâbe'yi yıkmaya gelen Ebrehe ordusunun helakini anlatır."]},{"groupTitle":"Kureyş ve Maun Sureleri Notları","points":["Kureyş suresi güvenlik ve rızık nimetlerine şükretmeyi emreder.","Maun suresi yetimi korumayı, yoksula yardım etmeyi ve ihlası öğütler.","Namazı ciddiye almamak ve gösteriş yapmak Maun suresince kınanmıştır."]},{"groupTitle":"Genel İlkeler ve Tecvit Kuralları","points":["Kur'an sureleri usulüne ve tecvit kurallarına uygun olarak okunmalıdır.","Meal okumak ayetlerin yaklaşık anlamını anlamak için çok önemlidir."]}],"footerQuote":"Kur'an-ı Kerim'in surelerini ezberlemek ve anlamlarını hayatımıza rehber kılmak en büyük kazançtır."}</script>
+</body>
+</html>

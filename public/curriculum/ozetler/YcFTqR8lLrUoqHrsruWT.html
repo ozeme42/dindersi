@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4. Kur&#39;an-ı Kerim&#39;i Okuyorum Ünite Özeti — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 5. Sınıf<br/>Kur&#39;an-ı Kerim</div>
+      <div class="title-area">
+        <div class="title-banner">4. Kur&#39;an-ı Kerim&#39;i Okuyorum Ünite Özeti</div>
+        <div class="subtitle-banner">✨ Tecvit kuralları, ayet mealleri ve sure ezberleri ile Kur&#39;an-ı Kerim okuma becerileri.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Zümer Suresi:</strong> “Allah sözün en güzelini, birbiriyle uyumlu ve bıkılmadan tekrar tekrar okunan bir kitap olarak indirdi.” <em>(Zümer suresi, 23. ayet)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">12 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Tecvit</span>
+                <div>Kur&#39;an-ı Kerim&#39;i harflerin çıkış yerlerine, sıfatlarına ve kurallarına uygun olarak <mark>hatasız okumayı</mark> öğreten ilim dalıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Med Harfleri</span>
+                <div>Önüne geldiği harfin <mark>doğal bir şekilde</mark> uzatılmasını sağlayan elif, vav ve ye harfleridir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Sebebimed</span>
+                <div>Kur&#39;an-ı Kerim&#39;i okurken harflerin bir elif miktarından fazla uzatılmasını gerektiren <mark>hemze ve sükûn</mark> gibi işaretlerdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Medditabii</span>
+                <div>Med harfinden sonra sebebimedden hemze veya sükûn gelmediğinde <mark>bir elif miktarı</mark> yapılan doğal uzatmadır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Meddimuttasıl</span>
+                <div>Bir kelimede med harfinden hemen sonra sebebimedden hemze gelmesi durumunda <mark>dört elif miktarı</mark> yapılan bitişik uzatmadır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Meddimunfasıl</span>
+                <div>Bir kelimenin sonunda med harfi bulunup sonraki kelime hemze ile başladığında yapılan <mark>dört elif miktarı</mark> ayrı uzatmadır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Tevhit</span>
+                <div>Yüce Allah&#39;ın <mark>tek ve eşsiz</mark> olduğuna inanmak, O&#39;na hiçbir şeyi ortak koşmadan ibadeti yalnızca O&#39;nun için yapmaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Samed</span>
+                <div>Yüce Allah&#39;ın <mark>hiçbir şeye muhtaç</mark> olmadığını, aksine bütün varlıkların O&#39;na muhtaç olduğunu ifade eden ilahi sıfattır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Salih</span>
+                <div>Dinin emir ve yasaklarına <mark>uygun hareket eden</mark>, sorumluluk bilinci taşıyan ve inancıyla amelleri uyuşan samimi mümindir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Kevser</span>
+                <div>Sözlükte sınırsız bolluk ve çokluk anlamına gelen, terim olarak ise Hz. Peygamber&#39;e <mark>cennette verilecek</mark> ırmağın adıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Ebter</span>
+                <div><mark>Soyu kesik</mark> anlamına gelen ve müşriklerin Peygamber Efendimiz&#39;in erkek evladı yaşamadığı için alay amacıyla kullandığı sözdür.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">İhlas</span>
+                <div>İnsanın bütün davranış, söz ve ibadetlerinde <mark>yalnızca Yüce Allah&#39;ın</mark> rızasını gözetmesi ve gösterişten uzak olmasıdır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Med Çeşitleri ve Tecvit Kuralları</div>
+        <p class="sec-sub">Kur&#39;an-ı Kerim&#39;i kurallarına uygun ve güzel okuma esasları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Tecvit İlminin Önemi:</strong> Kur&#39;an-ı Kerim&#39;i harflerin mahreçlerine ve sıfatlarına uygun olarak <mark>hatasız okumayı</mark> öğreten ilme tecvit denir. Kelimelerin doğru anlaşılması ve mananın bozulmaması için <mark>tecvit kurallarına</mark> uymak gerekir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Med Harfleri ve Sebepleri:</strong> Med harfleri, önüne geldiği sesli harflerin <mark>doğal bir şekilde</mark> uzatılmasını sağlayan elif, vav ve ye harfleridir. Harflerin bir elif miktarından fazla uzatılmasını gerektiren <mark>hemze ve sükûn</mark> ise sebebimed olarak adlandırılır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Medditabii Kuralı:</strong> Med harfinden sonra sebebimedden hemze veya sükûn gelmediğinde <mark>medditabii meydana gelir</mark>. Bu kuralda ses <mark>bir elif miktarı</mark> uzatılarak okunur ve bu uzatma işlemi asli bir okuma kuralıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Meddimuttasıl Kuralı:</strong> Bir kelimede med harfinden hemen sonra sebebimedden hemzenin gelmesi durumunda <mark>meddimuttasıl gerçekleşir</mark>. Muttasıl kelimesi bitişik anlamına gelir ve bu uzatma genellikle <mark>dört elif miktarı</mark> uygulanır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">5</div>
+                <div class="list-content"><strong>Meddimunfasıl Kuralı:</strong> Bir kelimenin sonunda med harfi bulunup takip eden kelime hemze ile başlarsa <mark>meddimunfasıl olur</mark>. Munfasıl ayrı demektir ve bu kuralda uzatma yine <mark>dört elif miktarı</mark> yapılarak okunur.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Bakara Suresinin 25-83. Ayetleri</div>
+        <p class="sec-sub">Kur&#39;an-ı Kerim&#39;den seçkin ayetler ve kıssalar.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Ayetlerin Okunuş Esasları:</strong> Bakara suresinin yirmi beş ve seksen üçüncü ayetleri arasında yer alan bölümleri <mark>yüzünden okumak</mark> <mark>mahreç çalışmalarını</mark> geliştirir. Harflerin çıkış yerlerine dikkat ederek sabırlı bir şekilde okuma yapmak gerekir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>İlahi Nimetler ve Hatırlatmalar:</strong> Ayetlerde Yüce Allah&#39;ın insanlara lütfettiği <mark>cennet nimetleri</mark>, yağmur, bıldırcın eti ve kudret helvası gibi lütuflar hatırlatılır. İnsanların bu nimetlere karşı <mark>şükretmesi</mark> ve verilen emirlere uyması istenir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Geçmiş Milletlerin Tutumu:</strong> <mark>İsriloğullarının geçmişte</mark> yaşadıkları olaylar, Hz. Musa&#39;ya karşı sergiledikleri tutumlar ve ahitlerine uymadıkları durumlar ayetlerde ele alınır. İnsanların bu <mark>ibretlik olaylardan</mark> ders çıkarması hedeflenir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>İman ve Amel Dengesi:</strong> İman eden ve <mark>salih ameller</mark> işleyen kimselerin dünya ve ahirette mutluluğa ulaşacağı müjdelenir. Kur&#39;an ayetleri, insanları <mark>doğru yola sevk</mark> etmek ve ahlaki erdemleri kazandırmak amacıyla indirilmiştir.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Peygamber Duaları: Şuara Suresinin 83-85. Ayetleri</div>
+        <p class="sec-sub">Hz. İbrahim&#39;in samimi yakarışları ve dua bilinci.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Hz. İbrahim&#39;in Hikmet İsteği:</strong> Hz. İbrahim, Yüce Allah&#39;tan kendisine <mark>hikmet vermesini</mark> ve salih kimseler arasına katmasını niyaz etmiştir. Hikmet, kişinin <mark>doğru karar</mark> vermesini ve olayları ilahi ölçüyle değerlendirmesini sağlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Doğruluk ve Güzel Anılmak:</strong> Peygamber Efendimiz gibi Hz. İbrahim de kendisinden sonra gelecek nesiller arasında <mark>doğrulukla anılmayı</mark> istemiştir. İyi bir isim bırakmak ve <mark>güzel ahlakla</mark> tanınmak müminin temel gayelerindendir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Naim Cennetinin Varisleri:</strong> Hz. İbrahim duasında Yüce Allah&#39;tan kendisini <mark>Naim cennetinin</mark> varislerinden kılması için dilekte bulunmuştur. Bu dua, dünya hayatının <mark>ahiret mutluluğunu</mark> kazanmak için bir tarlası olduğunu gösterir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Dua Bilinci ve Hayat:</strong> Dua etmek insanın Yüce Allah ile <mark>bağını güçlendiren</mark> ve samimi duygularını ilettiği özel bir ibadettir. Hz. İbrahim&#39;in duaları bizlere hem <mark>dünya hem ahiret</mark> iyiliğini istememiz gerektiğini öğretir.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. İhlas Suresi ve Anlamı</div>
+        <p class="sec-sub">Tevhit inancının özü ve İhlas suresinin mesajları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>İhlas Suresinin Konumu:</strong> İhlas suresi Kur&#39;an-ı Kerim&#39;in <mark>yüz on ikinci suresidir</mark> ve <mark>tevhit inancını</mark> en özlü şekilde ifade eder. Hz. Muhammed bu surenin Kur&#39;an&#39;ın üçte birine denk olduğunu belirterek önemini vurgulamıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Allah&#39;ın Birliği ve Tevhit:</strong> Surenin ilk ayetinde Yüce Allah&#39;ın <mark>bir ve tek</mark> olduğu açıkça vurgulanarak tevhit inancının temeli atılır. O&#39;nun hiçbir <mark>ortağı ve dengi</mark> bulunmadığı inanca inanan her müminin temel kabulüdür.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Samed Sıfatı ve Muhtaçsızlık:</strong> Samed kavramı, Yüce Allah&#39;ın <mark>hiçbir şeye muhtaç</mark> olmadığını ve <mark>bütün evrenin O&#39;na</mark> muhtaç olduğunu belirtir. Bu sıfat Allah&#39;ın yüceliğini ve kusursuz varlığını gözler önüne serer.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>TenziH ve Eşsizlik İlkesi:</strong> Surede Allah&#39;ın <mark>doğurmadığı ve doğmadığı</mark>, hiçbir şeyin O&#39;na <mark>denk olmadığına</mark> dikkat çekilir. Bu ifadeler Yüce Yaratıcı&#39;yı insani özelliklerden tenkih etmek ve yüceltmek amacını taşır.</div>
+              </div>
+        </div>
+      </section><section class="box box-green">
+        <div class="box-title">📌 5. Kevser Suresi ve Anlamı</div>
+        <p class="sec-sub">Kevser suresinin verdiği mesajlar ve ibadet bilinci.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>Kevser Suresinin Tanıtımı:</strong> Kevser suresi Kur&#39;an-ı Kerim&#39;in <mark>yüz sekizinci suresidir</mark> ve adını ilk ayetinde geçen <mark>kevser kelimesinden</mark> alır. Sure Peygamber Efendimiz&#39;e verilen ilahi nimetleri ve teselliyi konu edinir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>Namaz ve Kurban İbadeti:</strong> Surede Yüce Allah&#39;ın verdiği sınırsız nimetlere karşılık olarak <mark>namaz kılınması</mark> ve <mark>kurban kesilmesi</mark> emredilir. Bu ibadetler Allah&#39;a olan şükrün ve bağlılığın en somut göstergelerindendir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>Ebter İddiasına Cevap:</strong> Müşrikler Peygamber Efendimiz&#39;e <mark>neslinin kesik</mark> olduğunu iddia ederek ebter demişlerdir. Kevser suresi asıl nesli kesik olanların Peygamber&#39;e <mark>düşmanlık besleyenler</mark> olduğunu bildirmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>Şükür ve Toplumsal Dayanışma:</strong> Kurban ibadeti hem Allah&#39;a yakınlaşmayı sağlar hem de insanlar arasında <mark>yardımlaşmayı ve paylaşmayı</mark> artırır. Kevser suresi bireysel <mark>kulluk bilinci</mark> ile toplumsal dayanışmayı birleştirir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 İhlas ve Kevser Surelerinin Karşılaştırması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Karşılaştırma Ölçütü</th><th>İhlas Suresi</th><th>Kevser Suresi</th></tr></thead>
+              <tbody><tr><td>Kur&#39;an&#39;daki Yeri</td><td>Kur&#39;an-ı Kerim&#39;in yüz on ikinci suresidir.</td><td>Kur&#39;an-ı Kerim&#39;in yüz sekizinci suresidir.</td></tr><tr><td>Temel Konusu</td><td>Yüce Allah&#39;ın birliğini, eşsizliğini ve Samed olmasını anlatır.</td><td>Peygambere verilen nimetleri ve şükür ibadetini konu edinir.</td></tr><tr><td>Vurgulanan İbadet</td><td>Tevhit inancını kalbe yerleştirir ve şirkten uzak tutar.</td><td>Namaz kılmak ve kurban kesmek suretiyle şükrü emreder.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Medditabii ile Sebebimed Farkı:</strong> Medditabii kuralında med harfinden sonra hemze veya sükûn gelmez; sebebimed varlığında ise uzatma sebepleri ortaya çıkar.</div><div class="trap-card"><strong>Muttasıl ile Munfasıl Ayrımı:</strong> Meddimuttasıl kuralında med harfi ile hemze aynı kelimede yer alırken, meddimunfasıl kuralında farklı kelimelerde bulunur.</div><div class="trap-card"><strong>Samed ve Tevhit İlişkisi:</strong> Tevhit Allah&#39;ın tekliğini, Samed ise O&#39;nun hiçbir şeye muhtaç olmayıp her şeyin O&#39;na muhtaç olduğunu ifade eder.</div><div class="trap-card"><strong>Ebter Kavramının Anlamı:</strong> Ebter kelimesi müşriklerin Hz. Peygamber için kullandığı soyu kesik anlamını taşır, ancak ayet bunun tam tersini kanıtlar.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Kur&#39;an-ı Kerim&#39;i güzel okumak ve hayatımıza rehber edinmek hem dünyada hem ahirette huzur verir.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"unit","header":{"grade":"5. Sınıf","courseTitle":"Kur'an-ı Kerim","unitTitle":"4.Kur'an-ı Kerim'i Okuyorum","title":"4. Kur'an-ı Kerim'i Okuyorum Ünite Özeti","subtitle":"Tecvit kuralları, ayet mealleri ve sure ezberleri ile Kur'an-ı Kerim okuma becerileri.","mottoOrQuote":{"label":"Zümer Suresi","text":"Allah sözün en güzelini, birbiriyle uyumlu ve bıkılmadan tekrar tekrar okunan bir kitap olarak indirdi.","source":"Zümer suresi, 23. ayet"}},"concepts":[{"term":"Tecvit","definition":"Kur'an-ı Kerim'i harflerin çıkış yerlerine, sıfatlarına ve kurallarına uygun olarak hatasız okumayı öğreten ilim dalıdır.","highlightKeyword":"hatasız okumayı","color":"amber"},{"term":"Med Harfleri","definition":"Önüne geldiği harfin doğal bir şekilde uzatılmasını sağlayan elif, vav ve ye harfleridir.","highlightKeyword":"doğal bir şekilde","color":"emerald"},{"term":"Sebebimed","definition":"Kur'an-ı Kerim'i okurken harflerin bir elif miktarından fazla uzatılmasını gerektiren hemze ve sükûn gibi işaretlerdir.","highlightKeyword":"hemze ve sükûn","color":"sky"},{"term":"Medditabii","definition":"Med harfinden sonra sebebimedden hemze veya sükûn gelmediğinde bir elif miktarı yapılan doğal uzatmadır.","highlightKeyword":"bir elif miktarı","color":"rose"},{"term":"Meddimuttasıl","definition":"Bir kelimede med harfinden hemen sonra sebebimedden hemze gelmesi durumunda dört elif miktarı yapılan bitişik uzatmadır.","highlightKeyword":"dört elif miktarı","color":"violet"},{"term":"Meddimunfasıl","definition":"Bir kelimenin sonunda med harfi bulunup sonraki kelime hemze ile başladığında yapılan dört elif miktarı ayrı uzatmadır.","highlightKeyword":"dört elif miktarı","color":"orange"},{"term":"Tevhit","definition":"Yüce Allah'ın tek ve eşsiz olduğuna inanmak, O'na hiçbir şeyi ortak koşmadan ibadeti yalnızca O'nun için yapmaktır.","highlightKeyword":"tek ve eşsiz","color":"amber"},{"term":"Samed","definition":"Yüce Allah'ın hiçbir şeye muhtaç olmadığını, aksine bütün varlıkların O'na muhtaç olduğunu ifade eden ilahi sıfattır.","highlightKeyword":"hiçbir şeye muhtaç","color":"emerald"},{"term":"Salih","definition":"Dinin emir ve yasaklarına uygun hareket eden, sorumluluk bilinci taşıyan ve inancıyla amelleri uyuşan samimi mümindir.","highlightKeyword":"uygun hareket eden","color":"sky"},{"term":"Kevser","definition":"Sözlükte sınırsız bolluk ve çokluk anlamına gelen, terim olarak ise Hz. Peygamber'e cennette verilecek ırmağın adıdır.","highlightKeyword":"cennette verilecek","color":"rose"},{"term":"Ebter","definition":"Soyu kesik anlamına gelen ve müşriklerin Peygamber Efendimiz'in erkek evladı yaşamadığı için alay amacıyla kullandığı sözdür.","highlightKeyword":"Soyu kesik","color":"violet"},{"term":"İhlas","definition":"İnsanın bütün davranış, söz ve ibadetlerinde yalnızca Yüce Allah'ın rızasını gözetmesi ve gösterişten uzak olmasıdır.","highlightKeyword":"yalnızca Yüce Allah'ın","color":"orange"}],"sections":[{"title":"1. Med Çeşitleri ve Tecvit Kuralları","subtitle":"Kur'an-ı Kerim'i kurallarına uygun ve güzel okuma esasları.","themeColor":"sky","items":[{"label":"Tecvit İlminin Önemi","text":"Kur'an-ı Kerim'i harflerin mahreçlerine ve sıfatlarına uygun olarak hatasız okumayı öğreten ilme tecvit denir. Kelimelerin doğru anlaşılması ve mananın bozulmaması için tecvit kurallarına uymak gerekir.","highlightWords":["hatasız okumayı","tecvit kurallarına"]},{"label":"Med Harfleri ve Sebepleri","text":"Med harfleri, önüne geldiği sesli harflerin doğal bir şekilde uzatılmasını sağlayan elif, vav ve ye harfleridir. Harflerin bir elif miktarından fazla uzatılmasını gerektiren hemze ve sükûn ise sebebimed olarak adlandırılır.","highlightWords":["doğal bir şekilde","hemze ve sükûn"]},{"label":"Medditabii Kuralı","text":"Med harfinden sonra sebebimedden hemze veya sükûn gelmediğinde medditabii meydana gelir. Bu kuralda ses bir elif miktarı uzatılarak okunur ve bu uzatma işlemi asli bir okuma kuralıdır.","highlightWords":["medditabii meydana gelir","bir elif miktarı"]},{"label":"Meddimuttasıl Kuralı","text":"Bir kelimede med harfinden hemen sonra sebebimedden hemzenin gelmesi durumunda meddimuttasıl gerçekleşir. Muttasıl kelimesi bitişik anlamına gelir ve bu uzatma genellikle dört elif miktarı uygulanır.","highlightWords":["meddimuttasıl gerçekleşir","dört elif miktarı"]},{"label":"Meddimunfasıl Kuralı","text":"Bir kelimenin sonunda med harfi bulunup takip eden kelime hemze ile başlarsa meddimunfasıl olur. Munfasıl ayrı demektir ve bu kuralda uzatma yine dört elif miktarı yapılarak okunur.","highlightWords":["meddimunfasıl olur","dört elif miktarı"]}]},{"title":"2. Bakara Suresinin 25-83. Ayetleri","subtitle":"Kur'an-ı Kerim'den seçkin ayetler ve kıssalar.","themeColor":"rose","items":[{"label":"Ayetlerin Okunuş Esasları","text":"Bakara suresinin yirmi beş ve seksen üçüncü ayetleri arasında yer alan bölümleri yüzünden okumak mahreç çalışmalarını geliştirir. Harflerin çıkış yerlerine dikkat ederek sabırlı bir şekilde okuma yapmak gerekir.","highlightWords":["yüzünden okumak","mahreç çalışmalarını"]},{"label":"İlahi Nimetler ve Hatırlatmalar","text":"Ayetlerde Yüce Allah'ın insanlara lütfettiği cennet nimetleri, yağmur, bıldırcın eti ve kudret helvası gibi lütuflar hatırlatılır. İnsanların bu nimetlere karşı şükretmesi ve verilen emirlere uyması istenir.","highlightWords":["cennet nimetleri","şükretmesi"]},{"label":"Geçmiş Milletlerin Tutumu","text":"İsriloğullarının geçmişte yaşadıkları olaylar, Hz. Musa'ya karşı sergiledikleri tutumlar ve ahitlerine uymadıkları durumlar ayetlerde ele alınır. İnsanların bu ibretlik olaylardan ders çıkarması hedeflenir.","highlightWords":["İsriloğullarının geçmişte","ibretlik olaylardan"]},{"label":"İman ve Amel Dengesi","text":"İman eden ve salih ameller işleyen kimselerin dünya ve ahirette mutluluğa ulaşacağı müjdelenir. Kur'an ayetleri, insanları doğru yola sevk etmek ve ahlaki erdemleri kazandırmak amacıyla indirilmiştir.","highlightWords":["salih ameller","doğru yola sevk"]}]},{"title":"3. Peygamber Duaları: Şuara Suresinin 83-85. Ayetleri","subtitle":"Hz. İbrahim'in samimi yakarışları ve dua bilinci.","themeColor":"violet","items":[{"label":"Hz. İbrahim'in Hikmet İsteği","text":"Hz. İbrahim, Yüce Allah'tan kendisine hikmet vermesini ve salih kimseler arasına katmasını niyaz etmiştir. Hikmet, kişinin doğru karar vermesini ve olayları ilahi ölçüyle değerlendirmesini sağlar.","highlightWords":["hikmet vermesini","doğru karar"]},{"label":"Doğruluk ve Güzel Anılmak","text":"Peygamber Efendimiz gibi Hz. İbrahim de kendisinden sonra gelecek nesiller arasında doğrulukla anılmayı istemiştir. İyi bir isim bırakmak ve güzel ahlakla tanınmak müminin temel gayelerindendir.","highlightWords":["doğrulukla anılmayı","güzel ahlakla"]},{"label":"Naim Cennetinin Varisleri","text":"Hz. İbrahim duasında Yüce Allah'tan kendisini Naim cennetinin varislerinden kılması için dilekte bulunmuştur. Bu dua, dünya hayatının ahiret mutluluğunu kazanmak için bir tarlası olduğunu gösterir.","highlightWords":["Naim cennetinin","ahiret mutluluğunu"]},{"label":"Dua Bilinci ve Hayat","text":"Dua etmek insanın Yüce Allah ile bağını güçlendiren ve samimi duygularını ilettiği özel bir ibadettir. Hz. İbrahim'in duaları bizlere hem dünya hem ahiret iyiliğini istememiz gerektiğini öğretir.","highlightWords":["bağını güçlendiren","dünya hem ahiret"]}]},{"title":"4. İhlas Suresi ve Anlamı","subtitle":"Tevhit inancının özü ve İhlas suresinin mesajları.","themeColor":"amber","items":[{"label":"İhlas Suresinin Konumu","text":"İhlas suresi Kur'an-ı Kerim'in yüz on ikinci suresidir ve tevhit inancını en özlü şekilde ifade eder. Hz. Muhammed bu surenin Kur'an'ın üçte birine denk olduğunu belirterek önemini vurgulamıştır.","highlightWords":["yüz on ikinci suresidir","tevhit inancını"]},{"label":"Allah'ın Birliği ve Tevhit","text":"Surenin ilk ayetinde Yüce Allah'ın bir ve tek olduğu açıkça vurgulanarak tevhit inancının temeli atılır. O'nun hiçbir ortağı ve dengi bulunmadığı inanca inanan her müminin temel kabulüdür.","highlightWords":["bir ve tek","ortağı ve dengi"]},{"label":"Samed Sıfatı ve Muhtaçsızlık","text":"Samed kavramı, Yüce Allah'ın hiçbir şeye muhtaç olmadığını ve bütün evrenin O'na muhtaç olduğunu belirtir. Bu sıfat Allah'ın yüceliğini ve kusursuz varlığını gözler önüne serer.","highlightWords":["hiçbir şeye muhtaç","bütün evrenin O'na"]},{"label":"TenziH ve Eşsizlik İlkesi","text":"Surede Allah'ın doğurmadığı ve doğmadığı, hiçbir şeyin O'na denk olmadığına dikkat çekilir. Bu ifadeler Yüce Yaratıcı'yı insani özelliklerden tenkih etmek ve yüceltmek amacını taşır.","highlightWords":["doğurmadığı ve doğmadığı","denk olmadığına"]}]},{"title":"5. Kevser Suresi ve Anlamı","subtitle":"Kevser suresinin verdiği mesajlar ve ibadet bilinci.","themeColor":"emerald","items":[{"label":"Kevser Suresinin Tanıtımı","text":"Kevser suresi Kur'an-ı Kerim'in yüz sekizinci suresidir ve adını ilk ayetinde geçen kevser kelimesinden alır. Sure Peygamber Efendimiz'e verilen ilahi nimetleri ve teselliyi konu edinir.","highlightWords":["yüz sekizinci suresidir","kevser kelimesinden"]},{"label":"Namaz ve Kurban İbadeti","text":"Surede Yüce Allah'ın verdiği sınırsız nimetlere karşılık olarak namaz kılınması ve kurban kesilmesi emredilir. Bu ibadetler Allah'a olan şükrün ve bağlılığın en somut göstergelerindendir.","highlightWords":["namaz kılınması","kurban kesilmesi"]},{"label":"Ebter İddiasına Cevap","text":"Müşrikler Peygamber Efendimiz'e neslinin kesik olduğunu iddia ederek ebter demişlerdir. Kevser suresi asıl nesli kesik olanların Peygamber'e düşmanlık besleyenler olduğunu bildirmiştir.","highlightWords":["neslinin kesik","düşmanlık besleyenler"]},{"label":"Şükür ve Toplumsal Dayanışma","text":"Kurban ibadeti hem Allah'a yakınlaşmayı sağlar hem de insanlar arasında yardımlaşmayı ve paylaşmayı artırır. Kevser suresi bireysel kulluk bilinci ile toplumsal dayanışmayı birleştirir.","highlightWords":["yardımlaşmayı ve paylaşmayı","kulluk bilinci"]}]}],"comparisonTable":{"title":"İhlas ve Kevser Surelerinin Karşılaştırması","headers":["Karşılaştırma Ölçütü","İhlas Suresi","Kevser Suresi"],"rows":[["Kur'an'daki Yeri","Kur'an-ı Kerim'in yüz on ikinci suresidir.","Kur'an-ı Kerim'in yüz sekizinci suresidir."],["Temel Konusu","Yüce Allah'ın birliğini, eşsizliğini ve Samed olmasını anlatır.","Peygambere verilen nimetleri ve şükür ibadetini konu edinir."],["Vurgulanan İbadet","Tevhit inancını kalbe yerleştirir ve şirkten uzak tutar.","Namaz kılmak ve kurban kesmek suretiyle şükrü emreder."]]},"criticalPoints":[{"title":"Medditabii ile Sebebimed Farkı","description":"Medditabii kuralında med harfinden sonra hemze veya sükûn gelmez; sebebimed varlığında ise uzatma sebepleri ortaya çıkar."},{"title":"Muttasıl ile Munfasıl Ayrımı","description":"Meddimuttasıl kuralında med harfi ile hemze aynı kelimede yer alırken, meddimunfasıl kuralında farklı kelimelerde bulunur."},{"title":"Samed ve Tevhit İlişkisi","description":"Tevhit Allah'ın tekliğini, Samed ise O'nun hiçbir şeye muhtaç olmayıp her şeyin O'na muhtaç olduğunu ifade eder."},{"title":"Ebter Kavramının Anlamı","description":"Ebter kelimesi müşriklerin Hz. Peygamber için kullandığı soyu kesik anlamını taşır, ancak ayet bunun tam tersini kanıtlar."}],"notebookNotes":[{"groupTitle":"Tecvit ve Med Kuralları","points":["Tecvit, Kur'an-ı Kerim'i harflerin mahreçlerine uygun olarak hatasız okuma ilmidir.","Med harfleri elif, vav ve ye harfleridir ve harflerin uzatılmasını sağlar.","Medditabii kuralında med harfinden sonra sebebimed gelmez ve bir elif uzatılır.","Aynı kelimede med harfinden sonra hemze gelirse meddimuttasıl olur."]},{"groupTitle":"Peygamber Duaları ve Sureler","points":["Hz. İbrahim duasında hikmet, doğrulukla anılmak ve Naim cennetini istemiştir.","Salih, dinin emirlerine uygun yaşayan ve sorumluluk bilinci taşıyan mümindir.","İhlas suresi tevhit inancının özünü oluşturan ve Allah'ın birliğini anlatan suredir.","Kevser suresi namaz kılmayı, kurban kesmeyi ve Allah'a şükretmeyi emreder.","Kevser cennetteki bir ırmaktır ve peygambere verilmiş ilahi bir lütuftur."]},{"groupTitle":"Ayetler ve İbretli Kıssalar","points":["Bakara suresinin seçkin ayetleri yüzünden okuma becerilerini geliştirmektedir.","İsriloğullarının yaşadığı ibretlik olaylar geçmiş milletlerin tutumlarını gösterir.","Dua etmek insanın Yüce Allah ile kurduğu en samimi bağlardan biridir."]}],"footerQuote":"Kur'an-ı Kerim'i güzel okumak ve hayatımıza rehber edinmek hem dünyada hem ahirette huzur verir."}</script>
+</body>
+</html>

@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2. Kur&#39;an&#39;ın Mesajını Anlıyorum — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Kur&#39;an-ı Kerim</div>
+      <div class="title-area">
+        <div class="title-banner">2. Kur&#39;an&#39;ın Mesajını Anlıyorum</div>
+        <div class="subtitle-banner">✨ Hz. Davud ve Hz. Süleyman Kıssaları, İbrahim Suresi, Anne Babaya Dua ve Temel Kur&#39;an Kavramları</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Ayet Meali:</strong> “Rabb&#39;in sadece kendisine kulluk etmenizi ve anne babanıza iyi davranmanızı emretti.” <em>(İsrâ suresi, 23. ayet)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">15 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Tabut (Kutsal Sandık)</span>
+                <div>İçinde Hz. Musa&#39;nın asası ile Tevrat levhalarının bulunduğu, İsrailoğulları için huzur ve sükûnet kaynağı olan <mark>mukaddes sandıktır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Liyakat</span>
+                <div>Bir görevin zenginlik veya soy üstünlüğüne göre değil; bilgi, ahlak ve <mark>yeterlilik sahibi</mark> kişilere verilmesi ilkesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Zebur</span>
+                <div>Yüce Allah tarafından dört büyük ilahi kitaptan biri olarak <mark>Hz. Davud&#39;a indirilen</mark> kutsal kitaptır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Davud Orucu</span>
+                <div>Yılın yarısını ibadet bilinciyle geçirmek üzere <mark>bir gün oruç tutup</mark> bir gün tutmama esasına dayanan sünnettir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Hüdhüd</span>
+                <div>Hz. Süleyman&#39;ın ordusunda su kaynaklarını tespit eden ve Sebe ülkesinden tevhit çağrısına vesile olan haberleri getiren <mark>rehber kuştur</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">İstişare</span>
+                <div>Önemli kararlar alırken toplumun ve ehil kişilerin <mark>fikirlerine başvurarak</mark> ortak akılla hareket etme yöntemidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Huruf-ı Mukattaa</span>
+                <div>Kur&#39;an-ı Kerim&#39;de yirmi dokuz surenin başında yer alan, anlamı derin ve dikkat çekici <mark>kesik harflerdir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Firavun</span>
+                <div>Eski Mısır krallarına verilen ve Kur&#39;an&#39;da ilahlık iddiasında bulunup halkını ezen <mark>zalim yöneticiyi</mark> simgeleyen unvandır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Şükür</span>
+                <div>Kulun kendisine bağışlanan sayısız nimetlerin gerçek sahibinin Yüce Allah olduğunu bilip bunu <mark>söz ve amelleriyle</mark> göstermesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Dua</span>
+                <div>İnsanın kendi acziyetini anlayarak Yüce Allah&#39;ın sonsuz kudretine sığınması, <mark>O&#39;na yalvarması</mark> ve O&#39;ndan yardım dilemesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Din</span>
+                <div>Yüce Allah&#39;ın insanları hem dünyada hem de ahirette mutlak huzura ulaştırmak amacıyla peygamberleri vasıtasıyla bildirdiği <mark>ilahi kanunlar bütünüdür</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">İman</span>
+                <div>Yüce Allah&#39;ın varlığına, birliğine ve peygamberimizin getirdiği bütün ilahi esaslara <mark>yürekten inanıp</mark> bunları tereddütsüz onaylamaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Tevhit</span>
+                <div>Yüce Allah&#39;ı zatında, sıfatlarında ve fiillerinde <mark>bir ve tek kabul ederek</mark> O&#39;na hiçbir varlığı ortak koşmamaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Şirk</span>
+                <div>Sadece Yüce Allah&#39;a ait olan ilahlık vasıflarını başka varlıklara yakıştırarak O&#39;na denk <mark>ortaklar edinmektir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">İtaat</span>
+                <div>Yüce Allah&#39;ın, peygamberinin ve yöneticilerin meşru isteklerine <mark>gönülden boyun eğip</mark> ilahi sınırlara titizlikle uymaktır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Hükümdar Peygamberler: Hz. Davud ve Hz. Süleyman</div>
+        <p class="sec-sub">İsrailoğullarına önderlik eden adalet, hikmet ve saltanat sahibi iki nebi.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Talut&#39;un İmtihanı ve Hz. Davud:</strong> İsrailoğulları Amâlika ordusunun baskısına uğrayınca Allah <mark>Talut</mark>&#39;u hükümdar seçmiştir. <mark>Talut</mark> nehir imtihanıyla ordusunun disiplinini sınamış, genç yaştaki Hz. Davud ise sapanıyla dev cüsseli <mark>Calut&#39;u yenerek</mark> zafer kazanmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Hz. Davud&#39;un Özellikleri ve Zebur:</strong> Hz. Davud hem peygamberlik hem de hükümdarlık görevini birlikte yürüten ilk nebidir. Kendisine kutsal kitap <mark>Zebur</mark> verilmiş; demiri bükerek <mark>zırh yapma</mark> mucizesi bağışlanmış ve etkileyici güzel sesiyle dağlar ve kuşlar zikrine eşlik etmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Alın Teri ve Davud Orucu:</strong> Hükümdar olmasına rağmen devlet bütçesinden tek kuruş almamış, geçimini demircilik yaparak kendi <mark>el emeğiyle</mark> karşılamıştır. Yılın yarısını bir gün oruç tutup bir gün dinlenerek geçirmiş ve <mark>ibadette dengeye</mark> örnek olmuştur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Hz. Süleyman&#39;ın İlmi ve Saltanatı:</strong> Ekin tarlası meselesinde küçük yaşta ortaya koyduğu derin adalet kavrayışıyla babasının takdirini kazanmıştır. Kendisine <mark>kuşların dili</mark>, rüzgârın ve cinlerin kontrolü lütfedilmiş, Kudüs&#39;teki <mark>Beytülmakdis&#39;i</mark> yedi yılda inşa ettirmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">5</div>
+                <div class="list-content"><strong>Sebe Melikesi Belkıs ve Tevhit:</strong> Hüdhüd adlı kuşun güneşe tapan Sebe halkından haber getirmesi üzerine Hz. Süleyman <mark>Belkıs&#39;ı</mark> tevhide çağırmıştır. Camdan inşa edilen kristal saray karşısında hayran kalan Melike Belkıs cehaletini anlayarak <mark>Müslüman olmuştur</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">6</div>
+                <div class="list-content"><strong>Vefatı ve Gayb Bilgisi:</strong> Hz. Süleyman mabedin yapımı tamamlanırken dayandığı <mark>asası üzerinde</mark> vefat etmiş, cinler bunu bir ağaç kurdunun asayı kemirmesiyle anlamıştır. Bu hadise cinlerin ve yaratılmışların <mark>gaybı asla bilemeyeceğini</mark> apaçık ispatlamıştır.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Sureleri Tanıyorum: İbrahim Suresi</div>
+        <p class="sec-sub">Karanlıklardan aydınlığa çıkaran ilahi vahyin hakikatleri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Surenin Kimliği ve Ana Teması:</strong> Mekke döneminde inen <mark>elli iki ayetli</mark> bu sure adını Hz. İbrahim&#39;in ailesi ve Mekke için yaptığı dualardan alır. İlk ayetinde vahyin insanlığı küfrün <mark>karanlıklarından imanın aydınlığına</mark> çıkarmak için gönderildiği açıkça bildirilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Vahyin Evrensel Dili:</strong> Yüce Allah peygamberlerini kendi <mark>kavimlerinin diliyle</mark> göndermiştir. Bu ilahi yöntem sayesinde mesajların toplum tarafından <mark>doğru anlaşılması</mark> ve açık biçimde tebliğ edilmesi sağlanmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Şükür ve Nankörlük Dengesi:</strong> İbrahim suresinin yedinci ayetinde <mark>şükreden kullara</mark> nimetlerin artırılacağı, nankörlük edenlere ise şiddetli bir azap uygulanacağı bildirilir. İman etmeyenlerin dünyalık işleri ise fırtınada savrulan <mark>kül yığınına</mark> benzetilmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Güzel Söz ve Kötü Söz Temsili:</strong> Surede <mark>kelime-i tevhit</mark> kökü derinlerde, dalları göğe uzanan ve daima meyve veren <mark>güzel bir ağaca</mark> benzetilmiştir. Şirk ve inkârı simgeleyen kötü söz ise köksüz, faydasız ve yıkılmaya mahkûm çürük bir ağaç gibidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">5</div>
+                <div class="list-content"><strong>Hz. İbrahim&#39;in Örnek Duaları:</strong> Hz. İbrahim eşi Hacer ile oğlu İsmail&#39;i Kâbe civarındaki kurak vadiye yerleştirirken o beldenin güvenli kılınmasını dilemiştir. Kendisinin ve neslinin <mark>namazı dosdoğru</mark> kılması ve hesap gününde tüm <mark>müminlerin bağışlanması</mark> için yalvarmıştır.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Kur&#39;an&#39;dan Dualar: Anne Babaya Vefa</div>
+        <p class="sec-sub">İsrâ suresinin 23 ve 24. ayetleri ışığında evlatlık sorumluluğu.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Duanın Önemi ve İbadetin Özü:</strong> Dua kul ile Yüce Yaratıcı arasındaki manevi bağı kuran en samimi <mark>iletişim yoludur</mark>. Peygamberimiz <mark>ibadetin özünün</mark> dua olduğunu bildirmiş, insanın dileklerine ulaşmak için önce fiilî gayret göstermesi gerektiğini vurgulamıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>İlahi Buyrukta Anne Baba Hakkı:</strong> Yüce Allah kendisine kulluk görevinden hemen sonra anne babaya iyilikle davranmayı emretmiştir. Onlar yaşlandıklarında kendilerine <mark>öf bile denilmemesi</mark> ve azarlanmayıp daima <mark>tatlı sözler</mark> söylenmesi kesin bir emirdir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Kur&#39;an&#39;ın Öğrettiği Vefa Duası:</strong> İsrâ suresinin yirmi dördüncü ayetinde evlatların anne babalarına <mark>merhamet kanatlarını</mark> germeleri öğütlenir. Çocukken kendilerini şefkatle büyüten ebeveynleri için Yüce Allah&#39;tan <mark>sonsuz merhamet</mark> dilemeleri emredilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Cennete Açılan Kapı:</strong> Peygamberimiz yanında anne babası yaşlandığı hâlde onların rızasını alıp <mark>cenneti kazanamayan</mark> kişinin büyük kayıp yaşayacağını bildirmiştir. Aile büyüklerine gösterilen şefkat <mark>duaların kabulüne</mark> vesiledir.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Temel Kur&#39;an Kavramları: Din ve İman</div>
+        <p class="sec-sub">Hayatı anlamlandıran inanç ve teslimiyet ilkeleri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Dinin Anlamı ve Kapsamı:</strong> Din sözlükte yol, hesap, mükâfat ve itaat manalarına gelir. Terim olarak ise insanları dünya ve <mark>ahiret mutluluğuna</mark> ulaştıran ilahi nizamdır; ilk peygamberden son peygambere kadar tebliğ edilen bu yolun <mark>ortak adı İslam&#39;dır</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Dini Belirleme Yetkisi:</strong> İnsanın fıtratını en iyi bilen Yüce Allah olduğu için dini kuralları koyma yetkisi <mark>yalnızca O&#39;na aittir</mark>. Hiçbir beşer dinin esaslarını değiştiremez ve Allah katında <mark>İslam&#39;dan başka</mark> bir inanç kabul görmez.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>İmanın Mahiyeti ve Şartları:</strong> İman <mark>kalp ile onaylamak</mark> ve dil ile ikrar etmek suretiyle Yüce Allah&#39;a güven duymaktır. İmanın makbul olması <mark>hür iradeyle</mark> gerçekleşmesine, zorlama veya ölüm anındaki ümitsizlik durumunda olmamasına bağlıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Mümin ve Münafık Ayrımı:</strong> İlahi vahye yürekten bağlanan ve salih ameller işleyen kişilere <mark>mümin denir</mark>. İnandığını diliyle söylemesine karşılık kalbiyle inkâr eden ve ikiyüzlü davranan kişiler ise Kur&#39;an&#39;da <mark>münafık</mark> olarak tanımlanmıştır.</div>
+              </div>
+        </div>
+      </section><section class="box box-green">
+        <div class="box-title">📌 5. Temel Kur&#39;an Kavramları: Tevhit ve İtaat</div>
+        <p class="sec-sub">Yaratıcıya mutlak bağlılık ve itaatin meşru sınırları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>Tevhit İnancının Özü:</strong> Tevhit Allah&#39;ı zatında, sıfatlarında ve fiillerinde <mark>tek kabul etmektir</mark>. Bu inancın özlü ifadesi olan <mark>kelime-i tevhit</mark> insanın yalnızca Yüce Allah&#39;a kulluk edeceğini ve O&#39;ndan başkasına sığınmayacağını gösterir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>Kâinattaki Düzen ve Şirkin Tehlikesi:</strong> Kur&#39;an kâinatta başka ilahlar bulunsaydı göklerin ve yerin <mark>düzeninin tamamen</mark> bozulacağını açıklar. Tevhidin zıddı olan şirk ise Yüce Allah&#39;ın asla bağışlamayacağını bildirdiği <mark>en büyük günahtır</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>İtaatin Kapsamı ve Hiyerarşisi:</strong> Müminler Kur&#39;an&#39;ın emri gereğince önce Yüce Allah&#39;a, sonra <mark>Peygamber&#39;e</mark> ve ardından aralarındaki adil <mark>yöneticilere itaat</mark> ederler. Bu itaat toplumsal huzurun ve manevi disiplinin temel güvencesidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>İtaatin Meşru Sınırı:</strong> İslam&#39;da anne babaya, öğretmenlere ve yöneticilere itaat teşvik edilmiş ancak buna <mark>kesin bir sınır</mark> çizilmiştir. Yaratana isyan sayılan haram ve haksız bir hususta hiçbir yaratılmışa <mark>asla itaat edilemez</mark>.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Hz. Davud ve Hz. Süleyman&#39;ın Öne Çıkan Nitelikleri</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Ölçüt</th><th>Hz. Davud</th><th>Hz. Süleyman</th></tr></thead>
+              <tbody><tr><td>Kendisine Verilen İlahi Kitap</td><td>Dört büyük kitaptan biri olan Zebur indirilmiştir.</td><td>Müstakil bir kitap verilmeyip Zebur ve Tevrat hükümleriyle hükmetmiştir.</td></tr><tr><td>Öne Çıkan Mucizeleri</td><td>Demirin yumuşatılması, zırh imalatı ve dağlar ile kuşların zikrine katılmasıdır.</td><td>Rüzgârın emrine verilmesi, kuşların ve karıncaların dilinin öğretilmesidir.</td></tr><tr><td>Geçim ve Emek İlkesi</td><td>Devlet hazinesine dokunmayıp kendi el emeğiyle demircilik yaparak geçinmiştir.</td><td>Geniş devlet imkânlarına rağmen tevazu gösterip şükrü elden bırakmamıştır.</td></tr><tr><td>İnşa Ettiği / Başlattığı Eser</td><td>Kudüs şehrini fethederek krallığın merkezi yapmıştır.</td><td>Kudüs&#39;teki kutsal mabet olan Beytülmakdis&#39;i yedi yılda tamamlamıştır.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Mümin ile Münafık Ayrımı:</strong> Mümin inancını kalbiyle onaylayıp diliyle ikrar eden kişidir; münafık ise inanmadığı hâlde diliyle inandığını söyleyerek ikiyüzlü davranan kimsedir.</div><div class="trap-card"><strong>Gaybı Bilme Meselesi:</strong> Hz. Süleyman&#39;ın vefatını cinlerin ancak ağaç kurdunun asayı kemirmesiyle anlaması, Allah bildirmedikçe cinler dâhil hiçbir varlığın gaybı bilemeyeceğini ispatlar.</div><div class="trap-card"><strong>İtaatte Kırmızı Çizgi:</strong> Müslümanlar yöneticilere ve anne babaya meşru konularda itaat etmekle yükümlüdür; fakat Allah&#39;ın haram kıldığı bir işte hiçbir kula itaat edilmez.</div><div class="trap-card"><strong>Liyakat ve Zenginlik İlişkisi:</strong> İsrailoğulları Talut&#39;un zengin olmadığını öne sürerek hükümdarlığına karşı çıkmış, ancak Yüce Allah yöneticilikte servetin değil ilim, güç ve liyakatin esas olduğunu göstermiştir.</div><div class="trap-card"><strong>İmanın Geçerlilik Zamanı:</strong> İman kişinin hür iradesine dayanmalıdır; ölüm anında ya da ilahi azapla yüz yüze gelindiğinde korkuyla yapılan iman geçerli sayılmaz.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“İman, kalbe kök salan ve güzel amellerle meyve veren kutlu bir ağaç; adalet ve tevazu ise hakiki kulluğun en yüce ziynetidir.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"7. Sınıf","courseTitle":"Kur'an-ı Kerim","unitTitle":"1. ÜNİTE: KUR'AN-I KERİM'İ TANIYALIM","title":"2. Kur'an'ın Mesajını Anlıyorum","subtitle":"Hz. Davud ve Hz. Süleyman Kıssaları, İbrahim Suresi, Anne Babaya Dua ve Temel Kur'an Kavramları","mottoOrQuote":{"label":"Ayet Meali","text":"Rabb'in sadece kendisine kulluk etmenizi ve anne babanıza iyi davranmanızı emretti.","source":"İsrâ suresi, 23. ayet"}},"concepts":[{"term":"Tabut (Kutsal Sandık)","definition":"İçinde Hz. Musa'nın asası ile Tevrat levhalarının bulunduğu, İsrailoğulları için huzur ve sükûnet kaynağı olan mukaddes sandıktır.","highlightKeyword":"mukaddes sandıktır","color":"amber"},{"term":"Liyakat","definition":"Bir görevin zenginlik veya soy üstünlüğüne göre değil; bilgi, ahlak ve yeterlilik sahibi kişilere verilmesi ilkesidir.","highlightKeyword":"yeterlilik sahibi","color":"emerald"},{"term":"Zebur","definition":"Yüce Allah tarafından dört büyük ilahi kitaptan biri olarak Hz. Davud'a indirilen kutsal kitaptır.","highlightKeyword":"Hz. Davud'a indirilen","color":"sky"},{"term":"Davud Orucu","definition":"Yılın yarısını ibadet bilinciyle geçirmek üzere bir gün oruç tutup bir gün tutmama esasına dayanan sünnettir.","highlightKeyword":"bir gün oruç tutup","color":"rose"},{"term":"Hüdhüd","definition":"Hz. Süleyman'ın ordusunda su kaynaklarını tespit eden ve Sebe ülkesinden tevhit çağrısına vesile olan haberleri getiren rehber kuştur.","highlightKeyword":"rehber kuştur","color":"violet"},{"term":"İstişare","definition":"Önemli kararlar alırken toplumun ve ehil kişilerin fikirlerine başvurarak ortak akılla hareket etme yöntemidir.","highlightKeyword":"fikirlerine başvurarak","color":"orange"},{"term":"Huruf-ı Mukattaa","definition":"Kur'an-ı Kerim'de yirmi dokuz surenin başında yer alan, anlamı derin ve dikkat çekici kesik harflerdir.","highlightKeyword":"kesik harflerdir","color":"amber"},{"term":"Firavun","definition":"Eski Mısır krallarına verilen ve Kur'an'da ilahlık iddiasında bulunup halkını ezen zalim yöneticiyi simgeleyen unvandır.","highlightKeyword":"zalim yöneticiyi","color":"emerald"},{"term":"Şükür","definition":"Kulun kendisine bağışlanan sayısız nimetlerin gerçek sahibinin Yüce Allah olduğunu bilip bunu söz ve amelleriyle göstermesidir.","highlightKeyword":"söz ve amelleriyle","color":"sky"},{"term":"Dua","definition":"İnsanın kendi acziyetini anlayarak Yüce Allah'ın sonsuz kudretine sığınması, O'na yalvarması ve O'ndan yardım dilemesidir.","highlightKeyword":"O'na yalvarması","color":"rose"},{"term":"Din","definition":"Yüce Allah'ın insanları hem dünyada hem de ahirette mutlak huzura ulaştırmak amacıyla peygamberleri vasıtasıyla bildirdiği ilahi kanunlar bütünüdür.","highlightKeyword":"ilahi kanunlar bütünüdür","color":"violet"},{"term":"İman","definition":"Yüce Allah'ın varlığına, birliğine ve peygamberimizin getirdiği bütün ilahi esaslara yürekten inanıp bunları tereddütsüz onaylamaktır.","highlightKeyword":"yürekten inanıp","color":"orange"},{"term":"Tevhit","definition":"Yüce Allah'ı zatında, sıfatlarında ve fiillerinde bir ve tek kabul ederek O'na hiçbir varlığı ortak koşmamaktır.","highlightKeyword":"bir ve tek kabul ederek","color":"amber"},{"term":"Şirk","definition":"Sadece Yüce Allah'a ait olan ilahlık vasıflarını başka varlıklara yakıştırarak O'na denk ortaklar edinmektir.","highlightKeyword":"ortaklar edinmektir","color":"emerald"},{"term":"İtaat","definition":"Yüce Allah'ın, peygamberinin ve yöneticilerin meşru isteklerine gönülden boyun eğip ilahi sınırlara titizlikle uymaktır.","highlightKeyword":"gönülden boyun eğip","color":"sky"}],"sections":[{"title":"1. Hükümdar Peygamberler: Hz. Davud ve Hz. Süleyman","subtitle":"İsrailoğullarına önderlik eden adalet, hikmet ve saltanat sahibi iki nebi.","themeColor":"sky","items":[{"label":"Talut'un İmtihanı ve Hz. Davud","text":"İsrailoğulları Amâlika ordusunun baskısına uğrayınca Allah Talut'u hükümdar seçmiştir. Talut nehir imtihanıyla ordusunun disiplinini sınamış, genç yaştaki Hz. Davud ise sapanıyla dev cüsseli Calut'u yenerek zafer kazanmıştır.","highlightWords":["Talut","Calut'u yenerek"]},{"label":"Hz. Davud'un Özellikleri ve Zebur","text":"Hz. Davud hem peygamberlik hem de hükümdarlık görevini birlikte yürüten ilk nebidir. Kendisine kutsal kitap Zebur verilmiş; demiri bükerek zırh yapma mucizesi bağışlanmış ve etkileyici güzel sesiyle dağlar ve kuşlar zikrine eşlik etmiştir.","highlightWords":["Zebur","zırh yapma"]},{"label":"Alın Teri ve Davud Orucu","text":"Hükümdar olmasına rağmen devlet bütçesinden tek kuruş almamış, geçimini demircilik yaparak kendi el emeğiyle karşılamıştır. Yılın yarısını bir gün oruç tutup bir gün dinlenerek geçirmiş ve ibadette dengeye örnek olmuştur.","highlightWords":["el emeğiyle","ibadette dengeye"]},{"label":"Hz. Süleyman'ın İlmi ve Saltanatı","text":"Ekin tarlası meselesinde küçük yaşta ortaya koyduğu derin adalet kavrayışıyla babasının takdirini kazanmıştır. Kendisine kuşların dili, rüzgârın ve cinlerin kontrolü lütfedilmiş, Kudüs'teki Beytülmakdis'i yedi yılda inşa ettirmiştir.","highlightWords":["Beytülmakdis'i","kuşların dili"]},{"label":"Sebe Melikesi Belkıs ve Tevhit","text":"Hüdhüd adlı kuşun güneşe tapan Sebe halkından haber getirmesi üzerine Hz. Süleyman Belkıs'ı tevhide çağırmıştır. Camdan inşa edilen kristal saray karşısında hayran kalan Melike Belkıs cehaletini anlayarak Müslüman olmuştur.","highlightWords":["Belkıs'ı","Müslüman olmuştur"]},{"label":"Vefatı ve Gayb Bilgisi","text":"Hz. Süleyman mabedin yapımı tamamlanırken dayandığı asası üzerinde vefat etmiş, cinler bunu bir ağaç kurdunun asayı kemirmesiyle anlamıştır. Bu hadise cinlerin ve yaratılmışların gaybı asla bilemeyeceğini apaçık ispatlamıştır.","highlightWords":["asası üzerinde","gaybı asla bilemeyeceğini"]}]},{"title":"2. Sureleri Tanıyorum: İbrahim Suresi","subtitle":"Karanlıklardan aydınlığa çıkaran ilahi vahyin hakikatleri.","themeColor":"rose","items":[{"label":"Surenin Kimliği ve Ana Teması","text":"Mekke döneminde inen elli iki ayetli bu sure adını Hz. İbrahim'in ailesi ve Mekke için yaptığı dualardan alır. İlk ayetinde vahyin insanlığı küfrün karanlıklarından imanın aydınlığına çıkarmak için gönderildiği açıkça bildirilir.","highlightWords":["elli iki ayetli","karanlıklarından imanın aydınlığına"]},{"label":"Vahyin Evrensel Dili","text":"Yüce Allah peygamberlerini kendi kavimlerinin diliyle göndermiştir. Bu ilahi yöntem sayesinde mesajların toplum tarafından doğru anlaşılması ve açık biçimde tebliğ edilmesi sağlanmıştır.","highlightWords":["kavimlerinin diliyle","doğru anlaşılması"]},{"label":"Şükür ve Nankörlük Dengesi","text":"İbrahim suresinin yedinci ayetinde şükreden kullara nimetlerin artırılacağı, nankörlük edenlere ise şiddetli bir azap uygulanacağı bildirilir. İman etmeyenlerin dünyalık işleri ise fırtınada savrulan kül yığınına benzetilmiştir.","highlightWords":["şükreden kullara","kül yığınına"]},{"label":"Güzel Söz ve Kötü Söz Temsili","text":"Surede kelime-i tevhit kökü derinlerde, dalları göğe uzanan ve daima meyve veren güzel bir ağaca benzetilmiştir. Şirk ve inkârı simgeleyen kötü söz ise köksüz, faydasız ve yıkılmaya mahkûm çürük bir ağaç gibidir.","highlightWords":["kelime-i tevhit","güzel bir ağaca"]},{"label":"Hz. İbrahim'in Örnek Duaları","text":"Hz. İbrahim eşi Hacer ile oğlu İsmail'i Kâbe civarındaki kurak vadiye yerleştirirken o beldenin güvenli kılınmasını dilemiştir. Kendisinin ve neslinin namazı dosdoğru kılması ve hesap gününde tüm müminlerin bağışlanması için yalvarmıştır.","highlightWords":["namazı dosdoğru","müminlerin bağışlanması"]}]},{"title":"3. Kur'an'dan Dualar: Anne Babaya Vefa","subtitle":"İsrâ suresinin 23 ve 24. ayetleri ışığında evlatlık sorumluluğu.","themeColor":"violet","items":[{"label":"Duanın Önemi ve İbadetin Özü","text":"Dua kul ile Yüce Yaratıcı arasındaki manevi bağı kuran en samimi iletişim yoludur. Peygamberimiz ibadetin özünün dua olduğunu bildirmiş, insanın dileklerine ulaşmak için önce fiilî gayret göstermesi gerektiğini vurgulamıştır.","highlightWords":["iletişim yoludur","ibadetin özünün"]},{"label":"İlahi Buyrukta Anne Baba Hakkı","text":"Yüce Allah kendisine kulluk görevinden hemen sonra anne babaya iyilikle davranmayı emretmiştir. Onlar yaşlandıklarında kendilerine öf bile denilmemesi ve azarlanmayıp daima tatlı sözler söylenmesi kesin bir emirdir.","highlightWords":["öf bile denilmemesi","tatlı sözler"]},{"label":"Kur'an'ın Öğrettiği Vefa Duası","text":"İsrâ suresinin yirmi dördüncü ayetinde evlatların anne babalarına merhamet kanatlarını germeleri öğütlenir. Çocukken kendilerini şefkatle büyüten ebeveynleri için Yüce Allah'tan sonsuz merhamet dilemeleri emredilir.","highlightWords":["merhamet kanatlarını","sonsuz merhamet"]},{"label":"Cennete Açılan Kapı","text":"Peygamberimiz yanında anne babası yaşlandığı hâlde onların rızasını alıp cenneti kazanamayan kişinin büyük kayıp yaşayacağını bildirmiştir. Aile büyüklerine gösterilen şefkat duaların kabulüne vesiledir.","highlightWords":["cenneti kazanamayan","duaların kabulüne"]}]},{"title":"4. Temel Kur'an Kavramları: Din ve İman","subtitle":"Hayatı anlamlandıran inanç ve teslimiyet ilkeleri.","themeColor":"amber","items":[{"label":"Dinin Anlamı ve Kapsamı","text":"Din sözlükte yol, hesap, mükâfat ve itaat manalarına gelir. Terim olarak ise insanları dünya ve ahiret mutluluğuna ulaştıran ilahi nizamdır; ilk peygamberden son peygambere kadar tebliğ edilen bu yolun ortak adı İslam'dır.","highlightWords":["ahiret mutluluğuna","ortak adı İslam'dır"]},{"label":"Dini Belirleme Yetkisi","text":"İnsanın fıtratını en iyi bilen Yüce Allah olduğu için dini kuralları koyma yetkisi yalnızca O'na aittir. Hiçbir beşer dinin esaslarını değiştiremez ve Allah katında İslam'dan başka bir inanç kabul görmez.","highlightWords":["yalnızca O'na aittir","İslam'dan başka"]},{"label":"İmanın Mahiyeti ve Şartları","text":"İman kalp ile onaylamak ve dil ile ikrar etmek suretiyle Yüce Allah'a güven duymaktır. İmanın makbul olması hür iradeyle gerçekleşmesine, zorlama veya ölüm anındaki ümitsizlik durumunda olmamasına bağlıdır.","highlightWords":["kalp ile onaylamak","hür iradeyle"]},{"label":"Mümin ve Münafık Ayrımı","text":"İlahi vahye yürekten bağlanan ve salih ameller işleyen kişilere mümin denir. İnandığını diliyle söylemesine karşılık kalbiyle inkâr eden ve ikiyüzlü davranan kişiler ise Kur'an'da münafık olarak tanımlanmıştır.","highlightWords":["mümin denir","münafık"]}]},{"title":"5. Temel Kur'an Kavramları: Tevhit ve İtaat","subtitle":"Yaratıcıya mutlak bağlılık ve itaatin meşru sınırları.","themeColor":"emerald","items":[{"label":"Tevhit İnancının Özü","text":"Tevhit Allah'ı zatında, sıfatlarında ve fiillerinde tek kabul etmektir. Bu inancın özlü ifadesi olan kelime-i tevhit insanın yalnızca Yüce Allah'a kulluk edeceğini ve O'ndan başkasına sığınmayacağını gösterir.","highlightWords":["kelime-i tevhit","tek kabul etmektir"]},{"label":"Kâinattaki Düzen ve Şirkin Tehlikesi","text":"Kur'an kâinatta başka ilahlar bulunsaydı göklerin ve yerin düzeninin tamamen bozulacağını açıklar. Tevhidin zıddı olan şirk ise Yüce Allah'ın asla bağışlamayacağını bildirdiği en büyük günahtır.","highlightWords":["düzeninin tamamen","en büyük günahtır"]},{"label":"İtaatin Kapsamı ve Hiyerarşisi","text":"Müminler Kur'an'ın emri gereğince önce Yüce Allah'a, sonra Peygamber'e ve ardından aralarındaki adil yöneticilere itaat ederler. Bu itaat toplumsal huzurun ve manevi disiplinin temel güvencesidir.","highlightWords":["Peygamber'e","yöneticilere itaat"]},{"label":"İtaatin Meşru Sınırı","text":"İslam'da anne babaya, öğretmenlere ve yöneticilere itaat teşvik edilmiş ancak buna kesin bir sınır çizilmiştir. Yaratana isyan sayılan haram ve haksız bir hususta hiçbir yaratılmışa asla itaat edilemez.","highlightWords":["kesin bir sınır","asla itaat edilemez"]}]}],"comparisonTable":{"title":"Hz. Davud ve Hz. Süleyman'ın Öne Çıkan Nitelikleri","headers":["Ölçüt","Hz. Davud","Hz. Süleyman"],"rows":[["Kendisine Verilen İlahi Kitap","Dört büyük kitaptan biri olan Zebur indirilmiştir.","Müstakil bir kitap verilmeyip Zebur ve Tevrat hükümleriyle hükmetmiştir."],["Öne Çıkan Mucizeleri","Demirin yumuşatılması, zırh imalatı ve dağlar ile kuşların zikrine katılmasıdır.","Rüzgârın emrine verilmesi, kuşların ve karıncaların dilinin öğretilmesidir."],["Geçim ve Emek İlkesi","Devlet hazinesine dokunmayıp kendi el emeğiyle demircilik yaparak geçinmiştir.","Geniş devlet imkânlarına rağmen tevazu gösterip şükrü elden bırakmamıştır."],["İnşa Ettiği / Başlattığı Eser","Kudüs şehrini fethederek krallığın merkezi yapmıştır.","Kudüs'teki kutsal mabet olan Beytülmakdis'i yedi yılda tamamlamıştır."]]},"criticalPoints":[{"title":"Mümin ile Münafık Ayrımı","description":"Mümin inancını kalbiyle onaylayıp diliyle ikrar eden kişidir; münafık ise inanmadığı hâlde diliyle inandığını söyleyerek ikiyüzlü davranan kimsedir."},{"title":"Gaybı Bilme Meselesi","description":"Hz. Süleyman'ın vefatını cinlerin ancak ağaç kurdunun asayı kemirmesiyle anlaması, Allah bildirmedikçe cinler dâhil hiçbir varlığın gaybı bilemeyeceğini ispatlar."},{"title":"İtaatte Kırmızı Çizgi","description":"Müslümanlar yöneticilere ve anne babaya meşru konularda itaat etmekle yükümlüdür; fakat Allah'ın haram kıldığı bir işte hiçbir kula itaat edilmez."},{"title":"Liyakat ve Zenginlik İlişkisi","description":"İsrailoğulları Talut'un zengin olmadığını öne sürerek hükümdarlığına karşı çıkmış, ancak Yüce Allah yöneticilikte servetin değil ilim, güç ve liyakatin esas olduğunu göstermiştir."},{"title":"İmanın Geçerlilik Zamanı","description":"İman kişinin hür iradesine dayanmalıdır; ölüm anında ya da ilahi azapla yüz yüze gelindiğinde korkuyla yapılan iman geçerli sayılmaz."}],"notebookNotes":[{"groupTitle":"Kıssalardan Çıkarılan Dersler","points":["Hz. Davud demircilik yaparak geçimini kendi el emeğiyle kazanmış ve insanlığa helal kazanç örneği olmuştur.","Hz. Süleyman sahip olduğu muazzam saltanata rağmen gurura kapılmamış, sabahları yoksulların arasına oturarak tevazu göstermiştir.","Talut'un ordusu nehirden az su içme imtihanıyla sınanmış; azimli ve itaatkâr küçük bir topluluğun çokluklara galip gelebileceği kanıtlanmıştır."]},{"groupTitle":"İbrahim Suresinin Mesajları","points":["Yüce Allah vahyin kavranabilmesi için bütün peygamberleri kendi toplumlarının konuştuğu dille göndermiştir.","Şükür nimetleri bereketlendirip artırırken, nimetlere karşı yapılan nankörlük ilahi azaba sebep olur.","Tevhit inancı kökleri sağlam ve devamlı meyve veren güzel bir ağaca; inkâr ise faydasız kuru bir kütüğe benzer.","Hz. İbrahim Mekke beldesinin güvenli bir şehir olması ve neslinin namaza devam etmesi için samimiyetle dua etmiştir."]},{"groupTitle":"Temel Kavramlar ve Ahlaki İlkeler","points":["Anne babaya yaşlandıklarında öf bile denilmemeli, onlara karşı daima hürmet ve merhametle davranılmalıdır.","İslam'da ibadetin özü dua kabul edilmiş, fiilî çabanın ardından kalbî teslimiyetle Allah'a sığınılması emredilmiştir.","Kelime-i tevhit inancın merkezidir ve Allah'a ortak koşmak bağışlanmayan en büyük vebaldir.","Yaratana isyan sayılan hiçbir emirde kula itaat edilmez; itaatin ölçüsü daima ilahi rıza ile belirlenir."]}],"footerQuote":"İman, kalbe kök salan ve güzel amellerle meyve veren kutlu bir ağaç; adalet ve tevazu ise hakiki kulluğun en yüce ziynetidir."}</script>
+</body>
+</html>

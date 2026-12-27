@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2. Bakara Suresinin 106-134. Ayetleri — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 6. Sınıf<br/>Kur&#39;an-ı Kerim</div>
+      <div class="title-area">
+        <div class="title-banner">2. Bakara Suresinin 106-134. Ayetleri</div>
+        <div class="subtitle-banner">✨ Bakara Suresinin 106-134. Ayetlerinin Yüzünden Okunması ve Kur&#39;an-ı Kerim&#39;in Tertil Üzere Seslendirilmesi</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Ayet Meali:</strong> “… Kur&#39;an&#39;ı ağır ağır, tane tane oku.” <em>(Müzzemmil suresi, 4. ayet.)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">11 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Tertil</span>
+                <div>Kur&#39;an-ı Kerim&#39;in <mark>harflerin çıkış bölgelerine dikkat edilerek</mark> ağır ağır ve tane tane okunmasıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Mahreç</span>
+                <div>Kur&#39;an harflerinin <mark>ağız ve boğaz boşluğunda</mark> çıktığı temel ses bölgeleridir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Tecvit</span>
+                <div>Kur&#39;an-ı Kerim&#39;in <mark>kurallarına uygun olarak</mark> güzel, doğru ve hatasız okunmasını sağlayan ilim dalıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Meddi Arız</span>
+                <div>Med harflerinden sonra sükün-ü ârız denilen <mark>geçici bir duruş sebebinin</mark> gelmesiyle oluşan med çeşididir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Meddi Lazım</span>
+                <div>Med harfinden sonra <mark>aslî sükün veya şeddenin</mark> kelime içinde aynı hizada gelmesiyle yapılan uzatmadır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Meddi Lin</span>
+                <div>Vav ve ye harflerinden önce üstün harekeli bir harf gelip durulduğunda yapılan <mark>yumuşak uzatmadır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Nesh</span>
+                <div>Bir ayet <mark>hükmünün Allah tarafından</mark> başka bir ayetle kaldırılması veya yürürlükten indirilmesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">İslam</span>
+                <div><mark>Yüce Allah&#39;ın emirlerine</mark> teslim olmak ve Hz. İbrahim&#39;in tebliğ ettiği tevhit dinine bağlanmaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Mescit</span>
+                <div><mark>Allah&#39;ın adının anıldığı</mark>, ibadet edilen ve Müslümanların bir araya geldiği kutsal mekânlardır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Kabe</span>
+                <div>Hz. İbrahim ve Hz. İsmail tarafından <mark>temelleri yükseltilen</mark> Allah&#39;ın ilk ibadet evidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Öz Değerlendirme</span>
+                <div>Öğrencinin <mark>kendi okuma becerilerini</mark> ve kuralları uygulama durumunu bizzat kendisinin kontrol etmesidir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Bakara Suresinin 106-134. Ayetlerini Okuma Çalışmaları</div>
+        <p class="sec-sub">Yüzünden okuma etkinlikleri, abdest ve tertil kuralları ile uygulama adımları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Abdestli Okuma:</strong> Kur&#39;an-ı Kerim&#39;e duyulan saygının bir gereği olarak yüzünden okuma çalışmalarına <mark>abdestli olarak</mark> başlanmalıdır. Bu durum, okuyucunun <mark>manevi hazırlık</mark> yapmasını ve Kur&#39;an&#39;a olan bağlılığını güçlendirir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Dinleme ve Takip:</strong> Ayetler okunmadan önce öğretmenden veya güvenilir ses kayıtlarından <mark>dikkatlice dinlenmelidir</mark>. Dinleme aşaması, öğrencilerin kelimeleri doğru duymasını ve <mark>hatasız okumasını</mark> sağlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Euzübesmele Çekme:</strong> Okumaya başlarken <mark>euzübesmele çekmek</mark> Kur&#39;an geleneğinin temel bir parçasıdır. Euzübesmelenin <mark>kuralına uygun</mark> seslendirilmesi okumanın bereketini artırır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Mahreçlere Dikkat Etme:</strong> Ayetler seslendirilirken harflerin çıkış bölgelerine yani <mark>mahreçlerine</mark> titizlikle dikkat edilmelidir. <mark>Doğru telaffuz</mark>, anlamın bozulmasını önler ve kelimelerin aslına uygun okunmasını temin eder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">5</div>
+                <div class="list-content"><strong>Tecvit Kuralları:</strong> Öğrenilen <mark>meddi arız</mark>, meddi lazım ve meddi lin gibi <mark>tecvit kuralları</mark> ayet içinde tespit edilerek uygulanmalıdır. Bu kurallara uymak okuyuşa estetik ve kuralına uygunluk kazandırır.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Arkadaşımı Takip Ediyorum Etkinliği ve Grup Çalışması</div>
+        <p class="sec-sub">Grup halinde okuma, takip etme ve yardımlaşma esasları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Grup Oluşturma:</strong> Öğretmen rehberliğinde sınıfta eşit üye sayılarına sahip <mark>çalışma grupları</mark> oluşturulur. Gruplar içerisindeki öğrenciler kendi aralarında <mark>okuma sırasını</mark> adil bir şekilde belirler.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Kitaptan Takip:</strong> Bir öğrenci ayetleri yüzünden okurken diğer grup üyeleri <mark>kitabı dikkatle</mark> takip etmelidir. Takip etmek, <mark>dinleme becerisini</mark> geliştirir ve hataların anında fark edilmesini sağlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Yapıcı Düzeltme:</strong> Okuma sırasında hata yapan arkadaşlara karşı her zaman <mark>yapıcı ve saygılı</mark> ifadeler kullanılmalıdır. <mark>Dostça yapılan</mark> uyarılar öğrenmeyi kolaylaştırır ve sınıf içi aidiyet duygusunu pekiştirir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Sabır ve Kararlılık:</strong> Yüzünden okuma pratiklerinde sorumlulukları yerine getirmek için <mark>kararlı ve sabırlı</mark> olmak gerekir. Sabırlı çalışma süreci, öğrencilerin <mark>Kur&#39;an okuma sevgisini</mark> ve azmini artırır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">5</div>
+                <div class="list-content"><strong>Değerlendirme Formları:</strong> Etkinlik sonunda karekodlar yardımıyla öz değerlendirme ve grup <mark>değerlendirme formları</mark> doldurulur. Bu formlar öğrencilerin <mark>kendi gelişimlerini</mark> izlemelerine olanak tanır.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Tertil Üzere Okumanın Önemi</div>
+        <p class="sec-sub">Kur&#39;an&#39;ı ağır ağır okumanın sağladığı manevi ve zihinsel faydalar.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Ağır ve Tane Tane:</strong> Yüce Allah Müzzemmil suresinde Kur&#39;an&#39;ın <mark>tertil ile</mark> yani <mark>ağır ağır</mark> okunmasını emretmiştir. Tertil, harflerin hakkını vererek acele etmeden seslendirme anlamına gelir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Anlamı Kavrama:</strong> Kur&#39;an-ı Kerim&#39;i <mark>tertil üzere</mark> okumak ayetlerin manasının <mark>daha iyi anlaşılmasına</mark> doğrudan yardımcı olur. Düşünerek okunan ayetler kalbe huzur ve zihne berraklık kazandırır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Bağlılığı Artırma:</strong> Güzel ve kurallara uygun okuyuş biçimi kitaba duyulan <mark>sevgi ve bağlılığı</mark> katbekat artırır. Okuyucu ile <mark>ilahi mesaj</mark> arasındaki manevi bağ bu sayede güçlenir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Okuma Disiplini:</strong> Tertil üzere okumak, okuyucunun Kur&#39;an&#39;a karşı disiplinli ve <mark>saygılı bir tutum</mark> geliştirmesini sağlar. Bu yöntem, Kur&#39;an&#39;ın nazil olduğu şekle en yakın okuma biçimidir.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Bakara Suresi 106-134. Ayetlerin Tematik İçeriği</div>
+        <p class="sec-sub">Ayette geçen peygamber kıssaları, ilahi hükümler ve iman esasları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Nesh Olayı:</strong> Yüce Allah dilediği ayetin <mark>hükmünü kaldırır</mark> veya unutturur, yerine daha hayırlısını veya benzerini getirir. Bu durum Allah&#39;ın <mark>her şeye gücünün</mark> yetttiğinin en büyük delilidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Hz. İbrahim&#39;in Öncülüğü:</strong> Hz. İbrahim ve Hz. İsmail <mark>Kabe&#39;nin temellerini</mark> yükselterek Allah&#39;tan ibadetleri kabul etmesini dilemiştir. Onlar nesillerinin <mark>müslüman bir ümmet</mark> olması için dua etmişlerdir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Kıble Bilinci:</strong> Doğu da batı da <mark>Allah&#39;a aittir</mark> ve O&#39;nun rahmeti her yeri kuşatmıştır. <mark>Mescitlerin korunması</mark> ve Allah&#39;ın adının oralarda anılması büyük bir sorumluluktur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>İman ve Teslimiyet:</strong> Hz. İbrahim, Rabbine <mark>teslim olmuş</mark> ve bu <mark>teslimiyeti</mark> nesline de miras bırakmıştır. Müslümanlar, Allah&#39;a ve gönderdiği elçilere iman ederek O&#39;nun yolundan ayrılmamalıdır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Kur&#39;an Okuma Yöntemlerinin Karşılaştırılması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Ölçüt</th><th>Tertil ile Okuma</th><th>Hızlı Okuma (Hadr)</th></tr></thead>
+              <tbody><tr><td>Okuma Hızı</td><td>Harflerin hakkı verilerek ağır ve tane tane okunur.</td><td>Tecvit kurallarına uyularak seri bir şekilde okunur.</td></tr><tr><td>Temel Amaç</td><td>Ayetlerin anlamını kavramak ve kalbe sindirmektir.</td><td>Hafızlık pekiştirmek veya hatim indirmektir.</td></tr><tr><td>Mahreç Vurgusu</td><td>Her bir harfin çıkış yeri azami titizlikle seslendirilir.</td><td>Kurallardan ödün vermeden akıcı bir üslup izlenir.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Tertil ve Tecvit İlişkisi:</strong> Tertil sadece yavaş okumak değil, aynı zamanda mahreç ve tecvit kurallarına tam anlamıyla riayet ederek okumaktır.</div><div class="trap-card"><strong>Abdest ve Kur&#39;an Okuma:</strong> Kur&#39;an-ı Kerim&#39;e saygı göstermek amacıyla yüzünden okuma çalışmalarına abdestli bir şekilde başlanması tavsiye edilir.</div><div class="trap-card"><strong>Grup Çalışmalarında Yardımlaşma:</strong> Hata yapan arkadaşları eleştirmek yerine, yapıcı ve nazik ifadelerle uyarmak öğrenmeyi olumlu yönde destekler.</div><div class="trap-card"><strong>Öz Değerlendirmenin Amacı:</strong> Kontrol listeleri ve formlar, öğrencinin kendi eksiklerini fark edip gelecekteki çalışmalarını planlamasını sağlar.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Kur&#39;an-ı Kerim&#39;i tertil ile okumak ilahi mesajı anlamanın ve kalbi huzura kavuşturmanın en güzel yoludur.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"6. Sınıf","courseTitle":"Kur'an-ı Kerim","unitTitle":"2. KUR'AN-I KERİM'İ OKUMAYA GİRİŞ","title":"2. Bakara Suresinin 106-134. Ayetleri","subtitle":"Bakara Suresinin 106-134. Ayetlerinin Yüzünden Okunması ve Kur'an-ı Kerim'in Tertil Üzere Seslendirilmesi","mottoOrQuote":{"label":"Ayet Meali","text":"… Kur'an'ı ağır ağır, tane tane oku.","source":"Müzzemmil suresi, 4. ayet."}},"concepts":[{"term":"Tertil","definition":"Kur'an-ı Kerim'in harflerin çıkış bölgelerine dikkat edilerek ağır ağır ve tane tane okunmasıdır.","highlightKeyword":"harflerin çıkış bölgelerine dikkat edilerek","color":"amber"},{"term":"Mahreç","definition":"Kur'an harflerinin ağız ve boğaz boşluğunda çıktığı temel ses bölgeleridir.","highlightKeyword":"ağız ve boğaz boşluğunda","color":"emerald"},{"term":"Tecvit","definition":"Kur'an-ı Kerim'in kurallarına uygun olarak güzel, doğru ve hatasız okunmasını sağlayan ilim dalıdır.","highlightKeyword":"kurallarına uygun olarak","color":"sky"},{"term":"Meddi Arız","definition":"Med harflerinden sonra sükün-ü ârız denilen geçici bir duruş sebebinin gelmesiyle oluşan med çeşididir.","highlightKeyword":"geçici bir duruş sebebinin","color":"rose"},{"term":"Meddi Lazım","definition":"Med harfinden sonra aslî sükün veya şeddenin kelime içinde aynı hizada gelmesiyle yapılan uzatmadır.","highlightKeyword":"aslî sükün veya şeddenin","color":"violet"},{"term":"Meddi Lin","definition":"Vav ve ye harflerinden önce üstün harekeli bir harf gelip durulduğunda yapılan yumuşak uzatmadır.","highlightKeyword":"yumuşak uzatmadır","color":"orange"},{"term":"Nesh","definition":"Bir ayet hükmünün Allah tarafından başka bir ayetle kaldırılması veya yürürlükten indirilmesidir.","highlightKeyword":"hükmünün Allah tarafından","color":"amber"},{"term":"İslam","definition":"Yüce Allah'ın emirlerine teslim olmak ve Hz. İbrahim'in tebliğ ettiği tevhit dinine bağlanmaktır.","highlightKeyword":"Yüce Allah'ın emirlerine","color":"emerald"},{"term":"Mescit","definition":"Allah'ın adının anıldığı, ibadet edilen ve Müslümanların bir araya geldiği kutsal mekânlardır.","highlightKeyword":"Allah'ın adının anıldığı","color":"sky"},{"term":"Kabe","definition":"Hz. İbrahim ve Hz. İsmail tarafından temelleri yükseltilen Allah'ın ilk ibadet evidir.","highlightKeyword":"temelleri yükseltilen","color":"rose"},{"term":"Öz Değerlendirme","definition":"Öğrencinin kendi okuma becerilerini ve kuralları uygulama durumunu bizzat kendisinin kontrol etmesidir.","highlightKeyword":"kendi okuma becerilerini","color":"violet"}],"sections":[{"title":"1. Bakara Suresinin 106-134. Ayetlerini Okuma Çalışmaları","subtitle":"Yüzünden okuma etkinlikleri, abdest ve tertil kuralları ile uygulama adımları.","themeColor":"sky","items":[{"label":"Abdestli Okuma","text":"Kur'an-ı Kerim'e duyulan saygının bir gereği olarak yüzünden okuma çalışmalarına abdestli olarak başlanmalıdır. Bu durum, okuyucunun manevi hazırlık yapmasını ve Kur'an'a olan bağlılığını güçlendirir.","highlightWords":["abdestli olarak","manevi hazırlık"]},{"label":"Dinleme ve Takip","text":"Ayetler okunmadan önce öğretmenden veya güvenilir ses kayıtlarından dikkatlice dinlenmelidir. Dinleme aşaması, öğrencilerin kelimeleri doğru duymasını ve hatasız okumasını sağlar.","highlightWords":["dikkatlice dinlenmelidir","hatasız okumasını"]},{"label":"Euzübesmele Çekme","text":"Okumaya başlarken euzübesmele çekmek Kur'an geleneğinin temel bir parçasıdır. Euzübesmelenin kuralına uygun seslendirilmesi okumanın bereketini artırır.","highlightWords":["euzübesmele çekmek","kuralına uygun"]},{"label":"Mahreçlere Dikkat Etme","text":"Ayetler seslendirilirken harflerin çıkış bölgelerine yani mahreçlerine titizlikle dikkat edilmelidir. Doğru telaffuz, anlamın bozulmasını önler ve kelimelerin aslına uygun okunmasını temin eder.","highlightWords":["mahreçlerine","Doğru telaffuz"]},{"label":"Tecvit Kuralları","text":"Öğrenilen meddi arız, meddi lazım ve meddi lin gibi tecvit kuralları ayet içinde tespit edilerek uygulanmalıdır. Bu kurallara uymak okuyuşa estetik ve kuralına uygunluk kazandırır.","highlightWords":["tecvit kuralları","meddi arız"]}]},{"title":"2. Arkadaşımı Takip Ediyorum Etkinliği ve Grup Çalışması","subtitle":"Grup halinde okuma, takip etme ve yardımlaşma esasları.","themeColor":"rose","items":[{"label":"Grup Oluşturma","text":"Öğretmen rehberliğinde sınıfta eşit üye sayılarına sahip çalışma grupları oluşturulur. Gruplar içerisindeki öğrenciler kendi aralarında okuma sırasını adil bir şekilde belirler.","highlightWords":["çalışma grupları","okuma sırasını"]},{"label":"Kitaptan Takip","text":"Bir öğrenci ayetleri yüzünden okurken diğer grup üyeleri kitabı dikkatle takip etmelidir. Takip etmek, dinleme becerisini geliştirir ve hataların anında fark edilmesini sağlar.","highlightWords":["kitabı dikkatle","dinleme becerisini"]},{"label":"Yapıcı Düzeltme","text":"Okuma sırasında hata yapan arkadaşlara karşı her zaman yapıcı ve saygılı ifadeler kullanılmalıdır. Dostça yapılan uyarılar öğrenmeyi kolaylaştırır ve sınıf içi aidiyet duygusunu pekiştirir.","highlightWords":["yapıcı ve saygılı","dostça yapılan"]},{"label":"Sabır ve Kararlılık","text":"Yüzünden okuma pratiklerinde sorumlulukları yerine getirmek için kararlı ve sabırlı olmak gerekir. Sabırlı çalışma süreci, öğrencilerin Kur'an okuma sevgisini ve azmini artırır.","highlightWords":["kararlı ve sabırlı","Kur'an okuma sevgisini"]},{"label":"Değerlendirme Formları","text":"Etkinlik sonunda karekodlar yardımıyla öz değerlendirme ve grup değerlendirme formları doldurulur. Bu formlar öğrencilerin kendi gelişimlerini izlemelerine olanak tanır.","highlightWords":["değerlendirme formları","kendi gelişimlerini"]}]},{"title":"3. Tertil Üzere Okumanın Önemi","subtitle":"Kur'an'ı ağır ağır okumanın sağladığı manevi ve zihinsel faydalar.","themeColor":"violet","items":[{"label":"Ağır ve Tane Tane","text":"Yüce Allah Müzzemmil suresinde Kur'an'ın tertil ile yani ağır ağır okunmasını emretmiştir. Tertil, harflerin hakkını vererek acele etmeden seslendirme anlamına gelir.","highlightWords":["tertil ile","ağır ağır"]},{"label":"Anlamı Kavrama","text":"Kur'an-ı Kerim'i tertil üzere okumak ayetlerin manasının daha iyi anlaşılmasına doğrudan yardımcı olur. Düşünerek okunan ayetler kalbe huzur ve zihne berraklık kazandırır.","highlightWords":["tertil üzere","daha iyi anlaşılmasına"]},{"label":"Bağlılığı Artırma","text":"Güzel ve kurallara uygun okuyuş biçimi kitaba duyulan sevgi ve bağlılığı katbekat artırır. Okuyucu ile ilahi mesaj arasındaki manevi bağ bu sayede güçlenir.","highlightWords":["sevgi ve bağlılığı","ilahi mesaj"]},{"label":"Okuma Disiplini","text":"Tertil üzere okumak, okuyucunun Kur'an'a karşı disiplinli ve saygılı bir tutum geliştirmesini sağlar. Bu yöntem, Kur'an'ın nazil olduğu şekle en yakın okuma biçimidir.","highlightWords":["saygılı bir tutum"]}]},{"title":"4. Bakara Suresi 106-134. Ayetlerin Tematik İçeriği","subtitle":"Ayette geçen peygamber kıssaları, ilahi hükümler ve iman esasları.","themeColor":"amber","items":[{"label":"Nesh Olayı","text":"Yüce Allah dilediği ayetin hükmünü kaldırır veya unutturur, yerine daha hayırlısını veya benzerini getirir. Bu durum Allah'ın her şeye gücünün yetttiğinin en büyük delilidir.","highlightWords":["hükmünü kaldırır","her şeye gücünün"]},{"label":"Hz. İbrahim'in Öncülüğü","text":"Hz. İbrahim ve Hz. İsmail Kabe'nin temellerini yükselterek Allah'tan ibadetleri kabul etmesini dilemiştir. Onlar nesillerinin müslüman bir ümmet olması için dua etmişlerdir.","highlightWords":["Kabe'nin temellerini","müslüman bir ümmet"]},{"label":"Kıble Bilinci","text":"Doğu da batı da Allah'a aittir ve O'nun rahmeti her yeri kuşatmıştır. Mescitlerin korunması ve Allah'ın adının oralarda anılması büyük bir sorumluluktur.","highlightWords":["Allah'a aittir","Mescitlerin korunması"]},{"label":"İman ve Teslimiyet","text":"Hz. İbrahim, Rabbine teslim olmuş ve bu teslimiyeti nesline de miras bırakmıştır. Müslümanlar, Allah'a ve gönderdiği elçilere iman ederek O'nun yolundan ayrılmamalıdır.","highlightWords":["teslim olmuş","teslimiyeti"]}]}],"comparisonTable":{"title":"Kur'an Okuma Yöntemlerinin Karşılaştırılması","headers":["Ölçüt","Tertil ile Okuma","Hızlı Okuma (Hadr)"],"rows":[["Okuma Hızı","Harflerin hakkı verilerek ağır ve tane tane okunur.","Tecvit kurallarına uyularak seri bir şekilde okunur."],["Temel Amaç","Ayetlerin anlamını kavramak ve kalbe sindirmektir.","Hafızlık pekiştirmek veya hatim indirmektir."],["Mahreç Vurgusu","Her bir harfin çıkış yeri azami titizlikle seslendirilir.","Kurallardan ödün vermeden akıcı bir üslup izlenir."]]},"criticalPoints":[{"title":"Tertil ve Tecvit İlişkisi","description":"Tertil sadece yavaş okumak değil, aynı zamanda mahreç ve tecvit kurallarına tam anlamıyla riayet ederek okumaktır."},{"title":"Abdest ve Kur'an Okuma","description":"Kur'an-ı Kerim'e saygı göstermek amacıyla yüzünden okuma çalışmalarına abdestli bir şekilde başlanması tavsiye edilir."},{"title":"Grup Çalışmalarında Yardımlaşma","description":"Hata yapan arkadaşları eleştirmek yerine, yapıcı ve nazik ifadelerle uyarmak öğrenmeyi olumlu yönde destekler."},{"title":"Öz Değerlendirmenin Amacı","description":"Kontrol listeleri ve formlar, öğrencinin kendi eksiklerini fark edip gelecekteki çalışmalarını planlamasını sağlar."}],"notebookNotes":[{"groupTitle":"Kur'an Okuma Esasları","points":["Kur'an-ı Kerim abdestli olarak ve euzübesmele çekilerek okunmalıdır.","Ayetler okunurken harflerin mahreçlerine ve tecvit kurallarına dikkat edilmelidir.","Okuma sırasında hatalar yapıcı bir dille düzeltilmelidir."]},{"groupTitle":"Tertil Kavramı","points":["Tertil, Kur'an'ı harflerin çıkış bölgelerine dikkat ederek ağır ağır okumaktır.","Tertil üzere okumak ayetlerin anlamının daha iyi anlaşılmasını sağlar."]},{"groupTitle":"Etkinlik Sorumlulukları","points":["Arkadaşların okuyuşu kitaptan takip edilmeli ve hatalar yapıcı bir dille düzeltilmelidir.","Yüzünden okuma çalışmalarında sabırlı ve kararlı olmak başarıyı getirir.","Grup değerlendirme formları öğrenme sürecini takip etmeye yardımcı olur."]}],"footerQuote":"Kur'an-ı Kerim'i tertil ile okumak ilahi mesajı anlamanın ve kalbi huzura kavuşturmanın en güzel yoludur."}</script>
+</body>
+</html>

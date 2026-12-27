@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1. Tenvin ve Sakin Nunun Hâlleri: İzhar, İhfa ve İklap — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 6. Sınıf<br/>Kur&#39;an-ı Kerim</div>
+      <div class="title-area">
+        <div class="title-banner">1. Tenvin ve Sakin Nunun Hâlleri: İzhar, İhfa ve İklap</div>
+        <div class="subtitle-banner">✨ Kur&#39;an-ı Kerim okurken uygulanan tecvit kurallarından izhar, ihfa ve iklabın temel esasları.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Kur&#39;an Tilaveti:</strong> “Kur&#39;an&#39;ı ağır ağır, tertil ile oku.” <em>(Müzzemmil Suresi, 4. ayet.)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">10 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Sakin Nun</span>
+                <div><mark>Cezimli olan nûn harfine sakin nun denir</mark> ve kelime içinde hareketsiz olarak bulunur.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Tenvin</span>
+                <div>İsimlerin sonuna gelen <mark>iki üstün, iki esre ve iki ötre</mark> seslerine tenvin adı verilir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Tecvit</span>
+                <div>Kur&#39;an-ı Kerim&#39;i <mark>harflerin mahreçlerine ve kurallarına uyarak</mark> güzel okuma ilmidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">İzhar</span>
+                <div>Sözlükte açıklamak ve belli etmek demektir; tecvitte ise <mark>sakin nun veya tenvini gizlemeden açıkça okumaktır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">İzhar Harfleri</span>
+                <div><mark>Boğaz harfleri olan</mark> hemze, he, ay, ha, hı ve gayn harfleridir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">İhfa</span>
+                <div>Sözlükte <mark>örtmek ve gizlemek anlamına gelir</mark>; tecvitte sakin nun veya tenvin sesini gizleyerek okumaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Gunne</span>
+                <div><mark>Genizden ve burundan gelen</mark>, inleme sesine benzer özel ses tonuna gunne denir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">İklap</span>
+                <div>Sözlükte çevirmek ve döndürmek demektir; sakin nun veya tenvini <mark>mim harfine çevirerek okumaktır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">İklap Harfi</span>
+                <div>İklap kuralının oluşmasını sağlayan <mark>tek harf bâ harfidir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Elif Miktarı</span>
+                <div><mark>Bir parmağı kaldıracak veya indirecek kadar</mark> olan kısa süre ölçüsüne denir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Tecvit ve Temel Kavramlar</div>
+        <p class="sec-sub">Kur&#39;an okurken uyulan kuralların temeli olan sakin nun ve tenvin hâlleri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Sakin Nun ve Tenvin:</strong> Kur&#39;an-ı Kerim tilavetinde kelime sonlarındaki ses uyumları ve kurallar <mark>tecvit ilmiyle incelenir</mark>. <mark>Cezimli nun</mark> ile iki üstün, iki esre ve iki ötre sesleri tecvit kurallarının temelini oluşturur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Tecvit Kurallarının Çeşitleri:</strong> Tenvin veya sakin nundan sonra herhangi bir harf geldiğinde <mark>farklı tecvit kuralları</mark> meydana gelir. Bu kurallar arasında <mark>izhar, ihfa, iklap</mark> ve idgam çeşitleri yer alır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Kuralların Uygulanması:</strong> Kur&#39;an&#39;ı <mark>doğru ve güzel okuyabilmek</mark> için bu kuralların <mark>mahreçlerine dikkat etmek</mark> gerekir. Harflerin çıkış yerlerine uyularak yapılan okuyuşlar mananın bozulmasını önler.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Tilavette Ahenk:</strong> <mark>Tecvit kurallarına uygun</mark> okunan Kur&#39;an-ı Kerim dinleyene huzur verir ve mananın anlaşılmasını kolaylaştırır. Gunneli okuyuşlar okuyuşa <mark>ayrı bir estetik ve ahenk</mark> katar.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. İzhar Kuralı ve Özellikleri</div>
+        <p class="sec-sub">Sakin nun ve tenvinin açıkça okunduğu izhar kuralının incelenmesi.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>İzharın Sözlük Anlamı:</strong> İzhar kelimesi sözlükte <mark>bir şeyi açıklamak</mark>, açıktan okumak ve iki harfin arasını ayırmak demektir. Tecvit ilminde ise harfi mahreciyle <mark>açıkça okumak</mark> anlamına gelir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>İzhar Harfleri:</strong> Tenvin ya da sakin nundan sonra <mark>izhar harflerinden biri gelirse</mark> izhar kuralı oluşur. Bu harfler <mark>boğaz bölgesinden çıkan</mark> hemze, he, ay, ha, hı ve gayn harfleridir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Uygulama Hükmü:</strong> İzhar kuralında sakin nun ve tenvindeki n sesi <mark>herhangi bir gizleme yapılmadan</mark> açıkça seslendirilir. Tenvin veya sakin nundan sonra bu harflerin gelmesi durumunda <mark>izhar uygulamak vaciptir</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Kelime İçi ve Arası:</strong> İzhar kuralı <mark>iki kelime arasında</mark> oluşabileceği gibi <mark>tek kelime içerisinde</mark> de meydana gelebilir. Bir kelimede sakin nundan sonra izhar harfi bulunursa yine izhar kuralı uygulanır.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. İhfa Kuralı ve Gunne</div>
+        <p class="sec-sub">Sakin nun ve tenvin sesinin gizlenerek okunduğu ihfa kuralı.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>İhfanın Anlamı:</strong> İhfa kelimesi sözlükte <mark>örtmek ve gizlemek</mark> anlamlarına gelmektedir. Tecvit ilminde ise sakin nun veya tenvinden sonra ihfa harfleri geldiğinde <mark>sesin gizlenerek okunmasıdır</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Gunne Uygulaması:</strong> İhfanın olduğu yerde n sesi gizlenerek genizden ve burundan gelen bir sesle okunur. Bu ses özelliğine <mark>gunne denir</mark> ve gunneli okuyuş tilavete ayrı bir ahenk katar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Süre Ölçüsü:</strong> İhfa kuralında n sesi açıkça okunmaz ve <mark>sadece gunne yapılır</mark>. Bu okuyuş sırasında ses <mark>bir buçuk elif miktarı</mark> tutularak uzatılır ve kuralın uygulanması vaciptir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>İhfa Harfleri:</strong> Sakin nun veya tenvinden sonra gelen <mark>belirli ünsüz harfler</mark> ihfa kuralını meydana getirir. Okuyuş sırasında dil ile damak arasında <mark>hafif bir boşluk bırakılarak</mark> ses çıkarılır.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. İklap Kuralı ve Uygulanışı</div>
+        <p class="sec-sub">Sakin nun ve tenvinin mim harfine dönüştürüldüğü iklap kuralı.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>İklabın Anlamı:</strong> İklap kelimesi sözlükte <mark>çevirmek ve döndürmek</mark> anlamlarına gelmektedir. Tenvin veya sakin nundan sonra iklap harfi geldiğinde <mark>sesin değiştirilerek okunmasıdır</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>İklap Harfi:</strong> Tenvin ya da sakin nundan sonra <mark>sadece bâ harfi</mark> gelirse iklap kuralı oluşur. Bu kuralda sakin nun veya tenvindeki n sesi tam olarak <mark>mim harfinin sesine dönüştürülür</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Gunneli Okunuş:</strong> İklap kuralında ses genizden çıkarılırken mim harfi <mark>bir buçuk elif miktarı tutularak</mark> okunur. İklabın okunmasında da <mark>gunne uygulanır</mark> ve kuralın hükmü vaciptir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Oluşum Yerleri:</strong> İklap kuralı hem sakin nun ile hem de tenvin ile <mark>iki kelime arasında</mark> gerçekleşebilir. Ayrıca sakin nundan hemen sonra bâ harfi <mark>aynı kelime içerisinde</mark> de bulunabilir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Tecvit Kurallarının Karşılaştırılması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Ölçüt</th><th>İzhar</th><th>İhfa</th><th>İklap</th></tr></thead>
+              <tbody><tr><td>Sözlük Anlamı</td><td>Bir şeyi açıklamak ve açıkça okumak demektir.</td><td>Örtmek ve gizlemek anlamlarına gelmektedir.</td><td>Çevirmek ve döndürmek demektir.</td></tr><tr><td>Temel Özellik</td><td>Sakin nun ve tenvin sesi açıkça okunur.</td><td>Sakin nun ve tenvin sesi gizlenerek okunur.</td><td>Sakin nun ve tenvin mim harfine dönüştürülür.</td></tr><tr><td>Gunne Durumu</td><td>Gunne yapılmaz, harf mahrecinden açıkça okunur.</td><td>Gunne yapılarak bir buçuk elif tutulur.</td><td>Gunneli okunur ve bir buçuk elif tutulur.</td></tr><tr><td>Uygulama Hükmü</td><td>Uygulanması vacip olan temel tecvit kuralıdır.</td><td>Uygulanması vacip olan önemli bir kuraldır.</td><td>Uygulanması vacip olan kurallar arasındadır.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>İzhar ile İhfanın Farkı:</strong> İzharda sakin nun ve tenvin sesleri boğaz harfleri yanında açıkça okunurken, ihfada ses gizlenerek gunne ile seslendirilir.</div><div class="trap-card"><strong>İklap Harfinin Tekliği:</strong> İklap kuralının oluşması için sakin nun veya tenvinden sonra sadece bâ harfinin gelmesi gerekir ve n sesi mim harfine dönüşür.</div><div class="trap-card"><strong>Gunne Süresi Ölçüsü:</strong> İhfa ve iklap kurallarında ses genizden çıkarılırken bir buçuk elif miktarı kadar tutulur, izharda ise bu uzatma yapılmaz.</div><div class="trap-card"><strong>Kelime İçi ve Arası Durumu:</strong> İzhar, ihfa ve iklap kuralları hem iki kelime arasında ayrı ayrı kelimelerde hem de bazı durumlarda tek kelime içinde oluşabilir.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Kur&#39;an-ı Kerim&#39;i tecvit kurallarına uyarak okumak, onun hikmetini anlamamızı kolaylaştırır.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"6. Sınıf","courseTitle":"Kur'an-ı Kerim","unitTitle":"4. KUR'AN-I KERİM'İ OKUYORUM","title":"1. Tenvin ve Sakin Nunun Hâlleri: İzhar, İhfa ve İklap","subtitle":"Kur'an-ı Kerim okurken uygulanan tecvit kurallarından izhar, ihfa ve iklabın temel esasları.","mottoOrQuote":{"label":"Kur'an Tilaveti","text":"Kur'an'ı ağır ağır, tertil ile oku.","source":"Müzzemmil Suresi, 4. ayet."}},"concepts":[{"term":"Sakin Nun","definition":"Cezimli olan nûn harfine sakin nun denir ve kelime içinde hareketsiz olarak bulunur.","highlightKeyword":"cezimli olan nûn harfine sakin nun denir","color":"amber"},{"term":"Tenvin","definition":"İsimlerin sonuna gelen iki üstün, iki esre ve iki ötre seslerine tenvin adı verilir.","highlightKeyword":"iki üstün, iki esre ve iki ötre","color":"emerald"},{"term":"Tecvit","definition":"Kur'an-ı Kerim'i harflerin mahreçlerine ve kurallarına uyarak güzel okuma ilmidir.","highlightKeyword":"harflerin mahreçlerine ve kurallarına uyarak","color":"sky"},{"term":"İzhar","definition":"Sözlükte açıklamak ve belli etmek demektir; tecvitte ise sakin nun veya tenvini gizlemeden açıkça okumaktır.","highlightKeyword":"sakin nun veya tenvini gizlemeden açıkça okumaktır","color":"rose"},{"term":"İzhar Harfleri","definition":"Boğaz harfleri olan hemze, he, ay, ha, hı ve gayn harfleridir.","highlightKeyword":"boğaz harfleri olan","color":"violet"},{"term":"İhfa","definition":"Sözlükte örtmek ve gizlemek anlamına gelir; tecvitte sakin nun veya tenvin sesini gizleyerek okumaktır.","highlightKeyword":"örtmek ve gizlemek anlamına gelir","color":"orange"},{"term":"Gunne","definition":"Genizden ve burundan gelen, inleme sesine benzer özel ses tonuna gunne denir.","highlightKeyword":"Genizden ve burundan gelen","color":"amber"},{"term":"İklap","definition":"Sözlükte çevirmek ve döndürmek demektir; sakin nun veya tenvini mim harfine çevirerek okumaktır.","highlightKeyword":"mim harfine çevirerek okumaktır","color":"emerald"},{"term":"İklap Harfi","definition":"İklap kuralının oluşmasını sağlayan tek harf bâ harfidir.","highlightKeyword":"tek harf bâ harfidir","color":"sky"},{"term":"Elif Miktarı","definition":"Bir parmağı kaldıracak veya indirecek kadar olan kısa süre ölçüsüne denir.","highlightKeyword":"bir parmağı kaldıracak veya indirecek kadar","color":"rose"}],"sections":[{"title":"1. Tecvit ve Temel Kavramlar","subtitle":"Kur'an okurken uyulan kuralların temeli olan sakin nun ve tenvin hâlleri.","themeColor":"sky","items":[{"label":"Sakin Nun ve Tenvin","text":"Kur'an-ı Kerim tilavetinde kelime sonlarındaki ses uyumları ve kurallar tecvit ilmiyle incelenir. Cezimli nun ile iki üstün, iki esre ve iki ötre sesleri tecvit kurallarının temelini oluşturur.","highlightWords":["tecvit ilmiyle incelenir","Cezimli nun"]},{"label":"Tecvit Kurallarının Çeşitleri","text":"Tenvin veya sakin nundan sonra herhangi bir harf geldiğinde farklı tecvit kuralları meydana gelir. Bu kurallar arasında izhar, ihfa, iklap ve idgam çeşitleri yer alır.","highlightWords":["farklı tecvit kuralları","izhar, ihfa, iklap"]},{"label":"Kuralların Uygulanması","text":"Kur'an'ı doğru ve güzel okuyabilmek için bu kuralların mahreçlerine dikkat etmek gerekir. Harflerin çıkış yerlerine uyularak yapılan okuyuşlar mananın bozulmasını önler.","highlightWords":["doğru ve güzel okuyabilmek","mahreçlerine dikkat etmek"]},{"label":"Tilavette Ahenk","text":"Tecvit kurallarına uygun okunan Kur'an-ı Kerim dinleyene huzur verir ve mananın anlaşılmasını kolaylaştırır. Gunneli okuyuşlar okuyuşa ayrı bir estetik ve ahenk katar.","highlightWords":["Tecvit kurallarına uygun","ayrı bir estetik ve ahenk"]}]},{"title":"2. İzhar Kuralı ve Özellikleri","subtitle":"Sakin nun ve tenvinin açıkça okunduğu izhar kuralının incelenmesi.","themeColor":"rose","items":[{"label":"İzharın Sözlük Anlamı","text":"İzhar kelimesi sözlükte bir şeyi açıklamak, açıktan okumak ve iki harfin arasını ayırmak demektir. Tecvit ilminde ise harfi mahreciyle açıkça okumak anlamına gelir.","highlightWords":["bir şeyi açıklamak","açıkça okumak"]},{"label":"İzhar Harfleri","text":"Tenvin ya da sakin nundan sonra izhar harflerinden biri gelirse izhar kuralı oluşur. Bu harfler boğaz bölgesinden çıkan hemze, he, ay, ha, hı ve gayn harfleridir.","highlightWords":["izhar harflerinden biri gelirse","boğaz bölgesinden çıkan"]},{"label":"Uygulama Hükmü","text":"İzhar kuralında sakin nun ve tenvindeki n sesi herhangi bir gizleme yapılmadan açıkça seslendirilir. Tenvin veya sakin nundan sonra bu harflerin gelmesi durumunda izhar uygulamak vaciptir.","highlightWords":["herhangi bir gizleme yapılmadan","izhar uygulamak vaciptir"]},{"label":"Kelime İçi ve Arası","text":"İzhar kuralı iki kelime arasında oluşabileceği gibi tek kelime içerisinde de meydana gelebilir. Bir kelimede sakin nundan sonra izhar harfi bulunursa yine izhar kuralı uygulanır.","highlightWords":["iki kelime arasında","tek kelime içerisinde"]}]},{"title":"3. İhfa Kuralı ve Gunne","subtitle":"Sakin nun ve tenvin sesinin gizlenerek okunduğu ihfa kuralı.","themeColor":"violet","items":[{"label":"İhfanın Anlamı","text":"İhfa kelimesi sözlükte örtmek ve gizlemek anlamlarına gelmektedir. Tecvit ilminde ise sakin nun veya tenvinden sonra ihfa harfleri geldiğinde sesin gizlenerek okunmasıdır.","highlightWords":["örtmek ve gizlemek","sesin gizlenerek okunmasıdır"]},{"label":"Gunne Uygulaması","text":"İhfanın olduğu yerde n sesi gizlenerek genizden ve burundan gelen bir sesle okunur. Bu ses özelliğine gunne denir ve gunneli okuyuş tilavete ayrı bir ahenk katar.","highlightWords":["gunne denir"]},{"label":"Süre Ölçüsü","text":"İhfa kuralında n sesi açıkça okunmaz ve sadece gunne yapılır. Bu okuyuş sırasında ses bir buçuk elif miktarı tutularak uzatılır ve kuralın uygulanması vaciptir.","highlightWords":["sadece gunne yapılır","bir buçuk elif miktarı"]},{"label":"İhfa Harfleri","text":"Sakin nun veya tenvinden sonra gelen belirli ünsüz harfler ihfa kuralını meydana getirir. Okuyuş sırasında dil ile damak arasında hafif bir boşluk bırakılarak ses çıkarılır.","highlightWords":["belirli ünsüz harfler","hafif bir boşluk bırakılarak"]}]},{"title":"4. İklap Kuralı ve Uygulanışı","subtitle":"Sakin nun ve tenvinin mim harfine dönüştürüldüğü iklap kuralı.","themeColor":"amber","items":[{"label":"İklabın Anlamı","text":"İklap kelimesi sözlükte çevirmek ve döndürmek anlamlarına gelmektedir. Tenvin veya sakin nundan sonra iklap harfi geldiğinde sesin değiştirilerek okunmasıdır.","highlightWords":["çevirmek ve döndürmek","sesin değiştirilerek okunmasıdır"]},{"label":"İklap Harfi","text":"Tenvin ya da sakin nundan sonra sadece bâ harfi gelirse iklap kuralı oluşur. Bu kuralda sakin nun veya tenvindeki n sesi tam olarak mim harfinin sesine dönüştürülür.","highlightWords":["sadece bâ harfi","mim harfinin sesine dönüştürülür"]},{"label":"Gunneli Okunuş","text":"İklap kuralında ses genizden çıkarılırken mim harfi bir buçuk elif miktarı tutularak okunur. İklabın okunmasında da gunne uygulanır ve kuralın hükmü vaciptir.","highlightWords":["bir buçuk elif miktarı tutularak","gunne uygulanır"]},{"label":"Oluşum Yerleri","text":"İklap kuralı hem sakin nun ile hem de tenvin ile iki kelime arasında gerçekleşebilir. Ayrıca sakin nundan hemen sonra bâ harfi aynı kelime içerisinde de bulunabilir.","highlightWords":["iki kelime arasında","aynı kelime içerisinde"]}]}],"comparisonTable":{"title":"Tecvit Kurallarının Karşılaştırılması","headers":["Ölçüt","İzhar","İhfa","İklap"],"rows":[["Sözlük Anlamı","Bir şeyi açıklamak ve açıkça okumak demektir.","Örtmek ve gizlemek anlamlarına gelmektedir.","Çevirmek ve döndürmek demektir."],["Temel Özellik","Sakin nun ve tenvin sesi açıkça okunur.","Sakin nun ve tenvin sesi gizlenerek okunur.","Sakin nun ve tenvin mim harfine dönüştürülür."],["Gunne Durumu","Gunne yapılmaz, harf mahrecinden açıkça okunur.","Gunne yapılarak bir buçuk elif tutulur.","Gunneli okunur ve bir buçuk elif tutulur."],["Uygulama Hükmü","Uygulanması vacip olan temel tecvit kuralıdır.","Uygulanması vacip olan önemli bir kuraldır.","Uygulanması vacip olan kurallar arasındadır."]]},"criticalPoints":[{"title":"İzhar ile İhfanın Farkı","description":"İzharda sakin nun ve tenvin sesleri boğaz harfleri yanında açıkça okunurken, ihfada ses gizlenerek gunne ile seslendirilir."},{"title":"İklap Harfinin Tekliği","description":"İklap kuralının oluşması için sakin nun veya tenvinden sonra sadece bâ harfinin gelmesi gerekir ve n sesi mim harfine dönüşür."},{"title":"Gunne Süresi Ölçüsü","description":"İhfa ve iklap kurallarında ses genizden çıkarılırken bir buçuk elif miktarı kadar tutulur, izharda ise bu uzatma yapılmaz."},{"title":"Kelime İçi ve Arası Durumu","description":"İzhar, ihfa ve iklap kuralları hem iki kelime arasında ayrı ayrı kelimelerde hem de bazı durumlarda tek kelime içinde oluşabilir."}],"notebookNotes":[{"groupTitle":"Tecvit ve Sakin Nun Temelleri","points":["Cezimli nuna sakin nun, kelime sonundaki iki üstün, esre ve ötreye ise tenvin denir.","Tecvit kuralları Kur'an-ı Kerim'i hatasız ve güzel okumak için öğrenilir."]},{"groupTitle":"İzhar Kuralı Özeti","points":["Sakin nun veya tenvinden sonra boğaz harfleri gelirse izhar kuralı oluşur.","İzhar kuralında n sesi gizlenmeden ve gunne yapılmadan açıkça okunur."]},{"groupTitle":"İhfa ve Gunne Kuralları","points":["İhfa harfleri geldiğinde sakin nun veya tenvin sesi gizlenerek okunur.","İhfa okuyuşunda genizden ses çıkarılarak bir buçuk elif miktarı tutulur."]},{"groupTitle":"İklap Kuralı Esasları","points":["Sakin nun veya tenvinden sonra bâ harfi gelirse iklap kuralı meydana gelir.","İklapta n sesi mim harfine dönüştürülür ve gunneli olarak okunur."]}],"footerQuote":"Kur'an-ı Kerim'i tecvit kurallarına uyarak okumak, onun hikmetini anlamamızı kolaylaştırır."}</script>
+</body>
+</html>

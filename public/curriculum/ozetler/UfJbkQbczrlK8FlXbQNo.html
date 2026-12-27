@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3. Çalışma Hayatı ve Peygamberimiz — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 8. Sınıf<br/>Peygamberimizin Hayatı</div>
+      <div class="title-area">
+        <div class="title-banner">3. Çalışma Hayatı ve Peygamberimiz</div>
+        <div class="subtitle-banner">✨ Peygamberimizin toplumsal sorunların çözümündeki örnek önderliği, adalet anlayışı ve sosyal hayatı düzenleyen ilkeleri.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Kardeşlik ve Yardımlaşma:</strong> “Müminler ancak kardeştirler. Öyleyse kardeşlerinizin arasını düzeltin. Allah’a karşı gelmekten sakının ki size merhamet edilsin.” <em>(Hucurat suresi, 10. ayet.)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">10 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Mescid-i Nebevi</span>
+                <div>Peygamberimizin Medine&#39;ye hicretten sonra inşa ettiği, ibadethane olmanın yanı sıra <mark>toplumsal hayatın merkezi</mark> olan mübarek mekandır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Suffe</span>
+                <div>Mescid-i Nebevi&#39;nin bir bölümünü oluşturan ve <mark>eğitim faaliyetlerinin yürütüldüğü</mark> ilk İslam okulu işlevi gören alandır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Zekât</span>
+                <div>Dinen zengin sayılan Müslümanların mal ve paralarının belli bir miktarını her yıl <mark>ihtiyaç sahiplerine vermesini</mark> öngören farz ibadettir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">İnfak</span>
+                <div>Müslümanın Allah&#39;ın rızasını kazanmak amacıyla kendi servetinden <mark>ihtiyaç sahiplerine harcama</mark> yapması ve bağışta bulunmasıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Sadaka</span>
+                <div>Allah rızası için yapılan her türlü <mark>maddi ve manevi iyilik</mark>, yardım ve güzel davranışların genel adıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Muhacir</span>
+                <div>Müslüman oldukları için Mekke&#39;deki baskılardan kaçarak <mark>Medine&#39;ye göç eden</mark> fedakâr Müslümanlardır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Ensar</span>
+                <div>Mekke&#39;den gelen muhacir kardeşlerine evlerini ve imkanlarını açarak onlara yardım eden <mark>Medineli Müslümanlardır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Kan Davası</span>
+                <div>Cahiliye Dönemi&#39;nde <mark>kabileler arasında yaşanan</mark> intikam alama çatışmalarını ve düşmanlıkları ifade eden toplumsal yaradır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Veda Hutbesi</span>
+                <div>Peygamberimizin vefatından kısa süre önce hac esnasında irat ettiği, <mark>evrensel insan hakları</mark> ve kadın haklarını vurgulayan son hutbesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">İstişare</span>
+                <div>Önemli kararlar alınırken konu hakkında bilgisi olan kişilere danışmak ve <mark>ortak akılla hareket etmek</mark> demektir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Sosyal Sorunların Çözümünde Peygamberimizin Yolu</div>
+        <p class="sec-sub">Mescid-i Nebevi merkezli toplumsal yapı ve sorunların çözüm ilkeleri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Kur&#39;an ve Sünnet Temeli:</strong> Toplumsal hayatta <mark>çeşitli sorunların ortaya çıkması</mark> gayet normaldir. Müslümanlar karşılaştıkları bu sıkıntıları <mark>Kur’an-ı Kerim ve sünnete göre</mark> çözerler.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Mescid-i Nebevi&#39;nin Rolü:</strong> Peygamberimiz Medine&#39;ye hicretten sonra <mark>ilk iş olarak</mark> bir mescit inşa etmiştir. Bu mescit sadece ibadethane değil, <mark>toplumsal hayatın merkezi olmuştur</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Eğitim ve Suffe Okulu:</strong> Mescidin bir bölümünü oluşturan Suffe bölümü <mark>okul işlevi görmüştür</mark>. Hz. Peygamber’in burada yetiştirdiği <mark>pek çok sahabi topluma hizmet etmiştir</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Çok Yönlü İşlevler:</strong> Mescid-i Nebevi ibadet, eğitim, mahkeme, şifahane ve <mark>yönetim merkezi olarak</mark> hizmet vermiştir. Ayrıca konukların ağırlandığı bir <mark>misafirhane olmuştur</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">5</div>
+                <div class="list-content"><strong>Vahiy Kaynaklı Çözümler:</strong> Peygamberimiz yoksulluk ve aile içi anlaşmazlık gibi toplumsal sorunlara çözümler getirmiştir. Bu çözümlerdeki ilke ve yöntemler vahiy kaynaklıdır.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Yoksulluğun Çözümü ve Yardımlaşma</div>
+        <p class="sec-sub">Ekonomik dengesizliklerin giderilmesi ve zekât ibadetinin önemi.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Gelir Dengesizliği:</strong> <mark>Gelir dengesizliği ve yoksulluk</mark> her toplumda görülebilen temel sorunlardandır. İslam dini ekonomik hayata dair adil ilkeler belirlemiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Yardımlaşma Kurumları:</strong> Dinimiz <mark>zekât, infak ve sadaka</mark> gibi ibadetlerle toplumsal yardımlaşmayı emretmiştir. Bu ibadetler gelir dengesizliğini ve yoksulluk sorununu çözmeyi amaçlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Zekâtın Tanımı ve Amacı:</strong> Zekât ibadeti <mark>dinen zengin sayılan</mark> kişilerin mallarının belli miktarını vermesidir. Kur&#39;an&#39;da yoksulların zenginlerin mallarındaki hakkı olarak tanımlanmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Muaz Bin Cebel&#39;e Talimat:</strong> Peygamberimiz zekât emrini uygulamış ve Yemen&#39;e vali gönderdiği Muaz bin Cebel&#39;e zekâtın zenginlerden alınıp fakirlere dağıtılacağını bildirmiştir.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Kişiler ve Gruplar Arasındaki Anlaşmazlıkların Çözümü</div>
+        <p class="sec-sub">Kardeşlik bilinci, küslerin barıştırılması ve toplumsal huzur.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Kardeşlik Anlayışı:</strong> İslam, kişinin çevresiyle <mark>barış içinde yaşamasını</mark> amaçlar ve müminlerin kardeş olduğunu bildirir. Peygamberimiz anlaşmazlıklarda kardeşlik esasıyla hareket etmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Küsleri Barıştırmak:</strong> Peygamberimiz bir Müslümanın din kardeşine <mark>üç günden fazla küs durması</mark>nı yasaklamıştır. İnsanların arasını bulmaya çalışmak büyük bir sevap olarak bildirilmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Zedeleyici Davranışlar:</strong> Dinimiz insan arasındaki sevgiyi zedeleyen alay etmek ve <mark>dedikodu yapmak</mark> gibi davranışları yasaklamıştır. Peygamberimiz tartışmaya girmemeyi tavsiye etmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Güzel Davranışları Teşvik:</strong> Peygamberimiz <mark>selamlaşmak, hediyeleşmek</mark> ve <mark>hasta ziyaretinde bulunmak</mark> gibi güzel davranışları teşvik etmiştir. Kendisi de bu konuda en güzel örnek olmuştur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">5</div>
+                <div class="list-content"><strong>Medine Sözleşmesi:</strong> Peygamberimiz Medine&#39;de <mark>muhacir ile ensarı kardeş</mark> ilan etmiştir. Ayrıca müşrikler ve Yahudilerle sözleşme yaparak kendisini hakem kabul ettirmiştir.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Eşler Arasındaki Sorunların Çözümü ve Aile Hayatı</div>
+        <p class="sec-sub">Ailenin önemi, kadın hakları ve huzurlu aile yaşantısı.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Ailenin Önemi:</strong> Toplumun en küçük çekirdeği aile kurumudur. İslam aile hayatına büyük bir önem vermiş, Peygamberimiz de <mark>evlenip aile kurmaya teşvik</mark> etmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Kadın Hakları:</strong> İslam, Cahiliye Dönemi&#39;nde haklara sahip olmayan kadınlara sosyal haklarını vermiştir. Peygamberimiz Veda Hutbesi&#39;nde kadın haklarını gözetmeyi emretmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Peygamberimizin Örnekliği:</strong> Hz. Muhammed iyi bir eş olarak görevlerini eksiksiz yapmış, <mark>ev işlerine yardımcı olmuş</mark>tur. Ailesine karşı hep anlayışlı davranmış ve incitmemiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Hakem Yoluyla Çözüm:</strong> Kur&#39;an-ı Kerim&#39;de eşler arasında anlaşmazlık çıktığında ailelerden birer hakem gönderilmesi emredilmiştir. Peygamberimiz de tarafları dinleyerek barıştırmıştır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Mescid-i Nebevi&#39;nin Başlıca İşlevleri</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Faoliyet Alanı</th><th>Açıklaması</th><th>Toplumsal Katkısı</th></tr></thead>
+              <tbody><tr><td>İbadethane</td><td>Müslümanların cemaatle namaz kıldıkları ve ibadet ettikleri ana mekandır.</td><td>Manevi birliği ve Allah bilincini pekiştirir.</td></tr><tr><td>Eğitim (Suffe)</td><td>Sahabelerin ilim öğrendiği ve okul işlevi gören özel bir eğitim alanıdır.</td><td>İslam toplumunun bilinçlenmesini sağlar.</td></tr><tr><td>Yönetim ve Hukuk</td><td>Kararların istişareyle alındığı ve davaların görüldüğü bir merkezdir.</td><td>Adaletin tesisi ve toplumsal düzeni korur.</td></tr><tr><td>Sosyal Destek</td><td>Hasta ve yaralıların tedavi edildiği ve konukların ağırlandığı mekandır.</td><td>Yardımlaşma ve misafirperverliği yaygınlaştırır.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Muhacir ve Ensar Kardeşliği:</strong> Mekke&#39;den Medine&#39;ye göç eden müminler muhacir, onlara kucak açan Medineli Müslümanlar ise ensar olarak adlandırılmıştır.</div><div class="trap-card"><strong>Zekâtın Sosyal Adaletteki Yeri:</strong> Zekât bir lütuf değil, Kur&#39;an&#39;da belirtildiği üzere yoksulların zenginlerin mallarındaki hakkıdır ve toplumda adaleti sağlar.</div><div class="trap-card"><strong>Küs Kalma Sınırı:</strong> Dinimiz bir Müslümanın din kardeşine üç günden fazla küs durmasını yasaklamış ve önce selam vereni övmüştür.</div><div class="trap-card"><strong>Aile İçinde Örnek Davranış:</strong> Peygamberimiz ev işlerinde eşlerine yardımcı olarak aile içi sorumluluklarda ümmetine en güzel rehberliği yapmıştır.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“İslam dini barışı, kardeşliği ve yardımlaşmayı esas alarak toplumda huzurlu bir yapı kurmayı hedefler.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"8. Sınıf","courseTitle":"Peygamberimizin Hayatı","unitTitle":"3. ÜNİTE Peygamberimiz ve Sosyal Hayat","title":"3. Çalışma Hayatı ve Peygamberimiz","subtitle":"Peygamberimizin toplumsal sorunların çözümündeki örnek önderliği, adalet anlayışı ve sosyal hayatı düzenleyen ilkeleri.","mottoOrQuote":{"label":"Kardeşlik ve Yardımlaşma","text":"Müminler ancak kardeştirler. Öyleyse kardeşlerinizin arasını düzeltin. Allah’a karşı gelmekten sakının ki size merhamet edilsin.","source":"Hucurat suresi, 10. ayet."}},"concepts":[{"term":"Mescid-i Nebevi","definition":"Peygamberimizin Medine'ye hicretten sonra inşa ettiği, ibadethane olmanın yanı sıra toplumsal hayatın merkezi olan mübarek mekandır.","highlightKeyword":"toplumsal hayatın merkezi","color":"amber"},{"term":"Suffe","definition":"Mescid-i Nebevi'nin bir bölümünü oluşturan ve eğitim faaliyetlerinin yürütüldüğü ilk İslam okulu işlevi gören alandır.","highlightKeyword":"eğitim faaliyetlerinin yürütüldüğü","color":"emerald"},{"term":"Zekât","definition":"Dinen zengin sayılan Müslümanların mal ve paralarının belli bir miktarını her yıl ihtiyaç sahiplerine vermesini öngören farz ibadettir.","highlightKeyword":"ihtiyaç sahiplerine vermesini","color":"sky"},{"term":"İnfak","definition":"Müslümanın Allah'ın rızasını kazanmak amacıyla kendi servetinden ihtiyaç sahiplerine harcama yapması ve bağışta bulunmasıdır.","highlightKeyword":"ihtiyaç sahiplerine harcama","color":"rose"},{"term":"Sadaka","definition":"Allah rızası için yapılan her türlü maddi ve manevi iyilik, yardım ve güzel davranışların genel adıdır.","highlightKeyword":"maddi ve manevi iyilik","color":"violet"},{"term":"Muhacir","definition":"Müslüman oldukları için Mekke'deki baskılardan kaçarak Medine'ye göç eden fedakâr Müslümanlardır.","highlightKeyword":"Medine'ye göç eden","color":"orange"},{"term":"Ensar","definition":"Mekke'den gelen muhacir kardeşlerine evlerini ve imkanlarını açarak onlara yardım eden Medineli Müslümanlardır.","highlightKeyword":"Medineli Müslümanlardır","color":"amber"},{"term":"Kan Davası","definition":"Cahiliye Dönemi'nde kabileler arasında yaşanan intikam alama çatışmalarını ve düşmanlıkları ifade eden toplumsal yaradır.","highlightKeyword":"kabileler arasında yaşanan","color":"emerald"},{"term":"Veda Hutbesi","definition":"Peygamberimizin vefatından kısa süre önce hac esnasında irat ettiği, evrensel insan hakları ve kadın haklarını vurgulayan son hutbesidir.","highlightKeyword":"evrensel insan hakları","color":"sky"},{"term":"İstişare","definition":"Önemli kararlar alınırken konu hakkında bilgisi olan kişilere danışmak ve ortak akılla hareket etmek demektir.","highlightKeyword":"ortak akılla hareket etmek","color":"rose"}],"sections":[{"title":"1. Sosyal Sorunların Çözümünde Peygamberimizin Yolu","subtitle":"Mescid-i Nebevi merkezli toplumsal yapı ve sorunların çözüm ilkeleri.","themeColor":"sky","items":[{"label":"Kur'an ve Sünnet Temeli","text":"Toplumsal hayatta çeşitli sorunların ortaya çıkması gayet normaldir. Müslümanlar karşılaştıkları bu sıkıntıları Kur’an-ı Kerim ve sünnete göre çözerler.","highlightWords":["çeşitli sorunların ortaya çıkması","Kur’an-ı Kerim ve sünnete göre"]},{"label":"Mescid-i Nebevi'nin Rolü","text":"Peygamberimiz Medine'ye hicretten sonra ilk iş olarak bir mescit inşa etmiştir. Bu mescit sadece ibadethane değil, toplumsal hayatın merkezi olmuştur.","highlightWords":["ilk iş olarak","toplumsal hayatın merkezi olmuştur"]},{"label":"Eğitim ve Suffe Okulu","text":"Mescidin bir bölümünü oluşturan Suffe bölümü okul işlevi görmüştür. Hz. Peygamber’in burada yetiştirdiği pek çok sahabi topluma hizmet etmiştir.","highlightWords":["okul işlevi görmüştür","pek çok sahabi topluma hizmet etmiştir"]},{"label":"Çok Yönlü İşlevler","text":"Mescid-i Nebevi ibadet, eğitim, mahkeme, şifahane ve yönetim merkezi olarak hizmet vermiştir. Ayrıca konukların ağırlandığı bir misafirhane olmuştur.","highlightWords":["yönetim merkezi olarak","misafirhane olmuştur"]},{"label":"Vahiy Kaynaklı Çözümler","text":"Peygamberimiz yoksulluk ve aile içi anlaşmazlık gibi toplumsal sorunlara çözümler getirmiştir. Bu çözümlerdeki ilke ve yöntemler vahiy kaynaklıdır."}]},{"title":"2. Yoksulluğun Çözümü ve Yardımlaşma","subtitle":"Ekonomik dengesizliklerin giderilmesi ve zekât ibadetinin önemi.","themeColor":"rose","items":[{"label":"Gelir Dengesizliği","text":"Gelir dengesizliği ve yoksulluk her toplumda görülebilen temel sorunlardandır. İslam dini ekonomik hayata dair adil ilkeler belirlemiştir.","highlightWords":["Gelir dengesizliği ve yoksulluk"]},{"label":"Yardımlaşma Kurumları","text":"Dinimiz zekât, infak ve sadaka gibi ibadetlerle toplumsal yardımlaşmayı emretmiştir. Bu ibadetler gelir dengesizliğini ve yoksulluk sorununu çözmeyi amaçlar.","highlightWords":["zekât, infak ve sadaka"]},{"label":"Zekâtın Tanımı ve Amacı","text":"Zekât ibadeti dinen zengin sayılan kişilerin mallarının belli miktarını vermesidir. Kur'an'da yoksulların zenginlerin mallarındaki hakkı olarak tanımlanmıştır.","highlightWords":["dinen zengin sayılan"]},{"label":"Muaz Bin Cebel'e Talimat","text":"Peygamberimiz zekât emrini uygulamış ve Yemen'e vali gönderdiği Muaz bin Cebel'e zekâtın zenginlerden alınıp fakirlere dağıtılacağını bildirmiştir."}]},{"title":"3. Kişiler ve Gruplar Arasındaki Anlaşmazlıkların Çözümü","subtitle":"Kardeşlik bilinci, küslerin barıştırılması ve toplumsal huzur.","themeColor":"violet","items":[{"label":"Kardeşlik Anlayışı","text":"İslam, kişinin çevresiyle barış içinde yaşamasını amaçlar ve müminlerin kardeş olduğunu bildirir. Peygamberimiz anlaşmazlıklarda kardeşlik esasıyla hareket etmiştir.","highlightWords":["barış içinde yaşamasını"]},{"label":"Küsleri Barıştırmak","text":"Peygamberimiz bir Müslümanın din kardeşine üç günden fazla küs durmasını yasaklamıştır. İnsanların arasını bulmaya çalışmak büyük bir sevap olarak bildirilmiştir.","highlightWords":["üç günden fazla küs durması","insanların arasını bulmaya çalış"]},{"label":"Zedeleyici Davranışlar","text":"Dinimiz insan arasındaki sevgiyi zedeleyen alay etmek ve dedikodu yapmak gibi davranışları yasaklamıştır. Peygamberimiz tartışmaya girmemeyi tavsiye etmiştir.","highlightWords":["dedikodu yapmak"]},{"label":"Güzel Davranışları Teşvik","text":"Peygamberimiz selamlaşmak, hediyeleşmek ve hasta ziyaretinde bulunmak gibi güzel davranışları teşvik etmiştir. Kendisi de bu konuda en güzel örnek olmuştur.","highlightWords":["selamlaşmak, hediyeleşmek","hasta ziyaretinde bulunmak"]},{"label":"Medine Sözleşmesi","text":"Peygamberimiz Medine'de muhacir ile ensarı kardeş ilan etmiştir. Ayrıca müşrikler ve Yahudilerle sözleşme yaparak kendisini hakem kabul ettirmiştir.","highlightWords":["muhacir ile ensarı kardeş"]}]},{"title":"4. Eşler Arasındaki Sorunların Çözümü ve Aile Hayatı","subtitle":"Ailenin önemi, kadın hakları ve huzurlu aile yaşantısı.","themeColor":"amber","items":[{"label":"Ailenin Önemi","text":"Toplumun en küçük çekirdeği aile kurumudur. İslam aile hayatına büyük bir önem vermiş, Peygamberimiz de evlenip aile kurmaya teşvik etmiştir.","highlightWords":["evlenip aile kurmaya teşvik"]},{"label":"Kadın Hakları","text":"İslam, Cahiliye Dönemi'nde haklara sahip olmayan kadınlara sosyal haklarını vermiştir. Peygamberimiz Veda Hutbesi'nde kadın haklarını gözetmeyi emretmiştir."},{"label":"Peygamberimizin Örnekliği","text":"Hz. Muhammed iyi bir eş olarak görevlerini eksiksiz yapmış, ev işlerine yardımcı olmuştur. Ailesine karşı hep anlayışlı davranmış ve incitmemiştir.","highlightWords":["Ev işlerine yardımcı olmuş"]},{"label":"Hakem Yoluyla Çözüm","text":"Kur'an-ı Kerim'de eşler arasında anlaşmazlık çıktığında ailelerden birer hakem gönderilmesi emredilmiştir. Peygamberimiz de tarafları dinleyerek barıştırmıştır."}]}],"comparisonTable":{"title":"Mescid-i Nebevi'nin Başlıca İşlevleri","headers":["Faoliyet Alanı","Açıklaması","Toplumsal Katkısı"],"rows":[["İbadethane","Müslümanların cemaatle namaz kıldıkları ve ibadet ettikleri ana mekandır.","Manevi birliği ve Allah bilincini pekiştirir."],["Eğitim (Suffe)","Sahabelerin ilim öğrendiği ve okul işlevi gören özel bir eğitim alanıdır.","İslam toplumunun bilinçlenmesini sağlar."],["Yönetim ve Hukuk","Kararların istişareyle alındığı ve davaların görüldüğü bir merkezdir.","Adaletin tesisi ve toplumsal düzeni korur."],["Sosyal Destek","Hasta ve yaralıların tedavi edildiği ve konukların ağırlandığı mekandır.","Yardımlaşma ve misafirperverliği yaygınlaştırır."]]},"criticalPoints":[{"title":"Muhacir ve Ensar Kardeşliği","description":"Mekke'den Medine'ye göç eden müminler muhacir, onlara kucak açan Medineli Müslümanlar ise ensar olarak adlandırılmıştır."},{"title":"Zekâtın Sosyal Adaletteki Yeri","description":"Zekât bir lütuf değil, Kur'an'da belirtildiği üzere yoksulların zenginlerin mallarındaki hakkıdır ve toplumda adaleti sağlar."},{"title":"Küs Kalma Sınırı","description":"Dinimiz bir Müslümanın din kardeşine üç günden fazla küs durmasını yasaklamış ve önce selam vereni övmüştür."},{"title":"Aile İçinde Örnek Davranış","description":"Peygamberimiz ev işlerinde eşlerine yardımcı olarak aile içi sorumluluklarda ümmetine en güzel rehberliği yapmıştır."}],"notebookNotes":[{"groupTitle":"Mescid-i Nebevi ve Sosyal Hayat","points":["Mescid-i Nebevi sadece ibadethane değil, toplumsal hayatın merkezidir.","Mescidin içinde bulunan Suffe okul işlevi görerek ilim yaymıştır.","Mescit yönetim, adalet, eğitim ve sağlık hizmetlerinin yürütüldüğü yerdir."]},{"groupTitle":"Ekonomik Yardımlaşma","points":["İslam dini zekât, infak ve sadaka ile gelir dengesizliğini önlemeyi amaçlar.","Zekât, dinen zengin olanların mallarında yoksulların sahip olduğu hakktır.","Yardımlaşma ibadetleri toplumda sevgi bağlarını güçlendirir ve adaleti sağlar."]},{"groupTitle":"Toplumsal Barış ve Aile","points":["Peygamberimiz küslerin barıştırılmasını ve kardeşlik bağlarının korunmasını istemiştir.","İslam aile hayatına değer vermiş, kadınlara haklarını eksiksiz vermiştir.","Eşler arasındaki sorunlar sevgi, saygı ve istişare yoluyla çözülmelidir."]}],"footerQuote":"İslam dini barışı, kardeşliği ve yardımlaşmayı esas alarak toplumda huzurlu bir yapı kurmayı hedefler."}</script>
+</body>
+</html>

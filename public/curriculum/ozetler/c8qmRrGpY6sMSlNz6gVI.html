@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4. Kureyş Suresi ve Anlamı — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 6. Sınıf<br/>Kur&#39;an-ı Kerim</div>
+      <div class="title-area">
+        <div class="title-banner">4. Kureyş Suresi ve Anlamı</div>
+        <div class="subtitle-banner">✨ Kureyş Suresi&#39;nin nüzul ortamı, ticari hayat, verilen ilahi nimetler ve surenin temel mesajları.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Ayet Meali:</strong> “Kureyş&#39;in güvenliğini, onların kış ve yaz yolculuklarında güvenliğini sağlamak için (Allah lutuflarda bulundu). Onlar da kendilerini besleyip açlıklarını gideren ve her çeşit korkudan emin kılan şu evin rabbine kulluk etsinler.” <em>(Kureyş Suresi, 1-4. ayetler)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">10 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Kureyş Suresi</span>
+                <div>Kur&#39;an-ı Kerim&#39;in <mark>yüz altıncı suresi</mark> olup Mekke&#39;de indirilen ve dört ayetten oluşan bir suredir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Kureyş Kabilesi</span>
+                <div>Hz. Peygamber&#39;in mensup olduğu, İslam&#39;ın tebliğine ilk muhatap olan ve Kur&#39;an&#39;da adı geçen <mark>büyük bir Arap kabilesidir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Mekke</span>
+                <div>Tarım ve hayvancılığa elverişli olmayan, <mark>ticaret yolları üzerinde</mark> kurulmuş kutsal bir şehirdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Yolculuk Güvenliği</span>
+                <div>Kureyşlilerin kışın Şam&#39;a, yazın Yemen&#39;e yaptığı <mark>ticari seyahatlerin emniyet</mark> içinde gerçekleşmesini ifade eder.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Panayır</span>
+                <div>Ukaz, Mecenne ve Zülmecaz gibi Mekke çevresinde kurularak <mark>ticaretin canlanmasına katkı</mark> sağlayan büyük pazarlardır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Kâbe</span>
+                <div>Kureyş kabilesinin bakımını üstlendiği, hac işlerini yönettiği ve ibadet edilen <mark>mukaddes evdir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Ebrehe</span>
+                <div>Yemen&#39;den büyük bir <mark>fil ordusuyla gelerek</mark> Kâbe&#39;ye saldıran ancak Allah&#39;ın yardımıyla bozguna uğratılan komutandır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Kulluk</span>
+                <div>Yüce Allah&#39;ın insanlara verdiği sayısız nimetlere karşılık O&#39;na <mark>ibadet edip şükretmektir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Rızık ve Bereket</span>
+                <div>Allah&#39;ın insanları <mark>açlıktan kurtarıp beslemesini</mark> ve onlara helal kazanç yolları lütfetmesini belirtir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Tilavet</span>
+                <div>Kur&#39;an-ı Kerim ayetlerini harf, hareke ve <mark>mahreç kurallarına dikkat</mark> ederek güzel bir şekilde okumaktır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Kureyş Suresi&#39;nin Kimliği ve Temel Özellikleri</div>
+        <p class="sec-sub">Surenin adı, nüzul yeri, ayet sayısı ve genel muhtevası.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Sure Kimliği:</strong> Kureyş suresi <mark>Mekke&#39;de indirilmiş</mark> olup toplam <mark>dört ayetten oluşan</mark> kısa bir suredir. İsmini surenin ilk ayetinde geçen Kureyş kelimesinden almaktadır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Kur&#39;an&#39;daki Yeri:</strong> Kur&#39;an-ı Kerim sıralamasında <mark>yüz altıncı sırada</mark> yer alan sure, Mekke&#39;de yaşayan <mark>Kureyş kabilesine verilen</mark> ilahi nimetleri konu edinir. Onlardan bu nimetleri veren Allah&#39;a kulluk etmeleri istenir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>İlahi Nimetler:</strong> Surede Allah&#39;ın Kureyş kabilesine sağladığı <mark>ticari kolaylıklar</mark>, güvenlik ve zenginlik gibi <mark>büyük imkânlar</mark> hatırlatılır. İnsanların bu lütuflara karşı şükür bilinciyle hareket etmesi gerektiği vurgulanır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Kureyş Kabilesi:</strong> <mark>Hz. Peygamber&#39;in mensup</mark> olduğu Kureyş kabilesi, İslam&#39;ın tebliğine ilk muhatap olan önemli bir Arap topluluğudur. Bu kabile İslamiyet&#39;ten önce de <mark>Kâbe&#39;nin bakımı</mark> gibi önemli görevleri yürütürdü.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Kureyş Kabilesinin Ekonomik ve Sosyal Hayatı</div>
+        <p class="sec-sub">Ticaret yolları, panayırlar ve kabileler arası ilişkiler.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Ticari Faaliyetler:</strong> Mekke tarım ve hayvancılığa elverişli olmadığı için halkın en önemli <mark>geçim kaynağı ticaretti</mark>. Şehir, Yemen&#39;den Akabe Körfezi&#39;ne uzanan önemli <mark>ticaret yolu üzerinde</mark> bulunuyordu.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Mevsimsel Yolculuklar:</strong> Kureyşliler <mark>kışın Şam&#39;dan Yemen&#39;e</mark>, yazın da Yemen&#39;den Şam&#39;a güvenli bir şekilde <mark>ticaret seyahatleri yaparlardı</mark>. Bu yolculuklar onların ekonomik refah düzeyini artırmaktaydı.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Panayırlar ve Pazar:</strong> Şehrin çevresinde kurulan <mark>Ukaz, Mecenne</mark> ve Zülmecaz gibi panayırlar <mark>ticaretin canlanmasında</mark> büyük rol oynardı. Hac mevsiminde kurulan bu panayırlar sayesinde bölge dışından gelen gıda maddeleri satılırdı.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Dostluk Antlaşmaları:</strong> Kureyşlilerin komşu topluluklarla <mark>dostluk anlaşmaları</mark> kurması kafilelerin ticari hayatlarını <mark>emniyet içinde sürdürmesini</mark> sağladı. Güven ortamı ticaretin kesintisiz devam etmesine zemin hazırladı.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Kâbe ve Fil Olayının Kureyş&#39;e Etkisi</div>
+        <p class="sec-sub">Ebrehe&#39;nin saldırısı ve Kureyş&#39;in kabileler arasındaki saygınlığı.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Kâbe Hizmetleri:</strong> Kureyş kabilesi İslamiyet&#39;ten önce <mark>Kâbe&#39;nin bakımı</mark>, <mark>hac işlerinin yönetimi</mark> ve hacılara su dağıtımı gibi hizmetleri yürütürdü. Bu kutsal görevler onların Arap yarımadasındaki itibarını yükseltirdi.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Ebrehe&#39;nin Saldırısı:</strong> Yemen&#39;den büyük bir <mark>fil ordusuyla gelen</mark> Ebrehe Mekke&#39;ye ve Kâbe&#39;ye saldırmıştı. Ancak Allah&#39;ın yardımıyla bu ordu hezimete uğratılarak <mark>bozguna uğratıldı</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Artan Saygınlık:</strong> Fil olayının mucizevi bir şekilde bertaraf edilmesi Kureyş halkının diğer Arap kabileleri arasındaki <mark>saygınlığını artırdı</mark>. Bu durum onların <mark>ticaret yollarında</mark> daha rahat hareket etmesini sağladı.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Haşimoğulları Kolu:</strong> <mark>Hz. Muhammed</mark> Kureyş kabilesinin Benî Haşim yani <mark>Haşimoğulları koluna</mark> mensuptur. Bu soy birliği İslam&#39;ın ilk yıllarında peygamberimizin toplumsal konumunu yakından ilgilendiriyordu.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Nimetlere Şükür ve Kulluk Bilinci</div>
+        <p class="sec-sub">Allah&#39;ın verdiği güven ve rızık nimetlerine karşı insanın sorumluluğu.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Güven ve Kolaylık:</strong> Yüce Allah Kureyşlilere <mark>can ve mal güvenliği</mark> ile birlikte önemli <mark>ticari kolaylıklar</mark> lütfetmiştir. Bu ilahi lütuflar sayesinde halk korkudan emin bir hayat sürmüştür.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Açlıktan Kurtuluş:</strong> Ayetlerde Allah&#39;ın insanları <mark>besleyip açlıklarını</mark> giderdiği açıkça ifade edilmektedir. Maddi sıkıntıların giderilmesi ve <mark>rızık bolluğu</mark> ilahi rahmetin birer göstergesidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Kulluk Görevi:</strong> Kendilerine bu kadar büyük nimetler verilen Kureyşlilerden sadece Kâbe&#39;nin Rabbi olan <mark>Allah&#39;a kulluk etmeleri</mark> istenmiştir. Nimet sahibi yaratıcıya ibadet etmek insanların en <mark>temel sorumluluğudur</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Hayat Dersleri:</strong> İnsana verilen sağlık, rızık ve huzur gibi her türlü <mark>nimet şükrü</mark> gerektirir. Bireyler sahip oldukları imkânların kıymetini bilerek hayatlarını <mark>erdemli bir şekilde</mark> sürdürmelidir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Kureyş Suresi Karşılaştırma Analizi</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Karşılaştırma Ölçütü</th><th>Kureyş Kabilesinin Durumu</th><th>Surenin Mesajı</th></tr></thead>
+              <tbody><tr><td>Ekonomik Yaşam</td><td>Kış ve yaz seyahatleri ile panayırlar üzerinden ticaret yaparak geçimlerini sağlarlardı.</td><td>Rızkı verenin ve ticareti kolaylaştıranın Allah olduğunu hatırlatır.</td></tr><tr><td>Güvenlik Ortamı</td><td>Komşu kabilelerle yapılan dostluk anlaşmalarıyla seyahat emniyeti elde etmişlerdi.</td><td>Korkulardan emin kılan yüce Rabb&#39;e kulluk etme sorumluluğunu yükler.</td></tr><tr><td>Sosyal Statü</td><td>Kâbe hizmetleri ve Fil olayının etkisiyle Arap kabileleri arasında büyük saygınlıkları vardı.</td><td>Kibirten uzak durup verilen nimetlerin sahibine şükretmeyi öğütler.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Surenin İniş Yeri:</strong> Kureyş suresi Mekke döneminde indirilmiştir ve Mekkî sureler sınıfına girmektedir.</div><div class="trap-card"><strong>Ayet Sayısı:</strong> Sure toplam dört ayetten oluşur ve ezberlenmesi oldukça kolay kısa sureler arasındadır.</div><div class="trap-card"><strong>Kureyş&#39;in Geçimi:</strong> Mekke toprakları tarıma elverişli olmadığı için halkın temel geçim kaynağı ticaret idi.</div><div class="trap-card"><strong>Kulluk Çağrısı:</strong> Surede doğrudan Kâbe&#39;nin Rabbi olan Allah&#39;a ibadet edilmesi ve O&#39;na şükredilmesi emredilir.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Yüce Allah&#39;ın bize lütfettiği sayısız rızık ve güvenlik nimetlerinin kıymetini bilerek her daim O&#39;na şükretmeliyiz.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"6. Sınıf","courseTitle":"Kur'an-ı Kerim","unitTitle":"2. KUR'AN-I KERİM'İ OKUMAYA GİRİŞ","title":"4. Kureyş Suresi ve Anlamı","subtitle":"Kureyş Suresi'nin nüzul ortamı, ticari hayat, verilen ilahi nimetler ve surenin temel mesajları.","mottoOrQuote":{"label":"Ayet Meali","text":"Kureyş'in güvenliğini, onların kış ve yaz yolculuklarında güvenliğini sağlamak için (Allah lutuflarda bulundu). Onlar da kendilerini besleyip açlıklarını gideren ve her çeşit korkudan emin kılan şu evin rabbine kulluk etsinler.","source":"Kureyş Suresi, 1-4. ayetler"}},"concepts":[{"term":"Kureyş Suresi","definition":"Kur'an-ı Kerim'in yüz altıncı suresi olup Mekke'de indirilen ve dört ayetten oluşan bir suredir.","highlightKeyword":"yüz altıncı suresi","color":"amber"},{"term":"Kureyş Kabilesi","definition":"Hz. Peygamber'in mensup olduğu, İslam'ın tebliğine ilk muhatap olan ve Kur'an'da adı geçen büyük bir Arap kabilesidir.","highlightKeyword":"büyük bir Arap kabilesidir","color":"emerald"},{"term":"Mekke","definition":"Tarım ve hayvancılığa elverişli olmayan, ticaret yolları üzerinde kurulmuş kutsal bir şehirdir.","highlightKeyword":"ticaret yolları üzerinde","color":"sky"},{"term":"Yolculuk Güvenliği","definition":"Kureyşlilerin kışın Şam'a, yazın Yemen'e yaptığı ticari seyahatlerin emniyet içinde gerçekleşmesini ifade eder.","highlightKeyword":"ticari seyahatlerin emniyet","color":"rose"},{"term":"Panayır","definition":"Ukaz, Mecenne ve Zülmecaz gibi Mekke çevresinde kurularak ticaretin canlanmasına katkı sağlayan büyük pazarlardır.","highlightKeyword":"ticaretin canlanmasına katkı","color":"violet"},{"term":"Kâbe","definition":"Kureyş kabilesinin bakımını üstlendiği, hac işlerini yönettiği ve ibadet edilen mukaddes evdir.","highlightKeyword":"mukaddes evdir","color":"orange"},{"term":"Ebrehe","definition":"Yemen'den büyük bir fil ordusuyla gelerek Kâbe'ye saldıran ancak Allah'ın yardımıyla bozguna uğratılan komutandır.","highlightKeyword":"fil ordusuyla gelerek","color":"amber"},{"term":"Kulluk","definition":"Yüce Allah'ın insanlara verdiği sayısız nimetlere karşılık O'na ibadet edip şükretmektir.","highlightKeyword":"ibadet edip şükretmektir","color":"emerald"},{"term":"Rızık ve Bereket","definition":"Allah'ın insanları açlıktan kurtarıp beslemesini ve onlara helal kazanç yolları lütfetmesini belirtir.","highlightKeyword":"açlıktan kurtarıp beslemesini","color":"sky"},{"term":"Tilavet","definition":"Kur'an-ı Kerim ayetlerini harf, hareke ve mahreç kurallarına dikkat ederek güzel bir şekilde okumaktır.","highlightKeyword":"mahreç kurallarına dikkat","color":"rose"}],"sections":[{"title":"1. Kureyş Suresi'nin Kimliği ve Temel Özellikleri","subtitle":"Surenin adı, nüzul yeri, ayet sayısı ve genel muhtevası.","themeColor":"sky","items":[{"label":"Sure Kimliği","text":"Kureyş suresi Mekke'de indirilmiş olup toplam dört ayetten oluşan kısa bir suredir. İsmini surenin ilk ayetinde geçen Kureyş kelimesinden almaktadır.","highlightWords":["Mekke'de indirilmiş","dört ayetten oluşan"]},{"label":"Kur'an'daki Yeri","text":"Kur'an-ı Kerim sıralamasında yüz altıncı sırada yer alan sure, Mekke'de yaşayan Kureyş kabilesine verilen ilahi nimetleri konu edinir. Onlardan bu nimetleri veren Allah'a kulluk etmeleri istenir.","highlightWords":["yüz altıncı sırada","Kureyş kabilesine verilen"]},{"label":"İlahi Nimetler","text":"Surede Allah'ın Kureyş kabilesine sağladığı ticari kolaylıklar, güvenlik ve zenginlik gibi büyük imkânlar hatırlatılır. İnsanların bu lütuflara karşı şükür bilinciyle hareket etmesi gerektiği vurgulanır.","highlightWords":["ticari kolaylıklar","büyük imkânlar"]},{"label":"Kureyş Kabilesi","text":"Hz. Peygamber'in mensup olduğu Kureyş kabilesi, İslam'ın tebliğine ilk muhatap olan önemli bir Arap topluluğudur. Bu kabile İslamiyet'ten önce de Kâbe'nin bakımı gibi önemli görevleri yürütürdü.","highlightWords":["Hz. Peygamber'in mensup","Kâbe'nin bakımı"]}]},{"title":"2. Kureyş Kabilesinin Ekonomik ve Sosyal Hayatı","subtitle":"Ticaret yolları, panayırlar ve kabileler arası ilişkiler.","themeColor":"rose","items":[{"label":"Ticari Faaliyetler","text":"Mekke tarım ve hayvancılığa elverişli olmadığı için halkın en önemli geçim kaynağı ticaretti. Şehir, Yemen'den Akabe Körfezi'ne uzanan önemli ticaret yolu üzerinde bulunuyordu.","highlightWords":["geçim kaynağı ticaretti","ticaret yolu üzerinde"]},{"label":"Mevsimsel Yolculuklar","text":"Kureyşliler kışın Şam'dan Yemen'e, yazın da Yemen'den Şam'a güvenli bir şekilde ticaret seyahatleri yaparlardı. Bu yolculuklar onların ekonomik refah düzeyini artırmaktaydı.","highlightWords":["kışın Şam'dan Yemen'e","ticaret seyahatleri yaparlardı"]},{"label":"Panayırlar ve Pazar","text":"Şehrin çevresinde kurulan Ukaz, Mecenne ve Zülmecaz gibi panayırlar ticaretin canlanmasında büyük rol oynardı. Hac mevsiminde kurulan bu panayırlar sayesinde bölge dışından gelen gıda maddeleri satılırdı.","highlightWords":["Ukaz, Mecenne","ticaretin canlanmasında"]},{"label":"Dostluk Antlaşmaları","text":"Kureyşlilerin komşu topluluklarla dostluk anlaşmaları kurması kafilelerin ticari hayatlarını emniyet içinde sürdürmesini sağladı. Güven ortamı ticaretin kesintisiz devam etmesine zemin hazırladı.","highlightWords":["dostluk anlaşmaları","emniyet içinde sürdürmesini"]}]},{"title":"3. Kâbe ve Fil Olayının Kureyş'e Etkisi","subtitle":"Ebrehe'nin saldırısı ve Kureyş'in kabileler arasındaki saygınlığı.","themeColor":"violet","items":[{"label":"Kâbe Hizmetleri","text":"Kureyş kabilesi İslamiyet'ten önce Kâbe'nin bakımı, hac işlerinin yönetimi ve hacılara su dağıtımı gibi hizmetleri yürütürdü. Bu kutsal görevler onların Arap yarımadasındaki itibarını yükseltirdi.","highlightWords":["Kâbe'nin bakımı","hac işlerinin yönetimi"]},{"label":"Ebrehe'nin Saldırısı","text":"Yemen'den büyük bir fil ordusuyla gelen Ebrehe Mekke'ye ve Kâbe'ye saldırmıştı. Ancak Allah'ın yardımıyla bu ordu hezimete uğratılarak bozguna uğratıldı.","highlightWords":["fil ordusuyla gelen","bozguna uğratıldı"]},{"label":"Artan Saygınlık","text":"Fil olayının mucizevi bir şekilde bertaraf edilmesi Kureyş halkının diğer Arap kabileleri arasındaki saygınlığını artırdı. Bu durum onların ticaret yollarında daha rahat hareket etmesini sağladı.","highlightWords":["saygınlığını artırdı","ticaret yollarında"]},{"label":"Haşimoğulları Kolu","text":"Hz. Muhammed Kureyş kabilesinin Benî Haşim yani Haşimoğulları koluna mensuptur. Bu soy birliği İslam'ın ilk yıllarında peygamberimizin toplumsal konumunu yakından ilgilendiriyordu.","highlightWords":["Haşimoğulları koluna","Hz. Muhammed"]}]},{"title":"4. Nimetlere Şükür ve Kulluk Bilinci","subtitle":"Allah'ın verdiği güven ve rızık nimetlerine karşı insanın sorumluluğu.","themeColor":"amber","items":[{"label":"Güven ve Kolaylık","text":"Yüce Allah Kureyşlilere can ve mal güvenliği ile birlikte önemli ticari kolaylıklar lütfetmiştir. Bu ilahi lütuflar sayesinde halk korkudan emin bir hayat sürmüştür.","highlightWords":["can ve mal güvenliği","ticari kolaylıklar"]},{"label":"Açlıktan Kurtuluş","text":"Ayetlerde Allah'ın insanları besleyip açlıklarını giderdiği açıkça ifade edilmektedir. Maddi sıkıntıların giderilmesi ve rızık bolluğu ilahi rahmetin birer göstergesidir.","highlightWords":["besleyip açlıklarını","rızık bolluğu"]},{"label":"Kulluk Görevi","text":"Kendilerine bu kadar büyük nimetler verilen Kureyşlilerden sadece Kâbe'nin Rabbi olan Allah'a kulluk etmeleri istenmiştir. Nimet sahibi yaratıcıya ibadet etmek insanların en temel sorumluluğudur.","highlightWords":["Allah'a kulluk etmeleri","temel sorumluluğudur"]},{"label":"Hayat Dersleri","text":"İnsana verilen sağlık, rızık ve huzur gibi her türlü nimet şükrü gerektirir. Bireyler sahip oldukları imkânların kıymetini bilerek hayatlarını erdemli bir şekilde sürdürmelidir.","highlightWords":["nimet şükrü","erdemli bir şekilde"]}]}],"comparisonTable":{"title":"Kureyş Suresi Karşılaştırma Analizi","headers":["Karşılaştırma Ölçütü","Kureyş Kabilesinin Durumu","Surenin Mesajı"],"rows":[["Ekonomik Yaşam","Kış ve yaz seyahatleri ile panayırlar üzerinden ticaret yaparak geçimlerini sağlarlardı.","Rızkı verenin ve ticareti kolaylaştıranın Allah olduğunu hatırlatır."],["Güvenlik Ortamı","Komşu kabilelerle yapılan dostluk anlaşmalarıyla seyahat emniyeti elde etmişlerdi.","Korkulardan emin kılan yüce Rabb'e kulluk etme sorumluluğunu yükler."],["Sosyal Statü","Kâbe hizmetleri ve Fil olayının etkisiyle Arap kabileleri arasında büyük saygınlıkları vardı.","Kibirten uzak durup verilen nimetlerin sahibine şükretmeyi öğütler."]]},"criticalPoints":[{"title":"Surenin İniş Yeri","description":"Kureyş suresi Mekke döneminde indirilmiştir ve Mekkî sureler sınıfına girmektedir."},{"title":"Ayet Sayısı","description":"Sure toplam dört ayetten oluşur ve ezberlenmesi oldukça kolay kısa sureler arasındadır."},{"title":"Kureyş'in Geçimi","description":"Mekke toprakları tarıma elverişli olmadığı için halkın temel geçim kaynağı ticaret idi."},{"title":"Kulluk Çağrısı","description":"Surede doğrudan Kâbe'nin Rabbi olan Allah'a ibadet edilmesi ve O'na şükredilmesi emredilir."}],"notebookNotes":[{"groupTitle":"Kureyş Suresi Kimliği","points":["Kureyş suresi Kur'an-ı Kerim'in 106. suresidir ve Mekke'de indirilmiştir.","Sure dört ayetten oluşmakta olup adını ilk ayette geçen Kureyş kelimesinden almıştır."]},{"groupTitle":"Ekonomik ve Sosyal Hayat","points":["Mekke'de tarım yapılmadığı için halk kış ve yaz yolculuklarıyla ticaret yapardı.","Kureyşliler kışın Şam'a, yazın ise Yemen'e güvenli ticaret seyahatleri düzenlerdi.","Ukaz ve Mecenne gibi panayırlar Mekke ticaretinin canlanmasında önemli rol oynardı."]},{"groupTitle":"İlahi Nimetler ve Sorumluluk","points":["Yüce Allah Kureyşlilere ticaret kolaylığı, güvenlik ve rızık bolluğu lütfetmiştir.","Allah insanları açlıktan kurtarmış ve onları her çeşit korkudan emin kılmıştır.","Verilen bu eşsiz nimetlere karşılık insanların yalnızca Kâbe'nin Rabbine kulluk etmesi gerekir."]}],"footerQuote":"Yüce Allah'ın bize lütfettiği sayısız rızık ve güvenlik nimetlerinin kıymetini bilerek her daim O'na şükretmeliyiz."}</script>
+</body>
+</html>

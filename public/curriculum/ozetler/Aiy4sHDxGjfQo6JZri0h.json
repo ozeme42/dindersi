@@ -1,0 +1,355 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "topic",
+    "header": {
+      "grade": "8. Sınıf",
+      "courseTitle": "Peygamberimizin Hayatı",
+      "unitTitle": "4. ÜNİTE En Güzel Örnek Peygamberimiz",
+      "title": "4. Peygamberimizin Affedici Olması",
+      "subtitle": "Hz. Muhammed'in (s.a.v.) affedici tutumu, hoşgörüsü ve merhametiyle toplumsal barışa sunduğu katkıların incelenmesi.",
+      "mottoOrQuote": {
+        "label": "Ayet-i Kerime",
+        "text": "Sen af yolunu tut, iyiliği emret ve cahillerden yüz çevir.",
+        "source": "A'râf Suresi, 199. Ayet"
+      }
+    },
+    "concepts": [
+      {
+        "term": "Af",
+        "definition": "Kişinin kendisine yapılan haksızlığı veya işlenen suçu bağışlayarak ceza vermekten vazgeçmesidir. Peygamberimiz hayatı boyunca af yolunu seçmiştir.",
+        "highlightKeyword": "ceza vermekten vazgeçmesidir",
+        "color": "amber"
+      },
+      {
+        "term": "Bağışlama",
+        "definition": "Yapılan bir hatayı, kusuru veya kötülüğü hoş karşılayarak ceza verme yetkisi varken vazgeçme erdemidir. İnsanın ruhsal huzura ermesini sağlar.",
+        "highlightKeyword": "ceza verme yetkisi varken vazgeçme erdemidir",
+        "color": "emerald"
+      },
+      {
+        "term": "Hoşgörü",
+        "definition": "İnsanların hatalarını ve farklılıklarını anlayışla karşılayarak onlara nezaketle muamele etme tutumudur. İslam ahlakının en temel ilkelerinden biridir.",
+        "highlightKeyword": "nezaketle muamele etme tutumudur",
+        "color": "sky"
+      },
+      {
+        "term": "Hilm",
+        "definition": "Öfke anında yumuşak huyluluk gösterme, kargaşaya yol açmama ve sabırlı davranma yeteneğidir. Peygamberimiz bu ahlakın en üstün temsilcisidir.",
+        "highlightKeyword": "yumuşak huyluluk gösterme",
+        "color": "rose"
+      },
+      {
+        "term": "Merhamet",
+        "definition": "Bir canlıya karşı duyulan şefkat, acıma ve onun iyiliğini isteme duygusudur. Hz. Muhammed insanlara daima merhametle yaklaşmıştır.",
+        "highlightKeyword": "şefkat, acıma ve onun iyiliğini isteme",
+        "color": "violet"
+      },
+      {
+        "term": "İntikam",
+        "definition": "Kişinin kendisine yapılan kötülüğe karşılık verme ve öç alma arzusuyla hareket etmesidir. Peygamberimiz şahsi meselelerinde asla intikam almamıştır.",
+        "highlightKeyword": "asla intikam almamıştır",
+        "color": "orange"
+      },
+      {
+        "term": "Taif Olayı",
+        "definition": "Hz. Muhammed'in İslam'ı anlatmak için gittiği Taif kentinde taşlanarak hakarete uğraması ve yine de onlara dua etmesidir. Bu olay yüce bir bağışlama örneğidir.",
+        "highlightKeyword": "yine de onlara dua etmesidir",
+        "color": "amber"
+      },
+      {
+        "term": "Mekke'nin Fethi",
+        "definition": "Peygamberimizin Mekke'yi fethettikten sonra kendisine yıllarca zulmeden Mekkelileri tamamen serbest bırakarak genel af ilan ettiği tarihi olaydır. Bu zafer merhametle taçlanmıştır.",
+        "highlightKeyword": "genel af ilan ettiği",
+        "color": "emerald"
+      },
+      {
+        "term": "Vefa",
+        "definition": "Sevgide ve dostlukta kararlılık gösterme, yapılan iyilikleri asla unutmama duygusudur. Peygamberimiz kendisine destek olan tüm insanlara vefa göstermiştir.",
+        "highlightKeyword": "yapılan iyilikleri asla unutmama",
+        "color": "sky"
+      },
+      {
+        "term": "Kısas",
+        "definition": "Suçluya işlediği suçun dengi bir ceza verilmesi esasını dayanan hukuki ilkedir. Hak olsa bile Peygamberimiz şahsi haklarında affetmeyi tercih etmiştir.",
+        "highlightKeyword": "affetmeyi tercih etmiştir",
+        "color": "rose"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Affediciliğin Peygamberimizin Hayatındaki Yeri ve Önemi",
+        "subtitle": "Peygamberimizin ahlakının temel taşı olan bağışlayıcılık anlayışının kökeni ve esasları.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "İlahi Bir Emir",
+            "text": "Kur'an-ı Kerim'de Hz. Muhammed'e affedici olması ve kötülükleri iyilikle savması emredilmiştir. Yüce Allah peygamberimizin insanlara karşı daima anlayışlı olmasını istemiştir.",
+            "highlightWords": [
+              "affedici olması",
+              "kötülükleri iyilikle savması"
+            ]
+          },
+          {
+            "label": "Ahlaki Bir Erdem",
+            "text": "Hz. Muhammed için affetmek bir zayıflık değil, aksine güçlü bir irade ve yüksek bir ahlak göstergesidir. Peygamberimiz bu davranışı ile inananlara örnek olmuştur.",
+            "highlightWords": [
+              "güçlü bir irade",
+              "yüksek bir ahlak"
+            ]
+          },
+          {
+            "label": "Öfkeyi Yenme Gücü",
+            "text": "Peygamberimiz hakiki pehlivanın güreşte başkalarını yenen değil, öfke anında kendine hakim olan kimse olduğunu ifade etmiştir. Bu anlayış affediciliğin temelidir.",
+            "highlightWords": [
+              "hakiki pehlivanın",
+              "öfke anında kendine hakim olan"
+            ]
+          },
+          {
+            "label": "Sevgi ve Gönül Bağı",
+            "text": "İnsanlara karşı katı ve merhametsiz olmak gönülleri uzaklaştırır. Peygamberimizin affedici yapısı kalpleri İslam'a ısındırmış ve toplumsal bütünleşmeyi sağlamıştır.",
+            "highlightWords": [
+              "kalpleri İslam'a ısındırmış",
+              "toplumsal bütünleşmeyi"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Taif Yolculuğunda Gösterilen Eşsiz Bağışlama Örneği",
+        "subtitle": "Baskı ve şiddet karşısında dahi beddua etmeyip hidayet dileyen peygamber davranışı.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "Zorlu Davet Mücadelesi",
+            "text": "Mekke'de gördüğü baskılar üzerine Hz. Muhammed İslam'ı tebliğ etmek amacıyla Taif şehrine gitti. Ancak Taifliler ona kucak açmak yerine hakaret ettiler.",
+            "highlightWords": [
+              "İslam'ı tebliğ etmek",
+              "Taif şehrine gitti"
+            ]
+          },
+          {
+            "label": "Taşlanma ve Yaralanma",
+            "text": "Taif halkı Peygamberimizi şehir dışına çıkarırken köle ve çocuklara onu taşlattı. Hz. Muhammed ağır şekilde yaralandı ve ayakları kanlar içinde kaldı.",
+            "highlightWords": [
+              "şehir dışına çıkarırken",
+              "taşlattı"
+            ]
+          },
+          {
+            "label": "Beddua Yerine Hidayet Duası",
+            "text": "Cebrail gelerek Taif halkını helak etmek için izin istediğinde Peygamberimiz bunu reddetti. Onların soylarından Allah'a kulluk edecek bir nesil gelmesi için dua etti.",
+            "highlightWords": [
+              "Cebrail gelerek"
+            ]
+          },
+          {
+            "label": "Sabır ve Geleceğe Ümit",
+            "text": "Hz. Muhammed'in bu merhametli ve bağışlayıcı tutumu, yıllar sonra Taif halkının tamamının Müslüman olmasına vesile olmuştur.",
+            "highlightWords": [
+              "merhametli ve bağışlayıcı tutumu",
+              "Müslüman olmasına vesile"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Mekke'nin Fethinde Genel Af İlan Edilmesi",
+        "subtitle": "Zafer anında kibirlenmeyip adalet ve merhameti hakim kılan tarihi kararlar.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Büyük Zafer Günü",
+            "text": "Mekke fethedildiğinde Müslümanlar büyük bir güç ve zafer kazanmışlardı. Yıllarca Müslümanlara zulmeden Mekkeli müşrikler büyük bir korku içindeydi.",
+            "highlightWords": [
+              "Mekke fethedildiğinde",
+              "büyük bir korku"
+            ]
+          },
+          {
+            "label": "Hz. Yusuf'un Sözü",
+            "text": "Peygamberimiz Mekkelilere bugün size kınama yoktur diyerek Hz. Yusuf'un kardeşlerine söylediği sözü hatırlatmış ve hepsini bağışladığını duyurmuştur.",
+            "highlightWords": [
+              "bugün size kınama yoktur",
+              "hepsini bağışladığını duyurmuştur"
+            ]
+          },
+          {
+            "label": "Serbest Bırakılma",
+            "text": "Peygamberimiz Mekkelilere gidin, hepiniz serbestsiniz buyurarak tarihte eşine az rastlanır bir genel af kararına imza atmıştır.",
+            "highlightWords": [
+              "gidin, hepiniz serbestsiniz",
+              "genel af kararına"
+            ]
+          },
+          {
+            "label": "Gönüllerin Fethi",
+            "text": "Kılıçla kazanılan zafer, affedicilikle birleştiğinde Mekke halkının kalpleri İslam'a açılmış ve toplumsal barış tam anlamıyla tesis edilmiştir.",
+            "highlightWords": [
+              "kalpleri İslam'a açılmış",
+              "toplumsal barış"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Şahsi İntikamdan Uzak Durma ve Kötülüğe İyilikle Karşılık Verme",
+        "subtitle": "Hz. Muhammed'in (s.a.v.) kişisel haklarını affetmesi ve kötülüğü iyilikle savma ilkesi.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "Hz. Hamza'nın Katilini Affetmesi",
+            "text": "Uhud Savaşı'nda amcası Hz. Hamza'yı şehit eden Vahşi'yi Mekke'nin fethinden sonra huzuruna geldiğinde bağışlamış ve ona kin tutmamıştır.",
+            "highlightWords": [
+              "Hz. Hamza'yı şehit eden",
+              "bağışlamış ve ona kin tutmamıştır"
+            ]
+          },
+          {
+            "label": "Zehirleme Girişimini Affetmesi",
+            "text": "Hayber'in fethinden sonra kendisini zehirli et ile öldürmeye çalışan Yahudi kadını kişisel olarak affetmiş ve intikam peşine düşmemiştir.",
+            "highlightWords": [
+              "zehirli et ile öldürmeye çalışan",
+              "kişisel olarak affetmiş"
+            ]
+          },
+          {
+            "label": "Bedevinin Sert Tutumu",
+            "text": "Elbisesini şiddetle çekip iz bırakan ve kaba bir dille mal isteyen bedeviye öfkelenmemiş, aksine gülüseyerek ona ikramda bulunulmasını emretmiştir.",
+            "highlightWords": [
+              "kaba bir dille mal isteyen"
+            ]
+          },
+          {
+            "label": "Adalet ile Şahsi Affın Ayrımı",
+            "text": "Peygamberimiz şahsi haklarında son derece affedici iken kamu hakkı ve toplumsal adalet ihlal edildiğinde kanunları titizlikle uygulamıştır.",
+            "highlightWords": [
+              "şahsi haklarında son derece affedici",
+              "toplumsal adalet ihlal edildiğinde"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5. Affedici Olmanın Bireysel ve Toplumsal Faydaları",
+        "subtitle": "Bağışlayıcı bir tutumun kişisel huzura ve toplumsal huzura sağladığı somut katkılar.",
+        "themeColor": "emerald",
+        "items": [
+          {
+            "label": "Ruhsal Huzur ve Hafiflik",
+            "text": "Kinin ve intikam duygusunun yükünden kurtulan bireyler içsel bir huzura kavuşur. Affetmek insanın ruh sağlığını ve maneviyatını güçlendirir.",
+            "highlightWords": [
+              "Kinin ve intikam duygusunun yükünden",
+              "içsel bir huzura"
+            ]
+          },
+          {
+            "label": "Toplumsal Barışın Tesisi",
+            "text": "Affedicilik toplumda kan davalarını, düşmanlıkları ve husumetleri bitirir. Karşılıklı güven ve kardeşlik duygularının gelişmesini sağlar.",
+            "highlightWords": [
+              "kan davalarını",
+              "kardeşlik duygularının gelişmesini"
+            ]
+          },
+          {
+            "label": "Dostlukların Kurulması",
+            "text": "Kötülüğe iyilikle karşılık verildiğinde aralarında düşmanlık bulunan kimseler zamanla sıcak birer dost haline gelebilir.",
+            "highlightWords": [
+              "Kötülüğe iyilikle karşılık verildiğinde",
+              "sıcak birer dost"
+            ]
+          },
+          {
+            "label": "İlahi Rızaya Ulaşma",
+            "text": "Allah affeden ve bağışlayan kullarını sever. İnsanları bağışlayan kimseden Yüce Allah da ahirette razı olacak ve onu affedecektir.",
+            "highlightWords": [
+              "affeden ve bağışlayan kullarını sever",
+              "onu affedecektir"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Affedicilik ve İntikam Anlayışının Karşılaştırılması",
+      "headers": [
+        "Ölçüt",
+        "Affedicilik (Peygamber Sünneti)",
+        "İntikam Hırsı (Cahiliye Anlayışı)"
+      ],
+      "rows": [
+        [
+          "Temel Motivasyon",
+          "Allah rızası, hoşgörü ve merhamet duygusudur.",
+          "Nefsi arzular, öfke ve gurur duygusudur."
+        ],
+        [
+          "Toplumsal Sonuç",
+          "Toplumda barış, kardeşlik ve huzur ortamı oluşturur.",
+          "Kan davalarına, kargaşaya ve düşmanlığa yol açar."
+        ],
+        [
+          "Kişisel Etki",
+          "İnsana ruhsal ferahlık ve ahlaki olgunluk kazandırır.",
+          "Kişiyi kin, stres ve huzursuzluğa mahkûm eder."
+        ],
+        [
+          "Zor Anlardaki Tutum",
+          "Güçlü olduğu halde bağışlamayı tercih eder.",
+          "Zayıfı ezmeyi ve intikam almayı hedefler."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "Af ile Taviz Arasındaki Fark",
+        "description": "Affetmek kişisel bir erdemken, adaleti hiçe sayarak toplumsal hakların ihlaline göz yummak affedicilik değil taviz vermektir."
+      },
+      {
+        "title": "Güçlüyken Affetmenin Değeri",
+        "description": "Gerçek affedicilik, intikam almaya tam anlamıyla gücü yettiği halde bağışlamayı tercih edebilmektir."
+      },
+      {
+        "title": "Şahsi Haklar ve Toplum Hakları",
+        "description": "Hz. Muhammed kendi şahsına yapılan kötülükleri affetmiş, fakat toplumun hakkını ve adaleti daima korumuştur."
+      },
+      {
+        "title": "Beddua Yerine Hidayet Duası",
+        "description": "Peygamberimiz kendisine eziyet edenlere beddua etmek yerine onların doğru yolu bulması için hidayet duası etmiştir."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Affediciliğin İlkeleri",
+        "points": [
+          "Peygamberimiz hayatı boyunca şahsi meselelerinde asla intikam peşinde koşmamıştır.",
+          "Kötülüğe iyilikle karşılık vermek İslam ahlakının en temel prensiplerinden biridir.",
+          "Affetmek bir zayıflık değil, güçlü bir irade ve manevi bir üstünlük göstergesidir."
+        ]
+      },
+      {
+        "groupTitle": "Tarihi Örnekler",
+        "points": [
+          "Peygamberimiz kendisini taşlayan Taif halkına beddua etmek yerine hidayet duası etmiştir.",
+          "Mekke'nin fethinde kendisine yıllarca zulmeden müşriklere genel af ilan ederek hepsini serbest bırakmıştır.",
+          "Hz. Hamza'yı şehit eden Vahşi'yi ve kendisine zarar veren birçok kişiyi bağışlamıştır."
+        ]
+      },
+      {
+        "groupTitle": "Toplumsal ve Bireysel Kazanımlar",
+        "points": [
+          "Affedici tutum toplumda kan davalarını bitirir ve kardeşlik duygularını pekiştirir.",
+          "İnsanları affeden kimse kin ve öfkenin getirdiği ruhsal yükten kurtularak huzura erer.",
+          "Allah affeden kullarını sever ve bağışlayan insanlara ahirette merhamet eder."
+        ]
+      }
+    ],
+    "footerQuote": "Hz. Muhammed'in (s.a.v.) affedici tutumu, kalpleri yumuşatan ve insanları iyilikte birleştiren en büyük ahlaki mirastır."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>4. Peygamberimizin Affedici Olması — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 8. Sınıf<br/>Peygamberimizin Hayatı</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">4. Peygamberimizin Affedici Olması</div>\n        <div class=\"subtitle-banner\">✨ Hz. Muhammed&#39;in (s.a.v.) affedici tutumu, hoşgörüsü ve merhametiyle toplumsal barışa sunduğu katkıların incelenmesi.</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Ayet-i Kerime:</strong> “Sen af yolunu tut, iyiliği emret ve cahillerden yüz çevir.” <em>(A&#39;râf Suresi, 199. Ayet)</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">10 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Af</span>\n                <div>Kişinin kendisine yapılan haksızlığı veya işlenen suçu bağışlayarak <mark>ceza vermekten vazgeçmesidir</mark>. Peygamberimiz hayatı boyunca af yolunu seçmiştir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Bağışlama</span>\n                <div>Yapılan bir hatayı, kusuru veya kötülüğü hoş karşılayarak <mark>ceza verme yetkisi varken vazgeçme erdemidir</mark>. İnsanın ruhsal huzura ermesini sağlar.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Hoşgörü</span>\n                <div>İnsanların hatalarını ve farklılıklarını anlayışla karşılayarak onlara <mark>nezaketle muamele etme tutumudur</mark>. İslam ahlakının en temel ilkelerinden biridir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Hilm</span>\n                <div>Öfke anında <mark>yumuşak huyluluk gösterme</mark>, kargaşaya yol açmama ve sabırlı davranma yeteneğidir. Peygamberimiz bu ahlakın en üstün temsilcisidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Merhamet</span>\n                <div>Bir canlıya karşı duyulan <mark>şefkat, acıma ve onun iyiliğini isteme</mark> duygusudur. Hz. Muhammed insanlara daima merhametle yaklaşmıştır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">İntikam</span>\n                <div>Kişinin kendisine yapılan kötülüğe karşılık verme ve öç alma arzusuyla hareket etmesidir. Peygamberimiz şahsi meselelerinde <mark>asla intikam almamıştır</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Taif Olayı</span>\n                <div>Hz. Muhammed&#39;in İslam&#39;ı anlatmak için gittiği Taif kentinde taşlanarak hakarete uğraması ve <mark>yine de onlara dua etmesidir</mark>. Bu olay yüce bir bağışlama örneğidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Mekke&#39;nin Fethi</span>\n                <div>Peygamberimizin Mekke&#39;yi fethettikten sonra kendisine yıllarca zulmeden Mekkelileri tamamen serbest bırakarak <mark>genel af ilan ettiği</mark> tarihi olaydır. Bu zafer merhametle taçlanmıştır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Vefa</span>\n                <div>Sevgide ve dostlukta kararlılık gösterme, <mark>yapılan iyilikleri asla unutmama</mark> duygusudur. Peygamberimiz kendisine destek olan tüm insanlara vefa göstermiştir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Kısas</span>\n                <div>Suçluya işlediği suçun dengi bir ceza verilmesi esasını dayanan hukuki ilkedir. Hak olsa bile Peygamberimiz şahsi haklarında <mark>affetmeyi tercih etmiştir</mark>.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. Affediciliğin Peygamberimizin Hayatındaki Yeri ve Önemi</div>\n        <p class=\"sec-sub\">Peygamberimizin ahlakının temel taşı olan bağışlayıcılık anlayışının kökeni ve esasları.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>İlahi Bir Emir:</strong> Kur&#39;an-ı Kerim&#39;de Hz. Muhammed&#39;e <mark>affedici olması</mark> ve <mark>kötülükleri iyilikle savması</mark> emredilmiştir. Yüce Allah peygamberimizin insanlara karşı daima anlayışlı olmasını istemiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>Ahlaki Bir Erdem:</strong> Hz. Muhammed için affetmek bir zayıflık değil, aksine <mark>güçlü bir irade</mark> ve <mark>yüksek bir ahlak</mark> göstergesidir. Peygamberimiz bu davranışı ile inananlara örnek olmuştur.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Öfkeyi Yenme Gücü:</strong> Peygamberimiz <mark>hakiki pehlivanın</mark> güreşte başkalarını yenen değil, <mark>öfke anında kendine hakim olan</mark> kimse olduğunu ifade etmiştir. Bu anlayış affediciliğin temelidir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Sevgi ve Gönül Bağı:</strong> İnsanlara karşı katı ve merhametsiz olmak gönülleri uzaklaştırır. Peygamberimizin affedici yapısı <mark>kalpleri İslam&#39;a ısındırmış</mark> ve <mark>toplumsal bütünleşmeyi</mark> sağlamıştır.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. Taif Yolculuğunda Gösterilen Eşsiz Bağışlama Örneği</div>\n        <p class=\"sec-sub\">Baskı ve şiddet karşısında dahi beddua etmeyip hidayet dileyen peygamber davranışı.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>Zorlu Davet Mücadelesi:</strong> Mekke&#39;de gördüğü baskılar üzerine Hz. Muhammed <mark>İslam&#39;ı tebliğ etmek</mark> amacıyla <mark>Taif şehrine gitti</mark>. Ancak Taifliler ona kucak açmak yerine hakaret ettiler.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>Taşlanma ve Yaralanma:</strong> Taif halkı Peygamberimizi <mark>şehir dışına çıkarırken</mark> köle ve çocuklara onu <mark>taşlattı</mark>. Hz. Muhammed ağır şekilde yaralandı ve ayakları kanlar içinde kaldı.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>Beddua Yerine Hidayet Duası:</strong> <mark>Cebrail gelerek</mark> Taif halkını helak etmek için izin istediğinde Peygamberimiz bunu reddetti. Onların soylarından Allah&#39;a kulluk edecek bir nesil gelmesi için dua etti.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>Sabır ve Geleceğe Ümit:</strong> Hz. Muhammed&#39;in bu <mark>merhametli ve bağışlayıcı tutumu</mark>, yıllar sonra Taif halkının tamamının <mark>Müslüman olmasına vesile</mark> olmuştur.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. Mekke&#39;nin Fethinde Genel Af İlan Edilmesi</div>\n        <p class=\"sec-sub\">Zafer anında kibirlenmeyip adalet ve merhameti hakim kılan tarihi kararlar.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>Büyük Zafer Günü:</strong> <mark>Mekke fethedildiğinde</mark> Müslümanlar büyük bir güç ve zafer kazanmışlardı. Yıllarca Müslümanlara zulmeden Mekkeli müşrikler <mark>büyük bir korku</mark> içindeydi.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Hz. Yusuf&#39;un Sözü:</strong> Peygamberimiz Mekkelilere <mark>bugün size kınama yoktur</mark> diyerek Hz. Yusuf&#39;un kardeşlerine söylediği sözü hatırlatmış ve <mark>hepsini bağışladığını duyurmuştur</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>Serbest Bırakılma:</strong> Peygamberimiz Mekkelilere <mark>gidin, hepiniz serbestsiniz</mark> buyurarak tarihte eşine az rastlanır bir <mark>genel af kararına</mark> imza atmıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>Gönüllerin Fethi:</strong> Kılıçla kazanılan zafer, affedicilikle birleştiğinde Mekke halkının <mark>kalpleri İslam&#39;a açılmış</mark> ve <mark>toplumsal barış</mark> tam anlamıyla tesis edilmiştir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. Şahsi İntikamdan Uzak Durma ve Kötülüğe İyilikle Karşılık Verme</div>\n        <p class=\"sec-sub\">Hz. Muhammed&#39;in (s.a.v.) kişisel haklarını affetmesi ve kötülüğü iyilikle savma ilkesi.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>Hz. Hamza&#39;nın Katilini Affetmesi:</strong> Uhud Savaşı&#39;nda amcası <mark>Hz. Hamza&#39;yı şehit eden</mark> Vahşi&#39;yi Mekke&#39;nin fethinden sonra huzuruna geldiğinde <mark>bağışlamış ve ona kin tutmamıştır</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Zehirleme Girişimini Affetmesi:</strong> Hayber&#39;in fethinden sonra kendisini <mark>zehirli et ile öldürmeye çalışan</mark> Yahudi kadını <mark>kişisel olarak affetmiş</mark> ve intikam peşine düşmemiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Bedevinin Sert Tutumu:</strong> Elbisesini şiddetle çekip iz bırakan ve <mark>kaba bir dille mal isteyen</mark> bedeviye öfkelenmemiş, aksine gülüseyerek ona ikramda bulunulmasını emretmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>Adalet ile Şahsi Affın Ayrımı:</strong> Peygamberimiz <mark>şahsi haklarında son derece affedici</mark> iken kamu hakkı ve <mark>toplumsal adalet ihlal edildiğinde</mark> kanunları titizlikle uygulamıştır.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-green\">\n        <div class=\"box-title\">📌 5. Affedici Olmanın Bireysel ve Toplumsal Faydaları</div>\n        <p class=\"sec-sub\">Bağışlayıcı bir tutumun kişisel huzura ve toplumsal huzura sağladığı somut katkılar.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">1</div>\n                <div class=\"list-content\"><strong>Ruhsal Huzur ve Hafiflik:</strong> <mark>Kinin ve intikam duygusunun yükünden</mark> kurtulan bireyler <mark>içsel bir huzura</mark> kavuşur. Affetmek insanın ruh sağlığını ve maneviyatını güçlendirir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">2</div>\n                <div class=\"list-content\"><strong>Toplumsal Barışın Tesisi:</strong> Affedicilik toplumda <mark>kan davalarını</mark>, düşmanlıkları ve husumetleri bitirir. Karşılıklı güven ve <mark>kardeşlik duygularının gelişmesini</mark> sağlar.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">3</div>\n                <div class=\"list-content\"><strong>Dostlukların Kurulması:</strong> <mark>Kötülüğe iyilikle karşılık verildiğinde</mark> aralarında düşmanlık bulunan kimseler zamanla <mark>sıcak birer dost</mark> haline gelebilir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">4</div>\n                <div class=\"list-content\"><strong>İlahi Rızaya Ulaşma:</strong> Allah <mark>affeden ve bağışlayan kullarını sever</mark>. İnsanları bağışlayan kimseden Yüce Allah da ahirette razı olacak ve <mark>onu affedecektir</mark>.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 Affedicilik ve İntikam Anlayışının Karşılaştırılması</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>Ölçüt</th><th>Affedicilik (Peygamber Sünneti)</th><th>İntikam Hırsı (Cahiliye Anlayışı)</th></tr></thead>\n              <tbody><tr><td>Temel Motivasyon</td><td>Allah rızası, hoşgörü ve merhamet duygusudur.</td><td>Nefsi arzular, öfke ve gurur duygusudur.</td></tr><tr><td>Toplumsal Sonuç</td><td>Toplumda barış, kardeşlik ve huzur ortamı oluşturur.</td><td>Kan davalarına, kargaşaya ve düşmanlığa yol açar.</td></tr><tr><td>Kişisel Etki</td><td>İnsana ruhsal ferahlık ve ahlaki olgunluk kazandırır.</td><td>Kişiyi kin, stres ve huzursuzluğa mahkûm eder.</td></tr><tr><td>Zor Anlardaki Tutum</td><td>Güçlü olduğu halde bağışlamayı tercih eder.</td><td>Zayıfı ezmeyi ve intikam almayı hedefler.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>Af ile Taviz Arasındaki Fark:</strong> Affetmek kişisel bir erdemken, adaleti hiçe sayarak toplumsal hakların ihlaline göz yummak affedicilik değil taviz vermektir.</div><div class=\"trap-card\"><strong>Güçlüyken Affetmenin Değeri:</strong> Gerçek affedicilik, intikam almaya tam anlamıyla gücü yettiği halde bağışlamayı tercih edebilmektir.</div><div class=\"trap-card\"><strong>Şahsi Haklar ve Toplum Hakları:</strong> Hz. Muhammed kendi şahsına yapılan kötülükleri affetmiş, fakat toplumun hakkını ve adaleti daima korumuştur.</div><div class=\"trap-card\"><strong>Beddua Yerine Hidayet Duası:</strong> Peygamberimiz kendisine eziyet edenlere beddua etmek yerine onların doğru yolu bulması için hidayet duası etmiştir.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“Hz. Muhammed&#39;in (s.a.v.) affedici tutumu, kalpleri yumuşatan ve insanları iyilikte birleştiren en büyük ahlaki mirastır.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"topic\",\"header\":{\"grade\":\"8. Sınıf\",\"courseTitle\":\"Peygamberimizin Hayatı\",\"unitTitle\":\"4. ÜNİTE En Güzel Örnek Peygamberimiz\",\"title\":\"4. Peygamberimizin Affedici Olması\",\"subtitle\":\"Hz. Muhammed'in (s.a.v.) affedici tutumu, hoşgörüsü ve merhametiyle toplumsal barışa sunduğu katkıların incelenmesi.\",\"mottoOrQuote\":{\"label\":\"Ayet-i Kerime\",\"text\":\"Sen af yolunu tut, iyiliği emret ve cahillerden yüz çevir.\",\"source\":\"A'râf Suresi, 199. Ayet\"}},\"concepts\":[{\"term\":\"Af\",\"definition\":\"Kişinin kendisine yapılan haksızlığı veya işlenen suçu bağışlayarak ceza vermekten vazgeçmesidir. Peygamberimiz hayatı boyunca af yolunu seçmiştir.\",\"highlightKeyword\":\"ceza vermekten vazgeçmesidir\",\"color\":\"amber\"},{\"term\":\"Bağışlama\",\"definition\":\"Yapılan bir hatayı, kusuru veya kötülüğü hoş karşılayarak ceza verme yetkisi varken vazgeçme erdemidir. İnsanın ruhsal huzura ermesini sağlar.\",\"highlightKeyword\":\"ceza verme yetkisi varken vazgeçme erdemidir\",\"color\":\"emerald\"},{\"term\":\"Hoşgörü\",\"definition\":\"İnsanların hatalarını ve farklılıklarını anlayışla karşılayarak onlara nezaketle muamele etme tutumudur. İslam ahlakının en temel ilkelerinden biridir.\",\"highlightKeyword\":\"nezaketle muamele etme tutumudur\",\"color\":\"sky\"},{\"term\":\"Hilm\",\"definition\":\"Öfke anında yumuşak huyluluk gösterme, kargaşaya yol açmama ve sabırlı davranma yeteneğidir. Peygamberimiz bu ahlakın en üstün temsilcisidir.\",\"highlightKeyword\":\"yumuşak huyluluk gösterme\",\"color\":\"rose\"},{\"term\":\"Merhamet\",\"definition\":\"Bir canlıya karşı duyulan şefkat, acıma ve onun iyiliğini isteme duygusudur. Hz. Muhammed insanlara daima merhametle yaklaşmıştır.\",\"highlightKeyword\":\"şefkat, acıma ve onun iyiliğini isteme\",\"color\":\"violet\"},{\"term\":\"İntikam\",\"definition\":\"Kişinin kendisine yapılan kötülüğe karşılık verme ve öç alma arzusuyla hareket etmesidir. Peygamberimiz şahsi meselelerinde asla intikam almamıştır.\",\"highlightKeyword\":\"asla intikam almamıştır\",\"color\":\"orange\"},{\"term\":\"Taif Olayı\",\"definition\":\"Hz. Muhammed'in İslam'ı anlatmak için gittiği Taif kentinde taşlanarak hakarete uğraması ve yine de onlara dua etmesidir. Bu olay yüce bir bağışlama örneğidir.\",\"highlightKeyword\":\"yine de onlara dua etmesidir\",\"color\":\"amber\"},{\"term\":\"Mekke'nin Fethi\",\"definition\":\"Peygamberimizin Mekke'yi fethettikten sonra kendisine yıllarca zulmeden Mekkelileri tamamen serbest bırakarak genel af ilan ettiği tarihi olaydır. Bu zafer merhametle taçlanmıştır.\",\"highlightKeyword\":\"genel af ilan ettiği\",\"color\":\"emerald\"},{\"term\":\"Vefa\",\"definition\":\"Sevgide ve dostlukta kararlılık gösterme, yapılan iyilikleri asla unutmama duygusudur. Peygamberimiz kendisine destek olan tüm insanlara vefa göstermiştir.\",\"highlightKeyword\":\"yapılan iyilikleri asla unutmama\",\"color\":\"sky\"},{\"term\":\"Kısas\",\"definition\":\"Suçluya işlediği suçun dengi bir ceza verilmesi esasını dayanan hukuki ilkedir. Hak olsa bile Peygamberimiz şahsi haklarında affetmeyi tercih etmiştir.\",\"highlightKeyword\":\"affetmeyi tercih etmiştir\",\"color\":\"rose\"}],\"sections\":[{\"title\":\"1. Affediciliğin Peygamberimizin Hayatındaki Yeri ve Önemi\",\"subtitle\":\"Peygamberimizin ahlakının temel taşı olan bağışlayıcılık anlayışının kökeni ve esasları.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"İlahi Bir Emir\",\"text\":\"Kur'an-ı Kerim'de Hz. Muhammed'e affedici olması ve kötülükleri iyilikle savması emredilmiştir. Yüce Allah peygamberimizin insanlara karşı daima anlayışlı olmasını istemiştir.\",\"highlightWords\":[\"affedici olması\",\"kötülükleri iyilikle savması\"]},{\"label\":\"Ahlaki Bir Erdem\",\"text\":\"Hz. Muhammed için affetmek bir zayıflık değil, aksine güçlü bir irade ve yüksek bir ahlak göstergesidir. Peygamberimiz bu davranışı ile inananlara örnek olmuştur.\",\"highlightWords\":[\"güçlü bir irade\",\"yüksek bir ahlak\"]},{\"label\":\"Öfkeyi Yenme Gücü\",\"text\":\"Peygamberimiz hakiki pehlivanın güreşte başkalarını yenen değil, öfke anında kendine hakim olan kimse olduğunu ifade etmiştir. Bu anlayış affediciliğin temelidir.\",\"highlightWords\":[\"hakiki pehlivanın\",\"öfke anında kendine hakim olan\"]},{\"label\":\"Sevgi ve Gönül Bağı\",\"text\":\"İnsanlara karşı katı ve merhametsiz olmak gönülleri uzaklaştırır. Peygamberimizin affedici yapısı kalpleri İslam'a ısındırmış ve toplumsal bütünleşmeyi sağlamıştır.\",\"highlightWords\":[\"kalpleri İslam'a ısındırmış\",\"toplumsal bütünleşmeyi\"]}]},{\"title\":\"2. Taif Yolculuğunda Gösterilen Eşsiz Bağışlama Örneği\",\"subtitle\":\"Baskı ve şiddet karşısında dahi beddua etmeyip hidayet dileyen peygamber davranışı.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"Zorlu Davet Mücadelesi\",\"text\":\"Mekke'de gördüğü baskılar üzerine Hz. Muhammed İslam'ı tebliğ etmek amacıyla Taif şehrine gitti. Ancak Taifliler ona kucak açmak yerine hakaret ettiler.\",\"highlightWords\":[\"İslam'ı tebliğ etmek\",\"Taif şehrine gitti\"]},{\"label\":\"Taşlanma ve Yaralanma\",\"text\":\"Taif halkı Peygamberimizi şehir dışına çıkarırken köle ve çocuklara onu taşlattı. Hz. Muhammed ağır şekilde yaralandı ve ayakları kanlar içinde kaldı.\",\"highlightWords\":[\"şehir dışına çıkarırken\",\"taşlattı\"]},{\"label\":\"Beddua Yerine Hidayet Duası\",\"text\":\"Cebrail gelerek Taif halkını helak etmek için izin istediğinde Peygamberimiz bunu reddetti. Onların soylarından Allah'a kulluk edecek bir nesil gelmesi için dua etti.\",\"highlightWords\":[\"Cebrail gelerek\"]},{\"label\":\"Sabır ve Geleceğe Ümit\",\"text\":\"Hz. Muhammed'in bu merhametli ve bağışlayıcı tutumu, yıllar sonra Taif halkının tamamının Müslüman olmasına vesile olmuştur.\",\"highlightWords\":[\"merhametli ve bağışlayıcı tutumu\",\"Müslüman olmasına vesile\"]}]},{\"title\":\"3. Mekke'nin Fethinde Genel Af İlan Edilmesi\",\"subtitle\":\"Zafer anında kibirlenmeyip adalet ve merhameti hakim kılan tarihi kararlar.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Büyük Zafer Günü\",\"text\":\"Mekke fethedildiğinde Müslümanlar büyük bir güç ve zafer kazanmışlardı. Yıllarca Müslümanlara zulmeden Mekkeli müşrikler büyük bir korku içindeydi.\",\"highlightWords\":[\"Mekke fethedildiğinde\",\"büyük bir korku\"]},{\"label\":\"Hz. Yusuf'un Sözü\",\"text\":\"Peygamberimiz Mekkelilere bugün size kınama yoktur diyerek Hz. Yusuf'un kardeşlerine söylediği sözü hatırlatmış ve hepsini bağışladığını duyurmuştur.\",\"highlightWords\":[\"bugün size kınama yoktur\",\"hepsini bağışladığını duyurmuştur\"]},{\"label\":\"Serbest Bırakılma\",\"text\":\"Peygamberimiz Mekkelilere gidin, hepiniz serbestsiniz buyurarak tarihte eşine az rastlanır bir genel af kararına imza atmıştır.\",\"highlightWords\":[\"gidin, hepiniz serbestsiniz\",\"genel af kararına\"]},{\"label\":\"Gönüllerin Fethi\",\"text\":\"Kılıçla kazanılan zafer, affedicilikle birleştiğinde Mekke halkının kalpleri İslam'a açılmış ve toplumsal barış tam anlamıyla tesis edilmiştir.\",\"highlightWords\":[\"kalpleri İslam'a açılmış\",\"toplumsal barış\"]}]},{\"title\":\"4. Şahsi İntikamdan Uzak Durma ve Kötülüğe İyilikle Karşılık Verme\",\"subtitle\":\"Hz. Muhammed'in (s.a.v.) kişisel haklarını affetmesi ve kötülüğü iyilikle savma ilkesi.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"Hz. Hamza'nın Katilini Affetmesi\",\"text\":\"Uhud Savaşı'nda amcası Hz. Hamza'yı şehit eden Vahşi'yi Mekke'nin fethinden sonra huzuruna geldiğinde bağışlamış ve ona kin tutmamıştır.\",\"highlightWords\":[\"Hz. Hamza'yı şehit eden\",\"bağışlamış ve ona kin tutmamıştır\"]},{\"label\":\"Zehirleme Girişimini Affetmesi\",\"text\":\"Hayber'in fethinden sonra kendisini zehirli et ile öldürmeye çalışan Yahudi kadını kişisel olarak affetmiş ve intikam peşine düşmemiştir.\",\"highlightWords\":[\"zehirli et ile öldürmeye çalışan\",\"kişisel olarak affetmiş\"]},{\"label\":\"Bedevinin Sert Tutumu\",\"text\":\"Elbisesini şiddetle çekip iz bırakan ve kaba bir dille mal isteyen bedeviye öfkelenmemiş, aksine gülüseyerek ona ikramda bulunulmasını emretmiştir.\",\"highlightWords\":[\"kaba bir dille mal isteyen\"]},{\"label\":\"Adalet ile Şahsi Affın Ayrımı\",\"text\":\"Peygamberimiz şahsi haklarında son derece affedici iken kamu hakkı ve toplumsal adalet ihlal edildiğinde kanunları titizlikle uygulamıştır.\",\"highlightWords\":[\"şahsi haklarında son derece affedici\",\"toplumsal adalet ihlal edildiğinde\"]}]},{\"title\":\"5. Affedici Olmanın Bireysel ve Toplumsal Faydaları\",\"subtitle\":\"Bağışlayıcı bir tutumun kişisel huzura ve toplumsal huzura sağladığı somut katkılar.\",\"themeColor\":\"emerald\",\"items\":[{\"label\":\"Ruhsal Huzur ve Hafiflik\",\"text\":\"Kinin ve intikam duygusunun yükünden kurtulan bireyler içsel bir huzura kavuşur. Affetmek insanın ruh sağlığını ve maneviyatını güçlendirir.\",\"highlightWords\":[\"Kinin ve intikam duygusunun yükünden\",\"içsel bir huzura\"]},{\"label\":\"Toplumsal Barışın Tesisi\",\"text\":\"Affedicilik toplumda kan davalarını, düşmanlıkları ve husumetleri bitirir. Karşılıklı güven ve kardeşlik duygularının gelişmesini sağlar.\",\"highlightWords\":[\"kan davalarını\",\"kardeşlik duygularının gelişmesini\"]},{\"label\":\"Dostlukların Kurulması\",\"text\":\"Kötülüğe iyilikle karşılık verildiğinde aralarında düşmanlık bulunan kimseler zamanla sıcak birer dost haline gelebilir.\",\"highlightWords\":[\"Kötülüğe iyilikle karşılık verildiğinde\",\"sıcak birer dost\"]},{\"label\":\"İlahi Rızaya Ulaşma\",\"text\":\"Allah affeden ve bağışlayan kullarını sever. İnsanları bağışlayan kimseden Yüce Allah da ahirette razı olacak ve onu affedecektir.\",\"highlightWords\":[\"affeden ve bağışlayan kullarını sever\",\"onu affedecektir\"]}]}],\"comparisonTable\":{\"title\":\"Affedicilik ve İntikam Anlayışının Karşılaştırılması\",\"headers\":[\"Ölçüt\",\"Affedicilik (Peygamber Sünneti)\",\"İntikam Hırsı (Cahiliye Anlayışı)\"],\"rows\":[[\"Temel Motivasyon\",\"Allah rızası, hoşgörü ve merhamet duygusudur.\",\"Nefsi arzular, öfke ve gurur duygusudur.\"],[\"Toplumsal Sonuç\",\"Toplumda barış, kardeşlik ve huzur ortamı oluşturur.\",\"Kan davalarına, kargaşaya ve düşmanlığa yol açar.\"],[\"Kişisel Etki\",\"İnsana ruhsal ferahlık ve ahlaki olgunluk kazandırır.\",\"Kişiyi kin, stres ve huzursuzluğa mahkûm eder.\"],[\"Zor Anlardaki Tutum\",\"Güçlü olduğu halde bağışlamayı tercih eder.\",\"Zayıfı ezmeyi ve intikam almayı hedefler.\"]]},\"criticalPoints\":[{\"title\":\"Af ile Taviz Arasındaki Fark\",\"description\":\"Affetmek kişisel bir erdemken, adaleti hiçe sayarak toplumsal hakların ihlaline göz yummak affedicilik değil taviz vermektir.\"},{\"title\":\"Güçlüyken Affetmenin Değeri\",\"description\":\"Gerçek affedicilik, intikam almaya tam anlamıyla gücü yettiği halde bağışlamayı tercih edebilmektir.\"},{\"title\":\"Şahsi Haklar ve Toplum Hakları\",\"description\":\"Hz. Muhammed kendi şahsına yapılan kötülükleri affetmiş, fakat toplumun hakkını ve adaleti daima korumuştur.\"},{\"title\":\"Beddua Yerine Hidayet Duası\",\"description\":\"Peygamberimiz kendisine eziyet edenlere beddua etmek yerine onların doğru yolu bulması için hidayet duası etmiştir.\"}],\"notebookNotes\":[{\"groupTitle\":\"Affediciliğin İlkeleri\",\"points\":[\"Peygamberimiz hayatı boyunca şahsi meselelerinde asla intikam peşinde koşmamıştır.\",\"Kötülüğe iyilikle karşılık vermek İslam ahlakının en temel prensiplerinden biridir.\",\"Affetmek bir zayıflık değil, güçlü bir irade ve manevi bir üstünlük göstergesidir.\"]},{\"groupTitle\":\"Tarihi Örnekler\",\"points\":[\"Peygamberimiz kendisini taşlayan Taif halkına beddua etmek yerine hidayet duası etmiştir.\",\"Mekke'nin fethinde kendisine yıllarca zulmeden müşriklere genel af ilan ederek hepsini serbest bırakmıştır.\",\"Hz. Hamza'yı şehit eden Vahşi'yi ve kendisine zarar veren birçok kişiyi bağışlamıştır.\"]},{\"groupTitle\":\"Toplumsal ve Bireysel Kazanımlar\",\"points\":[\"Affedici tutum toplumda kan davalarını bitirir ve kardeşlik duygularını pekiştirir.\",\"İnsanları affeden kimse kin ve öfkenin getirdiği ruhsal yükten kurtularak huzura erer.\",\"Allah affeden kullarını sever ve bağışlayan insanlara ahirette merhamet eder.\"]}],\"footerQuote\":\"Hz. Muhammed'in (s.a.v.) affedici tutumu, kalpleri yumuşatan ve insanları iyilikte birleştiren en büyük ahlaki mirastır.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T19:51:13.591Z"
+}

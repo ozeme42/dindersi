@@ -1,0 +1,340 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "standardVersion": "2026.1",
+    "type": "topic",
+    "header": {
+      "grade": "8. Sınıf",
+      "courseTitle": "Peygamberimizin Hayatı",
+      "unitTitle": "3. ÜNİTE Peygamberimiz ve Sosyal Hayat",
+      "title": "4. Çevre Bilinci ve Peygamberimiz",
+      "subtitle": "İslam'da çalışma hayatı, helal kazanç ilkeleri ve Peygamberimizin örnek ticari ahlakı.",
+      "mottoOrQuote": {
+        "label": "Hadis-i Şerif",
+        "text": "Hiç kimse, elinin emeğiyle kazandığından daha hayırlı bir yemek yememiştir.",
+        "source": "Buhari, Büyü, 15."
+      }
+    },
+    "concepts": [
+      {
+        "term": "Helal Kazanç",
+        "definition": "İslam ekonomisinde meşru yollardan elde edilen, emek ve üretimi esas alan kazanç türüdür.",
+        "highlightKeyword": "meşru yollardan",
+        "color": "amber"
+      },
+      {
+        "term": "Karaborsacılık",
+        "definition": "Malları piyasadan gizleyip stoklayarak fiyatların yapay biçimde yükseltilmesini amaçlayan yasaklı eylemdir.",
+        "highlightKeyword": "fiyatların yapay biçimde",
+        "color": "emerald"
+      },
+      {
+        "term": "Üretkenlik",
+        "definition": "Kişinin sanat veya zanaat edinerek topluma hizmet sunması ve kendi rızkını temin etmesidir.",
+        "highlightKeyword": "sanat veya zanaat edinerek",
+        "color": "sky"
+      },
+      {
+        "term": "İşçi Hakları",
+        "definition": "Çalışanların emeğinin karşılığını zamanında alması ve insan onuruna yaraşır muamele görmesi sorumluluğudur.",
+        "highlightKeyword": "insan onuruna yaraşır",
+        "color": "rose"
+      },
+      {
+        "term": "Dürüstlük",
+        "definition": "Alışverişte hile yapmamak, müşteriyi yanıltmamak ve güvenilirliği her durumda korumaktır.",
+        "highlightKeyword": "müşteriyi yanıltmamak",
+        "color": "violet"
+      },
+      {
+        "term": "Emek",
+        "definition": "İnsanın alın teri dökerek mal veya hizmet üretmek için harcadığı fiziksel ve zihinsel çabadır.",
+        "highlightKeyword": "alın teri dökerek",
+        "color": "orange"
+      },
+      {
+        "term": "Çarşı Denetimi",
+        "definition": "Pazardaki haksızlıkları önlemek ve ticari adaleti sağlamak amacıyla yapılan piyasa kontrolüdür.",
+        "highlightKeyword": "piyasa kontrolüdür",
+        "color": "amber"
+      },
+      {
+        "term": "Meslek Sahibi Olmak",
+        "definition": "Peygamberlerin de sünneti olan, kişinin kimseye yük olmadan kendi geçimini sağlamasıdır.",
+        "highlightKeyword": "kimseye yük olmadan",
+        "color": "emerald"
+      },
+      {
+        "term": "Alın Teri",
+        "definition": "Çalışanın hak ederek kazandığı helal rızkı ve saf emeği temsil eden kavramdır.",
+        "highlightKeyword": "hak ederek kazandığı",
+        "color": "sky"
+      },
+      {
+        "term": "İş Ahlakı",
+        "definition": "Çalışma hayatında tarafların sözleşmelere sadık kalması ve karşılıklı sorumluluk bilinciyle hareket etmesidir.",
+        "highlightKeyword": "sözleşmelere sadık kalması",
+        "color": "rose"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. İslam'da Çalışma Hayatı ve Helal Kazanç",
+        "subtitle": "İslam dininin çalışma hayatına bakışı ve yasakladığı haksız kazanç yolları.",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "Helal Kazancın Esas Alınması",
+            "text": "İslam dini ekonomi alanında helal kazancı, emeği ve üretimi temel ilke olarak kabul etmiştir. Bu doğrultuda kişilerin meşru yollardan rızık temin etmesi teşvik edilmiştir.",
+            "highlightWords": [
+              "helal kazancı"
+            ]
+          },
+          {
+            "label": "Yasaklanan Haksız Kazançlar",
+            "text": "Adaletsiz kazanç sağlayan faiz, kumar ve malı çok yüksek fiyattan satmak dinimizce yasaklanmıştır. Ayrıca ölçü ve tartıda hile yapmak da haksız kazanç kapsamındadır.",
+            "highlightWords": [
+              "faiz",
+              "kumar"
+            ]
+          },
+          {
+            "label": "Ticari Aldatmacalar",
+            "text": "Müşteriyi yanıltmak, mal stoklamak ve karaborsacılık yapmak İslam ekonomisinde kesinlikle yasaklanmıştır. Ticarette dürüstlük ilkesinden asla taviz verilmemelidir.",
+            "highlightWords": [
+              "müşteriyi yanıltmak",
+              "karaborsacılık"
+            ]
+          },
+          {
+            "label": "Peygamberimizin Örnekliği",
+            "text": "Peygamber Efendimiz çocukluğunda çobanlık yapmış, gençliğinde ise ticaretle uğraşmıştır. O, her işinde olduğu gibi ticarette de güvenilirliği ve dürüstlüğüyle tanınmıştır.",
+            "highlightWords": [
+              "güvenilirliği",
+              "dürüstlüğüyle"
+            ]
+          },
+          {
+            "label": "Kimseye Yük Olmama",
+            "text": "Hz. Muhammed Müslümanları çalışmaya ve helal yoldan kazanmaya teşvik etmiştir. Hiç kimsenin başkalarına yük olmamasını ve kendi emeğiyle geçinmesini istemiştir.",
+            "highlightWords": [
+              "helal yoldan",
+              "emeğiyle geçinmesini"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Üretkenlik ve Kendi Emeğiyle Geçinme",
+        "subtitle": "Sahabi örneği ve peygamberlerin meslekleri üzerinden emeğin değeri.",
+        "themeColor": "rose",
+        "items": [
+          {
+            "label": "Muhtaç Sahabi Örneği",
+            "text": "Peygamberimize gelen muhtaç bir sahabiye Hz. Muhammed evindeki eşyaları satması için yönlendirmiştir. Elde edilen parayla bir balta alınmasını sağlayarak ona iş göstermiştir.",
+            "highlightWords": [
+              "bir balta",
+              "evindeki eşyaları"
+            ]
+          },
+          {
+            "label": "Baltaya Sap Takılması",
+            "text": "Peygamberimiz sahabinin getirdiği baltaya bizzat kendi eliyle sap takmıştır. Ona odun toplayıp satmasını ve bu sayede kendi rızkını kazanmasını tembihlemiştir.",
+            "highlightWords": [
+              "bizzat kendi eliyle",
+              "odun toplayıp satmasını"
+            ]
+          },
+          {
+            "label": "Emeğin Üstünlüğü",
+            "text": "Odun toplayarak on beş günde on dirhem biriktiren sahabi geçimini sağlamıştır. Peygamberimiz bu durumu överek kişinin çalışmasının dilencilikten çok daha hayırlı olduğunu belirtmiştir.",
+            "highlightWords": [
+              "on dirhem",
+              "dilencilikten çok daha hayırlı"
+            ]
+          },
+          {
+            "label": "Peygamberlerin Meslekleri",
+            "text": "Peygamberler yaşadıkları dönemin imkânlarına göre birer meslek sahibi olmuşlardır. Hz. İdris terzilik, Hz. Nuh marangozluk, Hz. İbrahim ise ticaret yapmıştır.",
+            "highlightWords": [
+              "meslek sahibi",
+              "terzilik"
+            ]
+          },
+          {
+            "label": "Toplumsal Katkı",
+            "text": "Sanat ve zanaat sahibi Müslümanlar hizmet ve eserleriyle topluma katkı sunarlar. Her birey mesleğini en iyi şekilde yaparak İslam toplumunun kalkınmasına destek olmalıdır.",
+            "highlightWords": [
+              "sanat ve zanaat",
+              "topluma katkı"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Çarşı Denetimi ve Alışverişte Dürüstlük",
+        "subtitle": "Medine çarşısı uygulamaları ve ticarette hile yapmama bilinci.",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Medine Çarşısının Kurulması",
+            "text": "Hz. Peygamber Medine'ye hicretten sonra Müslümanlara ait müstakil bir çarşı kurmuştur. Bu çarşı kısa sürede Medine'deki ekonomik hayatın merkezi hâline gelmiştir.",
+            "highlightWords": [
+              "ekonomik hayatın merkezi"
+            ]
+          },
+          {
+            "label": "Piyasa Denetimleri",
+            "text": "Peygamberimiz bir yönetici olarak sık sık çarşı denetimleri gerçekleştirmiştir. Pazardaki satıcıları ve malların kalitesini bizzat yerinde incelemiştir.",
+            "highlightWords": [
+              "çarşı denetimleri",
+              "yerinde incelemiştir"
+            ]
+          },
+          {
+            "label": "Islak Buğday Olayı",
+            "text": "Pazar denetiminde bir buğday yığınının ıslak olduğunu fark eden Peygamberimiz satıcıya uyarıda bulunmuştur. Satıcı yağmur yağdığını söyleyince Resulullah hatanın giderilmesini istemiştir.",
+            "highlightWords": [
+              "buğday yığınının",
+              "ıslak olduğunu"
+            ]
+          },
+          {
+            "label": "Bizi Aldatan Bizden Değildir",
+            "text": "Peygamberimiz ıslak kısmın üste konulması gerektiğini belirterek satıcıyı eleştirmiştir. Alışverişte hile yapmanın ve aldatmanın İslam ahlakıyla bağdaşmadığını vurgulamıştır.",
+            "highlightWords": [
+              "ıslak kısmın",
+              "hile yapmanın"
+            ]
+          },
+          {
+            "label": "Kayle Hatunun Sorusu",
+            "text": "Ticaretle uğraşan Kayle adlı sahabi alışverişte uyguladığı pazarlık yöntemini sormuştur. Peygamberimiz ona her zaman net fiyat söylemesini ve dürüst olmasını tavsiye etmiştir.",
+            "highlightWords": [
+              "Kayle",
+              "fiyat"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. İşçi ve İşveren İlişkileri",
+        "subtitle": "Çalışma hayatında karşılıklı sorumluluklar, haklar ve ücret adaleti.",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "Karşılıklı Sorumluluklar",
+            "text": "Çalışma hayatının temelini işçi ve işveren arasındaki karşılıklı sorumluluklar oluşturur. Çalışan işini en iyi şekilde yaparken işveren de hakkı tam olarak ödemelidir.",
+            "highlightWords": [
+              "en iyi şekilde"
+            ]
+          },
+          {
+            "label": "İnsan Onuruna Yaklaşım",
+            "text": "İş anlaşmaları karşılıklı saygı çerçevesinde ve insan onuruna uygun şekilde düzenlenmelidir. İşverenler çalışanlarına karşı nazik ve adil davranmalıdır.",
+            "highlightWords": [
+              "karşılıklı saygı",
+              "insan onuruna"
+            ]
+          },
+          {
+            "label": "Çalışanlar Kardeşimizdir",
+            "text": "Peygamberimiz çalışanların din kardeşimiz olduğunu ve onlara iyi davranılması gerektiğini buyurmuştur. Onlara güç yetiremeyecekleri ağır işlerin yüklenmemesini tavsiye etmiştir.",
+            "highlightWords": [
+              "güç yetiremeyecekleri"
+            ]
+          },
+          {
+            "label": "Ücretin Önceden Bildirilmesi",
+            "text": "İş anlaşmalarında taraflar şartlarını ve ücreti önceden açıkça bildirmelidir. Anlaşmaya sadık kalınarak sözleşme şartları eksiksiz yerine getirilmelidir.",
+            "highlightWords": [
+              "şartlarını ve ücreti",
+              "önceden açıkça bildirmelidir"
+            ]
+          },
+          {
+            "label": "Alın Teri ve Zamanında Ödeme",
+            "text": "İşçinin hakkının geciktirilmeden ödenmesi dinimizin emrettiği temel bir kuraldır. Peygamberimiz işçinin ücretinin alnının teri kurumadan verilmesini buyurmuştur.",
+            "highlightWords": [
+              "alnının teri kurumadan"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "İslam'da Meşru Kazanç ile Yasaklı Kazancın Karşılaştırılması",
+      "headers": [
+        "Ölçüt",
+        "Meşru (Helal) Kazanç",
+        "Yasaklı (Haksız) Kazanç"
+      ],
+      "rows": [
+        [
+          "Dayandığı Temel",
+          "Emek, alın teri ve meşru üretim.",
+          "Hile, aldatma ve haksız rekabet."
+        ],
+        [
+          "Ticari Yöntem",
+          "Dürüst fiyatlandırma ve açıklık.",
+          "Stokçuluk, karaborsacılık ve tartıda hile."
+        ],
+        [
+          "Toplumsal Etki",
+          "Güven ortamı ve sosyal adalet.",
+          "Güvensizlik ve ekonomik dengesizlik."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "Helal Kazanç ve Emek",
+        "description": "İslam'da kazancın meşru sayılması için mutlaka emek ve alın teri ürünü olması gerekir."
+      },
+      {
+        "title": "Ticarette Açıklık İlkesi",
+        "description": "Malın kusurlu kısmını gizlemek veya müşteriyi yanıltmak kesinlikle yasaklanmıştır."
+      },
+      {
+        "title": "Ücretin Zamanında Verilmesi",
+        "description": "İşçinin emeğinin karşılığı geciktirilmeden, alın teri kurumadan ödenmelidir."
+      },
+      {
+        "title": "Meslek Sahibi Olmanın Önemi",
+        "description": "Peygamberlerin de meslek edinmesi, çalışmanın ve üretkenliğin ibadet değeri taşıdığını gösterir."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Çalışma Hayatının Temel İlkeleri",
+        "points": [
+          "İslam ekonomisi helal kazancı, emeği ve üretimi esas almıştır.",
+          "Faiz, kumar, hile ve karaborsacılık dinimizce kesinlikle yasaklanmıştır.",
+          "Peygamberimiz ticaret hayatında dürüstlüğü ve güvenilirliği ile örnek olmuştur."
+        ]
+      },
+      {
+        "groupTitle": "Üretkenlik ve Meslek Bilinci",
+        "points": [
+          "Kişinin kendi emeğiyle geçinmesi dilenmesinden çok daha hayırlıdır.",
+          "Peygamberler de çeşitli meslekler yaparak rızıklarını kazanmışlardır.",
+          "Sanat ve zanaat sahibi olmak topluma sunulan değerli bir katkıdır."
+        ]
+      },
+      {
+        "groupTitle": "Ticaret Ahlakı ve İşçi Hakları",
+        "points": [
+          "Medine çarşısında yapılan denetimler ticaret ahlakının korunmasını amaçlamıştır.",
+          "İşçilerin ücreti alın teri kurumadan ve eksiksiz olarak ödenmelidir.",
+          "Çalışanlar kardeşimiz kabul edilmiş ve onlara güçlerini aşan yükler verilmemiştir."
+        ]
+      }
+    ],
+    "footerQuote": "Alın teriyle kazanılan helal rızk, insanı hem dünyada huzura hem de ahirette onura ulaştırır."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>4. Çevre Bilinci ve Peygamberimiz — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 8. Sınıf<br/>Peygamberimizin Hayatı</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">4. Çevre Bilinci ve Peygamberimiz</div>\n        <div class=\"subtitle-banner\">✨ İslam&#39;da çalışma hayatı, helal kazanç ilkeleri ve Peygamberimizin örnek ticari ahlakı.</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Hadis-i Şerif:</strong> “Hiç kimse, elinin emeğiyle kazandığından daha hayırlı bir yemek yememiştir.” <em>(Buhari, Büyü, 15.)</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">10 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Helal Kazanç</span>\n                <div>İslam ekonomisinde <mark>meşru yollardan</mark> elde edilen, emek ve üretimi esas alan kazanç türüdür.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Karaborsacılık</span>\n                <div>Malları piyasadan gizleyip stoklayarak <mark>fiyatların yapay biçimde</mark> yükseltilmesini amaçlayan yasaklı eylemdir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Üretkenlik</span>\n                <div>Kişinin <mark>sanat veya zanaat edinerek</mark> topluma hizmet sunması ve kendi rızkını temin etmesidir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">İşçi Hakları</span>\n                <div>Çalışanların emeğinin karşılığını zamanında alması ve <mark>insan onuruna yaraşır</mark> muamele görmesi sorumluluğudur.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Dürüstlük</span>\n                <div>Alışverişte hile yapmamak, <mark>müşteriyi yanıltmamak</mark> ve güvenilirliği her durumda korumaktır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-orange\">Emek</span>\n                <div>İnsanın <mark>alın teri dökerek</mark> mal veya hizmet üretmek için harcadığı fiziksel ve zihinsel çabadır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Çarşı Denetimi</span>\n                <div>Pazardaki haksızlıkları önlemek ve ticari adaleti sağlamak amacıyla yapılan <mark>piyasa kontrolüdür</mark>.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Meslek Sahibi Olmak</span>\n                <div>Peygamberlerin de sünneti olan, kişinin <mark>kimseye yük olmadan</mark> kendi geçimini sağlamasıdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Alın Teri</span>\n                <div>Çalışanın <mark>hak ederek kazandığı</mark> helal rızkı ve saf emeği temsil eden kavramdır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">İş Ahlakı</span>\n                <div>Çalışma hayatında tarafların <mark>sözleşmelere sadık kalması</mark> ve karşılıklı sorumluluk bilinciyle hareket etmesidir.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. İslam&#39;da Çalışma Hayatı ve Helal Kazanç</div>\n        <p class=\"sec-sub\">İslam dininin çalışma hayatına bakışı ve yasakladığı haksız kazanç yolları.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>Helal Kazancın Esas Alınması:</strong> İslam dini ekonomi alanında <mark>helal kazancı</mark>, emeği ve üretimi temel ilke olarak kabul etmiştir. Bu doğrultuda kişilerin meşru yollardan rızık temin etmesi teşvik edilmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>Yasaklanan Haksız Kazançlar:</strong> Adaletsiz kazanç sağlayan <mark>faiz</mark>, <mark>kumar</mark> ve malı çok yüksek fiyattan satmak dinimizce yasaklanmıştır. Ayrıca ölçü ve tartıda hile yapmak da haksız kazanç kapsamındadır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Ticari Aldatmacalar:</strong> <mark>Müşteriyi yanıltmak</mark>, mal stoklamak ve <mark>karaborsacılık</mark> yapmak İslam ekonomisinde kesinlikle yasaklanmıştır. Ticarette dürüstlük ilkesinden asla taviz verilmemelidir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Peygamberimizin Örnekliği:</strong> Peygamber Efendimiz çocukluğunda çobanlık yapmış, gençliğinde ise ticaretle uğraşmıştır. O, her işinde olduğu gibi ticarette de <mark>güvenilirliği</mark> ve <mark>dürüstlüğüyle</mark> tanınmıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">5</div>\n                <div class=\"list-content\"><strong>Kimseye Yük Olmama:</strong> Hz. Muhammed Müslümanları çalışmaya ve <mark>helal yoldan</mark> kazanmaya teşvik etmiştir. Hiç kimsenin başkalarına yük olmamasını ve kendi <mark>emeğiyle geçinmesini</mark> istemiştir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-pink\">\n        <div class=\"box-title\">📌 2. Üretkenlik ve Kendi Emeğiyle Geçinme</div>\n        <p class=\"sec-sub\">Sahabi örneği ve peygamberlerin meslekleri üzerinden emeğin değeri.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">1</div>\n                <div class=\"list-content\"><strong>Muhtaç Sahabi Örneği:</strong> Peygamberimize gelen muhtaç bir sahabiye Hz. Muhammed <mark>evindeki eşyaları</mark> satması için yönlendirmiştir. Elde edilen parayla <mark>bir balta</mark> alınmasını sağlayarak ona iş göstermiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">2</div>\n                <div class=\"list-content\"><strong>Baltaya Sap Takılması:</strong> Peygamberimiz sahabinin getirdiği baltaya <mark>bizzat kendi eliyle</mark> sap takmıştır. Ona <mark>odun toplayıp satmasını</mark> ve bu sayede kendi rızkını kazanmasını tembihlemiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">3</div>\n                <div class=\"list-content\"><strong>Emeğin Üstünlüğü:</strong> Odun toplayarak on beş günde <mark>on dirhem</mark> biriktiren sahabi geçimini sağlamıştır. Peygamberimiz bu durumu överek kişinin çalışmasının <mark>dilencilikten çok daha hayırlı</mark> olduğunu belirtmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">4</div>\n                <div class=\"list-content\"><strong>Peygamberlerin Meslekleri:</strong> Peygamberler yaşadıkları dönemin imkânlarına göre birer <mark>meslek sahibi</mark> olmuşlardır. Hz. İdris <mark>terzilik</mark>, Hz. Nuh marangozluk, Hz. İbrahim ise ticaret yapmıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-pink\">5</div>\n                <div class=\"list-content\"><strong>Toplumsal Katkı:</strong> <mark>Sanat ve zanaat</mark> sahibi Müslümanlar hizmet ve eserleriyle <mark>topluma katkı</mark> sunarlar. Her birey mesleğini en iyi şekilde yaparak İslam toplumunun kalkınmasına destek olmalıdır.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. Çarşı Denetimi ve Alışverişte Dürüstlük</div>\n        <p class=\"sec-sub\">Medine çarşısı uygulamaları ve ticarette hile yapmama bilinci.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>Medine Çarşısının Kurulması:</strong> Hz. Peygamber Medine&#39;ye hicretten sonra Müslümanlara ait müstakil bir çarşı kurmuştur. Bu çarşı kısa sürede Medine&#39;deki <mark>ekonomik hayatın merkezi</mark> hâline gelmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>Piyasa Denetimleri:</strong> Peygamberimiz bir yönetici olarak sık sık <mark>çarşı denetimleri</mark> gerçekleştirmiştir. Pazardaki satıcıları ve malların kalitesini bizzat <mark>yerinde incelemiştir</mark>.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>Islak Buğday Olayı:</strong> Pazar denetiminde bir <mark>buğday yığınının</mark> <mark>ıslak olduğunu</mark> fark eden Peygamberimiz satıcıya uyarıda bulunmuştur. Satıcı yağmur yağdığını söyleyince Resulullah hatanın giderilmesini istemiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>Bizi Aldatan Bizden Değildir:</strong> Peygamberimiz <mark>ıslak kısmın</mark> üste konulması gerektiğini belirterek satıcıyı eleştirmiştir. Alışverişte <mark>hile yapmanın</mark> ve aldatmanın İslam ahlakıyla bağdaşmadığını vurgulamıştır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">5</div>\n                <div class=\"list-content\"><strong>Kayle Hatunun Sorusu:</strong> Ticaretle uğraşan <mark>Kayle</mark> adlı sahabi alışverişte uyguladığı pazarlık yöntemini sormuştur. Peygamberimiz ona her zaman net <mark>fiyat</mark> söylemesini ve dürüst olmasını tavsiye etmiştir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. İşçi ve İşveren İlişkileri</div>\n        <p class=\"sec-sub\">Çalışma hayatında karşılıklı sorumluluklar, haklar ve ücret adaleti.</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>Karşılıklı Sorumluluklar:</strong> Çalışma hayatının temelini işçi ve işveren arasındaki karşılıklı sorumluluklar oluşturur. Çalışan işini <mark>en iyi şekilde</mark> yaparken işveren de hakkı tam olarak ödemelidir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>İnsan Onuruna Yaklaşım:</strong> İş anlaşmaları <mark>karşılıklı saygı</mark> çerçevesinde ve <mark>insan onuruna</mark> uygun şekilde düzenlenmelidir. İşverenler çalışanlarına karşı nazik ve adil davranmalıdır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Çalışanlar Kardeşimizdir:</strong> Peygamberimiz çalışanların din kardeşimiz olduğunu ve onlara iyi davranılması gerektiğini buyurmuştur. Onlara <mark>güç yetiremeyecekleri</mark> ağır işlerin yüklenmemesini tavsiye etmiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>Ücretin Önceden Bildirilmesi:</strong> İş anlaşmalarında taraflar <mark>şartlarını ve ücreti</mark> <mark>önceden açıkça bildirmelidir</mark>. Anlaşmaya sadık kalınarak sözleşme şartları eksiksiz yerine getirilmelidir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">5</div>\n                <div class=\"list-content\"><strong>Alın Teri ve Zamanında Ödeme:</strong> İşçinin hakkının geciktirilmeden ödenmesi dinimizin emrettiği temel bir kuraldır. Peygamberimiz işçinin ücretinin <mark>alnının teri kurumadan</mark> verilmesini buyurmuştur.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 İslam&#39;da Meşru Kazanç ile Yasaklı Kazancın Karşılaştırılması</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>Ölçüt</th><th>Meşru (Helal) Kazanç</th><th>Yasaklı (Haksız) Kazanç</th></tr></thead>\n              <tbody><tr><td>Dayandığı Temel</td><td>Emek, alın teri ve meşru üretim.</td><td>Hile, aldatma ve haksız rekabet.</td></tr><tr><td>Ticari Yöntem</td><td>Dürüst fiyatlandırma ve açıklık.</td><td>Stokçuluk, karaborsacılık ve tartıda hile.</td></tr><tr><td>Toplumsal Etki</td><td>Güven ortamı ve sosyal adalet.</td><td>Güvensizlik ve ekonomik dengesizlik.</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>Helal Kazanç ve Emek:</strong> İslam&#39;da kazancın meşru sayılması için mutlaka emek ve alın teri ürünü olması gerekir.</div><div class=\"trap-card\"><strong>Ticarette Açıklık İlkesi:</strong> Malın kusurlu kısmını gizlemek veya müşteriyi yanıltmak kesinlikle yasaklanmıştır.</div><div class=\"trap-card\"><strong>Ücretin Zamanında Verilmesi:</strong> İşçinin emeğinin karşılığı geciktirilmeden, alın teri kurumadan ödenmelidir.</div><div class=\"trap-card\"><strong>Meslek Sahibi Olmanın Önemi:</strong> Peygamberlerin de meslek edinmesi, çalışmanın ve üretkenliğin ibadet değeri taşıdığını gösterir.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“Alın teriyle kazanılan helal rızk, insanı hem dünyada huzura hem de ahirette onura ulaştırır.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"standardVersion\":\"2026.1\",\"type\":\"topic\",\"header\":{\"grade\":\"8. Sınıf\",\"courseTitle\":\"Peygamberimizin Hayatı\",\"unitTitle\":\"3. ÜNİTE Peygamberimiz ve Sosyal Hayat\",\"title\":\"4. Çevre Bilinci ve Peygamberimiz\",\"subtitle\":\"İslam'da çalışma hayatı, helal kazanç ilkeleri ve Peygamberimizin örnek ticari ahlakı.\",\"mottoOrQuote\":{\"label\":\"Hadis-i Şerif\",\"text\":\"Hiç kimse, elinin emeğiyle kazandığından daha hayırlı bir yemek yememiştir.\",\"source\":\"Buhari, Büyü, 15.\"}},\"concepts\":[{\"term\":\"Helal Kazanç\",\"definition\":\"İslam ekonomisinde meşru yollardan elde edilen, emek ve üretimi esas alan kazanç türüdür.\",\"highlightKeyword\":\"meşru yollardan\",\"color\":\"amber\"},{\"term\":\"Karaborsacılık\",\"definition\":\"Malları piyasadan gizleyip stoklayarak fiyatların yapay biçimde yükseltilmesini amaçlayan yasaklı eylemdir.\",\"highlightKeyword\":\"fiyatların yapay biçimde\",\"color\":\"emerald\"},{\"term\":\"Üretkenlik\",\"definition\":\"Kişinin sanat veya zanaat edinerek topluma hizmet sunması ve kendi rızkını temin etmesidir.\",\"highlightKeyword\":\"sanat veya zanaat edinerek\",\"color\":\"sky\"},{\"term\":\"İşçi Hakları\",\"definition\":\"Çalışanların emeğinin karşılığını zamanında alması ve insan onuruna yaraşır muamele görmesi sorumluluğudur.\",\"highlightKeyword\":\"insan onuruna yaraşır\",\"color\":\"rose\"},{\"term\":\"Dürüstlük\",\"definition\":\"Alışverişte hile yapmamak, müşteriyi yanıltmamak ve güvenilirliği her durumda korumaktır.\",\"highlightKeyword\":\"müşteriyi yanıltmamak\",\"color\":\"violet\"},{\"term\":\"Emek\",\"definition\":\"İnsanın alın teri dökerek mal veya hizmet üretmek için harcadığı fiziksel ve zihinsel çabadır.\",\"highlightKeyword\":\"alın teri dökerek\",\"color\":\"orange\"},{\"term\":\"Çarşı Denetimi\",\"definition\":\"Pazardaki haksızlıkları önlemek ve ticari adaleti sağlamak amacıyla yapılan piyasa kontrolüdür.\",\"highlightKeyword\":\"piyasa kontrolüdür\",\"color\":\"amber\"},{\"term\":\"Meslek Sahibi Olmak\",\"definition\":\"Peygamberlerin de sünneti olan, kişinin kimseye yük olmadan kendi geçimini sağlamasıdır.\",\"highlightKeyword\":\"kimseye yük olmadan\",\"color\":\"emerald\"},{\"term\":\"Alın Teri\",\"definition\":\"Çalışanın hak ederek kazandığı helal rızkı ve saf emeği temsil eden kavramdır.\",\"highlightKeyword\":\"hak ederek kazandığı\",\"color\":\"sky\"},{\"term\":\"İş Ahlakı\",\"definition\":\"Çalışma hayatında tarafların sözleşmelere sadık kalması ve karşılıklı sorumluluk bilinciyle hareket etmesidir.\",\"highlightKeyword\":\"sözleşmelere sadık kalması\",\"color\":\"rose\"}],\"sections\":[{\"title\":\"1. İslam'da Çalışma Hayatı ve Helal Kazanç\",\"subtitle\":\"İslam dininin çalışma hayatına bakışı ve yasakladığı haksız kazanç yolları.\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"Helal Kazancın Esas Alınması\",\"text\":\"İslam dini ekonomi alanında helal kazancı, emeği ve üretimi temel ilke olarak kabul etmiştir. Bu doğrultuda kişilerin meşru yollardan rızık temin etmesi teşvik edilmiştir.\",\"highlightWords\":[\"helal kazancı\"]},{\"label\":\"Yasaklanan Haksız Kazançlar\",\"text\":\"Adaletsiz kazanç sağlayan faiz, kumar ve malı çok yüksek fiyattan satmak dinimizce yasaklanmıştır. Ayrıca ölçü ve tartıda hile yapmak da haksız kazanç kapsamındadır.\",\"highlightWords\":[\"faiz\",\"kumar\"]},{\"label\":\"Ticari Aldatmacalar\",\"text\":\"Müşteriyi yanıltmak, mal stoklamak ve karaborsacılık yapmak İslam ekonomisinde kesinlikle yasaklanmıştır. Ticarette dürüstlük ilkesinden asla taviz verilmemelidir.\",\"highlightWords\":[\"müşteriyi yanıltmak\",\"karaborsacılık\"]},{\"label\":\"Peygamberimizin Örnekliği\",\"text\":\"Peygamber Efendimiz çocukluğunda çobanlık yapmış, gençliğinde ise ticaretle uğraşmıştır. O, her işinde olduğu gibi ticarette de güvenilirliği ve dürüstlüğüyle tanınmıştır.\",\"highlightWords\":[\"güvenilirliği\",\"dürüstlüğüyle\"]},{\"label\":\"Kimseye Yük Olmama\",\"text\":\"Hz. Muhammed Müslümanları çalışmaya ve helal yoldan kazanmaya teşvik etmiştir. Hiç kimsenin başkalarına yük olmamasını ve kendi emeğiyle geçinmesini istemiştir.\",\"highlightWords\":[\"helal yoldan\",\"emeğiyle geçinmesini\"]}]},{\"title\":\"2. Üretkenlik ve Kendi Emeğiyle Geçinme\",\"subtitle\":\"Sahabi örneği ve peygamberlerin meslekleri üzerinden emeğin değeri.\",\"themeColor\":\"rose\",\"items\":[{\"label\":\"Muhtaç Sahabi Örneği\",\"text\":\"Peygamberimize gelen muhtaç bir sahabiye Hz. Muhammed evindeki eşyaları satması için yönlendirmiştir. Elde edilen parayla bir balta alınmasını sağlayarak ona iş göstermiştir.\",\"highlightWords\":[\"bir balta\",\"evindeki eşyaları\"]},{\"label\":\"Baltaya Sap Takılması\",\"text\":\"Peygamberimiz sahabinin getirdiği baltaya bizzat kendi eliyle sap takmıştır. Ona odun toplayıp satmasını ve bu sayede kendi rızkını kazanmasını tembihlemiştir.\",\"highlightWords\":[\"bizzat kendi eliyle\",\"odun toplayıp satmasını\"]},{\"label\":\"Emeğin Üstünlüğü\",\"text\":\"Odun toplayarak on beş günde on dirhem biriktiren sahabi geçimini sağlamıştır. Peygamberimiz bu durumu överek kişinin çalışmasının dilencilikten çok daha hayırlı olduğunu belirtmiştir.\",\"highlightWords\":[\"on dirhem\",\"dilencilikten çok daha hayırlı\"]},{\"label\":\"Peygamberlerin Meslekleri\",\"text\":\"Peygamberler yaşadıkları dönemin imkânlarına göre birer meslek sahibi olmuşlardır. Hz. İdris terzilik, Hz. Nuh marangozluk, Hz. İbrahim ise ticaret yapmıştır.\",\"highlightWords\":[\"meslek sahibi\",\"terzilik\"]},{\"label\":\"Toplumsal Katkı\",\"text\":\"Sanat ve zanaat sahibi Müslümanlar hizmet ve eserleriyle topluma katkı sunarlar. Her birey mesleğini en iyi şekilde yaparak İslam toplumunun kalkınmasına destek olmalıdır.\",\"highlightWords\":[\"sanat ve zanaat\",\"topluma katkı\"]}]},{\"title\":\"3. Çarşı Denetimi ve Alışverişte Dürüstlük\",\"subtitle\":\"Medine çarşısı uygulamaları ve ticarette hile yapmama bilinci.\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Medine Çarşısının Kurulması\",\"text\":\"Hz. Peygamber Medine'ye hicretten sonra Müslümanlara ait müstakil bir çarşı kurmuştur. Bu çarşı kısa sürede Medine'deki ekonomik hayatın merkezi hâline gelmiştir.\",\"highlightWords\":[\"ekonomik hayatın merkezi\"]},{\"label\":\"Piyasa Denetimleri\",\"text\":\"Peygamberimiz bir yönetici olarak sık sık çarşı denetimleri gerçekleştirmiştir. Pazardaki satıcıları ve malların kalitesini bizzat yerinde incelemiştir.\",\"highlightWords\":[\"çarşı denetimleri\",\"yerinde incelemiştir\"]},{\"label\":\"Islak Buğday Olayı\",\"text\":\"Pazar denetiminde bir buğday yığınının ıslak olduğunu fark eden Peygamberimiz satıcıya uyarıda bulunmuştur. Satıcı yağmur yağdığını söyleyince Resulullah hatanın giderilmesini istemiştir.\",\"highlightWords\":[\"buğday yığınının\",\"ıslak olduğunu\"]},{\"label\":\"Bizi Aldatan Bizden Değildir\",\"text\":\"Peygamberimiz ıslak kısmın üste konulması gerektiğini belirterek satıcıyı eleştirmiştir. Alışverişte hile yapmanın ve aldatmanın İslam ahlakıyla bağdaşmadığını vurgulamıştır.\",\"highlightWords\":[\"ıslak kısmın\",\"hile yapmanın\"]},{\"label\":\"Kayle Hatunun Sorusu\",\"text\":\"Ticaretle uğraşan Kayle adlı sahabi alışverişte uyguladığı pazarlık yöntemini sormuştur. Peygamberimiz ona her zaman net fiyat söylemesini ve dürüst olmasını tavsiye etmiştir.\",\"highlightWords\":[\"Kayle\",\"fiyat\"]}]},{\"title\":\"4. İşçi ve İşveren İlişkileri\",\"subtitle\":\"Çalışma hayatında karşılıklı sorumluluklar, haklar ve ücret adaleti.\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"Karşılıklı Sorumluluklar\",\"text\":\"Çalışma hayatının temelini işçi ve işveren arasındaki karşılıklı sorumluluklar oluşturur. Çalışan işini en iyi şekilde yaparken işveren de hakkı tam olarak ödemelidir.\",\"highlightWords\":[\"en iyi şekilde\"]},{\"label\":\"İnsan Onuruna Yaklaşım\",\"text\":\"İş anlaşmaları karşılıklı saygı çerçevesinde ve insan onuruna uygun şekilde düzenlenmelidir. İşverenler çalışanlarına karşı nazik ve adil davranmalıdır.\",\"highlightWords\":[\"karşılıklı saygı\",\"insan onuruna\"]},{\"label\":\"Çalışanlar Kardeşimizdir\",\"text\":\"Peygamberimiz çalışanların din kardeşimiz olduğunu ve onlara iyi davranılması gerektiğini buyurmuştur. Onlara güç yetiremeyecekleri ağır işlerin yüklenmemesini tavsiye etmiştir.\",\"highlightWords\":[\"güç yetiremeyecekleri\"]},{\"label\":\"Ücretin Önceden Bildirilmesi\",\"text\":\"İş anlaşmalarında taraflar şartlarını ve ücreti önceden açıkça bildirmelidir. Anlaşmaya sadık kalınarak sözleşme şartları eksiksiz yerine getirilmelidir.\",\"highlightWords\":[\"şartlarını ve ücreti\",\"önceden açıkça bildirmelidir\"]},{\"label\":\"Alın Teri ve Zamanında Ödeme\",\"text\":\"İşçinin hakkının geciktirilmeden ödenmesi dinimizin emrettiği temel bir kuraldır. Peygamberimiz işçinin ücretinin alnının teri kurumadan verilmesini buyurmuştur.\",\"highlightWords\":[\"alnının teri kurumadan\"]}]}],\"comparisonTable\":{\"title\":\"İslam'da Meşru Kazanç ile Yasaklı Kazancın Karşılaştırılması\",\"headers\":[\"Ölçüt\",\"Meşru (Helal) Kazanç\",\"Yasaklı (Haksız) Kazanç\"],\"rows\":[[\"Dayandığı Temel\",\"Emek, alın teri ve meşru üretim.\",\"Hile, aldatma ve haksız rekabet.\"],[\"Ticari Yöntem\",\"Dürüst fiyatlandırma ve açıklık.\",\"Stokçuluk, karaborsacılık ve tartıda hile.\"],[\"Toplumsal Etki\",\"Güven ortamı ve sosyal adalet.\",\"Güvensizlik ve ekonomik dengesizlik.\"]]},\"criticalPoints\":[{\"title\":\"Helal Kazanç ve Emek\",\"description\":\"İslam'da kazancın meşru sayılması için mutlaka emek ve alın teri ürünü olması gerekir.\"},{\"title\":\"Ticarette Açıklık İlkesi\",\"description\":\"Malın kusurlu kısmını gizlemek veya müşteriyi yanıltmak kesinlikle yasaklanmıştır.\"},{\"title\":\"Ücretin Zamanında Verilmesi\",\"description\":\"İşçinin emeğinin karşılığı geciktirilmeden, alın teri kurumadan ödenmelidir.\"},{\"title\":\"Meslek Sahibi Olmanın Önemi\",\"description\":\"Peygamberlerin de meslek edinmesi, çalışmanın ve üretkenliğin ibadet değeri taşıdığını gösterir.\"}],\"notebookNotes\":[{\"groupTitle\":\"Çalışma Hayatının Temel İlkeleri\",\"points\":[\"İslam ekonomisi helal kazancı, emeği ve üretimi esas almıştır.\",\"Faiz, kumar, hile ve karaborsacılık dinimizce kesinlikle yasaklanmıştır.\",\"Peygamberimiz ticaret hayatında dürüstlüğü ve güvenilirliği ile örnek olmuştur.\"]},{\"groupTitle\":\"Üretkenlik ve Meslek Bilinci\",\"points\":[\"Kişinin kendi emeğiyle geçinmesi dilenmesinden çok daha hayırlıdır.\",\"Peygamberler de çeşitli meslekler yaparak rızıklarını kazanmışlardır.\",\"Sanat ve zanaat sahibi olmak topluma sunulan değerli bir katkıdır.\"]},{\"groupTitle\":\"Ticaret Ahlakı ve İşçi Hakları\",\"points\":[\"Medine çarşısında yapılan denetimler ticaret ahlakının korunmasını amaçlamıştır.\",\"İşçilerin ücreti alın teri kurumadan ve eksiksiz olarak ödenmelidir.\",\"Çalışanlar kardeşimiz kabul edilmiş ve onlara güçlerini aşan yükler verilmemiştir.\"]}],\"footerQuote\":\"Alın teriyle kazanılan helal rızk, insanı hem dünyada huzura hem de ahirette onura ulaştırır.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-27T19:47:19.582Z"
+}
