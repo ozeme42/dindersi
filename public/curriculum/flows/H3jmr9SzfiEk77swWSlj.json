@@ -25,52 +25,52 @@
   {
     "items": [
       {
-        "definition": "",
+        "definition": "Yemen valisi Ebrehe'nin fillerle Kâbe'yi yıkmaya gelmesi ve ordusunun Allah tarafından bozguna uğratılması olayına Fil Vakası denir.",
         "concept": "Fil Vakası"
       },
       {
-        "definition": "",
+        "definition": "Allah'ın emir ve buyruklarını insanlara iletmek üzere seçtiği, kendisine vahiy gönderilen elçiye peygamber denir.",
         "concept": "Peygamber"
       },
       {
         "concept": "Ebrehe",
-        "definition": ""
+        "definition": "Kâbe'yi yıkmak amacıyla fillerden oluşan bir orduyla Mekke'ye gelen Yemen valisine Ebrehe denir."
       },
       {
-        "definition": "",
+        "definition": "Mekke ve Medine'nin de içinde bulunduğu, Arap Yarımadası'nın batısındaki kutsal toprakları kapsayan bölgedir.",
         "concept": "Hicaz Bölgesi"
       },
       {
-        "definition": "",
+        "definition": "Peygamberimiz Hz. Muhammed'in doğduğu, Kâbe'nin bulunduğu ve Hicaz bölgesinin en önemli şehridir.",
         "concept": "Mekke"
       },
       {
-        "definition": "",
+        "definition": "Şehirlerde yerleşik yaşayan, ticaret ve tarımla uğraşan Arap topluluğu.",
         "concept": "Hadari"
       },
       {
-        "definition": "",
+        "definition": "Hz. İbrahim'in tevhit inancını benimseyip putperestlikten uzaklaşan kimselerin inancına haniflik denir.",
         "concept": "Haniflik"
       },
       {
-        "definition": "",
+        "definition": "Mekke'de bulunan, Müslümanların kıblesi olan ve Hz. İbrahim ile oğlu Hz. İsmail tarafından inşa edilen kutsal yapıya Kâbe denir.",
         "concept": "Kâbe"
       },
       {
-        "definition": "",
+        "definition": "Çöllerde göçebe olarak yaşayan, hayvancılıkla geçinen Arap topluluğu.",
         "concept": "Bedevi"
       },
       {
         "concept": "Ümmülkura",
-        "definition": ""
+        "definition": "Şehirlerin anası anlamına gelen, Kur'an-ı Kerim'de Mekke için kullanılan ifade."
       },
       {
         "concept": "Zemzem Kuyusu",
-        "definition": ""
+        "definition": "Mekke'de Kâbe'nin yanında bulunan ve Hz. İbrahim ile oğlu Hz. İsmail'e Allah tarafından verilen kutsal su kaynağıdır."
       },
       {
         "concept": "Cahiliye Dönemi",
-        "definition": ""
+        "definition": "Peygamberimizin peygamberliğinden önce Arap toplumunda putperestliğin, haksızlıkların ve kabile taassubunun yaygın olduğu döneme Cahiliye Dönemi denir."
       }
     ],
     "type": "conceptExplanation",
@@ -138,43 +138,43 @@
     "cards": [
       {
         "term": "Ebrehe",
-        "definition": "Kâbe'yi yıkmak isteyen Yemen Valisi"
+        "definition": "Kâbe'yi yıkmak amacıyla fillerden oluşan bir orduyla Mekke'ye gelen Yemen valisine Ebrehe denir."
       },
       {
         "term": "Fil Vakası",
-        "definition": "Ebrehe'nin Kâbe'yi yıkmak için fillerle saldırdığı olay"
+        "definition": "Yemen valisi Ebrehe'nin fillerle Kâbe'yi yıkmaya gelmesi ve ordusunun Allah tarafından bozguna uğratılması olayına Fil Vakası denir."
       },
       {
         "term": "Bedevi",
         "definition": "Çöllerde göçebe olarak yaşayan, hayvancılıkla geçinen Arap topluluğu."
       },
       {
-        "definition": "Hz. Muhammed'in peygamberliğinden önceki dönem",
+        "definition": "Peygamberimizin peygamberliğinden önce Arap toplumunda putperestliğin, haksızlıkların ve kabile taassubunun yaygın olduğu döneme Cahiliye Dönemi denir.",
         "term": "Cahiliye Dönemi"
       },
       {
-        "definition": "Müslümanların kıblesi olan, Mekke'de bulunan kutsal yapı",
+        "definition": "Mekke'de bulunan, Müslümanların kıblesi olan ve Hz. İbrahim ile oğlu Hz. İsmail tarafından inşa edilen kutsal yapıya Kâbe denir.",
         "term": "Kâbe"
       },
       {
         "term": "Hicaz",
-        "definition": "Peygamberimizin çocukluk yıllarının geçtiği bölge"
+        "definition": "Mekke ve Medine'nin de içinde bulunduğu, Arap Yarımadası'nın batısındaki kutsal toprakları kapsayan bölgeye Hicaz denir."
       },
       {
         "term": "Zemzem",
-        "definition": "Hz. Hacer ve oğlu Hz. İsmail'e Allah tarafından verilen su kaynağı"
+        "definition": "Mekke'de Kâbe'nin yanında bulunan, Allah tarafından Hz. Hacer ile oğlu Hz. İsmail'e verilen kutsal su kaynağına Zemzem denir."
       },
       {
-        "definition": "İnsanların cansız varlıklara tapması",
+        "definition": "İnsanların kendi elleriyle yaptığı cansız varlıklara ve putlara ilah gibi tapmasına putperestlik denir.",
         "term": "Putperestlik"
       },
       {
-        "definition": "Peygamberimizin doğduğu şehir ve Kâbe'nin bulunduğu yer",
+        "definition": "Peygamberimiz Hz. Muhammed'in doğduğu, Kâbe'nin bulunduğu ve Hicaz bölgesinin en önemli şehridir.",
         "term": "Mekke"
       },
       {
         "term": "Haram aylar",
-        "definition": "Savaşmanın yasak olduğu aylar"
+        "definition": "İslam'da savaşmanın yasak olduğu, güvenliğin kutsal sayıldığı Zilkade, Zilhicce, Muharrem ve Recep aylarına haram aylar denir."
       },
       {
         "term": "Hadari",
@@ -186,7 +186,7 @@
       },
       {
         "term": "Haniflik",
-        "definition": "Hz. İbrahim'in dinine inen ve putperestliği reddeden kişilerin inancı"
+        "definition": "Hz. İbrahim'in tevhit inancını benimseyip putperestlikten uzaklaşan kimselerin inancına haniflik denir."
       }
     ]
   },
@@ -370,12 +370,12 @@
     "isPublished": false,
     "conceptDefinitions": [
       {
-        "definition": "Kâbe'yi yıkmak isteyen Yemen Valisi",
+        "definition": "Kâbe'yi yıkmak amacıyla fillerden oluşan bir orduyla Mekke'ye gelen Yemen valisine Ebrehe denir.",
         "concept": "Ebrehe"
       },
       {
         "concept": "Fil Vakası",
-        "definition": "Ebrehe'nin Kâbe'yi yıkmak için fillerle saldırdığı olay"
+        "definition": "Yemen valisi Ebrehe'nin fillerle Kâbe'yi yıkmaya gelmesi ve ordusunun Allah tarafından bozguna uğratılması olayına Fil Vakası denir."
       },
       {
         "definition": "Çöllerde göçebe olarak yaşayan, hayvancılıkla geçinen Arap topluluğu.",
@@ -383,31 +383,31 @@
       },
       {
         "concept": "Cahiliye Dönemi",
-        "definition": "Hz. Muhammed'in peygamberliğinden önceki dönem"
+        "definition": "Peygamberimizin peygamberliğinden önce Arap toplumunda putperestliğin, haksızlıkların ve kabile taassubunun yaygın olduğu döneme Cahiliye Dönemi denir."
       },
       {
-        "definition": "Müslümanların kıblesi olan, Mekke'de bulunan kutsal yapı",
+        "definition": "Mekke'de bulunan, Müslümanların kıblesi olan ve Hz. İbrahim ile oğlu Hz. İsmail tarafından inşa edilen kutsal yapıya Kâbe denir.",
         "concept": "Kâbe"
       },
       {
-        "definition": "Peygamberimizin çocukluk yıllarının geçtiği bölge",
+        "definition": "Mekke ve Medine'nin de içinde bulunduğu, Arap Yarımadası'nın batısındaki kutsal toprakları kapsayan bölgeye Hicaz denir.",
         "concept": "Hicaz"
       },
       {
         "concept": "Zemzem",
-        "definition": "Hz. Hacer ve oğlu Hz. İsmail'e Allah tarafından verilen su kaynağı"
+        "definition": "Mekke'de Kâbe'nin yanında bulunan, Allah tarafından Hz. Hacer ile oğlu Hz. İsmail'e verilen kutsal su kaynağına Zemzem denir."
       },
       {
-        "definition": "İnsanların cansız varlıklara tapması",
+        "definition": "İnsanların kendi elleriyle yaptığı cansız varlıklara ve putlara ilah gibi tapmasına putperestlik denir.",
         "concept": "Putperestlik"
       },
       {
-        "definition": "Peygamberimizin doğduğu şehir ve Kâbe'nin bulunduğu yer",
+        "definition": "Peygamberimiz Hz. Muhammed'in doğduğu, Kâbe'nin bulunduğu ve Hicaz bölgesinin en önemli şehridir.",
         "concept": "Mekke"
       },
       {
         "concept": "Haram aylar",
-        "definition": "Savaşmanın yasak olduğu aylar"
+        "definition": "İslam'da savaşmanın yasak olduğu, güvenliğin kutsal sayıldığı Zilkade, Zilhicce, Muharrem ve Recep aylarına haram aylar denir."
       },
       {
         "concept": "Hadari",
@@ -419,7 +419,7 @@
       },
       {
         "concept": "Haniflik",
-        "definition": "Hz. İbrahim'in dinine inen ve putperestliği reddeden kişilerin inancı"
+        "definition": "Hz. İbrahim'in tevhit inancını benimseyip putperestlikten uzaklaşan kimselerin inancına haniflik denir."
       }
     ],
     "notes": [

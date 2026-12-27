@@ -32,39 +32,39 @@
     "items": [
       {
         "concept": "Besmele",
-        "definition": ""
+        "definition": "Bir işe başlarken Allah'ın adıyla başlamak için söylenen ifade."
       },
       {
         "concept": "(sav)",
-        "definition": ""
+        "definition": "Sallallahu aleyhi ve sellem: Allah (cc) ona salat ve selam eylesin demektir."
       },
       {
         "concept": "Esmâyıhüsnâ",
-        "definition": ""
+        "definition": "Allah'ın Kur'an ve hadislerde geçen en güzel isimlerini ifade eden, O'nun sıfat ve özelliklerini anlatan isimlerdir."
       },
       {
-        "definition": "",
+        "definition": "Allah'ın her şeyi işitmesini ifade eden ve 'işiten' anlamına gelen güzel ismine Semî' denir.",
         "concept": "Semî'"
       },
       {
         "concept": "Âlim",
-        "definition": ""
+        "definition": "Allah'ın gizli ve açık her şeyi bilmesini ifade eden ve 'bilen' anlamına gelen güzel ismine Âlim denir."
       },
       {
         "concept": "Kadîr",
-        "definition": ""
+        "definition": "Allah'ın her şeye gücü yetmesini ifade eden ve 'gücü yeten' anlamına gelen güzel ismine Kadîr denir."
       },
       {
         "concept": "Rahman",
-        "definition": ""
+        "definition": "Allah'ın bütün yaratılmışlara şefkat ve merhamet göstermesini, sürekli nimetler vermesini ifade eden güzel ismine Rahman denir."
       },
       {
-        "definition": "",
+        "definition": "Allah'ın her şeyi görmesini ifade eden ve 'gören' anlamına gelen güzel ismine Basîr denir.",
         "concept": "Basîr"
       },
       {
         "concept": "Rahîm",
-        "definition": ""
+        "definition": "Allah'ın yarattığı varlıklara karşılık beklemeden nimet vermesi, koruyup bağışlaması ve ahirette inanan kullarını ödüllendirmesini ifade eden güzel ismine Rahîm denir."
       }
     ],
     "type": "conceptExplanation"
@@ -120,27 +120,27 @@
     "cards": [
       {
         "term": "Esmâyıhüsnâ",
-        "definition": "Allah'ın en güzel isimleri."
+        "definition": "Allah'ın Kur'an ve hadislerde geçen en güzel isimlerini ifade eden, O'nun sıfat ve özelliklerini anlatan isimlerdir."
       },
       {
         "definition": "Sallallahu aleyhi ve sellem: Allah (cc) ona salat ve selam eylesin demektir.",
         "term": "(sav)"
       },
       {
-        "definition": "Her şeyi işiten Allah'ın ismi nedir?",
+        "definition": "Allah'ın her şeyi işitmesini ifade eden ve 'işiten' anlamına gelen güzel ismine Semî' denir.",
         "term": "Semî'"
       },
       {
         "term": "Rahman",
-        "definition": "Bütün yaratılmışlara şefkat gösteren, merhamet eden, sürekli nimetler veren, rahmeti sonsuz olan Allah'ın ismi nedir?"
+        "definition": "Allah'ın bütün yaratılmışlara şefkat ve merhamet göstermesini, sürekli nimetler vermesini ifade eden güzel ismine Rahman denir."
       },
       {
         "term": "Kadîr",
-        "definition": "Her şeye gücü yeten Allah'ın ismi nedir?"
+        "definition": "Allah'ın her şeye gücü yetmesini ifade eden ve 'gücü yeten' anlamına gelen güzel ismine Kadîr denir."
       },
       {
         "term": "Rahîm",
-        "definition": "Yarattığı bütün varlıklara karşılık beklemeden nimetler veren, koruyan, esirgeyen, bağışlayan ve merhamet eden, ahirette inanan kullarına şefkat eden ve onları ödüllendiren Allah'ın ismi nedir?"
+        "definition": "Allah'ın yarattığı varlıklara karşılık beklemeden nimet vermesi, koruyup bağışlaması ve ahirette inanan kullarını ödüllendirmesini ifade eden güzel ismine Rahîm denir."
       },
       {
         "term": "Rahîm",
@@ -151,11 +151,11 @@
         "definition": "Bir işe başlarken Allah'ın adıyla başlamak için söylenen ifade."
       },
       {
-        "definition": "Her şeyi gören Allah'ın ismi nedir?",
+        "definition": "Allah'ın her şeyi görmesini ifade eden ve 'gören' anlamına gelen güzel ismine Basîr denir.",
         "term": "Basîr"
       },
       {
-        "definition": "Gizli ve açık ne varsa her şeyi bilen Allah'ın ismi nedir?",
+        "definition": "Allah'ın gizli ve açık her şeyi bilmesini ifade eden ve 'bilen' anlamına gelen güzel ismine Âlim denir.",
         "term": "Âlim"
       }
     ],
@@ -266,26 +266,26 @@
     "conceptDefinitions": [
       {
         "concept": "Esmâyıhüsnâ",
-        "definition": "Allah'ın en güzel isimleri."
+        "definition": "Allah'ın Kur'an ve hadislerde geçen en güzel isimlerini ifade eden, O'nun sıfat ve özelliklerini anlatan isimlerdir."
       },
       {
         "definition": "Sallallahu aleyhi ve sellem: Allah (cc) ona salat ve selam eylesin demektir.",
         "concept": "(sav)"
       },
       {
-        "definition": "Her şeyi işiten Allah'ın ismi nedir?",
+        "definition": "Allah'ın her şeyi işitmesini ifade eden ve 'işiten' anlamına gelen güzel ismine Semî' denir.",
         "concept": "Semî'"
       },
       {
-        "definition": "Bütün yaratılmışlara şefkat gösteren, merhamet eden, sürekli nimetler veren, rahmeti sonsuz olan Allah'ın ismi nedir?",
+        "definition": "Allah'ın bütün yaratılmışlara şefkat ve merhamet göstermesini, sürekli nimetler vermesini ifade eden güzel ismine Rahman denir.",
         "concept": "Rahman"
       },
       {
         "concept": "Kadîr",
-        "definition": "Her şeye gücü yeten Allah'ın ismi nedir?"
+        "definition": "Allah'ın her şeye gücü yetmesini ifade eden ve 'gücü yeten' anlamına gelen güzel ismine Kadîr denir."
       },
       {
-        "definition": "Yarattığı bütün varlıklara karşılık beklemeden nimetler veren, koruyan, esirgeyen, bağışlayan ve merhamet eden, ahirette inanan kullarına şefkat eden ve onları ödüllendiren Allah'ın ismi nedir?",
+        "definition": "Allah'ın yarattığı varlıklara karşılık beklemeden nimet vermesi, koruyup bağışlaması ve ahirette inanan kullarını ödüllendirmesini ifade eden güzel ismine Rahîm denir.",
         "concept": "Rahîm"
       },
       {
@@ -293,12 +293,12 @@
         "concept": "Besmele"
       },
       {
-        "definition": "Her şeyi gören Allah'ın ismi nedir?",
+        "definition": "Allah'ın her şeyi görmesini ifade eden ve 'gören' anlamına gelen güzel ismine Basîr denir.",
         "concept": "Basîr"
       },
       {
         "concept": "Âlim",
-        "definition": "Gizli ve açık ne varsa her şeyi bilen Allah'ın ismi nedir?"
+        "definition": "Allah'ın gizli ve açık her şeyi bilmesini ifade eden ve 'bilen' anlamına gelen güzel ismine Âlim denir."
       }
     ],
     "type": "notebookNote",

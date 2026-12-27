@@ -24,35 +24,35 @@
     "items": [
       {
         "concept": "Cahiliye",
-        "definition": ""
+        "definition": "İslam öncesi dönemdeki bilgisizlik, ahlaki yozlaşma ve yanlış inanışlar dönemidir."
       },
       {
         "concept": "Sünnet",
-        "definition": ""
+        "definition": "Hz. Peygamber'in söz, fiil ve onaylarının genel adıdır."
       },
       {
         "concept": "Müezzin",
-        "definition": ""
+        "definition": "Camide ezan okuma görevini üstlenen kişidir."
       },
       {
         "concept": "İstişare",
-        "definition": ""
+        "definition": "Önemli kararlar almadan önce başkalarının görüşlerini alma ve fikir alışverişidir."
       },
       {
         "concept": "Tövbe",
-        "definition": ""
+        "definition": "Yapılan bir hatadan pişmanlık duyarak vazgeçme ve af dileme eylemidir."
       },
       {
         "concept": "Rahmet",
-        "definition": ""
+        "definition": "Allah'ın insanlara gösterdiği merhamet, sevgi ve şefkatin genel adıdır."
       },
       {
         "concept": "Sahabi",
-        "definition": ""
+        "definition": "Hz. Peygamber'i görüp ona inanmış ve Müslüman olarak vefat etmiş kişilerdir."
       },
       {
         "concept": "Şehadet",
-        "definition": ""
+        "definition": "Allah'ın birliğine kalben inanıp bunu dile getirmektir."
       }
     ],
     "isPublished": true

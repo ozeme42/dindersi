@@ -23,35 +23,35 @@
     "items": [
       {
         "concept": "Musiki",
-        "definition": ""
+        "definition": "Kulağa hoş gelen ve estetik ölçülere dayanan seslerin bir araya gelmesiyle oluşan sanat dalına musiki denir."
       },
       {
         "concept": "Bilal Habeşi",
-        "definition": ""
+        "definition": "Peygamberimizin ilk müezzini olan, ezanı ilk defa okuyan ve İslam'ın ilk yıllarında büyük zulümlere sabırla göğüs geren sahabidir."
       },
       {
         "concept": "Salavat",
-        "definition": ""
+        "definition": "Peygambere saygı ve dua içeren sözlerdir."
       },
       {
         "concept": "İlahi",
-        "definition": ""
+        "definition": "Allah'ı öven, bestelenmiş dini şiirlerdir."
       },
       {
         "concept": "Ezan",
-        "definition": ""
+        "definition": "Namaz vaktini duyuran kutsal çağrıdır."
       },
       {
         "concept": "Kamet",
-        "definition": ""
+        "definition": "Farz namazdan hemen önce yapılan özel çağrıdır."
       },
       {
         "concept": "Tekbir",
-        "definition": ""
+        "definition": "Allah'ın yüceliğini ifade eden sözlerdir."
       },
       {
         "concept": "Sela",
-        "definition": ""
+        "definition": "Cenaze namazı öncesi okunan duadır."
       }
     ],
     "isPublished": true
@@ -255,11 +255,11 @@
     "cards": [
       {
         "term": "Musiki",
-        "definition": "Kulağa hoş gelen sesler bütünüdür."
+        "definition": "Kulağa hoş gelen ve estetik ölçülere dayanan seslerin bir araya gelmesiyle oluşan sanat dalına musiki denir."
       },
       {
         "term": "Bilal Habeşi",
-        "definition": "İlk defa ezan okuyan kişidir."
+        "definition": "Peygamberimizin ilk müezzini olan, ezanı ilk defa okuyan ve İslam'ın ilk yıllarında büyük zulümlere sabırla göğüs geren sahabidir."
       },
       {
         "term": "Salavat",
@@ -347,11 +347,11 @@
     "conceptDefinitions": [
       {
         "concept": "Musiki",
-        "definition": "Kulağa hoş gelen sesler bütünüdür."
+        "definition": "Kulağa hoş gelen ve estetik ölçülere dayanan seslerin bir araya gelmesiyle oluşan sanat dalına musiki denir."
       },
       {
         "concept": "Bilal Habeşi",
-        "definition": "İlk defa ezan okuyan kişidir."
+        "definition": "Peygamberimizin ilk müezzini olan, ezanı ilk defa okuyan ve İslam'ın ilk yıllarında büyük zulümlere sabırla göğüs geren sahabidir."
       },
       {
         "concept": "Salavat",

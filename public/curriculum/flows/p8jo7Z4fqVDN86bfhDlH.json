@@ -21,38 +21,38 @@
     "items": [
       {
         "concept": "Ebu Umeyr (Kuş Babası)",
-        "definition": ""
+        "definition": "Peygamberimizin kuşu öldüğü için teselli etmeye gittiği çocuk sahabe."
       },
       {
         "concept": "Hürmet",
-        "definition": ""
+        "definition": "Bir kimseye veya bir şeye karşı duyulan sevgiyle birlikte gösterilen saygı, dikkat ve özenli davranışa hürmet denir."
       },
       {
-        "definition": "",
+        "definition": "İnsanın kendisinin de yaratılmış olduğunu bilerek büyüklük taslamaması, alçak gönüllü ve yumuşak huylu olmasına tevazu denir.",
         "concept": "Tevazu"
       },
       {
         "concept": "Merhamet",
-        "definition": ""
+        "definition": "Bir insanın başka insanların ve canlıların sıkıntıları karşısında duyarlı olması, acıma duygusuyla yardım etmeye yönelmesine merhamet denir."
       },
       {
         "concept": "Adalet",
-        "definition": ""
+        "definition": "Hak ve hukuka uygun davranmak, hakkı gözetmek ve herkese hakkı olanı vermeye adalet denir."
       },
       {
-        "definition": "",
+        "definition": "Peygamberimizin torunu, kendisine hediye edilen kolyeyi taktığı kız çocuğu.",
         "concept": "Ümame"
       },
       {
-        "definition": "",
+        "definition": "Peygamberimizin sesini beğenip kendisine ezanı öğrettiği ve Mekke müezzini yaptığı çocuk.",
         "concept": "Ebu Mahzure"
       },
       {
-        "definition": "",
+        "definition": "Bir insanı bir şeye veya bir kimseye karşı yakın ilgi ve bağlılık göstermeye yönelten sevgi duygusuna muhabbet denir.",
         "concept": "Muhabbet"
       },
       {
-        "definition": "",
+        "definition": "Babası ölmüş olan çocuğa yetim denir; Peygamberimiz de küçük yaşta yetim kalmış ve yetimlere iyi davranmayı öğütlemiştir.",
         "concept": "Yetim"
       }
     ],
@@ -305,14 +305,14 @@
     "cards": [
       {
         "term": "Merhamet",
-        "definition": "Bir insanı başka insanlar ve diğer canlıların sıkıntıları karşısında duyarlı olmaya ve yardım etmeye sevk eden acıma duygusu"
+        "definition": "Bir insanın başka insanların ve canlıların sıkıntıları karşısında duyarlı olması, acıma duygusuyla yardım etmeye yönelmesine merhamet denir."
       },
       {
         "term": "Ümame",
         "definition": "Peygamberimizin torunu, kendisine hediye edilen kolyeyi taktığı kız çocuğu."
       },
       {
-        "definition": "İnsanın, kendisinin de yaratılmış olduğunu bilerek insanlara karşı büyüklük taslamaması, alçak gönüllü ve yumuşak huylu olması",
+        "definition": "İnsanın kendisinin de yaratılmış olduğunu bilerek büyüklük taslamaması, alçak gönüllü ve yumuşak huylu olmasına tevazu denir.",
         "term": "Tevazu"
       },
       {
@@ -320,12 +320,12 @@
         "definition": "Peygamberimizin sesini beğenip kendisine ezanı öğrettiği ve Mekke müezzini yaptığı çocuk."
       },
       {
-        "definition": "Bir kimseye, bir şeye karşı dikkatli, özenli, ölçülü davranmaya sebep olan sevgi duygusu",
+        "definition": "Bir kimseye veya bir şeye karşı duyulan sevgiyle birlikte gösterilen saygı, dikkat ve özenli davranışa hürmet denir.",
         "term": "Hürmet"
       },
       {
         "term": "Muhabbet",
-        "definition": "Bir insanı bir şeye veya bir kimseye karşı yakın ilgi ve bağlılık göstermeye yönelten duygu"
+        "definition": "Bir insanı bir şeye veya bir kimseye karşı yakın ilgi ve bağlılık göstermeye yönelten sevgi duygusuna muhabbet denir."
       },
       {
         "definition": "Peygamberimizin kuşu öldüğü için teselli etmeye gittiği çocuk sahabe.",
@@ -333,10 +333,10 @@
       },
       {
         "term": "Yetim",
-        "definition": "Babası ölmüş olan çocuk"
+        "definition": "Babası ölmüş olan çocuğa yetim denir; Peygamberimiz de küçük yaşta yetim kalmış ve yetimlere iyi davranmayı öğütlemiştir."
       },
       {
-        "definition": "Hak ve hukuka uygun davranma, hakkı gözetme, herkese kendi hakkı olanı verme",
+        "definition": "Hak ve hukuka uygun davranmak, hakkı gözetmek ve herkese hakkı olanı vermeye adalet denir.",
         "term": "Adalet"
       }
     ],
@@ -454,11 +454,11 @@
     "conceptDefinitions": [
       {
         "concept": "Yetim",
-        "definition": "Babası ölmüş olan çocuk"
+        "definition": "Babası ölmüş olan çocuğa yetim denir; Peygamberimiz de küçük yaşta yetim kalmış ve yetimlere iyi davranmayı öğütlemiştir."
       },
       {
         "concept": "Merhamet",
-        "definition": "Bir insanı başka insanlar ve diğer canlıların sıkıntıları karşısında duyarlı olmaya ve yardım etmeye sevk eden acıma duygusu"
+        "definition": "Bir insanın başka insanların ve canlıların sıkıntıları karşısında duyarlı olması, acıma duygusuyla yardım etmeye yönelmesine merhamet denir."
       },
       {
         "concept": "Ebu Umeyr (Kuş Babası)",
@@ -466,7 +466,7 @@
       },
       {
         "concept": "Hürmet",
-        "definition": "Bir kimseye, bir şeye karşı dikkatli, özenli, ölçülü davranmaya sebep olan sevgi duygusu"
+        "definition": "Bir kimseye veya bir şeye karşı duyulan sevgiyle birlikte gösterilen saygı, dikkat ve özenli davranışa hürmet denir."
       },
       {
         "concept": "Ümame",
@@ -474,15 +474,15 @@
       },
       {
         "concept": "Adalet",
-        "definition": "Hak ve hukuka uygun davranma, hakkı gözetme, herkese kendi hakkı olanı verme"
+        "definition": "Hak ve hukuka uygun davranmak, hakkı gözetmek ve herkese hakkı olanı vermeye adalet denir."
       },
       {
         "concept": "Muhabbet",
-        "definition": "Bir insanı bir şeye veya bir kimseye karşı yakın ilgi ve bağlılık göstermeye yönelten duygu"
+        "definition": "Bir insanı bir şeye veya bir kimseye karşı yakın ilgi ve bağlılık göstermeye yönelten sevgi duygusuna muhabbet denir."
       },
       {
         "concept": "Tevazu",
-        "definition": "İnsanın, kendisinin de yaratılmış olduğunu bilerek insanlara karşı büyüklük taslamaması, alçak gönüllü ve yumuşak huylu olması"
+        "definition": "İnsanın kendisinin de yaratılmış olduğunu bilerek büyüklük taslamaması, alçak gönüllü ve yumuşak huylu olmasına tevazu denir."
       },
       {
         "concept": "Ebu Mahzure",

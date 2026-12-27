@@ -21,34 +21,34 @@
     "items": [
       {
         "concept": "Şükretmek",
-        "definition": ""
+        "definition": "Nimetler için Allah'a minnettarlık duymaktır."
       },
       {
         "concept": "Güven",
-        "definition": ""
+        "definition": "Yüce Allah'a tam olarak inanmaktır."
       },
       {
         "concept": "Ramazan",
-        "definition": ""
+        "definition": "Hicri takvimin dokuzuncu ayı olan Ramazan, Müslümanların farz olan oruç ibadetini yerine getirdikleri mübarek aydır."
       },
       {
         "concept": "İftar Duası",
-        "definition": ""
+        "definition": "Oruç açarken okunan özel yakarıştır."
       },
       {
-        "definition": "",
+        "definition": "Hz. Peygamber'in yaptığı ve bize öğrettiği şeylerdir.",
         "concept": "Sünnet"
       },
       {
         "concept": "Oruç",
-        "definition": ""
+        "definition": "Ramazan ayında tutulan bir ibadettir."
       },
       {
-        "definition": "",
+        "definition": "Allah'ın rızası için yapılan kulluktur.",
         "concept": "İbadet"
       },
       {
-        "definition": "",
+        "definition": "Allah'ın kullarına verdiği her türlü nimettir.",
         "concept": "Rızık"
       }
     ],
@@ -274,7 +274,7 @@
       },
       {
         "term": "Ramazan",
-        "definition": "Oruç tuttuğumuz mübarek aydır."
+        "definition": "Hicri takvimin dokuzuncu ayı olan Ramazan, Müslümanların farz olan oruç ibadetini yerine getirdikleri mübarek aydır."
       },
       {
         "term": "Güven",
@@ -368,7 +368,7 @@
       },
       {
         "concept": "Ramazan",
-        "definition": "Oruç tuttuğumuz mübarek aydır."
+        "definition": "Hicri takvimin dokuzuncu ayı olan Ramazan, Müslümanların farz olan oruç ibadetini yerine getirdikleri mübarek aydır."
       },
       {
         "concept": "Güven",

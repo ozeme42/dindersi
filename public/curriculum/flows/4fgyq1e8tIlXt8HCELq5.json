@@ -22,30 +22,30 @@
     "items": [
       {
         "concept": "Ashab",
-        "definition": ""
+        "definition": "Peygamberimizi iman ederek gören ve onunla sohbet eden Müslümanlara sahabe (ashab) denir."
       },
       {
         "concept": "Rahmet",
-        "definition": ""
+        "definition": "Yüce Allah'ın kullarına gösterdiği merhamet, sevgi ve bağışlama anlamına gelen rahmet, Allah'ın en güzel sıfatlarındandır."
       },
       {
-        "definition": "",
+        "definition": "Bir şeyde bulunan bolluk, hayır, feyiz ve sürekli artış anlamına gelir; bereketlenen işlerde verim ve hayır çoğalır.",
         "concept": "Bereket"
       },
       {
         "concept": "Selam",
-        "definition": ""
+        "definition": "Esenlik, ikram ve hürmet anlamlarına gelir."
       },
       {
         "concept": "Kelimeişehadet",
-        "definition": ""
+        "definition": "İslam'ın temel esaslarından biridir."
       },
       {
         "concept": "Tahiyyat",
-        "definition": ""
+        "definition": "Namazlarda otururken okunan bir ibadettir."
       },
       {
-        "definition": "",
+        "definition": "Allah'tan yardım dileme, yalvarma eylemidir.",
         "concept": "Dua"
       }
     ],
@@ -328,7 +328,7 @@
       },
       {
         "term": "Bereket",
-        "definition": "Bolluk, feyiz ve artış demektir."
+        "definition": "Bir şeyde bulunan bolluk, hayır, feyiz ve sürekli artış anlamına gelir; bereketlenen işlerde verim ve hayır çoğalır."
       },
       {
         "definition": "Peygamberimizin sözleri ve uygulamalarıdır.",
@@ -348,10 +348,10 @@
       },
       {
         "term": "Rahmet",
-        "definition": "Allah'ın merhameti ve acımasıdır."
+        "definition": "Yüce Allah'ın kullarına gösterdiği merhamet, sevgi ve bağışlama anlamına gelen rahmet, Allah'ın en güzel sıfatlarındandır."
       },
       {
-        "definition": "Peygamberimizin arkadaşlarıdır.",
+        "definition": "Peygamberimizi iman ederek gören ve onunla sohbet eden Müslümanlara sahabe (ashab) denir.",
         "term": "Ashab"
       },
       {
@@ -439,7 +439,7 @@
     ],
     "conceptDefinitions": [
       {
-        "definition": "Bolluk, feyiz ve artış demektir.",
+        "definition": "Bir şeyde bulunan bolluk, hayır, feyiz ve sürekli artış anlamına gelir; bereketlenen işlerde verim ve hayır çoğalır.",
         "concept": "Bereket"
       },
       {
@@ -456,7 +456,7 @@
       },
       {
         "concept": "Rahmet",
-        "definition": "Allah'ın merhameti ve acımasıdır."
+        "definition": "Yüce Allah'ın kullarına gösterdiği merhamet, sevgi ve bağışlama anlamına gelen rahmet, Allah'ın en güzel sıfatlarındandır."
       },
       {
         "definition": "Peygamberimizin sözleri ve uygulamalarıdır.",
@@ -475,7 +475,7 @@
         "definition": "Namazlarda otururken okunan bir ibadettir."
       },
       {
-        "definition": "Peygamberimizin arkadaşlarıdır.",
+        "definition": "Peygamberimizi iman ederek gören ve onunla sohbet eden Müslümanlara sahabe (ashab) denir.",
         "concept": "Ashab"
       },
       {

@@ -24,35 +24,35 @@
     "items": [
       {
         "concept": "Adalet",
-        "definition": ""
+        "definition": "Herkese eşit ve dürüst davranmaktır."
       },
       {
         "concept": "Yalan",
-        "definition": ""
+        "definition": "Sosyal barışı bozan kötü bir davranıştır."
       },
       {
         "concept": "Dürüstlük",
-        "definition": ""
+        "definition": "Samimiyet ve iyilikle hareket etmektir."
       },
       {
         "concept": "Doğruluk",
-        "definition": ""
+        "definition": "Söz, niyet ve eylemde dürüst ve iyilikten yana olmaktır."
       },
       {
         "concept": "Cennet",
-        "definition": ""
+        "definition": "İyiliklerin karşılığının alındığı ödüldür."
       },
       {
         "concept": "Ahlak",
-        "definition": ""
+        "definition": "İnsanın manevi niteliklerini ve iradeli davranışlarının bütününü ifade eden kavrama ahlak denir."
       },
       {
         "concept": "Hz. Şuayb",
-        "definition": ""
+        "definition": "Medyen halkına gönderilen peygamber."
       },
       {
         "concept": "Güven",
-        "definition": ""
+        "definition": "Dostlukların temelini oluşturan duygudur."
       }
     ],
     "isPublished": true
@@ -289,7 +289,7 @@
       },
       {
         "term": "Ahlak",
-        "definition": "İnsanın manevi nitelikleri ve iradeli davranışlar bütünü nedir?"
+        "definition": "İnsanın manevi niteliklerini ve iradeli davranışlarının bütününü ifade eden kavrama ahlak denir."
       },
       {
         "term": "Hz. Şuayb",
@@ -381,7 +381,7 @@
       },
       {
         "concept": "Ahlak",
-        "definition": "İnsanın manevi nitelikleri ve iradeli davranışlar bütünü nedir?"
+        "definition": "İnsanın manevi niteliklerini ve iradeli davranışlarının bütününü ifade eden kavrama ahlak denir."
       },
       {
         "concept": "Hz. Şuayb",

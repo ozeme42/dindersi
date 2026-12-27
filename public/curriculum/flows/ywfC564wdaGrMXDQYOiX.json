@@ -295,32 +295,32 @@
     "type": "flashcard",
     "cards": [
       {
-        "definition": "Ramazan ayında cemaatle kıldığım bir özel namazımdır. Toplumun birliğine katkı sağlarım. Ben neyim?",
+        "definition": "Ramazan ayında yatsı namazından sonra cemaatle kılınan sünnet namazına teravih denir.",
         "term": "Teravih"
       },
       {
-        "definition": "Ramazan ayında camilerde Kur'an'ın karşılıklı okunduğu bir uygulamayımdır. Ben neyim?",
+        "definition": "Ramazan ayında camilerde Kur'an-ı Kerim'in karşılıklı okunması uygulamasına mukabele denir.",
         "term": "Mukabele"
       },
       {
         "term": "İftar",
-        "definition": "Gün boyu süren açlığın akşam son bulduğu anımdır. Paylaşma ve dayanışmayı artırırım. Ben neyim?"
+        "definition": "Ramazan ayında oruç tutan Müslümanların akşam ezanı vakti oruçlarını açtıkları öğüne iftar denir."
       },
       {
         "term": "Oruç",
-        "definition": "Birey ve topluma güzel davranışlar kazandıran bir ibadetim. Aynı zamanda sağlığa da iyi gelirim. Ben neyim?"
+        "definition": "Ramazan ayında imsaktan akşam ezanına kadar besin ve su almaktan Allah için uzak durmaya oruç denir."
       },
       {
-        "definition": "İnsanların birbirine destek olduğu, imkanlarını paylaştığı bir değerimdir. Ben neyim?",
+        "definition": "İnsanların birbirine destek olduğu, imkânlarını ve gücünü paylaştığı iyilik duygusuna yardımlaşma denir.",
         "term": "Yardımlaşma"
       },
       {
         "term": "Sabır",
-        "definition": "Zorluklar karşısında dayanma gücümdür. Bir ibadetle güçlenirim. Ben neyim?"
+        "definition": "Zorluklar karşısında dayanma gücü gösterip Allah'a sığınarak telaş etmeden doğru davranışı sürdürmeye sabır denir."
       },
       {
         "term": "Şükür",
-        "definition": "Bana verilen tüm nimetler için duyduğum minnet duygusuyum. Ben neyim?"
+        "definition": "Allah'ın verdiği bütün nimetler için minnettarlık duyup O'na övgüde bulunmaya şükür denir."
       }
     ],
     "title": "Bilgi Kartları (Veri Bankası)"
@@ -383,15 +383,15 @@
     "isPublished": true,
     "conceptDefinitions": [
       {
-        "definition": "İnsanların birbirine destek olduğu, imkanlarını paylaştığı bir değer.",
+        "definition": "İnsanların birbirine destek olduğu, imkânlarını ve gücünü paylaştığı iyilik duygusuna yardımlaşma denir.",
         "concept": "Yardımlaşma"
       },
       {
-        "definition": "Zorluklar karşısında dayanma gücü.",
+        "definition": "Zorluklar karşısında dayanma gücü gösterip Allah'a sığınarak telaş etmeden doğru davranışı sürdürmeye sabır denir.",
         "concept": "Sabır"
       },
       {
-        "definition": "Bana verilen tüm nimetler için duyduğum minnet duygusu.",
+        "definition": "Allah'ın verdiği bütün nimetler için minnettarlık duyup O'na övgüde bulunmaya şükür denir.",
         "concept": "Şükür"
       }
     ]

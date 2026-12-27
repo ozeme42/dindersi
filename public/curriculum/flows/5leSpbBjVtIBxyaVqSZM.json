@@ -23,66 +23,66 @@
     "items": [
       {
         "concept": "Cafer bin Ebi Talib",
-        "definition": ""
+        "definition": "Peygamberimizin amcasının oğlu, Ümame’nin velayetini alan sahabi."
       },
       {
-        "definition": "",
+        "definition": "Babalık şefkatinden ve desteğinden erken yaşta mahrum kalmış çocuk.",
         "concept": "Yetim"
       },
       {
-        "definition": "",
+        "definition": "Çocuğun bakımı, eğitimi ve haklarının korunması konusunda üstlenilen yasal sorumluluğa velayet denir.",
         "concept": "Velayet"
       },
       {
         "concept": "Üsame bin Zeyd",
-        "definition": ""
+        "definition": "Peygamberimizin torunu Hz. Hasan ile birlikte dizine oturtup sevdiği çocuk sahabe."
       },
       {
-        "definition": "",
+        "definition": "Peygamberimizin torunu, Hz. Ali ve Hz. Fatıma’nın oğlu.",
         "concept": "Hasan bin Ali"
       },
       {
-        "definition": "",
+        "definition": "Peygamberimizin evlatlığı, Hz. Hamza ile kardeş ilan edilen sahabi.",
         "concept": "Zeyd bin Harise"
       },
       {
         "concept": "Asrısaadet",
-        "definition": ""
+        "definition": "Hz. Muhammed'in peygamberlik görevini yürüttüğü, Kur'an'ın indirildiği ve İslam'ın en güzel şekilde yaşandığı mutluluk devri."
       },
       {
         "concept": "Mescid",
-        "definition": ""
+        "definition": "Müslümanların namaz gibi ibadetlerini topluca yaptıkları ve dinî eğitim aldıkları kutsal mekâna mescit denir."
       },
       {
         "concept": "Tavaf",
-        "definition": ""
+        "definition": "Kâbe'nin etrafında yedi kez dönmek suretiyle gerçekleştirilen ibadet."
       },
       {
         "concept": "Salavat",
-        "definition": ""
+        "definition": "Hz. Muhammed'e duyulan sevgi ve saygıyı ifade etmek, ona rahmet ve selam dilemek amacıyla söylenen dualı sözler."
       },
       {
-        "definition": "",
+        "definition": "Peygamberimizin ve Mekkeli Müslümanların 622 yılında Mekke'den Medine'ye göç etmesine hicret denir.",
         "concept": "Hicret"
       },
       {
         "concept": "Şehit",
-        "definition": ""
+        "definition": "Allah yolunda ve din uğrunda savaşırken hayatını kaybeden kimseye şehit denir."
       },
       {
-        "definition": "",
+        "definition": "İslam dinini Peygamberimiz hayattayken benimseyen, onun sohbetinde bulunan ve iman üzere vefat eden Müslüman.",
         "concept": "Sahabi"
       },
       {
         "concept": "Sahabe",
-        "definition": ""
+        "definition": "Peygamberimiz Hz. Muhammed'i iman ederek gören, onun söz ve davranışlarına şahit olan Müslümanlara sahabe denir."
       },
       {
-        "definition": "",
+        "definition": "Allah'ın emir ve buyruklarını insanlara iletmek üzere seçtiği, kendisine vahiy gönderilen elçiye peygamber denir.",
         "concept": "Peygamber"
       },
       {
-        "definition": "",
+        "definition": "Peygamberimizin damadı ve amcasının oğlu, Hz. Hasan ve Hüseyin’in babası.",
         "concept": "Ali bin Ebi Talib"
       }
     ]
@@ -293,7 +293,7 @@
   {
     "cards": [
       {
-        "definition": "Peygamberimizin arkadaşları",
+        "definition": "Peygamberimiz Hz. Muhammed'i iman ederek gören, onun söz ve davranışlarına şahit olan Müslümanlara sahabe denir.",
         "term": "Sahabe"
       },
       {
@@ -301,15 +301,15 @@
         "definition": "Peygamberimizin damadı ve amcasının oğlu, Hz. Hasan ve Hüseyin’in babası."
       },
       {
-        "definition": "Bir çocuğun bakımını ve eğitimini üstlenme sorumluluğu",
+        "definition": "Çocuğun bakımı, eğitimi ve haklarının korunması konusunda üstlenilen yasal sorumluluğa velayet denir.",
         "term": "Velayet"
       },
       {
         "term": "Mescid",
-        "definition": "Müslümanların ibadet ettiği yer"
+        "definition": "Müslümanların namaz gibi ibadetlerini topluca yaptıkları ve dinî eğitim aldıkları kutsal mekâna mescit denir."
       },
       {
-        "definition": "Allah'ın elçisi",
+        "definition": "Allah'ın emir ve buyruklarını insanlara iletmek üzere seçtiği, kendisine vahiy gönderilen elçiye peygamber denir.",
         "term": "Peygamber"
       },
       {
@@ -338,14 +338,14 @@
       },
       {
         "term": "Şehit",
-        "definition": "Allah yolunda savaşırken ölen kimse"
+        "definition": "Allah yolunda ve din uğrunda savaşırken hayatını kaybeden kimseye şehit denir."
       },
       {
         "definition": "İslam dinini Peygamberimiz hayattayken benimseyen, onun sohbetinde bulunan ve iman üzere vefat eden Müslüman.",
         "term": "Sahabi"
       },
       {
-        "definition": "Peygamberimizin Mekke'den Medine'ye göç etmesi",
+        "definition": "Peygamberimizin ve Mekkeli Müslümanların 622 yılında Mekke'den Medine'ye göç etmesine hicret denir.",
         "term": "Hicret"
       },
       {
@@ -547,7 +547,7 @@
     "conceptDefinitions": [
       {
         "concept": "Velayet",
-        "definition": "Bir çocuğun bakımını ve eğitimini üstlenme sorumluluğu"
+        "definition": "Çocuğun bakımı, eğitimi ve haklarının korunması konusunda üstlenilen yasal sorumluluğa velayet denir."
       },
       {
         "concept": "Asrısaadet",
@@ -558,7 +558,7 @@
         "concept": "Zeyd bin Harise"
       },
       {
-        "definition": "Allah'ın elçisi",
+        "definition": "Allah'ın emir ve buyruklarını insanlara iletmek üzere seçtiği, kendisine vahiy gönderilen elçiye peygamber denir.",
         "concept": "Peygamber"
       },
       {
@@ -566,24 +566,24 @@
         "concept": "Hasan bin Ali"
       },
       {
-        "definition": "Müslümanların ibadet ettiği yer",
+        "definition": "Müslümanların namaz gibi ibadetlerini topluca yaptıkları ve dinî eğitim aldıkları kutsal mekâna mescit denir.",
         "concept": "Mescid"
       },
       {
         "concept": "Hicret",
-        "definition": "Peygamberimizin Mekke'den Medine'ye göç etmesi"
+        "definition": "Peygamberimizin ve Mekkeli Müslümanların 622 yılında Mekke'den Medine'ye göç etmesine hicret denir."
       },
       {
         "concept": "Yetim",
         "definition": "Babalık şefkatinden ve desteğinden erken yaşta mahrum kalmış çocuk."
       },
       {
-        "definition": "Allah yolunda savaşırken ölen kimse",
+        "definition": "Allah yolunda ve din uğrunda savaşırken hayatını kaybeden kimseye şehit denir.",
         "concept": "Şehit"
       },
       {
         "concept": "Sahabe",
-        "definition": "Peygamberimizin arkadaşları"
+        "definition": "Peygamberimiz Hz. Muhammed'i iman ederek gören, onun söz ve davranışlarına şahit olan Müslümanlara sahabe denir."
       },
       {
         "concept": "Ali bin Ebi Talib",

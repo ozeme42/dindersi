@@ -22,52 +22,52 @@
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "definition": "",
+        "definition": "Sadoğulları kabilesinden olan, İslam peygamberini bebeklik ve çocukluk döneminin ilk yıllarında emzirip büyüten göçebe kadın.",
         "concept": "Halime Hatun"
       },
       {
         "concept": "Sadoğulları",
-        "definition": ""
+        "definition": "Peygamberimizin sütannesi Halime'nin ait olduğu ve onun çocukluğunun bir bölümünü yanında geçirdiği Beni Sa'd kabilesine Sadoğulları denir."
       },
       {
         "concept": "Fil Vakası",
-        "definition": ""
+        "definition": "İslam peygamberinin doğduğu yıl Kâbe'yi yıkmak amacıyla Mekke'ye gelen ordunun mucizevi bir şekilde hezimete uğradığı tarihi olay."
       },
       {
         "concept": "Mekke",
-        "definition": ""
+        "definition": "Peygamberimiz Hz. Muhammed'in 571 yılında doğduğu, Kâbe'nin bulunduğu ve Hicaz bölgesinin en önemli şehridir."
       },
       {
-        "definition": "",
+        "definition": "Peygamberimizin babası olup oğlu doğmadan önce vefat eden Kureyşli Abdullah bin Abdülmuttalib'dir.",
         "concept": "Abdullah"
       },
       {
         "concept": "Süveybe",
-        "definition": ""
+        "definition": "Peygamberimizi kısa bir süre emziren, Hz. Hamza’nın da sütannesi olan hanım."
       },
       {
-        "definition": "",
+        "definition": "Peygamberimizin dedesi, Kureyş'in saygın liderlerinden biri olan ve torunu Muhammed'i himayesine alan Abdülmuttalib'dir.",
         "concept": "Abdülmuttalib"
       },
       {
         "concept": "Kâbe",
-        "definition": ""
+        "definition": "Mekke'de bulunan, Müslümanların ibadet ederken yöneldikleri ve yeryüzünde inşa edilen ilk kutsal ibadethane."
       },
       {
         "concept": "Halime",
-        "definition": ""
+        "definition": "Peygamberimizi çölde emzirip büyüten Beni Sa'd kabilesinden sütannesidir."
       },
       {
-        "definition": "",
+        "definition": "Peygamberimizin annesi olup oğlu altı yaşındayken vefat eden Hz. Âmine'dir.",
         "concept": "Amine"
       },
       {
-        "definition": "",
+        "definition": "Peygamberimiz Hz. Muhammed'in Mekke'de doğduğu miladi yıldır; bu yıl Fil Vakası'nın gerçekleştiği yıl olarak da bilinir.",
         "concept": "571"
       },
       {
         "concept": "Mevlit Kandili",
-        "definition": ""
+        "definition": "İslam peygamberinin dünyaya geldiği Rebiyülevvel ayının on ikinci gecesinde kutlanan mübarek gece."
       }
     ],
     "type": "conceptExplanation"
@@ -169,18 +169,18 @@
       },
       {
         "term": "Halime",
-        "definition": "Peygamberimizin sütannesinin adı"
+        "definition": "Peygamberimizi çölde emzirip büyüten Beni Sa'd kabilesinden sütannesidir."
       },
       {
         "term": "Abdülmuttalib",
-        "definition": "Peygamberimizin dedesinin adı"
+        "definition": "Peygamberimizin dedesi, Kureyş'in saygın liderlerinden biri olan ve torunu Muhammed'i himayesine alan Abdülmuttalib'dir."
       },
       {
         "term": "571",
-        "definition": "Peygamberimizin doğduğu yıl"
+        "definition": "Peygamberimiz Hz. Muhammed'in Mekke'de doğduğu miladi yıldır; bu yıl Fil Vakası'nın gerçekleştiği yıl olarak da bilinir."
       },
       {
-        "definition": "Peygamberimizin sütannesinin ait olduğu kabile",
+        "definition": "Peygamberimizin sütannesi Halime'nin ait olduğu ve onun çocukluğunun bir bölümünü yanında geçirdiği Beni Sa'd kabilesine Sadoğulları denir.",
         "term": "Sadoğulları"
       },
       {
@@ -193,7 +193,7 @@
       },
       {
         "term": "Amine",
-        "definition": "Peygamberimizin annesinin adı"
+        "definition": "Peygamberimizin annesi olup oğlu altı yaşındayken vefat eden Hz. Âmine'dir."
       },
       {
         "definition": "İslam peygamberinin dünyaya geldiği Rebiyülevvel ayının on ikinci gecesinde kutlanan mübarek gece.",
@@ -205,10 +205,10 @@
       },
       {
         "term": "Mekke",
-        "definition": "Peygamberimizin doğduğu şehir"
+        "definition": "Peygamberimiz Hz. Muhammed'in 571 yılında doğduğu, Kâbe'nin bulunduğu ve Hicaz bölgesinin en önemli şehridir."
       },
       {
-        "definition": "Peygamberimizin babasının adı",
+        "definition": "Peygamberimizin babası olup oğlu doğmadan önce vefat eden Kureyşli Abdullah bin Abdülmuttalib'dir.",
         "term": "Abdullah"
       }
     ],
@@ -437,35 +437,35 @@
     "isPublished": true,
     "conceptDefinitions": [
       {
-        "definition": "Peygamberimizin sütannesinin ait olduğu kabile",
+        "definition": "Peygamberimizin sütannesi Halime'nin ait olduğu ve onun çocukluğunun bir bölümünü yanında geçirdiği Beni Sa'd kabilesine Sadoğulları denir.",
         "concept": "Sadoğulları"
       },
       {
         "concept": "Abdullah",
-        "definition": "Peygamberimizin babasının adı"
+        "definition": "Peygamberimizin babası olup oğlu doğmadan önce vefat eden Kureyşli Abdullah bin Abdülmuttalib'dir."
       },
       {
         "concept": "Mevlit Kandili",
         "definition": "İslam peygamberinin dünyaya geldiği Rebiyülevvel ayının on ikinci gecesinde kutlanan mübarek gece."
       },
       {
-        "definition": "Peygamberimizin doğduğu yıl",
+        "definition": "Peygamberimiz Hz. Muhammed'in Mekke'de doğduğu miladi yıldır; bu yıl Fil Vakası'nın gerçekleştiği yıl olarak da bilinir.",
         "concept": "571"
       },
       {
-        "definition": "Peygamberimizin sütannesinin adı",
+        "definition": "Peygamberimizi çölde emzirip büyüten Beni Sa'd kabilesinden sütannesidir.",
         "concept": "Halime"
       },
       {
-        "definition": "Peygamberimizin annesinin adı",
+        "definition": "Peygamberimizin annesi olup oğlu altı yaşındayken vefat eden Hz. Âmine'dir.",
         "concept": "Amine"
       },
       {
-        "definition": "Peygamberimizin doğduğu şehir",
+        "definition": "Peygamberimiz Hz. Muhammed'in 571 yılında doğduğu, Kâbe'nin bulunduğu ve Hicaz bölgesinin en önemli şehridir.",
         "concept": "Mekke"
       },
       {
-        "definition": "Peygamberimizin dedesinin adı",
+        "definition": "Peygamberimizin dedesi, Kureyş'in saygın liderlerinden biri olan ve torunu Muhammed'i himayesine alan Abdülmuttalib'dir.",
         "concept": "Abdülmuttalib"
       },
       {

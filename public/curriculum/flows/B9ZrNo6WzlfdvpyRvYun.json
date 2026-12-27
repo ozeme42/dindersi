@@ -23,35 +23,35 @@
     "items": [
       {
         "concept": "Tevazu",
-        "definition": ""
+        "definition": "Alçak gönüllülük ve gösterişsizlik olarak tanımlanan davranış biçimine tevazu denir."
       },
       {
         "concept": "Besmele",
-        "definition": ""
+        "definition": "Bir işe başlarken 'Bismillahirrahmanirrahim' demeye besmele denir."
       },
       {
         "concept": "Helal",
-        "definition": ""
+        "definition": "Dinen yapılması, yenilmesi veya içilmesi izin verilen şeylere helal denir."
       },
       {
         "concept": "İsraf",
-        "definition": ""
+        "definition": "Sahip olunan nimetlerin gereksiz yere harcanmasına ve ölçüsüz tüketilmesine israf denir."
       },
       {
         "concept": "Rızık",
-        "definition": ""
+        "definition": "Allah'ın canlılara verdiği yiyecek, içecek ve diğer tüm nimetlere rızık denir."
       },
       {
         "concept": "Sofra Adabı",
-        "definition": ""
+        "definition": "Yemek yerken uyulması gereken görgü ve nezaket kurallarına sofra adabı denir."
       },
       {
         "concept": "Bereket",
-        "definition": ""
+        "definition": "Allah'ın verdiği nimetlerin çoğalması, verimli olması ve hayırlı sonuç vermesine bereket denir."
       },
       {
         "concept": "Sünnet",
-        "definition": ""
+        "definition": "Peygamber Efendimizin söz, fiil ve onaylarının genel adıdır."
       }
     ],
     "isPublished": true
@@ -255,31 +255,31 @@
     "cards": [
       {
         "term": "Tevazu",
-        "definition": "Alçakgönüllülük ve gösterişsizlik olarak tanımlanan davranış şekli nedir?"
+        "definition": "Alçak gönüllülük ve gösterişsizlik olarak tanımlanan davranış biçimine tevazu denir."
       },
       {
         "term": "Besmele",
-        "definition": "Yemeğe başlamadan önce \"Bismillahirrahmanirrahim\" demenin adı nedir?"
+        "definition": "Bir işe başlarken 'Bismillahirrahmanirrahim' demeye besmele denir."
       },
       {
         "term": "Helal",
-        "definition": "Dinen yenilmesine izin verilen yiyecek ve içeceklere ne denir?"
+        "definition": "Dinen yapılması, yenilmesi veya içilmesi izin verilen şeylere helal denir."
       },
       {
         "term": "İsraf",
-        "definition": "Sahip olunan nimetlerin gereksiz yere harcanmasına ne denir?"
+        "definition": "Sahip olunan nimetlerin gereksiz yere harcanmasına ve ölçüsüz tüketilmesine israf denir."
       },
       {
         "term": "Rızık",
-        "definition": "Allah'ın verdiği yiyecek, içecek ve diğer tüm nimetler için kullanılan kelime nedir?"
+        "definition": "Allah'ın canlılara verdiği yiyecek, içecek ve diğer tüm nimetlere rızık denir."
       },
       {
         "term": "Sofra Adabı",
-        "definition": "Yemek yerken uyulması gereken kurallar nelerdir?"
+        "definition": "Yemek yerken uyulması gereken görgü ve nezaket kurallarına sofra adabı denir."
       },
       {
         "term": "Bereket",
-        "definition": "Allah'ın verdiği nimetlerin çoğalması ve verimli olması anlamına gelen kelime nedir?"
+        "definition": "Allah'ın verdiği nimetlerin çoğalması, verimli olması ve hayırlı sonuç vermesine bereket denir."
       },
       {
         "term": "Sünnet",
@@ -347,31 +347,31 @@
     "conceptDefinitions": [
       {
         "concept": "Tevazu",
-        "definition": "Alçakgönüllülük ve gösterişsizlik olarak tanımlanan davranış şekli nedir?"
+        "definition": "Alçak gönüllülük ve gösterişsizlik olarak tanımlanan davranış biçimine tevazu denir."
       },
       {
         "concept": "Besmele",
-        "definition": "Yemeğe başlamadan önce \"Bismillahirrahmanirrahim\" demenin adı nedir?"
+        "definition": "Bir işe başlarken 'Bismillahirrahmanirrahim' demeye besmele denir."
       },
       {
         "concept": "Helal",
-        "definition": "Dinen yenilmesine izin verilen yiyecek ve içeceklere ne denir?"
+        "definition": "Dinen yapılması, yenilmesi veya içilmesi izin verilen şeylere helal denir."
       },
       {
         "concept": "İsraf",
-        "definition": "Sahip olunan nimetlerin gereksiz yere harcanmasına ne denir?"
+        "definition": "Sahip olunan nimetlerin gereksiz yere harcanmasına ve ölçüsüz tüketilmesine israf denir."
       },
       {
         "concept": "Rızık",
-        "definition": "Allah'ın verdiği yiyecek, içecek ve diğer tüm nimetler için kullanılan kelime nedir?"
+        "definition": "Allah'ın canlılara verdiği yiyecek, içecek ve diğer tüm nimetlere rızık denir."
       },
       {
         "concept": "Sofra Adabı",
-        "definition": "Yemek yerken uyulması gereken kurallar nelerdir?"
+        "definition": "Yemek yerken uyulması gereken görgü ve nezaket kurallarına sofra adabı denir."
       },
       {
         "concept": "Bereket",
-        "definition": "Allah'ın verdiği nimetlerin çoğalması ve verimli olması anlamına gelen kelime nedir?"
+        "definition": "Allah'ın verdiği nimetlerin çoğalması, verimli olması ve hayırlı sonuç vermesine bereket denir."
       },
       {
         "concept": "Sünnet",

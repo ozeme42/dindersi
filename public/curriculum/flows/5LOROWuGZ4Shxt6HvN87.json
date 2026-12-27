@@ -28,42 +28,42 @@
     "items": [
       {
         "concept": "İbadet",
-        "definition": ""
+        "definition": "Allah'ın hoşnutluğunu kazandıran her türlü davranıştır."
       },
       {
         "concept": "Cuma Namazı",
-        "definition": ""
+        "definition": "Haftada bir cemaatle kılınan farz ibadettir."
       },
       {
-        "definition": "",
+        "definition": "Tekbirle başlayıp selamla biten bedenî bir ibadettir.",
         "concept": "Namaz"
       },
       {
-        "definition": "",
+        "definition": "Vefat eden Müslüman için kılınan farz ibadettir.",
         "concept": "Cenaze Namazı"
       },
       {
         "concept": "Vacip",
-        "definition": ""
+        "definition": "Kesin emir olmasa da yapılması istenen ibadettir."
       },
       {
         "concept": "Bayram Namazı",
-        "definition": ""
+        "definition": "Ramazan ve Kurban bayramlarında kılınan vacip ibadettir."
       },
       {
         "concept": "Nafile",
-        "definition": ""
+        "definition": "Peygamberimizin farz veya vacip dışı kıldığı ibadetlerdir."
       },
       {
-        "definition": "",
+        "definition": "Ramazanda yatsı ile vitir arası kılınır.",
         "concept": "Teravih Namazı"
       },
       {
         "concept": "Vitir Namazı",
-        "definition": ""
+        "definition": "Yatsı sonrası kılınan vacip ibadettir."
       },
       {
-        "definition": "",
+        "definition": "Yüce Allah'ın kesin olarak emrettiği eylemdir.",
         "concept": "Farz"
       }
     ]

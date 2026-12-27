@@ -23,35 +23,35 @@
     "items": [
       {
         "concept": "Vatan",
-        "definition": ""
+        "definition": "Bir milletin üzerinde egemen olduğu, belirli sınırları olan toprak parçasıdır."
       },
       {
         "concept": "Millet",
-        "definition": ""
+        "definition": "Aynı topraklarda yaşayan, ortak değerlere sahip insan topluluğudur."
       },
       {
         "concept": "Şehit",
-        "definition": ""
+        "definition": "Din, vatan veya can güvenliği uğruna savaşırken ölen kişiye denir."
       },
       {
         "concept": "Gazi",
-        "definition": ""
+        "definition": "Vatan savunmasına katılıp sağ dönen kahramana denir."
       },
       {
         "concept": "Vatanseverlik",
-        "definition": ""
+        "definition": "Vatanını koruma, geliştirme ve ileriye taşıma sorumluluğunu üstlenmektir."
       },
       {
         "concept": "Bağımsızlık",
-        "definition": ""
+        "definition": "Bir milletin kendi kararlarını özgürce alabilme ve yönetebilme gücüdür."
       },
       {
         "concept": "Milli Birlik",
-        "definition": ""
+        "definition": "Vatanın bölünmez bütünlüğü için toplumun kenetlenmesidir."
       },
       {
         "concept": "Fedakarlık",
-        "definition": ""
+        "definition": "Vatanın selameti için gerektiğinde canını ortaya koyma erdemidir."
       }
     ],
     "isPublished": true

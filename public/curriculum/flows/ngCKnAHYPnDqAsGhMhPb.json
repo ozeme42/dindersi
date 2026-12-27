@@ -23,59 +23,59 @@
     "items": [
       {
         "concept": "Hz. Amine",
-        "definition": ""
+        "definition": "Peygamberimizin annesi olup oğlunu emzirdikten sonra Mekke'ye dönmüş ve o altı yaşındayken vefat etmiştir; kabri Medine yakınlarındaki Ebva'dadır."
       },
       {
-        "definition": "",
+        "definition": "Peygamberimizin gençliğinde katıldığı, haksızlıklara karşı kurulan Erdemliler Birliği.",
         "concept": "Hilfülfudul"
       },
       {
-        "definition": "",
+        "definition": "Annesinin vefatından sonra Peygamberimizi dedesine getiren dadısı.",
         "concept": "Ümmü Eymen"
       },
       {
-        "definition": "",
+        "definition": "Peygamberimizin dedesi, Kureyş'in saygın lideri olup babası vefat edince torunu Muhammed'i yanına alıp sevgiyle büyütmüştür.",
         "concept": "Abdülmuttalib"
       },
       {
         "concept": "Rahip Bahira",
-        "definition": ""
+        "definition": "Peygamberimiz henüz çocukken amcası Ebu Talib'le Şam'a giderken kendisini tanıyıp peygamberlik işaretlerini gören Hristiyan din adamıdır."
       },
       {
-        "definition": "",
+        "definition": "Peygamberimizin amcası olup dedesi Abdülmuttalib'in vefatından sonra onu himayesine alan ve peygamberliği boyunca onu koruyan Kureyş lideridir.",
         "concept": "Ebu Talib"
       },
       {
-        "definition": "",
+        "definition": "Peygamberimiz Hz. Muhammed'in 571 yılında doğduğu, Kâbe'nin bulunduğu ve Hicaz bölgesinin en önemli şehridir.",
         "concept": "Mekke"
       },
       {
-        "definition": "",
+        "definition": "Peygamberimizin hicret ederek yerleştiği, İslam devletinin başkenti olan kutsal şehre Medine denir.",
         "concept": "Medine"
       },
       {
         "concept": "Ebva",
-        "definition": ""
+        "definition": "Peygamberimizin annesi Hz. Amine’nin Mekke’ye dönüş yolunda vefat ettiği köy."
       },
       {
-        "definition": "",
+        "definition": "Ticaret yolları üzerinde bulunan, Peygamberimizin gençliğinde kervanlarla gittiği ve Rahip Bahira ile karşılaştığı tarihi Suriye şehridir.",
         "concept": "Şam"
       },
       {
         "concept": "Süt Kardeşler",
-        "definition": ""
+        "definition": "Peygamberimizin sütannesinin çocukları; Abdullah, Üneyse ve Şeyma."
       },
       {
         "concept": "Senetülhüzün",
-        "definition": ""
+        "definition": "Ebu Talib ve Hz. Hatice’nin vefat ettiği \"Hüzün Yılı\"."
       },
       {
-        "definition": "",
+        "definition": "Peygamberimizin sütannesi Halime'nin ait olduğu ve onun çocukluğunun bir bölümünü yanında geçirdiği Beni Sa'd kabilesine Sadoğulları denir.",
         "concept": "Sadoğulları"
       },
       {
         "concept": "Fatıma Hatun",
-        "definition": ""
+        "definition": "Ebu Talib’in eşi, Peygamberimizin \"Annemden sonraki annem\" dediği yengesi."
       }
     ]
   },
@@ -163,23 +163,23 @@
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "definition": "Peygamberimizin dedesi",
+        "definition": "Peygamberimizin dedesi, Kureyş'in saygın lideri olup babası vefat edince torunu Muhammed'i yanına alıp sevgiyle büyütmüştür.",
         "term": "Abdülmuttalib"
       },
       {
         "term": "Sadoğulları",
-        "definition": "Peygamberimizin çocukluğunun bir kısmını geçirdiği yer"
+        "definition": "Peygamberimizin sütannesi Halime'nin ait olduğu ve onun çocukluğunun bir bölümünü yanında geçirdiği Beni Sa'd kabilesine Sadoğulları denir."
       },
       {
         "term": "Bahira",
-        "definition": "Peygamberimizin peygamberliğini önceden haber veren rahip"
+        "definition": "Peygamberimiz henüz çocukken amcası Ebu Talib'le Şam'a giderken kendisini tanıyıp peygamberlik işaretlerini gören Hristiyan din adamına Rahip Bahira denir."
       },
       {
         "term": "Ümmü Eymen",
         "definition": "Annesinin vefatından sonra Peygamberimizi dedesine getiren dadısı."
       },
       {
-        "definition": "Peygamberimizin amcası",
+        "definition": "Peygamberimizin amcası olup dedesi Abdülmuttalib'in vefatından sonra onu himayesine alan ve peygamberliği boyunca koruyan Kureyş liderine Ebu Talib denir.",
         "term": "Ebu Talip"
       },
       {
@@ -196,7 +196,7 @@
       },
       {
         "term": "Halime",
-        "definition": "Peygamberimizin sütannesi"
+        "definition": "Peygamberimizi çölde emzirip büyüten Beni Sa'd kabilesinden sütannesine Halime denir."
       },
       {
         "term": "Süt Kardeşler",
@@ -204,7 +204,7 @@
       },
       {
         "term": "Mekke",
-        "definition": "Peygamberimizin doğduğu şehir"
+        "definition": "Peygamberimiz Hz. Muhammed'in 571 yılında doğduğu, Kâbe'nin bulunduğu ve Hicaz bölgesinin en önemli şehridir."
       },
       {
         "definition": "Peygamberimizin annesi Hz. Amine’nin Mekke’ye dönüş yolunda vefat ettiği köy.",
@@ -212,10 +212,10 @@
       },
       {
         "term": "Amine",
-        "definition": "Peygamberimizin annesi"
+        "definition": "Peygamberimizin annesi olup oğlunu emzirdikten sonra Mekke'ye dönmüş ve o altı yaşındayken vefat etmiş olan Hz. Âmine'dir."
       },
       {
-        "definition": "Peygamberimizin hicret ettiği şehir",
+        "definition": "Peygamberimizin hicret ederek yerleştiği, İslam devletinin başkenti olan kutsal şehre Medine denir.",
         "term": "Medine"
       }
     ],
@@ -339,15 +339,15 @@
     "noteTitle": "3. Peygamberimizin Çocukluğu - Önemli Ders Notları & Anahtar Kavramlar",
     "conceptDefinitions": [
       {
-        "definition": "Peygamberimizin dedesi",
+        "definition": "Peygamberimizin dedesi, Kureyş'in saygın lideri olup babası vefat edince torunu Muhammed'i yanına alıp sevgiyle büyütmüştür.",
         "concept": "Abdülmuttalib"
       },
       {
         "concept": "Sadoğulları",
-        "definition": "Peygamberimizin çocukluğunun bir kısmını geçirdiği yer"
+        "definition": "Peygamberimizin sütannesi Halime'nin ait olduğu ve onun çocukluğunun bir bölümünü yanında geçirdiği Beni Sa'd kabilesine Sadoğulları denir."
       },
       {
-        "definition": "Peygamberimizin peygamberliğini önceden haber veren rahip",
+        "definition": "Peygamberimiz henüz çocukken amcası Ebu Talib'le Şam'a giderken kendisini tanıyıp peygamberlik işaretlerini gören Hristiyan din adamına Rahip Bahira denir.",
         "concept": "Bahira"
       },
       {
@@ -356,7 +356,7 @@
       },
       {
         "concept": "Ebu Talip",
-        "definition": "Peygamberimizin amcası"
+        "definition": "Peygamberimizin amcası olup dedesi Abdülmuttalib'in vefatından sonra onu himayesine alan ve peygamberliği boyunca koruyan Kureyş liderine Ebu Talib denir."
       },
       {
         "concept": "Hilfülfudul",
@@ -372,7 +372,7 @@
       },
       {
         "concept": "Halime",
-        "definition": "Peygamberimizin sütannesi"
+        "definition": "Peygamberimizi çölde emzirip büyüten Beni Sa'd kabilesinden sütannesine Halime denir."
       },
       {
         "definition": "Peygamberimizin sütannesinin çocukları; Abdullah, Üneyse ve Şeyma.",
@@ -380,7 +380,7 @@
       },
       {
         "concept": "Mekke",
-        "definition": "Peygamberimizin doğduğu şehir"
+        "definition": "Peygamberimiz Hz. Muhammed'in 571 yılında doğduğu, Kâbe'nin bulunduğu ve Hicaz bölgesinin en önemli şehridir."
       },
       {
         "definition": "Peygamberimizin annesi Hz. Amine’nin Mekke’ye dönüş yolunda vefat ettiği köy.",
@@ -388,11 +388,11 @@
       },
       {
         "concept": "Amine",
-        "definition": "Peygamberimizin annesi"
+        "definition": "Peygamberimizin annesi olup oğlunu emzirdikten sonra Mekke'ye dönmüş ve o altı yaşındayken vefat etmiş olan Hz. Âmine'dir."
       },
       {
         "concept": "Medine",
-        "definition": "Peygamberimizin hicret ettiği şehir"
+        "definition": "Peygamberimizin hicret ederek yerleştiği, İslam devletinin başkenti olan kutsal şehre Medine denir."
       }
     ],
     "isPublished": true,

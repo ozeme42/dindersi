@@ -21,71 +21,71 @@
   {
     "items": [
       {
-        "definition": "",
+        "definition": "Hangi namazın kılınacağına kalben karar verip niyet etmek.",
         "concept": "Niyet"
       },
       {
-        "definition": "",
+        "definition": "Namaz kılarken Kıbleye (Kâbe'ye) yönelmek.",
         "concept": "İstikbalikıble"
       },
       {
-        "definition": "",
+        "definition": "Elleri dizlere koyarak eğilmek, sırtı düz tutmak.",
         "concept": "Rükû"
       },
       {
         "concept": "Secde",
-        "definition": ""
+        "definition": "Alnı, burnu, elleri, dizleri ve ayakları yere koyarak kapanmak."
       },
       {
-        "definition": "",
+        "definition": "Namazın sonunda (son oturuşta) duaları okuyacak kadar oturmak.",
         "concept": "Ka'de-i Ahîre"
       },
       {
         "concept": "Gusül",
-        "definition": ""
+        "definition": "Cünüplük, hayız ve nifas gibi durumlardan sonra vücudun tamamının niyetle ve usulüne uygun olarak yıkanmasına gusül (boy abdesti) denir."
       },
       {
         "concept": "Cuma Namazı",
-        "definition": ""
+        "definition": "Erkeklere farz olan, cemaatle kılınan ve hutbe okunan haftalık namaz."
       },
       {
         "concept": "Kıraat",
-        "definition": ""
+        "definition": "Namazda Kur'an'dan sure veya ayet okumak."
       },
       {
         "concept": "Teravih Namazı",
-        "definition": ""
+        "definition": "Ramazan ayında yatsıdan sonra kılınan sünnet namaz."
       },
       {
-        "definition": "",
+        "definition": "Namazı belirlenen zaman dilimi içinde (vaktinde) kılmak.",
         "concept": "Vakit"
       },
       {
         "concept": "Hadesten Taharet",
-        "definition": ""
+        "definition": "Abdest, gusül veya teyemmüm alarak manevi kirlerden temizlenmek."
       },
       {
         "concept": "Selam",
-        "definition": ""
+        "definition": "Başı önce sağa, sonra sola çevirerek namazı bitirmek."
       },
       {
         "concept": "Mesh",
-        "definition": ""
+        "definition": "Abdest alırken başın dörtte birini ıslak elle silmek."
       },
       {
         "concept": "Cenaze Namazı",
-        "definition": ""
+        "definition": "Ölen Müslüman için kılınan, rükûsu ve secdesi olmayan, ayakta yapılan dua niteliğindeki namaz."
       },
       {
-        "definition": "",
+        "definition": "Su bulunmadığı durumlarda yapılan temizlik.",
         "concept": "Teyemmüm"
       },
       {
         "concept": "Kıyam",
-        "definition": ""
+        "definition": "Namazda ayakta durmaya kıyam denir; kıyam namazın farzlarından olup namaza duruşun temelini oluşturur."
       },
       {
-        "definition": "",
+        "definition": "\"Allahüekber\" diyerek namaza başlamak.",
         "concept": "İftitah Tekbiri"
       }
     ],
@@ -357,7 +357,7 @@
         "term": "Bayram Namazı"
       },
       {
-        "definition": "Tüm vücudun yıkandığı boy abdesti.",
+        "definition": "Cünüplük, hayız ve nifas gibi durumlardan sonra vücudun tamamının niyetle ve usulüne uygun olarak yıkanmasına gusül (boy abdesti) denir.",
         "term": "Gusül"
       },
       {
@@ -402,7 +402,7 @@
       },
       {
         "term": "Kıyam",
-        "definition": "Namazda ayakta durmak."
+        "definition": "Namazda ayakta durmaya kıyam denir; kıyam namazın farzlarından olup namaza duruşun temelini oluşturur."
       }
     ]
   },
@@ -542,7 +542,7 @@
         "definition": "Yılda iki kez (Ramazan ve Kurban) kılınan, cemaatle yapılan vacip namaz."
       },
       {
-        "definition": "Tüm vücudun yıkandığı boy abdesti.",
+        "definition": "Cünüplük, hayız ve nifas gibi durumlardan sonra vücudun tamamının niyetle ve usulüne uygun olarak yıkanmasına gusül (boy abdesti) denir.",
         "concept": "Gusül"
       },
       {
@@ -587,7 +587,7 @@
       },
       {
         "concept": "Kıyam",
-        "definition": "Namazda ayakta durmak."
+        "definition": "Namazda ayakta durmaya kıyam denir; kıyam namazın farzlarından olup namaza duruşun temelini oluşturur."
       }
     ],
     "noteTitle": "2. Namazın Kılınışı - Önemli Ders Notları & Anahtar Kavramlar"

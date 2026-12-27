@@ -28,54 +28,54 @@
     "items": [
       {
         "concept": "Hz. Hatice",
-        "definition": ""
+        "definition": "Peygamberimize ilk iman eden yüce ahlaklı eşidir."
       },
       {
-        "definition": "",
+        "definition": "Peygamberimizin amcasının oğlu olup çocuk yaşta Müslüman olan ilk kişidir.",
         "concept": "Hz. Ali"
       },
       {
         "concept": "Gizli Davet",
-        "definition": ""
+        "definition": "Müşriklerin tepkilerinden korunmak ve yeni Müslümanların zarar görmesini engellemek amacıyla ilk üç yıl boyunca inanç esaslarının yalnızca güvenilir kişilere anlatıldığı süreç."
       },
       {
         "concept": "Boykot",
-        "definition": ""
+        "definition": "Mekkeli müşriklerin Müslümanları dinlerinden vazgeçirmek amacıyla üç yıl boyunca onlarla ticareti, evliliği, konuşmayı ve her türlü yardımlaşmayı yasakladığı toplumsal tecrit."
       },
       {
         "concept": "Cebrail",
-        "definition": ""
+        "definition": "Allah ile peygamberler arasında elçilik yapan, ilahi emir ve ayetleri getirmekle görevli vahiy meleğidir."
       },
       {
-        "definition": "",
+        "definition": "Peygamberliğin onuncu yılında, Hz. Peygamber'in en büyük destekçileri olan eşi Hz. Hatice ile amcası Ebu Talib'in peş peşe vefat ettiği zaman dilimi.",
         "concept": "Hüzün Yılı"
       },
       {
-        "definition": "",
+        "definition": "Kur'an'ın ilk inen suresi olup Peygamberimize Hira Mağarası'nda gelen ilk beş ayetinde okuma ve Allah'ın adıyla okumayı emreder.",
         "concept": "Alak Suresi"
       },
       {
-        "definition": "",
+        "definition": "İlahi emir doğrultusunda inancın önce yakın akrabalara, ardından Safa Tepesi'nde tüm Mekke halkına alenen duyurulmaya başlandığı dönem.",
         "concept": "Açık Davet"
       },
       {
-        "definition": "",
+        "definition": "Peygamberimizin evlatlığı ve ilk Müslüman olan azatlı köledir.",
         "concept": "Zeyd bin Harise"
       },
       {
-        "definition": "",
+        "definition": "Peygamberlerin Allah'tan aldıkları ilahi buyrukları insanlara eksiksiz bildirmesi ve inanca çağrı yapması faaliyeti.",
         "concept": "Tebliğ"
       },
       {
-        "definition": "",
+        "definition": "Peygamberimizin en yakın dostu ve aile dışından ilk Müslüman erkek.",
         "concept": "Hz. Ebu Bekir"
       },
       {
         "concept": "Hira Mağarası",
-        "definition": ""
+        "definition": "Hz. Muhammed'in toplumdaki haksızlık ve kötülüklerden uzaklaşarak yalnız kaldığı, tefekkür ettiği ve ilk vahye mazhar olduğu mekan."
       },
       {
-        "definition": "",
+        "definition": "İlk vahyin gelişinden sonra bir müddet vahyin kesintiye uğradığı ve ilahi mesajın inmediği ara dönem.",
         "concept": "Fetretülvahiy"
       }
     ],
@@ -145,7 +145,7 @@
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "definition": "İlk vahiy",
+        "definition": "Kur'an'ın ilk inen suresi olup Peygamberimize Hira Mağarası'nda gelen ilk beş ayetinde okuma ve Allah'ın adıyla okumayı emreder.",
         "term": "Alak Suresi"
       },
       {
@@ -177,11 +177,11 @@
         "definition": "İlahi emir doğrultusunda inancın önce yakın akrabalara, ardından Safa Tepesi'nde tüm Mekke halkına alenen duyurulmaya başlandığı dönem."
       },
       {
-        "definition": "Hz. Muhammed'in toplumdaki haksızlık ve kötülüklerden uzaklaşarak yalnız kaldığı, tefekkür ettiği ve ilk vahye mazhar olduğu mekan.",
+        "definition": "Mekke yakınlarındaki Nur Dağı'nda bulunan, Peygamberimizin ibadet ve tefekkür için çekildiği ve ilk vahyin geldiği mağaraya Hira Mağarası denir.",
         "term": "Hira Mağarası"
       },
       {
-        "definition": "Peygamberlerin Allah'tan aldıkları ilahi buyrukları insanlara eksiksiz bildirmesi ve inanca çağrı yapması faaliyeti.",
+        "definition": "Peygamberlerin Allah'tan aldıkları vahyi insanlara eksiksiz ve doğru bir şekilde iletmesine tebliğ denir.",
         "term": "Tebliğ"
       },
       {
@@ -426,7 +426,7 @@
     "type": "notebookNote",
     "conceptDefinitions": [
       {
-        "definition": "Peygamberlerin Allah'tan aldıkları ilahi buyrukları insanlara eksiksiz bildirmesi",
+        "definition": "Peygamberlerin Allah'tan aldıkları vahyi insanlara eksiksiz ve doğru bir şekilde iletmesine tebliğ denir.",
         "concept": "Tebliğ"
       },
       {
@@ -466,7 +466,7 @@
         "concept": "Hz. Ebu Bekir"
       },
       {
-        "definition": "İlk vahyin geldiği yer",
+        "definition": "Mekke yakınlarındaki Nur Dağı'nda bulunan, Peygamberimizin ibadet ve tefekkür için çekildiği ve ilk vahyin geldiği mağaraya Hira Mağarası denir.",
         "concept": "Hira Mağarası"
       },
       {
@@ -474,7 +474,7 @@
         "concept": "Cebrail"
       },
       {
-        "definition": "İlk vahiy",
+        "definition": "Kur'an'ın ilk inen suresi olup Peygamberimize Hira Mağarası'nda gelen ilk beş ayetinde okuma ve Allah'ın adıyla okumayı emreder.",
         "concept": "Alak Suresi"
       }
     ],

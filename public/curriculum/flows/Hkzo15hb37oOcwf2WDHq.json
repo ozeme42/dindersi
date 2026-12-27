@@ -24,35 +24,35 @@
     "items": [
       {
         "concept": "Putperest",
-        "definition": ""
+        "definition": "Taş veya ağaç nesnelere tapan kişiler."
       },
       {
         "concept": "Bedevi",
-        "definition": ""
+        "definition": "Çöllerde göçebe yaşayanlara verilen ad."
       },
       {
         "concept": "Cahiliye Dönemi",
-        "definition": ""
+        "definition": "Adaletsizliğin, putperestliğin yaygın olduğu zaman."
       },
       {
         "concept": "Kabile",
-        "definition": ""
+        "definition": "Aynı soydan gelen ve kan bağıyla birbirine bağlı insan topluluğuna kabile denir."
       },
       {
         "concept": "Put",
-        "definition": ""
+        "definition": "İbadet için yapılan taş veya ağaç nesneler."
       },
       {
         "concept": "Şirk",
-        "definition": ""
+        "definition": "Allah'a başka ilahlar ortak koşmak."
       },
       {
         "concept": "Kâbe",
-        "definition": ""
+        "definition": "Mekke'de bulunan, Müslümanların kıblesi olan ve Hz. İbrahim ile oğlu Hz. İsmail tarafından inşa edilen yeryüzündeki ilk ibadet yeridir."
       },
       {
         "concept": "Hanif",
-        "definition": ""
+        "definition": "Cahiliye döneminde Allah'ın tek olduğuna inananlar."
       }
     ],
     "isPublished": true
@@ -277,7 +277,7 @@
       },
       {
         "term": "Kabile",
-        "definition": "Kan bağıyla bağlı insan topluluğu."
+        "definition": "Aynı soydan gelen ve kan bağıyla birbirine bağlı insan topluluğuna kabile denir."
       },
       {
         "term": "Put",
@@ -289,7 +289,7 @@
       },
       {
         "term": "Kâbe",
-        "definition": "Yeryüzündeki ilk ibadet yeri."
+        "definition": "Mekke'de bulunan, Müslümanların kıblesi olan ve Hz. İbrahim ile oğlu Hz. İsmail tarafından inşa edilen yeryüzündeki ilk ibadet yeridir."
       },
       {
         "term": "Hanif",
@@ -369,7 +369,7 @@
       },
       {
         "concept": "Kabile",
-        "definition": "Kan bağıyla bağlı insan topluluğu."
+        "definition": "Aynı soydan gelen ve kan bağıyla birbirine bağlı insan topluluğuna kabile denir."
       },
       {
         "concept": "Put",
@@ -381,7 +381,7 @@
       },
       {
         "concept": "Kâbe",
-        "definition": "Yeryüzündeki ilk ibadet yeri."
+        "definition": "Mekke'de bulunan, Müslümanların kıblesi olan ve Hz. İbrahim ile oğlu Hz. İsmail tarafından inşa edilen yeryüzündeki ilk ibadet yeridir."
       },
       {
         "concept": "Hanif",

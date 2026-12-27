@@ -78,15 +78,15 @@
   {
     "cards": [
       {
-        "definition": "Allah'ın bir ve tek olduğuna, eşi ve benzerinin olmadığına inanmak ne olarak adlandırılır?",
+        "definition": "Yüce Allah'ın bir ve tek olduğuna, O'nun eşi ve benzeri bulunmadığına inanmaya tevhit denir.",
         "term": "Tevhit"
       },
       {
-        "definition": "Allah'ın yarattığı tüm varlıkların ve olayların tamamı nedir?",
+        "definition": "Yüce Allah'ın yarattığı tüm varlıkların ve olayların tamamına kâinat denir.",
         "term": "Kâinat"
       },
       {
-        "definition": "Allah'ın sözlerini içeren kutsal kitap nedir?",
+        "definition": "Allah'ın Hz. Muhammed'e (s.a.v.) vahiy yoluyla indirdiği ve insanlığa ebedî bir rehber olan kutsal kitaba Kur'an-ı Kerim denir.",
         "term": "Kur'an-ı Kerim"
       },
       {
@@ -106,7 +106,7 @@
         "term": "Yaratma"
       },
       {
-        "definition": "Allah'a inanmakla birlikte başka varlıkları da tanrı kabul etmek nedir?",
+        "definition": "Yüce Allah'ın birliğine inanmayıp O'na başka varlıkları ortak koşmaya ve O'nun dışında ilahlar edinmeye şirk denir.",
         "term": "Şirk"
       },
       {
@@ -119,7 +119,7 @@
       },
       {
         "term": "(cc)",
-        "definition": "\"Yüceler Yücesi\" anlamına gelen kısaltma nedir?"
+        "definition": "Allah'ın 'celle celâlühû' ifadesinin kısaltması olup 'Yüceler Yücesi' anlamına gelen saygı ifadesine (cc) denir."
       },
       {
         "definition": "Allah'a karşı sevgi, saygı ve bağlılığı göstermek için yapılan davranışlar.",
@@ -127,7 +127,7 @@
       },
       {
         "term": "Allah",
-        "definition": "Evrendeki her şeyin yaratıcısı ve sahibi, tek ilah kimdir?"
+        "definition": "Evrendeki her şeyin yaratıcısı, sahibi ve tek ilahı olan Yüce Zat'a Allah denir."
       },
       {
         "definition": "Yüceler yücesi anlamına gelen saygı ifadesi.",
@@ -246,14 +246,14 @@
     "conceptDefinitions": [
       {
         "concept": "Tevhit",
-        "definition": "Allah'ın bir ve tek olduğuna, eşi ve benzerinin olmadığına inanmak ne olarak adlandırılır?"
+        "definition": "Yüce Allah'ın bir ve tek olduğuna, O'nun eşi ve benzeri bulunmadığına inanmaya tevhit denir."
       },
       {
         "concept": "Kâinat",
-        "definition": "Allah'ın yarattığı tüm varlıkların ve olayların tamamı nedir?"
+        "definition": "Yüce Allah'ın yarattığı tüm varlıkların ve olayların tamamına kâinat denir."
       },
       {
-        "definition": "Allah'ın sözlerini içeren kutsal kitap nedir?",
+        "definition": "Allah'ın Hz. Muhammed'e (s.a.v.) vahiy yoluyla indirdiği ve insanlığa ebedî bir rehber olan kutsal kitaba Kur'an-ı Kerim denir.",
         "concept": "Kur'an-ı Kerim"
       },
       {
@@ -262,14 +262,14 @@
       },
       {
         "concept": "Şirk",
-        "definition": "Allah'a inanmakla birlikte başka varlıkları da tanrı kabul etmek nedir?"
+        "definition": "Yüce Allah'ın birliğine inanmayıp O'na başka varlıkları ortak koşmaya ve O'nun dışında ilahlar edinmeye şirk denir."
       },
       {
         "concept": "Dua",
         "definition": "Allah'a istek ve dileklerimizi iletmek için yaptığımız yalvarış."
       },
       {
-        "definition": "\"Yüceler Yücesi\" anlamına gelen kısaltma nedir?",
+        "definition": "Allah'ın 'celle celâlühû' ifadesinin kısaltması olup 'Yüceler Yücesi' anlamına gelen saygı ifadesine (cc) denir.",
         "concept": "(cc)"
       },
       {
@@ -277,7 +277,7 @@
         "definition": "Allah'a karşı sevgi, saygı ve bağlılığı göstermek için yapılan davranışlar."
       },
       {
-        "definition": "Evrendeki her şeyin yaratıcısı ve sahibi, tek ilah kimdir?",
+        "definition": "Evrendeki her şeyin yaratıcısı, sahibi ve tek ilahı olan Yüce Zat'a Allah denir.",
         "concept": "Allah"
       }
     ],
