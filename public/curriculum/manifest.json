@@ -65,24 +65,24 @@
                   "id": "kwxj5NPbXtvCgdbL2JJc",
                   "title": "1. Cezim ve Şedde",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasFlowContent": true,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "gcFCpy8CZRPdsK9J4ypD",
                   "title": "2. Tenvin",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasFlowContent": true,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "yhMUnCwKq9UdewwUfbVa",
                   "title": "3. Tahiyyat Duası ve Anlamı",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasFlowContent": true,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
               ]
@@ -97,32 +97,32 @@
                   "id": "lN0qcXlcG2FHUtuZAXf7",
                   "title": "1. Med Harfleri",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasFlowContent": true,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "RdX29gfFuVIzGFaEsxg7",
                   "title": "2. Okunuşla İlgili Özel Durumlar",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasFlowContent": true,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "wfCYimQZWBFxkaPYnB8V",
                   "title": "3. Fatiha Suresi ve Bakara Suresinin 1-24. Ayetleri",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasFlowContent": true,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "U0fCCiCXFxTxZ3vyG6a1",
                   "title": "4. Fatiha Suresi ve Anlamı",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasFlowContent": true,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
               ]
@@ -137,32 +137,32 @@
                   "id": "wDOCswFpwxQ3BRue8wBD",
                   "title": "1. Med Çeşitleri",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasFlowContent": true,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "Pi93nTRmgWmms2tZACAY",
                   "title": "2. Bakara Suresinin 25-83. Ayetleri",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasFlowContent": true,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "dMWnOzYyQJjNZZz9sLt9",
                   "title": "3. Peygamber Duaları: Şuara Suresinin 83-85. Ayetleri",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasFlowContent": true,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "rouumUo5TJnSWAEc9KQU",
                   "title": "4. İhlas ve Kevser Sureleri ile Anlamları",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasFlowContent": true,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
               ]

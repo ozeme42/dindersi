@@ -1,0 +1,429 @@
+[
+  {
+    "type": "hookQuestion",
+    "isPublished": true,
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Bir kelimedeki sesin ne kadar uzatılacağını belirleyen kurallar olabilir mi? Bu kuralları nereden öğreniriz?",
+    "thoughtStarter": "Uzatma sürelerinin anlamı değiştirebileceğini düşünerek med çeşitlerinin neden önemli olduğunu tartışın."
+  },
+  {
+    "type": "objectiveList",
+    "isPublished": true,
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "1. Tecvit ve Med Kavramı konusunu açıklayabileceksiniz.",
+      "2. Sebebimed Çeşitleri konusunu açıklayabileceksiniz.",
+      "3. Medditabii Kuralı konusunu açıklayabileceksiniz.",
+      "4. Meddimuttasıl Kuralı konusunu açıklayabileceksiniz.",
+      "5. Meddimunfasıl Kuralı konusunu açıklayabileceksiniz.",
+      "Konuyla ilgili temel kavramları ve kuralları günlük Kur’an okumamıza uygulayabileceksiniz."
+    ]
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Tecvit",
+        "definition": "Kur'an-ı Kerim'i harflerin çıkış yerlerine, sıfatlarına ve konumlarına uygun olarak hatasız bir biçimde okumayı öğreten ilim dalıdır."
+      },
+      {
+        "concept": "Med Harfleri",
+        "definition": "Önüne geldiği harfin doğal bir şekilde uzatılmasını sağlayan elif, vav ve ye harfleridir."
+      },
+      {
+        "concept": "Sebebimed",
+        "definition": "Kur'an-ı Kerim'i okurken harflerin bir elif miktarından fazla uzatılmasını gerektiren hemze ve sükûn gibi işaretlerdir."
+      },
+      {
+        "concept": "Hemze",
+        "definition": "Harekeli elif harfine denir ve kelime içinde kullanıldığı yere göre uzun veya kısa şekillerde yazılır."
+      },
+      {
+        "concept": "Sükûn",
+        "definition": "Harekesizlik anlamına gelir ve cezim veya şedde işaretiyle gösterilen bir med sebebidir."
+      },
+      {
+        "concept": "Medditabii",
+        "definition": "Med harfinden sonra sebebimed gelmediğinde oluşan ve harfin bir elif miktarı uzatıldığı med çeşididir."
+      },
+      {
+        "concept": "Meddimuttasıl",
+        "definition": "Bir kelimede med harfinden hemen sonra sebebimedden hemze gelmesiyle oluşan ve dört elif miktarı uzatılan med türüdür."
+      },
+      {
+        "concept": "Meddimunfasıl",
+        "definition": "Kelimenin sonunda med harfi bulunup sonraki kelime hemze ile başlarsa oluşan dört elif miktarı uzatılan med çeşididir."
+      },
+      {
+        "concept": "Muttasıl",
+        "definition": "Aynı kelime içerisinde med harfi ile hemzenin bitişik bulunmasını ifade eden tecvit terimidir."
+      },
+      {
+        "concept": "Munfasıl",
+        "definition": "Med harfinin bir kelimenin sonunda, hemzenin ise takip eden kelimenin başında yer alarak ayrı bulunmasını ifade eder."
+      },
+      {
+        "concept": "Elif Miktarı",
+        "definition": "Kur'an okurken sesin uzatılma süresini belirleyen ve parmağı bir kez kaldırıp indirinceye kadar geçen ölçüdür."
+      }
+    ]
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "topicId": "wDOCswFpwxQ3BRue8wBD"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "1. Tecvit ve Med Kavramı",
+    "content": "<ul><li><strong>Tecvit İlminin Önemi:</strong> Kur&#x27;an-ı Kerim&#x27;i harflerin çıkış yerlerine, sıfatlarına ve konumlarına uygun olarak hatasız okumayı öğreten ilme tecvit denir. Kelimelerin doğru anlaşılması bu kurallara uyulmasına sıkı bir şekilde bağlıdır.</li><li><strong>Med Harflerinin Tanımı:</strong> Med harfleri, önüne geldiği harfin doğal bir şekilde uzatılmasını sağlayan özel harflerdir. Bu harfler elif, vav ve ye olarak belirlenmiştir ve okuyuşa akıcılık kazandırır.</li><li><strong>Med Çeşitlerinin Temeli:</strong> Medler, med harfleri ile sebebimed durumuna göre çeşitli kısımlara ayrılmaktadır. Okuma esnasında harflerin doğru seslendirilmesi için bu çeşitlerin iyi bilinmesi gerekir.</li><li><strong>Doğru Seslendirme Alıştırmaları:</strong> Kur&#x27;an harflerini seslendirirken öğretmen rehberliğinde doğru tonlamalar yapılmalıdır. Öğrenciler kelimeleri seslendirerek tecvit kurallarını pratik yapma imkânı bulur.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "2. Sebebimed Çeşitleri",
+    "content": "<ul><li><strong>Sebebimed Nedir:</strong> Kur&#x27;an-ı Kerim&#x27;i med kurallarına göre okurken harflerin bir elif miktarından fazla uzatılmasını gerektiren bazı harf ve işaretler vardır. Bu unsurlara genel olarak sebebimed adı verilmektedir.</li><li><strong>Hemzenin Özellikleri:</strong> Hemze, harekeli elif harfine verilen isimdir ve kelime içinde kullanıldığı yere göre uzun veya kısa şekillerde yazılabilir. Okunuş sırasında sesin yönünü ve uzatılmasını etkiler.</li><li><strong>Sükûn İşareti:</strong> Sükûn, kelimelerde harekesizlik anlamına gelir ve genellikle cezim veya şedde işaretiyle gösterilir. Med kurallarının uygulanmasında önemli bir ayırıcı unsurdur.</li><li><strong>Sebebimed Dağılımı:</strong> Sebebimed temel olarak hemze ve sükûn olmak üzere iki ana gruba ayrılmaktadır. Bu iki unsur med çeşitlerinin şekillenmesinde doğrudan rol oynamaktadır.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "3. Medditabii Kuralı",
+    "content": "<ul><li><strong>Medditabii Tanımı:</strong> Med harfinden sonra sebebimed gelmezse medditabii meydana gelir. Medditabii kuralında harf, aldığı harekeye göre bir elif miktarı uzatılarak seslendirilir.</li><li><strong>Uzatma Vacip Olması:</strong> Med harfinden önceki harfin uzatılarak okunması dini açıdan vacip kabul edilmiştir. Bu kural Kur&#x27;an okurken ses uyumunu ve kelime bütünlüğünü korur.</li><li><strong>İstisnai Durumlar:</strong> Med harfi olan elif, vav ve ye harflerinden hemen sonra hemze, cezim veya şedde olduğunda medditabii kuralı uygulanmaz. Bu durumda farklı tecvit kuralları devreye girer.</li><li><strong>Örnek Kelimelerle Çalışma:</strong> Medditabii kuralını pekiştirmek için çeşitli ayet ve kelimeler üzerinde seslendirme çalışmaları yapılır. Öğrenciler bu sayede kuralı hem kulak dolgunluğu hem de pratikle kavrar.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "4. Meddimuttasıl Kuralı",
+    "content": "<ul><li><strong>Meddimuttasıl Tanımı:</strong> Bir kelimede med harfinden hemen sonra sebebimedden hemze gelirse meddimuttasıl meydana gelir. Muttasıl kelimesi bitişik anlamına gelmektedir ve kuralları buna göre uygulanır.</li><li><strong>Uzatma Miktarı:</strong> Meddimuttasıl dört elif miktarı uzatılarak okunur ve bu kuralda med harfinden önceki harfin uzatılması vaciptir. Okuyuş esnasında bu uzatma miktarına dikkat edilmelidir.</li><li><strong>Aynı Kelimede Bulunma:</strong> Meddimuttasıl kuralının gerçekleşmesi için med harfi ile hemzenin mutlaka aynı kelime içinde yer alması gerekir. Bu özellik onun munfasıl kuralından ayrılmasını sağlar.</li><li><strong>Yazılış Biçimi:</strong> Meddimuttasıl kuralına göre hemze kelime içinde genellikle kısa hemze şeklinde yazılır. Üzerinde bulunan med işareti sesin dört elif miktarı uzatılacağını gösterir.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "5. Meddimunfasıl Kuralı",
+    "content": "<ul><li><strong>Meddimunfasıl Tanımı:</strong> Kelimenin sonunda med harfi bulunup sonraki kelime hemze ile başlarsa meddimunfasıl olur. Munfasıl kelimesi ayrı anlamına gelmektedir ve bu kural iki kelime arasında gerçekleşir.</li><li><strong>Uzatma Süresi ve Hükmü:</strong> Meddimunfasıl dört elif miktarı uzatılır ve bu kuralda med harfinden önceki harfin uzatılarak okunması caizdir. Okuyuş kolaylığı açısından belirli ölçülerde uygulanır.</li><li><strong>Ayrı Kelime Şartı:</strong> Med harfi birinci kelimenin sonunda yer alırken, sebebimed olan hemze ikinci kelimenin başında bulunur. Bu durum kuralın ayrı kelimelerde gerçekleştiğini gösterir.</li><li><strong>Yazım Özellikleri:</strong> Meddimunfasıl kuralında kullanılan hemze genellikle uzun hemze şeklinde yazılmaktadır. Öğrenciler bu yazım biçimini dikkate alarak ayetleri doğru bir şekilde seslendirir.</li></ul>"
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Tecvit",
+        "definition": "Kur'an-ı Kerim'i harflerin çıkış yerlerine, sıfatlarına ve konumlarına uygun olarak hatasız bir biçimde okumayı öğreten ilim dalıdır."
+      },
+      {
+        "term": "Med Harfleri",
+        "definition": "Önüne geldiği harfin doğal bir şekilde uzatılmasını sağlayan elif, vav ve ye harfleridir."
+      },
+      {
+        "term": "Sebebimed",
+        "definition": "Kur'an-ı Kerim'i okurken harflerin bir elif miktarından fazla uzatılmasını gerektiren hemze ve sükûn gibi işaretlerdir."
+      },
+      {
+        "term": "Hemze",
+        "definition": "Harekeli elif harfine denir ve kelime içinde kullanıldığı yere göre uzun veya kısa şekillerde yazılır."
+      },
+      {
+        "term": "Sükûn",
+        "definition": "Harekesizlik anlamına gelir ve cezim veya şedde işaretiyle gösterilen bir med sebebidir."
+      },
+      {
+        "term": "Medditabii",
+        "definition": "Med harfinden sonra sebebimed gelmediğinde oluşan ve harfin bir elif miktarı uzatıldığı med çeşididir."
+      },
+      {
+        "term": "Meddimuttasıl",
+        "definition": "Bir kelimede med harfinden hemen sonra sebebimedden hemze gelmesiyle oluşan ve dört elif miktarı uzatılan med türüdür."
+      },
+      {
+        "term": "Meddimunfasıl",
+        "definition": "Kelimenin sonunda med harfi bulunup sonraki kelime hemze ile başlarsa oluşan dört elif miktarı uzatılan med çeşididir."
+      },
+      {
+        "term": "Muttasıl",
+        "definition": "Aynı kelime içerisinde med harfi ile hemzenin bitişik bulunmasını ifade eden tecvit terimidir."
+      },
+      {
+        "term": "Munfasıl",
+        "definition": "Med harfinin bir kelimenin sonunda, hemzenin ise takip eden kelimenin başında yer alarak ayrı bulunmasını ifade eder."
+      },
+      {
+        "term": "Elif Miktarı",
+        "definition": "Kur'an okurken sesin uzatılma süresini belirleyen ve parmağı bir kez kaldırıp indirinceye kadar geçen ölçüdür."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "correctAnswer": "HEMZE",
+        "scrambledWord": "ZEEHM",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hemze\""
+      },
+      {
+        "correctAnswer": "MEDDIMUNFASIL",
+        "scrambledWord": "FDISUIMMEANLD",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Meddimunfasıl\""
+      },
+      {
+        "correctAnswer": "MEDDIMUTTASIL",
+        "scrambledWord": "LDIADUIMSETMT",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Meddimuttasıl\""
+      },
+      {
+        "correctAnswer": "MEDDITABII",
+        "scrambledWord": "IDIEDMBATI",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Medditabii\""
+      },
+      {
+        "correctAnswer": "MUNFASIL",
+        "scrambledWord": "USILMFAN",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Munfasıl\""
+      },
+      {
+        "correctAnswer": "MUTTASIL",
+        "scrambledWord": "UTLMAITS",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Muttasıl\""
+      },
+      {
+        "correctAnswer": "SEBEBIMED",
+        "scrambledWord": "BMDSEBEIE",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sebebimed\""
+      },
+      {
+        "correctAnswer": "SÜKÛN",
+        "scrambledWord": "SNÛÜK",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sükûn\""
+      }
+    ]
+  },
+  {
+    "type": "categoryTable",
+    "isPublished": true,
+    "title": "1. Med Çeşitleri - Sınıflandırma Tablosu",
+    "tableTitle": "1. Med Çeşitleri Kavram ve Bilgi Tablosu",
+    "description": "Kur'an-ı Kerim'i tecvit kurallarına uygun ve güzel okuma esasları.",
+    "categories": [
+      {
+        "name": "1. Tecvit ve Med Kavramı",
+        "badge": "Kur'an-ı Kerim'i doğru ve kurallarına uygun o",
+        "color": "emerald",
+        "items": [
+          "Tecvit İlminin Önemi: Kur'an-ı Kerim'i harflerin çıkış yerlerine, sıfatlarına ve konumlarına uygun olarak hatasız okumayı öğreten ilme tecvit denir. Kelimelerin doğru anlaşılması bu kurallara uyulmasına sıkı bir şekilde bağlıdır.",
+          "Med Harflerinin Tanımı: Med harfleri, önüne geldiği harfin doğal bir şekilde uzatılmasını sağlayan özel harflerdir. Bu harfler elif, vav ve ye olarak belirlenmiştir ve okuyuşa akıcılık kazandırır."
+        ]
+      },
+      {
+        "name": "2. Sebebimed Çeşitleri",
+        "badge": "Harflerin uzatılmasını gerektiren hemze ve sü",
+        "color": "amber",
+        "items": [
+          "Sebebimed Nedir: Kur'an-ı Kerim'i med kurallarına göre okurken harflerin bir elif miktarından fazla uzatılmasını gerektiren bazı harf ve işaretler vardır. Bu unsurlara genel olarak sebebimed adı verilmektedir.",
+          "Hemzenin Özellikleri: Hemze, harekeli elif harfine verilen isimdir ve kelime içinde kullanıldığı yere göre uzun veya kısa şekillerde yazılabilir. Okunuş sırasında sesin yönünü ve uzatılmasını etkiler."
+        ]
+      },
+      {
+        "name": "3. Medditabii Kuralı",
+        "badge": "Med harfinden sonra sebebimed gelmeme durumu ",
+        "color": "indigo",
+        "items": [
+          "Medditabii Tanımı: Med harfinden sonra sebebimed gelmezse medditabii meydana gelir. Medditabii kuralında harf, aldığı harekeye göre bir elif miktarı uzatılarak seslendirilir.",
+          "Uzatma Vacip Olması: Med harfinden önceki harfin uzatılarak okunması dini açıdan vacip kabul edilmiştir. Bu kural Kur'an okurken ses uyumunu ve kelime bütünlüğünü korur."
+        ]
+      }
+    ]
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Tecvit Kur'an'ı kurallarına uygun okuma ilmidir",
+    "scrambledSentence": "kurallarına uygun Tecvit okuma ilmidir Kur'an'ı"
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Med harfleri elif, vav ve yedir",
+    "scrambledSentence": "Med yedir elif, harfleri vav ve"
+  },
+  {
+    "type": "trueFalseList",
+    "isPublished": true,
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "questions": [
+      {
+        "statement": "Tecvit, Kur'an'ı hatasız okumayı öğreten ilim dalıdır.",
+        "isTrue": true
+      },
+      {
+        "statement": "Med harfleri elif, vav ve ye harfleridir.",
+        "isTrue": true
+      },
+      {
+        "statement": "Medditabii durumunda harf dört elif miktarı uzatılır.",
+        "isTrue": false
+      },
+      {
+        "statement": "Meddimuttasıl aynı kelimede gerçekleşir.",
+        "isTrue": true
+      }
+    ]
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 1",
+    "question": "Kur'an'ı harflerin çıkış yerlerine ve sıfatlarına uygun okumayı öğreten ilme ne denir?",
+    "options": [
+      "Tecvit",
+      "Tefsir",
+      "Hadis",
+      "Fıkıh"
+    ],
+    "correctAnswer": "Tecvit"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 2",
+    "question": "Med harfinden sonra sebebimed gelmezse hangi med çeşidi oluşur?",
+    "options": [
+      "Medditabii",
+      "Meddimuttasıl",
+      "Meddimunfasıl",
+      "Meddiarız"
+    ],
+    "correctAnswer": "Medditabii"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 3",
+    "question": "Medditabii kaç elif miktarı uzatılır?",
+    "options": [
+      "Bir",
+      "İki",
+      "Dört",
+      "Altı"
+    ],
+    "correctAnswer": "Bir"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kur'an'ı harflerin haklarını vererek kurallarına uygun okuma ilmine ___ denir.",
+    "options": [
+      "tecvit",
+      "tefsir",
+      "kıraat",
+      "tilavet"
+    ],
+    "correctAnswer": "tecvit"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Med harfinden sonra sebebimed gelmezse ___ med oluşur.",
+    "options": [
+      "medditabii",
+      "meddimuttasıl",
+      "meddimunfasıl",
+      "meddilazım"
+    ],
+    "correctAnswer": "medditabii"
+  },
+  {
+    "type": "notebookNote",
+    "isPublished": true,
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1. Med Çeşitleri - Önemli Ders Notları & Anahtar Kavramlar",
+    "suggestedMinutes": 6,
+    "notes": [
+      "[BAŞLIK] TECVIT VE MED TEMELLERI",
+      "1. Kur'an-ı Kerim'i hatasız okumayı öğreten ilme tecvit denir.",
+      "2. Med harfleri önüne geldiği harfin doğal uzatılmasını sağlayan elif, vav ve ye harfleridir.",
+      "3. Harflerin bir eliften fazla uzatılmasını gerektiren işaretlere sebebimed denir.",
+      "[BAŞLIK] MED ÇEŞITLERI VE KURALLARI",
+      "4. Med harfinden sonra sebebimed gelmezse medditabii oluşur ve bir elif uzatılır.",
+      "5. Med harfinden sonra aynı kelimede hemze gelirse meddimuttasıl olur ve dört elif uzatılır.",
+      "6. Med harfi kelime sonunda, hemze sonraki kelimede olursa meddimunfasıl meydana gelir.",
+      "[BAŞLIK] UYGULAMA ESASLARI",
+      "7. Meddimuttasıl kelimesi bitişik, meddimunfasıl kelimesi ise ayrı anlamına gelir.",
+      "8. Tecvit kurallarına dikkat edilerek yapılan okumalar kelimelerin doğru anlaşılmasını sağlar."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Tecvit",
+        "definition": "Kur'an-ı Kerim'i harflerin çıkış yerlerine, sıfatlarına ve konumlarına uygun olarak hatasız bir biçimde okumayı öğreten ilim dalıdır."
+      },
+      {
+        "concept": "Med Harfleri",
+        "definition": "Önüne geldiği harfin doğal bir şekilde uzatılmasını sağlayan elif, vav ve ye harfleridir."
+      },
+      {
+        "concept": "Sebebimed",
+        "definition": "Kur'an-ı Kerim'i okurken harflerin bir elif miktarından fazla uzatılmasını gerektiren hemze ve sükûn gibi işaretlerdir."
+      },
+      {
+        "concept": "Hemze",
+        "definition": "Harekeli elif harfine denir ve kelime içinde kullanıldığı yere göre uzun veya kısa şekillerde yazılır."
+      },
+      {
+        "concept": "Sükûn",
+        "definition": "Harekesizlik anlamına gelir ve cezim veya şedde işaretiyle gösterilen bir med sebebidir."
+      },
+      {
+        "concept": "Medditabii",
+        "definition": "Med harfinden sonra sebebimed gelmediğinde oluşan ve harfin bir elif miktarı uzatıldığı med çeşididir."
+      },
+      {
+        "concept": "Meddimuttasıl",
+        "definition": "Bir kelimede med harfinden hemen sonra sebebimedden hemze gelmesiyle oluşan ve dört elif miktarı uzatılan med türüdür."
+      },
+      {
+        "concept": "Meddimunfasıl",
+        "definition": "Kelimenin sonunda med harfi bulunup sonraki kelime hemze ile başlarsa oluşan dört elif miktarı uzatılan med çeşididir."
+      },
+      {
+        "concept": "Muttasıl",
+        "definition": "Aynı kelime içerisinde med harfi ile hemzenin bitişik bulunmasını ifade eden tecvit terimidir."
+      },
+      {
+        "concept": "Munfasıl",
+        "definition": "Med harfinin bir kelimenin sonunda, hemzenin ise takip eden kelimenin başında yer alarak ayrı bulunmasını ifade eder."
+      },
+      {
+        "concept": "Elif Miktarı",
+        "definition": "Kur'an okurken sesin uzatılma süresini belirleyen ve parmağı bir kez kaldırıp indirinceye kadar geçen ölçüdür."
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "💡 Anahtar Çıkarımlar & İpuçları",
+    "content": "<ul><li><strong>Medditabii ile Muttasıl Ayrımı:</strong> Medditabii kuralında med harfinden sonra sebebimed gelmez; meddimuttasılda ise aynı kelimede hemze gelir.</li><li><strong>Muttasıl ve Munfasıl Kelime Farkı:</strong> Meddimuttasılda med harfi ve hemze aynı kelimede bulunurken, meddimunfasılda ayrı kelimelerde yer alır.</li><li><strong>Uzatma Süreleri Arasındaki Fark:</strong> Medditabii bir elif miktarı uzatılırken, meddimuttasıl ve meddimunfasıl kuralları dört elif miktarı uzatılır.</li><li><strong>Sebebimed Çeşitlerinin Rolü:</strong> Sebebimed olarak hemze kelime içinde veya ayrı kelimede bulunarak farklı med çeşitlerinin oluşmasını sağlar.</li></ul>"
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "topicId": "wDOCswFpwxQ3BRue8wBD"
+  }
+]

@@ -1,0 +1,385 @@
+[
+  {
+    "id": "3EnFzVfLcFd4UC83MJuH",
+    "type": "concept",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Med"
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "nRxr2UQGTrZXgwtpiprS",
+    "type": "concept",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Med Harfleri"
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "NUfB9zYNXTPBm26nmiug",
+    "type": "concept",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Bir Elif Miktarı"
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "y9k4J0G01i39svr2cCBw",
+    "type": "concept",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Elif (ا)"
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "K8HmU3GZAgTFWcoymAS3",
+    "type": "concept",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Vav (و)"
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "IUH4OnSklrb8tHq5t480",
+    "type": "concept",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Ya (ى)"
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "VI2888v6mLyQMC8IGC9L",
+    "type": "concept",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Sakin Harf"
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "EH4PW4GAeO8LtirNwCR3",
+    "type": "concept",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Üstün"
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "PTcEna7N5UyBCiTQ1Pu9",
+    "type": "concept",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Esre"
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "7nJMcZXgHp2dIb5NL8G0",
+    "type": "concept",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Ötre"
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "KG1qo3sNvqi9z5A5WAaE",
+    "type": "concept",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Telaffuz"
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "7HNO7VPRNCB406SCIw6c",
+    "type": "definition",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Med",
+      "definition": "Med kelimesi sözlükte çekmek, uzatmak ve yaymak anlamlarına gelir. Kur'an okurken bazı harflerin uzatılarak okunmasını sağlayan temel bir tecvit kuralıdır."
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "DIJyrkZ9lYJ73IHazOaq",
+    "type": "definition",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Med Harfleri",
+      "definition": "Kendisinden önce gelen harfleri bir elif miktarı uzatarak okutan elif, vav ve ya harfleridir. Bu harfler Kur'an'ın doğru okunmasında büyük önem taşır."
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "MyiDxFuwLTdZl29zjxqI",
+    "type": "definition",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Bir Elif Miktarı",
+      "definition": "Med harfleriyle yapılan uzatmanın süresini belirleyen ölçüdür. Normal hızda parmağı kaldırma veya indirme süresi kadar bir zaman dilimini ifade eder."
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "kUMrk4J9hCzqJvoINgcl",
+    "type": "definition",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Elif (ا)",
+      "definition": "Sakin olup kendinden önce gelen üstün harekeli harfi bir elif miktarı uzatan med harfidir. İnce harfleri e-a arası, kalın harfleri ise a sesi ile uzatır."
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "2A40PRXqJNXgheLyHGNP",
+    "type": "definition",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Vav (و)",
+      "definition": "Sakin olup kendinden önce gelen ötre harekeli harfi bir elif miktarı uzatan med harfidir. İnce harfleri u-ü arası, kalın harfleri ise u sesiyle uzatır."
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "kVUn5YY9EOiP673DenOb",
+    "type": "definition",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Ya (ى)",
+      "definition": "Sakin olup kendinden önce gelen esre harekeli harfi bir elif miktarı uzatan med harfidir. İnce harfleri i sesiyle, kalın harfleri ise ı-i arası bir sesle uzatır."
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "pactdtOmGgf1j9tbBNcK",
+    "type": "definition",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Sakin Harf",
+      "definition": "Üzerinde herhangi bir hareke (üstün, esre, ötre) bulunmayan harf demektir. Med harflerinin uzatma görevi yapabilmesi için sakin olması gerekir."
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "MV6ka2a9uLbjlZI3sweq",
+    "type": "definition",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Üstün",
+      "definition": "Harflerin üzerine konulan ve e-a sesi veren yatık çizgi şeklindeki harekedir. Elif med harfinden önce gelerek uzatma yapılmasını sağlar."
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "p0oyJMxG7nmS8tNupqz8",
+    "type": "definition",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Esre",
+      "definition": "Harflerin altına konulan ve i sesi veren çizgi şeklindeki harekedir. Ya med harfinden önce gelerek ince ve kalın harflerin uzatılmasını sağlar."
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "hEZVY6IGcPzyJCkXDCSz",
+    "type": "definition",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Ötre",
+      "definition": "Harflerin üzerine konulan ve u-ü sesi veren küçük vav şeklindeki harekedir. Vav med harfinden önce gelerek sesin uzatılmasına yardımcı olur."
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "uFW1ONFnx9jA1PuLEbQr",
+    "type": "definition",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Telaffuz",
+      "definition": "Harflerin ve kelimelerin ağızdan çıkan seslere dikkat edilerek doğru bir şekilde söylenmesidir. Kur'an okunurken telaffuz hatalarından kaçınılmalıdır."
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "MvrycVsX4nye3n1Kg9qS",
+    "type": "sentence",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Med çekmek ve uzatmak demektir."
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "KxokCaFOfBUpYcDPHs2J",
+    "type": "sentence",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Med harfleri elif, vav ve yadır."
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "BVL6Iw5arGh68H1rzNCX",
+    "type": "sentence",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Elif üstünlü harfi uzatır."
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "uafcNiSdgwVrY2p2DRIo",
+    "type": "sentence",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Vav ötreli harfi uzatır."
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "c7mLVFhBRaNxqsAs7UIl",
+    "type": "sentence",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Ya esreli harfi uzatır."
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "xl3ToR6OxUlkGGhpEB5G",
+    "type": "sentence",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Med harfleri sakin olmalıdır."
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "b8AJYwnUPFgLcOee658h",
+    "type": "sentence",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Uzatma süresi bir elif miktarıdır."
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "qfXMtxT7Dcu4v4zbRkhC",
+    "type": "sentence",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Bir elif miktarı parmağı kaldırıp indirme süresidir."
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  },
+  {
+    "id": "eyFtfaqhaMH5gyUxFeH5",
+    "type": "sentence",
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Med harfleri doğru okumaya yardımcı olur."
+    },
+    "createdAt": "2026-12-27T20:57:05.132Z",
+    "updatedAt": "2026-12-27T20:57:05.132Z"
+  }
+]

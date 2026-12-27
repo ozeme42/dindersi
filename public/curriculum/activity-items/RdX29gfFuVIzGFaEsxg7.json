@@ -1,0 +1,385 @@
+[
+  {
+    "id": "CHiMDq5hyNurWFziPfAB",
+    "type": "concept",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Âsar"
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "Vo2YiCxJ1RS2Gl1RImbX",
+    "type": "concept",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Çeker"
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "kOBSLwZiC12kT0YuPaAA",
+    "type": "concept",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Okunmayan Elif"
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "jAW6IlrezNnTL7ogq7jh",
+    "type": "concept",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Elif Lâm Takısı"
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "Ei2RxrrMehGFNNCwqJwj",
+    "type": "concept",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Kamerî Harfler"
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "jFTRpAKAMtVhM2QqLUJx",
+    "type": "concept",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Şemsî Harfler"
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "PDUNI96TNY1oWNIEYebl",
+    "type": "concept",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Lafzatullah"
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "4GtpC6evepgLKjpS2S7D",
+    "type": "concept",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Med"
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "9yfMsKfN6ImCjtMjNecg",
+    "type": "concept",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Kasır"
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "UO8wz2do4tDwvviMBxHo",
+    "type": "concept",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Zamir"
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "EcTrBDaEo7nSA1EHJ4jc",
+    "type": "concept",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Hurufımukattaa"
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "7rv8LSM1H0jThPWPKRIm",
+    "type": "definition",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Âsar",
+      "definition": "Harflerin üzerine dikey olarak konulan ve ilgili harfi bir elif miktarı uzatarak okutan özel bir okunuş işaretidir."
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "FCMWKX8ELSyLXVcFA5W0",
+    "type": "definition",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Çeker",
+      "definition": "Genellikle med harfi olan yadan önce bulunan esre işareti yerine kullanılan ve harfi uzatan dikey bir okunuş işaretidir."
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "uR1Ft3xUAziAxxcvkcgZ",
+    "type": "definition",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Okunmayan Elif",
+      "definition": "Kur'an-ı Kerim'de yazıldığı hâlde seslendirilmeyen ve kelimenin okunuşuna herhangi bir etkisi bulunmayan elif harfidir."
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "9iip6HiU5zw2xAtGorVc",
+    "type": "definition",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Elif Lâm Takısı",
+      "definition": "Arapçada isimlerin başına gelerek o kelimeleri belirli yapan ve okunuşu sonrasındaki harfe göre değişen takıdır."
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "W2RaP4SI9dNcoa8QxriU",
+    "type": "definition",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Kamerî Harfler",
+      "definition": "Elif lâm takısından sonra geldiğinde lam harfinin cezimli olarak açıkça okunduğu ondört Arap harfidir."
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "jHWif31uImU98SfgXdEs",
+    "type": "definition",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Şemsî Harfler",
+      "definition": "Elif lâm takısından sonra geldiğinde lam harfinin okunmayıp sonraki harfin şeddeyle seslendirildiği ondört harftir."
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "CkfTsCht1ZaIz0pVUQQf",
+    "type": "definition",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Lafzatullah",
+      "definition": "Yüce Allah'ın özel adı olan Allah kelimesidir ve kendinden önceki harfin harekesine göre ince veya kalın okunur."
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "a3gtAumbD7UcnIK5pPEm",
+    "type": "definition",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Med",
+      "definition": "Kur'an-ı Kerim'de kelimelerin altında yer alan ve ilgili harfin uzatılarak okunacağını gösteren küçük ve eğik bir işarettir."
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "uZGrc16kySeyuIu0tisf",
+    "type": "definition",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Kasır",
+      "definition": "Kelime altında yer alan ve ilgili harfin uzatılmadan, normal süresinde okunması gerektiğini belirten bir okunuş işaretidir."
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "ke3kgcf4WDz2wTjH9Dwf",
+    "type": "definition",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Zamir",
+      "definition": "Kelimenin aslından olmayıp sonuna eklenen ve kendinden önceki harfin harekesine göre uzatılarak ya da uzatılmadan okunan harftir."
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "j37gwUbE86T7AenvFUNc",
+    "type": "definition",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Hurufımukattaa",
+      "definition": "Kur'an-ı Kerim'deki bazı surelerin başında yer alan, kesik harfler anlamına gelen ve kendi isimleriyle okunan harflerdir."
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "ZxR70NhDMteirNyyY1mW",
+    "type": "sentence",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Âsar harflerin üstüne dikey konur."
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "tkBWlajPkQAxlG6qQxDX",
+    "type": "sentence",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Çeker genellikle esre yerine kullanılır."
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "PEmuNC3HRR6ycZ8l8A9G",
+    "type": "sentence",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Okunmayan elif seslendirilmez."
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "kddyR79Qk8UGcryAkMcP",
+    "type": "sentence",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Elif lâm takısı kelimeyi belirli yapar."
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "RKEgNzCzNkdsLafWOlO7",
+    "type": "sentence",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Kamerî harflerde lam okunur."
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "cMhTrk1YvyoJfcBs6Itq",
+    "type": "sentence",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Şemsî harflerde lam okunmaz."
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "ITNi3uyQ9nk4UQvsjGad",
+    "type": "sentence",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Kamerî ve şemsî harfler on dört tanedir."
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "qF7PHUXR9WtyGJXRtQyq",
+    "type": "sentence",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Lafzatullah önceki harekeye göre incelir."
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  },
+  {
+    "id": "lB2ndkOwKlGvwkGDdyms",
+    "type": "sentence",
+    "topicId": "RdX29gfFuVIzGFaEsxg7",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Hurufımukattaa kesik harflerdir."
+    },
+    "createdAt": "2026-12-27T20:57:05.144Z",
+    "updatedAt": "2026-12-27T20:57:05.144Z"
+  }
+]

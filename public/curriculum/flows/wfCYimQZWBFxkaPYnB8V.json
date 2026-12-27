@@ -1,0 +1,423 @@
+[
+  {
+    "type": "hookQuestion",
+    "isPublished": true,
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Her namazda okunan Fatiha suresi ile Bakara suresinin ilk ayetleri bizlere hangi temel değerleri öğretir?",
+    "thoughtStarter": "Kur’an okumaya başlarken neden euzübesmele çektiğimizi ve bunun anlamını arkadaşlarınızla paylaşın."
+  },
+  {
+    "type": "objectiveList",
+    "isPublished": true,
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "1. Kur'an Okuma ve Öğrenme Süreci konusunu açıklayabileceksiniz.",
+      "2. Bakara Suresinin Başlangıç Ayetleri konusunu açıklayabileceksiniz.",
+      "3. İnananlar, İnkarcılar ve Münafıklar konusunu açıklayabileceksiniz.",
+      "4. Fatiha Suresinin Anlamı ve Muhtevası konusunu açıklayabileceksiniz.",
+      "Konuyla ilgili temel kavramları ve kuralları günlük Kur’an okumamıza uygulayabileceksiniz."
+    ]
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Fatiha Suresi",
+        "definition": "Kur'an-ı Kerim'in ilk suresi olup yedi ayetten oluşan ve namazların her rekatında okunan temel duadır."
+      },
+      {
+        "concept": "Bakara Suresi",
+        "definition": "Kur'an-ı Kerim'in en uzun suresi olan ve Medine döneminde nazil olan mukaddes bir sure metnidir."
+      },
+      {
+        "concept": "Mahreç",
+        "definition": "Kur'an harflerinin ağız, boğaz ve dudaklardaki çıkış yerlerine verilen temel telaffuz adıdır."
+      },
+      {
+        "concept": "Tecvit",
+        "definition": "Kur'an-ı Kerim'i harflerin haklarını vererek kurallarına uygun bir şekilde güzel okuma ilmidir."
+      },
+      {
+        "concept": "Takva",
+        "definition": "Allah'ın emirlerine uyup yasaklarından kaçınarak sorumluluk bilinciyle yaşama halidir."
+      },
+      {
+        "concept": "Hidayet",
+        "definition": "İnsanları hak yola ulaştıran, onlara doğru ile yanlışı ayırt etme yeteneği kazandıran ilahi rehberliktir."
+      },
+      {
+        "concept": "Geyb",
+        "definition": "İnsan duyularıyla algılayamadığı, ancak iman yoluyla kabul ettiği gayb alemi ve gizli hakikatlerdir."
+      },
+      {
+        "concept": "İnfak",
+        "definition": "Müslümanların Allah'ın rızasını kazanmak için mallarından ihtiyaç sahiplerine harcama yapmasıdır."
+      },
+      {
+        "concept": "Muttaki",
+        "definition": "Günahlardan sakınan, Allah'ın emirlerine titizlikle uyan ve bilinçli bir iman yaşayan kimsedir."
+      },
+      {
+        "concept": "Euzübesmele",
+        "definition": "Kur'an okumaya başlarken sığınma ve Allah'ın adı ile işe başlama amacıyla okunan kutsal formüldür."
+      },
+      {
+        "concept": "Müflis",
+        "definition": "Dünya ve ahiret hayatında ilahi rehberliğe uyarak kurtuluşa eren ve saadete kavuşan kimsedir."
+      }
+    ]
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "topicId": "wfCYimQZWBFxkaPYnB8V"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "1. Kur'an Okuma ve Öğrenme Süreci",
+    "content": "<ul><li><strong>Önemli Sorumluluk:</strong> Kur&#x27;an-ı Kerim&#x27;i okumayı öğrenmek Müslümanlar için hem önemli bir sorumluluk hem de sabır ve kararlılık gerektiren bir süreçtir. Bu süreci başarıyla tamamlamak kişiye huzur ve manevi güç kazandırır.</li><li><strong>Dinleme ve Takip:</strong> Fatiha suresi ile Bakara suresinin ilk yirmi dört ayetini öğretmeninizden veya güvenilir kaynaklardan dikkatlice dinlemelisiniz. Doğru okuyuşu öğrenmek için sesli dinleme yapmak oldukça etkilidir.</li><li><strong>Yüzünden Okuma:</strong> Ayetleri Mushaf üzerinden euzübesmele çekerek yüzünden okumaya özen göstermelisiniz. Okuma sırasında acele etmeden harflerin haklarını vererek tilavet gerçekleştirmek gerekir.</li><li><strong>Mahreç Kuralları:</strong> Ayetleri okurken harfleri mahreçlerine uygun olarak telaffuz etmeye büyük bir dikkat göstermelisiniz. Doğru telaffuz, kelimelerin anlamlarının bozulmaması için temel şarttır.</li><li><strong>Tecvit Uygulaması:</strong> Temada öğrendiğiniz tecvit kurallarını okuduğunuz ayetlerde tespit ederek aktif bir şekilde uygulamalısınız. Kuralları bilmek Kur&#x27;an&#x27;ı daha güzel ve hatasız okumanızı sağlar.</li><li><strong>Sabır ve Kararlılık:</strong> Yüzünden okuma sırasındaki sorumluluklarınızı yerine getirmek için her zaman kararlı ve sabırlı olmaya gayret etmelisiniz. Öğrenme yolunda karşılaşılan zorluklar sabırla aşılır.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "2. Bakara Suresinin Başlangıç Ayetleri",
+    "content": "<ul><li><strong>Mukatta Harfleri:</strong> Bakara suresi Elif, Lâm, Mîm harfleri ile başlamaktadır. Bu harflerin anlamı ve hikmeti Yüce Allah katında mahfuz olup Kur&#x27;an&#x27;ın eşsizliğine işaret eder.</li><li><strong>Şüphe Olmayan Kitap:</strong> Ayetlerde Kur&#x27;an-ı Kerim&#x27;in kendisinde hiçbir şüphe olmayan ilahi bir kitap olduğu açıkça vurgulanır. Bu kitap insanlık için kusursuz bir hidayet kaynağıdır.</li><li><strong>Gaybe İman:</strong> Müttakiler gaybe inanır, yani duyu organlarıyla algılayamadıkları ancak Allah&#x27;ın bildirdiği hakikatleri kalpten tasdik ederler. İmanın temeli görünmeyene inanma bilincidir.</li><li><strong>Namaz ve İnfak:</strong> Gerçek müminler namazı dosdoğru kılarlar ve kendilerine rızık olarak verilen mallardan Allah yolunda harcama yaparlar. İbadet ile yardımlaşma her zaman birlikte anılır.</li><li><strong>Ahiret Bilinci:</strong> Müminler kendilerine indirilen vahye ve kendilerinden önce indirilen ilahi mesajlara inandıkları gibi ahiret gününe de kesin olarak iman ederler.</li><li><strong>Kurtuluşa Erenler:</strong> Rablerinin gösterdiği hidayet yolunda ilerleyen bu erdemli topluluk, dünya ve ahirette kurtuluşa erenlerin ta kendileridir.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "3. İnananlar, İnkarcılar ve Münafıklar",
+    "content": "<ul><li><strong>İnkarcıların Durumu:</strong> Kuran&#x27;ın mesajına karşı inkâr tutumu sergileyenler için uyarılar yapılmış olup kalplerinin mühürlendiği ifade edilmiştir. Onlar için büyük bir azap hazırlanmıştır.</li><li><strong>Münafık Karakteri:</strong> İnsanlar arasında inandıklarını söyleyip kalben inanmayan münafık grupları da detaylıca anlatılmaktadır. Onlar Allah&#x27;ı ve müminleri aldatmaya çalışırlar ancak yalnızca kendilerini kandırırlar.</li><li><strong>Kalplerdeki Hastalık:</strong> Münafıkların kalplerinde manevi bir hastalık bulunur ve yalan söyledikleri için Allah onların hastalıklarını artırır. Onlar yeryüzünde bozguncu oldukları halde kendilerini ıslahatçı sanırlar.</li><li><strong>Hakikat Karşısındaki Tavır:</strong> Gerçek inananlarla karşılaştıklarında iman ettiklerini söylerler, ancak kendi şeytanlarıyla baş başa kaldıklarında alay ettiklerini belirtirler. Allah da onların bu tutumlarıyla istihza eder.</li><li><strong>Zararlı Ticaret:</strong> Bu kimseler hidayet karşılığında dalaleti satın almışlardır ki bu ticaretleri asla kâr getirmemiş ve hidayete erememişlerdir. Yanlış tercihler insana sadece zarar getirir.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "4. Fatiha Suresinin Anlamı ve Muhtevası",
+    "content": "<ul><li><strong>Besmele ve Hamt:</strong> Fatiha suresi rahim olan Allah&#x27;ın adıyla başlar ve Alemlerin Rabbi olan Allah&#x27;a hamd ile devam eder. Bütün övgüler ve şükürler alemleri yaratan Yüce Allah&#x27;a mahsustur.</li><li><strong>Rahmet ve Adalet:</strong> Surede Allah&#x27;ın merhamet sahibi olduğu ve hesap gününün maliki bulunduğu açıkça zikredilir. Bu durum insanın sorumluluk bilincini daima canlı tutar.</li><li><strong>İbadet ve Yardım:</strong> Yalnızca Allah&#x27;a kulluk edeceğimizi ve yalnızca O&#x27;ndan yardım dileyeceğimizi bu suredeki ayetle ikrar ederiz. Kulluk bilinci hayatımızın merkezinde yer alır.</li><li><strong>Hidayet Talebi:</strong> Bizi dosdoğru yola iletmesi için Rabbimize yönelir ve bu yolda sebat isteriz. Doğru yol, nimete erdirdiği kulların yoludur.</li><li><strong>Doğru Yolun Yolcuları:</strong> Gazaba uğrayanların ve sapıtanların yolundan uzak durmayı dileyerek hayatımızı ilahi ölçülere göre tanzim ederiz. Fatiha her namazda okunan en kapsamlı duadır.</li></ul>"
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Fatiha Suresi",
+        "definition": "Kur'an-ı Kerim'in ilk suresi olup yedi ayetten oluşan ve namazların her rekatında okunan temel duadır."
+      },
+      {
+        "term": "Bakara Suresi",
+        "definition": "Kur'an-ı Kerim'in en uzun suresi olan ve Medine döneminde nazil olan mukaddes bir sure metnidir."
+      },
+      {
+        "term": "Mahreç",
+        "definition": "Kur'an harflerinin ağız, boğaz ve dudaklardaki çıkış yerlerine verilen temel telaffuz adıdır."
+      },
+      {
+        "term": "Tecvit",
+        "definition": "Kur'an-ı Kerim'i harflerin haklarını vererek kurallarına uygun bir şekilde güzel okuma ilmidir."
+      },
+      {
+        "term": "Takva",
+        "definition": "Allah'ın emirlerine uyup yasaklarından kaçınarak sorumluluk bilinciyle yaşama halidir."
+      },
+      {
+        "term": "Hidayet",
+        "definition": "İnsanları hak yola ulaştıran, onlara doğru ile yanlışı ayırt etme yeteneği kazandıran ilahi rehberliktir."
+      },
+      {
+        "term": "Geyb",
+        "definition": "İnsan duyularıyla algılayamadığı, ancak iman yoluyla kabul ettiği gayb alemi ve gizli hakikatlerdir."
+      },
+      {
+        "term": "İnfak",
+        "definition": "Müslümanların Allah'ın rızasını kazanmak için mallarından ihtiyaç sahiplerine harcama yapmasıdır."
+      },
+      {
+        "term": "Muttaki",
+        "definition": "Günahlardan sakınan, Allah'ın emirlerine titizlikle uyan ve bilinçli bir iman yaşayan kimsedir."
+      },
+      {
+        "term": "Euzübesmele",
+        "definition": "Kur'an okumaya başlarken sığınma ve Allah'ın adı ile işe başlama amacıyla okunan kutsal formüldür."
+      },
+      {
+        "term": "Müflis",
+        "definition": "Dünya ve ahiret hayatında ilahi rehberliğe uyarak kurtuluşa eren ve saadete kavuşan kimsedir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "correctAnswer": "EUZÜBESMELE",
+        "scrambledWord": "ÜESUEZBEEML",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Euzübesmele\""
+      },
+      {
+        "correctAnswer": "GEYB",
+        "scrambledWord": "BYGE",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Geyb\""
+      },
+      {
+        "correctAnswer": "HIDAYET",
+        "scrambledWord": "IAETHYD",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hidayet\""
+      },
+      {
+        "correctAnswer": "MAHREÇ",
+        "scrambledWord": "EHMÇRA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mahreç\""
+      },
+      {
+        "correctAnswer": "MUTTAKI",
+        "scrambledWord": "ITKTUMA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Muttaki\""
+      },
+      {
+        "correctAnswer": "MÜFLIS",
+        "scrambledWord": "MIFÜLS",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Müflis\""
+      },
+      {
+        "correctAnswer": "TAKVA",
+        "scrambledWord": "AVTAK",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Takva\""
+      },
+      {
+        "correctAnswer": "TECVIT",
+        "scrambledWord": "TEVTIC",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tecvit\""
+      }
+    ]
+  },
+  {
+    "type": "categoryTable",
+    "isPublished": true,
+    "title": "3. Fatiha Suresi ve Bakara Suresinin 1-24. Ayetleri - Sınıflandırma Tablosu",
+    "tableTitle": "3. Fatiha Suresi ve Bakara Suresinin 1-24. Ayetleri Kavram ve Bilgi Tablosu",
+    "description": "Fatiha Suresi ile Bakara Suresi'nin ilk yirmi dört ayetinin anlamı ve okunması.",
+    "categories": [
+      {
+        "name": "1. Kur'an Okuma ve Öğrenme Süreci",
+        "badge": "Kur'an okumanın önemi, hazırlık aşamaları ve ",
+        "color": "emerald",
+        "items": [
+          "Önemli Sorumluluk: Kur'an-ı Kerim'i okumayı öğrenmek Müslümanlar için hem önemli bir sorumluluk hem de sabır ve kararlılık gerektiren bir süreçtir. Bu süreci başarıyla tamamlamak kişiye huzur ve manevi güç kazandırır.",
+          "Dinleme ve Takip: Fatiha suresi ile Bakara suresinin ilk yirmi dört ayetini öğretmeninizden veya güvenilir kaynaklardan dikkatlice dinlemelisiniz. Doğru okuyuşu öğrenmek için sesli dinleme yapmak oldukça etkilidir."
+        ]
+      },
+      {
+        "name": "2. Bakara Suresinin Başlangıç Ayetleri",
+        "badge": "Bakara suresi 1-5. ayetlerin muhtevası ve müm",
+        "color": "amber",
+        "items": [
+          "Mukatta Harfleri: Bakara suresi Elif, Lâm, Mîm harfleri ile başlamaktadır. Bu harflerin anlamı ve hikmeti Yüce Allah katında mahfuz olup Kur'an'ın eşsizliğine işaret eder.",
+          "Şüphe Olmayan Kitap: Ayetlerde Kur'an-ı Kerim'in kendisinde hiçbir şüphe olmayan ilahi bir kitap olduğu açıkça vurgulanır. Bu kitap insanlık için kusursuz bir hidayet kaynağıdır."
+        ]
+      },
+      {
+        "name": "3. İnananlar, İnkarcılar ve Münafıklar",
+        "badge": "Bakara suresinin devamındaki ayetlerde insan ",
+        "color": "indigo",
+        "items": [
+          "İnkarcıların Durumu: Kuran'ın mesajına karşı inkâr tutumu sergileyenler için uyarılar yapılmış olup kalplerinin mühürlendiği ifade edilmiştir. Onlar için büyük bir azap hazırlanmıştır.",
+          "Münafık Karakteri: İnsanlar arasında inandıklarını söyleyip kalben inanmayan münafık grupları da detaylıca anlatılmaktadır. Onlar Allah'ı ve müminleri aldatmaya çalışırlar ancak yalnızca kendilerini kandırırlar."
+        ]
+      }
+    ]
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Fatiha her namazın her rekâtında okunur",
+    "scrambledSentence": "her her okunur namazın rekâtında Fatiha"
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Bakara Medine'de inen en uzun suredir",
+    "scrambledSentence": "inen suredir Bakara Medine'de en uzun"
+  },
+  {
+    "type": "trueFalseList",
+    "isPublished": true,
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "questions": [
+      {
+        "statement": "Kur'an okumaya euzübesmele çekerek başlanır.",
+        "isTrue": true
+      },
+      {
+        "statement": "Fatiha suresi Kur'an-ı Kerim'in son suresidir.",
+        "isTrue": false
+      },
+      {
+        "statement": "Fatiha suresi namazların her rekâtında okunur.",
+        "isTrue": true
+      },
+      {
+        "statement": "Bakara suresi Kur'an-ı Kerim'in en uzun suresidir.",
+        "isTrue": true
+      }
+    ]
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 1",
+    "question": "Kur'an okumaya başlarken önce ne çekilir?",
+    "options": [
+      "Euzübesmele",
+      "Salavat",
+      "Kelimei şehadet",
+      "Tahiyyat"
+    ],
+    "correctAnswer": "Euzübesmele"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 2",
+    "question": "Fatiha suresi kaç ayetten oluşur?",
+    "options": [
+      "Yedi",
+      "Beş",
+      "On",
+      "Üç"
+    ],
+    "correctAnswer": "Yedi"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 3",
+    "question": "Aşağıdakilerden hangisi muttakilerin özelliklerinden biri değildir?",
+    "options": [
+      "Gaybe inanmak",
+      "Namazı dosdoğru kılmak",
+      "İnfak etmek",
+      "İnsanları aldatmaya çalışmak"
+    ],
+    "correctAnswer": "İnsanları aldatmaya çalışmak"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kur'an okumaya başlarken ___ çekilir.",
+    "options": [
+      "euzübesmele",
+      "salavat",
+      "tahiyyat",
+      "kelimei şehadet"
+    ],
+    "correctAnswer": "euzübesmele"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Fatiha suresi ___ ayetten oluşur.",
+    "options": [
+      "yedi",
+      "beş",
+      "on",
+      "üç"
+    ],
+    "correctAnswer": "yedi"
+  },
+  {
+    "type": "notebookNote",
+    "isPublished": true,
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "3. Fatiha Suresi ve Bakara Suresinin 1-24. Ayetleri - Önemli Ders Notları & Anahtar Kavramlar",
+    "suggestedMinutes": 6,
+    "notes": [
+      "[BAŞLIK] KUR'AN OKUMA KURALLARI",
+      "1. Kur'an okumaya başlarken mutlaka euzübesmele çekilmeli ve sesli okunmalıdır.",
+      "2. Harflerin mahreçlerine uyarak ve tecvit kurallarına dikkat ederek okunmalıdır.",
+      "3. Okuma sürecinde sabırlı ve kararlı olunarak sorumluluklar yerine getirilmelidir.",
+      "[BAŞLIK] FATIHA SURESININ ÖZELLIKLERI",
+      "4. Fatiha Suresi yedi ayetten oluşur ve Kur'an'ın açılış suresidir.",
+      "5. Her namazın her rekatında okunması farz olan temel bir duadır.",
+      "6. İnsanı Allah'a yönelten, kulluk bilincini ve hidayet isteğini öğreten metindir.",
+      "[BAŞLIK] BAKARA SURESI İLK AYETLERI",
+      "7. Bakara Suresi Medine'de inen Kur'an'ın en uzun suresi olma özelliğini taşır.",
+      "8. İlk ayetlerde müttakilerin özellikleri; gaybe iman, namaz ve infak olarak sayılmıştır.",
+      "9. Ayetlerde inananlar, inkarcılar ve münafıklar olmak üzere üç insan tipi anlatılır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Fatiha Suresi",
+        "definition": "Kur'an-ı Kerim'in ilk suresi olup yedi ayetten oluşan ve namazların her rekatında okunan temel duadır."
+      },
+      {
+        "concept": "Bakara Suresi",
+        "definition": "Kur'an-ı Kerim'in en uzun suresi olan ve Medine döneminde nazil olan mukaddes bir sure metnidir."
+      },
+      {
+        "concept": "Mahreç",
+        "definition": "Kur'an harflerinin ağız, boğaz ve dudaklardaki çıkış yerlerine verilen temel telaffuz adıdır."
+      },
+      {
+        "concept": "Tecvit",
+        "definition": "Kur'an-ı Kerim'i harflerin haklarını vererek kurallarına uygun bir şekilde güzel okuma ilmidir."
+      },
+      {
+        "concept": "Takva",
+        "definition": "Allah'ın emirlerine uyup yasaklarından kaçınarak sorumluluk bilinciyle yaşama halidir."
+      },
+      {
+        "concept": "Hidayet",
+        "definition": "İnsanları hak yola ulaştıran, onlara doğru ile yanlışı ayırt etme yeteneği kazandıran ilahi rehberliktir."
+      },
+      {
+        "concept": "Geyb",
+        "definition": "İnsan duyularıyla algılayamadığı, ancak iman yoluyla kabul ettiği gayb alemi ve gizli hakikatlerdir."
+      },
+      {
+        "concept": "İnfak",
+        "definition": "Müslümanların Allah'ın rızasını kazanmak için mallarından ihtiyaç sahiplerine harcama yapmasıdır."
+      },
+      {
+        "concept": "Muttaki",
+        "definition": "Günahlardan sakınan, Allah'ın emirlerine titizlikle uyan ve bilinçli bir iman yaşayan kimsedir."
+      },
+      {
+        "concept": "Euzübesmele",
+        "definition": "Kur'an okumaya başlarken sığınma ve Allah'ın adı ile işe başlama amacıyla okunan kutsal formüldür."
+      },
+      {
+        "concept": "Müflis",
+        "definition": "Dünya ve ahiret hayatında ilahi rehberliğe uyarak kurtuluşa eren ve saadete kavuşan kimsedir."
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "💡 Anahtar Çıkarımlar & İpuçları",
+    "content": "<ul><li><strong>Fatiha ve Bakara Farkı:</strong> Fatiha suresi Mekke&#x27;de inmiş yedi ayetlik bir dua suresiyken, Bakara suresi Medine&#x27;de inmiş uzun bir teşrii suredir.</li><li><strong>Mümin ve Münafık Ayrımı:</strong> Müminler kalpten inanıp bunu amelleriyle gösterirken, münafıklar iki yüzlü bir tutum sergileyerek içindekini gizlerler.</li><li><strong>Mahreç ve Tecvit İlişkisi:</strong> Mahreç harflerin çıkış yerini belirlerken tecvit o harflerin okuyuş kurallarını ve niteliklerini düzenler.</li><li><strong>Gaybe İman Bilinci:</strong> Gaybe iman, gözle görülmeyen ilahi hakikatleri akıl ve vahiy rehberliğinde şeksiz şüphesiz kabul etmek demektir.</li></ul>"
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "topicId": "wfCYimQZWBFxkaPYnB8V"
+  }
+]

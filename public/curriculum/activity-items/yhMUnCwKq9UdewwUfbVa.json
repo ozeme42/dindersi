@@ -1,0 +1,360 @@
+[
+  {
+    "id": "gd6orVndNDpDyH1hnpwG",
+    "type": "concept",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Tahiyyat Duası"
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "6m9iNlZbf6BXZxsOHk84",
+    "type": "concept",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Tahiyye"
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "CFc0d0u0yjANvixh0YjQ",
+    "type": "concept",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Salavat"
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "nlBrmZfr2fXahi8rSnwn",
+    "type": "concept",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Selam"
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "9BmNbzRr2VRftTOG46v5",
+    "type": "concept",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Rahmet"
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "7ebUd24BHF3jyOMfBO3P",
+    "type": "concept",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Bereket"
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "grfU3BdUhjnp8vw0t8Yu",
+    "type": "concept",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Kul"
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "ZzxQS3eCinUf3IkA6If5",
+    "type": "concept",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Salih Kul"
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "qolGcML1yHKJeU25WS1W",
+    "type": "concept",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Elçi"
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "06YGi9KUxo2uA1rPcQjf",
+    "type": "concept",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Şehadet"
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "SEmYrVfX1WlwcHERB4bG",
+    "type": "definition",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Tahiyyat Duası",
+      "definition": "Namazların oturuş bölümlerinde okunan, Hz. Muhammed ile Yüce Allah'ın Miraç Gecesi'ndeki diyalogunu ve selamlaşmasını konu edinen bir duadır."
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "jrocv4X60BZsOtmBBHvN",
+    "type": "definition",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Tahiyye",
+      "definition": "Selamlama, sağlık, esenlik temennisi ve Allah'tan hayırlı ömür dileme anlamlarına gelen bir kelimedir."
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "axTyvOMDxnkdUsmOr66u",
+    "type": "definition",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Salavat",
+      "definition": "Hz. Peygamber'e yapılan selam, rahmet ve bereket dualarını ifade eden tazim ve saygı sözleridir."
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "ocPQM6JvEB5iGwB0LInt",
+    "type": "definition",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Selam",
+      "definition": "Her türlü kaza, bela ve sıkıntıdan uzakta kalma, esenlik ve huzur bulma dileğidir."
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "McyrWlh5lw8NN1DpPYDc",
+    "type": "definition",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Rahmet",
+      "definition": "Allah'ın kullarına karşı sevgi, şefkat ve merhamet göstermesini, bütün varlıkların iyiliğini arzu etmesini ifade eder."
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "N8gP8jaoAAgionpmgDVz",
+    "type": "definition",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Bereket",
+      "definition": "İlahi rahmetin artması, bolluk, hayır ve bereketin sürekli olması anlamına gelen manevi bir lütuftur."
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "nCuW7F1Oi9kC75l9zihu",
+    "type": "definition",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Kul",
+      "definition": "Allah'ın yarattığı, O'na inanan ve O'na ibadet etmekle sorumlu olan insan demektir."
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "DMD965hhGfFBFtBAKbSC",
+    "type": "definition",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Salih Kul",
+      "definition": "Allah'ın emirlerine uyan, güzel işler yapan, inancını güzel ahlakla süsleyen iyi kullardır."
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "QsRaC0rVDHQRRkxpRDUA",
+    "type": "definition",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Elçi",
+      "definition": "Yüce Allah'ın emir ve yasaklarını insanlara bildirmek üzere seçtiği peygamber demektir."
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "G91eWE3KjnHvRc2phrix",
+    "type": "definition",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Şehadet",
+      "definition": "Bir konuya tanıklık etmek, açıkça bilmek ve kalpten inanarak bunu dil ile ikrar etmek demektir."
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "LGMv9iO8vArpfrCQj9Zs",
+    "type": "sentence",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Tahiyyat duası Miraç Gecesi'ni hatırlatır."
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "KGnjEFK7h8hH4g6usKBJ",
+    "type": "sentence",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Tahiyyat namazların oturuşlarında okunur."
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "M87OI29bKrYDjlqZIVBi",
+    "type": "sentence",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Tahiyye selamlama ve esenlik dilemektir."
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "IjVZorpCkUmkhex2szqN",
+    "type": "sentence",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Bütün övgüler Allah'a mahsustur."
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "19FDc6O1heyOAAIAlblt",
+    "type": "sentence",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Salavat Peygamberimize yapılan selamdır."
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "uEsxieR2NpGxBLqanv7f",
+    "type": "sentence",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Selam esenlik ve huzur dileğidir."
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "9MK65g8QCZctXrjcar6Z",
+    "type": "sentence",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Rahmet Allah'ın sevgi ve şefkatidir."
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "ZQBriZbNvFYtfkMcQIL9",
+    "type": "sentence",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Tahiyyat duası kelimei şehadet anlamı taşır."
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  },
+  {
+    "id": "vi4hu8T0sIYGgnnXj9TU",
+    "type": "sentence",
+    "topicId": "yhMUnCwKq9UdewwUfbVa",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Peygamberimiz duayı sure gibi öğretmiştir."
+    },
+    "createdAt": "2026-12-27T20:57:05.119Z",
+    "updatedAt": "2026-12-27T20:57:05.119Z"
+  }
+]

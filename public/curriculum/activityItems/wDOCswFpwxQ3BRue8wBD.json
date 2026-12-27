@@ -1,0 +1,385 @@
+[
+  {
+    "id": "vowsJR7kjscemCGFUO9g",
+    "type": "concept",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Tecvit"
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "Wi7T9rKKUe6bGrEHo8u1",
+    "type": "concept",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Med Harfleri"
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "x8P9UteoUrvJGebZenER",
+    "type": "concept",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Sebebimed"
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "LMFEgASxyCLz9Rcu26jK",
+    "type": "concept",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Hemze"
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "iSoSe4yE5UWFKDcpj1rS",
+    "type": "concept",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Sükûn"
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "G9kZPYUIrilCtRdaOoLi",
+    "type": "concept",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Medditabii"
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "5FEzo8krVnOhWGx1Sdd4",
+    "type": "concept",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Meddimuttasıl"
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "qiGjyEBgvtvmS9LTRjrJ",
+    "type": "concept",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Meddimunfasıl"
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "YNTpYwuzB3OJ1tBMJBHu",
+    "type": "concept",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Muttasıl"
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "X2HEBVCuhNBrok1bQfaa",
+    "type": "concept",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Munfasıl"
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "23fkaAiBlPX6Gl1UGUo1",
+    "type": "concept",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Elif Miktarı"
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "ruwwFSDdwQdrGwHeRy1w",
+    "type": "definition",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Tecvit",
+      "definition": "Kur'an-ı Kerim'i harflerin çıkış yerlerine, sıfatlarına ve konumlarına uygun olarak hatasız bir biçimde okumayı öğreten ilim dalıdır."
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "GjGer6tezeI4jRWxVJMF",
+    "type": "definition",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Med Harfleri",
+      "definition": "Önüne geldiği harfin doğal bir şekilde uzatılmasını sağlayan elif, vav ve ye harfleridir."
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "Fwmk4IxRpkH4JaMYexfw",
+    "type": "definition",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Sebebimed",
+      "definition": "Kur'an-ı Kerim'i okurken harflerin bir elif miktarından fazla uzatılmasını gerektiren hemze ve sükûn gibi işaretlerdir."
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "s9ZKyc4CX42ZUlyg0OLt",
+    "type": "definition",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Hemze",
+      "definition": "Harekeli elif harfine denir ve kelime içinde kullanıldığı yere göre uzun veya kısa şekillerde yazılır."
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "c5k9dp6DFuEDCuedGiSw",
+    "type": "definition",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Sükûn",
+      "definition": "Harekesizlik anlamına gelir ve cezim veya şedde işaretiyle gösterilen bir med sebebidir."
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "GDUFoismw0jEDeLO3Pjd",
+    "type": "definition",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Medditabii",
+      "definition": "Med harfinden sonra sebebimed gelmediğinde oluşan ve harfin bir elif miktarı uzatıldığı med çeşididir."
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "BGkx0EeJYbxnveRuJqPf",
+    "type": "definition",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Meddimuttasıl",
+      "definition": "Bir kelimede med harfinden hemen sonra sebebimedden hemze gelmesiyle oluşan ve dört elif miktarı uzatılan med türüdür."
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "FPN1GCp8TEuTDzTkcbaU",
+    "type": "definition",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Meddimunfasıl",
+      "definition": "Kelimenin sonunda med harfi bulunup sonraki kelime hemze ile başlarsa oluşan dört elif miktarı uzatılan med çeşididir."
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "n8vnx10r6TuuoUh5LiH8",
+    "type": "definition",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Muttasıl",
+      "definition": "Aynı kelime içerisinde med harfi ile hemzenin bitişik bulunmasını ifade eden tecvit terimidir."
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "82Ha9h0iKgjxGMsnk6hx",
+    "type": "definition",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Munfasıl",
+      "definition": "Med harfinin bir kelimenin sonunda, hemzenin ise takip eden kelimenin başında yer alarak ayrı bulunmasını ifade eder."
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "MYCyKzIQamts9WjNXf8T",
+    "type": "definition",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Elif Miktarı",
+      "definition": "Kur'an okurken sesin uzatılma süresini belirleyen ve parmağı bir kez kaldırıp indirinceye kadar geçen ölçüdür."
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "gNrEsSP6EQntcXrcVHeX",
+    "type": "sentence",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Tecvit Kur'an'ı kurallarına uygun okuma ilmidir."
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "LitcgxhxFeTjdyIPRP8l",
+    "type": "sentence",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Med harfleri elif, vav ve yedir."
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "Ro972caIepcbyzXoDUUa",
+    "type": "sentence",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Sebebimed hemze ve sükûndur."
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "68RFMxpO9Vi7BwSFkdbl",
+    "type": "sentence",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Medditabii bir elif uzatılır."
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "kTZLCgPB0xIFPqzlRKUf",
+    "type": "sentence",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Meddimuttasıl dört elif uzatılır."
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "7hFd865I26hbOD9IiWAY",
+    "type": "sentence",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Meddimunfasıl iki kelime arasında olur."
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "7rIf5jDfiBzdMb8CH6Rn",
+    "type": "sentence",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Muttasıl bitişik demektir."
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "EUSUXytSKRSUNtdljyeT",
+    "type": "sentence",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Munfasıl ayrı demektir."
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  },
+  {
+    "id": "TtRpfOaLy6k28MW8mThX",
+    "type": "sentence",
+    "topicId": "wDOCswFpwxQ3BRue8wBD",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Hemze harekeli elif harfidir."
+    },
+    "createdAt": "2026-12-27T20:57:05.182Z",
+    "updatedAt": "2026-12-27T20:57:05.182Z"
+  }
+]

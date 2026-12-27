@@ -1,0 +1,81 @@
+{
+  "concepts": [
+    "Cezim",
+    "Sakin Harf",
+    "Şedde",
+    "Şeddeli Harf",
+    "Hareke",
+    "Telaffuz",
+    "Üstün",
+    "Esre",
+    "Ötre",
+    "Öz Değerlendirme"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Cezim",
+      "definition": "Harflerin harekesiz okunmasını sağlayan ve kendinden önceki harfe bağlayan yuvarlak ve küçük bir işarettir."
+    },
+    {
+      "concept": "Sakin Harf",
+      "definition": "Cezim işareti alan harflerin aldığı diğer bir isimdir ve harekesiz olduklarını ifade eder."
+    },
+    {
+      "concept": "Şedde",
+      "definition": "Ters m harfine benzeyen, harfin üzerine yazılan ve o harfin iki defa okunmasını sağlayan özel bir işarettir."
+    },
+    {
+      "concept": "Şeddeli Harf",
+      "definition": "Birincisi cezimli ikincisi kendi harekesi ile okunan ve kelime başında bulunmayan harf çeşididir."
+    },
+    {
+      "concept": "Hareke",
+      "definition": "Harflerin doğru seslendirilmesini sağlayan üstün, esre ve ötre gibi sesli harf görevindeki işaretlerdir."
+    },
+    {
+      "concept": "Telaffuz",
+      "definition": "Kur'an-ı Kerim harflerini, kelimelerini ve işaretlerini kurallarına uygun olarak doğru bir şekilde seslendirmektir."
+    },
+    {
+      "concept": "Üstün",
+      "definition": "Harflerin üzerine konulan ve ince harfleri e-a, kalın harfleri a-ı sesleriyle okutan bir harekedir."
+    },
+    {
+      "concept": "Esre",
+      "definition": "Harflerin altına konulan ve ince harfleri i, kalın harfleri ı-i sesleriyle okutan bir harekedir."
+    },
+    {
+      "concept": "Ötre",
+      "definition": "Harflerin üzerine konulan ve harflere u, ü, o, ö seslerini veren bir hareke çeşididir."
+    },
+    {
+      "concept": "Öz Değerlendirme",
+      "definition": "Öğrencinin Kur'an okuma çalışmalarındaki eksiklerini fark etmesi ve kendi gelişimini izlemesi sürecidir."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] CEZIM İŞARETI NOTLARI",
+    "1. Cezim harfin üstüne konulan yuvarlak ve küçük bir işarettir.",
+    "2. Cezimli harfler sakin harf olarak da ifade edilir ve harekesiz okunur.",
+    "3. Cezimli harf tek başına okunmaz, kendinden önceki harfe bağlanır.",
+    "[BAŞLIK] ŞEDDE İŞARETI NOTLARI",
+    "4. Şedde işareti ters m harfine benzer ve harfin üzerine yazılır.",
+    "5. Şeddeli harf iki defa okunur; birincisi cezimli, ikincisi kendi harekesi iledir.",
+    "6. Şeddeli harfler kelimenin başında asla bulunmaz.",
+    "[BAŞLIK] OKUMA VE UYGULAMA NOTLARI",
+    "7. Kur'an harflerini kurallarına uygun okumak doğru telaffuz için çok önemlidir.",
+    "8. Cezim ve şedde kurallarına dikkat etmek Kur'an okumayı akıcı hale getirir."
+  ],
+  "activitySentences": [
+    "Cezim harflerin harekesiz okunmasını sağlar.",
+    "Cezimli harflere sakin harf denir.",
+    "Şedde harfin iki defa okunmasını sağlar.",
+    "Şeddeli harf kelimenin başında bulunmaz.",
+    "Şedde işareti ters m harfine benzer.",
+    "Cezimli harf kendinden önceki harfe bağlanır.",
+    "Şeddeli harfin ikinci okunuşu kendi harekesiyledir.",
+    "Hareke işaretleri harflerin seslendirilmesini sağlar.",
+    "Doğru telaffuz Kur'an okumanın önemli şartıdır."
+  ],
+  "updatedAt": "2026-12-27T20:57:05.091Z"
+}

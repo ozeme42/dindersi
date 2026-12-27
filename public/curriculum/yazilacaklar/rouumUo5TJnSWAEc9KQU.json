@@ -1,0 +1,82 @@
+{
+  "concepts": [
+    "İhlas",
+    "Tevhit",
+    "Samed",
+    "Kevser",
+    "Ebter",
+    "Tilavet",
+    "Şirk",
+    "Mahreç",
+    "Namaz",
+    "Kurban"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "İhlas",
+      "definition": "Sözlükte samimiyet, içtenlik, karşılıksız sevgi, doğruluk ve gösterişsizlik anlamına gelen temel bir ahlaki kavramdır."
+    },
+    {
+      "concept": "Tevhit",
+      "definition": "Yüce Allah'ın tek ve eşsiz olduğuna inanmak, O'na hiçbir şeyi şirk koşmadan ibadeti yalnızca Allah için yapmaktır."
+    },
+    {
+      "concept": "Samed",
+      "definition": "Her şeyin O'na muhtaç olduğu, ancak kendisinin hiçbir şeye muhtaç bulunmadığı anlamındaki ilahi bir sıfattır."
+    },
+    {
+      "concept": "Kevser",
+      "definition": "Sözlükte sınırsız bolluk ve maddi manevi çokluk anlamına gelirken terim olarak cennette verilecek ırmak demektir."
+    },
+    {
+      "concept": "Ebter",
+      "definition": "Soyu kesik ve nesli devam etmeyecek anlamında müşriklerin Peygamber Efendimiz için kullandıkları haksız bir ifadedir."
+    },
+    {
+      "concept": "Tilavet",
+      "definition": "Kur'an-ı Kerim ayetlerini harf, hareke ve tecvit kurallarına tam olarak dikkat ederek güzel bir sesle okumaktır."
+    },
+    {
+      "concept": "Şirk",
+      "definition": "Yüce Allah'ın zatında, sıfatlarında veya ibadette O'na ortak koşmak anlamına gelen en büyük inanç yanlışlığıdır."
+    },
+    {
+      "concept": "Mahreç",
+      "definition": "Kur'an harflerinin ağız ve boğaz içerisindeki çıkış yerlerini doğru tespit ederek telaffuz etme ilmidir."
+    },
+    {
+      "concept": "Namaz",
+      "definition": "İnsanın Yüce Allah'a yönelmesini sağlayan, tevhit inancını güçlendiren ve en temel şükür ibadetlerinden biridir."
+    },
+    {
+      "concept": "Kurban",
+      "definition": "Müslümanın Allah'a olan şükür ve bağlılığını gösteren, aynı zamanda toplumsal yardımlaşmayı artıran malî bir ibadettir."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] İHLAS SURESI NOTLARI",
+    "1. İhlas suresi Kur'an'ın yüz on ikinci suresidir ve tevhit inancının özünü açıklar.",
+    "2. Allah birdir, Samed'dir, doğmamış ve doğurmamıştır, hiçbir şey O'na denk değildir.",
+    "3. Hz. Muhammed bu surenin Kur'an'ın üçte birine denk olduğunu belirtmiştir.",
+    "[BAŞLIK] KEVSER SURESI NOTLARI",
+    "4. Kevser suresi Kur'an'ın yüz sekizinci suresi olup adını ilk ayetten alır.",
+    "5. Surede Peygamberimize namaz kılmak ve kurban kesmek emredilmiştir.",
+    "6. Müşriklerin ebter diyerek alay ettiği kişilerin aksine Hz. Peygamber rahmetle anılmaktadır.",
+    "[BAŞLIK] TEMEL KAVRAMLAR",
+    "7. Tevhit inancı Allah'ın tek ve eşsiz olduğuna inanıp ibadeti yalnızca O'na yapmaktır.",
+    "8. Kevser kelimesi cennette verilecek ırmak ve sınırsız bolluk anlamlarına gelir."
+  ],
+  "activitySentences": [
+    "İhlas suresi 112. suredir.",
+    "İhlas tevhit inancının özünü açıklar.",
+    "Allah birdir ve Samed'dir.",
+    "Allah doğmamış ve doğurmamıştır.",
+    "İhlas suresi Kur'an'ın üçte birine denktir.",
+    "Kevser suresi 108. suredir.",
+    "Kevser bolluk ve cennet ırmağıdır.",
+    "Namaz kılmak ve kurban kesmek emredilmiştir.",
+    "Ebter soyu kesik anlamına gelir.",
+    "Şirk Allah'a ortak koşmaktır."
+  ],
+  "updatedAt": "2026-12-27T20:57:05.214Z"
+}

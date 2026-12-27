@@ -1,0 +1,430 @@
+[
+  {
+    "type": "hookQuestion",
+    "isPublished": true,
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Aynı harf bazen yazıldığı gibi okunmaz ya da önceki sesine göre incelip kalınlaşır; bunun sebebi ne olabilir?",
+    "thoughtStarter": "Kur’an’da bazı kelimelerin farklı okunduğunu duydunuz mu? Bu durumun sebepleri üzerine fikir yürütün."
+  },
+  {
+    "type": "objectiveList",
+    "isPublished": true,
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "1. Âsar ve Çeker İşaretleri konusunu açıklayabileceksiniz.",
+      "2. Okunmayan Elif ve Farklı Yazılışlar konusunu açıklayabileceksiniz.",
+      "3. Elif Lâm Takısı ve Çeşitleri konusunu açıklayabileceksiniz.",
+      "4. Lafzatullah ve Okunuş Esasları konusunu açıklayabileceksiniz.",
+      "5. Med, Kasır, Zamir ve Hurufımukattaa konusunu açıklayabileceksiniz.",
+      "Konuyla ilgili temel kavramları ve kuralları günlük Kur’an okumamıza uygulayabileceksiniz."
+    ]
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Âsar",
+        "definition": "Harflerin üzerine dikey olarak konulan ve ilgili harfi bir elif miktarı uzatarak okutan özel bir okunuş işaretidir."
+      },
+      {
+        "concept": "Çeker",
+        "definition": "Genellikle med harfi olan yadan önce bulunan esre işareti yerine kullanılan ve harfi uzatan dikey bir okunuş işaretidir."
+      },
+      {
+        "concept": "Okunmayan Elif",
+        "definition": "Kur'an-ı Kerim'de yazıldığı hâlde seslendirilmeyen ve kelimenin okunuşuna herhangi bir etkisi bulunmayan elif harfidir."
+      },
+      {
+        "concept": "Elif Lâm Takısı",
+        "definition": "Arapçada isimlerin başına gelerek o kelimeleri belirli yapan ve okunuşu sonrasındaki harfe göre değişen takıdır."
+      },
+      {
+        "concept": "Kamerî Harfler",
+        "definition": "Elif lâm takısından sonra geldiğinde lam harfinin cezimli olarak açıkça okunduğu ondört Arap harfidir."
+      },
+      {
+        "concept": "Şemsî Harfler",
+        "definition": "Elif lâm takısından sonra geldiğinde lam harfinin okunmayıp sonraki harfin şeddeyle seslendirildiği ondört harftir."
+      },
+      {
+        "concept": "Lafzatullah",
+        "definition": "Yüce Allah'ın özel adı olan Allah kelimesidir ve kendinden önceki harfin harekesine göre ince veya kalın okunur."
+      },
+      {
+        "concept": "Med",
+        "definition": "Kur'an-ı Kerim'de kelimelerin altında yer alan ve ilgili harfin uzatılarak okunacağını gösteren küçük ve eğik bir işarettir."
+      },
+      {
+        "concept": "Kasır",
+        "definition": "Kelime altında yer alan ve ilgili harfin uzatılmadan, normal süresinde okunması gerektiğini belirten bir okunuş işaretidir."
+      },
+      {
+        "concept": "Zamir",
+        "definition": "Kelimenin aslından olmayıp sonuna eklenen ve kendinden önceki harfin harekesine göre uzatılarak ya da uzatılmadan okunan harftir."
+      },
+      {
+        "concept": "Hurufımukattaa",
+        "definition": "Kur'an-ı Kerim'deki bazı surelerin başında yer alan, kesik harfler anlamına gelen ve kendi isimleriyle okunan harflerdir."
+      }
+    ]
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "topicId": "RdX29gfFuVIzGFaEsxg7"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "1. Âsar ve Çeker İşaretleri",
+    "content": "<ul><li><strong>Âsar İşareti:</strong> Harflerin üstüne dikey olarak konulan âsar işareti, bulunduğu harfin bir elif miktarı uzatılmasını sağlar. Bu işaret doğru okuyuşu ve tecvid kurallarını uygulamayı kolaylaştırır.</li><li><strong>Çeker İşareti:</strong> Harflerin altına dikey olarak yerleştirilen çeker işareti, genellikle med harfinden önce gelen esre işareti yerine kullanılır. Çeker işareti de bulunduğu harfi bir elif miktarı uzatarak okutur.</li><li><strong>Uygulama Çalışmaları:</strong> Öğretmen rehberliğinde yapılan seslendirme çalışmaları ile âsar ve çeker işaretleri doğru telaffuz edilir. Koro ve bireysel okumalarla öğrencilerin harf seslendirme becerileri pekiştirilir.</li><li><strong>Seslendirme Kuralları:</strong> İşaretlerin bulunduğu kelimeler dikkatle incelenir ve öğretmen önerileri doğrultusunda tekrar edilir. Doğru telaffuz için öğrencilerin dinleme ve uygulama adımlarını eksiksiz takip etmesi gerekir.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "2. Okunmayan Elif ve Farklı Yazılışlar",
+    "content": "<ul><li><strong>Okunmayan Elif:</strong> Kur&#x27;an-ı Kerim&#x27;de bazı elif harfleri yazıldığı hâlde okunmaz ve kelimenin seslendirilmesine etki etmez. Örneğin bazı kelimelerin sonundaki elif harfi bu kurala örnek oluşturur.</li><li><strong>Vav ve Ya Şeklinde Elif:</strong> Kur&#x27;an-ı Kerim&#x27;de elif harfi yazılış kurallarından dolayı bazen vav bazen de ya şeklinde yazılabilir. Bu yazılış biçimleri kelimelerin okunuşunda özel durumlara sebep olur.</li><li><strong>Örnek Kelimeler:</strong> Okunmayan elif ve farklı harf biçimleriyle yazılan kelimeler tablolar halinde incelenir. Öğrenciler bu kelimeleri koro halinde seslendirerek doğru okuma becerisi kazanır.</li><li><strong>Telaffuz Çalışmaları:</strong> Uygulama adımları takip edilerek harflerin farklı konumlardaki okunuşları kavranır. Bireysel okuma çalışmaları ile öğrencilerin seslendirme hatalarının önüne geçilir.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "3. Elif Lâm Takısı ve Çeşitleri",
+    "content": "<ul><li><strong>Elif Lâm Takısının Anlamı:</strong> Arapçada isimlerin başına gelen elif lâm takısı o kelimeleri belirli ve bilinen bir hâle getirir. Bu takının okunuşu kelimenin başındaki ilk harfe göre değişiklik gösterir.</li><li><strong>Kamerî Harfler ve Okunuşu:</strong> Elif lâm takısından sonra kamerî harflerden biri gelirse lam harfi cezimli olarak açıkça okunur. Kamerî harfler toplamda ondört tanedir ve lam harfinin sesi net şekilde duyulur.</li><li><strong>Şemsî Harfler ve Okunuşu:</strong> Elif lâm takısından sonra şemsî harflerden biri gelirse lam harfi okunmaz ve yutulur. Lam harfinden sonra gelen şemsî harf ise şedde ile okunarak seslendirilir.</li><li><strong>Harf Dağılımı:</strong> Kur&#x27;an harfleri kamerî ve şemsî olmak üzere eşit şekilde iki gruba ayrılır. Her iki grup da ondört harften oluşur ve okunuş kuralları buna göre şekillenir.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "4. Lafzatullah ve Okunuş Esasları",
+    "content": "<ul><li><strong>Lafzatullah Tanımı:</strong> Lafzatullah, Yüce Allah&#x27;ın özel ismi olan Allah lafzı anlamına gelir. Bu kelimenin içindeki lam harfi kendinden önceki harfin harekesine göre farklı okunur.</li><li><strong>Kalın Okunma Kuralı:</strong> Lafzatullah harfinden önceki harfin harekesi üstün veya ötre olduğunda Allah lafzının lam harfi kalın okunur. Bu kural lafzatullahın doğru seslendirilmesinde temel ölçüttür.</li><li><strong>İnce Okunma Kuralı:</strong> Lafzatullah harfinden önceki harfin harekesi esre olduğunda ise lafzatullahın lam harfi ince okunur. Öğrenciler bu kuralı uygularken önceki harfin harekesine dikkat etmelidir.</li><li><strong>Etkinlik Uygulamaları:</strong> Çeşitli ifadeler ve ayet parçaları üzerinden lafzatullah okuma çalışmaları yapılır. Öğrenciler öğretmen rehberliğinde koro ve bireysel olarak bu ifadeleri seslendirir.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "5. Med, Kasır, Zamir ve Hurufımukattaa",
+    "content": "<ul><li><strong>Med ve Kasır İşaretleri:</strong> Kur&#x27;an-ı Kerim&#x27;de bazı harflerin altında med veya kasır kelimeleri yazılıdır. Med işaretli harf uzatılarak okunurken kasır işaretli harf uzatılmadan normal süresinde seslendirilir.</li><li><strong>Zaminin Okunuş Kuralları:</strong> Kelimenin aslında olmayıp sonuna eklenen zamir harfi, kendinden önceki harf hareketliyse uzatılarak okunur. Öncesinde harekesiz veya cezimli harf bulunan zamir ise uzatılmaz.</li><li><strong>Hurufımukattaa Özellikleri:</strong> Yirmi dokuz surenin başında yer alan kesik harflere hurufımukattaa adı verilir. Bu harfler harekesi varsa harekesiyle, harekesiz ise kendi orijinal isimleriyle okunur.</li><li><strong>Genel Değerlendirme:</strong> Tüm bu okunuş kuralları ve özel durumlar öğrencilerin Kur&#x27;an&#x27;ı kurallarına uygun okumasını sağlar. Poster hazırlama ve performans görevleriyle bu bilgiler kalıcı hale getirilir.</li></ul>"
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Âsar",
+        "definition": "Harflerin üzerine dikey olarak konulan ve ilgili harfi bir elif miktarı uzatarak okutan özel bir okunuş işaretidir."
+      },
+      {
+        "term": "Çeker",
+        "definition": "Genellikle med harfi olan yadan önce bulunan esre işareti yerine kullanılan ve harfi uzatan dikey bir okunuş işaretidir."
+      },
+      {
+        "term": "Okunmayan Elif",
+        "definition": "Kur'an-ı Kerim'de yazıldığı hâlde seslendirilmeyen ve kelimenin okunuşuna herhangi bir etkisi bulunmayan elif harfidir."
+      },
+      {
+        "term": "Elif Lâm Takısı",
+        "definition": "Arapçada isimlerin başına gelerek o kelimeleri belirli yapan ve okunuşu sonrasındaki harfe göre değişen takıdır."
+      },
+      {
+        "term": "Kamerî Harfler",
+        "definition": "Elif lâm takısından sonra geldiğinde lam harfinin cezimli olarak açıkça okunduğu ondört Arap harfidir."
+      },
+      {
+        "term": "Şemsî Harfler",
+        "definition": "Elif lâm takısından sonra geldiğinde lam harfinin okunmayıp sonraki harfin şeddeyle seslendirildiği ondört harftir."
+      },
+      {
+        "term": "Lafzatullah",
+        "definition": "Yüce Allah'ın özel adı olan Allah kelimesidir ve kendinden önceki harfin harekesine göre ince veya kalın okunur."
+      },
+      {
+        "term": "Med",
+        "definition": "Kur'an-ı Kerim'de kelimelerin altında yer alan ve ilgili harfin uzatılarak okunacağını gösteren küçük ve eğik bir işarettir."
+      },
+      {
+        "term": "Kasır",
+        "definition": "Kelime altında yer alan ve ilgili harfin uzatılmadan, normal süresinde okunması gerektiğini belirten bir okunuş işaretidir."
+      },
+      {
+        "term": "Zamir",
+        "definition": "Kelimenin aslından olmayıp sonuna eklenen ve kendinden önceki harfin harekesine göre uzatılarak ya da uzatılmadan okunan harftir."
+      },
+      {
+        "term": "Hurufımukattaa",
+        "definition": "Kur'an-ı Kerim'deki bazı surelerin başında yer alan, kesik harfler anlamına gelen ve kendi isimleriyle okunan harflerdir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "correctAnswer": "HURUFIMUKATTAA",
+        "scrambledWord": "MRIKUHAFTTUUAA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hurufımukattaa\""
+      },
+      {
+        "correctAnswer": "KASIR",
+        "scrambledWord": "IRASK",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kasır\""
+      },
+      {
+        "correctAnswer": "LAFZATULLAH",
+        "scrambledWord": "ALZLTLAUAFH",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Lafzatullah\""
+      },
+      {
+        "correctAnswer": "ZAMIR",
+        "scrambledWord": "MIRAZ",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Zamir\""
+      },
+      {
+        "correctAnswer": "ÂSAR",
+        "scrambledWord": "ARÂS",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Âsar\""
+      },
+      {
+        "correctAnswer": "ÇEKER",
+        "scrambledWord": "EÇRKE",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Çeker\""
+      },
+      {
+        "correctAnswer": "ELIF LÂM TAKISI",
+        "scrambledWord": "EFIKM TIILLÂ AS",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Elif Lâm Takısı\""
+      },
+      {
+        "correctAnswer": "KAMERÎ HARFLER",
+        "scrambledWord": "HFAR ÎRAERMLEK",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kamerî Harfler\""
+      }
+    ]
+  },
+  {
+    "type": "categoryTable",
+    "isPublished": true,
+    "title": "2. Okunuşla İlgili Özel Durumlar - Sınıflandırma Tablosu",
+    "tableTitle": "2. Okunuşla İlgili Özel Durumlar Kavram ve Bilgi Tablosu",
+    "description": "Kur'an-ı Kerim okurken seslendirmeyi ve kuralları doğru uygulamayı sağlayan özel durumlar.",
+    "categories": [
+      {
+        "name": "1. Âsar ve Çeker İşaretleri",
+        "badge": "Harflerin uzatılarak okunmasını sağlayan dike",
+        "color": "emerald",
+        "items": [
+          "Âsar İşareti: Harflerin üstüne dikey olarak konulan âsar işareti, bulunduğu harfin bir elif miktarı uzatılmasını sağlar. Bu işaret doğru okuyuşu ve tecvid kurallarını uygulamayı kolaylaştırır.",
+          "Çeker İşareti: Harflerin altına dikey olarak yerleştirilen çeker işareti, genellikle med harfinden önce gelen esre işareti yerine kullanılır. Çeker işareti de bulunduğu harfi bir elif miktarı uzatarak okutur."
+        ]
+      },
+      {
+        "name": "2. Okunmayan Elif ve Farklı Yazılışlar",
+        "badge": "Yazıldığı hâlde seslendirilmeyen elif harfi v",
+        "color": "amber",
+        "items": [
+          "Okunmayan Elif: Kur'an-ı Kerim'de bazı elif harfleri yazıldığı hâlde okunmaz ve kelimenin seslendirilmesine etki etmez. Örneğin bazı kelimelerin sonundaki elif harfi bu kurala örnek oluşturur.",
+          "Vav ve Ya Şeklinde Elif: Kur'an-ı Kerim'de elif harfi yazılış kurallarından dolayı bazen vav bazen de ya şeklinde yazılabilir. Bu yazılış biçimleri kelimelerin okunuşunda özel durumlara sebep olur."
+        ]
+      },
+      {
+        "name": "3. Elif Lâm Takısı ve Çeşitleri",
+        "badge": "Kamerî ve şemsî harflerin elif lâm takısı ile",
+        "color": "indigo",
+        "items": [
+          "Elif Lâm Takısının Anlamı: Arapçada isimlerin başına gelen elif lâm takısı o kelimeleri belirli ve bilinen bir hâle getirir. Bu takının okunuşu kelimenin başındaki ilk harfe göre değişiklik gösterir.",
+          "Kamerî Harfler ve Okunuşu: Elif lâm takısından sonra kamerî harflerden biri gelirse lam harfi cezimli olarak açıkça okunur. Kamerî harfler toplamda ondört tanedir ve lam harfinin sesi net şekilde duyulur."
+        ]
+      }
+    ]
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Kamerî ve şemsî harfler on dört tanedir",
+    "scrambledSentence": "Kamerî şemsî on ve tanedir harfler dört"
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Elif lâm takısı kelimeyi belirli yapar",
+    "scrambledSentence": "Elif lâm kelimeyi belirli takısı yapar"
+  },
+  {
+    "type": "trueFalseList",
+    "isPublished": true,
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "questions": [
+      {
+        "statement": "Âsar ve çeker işaretleri harfin bir elif miktarı uzatılmasını sağlar.",
+        "isTrue": true
+      },
+      {
+        "statement": "Okunmayan elif harfi yazıldığı gibi seslendirilir.",
+        "isTrue": false
+      },
+      {
+        "statement": "Elif harfi bazen vav bazen de ya şeklinde yazılabilir.",
+        "isTrue": true
+      },
+      {
+        "statement": "Kamerî harflerde lam harfi okunmaz.",
+        "isTrue": false
+      }
+    ]
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 1",
+    "question": "Âsar işareti harfin neresine konur?",
+    "options": [
+      "Üstüne",
+      "Altına",
+      "Sağına",
+      "Soluna"
+    ],
+    "correctAnswer": "Üstüne"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 2",
+    "question": "Çeker işareti genellikle hangi işaret yerine kullanılır?",
+    "options": [
+      "Esre",
+      "Üstün",
+      "Ötre",
+      "Cezim"
+    ],
+    "correctAnswer": "Esre"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 3",
+    "question": "Okunmayan elif hakkında hangisi doğrudur?",
+    "options": [
+      "Yazıldığı hâlde seslendirilmez",
+      "Her zaman uzatılır",
+      "Her zaman kalın okunur",
+      "İki defa okunur"
+    ],
+    "correctAnswer": "Yazıldığı hâlde seslendirilmez"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Harflerin üstüne dikey olarak konan ve harfi uzatan işarete ___ denir.",
+    "options": [
+      "âsar",
+      "çeker",
+      "cezim",
+      "tenvin"
+    ],
+    "correctAnswer": "âsar"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Genellikle esre işareti yerine kullanılan dikey işarete ___ denir.",
+    "options": [
+      "çeker",
+      "âsar",
+      "şedde",
+      "med"
+    ],
+    "correctAnswer": "çeker"
+  },
+  {
+    "type": "notebookNote",
+    "isPublished": true,
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Okunuşla İlgili Özel Durumlar - Önemli Ders Notları & Anahtar Kavramlar",
+    "suggestedMinutes": 6,
+    "notes": [
+      "[BAŞLIK] ÂSAR, ÇEKER VE OKUNMAYAN ELIF",
+      "1. Âsar ve çeker işaretleri harflerin bir elif miktarı uzatılmasını sağlar.",
+      "2. Kur'an'da bazı elif harfleri yazıldığı hâlde okunmaz ve seslendirilmeye etki etmez.",
+      "3. Elif harfi yazılış kuralları gereği bazen vav bazen de ya şeklinde yazılabilir.",
+      "[BAŞLIK] ELIF LÂM TAKISI VE LAFZATULLAH",
+      "4. Elif lâm takısı kelimeleri belirli yapar ve kamerî-şemsî olarak ikiye ayrılır.",
+      "5. Kamerî harflerde lam okunur, şemsî harflerde lam okunmayıp şedde yapılır.",
+      "6. Lafzatullah, önceki harfin harekesi üstün veya ötre ise kalın, esre ise ince okunur.",
+      "[BAŞLIK] MED, KASIR, ZAMIR VE HURUFIMUKATTAA",
+      "7. Med işaretli harfler uzatılır, kasır işaretli harfler uzatılmadan okunur.",
+      "8. Zamir harfi, kendinden önceki harf hareketliyse uzatılarak seslendirilir.",
+      "9. Hurufımukattaa sure başlarında yer alan ve kendi isimleriyle okunan kesik harflerdir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Âsar",
+        "definition": "Harflerin üzerine dikey olarak konulan ve ilgili harfi bir elif miktarı uzatarak okutan özel bir okunuş işaretidir."
+      },
+      {
+        "concept": "Çeker",
+        "definition": "Genellikle med harfi olan yadan önce bulunan esre işareti yerine kullanılan ve harfi uzatan dikey bir okunuş işaretidir."
+      },
+      {
+        "concept": "Okunmayan Elif",
+        "definition": "Kur'an-ı Kerim'de yazıldığı hâlde seslendirilmeyen ve kelimenin okunuşuna herhangi bir etkisi bulunmayan elif harfidir."
+      },
+      {
+        "concept": "Elif Lâm Takısı",
+        "definition": "Arapçada isimlerin başına gelerek o kelimeleri belirli yapan ve okunuşu sonrasındaki harfe göre değişen takıdır."
+      },
+      {
+        "concept": "Kamerî Harfler",
+        "definition": "Elif lâm takısından sonra geldiğinde lam harfinin cezimli olarak açıkça okunduğu ondört Arap harfidir."
+      },
+      {
+        "concept": "Şemsî Harfler",
+        "definition": "Elif lâm takısından sonra geldiğinde lam harfinin okunmayıp sonraki harfin şeddeyle seslendirildiği ondört harftir."
+      },
+      {
+        "concept": "Lafzatullah",
+        "definition": "Yüce Allah'ın özel adı olan Allah kelimesidir ve kendinden önceki harfin harekesine göre ince veya kalın okunur."
+      },
+      {
+        "concept": "Med",
+        "definition": "Kur'an-ı Kerim'de kelimelerin altında yer alan ve ilgili harfin uzatılarak okunacağını gösteren küçük ve eğik bir işarettir."
+      },
+      {
+        "concept": "Kasır",
+        "definition": "Kelime altında yer alan ve ilgili harfin uzatılmadan, normal süresinde okunması gerektiğini belirten bir okunuş işaretidir."
+      },
+      {
+        "concept": "Zamir",
+        "definition": "Kelimenin aslından olmayıp sonuna eklenen ve kendinden önceki harfin harekesine göre uzatılarak ya da uzatılmadan okunan harftir."
+      },
+      {
+        "concept": "Hurufımukattaa",
+        "definition": "Kur'an-ı Kerim'deki bazı surelerin başında yer alan, kesik harfler anlamına gelen ve kendi isimleriyle okunan harflerdir."
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "💡 Anahtar Çıkarımlar & İpuçları",
+    "content": "<ul><li><strong>Âsar ve Çeker Farkı:</strong> Âsar harfin üzerine dikey yazılırken, çeker genellikle esre yerine geçerek harfin altına dikey olarak yazılır.</li><li><strong>Kamerî ve Şemsî Lam Okunuşu:</strong> Kamerî harflerde lam harfi seslendirilirken, şemsî harflerde lam okunmayıp sonraki harf şeddelenir.</li><li><strong>Lafzatullah Kalınlık İncelik Kuralı:</strong> Lafzatullah, kendinden önceki harfin harekesi üstün veya ötre ise kalın, esre ise ince okunur.</li><li><strong>Zaminin Uzatılma Şartı:</strong> Zamir harfinden önceki harf harekeseliyse zamir uzatılır, cezimli veya harekesiz ise uzatılmaz.</li></ul>"
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "topicId": "RdX29gfFuVIzGFaEsxg7"
+  }
+]

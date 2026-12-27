@@ -1,0 +1,87 @@
+{
+  "concepts": [
+    "Fatiha Suresi",
+    "Bakara Suresi",
+    "Mahreç",
+    "Tecvit",
+    "Takva",
+    "Hidayet",
+    "Geyb",
+    "İnfak",
+    "Muttaki",
+    "Euzübesmele",
+    "Müflis"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Fatiha Suresi",
+      "definition": "Kur'an-ı Kerim'in ilk suresi olup yedi ayetten oluşan ve namazların her rekatında okunan temel duadır."
+    },
+    {
+      "concept": "Bakara Suresi",
+      "definition": "Kur'an-ı Kerim'in en uzun suresi olan ve Medine döneminde nazil olan mukaddes bir sure metnidir."
+    },
+    {
+      "concept": "Mahreç",
+      "definition": "Kur'an harflerinin ağız, boğaz ve dudaklardaki çıkış yerlerine verilen temel telaffuz adıdır."
+    },
+    {
+      "concept": "Tecvit",
+      "definition": "Kur'an-ı Kerim'i harflerin haklarını vererek kurallarına uygun bir şekilde güzel okuma ilmidir."
+    },
+    {
+      "concept": "Takva",
+      "definition": "Allah'ın emirlerine uyup yasaklarından kaçınarak sorumluluk bilinciyle yaşama halidir."
+    },
+    {
+      "concept": "Hidayet",
+      "definition": "İnsanları hak yola ulaştıran, onlara doğru ile yanlışı ayırt etme yeteneği kazandıran ilahi rehberliktir."
+    },
+    {
+      "concept": "Geyb",
+      "definition": "İnsan duyularıyla algılayamadığı, ancak iman yoluyla kabul ettiği gayb alemi ve gizli hakikatlerdir."
+    },
+    {
+      "concept": "İnfak",
+      "definition": "Müslümanların Allah'ın rızasını kazanmak için mallarından ihtiyaç sahiplerine harcama yapmasıdır."
+    },
+    {
+      "concept": "Muttaki",
+      "definition": "Günahlardan sakınan, Allah'ın emirlerine titizlikle uyan ve bilinçli bir iman yaşayan kimsedir."
+    },
+    {
+      "concept": "Euzübesmele",
+      "definition": "Kur'an okumaya başlarken sığınma ve Allah'ın adı ile işe başlama amacıyla okunan kutsal formüldür."
+    },
+    {
+      "concept": "Müflis",
+      "definition": "Dünya ve ahiret hayatında ilahi rehberliğe uyarak kurtuluşa eren ve saadete kavuşan kimsedir."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] KUR'AN OKUMA KURALLARI",
+    "1. Kur'an okumaya başlarken mutlaka euzübesmele çekilmeli ve sesli okunmalıdır.",
+    "2. Harflerin mahreçlerine uyarak ve tecvit kurallarına dikkat ederek okunmalıdır.",
+    "3. Okuma sürecinde sabırlı ve kararlı olunarak sorumluluklar yerine getirilmelidir.",
+    "[BAŞLIK] FATIHA SURESININ ÖZELLIKLERI",
+    "4. Fatiha Suresi yedi ayetten oluşur ve Kur'an'ın açılış suresidir.",
+    "5. Her namazın her rekatında okunması farz olan temel bir duadır.",
+    "6. İnsanı Allah'a yönelten, kulluk bilincini ve hidayet isteğini öğreten metindir.",
+    "[BAŞLIK] BAKARA SURESI İLK AYETLERI",
+    "7. Bakara Suresi Medine'de inen Kur'an'ın en uzun suresi olma özelliğini taşır.",
+    "8. İlk ayetlerde müttakilerin özellikleri; gaybe iman, namaz ve infak olarak sayılmıştır.",
+    "9. Ayetlerde inananlar, inkarcılar ve münafıklar olmak üzere üç insan tipi anlatılır."
+  ],
+  "activitySentences": [
+    "Kur'an okumaya euzübesmele ile başlanır.",
+    "Fatiha yedi ayetten oluşur.",
+    "Fatiha her namazın her rekâtında okunur.",
+    "Bakara Medine'de inen en uzun suredir.",
+    "Bakara Elif Lâm Mîm ile başlar.",
+    "Müttakiler gaybe iman eder.",
+    "Müttakiler namazı dosdoğru kılar.",
+    "Müttakiler infak eder.",
+    "Münafıklar kalben inanmadıkları hâlde inandık der."
+  ],
+  "updatedAt": "2026-12-27T20:57:05.158Z"
+}

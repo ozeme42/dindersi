@@ -1,0 +1,81 @@
+{
+  "concepts": [
+    "Tenvin",
+    "İki Üstün",
+    "İki Esre",
+    "İki Ötre",
+    "Elif Desteği",
+    "İnce Harf Okunuşu",
+    "Kalın Harf Okunuşu",
+    "Cezim",
+    "Şedde",
+    "Öz Değerlendirme"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Tenvin",
+      "definition": "Arap alfabesinde harekenin sesine 'n' sesi ilave eden ve kelimelerin sonlarında bulunan özel işaretlerdir."
+    },
+    {
+      "concept": "İki Üstün",
+      "definition": "Harfin üzerine konan, sol taraftan aşağı doğru hafif eğik, üst üste ve küçük çift çizgi şeklindeki işarettir."
+    },
+    {
+      "concept": "İki Esre",
+      "definition": "Harfin altına konan, sol taraftan aşağı doğru hafif eğik, üst üste ve küçük çift çizgi şeklindeki işarettir."
+    },
+    {
+      "concept": "İki Ötre",
+      "definition": "Harfin üzerine konan ve şapkalı vav şekline benzeyen tenvin çeşididir."
+    },
+    {
+      "concept": "Elif Desteği",
+      "definition": "Juvarlak te dışındaki harflerde iki üstün işaretinden sonra okumayı kolaylaştırmak için kullanılan ek destektir."
+    },
+    {
+      "concept": "İnce Harf Okunuşu",
+      "definition": "İki üstün alan ince harflerin 'en' sesiyle, iki esre alanların ise 'in' sesiyle okunması kuralıdır."
+    },
+    {
+      "concept": "Kalın Harf Okunuşu",
+      "definition": "İki üstün alan kalın harflerin 'an' sesiyle, iki ötre alanların ise 'un' sesiyle okunması kuralıdır."
+    },
+    {
+      "concept": "Cezim",
+      "definition": "Harfin hareketsiz olduğunu gösteren ve kendinden önceki harfin okunmasını sağlayan işarettir."
+    },
+    {
+      "concept": "Şedde",
+      "definition": "Üzerine konduğu harfin iki kez okunmasını ve şeddeli harfin hem cezimli hem harekeli sayılmasını sağlar."
+    },
+    {
+      "concept": "Öz Değerlendirme",
+      "definition": "Öğrencinin Kur'an-ı Kerim okuma becerilerini kendi kendine kontrol etmesi ve değerlendirmesidir."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] TENVIN GENEL ESASLARI",
+    "1. Tenvin, hareke seslerine n sesi ilave eden özel işaretlerin genel adıdır.",
+    "2. Tenvin işaretleri kelimelerin yalnızca son harfleri üzerinde yer alır.",
+    "3. İki üstün, iki esre ve iki ötre olmak üzere toplam üç çeşit tenvin vardır.",
+    "[BAŞLIK] OKUNUŞ KURALLARI VE DETAYLAR",
+    "4. İki üstün işareti ince harfleri en, kalın harfleri ise an sesiyle okutur.",
+    "5. İki esre işareti harfin altına yazılır ve ince harfleri in sesiyle okutur.",
+    "6. İki ötre işareti şapkalı vav benzetmesiyle harfin üzerine konur.",
+    "[BAŞLIK] HARF VE İŞARET UYUMU",
+    "7. İki üstün yazılırken yuvarlak te hariç elif harfi desteği mutlaka kullanılır.",
+    "8. Kur'an okuma çalışmalarında tenvinli kelimeler koro ve bireysel olarak bolca seslendirilmelidir."
+  ],
+  "activitySentences": [
+    "Tenvin kelimelerin sonunda bulunur.",
+    "Tenvin harekenin sesine n sesi ekler.",
+    "İki üstün harfin üzerine yazılır.",
+    "İki esre harfin altına yazılır.",
+    "İki ötre şapkalı vava benzer.",
+    "Tenvinin üç çeşidi vardır.",
+    "İki üstün ince harfi en sesiyle okutur.",
+    "İki ötre kalın harfi un sesiyle okutur.",
+    "İki üstünden sonra genellikle elif desteği kullanılır."
+  ],
+  "updatedAt": "2026-12-27T20:57:05.106Z"
+}

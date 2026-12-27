@@ -1,0 +1,360 @@
+[
+  {
+    "id": "1tORw4jZZJiAYQav2p8O",
+    "type": "concept",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Peygamber Duası"
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "KeXfdo2jUJcHzzWYDs2C",
+    "type": "concept",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Hikmet"
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "jck571BprZXatzrhKa4m",
+    "type": "concept",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Salih"
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "J5Vc9vwLVJANE6RhgOGW",
+    "type": "concept",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Naim Cenneti"
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "LIQgrYXOTxbzHfAdG1zh",
+    "type": "concept",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Doğrulukla Anılmak"
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "9ES5dBrOVQw8lyGuJWQ0",
+    "type": "concept",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Niyaz"
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "YBp5qgA5Cm5eGvnzeloo",
+    "type": "concept",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Varis"
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "fHD9xiRlMGbsbBtM6Q1G",
+    "type": "concept",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Şuara Suresi"
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "f9UN4sRWWFt8kQycduSe",
+    "type": "concept",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Ahlak"
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "8onwqF20RyUewe6GZUdV",
+    "type": "concept",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Dua"
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "74E4U5oElRmMBow5xq8L",
+    "type": "definition",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Peygamber Duası",
+      "definition": "Peygamberlerin Allah'a duydukları derin sevgi, saygı ve kulluk bilinciyle yönelttikleri samimi istek ve niyazlardır."
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "yQTZ7yYueYbSkFcf2Xrh",
+    "type": "definition",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Hikmet",
+      "definition": "İnsanın doğruyu yanlıştan ayırt etmesini sağlayan ilahi anlayış, derin kavrayış ve dini konulardaki bilgi derinliğidir."
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "DS3RmiZrkhO4qjxEcc7a",
+    "type": "definition",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Salih",
+      "definition": "Dinin emir ve yasaklarına uygun hareket eden, sorumluluk bilinci taşıyan ve inancı ile amelleri arasında uygunluk bulunan kimsedir."
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "BRgomrgZMoyUbBdkDyWr",
+    "type": "definition",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Naim Cenneti",
+      "definition": "Kur'an-ı Kerim'de adı geçen, müminlerin ebedi mutluluk ve huzur içinde yaşayacakları en güzel cennet derecelerinden biridir."
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "RmM1TW9HyEmUMT0jIm7W",
+    "type": "definition",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Doğrulukla Anılmak",
+      "definition": "İnsanın vefatından sonra bile dürüstlüğü, güvenilirliği ve güzel ahlakıyla hayırla yad edilmesi, adının iyilikle anılmasıdır."
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "rUIzJH2itul8vxbjdrJl",
+    "type": "definition",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Niyaz",
+      "definition": "Kulun Allah'a karşı acziyetini itiraf ederek O'ndan bağışlanma, yardım ve hayırlı taleplerde bulunması anlamına gelen dua şeklidir."
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "R7L1eD1iwS84SGssc7IF",
+    "type": "definition",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Varis",
+      "definition": "Bir hakkın, nimetin veya mirasın hak sahibi olma, onu devralma ve onunla ödüllendirilme durumunu ifade eden dini bir kavramdır."
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "QvUlSZM4CkaFdCru48fG",
+    "type": "definition",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Şuara Suresi",
+      "definition": "Kur'an-ı Kerim'in 26. suresi olup Hz. İbrahim'in ve diğer bazı peygamberlerin duaları ile kıssalarını içeren mübarek bir suredir."
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "HWU1CJhng240l1UrO1FN",
+    "type": "definition",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Ahlak",
+      "definition": "İnsanın iyi veya kötü olarak vasıflandırılmasına yol açan manevi niteliklerin ve davranış biçimlerinin tümüne verilen addır."
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "f5UIkE9YTi34A7AFPZw0",
+    "type": "definition",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Dua",
+      "definition": "Kulun Yüce Allah ile iletişim kurması, O'na sığınması, sevgisini sunması ve her türlü ihtiyacını O'ndan istemesi ibadetidir."
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "O1SMhMu1hYptqeDdcQzP",
+    "type": "sentence",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Hz. İbrahim Allah'tan hikmet istedi."
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "FsPJSGEE7cCAUdbcopJd",
+    "type": "sentence",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Hikmet doğruyu yanlıştan ayırmaktır."
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "EtcyrWnIdKEEn4xTL97T",
+    "type": "sentence",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Hz. İbrahim salihler arasına katılmayı diledi."
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "sxbUVItwnT2QYlwEcAhu",
+    "type": "sentence",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Doğrulukla anılmak güzel bir nam bırakmaktır."
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "fPBSF5LwrlAbhuRJ8tqs",
+    "type": "sentence",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Naim cenneti ebedi mutluluk yurdudur."
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "fuqNeLXlYlGbXmsptSpZ",
+    "type": "sentence",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Niyaz Allah'a yalvarmaktır."
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "cvLc1mukjRoHLWRvEHhl",
+    "type": "sentence",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Şuara 26. suredir."
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "fL5wA90VEE91CCQZHodd",
+    "type": "sentence",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Dua kulun Allah'a yönelmesidir."
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  },
+  {
+    "id": "1go9npRjqrPYXnVBH9wD",
+    "type": "sentence",
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "İyi arkadaşlar insanı iyiliğe yönlendirir."
+    },
+    "createdAt": "2026-12-27T20:57:05.204Z",
+    "updatedAt": "2026-12-27T20:57:05.204Z"
+  }
+]

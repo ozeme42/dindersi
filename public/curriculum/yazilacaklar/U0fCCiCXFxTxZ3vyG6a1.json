@@ -1,0 +1,82 @@
+{
+  "concepts": [
+    "Fatiha",
+    "Ümmülkitab",
+    "Hamt",
+    "Rahman",
+    "Rahîm",
+    "Din Günü",
+    "Sıratımüstakim",
+    "Hidayet",
+    "Dalalet",
+    "Besmele"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Fatiha",
+      "definition": "Bir şeyin evveli, baş tarafı, başlangıcı ve girişi anlamına gelen kelimedir. Kur'an-ı Kerim'in ilk suresi bu isimle anılmaktadır."
+    },
+    {
+      "concept": "Ümmülkitab",
+      "definition": "Kitabın aslı, temeli ve anası anlamına gelmektedir. Fatiha suresinin diğer isimleri arasında yer almaktadır."
+    },
+    {
+      "concept": "Hamt",
+      "definition": "Övme, yüceltme, üstünlükle niteleme, şükür ve teşekkür ifadesidir. Yalnızca Allah'a mahsus olan bir övgü biçimidir."
+    },
+    {
+      "concept": "Rahman",
+      "definition": "Allah'ın tüm yaratılmışlara karşı ayrım gözetmeksizin sonsuz ve sınırsız ikramlarda bulunduğunu ifade eden ilahi isim ve sıfatıdır."
+    },
+    {
+      "concept": "Rahîm",
+      "definition": "Yüce Allah'ın inanan kullarına ahirette göstereceği özel ve sınırsız merhametini ifade eden güzel isimlerinden biridir."
+    },
+    {
+      "concept": "Din Günü",
+      "definition": "Ahiret günü anlamına gelen ve hesap gününü ifade eden kalıplaşmış dini bir kavramdır."
+    },
+    {
+      "concept": "Sıratımüstakim",
+      "definition": "Allah'ın ve peygamberlerinin tavsiye ettiği, dosdoğru yol anlamına gelen hayırlı yaşam tarzıdır."
+    },
+    {
+      "concept": "Hidayet",
+      "definition": "Doğru yolu gösterme, doğru yolu bulma, rehberlik yapma ve insanları irşat etme manasına gelen bir kavramdır."
+    },
+    {
+      "concept": "Dalalet",
+      "definition": "Doğru yoldan sapma, sapkınlık, şaşırma ve hak yoldan uzaklaşma anlamlarına gelen olumsuz bir durumdur."
+    },
+    {
+      "concept": "Besmele",
+      "definition": "Rahman ve Rahîm olan Allah'ın adıyla anlamına gelen ve her hayırlı işin başında okunan mübarek ifadedir."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] FATIHA SURESI GENEL BILGILER",
+    "1. Fatiha suresi Kur'an-ı Kerim'in ilk suresidir ve halk arasında Elham olarak bilinir.",
+    "2. Namazların her rekâtında okunması zorunlu olan temel surelerden biridir.",
+    "3. Surenin diğer isimleri arasında Ümmülkitab ve tekrarlanan yedili yer alır.",
+    "[BAŞLIK] TEMEL KAVRAMLAR VE ANLAMLAR",
+    "4. Besmele, Rahman ve Rahîm olan Allah'ın adıyla manasına gelmektedir.",
+    "5. Hamt, Allah'ı övmek ve O'na her durumda şükretmek anlamına gelir.",
+    "6. Sıratımüstakim, peygamberlerin takip ettiği dosdoğru hidayet yoludur.",
+    "[BAŞLIK] İLAHÎ SIFATLAR VE YOLLAR",
+    "7. Rahman sıfatı tüm yaratılmışlara merhamet edildiğini gösterir.",
+    "8. Rahîm sıfatı ise ahirette müminlere gösterilecek özel merhameti ifade eder.",
+    "9. Dalalet, doğru yoldan sapmayı ve hak yoldan uzaklaşmayı belirtir."
+  ],
+  "activitySentences": [
+    "Fatiha Kur'an'ın ilk suresidir.",
+    "Fatiha'nın diğer adı Ümmülkitaptır.",
+    "Besmele Rahman ve Rahîm olan Allah'ın adıyla demektir.",
+    "Hamt övmek ve şükretmektir.",
+    "Rahman tüm yaratılmışlara merhamet eder.",
+    "Rahîm müminlere ahirette özel merhamet gösterir.",
+    "Din günü hesap günüdür.",
+    "Sıratımüstakim dosdoğru yoldur.",
+    "Dalalet doğru yoldan sapmaktır."
+  ],
+  "updatedAt": "2026-12-27T20:57:05.170Z"
+}

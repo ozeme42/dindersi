@@ -1,0 +1,410 @@
+[
+  {
+    "type": "hookQuestion",
+    "isPublished": true,
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "İhlas suresi Allah’ın birliğini nasıl anlatır ve Kevser suresi bize hangi güzel davranışları öğütler?",
+    "thoughtStarter": "Tevhit inancının hayatımızdaki yerini ve Allah’a ortak koşmamanın ne anlama geldiğini arkadaşlarınızla konuşun."
+  },
+  {
+    "type": "objectiveList",
+    "isPublished": true,
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "1. İhlas Suresi ve Anlamı konusunu açıklayabileceksiniz.",
+      "2. İhlas Suresinin Ezberlenmesi konusunu açıklayabileceksiniz.",
+      "3. Kevser Suresi ve Anlamı konusunu açıklayabileceksiniz.",
+      "4. Kevser Suresinin Ezberlenmesi ve Pratik Hayat konusunu açıklayabileceksiniz.",
+      "Konuyla ilgili temel kavramları ve kuralları günlük Kur’an okumamıza uygulayabileceksiniz."
+    ]
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "İhlas",
+        "definition": "Sözlükte samimiyet, içtenlik, karşılıksız sevgi, doğruluk ve gösterişsizlik anlamına gelen temel bir ahlaki kavramdır."
+      },
+      {
+        "concept": "Tevhit",
+        "definition": "Yüce Allah'ın tek ve eşsiz olduğuna inanmak, O'na hiçbir şeyi şirk koşmadan ibadeti yalnızca Allah için yapmaktır."
+      },
+      {
+        "concept": "Samed",
+        "definition": "Her şeyin O'na muhtaç olduğu, ancak kendisinin hiçbir şeye muhtaç bulunmadığı anlamındaki ilahi bir sıfattır."
+      },
+      {
+        "concept": "Kevser",
+        "definition": "Sözlükte sınırsız bolluk ve maddi manevi çokluk anlamına gelirken terim olarak cennette verilecek ırmak demektir."
+      },
+      {
+        "concept": "Ebter",
+        "definition": "Soyu kesik ve nesli devam etmeyecek anlamında müşriklerin Peygamber Efendimiz için kullandıkları haksız bir ifadedir."
+      },
+      {
+        "concept": "Tilavet",
+        "definition": "Kur'an-ı Kerim ayetlerini harf, hareke ve tecvit kurallarına tam olarak dikkat ederek güzel bir sesle okumaktır."
+      },
+      {
+        "concept": "Şirk",
+        "definition": "Yüce Allah'ın zatında, sıfatlarında veya ibadette O'na ortak koşmak anlamına gelen en büyük inanç yanlışlığıdır."
+      },
+      {
+        "concept": "Mahreç",
+        "definition": "Kur'an harflerinin ağız ve boğaz içerisindeki çıkış yerlerini doğru tespit ederek telaffuz etme ilmidir."
+      },
+      {
+        "concept": "Namaz",
+        "definition": "İnsanın Yüce Allah'a yönelmesini sağlayan, tevhit inancını güçlendiren ve en temel şükür ibadetlerinden biridir."
+      },
+      {
+        "concept": "Kurban",
+        "definition": "Müslümanın Allah'a olan şükür ve bağlılığını gösteren, aynı zamanda toplumsal yardımlaşmayı artıran malî bir ibadettir."
+      }
+    ]
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "topicId": "rouumUo5TJnSWAEc9KQU"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "1. İhlas Suresi ve Anlamı",
+    "content": "<ul><li><strong>Surenin Yeri ve Anlamı:</strong> İhlas suresi Kur&#x27;an-ı Kerim&#x27;in yüz on ikinci suresidir. İhlas kelimesi samimiyet, içtenlik, doğruluk ve gösterişsizlik anlamlarına gelmektedir.</li><li><strong>Tevhit İnancının Özü:</strong> Surede yer alan De ki O Allah&#x27;tır bir tektir ayeti tevhit kavramının özünü ortaya koyar. Tevhit inancı Allah&#x27;ın tek ve eşsiz olduğuna inanmayı gerektirir.</li><li><strong>Allah&#x27;ın Sıfatları:</strong> İhlas suresi Allah&#x27;ın Samed olduğunu, hiçbir şeye muhtaç olmadığını ve her şeyin O&#x27;na muhtaç bulunduğunu bildirir. O doğmamış ve doğurmamıştır.</li><li><strong>Eşsiz Olma Durumu:</strong> Surenin son ayetinde hiçbir şeyin Allah&#x27;a denk ve benzer olmadığı vurgulanır. Bu durum O&#x27;nun benzersizliğini ve yüceliğini açıkça ortaya koyar.</li><li><strong>Surenin Önemi:</strong> İhlas suresi vakit namazlarda ve günlük dualarda sıklıkla okunan kısa sureler arasındadır. Hz. Muhammed bu surenin Kur&#x27;an&#x27;ın üçte birine denk olduğunu belirtmiştir.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "2. İhlas Suresinin Ezberlenmesi",
+    "content": "<ul><li><strong>Dinleme ve Hazırlık:</strong> Ezberleme sürecine başlamadan önce sureyi ses kaydından veya karekod içerisinden dikkatle dinlemek gerekir. Harf ve hareke özelliklerine dikkat edilmelidir.</li><li><strong>Koro Halinde Okuma:</strong> Dinlenen okuyuştaki telaffuz özellikleri belirlendikten sonra sure koro halinde tekrar edilir. Bu yöntem öğrencilerin kelimeleri daha rahat kavramasını sağlar.</li><li><strong>Yüzünden Okuma:</strong> Sureyi ezberlemeden önce harfleri mahreçlerine göre telaffuz etmeye özen gösterilerek yüzünden okunmalıdır. Okumaya başlamadan önce euzübesmele çekilmesi unutulmamalıdır.</li><li><strong>Adım Adım Ezberleme:</strong> Ezberleme aşamasında ayetler sırasıyla ele alınır ve önce tek tek ezberlenir. Ardından önceki ayetlerle birleştirilerek hafızada kalıcılık artırılır.</li><li><strong>Öğretmene Sunma:</strong> Ezberlenen sure tecvit kurallarına uygun olarak sınıfta öğretmene okunur. Alınan öneriler doğrultusunda ezberden tekrar edilerek eksikler giderilir.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "3. Kevser Suresi ve Anlamı",
+    "content": "<ul><li><strong>Surenin Tanımı:</strong> Kevser suresi Kur&#x27;an-ı Kerim&#x27;in yüz sekizinci suresidir ve adını ilk ayette geçen kevser kelimesinden alır. Sure Peygamberimize verilen büyük nimetleri müjdeler.</li><li><strong>Kevser Kelimesinin Anlamı:</strong> Kevser kelimesi sözlükte sınırsız bolluk ve maddi manevi çokluk anlamına gelir. Terim anlamı ise Hz. Peygamber&#x27;e cennette verilecek olan ırmak demektir.</li><li><strong>Namaz ve Kurban Emri:</strong> Kevser suresinde Peygamber Efendimiz&#x27;e yalnızca Allah için namaz kılması ve kurban kesmesi buyrulur. Namaz kulun Allah&#x27;a yönelmesini sağlayan en güzel ibadettir.</li><li><strong>Müşriklerin İddiası:</strong> Hz. Muhammed&#x27;in erkek çocukları yaşamadığı için müşrikler onunla ebter diyerek alay etmişlerdir. Kevser suresi asıl nesli kesik olanların düşmanlar olduğunu bildirir.</li><li><strong>Kalıcı Değer:</strong> Müşrikler o dönemde kalabalık olsalar da bugün isimleri unutulup gitmiştir. Oysa Peygamber Efendimiz kıyamete kadar rahmet ve sevgiyle anılmaya devam etmektedir.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "4. Kevser Suresinin Ezberlenmesi ve Pratik Hayat",
+    "content": "<ul><li><strong>Ezberleme Adımları:</strong> Kevser suresi de İhlas suresi gibi euzübesmele çekilerek ve ayetler sırasıyla birleştirilerek ezberlenir. Doğru telaffuz için dinleme çalışmaları yapılmalıdır.</li><li><strong>Şükür Bilinci:</strong> Kurban ibadeti Allah&#x27;a olan şükür ve bağlılığın en somut göstergelerindendir. Aynı zamanda insanlar arasında yardımlaşma ve paylaşma duygularını güçlendirir.</li><li><strong>Toplumsal Dayanışma:</strong> Surede hem Allah&#x27;a kulluk bilincinin yerleşmesi hem de toplumsal dayanışmanın artırılması amaçlanır. Yapılan ibadetler insanları birbirine yakınlaştırır.</li><li><strong>Öz Değerlendirme:</strong> Surelerin ezber sürecinde öğrenciler öz değerlendirme formları doldurarak eksiklerini fark eder. Öğretmen rehberliğinde yapılan tekrarlar öğrenmeyi kalıcı hale getirir.</li></ul>"
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "İhlas",
+        "definition": "Sözlükte samimiyet, içtenlik, karşılıksız sevgi, doğruluk ve gösterişsizlik anlamına gelen temel bir ahlaki kavramdır."
+      },
+      {
+        "term": "Tevhit",
+        "definition": "Yüce Allah'ın tek ve eşsiz olduğuna inanmak, O'na hiçbir şeyi şirk koşmadan ibadeti yalnızca Allah için yapmaktır."
+      },
+      {
+        "term": "Samed",
+        "definition": "Her şeyin O'na muhtaç olduğu, ancak kendisinin hiçbir şeye muhtaç bulunmadığı anlamındaki ilahi bir sıfattır."
+      },
+      {
+        "term": "Kevser",
+        "definition": "Sözlükte sınırsız bolluk ve maddi manevi çokluk anlamına gelirken terim olarak cennette verilecek ırmak demektir."
+      },
+      {
+        "term": "Ebter",
+        "definition": "Soyu kesik ve nesli devam etmeyecek anlamında müşriklerin Peygamber Efendimiz için kullandıkları haksız bir ifadedir."
+      },
+      {
+        "term": "Tilavet",
+        "definition": "Kur'an-ı Kerim ayetlerini harf, hareke ve tecvit kurallarına tam olarak dikkat ederek güzel bir sesle okumaktır."
+      },
+      {
+        "term": "Şirk",
+        "definition": "Yüce Allah'ın zatında, sıfatlarında veya ibadette O'na ortak koşmak anlamına gelen en büyük inanç yanlışlığıdır."
+      },
+      {
+        "term": "Mahreç",
+        "definition": "Kur'an harflerinin ağız ve boğaz içerisindeki çıkış yerlerini doğru tespit ederek telaffuz etme ilmidir."
+      },
+      {
+        "term": "Namaz",
+        "definition": "İnsanın Yüce Allah'a yönelmesini sağlayan, tevhit inancını güçlendiren ve en temel şükür ibadetlerinden biridir."
+      },
+      {
+        "term": "Kurban",
+        "definition": "Müslümanın Allah'a olan şükür ve bağlılığını gösteren, aynı zamanda toplumsal yardımlaşmayı artıran malî bir ibadettir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "correctAnswer": "EBTER",
+        "scrambledWord": "TEBRE",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ebter\""
+      },
+      {
+        "correctAnswer": "KEVSER",
+        "scrambledWord": "ERSKVE",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kevser\""
+      },
+      {
+        "correctAnswer": "KURBAN",
+        "scrambledWord": "AUNBRK",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kurban\""
+      },
+      {
+        "correctAnswer": "MAHREÇ",
+        "scrambledWord": "EAHMRÇ",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mahreç\""
+      },
+      {
+        "correctAnswer": "NAMAZ",
+        "scrambledWord": "ANAZM",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Namaz\""
+      },
+      {
+        "correctAnswer": "SAMED",
+        "scrambledWord": "MEDSA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Samed\""
+      },
+      {
+        "correctAnswer": "TEVHIT",
+        "scrambledWord": "VIETTH",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevhit\""
+      },
+      {
+        "correctAnswer": "TILAVET",
+        "scrambledWord": "ITVLTAE",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tilavet\""
+      }
+    ]
+  },
+  {
+    "type": "categoryTable",
+    "isPublished": true,
+    "title": "4. İhlas ve Kevser Sureleri ile Anlamları - Sınıflandırma Tablosu",
+    "tableTitle": "4. İhlas ve Kevser Sureleri ile Anlamları Kavram ve Bilgi Tablosu",
+    "description": "İhlas ve Kevser surelerinin okunuşları, anlamları ve hayatımıza kattığı temel değerler.",
+    "categories": [
+      {
+        "name": "1. İhlas Suresi ve Anlamı",
+        "badge": "İhlas suresinin kelime anlamı, tevhit inancı ",
+        "color": "emerald",
+        "items": [
+          "Surenin Yeri ve Anlamı: İhlas suresi Kur'an-ı Kerim'in yüz on ikinci suresidir. İhlas kelimesi samimiyet, içtenlik, doğruluk ve gösterişsizlik anlamlarına gelmektedir.",
+          "Tevhit İnancının Özü: Surede yer alan De ki O Allah'tır bir tektir ayeti tevhit kavramının özünü ortaya koyar. Tevhit inancı Allah'ın tek ve eşsiz olduğuna inanmayı gerektirir."
+        ]
+      },
+      {
+        "name": "2. İhlas Suresinin Ezberlenmesi",
+        "badge": "İhlas suresini doğru telaffuz ederek ezberlem",
+        "color": "amber",
+        "items": [
+          "Dinleme ve Hazırlık: Ezberleme sürecine başlamadan önce sureyi ses kaydından veya karekod içerisinden dikkatle dinlemek gerekir. Harf ve hareke özelliklerine dikkat edilmelidir.",
+          "Koro Halinde Okuma: Dinlenen okuyuştaki telaffuz özellikleri belirlendikten sonra sure koro halinde tekrar edilir. Bu yöntem öğrencilerin kelimeleri daha rahat kavramasını sağlar."
+        ]
+      },
+      {
+        "name": "3. Kevser Suresi ve Anlamı",
+        "badge": "Kevser suresinin nüzul ortamı, kelime anlamı ",
+        "color": "indigo",
+        "items": [
+          "Surenin Tanımı: Kevser suresi Kur'an-ı Kerim'in yüz sekizinci suresidir ve adını ilk ayette geçen kevser kelimesinden alır. Sure Peygamberimize verilen büyük nimetleri müjdeler.",
+          "Kevser Kelimesinin Anlamı: Kevser kelimesi sözlükte sınırsız bolluk ve maddi manevi çokluk anlamına gelir. Terim anlamı ise Hz. Peygamber'e cennette verilecek olan ırmak demektir."
+        ]
+      }
+    ]
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "İhlas suresi Kur'an'ın üçte birine denktir",
+    "scrambledSentence": "üçte Kur'an'ın denktir suresi birine İhlas"
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Namaz kılmak ve kurban kesmek emredilmiştir",
+    "scrambledSentence": "kurban ve kılmak emredilmiştir Namaz kesmek"
+  },
+  {
+    "type": "trueFalseList",
+    "isPublished": true,
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "questions": [
+      {
+        "statement": "İhlas suresi Kur'an-ı Kerim'in 112. suresidir.",
+        "isTrue": true
+      },
+      {
+        "statement": "İhlas suresi tevhit inancının özünü anlatır.",
+        "isTrue": true
+      },
+      {
+        "statement": "Samed, Allah'ın her şeye muhtaç olduğu anlamına gelir.",
+        "isTrue": false
+      },
+      {
+        "statement": "İhlas suresinde Allah'ın doğmamış ve doğurmamış olduğu belirtilir.",
+        "isTrue": true
+      }
+    ]
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 1",
+    "question": "İhlas suresi Kur'an-ı Kerim'in kaçıncı suresidir?",
+    "options": [
+      "112",
+      "108",
+      "110",
+      "114"
+    ],
+    "correctAnswer": "112"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 2",
+    "question": "İhlas suresinin ana konusu nedir?",
+    "options": [
+      "Tevhit",
+      "Oruç",
+      "Hac",
+      "Zekât"
+    ],
+    "correctAnswer": "Tevhit"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 3",
+    "question": "'Allah birdir' ifadesi hangi kavramı anlatır?",
+    "options": [
+      "Tevhit",
+      "Şirk",
+      "Küfür",
+      "Nifak"
+    ],
+    "correctAnswer": "Tevhit"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "İhlas suresi Kur'an-ı Kerim'in ___ numaralı suresidir.",
+    "options": [
+      "112",
+      "108",
+      "110",
+      "114"
+    ],
+    "correctAnswer": "112"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "İhlas suresi ___ inancının özünü açıklar.",
+    "options": [
+      "tevhit",
+      "şirk",
+      "küfür",
+      "nifak"
+    ],
+    "correctAnswer": "tevhit"
+  },
+  {
+    "type": "notebookNote",
+    "isPublished": true,
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "4. İhlas ve Kevser Sureleri ile Anlamları - Önemli Ders Notları & Anahtar Kavramlar",
+    "suggestedMinutes": 6,
+    "notes": [
+      "[BAŞLIK] İHLAS SURESI NOTLARI",
+      "1. İhlas suresi Kur'an'ın yüz on ikinci suresidir ve tevhit inancının özünü açıklar.",
+      "2. Allah birdir, Samed'dir, doğmamış ve doğurmamıştır, hiçbir şey O'na denk değildir.",
+      "3. Hz. Muhammed bu surenin Kur'an'ın üçte birine denk olduğunu belirtmiştir.",
+      "[BAŞLIK] KEVSER SURESI NOTLARI",
+      "4. Kevser suresi Kur'an'ın yüz sekizinci suresi olup adını ilk ayetten alır.",
+      "5. Surede Peygamberimize namaz kılmak ve kurban kesmek emredilmiştir.",
+      "6. Müşriklerin ebter diyerek alay ettiği kişilerin aksine Hz. Peygamber rahmetle anılmaktadır.",
+      "[BAŞLIK] TEMEL KAVRAMLAR",
+      "7. Tevhit inancı Allah'ın tek ve eşsiz olduğuna inanıp ibadeti yalnızca O'na yapmaktır.",
+      "8. Kevser kelimesi cennette verilecek ırmak ve sınırsız bolluk anlamlarına gelir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "İhlas",
+        "definition": "Sözlükte samimiyet, içtenlik, karşılıksız sevgi, doğruluk ve gösterişsizlik anlamına gelen temel bir ahlaki kavramdır."
+      },
+      {
+        "concept": "Tevhit",
+        "definition": "Yüce Allah'ın tek ve eşsiz olduğuna inanmak, O'na hiçbir şeyi şirk koşmadan ibadeti yalnızca Allah için yapmaktır."
+      },
+      {
+        "concept": "Samed",
+        "definition": "Her şeyin O'na muhtaç olduğu, ancak kendisinin hiçbir şeye muhtaç bulunmadığı anlamındaki ilahi bir sıfattır."
+      },
+      {
+        "concept": "Kevser",
+        "definition": "Sözlükte sınırsız bolluk ve maddi manevi çokluk anlamına gelirken terim olarak cennette verilecek ırmak demektir."
+      },
+      {
+        "concept": "Ebter",
+        "definition": "Soyu kesik ve nesli devam etmeyecek anlamında müşriklerin Peygamber Efendimiz için kullandıkları haksız bir ifadedir."
+      },
+      {
+        "concept": "Tilavet",
+        "definition": "Kur'an-ı Kerim ayetlerini harf, hareke ve tecvit kurallarına tam olarak dikkat ederek güzel bir sesle okumaktır."
+      },
+      {
+        "concept": "Şirk",
+        "definition": "Yüce Allah'ın zatında, sıfatlarında veya ibadette O'na ortak koşmak anlamına gelen en büyük inanç yanlışlığıdır."
+      },
+      {
+        "concept": "Mahreç",
+        "definition": "Kur'an harflerinin ağız ve boğaz içerisindeki çıkış yerlerini doğru tespit ederek telaffuz etme ilmidir."
+      },
+      {
+        "concept": "Namaz",
+        "definition": "İnsanın Yüce Allah'a yönelmesini sağlayan, tevhit inancını güçlendiren ve en temel şükür ibadetlerinden biridir."
+      },
+      {
+        "concept": "Kurban",
+        "definition": "Müslümanın Allah'a olan şükür ve bağlılığını gösteren, aynı zamanda toplumsal yardımlaşmayı artıran malî bir ibadettir."
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "💡 Anahtar Çıkarımlar & İpuçları",
+    "content": "<ul><li><strong>İhlas Kelimesinin Anlamı:</strong> İhlas kelimesi sadece sure adı olmayıp samimiyet, içtenlik ve gösterişsizlik gibi ahlaki erdemleri de ifade eder.</li><li><strong>Samed Sıfatının Anlamı:</strong> Samed kelimesi her şeyin O&#x27;na muhtaç olduğunu, kendisinin ise hiçbir şeye muhtaç bulunmadığını net bir şekilde belirtir.</li><li><strong>Ebter Kelimesinin Hedefi:</strong> Ebter kelimesi Peygamberimizle alay eden müşrikler için kullanılmış olup asıl nesli kesik olanların onlar olduğu vurgulanmıştır.</li><li><strong>Kevser Irmağının Niteliği:</strong> Kevser sözlükte sınırsız bolluk anlamını taşırken terim olarak cennette Hz. Peygamber&#x27;e verilecek özel bir ırmak demektir.</li></ul>"
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "topicId": "rouumUo5TJnSWAEc9KQU"
+  }
+]

@@ -1,0 +1,360 @@
+[
+  {
+    "id": "4NSJZpEDX9NYn4jcZJZG",
+    "type": "concept",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Cezim"
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "3zuWoU745DVfTRoZ2eY5",
+    "type": "concept",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Sakin Harf"
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "vdUkyCZPE3VskwXB0fRV",
+    "type": "concept",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Şedde"
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "UqkM2h4KLXMluH6K4C7B",
+    "type": "concept",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Şeddeli Harf"
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "l3zTbnjJKbijWJE312Ox",
+    "type": "concept",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Hareke"
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "MWt4sn3NgzdB0VK6UUWq",
+    "type": "concept",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Telaffuz"
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "xjEa4c2LKQEUXiQufpc0",
+    "type": "concept",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Üstün"
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "cNYrPYUgbgb0fApBBeZT",
+    "type": "concept",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Esre"
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "SPrE6i3HcpEjKGlsgvd0",
+    "type": "concept",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Ötre"
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "aT8LREuopNKg3APWXZxF",
+    "type": "concept",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Öz Değerlendirme"
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "6yqtgqtq8x7iFELbh7vm",
+    "type": "definition",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Cezim",
+      "definition": "Harflerin harekesiz okunmasını sağlayan ve kendinden önceki harfe bağlayan yuvarlak ve küçük bir işarettir."
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "pYoD63LdivD68mglUdFU",
+    "type": "definition",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Sakin Harf",
+      "definition": "Cezim işareti alan harflerin aldığı diğer bir isimdir ve harekesiz olduklarını ifade eder."
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "A5qJeRMvb9k22XjVed1A",
+    "type": "definition",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Şedde",
+      "definition": "Ters m harfine benzeyen, harfin üzerine yazılan ve o harfin iki defa okunmasını sağlayan özel bir işarettir."
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "Ry84hrE8UweoVG9bjJft",
+    "type": "definition",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Şeddeli Harf",
+      "definition": "Birincisi cezimli ikincisi kendi harekesi ile okunan ve kelime başında bulunmayan harf çeşididir."
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "fbEEwkauViFwNEUq4OMb",
+    "type": "definition",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Hareke",
+      "definition": "Harflerin doğru seslendirilmesini sağlayan üstün, esre ve ötre gibi sesli harf görevindeki işaretlerdir."
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "PBwa3AOpBAInWWtU37nN",
+    "type": "definition",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Telaffuz",
+      "definition": "Kur'an-ı Kerim harflerini, kelimelerini ve işaretlerini kurallarına uygun olarak doğru bir şekilde seslendirmektir."
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "iqU0HGMCHkYay2G8lQWK",
+    "type": "definition",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Üstün",
+      "definition": "Harflerin üzerine konulan ve ince harfleri e-a, kalın harfleri a-ı sesleriyle okutan bir harekedir."
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "tRiATos2e7PaAsBBTTuK",
+    "type": "definition",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Esre",
+      "definition": "Harflerin altına konulan ve ince harfleri i, kalın harfleri ı-i sesleriyle okutan bir harekedir."
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "vqBCeJF3LQWvX4YU2YzM",
+    "type": "definition",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Ötre",
+      "definition": "Harflerin üzerine konulan ve harflere u, ü, o, ö seslerini veren bir hareke çeşididir."
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "NRDbqyPYNeTZK8nYEbMj",
+    "type": "definition",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Öz Değerlendirme",
+      "definition": "Öğrencinin Kur'an okuma çalışmalarındaki eksiklerini fark etmesi ve kendi gelişimini izlemesi sürecidir."
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "tDzv598PhuTJtKFkRGwx",
+    "type": "sentence",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Cezim harflerin harekesiz okunmasını sağlar."
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "2y1VTewVAsM0Gis0WNmL",
+    "type": "sentence",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Cezimli harflere sakin harf denir."
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "SK016dBL0m3n6MIN1VzT",
+    "type": "sentence",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Şedde harfin iki defa okunmasını sağlar."
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "dHLRp5lLCNFsX0U4WdDS",
+    "type": "sentence",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Şeddeli harf kelimenin başında bulunmaz."
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "eBcmWEiPy1FIR2REaSoK",
+    "type": "sentence",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Şedde işareti ters m harfine benzer."
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "bKOtwThuskhv4c3ltgew",
+    "type": "sentence",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Cezimli harf kendinden önceki harfe bağlanır."
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "2s9YCwUYtuL72L4VhlU8",
+    "type": "sentence",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Şeddeli harfin ikinci okunuşu kendi harekesiyledir."
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "8JGgAAi6JyPlSAOUhQb5",
+    "type": "sentence",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Hareke işaretleri harflerin seslendirilmesini sağlar."
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  },
+  {
+    "id": "6EFQouuU10QWpwsIlCFI",
+    "type": "sentence",
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Doğru telaffuz Kur'an okumanın önemli şartıdır."
+    },
+    "createdAt": "2026-12-27T20:57:05.091Z",
+    "updatedAt": "2026-12-27T20:57:05.091Z"
+  }
+]

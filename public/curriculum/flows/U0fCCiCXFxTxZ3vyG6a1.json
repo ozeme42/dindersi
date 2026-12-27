@@ -1,0 +1,411 @@
+[
+  {
+    "type": "hookQuestion",
+    "isPublished": true,
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Sadece yedi ayetten oluşan Fatiha suresi neden bu kadar önemli ve namazların her rekâtında okunuyor?",
+    "thoughtStarter": "Fatiha suresinin anlamını kendi cümlelerinizle arkadaşlarınıza anlatmayı deneyin."
+  },
+  {
+    "type": "objectiveList",
+    "isPublished": true,
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "1. Fatiha Suresinin Anlamı ve Önemi konusunu açıklayabileceksiniz.",
+      "2. Besmele ve İlahî Merhamet konusunu açıklayabileceksiniz.",
+      "3. Hamt ve Kulluk Bilinci konusunu açıklayabileceksiniz.",
+      "4. Sıratımüstakim ve Dalalet Yolu konusunu açıklayabileceksiniz.",
+      "Konuyla ilgili temel kavramları ve kuralları günlük Kur’an okumamıza uygulayabileceksiniz."
+    ]
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Fatiha",
+        "definition": "Bir şeyin evveli, baş tarafı, başlangıcı ve girişi anlamına gelen kelimedir. Kur'an-ı Kerim'in ilk suresi bu isimle anılmaktadır."
+      },
+      {
+        "concept": "Ümmülkitab",
+        "definition": "Kitabın aslı, temeli ve anası anlamına gelmektedir. Fatiha suresinin diğer isimleri arasında yer almaktadır."
+      },
+      {
+        "concept": "Hamt",
+        "definition": "Övme, yüceltme, üstünlükle niteleme, şükür ve teşekkür ifadesidir. Yalnızca Allah'a mahsus olan bir övgü biçimidir."
+      },
+      {
+        "concept": "Rahman",
+        "definition": "Allah'ın tüm yaratılmışlara karşı ayrım gözetmeksizin sonsuz ve sınırsız ikramlarda bulunduğunu ifade eden ilahi isim ve sıfatıdır."
+      },
+      {
+        "concept": "Rahîm",
+        "definition": "Yüce Allah'ın inanan kullarına ahirette göstereceği özel ve sınırsız merhametini ifade eden güzel isimlerinden biridir."
+      },
+      {
+        "concept": "Din Günü",
+        "definition": "Ahiret günü anlamına gelen ve hesap gününü ifade eden kalıplaşmış dini bir kavramdır."
+      },
+      {
+        "concept": "Sıratımüstakim",
+        "definition": "Allah'ın ve peygamberlerinin tavsiye ettiği, dosdoğru yol anlamına gelen hayırlı yaşam tarzıdır."
+      },
+      {
+        "concept": "Hidayet",
+        "definition": "Doğru yolu gösterme, doğru yolu bulma, rehberlik yapma ve insanları irşat etme manasına gelen bir kavramdır."
+      },
+      {
+        "concept": "Dalalet",
+        "definition": "Doğru yoldan sapma, sapkınlık, şaşırma ve hak yoldan uzaklaşma anlamlarına gelen olumsuz bir durumdur."
+      },
+      {
+        "concept": "Besmele",
+        "definition": "Rahman ve Rahîm olan Allah'ın adıyla anlamına gelen ve her hayırlı işin başında okunan mübarek ifadedir."
+      }
+    ]
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "1. Fatiha Suresinin Anlamı ve Önemi",
+    "content": "<ul><li><strong>Kur&#x27;an&#x27;ın Girişi:</strong> Fatiha, Kur&#x27;an-ı Kerim&#x27;in ilk suresidir. İsmini bir şeyin başlangıcı ve girişi anlamlarına gelen fatiha kelimesinden almaktadır.</li><li><strong>Halk Arasındaki Adı:</strong> Müslümanlar arasında halk dilinde Elham olarak da bilinmektedir. Her namazda tekrar tekrar okunduğu için tekrarlanan yedili olarak anılır.</li><li><strong>Şifa ve Dua Özelliği:</strong> Surenin diğer bir ismi olan Ümmülkitab kitabın aslı ve temeli demektir. Şifa ve dua özellikleri taşıdığı için bu isimlerle de adlandırılmaktadır.</li><li><strong>Namazlardaki Yeri:</strong> Fatiha suresi namazların her rekâtında mutlaka okunur. Hz. Peygamber bu sure okunmadığı takdirde namazın eksik kalacağını belirtmiştir.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "2. Besmele ve İlahî Merhamet",
+    "content": "<ul><li><strong>İlk Ayet Besmele:</strong> Fatiha suresinin ilk ayeti besmelesidir. Besmele Rahman ve Rahîm olan Allah&#x27;ın adıyla anlamına gelmektedir.</li><li><strong>Sonsuz Merhamet:</strong> Besmele, Allah&#x27;ın tüm varlığa ve iman eden kullarına gösterdiği sonsuz merhametin ifadesidir. Müslümanlar işlerine başlarken bu bilinçle hareket eder.</li><li><strong>Rahman Sıfatı:</strong> Rahman ismi Allah&#x27;ın tüm yaratılmışlara karşı sonsuz ve sınırsız ikramlarda bulunduğunu gösterir. Bu sıfat dünyadaki tüm canlıları kapsamaktadır.</li><li><strong>Rahîm Sıfatı:</strong> Rahîm sıfatı ise Allah&#x27;ın mümin kullarına ahirette göstereceği özel merhameti ifade eder. Bu isim sadece inananlara yönelik rahmeti vurgular.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "3. Hamt ve Kulluk Bilinci",
+    "content": "<ul><li><strong>Hamt Etmek:</strong> Fatiha suresinde beslemeden sonra gelen ayette Allah&#x27;a hamdedilir. Allah övgü ve yüceltmeye layık bütün sıfatlara sahip olduğu için yalnız O&#x27;na hamdedilir.</li><li><strong>Hamt ve Şükür Farkı:</strong> Şükür genellikle artması istenilen durumlarda kullanılır. Hamt ise Allah&#x27;ın verdiği nimetlerin bilinciyle her türlü durumda razı olmayı ifade eder.</li><li><strong>Yalnızca Allah&#x27;a Kulluk:</strong> Surede ibadet ve kulluğun yalnızca Allah&#x27;a yapılması gerektiği bildirilir. Bu ifade ile Yüce Allah&#x27;ın varlığı ve birliği açıkça vurgulanır.</li><li><strong>Yardım Dilemek:</strong> Müslümanlar yalnızca Allah&#x27;a kulluk eder ve her konuda yalnız O&#x27;ndan yardım dilerler. Bu durum insanın Yüce Yaratıcı&#x27;ya olan bağlılığını gösterir.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "4. Sıratımüstakim ve Dalalet Yolu",
+    "content": "<ul><li><strong>Sıratımüstakim Yolu:</strong> Sıratımüstakim peygamberlerin ve salih kulların takip ettiği dosdoğru yoldan oluşur. Bu yol iyilik, kötülük, haram ve helallerin belirtildiği hidayet yoludur.</li><li><strong>Hidayet Kavramı:</strong> Hidayet doğru yolu gösterme, rehberlik yapma ve doğru yolu bulma demektir. Müslümanlar bu yolda sabit kalmak için sürekli dua ederler.</li><li><strong>Tutarlı Davranış:</strong> Sıratımüstakim yolunda gitmek için kişinin inanç ve davranışlarında tutarlı olması gerekir. Adalet ve dürüstlüğe inanan insan her zaman doğruyu söylemelidir.</li><li><strong>Dalalet Yolu:</strong> Surede sıratımüstakimin zıttı olarak dalalet yolu gösterilir. Dalalet doğru yoldan sapma ve aşırılıkların yoludur, sure müminleri bu yoldan sakındırır.</li></ul>"
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Fatiha",
+        "definition": "Bir şeyin evveli, baş tarafı, başlangıcı ve girişi anlamına gelen kelimedir. Kur'an-ı Kerim'in ilk suresi bu isimle anılmaktadır."
+      },
+      {
+        "term": "Ümmülkitab",
+        "definition": "Kitabın aslı, temeli ve anası anlamına gelmektedir. Fatiha suresinin diğer isimleri arasında yer almaktadır."
+      },
+      {
+        "term": "Hamt",
+        "definition": "Övme, yüceltme, üstünlükle niteleme, şükür ve teşekkür ifadesidir. Yalnızca Allah'a mahsus olan bir övgü biçimidir."
+      },
+      {
+        "term": "Rahman",
+        "definition": "Allah'ın tüm yaratılmışlara karşı ayrım gözetmeksizin sonsuz ve sınırsız ikramlarda bulunduğunu ifade eden ilahi isim ve sıfatıdır."
+      },
+      {
+        "term": "Rahîm",
+        "definition": "Yüce Allah'ın inanan kullarına ahirette göstereceği özel ve sınırsız merhametini ifade eden güzel isimlerinden biridir."
+      },
+      {
+        "term": "Din Günü",
+        "definition": "Ahiret günü anlamına gelen ve hesap gününü ifade eden kalıplaşmış dini bir kavramdır."
+      },
+      {
+        "term": "Sıratımüstakim",
+        "definition": "Allah'ın ve peygamberlerinin tavsiye ettiği, dosdoğru yol anlamına gelen hayırlı yaşam tarzıdır."
+      },
+      {
+        "term": "Hidayet",
+        "definition": "Doğru yolu gösterme, doğru yolu bulma, rehberlik yapma ve insanları irşat etme manasına gelen bir kavramdır."
+      },
+      {
+        "term": "Dalalet",
+        "definition": "Doğru yoldan sapma, sapkınlık, şaşırma ve hak yoldan uzaklaşma anlamlarına gelen olumsuz bir durumdur."
+      },
+      {
+        "term": "Besmele",
+        "definition": "Rahman ve Rahîm olan Allah'ın adıyla anlamına gelen ve her hayırlı işin başında okunan mübarek ifadedir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "correctAnswer": "BESMELE",
+        "scrambledWord": "LSEEMBE",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Besmele\""
+      },
+      {
+        "correctAnswer": "DALALET",
+        "scrambledWord": "ELLADAT",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dalalet\""
+      },
+      {
+        "correctAnswer": "FATIHA",
+        "scrambledWord": "IAFHTA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Fatiha\""
+      },
+      {
+        "correctAnswer": "HAMT",
+        "scrambledWord": "ATMH",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hamt\""
+      },
+      {
+        "correctAnswer": "HIDAYET",
+        "scrambledWord": "HYIDEAT",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hidayet\""
+      },
+      {
+        "correctAnswer": "RAHMAN",
+        "scrambledWord": "MRHANA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rahman\""
+      },
+      {
+        "correctAnswer": "RAHÎM",
+        "scrambledWord": "RMAÎH",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rahîm\""
+      },
+      {
+        "correctAnswer": "SIRATIMÜSTAKIM",
+        "scrambledWord": "RASMAIMITÜSKTI",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sıratımüstakim\""
+      }
+    ]
+  },
+  {
+    "type": "categoryTable",
+    "isPublished": true,
+    "title": "4. Fatiha Suresi ve Anlamı - Sınıflandırma Tablosu",
+    "tableTitle": "4. Fatiha Suresi ve Anlamı Kavram ve Bilgi Tablosu",
+    "description": "Kur'an-ı Kerim'in ilk suresi olan Fatiha'nın anlamı, ana konuları ve günlük hayattaki yeri.",
+    "categories": [
+      {
+        "name": "1. Fatiha Suresinin Anlamı ve Önemi",
+        "badge": "Fatiha suresinin temel özellikleri, isimleri ",
+        "color": "emerald",
+        "items": [
+          "Kur'an'ın Girişi: Fatiha, Kur'an-ı Kerim'in ilk suresidir. İsmini bir şeyin başlangıcı ve girişi anlamlarına gelen fatiha kelimesinden almaktadır.",
+          "Halk Arasındaki Adı: Müslümanlar arasında halk dilinde Elham olarak da bilinmektedir. Her namazda tekrar tekrar okunduğu için tekrarlanan yedili olarak anılır."
+        ]
+      },
+      {
+        "name": "2. Besmele ve İlahî Merhamet",
+        "badge": "Besmelenin anlamı ve Yüce Allah'ın sıfatları.",
+        "color": "amber",
+        "items": [
+          "İlk Ayet Besmele: Fatiha suresinin ilk ayeti besmelesidir. Besmele Rahman ve Rahîm olan Allah'ın adıyla anlamına gelmektedir.",
+          "Sonsuz Merhamet: Besmele, Allah'ın tüm varlığa ve iman eden kullarına gösterdiği sonsuz merhametin ifadesidir. Müslümanlar işlerine başlarken bu bilinçle hareket eder."
+        ]
+      },
+      {
+        "name": "3. Hamt ve Kulluk Bilinci",
+        "badge": "Hamd kavramı, şükür ile farkı ve kulluğun sad",
+        "color": "indigo",
+        "items": [
+          "Hamt Etmek: Fatiha suresinde beslemeden sonra gelen ayette Allah'a hamdedilir. Allah övgü ve yüceltmeye layık bütün sıfatlara sahip olduğu için yalnız O'na hamdedilir.",
+          "Hamt ve Şükür Farkı: Şükür genellikle artması istenilen durumlarda kullanılır. Hamt ise Allah'ın verdiği nimetlerin bilinciyle her türlü durumda razı olmayı ifade eder."
+        ]
+      }
+    ]
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Besmele Rahman ve Rahîm olan Allah'ın adıyla demektir",
+    "scrambledSentence": "olan Allah'ın Besmele ve demektir Rahman Rahîm adıyla"
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Rahîm müminlere ahirette özel merhamet gösterir",
+    "scrambledSentence": "müminlere Rahîm gösterir özel ahirette merhamet"
+  },
+  {
+    "type": "trueFalseList",
+    "isPublished": true,
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "questions": [
+      {
+        "statement": "Fatiha suresi Kur'an-ı Kerim'in ilk suresidir.",
+        "isTrue": true
+      },
+      {
+        "statement": "Fatiha suresi namazlarda okunmaz.",
+        "isTrue": false
+      },
+      {
+        "statement": "Besmele 'Rahman ve Rahîm olan Allah'ın adıyla' demektir.",
+        "isTrue": true
+      },
+      {
+        "statement": "Hamt yalnızca Allah'a mahsus olan bir övgüdür.",
+        "isTrue": true
+      }
+    ]
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 1",
+    "question": "Fatiha kelimesinin sözlük anlamı aşağıdakilerden hangisidir?",
+    "options": [
+      "Başlangıç, giriş",
+      "Son, bitiş",
+      "Uzunluk",
+      "Zorluk"
+    ],
+    "correctAnswer": "Başlangıç, giriş"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 2",
+    "question": "Fatiha suresinin diğer ismi aşağıdakilerden hangisidir?",
+    "options": [
+      "Ümmülkitap",
+      "Tevbe",
+      "Nur",
+      "Nasr"
+    ],
+    "correctAnswer": "Ümmülkitap"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 3",
+    "question": "'Rahman ve Rahîm olan Allah'ın adıyla' ifadesine ne denir?",
+    "options": [
+      "Besmele",
+      "Salavat",
+      "İstiğfar",
+      "Tahiyyat"
+    ],
+    "correctAnswer": "Besmele"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Fatiha kelimesi ___ anlamına gelir.",
+    "options": [
+      "başlangıç",
+      "son",
+      "orta",
+      "uzun"
+    ],
+    "correctAnswer": "başlangıç"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Fatiha'nın 'kitabın aslı' anlamına gelen diğer adı ___ tır.",
+    "options": [
+      "Ümmülkitap",
+      "Elham",
+      "Tevbe",
+      "Nur"
+    ],
+    "correctAnswer": "Ümmülkitap"
+  },
+  {
+    "type": "notebookNote",
+    "isPublished": true,
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "4. Fatiha Suresi ve Anlamı - Önemli Ders Notları & Anahtar Kavramlar",
+    "suggestedMinutes": 6,
+    "notes": [
+      "[BAŞLIK] FATIHA SURESI GENEL BILGILER",
+      "1. Fatiha suresi Kur'an-ı Kerim'in ilk suresidir ve halk arasında Elham olarak bilinir.",
+      "2. Namazların her rekâtında okunması zorunlu olan temel surelerden biridir.",
+      "3. Surenin diğer isimleri arasında Ümmülkitab ve tekrarlanan yedili yer alır.",
+      "[BAŞLIK] TEMEL KAVRAMLAR VE ANLAMLAR",
+      "4. Besmele, Rahman ve Rahîm olan Allah'ın adıyla manasına gelmektedir.",
+      "5. Hamt, Allah'ı övmek ve O'na her durumda şükretmek anlamına gelir.",
+      "6. Sıratımüstakim, peygamberlerin takip ettiği dosdoğru hidayet yoludur.",
+      "[BAŞLIK] İLAHÎ SIFATLAR VE YOLLAR",
+      "7. Rahman sıfatı tüm yaratılmışlara merhamet edildiğini gösterir.",
+      "8. Rahîm sıfatı ise ahirette müminlere gösterilecek özel merhameti ifade eder.",
+      "9. Dalalet, doğru yoldan sapmayı ve hak yoldan uzaklaşmayı belirtir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Fatiha",
+        "definition": "Bir şeyin evveli, baş tarafı, başlangıcı ve girişi anlamına gelen kelimedir. Kur'an-ı Kerim'in ilk suresi bu isimle anılmaktadır."
+      },
+      {
+        "concept": "Ümmülkitab",
+        "definition": "Kitabın aslı, temeli ve anası anlamına gelmektedir. Fatiha suresinin diğer isimleri arasında yer almaktadır."
+      },
+      {
+        "concept": "Hamt",
+        "definition": "Övme, yüceltme, üstünlükle niteleme, şükür ve teşekkür ifadesidir. Yalnızca Allah'a mahsus olan bir övgü biçimidir."
+      },
+      {
+        "concept": "Rahman",
+        "definition": "Allah'ın tüm yaratılmışlara karşı ayrım gözetmeksizin sonsuz ve sınırsız ikramlarda bulunduğunu ifade eden ilahi isim ve sıfatıdır."
+      },
+      {
+        "concept": "Rahîm",
+        "definition": "Yüce Allah'ın inanan kullarına ahirette göstereceği özel ve sınırsız merhametini ifade eden güzel isimlerinden biridir."
+      },
+      {
+        "concept": "Din Günü",
+        "definition": "Ahiret günü anlamına gelen ve hesap gününü ifade eden kalıplaşmış dini bir kavramdır."
+      },
+      {
+        "concept": "Sıratımüstakim",
+        "definition": "Allah'ın ve peygamberlerinin tavsiye ettiği, dosdoğru yol anlamına gelen hayırlı yaşam tarzıdır."
+      },
+      {
+        "concept": "Hidayet",
+        "definition": "Doğru yolu gösterme, doğru yolu bulma, rehberlik yapma ve insanları irşat etme manasına gelen bir kavramdır."
+      },
+      {
+        "concept": "Dalalet",
+        "definition": "Doğru yoldan sapma, sapkınlık, şaşırma ve hak yoldan uzaklaşma anlamlarına gelen olumsuz bir durumdur."
+      },
+      {
+        "concept": "Besmele",
+        "definition": "Rahman ve Rahîm olan Allah'ın adıyla anlamına gelen ve her hayırlı işin başında okunan mübarek ifadedir."
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "💡 Anahtar Çıkarımlar & İpuçları",
+    "content": "<ul><li><strong>Hamt ile Şükür Arasındaki Fark:</strong> Şükür genellikle artması istenen hoşa giden durumlarda yapılırken, hamt her türlü durumda Allah&#x27;tan razı olmayı ve O&#x27;nu övmeyi ifade eder.</li><li><strong>Rahman ve Rahîm İsimleri:</strong> Rahman tüm yaratılmışlara dünya hayatında merhamet ederken, Rahîm sadece inanan kullarına ahirette özel merhamet gösterecektir.</li><li><strong>Sıratımüstakim ve Dalalet:</strong> Sıratımüstakim peygamberlerin izinden giden dosdoğru hidayet yoluyken, dalalet ise doğru yoldan sapanların ve aşırılığa düşenlerin yoludur.</li><li><strong>Fatiha Suresinin Önemi:</strong> Fatiha suresi Kur&#x27;an&#x27;ın ilk suresi olup her namazın her rekâtında okunması gereken temel bir ibadet ve dua metnidir.</li></ul>"
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1"
+  }
+]

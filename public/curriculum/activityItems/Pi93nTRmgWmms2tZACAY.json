@@ -1,0 +1,360 @@
+[
+  {
+    "id": "qGNAKuxTOopdTonk6BIl",
+    "type": "concept",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Ayet"
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "MeRkebONHYu2yGquW87U",
+    "type": "concept",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Sure"
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "hC7x7opGo7dKgCjvYkAD",
+    "type": "concept",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Bakara Suresi"
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "GI6YiG9wWGhdI79hQweF",
+    "type": "concept",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Salih Amel"
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "zjcGV4ixwENsWxWyWo0x",
+    "type": "concept",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "İsrailoğulları"
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "GJIT9eb8IHzwOXzfzP2o",
+    "type": "concept",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Misaq"
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "hX9UFc3bYWJJ00SMEs94",
+    "type": "concept",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Tevhit"
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "RFKx26qL3zvdNNeXaFIC",
+    "type": "concept",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "İbadet"
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "RKstDs4V85NoKztUktUQ",
+    "type": "concept",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Hidayet"
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "6Q324DYetdOqkdrHIBKN",
+    "type": "concept",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Peygamber"
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "hqgFkwm5Dl91rrr7ImHY",
+    "type": "definition",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Ayet",
+      "definition": "Kur'an-ı Kerim surelerini oluşturan, bir veya birden fazla kelimeden oluşan ilahi sözlerdir."
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "uOgP6LxDZ0vPvLv6rMXD",
+    "type": "definition",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Sure",
+      "definition": "Kur'an-ı Kerim'in ayetlerden oluşan belirli bölümlerinden her birine verilen addır."
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "0cvUxi9wX0Zvn2Bf1jLy",
+    "type": "definition",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Bakara Suresi",
+      "definition": "Kur'an-ı Kerim'in en uzun suresi olup Medine döneminde inmiştir ve pek çok hukuki ile ahlaki hüküm içerir."
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "N9ZlOJlgqc6CZ9cSXhwR",
+    "type": "definition",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Salih Amel",
+      "definition": "Allah'ın rızasını kazanmak amacıyla yapılan her türlü güzel, faydalı ve iyi işlerdir."
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "zZ2rGfVeEQj7lw27SpnL",
+    "type": "definition",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "İsrailoğulları",
+      "definition": "Hz. Yakup'un soyundan gelen ve Kur'an'da geçmişteki durumları ile peygamberleriyle olan ilişkileri anlatılan topluluktur."
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "GrFP6aXcPCzeHBrGoxCv",
+    "type": "definition",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Misaq",
+      "definition": "Allah ile kulları arasında yapılan güçlü ahit, sözleşme ve ilahi söz verme durumudur."
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "E2CMovtujsbRw8NByBlG",
+    "type": "definition",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Tevhit",
+      "definition": "Allah'ın varlığına ve birliğine inanmak, O'na hiçbir şeyi ortak koşmamak inancıdır."
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "KoFt7Rz44qHM85b7S89d",
+    "type": "definition",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "İbadet",
+      "definition": "İnsanın Allah'a olan sevgi ve saygısını göstermek için yaptığı her türlü güzel ve itaate yönelik davranıştır."
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "PFobcpEeDPTlH11Y10sl",
+    "type": "definition",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Hidayet",
+      "definition": "Allah'ın insanlara doğru yolu göstermesi ve kulun bu yolu benimseyip uygulamasıdır."
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "GfhlRziFe5cEYwdob6KH",
+    "type": "definition",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Peygamber",
+      "definition": "Allah'ın emir ve yasaklarını insanlara tebliğ etmekle görevlendirdiği seçkin elçilerdir."
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "1xKv1jCMiwEVYThsbIf8",
+    "type": "sentence",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "İman edip salih amel işleyenler cennetle müjdelenir."
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "6In9n0V7d1R2E7uDnIDE",
+    "type": "sentence",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Cennette altından ırmaklar akar."
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "TMhtIQmCpFGtiDU9jgE1",
+    "type": "sentence",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Bakara suresi Medine'de inmiştir."
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "7R2wSGCDDxP75UyZdEn4",
+    "type": "sentence",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "İsrailoğulları Allah'a verdiği sözde durmadı."
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "DpY6WeEl5jllK4Y5RM8R",
+    "type": "sentence",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "İnek kıssası İsrailoğulları'nın inatçılığını gösterir."
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "V3X2V2GgwekSyyYZWjOC",
+    "type": "sentence",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Kalpleri taştan daha katı hâle geldi."
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "fWEnWEtGvP9sDpQUmSez",
+    "type": "sentence",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Kitabı kendi elleriyle yazanlar büyük vebaldedir."
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "CbvL23QjcC3krdcxImQh",
+    "type": "sentence",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Kötülük işleyip günahı kendisini kuşatanlar cehennemliktir."
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  },
+  {
+    "id": "6zk7d5YgVVIbfjrnOPio",
+    "type": "sentence",
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Salih amel Allah'ın rızası için yapılan güzel işlerdir."
+    },
+    "createdAt": "2026-12-27T20:57:05.192Z",
+    "updatedAt": "2026-12-27T20:57:05.192Z"
+  }
+]

@@ -1,0 +1,385 @@
+[
+  {
+    "id": "KV9ZLMpQAwkcL9V51t1L",
+    "type": "concept",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Fatiha Suresi"
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "VCIxgHevAveFpwDvjmnf",
+    "type": "concept",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Bakara Suresi"
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "eErzFcEp1uyN1bEW0JmP",
+    "type": "concept",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Mahreç"
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "4RVN0PQo3KGemDJFBR9X",
+    "type": "concept",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Tecvit"
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "xQ8elsLRH1mugRFpCli9",
+    "type": "concept",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Takva"
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "xmRVYVYzofyhBj27DGxh",
+    "type": "concept",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Hidayet"
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "EOUkMJzyPhr9p33FA7TP",
+    "type": "concept",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Geyb"
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "7z4J47XTBYD7wEDkRwQp",
+    "type": "concept",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "İnfak"
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "rNjaWtXl9rscinSDfMDU",
+    "type": "concept",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Muttaki"
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "TTjP3bzKrb7i5ppV0vsh",
+    "type": "concept",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Euzübesmele"
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "fUdFYu3LDQ4JJlBEEyb2",
+    "type": "concept",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Müflis"
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "quT4ZKYtDmFPyPlETFEy",
+    "type": "definition",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Fatiha Suresi",
+      "definition": "Kur'an-ı Kerim'in ilk suresi olup yedi ayetten oluşan ve namazların her rekatında okunan temel duadır."
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "gk9kwlWpO12SpH2YFYWr",
+    "type": "definition",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Bakara Suresi",
+      "definition": "Kur'an-ı Kerim'in en uzun suresi olan ve Medine döneminde nazil olan mukaddes bir sure metnidir."
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "svi15uH8B3TgrXxATBZO",
+    "type": "definition",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Mahreç",
+      "definition": "Kur'an harflerinin ağız, boğaz ve dudaklardaki çıkış yerlerine verilen temel telaffuz adıdır."
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "1Ggf23rgxJZY3DsiTDZz",
+    "type": "definition",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Tecvit",
+      "definition": "Kur'an-ı Kerim'i harflerin haklarını vererek kurallarına uygun bir şekilde güzel okuma ilmidir."
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "qNNQ8Go53MYTZhSQfpRN",
+    "type": "definition",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Takva",
+      "definition": "Allah'ın emirlerine uyup yasaklarından kaçınarak sorumluluk bilinciyle yaşama halidir."
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "31oHrF6SHBWyYYyfyACR",
+    "type": "definition",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Hidayet",
+      "definition": "İnsanları hak yola ulaştıran, onlara doğru ile yanlışı ayırt etme yeteneği kazandıran ilahi rehberliktir."
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "cM5UkirxS4SQpQWYupUc",
+    "type": "definition",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Geyb",
+      "definition": "İnsan duyularıyla algılayamadığı, ancak iman yoluyla kabul ettiği gayb alemi ve gizli hakikatlerdir."
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "hlSLjX7VFhGGnZTJR8y6",
+    "type": "definition",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "İnfak",
+      "definition": "Müslümanların Allah'ın rızasını kazanmak için mallarından ihtiyaç sahiplerine harcama yapmasıdır."
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "BmipLLtEmZQMkKojKzeB",
+    "type": "definition",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Muttaki",
+      "definition": "Günahlardan sakınan, Allah'ın emirlerine titizlikle uyan ve bilinçli bir iman yaşayan kimsedir."
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "yJmOzJnfloMfauQmaQpE",
+    "type": "definition",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Euzübesmele",
+      "definition": "Kur'an okumaya başlarken sığınma ve Allah'ın adı ile işe başlama amacıyla okunan kutsal formüldür."
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "Jmsrw6uMucUjDc2j2RTw",
+    "type": "definition",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Müflis",
+      "definition": "Dünya ve ahiret hayatında ilahi rehberliğe uyarak kurtuluşa eren ve saadete kavuşan kimsedir."
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "XjygTXMyTCvhE56PZozI",
+    "type": "sentence",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Kur'an okumaya euzübesmele ile başlanır."
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "2f2Xkh7qJrxdeo1pJbox",
+    "type": "sentence",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Fatiha yedi ayetten oluşur."
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "Vp8wYZtPnsiQTOPx8w54",
+    "type": "sentence",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Fatiha her namazın her rekâtında okunur."
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "qlYqb4M13ZcyVQLjxfY3",
+    "type": "sentence",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Bakara Medine'de inen en uzun suredir."
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "iT9FuUqAmPcfAa5jG6GM",
+    "type": "sentence",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Bakara Elif Lâm Mîm ile başlar."
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "HMQOPfY1CMLvGKSruVla",
+    "type": "sentence",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Müttakiler gaybe iman eder."
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "pNFneNIsJflyrSF0RuAR",
+    "type": "sentence",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Müttakiler namazı dosdoğru kılar."
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "VgN3V5uOaeiheAgCz918",
+    "type": "sentence",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Müttakiler infak eder."
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  },
+  {
+    "id": "zY0kwxYuj87nO2XDNKPF",
+    "type": "sentence",
+    "topicId": "wfCYimQZWBFxkaPYnB8V",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Münafıklar kalben inanmadıkları hâlde inandık der."
+    },
+    "createdAt": "2026-12-27T20:57:05.158Z",
+    "updatedAt": "2026-12-27T20:57:05.158Z"
+  }
+]

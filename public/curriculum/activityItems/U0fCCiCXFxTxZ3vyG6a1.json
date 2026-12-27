@@ -1,0 +1,360 @@
+[
+  {
+    "id": "eftWNBfGVzcUaiaw02Wt",
+    "type": "concept",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Fatiha"
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "t5fDeayNeJcdOqDqrPbh",
+    "type": "concept",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Ümmülkitab"
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "cWdgIbLh3lzT3IeI6TPE",
+    "type": "concept",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Hamt"
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "S0LdUBFi1H1HktajzZGC",
+    "type": "concept",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Rahman"
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "4Lsmsi7h4uXCcbjpu5a7",
+    "type": "concept",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Rahîm"
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "NM0Ig1rZy0nYhPfPxElJ",
+    "type": "concept",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Din Günü"
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "RwpSgfQCz9dgpaJdSeya",
+    "type": "concept",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Sıratımüstakim"
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "LPg2oapkbie50Dr09xSZ",
+    "type": "concept",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Hidayet"
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "n7os0O77CVhIICFqwZ6l",
+    "type": "concept",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Dalalet"
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "HL0TBHXiE5rReBW0KUwu",
+    "type": "concept",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Besmele"
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "16sg25yA3cGjfOLuOGfu",
+    "type": "definition",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Fatiha",
+      "definition": "Bir şeyin evveli, baş tarafı, başlangıcı ve girişi anlamına gelen kelimedir. Kur'an-ı Kerim'in ilk suresi bu isimle anılmaktadır."
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "1kGkgkO15Jeu0JLTBJLv",
+    "type": "definition",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Ümmülkitab",
+      "definition": "Kitabın aslı, temeli ve anası anlamına gelmektedir. Fatiha suresinin diğer isimleri arasında yer almaktadır."
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "47fZ0RZlU6iNuSzqeCwy",
+    "type": "definition",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Hamt",
+      "definition": "Övme, yüceltme, üstünlükle niteleme, şükür ve teşekkür ifadesidir. Yalnızca Allah'a mahsus olan bir övgü biçimidir."
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "y47QBBygjiwHI24NsTKk",
+    "type": "definition",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Rahman",
+      "definition": "Allah'ın tüm yaratılmışlara karşı ayrım gözetmeksizin sonsuz ve sınırsız ikramlarda bulunduğunu ifade eden ilahi isim ve sıfatıdır."
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "xjE845SJYVk0aS8YSQRX",
+    "type": "definition",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Rahîm",
+      "definition": "Yüce Allah'ın inanan kullarına ahirette göstereceği özel ve sınırsız merhametini ifade eden güzel isimlerinden biridir."
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "sT9npAGmnjLK3ox7tzrc",
+    "type": "definition",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Din Günü",
+      "definition": "Ahiret günü anlamına gelen ve hesap gününü ifade eden kalıplaşmış dini bir kavramdır."
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "QEa65BXAol70zvvS8yMj",
+    "type": "definition",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Sıratımüstakim",
+      "definition": "Allah'ın ve peygamberlerinin tavsiye ettiği, dosdoğru yol anlamına gelen hayırlı yaşam tarzıdır."
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "dkQfUjzsUrQOSvu9nEAT",
+    "type": "definition",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Hidayet",
+      "definition": "Doğru yolu gösterme, doğru yolu bulma, rehberlik yapma ve insanları irşat etme manasına gelen bir kavramdır."
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "gCsxlvSGERARPKiTvqJ5",
+    "type": "definition",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Dalalet",
+      "definition": "Doğru yoldan sapma, sapkınlık, şaşırma ve hak yoldan uzaklaşma anlamlarına gelen olumsuz bir durumdur."
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "tkI0WogO9Jy6PMhWjaI4",
+    "type": "definition",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Besmele",
+      "definition": "Rahman ve Rahîm olan Allah'ın adıyla anlamına gelen ve her hayırlı işin başında okunan mübarek ifadedir."
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "lPO3ZKOwLCjj3bp2bMe6",
+    "type": "sentence",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Fatiha Kur'an'ın ilk suresidir."
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "cp2CrpSmVqpI7wjQSnua",
+    "type": "sentence",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Fatiha'nın diğer adı Ümmülkitaptır."
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "tWSseDMvqdy1wKCYqV7b",
+    "type": "sentence",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Besmele Rahman ve Rahîm olan Allah'ın adıyla demektir."
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "mVsqbis2whP9TYTqnFdB",
+    "type": "sentence",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Hamt övmek ve şükretmektir."
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "eD8FtlqGlK7ReIweiboi",
+    "type": "sentence",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Rahman tüm yaratılmışlara merhamet eder."
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "bHHBuDOCxADuqmXUaVUs",
+    "type": "sentence",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Rahîm müminlere ahirette özel merhamet gösterir."
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "002EBMNiEKeJcjtzRZ7Z",
+    "type": "sentence",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Din günü hesap günüdür."
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "eYarcIpltCicMVpwowD2",
+    "type": "sentence",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Sıratımüstakim dosdoğru yoldur."
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  },
+  {
+    "id": "krQUr1ZsfN9y68lU2jxX",
+    "type": "sentence",
+    "topicId": "U0fCCiCXFxTxZ3vyG6a1",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Dalalet doğru yoldan sapmaktır."
+    },
+    "createdAt": "2026-12-27T20:57:05.170Z",
+    "updatedAt": "2026-12-27T20:57:05.170Z"
+  }
+]

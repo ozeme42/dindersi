@@ -1,0 +1,411 @@
+[
+  {
+    "type": "hookQuestion",
+    "isPublished": true,
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "İman edip güzel işler yapanların ahirette karşılaşacağı ödüller ve İsrailoğulları’nın yaşadığı ibretlik olaylar bize ne öğretir?",
+    "thoughtStarter": "Verilen sözde durmanın ve sabırlı olmanın günlük hayatımızdaki önemini arkadaşlarınızla tartışın."
+  },
+  {
+    "type": "objectiveList",
+    "isPublished": true,
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "1. Kur'an Okuma ve Mahreç Çalışmaları konusunu açıklayabileceksiniz.",
+      "2. Cennet Nimetleri ve İnananların Durumu konusunu açıklayabileceksiniz.",
+      "3. İsrailoğulları'nın Ahdi ve İmtihanları konusunu açıklayabileceksiniz.",
+      "4. Emanete Hıyanet ve Kitabın Tahrifi konusunu açıklayabileceksiniz.",
+      "Konuyla ilgili temel kavramları ve kuralları günlük Kur’an okumamıza uygulayabileceksiniz."
+    ]
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Ayet",
+        "definition": "Kur'an-ı Kerim surelerini oluşturan, bir veya birden fazla kelimeden oluşan ilahi sözlerdir."
+      },
+      {
+        "concept": "Sure",
+        "definition": "Kur'an-ı Kerim'in ayetlerden oluşan belirli bölümlerinden her birine verilen addır."
+      },
+      {
+        "concept": "Bakara Suresi",
+        "definition": "Kur'an-ı Kerim'in en uzun suresi olup Medine döneminde inmiştir ve pek çok hukuki ile ahlaki hüküm içerir."
+      },
+      {
+        "concept": "Salih Amel",
+        "definition": "Allah'ın rızasını kazanmak amacıyla yapılan her türlü güzel, faydalı ve iyi işlerdir."
+      },
+      {
+        "concept": "İsrailoğulları",
+        "definition": "Hz. Yakup'un soyundan gelen ve Kur'an'da geçmişteki durumları ile peygamberleriyle olan ilişkileri anlatılan topluluktur."
+      },
+      {
+        "concept": "Misaq",
+        "definition": "Allah ile kulları arasında yapılan güçlü ahit, sözleşme ve ilahi söz verme durumudur."
+      },
+      {
+        "concept": "Tevhit",
+        "definition": "Allah'ın varlığına ve birliğine inanmak, O'na hiçbir şeyi ortak koşmamak inancıdır."
+      },
+      {
+        "concept": "İbadet",
+        "definition": "İnsanın Allah'a olan sevgi ve saygısını göstermek için yaptığı her türlü güzel ve itaate yönelik davranıştır."
+      },
+      {
+        "concept": "Hidayet",
+        "definition": "Allah'ın insanlara doğru yolu göstermesi ve kulun bu yolu benimseyip uygulamasıdır."
+      },
+      {
+        "concept": "Peygamber",
+        "definition": "Allah'ın emir ve yasaklarını insanlara tebliğ etmekle görevlendirdiği seçkin elçilerdir."
+      }
+    ]
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "topicId": "Pi93nTRmgWmms2tZACAY"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "1. Kur'an Okuma ve Mahreç Çalışmaları",
+    "content": "<ul><li><strong>Doğru Okuma Çalışmaları:</strong> Kur&#x27;an-ı Kerim&#x27;i doğru ve güzel bir şekilde okuyabilmek için düzenli okuma çalışmaları yapmak ve onu güzel okuyan birinden dinlemek gerekir. Bu çalışmalar büyük bir sabır ve süreklilik gerektirir.</li><li><strong>Mahreç Uygunluğu:</strong> Ayetleri yüzünden okurken harflerin çıkış yerlerine yani mahreçlerine dikkat etmek şarttır. Her harfi kendi çıkış organından telaffuz etmek okumanın doğruluğunu artırır.</li><li><strong>Tecvit Kuralları:</strong> Kur&#x27;an okuma sürecinde öğrenilen tecvit kurallarını ayetler üzerinde uygulamak büyük önem taşır. Tecvit kuralları tilavetin güzelleşmesini ve anlamın korunmasını sağlar.</li><li><strong>Sürekliliğin Önemi:</strong> Taşı delen suyun gücü değil damlaların sürekliliğidir sözü Kur&#x27;an okumayı geliştirme süreciyle doğrudan ilişkilidir. Düzenli ve sabırlı tekrarlar okuma becerisini zamanla mükemmel hale getirir.</li><li><strong>Öz Değerlendirme:</strong> Öğrenciler okuma çalışmalarından sonra öz değerlendirme formunu doldurarak kendi gelişimlerini takip ederler. Bu sayede eksik yönlerini fark edip daha iyi çalışabilirler.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "2. Cennet Nimetleri ve İnananların Durumu",
+    "content": "<ul><li><strong>İman ve Amel Müjdesi:</strong> İman edip salih ameller işleyen kimselere altından ırmaklar akan cennetler müjdelenmiştir. Bu kimseler dünya hayatında yaptıkları güzelliklerin karşılığını ahirette en güzel şekilde alacaklardır.</li><li><strong>Cennet Meyveleri:</strong> Cennet sakinlerine oradaki meyvelerden bir rızık verildikçe daha önce dünyada tattığımız rızıklardandır derler. Onlara benzer biçimde sunulan bu nimetler cennetin eşsiz güzelliklerini gösterir.</li><li><strong>Temiz Eşler:</strong> Müminler için cennet hayatında her türlü kusurdan arındırılmış tertemiz eşler bulunmaktadır. Onlar bu mutluluk yurdunda ebedi olarak kalacak ve hiçbir zaman ayrılmayacaklardır.</li><li><strong>Hakikat ve Sapkınlık:</strong> Allah Teala sivrisinek gibi küçük varlıkları dahi örnek vermekten çekinmez; inananlar bunun Rablerinden gelen bir hakikat olduğunu bilir. İnkarcılar ise bu tür örneklerle ne amaçlandığını sorgulayarak şüpheye düşerler.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "3. İsrailoğulları'nın Ahdi ve İmtihanları",
+    "content": "<ul><li><strong>Sözleşme ve Misaq:</strong> Allah Teala İsrailoğulları&#x27;ndan yalnız kendisine kulluk etmeleri, anne babaya, akrabaya, yetimlere ve yoksullara iyilikte bulunmaları konusunda söz almıştır. Onlara insanlarla güzel konuşmaları ve namazı kılıp zekatı vermeleri emredilmiştir.</li><li><strong>İnek Kıssası:</strong> Hz. Musa kavmine Allah&#x27;ın bir sığır kesmelerini emrettiğini söylediğinde onlar bunu bir alay konusu sanmışlardır. Yapılan ısrarlı sorular sonucunda istenilen nitelikteki sığır kesilmiş ve ilahi hikmetler ortaya çıkmıştır.</li><li><strong>Kalplerin Katılığı:</strong> İsrailoğulları yaşadıkları bunca mucizeye ve uyarılara rağmen zamanla kalplerini katılaştırmışlardır. Öyle ki onların kalpleri taşlardan bile daha sert bir duruma gelmiştir çünkü taşlardan nehirler kaynamaktadır.</li><li><strong>Nankörlük ve İsyankar Tavır:</strong> Bıkıp usanmadan tek bir yemeğe razı olmayıp çölde bakkaliye ürünleri istediklerinde Hz. Musa onlara tepki göstermiştir. Onlar peygamberleri haksız yere öldürmüş ve ilahi sınırlamalara karşı gelerek isyan etmişlerdir.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "4. Emanete Hıyanet ve Kitabın Tahrifi",
+    "content": "<ul><li><strong>Kitabı Kendi Elleriyle Yazmak:</strong> Aralarında okuma yazma bilmeyen ümmiler de vardır ki onlar ellerindeki kitabı bilmezler ve sadece birtakım kuruntulardan ibaret sanırlar. Kitabı kendi elleriyle yazıp sonra da bunu Allah katından geldiğini söyleyenler büyük bir vebal altındadır.</li><li><strong>Azap ve Kazanç:</strong> Elleriyle yazdıkları şeyler ve elde ettikleri kazançlar yüzünden o kimselere yazıklar olsun. Onlar dünyevi çıkarlar uğruna ilahi hükümleri değiştirerek büyük bir azaba hazırlık yapmışlardır.</li><li><strong>Asılsız İddialar:</strong> İnkar edenler bize ateş ancak sayılı birkaç gün dokunacaktır şeklinde asılsız iddialarda bulunmuşlardır. Hz. Muhammed onlara Allah katından böyle bir söz alıp almadıklarını sorarak bu iddianınersiz olduğunu belirtmiştir.</li><li><strong>Kötülüğün Kuşatması:</strong> Kim bir kötülük işler de günahı her yanını kuşatırsa işte o kimseler cehennem halkıdır ve orada sürekli kalacaklardır. İman edip salih ameller işleyenler ise cennetin ebedi sakinleri olacaklardır.</li></ul>"
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Ayet",
+        "definition": "Kur'an-ı Kerim surelerini oluşturan, bir veya birden fazla kelimeden oluşan ilahi sözlerdir."
+      },
+      {
+        "term": "Sure",
+        "definition": "Kur'an-ı Kerim'in ayetlerden oluşan belirli bölümlerinden her birine verilen addır."
+      },
+      {
+        "term": "Bakara Suresi",
+        "definition": "Kur'an-ı Kerim'in en uzun suresi olup Medine döneminde inmiştir ve pek çok hukuki ile ahlaki hüküm içerir."
+      },
+      {
+        "term": "Salih Amel",
+        "definition": "Allah'ın rızasını kazanmak amacıyla yapılan her türlü güzel, faydalı ve iyi işlerdir."
+      },
+      {
+        "term": "İsrailoğulları",
+        "definition": "Hz. Yakup'un soyundan gelen ve Kur'an'da geçmişteki durumları ile peygamberleriyle olan ilişkileri anlatılan topluluktur."
+      },
+      {
+        "term": "Misaq",
+        "definition": "Allah ile kulları arasında yapılan güçlü ahit, sözleşme ve ilahi söz verme durumudur."
+      },
+      {
+        "term": "Tevhit",
+        "definition": "Allah'ın varlığına ve birliğine inanmak, O'na hiçbir şeyi ortak koşmamak inancıdır."
+      },
+      {
+        "term": "İbadet",
+        "definition": "İnsanın Allah'a olan sevgi ve saygısını göstermek için yaptığı her türlü güzel ve itaate yönelik davranıştır."
+      },
+      {
+        "term": "Hidayet",
+        "definition": "Allah'ın insanlara doğru yolu göstermesi ve kulun bu yolu benimseyip uygulamasıdır."
+      },
+      {
+        "term": "Peygamber",
+        "definition": "Allah'ın emir ve yasaklarını insanlara tebliğ etmekle görevlendirdiği seçkin elçilerdir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "correctAnswer": "AYET",
+        "scrambledWord": "YATE",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ayet\""
+      },
+      {
+        "correctAnswer": "HIDAYET",
+        "scrambledWord": "DAYIHTE",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hidayet\""
+      },
+      {
+        "correctAnswer": "MISAQ",
+        "scrambledWord": "AMSQI",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Misaq\""
+      },
+      {
+        "correctAnswer": "PEYGAMBER",
+        "scrambledWord": "REBGYAPEM",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Peygamber\""
+      },
+      {
+        "correctAnswer": "SURE",
+        "scrambledWord": "SERU",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sure\""
+      },
+      {
+        "correctAnswer": "TEVHIT",
+        "scrambledWord": "THTVEI",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevhit\""
+      },
+      {
+        "correctAnswer": "İBADET",
+        "scrambledWord": "ABTDİE",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İbadet\""
+      },
+      {
+        "correctAnswer": "İSRAILOĞULLARI",
+        "scrambledWord": "OLLRLĞSIİIURAA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İsrailoğulları\""
+      }
+    ]
+  },
+  {
+    "type": "categoryTable",
+    "isPublished": true,
+    "title": "2. Bakara Suresinin 25-83. Ayetleri - Sınıflandırma Tablosu",
+    "tableTitle": "2. Bakara Suresinin 25-83. Ayetleri Kavram ve Bilgi Tablosu",
+    "description": "Bakara Suresi 25-83. ayetlerinin ana temaları, İsrailoğulları'nın kıssaları, inanç esasları ve ahlaki sorumluluklar.",
+    "categories": [
+      {
+        "name": "1. Kur'an Okuma ve Mahreç Çalışmaları",
+        "badge": "Kur'an-ı Kerim'i doğru ve güzel okumanın teme",
+        "color": "emerald",
+        "items": [
+          "Doğru Okuma Çalışmaları: Kur'an-ı Kerim'i doğru ve güzel bir şekilde okuyabilmek için düzenli okuma çalışmaları yapmak ve onu güzel okuyan birinden dinlemek gerekir. Bu çalışmalar büyük bir sabır ve süreklilik gerektirir.",
+          "Mahreç Uygunluğu: Ayetleri yüzünden okurken harflerin çıkış yerlerine yani mahreçlerine dikkat etmek şarttır. Her harfi kendi çıkış organından telaffuz etmek okumanın doğruluğunu artırır."
+        ]
+      },
+      {
+        "name": "2. Cennet Nimetleri ve İnananların Durumu",
+        "badge": "Bakara Suresi 25. ayetin müjdelediği cennet h",
+        "color": "amber",
+        "items": [
+          "İman ve Amel Müjdesi: İman edip salih ameller işleyen kimselere altından ırmaklar akan cennetler müjdelenmiştir. Bu kimseler dünya hayatında yaptıkları güzelliklerin karşılığını ahirette en güzel şekilde alacaklardır.",
+          "Cennet Meyveleri: Cennet sakinlerine oradaki meyvelerden bir rızık verildikçe daha önce dünyada tattığımız rızıklardandır derler. Onlara benzer biçimde sunulan bu nimetler cennetin eşsiz güzelliklerini gösterir."
+        ]
+      },
+      {
+        "name": "3. İsrailoğulları'nın Ahdi ve İmtihanları",
+        "badge": "Geçmiş kavimlerin yaşadığı olaylar ve ilahi u",
+        "color": "indigo",
+        "items": [
+          "Sözleşme ve Misaq: Allah Teala İsrailoğulları'ndan yalnız kendisine kulluk etmeleri, anne babaya, akrabaya, yetimlere ve yoksullara iyilikte bulunmaları konusunda söz almıştır. Onlara insanlarla güzel konuşmaları ve namazı kılıp zekatı vermeleri emredilmiştir.",
+          "İnek Kıssası: Hz. Musa kavmine Allah'ın bir sığır kesmelerini emrettiğini söylediğinde onlar bunu bir alay konusu sanmışlardır. Yapılan ısrarlı sorular sonucunda istenilen nitelikteki sığır kesilmiş ve ilahi hikmetler ortaya çıkmıştır."
+        ]
+      }
+    ]
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Salih amel Allah'ın rızası için yapılan güzel işlerdir",
+    "scrambledSentence": "rızası için işlerdir güzel amel Allah'ın Salih yapılan"
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "İman edip salih amel işleyenler cennetle müjdelenir",
+    "scrambledSentence": "müjdelenir İman amel cennetle salih edip işleyenler"
+  },
+  {
+    "type": "trueFalseList",
+    "isPublished": true,
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "questions": [
+      {
+        "statement": "Bakara suresinin 25. ayetinde inananlara cennet müjdelenir.",
+        "isTrue": true
+      },
+      {
+        "statement": "İsrailoğulları Allah ile yaptıkları sözleşmeye sadık kalmışlardır.",
+        "isTrue": false
+      },
+      {
+        "statement": "İnek kıssası İsrailoğulları'nın inatçı tutumunu gösterir.",
+        "isTrue": true
+      },
+      {
+        "statement": "İsrailoğulları'nın kalpleri zamanla yumuşamıştır.",
+        "isTrue": false
+      }
+    ]
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 1",
+    "question": "Bakara suresinin 25. ayetinde kimlere cennet müjdelenir?",
+    "options": [
+      "İman edip salih amel işleyenlere",
+      "Yalnızca zenginlere",
+      "Yalnızca yaşlılara",
+      "Sadece yöneticilere"
+    ],
+    "correctAnswer": "İman edip salih amel işleyenlere"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 2",
+    "question": "Bakara suresi hangi dönemde inmiştir?",
+    "options": [
+      "Medine",
+      "Mekke",
+      "Taif",
+      "Şam"
+    ],
+    "correctAnswer": "Medine"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 3",
+    "question": "'Misaq' kavramı ne demektir?",
+    "options": [
+      "Allah ile kullar arasındaki güçlü sözleşme",
+      "Para birimi",
+      "Yolculuk",
+      "Ticaret ortaklığı"
+    ],
+    "correctAnswer": "Allah ile kullar arasındaki güçlü sözleşme"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "İman edip ___ işleyenler cennetle müjdelenmiştir.",
+    "options": [
+      "salih amel",
+      "kötülük",
+      "hile",
+      "israf"
+    ],
+    "correctAnswer": "salih amel"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Allah ile kullar arasındaki güçlü sözleşmeye ___ denir.",
+    "options": [
+      "misak",
+      "ticaret",
+      "miras",
+      "hediye"
+    ],
+    "correctAnswer": "misak"
+  },
+  {
+    "type": "notebookNote",
+    "isPublished": true,
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Bakara Suresinin 25-83. Ayetleri - Önemli Ders Notları & Anahtar Kavramlar",
+    "suggestedMinutes": 6,
+    "notes": [
+      "[BAŞLIK] KUR'AN OKUMA VE TECVIT",
+      "1. Kur'an-ı Kerim'i doğru okumak için sabırlı çalışmalar yapmak ve dinlemek şarttır.",
+      "2. Harfleri mahreçlerine uygun telaffuz etmek tilavetin en temel kuralıdır.",
+      "3. Taşı delen suyun gücü değil damlaların sürekliliğidir sözü okuma gelişimini açıklar.",
+      "[BAŞLIK] İSRAILOĞULLARI KISSALARI",
+      "4. İsrailoğulları Allah ile yaptıkları sözleşmelere ve ahitlere uymamışlardır.",
+      "5. İnek kıssası ve benzeri olaylar onların inatçı tutumlarını gözler önüne serer.",
+      "6. Geçmiş kavimlerin hatalarından ders çıkarmak her müminin görevidir.",
+      "[BAŞLIK] İMAN VE CENNET",
+      "7. İman edip salih ameller işleyenler cennet nimetleriyle müjdelenmiştir.",
+      "8. Dünya hayatındaki imtihanlar insanın gerçek karakterini ortaya çıkarır.",
+      "9. Allah'ın emirlerine uymak insanı dünya ve ahirette huzura ulaştırır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Ayet",
+        "definition": "Kur'an-ı Kerim surelerini oluşturan, bir veya birden fazla kelimeden oluşan ilahi sözlerdir."
+      },
+      {
+        "concept": "Sure",
+        "definition": "Kur'an-ı Kerim'in ayetlerden oluşan belirli bölümlerinden her birine verilen addır."
+      },
+      {
+        "concept": "Bakara Suresi",
+        "definition": "Kur'an-ı Kerim'in en uzun suresi olup Medine döneminde inmiştir ve pek çok hukuki ile ahlaki hüküm içerir."
+      },
+      {
+        "concept": "Salih Amel",
+        "definition": "Allah'ın rızasını kazanmak amacıyla yapılan her türlü güzel, faydalı ve iyi işlerdir."
+      },
+      {
+        "concept": "İsrailoğulları",
+        "definition": "Hz. Yakup'un soyundan gelen ve Kur'an'da geçmişteki durumları ile peygamberleriyle olan ilişkileri anlatılan topluluktur."
+      },
+      {
+        "concept": "Misaq",
+        "definition": "Allah ile kulları arasında yapılan güçlü ahit, sözleşme ve ilahi söz verme durumudur."
+      },
+      {
+        "concept": "Tevhit",
+        "definition": "Allah'ın varlığına ve birliğine inanmak, O'na hiçbir şeyi ortak koşmamak inancıdır."
+      },
+      {
+        "concept": "İbadet",
+        "definition": "İnsanın Allah'a olan sevgi ve saygısını göstermek için yaptığı her türlü güzel ve itaate yönelik davranıştır."
+      },
+      {
+        "concept": "Hidayet",
+        "definition": "Allah'ın insanlara doğru yolu göstermesi ve kulun bu yolu benimseyip uygulamasıdır."
+      },
+      {
+        "concept": "Peygamber",
+        "definition": "Allah'ın emir ve yasaklarını insanlara tebliğ etmekle görevlendirdiği seçkin elçilerdir."
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "💡 Anahtar Çıkarımlar & İpuçları",
+    "content": "<ul><li><strong>Ayetlerin Nüzul Bağlamı:</strong> Bakara Suresi&#x27;nin 25-83. ayetleri hem geçmişteki İsrailoğulları&#x27;nın hatalarını eleştirmekte hem de Müslümanlara rehberlik etmektedir.</li><li><strong>Salih Amel ve İman Dengesi:</strong> Kur&#x27;an-ı Kerim&#x27;de iman kavramı tek başına bırakılmamış, her zaman salih amellerle desteklenerek kurtuluşun anahtarı kılınmıştır.</li><li><strong>Tecvit ve Mahreç Bilinci:</strong> Yüzünden okuma çalışmalarında sadece kelimeleri seslendirmek yetmez; harflerin mahreçlerine ve tecvit kurallarına mutlaka uyulmalıdır.</li><li><strong>Tahrif ve Hakikat Ayrımı:</strong> Geçmiş toplulukların ilahi kitapları kendi menfaatleri doğrultusunda değiştirmesi Kur&#x27;an tarafından açıkça kınanmıştır.</li></ul>"
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "topicId": "Pi93nTRmgWmms2tZACAY"
+  }
+]

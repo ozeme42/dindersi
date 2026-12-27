@@ -1,0 +1,411 @@
+[
+  {
+    "type": "hookQuestion",
+    "isPublished": true,
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Namazlarımızın oturuş bölümlerinde okuduğumuz Tahiyyat duası bize hangi mesajları hatırlatıyor?",
+    "thoughtStarter": "Sevdiklerimizle karşılaştığımızda onlara nasıl selam verdiğimizi ve bunun duadaki yeri olabileceğini düşünün."
+  },
+  {
+    "type": "objectiveList",
+    "isPublished": true,
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "1. Tahiyyat Duasının Kaynağı ve Anlamı konusunu açıklayabileceksiniz.",
+      "2. Tahiyyat Duasında Geçen Temel Kavramlar konusunu açıklayabileceksiniz.",
+      "3. Tahiyyat Duasının Namazdaki Yeri ve Önemi konusunu açıklayabileceksiniz.",
+      "4. Tahiyyat Duasını Öğrenme ve Okuma Yöntemleri konusunu açıklayabileceksiniz.",
+      "Konuyla ilgili temel kavramları ve kuralları günlük Kur’an okumamıza uygulayabileceksiniz."
+    ]
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Tahiyyat Duası",
+        "definition": "Namazların oturuş bölümlerinde okunan, Hz. Muhammed ile Yüce Allah'ın Miraç Gecesi'ndeki diyalogunu ve selamlaşmasını konu edinen bir duadır."
+      },
+      {
+        "concept": "Tahiyye",
+        "definition": "Selamlama, sağlık, esenlik temennisi ve Allah'tan hayırlı ömür dileme anlamlarına gelen bir kelimedir."
+      },
+      {
+        "concept": "Salavat",
+        "definition": "Hz. Peygamber'e yapılan selam, rahmet ve bereket dualarını ifade eden tazim ve saygı sözleridir."
+      },
+      {
+        "concept": "Selam",
+        "definition": "Her türlü kaza, bela ve sıkıntıdan uzakta kalma, esenlik ve huzur bulma dileğidir."
+      },
+      {
+        "concept": "Rahmet",
+        "definition": "Allah'ın kullarına karşı sevgi, şefkat ve merhamet göstermesini, bütün varlıkların iyiliğini arzu etmesini ifade eder."
+      },
+      {
+        "concept": "Bereket",
+        "definition": "İlahi rahmetin artması, bolluk, hayır ve bereketin sürekli olması anlamına gelen manevi bir lütuftur."
+      },
+      {
+        "concept": "Kul",
+        "definition": "Allah'ın yarattığı, O'na inanan ve O'na ibadet etmekle sorumlu olan insan demektir."
+      },
+      {
+        "concept": "Salih Kul",
+        "definition": "Allah'ın emirlerine uyan, güzel işler yapan, inancını güzel ahlakla süsleyen iyi kullardır."
+      },
+      {
+        "concept": "Elçi",
+        "definition": "Yüce Allah'ın emir ve yasaklarını insanlara bildirmek üzere seçtiği peygamber demektir."
+      },
+      {
+        "concept": "Şehadet",
+        "definition": "Bir konuya tanıklık etmek, açıkça bilmek ve kalpten inanarak bunu dil ile ikrar etmek demektir."
+      }
+    ]
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "topicId": "yhMUnCwKq9UdewwUfbVa"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "1. Tahiyyat Duasının Kaynağı ve Anlamı",
+    "content": "<ul><li><strong>Miraç ve Selamlaşma:</strong> Tahiyyat duası, Hz. Muhammed&#x27;in Miraç Gecesi&#x27;nde Yüce Allah ile selamlaşmasını ve tazimde bulunmasını konu edinir. Bu manevi hitapta Peygamberimiz Allah&#x27;a tahiyyat ve salavat ifadeleri sunmuştur.</li><li><strong>İlahi Karşılık:</strong> Yüce Allah da Peygamber Efendimiz&#x27;e selam, rahmet ve bereket ile karşılık vermiştir. Bunun üzerine Hz. Muhammed, selamın kendisi ile birlikte salih kulların üzerine olmasını temenni etmiştir.</li><li><strong>Meleklerin Şahitliği:</strong> Daha sonra bütün melekler Allah&#x27;tan başka ilah olmadığını ve Hz. Muhammed&#x27;in O&#x27;nun kulu ve elçisi olduğuna şehadet etmişlerdir. Bu suretle duanın son bölümünde kelimei şehadet anlamı yer almıştır.</li><li><strong>Duanın Türkçe Anlamı:</strong> Bütün yüceltmeler, övgüler ve dualar Allah&#x27;a mahsustur. Ey Peygamber, sana selam olsun; Allah&#x27;ın rahmeti ve bereketi üzerine olsun.</li><li><strong>Genel Selamlama:</strong> Selam bizlere ve Allah&#x27;ın salih kulları üzerine olsun. Şehadet ederim ki Allah&#x27;tan başka ilah yoktur ve yine şehadet ederim ki Muhammed, Allah&#x27;ın kulu ve resulüdür.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "2. Tahiyyat Duasında Geçen Temel Kavramlar",
+    "content": "<ul><li><strong>Tahiyye Kavramı:</strong> Selam kelimesi Kur&#x27;an-ı Kerim&#x27;de bazen tahiyye kelimesiyle ifade edilir. Tahiyye, selamlama, sağlık, esenlik temennisi ve Allah&#x27;tan hayırlı ömür dileme anlamlarına gelir.</li><li><strong>Rahmetin Anlamı:</strong> Rahmet; sevgi, şefkat, merhamet, bütün varlıkların iyiliğini arzu etme ve onlara her türlü yardımda bulunma isteğidir. Allah&#x27;ın kullarına sevgi ve merhametle muamele etmesidir.</li><li><strong>Kul Olma Bilinci:</strong> Kul, Allah&#x27;ın yarattığı, O&#x27;na inanan ve ibadet etmekle sorumlu olan insandır. Tahiyyat duası en başta Allah&#x27;a olan kulluğumuzu ve bağlılığımızı ifade eder.</li><li><strong>Elçilik Görevi:</strong> Elçi yani resul, Allah&#x27;ın emir ve yasaklarını insanlara bildirmek üzere seçtiği peygamber demektir. Tahiyyat duası Hz. Peygamber&#x27;in Allah&#x27;ın elçisi olduğundan bahseder.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "3. Tahiyyat Duasının Namazdaki Yeri ve Önemi",
+    "content": "<ul><li><strong>Namazların Oturuşları:</strong> Hz. Muhammed, namazlarda Tahiyyat duasının okunmasını istemiştir. Tahiyyat, namazların oturma bölümlerinde okunan çok önemli bir duadır.</li><li><strong>Sure Öğretir Gibi:</strong> Hz. Peygamber Tahiyyat duasını, Kur&#x27;an-ı Kerim&#x27;den bir sure öğretir gibi sahabeye özenle öğretmiştir. Sahabeler de bu duayı ezberleyerek namazlarında okumuşlardır.</li><li><strong>Miraç Hatırasını Yaşamak:</strong> Müslümanlar Tahiyyat duasını okuyarak Miraç Gecesi&#x27;nin hatırasını yaşarlar. Aynı zamanda Allah&#x27;ın kendilerine ve salih kullara rahmetle yaklaşmasını isterler.</li><li><strong>Namazın Tamamlayıcısı:</strong> Tahiyyat duası namazın son oturuşlarında okunarak ibadetin ruhuna uygun bir kapanış oluşturur. Bu dua ile kul Rabbine olan sevgisini ve bağlılığını en güzel şekilde arz eder.</li></ul>"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "4. Tahiyyat Duasını Öğrenme ve Okuma Yöntemleri",
+    "content": "<ul><li><strong>Dinleyerek Öğrenme:</strong> Tahiyyat duasının doğru okunuşunu öğretmenimizden veya sesli kayıtlardan dinleyerek öğrenmeliyiz. Doğru telaffuz ibadetlerin kabulü açısından büyük önem taşır.</li><li><strong>Kavramları Araştırma:</strong> Dua içerisinde geçen tahiyyat, salavat, selam ve rahmet gibi kavramların anlamlarını araştırarak öğrenmeliyiz. Bu kavramlar duanın anlamını daha iyi kavramamızı sağlar.</li><li><strong>Grup Çalışmaları:</strong> Sınıf içinde yapılan etkinlikler sayesinde tahiyyat ve rahmet gibi kavramları arkadaşlarımızla birlikte yorumlayabiliriz. Bu çalışmalar ezberlemeyi ve anlamayı kolaylaştırır.</li><li><strong>Düzenli Pratik:</strong> Öğrendiğimiz duaları namazlarda ve günlük hayatımızda düzenli olarak tekrar ederek unutulmasını önleyebiliriz. Pratik yapmak ezberin kalıcı olmasını destekler.</li></ul>"
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Tahiyyat Duası",
+        "definition": "Namazların oturuş bölümlerinde okunan, Hz. Muhammed ile Yüce Allah'ın Miraç Gecesi'ndeki diyalogunu ve selamlaşmasını konu edinen bir duadır."
+      },
+      {
+        "term": "Tahiyye",
+        "definition": "Selamlama, sağlık, esenlik temennisi ve Allah'tan hayırlı ömür dileme anlamlarına gelen bir kelimedir."
+      },
+      {
+        "term": "Salavat",
+        "definition": "Hz. Peygamber'e yapılan selam, rahmet ve bereket dualarını ifade eden tazim ve saygı sözleridir."
+      },
+      {
+        "term": "Selam",
+        "definition": "Her türlü kaza, bela ve sıkıntıdan uzakta kalma, esenlik ve huzur bulma dileğidir."
+      },
+      {
+        "term": "Rahmet",
+        "definition": "Allah'ın kullarına karşı sevgi, şefkat ve merhamet göstermesini, bütün varlıkların iyiliğini arzu etmesini ifade eder."
+      },
+      {
+        "term": "Bereket",
+        "definition": "İlahi rahmetin artması, bolluk, hayır ve bereketin sürekli olması anlamına gelen manevi bir lütuftur."
+      },
+      {
+        "term": "Kul",
+        "definition": "Allah'ın yarattığı, O'na inanan ve O'na ibadet etmekle sorumlu olan insan demektir."
+      },
+      {
+        "term": "Salih Kul",
+        "definition": "Allah'ın emirlerine uyan, güzel işler yapan, inancını güzel ahlakla süsleyen iyi kullardır."
+      },
+      {
+        "term": "Elçi",
+        "definition": "Yüce Allah'ın emir ve yasaklarını insanlara bildirmek üzere seçtiği peygamber demektir."
+      },
+      {
+        "term": "Şehadet",
+        "definition": "Bir konuya tanıklık etmek, açıkça bilmek ve kalpten inanarak bunu dil ile ikrar etmek demektir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "correctAnswer": "BEREKET",
+        "scrambledWord": "REBETEK",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Bereket\""
+      },
+      {
+        "correctAnswer": "ELÇI",
+        "scrambledWord": "ÇILE",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Elçi\""
+      },
+      {
+        "correctAnswer": "RAHMET",
+        "scrambledWord": "HTRAEM",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rahmet\""
+      },
+      {
+        "correctAnswer": "SALAVAT",
+        "scrambledWord": "SAALTVA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Salavat\""
+      },
+      {
+        "correctAnswer": "SELAM",
+        "scrambledWord": "ASELM",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Selam\""
+      },
+      {
+        "correctAnswer": "TAHIYYE",
+        "scrambledWord": "YYHATEI",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tahiyye\""
+      },
+      {
+        "correctAnswer": "ŞEHADET",
+        "scrambledWord": "ETDHEAŞ",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şehadet\""
+      },
+      {
+        "correctAnswer": "SALIH KUL",
+        "scrambledWord": "KIS ULLAH",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Salih Kul\""
+      }
+    ]
+  },
+  {
+    "type": "categoryTable",
+    "isPublished": true,
+    "title": "3. Tahiyyat Duası ve Anlamı - Sınıflandırma Tablosu",
+    "tableTitle": "3. Tahiyyat Duası ve Anlamı Kavram ve Bilgi Tablosu",
+    "description": "Miraç Gecesi'nin hatırasını yaşatan, namazların son oturuşunda okuduğumuz Tahiyyat duasının anlamı ve önemi.",
+    "categories": [
+      {
+        "name": "1. Tahiyyat Duasının Kaynağı ve Anlamı",
+        "badge": "Miraç Gecesi'nin manevi hatırasını taşıyan Ta",
+        "color": "emerald",
+        "items": [
+          "Miraç ve Selamlaşma: Tahiyyat duası, Hz. Muhammed'in Miraç Gecesi'nde Yüce Allah ile selamlaşmasını ve tazimde bulunmasını konu edinir. Bu manevi hitapta Peygamberimiz Allah'a tahiyyat ve salavat ifadeleri sunmuştur.",
+          "İlahi Karşılık: Yüce Allah da Peygamber Efendimiz'e selam, rahmet ve bereket ile karşılık vermiştir. Bunun üzerine Hz. Muhammed, selamın kendisi ile birlikte salih kulların üzerine olmasını temenni etmiştir."
+        ]
+      },
+      {
+        "name": "2. Tahiyyat Duasında Geçen Temel Kavramlar",
+        "badge": "Duada yer alan ve hayatımıza yön veren dini k",
+        "color": "amber",
+        "items": [
+          "Tahiyye Kavramı: Selam kelimesi Kur'an-ı Kerim'de bazen tahiyye kelimesiyle ifade edilir. Tahiyye, selamlama, sağlık, esenlik temennisi ve Allah'tan hayırlı ömür dileme anlamlarına gelir.",
+          "Rahmetin Anlamı: Rahmet; sevgi, şefkat, merhamet, bütün varlıkların iyiliğini arzu etme ve onlara her türlü yardımda bulunma isteğidir. Allah'ın kullarına sevgi ve merhametle muamele etmesidir."
+        ]
+      },
+      {
+        "name": "3. Tahiyyat Duasının Namazdaki Yeri ve Önemi",
+        "badge": "Peygamberimizin öğrettiği ve namazlarda okuna",
+        "color": "indigo",
+        "items": [
+          "Namazların Oturuşları: Hz. Muhammed, namazlarda Tahiyyat duasının okunmasını istemiştir. Tahiyyat, namazların oturma bölümlerinde okunan çok önemli bir duadır.",
+          "Sure Öğretir Gibi: Hz. Peygamber Tahiyyat duasını, Kur'an-ı Kerim'den bir sure öğretir gibi sahabeye özenle öğretmiştir. Sahabeler de bu duayı ezberleyerek namazlarında okumuşlardır."
+        ]
+      }
+    ]
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Tahiyyat duası kelimei şehadet anlamı taşır",
+    "scrambledSentence": "duası taşır kelimei şehadet anlamı Tahiyyat"
+  },
+  {
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Tahiyyat duası Miraç Gecesi'ni hatırlatır",
+    "scrambledSentence": "Tahiyyat duası Gecesi'ni hatırlatır Miraç"
+  },
+  {
+    "type": "trueFalseList",
+    "isPublished": true,
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "questions": [
+      {
+        "statement": "Tahiyyat duası namazların oturuş bölümlerinde okunur.",
+        "isTrue": true
+      },
+      {
+        "statement": "Tahiyyat duası Hz. Muhammed'in Miraç Gecesi'nde Allah ile selamlaşmasını konu edinir.",
+        "isTrue": true
+      },
+      {
+        "statement": "Tahiyyat duasında bütün övgülerin Allah'a ait olduğu belirtilir.",
+        "isTrue": true
+      },
+      {
+        "statement": "Tahiyyat duasının sonunda kelimei şehadet anlamı taşıyan bir ifade yoktur.",
+        "isTrue": false
+      }
+    ]
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 1",
+    "question": "Tahiyyat duası hangi mübarek geceyle ilgilidir?",
+    "options": [
+      "Miraç Gecesi",
+      "Kadir Gecesi",
+      "Berat Gecesi",
+      "Regaip Gecesi"
+    ],
+    "correctAnswer": "Miraç Gecesi"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 2",
+    "question": "Tahiyyat duası namazın hangi bölümünde okunur?",
+    "options": [
+      "Oturuş bölümlerinde",
+      "Sadece rükûda",
+      "Sadece secdede",
+      "Namazdan sonra"
+    ],
+    "correctAnswer": "Oturuş bölümlerinde"
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 3",
+    "question": "'Tahiyye' kelimesinin anlamı aşağıdakilerden hangisidir?",
+    "options": [
+      "Selamlama ve esenlik dileme",
+      "Oruç tutma",
+      "Zekât verme",
+      "Kurban kesme"
+    ],
+    "correctAnswer": "Selamlama ve esenlik dileme"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Tahiyyat duası Hz. Peygamber'in ___ Gecesi'nde Allah ile selamlaşmasını konu edinir.",
+    "options": [
+      "Miraç",
+      "Kadir",
+      "Berat",
+      "Regaip"
+    ],
+    "correctAnswer": "Miraç"
+  },
+  {
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Tahiyyat duası namazların ___ bölümlerinde okunur.",
+    "options": [
+      "oturuş",
+      "kıyam",
+      "rükû",
+      "secde"
+    ],
+    "correctAnswer": "oturuş"
+  },
+  {
+    "type": "notebookNote",
+    "isPublished": true,
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "3. Tahiyyat Duası ve Anlamı - Önemli Ders Notları & Anahtar Kavramlar",
+    "suggestedMinutes": 6,
+    "notes": [
+      "[BAŞLIK] TAHIYYAT DUASININ ANLAMI",
+      "1. Tahiyyat duası Hz. Muhammed'in Miraç Gecesi'nde Allah ile selamlaşmasını konu edinir.",
+      "2. Dua içerisinde bütün yüceltme, övgü ve ibadetlerin Allah'a mahsus olduğu belirtilir.",
+      "3. Peygamberimize selam, rahmet ve bereket duaları ile birlikte salih kullar anılır.",
+      "[BAŞLIK] ÖNEMLI KAVRAMLAR VE NAMAZDAKI YERI",
+      "4. Tahiyye kelimesi selamlama, esenlik temennisi ve hayırlı ömür dilemek demektir.",
+      "5. Rahmet kavramı Allah'ın kullarına sevgi, şefkat ve merhametle muamele etmesidir.",
+      "6. Hz. Peygamber bu duayı namazların son oturuşlarında okunmasını istemiştir.",
+      "7. Tahiyyat duasının sonunda kelimei şehadet anlamı yer alır ve Allah'tan başka ilah olmadığı ikrar edilir.",
+      "[BAŞLIK] EZBER VE UYGULAMA ESASLARI",
+      "8. Tahiyyat duasını doğru telaffuzla okumak ibadetlerin huzuru için çok önemlidir.",
+      "9. Duanın anlamını bilerek namaz kılmak ibadetteki bilinci ve derinliği artırır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Tahiyyat Duası",
+        "definition": "Namazların oturuş bölümlerinde okunan, Hz. Muhammed ile Yüce Allah'ın Miraç Gecesi'ndeki diyalogunu ve selamlaşmasını konu edinen bir duadır."
+      },
+      {
+        "concept": "Tahiyye",
+        "definition": "Selamlama, sağlık, esenlik temennisi ve Allah'tan hayırlı ömür dileme anlamlarına gelen bir kelimedir."
+      },
+      {
+        "concept": "Salavat",
+        "definition": "Hz. Peygamber'e yapılan selam, rahmet ve bereket dualarını ifade eden tazim ve saygı sözleridir."
+      },
+      {
+        "concept": "Selam",
+        "definition": "Her türlü kaza, bela ve sıkıntıdan uzakta kalma, esenlik ve huzur bulma dileğidir."
+      },
+      {
+        "concept": "Rahmet",
+        "definition": "Allah'ın kullarına karşı sevgi, şefkat ve merhamet göstermesini, bütün varlıkların iyiliğini arzu etmesini ifade eder."
+      },
+      {
+        "concept": "Bereket",
+        "definition": "İlahi rahmetin artması, bolluk, hayır ve bereketin sürekli olması anlamına gelen manevi bir lütuftur."
+      },
+      {
+        "concept": "Kul",
+        "definition": "Allah'ın yarattığı, O'na inanan ve O'na ibadet etmekle sorumlu olan insan demektir."
+      },
+      {
+        "concept": "Salih Kul",
+        "definition": "Allah'ın emirlerine uyan, güzel işler yapan, inancını güzel ahlakla süsleyen iyi kullardır."
+      },
+      {
+        "concept": "Elçi",
+        "definition": "Yüce Allah'ın emir ve yasaklarını insanlara bildirmek üzere seçtiği peygamber demektir."
+      },
+      {
+        "concept": "Şehadet",
+        "definition": "Bir konuya tanıklık etmek, açıkça bilmek ve kalpten inanarak bunu dil ile ikrar etmek demektir."
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "💡 Anahtar Çıkarımlar & İpuçları",
+    "content": "<ul><li><strong>Tahiyye ve Selam İlişkisi:</strong> Selam kelimesi bazen tahiyye kelimesiyle karşılanır ve her ikisi de esenlik, sağlık ile Allah&#x27;tan hayırlı ömür dileme anlamlarını taşır.</li><li><strong>Kul ve Elçi Dengesi:</strong> Tahiyyat duasında hem Allah&#x27;a olan kulluğumuz vurgulanır hem de Hz. Muhammed&#x27;in O&#x27;nun kulu ve elçisi olduğu açıkça ifade edilir.</li><li><strong>Namazdaki Okunma Vakti:</strong> Tahiyyat duası rastgele zamanlarda değil, özellikle namazların son oturuşlarında ve oturma anlarında okunması tavsiye edilen özel bir duadır.</li><li><strong>Miraç Hatırasının Önemi:</strong> Tahiyyat duası Miraç Gecesi&#x27;nde gerçekleşen ilahi konuşmanın ve selamlaşmanın hatırasını günümüze taşıyan mübarek bir mirastır.</li></ul>"
+  },
+  {
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "topicId": "yhMUnCwKq9UdewwUfbVa"
+  }
+]

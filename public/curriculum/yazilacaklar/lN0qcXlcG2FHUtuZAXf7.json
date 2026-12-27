@@ -1,0 +1,86 @@
+{
+  "concepts": [
+    "Med",
+    "Med Harfleri",
+    "Bir Elif Miktarı",
+    "Elif (ا)",
+    "Vav (و)",
+    "Ya (ى)",
+    "Sakin Harf",
+    "Üstün",
+    "Esre",
+    "Ötre",
+    "Telaffuz"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Med",
+      "definition": "Med kelimesi sözlükte çekmek, uzatmak ve yaymak anlamlarına gelir. Kur'an okurken bazı harflerin uzatılarak okunmasını sağlayan temel bir tecvit kuralıdır."
+    },
+    {
+      "concept": "Med Harfleri",
+      "definition": "Kendisinden önce gelen harfleri bir elif miktarı uzatarak okutan elif, vav ve ya harfleridir. Bu harfler Kur'an'ın doğru okunmasında büyük önem taşır."
+    },
+    {
+      "concept": "Bir Elif Miktarı",
+      "definition": "Med harfleriyle yapılan uzatmanın süresini belirleyen ölçüdür. Normal hızda parmağı kaldırma veya indirme süresi kadar bir zaman dilimini ifade eder."
+    },
+    {
+      "concept": "Elif (ا)",
+      "definition": "Sakin olup kendinden önce gelen üstün harekeli harfi bir elif miktarı uzatan med harfidir. İnce harfleri e-a arası, kalın harfleri ise a sesi ile uzatır."
+    },
+    {
+      "concept": "Vav (و)",
+      "definition": "Sakin olup kendinden önce gelen ötre harekeli harfi bir elif miktarı uzatan med harfidir. İnce harfleri u-ü arası, kalın harfleri ise u sesiyle uzatır."
+    },
+    {
+      "concept": "Ya (ى)",
+      "definition": "Sakin olup kendinden önce gelen esre harekeli harfi bir elif miktarı uzatan med harfidir. İnce harfleri i sesiyle, kalın harfleri ise ı-i arası bir sesle uzatır."
+    },
+    {
+      "concept": "Sakin Harf",
+      "definition": "Üzerinde herhangi bir hareke (üstün, esre, ötre) bulunmayan harf demektir. Med harflerinin uzatma görevi yapabilmesi için sakin olması gerekir."
+    },
+    {
+      "concept": "Üstün",
+      "definition": "Harflerin üzerine konulan ve e-a sesi veren yatık çizgi şeklindeki harekedir. Elif med harfinden önce gelerek uzatma yapılmasını sağlar."
+    },
+    {
+      "concept": "Esre",
+      "definition": "Harflerin altına konulan ve i sesi veren çizgi şeklindeki harekedir. Ya med harfinden önce gelerek ince ve kalın harflerin uzatılmasını sağlar."
+    },
+    {
+      "concept": "Ötre",
+      "definition": "Harflerin üzerine konulan ve u-ü sesi veren küçük vav şeklindeki harekedir. Vav med harfinden önce gelerek sesin uzatılmasına yardımcı olur."
+    },
+    {
+      "concept": "Telaffuz",
+      "definition": "Harflerin ve kelimelerin ağızdan çıkan seslere dikkat edilerek doğru bir şekilde söylenmesidir. Kur'an okunurken telaffuz hatalarından kaçınılmalıdır."
+    }
+  ],
+  "notes": [
+    "[BAŞLIK] MED HARFLERININ TEMEL ESASLARI",
+    "1. Med sözcük anlamı olarak çekmek, uzatmak ve yaymak demektir.",
+    "2. Kur'an okurken okuyuş hatalarını önlemek için med harflerine dikkat edilmelidir.",
+    "3. Med harfleri elif, vav ve ya olmak üzere üç tanedir.",
+    "[BAŞLIK] MED HARFLERI VE KURALLARI",
+    "4. Elif med harfi kendisinden önceki üstünlü harfi bir elif miktarı uzatır.",
+    "5. Vav med harfi kendisinden önceki ötreli harfi bir elif miktarı uzatır.",
+    "6. Ya med harfi kendisinden önceki esreli harfi bir elif miktarı uzatır.",
+    "[BAŞLIK] UYGULAMA VE ÖLÇÜ",
+    "7. Bir elif miktarı uzatma süresi normal bir parmağın kalkıp inme süresidir.",
+    "8. Med harflerinin uzatma yapabilmesi için sakin yani harekesiz olması şarttır."
+  ],
+  "activitySentences": [
+    "Med çekmek ve uzatmak demektir.",
+    "Med harfleri elif, vav ve yadır.",
+    "Elif üstünlü harfi uzatır.",
+    "Vav ötreli harfi uzatır.",
+    "Ya esreli harfi uzatır.",
+    "Med harfleri sakin olmalıdır.",
+    "Uzatma süresi bir elif miktarıdır.",
+    "Bir elif miktarı parmağı kaldırıp indirme süresidir.",
+    "Med harfleri doğru okumaya yardımcı olur."
+  ],
+  "updatedAt": "2026-12-27T20:57:05.132Z"
+}

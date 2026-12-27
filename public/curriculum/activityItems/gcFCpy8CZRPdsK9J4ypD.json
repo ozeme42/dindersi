@@ -1,0 +1,360 @@
+[
+  {
+    "id": "efKDYDIzPIFuhcZWc1Qo",
+    "type": "concept",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Tenvin"
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "trij3P4UlO5nHFHmYKqY",
+    "type": "concept",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "İki Üstün"
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "4hzaVeIlI3wkED5nhBoL",
+    "type": "concept",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "İki Esre"
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "0PGAOQHo2L9XUKBGJiq8",
+    "type": "concept",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "İki Ötre"
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "flPtLY8vVSOqeOlCMj5P",
+    "type": "concept",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Elif Desteği"
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "QaCF8rY9hbWPfj6K1Lj4",
+    "type": "concept",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "İnce Harf Okunuşu"
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "lMO4Aqly0QgxjHs3ZyAy",
+    "type": "concept",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Kalın Harf Okunuşu"
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "hcfXR35ru3TLjpyMuo2H",
+    "type": "concept",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Cezim"
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "uGU8tg8z5KAcClw7UbPg",
+    "type": "concept",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Şedde"
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "yoN69QMrtj8Y5XWAvmNT",
+    "type": "concept",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Öz Değerlendirme"
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "FNH3qDYFCVuOZwRKi5Dj",
+    "type": "definition",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Tenvin",
+      "definition": "Arap alfabesinde harekenin sesine 'n' sesi ilave eden ve kelimelerin sonlarında bulunan özel işaretlerdir."
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "FDr26UKb6ZYYn3NUWztT",
+    "type": "definition",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "İki Üstün",
+      "definition": "Harfin üzerine konan, sol taraftan aşağı doğru hafif eğik, üst üste ve küçük çift çizgi şeklindeki işarettir."
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "oVuNiIDqXkoJXwvY3j0Q",
+    "type": "definition",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "İki Esre",
+      "definition": "Harfin altına konan, sol taraftan aşağı doğru hafif eğik, üst üste ve küçük çift çizgi şeklindeki işarettir."
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "dRKuyy5SMdAAUyXnEPxA",
+    "type": "definition",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "İki Ötre",
+      "definition": "Harfin üzerine konan ve şapkalı vav şekline benzeyen tenvin çeşididir."
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "3dK9eVkpeRUhjDfCg0vh",
+    "type": "definition",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Elif Desteği",
+      "definition": "Juvarlak te dışındaki harflerde iki üstün işaretinden sonra okumayı kolaylaştırmak için kullanılan ek destektir."
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "HPWLOJSyIbbLnaiNMY6f",
+    "type": "definition",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "İnce Harf Okunuşu",
+      "definition": "İki üstün alan ince harflerin 'en' sesiyle, iki esre alanların ise 'in' sesiyle okunması kuralıdır."
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "4JznrfYMWMxMEcWEfVid",
+    "type": "definition",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Kalın Harf Okunuşu",
+      "definition": "İki üstün alan kalın harflerin 'an' sesiyle, iki ötre alanların ise 'un' sesiyle okunması kuralıdır."
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "OMzFo4fcAkfVka87638M",
+    "type": "definition",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Cezim",
+      "definition": "Harfin hareketsiz olduğunu gösteren ve kendinden önceki harfin okunmasını sağlayan işarettir."
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "ZaKLLqKkBtPd0U4ZU6Me",
+    "type": "definition",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Şedde",
+      "definition": "Üzerine konduğu harfin iki kez okunmasını ve şeddeli harfin hem cezimli hem harekeli sayılmasını sağlar."
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "0Mb0nwQWukLudkk8pTyc",
+    "type": "definition",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Öz Değerlendirme",
+      "definition": "Öğrencinin Kur'an-ı Kerim okuma becerilerini kendi kendine kontrol etmesi ve değerlendirmesidir."
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "4P5wIvev7sVqnLPPGMjo",
+    "type": "sentence",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Tenvin kelimelerin sonunda bulunur."
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "SoLK6jlNJIUK5wtDg1m3",
+    "type": "sentence",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Tenvin harekenin sesine n sesi ekler."
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "lSgGuwDww9i4ERjKiGjh",
+    "type": "sentence",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "İki üstün harfin üzerine yazılır."
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "iWll9MOzeIeDR4AdAO2X",
+    "type": "sentence",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "İki esre harfin altına yazılır."
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "qx8sI7h4ItbqKUAZ5ZxO",
+    "type": "sentence",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "İki ötre şapkalı vava benzer."
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "mMo30pplwMoyy0cW5SRE",
+    "type": "sentence",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Tenvinin üç çeşidi vardır."
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "RfKBtArbl07sI3Qwguan",
+    "type": "sentence",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "İki üstün ince harfi en sesiyle okutur."
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "3tbORwDacgseK6H1TnEr",
+    "type": "sentence",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "İki ötre kalın harfi un sesiyle okutur."
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  },
+  {
+    "id": "iIChJmKYpzOxqiRiDTXy",
+    "type": "sentence",
+    "topicId": "gcFCpy8CZRPdsK9J4ypD",
+    "unitId": "73oOBDP62qsU6MpsgZEv",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "İki üstünden sonra genellikle elif desteği kullanılır."
+    },
+    "createdAt": "2026-12-27T20:57:05.106Z",
+    "updatedAt": "2026-12-27T20:57:05.106Z"
+  }
+]

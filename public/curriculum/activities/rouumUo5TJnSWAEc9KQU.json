@@ -1,0 +1,372 @@
+[
+  {
+    "id": "3jbGeWX4YNF8sTczt3cm",
+    "type": "concept",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "İhlas"
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "TgJKA3benJY7Ryw1rBcD",
+    "type": "concept",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Tevhit"
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "auxjQk8ENPmGfccItUgZ",
+    "type": "concept",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Samed"
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "UlUKsEE7B8L7FcSYcgoQ",
+    "type": "concept",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Kevser"
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "FsJlFUnKNWO9Iy4CCB9B",
+    "type": "concept",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Ebter"
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "xgqUg5VWMnaZI9AX9RgX",
+    "type": "concept",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Tilavet"
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "Z0wJE0MglJPeW9Kx5CCQ",
+    "type": "concept",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Şirk"
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "I33bEkaYuGvumEzwnmX1",
+    "type": "concept",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Mahreç"
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "E244CmXFNR1wrRP16yvy",
+    "type": "concept",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Namaz"
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "4P2tFWn2meizKrxLqSF6",
+    "type": "concept",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Kurban"
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "8JJ7rpQtWMlNLdR3TwBI",
+    "type": "definition",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "İhlas",
+      "definition": "Sözlükte samimiyet, içtenlik, karşılıksız sevgi, doğruluk ve gösterişsizlik anlamına gelen temel bir ahlaki kavramdır."
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "zBHc52kzRA0Ie5VoogPZ",
+    "type": "definition",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Tevhit",
+      "definition": "Yüce Allah'ın tek ve eşsiz olduğuna inanmak, O'na hiçbir şeyi şirk koşmadan ibadeti yalnızca Allah için yapmaktır."
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "5ct5u6EOkzCAk7UP6MU3",
+    "type": "definition",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Samed",
+      "definition": "Her şeyin O'na muhtaç olduğu, ancak kendisinin hiçbir şeye muhtaç bulunmadığı anlamındaki ilahi bir sıfattır."
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "GVunCONtNoFSxBZSgJis",
+    "type": "definition",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Kevser",
+      "definition": "Sözlükte sınırsız bolluk ve maddi manevi çokluk anlamına gelirken terim olarak cennette verilecek ırmak demektir."
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "315OYdzmNdZIvPSHVJAV",
+    "type": "definition",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Ebter",
+      "definition": "Soyu kesik ve nesli devam etmeyecek anlamında müşriklerin Peygamber Efendimiz için kullandıkları haksız bir ifadedir."
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "N3JCF7CZT7I87KM3kiBF",
+    "type": "definition",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Tilavet",
+      "definition": "Kur'an-ı Kerim ayetlerini harf, hareke ve tecvit kurallarına tam olarak dikkat ederek güzel bir sesle okumaktır."
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "kApzF8C1iI3thfnuGirV",
+    "type": "definition",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Şirk",
+      "definition": "Yüce Allah'ın zatında, sıfatlarında veya ibadette O'na ortak koşmak anlamına gelen en büyük inanç yanlışlığıdır."
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "Z2e568LL4J2a4NDdvAQ4",
+    "type": "definition",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Mahreç",
+      "definition": "Kur'an harflerinin ağız ve boğaz içerisindeki çıkış yerlerini doğru tespit ederek telaffuz etme ilmidir."
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "V9QPSSWusZwLLo1K4yNU",
+    "type": "definition",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Namaz",
+      "definition": "İnsanın Yüce Allah'a yönelmesini sağlayan, tevhit inancını güçlendiren ve en temel şükür ibadetlerinden biridir."
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "kJ1JbD1bFMdWmex27ZFk",
+    "type": "definition",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Kurban",
+      "definition": "Müslümanın Allah'a olan şükür ve bağlılığını gösteren, aynı zamanda toplumsal yardımlaşmayı artıran malî bir ibadettir."
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "Rx7nngS47sFWTi9gvEiu",
+    "type": "sentence",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "İhlas suresi 112. suredir."
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "Uxvcxc61n5uJb160pCNt",
+    "type": "sentence",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "İhlas tevhit inancının özünü açıklar."
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "fox4IRMrm2yHnAChPAJA",
+    "type": "sentence",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Allah birdir ve Samed'dir."
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "fCgarv6cxaNVFLoScYy1",
+    "type": "sentence",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Allah doğmamış ve doğurmamıştır."
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "swOme5pxyA5LmsiEYUZ1",
+    "type": "sentence",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "İhlas suresi Kur'an'ın üçte birine denktir."
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "RsFFCVrkf7Pyn3XPdroC",
+    "type": "sentence",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Kevser suresi 108. suredir."
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "YSQXT8mRicyO3sR0xPsH",
+    "type": "sentence",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Kevser bolluk ve cennet ırmağıdır."
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "yKGrFldUZkKGhu5lU3uG",
+    "type": "sentence",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Namaz kılmak ve kurban kesmek emredilmiştir."
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "1KJ9kqdLxsOaqDqyHrii",
+    "type": "sentence",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Ebter soyu kesik anlamına gelir."
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  },
+  {
+    "id": "STMn8oXrODyovisjAAzH",
+    "type": "sentence",
+    "topicId": "rouumUo5TJnSWAEc9KQU",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Şirk Allah'a ortak koşmaktır."
+    },
+    "createdAt": "2026-12-27T20:57:05.214Z",
+    "updatedAt": "2026-12-27T20:57:05.214Z"
+  }
+]
