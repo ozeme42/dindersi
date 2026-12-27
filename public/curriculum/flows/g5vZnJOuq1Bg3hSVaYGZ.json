@@ -1,5 +1,12 @@
 [
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 4. Aile Hayatında Peygamberimiz",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-siyer-unite-4.pdf",
+    "provider": "direct",
+    "isPublished": true
+  },
+  {
     "type": "topicOutline",
     "title": "4. Aile Hayatında Peygamberimiz - Konu Başlıkları",
     "description": "Bu ünitede yer alan konuların bütüncül akışı:",

@@ -13,6 +13,13 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 5.Mimarimizde Dinî Motifler",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-dkab-unite-5.pdf",
+    "provider": "direct",
+    "isPublished": true
+  },
+  {
     "type": "topicOutline",
     "title": "5.Mimarimizde Dinî Motifler - Konu Başlıkları",
     "description": "Bu ünitede yer alan konuların bütüncül akışı:",

@@ -21,6 +21,13 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 2. Peygamberimizin Çevresindeki Çocuklar",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-siyer-unite-2.pdf",
+    "provider": "direct",
+    "isPublished": true
+  },
+  {
     "type": "topicOutline",
     "title": "2. Peygamberimizin Çevresindeki Çocuklar - Konu Başlıkları",
     "description": "Bu ünitede yer alan konuların bütüncül akışı:",

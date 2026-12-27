@@ -1,5 +1,12 @@
 [
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 3. Rehberim Peygamberim",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-siyer-unite-3.pdf",
+    "provider": "direct",
+    "isPublished": true
+  },
+  {
     "type": "topicOutline",
     "title": "3. Rehberim Peygamberim - Konu Başlıkları",
     "description": "Bu ünitede yer alan konuların bütüncül akışı:",

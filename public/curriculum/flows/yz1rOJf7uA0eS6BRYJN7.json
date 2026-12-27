@@ -59,6 +59,13 @@
     "description": "Sevgili Peygamberimiz Hz. Muhammed’in (sav) doğduğu ve büyüdüğü çevre, ailesi ve yakınları belirli kişi, yer ve olaylardan oluşur."
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 1. Çocukluk Yıllarında Peygamberimiz",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-siyer-unite-1.pdf",
+    "provider": "direct",
+    "isPublished": true
+  },
+  {
     "items": [
       {
         "number": 1,
