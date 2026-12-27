@@ -8,5 +8,24 @@
     "Şam yolculuğunda Rahip Bahira, onda peygamberlik alametleri gördü ve amcasını onu koruması için uyardı.",
     "Peygamberimiz, çocukluk yıllarından itibaren sakin, dürüst, güvenilir, adaletli, merhametli ve vefalı bir kişiliğe sahipti.",
     "Cahiliye adetlerinden uzak durmuş, ailesine ve çevresine karşı her zaman saygılı ve uyumlu olmuştur."
-  ]
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Hz. Amine",
+      "definition": "Peygamberimizin annesi olan Hz. Âmine, oğlu altı yaşındayken vefat etmiştir."
+    },
+    {
+      "concept": "Rahip Bahira",
+      "definition": "Peygamberimiz henüz çocukken amcası Ebu Talib'le Şam'a giderken kendisini tanıyıp peygamberlik işaretlerini gören Hristiyan din adamına Rahip Bahira denir."
+    },
+    {
+      "concept": "Ebu Talib",
+      "definition": "Peygamberimizin amcası olan Ebu Talib, dedesi Abdülmuttalib'in vefatından sonra onu himayesine almış ve peygamberliği boyunca korumuştur."
+    },
+    {
+      "concept": "Şam",
+      "definition": "Ticaret yolları üzerinde bulunan, Peygamberimizin gençliğinde kervanlarla gittiği ve Rahip Bahira ile karşılaştığı tarihi Suriye şehridir."
+    }
+  ],
+  "updatedAt": "2026-12-27T20:21:03.594Z"
 }

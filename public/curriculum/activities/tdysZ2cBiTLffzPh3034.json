@@ -5,7 +5,7 @@
     "type": "definition",
     "content": {
       "term": "Alak Suresi",
-      "definition": "İlk vahiy"
+      "definition": "Kur'an'ın ilk inen suresi olup Peygamberimize Hira Mağarası'nda gelen ilk beş ayetinde okuma ve Allah'ın adıyla okumayı emreder."
     },
     "unitId": "dtuuPHngOY7wTmbxRSzs",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
@@ -62,7 +62,7 @@
     "unitId": "dtuuPHngOY7wTmbxRSzs",
     "topicId": "tdysZ2cBiTLffzPh3034",
     "content": {
-      "definition": "Vahiy meleğidir.",
+      "definition": "Allah ile peygamberler arasında elçilik yapan, ilahi emir ve ayetleri getirmekle görevli vahiy meleğidir.",
       "term": "Cebrail"
     },
     "courseId": "XboyC5jGWhYxh8RHYtrC",
@@ -106,7 +106,7 @@
     "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "term": "Tebliğ",
-      "definition": "Peygamberlerin Allah'tan aldıkları ilahi buyrukları insanlara eksiksiz bildirmesi"
+      "definition": "Peygamberlerin Allah'tan aldıkları vahyi insanlara eksiksiz ve doğru bir şekilde iletmesine tebliğ denir."
     },
     "topicId": "tdysZ2cBiTLffzPh3034",
     "type": "definition",
@@ -132,7 +132,7 @@
     "createdAt": "2026-09-14T15:43:59.774Z",
     "type": "definition",
     "content": {
-      "definition": "İlk vahyin geldiği yer",
+      "definition": "Mekke yakınlarındaki Nur Dağı'nda bulunan, Peygamberimizin ibadet ve tefekkür için çekildiği ve ilk vahyin geldiği mağaraya Hira Mağarası denir.",
       "term": "Hira Mağarası"
     }
   },

@@ -26,7 +26,7 @@
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "createdAt": "2025-07-09T03:15:55.757Z",
     "content": {
-      "definition": "Kâbe'yi yıkmak isteyen Yemen Valisi",
+      "definition": "Kâbe'yi yıkmak amacıyla fillerden oluşan bir orduyla Mekke'ye gelen Yemen valisine Ebrehe denir.",
       "term": "Ebrehe"
     },
     "type": "definition",
@@ -59,7 +59,7 @@
     "id": "BjdZ4LubYgoC16MYvyaC",
     "createdAt": "2025-07-09T03:15:55.757Z",
     "content": {
-      "definition": "Ebrehe'nin Kâbe'yi yıkmak için fillerle saldırdığı olay",
+      "definition": "Yemen valisi Ebrehe'nin fillerle Kâbe'yi yıkmaya gelmesi ve ordusunun Allah tarafından bozguna uğratılması olayına Fil Vakası denir.",
       "term": "Fil Vakası"
     },
     "unitId": "yz1rOJf7uA0eS6BRYJN7",
@@ -108,7 +108,7 @@
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "unitId": "yz1rOJf7uA0eS6BRYJN7",
     "content": {
-      "definition": "Hz. Muhammed'in peygamberliğinden önceki dönem",
+      "definition": "Peygamberimizin peygamberliğinden önce Arap toplumunda putperestliğin, haksızlıkların ve kabile taassubunun yaygın olduğu döneme Cahiliye Dönemi denir.",
       "term": "Cahiliye Dönemi"
     },
     "createdAt": "2025-07-09T03:15:55.757Z"
@@ -129,7 +129,7 @@
     "createdAt": "2025-07-09T03:15:55.757Z",
     "content": {
       "term": "Kâbe",
-      "definition": "Müslümanların kıblesi olan, Mekke'de bulunan kutsal yapı"
+      "definition": "Mekke'de bulunan, Müslümanların kıblesi olan ve Hz. İbrahim ile oğlu Hz. İsmail tarafından inşa edilen kutsal yapıya Kâbe denir."
     },
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "type": "definition",
@@ -151,8 +151,8 @@
     "id": "QOkLMLaCCDsWKrBw3xC2",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
-      "term": "Hicaz",
-      "definition": "Peygamberimizin çocukluk yıllarının geçtiği bölge"
+      "term": "Hicaz Bölgesi",
+      "definition": "Mekke ve Medine'nin de içinde bulunduğu, Arap Yarımadası'nın batısındaki kutsal toprakları kapsayan bölgeye Hicaz Bölgesi denir."
     },
     "topicId": "H3jmr9SzfiEk77swWSlj",
     "type": "definition",
@@ -211,8 +211,8 @@
     "createdAt": "2025-07-09T03:15:55.757Z",
     "unitId": "yz1rOJf7uA0eS6BRYJN7",
     "content": {
-      "definition": "Hz. Hacer ve oğlu Hz. İsmail'e Allah tarafından verilen su kaynağı",
-      "term": "Zemzem"
+      "definition": "Mekke'de Kâbe'nin yanında bulunan, Allah tarafından Hz. Hacer ile oğlu Hz. İsmail'e verilen kutsal su kaynağına Zemzem Kuyusu denir.",
+      "term": "Zemzem Kuyusu"
     }
   },
   {
@@ -232,7 +232,7 @@
     "unitId": "yz1rOJf7uA0eS6BRYJN7",
     "topicId": "H3jmr9SzfiEk77swWSlj",
     "content": {
-      "definition": "İnsanların cansız varlıklara tapması",
+      "definition": "İnsanların kendi elleriyle yaptığı cansız varlıklara ve putlara ilah gibi tapmasına putperestlik denir.",
       "term": "Putperestlik"
     },
     "courseId": "OgnmTvY8rxVpEIP45iq4",
@@ -275,7 +275,7 @@
     "id": "ub7WqGhIy8f750xNe9D5",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
-      "definition": "Peygamberimizin doğduğu şehir ve Kâbe'nin bulunduğu yer",
+      "definition": "Peygamberimiz Hz. Muhammed'in doğduğu, Kâbe'nin bulunduğu ve Hicaz bölgesinin en önemli şehridir.",
       "term": "Mekke"
     },
     "topicId": "H3jmr9SzfiEk77swWSlj",
@@ -297,7 +297,7 @@
   {
     "id": "vTPcKcv26UQmr53J7PN7",
     "content": {
-      "definition": "Savaşmanın yasak olduğu aylar",
+      "definition": "İslam'da savaşmanın yasak olduğu, güvenliğin kutsal sayıldığı Zilkade, Zilhicce, Muharrem ve Recep aylarına haram aylar denir.",
       "term": "Haram aylar"
     },
     "type": "definition",
@@ -359,7 +359,7 @@
     "topicId": "H3jmr9SzfiEk77swWSlj",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
-      "definition": "Hz. İbrahim'in dinine inen ve putperestliği reddeden kişilerin inancı",
+      "definition": "Hz. İbrahim'in tevhit inancını benimseyip putperestlikten uzaklaşan kimselerin inancına haniflik denir.",
       "term": "Haniflik"
     },
     "type": "definition"

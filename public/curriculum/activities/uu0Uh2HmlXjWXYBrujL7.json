@@ -3,7 +3,7 @@
     "id": "5hFjnkyOHKtV9OGtT4TE",
     "content": {
       "term": "Mevlit",
-      "definition": "Doğum, ölüm gibi özel günlerde okutulan dua programı nedir?"
+      "definition": "Doğum, ölüm gibi özel günlerde okutulan ve Peygamberimizin doğumunu anlatan dua programına mevlit denir."
     },
     "unitId": "bYhBIoJ6Fe9QnpweyMtk",
     "createdAt": "2026-01-02T15:31:50.883Z",
@@ -19,7 +19,7 @@
     "courseId": "r5TWTCIlp018sP37lPL3",
     "unitId": "bYhBIoJ6Fe9QnpweyMtk",
     "content": {
-      "definition": "Ramazan ayında minareler arasına asılan ışıklı yazılar nedir?",
+      "definition": "Ramazan ayında minareler arasına asılan ışıklı yazılara mahya denir.",
       "term": "Mahya"
     }
   },
@@ -115,7 +115,7 @@
     "id": "NuMk62u5sfEl8AGx1v3B",
     "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
-      "definition": "Hz. Peygamber’in aile fertlerine verilen isim nedir?",
+      "definition": "Hz. Peygamber'in aile fertlerine verilen isme Ehlibeyt denir.",
       "term": "Ehlibeyt"
     },
     "unitId": "bYhBIoJ6Fe9QnpweyMtk",
@@ -140,7 +140,7 @@
     "topicId": "uu0Uh2HmlXjWXYBrujL7",
     "content": {
       "term": "Gelenek",
-      "definition": "Toplumun benimsediği, yazılı olmayan kurallara ne denir?"
+      "definition": "Toplumun benimsediği, yazılı olmayan ve kuşaktan kuşağa aktarılan kurallara gelenek denir."
     },
     "unitId": "bYhBIoJ6Fe9QnpweyMtk",
     "courseId": "r5TWTCIlp018sP37lPL3",
@@ -152,7 +152,7 @@
     "courseId": "r5TWTCIlp018sP37lPL3",
     "topicId": "uu0Uh2HmlXjWXYBrujL7",
     "content": {
-      "definition": "Vefat eden yakınlarına başsağlığı dilemeye ne ad verilir?",
+      "definition": "Vefat eden birinin yakınlarına başsağlığı dilemek ve acılarını paylaşmak için yapılan ziyarete taziye denir.",
       "term": "Taziye"
     },
     "type": "definition",
@@ -216,7 +216,7 @@
   {
     "id": "c9KTbdH8gWq2t6uVfL2z",
     "content": {
-      "definition": "Alan ve verenin bilinmediği yardımlaşma alanı nedir?",
+      "definition": "İhtiyaç sahiplerinin alabilmesi için bağışların bırakıldığı, alan ve verenin bilinmediği yardımlaşma alanına sadaka taşı denir.",
       "term": "Sadaka taşı"
     },
     "courseId": "r5TWTCIlp018sP37lPL3",
@@ -243,7 +243,7 @@
     "unitId": "bYhBIoJ6Fe9QnpweyMtk",
     "content": {
       "term": "Vakıf",
-      "definition": "Allah rızası için toplum yararına ayrılan mal varlığına ne denir?"
+      "definition": "Allah rızası için toplum yararına ayrılan ve kalıcı hizmet sunan mal varlığına vakıf denir."
     },
     "type": "definition",
     "createdAt": "2026-01-02T15:31:50.883Z"
@@ -273,7 +273,7 @@
   {
     "id": "ngD1Ai7B3CUcgix58hFX",
     "content": {
-      "definition": "Borçluların hesaplarının kapatıldığı deftere ne denir?",
+      "definition": "Ramazan ayında zenginlerin borçluların hesaplarını ödediği, borçların kapatıldığı deftere zimem defteri denir.",
       "term": "Zimem defteri"
     },
     "courseId": "r5TWTCIlp018sP37lPL3",
@@ -290,7 +290,7 @@
     "type": "definition",
     "createdAt": "2026-01-02T15:31:50.883Z",
     "content": {
-      "definition": "Muharrem ayında yapılan özel tatlıya ne denir?",
+      "definition": "Muharrem ayının onuncu gününde yapılan ve geleneksel olarak pişirilen özel tatlıya aşure denir.",
       "term": "Aşure"
     }
   },
@@ -313,7 +313,7 @@
     "type": "definition",
     "content": {
       "term": "Diş kirası",
-      "definition": "İftar davetlerinde misafirlere verilen hediye nedir?"
+      "definition": "Ramazan ayında iftar davetlerinde misafirlere verilen hediye ve ikrama diş kirası denir."
     },
     "courseId": "r5TWTCIlp018sP37lPL3"
   },

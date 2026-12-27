@@ -7,5 +7,24 @@
     "Oruç, beden sağlığımız için faydalıdır; hücreleri yeniler ve beslenme düzenimizi iyileştirir.",
     "Oruç, insanı manevi yönden temizler ve Allah'ın rızasını kazanmaya vesile olur.",
     "Teravih namazı gibi ibadetlerle toplumsal birlik ve beraberliğe katkıda bulunur."
-  ]
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Oruç",
+      "definition": "Ramazan ayında imsaktan güneşin batışına kadar yemek, içmek ve diğer orucu bozan şeylerden Allah rızası için uzak durmaya oruç denir."
+    },
+    {
+      "concept": "Mukabele",
+      "definition": "Ramazan ayında camilerde Kur'an-ı Kerim'in karşılıklı okunması uygulamasına mukabele denir."
+    },
+    {
+      "concept": "Teravih",
+      "definition": "Ramazan ayında yatsı namazından sonra cemaatle kılınan sünnet namazına teravih denir."
+    },
+    {
+      "concept": "İftar",
+      "definition": "Ramazan ayında oruç tutan Müslümanların akşam ezanı vakti oruçlarını açtıkları öğüne iftar denir."
+    }
+  ],
+  "updatedAt": "2026-12-27T20:21:03.594Z"
 }

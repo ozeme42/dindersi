@@ -10,5 +10,24 @@
     "Hz. Peygamber, gençlerin yaşından ziyade liderlik kabiliyetlerine önem vererek Üsame bin Zeyd gibi gençlere ordu komutanlığı gibi önemli görevler vermiştir.",
     "Genç sahabeler, Hz. Peygamber'in söz ve davranışlarını titizlikle gözlemleyip kendi hayatlarına aktararak İslam'ın yayılmasına katkıda bulunmuşlardır.",
     "Nesîbe (ra) gibi hanım sahabeler de İslam mücadelesinde cesaretle yer almış, Uhud Savaşı'nda Hz. Peygamber'i korumak için yaralar almışlardır."
-  ]
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Komutan",
+      "definition": "Bir askerî birliği yönlendiren, askerlerin başındaki yetkili kişiye komutan denir; sahabilerden birçoğu İslam ordularında komutanlık yapmıştır."
+    },
+    {
+      "concept": "Necaşi",
+      "definition": "Habeşistan'ın adil hükümdarı olup Müslümanların ilk hicretinde onlara kucak açan ve İslam'ı kabul eden krala Necaşi denir."
+    },
+    {
+      "concept": "Musab",
+      "definition": "Musab bin Umeyr; İslam'ı ilk kabul eden gençlerden biri olup Medine'ye ilk öğretmen olarak gönderilen ve Uhud'da şehit olan sahabidir."
+    },
+    {
+      "concept": "Cahiliye",
+      "definition": "İslam'dan önceki Arap toplumunda putperestliğin, kabile taassubunun ve haksızlıkların yaygın olduğu döneme Cahiliye denir."
+    }
+  ],
+  "updatedAt": "2026-12-27T20:21:03.594Z"
 }

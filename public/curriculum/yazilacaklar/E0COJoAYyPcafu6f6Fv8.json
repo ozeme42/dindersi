@@ -14,7 +14,7 @@
   ],
   "conceptDefinitions": [
     {
-      "definition": "Müşriklerle yapılan ilk savaş",
+      "definition": "Hicretin 2. yılında Mekkeli müşriklerle Medineli Müslümanlar arasında yapılan ve Müslümanların ilk zaferiyle sonuçlanan ilk büyük savaştır.",
       "concept": "Bedir Savaşı"
     },
     {
@@ -27,7 +27,7 @@
     },
     {
       "concept": "Veda Haccı",
-      "definition": "Peygamberimizin ilk ve son haccına verilen isim"
+      "definition": "Peygamberimizin hicretin 10. yılında yaptığı ilk ve son hacca Veda Haccı denir."
     },
     {
       "concept": "Mescid-i Nebevi",
@@ -35,14 +35,14 @@
     },
     {
       "concept": "Kadir Gecesi",
-      "definition": "Ramazan ayında bulunan ve bin aydan daha hayırlı olan gece"
+      "definition": "Ramazan ayında bulunan, Kur'an'ın indirilmeye başlandığı ve bin aydan daha hayırlı olduğu bildirilen geceye Kadir Gecesi denir."
     },
     {
-      "definition": "İlk vahyin geldiği mağara",
-      "concept": "Hira"
+      "definition": "Mekke yakınlarındaki Nur Dağı'nda bulunan, Peygamberimizin ibadet ve tefekkür için çekildiği ve ilk vahyin geldiği mağaraya Hira Mağarası denir.",
+      "concept": "Hira Mağarası"
     },
     {
-      "definition": "Hz.Hatice, Zeyd bin Harise, Hz.Ali, Hz.Ebubekir, Osman bin Affan, Zü­beyr bin Avvam ve Sad bin Ebu Vakkas",
+      "definition": "Peygamberimize ilk vahyin ardından iman eden Hz. Hatice, Hz. Ebubekir, Hz. Ali, Zeyd bin Harise, Osman bin Affan, Zübeyr bin Avvam ve Sa'd bin Ebu Vakkas gibi kimselere ilk inananlar denir.",
       "concept": "İlk inananlar"
     },
     {
@@ -50,35 +50,35 @@
       "definition": "Medinelilerin müslüman olup söz verdiği yer."
     },
     {
-      "definition": "Peygamberimizin amcasının oğlu",
+      "definition": "Peygamberimizin amcası Ebu Talib'in oğlu olup İslam'ı ilk kabul edenlerdendir; Necaşi'nin huzurunda Müslümanların temsilcisi olarak konuşmuş ve şehit olmuştur.",
       "concept": "Cafer bin Ebu Talib"
     },
     {
-      "definition": "Medine’de yaşayan müşrik Araplar ve Yahudilerle yapılan antlaşma",
+      "definition": "Peygamberimizin hicretten sonra Medine'de yaşayan Müslümanlar, Yahudiler ve müşrik Araplar arasında hak ve görevleri belirlemek için yaptığı antlaşmaya Medine Vesikası denir.",
       "concept": "Medine Vesikası"
     },
     {
       "concept": "Kâbe",
-      "definition": "Mekke'de bulunan Müslümanların kutsal yapısı"
+      "definition": "Mekke'de bulunan, Müslümanların kıblesi olan ve Hz. İbrahim ile oğlu Hz. İsmail tarafından inşa edilen kutsal yapıya Kâbe denir."
     },
     {
       "concept": "Medine",
-      "definition": "Hz. Muhammed'in hicret ettiği şehir"
+      "definition": "Peygamberimizin hicret ederek yerleştiği, İslam devletinin başkenti olan kutsal şehre Medine denir."
     },
     {
       "concept": "Hanif",
-      "definition": "Tevhit inancına sahip kimseler"
+      "definition": "Hz. İbrahim'in tevhit inancına bağlı olan ve putperestlikten uzaklaşarak tek Allah'a inanan kimselere hanif denir."
     },
     {
       "definition": "Peygamberimizin İslam'a davet için devletlere gönderdiği mektuplar.",
       "concept": "Davet mektupları"
     },
     {
-      "definition": "Düşünme, derin düşünme",
+      "definition": "İnsanın yaratılış, evren ve Allah'ın ayetleri üzerinde derinlemesine düşünüp ibret almasına tefekkür denir.",
       "concept": "Tefekkür"
     },
     {
-      "definition": "İlk Hicret",
+      "definition": "Mekke'de baskı altındaki Müslümanların ilk hicret ederek sığındıkları, bugünkü Etiyopya topraklarında bulunan ülkedir.",
       "concept": "Habeşistan"
     },
     {
@@ -90,19 +90,19 @@
       "definition": "Müşriklerle yapılan barış anlaşması."
     },
     {
-      "definition": "Göç etmek",
+      "definition": "Peygamberimizin ve Mekkeli Müslümanların baskılar nedeniyle 622 yılında Mekke'den Medine'ye göç etmesi olayıdır.",
       "concept": "Hicret"
     },
     {
       "concept": "Cebrail",
-      "definition": "Vahiy getiren melek"
+      "definition": "Allah'ın emir ve vahiylerini peygamberlere ulaştırmakla görevli olan dört büyük melekten biri olan vahiy meleğidir."
     },
     {
       "concept": "İlk vahiy",
-      "definition": "Alak Suresi 1-5 ayetler"
+      "definition": "Peygamberimize Hira Mağarası'nda Cebrail aracılığıyla gelen ve Alak suresinin ilk beş ayetini oluşturan ilahi mesajdır."
     },
     {
-      "definition": "Hz. Hatice ve Ebu Talib'in vefat ettiği yıl",
+      "definition": "Peygamberimizin amcası Ebu Talib ile eşi Hz. Hatice'nin vefat ettiği ve Mekkeli müşriklerin baskılarının arttığı yıla Hüzün Yılı denir.",
       "concept": "Hüzün Yılı"
     },
     {
@@ -110,40 +110,49 @@
       "definition": "Mescid-i Nebevi'de bulunan eğitim verilen bölüm."
     },
     {
-      "definition": "İslama evini açan sahabi",
-      "concept": "Erkam bin Ebülerkam"
+      "definition": "İslam'ı ilk kabul eden sahabilerden olup evini Müslümanların ilk eğitim merkezi olarak açan genç sahabiye Erkam bin Ebilerkam denir.",
+      "concept": "Erkam bin Ebilerkam"
     },
     {
       "concept": "Tevhit",
-      "definition": "Allah'ın bir ve tek olduğuna inanmak"
+      "definition": "Yüce Allah'ın bir ve tek olduğuna, O'nun eşi ve benzeri bulunmadığına inanmaya tevhit denir."
     },
     {
-      "definition": "Mekkeli müslümanlar",
+      "definition": "Mekke'den Medine'ye hicret eden Müslümanlara muhacir denir.",
       "concept": "Muhacir"
     },
     {
       "concept": "Veda Hutbesi",
-      "definition": "Hac sırasında yaptığı konuşma"
+      "definition": "Peygamberimizin Hac sırasında Arafat'ta yüz binden fazla Müslümana hitaben yaptığı; insan hakları, kardeşlik ve emanet gibi ilkeleri vurgulayan son hutbesidir."
     },
     {
       "concept": "Ensar",
-      "definition": "Medineli Müslümanlar"
+      "definition": "Medine'ye hicret eden Mekkeli Müslümanlara yardım eden, onları evlerine alıp mallarını paylaşan Medineli Müslümanlara ensar denir."
     },
     {
       "concept": "Darülerkâm",
-      "definition": "İslamın ilkokulu"
+      "definition": "Erkam bin Ebilerkam'ın evi olup Peygamberimizin ve ilk Müslümanların gizlice toplanıp Kur'an öğrendikleri ilk eğitim merkezine Darülerkam denir."
     },
     {
       "concept": "Hendek Savaşı",
-      "definition": "Üçüncü büyük savaş"
+      "definition": "Medine'nin etrafına hendek kazılarak müşrik ordusuna karşı savunma yapılan, hicretin 5. yılında gerçekleşen üçüncü büyük savaştır."
     },
     {
       "concept": "Uhud Savaşı",
-      "definition": "İkinci büyük savaş"
+      "definition": "Hicretin 3. yılında Mekkeli müşriklerle yapılan ve okçuların yerlerini terk etmesi yüzünden Müslümanların büyük kayıp verdiği ikinci büyük savaştır."
     },
     {
       "concept": "Mescid-i Nebevi",
-      "definition": "Hz. Muhammed (s.a.v.) tarafından Medine'de inşa ettirilen mescit"
+      "definition": "Peygamberimizin Medine'ye hicret ettikten sonra inşa ettirdiği ve yanında eğitim yapılan Suffe'nin de bulunduğu kutsal mescide Mescid-i Nebevi denir."
+    },
+    {
+      "concept": "Kâbe Hakemliği",
+      "definition": "Peygamberliğinden önce, Kâbe'nin onarımı sırasında Hacerülesved'in yerine konulması konusunda kabileler arasındaki anlaşmazlığı Hz. Muhammed'in çözmesi olayına Kâbe Hakemliği denir."
+    },
+    {
+      "concept": "Alak suresi",
+      "definition": "Alak suresi, Kur'an'ın ilk inen suresidir; ilk beş ayetinde Peygamberimize Hira Mağarası'nda okuma ve Allah'ın adıyla okumayı emreder."
     }
-  ]
+  ],
+  "updatedAt": "2026-12-27T20:21:03.594Z"
 }

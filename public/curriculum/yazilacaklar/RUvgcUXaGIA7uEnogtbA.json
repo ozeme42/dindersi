@@ -7,5 +7,20 @@
     "Süleyman Çelebi'nin 'Vesiletü'n-Necat'ı (Mevlit) ve Hoca Ahmet Yesevi, Yunus Emre, Mevlana gibi şahsiyetlerin eserleri dinî edebiyatımızın önemli örneklerindendir.",
     "İstiklal Marşı gibi önemli eserlerde bile 'Hakk'a tapan millet', 'şüheda', 'mabed' gibi dinî ögeler bulunmaktadır.",
     "Dinî motifler, öykü, roman, deneme, şiir gibi yazılı edebiyat türlerinin yanı sıra atasözü, deyim, masal ve destan gibi sözlü edebiyat ürünlerinde de sıkça görülür."
-  ]
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Din",
+      "definition": "Yüce Allah tarafından insanlara gönderilen, onları dünya ve ahiret mutluluğuna yönlendiren inanç, ibadet ve ahlak kurallarının bütününe din denir."
+    },
+    {
+      "concept": "İstiklal Marşı",
+      "definition": "İstiklal Marşı, Milli Mücadele döneminde Mehmet Akif Ersoy tarafından yazılan ve Türkiye Cumhuriyeti'nin milli marşı olarak kabul edilen eserdir."
+    },
+    {
+      "concept": "Süleyman Çelebi",
+      "definition": "Peygamberimizin doğumunu anlatan mevlit eserini yazan Osmanlı dönemi Türk şairidir."
+    }
+  ],
+  "updatedAt": "2026-12-27T20:21:03.594Z"
 }

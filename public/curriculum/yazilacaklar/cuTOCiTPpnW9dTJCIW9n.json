@@ -47,11 +47,15 @@
       "concept": "Nafile İbadet"
     },
     {
-      "concept": "Fıtır Sadakası (Fitre)",
+      "concept": "Fıtır Sadakası",
       "definition": "Ramazan ayında ihtiyaç sahiplerine verilen, vacip hükmündeki mali bir ibadettir."
+    },
+    {
+      "concept": "Teravih Namazı",
+      "definition": "Ramazan ayına özel olarak yatsı ile vitir arasında kılınan, cemaatle veya tek başına eda edilebilen sünnet kılınışlı gece ibadeti."
     }
   ],
-  "updatedAt": "2026-11-29T17:22:58.421Z",
+  "updatedAt": "2026-12-27T20:21:03.594Z",
   "notes": [
     "[BAŞLIK] MÜKELLEF VE SORUMLULUK",
     "1. Akıl sağlığı yerinde ve ergenlik çağına ulaşmış her Müslüman mükelleftir.",

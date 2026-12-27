@@ -11,31 +11,32 @@
   "conceptDefinitions": [
     {
       "concept": "Hz. Hatice",
-      "definition": "Peygamberimizin ilk eşi"
+      "definition": "Peygamberimizin ilk eşi olan, onu himaye edip İslam'ı ilk kabul eden ve Peygamberimize büyük destek veren hanım sahabidir."
     },
     {
       "concept": "Nezaket",
-      "definition": "Başkalarına karşı saygılı ve kibar davranma"
+      "definition": "Başkalarına karşı saygılı, kibar, ölçülü ve incelikli davranmaya nezaket denir."
     },
     {
       "concept": "Nikah",
-      "definition": "Evlilik bağı kurma"
+      "definition": "Bir kadın ve erkeğin İslam'a uygun şartlarla evlilik bağı kurmasını sağlayan akde nikah denir."
     },
     {
       "concept": "Sorumluluk",
-      "definition": "Üstlenilen görevi yerine getirme yükümlülüğü"
+      "definition": "Üstlenilen bir görevi yerine getirme ve sonuçlarını üstlenme yükümlülüğüne sorumluluk denir."
     },
     {
-      "definition": "Bireylerin sevgi, saygı ve güven temelinde bir araya geldiği topluluk",
+      "definition": "Bireylerin sevgi, saygı, güven ve karşılıklı sorumluluk temelinde bir araya geldiği en temel topluluk birimine aile denir.",
       "concept": "Aile"
     },
     {
       "concept": "Vefa",
-      "definition": "Sevgi ve dostluk bağını sürdürme"
+      "definition": "Sevgi, dostluk ve sözleşmelerde karşı tarafa bağlı kalma, verilen sözü tutma ve iyiliği unutmama anlamına gelen ahlaki erdemdir."
     },
     {
       "concept": "Hz. Aişe",
-      "definition": "Peygamberimizin Hz. Hatice'den sonraki eşi"
+      "definition": "Peygamberimizin Hz. Hatice'nin vefatından sonra evlendiği, İslam ilim ve hadis tarihinde önemli yeri olan hanım sahabidir."
     }
-  ]
+  ],
+  "updatedAt": "2026-12-27T20:21:27.914Z"
 }

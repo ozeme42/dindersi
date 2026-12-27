@@ -2,15 +2,15 @@
   "conceptDefinitions": [
     {
       "concept": "Tevhit",
-      "definition": "Allah'ın bir ve tek olduğuna, eşi ve benzerinin olmadığına inanmak"
+      "definition": "Yüce Allah'ın bir ve tek olduğuna, O'nun eşi ve benzeri bulunmadığına inanmaya tevhit denir."
     },
     {
-      "definition": "Allah'ın yarattığı tüm varlıkların ve olayların tamamı",
+      "definition": "Yüce Allah'ın yarattığı tüm varlıkların ve olayların tamamına kâinat denir.",
       "concept": "Kâinat"
     },
     {
       "concept": "Kur'an-ı Kerim",
-      "definition": "Allah'ın sözlerini içeren kutsal kitap"
+      "definition": "Allah'ın Hz. Muhammed'e (s.a.v.) vahiy yoluyla indirdiği ve insanlığa ebedî bir rehber olan kutsal kitaba Kur'an-ı Kerim denir."
     },
     {
       "definition": "Hiçbir şeyi ortak koşmadan sadece Allah için yapılan kulluk görevi.",
@@ -30,7 +30,7 @@
     },
     {
       "concept": "Şirk",
-      "definition": "Allah'a inanmakla birlikte başka varlıkları da tanrı kabul etmek"
+      "definition": "Yüce Allah'ın birliğine inanmayıp O'na başka varlıkları ortak koşmaya ve O'nun dışında ilahlar edinmeye şirk denir."
     },
     {
       "definition": "Allah'a istek ve dileklerimizi iletmek için yaptığımız yalvarış.",
@@ -42,11 +42,11 @@
     },
     {
       "concept": "(cc)",
-      "definition": "\"Yüceler Yücesi\""
+      "definition": "Allah'ın 'celle celâlühû' ifadesinin kısaltması olup 'Yüceler Yücesi' anlamına gelen saygı ifadesine (cc) denir."
     },
     {
       "concept": "Allah",
-      "definition": "Evrendeki her şeyin yaratıcısı ve sahibi"
+      "definition": "Evrendeki her şeyin yaratıcısı, sahibi ve tek ilahı olan Yüce Zat'a Allah denir."
     },
     {
       "concept": "Celle Celâluhû (cc)",
@@ -61,5 +61,6 @@
     "İnsan, akılla donatılmış, diğer varlıklardan üstün ve mükemmel bir yapıda yaratılmıştır.",
     "Tevhit inancı, Allah'ın bir ve tek olduğuna, eşi ve benzeri bulunmadığına, O'na hiçbir şeyin ortak koşulamayacağına inanmaktır.",
     "Tevhit, İslam dininin temel inanç esasıdır ve Müslümanların hayat tarzını belirleyen merkezi bir unsurdur."
-  ]
+  ],
+  "updatedAt": "2026-12-27T20:21:27.914Z"
 }

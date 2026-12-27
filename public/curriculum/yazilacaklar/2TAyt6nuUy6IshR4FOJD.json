@@ -2,51 +2,75 @@
   "conceptDefinitions": [
     {
       "concept": "Kutsal Kitap",
-      "definition": "Vahiylerin yazılı hali"
+      "definition": "Allah'ın peygamberleri aracılığıyla gönderdiği vahiylerin yazılı hâline kutsal kitap denir."
     },
     {
       "concept": "Vahiy",
-      "definition": "Allah'ın peygamberlerine iletmiş olduğu mesaj"
+      "definition": "Yüce Allah'ın peygamberlerine iletmek istediği mesaj ve buyruklarına vahiy denir."
     },
     {
-      "definition": "Bir mesajı iletme",
+      "definition": "Peygamberlerin Allah'tan aldıkları vahyi insanlara eksiksiz ve doğru bir şekilde iletmesine tebliğ denir.",
       "concept": "Tebliğ"
     },
     {
-      "definition": "Doğruluğuna inanılan şey",
+      "definition": "Bir kimsenin doğruluğunu kabul edip gönülden bağlandığı şeye inanç denir.",
       "concept": "İnanç"
     },
     {
       "concept": "Meal",
-      "definition": "Kuran- Kerim'in Türkçe anlamı"
+      "definition": "Kur'an-ı Kerim'in Arapça metninin başka bir dile çevrilerek anlamının aktarıldığı metne meal denir."
     },
     {
       "concept": "Kıssa",
-      "definition": "Kur’an-ı Kerim’deki geçmiş peygamberler ve milletlerle ilgili ibretli ve tarihî olaylar"
+      "definition": "Kur'an-ı Kerim'de geçmiş peygamberlerin ve milletlerin yaşadıklarından ibret almak için anlatılan tarihî olaylara kıssa denir."
     },
     {
-      "definition": "Doğru ve yanlış davranışlar bütünü",
+      "definition": "İnsanın doğru ile yanlış davranışlarını belirleyen ve toplum içinde nasıl davranması gerektiğini gösteren davranışlar bütününe ahlak denir.",
       "concept": "Ahlak"
     },
     {
       "concept": "İlahi Mesaj",
-      "definition": "Allah'tan gelen mesaj"
+      "definition": "Yüce Allah'ın peygamberleri aracılığıyla insanlara gönderdiği mesaj ve buyruklara ilahi mesaj denir."
     },
     {
-      "definition": "Peygamberlik",
+      "definition": "Peygamberlik görevine ve peygamberlerin Allah tarafından seçilmişliğine nübüvvet denir.",
       "concept": "Nübüvvet"
     },
     {
-      "definition": "Allah'ın sözleri",
+      "definition": "Kur'an-ı Kerim'i oluşturan, surelerin içinde yer alan Allah'ın sözlerinden her birine ayet denir.",
       "concept": "Ayet"
     },
     {
-      "definition": "Allah'ın elçisi",
+      "definition": "Allah'ın emir ve buyruklarını insanlara iletmek üzere seçtiği, kendisine vahiy gönderilen elçiye peygamber denir.",
       "concept": "Peygamber"
     },
     {
-      "definition": "Peygamberlik görevi",
+      "definition": "Peygamberlik görevi ve Allah'ın mesajını insanlara ulaştırma görevine risalet denir.",
       "concept": "Risalet"
+    },
+    {
+      "concept": "Ahiret",
+      "definition": "Dünya hayatının sona ermesiyle başlayan ve sonsuza kadar süren ebedî hayata ahiret denir."
+    },
+    {
+      "concept": "Kur'an-ı Kerim",
+      "definition": "Allah'ın Hz. Muhammed'e (s.a.v.) vahiy yoluyla indirdiği ve insanlığa ebedî bir rehber olan kutsal kitaba Kur'an-ı Kerim denir."
+    },
+    {
+      "concept": "İnsan",
+      "definition": "Allah'ın akıl ve irade vererek yarattığı, dinî sorumluluk taşıyan ve imtihan için dünyaya gönderilen varlığa insan denir."
+    },
+    {
+      "concept": "İbadet",
+      "definition": "İnsanın Allah'a kulluk bilinciyle yaptığı, O'nun rızasını kazanmayı amaçlayan söz ve davranışların tamamına ibadet denir."
+    },
+    {
+      "concept": "Allah",
+      "definition": "Evrendeki her şeyin yaratıcısı, sahibi ve tek ilahı olan Yüce Zat'a Allah denir."
+    },
+    {
+      "concept": "Dünya",
+      "definition": "İnsanın imtihan olunduğu, geçici olan ve ahiret hayatına hazırlık yapılan yeryüzü hayatına dünya denir."
     }
   ],
   "notes": [
@@ -60,5 +84,6 @@
     "Her peygamberin öne çıkan farklı özellikleri vardır (Hz. İbrahim'in teslimiyeti, Hz. Yusuf'un iffeti gibi).",
     "Peygamberler toplumsal sorunların çözümü için çaba göstermişlerdir.",
     "Peygamberler, insanları iyiliğe yönlendirip kötülükten sakındırmışlardır."
-  ]
+  ],
+  "updatedAt": "2026-12-27T20:21:03.594Z"
 }

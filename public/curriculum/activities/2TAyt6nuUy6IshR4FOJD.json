@@ -204,7 +204,7 @@
     "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "term": "Kutsal Kitap",
-      "definition": "Vahiylerin yazılı hali"
+      "definition": "Allah'ın peygamberleri aracılığıyla gönderdiği vahiylerin yazılı hâline kutsal kitap denir."
     },
     "unitId": "JiPLN1sC9hQG8PF6us3G",
     "type": "definition",
@@ -214,7 +214,7 @@
   {
     "id": "SsBLkkUmCo5jcgSxCK6D",
     "content": {
-      "definition": "Allah'ın peygamberlerine iletmiş olduğu mesaj",
+      "definition": "Yüce Allah'ın peygamberlerine iletmek istediği mesaj ve buyruklarına vahiy denir.",
       "term": "Vahiy"
     },
     "createdAt": "2025-09-16T17:57:37.143Z",
@@ -240,7 +240,7 @@
     "topicId": "2TAyt6nuUy6IshR4FOJD",
     "content": {
       "term": "Tebliğ",
-      "definition": "Bir mesajı iletme"
+      "definition": "Peygamberlerin Allah'tan aldıkları vahyi insanlara eksiksiz ve doğru bir şekilde iletmesine tebliğ denir."
     },
     "type": "definition",
     "courseId": "r5TWTCIlp018sP37lPL3",
@@ -272,7 +272,7 @@
     "id": "YR9oe53VaseDGIHWIC2G",
     "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
-      "definition": "Doğruluğuna inanılan şey",
+      "definition": "Bir kimsenin doğruluğunu kabul edip gönülden bağlandığı şeye inanç denir.",
       "term": "İnanç"
     },
     "topicId": "2TAyt6nuUy6IshR4FOJD",
@@ -311,7 +311,7 @@
     "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "term": "Meal",
-      "definition": "Kuran- Kerim'in Türkçe anlamı"
+      "definition": "Kur'an-ı Kerim'in Arapça metninin başka bir dile çevrilerek anlamının aktarıldığı metne meal denir."
     }
   },
   {
@@ -335,7 +335,7 @@
       "categories": [],
       "text": "",
       "items": [],
-      "definition": "Kur’an-ı Kerim’deki geçmiş peygamberler ve milletlerle ilgili ibretli ve tarihî olaylar",
+      "definition": "Kur'an-ı Kerim'de geçmiş peygamberlerin ve milletlerin yaşadıklarından ibret almak için anlatılan tarihî olaylara kıssa denir.",
       "term": "Kıssa"
     },
     "createdAt": "2025-09-17T18:48:11.607Z",
@@ -345,7 +345,7 @@
     "id": "oZQzDW06r0N5PzbVKVzs",
     "unitId": "JiPLN1sC9hQG8PF6us3G",
     "content": {
-      "definition": "Doğru ve yanlış davranışlar bütünü",
+      "definition": "İnsanın doğru ile yanlış davranışlarını belirleyen ve toplum içinde nasıl davranması gerektiğini gösteren davranışlar bütününe ahlak denir.",
       "term": "Ahlak"
     },
     "createdAt": "2025-09-16T17:57:37.143Z",
@@ -361,7 +361,7 @@
     "topicId": "2TAyt6nuUy6IshR4FOJD",
     "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
-      "definition": "Allah'tan gelen mesaj",
+      "definition": "Yüce Allah'ın peygamberleri aracılığıyla insanlara gönderdiği mesaj ve buyruklara ilahi mesaj denir.",
       "term": "İlahi Mesaj"
     }
   },
@@ -373,7 +373,7 @@
     "unitId": "JiPLN1sC9hQG8PF6us3G",
     "content": {
       "term": "Nübüvvet",
-      "definition": "Peygamberlik"
+      "definition": "Peygamberlik görevine ve peygamberlerin Allah tarafından seçilmişliğine nübüvvet denir."
     },
     "courseId": "r5TWTCIlp018sP37lPL3"
   },
@@ -406,7 +406,7 @@
     "createdAt": "2025-09-21T11:03:50.764Z",
     "type": "definition",
     "content": {
-      "definition": "Allah'ın sözleri",
+      "definition": "Kur'an-ı Kerim'i oluşturan, surelerin içinde yer alan Allah'ın sözlerinden her birine ayet denir.",
       "term": "Ayet"
     },
     "unitId": "JiPLN1sC9hQG8PF6us3G"
@@ -415,7 +415,7 @@
     "id": "y9BMQeoWbKXRZp0qWCqT",
     "content": {
       "term": "Peygamber",
-      "definition": "Allah'ın elçisi"
+      "definition": "Allah'ın emir ve buyruklarını insanlara iletmek üzere seçtiği, kendisine vahiy gönderilen elçiye peygamber denir."
     },
     "unitId": "JiPLN1sC9hQG8PF6us3G",
     "createdAt": "2025-09-16T17:57:37.143Z",
@@ -426,7 +426,7 @@
   {
     "id": "yxvS9dATzgj7hppOiX3u",
     "content": {
-      "definition": "Peygamberlik görevi",
+      "definition": "Peygamberlik görevi ve Allah'ın mesajını insanlara ulaştırma görevine risalet denir.",
       "term": "Risalet"
     },
     "courseId": "r5TWTCIlp018sP37lPL3",

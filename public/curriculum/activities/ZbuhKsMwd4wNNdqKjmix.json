@@ -47,7 +47,7 @@
     "id": "5SEz5kYvCS4uxdqRy6Ew",
     "createdAt": "2026-10-05T19:16:17.059Z",
     "content": {
-      "definition": "Bireylerin sevgi, saygı ve güven temelinde bir araya geldiği topluluk",
+      "definition": "Bireylerin sevgi, saygı, güven ve karşılıklı sorumluluk temelinde bir araya geldiği en temel topluluk birimine aile denir.",
       "term": "Aile"
     },
     "type": "definition",
@@ -97,7 +97,7 @@
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
     "content": {
       "term": "Nikah",
-      "definition": "Evlilik bağı kurma"
+      "definition": "Bir kadın ve erkeğin İslam'a uygun şartlarla evlilik bağı kurmasını sağlayan akde nikah denir."
     }
   },
   {
@@ -115,7 +115,7 @@
     "id": "Ib0mpqEMigbdfe2fvrvg",
     "type": "definition",
     "content": {
-      "definition": "Peygamberimizin ilk eşi",
+      "definition": "Peygamberimizin ilk eşi olan, onu himaye edip İslam'ı ilk kabul eden ve Peygamberimize büyük destek veren hanım sahabidir.",
       "term": "Hz. Hatice"
     },
     "createdAt": "2026-10-05T19:16:17.058Z",
@@ -138,7 +138,7 @@
     "id": "QAYhHbWS8yc8UxoFzKjR",
     "createdAt": "2026-10-05T19:16:17.059Z",
     "content": {
-      "definition": "Sevgi ve dostluk bağını sürdürme",
+      "definition": "Sevgi, dostluk ve sözleşmelerde karşı tarafa bağlı kalma, verilen sözü tutma ve iyiliği unutmama anlamına gelen ahlaki erdemdir.",
       "term": "Vefa"
     },
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
@@ -204,7 +204,7 @@
   {
     "id": "jbDRAL4HxtX6SEkhXSKl",
     "content": {
-      "definition": "Peygamberimizin Hz. Hatice'den sonraki eşi",
+      "definition": "Peygamberimizin Hz. Hatice'nin vefatından sonra evlendiği, İslam ilim ve hadis tarihinde önemli yeri olan hanım sahabidir.",
       "term": "Hz. Aişe"
     },
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
@@ -251,7 +251,7 @@
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "term": "Nezaket",
-      "definition": "Başkalarına karşı saygılı ve kibar davranma"
+      "definition": "Başkalarına karşı saygılı, kibar, ölçülü ve incelikli davranmaya nezaket denir."
     },
     "createdAt": "2026-10-05T19:16:17.058Z",
     "type": "definition",
@@ -265,7 +265,7 @@
     "topicId": "ZbuhKsMwd4wNNdqKjmix",
     "createdAt": "2026-10-05T19:16:17.058Z",
     "content": {
-      "definition": "Üstlenilen görevi yerine getirme yükümlülüğü",
+      "definition": "Üstlenilen bir görevi yerine getirme ve sonuçlarını üstlenme yükümlülüğüne sorumluluk denir.",
       "term": "Sorumluluk"
     },
     "courseId": "OgnmTvY8rxVpEIP45iq4"

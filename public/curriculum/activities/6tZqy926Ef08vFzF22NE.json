@@ -29,7 +29,7 @@
     "topicId": "6tZqy926Ef08vFzF22NE",
     "type": "definition",
     "content": {
-      "definition": "Peygamberimizin sütannesinin adı",
+      "definition": "Peygamberimizi çölde emzirip büyüten Beni Sa'd kabilesinden sütannesidir.",
       "term": "Halime"
     },
     "createdAt": "2026-09-21T20:32:55.101Z"
@@ -48,7 +48,7 @@
   {
     "id": "KRQyRmF0RwdzynYKClcC",
     "content": {
-      "definition": "Peygamberimizin dedesinin adı",
+      "definition": "Peygamberimizin dedesi, Kureyş'in saygın liderlerinden biri olan ve torunu Muhammed'i himayesine alan Abdülmuttalib'dir.",
       "term": "Abdülmuttalib"
     },
     "createdAt": "2026-09-21T20:32:55.102Z",
@@ -84,7 +84,7 @@
     "type": "definition",
     "content": {
       "term": "571",
-      "definition": "Peygamberimizin doğduğu yıl"
+      "definition": "Peygamberimiz Hz. Muhammed'in Mekke'de doğduğu miladi yıldır; bu yıl Fil Vakası'nın gerçekleştiği yıl olarak da bilinir."
     },
     "unitId": "yz1rOJf7uA0eS6BRYJN7",
     "createdAt": "2026-09-21T20:32:55.101Z",
@@ -151,7 +151,7 @@
     "topicId": "6tZqy926Ef08vFzF22NE",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
-      "definition": "Peygamberimizin sütannesinin ait olduğu kabile",
+      "definition": "Peygamberimizin sütannesi Halime'nin mensup olduğu ve onun çocukluğunun bir bölümünü yanında geçirdiği Beni Sa'd kabilesine Sadoğulları denir.",
       "term": "Sadoğulları"
     },
     "type": "definition",
@@ -213,7 +213,7 @@
     "createdAt": "2026-09-21T20:32:55.101Z",
     "content": {
       "term": "Amine",
-      "definition": "Peygamberimizin annesinin adı"
+      "definition": "Peygamberimizin annesi olup oğlu altı yaşındayken vefat eden Hz. Âmine'dir."
     }
   },
   {
@@ -369,7 +369,7 @@
     "topicId": "6tZqy926Ef08vFzF22NE",
     "content": {
       "term": "Mekke",
-      "definition": "Peygamberimizin doğduğu şehir"
+      "definition": "Peygamberimiz Hz. Muhammed'in 571 yılında doğduğu, Kâbe'nin bulunduğu ve Hicaz bölgesinin en önemli şehridir."
     },
     "courseId": "OgnmTvY8rxVpEIP45iq4"
   },
@@ -390,7 +390,7 @@
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "unitId": "yz1rOJf7uA0eS6BRYJN7",
     "content": {
-      "definition": "Peygamberimizin babasının adı",
+      "definition": "Peygamberimizin babası olup oğlu doğmadan önce vefat eden Kureyşli Abdullah bin Abdülmuttalib'dir.",
       "term": "Abdullah"
     },
     "createdAt": "2026-09-21T20:32:55.100Z",

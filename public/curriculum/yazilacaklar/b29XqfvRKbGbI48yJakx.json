@@ -30,7 +30,7 @@
     "Şeytan taşlama Mina bölgesinde yapılır.",
     "Müzdelife vakfesi haccın vaciplerinden biridir."
   ],
-  "updatedAt": "2026-12-22T12:00:30.371Z",
+  "updatedAt": "2026-12-27T20:21:27.914Z",
   "notes": [
     "[BAŞLIK] TEMEL KAVRAMLAR",
     "1. Hac imkânı olanların Kâbe'yi ve kutsal mekânları ziyaret etmesidir.",
@@ -85,6 +85,34 @@
     {
       "concept": "Vakfe",
       "definition": "Hacda Arife günü öğle vaktinden Kurban Bayramı'nın ilk günü sabahına kadar Arafat'ta bir müddet beklemektir."
+    },
+    {
+      "concept": "Kâbe",
+      "definition": "Mekke'de Mescid-i Haram'ın merkezinde yer alan, yeryüzünde Allah'a ibadet amacıyla yapılan ilk mabet ve Müslümanların namaz kılarken yöneldikleri kıbledir."
+    },
+    {
+      "concept": "Arafat",
+      "definition": "Kurban Bayramı'ndan bir gün önce hacıların bir araya gelerek günahlarından arınmak için af dilediği ve duruş farzını yerine getirdiği geniş meydandır."
+    },
+    {
+      "concept": "Müzdelife",
+      "definition": "Arafat ile Mina arasında yer alan, hacıların akşam ile yatsı namazlarını birleştirerek kıldıkları, şeytan taşlamak için taş toplayıp bayram gecesi duruş yaptıkları kutsal bölgedir."
+    },
+    {
+      "concept": "Mina",
+      "definition": "Kurban kesme, sembolik olarak kötülükleri taşlama ve saç tıraşı olma gibi görevlerin yerine getirildiği bölgedir."
+    },
+    {
+      "concept": "Zemzem",
+      "definition": "Hz. Hacer'in susuz kalan yavrusu için gösterdiği çaba neticesinde Allah'ın lütfuyla çölde kaynayan ve hacıların içtiği bereketli, kutsal sudur."
+    },
+    {
+      "concept": "Safa ve Merve",
+      "definition": "Hz. İsmail'in annesinin su bulmak gayesiyle aralarında koştuğu, günümüzde yürüyüş görevinin yapıldığı kutsal iki tepedir."
+    },
+    {
+      "concept": "Ravza-i Mutahhara",
+      "definition": "Medine'deki Peygamber Mescidi içerisinde, Hz. Muhammed'in kabri ile minberi arasında yer alan son derece faziletli mekândır."
     }
   ]
 }

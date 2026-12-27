@@ -3,7 +3,7 @@
     "id": "0y2FHJQBBbKNSdgC9kjH",
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "content": {
-      "definition": "Müşriklerle yapılan ilk savaş",
+      "definition": "Hicretin 2. yılında Mekkeli müşriklerle Medineli Müslümanlar arasında yapılan ve Müslümanların ilk zaferiyle sonuçlanan ilk büyük savaştır.",
       "term": "Bedir Savaşı"
     },
     "type": "definition",
@@ -128,7 +128,7 @@
     "topicId": "E0COJoAYyPcafu6f6Fv8",
     "content": {
       "term": "Veda Haccı",
-      "definition": "Peygamberimizin ilk ve son haccına verilen isim"
+      "definition": "Peygamberimizin hicretin 10. yılında yaptığı ilk ve son hacca Veda Haccı denir."
     },
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "createdAt": "2025-09-21T16:31:56.425Z",
@@ -162,7 +162,7 @@
     "id": "C5JDgoP1Vt2WChboELYU",
     "type": "definition",
     "content": {
-      "definition": "Ramazan ayında bulunan ve bin aydan daha hayırlı olan gece",
+      "definition": "Ramazan ayında bulunan, Kur'an'ın indirilmeye başlandığı ve bin aydan daha hayırlı olduğu bildirilen geceye Kadir Gecesi denir.",
       "term": "Kadir Gecesi"
     },
     "courseId": "e6sa39FUi02TyzJpvQ89",
@@ -188,8 +188,8 @@
     "topicId": "E0COJoAYyPcafu6f6Fv8",
     "createdAt": "2025-09-18T16:48:50.640Z",
     "content": {
-      "term": "Hira",
-      "definition": "İlk vahyin geldiği mağara"
+      "term": "Hira Mağarası",
+      "definition": "Mekke yakınlarındaki Nur Dağı'nda bulunan, Peygamberimizin ibadet ve tefekkür için çekildiği ve ilk vahyin geldiği mağaraya Hira Mağarası denir."
     },
     "courseId": "e6sa39FUi02TyzJpvQ89"
   },
@@ -212,7 +212,7 @@
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "createdAt": "2025-09-21T16:31:56.425Z",
     "content": {
-      "definition": "Hz.Hatice, Zeyd bin Harise, Hz.Ali, Hz.Ebubekir, Osman bin Affan, Zü­beyr bin Avvam ve Sad bin Ebu Vakkas",
+      "definition": "Peygamberimize ilk vahyin ardından iman eden Hz. Hatice, Hz. Ebubekir, Hz. Ali, Zeyd bin Harise, Osman bin Affan, Zübeyr bin Avvam ve Sa'd bin Ebu Vakkas gibi kimselere ilk inananlar denir.",
       "term": "İlk inananlar"
     }
   },
@@ -236,7 +236,7 @@
     "type": "definition",
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
-      "definition": "Peygamberimizin amcasının oğlu",
+      "definition": "Peygamberimizin amcası Ebu Talib'in oğlu olup İslam'ı ilk kabul edenlerdendir; Necaşi'nin huzurunda Müslümanların temsilcisi olarak konuşmuş ve şehit olmuştur.",
       "term": "Cafer bin Ebu Talib"
     }
   },
@@ -333,7 +333,7 @@
     "id": "MTREHFTSMMu6nwAMAh3K",
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
-      "definition": "Medine’de yaşayan müşrik Araplar ve Yahudilerle yapılan antlaşma",
+      "definition": "Peygamberimizin hicretten sonra Medine'de yaşayan Müslümanlar, Yahudiler ve müşrik Araplar arasında hak ve görevleri belirlemek için yaptığı antlaşmaya Medine Vesikası denir.",
       "term": "Medine Vesikası"
     },
     "type": "definition",
@@ -378,7 +378,7 @@
     "id": "OIiAhhZdbhWc0kMDt6hq",
     "content": {
       "term": "Kâbe",
-      "definition": "Mekke'de bulunan Müslümanların kutsal yapısı"
+      "definition": "Mekke'de bulunan, Müslümanların kıblesi olan ve Hz. İbrahim ile oğlu Hz. İsmail tarafından inşa edilen kutsal yapıya Kâbe denir."
     },
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "type": "definition",
@@ -394,7 +394,7 @@
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "term": "Medine",
-      "definition": "Hz. Muhammed'in hicret ettiği şehir"
+      "definition": "Peygamberimizin hicret ederek yerleştiği, İslam devletinin başkenti olan kutsal şehre Medine denir."
     },
     "createdAt": "2025-09-18T18:21:35.709Z"
   },
@@ -410,7 +410,7 @@
       "term": "Hanif",
       "items": [],
       "text": "",
-      "definition": "Tevhit inancına sahip kimseler",
+      "definition": "Hz. İbrahim'in tevhit inancına bağlı olan ve putperestlikten uzaklaşarak tek Allah'a inanan kimselere hanif denir.",
       "title": ""
     }
   },
@@ -497,7 +497,7 @@
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
-      "definition": "Düşünme, derin düşünme",
+      "definition": "İnsanın yaratılış, evren ve Allah'ın ayetleri üzerinde derinlemesine düşünüp ibret almasına tefekkür denir.",
       "term": "Tefekkür"
     },
     "createdAt": "2025-09-18T16:48:50.640Z",
@@ -512,7 +512,7 @@
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "createdAt": "2025-09-21T16:31:56.425Z",
     "content": {
-      "definition": "İlk Hicret",
+      "definition": "Mekke'de baskı altındaki Müslümanların ilk hicret ederek sığındıkları, bugünkü Etiyopya topraklarında bulunan ülkedir.",
       "term": "Habeşistan"
     }
   },
@@ -614,7 +614,7 @@
     "type": "definition",
     "content": {
       "term": "Hicret",
-      "definition": "Göç etmek"
+      "definition": "Peygamberimizin ve Mekkeli Müslümanların baskılar nedeniyle 622 yılında Mekke'den Medine'ye göç etmesi olayıdır."
     },
     "courseId": "e6sa39FUi02TyzJpvQ89"
   },
@@ -635,7 +635,7 @@
     "topicId": "E0COJoAYyPcafu6f6Fv8",
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
-      "definition": "Vahiy getiren melek",
+      "definition": "Allah'ın emir ve vahiylerini peygamberlere ulaştırmakla görevli olan dört büyük melekten biri olan vahiy meleğidir.",
       "term": "Cebrail"
     },
     "type": "definition",
@@ -749,7 +749,7 @@
     "id": "hZ0xBJzpGfciasGi8r1H",
     "content": {
       "term": "İlk vahiy",
-      "definition": "Alak Suresi 1-5 ayetler"
+      "definition": "Peygamberimize Hira Mağarası'nda Cebrail aracılığıyla gelen ve Alak suresinin ilk beş ayetini oluşturan ilahi mesajdır."
     },
     "type": "definition",
     "courseId": "e6sa39FUi02TyzJpvQ89",
@@ -775,7 +775,7 @@
     "type": "definition",
     "createdAt": "2025-09-18T16:48:50.640Z",
     "content": {
-      "definition": "Hz. Hatice ve Ebu Talib'in vefat ettiği yıl",
+      "definition": "Peygamberimizin amcası Ebu Talib ile eşi Hz. Hatice'nin vefat ettiği ve Mekkeli müşriklerin baskılarının arttığı yıla Hüzün Yılı denir.",
       "term": "Hüzün Yılı"
     },
     "unitId": "0M2x5SEKuVmzS3qhwvPk"
@@ -828,8 +828,8 @@
   {
     "id": "r18OFHKs26CoZ6SrJjYj",
     "content": {
-      "definition": "İslama evini açan sahabi",
-      "term": "Erkam bin Ebülerkam"
+      "definition": "İslam'ı ilk kabul eden sahabilerden olup evini Müslümanların ilk eğitim merkezi olarak açan genç sahabiye Erkam bin Ebilerkam denir.",
+      "term": "Erkam bin Ebilerkam"
     },
     "createdAt": "2025-09-21T16:31:56.425Z",
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
@@ -841,7 +841,7 @@
     "id": "rSFpBbggiVDcqjNgWjIx",
     "content": {
       "term": "Tevhit",
-      "definition": "Allah'ın bir ve tek olduğuna inanmak"
+      "definition": "Yüce Allah'ın bir ve tek olduğuna, O'nun eşi ve benzeri bulunmadığına inanmaya tevhit denir."
     },
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "type": "definition",
@@ -853,7 +853,7 @@
     "id": "sP4ZyjbmmJafqgl78lHc",
     "content": {
       "term": "Muhacir",
-      "definition": "Mekkeli müslümanlar"
+      "definition": "Mekke'den Medine'ye hicret eden Müslümanlara muhacir denir."
     },
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "createdAt": "2025-09-21T16:31:56.425Z",
@@ -879,7 +879,7 @@
     "type": "definition",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
     "content": {
-      "definition": "Hac sırasında yaptığı konuşma",
+      "definition": "Peygamberimizin Hac sırasında Arafat'ta yüz binden fazla Müslümana hitaben yaptığı; insan hakları, kardeşlik ve emanet gibi ilkeleri vurgulayan son hutbesidir.",
       "term": "Veda Hutbesi"
     },
     "createdAt": "2025-09-21T16:31:56.425Z"
@@ -893,14 +893,14 @@
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "content": {
       "term": "Ensar",
-      "definition": "Medineli Müslümanlar"
+      "definition": "Medine'ye hicret eden Mekkeli Müslümanlara yardım eden, onları evlerine alıp mallarını paylaşan Medineli Müslümanlara ensar denir."
     }
   },
   {
     "id": "ucATlaIjj6rOCXNdUhTe",
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "content": {
-      "definition": "İslamın ilkokulu",
+      "definition": "Erkam bin Ebilerkam'ın evi olup Peygamberimizin ve ilk Müslümanların gizlice toplanıp Kur'an öğrendikleri ilk eğitim merkezine Darülerkam denir.",
       "term": "Darülerkâm"
     },
     "createdAt": "2025-09-21T16:31:56.425Z",
@@ -949,14 +949,14 @@
     "type": "definition",
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
-      "definition": "Üçüncü büyük savaş",
+      "definition": "Medine'nin etrafına hendek kazılarak müşrik ordusuna karşı savunma yapılan, hicretin 5. yılında gerçekleşen üçüncü büyük savaştır.",
       "term": "Hendek Savaşı"
     }
   },
   {
     "id": "zfVKGeQN9C28g4wfENFp",
     "content": {
-      "definition": "İkinci büyük savaş",
+      "definition": "Hicretin 3. yılında Mekkeli müşriklerle yapılan ve okçuların yerlerini terk etmesi yüzünden Müslümanların büyük kayıp verdiği ikinci büyük savaştır.",
       "term": "Uhud Savaşı"
     },
     "courseId": "e6sa39FUi02TyzJpvQ89",
@@ -984,7 +984,7 @@
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "term": "Mescid-i Nebevi",
-      "definition": "Hz. Muhammed (s.a.v.) tarafından Medine'de inşa ettirilen mescit"
+      "definition": "Peygamberimizin Medine'ye hicret ettikten sonra inşa ettirdiği ve yanında eğitim yapılan Suffe'nin de bulunduğu kutsal mescide Mescid-i Nebevi denir."
     },
     "type": "definition"
   }

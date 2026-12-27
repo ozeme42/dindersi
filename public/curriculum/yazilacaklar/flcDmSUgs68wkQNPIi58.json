@@ -9,5 +9,12 @@
     "Doğruluk kalbe huzur verirken, yalan şüphe ve huzursuzluk yaratır.",
     "Dürüst insanlardan oluşan bir toplum daha güvenli, güçlü ve sağlıklı olur; doğruluktan uzaklaşmak güvensizlik ortamı yaratır.",
     "Hz. Şuayb kıssası, ölçü ve tartıda hile yapmamanın ve insanların haklarını gözetmenin önemini vurgular."
-  ]
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "El-Emin",
+      "definition": "Peygamberimizin peygamberlikten önce de doğruluğu ve güvenilirliği sebebiyle Mekkeliler tarafından verilen 'El-Emin (güvenilir)' lakabıdır."
+    }
+  ],
+  "updatedAt": "2026-12-27T20:21:03.594Z"
 }

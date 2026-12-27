@@ -10,11 +10,11 @@
   ],
   "conceptDefinitions": [
     {
-      "definition": "Gösterişsiz, alçakgönüllü",
+      "definition": "Gösterişsiz ve alçakgönüllü kimsedir.",
       "concept": "Mütevazı"
     },
     {
-      "definition": "İhtiyaçtan fazla tüketim",
+      "definition": "İhtiyaçtan fazla tüketim yapmaktır.",
       "concept": "İsraf"
     },
     {
@@ -41,5 +41,6 @@
       "concept": "Kibir",
       "definition": "Kendini başkalarından üstün görmektir."
     }
-  ]
+  ],
+  "updatedAt": "2026-12-27T20:21:27.914Z"
 }

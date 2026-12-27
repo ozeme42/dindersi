@@ -74,7 +74,7 @@
     "unitId": "yz1rOJf7uA0eS6BRYJN7",
     "content": {
       "term": "Abdülmuttalib",
-      "definition": "Peygamberimizin dedesi"
+      "definition": "Peygamberimizin dedesi, Kureyş'in saygın lideri olup babası vefat edince torunu Muhammed'i yanına alıp sevgiyle büyütmüştür."
     }
   },
   {
@@ -91,7 +91,7 @@
   {
     "id": "9fekH6QAFVX7zhm4JyWY",
     "content": {
-      "definition": "Peygamberimizin çocukluğunun bir kısmını geçirdiği yer",
+      "definition": "Peygamberimizin sütannesi Halime'nin mensup olduğu ve onun çocukluğunun bir bölümünü yanında geçirdiği Beni Sa'd kabilesine Sadoğulları denir.",
       "term": "Sadoğulları"
     },
     "unitId": "yz1rOJf7uA0eS6BRYJN7",
@@ -140,8 +140,8 @@
     "topicId": "ngCKnAHYPnDqAsGhMhPb",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
-      "term": "Bahira",
-      "definition": "Peygamberimizin peygamberliğini önceden haber veren rahip"
+      "term": "Rahip Bahira",
+      "definition": "Peygamberimiz henüz çocukken amcası Ebu Talib'le Şam'a giderken kendisini tanıyıp peygamberlik işaretlerini gören Hristiyan din adamına Rahip Bahira denir."
     },
     "createdAt": "2025-07-09T03:56:45.115Z"
   },
@@ -171,8 +171,8 @@
   {
     "id": "JddkB2LwLqaAPkt7OEKd",
     "content": {
-      "definition": "Peygamberimizin amcası",
-      "term": "Ebu Talip"
+      "definition": "Peygamberimizin amcası olan Ebu Talib, dedesi Abdülmuttalib'in vefatından sonra onu himayesine almış ve peygamberliği boyunca korumuştur.",
+      "term": "Ebu Talib"
     },
     "unitId": "yz1rOJf7uA0eS6BRYJN7",
     "type": "definition",
@@ -241,7 +241,7 @@
   {
     "id": "Swe4D6xMCA9GiILOgp5S",
     "content": {
-      "definition": "Peygamberimizin sütannesi",
+      "definition": "Peygamberimizi çölde emzirip büyüten Beni Sa'd kabilesinden sütannesine Halime denir.",
       "term": "Halime"
     },
     "unitId": "yz1rOJf7uA0eS6BRYJN7",
@@ -304,7 +304,7 @@
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "term": "Mekke",
-      "definition": "Peygamberimizin doğduğu şehir"
+      "definition": "Peygamberimiz Hz. Muhammed'in 571 yılında doğduğu, Kâbe'nin bulunduğu ve Hicaz bölgesinin en önemli şehridir."
     }
   },
   {
@@ -344,8 +344,8 @@
   {
     "id": "fyMALqIZfbOguzTuqIcK",
     "content": {
-      "definition": "Peygamberimizin annesi",
-      "term": "Amine"
+      "definition": "Peygamberimizin annesi olan Hz. Âmine, oğlu altı yaşındayken vefat etmiştir.",
+      "term": "Hz. Amine"
     },
     "unitId": "yz1rOJf7uA0eS6BRYJN7",
     "createdAt": "2025-07-09T03:56:45.115Z",
@@ -382,7 +382,7 @@
     "type": "definition",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
-      "definition": "Peygamberimizin hicret ettiği şehir",
+      "definition": "Peygamberimizin hicret ederek yerleştiği, İslam devletinin başkenti olan kutsal şehre Medine denir.",
       "term": "Medine"
     },
     "createdAt": "2025-07-09T03:56:45.115Z"

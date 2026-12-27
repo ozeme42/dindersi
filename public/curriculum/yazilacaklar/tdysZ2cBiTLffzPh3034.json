@@ -10,7 +10,7 @@
   ],
   "conceptDefinitions": [
     {
-      "definition": "Peygamberlerin Allah'tan aldıkları ilahi buyrukları insanlara eksiksiz bildirmesi",
+      "definition": "Peygamberlerin Allah'tan aldıkları vahyi insanlara eksiksiz ve doğru bir şekilde iletmesine tebliğ denir.",
       "concept": "Tebliğ"
     },
     {
@@ -51,15 +51,16 @@
     },
     {
       "concept": "Hira Mağarası",
-      "definition": "İlk vahyin geldiği yer"
+      "definition": "Mekke yakınlarındaki Nur Dağı'nda bulunan, Peygamberimizin ibadet ve tefekkür için çekildiği ve ilk vahyin geldiği mağaraya Hira Mağarası denir."
     },
     {
       "concept": "Cebrail",
-      "definition": "Vahiy meleğidir."
+      "definition": "Allah ile peygamberler arasında elçilik yapan, ilahi emir ve ayetleri getirmekle görevli vahiy meleğidir."
     },
     {
       "concept": "Alak Suresi",
-      "definition": "İlk vahiy"
+      "definition": "Kur'an'ın ilk inen suresi olup Peygamberimize Hira Mağarası'nda gelen ilk beş ayetinde okuma ve Allah'ın adıyla okumayı emreder."
     }
-  ]
+  ],
+  "updatedAt": "2026-12-27T20:21:27.914Z"
 }

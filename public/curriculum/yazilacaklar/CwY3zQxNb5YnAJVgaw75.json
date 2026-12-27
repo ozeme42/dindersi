@@ -48,6 +48,23 @@
     {
       "definition": "İnsana, topluma veya çevreye zarar veren, dinen ve ahlaken olumsuz kabul edilen her türlü durum.",
       "concept": "Şer"
+    },
+    {
+      "concept": "Gayb",
+      "definition": "İnsanın duyularıyla algılayamadığı, varlığına ancak vahiy yoluyla inandığı görünmez âleme gayb denir."
+    },
+    {
+      "concept": "Melek",
+      "definition": "Allah tarafından nurdan yaratılan, gözle görülmeyen, emirleri yerine getiren ve irade sahibi olmayan varlıklara melek denir."
+    },
+    {
+      "concept": "Ahiret",
+      "definition": "Dünya hayatının sona ermesiyle başlayan ve sonsuza kadar süren ebedî hayata ahiret denir."
+    },
+    {
+      "concept": "Kötülük",
+      "definition": "İnsana, topluma veya çevreye zarar veren, dinen ve ahlaken hoş görülmeyen söz ve davranışlara kötülük denir."
     }
-  ]
+  ],
+  "updatedAt": "2026-12-27T20:21:03.594Z"
 }

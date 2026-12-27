@@ -13,7 +13,7 @@
     "Güven",
     "Emanet"
   ],
-  "updatedAt": "2026-12-12T17:11:03.564Z",
+  "updatedAt": "2026-12-27T20:21:03.594Z",
   "conceptDefinitions": [
     {
       "concept": "İletişim",
@@ -21,10 +21,10 @@
     },
     {
       "definition": "Arkadaş anlamına gelen 'sahip' kelimesinin çoğuludur; Hz. Peygamber'i gören, ona inanan ve Müslüman olarak vefat eden kimselere verilen addır.",
-      "concept": "Ashab / Sahabe"
+      "concept": "Sahabi"
     },
     {
-      "concept": "İtimat (Güven)",
+      "concept": "İtimat",
       "definition": "Birine tam bir emniyetle inanma, güvenme ve tereddütsüz teslimiyet gösterme durumudur."
     },
     {
@@ -33,7 +33,7 @@
     },
     {
       "definition": "Konuşmayı destekleyen el, kol, yüz hareketleri ve jestlerle duyguların dışa yansıtılması yöntemidir.",
-      "concept": "Beden Dili (Jest ve Mimik)"
+      "concept": "Beden Dili"
     },
     {
       "definition": "Hapşıran bir Müslüman 'Elhamdülillah' dediğinde ona karşılık olarak söylenen ve 'Allah sana rahmetiyle muamele etsin' anlamına gelen dua cümlesidir.",
@@ -42,6 +42,38 @@
     {
       "concept": "Muhataba Göre İletişim",
       "definition": "İletişim kurulan kişinin yaşını, bilgi düzeyini, ruh halini ve bireysel ihtiyaçlarını dikkate alarak mesaj verme ilkesidir."
+    },
+    {
+      "concept": "Ashap",
+      "definition": "İslam Peygamberi'ni dünya gözüyle görmüş, onun sohbetinde bulunmuş ve Müslüman olarak hayatını tamamlamış olan kimseler topluluğudur."
+    },
+    {
+      "concept": "Emin",
+      "definition": "Güvenilir, kendisine inandığı ve emniyet edildiği için her türlü emanetin rahatlıkla teslim edildiği kimsedir."
+    },
+    {
+      "concept": "Samimiyet",
+      "definition": "Gösterişten uzak, içten ve yapmacıksız davranışlarla sevgi gösterme durumudur."
+    },
+    {
+      "concept": "Mekke",
+      "definition": "İslam dininin en kutsal kabul edilen şehirlerinden biri olup, Kabe'nin bulunduğu ve son elçinin doğup tebliğe başladığı coğrafi yerleşim yeridir."
+    },
+    {
+      "concept": "Ebu Umeyr",
+      "definition": "Son elçinin ev halkından olan, kuş beslemeyi seven ve kendisine kuşunun durumu hakkında hal hatır sorulan küçük yaştaki çocuk sahabidir."
+    },
+    {
+      "concept": "Enes bin Malik",
+      "definition": "Peygamber Efendimiz'in önemli konuların iyi anlaşılması için sözleri genellikle üçer defa tekrar ettiğini rivayet eden kıymetli sahabidir."
+    },
+    {
+      "concept": "Güven",
+      "definition": "İnsanlar arasında dostluğun, yardımlaşmanın ve sağlıklı ilişkilerin temelini oluşturan, korku ve kuşku duyulmaksızın inanma duygusudur."
+    },
+    {
+      "concept": "Emanet",
+      "definition": "Korunmak veya sahibine verilmek üzere geçici olarak bir kimseye teslim edilen değerli eşya ya da sorumluluktur."
     }
   ],
   "notes": [

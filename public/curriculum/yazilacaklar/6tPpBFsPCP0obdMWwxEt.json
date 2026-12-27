@@ -12,34 +12,34 @@
   "conceptDefinitions": [
     {
       "concept": "Hz. Muhammed (sav)",
-      "definition": "Son peygamber."
+      "definition": "Yüce Allah'ın insanlara doğru yolu göstermek üzere gönderdiği son peygamber olan Hz. Muhammed'dir (s.a.v.)."
     },
     {
       "concept": "Hz. İbrahim",
       "definition": "Ateşte yanmayan, Kâbe’yi yapan peygamber."
     },
     {
-      "definition": "Hz. İsa’ya indirilen kitap.",
+      "definition": "Yüce Allah'ın Hz. İsa'ya (a.s.) indirdiği ilahi kitaba İncil denir.",
       "concept": "İncil"
     },
     {
-      "definition": "Tufan mucizesi yaşayan peygamber.",
+      "definition": "Kur'an'da kıssası anlatılan, gemi inşa ederek tufandan kurtulan ve kavmini tevhide davet eden peygamberdir.",
       "concept": "Hz. Nuh"
     },
     {
-      "definition": "Asasıyla denizi yaran peygamber.",
+      "definition": "Yüce Allah'ın Firavun'a karşı gönderdiği, asasıyla denizi yaran ve kendisine Tevrat indirilen peygamberdir.",
       "concept": "Hz. Musa"
     },
     {
-      "definition": "Hz. İbrahim’in oğlu.",
+      "definition": "Hz. İbrahim'in oğlu olup Kâbe'nin inşasında babasına yardım eden ve kurban olayıyla bilinen peygamberdir.",
       "concept": "Hz. İsmail"
     },
     {
       "concept": "Firavun",
-      "definition": "Hz. Musa dönemindeki zalim kral."
+      "definition": "Kur'an'da adı geçen ve Hz. Musa döneminde Mısır'da hüküm sürerek ilahlık taslayan zalim kraldır."
     },
     {
-      "definition": "Zorluklara karşı direnç göstermek.",
+      "definition": "Başımıza gelen zorluk, sıkıntı ve musibetler karşısında Allah'a sığınıp metanetle dayanma, telaş etmeden doğru davranışı sürdürme erdemidir.",
       "concept": "Sabır"
     },
     {
@@ -48,18 +48,18 @@
     },
     {
       "concept": "Tevrat",
-      "definition": "Hz. Musa’ya indirilen kitap."
+      "definition": "Yüce Allah'ın Hz. Musa'ya (a.s.) indirdiği ilahi kitaba Tevrat denir."
     },
     {
       "concept": "Hz. Meryem",
-      "definition": "Hz. İsa’nın annesi."
+      "definition": "Hz. İsa'yı dünyaya getiren, iffet ve takvasıyla bilinen ve Kur'an'da kendisine bir sure adanan saliha bir hanımdır."
     },
     {
       "definition": "İnkar edenlere karşı sergiledikleri büyük sabırları, kararlılıkları ve verdikleri çetin mücadeleler sebebiyle Kur'an-ı Kerim'de özellikle övülen beş büyük peygambere verilen unvandır.",
       "concept": "Ülülazm"
     },
     {
-      "definition": "Allah’ın birliğine inanmak.",
+      "definition": "Yüce Allah'ın bir ve tek olduğuna, O'nun eşi ve benzeri bulunmadığına inanmaya tevhit denir.",
       "concept": "Tevhit"
     },
     {
@@ -71,7 +71,7 @@
       "concept": "Beytimukaddes"
     },
     {
-      "definition": "Nuh’un gemisinin oturduğu dağ.",
+      "definition": "Hz. Nuh'un gemisinin tufan sonrası oturduğu ve Kur'an'da adı geçen dağa Cudi Dağı denir.",
       "concept": "Cudi Dağı"
     },
     {
@@ -84,18 +84,18 @@
     },
     {
       "concept": "Tur Dağı",
-      "definition": "Hz. Musa’nın vahiy aldığı dağ."
+      "definition": "Hz. Musa'nın Allah ile konuştuğu ve ilahi vahyi aldığı kutsal dağa Tur Dağı denir."
     },
     {
       "concept": "Kızıldeniz",
-      "definition": "Hz. Musa’nın ikiye ayırdığı deniz."
+      "definition": "Hz. Musa'nın asasıyla ikiye ayrılan ve İsrailoğulları'nın geçtiği denize Kızıldeniz denir."
     },
     {
       "concept": "Hz. Harun",
       "definition": "Hz. Musa’nın kardeşi ve yardımcısı."
     },
     {
-      "definition": "Allah’tan başka tapınılan nesne.",
+      "definition": "Allah'tan başka ilah edinilerek kendisine tapınılan cansız veya yapma nesnelere put denir.",
       "concept": "Put"
     },
     {
@@ -104,7 +104,7 @@
     },
     {
       "concept": "Hz. İsa",
-      "definition": "Babasız doğan peygamber."
+      "definition": "Babasız olarak dünyaya gelen, mucizeler gösteren ve kendisine İncil indirilen peygamberdir."
     },
     {
       "definition": "Bir peygamberin tebliğ ettiği dine inanarak arkasından giden topluluktur.",
@@ -115,11 +115,11 @@
       "definition": "Hz. İbrahim’in inşa ettiği kutsal yapı."
     },
     {
-      "definition": "Hz. Meryem’i koruyan peygamber.",
+      "definition": "Yaşlılığında kendisine Hz. Yahya'nın müjdelendiği ve Hz. Meryem'i himayesine alan peygamberdir.",
       "concept": "Hz. Zekeriyya"
     },
     {
-      "definition": "Allah’a ortak koşmak.",
+      "definition": "Yüce Allah'ın birliğine inanmayıp O'na başka varlıkları ortak koşmak ve O'nun dışında ilahlar edinmek anlamına gelir.",
       "concept": "Şirk"
     },
     {
@@ -134,5 +134,6 @@
       "definition": "Geçmişte yaşamış toplulukların başından geçen ibret verici olayları ve peygamberlerin mücadelelerini konu edinen tarihî ve öğüt verici hikâye türüdür.",
       "concept": "Kıssa"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-27T20:21:03.594Z"
 }

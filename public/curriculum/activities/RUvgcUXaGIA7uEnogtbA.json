@@ -25,7 +25,7 @@
     "id": "11k9rWlNmZeP8uTpHPZZ",
     "content": {
       "term": "Münacat",
-      "definition": "Allah'a dua şiirleri"
+      "definition": "Allah'a dua etmek amacıyla yazılan şiirlerdir."
     },
     "unitId": "bYhBIoJ6Fe9QnpweyMtk",
     "createdAt": "2026-01-02T15:33:25.644Z",
@@ -125,7 +125,7 @@
     "id": "MfQZb3YXqrBmoxgKQ4XM",
     "createdAt": "2026-01-02T15:33:25.644Z",
     "content": {
-      "definition": "Peygamberin doğumunu anlatan eser",
+      "definition": "Hz. Muhammed'in doğumunu ve hayatını anlatan eserlerdir.",
       "term": "Mevlit"
     },
     "type": "definition",
@@ -137,7 +137,7 @@
     "id": "P2hGikEezReX76sf4h1W",
     "createdAt": "2026-01-02T15:33:25.644Z",
     "content": {
-      "definition": "Allah'ın birliğini anlatan eser",
+      "definition": "Allah'ın varlığını ve birliğini konu alan eserlerdir.",
       "term": "Tevhit"
     },
     "type": "definition",
@@ -161,7 +161,7 @@
     "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "term": "Naat",
-      "definition": "Peygamberi öven şiirler"
+      "definition": "Hz. Peygamber'i övmek için yazılan şiirlerdir."
     },
     "topicId": "RUvgcUXaGIA7uEnogtbA",
     "unitId": "bYhBIoJ6Fe9QnpweyMtk",

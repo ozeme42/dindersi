@@ -142,7 +142,7 @@
     "unitId": "JiPLN1sC9hQG8PF6us3G",
     "content": {
       "term": "Kur’an-ı Kerim",
-      "definition": "Hz.Muhammed (a.s)'e indirilen kitap"
+      "definition": "Allah'ın Hz. Muhammed'e (s.a.v.) vahiy yoluyla indirdiği ve insanlığa ebedî bir rehber olan kutsal kitaba Kur'an-ı Kerim denir."
     }
   },
   {
@@ -175,7 +175,7 @@
     "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "term": "Zebur",
-      "definition": "Hz.Davut (a.s)'a indirilen kitap"
+      "definition": "Yüce Allah'ın Hz. Davut'a (a.s.) indirdiği ilahi kitaba Zebur denir."
     },
     "createdAt": "2025-09-21T11:18:31.162Z",
     "type": "definition"
@@ -233,7 +233,7 @@
     "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "term": "İncil",
-      "definition": "Hz.İsa (a.s)'a indirilen kitap"
+      "definition": "Yüce Allah'ın Hz. İsa'ya (a.s.) indirdiği ilahi kitaba İncil denir."
     },
     "type": "definition"
   },
@@ -255,7 +255,7 @@
     "topicId": "E2aSkPn1Md3Hzk5HN0Pw",
     "createdAt": "2025-09-21T11:18:31.162Z",
     "content": {
-      "definition": "Vahiy Meleği",
+      "definition": "Allah'ın emir ve vahiylerini peygamberlere ulaştırmakla görevli olan vahiy meleğine Cebrail denir.",
       "term": "Cebrail"
     },
     "courseId": "r5TWTCIlp018sP37lPL3"
@@ -329,7 +329,7 @@
     "unitId": "JiPLN1sC9hQG8PF6us3G",
     "type": "definition",
     "content": {
-      "definition": "Hz.Musa (a.s)'a indirilen kitap",
+      "definition": "Yüce Allah'ın Hz. Musa'ya (a.s.) indirdiği ilahi kitaba Tevrat denir.",
       "term": "Tevrat"
     },
     "courseId": "r5TWTCIlp018sP37lPL3"
@@ -338,7 +338,7 @@
     "id": "yp74TvTSqR8gFtzVjjws",
     "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
-      "definition": "Hz. Musa'nın kardeşi ve ona yardımcı peygamber",
+      "definition": "Hz. Musa'nın kardeşi olup onun tebliğine yardımcı olmak üzere peygamber olarak görevlendirilen elçiye Hz. Harun denir.",
       "term": "Hz.Harun"
     },
     "createdAt": "2025-09-21T11:18:31.162Z",

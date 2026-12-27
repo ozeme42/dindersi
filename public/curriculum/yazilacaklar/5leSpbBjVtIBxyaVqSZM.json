@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-17T14:11:59.771Z",
+  "updatedAt": "2026-12-27T20:21:27.914Z",
   "conceptDefinitions": [
     {
       "concept": "Velayet",
-      "definition": "Bir çocuğun bakımını ve eğitimini üstlenme sorumluluğu"
+      "definition": "Çocuğun bakımı, eğitimi ve haklarının korunması konusunda üstlenilen yasal sorumluluğa velayet denir."
     },
     {
       "definition": "Hz. Muhammed'in peygamberlik görevini yürüttüğü, Kur'an'ın indirildiği ve İslam'ın en güzel şekilde yaşandığı mutluluk devri.",
@@ -11,10 +11,10 @@
     },
     {
       "concept": "Mescid",
-      "definition": "Müslümanların ibadet ettiği yer"
+      "definition": "Müslümanların namaz gibi ibadetlerini topluca yaptıkları ve dinî eğitim aldıkları kutsal mekâna mescit denir."
     },
     {
-      "definition": "Peygamberimizin Mekke'den Medine'ye göç etmesi",
+      "definition": "Peygamberimizin ve Mekkeli Müslümanların 622 yılında Mekke'den Medine'ye göç etmesine hicret denir.",
       "concept": "Hicret"
     },
     {
@@ -23,11 +23,11 @@
     },
     {
       "concept": "Şehit",
-      "definition": "Allah yolunda savaşırken ölen kimse"
+      "definition": "Allah yolunda ve din uğrunda savaşırken hayatını kaybeden kimseye şehit denir."
     },
     {
       "concept": "Sahabe",
-      "definition": "Peygamberimizin arkadaşları"
+      "definition": "Peygamberimiz Hz. Muhammed'i iman ederek gören, onun söz ve davranışlarına şahit olan Müslümanlara sahabe denir."
     },
     {
       "definition": "Hz. Muhammed'e duyulan sevgi ve saygıyı ifade etmek, ona rahmet ve selam dilemek amacıyla söylenen dualı sözler.",

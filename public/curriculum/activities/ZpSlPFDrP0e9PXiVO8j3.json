@@ -18,7 +18,7 @@
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "createdAt": "2025-09-21T16:00:24.718Z",
     "content": {
-      "definition": "Peygamberimizin doğduğu şehir.",
+      "definition": "Mekke, Peygamberimiz Hz. Muhammed'in 571 yılında doğduğu, Kâbe'nin bulunduğu ve Hicaz bölgesinin en önemli şehridir.",
       "term": "Mekke"
     }
   },
@@ -28,7 +28,7 @@
     "createdAt": "2025-09-15T19:24:58.290Z",
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "content": {
-      "definition": "Hz. Muhammed'in ilk eşi.",
+      "definition": "Peygamberimizin ilk eşi olan, onu himaye edip İslam'ı ilk kabul eden ve Peygamberimize büyük destek veren hanım sahabidir.",
       "term": "Hz. Hatice"
     },
     "courseId": "e6sa39FUi02TyzJpvQ89",
@@ -124,7 +124,7 @@
       "title": "",
       "categories": [],
       "text": "",
-      "definition": "Hatice annemizin lakabı",
+      "definition": "Hz. Hatice'nin temizliği ve iffetli oluşu sebebiyle kendisine verilen 'Tahire' lakabıdır.",
       "items": []
     }
   },
@@ -172,7 +172,7 @@
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "content": {
       "term": "Muhammedülemin",
-      "definition": "Güvenilir Muhammed"
+      "definition": "Peygamberimizin peygamberlikten önce de Mekkeliler tarafından verilen ve 'güvenilir Muhammed' anlamına gelen lakabına Muhammedülemin denir."
     },
     "topicId": "ZpSlPFDrP0e9PXiVO8j3",
     "type": "definition",
@@ -195,7 +195,7 @@
     "topicId": "ZpSlPFDrP0e9PXiVO8j3",
     "createdAt": "2025-09-15T19:25:52.142Z",
     "content": {
-      "definition": "İslam öncesi dönem",
+      "definition": "Peygamberimizin peygamberliğinden önce Arap toplumunda putperestliğin, haksızlıkların ve kabile taassubunun yaygın olduğu döneme Cahiliye Dönemi denir.",
       "term": "Cahiliye Dönemi"
     },
     "type": "definition",
@@ -207,7 +207,7 @@
     "content": {
       "text": "",
       "items": [],
-      "definition": "Kâbe’yi tavaf etmek için başlangıç noktası olan taş",
+      "definition": "Kâbe'nin bir köşesinde bulunan, tavafın başlangıç noktası kabul edilen ve cennetten geldiğine inanılan kutsal taşa Hacerülesved denir.",
       "title": "",
       "term": "Hacerülesved",
       "categories": []
@@ -258,7 +258,7 @@
     "topicId": "ZpSlPFDrP0e9PXiVO8j3",
     "content": {
       "term": "Kâbe",
-      "definition": "Mekke'de bulunan kutsal mabet"
+      "definition": "Mekke'de bulunan, Müslümanların kıblesi olan ve Hz. İbrahim ile oğlu Hz. İsmail tarafından inşa edilen kutsal yapıya Kâbe denir."
     },
     "courseId": "e6sa39FUi02TyzJpvQ89"
   },
@@ -321,7 +321,7 @@
       "title": "",
       "categories": [],
       "text": "",
-      "definition": "Peygamberimizin künyesi",
+      "definition": "Peygamberimizin ilk oğlu Kasım'a nispetle kullanılan ve 'Kasım'ın babası' anlamına gelen künyesine Ebul Kasım denir.",
       "items": []
     }
   },
@@ -414,8 +414,8 @@
     "id": "nF8Bmi5I6k7a8PsnATwR",
     "createdAt": "2025-09-15T19:25:52.142Z",
     "content": {
-      "term": "Kâbe Hakemliği",
-      "definition": "Hz. Muhammed'in Hacerülesved'in yerine konulması konusunda hakemlik yaptığı olay"
+      "term": "Hakemlik",
+      "definition": "Kâbe'nin onarımı sırasında Hacerülesved'in yerine konulması konusunda kabileler arasında çıkan anlaşmazlığı Hz. Muhammed'in adil kararıyla çözmesi olayına Kâbe Hakemliği denir."
     },
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "courseId": "e6sa39FUi02TyzJpvQ89",
@@ -438,7 +438,7 @@
     "type": "definition",
     "content": {
       "term": "Tevhit",
-      "definition": "Tek yaratıcı inancı"
+      "definition": "Yüce Allah'ın bir ve tek olduğuna, O'nun eşi ve benzeri bulunmadığına inanmaya tevhit denir."
     },
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "createdAt": "2025-09-21T16:00:24.718Z",
@@ -491,7 +491,7 @@
   {
     "id": "pq243Uavl5eiRg9EReez",
     "content": {
-      "definition": "Peygamberimizin eşi",
+      "definition": "Peygamberimizin oğlu Hz. İbrahim'in annesi olan Hz. Mariye'dir.",
       "term": "Hz. Mariye",
       "title": "",
       "categories": [],
@@ -597,7 +597,7 @@
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "term": "İbrahim",
-      "definition": "Hz. Mariye annemizden olan peygamberimizin oğlu",
+      "definition": "Peygamberimizin Hz. Mariye'den doğan ve küçük yaşta vefat eden oğluna Hz. İbrahim denir.",
       "items": [],
       "text": "",
       "categories": [],

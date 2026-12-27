@@ -12,7 +12,7 @@
   ],
   "conceptDefinitions": [
     {
-      "definition": "Akıl ve zekâ",
+      "definition": "Peygamberlerin Allah tarafından kendilerine verilen üstün akıl, zekâ ve anlayış yeteneğine fetanet denir.",
       "concept": "Fetanet"
     },
     {
@@ -21,18 +21,18 @@
     },
     {
       "concept": "İsmet",
-      "definition": "Günahlardan korunma"
+      "definition": "Peygamberlerin Allah tarafından günahtan, hata ve kötülüklerden korunmuş olmasına ismet denir."
     },
     {
       "concept": "Sıdk",
-      "definition": "Peygamberlerin dürüst ve doğru sözlü olması"
+      "definition": "Peygamberlerin Allah tarafından doğru sözlü olmakla nitelenmesi, söz ve davranışlarında hiçbir yanlışlık bulunmamasına sıdk denir."
     },
     {
       "definition": "İnsanların kötü huylardan uzaklaşmalarını sağlamaya çalışmaları. ",
       "concept": "Tezkiye"
     },
     {
-      "definition": "Allah'ın elçisi",
+      "definition": "Allah'ın emir ve buyruklarını insanlara iletmek üzere seçtiği, kendisine vahiy gönderilen elçiye peygamber denir.",
       "concept": "Peygamber"
     },
     {
@@ -48,48 +48,49 @@
       "concept": "Temsil"
     },
     {
-      "definition": "Tek yaratıcı inancı",
+      "definition": "Yüce Allah'ın bir ve tek olduğuna, O'nun eşi ve benzeri bulunmadığına inanmaya tevhit denir.",
       "concept": "Tevhid"
     },
     {
       "concept": "Risalet",
-      "definition": "Elçilik görevi"
+      "definition": "Peygamberlik görevi ve Allah'ın mesajını insanlara ulaştırma görevine risalet denir."
     },
     {
-      "definition": "Elçi",
+      "definition": "Yüce Allah'ın kendisine vahiy gönderdiği ve insanlara Allah'ın mesajını ileten peygambere resul denir.",
       "concept": "Resul"
     },
     {
       "concept": "Emanet",
-      "definition": "Güvenilirlik"
+      "definition": "Bir kimseye veya kuruma bırakılan, korunması ve sahibine teslim edilmesi gereken şeye emanet denir; emanete sahip çıkmak güvenilirliğin göstergesidir."
     },
     {
       "concept": "Sıdk",
-      "definition": "Doğru sözlülük"
+      "definition": "Peygamberlerin Allah tarafından doğru sözlü olmakla nitelenmesi, söz ve davranışlarında hiçbir yanlışlık bulunmamasına sıdk denir."
     },
     {
       "concept": "Mucize",
-      "definition": "Olağanüstü olay"
+      "definition": "Peygamberlerin Allah'ın izniyle gerçekleştirdikleri, insanların alışılmış ölçülerini aşan olağanüstü olaylara mucize denir."
     },
     {
-      "definition": "Allah'tan gelen mesaj",
+      "definition": "Yüce Allah'ın peygamberlerine iletmek istediği mesaj ve buyruklarına vahiy denir.",
       "concept": "Vahiy"
     },
     {
-      "definition": "Vahyi iletme",
+      "definition": "Peygamberlerin Allah'tan aldıkları vahyi insanlara eksiksiz ve doğru bir şekilde iletmesine tebliğ denir.",
       "concept": "Tebliğ"
     },
     {
       "concept": "Nebi",
-      "definition": "Haberci"
+      "definition": "Yüce Allah'ın vahiy gönderdiği ve insanlara Allah'ın mesajını bildiren peygambere nebi denir."
     },
     {
-      "definition": "Peygamberlik görevi",
+      "definition": "Peygamberlik görevine ve peygamberlerin Allah tarafından seçilmişliğine nübüvvet denir.",
       "concept": "Nübüvvet"
     },
     {
       "definition": "Allah’ın (cc) emirlerine uyanları müjdelemek.",
       "concept": "Tebşir"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-27T20:21:27.914Z"
 }

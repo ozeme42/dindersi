@@ -18,7 +18,7 @@
     "type": "definition",
     "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
-      "definition": "Akıl ve zekâ",
+      "definition": "Peygamberlerin Allah tarafından kendilerine verilen üstün akıl, zekâ ve anlayış yeteneğine fetanet denir.",
       "term": "Fetanet"
     }
   },
@@ -26,7 +26,7 @@
     "id": "4FwyN3UJO9xpg2Fe2cjQ",
     "content": {
       "term": "İsmet",
-      "definition": "Günahlardan korunma"
+      "definition": "Peygamberlerin Allah tarafından günahtan, hata ve kötülüklerden korunmuş olmasına ismet denir."
     },
     "courseId": "r5TWTCIlp018sP37lPL3",
     "createdAt": "2025-09-13T18:01:31.064Z",
@@ -101,7 +101,7 @@
     "type": "definition",
     "createdAt": "2025-09-13T18:37:09.593Z",
     "content": {
-      "definition": "Peygamberlerin dürüst ve doğru sözlü olması",
+      "definition": "Peygamberlerin Allah tarafından doğru sözlü olmakla nitelenmesi, söz ve davranışlarında hiçbir yanlışlık bulunmamasına sıdk denir.",
       "term": "Sıdk"
     },
     "unitId": "JiPLN1sC9hQG8PF6us3G"
@@ -161,7 +161,7 @@
     "type": "definition",
     "content": {
       "term": "Peygamber",
-      "definition": "Allah'ın elçisi"
+      "definition": "Allah'ın emir ve buyruklarını insanlara iletmek üzere seçtiği, kendisine vahiy gönderilen elçiye peygamber denir."
     },
     "createdAt": "2025-09-13T18:01:31.064Z",
     "courseId": "r5TWTCIlp018sP37lPL3",
@@ -239,7 +239,7 @@
     "unitId": "JiPLN1sC9hQG8PF6us3G",
     "content": {
       "items": [],
-      "definition": "Tek yaratıcı inancı",
+      "definition": "Yüce Allah'ın bir ve tek olduğuna, O'nun eşi ve benzeri bulunmadığına inanmaya tevhit denir.",
       "text": "",
       "title": "",
       "categories": [],
@@ -279,7 +279,7 @@
     "type": "definition",
     "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
-      "definition": "Elçilik görevi",
+      "definition": "Peygamberlik görevi ve Allah'ın mesajını insanlara ulaştırma görevine risalet denir.",
       "term": "Risalet"
     },
     "topicId": "dUlyD8ZkXXJV4GUNBPnO",
@@ -343,7 +343,7 @@
       "categories": [],
       "title": "",
       "text": "",
-      "definition": "Elçi"
+      "definition": "Yüce Allah'ın kendisine vahiy gönderdiği ve insanlara Allah'ın mesajını ileten peygambere resul denir."
     },
     "topicTitle": "1.İnsanlara Rehber: Peygamber"
   },
@@ -352,7 +352,7 @@
     "courseId": "r5TWTCIlp018sP37lPL3",
     "createdAt": "2025-09-13T18:01:31.064Z",
     "content": {
-      "definition": "Güvenilirlik",
+      "definition": "Bir kimseye veya kuruma bırakılan, korunması ve sahibine teslim edilmesi gereken şeye emanet denir; emanete sahip çıkmak güvenilirliğin göstergesidir.",
       "term": "Emanet"
     },
     "topicId": "dUlyD8ZkXXJV4GUNBPnO",
@@ -403,7 +403,7 @@
     "type": "definition",
     "content": {
       "term": "Mucize",
-      "definition": "Olağanüstü olay"
+      "definition": "Peygamberlerin Allah'ın izniyle gerçekleştirdikleri, insanların alışılmış ölçülerini aşan olağanüstü olaylara mucize denir."
     },
     "unitId": "JiPLN1sC9hQG8PF6us3G",
     "courseId": "r5TWTCIlp018sP37lPL3",
@@ -417,7 +417,7 @@
     "topicId": "dUlyD8ZkXXJV4GUNBPnO",
     "content": {
       "term": "Vahiy",
-      "definition": "Allah'tan gelen mesaj"
+      "definition": "Yüce Allah'ın peygamberlerine iletmek istediği mesaj ve buyruklarına vahiy denir."
     },
     "courseId": "r5TWTCIlp018sP37lPL3"
   },
@@ -469,7 +469,7 @@
     "id": "l24vzA6ZlFCaWXc4eeHa",
     "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
-      "definition": "Vahyi iletme",
+      "definition": "Peygamberlerin Allah'tan aldıkları vahyi insanlara eksiksiz ve doğru bir şekilde iletmesine tebliğ denir.",
       "term": "Tebliğ"
     },
     "createdAt": "2025-09-13T18:01:31.064Z",
@@ -501,7 +501,7 @@
       "categories": [],
       "items": [],
       "title": "",
-      "definition": "Haberci",
+      "definition": "Yüce Allah'ın vahiy gönderdiği ve insanlara Allah'ın mesajını bildiren peygambere nebi denir.",
       "term": "Nebi"
     },
     "courseId": "r5TWTCIlp018sP37lPL3"
@@ -512,7 +512,7 @@
     "createdAt": "2025-09-13T18:01:31.064Z",
     "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
-      "definition": "Peygamberlik görevi",
+      "definition": "Peygamberlik görevine ve peygamberlerin Allah tarafından seçilmişliğine nübüvvet denir.",
       "term": "Nübüvvet"
     },
     "type": "definition",

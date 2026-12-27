@@ -14,7 +14,7 @@
     "id": "5XA9q7Q0alNAJqZpuX1G",
     "type": "definition",
     "content": {
-      "definition": "Müslümanların ibadet ettiği yer",
+      "definition": "Müslümanların namaz gibi ibadetlerini topluca yaptıkları ve dinî eğitim aldıkları kutsal mekâna mescit denir.",
       "term": "Mescid"
     },
     "courseId": "OgnmTvY8rxVpEIP45iq4",
@@ -60,7 +60,7 @@
     "createdAt": "2026-12-17T14:11:59.771Z",
     "content": {
       "term": "Sahabe",
-      "definition": "Peygamberimizin arkadaşları"
+      "definition": "Peygamberimiz Hz. Muhammed'i iman ederek gören, onun söz ve davranışlarına şahit olan Müslümanlara sahabe denir."
     },
     "topicId": "5leSpbBjVtIBxyaVqSZM",
     "type": "definition",
@@ -237,7 +237,7 @@
     "id": "YpYMEp3586ihIn0eig9U",
     "createdAt": "2026-12-17T14:11:59.771Z",
     "content": {
-      "definition": "Bir çocuğun bakımını ve eğitimini üstlenme sorumluluğu",
+      "definition": "Çocuğun bakımı, eğitimi ve haklarının korunması konusunda üstlenilen yasal sorumluluğa velayet denir.",
       "term": "Velayet"
     },
     "topicId": "5leSpbBjVtIBxyaVqSZM",
@@ -275,7 +275,7 @@
     "topicId": "5leSpbBjVtIBxyaVqSZM",
     "createdAt": "2026-12-17T14:11:59.771Z",
     "content": {
-      "definition": "Peygamberimizin Mekke'den Medine'ye göç etmesi",
+      "definition": "Peygamberimizin ve Mekkeli Müslümanların 622 yılında Mekke'den Medine'ye göç etmesine hicret denir.",
       "term": "Hicret"
     },
     "courseId": "OgnmTvY8rxVpEIP45iq4"
@@ -287,7 +287,7 @@
     "type": "definition",
     "unitId": "cUF2X2vchdqDFkcWMNkj",
     "content": {
-      "definition": "Allah yolunda savaşırken ölen kimse",
+      "definition": "Allah yolunda ve din uğrunda savaşırken hayatını kaybeden kimseye şehit denir.",
       "term": "Şehit"
     },
     "courseId": "OgnmTvY8rxVpEIP45iq4"
