@@ -1,23 +1,24 @@
 [
   {
-    "tag": "Merak & Düşünce Sorusu",
-    "isPublished": true,
-    "thoughtStarter": "Sizce bir insanın 'mümin' yani güvenilen ve inançlı biri olabilmesi için sadece inanması yeterli midir? Arkadaşlarınızla paylaşın.",
-    "type": "hookQuestion",
     "question": "Eğer bir insan dilediği gibi yaşasa ama çevresindeki insanlara hep zarar verse, o kişinin güvenilir olduğunu söyleyebilir miyiz?",
-    "title": "🤔 Derse Başlarken: Bir Düşünelim!"
+    "isPublished": true,
+    "tag": "Merak & Düşünce Sorusu",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "thoughtStarter": "Sizce bir insanın 'mümin' yani güvenilen ve inançlı biri olabilmesi için sadece inanması yeterli midir? Arkadaşlarınızla paylaşın.",
+    "type": "hookQuestion"
   },
   {
-    "isPublished": true,
-    "title": "🎯 Öğrenme Hedefleri",
     "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
     "items": [
       "Mümin kimliğinin temel özelliklerini ve İslam'ın şartlarını açıklayabileceksiniz.",
       "İbadetlerin bireysel ve toplumsal hayatımıza katkılarını kavrayabileceksiniz.",
       "İman ile güzel ahlak arasındaki güçlü bağı fark edip günlük hayatınıza yansıtabileceksiniz."
-    ]
+    ],
+    "isPublished": true
   },
   {
+    "type": "conceptExplanation",
     "title": "Anahtar Kavramlar",
     "items": [
       {
@@ -25,60 +26,59 @@
         "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Hac"
+        "concept": "Hac",
+        "definition": ""
       },
       {
         "concept": "Kelimeişehadet",
         "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Ahlak"
+        "concept": "Ahlak",
+        "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Zekât"
+        "concept": "Zekât",
+        "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Namaz"
+        "concept": "Namaz",
+        "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Güven"
+        "concept": "Güven",
+        "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Sorumluluk"
+        "concept": "Sorumluluk",
+        "definition": ""
       },
       {
         "concept": "İbadet",
         "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Oruç"
+        "concept": "Oruç",
+        "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Mümin"
+        "concept": "Mümin",
+        "definition": ""
       },
       {
-        "definition": "",
-        "concept": "İslam"
+        "concept": "İslam",
+        "definition": ""
       }
-    ],
-    "type": "conceptExplanation"
+    ]
   },
   {
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "activityType": "/oyunlar/kelime-avi/oyun",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topicId": "BpeFac8LEKcwfQ8s1cu3",
-    "activityLabel": "Kelime Avı",
-    "title": "🎮 Kelime Avı Etkinliği",
     "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "activityLabel": "Kelime Avı",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
     "isPublished": true
   },
   {
@@ -87,42 +87,48 @@
     "url": "https://youtu.be/BPcXaIEHGsg"
   },
   {
-    "title": "PDF / Sunu Slaytı",
     "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Mümin Kimliğim",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-tdb-1-3-mumin-kimligim.pdf",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "PDF / Sunu Slaytı",
     "pdfUrl": "https://drive.google.com/file/d/12GnxYGkhFNDF9j6amK6xjl3fewzibOrG/view?usp=drive_link"
   },
   {
+    "isPublished": true,
+    "type": "categoryTable",
+    "description": "İslam dini beş temel şart üzerine kurulmuştur ve bir binanın sütunları gibi müminin hayatını ayakta tutar.",
+    "title": "📊 İslam'ın Temel Şartları ve Anlamları Tablosu",
     "categories": [
       {
-        "color": "emerald",
         "badge": "Temel İbadetler",
         "name": "İnanç ve İbadet Esasları",
         "items": [
           "Kelimeişehadet Getirmek (İnancı dil ile söylemek ve kalple onaylamak)",
           "Namaz Kılmak (Günde beş vakit Allah'ın huzuruna çıkmak ve disiplin kazanmak)",
           "Oruç Tutmak (Ramazan ayında nefse hâkim olup sabretmeyi öğrenmek)"
-        ]
+        ],
+        "color": "emerald"
       },
       {
         "color": "amber",
+        "name": "Sosyal Yardımlaşma",
         "badge": "Toplumsal Dayanışma",
         "items": [
           "Zekât Vermek (Zenginlerin mallarının belli kısmını ihtiyaç sahiplerine vermesi)",
           "Hacca Gitmek (İmkânı olanların Kâbe'yi ziyaret ederek birlik ve kardeşlik oluşturması)"
-        ],
-        "name": "Sosyal Yardımlaşma"
+        ]
       }
     ],
-    "description": "İslam dini beş temel şart üzerine kurulmuştur ve bir binanın sütunları gibi müminin hayatını ayakta tutar.",
-    "tableTitle": "İslam'ın Beş Şartı ve Hayatımıza Etkisi",
-    "isPublished": true,
-    "title": "📊 İslam'ın Temel Şartları ve Anlamları Tablosu",
-    "type": "categoryTable"
+    "tableTitle": "İslam'ın Beş Şartı ve Hayatımıza Etkisi"
   },
   {
-    "title": "3. Mümin Kimliğim - Konu Başlıkları",
-    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
     "type": "topicOutline",
+    "title": "3. Mümin Kimliğim - Konu Başlıkları",
     "items": [
       {
         "title": "Mümin Kimliği ve İslam'ın Anlamı",
@@ -133,29 +139,30 @@
         "number": 2
       },
       {
-        "title": "İman ve Güzel Ahlakın Birlikteliği",
-        "number": 3
+        "number": 3,
+        "title": "İman ve Güzel Ahlakın Birlikteliği"
       }
     ],
-    "isPublished": true
+    "isPublished": true,
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)"
   },
   {
+    "type": "content",
     "title": "Mümin Kimliği ve İslam'ın Anlamı",
     "content": "<ul><li>İslam, teslim olmak ve güven içinde bulunmak demektir.</li><li>Hz. Muhammed'in getirdiği ilahi çağrıyı kabul eden kişiye mümin denir.</li><li>Mümin olmanın ilk adımı kelimeişehadet getirmektir.</li></ul>",
-    "type": "content",
     "isPublished": true
   },
   {
-    "isPublished": true,
-    "title": "İslam'ın Beş Şartı",
     "content": "<ul><li>İslam'ın şartları bir binayı ayakta tutan ana sütunlar gibidir.</li><li>Kelimeişehadet getirmek, namaz kılmak, oruç tutmak, zekât vermek ve hacca gitmek temel şartlardır.</li><li>Bu ibadetler müminin ibadet hayatını ve ahlakını inşa eder.</li></ul>",
-    "type": "content"
+    "type": "content",
+    "title": "İslam'ın Beş Şartı",
+    "isPublished": true
   },
   {
-    "title": "İman ve Güzel Ahlakın Birlikteliği",
-    "content": "<ul><li>İbadetler insanı Allah'a yakınlaştırır ve güzel ahlak kazandırır.</li><li>Mümin; doğruluk, adalet, nezaket ve sorumluluk sahibi kişidir.</li><li>İman ile güzel ahlak birbirini tamamlayan iki parçadır.</li></ul>",
     "type": "content",
-    "isPublished": true
+    "title": "İman ve Güzel Ahlakın Birlikteliği",
+    "isPublished": true,
+    "content": "<ul><li>İbadetler insanı Allah'a yakınlaştırır ve güzel ahlak kazandırır.</li><li>Mümin; doğruluk, adalet, nezaket ve sorumluluk sahibi kişidir.</li><li>İman ile güzel ahlak birbirini tamamlayan iki parçadır.</li></ul>"
   },
   {
     "type": "visual",
@@ -163,10 +170,12 @@
     "imageUrl": "https://lh3.googleusercontent.com/d/1Ohd-9gMZvxXxMHyBjFxLY1Q8jXk3z0zH"
   },
   {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
     "cards": [
       {
-        "definition": "Belirli vakitlerde yerine getirilen, insanı Allah ile bağ kurmaya ve disiplinli yaşamaya yönelten farz ibadettir.",
-        "term": "Namaz"
+        "term": "Namaz",
+        "definition": "Belirli vakitlerde yerine getirilen, insanı Allah ile bağ kurmaya ve disiplinli yaşamaya yönelten farz ibadettir."
       },
       {
         "term": "Hac",
@@ -177,98 +186,96 @@
         "definition": "Kişinin yaptığı veya yapmadığı her türlü eylemin neticesini üstlenme ve bilincinde olma durumudur."
       },
       {
-        "definition": "İlahi çağrıyı özgür iradesiyle kabul eden, Allah’ın var ve bir olduğunu dil ile söyleyip kalbiyle tasdik eden kimisedir.",
-        "term": "Mümin"
+        "term": "Mümin",
+        "definition": "İlahi çağrıyı özgür iradesiyle kabul eden, Allah’ın var ve bir olduğunu dil ile söyleyip kalbiyle tasdik eden kimisedir."
       },
       {
         "term": "Yardımlaşma",
         "definition": "İmkanları başkalarıyla paylaşarak ihtiyaç sahiplerinin sıkıntılarını giderme ve toplumsal dayanışmayı güçlendirme eylemidir."
       },
       {
-        "definition": "Dinen zengin sayılan kişilerin mallarının belli bir kısmını her yıl ihtiyaç sahipleriyle paylaşmasıdır.",
-        "term": "Zekât"
+        "term": "Zekât",
+        "definition": "Dinen zengin sayılan kişilerin mallarının belli bir kısmını her yıl ihtiyaç sahipleriyle paylaşmasıdır."
       },
       {
-        "definition": "İnsanların birbirine karşı dürüst, tutarlı ve zarar vermeyeceğinden emin olunan bir huzur ortamı yaratmasıdır.",
-        "term": "Güven"
+        "term": "Güven",
+        "definition": "İnsanların birbirine karşı dürüst, tutarlı ve zarar vermeyeceğinden emin olunan bir huzur ortamı yaratmasıdır."
       },
       {
-        "definition": "Ramazan ayı boyunca belli vakitlerde yeme, içme ve nefsi kötü davranışlardan uzak tutarak iradeye hâkim olma becerisidir.",
-        "term": "Oruç"
+        "term": "Oruç",
+        "definition": "Ramazan ayı boyunca belli vakitlerde yeme, içme ve nefsi kötü davranışlardan uzak tutarak iradeye hâkim olma becerisidir."
       },
       {
-        "definition": "İnancın dil ile söylenmesi ve kalple onaylanması olup, İslam’a girmenin ilk şartı ve inancın ifadesidir.",
-        "term": "Kelimeişehadet"
+        "term": "Kelimeişehadet",
+        "definition": "İnancın dil ile söylenmesi ve kalple onaylanması olup, İslam’a girmenin ilk şartı ve inancın ifadesidir."
       },
       {
         "term": "İbadet",
         "definition": "Yaratıcıya duyulan sevgi ve saygının gösterilmesi, O'nun rızasını kazanmak için yapılan her türlü güzel ve hayırlı eylemdir."
       },
       {
-        "definition": "Teslim olmak, güven ve emniyette bulunmak anlamlarına gelen, Yüce Allah tarafından Hz. Muhammed aracılığıyla gönderilen son ilahi dindir.",
-        "term": "İslam"
+        "term": "İslam",
+        "definition": "Teslim olmak, güven ve emniyette bulunmak anlamlarına gelen, Yüce Allah tarafından Hz. Muhammed aracılığıyla gönderilen son ilahi dindir."
       },
       {
         "term": "Ahlak",
         "definition": "Bir bireyin sergilediği tutum, davranış ve erdemlerin bütünü olup, inancın dışa yansıyan en güzel biçimidir."
       }
-    ],
-    "title": "Bilgi Kartları",
-    "type": "flashcard"
+    ]
   },
   {
-    "title": "Anagram Kartları",
     "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
     "cards": [
       {
-        "scrambledWord": "DŞYARIMALMA",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Yardımlaşma\"",
-        "correctAnswer": "YARDIMLAŞMA"
+        "correctAnswer": "YARDIMLAŞMA",
+        "scrambledWord": "DŞYARIMALMA"
       },
       {
-        "correctAnswer": "HAC",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hac\"",
+        "correctAnswer": "HAC",
         "scrambledWord": "CAH"
       },
       {
-        "correctAnswer": "KELİMEİŞEHADET",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kelimeişehadet\"",
+        "correctAnswer": "KELİMEİŞEHADET",
         "scrambledWord": "İHDİKETMLEŞAEE"
       },
       {
-        "scrambledWord": "HLKAA",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ahlak\"",
-        "correctAnswer": "AHLAK"
+        "correctAnswer": "AHLAK",
+        "scrambledWord": "HLKAA"
       },
       {
-        "scrambledWord": "EÂZTK",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Zekât\"",
         "correctAnswer": "ZEKÂT",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Zekât\""
+        "scrambledWord": "EÂZTK"
       },
       {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Namaz\"",
         "correctAnswer": "NAMAZ",
-        "scrambledWord": "MZNAA",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Namaz\""
+        "scrambledWord": "MZNAA"
       },
       {
-        "correctAnswer": "GÜVEN",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Güven\"",
+        "correctAnswer": "GÜVEN",
         "scrambledWord": "VENGÜ"
       },
       {
-        "scrambledWord": "OSULMRULKU",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sorumluluk\"",
         "correctAnswer": "SORUMLULUK",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sorumluluk\""
+        "scrambledWord": "OSULMRULKU"
       },
       {
-        "correctAnswer": "İBADET",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İbadet\"",
+        "correctAnswer": "İBADET",
         "scrambledWord": "DATİEB"
       },
       {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Oruç\"",
         "correctAnswer": "ORUÇ",
-        "scrambledWord": "UOÇR",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Oruç\""
+        "scrambledWord": "UOÇR"
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mümin\"",
@@ -276,26 +283,25 @@
         "scrambledWord": "MMNİÜ"
       },
       {
-        "scrambledWord": "İASLM",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İslam\"",
-        "correctAnswer": "İSLAM"
+        "correctAnswer": "İSLAM",
+        "scrambledWord": "İASLM"
       }
     ]
   },
   {
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
     "questions": [
       {
         "statement": "Kelimeişehadet getirmek İslam'a girmenin ilk şartıdır.",
         "isTrue": true
       },
       {
-        "statement": "Zekât sadece maddi bir yardımdır ve toplumsal ilişkilerle hiçbir bağı yoktur.",
-        "isTrue": false
+        "isTrue": false,
+        "statement": "Zekât sadece maddi bir yardımdır ve toplumsal ilişkilerle hiçbir bağı yoktur."
       },
       {
-        "statement": "İman ile güzel ahlak birbirini tamamlayan iki parçadır.",
-        "isTrue": true
+        "isTrue": true,
+        "statement": "İman ile güzel ahlak birbirini tamamlayan iki parçadır."
       },
       {
         "statement": "Namaz kılmak insanı sadece yorar ve zaman kaybına neden olur.",
@@ -303,22 +309,26 @@
       }
     ],
     "type": "trueFalseList",
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
     "isPublished": true
   },
   {
-    "isPublished": true,
+    "type": "mcq",
     "options": [
       "Mümin",
       "Zengin",
       "Hacı",
       "Oruçlu"
     ],
-    "title": "❓ Kontrol Sorusu 1",
+    "isPublished": true,
     "question": "İslam dinine göre, Allah'ın var ve bir olduğunu kabul edip bunu sözle ifade eden kişiye ne ad verilir?",
-    "correctAnswer": "Mümin",
-    "type": "mcq"
+    "title": "❓ Kontrol Sorusu 1",
+    "correctAnswer": "Mümin"
   },
   {
+    "title": "❓ Kontrol Sorusu 2",
+    "isPublished": true,
+    "correctAnswer": "Kitap okumak",
     "options": [
       "Namaz kılmak",
       "Kitap okumak",
@@ -326,10 +336,7 @@
       "Oruç tutmak"
     ],
     "type": "mcq",
-    "question": "Aşağıdakilerden hangisi İslam'ın beş temel şartından biri değildir?",
-    "title": "❓ Kontrol Sorusu 2",
-    "correctAnswer": "Kitap okumak",
-    "isPublished": true
+    "question": "Aşağıdakilerden hangisi İslam'ın beş temel şartından biri değildir?"
   },
   {
     "question": "Mümin kimliğinin temelini oluşturan ve inancın dil ile söylenip kalple onaylanmasını sağlayan ifade hangisidir?",
@@ -339,14 +346,14 @@
       "Sübhaneke",
       "Fatiha suresi"
     ],
-    "correctAnswer": "Kelimeişehadet",
-    "type": "mcq",
     "isPublished": true,
-    "title": "❓ Kontrol Sorusu 3"
+    "title": "❓ Kontrol Sorusu 3",
+    "correctAnswer": "Kelimeişehadet",
+    "type": "mcq"
   },
   {
-    "isPublished": true,
     "type": "fitb",
+    "correctAnswer": "sütunlar",
     "title": "✍️ Boşluk Doldurma 1",
     "options": [
       "sütunlar",
@@ -354,40 +361,40 @@
       "pencereler",
       "çatılar"
     ],
-    "correctAnswer": "sütunlar",
-    "sentenceWithBlank": "İslam'ın beş şartı, bir binayı ayakta tutan ana ___ gibidir."
+    "sentenceWithBlank": "İslam'ın beş şartı, bir binayı ayakta tutan ana ___ gibidir.",
+    "isPublished": true
   },
   {
-    "title": "✍️ Boşluk Doldurma 2",
-    "isPublished": true,
     "sentenceWithBlank": "Oruç tutmak insana iradesine hâkim olmayı ve ___ kazandırır.",
-    "correctAnswer": "sabretmeyi",
     "type": "fitb",
+    "title": "✍️ Boşluk Doldurma 2",
     "options": [
       "sabretmeyi",
       "kızmayı",
       "tembelliği",
       "bencilliği"
-    ]
+    ],
+    "correctAnswer": "sabretmeyi",
+    "isPublished": true
   },
   {
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "type": "activityLink",
-    "topicId": "BpeFac8LEKcwfQ8s1cu3",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "title": "🎮 Kavram Avı Etkinliği",
     "activityLabel": "Kavram Avı",
-    "isPublished": true,
-    "activityType": "/oyunlar/kavram-avi/oyun"
+    "type": "activityLink",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "title": "🎮 Kavram Avı Etkinliği",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "isPublished": true
   },
   {
-    "activityLabel": "Kavram Eşleştirme",
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "topicId": "BpeFac8LEKcwfQ8s1cu3",
-    "isPublished": true,
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
     "type": "activityLink",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
     "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "jBx7iE5eK5eFQRvCU008"
+    "isPublished": true,
+    "activityLabel": "Kavram Eşleştirme"
   }
 ]
