@@ -66,6 +66,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 1.ÜNİTE İSLAM VE AHLAK",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-tdb-unite-1.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "İslam dini, inanç ile güzel ahlakı birleştiren mükemmel bir hayat rehberidir.",

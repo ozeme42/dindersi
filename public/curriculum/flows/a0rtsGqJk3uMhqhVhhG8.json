@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Temizlik Çeşitleri",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-tdb-2-2-temizlik-cesitleri.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "İslam dininde temizlik maddi, hükmi ve manevi olmak üzere üç başlıkta incelenir.",

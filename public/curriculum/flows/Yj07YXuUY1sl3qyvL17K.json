@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Temizlik İmanın Yarısıdır",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-tdb-2-1-temizlik-imanin-yarisidir.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Dinimiz temizliğe çok önem verir ve hayatımızın vazgeçilmez bir parçası sayar.",
