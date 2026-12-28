@@ -2,7 +2,7 @@
 
 import React, { useState, useMemo, useEffect } from 'react';
 import Link from 'next/link';
-import { doc, updateDoc } from 'firebase/firestore';
+import { doc, getDoc, updateDoc } from 'firebase/firestore';
 import { db } from '@/lib/firebase';
 import {
     ADVENTURE_STAGES,
@@ -12,6 +12,7 @@ import {
     getPlayerRank,
     computeAdventureStats,
     toCloudAdventurePayload,
+    recomputeUnlockedStage,
     findMatchingGuestStudent,
     buildAdventureFromQuranProgress,
     summarizeQuranProgressForMatch,
@@ -37,7 +38,9 @@ import {
     ArrowRight,
     Download,
     Upload,
-    Link2
+    Link2,
+    Trash2,
+    RotateCcw
 } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
@@ -74,6 +77,8 @@ function toCompatibleAdventureData(
             xp: 0,
             streak: 0,
             teacherFreeMode: Boolean(rawAdv?.teacherFreeMode),
+            accessLocked: Boolean(rawAdv?.accessLocked),
+            lastResetAt: rawAdv?.lastResetAt,
             curriculumVersion: CURRENT_CURRICULUM_VERSION
         };
     }
@@ -88,6 +93,8 @@ function toCompatibleAdventureData(
         xp: rawAdv?.xp || 0,
         streak: rawAdv?.streak || 0,
         teacherFreeMode: Boolean(rawAdv?.teacherFreeMode),
+        accessLocked: Boolean(rawAdv?.accessLocked),
+        lastResetAt: rawAdv?.lastResetAt,
         lastStageTitle: rawAdv?.lastStageTitle,
         lastActivityAt: rawAdv?.lastActivityAt,
         curriculumVersion: CURRENT_CURRICULUM_VERSION,
@@ -120,6 +127,7 @@ export function TeacherStudentAdventureCard({
 }) {
     const { toast } = useToast();
     const [isSaving, setIsSaving] = useState(false);
+    const [restartStep, setRestartStep] = useState<number>(1);
 
     const autoMatchedGuest = useMemo(
         () => findMatchingGuestStudent(student, guestStudents),
@@ -154,13 +162,20 @@ export function TeacherStudentAdventureCard({
 
     const isDark = ambianceTheme === 'dark';
 
-    // Öğretmenin tek tıkla Diyanet adımını onaylaması / geri alması
+    useEffect(() => {
+        setRestartStep(compatAdv.unlockedStage || 1);
+    }, [student.uid, compatAdv.unlockedStage]);
+
+    // Öğretmenin tek tıkla Diyanet adımını onaylaması / silmesi
     const handleTeacherToggleStage = async (stageId: number) => {
         if (isSaving) return;
         setIsSaving(true);
         try {
             const baseData = toCompatibleAdventureData(rawAdv, student.displayName || 'Öğrenci');
-            const alreadyPassed = baseData.stageMastered[stageId]?.examPassed;
+            const stageStars = Number(baseData.stageStars[stageId]) || 0;
+            const alreadyPassed = Boolean(
+                baseData.stageMastered[stageId]?.examPassed || stageStars > 0
+            );
             const stageObj = ADVENTURE_STAGES.find(s => s.id === stageId);
 
             if (alreadyPassed) {
@@ -170,6 +185,8 @@ export function TeacherStudentAdventureCard({
                 if (stageObj) {
                     baseData.badges = baseData.badges.filter(b => b !== stageObj.badgeId);
                 }
+                baseData.unlockedStage = recomputeUnlockedStage(baseData);
+                baseData.lastResetAt = new Date().toISOString();
             } else {
                 baseData.stageMastered[stageId] = {
                     learnDone: true,
@@ -192,7 +209,9 @@ export function TeacherStudentAdventureCard({
 
             const payload = toCloudAdventurePayload(
                 baseData,
-                stageObj ? `Adım ${stageObj.id}: ${stageObj.shortTitle} (Öğretmen)` : undefined
+                stageObj
+                    ? `Adım ${stageObj.id}: ${stageObj.shortTitle}${alreadyPassed ? ' (Öğretmen Sil)' : ' (Öğretmen)'}`
+                    : undefined
             );
 
             await updateDoc(doc(db, 'users', student.uid), {
@@ -201,8 +220,10 @@ export function TeacherStudentAdventureCard({
 
             onStudentUpdated?.(student.uid, payload);
             toast({
-                title: alreadyPassed ? 'Adım Onayı Kaldırıldı' : 'Adım Onaylandı ✅',
-                description: `${student.displayName} için Diyanet Adım ${stageId} güncellendi.`
+                title: alreadyPassed ? 'Adım Silindi 🗑️' : 'Adım Onaylandı ✅',
+                description: alreadyPassed
+                    ? `${student.displayName} için Diyanet Adım ${stageId} silindi; ilerleme Adım ${payload.unlockedStage}'e kilitlendi.`
+                    : `${student.displayName} için Diyanet Adım ${stageId} onaylandı.`
             });
         } catch (e: any) {
             console.error('Teacher adventure update error:', e);
@@ -211,6 +232,122 @@ export function TeacherStudentAdventureCard({
                 description: e?.message || 'Firestore kaydı güncellenemedi.',
                 variant: 'destructive'
             });
+        } finally {
+            setIsSaving(false);
+        }
+    };
+
+    // Belirtilen adım ve sonrasındaki tüm ilerlemeyi siler, öğrenciyi o adımdan yeniden başlatır.
+    const handleResetFromStage = async (fromStep: number) => {
+        if (isSaving) return;
+        const stepNo = Math.min(TOTAL_ADVENTURE_STAGES, Math.max(1, Math.round(fromStep) || 1));
+        const fromLabel = stepNo <= 1 ? 'Tüm ilerleme' : `Adım ${stepNo} ve sonraki adımlar`;
+        const confirmed =
+            typeof window === 'undefined'
+                ? true
+                : window.confirm(
+                      `${student.displayName} için ${fromLabel} silinecek ve öğrenci Adım ${stepNo}'den yeniden başlatılacak. Emin misiniz?`
+                  );
+        if (!confirmed) return;
+
+        setIsSaving(true);
+        try {
+            const baseData = toCompatibleAdventureData(rawAdv, student.displayName || 'Öğrenci');
+            for (const st of ADVENTURE_STAGES) {
+                if (st.id >= stepNo) {
+                    delete baseData.stageMastered[st.id];
+                    delete baseData.stageStars[st.id];
+                    delete baseData.stageScores[st.id];
+                    baseData.badges = baseData.badges.filter(b => b !== st.badgeId);
+                }
+            }
+            baseData.unlockedStage = stepNo;
+            baseData.teacherFreeMode = false;
+            baseData.streak = 0;
+            const remainingCompleted = ADVENTURE_STAGES.filter(
+                st =>
+                    st.id < stepNo &&
+                    (baseData.stageMastered[st.id]?.examPassed ||
+                        (Number(baseData.stageStars[st.id]) || 0) > 0)
+            ).length;
+            baseData.xp = remainingCompleted * 60;
+            baseData.lastResetAt = new Date().toISOString();
+
+            const stageObj = ADVENTURE_STAGES.find(s => s.id === stepNo);
+            const payload = toCloudAdventurePayload(
+                baseData,
+                stageObj
+                    ? `Adım ${stepNo}: ${stageObj.shortTitle} (Öğretmen Sıfırladı)`
+                    : `Adım ${stepNo} (Öğretmen Sıfırladı)`
+            );
+
+            await updateDoc(doc(db, 'users', student.uid), {
+                elifbaAdventure: payload
+            });
+            onStudentUpdated?.(student.uid, payload);
+            setRestartStep(stepNo);
+            toast({
+                title: stepNo <= 1 ? 'İlerleme Sıfırlandı 🗑️' : `Adım ${stepNo}'den Yeniden Başlatıldı 🔁`,
+                description:
+                    stepNo <= 1
+                        ? `${student.displayName} için tüm Elifba Macerası ilerlemesi silindi.`
+                        : `${student.displayName} için Adım ${stepNo} ve sonrası silindi; diğer adımlar kilitlendi.`
+            });
+        } catch (e: any) {
+            console.error('Teacher adventure reset error:', e);
+            toast({
+                title: 'Sıfırlama Hatası',
+                description: e?.message || 'Firestore kaydı güncellenemedi.',
+                variant: 'destructive'
+            });
+        } finally {
+            setIsSaving(false);
+        }
+    };
+
+    // Öğrencinin güncel Elifba Macerası kaydını Firestore'dan yeniden çeker.
+    const handleRefreshStudentAdventure = async () => {
+        if (isSaving) return;
+        setIsSaving(true);
+        try {
+            const snap = await getDoc(doc(db, 'users', student.uid));
+            if (!snap.exists()) {
+                toast({ title: 'Kayıt Bulunamadı', description: 'Öğrenci belgesi bulunamadı.', variant: 'destructive' });
+                return;
+            }
+            const freshAdv = snap.data()?.elifbaAdventure;
+            if (!freshAdv) {
+                toast({ title: 'Kayıt Yok', description: 'Öğrencinin henüz Elifba Macerası kaydı yok.' });
+                return;
+            }
+            onStudentUpdated?.(student.uid, freshAdv);
+            toast({ title: 'Yenilendi 🔄', description: `${student.displayName} için güncel ilerleme yüklendi.` });
+        } catch (e: any) {
+            toast({ title: 'Yenileme Hatası', description: e?.message || 'Kayıt yenilenemedi.', variant: 'destructive' });
+        } finally {
+            setIsSaving(false);
+        }
+    };
+
+    const handleToggleAccessLock = async () => {
+        if (isSaving) return;
+        setIsSaving(true);
+        try {
+            const baseData = toCompatibleAdventureData(rawAdv, student.displayName || 'Öğrenci');
+            baseData.accessLocked = !baseData.accessLocked;
+            const payload = toCloudAdventurePayload(baseData);
+            await updateDoc(doc(db, 'users', student.uid), {
+                elifbaAdventure: payload
+            });
+            onStudentUpdated?.(student.uid, payload);
+            toast({
+                title: payload.accessLocked ? 'Elifba Erişimi Kilitlendi 🔒' : 'Elifba Erişimi Açıldı 🔓',
+                description: payload.accessLocked
+                    ? `${student.displayName} Elifba Macerası'na giremeyecek.`
+                    : `${student.displayName} Elifba Macerası'na tekrar erişebilir.`
+            });
+        } catch (e: any) {
+            toast({ title: 'Hata', description: e?.message || 'İşlem başarısız.', variant: 'destructive' });
         } finally {
             setIsSaving(false);
         }
@@ -373,31 +510,73 @@ export function TeacherStudentAdventureCard({
                         </div>
                     </div>
 
-                    <Button
-                        type="button"
-                        size="sm"
-                        variant="outline"
-                        disabled={isSaving}
-                        onClick={handleToggleTeacherFreeMode}
-                        className={cn(
-                            'rounded-xl text-xs font-black gap-1.5 cursor-pointer shrink-0',
-                            compatAdv.teacherFreeMode
-                                ? 'bg-amber-500/15 border-amber-400/50 text-amber-600 hover:bg-amber-500/25'
-                                : isDark
-                                ? 'border-white/15 bg-white/5 text-slate-300 hover:bg-white/10'
-                                : 'border-slate-300 text-slate-700 hover:bg-slate-100'
-                        )}
-                        title="Bu öğrencinin kilitli adımlara da serbestçe erişmesine izin ver"
-                    >
-                        {isSaving ? (
-                            <Loader2 className="w-3.5 h-3.5 animate-spin" />
-                        ) : compatAdv.teacherFreeMode ? (
-                            <Unlock className="w-3.5 h-3.5" />
-                        ) : (
-                            <Lock className="w-3.5 h-3.5" />
-                        )}
-                        <span>{compatAdv.teacherFreeMode ? 'Serbest Erişim Açık' : 'Aşamalı Kilitli'}</span>
-                    </Button>
+                    <div className="flex flex-wrap items-center gap-1.5 shrink-0">
+                        <Button
+                            type="button"
+                            size="sm"
+                            variant="outline"
+                            disabled={isSaving}
+                            onClick={handleRefreshStudentAdventure}
+                            className={cn(
+                                'rounded-xl text-xs font-black gap-1.5 cursor-pointer',
+                                isDark
+                                    ? 'border-white/15 bg-white/5 text-slate-300 hover:bg-white/10'
+                                    : 'border-slate-300 text-slate-700 hover:bg-slate-100'
+                            )}
+                            title="Öğrencinin güncel Elifba Macerası kaydını yenile"
+                        >
+                            <RefreshCw className={cn('w-3.5 h-3.5', isSaving && 'animate-spin')} />
+                            <span>Yenile</span>
+                        </Button>
+
+                        <Button
+                            type="button"
+                            size="sm"
+                            variant="outline"
+                            disabled={isSaving}
+                            onClick={handleToggleAccessLock}
+                            className={cn(
+                                'rounded-xl text-xs font-black gap-1.5 cursor-pointer',
+                                compatAdv.accessLocked
+                                    ? 'bg-rose-500/15 border-rose-400/50 text-rose-600 hover:bg-rose-500/25'
+                                    : isDark
+                                    ? 'border-white/15 bg-white/5 text-slate-300 hover:bg-white/10'
+                                    : 'border-slate-300 text-slate-700 hover:bg-slate-100'
+                            )}
+                            title="Öğrencinin Elifba Macerası'na erişimini kilitle / aç"
+                        >
+                            {compatAdv.accessLocked ? (
+                                <Lock className="w-3.5 h-3.5" />
+                            ) : (
+                                <Unlock className="w-3.5 h-3.5" />
+                            )}
+                            <span>{compatAdv.accessLocked ? 'Erişim Kilitli' : 'Erişimi Kilitle'}</span>
+                        </Button>
+
+                        <Button
+                            type="button"
+                            size="sm"
+                            variant="outline"
+                            disabled={isSaving}
+                            onClick={handleToggleTeacherFreeMode}
+                            className={cn(
+                                'rounded-xl text-xs font-black gap-1.5 cursor-pointer',
+                                compatAdv.teacherFreeMode
+                                    ? 'bg-amber-500/15 border-amber-400/50 text-amber-600 hover:bg-amber-500/25'
+                                    : isDark
+                                    ? 'border-white/15 bg-white/5 text-slate-300 hover:bg-white/10'
+                                    : 'border-slate-300 text-slate-700 hover:bg-slate-100'
+                            )}
+                            title="Bu öğrencinin kilitli adımlara da serbestçe erişmesine izin ver"
+                        >
+                            {compatAdv.teacherFreeMode ? (
+                                <Unlock className="w-3.5 h-3.5" />
+                            ) : (
+                                <Lock className="w-3.5 h-3.5" />
+                            )}
+                            <span>{compatAdv.teacherFreeMode ? 'Serbest Erişim Açık' : 'Aşamalı Kilitli'}</span>
+                        </Button>
+                    </div>
                 </div>
             </CardHeader>
 
@@ -561,11 +740,80 @@ export function TeacherStudentAdventureCard({
                     <Progress value={stats.percent} className="h-2.5" />
                 </div>
 
+                {/* Öğretmen Adım Silme / Yeniden Başlatma Araçları */}
+                <div
+                    className={cn(
+                        'rounded-2xl p-3 border space-y-2.5',
+                        isDark
+                            ? 'bg-rose-500/10 border-rose-400/25'
+                            : 'bg-rose-50/70 border-rose-200'
+                    )}
+                >
+                    <div className="flex items-center gap-2 text-xs font-black">
+                        <RotateCcw className="w-3.5 h-3.5 text-rose-500" />
+                        <span>Adım Silme &amp; Yeniden Başlatma</span>
+                    </div>
+                    <div className="flex flex-col sm:flex-row sm:items-center gap-2">
+                        <Select
+                            value={String(restartStep)}
+                            onValueChange={value => setRestartStep(Number(value))}
+                        >
+                            <SelectTrigger
+                                className={cn(
+                                    'w-full sm:w-[240px] h-9 rounded-xl text-xs font-bold',
+                                    isDark
+                                        ? 'bg-slate-900 border-white/15 text-white'
+                                        : 'bg-white border-rose-200 text-slate-900'
+                                )}
+                            >
+                                <SelectValue placeholder="Adım seç..." />
+                            </SelectTrigger>
+                            <SelectContent className="max-h-72">
+                                {ADVENTURE_STAGES.map(st => (
+                                    <SelectItem key={st.id} value={String(st.id)} className="text-xs font-semibold">
+                                        Adım {st.id}: {st.shortTitle}
+                                    </SelectItem>
+                                ))}
+                            </SelectContent>
+                        </Select>
+                        <Button
+                            type="button"
+                            size="sm"
+                            disabled={isSaving}
+                            onClick={() => handleResetFromStage(restartStep)}
+                            className="h-9 rounded-xl text-xs font-black gap-1.5 bg-rose-600 hover:bg-rose-500 text-white cursor-pointer"
+                        >
+                            <Trash2 className="w-3.5 h-3.5" />
+                            <span>Adım {restartStep}&apos;den Sil &amp; Başlat</span>
+                        </Button>
+                        <Button
+                            type="button"
+                            size="sm"
+                            variant="outline"
+                            disabled={isSaving}
+                            onClick={() => handleResetFromStage(1)}
+                            className={cn(
+                                'h-9 rounded-xl text-xs font-black gap-1.5 cursor-pointer',
+                                isDark
+                                    ? 'border-white/20 bg-white/5 text-white hover:bg-white/10'
+                                    : 'border-rose-300 bg-white text-rose-700 hover:bg-rose-100'
+                            )}
+                        >
+                            <RotateCcw className="w-3.5 h-3.5" />
+                            <span>Tümünü Sıfırla</span>
+                        </Button>
+                    </div>
+                    <p className="text-[11px] font-medium opacity-75 leading-snug">
+                        Seçilen adım ve sonrasındaki tüm yıldız, sınav ve rozet kayıtları silinir; öğrenci o adımdan devam eder ve
+                        sonraki adımlar kilitlenir. Tek bir tamamlanmış adımı silmek için aşağıdaki adım kartına tıklayabilirsiniz.
+                    </p>
+                </div>
+
                 {/* 4 Bölüm / 30 Diyanet Adımı Detay Matrisi (Tıklayarak Hızlı Öğretmen Onayı) */}
                 <div className="space-y-3">
                     <div className="flex items-center justify-between text-xs">
                         <span className="font-black uppercase tracking-wider opacity-70">
-                            4 Diyanet Bölümü • {TOTAL_ADVENTURE_STAGES} Adım Detayı (Onaylamak / Geri Almak İçin Tıklayın)
+                            4 Diyanet Bölümü • {TOTAL_ADVENTURE_STAGES} Adım Detayı (Onaylamak İçin Tıklayın; Tamamlanan Adım Silinir)
                         </span>
                     </div>
 
@@ -605,7 +853,11 @@ export function TeacherStudentAdventureCard({
                                                     type="button"
                                                     disabled={isSaving}
                                                     onClick={() => handleTeacherToggleStage(st.id)}
-                                                    title={`Adım ${st.id}: ${st.title} — Onaylamak veya durumu değiştirmek için tıklayın`}
+                                                    title={
+                                                        isPassed
+                                                            ? `Adım ${st.id}: ${st.title} — Silmek için tıklayın`
+                                                            : `Adım ${st.id}: ${st.title} — Öğretmen onayı vermek için tıklayın`
+                                                    }
                                                     className={cn(
                                                         'p-2 rounded-xl border text-left transition-all cursor-pointer flex flex-col justify-between gap-1 hover:scale-[1.02]',
                                                         isPassed
@@ -671,7 +923,8 @@ export function TeacherClassAdventureTracker({
     selectedBranch,
     ambianceTheme = 'light',
     onStudentUpdated,
-    onGuestProgressUpdated
+    onGuestProgressUpdated,
+    onRefresh
 }: {
     students: UserProfile[];
     guestStudents?: UserProfile[];
@@ -683,6 +936,7 @@ export function TeacherClassAdventureTracker({
     ambianceTheme?: 'light' | 'dark';
     onStudentUpdated: (uid: string, nextAdv: NonNullable<UserProfile['elifbaAdventure']>) => void;
     onGuestProgressUpdated?: () => void;
+    onRefresh?: () => void | Promise<void>;
 }) {
     const { toast } = useToast();
     const [search, setSearch] = useState('');
@@ -1094,6 +1348,25 @@ export function TeacherClassAdventureTracker({
                         Sırala: {sortBy === 'progress' ? 'İlerlemeye Göre' : 'İsme Göre'}
                     </button>
 
+                    {onRefresh && (
+                        <Button
+                            type="button"
+                            size="sm"
+                            variant="outline"
+                            onClick={() => void onRefresh()}
+                            className={cn(
+                                'h-8 px-3 rounded-xl font-black text-xs cursor-pointer gap-1.5',
+                                isDark
+                                    ? 'border-white/15 bg-white/5 text-slate-200 hover:bg-white/10'
+                                    : 'border-slate-300 bg-white text-slate-700 hover:bg-slate-100'
+                            )}
+                            title="Öğrenci listesini ve Elifba ilerlemelerini Firestore'dan yenile"
+                        >
+                            <RefreshCw className="w-3.5 h-3.5" />
+                            <span>Yenile</span>
+                        </Button>
+                    )}
+
                     {guestStudents.length > 0 && students.length > 0 && (
                         <Button
                             type="button"
@@ -1199,6 +1472,13 @@ export function TeacherClassAdventureTracker({
                                         </div>
                                         <Progress value={st.percent} className="h-2" />
                                     </div>
+
+                                    {compatAdv.accessLocked && (
+                                        <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl border border-rose-300 bg-rose-50 text-rose-700 text-[11px] font-black">
+                                            <Lock className="w-3 h-3" />
+                                            <span>Elifba Erişimi Öğretmen Tarafından Kilitli</span>
+                                        </div>
+                                    )}
 
                                     {/* Eşleşen Sanal Öğrenci Bilgisi */}
                                     {hasGuestProgress && matchedGuest && (

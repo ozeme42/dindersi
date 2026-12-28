@@ -470,6 +470,32 @@ export default function ElifbaMaceraPage() {
         );
     }
 
+    if (playerData.accessLocked && !isTeacherUser) {
+        return (
+            <div className="min-h-screen bg-gradient-to-b from-slate-50 to-sky-50 flex items-center justify-center p-4 sm:p-6">
+                <div className="bg-white w-full max-w-md px-6 py-8 rounded-3xl border-4 border-slate-200 shadow-xl text-center space-y-4">
+                    <div className="w-16 h-16 mx-auto rounded-2xl bg-slate-100 text-slate-700 flex items-center justify-center">
+                        <Lock className="w-8 h-8" />
+                    </div>
+                    <div>
+                        <h1 className="text-xl font-black text-slate-900">Elifba Macerası Kilitli</h1>
+                        <p className="text-sm font-bold text-slate-500 mt-2">
+                            Elifba Macerası erişiminiz öğretmeniniz tarafından geçici olarak kilitlendi.
+                            Öğretmeniniz açtığında kaldığınız yerden devam edebilirsiniz.
+                        </p>
+                    </div>
+                    <Link
+                        href={user?.role === 'student' ? '/student' : '/elifba'}
+                        className="inline-flex items-center justify-center gap-2 h-11 px-5 rounded-2xl bg-slate-900 text-white text-sm font-black hover:bg-slate-800 transition-colors"
+                    >
+                        <ArrowLeft className="w-4 h-4" />
+                        <span>Geri Dön</span>
+                    </Link>
+                </div>
+            </div>
+        );
+    }
+
     const activeStageObj =
         screen.mode === 'stage'
             ? ADVENTURE_STAGES.find(s => s.id === screen.stageId) || ADVENTURE_STAGES[0]

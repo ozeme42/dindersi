@@ -42,6 +42,8 @@ export type UserProfile = {
             completedRounds?: number[];
         }>;
         teacherFreeMode?: boolean;
+        accessLocked?: boolean;
+        lastResetAt?: string;
         lastStageTitle?: string;
         lastActivityAt?: string;
         curriculumVersion?: string;

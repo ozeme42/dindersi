@@ -3259,6 +3259,7 @@ export default function QuranTrackerPage() {
                         selectedBranch={selectedBranch}
                         ambianceTheme={ambianceTheme}
                         onGuestProgressUpdated={loadTrackerData}
+                        onRefresh={loadTrackerData}
                         onStudentUpdated={(uid, nextAdv) => {
                             setRegisteredStudents(prev =>
                                 prev.map(s => (s.uid === uid ? { ...s, elifbaAdventure: nextAdv } : s))

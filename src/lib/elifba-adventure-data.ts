@@ -89,6 +89,8 @@ export interface AdventurePlayerData {
     xp: number;
     streak: number;
     teacherFreeMode: boolean;
+    accessLocked?: boolean;
+    lastResetAt?: string;
     lastStageTitle?: string;
     lastActivityAt?: string;
     curriculumVersion?: string;
@@ -578,8 +580,26 @@ export function getDefaultAdventurePlayerData(defaultName: string = 'Küçük Ha
         xp: 0,
         streak: 0,
         teacherFreeMode: false,
+        accessLocked: false,
         curriculumVersion: CURRENT_CURRICULUM_VERSION
     };
+}
+
+/**
+ * Kalan adımlara göre sıradaki kilitli/aktif adımı hesaplar.
+ * Öğretmen bir adımı sildiğinde veya ilerlemeyi sıfırladığında kilitlerin
+ * öğrenci tarafında da doğru adıma dönmesini sağlar.
+ */
+export function recomputeUnlockedStage(
+    data: Pick<AdventurePlayerData, 'stageStars' | 'stageMastered'>
+): number {
+    for (let step = 1; step <= TOTAL_ADVENTURE_STAGES; step++) {
+        const passed = Boolean(
+            data.stageMastered?.[step]?.examPassed || (Number(data.stageStars?.[step]) || 0) > 0
+        );
+        if (!passed) return step;
+    }
+    return TOTAL_ADVENTURE_STAGES;
 }
 
 export function loadAdventurePlayerData(userId?: string, defaultName?: string): AdventurePlayerData {
@@ -677,11 +697,13 @@ export function toCloudAdventurePayload(data: AdventurePlayerData, lastStageTitl
         stageScores: normalized.stageScores || {},
         stageMastered: normalized.stageMastered || {},
         teacherFreeMode: Boolean(normalized.teacherFreeMode),
+        accessLocked: Boolean(normalized.accessLocked),
         lastStageTitle: lastStageTitle || normalized.lastStageTitle || `Adım ${normalized.unlockedStage || 1}`,
         lastActivityAt: new Date().toISOString(),
         curriculumVersion: CURRENT_CURRICULUM_VERSION
     };
 
+    if (normalized.lastResetAt) payload.lastResetAt = normalized.lastResetAt;
     if (normalized.syncedFromGuestUid) payload.syncedFromGuestUid = normalized.syncedFromGuestUid;
     if (normalized.syncedFromGuestName) payload.syncedFromGuestName = normalized.syncedFromGuestName;
     if (normalized.lastSyncedAt) payload.lastSyncedAt = normalized.lastSyncedAt;
@@ -703,7 +725,37 @@ export function mergeAdventureProgress(
             name: cloud.name || local.name,
             avatar: cloud.avatar || local.avatar,
             teacherFreeMode: Boolean(cloud.teacherFreeMode),
+            accessLocked: Boolean(cloud.accessLocked),
+            lastResetAt: cloud.lastResetAt || local.lastResetAt,
             curriculumVersion: CURRENT_CURRICULUM_VERSION
+        };
+    }
+
+    // Öğretmen bir adımı sildiyse veya ilerlemeyi sıfırladıysa (lastResetAt değiştiyse)
+    // bulut kaydı tek doğru kaynaktır; cihazdaki eski önbellek silinen adımları geri getirmemelidir.
+    if (cloud.lastResetAt && cloud.lastResetAt !== local.lastResetAt) {
+        return {
+            name: cloud.name || local.name || 'Küçük Hafız',
+            avatar: cloud.avatar || local.avatar || '🦉',
+            unlockedStage: Math.min(
+                TOTAL_ADVENTURE_STAGES,
+                Math.max(1, Number(cloud.unlockedStage) || 1)
+            ),
+            stageStars: { ...(cloud.stageStars || {}) },
+            stageScores: { ...(cloud.stageScores || {}) },
+            stageMastered: { ...(cloud.stageMastered || {}) },
+            badges: [...(cloud.badges || [])],
+            xp: Number(cloud.xp) || 0,
+            streak: Number(cloud.streak) || 0,
+            teacherFreeMode: Boolean(cloud.teacherFreeMode),
+            accessLocked: Boolean(cloud.accessLocked),
+            lastResetAt: cloud.lastResetAt,
+            lastStageTitle: cloud.lastStageTitle || local.lastStageTitle,
+            lastActivityAt: cloud.lastActivityAt || local.lastActivityAt,
+            curriculumVersion: CURRENT_CURRICULUM_VERSION,
+            syncedFromGuestUid: cloud.syncedFromGuestUid || local.syncedFromGuestUid,
+            syncedFromGuestName: cloud.syncedFromGuestName || local.syncedFromGuestName,
+            lastSyncedAt: cloud.lastSyncedAt || local.lastSyncedAt
         };
     }
 
@@ -763,6 +815,8 @@ export function mergeAdventureProgress(
         xp: Math.max(Number(local.xp) || 0, Number(cloud.xp) || 0),
         streak: Math.max(Number(local.streak) || 0, Number(cloud.streak) || 0),
         teacherFreeMode: Boolean(cloud.teacherFreeMode),
+        accessLocked: Boolean(cloud.accessLocked),
+        lastResetAt: cloud.lastResetAt || local.lastResetAt,
         lastStageTitle: cloud.lastStageTitle || local.lastStageTitle,
         lastActivityAt: cloud.lastActivityAt || local.lastActivityAt,
         curriculumVersion: CURRENT_CURRICULUM_VERSION,

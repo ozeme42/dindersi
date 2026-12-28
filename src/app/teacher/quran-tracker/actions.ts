@@ -287,6 +287,17 @@ export async function saveStudentQuranProgress(data: {
 
         await docRef.set({ ...sanitizedPayload, updatedAt: FieldValue.serverTimestamp() }, { merge: true });
 
+        // Sıfırlanan adımda eski tamamlama tarihi/puanı/ilerlemesi kalmasın (set merge iç içe haritayı korur)
+        if (data.status === 'not_started') {
+            await docRef.update({
+                [`stages.${data.stageId}.completedAt`]: FieldValue.delete(),
+                [`stages.${data.stageId}.score`]: FieldValue.delete(),
+                [`stages.${data.stageId}.passedCount`]: FieldValue.delete(),
+                [`stages.${data.stageId}.totalCount`]: FieldValue.delete(),
+                [`stages.${data.stageId}.itemStatuses`]: FieldValue.delete()
+            });
+        }
+
         return { success: true };
     } catch (error: any) {
         console.error("Error saving student quran progress:", error);
