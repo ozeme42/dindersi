@@ -73,11 +73,6 @@
     "isPublished": true
   },
   {
-    "type": "pdfSlide",
-    "title": "PDF / Sunu Slaytı",
-    "pdfUrl": "https://drive.google.com/file/d/1PrxNPUzJb3rS1I4Z9wWbSrsZP1EkqLSi/view?usp=sharing"
-  },
-  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Allah’ım! Senin rızan için oruç tuttum, sana inandım, sana güvendim. Senin rızkınla orucumu açtım.",

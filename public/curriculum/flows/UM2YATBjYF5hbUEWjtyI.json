@@ -1,0 +1,545 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Sizce bir insan Allah’a sevgisini göstermek ve O'na karşı sorumluluklarını yerine getirmek için neler yapmalıdır?",
+    "thoughtStarter": "Günlük hayatımızda sevdiğimiz kişilere karşı sorumluluklarımızı nasıl yerine getirdiğimizi düşünerek başlayalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Allah'a, Peygamberimize ve Kur'an-ı Kerim'e karşı ahlaki sorumlulukları kavrayabileceksiniz.",
+      "Topluma karşı ahlaki sorumluluklarımızı ve Esmayıhüsna'nın anlamlarını açıklayabileceksiniz.",
+      "İslam ve ahlak ilişkisini günlük yaşam örnekleriyle birlikte yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Sorumluluk",
+        "definition": ""
+      },
+      {
+        "concept": "İman",
+        "definition": ""
+      },
+      {
+        "concept": "İbadet",
+        "definition": ""
+      },
+      {
+        "concept": "Dua",
+        "definition": ""
+      },
+      {
+        "concept": "Zikir",
+        "definition": ""
+      },
+      {
+        "concept": "Şükür",
+        "definition": ""
+      },
+      {
+        "concept": "İhlas",
+        "definition": ""
+      },
+      {
+        "concept": "Sünnet",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "İslam dini, inanç ile güzel ahlakı birleştiren mükemmel bir hayat rehberidir.",
+    "scrambledSentence": "güzel ile hayat mükemmel birleştiren inanç dini, İslam ahlakı bir rehberidir.",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1.ÜNİTE İSLAM VE AHLAK - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Allah'a (cc) Karşı Ahlaki Sorumluluklarımız"
+      },
+      {
+        "number": 2,
+        "title": "2. Peygamberimize (sav) Karşı Ahlaki Sorumluluklarımız  3. Kur'an-ı Kerim'e Karşı Ahlaki Sorumluluklarımız"
+      },
+      {
+        "number": 3,
+        "title": "4. Topluma Karşı Ahlaki Sorumluluklarımız"
+      },
+      {
+        "number": 4,
+        "title": "5. Esmayıhüsnayı Tanıyorum"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Allah'a ve Peygamberimize Karşı Sorumluluklarımız",
+    "content": "<ul><li>Yüce Allah'a karşı <mark>iman</mark> etmek, emirlerine uymak ve nimetlerine şükretmek gerekir.</li><li>Peygamberimizi ailenizden ve kendinizden daha çok <mark>sevmek</mark> imanın gereğidir.</li><li>Hz. Muhammed'in sünnetini örnek alarak yaşantımızı <mark>güzel ahlak</mark> ile süslemeliyiz.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-UM2YATBjYF5hbUEWjtyI-10-1",
+        "question": "Aşağıdakilerden hangisi Allah'a karşı ahlaki sorumluluklarımız arasında yer almaz?",
+        "options": [
+          "Allah'a iman etmek",
+          "Verdiği nimetlere şükretmek",
+          "Emirlerine uymak",
+          "Sadece kendi isteklerimize göre yaşamak"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-UM2YATBjYF5hbUEWjtyI-10-2",
+        "question": "Peygamber Efendimize duyulan sevgi ile ilgili hangi ifade doğrudur?",
+        "options": [
+          "O'nu her şeyden çok sevmek imanın gereğidir.",
+          "Sadece ismiyle anmak yeterlidir.",
+          "Sünnetlerini öğrenmek zorunlu değildir.",
+          "Sevgimizi sadece sözle ifade etmeliyiz."
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-UM2YATBjYF5hbUEWjtyI-10-3",
+        "question": "Kur'an-ı Kerim'e karşı temel sorumluluğumuz aşağıdakilerden hangisidir?",
+        "options": [
+          "Sadece yüksek raflarda saklamak",
+          "Okumak, anlamak ve hayatımıza rehber edinmek",
+          "Yalnızca Ramazan ayında hatim etmek",
+          "Okumadan evde bulundurmak"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Kur'an-ı Kerim'e Karşı Ahlaki Sorumluluklarımız",
+    "content": "<ul><li>Kur'an-ı Kerim'i hürmetle okumak ve <mark>anlamaya çalışmak</mark> en önemli görevlerimizdendir.</li><li>Ayetleri hayatımızın bir parçası haline getirerek <mark>doğruluk ve adalet</mark> üzere yaşarız.</li><li>Hz. Muhammed'in ahlakının Kur'an ahlakı olduğunu bilerek <mark>rehber</mark> edinmeliyiz.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Müslümanlar Allah'ın rızasını kazanmak için [1] bilinciyle hareket eder.\nPeygamberimizin sünnetini hayatımıza rehber edinmek [2] gereğidir.\nToplum içinde huzurlu yaşamak için [3] ve adalet değerlerine uymalıyız.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "sorumluluk",
+        "hint": "Kişinin davranışlarının sonuçlarını üstlenmesi"
+      },
+      {
+        "id": "2",
+        "targetWord": "imanın",
+        "hint": "Kalben tasdik edip inanma durumu"
+      },
+      {
+        "id": "3",
+        "targetWord": "sevgi",
+        "hint": "İnsanlar arası bağları güçlendiren duygu"
+      }
+    ],
+    "distractors": [
+      "ibadet",
+      "şükür"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Topluma Karşı Ahlaki Sorumluluklarımız",
+    "content": "<ul><li>Toplum içinde sevgi, saygı, vefa ve <mark>yardımseverlik</mark> değerleriyle hareket etmeliyiz.</li><li>İnsan ilişkilerini düzenleyen ahlaki kurallara uyarak <mark>huzur ve güven</mark> sağlarız.</li><li>Çevremizdeki insanlara karşı merhametli ve <mark>güvenilir</mark> bir birey olmalıyız.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Esmayıhüsneyi Tanıyorum",
+    "content": "<ul><li>Allah'ın güzel isimlerinden <mark>Aziz</mark>, eşi benzeri olmayan güç ve şeref sahibi anlamındadır.</li><li><mark>Rahman</mark> ismi bütün canlılara merhamet eden ve sürekli nimet veren demektir.</li><li><mark>Selam</mark> ismi her türlü eksiklikten uzak olan ve kullarına güvenlik verendir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-UM2YATBjYF5hbUEWjtyI-14-1",
+        "question": "Kişinin kendi davranışlarının sonuçlarını üstlenmesine ne denir?",
+        "options": [
+          "İbadet",
+          "Dua",
+          "Zikir",
+          "Sorumluluk"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-UM2YATBjYF5hbUEWjtyI-14-2",
+        "question": "Yüce Allah'ın varlığını ve birliğini kabul etmeye ne ad verilir?",
+        "options": [
+          "İman",
+          "Şükür",
+          "İhlas",
+          "Sünnet"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-UM2YATBjYF5hbUEWjtyI-14-3",
+        "question": "Allah'ın vermiş olduğu nimetlere teşekkür etmenin adı nedir?",
+        "options": [
+          "Zikir",
+          "Şükür",
+          "Dua",
+          "İhlas"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-UM2YATBjYF5hbUEWjtyI-14-4",
+        "question": "Bütün işlerde sadece Allah'ın rızasını gözetmeye ne denir?",
+        "options": [
+          "İman",
+          "Sünnet",
+          "İhlas",
+          "Sorumluluk"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-UM2YATBjYF5hbUEWjtyI-14-5",
+        "question": "Güç ve şeref sahibi, her şeye galip gelen anlamındaki Esma-i Hüsna hangisidir?",
+        "options": [
+          "Rahman",
+          "Selam",
+          "Kuddus",
+          "Aziz"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 1.ÜNİTE İSLAM VE AHLAK – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Sorumluluk",
+        "definition": "Kişinin kendi davranışlarının sonuçlarını üstlenmesi ve görevlerini bilerek yerine getirmesidir."
+      },
+      {
+        "term": "İman",
+        "definition": "Yüce Allah'ın varlığını, birliğini, eşi ve ortağı olmadığını kalben tasdik edip kabul etmektir."
+      },
+      {
+        "term": "İbadet",
+        "definition": "Allah'ın rızasını kazandıracak her türlü güzel davranış, duygu ve düşünceyi yerine getirmektir."
+      },
+      {
+        "term": "Dua",
+        "definition": "Kulun Allah'a yalvarması, O'ndan istekte bulunması ve O'nunla iletişim kurmasıdır."
+      },
+      {
+        "term": "Zikir",
+        "definition": "Allah'ı anmak, yüceliğini ifade etmek ve O'nu her an kalpte hatırda tutmaktır."
+      },
+      {
+        "term": "Şükür",
+        "definition": "Allah'ın vermiş olduğu sayısız nimetleri fark ederek söz ve davranışlarla teşekkür etmektir."
+      },
+      {
+        "term": "İhlas",
+        "definition": "Kişinin bütün söz ve davranışlarında sadece Allah'ın rızasını gözetmesi ve samimi olmasıdır."
+      },
+      {
+        "term": "Sünnet",
+        "definition": "Peygamber Efendimizin sözleri, uygulamaları ve sahabilerin yaptığı davranışları onaylamasıdır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sorumluluk\"",
+        "scrambledWord": "OUSKMLLRUU",
+        "correctAnswer": "Sorumluluk"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İman\"",
+        "scrambledWord": "İNAM",
+        "correctAnswer": "İman"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İbadet\"",
+        "scrambledWord": "ADTİBE",
+        "correctAnswer": "İbadet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dua\"",
+        "scrambledWord": "UAD",
+        "correctAnswer": "Dua"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Zikir\"",
+        "scrambledWord": "ZKİRİ",
+        "correctAnswer": "Zikir"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şükür\"",
+        "scrambledWord": "ÜKRŞÜ",
+        "correctAnswer": "Şükür"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İhlas\"",
+        "scrambledWord": "İSLHA",
+        "correctAnswer": "İhlas"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sünnet\"",
+        "scrambledWord": "NNEÜST",
+        "correctAnswer": "Sünnet"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "1.ÜNİTE İSLAM VE AHLAK - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Allah'a karşı sorumluluklarımız arasında iman etmek, ibadet etmek ve şükretmek yer alır.",
+      "Hz. Peygamber'i ailemizden ve kendimizden çok sevmek imanın gereğidir.",
+      "Kur'an-ı Kerim, kıyamete kadar tüm insanlığa rehber olarak gönderilen son ilahi kitaptır.",
+      "Toplumsal hayatta doğru, adil, güvenilir ve yardımsever olmak ahlaki sorumluluğumuzdur.",
+      "Aziz, Rahman ve Selam gibi Esmayıhüsna Yüce Allah'ın güzel isimlerindendir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Sorumluluk",
+        "definition": "Kişinin kendi davranışlarının sonuçlarını üstlenmesi ve görevlerini bilerek yerine getirmesidir."
+      },
+      {
+        "concept": "İman",
+        "definition": "Yüce Allah'ın varlığını, birliğini, eşi ve ortağı olmadığını kalben tasdik edip kabul etmektir."
+      },
+      {
+        "concept": "İbadet",
+        "definition": "Allah'ın rızasını kazandıracak her türlü güzel davranış, duygu ve düşünceyi yerine getirmektir."
+      },
+      {
+        "concept": "Dua",
+        "definition": "Kulun Allah'a yalvarması, O'ndan istekte bulunması ve O'nunla iletişim kurmasıdır."
+      },
+      {
+        "concept": "Zikir",
+        "definition": "Allah'ı anmak, yüceliğini ifade etmek ve O'nu her an kalpte hatırda tutmaktır."
+      },
+      {
+        "concept": "Şükür",
+        "definition": "Allah'ın vermiş olduğu sayısız nimetleri fark ederek söz ve davranışlarla teşekkür etmektir."
+      },
+      {
+        "concept": "İhlas",
+        "definition": "Kişinin bütün söz ve davranışlarında sadece Allah'ın rızasını gözetmesi ve samimi olmasıdır."
+      },
+      {
+        "concept": "Sünnet",
+        "definition": "Peygamber Efendimizin sözleri, uygulamaları ve sahabilerin yaptığı davranışları onaylamasıdır."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1. ÜNİTE İSLAM VE AHLAK Anlam Haritası",
+    "tableTitle": "Sorumluluk Alanları ve Temel Değerler",
+    "description": "İslam ve ahlak ünitesinde ele alınan temel sorumluluk boyutları:",
+    "categories": [
+      {
+        "name": "Yaradan'a Karşı",
+        "badge": "İlahi Boyut",
+        "color": "emerald",
+        "items": [
+          "İman etmek",
+          "İbadet etmek",
+          "Şükretmek"
+        ]
+      },
+      {
+        "name": "Peygamber ve Kitaba",
+        "badge": "Rehberlik Boyutu",
+        "color": "amber",
+        "items": [
+          "Sünnetine uymak",
+          "Kur'an'ı anlamak",
+          "O'nu çok sevmek"
+        ]
+      },
+      {
+        "name": "Topluma Karşı",
+        "badge": "Sosyal Boyut",
+        "color": "indigo",
+        "items": [
+          "Adaletli olmak",
+          "Yardımseverlik",
+          "Güvenilirlik"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Allah'a iman etmek sorumlulukların en büyüğüdür.",
+    "scrambledSentence": "iman en sorumlulukların büyüğüdür. Allah'a etmek",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Kur'an-ı Kerim hayatımıza rehber olması için indirilmiştir.",
+    "scrambledSentence": "indirilmiştir. rehber hayatımıza olması için Kur'an-ı Kerim",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Güzel ahlak müminin en güzel süsüdür.",
+    "scrambledSentence": "güzel en müminin süsüdür. ahlak Güzel",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Allah'a karşı sorumluluklarımızın başında O'na iman etmek gelir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Peygamberimizi kendimizden çok sevmek imanın şartlarından değildir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Kur'an-ı Kerim okunmak ve anlaşılmak için gönderilmiş son ilahi kitaptır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi toplumsal ahlaki değerler arasında yer alır?",
+    "options": [
+      "İbadet",
+      "İman",
+      "Yardımseverlik",
+      "Zikir"
+    ],
+    "correctAnswer": "Yardımseverlik",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Eşi ve benzeri bulunmayacak kadar güçlü ve üstün anlamına gelen Esma-i Hüsna hangisidir?",
+    "options": [
+      "Rahman",
+      "Selam",
+      "Kerim",
+      "Aziz"
+    ],
+    "correctAnswer": "Aziz",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Peygamberimizin söz, fiil ve onaylarına ne denir?",
+    "options": [
+      "Sünnet",
+      "İhlas",
+      "Şükür",
+      "Dua"
+    ],
+    "correctAnswer": "Sünnet",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Yüce Allah'a karşı sorumlulukların başında O'na ___ gelir.",
+    "options": [
+      "isyan etmek",
+      "iman etmek",
+      "unutmak",
+      "kaçınmak"
+    ],
+    "correctAnswer": "iman etmek",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Kur'an-ı Kerim'i okumak, anlamak ve hayatımıza ___ uygulamak gerekir.",
+    "options": [
+      "rakip",
+      "engel",
+      "rehber",
+      "yük"
+    ],
+    "correctAnswer": "rehber",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Bütün canlılara merhamet eden Allah'ın güzel ismi ___ adını alır.",
+    "options": [
+      "Aziz",
+      "Selam",
+      "Kuddus",
+      "Rahman"
+    ],
+    "correctAnswer": "Rahman",
+    "isPublished": true
+  }
+]

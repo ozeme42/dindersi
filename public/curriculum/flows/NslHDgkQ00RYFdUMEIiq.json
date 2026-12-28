@@ -1,5 +1,71 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Kur'an-ı Kerim okunurken bazı kelimelerin neden daha uzun veya farklı seslendirildiğini hiç düşündünüz mü?",
+    "thoughtStarter": "Tecvit kurallarının okuyuşumuzu nasıl güzelleştirdiğini birlikte keşfedelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Kur'an-ı Kerim'i harf ve işaret kurallarına dikkat ederek okuyabileceksiniz.",
+      "Meddiarız, meddilazım, meddilin, izhar ve iklap kurallarını açıklayabileceksiniz.",
+      "Kâfirun, Fil, Kureyş ve Maun surelerini ezberleyip anlamlarını yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Tecvit",
+        "definition": ""
+      },
+      {
+        "concept": "Medd-i Arız",
+        "definition": ""
+      },
+      {
+        "concept": "Medd-i Lazım",
+        "definition": ""
+      },
+      {
+        "concept": "Medd-i Lin",
+        "definition": ""
+      },
+      {
+        "concept": "İzhar",
+        "definition": ""
+      },
+      {
+        "concept": "İklap",
+        "definition": ""
+      },
+      {
+        "concept": "Yüzünden Okuma",
+        "definition": ""
+      },
+      {
+        "concept": "Ezber",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "unitId": "NslHDgkQ00RYFdUMEIiq",
+    "isPublished": true
+  },
+  {
     "title": "İnteraktif Sunum",
     "content": {
       "term": "",
@@ -40,5 +106,477 @@
     "type": "htmlSlide",
     "isPublished": true,
     "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>7. Sınıf 2. Ünite Özeti</title>\n    <script src=\"https://cdn.tailwindcss.com\"></script>\n    <link href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css\" rel=\"stylesheet\">\n    <link href=\"https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Nunito:wght@400;700&display=swap\" rel=\"stylesheet\">\n    <style>\n        :root {\n            font-size: 16px;\n        }\n        body {\n            font-family: 'Nunito', sans-serif;\n            background-color: #111827;\n            color: #1f2937;\n            overflow: hidden;\n        }\n        .chalk-font {\n            font-family: 'Kalam', cursive;\n        }\n        .blackboard {\n            background-color: #2f3e46;\n            border: 12px solid #5c4033;\n            box-shadow: 0 10px 30px rgba(0,0,0,0.5);\n            color: #f1f5f9;\n        }\n        .chalk-text {\n            color: #f1f5f9;\n            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);\n        }\n        .highlight-yellow { color: #facc15; }\n        .highlight-green { color: #86efac; }\n        .highlight-pink { color: #f9a8d4; }\n        .highlight-blue { color: #93c5fd; }\n\n        /* Custom Scrollbar */\n        ::-webkit-scrollbar { width: 12px; }\n        ::-webkit-scrollbar-track { background: #1f2937; border-radius: 6px; }\n        ::-webkit-scrollbar-thumb { background: #4b5563; border-radius: 6px; border: 2px solid #1f2937; }\n        ::-webkit-scrollbar-thumb:hover { background: #6b7280; }\n    </style>\n</head>\n<body class=\"h-screen flex flex-col p-4\">\n\n    <!-- Control Bar -->\n    <div class=\"flex justify-between items-center mb-4 bg-gray-800 p-3 rounded-xl shadow-lg border border-gray-700\">\n        <h1 class=\"text-white text-xl md:text-2xl font-bold ml-4 chalk-font\">\n            <span class=\"text-green-400\">2. ÜNİTE:</span> Kur'an-ı Kerim'i Güzel Okuma\n        </h1>\n        <div class=\"flex gap-2\">\n            <button onclick=\"changeFontSize(-1)\" class=\"bg-gray-700 hover:bg-gray-600 text-white px-4 py-2 rounded-lg text-lg font-bold transition shadow border border-gray-600\" title=\"Yazıyı Küçült\">\n                <i class=\"fas fa-minus\"></i>\n            </button>\n            <button onclick=\"changeFontSize(1)\" class=\"bg-gray-700 hover:bg-gray-600 text-white px-4 py-2 rounded-lg text-lg font-bold transition shadow border border-gray-600\" title=\"Yazıyı Büyüt\">\n                <i class=\"fas fa-plus\"></i>\n            </button>\n            <button onclick=\"toggleFullScreen()\" class=\"bg-green-600 hover:bg-green-500 text-white px-6 py-2 rounded-lg text-lg font-bold transition shadow border border-green-700\" title=\"Tam Ekran\">\n                <i class=\"fas fa-expand\"></i> Tam Ekran\n            </button>\n        </div>\n    </div>\n\n    <!-- MAIN BOARD AREA -->\n    <div class=\"flex-grow w-full h-full relative overflow-hidden\">\n        \n        <div class=\"blackboard h-full w-full rounded-xl p-8 overflow-y-auto\">\n            \n            <!-- Header Decor -->\n            <div class=\"text-center mb-8 border-b-2 border-gray-500 pb-4\">\n                <i class=\"fas fa-music text-green-400 text-3xl mx-2 opacity-80\"></i>\n                <span class=\"text-4xl chalk-font highlight-yellow\">Tecvit Kuralları ve Sureler</span>\n                <i class=\"fas fa-book-open text-green-400 text-3xl mx-2 opacity-80\"></i>\n            </div>\n            \n            <div class=\"grid grid-cols-1 md:grid-cols-2 gap-12\">\n                <!-- Sol: Tecvit Kuralları -->\n                <div class=\"space-y-8\">\n                    <!-- Medler -->\n                    <div>\n                        <h3 class=\"text-3xl chalk-font highlight-green mb-4 border-b border-gray-600 inline-block\"><i class=\"fas fa-wave-square\"></i> Med (Uzatma) Çeşitleri</h3>\n                        <ul class=\"text-xl space-y-4 chalk-text\">\n                            <li class=\"bg-gray-700 bg-opacity-30 p-3 rounded-lg border-l-4 border-blue-400\">\n                                <strong class=\"highlight-blue text-2xl\">Meddiarız:</strong> \n                                Durulduğunda oluşan uzatmadır. (Örn: Yalemûûn). <span class=\"float-right text-yellow-300 font-bold\">4 Elif</span>\n                            </li>\n                            <li class=\"bg-gray-700 bg-opacity-30 p-3 rounded-lg border-l-4 border-purple-400\">\n                                <strong class=\"highlight-pink text-2xl\">Meddilazım:</strong> \n                                Cezim veya şedde ile oluşur. Hep uzatılır. <span class=\"float-right text-yellow-300 font-bold\">4 Elif (Vacip)</span>\n                            </li>\n                            <li class=\"bg-gray-700 bg-opacity-30 p-3 rounded-lg border-l-4 border-green-400\">\n                                <strong class=\"highlight-green text-2xl\">Meddilin:</strong> \n                                Yumuşak uzatmadır. Lin harfleri (Cezimli Vav ve Ya). <span class=\"float-right text-yellow-300 font-bold\">2-3 Elif</span>\n                            </li>\n                        </ul>\n                    </div>\n\n                    <!-- Sakin Nun -->\n                    <div>\n                        <h3 class=\"text-3xl chalk-font highlight-green mb-4 border-b border-gray-600 inline-block mt-4\"><i class=\"fas fa-microphone-alt\"></i> Sakin Nun ve Tenvin</h3>\n                        <ul class=\"text-xl space-y-4 chalk-text\">\n                            <li class=\"flex items-center\"><span class=\"highlight-pink font-bold w-24 text-2xl\">İHFA:</span> <span>(Gizlemek) Nun sesi genizden okunur.</span></li>\n                            <li class=\"flex items-center\"><span class=\"highlight-pink font-bold w-24 text-2xl\">İZHAR:</span> <span>(Açıklamak) Nun sesi açıkça okunur. (Boğaz harfleriyle)</span></li>\n                            <li class=\"flex items-center\"><span class=\"highlight-pink font-bold w-24 text-2xl\">İKLAP:</span> <span>(Çevirmek) Nun sesi 'Mim'e dönüşür. (Sadece 'Be' harfinde)</span></li>\n                        </ul>\n                    </div>\n                </div>\n\n                <!-- Sağ: Sureler -->\n                <div class=\"border-l-2 border-gray-500 pl-8\">\n                    <h3 class=\"text-3xl chalk-font highlight-yellow mb-6 border-b border-gray-600 inline-block\"><i class=\"fas fa-quran\"></i> Surelerin Mesajları</h3>\n                    \n                    <div class=\"space-y-6\">\n                        <div class=\"bg-gray-700 bg-opacity-30 p-4 rounded-xl relative group hover:bg-opacity-50 transition\">\n                            <div class=\"absolute top-2 right-2 text-3xl opacity-20\"><i class=\"fas fa-elephant\"></i></div>\n                            <strong class=\"highlight-green block text-2xl mb-1\">Fil Suresi:</strong>\n                            <p class=\"text-xl chalk-text\">Kabe'yi yıkmaya gelen Ebrehe ordusunun Ebabil kuşlarıyla yok edilişini anlatır. \"Zorbalar kaybeder.\"</p>\n                        </div>\n\n                        <div class=\"bg-gray-700 bg-opacity-30 p-4 rounded-xl relative group hover:bg-opacity-50 transition\">\n                            <div class=\"absolute top-2 right-2 text-3xl opacity-20\"><i class=\"fas fa-hand-holding-heart\"></i></div>\n                            <strong class=\"highlight-green block text-2xl mb-1\">Maun Suresi:</strong>\n                            <p class=\"text-xl chalk-text\">Yetimi itip kakan, gösteriş için namaz kılan ve yardıma engel olanları uyarır. \"Din samimiyettir.\"</p>\n                        </div>\n\n                        <div class=\"bg-gray-700 bg-opacity-30 p-4 rounded-xl relative group hover:bg-opacity-50 transition\">\n                            <div class=\"absolute top-2 right-2 text-3xl opacity-20\"><i class=\"fas fa-route\"></i></div>\n                            <strong class=\"highlight-green block text-2xl mb-1\">Kureyş Suresi:</strong>\n                            <p class=\"text-xl chalk-text\">Kureyş kabilesine verilen güven ve rızık nimetlerini hatırlatır. \"Nimetlere şükret, kulluk et.\"</p>\n                        </div>\n\n                        <div class=\"bg-gray-700 bg-opacity-30 p-4 rounded-xl relative group hover:bg-opacity-50 transition\">\n                            <div class=\"absolute top-2 right-2 text-3xl opacity-20\"><i class=\"fas fa-hand-paper\"></i></div>\n                            <strong class=\"highlight-green block text-2xl mb-1\">Kâfirun Suresi:</strong>\n                            <p class=\"text-xl chalk-text\">Şirki ve putperestliği kesin dille reddeder. \"Sizin dininiz size, benim dinim banadır.\"</p>\n                        </div>\n                    </div>\n                </div>\n            </div>\n        </div>\n\n    </div>\n\n    <script>\n        let currentFontSize = 16; \n\n        function changeFontSize(amount) {\n            currentFontSize += amount;\n            if (currentFontSize < 12) currentFontSize = 12;\n            if (currentFontSize > 24) currentFontSize = 24;\n            document.documentElement.style.fontSize = currentFontSize + 'px';\n        }\n\n        function toggleFullScreen() {\n            if (!document.fullscreenElement) {\n                document.documentElement.requestFullscreen();\n            } else {\n                if (document.exitFullscreen) {\n                    document.exitFullscreen();\n                }\n            }\n        }\n    </script>\n</body>\n</html>"
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Kur'an-ı Kerim'i kurallarına uygun ve güzel okumak için tecvit kuralları öğrenilir.",
+    "scrambledSentence": "Kerim'i öğrenilir. ve kuralları için kurallarına uygun okumak güzel tecvit Kur'an-ı",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. ÜNİTE: KUR'AN-I KERİM'İ GÜZEL OKUMA - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Okunacak Sure ve Ayetler"
+      },
+      {
+        "number": 2,
+        "title": "2. Tecvit Bilgisi"
+      },
+      {
+        "number": 3,
+        "title": "3. Ezberlenecek Dualar, Sureler ve Anlamları"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Okunacak Sure ve Ayetler",
+    "content": "<ul><li>Kur'an <mark>Yüzünden Okuma</mark> çalışmaları ile harf ve harekelere dikkat edilir.</li><li>Bakara, Mülk ve Fetih sureleri kurallara uygun şekilde okunur.</li><li>Okuma hızını geliştirmek için kronometre ile süreli okuma çalışmaları yapılır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-NslHDgkQ00RYFdUMEIiq-10-1",
+        "question": "Med harflerinden sonra geçici sükûn gelmesiyle oluşan tecvit kuralı hangisidir?",
+        "options": [
+          "İklap",
+          "Medd-i Arız",
+          "İzhar",
+          "Medd-i Lazım"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-NslHDgkQ00RYFdUMEIiq-10-2",
+        "question": "Nun-i sakin veya tenvinden sonra 'b' harfi gelmesi hangi kuralı oluşturur?",
+        "options": [
+          "İzhar",
+          "Medd-i Lin",
+          "İklap",
+          "Medd-i Lazım"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-NslHDgkQ00RYFdUMEIiq-10-3",
+        "question": "Kur'an-ı Kerim'i mushaftan bakarak sesli okuma çalışmasına ne ad verilir?",
+        "options": [
+          "Ezber",
+          "Tecvit",
+          "Meal",
+          "Yüzünden Okuma"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Tecvit Bilgisi ve Uzatma Kuralları",
+    "content": "<ul><li>Med harflerinden sonra arızi sükûn gelirse <mark>Medd-i Arız</mark> kuralı uygulanır.</li><li>Med harfinden sonra asli sükûn veya şedde gelmesiyle <mark>Medd-i Lazım</mark> gerçekleşir.</li><li>Nun-i sakin veya tenvinden sonra harflere göre <mark>İzhar</mark> ve <mark>İklap</mark> kuralları uygulanır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Kur'an-ı Kerim'i kurallarına uygun okuma ilmine [1] denir.\nAyet sonlarında durulduğunda ortaya çıkan uzatmaya [2] adı verilir.\nFil sahiplerinin tuzaklarının anlatıldığı sure [3] suresidir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Tecvit",
+        "hint": "Güzel okuma ilmi"
+      },
+      {
+        "id": "2",
+        "targetWord": "Medd-i Arız",
+        "hint": "Geçici sükûn ile oluşan uzatma"
+      },
+      {
+        "id": "3",
+        "targetWord": "Fil",
+        "hint": "Ebrehe ve ordusunu anlatan sure"
+      }
+    ],
+    "distractors": [
+      "İzhar",
+      "Ezber"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Ezberlenecek Sureler ve Anlamları",
+    "content": "<ul><li>Kâfirun suresi inancın ve dinin esenliğini açıkça ifade eder.</li><li>Fil suresi fil sahiplerinin tuzaklarının boşa çıkarıldığını anlatır.</li><li>Kureyş suresi Allah'ın iman edenlere sağladığı güven ve nimetleri hatırlatır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "4. Surelerden Çıkarılacak Mesajlar",
+    "content": "<ul><li>Surelerin anlamları ana hatlarıyla öğrenilerek günlük hayata rehber edinilir.</li><li>Ezberlenen sureler usulüne uygun ve hatasız bir şekilde okunur.</li><li>Ayetlerden çıkarılan ilkelerle ahlaki davranışlar geliştirilir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-NslHDgkQ00RYFdUMEIiq-14-1",
+        "question": "Aşağıdakilerden hangisi bir uzatma (med) kuralı değildir?",
+        "options": [
+          "Medd-i Arız",
+          "İzhar",
+          "Medd-i Lazım",
+          "Medd-i Lin"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-NslHDgkQ00RYFdUMEIiq-14-2",
+        "question": "Kâfirun suresinin temel ana teması nedir?",
+        "options": [
+          "Hac ibadeti",
+          "Zekat vermek",
+          "İnançta ve ibadette ayrışma ve din özgürlüğü",
+          "Sabırlı olmak"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-NslHDgkQ00RYFdUMEIiq-14-3",
+        "question": "Hangisi Nun-i sakin kurallarından biridir?",
+        "options": [
+          "Medd-i Arız",
+          "Medd-i Lazım",
+          "Medd-i Lin",
+          "İklap"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-NslHDgkQ00RYFdUMEIiq-14-4",
+        "question": "Kur'an harflerini mahreçlerine uyarak okumayı öğreten ilim dalı hangisidir?",
+        "options": [
+          "Tecvit",
+          "Fıkıh",
+          "Kelam",
+          "Hadis"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-NslHDgkQ00RYFdUMEIiq-14-5",
+        "question": "Kureyş suresinde hangi nimetlerden bahsedilmektedir?",
+        "options": [
+          "Tarım ve hayvancılık",
+          "Güvenlik ve geçim nimetleri",
+          "Savaş zaferleri",
+          "Yağmur yağması"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 2. ÜNİTE: KUR'AN-I KERİM'İ GÜZEL OKUMA – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Tecvit",
+        "definition": "Kur'an-ı Kerim'in harflerini mahreçlerine ve kurallarına uyarak güzel bir şekilde okuma ilmidir."
+      },
+      {
+        "term": "Medd-i Arız",
+        "definition": "Med harfinden sonra geçici (arızi) sükûn gelmesi durumunda okuyuşu bir miktar uzatma kuralıdır."
+      },
+      {
+        "term": "Medd-i Lazım",
+        "definition": "Med harfinden sonra asli sükün bulunması hâlinde kelimenin dört elif miktarı uzatılmasıdır."
+      },
+      {
+        "term": "Medd-i Lin",
+        "definition": "Kendisinden önce üstün harekeli harf bulunan cezimli vav veya ye harfinden sonra sükûn gelmesiyle oluşan yumuşak uzatma kuralıdır."
+      },
+      {
+        "term": "İzhar",
+        "definition": "Nun-i sakin veya tenvinden sonra izhar harfleri geldiğinde nun sesini belli ederek okumaktır."
+      },
+      {
+        "term": "İklap",
+        "definition": "Nun-i sakin veya tenvinden sonra be harfi geldiğinde nun sesinin mim sesine çevrilmesidir."
+      },
+      {
+        "term": "Yüzünden Okuma",
+        "definition": "Kur'an-ı Kerim'i mushaftan bakarak harf ve hareke kurallarına dikkat edip sesli okuma çalışmasıdır."
+      },
+      {
+        "term": "Ezber",
+        "definition": "Belirlenen sure ve ayetleri hafızaya alarak hatasız ve usulüne uygun şekilde okuma becerisidir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tecvit\"",
+        "scrambledWord": "ETVTİC",
+        "correctAnswer": "Tecvit"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Medd-i Arız\"",
+        "scrambledWord": "M-DİDE IZRA",
+        "correctAnswer": "Medd-i Arız"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Medd-i Lazım\"",
+        "scrambledWord": "-DİDEM ZMALI",
+        "correctAnswer": "Medd-i Lazım"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Medd-i Lin\"",
+        "scrambledWord": "-EDDMİ NİL",
+        "correctAnswer": "Medd-i Lin"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İzhar\"",
+        "scrambledWord": "İHRZA",
+        "correctAnswer": "İzhar"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İklap\"",
+        "scrambledWord": "KPİLA",
+        "correctAnswer": "İklap"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Yüzünden Okuma\"",
+        "scrambledWord": "NÜEYDZÜN UAKOM",
+        "correctAnswer": "Yüzünden Okuma"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ezber\"",
+        "scrambledWord": "ZRBEE",
+        "correctAnswer": "Ezber"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "2. ÜNİTE: KUR'AN-I KERİM'İ GÜZEL OKUMA - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Tecvit, Kur'an'ı harflerin mahreçlerine uyarak güzel okuma ilmidir.",
+      "Medd-i arız, arızi sükûn sebebiyle dört elif miktarı uzatılarak okunur.",
+      "İklap, nun-i sakin veya tenvinden sonra 'b' harfi gelince mim sesine çevrilmesidir.",
+      "Kâfirun suresi 'Sizin dininiz size, benim dinim banadır' mesajını verir.",
+      "Fil suresi Allah'ın katından gönderilen kuşlarla tuzakların boşa çıkarıldığını anlatır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Tecvit",
+        "definition": "Kur'an-ı Kerim'in harflerini mahreçlerine ve kurallarına uyarak güzel bir şekilde okuma ilmidir."
+      },
+      {
+        "concept": "Medd-i Arız",
+        "definition": "Med harfinden sonra geçici (arızi) sükûn gelmesi durumunda okuyuşu bir miktar uzatma kuralıdır."
+      },
+      {
+        "concept": "Medd-i Lazım",
+        "definition": "Med harfinden sonra asli sükün bulunması hâlinde kelimenin dört elif miktarı uzatılmasıdır."
+      },
+      {
+        "concept": "Medd-i Lin",
+        "definition": "Kendisinden önce üstün harekeli harf bulunan cezimli vav veya ye harfinden sonra sükûn gelmesiyle oluşan yumuşak uzatma kuralıdır."
+      },
+      {
+        "concept": "İzhar",
+        "definition": "Nun-i sakin veya tenvinden sonra izhar harfleri geldiğinde nun sesini belli ederek okumaktır."
+      },
+      {
+        "concept": "İklap",
+        "definition": "Nun-i sakin veya tenvinden sonra be harfi geldiğinde nun sesinin mim sesine çevrilmesidir."
+      },
+      {
+        "concept": "Yüzünden Okuma",
+        "definition": "Kur'an-ı Kerim'i mushaftan bakarak harf ve hareke kurallarına dikkat edip sesli okuma çalışmasıdır."
+      },
+      {
+        "concept": "Ezber",
+        "definition": "Belirlenen sure ve ayetleri hafızaya alarak hatasız ve usulüne uygun şekilde okuma becerisidir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 2. ÜNİTE: KUR'AN-I KERİM'İ GÜZEL OKUMA Anlam Haritası",
+    "tableTitle": "Tecvit ve Sure Boyutları",
+    "description": "Bu ünitede öğrenilen temel kurallar ve ezber sureleri:",
+    "categories": [
+      {
+        "name": "Uzama Kuralları",
+        "badge": "Medler",
+        "color": "emerald",
+        "items": [
+          "Medd-i Arız",
+          "Medd-i Lazım",
+          "Medd-i Lin"
+        ]
+      },
+      {
+        "name": "Nun-i Sakin Kuralları",
+        "badge": "Harf Kuralları",
+        "color": "amber",
+        "items": [
+          "İzhar",
+          "İklap"
+        ]
+      },
+      {
+        "name": "Ezber Sureleri",
+        "badge": "Sureler",
+        "color": "indigo",
+        "items": [
+          "Kâfirun Suresi",
+          "Fil Suresi",
+          "Kureyş Suresi"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Kur'an okurken tecvit kurallarına dikkat edilmelidir.",
+    "scrambledSentence": "okurken kurallarına tecvit edilmelidir. Kur'an dikkat",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Medd-i arız ayet duraklarında uygulanır.",
+    "scrambledSentence": "arız uygulanır. ayet Medd-i duraklarında",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Kâfirun suresi inanç özgürlüğünü vurgular.",
+    "scrambledSentence": "inanç suresi Kâfirun vurgular. özgürlüğünü",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Tecvit ilmi Kur'an'ı kurallarına uygun okumayı sağlar.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Medd-i arız sadece kelimenin başında gerçekleşir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Fil suresinde fil sahiplerinin cezalandırılması anlatılır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Hangisi tecvit kurallarından biri değildir?",
+    "options": [
+      "Tefsir",
+      "İzhar",
+      "İklap",
+      "Medd-i Arız"
+    ],
+    "correctAnswer": "Tefsir",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Aşağıdakilerden hangisi ezberlenecek sureler arasında yer alır?",
+    "options": [
+      "Bakara Suresi",
+      "Kâfirun Suresi",
+      "Fetih Suresi",
+      "Mülk Suresi"
+    ],
+    "correctAnswer": "Kâfirun Suresi",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Geçici sükûn nedeniyle yapılan uzatma hangisidir?",
+    "options": [
+      "Medd-i Lazım",
+      "Medd-i Lin",
+      "Medd-i Arız",
+      "İzhar"
+    ],
+    "correctAnswer": "Medd-i Arız",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kur'an-ı Kerim'i güzel okuma ilmine ___ denir.",
+    "options": [
+      "meal",
+      "tefsir",
+      "hadis",
+      "tecvit"
+    ],
+    "correctAnswer": "tecvit",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Med harfinden sonra arızi sükûn gelirse ___ olur.",
+    "options": [
+      "medd-i arız",
+      "medd-i lazım",
+      "izhar",
+      "iklap"
+    ],
+    "correctAnswer": "medd-i arız",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Fil suresinde fil sahiplerinin tuzaklarının ___ anlatılır.",
+    "options": [
+      "başarılı olduğu",
+      "boşa çıkarıldığı",
+      "çoğaldığı",
+      "gizlendiği"
+    ],
+    "correctAnswer": "boşa çıkarıldığı",
+    "isPublished": true
   }
 ]

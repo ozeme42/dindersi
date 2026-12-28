@@ -1,0 +1,536 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Namazda dalgınlıkla fazladan bir secde yaparsak namazımız bozulur mu, ne yapmalıyız?",
+    "thoughtStarter": "Dalgınlık ve unutkanlık durumunda namazı baştan kılmak yerine dinimizin sunduğu kolaylıkları tartışalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Sehiv secdesinin hangi durumlarda ve nasıl yapıldığını kavrayabileceksiniz.",
+      "Tilavet secdesinin anlamını ve yerine getirilme şartlarını açıklayabileceksiniz.",
+      "Namazdaki unutulma ve yanılma hallerinin İslam'daki telafi yollarını yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Sehiv Secdesi",
+        "definition": ""
+      },
+      {
+        "concept": "Tilavet Secdesi",
+        "definition": ""
+      },
+      {
+        "concept": "Sehven",
+        "definition": ""
+      },
+      {
+        "concept": "Namazı Bozan Durumlar",
+        "definition": ""
+      },
+      {
+        "concept": "Necaset",
+        "definition": ""
+      },
+      {
+        "concept": "Setr-i Avret",
+        "definition": ""
+      },
+      {
+        "concept": "Kıraat",
+        "definition": ""
+      },
+      {
+        "concept": "Ka'de-i Ahîre",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "topicId": "rB5IEcWlNkXuGOH0d3Mf",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "İslam kolaylık dinidir ve unutarak yapılan hatalar sehiv secdesiyle telafi edilir.",
+    "scrambledSentence": "kolaylık İslam edilir. secdesiyle sehiv unutarak ve telafi dinidir hatalar yapılan",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. Sehiv ve Tilavet Secdesi - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Sehiv Secdesi Nedir ve Ne Zaman Yapılır?"
+      },
+      {
+        "number": 2,
+        "title": "Sehiv Secdesinin Uygulanışı"
+      },
+      {
+        "number": 3,
+        "title": "Tilavet Secdesi ve Şartları"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Sehiv Secdesi Nedir ve Ne Zaman Yapılır?",
+    "content": "<ul><li>İnsan dalgınlıkla yanılabilir; bu durumlarda namazı baştan kılmak yerine <mark>Sehiv Secdesi</mark> yapılır.</li><li>Farzların geciktirilmesi veya vaciplerin terk edilmesi durumlarında <mark>Sehven</mark> yapılan hatalar telafi edilir.</li><li>Şüpheye düşme, rükûyu iki kez yapma veya sıralamayı karıştırma hallerinde <mark>Sehiv Secdesi</mark> gereklidir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-rB5IEcWlNkXuGOH0d3Mf-10-1",
+        "question": "Sehiv secdesi hangi durumlarda yapılır?",
+        "options": [
+          "Namazı tamamen unutup uyuduğumuzda",
+          "Namazda eksiklik, fazlalık veya yanlışlık yapıldığında",
+          "Abdestimiz hiç olmadığında",
+          "Sadece namazı hızlı kıldığımızda"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-rB5IEcWlNkXuGOH0d3Mf-10-2",
+        "question": "Tilavet secdesi hangi ayetlerin okunması veya işitilmesiyle yapılır?",
+        "options": [
+          "Ayet el-Kürsi'nin",
+          "Amme suresinin",
+          "Secde ayetlerinin",
+          "Fatiha suresinin"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-rB5IEcWlNkXuGOH0d3Mf-10-3",
+        "question": "'Sehven' kelimesi ne anlama gelir?",
+        "options": [
+          "Bilerek ve isteyerek",
+          "Kasten ve planlayarak",
+          "Yüksek sesle",
+          "İstemeden, yanılarak ve unutarak"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Sehiv Secdesinin Uygulanışı",
+    "content": "<ul><li>Namazın son oturuşunda Tahiyyat okunur ve sağa ya da hem sağa hem sola <mark>Selam</mark> verilir.</li><li>Selamın ardından namazdaki secde gibi art arda <mark>İki Secde</mark> yapılır.</li><li>İkinci secdeden sonra tekrar oturulup Tahiyyat, Salavat ve <mark>Rabbena Duaları</mark> okunarak namaz tamamlanır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Namazda yapılan unutma ve yanılma gibi hataları telafi etmek için [1] secdesi yapılır.\nKur'an-ı Kerim'deki özel ayetleri okuyunca [2] secdesini yerine getiririz.\nİslam dini insanlara kolaylık sağlamış ve [3] yapılan hataları mazeret saymıştır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "sehiv",
+        "hint": "Yanılma ve unutma secdesi"
+      },
+      {
+        "id": "2",
+        "targetWord": "tilavet",
+        "hint": "Secde ayetleri ile ilgili secde"
+      },
+      {
+        "id": "3",
+        "targetWord": "sehven",
+        "hint": "İstemeden ve yanılarak"
+      }
+    ],
+    "distractors": [
+      "kasten",
+      "farz"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Tilavet Secdesi ve Şartları",
+    "content": "<ul><li>Kur'an-ı Kerim'de on dört yerde geçen secde ayetlerini okumak veya işitmekle <mark>Tilavet Secdesi</mark> vacip olur.</li><li>Tilavet secdesi yapacak kişinin abdestli olması ve <mark>Setr-i Avret</mark> kuralına uyması gerekir.</li><li>Secde ayetini duyan veya okuyan her mümin bu özel secdeyi <mark>Yerine Getirmekle</mark> yükümlüdür.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-rB5IEcWlNkXuGOH0d3Mf-14-1",
+        "question": "Sehiv secdesi namazın neresinde yapılır?",
+        "options": [
+          "Namazın başında",
+          "Son oturuşta selam verdikten sonra",
+          "İlk rekatın ortasında",
+          "Kıyamda dururken"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-rB5IEcWlNkXuGOH0d3Mf-14-2",
+        "question": "Kur'an-ı Kerim'de kaç yerde secde ayeti bulunmaktadır?",
+        "options": [
+          "On",
+          "Yirmi",
+          "On dört",
+          "Otuz"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-rB5IEcWlNkXuGOH0d3Mf-14-3",
+        "question": "Sehiv secdesi kaç defa secde yapmayı gerektirir?",
+        "options": [
+          "Tek secde",
+          "Üç secde",
+          "Dört secde",
+          "İki secde"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-rB5IEcWlNkXuGOH0d3Mf-14-4",
+        "question": "Aşağıdakilerden hangisi sehiv secdesi gerektiren bir durumdur?",
+        "options": [
+          "Rükûnun iki kez yapılması",
+          "Abdestin bozulması",
+          "Namazda konuşulması",
+          "Kıblenin tamamen değiştirilmesi"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-rB5IEcWlNkXuGOH0d3Mf-14-5",
+        "question": "Tilavet secdesi yapmak için aşağıdakilerden hangisi şarttır?",
+        "options": [
+          "Oruç tutmak",
+          "Abdestli olmak",
+          "Yolcu olmak",
+          "Zengin olmak"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Sehiv Secdesi",
+        "definition": "Namaz fiillerinde oluşan fazlalık, eksiklik veya yanlışlıkları telafi etmek amacıyla namazın sonunda yapılan iki secdedir."
+      },
+      {
+        "term": "Tilavet Secdesi",
+        "definition": "Kur'an-ı Kerim'de on dört yerde geçen secde ayetlerinin okunması veya işitilmesi durumunda yapılan özel bir secdedir."
+      },
+      {
+        "term": "Sehven",
+        "definition": "İstemeden, yanılarak, unutarak veya dalgınlık sonucu yapılan eylemleri ifade eden dini ve hukuki bir kavramdır."
+      },
+      {
+        "term": "Namazı Bozan Durumlar",
+        "definition": "Namazın şartlarından veya rükünlerinden birinin eksik olması ya da namaz dışı fiillerin işlenmesiyle namazın geçersiz hâle gelmesidir."
+      },
+      {
+        "term": "Necaset",
+        "definition": "Dinen pis sayılan ve namazın geçerliliğine engel olan maddelerin elbise veya namaz kılınan yer üzerinde bulunmasıdır."
+      },
+      {
+        "term": "Setr-i Avret",
+        "definition": "Namazda erkeklerin ve kadınların dinen örtmesi zorunlu olan bölgelerini örtmesi kuralıdır."
+      },
+      {
+        "term": "Kıraat",
+        "definition": "Namazda ayet veya sure okumak anlamına gelir ve namazın farz rükünleri arasında yer alır."
+      },
+      {
+        "term": "Ka'de-i Ahîre",
+        "definition": "Namazın sonunda Tahiyyat duası okumak üzere oturulan son oturuş aşamasıdır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sehiv Secdesi\"",
+        "scrambledWord": "SVHEİ EDSSEİC",
+        "correctAnswer": "Sehiv Secdesi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tilavet Secdesi\"",
+        "scrambledWord": "EAVTTLİ CEİEDSS",
+        "correctAnswer": "Tilavet Secdesi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sehven\"",
+        "scrambledWord": "EVSNEH",
+        "correctAnswer": "Sehven"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Namazı Bozan Durumlar\"",
+        "scrambledWord": "NIMZAA ZNBOA MUDRRLAU",
+        "correctAnswer": "Namazı Bozan Durumlar"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Necaset\"",
+        "scrambledWord": "NESATEC",
+        "correctAnswer": "Necaset"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Setr-i Avret\"",
+        "scrambledWord": "SRT-Eİ AVRTE",
+        "correctAnswer": "Setr-i Avret"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kıraat\"",
+        "scrambledWord": "ATIRKA",
+        "correctAnswer": "Kıraat"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ka'de-i Ahîre\"",
+        "scrambledWord": "AE-'İKD ÎEAHR",
+        "correctAnswer": "Ka'de-i Ahîre"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Sehiv ve Tilavet Secdesi - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Sehiv secdesi, namazdaki unutma ve yanılmaları telafi etmek için iki defa yapılır.",
+      "Sehven yapılan hatalar sebebiyle dinimizde kul sorumlu tutulmamıştır.",
+      "Kur'an'daki 14 secde ayeti için tilavet secdesi yapmak gerekir.",
+      "Tilavet secdesi için abdestli olmak ve örtünme kurallarına uymak şarttır.",
+      "Sehiv secdesi namazın sonunda selam verdikten sonra gerçekleştirilir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Sehiv Secdesi",
+        "definition": "Namaz fiillerinde oluşan fazlalık, eksiklik veya yanlışlıkları telafi etmek amacıyla namazın sonunda yapılan iki secdedir."
+      },
+      {
+        "concept": "Tilavet Secdesi",
+        "definition": "Kur'an-ı Kerim'de on dört yerde geçen secde ayetlerinin okunması veya işitilmesi durumunda yapılan özel bir secdedir."
+      },
+      {
+        "concept": "Sehven",
+        "definition": "İstemeden, yanılarak, unutarak veya dalgınlık sonucu yapılan eylemleri ifade eden dini ve hukuki bir kavramdır."
+      },
+      {
+        "concept": "Namazı Bozan Durumlar",
+        "definition": "Namazın şartlarından veya rükünlerinden birinin eksik olması ya da namaz dışı fiillerin işlenmesiyle namazın geçersiz hâle gelmesidir."
+      },
+      {
+        "concept": "Necaset",
+        "definition": "Dinen pis sayılan ve namazın geçerliliğine engel olan maddelerin elbise veya namaz kılınan yer üzerinde bulunmasıdır."
+      },
+      {
+        "concept": "Setr-i Avret",
+        "definition": "Namazda erkeklerin ve kadınların dinen örtmesi zorunlu olan bölgelerini örtmesi kuralıdır."
+      },
+      {
+        "concept": "Kıraat",
+        "definition": "Namazda ayet veya sure okumak anlamına gelir ve namazın farz rükünleri arasında yer alır."
+      },
+      {
+        "concept": "Ka'de-i Ahîre",
+        "definition": "Namazın sonunda Tahiyyat duası okumak üzere oturulan son oturuş aşamasıdır."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 2. Sehiv ve Tilavet Secdesi Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Namazda yapılan hataların türleri ve telafi yöntemleri:",
+    "categories": [
+      {
+        "name": "Sehiv Secdesi Sebepleri",
+        "badge": "Telafi",
+        "color": "emerald",
+        "items": [
+          "Fazlalık yapmak",
+          "Eksiklik yapmak",
+          "Yanlışlık yapmak"
+        ]
+      },
+      {
+        "name": "Sehiv Secdesi Uygulaması",
+        "badge": "Yöntem",
+        "color": "amber",
+        "items": [
+          "Selam vermek",
+          "İki secde yapmak",
+          "Dualarla bitirmek"
+        ]
+      },
+      {
+        "name": "Tilavet Secdesi Şartları",
+        "badge": "Kurallar",
+        "color": "indigo",
+        "items": [
+          "Abdestli olmak",
+          "Secde ayeti duymak",
+          "Setr-i avrete uymak"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Sehiv secdesi namazı eksikliklerden korur.",
+    "scrambledSentence": "Sehiv namazı korur. secdesi eksikliklerden",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Tilavet secdesi secde ayetiyle yapılır.",
+    "scrambledSentence": "secdesi yapılır. secde Tilavet ayetiyle",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Sehven yapılan hatalar bağışlanmıştır.",
+    "scrambledSentence": "hatalar bağışlanmıştır. yapılan Sehven",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Sehiv secdesi namazın sonunda iki secde olarak yapılır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Tilavet secdesi abdest almadan da yapılabilir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Sehven kelimesi istemeden ve unutarak yapılan anlamını taşır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi sehiv secdesinin tanımıdır?",
+    "options": [
+      "Namazdaki eksiklik veya fazlalıkları telafi eden iki secdedir.",
+      "Kur'an okurken yapılan secdedir.",
+      "Namazın farz rüknüdür.",
+      "Abdest bozulunca yapılan secdedir."
+    ],
+    "correctAnswer": "Namazdaki eksiklik veya fazlalıkları telafi eden iki secdedir.",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Tilavet secdesi hangi durumda yapılmalıdır?",
+    "options": [
+      "Namazda şüpheye düşüldüğünde",
+      "Secde ayeti okunup işitildiğinde",
+      "Fatiha unutulduğunda",
+      "Selam verileceği zaman"
+    ],
+    "correctAnswer": "Secde ayeti okunup işitildiğinde",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Dinimizce istemeden yapılan hatalar nasıl değerlendirilmiştir?",
+    "options": [
+      "Namazı kesinlikle kabul etmez.",
+      "Büyük günah sayılmıştır.",
+      "Mazeret sayılmış ve kolaylık tanınmıştır.",
+      "Tekrar abdest almayı gerektirmez."
+    ],
+    "correctAnswer": "Mazeret sayılmış ve kolaylık tanınmıştır.",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Namaz fiillerindeki yanılmaları telafi etmek için ___ secdesi yapılır.",
+    "options": [
+      "tilavet",
+      "şükür",
+      "cenaze",
+      "sehiv"
+    ],
+    "correctAnswer": "sehiv",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Kur'an-ı Kerim'de on dört yerde geçen secde ayetleri için ___ secdesi yapılır.",
+    "options": [
+      "tilavet",
+      "sehiv",
+      "hatim",
+      "teravih"
+    ],
+    "correctAnswer": "tilavet",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "İstemeden, yanılarak ve unutarak yapılan işlere ___ denir.",
+    "options": [
+      "kasten",
+      "sehven",
+      "farz",
+      "vacip"
+    ],
+    "correctAnswer": "sehven",
+    "isPublished": true
+  }
+]

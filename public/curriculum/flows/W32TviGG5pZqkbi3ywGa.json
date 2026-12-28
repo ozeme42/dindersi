@@ -1,0 +1,549 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Namaz kılarken zihnimiz dağıldığında veya yanıldığımızda ibadetimizi nasıl tamamlarız?",
+    "thoughtStarter": "Günlük hayatımızda unuttuğumuz anları hatırlayın, peki ya namazda unutursak ne olur?",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Namazla ilgili hükümleri ve hazırlık şartlarını kavrayabileceksiniz.",
+      "Sehiv ve tilavet secdesinin nasıl yapıldığını açıklayabileceksiniz.",
+      "Mescitlerin toplum hayatındaki yerini ve mimari bölümlerini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Namaz",
+        "definition": ""
+      },
+      {
+        "concept": "Huşu",
+        "definition": ""
+      },
+      {
+        "concept": "Hadesten Taharet",
+        "definition": ""
+      },
+      {
+        "concept": "Necasetten Taharet",
+        "definition": ""
+      },
+      {
+        "concept": "Setriavret",
+        "definition": ""
+      },
+      {
+        "concept": "İstikbal-i Kıble",
+        "definition": ""
+      },
+      {
+        "concept": "İftitah Tekbiri",
+        "definition": ""
+      },
+      {
+        "concept": "Kıyam",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Namaz dinin direğidir ve kulun Yüce Allah ile buluşma vasıtasıdır.",
+    "scrambledSentence": "vasıtasıdır. Namaz ve Allah dinin kulun ile direğidir Yüce buluşma",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3.ÜNİTE İSLAM'IN DİREĞİ NAMAZ - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Namazla İlgili Hükümler"
+      },
+      {
+        "number": 2,
+        "title": "2. Sehiv ve Tilavet Secdesi"
+      },
+      {
+        "number": 3,
+        "title": "3. Namazda Okunan Dua ve Tesbihler"
+      },
+      {
+        "number": 4,
+        "title": "4. Allah'ın Evleri: Mescitler"
+      },
+      {
+        "number": 5,
+        "title": "5. Esmayıhüsnayı Tanıyorum"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Namazla İlgili Hükümler ve Şartları",
+    "content": "<ul><li>Namaz, Yüce Allah'a kulluğun en değerli ve en önemli göstergesidir.</li><li>Namaza başlamadan önce <mark>hadesten taharet</mark> ve necasetten taharet gibi temizlik şartları yerine getirilmelidir.</li><li>Namazın sıhhati için <mark>istikbal-i kıble</mark> yönüne yönelmek ve setriavret kuralına uymak zorunludur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-W32TviGG5pZqkbi3ywGa-10-1",
+        "question": "Aşağıdakilerden hangisi namaza hazırlık şartlarından (namazın dışındaki farzlardan) biridir?",
+        "options": [
+          "Hadesten Taharet",
+          "Kıyam",
+          "Rükû",
+          "Secde"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-W32TviGG5pZqkbi3ywGa-10-2",
+        "question": "Namazda unutma veya yanılma sonucu yapılan telafi secdesinin adı nedir?",
+        "options": [
+          "Tilavet Secdesi",
+          "Sehiv Secdesi",
+          "Şükür Secdesi",
+          "Cenaze Secdesi"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-W32TviGG5pZqkbi3ywGa-10-3",
+        "question": "Mescitlerde müezzinin ezan okuduğu yüksek yapıya ne ad verilir?",
+        "options": [
+          "Mihrap",
+          "Minber",
+          "Minare",
+          "Şadırvan"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Sehiv ve Tilavet Secdesi",
+    "content": "<ul><li>Namazda unutarak meydana gelen eksiklik veya fazlalıklar <mark>sehiv secdesi</mark> ile telafi edilir.</li><li>Kur'an-ı Kerim'de on dört yerde geçen secde ayetlerini okuyunca <mark>tilavet secdesi</mark> yapılır.</li><li>İslam dini kolaylık dinidir ve unutma gibi durumlarda kullara kolaylık sağlamıştır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Namaz, kulun Rabbini günün beş vaktinde hatırlamak için yerine getirdiği en önemli [1] göstergesidir.\nNamaz kılarken dikkat edilmesi gereken manevi ve derin saygı halini ifade eden kavrama [2] denir.\nKur'an-ı Kerim'de on dört yerde geçen secde ayetleri vesilesiyle yerine getirilen ibadete [3] adı verilir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "kulluk",
+        "hint": "İbadet etme bilinci"
+      },
+      {
+        "id": "2",
+        "targetWord": "huşu",
+        "hint": "Derin saygı ve teslimiyet"
+      },
+      {
+        "id": "3",
+        "targetWord": "tilavet secdesi",
+        "hint": "Secde ayetinden sonra yapılır"
+      }
+    ],
+    "distractors": [
+      "kıyam",
+      "sehiv secdesi"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Namazda Okunan Dua ve Tesbihler",
+    "content": "<ul><li>Namaz içerisinde tekbir getirilir, kıyamda Kur'an okunur ve rükûda <mark>tesbih</mark> edilir.</li><li>Namaza başlarken <mark>Sübhaneke</mark> duası okunarak Allah hamd ve tesbih edilir.</li><li>Son oturuşta Tahiyyat, salavat ve <mark>Rabbena</mark> duaları okunarak namaz tamamlanır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "4. Allah'ın Evleri: Mescitler",
+    "content": "<ul><li>Mescitler ve camiler, Müslümanların ibadet ettiği ve bir araya geldiği mukaddes mekânlardır.</li><li>Mescit mimarisinde ezan okunan yere <mark>minare</mark>, abdest alınan yere ise şadırvan denir.</li><li>Cami ve mescitler toplumsal birlikteliğin, ilmin ve kardeşliğin merkezidir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-W32TviGG5pZqkbi3ywGa-14-1",
+        "question": "Aşağıdakilerden hangisi namazı bozan durumlardan biridir?",
+        "options": [
+          "Namazda konuşmak",
+          "Gözleri kapatmak",
+          "Derin nefes almak",
+          "Elleri bağlamak"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-W32TviGG5pZqkbi3ywGa-14-2",
+        "question": "Bedenin dinen örtülmesi gereken yerlerini usulüne uygun örtmesine ne denir?",
+        "options": [
+          "İstikbal-i Kıble",
+          "Setriavret",
+          "Necasetten Taharet",
+          "Hadesten Taharet"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-W32TviGG5pZqkbi3ywGa-14-3",
+        "question": "Cami avlularında bulunan ve abdest alınan yerin adı nedir?",
+        "options": [
+          "Kubbe",
+          "Minare",
+          "Şadırvan",
+          "Şerefe"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-W32TviGG5pZqkbi3ywGa-14-4",
+        "question": "Namaza 'Allahüekber' diyerek başlamayı ifade eden içindeki ilk farz hangisidir?",
+        "options": [
+          "Kıraat",
+          "Kaide-i ahire",
+          "Kıyam",
+          "İftitah Tekbiri"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-W32TviGG5pZqkbi3ywGa-14-5",
+        "question": "Kur'an-ı Kerim'de kaç yerde secde ayeti bulunmaktadır?",
+        "options": [
+          "14",
+          "5",
+          "32",
+          "40"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 3.ÜNİTE İSLAM'IN DİREĞİ NAMAZ – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Namaz",
+        "definition": "Kulun Rabbini günün beş vaktinde hatırlamak ve anmak için yerine getirdiği en önemli kulluk göstergesidir."
+      },
+      {
+        "term": "Huşu",
+        "definition": "Namazın derin saygı ve tam bir teslimiyet içerisinde yerine getirilmesini ifade eden manevi haldir."
+      },
+      {
+        "term": "Hadesten Taharet",
+        "definition": "Namaza hazırlanmak için abdest almak veya gerekiyorsa gusül abdesti alarak temizlenmektir."
+      },
+      {
+        "term": "Necasetten Taharet",
+        "definition": "Vücudun, giysilerin ve namaz kılınacak yerin dinen temiz olmasını sağlamaktır."
+      },
+      {
+        "term": "Setriavret",
+        "definition": "Bedenin dinen örtülmesi gereken yerlerini usulüne uygun bir şekilde örtmektir."
+      },
+      {
+        "term": "İstikbal-i Kıble",
+        "definition": "Kıblemiz olan Kâbe yönüne yönelmektir."
+      },
+      {
+        "term": "İftitah Tekbiri",
+        "definition": "Namaza Allahüekber sözüyle başlamayı ifade eden namazın içindeki ilk farzdır."
+      },
+      {
+        "term": "Kıyam",
+        "definition": "Namazın her rekâtında Kur'an-ı Kerim okuma süresi kadar ayakta durmaktır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Namaz\"",
+        "scrambledWord": "AMZNA",
+        "correctAnswer": "Namaz"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Huşu\"",
+        "scrambledWord": "UHUŞ",
+        "correctAnswer": "Huşu"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hadesten Taharet\"",
+        "scrambledWord": "HSTEDAEN TTAEHAR",
+        "correctAnswer": "Hadesten Taharet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Necasetten Taharet\"",
+        "scrambledWord": "AENTSTNCEE ATATERH",
+        "correctAnswer": "Necasetten Taharet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Setriavret\"",
+        "scrambledWord": "TASİEEVTRR",
+        "correctAnswer": "Setriavret"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İstikbal-i Kıble\"",
+        "scrambledWord": "LİBİSATKİ- IEKBL",
+        "correctAnswer": "İstikbal-i Kıble"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İftitah Tekbiri\"",
+        "scrambledWord": "THFAİİT KİİRTEB",
+        "correctAnswer": "İftitah Tekbiri"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kıyam\"",
+        "scrambledWord": "YIKMA",
+        "correctAnswer": "Kıyam"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "3.ÜNİTE İSLAM'IN DİREĞİ NAMAZ - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Namaz dinin direğidir ve kulun Rabbiyle en güzel konuşma anıdır.",
+      "Namaza hazırlık şartları 6 tanedir; bunlardan biri hadesten taharettir.",
+      "Namazın içindeki farzlar rükünler olarak adlandırılır ve 6 tanedir.",
+      "Unutma veya dalgınlık sonucu yapılan hatalar sehiv secdesi ile giderilir.",
+      "Mescitler ibadet, ilim ve toplumsal dayanışmanın merkezleridir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Namaz",
+        "definition": "Kulun Rabbini günün beş vaktinde hatırlamak ve anmak için yerine getirdiği en önemli kulluk göstergesidir."
+      },
+      {
+        "concept": "Huşu",
+        "definition": "Namazın derin saygı ve tam bir teslimiyet içerisinde yerine getirilmesini ifade eden manevi haldir."
+      },
+      {
+        "concept": "Hadesten Taharet",
+        "definition": "Namaza hazırlanmak için abdest almak veya gerekiyorsa gusül abdesti alarak temizlenmektir."
+      },
+      {
+        "concept": "Necasetten Taharet",
+        "definition": "Vücudun, giysilerin ve namaz kılınacak yerin dinen temiz olmasını sağlamaktır."
+      },
+      {
+        "concept": "Setriavret",
+        "definition": "Bedenin dinen örtülmesi gereken yerlerini usulüne uygun bir şekilde örtmektir."
+      },
+      {
+        "concept": "İstikbal-i Kıble",
+        "definition": "Kıblemiz olan Kâbe yönüne yönelmektir."
+      },
+      {
+        "concept": "İftitah Tekbiri",
+        "definition": "Namaza Allahüekber sözüyle başlamayı ifade eden namazın içindeki ilk farzdır."
+      },
+      {
+        "concept": "Kıyam",
+        "definition": "Namazın her rekâtında Kur'an-ı Kerim okuma süresi kadar ayakta durmaktır."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 3.ÜNİTE İSLAM'IN DİREĞİ NAMAZ Anlam Haritası",
+    "tableTitle": "Namazın Şartları ve Mescit Bölümleri",
+    "description": "Namaz ibadetinin hazırlık aşamaları ve cami mimari unsurları:",
+    "categories": [
+      {
+        "name": "Namaza Hazırlık Şartları",
+        "badge": "Dışındaki Farzlar",
+        "color": "emerald",
+        "items": [
+          "Hadesten Taharet",
+          "Necasetten Taharet",
+          "Setriavret"
+        ]
+      },
+      {
+        "name": "Namazın İçindeki Farzlar",
+        "badge": "Rükünler",
+        "color": "amber",
+        "items": [
+          "İftitah Tekbiri",
+          "Kıyam",
+          "Kıraat"
+        ]
+      },
+      {
+        "name": "Mescit Bölümleri",
+        "badge": "Mimari",
+        "color": "indigo",
+        "items": [
+          "Minare",
+          "Şadırvan",
+          "Kubbe"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Namaz dinin temel direği ve temeli kabul edilir.",
+    "scrambledSentence": "Namaz temel ve edilir. temeli kabul direği dinin",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Mescitler toplumsal hayatın ve ibadetin merkezleridir.",
+    "scrambledSentence": "ve Mescitler merkezleridir. hayatın toplumsal ibadetin",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Sehiv secdesi unutma durumlarında namazı telafi eder.",
+    "scrambledSentence": "secdesi eder. durumlarında Sehiv unutma namazı telafi",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Namaz kılarken abdestin bozulması namazı bozar.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Tilavet secdesi sadece namazın dışında yapılabilir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Mescitler ibadet yeri olmasının yanında birer eğitim merkezidir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi namazın dışındaki farzlardan biri değildir?",
+    "options": [
+      "Vakit",
+      "Niyet",
+      "İstikbal-i Kıble",
+      "Rükû"
+    ],
+    "correctAnswer": "Rükû",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Minarenin etrafındaki balkon benzeri yapıya ne denir?",
+    "options": [
+      "Şerefe",
+      "Kubbe",
+      "Mihrap",
+      "Şadırvan"
+    ],
+    "correctAnswer": "Şerefe",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Namazda Kur'an okumak anlamına gelen rükün hangisidir?",
+    "options": [
+      "Kıyam",
+      "Kıraat",
+      "Rükû",
+      "Secde"
+    ],
+    "correctAnswer": "Kıraat",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Namaz kulun Rabbiyle buluşması ve ___ etmesidir.",
+    "options": [
+      "uyku",
+      "spor",
+      "dua",
+      "oyun"
+    ],
+    "correctAnswer": "dua",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Vücudun ve elbiselerin temizlenmesine ___ denir.",
+    "options": [
+      "hadesten taharet",
+      "setriavret",
+      "istikbal-i kıble",
+      "necasetten taharet"
+    ],
+    "correctAnswer": "necasetten taharet",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Sözlükte yanılma ve unutma anlamına gelen secde ___ secdesidir.",
+    "options": [
+      "sehiv",
+      "tilavet",
+      "şükür",
+      "cenaze"
+    ],
+    "correctAnswer": "sehiv",
+    "isPublished": true
+  }
+]

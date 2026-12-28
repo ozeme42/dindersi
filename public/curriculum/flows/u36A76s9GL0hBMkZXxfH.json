@@ -1,0 +1,536 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Yüce Allah’ı en güzel isimleriyle (Esmayıhüsna) tanımak sizce günlük hayatımızı ve ahlakımızı neden doğrudan etkiler?",
+    "thoughtStarter": "Rabbimizin affedici, cömert ve şefkatli sıfatlarını bilmenin kalbimize verdiği huzuru ve davranışlarımıza yansımasını sınıfça tartışalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Yüce Allah'ın Afüv, Şekur ve Rauf isimlerinin anlamlarını kavrayabileceksiniz.",
+      "Esmayıhüsnanın hayatımızdaki merhamet ve şefkat bilincine etkisini açıklayabileceksiniz.",
+      "Allah'ın güzel isimlerini öğrenerek örnek bir mümin olma bilincini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Esmayıhüsna",
+        "definition": ""
+      },
+      {
+        "concept": "Afüv",
+        "definition": ""
+      },
+      {
+        "concept": "Şekur",
+        "definition": ""
+      },
+      {
+        "concept": "Rauf",
+        "definition": ""
+      },
+      {
+        "concept": "Tövbe",
+        "definition": ""
+      },
+      {
+        "concept": "Şükür",
+        "definition": ""
+      },
+      {
+        "concept": "Şefkat",
+        "definition": ""
+      },
+      {
+        "concept": "İhsan",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "topicId": "u36A76s9GL0hBMkZXxfH",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Yüce Allah'ın en güzel isimlerini öğrenmek O'nu daha yakından tanımamızı sağlar.",
+    "scrambledSentence": "Allah'ın tanımamızı O'nu sağlar. güzel isimlerini öğrenmek yakından Yüce en daha",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "5. Esmayıhüsnayı Tanıyorum - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Afüv: Günahları Silen ve Affeden"
+      },
+      {
+        "number": 2,
+        "title": "Şekur: İyilikleri Karşılıksız Bırakmayan"
+      },
+      {
+        "number": 3,
+        "title": "Rauf: Sonsuz Şefkat Sahibi Yaratıcı"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Afüv: Günahları Silen ve Affeden",
+    "content": "<ul><li><mark>Afüv</mark> ismi, kulunu kolaylıkla affeden ve günahların izlerini tamamen silen anlamındadır.</li><li>Hz. Aişe'nin sorduğu Kadir Gecesi duasında Afüv ismi özel olarak yer almaktadır.</li><li>Mümin, Allah'ın bu ismini bilerek ümitsizliğe düşmez ve başkalarını affeder.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-u36A76s9GL0hBMkZXxfH-10-1",
+        "question": "Aşağıdakilerden hangisi Yüce Allah'ın Afüv isminin anlamını en iyi açıklar?",
+        "options": [
+          "Kulların rızkını veren ve onları gözeten",
+          "Her şeyi en ince detayına kadar bilen",
+          "Evreni yoktan var eden ve düzenleyen",
+          "Günahların bütün izlerini silip yok eden ve cezaları kaldıran"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-u36A76s9GL0hBMkZXxfH-10-2",
+        "question": "Şekur ismi Yüce Allah'ın hangi özelliğini vurgular?",
+        "options": [
+          "Güzel amellere çokça mükâfat verip iyilikleri karşılıksız bırakmamasını",
+          "Zalimleri hemen cezalandırmasını",
+          "İnsanları yalnız ve yardımsız bırakmasını",
+          "Evrende sadece maddi zenginlik yaratmasını"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-u36A76s9GL0hBMkZXxfH-10-3",
+        "question": "Rauf isminin Kur'an'daki anlamı ve vurgusu nedir?",
+        "options": [
+          "Çok sert ve cezalandırıcı olması",
+          "Son derece şefkatli ve merhametli olması",
+          "Sadece peygamberlere hitap etmesi",
+          "Dünya hayatını geçici kıl ması"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Şekur: İyilikleri Karşılıksız Bırakmayan",
+    "content": "<ul><li><mark>Şekur</mark> ismi, kulların yaptığı güzel amellere ve iyiliklere kat kat karşılık veren demektir.</li><li>Susayan bir köpeğe su veren kişinin bu vesileyle bağışlanması Şekur isminin tecellisidir.</li><li>Verilen sayısız nimete karşı dil, kalp ve davranışlarla şükretmek gerekir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Yüce Allah'ın [1] ismi kullarının günahlarını silerek cezalarını tamamen ortadan kaldırır.\nİyilikleri kat kat ödüllendiren [2] ismi ise yapılan hiçbir güzel amelin zayi olmayacağını müjdeler.\nBütün varlıkları rahmetiyle kuşatan [3] ismi ise Rabbimizin eşsiz şefkatini gözler önüne serer.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Afüv",
+        "hint": "Affedici anlamındaki isim"
+      },
+      {
+        "id": "2",
+        "targetWord": "Şekur",
+        "hint": "Şükre sınırsız karşılık veren isim"
+      },
+      {
+        "id": "3",
+        "targetWord": "Rauf",
+        "hint": "Çok şefkatli ve merhametli anlamındaki isim"
+      }
+    ],
+    "distractors": [
+      "Gaffar",
+      "Tevvab"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Rauf: Sonsuz Şefkat Sahibi Yaratıcı",
+    "content": "<ul><li><mark>Rauf</mark> ismi, Allah'ın rahmet ve merhametinin enginliğini ve eşsiz şefkatini gösterir.</li><li>Peygamber Efendimiz de ümmetine karşı son derece Rauf ve şefkatli bir önderdir.</li><li>Rauf ismini kavrayan müminler tüm canlılara karşı merhametle yaklaşır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-u36A76s9GL0hBMkZXxfH-14-1",
+        "question": "Hz. Aişe Kadir Gecesi'nde hangi ismin geçtiği duayı yapmıştır?",
+        "options": [
+          "Rezzak",
+          "Kadir",
+          "Basir",
+          "Afüv"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-u36A76s9GL0hBMkZXxfH-14-2",
+        "question": "Susayan bir köpeğe su veren kişinin bağışlanması hangi ismin tecellisidir?",
+        "options": [
+          "Şekur",
+          "Semir",
+          "Kuddus",
+          "Selam"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-u36A76s9GL0hBMkZXxfH-14-3",
+        "question": "Kur'an'da Hz. Peygamber'in müminlere karşı şefkatli olmasını belirten isim hangisidir?",
+        "options": [
+          "Halik",
+          "Rauf",
+          "Musavvir",
+          "Azim"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-u36A76s9GL0hBMkZXxfH-14-4",
+        "question": "Aşağıdakilerden hangisi şükrün yapılış şekillerinden biri değildir?",
+        "options": [
+          "Dil ile Allah'a hamdetmek",
+          "Kalp ile nimetin sahibini bilmek",
+          "İyilikleri başkalarının başına kakmak",
+          "Güzel davranışlarla minnettarlık göstermek"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-u36A76s9GL0hBMkZXxfH-14-5",
+        "question": "Afüv ismini bilen bir müminin nasıl davranması beklenir?",
+        "options": [
+          "Hata yapmaktan hiç korkmaması",
+          "İnsanlara karşı sert davranması",
+          "İbadetleri tamamen bırakması",
+          "Ümitsizliğe düşmeden tövbe etmesi ve insanları affetmesi"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Esmayıhüsna",
+        "definition": "Yüce Allah'ın en güzel isimlerini ifade eden kavram olup O'nun sonsuz sıfatlarını ve yüceliğini tanıtır."
+      },
+      {
+        "term": "Afüv",
+        "definition": "Kullarını kolaylıkla affeden, günahların bütün izlerini silip yok eden ve cezalarını tamamen kaldıran demektir."
+      },
+      {
+        "term": "Şekur",
+        "definition": "Kullarının güzel amellerine çokça mükâfat veren, azıcık iyiliği bile karşılıksız bırakmayan cömert anlamındadır."
+      },
+      {
+        "term": "Rauf",
+        "definition": "Son derece şefkatli ve merhametli olan, rahmetin enginliğiyle bütün varlıkları kuşatan Yüce Yaratıcı'nın ismidir."
+      },
+      {
+        "term": "Tövbe",
+        "definition": "Kulun işlediği hata ve günahlardan pişmanlık duyarak Yüce Allah'tan af dilemesi ve bir daha yapmamaya karar vermesidir."
+      },
+      {
+        "term": "Şükür",
+        "definition": "Allah'ın verdiği sayılamayacak kadar çok nimete karşı kulun dil, kalp ve güzel davranışlarla minnettarlığını göstermesidir."
+      },
+      {
+        "term": "Şefkat",
+        "definition": "İnsanlara ve bütün canlılara karşı duyulan derin sevgi, merhamet, koruma ve anlayış duygusudur."
+      },
+      {
+        "term": "İhsan",
+        "definition": "Yüce Allah'ın kullarına karşılıksız olarak verdiği lütuflar, iyilikler ve cömert ikramlardır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Esmayıhüsna\"",
+        "scrambledWord": "ENSAMÜYSHAI",
+        "correctAnswer": "Esmayıhüsna"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Afüv\"",
+        "scrambledWord": "AÜVF",
+        "correctAnswer": "Afüv"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şekur\"",
+        "scrambledWord": "ŞKREU",
+        "correctAnswer": "Şekur"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rauf\"",
+        "scrambledWord": "RUAF",
+        "correctAnswer": "Rauf"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tövbe\"",
+        "scrambledWord": "TÖVEB",
+        "correctAnswer": "Tövbe"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şükür\"",
+        "scrambledWord": "KRÜŞÜ",
+        "correctAnswer": "Şükür"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şefkat\"",
+        "scrambledWord": "TKAŞEF",
+        "correctAnswer": "Şefkat"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İhsan\"",
+        "scrambledWord": "HİNSA",
+        "correctAnswer": "İhsan"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "5. Esmayıhüsnayı Tanıyorum - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Esmayıhüsna, Yüce Allah'ın en güzel isimlerini ve sonsuz sıfatlarını ifade eder.",
+      "Afüv, kulun günahlarının izlerini silen ve cezalarını tamamen kaldıran affedici anlamındadır.",
+      "Şekur, en küçük iyiliği bile zayi etmeyen ve güzel amellere kat kat karşılık verendir.",
+      "Rauf, rahmeti bütün varlıkları kuşatan son derece şefkatli ve merhametli Yaratıcı demektir.",
+      "Müminler bu güzel isimleri öğrenerek merhametli, affedici ve şükreden bireyler olmalıdır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Esmayıhüsna",
+        "definition": "Yüce Allah'ın en güzel isimlerini ifade eden kavram olup O'nun sonsuz sıfatlarını ve yüceliğini tanıtır."
+      },
+      {
+        "concept": "Afüv",
+        "definition": "Kullarını kolaylıkla affeden, günahların bütün izlerini silip yok eden ve cezalarını tamamen kaldıran demektir."
+      },
+      {
+        "concept": "Şekur",
+        "definition": "Kullarının güzel amellerine çokça mükâfat veren, azıcık iyiliği bile karşılıksız bırakmayan cömert anlamındadır."
+      },
+      {
+        "concept": "Rauf",
+        "definition": "Son derece şefkatli ve merhametli olan, rahmetin enginliğiyle bütün varlıkları kuşatan Yüce Yaratıcı'nın ismidir."
+      },
+      {
+        "concept": "Tövbe",
+        "definition": "Kulun işlediği hata ve günahlardan pişmanlık duyarak Yüce Allah'tan af dilemesi ve bir daha yapmamaya karar vermesidir."
+      },
+      {
+        "concept": "Şükür",
+        "definition": "Allah'ın verdiği sayılamayacak kadar çok nimete karşı kulun dil, kalp ve güzel davranışlarla minnettarlığını göstermesidir."
+      },
+      {
+        "concept": "Şefkat",
+        "definition": "İnsanlara ve bütün canlılara karşı duyulan derin sevgi, merhamet, koruma ve anlayış duygusudur."
+      },
+      {
+        "concept": "İhsan",
+        "definition": "Yüce Allah'ın kullarına karşılıksız olarak verdiği lütuflar, iyilikler ve cömert ikramlardır."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 5. Esmayıhüsnayı Tanıyorum Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Yüce Allah'ın Afüv, Şekur ve Rauf isimlerinin hayatımıza yansımaları:",
+    "categories": [
+      {
+        "name": "Afüv İsmi",
+        "badge": "Affedicilik",
+        "color": "emerald",
+        "items": [
+          "Günahların izini siler",
+          "Cezaları tamamen kaldırır",
+          "İnsanları affetmeyi teşvik eder"
+        ]
+      },
+      {
+        "name": "Şekur İsmi",
+        "badge": "Mükâfat",
+        "color": "amber",
+        "items": [
+          "Küçük iyilikleri değerlendirir",
+          "Şükreden kullarını sever",
+          "Nimetleri artırarak ödüllendirir"
+        ]
+      },
+      {
+        "name": "Rauf İsmi",
+        "badge": "Şefkat",
+        "color": "indigo",
+        "items": [
+          "Bütün varlıkları kuşatır",
+          "Peygamberimizde tecelli etmiştir",
+          "Canlılara merhametle yaklaşır"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Afüv ismi kulların günahlarını tamamen siler.",
+    "scrambledSentence": "ismi Afüv günahlarını kulların siler. tamamen",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Şekur Rabbimiz güzel amelleri karşılıksız bırakmaz.",
+    "scrambledSentence": "Şekur karşılıksız bırakmaz. Rabbimiz güzel amelleri",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Rauf ismi Allah'ın eşsiz şefkatini gösterir.",
+    "scrambledSentence": "şefkatini eşsiz gösterir. Rauf ismi Allah'ın",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Afüv ismi Yüce Allah'ın günahların izlerini silip yok ettiğini ifade eder.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Şekur ismi sadece büyük iyilikleri ödüllendirir, küçük iyilikleri dikkate almaz.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Rauf ismi Yüce Allah'ın son derece şefkatli ve merhametli olduğunu gösterir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Esmayıhüsna kavramını en doğru tanımlar?",
+    "options": [
+      "Peygamberlerin sıfatları",
+      "Kutsal kitapların isimleri",
+      "Yüce Allah'ın en güzel isimleri",
+      "Meleklerin görevleri"
+    ],
+    "correctAnswer": "Yüce Allah'ın en güzel isimleri",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Kullarının güzel amellerine çokça mükâfat veren isim hangisidir?",
+    "options": [
+      "Afüv",
+      "Rauf",
+      "Cabبار",
+      "Şekur"
+    ],
+    "correctAnswer": "Şekur",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Aşağıdakilerden hangisi Rauf ismini taşıyan Yüce Yaratıcı'nın bir özelliğidir?",
+    "options": [
+      "Son derece şefkatli ve merhametli olması",
+      "Kullarını yalnızlığa terk etmesi",
+      "İyilikleri cezalandırması",
+      "Yardımları karşılıksız bırakması"
+    ],
+    "correctAnswer": "Son derece şefkatli ve merhametli olması",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Yüce Allah'ın günahları silen ve affeden ismi ___ olarak adlandırılır.",
+    "options": [
+      "Şekur",
+      "Afüv",
+      "Rauf",
+      "Tevvab"
+    ],
+    "correctAnswer": "Afüv",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Küçük bir iyiliği bile karşılıksız bırakmayan isim ___ ismidir.",
+    "options": [
+      "Afüv",
+      "Rauf",
+      "Şekur",
+      "Gaffar"
+    ],
+    "correctAnswer": "Şekur",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Rahmetin enginliğiyle bütün varlıkları kuşatan şefkat dolu isim ___ ismidir.",
+    "options": [
+      "Şekur",
+      "Afüv",
+      "Kadir",
+      "Rauf"
+    ],
+    "correctAnswer": "Rauf",
+    "isPublished": true
+  }
+]

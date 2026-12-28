@@ -74,12 +74,6 @@
     "isPublished": true
   },
   {
-    "type": "pdfSlide",
-    "title": "PDF / Sunu Slaytı",
-    "pdfUrl": "https://drive.google.com/file/d/1aUFn4_pQTpIA1uNPMtxDaXq9JbIOpVyK/view?usp=drive_link",
-    "isPublished": true
-  },
-  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Evrendeki kusursuz düzen, yüce bir yaratıcının varlığına ve birliğine işaret eder.",

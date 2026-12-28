@@ -1,0 +1,536 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Hayatınızdaki en zor anınızda size destek olan bir arkadaşınızın değeri sizin için ne ifade eder?",
+    "thoughtStarter": "Dostlukların hayatımızdaki yerini ve seçimlerimizin bizi nasıl etkilediğini düşünelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Dostluk ve arkadaşlık kavramlarının dinimizdeki yerini kavrayabileceksiniz.",
+      "Müslümanlar arasındaki kardeşlik bilincini ve yardımlaşma bilincini açıklayabileceksiniz.",
+      "İyi ve kötü dost seçiminin insan hayatına etkilerini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Dostluk",
+        "definition": ""
+      },
+      {
+        "concept": "Kardeşlik",
+        "definition": ""
+      },
+      {
+        "concept": "Ensar",
+        "definition": ""
+      },
+      {
+        "concept": "Muhacir",
+        "definition": ""
+      },
+      {
+        "concept": "Tevazu",
+        "definition": ""
+      },
+      {
+        "concept": "Kibir",
+        "definition": ""
+      },
+      {
+        "concept": "Takva",
+        "definition": ""
+      },
+      {
+        "concept": "İyilik",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "topicId": "Rc0q9ZGirYjcM2KAcWMb",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Dostluk ve kardeşlik, toplumları ayakta tutan en güçlü manevi bağlardır.",
+    "scrambledSentence": "Dostluk en manevi güçlü bağlardır. ve kardeşlik, tutan ayakta toplumları",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. Dostluk ve Arkadaşlık - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "İslam'da Dostluk ve Kardeşlik"
+      },
+      {
+        "number": 2,
+        "title": "Ensar ve Muhacir Kardeşliği"
+      },
+      {
+        "number": 3,
+        "title": "Dost Seçimi ve İyilik Üzere Yardımlaşma"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "İslam'da Dostluk ve Kardeşlik",
+    "content": "<ul><li>İnsan sosyal bir varlık olup hayatını sevgi ve saygı temelli bağlarla sürdürür.</li><li>Kur'an-ı Kerim'de müminlerin <mark>kardeş</mark> olduğu açıkça bildirilmiştir.</li><li>Müslümanlar birbirlerini sadece Yüce Allah'ın hoşnutluğu için severler.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-Rc0q9ZGirYjcM2KAcWMb-10-1",
+        "question": "Müslümanlar arasındaki dostluk ve yardımlaşma bağı hangi kavramla ifade edilir?",
+        "options": [
+          "Kibir",
+          "Tevazu",
+          "Muhacir",
+          "Kardeşlik"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-Rc0q9ZGirYjcM2KAcWMb-10-2",
+        "question": "Mekke'den Medine'ye göç eden Müslümanlara ne ad verilir?",
+        "options": [
+          "Muhacir",
+          "Ensar",
+          "Dost",
+          "Zalim"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-Rc0q9ZGirYjcM2KAcWMb-10-3",
+        "question": "Kibirden uzak durarak alçakgönüllü olma erdemine ne denir?",
+        "options": [
+          "Kibir",
+          "Tevazu",
+          "Takva",
+          "Hata"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Ensar ve Muhacir Kardeşliği",
+    "content": "<ul><li>Hz. Peygamber Medineli <mark>Ensar</mark> ile Mekkeli <mark>Muhacir</mark> arasında eşsiz bir bağ kurdu.</li><li>Medineli Müslümanlar imkanlarını kardeşleriyle paylaşarak fedakarlık destanı yazdılar.</li><li>Yermük Savaşı'nda yaralıların son nefeste bile suyu birbirine vermesi İslam ahlakını gösterir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "İslam dininde Müminler ancak [1] olarak kabul edilmiştir.\nMekke'den göç edenlere muhacir, onlara kucak açan Medineli müminlere ise [2] denir.\nİnsanlar dost seçerken [3] sahibi ve güzel ahlaklı kimselere özen göstermelidir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "kardeş",
+        "hint": "Aralarındaki bağın kan bağı kadar güçlü olduğunu belirten ifade."
+      },
+      {
+        "id": "2",
+        "targetWord": "ensar",
+        "hint": "Medineli yardımcı müminler."
+      },
+      {
+        "id": "3",
+        "targetWord": "tevazu",
+        "hint": "Alçakgönüllülük erdemi."
+      }
+    ],
+    "distractors": [
+      "kibir",
+      "zalim"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Dost Seçimi ve İyilik Üzere Yardımlaşma",
+    "content": "<ul><li>Kişi dostunun dini üzeredir; bu yüzden arkadaşlarımızı çok dikkatli seçmeliyiz.</li><li>Müslüman <mark>tevazu</mark> sahibi olur, kibirden uzak durarak çevresine samimiyetle yaklaşır.</li><li>İyilik ve <mark>takva</mark> üzere yardımlaşmalı, günah ve düşmanlıkta asla yardımlaşmamalıyız.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-Rc0q9ZGirYjcM2KAcWMb-14-1",
+        "question": "Aşağıdakilerden hangisi müminlerin özelliklerinden biri değildir?",
+        "options": [
+          "Cana yakın olmak",
+          "İyilik yapmak",
+          "Kardeşini gözetmek",
+          "Kibirli olmak"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-Rc0q9ZGirYjcM2KAcWMb-14-2",
+        "question": "Mekke'den Medine'ye göç eden müminleri ifade eden kavram hangisidir?",
+        "options": [
+          "Muhacir",
+          "Ensar",
+          "Tevazu",
+          "Takva"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-Rc0q9ZGirYjcM2KAcWMb-14-3",
+        "question": "Hz. Peygamber 'Kişi dostunun ... üzeredir' buyurmuştur. Boşluğa ne gelmelidir?",
+        "options": [
+          "mali",
+          "dini",
+          "boyu",
+          "evi"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-Rc0q9ZGirYjcM2KAcWMb-14-4",
+        "question": "Aşağıdakilerden hangisi dostluk bağını güçlendiren unsurlardandır?",
+        "options": [
+          "Bencillik",
+          "Kibir",
+          "Güven ve sadakat",
+          "Kötülük"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-Rc0q9ZGirYjcM2KAcWMb-14-5",
+        "question": "Yermük Savaşı'nda son nefesinde bile suyu kardeşine ikram eden fedakar müminlerin tutumu neyi gösterir?",
+        "options": [
+          "Düşmanlığı",
+          "Kıskançlığı",
+          "Yalnızlığı",
+          "İslam ahlakının yüceliğini"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Dostluk",
+        "definition": "İnsanların sevgi, güven, sadakat ve samimiyet temelinde kurdukları güçlü ve kalıcı bağdır."
+      },
+      {
+        "term": "Kardeşlik",
+        "definition": "Müslümanların aralarındaki bağın kan bağı kadar güçlü ve samimi olmasını ifade eden dini kavramdır."
+      },
+      {
+        "term": "Ensar",
+        "definition": "Mekke'den göç eden muhacir Müslümanlara her şeylerini paylaşarak kucak açan Medineli Müslümanlardır."
+      },
+      {
+        "term": "Muhacir",
+        "definition": "İslam'ı yaşamak uğruna Mekke'den Medine'ye göç eden ve her şeyini geride bırakan müminlerdir."
+      },
+      {
+        "term": "Tevazu",
+        "definition": "Kibirden uzak durarak insanlarla sıcak, samimi ve alçakgönüllü ilişkiler kurma erdemidir."
+      },
+      {
+        "term": "Kibir",
+        "definition": "İnsanın kendini beğenmesi ve başkalarını küçük görerek yanına kimseyi yaklaştırmaması durumudur."
+      },
+      {
+        "term": "Takva",
+        "definition": "Allah'a karşı gelmekten sakınma, O'nun emirlerine uyup yasaklarından kaçınma duyarlılığıdır."
+      },
+      {
+        "term": "İyilik",
+        "definition": "İnsanın hayatının merkezine aldığı, her şartta karşılıksız olarak güzellik üretme çabasıdır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dostluk\"",
+        "scrambledWord": "DSKULOT",
+        "correctAnswer": "Dostluk"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kardeşlik\"",
+        "scrambledWord": "ADKŞİKREL",
+        "correctAnswer": "Kardeşlik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ensar\"",
+        "scrambledWord": "ESRNA",
+        "correctAnswer": "Ensar"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Muhacir\"",
+        "scrambledWord": "UAHRİMC",
+        "correctAnswer": "Muhacir"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevazu\"",
+        "scrambledWord": "EUZVAT",
+        "correctAnswer": "Tevazu"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kibir\"",
+        "scrambledWord": "BRİKİ",
+        "correctAnswer": "Kibir"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Takva\"",
+        "scrambledWord": "TKAAV",
+        "correctAnswer": "Takva"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İyilik\"",
+        "scrambledWord": "İKİYİL",
+        "correctAnswer": "İyilik"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Dostluk ve Arkadaşlık - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Dostluk; sevgi, güven, sadakat ve samimiyet temeline dayanan kalıcı bir bağdır.",
+      "Müminler Kur'an'a göre ancak kardeştirler ve aralarındaki bağ çok güçlüdür.",
+      "Ensar Mekke'den gelen muhacirlere her şeylerini paylaşarak kucak açmıştır.",
+      "Müslüman cana yakındır, kibirden uzak durup tevazu sahibi bir yaşam sürer.",
+      "İnsan dostunu iyi seçmelidir çünkü kişi dostunun dini ve ahlaki üzere yaşar."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Dostluk",
+        "definition": "İnsanların sevgi, güven, sadakat ve samimiyet temelinde kurdukları güçlü ve kalıcı bağdır."
+      },
+      {
+        "concept": "Kardeşlik",
+        "definition": "Müslümanların aralarındaki bağın kan bağı kadar güçlü ve samimi olmasını ifade eden dini kavramdır."
+      },
+      {
+        "concept": "Ensar",
+        "definition": "Mekke'den göç eden muhacir Müslümanlara her şeylerini paylaşarak kucak açan Medineli Müslümanlardır."
+      },
+      {
+        "concept": "Muhacir",
+        "definition": "İslam'ı yaşamak uğruna Mekke'den Medine'ye göç eden ve her şeyini geride bırakan müminlerdir."
+      },
+      {
+        "concept": "Tevazu",
+        "definition": "Kibirden uzak durarak insanlarla sıcak, samimi ve alçakgönüllü ilişkiler kurma erdemidir."
+      },
+      {
+        "concept": "Kibir",
+        "definition": "İnsanın kendini beğenmesi ve başkalarını küçük görerek yanına kimseyi yaklaştırmaması durumudur."
+      },
+      {
+        "concept": "Takva",
+        "definition": "Allah'a karşı gelmekten sakınma, O'nun emirlerine uyup yasaklarından kaçınma duyarlılığıdır."
+      },
+      {
+        "concept": "İyilik",
+        "definition": "İnsanın hayatının merkezine aldığı, her şartta karşılıksız olarak güzellik üretme çabasıdır."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 2. Dostluk ve Arkadaşlık Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Dostluk ve kardeşlik konusundaki temel kavramlar ve ahlaki değerler:",
+    "categories": [
+      {
+        "name": "Dostluk ve Bağlar",
+        "badge": "İlişkiler",
+        "color": "emerald",
+        "items": [
+          "Dostluk",
+          "Kardeşlik",
+          "Muhacir"
+        ]
+      },
+      {
+        "name": "Ahlaki Erdemler",
+        "badge": "Değerler",
+        "color": "amber",
+        "items": [
+          "Tevazu",
+          "Takva",
+          "İyilik"
+        ]
+      },
+      {
+        "name": "Sakınılacak Tutumlar",
+        "badge": "Uyarılar",
+        "color": "indigo",
+        "items": [
+          "Kibir",
+          "Zulüm",
+          "Kötülük"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Müminler ancak kardeştirler ve yardımlaşmalıdırlar.",
+    "scrambledSentence": "kardeştirler ancak Müminler yardımlaşmalıdırlar. ve",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Kişi dostunun dini üzere yaşar.",
+    "scrambledSentence": "yaşar. Kişi dostunun dini üzere",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Müslüman tevazu sahibi ve güvenilirdir.",
+    "scrambledSentence": "Müslüman güvenilirdir. sahibi tevazu ve",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Müslümanlar birbirlerini Allah için severler.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Kibirli insanlar yanlarına herkesi kolayca yaklaştırır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "İnsan dost edineceği kimseleri çok iyi seçmelidir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi dostluk ilişkisini güçlendiren temel değerlerden biridir?",
+    "options": [
+      "Kibir",
+      "Bencillik",
+      "Sadakat",
+      "Düşmanlık"
+    ],
+    "correctAnswer": "Sadakat",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Medineli müslümanların Mekkeli muhacirlere yardım etmesini sağlayan grup hangisidir?",
+    "options": [
+      "Yabancılar",
+      "Zalimler",
+      "İnkarcılar",
+      "Ensar"
+    ],
+    "correctAnswer": "Ensar",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Kur'an-ı Kerim'e göre hangi hususta yardımlaşmalıyız?",
+    "options": [
+      "İyilik ve takva",
+      "Günah ve düşmanlık",
+      "Kibir ve bencillik",
+      "Haksızlık"
+    ],
+    "correctAnswer": "İyilik ve takva",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Müslümanlar aralarındaki bağın kan bağı kadar güçlü olmasını ifade eden kavram ___ kelimesidir.",
+    "options": [
+      "kibir",
+      "kardeşlik",
+      "zulüm",
+      "hata"
+    ],
+    "correctAnswer": "kardeşlik",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Kibirden uzak durarak alçakgönüllü olma erdemine ___ denir.",
+    "options": [
+      "kibir",
+      "zalim",
+      "tevazu",
+      "israf"
+    ],
+    "correctAnswer": "tevazu",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Peygamberimiz kişi dostunun ___ üzeredir buyurmuştur.",
+    "options": [
+      "evi",
+      "mali",
+      "boyu",
+      "dini"
+    ],
+    "correctAnswer": "dini",
+    "isPublished": true
+  }
+]

@@ -1,0 +1,536 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Yüce Allah'ın en güzel isimlerini öğrenmek hayatımızı nasıl güzelleştirir?",
+    "thoughtStarter": "Allah'ın isimlerini tanımanın günlük davranışlarımıza etkisini arkadaşlarınızla paylaşın.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Esmayıhüsna kavramını ve Yüce Allah'ın güzel isimlerini kavrayabileceksiniz.",
+      "Kerim, Kuddüs ve Tevvab isimlerinin anlamlarını açıklayabileceksiniz.",
+      "İlahi isimlerin hayatımıza kattığı değerleri yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Esmayıhüsna",
+        "definition": ""
+      },
+      {
+        "concept": "Kerim",
+        "definition": ""
+      },
+      {
+        "concept": "Kuddüs",
+        "definition": ""
+      },
+      {
+        "concept": "Tevvab",
+        "definition": ""
+      },
+      {
+        "concept": "Tövbe",
+        "definition": ""
+      },
+      {
+        "concept": "Rızık",
+        "definition": ""
+      },
+      {
+        "concept": "İhsan",
+        "definition": ""
+      },
+      {
+        "concept": "Münezzeh",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "topicId": "qLGr7GhVnyzQXkz7VjOH",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Yüce Allah'ın güzel isimleri O'nu tanımamızı ve O'na yakınlaşmamızı sağlar.",
+    "scrambledSentence": "Yüce güzel Allah'ın yakınlaşmamızı sağlar. ve tanımamızı O'na O'nu isimleri",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "4. Esmayıhüsnayı Tanıyorum - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Kerim İsmi ve Anlamı"
+      },
+      {
+        "number": 2,
+        "title": "Kuddüs İsmi ve Anlamı"
+      },
+      {
+        "number": 3,
+        "title": "Tevvab İsmi ve Tövbe Bilinci"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Kerim İsmi ve Anlamı",
+    "content": "<ul><li>Yüce Allah'ın <mark>Kerim</mark> ismi cömert, şerefli ve ikram sahibi olmak anlamlarına gelir.</li><li>Rabbimiz yarattığı bütün canlıları <mark>rızıklandırır</mark> ve nimetlerini karşılıksız olarak verir.</li><li>İyi davranışlarda bulunan kullarına ahirette fazlasıyla karşılık vererek <mark>ihsan</mark> eyler.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-qLGr7GhVnyzQXkz7VjOH-10-1",
+        "question": "Aşağıdakilerden hangisi Yüce Allah'ın cömert ve ikram sahibi olduğunu belirten güzel ismidir?",
+        "options": [
+          "Kuddüs",
+          "Kerim",
+          "Tevvab",
+          "Münezzeh"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-qLGr7GhVnyzQXkz7VjOH-10-2",
+        "question": "Her türlü eksiklikten ve kusurdan uzak olma anlamını taşıyan ilahi isim hangisidir?",
+        "options": [
+          "Kerim",
+          "Rızık",
+          "Kuddüs",
+          "Tövbe"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-qLGr7GhVnyzQXkz7VjOH-10-3",
+        "question": "Kulların tövbelerini çokça kabul eden anlamına gelen ilahi isim aşağıdakilerden hangisidir?",
+        "options": [
+          "İhsan",
+          "Kerim",
+          "Kuddüs",
+          "Tevvab"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Kuddüs İsmi ve Anlamı",
+    "content": "<ul><li>Sözlükte tertemiz ve kusurdan arınmış anlamına gelen <mark>Kuddüs</mark> sadece Allah'a mahsustur.</li><li>Yüce Allah her türlü eksiklikten uzak ve <mark>münezzeh</mark> olan yegâne varlıktır.</li><li>Müslümanlar maddi ve manevi temizliğe özen göstererek <mark>Kuddüs</mark> ismini örnek alırlar.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Yüce Allah'ın en güzel isimlerini ifade eden [1] kavramı O'nun sıfatlarını tanıtır.\nAllah'ın cömert olduğunu belirten [2] ismi yarattıklarına karşılıksız nimetler verir.\nHatalardan dönerek Allah'a sığınma ve bağışlanma dileme sürecine [3] denir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Esmayıhüsna",
+        "hint": "En güzel isimler demektir."
+      },
+      {
+        "id": "2",
+        "targetWord": "Kerim",
+        "hint": "Cömert ve ikram sahibidir."
+      },
+      {
+        "id": "3",
+        "targetWord": "tövbe",
+        "hint": "Pişman olup yönelmek."
+      }
+    ],
+    "distractors": [
+      "Kuddüs",
+      "Rızık"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Tevvab İsmi ve Tövbe Bilinci",
+    "content": "<ul><li>Günahlarından pişmanlık duyan kullarının bağışlanma taleplerini kabul eden ilahi isim <mark>Tevvab</mark>'dır.</li><li>Kulun işlediği hatalardan dönerek Allah'a yönelmesine <mark>tövbe</mark> denir.</li><li>Peygamber Efendimiz kulların tövbe etmesine Yüce Allah'ın çok sevineceğini <mark>mjdelemiştir</mark>.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-qLGr7GhVnyzQXkz7VjOH-14-1",
+        "question": "Kerim isminin sözlük anlamı hangi seçenekte doğru verilmiştir?",
+        "options": [
+          "Kusursuz ve tertemiz olmak",
+          "Cömert ve şerefli olmak",
+          "Dönüş yapan ve bağışlayan",
+          "Eksiklikten uzak olmak"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-qLGr7GhVnyzQXkz7VjOH-14-2",
+        "question": "Kuddüs ismi için aşağıdakilerden hangisi söylenebilir?",
+        "options": [
+          "Sadece insanlara verilebilir",
+          "Cömertlik anlamı taşır",
+          "Sadece Allah'a ithaf edilebilir",
+          "Tövbe edenleri kapsar"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-qLGr7GhVnyzQXkz7VjOH-14-3",
+        "question": "Tevvab isminin anlamı nedir?",
+        "options": [
+          "Karşılıksız rızık veren",
+          "Kusurdan arınmış olan",
+          "Sonsuz ilim sahibi",
+          "Tövbeleri çokça kabul eden"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-qLGr7GhVnyzQXkz7VjOH-14-4",
+        "question": "Yüce Allah'ın bütün canlılara verdiği maddi ve manevi nimetlere ne ad verilir?",
+        "options": [
+          "Rızık",
+          "Tövbe",
+          "İhsan",
+          "Esmayıhüsna"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-qLGr7GhVnyzQXkz7VjOH-14-5",
+        "question": "Peygamberimizin hadisine göre Allah Teala neyi sever?",
+        "options": [
+          "Sadece ibadeti",
+          "Temizliği ve cömertliği",
+          "Sadece duayı",
+          "Yalnızca sabrı"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Esmayıhüsna",
+        "definition": "Yüce Allah'ın en güzel isimlerini ifade eden kavram olup O'nun sonsuz sıfatlarını ve yüceliğini tanıtır."
+      },
+      {
+        "term": "Kerim",
+        "definition": "Yüce Allah'ın cömert olan, yarattıklarını rızıklandıran ve nimetlerini karşılıksız veren güzel ismidir."
+      },
+      {
+        "term": "Kuddüs",
+        "definition": "Her türlü eksiklikten, kusurdan ve hatadan uzak olan, kemal ve güzellik sahibi anlamına gelen ilahi isimdir."
+      },
+      {
+        "term": "Tevvab",
+        "definition": "Kullarını bağışlayan, onların günahlarından pişmanlık duyup yaptığı tövbeleri çokça kabul eden demektir."
+      },
+      {
+        "term": "Tövbe",
+        "definition": "Kulun işlediği hata ve günahlardan pişmanlık duyarak Allah'tan bağışlanma dilemesi ve O'na yönelmesidir."
+      },
+      {
+        "term": "Rızık",
+        "definition": "Yüce Allah'ın yarattığı bütün canlılara maddi ve manevi olarak verdiği her türlü nimet ve lütufdur."
+      },
+      {
+        "term": "İhsan",
+        "definition": "Allah'ın kullarına karşılıksız olarak yaptığı iyilikler, ikramlar ve lütuflar anlamına gelmektedir."
+      },
+      {
+        "term": "Münezzeh",
+        "definition": "Her türlü eksiklikten, noksanlıktan ve kusurdan uzak ve arınmış olan manasına gelen ilahi sıfattır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Esmayıhüsna\"",
+        "scrambledWord": "EASÜYNHAMIS",
+        "correctAnswer": "Esmayıhüsna"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kerim\"",
+        "scrambledWord": "MKERİ",
+        "correctAnswer": "Kerim"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kuddüs\"",
+        "scrambledWord": "UÜKSDD",
+        "correctAnswer": "Kuddüs"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevvab\"",
+        "scrambledWord": "TABVVE",
+        "correctAnswer": "Tevvab"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tövbe\"",
+        "scrambledWord": "TVEÖB",
+        "correctAnswer": "Tövbe"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rızık\"",
+        "scrambledWord": "IKRZI",
+        "correctAnswer": "Rızık"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İhsan\"",
+        "scrambledWord": "İHSNA",
+        "correctAnswer": "İhsan"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Münezzeh\"",
+        "scrambledWord": "MEEZNHZÜ",
+        "correctAnswer": "Münezzeh"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "4. Esmayıhüsnayı Tanıyorum - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Esmayıhüsna, Yüce Allah'ın en güzel isimlerinin genel adıdır.",
+      "Kerim ismi, Allah'ın cömertliğini ve karşılıksız ikramlarını ifade eder.",
+      "Kuddüs ismi, Allah'ın her türlü eksiklikten uzak olduğunu belirtir.",
+      "Tevvab ismi, tövbeleri kabul eden ve bağışlayan anlamındadır.",
+      "Müslümanlar bu güzel isimleri öğrenerek hayatlarını güzelleştirir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Esmayıhüsna",
+        "definition": "Yüce Allah'ın en güzel isimlerini ifade eden kavram olup O'nun sonsuz sıfatlarını ve yüceliğini tanıtır."
+      },
+      {
+        "concept": "Kerim",
+        "definition": "Yüce Allah'ın cömert olan, yarattıklarını rızıklandıran ve nimetlerini karşılıksız veren güzel ismidir."
+      },
+      {
+        "concept": "Kuddüs",
+        "definition": "Her türlü eksiklikten, kusurdan ve hatadan uzak olan, kemal ve güzellik sahibi anlamına gelen ilahi isimdir."
+      },
+      {
+        "concept": "Tevvab",
+        "definition": "Kullarını bağışlayan, onların günahlarından pişmanlık duyup yaptığı tövbeleri çokça kabul eden demektir."
+      },
+      {
+        "concept": "Tövbe",
+        "definition": "Kulun işlediği hata ve günahlardan pişmanlık duyarak Allah'tan bağışlanma dilemesi ve O'na yönelmesidir."
+      },
+      {
+        "concept": "Rızık",
+        "definition": "Yüce Allah'ın yarattığı bütün canlılara maddi ve manevi olarak verdiği her türlü nimet ve lütufdur."
+      },
+      {
+        "concept": "İhsan",
+        "definition": "Allah'ın kullarına karşılıksız olarak yaptığı iyilikler, ikramlar ve lütuflar anlamına gelmektedir."
+      },
+      {
+        "concept": "Münezzeh",
+        "definition": "Her türlü eksiklikten, noksanlıktan ve kusurdan uzak ve arınmış olan manasına gelen ilahi sıfattır."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 4. Esmayıhüsnayı Tanıyorum Anlam Haritası",
+    "tableTitle": "İlahi İsimler ve Anlam Boyutları",
+    "description": "Esmayıhüsnadan bazı örnekler ve temel anlamları:",
+    "categories": [
+      {
+        "name": "Kerim",
+        "badge": "Cömertlik",
+        "color": "emerald",
+        "items": [
+          "Karşılıksız ikram",
+          "Rızıklandırma",
+          "Şefkat gösterme"
+        ]
+      },
+      {
+        "name": "Kuddüs",
+        "badge": "Kusursuzluk",
+        "color": "amber",
+        "items": [
+          "Tertemiz olmak",
+          "Eksiklikten uzak",
+          "Münezzeh sıfatı"
+        ]
+      },
+      {
+        "name": "Tevvab",
+        "badge": "Bağışlama",
+        "color": "indigo",
+        "items": [
+          "Tövbe kabulü",
+          "Af dileme",
+          "Rahmet kuşağı"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Allah en güzel isimlerin sahibidir",
+    "scrambledSentence": "Allah güzel sahibidir en isimlerin",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Kerim ismi cömertliği ifade eder",
+    "scrambledSentence": "ismi eder cömertliği Kerim ifade",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Tevvab kulların tövbelerini kabul eder",
+    "scrambledSentence": "eder kulların Tevvab kabul tövbelerini",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Kerim ismi Yüce Allah'ın cömert ve ikram sahibi olduğunu gösterir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Kuddüs ismi sadece insanlara özel bir sıfattır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Tevvab ismi Allah'ın tövbeleri çokça kabul ettiğini bildirir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdaki isimlerden hangisi her türlü eksiklikten uzak anlamındadır?",
+    "options": [
+      "Kuddüs",
+      "Kerim",
+      "Tevvab",
+      "Rızık"
+    ],
+    "correctAnswer": "Kuddüs",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Kulun hatasından pişmanlık duyup Allah'a yönelmesine ne denir?",
+    "options": [
+      "Rızık",
+      "Tövbe",
+      "İhsan",
+      "Esmayıhüsna"
+    ],
+    "correctAnswer": "Tövbe",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Yüce Allah'ın güzel isimlerinin tamamına ne ad verilir?",
+    "options": [
+      "Münezzeh",
+      "Kuddüs",
+      "Esmayıhüsna",
+      "Kerim"
+    ],
+    "correctAnswer": "Esmayıhüsna",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Yüce Allah'ın en güzel isimlerine ___ adı verilir.",
+    "options": [
+      "Tövbe",
+      "Rızık",
+      "İhsan",
+      "Esmayıhüsna"
+    ],
+    "correctAnswer": "Esmayıhüsna",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Allah'ın cömert ve ikram sahibi olduğunu bildiren ismi ___ ismidir.",
+    "options": [
+      "Kerim",
+      "Kuddüs",
+      "Tevvab",
+      "Münezzeh"
+    ],
+    "correctAnswer": "Kerim",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Tövbeleri çokça kabul eden ilahi isim ___ olarak adlandırılır.",
+    "options": [
+      "Kerim",
+      "Tevvab",
+      "Kuddüs",
+      "Rızık"
+    ],
+    "correctAnswer": "Tevvab",
+    "isPublished": true
+  }
+]

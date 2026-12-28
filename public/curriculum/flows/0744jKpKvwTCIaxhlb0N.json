@@ -1,0 +1,536 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Namaz kılarken okuduğumuz duaların ve tesbihlerin anlamlarını hiç düşündünüz mü?",
+    "thoughtStarter": "Sevgili öğrenciler, namaz sadece fiziksel hareketlerden mi ibarettir? Haydi, namazda okuduğumuz anlamlı sözlerin dünyasına adım atalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Namazda okunan dua ve tesbihleri tanıyabilecek ve yerlerini kavrayabileceksiniz.",
+      "Sübhaneke, Tahiyyat, Salavat ve Rabbena dualarının anlamlarını açıklayabileceksiniz.",
+      "Namaz içerisindeki tesbihat ve hareketlerin manalarını yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Dua",
+        "definition": ""
+      },
+      {
+        "concept": "Tesbih",
+        "definition": ""
+      },
+      {
+        "concept": "Tilavet Secdesi",
+        "definition": ""
+      },
+      {
+        "concept": "Sübhaneke",
+        "definition": ""
+      },
+      {
+        "concept": "Tahiyyat",
+        "definition": ""
+      },
+      {
+        "concept": "Salavat",
+        "definition": ""
+      },
+      {
+        "concept": "Rabbena Duaları",
+        "definition": ""
+      },
+      {
+        "concept": "Kunut Duaları",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "topicId": "0744jKpKvwTCIaxhlb0N",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Peygamberimiz namazda okunacak dua ve tesbihleri bizlere öğretmiş ve tavsiye etmiştir.",
+    "scrambledSentence": "etmiştir. dua bizlere öğretmiş tavsiye Peygamberimiz okunacak ve tesbihleri ve namazda",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3. Namazda Okunan Dua ve Tesbihler - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Namazda Okunan Temel Dualar ve Yerleri"
+      },
+      {
+        "number": 2,
+        "title": "Rabbena ve Kunut Duaları"
+      },
+      {
+        "number": 3,
+        "title": "Namaz İçi Tesbihatlar ve Tilavet Secdesi"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Namazda Okunan Temel Dualar ve Yerleri",
+    "content": "<ul><li>Namaza başlar başlamaz yüce Allah'ı hamd ve tesbih etmek için <mark>Sübhaneke</mark> duası okunur.</li><li>Namazların ilk ve son oturuşlarında Allah'a hamd ve sena içeren <mark>Tahiyyat</mark> duası okunur.</li><li>Son oturuşta Tahiyyat'tan hemen sonra Peygamberimize selam ve rahmet dilemek için <mark>Salavat</mark> duaları okunur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-0744jKpKvwTCIaxhlb0N-10-1",
+        "question": "Namaza tekbirle başladıktan sonra okunan ilk dua hangisidir?",
+        "options": [
+          "Tahiyyat",
+          "Salavat",
+          "Kunut",
+          "Sübhaneke"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-0744jKpKvwTCIaxhlb0N-10-2",
+        "question": "Namazların ilk ve son oturuşlarında okunan dua hangisidir?",
+        "options": [
+          "Tahiyyat",
+          "Rabbena",
+          "Sübhaneke",
+          "Fatiha"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-0744jKpKvwTCIaxhlb0N-10-3",
+        "question": "Vitir namazının üçüncü rekâtında rükûdan önce hangi dualar okunur?",
+        "options": [
+          "Salavat",
+          "Kunut Duaları",
+          "Rabbena Duaları",
+          "Sübhaneke"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Rabbena ve Kunut Duaları",
+    "content": "<ul><li>Ka'de-i ahîrede Salavat dualarının ardından dünya ve ahiret iyiliği için <mark>Rabbena Duaları</mark> okunur.</li><li>Vitir namazının üçüncü rekâtında rükûdan önce eller kaldırılarak <mark>Kunut Duaları</mark> seslendirilir.</li><li>Dua ve tesbihlerin anlamları üzerine düşünmek namazda <mark>huşu</mark> ve teslimiyeti artırır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Namaza başladıktan sonra Yüce Allah'ı hamd ve tesbih etmek amacıyla [1] duası okunur.\nNamazların ilk ve son oturuşlarında ise [2] duası okunarak oturulur.\nVitir namazının üçüncü rekâtında rükûdan önce [3] okunmaktadır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Sübhaneke",
+        "hint": "Namaza başlama duası"
+      },
+      {
+        "id": "2",
+        "targetWord": "Tahiyyat",
+        "hint": "Oturuşlarda okunan dua"
+      },
+      {
+        "id": "3",
+        "targetWord": "Kunut Duaları",
+        "hint": "Vitir namazına özel dua"
+      }
+    ],
+    "distractors": [
+      "Salavat",
+      "Rabbena"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Namaz İçi Tesbihatlar ve Tilavet Secdesi",
+    "content": "<ul><li>Rükûdayken üç kez <mark>Sübhâne Rabbiye’l-azîm</mark> denilerek Allah tesbih edilir.</li><li>Secdedeyken üç kez <mark>Sübhâne Rabbiye’l-a‘lâ</mark> söylenerek Yüce Rab yüceltilir.</li><li>Kur'an'daki secde ayetleri vesilesiyle yapılan özel ibadete <mark>Tilavet Secdesi</mark> denir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-0744jKpKvwTCIaxhlb0N-14-1",
+        "question": "Kulun Yüce Allah'a yönelmesi, O'ndan dilekte ve istekte bulunmasına ne denir?",
+        "options": [
+          "Tesbih",
+          "Kunut",
+          "Salavat",
+          "Dua"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-0744jKpKvwTCIaxhlb0N-14-2",
+        "question": "Kur'an-ı Kerim'de kaç yerde secde ayeti geçmektedir?",
+        "options": [
+          "14",
+          "10",
+          "20",
+          "30"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-0744jKpKvwTCIaxhlb0N-14-3",
+        "question": "Rükûdayken üç kez hangi tesbih ifade edilir?",
+        "options": [
+          "Sübhâne Rabbiye’l-a‘lâ",
+          "Sübhâne Rabbiye’l-azîm",
+          "Semiallahü limen hamideh",
+          "Rabbenâ lekel hamd"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-0744jKpKvwTCIaxhlb0N-14-4",
+        "question": "Secdedeyken üç kez hangi tesbih söylenir?",
+        "options": [
+          "Sübhâne Rabbiye’l-azîm",
+          "Tahiyyat",
+          "Sübhâne Rabbiye’l-a‘lâ",
+          "Sübhaneke"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-0744jKpKvwTCIaxhlb0N-14-5",
+        "question": "Namazın son oturuşunda Tahiyyat'tan sonra Peygamberimize salat ve selam getirmek için ne okunur?",
+        "options": [
+          "Kunut Duaları",
+          "Sübhaneke",
+          "Tilavet Secdesi",
+          "Salavat Duaları"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Dua",
+        "definition": "Kulun Yüce Allah'a yönelmesi, O'ndan dilekte ve istekte bulunmasıdır."
+      },
+      {
+        "term": "Tesbih",
+        "definition": "Allah'ı anmak, O'nun yüceliğini hatırlamak ve her türlü noksanlıktan münezzeh olduğuna teslim olmaktır."
+      },
+      {
+        "term": "Tilavet Secdesi",
+        "definition": "Kur'an-ı Kerim'de geçen secde ayetlerini okuyan veya işiten kişinin yapması gereken özel bir secdedir."
+      },
+      {
+        "term": "Sübhaneke",
+        "definition": "Namaza tekbirle başladıktan sonra Yüce Allah'ı hamd ve tesbih etmek için okunan duadır."
+      },
+      {
+        "term": "Tahiyyat",
+        "definition": "Namazların ilk ve son oturuşlarında okunan, Allah'a hamd ve sena içeren duadır."
+      },
+      {
+        "term": "Salavat",
+        "definition": "Namazın son oturuşunda Tahiyyat duasından sonra Peygamberimize selam ve rahmet dilemek için okunur."
+      },
+      {
+        "term": "Rabbena Duaları",
+        "definition": "Ka'de-i ahîrede Salavat dualarından sonra okunan, Allah'ım bize dünyada da ahirette de iyilik ve güzellik ver mealindeki dualardır."
+      },
+      {
+        "term": "Kunut Duaları",
+        "definition": "Vitir namazının üçüncü rekâtında kıraatten sonra tekbir alınıp rükûya eğilmeden önce okunan dualardır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dua\"",
+        "scrambledWord": "DAU",
+        "correctAnswer": "Dua"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tesbih\"",
+        "scrambledWord": "TSEİHB",
+        "correctAnswer": "Tesbih"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tilavet Secdesi\"",
+        "scrambledWord": "VİTTLEA ESDESİC",
+        "correctAnswer": "Tilavet Secdesi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sübhaneke\"",
+        "scrambledWord": "NSEEHAÜBK",
+        "correctAnswer": "Sübhaneke"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tahiyyat\"",
+        "scrambledWord": "AİYYTAHT",
+        "correctAnswer": "Tahiyyat"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Salavat\"",
+        "scrambledWord": "ASALATV",
+        "correctAnswer": "Salavat"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rabbena Duaları\"",
+        "scrambledWord": "REABNAB IRADLAU",
+        "correctAnswer": "Rabbena Duaları"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kunut Duaları\"",
+        "scrambledWord": "UKTNU ALARDUI",
+        "correctAnswer": "Kunut Duaları"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "3. Namazda Okunan Dua ve Tesbihler - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Peygamberimiz namaz fiillerini öğrettiği gibi namaz dualarını ve tesbihatını da öğretmiştir.",
+      "Sübhaneke duası namazda iftitah tekbirinden hemen sonra okunur.",
+      "Tahiyyat duası namazların hem ilk hem de son oturuşlarında okunur.",
+      "Rabbena duaları ka'de-i ahîrede Salavat dualarından sonra okunur.",
+      "Namaz içerisindeki tesbih ve dualar kulun huşu içinde olmasını sağlar."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Dua",
+        "definition": "Kulun Yüce Allah'a yönelmesi, O'ndan dilekte ve istekte bulunmasıdır."
+      },
+      {
+        "concept": "Tesbih",
+        "definition": "Allah'ı anmak, O'nun yüceliğini hatırlamak ve her türlü noksanlıktan münezzeh olduğuna teslim olmaktır."
+      },
+      {
+        "concept": "Tilavet Secdesi",
+        "definition": "Kur'an-ı Kerim'de geçen secde ayetlerini okuyan veya işiten kişinin yapması gereken özel bir secdedir."
+      },
+      {
+        "concept": "Sübhaneke",
+        "definition": "Namaza tekbirle başladıktan sonra Yüce Allah'ı hamd ve tesbih etmek için okunan duadır."
+      },
+      {
+        "concept": "Tahiyyat",
+        "definition": "Namazların ilk ve son oturuşlarında okunan, Allah'a hamd ve sena içeren duadır."
+      },
+      {
+        "concept": "Salavat",
+        "definition": "Namazın son oturuşunda Tahiyyat duasından sonra Peygamberimize selam ve rahmet dilemek için okunur."
+      },
+      {
+        "concept": "Rabbena Duaları",
+        "definition": "Ka'de-i ahîrede Salavat dualarından sonra okunan, Allah'ım bize dünyada da ahirette de iyilik ve güzellik ver mealindeki dualardır."
+      },
+      {
+        "concept": "Kunut Duaları",
+        "definition": "Vitir namazının üçüncü rekâtında kıraatten sonra tekbir alınıp rükûya eğilmeden önce okunan dualardır."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 3. Namazda Okunan Dua ve Tesbihler Anlam Haritası",
+    "tableTitle": "Namaz Duaları ve Okundukları Yerler",
+    "description": "Namaz içerisinde okunan duaların ve tesbihlerin hangi bölümlerde yer aldığını inceleyelim.",
+    "categories": [
+      {
+        "name": "Başlangıç ve Oturuş Duaları",
+        "badge": "Genel",
+        "color": "emerald",
+        "items": [
+          "Sübhaneke",
+          "Tahiyyat",
+          "Salavat"
+        ]
+      },
+      {
+        "name": "Son Oturuş ve Özel Dualar",
+        "badge": "Tamamlama",
+        "color": "amber",
+        "items": [
+          "Rabbena Duaları",
+          "Kunut Duaları",
+          "Tilavet Secdesi"
+        ]
+      },
+      {
+        "name": "Namaz İçi Tesbihat",
+        "badge": "Zikir",
+        "color": "indigo",
+        "items": [
+          "Sübhâne Rabbiye’l-azîm",
+          "Sübhâne Rabbiye’l-a‘lâ",
+          "Semiallahü limen hamideh"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Namazda iftitah tekbirinden sonra Sübhaneke okunur.",
+    "scrambledSentence": "sonra Sübhaneke iftitah tekbirinden okunur. Namazda",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Tahiyyat duası ilk ve son oturuşta okunur.",
+    "scrambledSentence": "oturuşta ve duası son okunur. ilk Tahiyyat",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Vitir namazında Kunut duaları okunmaktadır.",
+    "scrambledSentence": "Vitir Kunut okunmaktadır. namazında duaları",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Sübhaneke duası namaza başlarken iftitah tekbirinden sonra okunur.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Kunut duaları beş vakit namazın farzlarının ilk rekâtında okunur.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Tilavet secdesi Kur'an'daki secde ayetlerini okuyan veya işitenlerin yaptığı özel bir secdedir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi namazların ilk ve son oturuşlarında okunan duadır?",
+    "options": [
+      "Sübhaneke",
+      "Kunut",
+      "Tahiyyat",
+      "Rabbena"
+    ],
+    "correctAnswer": "Tahiyyat",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Ka'de-i ahîrede Salavat dualarından sonra okunan dua hangisidir?",
+    "options": [
+      "Sübhaneke",
+      "Kunut",
+      "Fatiha",
+      "Rabbena Duaları"
+    ],
+    "correctAnswer": "Rabbena Duaları",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Rükûda üç kez tekrarlanan tesbih ifadesi aşağıdakilerden hangisidir?",
+    "options": [
+      "Sübhâne Rabbiye’l-azîm",
+      "Sübhâne Rabbiye’l-a‘lâ",
+      "Semiallahü limen hamideh",
+      "Rabbenâ lekel hamd"
+    ],
+    "correctAnswer": "Sübhâne Rabbiye’l-azîm",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Namaza başladıktan sonra Yüce Allah'ı hamd ve tesbih etmek için ___ duası okunur.",
+    "options": [
+      "Tahiyyat",
+      "Sübhaneke",
+      "Salavat",
+      "Kunut"
+    ],
+    "correctAnswer": "Sübhaneke",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Namazın son oturuşunda Tahiyyat'tan sonra Peygamberimize salat ve selam getirmek için ___ okunur.",
+    "options": [
+      "Rabbena Duaları",
+      "Sübhaneke",
+      "Salavat Duaları",
+      "Kunut"
+    ],
+    "correctAnswer": "Salavat Duaları",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Vitir namazının üçüncü rekâtında rükûdan önce ___ duaları okunur.",
+    "options": [
+      "Sübhaneke",
+      "Tahiyyat",
+      "Rabbena",
+      "Kunut"
+    ],
+    "correctAnswer": "Kunut",
+    "isPublished": true
+  }
+]

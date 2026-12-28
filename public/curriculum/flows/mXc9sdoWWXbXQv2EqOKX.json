@@ -1,0 +1,536 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Sevgiliyle veya çok değer verdiğimiz birinin huzuruna çıkarken nasıl hazırlanırız? Peki ya Yüce Allah'ın huzuruna çıkarken?",
+    "thoughtStarter": "İbadete başlamadan önce yapılan temizliklerin ve hazırlıkların anlamı üzerine düşünelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "İbadet kavramını ve ibadete hazırlık aşamalarını kavrayabileceksiniz.",
+      "Abdest ve guslün anlamı ile alınış kurallarını açıklayabileceksiniz.",
+      "İbadette temizlik ve israftan kaçınma bilincini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "İbadet",
+        "definition": ""
+      },
+      {
+        "concept": "Abdest",
+        "definition": ""
+      },
+      {
+        "concept": "Gusül",
+        "definition": ""
+      },
+      {
+        "concept": "Teyemmüm",
+        "definition": ""
+      },
+      {
+        "concept": "Mest",
+        "definition": ""
+      },
+      {
+        "concept": "Salih Amel",
+        "definition": ""
+      },
+      {
+        "concept": "Manevi Temizlik",
+        "definition": ""
+      },
+      {
+        "concept": "Hükmi Temizlik",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "topicId": "mXc9sdoWWXbXQv2EqOKX",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Dinimiz temizliğe büyük önem vermiş, ibadetlerden önce maddi ve manevi arınmayı şart koşmuştur.",
+    "scrambledSentence": "Dinimiz arınmayı büyük vermiş, ve önem önce ibadetlerden şart manevi koşmuştur. temizliğe maddi",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3. İbadete Hazırlanıyorum - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "İbadete Hazırlık ve Temizlik"
+      },
+      {
+        "number": 2,
+        "title": "Abdestin Alınışı ve Farzları"
+      },
+      {
+        "number": 3,
+        "title": "Gusül (Boy Abdesti) ve Önemi"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "İbadete Hazırlık ve Temizlik",
+    "content": "<ul><li>İbadet, <mark>Yüce Allah'ın</mark> rızasını kazanmak için yapılan güzel amellerdir.</li><li>İbadetlerden önce <mark>maddi ve manevi</mark> olarak temizlenmek gerekir.</li><li>Peygamberimiz 'Allah temizdir, temizliği sever' buyurmuştur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-mXc9sdoWWXbXQv2EqOKX-10-1",
+        "question": "Aşağıdakilerden hangisi abdestin farzlarından biri değildir?",
+        "options": [
+          "Yüzü yıkamak",
+          "Elleri ve kolları dirseklerle yıkamak",
+          "Ağzı ve burnu yıkamak",
+          "Ayakları topuklarla beraber yıkamak"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-mXc9sdoWWXbXQv2EqOKX-10-2",
+        "question": "Aşağıdakilerden hangisi abdesti bozan durumlardan biridir?",
+        "options": [
+          "Diş fırçalamak",
+          "Tırnak kesmek",
+          "Yemek yemek",
+          "Yellenmek"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-mXc9sdoWWXbXQv2EqOKX-10-3",
+        "question": "Aşağıdakilerden hangisi guslün farzları arasında yer alır?",
+        "options": [
+          "Bütün bedeni yıkamak",
+          "Başı mesh etmek",
+          "Elleri bileklere kadar yıkamak",
+          "Ayakları yıkamak"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Abdestin Alınışı ve Farzları",
+    "content": "<ul><li>Abdest, <mark>yüzü yıkamak</mark>, elleri ve kolları dirseklerle yıkamakla başlar.</li><li>Başın dörtte birini <mark>mesh etmek</mark> abdestin farzlerindendir.</li><li>Abdest alırken <mark>suyu israf etmemek</mark> son derece önemlidir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "İbadetler, kulların Rabbi ile buluşmasıdır ve [1] temizlenerek yapılır.\nAbdest, belirli organların yıkanıp mesh edilmesiyle yapılan [2] bir temizliktir.\nDinimizde her türlü israf yasaklandığı için abdest alırken [3] dikkat edilmelidir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "maddi",
+        "hint": "Gözle görülen kirlerden arınma."
+      },
+      {
+        "id": "2",
+        "targetWord": "dini",
+        "hint": "İbadete hazırlık sağlayan inanç temelli."
+      },
+      {
+        "id": "3",
+        "targetWord": "suyun",
+        "hint": "Abdest alırken tasarruf edilmesi gereken ana kaynak."
+      }
+    ],
+    "distractors": [
+      "toprak",
+      "gusül"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Gusül (Boy Abdesti) ve Önemi",
+    "content": "<ul><li>Gusül, <mark>bütün vücudu</mark> hiç kuru yer kalmayacak şekilde yıkamaktır.</li><li>Guslün farzı <mark>ağzı yıkamak</mark>, burnu yıkamak ve tüm bedeni yıkamaktır.</li><li>Haftada en az bir kez <mark>gusül abdesti</mark> almak sünnettir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-mXc9sdoWWXbXQv2EqOKX-14-1",
+        "question": "Abdestin farzı kaç tanedir?",
+        "options": [
+          "Üç",
+          "Beş",
+          "Dört",
+          "İki"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-mXc9sdoWWXbXQv2EqOKX-14-2",
+        "question": "Guslün farzı kaç tanedir?",
+        "options": [
+          "Dört",
+          "Beş",
+          "İki",
+          "Üç"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-mXc9sdoWWXbXQv2EqOKX-14-3",
+        "question": "Aşağıdakilerden hangisi suyun bulunmadığı durumlarda yapılan temizliktir?",
+        "options": [
+          "Teyemmüm",
+          "Gusül",
+          "Abdest",
+          "Mest"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-mXc9sdoWWXbXQv2EqOKX-14-4",
+        "question": "Ayakları bileklerin üstüne kadar kapatan özel giysiye ne denir?",
+        "options": [
+          "Çorap",
+          "Mest",
+          "Terlik",
+          "Bot"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-mXc9sdoWWXbXQv2EqOKX-14-5",
+        "question": "Yüce Allah'ın rızasını kazandıracak her türlü iyi işe ne ad verilir?",
+        "options": [
+          "Hükmi Temizlik",
+          "İsraf",
+          "Salih Amel",
+          "Tövbe"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "İbadet",
+        "definition": "Yüce Allah’ın emrettiği, insanların sadece O’nun rızasını kazanmak için yapmakla mükellef olduğu güzel amellerdir."
+      },
+      {
+        "term": "Abdest",
+        "definition": "Yüzü, elleri, başı ve ayakları belirli ölçülerde yıkayıp mesh ederek yapılan dini bir temizlik şeklidir."
+      },
+      {
+        "term": "Gusül",
+        "definition": "Manevi kirlerden arınmak için ağız ve burun içi dâhil bütün vücudu hiç kuru yer kalmayacak şekilde yıkamaktır."
+      },
+      {
+        "term": "Teyemmüm",
+        "definition": "Suyun bulunmadığı veya kullanılmadığı durumlarda temiz toprak veya toprak cinsi maddeyle yapılan manevi temizliktir."
+      },
+      {
+        "term": "Mest",
+        "definition": "Ayakları bileklerin üstüne kadar kapatan, deri veya benzeri maddelerden yapılmış özel bir ayakkabı veya çoraptır."
+      },
+      {
+        "term": "Salih Amel",
+        "definition": "Yüce Allah’ın rızasını kazandıracak her türlü iyi, güzel, yararlı iş ve davranışların genel adıdır."
+      },
+      {
+        "term": "Manevi Temizlik",
+        "definition": "Hatalardan dönmek, tövbe etmek, kalbi kötü duygu ve düşüncelerden arındırarak erdemli davranışlar sergilemektir."
+      },
+      {
+        "term": "Hükmi Temizlik",
+        "definition": "Görünürde kir olmasa bile ibadete engel olan durumları ortadan kaldırmak için abdest ve gusül gibi yapılan temizliktir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İbadet\"",
+        "scrambledWord": "İADTEB",
+        "correctAnswer": "İbadet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Abdest\"",
+        "scrambledWord": "BSTDEA",
+        "correctAnswer": "Abdest"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gusül\"",
+        "scrambledWord": "ULSGÜ",
+        "correctAnswer": "Gusül"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Teyemmüm\"",
+        "scrambledWord": "ÜMEMTMEY",
+        "correctAnswer": "Teyemmüm"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mest\"",
+        "scrambledWord": "SEMT",
+        "correctAnswer": "Mest"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Salih Amel\"",
+        "scrambledWord": "LASHİ AELM",
+        "correctAnswer": "Salih Amel"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Manevi Temizlik\"",
+        "scrambledWord": "MVİENA EİLİZTKM",
+        "correctAnswer": "Manevi Temizlik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hükmi Temizlik\"",
+        "scrambledWord": "HKİÜM TMZKEİLİ",
+        "correctAnswer": "Hükmi Temizlik"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "3. İbadete Hazırlanıyorum - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "İbadet, Allah'ın rızasını kazanmak için yapılan güzel amellerdir.",
+      "Abdest, namaz kılmak ve Kur'an okumak için yapılan dini bir temizliktir.",
+      "Abdestin farzı dörttür: Yüzü yıkamak, elleri kollarla yıkamak, başı mesh etmek, ayakları yıkamak.",
+      "Gusül abdesti ağız, burun ve bütün vücudun hiç kuru yer kalmayacak şekilde yıkanmasıdır.",
+      "Dinimizde israf yasaktır, bu yüzden abdest alırken suyu idareli kullanmalıyız."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "İbadet",
+        "definition": "Yüce Allah’ın emrettiği, insanların sadece O’nun rızasını kazanmak için yapmakla mükellef olduğu güzel amellerdir."
+      },
+      {
+        "concept": "Abdest",
+        "definition": "Yüzü, elleri, başı ve ayakları belirli ölçülerde yıkayıp mesh ederek yapılan dini bir temizlik şeklidir."
+      },
+      {
+        "concept": "Gusül",
+        "definition": "Manevi kirlerden arınmak için ağız ve burun içi dâhil bütün vücudu hiç kuru yer kalmayacak şekilde yıkamaktır."
+      },
+      {
+        "concept": "Teyemmüm",
+        "definition": "Suyun bulunmadığı veya kullanılmadığı durumlarda temiz toprak veya toprak cinsi maddeyle yapılan manevi temizliktir."
+      },
+      {
+        "concept": "Mest",
+        "definition": "Ayakları bileklerin üstüne kadar kapatan, deri veya benzeri maddelerden yapılmış özel bir ayakkabı veya çoraptır."
+      },
+      {
+        "concept": "Salih Amel",
+        "definition": "Yüce Allah’ın rızasını kazandıracak her türlü iyi, güzel, yararlı iş ve davranışların genel adıdır."
+      },
+      {
+        "concept": "Manevi Temizlik",
+        "definition": "Hatalardan dönmek, tövbe etmek, kalbi kötü duygu ve düşüncelerden arındırarak erdemli davranışlar sergilemektir."
+      },
+      {
+        "concept": "Hükmi Temizlik",
+        "definition": "Görünürde kir olmasa bile ibadete engel olan durumları ortadan kaldırmak için abdest ve gusül gibi yapılan temizliktir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 3. İbadete Hazırlanıyorum Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "İbadete hazırlık sürecinde kullanılan temizlik çeşitleri ve kavramlar:",
+    "categories": [
+      {
+        "name": "Maddi Temizlik",
+        "badge": "Beden ve Giysi",
+        "color": "emerald",
+        "items": [
+          "Elleri yıkamak",
+          "Diş fırçalamak",
+          "Elbiseyi temizlemek"
+        ]
+      },
+      {
+        "name": "Hükmi Temizlik",
+        "badge": "Abdest ve Gusül",
+        "color": "amber",
+        "items": [
+          "Abdest almak",
+          "Gusül abdesti",
+          "Teyemmüm etmek"
+        ]
+      },
+      {
+        "name": "Manevi Temizlik",
+        "badge": "Kalp ve Davranış",
+        "color": "indigo",
+        "items": [
+          "Tövbe etmek",
+          "Salih ameller",
+          "Erdemli olmak"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Abdest alırken suyu asla israf etmemeliyiz.",
+    "scrambledSentence": "suyu etmemeliyiz. israf alırken Abdest asla",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Manevi temizlik için hatalardan tövbe edilmelidir.",
+    "scrambledSentence": "edilmelidir. tövbe temizlik Manevi hatalardan için",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Gusül abdesti bütün vücudun yıkanmasıyla alınır.",
+    "scrambledSentence": "Gusül yıkanmasıyla bütün vücudun alınır. abdesti",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Abdestin farzları dörttür.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Gusül abdesti alırken ağız ve burun yıkamak sünnettir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Suyun olmadığı durumlarda toprakla teyemmüm yapılır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi abdesti bozan durumlardan biridir?",
+    "options": [
+      "Su içmek",
+      "Yellenmek",
+      "Kitap okumak",
+      "Yemek yemek"
+    ],
+    "correctAnswer": "Yellenmek",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Aşağıdakilerden hangisi guslün farzlarından biridir?",
+    "options": [
+      "Kolları dirseklere kadar yıkamak",
+      "Başı mesh etmek",
+      "Bütün bedeni yıkamak",
+      "Ayakları yıkamak"
+    ],
+    "correctAnswer": "Bütün bedeni yıkamak",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Aşağıdakilerden hangisi su bulunmadığında yapılan temizliktir?",
+    "options": [
+      "Abdest",
+      "Gusül",
+      "Mest",
+      "Teyemmüm"
+    ],
+    "correctAnswer": "Teyemmüm",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "İbadetlerimize başlamadan önce mutlaka ___ almalıyız.",
+    "options": [
+      "abdest",
+      "kitap",
+      "yemek",
+      "uyku"
+    ],
+    "correctAnswer": "abdest",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Bütün vücudun hiç kuru yer kalmayacak şekilde yıkanmasına ___ denir.",
+    "options": [
+      "mest",
+      "gusül",
+      "tövbe",
+      "israf"
+    ],
+    "correctAnswer": "gusül",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Dinimizde suyun boş yere harcanması yani ___ kesinlikle yasaklanmıştır.",
+    "options": [
+      "ibadet",
+      "amel",
+      "israf",
+      "niyet"
+    ],
+    "correctAnswer": "israf",
+    "isPublished": true
+  }
+]

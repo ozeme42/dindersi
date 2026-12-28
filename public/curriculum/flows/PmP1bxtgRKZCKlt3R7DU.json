@@ -1,0 +1,536 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Günlük hayatımızın koşuşturmacası içinde Rabbimizle günde beş kez buluşup konuşmanın değerini hiç düşündünüz mü?",
+    "thoughtStarter": "Namazın hayatımızdaki yeri ve bize kazandırdığı huzur üzerine düşünelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Namazın dinimizdeki yerini ve önemini kavrayabileceksiniz.",
+      "Namaza hazırlık ve namazın içindeki farzları açıklayabileceksiniz.",
+      "Namazla ilgili hüküm, vacip ve sünnetleri yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Namaz",
+        "definition": ""
+      },
+      {
+        "concept": "Huşu",
+        "definition": ""
+      },
+      {
+        "concept": "Hadesten Taharet",
+        "definition": ""
+      },
+      {
+        "concept": "Necasetten Taharet",
+        "definition": ""
+      },
+      {
+        "concept": "Setriavret",
+        "definition": ""
+      },
+      {
+        "concept": "İstikbal-i Kıble",
+        "definition": ""
+      },
+      {
+        "concept": "İftitah Tekbiri",
+        "definition": ""
+      },
+      {
+        "concept": "Kıyam",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "topicId": "PmP1bxtgRKZCKlt3R7DU",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Namaz, yüce Allah'a kulluğumuzu en güzel şekilde gösteren temel ibadettir.",
+    "scrambledSentence": "en temel gösteren yüce Namaz, ibadettir. Allah'a güzel şekilde kulluğumuzu",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1. Namazla İlgili Hükümler - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Namazın Önemi ve Anlamı"
+      },
+      {
+        "number": 2,
+        "title": "Namaza Hazırlık Şartları (Dışındaki Farzlar)"
+      },
+      {
+        "number": 3,
+        "title": "Namazın İçindeki Farzlar (Rükünler)"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Namazın Önemi ve Anlamı",
+    "content": "<ul><li>Dinimiz İslam'da <mark>Namaz</mark> Allah'a kulluğun en önemli göstergesidir.</li><li>Peygamberimiz namazın cennetin anahtarı olduğunu müjdelemiştir.</li><li>Müminler namazlarını <mark>Huşu</mark> içerisinde ve tam bir teslimiyetle kılarlar.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-PmP1bxtgRKZCKlt3R7DU-10-1",
+        "question": "Namaz kılmak için abdest alarak temizlenmeye ne ad verilir?",
+        "options": [
+          "Necasetten Taharet",
+          "Setriavret",
+          "Kıyam",
+          "Hadesten Taharet"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-PmP1bxtgRKZCKlt3R7DU-10-2",
+        "question": "Namazda derin saygı ve tam teslimiyet halini ifade eden kavram hangisidir?",
+        "options": [
+          "Huşu",
+          "Niyet",
+          "Kıraat",
+          "Rükû"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-PmP1bxtgRKZCKlt3R7DU-10-3",
+        "question": "Namaza 'Allahüekber' sözüyle başlamayı ifade eden farz hangisidir?",
+        "options": [
+          "İstikbal-i Kıble",
+          "İftitah Tekbiri",
+          "Ka'de-i Ahîre",
+          "Secde"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Namaza Hazırlık Şartları (Dışındaki Farzlar)",
+    "content": "<ul><li>Namaza başlamadan önce <mark>Hadesten Taharet</mark> ile abdest alınarak temizlenilir.</li><li>Elbise ve namaz kılınacak yerin temizliği <mark>Necasetten Taharet</mark> ile sağlanır.</li><li>Bedenin örtülmesi gereken yerleri <mark>Setriavret</mark> kuralına uygun örtülmelidir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Yüce Yaratıcımıza kulluğumuzun en önemli göstergesi [1] ibadetidir.\nMüminler namazlarını tam bir [2] ve samimiyetle yerine getirirler.\nNamaza başlamadan önce abdest alarak yapılan hazırlığa [3] denir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "namaz",
+        "hint": "Günde beş vakit kılınan direk."
+      },
+      {
+        "id": "2",
+        "targetWord": "huşu",
+        "hint": "Derin saygı ve teslimiyet hali."
+      },
+      {
+        "id": "3",
+        "targetWord": "hadesten taharet",
+        "hint": "Abdest alarak temizlenme."
+      }
+    ],
+    "distractors": [
+      "kıyam",
+      "istikbal-i kıble"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Namazın İçindeki Farzlar (Rükünler)",
+    "content": "<ul><li>Namaza <mark>İftitah Tekbiri</mark> alarak başlanır.</li><li>Namazın her rekâtında <mark>Kıyam</mark> edilerek ayakta durulur.</li><li>Rükû, secde ve son oturuş olan ka'de-i ahîre namazın diğer rükünleridir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-PmP1bxtgRKZCKlt3R7DU-14-1",
+        "question": "Aşağıdakilerden hangisi namazın dışındaki farzlardan (hazırlık şartlarından) biridir?",
+        "options": [
+          "Kıyam",
+          "Rükû",
+          "Secde",
+          "İstikbal-i Kıble"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-PmP1bxtgRKZCKlt3R7DU-14-2",
+        "question": "Vücudun, elbiselerin ve namaz kılınacak yerin temiz olmasını sağlayan şart hangisidir?",
+        "options": [
+          "Necasetten Taharet",
+          "Hadesten Taharet",
+          "Setriavret",
+          "Vakit"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-PmP1bxtgRKZCKlt3R7DU-14-3",
+        "question": "Bedenin dinen örtülmesi gereken yerlerini usulüne uygun örtmek anlamına gelen kavram nedir?",
+        "options": [
+          "Kıraat",
+          "Setriavret",
+          "İftitah Tekbiri",
+          "Kıyam"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-PmP1bxtgRKZCKlt3R7DU-14-4",
+        "question": "Namazın her rekâtında Kur'an-ı Kerim okuma süresi kadar ayakta durmaya ne denir?",
+        "options": [
+          "Rükû",
+          "Secde",
+          "Kıyam",
+          "Niyet"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-PmP1bxtgRKZCKlt3R7DU-14-5",
+        "question": "Aşağıdakilerden hangisi namazın içindeki farzlardan biridir?",
+        "options": [
+          "Vakit",
+          "Niyet",
+          "Necasetten Taharet",
+          "İftitah Tekbiri"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Namaz",
+        "definition": "Kulun Rabbini günün beş vaktinde hatırlamak ve anmak için yerine getirdiği en önemli kulluk göstergesidir."
+      },
+      {
+        "term": "Huşu",
+        "definition": "Namazın derin saygı ve tam bir teslimiyet içerisinde yerine getirilmesini ifade eden manevi haldir."
+      },
+      {
+        "term": "Hadesten Taharet",
+        "definition": "Namaza hazırlanmak için abdest almak veya gerekiyorsa gusül abdesti alarak temizlenmektir."
+      },
+      {
+        "term": "Necasetten Taharet",
+        "definition": "Vücudun, giysilerin ve namaz kılınacak yerin dinen temiz olmasını sağlamaktır."
+      },
+      {
+        "term": "Setriavret",
+        "definition": "Bedenin dinen örtülmesi gereken yerlerini usulüne uygun bir şekilde örtmektir."
+      },
+      {
+        "term": "İstikbal-i Kıble",
+        "definition": "Kıblemiz olan Kâbe yönüne yönelmektir."
+      },
+      {
+        "term": "İftitah Tekbiri",
+        "definition": "Namaza Allahüekber sözüyle başlamayı ifade eden namazın içindeki ilk farzdır."
+      },
+      {
+        "term": "Kıyam",
+        "definition": "Namazın her rekâtında Kur'an-ı Kerim okuma süresi kadar ayakta durmaktır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Namaz\"",
+        "scrambledWord": "NAMZA",
+        "correctAnswer": "Namaz"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Huşu\"",
+        "scrambledWord": "UŞUH",
+        "correctAnswer": "Huşu"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hadesten Taharet\"",
+        "scrambledWord": "ESANTHED REATAHT",
+        "correctAnswer": "Hadesten Taharet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Necasetten Taharet\"",
+        "scrambledWord": "TSEENTNECA TRHAATE",
+        "correctAnswer": "Necasetten Taharet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Setriavret\"",
+        "scrambledWord": "TARTESRVİE",
+        "correctAnswer": "Setriavret"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İstikbal-i Kıble\"",
+        "scrambledWord": "İA-İKBTLSİ KBEIL",
+        "correctAnswer": "İstikbal-i Kıble"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İftitah Tekbiri\"",
+        "scrambledWord": "TAHİTFİ ERBTİKİ",
+        "correctAnswer": "İftitah Tekbiri"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kıyam\"",
+        "scrambledWord": "MKIYA",
+        "correctAnswer": "Kıyam"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1. Namazla İlgili Hükümler - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Namaz, İslam'ın direği ve kulun Rabbiyle en güzel buluşma anıdır.",
+      "Namazın on iki farzı vardır; altısı dışarıda (hazırlık), altısı içeridedir.",
+      "Namaza hazırlık şartları: Hadesten taharet, necasetten taharet, setriavret, istikbal-i kıble, vakit ve niyettir.",
+      "Namazın rükünleri: İftitah tekbiri, kıyam, kıraat, rükû, secde ve ka'de-i ahîredir.",
+      "Namaz huşu içinde, Peygamberimizin sünnetine uygun olarak kılınmalıdır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Namaz",
+        "definition": "Kulun Rabbini günün beş vaktinde hatırlamak ve anmak için yerine getirdiği en önemli kulluk göstergesidir."
+      },
+      {
+        "concept": "Huşu",
+        "definition": "Namazın derin saygı ve tam bir teslimiyet içerisinde yerine getirilmesini ifade eden manevi haldir."
+      },
+      {
+        "concept": "Hadesten Taharet",
+        "definition": "Namaza hazırlanmak için abdest almak veya gerekiyorsa gusül abdesti alarak temizlenmektir."
+      },
+      {
+        "concept": "Necasetten Taharet",
+        "definition": "Vücudun, giysilerin ve namaz kılınacak yerin dinen temiz olmasını sağlamaktır."
+      },
+      {
+        "concept": "Setriavret",
+        "definition": "Bedenin dinen örtülmesi gereken yerlerini usulüne uygun bir şekilde örtmektir."
+      },
+      {
+        "concept": "İstikbal-i Kıble",
+        "definition": "Kıblemiz olan Kâbe yönüne yönelmektir."
+      },
+      {
+        "concept": "İftitah Tekbiri",
+        "definition": "Namaza Allahüekber sözüyle başlamayı ifade eden namazın içindeki ilk farzdır."
+      },
+      {
+        "concept": "Kıyam",
+        "definition": "Namazın her rekâtında Kur'an-ı Kerim okuma süresi kadar ayakta durmaktır."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1. Namazla İlgili Hükümler Anlam Haritası",
+    "tableTitle": "Namazın Farzları Sınıflandırması",
+    "description": "Namazın dışındaki ve içindeki farzların genel görünümü:",
+    "categories": [
+      {
+        "name": "Namaza Hazırlık Şartları",
+        "badge": "Dıştaki Farzlar",
+        "color": "emerald",
+        "items": [
+          "Hadesten Taharet",
+          "Necasetten Taharet",
+          "Setriavret"
+        ]
+      },
+      {
+        "name": "Yönelme ve Zaman Şartları",
+        "badge": "Dıştaki Farzlar",
+        "color": "amber",
+        "items": [
+          "İstikbal-i Kıble",
+          "Vakit",
+          "Niyet"
+        ]
+      },
+      {
+        "name": "Namaz İçi Rükünler",
+        "badge": "İçteki Farzlar",
+        "color": "indigo",
+        "items": [
+          "İftitah Tekbiri",
+          "Kıyam",
+          "Kıraat"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Namaz İslam'ın temel direği ve göstergesidir",
+    "scrambledSentence": "göstergesidir Namaz İslam'ın temel direği ve",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Müminler namazlarını huşu ile kılarlar",
+    "scrambledSentence": "namazlarını Müminler kılarlar huşu ile",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Namaza hazırlık için abdest almak şarttır",
+    "scrambledSentence": "hazırlık şarttır abdest almak Namaza için",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Namaz, kulun Rabbini günün beş vaktinde hatırlamasıdır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Namaza başlamadan önce abdest almaya necasetten taharet denir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Namazın içindeki farzlardan biri de kıyamda durmaktır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi namazın dışındaki farzlardan biri değildir?",
+    "options": [
+      "Vakit",
+      "Niyet",
+      "Rükû",
+      "Setriavret"
+    ],
+    "correctAnswer": "Rükû",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Kıblemiz olan Kâbe yönüne yönelmek anlamına gelen kavram hangisidir?",
+    "options": [
+      "Hadesten Taharet",
+      "Necasetten Taharet",
+      "İftitah Tekbiri",
+      "İstikbal-i Kıble"
+    ],
+    "correctAnswer": "İstikbal-i Kıble",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Namaz kılarken son oturuş anlamına gelen rükün hangisidir?",
+    "options": [
+      "Ka'de-i Ahîre",
+      "Kıyam",
+      "Kıraat",
+      "Secde"
+    ],
+    "correctAnswer": "Ka'de-i Ahîre",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Namaz dinin temeli ve ___ kabul edilir.",
+    "options": [
+      "kapısı",
+      "direği",
+      "yolu",
+      "Işığı"
+    ],
+    "correctAnswer": "direği",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Namaza hazırlık şartlarından biri de ___ almaktır.",
+    "options": [
+      "gusül",
+      "oruç",
+      "abdest",
+      "sadaka"
+    ],
+    "correctAnswer": "abdest",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Namazın her rekâtında ayakta durmaya ___ denir.",
+    "options": [
+      "rükû",
+      "secde",
+      "kıraat",
+      "kıyam"
+    ],
+    "correctAnswer": "kıyam",
+    "isPublished": true
+  }
+]

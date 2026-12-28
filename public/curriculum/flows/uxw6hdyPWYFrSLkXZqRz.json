@@ -1,0 +1,536 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Hz. Muhammed'i ve Kur'an-ı Kerim'i hayatımızın rehberi yapmak bize kazandırır?",
+    "thoughtStarter": "Peygamberimize ve son ilahi kitaba duyduğumuz sevgi ve sorumlulukları günlük hayatımızda nasıl gösteririz?",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Peygamberimize karşı ahlaki sorumluluklarımızı kavrayabileceksiniz.",
+      "Kur'an-ı Kerim'e karşı ahlaki sorumluluklarımızı açıklayabileceksiniz.",
+      "Ayetler ve hadisler ışığında ahlaki görevlerimizi yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Peygamber Sevgisi",
+        "definition": ""
+      },
+      {
+        "concept": "Sünnet",
+        "definition": ""
+      },
+      {
+        "concept": "Şefkat",
+        "definition": ""
+      },
+      {
+        "concept": "Vahiy",
+        "definition": ""
+      },
+      {
+        "concept": "Kur'an-ı Kerim",
+        "definition": ""
+      },
+      {
+        "concept": "İman",
+        "definition": ""
+      },
+      {
+        "concept": "Tefekkür",
+        "definition": ""
+      },
+      {
+        "concept": "İlahi Kitap",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "topicId": "uxw6hdyPWYFrSLkXZqRz",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Hz. Peygamber'i sevmek ve Kur'an'a uymak temel sorumluluğumuzdur.",
+    "scrambledSentence": "Peygamber'i ve Kur'an'a sorumluluğumuzdur. uymak temel Hz. sevmek",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. Peygamberimize (sav) Karşı Ahlaki Sorumluluklarımız  3. Kur'an-ı Kerim'e Karşı Ahlaki Sorumluluklarımız - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Peygamberimize (sav) Karşı Ahlaki Sorumluluklarımız"
+      },
+      {
+        "number": 2,
+        "title": "Kur'an-ı Kerim'e Karşı Ahlaki Sorumluluklarımız"
+      },
+      {
+        "number": 3,
+        "title": "Kur'an'ı Anlamak ve Yaşamak"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Peygamberimize (sav) Karşı Ahlaki Sorumluluklarımız",
+    "content": "<ul><li>Hz. Muhammed'i her şeyden çok sevmek <mark>Peygamber Sevgisi</mark> gereğidir.</li><li>Onun <mark>Sünnet</mark>ine uymak ve sünnetini yaşamak önemli bir görevdir.</li><li>Müminlere karşı gösterilen <mark>Şefkat</mark> ve merhamet onun ahlakını yansıtır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-uxw6hdyPWYFrSLkXZqRz-10-1",
+        "question": "Hz. Peygamber'i herkesten çok sevmek neyin parçasıdır?",
+        "options": [
+          "Sadece bir gelenek",
+          "Geçici bir duygu",
+          "İmanın ayrılmaz bir parçası",
+          "Rastgele bir davranış"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-uxw6hdyPWYFrSLkXZqRz-10-2",
+        "question": "Kur'an-ı Kerim kime karşı yaklaşık yirmi üç yılda indirilmiştir?",
+        "options": [
+          "Hz. İbrahim'e",
+          "Hz. Musa'ya",
+          "Hz. İsa'ya",
+          "Hz. Muhammed'e"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-uxw6hdyPWYFrSLkXZqRz-10-3",
+        "question": "Kur'an ayetleri üzerinde derinlemesine düşünmeye ne denir?",
+        "options": [
+          "Tefekkür",
+          "Ezber",
+          "Taklit",
+          "Tedbir"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Kur'an-ı Kerim'e Karşı Ahlaki Sorumluluklarımız",
+    "content": "<ul><li>Yüce Allah'ın gönderdiği <mark>Kur'an-ı Kerim</mark> son ilahi kitaptır.</li><li>Kur'an'ın hükümlerine tam bir <mark>İman</mark> ile bağlanmalıyız.</li><li>Ayetler üzerinde <mark>Tefekkür</mark> ederek derinlemesine düşünmeliyiz.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Hz. Peygamber'i herkesten çok sevmek imanın bir [1] gereğidir.\nYüce Allah Kur'an-ı Kerim'in [2] daima koruyucusudur.\nKur'an ayetleri üzerinde düşünerek [3] etmek gerekir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "şartı",
+        "hint": "Temel kural anlamında bir kelime"
+      },
+      {
+        "id": "2",
+        "targetWord": "kıyamete",
+        "hint": "Son güne kadar"
+      },
+      {
+        "id": "3",
+        "targetWord": "tefekkür",
+        "hint": "Derin düşünmek"
+      }
+    ],
+    "distractors": [
+      "inkar",
+      "şüphe"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Kur'an'ı Anlamak ve Yaşamak",
+    "content": "<ul><li>Kur'an-ı Kerim'i ağır ağır ve tane tane okumalıyız.</li><li>Ayetleri hayatımızın her alanında uygulamaya çalışmalıyız.</li><li>Ona karşı ahlaki sorumluluklarımızı davranışlarımıza yansıtmalıyız.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-uxw6hdyPWYFrSLkXZqRz-14-1",
+        "question": "Aşağıdakilerden hangisi Peygamberimize karşı sorumluluklarımızdan biridir?",
+        "options": [
+          "Sadece adını anmak",
+          "Sünnetini terk etmek",
+          "Onu anne babamızdan çok sevmek",
+          "Onu unutmak"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-uxw6hdyPWYFrSLkXZqRz-14-2",
+        "question": "Kur'an-ı Kerim hakkında aşağıdakilerden hangisi doğrudur?",
+        "options": [
+          "Değişime uğramıştır",
+          "Sadece bir döneme aittir",
+          "Geçici bir kitaptır",
+          "Son ilahi kitaptır"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-uxw6hdyPWYFrSLkXZqRz-14-3",
+        "question": "Hz. Peygamber'in söz, fiil ve onaylarına ne ad verilir?",
+        "options": [
+          "Sünnet",
+          "Vahiy",
+          "Ayet",
+          "Sure"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-uxw6hdyPWYFrSLkXZqRz-14-4",
+        "question": "Kur'an-ı Kerim ne kadar sürede indirilmiştir?",
+        "options": [
+          "On yılda",
+          "Yirmi üç yılda",
+          "Kırk yılda",
+          "Üç yılda"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-uxw6hdyPWYFrSLkXZqRz-14-5",
+        "question": "Yüce Allah'ın peygamberlere mesaj ulaştırma yöntemine ne denir?",
+        "options": [
+          "Rüya",
+          "İlham",
+          "Vahiy",
+          "Tefekkür"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Peygamber Sevgisi",
+        "definition": "Hz. Muhammed'i anne babadan ve bütün insanlardan daha çok sevmektir, imanın ayrılmaz bir parçasıdır."
+      },
+      {
+        "term": "Sünnet",
+        "definition": "Hz. Peygamber'in söz, fiil ve onaylarıdır; Müslümanların hayatını şekillendiren temel rehberdir."
+      },
+      {
+        "term": "Şefkat",
+        "definition": "Zayıf ve zor durumda olanlara karşı duyulan derin merhamet, acıma ve koruma duygusudur."
+      },
+      {
+        "term": "Vahiy",
+        "definition": "Yüce Allah'ın peygamberlere ilahi mesajlarını iletme yöntemidir, son halkası Kur'an-ı Kerim'dir."
+      },
+      {
+        "term": "Kur'an-ı Kerim",
+        "definition": "Peygamberimize yirmi üç yılda indirilen son ilahi kitaptır, kıyamete kadar korunacaktır."
+      },
+      {
+        "term": "İman",
+        "definition": "Kur'an-ı Kerim'in Allah tarafından gönderildiğine ve hükümlerinin doğruluğuna kalpten inanmaktır."
+      },
+      {
+        "term": "Tefekkür",
+        "definition": "Kur'an ayetleri üzerinde derinlemesine düşünmek, manasını kavramak ve öğüt almaktır."
+      },
+      {
+        "term": "İlahi Kitap",
+        "definition": "Yüce Allah'ın insanlara doğru yolu göstermek için gönderdiği kutsal metinlerin genel adıdır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Peygamber Sevgisi\"",
+        "scrambledWord": "EBREGAMYP İİVESSG",
+        "correctAnswer": "Peygamber Sevgisi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sünnet\"",
+        "scrambledWord": "ÜNETSN",
+        "correctAnswer": "Sünnet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şefkat\"",
+        "scrambledWord": "ŞFTKAE",
+        "correctAnswer": "Şefkat"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vahiy\"",
+        "scrambledWord": "YİVAH",
+        "correctAnswer": "Vahiy"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kur'an-ı Kerim\"",
+        "scrambledWord": "KURAI-N' KMEİR",
+        "correctAnswer": "Kur'an-ı Kerim"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İman\"",
+        "scrambledWord": "ANMİ",
+        "correctAnswer": "İman"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tefekkür\"",
+        "scrambledWord": "TÜFREEKK",
+        "correctAnswer": "Tefekkür"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İlahi Kitap\"",
+        "scrambledWord": "İHİLA AKİPT",
+        "correctAnswer": "İlahi Kitap"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Peygamberimize (sav) Karşı Ahlaki Sorumluluklarımız  3. Kur'an-ı Kerim'e Karşı Ahlaki Sorumluluklarımız - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Hz. Peygamber'i herkesten çok sevmek imanın şartıdır.",
+      "Hz. Muhammed müminlere karşı çok şefkatli ve merhametlidir.",
+      "Kur'an-ı Kerim yaklaşık 23 yılda indirilen son ilahi kitaptır.",
+      "Kur'an-ı Kerim kıyamete kadar korunacaktır.",
+      "Kur'an ayetlerini okumak, anlamak ve tefekkür etmek sorumluluğumuzdur."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Peygamber Sevgisi",
+        "definition": "Hz. Muhammed'i anne babadan ve bütün insanlardan daha çok sevmektir, imanın ayrılmaz bir parçasıdır."
+      },
+      {
+        "concept": "Sünnet",
+        "definition": "Hz. Peygamber'in söz, fiil ve onaylarıdır; Müslümanların hayatını şekillendiren temel rehberdir."
+      },
+      {
+        "concept": "Şefkat",
+        "definition": "Zayıf ve zor durumda olanlara karşı duyulan derin merhamet, acıma ve koruma duygusudur."
+      },
+      {
+        "concept": "Vahiy",
+        "definition": "Yüce Allah'ın peygamberlere ilahi mesajlarını iletme yöntemidir, son halkası Kur'an-ı Kerim'dir."
+      },
+      {
+        "concept": "Kur'an-ı Kerim",
+        "definition": "Peygamberimize yirmi üç yılda indirilen son ilahi kitaptır, kıyamete kadar korunacaktır."
+      },
+      {
+        "concept": "İman",
+        "definition": "Kur'an-ı Kerim'in Allah tarafından gönderildiğine ve hükümlerinin doğruluğuna kalpten inanmaktır."
+      },
+      {
+        "concept": "Tefekkür",
+        "definition": "Kur'an ayetleri üzerinde derinlemesine düşünmek, manasını kavramak ve öğüt almaktır."
+      },
+      {
+        "concept": "İlahi Kitap",
+        "definition": "Yüce Allah'ın insanlara doğru yolu göstermek için gönderdiği kutsal metinlerin genel adıdır."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 2. Peygamberimize (sav) Karşı Ahlaki Sorumluluklarımız 3. Kur'an-ı Kerim'e Karşı Ahlaki Sorumluluklarımız Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Peygamberimize ve Kur'an'a karşı sorumlulukların sınıflandırılması.",
+    "categories": [
+      {
+        "name": "Peygamber Sevgisi",
+        "badge": "Sevgi",
+        "color": "emerald",
+        "items": [
+          "Herkesten çok sevmek",
+          "Sünnetine uymak",
+          "Şefkatli olmak"
+        ]
+      },
+      {
+        "name": "Kur'an'a İman",
+        "badge": "İman",
+        "color": "amber",
+        "items": [
+          "Son kitap olduğuna inanmak",
+          "Hükümlerini kabul etmek",
+          "Korunacağına inanmak"
+        ]
+      },
+      {
+        "name": "Kur'an'ı Yaşamak",
+        "badge": "Amel",
+        "color": "indigo",
+        "items": [
+          "Tane tane okumak",
+          "Tefekkür etmek",
+          "Hayatta uygulamak"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Peygamber sevgisi imanın ayrılmaz parçasıdır.",
+    "scrambledSentence": "sevgisi ayrılmaz Peygamber parçasıdır. imanın",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Kur'an son ilahi korunan kitaptır.",
+    "scrambledSentence": "Kur'an kitaptır. korunan son ilahi",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Ayetler üzerinde derinlemesine tefekkür etmeliyiz.",
+    "scrambledSentence": "üzerinde tefekkür etmeliyiz. Ayetler derinlemesine",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Hz. Peygamber'i babamızdan ve evladımızdan çok sevmek imanın gereğidir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Kur'an-ı Kerim başka bir kitaba gerek kalmayacak şekilde değiştirilebilir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Kur'an ayetleri üzerinde düşünmek ve öğüt almak sorumluluklarımızdandır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Kur'an-ı Kerim'e karşı ahlaki sorumluluklarımız arasında yer almaz?",
+    "options": [
+      "Ayetleri okumak ve anlamaya çalışmak",
+      "Kitabı raflarda saklayıp hiç açmamak",
+      "Hükümlerinin doğruluğuna inanmak",
+      "Hayatımızın her alanında uygulamak"
+    ],
+    "correctAnswer": "Kitabı raflarda saklayıp hiç açmamak",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Hz. Peygamber hakkında Tevbe suresi 128. ayette ne vurgulanmıştır?",
+    "options": [
+      "Sadece kendi ailesini düşündüğü",
+      "İnsanlardan uzak durduğu",
+      "Müminlere karşı çok şefkatli ve merhametli olduğu",
+      "Zorluk çıkarmaktan hoşlandığı"
+    ],
+    "correctAnswer": "Müminlere karşı çok şefkatli ve merhametli olduğu",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Kur'an-ı Kerim'in korunacağı hangi surede bildirilmiştir?",
+    "options": [
+      "Fatiha suresi",
+      "İhlas suresi",
+      "Nas suresi",
+      "Hicr suresi"
+    ],
+    "correctAnswer": "Hicr suresi",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Hz. Peygamber'in söz, fiil ve onaylarına ___ denir.",
+    "options": [
+      "sünnet",
+      "vahiy",
+      "ayet",
+      "sure"
+    ],
+    "correctAnswer": "sünnet",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Yüce Allah'ın peygamberlere mesaj iletme yöntemine ___ denir.",
+    "options": [
+      "tefekkür",
+      "vahiy",
+      "iman",
+      "şefkat"
+    ],
+    "correctAnswer": "vahiy",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Kur'an ayetleri üzerinde derinlemesine düşünmeye ___ denir.",
+    "options": [
+      "kıraat",
+      "hıfz",
+      "tefekkür",
+      "vaaz"
+    ],
+    "correctAnswer": "tefekkür",
+    "isPublished": true
+  }
+]

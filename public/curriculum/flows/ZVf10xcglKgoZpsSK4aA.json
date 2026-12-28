@@ -1,0 +1,536 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Toplum içinde birbirimize karşı sorumluluklarımız olmasaydı hayat nasıl olurdu?",
+    "thoughtStarter": "İnsan sosyal bir varlıktır ve huzurlu bir yaşam için birbirine ihtiyaç duyar.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Topluma karşı ahlaki sorumluluklarımızı kavrayabileceksiniz.",
+      "Doğruluk, adalet ve yardımlaşma değerlerinin önemini açıklayabileceksiniz.",
+      "İyiliği emretme ve kötülükten sakındırma ilkesini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Ahlaki Sorumluluk",
+        "definition": ""
+      },
+      {
+        "concept": "Temel Haklar",
+        "definition": ""
+      },
+      {
+        "concept": "Doğruluk",
+        "definition": ""
+      },
+      {
+        "concept": "Adalet",
+        "definition": ""
+      },
+      {
+        "concept": "Yardımlaşma",
+        "definition": ""
+      },
+      {
+        "concept": "İnfak",
+        "definition": ""
+      },
+      {
+        "concept": "Ensar",
+        "definition": ""
+      },
+      {
+        "concept": "Muhacir",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "topicId": "ZVf10xcglKgoZpsSK4aA",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Toplumsal huzur, bireylerin birbirine karşı ahlaki sorumluluklarını yerine getirmesiyle mümkün olur.",
+    "scrambledSentence": "karşı sorumluluklarını huzur, yerine birbirine getirmesiyle ahlaki bireylerin olur. Toplumsal mümkün",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "4. Topluma Karşı Ahlaki Sorumluluklarımız - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Temel Ahlaki Değerler"
+      },
+      {
+        "number": 2,
+        "title": "Toplumsal Sorumluluklar"
+      },
+      {
+        "number": 3,
+        "title": "İslam'da Dayanışma"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Temel Ahlaki Değerler",
+    "content": "<ul><li><mark>Doğruluk</mark>, söz ve davranışlarda gerçeği gözetmek ve yalandan uzak durmaktır.</li><li><mark>Adalet</mark>, hak sahibine hakkını vermek ve eşitliği gözetmektir.</li><li><mark>Yardımlaşma</mark>, kardeşlik duygusunu pekiştiren maddi ve manevi dayanışmadır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-ZVf10xcglKgoZpsSK4aA-10-1",
+        "question": "Söz ve davranışlarda gerçeği gözetmeye ne denir?",
+        "options": [
+          "Adalet",
+          "Doğruluk",
+          "İnfak",
+          "Ensar"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-ZVf10xcglKgoZpsSK4aA-10-2",
+        "question": "Mekke'den Medine'ye göç eden Müslümanlara ne denir?",
+        "options": [
+          "Ensar",
+          "Salih",
+          "Muhacir",
+          "Adil"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-ZVf10xcglKgoZpsSK4aA-10-3",
+        "question": "Bir şeyi yerli yerine koymaya ne denir?",
+        "options": [
+          "Doğruluk",
+          "Yardımlaşma",
+          "İnfak",
+          "Adalet"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Toplumsal Sorumluluklar",
+    "content": "<ul><li>Büyüklerimize saygı göstermek ve <mark>sevgi</mark> ile yaklaşmak esastır.</li><li>Komşuluk ve akrabalık haklarını gözetmek sosyal bağlarımızı güçlendirir.</li><li>İyiliği emredip <mark>kötülükten</mark> sakındırmak toplumun düzenini korur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Toplumsal yaşamda huzuru sağlamak için [1] ilkesine bağlı kalmalıyız.\nİnsanlar arasındaki bağı güçlendiren en önemli unsur [2] bilincidir.\nİyiliği tavsiye edip [3] sakındırmak her Müslümanın görevidir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "doğruluk",
+        "hint": "Gerçeği gözetmek"
+      },
+      {
+        "id": "2",
+        "targetWord": "yardımlaşma",
+        "hint": "Dayanışma"
+      },
+      {
+        "id": "3",
+        "targetWord": "kötülükten",
+        "hint": "Münkerden kaçınmak"
+      }
+    ],
+    "distractors": [
+      "adaletsizlik",
+      "yalan"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "İslam'da Dayanışma",
+    "content": "<ul><li><mark>Ensar</mark> ve muhacir kardeşliği, tarihteki en güzel yardımlaşma örneğidir.</li><li>Zekât, sadaka ve <mark>infak</mark> gibi ibadetler toplumsal adaleti destekler.</li><li>Kur'an-ı Kerim, hayatın her alanında rehberimizdir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-ZVf10xcglKgoZpsSK4aA-14-1",
+        "question": "Müslüman, diğer Müslümanların elinden ve dilinden güvende olduğu kimsedir.",
+        "options": [
+          "Yanlış",
+          "Doğru",
+          "Bilinmiyor",
+          "Tartışmalı"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-ZVf10xcglKgoZpsSK4aA-14-2",
+        "question": "İyiliği emretmek, kötülükten sakındırmak bir sorumluluktur.",
+        "options": [
+          "Yanlış",
+          "Bilinmiyor",
+          "Doğru",
+          "Tartışmalı"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-ZVf10xcglKgoZpsSK4aA-14-3",
+        "question": "İnfak, sadece zenginlerin yaptığı bir ibadettir.",
+        "options": [
+          "Doğru",
+          "Bilinmiyor",
+          "Tartışmalı",
+          "Yanlış"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-ZVf10xcglKgoZpsSK4aA-14-4",
+        "question": "Küçüklere sevgi göstermek, büyüklere saygı göstermekle tamamlanır.",
+        "options": [
+          "Doğru",
+          "Yanlış",
+          "Bilinmiyor",
+          "Tartışmalı"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-ZVf10xcglKgoZpsSK4aA-14-5",
+        "question": "Yardımlaşma sadece maddi destekle olur.",
+        "options": [
+          "Doğru",
+          "Yanlış",
+          "Bilinmiyor",
+          "Tartışmalı"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Ahlaki Sorumluluk",
+        "definition": "İnsanın toplum içinde uyması gereken, huzuru sağlayan kurallardır."
+      },
+      {
+        "term": "Temel Haklar",
+        "definition": "Can, mal, din, akıl ve nesil gibi vazgeçilmez insani değerlerdir."
+      },
+      {
+        "term": "Doğruluk",
+        "definition": "Söz ve davranışlarda gerçeği gözetmek, yalandan sakınmaktır."
+      },
+      {
+        "term": "Adalet",
+        "definition": "Bir şeyi yerli yerine koymak, hak sahibine hakkını vermektir."
+      },
+      {
+        "term": "Yardımlaşma",
+        "definition": "İnsanlar arasındaki bağı güçlendiren maddi ve manevi dayanışmadır."
+      },
+      {
+        "term": "İnfak",
+        "definition": "Allah rızası için kişinin kendi servetinden ihtiyaç sahiplerine harcamasıdır."
+      },
+      {
+        "term": "Ensar",
+        "definition": "Mekke'den gelen muhacirlere kucak açan Medineli Müslümanlardır."
+      },
+      {
+        "term": "Muhacir",
+        "definition": "İslam'ı yaşamak için Mekke'den Medine'ye göç eden Müslümanlardır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ahlaki Sorumluluk\"",
+        "scrambledWord": "LAHKİA SKRULLUOMU",
+        "correctAnswer": "Ahlaki Sorumluluk"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Temel Haklar\"",
+        "scrambledWord": "ETLME AARKLH",
+        "correctAnswer": "Temel Haklar"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Doğruluk\"",
+        "scrambledWord": "LĞRDOKUU",
+        "correctAnswer": "Doğruluk"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Adalet\"",
+        "scrambledWord": "ADETAL",
+        "correctAnswer": "Adalet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Yardımlaşma\"",
+        "scrambledWord": "LMŞIMAYARAD",
+        "correctAnswer": "Yardımlaşma"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İnfak\"",
+        "scrambledWord": "KİNFA",
+        "correctAnswer": "İnfak"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ensar\"",
+        "scrambledWord": "SNERA",
+        "correctAnswer": "Ensar"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Muhacir\"",
+        "scrambledWord": "UMACİHR",
+        "correctAnswer": "Muhacir"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "4. Topluma Karşı Ahlaki Sorumluluklarımız - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "İnsan sosyal bir varlık olarak toplumla iç içe yaşar.",
+      "Doğruluk, sözün özüne uygun olmasıdır.",
+      "Adalet, hak sahibine hakkını teslim etmektir.",
+      "Yardımlaşma, kardeşlik bağlarını güçlendirir.",
+      "İyiliği emretmek toplumun ahlakını korur."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Ahlaki Sorumluluk",
+        "definition": "İnsanın toplum içinde uyması gereken, huzuru sağlayan kurallardır."
+      },
+      {
+        "concept": "Temel Haklar",
+        "definition": "Can, mal, din, akıl ve nesil gibi vazgeçilmez insani değerlerdir."
+      },
+      {
+        "concept": "Doğruluk",
+        "definition": "Söz ve davranışlarda gerçeği gözetmek, yalandan sakınmaktır."
+      },
+      {
+        "concept": "Adalet",
+        "definition": "Bir şeyi yerli yerine koymak, hak sahibine hakkını vermektir."
+      },
+      {
+        "concept": "Yardımlaşma",
+        "definition": "İnsanlar arasındaki bağı güçlendiren maddi ve manevi dayanışmadır."
+      },
+      {
+        "concept": "İnfak",
+        "definition": "Allah rızası için kişinin kendi servetinden ihtiyaç sahiplerine harcamasıdır."
+      },
+      {
+        "concept": "Ensar",
+        "definition": "Mekke'den gelen muhacirlere kucak açan Medineli Müslümanlardır."
+      },
+      {
+        "concept": "Muhacir",
+        "definition": "İslam'ı yaşamak için Mekke'den Medine'ye göç eden Müslümanlardır."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 4. Topluma Karşı Ahlaki Sorumluluklarımız Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Toplumsal sorumluluklarımızın temel başlıkları:",
+    "categories": [
+      {
+        "name": "İnsan İlişkileri",
+        "badge": "Söz",
+        "color": "emerald",
+        "items": [
+          "Doğruluk",
+          "Sözünde durmak",
+          "Selamlaşmak"
+        ]
+      },
+      {
+        "name": "Sosyal Adalet",
+        "badge": "Hak",
+        "color": "amber",
+        "items": [
+          "Adalet",
+          "Kul hakkı",
+          "Eşitlik"
+        ]
+      },
+      {
+        "name": "Dayanışma",
+        "badge": "Yardım",
+        "color": "indigo",
+        "items": [
+          "İnfak",
+          "Zekât",
+          "Sadaka"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Doğruluk toplumda güven ve saygı oluşturur.",
+    "scrambledSentence": "saygı ve oluşturur. Doğruluk toplumda güven",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Adalet insan ilişkilerinin en önemli dayanağıdır.",
+    "scrambledSentence": "ilişkilerinin dayanağıdır. önemli en Adalet insan",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Yardımlaşma kardeşlik duygusunu güçlendiren bir davranıştır.",
+    "scrambledSentence": "kardeşlik davranıştır. bir duygusunu güçlendiren Yardımlaşma",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Doğruluk, yalandan sakınmayı gerektirir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "İyiliği emretmek sadece öğretmenlerin görevidir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Ensar, Medineli Müslümanlara verilen isimdir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi temel haklardan biri değildir?",
+    "options": [
+      "Doğru",
+      "Canın korunması",
+      "Malın korunması",
+      "Neslin korunması"
+    ],
+    "correctAnswer": "Doğru",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Peygamberimizin Medineli Müslümanlara verdiği isim nedir?",
+    "options": [
+      "Muhacir",
+      "Doğru",
+      "Münafık",
+      "Müşrik"
+    ],
+    "correctAnswer": "Doğru",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Yardımlaşma ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "options": [
+      "Sadece maddi olmalıdır",
+      "Bağı güçlendirir",
+      "Doğru",
+      "Kardeşliği artırır"
+    ],
+    "correctAnswer": "Doğru",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Söz ve davranışlarda gerçeği gözetmeye ___ denir.",
+    "options": [
+      "adalet",
+      "infak",
+      "ensar",
+      "doğruluk"
+    ],
+    "correctAnswer": "doğruluk",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Hak sahibine hakkını vermeye ___ denir.",
+    "options": [
+      "adalet",
+      "doğruluk",
+      "infak",
+      "ensar"
+    ],
+    "correctAnswer": "adalet",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Allah rızası için yapılan harcamaya ___ denir.",
+    "options": [
+      "adalet",
+      "infak",
+      "doğruluk",
+      "ensar"
+    ],
+    "correctAnswer": "infak",
+    "isPublished": true
+  }
+]

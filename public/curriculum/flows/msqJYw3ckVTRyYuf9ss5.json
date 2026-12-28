@@ -1,5 +1,71 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Allah Teala ile doğrudan iletişim kurabileceğinizi ve hayatınıza yön verecek en güvenilir rehbere her an ulaşabileceğinizi biliyor musunuz?",
+    "thoughtStarter": "Kur'an-ı Kerim'in hayatımızdaki yeri ve bize sunduğu ilahi mesajlar üzerine düşünelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Kur'an-ı Kerim'in İslam dinindeki yerini ve önemini kavrayabileceksiniz.",
+      "Kur'an'ın temel inanç esasları ile kevnî ayetler arasındaki ilişkiyi açıklayabileceksiniz.",
+      "Hz. Davud ve Hz. Süleyman kıssalarındaki ibretleri ve ana mesajları yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Kur'an-ı Kerim",
+        "definition": ""
+      },
+      {
+        "concept": "Vahiy",
+        "definition": ""
+      },
+      {
+        "concept": "Kevnî Ayetler",
+        "definition": ""
+      },
+      {
+        "concept": "Gıybet",
+        "definition": ""
+      },
+      {
+        "concept": "Celle Celalüh (cc)",
+        "definition": ""
+      },
+      {
+        "concept": "Meal",
+        "definition": ""
+      },
+      {
+        "concept": "Tefsir",
+        "definition": ""
+      },
+      {
+        "concept": "Sünnet",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "isPublished": true
+  },
+  {
     "content": {
       "definition": "",
       "items": [],
@@ -39,5 +105,474 @@
       "definition": "",
       "title": ""
     }
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Kur'an-ı Kerim, Yüce Allah ile kulları arasında kopmaz bir bağ oluşturan ilahi kitaptır.",
+    "scrambledSentence": "kulları kopmaz Kerim, bağ Allah ile Kur'an-ı bir oluşturan Yüce kitaptır. arasında ilahi",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1. ÜNİTE: KUR'AN-I KERİM'İ TANIYALIM - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Kur'an-ı Kerim'in İslam Dinindeki Yeri ve Önemi"
+      },
+      {
+        "number": 2,
+        "title": "2. Kur'an'ın Mesajını Anlıyorum"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Kur'an-ı Kerim'in İslam Dinindeki Yeri ve Önemi",
+    "content": "<ul><li>Kur'an-ı Kerim, <mark>Kur'an-ı Kerim</mark> tanımı gereği Hz. Peygamber'e <mark>Vahiy</mark> yoluyla gelen Allah kelamıdır.</li><li>Müslümanlar için en temel bilgi kaynağı ve hayat kılavuzu niteliği taşır.</li><li>Peygamber Efendimiz Kur'an'a ve <mark>Sünnet</mark> ilkelerine sarılmamızı öğütlemiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-msqJYw3ckVTRyYuf9ss5-10-1",
+        "question": "Aşağıdakilerden hangisi Kur'an-ı Kerim'in tanımında yer almaz?",
+        "options": [
+          "Allah kelamı olması",
+          "Vahiy yoluyla gelmesi",
+          "İbadet sayılması",
+          "Beşer kelamı olması"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-msqJYw3ckVTRyYuf9ss5-10-2",
+        "question": "Evrendeki yaratılış delillerine dikkat çeken ayetlere ne ad verilir?",
+        "options": [
+          "Kevnî Ayetler",
+          "Tefsir",
+          "Meal",
+          "Sünnet"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-msqJYw3ckVTRyYuf9ss5-10-3",
+        "question": "Kur'an ayetlerinin anlamlarını ve hükümlerini açıklayan ilim dalı hangisidir?",
+        "options": [
+          "Meal",
+          "Tefsir",
+          "Vahiy",
+          "Gıybet"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Kur'an-ı Kerim ve Temel İnanç Esasları",
+    "content": "<ul><li>Kur'an'da inanç esasları, ibadetler ve ahlak kurallarına dair temel ilkeler yer alır.</li><li><mark>Kevnî Ayetler</mark> aracılığıyla evrendeki yaratılış delillerine dikkat çekilir.</li><li>İnsanların bu delillerden ibret alıp düşünmeleri gerektiği vurgulanmaktadır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Kur'an-ı Kerim, Hz. Peygamber'e [1] yoluyla gelen ilahi bir kitaptır.\nEvrendeki yaratılış delillerini inceleyen ayetler [2] olarak adlandırılır.\nKur'an metninin başka bir dile çevrilmiş anlamı ise [3] adını alır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "vahiy",
+        "hint": "İlahi bilgi aktarım yolu"
+      },
+      {
+        "id": "2",
+        "targetWord": "kevnî ayetler",
+        "hint": "Evrensel yaratılış delilleri"
+      },
+      {
+        "id": "3",
+        "targetWord": "meal",
+        "hint": "Anlam aktarımı"
+      }
+    ],
+    "distractors": [
+      "tefsir",
+      "sünnet"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Kur'an'ın Mesajını Anlıyorum: Anlam Araçları",
+    "content": "<ul><li>Arapça metnin başka bir dile aktarılan anlamı <mark>Meal</mark> olarak adlandırılır.</li><li>Ayetlerin anlamlarını ve nüzul sebeplerini inceleyen ilim dalına <mark>Tefsir</mark> denir.</li><li>Yüce Allah'ın adını yüceltmek için <mark>Celle Celalüh (cc)</mark> ifadesi kullanılır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Kur'an Kıssaları: Hz. Davud ve Hz. Süleyman",
+    "content": "<ul><li>Hz. Davud ve Hz. Süleyman, İsrailoğullarına gönderilen hem peygamber hem hükümdarlardır.</li><li>İsrailoğullarının zor zamanlarında Talut hükümdar olarak görevlendirilmiştir.</li><li>Kıssalar yoluyla geçmiş milletlerin ibretlik olaylarından ders çıkarmamız amaçlanır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-msqJYw3ckVTRyYuf9ss5-14-1",
+        "question": "Kur'an-ı Kerim hakkında aşağıdakilerden hangisi söylenemez?",
+        "options": [
+          "Değiştirilmeden günümüze ulaşmıştır.",
+          "En temel bilgi kaynağıdır.",
+          "İnsanlar için hayat kılavuzudur.",
+          "Sadece Arap toplumuna hitap eder."
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-msqJYw3ckVTRyYuf9ss5-14-2",
+        "question": "Aşağıdakilerden hangisi Kur'an'ın açıklayıcısı konumundadır?",
+        "options": [
+          "Sünnet",
+          "Meal",
+          "Gıybet",
+          "Kevnî ayetler"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-msqJYw3ckVTRyYuf9ss5-14-3",
+        "question": "Hz. Davud ve Hz. Süleyman hangi kavme gönderilen peygamberlerdir?",
+        "options": [
+          "Amâlika",
+          "İsrailoğulları",
+          "Kureyş",
+          "Ad kavmi"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-msqJYw3ckVTRyYuf9ss5-14-4",
+        "question": "Allah'ın şanı yücedir anlamına gelen ifade hangisidir?",
+        "options": [
+          "Vahiy",
+          "Tefsir",
+          "Celle Celalüh (cc)",
+          "Meal"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-msqJYw3ckVTRyYuf9ss5-14-5",
+        "question": "Bir kimsenin aleyhinde incitici söz söyleme durumuna ne denir?",
+        "options": [
+          "Vahiy",
+          "Meal",
+          "Tefsir",
+          "Gıybet"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 1. ÜNİTE: KUR'AN-I KERİM'İ TANIYALIM – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Kur'an-ı Kerim",
+        "definition": "Hz. Peygamber'e vahiy yoluyla gelen, değiştirilmeden nesilden nesile aktarılan, okunması ve yaşanması ibadet sayılan, insanların bir benzerini getirmekten aciz kaldığı Allah kelamıdır."
+      },
+      {
+        "term": "Vahiy",
+        "definition": "Allah'ın hayatın hangi ilkelere göre yönlendirilmesi gerektiğini insanlara bildirmek için peygamberler aracılığıyla gönderdiği ilahi bilgidir."
+      },
+      {
+        "term": "Kevnî Ayetler",
+        "definition": "Allah'ın evrendeki yaratılış delillerine dikkat çeken, insanları düşünmeye ve ibret almaya yönlendiren Kur'an ayetleridir."
+      },
+      {
+        "term": "Gıybet",
+        "definition": "Bir kimsenin aleyhinde incitici, küçültücü söz söyleme ve dedikodu yapmadır."
+      },
+      {
+        "term": "Celle Celalüh (cc)",
+        "definition": "Allah için kullanılan ve 'O'nun şanı yücedir' anlamına gelen ifadedir."
+      },
+      {
+        "term": "Meal",
+        "definition": "Kur'an-ı Kerim'in Arapça metninin başka bir dile aktarılan anlamıdır."
+      },
+      {
+        "term": "Tefsir",
+        "definition": "Kur'an ayetlerinin anlamlarını, nüzul sebeplerini ve hükümlerini açıklayan ilim dalıdır."
+      },
+      {
+        "term": "Sünnet",
+        "definition": "Hz. Peygamber'in sözleri, fiilleri ve onayladığı davranışlarıdır; Kur'an'ın açıklayıcısıdır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kur'an-ı Kerim\"",
+        "scrambledWord": "I'-NUKRA RMEKİ",
+        "correctAnswer": "Kur'an-ı Kerim"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vahiy\"",
+        "scrambledWord": "AYHVİ",
+        "correctAnswer": "Vahiy"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kevnî Ayetler\"",
+        "scrambledWord": "KVÎEN YRLATEE",
+        "correctAnswer": "Kevnî Ayetler"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gıybet\"",
+        "scrambledWord": "GETIYB",
+        "correctAnswer": "Gıybet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Celle Celalüh (cc)\"",
+        "scrambledWord": "CELEL HLCÜALE C()C",
+        "correctAnswer": "Celle Celalüh (cc)"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Meal\"",
+        "scrambledWord": "MALE",
+        "correctAnswer": "Meal"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tefsir\"",
+        "scrambledWord": "ERİTSF",
+        "correctAnswer": "Tefsir"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sünnet\"",
+        "scrambledWord": "SENTNÜ",
+        "correctAnswer": "Sünnet"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "1. ÜNİTE: KUR'AN-I KERİM'İ TANIYALIM - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Kur'an-ı Kerim, Allah'ın kelamı olup vahiy yoluyla Hz. Muhammed'e indirilmiştir.",
+      "Kur'an inanç, ibadet ve ahlak ilkelerini barındıran temel hayat kılavuzumuzdur.",
+      "Kevnî ayetler, evrendeki yaratılış delillerine dikkat çekerek düşünmeye yönlendirir.",
+      "Tefsir ayetleri açıklarken, meal ise Kur'an metninin başka bir dildeki anlamıdır.",
+      "Hz. Davud ve Hz. Süleyman İsrailoğullarına gönderilen peygamber ve hükümdarlardır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Kur'an-ı Kerim",
+        "definition": "Hz. Peygamber'e vahiy yoluyla gelen, değiştirilmeden nesilden nesile aktarılan, okunması ve yaşanması ibadet sayılan, insanların bir benzerini getirmekten aciz kaldığı Allah kelamıdır."
+      },
+      {
+        "concept": "Vahiy",
+        "definition": "Allah'ın hayatın hangi ilkelere göre yönlendirilmesi gerektiğini insanlara bildirmek için peygamberler aracılığıyla gönderdiği ilahi bilgidir."
+      },
+      {
+        "concept": "Kevnî Ayetler",
+        "definition": "Allah'ın evrendeki yaratılış delillerine dikkat çeken, insanları düşünmeye ve ibret almaya yönlendiren Kur'an ayetleridir."
+      },
+      {
+        "concept": "Gıybet",
+        "definition": "Bir kimsenin aleyhinde incitici, küçültücü söz söyleme ve dedikodu yapmadır."
+      },
+      {
+        "concept": "Celle Celalüh (cc)",
+        "definition": "Allah için kullanılan ve 'O'nun şanı yücedir' anlamına gelen ifadedir."
+      },
+      {
+        "concept": "Meal",
+        "definition": "Kur'an-ı Kerim'in Arapça metninin başka bir dile aktarılan anlamıdır."
+      },
+      {
+        "concept": "Tefsir",
+        "definition": "Kur'an ayetlerinin anlamlarını, nüzul sebeplerini ve hükümlerini açıklayan ilim dalıdır."
+      },
+      {
+        "concept": "Sünnet",
+        "definition": "Hz. Peygamber'in sözleri, fiilleri ve onayladığı davranışlarıdır; Kur'an'ın açıklayıcısıdır."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1. ÜNİTE: KUR'AN-I KERİM'İ TANIYALIM Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Kur'an-ı Kerim'in anlaşılması ve aktarılmasında kullanılan temel kavramlar ve boyutlar:",
+    "categories": [
+      {
+        "name": "İlahi Kaynak ve İletişim",
+        "badge": "Vahiy",
+        "color": "emerald",
+        "items": [
+          "Kur'an-ı Kerim",
+          "Vahiy",
+          "Celle Celalüh (cc)"
+        ]
+      },
+      {
+        "name": "Anlama ve Açıklama Yöntemleri",
+        "badge": "Yöntem",
+        "color": "amber",
+        "items": [
+          "Meal",
+          "Tefsir",
+          "Sünnet"
+        ]
+      },
+      {
+        "name": "Evren ve Kıssalar",
+        "badge": "Delil",
+        "color": "indigo",
+        "items": [
+          "Kevnî Ayetler",
+          "Hz. Davud",
+          "Hz. Süleyman"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Kur'an-ı Kerim ilahi bir mesajdır",
+    "scrambledSentence": "Kur'an-ı Kerim mesajdır bir ilahi",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Vahiy peygamberler aracılığıyla gönderilir",
+    "scrambledSentence": "peygamberler aracılığıyla gönderilir Vahiy",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Kevnî ayetler evreni inceler",
+    "scrambledSentence": "ayetler Kevnî inceler evreni",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Kur'an-ı Kerim, Hz. Peygamber'e vahiy yoluyla gelen Allah kelamıdır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Kevnî ayetler sadece ibadet kurallarını açıklayan ayetlerdir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Hz. Davud ve Hz. Süleyman İsrailoğullarına gönderilen peygamberlerdir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Kur'an'ın temel özelliklerinden biridir?",
+    "options": [
+      "Beşer eliyle yazılması",
+      "Sadece kıssalardan oluşması",
+      "Değiştirilmeden günümüze ulaşması",
+      "Geçici bir rehber olması"
+    ],
+    "correctAnswer": "Değiştirilmeden günümüze ulaşması",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Kur'an ayetlerinin derinlemesine açıklamasını yapan ilim dalı hangisidir?",
+    "options": [
+      "Meal",
+      "Vahiy",
+      "Sünnet",
+      "Tefsir"
+    ],
+    "correctAnswer": "Tefsir",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Aşağıdakilerden hangisi evrendeki yaratılış delillerini konu alır?",
+    "options": [
+      "Kevnî Ayetler",
+      "Gıybet",
+      "Meal",
+      "Celle Celalüh"
+    ],
+    "correctAnswer": "Kevnî Ayetler",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kur'an-ı Kerim insanlara yol gösteren en temel ___ kaynağıdır.",
+    "options": [
+      "gıybet",
+      "bilgi",
+      "meal",
+      "tefsir"
+    ],
+    "correctAnswer": "bilgi",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Hz. Peygamber'in söz ve fiilleri ___ olarak adlandırılır.",
+    "options": [
+      "vahiy",
+      "meal",
+      "sünnet",
+      "kevnî"
+    ],
+    "correctAnswer": "sünnet",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Kur'an metninin başka bir dildeki anlamı ___ olarak bilinir.",
+    "options": [
+      "tefsir",
+      "gıybet",
+      "vahiy",
+      "meal"
+    ],
+    "correctAnswer": "meal",
+    "isPublished": true
   }
 ]

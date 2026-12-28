@@ -1,0 +1,545 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Kar ve kâr, hala ve hâlâ kelimelerinde düzeltme işareti kullanılmasaydı ne gibi sorunlar ortaya çıkabilirdi?",
+    "thoughtStarter": "Türkçedeki anlam değişikliklerini düşünerek Kur'an-ı Kerim okurken harfleri uzatmanın önemini tartışalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Med harflerini ve okunuşla ilgili özel durumları kavrayabileceksiniz.",
+      "Fatiha Suresi ile Bakara Suresinin ilk ayetlerini doğru okumayı açıklayabileceksiniz.",
+      "Fatiha Suresinin anlamını öğrenerek hayatımızdaki yerini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Med",
+        "definition": ""
+      },
+      {
+        "concept": "Med Harfleri",
+        "definition": ""
+      },
+      {
+        "concept": "Bir Elif Miktarı",
+        "definition": ""
+      },
+      {
+        "concept": "Elif (ا)",
+        "definition": ""
+      },
+      {
+        "concept": "Vav (و)",
+        "definition": ""
+      },
+      {
+        "concept": "Ya (ى)",
+        "definition": ""
+      },
+      {
+        "concept": "Sakin Harf",
+        "definition": ""
+      },
+      {
+        "concept": "Üstün",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "zm5mvbImoCMasNlAD22C",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Kur'an-ı Kerim'i med harflerine dikkat ederek okumak anlam kayıplarını önler.",
+    "scrambledSentence": "önler. med harflerine okumak anlam Kur'an-ı ederek dikkat Kerim'i kayıplarını",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3.Kur'an-ı Kerim'i Öğreniyorum - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Med Harfleri"
+      },
+      {
+        "number": 2,
+        "title": "2. Okunuşla İlgili Özel Durumlar"
+      },
+      {
+        "number": 3,
+        "title": "3. Fatiha Suresi ve Bakara Suresinin 1-24. Ayetleri"
+      },
+      {
+        "number": 4,
+        "title": "4. Fatiha Suresi ve Anlamı"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Med Harfleri",
+    "content": "<ul><li><mark>Med</mark> kelimesi çekmek, uzatmak ve yaymak anlamlarına gelmektedir.</li><li><mark>Med harfleri</mark> kendisinden önce gelen harfleri bir elif miktarı uzatarak okutur.</li><li>Med harfleri sırasıyla <mark>Elif, Vav ve Ya</mark> harfleridir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-zm5mvbImoCMasNlAD22C-10-1",
+        "question": "Med kelimesinin sözlük anlamı aşağıdakilerden hangisidir?",
+        "options": [
+          "Durmak ve beklemek",
+          "Hızlıca okumak",
+          "Çekmek, uzatmak ve yaymak",
+          "Gizlemek"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-zm5mvbImoCMasNlAD22C-10-2",
+        "question": "Aşağıdakilerden hangisi med harflerinden biri değildir?",
+        "options": [
+          "Elif",
+          "Vav",
+          "Ya",
+          "Mim"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-zm5mvbImoCMasNlAD22C-10-3",
+        "question": "Bir elif miktarı uzatma süresi ne kadardır?",
+        "options": [
+          "Normal hızda parmağı kaldırma veya indirme süresi",
+          "Bir dakika",
+          "Beş saniye",
+          "Göz kırpma süresi"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Okunuşla İlgili Özel Durumlar",
+    "content": "<ul><li>Kur'an-ı Kerim'de med harflerinin yanı sıra <mark>âsar ve çeker</mark> gibi özel işaretler de bulunur.</li><li><mark>Âsar işareti</mark> bulunduğu harfi bir elif miktarı uzatarak okutmayı sağlar.</li><li><mark>Çeker işareti</mark> ise genellikle med harfi olan ya harfinden önce gelen esre yerine kullanılır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Kur'an-ı Kerim okurken harfleri uzatmak için [1] harfleri kullanılır.\nÜstün harekesinden sonra gelen sakin elif harfi [2] miktarı uzatır.\nFatiha suresi Kur'an-ı Kerim'in ilk suresi olup [3] olarak da okunur.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "med",
+        "hint": "Çekmek ve uzatmak anlamına gelen tecvit terimi."
+      },
+      {
+        "id": "2",
+        "targetWord": "bir elif",
+        "hint": "Uzatma süresini belirleyen temel ölçü."
+      },
+      {
+        "id": "3",
+        "targetWord": "namazlarda",
+        "hint": "Müslümanların günde çok kez kıldığı ibadet."
+      }
+    ],
+    "distractors": [
+      "harekesiz",
+      "mukattaa"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Fatiha Suresi ve Bakara Suresinin 1-24. Ayetleri",
+    "content": "<ul><li>Kur'an-ı Kerim'i yüzünden okurken harfleri <mark>mahreçlerine</mark> uygun olarak telaffuz etmek gerekir.</li><li>Bakara Suresinin ilk ayetlerinde müttakilerin özellikleri ve <mark>ilahi mesajlar</mark> yer alır.</li><li>Öğrendiğimiz <mark>tecvit kurallarını</mark> okuduğumuz ayetlerde uygulamalıyız.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "4. Fatiha Suresi ve Anlamı",
+    "content": "<ul><li><mark>Fatiha Suresi</mark> Kur'an-ı Kerim'in açılış suresi olup namazların vazgeçilmezidir.</li><li>Surede Allah'ın <mark>rahmeti, kudreti</mark> ve yalnız O'na kulluk edileceği vurgulanır.</li><li>Müslümanlar Fatiha Suresi ile Allah'tan <mark>doğru yola</mark> iletmelerini isterler.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-zm5mvbImoCMasNlAD22C-14-1",
+        "question": "Sakin olup kendinden önce gelen ötreli harfi uzatan med harfi hangisidir?",
+        "options": [
+          "Elif",
+          "Ya",
+          "Vav",
+          "Mim"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-zm5mvbImoCMasNlAD22C-14-2",
+        "question": "Harfin üstüne dikey olarak konan uzatma işareti aşağıdakilerden hangisidir?",
+        "options": [
+          "Çeker",
+          "Üstün",
+          "Esre",
+          "Âsar"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-zm5mvbImoCMasNlAD22C-14-3",
+        "question": "Fatiha Suresi hakkında aşağıdakilerden hangisi söylenemez?",
+        "options": [
+          "Kur'an'ın son suresidir.",
+          "Namazlarda okunur.",
+          "Övgü ve dua içerir.",
+          "Yedi ayettir."
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-zm5mvbImoCMasNlAD22C-14-4",
+        "question": "Sakin harf ne demektir?",
+        "options": [
+          "Harekeli harf",
+          "Üzerinde hareke bulunmayan harf",
+          "Uzatma harfi",
+          "Kalın harf"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-zm5mvbImoCMasNlAD22C-14-5",
+        "question": "Aşağıdakilerden hangisi okunuşla ilgili özel durumlardan biridir?",
+        "options": [
+          "Namaz kılmak",
+          "Oruç tutmak",
+          "Âsar-çeker",
+          "Zekat vermek"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 3.Kur'an-ı Kerim'i Öğreniyorum – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Med",
+        "definition": "Med kelimesi sözlükte çekmek, uzatmak ve yaymak anlamlarına gelir. Kur'an okurken bazı harflerin uzatılarak okunmasını sağlayan temel bir tecvit kuralıdır."
+      },
+      {
+        "term": "Med Harfleri",
+        "definition": "Kendisinden önce gelen harfleri bir elif miktarı uzatarak okutan elif, vav ve ya harfleridir. Bu harfler Kur'an'ın doğru okunmasında büyük önem taşır."
+      },
+      {
+        "term": "Bir Elif Miktarı",
+        "definition": "Med harfleriyle yapılan uzatmanın süresini belirleyen ölçüdür. Normal hızda parmağı kaldırma veya indirme süresi kadar bir zaman dilimini ifade eder."
+      },
+      {
+        "term": "Elif (ا)",
+        "definition": "Sakin olup kendinden önce gelen üstün harekeli harfi bir elif miktarı uzatan med harfidir. İnce harfleri e-a arası, kalın harfleri ise a sesi ile uzatır."
+      },
+      {
+        "term": "Vav (و)",
+        "definition": "Sakin olup kendinden önce gelen ötre harekeli harfi bir elif miktarı uzatan med harfidir. İnce harfleri u-ü arası, kalın harfleri ise u sesiyle uzatır."
+      },
+      {
+        "term": "Ya (ى)",
+        "definition": "Sakin olup kendinden önce gelen esre harekeli harfi bir elif miktarı uzatan med harfidir. İnce harfleri i sesiyle, kalın harfleri ise ı-i arası bir sesle uzatır."
+      },
+      {
+        "term": "Sakin Harf",
+        "definition": "Üzerinde herhangi bir hareke (üstün, esre, ötre) bulunmayan harf demektir. Med harflerinin uzatma görevi yapabilmesi için sakin olması gerekir."
+      },
+      {
+        "term": "Üstün",
+        "definition": "Harflerin üzerine konulan ve e-a sesi veren yatık çizgi şeklindeki harekedir. Elif med harfinden önce gelerek uzatma yapılmasını sağlar."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Med\"",
+        "scrambledWord": "EDM",
+        "correctAnswer": "Med"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Med Harfleri\"",
+        "scrambledWord": "EDM HRİARFLE",
+        "correctAnswer": "Med Harfleri"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Bir Elif Miktarı\"",
+        "scrambledWord": "RBİ FELİ İRTMAKI",
+        "correctAnswer": "Bir Elif Miktarı"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Elif (ا)\"",
+        "scrambledWord": "LFEİ )(ا",
+        "correctAnswer": "Elif (ا)"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vav (و)\"",
+        "scrambledWord": "AVV )و(",
+        "correctAnswer": "Vav (و)"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ya (ى)\"",
+        "scrambledWord": "AY ى()",
+        "correctAnswer": "Ya (ى)"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sakin Harf\"",
+        "scrambledWord": "AKNSİ AFHR",
+        "correctAnswer": "Sakin Harf"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Üstün\"",
+        "scrambledWord": "ÜNTSÜ",
+        "correctAnswer": "Üstün"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "3.Kur'an-ı Kerim'i Öğreniyorum - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Med harfleri elif, vav ve ya harfleridir.",
+      "Med harfleri kendinden önceki harfi bir elif miktarı uzatır.",
+      "Elif harfi üstün harekeden sonra gelerek uzatma yapar.",
+      "Âsar ve çeker okunuşla ilgili özel işaretlerdir.",
+      "Fatiha Suresi namazların en önemli ve temel surelerinden biridir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Med",
+        "definition": "Med kelimesi sözlükte çekmek, uzatmak ve yaymak anlamlarına gelir. Kur'an okurken bazı harflerin uzatılarak okunmasını sağlayan temel bir tecvit kuralıdır."
+      },
+      {
+        "concept": "Med Harfleri",
+        "definition": "Kendisinden önce gelen harfleri bir elif miktarı uzatarak okutan elif, vav ve ya harfleridir. Bu harfler Kur'an'ın doğru okunmasında büyük önem taşır."
+      },
+      {
+        "concept": "Bir Elif Miktarı",
+        "definition": "Med harfleriyle yapılan uzatmanın süresini belirleyen ölçüdür. Normal hızda parmağı kaldırma veya indirme süresi kadar bir zaman dilimini ifade eder."
+      },
+      {
+        "concept": "Elif (ا)",
+        "definition": "Sakin olup kendinden önce gelen üstün harekeli harfi bir elif miktarı uzatan med harfidir. İnce harfleri e-a arası, kalın harfleri ise a sesi ile uzatır."
+      },
+      {
+        "concept": "Vav (و)",
+        "definition": "Sakin olup kendinden önce gelen ötre harekeli harfi bir elif miktarı uzatan med harfidir. İnce harfleri u-ü arası, kalın harfleri ise u sesiyle uzatır."
+      },
+      {
+        "concept": "Ya (ى)",
+        "definition": "Sakin olup kendinden önce gelen esre harekeli harfi bir elif miktarı uzatan med harfidir. İnce harfleri i sesiyle, kalın harfleri ise ı-i arası bir sesle uzatır."
+      },
+      {
+        "concept": "Sakin Harf",
+        "definition": "Üzerinde herhangi bir hareke (üstün, esre, ötre) bulunmayan harf demektir. Med harflerinin uzatma görevi yapabilmesi için sakin olması gerekir."
+      },
+      {
+        "concept": "Üstün",
+        "definition": "Harflerin üzerine konulan ve e-a sesi veren yatık çizgi şeklindeki harekedir. Elif med harfinden önce gelerek uzatma yapılmasını sağlar."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 3.Kur'an-I Kerim'i Öğreniyorum Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Ünitemizde öğrendiğimiz temel kavramları ve konuları kategorilere ayıralım:",
+    "categories": [
+      {
+        "name": "Med Harfleri",
+        "badge": "Tecvit",
+        "color": "emerald",
+        "items": [
+          "Elif (ا)",
+          "Vav (و)",
+          "Ya (ى)"
+        ]
+      },
+      {
+        "name": "Özel Durumlar",
+        "badge": "İşaretler",
+        "color": "amber",
+        "items": [
+          "Âsar",
+          "Çeker",
+          "Sakin Harf"
+        ]
+      },
+      {
+        "name": "Sureler",
+        "badge": "Ayetler",
+        "color": "indigo",
+        "items": [
+          "Fatiha Suresi",
+          "Bakara 1-24",
+          "Anlam ve Meâl"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Med harfleri sesleri uzatmayı sağlar.",
+    "scrambledSentence": "harfleri Med sağlar. sesleri uzatmayı",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Fatiha suresi namazlarda okunur.",
+    "scrambledSentence": "okunur. Fatiha suresi namazlarda",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Kur'an'ı doğru okumak önemlidir.",
+    "scrambledSentence": "Kur'an'ı okumak önemlidir. doğru",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Med harfleri elif, vav ve ya harfleridir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Fatiha Suresi Kur'an-ı Kerim'in son suresidir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Âsar işareti harfi bir elif miktarı uzatır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi med harflerinden biridir?",
+    "options": [
+      "Ba",
+      "Elif",
+      "Ta",
+      "Cim"
+    ],
+    "correctAnswer": "Elif",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Fatiha Suresi kaç ayetten oluşmaktadır?",
+    "options": [
+      "5",
+      "10",
+      "7",
+      "3"
+    ],
+    "correctAnswer": "7",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Esre harekeden sonra gelen sakin ya harfi ne kadar uzatılır?",
+    "options": [
+      "İki elif miktarı",
+      "Üç elif miktarı",
+      "Uzatılmaz",
+      "Bir elif miktarı"
+    ],
+    "correctAnswer": "Bir elif miktarı",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Med harfleri kendisinden önceki harfi ___ miktarı uzatır.",
+    "options": [
+      "bir elif",
+      "iki elif",
+      "yarım elif",
+      "üç elif"
+    ],
+    "correctAnswer": "bir elif",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Fatiha Suresi Kur'an-ı Kerim'in ___ suresidir.",
+    "options": [
+      "son",
+      "ilk",
+      "orta",
+      "en uzun"
+    ],
+    "correctAnswer": "ilk",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Üzerinde hareke bulunmayan harflere ___ harf denir.",
+    "options": [
+      "harekeli",
+      "uzatma",
+      "sakin",
+      "kalın"
+    ],
+    "correctAnswer": "sakin",
+    "isPublished": true
+  }
+]

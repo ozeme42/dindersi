@@ -1,0 +1,536 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Kur'an harflerinin kelimenin başında, ortasında veya sonunda yazılırken şekil değiştirdiğini biliyor muydunuz?",
+    "thoughtStarter": "Sizce bir harf, kelime içindeki yerine göre neden farklı şekillerde yazılır?",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Kur'an harflerinin kelimedeki yerlerine göre yazılış biçimlerini kavrayabileceksiniz.",
+      "Kendinden sonra gelen harflerle birleşmeyen harfleri açıklayabileceksiniz.",
+      "Hemze harfinin farklı yazılış şekillerini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Hemze",
+        "definition": ""
+      },
+      {
+        "concept": "Baştan Yazılış",
+        "definition": ""
+      },
+      {
+        "concept": "Ortadan Yazılış",
+        "definition": ""
+      },
+      {
+        "concept": "Sondan Yazılış",
+        "definition": ""
+      },
+      {
+        "concept": "Birleşmeyen Harfler",
+        "definition": ""
+      },
+      {
+        "concept": "Yuvarlak Te",
+        "definition": ""
+      },
+      {
+        "concept": "Elif Harfi",
+        "definition": ""
+      },
+      {
+        "concept": "Bağımsız Yazım",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "topicId": "1VIQKtssFCd6ZSghGOdo",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Arapçada harfler kelimede bulundukları konuma göre farklı şekillerde yazılırlar.",
+    "scrambledSentence": "farklı kelimede harfler göre Arapçada bulundukları yazılırlar. şekillerde konuma",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3. Harfleri Yazma - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Harflerin Başta, Ortada ve Sonda Yazılışları"
+      },
+      {
+        "number": 2,
+        "title": "Özel Yazım Kuralları ve Yuvarlak Te"
+      },
+      {
+        "number": 3,
+        "title": "Harflerin Kelime İçindeki Konumları"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Harflerin Başta, Ortada ve Sonda Yazılışları",
+    "content": "<ul><li>Arapçada harflerin yazılışları kelimede bulundukları yere göre <mark>farklılık</mark> gösterir.</li><li>Kendinden sonra gelen harflerle birleşmeyen Kur'an harfleri <mark>ا, د, ذ, ر, ز, و</mark> harfleridir.</li><li>Harekeli elif harfi <mark>hemze</mark> olarak isimlendirilir ve çeşitli şekillerde yazılır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-1VIQKtssFCd6ZSghGOdo-10-1",
+        "question": "Aşağıdakilerden hangisi kendinden sonra gelen harfle birleşmeyen harflerden biridir?",
+        "options": [
+          "د",
+          "ب",
+          "س",
+          "م"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-1VIQKtssFCd6ZSghGOdo-10-2",
+        "question": "Harekeli elif harfine ne ad verilir?",
+        "options": [
+          "Med",
+          "Hemze",
+          "Cezim",
+          "Şedde"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-1VIQKtssFCd6ZSghGOdo-10-3",
+        "question": "Arapçada kelimelerin sonunda yer alan 'yuvarlak te' harfinin birleşmeyen şekli nasıldır?",
+        "options": [
+          "ـة",
+          "ت",
+          "ة",
+          "تـ"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Özel Yazım Kuralları ve Yuvarlak Te",
+    "content": "<ul><li>Hemze harfi yazılırken <mark>أ, إ, ؤ, ئ, ء</mark> gibi farklı formlar alabilir.</li><li>Kelime sonlarında yer alan <mark>yuvarlak te</mark> (ة) önceki harfe birleşebilir.</li><li>Yuvarlak te birleşirse <mark>ـة</mark>, birleşmezse <mark>ة</mark> şeklinde yazılır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Arapçada harflerin yazılışları kelimede bulundukları [1] göre farklılık gösterir.\nKendinden sonra gelen harflerle birleşmeyen harflerden biri de [2] harfidir.\nHarekeli elif harfine [3] adı verilir ve farklı şekillerde yazılabilir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "yere",
+        "hint": "Kelimenin baş, orta veya sonda olma durumu"
+      },
+      {
+        "id": "2",
+        "targetWord": "dal",
+        "hint": "د harfinin okunuşu"
+      },
+      {
+        "id": "3",
+        "targetWord": "hemze",
+        "hint": "Elif'in harekeli hali"
+      }
+    ],
+    "distractors": [
+      "elif",
+      "nokta"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Harflerin Kelime İçindeki Konumları",
+    "content": "<ul><li>Harfler kelimenin <mark>başında</mark> kendinden sonraki harfle bitişir.</li><li>Harfler kelimenin <mark>ortasında</mark> hem önceki hem sonraki harfle birleşir.</li><li>Harfler kelimenin <mark>sonda</mark> kendinden önceki harfe bitişik olarak yazılır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-1VIQKtssFCd6ZSghGOdo-14-1",
+        "question": "Aşağıdaki harflerden hangisi kendinden sonraki harfle birleşmez?",
+        "options": [
+          "و",
+          "ب",
+          "س",
+          "ل"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-1VIQKtssFCd6ZSghGOdo-14-2",
+        "question": "Kelime sonunda bulunan ة (yuvarlak te) birleştiğinde nasıl yazılır?",
+        "options": [
+          "ة",
+          "ـة",
+          "ت",
+          "بـ"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-1VIQKtssFCd6ZSghGOdo-14-3",
+        "question": "Harflerin kelime ortasındaki yazılışında hangi özellik görülür?",
+        "options": [
+          "Sadece sonraki harfle bitişir",
+          "Hiçbir harfle bitişmez",
+          "Hem önceki hem sonraki harfle bitişir",
+          "Sadece önceki harfle bitişir"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-1VIQKtssFCd6ZSghGOdo-14-4",
+        "question": "أ , إ , ؤ , ئ , ء şekilleri hangi harfin yazılış varyasyonlarıdır?",
+        "options": [
+          "Mim",
+          "Sin",
+          "Ba",
+          "Hemze"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-1VIQKtssFCd6ZSghGOdo-14-5",
+        "question": "Aşağıdaki harflerden hangisi kelime başında 'بـ' şeklinde yazılan harfe benzer?",
+        "options": [
+          "ت",
+          "د",
+          "ر",
+          "و"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Hemze",
+        "definition": "Harekeli elif harfine verilen isimdir; farklı şekillerde (أ , إ , ؤ , ئ , ء) yazılabilir."
+      },
+      {
+        "term": "Baştan Yazılış",
+        "definition": "Harflerin kelimenin başında, kendinden sonraki harfle bitişik yazıldığı halidir."
+      },
+      {
+        "term": "Ortadan Yazılış",
+        "definition": "Harflerin kelimenin ortasında hem önceki hem sonraki harfle bitiştiği konumdur."
+      },
+      {
+        "term": "Sondan Yazılış",
+        "definition": "Harflerin kelimenin sonunda, kendinden önceki harfle birleşerek yazıldığı haldir."
+      },
+      {
+        "term": "Birleşmeyen Harfler",
+        "definition": "Kendinden sonra gelen harflerle birleşmeyen altı özel Arap alfabesi harfidir."
+      },
+      {
+        "term": "Yuvarlak Te",
+        "definition": "Kelime sonunda yer alan ve önceki harfe birleşerek ya da ayrı yazılabilen harftir."
+      },
+      {
+        "term": "Elif Harfi",
+        "definition": "Kendinden sonraki harfle birleşmeyen ve hemze olarak da kullanılan ilk harftir."
+      },
+      {
+        "term": "Bağımsız Yazım",
+        "definition": "Harflerin herhangi bir kelime içinde olmadan, tek başına ve yalın yazılış biçimidir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hemze\"",
+        "scrambledWord": "EMEHZ",
+        "correctAnswer": "Hemze"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Baştan Yazılış\"",
+        "scrambledWord": "AŞNBTA LIAYŞZI",
+        "correctAnswer": "Baştan Yazılış"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ortadan Yazılış\"",
+        "scrambledWord": "RNAOATD YŞZALII",
+        "correctAnswer": "Ortadan Yazılış"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sondan Yazılış\"",
+        "scrambledWord": "ADSNON IYŞLIZA",
+        "correctAnswer": "Sondan Yazılış"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Birleşmeyen Harfler\"",
+        "scrambledWord": "LBİYNREMŞEE ARFLERH",
+        "correctAnswer": "Birleşmeyen Harfler"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Yuvarlak Te\"",
+        "scrambledWord": "AYUKLRAV ET",
+        "correctAnswer": "Yuvarlak Te"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Elif Harfi\"",
+        "scrambledWord": "EİLF HARİF",
+        "correctAnswer": "Elif Harfi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Bağımsız Yazım\"",
+        "scrambledWord": "AĞIIZBSM ZMAYI",
+        "correctAnswer": "Bağımsız Yazım"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "3. Harfleri Yazma - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Arap alfabesindeki harfler kelimenin başında, ortasında ve sonunda farklı şekillerde yazılır.",
+      "ا, د, ذ, ر, ز, و harfleri kendinden sonra gelen harflerle asla birleşmez.",
+      "Harekeli elif harfine hemze denir ve أ, إ, ؤ, ئ, ء şeklinde yazılabilir.",
+      "Kelime sonundaki yuvarlak te (ة) harfi birleşirse ـة, birleşmezse ة olarak yazılır.",
+      "Harfler kelime içindeki konumlarına göre başta, ortada veya sonda farklı biçimler alır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Hemze",
+        "definition": "Harekeli elif harfine verilen isimdir; farklı şekillerde (أ , إ , ؤ , ئ , ء) yazılabilir."
+      },
+      {
+        "concept": "Baştan Yazılış",
+        "definition": "Harflerin kelimenin başında, kendinden sonraki harfle bitişik yazıldığı halidir."
+      },
+      {
+        "concept": "Ortadan Yazılış",
+        "definition": "Harflerin kelimenin ortasında hem önceki hem sonraki harfle bitiştiği konumdur."
+      },
+      {
+        "concept": "Sondan Yazılış",
+        "definition": "Harflerin kelimenin sonunda, kendinden önceki harfle birleşerek yazıldığı haldir."
+      },
+      {
+        "concept": "Birleşmeyen Harfler",
+        "definition": "Kendinden sonra gelen harflerle birleşmeyen altı özel Arap alfabesi harfidir."
+      },
+      {
+        "concept": "Yuvarlak Te",
+        "definition": "Kelime sonunda yer alan ve önceki harfe birleşerek ya da ayrı yazılabilen harftir."
+      },
+      {
+        "concept": "Elif Harfi",
+        "definition": "Kendinden sonraki harfle birleşmeyen ve hemze olarak da kullanılan ilk harftir."
+      },
+      {
+        "concept": "Bağımsız Yazım",
+        "definition": "Harflerin herhangi bir kelime içinde olmadan, tek başına ve yalın yazılış biçimidir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 3. Harfleri Yazma Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Kur'an harflerinin yazım özelliklerini kategorilere göre inceleyelim:",
+    "categories": [
+      {
+        "name": "Birleşmeyen Harfler",
+        "badge": "Özel Kural",
+        "color": "emerald",
+        "items": [
+          "ا",
+          "د",
+          "و"
+        ]
+      },
+      {
+        "name": "Hemze Çeşitleri",
+        "badge": "Yazım Şekli",
+        "color": "amber",
+        "items": [
+          "أ",
+          "إ",
+          "ء"
+        ]
+      },
+      {
+        "name": "Yazım Konumları",
+        "badge": "Konum",
+        "color": "indigo",
+        "items": [
+          "Başta",
+          "Ortada",
+          "Sonda"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Harfler kelimede bulundukları yere göre değişir.",
+    "scrambledSentence": "bulundukları değişir. göre yere Harfler kelimede",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Hemze harekeli elif harfine verilen isimdir.",
+    "scrambledSentence": "verilen isimdir. harekeli elif harfine Hemze",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Bazı harfler kendinden sonrakiyle birleşmez.",
+    "scrambledSentence": "birleşmez. Bazı harfler kendinden sonrakiyle",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Arapçada tüm harfler kelimenin başında, ortasında ve sonunda aynı şekilde yazılır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Kendinden sonra gelen harflerle birleşmeyen harflerden biri de 'و' harfidir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Harekeli elif harfi 'hemze' olarak isimlendirilir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi kelime sonunda yazılan yuvarlak te harfinin birleşmiş halidir?",
+    "options": [
+      "ة",
+      "ت",
+      "ب",
+      "ـة"
+    ],
+    "correctAnswer": "ـة",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Aşağıdaki harflerden hangisi kendinden sonraki harfle birleşmeyenler arasında yer almaz?",
+    "options": [
+      "ب",
+      "ا",
+      "د",
+      "ر"
+    ],
+    "correctAnswer": "ب",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Harflerin hem önceki hem sonraki harfle bitiştiği konum hangisidir?",
+    "options": [
+      "Başta",
+      "Ortada",
+      "Sonda",
+      "Bağımsız"
+    ],
+    "correctAnswer": "Ortada",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Arapçada harflerin yazılışları kelimede bulundukları ___ göre farklılık gösterir.",
+    "options": [
+      "renge",
+      "boyuta",
+      "yere",
+      "sayıya"
+    ],
+    "correctAnswer": "yere",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Harekeli elif harfi ___ olarak isimlendirilir.",
+    "options": [
+      "cezim",
+      "med",
+      "şedde",
+      "hemze"
+    ],
+    "correctAnswer": "hemze",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Kendinden sonra gelen harflerle birleşmeyen harflerden biri de ___ harfidir.",
+    "options": [
+      "د",
+      "ب",
+      "س",
+      "م"
+    ],
+    "correctAnswer": "د",
+    "isPublished": true
+  }
+]

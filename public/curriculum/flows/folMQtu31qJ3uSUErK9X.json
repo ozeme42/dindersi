@@ -1,0 +1,536 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Sizce bir insan Allah’a sevgisini göstermek ve O'na teşekkür etmek için neler yapmalıdır?",
+    "thoughtStarter": "Günlük hayatımızda sahip olduğumuz nimetlerin değerini nasıl bildiğimizi ve bunları kimden aldığımızı düşünelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Allah'a karşı ahlaki sorumluluklarımızı kavrayabileceksiniz.",
+      "İbadet, dua ve zekir gibi kavramların önemini açıklayabileceksiniz.",
+      "Kur'an-ı Kerim ve sünnetin rehberliğinde sorumluluk bilincini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Sorumluluk",
+        "definition": ""
+      },
+      {
+        "concept": "İman",
+        "definition": ""
+      },
+      {
+        "concept": "İbadet",
+        "definition": ""
+      },
+      {
+        "concept": "Dua",
+        "definition": ""
+      },
+      {
+        "concept": "Zikir",
+        "definition": ""
+      },
+      {
+        "concept": "Şükür",
+        "definition": ""
+      },
+      {
+        "concept": "İhlas",
+        "definition": ""
+      },
+      {
+        "concept": "Sünnet",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "topicId": "folMQtu31qJ3uSUErK9X",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Yüce Allah'a karşı ahlaki sorumluluklarımızı bilmek imanımızın gereğidir.",
+    "scrambledSentence": "imanımızın ahlaki Allah'a Yüce bilmek gereğidir. karşı sorumluluklarımızı",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1. Allah'a (cc) Karşı Ahlaki Sorumluluklarımız - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Allah'a İman Etmek"
+      },
+      {
+        "number": 2,
+        "title": "İbadet ve Dua"
+      },
+      {
+        "number": 3,
+        "title": "Zikir ve Şükür"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Allah'a İman Etmek",
+    "content": "<ul><li>Yüce Allah'a karşı görevlerin başında <mark>İman</mark> etmek gelir.</li><li>Kâinattaki mükemmel düzen Allah'ın varlığının ve birliğinin en önemli delilidir.</li><li>Bütün peygamberler insanları Allah'ın birliğine ve tekliğine davet etmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-folMQtu31qJ3uSUErK9X-10-1",
+        "question": "Aşağıdakilerden hangisi Allah'a karşı ahlaki sorumluluklarımızdan biri değildir?",
+        "options": [
+          "O'na ortak koşmak",
+          "O'na iman etmek",
+          "Emirlerine uymak",
+          "Nimetlerine şükretmek"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-folMQtu31qJ3uSUErK9X-10-2",
+        "question": "Allah'ın varlığını, birliğini kalben kabul etmeye ne ad verilir?",
+        "options": [
+          "Şükür",
+          "İman",
+          "Zikir",
+          "Dua"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-folMQtu31qJ3uSUErK9X-10-3",
+        "question": "Kur'an-ı Kerim'de 'Bana dua edin ki duanıza icabet edeyim' buyuran sure hangisidir?",
+        "options": [
+          "İhlas suresi",
+          "Enbiya suresi",
+          "Mümin suresi",
+          "Enfal suresi"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "İbadet ve Dua",
+    "content": "<ul><li>Allah'ın rızasını kazanmak için <mark>İbadet</mark> etmek insanın varoluş gayesidir.</li><li>Dua etmek kul ile Allah arasında güçlü bir <mark>İletişim</mark> köprüsüdür.</li><li>Hz. Peygamber 'Dua ibadetin özüdür' buyurarak duanın önemini vurgulamıştır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "İnsanı yoktan var eden ve sayısız nimetler veren Yüce Allah'a karşı [1] sorumluluklarımız bulunmaktadır.\nBu sorumlulukların en başında O'nun varlığına ve birliğine kalben [2] etmek gelir.\nAyrıca O'nun verdiği tüm güzellikler ve nimetler karşısında [3] bilincinde olmalıyız.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "ahlaki",
+        "hint": "Kişinin görev ve ödevlerini kapsayan kelime"
+      },
+      {
+        "id": "2",
+        "targetWord": "iman",
+        "hint": "Kalpten tasdik edip inanmak"
+      },
+      {
+        "id": "3",
+        "targetWord": "şükür",
+        "hint": "Nimetlere teşekkür etme hali"
+      }
+    ],
+    "distractors": [
+      "isyan",
+      "inkar"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Zikir ve Şükür",
+    "content": "<ul><li>Allah'ı anmak ve hatırda tutmak <mark>Zikir</mark> ibadetiyle gerçekleşir.</li><li>Verilen sayısız nimetlere söz ve davranışla teşekkür etmek <mark>Şükür</mark> olarak tanımlanır.</li><li>Bütün amellerimizde sadece Allah'ın rızasını gözetmek <mark>İhlas</mark> demektir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-folMQtu31qJ3uSUErK9X-14-1",
+        "question": "Aşağıdakilerden hangisi ibadetin insana kazandırdıklarından biridir?",
+        "options": [
+          "İnsana sorumluluk bilinci kazandırır",
+          "İnsanı yalnızlaştırır",
+          "İnsanı tembelleştirir",
+          "İnsanı kaygılandırır"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-folMQtu31qJ3uSUErK9X-14-2",
+        "question": "Kulun Allah'a yalvarması ve O'ndan istekte bulunması hangi kavramla ifade edilir?",
+        "options": [
+          "Zikir",
+          "Dua",
+          "Şükür",
+          "İhlas"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-folMQtu31qJ3uSUErK9X-14-3",
+        "question": "Allah'ı anmak, yüceliğini ifade etmek ve O'nu hatırda tutmak nedir?",
+        "options": [
+          "İman",
+          "Sorumluluk",
+          "Zikir",
+          "Sünnet"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-folMQtu31qJ3uSUErK9X-14-4",
+        "question": "Samimi olmak ve bütün işlerde sadece Allah'ın rızasını istemek anlamına gelen kavram hangisidir?",
+        "options": [
+          "Dua",
+          "Şükür",
+          "İbadet",
+          "İhlas"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-folMQtu31qJ3uSUErK9X-14-5",
+        "question": "Peygamber Efendimizin söz ve uygulamalarına ne denir?",
+        "options": [
+          "Sünnet",
+          "İhlas",
+          "Zikir",
+          "Dua"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Sorumluluk",
+        "definition": "Kişinin kendi davranışlarının sonuçlarını üstlenmesi ve görevlerini bilerek yerine getirmesidir."
+      },
+      {
+        "term": "İman",
+        "definition": "Yüce Allah'ın varlığını, birliğini, eşi ve ortağı olmadığını kalben tasdik edip kabul etmektir."
+      },
+      {
+        "term": "İbadet",
+        "definition": "Allah'ın rızasını kazandıracak her türlü güzel davranış, duygu ve düşünceyi yerine getirmektir."
+      },
+      {
+        "term": "Dua",
+        "definition": "Kulun Allah'a yalvarması, O'ndan istekte bulunması ve O'nunla iletişim kurmasıdır."
+      },
+      {
+        "term": "Zikir",
+        "definition": "Allah'ı anmak, yüceliğini ifade etmek ve O'nu her an kalpte hatırda tutmaktır."
+      },
+      {
+        "term": "Şükür",
+        "definition": "Allah'ın vermiş olduğu sayısız nimetleri fark ederek söz ve davranışlarla teşekkür etmektir."
+      },
+      {
+        "term": "İhlas",
+        "definition": "Kişinin bütün söz ve davranışlarında sadece Allah'ın rızasını gözetmesi ve samimi olmasıdır."
+      },
+      {
+        "term": "Sünnet",
+        "definition": "Peygamber Efendimizin sözleri, uygulamaları ve sahabilerin yaptığı davranışları onaylamasıdır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sorumluluk\"",
+        "scrambledWord": "MUOLSLRKUU",
+        "correctAnswer": "Sorumluluk"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İman\"",
+        "scrambledWord": "NİMA",
+        "correctAnswer": "İman"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İbadet\"",
+        "scrambledWord": "EDİTAB",
+        "correctAnswer": "İbadet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dua\"",
+        "scrambledWord": "AUD",
+        "correctAnswer": "Dua"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Zikir\"",
+        "scrambledWord": "İKRZİ",
+        "correctAnswer": "Zikir"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şükür\"",
+        "scrambledWord": "ŞRKÜÜ",
+        "correctAnswer": "Şükür"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İhlas\"",
+        "scrambledWord": "SİHLA",
+        "correctAnswer": "İhlas"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sünnet\"",
+        "scrambledWord": "NSETÜN",
+        "correctAnswer": "Sünnet"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1. Allah'a (cc) Karşı Ahlaki Sorumluluklarımız - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Allah'a karşı sorumluluklarımızın başında O'na iman etmek gelir.",
+      "İbadet, insanın yaratılış amacını ve gayesini ifade eder.",
+      "Dua, kul ile Allah arasındaki en samimi iletişim yoludur.",
+      "Kalpler ancak Allah'ı anmak ve zikretmekle huzur bulur.",
+      "Şükür, verilen nimetlerin farkında olup O'na teşekkür etmektir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Sorumluluk",
+        "definition": "Kişinin kendi davranışlarının sonuçlarını üstlenmesi ve görevlerini bilerek yerine getirmesidir."
+      },
+      {
+        "concept": "İman",
+        "definition": "Yüce Allah'ın varlığını, birliğini, eşi ve ortağı olmadığını kalben tasdik edip kabul etmektir."
+      },
+      {
+        "concept": "İbadet",
+        "definition": "Allah'ın rızasını kazandıracak her türlü güzel davranış, duygu ve düşünceyi yerine getirmektir."
+      },
+      {
+        "concept": "Dua",
+        "definition": "Kulun Allah'a yalvarması, O'ndan istekte bulunması ve O'nunla iletişim kurmasıdır."
+      },
+      {
+        "concept": "Zikir",
+        "definition": "Allah'ı anmak, yüceliğini ifade etmek ve O'nu her an kalpte hatırda tutmaktır."
+      },
+      {
+        "concept": "Şükür",
+        "definition": "Allah'ın vermiş olduğu sayısız nimetleri fark ederek söz ve davranışlarla teşekkür etmektir."
+      },
+      {
+        "concept": "İhlas",
+        "definition": "Kişinin bütün söz ve davranışlarında sadece Allah'ın rızasını gözetmesi ve samimi olmasıdır."
+      },
+      {
+        "concept": "Sünnet",
+        "definition": "Peygamber Efendimizin sözleri, uygulamaları ve sahabilerin yaptığı davranışları onaylamasıdır."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1. Allah'a (cc) Karşı Ahlaki Sorumluluklarımız Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Allah'a karşı sorumluluklarımızın temel başlıkları ve pratik yansımaları:",
+    "categories": [
+      {
+        "name": "İnanç ve İtaat",
+        "badge": "Temel Esas",
+        "color": "emerald",
+        "items": [
+          "Allah'a iman",
+          "Emirlere uymak",
+          "Yasaklardan kaçınmak"
+        ]
+      },
+      {
+        "name": "İbadet ve Dua",
+        "badge": "Kulluk",
+        "color": "amber",
+        "items": [
+          "Namaz kılmak",
+          "Dua etmek",
+          "İhlaslı olmak"
+        ]
+      },
+      {
+        "name": "Anma ve Teşekkür",
+        "badge": "Gönül Bağlantısı",
+        "color": "indigo",
+        "items": [
+          "Zikir çekmek",
+          "Şükretmek",
+          "Sevgiyi göstermek"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Allah'a iman etmek bütün peygamberlerin ortak davetidir",
+    "scrambledSentence": "iman ortak bütün etmek davetidir Allah'a peygamberlerin",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Kalpler ancak Allah'ı anmakla huzur bulur",
+    "scrambledSentence": "ancak Kalpler anmakla Allah'ı bulur huzur",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Dua etmek kul ile Allah arasındaki köprüdür",
+    "scrambledSentence": "etmek kul köprüdür Dua arasındaki Allah ile",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Allah'a iman etmek, O'nun varlığını ve birliğini kabul etmektir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Dua etmek ibadetlerin özü ve temel taşı olarak kabul edilmez.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Şükür, Allah'ın verdiği nimetlerin bilincinde olup teşekkür etmektir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Allah'a karşı ahlaki sorumluluklarımız arasında yer alır?",
+    "options": [
+      "Kendi bildiği gibi yaşamak",
+      "Sorumluluktan kaçmak",
+      "Nimetleri unutmak",
+      "O'na iman etmek ve ibadet etmek"
+    ],
+    "correctAnswer": "O'na iman etmek ve ibadet etmek",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Kur'an-ı Kerim'e göre insanları ve cinleri yaratılış gayesi nedir?",
+    "options": [
+      "Yalnızca Allah'a kulluk etmek",
+      "Dünyada gezmek",
+      "Sadece rızık peşinde koşmak",
+      "Tek başına kalmak"
+    ],
+    "correctAnswer": "Yalnızca Allah'a kulluk etmek",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Aşağıdakilerden hangisi zikir kavramının tanımıyla doğrudan ilgilidir?",
+    "options": [
+      "Sadece yemek yemek",
+      "Allah'ı anmak ve yüceliğini ifade etmek",
+      "Yardım istemek",
+      "Seyahat etmek"
+    ],
+    "correctAnswer": "Allah'ı anmak ve yüceliğini ifade etmek",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Allah'a karşı ahlaki sorumlulukların başında O'na ___ etmek gelir.",
+    "options": [
+      "isyan",
+      "inkar",
+      "iman",
+      "kaçmak"
+    ],
+    "correctAnswer": "iman",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Hz. Peygamber 'Dua, ibadetin ___'dür' buyurmuştur.",
+    "options": [
+      "sonu",
+      "yolu",
+      "başı",
+      "özü"
+    ],
+    "correctAnswer": "özü",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Yüce Allah'ın rızasını her işimizde gözetmeye ___ denir.",
+    "options": [
+      "ihlas",
+      "dua",
+      "şükür",
+      "zikir"
+    ],
+    "correctAnswer": "ihlas",
+    "isPublished": true
+  }
+]

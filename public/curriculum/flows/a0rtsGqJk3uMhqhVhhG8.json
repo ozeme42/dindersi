@@ -1,0 +1,536 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Gözle görülmeyen kirlerin de olabileceğini hiç düşündünüz mü?",
+    "thoughtStarter": "Sınıfta arkadaşlarınızla birlikte temizliğin sadece dış görünüşle sınırlı olup olmadığını tartışınız.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "İslam dinine göre temizlik çeşitlerini ve kapsamlarını kavrayabileceksiniz.",
+      "Maddi, hükmi ve manevi temizlik kavramlarını açıklayabileceksiniz.",
+      "Günlük hayatta temizliğe dikkat etmenin önemini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Necaset",
+        "definition": ""
+      },
+      {
+        "concept": "Necasetten Taharet",
+        "definition": ""
+      },
+      {
+        "concept": "Misvak",
+        "definition": ""
+      },
+      {
+        "concept": "Hades",
+        "definition": ""
+      },
+      {
+        "concept": "Hadesten Taharet",
+        "definition": ""
+      },
+      {
+        "concept": "Maddi Temizlik",
+        "definition": ""
+      },
+      {
+        "concept": "Hükmi Temizlik",
+        "definition": ""
+      },
+      {
+        "concept": "Manevi Temizlik",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "topicId": "a0rtsGqJk3uMhqhVhhG8",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "İslam dininde temizlik maddi, hükmi ve manevi olmak üzere üç başlıkta incelenir.",
+    "scrambledSentence": "üzere temizlik manevi başlıkta olmak üç maddi, incelenir. dininde hükmi ve İslam",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. Temizlik Çeşitleri - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Maddi Temizlik"
+      },
+      {
+        "number": 2,
+        "title": "Hükmi Temizlik"
+      },
+      {
+        "number": 3,
+        "title": "Manevi Temizlik"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Maddi Temizlik",
+    "content": "<ul><li>Bedenin, elbiselerin, ibadet edilen yerlerin ve çevrenin görünür kirlerden arındırılmasına <mark>maddi temizlik</mark> denir.</li><li>Dinen pis sayılan maddelere <mark>necaset</mark>, bunların temizlenmesine ise <mark>necasetten taharet</mark> adı verilir.</li><li>Dişleri fırçalamak, banyo yapmak ve <mark>misvak</mark> kullanmak beden temizliğinin önemli parçalarındandır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-a0rtsGqJk3uMhqhVhhG8-10-1",
+        "question": "Aşağıdakilerden hangisi maddi temizlik kapsamında yer alır?",
+        "options": [
+          "Dişleri fırçalamak",
+          "Tövbe etmek",
+          "Abdest almak",
+          "Gusül yapmak"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-a0rtsGqJk3uMhqhVhhG8-10-2",
+        "question": "Dinî açıdan ibadetlere engel olan abdestsizlik hâline ne denir?",
+        "options": [
+          "Necaset",
+          "Hades",
+          "Misvak",
+          "Taharet"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-a0rtsGqJk3uMhqhVhhG8-10-3",
+        "question": "Kalbin kötü duygulardan arındırılması hangi temizlik türüdür?",
+        "options": [
+          "Maddi temizlik",
+          "Hükmi temizlik",
+          "Manevi temizlik",
+          "Çevre temizliği"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Hükmi Temizlik",
+    "content": "<ul><li>İbadetleri yerine getirmeye engel olan abdestsizlik hâline <mark>hades</mark> denir.</li><li>Abdestsizlik hâlini gidermek için abdest almak veya gusül abdesti yapmak <mark>hükmi temizlik</mark> veya <mark>hadesten taharet</mark> olarak bilinir.</li><li>Su bulunmadığı durumlarda toprakla teyemmüm edilerek de hükmi temizlik yapılabilir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Dinimize göre temizlik [1], hükmi ve manevi temizlik olmak üzere üçe ayrılır.\nBedenin ve elbiselerin pisliklerden arındırılmasına [2] temizlik denir.\nKalbin kötü huylardan arındırılması ise [3] temizlik olarak adlandırılır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "maddi",
+        "hint": "Gözle görülen kirlerin temizliği ile ilgilidir."
+      },
+      {
+        "id": "2",
+        "targetWord": "maddi",
+        "hint": "Görünür kirlerden arınma sürecidir."
+      },
+      {
+        "id": "3",
+        "targetWord": "manevi",
+        "hint": "Kalp ve duygu dünyasını ilgilendirir."
+      }
+    ],
+    "distractors": [
+      "hükmi",
+      "fıkhi"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Manevi Temizlik",
+    "content": "<ul><li>Kalbin yalan, dedikodu, kıskançlık gibi kötü duygulardan arındırılmasına <mark>manevi temizlik</mark> denir.</li><li>Manevi kirlerden arınmanın en etkili yolu samimi bir şekilde <mark>tövbe</mark> etmektir.</li><li>Yüce Allah insanların dış görünüşüne değil, kalplerine ve amellerine değer verir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-a0rtsGqJk3uMhqhVhhG8-14-1",
+        "question": "Aşağıdakilerden hangisi erak ağacından elde edilen diş temizleme aracıdır?",
+        "options": [
+          "Misvak",
+          "Tarak",
+          "Sabun",
+          "Havlu"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-a0rtsGqJk3uMhqhVhhG8-14-2",
+        "question": "Dinen pis sayılan maddelerin genel adını ifade eden kavram hangisidir?",
+        "options": [
+          "Hades",
+          "Necaset",
+          "Tövbe",
+          "Gusül"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-a0rtsGqJk3uMhqhVhhG8-14-3",
+        "question": "Abdest alarak yapılan ibadete hazırlık temizliği aşağıdakilerden hangisidir?",
+        "options": [
+          "Maddi temizlik",
+          "Manevi temizlik",
+          "Hükmi temizlik",
+          "Çevre temizliği"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-a0rtsGqJk3uMhqhVhhG8-14-4",
+        "question": "Aşağıdakilerden hangisi manevi kirler arasında yer almaz?",
+        "options": [
+          "Yalan",
+          "Dedikodu",
+          "Kıskançlık",
+          "Yardımseverlik"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-a0rtsGqJk3uMhqhVhhG8-14-5",
+        "question": "Manevi kirlerden arınmanın yolu aşağıdakilerden hangisidir?",
+        "options": [
+          "Tövbe etmek",
+          "Elbise değiştirmek",
+          "Diş fırçalamak",
+          "Boy abdesti almak"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Necaset",
+        "definition": "Dinen pis ve murdar sayılan, ibadetlere engel olan maddesel kirlerin genel adıdır."
+      },
+      {
+        "term": "Necasetten Taharet",
+        "definition": "Bedenin, elbisenin ve ibadet alanlarının dinen pis kabul edilen şeylerden temizlenmesidir."
+      },
+      {
+        "term": "Misvak",
+        "definition": "Erak ağacının dallarından elde edilen, ağız ve diş temizliğinde kullanılan doğal dal parçasıdır."
+      },
+      {
+        "term": "Hades",
+        "definition": "Dinî açıdan ibadetleri yerine getirmeye engel olan abdestin olmama hâlidir."
+      },
+      {
+        "term": "Hadesten Taharet",
+        "definition": "Abdestsizlik hâlini gidermek için abdest almak veya gusül abdesti yapmak demektir."
+      },
+      {
+        "term": "Maddi Temizlik",
+        "definition": "Bedenin, elbiselerin ve yaşam çevrelerinin görünür kirlerden arındırılması sürecidir."
+      },
+      {
+        "term": "Hükmi Temizlik",
+        "definition": "Su veya su bulunmadığında toprak kullanılarak yapılan ibadete hazırlık temizliğidir."
+      },
+      {
+        "term": "Manevi Temizlik",
+        "definition": "Kalbin yalan, dedikodu ve kıskançlık gibi kötü duygulardan arındırılmasıdır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Necaset\"",
+        "scrambledWord": "EATCSNE",
+        "correctAnswer": "Necaset"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Necasetten Taharet\"",
+        "scrambledWord": "EAETNCTSNE TAAERTH",
+        "correctAnswer": "Necasetten Taharet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Misvak\"",
+        "scrambledWord": "SAMİVK",
+        "correctAnswer": "Misvak"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hades\"",
+        "scrambledWord": "DAHSE",
+        "correctAnswer": "Hades"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hadesten Taharet\"",
+        "scrambledWord": "HSEAENDT RAHETTA",
+        "correctAnswer": "Hadesten Taharet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Maddi Temizlik\"",
+        "scrambledWord": "MDİAD ZİTKMLEİ",
+        "correctAnswer": "Maddi Temizlik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hükmi Temizlik\"",
+        "scrambledWord": "ÜİHKM EİMTLİKZ",
+        "correctAnswer": "Hükmi Temizlik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Manevi Temizlik\"",
+        "scrambledWord": "EİAVNM ZKTEMİİL",
+        "correctAnswer": "Manevi Temizlik"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Temizlik Çeşitleri - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "İslam dininde temizlik maddi, hükmi ve manevi olmak üzere üç gruba ayrılır.",
+      "Maddi temizlik beden, elbise ve çevre temizliğini kapsar.",
+      "Hükmi temizlik abdest ve gusül alarak abdestsizlik hâlini gidermektir.",
+      "Manevi temizlik kalbi kötü duygu ve düşüncelerden arındırmaktır.",
+      "Peygamberimiz hem beden hem de ağız ve diş temizliğine çok önem vermiştir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Necaset",
+        "definition": "Dinen pis ve murdar sayılan, ibadetlere engel olan maddesel kirlerin genel adıdır."
+      },
+      {
+        "concept": "Necasetten Taharet",
+        "definition": "Bedenin, elbisenin ve ibadet alanlarının dinen pis kabul edilen şeylerden temizlenmesidir."
+      },
+      {
+        "concept": "Misvak",
+        "definition": "Erak ağacının dallarından elde edilen, ağız ve diş temizliğinde kullanılan doğal dal parçasıdır."
+      },
+      {
+        "concept": "Hades",
+        "definition": "Dinî açıdan ibadetleri yerine getirmeye engel olan abdestin olmama hâlidir."
+      },
+      {
+        "concept": "Hadesten Taharet",
+        "definition": "Abdestsizlik hâlini gidermek için abdest almak veya gusül abdesti yapmak demektir."
+      },
+      {
+        "concept": "Maddi Temizlik",
+        "definition": "Bedenin, elbiselerin ve yaşam çevrelerinin görünür kirlerden arındırılması sürecidir."
+      },
+      {
+        "concept": "Hükmi Temizlik",
+        "definition": "Su veya su bulunmadığında toprak kullanılarak yapılan ibadete hazırlık temizliğidir."
+      },
+      {
+        "concept": "Manevi Temizlik",
+        "definition": "Kalbin yalan, dedikodu ve kıskançlık gibi kötü duygulardan arındırılmasıdır."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 2. Temizlik Çeşitleri Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "İslam'da temizlik anlayışının üç temel boyutu ve kapsamları:",
+    "categories": [
+      {
+        "name": "Maddi Temizlik",
+        "badge": "Görünen Kirler",
+        "color": "emerald",
+        "items": [
+          "Beden temizliği",
+          "Elbise temizliği",
+          "Çevre temizliği"
+        ]
+      },
+      {
+        "name": "Hükmi Temizlik",
+        "badge": "İbadete Hazırlık",
+        "color": "amber",
+        "items": [
+          "Abdest almak",
+          "Gusül yapmak",
+          "Teyemmüm etmek"
+        ]
+      },
+      {
+        "name": "Manevi Temizlik",
+        "badge": "Kalp Temizliği",
+        "color": "indigo",
+        "items": [
+          "Tövbe etmek",
+          "Kötü huylardan kaçınmak",
+          "Ahlaki değerler"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "İslam dininde temizlik üç gruba ayrılır.",
+    "scrambledSentence": "İslam temizlik gruba ayrılır. dininde üç",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Maddi temizlik görünür kirlerden arınmaktır.",
+    "scrambledSentence": "görünür temizlik Maddi arınmaktır. kirlerden",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Manevi temizlik kalbi kötülüklerden korumaktır.",
+    "scrambledSentence": "kötülüklerden Manevi temizlik korumaktır. kalbi",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Maddi temizlik, bedenin ve elbiselerin görünür kirlerden arındırılmasıdır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Hükmi temizlik sadece çevre temizliğini kapsar.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Manevi temizlik kalbin kötü duygulardan arındırılması sürecidir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi İslam'daki temizlik çeşitlerinden biri değildir?",
+    "options": [
+      "Maddi temizlik",
+      "Hükmi temizlik",
+      "Manevi temizlik",
+      "Zihinsel temizlik"
+    ],
+    "correctAnswer": "Zihinsel temizlik",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Bedenin, elbisenin ve ibadet alanlarının pislikten arındırılmasına ne denir?",
+    "options": [
+      "Necasetten taharet",
+      "Hadesten taharet",
+      "Manevi arınma",
+      "Teyemmüm"
+    ],
+    "correctAnswer": "Necasetten taharet",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Peygamberimizin diş temizliğinde kullandığı doğal dal parçası nedir?",
+    "options": [
+      "Tarak",
+      "Misvak",
+      "Sünger",
+      "Fırça"
+    ],
+    "correctAnswer": "Misvak",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Dinimize göre temizlik maddi, hükmi ve ___ olmak üzere üç gruba ayrılır.",
+    "options": [
+      "fiziki",
+      "sosyal",
+      "manevi",
+      "akli"
+    ],
+    "correctAnswer": "manevi",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Abdestsizlik hâlini gidermek için abdest almak veya gusül yapmak ___ temizliktir.",
+    "options": [
+      "maddi",
+      "manevi",
+      "çevresel",
+      "hükmi"
+    ],
+    "correctAnswer": "hükmi",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Dinen pis sayılan maddelere ___ adı verilir.",
+    "options": [
+      "necaset",
+      "hades",
+      "misvak",
+      "tövbe"
+    ],
+    "correctAnswer": "necaset",
+    "isPublished": true
+  }
+]

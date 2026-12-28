@@ -1,0 +1,536 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Günde kaç kez ellerimizi yıkarız ve bedenimizin temizliğine dikkat ederiz, peki ya kalbimizin temizliği hiç aklımıza gelir mi?",
+    "thoughtStarter": "Sadece dış görünüşümüzü mü yoksa iç dünyamızı da aynı titizlikle temizliyor muyuz tartışalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Temizlik kavramının maddî ve manevî boyutlarını kavrayabileceksiniz.",
+      "Taharet ve nezafet gibi kavramların dinimizdeki yerini açıklayabilecreksiniz.",
+      "Temizlik ile iman arasındaki sıkı bağı ayet ve hadisler ışığında yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Temizlik",
+        "definition": ""
+      },
+      {
+        "concept": "Taharet",
+        "definition": ""
+      },
+      {
+        "concept": "Nezafet",
+        "definition": ""
+      },
+      {
+        "concept": "İman",
+        "definition": ""
+      },
+      {
+        "concept": "İbadet",
+        "definition": ""
+      },
+      {
+        "concept": "Manevî Temizlik",
+        "definition": ""
+      },
+      {
+        "concept": "Maddî Temizlik",
+        "definition": ""
+      },
+      {
+        "concept": "Ayet",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "unitId": "6DEO8DDjMuh2A6e6Fs2P",
+    "topicId": "Yj07YXuUY1sl3qyvL17K",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Dinimiz temizliğe çok önem verir ve hayatımızın vazgeçilmez bir parçası sayar.",
+    "scrambledSentence": "Dinimiz çok verir ve temizliğe hayatımızın vazgeçilmez bir parçası sayar. önem",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1. Temizlik İmanın Yarısıdır - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Temizliğin Anlamı ve Kapsamı"
+      },
+      {
+        "number": 2,
+        "title": "Ayet ve Hadislerde Temizlik"
+      },
+      {
+        "number": 3,
+        "title": "Maddî ve Manevî Temizlik"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Temizliğin Anlamı ve Kapsamı",
+    "content": "<ul><li>Temizlik, <mark>bedenin, elbisenin ve çevrenin</mark> kirlerden arındırılması demektir.</li><li><mark>Akıl ve kalbin</mark> kötü duygu ve düşüncelerden uzak tutulması da bu kapsama girer.</li><li><mark>Taharet ve nezafet</mark> kelimeleri temizlikle eş anlamlı olarak kullanılmaktadır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-Yj07YXuUY1sl3qyvL17K-10-1",
+        "question": "Aşağıdakilerden hangisi temizlikle eş anlamlı dinî terimlerden biridir?",
+        "options": [
+          "İbadet",
+          "Ayet",
+          "Taharet",
+          "İman"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-Yj07YXuUY1sl3qyvL17K-10-2",
+        "question": "Hz. Muhammed'in \"Temizlik ... yarısıdır.\" hadisindeki boşluğu tamamlayınız.",
+        "options": [
+          "ibadetin",
+          "ahlakın",
+          "hayatın",
+          "imanın"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-Yj07YXuUY1sl3qyvL17K-10-3",
+        "question": "Aşağıdakilerden hangisi maddî temizlik kapsamına girer?",
+        "options": [
+          "Elbisenin yıkanması",
+          "Kalbin arınması",
+          "Kötü düşüncelerden kaçınma",
+          "Tevbe etme"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Ayet ve Hadislerde Temizlik",
+    "content": "<ul><li>Yüce Allah <mark>Tevbe suresi 108. ayette</mark> tertemiz olanları sevdiğini müjdelemiştir.</li><li>Müddessir suresinde <mark>elbiseyi temiz tutmak</mark> ve günahlardan uzak durmak emredilmiştir.</li><li>Hz. Peygamber <mark>Temizlik imanın yarısıdır</mark> hadisiyle bu konunun önemini vurgulamıştır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Dinimiz, [1] konusuna büyük bir önem vermiş ve bunu hayatın vazgeçilmez bir parçası saymıştır.\nKur'an-ı Kerim'de Allah'ın tertemiz olanları sevdiği [2] suresinde bildirilmektedir.\nSevgili Peygamberimiz ise temizliğin [3] yarısı olduğunu bizlere müjdelemiştir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "temizlik",
+        "hint": "Arınma ve paklık durumu"
+      },
+      {
+        "id": "2",
+        "targetWord": "Tevbe",
+        "hint": "108. ayetin geçtiği sure"
+      },
+      {
+        "id": "3",
+        "targetWord": "imanın",
+        "hint": "İnanç esasları bütünü"
+      }
+    ],
+    "distractors": [
+      "nezafet",
+      "ibadet"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Maddî ve Manevî Temizlik",
+    "content": "<ul><li><mark>Maddî temizlik</mark> su ve benzeri maddelerle görünen kirlerin giderilmesidir.</li><li><mark>Manevî temizlik</mark> ise kalbin kötü huylardan arındırılarak erdemli hale gelmesidir.</li><li>Peygamber Efendimiz hayatı boyunca <mark>temizlik konusunda</mark> ümmetine en güzel örnektir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-Yj07YXuUY1sl3qyvL17K-14-1",
+        "question": "Hangisi nezafet kelimesinin anlamını en iyi açıklar?",
+        "options": [
+          "Kalbin günahlardan arınması",
+          "Gözle görülmeyen kirlerin giderilmesi",
+          "Dış görünüşte ve çevrede gösterilen titizlik",
+          "İbadetlerin eksiksiz yapılması"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-Yj07YXuUY1sl3qyvL17K-14-2",
+        "question": "Müddessir suresi 4-5. ayetlerde ne emredilmektedir?",
+        "options": [
+          "Zekat verilmesi",
+          "Oruç tutulması",
+          "Hacca gidilmesi",
+          "Elbisenin temiz tutulması ve günahlardan uzak durulması"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-Yj07YXuUY1sl3qyvL17K-14-3",
+        "question": "Aşağıdakilerden hangisi manevî temizliğe örnek gösterilemez?",
+        "options": [
+          "Abdest almak",
+          "Kalbi kötü düşüncelerden arındırmak",
+          "Günahlardan kaçınmak",
+          "Ahlakı güzelleştirmek"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-Yj07YXuUY1sl3qyvL17K-14-4",
+        "question": "Temizlik ile ilgili kavramlar hangi sözlükte geçmektedir?",
+        "options": [
+          "Türk Dil Kurumu Sözlüğü",
+          "MEB Dinî Terimler Sözlüğü",
+          "Ansiklopedik Sözlük",
+          "Osmanlıca Sözlük"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-Yj07YXuUY1sl3qyvL17K-14-5",
+        "question": "Peygamber Efendimiz temizlik konusunda insanlara nasıl yaklaşmıştır?",
+        "options": [
+          "Sadece kendi temizliğine dikkat etmiştir",
+          "Bu konuyu önemsiz görmüştür",
+          "Hayatı boyunca örnek olmuş ve alışkanlık kazandırmaya çalışmıştır",
+          "Sadece ibadet öncesi temizliği savunmuştur"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Temizlik",
+        "definition": "Bedenin, elbisenin ve çevrenin kirlerden arındırılması, ayrıca akıl ve kalbin kötü duygu ve düşüncelerden uzak tutulmasıdır."
+      },
+      {
+        "term": "Taharet",
+        "definition": "Temizlik kelimesiyle aynı anlama gelen, maddî ve manevî kirlerden arınma durumunu ifade eden dinî bir terimdir."
+      },
+      {
+        "term": "Nezafet",
+        "definition": "Temizlik ve paklık anlamlarına gelen, kişinin dış görünüşünde ve çevresinde gösterdiği düzen ve titizliktir."
+      },
+      {
+        "term": "İman",
+        "definition": "Yüce Allah'ın varlığına ve birliğine kalben inanmak, dinin hükümlerini içtenlikle kabul edip uygulamaktır."
+      },
+      {
+        "term": "İbadet",
+        "definition": "Yüce Allah'ın rızasını kazanmak amacıyla yapılan ve dinen güzel kabul edilen her türlü davranış ve kulluk görevleridir."
+      },
+      {
+        "term": "Manevî Temizlik",
+        "definition": "Kalbin ve ahlakın kötü huylardan, günahlardan, kötü düşüncelerden arındırılarak erdemli bir hale getirilmesidir."
+      },
+      {
+        "term": "Maddî Temizlik",
+        "definition": "Bedenin, giysilerin ve yaşanılan çevrenin gözle görülen kir ve pisliklerden su ve benzeri maddelerle yıkanarak temizlenmesidir."
+      },
+      {
+        "term": "Ayet",
+        "definition": "Kur'an-ı Kerim surelerini oluşturan, Allah'ın kelamı olan cümleler veya harfler bütünüdır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Temizlik\"",
+        "scrambledWord": "İETİMLZK",
+        "correctAnswer": "Temizlik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Taharet\"",
+        "scrambledWord": "RHAATTE",
+        "correctAnswer": "Taharet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Nezafet\"",
+        "scrambledWord": "ENTFEZA",
+        "correctAnswer": "Nezafet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İman\"",
+        "scrambledWord": "MİNA",
+        "correctAnswer": "İman"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İbadet\"",
+        "scrambledWord": "İADBET",
+        "correctAnswer": "İbadet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Manevî Temizlik\"",
+        "scrambledWord": "AEMÎNV MİTİKLZE",
+        "correctAnswer": "Manevî Temizlik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Maddî Temizlik\"",
+        "scrambledWord": "ADÎMD EİİKLZTM",
+        "correctAnswer": "Maddî Temizlik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ayet\"",
+        "scrambledWord": "TAYE",
+        "correctAnswer": "Ayet"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1. Temizlik İmanın Yarısıdır - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Temizlik, beden, elbise ve çevre ile akıl ve kalbin kirlerden arındırılmasıdır.",
+      "Taharet ve nezafet kelimeleri temizlik ile eş anlamlı olarak kullanılmaktadır.",
+      "Yüce Allah Tevbe suresi 108. ayette tertemiz olanları sevdiğini bildirmiştir.",
+      "Hz. Peygamber \"Temizlik imanın yarısıdır\" buyurarak bu konunun önemini vurgulamıştır.",
+      "Temizlik maddî ve manevî olmak üzere iki temel boyutta incelenmektedir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Temizlik",
+        "definition": "Bedenin, elbisenin ve çevrenin kirlerden arındırılması, ayrıca akıl ve kalbin kötü duygu ve düşüncelerden uzak tutulmasıdır."
+      },
+      {
+        "concept": "Taharet",
+        "definition": "Temizlik kelimesiyle aynı anlama gelen, maddî ve manevî kirlerden arınma durumunu ifade eden dinî bir terimdir."
+      },
+      {
+        "concept": "Nezafet",
+        "definition": "Temizlik ve paklık anlamlarına gelen, kişinin dış görünüşünde ve çevresinde gösterdiği düzen ve titizliktir."
+      },
+      {
+        "concept": "İman",
+        "definition": "Yüce Allah'ın varlığına ve birliğine kalben inanmak, dinin hükümlerini içtenlikle kabul edip uygulamaktır."
+      },
+      {
+        "concept": "İbadet",
+        "definition": "Yüce Allah'ın rızasını kazanmak amacıyla yapılan ve dinen güzel kabul edilen her türlü davranış ve kulluk görevleridir."
+      },
+      {
+        "concept": "Manevî Temizlik",
+        "definition": "Kalbin ve ahlakın kötü huylardan, günahlardan, kötü düşüncelerden arındırılarak erdemli bir hale getirilmesidir."
+      },
+      {
+        "concept": "Maddî Temizlik",
+        "definition": "Bedenin, giysilerin ve yaşanılan çevrenin gözle görülen kir ve pisliklerden su ve benzeri maddelerle yıkanarak temizlenmesidir."
+      },
+      {
+        "concept": "Ayet",
+        "definition": "Kur'an-ı Kerim surelerini oluşturan, Allah'ın kelamı olan cümleler veya harfler bütünüdır."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1. Temizlik İmanın Yarısıdır Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Temizlik kavramının hayatımızdaki farklı görünümleri ve alanları:",
+    "categories": [
+      {
+        "name": "Maddî Temizlik",
+        "badge": "Görünen Alan",
+        "color": "emerald",
+        "items": [
+          "Beden temizliği",
+          "Elbise temizliği",
+          "Çevre temizliği"
+        ]
+      },
+      {
+        "name": "Manevî Temizlik",
+        "badge": "İçsel Alan",
+        "color": "amber",
+        "items": [
+          "Kalbin arınması",
+          "Kötü düşüncelerden uzak durma",
+          "Ahlaki erdemler"
+        ]
+      },
+      {
+        "name": "Temizlik Terimleri",
+        "badge": "Kavramlar",
+        "color": "indigo",
+        "items": [
+          "Taharet",
+          "Nezafet",
+          "İman bağı"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Temizlik imanın yarısıdır yüce dinimizde.",
+    "scrambledSentence": "imanın Temizlik dinimizde. yarısıdır yüce",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Allah tertemiz olanları pek çok sever.",
+    "scrambledSentence": "olanları sever. tertemiz Allah pek çok",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Maddî ve manevî temizlik çok önemlidir.",
+    "scrambledSentence": "Maddî çok manevî önemlidir. ve temizlik",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Temizlik sadece bedenin suyla yıkanmasından ibarettir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Taharet ve nezafet kelimeleri temizlik ile aynı anlama gelir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Hz. Muhammed temizlik konusunda ümmetine örnek olmuştur.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdaki surelerden hangisinde temizlikle ilgili ayet yer alır?",
+    "options": [
+      "Fatiha suresi",
+      "Tevbe suresi",
+      "İhlas suresi",
+      "Nas suresi"
+    ],
+    "correctAnswer": "Tevbe suresi",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Aşağıdakilerden hangisi manevî temizliğin tanımıdır?",
+    "options": [
+      "Elbiselerin deterjanla yıkanması",
+      "Evin süpürülmesi",
+      "Kalbin kötü huylardan arındırılması",
+      "Yüzün suyla yıkanması"
+    ],
+    "correctAnswer": "Kalbin kötü huylardan arındırılması",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Temizlik ile iman arasındaki ilişkiyi vurgulayan hadis hangi kaynakta geçer?",
+    "options": [
+      "Buhari",
+      "Müslim",
+      "Ebu Davud",
+      "Tirmizî"
+    ],
+    "correctAnswer": "Tirmizî",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Temizlik bedenin, elbisenin ve çevrenin kirlerden ___ anlamına gelir.",
+    "options": [
+      "arındırılması",
+      "kirletilmesi",
+      "korunması",
+      "çoğaltılması"
+    ],
+    "correctAnswer": "arındırılması",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Yüce Allah Müslümanların ___ olmasını emreder.",
+    "options": [
+      "zengin",
+      "temiz",
+      "güçlü",
+      "hızlı"
+    ],
+    "correctAnswer": "temiz",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Hz. Peygamber temizliğin ___ yarısı olduğunu belirtmiştir.",
+    "options": [
+      "dünyanın",
+      "ömrün",
+      "imanın",
+      "ilmin"
+    ],
+    "correctAnswer": "imanın",
+    "isPublished": true
+  }
+]

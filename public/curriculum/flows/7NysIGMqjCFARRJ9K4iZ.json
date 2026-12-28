@@ -71,11 +71,6 @@
     "isPublished": true
   },
   {
-    "title": "PDF / Sunu Slaytı",
-    "type": "pdfSlide",
-    "pdfUrl": "https://drive.google.com/file/d/1RzZcAfta40FyZJi6p9yPwFh_MHahimk0/view?usp=drive_link"
-  },
-  {
     "scrambledSentence": "gösterdi. Sahabiler, bağlılık peygamberimize",
     "type": "sentenceScramble",
     "correctSentence": "Sahabiler, peygamberimize bağlılık gösterdi.",

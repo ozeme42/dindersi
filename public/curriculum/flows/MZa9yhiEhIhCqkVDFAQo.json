@@ -1,0 +1,536 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Sizce cami ve mescitlerin sosyal hayata katkıları nelerdir?",
+    "thoughtStarter": "Mescitlerin sadece ibadet edilen yerler olmadığını, toplumsal hayatın da merkezi olduğunu düşünerek fikirlerinizi paylaşınız.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Mescit ve camilerin dini ve sosyal hayatımızdaki yerini kavrayabileceksiniz.",
+      "Mescit mimarisinin temel bölümlerini ve işlevlerini açıklayabileceksiniz.",
+      "İslam dünyasındaki kutsal mescitlerin önemini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Mescit",
+        "definition": ""
+      },
+      {
+        "concept": "Cami",
+        "definition": ""
+      },
+      {
+        "concept": "Minare",
+        "definition": ""
+      },
+      {
+        "concept": "Şerefe",
+        "definition": ""
+      },
+      {
+        "concept": "Kubbe",
+        "definition": ""
+      },
+      {
+        "concept": "Şadırvan",
+        "definition": ""
+      },
+      {
+        "concept": "Mihrap",
+        "definition": ""
+      },
+      {
+        "concept": "Minber",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "topicId": "MZa9yhiEhIhCqkVDFAQo",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Mescitler toplumsal hayatın merkezi olarak ibadet ve ilim yuvalarıdır.",
+    "scrambledSentence": "toplumsal Mescitler ve ibadet yuvalarıdır. ilim merkezi hayatın olarak",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "4. Allah'ın Evleri: Mescitler - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Mescit ve Camilerin Fonksiyonları"
+      },
+      {
+        "number": 2,
+        "title": "Mescit Mimarisinin Bölümleri"
+      },
+      {
+        "number": 3,
+        "title": "İslam Dünyasındaki Önemli Mescitler"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Mescit ve Camilerin Fonksiyonları",
+    "content": "<ul><li>Sözlükte secde edilen yer anlamına gelen <mark>mescit</mark> ibadet edilen mukaddes mekânlardır.</li><li>Toplayan ve bir araya getiren anlamına gelen <mark>cami</mark> ise genellikle büyük ibadet yerleridir.</li><li>Mescitler hem ibadet hem de eğitim merkezi olarak toplumsal hayatın merkezinde yer alır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-MZa9yhiEhIhCqkVDFAQo-10-1",
+        "question": "Aşağıdakilerden hangisi camilerin dış bölümlerinden biridir?",
+        "options": [
+          "Mihrap",
+          "Minber",
+          "Vaaz kürsüsü",
+          "Minare"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-MZa9yhiEhIhCqkVDFAQo-10-2",
+        "question": "Cami ve mescitlerde imamın cemaate namaz kıldırırken durduğu duvar nişine ne ad verilir?",
+        "options": [
+          "Mihrap",
+          "Şadırvan",
+          "Kubbe",
+          "Şerefe"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-MZa9yhiEhIhCqkVDFAQo-10-3",
+        "question": "Sözlükte 'secde edilen yer' anlamına gelen kavram aşağıdakilerden hangisidir?",
+        "options": [
+          "Minber",
+          "Mescit",
+          "Şerefe",
+          "Kubbe"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Mescit Mimarisinin Bölümleri",
+    "content": "<ul><li>Mescitlerin dışında <mark>minare</mark>, <mark>şerefe</mark>, <mark>kubbe</mark> ve <mark>şadırvan</mark> gibi mimari unsurlar bulunur.</li><li>Mescitlerin içinde ise <mark>mihrap</mark>, <mark>minber</mark> ve vaaz kürsüsü yer alır.</li><li>Mihrap imamın durduğu yönü, minber ise hutbe okunan yüksekçe yeri gösterir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Müslümanların ibadet yeri olan [1] kelimesi toplayan ve bir araya getiren anlamına gelir.\nCami avlularında bulunan ve abdest almaya yarayan su yapısına [2] denir.\nKâbe'nin yer aldığı geniş alana saygı gösterilmesi gereken yer anlamında [3] adı verilir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "cami",
+        "hint": "Toplayan ve bir araya getiren demektir."
+      },
+      {
+        "id": "2",
+        "targetWord": "şadırvan",
+        "hint": "Abdest alma yapısıdır."
+      },
+      {
+        "id": "3",
+        "targetWord": "Mescid-i Haram",
+        "hint": "Kâbe'nin bulunduğu mukaddes alan."
+      }
+    ],
+    "distractors": [
+      "minare",
+      "mihrap"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "İslam Dünyasındaki Önemli Mescitler",
+    "content": "<ul><li>Yeryüzünde inşa edilen ilk mescit olan <mark>Kâbe</mark> Mescid-i Haram'ın ortasında yer alır.</li><li>Hz. Muhammed'in inşa ettiği <mark>Mescid-i Nebi</mark> devlet ve eğitim merkezi olmuştur.</li><li>Müslümanların ilk kıblesi olan <mark>Mescid-i Aksâ</mark> Kudüs'te bulunan kutsal bir mabettir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-MZa9yhiEhIhCqkVDFAQo-14-1",
+        "question": "Cuma ve bayram namazlarında hutbe okumak için çıkılan merdivenli yer neresidir?",
+        "options": [
+          "Mihrap",
+          "Kubbe",
+          "Şadırvan",
+          "Minber"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-MZa9yhiEhIhCqkVDFAQo-14-2",
+        "question": "Müezzinin ezan okuduğu balkon benzeri bölüme ne denir?",
+        "options": [
+          "Şerefe",
+          "Minare",
+          "Kubbe",
+          "Mihrap"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-MZa9yhiEhIhCqkVDFAQo-14-3",
+        "question": "Aşağıdakilerden hangisi İslam dünyasındaki en önemli üç mescitten biri değildir?",
+        "options": [
+          "Mescid-i Haram",
+          "Ayasofya Camii",
+          "Mescid-i Nebi",
+          "Mescid-i Aksâ"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-MZa9yhiEhIhCqkVDFAQo-14-4",
+        "question": "Yeryüzünde inşa edilen ilk mescit aşağıdakilerden hangisidir?",
+        "options": [
+          "Mescid-i Nebi",
+          "Mescid-i Aksâ",
+          "Kâbe",
+          "Süleymaniye Camii"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-MZa9yhiEhIhCqkVDFAQo-14-5",
+        "question": "Cemaatle namaz kılmanın insanda hangi tutumu geliştirmesi beklenmez?",
+        "options": [
+          "Kardeşlik",
+          "Dayanışma",
+          "Empati",
+          "Bencillik"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Mescit",
+        "definition": "Sözlükte secde edilen yer anlamına gelen mescit, içerisinde ibadet edilen ve Müslümanların bir araya geldiği mukaddes mekânlardır."
+      },
+      {
+        "term": "Cami",
+        "definition": "Toplayan ve bir araya getiren demektir. Toplumumuzda genellikle büyük ibadet mekânları için bu isim kullanılmaktadır."
+      },
+      {
+        "term": "Minare",
+        "definition": "Müezzinin ezan okuduğu ve sela verdiği yüksek ve ince yapılı mimari unsurdur."
+      },
+      {
+        "term": "Şerefe",
+        "definition": "Minarenin etrafını çevreleyen, müezzinin ezan okumak için çıktığı balkon benzeri bölümdür."
+      },
+      {
+        "term": "Kubbe",
+        "definition": "Mescitlerin ve camilerin üzerini örten yarım küre biçimindeki mimari örtü sistemidir."
+      },
+      {
+        "term": "Şadırvan",
+        "definition": "Cami avlularında bulunan ve cemaatin ibadet öncesinde abdest almasını sağlayan su yapısıdır."
+      },
+      {
+        "term": "Mihrap",
+        "definition": "Kâbe yönünü gösteren ve imamın cemaate namaz kıldırırken durduğu duvar nişidir."
+      },
+      {
+        "term": "Minber",
+        "definition": "Cuma ve bayram namazlarında hutbe okumak için çıkılan merdivenli ve yüksekçe yerdir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mescit\"",
+        "scrambledWord": "ECMİTS",
+        "correctAnswer": "Mescit"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cami\"",
+        "scrambledWord": "MİCA",
+        "correctAnswer": "Cami"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Minare\"",
+        "scrambledWord": "İNAERM",
+        "correctAnswer": "Minare"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şerefe\"",
+        "scrambledWord": "ŞFREEE",
+        "correctAnswer": "Şerefe"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kubbe\"",
+        "scrambledWord": "KUBEB",
+        "correctAnswer": "Kubbe"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şadırvan\"",
+        "scrambledWord": "RIDAŞNVA",
+        "correctAnswer": "Şadırvan"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mihrap\"",
+        "scrambledWord": "İPRAMH",
+        "correctAnswer": "Mihrap"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Minber\"",
+        "scrambledWord": "MBNREİ",
+        "correctAnswer": "Minber"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "4. Allah'ın Evleri: Mescitler - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Mescit sözlükte 'secde edilen yer' anlamına gelir.",
+      "Cami ve mescitler ibadet, ilim ve toplumsal dayanışma merkezleridir.",
+      "Minare, şerefe, kubbe ve şadırvan caminin dış bölümleridir.",
+      "Mihrap ve minber caminin iç kısımlarında yer alır.",
+      "Mescid-i Haram, Mescid-i Nebi ve Mescid-i Aksâ İslam'ın en önemli mescitleridir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Mescit",
+        "definition": "Sözlükte secde edilen yer anlamına gelen mescit, içerisinde ibadet edilen ve Müslümanların bir araya geldiği mukaddes mekânlardır."
+      },
+      {
+        "concept": "Cami",
+        "definition": "Toplayan ve bir araya getiren demektir. Toplumumuzda genellikle büyük ibadet mekânları için bu isim kullanılmaktadır."
+      },
+      {
+        "concept": "Minare",
+        "definition": "Müezzinin ezan okuduğu ve sela verdiği yüksek ve ince yapılı mimari unsurdur."
+      },
+      {
+        "concept": "Şerefe",
+        "definition": "Minarenin etrafını çevreleyen, müezzinin ezan okumak için çıktığı balkon benzeri bölümdür."
+      },
+      {
+        "concept": "Kubbe",
+        "definition": "Mescitlerin ve camilerin üzerini örten yarım küre biçimindeki mimari örtü sistemidir."
+      },
+      {
+        "concept": "Şadırvan",
+        "definition": "Cami avlularında bulunan ve cemaatin ibadet öncesinde abdest almasını sağlayan su yapısıdır."
+      },
+      {
+        "concept": "Mihrap",
+        "definition": "Kâbe yönünü gösteren ve imamın cemaate namaz kıldırırken durduğu duvar nişidir."
+      },
+      {
+        "concept": "Minber",
+        "definition": "Cuma ve bayram namazlarında hutbe okumak için çıkılan merdivenli ve yüksekçe yerdir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 4. Allah'ın Evleri: Mescitler Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Mescitlerin mimari bölümleri ve kutsal mekânlar.",
+    "categories": [
+      {
+        "name": "Dış Bölümler",
+        "badge": "Mimari",
+        "color": "emerald",
+        "items": [
+          "Minare",
+          "Şerefe",
+          "Şadırvan"
+        ]
+      },
+      {
+        "name": "İç Bölümler",
+        "badge": "Mimari",
+        "color": "amber",
+        "items": [
+          "Mihrap",
+          "Minber",
+          "Kubbe"
+        ]
+      },
+      {
+        "name": "Kutsal Mescitler",
+        "badge": "Tarihi",
+        "color": "indigo",
+        "items": [
+          "Mescid-i Haram",
+          "Mescid-i Nebi",
+          "Mescid-i Aksâ"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Mescitler toplumsal hayatın önemli merkezleridir.",
+    "scrambledSentence": "Mescitler toplumsal hayatın merkezleridir. önemli",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Kâbe tüm Müslümanların kıblesidir.",
+    "scrambledSentence": "Müslümanların tüm Kâbe kıblesidir.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Cemaatle namaz kılmak faziletlidir.",
+    "scrambledSentence": "namaz Cemaatle faziletlidir. kılmak",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Mescitler sadece ibadet edilen değil aynı zamanda ilim öğrenilen yerlerdir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Minare camilerin içinde yer alan kubbe altındaki bölümdür.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Mescid-i Aksâ Müslümanların ilk kıblesidir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi caminin iç bölümleri arasında yer alır?",
+    "options": [
+      "Şadırvan",
+      "Şerefe",
+      "Mihrap",
+      "Minare"
+    ],
+    "correctAnswer": "Mihrap",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Hz. Muhammed'in hicretten sonra ashabıyla birlikte inşa ettiği mescit hangisidir?",
+    "options": [
+      "Mescid-i Aksâ",
+      "Mescid-i Haram",
+      "Ayasofya Camii",
+      "Mescid-i Nebi"
+    ],
+    "correctAnswer": "Mescid-i Nebi",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Cami avlularında abdest almak için bulunan su yapısı nedir?",
+    "options": [
+      "Şadırvan",
+      "Minber",
+      "Kubbe",
+      "Mihrap"
+    ],
+    "correctAnswer": "Şadırvan",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Sözlükte secde edilen yer anlamına gelen ___ ibadet edilen mukaddes mekânlardır.",
+    "options": [
+      "minare",
+      "mescit",
+      "şerefe",
+      "kubbe"
+    ],
+    "correctAnswer": "mescit",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Cuma ve bayram namazlarında hutbe okumak için çıkılan yüksekçe yere ___ denir.",
+    "options": [
+      "mihrap",
+      "şadırvan",
+      "minber",
+      "kubbe"
+    ],
+    "correctAnswer": "minber",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Müslümanların ilk kıblesi Kudüs'te bulunan ___ mescididir.",
+    "options": [
+      "Mescid-i Nebi",
+      "Mescid-i Haram",
+      "Kâbe",
+      "Mescid-i Aksâ"
+    ],
+    "correctAnswer": "Mescid-i Aksâ",
+    "isPublished": true
+  }
+]

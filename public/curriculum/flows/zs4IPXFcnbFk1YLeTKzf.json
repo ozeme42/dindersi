@@ -1,0 +1,536 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Haksızlığa uğradığınızda neler hissedersiniz ve bu durum adaletsizlikle nasıl ilişkilidir?",
+    "thoughtStarter": "Günlük hayatta karşılaştığınız haksızlıkları ve üzerinizdeki etkilerini arkadaşlarınızla paylaşınız.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Kul hakkı kavramını ve dinimizdeki önemini kavrayabileceksiniz.",
+      "Hak, adalet ve helalleşme kavramlarının toplumsal düzendeki yerini açıklayabileceksiniz.",
+      "Canlılara ve doğaya karşı sorumluluklarımızı kul hakkı bağlamında yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Hak",
+        "definition": ""
+      },
+      {
+        "concept": "Kul Hakkı",
+        "definition": ""
+      },
+      {
+        "concept": "Allah Hakkı",
+        "definition": ""
+      },
+      {
+        "concept": "Adalet",
+        "definition": ""
+      },
+      {
+        "concept": "Müflis",
+        "definition": ""
+      },
+      {
+        "concept": "Helalleşme",
+        "definition": ""
+      },
+      {
+        "concept": "Emanet",
+        "definition": ""
+      },
+      {
+        "concept": "Tövbe",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "topicId": "zs4IPXFcnbFk1YLeTKzf",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Kul hakkını gözetmek toplumsal huzurun ve adil bir düzenin temelidir.",
+    "scrambledSentence": "hakkını Kul ve bir temelidir. huzurun adil gözetmek toplumsal düzenin",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "4. Kul Hakkını Gözetmek  - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "İslam'da Hak Anlayışı ve Kul Hakkı"
+      },
+      {
+        "number": 2,
+        "title": "Adalet ve Müflis Gerçeği"
+      },
+      {
+        "number": 3,
+        "title": "Çevre, Hayvanlar ve Helalleşme"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "İslam'da Hak Anlayışı ve Kul Hakkı",
+    "content": "<ul><li>İslam düşüncesinde haklar <mark>Allah Hakkı</mark> ve <mark>Kul Hakkı</mark> olmak üzere ikiye ayrılır.</li><li>Kul hakkı insanların malına, canına ve onuruna zarar vermeme yükümlülüğüdür.</li><li>Peygamber Efendimiz hak konusunda son derece titiz davranmış ve vefatından önce bile helallik istemiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-zs4IPXFcnbFk1YLeTKzf-10-1",
+        "question": "Aşağıdakilerden hangisi kul hakkı kapsamında değerlendirilir?",
+        "options": [
+          "Hile yapmak, iftira atmak ve çevreyi kirletmek",
+          "Zamanında ibadetleri yerine getirmek",
+          "Nafaka ödevlerini aksatmamak",
+          "Sadece nafile oruç tutmak"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-zs4IPXFcnbFk1YLeTKzf-10-2",
+        "question": "Dinimizdeki 'müflis' tanımı kıyamet günü için neyi ifade eder?",
+        "options": [
+          "Dünyada hiç malı mülkü kalmamış fakir insanı",
+          "İbadet sevapları tükenip başkasının günahını yüklenen kişiyi",
+          "Ticarette iflas etmiş dürüst esnafı",
+          "Zekât vermeyi unutmuş olan Müslümanı"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-zs4IPXFcnbFk1YLeTKzf-10-3",
+        "question": "Kul hakkından kurtulmak için yapılması gereken doğru sıralama hangisidir?",
+        "options": [
+          "Sadece içtenlikle üzüntü duymak yeterlidir",
+          "Hakkına girilen kişiye haber vermeden sadaka vermek",
+          "Allah'a tövbe etmek ve hak sahibiyle helalleşmek",
+          "Sadece dua edip af dilemek"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Adalet ve Müflis Gerçeği",
+    "content": "<ul><li>Adalet <mark>her şeyi yerli yerine koymak</mark> ve hak sahibine hakkını vermektir.</li><li>Kıyamet gününde ibadetleri tükenen ve başkalarının günahını yüklenen kişiye <mark>Müflis</mark> denir.</li><li>Hile yapmak, yalan söylemek ve dedikodu etmek gibi davranışlar doğrudan kul hakkına girer.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "İslam kültüründe insanın diğer insanlarla olan ilişkilerini düzenleyen temel ilkeye [1] denir.\nDünyada işlediği haksızlıklar yüzünden ahirette sevaplarını kaybeden kişiye [2] adı verilir.\nKul hakkı borcundan kurtulmak için hem tövbe edilmeli hem de [3] yapılmalıdır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Kul Hakkı",
+        "hint": "İnsanın diğer insanlarla olan hukukudur."
+      },
+      {
+        "id": "2",
+        "targetWord": "Müflis",
+        "hint": "Ahirette sevapları tükenen kimsedir."
+      },
+      {
+        "id": "3",
+        "targetWord": "Helalleşme",
+        "hint": "Hak sahibinden rıza ve af dilemektir."
+      }
+    ],
+    "distractors": [
+      "Adalet",
+      "Emanet"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Çevre, Hayvanlar ve Helalleşme",
+    "content": "<ul><li>Hayvanlar ve doğa bize Allah'ın birer <mark>Emanet</mark>idir ve üzerimizde hakları vardır.</li><li>Kul hakkından kurtulmak için hem Allah'a <mark>Tövbe</mark> edilmeli hem de hak sahibiyle <mark>Helalleşme</mark> yapılmalıdır.</li><li>Kul hakkına önem verilen toplumlarda can ve mal güvenliği ile huzur hâkim olur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-zs4IPXFcnbFk1YLeTKzf-14-1",
+        "question": "Aşağıdakilerden hangisi adalet kavramının tanımıdır?",
+        "options": [
+          "Her şeyi yerli yerine koymak ve hak sahibine hakkını vermek",
+          "Sadece kendi haklarını korumak ve gözetmek",
+          "Toplum kurallarına uymadan yaşamak",
+          "İnsanlar arasında ayrım yapmak"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-zs4IPXFcnbFk1YLeTKzf-14-2",
+        "question": "Hayvanların insan üzerindeki hakları ne olarak kabul edilir?",
+        "options": [
+          "Hiçbir önemi olmayan sıradan detaylar",
+          "Allah tarafından verilmiş birer emanet",
+          "Sadece sahipli hayvanları ilgilendiren durumlar",
+          "Geçici ve önemsiz kurallar"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-zs4IPXFcnbFk1YLeTKzf-14-3",
+        "question": "Peygamber Efendimizin Muâz bin Cebel ile yolculuğunda açıkladığı hak ilişkisi aşağıdakilerden hangisidir?",
+        "options": [
+          "Sadece komşuların birbirine olan borçları",
+          "Devlet ile vatandaş arasındaki vergiler",
+          "Allah'ın kullar üzerindeki hakkı ve kulların Allah üzerindeki hakkı",
+          "Ticarette uyulması gereken kurallar"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-zs4IPXFcnbFk1YLeTKzf-14-4",
+        "question": "Kul hakkına önem verilmeyen bir toplumda aşağıdakilerden hangisinin görülmesi beklenir?",
+        "options": [
+          "Sevgi ve saygının artması",
+          "Can ve mal güvenliğinin en üst düzeyde olması",
+          "Birlik ve beraberliğin güçlenmesi",
+          "Korku, endişe ve güven ortamının kaybolması"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-zs4IPXFcnbFk1YLeTKzf-14-5",
+        "question": "Aşağıdakilerden hangisi sokak ve çevre adabı açısından kul hakkına girer?",
+        "options": [
+          "Çevreyi kirletmek ve trafik kurallarını çiğnemek",
+          "Yol kenarında kimseyi rahatsız etmemek",
+          "Ağaçları korumak ve sulamak",
+          "Selam verenin selamını almak"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Hak",
+        "definition": "Hak kelimesi gerçekte bir varlığı bulunan şey anlamına gelir. Terim olarak ise dinin ve hukuk düzeninin şahıslara tanıdığı yetki ve menfaatleri ifade eder."
+      },
+      {
+        "term": "Kul Hakkı",
+        "definition": "İnsanın diğer insanlarla olan hukukunu, birbirlerinin malına, canına ve onuruna zarar vermeme yükümlülüğünü ifade eden temel ahlaki ilkedir."
+      },
+      {
+        "term": "Allah Hakkı",
+        "definition": "Allah’ın insan üzerindeki haklarını ve kulların O'na karşı yerine getirmesi gereken ibadet yükümlülüklerini kapsayan ilahi emirlerdir."
+      },
+      {
+        "term": "Adalet",
+        "definition": "Her şeyi yerli yerine koymayı, hak sahibine hakkını vermeyi, dengeli bir tavra sahip olmayı ve hayatın her alanında ölçülü davranmayı ifade eder."
+      },
+      {
+        "term": "Müflis",
+        "definition": "Dünyada işlediği haksızlıklar ve kul hakları yüzünden kıyamet gününde kıldığı namaz ve ibadetlerin sevapları tükenen ve mağdurların günahları yüklenen kimsedir."
+      },
+      {
+        "term": "Helalleşme",
+        "definition": "İşlenen bir haksızlık sonrasında hakkına girdiği kişiden de helallik alarak af dilemek, rızasını sağlamak ve aradaki borcu ortadan kaldırmak demektir."
+      },
+      {
+        "term": "Emanet",
+        "definition": "Yüce Allah tarafından insana verilmiş olan, hayvanlar ve doğa dahil bütün varlıkların gözetilmesi gereken sorumluluk alanıdır."
+      },
+      {
+        "term": "Tövbe",
+        "definition": "İşlenen günahlardan pişmanlığımızı dile getirerek Allah'tan bağışlanma dilemek ve kul haklarında ayrıca hak sahibinden özür dileyerek helallik almaktır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hak\"",
+        "scrambledWord": "KHA",
+        "correctAnswer": "Hak"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kul Hakkı\"",
+        "scrambledWord": "LUK AHIKK",
+        "correctAnswer": "Kul Hakkı"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Allah Hakkı\"",
+        "scrambledWord": "LHALA HKAIK",
+        "correctAnswer": "Allah Hakkı"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Adalet\"",
+        "scrambledWord": "DLATAE",
+        "correctAnswer": "Adalet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Müflis\"",
+        "scrambledWord": "MİFSÜL",
+        "correctAnswer": "Müflis"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Helalleşme\"",
+        "scrambledWord": "EŞLHAEELLM",
+        "correctAnswer": "Helalleşme"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Emanet\"",
+        "scrambledWord": "ENATEM",
+        "correctAnswer": "Emanet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tövbe\"",
+        "scrambledWord": "TVÖEB",
+        "correctAnswer": "Tövbe"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "4. Kul Hakkını Gözetmek  - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Kul hakkı, başkalarının malına, canına ve onuruna zarar vermeme yükümlülüğüdür.",
+      "İslam'da haklar Allah hakları ve kul hakları olarak ikiye ayrılır.",
+      "Haksızlık yapan kimse hem Allah'tan af dilemeli hem de hak sahibiyle helalleşmelidir.",
+      "Hayvanlar ve doğa Allah'ın bize emanetidir, onlara zarar vermek kul hakkıdır.",
+      "Kul hakkına riayet edilen toplumlarda huzur, güven ve kardeşlik bağı güçlenir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Hak",
+        "definition": "Hak kelimesi gerçekte bir varlığı bulunan şey anlamına gelir. Terim olarak ise dinin ve hukuk düzeninin şahıslara tanıdığı yetki ve menfaatleri ifade eder."
+      },
+      {
+        "concept": "Kul Hakkı",
+        "definition": "İnsanın diğer insanlarla olan hukukunu, birbirlerinin malına, canına ve onuruna zarar vermeme yükümlülüğünü ifade eden temel ahlaki ilkedir."
+      },
+      {
+        "concept": "Allah Hakkı",
+        "definition": "Allah’ın insan üzerindeki haklarını ve kulların O'na karşı yerine getirmesi gereken ibadet yükümlülüklerini kapsayan ilahi emirlerdir."
+      },
+      {
+        "concept": "Adalet",
+        "definition": "Her şeyi yerli yerine koymayı, hak sahibine hakkını vermeyi, dengeli bir tavra sahip olmayı ve hayatın her alanında ölçülü davranmayı ifade eder."
+      },
+      {
+        "concept": "Müflis",
+        "definition": "Dünyada işlediği haksızlıklar ve kul hakları yüzünden kıyamet gününde kıldığı namaz ve ibadetlerin sevapları tükenen ve mağdurların günahları yüklenen kimsedir."
+      },
+      {
+        "concept": "Helalleşme",
+        "definition": "İşlenen bir haksızlık sonrasında hakkına girdiği kişiden de helallik alarak af dilemek, rızasını sağlamak ve aradaki borcu ortadan kaldırmak demektir."
+      },
+      {
+        "concept": "Emanet",
+        "definition": "Yüce Allah tarafından insana verilmiş olan, hayvanlar ve doğa dahil bütün varlıkların gözetilmesi gereken sorumluluk alanıdır."
+      },
+      {
+        "concept": "Tövbe",
+        "definition": "İşlenen günahlardan pişmanlığımızı dile getirerek Allah'tan bağışlanma dilemek ve kul haklarında ayrıca hak sahibinden özür dileyerek helallik almaktır."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 4. Kul Hakkını Gözetmek Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Kul hakkı ve ilişkili kavramların sınıflandırılması.",
+    "categories": [
+      {
+        "name": "Temel Hak Kavramları",
+        "badge": "Hukuk",
+        "color": "emerald",
+        "items": [
+          "Hak",
+          "Kul Hakkı",
+          "Allah Hakkı"
+        ]
+      },
+      {
+        "name": "Ahlaki Değerler",
+        "badge": "Ahlak",
+        "color": "amber",
+        "items": [
+          "Adalet",
+          "Emanet",
+          "Helalleşme"
+        ]
+      },
+      {
+        "name": "Sonuç ve Durumlar",
+        "badge": "Ahiret",
+        "color": "indigo",
+        "items": [
+          "Müflis",
+          "Tövbe",
+          "Huzur"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Kul hakkını gözetmek toplumsal huzuru sağlar.",
+    "scrambledSentence": "huzuru hakkını Kul sağlar. gözetmek toplumsal",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Adalet her şeyi yerli yerine koymaktır.",
+    "scrambledSentence": "yerli yerine her koymaktır. Adalet şeyi",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Hayvanlar bize Yüce Allah'ın emanetidir.",
+    "scrambledSentence": "bize emanetidir. Hayvanlar Yüce Allah'ın",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Kul hakkı sadece insanları değil, hayvanları ve doğayı da kapsar.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "İşlenen kul hakkından kurtulmak için sadece Allah'tan af dilemek yeterlidir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Adil bir Müslüman hayatının her alanında başkalarına zarar vermekten kaçınır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi kul hakkı ihlallerinden biri değildir?",
+    "options": [
+      "İftira atmak",
+      "Hırsızlık yapmak",
+      "Dedikodu yapmak",
+      "Hastaları ziyaret etmek"
+    ],
+    "correctAnswer": "Hastaları ziyaret etmek",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Kıyamet gününde ibadetleri bittiği için başkasının günahını yüklenen kişiye ne denir?",
+    "options": [
+      "Müflis",
+      "Adil",
+      "Emanetçi",
+      "Tövbekâr"
+    ],
+    "correctAnswer": "Müflis",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Aşağıdakilerden hangisi kul hakkına önem verilen bir toplumun özelliklerindendir?",
+    "options": [
+      "Korku ve endişenin yaygın olması",
+      "Can ve mal güvenliğinin bulunması",
+      "Sevgi ve güvenin ortadan kalkması",
+      "İnsanların kendilerini değersiz hissetmesi"
+    ],
+    "correctAnswer": "Can ve mal güvenliğinin bulunması",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "İnsanın diğer insanlarla olan hukukuna ___ denir.",
+    "options": [
+      "allah hakkı",
+      "amel",
+      "kul hakkı",
+      "ibadet"
+    ],
+    "correctAnswer": "kul hakkı",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Hak sahibine hakkını vermeye ve dengeli olmaya ___ denir.",
+    "options": [
+      "israf",
+      "zulüm",
+      "hile",
+      "adalet"
+    ],
+    "correctAnswer": "adalet",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Haksızlık yapılan kişiden af dilemeye ve rızasını almaya ___ denir.",
+    "options": [
+      "helalleşme",
+      "küsme",
+      "inkâr",
+      "unutma"
+    ],
+    "correctAnswer": "helalleşme",
+    "isPublished": true
+  }
+]

@@ -43,11 +43,6 @@
     "isPublished": true
   },
   {
-    "type": "pdfSlide",
-    "title": "PDF / Sunu Slaytı",
-    "pdfUrl": "https://drive.google.com/file/d/1vHnyzZOVBKFHCVyK1l0hLrWDVpw-JmO-/view?usp=drive_link"
-  },
-  {
     "isPublished": true,
     "scrambledSentence": "Birlikte duygularını iftar paylaşma etmek, ve dayanışma güçlendirir.",
     "type": "sentenceScramble",

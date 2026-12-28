@@ -1,0 +1,536 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Aldığımız her nefes ve sahip olduğumuz nimetler için neden teşekkür etmeliyiz?",
+    "thoughtStarter": "Günlük hayatımızda çevremizdeki güzellikleri fark edip teşekkür etmenin önemini arkadaşlarınızla konuşunuz.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Şükür kavramının anlamını ve önemini kavrayabileceksiniz.",
+      "Nimetler ile şükür arasındaki ilişkiyi açıklayabileceksiniz.",
+      "İnsanlara teşekkür etmek ile Allah'a şükretmek arasındaki bağı yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Şükür",
+        "definition": ""
+      },
+      {
+        "concept": "İnfak",
+        "definition": ""
+      },
+      {
+        "concept": "Sadaka",
+        "definition": ""
+      },
+      {
+        "concept": "Nankörlük",
+        "definition": ""
+      },
+      {
+        "concept": "Kulluk Bilinci",
+        "definition": ""
+      },
+      {
+        "concept": "Fıtrat",
+        "definition": ""
+      },
+      {
+        "concept": "Sabır",
+        "definition": ""
+      },
+      {
+        "concept": "Hamd",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "topicId": "2MI7xBeB4PAo1dsXVCAL",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Yüce Allah’ın bizlere verdiği sayısız nimete karşılık şükretmek ahlaki bir görevdir.",
+    "scrambledSentence": "ahlaki şükretmek bizlere görevdir. karşılık verdiği Allah’ın bir Yüce nimete sayısız",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3. Nimetlerin Kadrini Bilmek: Şükür - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Şükür Nedir?"
+      },
+      {
+        "number": 2,
+        "title": "Nimet ve İmtihan"
+      },
+      {
+        "number": 3,
+        "title": "İnsanlara Teşekkür ve Sabır"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Şükür Nedir?",
+    "content": "<ul><li>Şükür, <mark>Allah</mark>'ın verdiği sayısız nimetin O'nun sonsuz iyiliğinin sonucu olduğunu fark etmektir.</li><li>Müslüman, Rabbine kalp, dil ve beden ile <mark>teşekkür</mark> eder.</li><li>Namaz, oruç ve zekât gibi ibadetler Allah'a şükretmenin en güzel yollarıdır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-2MI7xBeB4PAo1dsXVCAL-10-1",
+        "question": "Aşağıdakilerden hangisi şükrün tanımında yer almaz?",
+        "options": [
+          "Nimetleri inkar etmek",
+          "Kalp ile fark etmek",
+          "Dil ile teşekkür etmek",
+          "Beden ile ibadet etmek"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-2MI7xBeB4PAo1dsXVCAL-10-2",
+        "question": "Kur'an-ı Kerim'de hangi peygamber için 'O, çok şükreden bir kul idi' denilmiştir?",
+        "options": [
+          "Hz. Âdem",
+          "Hz. Nuh",
+          "Hz. Yusuf",
+          "Hz. Musa"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-2MI7xBeB4PAo1dsXVCAL-10-3",
+        "question": "Hadise göre insanlara teşekkür etmeyen kimse hakkında ne söylenmiştir?",
+        "options": [
+          "Sevap kazanamaz",
+          "Cömert sayılmaz",
+          "Allah'a da şükretmez",
+          "Sabırlı olamaz"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Nimet ve İmtihan",
+    "content": "<ul><li>Yüce Allah’ın insana verdiği bütün nimetler birer <mark>imtihan</mark> vesilesidir.</li><li>Kim nimete şükrederse kendi iyiliği için yapmış olur, nankörlük eden ise kendine zarar verir.</li><li>Nimeti vereni hatırlamak nimeti <mark>bereketlendirir</mark>.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Şükür, Allah’ın verdiği sayısız nimetin O’nun sonsuz iyiliğinin sonucu olduğunu fark ederek [1] ile teşekkür etmektir.\nYüce Allah’ın insana verdiği bütün nimetler birer [2] vesilesidir.\nPeygamber Efendimiz, belaya sabretmenin de nimete şükretmenin de mümine [3] kazandırdığını bildirir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "kalp, dil ve beden",
+        "hint": "Teşekkür edilen organlar ve yönler"
+      },
+      {
+        "id": "2",
+        "targetWord": "imtihan",
+        "hint": "Deneme veya sınav anlamında"
+      },
+      {
+        "id": "3",
+        "targetWord": "sevap",
+        "hint": "Mükafat karşılığı manevi kazanç"
+      }
+    ],
+    "distractors": [
+      "nankörlük",
+      "israf"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "İnsanlara Teşekkür ve Sabır",
+    "content": "<ul><li>İnsanlara teşekkür etmeyen, <mark>Allah</mark>'a da şükretmez.</li><li>Mümin sevindirici bir işle karşılaşınca şükder, üzücü bir işle karşılaşınca <mark>sabreder</mark>.</li><li>Şükür ve sabır müminin hayatına anlam katan temel erdemlerdir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-2MI7xBeB4PAo1dsXVCAL-14-1",
+        "question": "Aşağıdaki ibadetlerden hangisi şükür ifadesi olarak doğrudan belirtilmiştir?",
+        "options": [
+          "Namaz ve oruç",
+          "Ticaret yapmak",
+          "Seyahat etmek",
+          "Uyumak"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-2MI7xBeB4PAo1dsXVCAL-14-2",
+        "question": "İbrahim suresi 7. ayete göre şükredenlere Yüce Allah ne yapacağını belirtmektedir?",
+        "options": [
+          "Onları unutacağını",
+          "Nimetlerini artıracağını",
+          "Cezalandıracağını",
+          "Yalnız bırakacağını"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-2MI7xBeB4PAo1dsXVCAL-14-3",
+        "question": "Hz. Peygamber'in uzun uzun ibadet etmesinin sebebi sorulduğunda verdiği cevap nedir?",
+        "options": [
+          "Ben cenneti hak etmek istiyorum",
+          "Ben insanlara örnek olmalıyım",
+          "Ben Allah'a şükreden bir kul olmayayım mı?",
+          "Ben sıkıntılardan kurtulmak istiyorum"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-2MI7xBeB4PAo1dsXVCAL-14-4",
+        "question": "Müslümanın nimetlere karşı gösterdiği güzel sözler arasında hangisi yer alır?",
+        "options": [
+          "Eyvah",
+          "Keşke",
+          "Bilemiyorum",
+          "Elhamdülillah"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-2MI7xBeB4PAo1dsXVCAL-14-5",
+        "question": "Aşağıdakilerden hangisi nimete karşı nankörlük anlamına gelir?",
+        "options": [
+          "Nimetin asıl sahibini unutmak",
+          "Nimetleri paylaşmak",
+          "İhtiyaç sahiplerine yardım etmek",
+          "Dua etmek"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Şükür",
+        "definition": "Allah’ın verdiği sayısız nimetin O’nun sonsuz iyiliğinin sonucu olduğunu fark ederek kalp, dil ve beden ile teşekkür etmektir."
+      },
+      {
+        "term": "İnfak",
+        "definition": "Müslümanın Allah’ın rızasını kazanmak için servetinden ihtiyaç sahiplerine harcamada bulunması ve yardımlaşmasıdır."
+      },
+      {
+        "term": "Sadaka",
+        "definition": "Allah’ın sevgisini kazanmak amacıyla yapılan her türlü maddi ve manevi iyilik, yardım ve güzel davranıştır."
+      },
+      {
+        "term": "Nankörlük",
+        "definition": "Yüce Allah’ın verdiği nimetlerin asıl sahibini unutmak ve yapılan iyiliklerin kıymetini bilmeyerek inkâr etmektir."
+      },
+      {
+        "term": "Kulluk Bilinci",
+        "definition": "İnsanın kendisini yaratan ve yaşatan Rabbine karşı sorumluluklarının farkında olması ve O'na boyun eğmesidir."
+      },
+      {
+        "term": "Fıtrat",
+        "definition": "İnsanın doğuştan sahip olduğu saf, temiz yaratılış özellikleri ve hakikati kabul etme eğilimidir."
+      },
+      {
+        "term": "Sabır",
+        "definition": "İnsanın başına gelen sıkıntılar karşısında sızlanmadan direnmesi ve Allah’ın rızasını gözetmesidir."
+      },
+      {
+        "term": "Hamd",
+        "definition": "Bütün övgülerin ve şükrün yalnızca Yüce Allah’a mahsus olduğunu bilerek O’nu yüceltmektir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şükür\"",
+        "scrambledWord": "ÜKRŞÜ",
+        "correctAnswer": "Şükür"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İnfak\"",
+        "scrambledWord": "İKFNA",
+        "correctAnswer": "İnfak"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sadaka\"",
+        "scrambledWord": "SKDAAA",
+        "correctAnswer": "Sadaka"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Nankörlük\"",
+        "scrambledWord": "NNÖLKAÜKR",
+        "correctAnswer": "Nankörlük"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kulluk Bilinci\"",
+        "scrambledWord": "KULLKU BİNCLİİ",
+        "correctAnswer": "Kulluk Bilinci"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Fıtrat\"",
+        "scrambledWord": "TRIATF",
+        "correctAnswer": "Fıtrat"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sabır\"",
+        "scrambledWord": "RSABI",
+        "correctAnswer": "Sabır"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hamd\"",
+        "scrambledWord": "ADMH",
+        "correctAnswer": "Hamd"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "3. Nimetlerin Kadrini Bilmek: Şükür - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Şükür, Allah'ın verdiği nimetler için kalp, dil ve beden ile teşekkür etmektir.",
+      "Allah'a şükretmenin en temel yollarından biri de O'na ibadet etmektir.",
+      "Yüce Allah nimetlere şükredenlerin nimetlerini artıracağını müjdelemiştir.",
+      "İnsanlara teşekkür etmeyen kimse Allah'a da şükretmiş sayılmaz.",
+      "Mümin sevinçte şükreder, sıkıntıda ise sabreder."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Şükür",
+        "definition": "Allah’ın verdiği sayısız nimetin O’nun sonsuz iyiliğinin sonucu olduğunu fark ederek kalp, dil ve beden ile teşekkür etmektir."
+      },
+      {
+        "concept": "İnfak",
+        "definition": "Müslümanın Allah’ın rızasını kazanmak için servetinden ihtiyaç sahiplerine harcamada bulunması ve yardımlaşmasıdır."
+      },
+      {
+        "concept": "Sadaka",
+        "definition": "Allah’ın sevgisini kazanmak amacıyla yapılan her türlü maddi ve manevi iyilik, yardım ve güzel davranıştır."
+      },
+      {
+        "concept": "Nankörlük",
+        "definition": "Yüce Allah’ın verdiği nimetlerin asıl sahibini unutmak ve yapılan iyiliklerin kıymetini bilmeyerek inkâr etmektir."
+      },
+      {
+        "concept": "Kulluk Bilinci",
+        "definition": "İnsanın kendisini yaratan ve yaşatan Rabbine karşı sorumluluklarının farkında olması ve O'na boyun eğmesidir."
+      },
+      {
+        "concept": "Fıtrat",
+        "definition": "İnsanın doğuştan sahip olduğu saf, temiz yaratılış özellikleri ve hakikati kabul etme eğilimidir."
+      },
+      {
+        "concept": "Sabır",
+        "definition": "İnsanın başına gelen sıkıntılar karşısında sızlanmadan direnmesi ve Allah’ın rızasını gözetmesidir."
+      },
+      {
+        "concept": "Hamd",
+        "definition": "Bütün övgülerin ve şükrün yalnızca Yüce Allah’a mahsus olduğunu bilerek O’nu yüceltmektir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 3. Nimetlerin Kadrini Bilmek: Şükür Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Şükrün çeşitleri ve hayatımızdaki yansımaları:",
+    "categories": [
+      {
+        "name": "Şükür Türleri",
+        "badge": "Yöntem",
+        "color": "emerald",
+        "items": [
+          "Kalp ile şükür",
+          "Dil ile şükür",
+          "Beden ile şükür"
+        ]
+      },
+      {
+        "name": "Yardımlaşma İbadetleri",
+        "badge": "Uygulama",
+        "color": "amber",
+        "items": [
+          "Zekât",
+          "Sadaka",
+          "İnfak"
+        ]
+      },
+      {
+        "name": "Müminin Tavırları",
+        "badge": "Ahlak",
+        "color": "indigo",
+        "items": [
+          "Şükür",
+          "Sabır",
+          "Teşekkür"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Şükür Allah'ın nimetlerine teşekkür etmektir.",
+    "scrambledSentence": "Allah'ın nimetlerine etmektir. Şükür teşekkür",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Kim şükrederse kendi iyiliği içindir.",
+    "scrambledSentence": "Kim kendi şükrederse içindir. iyiliği",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Sabır ve şükür mümine sevap kazandırır.",
+    "scrambledSentence": "şükür sevap Sabır ve mümine kazandırır.",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Şükür sadece dil ile yapılan bir teşekkürden ibarettir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Yüce Allah şükredenlerin nimetlerini artıracağını belirtmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "İnsanlara teşekkür etmek ile Allah'a şükretmek arasında güçlü bir bağ vardır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi şükrün boyutlarından biri değildir?",
+    "options": [
+      "Kalp",
+      "Dil",
+      "Beden",
+      "Mal"
+    ],
+    "correctAnswer": "Mal",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Neml suresi 40. ayete göre şükreden kişi kimin için şükretmiş olur?",
+    "options": [
+      "Kendi iyiliği için",
+      "Peygamber için",
+      "Melekler için",
+      "Toplum için"
+    ],
+    "correctAnswer": "Kendi iyiliği için",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Hz. Peygamber hangi iki kavramı müminin iki kanadı olarak özetlemiştir?",
+    "options": [
+      "Zenginlik ve fakirlik",
+      "Sabır ve şükür",
+      "İlim ve irfan",
+      "Adalet ve merhamet"
+    ],
+    "correctAnswer": "Sabır ve şükür",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Şükür, Allah’ın verdiği sayısız nimete ___ ile teşekkür etmektir.",
+    "options": [
+      "sadece dil",
+      "sadece mal",
+      "kalp, dil ve beden",
+      "sadece düşünce"
+    ],
+    "correctAnswer": "kalp, dil ve beden",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "İnsanlara teşekkür etmeyen, ___ da şükretmez.",
+    "options": [
+      "kimseye",
+      "hiç kimseye",
+      "dostuna",
+      "Allah'a"
+    ],
+    "correctAnswer": "Allah'a",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Sevindirici bir işle karşılaşınca mümin ___ eder.",
+    "options": [
+      "şükür",
+      "isyan",
+      "sabır",
+      "inkar"
+    ],
+    "correctAnswer": "şükür",
+    "isPublished": true
+  }
+]

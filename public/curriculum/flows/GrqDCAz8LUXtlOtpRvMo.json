@@ -1,0 +1,536 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Allah'ın (cc) en çok geçen güzel isimlerinden olan Aziz, Rahman ve Selam kelimelerinin günlük hayatımızdaki anlamlarını hiç düşündünüz mü?",
+    "thoughtStarter": "Gelin, Yüce Allah'ın güzel isimlerini ve bu isimlerin hayatımıza kattığı değerleri birlikte keşfedelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Esmayıhüsnanın ne anlama geldiğini kavrayabileceksiniz.",
+      "el-Azîz, er-Rahmân ve es-Selâm isimlerinin anlamlarını açıklayabileceksiniz.",
+      "Allah'ın güzel isimlerinin günlük yaşantımıza yansımalarını yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Esmayıhüsna",
+        "definition": ""
+      },
+      {
+        "concept": "el-Azîz",
+        "definition": ""
+      },
+      {
+        "concept": "er-Rahmân",
+        "definition": ""
+      },
+      {
+        "concept": "es-Selâm",
+        "definition": ""
+      },
+      {
+        "concept": "İzzet",
+        "definition": ""
+      },
+      {
+        "concept": "Rahmet",
+        "definition": ""
+      },
+      {
+        "concept": "Selamet",
+        "definition": ""
+      },
+      {
+        "concept": "İstiğfar",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "unitId": "UM2YATBjYF5hbUEWjtyI",
+    "topicId": "GrqDCAz8LUXtlOtpRvMo",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Yüce Allah'ın güzel isimleri olan Esmayıhüsna O'nun sıfatlarını en güzel şekilde tanıtır.",
+    "scrambledSentence": "olan isimleri güzel Esmayıhüsna Allah'ın sıfatlarını Yüce güzel en tanıtır. O'nun şekilde",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "5. Esmayıhüsnayı Tanıyorum - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "el-Azîz İsmi ve Anlamı"
+      },
+      {
+        "number": 2,
+        "title": "er-Rahmân İsmi ve Anlamı"
+      },
+      {
+        "number": 3,
+        "title": "es-Selâm İsmi ve Anlamı"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "el-Azîz İsmi ve Anlamı",
+    "content": "<ul><li>Aziz kelimesi eşi benzeri olmayan, karşı konulamaz güç ve yenilmezlik anlamlarına gelir (<mark>el-Azîz</mark>).</li><li>Yüce Allah mülkü dilediğine verir ve dilediğini aziz eder.</li><li>Bu ismin bilincindeki bir Müslüman iyilik ve güzellikleri yalnızca Allah'tan ister.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-GrqDCAz8LUXtlOtpRvMo-10-1",
+        "question": "Eşi ve benzeri bulunmayacak kadar değerli, yenilmez anlamına gelen Esmayıhüsna hangisidir?",
+        "options": [
+          "er-Rahmân",
+          "es-Selâm",
+          "el-Azîz",
+          "İstiğfar"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-GrqDCAz8LUXtlOtpRvMo-10-2",
+        "question": "Dünyada ayrım yapmaksızın tüm varlıklara nimet veren ilahi isim hangisidir?",
+        "options": [
+          "el-Azîz",
+          "es-Selâm",
+          "İzzet",
+          "er-Rahmân"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-GrqDCAz8LUXtlOtpRvMo-10-3",
+        "question": "Yaratılmışlara özgü kusurlardan uzak olan ve kullarına güven veren isim hangisidir?",
+        "options": [
+          "es-Selâm",
+          "er-Rahmân",
+          "el-Azîz",
+          "Rahmet"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "er-Rahmân İsmi ve Anlamı",
+    "content": "<ul><li>Rahman kelimesi her varlığa merhamet eden ve sonsuz şefkat gösteren demektir (<mark>er-Rahmân</mark>).</li><li>Allah dünyada mümin veya kâfir ayrımı yapmaksızın bütün varlıklara nimet verir.</li><li>Bu bilince sahip Müslümanlar çevresindeki canlılara merhametle yaklaşır ve yardım eder.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Yüce Allah'ın güzel isimleri [1] olarak adlandırılır.\nKâinatta karşı konulamaz güç sahibi olan isim [2] olarak bilinir.\nBütün canlılara merhamet eden ve sürekli nimet veren ise [3] ismidir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Esmayıhüsna",
+        "hint": "Allah'ın güzel isimleri"
+      },
+      {
+        "id": "2",
+        "targetWord": "el-Azîz",
+        "hint": "Mutlak güç sahibi"
+      },
+      {
+        "id": "3",
+        "targetWord": "er-Rahmân",
+        "hint": "Sonsuz merhamet sahibi"
+      }
+    ],
+    "distractors": [
+      "es-Selâm",
+      "İstiğfar"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "es-Selâm İsmi ve Anlamı",
+    "content": "<ul><li>Selam kelimesi her türlü kusurdan uzak, esenlik ve güven veren anlamındadır (<mark>es-Selâm</mark>).</li><li>Allah insanları karanlıklardan aydınlığa ve selamet yollarına iletir.</li><li>Müslümanlar aralarındaki selamlaşmayı yayarak güvenilir birer insan olmaya çalışır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-GrqDCAz8LUXtlOtpRvMo-14-1",
+        "question": "Aşağıdakilerden hangisi Esmayıhüsna tanımıdır?",
+        "options": [
+          "Kuran surelerinin adları",
+          "Peygamberlerin sıfatları",
+          "Yüce Allah'ın güzel isimleri",
+          "İbadet şekilleri"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-GrqDCAz8LUXtlOtpRvMo-14-2",
+        "question": "el-Azîz ismi hangi anlamı ifade eder?",
+        "options": [
+          "Kusursuz esenlik veren",
+          "Sonsuz merhamet eden",
+          "Bağışlanma dileği",
+          "Yenilmez güç ve şeref sahibi"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-GrqDCAz8LUXtlOtpRvMo-14-3",
+        "question": "er-Rahmân isminin özelliği aşağıdakilerden hangisidir?",
+        "options": [
+          "Ayrım yapmaksızın bütün varlıklara nimet vermesi",
+          "Sadece müminlere merhamet etmesi",
+          "Kusursuz yaratma yapması",
+          "Zorlukları yaratması"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-GrqDCAz8LUXtlOtpRvMo-14-4",
+        "question": "es-Selâm isminin anlamı neyi kapsar?",
+        "options": [
+          "Güç ve üstünlük sağlama",
+          "Eksiklikten uzak olma ve esenlik verme",
+          "Tövbe etme ve bağışlanma",
+          "Mülk sahibi olma"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-GrqDCAz8LUXtlOtpRvMo-14-5",
+        "question": "Selam kelimesinin günlük hayattaki yansıması aşağıdakilerden hangisidir?",
+        "options": [
+          "Sadece ibadet etmek",
+          "Kimseyle konuşmamak",
+          "İnsanlar arasında selamlaşmayı yaymak",
+          "Sürekli yardım istemek"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Esmayıhüsna",
+        "definition": "Yüce Allah'ın güzel isimleri anlamına gelen bir tabirdir ve O'nun sıfatlarını en güzel şekilde ifade eder."
+      },
+      {
+        "term": "el-Azîz",
+        "definition": "Eşi ve benzeri bulunmayacak kadar değerli, karşı konulamaz derecede güçlü ve yenilmez anlamlarına gelir."
+      },
+      {
+        "term": "er-Rahmân",
+        "definition": "Her varlığa merhamet eden, sonsuz şefkatiyle lütuf ve ihsanda bulunan yüce sıfatı ifade eder."
+      },
+      {
+        "term": "es-Selâm",
+        "definition": "Her türlü eksiklikten ve kusurdan uzak bulunan, yaratmasında kusursuz olan ve esenlik veren demektir."
+      },
+      {
+        "term": "İzzet",
+        "definition": "Yüce Allah'ın mutlak güç, kuvvet ve şeref sahibi olması durumunu açıklayan temel ilahi özelliktir."
+      },
+      {
+        "term": "Rahmet",
+        "definition": "Yüce Allah'ın yarattığı bütün canlılara gösterdiği şefkat, merhamet ve sürekli nimet verme lütfudur."
+      },
+      {
+        "term": "Selamet",
+        "definition": "Kulların her türlü tehlikeden uzak, huzur, güven ve emniyet içinde bir yaşam sürmesi halidir."
+      },
+      {
+        "term": "İstiğfar",
+        "definition": "Günahların bağışlanmasını Allah'tan dilemek ve tövbe ederek O'nun rahmetine sığınmak demektir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Esmayıhüsna\"",
+        "scrambledWord": "AASÜSMHNIEY",
+        "correctAnswer": "Esmayıhüsna"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"el-Azîz\"",
+        "scrambledWord": "ZA-LZÎE",
+        "correctAnswer": "el-Azîz"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"er-Rahmân\"",
+        "scrambledWord": "-NHÂRAMER",
+        "correctAnswer": "er-Rahmân"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"es-Selâm\"",
+        "scrambledWord": "SSEEL-MÂ",
+        "correctAnswer": "es-Selâm"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İzzet\"",
+        "scrambledWord": "TİZZE",
+        "correctAnswer": "İzzet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rahmet\"",
+        "scrambledWord": "ATMHER",
+        "correctAnswer": "Rahmet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Selamet\"",
+        "scrambledWord": "EAELSTM",
+        "correctAnswer": "Selamet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İstiğfar\"",
+        "scrambledWord": "SİİAFRĞT",
+        "correctAnswer": "İstiğfar"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "5. Esmayıhüsnayı Tanıyorum - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Esmayıhüsna, Yüce Allah'ın güzel isimlerini ifade eden bir kavramdır.",
+      "el-Azîz, Allah'ın mutlak güç, kuvvet ve şeref sahibi olduğunu gösterir.",
+      "er-Rahmân, Allah'ın her varlığa ayrım yapmadan merhamet etmesini açıklar.",
+      "es-Selâm, Allah'ın her türlü kusurdan uzak olup güven ve esenlik vermesidir.",
+      "Müslümanlar bu isimlerin bilinciyle yaşayıp güzel ahlak sahibi olmaya çalışır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Esmayıhüsna",
+        "definition": "Yüce Allah'ın güzel isimleri anlamına gelen bir tabirdir ve O'nun sıfatlarını en güzel şekilde ifade eder."
+      },
+      {
+        "concept": "el-Azîz",
+        "definition": "Eşi ve benzeri bulunmayacak kadar değerli, karşı konulamaz derecede güçlü ve yenilmez anlamlarına gelir."
+      },
+      {
+        "concept": "er-Rahmân",
+        "definition": "Her varlığa merhamet eden, sonsuz şefkatiyle lütuf ve ihsanda bulunan yüce sıfatı ifade eder."
+      },
+      {
+        "concept": "es-Selâm",
+        "definition": "Her türlü eksiklikten ve kusurdan uzak bulunan, yaratmasında kusursuz olan ve esenlik veren demektir."
+      },
+      {
+        "concept": "İzzet",
+        "definition": "Yüce Allah'ın mutlak güç, kuvvet ve şeref sahibi olması durumunu açıklayan temel ilahi özelliktir."
+      },
+      {
+        "concept": "Rahmet",
+        "definition": "Yüce Allah'ın yarattığı bütün canlılara gösterdiği şefkat, merhamet ve sürekli nimet verme lütfudur."
+      },
+      {
+        "concept": "Selamet",
+        "definition": "Kulların her türlü tehlikeden uzak, huzur, güven ve emniyet içinde bir yaşam sürmesi halidir."
+      },
+      {
+        "concept": "İstiğfar",
+        "definition": "Günahların bağışlanmasını Allah'tan dilemek ve tövbe ederek O'nun rahmetine sığınmak demektir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 5. Esmayıhüsnayı Tanıyorum Anlam Haritası",
+    "tableTitle": "İsimler ve Anlam Boyutları",
+    "description": "Yüce Allah'ın güzel isimlerinin temel nitelikleri ve anlamları:",
+    "categories": [
+      {
+        "name": "el-Azîz",
+        "badge": "Güç ve Şeref",
+        "color": "emerald",
+        "items": [
+          "Eşi benzeri yok",
+          "Yenilmez güç sahibi",
+          "Mutlak irade sahibi"
+        ]
+      },
+      {
+        "name": "er-Rahmân",
+        "badge": "Merhamet ve Nimet",
+        "color": "amber",
+        "items": [
+          "Sonsuz şefkat",
+          "Ayrım yapmadan rızık",
+          "Sürekli nimet verme"
+        ]
+      },
+      {
+        "name": "es-Selâm",
+        "badge": "Güven ve Eksen",
+        "color": "indigo",
+        "items": [
+          "Kusursuz yaratılış",
+          "Kullara güvenlik",
+          "Esenlik kaynağı"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Esmayıhüsna Yüce Allah'ın güzel isimlerini ifade eder.",
+    "scrambledSentence": "Yüce güzel Allah'ın ifade isimlerini Esmayıhüsna eder.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "el-Azîz karşı konulamaz güç sahibi demektir.",
+    "scrambledSentence": "karşı konulamaz güç demektir. sahibi el-Azîz",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "er-Rahmân bütün varlıklara merhametle yaklaşır.",
+    "scrambledSentence": "yaklaşır. merhametle bütün er-Rahmân varlıklara",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Esmayıhüsna Yüce Allah'ın güzel isimleri anlamına gelir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "el-Azîz ismi acziyeti ve zayıflığı temsil eder.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "er-Rahmân ismi dünyada ayrım yapmaksızın nimet vermeyi ifade eder.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Allah'ın güzel isimlerinden biri değildir?",
+    "options": [
+      "el-Azîz",
+      "el-Kadir",
+      "er-Rahmân",
+      "es-Selâm"
+    ],
+    "correctAnswer": "el-Kadir",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Hangisi el-Azîz ismini bilen bir Müslümanın davranışıdır?",
+    "options": [
+      "Kimseden yardım almamak",
+      "Sadece kendini düşünmek",
+      "İyilikleri Allah'tan istemek",
+      "Kötülüklere boyun eğmek"
+    ],
+    "correctAnswer": "İyilikleri Allah'tan istemek",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Selam isminin gereği olarak bir Müslüman nasıl olmalıdır?",
+    "options": [
+      "Korku yayan",
+      "Kusur arayan",
+      "Selam vermeyen",
+      "Çevresine güven veren"
+    ],
+    "correctAnswer": "Çevresine güven veren",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Yüce Allah'ın güzel isimlerine ___ denir.",
+    "options": [
+      "Esmayıhüsna",
+      "İzzet",
+      "Rahmet",
+      "İstiğfar"
+    ],
+    "correctAnswer": "Esmayıhüsna",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Karşı konulamaz güç sahibi olan ilahi isim ___ ismidir.",
+    "options": [
+      "er-Rahmân",
+      "el-Azîz",
+      "es-Selâm",
+      "Selamet"
+    ],
+    "correctAnswer": "el-Azîz",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Her türlü eksiklikten uzak olan güzel isim ___ olarak adlandırılır.",
+    "options": [
+      "el-Azîz",
+      "er-Rahmân",
+      "es-Selâm",
+      "İzzet"
+    ],
+    "correctAnswer": "es-Selâm",
+    "isPublished": true
+  }
+]

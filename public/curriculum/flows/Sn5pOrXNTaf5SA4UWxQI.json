@@ -1,0 +1,536 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Bir topluluk içinde nasıl davranmamız gerektiğine kim karar verir?",
+    "thoughtStarter": "Edep ve hayâ kavramlarının günlük hayatımızdaki yerini birlikte düşünelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "İslam ahlakının özünü oluşturan edep ve hayâ kavramlarını kavrayabileceksiniz.",
+      "Adabımuaşeret kurallarının günlük hayattaki önemini açıklayabileceksiniz.",
+      "Peygamberimizin ahlaki örnekliğini hayatınıza rehber edinmeyi yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Edep",
+        "definition": ""
+      },
+      {
+        "concept": "Hayâ",
+        "definition": ""
+      },
+      {
+        "concept": "Adabımuaşeret",
+        "definition": ""
+      },
+      {
+        "concept": "Takva",
+        "definition": ""
+      },
+      {
+        "concept": "Ziynet",
+        "definition": ""
+      },
+      {
+        "concept": "Arsızlık",
+        "definition": ""
+      },
+      {
+        "concept": "İbadet",
+        "definition": ""
+      },
+      {
+        "concept": "Hikmet",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "topicId": "Sn5pOrXNTaf5SA4UWxQI",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "İslam ahlakının temelini edep ve hayâ erdemleri oluşturur.",
+    "scrambledSentence": "ve edep erdemleri hayâ temelini oluşturur. İslam ahlakının",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1. İslam Ahlakının Özü: Edep ve Hayâ - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "İslam Ahlakının Temeli: Edep"
+      },
+      {
+        "number": 2,
+        "title": "Kötülükten Koruyan Kalkan: Hayâ"
+      },
+      {
+        "number": 3,
+        "title": "Günlük Hayatta Adabımuaşeret"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "İslam Ahlakının Temeli: Edep",
+    "content": "<ul><li>Edep kelimesi sözlükte <mark>iyi tutum</mark> ve alışkanlıklar anlamına gelir.</li><li>Toplumun iyi kabul ettiği davranışlarda bulunmak <mark>görgülü ve erdemli</mark> olmak demektir.</li><li>Kişinin niyet, söz ve davranışlarının güzel olması <mark>edep</mark> olarak tanımlanır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-Sn5pOrXNTaf5SA4UWxQI-10-1",
+        "question": "Toplumun iyi kabul ettiği davranışlarda bulunmak hangi kavramla ifade edilir?",
+        "options": [
+          "Takva",
+          "Edep",
+          "Ziynet",
+          "Hikmet"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-Sn5pOrXNTaf5SA4UWxQI-10-2",
+        "question": "Aşağıdakilerden hangisi edebin çoğulu olan ve görgü kuralları anlamına gelen kelimedir?",
+        "options": [
+          "Hayâ",
+          "Arsızlık",
+          "Adabımuaşeret",
+          "İbadet"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-Sn5pOrXNTaf5SA4UWxQI-10-3",
+        "question": "Yüce Allah’a karşı gelmekten sakınmak anlamına gelen temel dini kavram hangisidir?",
+        "options": [
+          "Edep",
+          "Hayâ",
+          "Ziynet",
+          "Takva"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Kötülükten Koruyan Kalkan: Hayâ",
+    "content": "<ul><li>Hayâ, kişinin çirkin davranışlardan rahatsız olup <mark>onları terk etmesi</mark> demektir.</li><li>Peygamberimiz <mark>iman ve hayâ</mark> kavramlarının birbiriyle bağlantılı olduğunu vurgulamıştır.</li><li>Arsızlık insanı çirkinleştirirken hayâ insanı <mark>zarifleştiren bir ziynettir</mark>.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "İslam ahlakının özünde [1] ve hayâ kavramları yer almaktadır.\nAdap kelimesinin çoğulu olan [2] görgü kuralları demektir.\nHayâ duygusunu yitiren kişiler için ar ve hayâ perdesi [3] denir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Edep",
+        "hint": "İyi tutum ve erdemlilik"
+      },
+      {
+        "id": "2",
+        "targetWord": "Adabımuaşeret",
+        "hint": "Görgü kuralları"
+      },
+      {
+        "id": "3",
+        "targetWord": "yırtılmış",
+        "hint": "Perdenin durumu"
+      }
+    ],
+    "distractors": [
+      "Takva",
+      "Ziynet"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Günlük Hayatta Adabımuaşeret",
+    "content": "<ul><li>Adap kelimesi edebin çoğulu olup <mark>görgü kuralları</mark> anlamına gelir.</li><li>Büyüklere saygılı olmak ve komşuları ziyaret etmek <mark>adabımuaşeret kuralları</mark> arasındadır.</li><li>Peygamberimiz her konuda olduğu gibi <mark>edep ve hayâda</mark> da en güzel örnektir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-Sn5pOrXNTaf5SA4UWxQI-14-1",
+        "question": "Hangisi adabımuaşeret kurallarından biri değildir?",
+        "options": [
+          "Yemekten önce elleri yıkamak",
+          "Sıra varsa öne geçmeye çalışmak",
+          "Misafirleri güler yüzle ağırlamak",
+          "Büyüklere saygılı olmak"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-Sn5pOrXNTaf5SA4UWxQI-14-2",
+        "question": "Peygamber Efendimiz güzel ahlakı tamamlamak için gönderildiğini belirtmiştir. Bu durum İslam'ın neyi hedeflediğini gösterir?",
+        "options": [
+          "Sadece ibadet edilmesini",
+          "Dünyevi mal kazanmayı",
+          "Güzel ahlak sahibi insanlar yetiştirmeyi",
+          "Yalnızca ilim öğrenmeyi"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-Sn5pOrXNTaf5SA4UWxQI-14-3",
+        "question": "Aşağıdakilerden hangisi hayânın tanımıdır?",
+        "options": [
+          "Sürekli ibadet etmek",
+          "Toplum kurallarını hiçe saymak",
+          "Zengin olmak",
+          "Çirkin davranışlardan rahatsız olup onları terk etmek"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-Sn5pOrXNTaf5SA4UWxQI-14-4",
+        "question": "Peygamber Efendimizin edep ve hayasını Enes b. Malik (r.a.) nasıl anlatmıştır?",
+        "options": [
+          "Kesinlikle hakaret etmez, kaba söz çıkmazdı",
+          "Çok sert ve otoriterdi",
+          "İnsanlarla hiç konuşmazdı",
+          "Sürekli seyahat ederdi"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-Sn5pOrXNTaf5SA4UWxQI-14-5",
+        "question": "Kur'an-ı Kerim'de en hayırlı giysinin ne olduğu ifade edilmiştir?",
+        "options": [
+          "İpek elbise",
+          "Takva elbisesi",
+          "Ziynet eşyası",
+          "Güzel söz"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Edep",
+        "definition": "Toplumun iyi kabul ettiği davranışlarda bulunmak, görgülü ve erdemli olmak demektir."
+      },
+      {
+        "term": "Hayâ",
+        "definition": "Kişinin çirkin davranışlardan rahatsız olup onları terk etmesi ve utanma duyusudur."
+      },
+      {
+        "term": "Adabımuaşeret",
+        "definition": "Görgü kuralları anlamına gelir ve edeb kelimesinin çoğulu olan adap sözcüğünden türetilmiştir."
+      },
+      {
+        "term": "Takva",
+        "definition": "Yüce Allah’a karşı gelmekten sakınmak ve O'nun emirlerine titizlikle uymak demektir."
+      },
+      {
+        "term": "Ziynet",
+        "definition": "İnsanın ahlakını güzelleştiren, onu zarifleştiren ve Allah katında değerli kılan süstür."
+      },
+      {
+        "term": "Arsızlık",
+        "definition": "Utanma duygusunu yitirmek anlamına gelir ve insanı çirkinleştirerek kötülüğe sürükler."
+      },
+      {
+        "term": "İbadet",
+        "definition": "Yüce Allah'ın rızasını kazanmak amacıyla O'nun koyduğu ilke ve prensiplere uymaktır."
+      },
+      {
+        "term": "Hikmet",
+        "definition": "Kur'an ve sünnet çizgisinde hayatı anlamlandırma ve doğru kararlar verme yeteneğidir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Edep\"",
+        "scrambledWord": "DEPE",
+        "correctAnswer": "Edep"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hayâ\"",
+        "scrambledWord": "AYÂH",
+        "correctAnswer": "Hayâ"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Adabımuaşeret\"",
+        "scrambledWord": "IEARTUDŞBMAEA",
+        "correctAnswer": "Adabımuaşeret"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Takva\"",
+        "scrambledWord": "KAATV",
+        "correctAnswer": "Takva"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ziynet\"",
+        "scrambledWord": "TEİZNY",
+        "correctAnswer": "Ziynet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Arsızlık\"",
+        "scrambledWord": "ASIZKLRI",
+        "correctAnswer": "Arsızlık"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İbadet\"",
+        "scrambledWord": "DTEABİ",
+        "correctAnswer": "İbadet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hikmet\"",
+        "scrambledWord": "KİEMHT",
+        "correctAnswer": "Hikmet"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1. İslam Ahlakının Özü: Edep ve Hayâ - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "İslam ahlakının özünü edep ve hayâ kavramları oluşturur.",
+      "Edep, toplumun iyi kabul ettiği erdemli davranışlarda bulunmaktır.",
+      "Adabımuaşeret kelimesi görgü kuralları anlamına gelmektedir.",
+      "Hayâ, insanı çirkin davranışlardan alıkoyan utanma duyusudur.",
+      "Peygamber Efendimiz ahlakıyla bizim için en güzel örnektir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Edep",
+        "definition": "Toplumun iyi kabul ettiği davranışlarda bulunmak, görgülü ve erdemli olmak demektir."
+      },
+      {
+        "concept": "Hayâ",
+        "definition": "Kişinin çirkin davranışlardan rahatsız olup onları terk etmesi ve utanma duyusudur."
+      },
+      {
+        "concept": "Adabımuaşeret",
+        "definition": "Görgü kuralları anlamına gelir ve edeb kelimesinin çoğulu olan adap sözcüğünden türetilmiştir."
+      },
+      {
+        "concept": "Takva",
+        "definition": "Yüce Allah’a karşı gelmekten sakınmak ve O'nun emirlerine titizlikle uymak demektir."
+      },
+      {
+        "concept": "Ziynet",
+        "definition": "İnsanın ahlakını güzelleştiren, onu zarifleştiren ve Allah katında değerli kılan süstür."
+      },
+      {
+        "concept": "Arsızlık",
+        "definition": "Utanma duygusunu yitirmek anlamına gelir ve insanı çirkinleştirerek kötülüğe sürükler."
+      },
+      {
+        "concept": "İbadet",
+        "definition": "Yüce Allah'ın rızasını kazanmak amacıyla O'nun koyduğu ilke ve prensiplere uymaktır."
+      },
+      {
+        "concept": "Hikmet",
+        "definition": "Kur'an ve sünnet çizgisinde hayatı anlamlandırma ve doğru kararlar verme yeteneğidir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1. İslam Ahlakının Özü: Edep ve Hayâ Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Edep, hayâ ve adabımuaşeret kavramlarının temel kategorileri:",
+    "categories": [
+      {
+        "name": "Edep Örnekleri",
+        "badge": "Erdem",
+        "color": "emerald",
+        "items": [
+          "Görgülü olmak",
+          "Nazik davranmak",
+          "Güzel söz söylemek"
+        ]
+      },
+      {
+        "name": "Hayâ Boyutları",
+        "badge": "Koruma",
+        "color": "amber",
+        "items": [
+          "Utanma duygusu",
+          "Kötülükten sakınma",
+          "Ziynet sahibi olma"
+        ]
+      },
+      {
+        "name": "Adabımuaşeret",
+        "badge": "Görgü",
+        "color": "indigo",
+        "items": [
+          "Selamlaşmak",
+          "Misafir ağırlamak",
+          "Büyüklere saygı"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "İslam ahlakının özünde edep vardır.",
+    "scrambledSentence": "özünde vardır. İslam ahlakının edep",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Hayâ insanı kötülükten koruyan kalkandır.",
+    "scrambledSentence": "kötülükten kalkandır. insanı Hayâ koruyan",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Görgü kuralları adabımuaşeret olarak adlandırılır.",
+    "scrambledSentence": "Görgü kuralları adabımuaşeret adlandırılır. olarak",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Edep kelimesi görgü kuralları ile eş anlamlıdır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Hayâ duygusu insanı kötülüklere sürükleyen bir özelliktir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Peygamber Efendimiz ahlakıyla bizim için en güzel örnektir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi edep kelimesinin sözlük anlamlarından biridir?",
+    "options": [
+      "İyi tutum ve alışkanlıklar",
+      "Kötü alışkanlıklar",
+      "Maddi kazanç",
+      "Yalnızlık"
+    ],
+    "correctAnswer": "İyi tutum ve alışkanlıklar",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Hadis-i şerife göre iman kaç parçadır ve hayâ bunun neresindedir?",
+    "options": [
+      "On parçadır",
+      "Yetmiş küsur parçadır, hayâ imandandır",
+      "Beş parçadır",
+      "Yüz parçadır"
+    ],
+    "correctAnswer": "Yetmiş küsur parçadır, hayâ imandandır",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Şayet utanmıyorsan dilediğini yap anlamındaki sözü kim söylemiştir?",
+    "options": [
+      "Ashab",
+      "Müfessirler",
+      "Hz. Peygamber",
+      "Filozoflar"
+    ],
+    "correctAnswer": "Hz. Peygamber",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "İslam ahlakının özünde edep ve ___ yer alır.",
+    "options": [
+      "arsızlık",
+      "kibir",
+      "öfke",
+      "hayâ"
+    ],
+    "correctAnswer": "hayâ",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Kur'an-ı Kerim'de en hayırlı giysinin ___ elbisesi olduğu belirtilir.",
+    "options": [
+      "takva",
+      "dünya",
+      "süs",
+      "lüks"
+    ],
+    "correctAnswer": "takva",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Görgü kuralları anlamına gelen kelime ___ olarak adlandırılır.",
+    "options": [
+      "ibadet",
+      "adabımuaşeret",
+      "hikmet",
+      "ziynet"
+    ],
+    "correctAnswer": "adabımuaşeret",
+    "isPublished": true
+  }
+]

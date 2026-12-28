@@ -1,5 +1,71 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Kur'an-ı Kerim'i okurken kelime sonunda durduğumuzda uzatma harfleri nasıl değişir?",
+    "thoughtStarter": "Tecvit kurallarının okuyuşumuza kattığı güzelliği ve anlam bütünlüğünü düşünelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Med çeşitlerini ve tecvit kurallarını kavrayabileceksiniz.",
+      "Bakara Suresi 106-134. ayetleri ve Hz. Yunus kıssasını açıklayabileceksiniz.",
+      "Kureyş Suresi'nin anlamını ve verdiği mesajları yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Meddi Arız",
+        "definition": ""
+      },
+      {
+        "concept": "Meddi Lin",
+        "definition": ""
+      },
+      {
+        "concept": "Sükûnu Lazım",
+        "definition": ""
+      },
+      {
+        "concept": "Hadr",
+        "definition": ""
+      },
+      {
+        "concept": "Hurufumukattaa",
+        "definition": ""
+      },
+      {
+        "concept": "Âsar",
+        "definition": ""
+      },
+      {
+        "concept": "Vakıf",
+        "definition": ""
+      },
+      {
+        "concept": "Caiz",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "isPublished": true
+  },
+  {
     "htmlContent": "<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%;\n padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;\n border-radius: 8px; will-change: transform;\">\n  <iframe loading=\"lazy\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;\"\n    src=\"https://www.canva.com/design/DAHBfxFcOLY/ToIdWUfAXwJbDEjaUSYGQg/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe>\n</div>",
     "isPublished": true,
     "title": "İnteraktif Sunum",
@@ -40,5 +106,482 @@
       "items": [],
       "text": ""
     }
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Kur'an-ı Kerim'i tecvit kurallarına uyarak güzel bir şekilde okumalıyız.",
+    "scrambledSentence": "kurallarına güzel Kerim'i şekilde Kur'an-ı uyarak okumalıyız. bir tecvit",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. KUR'AN-I KERİM'İ OKUMAYA GİRİŞ - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Med Çeşitleri"
+      },
+      {
+        "number": 2,
+        "title": "2. Bakara Suresinin 106-134. Ayetleri"
+      },
+      {
+        "number": 3,
+        "title": "3. Kur'an Kıssalarından Hayata: Hz. Yunus"
+      },
+      {
+        "number": 4,
+        "title": "4. Kureyş Suresi ve Anlamı"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Med Çeşitleri ve Tecvit",
+    "content": "<ul><li>Kur'an'da en sık karşılaşılan <mark>Med Çeşitleri</mark> büyük önem taşır.</li><li>Meddi tabii bir elif miktarı uzatılır.</li><li>Sebebi med hemze ve sükûn olmak üzere ikiye ayrılır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-yDwjSO7M7Ot3msZAAqLc-10-1",
+        "question": "Kelime sonunda durulduğunda ortaya çıkan geçici sükûn hangi kuralı oluşturur?",
+        "options": [
+          "Meddi Tabii",
+          "Meddi Lin",
+          "Meddi Muttasıl",
+          "Meddi Arız"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-yDwjSO7M7Ot3msZAAqLc-10-2",
+        "question": "Hz. Yunus hangi şehre peygamber olarak gönderilmiştir?",
+        "options": [
+          "Ninova",
+          "Mekke",
+          "Medine",
+          "Kudüs"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-yDwjSO7M7Ot3msZAAqLc-10-3",
+        "question": "Kelime sonunda sesin kesilmesi ve nefesin tutulmasına ne denir?",
+        "options": [
+          "Hadr",
+          "Vakıf",
+          "Vasıl",
+          "Tertil"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Bakara Suresi 106-134. Ayetleri",
+    "content": "<ul><li>Ayetleri <mark>tertil</mark> ile ağır ve tane tane okumalıyız.</li><li>Harfleri mahreçlerine uygun olarak telaffuz etmek gerekir.</li><li>Yüzünden okuma becerimizi grup etkinlikleriyle geliştirebiliriz.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Kur'an-ı Kerim'i harflerin çıkış bölgelerine dikkat ederek ağır ağır okumaya [1] denir.\nKelime sonunda vakıf yapıldığında ortaya çıkan sükûna [2] adı verilir.\nHz. Yunus'un peygamber olarak gönderildiği eski şehir [3] olarak bilinmektedir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "tertil",
+        "hint": "Ağır ve tane tane okuma tarzı"
+      },
+      {
+        "id": "2",
+        "targetWord": "sükûnu arız",
+        "hint": "Geçici duraklama hali"
+      },
+      {
+        "id": "3",
+        "targetWord": "Ninova",
+        "hint": "Musul'un eski adı"
+      }
+    ],
+    "distractors": [
+      "hadr",
+      "meddi lazım"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Kur'an Kıssalarından Hayata: Hz. Yunus",
+    "content": "<ul><li>Hz. Yunus Ninova halkına peygamber olarak gönderilmiştir.</li><li>Halkının zorluklarına karşı <mark>sabır</mark> göstermiştir.</li><li>Balığın karnındayken Allah'ı tespih edip yüceltmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "4. Kureyş Suresi ve Anlamı",
+    "content": "<ul><li>Kureyş kabilesinin kış ve yaz yolculukları anlatılır.</li><li>Allah'ın sağladığı <mark>güvenlik</mark> ve nimetler hatırlatılır.</li><li>Yalnızca evin Rabbine kulluk edilmesi emredilir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-yDwjSO7M7Ot3msZAAqLc-14-1",
+        "question": "Aşağıdakilerden hangisi med çeşitlerinden biri değildir?",
+        "options": [
+          "Meddi Arız",
+          "Meddi Lin",
+          "Meddi Tabii",
+          "Meddi İfa"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-yDwjSO7M7Ot3msZAAqLc-14-2",
+        "question": "Sebebi medler hangi iki kavramdan oluşur?",
+        "options": [
+          "Hemze ve sükûn",
+          "Cezim ve şedde",
+          "Vakıf ve vasıl",
+          "Tenvin ve nun"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-yDwjSO7M7Ot3msZAAqLc-14-3",
+        "question": "Kureyş Suresi kaç ayetten oluşmaktadır?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "7"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-yDwjSO7M7Ot3msZAAqLc-14-4",
+        "question": "Kur'an tilavetinde en hızlı okuyuş tarzı aşağıdakilerden hangisidir?",
+        "options": [
+          "Tertil",
+          "Vakıf",
+          "Hadr",
+          "Med"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-yDwjSO7M7Ot3msZAAqLc-14-5",
+        "question": "Hz. Yunus balığın karnından kurtulmak için ne yapmıştır?",
+        "options": [
+          "Gemiye binmiştir",
+          "Oruç tutmuştur",
+          "Tövbe etmemiştir",
+          "Allah'ı tespih etmiştir"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 2. KUR'AN-I KERİM'İ OKUMAYA GİRİŞ – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Meddi Arız",
+        "definition": "Uzatma harfinden sonra geçici duraklama hali geldiğinde oluşan tecvit kuralıdır."
+      },
+      {
+        "term": "Meddi Lin",
+        "definition": "Yumuşak harften sonra sükûn gelmesiyle oluşan tecvit kuralıdır."
+      },
+      {
+        "term": "Sükûnu Lazım",
+        "definition": "Durulsa da geçilse de varlığını koruyan cezim veya şedde halidir."
+      },
+      {
+        "term": "Hadr",
+        "definition": "Kur'an tilavetinde en hızlı okuyuş tarzıdır."
+      },
+      {
+        "term": "Hurufumukattaa",
+        "definition": "Sure başlarında yer alan ve isimleriyle tek tek okunan harflerdir."
+      },
+      {
+        "term": "Âsar",
+        "definition": "Var olan gizli uzatma harfini temsil eden dik işarettir."
+      },
+      {
+        "term": "Vakıf",
+        "definition": "Kelime sonunda sesin kesilmesi ve nefesin tutulması işlemidir."
+      },
+      {
+        "term": "Caiz",
+        "definition": "Uzatma miktarında okuyuş usulüne göre serbestlik tanıyan tecvit hükmüdür."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Meddi Arız\"",
+        "scrambledWord": "MEDİD AZIR",
+        "correctAnswer": "Meddi Arız"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Meddi Lin\"",
+        "scrambledWord": "DİEMD NİL",
+        "correctAnswer": "Meddi Lin"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sükûnu Lazım\"",
+        "scrambledWord": "ÜÛUSKN MLAZI",
+        "correctAnswer": "Sükûnu Lazım"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hadr\"",
+        "scrambledWord": "HDAR",
+        "correctAnswer": "Hadr"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hurufumukattaa\"",
+        "scrambledWord": "UUUUAMARFTHTKA",
+        "correctAnswer": "Hurufumukattaa"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Âsar\"",
+        "scrambledWord": "ARÂS",
+        "correctAnswer": "Âsar"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vakıf\"",
+        "scrambledWord": "VFKAI",
+        "correctAnswer": "Vakıf"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Caiz\"",
+        "scrambledWord": "İACZ",
+        "correctAnswer": "Caiz"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "2. KUR'AN-I KERİM'İ OKUMAYA GİRİŞ - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Med harfinden sonra sükûnu arız gelmesiyle meddi arız oluşur.",
+      "Bakara Suresi 106-134. ayetleri yüzünden okunurken tecvit kurallarına dikkat edilmelidir.",
+      "Hz. Yunus sabrı ve tespihi sayesinde balığın karnından kurtulmuştur.",
+      "Kureyş Suresi insanlara Allah'ın nimetlerine şükretmeyi hatırlatır.",
+      "Vakıf, kelime sonunda durarak nefesi tutma işlemidir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Meddi Arız",
+        "definition": "Uzatma harfinden sonra geçici duraklama hali geldiğinde oluşan tecvit kuralıdır."
+      },
+      {
+        "concept": "Meddi Lin",
+        "definition": "Yumuşak harften sonra sükûn gelmesiyle oluşan tecvit kuralıdır."
+      },
+      {
+        "concept": "Sükûnu Lazım",
+        "definition": "Durulsa da geçilse de varlığını koruyan cezim veya şedde halidir."
+      },
+      {
+        "concept": "Hadr",
+        "definition": "Kur'an tilavetinde en hızlı okuyuş tarzıdır."
+      },
+      {
+        "concept": "Hurufumukattaa",
+        "definition": "Sure başlarında yer alan ve isimleriyle tek tek okunan harflerdir."
+      },
+      {
+        "concept": "Âsar",
+        "definition": "Var olan gizli uzatma harfini temsil eden dik işarettir."
+      },
+      {
+        "concept": "Vakıf",
+        "definition": "Kelime sonunda sesin kesilmesi ve nefesin tutulması işlemidir."
+      },
+      {
+        "concept": "Caiz",
+        "definition": "Uzatma miktarında okuyuş usulüne göre serbestlik tanıyan tecvit hükmüdür."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 2. KUR'AN-I KERİM'İ OKUMAYA GİRİŞ Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Bu ünitede öğrendiğimiz temel kavram ve surelerin sınıflandırılması:",
+    "categories": [
+      {
+        "name": "Tecvit Kuralları",
+        "badge": "Kurallar",
+        "color": "emerald",
+        "items": [
+          "Meddi Arız",
+          "Meddi Lin",
+          "Sükûnu Lazım"
+        ]
+      },
+      {
+        "name": "Kıssalar ve Sureler",
+        "badge": "İçerik",
+        "color": "amber",
+        "items": [
+          "Hz. Yunus",
+          "Bakara Suresi",
+          "Kureyş Suresi"
+        ]
+      },
+      {
+        "name": "Okuyuş Biçimleri",
+        "badge": "Usul",
+        "color": "indigo",
+        "items": [
+          "Hadr",
+          "Tertil",
+          "Vakıf"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Kur'an-ı Kerim'i güzel okumaya özen göstermeliyiz",
+    "scrambledSentence": "okumaya özen Kerim'i göstermeliyiz Kur'an-ı güzel",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Hz. Yunus sabırla halkını uyarmıştır",
+    "scrambledSentence": "Yunus Hz. uyarmıştır sabırla halkını",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Tecvit kuralları okuyuşumuzu güzelleştirir",
+    "scrambledSentence": "güzelleştirir Tecvit kuralları okuyuşumuzu",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Meddi arız kuralının oluşmasında sükûnu arız etkilidir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Kureyş Suresi Medine'de nazil olmuş bir suredir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Hz. Yunus Ninova halkına peygamber olarak gönderilmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi sebep-i med türlerinden biridir?",
+    "options": [
+      "Tenvin",
+      "İfa",
+      "Hemze",
+      "İklab"
+    ],
+    "correctAnswer": "Hemze",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Kureyş Suresi'nde hangi kabilenin güvenliğinden bahsedilir?",
+    "options": [
+      "Ensar",
+      "Muhacir",
+      "Evs",
+      "Kureyş"
+    ],
+    "correctAnswer": "Kureyş",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Kelime sonunda durulduğunda ortaya çıkan sükûna ne ad verilir?",
+    "options": [
+      "Sükûnu arız",
+      "Sükûnu lazım",
+      "Cezim",
+      "Şedde"
+    ],
+    "correctAnswer": "Sükûnu arız",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kur'an-ı Kerim'i ağır ağır ve tane tane okumaya ___ denir.",
+    "options": [
+      "hadr",
+      "tertil",
+      "vakıf",
+      "med"
+    ],
+    "correctAnswer": "tertil",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Hz. Yunus'un kıssası ___ Suresi'nde geçmektedir.",
+    "options": [
+      "Bakara",
+      "Kureyş",
+      "Saffat",
+      "Nas"
+    ],
+    "correctAnswer": "Saffat",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Kelime sonunda sesin kesilip nefesin tutulmasına ___ denir.",
+    "options": [
+      "vasıl",
+      "hadr",
+      "cezim",
+      "vakıf"
+    ],
+    "correctAnswer": "vakıf",
+    "isPublished": true
   }
 ]

@@ -1,0 +1,536 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Allah'ın en güzel isimlerini bilmek günlük hayatımızda bize nasıl bir rehberlik eder?",
+    "thoughtStarter": "Yüce Allah'ın isimlerinin hayatımızdaki yansımalarını düşünerek fikirlerinizi paylaşın.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Yüce Allah'ın Esmayıhüsna'sından bazılarını anlamlarını kavrayabileceksiniz.",
+      "Rab, Mucîb, Gâfûr ve Câmi isimlerinin hayatımızdaki yansımalarını açıklayabileceksiniz.",
+      "İstiğfar ve tevekkül kavramlarının önemini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Esmayıhüsna",
+        "definition": ""
+      },
+      {
+        "concept": "Rab",
+        "definition": ""
+      },
+      {
+        "concept": "Mucîb",
+        "definition": ""
+      },
+      {
+        "concept": "Gâfûr",
+        "definition": ""
+      },
+      {
+        "concept": "Câmi",
+        "definition": ""
+      },
+      {
+        "concept": "İstiğfar",
+        "definition": ""
+      },
+      {
+        "concept": "Tevekkül",
+        "definition": ""
+      },
+      {
+        "concept": "Mağfiret",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "unitId": "W32TviGG5pZqkbi3ywGa",
+    "topicId": "KhvGIlv4YUYprlzrrzBb",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Yüce Allah'ın güzel isimlerini öğrenmek hayatımıza anlam katar.",
+    "scrambledSentence": "Allah'ın öğrenmek anlam katar. hayatımıza Yüce isimlerini güzel",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "5. Esmayıhüsnayı Tanıyorum - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Rab ve Mucîb İsimleri"
+      },
+      {
+        "number": 2,
+        "title": "Gâfûr ve İstiğfar"
+      },
+      {
+        "number": 3,
+        "title": "Câmi İsmi ve Toplumsal Birlik"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Rab ve Mucîb İsimleri",
+    "content": "<ul><li><mark>Rab</mark> ismi, Yüce Allah'ın yarattığı tüm varlıkları terbiye edip gözettiğini bildirir.</li><li><mark>Mucîb</mark> ismi, Yüce Allah'ın kullarının dua ve dileklerine her zaman icabet ettiğini gösterir.</li><li>Müslüman zorluklar karşısında <mark>tevekkül</mark> ederek yalnızca Allah'a sığınır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-KhvGIlv4YUYprlzrrzBb-10-1",
+        "question": "Aşağıdakilerden hangisi Yüce Allah'ın terbiye eden ve gözeten anlamındaki ismidir?",
+        "options": [
+          "Mucîb",
+          "Gâfûr",
+          "Rab",
+          "Câmi"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-KhvGIlv4YUYprlzrrzBb-10-2",
+        "question": "Dua ve dileklere olumlu cevap veren ilahi isim aşağıdakilerden hangisidir?",
+        "options": [
+          "Rab",
+          "Gâfûr",
+          "İstiğfar",
+          "Mucîb"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-KhvGIlv4YUYprlzrrzBb-10-3",
+        "question": "Kusurları örten ve günahları bağışlayan güzel isim hangisidir?",
+        "options": [
+          "Gâfûr",
+          "Câmi",
+          "Rab",
+          "Tevekkül"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Gâfûr ve İstiğfar",
+    "content": "<ul><li><mark>Gâfûr</mark> ismi, Allah'ın kusurları örten ve tövbe eden kullarını bağışlayan olduğunu ifade eder.</li><li><mark>İstiğfar</mark>, kulun hatasından dönerek Allah'tan bağışlanma dilemesi demektir.</li><li><mark>Mağfiret</mark> tecellisi sayesinde müminler günahlardan arınarak huzur bulur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Yüce Allah'ın en güzel isimlerini ifade eden kavrama [1] denir.\nKulun kusurunun bağışlanmasını istemesine ve hatalardan kaçınmasına [2] adı verilir.\nBütün varlıkları bir araya toplayan ilahi isim ise [3] olarak ifade edilir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Esmayıhüsna",
+        "hint": "Allah'ın en güzel isimleri"
+      },
+      {
+        "id": "2",
+        "targetWord": "istiğfar",
+        "hint": "Bağışlanma dileme"
+      },
+      {
+        "id": "3",
+        "targetWord": "Câmi",
+        "hint": "Toplayan ve birleştiren"
+      }
+    ],
+    "distractors": [
+      "Tevekkül",
+      "Mağfiret"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Câmi İsmi ve Toplumsal Birlik",
+    "content": "<ul><li><mark>Câmi</mark> ismi, bütün varlıkları ve kıyamette insanları bir araya toplayan demektir.</li><li>Cemaatle kılınan namazlar Müslümanlar arasındaki <mark>kardeşlik</mark> bağlarını güçlendirir.</li><li>Yüce Allah insanları tevhid inancı ve <mark>sevgi</mark> etrafında birleştirir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-KhvGIlv4YUYprlzrrzBb-14-1",
+        "question": "Rab isminin sözlük anlamı aşağıdakilerden hangisidir?",
+        "options": [
+          "Kusurları örten",
+          "Dua eden",
+          "Yaratan ve terbiye eden",
+          "Toplayan"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-KhvGIlv4YUYprlzrrzBb-14-2",
+        "question": "Hangisi Mucîb isminin anlamıyla doğrudan ilgilidir?",
+        "options": [
+          "Ahirette dirilten",
+          "Günahları bağışlayan",
+          "Rızık veren",
+          "Dua ve dileklere cevap veren"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-KhvGIlv4YUYprlzrrzBb-14-3",
+        "question": "İstiğfar kavramının tanımı hangi seçenekte doğru verilmiştir?",
+        "options": [
+          "Bağışlanma talep etmek",
+          "Sonucu Allah'a bırakmak",
+          "Varlıkları birleştirmek",
+          "Dua etmek"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-KhvGIlv4YUYprlzrrzBb-14-4",
+        "question": "Câmi isminin manası hangi seçenekte doğru belirtilmiştir?",
+        "options": [
+          "Affeden",
+          "Birlikte toplayan",
+          "Gözeten",
+          "Terbiye eden"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-KhvGIlv4YUYprlzrrzBb-14-5",
+        "question": "Gâfûr ismi hangi güzel kavramla sıklıkla birlikte zikredilir?",
+        "options": [
+          "Rab",
+          "Câmi",
+          "Rahîm",
+          "Mucîb"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Esmayıhüsna",
+        "definition": "Yüce Allah'ın en güzel isimlerini ifade eden ve O'nun sıfatlarını anlamamızı sağlayan ilahi kavramdır."
+      },
+      {
+        "term": "Rab",
+        "definition": "Sözlükte yaratan, terbiye eden, düzene koyan, rızık veren ve bütün varlıkları görüp gözeten anlamlarına gelir."
+      },
+      {
+        "term": "Mucîb",
+        "definition": "Yüce Allah'ın kullarının dua ve dileklerine olumlu cevap vermesi ve onları işitip karşılık getirmesidir."
+      },
+      {
+        "term": "Gâfûr",
+        "definition": "Kusurları örten, suçları bağışlayan, tövbe eden kullarının günahlarını temizleyen güzel bir ilahi isimdir."
+      },
+      {
+        "term": "Câmi",
+        "definition": "Bütün varlıkları bir araya toplayan, buluşturup birleştiren ve güzellikleri kendisinde bulunduran demektir."
+      },
+      {
+        "term": "İstiğfar",
+        "definition": "Kişinin kusurunun bağışlanmasını Allah'tan talep etmesi ve günahlardan kaçınarak iyi amellerini artırmasıdır."
+      },
+      {
+        "term": "Tevekkül",
+        "definition": "İsteklerin gerçekleşmesi için gereken sebepleri yerine getirdikten sonra işin sonucunu Allah'a bırakmaktır."
+      },
+      {
+        "term": "Mağfiret",
+        "definition": "Yüce Allah'ın günahları bağışlaması, kulun ahirette azap görmesini engelleyen merhamet tecellisidir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Esmayıhüsna\"",
+        "scrambledWord": "SÜANAMSYHEI",
+        "correctAnswer": "Esmayıhüsna"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rab\"",
+        "scrambledWord": "RBA",
+        "correctAnswer": "Rab"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mucîb\"",
+        "scrambledWord": "BÎUMC",
+        "correctAnswer": "Mucîb"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gâfûr\"",
+        "scrambledWord": "RÛGÂF",
+        "correctAnswer": "Gâfûr"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Câmi\"",
+        "scrambledWord": "MÂCİ",
+        "correctAnswer": "Câmi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İstiğfar\"",
+        "scrambledWord": "RFİASTİĞ",
+        "correctAnswer": "İstiğfar"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevekkül\"",
+        "scrambledWord": "TVÜLKEEK",
+        "correctAnswer": "Tevekkül"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mağfiret\"",
+        "scrambledWord": "İRFĞAMTE",
+        "correctAnswer": "Mağfiret"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "5. Esmayıhüsnayı Tanıyorum - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Esmayıhüsna, Yüce Allah'ın en güzel isimlerini ifade eder.",
+      "Rab ismi Allah'ın yaratan, terbiye eden ve gözeten sıfatıdır.",
+      "Mucîb ismi Allah'ın yapılan dualara icabet ettiğini bildirir.",
+      "Gâfûr ismi tövbe eden kulların günahlarının bağışlandığını müjdeler.",
+      "Câmi ismi Allah'ın varlıkları ve kıyamette insanları bir araya topladığını gösterir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Esmayıhüsna",
+        "definition": "Yüce Allah'ın en güzel isimlerini ifade eden ve O'nun sıfatlarını anlamamızı sağlayan ilahi kavramdır."
+      },
+      {
+        "concept": "Rab",
+        "definition": "Sözlükte yaratan, terbiye eden, düzene koyan, rızık veren ve bütün varlıkları görüp gözeten anlamlarına gelir."
+      },
+      {
+        "concept": "Mucîb",
+        "definition": "Yüce Allah'ın kullarının dua ve dileklerine olumlu cevap vermesi ve onları işitip karşılık getirmesidir."
+      },
+      {
+        "concept": "Gâfûr",
+        "definition": "Kusurları örten, suçları bağışlayan, tövbe eden kullarının günahlarını temizleyen güzel bir ilahi isimdir."
+      },
+      {
+        "concept": "Câmi",
+        "definition": "Bütün varlıkları bir araya toplayan, buluşturup birleştiren ve güzellikleri kendisinde bulunduran demektir."
+      },
+      {
+        "concept": "İstiğfar",
+        "definition": "Kişinin kusurunun bağışlanmasını Allah'tan talep etmesi ve günahlardan kaçınarak iyi amellerini artırmasıdır."
+      },
+      {
+        "concept": "Tevekkül",
+        "definition": "İsteklerin gerçekleşmesi için gereken sebepleri yerine getirdikten sonra işin sonucunu Allah'a bırakmaktır."
+      },
+      {
+        "concept": "Mağfiret",
+        "definition": "Yüce Allah'ın günahları bağışlaması, kulun ahirette azap görmesini engelleyen merhamet tecellisidir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 5. Esmayıhüsnayı Tanıyorum Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Esmayıhüsna kavramlarının hayatımızdaki yansımaları:",
+    "categories": [
+      {
+        "name": "Rab ve Mucîb",
+        "badge": "İlahi İsimler",
+        "color": "emerald",
+        "items": [
+          "Terbiye eden",
+          "Gözetip koruyan",
+          "Dumalara cevap veren"
+        ]
+      },
+      {
+        "name": "Gâfûr ve Mağfiret",
+        "badge": "Bağışlama",
+        "color": "amber",
+        "items": [
+          "Kusurları örten",
+          "Tövbeyi kabul eden",
+          "İstiğfar eden"
+        ]
+      },
+      {
+        "name": "Câmi ve Birlik",
+        "badge": "Toplayıcılık",
+        "color": "indigo",
+        "items": [
+          "Bir araya getiren",
+          "Cemaat bilinci",
+          "Kardeşlik bağı"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Yüce Allah bütün varlıkları terbiye eder.",
+    "scrambledSentence": "Yüce bütün eder. terbiye Allah varlıkları",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Mucîb ismi dualara karşılık verir.",
+    "scrambledSentence": "Mucîb verir. karşılık ismi dualara",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Câmi ismi insanları bir araya toplar.",
+    "scrambledSentence": "insanları toplar. Câmi araya bir ismi",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Rab ismi, Allah'ın yaratan ve terbiye eden olduğunu bildirir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Mucîb ismi dualara hiçbir zaman cevap verilmeyeceğini ifade eder.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Gâfûr ismi kusurları örten ve bağışlayan anlamındadır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Esmayıhüsna kavramını en iyi tanımlar?",
+    "options": [
+      "Peygamberin sıfatları",
+      "Allah'ın en güzel isimleri",
+      "Kur'an'ın sureleri",
+      "İbadet şekilleri"
+    ],
+    "correctAnswer": "Allah'ın en güzel isimleri",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Hangisi Mucîb isminin hayatımızdaki yansımasıdır?",
+    "options": [
+      "Kusurları araştırmamak",
+      "İnsanları birleştirmek",
+      "Dualarımıza icabet edildiğini bilerek Allah'a yönelmek",
+      "Çalışıp çabalayıp tevekkül etmek"
+    ],
+    "correctAnswer": "Dualarımıza icabet edildiğini bilerek Allah'a yönelmek",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Câmi isminin gereği olarak Müslümanlar hangi ortamda bir araya gelir?",
+    "options": [
+      "Yalnız başlarına",
+      "Sadece bayramlarda",
+      "Geniş tarlalarda",
+      "Cemaatle kılınan namazlarda"
+    ],
+    "correctAnswer": "Cemaatle kılınan namazlarda",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Yüce Allah'ın en güzel isimlerine ___ denir.",
+    "options": [
+      "Esmayıhüsna",
+      "Rab",
+      "Mucîb",
+      "Câmi"
+    ],
+    "correctAnswer": "Esmayıhüsna",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Dua ve dileklere olumlu cevap veren isim ___ ismidir.",
+    "options": [
+      "Gâfûr",
+      "Mucîb",
+      "Rab",
+      "İstiğfar"
+    ],
+    "correctAnswer": "Mucîb",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Kusurları örten ve affeden ilahi isim ___ olarak adlandırılır.",
+    "options": [
+      "Câmi",
+      "Tevekkül",
+      "Gâfûr",
+      "Mağfiret"
+    ],
+    "correctAnswer": "Gâfûr",
+    "isPublished": true
+  }
+]

@@ -1,5 +1,71 @@
 [
   {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Kur'an-ı Kerim'in iç düzenini oluşturan bölümleri ve namaz dualarının anlamlarını hiç merak ettiniz mi?",
+    "thoughtStarter": "Kutsal kitabımızın bölümleri ve okuduğumuz duaların hayatımızdaki yerini birlikte keşfedelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Kur'an-ı Kerim'in iç düzenini ve temel bölümlerini kavrayabileceksiniz.",
+      "Peltek harflerin mahreçlerini ve doğru seslendirilmesini açıklayabileceksiniz.",
+      "Salli ve Barik dualarını anlamlarıyla birlikte öğrenip yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Kur'an-ı Kerim",
+        "definition": ""
+      },
+      {
+        "concept": "Vahiy",
+        "definition": ""
+      },
+      {
+        "concept": "Cebrail",
+        "definition": ""
+      },
+      {
+        "concept": "Vahiy Kâtibi",
+        "definition": ""
+      },
+      {
+        "concept": "Cüz",
+        "definition": ""
+      },
+      {
+        "concept": "Hizip",
+        "definition": ""
+      },
+      {
+        "concept": "Ayet",
+        "definition": ""
+      },
+      {
+        "concept": "Ayet Durağı",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "isPublished": true
+  },
+  {
     "htmlContent": "<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%;\n padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;\n border-radius: 8px; will-change: transform;\">\n  <iframe loading=\"lazy\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;\"\n    src=\"https://www.canva.com/design/DAHBf9ei58s/4Y_63Yyc9TkiLi3o1PmpTA/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe>\n</div>",
     "isPublished": true,
     "title": "İnteraktif Sunum",
@@ -40,5 +106,482 @@
     "isPublished": true,
     "title": "İnteraktif Sunum",
     "type": "htmlSlide"
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Kur'an-ı Kerim ayet, sure, cüz ve hizip bölümlerinden oluşan son ilahi kitaptır.",
+    "scrambledSentence": "ayet, ve Kerim hizip ilahi cüz bölümlerinden Kur'an-ı sure, kitaptır. son oluşan",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1. KUR'AN-I KERİM'İ TANIYORUM - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "1.1. Kur'an-ı Kerim'in İç Düzenini Öğreniyorum"
+      },
+      {
+        "number": 2,
+        "title": "2. Peltek Harfler"
+      },
+      {
+        "number": 3,
+        "title": "3. Bakara Suresinin 84-105. Ayetleri"
+      },
+      {
+        "number": 4,
+        "title": "4. Salli ve Barik Duaları ile Anlamları"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1.1. Kur'an-ı Kerim'in İç Düzenini Öğreniyorum",
+    "content": "<ul><li>Kur'an-ı Kerim yirmi üç yılda <mark>Cebrail</mark> aracılığıyla vahyedilmiştir.</li><li>Kitabımız yirmi sayfadan oluşan otuz <mark>cüz</mark> bölümüne ayrılmıştır.</li><li>Her cüzün beş sayfalık bölümlerine ise <mark>hizip</mark> adı verilir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-waqliNVrLS4mJP6QVbBS-10-1",
+        "question": "Kur'an-ı Kerim'in her cüzünün beş sayfalık bölümüne ne denir?",
+        "options": [
+          "Hizip",
+          "Cüz",
+          "Ayet",
+          "Sure"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-waqliNVrLS4mJP6QVbBS-10-2",
+        "question": "Aşağıdakilerden hangisi peltek harflerden biridir?",
+        "options": [
+          "Elif",
+          "ث",
+          "Mim",
+          "Sin"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-waqliNVrLS4mJP6QVbBS-10-3",
+        "question": "Salli ve Barik duaları namazın hangi bölümünde okunur?",
+        "options": [
+          "İlk rekatta",
+          "Kıyamda",
+          "Son oturuşta",
+          "Rükûda"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Peltek Harfler",
+    "content": "<ul><li>Peltek harfler <mark>dil</mark> ve ön dişlerin uçlarından seslendirilir.</li><li>Alfabedeki <mark>ث</mark>, ذ ve ظ harfleri peltek harflerdir.</li><li>Harflerin yanlış okunması kelimenin <mark>anlamını</mark> değiştirebilir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Yüce kitabımız Kur'an-ı Kerim otuz eşit [1] bölümünden oluşur.\nDil ucunun dişlere değdirilmesiyle okunan harflere [2] harfler denir.\nNamazların son oturuşlarında Salli ve [3] duaları okunur.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "cüz",
+        "hint": "Yirmi sayfalık bölümler"
+      },
+      {
+        "id": "2",
+        "targetWord": "peltek",
+        "hint": "Dişlerin ucundan çıkan sesler"
+      },
+      {
+        "id": "3",
+        "targetWord": "Barik",
+        "hint": "Salli ile birlikte okunan dua"
+      }
+    ],
+    "distractors": [
+      "sure",
+      "hizip"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Bakara Suresinin 84-105. Ayetleri",
+    "content": "<ul><li>Kur'an okumaya başlarken mutlaka <mark>euzübesmele</mark> çekilmelidir.</li><li>Ayetleri okurken <mark>abdestli</mark> olmaya özen gösterilmelidir.</li><li>Harflerin mahreçlerine ve <mark>tecvit</mark> kurallarına dikkat edilmelidir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "4. Salli ve Barik Duaları ile Anlamları",
+    "content": "<ul><li>Salli ve Barik duaları namazların <mark>son oturuşlarında</mark> okunur.</li><li>Bu dualarda Peygamberimize ve <mark>Hz. İbrahim'e</mark> rahmet istenir.</li><li>Hz. Muhammed'e saygı bildirmek için okunan dualara <mark>salavat</mark> denir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-waqliNVrLS4mJP6QVbBS-14-1",
+        "question": "Kur'an-ı Kerim kaç yılda indirilmiştir?",
+        "options": [
+          "Yirmi üç",
+          "Kırk",
+          "On",
+          "Otuz"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-waqliNVrLS4mJP6QVbBS-14-2",
+        "question": "Aşağıdaki harflerden hangisi kalın ve kuvvetli bir peltek harftir?",
+        "options": [
+          "ث",
+          "ظ",
+          "ذ",
+          "ب"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-waqliNVrLS4mJP6QVbBS-14-3",
+        "question": "Kur'an-ı Kerim'in toplam hizip sayısı kaçtır?",
+        "options": [
+          "Otuz",
+          "Yirmi",
+          "Yüz yirmi",
+          "Yüz"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-waqliNVrLS4mJP6QVbBS-14-4",
+        "question": "Hz. Muhammed'e saygı bildirmek için okunan dua ifadesi nedir?",
+        "options": [
+          "Kelime-i Şehadet",
+          "İhlas",
+          "Fatiha",
+          "Salavat"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-waqliNVrLS4mJP6QVbBS-14-5",
+        "question": "Kur'an-ı Kerim'i indiren melek kimdir?",
+        "options": [
+          "Cebrail",
+          "Mikail",
+          "İsrafil",
+          "Azrail"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 1. KUR'AN-I KERİM'İ TANIYORUM – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Kur'an-ı Kerim",
+        "definition": "Yüce Allah tarafından Hz. Muhammed'e indirilen son ilahi kitap."
+      },
+      {
+        "term": "Vahiy",
+        "definition": "Allah'ın buyruk, yasak ve öğütlerini özel yollarla peygamberlerine iletmesi."
+      },
+      {
+        "term": "Cebrail",
+        "definition": "Allah'ın vahiylerini peygamberlere ulaştırmakla görevli olan melek."
+      },
+      {
+        "term": "Vahiy Kâtibi",
+        "definition": "İndirilen ilahi sözleri Peygamberimizin emriyle yazıya geçiren görevliler."
+      },
+      {
+        "term": "Cüz",
+        "definition": "İlahi kitabımızın yirmi sayfadan oluşan otuz eşit bölümünden her biri."
+      },
+      {
+        "term": "Hizip",
+        "definition": "İlahi kitabımızın her cüzünün beş sayfalık bölümü."
+      },
+      {
+        "term": "Ayet",
+        "definition": "İlahi kitabımızın surelerini oluşturan, özel işaretlerle ayrılmış her bir cümle."
+      },
+      {
+        "term": "Ayet Durağı",
+        "definition": "Okuma yaparken cümlelerin bittiğini ve diğerinin başladığını gösteren yuvarlak işaretler."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kur'an-ı Kerim\"",
+        "scrambledWord": "KR'A-NIU KRMEİ",
+        "correctAnswer": "Kur'an-ı Kerim"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vahiy\"",
+        "scrambledWord": "VHYAİ",
+        "correctAnswer": "Vahiy"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cebrail\"",
+        "scrambledWord": "EİACRLB",
+        "correctAnswer": "Cebrail"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vahiy Kâtibi\"",
+        "scrambledWord": "HAVYİ KBİİTÂ",
+        "correctAnswer": "Vahiy Kâtibi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cüz\"",
+        "scrambledWord": "ÜCZ",
+        "correctAnswer": "Cüz"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hizip\"",
+        "scrambledWord": "HZPİİ",
+        "correctAnswer": "Hizip"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ayet\"",
+        "scrambledWord": "AEYT",
+        "correctAnswer": "Ayet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ayet Durağı\"",
+        "scrambledWord": "ETYA DRUĞIA",
+        "correctAnswer": "Ayet Durağı"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "1. KUR'AN-I KERİM'İ TANIYORUM - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Kur'an-ı Kerim, Hz. Muhammed'e Cebrail aracılığıyla indirilen son ilahi kitaptır.",
+      "Kur'an otuz cüz ve yüz yirmi hizipten meydana gelmektedir.",
+      "Dil ucu ile üst ön dişlerin ucundan çıkarılan harflere peltek harfler denir.",
+      "ث, ذ ve ظ harfleri peltek harfler grubunda yer alır.",
+      "Salli ve Barik duaları namazların son oturuşunda okunur."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Kur'an-ı Kerim",
+        "definition": "Yüce Allah tarafından Hz. Muhammed'e indirilen son ilahi kitap."
+      },
+      {
+        "concept": "Vahiy",
+        "definition": "Allah'ın buyruk, yasak ve öğütlerini özel yollarla peygamberlerine iletmesi."
+      },
+      {
+        "concept": "Cebrail",
+        "definition": "Allah'ın vahiylerini peygamberlere ulaştırmakla görevli olan melek."
+      },
+      {
+        "concept": "Vahiy Kâtibi",
+        "definition": "İndirilen ilahi sözleri Peygamberimizin emriyle yazıya geçiren görevliler."
+      },
+      {
+        "concept": "Cüz",
+        "definition": "İlahi kitabımızın yirmi sayfadan oluşan otuz eşit bölümünden her biri."
+      },
+      {
+        "concept": "Hizip",
+        "definition": "İlahi kitabımızın her cüzünün beş sayfalık bölümü."
+      },
+      {
+        "concept": "Ayet",
+        "definition": "İlahi kitabımızın surelerini oluşturan, özel işaretlerle ayrılmış her bir cümle."
+      },
+      {
+        "concept": "Ayet Durağı",
+        "definition": "Okuma yaparken cümlelerin bittiğini ve diğerinin başladığını gösteren yuvarlak işaretler."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1. KUR'AN-I KERİM'İ TANIYORUM Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Kur'an'ın iç düzeni, peltek harfler ve namaz dualarını kategorize edelim.",
+    "categories": [
+      {
+        "name": "İç Düzen",
+        "badge": "Bölüm",
+        "color": "emerald",
+        "items": [
+          "Ayet",
+          "Cüz",
+          "Hizip"
+        ]
+      },
+      {
+        "name": "Peltek Harfler",
+        "badge": "Harf",
+        "color": "amber",
+        "items": [
+          "ث",
+          "ذ",
+          "ظ"
+        ]
+      },
+      {
+        "name": "Namaz Duaları",
+        "badge": "Dua",
+        "color": "indigo",
+        "items": [
+          "Salli",
+          "Barik",
+          "Salavat"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Kur'an-ı Kerim son ilahi kitaptır",
+    "scrambledSentence": "Kerim kitaptır son Kur'an-ı ilahi",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Peltek harfler dişlerin ucundan çıkarılır",
+    "scrambledSentence": "dişlerin harfler Peltek çıkarılır ucundan",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Salli ve Barik duaları okunur",
+    "scrambledSentence": "okunur Salli ve Barik duaları",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Kur'an-ı Kerim toplam otuz cüzden oluşur.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Türkçede peltek harfler doğal olarak bulunur.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Salli ve Barik duaları namazların son oturuşunda okunur.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Kur'an-ı Kerim'in her bir cüzü kaç sayfadan oluşur?",
+    "options": [
+      "On",
+      "Beş",
+      "Kırk",
+      "Yirmi"
+    ],
+    "correctAnswer": "Yirmi",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Aşağıdakilerden hangisi ince ve yumuşak peltek harflerdendir?",
+    "options": [
+      "ث",
+      "ظ",
+      "Mim",
+      "Elif"
+    ],
+    "correctAnswer": "ث",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Salli ve Barik dualarında hangi peygamberin ailesi de anılmaktadır?",
+    "options": [
+      "Hz. Âdem",
+      "Hz. İbrahim",
+      "Hz. Musa",
+      "Hz. Nuh"
+    ],
+    "correctAnswer": "Hz. İbrahim",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kur'an-ı Kerim ___ yılda parça parça indirilmiştir.",
+    "options": [
+      "on",
+      "kırk",
+      "yirmi üç",
+      "beş"
+    ],
+    "correctAnswer": "yirmi üç",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Kur'an'da her cüzde dört tane ___ bulunur.",
+    "options": [
+      "ayet",
+      "sure",
+      "cüz",
+      "hizip"
+    ],
+    "correctAnswer": "hizip",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Peygamberimize saldı ve bereket dilemek için okunan dualara ___ denir.",
+    "options": [
+      "salavat",
+      "ayet",
+      "vahiy",
+      "cüz"
+    ],
+    "correctAnswer": "salavat",
+    "isPublished": true
   }
 ]

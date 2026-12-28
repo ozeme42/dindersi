@@ -47,11 +47,6 @@
     "isPublished": true
   },
   {
-    "type": "pdfSlide",
-    "title": "PDF / Sunu Slaytı",
-    "pdfUrl": "https://drive.google.com/file/d/1Mqh1-piM1bzDBaTKmtoThYrrZpRNset_/view?usp=drive_link"
-  },
-  {
     "title": "İlahi Kitaplar Nedir?",
     "content": "<ul><li>İlahi kitaplar, insanların dünya ve ahirette mutlu olabilmeleri için Allah tarafından peygamberler aracılığıyla gönderilen kutsal kitaplardır.</li><li>Bu kitaplar, insanlara doğru yolu göstermeyi ve Allah'ın emirlerini öğretmeyi amaçlar.</li></ul>",
     "type": "content"

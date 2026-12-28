@@ -1,0 +1,545 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Günlük hayatımızda korktuğumuz veya zarar görebileceğimiz durumlarda kimden ve nasıl yardım isteriz?",
+    "thoughtStarter": "Öğrencilerin günlük hayattaki sığınma ve yardım arama tecrübelerini paylaşmalarını sağlayın.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Kur'an-ı Kerim okurken tenvin ve sakin nun kurallarını kavrayabileceksiniz.",
+      "Bakara suresinin 135-163. ayetleri ile Ankebut suresinin 41. ayetindeki ana mesajları açıklayabileceksiniz.",
+      "Felak suresini okuyarak anlamını ve yaratılmışların şerrinden Allah'a sığınmanın önemini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Tenvin",
+        "definition": ""
+      },
+      {
+        "concept": "Sakin Nun",
+        "definition": ""
+      },
+      {
+        "concept": "İdgam",
+        "definition": ""
+      },
+      {
+        "concept": "İdgam Mealgunne",
+        "definition": ""
+      },
+      {
+        "concept": "İdgam Bilagunne",
+        "definition": ""
+      },
+      {
+        "concept": "Gunne",
+        "definition": ""
+      },
+      {
+        "concept": "Vakıf",
+        "definition": ""
+      },
+      {
+        "concept": "Şedde",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "KrENViMJXNS0NcEGA9NA",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Kur'an-ı Kerim okurken tecvit kurallarını uygulamak okuyuşu güzelleştirir ve anlamı korur.",
+    "scrambledSentence": "korur. ve kurallarını güzelleştirir tecvit okurken uygulamak anlamı okuyuşu Kur'an-ı Kerim",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3. KUR'AN-I KERİM'İ ÖĞRENİYORUM - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Tenvin ve Sakin Nunun Hâlleri: İdgamlar"
+      },
+      {
+        "number": 2,
+        "title": "2. Bakara Suresinin 135-163. Ayetleri"
+      },
+      {
+        "number": 3,
+        "title": "3. Sureleri Tanıyorum: Ankebut Suresi"
+      },
+      {
+        "number": 4,
+        "title": "4. Felak Suresi ve Anlamı"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Tenvin ve Sakin Nunun Hâlleri",
+    "content": "<ul><li>Kelimenin sonunda yer alan çift harekelere <mark>Tenvin</mark> denir ve nun sesi verir.</li><li>Cezimli nun harfine ise <mark>Sakin Nun</mark> adı verilir.</li><li>Sakin bir harfin harekeli başka bir harfe katılmasına <mark>İdgam</mark> denir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-KrENViMJXNS0NcEGA9NA-10-1",
+        "question": "Aşağıdakilerden hangisi kelimenin sonundaki çift harekeli nun sesini veren işarettir?",
+        "options": [
+          "Şedde",
+          "Cezim",
+          "Med",
+          "Tenvin"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-KrENViMJXNS0NcEGA9NA-10-2",
+        "question": "Genizden çıkarılan nağmeli sesin adı nedir?",
+        "options": [
+          "Gunne",
+          "Vakıf",
+          "İdgam",
+          "Mahreç"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-KrENViMJXNS0NcEGA9NA-10-3",
+        "question": "Felak suresi kaç ayetten oluşmaktadır?",
+        "options": [
+          "Dört",
+          "Beş",
+          "Altı",
+          "Yedi"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Bakara Suresinin 135-163. Ayetleri",
+    "content": "<ul><li>Kur'an-ı Kerim inananlar için bir şifa ve <mark>rahmet</mark> kaynağıdır.</li><li>Ayetleri yüzünden okurken mahreç ve <mark>tecvit</mark> kurallarına dikkat edilmelidir.</li><li>Düzenli Kur'an okumak insana huzur ve <mark>güven</mark> verir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Kur'an-ı Kerim okunurken tecvit kurallarına ve [1] yerlerine dikkat edilmelidir.\nSakin nun veya tenvinden sonra bazı harflerin gelmesiyle [2] kuralı oluşur.\nFelak suresinde her türlü şerden ve kötülükten [3] sığınmamız emredilir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "durak",
+        "hint": "Nefes almak için durulan yer"
+      },
+      {
+        "id": "2",
+        "targetWord": "idgam",
+        "hint": "Harfleri birbirine katma kuralı"
+      },
+      {
+        "id": "3",
+        "targetWord": "Allah'a",
+        "hint": "Yüce yaratıcımız"
+      }
+    ],
+    "distractors": [
+      "med",
+      "sure"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Ankebut Suresi ve Örümcek Yuvası",
+    "content": "<ul><li>Ankebut suresinin 41. ayetinde örümcek yuvasının <mark>çürük</mark> olduğu vurgulanır.</li><li>Allah'tan başkasından yardım beklemek inancı <mark>zedeler</mark> ve zayıflatır.</li><li>Güven ve teslimiyet sadece <mark>Allah'a</mark> mahsustur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Felak Suresi ve Anlamı",
+    "content": "<ul><li>Felak suresi adını sabah anlamına gelen <mark>felak</mark> kelimesinden alır.</li><li>Sure beş ayetten oluşur ve Mekke'de <mark>inmiştir</mark>.</li><li>Yaratılmışların şerrinden ve gecenin karanlığından <mark>Allah'a</mark> sığınılır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-KrENViMJXNS0NcEGA9NA-14-1",
+        "question": "Cezimli olan nun harfine ne ad verilir?",
+        "options": [
+          "Tenvin",
+          "Şedde",
+          "Vakıf",
+          "Sakin Nun"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-KrENViMJXNS0NcEGA9NA-14-2",
+        "question": "İdgam çeşitlerinden gunneli olanın adı nedir?",
+        "options": [
+          "İdgam Mealgunne",
+          "İdgam Bilagunne",
+          "İzhar",
+          "İklab"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-KrENViMJXNS0NcEGA9NA-14-3",
+        "question": "Ankebut suresi 41. ayette hangi hayvandan örnek verilmiştir?",
+        "options": [
+          "Karınca",
+          "Örümcek",
+          "Arı",
+          "Kuş"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-KrENViMJXNS0NcEGA9NA-14-4",
+        "question": "Felak kelimesinin sözlük anlamı nedir?",
+        "options": [
+          "Gece",
+          "Güneş",
+          "Sabah",
+          "Yıldız"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-KrENViMJXNS0NcEGA9NA-14-5",
+        "question": "Kur'an okunurken durak yerlerinde durmaya ne denir?",
+        "options": [
+          "Gunne",
+          "Tenvin",
+          "Cezim",
+          "Vakıf"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 3. KUR'AN-I KERİM'İ ÖĞRENİYORUM – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Tenvin",
+        "definition": "Kelimenin son harfinde bulunan ve nun sesi veren çift hareke işaretidir."
+      },
+      {
+        "term": "Sakin Nun",
+        "definition": "Cezimli olan nun harfidir ve hem yazıda hem de okuyuşta açıkça yer alır."
+      },
+      {
+        "term": "İdgam",
+        "definition": "Sakin bir harfin, harekeli olan başka bir harfe katılarak şeddeli okunmasıdır."
+      },
+      {
+        "term": "İdgam Mealgunne",
+        "definition": "Sakin nun veya tenvinden sonra mim, nun, vaw, ya harflerinden birinin gelmesiyle oluşan İdgam Mealgunne kuralıdır."
+      },
+      {
+        "term": "İdgam Bilagunne",
+        "definition": "Sakin nun veya tenvinden sonra ra veya lam harflerinden birinin gelmesiyle oluşan gunnesiz idgamdır."
+      },
+      {
+        "term": "Gunne",
+        "definition": "Genizden çıkarılan, yani boğazın burna açıldığı boşluktan seslendirilen nağmeli sestir."
+      },
+      {
+        "term": "Vakıf",
+        "definition": "Kur'an-ı Kerim okunurken durak yerlerinde durmaktır ve nefes almak veya anlamı pekiştirmek için yapılır."
+      },
+      {
+        "term": "Şedde",
+        "definition": "Bir harfin iki kez okunmasını sağlayan ve yazıda harfin üzerine konulan işarettir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tenvin\"",
+        "scrambledWord": "VTNNEİ",
+        "correctAnswer": "Tenvin"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sakin Nun\"",
+        "scrambledWord": "ANKSİ NNU",
+        "correctAnswer": "Sakin Nun"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İdgam\"",
+        "scrambledWord": "İGMDA",
+        "correctAnswer": "İdgam"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İdgam Mealgunne\"",
+        "scrambledWord": "DMİGA GNEUMLENA",
+        "correctAnswer": "İdgam Mealgunne"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İdgam Bilagunne\"",
+        "scrambledWord": "İDGMA NUABNLEGİ",
+        "correctAnswer": "İdgam Bilagunne"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gunne\"",
+        "scrambledWord": "NEUGN",
+        "correctAnswer": "Gunne"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vakıf\"",
+        "scrambledWord": "KFVAI",
+        "correctAnswer": "Vakıf"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şedde\"",
+        "scrambledWord": "EŞEDD",
+        "correctAnswer": "Şedde"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "3. KUR'AN-I KERİM'İ ÖĞRENİYORUM - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Tenvin, kelime sonunda nun sesi veren çift hareke işaretidir.",
+      "Sakin nun, cezirli olan nun harfidir.",
+      "İdgam, sakin bir harfin harekeli harfe katılmasıdır.",
+      "Ankebut suresi 41. ayette yalnız Allah'a güvenmek gerektiği vurgulanır.",
+      "Felak suresi beş ayettir ve sığınma duası niteliğindedir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Tenvin",
+        "definition": "Kelimenin son harfinde bulunan ve nun sesi veren çift hareke işaretidir."
+      },
+      {
+        "concept": "Sakin Nun",
+        "definition": "Cezimli olan nun harfidir ve hem yazıda hem de okuyuşta açıkça yer alır."
+      },
+      {
+        "concept": "İdgam",
+        "definition": "Sakin bir harfin, harekeli olan başka bir harfe katılarak şeddeli okunmasıdır."
+      },
+      {
+        "concept": "İdgam Mealgunne",
+        "definition": "Sakin nun veya tenvinden sonra mim, nun, vaw, ya harflerinden birinin gelmesiyle oluşan İdgam Mealgunne kuralıdır."
+      },
+      {
+        "concept": "İdgam Bilagunne",
+        "definition": "Sakin nun veya tenvinden sonra ra veya lam harflerinden birinin gelmesiyle oluşan gunnesiz idgamdır."
+      },
+      {
+        "concept": "Gunne",
+        "definition": "Genizden çıkarılan, yani boğazın burna açıldığı boşluktan seslendirilen nağmeli sestir."
+      },
+      {
+        "concept": "Vakıf",
+        "definition": "Kur'an-ı Kerim okunurken durak yerlerinde durmaktır ve nefes almak veya anlamı pekiştirmek için yapılır."
+      },
+      {
+        "concept": "Şedde",
+        "definition": "Bir harfin iki kez okunmasını sağlayan ve yazıda harfin üzerine konulan işarettir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 3. KUR'AN-I KERİM'İ ÖĞRENİYORUM Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Ünitede öğrenilen temel kavramlar ve sureler:",
+    "categories": [
+      {
+        "name": "Tecvit Kuralları",
+        "badge": "Kural",
+        "color": "emerald",
+        "items": [
+          "Tenvin",
+          "Sakin Nun",
+          "İdgam Mealgunne"
+        ]
+      },
+      {
+        "name": "Sureler ve Ayetler",
+        "badge": "Sure",
+        "color": "amber",
+        "items": [
+          "Bakara Suresi",
+          "Ankebut Suresi",
+          "Felak Suresi"
+        ]
+      },
+      {
+        "name": "Temel Terimler",
+        "badge": "Terim",
+        "color": "indigo",
+        "items": [
+          "Gunne",
+          "Vakıf",
+          "Şedde"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Tenvin kelimenin son harfinde bulunur.",
+    "scrambledSentence": "Tenvin kelimenin son bulunur. harfinde",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Felak suresi beş ayetten oluşur.",
+    "scrambledSentence": "suresi oluşur. Felak beş ayetten",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Yalnızca Allah'a güvenip sığınmalıyız.",
+    "scrambledSentence": "sığınmalıyız. Yalnızca Allah'a güvenip",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Tenvin kelimenin sadece son harfinde bulunabilir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Felak suresi Medine'de inmiştir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Gunne genizden çıkarılan nağmeli bir sestir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi tenvin çeşitlerinden biri değildir?",
+    "options": [
+      "İki Üstün",
+      "İki Esre",
+      "İki Cezim",
+      "İki Ötre"
+    ],
+    "correctAnswer": "İki Cezim",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Ankebut suresinin 41. ayetinde hangi kavramın zayıflığı vurgulanır?",
+    "options": [
+      "Dağlar",
+      "Denizler",
+      "Yıldızlar",
+      "Örümcek yuvası"
+    ],
+    "correctAnswer": "Örümcek yuvası",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Aşağıdakilerden hangisi Felak suresinin özelliklerindendir?",
+    "options": [
+      "Beş ayettir",
+      "On ayettir",
+      "Medine'de inmiştir",
+      "Kur'an'ın ilk suresidir"
+    ],
+    "correctAnswer": "Beş ayettir",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Tenvin kelimenin son harfinde bulunan ve ___ sesi veren çift harekedir.",
+    "options": [
+      "mim",
+      "nun",
+      "ra",
+      "lam"
+    ],
+    "correctAnswer": "nun",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Felak suresi adını sabah anlamına gelen ___ kelimesinden alır.",
+    "options": [
+      "şer",
+      "vakıf",
+      "felak",
+      "gunne"
+    ],
+    "correctAnswer": "felak",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Sakin bir harfin harekeli başka bir harfe katılmasına ___ denir.",
+    "options": [
+      "vakıf",
+      "şedde",
+      "tenvin",
+      "idgam"
+    ],
+    "correctAnswer": "idgam",
+    "isPublished": true
+  }
+]

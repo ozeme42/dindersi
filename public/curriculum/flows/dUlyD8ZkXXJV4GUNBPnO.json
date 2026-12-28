@@ -52,12 +52,6 @@
     "isPublished": true
   },
   {
-    "type": "pdfSlide",
-    "title": "PDF / Sunu Slaytı",
-    "pdfUrl": "https://drive.google.com/file/d/1cnkdsa3F6mKbOVnVJbHrtBvOAfYtyub1/view?usp=drive_link",
-    "isPublished": false
-  },
-  {
     "type": "visual",
     "title": "Görsel İnceleme",
     "imageUrl": "https://lh3.googleusercontent.com/d/1Pgyes2aR9QYDWJvQsbWmkhtzpfQly1UQ"

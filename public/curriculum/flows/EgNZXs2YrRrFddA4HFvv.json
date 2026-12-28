@@ -1,177 +1,536 @@
 [
   {
-    "isPublished": true,
-    "items": [
-      "Kur'an harflerinin okunuş özelliklerini ve çeşitlerini öğreneceksiniz.",
-      "Kur'an harflerini ince, kalın, peltek ve boğaz harfleri olarak sınıflandırabileceksiniz.",
-      "Harflerin mahreçlerini (çıkış yerlerini) dikkate alarak doğru telaffuz edebileceksiniz."
-    ],
-    "type": "objectiveList",
-    "title": "🎯 Öğrenme Hedefleri"
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Kur'an-ı Kerim harflerini okurken neden bazı sesleri çıkarırken dilimizi dişlerimizin arasına koyarız veya sesleri boğazımızdan duyururuz?",
+    "thoughtStarter": "Sınıfta parmak kaldırarak Kur'an harflerini telaffuz ederken karşılaştığınız farklı ses denemelerini arkadaşlarınızla paylaşın.",
+    "isPublished": true
   },
   {
-    "isPublished": true,
-    "title": "2. Harfler ve Özellikleri - Konu Başlıkları",
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Kur'an harflerinin okunuş özelliklerini ve mahreçlerini kavrayabileceksiniz.",
+      "Kalın, ince, peltek ve boğaz harflerini doğru bir şekilde sınıflandırabileceksiniz.",
+      "Harflerin yanlış telaffuz edilmesinin kelime anlamlarını nasıl değiştireceğini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Mahreç",
+        "definition": ""
+      },
+      {
+        "concept": "Peltek Harfler",
+        "definition": ""
+      },
+      {
+        "concept": "Kur'an Alfabesi",
+        "definition": ""
+      },
+      {
+        "concept": "Kalın Harfler",
+        "definition": ""
+      },
+      {
+        "concept": "İnce Harfler",
+        "definition": ""
+      },
+      {
+        "concept": "Boğaz Harfleri",
+        "definition": ""
+      },
+      {
+        "concept": "Dil Harfleri",
+        "definition": ""
+      },
+      {
+        "concept": "Dudak Harfleri",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "topicId": "EgNZXs2YrRrFddA4HFvv",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Kur'an harflerini doğru okumak için mahreç kurallarına dikkat etmek gerekir.",
+    "scrambledSentence": "Kur'an gerekir. için etmek doğru kurallarına harflerini mahreç dikkat okumak",
+    "isPublished": true
+  },
+  {
     "type": "topicOutline",
+    "title": "2. Harfler ve Özellikleri - Konu Başlıkları",
     "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
     "items": [
       {
         "number": 1,
-        "title": "Kur'an Harfleri ve Özellikleri"
+        "title": "2.1. Kur'an Harfleri"
       },
       {
-        "title": "Okunuşlarına Göre Harfler",
-        "number": 2
+        "number": 2,
+        "title": "2.2. Okunuşlarına Göre Harfler"
       },
       {
         "number": 3,
-        "title": "Harflerin Mahreçleri (Çıkış Yerleri)"
+        "title": "2.3. Harflerin Mahreçleri"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1.2.1. Kur'an Harfleri",
+    "content": "<ul><li>Kur'an alfabesi toplam yirmi sekiz harften meydana gelir ve <mark>sağdan sola</mark> yazılıp okunur.</li><li>Lâmelif (لا) harfi müstakil bir harf olmayıp lâm (ل) ve elif (ا) harflerinin birleşmesiyle oluşur.</li><li>Harfleri doğru bir şekilde telaffuz edebilmek için öğretmen rehberliğinde koro halinde tekrarlar yapılmalıdır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-EgNZXs2YrRrFddA4HFvv-10-1",
+        "question": "Kur'an alfabesi toplam kaç harften oluşur?",
+        "options": [
+          "Yirmi dokuz",
+          "Otuz",
+          "Yirmi altı",
+          "Yirmi sekiz"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-EgNZXs2YrRrFddA4HFvv-10-2",
+        "question": "Aşağıdakilerden hangisi Lâmelif (لا) harfinin oluşumunu açıklar?",
+        "options": [
+          "Lâm ve elif harflerinin birleşimidir",
+          "Müstakil bir harftir",
+          "Boğaz harfidir",
+          "Peltek bir harftir"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-EgNZXs2YrRrFddA4HFvv-10-3",
+        "question": "Kur'an harfleri hangi yöne doğru yazılır ve okunur?",
+        "options": [
+          "Soldan sağa",
+          "Sağdan sola",
+          "Yukarıdan aşağıya",
+          "Aşağıdan yukarıya"
+        ],
+        "correctAnswerIndex": 1
       }
     ]
   },
   {
     "type": "content",
-    "title": "Kur'an Harfleri ve Özellikleri",
-    "isPublished": true,
-    "content": "<ul><li>Kur'an alfabesi yirmi sekiz harften meydana gelir.</li><li>Bu harflerle oluşturulan kelimeler sağdan sola doğru yazılır ve okunur.</li><li>Lâmelif müstakil bir harf değildir, lâm ve elif harflerinin birleşmesinden oluşur.</li></ul>"
+    "title": "1.2.2. Okunuşlarına Göre Harfler",
+    "content": "<ul><li>Kur'an harfleri okunuşlarına göre ince harfler ve <mark>kalın harfler</mark> olmak üzere iki ana gruba ayrılır.</li><li>Peltek harfler olan ث, ذ ve ظ harfleri dil ucunun üst ön diş uçlarına temas etmesiyle seslendirilir.</li><li>Boğaz harfleri boğazdan gelen titreşimle okunur; bunlardan ا, ح, ع ince, خ, غ ise kalın harflerdir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Kur'an-ı Kerim harflerini doğru bir şekilde okuyabilmek için seslerin çıktığı yer olan [1] kurallarını bilmek gerekir.\nOkunuşlarına göre harfler ince ve kalın olarak ayrılırken, dil ucunun diş ucuna değdiği seslere [2] harfler denir.\nHarflerin çıkış yerleri temel olarak dil, dudak ve [3] harfleri olmak üzere üç farklı gruba ayrılmaktadır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "mahreç",
+        "hint": "Harflerin çıkış yeri"
+      },
+      {
+        "id": "2",
+        "targetWord": "peltek",
+        "hint": "Diş ucundan okunan ses"
+      },
+      {
+        "id": "3",
+        "targetWord": "boğaz",
+        "hint": "Sesin içeriden geldiği bölge"
+      }
+    ],
+    "distractors": [
+      "kalın",
+      "müstakil"
+    ]
   },
   {
     "type": "content",
-    "content": "<ul><li>Kur'an harfleri ince ve kalın olmak üzere iki gruba ayrılır.</li><li>Kalın harfler tok bir sesle okunur.</li><li>Peltek harfler dil ucunun üst ön dişlerin ucuna değdirilmesiyle seslendirilir.</li><li>Boğaz harfleri boğazdan gelen bir titreşimle telaffuz edilir.</li></ul>",
-    "isPublished": true,
-    "title": "Okunuşlarına Göre Harfler"
+    "title": "1.2.3. Harflerin Mahreçleri",
+    "content": "<ul><li>Harflerin ses yolundan çıktığı yerlere <mark>mahreç</mark> adı verilir ve doğru okuma için çok önemlidir.</li><li>Harflerin çıkış yerleri temel olarak dil (diş/damak), dudak ve boğaz olmak üzere üçe ayrılır.</li><li>Bir harfin mahrecinden yanlış seslendirilmesi kelimelerin anlamlarının değişmesine yol açabilir.</li></ul>",
+    "isPublished": true
   },
   {
-    "content": "<ul><li>Mahreç, harflerin ses yolundan çıktığı yer demektir.</li><li>Harflerin çıkış yerleri dil, dudak ve boğaz olmak üzere üçe ayrılır.</li><li>Bir harfin yanlış seslendirilmesi kelimelerin anlamını değiştirebilir.</li></ul>",
-    "isPublished": true,
-    "title": "Harflerin Mahreçleri (Çıkış Yerleri)",
-    "type": "content"
-  },
-  {
-    "title": "📊 Kur'an Harfleri ve Özellikleri Sınıflandırma Tablosu",
-    "isPublished": true,
-    "categories": [
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
       {
-        "items": [
-          "Kalın Harfler: خ, ص, ض, ط, ظ, غ, ق",
-          "İnce Harfler: ا, ب, ت, ث, ج, ح, d, ذ, ر, ز, س, ش, ع, ف, ك, ل, م, ن, و, ه, ى",
-          "Peltek Harfler: ث, ذ, ظ (Dil ucu ön diş uçlarına konur)"
+        "id": "gen-q-EgNZXs2YrRrFddA4HFvv-14-1",
+        "question": "Aşağıdakilerden hangisi peltek harflerden biridir?",
+        "options": [
+          "ب",
+          "ج",
+          "ر",
+          "ث"
         ],
-        "name": "Okunuşlarına Göre Harfler",
-        "color": "emerald",
-        "badge": "İnce ve Kalın"
+        "correctAnswerIndex": 3
       },
       {
-        "color": "amber",
-        "badge": "Ses Yolu",
-        "name": "Mahreç (Çıkış Yeri) Grupları",
+        "id": "gen-q-EgNZXs2YrRrFddA4HFvv-14-2",
+        "question": "Harflerin ses yolundan çıktığı yere ne ad verilir?",
+        "options": [
+          "Mahreç",
+          "Med",
+          "İfa",
+          "Vakf"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-EgNZXs2YrRrFddA4HFvv-14-3",
+        "question": "Aşağıdakilerden hangisi boğaz harflerinden biridir?",
+        "options": [
+          "س",
+          "ح",
+          "ف",
+          "ك"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-EgNZXs2YrRrFddA4HFvv-14-4",
+        "question": "Kur'an harflerinin çıkış yerleri kaça ayrılır?",
+        "options": [
+          "İkiye",
+          "Dörde",
+          "Üçe",
+          "Beşe"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-EgNZXs2YrRrFddA4HFvv-14-5",
+        "question": "Aşağıdaki harflerden hangisi dudak harfidir?",
+        "options": [
+          "د",
+          "ط",
+          "ص",
+          "ب"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Mahreç",
+        "definition": "Harflerin ses yolundan çıktığı, seslendirildiği yere verilen isimdir."
+      },
+      {
+        "term": "Peltek Harfler",
+        "definition": "Dil ucunun üst ön dişlerin ucuna getirilerek seslendirildiği, yumuşak okunan ses grubudur."
+      },
+      {
+        "term": "Kur'an Alfabesi",
+        "definition": "Yirmi sekiz harften meydana gelen ve sağdan sola doğru yazılıp okunan Arap alfabesidir."
+      },
+      {
+        "term": "Kalın Harfler",
+        "definition": "Okunuşları sırasında sesin ağız içinde yankılandığı ses grubu harfleridir."
+      },
+      {
+        "term": "İnce Harfler",
+        "definition": "Okunuşları sırasında sesin ince ve yumuşak çıktığı harf grubudur."
+      },
+      {
+        "term": "Boğaz Harfleri",
+        "definition": "Boğazdan gelen bir titreşimle telaffuz edilen özel ses harfleridir."
+      },
+      {
+        "term": "Dil Harfleri",
+        "definition": "Çıkış yeri dil ve diş/damak bölgesi olan harf kategorisidir."
+      },
+      {
+        "term": "Dudak Harfleri",
+        "definition": "Alt ve üst dudakların yardımıyla seslendirilen harf grubudur."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mahreç\"",
+        "scrambledWord": "EMAÇRH",
+        "correctAnswer": "Mahreç"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Peltek Harfler\"",
+        "scrambledWord": "PKETLE LERFRAH",
+        "correctAnswer": "Peltek Harfler"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kur'an Alfabesi\"",
+        "scrambledWord": "R'UANK ABESFLAİ",
+        "correctAnswer": "Kur'an Alfabesi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kalın Harfler\"",
+        "scrambledWord": "AKNLI RRHLEAF",
+        "correctAnswer": "Kalın Harfler"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İnce Harfler\"",
+        "scrambledWord": "NCEİ EHRRFLA",
+        "correctAnswer": "İnce Harfler"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Boğaz Harfleri\"",
+        "scrambledWord": "OĞZBA RLFEHİAR",
+        "correctAnswer": "Boğaz Harfleri"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dil Harfleri\"",
+        "scrambledWord": "İLD REHİRALF",
+        "correctAnswer": "Dil Harfleri"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dudak Harfleri\"",
+        "scrambledWord": "KDUDA RFAİERHL",
+        "correctAnswer": "Dudak Harfleri"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Harfler ve Özellikleri - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Kur'an alfabesi 28 harften oluşur ve sağdan sola doğru okunur.",
+      "Harflerin çıktığı ve seslendirildiği yerlere mahreç denir.",
+      "Peltek harfler dil ucunun üst ön diş uçlarına değdirilmesiyle okunur.",
+      "Harfler okunuşlarına göre ince ve kalın olmak üzere iki gruba ayrılır.",
+      "Harflerin mahreçleri boğaz, dudak ve dil harfleri olmak üzere üçe ayrılır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Mahreç",
+        "definition": "Harflerin ses yolundan çıktığı, seslendirildiği yere verilen isimdir."
+      },
+      {
+        "concept": "Peltek Harfler",
+        "definition": "Dil ucunun üst ön dişlerin ucuna getirilerek seslendirildiği, yumuşak okunan ses grubudur."
+      },
+      {
+        "concept": "Kur'an Alfabesi",
+        "definition": "Yirmi sekiz harften meydana gelen ve sağdan sola doğru yazılıp okunan Arap alfabesidir."
+      },
+      {
+        "concept": "Kalın Harfler",
+        "definition": "Okunuşları sırasında sesin ağız içinde yankılandığı ses grubu harfleridir."
+      },
+      {
+        "concept": "İnce Harfler",
+        "definition": "Okunuşları sırasında sesin ince ve yumuşak çıktığı harf grubudur."
+      },
+      {
+        "concept": "Boğaz Harfleri",
+        "definition": "Boğazdan gelen bir titreşimle telaffuz edilen özel ses harfleridir."
+      },
+      {
+        "concept": "Dil Harfleri",
+        "definition": "Çıkış yeri dil ve diş/damak bölgesi olan harf kategorisidir."
+      },
+      {
+        "concept": "Dudak Harfleri",
+        "definition": "Alt ve üst dudakların yardımıyla seslendirilen harf grubudur."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 2. Harfler ve Özellikleri Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Kur'an harflerinin özelliklerine göre sınıflandırılmış temel kategorileri:",
+    "categories": [
+      {
+        "name": "Peltek Harfler",
+        "badge": "Yumuşak Okunanlar",
+        "color": "emerald",
         "items": [
-          "Dil (Diş/Damak) Harfleri: ت, ث, ج, د, ذ, ر, ز, س, ش, ص, ض, ط, ظ, ق, ك, ل, ن, ى",
-          "Dudak Harfleri: ب, ف, م, و",
-          "Boğaz Harfleri: ا, ح, خ, ع, غ, ه"
+          "ث",
+          "ذ",
+          "ظ"
         ]
       },
       {
-        "badge": "Önemli Kurallar",
+        "name": "Boğaz Harfleri",
+        "badge": "Boğazdan Çıkanlar",
+        "color": "amber",
+        "items": [
+          "ا",
+          "ح",
+          "خ"
+        ]
+      },
+      {
+        "name": "Dudak Harfleri",
+        "badge": "Dudaktan Çıkanlar",
         "color": "indigo",
         "items": [
-          "Lâmelif (لا): Müstakil bir harf değil, Lâm ve Elif'in birleşimdir.",
-          "Ra (ر) Harfi: Harekelerine göre ince veya kalın okunur.",
-          "Boğaz Harfleri: Boğazdan gelen titreşimle telaffuz edilir."
-        ],
-        "name": "Özel Okunan Harfler"
+          "ب",
+          "ف",
+          "م"
+        ]
       }
     ],
-    "type": "categoryTable",
-    "description": "Kur'an harfleri okunuşlarına ve çıkış yerlerine göre çeşitli gruplara ayrılır.",
-    "tableTitle": "Kur'an Harflerinin Grupları ve Özellikleri"
+    "isPublished": true
   },
   {
-    "isPublished": true,
-    "type": "trueFalseList",
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
-    "questions": [
-      {
-        "statement": "Kur'an-ı Kerim harfleri sağdan sola doğru yazılır ve okunur.",
-        "isTrue": true
-      },
-      {
-        "statement": "Lâmelif (لا) alfabede yer alan müstakil ve ayrı bir harftir.",
-        "isTrue": false
-      },
-      {
-        "statement": "Bir harfin yanlış seslendirilmesi kelimelerin anlamlarının değişmesine yol açabilir.",
-        "isTrue": true
-      },
-      {
-        "isTrue": false,
-        "statement": "Kur'an harfleri sadece ince harflerden oluşur."
-      }
-    ]
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Kur'an alfabesi yirmi sekiz harften oluşur.",
+    "scrambledSentence": "alfabesi Kur'an sekiz yirmi oluşur. harften",
+    "isPublished": true
   },
   {
-    "question": "Kur'an alfabesi kaç harften oluşmaktadır?",
-    "title": "❓ Kontrol Sorusu 1",
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Harflerin çıkış yerine mahreç adı verilir.",
+    "scrambledSentence": "adı verilir. Harflerin çıkış yerine mahreç",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Peltek harfler yumuşak olarak okunur.",
+    "scrambledSentence": "yumuşak okunur. Peltek harfler olarak",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Kur'an alfabesi yirmi sekiz harften meydana gelir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Mahreç harflerin yanlış okunduğu yerdir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Lâmelif alfabede müstakil bir harf değildir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
     "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdaki harflerden hangisi kalın harfler arasında yer alır?",
     "options": [
-      "26 harf",
-      "28 harf",
-      "30 harf",
-      "32 harf"
-    ],
-    "isPublished": true,
-    "correctAnswer": "28 harf"
-  },
-  {
-    "options": [
-      "ث",
       "ب",
-      "ج",
-      "م"
+      "ت",
+      "ص",
+      "س"
     ],
+    "correctAnswer": "ص",
+    "isPublished": true
+  },
+  {
     "type": "mcq",
-    "question": "Aşağıdakilerden hangisi peltek harflerden biridir?",
-    "title": "❓ Kontrol Sorusu 2",
-    "isPublished": true,
-    "correctAnswer": "ث"
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Aşağıdakilerden hangisi dudak harflerinden biri değildir?",
+    "options": [
+      "ب",
+      "م",
+      "و",
+      "د"
+    ],
+    "correctAnswer": "د",
+    "isPublished": true
   },
   {
-    "isPublished": true,
     "type": "mcq",
-    "question": "Harflerin ses yolundan çıktığı yerleri ifade eden kavram aşağıdakilerden hangisidir?",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Harfleri mahreçlerine uygun okumak neyi önler?",
     "options": [
-      "Mahreç",
-      "Harekeli",
-      "Med",
-      "Cezim"
+      "Anlamın değişmesini",
+      "Yazıların silinmesini",
+      "Kitabın yıpranmasını",
+      "Sayfa sayısının azalmasını"
     ],
-    "correctAnswer": "Mahreç",
-    "title": "❓ Kontrol Sorusu 3"
+    "correctAnswer": "Anlamın değişmesini",
+    "isPublished": true
   },
   {
-    "correctAnswer": "Mahreç",
     "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kur'an harfleri ___ yönünde yazılır ve okunur.",
     "options": [
-      "Mahreç",
-      "Peltek",
-      "Med",
-      "Harekeli"
+      "soldan sağa",
+      "sağdan sola",
+      "yukarıdan aşağı",
+      "aşağıdan yukarı"
     ],
-    "sentenceWithBlank": "Kur'an harflerinin çıkış yerlerine ___ denir.",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 1"
+    "correctAnswer": "sağdan sola",
+    "isPublished": true
   },
   {
-    "isPublished": true,
     "type": "fitb",
-    "title": "✍️ Boşluk Doldurma 2",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Harflerin ses yolundan çıktığı yere ___ denir.",
     "options": [
-      "getirilir",
-      "değdirilmez",
-      "saklanır",
-      "bastırılır"
+      "peltek",
+      "boğaz",
+      "mahreç",
+      "med"
     ],
-    "sentenceWithBlank": "Peltek harfler seslendirilirken dil ucu üst ön dişlerin ucuna ___.",
-    "correctAnswer": "getirilir"
+    "correctAnswer": "mahreç",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Dil ucunun üst ön diş ucuna getirilmesiyle okunan seslere ___ harfler denir.",
+    "options": [
+      "kalın",
+      "ince",
+      "dudak",
+      "peltek"
+    ],
+    "correctAnswer": "peltek",
+    "isPublished": true
   }
 ]

@@ -1,0 +1,549 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Günlük hayatımızda çevremize karşı nasıl bir duruş sergilemeliyiz?",
+    "thoughtStarter": "Arkadaşlarınızla ilişkilerinizde en çok dikkat ettiğiniz ahlaki değerleri bir cümleyle paylaşınız.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "İslam ahlakının temel yapı taşları olan edep ve hayâ kavramlarını kavrayabileceksiniz.",
+      "Günlük yaşamda dostluk, şükür ve kul hakkı bilincinin önemini açıklayabileceksiniz.",
+      "Esmâünhüsna ve ilahi mesajları hayatınıza rehber edinmeyi yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Edep",
+        "definition": ""
+      },
+      {
+        "concept": "Hayâ",
+        "definition": ""
+      },
+      {
+        "concept": "Adabımuaşeret",
+        "definition": ""
+      },
+      {
+        "concept": "Takva",
+        "definition": ""
+      },
+      {
+        "concept": "Ziynet",
+        "definition": ""
+      },
+      {
+        "concept": "Arsızlık",
+        "definition": ""
+      },
+      {
+        "concept": "İbadet",
+        "definition": ""
+      },
+      {
+        "concept": "Hikmet",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "4avHLZ3cLvZA9baoT3vh",
+    "unitId": "ynNBxRIAy7ShqljOeTgp",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "İslam ahlakı, bireyin hem Allah'a hem de çevresine karşı güzel davranışlar sergilemesini hedefler.",
+    "scrambledSentence": "Allah'a hem İslam davranışlar de çevresine bireyin ahlakı, hedefler. hem karşı güzel sergilemesini",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "4.ÜNİTE İSLAM VE GÜNLÜK HAYAT - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. İslam Ahlakının Özü: Edep ve Hayâ"
+      },
+      {
+        "number": 2,
+        "title": "2. Dostluk ve Arkadaşlık"
+      },
+      {
+        "number": 3,
+        "title": "3. Nimetlerin Kadrini Bilmek: Şükür"
+      },
+      {
+        "number": 4,
+        "title": "4. Kul Hakkını Gözetmek "
+      },
+      {
+        "number": 5,
+        "title": "5. Esmayıhüsnayı Tanıyorum"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. İslam Ahlakının Özü: Edep ve Hayâ",
+    "content": "<ul><li>İslam ahlakının özünü <mark>edep</mark> ve hayâ kavramları oluşturur.</li><li>Edep, kişinin söz ve davranışlarında nazik ve erdemli olmasını sağlar.</li><li>Hayâ ise insanı çirkin davranışlardan alıkoyan temel bir utanma duyusudur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-ynNBxRIAy7ShqljOeTgp-10-1",
+        "question": "Aşağıdakilerden hangisi edep kelimesinin sözlük anlamlarından biridir?",
+        "options": [
+          "Öfkelenmek ve bağrışmak",
+          "Tembellik yapmak",
+          "İyi tutum ve alışkanlıklar",
+          "Kötülük düşünmek"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-ynNBxRIAy7ShqljOeTgp-10-2",
+        "question": "Peygamber Efendimiz güzel ahlakı tamamlamak için gönderildiğini belirtmiştir. Buna göre aşağıdakilerden hangisi onun özelliklerindendir?",
+        "options": [
+          "İnsanları azarlaması",
+          "Hakaret etmeyi sevmesi",
+          "Kötülüğe kötülükle karşılık vermesi",
+          "Kaba söz söylememesi"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-ynNBxRIAy7ShqljOeTgp-10-3",
+        "question": "Görgü kuralları anlamına gelen ve edeb kelimesinin çoğulundan türetilen kavram hangisidir?",
+        "options": [
+          "Adabımuaşeret",
+          "Takva",
+          "Ziynet",
+          "Hikmet"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Dostluk ve Arkadaşlık",
+    "content": "<ul><li>İnsan sosyal bir varlık olarak hayatını toplum içinde sürdürür.</li><li>İyi bir dost <mark>güvenilir</mark>, dürüst ve yardımsever özellikler taşımalıdır.</li><li>Kur'an-ı Kerim müminlerin en gerçek dostunun Allah ve Resulü olduğunu bildirir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "İslam ahlakının temelini oluşturan [1] insanı her türlü çirkin davranıştan korur.\nSahip olduğumuz sayısız güzellik için [2] yaparak Allah'a olan sevgimizi gösteririz.\nToplumsal huzurun korunması için her bireyin [3] hususunda hassas davranması şarttır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "edep",
+        "hint": "Görgülü ve erdemli olma hali"
+      },
+      {
+        "id": "2",
+        "targetWord": "şükür",
+        "hint": "Nimetlerin kadrini bilip teşekkür etme"
+      },
+      {
+        "id": "3",
+        "targetWord": "kul hakkı",
+        "hint": "İnsanlar arasındaki hukuki ve ahlaki sorumluluk"
+      }
+    ],
+    "distractors": [
+      "arsızlık",
+      "israf"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Nimetlerin Kadrini Bilmek: Şükür",
+    "content": "<ul><li>Şükür, verilen sayısız <mark>nimet</mark> karşısında Yüce Allah'a kalben ve dille teşekkür etmektir.</li><li>Namaz ve oruç gibi ibadetler kulun Allah'a şükrünü ifade etme biçimleridir.</li><li>Peygamberler her daim zorlukta ve kolaylıkta şükreden örnek kullardır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "4. Kul Hakkını Gözetmek",
+    "content": "<ul><li>İslam'da haklar Allah'ın hakları ve <mark>kul hakları</mark> olarak ikiye ayrılır.</li><li>Hukuk düzeni ve din insanların haklarını korumayı esas almıştır.</li><li>Kul hakkına riayet etmek toplumsal barışın ve adaletin temelidir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-ynNBxRIAy7ShqljOeTgp-14-1",
+        "question": "Hangisi dost seçerken dikkat edilmesi gereken özelliklerden biri değildir?",
+        "options": [
+          "Dürüst olması",
+          "Merhametli olması",
+          "Yalancı ve güvenilmez olması",
+          "Yardımsever olması"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-ynNBxRIAy7ShqljOeTgp-14-2",
+        "question": "Şükür kavramı hangi organlarla yerine getirilir?",
+        "options": [
+          "Sadece dil",
+          "Yalnızca mal ve mülk",
+          "Sadece düşünce",
+          "Kalp, dil ve beden"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-ynNBxRIAy7ShqljOeTgp-14-3",
+        "question": "Aşağıdakilerden hangisi kul hakkına giren davranışlardandır?",
+        "options": [
+          "Başkasının eşyasını izinsiz almak",
+          "Yoksula yardım etmek",
+          "Dostunu ziyarete gitmek",
+          "Güzel söz söylemek"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-ynNBxRIAy7ShqljOeTgp-14-4",
+        "question": "Yüce Allah’a karşı gelmekten sakınmak ve O'nun emirlerine uymak anlamına gelen terim hangisidir?",
+        "options": [
+          "Arsızlık",
+          "Takva",
+          "Hikmet",
+          "Ziynet"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-ynNBxRIAy7ShqljOeTgp-14-5",
+        "question": "Utanma duygusunu yitirmek ve insanı kötülüğe sürüklemek anlamına gelen ifade nedir?",
+        "options": [
+          "Edep",
+          "Hayâ",
+          "Arsızlık",
+          "Adabımuaşeret"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 4.ÜNİTE İSLAM VE GÜNLÜK HAYAT – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Edep",
+        "definition": "Toplumun iyi kabul ettiği davranışlarda bulunmak, görgülü ve erdemli olmak demektir."
+      },
+      {
+        "term": "Hayâ",
+        "definition": "Kişinin çirkin davranışlardan rahatsız olup onları terk etmesi ve utanma duyusudur."
+      },
+      {
+        "term": "Adabımuaşeret",
+        "definition": "Görgü kuralları anlamına gelir ve edeb kelimesinin çoğulu olan adap sözcüğünden türetilmiştir."
+      },
+      {
+        "term": "Takva",
+        "definition": "Yüce Allah’a karşı gelmekten sakınmak ve O'nun emirlerine titizlikle uymak demektir."
+      },
+      {
+        "term": "Ziynet",
+        "definition": "İnsanın ahlakını güzelleştiren, onu zarifleştiren ve Allah katında değerli kılan süstür."
+      },
+      {
+        "term": "Arsızlık",
+        "definition": "Utanma duygusunu yitirmek anlamına gelir ve insanı çirkinleştirerek kötülüğe sürükler."
+      },
+      {
+        "term": "İbadet",
+        "definition": "Yüce Allah'ın rızasını kazanmak amacıyla O'nun koyduğu ilke ve prensiplere uymaktır."
+      },
+      {
+        "term": "Hikmet",
+        "definition": "Kur'an ve sünnet çizgisinde hayatı anlamlandırma ve doğru kararlar verme yeteneğidir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Edep\"",
+        "scrambledWord": "DEPE",
+        "correctAnswer": "Edep"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hayâ\"",
+        "scrambledWord": "AÂYH",
+        "correctAnswer": "Hayâ"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Adabımuaşeret\"",
+        "scrambledWord": "TBEUDAARMEIŞA",
+        "correctAnswer": "Adabımuaşeret"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Takva\"",
+        "scrambledWord": "TKAAV",
+        "correctAnswer": "Takva"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ziynet\"",
+        "scrambledWord": "ZETİYN",
+        "correctAnswer": "Ziynet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Arsızlık\"",
+        "scrambledWord": "ZILKRSIA",
+        "correctAnswer": "Arsızlık"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İbadet\"",
+        "scrambledWord": "İATDEB",
+        "correctAnswer": "İbadet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hikmet\"",
+        "scrambledWord": "İTEHMK",
+        "correctAnswer": "Hikmet"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "4.ÜNİTE İSLAM VE GÜNLÜK HAYAT - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "İslam ahlakının özünü edep ve hayâ duyguları oluşturur.",
+      "Güzel bir dostluk dürüstlük, sadakat ve güven temelleri üzerine kurulur.",
+      "Nimetlerin kadrini bilmek için ibadetlerle Allah'a şükretmeliyiz.",
+      "Kul hakkı hem Allah ile kul hem de kulların kendi aralarındaki ilişkileri düzenler.",
+      "Esmâünhüsna, Yüce Allah'ın en güzel isimlerini tanıyıp anlamamızı sağlar."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Edep",
+        "definition": "Toplumun iyi kabul ettiği davranışlarda bulunmak, görgülü ve erdemli olmak demektir."
+      },
+      {
+        "concept": "Hayâ",
+        "definition": "Kişinin çirkin davranışlardan rahatsız olup onları terk etmesi ve utanma duyusudur."
+      },
+      {
+        "concept": "Adabımuaşeret",
+        "definition": "Görgü kuralları anlamına gelir ve edeb kelimesinin çoğulu olan adap sözcüğünden türetilmiştir."
+      },
+      {
+        "concept": "Takva",
+        "definition": "Yüce Allah’a karşı gelmekten sakınmak ve O'nun emirlerine titizlikle uymak demektir."
+      },
+      {
+        "concept": "Ziynet",
+        "definition": "İnsanın ahlakını güzelleştiren, onu zarifleştiren ve Allah katında değerli kılan süstür."
+      },
+      {
+        "concept": "Arsızlık",
+        "definition": "Utanma duygusunu yitirmek anlamına gelir ve insanı çirkinleştirerek kötülüğe sürükler."
+      },
+      {
+        "concept": "İbadet",
+        "definition": "Yüce Allah'ın rızasını kazanmak amacıyla O'nun koyduğu ilke ve prensiplere uymaktır."
+      },
+      {
+        "concept": "Hikmet",
+        "definition": "Kur'an ve sünnet çizgisinde hayatı anlamlandırma ve doğru kararlar verme yeteneğidir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 4. ÜNİTE İSLAM VE GÜNLÜK HAYAT Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Günlük hayatımızda ahlaki değerlerin kategorize edilmiş hali:",
+    "categories": [
+      {
+        "name": "Ahlaki Erdemler",
+        "badge": "Edep",
+        "color": "emerald",
+        "items": [
+          "Edep",
+          "Hayâ",
+          "Adabımuaşeret"
+        ]
+      },
+      {
+        "name": "Sosyal İlişkiler",
+        "badge": "Dostluk",
+        "color": "amber",
+        "items": [
+          "Dostluk",
+          "Yardımseverlik",
+          "Kul Hakkı"
+        ]
+      },
+      {
+        "name": "Manevi Bilinç",
+        "badge": "Şükür",
+        "color": "indigo",
+        "items": [
+          "Şükür",
+          "Takva",
+          "Hikmet"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Edep insanı çirkin durumlardan korur.",
+    "scrambledSentence": "insanı durumlardan Edep korur. çirkin",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Şükür verilen nimetlerin kadrini bilmektir.",
+    "scrambledSentence": "Şükür bilmektir. kadrini verilen nimetlerin",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Kul hakkını gözetmek toplumsal huzurdur.",
+    "scrambledSentence": "hakkını toplumsal huzurdur. Kul gözetmek",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Edep, toplumun iyi kabul ettiği davranışlarda bulunmaktır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Hayâ duygusu insanı kötü davranışlardan uzaklaştırmaz.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Şükür sadece dil ile yapılan bir teşekkürden ibarettir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi İslam ahlakının temel taşlarındandır?",
+    "options": [
+      "Kibirlenmek",
+      "Edep ve hayâ",
+      "Yalan söylemek",
+      "Haksızlık yapmak"
+    ],
+    "correctAnswer": "Edep ve hayâ",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Kur'an-ı Kerim'e göre müminlerin en hakiki dostu kimdir?",
+    "options": [
+      "Şeytan ve inkar edenler",
+      "Sadece akrabalar",
+      "Allah, Peygamber ve müminler",
+      "Zengin komşular"
+    ],
+    "correctAnswer": "Allah, Peygamber ve müminler",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Hangi ibadet türü Allah'a şükretmenin en güzel yollarından biridir?",
+    "options": [
+      "Dedikodu yapmak",
+      "Kibirli davranmak",
+      "Hak yemek",
+      "Namaz ve oruç"
+    ],
+    "correctAnswer": "Namaz ve oruç",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "İslam ahlakının özünde ___ ve hayâ kavramları yer alır.",
+    "options": [
+      "edep",
+      "kibir",
+      "öfke",
+      "ziyんですよね"
+    ],
+    "correctAnswer": "edep",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Sahip olduğumuz nimetler için Allah'a ___ etmeliyiz.",
+    "options": [
+      "isyan",
+      "şükür",
+      "inkar",
+      "küs"
+    ],
+    "correctAnswer": "şükür",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Başkalarının haklarına saygı göstermek ___ hakkını korumaktır.",
+    "options": [
+      "mal",
+      "mülk",
+      "kul",
+      "gök"
+    ],
+    "correctAnswer": "kul",
+    "isPublished": true
+  }
+]

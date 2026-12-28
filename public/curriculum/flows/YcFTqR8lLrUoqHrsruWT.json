@@ -1,0 +1,545 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Kur'an-ı Kerim okurken harflerin bazılarını normalden daha uzun okuduğumuzun hiç farkında oldunuz mu?",
+    "thoughtStarter": "Okuma esnasında sesimizi uzatmamızı sağlayan kuralların neler olabileceğini sınıfça tahmin edelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Kur'an-ı Kerim okumada med çeşitlerini ve kurallarını kavrayabileceksiniz.",
+      "Bakara ve Şuara surelerinin belirli ayetlerini açıklayabileceksiniz.",
+      "İhlas suresinin anlamını kavrayıp hayatınızdaki yerini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Tecvit",
+        "definition": ""
+      },
+      {
+        "concept": "Med Harfleri",
+        "definition": ""
+      },
+      {
+        "concept": "Sebebimed",
+        "definition": ""
+      },
+      {
+        "concept": "Hemze",
+        "definition": ""
+      },
+      {
+        "concept": "Sükûn",
+        "definition": ""
+      },
+      {
+        "concept": "Medditabii",
+        "definition": ""
+      },
+      {
+        "concept": "Meddimuttasıl",
+        "definition": ""
+      },
+      {
+        "concept": "Meddimunfasıl",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "YcFTqR8lLrUoqHrsruWT",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Kur'an-ı Kerim'i doğru ve güzel okumak için tecvit kurallarını öğrenmeliyiz.",
+    "scrambledSentence": "Kur'an-ı doğru için öğrenmeliyiz. güzel kurallarını Kerim'i tecvit okumak ve",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "4.Kur'an-ı Kerim'i Okuyorum - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Med Çeşitleri"
+      },
+      {
+        "number": 2,
+        "title": "2. Bakara Suresinin 25-83. Ayetleri"
+      },
+      {
+        "number": 3,
+        "title": "3. Peygamber Duaları: Şuara Suresinin 83-85. Ayetleri"
+      },
+      {
+        "number": 4,
+        "title": "4. İhlas ve Kevser Sureleri ile Anlamları"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "1. Med Çeşitleri",
+    "content": "<ul><li>Kur'an-ı Kerim'i kurallarına uygun okumayı <mark>Tecvit</mark> ilmi öğretir.</li><li>Uzatma sağlayan <mark>Med Harfleri</mark> elif, vav ve ye harfleridir.</li><li>Sebepli uzatmalara <mark>Sebebimed</mark> denilmekte olup hemze ve sükûn ile oluşur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-YcFTqR8lLrUoqHrsruWT-10-1",
+        "question": "Aşağıdakilerden hangisi med harflerinden biri değildir?",
+        "options": [
+          "Elif",
+          "Cim",
+          "Vav",
+          "Ye"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-YcFTqR8lLrUoqHrsruWT-10-2",
+        "question": "Harekeli elif harfine ne ad verilir?",
+        "options": [
+          "Sükûn",
+          "Cezim",
+          "Hemze",
+          "Şedde"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-YcFTqR8lLrUoqHrsruWT-10-3",
+        "question": "Kur'an'ı hatasız okumayı öğreten ilim dalı hangisidir?",
+        "options": [
+          "Fıkıh",
+          "Kelam",
+          "Tefsir",
+          "Tecvit"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Bakara Suresinin 25-83. Ayetleri",
+    "content": "<ul><li>Bakara suresinin 25-83. ayetleri yüzünden okuma çalışmalarıyla pekiştirilir.</li><li>Ayetleri okurken <mark>mahreç</mark> kurallarına ve tecvit kaidelerine dikkat edilir.</li><li>İsriloğulları'nın tutumları ve ilahi ahitler bu ayetlerde ele alınır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Kur'an-ı Kerim'i hatasız okumak için [1] kurallarına dikkat edilmelidir.\nUzatma harfleri olan elif, vav ve ye harflerine [2] denir.\nHarekeli elif harfi ise [3] olarak adlandırılır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "tecvit",
+        "hint": "Hatasız okuma ilmi"
+      },
+      {
+        "id": "2",
+        "targetWord": "Med harfleri",
+        "hint": "Doğal uzatma harfleri"
+      },
+      {
+        "id": "3",
+        "targetWord": "hemze",
+        "hint": "Harekeli elif"
+      }
+    ],
+    "distractors": [
+      "sükûn",
+      "sebebimed"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Peygamber Duaları: Şuara Suresinin 83-85. Ayetleri",
+    "content": "<ul><li>Hz. İbrahim'in duası <mark>Şuara Suresi</mark> 83-85. ayetlerinde yer alır.</li><li>Duada hikmet, salih kimselere katılma ve ahiret mutluluğu istenir.</li><li>Peygamberler her daim Allah'a sığınarak <mark>hikmet</mark> talep etmişlerdir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "4. İhlas ve Kevser Sureleri ile Anlamları",
+    "content": "<ul><li>İhlas suresi Allah'ın birliğini ve <mark>Tevhit</mark> inancını özetler.</li><li>O'nun hiçbir şeye muhtaç olmadığını <mark>Samed</mark> sıfatı ifade eder.</li><li>Sure iman esaslarının temelini ve Yaratıcı'nın benzersizliğini vurgular.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-YcFTqR8lLrUoqHrsruWT-14-1",
+        "question": "Med harfinden sonra sebebimed gelmediğinde ne oluşur?",
+        "options": [
+          "Meddimuttasıl",
+          "Medditabii",
+          "Meddimunfasıl",
+          "Hemze"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-YcFTqR8lLrUoqHrsruWT-14-2",
+        "question": "Aşağıdakilerden hangisi bir sebebimed çeşididir?",
+        "options": [
+          "Elif",
+          "Vav",
+          "Hemze",
+          "Ye"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-YcFTqR8lLrUoqHrsruWT-14-3",
+        "question": "Hz. İbrahim'in duası hangi surede yer alır?",
+        "options": [
+          "İhlas Suresi",
+          "Kevser Suresi",
+          "Bakara Suresi",
+          "Şuara Suresi"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-YcFTqR8lLrUoqHrsruWT-14-4",
+        "question": "İhlas suresinde vurgulanan temel inanç ilkesi hangisidir?",
+        "options": [
+          "Tevhit",
+          "Oruç",
+          "Hac",
+          "Zekat"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-YcFTqR8lLrUoqHrsruWT-14-5",
+        "question": "Her şeyin kendisine muhtaç olduğu, hiçbir şeye muhtaç olmayan Yaratıcı anlamındaki kavram hangisidir?",
+        "options": [
+          "Hikmet",
+          "Samed",
+          "Mahreç",
+          "Cezim"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 4.Kur'an-ı Kerim'i Okuyorum – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Tecvit",
+        "definition": "Kur'an-ı Kerim'i harflerin çıkış yerlerine, sıfatlarına ve konumlarına uygun olarak hatasız bir biçimde okumayı öğreten ilim dalıdır."
+      },
+      {
+        "term": "Med Harfleri",
+        "definition": "Önüne geldiği harfin doğal bir şekilde uzatılmasını sağlayan elif, vav ve ye harfleridir."
+      },
+      {
+        "term": "Sebebimed",
+        "definition": "Kur'an-ı Kerim'i okurken harflerin bir elif miktarından fazla uzatılmasını gerektiren hemze ve sükûn gibi işaretlerdir."
+      },
+      {
+        "term": "Hemze",
+        "definition": "Harekeli elif harfine denir ve kelime içinde kullanıldığı yere göre uzun veya kısa şekillerde yazılır."
+      },
+      {
+        "term": "Sükûn",
+        "definition": "Harekesizlik anlamına gelir ve cezim veya şedde işaretiyle gösterilen bir med sebebidir."
+      },
+      {
+        "term": "Medditabii",
+        "definition": "Med harfinden sonra sebebimed gelmediğinde oluşan ve harfin bir elif miktarı uzatıldığı med çeşididir."
+      },
+      {
+        "term": "Meddimuttasıl",
+        "definition": "Bir kelimede med harfinden hemen sonra sebebimedden hemze gelmesiyle oluşan ve dört elif miktarı uzatılan med türüdür."
+      },
+      {
+        "term": "Meddimunfasıl",
+        "definition": "Kelimenin sonunda med harfi bulunup sonraki kelime hemze ile başlarsa oluşan dört elif miktarı uzatılan med çeşididir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tecvit\"",
+        "scrambledWord": "EVCİTT",
+        "correctAnswer": "Tecvit"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Med Harfleri\"",
+        "scrambledWord": "EMD AEFRİRLH",
+        "correctAnswer": "Med Harfleri"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sebebimed\"",
+        "scrambledWord": "SMBEEİDEB",
+        "correctAnswer": "Sebebimed"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hemze\"",
+        "scrambledWord": "EEMHZ",
+        "correctAnswer": "Hemze"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sükûn\"",
+        "scrambledWord": "SKNÜÛ",
+        "correctAnswer": "Sükûn"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Medditabii\"",
+        "scrambledWord": "MDİTİABEİD",
+        "correctAnswer": "Medditabii"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Meddimuttasıl\"",
+        "scrambledWord": "MDİMUAELTIDTS",
+        "correctAnswer": "Meddimuttasıl"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Meddimunfasıl\"",
+        "scrambledWord": "LAMNUDDFIİEMS",
+        "correctAnswer": "Meddimunfasıl"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "4.Kur'an-ı Kerim'i Okuyorum - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Tecvit, Kur'an'ı harflerin çıkış yerlerine uygun okuma ilmidir.",
+      "Med harfleri elif, vav ve ye harfleridir.",
+      "Medditabii, med harfinden sonra sebebimed gelmemesiyle oluşur.",
+      "Hz. İbrahim Şuara suresindeki dualarında hikmet ve ahiret güzelliği istemiştir.",
+      "İhlas suresi Allah'ın birliğini, tekliğini ve Samed olduğunu bildirir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Tecvit",
+        "definition": "Kur'an-ı Kerim'i harflerin çıkış yerlerine, sıfatlarına ve konumlarına uygun olarak hatasız bir biçimde okumayı öğreten ilim dalıdır."
+      },
+      {
+        "concept": "Med Harfleri",
+        "definition": "Önüne geldiği harfin doğal bir şekilde uzatılmasını sağlayan elif, vav ve ye harfleridir."
+      },
+      {
+        "concept": "Sebebimed",
+        "definition": "Kur'an-ı Kerim'i okurken harflerin bir elif miktarından fazla uzatılmasını gerektiren hemze ve sükûn gibi işaretlerdir."
+      },
+      {
+        "concept": "Hemze",
+        "definition": "Harekeli elif harfine denir ve kelime içinde kullanıldığı yere göre uzun veya kısa şekillerde yazılır."
+      },
+      {
+        "concept": "Sükûn",
+        "definition": "Harekesizlik anlamına gelir ve cezim veya şedde işaretiyle gösterilen bir med sebebidir."
+      },
+      {
+        "concept": "Medditabii",
+        "definition": "Med harfinden sonra sebebimed gelmediğinde oluşan ve harfin bir elif miktarı uzatıldığı med çeşididir."
+      },
+      {
+        "concept": "Meddimuttasıl",
+        "definition": "Bir kelimede med harfinden hemen sonra sebebimedden hemze gelmesiyle oluşan ve dört elif miktarı uzatılan med türüdür."
+      },
+      {
+        "concept": "Meddimunfasıl",
+        "definition": "Kelimenin sonunda med harfi bulunup sonraki kelime hemze ile başlarsa oluşan dört elif miktarı uzatılan med çeşididir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 4.Kur'an-ı Kerim'i Okuyorum Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Ünite genelindeki temel konuların sınıflandırılması:",
+    "categories": [
+      {
+        "name": "Tecvit Kuralları",
+        "badge": "Okuma",
+        "color": "emerald",
+        "items": [
+          "Medditabii",
+          "Meddimuttasıl",
+          "Meddimunfasıl"
+        ]
+      },
+      {
+        "name": "Peygamber Duaları",
+        "badge": "Ayet",
+        "color": "amber",
+        "items": [
+          "Hikmet",
+          "İyilik",
+          "Ahiret"
+        ]
+      },
+      {
+        "name": "Sureler",
+        "badge": "Ezber",
+        "color": "indigo",
+        "items": [
+          "İhlas Suresi",
+          "Bakara Suresi",
+          "Şuara Suresi"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Tecvit kuralları Kur'an okumayı güzelleştirir.",
+    "scrambledSentence": "Tecvit güzelleştirir. okumayı kuralları Kur'an",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Med harfleri sesi uzatmayı sağlar.",
+    "scrambledSentence": "harfleri uzatmayı sağlar. Med sesi",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "İhlas suresi tevhit inancını öğretir.",
+    "scrambledSentence": "öğretir. suresi İhlas inancını tevhit",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Med harfleri elif, vav ve ye harfleridir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Harekeli elif harfine sükûn denir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Hz. İbrahim'in duaları Şuara suresinde geçer.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Kur'an'ı hatasız okuma ilmidir?",
+    "options": [
+      "Tecvit",
+      "Tefsir",
+      "Hadis",
+      "Fıkıh"
+    ],
+    "correctAnswer": "Tecvit",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Bir kelimede med harfinden sonra sebebimed gelmesiyle oluşan med çeşidi hangisidir?",
+    "options": [
+      "Medditabii",
+      "Meddimuttasıl",
+      "Meddimunfasıl",
+      "Cezim"
+    ],
+    "correctAnswer": "Meddimuttasıl",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "İhlas suresinde Allah'ın birliğini ifade eden kavram hangisidir?",
+    "options": [
+      "Samed",
+      "Hikmet",
+      "Tevhit",
+      "Hemze"
+    ],
+    "correctAnswer": "Tevhit",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kur'an-ı Kerim'i hatasız okumayı öğreten ilme ___ denir.",
+    "options": [
+      "sükûn",
+      "hemze",
+      "sebebimed",
+      "tecvit"
+    ],
+    "correctAnswer": "tecvit",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Önüne geldiği harfin uzatılmasını sağlayan harflere ___ denir.",
+    "options": [
+      "med harfleri",
+      "sure",
+      "ayet",
+      "dualar"
+    ],
+    "correctAnswer": "med harfleri",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "İhlas suresinde Allah'ın hiçbir şeye muhtaç olmadığını belirten sıfat ___ kelimesidir.",
+    "options": [
+      "tevhit",
+      "samed",
+      "hikmet",
+      "tecvit"
+    ],
+    "correctAnswer": "samed",
+    "isPublished": true
+  }
+]
