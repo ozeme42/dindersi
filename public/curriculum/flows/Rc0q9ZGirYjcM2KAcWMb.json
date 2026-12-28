@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Dostluk ve Arkadaşlık",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-tdb-4-2-dostluk-ve-arkadaslik.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Dostluk ve kardeşlik, toplumları ayakta tutan en güçlü manevi bağlardır.",

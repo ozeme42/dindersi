@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: İslam Ahlakının Özü: Edep ve Hayâ",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-tdb-4-1-islam-ahlakinin-ozu-edep-ve-haya.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "İslam ahlakının temelini edep ve hayâ erdemleri oluşturur.",

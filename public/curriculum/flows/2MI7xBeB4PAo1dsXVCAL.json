@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Nimetlerin Kadrini Bilmek: Şükür",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-tdb-4-3-nimetlerin-kadrini-bilmek-sukur.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Yüce Allah’ın bizlere verdiği sayısız nimete karşılık şükretmek ahlaki bir görevdir.",

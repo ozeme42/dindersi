@@ -66,6 +66,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 3.ÜNİTE İSLAM'IN DİREĞİ NAMAZ",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-tdb-unite-3.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Namaz dinin direğidir ve kulun Yüce Allah ile buluşma vasıtasıdır.",

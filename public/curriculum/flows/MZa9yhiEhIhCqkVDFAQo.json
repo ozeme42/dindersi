@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Allah'ın Evleri: Mescitler",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-tdb-3-4-allah-in-evleri-mescitler.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Mescitler toplumsal hayatın merkezi olarak ibadet ve ilim yuvalarıdır.",
