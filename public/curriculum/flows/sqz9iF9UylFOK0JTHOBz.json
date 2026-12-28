@@ -1,0 +1,544 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Zor zamanlarınızda size hiç arkanızı dönmeden destek olan, en sadık arkadaşınız kimdir?",
+    "thoughtStarter": "Gerçek dostluğun fedakârlık ve zorlukları birlikte göğüslemek anlamına geldiğini hayatınızdan örneklerle paylaşın.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Hz. Peygamber'in Mekke dönemindeki zorlukları ve yakın arkadaşlarının desteğini kavrayabileceksiniz.",
+      "Hz. Ebu Bekir'in örnek kişiliğini, künyelerini ve İslam'a hizmetlerini açıklayabileceksiniz.",
+      "Sahabilerin fedakârlık anlayışını yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Halife",
+        "definition": ""
+      },
+      {
+        "concept": "Künye",
+        "definition": ""
+      },
+      {
+        "concept": "Hz. Ebu Bekir",
+        "definition": ""
+      },
+      {
+        "concept": "Zülhilal",
+        "definition": ""
+      },
+      {
+        "concept": "Atik",
+        "definition": ""
+      },
+      {
+        "concept": "Sıddık",
+        "definition": ""
+      },
+      {
+        "concept": "Tevhit",
+        "definition": ""
+      },
+      {
+        "concept": "Sahabi",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "sqz9iF9UylFOK0JTHOBz",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Peygamberimizin Mekke'deki Yakın Arkadaşları",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-siyer-2-3-peygamberimizin-mekke-deki-yakin.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Peygamberimiz Mekke döneminde en büyük desteği yakın arkadaşlarından görmüştür.",
+    "scrambledSentence": "görmüştür. Mekke döneminde desteği büyük yakın arkadaşlarından en Peygamberimiz",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3. Peygamberimizin Mekke'deki Yakın Arkadaşları - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Peygamberimizin Mekke'deki Zorlu Yılları"
+      },
+      {
+        "number": 2,
+        "title": "Hz. Ebu Bekir'in Örnek Şahsiyeti"
+      },
+      {
+        "number": 3,
+        "title": "Hz. Ebu Bekir'in Künyeleri ve Lakapları"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Peygamberimizin Mekke'deki Zorlu Yılları",
+    "content": "<ul><li>Peygamber Efendimiz <mark>Tevhit</mark> mücadelesini Mekke'de yaklaşık on üç yıl sürdürmüştür.</li><li>Mekke yılları Müslümanlar için çetin ve zorluklarla dolu bir dönem olmuştur.</li><li>Efendimiz'in en büyük destekçisi ailesinden sonra yakın arkadaşları (<mark>Sahabi</mark>) olmuştur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-sqz9iF9UylFOK0JTHOBz-10-1",
+        "question": "Peygamberimizin Mekke dönemindeki en yakın dostu ve hicret arkadaşı kimdir?",
+        "options": [
+          "Hz. Ebu Bekir",
+          "Hz. Ömer",
+          "Hz. Osman",
+          "Hz. Ali"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-sqz9iF9UylFOK0JTHOBz-10-2",
+        "question": "Hz. Ebu Bekir'e samimi ve doğrulayıcı anlamına gelen hangi unvan verilmiştir?",
+        "options": [
+          "Halife",
+          "Sıddık",
+          "Atik",
+          "Zülhilal"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-sqz9iF9UylFOK0JTHOBz-10-3",
+        "question": "Peygamber Efendimizin tevhit mücadelesi Mekke'de yaklaşık kaç yıl sürmüştür?",
+        "options": [
+          "On",
+          "Yirmi",
+          "On üç",
+          "Yirmi üç"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Hz. Ebu Bekir'in Örnek Şahsiyeti",
+    "content": "<ul><li>Hz. Ebu Bekir 573 yılında Mekke'de dünyaya gelmiş ve Teymoğulları koluna mensup olmuştur.</li><li>Cahiliye döneminin her türlü kötülüğünden uzak durmuş, putlara tapmamıştır.</li><li>Zengin olmasına rağmen mütevazı oluşu ve merhametiyle tanınan <mark>Hz. Ebu Bekir</mark> örnek bir şahsiyettir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Sevgili Peygamberimiz arkadaşlık ilişkilerine büyük önem vermiş ve [1] mücadelesini Mekke'de sürdürmüştür.\nBu zorlu dönemde Hz. Ebu Bekir malını hayır yolunda harcayarak [2] unvanını almıştır.\nPeygamberimizin vefatından sonra Müslümanların ilk [3] seçilen kişi Hz. Ebu Bekir'dir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "tevhit",
+        "hint": "Yaratanın bir olduğuna inanma temeli."
+      },
+      {
+        "id": "2",
+        "targetWord": "Zülhilal",
+        "hint": "Malını hayır yolunda harcayan anlamındaki künye."
+      },
+      {
+        "id": "3",
+        "targetWord": "halifesi",
+        "hint": "Devlet başkanlığı makamı."
+      }
+    ],
+    "distractors": [
+      "künye",
+      "sahabi"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Hz. Ebu Bekir'in Künyeleri ve Lakapları",
+    "content": "<ul><li>Peygamberimizin getirdiği haberleri şüphe etmeden doğruladığı için kendisine <mark>Sıddık</mark> denilmiştir.</li><li>Soylu ve güzel anlamlarına gelen <mark>Atik</mark> künyesiyle de anılmıştır.</li><li>Malını hayır yolunda harcadığı için <mark>Zülhilal</mark> ve vefatından sonra <mark>Halife</mark> seçilmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-sqz9iF9UylFOK0JTHOBz-14-1",
+        "question": "Hz. Ebu Bekir hangi kabilenin Teymoğulları koluna mensuptur?",
+        "options": [
+          "Kureyş",
+          "Haşimoğulları",
+          "Ümeyyeoğulları",
+          "Mahzumoğullart"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-sqz9iF9UylFOK0JTHOBz-14-2",
+        "question": "Aşağıdakilerden hangisi Hz. Ebu Bekir'in künyelerinden biri değildir?",
+        "options": [
+          "Sıddık",
+          "Faruk",
+          "Atik",
+          "Zülhilal"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-sqz9iF9UylFOK0JTHOBz-14-3",
+        "question": "Hz. Ebu Bekir'in 'Sıddık' lakabını almasının temel sebebi nedir?",
+        "options": [
+          "Çok ticaret yapması",
+          "Zengin olması",
+          "Miraç başta olmak üzere Peygamberimizin haberlerini tereddütsüz onaylaması",
+          "Medine'ye ilk hicret eden olması"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-sqz9iF9UylFOK0JTHOBz-14-4",
+        "question": "Hz. Ebu Bekir'in halifelik süresi ne kadar sürmüştür?",
+        "options": [
+          "On yıl",
+          "Dört yıl",
+          "Altı ay",
+          "İki yıl"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-sqz9iF9UylFOK0JTHOBz-14-5",
+        "question": "Peygamberimizin gökten olan iki veziri kimlerdir?",
+        "options": [
+          "Cebrail ile Mikail",
+          "Ebu Bekir ile Ömer",
+          "Osman ile Ali",
+          "Hamza ile Abbas"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Halife",
+        "definition": "Birinin ardından gelerek onun yerini alan, yönetim ve liderlik makamında temsil yetkisine sahip olan devlet başkanı."
+      },
+      {
+        "term": "Künye",
+        "definition": "Arap toplumlarında kişilerin adlarının başına baba veya evlat adları getirilerek yapılan ve genellikle onların üstün vasıflarını belirten unvan türü."
+      },
+      {
+        "term": "Hz. Ebu Bekir",
+        "definition": "Peygamberimizin en yakın dostu, hicret arkadaşı ve İslam Devleti'nin ilk halifesidir."
+      },
+      {
+        "term": "Zülhilal",
+        "definition": "Malını hayır yolunda harcayan anlamına gelen, sahabinin üstün cömertliğini belirten ifadedir."
+      },
+      {
+        "term": "Atik",
+        "definition": "Soylu ve güzel anlamlarına gelen, kişinin güzel ahlakını ve karakterini niteleyen künyelerdendir."
+      },
+      {
+        "term": "Sıddık",
+        "definition": "Özünde, sözünde ve her işinde tamamen dürüst olan, söylenenleri hiçbir kuşku duymadan doğrulayan ve inanan kimse."
+      },
+      {
+        "term": "Tevhit",
+        "definition": "Yaratanın tek olduğuna, eşi ve benzeri bulunmadığına inanmak, O'nu hiçbir ortak koşmadan yüceltmek ve birlemek esasına dayanan temel inanç."
+      },
+      {
+        "term": "Sahabi",
+        "definition": "Peygamberimizi görmüş, onun sohbetinde bulunmuş ve İslam'a inanmış yakın arkadaşlara verilen isimdir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Halife\"",
+        "scrambledWord": "HLFİEA",
+        "correctAnswer": "Halife"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Künye\"",
+        "scrambledWord": "NEKÜY",
+        "correctAnswer": "Künye"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hz. Ebu Bekir\"",
+        "scrambledWord": "ZH. UBE ERKBİ",
+        "correctAnswer": "Hz. Ebu Bekir"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Zülhilal\"",
+        "scrambledWord": "ALHLZLÜİ",
+        "correctAnswer": "Zülhilal"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Atik\"",
+        "scrambledWord": "AİKT",
+        "correctAnswer": "Atik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sıddık\"",
+        "scrambledWord": "IKDISD",
+        "correctAnswer": "Sıddık"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevhit\"",
+        "scrambledWord": "TVHTİE",
+        "correctAnswer": "Tevhit"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sahabi\"",
+        "scrambledWord": "ABİHAS",
+        "correctAnswer": "Sahabi"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "3. Peygamberimizin Mekke'deki Yakın Arkadaşları - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Peygamberimiz arkadaşlığa önem vermiş ve 'Kişi, arkadaşının dini üzereredir.' buyurmuştur.",
+      "Mekke dönemi Müslümanlar için zorlu geçmiş, Hz. Ebu Bekir en büyük destekçi olmuştur.",
+      "Hz. Ebu Bekir ticaretle uğraşmış, dürüstlüğü ve cömertliğiyle tanınmıştır.",
+      "Peygamberimiz Hz. Ebu Bekir'e doğrulayıcı anlamında 'Sıddık' künyesini vermiştir.",
+      "Hz. Ebu Bekir İslam Devleti'nin ilk halifesi seçilmiştir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Halife",
+        "definition": "Birinin ardından gelerek onun yerini alan, yönetim ve liderlik makamında temsil yetkisine sahip olan devlet başkanı."
+      },
+      {
+        "concept": "Künye",
+        "definition": "Arap toplumlarında kişilerin adlarının başına baba veya evlat adları getirilerek yapılan ve genellikle onların üstün vasıflarını belirten unvan türü."
+      },
+      {
+        "concept": "Hz. Ebu Bekir",
+        "definition": "Peygamberimizin en yakın dostu, hicret arkadaşı ve İslam Devleti'nin ilk halifesidir."
+      },
+      {
+        "concept": "Zülhilal",
+        "definition": "Malını hayır yolunda harcayan anlamına gelen, sahabinin üstün cömertliğini belirten ifadedir."
+      },
+      {
+        "concept": "Atik",
+        "definition": "Soylu ve güzel anlamlarına gelen, kişinin güzel ahlakını ve karakterini niteleyen künyelerdendir."
+      },
+      {
+        "concept": "Sıddık",
+        "definition": "Özünde, sözünde ve her işinde tamamen dürüst olan, söylenenleri hiçbir kuşku duymadan doğrulayan ve inanan kimse."
+      },
+      {
+        "concept": "Tevhit",
+        "definition": "Yaratanın tek olduğuna, eşi ve benzeri bulunmadığına inanmak, O'nu hiçbir ortak koşmadan yüceltmek ve birlemek esasına dayanan temel inanç."
+      },
+      {
+        "concept": "Sahabi",
+        "definition": "Peygamberimizi görmüş, onun sohbetinde bulunmuş ve İslam'a inanmış yakın arkadaşlara verilen isimdir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 3. Peygamberimizin Mekke'deki Yakın Arkadaşları Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Hz. Ebu Bekir'in kişisel özellikleri, künyeleri ve İslam tarihindeki yeri:",
+    "categories": [
+      {
+        "name": "Künyeleri",
+        "badge": "Unvanlar",
+        "color": "emerald",
+        "items": [
+          "Sıddık",
+          "Atik",
+          "Zülhilal"
+        ]
+      },
+      {
+        "name": "Kişisel Özellikleri",
+        "badge": "Ahlak",
+        "color": "amber",
+        "items": [
+          "Merhametli",
+          "Mütevazı",
+          "Cömert"
+        ]
+      },
+      {
+        "name": "Tarihi Rolü",
+        "badge": "Liderlik",
+        "color": "indigo",
+        "items": [
+          "Hicret arkadaşı",
+          "İlk halife",
+          "Tüccar"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Hz Ebu Bekir ilk halifedir",
+    "scrambledSentence": "Ebu Bekir halifedir Hz ilk",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Peygamberimizin en yakın dostu Ebu Bekir'dir",
+    "scrambledSentence": "dostu Ebu en Bekir'dir Peygamberimizin yakın",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Sıddık künyesi dürüstlüğü temsil eder",
+    "scrambledSentence": "künyesi Sıddık eder dürüstlüğü temsil",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Hz. Ebu Bekir Cahiliye döneminde putlara tapmamıştır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Hz. Ebu Bekir'in halifeliği on yıl sürmüştür.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Peygamberimiz ümmeti arasında en merhametli kişinin Hz. Ebu Bekir olduğunu bildirmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Hz. Ebu Bekir'in özelliklerinden biri değildir?",
+    "options": [
+      "Cömert olması",
+      "Mütevazı olması",
+      "Doğru sözlü olması",
+      "İçki içmesi"
+    ],
+    "correctAnswer": "İçki içmesi",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Hz. Ebu Bekir'in vefat ettiği yer ve yıl hangi seçenekte doğru verilmiştir?",
+    "options": [
+      "Medine / 634",
+      "Mekke / 610",
+      "Kudüs / 632",
+      "Taif / 622"
+    ],
+    "correctAnswer": "Medine / 634",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Peygamberimizin yeryüzündeki vezirleri kimlerdir?",
+    "options": [
+      "Osman ve Ali",
+      "Ebu Bekir ve Ömer",
+      "Cebrail ve Mikail",
+      "Hamza ve Bilal"
+    ],
+    "correctAnswer": "Ebu Bekir ve Ömer",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Hz. Ebu Bekir Kureyş kabilesinin ___ koluna mensuptur.",
+    "options": [
+      "Haşimoğulları",
+      "Ümeyyeoğulları",
+      "Teymoğulları",
+      "Mahzumoğulları"
+    ],
+    "correctAnswer": "Teymoğulları",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Malını hayır yolunda harcayan anlamına gelen künye ___ adıyla bilinir.",
+    "options": [
+      "Sıddık",
+      "Atik",
+      "Halife",
+      "Zülhilal"
+    ],
+    "correctAnswer": "Zülhilal",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Peygamberimiz arkadaştık konusunda 'Kişi, arkadaşının ___ üzereredir.' buyurmuştur.",
+    "options": [
+      "dini",
+      "mali",
+      "yolu",
+      "sözü"
+    ],
+    "correctAnswer": "dini",
+    "isPublished": true
+  }
+]

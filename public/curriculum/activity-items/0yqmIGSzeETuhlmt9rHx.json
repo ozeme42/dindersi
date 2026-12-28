@@ -1,0 +1,274 @@
+[
+  {
+    "id": "siyer7_0yqmIGSzeETuhlmt9rHx_c_1",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "0yqmIGSzeETuhlmt9rHx",
+    "type": "concept",
+    "content": {
+      "text": "Muhacir"
+    },
+    "createdAt": "2026-12-28T13:23:46.379Z"
+  },
+  {
+    "id": "siyer7_0yqmIGSzeETuhlmt9rHx_d_1",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "0yqmIGSzeETuhlmt9rHx",
+    "type": "definition",
+    "content": {
+      "term": "Muhacir",
+      "definition": "Mekke'den Medine'ye göç eden Müslümanlardır."
+    },
+    "createdAt": "2026-12-28T13:23:46.379Z"
+  },
+  {
+    "id": "siyer7_0yqmIGSzeETuhlmt9rHx_c_2",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "0yqmIGSzeETuhlmt9rHx",
+    "type": "concept",
+    "content": {
+      "text": "Hudeybiye Antlaşması"
+    },
+    "createdAt": "2026-12-28T13:23:46.379Z"
+  },
+  {
+    "id": "siyer7_0yqmIGSzeETuhlmt9rHx_d_2",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "0yqmIGSzeETuhlmt9rHx",
+    "type": "definition",
+    "content": {
+      "term": "Hudeybiye Antlaşması",
+      "definition": "Müslümanlar ile Mekkeli müşrikler arasında yapılan barış anlaşmasıdır."
+    },
+    "createdAt": "2026-12-28T13:23:46.379Z"
+  },
+  {
+    "id": "siyer7_0yqmIGSzeETuhlmt9rHx_c_3",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "0yqmIGSzeETuhlmt9rHx",
+    "type": "concept",
+    "content": {
+      "text": "Zeyd bin Desinne"
+    },
+    "createdAt": "2026-12-28T13:23:46.379Z"
+  },
+  {
+    "id": "siyer7_0yqmIGSzeETuhlmt9rHx_d_3",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "0yqmIGSzeETuhlmt9rHx",
+    "type": "definition",
+    "content": {
+      "term": "Zeyd bin Desinne",
+      "definition": "Müşrikler tarafından esir alınan fedakâr Mekkeli sahâbidir."
+    },
+    "createdAt": "2026-12-28T13:23:46.379Z"
+  },
+  {
+    "id": "siyer7_0yqmIGSzeETuhlmt9rHx_c_4",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "0yqmIGSzeETuhlmt9rHx",
+    "type": "concept",
+    "content": {
+      "text": "Ebu Süfyan"
+    },
+    "createdAt": "2026-12-28T13:23:46.379Z"
+  },
+  {
+    "id": "siyer7_0yqmIGSzeETuhlmt9rHx_d_4",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "0yqmIGSzeETuhlmt9rHx",
+    "type": "definition",
+    "content": {
+      "term": "Ebu Süfyan",
+      "definition": "Hudeybiye Antlaşması'nın süresini uzatmak için Medine'ye gelen müşrik lideridir."
+    },
+    "createdAt": "2026-12-28T13:23:46.379Z"
+  },
+  {
+    "id": "siyer7_0yqmIGSzeETuhlmt9rHx_c_5",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "0yqmIGSzeETuhlmt9rHx",
+    "type": "concept",
+    "content": {
+      "text": "Bilal Habeşi"
+    },
+    "createdAt": "2026-12-28T13:23:46.379Z"
+  },
+  {
+    "id": "siyer7_0yqmIGSzeETuhlmt9rHx_d_5",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "0yqmIGSzeETuhlmt9rHx",
+    "type": "definition",
+    "content": {
+      "term": "Bilal Habeşi",
+      "definition": "Peygamberimizin müezzinliğini yapan ve ona derin bir sevgiyle bağlı olan sahâbidir."
+    },
+    "createdAt": "2026-12-28T13:23:46.379Z"
+  },
+  {
+    "id": "siyer7_0yqmIGSzeETuhlmt9rHx_c_6",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "0yqmIGSzeETuhlmt9rHx",
+    "type": "concept",
+    "content": {
+      "text": "Urve"
+    },
+    "createdAt": "2026-12-28T13:23:46.379Z"
+  },
+  {
+    "id": "siyer7_0yqmIGSzeETuhlmt9rHx_d_6",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "0yqmIGSzeETuhlmt9rHx",
+    "type": "definition",
+    "content": {
+      "term": "Urve",
+      "definition": "Hudeybiye'den önce Müslümanların peygambere sevgisini görerek hayret eden müşrik elçidir."
+    },
+    "createdAt": "2026-12-28T13:23:46.379Z"
+  },
+  {
+    "id": "siyer7_0yqmIGSzeETuhlmt9rHx_c_7",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "0yqmIGSzeETuhlmt9rHx",
+    "type": "concept",
+    "content": {
+      "text": "Nisa Suresi"
+    },
+    "createdAt": "2026-12-28T13:23:46.379Z"
+  },
+  {
+    "id": "siyer7_0yqmIGSzeETuhlmt9rHx_d_7",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "0yqmIGSzeETuhlmt9rHx",
+    "type": "definition",
+    "content": {
+      "term": "Nisa Suresi",
+      "definition": "Allah ve Peygamberine itaatin önemini vurgulayan surelerden biridir."
+    },
+    "createdAt": "2026-12-28T13:23:46.379Z"
+  },
+  {
+    "id": "siyer7_0yqmIGSzeETuhlmt9rHx_c_8",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "0yqmIGSzeETuhlmt9rHx",
+    "type": "concept",
+    "content": {
+      "text": "Sadakat"
+    },
+    "createdAt": "2026-12-28T13:23:46.379Z"
+  },
+  {
+    "id": "siyer7_0yqmIGSzeETuhlmt9rHx_d_8",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "0yqmIGSzeETuhlmt9rHx",
+    "type": "definition",
+    "content": {
+      "term": "Sadakat",
+      "definition": "İnsanlar arasındaki güvene dayalı iletişimin en önemli temelidir."
+    },
+    "createdAt": "2026-12-28T13:23:46.379Z"
+  },
+  {
+    "id": "siyer7_0yqmIGSzeETuhlmt9rHx_s_1",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "0yqmIGSzeETuhlmt9rHx",
+    "type": "sentence",
+    "content": {
+      "text": "Mekkeli muhacirler Peygamber Efendimize derin bir sevgi ve saygı duymuştur."
+    },
+    "createdAt": "2026-12-28T13:23:46.379Z"
+  },
+  {
+    "id": "siyer7_0yqmIGSzeETuhlmt9rHx_s_2",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "0yqmIGSzeETuhlmt9rHx",
+    "type": "sentence",
+    "content": {
+      "text": "Sahabiler günlük hayatlarında bile Peygamberimizi örnek almaya özen göstermişlerdir."
+    },
+    "createdAt": "2026-12-28T13:23:46.379Z"
+  },
+  {
+    "id": "siyer7_0yqmIGSzeETuhlmt9rHx_s_3",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "0yqmIGSzeETuhlmt9rHx",
+    "type": "sentence",
+    "content": {
+      "text": "Urve bin Mesud Müslümanların Hz. Muhammed'e gösterdiği saygıdan etkilenmiştir."
+    },
+    "createdAt": "2026-12-28T13:23:46.379Z"
+  },
+  {
+    "id": "siyer7_0yqmIGSzeETuhlmt9rHx_s_4",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "0yqmIGSzeETuhlmt9rHx",
+    "type": "sentence",
+    "content": {
+      "text": "Zeyd bin Desinne Peygamberimizin sevgisini her şeyin üstünde tutmuştur."
+    },
+    "createdAt": "2026-12-28T13:23:46.379Z"
+  },
+  {
+    "id": "siyer7_0yqmIGSzeETuhlmt9rHx_s_5",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "0yqmIGSzeETuhlmt9rHx",
+    "type": "sentence",
+    "content": {
+      "text": "Ebu Süfyan sahabilerin Hz. Peygamber'e olan bağlılığını hayretle dile getirmiştir."
+    },
+    "createdAt": "2026-12-28T13:23:46.379Z"
+  },
+  {
+    "id": "siyer7_0yqmIGSzeETuhlmt9rHx_s_6",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "0yqmIGSzeETuhlmt9rHx",
+    "type": "sentence",
+    "content": {
+      "text": "Bilal Habeşi Peygamberimizin vefatından sonra derin bir hüzün yaşamıştır."
+    },
+    "createdAt": "2026-12-28T13:23:46.379Z"
+  },
+  {
+    "id": "siyer7_0yqmIGSzeETuhlmt9rHx_s_7",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "0yqmIGSzeETuhlmt9rHx",
+    "type": "sentence",
+    "content": {
+      "text": "Müslümanlar Peygamberimiz konuşurken onu büyük bir dikkatle dinlemişlerdir."
+    },
+    "createdAt": "2026-12-28T13:23:46.379Z"
+  },
+  {
+    "id": "siyer7_0yqmIGSzeETuhlmt9rHx_s_8",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "0yqmIGSzeETuhlmt9rHx",
+    "type": "sentence",
+    "content": {
+      "text": "Sahabilerin fedakarlıkları İslam'a olan bağlarının en büyük kanıtıdır."
+    },
+    "createdAt": "2026-12-28T13:23:46.379Z"
+  }
+]

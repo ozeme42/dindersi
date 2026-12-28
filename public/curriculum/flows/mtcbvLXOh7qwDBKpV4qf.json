@@ -1,0 +1,544 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Güvende olmadığınız bir yerde özgürce yaşayamamak size ne tür duygular hissettirirdi?",
+    "thoughtStarter": "Can ve mal güvenliğinin kalmadığı bir şehirde insanların nasıl bir çıkış yolu arayabileceğini sınıfta tartışalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Mekke döneminde yeni yurt arayışının sebeplerini kavrayabileceksiniz.",
+      "Akabe Biatleri'nin İslam'ın yayılmasındaki ve hicretin zemin hazırlanmasındaki önemini açıklayabileceksiniz.",
+      "Musab bin Umeyr'in Medine'deki tebliğ faaliyetlerini ve İkinci Akabe Biati'nin sonuçlarını yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Biat",
+        "definition": ""
+      },
+      {
+        "concept": "Medine",
+        "definition": ""
+      },
+      {
+        "concept": "Yesrib",
+        "definition": ""
+      },
+      {
+        "concept": "Mescid-i Haram",
+        "definition": ""
+      },
+      {
+        "concept": "Panayır",
+        "definition": ""
+      },
+      {
+        "concept": "Tebliğ",
+        "definition": ""
+      },
+      {
+        "concept": "Musab bin Umeyr",
+        "definition": ""
+      },
+      {
+        "concept": "Müşrik",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Yeni Yurt Arayışı",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-siyer-1-4-yeni-yurt-arayisi.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Müslümanlar Mekke'deki ağır baskılar sebebiyle yeni bir yurt arayışına yönelmiştir.",
+    "scrambledSentence": "yeni baskılar Mekke'deki yurt yönelmiştir. ağır bir sebebiyle Müslümanlar arayışına",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "4. Yeni Yurt Arayışı - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Yeni Yurt Arayışının Sebepleri"
+      },
+      {
+        "number": 2,
+        "title": "Akabe Biatleri"
+      },
+      {
+        "number": 3,
+        "title": "İkinci Akabe Biati ve Hicret Kararı"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Yeni Yurt Arayışının Sebepleri",
+    "content": "<ul><li>Mekkeli <mark>müşrikler</mark> artan baskı ve zulümleriyle Müslümanların can ve mal güvenliğini tehlikeye attılar.</li><li>Hz. Muhammed (sav) tüm zorluklara rağmen <mark>tebliğ</mark> vazifesine kararlılıkla devam etti.</li><li>İslam'ı farklı bölgelere ulaştırma arzusu Peygamberimizi <mark>panayır</mark> alanlarında insanlarla görüşmeye sevk etti.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-mtcbvLXOh7qwDBKpV4qf-10-1",
+        "question": "Mekkeli müşriklerin baskıları artınca Hz. Muhammed ne yapmıştır?",
+        "options": [
+          "Tebliğ görevinden vazgeçmiştir.",
+          "Müslümanların Mekke'yi terk etmesini yasaklamıştır.",
+          "Yeni yurt arayışına yönelmiştir.",
+          "Müşriklerle anlaşma imzalamıştır."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-mtcbvLXOh7qwDBKpV4qf-10-2",
+        "question": "Medine şehrinin İslam'dan önceki eski adı nedir?",
+        "options": [
+          "Taif",
+          "Kudüs",
+          "Hayber",
+          "Yesrib"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-mtcbvLXOh7qwDBKpV4qf-10-3",
+        "question": "Birinci Akabe Biati'nden sonra Medine'ye İslam'ı öğretmek için kim görevlendirilmiştir?",
+        "options": [
+          "Musab bin Umeyr",
+          "Hz. Ebubekir",
+          "Hz. Ömer",
+          "Hz. Ali"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Akabe Biatleri",
+    "content": "<ul><li>İslam öncesi adı <mark>Yesrib</mark> olan şehir, hicrettten sonra <mark>Medine</mark> adıyla anılmaya başlandı.</li><li>620 yılında altı Medineli ile yapılan görüşme sonrasında 621 yılında <mark>Birinci Akabe Biati</mark> gerçekleştirildi.</li><li>İlk İslam öğretmeni olarak görevlendirilen <mark>Musab bin Umeyr</mark> Medine'de İslam'ın yayılmasını sağladı.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Mekke'de artan baskılar sonucunda Hz. Muhammed yeni yurt arayışı için [1] alanlarını ziyaret etmiştir.\nMedineli altı kişiyle yapılan görüşmeler sonrasında gerçekleşen [2] ile İslam Medine'de hızla yayılmıştır.\nİkinci Akabe Biati'nin ardından Müslümanlar gizlice [3] şehrine hicret etmeye başlamıştır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "panayır",
+        "hint": "Mekke dışından gelen insanlarla buluşulan büyük pazar."
+      },
+      {
+        "id": "2",
+        "targetWord": "Birinci Akabe Biati",
+        "hint": "Medineli Müslümanların Hz. Muhammed'e söz verdiği ilk antlaşma."
+      },
+      {
+        "id": "3",
+        "targetWord": "Medine",
+        "hint": "Peygamber Şehri olarak anılan yeni yurt."
+      }
+    ],
+    "distractors": [
+      "Mescid-i Haram",
+      "Müşrik"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "İkinci Akabe Biati ve Hicret Kararı",
+    "content": "<ul><li>622 yılında 75 kişilik Medineli grup Hz. Muhammed ile görüşerek <mark>İkinci Akabe Biati</mark> gerçekleştirdi.</li><li>Medineliler Peygamberimizi canları gibi koruyacaklarına dair <mark>biat</mark> ederek söz verdiler.</li><li>Biattan sonra Müslümanlar küçük gruplar hâlinde gizlice <mark>Medine</mark>'ye hicret etmeye başladılar.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-mtcbvLXOh7qwDBKpV4qf-14-1",
+        "question": "Birinci Akabe Biati hangi yılda gerçekleşmiştir?",
+        "options": [
+          "620 yılı",
+          "622 yılı",
+          "621 yılı",
+          "610 yılı"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-mtcbvLXOh7qwDBKpV4qf-14-2",
+        "question": "İkinci Akabe Biati'ne katılan Medineli Müslüman sayısı kaç kişidir?",
+        "options": [
+          "6 kişi",
+          "12 kişi",
+          "40 kişi",
+          "75 kişi"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-mtcbvLXOh7qwDBKpV4qf-14-3",
+        "question": "Aşağıdakilerden hangisi Birinci Akabe Biati'nin özelliklerinden biridir?",
+        "options": [
+          "Dinî konularda bireysel sözler alınması",
+          "Toplumsal ve siyasi kararlar alınması",
+          "Hicretin resmen başlaması",
+          "Savaş kararı alınması"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-mtcbvLXOh7qwDBKpV4qf-14-4",
+        "question": "Medine kelimesinin İslam göçünden sonraki anlamı nedir?",
+        "options": [
+          "Güvenli Liman",
+          "Peygamber Şehri",
+          "İlim Yuvası",
+          "Huzur Vadisi"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-mtcbvLXOh7qwDBKpV4qf-14-5",
+        "question": "Hz. Peygamber'in Mekkelilerin baskısına rağmen devam ettiği temel görev hangisidir?",
+        "options": [
+          "Ticaret",
+          "Siyaset",
+          "Tebliğ",
+          "Tarım"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Biat",
+        "definition": "Söz verme, birinin hâkimiyetini kabul etme ve emirlerine bağlılığını bildirme anlamına gelen terimdir."
+      },
+      {
+        "term": "Medine",
+        "definition": "İslam göçünden sonra 'Peygamber Şehri' anlamına gelen Medinetü'r-Resul ismiyle anılmaya başlanan, İslam devletinin temellerinin atıldığı kutsal şehirdir."
+      },
+      {
+        "term": "Yesrib",
+        "definition": "İslam öncesinde Mekke'nin kuzeyinde yer alan ve daha sonra Peygamber Şehri olarak anılacak olan yerleşimin eski adıdır."
+      },
+      {
+        "term": "Mescid-i Haram",
+        "definition": "Kâbe'yi de içine alan, Müslümanların kıblesi olan ve yeryüzündeki en faziletli ibadet mekânı sayılan kutsal alandır."
+      },
+      {
+        "term": "Panayır",
+        "definition": "Hz. Muhammed'in Mekke dışından gelen insanlara İslam'ı anlattığı büyük pazarlardır."
+      },
+      {
+        "term": "Tebliğ",
+        "definition": "Dini hükümleri ve mesajları insanlara duyurma ve açıklama görevidir."
+      },
+      {
+        "term": "Musab bin Umeyr",
+        "definition": "Birinci Akabe Biati'nden sonra İslam'ı öğretmek ve Medine halkını davet etmek amacıyla görevlendirilen ilk İslam öğretmenidir."
+      },
+      {
+        "term": "Müşrik",
+        "definition": "Allah'ın varlığına inanmakla birlikte O'na ortak koşan ve İslam'ın yayılmasını engellemek için Müslümanlara baskı uygulayan Mekkeli putperestlerdir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Biat\"",
+        "scrambledWord": "AİBT",
+        "correctAnswer": "Biat"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Medine\"",
+        "scrambledWord": "NEEDİM",
+        "correctAnswer": "Medine"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Yesrib\"",
+        "scrambledWord": "YEİRSB",
+        "correctAnswer": "Yesrib"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mescid-i Haram\"",
+        "scrambledWord": "İMCDEİ-S AMHRA",
+        "correctAnswer": "Mescid-i Haram"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Panayır\"",
+        "scrambledWord": "YAIPARN",
+        "correctAnswer": "Panayır"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tebliğ\"",
+        "scrambledWord": "LTEĞİB",
+        "correctAnswer": "Tebliğ"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Musab bin Umeyr\"",
+        "scrambledWord": "UBSMA İNB MUREY",
+        "correctAnswer": "Musab bin Umeyr"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Müşrik\"",
+        "scrambledWord": "ŞRİKÜM",
+        "correctAnswer": "Müşrik"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "4. Yeni Yurt Arayışı - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Mekkeli müşriklerin artan zulümleri Hz. Peygamber'i yeni yurt arayışına yöneltmiştir.",
+      "Hz. Muhammed Mekke panayırlarına katılarak dışarıdan gelen insanlara İslam'ı anlatmıştır.",
+      "Medine'nin eski adı Yesrib olup, Hicret'ten sonra Medinetü'r-Resul denilmiştir.",
+      "Musab bin Umeyr Medine'ye ilk İslam öğretmeni olarak gönderilmiştir.",
+      "İkinci Akabe Biati'nden sonra Müslümanlar Medine'ye küçük gruplar hâlinde hicret etmiştir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Biat",
+        "definition": "Söz verme, birinin hâkimiyetini kabul etme ve emirlerine bağlılığını bildirme anlamına gelen terimdir."
+      },
+      {
+        "concept": "Medine",
+        "definition": "İslam göçünden sonra 'Peygamber Şehri' anlamına gelen Medinetü'r-Resul ismiyle anılmaya başlanan, İslam devletinin temellerinin atıldığı kutsal şehirdir."
+      },
+      {
+        "concept": "Yesrib",
+        "definition": "İslam öncesinde Mekke'nin kuzeyinde yer alan ve daha sonra Peygamber Şehri olarak anılacak olan yerleşimin eski adıdır."
+      },
+      {
+        "concept": "Mescid-i Haram",
+        "definition": "Kâbe'yi de içine alan, Müslümanların kıblesi olan ve yeryüzündeki en faziletli ibadet mekânı sayılan kutsal alandır."
+      },
+      {
+        "concept": "Panayır",
+        "definition": "Hz. Muhammed'in Mekke dışından gelen insanlara İslam'ı anlattığı büyük pazarlardır."
+      },
+      {
+        "concept": "Tebliğ",
+        "definition": "Dini hükümleri ve mesajları insanlara duyurma ve açıklama görevidir."
+      },
+      {
+        "concept": "Musab bin Umeyr",
+        "definition": "Birinci Akabe Biati'nden sonra İslam'ı öğretmek ve Medine halkını davet etmek amacıyla görevlendirilen ilk İslam öğretmenidir."
+      },
+      {
+        "concept": "Müşrik",
+        "definition": "Allah'ın varlığına inanmakla birlikte O'na ortak koşan ve İslam'ın yayılmasını engellemek için Müslümanlara baskı uygulayan Mekkeli putperestlerdir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 4. Yeni Yurt Arayışı Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Konunun temel unsurlarının kategorize edilmiş hâli:",
+    "categories": [
+      {
+        "name": "Coğrafi Mekânlar",
+        "badge": "Mekân",
+        "color": "emerald",
+        "items": [
+          "Mekke",
+          "Medine",
+          "Yesrib"
+        ]
+      },
+      {
+        "name": "Önemli Olaylar",
+        "badge": "Tarih",
+        "color": "amber",
+        "items": [
+          "Birinci Akabe Biati",
+          "İkinci Akabe Biati",
+          "Akabe Görüşmesi"
+        ]
+      },
+      {
+        "name": "Önemli Şahsiyetler",
+        "badge": "Öncü",
+        "color": "indigo",
+        "items": [
+          "Hz. Muhammed",
+          "Musab bin Umeyr",
+          "Medineli Müslümanlar"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Mekkeli müşrikler Müslümanlara baskılarını artırdılar",
+    "scrambledSentence": "artırdılar Mekkeli müşrikler Müslümanlara baskılarını",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Musab bin Umeyr Medine'ye öğretmen olarak gönderildi",
+    "scrambledSentence": "Umeyr bin Musab olarak öğretmen gönderildi Medine'ye",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Müslümanlar gizlice Medine'ye hicret ettiler",
+    "scrambledSentence": "gizlice ettiler hicret Müslümanlar Medine'ye",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Müslümanlar Mekke'de baskı gördükleri için yeni yurt arayışına çıkmışlardır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Medine şehrinin İslam'dan önceki adı Mekke'dir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Musab bin Umeyr Medine halkına İslam'ı öğretmekle görevlendirilmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Hz. Muhammed'i yeni yurt arayışına sevk eden sebeplerden biri değildir?",
+    "options": [
+      "Mekkeli müşriklerin baskı ve zulümleri",
+      "Müslümanların zenginleşmek istemesi",
+      "Can ve mal güvenliğinin kalmaması",
+      "İslam'ı Mekke dışında yayma arzusu"
+    ],
+    "correctAnswer": "Müslümanların zenginleşmek istemesi",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "İkinci Akabe Biati'nin özelliklerinden biri hangisidir?",
+    "options": [
+      "Sadece altı kişiyle yapılması",
+      "Mekke içinde gerçekleştirilmesi",
+      "Daha çok toplumsal konularda sözler alınması",
+      "Ekonomik anlaşmalar içermesi"
+    ],
+    "correctAnswer": "Daha çok toplumsal konularda sözler alınması",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Akabe vadisi nerededir?",
+    "options": [
+      "Medine'nin merkezinde",
+      "Taif sınırları içinde",
+      "Kâbe'nin içinde",
+      "Mescid-i Haram'a üç kilometre uzaklıkta"
+    ],
+    "correctAnswer": "Mescid-i Haram'a üç kilometre uzaklıkta",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Müslümanların inançlarını özgürce yaşayamaması yeni bir ___ arayışına neden olmuştur.",
+    "options": [
+      "yurt",
+      "pazar",
+      "ev",
+      "okul"
+    ],
+    "correctAnswer": "yurt",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Medine'nin İslam'dan önceki adı ___ idi.",
+    "options": [
+      "Taif",
+      "Yesrib",
+      "Kudüs",
+      "Mekke"
+    ],
+    "correctAnswer": "Yesrib",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Birinci Akabe Biati sonrasında Medine'ye İslam'ı öğretmek için ___ görevlendirilmiştir.",
+    "options": [
+      "Hz. Ebubekir",
+      "Hz. Ömer",
+      "Musab bin Umeyr",
+      "Hz. Osman"
+    ],
+    "correctAnswer": "Musab bin Umeyr",
+    "isPublished": true
+  }
+]

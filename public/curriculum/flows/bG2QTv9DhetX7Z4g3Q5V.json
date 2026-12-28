@@ -1,0 +1,544 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Hiç bütün gün hiçbir şey yemeyip içmediğiniz halde etrafınızdakilere karşı sabırlı olmaya çalıştığınız oldu mu?",
+    "thoughtStarter": "Oruç ibadetinin sadece aç kalmak olmadığını, aynı zamanda davranışlarımızı kontrol etme erdemi kazandırdığını düşünelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Peygamber Efendimizin oruç ibadetine verdiği önemi kavrayabileceksiniz.",
+      "Sevgili Peygamberimizin nafile oruçlarını ve örnek sünnetlerini açıklayabileceksiniz.",
+      "Oruç ibadetinin bireysel ve toplumsal faydalarını yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Oruç",
+        "definition": ""
+      },
+      {
+        "concept": "Sahur",
+        "definition": ""
+      },
+      {
+        "concept": "İftar",
+        "definition": ""
+      },
+      {
+        "concept": "Nafile",
+        "definition": ""
+      },
+      {
+        "concept": "Sabır",
+        "definition": ""
+      },
+      {
+        "concept": "İhlas",
+        "definition": ""
+      },
+      {
+        "concept": "Aşure",
+        "definition": ""
+      },
+      {
+        "concept": "İmtihan",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Peygamberimizin Hayatında Oruç",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-siyer-3-2-peygamberimizin-hayatinda-oruc.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Sevgili Peygamberimiz Hz. Muhammed (sav) ramazan ayı dışında da nafile oruçlar tutarak örnek olmuştur.",
+    "scrambledSentence": "ayı Peygamberimiz Hz. oruçlar Sevgili dışında (sav) örnek nafile ramazan da Muhammed olmuştur. tutarak",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. Peygamberimizin Hayatında Oruç - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Peygamberimizin Hayatında Oruç ve Nafile Oruçlar"
+      },
+      {
+        "number": 2,
+        "title": "Oruç, Sabır ve Ahlak Eğitimi"
+      },
+      {
+        "number": 3,
+        "title": "Sahur ve İftar Sünnetleri"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Peygamberimizin Hayatında Oruç ve Nafile Oruçlar",
+    "content": "<ul><li>Peygamber Efendimiz farz olan ramazan orucunun haricinde <mark>nafile</mark> oruçlara da büyük özen göstermiştir.</li><li>Pazartesi ve perşembe günleri amellerin Allah'a arz olunduğu bilinciyle bu günlerde <mark>oruç</mark> tutmuştur.</li><li>Ramazan ayından sonra en çok şaban ayında oruç tutmuş, hicri ayların 13, 14 ve 15. günlerini de değerlendirmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-bG2QTv9DhetX7Z4g3Q5V-10-1",
+        "question": "Peygamber Efendimiz hangi günlerde amellerin Allah'a arz edilmesi sebebiyle nafile oruç tutmayı tercih etmiştir?",
+        "options": [
+          "Salı ve Cuma",
+          "Pazartesi ve Perşembe",
+          "Çarşamba ve Cumartesi",
+          "Cuma ve Pazar"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-bG2QTv9DhetX7Z4g3Q5V-10-2",
+        "question": "Hadisi şerifte 'Oruç bir _______' olarak nitelendirilmiş ve kötü sözden koruyacağı vurgulanmıştır.",
+        "options": [
+          "yükttür",
+          "cezadır",
+          "kalkandır",
+          "engeldir"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-bG2QTv9DhetX7Z4g3Q5V-10-3",
+        "question": "Hz. Peygamber iftarını genellikle ne ile açmayı tercih etmiştir?",
+        "options": [
+          "Aşırı tuzlu yemekler",
+          "Kızartmalar ve hamur işleri",
+          "Sadece ağır tatlılar",
+          "Taze veya kuru hurma / su"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Oruç, Sabır ve Ahlak Eğitimi",
+    "content": "<ul><li>Oruç bir kalkandır ve insanı kötülüklerden koruyan önemli bir <mark>sabır</mark> eğitimdir.</li><li>Oruçlu bir Müslümanın kötü sözden, yalandan kaçınarak iradesine sahip olması ve <mark>ihlas</mark> ile hareket etmesi gerekir.</li><li>Peygamberimiz ölçülü olmayı tavsiye etmiş, sürekli oruç tutmak yerine dengeli ibadeti önermiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Sevgili Peygamberimiz ramazan ayı dışında [1] oruçlarına da büyük bir özen gösterirdi.\nOruçlu bir kimsenin kötü sözlerden kaçınarak [2] göstermesi ve iradesine hakim olması beklenirdi.\nBereketli olduğu için gecenin son kısmında kalkılıp [3] yapılması tavsiye edilmiştir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "nafile",
+        "hint": "Farz dışındaki gönüllü ibadetler"
+      },
+      {
+        "id": "2",
+        "targetWord": "sabır",
+        "hint": "Zorluklar karşısında metanetli olma erdemi"
+      },
+      {
+        "id": "3",
+        "targetWord": "sahur",
+        "hint": "Gecenin son kısmında yenilen bereketli yemek"
+      }
+    ],
+    "distractors": [
+      "iftar",
+      "ihlas"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Sahur ve İftar Sünnetleri",
+    "content": "<ul><li>Peygamberimiz <mark>sahur</mark> yemeğinde bereket olduğunu belirterek az bir şeyle de olsa sahura kalkılmasını öğütlemiştir.</li><li>İftarını israftan uzak, sade bir şekilde hurma veya su ile açarak <mark>iftar</mark> duaları etmiştir.</li><li>Ramazan ayında Kur'an-ı Kerim'i çokça okumuş, yoksulların halini anlayarak toplumsal dayanışmayı gözetmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-bG2QTv9DhetX7Z4g3Q5V-14-1",
+        "question": "Peygamberimizin aşure günü orucuyla ilgili tavsiyesi nasıldır?",
+        "options": [
+          "Sadece tek gün olarak tutulmaması",
+          "Bir gün öncesi veya bir gün sonrasıyla birlikte tutulması",
+          "Yılın her ayı tutulması",
+          "Sadece akşam yemeğiyle açılması"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-bG2QTv9DhetX7Z4g3Q5V-14-2",
+        "question": "Oruç ibadetinin geçmiş ümmetlere de farz kılındığını bildiren ayet hangi surede yer alır?",
+        "options": [
+          "Yasin Suresi",
+          "Fatiha Suresi",
+          "Bakara Suresi",
+          "İhlas Suresi"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-bG2QTv9DhetX7Z4g3Q5V-14-3",
+        "question": "Peygamber Efendimiz iftar sofrasını nasıl kurardı?",
+        "options": [
+          "Çok lüks ve gösterişli",
+          "Sadece et ürünlerinden oluşan",
+          "Yalnızca tatlı ağırlıklı",
+          "İsraftan uzak ve son derece sade"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-bG2QTv9DhetX7Z4g3Q5V-14-4",
+        "question": "Aşure kelimesi hangi hicri ayın onuncu gününü ifade eder?",
+        "options": [
+          "Muharrem",
+          "Şaban",
+          "Recep",
+          "Ramazan"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-bG2QTv9DhetX7Z4g3Q5V-14-5",
+        "question": "Peygamberimiz sürekli oruç tutmak isteyen bir sahabiye ne tavsiye etmiştir?",
+        "options": [
+          "Kesinlikle hiç iftar etmemesini",
+          "Ölçülü olmasını, gerektiğinde oruç tutup gerektiğinde iftar etmesini",
+          "Sadece ramazan ayında oruç tutmasını",
+          "Oruç ibadetini tamamen bırakmasını"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Oruç",
+        "definition": "Tan yerinin ağarmasından güneşin batmasına kadar ibadet niyetiyle yeme, içme ve bazı bedensel isteklerden uzak durmaktır."
+      },
+      {
+        "term": "Sahur",
+        "definition": "Ramazan ayında oruç tutmak için gecenin son kısmında kalkılıp yenilen yemeğin adıdır ve bereketli olduğu bildirilmiştir."
+      },
+      {
+        "term": "İftar",
+        "definition": "Güneşin batmasıyla birlikte gün boyunca tutulan orucun açıldığı ve dualarla sonlandırıldığı vakittir."
+      },
+      {
+        "term": "Nafile",
+        "definition": "Farz ve vacip ibadetler dışında, Allah'ın rızasını daha çok kazanmak için yapılan gönüllü ibadet ve oruçlardır."
+      },
+      {
+        "term": "Sabır",
+        "definition": "Açlık, susuzluk ve öfkelendirici durumlar karşısında iradeye hakim olup metanetli davranma erdemidir."
+      },
+      {
+        "term": "İhlas",
+        "definition": "Bütün ibadetleri ve davranışları sadece ve sadece Allah'ın rızasını gözeterek samimiyetle yerine getirmektir."
+      },
+      {
+        "term": "Aşure",
+        "definition": "Hicri takvimin birinci ayı olan muharrem ayının onuncu gününe denk gelen, bu mübarek günde tutulan orucun ve geleneksel tatlının adıdır."
+      },
+      {
+        "term": "İmtihan",
+        "definition": "Yüce Yaratıcı'nın insanları dünya hayatında sabır, şükür, ibadet ve ahlaki tutumlar yoluyla sınaması, imtihan etmesidir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Oruç\"",
+        "scrambledWord": "ROÇU",
+        "correctAnswer": "Oruç"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sahur\"",
+        "scrambledWord": "RSAHU",
+        "correctAnswer": "Sahur"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İftar\"",
+        "scrambledWord": "İTFRA",
+        "correctAnswer": "İftar"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Nafile\"",
+        "scrambledWord": "NAFLİE",
+        "correctAnswer": "Nafile"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sabır\"",
+        "scrambledWord": "SRBAI",
+        "correctAnswer": "Sabır"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İhlas\"",
+        "scrambledWord": "SİHLA",
+        "correctAnswer": "İhlas"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Aşure\"",
+        "scrambledWord": "UŞAER",
+        "correctAnswer": "Aşure"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İmtihan\"",
+        "scrambledWord": "MİATİNH",
+        "correctAnswer": "İmtihan"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Peygamberimizin Hayatında Oruç - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Peygamberimiz farz ramazan orucu yanında pazartesi ve perşembe günleri de nafile oruç tutmuştur.",
+      "Oruç insanı kötü davranışlardan koruyan bir kalkandır ve sabır becerisini geliştirir.",
+      "Sahurda bereket vardır; bu yüzden az bir şeyle de olsa sahur yapmak sünnettir.",
+      "İftar sofrası israftan uzak, sade olmalı ve dualarla açılmalıdır.",
+      "Oruçlu insan yalan, dedikodu gibi kötü sözlerden uzak durarak ibadetin manasını korumalıdır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Oruç",
+        "definition": "Tan yerinin ağarmasından güneşin batmasına kadar ibadet niyetiyle yeme, içme ve bazı bedensel isteklerden uzak durmaktır."
+      },
+      {
+        "concept": "Sahur",
+        "definition": "Ramazan ayında oruç tutmak için gecenin son kısmında kalkılıp yenilen yemeğin adıdır ve bereketli olduğu bildirilmiştir."
+      },
+      {
+        "concept": "İftar",
+        "definition": "Güneşin batmasıyla birlikte gün boyunca tutulan orucun açıldığı ve dualarla sonlandırıldığı vakittir."
+      },
+      {
+        "concept": "Nafile",
+        "definition": "Farz ve vacip ibadetler dışında, Allah'ın rızasını daha çok kazanmak için yapılan gönüllü ibadet ve oruçlardır."
+      },
+      {
+        "concept": "Sabır",
+        "definition": "Açlık, susuzluk ve öfkelendirici durumlar karşısında iradeye hakim olup metanetli davranma erdemidir."
+      },
+      {
+        "concept": "İhlas",
+        "definition": "Bütün ibadetleri ve davranışları sadece ve sadece Allah'ın rızasını gözeterek samimiyetle yerine getirmektir."
+      },
+      {
+        "concept": "Aşure",
+        "definition": "Hicri takvimin birinci ayı olan muharrem ayının onuncu gününe denk gelen, bu mübarek günde tutulan orucun ve geleneksel tatlının adıdır."
+      },
+      {
+        "concept": "İmtihan",
+        "definition": "Yüce Yaratıcı'nın insanları dünya hayatında sabır, şükür, ibadet ve ahlaki tutumlar yoluyla sınaması, imtihan etmesidir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 2. Peygamberimizin Hayatında Oruç Anlam Haritası",
+    "tableTitle": "Oruç İbadetinin Boyutları ve Uygulamaları",
+    "description": "Peygamberimizin sünnetinde orucun yeri ve sağladığı erdemler:",
+    "categories": [
+      {
+        "name": "Peygamberimizin Oruçları",
+        "badge": "Sünnet",
+        "color": "emerald",
+        "items": [
+          "Pazartesi-Perşembe oruçları",
+          "Şaban ayında tutulan oruçlar",
+          "Aşure günü orucu"
+        ]
+      },
+      {
+        "name": "Önemli Kavramlar",
+        "badge": "Terminoloji",
+        "color": "amber",
+        "items": [
+          "Sahur ve İftar",
+          "Sabır ve İhlas",
+          "Nafile ve İmtihan"
+        ]
+      },
+      {
+        "name": "Ahlaki Kazanımlar",
+        "badge": "Erdem",
+        "color": "indigo",
+        "items": [
+          "Kötü sözden kaçınma",
+          "Yoksulların halini anlama",
+          "Ölçülü ve dengeli olma"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Oruç ibadeti insana sabır ve irade kazandırır.",
+    "scrambledSentence": "ve kazandırır. Oruç irade insana sabır ibadeti",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Peygamberimiz sahur yemeğinde bereket olduğunu bildirmiştir.",
+    "scrambledSentence": "yemeğinde olduğunu Peygamberimiz bildirmiştir. sahur bereket",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Oruçlu insan kötü sözlerden uzak durmalıdır.",
+    "scrambledSentence": "sözlerden Oruçlu insan durmalıdır. uzak kötü",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Peygamber Efendimiz sadece ramazan ayında oruç tutmuş, başka hiçbir zaman nafile oruç tutmamıştır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Oruç ibadeti insanı kötülüklerden koruyan manevi bir kalkan gibidir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Peygamberimizin iftar sofraları oldukça sade ve israftan uzaktı.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Peygamberimizin nafile oruç tuttuğu zamanlardan biri değildir?",
+    "options": [
+      "Yılın her günü kesintisiz",
+      "Pazartesi ve perşembe günleri",
+      "Şaban ayı",
+      "Aşure günü ve öncesi/sonrası"
+    ],
+    "correctAnswer": "Yılın her günü kesintisiz",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Oruçlu bir kimsenin kötü davranışlar karşısında göstermesi gereken en temel erdem aşağıdakilerden hangisidir?",
+    "options": [
+      "Öfke",
+      "Sabır",
+      "İsraf",
+      "Acelecilik"
+    ],
+    "correctAnswer": "Sabır",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Aşağıdakilerden hangisi sahurun özelliklerinden biri olarak belirtilmiştir?",
+    "options": [
+      "Sahur yapmak farzdır",
+      "Sahurda sadece su içilir",
+      "Sahurda bereket vardır",
+      "Sahur gece yarısından önce yapılır"
+    ],
+    "correctAnswer": "Sahurda bereket vardır",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Peygamberimiz farz ramazan orucu haricinde pazartesi ve perşembe günleri ___ orucu tutmuştur.",
+    "options": [
+      "farz",
+      "vacip",
+      "kaza",
+      "nafile"
+    ],
+    "correctAnswer": "nafile",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Oruçlu bir mümin kendisine kötülük yapılsa bile iradesine hakim olup ___ göstermelidir.",
+    "options": [
+      "sabır",
+      "öfke",
+      "israf",
+      "kibir"
+    ],
+    "correctAnswer": "sabır",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Sevgili Peygamberimiz gecenin son kısmında kalkılıp yenilen ___ yemeğinin bereketli olduğunu söylemiştir.",
+    "options": [
+      "iftar",
+      "sahur",
+      "aşure",
+      "ziyafet"
+    ],
+    "correctAnswer": "sahur",
+    "isPublished": true
+  }
+]

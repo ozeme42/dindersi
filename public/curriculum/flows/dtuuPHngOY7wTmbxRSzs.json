@@ -1,0 +1,557 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Önemli bir haber aldığınızda ilk kimlerle paylaşırsınız ve neden?",
+    "thoughtStarter": "Sevdiklerimizle paylaşma duygumuzun İslamiyet'in ilk yıllarındaki gizli davet süreciyle ilişkisini düşünelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "İslam'ın ilk yıllarındaki davet süreçlerini kavrayabileceksiniz.",
+      "Fetretülvahiy ve hüzün yılı gibi kavramları açıklayabileceksiniz.",
+      "Taif yolculuğu ve boykot yıllarının İslam tarihindeki yerini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Fetretülvahiy",
+        "definition": ""
+      },
+      {
+        "concept": "Gizli Davet",
+        "definition": ""
+      },
+      {
+        "concept": "Açık Davet",
+        "definition": ""
+      },
+      {
+        "concept": "Boykot",
+        "definition": ""
+      },
+      {
+        "concept": "Hüzün Yılı",
+        "definition": ""
+      },
+      {
+        "concept": "Tebliğ",
+        "definition": ""
+      },
+      {
+        "concept": "Taif Yolculuğu",
+        "definition": ""
+      },
+      {
+        "concept": "Safa Tepesi",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 1.ÜNİTE – Hicret'ten Önce Peygamberimiz",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-siyer-unite-1.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Hz. Muhammed hicretten önce İslam'ı yaymak için büyük zorluklara göğüs germiştir.",
+    "scrambledSentence": "Hz. hicretten göğüs zorluklara büyük Muhammed İslam'ı germiştir. için önce yaymak",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1.ÜNİTE – Hicret'ten Önce Peygamberimiz - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. İslam'a Davet"
+      },
+      {
+        "number": 2,
+        "title": "2. Taif Yolculuğu"
+      },
+      {
+        "number": 3,
+        "title": "3. İsra ve Miraç"
+      },
+      {
+        "number": 4,
+        "title": "4. Yeni Yurt Arayışı"
+      },
+      {
+        "number": 5,
+        "title": "5. Hicret Yolculuğu"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "İslam'ın Başlangıcı ve İlk Vahiy",
+    "content": "<ul><li>Hz. Muhammed 610 yılı Ramazan ayında <mark>Hira Mağarası</mark>'nda ibadet ederken ilk vahiy geldi.</li><li>Cebrail tarafından getirilen <mark>Alak Suresi</mark>'nin ilk beş ayeti peygamberlik sürecini başlattı.</li><li>İlk vahyin ardından bir süre vahyin gelmediği döneme <mark>fetretülvahiy</mark> adı verildi.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-dtuuPHngOY7wTmbxRSzs-10-1",
+        "question": "İlk vahiy hangi mağarada gelmiştir?",
+        "options": [
+          "Hira Mağarası",
+          "Sevr Mağarası",
+          "Nur Dağı",
+          "Uhud Mağarası"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-dtuuPHngOY7wTmbxRSzs-10-2",
+        "question": "İslam'a ilk iman eden kişi kimdir?",
+        "options": [
+          "Hz. Ebu Bekir",
+          "Hz. Hatice",
+          "Hz. Ali",
+          "Zeyd bin Harise"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-dtuuPHngOY7wTmbxRSzs-10-3",
+        "question": "Peygamberliğin onuncu yılında yaşanan kayıplar hangi yıl olarak adlandırılmıştır?",
+        "options": [
+          "Fil Yılı",
+          "Hicret Yılı",
+          "Hüzün Yılı",
+          "Fetih Yılı"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Gizli Davet ve İlk Müslümanlar",
+    "content": "<ul><li>Müddessir suresinin ilk ayetleriyle Peygamberimize insanları uyarması emredildi.</li><li>İlk iman edenler Hz. Hatice, evlatlığı Zeyd bin Harise ve amcasının oğlu <mark>Hz. Ali</mark> oldu.</li><li>Müşriklerin tepkilerinden korunmak amacıyla ilk üç yıl <mark>Gizli Davet Dönemi</mark> olarak yaşandı.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Hz. Muhammed'e ilk vahiy 610 yılında [1] Mağarası'nda indirilmiştir.\nMüşriklerin baskılarından korunmak için ilk üç yıl [2] Davet Dönemi uygulanmıştır.\nPeygamberimizin en büyük destekçilerini kaybettiği 620 yılı [3] Yılı olarak anılır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Hira",
+        "hint": "İlk vahyin geldiği mağara"
+      },
+      {
+        "id": "2",
+        "targetWord": "Gizli",
+        "hint": "İlk üç yıl yürütülen tebliğ yöntemi"
+      },
+      {
+        "id": "3",
+        "targetWord": "Hüzün",
+        "hint": "Değerli iki yakını kaybettiği yıl"
+      }
+    ],
+    "distractors": [
+      "Sevr",
+      "Açık"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Açık Davet, Boykot ve Hüzün Yılı",
+    "content": "<ul><li>Dördüncü yılda gelen ayetlerle <mark>Açık Davet Dönemi</mark> Safa Tepesi'nde başladı.</li><li>Müşriklerin baskıları artınca Müslümanlar üç yıl süren zorlu bir <mark>boykot</mark> süreci yaşadılar.</li><li>620 yılında Hz. Hatice ve Ebu Talib'in vefatı nedeniyle bu yıla <mark>Hüzün Yılı</mark> denildi.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Taif Yolculuğu",
+    "content": "<ul><li>Ebu Talib'in vefatından sonra Mekke'deki baskılar artınca Peygamberimiz <mark>Taif</mark>'e gitti.</li><li>Taif halkı İslam davetini kabul etmeyerek Peygamberimize karşı kaba davranıp taşladılar.</li><li>Bu yolculuk İslam'ı Mekke dışında yayma ve <mark>yeni yurt arayışı</mark> çabalarının bir parçasıydı.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-dtuuPHngOY7wTmbxRSzs-14-1",
+        "question": "Alak suresinin ilk ayetlerinde hangi emir yer alır?",
+        "options": [
+          "Oku!",
+          "Kalk ve uyar!",
+          "Namaz kıl!",
+          "Sabret!"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-dtuuPHngOY7wTmbxRSzs-14-2",
+        "question": "Fetretülvahiy ne anlama gelir?",
+        "options": [
+          "Vahyin aralıksız gelmesi",
+          "Vahyin bir süre kesilmesi",
+          "Gizli ibadet dönemi",
+          "Açık davet süreci"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-dtuuPHngOY7wTmbxRSzs-14-3",
+        "question": "Açık davet hangi tepeye çağrı ile başlamıştır?",
+        "options": [
+          "Uhud Dağı",
+          "Sevr Dağı",
+          "Safa Tepesi",
+          "Arafat Dağı"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-dtuuPHngOY7wTmbxRSzs-14-4",
+        "question": "Müslümanların boykot yıllarında yaşadığı mahalle hangisidir?",
+        "options": [
+          "Haşimoğulları Mahallesi",
+          "Mescid-i Nebevi",
+          "Darüleskam",
+          "Ebu Talib Mahallesi"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-dtuuPHngOY7wTmbxRSzs-14-5",
+        "question": "Taif yolculuğu hangi yıl gerçekleşmiştir?",
+        "options": [
+          "620",
+          "610",
+          "622",
+          "615"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 1.ÜNİTE – Hicret'ten Önce Peygamberimiz – Kavram Kartları",
+    "cards": [
+      {
+        "term": "Fetretülvahiy",
+        "definition": "İlk vahyin gelmesinden sonra bir süre vahyin kesildiği dönemdir."
+      },
+      {
+        "term": "Gizli Davet",
+        "definition": "İslamiyet'in başlangıcında tebliğin yakın çevreyle sınırlı tutulduğu üç yıllık süreçtir."
+      },
+      {
+        "term": "Açık Davet",
+        "definition": "Ayetlerin gelmesiyle İslam'ın tüm Mekkelilere açıktan duyurulduğu dönemdir."
+      },
+      {
+        "term": "Boykot",
+        "definition": "Mekkeli müşriklerin Müslümanlarla her türlü iletişimi ve ticareti kestikleri yaptırım kararıdır."
+      },
+      {
+        "term": "Hüzün Yılı",
+        "definition": "Peygamberimizin Hz. Hatice ve Ebu Talib'i kaybettiği onuncu yılı ifade eder."
+      },
+      {
+        "term": "Tebliğ",
+        "definition": "İslam dininin emir ve esaslarını insanlara duyurma ve anlatma görevdir."
+      },
+      {
+        "term": "Taif Yolculuğu",
+        "definition": "Peygamberimizin İslam'ı yaymak ve yeni yurt aramak için Zeyd bin Harise ile Taif'e yaptığı yolculuktur."
+      },
+      {
+        "term": "Safa Tepesi",
+        "definition": "Peygamberimizin açık davet döneminde Mekkelileri İslam'a çağırmak için çıktığı tepedir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Fetretülvahiy\"",
+        "scrambledWord": "HYATELVİEÜTFR",
+        "correctAnswer": "Fetretülvahiy"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gizli Davet\"",
+        "scrambledWord": "GLİİZ AEDTV",
+        "correctAnswer": "Gizli Davet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Açık Davet\"",
+        "scrambledWord": "ÇIKA DATEV",
+        "correctAnswer": "Açık Davet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Boykot\"",
+        "scrambledWord": "OKTYBO",
+        "correctAnswer": "Boykot"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hüzün Yılı\"",
+        "scrambledWord": "ÜÜNHZ IYIL",
+        "correctAnswer": "Hüzün Yılı"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tebliğ\"",
+        "scrambledWord": "ĞİETLB",
+        "correctAnswer": "Tebliğ"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Taif Yolculuğu\"",
+        "scrambledWord": "TİAF UUUĞOLYCL",
+        "correctAnswer": "Taif Yolculuğu"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Safa Tepesi\"",
+        "scrambledWord": "FAAS TPİESE",
+        "correctAnswer": "Safa Tepesi"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "1.ÜNİTE – Hicret'ten Önce Peygamberimiz - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "İlk vahiy 610 yılında Hira Mağarası'nda Alak suresinin ilk beş ayetiyle inmiştir.",
+      "Vahyin kesildiği döneme fetretülvahiy denir.",
+      "İslam'ın ilk yıllarında üç yıl boyunca gizli davet uygulanmıştır.",
+      "Açık davet dönemi Safa Tepesi'nde yapılan çağrıyla başlamıştır.",
+      "Hz. Hatice ve Ebu Talib'in vefat ettiği 620 yılı Hüzün Yılı olarak adlandırılmıştır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Fetretülvahiy",
+        "definition": "İlk vahyin gelmesinden sonra bir süre vahyin kesildiği dönemdir."
+      },
+      {
+        "concept": "Gizli Davet",
+        "definition": "İslamiyet'in başlangıcında tebliğin yakın çevreyle sınırlı tutulduğu üç yıllık süreçtir."
+      },
+      {
+        "concept": "Açık Davet",
+        "definition": "Ayetlerin gelmesiyle İslam'ın tüm Mekkelilere açıktan duyurulduğu dönemdir."
+      },
+      {
+        "concept": "Boykot",
+        "definition": "Mekkeli müşriklerin Müslümanlarla her türlü iletişimi ve ticareti kestikleri yaptırım kararıdır."
+      },
+      {
+        "concept": "Hüzün Yılı",
+        "definition": "Peygamberimizin Hz. Hatice ve Ebu Talib'i kaybettiği onuncu yılı ifade eder."
+      },
+      {
+        "concept": "Tebliğ",
+        "definition": "İslam dininin emir ve esaslarını insanlara duyurma ve anlatma görevdir."
+      },
+      {
+        "concept": "Taif Yolculuğu",
+        "definition": "Peygamberimizin İslam'ı yaymak ve yeni yurt aramak için Zeyd bin Harise ile Taif'e yaptığı yolculuktur."
+      },
+      {
+        "concept": "Safa Tepesi",
+        "definition": "Peygamberimizin açık davet döneminde Mekkelileri İslam'a çağırmak için çıktığı tepedir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1.ÜNİTE – Hicret'ten Önce Peygamberimiz Anlam Haritası",
+    "tableTitle": "Davet Süreçleri ve Önemli Olaylar",
+    "description": "Hicretten önceki önemli dönemleri ve kişileri kategorize edelim.",
+    "categories": [
+      {
+        "name": "İlk Müslümanlar",
+        "badge": "Öncüler",
+        "color": "emerald",
+        "items": [
+          "Hz. Hatice",
+          "Zeyd bin Harise",
+          "Hz. Ali"
+        ]
+      },
+      {
+        "name": "Davet Dönemleri",
+        "badge": "Süreç",
+        "color": "amber",
+        "items": [
+          "Gizli Davet",
+          "Açık Davet",
+          "Fetretülvahiy"
+        ]
+      },
+      {
+        "name": "Zorlu Dönemler",
+        "badge": "Imtihan",
+        "color": "indigo",
+        "items": [
+          "Boykot Yılları",
+          "Hüzün Yılı",
+          "Taif Yolculuğu"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Hira mağarasında ilk vahiy nazil oldu",
+    "scrambledSentence": "ilk mağarasında Hira oldu nazil vahiy",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Müslümanlar üç yıl boykot altında yaşadı",
+    "scrambledSentence": "üç Müslümanlar altında yaşadı boykot yıl",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Peygamberimiz Taif şehrine tebliğe gitti",
+    "scrambledSentence": "tebliğe Peygamberimiz Taif gitti şehrine",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "İlk vahiy Müddessir suresinin ayetleridir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Gizli davet dönemi yaklaşık üç yıl sürmüştür.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Hüzün yılında Hz. Hatice ve Ebu Talib vefat etmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi İslam'ın ilk yıllarında gizli davet yapılmasının temel sebebidir?",
+    "options": [
+      "Müslüman sayısını gizli tutmak",
+      "Ticaret yapmak",
+      "Medine'ye göç hazırlığı yapmak",
+      "Müşriklerin tepkilerinden ve baskılarından korunmak"
+    ],
+    "correctAnswer": "Müşriklerin tepkilerinden ve baskılarından korunmak",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Açık davetin başlamasına vesile olan olay aşağıdakilerden hangisidir?",
+    "options": [
+      "Yakın akrabayı uyarma ve açıkça duyurma ayetleri",
+      "Hira Mağarası'na çıkılması",
+      "Taif yolculuğuna çıkılması",
+      "Boykot kararının alınması"
+    ],
+    "correctAnswer": "Yakın akrabayı uyarma ve açıkça duyurma ayetleri",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Peygamber Efendimizin Taif'e gitme amaçları arasında aşağıdakilerden hangisi yer alır?",
+    "options": [
+      "Müşriklerle ticaret yapmak",
+      "İslam'ı Mekke dışında yaymak ve yeni yurt aramak",
+      "Akrabalarını ziyaret etmek",
+      "Medine halkıyla görüşmek"
+    ],
+    "correctAnswer": "İslam'ı Mekke dışında yaymak ve yeni yurt aramak",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "İlk vahiy Alak suresinin ilk beş ayeti ile ___ Mağarası'nda indirilmiştir.",
+    "options": [
+      "Sevr",
+      "Uhud",
+      "Hira",
+      "Nur"
+    ],
+    "correctAnswer": "Hira",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Peygamber Efendimizin İslam'a davet ettiği ilk hanımı ___ olmuştur.",
+    "options": [
+      "Hz. Ayşe",
+      "Hz. Fatıma",
+      "Hz. Hafsa",
+      "Hz. Hatice"
+    ],
+    "correctAnswer": "Hz. Hatice",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Hz. Hatice ve Ebu Talib'in vefat ettiği yıla ___ Yılı denilmiştir.",
+    "options": [
+      "Hüzün",
+      "Fil",
+      "Hicret",
+      "Fetih"
+    ],
+    "correctAnswer": "Hüzün",
+    "isPublished": true
+  }
+]

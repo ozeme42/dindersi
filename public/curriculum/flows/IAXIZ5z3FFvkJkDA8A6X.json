@@ -1,0 +1,545 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Peygamber Efendimiz ilim öğrenmeye neden bu kadar büyük bir önem vermiştir?",
+    "thoughtStarter": "Günlük hayatımızda yeni bir şeyler öğrenirken Peygamberimizin rehberliğini nasıl örnek alabiliriz düşünelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Peygamberimizin ilme verdiği önemi ve eğitime bakış açısını kavrayabileceksiniz.",
+      "Hz. Muhammed'in eğitim-öğretim sürecinde takip ettiği ilke ve metotları açıklayabileceksiniz.",
+      "Peygamberimizin sahabeleri ilme nasıl teşvik ettiğini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "İlim",
+        "definition": ""
+      },
+      {
+        "concept": "Muallim",
+        "definition": ""
+      },
+      {
+        "concept": "Tebliğ",
+        "definition": ""
+      },
+      {
+        "concept": "Temsil",
+        "definition": ""
+      },
+      {
+        "concept": "Hoşgörü",
+        "definition": ""
+      },
+      {
+        "concept": "Bireysel Farklılıklar",
+        "definition": ""
+      },
+      {
+        "concept": "Eşitlik",
+        "definition": ""
+      },
+      {
+        "concept": "Sahabi",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 4.ÜNİTE – İlim Hayatında Peygamberimiz",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-siyer-unite-4.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Sevgili Peygamberimiz ilim öğrenmeyi her Müslüman kadın ve erkek için farz kılmiştır.",
+    "scrambledSentence": "Sevgili erkek her farz Müslüman Peygamberimiz ilim ve kadın için kılmiştır. öğrenmeyi",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "4.ÜNİTE – İlim Hayatında Peygamberimiz - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Peygamberimizin İlme Verdiği Önem"
+      },
+      {
+        "number": 2,
+        "title": "2. Peygamberimizin İlme Teşvik Ettiği Sahabiler"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Peygamberimizin İlme Verdiği Önem",
+    "content": "<ul><li>Kur'an-ı Kerim'in ilk emrinin <mark>Oku</mark> olması İslam'ın bilgiye verdiği değeri gösterir.</li><li>Peygamberimiz <mark>İlim öğrenmek</mark> her Müslüman'a farzdır buyurarak teşvik etmiştir.</li><li>Hz. Muhammed kendini bir <mark>muallim</mark> (öğretmen) olarak gönderildiğini ifade etmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-IAXIZ5z3FFvkJkDA8A6X-10-1",
+        "question": "Kur'an-ı Kerim'in ilk emri hangi kelimedir?",
+        "options": [
+          "Yaz",
+          "Dinle",
+          "Çalış",
+          "Oku"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-IAXIZ5z3FFvkJkDA8A6X-10-2",
+        "question": "Peygamberimiz kendini hangi sıfatla nitelendirmiştir?",
+        "options": [
+          "Muallim",
+          "Tüccar",
+          "Komutan",
+          "Hâkim"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-IAXIZ5z3FFvkJkDA8A6X-10-3",
+        "question": "Hz. Muhammed'in eğitimde en çok kullandığı metot hangisidir?",
+        "options": [
+          "Ezber",
+          "Tebliğ (Anlatım)",
+          "Deney",
+          "Test"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Eğitim ve Öğretim İlkeleri",
+    "content": "<ul><li>Eğitimde zengin fakir ayrımı yapılmaksızın <mark>eşitlik</mark> ilkesi gözetilmiştir.</li><li>Herkesin kabiliyetine göre <mark>bireysel farklılıklar</mark> dikkate alınmıştır.</li><li>Yanlış yapanlar cezalandırılmamış, <mark>hoşgörü</mark> ile doğru olan öğretilmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Sevgili Peygamberimiz ilim öğrenmenin önemini vurgulamış ve bunu her Müslüman'a [1] kılmiştır.\nEğitim faaliyetlerinde [2] ilkesine büyük önem vererek herkese adil davranmıştır.\nYanlış davranışlar karşısında kaba davranmamış, [3] ve anlayışlı bir tutum sergilemiştir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "farz",
+        "hint": "Dinî olarak yerine getirilmesi zorunlu olan."
+      },
+      {
+        "id": "2",
+        "targetWord": "eşitlik",
+        "hint": "Ayrım yapmaksızın herkese aynı hakları tanımak."
+      },
+      {
+        "id": "3",
+        "targetWord": "hoşgörü",
+        "hint": "Anlayışlı ve affedici olma durumu."
+      }
+    ],
+    "distractors": [
+      "sünnet",
+      "adalet"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Eğitim Metotları",
+    "content": "<ul><li>Peygamberimiz en çok <mark>tebliğ metodu</mark> yani anlatım yolunu kullanmıştır.</li><li>Dikkat çekmek ve öğretmek için <mark>soru-cevap</mark> metodundan yararlanmıştır.</li><li>Anlaşılmasını kolaylaştırmak için <mark>temsil (örnek verme)</mark> metotunu uygulamıştır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "İlme Teşvik Edilen Sahabiler",
+    "content": "<ul><li>Peygamberimiz ilim öğrenen ve öğretenleri <mark>destekleyen</mark> kişileri övmüştür.</li><li>Kadınların eğitimi için özel vakit ayırarak <mark>ilim halkaları</mark> oluşturulmuştur.</li><li>Sahabeler aldıkları ilmi hayatlarına tatbik ederek <mark>güzel ahlak</mark> kazanmışlardır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-IAXIZ5z3FFvkJkDA8A6X-14-1",
+        "question": "Aşağıdakilerden hangisi Peygamberimizin eğitim metotlarından biri değildir?",
+        "options": [
+          "Tebliğ metodu",
+          "Soru-cevap metodu",
+          "Temsil metodu",
+          "Cezalandırma metodu"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-IAXIZ5z3FFvkJkDA8A6X-14-2",
+        "question": "Peygamberimizin 'Ben ancak bir ... olarak gönderildim' sözündeki boşluğa ne gelmelidir?",
+        "options": [
+          "muallim",
+          "tabip",
+          "tüccar",
+          "şair"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-IAXIZ5z3FFvkJkDA8A6X-14-3",
+        "question": "Kadın sahabelerin eğitim talebi karşısında Peygamberimiz ne yapmıştır?",
+        "options": [
+          "Taleplerini reddetmiştir",
+          "Onlara da özel vakit ayırmıştır",
+          "Erkeklerle birlikte eğitm iştir",
+          "Cevap vermemiştir"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-IAXIZ5z3FFvkJkDA8A6X-14-4",
+        "question": "Peygamberimiz hurma ağaçlarını taşlayan çocuğa nasıl yaklaşmıştır?",
+        "options": [
+          "Şiddetli bir cezaya çarptırmıştır",
+          "Mahkemeye vermiştir",
+          "Hoşgörü ile yanlışını söyleyip öğretmiştir",
+          "Hiçbir şey yapmamıştır"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-IAXIZ5z3FFvkJkDA8A6X-14-5",
+        "question": "İlim öğrenmek ile ilgili doğru ifade hangisidir?",
+        "options": [
+          "Sadece ezberlemek yeterlidir",
+          "İlim öğrenmek isteğe bağlıdır",
+          "Çocukların ilim öğrenmesine gerek yoktur",
+          "İlim öğrenmek ve onu hayata tatbik etmek önemlidir"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 4.ÜNİTE – İlim Hayatında Peygamberimiz – Kavram Kartları",
+    "cards": [
+      {
+        "term": "İlim",
+        "definition": "Bir şeyi gerçek yönüyle kavramak ve bilmek anlamına gelir."
+      },
+      {
+        "term": "Muallim",
+        "definition": "Öğreten, rehberlik eden ve insanlığa doğru bilgiyi aktaran öğretmen demektir."
+      },
+      {
+        "term": "Tebliğ",
+        "definition": "Allah'tan alınan mesajları ve bilgileri eksiksiz bir şekilde insanlara anlatma metodudur."
+      },
+      {
+        "term": "Temsil",
+        "definition": "Anlatılmak istenen konuları örnekler vererek ve yaşayarak somutlaştırma yöntemidir."
+      },
+      {
+        "term": "Hoşgörü",
+        "definition": "Eğitim ortamında anlayışlı ve kaba olmaksızın yaklaşarak etkili iletişimi sağlama ilkesidir."
+      },
+      {
+        "term": "Bireysel Farklılıklar",
+        "definition": "Eğitimda her insanın seviyesini ve özelliklerini dikkate alarak bilgi paylaşımı yapmaktır."
+      },
+      {
+        "term": "Eşitlik",
+        "definition": "Zengin-fakir veya kadın-erkek ayrımı yapmadan herkese adil bir şekilde eğitim imkânı sunmaktır."
+      },
+      {
+        "term": "Sahabi",
+        "definition": "Peygamberimizi gören, onun sohbetinde bulunan ve İslam'ı benimseyen müslümanlardır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İlim\"",
+        "scrambledWord": "LMİİ",
+        "correctAnswer": "İlim"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Muallim\"",
+        "scrambledWord": "ULMLİAM",
+        "correctAnswer": "Muallim"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tebliğ\"",
+        "scrambledWord": "ĞLETİB",
+        "correctAnswer": "Tebliğ"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Temsil\"",
+        "scrambledWord": "İSTLME",
+        "correctAnswer": "Temsil"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hoşgörü\"",
+        "scrambledWord": "HŞÖRGÜO",
+        "correctAnswer": "Hoşgörü"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Bireysel Farklılıklar\"",
+        "scrambledWord": "REBELİYS AKKLILARFRIL",
+        "correctAnswer": "Bireysel Farklılıklar"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Eşitlik\"",
+        "scrambledWord": "KİETİŞL",
+        "correctAnswer": "Eşitlik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sahabi\"",
+        "scrambledWord": "HBSAİA",
+        "correctAnswer": "Sahabi"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "4.ÜNİTE – İlim Hayatında Peygamberimiz - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Peygamberimiz ilim öğrenmeyi her Müslüman'a farz kılmıştır.",
+      "Hz. Muhammed kendisini bir muallim (öğretmen) olarak tanımlamıştır.",
+      "Eğitimde eşitlik, bireysel farklar ve hoşgörü ilkelerine dikkat edilmiştir.",
+      "Tebliğ, soru-cevap ve temsil Peygamberimizin kullandığı metotlardır.",
+      "Öğrenilen ilim mutlaka yaşama aktarılmalı ve amele dönüştürülmelidir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "İlim",
+        "definition": "Bir şeyi gerçek yönüyle kavramak ve bilmek anlamına gelir."
+      },
+      {
+        "concept": "Muallim",
+        "definition": "Öğreten, rehberlik eden ve insanlığa doğru bilgiyi aktaran öğretmen demektir."
+      },
+      {
+        "concept": "Tebliğ",
+        "definition": "Allah'tan alınan mesajları ve bilgileri eksiksiz bir şekilde insanlara anlatma metodudur."
+      },
+      {
+        "concept": "Temsil",
+        "definition": "Anlatılmak istenen konuları örnekler vererek ve yaşayarak somutlaştırma yöntemidir."
+      },
+      {
+        "concept": "Hoşgörü",
+        "definition": "Eğitim ortamında anlayışlı ve kaba olmaksızın yaklaşarak etkili iletişimi sağlama ilkesidir."
+      },
+      {
+        "concept": "Bireysel Farklılıklar",
+        "definition": "Eğitimda her insanın seviyesini ve özelliklerini dikkate alarak bilgi paylaşımı yapmaktır."
+      },
+      {
+        "concept": "Eşitlik",
+        "definition": "Zengin-fakir veya kadın-erkek ayrımı yapmadan herkese adil bir şekilde eğitim imkânı sunmaktır."
+      },
+      {
+        "concept": "Sahabi",
+        "definition": "Peygamberimizi gören, onun sohbetinde bulunan ve İslam'ı benimseyen müslümanlardır."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 4.ÜNİTE – İlim Hayatında Peygamberimiz Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Peygamberimizin eğitim anlayışının temel unsurlarını inceleyelim:",
+    "categories": [
+      {
+        "name": "Eğitim İlkeleri",
+        "badge": "İlke",
+        "color": "emerald",
+        "items": [
+          "Eşitlik",
+          "Bireysel Farklılıklar",
+          "Hoşgörü"
+        ]
+      },
+      {
+        "name": "Eğitim Metotları",
+        "badge": "Metot",
+        "color": "amber",
+        "items": [
+          "Tebliğ (Anlatım)",
+          "Soru-Cevap",
+          "Temsil (Örnek Verme)"
+        ]
+      },
+      {
+        "name": "Temel Kavramlar",
+        "badge": "Kavram",
+        "color": "indigo",
+        "items": [
+          "İlim",
+          "Muallim",
+          "Sahabi"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "İlim öğrenmek her Müslüman'a farzdır.",
+    "scrambledSentence": "İlim öğrenmek her farzdır. Müslüman'a",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Ben ancak bir muallim gönderildim.",
+    "scrambledSentence": "ancak gönderildim. Ben bir muallim",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Ya öğreten ol ya öğrenen.",
+    "scrambledSentence": "Ya ol öğrenen. öğreten ya",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Peygamberimiz eğitimde zengin-fakir ayrımı yapmamıştır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Hz. Muhammed eğitimde sadece cezalandırma yöntemini kullanmıştır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "İlim öğrenmek sadece erkeklere farzdır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdaki ayetlerden hangisi İslam'ın eğitime verdiği değeri vurgular?",
+    "options": [
+      "Mallarınızı haksızlıkla yemeyin.",
+      "Şüphesiz namaz insanı kötülükten alıkoyar.",
+      "Hiç bilenlerle bilmeyenler bir olur mu?",
+      "Oruç sizden öncekilere farz kılındığı gibi size de farz kılındı."
+    ],
+    "correctAnswer": "Hiç bilenlerle bilmeyenler bir olur mu?",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Peygamberimizin soru-cevap metotunu kullanma amaçlarından biri nedir?",
+    "options": [
+      "Sadece test yapmak",
+      "Zaman kaybetmek",
+      "Öğrencileri korkutmak",
+      "Dinleyicilerin dikkatini çekmek"
+    ],
+    "correctAnswer": "Dinleyicilerin dikkatini çekmek",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Aşağıdakilerden hangisi Peygamberimizin eğitime bakışını özetler?",
+    "options": [
+      "Beşikten mezara kadar ilim öğrenmeyi teşvik etmiştir",
+      "İlmin gereksiz olduğunu savunmuştur",
+      "Sadece dini ilimlere yer vermiştir",
+      "Eğitimi sadece zenginlere layık görmüştür"
+    ],
+    "correctAnswer": "Beşikten mezara kadar ilim öğrenmeyi teşvik etmiştir",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Peygamberimiz kendisini bir ___ olarak tanımlamıştır.",
+    "options": [
+      "tüccar",
+      "muallim",
+      "tabip",
+      "kral"
+    ],
+    "correctAnswer": "muallim",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "İlim tahsil etmek için yolculuğa çıkan kimse ___ yolundadır.",
+    "options": [
+      "ticaret",
+      "seyahat",
+      "Allah",
+      "gurbet"
+    ],
+    "correctAnswer": "Allah",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Eğitimde Hz. Peygamber'in en çok kullandığı yöntem ___ metodudur.",
+    "options": [
+      "ezber",
+      "ceza",
+      "unutma",
+      "tebliğ"
+    ],
+    "correctAnswer": "tebliğ",
+    "isPublished": true
+  }
+]

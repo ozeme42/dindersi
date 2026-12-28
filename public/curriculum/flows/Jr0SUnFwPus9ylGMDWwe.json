@@ -1,0 +1,544 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Değerli bir eşyanızı koruması için size bırakan birine, hayatî tehlikeniz olmasına rağmen o eşyayı zamanında ve eksiksiz teslim eder miydiniz?",
+    "thoughtStarter": "Peygamberimizin en zor anında bile emanete sadakat gösterdiğini hatırlayarak düşüncelerimizi paylaşalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Hicret yolculuğunun aşamalarını ve karşılaşılan zorlukları kavrayabileceksiniz.",
+      "Sevr Mağarası'ndaki sığınma sürecini ve Kuba Mescidi'nin önemini açıklayabileceksiniz.",
+      "Muhacir ve ensar arasındaki kardeşlik hukukunu yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Hicret",
+        "definition": ""
+      },
+      {
+        "concept": "Muhacir",
+        "definition": ""
+      },
+      {
+        "concept": "Hz. Ali",
+        "definition": ""
+      },
+      {
+        "concept": "Sevr Mağarası",
+        "definition": ""
+      },
+      {
+        "concept": "Kuba Mescidi",
+        "definition": ""
+      },
+      {
+        "concept": "Ranuna Vadisi",
+        "definition": ""
+      },
+      {
+        "concept": "Musab bin Umeyr",
+        "definition": ""
+      },
+      {
+        "concept": "Emanet",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "Jr0SUnFwPus9ylGMDWwe",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Hicret Yolculuğu",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-siyer-1-5-hicret-yolculugu.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Müslümanlar 622 yılında Mekke'den Medine'ye zorlu bir hicret yolculuğu gerçekleştirmiştir.",
+    "scrambledSentence": "622 Mekke'den gerçekleştirmiştir. bir hicret Müslümanlar zorlu Medine'ye yılında yolculuğu",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "5. Hicret Yolculuğu - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Müşriklerin Suikast Planı ve Hz. Ali'nin Fedakarlığı"
+      },
+      {
+        "number": 2,
+        "title": "Sevr Mağarası ve Medine Yolu"
+      },
+      {
+        "number": 3,
+        "title": "Kuba, Ranuna ve Kardeşlik"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Müşriklerin Suikast Planı ve Hz. Ali'nin Fedakarlığı",
+    "content": "<ul><li>Mekkeli müşrikler İslam'ın yayılmasını önlemek için her kabileden bir kişinin katıldığı bir <mark>suikast</mark> planı hazırladılar.</li><li>Allah, Cebrail aracılığıyla bu planı Peygamberimize bildirdi ve Hz. Muhammed <mark>Hz. Ebu Bekir</mark> ile hazırlıklara başladı.</li><li><mark>Hz. Ali</mark> suikast gecesi Peygamberimizin yatağına yatarak emanetleri sahiplerine eksiksiz bir şekilde teslim etti.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-Jr0SUnFwPus9ylGMDWwe-10-1",
+        "question": "Peygamberimiz hicret gecesi yatağına kimin yatmasını istemiştir?",
+        "options": [
+          "Hz. Ömer",
+          "Hz. Osman",
+          "Hz. Ali",
+          "Hz. Hamza"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-Jr0SUnFwPus9ylGMDWwe-10-2",
+        "question": "Peygamberimiz ve Hz. Ebu Bekir müşriklerden saklanmak için hangi mağarada kalmıştır?",
+        "options": [
+          "Hira Mağarası",
+          "Semerkant Mağarası",
+          "Nur Mağarası",
+          "Sevr Mağarası"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-Jr0SUnFwPus9ylGMDWwe-10-3",
+        "question": "İslam tarihinde inşa edilen ilk mescit hangisidir?",
+        "options": [
+          "Kuba Mescidi",
+          "Mescid-i Nebevi",
+          "Mescid-i Aksa",
+          "Kabe"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Sevr Mağarası ve Medine Yolu",
+    "content": "<ul><li>Peygamberimiz ve Hz. Ebu Bekir müşriklerden saklanmak amacıyla <mark>Sevr Mağarası</mark>'nda üç gün boyunca kaldılar.</li><li>Mağarada telaşlanan Hz. Ebu Bekir'e Peygamberimiz <mark>Allah bizimle beraberdir</mark> diyerek güven verdi.</li><li>Yolculuk sırasında mola verilen köyde <mark>Kuba Mescidi</mark> inşa edilerek İslam tarihinin ilk mescidi kuruldu.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Peygamberimiz Mekke'den Medine'ye göç ederken [1] sığınağında üç gün kalmıştır.\nYolculuk esnasında uğranılan köyde İslam tarihindeki ilk ibadethane olan [2] inşa edilmiştir.\nMekke'yi terk eden müminlere muhacir, onlara yardım eden Medineli müslümanlara ise [3] adı verilmiştir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Sevr Mağarası",
+        "hint": "Hz. Ebu Bekir ile saklandıkları dağ sığınağı."
+      },
+      {
+        "id": "2",
+        "targetWord": "Kuba Mescidi",
+        "hint": "Yol üzerinde kurulan ilk mescit."
+      },
+      {
+        "id": "3",
+        "targetWord": "ensar",
+        "hint": "Medineli yardımsever Müslümanlar."
+      }
+    ],
+    "distractors": [
+      "Hira Mağarası",
+      "muhacir"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Kuba, Ranuna ve Kardeşlik",
+    "content": "<ul><li>Peygamber Efendimiz Medine'ye varış yolunda <mark>Ranuna Vadisi</mark>'nde İslam tarihindeki ilk cuma namazını kıldırdı.</li><li>Mekke'den göç eden müminlere <mark>muhacir</mark>, onlara kucak açan Medineli müslümanlara ise ensar denildi.</li><li>Ensar ile muhacir arasındaki <mark>kardeşlik</mark> ilişkisi tarihe örnek bir dayanışma olarak geçti.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-Jr0SUnFwPus9ylGMDWwe-14-1",
+        "question": "Hicret hangi yıl gerçekleşmiştir?",
+        "options": [
+          "610",
+          "632",
+          "622",
+          "571"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-Jr0SUnFwPus9ylGMDWwe-14-2",
+        "question": "İslam tarihindeki ilk cuma namazı nerede kılınmıştır?",
+        "options": [
+          "Kuba Mescidi",
+          "Sevr Mağarası",
+          "Mescid-i Nebevi",
+          "Ranuna Vadisi"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-Jr0SUnFwPus9ylGMDWwe-14-3",
+        "question": "Medine'ye İslam'ı öğretmek üzere gönderilen ilk öğretmen sahabi kimdir?",
+        "options": [
+          "Musab bin Umeyr",
+          "Hz. Ali",
+          "Hz. Bilal",
+          "Musab bin Zübeyr"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-Jr0SUnFwPus9ylGMDWwe-14-4",
+        "question": "Mekke'den Medine'ye göç eden Müslümanlara ne ad verilir?",
+        "options": [
+          "Ensar",
+          "Muhacir",
+          "Mümin",
+          "Mecusî"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-Jr0SUnFwPus9ylGMDWwe-14-5",
+        "question": "Peygamberimizin yatağına yatarak emanetleri teslim eden sahabi kimdir?",
+        "options": [
+          "Hz. Ebu Bekir",
+          "Hz. Osman",
+          "Hz. Ali",
+          "Hz. Ömer"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Hicret",
+        "definition": "İslam'ı özgürce yaşamak ve baskılardan kurtulmak amacıyla 622 yılında Mekke'den Medine'ye yapılan kutsal yolculuk."
+      },
+      {
+        "term": "Muhacir",
+        "definition": "Mekke'den Medine'ye göç eden, dinleri uğruna evlerini ve bütün servetlerini geride bırakan Müslümanlar."
+      },
+      {
+        "term": "Hz. Ali",
+        "definition": "Suikast gecesi Peygamberimizin yatağına yatan ve emanetleri sahiplerine teslim eden sahabi."
+      },
+      {
+        "term": "Sevr Mağarası",
+        "definition": "Peygamber Efendimiz ile Hz. Ebu Bekir'in müşriklerin takibinden korunmak için üç gün boyunca kaldıkları dağ sığınağı."
+      },
+      {
+        "term": "Kuba Mescidi",
+        "definition": "Peygamber Efendimiz'in Medine yolculuğu sırasında mola verdiği köyde inşa ettirdiği, İslam tarihindeki ilk ibadethane."
+      },
+      {
+        "term": "Ranuna Vadisi",
+        "definition": "Peygamber Efendimiz'in Mekke'den Medine'ye yolculuğu esnasında ilk cuma namazını kıldırdığı coğrafi mekân."
+      },
+      {
+        "term": "Musab bin Umeyr",
+        "definition": "Medine'ye İslam'ı öğretmek üzere gönderilen ilk öğretmen sahabi."
+      },
+      {
+        "term": "Emanet",
+        "definition": "Bir kimsede koruması için geçici olarak bırakılan, koruyanın sorumluluğuna verilen ve zamanı geldiğinde sahibine eksiksiz teslim edilmesi gereken eşya veya değer."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hicret\"",
+        "scrambledWord": "ERHTCİ",
+        "correctAnswer": "Hicret"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Muhacir\"",
+        "scrambledWord": "MCRUAİH",
+        "correctAnswer": "Muhacir"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hz. Ali\"",
+        "scrambledWord": "ZH. İLA",
+        "correctAnswer": "Hz. Ali"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sevr Mağarası\"",
+        "scrambledWord": "RSEV MAĞSRAAI",
+        "correctAnswer": "Sevr Mağarası"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kuba Mescidi\"",
+        "scrambledWord": "KBUA MCİEİDS",
+        "correctAnswer": "Kuba Mescidi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ranuna Vadisi\"",
+        "scrambledWord": "NRUAAN ADİSİV",
+        "correctAnswer": "Ranuna Vadisi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Musab bin Umeyr\"",
+        "scrambledWord": "USBMA İNB MRUEY",
+        "correctAnswer": "Musab bin Umeyr"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Emanet\"",
+        "scrambledWord": "MNATEE",
+        "correctAnswer": "Emanet"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "5. Hicret Yolculuğu - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Hicret, 622 yılında Mekke'den Medine'ye yapılan kutsal göç hareketidir.",
+      "Hz. Ali, suikast gecesi Peygamberimizin yatağına yatarak emanetleri sahiplerine teslim etmiştir.",
+      "Hz. Muhammed ve Hz. Ebu Bekir Sevr Mağarası'nda üç gün kalmışlardır.",
+      "Kuba Mescidi, İslam tarihinde inşa edilen ilk mescit olma özelliğini taşımaktadır.",
+      "Medineli Müslümanlara ensar, Mekke'den göç edenlere ise muhacir denilmiştir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Hicret",
+        "definition": "İslam'ı özgürce yaşamak ve baskılardan kurtulmak amacıyla 622 yılında Mekke'den Medine'ye yapılan kutsal yolculuk."
+      },
+      {
+        "concept": "Muhacir",
+        "definition": "Mekke'den Medine'ye göç eden, dinleri uğruna evlerini ve bütün servetlerini geride bırakan Müslümanlar."
+      },
+      {
+        "concept": "Hz. Ali",
+        "definition": "Suikast gecesi Peygamberimizin yatağına yatan ve emanetleri sahiplerine teslim eden sahabi."
+      },
+      {
+        "concept": "Sevr Mağarası",
+        "definition": "Peygamber Efendimiz ile Hz. Ebu Bekir'in müşriklerin takibinden korunmak için üç gün boyunca kaldıkları dağ sığınağı."
+      },
+      {
+        "concept": "Kuba Mescidi",
+        "definition": "Peygamber Efendimiz'in Medine yolculuğu sırasında mola verdiği köyde inşa ettirdiği, İslam tarihindeki ilk ibadethane."
+      },
+      {
+        "concept": "Ranuna Vadisi",
+        "definition": "Peygamber Efendimiz'in Mekke'den Medine'ye yolculuğu esnasında ilk cuma namazını kıldırdığı coğrafi mekân."
+      },
+      {
+        "concept": "Musab bin Umeyr",
+        "definition": "Medine'ye İslam'ı öğretmek üzere gönderilen ilk öğretmen sahabi."
+      },
+      {
+        "concept": "Emanet",
+        "definition": "Bir kimsede koruması için geçici olarak bırakılan, koruyanın sorumluluğuna verilen ve zamanı geldiğinde sahibine eksiksiz teslim edilmesi gereken eşya veya değer."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 5. Hicret Yolculuğu Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Hicret yolculuğundaki önemli mekanlar, kişiler ve kavramlar:",
+    "categories": [
+      {
+        "name": "Yolculuk Mekanları",
+        "badge": "Mekan",
+        "color": "emerald",
+        "items": [
+          "Sevr Mağarası",
+          "Kuba Mescidi",
+          "Ranuna Vadisi"
+        ]
+      },
+      {
+        "name": "Önemli Şahsiyetler",
+        "badge": "Sahabi",
+        "color": "amber",
+        "items": [
+          "Hz. Ali",
+          "Hz. Ebu Bekir",
+          "Musab bin Umeyr"
+        ]
+      },
+      {
+        "name": "Toplumsal Gruplar",
+        "badge": "Grup",
+        "color": "indigo",
+        "items": [
+          "Muhacir",
+          "Ensar",
+          "Müşrikler"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Hicret İslam'ı özgürce yaşamak için yapıldı.",
+    "scrambledSentence": "Hicret için özgürce İslam'ı yapıldı. yaşamak",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Sevr Mağarası'nda üç gün saklandılar.",
+    "scrambledSentence": "üç saklandılar. Sevr Mağarası'nda gün",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Kuba Mescidi ilk mescit olarak inşa edildi.",
+    "scrambledSentence": "Mescidi edildi. mescit inşa ilk olarak Kuba",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Hicret 622 yılında gerçekleşmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Peygamberimizin yatağına Hz. Ebu Bekir yatmıştır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "İslam tarihinde ilk cuma namazı Ranuna Vadisi'nde kılınmıştır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi hicret yolculuğu sırasında uğranılan duraklardan biri değildir?",
+    "options": [
+      "Sevr Mağarası",
+      "Hira Mağarası",
+      "Kuba Köyü",
+      "Ranuna Vadisi"
+    ],
+    "correctAnswer": "Hira Mağarası",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Medineli Müslümanların Mekke'den gelen kardeşlerine yardım etmesi hangi kavramla ifade edilir?",
+    "options": [
+      "Muhacir",
+      "Emanet",
+      "Ensar",
+      "Biat"
+    ],
+    "correctAnswer": "Ensar",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Peygamber Efendimizin Medine yolculuğunda inşa ettirdiği ilk mescit hangisidir?",
+    "options": [
+      "Mescid-i Haram",
+      "Mescid-i Aksa",
+      "Mescid-i Nebevi",
+      "Kuba Mescidi"
+    ],
+    "correctAnswer": "Kuba Mescidi",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Mekke'den Medine'ye göç eden Müslümanlara ___ denir.",
+    "options": [
+      "muhacir",
+      "ensar",
+      "müşrik",
+      "hafız"
+    ],
+    "correctAnswer": "muhacir",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Peygamberimiz ile Hz. Ebu Bekir müşriklerden korunmak için ___ Mağarası'nda kalmıştır.",
+    "options": [
+      "Hira",
+      "Sevr",
+      "Nur",
+      "Uhud"
+    ],
+    "correctAnswer": "Sevr",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Hz. Muhammed Kuba'dan Medine'ye giderken ___ Vadisi'nde ilk cuma namazını kıldırdı.",
+    "options": [
+      "Sevr",
+      "Cidde",
+      "Ranuna",
+      "Tif"
+    ],
+    "correctAnswer": "Ranuna",
+    "isPublished": true
+  }
+]

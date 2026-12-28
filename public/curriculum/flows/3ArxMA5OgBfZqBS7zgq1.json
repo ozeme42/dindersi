@@ -1,0 +1,544 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Sevgili Peygamberimiz Hz. Muhammed (sav) ilim öğrenen sahabileri neden bu kadar çok teşvik etmiş olabilir?",
+    "thoughtStarter": "Günlük hayatımızda bilgiye ulaşmak için hangi yöntemleri kullanıyoruz, bir düşünelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Hz. Peygamber'in sahabileri ilme nasıl teşvik ettiğini kavrayabileceksiniz.",
+      "İlmiyle öne çıkan Hz. Aişe, Abdullah bin Mesud ve Zeyd bin Sabit'in hayatlarını açıklayabileceksiniz.",
+      "Sahabilerin İslam ilimlerindeki katkılarını yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Mushaf",
+        "definition": ""
+      },
+      {
+        "concept": "Zeyd bin Sabit",
+        "definition": ""
+      },
+      {
+        "concept": "İlim",
+        "definition": ""
+      },
+      {
+        "concept": "Hadis",
+        "definition": ""
+      },
+      {
+        "concept": "Hz. Aişe",
+        "definition": ""
+      },
+      {
+        "concept": "Abdullah bin Mesud",
+        "definition": ""
+      },
+      {
+        "concept": "Tefsir",
+        "definition": ""
+      },
+      {
+        "concept": "Sahabi",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "topicId": "3ArxMA5OgBfZqBS7zgq1",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Peygamberimizin İlme Teşvik Ettiği Sahabiler",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-siyer-4-2-peygamberimizin-ilme-tesvik-etti.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Sevgili Peygamberimiz ilme önem vererek sahabileri sürekli öğrenmeye teşvik etmiştir.",
+    "scrambledSentence": "ilme teşvik vererek öğrenmeye Sevgili sürekli etmiştir. Peygamberimiz sahabileri önem",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. Peygamberimizin İlme Teşvik Ettiği Sahabiler - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Hz. Aişe ve İlmî Yönü"
+      },
+      {
+        "number": 2,
+        "title": "Abdullah bin Mesud'un İlim Anlayışı"
+      },
+      {
+        "number": 3,
+        "title": "Zeyd bin Sabit ve Vahiy Çalışmaları"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Hz. Aişe ve İlmî Yönü",
+    "content": "<ul><li>Zekâsı, anlayış kabiliyeti ve kuvvetli hafızasıyla <mark>Hz. Aişe</mark> ilimde öne çıkmıştır.</li><li>Peygamberimiz ona başarılı ve zeki kadın anlamına gelen <mark>Muvaffaka</mark> denmiştir.</li><li>Evi, vefatından sonra herkesin gelip soru sorduğu bir <mark>ilim meclisi</mark> olmuştur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-3ArxMA5OgBfZqBS7zgq1-10-1",
+        "question": "Hz. Aişe'ye Peygamberimiz tarafından hangi unvan verilmiştir?",
+        "options": [
+          "Kâtip",
+          "Hafız",
+          "Tercüman",
+          "Muvaffaka"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-3ArxMA5OgBfZqBS7zgq1-10-2",
+        "question": "Abdullah bin Mesud hangi şehirde yoğun ilmî faaliyetlerde bulunmuştur?",
+        "options": [
+          "Kufe",
+          "Mekke",
+          "Medine",
+          "Şam"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-3ArxMA5OgBfZqBS7zgq1-10-3",
+        "question": "Zeyd bin Sabit hangi alandaki başarısından dolayı övgü almıştır?",
+        "options": [
+          "Ticaret",
+          "Miras hukuku",
+          "Mimari",
+          "Tıp"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Abdullah bin Mesud'un İlim Anlayışı",
+    "content": "<ul><li>Kur'an-ı Kerim'i ve Peygamberimizi en iyi anlayan <mark>hafız sahabilerden</mark> biridir.</li><li>Yaradan'ın kitabının her ayetinin nerede indiğini bildiğini ifade etmiştir ve <mark>Kufe</mark> şehrini ilimle doldurmuştur.</li><li>Hadis rivayet etme ve <mark>fetva verme</mark> konusunda önde gelen isimlerdendir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Hz. Peygamber ilme önem vererek sahabileri sürekli [1] teşvik etmiştir.\nİlmiyle öne çıkan müminlerin annesi [2] pek çok öğrenci yetiştirmiştir.\nZeyd bin Sabit ise mushafın kitap hâline getirilmesi komisyonuna [3]miştir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "öğrenmeye",
+        "hint": "Bilgi edinme süreci"
+      },
+      {
+        "id": "2",
+        "targetWord": "Hz. Aişe",
+        "hint": "Güçlü hafızasıyla tanınan eşi"
+      },
+      {
+        "id": "3",
+        "targetWord": "başkanlık",
+        "hint": "Yönetme görevi"
+      }
+    ],
+    "distractors": [
+      "seyahat",
+      "ticaret"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Zeyd bin Sabit ve Vahiy Çalışmaları",
+    "content": "<ul><li>Keskin zekâsıyla İbranice, Süryanice ve Farsçayı öğrenerek <mark>tercümanlık</mark> yapmıştır.</li><li>Hz. Peygamber'in <mark>vahiy kâtipliğini</mark> yürütmüştür.</li><li>Hz. Ebubekir döneminde Kur'an'ın <mark>Mushaf</mark> hâline getirilmesi komisyonuna başkanlık etmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-3ArxMA5OgBfZqBS7zgq1-14-1",
+        "question": "Aşağıdakilerden hangisi ilme önem veren sahabilerden biri değildir?",
+        "options": [
+          "Hz. Aişe",
+          "Abdullah bin Mesud",
+          "Zeyd bin Sabit",
+          "Ebu Cehil"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-3ArxMA5OgBfZqBS7zgq1-14-2",
+        "question": "Zeyd bin Sabit hangi dilleri bilmesiyle tanınmıştır?",
+        "options": [
+          "İbranice, Süryanice ve Farsça",
+          "Latince ve Yunanca",
+          "Çince ve Hintçe",
+          "İspanyolca ve Fransızca"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-3ArxMA5OgBfZqBS7zgq1-14-3",
+        "question": "Kur'an-ı Kerim'i ve ayetlerin nüzul sebeplerini çok iyi bilen sahabi kimdir?",
+        "options": [
+          "Hz. Ömer",
+          "Abdullah bin Mesud",
+          "Hz. Osman",
+          "Hz. Ali"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-3ArxMA5OgBfZqBS7zgq1-14-4",
+        "question": "Hz. Osman döneminde Mushaf'ı çoğaltma komisyonuna kim başkanlık etmiştir?",
+        "options": [
+          "Hz. Aişe",
+          "Abdullah bin Mesud",
+          "Zeyd bin Sabit",
+          "Hz. Ebubekir"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-3ArxMA5OgBfZqBS7zgq1-14-5",
+        "question": "Aşağıdakilerden hangisi Hz. Aişe'nin özelliklerinden biri değildir?",
+        "options": [
+          "Güçlü hafızaya sahip olması",
+          "Dinî ilimlerde yetkinleşmesi",
+          "Hitabetinin güçlü olması",
+          "Askerî komutan olması"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Mushaf",
+        "definition": "Surelerin ve ayetlerin iki kapak arasında belirli bir tertibe göre toplanmasından meydana gelen kutsal kitap."
+      },
+      {
+        "term": "Zeyd bin Sabit",
+        "definition": "Peygamber'in tercümanlığını ve vahiy katipliğini yapan, mushafın kitap hâline getirilmesi ile çoğaltılması komisyonlarına başkanlık eden bilgin."
+      },
+      {
+        "term": "İlim",
+        "definition": "Gerçeği bilmek, evreni, olayları ve dinî esasları akıl ve delil yoluyla kavrayarak elde edilen sistemli bilgi birikimi."
+      },
+      {
+        "term": "Hadis",
+        "definition": "Son elçinin sözleri, fiilleri ve onaylarından oluşan dinî ve ahlaki rehber niteliğindeki açıklamalar bütünü."
+      },
+      {
+        "term": "Hz. Aişe",
+        "definition": "Güçlü hafızası, zekâsı ve dinî ilimlerdeki yetkinliğiyle öne çıkan, pek çok öğrenci yetiştiren ve hadis rivayet eden müminlerin annesi."
+      },
+      {
+        "term": "Abdullah bin Mesud",
+        "definition": "Kur'an-ı Kerim'i en iyi anlayanlardan biri olan, Kufe şehrinde yoğun ilmî faaliyetlerde bulunup çok sayıda öğrenci yetiştiren önde gelen hafız."
+      },
+      {
+        "term": "Tefsir",
+        "definition": "Kur’an-ı Kerim ayetlerinin doğru anlaşılması, açıklanması ve yorumlanması ilmidir."
+      },
+      {
+        "term": "Sahabi",
+        "definition": "İslam Peygamberi'ni hayattayken görmüş, onun sohbetinde bulunmuş ve iman ederek bu dini benimsemiş kimse."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mushaf\"",
+        "scrambledWord": "UMHSFA",
+        "correctAnswer": "Mushaf"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Zeyd bin Sabit\"",
+        "scrambledWord": "ZDYE BNİ TSABİ",
+        "correctAnswer": "Zeyd bin Sabit"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İlim\"",
+        "scrambledWord": "LİMİ",
+        "correctAnswer": "İlim"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hadis\"",
+        "scrambledWord": "ASHDİ",
+        "correctAnswer": "Hadis"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hz. Aişe\"",
+        "scrambledWord": ".ZH AEŞİ",
+        "correctAnswer": "Hz. Aişe"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Abdullah bin Mesud\"",
+        "scrambledWord": "DLAAUHLB NİB EDMSU",
+        "correctAnswer": "Abdullah bin Mesud"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tefsir\"",
+        "scrambledWord": "ESRTFİ",
+        "correctAnswer": "Tefsir"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sahabi\"",
+        "scrambledWord": "SHİBAA",
+        "correctAnswer": "Sahabi"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Peygamberimizin İlme Teşvik Ettiği Sahabiler - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Peygamberimiz her zaman ilim öğrenmeyi ve öğretmeyi teşvik etmiştir.",
+      "Hz. Aişe zekâsı ve kuvvetli hafızasıyla dinî ilimlerde öne çıkmıştır.",
+      "Abdullah bin Mesud Kur'an'ı ve hadisleri en iyi anlayan âlim sahabilerdendir.",
+      "Zeyd bin Sabit vahiy kâtipliği yapmış ve Mushaf'ın toplanmasına başkanlık etmiştir.",
+      "Sahabiler ilim öğrenerek hem kendi zamanlarını aydınlatmış hem de geleceğe ışık tutmuşlardır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Mushaf",
+        "definition": "Surelerin ve ayetlerin iki kapak arasında belirli bir tertibe göre toplanmasından meydana gelen kutsal kitap."
+      },
+      {
+        "concept": "Zeyd bin Sabit",
+        "definition": "Peygamber'in tercümanlığını ve vahiy katipliğini yapan, mushafın kitap hâline getirilmesi ile çoğaltılması komisyonlarına başkanlık eden bilgin."
+      },
+      {
+        "concept": "İlim",
+        "definition": "Gerçeği bilmek, evreni, olayları ve dinî esasları akıl ve delil yoluyla kavrayarak elde edilen sistemli bilgi birikimi."
+      },
+      {
+        "concept": "Hadis",
+        "definition": "Son elçinin sözleri, fiilleri ve onaylarından oluşan dinî ve ahlaki rehber niteliğindeki açıklamalar bütünü."
+      },
+      {
+        "concept": "Hz. Aişe",
+        "definition": "Güçlü hafızası, zekâsı ve dinî ilimlerdeki yetkinliğiyle öne çıkan, pek çok öğrenci yetiştiren ve hadis rivayet eden müminlerin annesi."
+      },
+      {
+        "concept": "Abdullah bin Mesud",
+        "definition": "Kur'an-ı Kerim'i en iyi anlayanlardan biri olan, Kufe şehrinde yoğun ilmî faaliyetlerde bulunup çok sayıda öğrenci yetiştiren önde gelen hafız."
+      },
+      {
+        "concept": "Tefsir",
+        "definition": "Kur’an-ı Kerim ayetlerinin doğru anlaşılması, açıklanması ve yorumlanması ilmidir."
+      },
+      {
+        "concept": "Sahabi",
+        "definition": "İslam Peygamberi'ni hayattayken görmüş, onun sohbetinde bulunmuş ve iman ederek bu dini benimsemiş kimse."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 2. Peygamberimizin İlme Teşvik Ettiği Sahabiler Anlam Haritası",
+    "tableTitle": "Önde Gelen Sahabiler ve Katkıları",
+    "description": "İlmiyle öne çıkan sahabilerin İslam kültürüne ve ilim hayatına yaptığı başlıca katkılar.",
+    "categories": [
+      {
+        "name": "Hz. Aişe",
+        "badge": "Hadis ve Fıkıh",
+        "color": "emerald",
+        "items": [
+          "Güçlü hafıza",
+          "Muvaffaka unvanı",
+          "İlim meclisi olan ev"
+        ]
+      },
+      {
+        "name": "Abdullah bin Mesud",
+        "badge": "Tefsir ve Kıraat",
+        "color": "amber",
+        "items": [
+          "Kur'an uzmanlığı",
+          "Kufe'de ilmî faaliyet",
+          "Yetmişten fazla sure ezberi"
+        ]
+      },
+      {
+        "name": "Zeyd bin Sabit",
+        "badge": "Vahip ve Hukuk",
+        "color": "indigo",
+        "items": [
+          "Vahiy kâtipliği",
+          "Mushaf komisyonu başkanlığı",
+          "Miras hukuku uzmanlığı"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Peygamberimiz sahabileri sürekli ilme teşvik etmiştir.",
+    "scrambledSentence": "ilme teşvik sahabileri sürekli etmiştir. Peygamberimiz",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Hz. Aişe pek çok öğrenci yetiştirmiştir.",
+    "scrambledSentence": "Hz. öğrenci pek Aişe çok yetiştirmiştir.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Zeyd bin Sabit vahiy kâtipliği yapmıştır.",
+    "scrambledSentence": "bin yapmıştır. vahiy Zeyd Sabit kâtipliği",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Hz. Aişe güçlü hafızası ve zekâsıyla dinî ilimlerde yetkinleşmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Abdullah bin Mesud Kufe şehrinde hiçbir ilmî faaliyet yürütmemiştir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Zeyd bin Sabit Kur'an'ın Mushaf hâline getirilmesi komisyonuna başkanlık etmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdaki sahabilerden hangisi miras hukuku bilgisinin en iyi olmasıyla bilinir?",
+    "options": [
+      "Hz. Aişe",
+      "Abdullah bin Mesud",
+      "Zeyd bin Sabit",
+      "Hz. Ebubekir"
+    ],
+    "correctAnswer": "Zeyd bin Sabit",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Hz. Aişe'nin evi vefatından sonra ne olmuştur?",
+    "options": [
+      "Ticaret merkezi",
+      "Askerî karargâh",
+      "Misafirhane",
+      "İlim meclisi"
+    ],
+    "correctAnswer": "İlim meclisi",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Abdullah bin Mesud hangi şehirde ilim ve kültür hayatına katkı sağlamıştır?",
+    "options": [
+      "Kufe",
+      "Medine",
+      "Mekke",
+      "Şam"
+    ],
+    "correctAnswer": "Kufe",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Hz. Aişe'ye Peygamberimiz tarafından ___ unvanı verilmiştir.",
+    "options": [
+      "Kâtip",
+      "Muvaffaka",
+      "Hafız",
+      "Reis"
+    ],
+    "correctAnswer": "Muvaffaka",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Abdullah bin Mesud Kur'an-ı Kerim'i anlama ve yorumlama yani ___ konusunda kendini geliştirmiştir.",
+    "options": [
+      "fıkıh",
+      "kelam",
+      "tefsir",
+      "tıp"
+    ],
+    "correctAnswer": "tefsir",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Zeyd bin Sabit yabancı dilleri öğrenerek Peygamberimizin ___ yapmıştır.",
+    "options": [
+      "muhafızlığını",
+      "komutanlığını",
+      "tabipliğini",
+      "tercümanlığını"
+    ],
+    "correctAnswer": "tercümanlığını",
+    "isPublished": true
+  }
+]

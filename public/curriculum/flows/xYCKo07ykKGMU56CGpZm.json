@@ -1,0 +1,549 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Arkadaşlarınızla iletişim kurarken en çok hangi özelliklere dikkat edersiniz ve Peygamberimizin insanlarla konuşurken nasıl bir üslup kullandığını hiç merak ettiniz mi?",
+    "thoughtStarter": "Güven veren ve samimi bir iletişimin dostluklarımızı nasıl güçlendirdiğini hep birlikte tartışalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Ünite Öğrenme Hedefleri",
+    "items": [
+      "Peygamberimizin Mekkeli sahabilerle kurduğu etkili ve samimi iletişimi kavrayabileceksiniz.",
+      "Hz. Peygamber'in iletişim kurarken kullandığı yöntemleri ve örnek davranışlarını açıklayabileceksiniz.",
+      "Muhacirlerin ve Mekkeli müşriklerin elçisi Urve'nin dilinden Peygamberimize duyulan derin saygıyı yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "İletişim",
+        "definition": ""
+      },
+      {
+        "concept": "Sahabe",
+        "definition": ""
+      },
+      {
+        "concept": "Ashap",
+        "definition": ""
+      },
+      {
+        "concept": "Muhacir",
+        "definition": ""
+      },
+      {
+        "concept": "Hudeybiye",
+        "definition": ""
+      },
+      {
+        "concept": "Jest ve Mimik",
+        "definition": ""
+      },
+      {
+        "concept": "Üslup",
+        "definition": ""
+      },
+      {
+        "concept": "Samimiyet",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 2.ÜNİTE – Peygamberimizin Mekkeli Arkadaşları",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-siyer-unite-2.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Sevgili Peygamberimiz insanlarla iletişim kurarken her zaman güven veren samimi bir üslup benimsemiştir.",
+    "scrambledSentence": "veren benimsemiştir. bir insanlarla Sevgili kurarken her samimi Peygamberimiz üslup iletişim zaman güven",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2.ÜNİTE – Peygamberimizin Mekkeli Arkadaşları - Konu Başlıkları",
+    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Peygamberimizin Mekkeli Sahabilerle İletişimi"
+      },
+      {
+        "number": 2,
+        "title": "2. Muhacirlerin Dilinden Peygamberimiz"
+      },
+      {
+        "number": 3,
+        "title": "3. Peygamberimizin Mekke'deki Yakın Arkadaşları"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Peygamberimizin Mekkeli Sahabilerle İletişimi",
+    "content": "<ul><li>Hz. Peygamber olumsuz ifadelerden uzak, daima yapıcı bir <mark>iletişim dili</mark> kullanmıştır.</li><li>Konuşurken herkesin anlayabileceği son derece sade, anlaşılır ve <mark>açık seçik</mark> bir üslup tercih etmiştir.</li><li>Önemli konuların iyi anlaşılması için açıklamalarını ve sorularını genellikle <mark>üçer defa</mark> tekrar etmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-xYCKo07ykKGMU56CGpZm-10-1",
+        "question": "Hz. Peygamber önemli konuların iyi anlaşılması için genellikle ne yapardı?",
+        "options": [
+          "Yazılı sınav yapardı",
+          "Hemen ezberletirdi",
+          "Konuyu değiştirirdi",
+          "Üçer defa tekrar ederdi"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-xYCKo07ykKGMU56CGpZm-10-2",
+        "question": "Hz. Aişe validemiz Peygamberimizin konuşma tarzını nasıl tarif etmiştir?",
+        "options": [
+          "İşiten herkesin anlayacağı kadar açık seçikti",
+          "Çok hızlı ve karmaşıktı",
+          "Sadece alimlerin anlayacağı türdendi",
+          "Fısıltıyla konuşurdu"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-xYCKo07ykKGMU56CGpZm-10-3",
+        "question": "Peygamberimiz kuş besleyen hangi sahabinin serçesini hatır sormak için sık sık sormuştur?",
+        "options": [
+          "Enes bin Malik",
+          "Ebu Umeyr",
+          "Kab bin Malik",
+          "Urve bin Mesud"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "İletişimde Beden Dili ve Hitabet",
+    "content": "<ul><li>Sahabilerle iletişim kurarken yeri geldikçe <mark>beden dili</mark>, jest ve mimiklerden yararlanmıştır.</li><li>Sevinci ve kızgınlığı yüz ifadesinden, yüzünün parlamasından açıkça <mark>anlaşılabiliyordu</mark>.</li><li>Sorulan aynı sorulara muhatapların farklı ihtiyaçlarını gözeterek <mark>hikmetli</mark> ve farklı cevaplar vermiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Sevgili Peygamberimiz insanlarla iletişim kurarken son derece sade, anlaşılır ve [1] bir üslup kullanmıştır.\nHz. Peygamber, sahabilerin öğrenme isteklerini canlı tutmak için haftanın belli [2] onlarla bir araya gelmiştir.\nMekkeli müşriklerin elçisi Urve, Müslümanların Peygamberimize gösterdiği muazzam [3] gözlemlemiştir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "akıcı",
+        "hint": "Konuşmanın akışkan ve anlaşılır olma durumu"
+      },
+      {
+        "id": "2",
+        "targetWord": "günlerini",
+        "hint": "Zaman dilimi, hafta içinde ayrılan vakit"
+      },
+      {
+        "id": "3",
+        "targetWord": "saygıyı",
+        "hint": "Büyük birine gösterilen hürmet ve değer"
+      }
+    ],
+    "distractors": [
+      "sert",
+      "haftalarını"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Çocuklara ve Topluma Karşı Yaklaşımı",
+    "content": "<ul><li>Çocukların seviyesine uygun bir dille konuşmuş, dünyalarına girerek <mark>sevgi dolu</mark> bir yaklaşım benimsemiştir.</li><li>Kuş besleyen Ebu Umeyr ile her karşılaştığında yavru serçesinin hâlini <mark>sık sık</mark> sormuştur.</li><li>Ashabından biriyle karşılaştığında mutlaka gülümsemiş, selam vermeden yanından <mark>ayrılmamıştır</mark>.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Muhacirlerin Dilinden Peygamberimiz",
+    "content": "<ul><li>Hudeybiye Antlaşması öncesi elçi olarak gelen Urve, Müslümanların Peygamberimize olan <mark>derin saygısını</mark> görmüştür.</li><li>Sahabiler Peygamberimizin verdiği emirleri yerine getirmek için adeta <mark>koşuşturuyorlardı</mark>.</li><li>Sahabiler Hz. Muhammed'in yanında konuşurken seslerini iyice <mark>alçaltıyorlardı</mark>.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Ünite Değerlendirme Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-xYCKo07ykKGMU56CGpZm-14-1",
+        "question": "Aşağıdakilerden hangisi Hz. Peygamber'in iletişim özelliklerinden biri değildir?",
+        "options": [
+          "Beden dilinden yararlanmak",
+          "Muhatabın ihtiyacına göre cevap vermek",
+          "Güven veren samimi tavırlar sergilemek",
+          "Olumsuz ve kırıcı bir dil kullanmak"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-xYCKo07ykKGMU56CGpZm-14-2",
+        "question": "Namazda hapşıran kişiye 'Yerhamükellah' diyen sahabiyi Peygamberimiz nasıl uyarmıştır?",
+        "options": [
+          "İncitecek söz söylemeden yumuşakça uyarmıştır",
+          "Çok sert bir şekilde azarlamıştır",
+          "Cemaatten kovmuştur",
+          "Hiçbir şey söylememiştir"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-xYCKo07ykKGMU56CGpZm-14-3",
+        "question": "Hudeybiye Antlaşması öncesi Mekkeli müşrikler tarafından elçi olarak gönderilen kimdir?",
+        "options": [
+          "Ebu Cehil",
+          "Urve",
+          "Ebu Süfyan",
+          "Halid bin Velid"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-xYCKo07ykKGMU56CGpZm-14-4",
+        "question": "Kelime anlamı olarak 'arkadaş' anlamına gelen 'sahip' kelimesinin çoğulu hangisidir?",
+        "options": [
+          "Ensar",
+          "Muhacir",
+          "Ashap",
+          "Tabiin"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-xYCKo07ykKGMU56CGpZm-14-5",
+        "question": "Hz. Peygamber, çocuklarla iletişim kurarken nasıl bir yaklaşım benimsemiştir?",
+        "options": [
+          "Mesafeli ve resmi bir tutum",
+          "Sadece emir veren bir üslup",
+          "Çocuklarla hiç konuşmazdı",
+          "Seviyelerine uygun bir dil ve sevgi dolu yaklaşım"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "🃏 2.ÜNİTE – Peygamberimizin Mekkeli Arkadaşları – Kavram Kartları",
+    "cards": [
+      {
+        "term": "İletişim",
+        "definition": "İnsanların duygu, düşünce veya bilgilerini akla gelebilecek her türlü yolla başkalarına aktarmasıdır."
+      },
+      {
+        "term": "Sahabe",
+        "definition": "Peygamberimizi görmüş, onun sohbetinde bulunmuş ve Müslüman olarak ölmüş kimselerdir."
+      },
+      {
+        "term": "Ashap",
+        "definition": "Arkadaş anlamına gelen sahip kelimesinin çoğuludur."
+      },
+      {
+        "term": "Muhacir",
+        "definition": "Müslüman oldukları için Mekke'den Medine'ye göç eden Müslümanlardır."
+      },
+      {
+        "term": "Hudeybiye",
+        "definition": "Müslümanlar ile Mekkeli müşrikler arasında yapılan tarihi bir antlaşmadır."
+      },
+      {
+        "term": "Jest ve Mimik",
+        "definition": "Konuşurken anlamı pekiştirmek için el, kol, yüz ve beden hareketlerinin kullanılmasıdır."
+      },
+      {
+        "term": "Üslup",
+        "definition": "Bir kişinin konuşma veya yazma tarzı, ifade biçimidir."
+      },
+      {
+        "term": "Samimiyet",
+        "definition": "İçtenlik, yapmacıksız ve güven veren davranışlar sergileme durumudur."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İletişim\"",
+        "scrambledWord": "LTŞİMEİİ",
+        "correctAnswer": "İletişim"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sahabe\"",
+        "scrambledWord": "SHBAAE",
+        "correctAnswer": "Sahabe"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ashap\"",
+        "scrambledWord": "HPASA",
+        "correctAnswer": "Ashap"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Muhacir\"",
+        "scrambledWord": "UCARİHM",
+        "correctAnswer": "Muhacir"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hudeybiye\"",
+        "scrambledWord": "YUHEİEDYB",
+        "correctAnswer": "Hudeybiye"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Jest ve Mimik\"",
+        "scrambledWord": "JTSE EV İKMMİ",
+        "correctAnswer": "Jest ve Mimik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Üslup\"",
+        "scrambledWord": "LPÜSU",
+        "correctAnswer": "Üslup"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Samimiyet\"",
+        "scrambledWord": "İİAESMTYM",
+        "correctAnswer": "Samimiyet"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
+    "noteTitle": "2.ÜNİTE – Peygamberimizin Mekkeli Arkadaşları - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Hz. Peygamber daima olumlu davranışlarla örnek olmuş, yapıcı ve sade bir iletişim dili kullanmıştır.",
+      "Peygamberimiz konuların daha iyi anlaşılması için anlatımlarını genellikle üçer defa tekrarlamıştır.",
+      "İletişim kurarken beden dilinden, jest ve mimiklerden etkili bir şekilde yararlanmıştır.",
+      "Çocuklarla iletişimde onların dünyasına inmiş, Ebu Umeyr örneğinde olduğu gibi onlara değer vermiştir.",
+      "Mekkeli müşriklerin elçisi Urve, sahabilerin Peygamberimize duyduğu derin sevgi ve saygıyı hayretle izlemiştir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "İletişim",
+        "definition": "İnsanların duygu, düşünce veya bilgilerini akla gelebilecek her türlü yolla başkalarına aktarmasıdır."
+      },
+      {
+        "concept": "Sahabe",
+        "definition": "Peygamberimizi görmüş, onun sohbetinde bulunmuş ve Müslüman olarak ölmüş kimselerdir."
+      },
+      {
+        "concept": "Ashap",
+        "definition": "Arkadaş anlamına gelen sahip kelimesinin çoğuludur."
+      },
+      {
+        "concept": "Muhacir",
+        "definition": "Müslüman oldukları için Mekke'den Medine'ye göç eden Müslümanlardır."
+      },
+      {
+        "concept": "Hudeybiye",
+        "definition": "Müslümanlar ile Mekkeli müşrikler arasında yapılan tarihi bir antlaşmadır."
+      },
+      {
+        "concept": "Jest ve Mimik",
+        "definition": "Konuşurken anlamı pekiştirmek için el, kol, yüz ve beden hareketlerinin kullanılmasıdır."
+      },
+      {
+        "concept": "Üslup",
+        "definition": "Bir kişinin konuşma veya yazma tarzı, ifade biçimidir."
+      },
+      {
+        "concept": "Samimiyet",
+        "definition": "İçtenlik, yapmacıksız ve güven veren davranışlar sergileme durumudur."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 2.ÜNİTE – Peygamberimizin Mekkeli Arkadaşları Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Peygamberimizin iletişim ilkeleri, kavramlar ve sahabe ilişkileri:",
+    "categories": [
+      {
+        "name": "İletişim İlkeleri",
+        "badge": "Yöntem",
+        "color": "emerald",
+        "items": [
+          "Sade ve akıcı üslup",
+          "Tekrar etme yöntemi",
+          "Beden dili kullanımı"
+        ]
+      },
+      {
+        "name": "Örnek Davranışlar",
+        "badge": "Tutum",
+        "color": "amber",
+        "items": [
+          "Çocuklarla şefkatli diyalog",
+          "Muhatabın ihtiyacına göre cevap",
+          "Güler yüzlü ve samimi yaklaşım"
+        ]
+      },
+      {
+        "name": "Temel Kavramlar",
+        "badge": "Terim",
+        "color": "indigo",
+        "items": [
+          "Sahabe ve ashap",
+          "Muhacir",
+          "Hudeybiye Antlaşması"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Peygamberimiz güven veren samimi bir üslup kullanmıştır.",
+    "scrambledSentence": "Peygamberimiz bir veren üslup kullanmıştır. güven samimi",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Sahabiler konuşurken seslerini Peygamberimizin yanında alçaltırlardı.",
+    "scrambledSentence": "Sahabiler Peygamberimizin seslerini yanında alçaltırlardı. konuşurken",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Hz. Muhammed çocukların dünyasına sevgiyle yaklaşmıştır.",
+    "scrambledSentence": "Muhammed çocukların dünyasına yaklaşmıştır. sevgiyle Hz.",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Hz. Peygamber insanlarla konuşurken her zaman sade, anlaşılır ve açık seçik bir üslup tercih etmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Peygamberimiz her gün aralıksız sohbet yapılması yönündeki istekleri kabul etmiştir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Mekkeli elçi Urve, sahabilerin Peygamberimize gösterdiği saygıyı hayranlıkla anlatmıştır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Peygamberimizin iletişim özelliklerinden biridir?",
+    "options": [
+      "Sadece büyüklerle konuşmak",
+      "Mimik ve jestleri hiç kullanmamak",
+      "Muhatabın ihtiyacına göre cevap vermek",
+      "Sert ve kırıcı ifadeler seçmek"
+    ],
+    "correctAnswer": "Muhatabın ihtiyacına göre cevap vermek",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Kab bin Malik, Peygamberimiz sevindiğinde ne olduğunu ifade etmiştir?",
+    "options": [
+      "Hiç konuşmadığını",
+      "Hemen oradan ayrıldığını",
+      "Gözlerini kapattığını",
+      "Yüzünün ay gibi parladığını"
+    ],
+    "correctAnswer": "Yüzünün ay gibi parladığını",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Hudeybiye'ye elçi olarak gelip Müslümanların saygısını gören kimdir?",
+    "options": [
+      "Urve",
+      "Ebu Cehil",
+      "Ebu Leheb",
+      "Varika"
+    ],
+    "correctAnswer": "Urve",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Hz. Peygamber sahabilerle iletişim kurarken yeri geldikçe ___ dilinden yararlanmıştır.",
+    "options": [
+      "yazı",
+      "beden",
+      "rakam",
+      "sanat"
+    ],
+    "correctAnswer": "beden",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Peygamberimiz önemli konuların iyi anlaşılması için genellikle ___ defa tekrar etmiştir.",
+    "options": [
+      "ikişer",
+      "beşer",
+      "üçer",
+      "onar"
+    ],
+    "correctAnswer": "üçer",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Kelime anlamı olarak 'arkadaş' anlamına gelen 'sahip' kelimesinin çoğulu ___ kelimesidir.",
+    "options": [
+      "ensar",
+      "mümin",
+      "tabiin",
+      "ashap"
+    ],
+    "correctAnswer": "ashap",
+    "isPublished": true
+  }
+]

@@ -1,0 +1,544 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Gece yarısı bir mucize ile Kudüs'e ve ardından gökler ötesine yolculuk yapabileceğinizi hayal edin, bu size nasıl hissettirirdi?",
+    "thoughtStarter": "Peygamber Efendimizin en zor anında yaşadığı bu olağanüstü yolculuk hakkında neler bildiğinizi arkadaşlarınızla paylaşın.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "İsra ve Miraç olaylarının anlamını ve mahiyetini kavrayabileceksiniz.",
+      "Peygamber Efendimizin hayatındaki Hüzün Yılı ve manevi desteğin önemini açıklayabileceksiniz.",
+      "İsra ve Miraç mucizesinin Müslümanlar için verdiği temel mesajları yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Miraç Kandili",
+        "definition": ""
+      },
+      {
+        "concept": "Mescid-i Aksa",
+        "definition": ""
+      },
+      {
+        "concept": "Hüzün Yılı",
+        "definition": ""
+      },
+      {
+        "concept": "Mescid-i Haram",
+        "definition": ""
+      },
+      {
+        "concept": "Beytülmakdis",
+        "definition": ""
+      },
+      {
+        "concept": "Amenerresulü",
+        "definition": ""
+      },
+      {
+        "concept": "İsra",
+        "definition": ""
+      },
+      {
+        "concept": "Mucize",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "i8wBH5M3uBDDym2U22Rl",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: İsra ve Miraç",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-siyer-1-3-isra-ve-mirac.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "İsra ve Miraç, zorluklar karşısında Peygamberimize verilen ilahi bir teselli ve destek mucizesidir.",
+    "scrambledSentence": "mucizesidir. Peygamberimize ve bir karşısında teselli ilahi destek ve İsra verilen Miraç, zorluklar",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3. İsra ve Miraç - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "İsra ve Miraç Olayının Anlamı"
+      },
+      {
+        "number": 2,
+        "title": "Mekkelilerin Tepkisi ve Mucizenin Delilleri"
+      },
+      {
+        "number": 3,
+        "title": "Müslümanlar İçin Önemi ve Hediyeler"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "İsra ve Miraç Olayının Anlamı",
+    "content": "<ul><li>Hz. Muhammed'in (sav) Mekke'deki <mark>Mescid-i Haram</mark>'dan Kudüs'teki <mark>Mescid-i Aksa</mark>'ya gece vakti götürülmesine <mark>İsra</mark> denir.</li><li>Mescid-i Aksa'dan göklere yükseltilerek Allah'ın ayetlerinin gösterilmesi olayına ise <mark>Miraç</mark> adı verilir.</li><li>Bu iki olağanüstü olay, <mark>Miraç Kandili</mark> olarak idrak edilen Recep ayının 27. gecesinde gerçekleşmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-i8wBH5M3uBDDym2U22Rl-10-1",
+        "question": "İsra kelimesinin sözlük anlamı aşağıdakilerden hangisidir?",
+        "options": [
+          "Göğe çıkma",
+          "Kutsal ev",
+          "Yardım etme",
+          "Gece yürüyüşü"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-i8wBH5M3uBDDym2U22Rl-10-2",
+        "question": "Miraç olayının gerçekleştiği gece hangi mübarek kandil olarak kutlanır?",
+        "options": [
+          "Miraç Kandili",
+          "Kadir Gecesi",
+          "Berat Kandili",
+          "Mevlid Kandili"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-i8wBH5M3uBDDym2U22Rl-10-3",
+        "question": "İsra olayının Mescid-i Haram'dan Mescid-i Aksa'ya gerçekleşmesi neye işaret eder?",
+        "options": [
+          "Sadece Mekkelilerin ibadetine",
+          "Önceki peygamberlerin ümmetleriyle ortak bağa",
+          "Yeni bir ibadet şekline",
+          "Ticaret yollarının güvenliğine"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Mekkelilerin Tepkisi ve Mucizenin Delilleri",
+    "content": "<ul><li>Peygamber Efendimiz yaşadıklarını anlattığında Müslümanlar tasdik etmiş, müşrikler ise inkâr etmiştir.</li><li>Müşrikler Kudüs ve <mark>Mescid-i Aksa</mark> hakkında sorular sorarak Hz. Peygamber'i sınamaya çalışmışlardır.</li><li>Cenab-ı Hak, <mark>Beytülmakdis</mark> ile arasındaki mesafeyi kaldırarak Peygamberimize soruları doğruca cevaplama imkânı vermiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Hz. Muhammed'in Mekke'den Kudüs'e gece vakti götürülmesine [1] denir.\nBu olaydan sonra göklere yükselme gerçekleştiği için bu aşamaya [2] adı verilmiştir.\nMiraç gecesinde ümmete en büyük hediyelerden biri olan beş vakit [3] farz kılınmıştır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "İsra",
+        "hint": "Gece yürüyüşü anlamına gelir."
+      },
+      {
+        "id": "2",
+        "targetWord": "Miraç",
+        "hint": "Göğe çıkma ve yükselme demektir."
+      },
+      {
+        "id": "3",
+        "targetWord": "namaz",
+        "hint": "Günde beş vakit kılınan ibadettir."
+      }
+    ],
+    "distractors": [
+      "Hicret",
+      "Mucize"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Müslümanlar İçin Önemi ve Hediyeler",
+    "content": "<ul><li>Bu mucize <mark>Hüzün Yılı</mark> sonrasında Hz. Peygamber'e ve Müslümanlara büyük bir moral ve manevi destek olmuştur.</li><li>Miraç gecesinde beş vakit namaz farz kılınmış ve <mark>Amenerresulü</mark> olarak bilinen ayetler verilmiştir.</li><li>Şirk koşmadan ölen kimselerin günahlarının bağışlanacağı müjdesi bu gece tevdi edilmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-i8wBH5M3uBDDym2U22Rl-14-1",
+        "question": "İsra ve Miraç olayları hangi dönemin ardından gerçekleşerek Peygamberimize moral olmuştur?",
+        "options": [
+          "Bedir Savaşı",
+          "Hudeybiye Antlaşması",
+          "Veda Hutbesi",
+          "Hüzün Yılı"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-i8wBH5M3uBDDym2U22Rl-14-2",
+        "question": "Müslümanların ilk kıblesi olan ve Kudüs'te bulunan kutsal mekânın adı nedir?",
+        "options": [
+          "Mescid-i Aksa",
+          "Mescid-i Nebevi",
+          "Mescid-i Haram",
+          "Kâbe"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-i8wBH5M3uBDDym2U22Rl-14-3",
+        "question": "Aşağıdakilerden hangisi Miraç gecesinde Peygamberimize verilen müjdelerden biri değildir?",
+        "options": [
+          "Beş vakit namaz",
+          "Zenginlik ve mal mülk",
+          "Amenerresulü ayetleri",
+          "Günahların bağışlanacağı müjdesi"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-i8wBH5M3uBDDym2U22Rl-14-4",
+        "question": "Mekkeli müşriklerin Kudüs hakkında sorduğu sorulara Peygamberimiz nasıl cevap vermiştir?",
+        "options": [
+          "Eshabından yardım alarak",
+          "Daha önceden ezberledikleriyle",
+          "Allah'ın mesafeyi kaldırmasıyla oraya bakarak",
+          "Yolculuk haritasına bakarak"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-i8wBH5M3uBDDym2U22Rl-14-5",
+        "question": "Miraç Kandili hangi ayın 27. gecesinde idrak edilmektedir?",
+        "options": [
+          "Şaban",
+          "Ramazan",
+          "Muharrem",
+          "Recep"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Miraç Kandili",
+        "definition": "Peygamber Efendimizin göğe yükselişinin gerçekleştiği Recep ayının 27. gecesinin anısına ibadetlerle ihya edilen mübarek gece."
+      },
+      {
+        "term": "Mescid-i Aksa",
+        "definition": "Kudüs'te bulunan ve Müslümanların ilk kıblesi kabul edilen kutsal mekân."
+      },
+      {
+        "term": "Hüzün Yılı",
+        "definition": "Hz. Peygamber'in koruyucusu amcası ile çok sevdiği eşini kaybettiği ve Müslümanların büyük sıkıntılar yaşadığı dönem."
+      },
+      {
+        "term": "Mescid-i Haram",
+        "definition": "Mekke'de bulunan ve Kâbe'yi de çevreleyen, Müslümanların ibadet merkezindeki kutsal mabet."
+      },
+      {
+        "term": "Beytülmakdis",
+        "definition": "Kudüs'te yer alan, 'Kutsal Ev' anlamına gelen ve Mescid-i Aksa için de kullanılan tarihi ibadethane."
+      },
+      {
+        "term": "Amenerresulü",
+        "definition": "Bakara suresinin son iki ayetine verilen özel isimdir."
+      },
+      {
+        "term": "İsra",
+        "definition": "Hz. Muhammed'in Mekke'deki kutsal mabetten Kudüs'e gece vakti Allah'ın izniyle götürülmesi olayı."
+      },
+      {
+        "term": "Mucize",
+        "definition": "Peygamberlerin davetlerini doğrulayan, Allah'ın izniyle gerçekleşen ve insan aklını aşan olağanüstü durum."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Miraç Kandili\"",
+        "scrambledWord": "RİMÇA AİKİDNL",
+        "correctAnswer": "Miraç Kandili"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mescid-i Aksa\"",
+        "scrambledWord": "-CMİİDSE KAAS",
+        "correctAnswer": "Mescid-i Aksa"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hüzün Yılı\"",
+        "scrambledWord": "HZNÜÜ ILIY",
+        "correctAnswer": "Hüzün Yılı"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mescid-i Haram\"",
+        "scrambledWord": "SİMD-İEC HRAMA",
+        "correctAnswer": "Mescid-i Haram"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Beytülmakdis\"",
+        "scrambledWord": "YMELİATSBÜDK",
+        "correctAnswer": "Beytülmakdis"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Amenerresulü\"",
+        "scrambledWord": "ENARERESUÜLM",
+        "correctAnswer": "Amenerresulü"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İsra\"",
+        "scrambledWord": "SAİR",
+        "correctAnswer": "İsra"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mucize\"",
+        "scrambledWord": "MCİZUE",
+        "correctAnswer": "Mucize"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "3. İsra ve Miraç - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "İsra, Hz. Peygamber'in Mescid-i Haram'dan Mescid-i Aksa'ya gece yürütülmesi olayıdır.",
+      "Miraç, Mescid-i Aksa'dan göklere yükselerek Allah'ın ayetlerinin gösterilmesidir.",
+      "Olay, Hüzün Yılı'ndan sonra Müslümanlara ve Peygamberimize manevi destek olmuştur.",
+      "Miraçta beş vakit namaz farz kılınmış ve Bakara suresinin son iki ayeti verilmiştir.",
+      "İsra ve Miraç mucizeleri Recep ayının 27. gecesi Miraç Kandili olarak kutlanır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Miraç Kandili",
+        "definition": "Peygamber Efendimizin göğe yükselişinin gerçekleştiği Recep ayının 27. gecesinin anısına ibadetlerle ihya edilen mübarek gece."
+      },
+      {
+        "concept": "Mescid-i Aksa",
+        "definition": "Kudüs'te bulunan ve Müslümanların ilk kıblesi kabul edilen kutsal mekân."
+      },
+      {
+        "concept": "Hüzün Yılı",
+        "definition": "Hz. Peygamber'in koruyucusu amcası ile çok sevdiği eşini kaybettiği ve Müslümanların büyük sıkıntılar yaşadığı dönem."
+      },
+      {
+        "concept": "Mescid-i Haram",
+        "definition": "Mekke'de bulunan ve Kâbe'yi de çevreleyen, Müslümanların ibadet merkezindeki kutsal mabet."
+      },
+      {
+        "concept": "Beytülmakdis",
+        "definition": "Kudüs'te yer alan, 'Kutsal Ev' anlamına gelen ve Mescid-i Aksa için de kullanılan tarihi ibadethane."
+      },
+      {
+        "concept": "Amenerresulü",
+        "definition": "Bakara suresinin son iki ayetine verilen özel isimdir."
+      },
+      {
+        "concept": "İsra",
+        "definition": "Hz. Muhammed'in Mekke'deki kutsal mabetten Kudüs'e gece vakti Allah'ın izniyle götürülmesi olayı."
+      },
+      {
+        "concept": "Mucize",
+        "definition": "Peygamberlerin davetlerini doğrulayan, Allah'ın izniyle gerçekleşen ve insan aklını aşan olağanüstü durum."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 3. İsra ve Miraç Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "İsra ve Miraç olayının gerçekleştiği mekânlar, verilen hediyeler ve temel kavramlar:",
+    "categories": [
+      {
+        "name": "Kutsal Mekânlar",
+        "badge": "Mekân",
+        "color": "emerald",
+        "items": [
+          "Mescid-i Haram",
+          "Mescid-i Aksa",
+          "Beytülmakdis"
+        ]
+      },
+      {
+        "name": "Verilen Hediyeler",
+        "badge": "İkram",
+        "color": "amber",
+        "items": [
+          "Beş vakit namaz",
+          "Amenerresulü",
+          "Bağışlanma müjdesi"
+        ]
+      },
+      {
+        "name": "Temel Olaylar",
+        "badge": "Kavram",
+        "color": "indigo",
+        "items": [
+          "İsra",
+          "Miraç",
+          "Hüzün Yılı"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "İsra gecesi Kudüs'e manevi bir yolculuk yapıldı.",
+    "scrambledSentence": "İsra bir yapıldı. gecesi Kudüs'e yolculuk manevi",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Miraç olayı Peygamberimize büyük bir moral oldu.",
+    "scrambledSentence": "bir büyük olayı Miraç moral Peygamberimize oldu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Beş vakit namaz bu mübarek gecede farz kılındı.",
+    "scrambledSentence": "bu farz gecede kılındı. vakit mübarek Beş namaz",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "İsra, Peygamberimizin Mescid-i Haram'dan Mescid-i Aksa'ya götürülmesi olayıdır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Mekkeli müşrikler İsra ve Miraç olayını hemen ve hiç şüphe etmeden tasdik etmişlerdir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Miraç gecesinde Müslümanlara beş vakit namaz farz kılınmıştır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Miraç gecesinde verilen hediyeler arasında yer alır?",
+    "options": [
+      "Oruç ibadeti",
+      "Hac görevi",
+      "Beş vakit namaz",
+      "Zekat ölçüsü"
+    ],
+    "correctAnswer": "Beş vakit namaz",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Hz. Muhammed'in Mescid-i Aksa'dan göklere yükseltilmesine ne denir?",
+    "options": [
+      "İsra",
+      "Hicret",
+      "Tavaf",
+      "Miraç"
+    ],
+    "correctAnswer": "Miraç",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "İsra ve Miraç mucizesi hangi olaydan sonra gerçekleşerek Peygamberimizi teselli etmiştir?",
+    "options": [
+      "Hüzün Yılı",
+      "Uhud Savaşı",
+      "Hendek Savaşı",
+      "Medine'ye Hicret"
+    ],
+    "correctAnswer": "Hüzün Yılı",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Hz. Peygamber'in Mekke'den Kudüs'e gece yürütülmesi ___ olarak adlandırılır.",
+    "options": [
+      "Miraç",
+      "İsra",
+      "Hicret",
+      "Teheccüt"
+    ],
+    "correctAnswer": "İsra",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Mescid-i Aksa'nın bulunduğu Kudüs şehri için ___ ismi de kullanılmaktadır.",
+    "options": [
+      "Medine",
+      "Taif",
+      "Beytülmakdis",
+      "Yemen"
+    ],
+    "correctAnswer": "Beytülmakdis",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Bakara suresinin son iki ayetine özel olarak ___ adı verilmiştir.",
+    "options": [
+      "Fatiha",
+      "İhlas",
+      "Ayetel Kürsi",
+      "Amenerresulü"
+    ],
+    "correctAnswer": "Amenerresulü",
+    "isPublished": true
+  }
+]

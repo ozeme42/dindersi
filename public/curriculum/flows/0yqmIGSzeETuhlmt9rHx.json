@@ -1,0 +1,544 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Sevdiğiniz bir insan için en değerli eşyanızdan veya konforunuzdan vazgeçebilir misiniz?",
+    "thoughtStarter": "Mekkeli muhacirlerin Peygamberimize olan sevgisi uğruna nelerden vazgeçtiğini düşünelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Mekkeli sahabilerin Hz. Peygamber'e duydukları sevgi ve bağlılığı kavrayabileceksiniz.",
+      "Muhacirlerin fedakarlık ve sadakat örneklerini açıklayabileceksiniz.",
+      "Peygamberimizin ashabıyla kurduğu istişare ve güven ilişkisini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Muhacir",
+        "definition": ""
+      },
+      {
+        "concept": "Hudeybiye Antlaşması",
+        "definition": ""
+      },
+      {
+        "concept": "Zeyd bin Desinne",
+        "definition": ""
+      },
+      {
+        "concept": "Ebu Süfyan",
+        "definition": ""
+      },
+      {
+        "concept": "Bilal Habeşi",
+        "definition": ""
+      },
+      {
+        "concept": "Urve",
+        "definition": ""
+      },
+      {
+        "concept": "Nisa Suresi",
+        "definition": ""
+      },
+      {
+        "concept": "Sadakat",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "0yqmIGSzeETuhlmt9rHx",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Muhacirlerin Dilinden Peygamberimiz",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-siyer-2-2-muhacirlerin-dilinden-peygamberi.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Mekkeli muhacirler Peygamberimize olan sevgilerini fedakârlıklarıyla göstermişlerdir.",
+    "scrambledSentence": "muhacirler fedakârlıklarıyla göstermişlerdir. Peygamberimize sevgilerini Mekkeli olan",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. Muhacirlerin Dilinden Peygamberimiz - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Mekkeli Sahabilerin Sevgi ve Bağlılığı"
+      },
+      {
+        "number": 2,
+        "title": "Sadakat ve Hicret Örnekleri"
+      },
+      {
+        "number": 3,
+        "title": "İstişare ve Birlik Ruhu"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Mekkeli Sahabilerin Sevgi ve Bağlılığı",
+    "content": "<ul><li>Müslümanlar <mark>Hudeybiye Antlaşması</mark> öncesinde Hz. Peygamber'e derin bir saygı duymuştur.</li><li>Elçi olarak gelen <mark>Urve</mark>, sahabilerin Peygamberimize olan saygısını hayretle izlemiştir.</li><li><mark>Zeyd bin Desinne</mark> esaret altındayken bile Hz. Peygamber'in zarar görmesini istememiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-0yqmIGSzeETuhlmt9rHx-10-1",
+        "question": "Urve, Mekke'ye döndüğünde sahabilerin Peygamberimize olan saygısını nasıl anlatmıştır?",
+        "options": [
+          "Sahabilerin mesafeli olduğunu belirtmiştir.",
+          "Hiçbir krala böyle bir saygı gösterilmediğini söylemiştir.",
+          "Saygı göstermediklerini ifade etmiştir.",
+          "Önemli bir şey görmediğini söylemiştir."
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-0yqmIGSzeETuhlmt9rHx-10-2",
+        "question": "Zeyd bin Desinne esir alındığında Hz. Peygamber hakkında ne söylemiştir?",
+        "options": [
+          "Ona çok kırgın olduğunu belirtmiştir.",
+          "Yerinde olmayı istemiştir.",
+          "Canını yakacak bir dikenin batmasını dahi istemem demiştir.",
+          "Hiçbir şey söylememiştir."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-0yqmIGSzeETuhlmt9rHx-10-3",
+        "question": "Bilal Habeşi (ra) neden bir daha ezan okuyamamıştır?",
+        "options": [
+          "Sesi kısıldığı için.",
+          "Medine'den taşındığı için.",
+          "Yeni bir görev verildiği için.",
+          "Peygamberimizin vefatından duyduğu derin acı ve hatıralar sebebiyle."
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Sadakat ve Hicret Örnekleri",
+    "content": "<ul><li><mark>Sadakat</mark> kavramı, güvene dayalı iletişimin ve dostluğun temelidir.</li><li>Süheyb (ra) hicret ederken tüm servetinden vazgeçip Hz. Peygamber'in çağrısına uymuştur.</li><li><mark>Bilal Habeşi</mark> Peygamberimizin vefatından sonra duyduğu özlemle ezan okuyamamıştır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Mekkeli muhacirler [1] uğruna sahip oldukları her şeyden vazgeçmişlerdir.\nPeygamberimiz önemli meselelerde ashabıyla [2] yaparak kararlar almıştır.\nMüslümanlar arasındaki [3] bağı, kalplerin birleştiğini göstermiştir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "İslam",
+        "hint": "Hak dinin adı"
+      },
+      {
+        "id": "2",
+        "targetWord": "istişare",
+        "hint": "Fikir alışverişi"
+      },
+      {
+        "id": "3",
+        "targetWord": "sadakat",
+        "hint": "Güven ve bağlılık"
+      }
+    ],
+    "distractors": [
+      "ticaret",
+      "siyaset"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "İstişare ve Birlik Ruhu",
+    "content": "<ul><li>Peygamberimiz önemli konularda <mark>Nisa Suresi</mark> ve sünnet doğrultusunda istişare etmiştir.</li><li><mark>Ebu Süfyan</mark> Medine'de Müslümanların kalplerinin tek bir kalbe bağlı olduğunu görmüştür.</li><li>Sahabiler her şartta ve koşulda Hz. Peygamber'in yanında yer alacaklarını belirtmişlerdir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-0yqmIGSzeETuhlmt9rHx-14-1",
+        "question": "Hudeybiye Antlaşması hangi yıl imzalanmıştır?",
+        "options": [
+          "622",
+          "628",
+          "630",
+          "624"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-0yqmIGSzeETuhlmt9rHx-14-2",
+        "question": "Süheyb (ra) hicret ederken ne yapmıştır?",
+        "options": [
+          "Müşriklerle anlaşmıştır.",
+          "Mekke'de kalmıştır.",
+          "Malının tamamından vazgeçmiştir.",
+          "Malını ikiye bölmüştür."
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-0yqmIGSzeETuhlmt9rHx-14-3",
+        "question": "Ebu Süfyan Medine'ye niçin gelmiştir?",
+        "options": [
+          "Ticaret yapmak için",
+          "Müslüman olmak için",
+          "Savaş ilan etmek için",
+          "Hudeybiye Antlaşması'nın süresini uzatmak için"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-0yqmIGSzeETuhlmt9rHx-14-4",
+        "question": "Peygamberimiz konuşurken sahabiler nasıl dinlerdi?",
+        "options": [
+          "Başları üzerinde birer kuş varmış gibi",
+          "Konuşarak ve tartışarak",
+          "Ayakta ve hareket ederek",
+          "Dışarıyı izleyerek"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-0yqmIGSzeETuhlmt9rHx-14-5",
+        "question": "Bilal Habeşi vefatından sonra nereye yerleşmiştir?",
+        "options": [
+          "Kudüs",
+          "Şam",
+          "Taif",
+          "Hicaz"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Muhacir",
+        "definition": "Mekke'den Medine'ye göç eden Müslümanlardır."
+      },
+      {
+        "term": "Hudeybiye Antlaşması",
+        "definition": "Müslümanlar ile Mekkeli müşrikler arasında yapılan barış anlaşmasıdır."
+      },
+      {
+        "term": "Zeyd bin Desinne",
+        "definition": "Müşrikler tarafından esir alınan fedakâr Mekkeli sahâbidir."
+      },
+      {
+        "term": "Ebu Süfyan",
+        "definition": "Hudeybiye Antlaşması'nın süresini uzatmak için Medine'ye gelen müşrik lideridir."
+      },
+      {
+        "term": "Bilal Habeşi",
+        "definition": "Peygamberimizin müezzinliğini yapan ve ona derin bir sevgiyle bağlı olan sahâbidir."
+      },
+      {
+        "term": "Urve",
+        "definition": "Hudeybiye'den önce Müslümanların peygambere sevgisini görerek hayret eden müşrik elçidir."
+      },
+      {
+        "term": "Nisa Suresi",
+        "definition": "Allah ve Peygamberine itaatin önemini vurgulayan surelerden biridir."
+      },
+      {
+        "term": "Sadakat",
+        "definition": "İnsanlar arasındaki güvene dayalı iletişimin en önemli temelidir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Muhacir\"",
+        "scrambledWord": "CUHİMRA",
+        "correctAnswer": "Muhacir"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hudeybiye Antlaşması\"",
+        "scrambledWord": "UYEBYDHİE NAIŞMAATLS",
+        "correctAnswer": "Hudeybiye Antlaşması"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Zeyd bin Desinne\"",
+        "scrambledWord": "EYDZ İNB DESNEİN",
+        "correctAnswer": "Zeyd bin Desinne"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ebu Süfyan\"",
+        "scrambledWord": "UEB ÜYNSAF",
+        "correctAnswer": "Ebu Süfyan"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Bilal Habeşi\"",
+        "scrambledWord": "LLBİA HBŞAİE",
+        "correctAnswer": "Bilal Habeşi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Urve\"",
+        "scrambledWord": "RVEU",
+        "correctAnswer": "Urve"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Nisa Suresi\"",
+        "scrambledWord": "İASN SRİESU",
+        "correctAnswer": "Nisa Suresi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sadakat\"",
+        "scrambledWord": "AAKASDT",
+        "correctAnswer": "Sadakat"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Muhacirlerin Dilinden Peygamberimiz - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Mekkeli sahabiler Hz. Muhammed'e (sav) derin bir sevgi ve saygı duymuştur.",
+      "Zeyd bin Desinne ve Süheyb gibi sahabeler İslam için büyük fedakarlıklar yapmıştır.",
+      "Bilal Habeşi, Peygamberimizin vefatından sonra duyduğu özlemle ezan okuyamamıştır.",
+      "Hz. Peygamber, işlerinde sahabilerle istişare etmeye büyük önem vermiştir.",
+      "Müslümanlar her şartta Peygamberimizin yanında yer alarak sadakat göstermiştir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Muhacir",
+        "definition": "Mekke'den Medine'ye göç eden Müslümanlardır."
+      },
+      {
+        "concept": "Hudeybiye Antlaşması",
+        "definition": "Müslümanlar ile Mekkeli müşrikler arasında yapılan barış anlaşmasıdır."
+      },
+      {
+        "concept": "Zeyd bin Desinne",
+        "definition": "Müşrikler tarafından esir alınan fedakâr Mekkeli sahâbidir."
+      },
+      {
+        "concept": "Ebu Süfyan",
+        "definition": "Hudeybiye Antlaşması'nın süresini uzatmak için Medine'ye gelen müşrik lideridir."
+      },
+      {
+        "concept": "Bilal Habeşi",
+        "definition": "Peygamberimizin müezzinliğini yapan ve ona derin bir sevgiyle bağlı olan sahâbidir."
+      },
+      {
+        "concept": "Urve",
+        "definition": "Hudeybiye'den önce Müslümanların peygambere sevgisini görerek hayret eden müşrik elçidir."
+      },
+      {
+        "concept": "Nisa Suresi",
+        "definition": "Allah ve Peygamberine itaatin önemini vurgulayan surelerden biridir."
+      },
+      {
+        "concept": "Sadakat",
+        "definition": "İnsanlar arasındaki güvene dayalı iletişimin en önemli temelidir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 2. Muhacirlerin Dilinden Peygamberimiz Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Sahabilerin örnek davranışlarının kategorize edilmiş hali:",
+    "categories": [
+      {
+        "name": "Fedakarlık Örnekleri",
+        "badge": "Fedakarlık",
+        "color": "emerald",
+        "items": [
+          "Süheyb'in servetinden vazgeçmesi",
+          "Zeyd bin Desinne'nin duruşu",
+          "Hicret yolculuğu"
+        ]
+      },
+      {
+        "name": "Sevgi ve Bağlılık",
+        "badge": "Sevgi",
+        "color": "amber",
+        "items": [
+          "Bilal Habeşi'nin hüzünlü ezanı",
+          "Urve'nin hayreti",
+          "Hassas dinleme adabı"
+        ]
+      },
+      {
+        "name": "Yönetim ve İstişare",
+        "badge": "İstişare",
+        "color": "indigo",
+        "items": [
+          "Ebu Hureyre'nin gözlemi",
+          "Nisa suresi 13. ayet",
+          "Ortak karar alma"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Sahabiler Peygamberimize derin bir sevgi duydu.",
+    "scrambledSentence": "duydu. bir Peygamberimize sevgi Sahabiler derin",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Süheyb servetinden vazgeçerek Medineye hicret etti.",
+    "scrambledSentence": "vazgeçerek etti. Süheyb hicret Medineye servetinden",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Peygamberimiz önemli konularda ashabıyla istişare ederdi.",
+    "scrambledSentence": "ashabıyla ederdi. istişare konularda önemli Peygamberimiz",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Urve, Mekkeli müşriklerin elçisi olarak Müslümanlarla görüşmüştür.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Bilal Habeşi, Hz. Peygamber'in vefatından sonra rahatça ezan okumaya devam etmiştir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Süheyb, hicret ederken tüm servetini müşriklere bırakmıştır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Mekkeli sahabilerin özelliklerinden biri değildir?",
+    "options": [
+      "Peygamberimize karşı saygısız davranmaları",
+      "Ona derin bir sevgi duymaları",
+      "Fedakarlıkta bulunmaları",
+      "Onun her hareketini örnek almaları"
+    ],
+    "correctAnswer": "Peygamberimize karşı saygısız davranmaları",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Hudeybiye Antlaşması hangi yıl imzalanmıştır?",
+    "options": [
+      "622",
+      "628",
+      "630",
+      "624"
+    ],
+    "correctAnswer": "628",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Hz. Peygamber'in işlerinde danışmasına ne ad verilir?",
+    "options": [
+      "İbadet",
+      "Hicret",
+      "İstişare",
+      "Sadakat"
+    ],
+    "correctAnswer": "İstişare",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Mekkeli muhacirler Peygamberimize olan sevgilerini ___ ile göstermişlerdir.",
+    "options": [
+      "kızgınlık",
+      "uzaklık",
+      "yalnızlık",
+      "fedakarlık"
+    ],
+    "correctAnswer": "fedakarlık",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Peygamberimizin müezzinliğini yapan sahabi ___ idi.",
+    "options": [
+      "Bilal Habeşi",
+      "Ebu Süfyan",
+      "Urve",
+      "Süheyb"
+    ],
+    "correctAnswer": "Bilal Habeşi",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "İnsanlar arasındaki güvene dayalı iletişimin temeli ___ kavramıdır.",
+    "options": [
+      "korku",
+      "sadakat",
+      "hicret",
+      "savaş"
+    ],
+    "correctAnswer": "sadakat",
+    "isPublished": true
+  }
+]

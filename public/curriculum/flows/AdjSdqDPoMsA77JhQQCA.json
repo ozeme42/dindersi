@@ -1,0 +1,544 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Hayatınızda hiç sabrınızın sınandığı ve 'Artık dayanamayacağım' dediğiniz zor bir an oldu mu?",
+    "thoughtStarter": "Zorluklar karşısında ilk verdiğimiz tepkilerin sabrımızı nasıl şekillendirdiğini birlikte keşfedelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Peygamberimizin hayatındaki sabır örneklerini kavrayabileceksiniz.",
+      "Zorluklar karşısında metanetli durmanın önemini açıklayabileceksiniz.",
+      "Sabır ile musibetler arasındaki ilişkiyi yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Oruç",
+        "definition": ""
+      },
+      {
+        "concept": "Hilfülfudul",
+        "definition": ""
+      },
+      {
+        "concept": "Tevekkül",
+        "definition": ""
+      },
+      {
+        "concept": "Metanet",
+        "definition": ""
+      },
+      {
+        "concept": "Taif",
+        "definition": ""
+      },
+      {
+        "concept": "Musibet",
+        "definition": ""
+      },
+      {
+        "concept": "Cahiliye Dönemi",
+        "definition": ""
+      },
+      {
+        "concept": "Muhammedülemin",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Peygamberimizin Hayatında Sabır",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-siyer-3-1-peygamberimizin-hayatinda-sabir.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Sabır, insanın zorluklar karşısında dirençli durmasını sağlayan en güçlü manevi kalkandır.",
+    "scrambledSentence": "insanın karşısında güçlü durmasını kalkandır. manevi Sabır, dirençli en sağlayan zorluklar",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1. Peygamberimizin Hayatında Sabır - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Sabır ve Hayattaki Zorluklar"
+      },
+      {
+        "number": 2,
+        "title": "Peygamberimizin Örnek Sabrı"
+      },
+      {
+        "number": 3,
+        "title": "İlk Anda Gösterilen Sabır"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Sabır ve Hayattaki Zorluklar",
+    "content": "<ul><li>İnsan hayatı boyunca hastalık, yoksulluk ve <mark>musibet</mark> gibi birçok zorlukla karşılaşır.</li><li>Zorluklar karşısında gösterilen sabır, insanın olgunlaşmasını ve direnç kazanmasını sağlar.</li><li>Peygamber Efendimiz, kimseye sabırdan daha hayırlı bir ikram verilmediğini bildirmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-AdjSdqDPoMsA77JhQQCA-10-1",
+        "question": "Aşağıdakilerden hangisi sözlükte 'engellemek, hapsetmek, güçlü ve dirençli olmak' anlamına gelir?",
+        "options": [
+          "Oruç",
+          "Tevekkül",
+          "Hilfülfudul",
+          "Sabır"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-AdjSdqDPoMsA77JhQQCA-10-2",
+        "question": "Hz. Muhammed'in (sav) gençliğinde üyesi olduğu ve haksızlıklara karşı kurulan barış birliği hangisidir?",
+        "options": [
+          "Hilfülfudul",
+          "Taif",
+          "Cahiliye",
+          "Muhammedülemin"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-AdjSdqDPoMsA77JhQQCA-10-3",
+        "question": "Hz. Peygamber, musibetler karşısında esas sabrın ne zaman gösterilmesi gerektiğini belirtmiştir?",
+        "options": [
+          "Aradan yıllar geçince",
+          "İlk başa geldiği anda",
+          "Unutulduğu zaman",
+          "Şikayet edildikten sonra"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Peygamberimizin Örnek Sabrı",
+    "content": "<ul><li>Hz. Muhammed (sav), <mark>Cahiliye Dönemi</mark> şartlarında bile ahlakını korumuştur.</li><li>Gençliğinde <mark>Hilfülfudul</mark> birliğine katılarak haksızlıklara karşı mücadele etmiştir.</li><li>Evlat acısı gibi büyük imtihanlar karşısında dahi <mark>metanet</mark> göstermiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "İnsan hayatı boyunca hastalık, yoksulluk ve sevdiklerinin kaybı gibi [1] ile karşılaşır.\nPeygamberimiz evlatlarının vefatı gibi acı olaylar karşısında bile [2] korumuştur.\nHz. Muhammed, kötülüklerin yaygın olduğu [3] ahlakını koruyarak örnek olmuştur.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "musibet",
+        "hint": "Hayatta karşılaşılan zorluklar, sıkıntılar."
+      },
+      {
+        "id": "2",
+        "targetWord": "metanet",
+        "hint": "Zorluklar karşısında sarsılmadan dirençli durma hali."
+      },
+      {
+        "id": "3",
+        "targetWord": "Cahiliye Dönemi",
+        "hint": "İslamiyet öncesi bilgi ve adaletten uzak dönem."
+      }
+    ],
+    "distractors": [
+      "Tevekkül",
+      "Hilfülfudul"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "İlk Anda Gösterilen Sabır",
+    "content": "<ul><li>Esas sabır, musibetin ilk başına geldiği anda gösterilen sabırdır.</li><li>Ağlamak sabra engel değildir; kalp hüzünlenir ancak sadece Allah'ın razı olduğu şeyler söylenir.</li><li>Sabırlı olmak hedeflerimize odaklanmamızı ve Allah'ın sevgisini kazanmamızı sağlar.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-AdjSdqDPoMsA77JhQQCA-14-1",
+        "question": "Peygamberimizin 'Esas sabır, ... ilk başa geldiği anda gösterilmelidir' sözü neyi vurgular?",
+        "options": [
+          "Sadece ağlamamak gerektiğini",
+          "Zorlukların hiç bitmeyeceğini",
+          "İnsanların hep şikayetçi olduğunu",
+          "Sabrın ilk andaki tepkiyle değer kazandığını"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-AdjSdqDPoMsA77JhQQCA-14-2",
+        "question": "Aşağıdakilerden hangisi Cahiliye Dönemi özelliklerinden biri değildir?",
+        "options": [
+          "Adalet ve barışın hâkim olması",
+          "Zulmün yoğun olması",
+          "İçki ve kumarın sıradanlaşması",
+          "Şirk ve putperestlik"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-AdjSdqDPoMsA77JhQQCA-14-3",
+        "question": "Hz. Muhammed'e 'güvenilen, hıyanet etmeyen' anlamında verilen unvan nedir?",
+        "options": [
+          "Hilfülfudul",
+          "Muhammedülemin",
+          "Es-Sabur",
+          "Metanet"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-AdjSdqDPoMsA77JhQQCA-14-4",
+        "question": "Oğlu İbrahim vefat ettiğinde Peygamberimizin gösterdiği tutum aşağıdakilerden hangisidir?",
+        "options": [
+          "Hiç üzülmediğini ve ağlamadığını",
+          "İsyankar sözler sarf ettiğini",
+          "Gözünün ağlayıp kalbinin hüzünlendiğini ama sadece Allah'ın rızasına uygun sözler söylediğini",
+          "Toplumdan tamamen uzaklaştığını"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-AdjSdqDPoMsA77JhQQCA-14-5",
+        "question": "Kur'an-ı Kerim'de sabredenlerle ilgili hangi ifade yer alır?",
+        "options": [
+          "Sabredenler hemen zengin olur.",
+          "Sabredenler hiç sıkıntı çekmez.",
+          "Sabır sadece peygamberlere mahsustur.",
+          "Allah, sabredenleri sever."
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Oruç",
+        "definition": "İslam'ın beş şartından biri olan, imsak vaktinden akşam ezanına kadar yeme, içme ve nefsi tutulması gereken bazı fiziki arzulardan uzak durarak yapılan ibadettir."
+      },
+      {
+        "term": "Hilfülfudul",
+        "definition": "Arap toplumunda kötülükler karşısında tepkisiz kalmak değil, zayıf ve güçsüzlerin korunması, zulmün önlenmesi gibi amaçlarla kurulan barış birliğidir."
+      },
+      {
+        "term": "Tevekkül",
+        "definition": "İnsanın, yapacağı işlerde elinden geleni tam olarak yerine getirip her türlü tedbiri aldıktan sonra sonucu Allah'tan beklemesidir."
+      },
+      {
+        "term": "Metanet",
+        "definition": "En zorlu ve acı olaylar karşısında bile sarsılmadan, manevi gücü kaybetmeden kararlı ve dirençli durabilme halidir."
+      },
+      {
+        "term": "Taif",
+        "definition": "Mekke yakınlarında bulunan ve İslam'ı yaymak için giden peygamberin taşlandığı yerleşim bölgesidir."
+      },
+      {
+        "term": "Musibet",
+        "definition": "İnsanın hayatı boyunca karşılaştığı hastalık, yoksulluk ve sevdiklerinin kaybı gibi zorluklardır."
+      },
+      {
+        "term": "Cahiliye Dönemi",
+        "definition": "Allah'a ortak koşulan; bilgi, düzen ve barıştan uzak, güçlülerin haklı görüldüğü, adaletin olmadığı döneme verilen isimdir."
+      },
+      {
+        "term": "Muhammedülemin",
+        "definition": "Güvenilen, hıyanet etmeyen ve sözünde duran anlamlarında Hz. Muhammed'e verilen unvandır."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Oruç\"",
+        "scrambledWord": "UÇRO",
+        "correctAnswer": "Oruç"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hilfülfudul\"",
+        "scrambledWord": "İUDLUFÜLFHL",
+        "correctAnswer": "Hilfülfudul"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevekkül\"",
+        "scrambledWord": "LTEKKVEÜ",
+        "correctAnswer": "Tevekkül"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Metanet\"",
+        "scrambledWord": "EETMANT",
+        "correctAnswer": "Metanet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Taif\"",
+        "scrambledWord": "AİFT",
+        "correctAnswer": "Taif"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Musibet\"",
+        "scrambledWord": "UTİBSME",
+        "correctAnswer": "Musibet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cahiliye Dönemi\"",
+        "scrambledWord": "ACİİYLEH DNMÖEİ",
+        "correctAnswer": "Cahiliye Dönemi"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Muhammedülemin\"",
+        "scrambledWord": "MHÜEMMİNMADLEU",
+        "correctAnswer": "Muhammedülemin"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1. Peygamberimizin Hayatında Sabır - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Sabır, insanın zorluklar karşısında direncini artırarak olgunlaşmasını sağlar.",
+      "Hz. Muhammed (sav) hayatı boyunca karşılaştığı zorlukları sabırla aşmıştır.",
+      "Esas sabır, musibetin ilk başa geldiği anda gösterilen sabırdır.",
+      "Ağlamak ve hüzünlenmek insani bir durumdur; önemli olan isyan etmemektir.",
+      "Peygamberimiz Cahiliye Dönemi'nde bile ahlakını koruyup Muhammedülemin unvanını almıştır."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Oruç",
+        "definition": "İslam'ın beş şartından biri olan, imsak vaktinden akşam ezanına kadar yeme, içme ve nefsi tutulması gereken bazı fiziki arzulardan uzak durarak yapılan ibadettir."
+      },
+      {
+        "concept": "Hilfülfudul",
+        "definition": "Arap toplumunda kötülükler karşısında tepkisiz kalmak değil, zayıf ve güçsüzlerin korunması, zulmün önlenmesi gibi amaçlarla kurulan barış birliğidir."
+      },
+      {
+        "concept": "Tevekkül",
+        "definition": "İnsanın, yapacağı işlerde elinden geleni tam olarak yerine getirip her türlü tedbiri aldıktan sonra sonucu Allah'tan beklemesidir."
+      },
+      {
+        "concept": "Metanet",
+        "definition": "En zorlu ve acı olaylar karşısında bile sarsılmadan, manevi gücü kaybetmeden kararlı ve dirençli durabilme halidir."
+      },
+      {
+        "concept": "Taif",
+        "definition": "Mekke yakınlarında bulunan ve İslam'ı yaymak için giden peygamberin taşlandığı yerleşim bölgesidir."
+      },
+      {
+        "concept": "Musibet",
+        "definition": "İnsanın hayatı boyunca karşılaştığı hastalık, yoksulluk ve sevdiklerinin kaybı gibi zorluklardır."
+      },
+      {
+        "concept": "Cahiliye Dönemi",
+        "definition": "Allah'a ortak koşulan; bilgi, düzen ve barıştan uzak, güçlülerin haklı görüldüğü, adaletin olmadığı döneme verilen isimdir."
+      },
+      {
+        "concept": "Muhammedülemin",
+        "definition": "Güvenilen, hıyanet etmeyen ve sözünde duran anlamlarında Hz. Muhammed'e verilen unvandır."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1. Peygamberimizin Hayatında Sabır Anlam Haritası",
+    "tableTitle": "Sabrın Temel Boyutları ve Örnekleri",
+    "description": "Peygamberimizin hayatından sabır örneklerini kategorize edelim:",
+    "categories": [
+      {
+        "name": "Kişisel Zorluklar",
+        "badge": "Yetimlik",
+        "color": "emerald",
+        "items": [
+          "Babasının vefatı",
+          "Annesinin vefatı",
+          "Yalnızlık"
+        ]
+      },
+      {
+        "name": "Toplumsal Mücadele",
+        "badge": "Ahlak",
+        "color": "amber",
+        "items": [
+          "Cahiliye Dönemi",
+          "Hilfülfudul üyeliği",
+          "Muhammedülemin unvanı"
+        ]
+      },
+      {
+        "name": "Ailevi İmtihanlar",
+        "badge": "Metanet",
+        "color": "indigo",
+        "items": [
+          "Çocuklarının vefatı",
+          "İbrahim'in ölümü",
+          "İlk anda gösterilen sabır"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Sabır insanın zorluklar karşısında dirençli durmasını sağlar.",
+    "scrambledSentence": "Sabır dirençli zorluklar insanın karşısında sağlar. durmasını",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Peygamberimiz her konuda bizler için en güzel örnektir.",
+    "scrambledSentence": "güzel en için bizler konuda her Peygamberimiz örnektir.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Esas sabır musibetin ilk başa geldiği andır.",
+    "scrambledSentence": "Esas geldiği musibetin andır. ilk sabır başa",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Sabırlı olmak insanın hedeflerine odaklanmasını ve yılmadan gayret etmesini sağlar.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Hz. Muhammed (sav) Cahiliye Dönemi'nde ahlaki bozulmalara ayak uydurmuştur.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Ağlamak ve kalbin hüzünlenmesi sabra engel değildir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi sabırlı insanın özelliklerinden biri olamaz?",
+    "options": [
+      "Zorluklar karşısında direnmek",
+      "Hedeflerine odaklanmak",
+      "Ümitsizliğe kapılarak isyan etmek",
+      "Allah'ın sevgisini kazanmaya çalışmak"
+    ],
+    "correctAnswer": "Ümitsizliğe kapılarak isyan etmek",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Hilfülfudul birliğinin kuruluş amacı aşağıdakilerden hangisidir?",
+    "options": [
+      "Ticaret yollarını ele geçirmek",
+      "Savaşlarda üstünlük sağlamak",
+      "Kabileler arası üstünlük kurmak",
+      "Zayıf ve güçsüzleri korumak, zulmü önlemek"
+    ],
+    "correctAnswer": "Zayıf ve güçsüzleri korumak, zulmü önlemek",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Peygamberimizin çocuklarıyla ilgili doğru bilgi hangisidir?",
+    "options": [
+      "Hz. Fatıma dışındaki bütün çocukları kendisinden önce vefat etmiştir.",
+      "Bütün çocukları kendisinden sonra vefat etmiştir.",
+      "Hiç çocuğu olmamıştır.",
+      "Sadece erkek çocukları olmuştur."
+    ],
+    "correctAnswer": "Hz. Fatıma dışındaki bütün çocukları kendisinden önce vefat etmiştir.",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "İnsanın hayatı boyunca karşılaştığı hastalık ve yoksulluk gibi zorluklara ___ denir.",
+    "options": [
+      "oruç",
+      "musibet",
+      "tevekkül",
+      "taif"
+    ],
+    "correctAnswer": "musibet",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "En zorlu olaylar karşısında sarsılmadan dirençli durabilme haline ___ denir.",
+    "options": [
+      "cahiliye",
+      "hilfülfudul",
+      "metanet",
+      "oruc"
+    ],
+    "correctAnswer": "metanet",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Güvenilen ve hıyanet etmeyen anlamında Hz. Muhammed'e verilen unvan ___ unvanıdır.",
+    "options": [
+      "Es-Sabur",
+      "Hilfülfudul",
+      "Musibet",
+      "Muhammedülemin"
+    ],
+    "correctAnswer": "Muhammedülemin",
+    "isPublished": true
+  }
+]

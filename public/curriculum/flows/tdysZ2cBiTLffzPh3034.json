@@ -1,11 +1,78 @@
 [
   {
-    "isPublished": true,
     "type": "hookQuestion",
-    "tag": "Merak & Düşünce Sorusu",
-    "question": "Çok güzel ve heyecanlı bir haber aldığınızda bunu ilk olarak kiminle paylaşırsınız? Doğru bildiğiniz bir şeyi herkes karşı çıksa bile savunmaya devam eder misiniz?",
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
-    "thoughtStarter": "Hz. Muhammed (sav) de kendisine verilen peygamberlik görevini önce en yakınlarıyla paylaştı. Sizce bunun sebebi ne olabilir? Düşüncelerinizi arkadaşlarınızla paylaşın."
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Çok önemli bir sırrı veya haberi öğrendiğinizde ilk olarak kiminle paylaşırsınız ve neden?",
+    "thoughtStarter": "Peygamberimizin ilk vahiy sonrasında yaşadıklarını ve ilk güvendiği insanları düşünerek tartışalım.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "İslam'ın ilk yıllarındaki davet süreçlerini ve aşamalarını kavrayabileceksiniz.",
+      "Gizli ve açık davet dönemlerinin özelliklerini ve sebeplerini açıklayabileceksiniz.",
+      "Müslümanların yaşadığı zorlukları, boykot ve hüzün yılı olaylarını yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Alak Suresi",
+        "definition": ""
+      },
+      {
+        "concept": "Fetretülvahiy",
+        "definition": ""
+      },
+      {
+        "concept": "Cebrail",
+        "definition": ""
+      },
+      {
+        "concept": "Tebliğ",
+        "definition": ""
+      },
+      {
+        "concept": "Hira Mağarası",
+        "definition": ""
+      },
+      {
+        "concept": "Gizli Davet",
+        "definition": ""
+      },
+      {
+        "concept": "Hz. Hatice",
+        "definition": ""
+      },
+      {
+        "concept": "Boykot",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: İslam'a Davet",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-siyer-1-1-islam-a-davet.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
   },
   {
     "type": "htmlSlide",
@@ -14,109 +81,15 @@
     "isPublished": false
   },
   {
-    "items": [
-      "İslam'a davetin gizli ve açık yürütülme sebeplerini açıklayabileceksiniz.",
-      "İlk Müslümanları ve İslam'a davet sürecinin aşamalarını kavrayabileceksiniz.",
-      "Hz. Muhammed'in (sav) zorluklar karşısındaki kararlılığını ve cesaretini örnek alabileceksiniz."
-    ],
-    "title": "🎯 Öğrenme Hedefleri",
-    "type": "objectiveList",
-    "isPublished": true
-  },
-  {
-    "type": "conceptExplanation",
-    "items": [
-      {
-        "concept": "Hz. Hatice",
-        "definition": "Peygamberimize ilk iman eden yüce ahlaklı eşidir."
-      },
-      {
-        "definition": "Peygamberimizin amcasının oğlu olup çocuk yaşta Müslüman olan ilk kişidir.",
-        "concept": "Hz. Ali"
-      },
-      {
-        "concept": "Gizli Davet",
-        "definition": "Müşriklerin tepkilerinden korunmak ve yeni Müslümanların zarar görmesini engellemek amacıyla ilk üç yıl boyunca inanç esaslarının yalnızca güvenilir kişilere anlatıldığı süreç."
-      },
-      {
-        "concept": "Boykot",
-        "definition": "Mekkeli müşriklerin Müslümanları dinlerinden vazgeçirmek amacıyla üç yıl boyunca onlarla ticareti, evliliği, konuşmayı ve her türlü yardımlaşmayı yasakladığı toplumsal tecrit."
-      },
-      {
-        "concept": "Cebrail",
-        "definition": "Allah ile peygamberler arasında elçilik yapan, ilahi emir ve ayetleri getirmekle görevli vahiy meleğidir."
-      },
-      {
-        "definition": "Peygamberliğin onuncu yılında, Hz. Peygamber'in en büyük destekçileri olan eşi Hz. Hatice ile amcası Ebu Talib'in peş peşe vefat ettiği zaman dilimi.",
-        "concept": "Hüzün Yılı"
-      },
-      {
-        "definition": "Kur'an'ın ilk inen suresi olup Peygamberimize Hira Mağarası'nda gelen ilk beş ayetinde okuma ve Allah'ın adıyla okumayı emreder.",
-        "concept": "Alak Suresi"
-      },
-      {
-        "definition": "İlahi emir doğrultusunda inancın önce yakın akrabalara, ardından Safa Tepesi'nde tüm Mekke halkına alenen duyurulmaya başlandığı dönem.",
-        "concept": "Açık Davet"
-      },
-      {
-        "definition": "Peygamberimizin evlatlığı ve ilk Müslüman olan azatlı köledir.",
-        "concept": "Zeyd bin Harise"
-      },
-      {
-        "definition": "Peygamberlerin Allah'tan aldıkları ilahi buyrukları insanlara eksiksiz bildirmesi ve inanca çağrı yapması faaliyeti.",
-        "concept": "Tebliğ"
-      },
-      {
-        "definition": "Peygamberimizin en yakın dostu ve aile dışından ilk Müslüman erkek.",
-        "concept": "Hz. Ebu Bekir"
-      },
-      {
-        "concept": "Hira Mağarası",
-        "definition": "Hz. Muhammed'in toplumdaki haksızlık ve kötülüklerden uzaklaşarak yalnız kaldığı, tefekkür ettiği ve ilk vahye mazhar olduğu mekan."
-      },
-      {
-        "definition": "İlk vahyin gelişinden sonra bir müddet vahyin kesintiye uğradığı ve ilahi mesajın inmediği ara dönem.",
-        "concept": "Fetretülvahiy"
-      }
-    ],
-    "title": "Anahtar Kavramlar"
-  },
-  {
     "url": "https://youtu.be/VPh2Cabywxw?si=Aa3YjY3XlpeR9WJC",
     "type": "video",
     "title": "Video Anlatım"
-  },
-  {
-    "isPublished": false,
-    "activityType": "/oyunlar/kelime-avi/oyun",
-    "title": "🎮 Kelime Avı Etkinliği",
-    "unitId": "dtuuPHngOY7wTmbxRSzs",
-    "activityLabel": "Kelime Avı",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "activityLink",
-    "topicId": "tdysZ2cBiTLffzPh3034"
   },
   {
     "pdfUrl": "https://drive.google.com/file/d/1U59mZDWDHW9KWgFcPBpfcYI04KVBzjHM/view?usp=drive_link",
     "title": "PDF / Sunu Slaytı",
     "isPublished": false,
     "type": "pdfSlide"
-  },
-  {
-    "type": "activityLink",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "isPublished": false,
-    "activityType": "/oyunlar/kavram-avi/oyun",
-    "topicId": "tdysZ2cBiTLffzPh3034",
-    "unitId": "dtuuPHngOY7wTmbxRSzs",
-    "title": "🎮 Kavram Avı Etkinliği",
-    "activityLabel": "Kavram Avı"
-  },
-  {
-    "content": "<ul><li>Hz. Muhammed (sav) toplumdaki haksızlıklardan rahatsız olduğu için Hira Mağarası'nda yalnız kalıp tefekkür ediyordu.</li><li>610 yılı Ramazan ayında Cebrail (as) gelerek Alak suresinin ilk beş ayetini indirdi.</li><li>İlk vahiyden sonra bir süre vahiy kesildi ve bu döneme 'fetretülvahiy' denildi.</li><li>Müddessir suresinin ilk ayetleri gelerek Peygamberimize insanları uyarma ve İslam'ı anlatma görevi verildi.</li></ul>",
-    "isPublished": true,
-    "title": "1. İlk Vahiy ve Vahyin Duraklaması (Fetretülvahiy)",
-    "type": "content"
   },
   {
     "type": "htmlSlide",
@@ -129,68 +102,212 @@
     "title": "Müddesir Suresi"
   },
   {
-    "isPublished": true,
-    "title": "2. Gizli Davet Dönemi ve İlk Müslümanlar",
-    "type": "content",
-    "content": "<ul><li>Peygamberimiz İslam'ı ilk önce yakın çevresine ve güvendiği insanlara anlattı.</li><li>İslam'a ilk iman eden kişi Peygamberimizin eşi Hz. Hatice oldu.</li><li>Hz. Ali, Zeyd bin Harise ve Hz. Ebu Bekir ilk Müslümanlar arasında yer aldı.</li><li>Müslümanların zarar görmemesi için tebliğ faaliyeti üç yıl boyunca gizli yürütüldü.</li></ul>"
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Hz. Muhammed'in İslam'a davet süreci Hira Mağarası'nda inen ilk ayetlerle başlamıştır.",
+    "scrambledSentence": "ilk davet Hz. başlamıştır. inen Hira süreci Muhammed'in İslam'a ayetlerle Mağarası'nda",
+    "isPublished": true
   },
   {
-    "title": "3. Açık Davet, Boykot ve Hüzün Yılı",
-    "content": "<ul><li>İnen ayetlerle Peygamberimiz insanları açıktan İslam'a davet etmeye başladı.</li><li>Peygamberimiz Safa Tepesi'ne çıkarak tüm Mekke halkını Allah'ın birliğine çağırdı.</li><li>Müşrikler Müslümanların çoğalmasını engellemek için üç yıl süren ağır bir boykot uyguladılar.</li><li>Hz. Hatice ile Ebu Talib'in vefat ettiği peygamberliğin 10. yılı 'Hüzün Yılı' olarak adlandırıldı.</li></ul>",
-    "type": "content",
+    "type": "topicOutline",
+    "title": "1. İslam'a Davet - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "İlk Vahiy ve Fetretülvahiy"
+      },
+      {
+        "number": 2,
+        "title": "Gizli ve Açık Davet Dönemi"
+      },
+      {
+        "number": 3,
+        "title": "Boykot ve Hüzün Yılı"
+      }
+    ],
     "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "İlk Vahiy ve Fetretülvahiy",
+    "content": "<ul><li>610 yılı Ramazan ayında <mark>Hira Mağarası</mark>'nda vahiy meleği <mark>Cebrail</mark> gelerek Alak suresinin ilk beş ayetini okuttu.</li><li>İlk vahyin ardından bir süre vahyin kesintiye uğradığı döneme <mark>fetretülvahiy</mark> denir.</li><li>Müddessir suresinin ilk ayetleriyle Peygamberimize insanları uyarması ve <mark>tebliğ</mark> etmesi emredildi.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-tdysZ2cBiTLffzPh3034-10-1",
+        "question": "Kur'an-ı Kerim'in ilk inen ayetleri hangi suredendir?",
+        "options": [
+          "Alak Suresi",
+          "Müddessir Suresi",
+          "Fatiha Suresi",
+          "Yasin Suresi"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-tdysZ2cBiTLffzPh3034-10-2",
+        "question": "Peygamberimize ilk iman eden kişi kimdir?",
+        "options": [
+          "Hz. Ebu Bekir",
+          "Hz. Hatice",
+          "Hz. Ali",
+          "Zeyd bin Harise"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-tdysZ2cBiTLffzPh3034-10-3",
+        "question": "İlk vahyin ardından vahyin bir süre kesintiye uğradığı döneme ne denir?",
+        "options": [
+          "Boykot",
+          "Hüzün Yılı",
+          "Fetretülvahiy",
+          "Gizli Davet"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Gizli ve Açık Davet Dönemi",
+    "content": "<ul><li>Müşriklerin tepkilerinden korunmak için ilk üç yıl <mark>gizli davet</mark> uygulanarak sadece güvenilir kişilere İslam anlatıldı.</li><li>İlk iman edenler sırasıyla <mark>Hz. Hatice</mark>, Zeyd bin Harise, Hz. Ali ve Hz. Ebu Bekir oldu.</li><li>Dördüncü yılda inen ayetlerle <mark>açık davet</mark> başlayarak İslamiyet yakın akrabalara ve tüm Mekkelilere duyuruldu.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Peygamberimize ilk vahiy [1] Mağarası'nda Alak suresinin ilk ayetleriyle gelmiştir.\nMüslümanların zarar görmesini önlemek için ilk üç yıl [2] davet stratejisi uygulanmıştır.\nPeygamberimizin en büyük destekçileri olan eşi ve amcasının vefat ettiği yıla [3] Yılı denmiştir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Hira",
+        "hint": "Nur Dağı'ndaki ibadet yeri"
+      },
+      {
+        "id": "2",
+        "targetWord": "gizli",
+        "hint": "Güvenilir kişilere anlatılan dönem"
+      },
+      {
+        "id": "3",
+        "targetWord": "Hüzün",
+        "hint": "Acı kayıpların yaşandığı onuncu yıl"
+      }
+    ],
+    "distractors": [
+      "açık",
+      "Safâ"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Boykot ve Hüzün Yılı",
+    "content": "<ul><li>Müşrikler İslam'ın yayılmasını engellemek için Müslümanlara üç yıl süren bir <mark>boykot</mark> uyguladılar.</li><li>Boykotun ardından Hz. Hatice ve amcası Ebu Talib'in vefat ettiği yıla <mark>Hüzün Yılı</mark> adı verildi.</li><li>Peygamberimiz yaşadığı tüm zorluklara rağmen Mekke dışındaki panayırlarda da <mark>tebliğ</mark> faaliyetlerine devam etti.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-tdysZ2cBiTLffzPh3034-14-1",
+        "question": "İslam tarihinde ilk açık davet hangi olayla başlamıştır?",
+        "options": [
+          "Yakın akrabaların ve Safa Tepesi'ndeki halkın uyarılması",
+          "Hira Mağarası'na çıkılması",
+          "Mescid-i Nebevi'nin yapılması",
+          "Hicret yolculuğu"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-tdysZ2cBiTLffzPh3034-14-2",
+        "question": "Mekkeli müşriklerin Müslümanlara uyguladığı boykot kaç yıl sürmüştür?",
+        "options": [
+          "On yıl",
+          "Üç yıl",
+          "Bir yıl",
+          "Yedi yıl"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-tdysZ2cBiTLffzPh3034-14-3",
+        "question": "Peygamber Efendimizin evlatlığı ve ilk Müslümanlardan olan sahabi kimdir?",
+        "options": [
+          "Ebu Leheb",
+          "Ebu Cehil",
+          "Zeyd bin Harise",
+          "Hamza bin Abdülmuttalib"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-tdysZ2cBiTLffzPh3034-14-4",
+        "question": "Peygamberimize vahiy getirmekle görevli melek hangisidir?",
+        "options": [
+          "Mikail",
+          "İsrafil",
+          "Azrail",
+          "Cebrail"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-tdysZ2cBiTLffzPh3034-14-5",
+        "question": "Hangi yıl peygamberliğin onuncu yılında 'Hüzün Yılı' olarak anılmıştır?",
+        "options": [
+          "Hz. Hatice ve Ebu Talib'in vefat ettiği yıl",
+          "Boykotun başladığı yıl",
+          "İlk vahyin geldiği yıl",
+          "Hicretin gerçekleştiği yıl"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
   },
   {
     "type": "flashcard",
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "definition": "Kur'an'ın ilk inen suresi olup Peygamberimize Hira Mağarası'nda gelen ilk beş ayetinde okuma ve Allah'ın adıyla okumayı emreder.",
-        "term": "Alak Suresi"
+        "term": "Alak Suresi",
+        "definition": "Kur'an'ın ilk inen suresi olup Peygamberimize Hira Mağarası'nda gelen ilk beş ayetinde okuma ve Allah'ın adıyla okumayı emreder."
       },
       {
-        "term": "Zeyd bin Harise",
-        "definition": "Peygamberimizin evlatlığı ve ilk Müslüman olan azatlı köledir."
+        "term": "Fetretülvahiy",
+        "definition": "İlk vahyin gelişinden sonra bir müddet vahyin kesintiye uğradığı ve ilahi mesajın inmediği ara dönem."
       },
       {
-        "term": "Hz. Ebu Bekir",
-        "definition": "Peygamberimizin en yakın dostu ve aile dışından ilk Müslüman erkek."
+        "term": "Cebrail",
+        "definition": "Allah ile peygamberler arasında elçilik yapan, ilahi emir ve ayetleri getirmekle görevli vahiy meleğidir."
       },
       {
-        "term": "Hz. Ali",
-        "definition": "Peygamberimizin amcasının oğlu olup çocuk yaşta Müslüman olan ilk kişidir."
+        "term": "Tebliğ",
+        "definition": "Peygamberlerin Allah'tan aldıkları vahyi insanlara eksiksiz ve doğru bir şekilde iletmesine tebliğ denir."
       },
       {
-        "definition": "Peygamberimize ilk iman eden yüce ahlaklı eşidir.",
-        "term": "Hz. Hatice"
-      },
-      {
-        "definition": "İlk vahyin gelişinden sonra bir müddet vahyin kesintiye uğradığı ve ilahi mesajın inmediği ara dönem.",
-        "term": "Fetretülvahiy"
-      },
-      {
-        "term": "Hüzün Yılı",
-        "definition": "Peygamberliğin onuncu yılında, Hz. Peygamber'in en büyük destekçileri olan eşi Hz. Hatice ile amcası Ebu Talib'in peş peşe vefat ettiği zaman dilimi."
-      },
-      {
-        "term": "Açık Davet",
-        "definition": "İlahi emir doğrultusunda inancın önce yakın akrabalara, ardından Safa Tepesi'nde tüm Mekke halkına alenen duyurulmaya başlandığı dönem."
-      },
-      {
-        "definition": "Mekke yakınlarındaki Nur Dağı'nda bulunan, Peygamberimizin ibadet ve tefekkür için çekildiği ve ilk vahyin geldiği mağaraya Hira Mağarası denir.",
-        "term": "Hira Mağarası"
-      },
-      {
-        "definition": "Peygamberlerin Allah'tan aldıkları vahyi insanlara eksiksiz ve doğru bir şekilde iletmesine tebliğ denir.",
-        "term": "Tebliğ"
+        "term": "Hira Mağarası",
+        "definition": "Mekke yakınlarındaki Nur Dağı'nda bulunan, Peygamberimizin ibadet ve tefekkür için çekildiği ve ilk vahyin geldiği mağaraya Hira Mağarası denir."
       },
       {
         "term": "Gizli Davet",
-        "definition": "Müşriklerin tepkilerinden korunmak ve yeni Müslümanların zarar görmesini engellemek amacıyla ilk üç yıl boyunca inanç esaslarının yalnızca güvenilir kişilere anlatıldığı süreç."
+        "definition": "Müslümanların zarar görmesini engellemek amacıyla ilk üç yıl boyunca inanç esaslarının yalnızca güvenilir kişilere anlatıldığı süreç."
       },
       {
-        "definition": "Allah ile peygamberler arasında elçilik yapan, ilahi emir ve ayetleri getirmekle görevli vahiy meleğidir.",
-        "term": "Cebrail"
+        "term": "Hz. Hatice",
+        "definition": "Peygamberimize ilk iman eden yüce ahlaklı eşidir."
       },
       {
         "term": "Boykot",
@@ -200,284 +317,255 @@
   },
   {
     "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
     "cards": [
       {
-        "scrambledWord": "ZH HETİCA",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hz. Hatice\"",
-        "correctAnswer": "HZ HATİCE"
-      },
-      {
-        "scrambledWord": "ZH LİA",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hz. Ali\"",
-        "correctAnswer": "HZ ALİ"
-      },
-      {
-        "scrambledWord": "ZİİLG EDTVA",
-        "correctAnswer": "GİZLİ DAVET",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gizli Davet\""
-      },
-      {
-        "scrambledWord": "YTBKOO",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Boykot\"",
-        "correctAnswer": "BOYKOT"
-      },
-      {
-        "scrambledWord": "RCEİBAL",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cebrail\"",
-        "correctAnswer": "CEBRAİL"
-      },
-      {
-        "correctAnswer": "HÜZÜN YILI",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hüzün Yılı\"",
-        "scrambledWord": "ÜÜHZN IYLI"
-      },
-      {
-        "scrambledWord": "KAAL UİSSER",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Alak Suresi\"",
-        "correctAnswer": "ALAK SURESİ"
+        "scrambledWord": "AAKL İSUSER",
+        "correctAnswer": "Alak Suresi"
       },
       {
-        "correctAnswer": "AÇIK DAVET",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Açık Davet\"",
-        "scrambledWord": "ÇKIA VDTEA"
-      },
-      {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Zeyd bin Harise\"",
-        "correctAnswer": "ZEYD BİN HARİSE",
-        "scrambledWord": "EYZD İNB RİAHSE"
-      },
-      {
-        "correctAnswer": "TEBLİĞ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tebliğ\"",
-        "scrambledWord": "TĞBLEİ"
-      },
-      {
-        "scrambledWord": "ZH UBE BKREİ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hz. Ebu Bekir\"",
-        "correctAnswer": "HZ EBU BEKİR"
-      },
-      {
-        "correctAnswer": "HİRA MAĞARASI",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hira Mağarası\"",
-        "scrambledWord": "İHRA AASĞIMAR"
-      },
-      {
-        "correctAnswer": "FETRETÜLVAHİY",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Fetretülvahiy\"",
-        "scrambledWord": "EHFEVYİLTRAÜT"
+        "scrambledWord": "FRYETLVHTİAEÜ",
+        "correctAnswer": "Fetretülvahiy"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cebrail\"",
+        "scrambledWord": "EİRCLAB",
+        "correctAnswer": "Cebrail"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tebliğ\"",
+        "scrambledWord": "ĞTLBEİ",
+        "correctAnswer": "Tebliğ"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hira Mağarası\"",
+        "scrambledWord": "RAHİ ARIAMĞAS",
+        "correctAnswer": "Hira Mağarası"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gizli Davet\"",
+        "scrambledWord": "ZİGİL TDAVE",
+        "correctAnswer": "Gizli Davet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hz. Hatice\"",
+        "scrambledWord": ".HZ İHCEAT",
+        "correctAnswer": "Hz. Hatice"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Boykot\"",
+        "scrambledWord": "OTKOYB",
+        "correctAnswer": "Boykot"
       }
-    ],
-    "title": "Anagram Kartları"
-  },
-  {
-    "categories": [
-      {
-        "items": [
-          "Müşriklerin tepkilerinden korunmak ve ilk Müslümanların zarar görmesini engellemek için yapıldı.",
-          "Sadece çok güvenilen akraba, aile fertleri ve dostlara anlatıldı.",
-          "İlk Müslümanlar: Hz. Hatice, Hz. Ali, Zeyd bin Harise ve Hz. Ebu Bekir oldu."
-        ],
-        "name": "Gizli Davet Dönemi",
-        "badge": "İlk 3 Yıl (610-613)",
-        "color": "emerald"
-      },
-      {
-        "color": "amber",
-        "badge": "613 Yılından İtibaren",
-        "items": [
-          "'Sana buyurulanı açıkça duyur' ayetiyle tebliğ herkese açık hale geldi.",
-          "Peygamberimiz Safa Tepesi'nde tüm Mekkelileri İslam'a davet etti.",
-          "Müşriklerin sert tepkisi, hakaretleri ve engellemeleri başladı."
-        ],
-        "name": "Açık Davet Dönemi"
-      },
-      {
-        "name": "Baskı ve Hüzün Yılları",
-        "items": [
-          "Müşrikler Müslümanlara 3 yıl boyunca ağır bir ekonomik ve sosyal boykot uyguladı.",
-          "Boykotun ardından Hz. Hatice ve Ebu Talib kısa aralıklarla vefat etti.",
-          "İki büyük destekçinin vefat ettiği bu seneye 'Hüzün Yılı' adı verildi."
-        ],
-        "badge": "616 - 620 Yılları",
-        "color": "indigo"
-      }
-    ],
-    "title": "📊 İslam'a Davet Dönemleri Sınıflandırma Tablosu",
-    "description": "Hz. Muhammed'in (sav) Mekke'deki tebliğ süreci gizli ve açık davet olmak üzere iki temel aşamada gerçekleşmiştir.",
-    "type": "categoryTable",
-    "isPublished": false,
-    "tableTitle": "Mekke Döneminde İslam'a Davet Aşamaları"
-  },
-  {
-    "isPublished": true,
-    "scrambledSentence": "ilk kişidir eden Hz. Hatice iman Peygamberimize",
-    "type": "sentenceScramble",
-    "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Hz. Hatice Peygamberimize ilk iman eden kişidir"
-  },
-  {
-    "correctSentence": "açık davet Safa Tepesi'nde başlamıştır",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 2",
-    "scrambledSentence": "Safa açık davet Tepesi'nde başlamıştır",
-    "type": "sentenceScramble"
-  },
-  {
-    "type": "trueFalseList",
-    "questions": [
-      {
-        "isTrue": true,
-        "statement": "Peygamberimize inen ilk vahiy 'Oku!' emriyle başlamıştır."
-      },
-      {
-        "statement": "İslam'a davetin ilk 3 yılı tüm Mekkelilere açık olarak yapılmıştır.",
-        "isTrue": false
-      },
-      {
-        "statement": "Hz. Hatice, Hz. Muhammed'e (sav) ilk iman eden kişidir.",
-        "isTrue": true
-      },
-      {
-        "statement": "Mekkeli müşriklerin Müslümanlara uyguladığı boykot 10 yıl sürmüştür.",
-        "isTrue": false
-      }
-    ],
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
-    "isPublished": true
-  },
-  {
-    "question": "Peygamberimize 610 yılında Hira Mağarası'nda inen ilk vahiy hangi surenin ilk 5 ayetidir?",
-    "correctAnswer": "Alak Suresi",
-    "isPublished": true,
-    "type": "mcq",
-    "options": [
-      "Alak Suresi",
-      "Müddessir Suresi",
-      "Fatiha Suresi",
-      "İhlas Suresi"
-    ],
-    "title": "❓ Kontrol Sorusu 1"
-  },
-  {
-    "correctAnswer": "Fetretülvahiy",
-    "options": [
-      "Hicret",
-      "Fetretülvahiy",
-      "Hüzün Yılı",
-      "Boykot"
-    ],
-    "title": "❓ Kontrol Sorusu 2",
-    "type": "mcq",
-    "question": "İlk vahiy geldikten sonra bir müddet vahyin gelmediği fetret dönemine ne ad verilir?",
-    "isPublished": true
-  },
-  {
-    "correctAnswer": "Hüzün Yılı",
-    "title": "❓ Kontrol Sorusu 3",
-    "options": [
-      "Açık Davet Yılı",
-      "Hüzün Yılı",
-      "Hicret Yılı",
-      "Fetih Yılı"
-    ],
-    "isPublished": true,
-    "type": "mcq",
-    "question": "Peygamberimizin eşi Hz. Hatice ve amcası Ebu Talib'in vefat ettiği yıla ne ad verilir?"
-  },
-  {
-    "sentenceWithBlank": "Hz. Muhammed (sav) tüm Mekkelileri açıkça İslam'a davet etmek için ___ Tepesi'ne çıkmıştır.",
-    "options": [
-      "Safa",
-      "Merve",
-      "Arafat",
-      "Nur"
-    ],
-    "correctAnswer": "Safa",
-    "title": "✍️ Boşluk Doldurma 1",
-    "isPublished": true,
-    "type": "fitb"
-  },
-  {
-    "title": "✍️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Müşrikler, Müslümanlarla konuşmayı ve ticaret yapmayı yasaklayan 3 yıllık bir ___ kararı aldılar.",
-    "isPublished": true,
-    "correctAnswer": "boykot",
-    "type": "fitb",
-    "options": [
-      "boykot",
-      "göç",
-      "savaş",
-      "anlaşma"
     ]
   },
   {
-    "notes": [
-      "1. Hz. Muhammed (sav) 610 yılı Ramazan ayında Hira Mağarası'nda ilk vahyi alarak peygamber olmuştur.",
-      "2. Vahyin bir süre kesintiye uğradığı döneme 'fetretülvahiy' adı verilir.",
-      "3. Müddessir suresinin inmesiyle başlayan gizli davet dönemi yaklaşık üç yıl sürmüştür.",
-      "4. İlk Müslümanlar Hz. Hatice, Hz. Ali, Zeyd bin Harise ve Hz. Ebu Bekir'dir.",
-      "5. Ayetlerin emriyle başlayan açık davet döneminde Peygamberimiz ilk olarak yakın akrabalarını ve Mekke halkını Safa Tepesi'nde toplamıştır.",
-      "6. Müşriklerin Müslümanlara uyguladığı ağır boykot dönemi üç yıl sürmüş ve 619'da sona ermiştir.",
-      "7. Eşi Hz. Hatice ve amcası Ebu Talib'in vefat ettiği peygamberliğin 10. yılına 'Hüzün Yılı' denmiştir."
-    ],
-    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
-    "isPublished": true,
-    "noteTitle": "1. İslam'a Davet - Önemli Ders Notları & Anahtar Kavramlar",
     "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1. İslam'a Davet - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "İlk vahiy 610 yılında Ramazan ayında Hira Mağarası'nda Alak suresiyle gelmiştir.",
+      "İlk vahiy sonrasındaki vahiy kesintisi dönemine fetretülvahiy denir.",
+      "İslam'ın ilk üç yılı müşriklerin baskısından korunmak için gizli davet ile geçmiştir.",
+      "İlk Müslümanlar Hz. Hatice, Hz. Ali, Zeyd bin Harise ve Hz. Ebu Bekir'dir.",
+      "Boykot yıllarının ardından gelen kayıplar sebebiyle peygamberliğin 10. yılına Hüzün Yılı denmiştir."
+    ],
     "conceptDefinitions": [
       {
-        "definition": "Peygamberlerin Allah'tan aldıkları vahyi insanlara eksiksiz ve doğru bir şekilde iletmesine tebliğ denir.",
-        "concept": "Tebliğ"
+        "concept": "Alak Suresi",
+        "definition": "Kur'an'ın ilk inen suresi olup Peygamberimize Hira Mağarası'nda gelen ilk beş ayetinde okuma ve Allah'ın adıyla okumayı emreder."
       },
       {
         "concept": "Fetretülvahiy",
         "definition": "İlk vahyin gelişinden sonra bir müddet vahyin kesintiye uğradığı ve ilahi mesajın inmediği ara dönem."
       },
       {
-        "definition": "Müslümanların zarar görmesini engellemek amacıyla ilk üç yıl boyunca inanç esaslarının yalnızca güvenilir kişilere anlatıldığı süreç.",
-        "concept": "Gizli Davet"
+        "concept": "Cebrail",
+        "definition": "Allah ile peygamberler arasında elçilik yapan, ilahi emir ve ayetleri getirmekle görevli vahiy meleğidir."
       },
       {
-        "concept": "Açık Davet",
-        "definition": "İlahi emir doğrultusunda inancın önce yakın akrabalara, ardından Safa Tepesi'nde tüm Mekke halkına alenen duyurulmaya başlandığı dönem."
+        "concept": "Tebliğ",
+        "definition": "Peygamberlerin Allah'tan aldıkları vahyi insanlara eksiksiz ve doğru bir şekilde iletmesine tebliğ denir."
       },
       {
-        "definition": "Mekkeli müşriklerin Müslümanları dinlerinden vazgeçirmek amacıyla üç yıl boyunca onlarla ticareti, evliliği, konuşmayı ve her türlü yardımlaşmayı yasakladığı toplumsal tecrit.",
-        "concept": "Boykot"
+        "concept": "Hira Mağarası",
+        "definition": "Mekke yakınlarındaki Nur Dağı'nda bulunan, Peygamberimizin ibadet ve tefekkür için çekildiği ve ilk vahyin geldiği mağaraya Hira Mağarası denir."
       },
       {
-        "concept": "Hüzün Yılı",
-        "definition": "Hz. Hatice ile amcası Ebu Talib'in peş peşe vefat ettiği zaman dilimi."
+        "concept": "Gizli Davet",
+        "definition": "Müslümanların zarar görmesini engellemek amacıyla ilk üç yıl boyunca inanç esaslarının yalnızca güvenilir kişilere anlatıldığı süreç."
       },
       {
-        "definition": "Peygamberimize ilk iman eden yüce ahlaklı eşidir.",
-        "concept": "Hz. Hatice"
+        "concept": "Hz. Hatice",
+        "definition": "Peygamberimize ilk iman eden yüce ahlaklı eşidir."
       },
       {
-        "definition": "Peygamberimizin amcasının oğlu olup çocuk yaşta Müslüman olan ilk kişidir.",
-        "concept": "Hz. Ali"
-      },
-      {
-        "definition": "Peygamberimizin evlatlığı ve ilk Müslüman olan azatlı köledir.",
-        "concept": "Zeyd bin Harise"
-      },
-      {
-        "definition": "Peygamberimizin en yakın dostu ve aile dışından ilk Müslüman erkek.",
-        "concept": "Hz. Ebu Bekir"
-      },
-      {
-        "definition": "Mekke yakınlarındaki Nur Dağı'nda bulunan, Peygamberimizin ibadet ve tefekkür için çekildiği ve ilk vahyin geldiği mağaraya Hira Mağarası denir.",
-        "concept": "Hira Mağarası"
-      },
-      {
-        "definition": "Vahiy meleğidir.",
-        "concept": "Cebrail"
-      },
-      {
-        "definition": "Kur'an'ın ilk inen suresi olup Peygamberimize Hira Mağarası'nda gelen ilk beş ayetinde okuma ve Allah'ın adıyla okumayı emreder.",
-        "concept": "Alak Suresi"
+        "concept": "Boykot",
+        "definition": "Mekkeli müşriklerin Müslümanları dinlerinden vazgeçirmek amacıyla üç yıl boyunca onlarla ticareti, evliliği, konuşmayı ve her türlü yardımlaşmayı yasakladığı toplumsal tecrit."
       }
     ],
-    "suggestedMinutes": 6
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 1. İslam'a Davet Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "İslam'a davet döneminin aşamaları ve önemli unsurları:",
+    "categories": [
+      {
+        "name": "İlk Müslümanlar",
+        "badge": "Öncüler",
+        "color": "emerald",
+        "items": [
+          "Hz. Hatice",
+          "Hz. Ali",
+          "Hz. Ebu Bekir"
+        ]
+      },
+      {
+        "name": "Davet Aşamaları",
+        "badge": "Süreç",
+        "color": "amber",
+        "items": [
+          "Gizli Davet",
+          "Açık Davet",
+          "Panayırlarda Tebliğ"
+        ]
+      },
+      {
+        "name": "Zorlu Dönemler",
+        "badge": "İmtihan",
+        "color": "indigo",
+        "items": [
+          "Fetretülvahiy",
+          "Boykot",
+          "Hüzün Yılı"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "İlk vahiy Hira Mağarası'nda inmiştir",
+    "scrambledSentence": "Hira inmiştir vahiy İlk Mağarası'nda",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Müslümanlar üç yıl boyunca boykot edilmiştir",
+    "scrambledSentence": "üç boyunca Müslümanlar edilmiştir boykot yıl",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Peygamberimiz ilk tebliğini gizli yapmıştır",
+    "scrambledSentence": "ilk yapmıştır Peygamberimiz tebliğini gizli",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Kur'an'ın ilk inen ayetleri Alak suresindedir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Müşrikler Müslümanları boykot ettikleri sürede onlarla ticaret yapmaya devam etmişlerdir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Hz. Hatice peygamberimize ilk iman eden eşidir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi gizli davet döneminin amaçlarından biridir?",
+    "options": [
+      "Tüm Mekkelileri aynı anda toplamak",
+      "Ticareti geliştirmek",
+      "Putperestliği yaymak",
+      "Müslümanların zarar görmesini engellemek"
+    ],
+    "correctAnswer": "Müslümanların zarar görmesini engellemek",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Hüzün Yılı'nda vefat eden önemli iki kişi kimlerdir?",
+    "options": [
+      "Hz. Hatice ve Ebu Talib",
+      "Hz. Ebubekir ve Hz. Ömer",
+      "Hz. Ali ve Hz. Hamza",
+      "Zeyd bin Harise ve Bilal Habeşi"
+    ],
+    "correctAnswer": "Hz. Hatice ve Ebu Talib",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Peygamberlerin Allah'tan aldıkları vahyi insanlara eksiksiz iletmesine ne denir?",
+    "options": [
+      "Fetret",
+      "Tebliğ",
+      "Boykot",
+      "Tefekkür"
+    ],
+    "correctAnswer": "Tebliğ",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kur'an-ı Kerim'in ilk inen ayetleri ___ suresindendir.",
+    "options": [
+      "Bakara",
+      "Nas",
+      "Alak",
+      "İhlas"
+    ],
+    "correctAnswer": "Alak",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "İlk vahyin ardından vahyin bir süre kesintiye uğramasına ___ denir.",
+    "options": [
+      "boykot",
+      "tebliğ",
+      "hicret",
+      "fetretülvahiy"
+    ],
+    "correctAnswer": "fetretülvahiy",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Peygamberimiz yakın akrabalarını ve Mekkelileri uyarmaya ___ davet ile başlamıştır.",
+    "options": [
+      "açık",
+      "gizli",
+      "sessiz",
+      "uzun"
+    ],
+    "correctAnswer": "açık",
+    "isPublished": true
   }
 ]

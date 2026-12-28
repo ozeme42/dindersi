@@ -1,0 +1,544 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Hiç tanımadığınız birine yardım ettiğinizde kendinizi nasıl hissedersiniz?",
+    "thoughtStarter": "Paylaşmanın mutluluğu üzerine düşünelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "İnfak ve sadaka kavramlarının anlamını ve İslam'daki yerini kavrayabileceksiniz.",
+      "Hz. Peygamber'in infak ve sadaka konusundaki örnek davranışlarını açıklayabileceksiniz.",
+      "İnfak ve sadakanın toplumsal dayanışma ve ahiret bilinci üzerindeki etkilerini yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Ahiret",
+        "definition": ""
+      },
+      {
+        "concept": "El-Kerim",
+        "definition": ""
+      },
+      {
+        "concept": "Sadaka",
+        "definition": ""
+      },
+      {
+        "concept": "Bereket",
+        "definition": ""
+      },
+      {
+        "concept": "Cömertlik",
+        "definition": ""
+      },
+      {
+        "concept": "İnfak",
+        "definition": ""
+      },
+      {
+        "concept": "Emanet",
+        "definition": ""
+      },
+      {
+        "concept": "Sılayırahim",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Peygamberimizin Hayatında İnfak ve Sadaka",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-siyer-3-3-peygamberimizin-hayatinda-infak-.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "İslam dini, yardımlaşmayı ibadet bilinciyle yerine getirmemizi öğütleyen huzurlu bir yaşam yoludur.",
+    "scrambledSentence": "İslam dini, getirmemizi huzurlu ibadet yerine yardımlaşmayı yoludur. bilinciyle bir yaşam öğütleyen",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3. Peygamberimizin Hayatında İnfak ve Sadaka - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "İnfak ve Sadaka Nedir?"
+      },
+      {
+        "number": 2,
+        "title": "Peygamberimizin Örnekliği"
+      },
+      {
+        "number": 3,
+        "title": "Yardımlaşmanın Adabı"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "İnfak ve Sadaka Nedir?",
+    "content": "<ul><li><mark>İnfak</mark>, Allah rızası için kişinin kendi malından harcama yapmasıdır.</li><li><mark>Sadaka</mark>, sadece para değil, güzel söz ve her türlü iyiliktir.</li><li>İyilik yapmak, cehennem azabından korunmaya vesile olan bir ibadettir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-Q0mEmQOPIM3J6QzwAbPW-10-1",
+        "question": "Sadece maddi yardımlar sadaka sayılır.",
+        "options": [
+          "Doğru",
+          "Seçenek 3",
+          "Seçenek 4",
+          "Yanlış"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-Q0mEmQOPIM3J6QzwAbPW-10-2",
+        "question": "İnfak, Allah rızası için yapılan maddi yardımdır.",
+        "options": [
+          "Doğru",
+          "Yanlış",
+          "Seçenek 3",
+          "Seçenek 4"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-Q0mEmQOPIM3J6QzwAbPW-10-3",
+        "question": "Sadaka vermenin miktarı kadar sürekliliği de önemlidir.",
+        "options": [
+          "Yanlış",
+          "Doğru",
+          "Seçenek 3",
+          "Seçenek 4"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Peygamberimizin Örnekliği",
+    "content": "<ul><li>Peygamberimiz, kendisine verilen her nimeti <mark>emanet</mark> bilirdi.</li><li>O, cömertliğiyle <mark>El-Kerim</mark> isminin tecellisini hayatında gösterirdi.</li><li>Az da olsa sürekli yapılan yardımları daha değerli görürdü.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "İslam dini, müminlerin [1] duygusunu geliştirmesini ister.\nHz. Peygamber, [2] sahibi olanların mallarında fakirlerin hakkı olduğunu belirtmiştir.\nYardımlaşma, [3] günü için yapılan en güzel yatırımdır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "cömertlik",
+        "hint": "Paylaşma erdemi"
+      },
+      {
+        "id": "2",
+        "targetWord": "imkân",
+        "hint": "Varlık durumu"
+      },
+      {
+        "id": "3",
+        "targetWord": "ahiret",
+        "hint": "Ebedi yaşam"
+      }
+    ],
+    "distractors": [
+      "cimrilik",
+      "dünya"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Yardımlaşmanın Adabı",
+    "content": "<ul><li>Yardımlar gösterişten uzak, gizli ve samimi olmalıdır.</li><li>İhtiyaç sahibine yardım ederken malın iyisi tercih edilmelidir.</li><li>Yardım edilen kişiyi incitmeden ve başa kakmadan verilmelidir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-Q0mEmQOPIM3J6QzwAbPW-14-1",
+        "question": "Ağaç dikmek sadaka mıdır?",
+        "options": [
+          "Hayır",
+          "Bazen",
+          "Bilmiyorum",
+          "Evet"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-Q0mEmQOPIM3J6QzwAbPW-14-2",
+        "question": "Allah'ın cömert olan ismi nedir?",
+        "options": [
+          "El-Kerim",
+          "El-Adl",
+          "El-Alim",
+          "El-Basir"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-Q0mEmQOPIM3J6QzwAbPW-14-3",
+        "question": "Sadaka verirken neye dikkat edilmelidir?",
+        "options": [
+          "Gösterişe",
+          "Başa kakmamaya",
+          "Miktara",
+          "Övünmeye"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-Q0mEmQOPIM3J6QzwAbPW-14-4",
+        "question": "İnfakın amacı nedir?",
+        "options": [
+          "Övülmek",
+          "Zengin görünmek",
+          "Allah'ın rızası",
+          "Borç ödemek"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-Q0mEmQOPIM3J6QzwAbPW-14-5",
+        "question": "Peygamberimiz yardımı nasıl teşvik etmiştir?",
+        "options": [
+          "Sadece sözle",
+          "Zorla",
+          "Hiçbiri",
+          "Örnek olarak"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Ahiret",
+        "definition": "Dünya hayatından sonra başlayacak olan sonsuzluk yurdu ve ebedi yaşam âlemidir."
+      },
+      {
+        "term": "El-Kerim",
+        "definition": "Yüce Allah'ın cömert olan, lütuf ve ihsanda bulunan, affedip bağışlayan güzel isimlerinden biridir."
+      },
+      {
+        "term": "Sadaka",
+        "definition": "Sadece maddi imkânlarla sınırlı olmayıp selam vermek, ağaç dikmek, güzel söz söylemek ve iyilik yapmak gibi her türlü güzel davranışın ve maddi yardımın genel adıdır."
+      },
+      {
+        "term": "Bereket",
+        "definition": "Malın veya rızkın artması, çoğalması, bolluk ve huzur vesilesi olmasıdır."
+      },
+      {
+        "term": "Cömertlik",
+        "definition": "Sahip olduğu imkânları ve malları Allah yolunda başkalarıyla paylaşmaktan çekinmeme, lütuf ve ihsanda bulunma ahlaki erdemidir."
+      },
+      {
+        "term": "İnfak",
+        "definition": "Allah’ın hoşnutluğunu kazanmak amacıyla kişinin kendi servetinden harcama yapması ve muhtaçlara maddi yardımda bulunmasıdır."
+      },
+      {
+        "term": "Emanet",
+        "definition": "İnsanlara verilen geçici dünya hayatı imkânlarının ve rızıkların hakiki sahibinin Allah olduğunu bilerek korunması gereken değerlerdir."
+      },
+      {
+        "term": "Sılayırahim",
+        "definition": "Akrabalık bağlarını gözetmek, akrabaları ziyaret etmek ve onlarla ilişkileri sürdürmektir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ahiret\"",
+        "scrambledWord": "HARTEİ",
+        "correctAnswer": "Ahiret"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"El-Kerim\"",
+        "scrambledWord": "EE-MİRKL",
+        "correctAnswer": "El-Kerim"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sadaka\"",
+        "scrambledWord": "KADAAS",
+        "correctAnswer": "Sadaka"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Bereket\"",
+        "scrambledWord": "KEEBETR",
+        "correctAnswer": "Bereket"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cömertlik\"",
+        "scrambledWord": "MKLİCTREÖ",
+        "correctAnswer": "Cömertlik"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İnfak\"",
+        "scrambledWord": "FKNİA",
+        "correctAnswer": "İnfak"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Emanet\"",
+        "scrambledWord": "MNEETA",
+        "correctAnswer": "Emanet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sılayırahim\"",
+        "scrambledWord": "IHRIİMLYASA",
+        "correctAnswer": "Sılayırahim"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "3. Peygamberimizin Hayatında İnfak ve Sadaka - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "İnfak, Allah yolunda mal harcamaktır.",
+      "Sadaka, her türlü iyilik ve güzel davranıştır.",
+      "Cömertlik, paylaşmaktan çekinmemektir.",
+      "Yardımlar gösterişten uzak yapılmalıdır.",
+      "Dünyadaki nimetler bize emanettir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Ahiret",
+        "definition": "Dünya hayatından sonra başlayacak olan sonsuzluk yurdu ve ebedi yaşam âlemidir."
+      },
+      {
+        "concept": "El-Kerim",
+        "definition": "Yüce Allah'ın cömert olan, lütuf ve ihsanda bulunan, affedip bağışlayan güzel isimlerinden biridir."
+      },
+      {
+        "concept": "Sadaka",
+        "definition": "Sadece maddi imkânlarla sınırlı olmayıp selam vermek, ağaç dikmek, güzel söz söylemek ve iyilik yapmak gibi her türlü güzel davranışın ve maddi yardımın genel adıdır."
+      },
+      {
+        "concept": "Bereket",
+        "definition": "Malın veya rızkın artması, çoğalması, bolluk ve huzur vesilesi olmasıdır."
+      },
+      {
+        "concept": "Cömertlik",
+        "definition": "Sahip olduğu imkânları ve malları Allah yolunda başkalarıyla paylaşmaktan çekinmeme, lütuf ve ihsanda bulunma ahlaki erdemidir."
+      },
+      {
+        "concept": "İnfak",
+        "definition": "Allah’ın hoşnutluğunu kazanmak amacıyla kişinin kendi servetinden harcama yapması ve muhtaçlara maddi yardımda bulunmasıdır."
+      },
+      {
+        "concept": "Emanet",
+        "definition": "İnsanlara verilen geçici dünya hayatı imkânlarının ve rızıkların hakiki sahibinin Allah olduğunu bilerek korunması gereken değerlerdir."
+      },
+      {
+        "concept": "Sılayırahim",
+        "definition": "Akrabalık bağlarını gözetmek, akrabaları ziyaret etmek ve onlarla ilişkileri sürdürmektir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 3. Peygamberimizin Hayatında İnfak ve Sadaka Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "İnfak ve sadakanın hayatımızdaki yansımaları.",
+    "categories": [
+      {
+        "name": "Maddi İnfak",
+        "badge": "İbadet",
+        "color": "emerald",
+        "items": [
+          "Zekât vermek",
+          "Yiyecek yardımı",
+          "Giysi bağışı"
+        ]
+      },
+      {
+        "name": "Manevi Sadaka",
+        "badge": "Davranış",
+        "color": "amber",
+        "items": [
+          "Güzel söz",
+          "Selam vermek",
+          "Güler yüz"
+        ]
+      },
+      {
+        "name": "Toplumsal Fayda",
+        "badge": "Sonuç",
+        "color": "indigo",
+        "items": [
+          "Kardeşlik",
+          "Bereket",
+          "Huzur"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "İnfak etmek malı bereketlendirir.",
+    "scrambledSentence": "malı bereketlendirir. etmek İnfak",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Sadaka mümini cehennemden korur.",
+    "scrambledSentence": "cehennemden mümini Sadaka korur.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Cömertlik Allah'ın sevdiği erdemdir.",
+    "scrambledSentence": "Allah'ın Cömertlik erdemdir. sevdiği",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "İnfak sadece zenginler için geçerlidir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Güzel söz söylemek sadaka yerine geçer.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Yardım ederken başa kakmak sevabı artırır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi sadaka kapsamına girer?",
+    "options": [
+      "Sadece para vermek",
+      "Sadece yemek vermek",
+      "Yoldaki taşı kaldırmak",
+      "Hiçbiri"
+    ],
+    "correctAnswer": "Yoldaki taşı kaldırmak",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "İnfak kelimesinin sözlük anlamı nedir?",
+    "options": [
+      "Biriktirmek",
+      "Saklamak",
+      "Ticaret yapmak",
+      "Malı elden çıkarmak"
+    ],
+    "correctAnswer": "Malı elden çıkarmak",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Peygamberimizin 'Allah cömerttir, cömertliği sever' hadisi hangi ismine işaret eder?",
+    "options": [
+      "El-Kerim",
+      "El-Rahman",
+      "El-Latif",
+      "El-Gaffar"
+    ],
+    "correctAnswer": "El-Kerim",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "İnfak, Allah'ın hoşnutluğunu kazanmak amacıyla yapılan ___ yardımdır.",
+    "options": [
+      "manevi",
+      "maddi",
+      "sözlü",
+      "gizli"
+    ],
+    "correctAnswer": "maddi",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Dünya hayatındaki nimetler bizlere Allah tarafından verilen bir ___.",
+    "options": [
+      "hediye",
+      "borç",
+      "emanet",
+      "ceza"
+    ],
+    "correctAnswer": "emanet",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Sadaka vermede önemli olan miktardan ziyade ___ olmasıdır.",
+    "options": [
+      "gösteriş",
+      "hız",
+      "değer",
+      "süreklilik"
+    ],
+    "correctAnswer": "süreklilik",
+    "isPublished": true
+  }
+]

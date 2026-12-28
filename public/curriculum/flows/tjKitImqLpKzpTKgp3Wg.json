@@ -1,0 +1,544 @@
+[
+  {
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Hiç tanımadığınız insanlardan iyilik beklerken haksızlığa ve kötülüğe uğradığınızda ne hissederdiniz?",
+    "thoughtStarter": "Peygamber Efendimizin Taif'te yaşadığı zorlukları düşünerek bu soru üzerinde arkadaşlarınızla fikir alışverişi yapınız.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Taif yolculuğunun amacını ve gerçekleştiği dönemi kavrayabileceksiniz.",
+      "Peygamberimizin Taiflilerin kötülüklerine karşı gösterdiği merhamet ve sabrı açıklayabileceksiniz.",
+      "Addas'ın Müslüman olma sürecini ve olaydaki ibretleri yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Tebliğ",
+        "definition": ""
+      },
+      {
+        "concept": "Tevekkül",
+        "definition": ""
+      },
+      {
+        "concept": "Addas",
+        "definition": ""
+      },
+      {
+        "concept": "Zeyd bin Harise",
+        "definition": ""
+      },
+      {
+        "concept": "Hz. Yunus",
+        "definition": ""
+      },
+      {
+        "concept": "Merhamet",
+        "definition": ""
+      },
+      {
+        "concept": "Sabır",
+        "definition": ""
+      },
+      {
+        "concept": "Taif",
+        "definition": ""
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "tjKitImqLpKzpTKgp3Wg",
+    "isPublished": true
+  },
+  {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Taif Yolculuğu",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-siyer-1-2-taif-yolculugu.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Peygamberimiz Ebu Talib'in vefatından sonra İslam'ı yaymak amacıyla Taif'e gitmiştir.",
+    "scrambledSentence": "Peygamberimiz Talib'in gitmiştir. Taif'e sonra yaymak Ebu İslam'ı amacıyla vefatından",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. Taif Yolculuğu - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Taif Yolculuğunun Sebebi ve Gelişimi"
+      },
+      {
+        "number": 2,
+        "title": "Taif'te Yaşanan Zorluklar ve <mark>Tevekkül</mark>"
+      },
+      {
+        "number": 3,
+        "title": "Üzüm Bahçesi ve <mark>Addas</mark>'ın Müslüman Olması"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "title": "Taif Yolculuğunun Sebebi ve Gelişimi",
+    "content": "<ul><li>Mekkeli müşriklerin baskılarının artması üzerine <mark>Tebliğ</mark> faaliyetleri için yeni bir yurt arandı.</li><li>Peygamberimiz yanına <mark>Zeyd bin Harise</mark> alarak 620 yılında <mark>Taif</mark> şehrine doğru yola çıktı.</li><li>Taif'in önde gelenleri İslam davetini reddedip şehri terk etmesini istediler.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-tjKitImqLpKzpTKgp3Wg-10-1",
+        "question": "Taif yolculuğu hangi yıl gerçekleşmiştir?",
+        "options": [
+          "610",
+          "622",
+          "630",
+          "620"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-tjKitImqLpKzpTKgp3Wg-10-2",
+        "question": "Peygamberimize Taif yolculuğunda kim eşlik etmiştir?",
+        "options": [
+          "Zeyd bin Harise",
+          "Hz. Ebubekir",
+          "Hz. Ömer",
+          "Hz. Ali"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-tjKitImqLpKzpTKgp3Wg-10-3",
+        "question": "Üzüm bağında Peygamberimizle konuşup Müslüman olan köle kimdir?",
+        "options": [
+          "Bilal-i Habeşi",
+          "Addas",
+          "Sümeyye",
+          "Yasir"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Taif'te Yaşanan Zorluklar ve <mark>Tevekkül</mark>",
+    "content": "<ul><li>Taifliler ziyaretin gizli kalmasını ve Mekkelilere söylenmemesini kabul etmediler.</li><li>Şehirden ayrılırken Resulullah'ı taşlattılar ve <mark>Zeyd bin Harise</mark> kendini siper etti.</li><li>Yaşanan tüm bu acı olaylar karşısında <mark>Sabır</mark> ve <mark>Tevekkül</mark> örneği sergilendi.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Peygamberimiz İslam'ı anlatmak için [1] şehrine gitmiştir.\nYolculukta kendisine [2] eşlik etmiş ve korumaya çalışmıştır.\nBahçede üzüm ikram eden [3] besmeleden etkilenerek Müslüman olmuştur.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Taif",
+        "hint": "Mekke yakınındaki şehir"
+      },
+      {
+        "id": "2",
+        "targetWord": "Zeyd bin Harise",
+        "hint": "Yol arkadaşı ve sahabi"
+      },
+      {
+        "id": "3",
+        "targetWord": "Addas",
+        "hint": "Hristiyan köle"
+      }
+    ],
+    "distractors": [
+      "Medine",
+      "Ebu Talib"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "Üzüm Bahçesi ve <mark>Addas</mark>'ın Müslüman Olması",
+    "content": "<ul><li>Yaralı halde sığınılan bağda <mark>Addas</mark> isimli Hristiyan köle üzüm ikram etti.</li><li>Peygamberimizin besmele çekmesi ve <mark>Hz. Yunus</mark> hakkında konuşması <mark>Addas</mark>'ı etkiledi.</li><li>Zorluklar anında dahi <mark>Merhamet</mark> elden bırakılmayarak güzel bir nesil ümidi taşındı.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-tjKitImqLpKzpTKgp3Wg-14-1",
+        "question": "Taif halkı Peygamberimizin davetine nasıl karşılık vermiştir?",
+        "options": [
+          "Hemen iman etmişlerdir",
+          "Evlerinde ağırlamışlardır",
+          "Hediyeleşmişlerdir",
+          "Kabul etmeyip taşlatmışlardır"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-tjKitImqLpKzpTKgp3Wg-14-2",
+        "question": "Meleklerin dağı Taiflilerin üzerine yıkma teklifine Peygamberimiz ne cevap vermiştir?",
+        "options": [
+          "Onların soyundan Allah'a ibadet eden nesil çıkmasını dilerim",
+          "Kabul ediyorum",
+          "Biraz düşünelim",
+          "Onları cezalandırın"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-tjKitImqLpKzpTKgp3Wg-14-3",
+        "question": "Addas hangi peygamberin memleketinden olduğunu söylemiştir?",
+        "options": [
+          "Hz. İbrahim",
+          "Hz. Yunus",
+          "Hz. Musa",
+          "Hz. Yusuf"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-tjKitImqLpKzpTKgp3Wg-14-4",
+        "question": "Addas'ın memleketi olan Ninova neresidir?",
+        "options": [
+          "Mekke'nin bir mahallesi",
+          "Medine'nin kuzeyi",
+          "Hz. Yunus'un gönderildiği yer",
+          "Taif'in çarşısı"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-tjKitImqLpKzpTKgp3Wg-14-5",
+        "question": "Taiflilerin üzüm bahçesinin sahipleri kimlerdir?",
+        "options": [
+          "Ebu Cehil ve Ebu Leheb",
+          "Hz. Osman ve Hz. Talha",
+          "Halid bin Velid",
+          "Utbe ve Şeybe kardeşler"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Tebliğ",
+        "definition": "Peygamberlerin Allah'tan aldıkları ilahi mesajları insanlara eksiksiz bir şekilde bildirmesi ve açıklaması görevi."
+      },
+      {
+        "term": "Tevekkül",
+        "definition": "Bir amaç için gerekli tüm çabayı gösterdikten sonra sonucu Allah'a bırakıp O'na güvenme durumu."
+      },
+      {
+        "term": "Addas",
+        "definition": "Taif'teki üzüm bahçesinde Peygamber Efendimizin besmele çekmesinden etkilenip Ninovalı hemşehrisi olan peygamberin adını duyunca Müslüman olan Hristiyan köle."
+      },
+      {
+        "term": "Zeyd bin Harise",
+        "definition": "Taif yolculuğunda Peygamber Efendimize eşlik eden ve atılan taşlara karşı kendini siper ederek onu korumaya çalışan sahabi."
+      },
+      {
+        "term": "Hz. Yunus",
+        "definition": "Ninova halkına gönderilen, Peygamber Efendimizin 'kardeşim' olarak nitelediği ve Kur'an-ı Kerim'de adı geçen peygamber."
+      },
+      {
+        "term": "Merhamet",
+        "definition": "Canlılara acıma, şefkat gösterme ve iyilikle muamele etme."
+      },
+      {
+        "term": "Sabır",
+        "definition": "Zorluklar, musibetler ve haksızlıklar karşısında direnç gösterip metanetini koruma erdemi."
+      },
+      {
+        "term": "Taif",
+        "definition": "Hz. Muhammed'in İslam'ı tebliğ etmek için gittiği Mekke yakınındaki şehir."
+      }
+    ]
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tebliğ\"",
+        "scrambledWord": "İTEĞLB",
+        "correctAnswer": "Tebliğ"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevekkül\"",
+        "scrambledWord": "VKKLÜETE",
+        "correctAnswer": "Tevekkül"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Addas\"",
+        "scrambledWord": "ASDDA",
+        "correctAnswer": "Addas"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Zeyd bin Harise\"",
+        "scrambledWord": "YEZD İNB RSHEAİ",
+        "correctAnswer": "Zeyd bin Harise"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hz. Yunus\"",
+        "scrambledWord": ".ZH SUUYN",
+        "correctAnswer": "Hz. Yunus"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Merhamet\"",
+        "scrambledWord": "AHREMETM",
+        "correctAnswer": "Merhamet"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sabır\"",
+        "scrambledWord": "SRIAB",
+        "correctAnswer": "Sabır"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Taif\"",
+        "scrambledWord": "AİFT",
+        "correctAnswer": "Taif"
+      }
+    ]
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Taif Yolculuğu - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "Peygamberimiz 620 yılında İslam'ı tebliğ etmek amacıyla Taif'e gitmiştir.",
+      "Zeyd bin Harise bu yolculukta Peygamberimizi korumak için büyük fedakarlık göstermiştir.",
+      "Taifliler İslam davetini reddedip Peygamberimizi taşlatarak yaralamışlardır.",
+      "Meleklerin dağları yıkma teklifine Peygamberimiz merhametle ve ümitle yaklaşmıştır.",
+      "Hristiyan köle Addas besmele ve Hz. Yunus kelimesinden etkilenerek Müslüman olmuştur."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Tebliğ",
+        "definition": "Peygamberlerin Allah'tan aldıkları ilahi mesajları insanlara eksiksiz bir şekilde bildirmesi ve açıklaması görevi."
+      },
+      {
+        "concept": "Tevekkül",
+        "definition": "Bir amaç için gerekli tüm çabayı gösterdikten sonra sonucu Allah'a bırakıp O'na güvenme durumu."
+      },
+      {
+        "concept": "Addas",
+        "definition": "Taif'teki üzüm bahçesinde Peygamber Efendimizin besmele çekmesinden etkilenip Ninovalı hemşehrisi olan peygamberin adını duyunca Müslüman olan Hristiyan köle."
+      },
+      {
+        "concept": "Zeyd bin Harise",
+        "definition": "Taif yolculuğunda Peygamber Efendimize eşlik eden ve atılan taşlara karşı kendini siper ederek onu korumaya çalışan sahabi."
+      },
+      {
+        "concept": "Hz. Yunus",
+        "definition": "Ninova halkına gönderilen, Peygamber Efendimizin 'kardeşim' olarak nitelediği ve Kur'an-ı Kerim'de adı geçen peygamber."
+      },
+      {
+        "concept": "Merhamet",
+        "definition": "Canlılara acıma, şefkat gösterme ve iyilikle muamele etme."
+      },
+      {
+        "concept": "Sabır",
+        "definition": "Zorluklar, musibetler ve haksızlıklar karşısında direnç gösterip metanetini koruma erdemi."
+      },
+      {
+        "concept": "Taif",
+        "definition": "Hz. Muhammed'in İslam'ı tebliğ etmek için gittiği Mekke yakınındaki şehir."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 2. Taif Yolculuğu Anlam Haritası",
+    "tableTitle": "Temel Boyutlar ve Örnekler",
+    "description": "Taif yolculuğunun temel kavramları ve kişileri:",
+    "categories": [
+      {
+        "name": "Kişiler",
+        "badge": "Önemli Şahsiyetler",
+        "color": "emerald",
+        "items": [
+          "Zeyd bin Harise",
+          "Addas",
+          "Hz. Yunus"
+        ]
+      },
+      {
+        "name": "Mekanlar",
+        "badge": "Coğrafi Konumlar",
+        "color": "amber",
+        "items": [
+          "Taif",
+          "Mekke",
+          "Ninova"
+        ]
+      },
+      {
+        "name": "Değerler",
+        "badge": "Ahlaki Erdemler",
+        "color": "indigo",
+        "items": [
+          "Sabır",
+          "Tevekkül",
+          "Merhamet"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Taif yolculuğu altıyüz yirmide gerçekleşmiştir",
+    "scrambledSentence": "gerçekleşmiştir yolculuğu Taif yirmide altıyüz",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Zeyd bin Harise Resulullah'ı korumuştur",
+    "scrambledSentence": "Resulullah'ı Zeyd bin korumuştur Harise",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Addas besmele çekilmesinden etkilenmiştir",
+    "scrambledSentence": "besmele etkilenmiştir Addas çekilmesinden",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Peygamberimiz Taif'e İslam'ı anlatmak için gitmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Taifliler Peygamberimizin davetini coşkuyla kabul etmiştir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Addas Ninovalı bir Hristiyan köledir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdakilerden hangisi Taif yolculuğunun sonuçlarından biridir?",
+    "options": [
+      "Taiflilerin tamamının iman etmesi",
+      "Mekke'nin fethi",
+      "Addas'ın Müslüman olması",
+      "Hicretin başlaması"
+    ],
+    "correctAnswer": "Addas'ın Müslüman olması",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Zeyd bin Harise'nin Taif'teki rolü nedir?",
+    "options": [
+      "Taif'in valisi olması",
+      "Bahçenin sahibi olması",
+      "Mektup götürmesi",
+      "Peygamberimize siper olup koruması"
+    ],
+    "correctAnswer": "Peygamberimize siper olup koruması",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Peygamberimizin Taif halkına gösterdiği tavır neyin göstergesidir?",
+    "options": [
+      "Merhamet ve sabrın",
+      "Öfkenin ve intikamın",
+      "Korkunun ve çaresizliğin",
+      "Vazgeçmenin"
+    ],
+    "correctAnswer": "Merhamet ve sabrın",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Peygamberimiz Taif'e ___ amacıyla gitmiştir.",
+    "options": [
+      "ticaret",
+      "tebliğ",
+      "savaş",
+      "gezi"
+    ],
+    "correctAnswer": "tebliğ",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Taif yolculuğunda Peygamberimize ___ eşlik etmiştir.",
+    "options": [
+      "Hz. Ebubekir",
+      "Hz. Ömer",
+      "Zeyd bin Harise",
+      "Hz. Ali"
+    ],
+    "correctAnswer": "Zeyd bin Harise",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Üzüm bağında Müslüman olan kölenin adı ___'dır.",
+    "options": [
+      "Bilal",
+      "Talha",
+      "Enes",
+      "Addas"
+    ],
+    "correctAnswer": "Addas",
+    "isPublished": true
+  }
+]
