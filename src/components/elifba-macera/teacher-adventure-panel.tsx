@@ -215,7 +215,10 @@ export function TeacherStudentAdventureCard({
             );
 
             await updateDoc(doc(db, 'users', student.uid), {
-                elifbaAdventure: payload
+                elifbaAdventure: payload,
+                ...(alreadyPassed && payload.lastResetAt
+                    ? { elifbaProgressEpoch: payload.lastResetAt }
+                    : {})
             });
 
             onStudentUpdated?.(student.uid, payload);
@@ -282,7 +285,8 @@ export function TeacherStudentAdventureCard({
             );
 
             await updateDoc(doc(db, 'users', student.uid), {
-                elifbaAdventure: payload
+                elifbaAdventure: payload,
+                elifbaProgressEpoch: payload.lastResetAt
             });
             onStudentUpdated?.(student.uid, payload);
             setRestartStep(stepNo);
@@ -315,11 +319,21 @@ export function TeacherStudentAdventureCard({
                 toast({ title: 'Kayıt Bulunamadı', description: 'Öğrenci belgesi bulunamadı.', variant: 'destructive' });
                 return;
             }
-            const freshAdv = snap.data()?.elifbaAdventure;
-            if (!freshAdv) {
+            const freshData = snap.data();
+            const freshAdvRaw = freshData?.elifbaAdventure;
+            if (!freshAdvRaw) {
                 toast({ title: 'Kayıt Yok', description: 'Öğrencinin henüz Elifba Macerası kaydı yok.' });
                 return;
             }
+            const freshAdv = {
+                ...freshAdvRaw,
+                ...(typeof freshData?.elifbaAccessLocked === 'boolean'
+                    ? { accessLocked: freshData.elifbaAccessLocked }
+                    : {}),
+                ...(typeof freshData?.elifbaProgressEpoch === 'string' && freshData.elifbaProgressEpoch
+                    ? { lastResetAt: freshData.elifbaProgressEpoch }
+                    : {})
+            };
             onStudentUpdated?.(student.uid, freshAdv);
             toast({ title: 'Yenilendi 🔄', description: `${student.displayName} için güncel ilerleme yüklendi.` });
         } catch (e: any) {
@@ -337,7 +351,8 @@ export function TeacherStudentAdventureCard({
             baseData.accessLocked = !baseData.accessLocked;
             const payload = toCloudAdventurePayload(baseData);
             await updateDoc(doc(db, 'users', student.uid), {
-                elifbaAdventure: payload
+                elifbaAdventure: payload,
+                elifbaAccessLocked: Boolean(payload.accessLocked)
             });
             onStudentUpdated?.(student.uid, payload);
             toast({

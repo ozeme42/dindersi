@@ -8,6 +8,36 @@ service cloud.firestore {
       return get(/databases/$(database)/documents/users/$(userId)).data.role in ['teacher', 'superadmin'];
     }
 
+    // Öğrenci kendi belgesini güncellerken öğretmenin koyduğu Elifba
+    // erişim kilidini ve sıfırlama damgasını kaldıramaz/değiştiremez.
+    function preservesElifbaLock() {
+      return
+        !(resource.data.keys().hasAny(['elifbaAccessLocked']) && resource.data.elifbaAccessLocked == true)
+        || (
+          request.resource.data.keys().hasAny(['elifbaAccessLocked'])
+          && request.resource.data.elifbaAccessLocked == true
+          && request.resource.data.keys().hasAny(['elifbaAdventure'])
+          && request.resource.data.elifbaAdventure.keys().hasAny(['accessLocked'])
+          && request.resource.data.elifbaAdventure.accessLocked == true
+        );
+    }
+
+    function preservesElifbaEpoch() {
+      return
+        !(resource.data.keys().hasAny(['elifbaProgressEpoch']))
+        || (
+          request.resource.data.keys().hasAny(['elifbaProgressEpoch'])
+          && request.resource.data.elifbaProgressEpoch == resource.data.elifbaProgressEpoch
+          && request.resource.data.keys().hasAny(['elifbaAdventure'])
+          && request.resource.data.elifbaAdventure.keys().hasAny(['lastResetAt'])
+          && request.resource.data.elifbaAdventure.lastResetAt == resource.data.elifbaProgressEpoch
+        );
+    }
+
+    function hasValidElifbaSelfUpdate() {
+      return preservesElifbaLock() && preservesElifbaEpoch();
+    }
+
     // Default catch-all: Deny all reads and writes by default.
     match /{document=**} {
       allow read, write: if false;
@@ -23,7 +53,10 @@ service cloud.firestore {
     match /users/{userId} {
       allow read;
       allow create: if request.auth.uid == userId || isTeacher(request.auth.uid);
-      allow update: if request.auth.uid == userId || isTeacher(request.auth.uid);
+      allow update: if request.auth != null && (
+        isTeacher(request.auth.uid)
+        || (request.auth.uid == userId && hasValidElifbaSelfUpdate())
+      );
       allow delete: if isTeacher(request.auth.uid);
 
       // Student-specific progress subcollection

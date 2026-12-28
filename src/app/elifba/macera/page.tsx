@@ -159,7 +159,20 @@ export default function ElifbaMaceraPage() {
 
         const uid = user?.uid;
         if (uid) {
-            const cloudData = (user as any)?.elifbaAdventure as Partial<AdventurePlayerData> | undefined;
+            const rawCloudData = (user as any)?.elifbaAdventure as Partial<AdventurePlayerData> | undefined;
+            const topLevelLock = (user as any)?.elifbaAccessLocked;
+            const topLevelEpoch = (user as any)?.elifbaProgressEpoch;
+            // Öğretmen sıfırlama/kilit damgaları üst seviye alanlarda da tutulur;
+            // eski bir istemci elifbaAdventure haritasını geri yazsa bile bu alanlar korunur.
+            const cloudData = rawCloudData
+                ? {
+                      ...rawCloudData,
+                      ...(typeof topLevelLock === 'boolean' ? { accessLocked: topLevelLock } : {}),
+                      ...(typeof topLevelEpoch === 'string' && topLevelEpoch
+                          ? { lastResetAt: topLevelEpoch }
+                          : {})
+                  }
+                : rawCloudData;
             const localScoped = loadAdventurePlayerData(uid, user.displayName || 'Öğrenci');
             const merged = mergeAdventureProgress(localScoped, cloudData);
 

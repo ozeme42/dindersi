@@ -22,6 +22,11 @@ export type UserProfile = {
     lastStreakDate?: string; // ISO string 'yyyy-MM-dd'
     lastWheelSpin?: any; // Can be a server timestamp on write, string on read
     // Büyük Elifba Macerası ilerleme özeti
+    // Son öğretmen sıfırlama zamanı (üst seviye): eski cihaz önbelleğinin
+    // silinen adımları geri yazmasını engellemek için güvenlik kuralıyla korunur.
+    elifbaProgressEpoch?: string;
+    // Öğretmen tarafından konulan erişim kilidi (üst seviye ayna alan)
+    elifbaAccessLocked?: boolean;
     elifbaAdventure?: {
         name: string;
         avatar: string;
