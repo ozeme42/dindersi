@@ -174,6 +174,7 @@ export function TeacherStudentAdventureCard({
                 baseData.stageMastered[stageId] = {
                     learnDone: true,
                     reinforceDone: true,
+                    masteryExamPassed: true,
                     examPassed: true,
                     bestAccuracy: 100,
                     completedRounds: stageObj?.miniRounds.map(r => r.roundIndex) || [1]
@@ -230,7 +231,7 @@ export function TeacherStudentAdventureCard({
                 title: payload.teacherFreeMode ? 'Serbest Keşif Açıldı 🔓' : 'Aşamalı Kilit Aktif 🔒',
                 description: payload.teacherFreeMode
                     ? `${student.displayName} artık tüm ${TOTAL_ADVENTURE_STAGES} Diyanet adımına serbestçe girebilir.`
-                    : `${student.displayName} artık adım adım sınavla ilerleyecek.`
+                    : `${student.displayName} artık Ustalık Sınavı ve Sayfada Bul ile adım adım ilerleyecek.`
             });
         } catch (e: any) {
             toast({ title: 'Hata', description: e?.message || 'İşlem başarısız.', variant: 'destructive' });
@@ -526,8 +527,11 @@ export function TeacherStudentAdventureCard({
                         <div className="text-[10px] font-bold opacity-70 mt-0.5">
                             {currentStageMaster?.examPassed
                                 ? 'Tamamlandı ✅'
-                                : currentStageMaster?.reinforceDone
-                                ? 'Sınav Aşamasında 🏆'
+                                : currentStageMaster?.masteryExamPassed ||
+                                  currentStageMaster?.reinforceDone
+                                ? currentStageMaster?.masteryExamPassed
+                                    ? 'Sayfada Bul Aşamasında 🎯'
+                                    : 'Ustalık Sınavı Aşamasında 🏆'
                                 : (currentStageMaster?.completedRounds?.length || 0) > 0
                                 ? `Mini Tur ${currentStageMaster?.completedRounds?.length}/${currentStageObj.miniRounds.length}`
                                 : currentStageMaster?.learnDone
@@ -619,7 +623,9 @@ export function TeacherStudentAdventureCard({
                                                             {isPassed
                                                                 ? `${'⭐'.repeat(Math.min(3, stars || 1))}`
                                                                 : isInProgress
-                                                                ? m?.reinforceDone
+                                                                ? m?.masteryExamPassed
+                                                                    ? '🏆 Sınav ✓'
+                                                                    : m?.reinforceDone
                                                                     ? '🎮 Oyun ✓'
                                                                     : roundsDone > 0
                                                                     ? `Tur ${roundsDone}/${st.miniRounds.length}`
@@ -1240,12 +1246,22 @@ export function TeacherClassAdventureTracker({
                                                 <span
                                                     className={cn(
                                                         'px-2 py-0.5 rounded-full',
+                                                        curMaster?.masteryExamPassed || curMaster?.examPassed
+                                                            ? 'bg-amber-500/15 text-amber-600'
+                                                            : 'bg-slate-200/70 text-slate-500'
+                                                    )}
+                                                >
+                                                    🏆 Sınav {curMaster?.masteryExamPassed || curMaster?.examPassed ? '✓' : '○'}
+                                                </span>
+                                                <span
+                                                    className={cn(
+                                                        'px-2 py-0.5 rounded-full',
                                                         curMaster?.examPassed
                                                             ? 'bg-amber-500/15 text-amber-600'
                                                             : 'bg-slate-200/70 text-slate-500'
                                                     )}
                                                 >
-                                                    🏆 Sınav {curMaster?.examPassed ? '✓' : '○'}
+                                                    🎯 Sayfada Bul {curMaster?.examPassed ? '✓' : '○'}
                                                 </span>
                                             </div>
                                             {compatAdv.lastActivityAt && (

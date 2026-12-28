@@ -23,12 +23,13 @@ import {
     VolumeX,
     Star,
     ShieldCheck,
-    Sliders
+    Sliders,
+    Search
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 // ─────────────────────────────────────────────────────────────────────────────
-// 1. AŞAMA BAŞLATICI MODAL (DİYANET ADIMI + MİNİ TURLAR + 3 FAZ)
+// 1. AŞAMA BAŞLATICI MODAL (DİYANET ADIMI + MİNİ TURLAR + 4 FAZ)
 // ─────────────────────────────────────────────────────────────────────────────
 
 export function StageLauncherModal({
@@ -40,7 +41,11 @@ export function StageLauncherModal({
     stage: AdventureStage | null;
     playerData: AdventurePlayerData;
     onClose: () => void;
-    onLaunchPhase: (stageId: number, phase: 'learn' | 'reinforce' | 'exam', roundIndex?: number) => void;
+    onLaunchPhase: (
+        stageId: number,
+        phase: 'learn' | 'reinforce' | 'exam' | 'wordpage',
+        roundIndex?: number
+    ) => void;
 }) {
     if (!stage) return null;
 
@@ -64,9 +69,18 @@ export function StageLauncherModal({
     const stars = playerData.stageStars[stage.id] || 0;
     const isFree = playerData.teacherFreeMode;
 
-    const recommendedPhase: 'learn' | 'reinforce' | 'exam' = allRoundsCompleted
+    // Akış: Keşfet -> Pekiştirme -> Ustalık Sınavı -> Sayfada Bul (asıl adım geçişi)
+    const examDone = Boolean(progress.masteryExamPassed || progress.examPassed);
+    const wordPageDone = Boolean(progress.examPassed);
+    const canStartExam = isFree || progress.reinforceDone || allRoundsCompleted;
+    const canStartWordPage = isFree || examDone;
+    const recommendedPhase: 'learn' | 'reinforce' | 'exam' | 'wordpage' = wordPageDone
+        ? 'wordpage'
+        : examDone
+        ? 'wordpage'
+        : canStartExam
         ? 'exam'
-        : progress.learnDone && totalRounds === 1
+        : progress.learnDone
         ? 'reinforce'
         : 'learn';
 
@@ -112,6 +126,12 @@ export function StageLauncherModal({
                     )}
                 </div>
 
+                <div className="mb-3 sm:mb-4 rounded-2xl bg-amber-50 border-2 border-amber-200 px-3 py-2.5 text-[10px] sm:text-xs font-extrabold text-amber-950 leading-snug text-center">
+                    🏆 Önce <strong>Ustalık Sınavı</strong>&apos;nı geç, sonra son aşama{' '}
+                    <strong>Sayfada Bul</strong>&apos;da bu adımdaki tüm kelimeleri tek sayfada her birini en az{' '}
+                    <strong>3 kez</strong> bulup adımı tamamla. Kelimeler sürekli yer değiştirir!
+                </div>
+
                 {/* Çok Turlu Adım İse Mini Turlar Grid'i */}
                 {totalRounds > 1 && (
                     <div className="mb-3 sm:mb-4 p-2.5 sm:p-3 rounded-2xl bg-sky-50/70 border-2 border-sky-200/80">
@@ -149,7 +169,7 @@ export function StageLauncherModal({
                     </div>
                 )}
 
-                {/* 3 Fazlı Pedagojik Yol */}
+                {/* 4 Fazlı Pedagojik Yol */}
                 <div className="space-y-2 sm:space-y-2.5 mb-4 sm:mb-5">
                     {/* Faz 1 */}
                     <button
@@ -238,31 +258,33 @@ export function StageLauncherModal({
                         )}
                     </button>
 
-                    {/* Faz 3 */}
+                    {/* Faz 3: Ustalık Sınavı */}
                     <button
                         type="button"
-                        disabled={!allRoundsCompleted && !isFree}
+                        disabled={!canStartExam}
                         onClick={() => onLaunchPhase(stage.id, 'exam')}
                         className={cn(
                             'w-full p-2.5 sm:p-3.5 rounded-2xl border-2 flex items-center gap-2.5 sm:gap-3.5 text-left transition-all active:scale-[0.99]',
-                            allRoundsCompleted || isFree
-                                ? progress.examPassed
-                                    ? 'bg-amber-50/70 border-amber-300 hover:bg-amber-50 cursor-pointer'
-                                    : 'bg-orange-50/80 border-orange-300 hover:border-orange-500 shadow-sm border-b-4 cursor-pointer'
+                            examDone
+                                ? 'bg-amber-50/70 border-amber-300 hover:bg-amber-50 cursor-pointer'
+                                : canStartExam
+                                ? 'bg-orange-50/80 border-orange-300 hover:border-orange-500 shadow-sm border-b-4 cursor-pointer'
                                 : 'bg-slate-50 border-slate-200 opacity-60 cursor-not-allowed'
                         )}
                     >
                         <div
                             className={cn(
                                 'w-10 h-10 sm:w-11 sm:h-11 rounded-xl flex items-center justify-center shrink-0 font-black',
-                                progress.examPassed
-                                    ? 'bg-amber-500 text-white'
-                                    : allRoundsCompleted || isFree
+                                examDone
+                                    ? 'bg-emerald-500 text-white'
+                                    : canStartExam
                                     ? 'bg-orange-500 text-white'
                                     : 'bg-slate-200 text-slate-500'
                             )}
                         >
-                            {progress.examPassed || allRoundsCompleted || isFree ? (
+                            {examDone ? (
+                                <CheckCircle2 className="w-5 h-5 sm:w-6 sm:h-6" />
+                            ) : canStartExam ? (
                                 <Trophy className="w-5 h-5" />
                             ) : (
                                 <Lock className="w-5 h-5" />
@@ -270,15 +292,62 @@ export function StageLauncherModal({
                         </div>
                         <div className="flex-1 min-w-0">
                             <div className="font-black text-xs sm:text-sm text-slate-900 leading-snug">
-                                3. Ustalık Sınavı (%{stage.passingScorePercent} Geçiş)
+                                3. Ustalık Sınavı
                             </div>
                             <div className="text-[10px] sm:text-xs font-bold text-slate-500 leading-snug mt-0.5">
-                                Tüm adımı test et, yıldızları topla ve sonraki adımı aç!
+                                Çok formatlı sınav • en az %{stage.passingScorePercent} başarı • 3 kalp
                             </div>
                         </div>
-                        {(allRoundsCompleted || isFree) && (
+                        {canStartExam && (
                             <span className="text-[10px] sm:text-xs font-black px-2 sm:px-2.5 py-1 rounded-xl bg-white border border-slate-200 text-orange-700 shrink-0">
-                                {progress.examPassed ? 'Sınava Gir' : 'Başla'}
+                                {examDone ? 'Tekrar Çöz' : 'Başla'}
+                            </span>
+                        )}
+                    </button>
+
+                    {/* Faz 4: Sayfada Bul (Asıl Adım Geçiş Kuralı) */}
+                    <button
+                        type="button"
+                        disabled={!canStartWordPage}
+                        onClick={() => onLaunchPhase(stage.id, 'wordpage')}
+                        className={cn(
+                            'w-full p-2.5 sm:p-3.5 rounded-2xl border-2 flex items-center gap-2.5 sm:gap-3.5 text-left transition-all active:scale-[0.99]',
+                            wordPageDone
+                                ? 'bg-amber-50/70 border-amber-300 hover:bg-amber-50 cursor-pointer'
+                                : canStartWordPage
+                                ? 'bg-purple-50/80 border-purple-300 hover:border-purple-500 shadow-sm border-b-4 cursor-pointer'
+                                : 'bg-slate-50 border-slate-200 opacity-60 cursor-not-allowed'
+                        )}
+                    >
+                        <div
+                            className={cn(
+                                'w-10 h-10 sm:w-11 sm:h-11 rounded-xl flex items-center justify-center shrink-0 font-black',
+                                wordPageDone
+                                    ? 'bg-amber-500 text-white'
+                                    : canStartWordPage
+                                    ? 'bg-purple-500 text-white'
+                                    : 'bg-slate-200 text-slate-500'
+                            )}
+                        >
+                            {wordPageDone ? (
+                                <CheckCircle2 className="w-5 h-5 sm:w-6 sm:h-6" />
+                            ) : canStartWordPage ? (
+                                <Search className="w-5 h-5" />
+                            ) : (
+                                <Lock className="w-5 h-5" />
+                            )}
+                        </div>
+                        <div className="flex-1 min-w-0">
+                            <div className="font-black text-xs sm:text-sm text-slate-900 leading-snug">
+                                4. Sayfada Bul (Adım Geçiş Kuralı)
+                            </div>
+                            <div className="text-[10px] sm:text-xs font-bold text-slate-500 leading-snug mt-0.5">
+                                {stage.items.length} kelime/harf • tek sayfa • her biri en az 3 kez • sürekli yer değiştirir
+                            </div>
+                        </div>
+                        {canStartWordPage && (
+                            <span className="text-[10px] sm:text-xs font-black px-2 sm:px-2.5 py-1 rounded-xl bg-white border border-slate-200 text-purple-700 shrink-0">
+                                {wordPageDone ? 'Tekrar Oyna' : 'Başla'}
                             </span>
                         )}
                     </button>
@@ -291,7 +360,9 @@ export function StageLauncherModal({
                         onLaunchPhase(
                             stage.id,
                             recommendedPhase,
-                            recommendedPhase === 'exam' ? undefined : nextPendingRound
+                            recommendedPhase === 'exam' || recommendedPhase === 'wordpage'
+                                ? undefined
+                                : nextPendingRound
                         )
                     }
                     className="em-shine w-full py-3.5 px-4 sm:px-6 rounded-2xl bg-gradient-to-r from-sky-500 via-blue-600 to-indigo-600 hover:from-sky-400 hover:to-indigo-500 text-white font-black text-sm sm:text-base border-b-4 border-indigo-900 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-lg leading-snug"
@@ -302,7 +373,11 @@ export function StageLauncherModal({
                             : '📖 1. Faz: Keşfet & Bol Tekrar İle Başla!'
                         : recommendedPhase === 'reinforce'
                         ? '🎮 2. Faz: Pekiştirme Oyununa Devam Et!'
-                        : '🏆 3. Faz: Adım Ustalık Sınavına Başla!'}
+                        : recommendedPhase === 'exam'
+                        ? '🏆 3. Faz: Ustalık Sınavına Başla!'
+                        : wordPageDone
+                        ? '🎯 Sayfada Bul\'u Tekrar Oyna!'
+                        : '🎯 4. Faz: Sayfada Bul ile Adımı Geç!'}
                 </button>
             </div>
         </div>
@@ -564,7 +639,7 @@ export function SettingsModal({
                                     <div className="text-[10px] sm:text-xs font-semibold text-slate-500 leading-snug">
                                         {teacherFreeMode
                                             ? `Tüm ${TOTAL_ADVENTURE_STAGES} Diyanet adımının kilidi açık`
-                                            : 'Normal öğrenci modu (Adım adım sınavla açılır)'}
+                                            : 'Normal öğrenci modu (Ustalık Sınavı + Sayfada Bul ile adım adım açılır)'}
                                     </div>
                                 </div>
                             </div>
@@ -653,7 +728,7 @@ export function CertificateModal({
                     </div>
 
                     <p className="text-[11px] sm:text-sm font-bold text-amber-900 max-w-lg mx-auto mb-3 leading-snug">
-                        Bu belge, Diyanet 30 Adım Büyük Elifba Macerası&apos;ndaki adımları tekrar, pekiştirme ve ustalık sınavlarıyla tamamlayan öğrencimiz:
+                        Bu belge, Diyanet 30 Adım Büyük Elifba Macerası&apos;ndaki adımları tekrar, pekiştirme, ustalık sınavları ve sayfada bul etkinlikleriyle tamamlayan öğrencimiz:
                     </p>
 
                     <div className="inline-flex items-center gap-2.5 sm:gap-3 max-w-full bg-white border-[3px] border-amber-400 rounded-2xl sm:rounded-3xl px-4 sm:px-7 py-2.5 sm:py-3 my-2 shadow-md shadow-amber-200/50">

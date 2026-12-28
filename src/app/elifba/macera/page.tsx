@@ -25,6 +25,7 @@ import {
     ReinforcePhaseView,
     ExamPhaseView
 } from '@/components/elifba-macera/stage-phases';
+import { WordPageGateView } from '@/components/elifba-macera/word-page-gate';
 import {
     StageLauncherModal,
     ProfileAvatarModal,
@@ -40,7 +41,6 @@ import {
     Award,
     Trophy,
     Star,
-    Sparkles,
     Lock,
     Check,
     Flame,
@@ -55,7 +55,12 @@ import { cn } from '@/lib/utils';
 
 type ActiveScreen =
     | { mode: 'map' }
-    | { mode: 'stage'; stageId: number; phase: 'learn' | 'reinforce' | 'exam'; roundIndex?: number };
+    | {
+          mode: 'stage';
+          stageId: number;
+          phase: 'learn' | 'reinforce' | 'exam' | 'wordpage';
+          roundIndex?: number;
+      };
 
 // S-Eğrisi Kıvrımlı Yol Ofsetleri (Duolingo tarzı organik adım yerleşimi)
 const WINDING_OFFSETS_DESKTOP = [0, -56, -84, -56, 0, 56, 84, 56];
@@ -95,7 +100,7 @@ export default function ElifbaMaceraPage() {
 
     // Maskot Hüdhüd
     const [mascotQuote, setMascotQuote] = useState(
-        "Merhaba Kâşif! Her adımda önce Keşfet & Bol Tekrar, sonra Oyun, sonra Ustalık Sınavı ile ilerle! 🐥"
+        "Merhaba Kâşif! Önce Ustalık Sınavı'nı geç, sonra tek sayfada kelimeleri en az 3 kez bulup adımı tamamla! 🐥"
     );
     const [mascotBubbleOpen, setMascotBubbleOpen] = useState(true);
 
@@ -249,7 +254,7 @@ export default function ElifbaMaceraPage() {
     // Kilitli Adım Uyarısı
     const showLockedMessage = (stage: AdventureStage) => {
         if (soundEnabled) playAdventureTone('wrong');
-        setLockedToast(`🔒 "${stage.shortTitle}" kilidini açmak için önce Adım ${stage.id - 1}'in Ustalık Sınavını (%${ADVENTURE_STAGES[stage.id - 2]?.passingScorePercent || 80}) geçmelisin!`);
+        setLockedToast(`🔒 "${stage.shortTitle}" kilidini açmak için önce Adım ${stage.id - 1} Ustalık Sınavı'nı geçip Sayfada Bul etkinliğini tamamlamalısın!`);
         setTimeout(() => setLockedToast(null), 3200);
     };
 
@@ -337,8 +342,45 @@ export default function ElifbaMaceraPage() {
         [updatePlayerData]
     );
 
-    // Faz 3 Ustalık Sınavı Başarısı (+ Kayıtlı Öğrenci Sistem Puanı & Seri Güncellemesi)
-    const handleExamPassed = useCallback(
+    // Faz 3 Ustalık Sınavı Geçildi (ara kapı: sonraki adım henüz açılmaz, Sayfada Bul'a geçilir)
+    const handleMasteryExamPassed = useCallback(
+        (stageId: number, _stars: number, accuracy: number, xpEarned: number) => {
+            const stageObj = ADVENTURE_STAGES.find(s => s.id === stageId);
+            const stageLabel = stageObj ? `Adım ${stageObj.id}: ${stageObj.shortTitle}` : `Adım ${stageId}`;
+
+            updatePlayerData(
+                prev => {
+                    const existingMaster = prev.stageMastered[stageId] || {
+                        learnDone: true,
+                        reinforceDone: true,
+                        masteryExamPassed: false,
+                        examPassed: false,
+                        bestAccuracy: 0
+                    };
+
+                    return {
+                        ...prev,
+                        xp: (prev.xp || 0) + xpEarned,
+                        stageMastered: {
+                            ...prev.stageMastered,
+                            [stageId]: {
+                                ...existingMaster,
+                                learnDone: true,
+                                reinforceDone: true,
+                                masteryExamPassed: true,
+                                bestAccuracy: Math.max(accuracy, existingMaster.bestAccuracy || 0)
+                            }
+                        }
+                    };
+                },
+                { stageTitle: stageLabel, immediateCloud: true }
+            );
+        },
+        [updatePlayerData]
+    );
+
+    // Faz 4 Sayfada Bul Tamamlandı (asıl adım geçişi: sonraki adım açılır, yıldız/rozet/puan işlenir)
+    const handleWordPagePassed = useCallback(
         (stageId: number, stars: number, accuracy: number, xpEarned: number) => {
             const stageObj = ADVENTURE_STAGES.find(s => s.id === stageId);
             const stageLabel = stageObj ? `Adım ${stageObj.id}: ${stageObj.shortTitle}` : `Adım ${stageId}`;
@@ -349,6 +391,7 @@ export default function ElifbaMaceraPage() {
                     const existingMaster = prev.stageMastered[stageId] || {
                         learnDone: true,
                         reinforceDone: true,
+                        masteryExamPassed: true,
                         examPassed: false,
                         bestAccuracy: 0
                     };
@@ -376,8 +419,10 @@ export default function ElifbaMaceraPage() {
                         stageMastered: {
                             ...prev.stageMastered,
                             [stageId]: {
+                                ...existingMaster,
                                 learnDone: true,
                                 reinforceDone: true,
+                                masteryExamPassed: true,
                                 examPassed: true,
                                 bestAccuracy: Math.max(accuracy, existingMaster.bestAccuracy || 0)
                             }
@@ -636,9 +681,9 @@ export default function ElifbaMaceraPage() {
                                     🗺️ Büyük Elifba Macerası
                                 </h1>
                                 <p className="text-xs sm:text-sm font-bold text-slate-500 max-w-lg leading-relaxed">
-                                    Öğretmen panelindeki <strong className="text-emerald-700">Diyanet {TOTAL_ADVENTURE_STAGES} Adım Müfredatı</strong>! Uzun adımları mini turlarla öğren,{' '}
-                                    <strong className="text-sky-700">oyunla pekiştir</strong> ve{' '}
-                                    <strong className="text-amber-700">ustalık sınavını</strong> geçerek sonraki adımı aç!
+                                    Öğretmen panelindeki <strong className="text-emerald-700">Diyanet {TOTAL_ADVENTURE_STAGES} Adım Müfredatı</strong>! Adımdaki tüm kelimeleri{' '}
+                                    <strong className="text-sky-700">tek sayfada</strong> gör; önce Ustalık Sınavı&apos;nı geç, sonra okunan kelimeyi{' '}
+                                    <strong className="text-amber-700">her biri en az 3 kez</strong> bulup sonraki adımı aç!
                                 </p>
 
                                 {/* İlerleme Çubuğu */}
@@ -950,7 +995,7 @@ export default function ElifbaMaceraPage() {
                                                             {stage.shortTitle}
                                                         </div>
 
-                                                        {/* 3 Mini Faz Noktası: Keşfet • Pekiştir • Sınav */}
+                                                        {/* 4 Mini Faz Noktası: Keşfet • Pekiştir • Sınav • Sayfada Bul */}
                                                         {isUnlocked && (
                                                             <div className="flex items-center justify-center gap-1.5 mt-1">
                                                                 <span
@@ -969,6 +1014,15 @@ export default function ElifbaMaceraPage() {
                                                                 />
                                                                 <span
                                                                     title="3. Ustalık Sınavı"
+                                                                    className={cn(
+                                                                        "w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full ring-2 ring-white",
+                                                                        master?.masteryExamPassed || master?.examPassed
+                                                                            ? "bg-orange-500"
+                                                                            : "bg-slate-200"
+                                                                    )}
+                                                                />
+                                                                <span
+                                                                    title="4. Sayfada Bul (Tek Sayfa • Her Kelime 3 Kez)"
                                                                     className={cn(
                                                                         "w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full ring-2 ring-white",
                                                                         master?.examPassed ? "bg-amber-500" : "bg-slate-200"
@@ -1086,8 +1140,8 @@ export default function ElifbaMaceraPage() {
 
                         {screen.phase === 'exam' && (
                             <ExamPhaseView
+                                key={`exam-${activeStageObj.id}`}
                                 stage={activeStageObj}
-                                hasNextStage={activeStageObj.id < ADVENTURE_STAGES.length}
                                 soundEnabled={soundEnabled}
                                 playAudio={playAudio}
                                 onBackToMap={() => setScreen({ mode: 'map' })}
@@ -1096,11 +1150,37 @@ export default function ElifbaMaceraPage() {
                                         mode: 'stage',
                                         stageId: activeStageObj.id,
                                         phase: 'learn',
-                                        roundIndex: 1
+                                        roundIndex: activeRoundIndex
                                     })
                                 }
                                 onExamPassed={(stars, acc, xp) =>
-                                    handleExamPassed(activeStageObj.id, stars, acc, xp)
+                                    handleMasteryExamPassed(activeStageObj.id, stars, acc, xp)
+                                }
+                                onProceedToWordPage={() =>
+                                    setScreen({
+                                        mode: 'stage',
+                                        stageId: activeStageObj.id,
+                                        phase: 'wordpage'
+                                    })
+                                }
+                                onMascotMessage={msg => {
+                                    setMascotQuote(msg);
+                                    setMascotBubbleOpen(true);
+                                }}
+                            />
+                        )}
+
+                        {screen.phase === 'wordpage' && (
+                            <WordPageGateView
+                                key={`wordpage-${activeStageObj.id}`}
+                                stage={activeStageObj}
+                                hasNextStage={activeStageObj.id < ADVENTURE_STAGES.length}
+                                soundEnabled={soundEnabled}
+                                playAudio={playAudio}
+                                onAddXp={handleAddXp}
+                                onBackToMap={() => setScreen({ mode: 'map' })}
+                                onGatePassed={(stars, acc, xp) =>
+                                    handleWordPagePassed(activeStageObj.id, stars, acc, xp)
                                 }
                                 onProceedNextStage={() => {
                                     const nextId = Math.min(

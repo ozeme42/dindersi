@@ -36,6 +36,7 @@ export type UserProfile = {
         stageMastered: Record<number, {
             learnDone: boolean;
             reinforceDone: boolean;
+            masteryExamPassed?: boolean;
             examPassed: boolean;
             bestAccuracy: number;
             completedRounds?: number[];

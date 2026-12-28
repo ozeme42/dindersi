@@ -80,18 +80,23 @@ export function StageItemMedia({
     );
 }
 
-function PhaseStepper({ currentPhase }: { currentPhase: 'learn' | 'reinforce' | 'exam' }) {
+export function PhaseStepper({
+    currentPhase
+}: {
+    currentPhase: 'learn' | 'reinforce' | 'exam' | 'wordpage';
+}) {
     const steps = [
         { id: 'learn', label: '1. Keşfet & Tekrar', shortLabel: 'Keşfet', icon: '📖' },
         { id: 'reinforce', label: '2. Pekiştirme', shortLabel: 'Oyun', icon: '🎮' },
-        { id: 'exam', label: '3. Ustalık Sınavı', shortLabel: 'Sınav', icon: '🏆' }
+        { id: 'exam', label: '3. Ustalık Sınavı', shortLabel: 'Sınav', icon: '🏆' },
+        { id: 'wordpage', label: '4. Sayfada Bul', shortLabel: 'Sayfada Bul', icon: '🎯' }
     ] as const;
 
     const currentIdx = steps.findIndex(s => s.id === currentPhase);
 
     return (
         <div className="w-full max-w-2xl mx-auto mb-3 sm:mb-4">
-            <div className="grid grid-cols-3 gap-1 sm:gap-2 bg-white/90 backdrop-blur-sm p-1 sm:p-1.5 rounded-2xl border-2 border-slate-200/80 shadow-[0_4px_14px_rgba(15,23,42,0.06)]">
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-1 sm:gap-2 bg-white/90 backdrop-blur-sm p-1 sm:p-1.5 rounded-2xl border-2 border-slate-200/80 shadow-[0_4px_14px_rgba(15,23,42,0.06)]">
                 {steps.map((step, idx) => {
                     const isActive = step.id === currentPhase;
                     const isPast = idx < currentIdx;
@@ -1476,8 +1481,9 @@ export function ReinforcePhaseView({
                                         Adım {stage.id} Pekiştirmesi Tamamlandı!
                                     </h2>
                                     <p className="text-xs sm:text-base font-bold text-slate-600 mt-1 max-w-md mx-auto leading-relaxed">
-                                        Bu adımdaki tüm turları 3 farklı oyun formatıyla bitirdin! Şimdi sıradaki adımın kilidini açmak için{' '}
-                                        <strong>Çok Formatlı Ustalık Sınavı</strong> seni bekliyor!
+                                        Bu adımdaki tüm turları 3 farklı oyun formatıyla bitirdin! Şimdi{' '}
+                                        <strong>Çok Formatlı Ustalık Sınavı</strong> seni bekliyor. Sınavı geçtikten
+                                        sonra son aşama <strong>Sayfada Bul</strong> ile adımı tamamlayacaksın!
                                     </p>
                                 </div>
 
@@ -1489,6 +1495,9 @@ export function ReinforcePhaseView({
                                         ❤️ Hak: <strong>3 Kalp</strong>
                                     </div>
                                     <div>🎮 Formatlar: Sesli Bulma, Karttan Ses Seçme ve Doğru/Yanlış</div>
+                                    <div>
+                                        🎯 Sınavdan sonra: Sayfada Bul (tüm kelimeler tek sayfada, her biri en az 3 kez)
+                                    </div>
                                 </div>
 
                                 <button
@@ -1526,25 +1535,21 @@ interface ExamQuestion {
 
 export function ExamPhaseView({
     stage,
-    hasNextStage,
     soundEnabled,
     playAudio,
     onBackToMap,
     onRetryLearn,
     onExamPassed,
-    onProceedNextStage,
-    onOpenCertificate,
+    onProceedToWordPage,
     onMascotMessage
 }: {
     stage: AdventureStage;
-    hasNextStage: boolean;
     soundEnabled: boolean;
     playAudio: (url: string, rate?: number) => void;
     onBackToMap: () => void;
     onRetryLearn: () => void;
     onExamPassed: (stars: number, accuracy: number, xpEarned: number) => void;
-    onProceedNextStage: () => void;
-    onOpenCertificate: () => void;
+    onProceedToWordPage: () => void;
     onMascotMessage: (msg: string) => void;
 }) {
     const [examKey, setExamKey] = useState(0);
@@ -1704,7 +1709,7 @@ export function ExamPhaseView({
                 confetti({ particleCount: 130, spread: 95, origin: { y: 0.5 } });
                 onExamPassed(stars, accuracy, xpEarned);
                 onMascotMessage(
-                    `Muhteşemsin! Adım ${stage.id}'i %${accuracy} başarı ile geçtin ve sıradaki Diyanet adımını açtın! 🎉`
+                    `Muhteşemsin! Adım ${stage.id} Ustalık Sınavını %${accuracy} başarı ile geçtin! Şimdi son aşama: Sayfada Bul! 🎯`
                 );
             } else {
                 if (soundEnabled) playAdventureTone('wrong');
@@ -2101,8 +2106,10 @@ export function ExamPhaseView({
                                     <h2 className="text-xl sm:text-3xl font-black text-emerald-600 leading-tight">
                                         Muhteşem! Ustalık Sınavını Geçtin!
                                     </h2>
-                                    <p className="text-xs sm:text-sm font-bold text-slate-600 mt-1">
-                                        Adım {stage.id}: {stage.title} basamağını başarıyla tamamladın!
+                                    <p className="text-xs sm:text-sm font-bold text-slate-600 mt-1 max-w-md mx-auto leading-relaxed">
+                                        Adım {stage.id}: {stage.title} Ustalık Sınavını geçtin. Şimdi son aşama{' '}
+                                        <strong>Sayfada Bul</strong>&apos;da tüm kelimeleri tek sayfada en az 3 kez
+                                        bulup adımı tamamla ve sonraki adımı aç!
                                     </p>
                                 </div>
 
@@ -2132,39 +2139,27 @@ export function ExamPhaseView({
                                         </div>
                                     </div>
                                     <div className="bg-purple-50 border-2 border-purple-200 rounded-2xl p-2.5 sm:p-3">
-                                        <div className="text-[10px] sm:text-[11px] font-bold text-purple-700">Yeni Rozet</div>
-                                        <div className="text-lg sm:text-xl font-black">{stage.badgeIcon}</div>
+                                        <div className="text-[10px] sm:text-[11px] font-bold text-purple-700">Sonraki Aşama</div>
+                                        <div className="text-lg sm:text-xl font-black">🎯</div>
                                     </div>
                                 </div>
 
-                                <div className="bg-gradient-to-r from-purple-50 to-indigo-50 border-2 border-purple-200 rounded-2xl p-3 max-w-md mx-auto text-[11px] sm:text-sm font-black text-purple-900 flex items-center justify-center gap-2 leading-snug">
-                                    <Unlock className="w-4 h-4 text-emerald-600 shrink-0" />
+                                <div className="bg-gradient-to-r from-amber-50 to-orange-50 border-2 border-amber-200 rounded-2xl p-3 max-w-md mx-auto text-[11px] sm:text-sm font-black text-amber-950 flex items-center justify-center gap-2 leading-snug">
+                                    <Unlock className="w-4 h-4 text-amber-600 shrink-0" />
                                     <span>
-                                        {hasNextStage
-                                            ? `Diyanet Adım ${stage.id + 1} Kilidi Açıldı & "${stage.badgeName}" Rozeti Eklendi!`
-                                            : "30 Diyanet Adımı'nın Tamamı Bitti! Sertifikan Hazır! 👑"}
+                                        🎯 Son aşama: Sayfada Bul — tüm kelimeler tek sayfada, her biri en az 3 kez!
                                     </span>
                                 </div>
 
                                 <div className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto pt-2">
-                                    {hasNextStage ? (
-                                        <button
-                                            type="button"
-                                            onClick={onProceedNextStage}
-                                            className="flex-1 py-3.5 px-5 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-white font-black text-sm sm:text-base border-b-4 border-emerald-800 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-lg flex items-center justify-center gap-2"
-                                        >
-                                            <span>Adım {stage.id + 1}&apos;e Geç</span>
-                                            <ArrowRight className="w-5 h-5 shrink-0" />
-                                        </button>
-                                    ) : (
-                                        <button
-                                            type="button"
-                                            onClick={onOpenCertificate}
-                                            className="flex-1 py-3.5 px-5 rounded-2xl bg-gradient-to-r from-amber-500 to-orange-600 text-white font-black text-sm sm:text-base border-b-4 border-orange-800 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-lg flex items-center justify-center gap-2"
-                                        >
-                                            <span>🎓 Sertifikamı Aç!</span>
-                                        </button>
-                                    )}
+                                    <button
+                                        type="button"
+                                        onClick={onProceedToWordPage}
+                                        className="flex-1 py-3.5 px-5 rounded-2xl bg-gradient-to-r from-amber-500 via-orange-500 to-rose-500 hover:from-amber-400 hover:to-rose-400 text-white font-black text-sm sm:text-base border-b-4 border-rose-800 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-lg flex items-center justify-center gap-2"
+                                    >
+                                        <span>🎯 Sayfada Bul&apos;a Geç</span>
+                                        <ArrowRight className="w-5 h-5 shrink-0" />
+                                    </button>
                                     <button
                                         type="button"
                                         onClick={onBackToMap}
@@ -2184,7 +2179,8 @@ export function ExamPhaseView({
                                         Az Kaldı! Biraz Daha Tekrar Edelim
                                     </h2>
                                     <p className="text-xs sm:text-sm font-bold text-slate-600 mt-1 max-w-md mx-auto leading-relaxed">
-                                        Bu sınavda <strong>%{accuracyPercent}</strong> başarı sağladın. Sıradaki adımın kilidini açmak için en az{' '}
+                                        Bu sınavda <strong>%{accuracyPercent}</strong> başarı sağladın. Sayfada Bul
+                                        aşamasına geçmek için Ustalık Sınavında en az{' '}
                                         <strong>%{stage.passingScorePercent}</strong> gerekiyor.
                                     </p>
                                 </div>

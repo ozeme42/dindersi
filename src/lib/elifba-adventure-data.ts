@@ -1,6 +1,6 @@
 // Büyük Elifba Macerası — Diyanet 30 Adım Tabanlı Pedagojik Oyun Motoru ve Veri Modeli
 // Öğretmen Panelindeki DIYANET_ELIFBA_STAGES (cuz1..cuz28, dualar, cuz) ile birebir aynı müfredat!
-// Kalabalık adımlar bunaltmaması için 4-6 öğeli Mini Turlara bölünür; 3 Fazlı Ustalık Döngüsü (Keşfet -> Pekiştir -> Ustalık Sınavı) ile işlenir.
+// Kalabalık adımlar bunaltmaması için 4-6 öğeli Mini Turlara bölünür; 4 Fazlı Döngü (Keşfet -> Pekiştir -> Ustalık Sınavı -> Sayfada Bul / Adım Geçişi) ile işlenir.
 
 import {
     DIYANET_ELIFBA_STAGES,
@@ -72,7 +72,8 @@ export interface AdventureIsland {
 export interface StageMasteryProgress {
     learnDone: boolean;
     reinforceDone: boolean;
-    examPassed: boolean;
+    masteryExamPassed?: boolean; // Faz 3: Ustalık Sınavı geçildi (Sayfada Bul öncesi ara kapı)
+    examPassed: boolean; // Adım tamamen geçildi (Faz 4: Sayfada Bul tamamlandı)
     bestAccuracy: number;
     completedRounds?: number[]; // Tamamlanan mini tur indeksleri (1-based)
 }
@@ -724,6 +725,7 @@ export function mergeAdventureProgress(
         const cur = mergedMastered[id] || {
             learnDone: false,
             reinforceDone: false,
+            masteryExamPassed: false,
             examPassed: false,
             bestAccuracy: 0,
             completedRounds: []
@@ -735,6 +737,7 @@ export function mergeAdventureProgress(
         mergedMastered[id] = {
             learnDone: Boolean(cur.learnDone || v?.learnDone),
             reinforceDone: Boolean(cur.reinforceDone || v?.reinforceDone),
+            masteryExamPassed: Boolean(cur.masteryExamPassed || v?.masteryExamPassed),
             examPassed: Boolean(cur.examPassed || v?.examPassed),
             bestAccuracy: Math.max(Number(cur.bestAccuracy) || 0, Number(v?.bestAccuracy) || 0),
             completedRounds: mergedRounds
@@ -879,6 +882,7 @@ export function buildAdventureFromQuranProgress(
             base.stageMastered[step] = {
                 learnDone: true,
                 reinforceDone: true,
+                masteryExamPassed: true,
                 examPassed: true,
                 bestAccuracy: Math.max(score, prevMaster?.bestAccuracy || 0),
                 completedRounds: stage.miniRounds.map(r => r.roundIndex)
