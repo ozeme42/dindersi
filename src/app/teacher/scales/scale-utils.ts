@@ -7,6 +7,10 @@ export type ScaleTypeMeta = {
   badgeClass: string;
   activeButtonClass: string;
   accentDotClass: string;
+  gradientClass: string;
+  softBgClass: string;
+  iconBoxClass: string;
+  progressClass: string;
 };
 
 export const SCALE_TYPE_META: Record<EvaluationScale['type'], ScaleTypeMeta> = {
@@ -17,6 +21,10 @@ export const SCALE_TYPE_META: Record<EvaluationScale['type'], ScaleTypeMeta> = {
     badgeClass: 'bg-emerald-50 text-emerald-700 border-emerald-200',
     activeButtonClass: 'bg-emerald-600 text-white border-emerald-600 shadow-sm',
     accentDotClass: 'bg-emerald-500',
+    gradientClass: 'from-emerald-500 via-teal-500 to-cyan-500',
+    softBgClass: 'bg-emerald-50/70',
+    iconBoxClass: 'bg-emerald-50 text-emerald-700 border-emerald-200',
+    progressClass: 'bg-emerald-500',
   },
   points: {
     label: 'Puanlı Ölçek',
@@ -25,6 +33,10 @@ export const SCALE_TYPE_META: Record<EvaluationScale['type'], ScaleTypeMeta> = {
     badgeClass: 'bg-sky-50 text-sky-700 border-sky-200',
     activeButtonClass: 'bg-sky-600 text-white border-sky-600 shadow-sm',
     accentDotClass: 'bg-sky-500',
+    gradientClass: 'from-sky-500 via-blue-500 to-indigo-500',
+    softBgClass: 'bg-sky-50/70',
+    iconBoxClass: 'bg-sky-50 text-sky-700 border-sky-200',
+    progressClass: 'bg-sky-500',
   },
   tally: {
     label: 'Çetele',
@@ -33,6 +45,10 @@ export const SCALE_TYPE_META: Record<EvaluationScale['type'], ScaleTypeMeta> = {
     badgeClass: 'bg-amber-50 text-amber-700 border-amber-200',
     activeButtonClass: 'bg-amber-600 text-white border-amber-600 shadow-sm',
     accentDotClass: 'bg-amber-500',
+    gradientClass: 'from-amber-500 via-orange-500 to-rose-500',
+    softBgClass: 'bg-amber-50/70',
+    iconBoxClass: 'bg-amber-50 text-amber-700 border-amber-200',
+    progressClass: 'bg-amber-500',
   },
 };
 
