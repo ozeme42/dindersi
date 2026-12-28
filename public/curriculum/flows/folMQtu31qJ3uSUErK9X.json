@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Allah'a (cc) Karşı Ahlaki Sorumluluklarımız",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-tdb-1-1-allah-a-cc-karsi-ahlaki-sorumlul.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Yüce Allah'a karşı ahlaki sorumluluklarımızı bilmek imanımızın gereğidir.",
