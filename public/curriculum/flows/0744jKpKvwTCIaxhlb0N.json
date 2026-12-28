@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Namazda Okunan Dua ve Tesbihler",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-tdb-3-3-namazda-okunan-dua-ve-tesbihler.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Peygamberimiz namazda okunacak dua ve tesbihleri bizlere öğretmiş ve tavsiye etmiştir.",

@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Sehiv ve Tilavet Secdesi",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-tdb-3-2-sehiv-ve-tilavet-secdesi.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "İslam kolaylık dinidir ve unutarak yapılan hatalar sehiv secdesiyle telafi edilir.",
