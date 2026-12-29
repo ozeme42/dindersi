@@ -8,7 +8,7 @@ import {
     RotateCcw, Sparkles, BookOpen, HelpCircle, CheckCircle2, ChevronRight, 
     ChevronDown, ChevronUp, Check, Trophy, Volume2, VolumeX, Shuffle, Pencil, Minus, Plus,
     Copy, Lock, Gauge, LogOut, Palette, Type, Pin, PinOff, Mic, Bell, Award, Search, SlidersHorizontal, Clock,
-    Crosshair, Flashlight, Clapperboard, Monitor, ShieldCheck, AlertTriangle, ClipboardList
+    Crosshair, Flashlight, Clapperboard, Monitor, ShieldCheck, AlertTriangle, ClipboardList, Rows3, Focus
 } from 'lucide-react';
 import { doc, getDoc, getDocFromServer, collection, query, orderBy, getDocs } from 'firebase/firestore';
 import { db } from '@/lib/firebase';
@@ -51,6 +51,7 @@ import {
     isLightPresentationTheme,
     isEditorialPresentationTheme,
     type PresentationThemeId,
+    type SlideLayoutMode,
 } from '@/lib/presentation-themes';
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
@@ -106,6 +107,21 @@ function PresentationPageContent() {
     ];
 
     const [isSingleCardMode, setIsSingleCardMode] = useState(false);
+    const [slideLayoutMode, setSlideLayoutMode] = useState<SlideLayoutMode>('auto');
+    useEffect(() => {
+        if (typeof window !== 'undefined') {
+            const savedLayout = localStorage.getItem('presentation_layout_mode_v1');
+            if (savedLayout === 'auto' || savedLayout === 'bento' || savedLayout === 'list' || savedLayout === 'spotlight') {
+                setSlideLayoutMode(savedLayout);
+            }
+        }
+    }, []);
+    const updateSlideLayoutMode = useCallback((mode: SlideLayoutMode) => {
+        setSlideLayoutMode(mode);
+        if (typeof window !== 'undefined') {
+            localStorage.setItem('presentation_layout_mode_v1', mode);
+        }
+    }, []);
     const [animationSpeed, setAnimationSpeed] = useState<'off' | 'slow' | 'normal' | 'fast'>('normal');
     useEffect(() => {
         if (typeof window !== 'undefined') {
@@ -1566,6 +1582,7 @@ function PresentationPageContent() {
                     presentationTheme={presentationTheme}
                     presentationFont={presentationFont}
                     isAutoReadEnabled={isAutoReadEnabled}
+                    slideLayoutMode={slideLayoutMode}
                 />
             </div>
 
@@ -2112,6 +2129,36 @@ function PresentationPageContent() {
                                                         )}
                                                     >
                                                         {bg.label}
+                                                    </button>
+                                                ))}
+                                            </div>
+                                        </div>
+
+                                        <div className={sectionDivider}>
+                                            <span className={cn("text-[11px] font-bold uppercase tracking-wider flex items-center gap-1.5", mutedTone)}>
+                                                <LayoutGrid className="w-3.5 h-3.5 text-indigo-500" />
+                                                Slayt Yerleşim Düzeni
+                                            </span>
+                                            <div className="grid grid-cols-4 gap-1.5">
+                                                {[
+                                                    { id: 'auto' as const, label: 'Akıllı', Icon: Sparkles },
+                                                    { id: 'bento' as const, label: 'Bento', Icon: LayoutGrid },
+                                                    { id: 'list' as const, label: 'Liste', Icon: Rows3 },
+                                                    { id: 'spotlight' as const, label: 'Odak', Icon: Focus },
+                                                ].map(({ id, label, Icon }) => (
+                                                    <button
+                                                        key={id}
+                                                        type="button"
+                                                        onClick={() => updateSlideLayoutMode(id)}
+                                                        className={cn(
+                                                            "flex flex-col items-center justify-center gap-1 py-2 px-1 rounded-xl border-2 text-[11px] font-bold transition-all cursor-pointer text-center",
+                                                            slideLayoutMode === id
+                                                                ? cn("border-indigo-500 bg-indigo-500/15 font-black", isLightUi ? "text-indigo-700" : "text-white")
+                                                                : optionIdle
+                                                        )}
+                                                    >
+                                                        <Icon className="w-3.5 h-3.5" />
+                                                        <span>{label}</span>
                                                     </button>
                                                 ))}
                                             </div>

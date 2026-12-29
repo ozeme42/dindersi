@@ -477,7 +477,11 @@ export async function repairAllStudentScores(customStartDateIso?: string | null)
             };
         }
 
-        const eventsSnap = await adminDb.collection('scoreEvents').get();
+        const eventsSnap = await adminDb
+            .collection('scoreEvents')
+            .where('timestamp', '>=', Timestamp.fromDate(startDate))
+            .select('userId', 'points', 'timestamp')
+            .get();
         const scoresMap = new Map<string, number>();
         let skippedCount = 0;
 
@@ -529,9 +533,10 @@ export async function repairAllStudentScores(customStartDateIso?: string | null)
 
         const dateStr = startDate.toLocaleString('tr-TR', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
 
+        const skippedPart = skippedCount > 0 ? `, ${skippedCount} geçersiz kayıt atlandı` : '';
         return {
             success: true,
-            message: `${dateStr} sonrası hesaplandı (${updateCount} öğrenci güncellendi, ${skippedCount} eski kayıt atlandı).`
+            message: `${dateStr} sonrası hesaplandı (${updateCount} öğrenci güncellendi${skippedPart}).`
         };
     } catch (e: any) {
         return { success: false, error: "Hata: " + e.message };

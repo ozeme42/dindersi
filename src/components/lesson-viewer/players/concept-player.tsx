@@ -685,7 +685,8 @@ export function ConceptExplanationPlayer({
     isTeacher: propIsTeacher,
     presentationTheme = 'clean-light',
     presentationFont = 'playfair',
-    isAutoReadEnabled = false
+    isAutoReadEnabled = false,
+    conceptsOnly = false
 }: { 
     items?: any[]; 
     step?: any; 
@@ -698,6 +699,7 @@ export function ConceptExplanationPlayer({
     presentationTheme?: string;
     presentationFont?: 'sketchnote' | 'outfit' | 'poppins' | 'jakarta' | 'playfair';
     isAutoReadEnabled?: boolean;
+    conceptsOnly?: boolean;
 }) {
     const authIsTeacher = useTeacherMode();
     const isTeacher = typeof propIsTeacher === 'boolean' ? propIsTeacher : authIsTeacher;
@@ -817,8 +819,11 @@ export function ConceptExplanationPlayer({
                     .filter((it: any) => it.concept.length > 0);
             }
         }
+        if (conceptsOnly) {
+            list = list.map(it => it.concept === '[BAŞLIK]' ? it : { concept: it.concept, definition: '' });
+        }
         return list;
-    }, [items, step]);
+    }, [items, step, conceptsOnly]);
 
     // Slayt değiştiğinde sayaç, odak ve sesi sıfırla
     const currentStepKey = (step as any)?.id || (step as any)?.title || '';
@@ -899,7 +904,7 @@ export function ConceptExplanationPlayer({
                 )}>
                     <Sparkles className={cn("w-10 h-10 animate-pulse", (isSketchnote || isLightTheme) ? "text-indigo-600" : "text-indigo-400")} />
                     <h2 className={cn("text-xl sm:text-2xl font-black", (isSketchnote || isLightTheme) ? "text-slate-900" : "text-white")}>{title || step?.title || 'Anahtar Kavramlar'}</h2>
-                    {step?.content && (
+                    {!conceptsOnly && step?.content && (
                         <div className={cn("text-sm sm:text-base leading-relaxed mt-2", (isSketchnote || isLightTheme) ? "text-slate-700" : "text-slate-300")} dangerouslySetInnerHTML={{ __html: step.content }} />
                     )}
                     <p className={cn("text-xs mt-1", (isSketchnote || isLightTheme) ? "text-slate-500" : "text-slate-400")}>Bu sayfada incelenecek kavramlar hazırlanıyor.</p>
@@ -1263,7 +1268,7 @@ export function ConceptExplanationPlayer({
                                 isLightTheme ? "text-slate-900" : "text-white"
                             )}>{title || 'Anahtar Kavramlar'}</h2>
                             <p className={cn("hidden sm:block text-[11px] sm:text-xs font-medium", isLightTheme ? "text-slate-500" : "text-slate-400")}>
-                                Dokunarak kartı büyütebilir veya dinleyebilirsin.
+                                {conceptsOnly ? 'Bu derste öğreneceğimiz kavramlar · Dokunarak büyütebilir veya dinleyebilirsin.' : 'Dokunarak kartı büyütebilir veya dinleyebilirsin.'}
                             </p>
                         </div>
                     </div>
@@ -1488,20 +1493,28 @@ export function ConceptExplanationPlayer({
                                                 </div>
 
                                                 {/* Kavram Adı (Başlık) */}
-                                                <h3 className={cn(
-                                                    "font-black uppercase tracking-wide drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] line-clamp-2",
-                                                    theme.titleColor,
-                                                    (totalCards <= 2 || isSingleCardMode)
-                                                        ? (fontSizeScale === 'huge' ? "text-2xl sm:text-3xl md:text-4xl" : "text-xl sm:text-2xl md:text-3xl")
-                                                        : totalCards === 3
-                                                        ? (fontSizeScale === 'huge' ? "text-xl sm:text-2xl md:text-3xl" : "text-lg sm:text-xl md:text-2xl")
-                                                        : (fontSizeScale === 'huge' ? "text-lg sm:text-xl md:text-2xl" : "text-base sm:text-lg md:text-xl")
+                                                <div className={cn(
+                                                    "w-full",
+                                                    !(item.definition && item.definition.trim()) && "flex-1 flex items-center justify-center text-center py-2"
                                                 )}>
-                                                    {item.concept}
-                                                </h3>
+                                                    <h3 className={cn(
+                                                        "font-black uppercase tracking-wide drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] line-clamp-2",
+                                                        !(item.definition && item.definition.trim()) && "text-center",
+                                                        theme.titleColor,
+                                                        (totalCards <= 2 || isSingleCardMode)
+                                                            ? (fontSizeScale === 'huge' ? "text-2xl sm:text-3xl md:text-4xl" : "text-xl sm:text-2xl md:text-3xl")
+                                                            : totalCards === 3
+                                                            ? (fontSizeScale === 'huge' ? "text-xl sm:text-2xl md:text-3xl" : "text-lg sm:text-xl md:text-2xl")
+                                                            : (fontSizeScale === 'huge' ? "text-lg sm:text-xl md:text-2xl" : "text-base sm:text-lg md:text-xl")
+                                                    )}>
+                                                        {item.concept}
+                                                    </h3>
+                                                </div>
 
                                                 {/* İnce Altın/Işık Çizgisi */}
-                                                <div className="w-full h-0.5 bg-gradient-to-r from-transparent via-white/20 to-transparent my-2.5 sm:my-3" />
+                                                {item.definition && item.definition.trim() && (
+                                                    <div className="w-full h-0.5 bg-gradient-to-r from-transparent via-white/20 to-transparent my-2.5 sm:my-3" />
+                                                )}
 
                                                 {/* Kavram Tanımı (Açıklama veya Tahmin Perdesi) */}
                                                 {item.definition && item.definition.trim() && (

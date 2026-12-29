@@ -1,8 +1,5 @@
-
-"use client";
-
-import { ExamsClientPage } from './client-page';
+import { redirect } from 'next/navigation';
 
 export default function ExamsPage() {
-  return <ExamsClientPage />;
+    redirect('/teacher/exam-questions?tab=exams');
 }

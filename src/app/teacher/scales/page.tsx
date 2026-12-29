@@ -51,6 +51,7 @@ import {
   BarChart3,
   BookOpen,
   BookOpenCheck,
+  Check,
   ChevronDown,
   ChevronRight,
   CircleCheck,
@@ -98,6 +99,15 @@ const SORT_OPTIONS: { value: SortOption; label: string }[] = [
   { value: 'criteria-desc', label: 'Kriter sayısı (çok → az)' },
   { value: 'criteria-asc', label: 'Kriter sayısı (az → çok)' },
   { value: 'class-asc', label: 'Sınıf / şube sırası' },
+];
+
+const CLASS_GRADIENTS = [
+  'from-indigo-500 via-purple-500 to-fuchsia-600 shadow-indigo-500/30',
+  'from-emerald-500 via-teal-500 to-cyan-600 shadow-teal-500/30',
+  'from-violet-500 via-purple-600 to-indigo-600 shadow-violet-500/30',
+  'from-amber-500 via-orange-500 to-rose-500 shadow-orange-500/30',
+  'from-sky-500 via-blue-500 to-indigo-600 shadow-blue-500/30',
+  'from-rose-500 via-pink-500 to-fuchsia-600 shadow-pink-500/30',
 ];
 
 const TAB_META: {
@@ -720,7 +730,7 @@ export default function ScalesPage() {
           <Button
             size="sm"
             onClick={() => openCreateModal(null)}
-            className="h-9 rounded-xl bg-indigo-600 px-3.5 font-bold text-white shadow-sm hover:bg-indigo-500 cursor-pointer"
+            className="h-10 touch-manipulation rounded-xl bg-gradient-to-r from-indigo-600 via-violet-600 to-fuchsia-600 px-3.5 font-bold text-white shadow-md shadow-indigo-500/20 hover:brightness-105 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
           >
             <PlusCircle className="mr-1.5 h-4 w-4" /> Yeni Ölçek
           </Button>
@@ -728,7 +738,7 @@ export default function ScalesPage() {
             size="sm"
             variant="outline"
             onClick={() => setIsTemplateManagerOpen(true)}
-            className="h-9 rounded-xl border-slate-200 bg-white font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer"
+            className="h-10 touch-manipulation rounded-xl border-slate-200 bg-white font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
           >
             <Settings className="mr-1.5 h-4 w-4 text-indigo-600" /> Şablonlar ({templates.length})
           </Button>
@@ -736,7 +746,7 @@ export default function ScalesPage() {
             asChild
             size="sm"
             variant="outline"
-            className="h-9 rounded-xl border-slate-200 bg-white font-semibold text-slate-700 hover:bg-slate-50"
+            className="h-10 touch-manipulation rounded-xl border-slate-200 bg-white font-semibold text-slate-700 hover:bg-slate-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
           >
             <Link href="/teacher/scales/students">
               <BarChart3 className="mr-1.5 h-4 w-4 text-emerald-600" /> Öğrenci Analizi
@@ -746,7 +756,7 @@ export default function ScalesPage() {
             asChild
             size="sm"
             variant="outline"
-            className="h-9 rounded-xl border-slate-200 bg-white font-semibold text-slate-700 hover:bg-slate-50"
+            className="h-10 touch-manipulation rounded-xl border-slate-200 bg-white font-semibold text-slate-700 hover:bg-slate-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
           >
             <Link href="/teacher/quran-tracker">
               <BookOpen className="mr-1.5 h-4 w-4 text-teal-600" /> Kur&apos;an Takibi
@@ -756,7 +766,7 @@ export default function ScalesPage() {
             asChild
             size="sm"
             variant="outline"
-            className="h-9 rounded-xl border-slate-200 bg-white font-semibold text-slate-700 hover:bg-slate-50"
+            className="h-10 touch-manipulation rounded-xl border-slate-200 bg-white font-semibold text-slate-700 hover:bg-slate-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
           >
             <Link href="/teacher/guest-students">
               <UserCog className="mr-1.5 h-4 w-4 text-slate-600" /> Sanal Öğrenciler
@@ -974,8 +984,9 @@ export default function ScalesPage() {
                       key={tab.id}
                       type="button"
                       onClick={() => setActiveTab(tab.id)}
+                      aria-pressed={active}
                       className={cn(
-                        'flex items-center gap-1.5 rounded-xl px-3 py-2 text-xs font-black transition-all cursor-pointer sm:gap-2 sm:px-4 sm:text-sm',
+                        'flex min-h-[48px] touch-manipulation items-center gap-1.5 rounded-xl px-3 py-2 text-xs font-black transition-all cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400 sm:gap-2 sm:px-4 sm:text-sm',
                         active ? tab.activeClass : 'text-slate-600 hover:bg-white hover:text-slate-900'
                       )}
                     >
@@ -1005,14 +1016,14 @@ export default function ScalesPage() {
                     placeholder={
                       activeTab === 'manual' ? 'Ölçek, ders veya kriter ara...' : 'Ders veya ünite ara...'
                     }
-                    className="h-10 rounded-xl border-slate-200 bg-slate-50 pl-9 pr-10 text-xs font-semibold sm:text-sm"
+                    className="h-11 touch-manipulation rounded-xl border-slate-200 bg-slate-50 pl-9 pr-10 text-xs font-semibold focus-visible:bg-white sm:text-sm"
                     aria-label={activeTab === 'manual' ? 'Ölçek ara' : 'Ünite ara'}
                   />
                   {searchQuery ? (
                     <button
                       type="button"
                       onClick={() => setSearchQuery('')}
-                      className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-lg p-1 text-slate-400 hover:bg-slate-100 hover:text-slate-700 cursor-pointer"
+                      className="absolute right-2 top-1/2 flex h-8 w-8 -translate-y-1/2 touch-manipulation items-center justify-center rounded-lg text-slate-400 hover:bg-slate-100 hover:text-slate-700 cursor-pointer"
                       aria-label="Aramayı temizle"
                     >
                       <X className="h-3.5 w-3.5" />
@@ -1027,216 +1038,327 @@ export default function ScalesPage() {
             </div>
 
             {activeTab !== 'leaderboard' && (
-              <div className="space-y-3 bg-slate-50/40 p-4">
-                {/* Sınıf seçimi */}
-                <div className="flex flex-wrap items-center gap-2">
-                  <span className="flex w-16 shrink-0 items-center gap-1.5 text-[10px] font-black uppercase tracking-wider text-slate-500">
-                    <GraduationCap className="h-3.5 w-3.5" /> Sınıf
-                  </span>
-                  <div className="flex flex-wrap items-center gap-1.5">
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setSelectedClassId('all');
-                        setSelectedBranch('all');
-                      }}
-                      className={cn(
-                        'rounded-xl border px-3 py-1.5 text-xs font-bold transition-all cursor-pointer',
-                        selectedClassId === 'all'
-                          ? 'border-indigo-600 bg-indigo-600 text-white shadow-xs'
-                          : 'border-slate-200 bg-white text-slate-600 hover:border-indigo-200 hover:bg-indigo-50/50'
-                      )}
-                    >
-                      Tümü
-                    </button>
-                    {allClasses.map((cls) => {
-                      const active = selectedClassId === cls.id;
-                      return (
-                        <button
-                          key={cls.id}
-                          type="button"
-                          onClick={() => {
-                            setSelectedClassId(cls.id);
-                            setSelectedBranch('all');
-                          }}
-                          className={cn(
-                            'rounded-xl border px-3 py-1.5 text-xs font-bold transition-all cursor-pointer',
-                            active
-                              ? 'border-indigo-600 bg-indigo-600 text-white shadow-xs'
-                              : 'border-slate-200 bg-white text-slate-600 hover:border-indigo-200 hover:bg-indigo-50/50'
-                          )}
-                        >
-                          {cls.name}
-                        </button>
-                      );
-                    })}
-                  </div>
-                </div>
+              <section
+                aria-label="Sınıf ve şube seçimi"
+                className="relative overflow-hidden border-b border-slate-100 bg-gradient-to-br from-white via-slate-50/70 to-indigo-50/40 p-4 sm:p-5"
+              >
+                <span
+                  aria-hidden
+                  className="pointer-events-none absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-indigo-500 via-fuchsia-500 to-amber-400"
+                />
 
-                {/* Şube seçimi */}
-                {selectedClass && (
-                  <div className="flex flex-wrap items-center gap-2">
-                    <span className="flex w-16 shrink-0 items-center gap-1.5 text-[10px] font-black uppercase tracking-wider text-slate-500">
-                      <Layers className="h-3.5 w-3.5" /> Şube
-                    </span>
-                    <div className="flex flex-wrap items-center gap-1.5">
-                      <button
-                        type="button"
-                        onClick={() => setSelectedBranch('all')}
-                        className={cn(
-                          'rounded-lg border px-2.5 py-1 text-xs font-bold transition-all cursor-pointer',
-                          selectedBranch === 'all'
-                            ? 'border-slate-900 bg-slate-900 text-white'
-                            : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
-                        )}
-                      >
-                        Tüm Şubeler
-                      </button>
-                      {(selectedClass.branches || []).map((branch) => (
-                        <button
-                          key={branch}
-                          type="button"
-                          onClick={() => setSelectedBranch(branch)}
-                          className={cn(
-                            'rounded-lg border px-2.5 py-1 text-xs font-bold transition-all cursor-pointer',
-                            selectedBranch === branch
-                              ? 'border-slate-900 bg-slate-900 text-white'
-                              : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
-                          )}
-                        >
-                          {branch}
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-                )}
-
-                {/* Özel ölçek filtreleri */}
-                {activeTab === 'manual' && (
-                  <div className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-200/70 pt-3">
-                    <div className="flex flex-wrap items-center gap-2">
-                      <span className="flex w-16 shrink-0 items-center gap-1.5 text-[10px] font-black uppercase tracking-wider text-slate-500">
-                        <Filter className="h-3.5 w-3.5" /> Tür
+                <div className="space-y-4">
+                  <div className="flex flex-wrap items-center justify-between gap-3">
+                    <div className="flex items-center gap-3">
+                      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-indigo-500 via-purple-500 to-fuchsia-600 text-white shadow-lg shadow-indigo-500/30 ring-1 ring-white/25">
+                        <GraduationCap className="h-5 w-5" />
                       </span>
-                      <div className="flex flex-wrap items-center gap-1.5">
-                        <button
-                          type="button"
-                          onClick={() => setTypeFilter('all')}
-                          className={cn(
-                            'rounded-lg border px-2.5 py-1 text-xs font-bold cursor-pointer transition-colors',
-                            typeFilter === 'all'
-                              ? 'border-indigo-300 bg-indigo-50 text-indigo-700'
-                              : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
-                          )}
-                        >
-                          Tümü
-                        </button>
-                        {SCALE_TYPES.map((typeKey) => {
-                          const meta = SCALE_TYPE_META[typeKey];
-                          const active = typeFilter === typeKey;
-                          return (
-                            <button
-                              key={typeKey}
-                              type="button"
-                              onClick={() => setTypeFilter(typeKey)}
-                              className={cn(
-                                'rounded-lg border px-2.5 py-1 text-xs font-bold transition-colors cursor-pointer',
-                                active
-                                  ? meta.activeButtonClass
-                                  : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
-                              )}
-                            >
-                              {meta.label}
-                            </button>
-                          );
-                        })}
+                      <div>
+                        <h2 className="font-headline text-base font-black tracking-tight text-slate-900 sm:text-lg">
+                          Sınıf &amp; Şube Hızlı Seçimi
+                        </h2>
+                        <p className="text-xs font-medium text-slate-500 sm:text-sm">
+                          Akıllı tahtada tek dokunuşla sınıf ve şube seçin; ölçekler ve üniteler anında filtrelensin.
+                        </p>
                       </div>
                     </div>
 
-                    <div className="flex flex-wrap items-center gap-2">
-                      <button
-                        type="button"
-                        onClick={() => setOnlyPinned((prev) => !prev)}
-                        className={cn(
-                          'inline-flex h-9 items-center gap-1.5 rounded-xl border px-2.5 text-xs font-bold transition-all cursor-pointer',
-                          onlyPinned
-                            ? 'border-amber-300 bg-amber-50 text-amber-700 shadow-xs'
-                            : 'border-slate-200 bg-white text-slate-600 hover:bg-amber-50/60 hover:text-amber-700'
-                        )}
-                        title="Yalnızca sık kullanılan ölçekleri göster"
-                        aria-pressed={onlyPinned}
-                      >
-                        <Star className={cn('h-3.5 w-3.5', onlyPinned && 'fill-amber-400 text-amber-500')} />
-                        Sık Kullanılan
-                        {stats.pinnedCount > 0 && (
-                          <span className="rounded-md bg-amber-100 px-1.5 text-[10px] font-black text-amber-800">
-                            {stats.pinnedCount}
+                    <div
+                      aria-live="polite"
+                      className="inline-flex min-h-[44px] max-w-full items-center gap-2 rounded-2xl border border-emerald-300 bg-gradient-to-r from-emerald-500 to-teal-500 px-4 text-xs font-extrabold text-white shadow-md shadow-emerald-900/15 sm:text-sm"
+                    >
+                      <Check className="h-4 w-4 shrink-0" />
+                      <span className="truncate">
+                        {selectedClass
+                          ? `${selectedClass.name}${selectedBranch !== 'all' ? ` · ${selectedBranch} Şubesi` : ' · Tüm Şubeler'}`
+                          : 'Tüm Sınıflar · Tüm Şubeler'}
+                      </span>
+                    </div>
+                  </div>
+
+                  <div className="space-y-4">
+                    {/* 1. Sınıf */}
+                    <div className="space-y-2.5">
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <div className="flex items-center gap-2">
+                          <span className="flex h-6 w-6 items-center justify-center rounded-full bg-indigo-600 text-[11px] font-black text-white shadow-sm">
+                            1
+                          </span>
+                          <span className="text-xs font-extrabold uppercase tracking-wider text-indigo-700">
+                            Sınıf Seçin
+                          </span>
+                        </div>
+                        <span className="text-[11px] font-bold text-slate-500">{allClasses.length} sınıf tanımlı</span>
+                      </div>
+
+                      {allClasses.length === 0 ? (
+                        <div className="flex min-h-[64px] items-center justify-center rounded-2xl border-2 border-dashed border-slate-200 px-4 text-center text-sm font-bold text-slate-400">
+                          Kayıtlı sınıf bulunamadı
+                        </div>
+                      ) : (
+                        <div
+                          role="group"
+                          aria-label="Sınıf seçimi"
+                          className="grid grid-cols-2 gap-2.5 sm:grid-cols-4 xl:grid-cols-6"
+                        >
+                          <button
+                            type="button"
+                            onClick={() => {
+                              setSelectedClassId('all');
+                              setSelectedBranch('all');
+                            }}
+                            aria-pressed={selectedClassId === 'all'}
+                            className={cn(
+                              'inline-flex min-h-[64px] w-full touch-manipulation items-center justify-center gap-2.5 rounded-2xl border-2 border-b-4 px-4 text-base font-black transition-all duration-200 active:translate-y-[2px] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400 sm:text-lg',
+                              selectedClassId === 'all'
+                                ? 'border-transparent border-b-black/20 bg-gradient-to-br from-slate-800 via-slate-900 to-indigo-950 text-white shadow-lg shadow-slate-900/25'
+                                : 'border-slate-200 border-b-slate-300 bg-white text-slate-800 hover:border-indigo-300 hover:bg-indigo-50/70'
+                            )}
+                          >
+                            {selectedClassId === 'all' && (
+                              <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-white/20">
+                                <Check className="h-4 w-4" />
+                              </span>
+                            )}
+                            Tüm Sınıflar
+                          </button>
+
+                          {allClasses.map((cls, index) => {
+                            const active = selectedClassId === cls.id;
+                            return (
+                              <button
+                                key={cls.id}
+                                type="button"
+                                onClick={() => {
+                                  setSelectedClassId(cls.id);
+                                  setSelectedBranch('all');
+                                }}
+                                aria-pressed={active}
+                                className={cn(
+                                  'inline-flex min-h-[64px] w-full touch-manipulation items-center justify-center gap-2.5 rounded-2xl border-2 border-b-4 px-4 text-lg font-black transition-all duration-200 active:translate-y-[2px] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400 sm:text-xl',
+                                  active
+                                    ? cn(
+                                        'border-transparent border-b-black/20 bg-gradient-to-br text-white shadow-lg',
+                                        CLASS_GRADIENTS[index % CLASS_GRADIENTS.length]
+                                      )
+                                    : 'border-slate-200 border-b-slate-300 bg-white text-slate-800 hover:border-indigo-300 hover:bg-indigo-50/70'
+                                )}
+                              >
+                                {active && (
+                                  <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-white/25">
+                                    <Check className="h-4 w-4" />
+                                  </span>
+                                )}
+                                {cls.name}
+                              </button>
+                            );
+                          })}
+                        </div>
+                      )}
+                    </div>
+
+                    {/* 2. Şube */}
+                    <div className="space-y-2.5 border-t border-slate-200/70 pt-4">
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <div className="flex items-center gap-2">
+                          <span className="flex h-6 w-6 items-center justify-center rounded-full bg-fuchsia-600 text-[11px] font-black text-white shadow-sm">
+                            2
+                          </span>
+                          <span className="text-xs font-extrabold uppercase tracking-wider text-fuchsia-700">
+                            Şube Seçin
+                          </span>
+                        </div>
+                        {selectedClass && (selectedClass.branches || []).length > 0 && (
+                          <span className="text-[11px] font-bold text-slate-500">
+                            {(selectedClass.branches || []).length} şube
                           </span>
                         )}
-                      </button>
-
-                      <Select value={sortBy} onValueChange={(value) => setSortBy(value as SortOption)}>
-                        <SelectTrigger className="h-9 w-[190px] rounded-xl border-slate-200 bg-white text-xs font-bold text-slate-700">
-                          <ArrowUpDown className="mr-1.5 h-3.5 w-3.5 text-slate-400" />
-                          <SelectValue placeholder="Sıralama" />
-                        </SelectTrigger>
-                        <SelectContent className="rounded-xl border-slate-200 bg-white text-slate-900">
-                          {SORT_OPTIONS.map((option) => (
-                            <SelectItem key={option.value} value={option.value} className="text-xs font-semibold">
-                              {option.label}
-                            </SelectItem>
-                          ))}
-                        </SelectContent>
-                      </Select>
-
-                      <div className="inline-flex items-center gap-0.5 rounded-xl border border-slate-200 bg-white p-1">
-                        <button
-                          type="button"
-                          onClick={() => setViewMode('grid')}
-                          className={cn(
-                            'flex h-7 w-8 items-center justify-center rounded-lg transition-colors cursor-pointer',
-                            viewMode === 'grid'
-                              ? 'bg-indigo-600 text-white shadow-xs'
-                              : 'text-slate-400 hover:bg-slate-100 hover:text-slate-700'
-                          )}
-                          title="Kart görünümü"
-                          aria-label="Kart görünümü"
-                          aria-pressed={viewMode === 'grid'}
-                        >
-                          <LayoutGrid className="h-4 w-4" />
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() => setViewMode('list')}
-                          className={cn(
-                            'flex h-7 w-8 items-center justify-center rounded-lg transition-colors cursor-pointer',
-                            viewMode === 'list'
-                              ? 'bg-indigo-600 text-white shadow-xs'
-                              : 'text-slate-400 hover:bg-slate-100 hover:text-slate-700'
-                          )}
-                          title="Liste görünümü"
-                          aria-label="Liste görünümü"
-                          aria-pressed={viewMode === 'list'}
-                        >
-                          <List className="h-4 w-4" />
-                        </button>
                       </div>
 
-                      {hasActiveFilter && (
-                        <Button
-                          type="button"
-                          size="sm"
-                          variant="ghost"
-                          onClick={resetFilters}
-                          className="h-9 rounded-xl px-2.5 text-xs font-bold text-slate-500 hover:text-slate-900 cursor-pointer"
+                      {!selectedClass ? (
+                        <div className="flex min-h-[60px] items-center justify-center gap-2 rounded-2xl border-2 border-dashed border-slate-200 px-4 text-center text-sm font-bold text-slate-400">
+                          <Layers className="h-4 w-4 shrink-0" />
+                          Şube filtresi için yukarıdan bir sınıf seçin
+                        </div>
+                      ) : (selectedClass.branches || []).length > 0 ? (
+                        <div
+                          role="group"
+                          aria-label="Şube seçimi"
+                          className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-5"
                         >
-                          <RotateCcw className="mr-1.5 h-3.5 w-3.5" /> Sıfırla
-                        </Button>
+                          <button
+                            type="button"
+                            onClick={() => setSelectedBranch('all')}
+                            aria-pressed={selectedBranch === 'all'}
+                            className={cn(
+                              'inline-flex min-h-[60px] w-full touch-manipulation items-center justify-center gap-2 rounded-2xl border-2 border-b-4 px-3 text-base font-black transition-all duration-200 active:translate-y-[2px] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400',
+                              selectedBranch === 'all'
+                                ? 'border-transparent border-b-black/20 bg-gradient-to-r from-indigo-600 via-fuchsia-600 to-fuchsia-500 text-white shadow-lg shadow-fuchsia-500/25'
+                                : 'border-slate-200 border-b-slate-300 bg-white text-slate-800 hover:border-fuchsia-300 hover:bg-fuchsia-50/70'
+                            )}
+                          >
+                            <Users className="h-5 w-5" />
+                            Tüm Şubeler
+                          </button>
+
+                          {(selectedClass.branches || []).map((branch) => {
+                            const active = selectedBranch === branch;
+                            return (
+                              <button
+                                key={branch}
+                                type="button"
+                                onClick={() => setSelectedBranch(branch)}
+                                aria-pressed={active}
+                                className={cn(
+                                  'inline-flex min-h-[60px] w-full touch-manipulation items-center justify-center gap-2 rounded-2xl border-2 border-b-4 px-3 text-base font-black transition-all duration-200 active:translate-y-[2px] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400',
+                                  active
+                                    ? 'border-transparent border-b-black/20 bg-gradient-to-r from-indigo-600 via-fuchsia-600 to-fuchsia-500 text-white shadow-lg shadow-fuchsia-500/25'
+                                    : 'border-slate-200 border-b-slate-300 bg-white text-slate-800 hover:border-fuchsia-300 hover:bg-fuchsia-50/70'
+                                )}
+                              >
+                                {active && <Check className="h-5 w-5" />}
+                                {branch} Şubesi
+                              </button>
+                            );
+                          })}
+                        </div>
+                      ) : (
+                        <div className="flex min-h-[60px] items-center justify-center gap-2 rounded-2xl border-2 border-dashed border-emerald-300 bg-emerald-50/60 px-4 text-center text-sm font-bold text-emerald-700">
+                          <Check className="h-4 w-4 shrink-0" /> Bu sınıfta şube ayrımı yok — tüm öğrenciler seçildi
+                        </div>
                       )}
                     </div>
                   </div>
-                )}
-              </div>
+
+                  {/* Gelişmiş filtreler */}
+                  {activeTab === 'manual' && (
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-200/70 pt-3.5">
+                      <div className="flex flex-wrap items-center gap-2">
+                        <span className="flex shrink-0 items-center gap-1.5 text-[10px] font-black uppercase tracking-wider text-slate-500">
+                          <Filter className="h-3.5 w-3.5" /> Tür
+                        </span>
+                        <div className="flex flex-wrap items-center gap-1.5" role="group" aria-label="Ölçek türü">
+                          <button
+                            type="button"
+                            onClick={() => setTypeFilter('all')}
+                            aria-pressed={typeFilter === 'all'}
+                            className={cn(
+                              'inline-flex min-h-[44px] touch-manipulation items-center rounded-xl border px-3.5 text-xs font-bold transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400',
+                              typeFilter === 'all'
+                                ? 'border-indigo-300 bg-indigo-50 text-indigo-700'
+                                : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                            )}
+                          >
+                            Tümü
+                          </button>
+                          {SCALE_TYPES.map((typeKey) => {
+                            const meta = SCALE_TYPE_META[typeKey];
+                            const active = typeFilter === typeKey;
+                            return (
+                              <button
+                                key={typeKey}
+                                type="button"
+                                onClick={() => setTypeFilter(typeKey)}
+                                aria-pressed={active}
+                                className={cn(
+                                  'inline-flex min-h-[44px] touch-manipulation items-center rounded-xl border px-3.5 text-xs font-bold transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400',
+                                  active
+                                    ? meta.activeButtonClass
+                                    : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                                )}
+                              >
+                                {meta.label}
+                              </button>
+                            );
+                          })}
+                        </div>
+                      </div>
+
+                      <div className="flex flex-wrap items-center gap-2">
+                        <button
+                          type="button"
+                          onClick={() => setOnlyPinned((prev) => !prev)}
+                          className={cn(
+                            'inline-flex h-10 touch-manipulation items-center gap-1.5 rounded-xl border px-3 text-xs font-bold transition-all cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400',
+                            onlyPinned
+                              ? 'border-amber-300 bg-amber-50 text-amber-700 shadow-xs'
+                              : 'border-slate-200 bg-white text-slate-600 hover:bg-amber-50/60 hover:text-amber-700'
+                          )}
+                          title="Yalnızca sık kullanılan ölçekleri göster"
+                          aria-pressed={onlyPinned}
+                        >
+                          <Star className={cn('h-3.5 w-3.5', onlyPinned && 'fill-amber-400 text-amber-500')} />
+                          Sık Kullanılan
+                          {stats.pinnedCount > 0 && (
+                            <span className="rounded-md bg-amber-100 px-1.5 text-[10px] font-black text-amber-800">
+                              {stats.pinnedCount}
+                            </span>
+                          )}
+                        </button>
+
+                        <Select value={sortBy} onValueChange={(value) => setSortBy(value as SortOption)}>
+                          <SelectTrigger className="h-10 w-[190px] rounded-xl border-slate-200 bg-white text-xs font-bold text-slate-700">
+                            <ArrowUpDown className="mr-1.5 h-3.5 w-3.5 text-slate-400" />
+                            <SelectValue placeholder="Sıralama" />
+                          </SelectTrigger>
+                          <SelectContent className="rounded-xl border-slate-200 bg-white text-slate-900">
+                            {SORT_OPTIONS.map((option) => (
+                              <SelectItem key={option.value} value={option.value} className="text-xs font-semibold">
+                                {option.label}
+                              </SelectItem>
+                            ))}
+                          </SelectContent>
+                        </Select>
+
+                        <div className="inline-flex items-center gap-0.5 rounded-xl border border-slate-200 bg-white p-1">
+                          <button
+                            type="button"
+                            onClick={() => setViewMode('grid')}
+                            className={cn(
+                              'flex h-8 w-9 touch-manipulation items-center justify-center rounded-lg transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400',
+                              viewMode === 'grid'
+                                ? 'bg-indigo-600 text-white shadow-xs'
+                                : 'text-slate-400 hover:bg-slate-100 hover:text-slate-700'
+                            )}
+                            title="Kart görünümü"
+                            aria-label="Kart görünümü"
+                            aria-pressed={viewMode === 'grid'}
+                          >
+                            <LayoutGrid className="h-4 w-4" />
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => setViewMode('list')}
+                            className={cn(
+                              'flex h-8 w-9 touch-manipulation items-center justify-center rounded-lg transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400',
+                              viewMode === 'list'
+                                ? 'bg-indigo-600 text-white shadow-xs'
+                                : 'text-slate-400 hover:bg-slate-100 hover:text-slate-700'
+                            )}
+                            title="Liste görünümü"
+                            aria-label="Liste görünümü"
+                            aria-pressed={viewMode === 'list'}
+                          >
+                            <List className="h-4 w-4" />
+                          </button>
+                        </div>
+
+                        {hasActiveFilter && (
+                          <Button
+                            type="button"
+                            size="sm"
+                            variant="ghost"
+                            onClick={resetFilters}
+                            className="h-10 rounded-xl px-3 text-xs font-bold text-slate-500 hover:text-slate-900 cursor-pointer"
+                          >
+                            <RotateCcw className="mr-1.5 h-3.5 w-3.5" /> Sıfırla
+                          </Button>
+                        )}
+                      </div>
+                    </div>
+                  )}
+                </div>
+              </section>
             )}
           </CardContent>
         </Card>

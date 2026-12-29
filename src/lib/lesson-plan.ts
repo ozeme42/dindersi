@@ -105,13 +105,18 @@ export function getStepSummary(stepInput: unknown): string {
         case 'objectiveList':
             summary = joinParts(asArray(step.items).map(String));
             break;
-        case 'conceptExplanation':
+        case 'conceptExplanation': {
+            const isKeyConceptsOnly = typeof step.title === 'string'
+                ? !/açıklama|tanım/i.test(step.title)
+                : true;
             summary = joinParts(asArray(step.items).map((item: any) => {
                 const concept = asText(item?.concept) || asText(item?.term);
+                if (isKeyConceptsOnly) return concept;
                 const definition = asText(item?.definition);
                 return concept ? `${concept}: ${definition}` : definition;
             }));
             break;
+        }
         case 'flashcard':
             summary = joinParts(asArray(step.cards).map((card: any) => {
                 const term = asText(card?.term) || asText(card?.front);

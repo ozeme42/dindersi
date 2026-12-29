@@ -8,10 +8,14 @@ const CURRICULUM_DIR = path.join(process.cwd(), 'public', 'curriculum');
 const VERSION_FILE_PATH = path.join(CURRICULUM_DIR, 'version.json');
 const SYNC_COLLECTION = 'system';
 const SYNC_DOC_ID = 'curriculumSync';
+// Tiny companion doc holding only `{ version, updatedAt }` so routine freshness checks
+// do not download the full ~12 KB dirty-map document on every serverless cold start.
+const SYNC_VERSION_DOC_ID = 'curriculumSyncVersion';
 
 // How often a running server instance checks Firestore for new edits.
 // 1 tiny Firestore document read per cooldown window (shared across concurrent requests).
-const FRESH_CHECK_COOLDOWN_MS = 10_000;
+// Teacher saves bypass this via the explicit force path so edits still appear immediately.
+const FRESH_CHECK_COOLDOWN_MS = 5 * 60_000;
 
 export interface DirtySyncInput {
     questions?: string[];
@@ -223,7 +227,14 @@ export async function recordCurriculumUpdate(input: DirtySyncInput): Promise<voi
         addMap('ozetler');
         addMap('yazilacaklar');
 
-        await adminDb.collection(SYNC_COLLECTION).doc(SYNC_DOC_ID).set(payload, { merge: true });
+        const batch = adminDb.batch();
+        batch.set(adminDb.collection(SYNC_COLLECTION).doc(SYNC_DOC_ID), payload, { merge: true });
+        batch.set(
+            adminDb.collection(SYNC_COLLECTION).doc(SYNC_VERSION_DOC_ID),
+            { version: now, updatedAt: payload.updatedAt },
+            { merge: true }
+        );
+        await batch.commit();
     } catch (err) {
         console.warn('recordCurriculumUpdate warning:', err);
     }
@@ -529,13 +540,26 @@ export async function ensureContainerCurriculumFresh(force: boolean = false): Pr
         try {
             const localSyncVersion = await readLocalCurriculumSyncVersion();
             const adminDb = getAdminDb();
-            const snap = await adminDb.collection(SYNC_COLLECTION).doc(SYNC_DOC_ID).get();
+            const versionSnap = await adminDb.collection(SYNC_COLLECTION).doc(SYNC_VERSION_DOC_ID).get();
             lastFreshCheckAt = Date.now();
-            if (!snap.exists) return false;
 
-            const syncDoc = snap.data() as CurriculumSyncDoc;
-            const remoteVersion = typeof syncDoc?.version === 'number' ? syncDoc.version : 0;
+            let remoteVersion = 0;
+            if (versionSnap.exists) {
+                const versionDoc = versionSnap.data() as { version?: number } | undefined;
+                remoteVersion = typeof versionDoc?.version === 'number' ? versionDoc.version : 0;
+            } else {
+                // Backward compatibility before the tiny version doc exists.
+                const legacySnap = await adminDb.collection(SYNC_COLLECTION).doc(SYNC_DOC_ID).get();
+                if (!legacySnap.exists) return false;
+                const legacyDoc = legacySnap.data() as CurriculumSyncDoc;
+                remoteVersion = typeof legacyDoc?.version === 'number' ? legacyDoc.version : 0;
+            }
             if (remoteVersion <= localSyncVersion) return false;
+
+            // Only download the full dirty-map document when there is actually a newer version.
+            const snap = await adminDb.collection(SYNC_COLLECTION).doc(SYNC_DOC_ID).get();
+            if (!snap.exists) return false;
+            const syncDoc = snap.data() as CurriculumSyncDoc;
 
             appliedChanges = await syncDirtyTopicItemsFromFirestore(adminDb, syncDoc, localSyncVersion);
             await bumpCurriculumFileVersion(undefined, { syncVersion: remoteVersion });

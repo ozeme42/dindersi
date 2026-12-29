@@ -71,10 +71,10 @@ function PinButton({
       aria-label={isPinned ? `${scaleName} ölçeğini sık kullanılanlardan çıkar` : `${scaleName} ölçeğini sık kullanılanlara ekle`}
       aria-pressed={isPinned}
       className={cn(
-        'inline-flex h-8 w-8 items-center justify-center rounded-xl border transition-all cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400',
+        'inline-flex h-10 w-10 touch-manipulation items-center justify-center rounded-xl border transition-all active:scale-95 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400',
         isPinned
           ? 'border-amber-300 bg-amber-50 text-amber-500 shadow-xs'
-          : 'border-transparent bg-transparent text-slate-300 hover:border-amber-200 hover:bg-amber-50 hover:text-amber-500'
+          : 'border-slate-200 bg-white text-slate-400 hover:border-amber-200 hover:bg-amber-50 hover:text-amber-500'
       )}
     >
       <Star className={cn('h-4 w-4', isPinned && 'fill-amber-400')} />
@@ -96,7 +96,7 @@ function DeleteScaleDialog({
           type="button"
           size="icon"
           variant="ghost"
-          className="h-9 w-9 text-slate-400 hover:text-rose-600 hover:bg-rose-50 rounded-xl cursor-pointer"
+          className="h-10 w-10 touch-manipulation text-slate-400 hover:text-rose-600 hover:bg-rose-50 rounded-xl cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-rose-300"
           title="Ölçeği Sil"
           aria-label={`${scale.name} ölçeğini sil`}
         >
@@ -179,17 +179,25 @@ export function ScaleGridCard({
   return (
     <Card
       className={cn(
-        'group relative flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg',
+        'group relative flex flex-col overflow-hidden rounded-3xl bg-white shadow-[0_10px_28px_-20px_rgba(15,23,42,0.4)] transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_22px_45px_-22px_rgba(79,70,229,0.45)]',
         isPinned
           ? 'border-amber-300 ring-1 ring-amber-200/80'
-          : 'border-slate-200 hover:border-indigo-300'
+          : 'border-slate-200/80 hover:border-indigo-200'
       )}
     >
       <div className={cn('h-1.5 w-full bg-gradient-to-r', meta.gradientClass)} />
 
       <CardHeader className="space-y-3 p-4 pb-3">
         <div className="flex items-start justify-between gap-2">
-          <div className="flex flex-wrap items-center gap-1.5">
+          <span
+            className={cn(
+              'flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br text-white shadow-lg ring-1 ring-white/25 transition-transform duration-200 group-hover:scale-105',
+              meta.gradientClass
+            )}
+          >
+            <ScaleTypeIcon type={scale.type} className="h-5 w-5" />
+          </span>
+          <div className="flex min-w-0 flex-1 flex-wrap items-center gap-1.5">
             <Badge variant="outline" className={cn('rounded-lg text-[11px] font-bold', meta.badgeClass)}>
               {meta.label}
             </Badge>
@@ -212,7 +220,7 @@ export function ScaleGridCard({
 
         <div className="space-y-1">
           <h3
-            className="line-clamp-2 text-[15px] font-black leading-snug text-slate-900 transition-colors group-hover:text-indigo-700"
+            className="line-clamp-2 text-base font-black leading-snug text-slate-900 transition-colors group-hover:text-indigo-700"
             title={parsed.baseName}
           >
             {parsed.baseName}
@@ -242,7 +250,7 @@ export function ScaleGridCard({
         <Button
           asChild
           size="sm"
-          className="h-9 flex-1 rounded-xl bg-indigo-600 text-xs font-bold text-white shadow-xs hover:bg-indigo-500"
+          className="h-10 flex-1 touch-manipulation rounded-xl bg-gradient-to-r from-indigo-600 via-violet-600 to-fuchsia-600 text-xs font-bold text-white shadow-sm hover:brightness-105 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
         >
           <Link href={`/teacher/scales/${scale.id}?type=manual`}>
             Değerlendir <ChevronRight className="ml-1 h-3.5 w-3.5" />
@@ -254,7 +262,7 @@ export function ScaleGridCard({
           size="icon"
           variant="outline"
           onClick={() => onEdit(scale)}
-          className="h-9 w-9 rounded-xl border-slate-200 bg-white text-slate-600 hover:border-indigo-300 hover:text-indigo-700 cursor-pointer"
+          className="h-10 w-10 touch-manipulation rounded-xl border-slate-200 bg-white text-slate-600 hover:border-indigo-300 hover:text-indigo-700 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-indigo-300"
           title="Ölçeği ve Kriterleri Düzenle"
           aria-label={`${scale.name} ölçeğini düzenle`}
         >
@@ -266,7 +274,7 @@ export function ScaleGridCard({
           size="icon"
           variant="outline"
           onClick={() => onDuplicate(scale)}
-          className="h-9 w-9 rounded-xl border-slate-200 bg-white text-slate-600 hover:border-emerald-300 hover:text-emerald-700 cursor-pointer"
+          className="h-10 w-10 touch-manipulation rounded-xl border-slate-200 bg-white text-slate-600 hover:border-emerald-300 hover:text-emerald-700 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-emerald-300"
           title="Başka Şubelere Kopyala"
           aria-label={`${scale.name} ölçeğini başka şubelere kopyala`}
         >
@@ -295,13 +303,18 @@ export function ScaleListRow({
   return (
     <div
       className={cn(
-        'group relative flex flex-col gap-3 rounded-2xl border bg-white p-3.5 shadow-sm transition-all hover:shadow-md sm:flex-row sm:items-center sm:p-4',
+        'group relative flex flex-col gap-3 rounded-3xl border bg-white p-3.5 shadow-[0_10px_28px_-20px_rgba(15,23,42,0.4)] transition-all hover:-translate-y-0.5 hover:shadow-[0_22px_45px_-22px_rgba(79,70,229,0.45)] sm:flex-row sm:items-center sm:p-4',
         isPinned
           ? 'border-amber-300 ring-1 ring-amber-200/70'
-          : 'border-slate-200 hover:border-indigo-300'
+          : 'border-slate-200/80 hover:border-indigo-200'
       )}
     >
-      <div className={cn('flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border', meta.iconBoxClass)}>
+      <div
+        className={cn(
+          'flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br text-white shadow-lg ring-1 ring-white/25',
+          meta.gradientClass
+        )}
+      >
         <ScaleTypeIcon type={scale.type} className="h-5 w-5" />
       </div>
 
@@ -353,7 +366,7 @@ export function ScaleListRow({
         <Button
           asChild
           size="sm"
-          className="h-9 rounded-xl bg-indigo-600 px-3.5 text-xs font-bold text-white hover:bg-indigo-500"
+          className="h-10 touch-manipulation rounded-xl bg-gradient-to-r from-indigo-600 via-violet-600 to-fuchsia-600 px-3.5 text-xs font-bold text-white hover:brightness-105 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
         >
           <Link href={`/teacher/scales/${scale.id}?type=manual`}>
             Değerlendir <ChevronRight className="ml-1 h-3.5 w-3.5" />
@@ -364,7 +377,7 @@ export function ScaleListRow({
           size="icon"
           variant="outline"
           onClick={() => onEdit(scale)}
-          className="h-9 w-9 rounded-xl border-slate-200 bg-white text-slate-600 hover:border-indigo-300 hover:text-indigo-700 cursor-pointer"
+          className="h-10 w-10 touch-manipulation rounded-xl border-slate-200 bg-white text-slate-600 hover:border-indigo-300 hover:text-indigo-700 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-indigo-300"
           title="Ölçeği ve Kriterleri Düzenle"
           aria-label={`${scale.name} ölçeğini düzenle`}
         >
@@ -375,7 +388,7 @@ export function ScaleListRow({
           size="icon"
           variant="outline"
           onClick={() => onDuplicate(scale)}
-          className="h-9 w-9 rounded-xl border-slate-200 bg-white text-slate-600 hover:border-emerald-300 hover:text-emerald-700 cursor-pointer"
+          className="h-10 w-10 touch-manipulation rounded-xl border-slate-200 bg-white text-slate-600 hover:border-emerald-300 hover:text-emerald-700 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-emerald-300"
           title="Başka Şubelere Kopyala"
           aria-label={`${scale.name} ölçeğini başka şubelere kopyala`}
         >

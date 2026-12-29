@@ -62,10 +62,22 @@ const nextConfig: NextConfig = {
     "https://9000-firebase-degerleroyunu-1767537398519.cluster-6frnii43o5blcu522sivebzpii.cloudworkstations.dev"
   ],
   async redirects() {
+    const storageBucket = (process.env.NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET || 'tamuyum.firebasestorage.app').trim();
+    const storageBase = `https://storage.googleapis.com/${storageBucket}`;
     return [
       {
         source: '/student/soru-bankasi/coz',
         destination: '/student/soru-bankasi',
+        permanent: false,
+      },
+      {
+        source: '/uploads/pdfs/:path*',
+        destination: `${storageBase}/uploads/pdfs/:path*`,
+        permanent: false,
+      },
+      {
+        source: '/dindersiatolyesi.apk',
+        destination: `${storageBase}/downloads/dindersiatolyesi.apk`,
         permanent: false,
       },
     ];

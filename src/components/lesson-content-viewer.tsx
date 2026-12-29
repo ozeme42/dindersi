@@ -38,6 +38,7 @@ import {
     isEditorialPresentationTheme,
     isLightPresentationTheme,
     type PresentationThemeId,
+    type SlideLayoutMode,
 } from "@/lib/presentation-themes";
 import {
     LESSON_REWARDS,
@@ -81,6 +82,7 @@ export type LessonContentViewerProps = {
     presentationTheme?: PresentationThemeId;
     presentationFont?: 'sketchnote' | 'outfit' | 'poppins' | 'jakarta' | 'playfair';
     isAutoReadEnabled?: boolean;
+    slideLayoutMode?: SlideLayoutMode;
 };
 
 const useTeacherMode = () => {
@@ -169,7 +171,8 @@ export function LessonContentViewer({
     isPerfMode = (animationSpeed === 'off'),
     presentationTheme = 'editorial-gold',
     presentationFont = 'jakarta',
-    isAutoReadEnabled = false
+    isAutoReadEnabled = false,
+    slideLayoutMode = 'auto'
 }: LessonContentViewerProps) {
     const { user } = useAuth();
     const authIsTeacher = useTeacherMode();
@@ -1329,6 +1332,7 @@ export function LessonContentViewer({
                     presentationTheme={presentationTheme}
                     presentationFont={presentationFont}
                     isAutoReadEnabled={isAutoReadEnabled}
+                    slideLayoutMode={slideLayoutMode}
                     onStepCompleted={handleStepCompleted}
                     onJumpToStep={isTeacher ? (stepIdx: number) => {
                         setDirection(stepIdx > currentStepIndex ? 1 : -1);

@@ -1,12 +1,12 @@
 'use client';
 
-import { useState, useEffect, useCallback, useMemo, useRef } from 'react';
+import { useState, useEffect, useCallback, useMemo, useRef, type ReactNode } from 'react';
 import { useParams, useRouter, useSearchParams } from 'next/navigation';
 import { getUnitScaleDetails, saveScaleEntries, getScaleDetails, updateScaleColumns } from './actions';
 import { createExam } from '@/app/teacher/exams/actions';
 import { getQuestionsFromBank } from '@/lib/quiz-actions';
 import type { Course, Unit, UserProfile, ScaleEntry, EvaluationScale, EvaluationScaleColumn } from "@/lib/types";
-import { Loader2, ArrowLeft, Plus, Minus, Save, TrendingUp, Check, X, ChevronsUpDown, ClipboardList, Settings, PlusCircle, Trash2, Calendar as CalendarIcon, Send, Clock, Hash, CalendarPlus, CalendarDays, History, Layers, ChevronUp, ChevronDown, Palette, Maximize2, Minimize2, Printer, ListPlus, Sparkles, BookOpen, Shuffle, ChevronLeft, ChevronRight, LayoutGrid, RotateCcw, Volume2, VolumeX, Search, Award, CheckCircle2, XCircle, Users, Scale as ScaleIcon } from 'lucide-react';
+import { Loader2, ArrowLeft, Plus, Minus, Save, TrendingUp, Check, X, ChevronsUpDown, ClipboardList, Settings, PlusCircle, Trash2, Calendar as CalendarIcon, Send, Clock, Hash, CalendarPlus, CalendarDays, History, Layers, ChevronUp, ChevronDown, Palette, Maximize2, Minimize2, Printer, ListPlus, Sparkles, BookOpen, Shuffle, ChevronLeft, ChevronRight, LayoutGrid, RotateCcw, Volume2, VolumeX, Search, Award, CheckCircle2, XCircle, Users, GraduationCap, ListChecks, Scale as ScaleIcon } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -35,18 +35,27 @@ import { tr } from 'date-fns/locale';
 import { useAuth } from '@/context/auth-context';
 import { TeacherShell } from '@/components/teacher-shell';
 import { LiveReadingTestDialog, isArabicText } from './components/live-reading-test-dialog';
+import { SCALE_TYPE_META, parseScaleNameParts } from '../scale-utils';
 
 const StatusButton = ({ status, onClick }: { status: '+' | '-' | 'o' | null, onClick: () => void }) => {
     const statusMap = {
-        '+': { icon: Check, color: 'bg-emerald-600 hover:bg-emerald-500 text-white', text: '✓' },
-        '-': { icon: X, color: 'bg-rose-600 hover:bg-rose-500 text-white', text: '✗' },
-        'o': { icon: ClipboardList, color: 'bg-amber-500 hover:bg-amber-400 text-white', text: 'O' },
+        '+': { icon: Check, color: 'border-transparent bg-gradient-to-br from-emerald-500 to-teal-600 text-white shadow-md shadow-emerald-500/25', text: '✓' },
+        '-': { icon: X, color: 'border-transparent bg-gradient-to-br from-rose-500 to-red-600 text-white shadow-md shadow-rose-500/25', text: '✗' },
+        'o': { icon: ClipboardList, color: 'border-transparent bg-gradient-to-br from-amber-400 to-orange-500 text-white shadow-md shadow-amber-500/25', text: 'O' },
     };
 
     if (!status) {
         return (
             <>
-                <Button size="icon" variant="ghost" className="h-10 w-10 border border-slate-200 bg-white text-slate-400 hover:bg-slate-100 hover:text-slate-700 print-hide" onClick={onClick}>
+                <Button
+                    type="button"
+                    size="icon"
+                    variant="outline"
+                    title="Durumu değiştir (Boş → Artı → Eksi → Yarım → Boş)"
+                    aria-label="Durumu değiştir"
+                    className="h-11 w-11 touch-manipulation rounded-xl border-slate-200 bg-white text-slate-400 transition-all hover:border-emerald-300 hover:bg-emerald-50 hover:text-emerald-600 active:scale-95 print-hide focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
+                    onClick={onClick}
+                >
                     <ChevronsUpDown className="h-5 w-5" />
                 </Button>
                 <span className="print-show">-</span>
@@ -58,12 +67,51 @@ const StatusButton = ({ status, onClick }: { status: '+' | '-' | 'o' | null, onC
     
     return (
         <>
-            <Button size="icon" variant="default" className={cn("h-10 w-10 shadow-sm print-hide", statusMap[status].color)} onClick={onClick}>
-                <Icon className="h-6 w-6" />
+            <Button
+                type="button"
+                size="icon"
+                variant="default"
+                title="Durumu değiştir (Boş → Artı → Eksi → Yarım → Boş)"
+                aria-label={`Durumu değiştir: ${status === '+' ? 'Başarılı' : status === '-' ? 'Başarısız' : 'Yarım'}`}
+                className={cn("h-11 w-11 touch-manipulation rounded-xl border transition-all active:scale-95 print-hide focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400", statusMap[status].color)}
+                onClick={onClick}
+            >
+                <Icon className="h-5 w-5" />
             </Button>
             <span className="print-show font-bold">{statusMap[status].text}</span>
         </>
     )
+}
+
+function DetailStat({
+    icon,
+    label,
+    value,
+    hint,
+    iconClass,
+    valueClass,
+}: {
+    icon: ReactNode;
+    label: string;
+    value: ReactNode;
+    hint: string;
+    iconClass: string;
+    valueClass?: string;
+}) {
+    return (
+        <div className="flex min-w-0 flex-col gap-2.5 rounded-2xl border border-white/80 bg-white/80 p-3.5 shadow-sm backdrop-blur-sm">
+            <div className="flex items-start justify-between gap-2">
+                <p className="text-[10px] font-black uppercase tracking-[0.12em] text-slate-500">{label}</p>
+                <span className={cn('flex h-8 w-8 shrink-0 items-center justify-center rounded-xl border', iconClass)}>
+                    {icon}
+                </span>
+            </div>
+            <div>
+                <p className={cn('text-2xl font-black leading-none tracking-tight text-slate-900', valueClass)}>{value}</p>
+                <p className="mt-1.5 truncate text-[11px] font-semibold text-slate-500">{hint}</p>
+            </div>
+        </div>
+    );
 }
 
 function ColumnEditorDialog({
@@ -138,17 +186,26 @@ function ColumnEditorDialog({
 
     return (
         <Dialog open={isOpen} onOpenChange={onOpenChange}>
-            <DialogContent className="max-w-xl bg-white border-slate-200 text-slate-900">
+            <DialogContent className="max-w-xl overflow-hidden rounded-3xl border-slate-200 bg-white p-5 text-slate-900 shadow-2xl">
+                <span aria-hidden className="absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-indigo-500 via-violet-500 to-fuchsia-500" />
                 <DialogHeader>
-                    <div className="flex items-center justify-between pr-6">
-                        <DialogTitle className="text-xl font-bold">Sütunları (Kriterleri) Düzenle</DialogTitle>
-                        <Badge variant="outline" className="bg-indigo-50 text-indigo-700 border-indigo-200 text-xs">
+                    <div className="flex items-center justify-between gap-2 pr-6">
+                        <div className="flex items-center gap-2.5">
+                            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-indigo-500 to-violet-600 text-white shadow-md">
+                                <Settings className="h-5 w-5" />
+                            </span>
+                            <div>
+                                <DialogTitle className="text-lg font-black text-slate-900">Sütunları (Kriterleri) Düzenle</DialogTitle>
+                                <p className="text-[11px] font-semibold text-slate-500">Kriter adlarını değiştirin, sırasını veya sayısını düzenleyin.</p>
+                            </div>
+                        </div>
+                        <Badge variant="outline" className="shrink-0 rounded-lg border-indigo-200 bg-indigo-50 text-xs font-black text-indigo-700">
                             {localColumns.length} Kriter
                         </Badge>
                     </div>
                 </DialogHeader>
 
-                <div className="py-2 space-y-4 max-h-[65vh] overflow-y-auto pr-1">
+                <div className="max-h-[65vh] space-y-4 overflow-y-auto py-2 pr-1">
                     <div className="flex flex-wrap items-center justify-between gap-2">
                         <div className="flex items-center gap-2">
                             <Button 
@@ -156,7 +213,7 @@ function ColumnEditorDialog({
                                 variant="outline" 
                                 onClick={() => setIsBulkOpen(prev => !prev)} 
                                 className={cn(
-                                    "h-8 text-xs font-bold transition-all",
+                                    "h-9 rounded-xl text-xs font-bold transition-all cursor-pointer",
                                     isBulkOpen 
                                         ? "bg-emerald-600 text-white border-emerald-500" 
                                         : "border-emerald-200 text-emerald-700 bg-emerald-50/70 hover:bg-emerald-100"
@@ -165,7 +222,7 @@ function ColumnEditorDialog({
                                 <ListPlus className="w-3.5 h-3.5 mr-1.5" /> 
                                 {isBulkOpen ? "Paneli Kapat" : "Toplu Kriter Ekle"}
                             </Button>
-                            <Button variant="outline" size="sm" onClick={handleAddColumn} className="border-indigo-200 bg-indigo-50/70 text-indigo-700 hover:bg-indigo-100 h-8 text-xs font-bold">
+                            <Button variant="outline" size="sm" onClick={handleAddColumn} className="h-9 rounded-xl border-indigo-200 bg-indigo-50/70 text-xs font-bold text-indigo-700 hover:bg-indigo-100 cursor-pointer">
                                 <PlusCircle className="mr-1.5 h-3.5 w-3.5"/> Tek Sütun
                             </Button>
                         </div>
@@ -175,7 +232,7 @@ function ColumnEditorDialog({
                                 size="sm" 
                                 variant="ghost" 
                                 onClick={() => setLocalColumns([])} 
-                                className="h-8 text-xs text-slate-500 hover:text-rose-600 hover:bg-rose-50"
+                                className="h-9 rounded-xl text-xs font-bold text-slate-500 hover:bg-rose-50 hover:text-rose-600 cursor-pointer"
                             >
                                 <Trash2 className="w-3.5 h-3.5 mr-1" /> Tümünü Temizle
                             </Button>
@@ -244,14 +301,15 @@ function ColumnEditorDialog({
 
                     <div className="space-y-2">
                         {localColumns.map((col, idx) => (
-                            <div key={col.id} className="flex items-center gap-2 bg-slate-50 p-2 rounded-lg border border-slate-200 hover:border-indigo-300 transition-all group">
-                                <div className="flex flex-col -space-y-1 shrink-0">
+                            <div key={col.id} className="group flex items-center gap-2 rounded-xl border border-slate-200 bg-slate-50 p-2.5 transition-all hover:border-indigo-300 hover:bg-white">
+                                <div className="flex shrink-0 flex-col -space-y-1">
                                     <button
                                         type="button"
                                         onClick={() => handleMoveColumn(idx, 'up')}
                                         disabled={idx === 0}
-                                        className="p-1 text-slate-500 hover:text-slate-900 disabled:opacity-20 cursor-pointer disabled:cursor-not-allowed transition-colors"
+                                        className="flex h-5 w-6 touch-manipulation items-center justify-center rounded text-slate-500 transition-colors hover:bg-slate-200 hover:text-slate-900 disabled:cursor-not-allowed disabled:opacity-20 cursor-pointer"
                                         title="Yukarı Taşı"
+                                        aria-label="Yukarı taşı"
                                     >
                                         <ChevronUp className="w-3.5 h-3.5" />
                                     </button>
@@ -259,21 +317,22 @@ function ColumnEditorDialog({
                                         type="button"
                                         onClick={() => handleMoveColumn(idx, 'down')}
                                         disabled={idx === localColumns.length - 1}
-                                        className="p-1 text-slate-500 hover:text-slate-900 disabled:opacity-20 cursor-pointer disabled:cursor-not-allowed transition-colors"
+                                        className="flex h-5 w-6 touch-manipulation items-center justify-center rounded text-slate-500 transition-colors hover:bg-slate-200 hover:text-slate-900 disabled:cursor-not-allowed disabled:opacity-20 cursor-pointer"
                                         title="Aşağı Taşı"
+                                        aria-label="Aşağı taşı"
                                     >
                                         <ChevronDown className="w-3.5 h-3.5" />
                                     </button>
                                 </div>
-                                <div className="bg-white border border-slate-200 w-6 h-6 rounded flex items-center justify-center text-[10px] font-bold text-slate-600 shrink-0">
+                                <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-indigo-100 bg-white text-[11px] font-black text-indigo-700">
                                     {idx + 1}
                                 </div>
                                 <Input 
                                     value={col.name} 
                                     onChange={(e) => handleColumnNameChange(col.id, e.target.value)} 
-                                    className="bg-white border-slate-200 text-slate-900 h-9 text-sm flex-1 min-w-0"
+                                    className="h-10 min-w-0 flex-1 rounded-lg border-slate-200 bg-white text-sm font-semibold text-slate-900 focus-visible:ring-2 focus-visible:ring-indigo-200"
                                 />
-                                <Button size="icon" variant="ghost" onClick={() => handleRemoveColumn(col.id)} className="text-slate-400 hover:text-rose-600 shrink-0 h-8 w-8">
+                                <Button size="icon" variant="ghost" onClick={() => handleRemoveColumn(col.id)} aria-label="Sütunu sil" className="h-9 w-9 shrink-0 rounded-lg text-slate-400 hover:bg-rose-50 hover:text-rose-600 cursor-pointer">
                                     <Trash2 className="h-4 w-4 text-rose-500"/>
                                 </Button>
                             </div>
@@ -282,8 +341,8 @@ function ColumnEditorDialog({
                 </div>
 
                 <DialogFooter className="border-t border-slate-200 pt-4">
-                    <DialogClose asChild><Button variant="outline" className="text-slate-700">İptal</Button></DialogClose>
-                    <Button onClick={() => onSave(localColumns)} disabled={isSaving} className="bg-emerald-600 hover:bg-emerald-500 text-white shadow-sm">
+                    <DialogClose asChild><Button variant="outline" className="h-10 rounded-xl text-slate-700 cursor-pointer">İptal</Button></DialogClose>
+                    <Button onClick={() => onSave(localColumns)} disabled={isSaving} className="h-10 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 text-white shadow-md hover:brightness-105 cursor-pointer">
                         {isSaving ? <Loader2 className="h-4 w-4 animate-spin mr-2"/> : null}
                         Kaydet
                     </Button>
@@ -759,6 +818,22 @@ export default function ScaleDetailPage() {
         : (course?.title || 'Özel Ölçek');
 
     const criteriaCount = (scale.type === 'checklist' || scale.type === 'points') ? (scale.columns?.length || 0) : 2;
+    const meta = SCALE_TYPE_META[scale.type] || SCALE_TYPE_META.checklist;
+    const parsedName = parseScaleNameParts(scale.name);
+    const gradedCount = students.filter(s => calculateStudentAverage(s.uid) !== null).length;
+    const completionPct = students.length > 0 ? Math.round((gradedCount / students.length) * 100) : 0;
+    const filteredSessionCount = filteredStudents.filter(s => {
+        const d = getStudentDataAtSession(s.uid);
+        if (!d) return false;
+        if (scale.type === 'points') {
+            return Object.values(d.values || {}).some(v => v !== undefined && v !== null && v !== 0);
+        }
+        if (scale.type === 'checklist') {
+            return Object.values(d.statuses || {}).some(v => v !== null && v !== undefined);
+        }
+        return ((d.plus || 0) + (d.minus || 0)) > 0;
+    }).length;
+    const scoreUnit = scale.type !== 'points' ? '%' : '';
     const isVeryDensePrint = criteriaCount > 16;
     const isMediumDensePrint = criteriaCount > 8 && criteriaCount <= 16;
     const printFontPt = isVeryDensePrint ? '6.5pt' : isMediumDensePrint ? '8pt' : '9.5pt';
@@ -779,23 +854,39 @@ export default function ScaleDetailPage() {
             rightActions={
                 <div className="flex flex-wrap items-center gap-2 print-hide">
                     {isDirty && (
-                        <Badge variant="outline" className="bg-amber-50 text-amber-700 border-amber-300">
+                        <Badge variant="outline" className="rounded-xl border-amber-300 bg-amber-50 px-3 py-1.5 text-xs font-black text-amber-700">
+                            <span className="mr-1.5 inline-block h-2 w-2 rounded-full bg-amber-500" />
                             Kaydedilmemiş değişiklik var
                         </Badge>
                     )}
                     {type === 'unit' && (
-                        <Button variant="outline" size="sm" onClick={() => setIsAssignDialogOpen(true)} className="bg-indigo-600 hover:bg-indigo-500 text-white border-indigo-600">
+                        <Button
+                            variant="outline"
+                            size="sm"
+                            onClick={() => setIsAssignDialogOpen(true)}
+                            className="h-10 touch-manipulation rounded-xl bg-gradient-to-r from-indigo-600 via-violet-600 to-fuchsia-600 text-white font-bold shadow-md shadow-indigo-500/20 hover:brightness-105 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
+                        >
                             <Send className="mr-1.5 h-4 w-4" /> Ödev Ata
                         </Button>
                     )}
                     
                     {(scale.type === 'checklist' || scale.type === 'points' || scale.type === 'tally') && type !== 'unit' && (
-                        <Button variant="outline" size="sm" onClick={() => setIsColumnEditorOpen(true)} className="border-slate-200 text-slate-700 hover:bg-slate-100 bg-white">
-                            <Settings className="mr-1.5 h-4 w-4" /> Sütunlar
+                        <Button
+                            variant="outline"
+                            size="sm"
+                            onClick={() => setIsColumnEditorOpen(true)}
+                            className="h-10 touch-manipulation rounded-xl border-slate-200 bg-white font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
+                        >
+                            <Settings className="mr-1.5 h-4 w-4 text-indigo-600" /> Sütunlar
                         </Button>
                     )}
                     
-                    <Button variant="outline" onClick={printPage} size="sm" className="border-indigo-200 text-indigo-700 hover:bg-indigo-50 bg-white">
+                    <Button
+                        variant="outline"
+                        onClick={printPage}
+                        size="sm"
+                        className="h-10 touch-manipulation rounded-xl border-indigo-200 bg-white font-semibold text-indigo-700 hover:bg-indigo-50 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
+                    >
                         <Printer className="mr-1.5 h-4 w-4" /> Yazdır
                     </Button>
 
@@ -803,13 +894,18 @@ export default function ScaleDetailPage() {
                         <Button 
                             onClick={() => setIsLiveTestOpen(true)} 
                             size="sm" 
-                            className="bg-teal-600 hover:bg-teal-500 text-white font-bold shadow-sm"
+                            className="h-10 touch-manipulation rounded-xl bg-gradient-to-r from-teal-500 to-emerald-600 font-bold text-white shadow-md shadow-teal-500/20 hover:brightness-105 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
                         >
                             <Sparkles className="mr-1.5 h-4 w-4" /> Canlı Test Modu
                         </Button>
                     )}
 
-                    <Button onClick={handleSave} disabled={isSaving} size="sm" className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold shadow-sm">
+                    <Button
+                        onClick={handleSave}
+                        disabled={isSaving}
+                        size="sm"
+                        className="h-10 touch-manipulation rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 font-bold text-white shadow-md shadow-emerald-500/20 hover:brightness-105 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
+                    >
                         {isSaving ? <Loader2 className="mr-1.5 h-4 w-4 animate-spin"/> : <Save className="mr-1.5 h-4 w-4" />}
                         Kaydet
                     </Button>
@@ -898,86 +994,301 @@ export default function ScaleDetailPage() {
                 .print-show { display: none; }
             `}</style>
 
-            <div className="space-y-6">
-                {/* Özet & Oturum Kartları */}
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-6 print-hide">
-                    <Card className="md:col-span-2 bg-white/95 border-slate-200 shadow-sm overflow-hidden">
-                        <CardHeader className="pb-4 space-y-3">
-                            <div className="flex flex-wrap items-center justify-between gap-3">
-                                <div className="flex items-center gap-3 flex-wrap">
-                                    <Badge className="bg-indigo-50 text-indigo-700 border border-indigo-200 hover:bg-indigo-100">
-                                        {scale.type === 'tally' ? 'Çetele' : scale.type === 'checklist' ? 'Kontrol Listesi' : 'Puanlı Ölçek'}
+            <div className="space-y-5">
+                {/* HERO & ÖZET PANOSU */}
+                <section className="relative overflow-hidden rounded-3xl border border-indigo-200/70 bg-gradient-to-br from-white via-indigo-50/50 to-fuchsia-50/60 p-4 shadow-[0_18px_45px_-28px_rgba(79,70,229,0.5)] sm:p-5 print-hide">
+                    <span
+                        aria-hidden
+                        className={cn('pointer-events-none absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r', meta.gradientClass)}
+                    />
+                    <div
+                        aria-hidden
+                        className="pointer-events-none absolute -right-16 -top-20 h-56 w-56 rounded-full bg-indigo-200/30 blur-3xl"
+                    />
+
+                    <div className="relative flex flex-wrap items-start justify-between gap-4">
+                        <div className="flex min-w-0 items-start gap-3 sm:gap-4">
+                            <span
+                                className={cn(
+                                    'flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br text-white shadow-xl ring-1 ring-white/30',
+                                    meta.gradientClass
+                                )}
+                            >
+                                <ScaleIcon className="h-7 w-7" />
+                            </span>
+                            <div className="min-w-0 space-y-2">
+                                <div className="flex flex-wrap items-center gap-1.5">
+                                    <Badge variant="outline" className={cn('rounded-lg text-[11px] font-black', meta.badgeClass)}>
+                                        {meta.label}
                                     </Badge>
-                                    {classOverallAverage !== null && (
-                                        <span className="flex items-center gap-2 text-sm text-slate-700">
-                                            <TrendingUp className="h-4 w-4 text-emerald-600"/>
-                                            Sınıf Ortalaması:
-                                            <Badge className={cn("font-bold", getScoreColorClass(classOverallAverage))}>
-                                                {classOverallAverage}{scale.type !== 'points' ? '%' : ''}
-                                            </Badge>
-                                        </span>
+                                    {parsedName.classBranch && (
+                                        <Badge
+                                            variant="outline"
+                                            className="gap-1 rounded-lg border-indigo-200 bg-indigo-50 text-[11px] font-black text-indigo-700"
+                                        >
+                                            <GraduationCap className="h-3 w-3" /> {parsedName.classBranch}
+                                        </Badge>
+                                    )}
+                                    {course?.title && (
+                                        <Badge
+                                            variant="outline"
+                                            className="gap-1 rounded-lg border-slate-200 bg-white/80 text-[11px] font-bold text-slate-600"
+                                        >
+                                            <BookOpen className="h-3 w-3" /> {course.title}
+                                        </Badge>
                                     )}
                                 </div>
-                                <div className="relative w-full sm:w-64">
-                                    <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400" />
+                                <h2 className="font-headline text-xl font-black leading-tight tracking-tight text-slate-900 sm:text-2xl">
+                                    {scaleTitleClean}
+                                </h2>
+                                <p className="text-xs font-semibold text-slate-500 sm:text-sm">{scaleSubtitle}</p>
+                            </div>
+                        </div>
+
+                        <div
+                            aria-live="polite"
+                            className={cn(
+                                'inline-flex min-h-[44px] max-w-full items-center gap-2 rounded-2xl border px-3.5 text-xs font-extrabold shadow-sm',
+                                isDirty
+                                    ? 'border-amber-300 bg-amber-50 text-amber-800'
+                                    : 'border-emerald-200 bg-emerald-50 text-emerald-700'
+                            )}
+                        >
+                            <span
+                                className={cn(
+                                    'h-2.5 w-2.5 shrink-0 rounded-full',
+                                    isDirty ? 'bg-amber-500' : 'bg-emerald-500'
+                                )}
+                            />
+                            <span className="truncate">
+                                {isDirty ? 'Kaydedilmemiş değişiklik var' : 'Tüm değişiklikler kaydedildi'}
+                            </span>
+                        </div>
+                    </div>
+
+                    <div className="relative mt-4 grid grid-cols-2 gap-2.5 lg:grid-cols-4">
+                        <DetailStat
+                            icon={<Users className="h-4 w-4" />}
+                            label="Öğrenci"
+                            value={students.length}
+                            hint={
+                                studentSearch.trim()
+                                    ? `${filteredStudents.length} öğrenci eşleşiyor`
+                                    : `${gradedCount} öğrenci değerlendirildi`
+                            }
+                            iconClass="border-indigo-200 bg-indigo-50 text-indigo-700"
+                        />
+                        <DetailStat
+                            icon={<ListChecks className="h-4 w-4" />}
+                            label="Kriter"
+                            value={criteriaCount}
+                            hint={
+                                scale.type === 'tally'
+                                    ? 'Artı / Eksi sayacı'
+                                    : scale.type === 'points'
+                                        ? 'Puan sütunu'
+                                        : 'Kontrol kriteri'
+                            }
+                            iconClass="border-violet-200 bg-violet-50 text-violet-700"
+                        />
+                        <DetailStat
+                            icon={<TrendingUp className="h-4 w-4" />}
+                            label="Sınıf Ortalaması"
+                            value={
+                                classOverallAverage !== null
+                                    ? `${classOverallAverage}${scoreUnit}`
+                                    : '—'
+                            }
+                            hint={
+                                classOverallAverage !== null
+                                    ? 'Tüm oturumların ortalaması'
+                                    : 'Henüz değerlendirme yok'
+                            }
+                            iconClass="border-emerald-200 bg-emerald-50 text-emerald-700"
+                            valueClass={
+                                classOverallAverage === null
+                                    ? 'text-slate-400'
+                                    : classOverallAverage >= 85
+                                        ? 'text-emerald-600'
+                                        : classOverallAverage >= 70
+                                            ? 'text-amber-600'
+                                            : classOverallAverage >= 50
+                                                ? 'text-orange-600'
+                                                : 'text-rose-600'
+                            }
+                        />
+                        <DetailStat
+                            icon={<CheckCircle2 className="h-4 w-4" />}
+                            label="Tamamlanma"
+                            value={`${completionPct}%`}
+                            hint={`${gradedCount} / ${students.length} öğrenci`}
+                            iconClass="border-amber-200 bg-amber-50 text-amber-700"
+                        />
+                    </div>
+                </section>
+
+                {/* ARAMA & OTURUM PANELİ */}
+                <div className="grid grid-cols-1 gap-4 lg:grid-cols-3 print-hide">
+                    <Card className="overflow-hidden rounded-3xl border-slate-200/80 bg-white shadow-sm lg:col-span-2">
+                        <CardContent className="space-y-4 p-4 sm:p-5">
+                            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                                <div className="flex items-center gap-3">
+                                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-indigo-500 to-violet-600 text-white shadow-md shadow-indigo-500/25">
+                                        <Search className="h-5 w-5" />
+                                    </span>
+                                    <div>
+                                        <p className="text-sm font-black text-slate-900">Öğrenci Ara</p>
+                                        <p className="text-[11px] font-semibold text-slate-500">
+                                            Ada veya sınıfa göre hızlıca filtreleyin
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div className="relative w-full sm:w-72">
+                                    <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
                                     <Input
                                         value={studentSearch}
                                         onChange={(e) => setStudentSearch(e.target.value)}
                                         placeholder="Öğrenci ara..."
-                                        className="pl-9 h-9 bg-slate-50 border-slate-200 text-slate-900"
+                                        aria-label="Öğrenci ara"
+                                        className="h-12 touch-manipulation rounded-2xl border-slate-200 bg-slate-50 pl-10 pr-11 text-sm font-semibold text-slate-900 focus-visible:bg-white focus-visible:ring-2 focus-visible:ring-indigo-200"
                                     />
+                                    {studentSearch.trim().length > 0 && (
+                                        <button
+                                            type="button"
+                                            onClick={() => setStudentSearch('')}
+                                            aria-label="Aramayı temizle"
+                                            className="absolute right-2.5 top-1/2 flex h-8 w-8 -translate-y-1/2 touch-manipulation items-center justify-center rounded-xl text-slate-400 transition-colors hover:bg-slate-200 hover:text-slate-700 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400"
+                                        >
+                                            <X className="h-4 w-4" />
+                                        </button>
+                                    )}
                                 </div>
                             </div>
-                        </CardHeader>
+
+                            <div className="flex flex-wrap items-center gap-2 rounded-2xl border border-slate-100 bg-slate-50/70 p-2.5 text-[11px] font-bold text-slate-500">
+                                <span className="inline-flex items-center gap-1.5 rounded-lg bg-white px-2.5 py-1.5 text-slate-700 shadow-xs ring-1 ring-slate-200/70">
+                                    <Users className="h-3.5 w-3.5 text-indigo-500" />
+                                    {filteredStudents.length} / {students.length} öğrenci gösteriliyor
+                                </span>
+                                <span className="inline-flex items-center gap-1.5 rounded-lg bg-indigo-50 px-2.5 py-1.5 text-indigo-700 ring-1 ring-indigo-200/70">
+                                    <CheckCircle2 className="h-3.5 w-3.5" />
+                                    {filteredSessionCount} öğrenci bu oturumda işaretlendi
+                                </span>
+                                {classOverallAverage !== null && (
+                                    <span className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-50 px-2.5 py-1.5 text-emerald-700 ring-1 ring-emerald-200/70">
+                                        <TrendingUp className="h-3.5 w-3.5" />
+                                        Sınıf ortalaması: {classOverallAverage}{scoreUnit}
+                                    </span>
+                                )}
+                            </div>
+                        </CardContent>
                     </Card>
 
-                    <Card className="bg-indigo-50/70 border border-indigo-200 shadow-sm p-4 flex flex-col">
-                        <div className="flex items-center justify-between mb-3">
-                            <Label className="text-xs font-black text-indigo-700 uppercase tracking-widest flex items-center gap-2">
-                                <History className="w-4 h-4"/> Değerlendirmeler
-                            </Label>
-                            <Button size="icon" variant="ghost" onClick={handleAddSession} className="h-7 w-7 rounded-full bg-indigo-100 text-indigo-700 hover:bg-indigo-600 hover:text-white" title="Yeni Ekle">
-                                <Plus className="h-4 w-4"/>
-                            </Button>
-                        </div>
-                        
-                        <div className="flex flex-wrap gap-2">
-                            {availableSessions.map(session => (
-                                <button
-                                    key={session}
-                                    onClick={() => setActiveSessionId(session)}
-                                    className={cn(
-                                        "h-10 w-10 rounded-xl font-black transition-all border shadow-sm",
-                                        activeSessionId === session 
-                                            ? "bg-indigo-600 border-indigo-600 text-white scale-105" 
-                                            : "bg-white border-slate-200 text-slate-600 hover:border-indigo-300 hover:text-indigo-700"
-                                    )}
+                    <Card className="relative overflow-hidden rounded-3xl border-indigo-200/70 bg-gradient-to-br from-indigo-50/90 via-white to-fuchsia-50/70 shadow-sm">
+                        <span
+                            aria-hidden
+                            className="pointer-events-none absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-indigo-500 via-violet-500 to-fuchsia-500"
+                        />
+                        <CardContent className="flex h-full flex-col p-4 sm:p-5">
+                            <div className="mb-3 flex items-center justify-between gap-2">
+                                <div className="flex items-center gap-2">
+                                    <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-500 to-fuchsia-600 text-white shadow-md shadow-indigo-500/25">
+                                        <History className="h-4 w-4" />
+                                    </span>
+                                    <div>
+                                        <p className="text-xs font-black uppercase tracking-wider text-indigo-700">
+                                            Değerlendirmeler
+                                        </p>
+                                        <p className="text-[10px] font-bold text-slate-500">
+                                            {availableSessions.length} oturum
+                                        </p>
+                                    </div>
+                                </div>
+                                <Button
+                                    type="button"
+                                    onClick={handleAddSession}
+                                    className="h-10 touch-manipulation rounded-xl bg-indigo-600 px-3 text-xs font-bold text-white shadow-sm hover:bg-indigo-500 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
+                                    title="Yeni değerlendirme oturumu ekle"
                                 >
-                                    {session}
+                                    <Plus className="mr-1 h-4 w-4" /> Yeni
+                                </Button>
+                            </div>
+
+                            <div className="flex flex-wrap gap-2" role="group" aria-label="Değerlendirme oturumları">
+                                {availableSessions.map(session => (
+                                    <button
+                                        key={session}
+                                        type="button"
+                                        onClick={() => setActiveSessionId(session)}
+                                        aria-pressed={activeSessionId === session}
+                                        className={cn(
+                                            'relative flex h-12 w-12 touch-manipulation flex-col items-center justify-center rounded-2xl border-2 border-b-4 text-base font-black transition-all active:translate-y-[2px] active:scale-95 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400',
+                                            activeSessionId === session 
+                                                ? 'border-transparent border-b-indigo-950 bg-gradient-to-br from-indigo-600 to-fuchsia-600 text-white shadow-lg shadow-indigo-500/25' 
+                                                : 'border-slate-200 border-b-slate-300 bg-white text-slate-600 hover:border-indigo-300 hover:bg-indigo-50/70 hover:text-indigo-700'
+                                        )}
+                                    >
+                                        {session}
+                                        <span className="text-[8px] font-bold uppercase tracking-wide opacity-75">Oturum</span>
+                                    </button>
+                                ))}
+                                <button
+                                    type="button"
+                                    onClick={handleAddSession}
+                                    aria-label="Yeni değerlendirme oturumu ekle"
+                                    className="flex h-12 w-12 touch-manipulation items-center justify-center rounded-2xl border-2 border-dashed border-indigo-300 bg-white/60 text-indigo-600 transition-all hover:border-indigo-500 hover:bg-indigo-50 active:scale-95 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
+                                >
+                                    <Plus className="h-5 w-5" />
                                 </button>
-                            ))}
-                            <button 
-                                onClick={handleAddSession}
-                                className="h-10 w-10 rounded-xl font-black border-2 border-dashed border-indigo-300 text-indigo-600 flex items-center justify-center hover:bg-indigo-100 hover:border-indigo-500 transition-all"
-                            >
-                                <Plus className="h-5 w-5"/>
-                            </button>
-                        </div>
-                        <p className="text-[11px] text-indigo-700/70 mt-3 text-center">Düzenlemek istediğiniz oturuma tıklayın.</p>
+                            </div>
+                            <p className="mt-3 text-[11px] font-semibold text-indigo-700/70">
+                                Düzenlemek istediğiniz oturuma dokunun; her oturum ayrı kaydedilir.
+                            </p>
+                        </CardContent>
                     </Card>
                 </div>
                 
                 {/* TABLO ALANI */}
-                <Card className="bg-white border-slate-200 shadow-sm overflow-hidden rounded-2xl card-wrapper">
-                    <CardHeader className="bg-slate-50/90 border-b border-slate-200 py-3 px-4 sm:px-6 flex flex-wrap flex-row items-center justify-between gap-3 print-hide">
-                         <div className="flex flex-wrap items-center gap-3">
-                            <span className="text-sm font-black text-indigo-700">{activeSessionId}. Değerlendirme Oturumu</span>
-                            <div className="flex items-center gap-1 bg-white px-2 py-0.5 rounded-xl border border-slate-200 text-xs">
-                                <span className="text-[10px] text-slate-500 font-bold mr-1">Yazı:</span>
+                <Card className="card-wrapper relative overflow-hidden rounded-3xl border-slate-200/80 bg-white shadow-[0_18px_45px_-30px_rgba(15,23,42,0.45)]">
+                    <span
+                        aria-hidden
+                        className={cn('pointer-events-none absolute inset-x-0 top-0 z-10 h-1.5 bg-gradient-to-r print-hide', meta.gradientClass)}
+                    />
+                    <CardHeader className="flex flex-wrap flex-row items-center justify-between gap-3 border-b border-slate-200/80 bg-gradient-to-r from-slate-50 via-white to-indigo-50/50 px-4 py-3.5 sm:px-6 print-hide">
+                         <div className="flex flex-wrap items-center gap-2.5">
+                            <span className="inline-flex min-h-[40px] items-center gap-2 rounded-2xl bg-gradient-to-r from-indigo-600 via-violet-600 to-fuchsia-600 px-3.5 text-sm font-black text-white shadow-md shadow-indigo-500/20">
+                                <ClipboardList className="h-4 w-4" />
+                                {activeSessionId}. Değerlendirme Oturumu
+                            </span>
+                            {scale.type === 'checklist' && (
+                                <div className="hidden flex-wrap items-center gap-1.5 md:flex" aria-label="İşaret açıklaması">
+                                    <span className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-200 bg-emerald-50 px-2.5 py-1.5 text-[11px] font-bold text-emerald-700">
+                                        <Check className="h-3.5 w-3.5" /> Başarılı
+                                    </span>
+                                    <span className="inline-flex items-center gap-1.5 rounded-xl border border-amber-200 bg-amber-50 px-2.5 py-1.5 text-[11px] font-bold text-amber-700">
+                                        <ClipboardList className="h-3.5 w-3.5" /> Yarım
+                                    </span>
+                                    <span className="inline-flex items-center gap-1.5 rounded-xl border border-rose-200 bg-rose-50 px-2.5 py-1.5 text-[11px] font-bold text-rose-700">
+                                        <X className="h-3.5 w-3.5" /> Gelişmeli
+                                    </span>
+                                </div>
+                            )}
+                            {scale.type === 'tally' && (
+                                <span className="hidden items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-2.5 py-1.5 text-[11px] font-bold text-slate-600 md:inline-flex">
+                                    <Plus className="h-3.5 w-3.5 text-emerald-600" /> Artı / <Minus className="h-3.5 w-3.5 text-rose-600" /> Eksi sayacı
+                                </span>
+                            )}
+                            <div className="flex items-center gap-1 rounded-2xl border border-slate-200 bg-white p-1 text-xs shadow-xs" role="group" aria-label="Tablo yazı boyutu">
+                                <span className="px-1.5 text-[10px] font-black uppercase tracking-wider text-slate-500">Yazı</span>
                                 <button
                                     type="button"
                                     onClick={() => setHeaderZoom('normal')}
-                                    className={cn("px-2 py-0.5 rounded text-[11px] font-bold transition-all", headerZoom === 'normal' ? "bg-indigo-600 text-white" : "text-slate-500 hover:text-slate-900")}
+                                    aria-pressed={headerZoom === 'normal'}
+                                    className={cn(
+                                        "flex h-9 w-9 touch-manipulation items-center justify-center rounded-xl text-xs font-black transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400",
+                                        headerZoom === 'normal' ? "bg-indigo-600 text-white shadow-sm" : "text-slate-500 hover:bg-slate-100 hover:text-slate-900"
+                                    )}
                                     title="Normal Boyut"
                                 >
                                     A
@@ -985,7 +1296,11 @@ export default function ScaleDetailPage() {
                                 <button
                                     type="button"
                                     onClick={() => setHeaderZoom('large')}
-                                    className={cn("px-2 py-0.5 rounded text-xs font-bold transition-all", headerZoom === 'large' ? "bg-indigo-600 text-white" : "text-slate-500 hover:text-slate-900")}
+                                    aria-pressed={headerZoom === 'large'}
+                                    className={cn(
+                                        "flex h-9 w-10 touch-manipulation items-center justify-center rounded-xl text-sm font-black transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400",
+                                        headerZoom === 'large' ? "bg-indigo-600 text-white shadow-sm" : "text-slate-500 hover:bg-slate-100 hover:text-slate-900"
+                                    )}
                                     title="Büyük Boyut"
                                 >
                                     A+
@@ -993,14 +1308,21 @@ export default function ScaleDetailPage() {
                                 <button
                                     type="button"
                                     onClick={() => setHeaderZoom('huge')}
-                                    className={cn("px-2 py-0.5 rounded text-sm font-black transition-all", headerZoom === 'huge' ? "bg-indigo-600 text-white" : "text-slate-500 hover:text-slate-900")}
+                                    aria-pressed={headerZoom === 'huge'}
+                                    className={cn(
+                                        "flex h-9 w-11 touch-manipulation items-center justify-center rounded-xl text-base font-black transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400",
+                                        headerZoom === 'huge' ? "bg-indigo-600 text-white shadow-sm" : "text-slate-500 hover:bg-slate-100 hover:text-slate-900"
+                                    )}
                                     title="Çok Büyük"
                                 >
                                     A++
                                 </button>
                             </div>
                          </div>
-                         <div className="text-[11px] text-slate-500 font-semibold">Değişikliklerden sonra "Kaydet" butonuna basın.</div>
+                         <div className="flex items-center gap-2 text-[11px] font-bold text-slate-500">
+                            <span className={cn('inline-block h-2 w-2 rounded-full', isDirty ? 'bg-amber-500' : 'bg-emerald-500')} />
+                            Değişikliklerden sonra &quot;Kaydet&quot; butonuna basın.
+                         </div>
                     </CardHeader>
                     
                     <CardContent className="p-0 card-wrapper">
@@ -1011,8 +1333,10 @@ export default function ScaleDetailPage() {
                                 <table className="w-full border-separate border-spacing-0 text-left scale-print-table">
                                     <thead>
                                         <tr>
-                                            <th className="scale-name-col sticky top-0 left-0 z-[60] bg-slate-100 text-slate-700 font-bold text-sm px-4 py-2.5 border-b border-r border-slate-200 min-w-[200px]">
-                                                Öğrenci
+                                            <th className="scale-name-col sticky top-0 left-0 z-[60] min-w-[220px] border-b border-r border-slate-200 bg-slate-100/95 px-4 py-3 text-left text-xs font-black uppercase tracking-wider text-slate-600 backdrop-blur">
+                                                <span className="inline-flex items-center gap-1.5">
+                                                    <Users className="h-3.5 w-3.5 text-indigo-500" /> Öğrenci
+                                                </span>
                                             </th>
                                             
                                             {(scale.type === 'checklist' || scale.type === 'points') && (
@@ -1020,10 +1344,10 @@ export default function ScaleDetailPage() {
                                                     const isColArabic = isArabicText(col.name);
                                                     return (
                                                         <th key={col.id} className={cn(
-                                                            "scale-crit-col sticky top-0 z-[50] bg-slate-100 text-center text-slate-700 font-medium px-2 py-2 border-b border-r border-slate-200 group/th",
-                                                            isColArabic ? "min-w-[70px] w-24" : "min-w-[90px] w-28"
+                                                            "scale-crit-col sticky top-0 z-[50] border-b border-r border-slate-200 bg-slate-100/95 px-2 py-2.5 text-center text-slate-700 group/th backdrop-blur",
+                                                            isColArabic ? "min-w-[76px] w-24" : "min-w-[96px] w-28"
                                                         )}>
-                                                            <div className="flex flex-col items-center justify-center gap-1">
+                                                            <div className="flex flex-col items-center justify-center gap-1.5">
                                                                 <span className={cn(
                                                                     "inline-block whitespace-nowrap font-bold",
                                                                     isColArabic
@@ -1040,7 +1364,7 @@ export default function ScaleDetailPage() {
                                                                 </span>
 
                                                                 {type !== 'unit' && arr.length > 1 && (
-                                                                    <div className="flex items-center justify-center gap-0.5 print-hide">
+                                                                    <div className="flex items-center justify-center gap-1 print-hide">
                                                                         <button
                                                                             type="button"
                                                                             onClick={(e) => {
@@ -1048,12 +1372,13 @@ export default function ScaleDetailPage() {
                                                                                 handleShiftColumn(colIdx, 'left');
                                                                             }}
                                                                             disabled={colIdx === 0}
-                                                                            className="w-5 h-5 rounded flex items-center justify-center text-slate-500 hover:text-slate-900 hover:bg-slate-200 disabled:opacity-20 disabled:pointer-events-none cursor-pointer transition-all"
+                                                                            aria-label={`${col.name} sütununu sola taşı`}
+                                                                            className="flex h-6 w-6 touch-manipulation items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-500 transition-all hover:border-indigo-300 hover:bg-indigo-50 hover:text-indigo-700 disabled:pointer-events-none disabled:opacity-25 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400"
                                                                             title="Sola Taşı"
                                                                         >
                                                                             <ChevronLeft className="w-3.5 h-3.5" />
                                                                         </button>
-                                                                        <span className="text-[9px] font-bold text-slate-500 min-w-3 text-center">{colIdx + 1}</span>
+                                                                        <span className="min-w-4 text-center text-[10px] font-black text-slate-500">{colIdx + 1}</span>
                                                                         <button
                                                                             type="button"
                                                                             onClick={(e) => {
@@ -1061,7 +1386,8 @@ export default function ScaleDetailPage() {
                                                                                 handleShiftColumn(colIdx, 'right');
                                                                             }}
                                                                             disabled={colIdx === arr.length - 1}
-                                                                            className="w-5 h-5 rounded flex items-center justify-center text-slate-500 hover:text-slate-900 hover:bg-slate-200 disabled:opacity-20 disabled:pointer-events-none cursor-pointer transition-all"
+                                                                            aria-label={`${col.name} sütununu sağa taşı`}
+                                                                            className="flex h-6 w-6 touch-manipulation items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-500 transition-all hover:border-indigo-300 hover:bg-indigo-50 hover:text-indigo-700 disabled:pointer-events-none disabled:opacity-25 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400"
                                                                             title="Sağa Taşı"
                                                                         >
                                                                             <ChevronRight className="w-3.5 h-3.5" />
@@ -1076,19 +1402,29 @@ export default function ScaleDetailPage() {
                                             
                                             {scale.type === 'tally' && (
                                                 <>
-                                                    <th className="scale-tally-col sticky top-0 z-[50] bg-slate-100 text-center text-emerald-700 px-2 py-2 text-sm border-b border-r border-slate-200 w-20">ARTI +</th>
-                                                    <th className="scale-tally-col sticky top-0 z-[50] bg-slate-100 text-center text-rose-700 px-2 py-2 text-sm border-b border-r border-slate-200 w-20">EKSİ -</th>
+                                                    <th className="scale-tally-col sticky top-0 z-[50] w-24 border-b border-r border-slate-200 bg-slate-100/95 px-2 py-3 text-center backdrop-blur">
+                                                        <span className="inline-flex items-center gap-1 rounded-lg bg-emerald-50 px-2 py-1 text-xs font-black text-emerald-700 ring-1 ring-emerald-200">
+                                                            ARTI +
+                                                        </span>
+                                                    </th>
+                                                    <th className="scale-tally-col sticky top-0 z-[50] w-24 border-b border-r border-slate-200 bg-slate-100/95 px-2 py-3 text-center backdrop-blur">
+                                                        <span className="inline-flex items-center gap-1 rounded-lg bg-rose-50 px-2 py-1 text-xs font-black text-rose-700 ring-1 ring-rose-200">
+                                                            EKSİ -
+                                                        </span>
+                                                    </th>
                                                 </>
                                             )}
 
-                                            <th className="scale-score-col sticky top-0 z-[50] bg-slate-100 text-center text-emerald-700 font-black px-2 py-2 text-sm border-b border-r border-slate-200 w-20">
+                                            <th className="scale-score-col sticky top-0 z-[50] w-24 border-b border-r border-slate-200 bg-slate-100/95 px-2 py-3 text-center text-xs font-black uppercase tracking-wider text-emerald-700 backdrop-blur">
                                                 {scale.type === 'points' ? 'OTURUM' : scale.type === 'tally' ? 'NET' : 'BAŞARI'}
                                             </th>
-                                            <th className="scale-score-col sticky top-0 z-[50] bg-slate-100 text-center text-indigo-700 font-black px-2 py-2 text-sm border-b border-r border-slate-200 w-20">
+                                            <th className="scale-score-col sticky top-0 z-[50] w-24 border-b border-r border-slate-200 bg-slate-100/95 px-2 py-3 text-center text-xs font-black uppercase tracking-wider text-indigo-700 backdrop-blur">
                                                 GENEL
                                             </th>
-                                            <th className="scale-note-col sticky top-0 z-[50] bg-slate-100 text-slate-700 px-4 py-2 text-sm border-b border-slate-200 min-w-[200px]">
-                                                Notlar
+                                            <th className="scale-note-col sticky top-0 z-[50] min-w-[220px] border-b border-slate-200 bg-slate-100/95 px-4 py-3 text-left text-xs font-black uppercase tracking-wider text-slate-600 backdrop-blur">
+                                                <span className="inline-flex items-center gap-1.5">
+                                                    <ClipboardList className="h-3.5 w-3.5 text-fuchsia-500" /> Notlar
+                                                </span>
                                             </th>
                                         </tr>
                                     </thead>
@@ -1120,18 +1456,18 @@ export default function ScaleDetailPage() {
                                                 : null;
 
                                             return (
-                                                <tr key={student.uid} className="hover:bg-slate-50/80 transition-colors group">
+                                                <tr key={student.uid} className="group transition-colors hover:bg-indigo-50/30">
                                                     
-                                                    <td className="scale-name-col sticky left-0 z-[40] bg-white border-b border-r border-slate-200 px-4 py-2 group-hover:bg-slate-50 transition-colors">
+                                                    <td className="scale-name-col sticky left-0 z-[40] border-b border-r border-slate-200 bg-white px-4 py-2.5 transition-colors group-hover:bg-indigo-50/40">
                                                         <div className="flex items-center gap-3">
-                                                            <UserAvatar user={student} className="h-9 w-9 border border-slate-200 print-hide" />
-                                                            <div className="flex flex-col min-w-0">
-                                                                <span className="font-bold text-sm sm:text-base text-slate-900 truncate print-text-black print-name-text">{student.displayName}</span>
-                                                                <div className="flex items-center gap-2 mt-0.5 print-hide">
-                                                                    <span className="text-[10px] text-slate-500 font-mono">{student.class}</span>
+                                                            <UserAvatar user={student} className="h-10 w-10 shrink-0 border-2 border-white shadow-sm ring-1 ring-slate-200 print-hide" />
+                                                            <div className="flex min-w-0 flex-col">
+                                                                <span className="truncate text-sm font-bold text-slate-900 sm:text-base print-text-black print-name-text">{student.displayName}</span>
+                                                                <div className="mt-0.5 flex flex-wrap items-center gap-1.5 print-hide">
+                                                                    <span className="rounded-md bg-slate-100 px-1.5 py-0.5 font-mono text-[10px] font-bold text-slate-500">{student.class}</span>
                                                                     {studentAvg !== null && (
-                                                                        <Badge className={cn("text-xs font-black px-2 py-0 border-0", getScoreColorClass(studentAvg))}>
-                                                                            Not: {studentAvg}{scale.type !== 'points' ? '%' : ''}
+                                                                        <Badge className={cn("rounded-md border-0 px-2 py-0 text-[11px] font-black", getScoreColorClass(studentAvg))}>
+                                                                            Not: {studentAvg}{scoreUnit}
                                                                         </Badge>
                                                                     )}
                                                                 </div>
@@ -1141,7 +1477,7 @@ export default function ScaleDetailPage() {
                                                     
                                                     {scale.type === 'checklist' && (
                                                         (scale.columns || []).map(col => (
-                                                            <td key={col.id} className="text-center p-2 border-b border-r border-slate-100 bg-transparent">
+                                                            <td key={col.id} className="border-b border-r border-slate-100 bg-transparent p-2.5 text-center">
                                                                 <StatusButton
                                                                     status={sessionData.statuses?.[col.id] || null}
                                                                     onClick={() => handleChecklistChange(student.uid, col.id)}
@@ -1152,13 +1488,13 @@ export default function ScaleDetailPage() {
 
                                                     {scale.type === 'points' && (
                                                          (scale.columns || []).map(col => (
-                                                            <td key={col.id} className="text-center p-2 border-b border-r border-slate-100 bg-transparent">
+                                                            <td key={col.id} className="border-b border-r border-slate-100 bg-transparent p-2.5 text-center">
                                                                 <Input 
                                                                     type="number"
                                                                     min="0"
                                                                     value={sessionData.values?.[col.id] ?? ""}
                                                                     onChange={(e) => handlePointsChange(student.uid, col.id, parseInt(e.target.value) || 0)}
-                                                                    className="w-20 mx-auto bg-white border-slate-200 text-center font-black text-base text-indigo-700 h-10 focus:ring-2 focus:ring-indigo-500 placeholder:text-slate-300"
+                                                                    className="mx-auto h-12 w-24 touch-manipulation rounded-xl border-slate-200 bg-white text-center text-lg font-black text-indigo-700 shadow-xs placeholder:text-slate-300 focus-visible:border-indigo-400 focus-visible:ring-2 focus-visible:ring-indigo-300"
                                                                     placeholder="-"
                                                                 />
                                                             </td>
@@ -1167,57 +1503,93 @@ export default function ScaleDetailPage() {
 
                                                     {scale.type === 'tally' && (
                                                         <>
-                                                            <td className="text-center p-2 border-b border-r border-slate-100 bg-transparent">
-                                                                <div className="flex items-center justify-center gap-1 bg-emerald-50 border border-emerald-200 p-1 rounded-lg print-wrapper">
-                                                                    <Button size="icon" variant="ghost" className="h-8 w-8 text-emerald-700 print-hide" onClick={() => handleTallyChange(student.uid, 'plus', Math.max(0, (sessionData.plus || 0) - 1))}><Minus className="h-4 w-4"/></Button>
-                                                                    <span className="font-black text-lg text-emerald-700 w-6 print-text-black">{sessionData.plus || 0}</span>
-                                                                    <Button size="icon" variant="ghost" className="h-8 w-8 text-emerald-700 print-hide" onClick={() => handleTallyChange(student.uid, 'plus', (sessionData.plus || 0) + 1)}><Plus className="h-4 w-4"/></Button>
+                                                            <td className="border-b border-r border-slate-100 bg-transparent p-2.5 text-center">
+                                                                <div className="print-wrapper flex items-center justify-center gap-1 rounded-xl border border-emerald-200 bg-emerald-50/70 p-1.5">
+                                                                    <Button
+                                                                        type="button"
+                                                                        size="icon"
+                                                                        variant="ghost"
+                                                                        aria-label={`${student.displayName} artı sayısını azalt`}
+                                                                        className="h-10 w-10 touch-manipulation rounded-lg bg-white text-emerald-700 shadow-xs transition-all hover:bg-emerald-100 active:scale-95 print-hide focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400 cursor-pointer"
+                                                                        onClick={() => handleTallyChange(student.uid, 'plus', Math.max(0, (sessionData.plus || 0) - 1))}
+                                                                    >
+                                                                        <Minus className="h-4 w-4"/>
+                                                                    </Button>
+                                                                    <span className="w-8 text-center text-xl font-black text-emerald-700 print-text-black">{sessionData.plus || 0}</span>
+                                                                    <Button
+                                                                        type="button"
+                                                                        size="icon"
+                                                                        variant="ghost"
+                                                                        aria-label={`${student.displayName} artı sayısını artır`}
+                                                                        className="h-10 w-10 touch-manipulation rounded-lg bg-white text-emerald-700 shadow-xs transition-all hover:bg-emerald-100 active:scale-95 print-hide focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400 cursor-pointer"
+                                                                        onClick={() => handleTallyChange(student.uid, 'plus', (sessionData.plus || 0) + 1)}
+                                                                    >
+                                                                        <Plus className="h-4 w-4"/>
+                                                                    </Button>
                                                                 </div>
                                                             </td>
-                                                            <td className="text-center p-2 border-b border-r border-slate-100 bg-transparent">
-                                                                <div className="flex items-center justify-center gap-1 bg-rose-50 border border-rose-200 p-1 rounded-lg print-wrapper">
-                                                                    <Button size="icon" variant="ghost" className="h-8 w-8 text-rose-700 print-hide" onClick={() => handleTallyChange(student.uid, 'minus', Math.max(0, (sessionData.minus || 0) - 1))}><Minus className="h-4 w-4"/></Button>
-                                                                    <span className="font-black text-lg text-rose-700 w-6 print-text-black">{sessionData.minus || 0}</span>
-                                                                    <Button size="icon" variant="ghost" className="h-8 w-8 text-rose-700 print-hide" onClick={() => handleTallyChange(student.uid, 'minus', (sessionData.minus || 0) + 1)}><Plus className="h-4 w-4"/></Button>
+                                                            <td className="border-b border-r border-slate-100 bg-transparent p-2.5 text-center">
+                                                                <div className="print-wrapper flex items-center justify-center gap-1 rounded-xl border border-rose-200 bg-rose-50/70 p-1.5">
+                                                                    <Button
+                                                                        type="button"
+                                                                        size="icon"
+                                                                        variant="ghost"
+                                                                        aria-label={`${student.displayName} eksi sayısını azalt`}
+                                                                        className="h-10 w-10 touch-manipulation rounded-lg bg-white text-rose-700 shadow-xs transition-all hover:bg-rose-100 active:scale-95 print-hide focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400 cursor-pointer"
+                                                                        onClick={() => handleTallyChange(student.uid, 'minus', Math.max(0, (sessionData.minus || 0) - 1))}
+                                                                    >
+                                                                        <Minus className="h-4 w-4"/>
+                                                                    </Button>
+                                                                    <span className="w-8 text-center text-xl font-black text-rose-700 print-text-black">{sessionData.minus || 0}</span>
+                                                                    <Button
+                                                                        type="button"
+                                                                        size="icon"
+                                                                        variant="ghost"
+                                                                        aria-label={`${student.displayName} eksi sayısını artır`}
+                                                                        className="h-10 w-10 touch-manipulation rounded-lg bg-white text-rose-700 shadow-xs transition-all hover:bg-rose-100 active:scale-95 print-hide focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400 cursor-pointer"
+                                                                        onClick={() => handleTallyChange(student.uid, 'minus', (sessionData.minus || 0) + 1)}
+                                                                    >
+                                                                        <Plus className="h-4 w-4"/>
+                                                                    </Button>
                                                                 </div>
                                                             </td>
                                                         </>
                                                     )}
                                                     
-                                                    <td className="scale-score-col text-center p-2 bg-slate-50/70 border-b border-r border-slate-200 font-bold">
+                                                    <td className="scale-score-col border-b border-r border-slate-200 bg-slate-50/70 p-2.5 text-center font-bold">
                                                         {scale.type === 'points' ? (
-                                                            <span className="text-xl font-black text-indigo-600 print-score-text">{currentSessionTotal}</span>
+                                                            <span className="inline-flex min-w-[2.5rem] items-center justify-center rounded-xl bg-indigo-50 px-2 py-1 text-xl font-black text-indigo-600 ring-1 ring-indigo-100 print-score-text">{currentSessionTotal}</span>
                                                         ) : scale.type === 'checklist' ? (
-                                                            <span className={cn("text-base font-black print-score-text", currentSessionChecklistPct !== null ? "text-emerald-600" : "text-slate-400")}>
+                                                            <span className={cn("inline-flex min-w-[3rem] items-center justify-center rounded-xl px-2 py-1 text-base font-black print-score-text", currentSessionChecklistPct !== null ? "bg-emerald-50 text-emerald-600 ring-1 ring-emerald-100" : "text-slate-400")}>
                                                                 {currentSessionChecklistPct !== null ? `%${currentSessionChecklistPct}` : '-'}
                                                             </span>
                                                         ) : (
-                                                            <span className={cn("text-lg font-black print-score-text", (currentTallyNet ?? 0) >= 0 ? "text-emerald-600" : "text-rose-600")}>
+                                                            <span className={cn("inline-flex min-w-[2.5rem] items-center justify-center rounded-xl px-2 py-1 text-lg font-black print-score-text", (currentTallyNet ?? 0) >= 0 ? "bg-emerald-50 text-emerald-600 ring-1 ring-emerald-100" : "bg-rose-50 text-rose-600 ring-1 ring-rose-100")}>
                                                                 {currentTallyNet !== null && (sessionData.plus || sessionData.minus) ? (currentTallyNet > 0 ? `+${currentTallyNet}` : currentTallyNet) : '-'}
                                                             </span>
                                                         )}
                                                     </td>
                                                     
-                                                    <td className="scale-score-col text-center p-2 bg-slate-50/90 border-b border-r border-slate-200">
-                                                        <div className="flex flex-col items-center">
+                                                    <td className="scale-score-col border-b border-r border-slate-200 bg-slate-50/90 p-2.5 text-center">
+                                                        <div className="flex flex-col items-center gap-1">
                                                             <span className={cn("text-xl font-black transition-colors print-score-text", studentAvg !== null ? "text-indigo-600" : "text-slate-400")}>
-                                                                {studentAvg !== null ? `${studentAvg}${scale.type !== 'points' ? '%' : ''}` : "-"}
+                                                                {studentAvg !== null ? `${studentAvg}${scoreUnit}` : "-"}
                                                             </span>
                                                             {studentAvg !== null && scale.type !== 'points' && (
-                                                                <div className="w-16 h-1.5 bg-slate-200 rounded-full mt-1 overflow-hidden print-hide">
-                                                                    <div className={cn("h-full transition-all", getScoreColorClass(studentAvg))} style={{ width: `${studentAvg}%` }} />
+                                                                <div className="h-2 w-20 overflow-hidden rounded-full bg-slate-200 print-hide">
+                                                                    <div className={cn("h-full rounded-full transition-all", getScoreColorClass(studentAvg))} style={{ width: `${studentAvg}%` }} />
                                                                 </div>
                                                             )}
                                                         </div>
                                                     </td>
                                                     
-                                                    <td className="scale-note-col p-2 border-b border-slate-200">
+                                                    <td className="scale-note-col border-b border-slate-200 p-2.5">
                                                         <Input 
                                                             type="text" 
                                                             placeholder="Gözlem ve Notlar..." 
                                                             value={studentEntry.note || ''} 
                                                             onChange={e => handleNoteChange(student.uid, e.target.value)} 
-                                                            className="bg-white border-slate-200 text-slate-900 h-10 text-sm focus:ring-indigo-500"
+                                                            className="h-11 rounded-xl border-slate-200 bg-white text-sm font-medium text-slate-900 placeholder:text-slate-400 focus-visible:border-indigo-400 focus-visible:ring-2 focus-visible:ring-indigo-300"
                                                         />
                                                     </td>
                                                 </tr>
@@ -1226,7 +1598,29 @@ export default function ScaleDetailPage() {
                                     </tbody>
                                 </table>
                             ) : (
-                                <p className="text-center h-24 text-slate-500 flex items-center justify-center font-medium text-base">Öğrenci bulunamadı.</p>
+                                <div className="flex flex-col items-center justify-center gap-3 px-6 py-14 text-center print-hide">
+                                    <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-slate-100 text-slate-400">
+                                        <Search className="h-6 w-6" />
+                                    </span>
+                                    <div>
+                                        <p className="text-base font-black text-slate-800">Öğrenci bulunamadı</p>
+                                        <p className="mt-1 text-sm font-medium text-slate-500">
+                                            {studentSearch.trim()
+                                                ? `"${studentSearch}" aramasıyla eşleşen öğrenci yok.`
+                                                : 'Bu sınıf/şubede kayıtlı öğrenci yok.'}
+                                        </p>
+                                    </div>
+                                    {studentSearch.trim() && (
+                                        <Button
+                                            type="button"
+                                            variant="outline"
+                                            onClick={() => setStudentSearch('')}
+                                            className="h-11 touch-manipulation rounded-xl border-slate-200 bg-white px-4 text-sm font-bold text-slate-700 hover:bg-slate-50 cursor-pointer"
+                                        >
+                                            <RotateCcw className="mr-1.5 h-4 w-4" /> Aramayı Temizle
+                                        </Button>
+                                    )}
+                                </div>
                             )}
                         </div>
                     </CardContent>
@@ -1261,25 +1655,44 @@ export default function ScaleDetailPage() {
                 )}
 
                 <Dialog open={isAssignDialogOpen} onOpenChange={setIsAssignDialogOpen}>
-                    <DialogContent className="max-w-2xl bg-white border-slate-200 text-slate-900">
+                    <DialogContent className="max-w-2xl overflow-hidden rounded-3xl border-slate-200 bg-white p-5 text-slate-900 shadow-2xl">
+                        <span aria-hidden className="absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-indigo-500 via-violet-500 to-fuchsia-500" />
                         <DialogHeader>
-                            <DialogTitle className="text-xl font-bold text-indigo-700">Ödev Olarak Ata</DialogTitle>
-                            <DialogDescription className="text-slate-500">
-                                "{unit?.title}" ünitesindeki soruları seçtiğiniz öğrencilere ödev olarak atayın.
-                            </DialogDescription>
+                            <div className="flex items-start gap-3 pr-6">
+                                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-indigo-500 via-violet-600 to-fuchsia-600 text-white shadow-md shadow-indigo-500/25">
+                                    <Send className="h-5 w-5" />
+                                </span>
+                                <div>
+                                    <DialogTitle className="text-xl font-black text-slate-900">Ödev Olarak Ata</DialogTitle>
+                                    <DialogDescription className="text-sm font-medium text-slate-500">
+                                        &quot;{unit?.title}&quot; ünitesindeki soruları seçtiğiniz öğrencilere ödev olarak atayın.
+                                    </DialogDescription>
+                                </div>
+                            </div>
                         </DialogHeader>
                         
-                        <div className="py-4 space-y-4">
+                        <div className="space-y-4 py-4">
                             <div className="space-y-2">
-                                <Label htmlFor="assignment-title" className="text-slate-700">Ödev Başlığı</Label>
-                                <Input id="assignment-title" value={assignmentTitle} onChange={e => setAssignmentTitle(e.target.value)} placeholder={`${unit?.title} Ödevi`} className="bg-white border-slate-200 text-slate-900"/>
+                                <Label htmlFor="assignment-title" className="text-xs font-black uppercase tracking-wider text-slate-600">Ödev Başlığı</Label>
+                                <Input
+                                    id="assignment-title"
+                                    value={assignmentTitle}
+                                    onChange={e => setAssignmentTitle(e.target.value)}
+                                    placeholder={`${unit?.title} Ödevi`}
+                                    className="h-12 rounded-xl border-slate-200 bg-slate-50 font-semibold text-slate-900 focus-visible:bg-white"
+                                />
                             </div>
                             
-                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                                 <div className="space-y-2">
-                                    <Label className="text-slate-700">Öğrenciler ({selectedStudentUids.size})</Label>
-                                    <ScrollArea className="h-48 border border-slate-200 rounded-md bg-slate-50/70 p-2">
-                                        <div className="flex items-center space-x-2 p-1.5 border-b border-slate-200 bg-white rounded-sm">
+                                    <Label className="flex items-center justify-between text-xs font-black uppercase tracking-wider text-slate-600">
+                                        <span>Öğrenciler</span>
+                                        <span className="rounded-md bg-emerald-50 px-1.5 py-0.5 text-[11px] font-black text-emerald-700">
+                                            {selectedStudentUids.size} seçili
+                                        </span>
+                                    </Label>
+                                    <ScrollArea className="h-56 rounded-2xl border border-slate-200 bg-slate-50/70 p-2">
+                                        <div className="mb-1 flex items-center space-x-2 rounded-xl border border-emerald-200 bg-emerald-50/80 p-2">
                                             <Checkbox 
                                                 id="assign-all-students"
                                                 checked={selectedStudentUids.size === students.length && students.length > 0}
@@ -1287,38 +1700,65 @@ export default function ScaleDetailPage() {
                                                     if (checked) setSelectedStudentUids(new Set(students.map(s => s.uid)))
                                                     else setSelectedStudentUids(new Set())
                                                 }}
-                                                className="border-slate-300 data-[state=checked]:bg-emerald-600 data-[state=checked]:border-emerald-600"
+                                                className="border-slate-300 data-[state=checked]:border-emerald-600 data-[state=checked]:bg-emerald-600"
                                             />
-                                            <label htmlFor="assign-all-students" className="text-sm font-bold text-slate-900 cursor-pointer">Tümünü Seç</label>
+                                            <label htmlFor="assign-all-students" className="flex-1 cursor-pointer text-sm font-bold text-slate-900">Tümünü Seç</label>
                                         </div>
-                                        <div className="space-y-1 pt-1">
+                                        <div className="space-y-0.5">
                                             {students.map(student => (
-                                                <div key={student.uid} className="flex items-center space-x-2 p-1 hover:bg-slate-100 rounded">
-                                                    <Checkbox id={`assign-student-${student.uid}`} checked={selectedStudentUids.has(student.uid)} onCheckedChange={() => setSelectedStudentUids(prev => { const newSet = new Set(prev); if (newSet.has(student.uid)) newSet.delete(student.uid); else newSet.add(student.uid); return newSet; })} className="border-slate-300 data-[state=checked]:bg-emerald-600 data-[state=checked]:border-emerald-600"/>
-                                                    <label htmlFor={`assign-student-${student.uid}`} className="text-sm text-slate-700 cursor-pointer">{student.displayName}</label>
+                                                <div key={student.uid} className="flex items-center space-x-2 rounded-lg p-2 transition-colors hover:bg-white">
+                                                    <Checkbox
+                                                        id={`assign-student-${student.uid}`}
+                                                        checked={selectedStudentUids.has(student.uid)}
+                                                        onCheckedChange={() => setSelectedStudentUids(prev => {
+                                                            const newSet = new Set(prev);
+                                                            if (newSet.has(student.uid)) newSet.delete(student.uid);
+                                                            else newSet.add(student.uid);
+                                                            return newSet;
+                                                        })}
+                                                        className="border-slate-300 data-[state=checked]:border-emerald-600 data-[state=checked]:bg-emerald-600"
+                                                    />
+                                                    <label htmlFor={`assign-student-${student.uid}`} className="flex-1 cursor-pointer text-sm font-semibold text-slate-700">{student.displayName}</label>
                                                 </div>
                                             ))}
                                         </div>
                                     </ScrollArea>
                                 </div>
                                 <div className="space-y-2">
-                                    <Label className="text-slate-700">Son Teslim Tarihi</Label>
+                                    <Label className="text-xs font-black uppercase tracking-wider text-slate-600">Son Teslim Tarihi</Label>
                                     <Popover>
                                         <PopoverTrigger asChild>
-                                            <Button variant="outline" className={cn("w-full justify-start text-left font-normal h-10 bg-white border-slate-200 text-slate-900 hover:bg-slate-50", !assignmentDueDate && "text-slate-400")}>
+                                            <Button
+                                                variant="outline"
+                                                className={cn(
+                                                    "h-12 w-full touch-manipulation justify-start rounded-xl border-slate-200 bg-white text-left font-semibold text-slate-900 hover:bg-slate-50",
+                                                    !assignmentDueDate && "text-slate-400"
+                                                )}
+                                            >
                                                 <CalendarIcon className="mr-2 h-4 w-4 text-rose-500" />
                                                 {assignmentDueDate ? format(assignmentDueDate, "PPP", { locale: tr }) : <span>Tarih seçin</span>}
                                             </Button>
                                         </PopoverTrigger>
-                                        <PopoverContent className="w-auto p-0 bg-white border-slate-200 text-slate-900"><Calendar mode="single" selected={assignmentDueDate} onSelect={setAssignmentDueDate} initialFocus /></PopoverContent>
+                                        <PopoverContent className="w-auto border-slate-200 bg-white p-0 text-slate-900">
+                                            <Calendar mode="single" selected={assignmentDueDate} onSelect={setAssignmentDueDate} initialFocus />
+                                        </PopoverContent>
                                     </Popover>
+                                    <div className="rounded-2xl border border-indigo-100 bg-indigo-50/60 p-3 text-[11px] font-semibold text-indigo-700">
+                                        Ödev, ünitedeki sorulardan otomatik olarak oluşturulur ve seçilen öğrencilere atanır.
+                                    </div>
                                 </div>
                             </div>
                         </div>
                         
                         <DialogFooter className="border-t border-slate-200 pt-4">
-                            <DialogClose asChild><Button variant="outline" className="text-slate-700">İptal</Button></DialogClose>
-                            <Button onClick={handleCreateAssignment} disabled={isSaving || selectedStudentUids.size === 0} className="bg-emerald-600 hover:bg-emerald-500 text-white shadow-sm">
+                            <DialogClose asChild>
+                                <Button variant="outline" className="h-11 rounded-xl px-4 font-bold text-slate-700 cursor-pointer">İptal</Button>
+                            </DialogClose>
+                            <Button
+                                onClick={handleCreateAssignment}
+                                disabled={isSaving || selectedStudentUids.size === 0}
+                                className="h-11 touch-manipulation rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 px-5 font-bold text-white shadow-md hover:brightness-105 cursor-pointer"
+                            >
                                 {isSaving ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : <Send className="mr-2 h-4 w-4" />} Ödevi Ata
                             </Button>
                         </DialogFooter>

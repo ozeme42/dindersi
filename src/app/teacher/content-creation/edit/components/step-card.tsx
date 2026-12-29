@@ -190,7 +190,14 @@ export function StepCard({
             }
             case 'conceptExplanation': {
                 const concItems = (step as any).items || (step as any).content?.items || [];
-                return <span className="text-xs font-semibold text-indigo-700">{concItems.length} Kavram ve Tanım</span>;
+                const isKeyConceptsOnly = typeof step.title === 'string'
+                    ? !/açıklama|tanım/i.test(step.title)
+                    : true;
+                return (
+                    <span className="text-xs font-semibold text-indigo-700">
+                        {concItems.length} {isKeyConceptsOnly ? 'Anahtar Kavram' : 'Kavram ve Tanım'}
+                    </span>
+                );
             }
             case 'matching':
             case 'conceptMatching': {

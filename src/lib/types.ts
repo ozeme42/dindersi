@@ -521,9 +521,20 @@ export type Question = {
     difficulty?: 'Kolay' | 'Orta' | 'Zor';
     options?: string[];
     correctAnswer?: string;
+    explanation?: string;
     isTrue?: boolean;
     classId?: string;
     className?: string;
+    // Beceri temelli deneme soruları alanları
+    isSkillBased?: boolean;
+    skillArea?: string;
+    stimulusType?: string;
+    stimulusTitle?: string;
+    stimulusText?: string;
+    stimulusImageUrl?: string;
+    courseName?: string;
+    teacherId?: string;
+    updatedAt?: any;
     createdAt?: any;
     [key: string]: any;
 };
@@ -584,6 +595,17 @@ export type Assignment = {
   successReward?: number;    // Ödül puanı
   rewardsDistributed?: boolean; // Ödüller dağıtıldı mı?
   rewardThresholds?: { rate: number; points: number }[];
+  pointsPerQuestion?: number; // Eski alan (geriye dönük uyumluluk); yeni puanlama zorluk bazlıdır
+  scoringMode?: 'difficulty' | 'legacy'; // Difficulty: Kolay 300 / Orta 400 / Zor 500 + tam çözüm bonusu
+  unitId?: string;
+  unitName?: string;
+  topicName?: string;
+  // Otomatik oluşturulan konu denemeleri (atanmaya gerek kalmadan sınıf seviyesine gösterilir)
+  isAutoExam?: boolean;
+  autoExamTopicId?: string;
+  autoExamSetNumber?: number;
+  autoExamSortOrder?: number;
+  targetGrade?: string;
 };
 
 export type VideoAsset = {

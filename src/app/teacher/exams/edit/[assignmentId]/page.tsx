@@ -1,13 +1,10 @@
+import { redirect } from 'next/navigation';
 
-'use client';
-
-import { Suspense } from 'react';
-import CreateExamClientPage from '../../new/page';
-
-export default function EditExamPage() {
-    return (
-        <Suspense fallback={<div>Yükleniyor...</div>}>
-            <CreateExamClientPage />
-        </Suspense>
-    )
+export default async function EditExamPage({
+    params,
+}: {
+    params: Promise<{ assignmentId: string }>;
+}) {
+    const { assignmentId } = await params;
+    redirect(`/teacher/exam-questions?tab=create&edit=${encodeURIComponent(assignmentId)}`);
 }

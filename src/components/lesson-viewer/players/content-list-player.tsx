@@ -5,7 +5,7 @@ import { splitHtmlIntoSentences } from '../tts-helper';
 import React, { useState, useEffect, useRef, useMemo, useCallback } from 'react';
 import { 
     Sparkles, CheckCircle2, Volume2, VolumeX, Maximize2, X, Target, 
-    Crown, Zap, Flame, Star, Gem, Feather, LayoutGrid, Rows3, Focus,
+    Crown, Zap, Flame, Star, Gem, Feather, LayoutGrid,
     ChevronLeft, ChevronRight, Quote as QuoteIcon
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -56,7 +56,8 @@ export function ContentListPlayer({
     isTeacher: propIsTeacher,
     presentationTheme = 'clean-light',
     presentationFont = 'playfair',
-    isAutoReadEnabled = false
+    isAutoReadEnabled = false,
+    slideLayoutMode = 'auto'
 }: { 
     step: ContentStep | ObjectiveListStep | AccordionStep; 
     revealedSentencesCount: number; 
@@ -70,6 +71,7 @@ export function ContentListPlayer({
     presentationTheme?: string;
     presentationFont?: 'sketchnote' | 'outfit' | 'poppins' | 'jakarta' | 'playfair';
     isAutoReadEnabled?: boolean;
+    slideLayoutMode?: SlideLayoutMode;
 }) {
     const authIsTeacher = useTeacherMode();
     const isTeacher = typeof propIsTeacher === 'boolean' ? propIsTeacher : authIsTeacher;
@@ -84,7 +86,7 @@ export function ContentListPlayer({
     const [isSpeechSyncedTyping, setIsSpeechSyncedTyping] = useState<boolean>(false);
     const [isSpeechPreparing, setIsSpeechPreparing] = useState<boolean>(false);
     const [completedSentences, setCompletedSentences] = useState<Record<number, boolean>>({});
-    const [layoutMode, setLayoutMode] = useState<SlideLayoutMode>('auto');
+    const layoutMode: SlideLayoutMode = slideLayoutMode;
     const [game3DView, setGame3DView] = useState<'board' | 'portal'>('board');
 
     // Kilitlenmeyi önleyen güvenli referanslar
@@ -938,46 +940,6 @@ export function ContentListPlayer({
                             </div>
 
                             <div className="flex w-full sm:w-auto flex-wrap items-center justify-end gap-1.5 sm:gap-2 shrink-0">
-                                {isTeacher && sentences.length > 1 && !isSingleCardMode && (
-                                    <div
-                                        className={cn(
-                                            "inline-flex items-center p-0.5 rounded-full border text-[11px] font-bold",
-                                            isEditorialGold
-                                                ? "bg-[#f6efe0] border-[#c8a24a]/35 text-slate-700"
-                                                : isLightBoard
-                                                    ? "bg-slate-100 border-slate-200 text-slate-700"
-                                                    : "bg-white/5 border-white/15 text-slate-300"
-                                        )}
-                                        title="Slayt Yerleşim Düzeni"
-                                    >
-                                        {[
-                                            { id: 'auto' as const, label: 'Akıllı', Icon: Sparkles },
-                                            { id: 'bento' as const, label: 'Bento', Icon: LayoutGrid },
-                                            { id: 'list' as const, label: 'Liste', Icon: Rows3 },
-                                            { id: 'spotlight' as const, label: 'Odak', Icon: Focus },
-                                        ].map(({ id, label, Icon }) => (
-                                            <button
-                                                key={id}
-                                                type="button"
-                                                onClick={() => setLayoutMode(id)}
-                                                className={cn(
-                                                    "px-2.5 py-1 rounded-full flex items-center gap-1 transition-all cursor-pointer",
-                                                    layoutMode === id
-                                                        ? isEditorialGold
-                                                            ? "bg-[#0f5132] text-amber-100 shadow-xs"
-                                                            : isLightBoard
-                                                                ? "bg-white text-indigo-700 shadow-xs"
-                                                                : "bg-indigo-600 text-white shadow-xs"
-                                                        : "hover:opacity-80"
-                                                )}
-                                            >
-                                                <Icon className="w-3 h-3" />
-                                                <span className="hidden md:inline">{label}</span>
-                                            </button>
-                                        ))}
-                                    </div>
-                                )}
-
                                 {visibleSentences.length >= 1 && visibleSentences.length <= 6 && (
                                     <button
                                         type="button"

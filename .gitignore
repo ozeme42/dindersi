@@ -51,3 +51,6 @@ scratch/
 .tools/
 public/elifba_backup_original/
 
+# Large binary assets hosted on Firebase Storage
+public/uploads/pdfs/
+public/dindersiatolyesi.apk

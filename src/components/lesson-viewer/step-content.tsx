@@ -584,7 +584,8 @@ export function StepContent({
     isTeacher: propIsTeacher,
     presentationTheme = 'sketchnote',
     presentationFont = 'sketchnote',
-    isAutoReadEnabled = false
+    isAutoReadEnabled = false,
+    slideLayoutMode = 'auto'
 }: any) {
     const authIsTeacher = useTeacherMode();
     const { user } = useAuth();
@@ -672,7 +673,10 @@ export function StepContent({
                 return <ConceptMatrixPlayer step={step as ConceptMatrixStep} isFullscreen={isFullscreen} fontSizeScale={fontSizeScale} isTeacher={isTeacher} presentationTheme={presentationTheme} presentationFont={presentationFont} />;
             case 'categoryTable':
                 return <CategoryTablePlayer step={step as CategoryTableStep} isFullscreen={isFullscreen} fontSizeScale={fontSizeScale} isTeacher={isTeacher} presentationTheme={presentationTheme} presentationFont={presentationFont} />;
-            case 'conceptExplanation':
+            case 'conceptExplanation': {
+                const isKeyConceptsOnly = typeof step.title === 'string'
+                    ? !/açıklama|tanım/i.test(step.title)
+                    : true;
                 return (
                     <ConceptExplanationPlayer 
                         items={step.items || step.cards} 
@@ -686,8 +690,10 @@ export function StepContent({
                         presentationTheme={presentationTheme}
                         presentationFont={presentationFont}
                         isAutoReadEnabled={isAutoReadEnabled}
+                        conceptsOnly={isKeyConceptsOnly}
                     />
                 );
+            }
             case 'content':
             case 'objectiveList':
             case 'accordion': {
@@ -700,6 +706,7 @@ export function StepContent({
                     ((step.items && step.items.length > 0) || (step.cards && step.cards.length > 0) || (typeof step.content === 'string' && step.content.trim().length > 0));
 
                 if (isConceptStep) {
+                    const isKeyConceptsOnly = /anahtar\s+kavram/i.test(step.title) && !/açıklama|tanım/i.test(step.title);
                     return (
                         <ConceptExplanationPlayer 
                             items={step.items || step.cards} 
@@ -713,10 +720,11 @@ export function StepContent({
                             presentationTheme={presentationTheme}
                             presentationFont={presentationFont}
                             isAutoReadEnabled={isAutoReadEnabled}
+                            conceptsOnly={isKeyConceptsOnly}
                         />
                     );
                 }
-                return <ContentListPlayer step={step} revealedSentencesCount={revealedSentencesCount} isFullscreen={isFullscreen} onAnimationStart={onAnimationStart} onAnimationEnd={onAnimationEnd} isSingleCardMode={isSingleCardMode} animationSpeed={animationSpeed} fontSizeScale={fontSizeScale} isTeacher={isTeacher} presentationTheme={presentationTheme} presentationFont={presentationFont} isAutoReadEnabled={isAutoReadEnabled} />;
+                return <ContentListPlayer step={step} revealedSentencesCount={revealedSentencesCount} isFullscreen={isFullscreen} onAnimationStart={onAnimationStart} onAnimationEnd={onAnimationEnd} isSingleCardMode={isSingleCardMode} animationSpeed={animationSpeed} fontSizeScale={fontSizeScale} isTeacher={isTeacher} presentationTheme={presentationTheme} presentationFont={presentationFont} isAutoReadEnabled={isAutoReadEnabled} slideLayoutMode={slideLayoutMode} />;
             }
             case 'visual':
                 return (

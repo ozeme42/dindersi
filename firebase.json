@@ -14,7 +14,9 @@
       "scratch",
       "firebase-debug.log",
       "firebase-debug.*.log",
-      "functions"
+      "functions",
+      "public/uploads/pdfs",
+      "public/dindersiatolyesi.apk"
     ]
   }
 }

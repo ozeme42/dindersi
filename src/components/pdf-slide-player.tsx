@@ -98,7 +98,11 @@ export function PdfSlidePlayer({
     onAllPagesViewed,
     onSlideProgress
 }: PdfSlidePlayerProps) {
-    const rawUrl = (step.pdfUrl || '').trim();
+    const storageBucket = (process.env.NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET || 'tamuyum.firebasestorage.app').trim();
+    const rawInputUrl = (step.pdfUrl || '').trim();
+    const rawUrl = rawInputUrl.startsWith('/uploads/pdfs/')
+        ? `https://storage.googleapis.com/${storageBucket}${rawInputUrl}`
+        : rawInputUrl;
 
     // Servis tespiti
     const isCanva = rawUrl.includes('canva.com');

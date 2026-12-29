@@ -1,11 +1,10 @@
-
 "use client";
 
 import { useAuth } from "@/context/auth-context";
 import { useRouter } from "next/navigation";
-import { useEffect, type ReactNode } from "react";
-import { Loader2 } from "lucide-react";
-import { auth } from "@/lib/firebase";
+import { useEffect, useRef, type ReactNode } from "react";
+import { Loader2, RefreshCw } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 type AuthGuardProps = {
   children: ReactNode;
@@ -13,40 +12,50 @@ type AuthGuardProps = {
 };
 
 export function AuthGuard({ children, role }: AuthGuardProps) {
-  const { user, loading } = useAuth();
+  const { user, loading, profileStatus, logout, retryProfileLoad } = useAuth();
   const router = useRouter();
+  const signingOutRef = useRef(false);
 
   useEffect(() => {
     // If in static build, bypass all auth logic.
-    if (process.env.NEXT_PUBLIC_STATIC_BUILD === 'true') {
-        return;
+    if (process.env.NEXT_PUBLIC_STATIC_BUILD === "true") {
+      return;
     }
-    
-    if (loading) {
-      return; // Still waiting for user state to be determined.
+
+    if (loading || profileStatus === "loading") {
+      return; // Still waiting for auth or profile state to settle.
     }
 
     // If authentication is finished and there's no user, redirect to login.
     if (!user) {
-      router.push("/login");
+      signingOutRef.current = false;
+      router.replace("/login");
       return;
     }
 
-    // If user is authenticated but role is missing (e.g., Firestore doc not found),
-    // it's an invalid state. Log them out and redirect to login.
+    // Only log out when the server explicitly confirms the profile document is missing.
     if (!user.role) {
-      console.error("User is authenticated but role is missing. Logging out.");
-      auth.signOut();
-      router.push("/login");
+      if (profileStatus === "missing" && !signingOutRef.current) {
+        signingOutRef.current = true;
+        console.error("User is authenticated but role is missing on server. Logging out.");
+        void logout().finally(() => {
+          router.replace("/login");
+        });
+      }
       return;
     }
 
     if (user.role === "pending") {
-      auth.signOut();
-      router.push("/login");
+      if (!signingOutRef.current) {
+        signingOutRef.current = true;
+        void logout().finally(() => {
+          router.replace("/login");
+        });
+      }
       return;
     }
 
+    signingOutRef.current = false;
     const requiredRoles = (Array.isArray(role) ? role : [role]) as string[];
 
     // If the user's role does not match the required roles for this page,
@@ -54,19 +63,50 @@ export function AuthGuard({ children, role }: AuthGuardProps) {
     if (!requiredRoles.includes(user.role)) {
       const redirectPath =
         user.role === "teacher" || user.role === "superadmin" ? "/" : "/student";
-      router.push(redirectPath);
+      router.replace(redirectPath);
     }
-  }, [user, loading, role, router]);
+  }, [user, loading, profileStatus, role, router, logout]);
 
   // For static build, if we are here, we can render children immediately.
-  if (process.env.NEXT_PUBLIC_STATIC_BUILD === 'true') {
-      return <>{children}</>;
+  if (process.env.NEXT_PUBLIC_STATIC_BUILD === "true") {
+    return <>{children}</>;
+  }
+
+  // Transient network/server error while loading profile: let user retry instead of logging out.
+  if (!loading && user && !user.role && profileStatus === "error") {
+    return (
+      <div className="flex min-h-[60vh] flex-col items-center justify-center gap-4 px-4 text-center">
+        <p className="text-sm font-bold text-slate-700">
+          Oturum bilgileri alınırken bağlantı sorunu oluştu.
+        </p>
+        <div className="flex items-center gap-2">
+          <Button onClick={retryProfileLoad} className="gap-2">
+            <RefreshCw className="h-4 w-4" />
+            Tekrar Dene
+          </Button>
+          <Button
+            variant="outline"
+            onClick={() => {
+              void logout().finally(() => router.replace("/login"));
+            }}
+          >
+            Giriş Sayfasına Dön
+          </Button>
+        </div>
+      </div>
+    );
   }
 
   const requiredRoles = (Array.isArray(role) ? role : [role]) as string[];
 
   // While loading or redirecting, show a spinner.
-  if (loading || !user || !user.role || !requiredRoles.includes(user.role)) {
+  if (
+    loading ||
+    profileStatus === "loading" ||
+    !user ||
+    !user.role ||
+    !requiredRoles.includes(user.role)
+  ) {
     return (
       <div className="flex h-[calc(100vh-theme(height.16))] items-center justify-center">
         <Loader2 className="h-8 w-8 animate-spin text-primary" />

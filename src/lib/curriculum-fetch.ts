@@ -25,6 +25,8 @@ let memVersion: number | null = null;
 let memFetchedAt = 0;
 let inflightPromise: Promise<number> | null = null;
 let crossTabListenerInstalled = false;
+// After a content save in this browser, ask the server to bypass its freshness cooldown once.
+let serverForceUntil = 0;
 
 function clearMemoryVersion(): void {
     memVersion = null;
@@ -59,6 +61,7 @@ function installCrossTabListener(): void {
 export function invalidateClientCurriculumVersion(): void {
     installCrossTabListener();
     clearMemoryVersion();
+    serverForceUntil = Date.now() + 15_000;
     if (typeof window !== 'undefined') {
         try {
             window.localStorage.setItem(BUST_KEY, String(Date.now()));
@@ -98,12 +101,15 @@ export async function getClientCurriculumVersion(forceCheck: boolean = false): P
 
     inflightPromise = (async () => {
         try {
-            const res = await fetch('/api/curriculum-version', { cache: 'no-store' });
+            const forceServer = serverForceUntil > Date.now();
+            const url = forceServer ? '/api/curriculum-version?force=1' : '/api/curriculum-version';
+            const res = await fetch(url, { cache: 'no-store' });
             if (res.ok) {
                 const data = await res.json();
                 const ver = typeof data?.version === 'number' ? data.version : now;
                 memVersion = ver;
                 memFetchedAt = Date.now();
+                if (forceServer) serverForceUntil = 0;
                 try {
                     window.sessionStorage.setItem(SESSION_KEY, JSON.stringify({ v: ver, ts: memFetchedAt }));
                 } catch {}

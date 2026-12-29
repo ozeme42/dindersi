@@ -1,6 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import fs from 'fs';
-import path from 'path';
+import { getAdminStorageBucket } from '@/lib/firebase-admin';
 
 export async function POST(request: NextRequest) {
     try {
@@ -24,23 +23,26 @@ export async function POST(request: NextRequest) {
         const bytes = await file.arrayBuffer();
         const buffer = Buffer.from(bytes);
 
-        // public/uploads/pdfs klasörünü garanti et
-        const uploadDir = path.join(process.cwd(), 'public', 'uploads', 'pdfs');
-        if (!fs.existsSync(uploadDir)) {
-            fs.mkdirSync(uploadDir, { recursive: true });
-        }
-
         // Dosya adını güvenli hale getir
         const sanitizedName = file.name
             .replace(/[^a-zA-Z0-9._-]/g, '_')
             .replace(/\s+/g, '_');
         const uniqueFileName = `${Date.now()}_${sanitizedName}`;
-        const filePath = path.join(uploadDir, uniqueFileName);
+        const objectPath = `uploads/pdfs/${uniqueFileName}`;
 
-        await fs.promises.writeFile(filePath, buffer);
+        // Doğrudan Firebase Storage'a yükle (konteyner imajını şişirmemesi için)
+        const bucket = getAdminStorageBucket();
+        const remoteFile = bucket.file(objectPath);
+        await remoteFile.save(buffer, {
+            resumable: false,
+            contentType: 'application/pdf',
+            metadata: {
+                cacheControl: 'public, max-age=31536000, immutable',
+            },
+        });
+        await remoteFile.makePublic();
 
-        // Sunucudan doğrudan statik olarak sunulan URL
-        const fileUrl = `/uploads/pdfs/${uniqueFileName}`;
+        const fileUrl = `https://storage.googleapis.com/${bucket.name}/${objectPath}`;
 
         return NextResponse.json({
             success: true,

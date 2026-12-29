@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
@@ -19,21 +19,101 @@ import {
 } from 'lucide-react';
 import { normalizeUsernameInput } from '@/lib/utils';
 import { useToast } from '@/hooks/use-toast';
+import { useAuth } from '@/context/auth-context';
 import Link from 'next/link';
 import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { signInWithEmailAndPassword } from 'firebase/auth';
 import { auth, db } from '@/lib/firebase';
-import { collection, query, where, getDocs } from 'firebase/firestore';
+import {
+  collection,
+  doc,
+  query,
+  where,
+  getDoc,
+  getDocFromServer,
+  getDocs,
+  getDocsFromServer,
+  type Query,
+  type DocumentReference,
+  type DocumentData,
+} from 'firebase/firestore';
 import type { UserProfile } from '@/lib/types';
+
+type LoginCandidate = {
+  uid?: string;
+  email: string;
+  profile?: UserProfile;
+};
+
+function sanitizeLoginIdentifier(raw: string): string {
+  return (raw || '')
+    .replace(/[\u200B-\u200D\uFEFF]/g, '')
+    .replace(/\u00A0/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function getRedirectPath(role?: UserProfile['role']): string {
+  return role === 'teacher' || role === 'superadmin' ? '/' : '/student';
+}
+
+function getAuthErrorMessage(code?: string): string {
+  switch (code) {
+    case 'auth/invalid-credential':
+    case 'auth/wrong-password':
+    case 'auth/user-not-found':
+      return 'Kullanıcı adı, e-posta veya şifre hatalı.';
+    case 'auth/invalid-email':
+      return 'E-posta adresi formatı geçersiz.';
+    case 'auth/too-many-requests':
+      return 'Çok fazla başarısız deneme yapıldı. Lütfen biraz bekleyip tekrar deneyin.';
+    case 'auth/network-request-failed':
+      return 'İnternet bağlantısı kurulamadı. Bağlantınızı kontrol edip tekrar deneyin.';
+    case 'auth/user-disabled':
+      return 'Bu hesap devre dışı bırakılmış. Lütfen öğretmeninizle iletişime geçin.';
+    default:
+      return 'Giriş sırasında bir hata oluştu. Lütfen tekrar deneyin.';
+  }
+}
+
+async function getDocsPreferServer(q: Query<DocumentData>) {
+  try {
+    return await getDocsFromServer(q);
+  } catch (err: any) {
+    if (err?.code === 'unavailable' || err?.code === 'failed-precondition') {
+      return await getDocs(q);
+    }
+    throw err;
+  }
+}
+
+async function getDocPreferServer(ref: DocumentReference<DocumentData>) {
+  try {
+    return await getDocFromServer(ref);
+  } catch (err: any) {
+    if (err?.code === 'unavailable' || err?.code === 'failed-precondition') {
+      return await getDoc(ref);
+    }
+    throw err;
+  }
+}
 
 export default function LoginPage() {
   const router = useRouter();
   const { toast } = useToast();
+  const { user, loading: authLoading, establishSession, logout } = useAuth();
+
   const [isLoading, setIsLoading] = useState(false);
   const [showPassword, setShowPassword] = useState(false);
   const [loginAttemptFailed, setLoginAttemptFailed] = useState(false);
+  const [errorMessage, setErrorMessage] = useState(
+    'Kullanıcı adınızı, e-posta adresinizi veya şifrenizi kontrol edip tekrar deneyin.'
+  );
   const [pendingApproval, setPendingApproval] = useState(false);
+  const [pendingRedirect, setPendingRedirect] = useState<{ uid: string; path: string } | null>(null);
+
+  const submitLockRef = useRef(false);
 
   // If in static mode, redirect to home immediately.
   useEffect(() => {
@@ -42,15 +122,38 @@ export default function LoginPage() {
     }
   }, [router]);
 
+  // Redirect once AuthContext holds the signed-in user with a verified role.
+  useEffect(() => {
+    if (!pendingRedirect) return;
+    if (user?.uid === pendingRedirect.uid && user?.role && user.role !== 'pending') {
+      router.replace(pendingRedirect.path);
+    }
+  }, [pendingRedirect, user, router]);
+
+  // If user already has an active session on /login, send them to their dashboard.
+  useEffect(() => {
+    if (process.env.NEXT_PUBLIC_STATIC_BUILD === 'true') return;
+    if (authLoading || pendingRedirect || submitLockRef.current) return;
+    if (user?.uid && user.role && user.role !== 'pending' && auth.currentUser?.uid === user.uid) {
+      router.replace(getRedirectPath(user.role));
+    }
+  }, [authLoading, pendingRedirect, user, router]);
+
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    if (submitLockRef.current) return;
+    submitLockRef.current = true;
+
     setIsLoading(true);
     setLoginAttemptFailed(false);
     setPendingApproval(false);
+    setErrorMessage(
+      'Kullanıcı adınızı, e-posta adresinizi veya şifrenizi kontrol edip tekrar deneyin.'
+    );
 
     const formData = new FormData(e.currentTarget);
-    const loginInput = ((formData.get('login-identifier') as string) || '').trim();
-    const password = formData.get('password') as string;
+    const loginInput = sanitizeLoginIdentifier((formData.get('login-identifier') as string) || '');
+    const password = (formData.get('password') as string) || '';
     const normalizedUsername = normalizeUsernameInput(loginInput);
 
     if (!loginInput || !password) {
@@ -60,55 +163,80 @@ export default function LoginPage() {
         variant: 'destructive',
       });
       setIsLoading(false);
+      submitLockRef.current = false;
       return;
     }
 
+    let redirectStarted = false;
+
     try {
-      let userDoc: any = null;
+      const candidates: LoginCandidate[] = [];
+      const seenEmails = new Set<string>();
+      let sawPendingOnly = false;
+
+      const addDocCandidates = (docs: Array<{ id: string; data: () => DocumentData }>) => {
+        for (const d of docs) {
+          const data = d.data() as UserProfile;
+          const email = (data.email || '').trim();
+          if (data.role === 'pending') {
+            sawPendingOnly = true;
+            continue;
+          }
+          if (!email) continue;
+          const key = email.toLowerCase();
+          if (seenEmails.has(key)) continue;
+          seenEmails.add(key);
+          candidates.push({ uid: d.id, email, profile: { ...data, uid: d.id } });
+        }
+      };
+
+      const isEmailInput = loginInput.includes('@') && !loginInput.startsWith('@');
 
       // 1. E-posta ile giriş (başında '@' olan kullanıcı adlarını hariç tut)
-      if (loginInput.includes('@') && !loginInput.startsWith('@')) {
-        const emailQuery = query(
-          collection(db, 'users'),
-          where('email', '==', loginInput.toLowerCase())
+      if (isEmailInput) {
+        const lowerEmail = loginInput.toLowerCase();
+        const emailSnap = await getDocsPreferServer(
+          query(collection(db, 'users'), where('email', '==', lowerEmail))
         );
-        const querySnapshot = await getDocs(emailQuery);
-        if (!querySnapshot.empty) {
-          userDoc = querySnapshot.docs[0];
+        if (!emailSnap.empty) {
+          addDocCandidates(emailSnap.docs);
+        } else if (loginInput !== lowerEmail) {
+          const rawEmailSnap = await getDocsPreferServer(
+            query(collection(db, 'users'), where('email', '==', loginInput))
+          );
+          if (!rawEmailSnap.empty) {
+            addDocCandidates(rawEmailSnap.docs);
+          }
         }
       }
 
       // 2. Kullanıcı Adı ile giriş ('@kullanici' veya büyük/küçük harf duyarsız)
-      if (!userDoc && normalizedUsername) {
-        const usernameQuery = query(
-          collection(db, 'users'),
-          where('username', '==', normalizedUsername)
+      if (candidates.length === 0 && !isEmailInput && normalizedUsername) {
+        const usernameSnap = await getDocsPreferServer(
+          query(collection(db, 'users'), where('username', '==', normalizedUsername))
         );
-        const querySnapshot = await getDocs(usernameQuery);
-        if (!querySnapshot.empty) {
-          userDoc = querySnapshot.docs[0];
+        if (!usernameSnap.empty) {
+          addDocCandidates(usernameSnap.docs);
         } else if (loginInput !== normalizedUsername && !loginInput.startsWith('@')) {
-          const rawUsernameQuery = query(
-            collection(db, 'users'),
-            where('username', '==', loginInput)
+          const rawSnap = await getDocsPreferServer(
+            query(collection(db, 'users'), where('username', '==', loginInput))
           );
-          const rawSnap = await getDocs(rawUsernameQuery);
           if (!rawSnap.empty) {
-            userDoc = rawSnap.docs[0];
+            addDocCandidates(rawSnap.docs);
           }
         }
       }
 
       // 3. Ad Soyad ile giriş (eski kayıtlar ve öğretmen panelinden eklenenler için uyumluluk)
-      if (!userDoc && !loginInput.startsWith('@')) {
-        const usersQuery = query(
-          collection(db, 'users'),
-          where('displayName', '==', loginInput)
+      if (candidates.length === 0 && !isEmailInput && !loginInput.startsWith('@')) {
+        const exactSnap = await getDocsPreferServer(
+          query(collection(db, 'users'), where('displayName', '==', loginInput))
         );
-        const querySnapshot = await getDocs(usersQuery);
-        if (!querySnapshot.empty) {
-          userDoc = querySnapshot.docs[0];
-        } else {
+        if (!exactSnap.empty) {
+          addDocCandidates(exactSnap.docs);
+        }
+
+        if (candidates.length === 0) {
           const titleCased = loginInput
             .split(/\s+/)
             .filter(Boolean)
@@ -119,82 +247,143 @@ export default function LoginPage() {
             )
             .join(' ');
           if (titleCased && titleCased !== loginInput) {
-            const titledSnap = await getDocs(
+            const titledSnap = await getDocsPreferServer(
               query(collection(db, 'users'), where('displayName', '==', titleCased))
             );
             if (!titledSnap.empty) {
-              userDoc = titledSnap.docs[0];
+              addDocCandidates(titledSnap.docs);
+            }
+          }
+        }
+
+        if (candidates.length === 0) {
+          const upperCased = loginInput.toLocaleUpperCase('tr-TR');
+          if (upperCased && upperCased !== loginInput) {
+            const upperSnap = await getDocsPreferServer(
+              query(collection(db, 'users'), where('displayName', '==', upperCased))
+            );
+            if (!upperSnap.empty) {
+              addDocCandidates(upperSnap.docs);
             }
           }
         }
       }
 
-      if (!userDoc) {
-        toast({
-          title: 'Giriş Hatası',
-          description: 'Kullanıcı adı, e-posta veya şifre hatalı.',
-          variant: 'destructive',
-        });
+      // E-posta sorgusu boş dönse bile (ör. büyük/küçük harf farkı) Firebase Auth ile doğrudan dene
+      if (isEmailInput && candidates.length === 0 && !sawPendingOnly) {
+        const directEmail = loginInput.trim();
+        candidates.push({ email: directEmail });
+      }
+
+      if (candidates.length === 0) {
+        if (sawPendingOnly) {
+          setPendingApproval(true);
+          return;
+        }
+        const msg = 'Kullanıcı adı, e-posta veya şifre hatalı.';
+        setErrorMessage(msg);
         setLoginAttemptFailed(true);
-        setIsLoading(false);
-        return;
-      }
-
-      const userData = userDoc.data() as UserProfile;
-
-      if (userData.role === 'pending') {
-        setPendingApproval(true);
-        setIsLoading(false);
-        return;
-      }
-
-      if (!userData.email) {
         toast({
           title: 'Giriş Hatası',
-          description: 'Bu kullanıcı için bir e-posta adresi kayıtlı değil.',
+          description: msg,
           variant: 'destructive',
         });
-        setIsLoading(false);
         return;
       }
 
-      try {
-        await signInWithEmailAndPassword(auth, userData.email, password);
-        toast({
-          title: 'Giriş Başarılı!',
-          description: 'Panele yönlendiriliyorsunuz...',
-        });
+      let signedInCredential: Awaited<ReturnType<typeof signInWithEmailAndPassword>> | null = null;
+      let matchedCandidate: LoginCandidate | null = null;
+      let lastAuthError: any = null;
 
-        if (userData.role === 'teacher' || userData.role === 'superadmin') {
-          router.push('/');
-        } else {
-          router.push('/student');
-        }
-      } catch (error: any) {
-        if (error.code === 'auth/invalid-credential' || error.code === 'auth/wrong-password') {
-          toast({
-            title: 'Giriş Hatası',
-            description: 'Kullanıcı adı veya şifre hatalı.',
-            variant: 'destructive',
-          });
-          setLoginAttemptFailed(true);
-        } else {
-          toast({
-            title: 'Giriş Hatası',
-            description: 'Giriş sırasında bir hata oluştu.',
-            variant: 'destructive',
-          });
+      for (const candidate of candidates) {
+        try {
+          signedInCredential = await signInWithEmailAndPassword(auth, candidate.email, password);
+          matchedCandidate = candidate;
+          break;
+        } catch (err: any) {
+          lastAuthError = err;
+          if (
+            err?.code === 'auth/too-many-requests' ||
+            err?.code === 'auth/network-request-failed' ||
+            err?.code === 'auth/user-disabled'
+          ) {
+            break;
+          }
         }
       }
+
+      if (!signedInCredential) {
+        const msg = getAuthErrorMessage(lastAuthError?.code);
+        setErrorMessage(msg);
+        setLoginAttemptFailed(true);
+        toast({
+          title: 'Giriş Hatası',
+          description: msg,
+          variant: 'destructive',
+        });
+        return;
+      }
+
+      // Oturum açıldıktan sonra güncel kullanıcı belgesini doğrula
+      let profile: UserProfile | null =
+        matchedCandidate?.uid === signedInCredential.user.uid && matchedCandidate?.profile
+          ? matchedCandidate.profile
+          : null;
+
+      if (!profile || !profile.role) {
+        const userSnap = await getDocPreferServer(doc(db, 'users', signedInCredential.user.uid));
+        if (userSnap.exists()) {
+          profile = { ...(userSnap.data() as UserProfile), uid: signedInCredential.user.uid };
+        }
+      }
+
+      if (!profile || !profile.role) {
+        await logout();
+        const msg = 'Kullanıcı profili bulunamadı. Lütfen öğretmeninizle iletişime geçin.';
+        setErrorMessage(msg);
+        setLoginAttemptFailed(true);
+        toast({
+          title: 'Giriş Hatası',
+          description: msg,
+          variant: 'destructive',
+        });
+        return;
+      }
+
+      if (profile.role === 'pending') {
+        await logout();
+        setPendingApproval(true);
+        return;
+      }
+
+      // Oturum çerezini yaz ve AuthContext'i yönlendirmeden önce hazırla
+      await establishSession(signedInCredential.user, profile);
+
+      toast({
+        title: 'Giriş Başarılı!',
+        description: 'Panele yönlendiriliyorsunuz...',
+      });
+
+      redirectStarted = true;
+      setPendingRedirect({
+        uid: signedInCredential.user.uid,
+        path: getRedirectPath(profile.role),
+      });
     } catch (error) {
       console.error('Login process error:', error);
+      const msg = 'Giriş sırasında bir sorun oluştu. Lütfen tekrar deneyin.';
+      setErrorMessage(msg);
+      setLoginAttemptFailed(true);
       toast({
         title: 'Beklenmedik Hata',
-        description: 'Giriş sırasında bir sorun oluştu.',
+        description: msg,
         variant: 'destructive',
       });
     } finally {
-      setIsLoading(false);
+      if (!redirectStarted) {
+        setIsLoading(false);
+        submitLockRef.current = false;
+      }
     }
   };
 
@@ -296,7 +485,7 @@ export default function LoginPage() {
                 <div>
                   <h3 className="font-extrabold text-rose-900 text-sm">Giriş Başarısız</h3>
                   <p className="text-xs text-rose-700 mt-0.5 leading-relaxed">
-                    Kullanıcı adınızı, e-posta adresinizi veya şifrenizi kontrol edip tekrar deneyin.
+                    {errorMessage}
                   </p>
                 </div>
               </div>

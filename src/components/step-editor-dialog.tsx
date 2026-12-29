@@ -1601,11 +1601,16 @@ export function StepEditorDialog({ isOpen, onOpenChange, step, onSave, isSaving,
                     </div>
                 );
 
-            case 'conceptExplanation':
+            case 'conceptExplanation': {
+                const isKeyConceptsOnly = typeof editedStep.title === 'string'
+                    ? !/açıklama|tanım/i.test(editedStep.title)
+                    : true;
                 return (
                     <div className="space-y-3">
                         <div className="flex items-center justify-between">
-                            <Label className="text-sm font-bold text-slate-300">Kavram & Tanım Listesi</Label>
+                            <Label className="text-sm font-bold text-slate-300">
+                                {isKeyConceptsOnly ? 'Anahtar Kavram Listesi' : 'Kavram & Tanım Listesi'}
+                            </Label>
                             <Button size="sm" onClick={() => addToArray('items')} className="bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold">
                                 <PlusCircle className="mr-1.5 h-3.5 w-3.5" /> Kavram Ekle
                             </Button>
@@ -1624,16 +1629,19 @@ export function StepEditorDialog({ isOpen, onOpenChange, step, onSave, isSaving,
                                     placeholder="Kavram / Terim Adı (Örn: Adalet)" 
                                     className="bg-slate-950 border-white/10 font-bold"
                                 />
-                                <Textarea 
-                                    value={item.definition || ''} 
-                                    onChange={e => handleArrayChange('items', index, 'definition', e.target.value)} 
-                                    placeholder="Kavramın açıklaması / tanımı..." 
-                                    className="bg-slate-950 border-white/10 min-h-[70px] text-sm"
-                                />
+                                {!isKeyConceptsOnly && (
+                                    <Textarea 
+                                        value={item.definition || ''} 
+                                        onChange={e => handleArrayChange('items', index, 'definition', e.target.value)} 
+                                        placeholder="Kavramın açıklaması / tanımı..." 
+                                        className="bg-slate-950 border-white/10 min-h-[70px] text-sm"
+                                    />
+                                )}
                             </div>
                         ))}
                     </div>
                 );
+            }
 
             case 'flashcard':
                 return (

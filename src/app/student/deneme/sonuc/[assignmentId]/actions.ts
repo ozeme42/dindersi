@@ -5,6 +5,7 @@
 import { db } from "@/lib/firebase";
 import { collection, query, where, getDocs, doc, getDoc, Timestamp } from 'firebase/firestore';
 import type { Assignment, ScoreEvent, Question, UserProfile } from '@/lib/types';
+import { buildDenemeBonusEventId } from '@/lib/deneme-scoring';
 import { unstable_noStore as noStore } from 'next/cache';
 
 export type ExamResultDetails = {
@@ -12,6 +13,7 @@ export type ExamResultDetails = {
     questions: Question[];
     studentAnswers: (string | boolean | null)[];
     scoreEvent: ScoreEvent;
+    bonusPoints?: number;
 };
 
 export async function getExamResultDetails(assignmentId: string, userId: string): Promise<{ success: boolean; data?: ExamResultDetails; error?: string }> {
@@ -56,28 +58,68 @@ export async function getExamResultDetails(assignmentId: string, userId: string)
             ...scoreEventData,
             timestamp: (scoreEventData.timestamp as Timestamp)?.toDate().toISOString(),
         } as ScoreEvent;
+
+        let bonusPoints = 0;
+        try {
+            const bonusSnap = await getDoc(doc(db, 'scoreEvents', buildDenemeBonusEventId(assignmentId, userId)));
+            if (bonusSnap.exists()) {
+                bonusPoints = Number((bonusSnap.data() as any)?.points) || 0;
+            }
+        } catch {
+            bonusPoints = 0;
+        }
         
         if (!assignment.questionIds || assignment.questionIds.length === 0) {
             return { success: false, error: 'Denemede soru bulunamadı.' };
         }
 
-        const questionDocs = await Promise.all(
-            assignment.questionIds.map(id => getDoc(doc(db, 'questions', id)))
-        );
+        const questionsMap = new Map<string, Question>();
 
-        const questions = questionDocs
-            .map(docSnap => docSnap.exists() ? ({ id: docSnap.id, ...docSnap.data() } as Question) : null)
-            .filter((q): q is Question => q !== null);
-            
+        const fetchFromCollection = async (collectionName: 'examQuestions' | 'questions', ids: string[]) => {
+            const uniqueIds = Array.from(new Set(ids.filter(id => !questionsMap.has(id))));
+            if (uniqueIds.length === 0) return;
+            const docs = await Promise.all(uniqueIds.map(id => getDoc(doc(db, collectionName, id))));
+            docs.forEach(docSnap => {
+                if (!docSnap.exists()) return;
+                const data = docSnap.data();
+                questionsMap.set(docSnap.id, {
+                    id: docSnap.id,
+                    text: data.text || data.statement || '',
+                    type: data.type,
+                    options: data.options,
+                    difficulty: data.difficulty,
+                    courseId: data.courseId,
+                    courseName: data.courseName,
+                    unitId: data.unitId,
+                    topicId: data.topicId,
+                    topic: data.topic,
+                    correctAnswer: data.correctAnswer,
+                    explanation: data.explanation,
+                    isTrue: data.isTrue,
+                    classId: data.classId,
+                    className: data.className,
+                    isSkillBased: data.isSkillBased,
+                    skillArea: data.skillArea,
+                    stimulusType: data.stimulusType,
+                    stimulusTitle: data.stimulusTitle,
+                    stimulusText: data.stimulusText,
+                    stimulusImageUrl: data.stimulusImageUrl,
+                } as Question);
+            });
+        };
+
+        await fetchFromCollection('examQuestions', assignment.questionIds);
+        await fetchFromCollection('questions', assignment.questionIds);
+
         // Ensure the order of questions matches the order of answers
-        const questionsMap = new Map(questions.map(q => [q.id, q]));
         const orderedQuestions = assignment.questionIds.map(id => questionsMap.get(id)).filter(Boolean) as Question[];
 
         const finalData: ExamResultDetails = {
             assignment,
             questions: orderedQuestions,
             studentAnswers: scoreEvent.answers || [],
-            scoreEvent: scoreEvent
+            scoreEvent: scoreEvent,
+            bonusPoints,
         };
 
         return { 

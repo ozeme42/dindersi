@@ -7,19 +7,16 @@ import type { Question } from '@/lib/types';
 import { useAuth } from '@/context/auth-context';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { Loader2, ArrowLeft, CheckCircle2, XCircle, AlertTriangle } from 'lucide-react';
+import { Loader2, ArrowLeft, CheckCircle2, XCircle, AlertTriangle, Award } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 import Link from 'next/link';
 import { cn } from '@/lib/utils';
+import { SkillQuestionStimulus } from '@/components/skill-question-stimulus';
+import { FULL_CORRECT_BONUS_LABEL, calculateDenemeScore, isQuestionAnswerCorrect, getQuestionPointValue } from '@/lib/deneme-scoring';
 
 function ResultCard({ question, studentAnswer, index }: { question: Question, studentAnswer: string | boolean | null, index: number }) {
-    let isCorrect = false;
-    if (question.type === 'Doğru/Yanlış') {
-        const correctAnswerBool = question.isTrue ?? (question.correctAnswer === 'Doğru');
-        isCorrect = studentAnswer === correctAnswerBool;
-    } else {
-        isCorrect = studentAnswer === question.correctAnswer;
-    }
+    const isCorrect = isQuestionAnswerCorrect(question, studentAnswer);
+    const pointValue = getQuestionPointValue(question);
 
     const getAnswerText = (answer: any) => {
         if (typeof answer === 'boolean') {
@@ -35,8 +32,27 @@ function ResultCard({ question, studentAnswer, index }: { question: Question, st
                     <span className={cn("w-7 h-7 rounded-lg flex items-center justify-center text-xs shrink-0", isCorrect ? "bg-emerald-100 text-emerald-700" : "bg-rose-100 text-rose-700")}>{index + 1}</span>
                     <span className="flex-1 min-w-0 break-words leading-snug pt-0.5">{question.text}</span>
                 </CardTitle>
+                <div className="mt-2 flex flex-wrap items-center gap-1.5 pl-9">
+                    <span className={cn(
+                        "rounded-lg border px-2 py-0.5 text-[10px] font-black",
+                        isCorrect ? "border-emerald-200 bg-emerald-50 text-emerald-700" : "border-slate-200 bg-slate-50 text-slate-500"
+                    )}>
+                        {question.difficulty || 'Orta'} · {isCorrect ? `+${pointValue}` : `0 / ${pointValue}`} XP
+                    </span>
+                    {question.skillArea && (
+                        <span className="rounded-lg border border-violet-200 bg-violet-50 px-2 py-0.5 text-[10px] font-black text-violet-700">
+                            {question.skillArea}
+                        </span>
+                    )}
+                    {question.stimulusType && (
+                        <span className="rounded-lg border border-slate-200 bg-slate-50 px-2 py-0.5 text-[10px] font-black text-slate-500">
+                            {question.stimulusType} Uyarıcı
+                        </span>
+                    )}
+                </div>
             </CardHeader>
             <CardContent className="p-4 sm:p-5 pt-0 sm:pt-0 space-y-2.5">
+                <SkillQuestionStimulus question={question} className="mb-3" />
                 <div className={cn("p-3 rounded-2xl border", isCorrect ? "bg-emerald-50 border-emerald-200 text-emerald-950" : "bg-rose-50 border-rose-200 text-rose-950")}>
                     <p className="text-[11px] font-extrabold uppercase tracking-wider opacity-75">Senin Cevabın</p>
                     <div className="flex items-start gap-2 mt-1 min-w-0">
@@ -48,6 +64,12 @@ function ResultCard({ question, studentAnswer, index }: { question: Question, st
                     <div className="p-3 rounded-2xl bg-slate-50 border border-slate-200 text-slate-900">
                         <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-500">Doğru Cevap</p>
                         <p className="font-bold text-sm sm:text-base mt-1 break-words text-emerald-700">{getAnswerText(question.correctAnswer ?? (question.isTrue ? 'Doğru' : 'Yanlış'))}</p>
+                    </div>
+                )}
+                {question.explanation && (
+                    <div className="p-3 rounded-2xl bg-indigo-50/70 border border-indigo-200 text-slate-900">
+                        <p className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-600">Çözüm / Açıklama</p>
+                        <p className="mt-1 whitespace-pre-wrap break-words text-sm font-semibold leading-relaxed text-slate-700">{question.explanation}</p>
                     </div>
                 )}
             </CardContent>
@@ -105,18 +127,10 @@ function ExamResultsPage() {
         );
     }
 
-    const { assignment, questions, studentAnswers, scoreEvent } = details;
-    const correctCount = questions.reduce((count, question, index) => {
-        const studentAnswer = studentAnswers[index];
-        let isCorrect = false;
-        if (question.type === 'Doğru/Yanlış') {
-            const correctAnswerBool = question.isTrue ?? (question.correctAnswer === 'Doğru');
-            isCorrect = studentAnswer === correctAnswerBool;
-        } else {
-            isCorrect = studentAnswer === question.correctAnswer;
-        }
-        return count + (isCorrect ? 1 : 0);
-    }, 0);
+    const { assignment, questions, studentAnswers, scoreEvent, bonusPoints = 0 } = details;
+    const calculated = calculateDenemeScore(questions, studentAnswers);
+    const correctCount = calculated.correctCount;
+    const totalPoints = (Number(scoreEvent.points) || 0) + (Number(bonusPoints) || 0);
 
     return (
         <div className="min-h-[100dvh] bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] text-slate-900 overflow-x-hidden">
@@ -135,10 +149,19 @@ function ExamResultsPage() {
                     <CardHeader className="p-4 sm:p-5 pb-2">
                         <CardTitle className="font-headline font-black text-slate-900">Genel Sonuç</CardTitle>
                     </CardHeader>
+                    {bonusPoints > 0 && (
+                        <div className="mx-4 sm:mx-5 mt-1 flex items-center gap-3 rounded-2xl border-2 border-amber-300 bg-amber-50 px-4 py-3">
+                            <Award className="h-6 w-6 shrink-0 text-amber-500" />
+                            <div>
+                                <p className="text-sm font-black text-amber-900">Tüm soruları doğru çözdün! +{bonusPoints} XP {FULL_CORRECT_BONUS_LABEL}</p>
+                                <p className="text-[11px] font-bold text-amber-700">Soru puanı: {scoreEvent.points} XP + Tam çözüm bonusu: {bonusPoints} XP</p>
+                            </div>
+                        </div>
+                    )}
                     <CardContent className="p-4 sm:p-5 pt-2 grid grid-cols-2 md:grid-cols-4 gap-3">
                         <div className="flex flex-col items-center justify-center p-3 bg-amber-50 border-2 border-amber-200 rounded-2xl">
-                            <span className="text-2xl sm:text-3xl font-black text-amber-600 tabular-nums">{scoreEvent.points}</span>
-                            <span className="text-xs font-bold text-amber-800">Puan</span>
+                            <span className="text-2xl sm:text-3xl font-black text-amber-600 tabular-nums">{totalPoints}</span>
+                            <span className="text-xs font-bold text-amber-800">Toplam Puan</span>
                         </div>
                          <div className="flex flex-col items-center justify-center p-3 bg-emerald-50 border-2 border-emerald-200 rounded-2xl">
                             <span className="text-2xl sm:text-3xl font-black text-emerald-600 tabular-nums">{correctCount}</span>
