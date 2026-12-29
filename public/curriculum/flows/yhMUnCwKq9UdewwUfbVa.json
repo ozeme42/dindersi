@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Tahiyyat Duası ve Anlamı",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-kuran-2-3-tahiyyat-duasi.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan; Arapça yazılar, okunuşlar ve örneklerle zenginleştirilmiş renkli ortaokul ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Tahiyyat duası bütün namazların ilk ve son oturuşlarında Kelime-i Şehadet ile okunur.",
