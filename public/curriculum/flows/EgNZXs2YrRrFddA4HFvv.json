@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Harfler ve Özellikleri",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-kuran-1-2-harfler-ve-ozellikleri.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan; Arapça yazılar, okunuşlar ve örneklerle zenginleştirilmiş renkli ortaokul ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Kur'an alfabesindeki yirmi sekiz harf mahreçlerine göre boğaz, dil ve dudak harfleri olarak ayrılır.",

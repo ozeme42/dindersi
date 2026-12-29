@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-kuran-1-1-kuran-ogrenmenin-onemi-ve-adabi.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan; Arapça yazılar, okunuşlar ve örneklerle zenginleştirilmiş renkli ortaokul ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Kur'an okumaya abdestli şekilde Eûzü-Besmele çekerek ve tertil üzere başlamalıyız.",

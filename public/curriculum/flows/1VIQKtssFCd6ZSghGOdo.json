@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Harfleri Yazma",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-kuran-1-3-harfleri-yazma.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan; Arapça yazılar, okunuşlar ve örneklerle zenginleştirilmiş renkli ortaokul ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Kur'an harfleri kelimenin başında ortasında ve sonunda bitişme kurallarına göre farklı şekiller alır.",
