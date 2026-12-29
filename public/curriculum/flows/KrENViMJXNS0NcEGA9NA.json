@@ -66,6 +66,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: Ünite: Kur'an-ı Kerim'i Öğreniyorum",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-kuran-unite-3.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan; Arapça yazılar, okunuşlar ve örneklerle zenginleştirilmiş renkli ortaokul ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "İdgam kuralları sakin nun ve tenvini kendinden sonraki harfe katarak akıcı okunmasını sağlar.",
