@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Tenvin ve Sakin Nunun Hâlleri: İzhar, İhfa ve İklap",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-kuran-4-1-izhar-ihfa-iklap.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan; Arapça yazılar, okunuşlar ve örneklerle zenginleştirilmiş renkli ortaokul ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "İzhar açıkça okumayı, ihfa genizde gizlemeyi, iklap ise mime çevirmeyi ifade eder.",

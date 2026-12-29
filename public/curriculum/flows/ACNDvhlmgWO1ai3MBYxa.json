@@ -66,6 +66,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: Ünite: Kur'an-ı Kerim'i Okuyorum",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-kuran-unite-4.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan; Arapça yazılar, okunuşlar ve örneklerle zenginleştirilmiş renkli ortaokul ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "İzhar ihfa ve iklap kurallarıyla Yasin ve Nâs surelerini tecvide uygun okuyabiliriz.",

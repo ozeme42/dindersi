@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Sureleri Tanıyorum: Ankebut Suresi",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-kuran-3-3-ankebut-suresi.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan; Arapça yazılar, okunuşlar ve örneklerle zenginleştirilmiş renkli ortaokul ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Ankebut suresi Allah'tan başkasını koruyucu sananların dayanağını örümcek ağına benzetir.",
