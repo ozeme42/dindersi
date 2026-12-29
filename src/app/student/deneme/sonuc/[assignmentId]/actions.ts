@@ -8,12 +8,29 @@ import type { Assignment, ScoreEvent, Question, UserProfile } from '@/lib/types'
 import { buildDenemeBonusEventId } from '@/lib/deneme-scoring';
 import { unstable_noStore as noStore } from 'next/cache';
 
+export type ExamRankingEntry = {
+    userId: string;
+    rank: number;
+    displayName: string;
+    avatar?: string | null;
+    photoURL?: string | null;
+    equippedFrameUrl?: string | null;
+    equippedBadgeId?: string | null;
+    totalPoints: number;
+    correctCount?: number;
+    totalCount?: number;
+    isCurrentUser: boolean;
+};
+
 export type ExamResultDetails = {
     assignment: Assignment;
     questions: Question[];
     studentAnswers: (string | boolean | null)[];
     scoreEvent: ScoreEvent;
     bonusPoints?: number;
+    ranking: ExamRankingEntry[];
+    rank?: number;
+    totalParticipants: number;
 };
 
 export async function getExamResultDetails(assignmentId: string, userId: string): Promise<{ success: boolean; data?: ExamResultDetails; error?: string }> {
@@ -68,7 +85,67 @@ export async function getExamResultDetails(assignmentId: string, userId: string)
         } catch {
             bonusPoints = 0;
         }
-        
+
+        // Denemeyi çözen tüm öğrencilerin sıralamasını (toplam puan = soru puanı + tam çözüm bonusu)
+        // tek seferde hesapla; sonuç sayfasında çözümlerle birlikte gösterilir.
+        const ranking: ExamRankingEntry[] = [];
+        let currentRank: number | undefined;
+        try {
+            const rankingSnapshot = await getDocs(
+                query(
+                    collection(db, 'scoreEvents'),
+                    where('gameType', '==', 'Deneme'),
+                    where('context', '==', `Deneme ID: ${assignmentId}`)
+                )
+            );
+            const bestByUser = new Map<string, any>();
+            rankingSnapshot.docs.forEach((docSnap) => {
+                const data = docSnap.data() as any;
+                if (!data?.userId) return;
+                const totalPoints = Number(data.totalPoints ?? data.points ?? 0);
+                const existing = bestByUser.get(data.userId);
+                const existingPoints = existing ? Number(existing.totalPoints ?? existing.points ?? 0) : -1;
+                if (!existing || totalPoints > existingPoints) {
+                    bestByUser.set(data.userId, data);
+                }
+            });
+
+            const rankedRaw = Array.from(bestByUser.entries())
+                .map(([uid, data]) => ({
+                    userId: uid,
+                    totalPoints: Number(data.totalPoints ?? data.points ?? 0),
+                    correctCount: typeof data.correctCount === 'number' ? data.correctCount : undefined,
+                    totalCount: typeof data.totalCount === 'number' ? data.totalCount : undefined,
+                    timestampMs: data.timestamp?.toDate?.().getTime?.() ?? 0,
+                }))
+                .sort((a, b) => (b.totalPoints - a.totalPoints) || (a.timestampMs - b.timestampMs));
+
+            const userDocs = await Promise.all(
+                rankedRaw.map((entry) => getDoc(doc(db, 'users', entry.userId)))
+            );
+
+            rankedRaw.forEach((entry, index) => {
+                const userData = userDocs[index].exists() ? (userDocs[index].data() as any) : null;
+                const rank = index + 1;
+                if (entry.userId === userId) currentRank = rank;
+                ranking.push({
+                    userId: entry.userId,
+                    rank,
+                    displayName: userData?.displayName || userData?.username || 'Öğrenci',
+                    avatar: userData?.avatar ?? null,
+                    photoURL: userData?.photoURL ?? null,
+                    equippedFrameUrl: userData?.equippedFrameUrl ?? null,
+                    equippedBadgeId: userData?.equippedBadgeId ?? null,
+                    totalPoints: entry.totalPoints,
+                    correctCount: entry.correctCount,
+                    totalCount: entry.totalCount,
+                    isCurrentUser: entry.userId === userId,
+                });
+            });
+        } catch (rankingError) {
+            console.error('Error fetching deneme ranking:', rankingError);
+        }
+
         if (!assignment.questionIds || assignment.questionIds.length === 0) {
             return { success: false, error: 'Denemede soru bulunamadı.' };
         }
@@ -120,6 +197,9 @@ export async function getExamResultDetails(assignmentId: string, userId: string)
             studentAnswers: scoreEvent.answers || [],
             scoreEvent: scoreEvent,
             bonusPoints,
+            ranking,
+            rank: currentRank,
+            totalParticipants: ranking.length,
         };
 
         return { 

@@ -7,72 +7,117 @@ import type { Question } from '@/lib/types';
 import { useAuth } from '@/context/auth-context';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { Loader2, ArrowLeft, CheckCircle2, XCircle, AlertTriangle, Award } from 'lucide-react';
+import { Loader2, ArrowLeft, CheckCircle2, XCircle, AlertTriangle, Award, Trophy, Medal, ChevronDown } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 import Link from 'next/link';
 import { cn } from '@/lib/utils';
 import { SkillQuestionStimulus } from '@/components/skill-question-stimulus';
+import { UserAvatar } from '@/components/user-avatar';
 import { FULL_CORRECT_BONUS_LABEL, calculateDenemeScore, isQuestionAnswerCorrect, getQuestionPointValue } from '@/lib/deneme-scoring';
 
-function ResultCard({ question, studentAnswer, index }: { question: Question, studentAnswer: string | boolean | null, index: number }) {
+function getAnswerText(answer: any) {
+    if (typeof answer === 'boolean') {
+        return answer ? 'Doğru' : 'Yanlış';
+    }
+    return answer || 'Boş';
+}
+
+function ResultCard({
+    question,
+    studentAnswer,
+    index,
+    isExpanded,
+    onToggle,
+}: {
+    question: Question;
+    studentAnswer: string | boolean | null;
+    index: number;
+    isExpanded: boolean;
+    onToggle: () => void;
+}) {
     const isCorrect = isQuestionAnswerCorrect(question, studentAnswer);
     const pointValue = getQuestionPointValue(question);
 
-    const getAnswerText = (answer: any) => {
-        if (typeof answer === 'boolean') {
-            return answer ? 'Doğru' : 'Yanlış';
-        }
-        return answer || 'Boş';
-    };
-
     return (
-        <Card className={cn("w-full bg-white rounded-3xl border-2 border-b-[4px] shadow-sm", isCorrect ? 'border-emerald-300 border-b-emerald-400' : 'border-rose-300 border-b-rose-400')}>
-            <CardHeader className="p-4 sm:p-5">
-                <CardTitle className="text-sm sm:text-base flex items-start gap-2.5 min-w-0 text-slate-900 font-extrabold">
-                    <span className={cn("w-7 h-7 rounded-lg flex items-center justify-center text-xs shrink-0", isCorrect ? "bg-emerald-100 text-emerald-700" : "bg-rose-100 text-rose-700")}>{index + 1}</span>
-                    <span className="flex-1 min-w-0 break-words leading-snug pt-0.5">{question.text}</span>
-                </CardTitle>
-                <div className="mt-2 flex flex-wrap items-center gap-1.5 pl-9">
+        <Card className={cn(
+            "w-full overflow-hidden rounded-3xl border-2 border-b-[4px] bg-white shadow-sm transition-colors",
+            isCorrect ? 'border-emerald-300 border-b-emerald-400' : 'border-rose-300 border-b-rose-400'
+        )}>
+            <button
+                type="button"
+                onClick={onToggle}
+                aria-expanded={isExpanded}
+                className="w-full touch-manipulation p-4 text-left transition-colors hover:bg-slate-50/80 sm:p-5"
+            >
+                <span className="flex min-w-0 items-start gap-2.5">
                     <span className={cn(
-                        "rounded-lg border px-2 py-0.5 text-[10px] font-black",
-                        isCorrect ? "border-emerald-200 bg-emerald-50 text-emerald-700" : "border-slate-200 bg-slate-50 text-slate-500"
+                        "flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-xs font-black",
+                        isCorrect ? "bg-emerald-100 text-emerald-700" : "bg-rose-100 text-rose-700"
                     )}>
-                        {question.difficulty || 'Orta'} · {isCorrect ? `+${pointValue}` : `0 / ${pointValue}`} XP
+                        {index + 1}
                     </span>
-                    {question.skillArea && (
-                        <span className="rounded-lg border border-violet-200 bg-violet-50 px-2 py-0.5 text-[10px] font-black text-violet-700">
-                            {question.skillArea}
+                    <span className="min-w-0 flex-1">
+                        <span className="block break-words text-sm font-extrabold leading-snug text-slate-900 sm:text-base">
+                            {question.text}
                         </span>
+                        <span className="mt-2 flex flex-wrap items-center gap-1.5">
+                            <span className={cn(
+                                "rounded-lg border px-2 py-0.5 text-[10px] font-black",
+                                isCorrect ? "border-emerald-200 bg-emerald-50 text-emerald-700" : "border-slate-200 bg-slate-50 text-slate-500"
+                            )}>
+                                {question.difficulty || 'Orta'} · {isCorrect ? `+${pointValue}` : `0 / ${pointValue}`} XP
+                            </span>
+                            {question.skillArea && (
+                                <span className="rounded-lg border border-violet-200 bg-violet-50 px-2 py-0.5 text-[10px] font-black text-violet-700">
+                                    {question.skillArea}
+                                </span>
+                            )}
+                            {question.stimulusType && (
+                                <span className="rounded-lg border border-slate-200 bg-slate-50 px-2 py-0.5 text-[10px] font-black text-slate-500">
+                                    {question.stimulusType} Uyarıcı
+                                </span>
+                            )}
+                            <span className={cn(
+                                "inline-flex items-center gap-1 rounded-lg border px-2 py-0.5 text-[10px] font-black",
+                                isExpanded
+                                    ? "border-violet-200 bg-violet-50 text-violet-700"
+                                    : "border-sky-200 bg-sky-50 text-sky-700"
+                            )}>
+                                {isExpanded ? 'Çözümü Kapat' : 'Çözümü Gör'}
+                                <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', isExpanded && 'rotate-180')} />
+                            </span>
+                        </span>
+                    </span>
+                    {isCorrect
+                        ? <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-emerald-600" />
+                        : <XCircle className="mt-0.5 h-5 w-5 shrink-0 text-rose-600" />}
+                </span>
+            </button>
+
+            {isExpanded && (
+                <div className="space-y-2.5 border-t border-slate-100 p-4 pt-3 sm:p-5 sm:pt-3">
+                    <SkillQuestionStimulus question={question} className="mb-3" />
+                    <div className={cn("rounded-2xl border p-3", isCorrect ? "border-emerald-200 bg-emerald-50 text-emerald-950" : "border-rose-200 bg-rose-50 text-rose-950")}>
+                        <p className="text-[11px] font-extrabold uppercase tracking-wider opacity-75">Senin Cevabın</p>
+                        <div className="mt-1 flex min-w-0 items-start gap-2">
+                            {isCorrect ? <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-emerald-600" /> : <XCircle className="mt-0.5 h-5 w-5 shrink-0 text-rose-600" />}
+                            <p className="min-w-0 flex-1 break-words text-sm font-bold sm:text-base">{getAnswerText(studentAnswer)}</p>
+                        </div>
+                    </div>
+                    {!isCorrect && (
+                        <div className="rounded-2xl border border-slate-200 bg-slate-50 p-3 text-slate-900">
+                            <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-500">Doğru Cevap</p>
+                            <p className="mt-1 break-words text-sm font-bold text-emerald-700 sm:text-base">{getAnswerText(question.correctAnswer ?? (question.isTrue ? 'Doğru' : 'Yanlış'))}</p>
+                        </div>
                     )}
-                    {question.stimulusType && (
-                        <span className="rounded-lg border border-slate-200 bg-slate-50 px-2 py-0.5 text-[10px] font-black text-slate-500">
-                            {question.stimulusType} Uyarıcı
-                        </span>
+                    {question.explanation && (
+                        <div className="rounded-2xl border border-indigo-200 bg-indigo-50/70 p-3 text-slate-900">
+                            <p className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-600">Çözüm / Açıklama</p>
+                            <p className="mt-1 whitespace-pre-wrap break-words text-sm font-semibold leading-relaxed text-slate-700">{question.explanation}</p>
+                        </div>
                     )}
                 </div>
-            </CardHeader>
-            <CardContent className="p-4 sm:p-5 pt-0 sm:pt-0 space-y-2.5">
-                <SkillQuestionStimulus question={question} className="mb-3" />
-                <div className={cn("p-3 rounded-2xl border", isCorrect ? "bg-emerald-50 border-emerald-200 text-emerald-950" : "bg-rose-50 border-rose-200 text-rose-950")}>
-                    <p className="text-[11px] font-extrabold uppercase tracking-wider opacity-75">Senin Cevabın</p>
-                    <div className="flex items-start gap-2 mt-1 min-w-0">
-                        {isCorrect ? <CheckCircle2 className="h-5 w-5 text-emerald-600 shrink-0 mt-0.5" /> : <XCircle className="h-5 w-5 text-rose-600 shrink-0 mt-0.5" />}
-                        <p className="font-bold text-sm sm:text-base break-words min-w-0 flex-1">{getAnswerText(studentAnswer)}</p>
-                    </div>
-                </div>
-                 {!isCorrect && (
-                    <div className="p-3 rounded-2xl bg-slate-50 border border-slate-200 text-slate-900">
-                        <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-500">Doğru Cevap</p>
-                        <p className="font-bold text-sm sm:text-base mt-1 break-words text-emerald-700">{getAnswerText(question.correctAnswer ?? (question.isTrue ? 'Doğru' : 'Yanlış'))}</p>
-                    </div>
-                )}
-                {question.explanation && (
-                    <div className="p-3 rounded-2xl bg-indigo-50/70 border border-indigo-200 text-slate-900">
-                        <p className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-600">Çözüm / Açıklama</p>
-                        <p className="mt-1 whitespace-pre-wrap break-words text-sm font-semibold leading-relaxed text-slate-700">{question.explanation}</p>
-                    </div>
-                )}
-            </CardContent>
+            )}
         </Card>
     );
 }
@@ -87,6 +132,7 @@ function ExamResultsPage() {
     const [details, setDetails] = useState<ExamResultDetails | null>(null);
     const [isLoading, setIsLoading] = useState(true);
     const [error, setError] = useState<string | null>(null);
+    const [expandedQuestions, setExpandedQuestions] = useState<Set<number>>(new Set());
 
     const fetchResults = useCallback(async () => {
         if (!user || !assignmentId) return;
@@ -95,6 +141,7 @@ function ExamResultsPage() {
         const result = await getExamResultDetails(assignmentId, user.uid);
         if (result.success && result.data) {
             setDetails(result.data);
+            setExpandedQuestions(new Set());
         } else {
             setError(result.error || "Sonuçlar getirilemedi.");
             toast({ title: "Hata", description: result.error, variant: "destructive" });
@@ -105,6 +152,15 @@ function ExamResultsPage() {
     useEffect(() => {
         fetchResults();
     }, [fetchResults]);
+
+    const toggleQuestion = (index: number) => {
+        setExpandedQuestions(prev => {
+            const next = new Set(prev);
+            if (next.has(index)) next.delete(index);
+            else next.add(index);
+            return next;
+        });
+    };
 
     if (isLoading) {
         return <div className="flex h-[100dvh] items-center justify-center bg-[#f2f7ff] text-slate-600 font-bold"><Loader2 className="h-8 w-8 animate-spin text-violet-500 mr-2" /> Yükleniyor...</div>;
@@ -127,10 +183,14 @@ function ExamResultsPage() {
         );
     }
 
-    const { assignment, questions, studentAnswers, scoreEvent, bonusPoints = 0 } = details;
+    const { assignment, questions, studentAnswers, scoreEvent, bonusPoints = 0, ranking = [], rank, totalParticipants = 0 } = details;
     const calculated = calculateDenemeScore(questions, studentAnswers);
     const correctCount = calculated.correctCount;
     const totalPoints = (Number(scoreEvent.points) || 0) + (Number(bonusPoints) || 0);
+    const participantCount = totalParticipants || ranking.length;
+    const allExpanded = questions.length > 0 && expandedQuestions.size >= questions.length;
+    const expandAll = () => setExpandedQuestions(new Set(questions.map((_, index) => index)));
+    const collapseAll = () => setExpandedQuestions(new Set());
 
     return (
         <div className="min-h-[100dvh] bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] text-slate-900 overflow-x-hidden">
@@ -178,9 +238,89 @@ function ExamResultsPage() {
                     </CardContent>
                 </Card>
 
-                <div className="space-y-4">
+                {ranking.length > 0 && (
+                    <Card className="mb-6 bg-white border-2 border-amber-200/90 border-b-[5px] border-b-amber-300/80 rounded-3xl shadow-sm">
+                        <CardHeader className="p-4 sm:p-5 pb-3">
+                            <div className="flex flex-wrap items-center justify-between gap-2">
+                                <CardTitle className="flex items-center gap-2 font-headline font-black text-slate-900">
+                                    <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-amber-100 text-amber-600">
+                                        <Trophy className="h-4 w-4" />
+                                    </span>
+                                    Sıralama
+                                </CardTitle>
+                                {typeof rank === 'number' && participantCount > 0 && (
+                                    <span className="inline-flex items-center gap-1.5 rounded-xl border-2 border-amber-200 bg-amber-50 px-3 py-1.5 text-xs font-black text-amber-800 tabular-nums">
+                                        Sıralaman: #{rank} / {participantCount}
+                                    </span>
+                                )}
+                            </div>
+                        </CardHeader>
+                        <CardContent className="p-4 sm:p-5 pt-0">
+                            <div className="space-y-2">
+                                {ranking.map((entry) => (
+                                    <div
+                                        key={entry.userId}
+                                        className={cn(
+                                            "flex items-center gap-2.5 rounded-2xl border-2 px-2.5 py-2 sm:gap-3 sm:px-3",
+                                            entry.isCurrentUser
+                                                ? "border-violet-300 bg-violet-50"
+                                                : "border-slate-200 bg-slate-50/70"
+                                        )}
+                                    >
+                                        <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl border border-slate-200 bg-white text-xs font-black text-slate-600 tabular-nums">
+                                            {entry.rank === 1 ? <Medal className="h-4 w-4 text-amber-500" /> :
+                                                entry.rank === 2 ? <Medal className="h-4 w-4 text-slate-400" /> :
+                                                    entry.rank === 3 ? <Medal className="h-4 w-4 text-orange-500" /> :
+                                                        entry.rank}
+                                        </span>
+                                        <UserAvatar user={entry} className="h-8 w-8 border border-slate-200 shrink-0" />
+                                        <div className="min-w-0 flex-1">
+                                            <div className="flex items-center gap-1.5">
+                                                <span className="truncate text-xs font-black text-slate-900 sm:text-sm">{entry.displayName}</span>
+                                                {entry.isCurrentUser && (
+                                                    <span className="shrink-0 rounded-md bg-violet-600 px-1.5 py-0.5 text-[9px] font-black text-white">SEN</span>
+                                                )}
+                                            </div>
+                                            {typeof entry.correctCount === 'number' && typeof entry.totalCount === 'number' && (
+                                                <p className="text-[10px] font-bold text-slate-500">{entry.correctCount}/{entry.totalCount} doğru</p>
+                                            )}
+                                        </div>
+                                        <span className="shrink-0 text-xs font-black text-violet-600 tabular-nums sm:text-sm">{entry.totalPoints} XP</span>
+                                    </div>
+                                ))}
+                            </div>
+                        </CardContent>
+                    </Card>
+                )}
+
+                <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+                    <h2 className="flex items-center gap-2 font-headline text-lg font-black text-slate-900">
+                        Sorular ve Çözümler
+                        <span className="rounded-lg border border-slate-200 bg-white px-2 py-0.5 text-[11px] font-black text-slate-600 tabular-nums">
+                            {questions.length}
+                        </span>
+                    </h2>
+                    <Button
+                        type="button"
+                        variant="outline"
+                        size="sm"
+                        onClick={allExpanded ? collapseAll : expandAll}
+                        className="h-9 rounded-xl border-2 border-slate-200 bg-white text-[11px] font-black text-slate-700 hover:bg-slate-50"
+                    >
+                        {allExpanded ? 'Tümünü Kapat' : 'Tümünü Aç'}
+                    </Button>
+                </div>
+
+                <div className="space-y-3">
                     {questions.map((q, index) => (
-                        <ResultCard key={q.id} question={q} studentAnswer={studentAnswers[index]} index={index} />
+                        <ResultCard
+                            key={q.id}
+                            question={q}
+                            studentAnswer={studentAnswers[index]}
+                            index={index}
+                            isExpanded={expandedQuestions.has(index)}
+                            onToggle={() => toggleQuestion(index)}
+                        />
                     ))}
                 </div>
             </div>

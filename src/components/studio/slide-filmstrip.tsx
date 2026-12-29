@@ -385,12 +385,6 @@ export function SlideFilmstrip({
                                         >
                                             <BookOpen className="w-3.5 h-3.5 mr-2 text-emerald-600" /> Veri Bankasından Bilgi Kartları
                                         </DropdownMenuItem>
-                                        <DropdownMenuItem 
-                                            onClick={() => onOpenLibrary(['images'], true, 'visual', selectedIndex + 1)}
-                                            className="text-xs font-semibold text-teal-700 focus:bg-teal-50 focus:text-teal-900 rounded-lg cursor-pointer px-2.5 py-1.5"
-                                        >
-                                            <ImageIcon className="w-3.5 h-3.5 mr-2 text-teal-600" /> Arşivden Görsel Ekle...
-                                        </DropdownMenuItem>
                                     </>
                                 )}
                             </DropdownMenuContent>

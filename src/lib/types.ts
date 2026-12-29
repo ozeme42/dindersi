@@ -124,25 +124,6 @@ export type QuestionBankProgress = {
     };
 };
 
-export type ImageAsset = {
-    id: string;
-    title: string;
-    url: string;
-    storagePath?: string | null;
-    teacherId: string;
-    createdAt: any;
-    folderId?: string | null; // ID of the folder it belongs to
-    folderName?: string | null; // Name of the folder for display
-};
-
-export type Folder = {
-    id: string;
-    name: string;
-    teacherId: string;
-    createdAt: any;
-};
-
-
 // Discriminated union for more type-safe lesson steps
 export type ContentStep = { type: 'content'; title: string; content: string; isPublished?: boolean; };
 export type ObjectiveListStep = { type: 'objectiveList'; title: string; items: string[]; isPublished?: boolean; };
@@ -606,15 +587,6 @@ export type Assignment = {
   autoExamSetNumber?: number;
   autoExamSortOrder?: number;
   targetGrade?: string;
-};
-
-export type VideoAsset = {
-  id: string;
-  title: string;
-  description?: string;
-  url: string;
-  teacherId?: string;
-  createdAt?: any;
 };
 
 export type EvaluationScaleColumn = {

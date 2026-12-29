@@ -7,34 +7,25 @@ import { ScrollArea } from '@/components/ui/scroll-area';
 import { Checkbox } from '@/components/ui/checkbox';
 import { Loader2, Library, PlusCircle, AlertTriangle, Search, Check, Filter } from 'lucide-react';
 import { getLibraryItems, type LibraryFilter } from '@/app/teacher/content-creation/edit/library-actions';
-import type { Question, ActivityItem, LessonStep, Course, Unit, Topic, SchoolClass, ImageAsset } from '@/lib/types';
+import type { Question, ActivityItem, LessonStep, Course, Unit, Topic, SchoolClass } from '@/lib/types';
 import { Badge } from './ui/badge';
 import { useToast } from '@/hooks/use-toast';
 import { db } from '@/lib/firebase';
 import { collection, getDocs, query, orderBy, where, doc, getDoc } from 'firebase/firestore';
 import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
 import { Card, CardContent, CardFooter } from './ui/card';
-import { cn, transformGoogleDriveImageUrl } from '@/lib/utils';
+import { cn } from '@/lib/utils';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from './ui/select';
 import { Input } from './ui/input';
 import { Label } from './ui/label';
 import { Alert, AlertDescription, AlertTitle } from './ui/alert';
-import Image from 'next/image';
 
-type LibraryItem = Question | ActivityItem | ImageAsset;
+type LibraryItem = Question | ActivityItem;
 
 function LibraryItemCard({ item, onSelect, isSelected }: { item: LibraryItem, onSelect: (item: LibraryItem) => void, isSelected: boolean }) {
     const isQuestion = 'text' in item && 'type' in item && ['Çoktan Seçmeli', 'Doğru/Yanlış', 'Boşluk Doldurma'].includes((item as any).type);
-    const isImage = 'url' in item && ('storagePath' in item || !('type' in item));
 
     const renderContent = () => {
-        if (isImage) {
-            return (
-                <div className="relative w-full aspect-video rounded-xl overflow-hidden bg-slate-900 border border-white/10">
-                    <Image src={transformGoogleDriveImageUrl((item as ImageAsset).url)} alt={(item as ImageAsset).title || 'Görsel'} fill unoptimized className="object-cover" />
-                </div>
-            );
-        }
         if (isQuestion) {
             const q = item as Question;
             return (
@@ -88,9 +79,6 @@ function LibraryItemCard({ item, onSelect, isSelected }: { item: LibraryItem, on
     };
     
     const renderTypeBadge = () => {
-        if (isImage) {
-            return <Badge variant="secondary" className="bg-emerald-500/10 text-emerald-400 border-emerald-500/20 text-[10px]">Görsel</Badge>;
-        }
         if (isQuestion) {
             const q = item as Question;
             return (
@@ -128,7 +116,6 @@ function LibraryItemCard({ item, onSelect, isSelected }: { item: LibraryItem, on
         >
             <CardContent className="p-4 flex-grow space-y-2">
                 {renderContent()}
-                {isImage && <p className="text-xs font-bold text-slate-200 pt-1 truncate">{(item as ImageAsset).title}</p>}
             </CardContent>
             <CardFooter className="p-3 bg-slate-950/50 border-t border-white/5 flex justify-between items-center">
                 {renderTypeBadge()}
@@ -148,7 +135,7 @@ export function LibraryImportDialog({ isOpen, onOpenChange, onItemsSelected, con
     onOpenChange: (open: boolean) => void;
     onItemsSelected: (items: LibraryItem[], stepType: LessonStep['type'] | 'keyConcepts' | 'questions' | 'anagramGame') => void;
     context: { courseId?: string | null, unitId?: string | null, topicId?: string | null };
-    config: { filter: (ActivityItem['type'] | 'questions' | 'images')[]; multiSelect: boolean; stepType: LessonStep['type'] | 'keyConcepts' | 'questions' | 'anagramGame'; };
+    config: { filter: (ActivityItem['type'] | 'questions')[]; multiSelect: boolean; stepType: LessonStep['type'] | 'keyConcepts' | 'questions' | 'anagramGame'; };
 }) {
     const [items, setItems] = useState<LibraryItem[]>([]);
     const [isLoading, setIsLoading] = useState(false);
@@ -160,30 +147,29 @@ export function LibraryImportDialog({ isOpen, onOpenChange, onItemsSelected, con
     const [allCourses, setAllCourses] = useState<(Course & { units: (Unit & { topics: Topic[]})[]})[]>([]);
     
     const [filters, setFilters] = useState<LibraryFilter>({
-        type: config.filter.includes('questions') ? 'questions' : (config.filter.includes('images') ? 'images' : 'activities'),
+        type: config.filter.includes('questions') ? 'questions' : 'activities',
     });
     
     const { toast } = useToast();
-    const isImageType = useMemo(() => config.filter.includes('images'), [config]);
 
     useEffect(() => {
         if (!isOpen) return;
         let cancelled = false;
 
-        const targetFilterType = config.filter.includes('questions') ? 'questions' : (config.filter.includes('images') ? 'images' : 'activities');
+        const targetFilterType = config.filter.includes('questions') ? 'questions' : 'activities';
         const nextFilters: LibraryFilter = {
             type: targetFilterType,
             classId: filters.classId || null,
-            courseId: isImageType ? null : context?.courseId || null,
-            unitId: isImageType ? null : context?.unitId || null,
-            topicId: isImageType ? null : context?.topicId || null,
+            courseId: context?.courseId || null,
+            unitId: context?.unitId || null,
+            topicId: context?.topicId || null,
             searchTerm: '',
         };
         setFilters(nextFilters);
         setSearchTerm('');
         setSelectedItemIds(new Set());
 
-        if (!isImageType && allClasses.length === 0) {
+        if (allClasses.length === 0) {
             const fetchFilterData = async () => {
                 try {
                     const [classesSnapshot, coursesSnapshot] = await Promise.all([
@@ -228,12 +214,12 @@ export function LibraryImportDialog({ isOpen, onOpenChange, onItemsSelected, con
         }
         return () => { cancelled = true; };
         // eslint-disable-next-line react-hooks/exhaustive-deps
-    }, [isOpen, context?.courseId, context?.unitId, context?.topicId, config.filter, isImageType]);
+    }, [isOpen, context?.courseId, context?.unitId, context?.topicId, config.filter]);
     
     useEffect(() => {
         if (!isOpen) return;
         let cancelled = false;
-        const expectedType = config.filter.includes('questions') ? 'questions' : (config.filter.includes('images') ? 'images' : 'activities');
+        const expectedType = config.filter.includes('questions') ? 'questions' : 'activities';
         if (filters.type !== expectedType) return;
 
         const fetchItems = async () => {
@@ -242,7 +228,7 @@ export function LibraryImportDialog({ isOpen, onOpenChange, onItemsSelected, con
             
             const filterPayload: LibraryFilter = { 
                 ...filters, 
-                activityTypes: config.filter.filter(f => !['questions', 'images'].includes(f)) as ActivityItem['type'][],
+                activityTypes: config.filter.filter(f => f !== 'questions') as ActivityItem['type'][],
                 questionTypes: config.filter.includes('questions') ? ['Çoktan Seçmeli', 'Doğru/Yanlış', 'Boşluk Doldurma'] : [],
                 searchTerm,
             };
@@ -251,7 +237,7 @@ export function LibraryImportDialog({ isOpen, onOpenChange, onItemsSelected, con
             let combinedItems: LibraryItem[] = Array.isArray(serverItems) ? [...serverItems] : [];
 
             // İstemci tarafı yedek okuma (Firestore tek alanlı sorgu + statik JSON + yazilacaklar)
-            if (!isImageType && combinedItems.length === 0) {
+            if (combinedItems.length === 0) {
                 const isQuestions = expectedType === 'questions';
                 const wantConcept = config.filter.includes('concept');
                 const wantDef = config.filter.includes('definition');
@@ -392,7 +378,7 @@ export function LibraryImportDialog({ isOpen, onOpenChange, onItemsSelected, con
         };
         fetchItems();
         return () => { cancelled = true; };
-    }, [isOpen, filters, config.filter, searchTerm, isImageType]);
+    }, [isOpen, filters, config.filter, searchTerm]);
 
     const filteredItems = useMemo(() => {
         if (!items || items.length === 0) return [];
@@ -561,26 +547,24 @@ export function LibraryImportDialog({ isOpen, onOpenChange, onItemsSelected, con
                         </div>
                     </div>
 
-                    {!isImageType && (
-                        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-2 pt-3">
-                            <Select value={filters.classId || 'all'} onValueChange={v => setFilters(f => ({ ...f, classId: v === 'all' ? null : v, courseId: null, unitId: null, topicId: null }))}>
-                                <SelectTrigger className="bg-slate-900 border-white/10 text-xs h-9 rounded-xl"><SelectValue placeholder="Tüm Sınıflar" /></SelectTrigger>
-                                <SelectContent className="bg-slate-900 border-white/15 text-white"><SelectItem value="all">Tüm Sınıflar</SelectItem>{allClasses.map(c => <SelectItem key={c.id} value={c.id}>{c.name}</SelectItem>)}</SelectContent>
-                            </Select>
-                            <Select value={filters.courseId || 'all'} onValueChange={v => setFilters(f => ({ ...f, courseId: v === 'all' ? null : v, unitId: null, topicId: null }))} disabled={filteredCourses.length === 0}>
-                                <SelectTrigger className="bg-slate-900 border-white/10 text-xs h-9 rounded-xl"><SelectValue placeholder="Tüm Dersler" /></SelectTrigger>
-                                <SelectContent className="bg-slate-900 border-white/15 text-white"><SelectItem value="all">Tüm Dersler</SelectItem>{filteredCourses.map(c => <SelectItem key={c.id} value={c.id}>{c.title}</SelectItem>)}</SelectContent>
-                            </Select>
-                            <Select value={filters.unitId || 'all'} onValueChange={v => setFilters(f => ({ ...f, unitId: v === 'all' ? null : v, topicId: null }))} disabled={!filters.courseId}>
-                                <SelectTrigger className="bg-slate-900 border-white/10 text-xs h-9 rounded-xl"><SelectValue placeholder="Tüm Üniteler" /></SelectTrigger>
-                                <SelectContent className="bg-slate-900 border-white/15 text-white"><SelectItem value="all">Tüm Üniteler</SelectItem>{filteredUnits.map(u => <SelectItem key={u.id} value={u.id}>{u.title}</SelectItem>)}</SelectContent>
-                            </Select>
-                            <Select value={filters.topicId || 'all'} onValueChange={v => setFilters(f => ({ ...f, topicId: v === 'all' ? null : v }))} disabled={!filters.unitId}>
-                                <SelectTrigger className="bg-slate-900 border-white/10 text-xs h-9 rounded-xl"><SelectValue placeholder="Tüm Konular" /></SelectTrigger>
-                                <SelectContent className="bg-slate-900 border-white/15 text-white"><SelectItem value="all">Tüm Konular</SelectItem>{filteredTopics.map(t => <SelectItem key={t.id} value={t.id}>{t.title}</SelectItem>)}</SelectContent>
-                            </Select>
-                        </div>
-                    )}
+                    <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-2 pt-3">
+                        <Select value={filters.classId || 'all'} onValueChange={v => setFilters(f => ({ ...f, classId: v === 'all' ? null : v, courseId: null, unitId: null, topicId: null }))}>
+                            <SelectTrigger className="bg-slate-900 border-white/10 text-xs h-9 rounded-xl"><SelectValue placeholder="Tüm Sınıflar" /></SelectTrigger>
+                            <SelectContent className="bg-slate-900 border-white/15 text-white"><SelectItem value="all">Tüm Sınıflar</SelectItem>{allClasses.map(c => <SelectItem key={c.id} value={c.id}>{c.name}</SelectItem>)}</SelectContent>
+                        </Select>
+                        <Select value={filters.courseId || 'all'} onValueChange={v => setFilters(f => ({ ...f, courseId: v === 'all' ? null : v, unitId: null, topicId: null }))} disabled={filteredCourses.length === 0}>
+                            <SelectTrigger className="bg-slate-900 border-white/10 text-xs h-9 rounded-xl"><SelectValue placeholder="Tüm Dersler" /></SelectTrigger>
+                            <SelectContent className="bg-slate-900 border-white/15 text-white"><SelectItem value="all">Tüm Dersler</SelectItem>{filteredCourses.map(c => <SelectItem key={c.id} value={c.id}>{c.title}</SelectItem>)}</SelectContent>
+                        </Select>
+                        <Select value={filters.unitId || 'all'} onValueChange={v => setFilters(f => ({ ...f, unitId: v === 'all' ? null : v, topicId: null }))} disabled={!filters.courseId}>
+                            <SelectTrigger className="bg-slate-900 border-white/10 text-xs h-9 rounded-xl"><SelectValue placeholder="Tüm Üniteler" /></SelectTrigger>
+                            <SelectContent className="bg-slate-900 border-white/15 text-white"><SelectItem value="all">Tüm Üniteler</SelectItem>{filteredUnits.map(u => <SelectItem key={u.id} value={u.id}>{u.title}</SelectItem>)}</SelectContent>
+                        </Select>
+                        <Select value={filters.topicId || 'all'} onValueChange={v => setFilters(f => ({ ...f, topicId: v === 'all' ? null : v }))} disabled={!filters.unitId}>
+                            <SelectTrigger className="bg-slate-900 border-white/10 text-xs h-9 rounded-xl"><SelectValue placeholder="Tüm Konular" /></SelectTrigger>
+                            <SelectContent className="bg-slate-900 border-white/15 text-white"><SelectItem value="all">Tüm Konular</SelectItem>{filteredTopics.map(t => <SelectItem key={t.id} value={t.id}>{t.title}</SelectItem>)}</SelectContent>
+                        </Select>
+                    </div>
                 </DialogHeader>
                 
                 <div className="flex-grow overflow-hidden p-5">

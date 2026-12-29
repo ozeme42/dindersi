@@ -107,7 +107,9 @@ export async function getStudentExams(userId?: string): Promise<{ success: boole
             
             let solvedEvent: EnrichedAssignment['solvedEvent'] = undefined;
             if(solvedEventData) {
-                allParticipantsEvents.sort((a, b) => (b.points || 0) - (a.points || 0));
+                const getTotalPoints = (event: ScoreEvent) =>
+                    Number((event as any).totalPoints ?? event.points ?? 0);
+                allParticipantsEvents.sort((a, b) => getTotalPoints(b) - getTotalPoints(a));
                 rank = allParticipantsEvents.findIndex(e => e.userId === userId) + 1;
                 
                 const studentDocId = scoreEventsSnapshot.docs.find(d => d.data().userId === userId)?.id;

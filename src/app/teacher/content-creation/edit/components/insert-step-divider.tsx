@@ -9,7 +9,7 @@ import {
     DropdownMenuSeparator,
     DropdownMenuTrigger
 } from '@/components/ui/dropdown-menu';
-import { BookOpen, Gamepad2, Image as ImageIcon, Plus, Puzzle, Shuffle, Sparkles } from 'lucide-react';
+import { BookOpen, Gamepad2, Plus, Puzzle, Shuffle, Sparkles } from 'lucide-react';
 
 export interface InsertStepDividerProps {
     onAddStep: (type: LessonStep['type'], title: string, atIndex?: number) => void;
@@ -103,12 +103,6 @@ export function InsertStepDivider({
                                     className="text-xs font-semibold text-emerald-700 focus:bg-emerald-50 focus:text-emerald-900 rounded-lg cursor-pointer px-2.5 py-1.5"
                                 >
                                     <BookOpen className="w-3.5 h-3.5 mr-2 text-emerald-600" /> Veri Bankasından Bilgi Kartları
-                                </DropdownMenuItem>
-                                <DropdownMenuItem
-                                    onClick={() => onOpenLibrary(['images'], true, 'visual', insertIndex)}
-                                    className="text-xs font-semibold text-teal-700 focus:bg-teal-50 focus:text-teal-900 rounded-lg cursor-pointer px-2.5 py-1.5"
-                                >
-                                    <ImageIcon className="w-3.5 h-3.5 mr-2 text-teal-600" /> Arşivden Görsel Ekle...
                                 </DropdownMenuItem>
                                 {onImportSavedTopicNotes && (
                                     <DropdownMenuItem

@@ -103,12 +103,13 @@ function ExamRanking({ assignment }: { assignment: any }) {
                 userDocs.forEach(u => {
                     if (u.exists()) userMap.set(u.id, { uid: u.id, ...u.data() });
                 });
+                const getTotal = (event: any) => Number(event?.totalPoints ?? event?.points ?? 0);
                 const sorted = events
                     .map(scoreEvent => ({
                         student: userMap.get(scoreEvent.userId) || { uid: scoreEvent.userId, displayName: 'Öğrenci' },
                         scoreEvent,
                     }))
-                    .sort((a, b) => (b.scoreEvent?.points ?? 0) - (a.scoreEvent?.points ?? 0));
+                    .sort((a, b) => getTotal(b.scoreEvent) - getTotal(a.scoreEvent));
                 if (!cancelled) setEntries(sorted);
             } catch (err) {
                 console.error('Error fetching leaderboard:', err);
@@ -360,7 +361,7 @@ function TopicExamCard({ assignment, fallbackSetNumber }: { assignment: any; fal
                     </div>
                     {showRanking && <ExamRanking assignment={assignment} />}
                     <Button asChild variant="outline" className="h-11 w-full rounded-2xl border-2 border-slate-200 border-b-4 border-b-slate-300 bg-white text-xs font-extrabold text-slate-800 hover:bg-slate-50">
-                        <Link href={`/student/deneme/sonuc/${assignment.id}`}>Sonuçları İncele <FileText className="ml-2 h-4 w-4 text-violet-500" /></Link>
+                        <Link href={`/student/deneme/sonuc/${assignment.id}`}>Çözümler ve Sıralama <Trophy className="ml-2 h-4 w-4 text-amber-500" /></Link>
                     </Button>
                 </div>
             ) : (

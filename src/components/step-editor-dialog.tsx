@@ -35,7 +35,7 @@ import type {
     ActivityItem, LessonStep, AnagramGameStep, AnagramFlashcardStep, 
     SentenceScrambleStep, FlashcardStep, AccordionStep, ConceptExplanationStep, 
     FitbStep, IframeStep, McqStep, ObjectiveListStep, TfStep, TrueFalseListStep, 
-    VideoStep, VisualStep, Question, ImageAsset, Course, Unit, Topic, SchoolClass, HtmlSlideStep, PdfSlideStep, HookQuestionStep,
+    VideoStep, VisualStep, Question, Course, Unit, Topic, SchoolClass, HtmlSlideStep, PdfSlideStep, HookQuestionStep,
     NotebookNoteStep, ProcessFlowStep, ConceptMatrixStep, CategoryTableStep, CategoryTableColumn,
     TopicOutlineStep, TopicOutlineItem, MiniGameStep, MiniGameQuestion,
     OpenEndedQuestionsStep, OpenEndedQuestionItem,
@@ -752,7 +752,7 @@ export function StepEditorDialog({ isOpen, onOpenChange, step, onSave, isSaving,
         }
     };
 
-    const handleSelectFromLibrary = (items: (ActivityItem | Question | ImageAsset)[], stepType: any) => {
+    const handleSelectFromLibrary = (items: (ActivityItem | Question)[], stepType: any) => {
         if (!editedStep || items.length === 0) return;
 
         if (stepType === 'flashcard') {

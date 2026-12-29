@@ -1,29 +1,22 @@
 'use server';
 
 import { db } from "@/lib/firebase";
-import { collection, getDocs, query, where, orderBy, Query, limit, doc, getDoc } from "firebase/firestore";
-import type { Question, ActivityItem, ImageAsset } from "@/lib/types";
+import { collection, getDocs, query, where, Query, doc, getDoc } from "firebase/firestore";
+import type { Question, ActivityItem } from "@/lib/types";
 
 export type LibraryFilter = {
     classId?: string | null;
     courseId?: string | null;
     unitId?: string | null;
     topicId?: string | null;
-    type: 'questions' | 'activities' | 'images';
+    type: 'questions' | 'activities';
     questionTypes?: Question['type'][];
     activityTypes?: ActivityItem['type'][];
     searchTerm?: string;
 };
 
-export async function getLibraryItems(filters: LibraryFilter): Promise<{ items: (Question | ActivityItem | ImageAsset)[], error?: string }> {
+export async function getLibraryItems(filters: LibraryFilter): Promise<{ items: (Question | ActivityItem)[], error?: string }> {
     try {
-        if (filters.type === 'images') {
-            const imagesQuery = query(collection(db, 'imageLibrary'), orderBy('createdAt', 'desc'), limit(100));
-            const snapshot = await getDocs(imagesQuery);
-            const items = snapshot.docs.map(doc => ({ id: doc.id, ...doc.data() } as ImageAsset));
-            return { items: JSON.parse(JSON.stringify(items)) };
-        }
-
         const isQuestions = filters.type === 'questions';
         const collectionName = isQuestions ? "questions" : "activityItems";
         

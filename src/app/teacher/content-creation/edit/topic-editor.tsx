@@ -4,13 +4,13 @@ import { Suspense, useState, useEffect, useCallback, useMemo, useRef } from 'rea
 import { useSearchParams, useRouter, useParams } from 'next/navigation';
 import { db } from '@/lib/firebase';
 import { doc, getDoc, collection, query, where, getDocs } from 'firebase/firestore';
-import type { LessonStep, Topic, AccordionStep, ActivityLinkStep, ActivityItem, Question, ImageAsset, NotebookNoteStep, CategoryTableStep } from '@/lib/types';
+import type { LessonStep, Topic, AccordionStep, ActivityLinkStep, ActivityItem, Question, NotebookNoteStep, CategoryTableStep } from '@/lib/types';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { 
     Loader2, BookOpen, Save, ArrowLeft, Sparkles, 
     Eye, Upload, Gamepad2, Shuffle, 
-    Puzzle, Video, FileText, Image as ImageIcon, GraduationCap, HelpCircle,
+    Puzzle, Video, FileText, GraduationCap, HelpCircle,
     ChevronDown, Plus, Wand2, Send, Layers, Undo2, Redo2, ExternalLink, CheckCircle2, AlertCircle,
     History, Trash2, AlertTriangle, CloudUpload, ClipboardList, Clock
 } from 'lucide-react';
@@ -827,12 +827,6 @@ export function TopicEditor({
                     };
                 }
             });
-        } else if (stepType === 'visual') {
-            generatedSteps = items.map(item => ({
-                type: 'visual',
-                title: (item as ImageAsset).title || 'Görsel',
-                imageUrl: (item as ImageAsset).url
-            }));
         }
 
         const newStepsWithIds = generatedSteps.map((step, index) => ({
@@ -1059,7 +1053,6 @@ export function TopicEditor({
         { label: 'Akordiyon Özet', type: 'accordion', defaultTitle: 'Konu Özeti' },
         { label: 'Veri Bankası: Tanım Kartları', action: () => handleOpenLibrary(['definition'], true, 'keyConcepts') },
         { label: 'Veri Bankası: Bilgi Kartları', action: () => handleOpenLibrary(['definition'], true, 'flashcard') },
-        { label: 'Arşivden Görsel Ekle', action: () => handleOpenLibrary(['images'], true, 'visual') },
     ];
 
     const degerlendirmeStepOptions: { label: string, type?: LessonStep['type'], defaultTitle?: string, action?: () => void }[] = [
@@ -1664,12 +1657,6 @@ export function TopicEditor({
                                                 className="text-xs font-bold text-emerald-700 focus:bg-emerald-50 focus:text-emerald-900 rounded-lg cursor-pointer px-2.5 py-1.5"
                                             >
                                                 <BookOpen className="w-3.5 h-3.5 mr-2 text-emerald-600" /> Veri Bankasından Bilgi Kartları
-                                            </DropdownMenuItem>
-                                            <DropdownMenuItem
-                                                onClick={() => handleOpenLibrary(['images'], true, 'visual')}
-                                                className="text-xs font-bold text-teal-700 focus:bg-teal-50 focus:text-teal-900 rounded-lg cursor-pointer px-2.5 py-1.5"
-                                            >
-                                                <ImageIcon className="w-3.5 h-3.5 mr-2 text-teal-600" /> Arşivden Görsel Ekle...
                                             </DropdownMenuItem>
                                             <DropdownMenuItem
                                                 onClick={() => handleImportSavedTopicNotes()}
