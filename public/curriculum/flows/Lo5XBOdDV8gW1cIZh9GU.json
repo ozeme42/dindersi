@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Peltek Harfler",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-kuran-1-2-peltek-harfler.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan; Arapça yazılar, okunuşlar ve örneklerle zenginleştirilmiş renkli ortaokul ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Peltek harfler olan se zel ve zı dil ucu üst ön dişlere değdirilerek okunur.",

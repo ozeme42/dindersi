@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Bakara Suresinin 84-105. Ayetleri",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-kuran-1-3-bakara-84-105.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan; Arapça yazılar, okunuşlar ve örneklerle zenginleştirilmiş renkli ortaokul ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Bakara suresinin bu ayetleri ahde vefa kitabın bütününe iman ve sözde nezaket öğretir.",
