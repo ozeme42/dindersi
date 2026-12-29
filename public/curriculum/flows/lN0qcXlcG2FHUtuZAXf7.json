@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Med Harfleri",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-kuran-3-1-med-harfleri.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan; Arapça yazılar, okunuşlar ve örneklerle zenginleştirilmiş renkli ortaokul ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Med harfleri olan elif vav ve ya kendilerinden önceki harfi bir elif miktarı uzatır.",
