@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Tenvin ve Sakin Nunun Hâlleri: İdgamlar",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-kuran-3-1-idgamlar.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan; Arapça yazılar, okunuşlar ve örneklerle zenginleştirilmiş renkli ortaokul ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Tenvin veya sakin nun iki ayrı kelimede yermelün harfleriyle karşılaşınca idgam yapılır.",

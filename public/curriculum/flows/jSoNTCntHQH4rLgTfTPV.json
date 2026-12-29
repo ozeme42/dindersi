@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Bakara Suresinin 135-163. Ayetleri",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-kuran-3-2-bakara-135-163.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan; Arapça yazılar, okunuşlar ve örneklerle zenginleştirilmiş renkli ortaokul ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Bakara suresinin bu ayetleri kıble birliğini dengeli ümmet olmayı ve sabrı öğretir.",
