@@ -66,6 +66,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: 4.ÜNİTE İSLAM VE GÜNLÜK HAYAT",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-tdb-unite-4.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "İslam ahlakı, bireyin hem Allah'a hem de çevresine karşı güzel davranışlar sergilemesini hedefler.",

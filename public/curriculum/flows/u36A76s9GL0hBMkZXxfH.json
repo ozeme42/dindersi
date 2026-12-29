@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Esmayıhüsnayı Tanıyorum",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-tdb-4-5-esmayihusnayi-taniyorum.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan ayrıntılı, renkli ve ortaokul düzeyinde ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Yüce Allah'ın en güzel isimlerini öğrenmek O'nu daha yakından tanımamızı sağlar.",
