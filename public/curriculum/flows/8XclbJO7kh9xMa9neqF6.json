@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Tecvit Bilgisi",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-kuran-2-2-tecvit-bilgisi.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan; Arapça yazılar, okunuşlar ve örneklerle zenginleştirilmiş renkli ortaokul ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Meddiarız meddilazım meddilin izhar ve iklap kuralları Kur'an tilavetini güzelleştirir.",

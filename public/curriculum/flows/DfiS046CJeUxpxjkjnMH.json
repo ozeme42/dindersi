@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Okunacak Sure ve Ayetler",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-kuran-2-1-okunacak-sure-ve-ayetler.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan; Arapça yazılar, okunuşlar ve örneklerle zenginleştirilmiş renkli ortaokul ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Mülk ve Fetih surelerinden seçilen ayetler tecvit ve tertil üzere okunarak mesajları kavranır.",
