@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: İhlas ve Kevser Sureleri ile Anlamları",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-kuran-4-4-ihlas-ve-kevser-sureleri.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan; Arapça yazılar, okunuşlar ve örneklerle zenginleştirilmiş renkli ortaokul ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "İhlas suresi Allah'ın birliğini anlatırken Kevser suresi şükür namaz ve kurban emreder.",
