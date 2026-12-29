@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Bakara Suresinin 106-134. Ayetleri",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-kuran-2-2-bakara-106-134.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan; Arapça yazılar, okunuşlar ve örneklerle zenginleştirilmiş renkli ortaokul ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Bakara suresinin bu ayetleri tertil ile okunarak Kâbe'nin inşası ve Allah'a teslimiyet hatırlanır.",

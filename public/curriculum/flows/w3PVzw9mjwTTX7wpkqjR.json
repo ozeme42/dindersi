@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Kur'an Kıssalarından Hayata: Hz. Yunus",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-kuran-2-3-hz-yunus-kissasi.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan; Arapça yazılar, okunuşlar ve örneklerle zenginleştirilmiş renkli ortaokul ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Hz. Yunus karanlıklar içinde Allah'ı tesbih ederek tövbe edip kurtuluşa ulaşmıştır.",

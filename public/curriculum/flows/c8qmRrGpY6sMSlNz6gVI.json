@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Kureyş Suresi ve Anlamı",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-kuran-2-4-kureys-suresi.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan; Arapça yazılar, okunuşlar ve örneklerle zenginleştirilmiş renkli ortaokul ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Kureyş suresi açlıktan doyuran ve korkudan güven veren Allah'a kulluk etmeyi emreder.",
