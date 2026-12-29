@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Kur'an'ın Mesajını Anlıyorum",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-kuran-1-2-mesajini-anliyorum.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan; Arapça yazılar, okunuşlar ve örneklerle zenginleştirilmiş renkli ortaokul ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Hz. Davud emek ve adaleti Hz. Süleyman ise nimete karşı şükür ve tevazuyu öğretir.",

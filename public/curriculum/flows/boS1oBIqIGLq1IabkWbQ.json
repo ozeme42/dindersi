@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Kur'an-ı Kerim'in İslam Dinindeki Yeri ve Önemi",
+    "pdfUrl": "/uploads/pdfs/notebooklm/7-kuran-1-1-islamdaki-yeri-ve-onemi.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan; Arapça yazılar, okunuşlar ve örneklerle zenginleştirilmiş renkli ortaokul ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Kur'an-ı Kerim İslam dininin temel kaynağı olup evrensel ilkeleriyle tüm insanlığa hitap eder.",
