@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Fatiha Suresi ve Anlamı",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-kuran-3-4-fatiha-suresi-ve-anlami.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan; Arapça yazılar, okunuşlar ve örneklerle zenginleştirilmiş renkli ortaokul ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Fatiha suresi Kur'an'ın açılış suresi olup namazların her rekâtında okunmaktadır.",
