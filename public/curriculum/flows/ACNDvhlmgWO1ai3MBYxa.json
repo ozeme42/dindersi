@@ -3,17 +3,17 @@
     "type": "hookQuestion",
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "Kur'an-ı Kerim okurken harfleri seslendirirken neden bazı kurallara dikkat etmemiz gerekir?",
-    "thoughtStarter": "Tecvit kurallarının okuyuşumuzu nasıl güzelleştirdiğini hep birlikte düşünelim.",
+    "question": "مَنْ اٰمَنَ (men âmene) açıkça okunurken مِنْ بَعْدِ (mim ba'di) neden 'm' sesine dönüşür ve مِنْ قَبْلُ neden gizlenerek okunur?",
+    "thoughtStarter": "İzhar (أ هـ ع ح غ خ), İhfa (15 harf) ve İklap (ب) kurallarını, Yasin Suresi'ni, Hz. Yunus'un Duasını ve Nâs Suresi'ni Arapça metinleriyle keşfedelim.",
     "isPublished": true
   },
   {
     "type": "objectiveList",
     "title": "🎯 Ünite Öğrenme Hedefleri",
     "items": [
-      "Sakin nun ve tenvinin izhar, ihfa ve iklap hâllerini kavrayabileceksiniz.",
-      "Yasin Suresi'nin temel özelliklerini ve önemini açıklayabileceksiniz.",
-      "Hz. Yunus'un duasını ve Nâs Suresi'nin anlamını yorumlayabileceksiniz."
+      "Tenvin ve sakin nunun diğer üç hâli olan İzhar (مَنْ اٰمَنَ), İhfa (مِنْ قَبْلُ) ve İklap (مِنْ بَعْدِ) kurallarını Arapça örneklerle uygulayabileceksiniz.",
+      "Kur'an'ın kalbi olarak bilinen Yasin Suresi'nin (يسٓ) temel mesajlarını ve örnek ayetlerini (سَلَامٌ قَوْلًا مِنْ رَبٍّ رَح۪يمٍ) okuyabileceksiniz.",
+      "Hz. Yunus'un duasını (لَٓا إِلٰهَ إِلَّٓا أَنْتَ...) ve Nâs Suresi'ni (قُلْ أَعُوذُ بِرَبِّ النَّاسِ...) Arapça yazısı, okunuşu ve anlamıyla ezbere okuyabileceksiniz."
     ],
     "isPublished": true
   },
@@ -22,43 +22,43 @@
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Sakin Nun",
-        "definition": ""
+        "concept": "İzhar (اَلْإِظْهَارُ)",
+        "definition": "Tenvin/sakin nun + boğaz harfleri (أ هـ ع ح غ خ) gelirse nun sesi açık okunur: مَنْ اٰمَنَ (men âmene), عَل۪يمٌ حَك۪يمٌ."
       },
       {
-        "concept": "Tenvin",
-        "definition": ""
+        "concept": "İhfa (اَلْإِخْفَٓاءُ)",
+        "definition": "Tenvin/sakin nun + 15 ihfa harfi gelirse nun sesi gizlenip 1 elif genizden tutulur: مِنْ قَبْلُ (min kablu), أَنْفُسَكُمْ."
       },
       {
-        "concept": "Tecvit",
-        "definition": ""
+        "concept": "İklap (اَلْإِقْلَابُ)",
+        "definition": "Tenvin/sakin nun + ب (Be) harfi gelirse nun sesi 'm' (م) sesine çevrilir: مِنْ بَعْدِ (mim ba'di), سَم۪يعٌ بَص۪يرٌ."
       },
       {
-        "concept": "İzhar",
-        "definition": ""
+        "concept": "Yasin Suresi (سُورَةُ يٰسٓ)",
+        "definition": "36. sure, 83 ayet; 'Kur'an'ın kalbi' sayılır: يسٓ • وَالْقُرْاٰنِ الْحَك۪يمِ • سَلَامٌ قَوْلًا مِنْ رَبٍّ رَح۪يمٍ."
       },
       {
-        "concept": "İzhar Harfleri",
-        "definition": ""
+        "concept": "Hz. Yunus Duası (Enbiya 87)",
+        "definition": "لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ — Tevhit, tespih ve af duasıdır."
       },
       {
-        "concept": "İhfa",
-        "definition": ""
+        "concept": "Nâs Suresi (سُورَةُ النَّاسِ)",
+        "definition": "114. ve son suredir, 6 ayettir: قُلْ أَعُوذُ بِرَبِّ النَّاسِ • مَلِكِ النَّاسِ • إِلٰهِ النَّاسِ..."
       },
       {
-        "concept": "Gunne",
-        "definition": ""
+        "concept": "اَلْوَسْوَاسُ الْخَنَّاسُ (Vesvas-ı Hannas)",
+        "definition": "Nâs 4: Sinsi vesvese verip Allah anılınca geri çekilen vesveseci (şeytan ve kötü telkinler)."
       },
       {
-        "concept": "İklap",
-        "definition": ""
+        "concept": "Kur'an'ın İlk & Son Suresi",
+        "definition": "Kur'an Fatiha (اَلْفَاتِحَةُ) ile başlar, Nâs (اَلنَّاسُ) suresiyle tamamlanır."
       }
     ],
     "isPublished": true
   },
   {
     "type": "activityLink",
-    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
     "activityType": "/oyunlar/kelime-avi/oyun",
     "courseId": "jNuWVWjo3Mq4RegZIVVH",
@@ -68,316 +68,307 @@
   {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
-    "correctSentence": "Kur'an-ı Kerim'i güzel ve kuralına uygun okumak için tecvit kurallarını öğrenmeliyiz.",
-    "scrambledSentence": "Kerim'i ve güzel için uygun tecvit okumak kurallarını Kur'an-ı kuralına öğrenmeliyiz.",
+    "correctSentence": "İzhar ihfa ve iklap kurallarıyla Yasin ve Nâs surelerini tecvide uygun okuyabiliriz.",
+    "scrambledSentence": "ihfa Nâs iklap surelerini ve okuyabiliriz. kurallarıyla İzhar uygun tecvide ve Yasin",
     "isPublished": true
   },
   {
     "type": "topicOutline",
-    "title": "4. KUR'AN-I KERİM'İ OKUYORUM - Konu Başlıkları",
-    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "title": "4. Ünite: Kur'an-ı Kerim'i Okuyorum - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
     "items": [
       {
         "number": 1,
-        "title": "1. Tenvin ve Sakin Nunun Hâlleri: İzhar, İhfa ve İklap"
+        "title": "1. İzhar, İhfa ve İklap Kuralları"
       },
       {
         "number": 2,
-        "title": "2. Yasin Suresi"
+        "title": "2. Yasin Suresi ve Hz. Yunus'un Duası"
       },
       {
         "number": 3,
-        "title": "3. Peygamber Duaları: Hz. Yunus'un Duası"
-      },
-      {
-        "number": 4,
-        "title": "4. Nâs Suresi ve Anlamı"
+        "title": "3. Nâs Suresi: Arapça Metin, Okunuş ve Anlamı"
       }
     ],
     "isPublished": true
   },
   {
     "type": "content",
-    "title": "Tenvin ve Sakin Nunun Hâlleri",
-    "content": "<ul><li>Kur'an okurken <mark>sakin nun</mark> veya tenvinden sonra farklı harfler geldiğinde tecvit kuralları uygulanır.</li><li>Sözlükte açıklamak demek olan <mark>izhar</mark> kuralı boğaz harfleri yanında sakin nunun açıkça okunmasıdır.</li><li>Sesin genizden verilmesiyle oluşan <mark>gunne</mark> ve harfi gizleme kuralı olan ihfa bu konunun temelidir.</li></ul>",
+    "title": "1. İzhar, İhfa ve İklap Kuralları",
+    "content": "<ul><li><strong>İzhar (أ هـ ع ح غ خ):</strong> Sakin nun veya tenvin boğaz harflerine uğrarsa açıkça ve gunnesiz okunur: <mark>مَنْ اٰمَنَ</mark> (men âmene), <mark>مِنْ خَوْفٍ</mark> (min havfin), <mark>عَل۪يمٌ حَك۪يمٌ</mark> (alîmün hakîmün).</li><li><strong>İhfa (15 harf: ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك):</strong> Nun sesi gizlenip genizden 1 elif tutulur: <mark>مِنْ قَبْلُ</mark> (min kablu), <mark>مِنْ شَرِّ</mark> (min şerri), <mark>كُنْتُمْ</mark> (küntüm).</li><li><strong>İklap (<mark>ب</mark>):</strong> Sonrasında <mark>ب</mark> gelirse sakin nun 'm' sesine çevrilir: <mark>مِنْ بَعْدِ</mark> (mim ba'di), <mark>سَم۪يعٌ بَص۪يرٌ</mark> (semî'um besîrun).</li></ul>",
     "isPublished": true
   },
   {
     "type": "miniGame",
     "title": "🎮 Değerlendirme & Test Oyunu",
-    "gameTemplate": "penalti",
+    "gameTemplate": "kutuyu-ac",
     "timeLimit": 30,
     "questions": [
       {
-        "id": "gen-q-ACNDvhlmgWO1ai3MBYxa-10-1",
-        "question": "Cezimli olan nûn harfine ne ad verilir?",
+        "id": "gen-q-ACNDvhlmgWO1ai3MBYxa-9-1",
+        "question": "'مِنْ بَعْدِ' (mim ba'di) ve 'سَم۪يعٌ بَص۪يرٌ' (semî'um besîrun) örneklerinde sakin nun/tenvin + ب geldiği için hangi tecvit olur?",
         "options": [
-          "Tenvin",
-          "Gunne",
-          "İklap",
-          "Sakin Nun"
+          "İhfa",
+          "İdgam-ı Bilâgunne",
+          "İklap (اَلْإِقْلَابُ)",
+          "İzhar"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-ACNDvhlmgWO1ai3MBYxa-9-2",
+        "question": "Aşağıdaki harf gruplarından hangisi İZHAR harfleridir?",
+        "options": [
+          "ت ث ج د",
+          "ق ط ب ج د",
+          "ي ر م ل و ن",
+          "أ هـ ع ح غ خ (6 boğaz harfi)"
         ],
         "correctAnswerIndex": 3
       },
       {
-        "id": "gen-q-ACNDvhlmgWO1ai3MBYxa-10-2",
-        "question": "Kur'an-ı Kerim'in kalbi olarak nitelendirilen sure hangisidir?",
-        "options": [
-          "Yasin Suresi",
-          "Nâs Suresi",
-          "Fatiha Suresi",
-          "İhlas Suresi"
-        ],
-        "correctAnswerIndex": 0
-      },
-      {
-        "id": "gen-q-ACNDvhlmgWO1ai3MBYxa-10-3",
-        "question": "Sözlükte çevirmek ve döndürmek anlamına gelen tecvit kuralı hangisidir?",
+        "id": "gen-q-ACNDvhlmgWO1ai3MBYxa-9-3",
+        "question": "'مِنْ قَبْلُ' ve 'كُنْتُمْ' örneklerinde nun sesinin gizlenerek genizden okunduğu kural hangisidir?",
         "options": [
           "İzhar",
           "İklap",
           "İhfa",
-          "İdgam"
+          "Medd-i Arız"
         ],
-        "correctAnswerIndex": 1
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-ACNDvhlmgWO1ai3MBYxa-9-4",
+        "question": "Kur'an-ı Kerim'in 114. ve en son suresi aşağıdakilerden hangisidir?",
+        "options": [
+          "Nâs Suresi (سُورَةُ النَّاسِ)",
+          "Felak Suresi",
+          "İhlas Suresi",
+          "Yasin Suresi"
+        ],
+        "correctAnswerIndex": 0
       }
     ]
   },
   {
     "type": "content",
-    "title": "Yasin Suresi",
-    "content": "<ul><li>Yasin Suresi, Kur'an-ı Kerim'in otuz altıncı suresi olup Mekke döneminde inmiştir.</li><li>Toplam seksen üç ayetten oluşan sure, ilk ayetindeki harflerden adını almıştır.</li><li>Sevgili Peygamberimiz Yasin Suresi'nin önemini vurgulayarak ona Kur'an'ın kalbi demiştir.</li></ul>",
+    "title": "2. Yasin Suresi ve Hz. Yunus'un Duası",
+    "content": "<ul><li><strong>Yasin Suresi (36/83 ayet):</strong> <mark>يٰسٓ • وَالْقُرْاٰنِ الْحَك۪يمِ • إِنَّكَ لَمِنَ الْمُرْسَل۪ينَ</mark> — Kur'an'ın hikmeti, tevhit, diriliş ve iyilik öğütlenir; 58. ayette <mark>سَلَامٌ قَوْلًا مِنْ رَبٍّ رَح۪يمٍ</mark> (Selam olsun!) müjdesi yer alır.</li><li><strong>Hz. Yunus Duası (Enbiya 87):</strong> <mark>لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ</mark> — Sıkıntı ve hata anlarında okunan kurtuluş duasıdır.</li></ul>",
     "isPublished": true
   },
   {
     "type": "clozeParagraph",
     "title": "🧩 Paragraf Boşluk Doldurma",
     "description": "Boşluklara uygun kavramları yerleştiriniz:",
-    "paragraphWithBlanks": "Kur'an-ı Kerim'i kurallarına uygun okumaya [1] denir.\nMekke döneminde inen seksen üç ayetlik [2] suresinin önemi büyüktür.\nİnsanların kalbine vesvese verenlerin kötülüğünden korunmak için [3] suresi okunur.",
+    "paragraphWithBlanks": "Tenvin ve sakin nundan sonra 6 boğaz harfi gelirse açık okunan [1] (مَنْ اٰمَنَ), 15 ihfa harfi gelirse gizlenen [2] (مِنْ قَبْلُ) olur.\nSonrasında tek başına ب harfi gelirse nun sesinin 'm' harfine çevrildiği [3] (مِنْ بَعْدِ - mim ba'di) uygulanır.",
     "blanks": [
       {
         "id": "1",
-        "targetWord": "tecvit",
-        "hint": "Güzel okuma ilmidir."
+        "targetWord": "İzhar",
+        "hint": "Açık okuma"
       },
       {
         "id": "2",
-        "targetWord": "Yasin",
-        "hint": "Kur'an'ın kalbidir."
+        "targetWord": "İhfa",
+        "hint": "Gizleyerek okuma"
       },
       {
         "id": "3",
-        "targetWord": "Nâs",
-        "hint": "Son suredir."
+        "targetWord": "İklap",
+        "hint": "ب harfiyle dönüşüm"
       }
     ],
     "distractors": [
-      "izhar",
-      "gunne"
+      "İdgam",
+      "Kalkale"
     ]
   },
   {
     "type": "content",
-    "title": "Peygamber Duaları: Hz. Yunus'un Duası",
-    "content": "<ul><li>Peygamberler de insan olmaları sebebiyle bazen yanılgıya düşüp Yüce Allah'a af dilerler.</li><li>Hz. Yunus yaşadığı zorluklar karşısında balığın karnındayken Rabb'ine sığınarak dua etmiştir.</li><li>Enbiya suresi 87. ayette yer alan bu dua, kulların samimi yakarışına güzel bir örnektir.</li></ul>",
-    "isPublished": true
-  },
-  {
-    "type": "content",
-    "title": "Nâs Suresi ve Anlamı",
-    "content": "<ul><li>Nâs Suresi Kur'an-ı Kerim'in yüz on dördüncü ve son suresidir.</li><li>Medine döneminde inmiş olan bu sure altı ayetten oluşmaktadır.</li><li>Surede insanların kalbine vesvese verenlerin kötülüğünden yalnızca Allah'a sığınılması anlatılır.</li></ul>",
+    "title": "3. Nâs Suresi: Arapça Metin, Okunuş ve Anlamı",
+    "content": "<ul><li>1–3) <mark>قُلْ أَعُوذُ بِرَبِّ النَّاسِ • مَلِكِ النَّاسِ • إِلٰهِ النَّاسِ</mark> (İnsanların Rabbine, Melik'ine, İlahına sığınırım).</li><li>4–6) <mark>مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ • اَلَّذ۪ي يُوَسْوِسُ ف۪ي صُدُورِ النَّاسِ • مِنَ الْجِنَّةِ وَالنَّاسِ</mark> (İnsanların kalplerine vesvese veren cinlerden ve insanlardan sinsi vesvesecinin şerrinden!).</li></ul>",
     "isPublished": true
   },
   {
     "type": "miniGame",
-    "title": "🎮 Ünite Değerlendirme Oyunu",
-    "gameTemplate": "penalti",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "balon",
     "timeLimit": 30,
     "questions": [
       {
-        "id": "gen-q-ACNDvhlmgWO1ai3MBYxa-14-1",
-        "question": "İsimlerin sonuna gelen iki üstün, iki esre ve iki ötre sesine ne denir?",
+        "id": "gen-q-ACNDvhlmgWO1ai3MBYxa-13-1",
+        "question": "Peygamberimizin hadisinde 'Kur'an'ın kalbi' olarak nitelenen sure hangisidir?",
         "options": [
-          "Sakin Nun",
-          "Mahreç",
-          "Ayet",
-          "Tenvin"
-        ],
-        "correctAnswerIndex": 3
-      },
-      {
-        "id": "gen-q-ACNDvhlmgWO1ai3MBYxa-14-2",
-        "question": "İzhar harfleri hangi bölgeden çıkarılır?",
-        "options": [
-          "Boğaz",
-          "Dudak",
-          "Dil",
-          "Geniz"
-        ],
-        "correctAnswerIndex": 0
-      },
-      {
-        "id": "gen-q-ACNDvhlmgWO1ai3MBYxa-14-3",
-        "question": "Hz. Yunus'un duası hangi surede yer almaktadır?",
-        "options": [
-          "Yasin Suresi",
-          "Enbiya Suresi",
+          "Kevser Suresi",
           "Nâs Suresi",
-          "Bakara Suresi"
-        ],
-        "correctAnswerIndex": 1
-      },
-      {
-        "id": "gen-q-ACNDvhlmgWO1ai3MBYxa-14-4",
-        "question": "Nâs Suresi kaç ayetten oluşmaktadır?",
-        "options": [
-          "4",
-          "5",
-          "6",
-          "7"
+          "Yasin Suresi (36. sure)",
+          "Kureyş Suresi"
         ],
         "correctAnswerIndex": 2
       },
       {
-        "id": "gen-q-ACNDvhlmgWO1ai3MBYxa-14-5",
-        "question": "Genizden ve burundan gelen ses tonuna ne denir?",
+        "id": "gen-q-ACNDvhlmgWO1ai3MBYxa-13-2",
+        "question": "Nâs Suresi'nin ilk üç ayetinde (رَبِّ النَّاسِ • مَلِكِ النَّاسِ • إِلٰهِ النَّاسِ) Allah'ın hangi isim/sıfatları anılır?",
         "options": [
-          "İhfa",
-          "İzhar",
-          "Cezim",
-          "Gunne"
+          "Gafûr, Rahîm, Semî'",
+          "Rab, Melik ve İlah",
+          "Samed, Ehad, Hakîm",
+          "Alîm, Kuddûs, Selâm"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-ACNDvhlmgWO1ai3MBYxa-13-3",
+        "question": "Yasin Suresi 58. ayetteki 'سَلَامٌ قَوْلًا مِنْ رَبٍّ رَح۪يمٍ' ifadesinde kaç adet tecvit kuralı (ihfa + idgam) vardır?",
+        "options": [
+          "Sadece İklap",
+          "Hiç yoktur",
+          "Sadece İzhar",
+          "سَلَامٌ قَوْلًا (İhfa) ve مِنْ رَبٍّ رَح۪يمٍ (İdgam-ı Bilâgunne)"
         ],
         "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-ACNDvhlmgWO1ai3MBYxa-13-4",
+        "question": "Nâs Suresi'ne göre vesvese veren 'اَلْوَسْوَاسِ الْخَنَّاسِ' kimlerden olabilir?",
+        "options": [
+          "Sadece hayvanlardan",
+          "Hem cinlerden hem de insanlardan (مِنَ الْجِنَّةِ وَالنَّاسِ)",
+          "Sadece rüzgardan",
+          "Sadece meleklerden"
+        ],
+        "correctAnswerIndex": 1
       }
     ]
   },
   {
     "type": "flashcard",
-    "title": "🃏 4. KUR'AN-I KERİM'İ OKUYORUM – Kavram Kartları",
+    "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Sakin Nun",
-        "definition": "Cezimli olan nûn harfine sakin nun denir ve kelime içinde hareketsiz olarak bulunur."
+        "term": "مَنْ اٰمَنَ / عَل۪يمٌ حَك۪يمٌ (İzhar)",
+        "definition": "Men âmene / Alîmün hakîmün — Boğaz harfleri (أ هـ ع ح غ خ) gelince açıkça okunur."
       },
       {
-        "term": "Tenvin",
-        "definition": "İsimlerin sonuna gelen iki üstün, iki esre ve iki ötre seslerine tenvin adı verilir."
+        "term": "مِنْ قَبْلُ / أَنْفُسَكُمْ / كُنْتُمْ (İhfa)",
+        "definition": "15 ihfa harfinden biri gelince nun sesi gizlenerek genizden okunur."
       },
       {
-        "term": "Tecvit",
-        "definition": "Kur'an-ı Kerim'i harflerin mahreçlerine ve kurallarına uyarak güzel okuma ilmidir."
+        "term": "مِنْ بَعْدِ / سَم۪يعٌ بَص۪يرٌ (İklap - ب)",
+        "definition": "Mim ba'di / Semî'um besîrun — Nun sesi 'm' sesine çevrilir."
       },
       {
-        "term": "İzhar",
-        "definition": "Sözlükte açıklamak ve belli etmek demektir; tecvitte ise sakin nun veya tenvini gizlemeden açıkça okumaktır."
+        "term": "يٰسٓ • وَالْقُرْاٰنِ الْحَك۪يمِ (Yasin 1-2)",
+        "definition": "Yâ-Sîn! Hikmet dolu Kur'an'a andolsun ki sen elçilerdensin (36. sure, 83 ayet)."
       },
       {
-        "term": "İzhar Harfleri",
-        "definition": "Boğaz harfleri olan hemze, he, ay, ha, hı ve gayn harfleridir."
+        "term": "سَلَامٌ قَوْلًا مِنْ رَبٍّ رَح۪يمٍ (Yasin 58)",
+        "definition": "Selâmün kavlem mir-rabbir-rahîm — Rahim olan Rab'den bir söz olarak selam!"
       },
       {
-        "term": "İhfa",
-        "definition": "Sözlükte örtmek ve gizlemek anlamına gelir; tecvitte sakin nun veya tenvin sesini gizleyerek okumaktır."
+        "term": "لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ",
+        "definition": "Hz. Yunus'un duası (Enbiya 87) — Tevhit, tespih ve bağışlanma duası."
       },
       {
-        "term": "Gunne",
-        "definition": "Genizden ve burundan gelen, inleme sesine benzer özel ses tonuna gunne denir."
+        "term": "قُلْ أَعُوذُ بِرَبِّ النَّاسِ • مَلِكِ النَّاسِ • إِلٰهِ النَّاسِ",
+        "definition": "Nâs 1-3: İnsanların Rabbine, Hükümdarına ve İlahına sığınırım."
       },
       {
-        "term": "İklap",
-        "definition": "Sözlükte çevirmek ve döndürmek demektir; sakin nun veya tenvini mim harfine çevirerek okumaktır."
+        "term": "مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ • مِنَ الْجِنَّةِ وَالنَّاسِ",
+        "definition": "Nâs 4-6: Cinlerden ve insanlardan gelen sinsi vesvesecinin şerrinden sığınırım."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sakin Nun\"",
-        "scrambledWord": "SAKNİ UNN",
-        "correctAnswer": "Sakin Nun"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (أ هـ ع ح غ خ): \"İZHAR\"",
+        "scrambledWord": "İAHZR",
+        "correctAnswer": "İZHAR"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tenvin\"",
-        "scrambledWord": "TENİNV",
-        "correctAnswer": "Tenvin"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (15 harf ile gizleme): \"İHFA\"",
+        "scrambledWord": "İHAF",
+        "correctAnswer": "İHFA"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tecvit\"",
-        "scrambledWord": "İVETTC",
-        "correctAnswer": "Tecvit"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (ب harfiyle m'ye çevirme): \"İKLAP\"",
+        "scrambledWord": "PALİK",
+        "correctAnswer": "İKLAP"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İzhar\"",
-        "scrambledWord": "ZRİHA",
-        "correctAnswer": "İzhar"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (36. sure (Kur'an'ın kalbi)): \"YASİN\"",
+        "scrambledWord": "YNSAİ",
+        "correctAnswer": "YASİN"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İzhar Harfleri\"",
-        "scrambledWord": "İZHRA RLHAİFRE",
-        "correctAnswer": "İzhar Harfleri"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (114. ve son sure): \"NÂS\"",
+        "scrambledWord": "NSÂ",
+        "correctAnswer": "NÂS"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İhfa\"",
-        "scrambledWord": "FAİH",
-        "correctAnswer": "İhfa"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَلْوَسْوَاسِ الْخَنَّاسِ): \"VESVESE\"",
+        "scrambledWord": "EVESEVS",
+        "correctAnswer": "VESVESE"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gunne\"",
-        "scrambledWord": "NEGUN",
-        "correctAnswer": "Gunne"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (مَلِكِ النَّاسِ): \"MELİK\"",
+        "scrambledWord": "MİLEK",
+        "correctAnswer": "MELİK"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İklap\"",
-        "scrambledWord": "KİPLA",
-        "correctAnswer": "İklap"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (لَٓا إِلٰهَ إِلَّٓا أَنْتَ): \"TEVHİT\"",
+        "scrambledWord": "EİHTTV",
+        "correctAnswer": "TEVHİT"
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "notebookNote",
-    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
-    "noteTitle": "4. KUR'AN-I KERİM'İ OKUYORUM - Önemli Ders Notları & Anahtar Kavramlar",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "4. Ünite: Kur'an-ı Kerim'i Okuyorum - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "Sakin nun hareketsiz ve cezimli olan nûn harfidir.",
-      "Tenvin iki üstün, iki esre ve iki ötre sesleridir.",
-      "İzhar sakin nunu boğaz harflerinden önce açıkça okumaktır.",
-      "Yasin Suresi Kur'an-ı Kerim'in kalbi olarak kabul edilir.",
-      "Nâs Suresi insanları kötülüklerden korumak için sığınma amacıyla okunur."
+      "İzhar (أ هـ ع ح غ خ): Nun açık okunur (مَنْ اٰمَنَ, مِنْ خَوْفٍ, عَل۪يمٌ حَك۪يمٌ).",
+      "İhfa (15 harf): Nun gizlenip genizden tutulur (مِنْ قَبْلُ, مِنْ شَرِّ, كُنْتُمْ).",
+      "İklap (ب): Nun 'm' sesine çevrilir (مِنْ بَعْدِ mim ba'di, سَم۪يعٌ بَص۪يرٌ semî'um besîr).",
+      "Yasin Suresi (36/83 ayet), Hz. Yunus'un duası (Enbiya 87) ve Kur'an'ın son suresi Nâs (114/6 ayet) bu ünitenin temel metinleridir."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Sakin Nun",
-        "definition": "Cezimli olan nûn harfine sakin nun denir ve kelime içinde hareketsiz olarak bulunur."
+        "concept": "İzhar (اَلْإِظْهَارُ)",
+        "definition": "Tenvin/sakin nun + boğaz harfleri (أ هـ ع ح غ خ) gelirse nun sesi açık okunur: مَنْ اٰمَنَ (men âmene), عَل۪يمٌ حَك۪يمٌ."
       },
       {
-        "concept": "Tenvin",
-        "definition": "İsimlerin sonuna gelen iki üstün, iki esre ve iki ötre seslerine tenvin adı verilir."
+        "concept": "İhfa (اَلْإِخْفَٓاءُ)",
+        "definition": "Tenvin/sakin nun + 15 ihfa harfi gelirse nun sesi gizlenip 1 elif genizden tutulur: مِنْ قَبْلُ (min kablu), أَنْفُسَكُمْ."
       },
       {
-        "concept": "Tecvit",
-        "definition": "Kur'an-ı Kerim'i harflerin mahreçlerine ve kurallarına uyarak güzel okuma ilmidir."
+        "concept": "İklap (اَلْإِقْلَابُ)",
+        "definition": "Tenvin/sakin nun + ب (Be) harfi gelirse nun sesi 'm' (م) sesine çevrilir: مِنْ بَعْدِ (mim ba'di), سَم۪يعٌ بَص۪يرٌ."
       },
       {
-        "concept": "İzhar",
-        "definition": "Sözlükte açıklamak ve belli etmek demektir; tecvitte ise sakin nun veya tenvini gizlemeden açıkça okumaktır."
+        "concept": "Yasin Suresi (سُورَةُ يٰسٓ)",
+        "definition": "36. sure, 83 ayet; 'Kur'an'ın kalbi' sayılır: يسٓ • وَالْقُرْاٰنِ الْحَك۪يمِ • سَلَامٌ قَوْلًا مِنْ رَبٍّ رَح۪يمٍ."
       },
       {
-        "concept": "İzhar Harfleri",
-        "definition": "Boğaz harfleri olan hemze, he, ay, ha, hı ve gayn harfleridir."
+        "concept": "Hz. Yunus Duası (Enbiya 87)",
+        "definition": "لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ — Tevhit, tespih ve af duasıdır."
       },
       {
-        "concept": "İhfa",
-        "definition": "Sözlükte örtmek ve gizlemek anlamına gelir; tecvitte sakin nun veya tenvin sesini gizleyerek okumaktır."
+        "concept": "Nâs Suresi (سُورَةُ النَّاسِ)",
+        "definition": "114. ve son suredir, 6 ayettir: قُلْ أَعُوذُ بِرَبِّ النَّاسِ • مَلِكِ النَّاسِ • إِلٰهِ النَّاسِ..."
       },
       {
-        "concept": "Gunne",
-        "definition": "Genizden ve burundan gelen, inleme sesine benzer özel ses tonuna gunne denir."
+        "concept": "اَلْوَسْوَاسُ الْخَنَّاسُ (Vesvas-ı Hannas)",
+        "definition": "Nâs 4: Sinsi vesvese verip Allah anılınca geri çekilen vesveseci (şeytan ve kötü telkinler)."
       },
       {
-        "concept": "İklap",
-        "definition": "Sözlükte çevirmek ve döndürmek demektir; sakin nun veya tenvini mim harfine çevirerek okumaktır."
+        "concept": "Kur'an'ın İlk & Son Suresi",
+        "definition": "Kur'an Fatiha (اَلْفَاتِحَةُ) ile başlar, Nâs (اَلنَّاسُ) suresiyle tamamlanır."
       }
     ],
     "suggestedMinutes": 5,
@@ -385,38 +376,37 @@
   },
   {
     "type": "categoryTable",
-    "title": "📊 4. KUR'AN-I KERİM'İ OKUYORUM Anlam Haritası",
-    "tableTitle": "Temel Boyutlar ve Örnekler",
-    "description": "Ünitede öğrenilen temel kavramlar ve sureler:",
+    "title": "📊 Ünite: Kur'an-ı Kerim'i Okuyorum - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "6. Sınıf 4. Ünite — İzhar, İhfa, İklap, Yasin ve Nâs",
+    "description": "Tecvit kuralları, sureler ve Arapça örnekler:",
     "categories": [
       {
-        "name": "Tecvit Kuralları",
-        "badge": "Kural",
+        "name": "İzhar, İhfa & İklap",
+        "badge": "Tenvin & Sakin Nun",
         "color": "emerald",
         "items": [
-          "İzhar",
-          "İhfa",
-          "İklap"
+          "İzhar (أ هـ ع ح غ خ): مَنْ اٰمَنَ • عَل۪يمٌ حَك۪يمٌ",
+          "İhfa (15 harf): مِنْ قَبْلُ • كُنْتُمْ • أَنْفُسَكُمْ",
+          "İklap (ب): مِنْ بَعْدِ (mim ba'di) • سَم۪يعٌ بَص۪يرٌ"
         ]
       },
       {
-        "name": "Sureler",
-        "badge": "Sure",
+        "name": "Yasin & Yunus Duası",
+        "badge": "36. Sure & Enbiya 87",
         "color": "amber",
         "items": [
-          "Yasin Suresi",
-          "Nâs Suresi",
-          "Enbiya Suresi"
+          "Yasin 1-2: يٰسٓ • وَالْقُرْاٰنِ الْحَك۪يمِ",
+          "Yasin 58: سَلَامٌ قَوْلًا مِنْ رَبٍّ رَح۪يمٍ",
+          "Enbiya 87: لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ"
         ]
       },
       {
-        "name": "Dualar ve Kavramlar",
-        "badge": "Kavram",
+        "name": "Nâs Suresi (114)",
+        "badge": "6 Ayet • Son Sure",
         "color": "indigo",
         "items": [
-          "Hz. Yunus'un Duası",
-          "Gunne",
-          "Sakin Nun"
+          "1-3: قُلْ أَعُوذُ بِرَبِّ النَّاسِ • مَلِكِ النَّاسِ • إِلٰهِ النَّاسِ",
+          "4-6: مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ • فِي صُدُورِ النَّاسِ • مِنَ الْجِنَّةِ وَالنَّاسِ"
         ]
       }
     ],
@@ -425,121 +415,121 @@
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Tecvit kuralları Kur'an'ı güzel okumamızı sağlar.",
-    "scrambledSentence": "okumamızı sağlar. güzel Kur'an'ı kuralları Tecvit",
+    "correctSentence": "Tenvin ve sakin nun boğaz harfleriyle karşılaşınca açıkça yani izharla okunur.",
+    "scrambledSentence": "nun ve izharla okunur. Tenvin sakin boğaz harfleriyle açıkça karşılaşınca yani",
     "isPublished": true
   },
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "Yasin Suresi Mekke döneminde inmiştir.",
-    "scrambledSentence": "Suresi inmiştir. Yasin Mekke döneminde",
+    "correctSentence": "İklap kuralında sakin nundan sonra be harfi gelince nun mime dönüşür.",
+    "scrambledSentence": "nun kuralında gelince be sonra mime harfi nundan dönüşür. İklap sakin",
     "isPublished": true
   },
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 3",
-    "correctSentence": "Nâs Suresi Kur'an'ın son suresidir.",
-    "scrambledSentence": "Nâs Kur'an'ın suresidir. Suresi son",
+    "correctSentence": "Nas suresi Kur'an-ı Kerim'in yüz on dördüncü ve son suresidir.",
+    "scrambledSentence": "yüz Nas on Kerim'in ve suresidir. dördüncü son suresi Kur'an-ı",
     "isPublished": true
   },
   {
     "type": "tf",
     "title": "❓ Doğru / Yanlış 1",
-    "statement": "Sakin nun cezimli olan nûn harfidir.",
+    "statement": "مِنْ بَعْدِ (mim ba'di) örneğinde sakin nundan sonra ب harfi geldiği için İklap yapılır.",
     "isTrue": true,
     "isPublished": true
   },
   {
     "type": "tf",
     "title": "❓ Doğru / Yanlış 2",
-    "statement": "Nâs Suresi Medine döneminde inmiştir.",
-    "isTrue": true,
+    "statement": "Nâs Suresi Kur'an-ı Kerim'in 1. suresidir ve 10 ayettir.",
+    "isTrue": false,
     "isPublished": true
   },
   {
     "type": "tf",
     "title": "❓ Doğru / Yanlış 3",
-    "statement": "İzhar harfleri dudak bölgesinden çıkarılır.",
-    "isTrue": false,
+    "statement": "أ هـ ع ح غ خ harflerinden biri geldiğinde tenvin veya sakin nun açıkça (İzhar) okunur.",
+    "isTrue": true,
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 1",
-    "question": "Aşağıdakilerden hangisi izhar harflerinden biridir?",
+    "question": "Aşağıdaki Arapça örneklerden hangisi İZHAR kuralına aittir?",
     "options": [
-      "Mim",
-      "Nun",
-      "Ayın",
-      "Ba"
+      "عَل۪يمٌ حَك۪يمٌ (alîmün hakîmün)",
+      "مِنْ بَعْدِ (mim ba'di)",
+      "مِنْ قَبْلُ (min kablu)",
+      "مَنْ يَقُولُ (mey-yekûlü)"
     ],
-    "correctAnswer": "Ayın",
+    "correctAnswer": "عَل۪يمٌ حَك۪يمٌ (alîmün hakîmün)",
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 2",
-    "question": "Yasin Suresi kaç ayettir?",
+    "question": "'اَلَّذ۪ي يُوَسْوِسُ ف۪ي صُدُورِ النَّاسِ' (Nâs 5) ayeti vesvesenin nereye verildiğini belirtir?",
     "options": [
-      "6",
-      "114",
-      "30",
-      "83"
+      "İnsanların göğüslerine / kalplerine (صُدُورِ النَّاسِ)",
+      "Evlerin duvarlarına",
+      "Yolların kenarına",
+      "Dağların tepesine"
     ],
-    "correctAnswer": "83",
+    "correctAnswer": "İnsanların göğüslerine / kalplerine (صُدُورِ النَّاسِ)",
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 3",
-    "question": "Dua kelimesinin sözlük anlamı hangisidir?",
+    "question": "İklap kuralı sakin nun veya tenvinden sonra hangi tek harf geldiğinde oluşur?",
     "options": [
-      "Çağırmak ve istemek",
-      "Kitap okumak",
-      "Oruç tutmak",
-      "Hacca gitmek"
+      "م (Mim)",
+      "ر (Ra)",
+      "ب (Be)",
+      "ق (Kaf)"
     ],
-    "correctAnswer": "Çağırmak ve istemek",
+    "correctAnswer": "ب (Be)",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Cezimli olan nûn harfine ___ denir.",
+    "sentenceWithBlank": "مَنْ اٰمَنَ ve مِنْ خَوْفٍ örneklerinde boğaz harfleri geldiği için ___ kuralı uygulanır.",
     "options": [
-      "tenvin",
-      "sakin nun",
-      "gunne",
-      "tecvit"
+      "İzhar",
+      "İhfa",
+      "İklap",
+      "İdgam"
     ],
-    "correctAnswer": "sakin nun",
+    "correctAnswer": "İzhar",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Kur'an'ın kalbi olarak anılan sure ___ suresidir.",
+    "sentenceWithBlank": "مِنْ بَعْدِ (mim ba'di) okunurken sakin nun ___ harfi sebebiyle 'm' sesine dönüşür (İklap).",
     "options": [
-      "Nâs",
-      "Fatiha",
-      "Yasin",
-      "İhlas"
+      "ب (Be)",
+      "م (Mim)",
+      "ل (Lam)",
+      "ح (Ha)"
     ],
-    "correctAnswer": "Yasin",
+    "correctAnswer": "ب (Be)",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 3",
-    "sentenceWithBlank": "Nâs suresi toplam ___ ayetten oluşur.",
+    "sentenceWithBlank": "Nâs Suresi'nde sinsi vesveseciden sığınılırken Allah'ın Rab, Melik ve ___ (اِلٰهِ النَّاسِ) sıfatları anılır.",
     "options": [
-      "beş",
-      "yedi",
-      "sekiz",
-      "altı"
+      "İlah",
+      "Samed",
+      "Hakîm",
+      "Rahmân"
     ],
-    "correctAnswer": "altı",
+    "correctAnswer": "İlah",
     "isPublished": true
   }
 ]

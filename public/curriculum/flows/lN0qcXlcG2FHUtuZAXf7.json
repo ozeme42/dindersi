@@ -1,424 +1,536 @@
 [
   {
     "type": "hookQuestion",
-    "isPublished": true,
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "Kur’an okurken bazı harfleri neden uzatarak söyleriz? Bu uzatmanın bir ölçüsü olabilir mi?",
-    "thoughtStarter": "Günlük konuşmamızda bir sesi uzatarak söylediğimiz kelimelere örnekler bulun."
+    "question": "قَالَ (kâle) ve قَلَ (kale) arasında anlamı tamamen değiştiren tek fark o ortadaki ا (Elif) harfidir; peki و ve ي ne zaman uzatma harfi olur?",
+    "thoughtStarter": "Üç med harfi olan Elif (ا), Vav (و) ve Ya (ي) harflerinin şartlarını Arapça örneklerle tek tek keşfedelim.",
+    "isPublished": true
   },
   {
     "type": "objectiveList",
-    "isPublished": true,
     "title": "🎯 Öğrenme Hedefleri",
     "items": [
-      "1. Med Harflerinin Anlamı ve Önemi konusunu açıklayabileceksiniz.",
-      "2. Birinci Med Harfi: Elif (ا) konusunu açıklayabileceksiniz.",
-      "3. İkinci Med Harfi: Vav (و) konusunu açıklayabileceksiniz.",
-      "4. Üçüncü Med Harfi: Ya (ى) konusunu açıklayabileceksiniz.",
-      "5. Değerlendirme ve Çalışma Yaprakları konusunu açıklayabileceksiniz.",
-      "Konuyla ilgili temel kavramları ve kuralları günlük Kur’an okumamıza uygulayabileceksiniz."
-    ]
+      "Med (مَدٌّ) kavramını ve harf-i med olan ا، و، ي harflerini tanıyabileceksiniz.",
+      "Elif (ا), Vav (و) ve Ya (ي) harflerinin hangi harekelerden sonra geldiğinde sesi 1 elif miktarı uzattığını kavrayabileceksiniz.",
+      "Med harfi taşıyan kelimeleri (قَالَ, يَقُولُ, ق۪يلَ, كِتَابٌ, غَفُورٌ, رَح۪يمٌ) doğru süreyle okuyabileceksiniz."
+    ],
+    "isPublished": true
   },
   {
     "type": "conceptExplanation",
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Med",
-        "definition": "Med kelimesi sözlükte çekmek, uzatmak ve yaymak anlamlarına gelir. Kur'an okurken bazı harflerin uzatılarak okunmasını sağlayan temel bir tecvit kuralıdır."
+        "concept": "Med (اَلْمَدُّ)",
+        "definition": "Sözlükte 'uzatmak'; tecvitte ise med harflerinden biriyle sesi en az 1 elif miktarı uzatmaktır."
       },
       {
-        "concept": "Med Harfleri",
-        "definition": "Kendisinden önce gelen harfleri bir elif miktarı uzatarak okutan elif, vav ve ya harfleridir. Bu harfler Kur'an'ın doğru okunmasında büyük önem taşır."
+        "concept": "1. Med Harfi: Elif (ا)",
+        "definition": "Kendisi harekesiz olup önceki harf üstün (َ) olduğunda 'a/e' uzatır: قَالَ (kâle), كِتَابٌ (kitâbün)."
       },
       {
-        "concept": "Bir Elif Miktarı",
-        "definition": "Med harfleriyle yapılan uzatmanın süresini belirleyen ölçüdür. Normal hızda parmağı kaldırma veya indirme süresi kadar bir zaman dilimini ifade eder."
+        "concept": "2. Med Harfi: Vav (و)",
+        "definition": "Kendisi harekesiz/cezimli olup önceki harf ötre (ُ) olduğunda 'u/ü' uzatır: يَقُولُ (yekûlü), نُورٌ (nûrun)."
       },
       {
-        "concept": "Elif (ا)",
-        "definition": "Sakin olup kendinden önce gelen üstün harekeli harfi bir elif miktarı uzatan med harfidir. İnce harfleri e-a arası, kalın harfleri ise a sesi ile uzatır."
+        "concept": "3. Med Harfi: Ya (ي)",
+        "definition": "Kendisi harekesiz/cezimli olup önceki harf esre (ِ) olduğunda 'i/ı' uzatır: ق۪يلَ (kîle), رَح۪يمٌ (rahîmün)."
       },
       {
-        "concept": "Vav (و)",
-        "definition": "Sakin olup kendinden önce gelen ötre harekeli harfi bir elif miktarı uzatan med harfidir. İnce harfleri u-ü arası, kalın harfleri ise u sesiyle uzatır."
+        "concept": "1 Elif Miktarı",
+        "definition": "Bir parmağı kapatıp açacak kadar veya 'a-a' diyecek kadar (yaklaşık 1 saniye) doğal uzatma ölçüsüdür."
       },
       {
-        "concept": "Ya (ى)",
-        "definition": "Sakin olup kendinden önce gelen esre harekeli harfi bir elif miktarı uzatan med harfidir. İnce harfleri i sesiyle, kalın harfleri ise ı-i arası bir sesle uzatır."
+        "concept": "Kasır (قَصْرٌ)",
+        "definition": "Med harfi olmayan yeri uzatmadan kısa okumaktır: قَالَ (uzun) vs كَتَبَ (kısa/kasır)."
       },
       {
-        "concept": "Sakin Harf",
-        "definition": "Üzerinde herhangi bir hareke (üstün, esre, ötre) bulunmayan harf demektir. Med harflerinin uzatma görevi yapabilmesi için sakin olması gerekir."
+        "concept": "Harf-i Med Olmayan Durum",
+        "definition": "ا، و، ي üzerinde hareke varsa (ör. وَعَدَ veade, يَوْمٍ yevmin) med harfi olmazlar!"
       },
       {
-        "concept": "Üstün",
-        "definition": "Harflerin üzerine konulan ve e-a sesi veren yatık çizgi şeklindeki harekedir. Elif med harfinden önce gelerek uzatma yapılmasını sağlar."
-      },
-      {
-        "concept": "Esre",
-        "definition": "Harflerin altına konulan ve i sesi veren çizgi şeklindeki harekedir. Ya med harfinden önce gelerek ince ve kalın harflerin uzatılmasını sağlar."
-      },
-      {
-        "concept": "Ötre",
-        "definition": "Harflerin üzerine konulan ve u-ü sesi veren küçük vav şeklindeki harekedir. Vav med harfinden önce gelerek sesin uzatılmasına yardımcı olur."
-      },
-      {
-        "concept": "Telaffuz",
-        "definition": "Harflerin ve kelimelerin ağızdan çıkan seslere dikkat edilerek doğru bir şekilde söylenmesidir. Kur'an okunurken telaffuz hatalarından kaçınılmalıdır."
+        "concept": "Üçlü Örnek Kalıp",
+        "definition": "قَالَ (kâle - Elif) • يَقُولُ (yekûlü - Vav) • ق۪يلَ (kîle - Ya)."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "activityLink",
-    "isPublished": true,
     "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
     "activityType": "/oyunlar/kelime-avi/oyun",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "unitId": "zm5mvbImoCMasNlAD22C",
-    "topicId": "lN0qcXlcG2FHUtuZAXf7"
+    "topicId": "lN0qcXlcG2FHUtuZAXf7",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Med harfleri olan elif vav ve ya kendilerinden önceki harfi bir elif miktarı uzatır.",
+    "scrambledSentence": "olan miktarı ve vav bir önceki uzatır. harfi kendilerinden ya harfleri elif elif Med",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1. Med Harfleri - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Med Kavramı ve Birinci Med Harfi: Elif (ا)"
+      },
+      {
+        "number": 2,
+        "title": "2. İkinci Med Harfi: Vav (و)"
+      },
+      {
+        "number": 3,
+        "title": "3. Üçüncü Med Harfi: Ya (ي) ve Karşılaştırma"
+      }
+    ],
+    "isPublished": true
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "1. Med Harflerinin Anlamı ve Önemi",
-    "content": "<ul><li><strong>Med Kelimesinin Anlamı:</strong> Med sözcük olarak çekmek, uzatmak ve yaymak manalarına gelir. Kur&#x27;an okuma ilminde ise harflerin sesini belirli bir kurala göre uzatmak demektir.</li><li><strong>Okuyuş Hatalarını Önleme:</strong> Kur&#x27;an okurken yapılan en yaygın hatalardan biri harfleri yersiz uzatmak veya kısmaktır. Bu durum kelimelerin anlamlarında kayıplara ya da yanlış anlamlara yol açar.</li><li><strong>Türkçedeki Benzerlikler:</strong> Türkçede de kelime anlamlarını korumak için düzeltme işaretleri kullanılır. Örneğin kar ve kâr kelimeleri arasındaki fark gibi Kur&#x27;an&#x27;da da uzatma işaretleri önemlidir.</li><li><strong>Med Harflerinin Sayısı:</strong> Kur&#x27;an-ı Kerim&#x27;i kurallarına uygun okumak için med harflerini bilmek şarttır. Med harfleri elif, vav ve ya olmak üzere toplam üç tanedir.</li></ul>"
+    "title": "1. Med Kavramı ve Birinci Med Harfi: Elif (ا)",
+    "content": "<ul><li><strong>Med (اَلْمَدُّ):</strong> Harflerin sesini 1 elif miktarı (doğal ölçü) uzatarak okumaktır.</li><li><strong>Med Harfi Elif (ا):</strong> Harekesiz olan Elif'in öncesindeki harfin harekesi <strong>üstün (َ)</strong> ise sesi inceye 'â/ê', kalına 'â' şeklinde uzatır.</li><li><strong>Arapça Örnekler:</strong> <mark>قَالَ</mark> (kâle), <mark>كَانَ</mark> (kâne), <mark>كِتَابٌ</mark> (kitâbün), <mark>سَلَامٌ</mark> (selâmün), <mark>صِرَاطَ</mark> (sırâta).</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "yarisma",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-lN0qcXlcG2FHUtuZAXf7-9-1",
+        "question": "Aşağıdaki Arapça harflerden hangisi Med Harfi değildir?",
+        "options": [
+          "ا (Elif)",
+          "و (Vav)",
+          "ي (Ya)",
+          "د (Dal)"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-lN0qcXlcG2FHUtuZAXf7-9-2",
+        "question": "'رَسُولُ' (rasûlü) kelimesinde uzatmayı sağlayan med harfi ve önceki hareke hangisidir?",
+        "options": [
+          "Şedde + Cezim",
+          "Elif + Üstün",
+          "Vav (و) + Ötre (سُ)",
+          "Ya + Esre"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-lN0qcXlcG2FHUtuZAXf7-9-3",
+        "question": "'كَر۪يمٌ' (kerîmün) kelimesindeki Ya (ي) harfinin sesini 'î' diye uzatan hareke hangisidir?",
+        "options": [
+          "Cezim (ْ)",
+          "Üstün (َ)",
+          "Ötre (ُ)",
+          "Esre (ِ — رِ)"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-lN0qcXlcG2FHUtuZAXf7-9-4",
+        "question": "'وَعَدَ' (veade) kelimesindeki و harfi neden med harfi sayılmaz?",
+        "options": [
+          "Peltek olduğu için",
+          "Kendi üzerinde hareke (وَ) bulunduğu ve öncesi ötreli olmadığı için",
+          "Sonda olmadığı için",
+          "Kalın olduğu için"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "2. Birinci Med Harfi: Elif (ا)",
-    "content": "<ul><li><strong>Elif Harfinin Özelliği:</strong> Elif med harfinin görev yapabilmesi için sakin olması gerekir. Kendinden önce gelen harfin üzerinde üstün harekesi bulunmalıdır.</li><li><strong>Uzatma Ölçüsü:</strong> Üstün harekeli harften sonra gelen sakin elif, sesi bir elif miktarı uzatır. Bu süre normal bir parmağın kalkıp inme süresi kadardır.</li><li><strong>Ses Özellikleri:</strong> Elif harfi ince harfleri e ile a arasında bir sesle uzatmayı sağlar. Kalın harflerde ise doğrudan a sesi verilerek okuma gerçekleştirilir.</li><li><strong>Uygulama Çalışmaları:</strong> Öğrenciler öğretmen rehberliğinde elif harfiyle ilgili örnek kelimeleri seslendirir. Koro halinde yapılan çalışmalar telaffuzun gelişmesine katkı sağlar.</li></ul>"
+    "title": "2. İkinci Med Harfi: Vav (و)",
+    "content": "<ul><li><strong>Med Harfi Vav (و):</strong> Harekesiz (veya cezimli) Vav harfinden önceki harf <strong>ötreli (ُ)</strong> ise sesi 'û/üü' olarak 1 elif uzatır.</li><li><strong>Arapça Örnekler:</strong> <mark>يَقُولُ</mark> (yekûlü), <mark>نُورٌ</mark> (nûrun), <mark>غَفُورٌ</mark> (ğafûrun), <mark>رَسُولُ</mark> (rasûlü), <mark>يُؤْمِنُونَ</mark> (yü'minûne).</li><li><strong>Dikkat:</strong> <mark>وَعَدَ</mark> (veade) veya <mark>يَوْمٍ</mark> (yevmin) kelimelerinde Vav kendi harekesiyle veya üstün sonrası olduğu için med harfi değildir!</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Kur'an'da kendinden önceki harfin sesini bir elif miktarı uzatan harflere [1] (ا، و، ي) denir.\nÖncesi üstün olan harekesiz Elif 'â' sesiyle (قَالَ - kâle), öncesi ötreli harekesiz [2] 'û' sesiyle (يَقُولُ - yekûlü) uzatır.\nÖncesi esreli olan harekesiz [3] ise 'î' sesiyle uzatma yapar (رَح۪يمٌ - rahîmün).",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "med harfleri",
+        "hint": "Uzatma harfleri"
+      },
+      {
+        "id": "2",
+        "targetWord": "Vav (و)",
+        "hint": "Ötreyi uzatan harf"
+      },
+      {
+        "id": "3",
+        "targetWord": "Ya (ي)",
+        "hint": "Esreyi uzatan harf"
+      }
+    ],
+    "distractors": [
+      "cezim",
+      "tenvin"
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "3. İkinci Med Harfi: Vav (و)",
-    "content": "<ul><li><strong>Vav Harfinin Özelliği:</strong> Vav med harfi kendisinden önce gelen ötreli harfi uzatmak için kullanılır. Vav harfinin kendisinin harekesiz yani sakin olması şarttır.</li><li><strong>Uzatma Süresi:</strong> Ötreli bir harften sonra gelen sakin vav sesi bir elif miktarı uzatır. Bu kural bütün kelimelerde aynı süre prensibiyle uygulanır.</li><li><strong>Harf Türüne Göre Ses:</strong> Vav harfi ince harfleri u ile ü arasında bir ses tonuyla uzatır. Kalın harflerde ise net bir şekilde u sesi verilerek seslendirilir.</li><li><strong>Etkinlik ve Pratikler:</strong> Öğrenciler vav harfinin yer aldığı kelimeleri önce dinler sonra koro halinde tekrarlar. Bireysel okumalarla öğrencilerin sesleri doğru çıkarması sağlanır.</li></ul>"
+    "title": "3. Üçüncü Med Harfi: Ya (ي) ve Karşılaştırma",
+    "content": "<ul><li><strong>Med Harfi Ya (ي):</strong> Harekesiz (veya cezimli) Ya harfinden önceki harf <strong>esreli (ِ)</strong> ise sesi 'î' olarak 1 elif uzatır.</li><li><strong>Arapça Örnekler:</strong> <mark>ق۪يلَ</mark> (kîle), <mark>عَل۪يمٌ</mark> (alîmün), <mark>رَح۪يمٌ</mark> (rahîmün), <mark>كَر۪يمٌ</mark> (kerîmün), <mark>اَلْعَالَم۪ينَ</mark> (el-âlemîn).</li><li><strong>Üçlü Kıyas:</strong> <mark>مَا</mark> (mâ) — <mark>مُو</mark> (mû) — <mark>م۪ي</mark> (mî) / <mark>قَالَ</mark> (kâle) — <mark>يَقُولُ</mark> (yekûlü) — <mark>ق۪يلَ</mark> (kîle).</li></ul>",
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "4. Üçüncü Med Harfi: Ya (ى)",
-    "content": "<ul><li><strong>Ya Harfinin Özelliği:</strong> Ya med harfi sakin olup kendisinden önce gelen esre harekeli harfi uzatır. Kur&#x27;an okurken en sık karşılaşılan uzatma kurallarından biridir.</li><li><strong>Uzatma Miktarı:</strong> Esre ve sakin ya bir araya geldiğinde ses bir elif miktarı uzatılır. Bu ölçüye dikkat etmek okuyuşun akıcılığını ve doğruluğunu artırır.</li><li><strong>Ses Tonu Ayarı:</strong> Ya harfi ince harfleri doğrudan i sesiyle uzatırken kalın harfleri ı ile i arasında bir sesle uzatır. Bu detay telaffuz kalitesini yükseltir.</li><li><strong>Ayetlerde Uygulama:</strong> Öğrenciler farklı ayetler içerisindeki ya med harflerini bularak işaretler. Ayet okuma çalışmalarıyla teorik bilgiler pratik beceriye dönüştürülür.</li></ul>"
-  },
-  {
-    "type": "content",
-    "isPublished": true,
-    "title": "5. Değerlendirme ve Çalışma Yaprakları",
-    "content": "<ul><li><strong>Med Harflerini Sınıflandırma:</strong> Öğrenciler verilen ayet ve kelimelerdeki med harflerini ve öncesindeki hareke türlerini belirler. Bu sınıflandırma bilgilerin kalıcı olmasını sağlar.</li><li><strong>Çalışma Yaprağı Pratikleri:</strong> Çalışma yapraklarında yer alan zengin kelime listeleri med kurallarına dikkat edilerek okunur. Öğrenciler bu sayede farklı kelime kalıplarını deneyimler.</li><li><strong>Öz Değerlendirme Süreci:</strong> Etkinliklerin sonunda yer alan karekodlar aracılığıyla öz değerlendirme formları doldurulur. Öğrenciler kendi öğrenme durumlarını bu yolla takip eder.</li><li><strong>Kontrol Noktası Çalışması:</strong> Kontrol noktası bölümünde med harfleri panolara yazılır ve işlevleri özetlenir. Cevap anahtarları kullanılarak yapılan çalışmalar denetlenir.</li></ul>"
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-lN0qcXlcG2FHUtuZAXf7-13-1",
+        "question": "Aşağıdaki kelimelerden hangisinde üç med harfinin (ا - و - ي) sıralaması doğru verilmiştir?",
+        "options": [
+          "كِتَابٌ - عَل۪يمٌ - غَفُورٌ",
+          "كِتَابٌ - غَفُورٌ - عَل۪يمٌ",
+          "غَفُورٌ - عَل۪يمٌ - كِتَابٌ",
+          "عَل۪يمٌ - كِتَابٌ - غَفُورٌ"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-lN0qcXlcG2FHUtuZAXf7-13-2",
+        "question": "Med harfi geldiğinde sesi en az ne kadar uzatırız?",
+        "options": [
+          "1 elif miktarı (doğal ölçü)",
+          "10 saniye",
+          "Yarım hece",
+          "Hiç uzatmayız"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-lN0qcXlcG2FHUtuZAXf7-13-3",
+        "question": "'سَلَامٌ' (selâmün) kelimesinde hangi harf med harfidir?",
+        "options": [
+          "س",
+          "م",
+          "ا (Elif)",
+          "ل"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-lN0qcXlcG2FHUtuZAXf7-13-4",
+        "question": "Öncesinde esre (ِ) bulunan harekesiz Ya (ي) hangi sesi uzatır?",
+        "options": [
+          "ü",
+          "î",
+          "â",
+          "û"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
   },
   {
     "type": "flashcard",
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Med",
-        "definition": "Med kelimesi sözlükte çekmek, uzatmak ve yaymak anlamlarına gelir. Kur'an okurken bazı harflerin uzatılarak okunmasını sağlayan temel bir tecvit kuralıdır."
+        "term": "ا (Elif) — قَالَ / كِتَابٌ",
+        "definition": "Kâle / Kitâbün — Öncesi üstünlü olunca 1 elif uzatır."
       },
       {
-        "term": "Med Harfleri",
-        "definition": "Kendisinden önce gelen harfleri bir elif miktarı uzatarak okutan elif, vav ve ya harfleridir. Bu harfler Kur'an'ın doğru okunmasında büyük önem taşır."
+        "term": "و (Vav) — يَقُولُ / نُورٌ",
+        "definition": "Yekûlü / Nûrun — Öncesi ötreli olunca 1 elif uzatır."
       },
       {
-        "term": "Bir Elif Miktarı",
-        "definition": "Med harfleriyle yapılan uzatmanın süresini belirleyen ölçüdür. Normal hızda parmağı kaldırma veya indirme süresi kadar bir zaman dilimini ifade eder."
+        "term": "ي (Ya) — ق۪يلَ / عَل۪يمٌ",
+        "definition": "Kîle / Alîmün — Öncesi esreli olunca 1 elif uzatır."
       },
       {
-        "term": "Elif (ا)",
-        "definition": "Sakin olup kendinden önce gelen üstün harekeli harfi bir elif miktarı uzatan med harfidir. İnce harfleri e-a arası, kalın harfleri ise a sesi ile uzatır."
+        "term": "غَفُورٌ رَح۪يمٌ (Vav + Ya Meddi)",
+        "definition": "Ğafûrun (و) Rahîmün (ي) — İki med harfi yan yana kelimelerde."
       },
       {
-        "term": "Vav (و)",
-        "definition": "Sakin olup kendinden önce gelen ötre harekeli harfi bir elif miktarı uzatan med harfidir. İnce harfleri u-ü arası, kalın harfleri ise u sesiyle uzatır."
+        "term": "سَلَامٌ (selâmün) — Elif Meddi",
+        "definition": "ل harfi üstünlü olduğu için sonraki Elif 'lâ' şeklinde uzatır."
       },
       {
-        "term": "Ya (ى)",
-        "definition": "Sakin olup kendinden önce gelen esre harekeli harfi bir elif miktarı uzatan med harfidir. İnce harfleri i sesiyle, kalın harfleri ise ı-i arası bir sesle uzatır."
+        "term": "يُؤْمِنُونَ (yü'minûne) — Vav Meddi",
+        "definition": "نُ harfinden sonraki و harfi 'nû' hecesini 1 elif uzatır."
       },
       {
-        "term": "Sakin Harf",
-        "definition": "Üzerinde herhangi bir hareke (üstün, esre, ötre) bulunmayan harf demektir. Med harflerinin uzatma görevi yapabilmesi için sakin olması gerekir."
+        "term": "اَلْعَالَم۪ينَ (Elif + Ya Meddi)",
+        "definition": "El-'âlemîne — عَـ sonrası ا ve مِ sonrası ي med harfleridir."
       },
       {
-        "term": "Üstün",
-        "definition": "Harflerin üzerine konulan ve e-a sesi veren yatık çizgi şeklindeki harekedir. Elif med harfinden önce gelerek uzatma yapılmasını sağlar."
-      },
-      {
-        "term": "Esre",
-        "definition": "Harflerin altına konulan ve i sesi veren çizgi şeklindeki harekedir. Ya med harfinden önce gelerek ince ve kalın harflerin uzatılmasını sağlar."
-      },
-      {
-        "term": "Ötre",
-        "definition": "Harflerin üzerine konulan ve u-ü sesi veren küçük vav şeklindeki harekedir. Vav med harfinden önce gelerek sesin uzatılmasına yardımcı olur."
-      },
-      {
-        "term": "Telaffuz",
-        "definition": "Harflerin ve kelimelerin ağızdan çıkan seslere dikkat edilerek doğru bir şekilde söylenmesidir. Kur'an okunurken telaffuz hatalarından kaçınılmalıdır."
+        "term": "يَوْمٍ (yevmin) — Med Değil!",
+        "definition": "و öncesi üstünlü (يَ) olduğu için med harfi değildir, kısa okunur."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "correctAnswer": "ESRE",
-        "scrambledWord": "SREE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Esre\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (ا - و - ي): \"MED HARFİ\"",
+        "scrambledWord": "EMD FİAHR",
+        "correctAnswer": "MED HARFİ"
       },
       {
-        "correctAnswer": "TELAFFUZ",
-        "scrambledWord": "FLFAEUZT",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Telaffuz\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (قَالَ / كِتَابٌ): \"ELİF\"",
+        "scrambledWord": "FLİE",
+        "correctAnswer": "ELİF"
       },
       {
-        "correctAnswer": "ÖTRE",
-        "scrambledWord": "REÖT",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ötre\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (يَقُولُ / غَفُورٌ): \"VAV\"",
+        "scrambledWord": "VVA",
+        "correctAnswer": "VAV"
       },
       {
-        "correctAnswer": "ÜSTÜN",
-        "scrambledWord": "NTSÜÜ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Üstün\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (ق۪يلَ / رَح۪يمٌ): \"YA HARFİ\"",
+        "scrambledWord": "AY FİARH",
+        "correctAnswer": "YA HARFİ"
       },
       {
-        "correctAnswer": "BIR ELIF MIKTARI",
-        "scrambledWord": "IKTR FBA RLIEMII",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Bir Elif Miktarı\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Med kelimesinin anlamı): \"UZATMA\"",
+        "scrambledWord": "ATUMZA",
+        "correctAnswer": "UZATMA"
       },
       {
-        "correctAnswer": "MED HARFLERI",
-        "scrambledWord": "DIRR HAEFEML",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Med Harfleri\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Doğal uzatma miktarı): \"BİR ELİF\"",
+        "scrambledWord": "İBR İFEL",
+        "correctAnswer": "BİR ELİF"
       },
       {
-        "correctAnswer": "SAKIN HARF",
-        "scrambledWord": "I SKFRAANH",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sakin Harf\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Uzatmadan kısa okuma): \"KASIR\"",
+        "scrambledWord": "KSIRA",
+        "correctAnswer": "KASIR"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Güzel okuma ilmi): \"TECVİT\"",
+        "scrambledWord": "CTVİET",
+        "correctAnswer": "TECVİT"
       }
-    ]
-  },
-  {
-    "type": "categoryTable",
-    "isPublished": true,
-    "title": "1. Med Harfleri - Sınıflandırma Tablosu",
-    "tableTitle": "1. Med Harfleri Kavram ve Bilgi Tablosu",
-    "description": "Kur'an-ı Kerim okurken harfleri doğru uzatmayı ve med kurallarını öğreniyoruz.",
-    "categories": [
-      {
-        "name": "1. Med Harflerinin Anlamı ve Önemi",
-        "badge": "Kur'an-ı Kerim okurken seslerin doğru çıkarıl",
-        "color": "emerald",
-        "items": [
-          "Med Kelimesinin Anlamı: Med sözcük olarak çekmek, uzatmak ve yaymak manalarına gelir. Kur'an okuma ilminde ise harflerin sesini belirli bir kurala göre uzatmak demektir.",
-          "Okuyuş Hatalarını Önleme: Kur'an okurken yapılan en yaygın hatalardan biri harfleri yersiz uzatmak veya kısmaktır. Bu durum kelimelerin anlamlarında kayıplara ya da yanlış anlamlara yol açar."
-        ]
-      },
-      {
-        "name": "2. Birinci Med Harfi: Elif (ا)",
-        "badge": "Üstün harekeli harflerin elif ile uzatılması ",
-        "color": "amber",
-        "items": [
-          "Elif Harfinin Özelliği: Elif med harfinin görev yapabilmesi için sakin olması gerekir. Kendinden önce gelen harfin üzerinde üstün harekesi bulunmalıdır.",
-          "Uzatma Ölçüsü: Üstün harekeli harften sonra gelen sakin elif, sesi bir elif miktarı uzatır. Bu süre normal bir parmağın kalkıp inme süresi kadardır."
-        ]
-      },
-      {
-        "name": "3. İkinci Med Harfi: Vav (و)",
-        "badge": "Ötre harekeli harflerin vav ile uzatılması ve",
-        "color": "indigo",
-        "items": [
-          "Vav Harfinin Özelliği: Vav med harfi kendisinden önce gelen ötreli harfi uzatmak için kullanılır. Vav harfinin kendisinin harekesiz yani sakin olması şarttır.",
-          "Uzatma Süresi: Ötreli bir harften sonra gelen sakin vav sesi bir elif miktarı uzatır. Bu kural bütün kelimelerde aynı süre prensibiyle uygulanır."
-        ]
-      }
-    ]
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Bir elif miktarı parmağı kaldırıp indirme süresidir",
-    "scrambledSentence": "indirme süresidir parmağı kaldırıp miktarı Bir elif"
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "Med harfleri elif, vav ve yadır",
-    "scrambledSentence": "vav elif, ve harfleri Med yadır"
-  },
-  {
-    "type": "trueFalseList",
-    "isPublished": true,
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
-    "questions": [
-      {
-        "statement": "Med sözlükte çekmek, uzatmak ve yaymak anlamlarına gelir.",
-        "isTrue": true
-      },
-      {
-        "statement": "Med harfleri elif, vav ve ya olmak üzere üç tanedir.",
-        "isTrue": true
-      },
-      {
-        "statement": "Elif med harfi ötreli harfi uzatır.",
-        "isTrue": false
-      },
-      {
-        "statement": "Vav med harfi ötreli harfi uzatır.",
-        "isTrue": true
-      }
-    ]
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 1",
-    "question": "Med kelimesinin sözlük anlamı nedir?",
-    "options": [
-      "Çekmek, uzatmak, yaymak",
-      "Kısmak, daraltmak",
-      "Durdurmak",
-      "Gizlemek"
     ],
-    "correctAnswer": "Çekmek, uzatmak, yaymak"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 2",
-    "question": "Aşağıdakilerden hangisi med harfi değildir?",
-    "options": [
-      "Elif",
-      "Vav",
-      "Ya",
-      "Be"
-    ],
-    "correctAnswer": "Be"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 3",
-    "question": "Elif med harfi kendinden önce gelen hangi harekeli harfi uzatır?",
-    "options": [
-      "Üstün",
-      "Esre",
-      "Ötre",
-      "Cezim"
-    ],
-    "correctAnswer": "Üstün"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Med harfleri elif, vav ve ___ harflerinden oluşur.",
-    "options": [
-      "ya",
-      "be",
-      "mim",
-      "nun"
-    ],
-    "correctAnswer": "ya"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Sakin elif kendisinden önceki ___ harekeli harfi uzatır.",
-    "options": [
-      "üstün",
-      "esre",
-      "ötre",
-      "cezim"
-    ],
-    "correctAnswer": "üstün"
+    "isPublished": true
   },
   {
     "type": "notebookNote",
-    "isPublished": true,
     "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
-    "noteTitle": "1. Med Harfleri - Önemli Ders Notları & Anahtar Kavramlar",
-    "suggestedMinutes": 6,
+    "noteTitle": "1. Med Harfleri - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "[BAŞLIK] MED HARFLERININ TEMEL ESASLARI",
-      "1. Med sözcük anlamı olarak çekmek, uzatmak ve yaymak demektir.",
-      "2. Kur'an okurken okuyuş hatalarını önlemek için med harflerine dikkat edilmelidir.",
-      "3. Med harfleri elif, vav ve ya olmak üzere üç tanedir.",
-      "[BAŞLIK] MED HARFLERI VE KURALLARI",
-      "4. Elif med harfi kendisinden önceki üstünlü harfi bir elif miktarı uzatır.",
-      "5. Vav med harfi kendisinden önceki ötreli harfi bir elif miktarı uzatır.",
-      "6. Ya med harfi kendisinden önceki esreli harfi bir elif miktarı uzatır.",
-      "[BAŞLIK] UYGULAMA VE ÖLÇÜ",
-      "7. Bir elif miktarı uzatma süresi normal bir parmağın kalkıp inme süresidir.",
-      "8. Med harflerinin uzatma yapabilmesi için sakin yani harekesiz olması şarttır."
+      "Med (مَدٌّ) 'uzatmak' demektir; med harfleri 3 tanedir: ا (Elif), و (Vav), ي (Ya).",
+      "Elif (ا) üstünden sonra (قَالَ kâle), Vav (و) ötreden sonra (يَقُولُ yekûlü), Ya (ي) esreden sonra (ق۪يلَ kîle) gelir ve 1 elif miktarı uzatır.",
+      "Med harfleri harekesiz olmalıdır; kendi harekesi varsa (وَعَدَ) uzatma yapmaz."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Med",
-        "definition": "Med kelimesi sözlükte çekmek, uzatmak ve yaymak anlamlarına gelir. Kur'an okurken bazı harflerin uzatılarak okunmasını sağlayan temel bir tecvit kuralıdır."
+        "concept": "Med (اَلْمَدُّ)",
+        "definition": "Sözlükte 'uzatmak'; tecvitte ise med harflerinden biriyle sesi en az 1 elif miktarı uzatmaktır."
       },
       {
-        "concept": "Med Harfleri",
-        "definition": "Kendisinden önce gelen harfleri bir elif miktarı uzatarak okutan elif, vav ve ya harfleridir. Bu harfler Kur'an'ın doğru okunmasında büyük önem taşır."
+        "concept": "1. Med Harfi: Elif (ا)",
+        "definition": "Kendisi harekesiz olup önceki harf üstün (َ) olduğunda 'a/e' uzatır: قَالَ (kâle), كِتَابٌ (kitâbün)."
       },
       {
-        "concept": "Bir Elif Miktarı",
-        "definition": "Med harfleriyle yapılan uzatmanın süresini belirleyen ölçüdür. Normal hızda parmağı kaldırma veya indirme süresi kadar bir zaman dilimini ifade eder."
+        "concept": "2. Med Harfi: Vav (و)",
+        "definition": "Kendisi harekesiz/cezimli olup önceki harf ötre (ُ) olduğunda 'u/ü' uzatır: يَقُولُ (yekûlü), نُورٌ (nûrun)."
       },
       {
-        "concept": "Elif (ا)",
-        "definition": "Sakin olup kendinden önce gelen üstün harekeli harfi bir elif miktarı uzatan med harfidir. İnce harfleri e-a arası, kalın harfleri ise a sesi ile uzatır."
+        "concept": "3. Med Harfi: Ya (ي)",
+        "definition": "Kendisi harekesiz/cezimli olup önceki harf esre (ِ) olduğunda 'i/ı' uzatır: ق۪يلَ (kîle), رَح۪يمٌ (rahîmün)."
       },
       {
-        "concept": "Vav (و)",
-        "definition": "Sakin olup kendinden önce gelen ötre harekeli harfi bir elif miktarı uzatan med harfidir. İnce harfleri u-ü arası, kalın harfleri ise u sesiyle uzatır."
+        "concept": "1 Elif Miktarı",
+        "definition": "Bir parmağı kapatıp açacak kadar veya 'a-a' diyecek kadar (yaklaşık 1 saniye) doğal uzatma ölçüsüdür."
       },
       {
-        "concept": "Ya (ى)",
-        "definition": "Sakin olup kendinden önce gelen esre harekeli harfi bir elif miktarı uzatan med harfidir. İnce harfleri i sesiyle, kalın harfleri ise ı-i arası bir sesle uzatır."
+        "concept": "Kasır (قَصْرٌ)",
+        "definition": "Med harfi olmayan yeri uzatmadan kısa okumaktır: قَالَ (uzun) vs كَتَبَ (kısa/kasır)."
       },
       {
-        "concept": "Sakin Harf",
-        "definition": "Üzerinde herhangi bir hareke (üstün, esre, ötre) bulunmayan harf demektir. Med harflerinin uzatma görevi yapabilmesi için sakin olması gerekir."
+        "concept": "Harf-i Med Olmayan Durum",
+        "definition": "ا، و، ي üzerinde hareke varsa (ör. وَعَدَ veade, يَوْمٍ yevmin) med harfi olmazlar!"
       },
       {
-        "concept": "Üstün",
-        "definition": "Harflerin üzerine konulan ve e-a sesi veren yatık çizgi şeklindeki harekedir. Elif med harfinden önce gelerek uzatma yapılmasını sağlar."
-      },
-      {
-        "concept": "Esre",
-        "definition": "Harflerin altına konulan ve i sesi veren çizgi şeklindeki harekedir. Ya med harfinden önce gelerek ince ve kalın harflerin uzatılmasını sağlar."
-      },
-      {
-        "concept": "Ötre",
-        "definition": "Harflerin üzerine konulan ve u-ü sesi veren küçük vav şeklindeki harekedir. Vav med harfinden önce gelerek sesin uzatılmasına yardımcı olur."
-      },
-      {
-        "concept": "Telaffuz",
-        "definition": "Harflerin ve kelimelerin ağızdan çıkan seslere dikkat edilerek doğru bir şekilde söylenmesidir. Kur'an okunurken telaffuz hatalarından kaçınılmalıdır."
+        "concept": "Üçlü Örnek Kalıp",
+        "definition": "قَالَ (kâle - Elif) • يَقُولُ (yekûlü - Vav) • ق۪يلَ (kîle - Ya)."
       }
-    ]
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "💡 Anahtar Çıkarımlar & İpuçları",
-    "content": "<ul><li><strong>Sakin Olma Kuralı:</strong> Med harflerinin (elif, vav, ya) uzatma görevi yapabilmesi için mutlaka sakin yani harekesiz olması gerekir. Üzerlerinde hareke varsa med harfi olmaktan çıkarlar.</li><li><strong>Uzatma Miktarı Ölçüsü:</strong> Bütün med harflerinde uzatma süresi bir elif miktarıdır. Bu süre ne çok uzun tutulmalı ne de tamamen yutularak kısaltılmalıdır.</li><li><strong>Hareke Uyumu:</strong> Üstün harekesi elif ile, ötre harekesi vav ile, esre harekesi ise ya harfi ile uyum sağlar. Bu uyum kuralına dikkat edilmeden doğru okuma yapılamaz.</li><li><strong>Anlam Kaybını Önleme:</strong> Harfleri gereksiz uzatmak veya kısaltmak Kur&#x27;an kelimelerinin anlamını değiştirebilir. Tecvit kurallarına riayet etmek anlam bütünlüğünü korur.</li></ul>"
+    "type": "categoryTable",
+    "title": "📊 Med Harfleri - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "Üç Med Harfi: Şartlar ve Arapça Örnekler",
+    "description": "ا، و ve ي harflerinin med harfi olma şartları:",
+    "categories": [
+      {
+        "name": "1. Med Harfi: Elif (ا)",
+        "badge": "Üstün + ا",
+        "color": "emerald",
+        "items": [
+          "قَالَ (kâle)",
+          "كِتَابٌ (kitâbün)",
+          "سَلَامٌ (selâmün) • كَانَ (kâne)"
+        ]
+      },
+      {
+        "name": "2. Med Harfi: Vav (و)",
+        "badge": "Ötre + و",
+        "color": "amber",
+        "items": [
+          "يَقُولُ (yekûlü)",
+          "غَفُورٌ (ğafûrun)",
+          "نُورٌ (nûrun) • رَسُولُ (rasûlü)"
+        ]
+      },
+      {
+        "name": "3. Med Harfi: Ya (ي)",
+        "badge": "Esre + ي",
+        "color": "indigo",
+        "items": [
+          "ق۪يلَ (kîle)",
+          "رَح۪يمٌ (rahîmün)",
+          "عَل۪يمٌ (alîmün) • كَر۪يمٌ (kerîmün)"
+        ]
+      }
+    ],
+    "isPublished": true
   },
   {
-    "type": "activityLink",
-    "isPublished": true,
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "unitId": "zm5mvbImoCMasNlAD22C",
-    "topicId": "lN0qcXlcG2FHUtuZAXf7"
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Med kelimesi sözlükte bir harfin sesini uzatmak anlamına gelir.",
+    "scrambledSentence": "kelimesi gelir. bir anlamına uzatmak sesini sözlükte harfin Med",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Elif vav ve ya harfleri harekesiz olduklarında önceki harfi uzatır.",
+    "scrambledSentence": "harfi vav olduklarında uzatır. Elif önceki harekesiz ve harfleri ya",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Hareke taşıyan elif vav ve ya harfleri med harfi sayılmaz.",
+    "scrambledSentence": "harfleri med Hareke taşıyan vav ya ve elif sayılmaz. harfi",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "كِتَابٌ (kitâbün), غَفُورٌ (ğafûrun) ve رَح۪يمٌ (rahîmün) kelimelerinde med harfleri sırasıyla ا, و ve ي'dir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "وَلَدَ (velede) kelimesinin başındaki و harfi üstünlü olduğu için med harfidir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Med harfleri bulundukları heceyi normal şartlarda 1 elif miktarı uzatırlar.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdaki Arapça kelimelerin hangisinde iki farklı med harfi (ا ve ي) birlikte bulunmaktadır?",
+    "options": [
+      "اَلْعَالَم۪ينَ (el-âlemîn)",
+      "كَتَبَ (ketebe)",
+      "قُلْ (kul)",
+      "مِنْ (min)"
+    ],
+    "correctAnswer": "اَلْعَالَم۪ينَ (el-âlemîn)",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "'نُورٌ' (nûrun) kelimesinde sesi uzatan harf hangisidir?",
+    "options": [
+      "ن (Nun)",
+      "ر (Ra)",
+      "و (Vav)",
+      "Tenvin"
+    ],
+    "correctAnswer": "و (Vav)",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "'عَل۪يمٌ' (alîmün) kelimesindeki ل harfinin esresinden sonra hangi med harfi gelmiştir?",
+    "options": [
+      "ا (Elif)",
+      "و (Vav)",
+      "ي (Ya)",
+      "هـ (He)"
+    ],
+    "correctAnswer": "ي (Ya)",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "قَالَ (kâle) ve كِتَابٌ (kitâbün) kelimelerinde üstünden sonra gelen ___ med harfidir.",
+    "options": [
+      "Elif (ا)",
+      "Vav (و)",
+      "Ya (ي)",
+      "Nun (ن)"
+    ],
+    "correctAnswer": "Elif (ا)",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "غَفُورٌ (ğafûrun) kelimesinde ötreyi uzatan med harfi ___ harfidir.",
+    "options": [
+      "Vav (و)",
+      "Elif (ا)",
+      "Ya (ي)",
+      "Ra (ر)"
+    ],
+    "correctAnswer": "Vav (و)",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "رَح۪يمٌ (rahîmün) kelimesinde ح harfinin esresini uzatan harf ___ (ي) harfidir.",
+    "options": [
+      "Ya",
+      "Elif",
+      "Vav",
+      "Mim"
+    ],
+    "correctAnswer": "Ya",
+    "isPublished": true
   }
 ]

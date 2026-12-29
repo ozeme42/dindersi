@@ -3,17 +3,17 @@
     "type": "hookQuestion",
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "Kur'an-ı Kerim'i okurken kelime sonunda durduğumuzda uzatma harfleri nasıl değişir?",
-    "thoughtStarter": "Tecvit kurallarının okuyuşumuza kattığı güzelliği ve anlam bütünlüğünü düşünelim.",
+    "question": "اَلْعَالَم۪ينَ kelimesini ayet sonunda durunca neden uzatırız ve حَٓاقَّةُ veya قُرَيْشٍ kelimelerindeki uzatmalar nasıl farklılaşır?",
+    "thoughtStarter": "Med çeşitlerini (Tabii, Muttasıl, Munfasıl, Arız, Lazım, Lin), Bakara 106-134'ü, Hz. Yunus kıssasını ve Kureyş Suresi'ni Arapça metinleriyle keşfedelim.",
     "isPublished": true
   },
   {
     "type": "objectiveList",
     "title": "🎯 Ünite Öğrenme Hedefleri",
     "items": [
-      "Med çeşitlerini ve tecvit kurallarını kavrayabileceksiniz.",
-      "Bakara Suresi 106-134. ayetleri ve Hz. Yunus kıssasını açıklayabileceksiniz.",
-      "Kureyş Suresi'nin anlamını ve verdiği mesajları yorumlayabileceksiniz."
+      "Medd-i Tabii, Muttasıl, Munfasıl, Arız (اَلْعَالَم۪ينَ), Lazım (اَلضَّٓالّ۪ينَ) ve Lin (قُرَيْشٍ / خَوْفٍ) kurallarını Arapça örneklerle ayırt edebileceksiniz.",
+      "Bakara 106–134. ayetlerdeki tertil ve Kâbe'nin inşası mesajları ile Hz. Yunus kıssasını (Enbiya 87 duası) açıklayabileceksiniz.",
+      "Kureyş Suresi'ni (لِإ۪يلَافِ قُرَيْشٍ...) Arapça metni, okunuşu ve şükür mesajıyla ezbere okuyabileceksiniz."
     ],
     "isPublished": true
   },
@@ -22,43 +22,43 @@
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Meddi Arız",
-        "definition": ""
+        "concept": "Medd-i Tabii & Muttasıl & Munfasıl",
+        "definition": "Tabii (قَالَ 1 elif), Muttasıl (جَٓاءَ 4 elif aynı kelimede), Munfasıl (يَٓا أَيُّهَا 4 elif ayrı kelimede)."
       },
       {
-        "concept": "Meddi Lin",
-        "definition": ""
+        "concept": "Medd-i Arız (اَلْعَالَم۪ينَ / اَلرَّح۪يمِ)",
+        "definition": "Med harfinden sonra duruş sebebiyle ortaya çıkan geçici sükûn (sükûn-ı arız) gelirse 1-4 elif uzatılır."
       },
       {
-        "concept": "Sükûnu Lazım",
-        "definition": ""
+        "concept": "Medd-i Lazım (اَلضَّٓالّ۪ينَ / اَلْحَٓاقَّةُ)",
+        "definition": "Med harfinden sonra durunca da geçince de kalıcı olan şedde/cezim (sükûn-ı lazım) gelirse 4 elif uzatılır."
       },
       {
-        "concept": "Hadr",
-        "definition": ""
+        "concept": "Medd-i Lin (قُرَيْشٍ / خَوْفٍ)",
+        "definition": "Üstün + cezimli و veya ي (harf-i lin) sonrası sükûn gelirse yumuşak geçişle uzatılır: بَيْتٍ (beyt), خَوْفٍ (havf)."
       },
       {
-        "concept": "Hurufumukattaa",
-        "definition": ""
+        "concept": "Tertil (تَرْت۪يلٌ) & Bakara 106-134",
+        "definition": "Bakara 115 (فَأَيْنَمَا تُوَلُّوا فَثَمَّ وَجْهُ اللّٰهِ) ve Bakara 127 (رَبَّنَا تَقَبَّلْ مِنَّا) ayetlerini tertille okuma."
       },
       {
-        "concept": "Âsar",
-        "definition": ""
+        "concept": "Hz. Yunus Kıssası (Enbiya 87)",
+        "definition": "Ninova halkı, zelle ve balığın karnındaki dua: لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ."
       },
       {
-        "concept": "Vakıf",
-        "definition": ""
+        "concept": "Kureyş Suresi (سُورَةُ قُرَيْشٍ)",
+        "definition": "106. sure, 4 ayet: لِإ۪يلَافِ قُرَيْشٍ • إ۪يلَافِهِمْ رِحْلَةَ الشِّتَٓاءِ وَالصَّيْفِ..."
       },
       {
-        "concept": "Caiz",
-        "definition": ""
+        "concept": "Kâbe & Şükür (رَبَّ هٰذَا الْبَيْتِ)",
+        "definition": "Kureyş 3-4: Bu Beyt'in (Kâbe) Rabbine kulluk etsinler; O onları açlıktan doyurdu ve korkudan güvende kıldı."
       }
     ],
     "isPublished": true
   },
   {
     "type": "activityLink",
-    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
     "activityType": "/oyunlar/kelime-avi/oyun",
     "courseId": "jNuWVWjo3Mq4RegZIVVH",
@@ -80,106 +80,85 @@
     }
   },
   {
-    "title": "İnteraktif Sunum",
-    "content": {
-      "term": "",
-      "categories": [],
-      "title": "",
-      "text": "",
-      "definition": "",
-      "items": []
-    },
-    "isPublished": true,
-    "type": "htmlSlide",
-    "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Akıllı Tahta Etkinlikleri - 2. Tema</title>\n    <script src=\"https://cdn.tailwindcss.com\"></script>\n    <link href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css\" rel=\"stylesheet\">\n    <link href=\"https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Amiri:wght@700&display=swap\" rel=\"stylesheet\">\n    <style>\n        body {\n            font-family: 'Fredoka', sans-serif;\n            background-color: #f0f9ff;\n            user-select: none;\n        }\n        .arabic {\n            font-family: 'Amiri', serif;\n        }\n        .touch-btn:active {\n            transform: scale(0.95);\n        }\n        /* Card Flip Styles */\n        .perspective { perspective: 1000px; }\n        .card-inner {\n            position: relative;\n            width: 100%;\n            height: 100%;\n            text-align: center;\n            transition: transform 0.6s;\n            transform-style: preserve-3d;\n        }\n        .card-front, .card-back {\n            position: absolute;\n            width: 100%;\n            height: 100%;\n            backface-visibility: hidden;\n            border-radius: 1rem;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n        }\n        .card-back { transform: rotateY(180deg); }\n        .flipped .card-inner { transform: rotateY(180deg); }\n    </style>\n</head>\n<body class=\"h-screen flex flex-col overflow-hidden\">\n\n    <!-- Navbar -->\n    <header class=\"bg-indigo-600 text-white p-4 shadow-lg flex justify-between items-center z-10\">\n        <h1 class=\"text-3xl font-bold\"><i class=\"fas fa-chalkboard mr-3\"></i>2. Tema Akıllı Tahta Etkinlikleri</h1>\n        <button onclick=\"goHome()\" class=\"bg-indigo-800 hover:bg-indigo-900 px-6 py-2 rounded-xl text-xl font-bold transition\">\n            <i class=\"fas fa-home\"></i> Ana Menü\n        </button>\n    </header>\n\n    <main class=\"flex-grow relative flex items-center justify-center p-6\">\n        \n        <!-- MENU SCREEN -->\n        <div id=\"menu-screen\" class=\"w-full max-w-6xl grid grid-cols-1 md:grid-cols-3 gap-8\">\n            <!-- Game 1 -->\n            <div onclick=\"startGame('detective')\" class=\"touch-btn cursor-pointer bg-white border-b-8 border-blue-500 rounded-3xl p-8 shadow-2xl flex flex-col items-center justify-center hover:bg-blue-50 h-80\">\n                <i class=\"fas fa-search text-7xl text-blue-500 mb-4\"></i>\n                <h2 class=\"text-3xl font-bold text-gray-700\">Med Dedektifi</h2>\n                <p class=\"text-lg text-gray-500 mt-2 text-center\">Ayetlerdeki Med kuralını bul!</p>\n            </div>\n            <!-- Game 2 -->\n            <div onclick=\"startGame('yunus')\" class=\"touch-btn cursor-pointer bg-white border-b-8 border-teal-500 rounded-3xl p-8 shadow-2xl flex flex-col items-center justify-center hover:bg-teal-50 h-80\">\n                <i class=\"fas fa-ship text-7xl text-teal-500 mb-4\"></i>\n                <h2 class=\"text-3xl font-bold text-gray-700\">Hz. Yunus Hikayesi</h2>\n                <p class=\"text-lg text-gray-500 mt-2 text-center\">Doğru mu Yanlış mı?</p>\n            </div>\n            <!-- Game 3 -->\n            <div onclick=\"startGame('cards')\" class=\"touch-btn cursor-pointer bg-white border-b-8 border-orange-500 rounded-3xl p-8 shadow-2xl flex flex-col items-center justify-center hover:bg-orange-50 h-80\">\n                <i class=\"fas fa-layer-group text-7xl text-orange-500 mb-4\"></i>\n                <h2 class=\"text-3xl font-bold text-gray-700\">Kavram Kartları</h2>\n                <p class=\"text-lg text-gray-500 mt-2 text-center\">Med, Lin, Arız nedir?</p>\n            </div>\n        </div>\n\n        <!-- GAME 1: MED DEDEKTİFİ -->\n        <div id=\"detective-screen\" class=\"hidden w-full max-w-4xl h-full flex flex-col justify-center\">\n            <div class=\"bg-white rounded-3xl shadow-xl border-4 border-blue-200 p-8 h-full flex flex-col\">\n                <div class=\"flex justify-between text-2xl font-bold text-blue-800 mb-4\">\n                    <span id=\"detective-progress\">Soru 1/5</span>\n                    <span id=\"detective-score\">Puan: 0</span>\n                </div>\n                \n                <div class=\"flex-grow flex flex-col items-center justify-center mb-8 bg-blue-50 rounded-2xl p-6\">\n                    <p class=\"text-gray-500 text-xl mb-4\">Bu kelimede hangi kural var?</p>\n                    <h2 id=\"arabic-word\" class=\"arabic text-7xl md:text-8xl font-bold text-gray-800 mb-2\"></h2>\n                    <p id=\"latin-word\" class=\"text-gray-400 text-xl italic\"></p>\n                </div>\n\n                <div class=\"grid grid-cols-3 gap-4 h-32\">\n                    <button onclick=\"checkDetective(0)\" class=\"detective-opt bg-red-100 hover:bg-red-200 text-red-700 text-2xl font-bold rounded-xl border-b-4 border-red-300\">Meddiarız</button>\n                    <button onclick=\"checkDetective(1)\" class=\"detective-opt bg-purple-100 hover:bg-purple-200 text-purple-700 text-2xl font-bold rounded-xl border-b-4 border-purple-300\">Meddilazım</button>\n                    <button onclick=\"checkDetective(2)\" class=\"detective-opt bg-green-100 hover:bg-green-200 text-green-700 text-2xl font-bold rounded-xl border-b-4 border-green-300\">Meddilin</button>\n                </div>\n                <div id=\"feedback-msg\" class=\"h-10 text-center text-2xl font-bold mt-4\"></div>\n            </div>\n        </div>\n\n        <!-- GAME 2: HZ. YUNUS QUIZ (True/False) -->\n        <div id=\"yunus-screen\" class=\"hidden w-full max-w-4xl h-full flex flex-col justify-center\">\n             <div class=\"bg-white rounded-3xl shadow-xl border-4 border-teal-200 p-8 h-full flex flex-col items-center text-center\">\n                <h2 class=\"text-3xl font-bold text-teal-700 mb-8\">Doğru mu Yanlış mı?</h2>\n                <div class=\"flex-grow flex items-center justify-center\">\n                    <p id=\"yunus-question\" class=\"text-4xl font-bold text-gray-700 leading-relaxed\"></p>\n                </div>\n                <div class=\"flex gap-8 w-full mt-8\">\n                    <button onclick=\"checkYunus(true)\" class=\"flex-1 bg-green-500 hover:bg-green-600 text-white text-3xl font-bold py-6 rounded-2xl shadow-lg transform transition active:scale-95\"><i class=\"fas fa-check mr-2\"></i> DOĞRU</button>\n                    <button onclick=\"checkYunus(false)\" class=\"flex-1 bg-red-500 hover:bg-red-600 text-white text-3xl font-bold py-6 rounded-2xl shadow-lg transform transition active:scale-95\"><i class=\"fas fa-times mr-2\"></i> YANLIŞ</button>\n                </div>\n             </div>\n        </div>\n\n        <!-- GAME 3: FLASHCARDS -->\n        <div id=\"cards-screen\" class=\"hidden w-full max-w-6xl h-full flex flex-col items-center justify-center\">\n            <h2 class=\"text-3xl font-bold text-orange-700 mb-6\">Kartın Arkasını Çevir</h2>\n            <div class=\"grid grid-cols-2 md:grid-cols-3 gap-6 w-full h-3/4\">\n                \n                <!-- Card 1 -->\n                <div class=\"perspective cursor-pointer\" onclick=\"flipCard(this)\">\n                    <div class=\"card-inner w-full h-full bg-white rounded-2xl shadow-lg\">\n                        <div class=\"card-front bg-orange-100 border-2 border-orange-300\">\n                            <h3 class=\"text-3xl font-bold text-orange-800\">Sükunu Arız</h3>\n                        </div>\n                        <div class=\"card-back bg-orange-600 text-white\">\n                            <p class=\"text-xl font-bold px-4\">Durunca ortaya çıkan, geçince kaybolan sükun.</p>\n                        </div>\n                    </div>\n                </div>\n\n                 <!-- Card 2 -->\n                <div class=\"perspective cursor-pointer\" onclick=\"flipCard(this)\">\n                    <div class=\"card-inner w-full h-full bg-white rounded-2xl shadow-lg\">\n                        <div class=\"card-front bg-blue-100 border-2 border-blue-300\">\n                            <h3 class=\"text-3xl font-bold text-blue-800\">Harf-i Lin</h3>\n                        </div>\n                        <div class=\"card-back bg-blue-600 text-white\">\n                            <p class=\"text-xl font-bold px-4\">Cezimli Vav veya Ya. Öncesi Üstün olmalı.</p>\n                        </div>\n                    </div>\n                </div>\n\n                 <!-- Card 3 -->\n                <div class=\"perspective cursor-pointer\" onclick=\"flipCard(this)\">\n                    <div class=\"card-inner w-full h-full bg-white rounded-2xl shadow-lg\">\n                        <div class=\"card-front bg-purple-100 border-2 border-purple-300\">\n                            <h3 class=\"text-3xl font-bold text-purple-800\">Meddilazım</h3>\n                        </div>\n                        <div class=\"card-back bg-purple-600 text-white\">\n                            <p class=\"text-xl font-bold px-4\">Med harfinden sonra Şedde veya Cezim gelirse olur.</p>\n                        </div>\n                    </div>\n                </div>\n                 <!-- Card 4 -->\n                <div class=\"perspective cursor-pointer\" onclick=\"flipCard(this)\">\n                    <div class=\"card-inner w-full h-full bg-white rounded-2xl shadow-lg\">\n                        <div class=\"card-front bg-teal-100 border-2 border-teal-300\">\n                            <h3 class=\"text-3xl font-bold text-teal-800\">Ninova</h3>\n                        </div>\n                        <div class=\"card-back bg-teal-600 text-white\">\n                            <p class=\"text-xl font-bold px-4\">Hz. Yunus'un gönderildiği ve sonra tövbe eden şehir.</p>\n                        </div>\n                    </div>\n                </div>\n\n                 <!-- Card 5 -->\n                <div class=\"perspective cursor-pointer\" onclick=\"flipCard(this)\">\n                    <div class=\"card-inner w-full h-full bg-white rounded-2xl shadow-lg\">\n                        <div class=\"card-front bg-pink-100 border-2 border-pink-300\">\n                            <h3 class=\"text-3xl font-bold text-pink-800\">Sükunu Lazım</h3>\n                        </div>\n                        <div class=\"card-back bg-pink-600 text-white\">\n                            <p class=\"text-xl font-bold px-4\">Dursan da geçsen de okunan sükun (Cezim/Şedde).</p>\n                        </div>\n                    </div>\n                </div>\n\n                 <!-- Card 6 -->\n                <div class=\"perspective cursor-pointer\" onclick=\"flipCard(this)\">\n                    <div class=\"card-inner w-full h-full bg-white rounded-2xl shadow-lg\">\n                        <div class=\"card-front bg-yellow-100 border-2 border-yellow-300\">\n                            <h3 class=\"text-3xl font-bold text-yellow-800\">Kureyş</h3>\n                        </div>\n                        <div class=\"card-back bg-yellow-600 text-white\">\n                            <p class=\"text-xl font-bold px-4\">Yaz ve kış güvenle ticaret yapan kabile.</p>\n                        </div>\n                    </div>\n                </div>\n\n            </div>\n        </div>\n\n        <!-- Result Screen -->\n        <div id=\"result-screen\" class=\"hidden w-full flex flex-col items-center justify-center animate-bounce\">\n            <i class=\"fas fa-star text-9xl text-yellow-400 mb-6\"></i>\n            <h2 class=\"text-6xl font-bold text-gray-800 mb-4\">Harika!</h2>\n            <p id=\"final-msg\" class=\"text-3xl text-gray-600 mb-8\">Oyunu tamamladın.</p>\n            <button onclick=\"goHome()\" class=\"bg-indigo-600 text-white px-10 py-5 rounded-full text-3xl font-bold shadow-lg\">Tekrar Oyna</button>\n        </div>\n\n    </main>\n\n    <script>\n        // --- DATA ---\n        const detectiveData = [\n            { arabic: \"يَعْلَمُونَ\", latin: \"Ya'lemûûn (Durunca)\", type: 0, rule: \"Meddiarız\" }, // Arız\n            { arabic: \"دَٓابَّةٍ\", latin: \"Dââbbeh\", type: 1, rule: \"Meddilazım\" }, // Lazım\n            { arabic: \"قُرَيْشٍ\", latin: \"Qurayyyş\", type: 2, rule: \"Meddilin\" }, // Lin\n            { arabic: \"الْحَٓاقَّةُ\", latin: \"El-Hââqqah\", type: 1, rule: \"Meddilazım\" }, // Lazım\n            { arabic: \"نَسْتَعِينُ\", latin: \"Neste'îîn (Durunca)\", type: 0, rule: \"Meddiarız\" }, // Arız\n            { arabic: \"خَوْفٍ\", latin: \"Khavvven\", type: 2, rule: \"Meddilin\" } // Lin\n        ];\n\n        const yunusData = [\n            { q: \"Hz. Yunus balığın karnında dua etmiştir.\", a: true },\n            { q: \"Hz. Yunus Ninova halkından izin alarak ayrılmıştır.\", a: false }, // İzinsiz ayrıldı (Zelle)\n            { q: \"Ninova halkı sonunda tövbe etmiş ve kurtulmuştur.\", a: true },\n            { q: \"Hz. Yunus gemiye binince kura çekilmiş ve ona çıkmıştır.\", a: true },\n            { q: \"Meddiarız 10 elif miktarı uzatılır.\", a: false } // 4 elif\n        ];\n\n        // --- STATE ---\n        let currentIdx = 0;\n        let score = 0;\n        let gameMode = \"\";\n\n        // --- NAVIGATION ---\n        function hideAll() {\n            document.getElementById('menu-screen').classList.add('hidden');\n            document.getElementById('detective-screen').classList.add('hidden');\n            document.getElementById('yunus-screen').classList.add('hidden');\n            document.getElementById('cards-screen').classList.add('hidden');\n            document.getElementById('result-screen').classList.add('hidden');\n        }\n\n        function goHome() {\n            hideAll();\n            document.getElementById('menu-screen').classList.remove('hidden');\n            // Reset cards\n            document.querySelectorAll('.perspective').forEach(c => c.classList.remove('flipped'));\n        }\n\n        function startGame(mode) {\n            hideAll();\n            gameMode = mode;\n            currentIdx = 0;\n            score = 0;\n\n            if(mode === 'detective') {\n                document.getElementById('detective-screen').classList.remove('hidden');\n                loadDetective();\n            } else if(mode === 'yunus') {\n                document.getElementById('yunus-screen').classList.remove('hidden');\n                loadYunus();\n            } else if(mode === 'cards') {\n                document.getElementById('cards-screen').classList.remove('hidden');\n            }\n        }\n\n        // --- GAME 1: DETECTIVE ---\n        function loadDetective() {\n            const data = detectiveData[currentIdx];\n            document.getElementById('arabic-word').innerText = data.arabic;\n            document.getElementById('latin-word').innerText = data.latin;\n            document.getElementById('detective-progress').innerText = `Soru ${currentIdx + 1}/${detectiveData.length}`;\n            document.getElementById('feedback-msg').innerText = \"\";\n            document.getElementById('feedback-msg').className = \"h-10 text-center text-2xl font-bold mt-4\"; // reset color\n            \n            // Enable buttons\n            document.querySelectorAll('.detective-opt').forEach(btn => btn.disabled = false);\n        }\n\n        function checkDetective(guessType) {\n            const data = detectiveData[currentIdx];\n            const feedback = document.getElementById('feedback-msg');\n            const btns = document.querySelectorAll('.detective-opt');\n            \n            btns.forEach(b => b.disabled = true); // Prevent double click\n\n            if(guessType === data.type) {\n                score += 10;\n                feedback.innerText = \"Doğru! Cevap: \" + data.rule;\n                feedback.classList.add('text-green-600');\n                document.getElementById('detective-score').innerText = \"Puan: \" + score;\n            } else {\n                feedback.innerText = \"Yanlış. Doğrusu: \" + data.rule;\n                feedback.classList.add('text-red-600');\n            }\n\n            setTimeout(() => {\n                currentIdx++;\n                if(currentIdx < detectiveData.length) {\n                    loadDetective();\n                } else {\n                    showResult(score);\n                }\n            }, 1500);\n        }\n\n        // --- GAME 2: YUNUS QUIZ ---\n        function loadYunus() {\n            document.getElementById('yunus-question').innerText = yunusData[currentIdx].q;\n        }\n\n        function checkYunus(userAnswer) {\n            const correct = yunusData[currentIdx].a;\n            if(userAnswer === correct) {\n                // Correct visual feedback (Flash green)\n                document.body.style.backgroundColor = \"#dcfce7\";\n            } else {\n                // Wrong visual feedback (Flash red)\n                document.body.style.backgroundColor = \"#fee2e2\";\n            }\n\n            setTimeout(() => {\n                document.body.style.backgroundColor = \"#f0f9ff\"; // Reset\n                currentIdx++;\n                if(currentIdx < yunusData.length) {\n                    loadYunus();\n                } else {\n                    showResult(\"Tüm sorular bitti!\");\n                }\n            }, 500);\n        }\n\n        // --- CARDS ---\n        function flipCard(el) {\n            el.classList.toggle('flipped');\n        }\n\n        // --- RESULT ---\n        function showResult(msg) {\n            hideAll();\n            document.getElementById('result-screen').classList.remove('hidden');\n            if(typeof msg === 'number') {\n                document.getElementById('final-msg').innerText = `Toplam Puan: ${msg}`;\n            } else {\n                document.getElementById('final-msg').innerText = msg;\n            }\n        }\n\n    </script>\n</body>\n</html>"
-  },
-  {
-    "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>6. Sınıf 2. Ünite Özeti</title>\n    <script src=\"https://cdn.tailwindcss.com\"></script>\n    <link href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css\" rel=\"stylesheet\">\n    <link href=\"https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Roboto:wght@400;700&display=swap\" rel=\"stylesheet\">\n    <style>\n        :root {\n            font-size: 16px; /* Base font size for scaling */\n        }\n        body {\n            font-family: 'Roboto', sans-serif;\n            background-color: #374151;\n            color: #1f2937;\n            overflow: hidden;\n        }\n        .handwritten {\n            font-family: 'Patrick Hand', cursive;\n        }\n        .board-card {\n            background-color: #fff;\n            background-image: linear-gradient(#e5e7eb 1px, transparent 1px);\n            background-size: 100% 2rem;\n            box-shadow: 0 10px 25px rgba(0,0,0,0.3);\n            line-height: 2rem;\n        }\n        .marker-highlight {\n            background: linear-gradient(120deg, #bbf7d0 0%, #bbf7d0 100%);\n            background-repeat: no-repeat;\n            background-size: 100% 40%;\n            background-position: 0 80%;\n        }\n        /* Custom Scrollbar */\n        ::-webkit-scrollbar {\n            width: 12px;\n        }\n        ::-webkit-scrollbar-track {\n            background: #f1f1f1;\n            border-radius: 10px;\n        }\n        ::-webkit-scrollbar-thumb {\n            background: #cbd5e1;\n            border-radius: 10px;\n        }\n        ::-webkit-scrollbar-thumb:hover {\n            background: #94a3b8;\n        }\n    </style>\n</head>\n<body class=\"h-screen flex flex-col p-4\">\n\n    <!-- Control Bar -->\n    <div class=\"flex justify-between items-center mb-4 bg-gray-800 p-3 rounded-2xl shadow-lg\">\n        <h1 class=\"text-white text-xl md:text-2xl font-bold ml-4\">\n            <span class=\"text-green-400\">2. ÜNİTE:</span> Okumaya Giriş\n        </h1>\n        <div class=\"flex gap-2\">\n            <button onclick=\"changeFontSize(-1)\" class=\"bg-gray-600 hover:bg-gray-500 text-white px-4 py-2 rounded-xl text-lg font-bold transition shadow\" title=\"Yazıyı Küçült\">\n                <i class=\"fas fa-minus\"></i> A\n            </button>\n            <button onclick=\"changeFontSize(1)\" class=\"bg-gray-600 hover:bg-gray-500 text-white px-4 py-2 rounded-xl text-lg font-bold transition shadow\" title=\"Yazıyı Büyüt\">\n                <i class=\"fas fa-plus\"></i> A\n            </button>\n            <button onclick=\"toggleFullScreen()\" class=\"bg-blue-600 hover:bg-blue-500 text-white px-6 py-2 rounded-xl text-lg font-bold transition shadow\" title=\"Tam Ekran\">\n                <i class=\"fas fa-expand\"></i> Tam Ekran\n            </button>\n        </div>\n    </div>\n\n    <!-- CONTENT AREA -->\n    <div class=\"flex-grow relative w-full h-full overflow-hidden\">\n        \n        <div class=\"board-card h-full w-full rounded-3xl p-8 overflow-y-auto border-t-8 border-green-400 relative\">\n             <!-- Pin Icon -->\n             <div class=\"absolute top-4 left-1/2 transform -translate-x-1/2 text-green-600 text-5xl opacity-80\">\n                <i class=\"fas fa-paperclip\"></i>\n            </div>\n\n            <div class=\"grid grid-cols-1 md:grid-cols-2 gap-12 mt-8\">\n                <!-- Sol Sütun: Med Kuralları -->\n                <div class=\"bg-green-50 p-6 rounded-2xl border-l-4 border-green-300\">\n                    <h2 class=\"text-3xl font-bold text-teal-700 mb-4 border-b-2 border-teal-200 inline-block pb-1\">1. Med (Uzatma) Çeşitleri</h2>\n                    <ul class=\"text-2xl space-y-6 handwritten text-gray-800\">\n                        <li class=\"bg-white p-3 rounded-lg shadow-sm border-l-4 border-red-400\">\n                            <strong class=\"text-red-600 block mb-1\">Meddiarız:</strong> \n                            Durulduğunda oluşan uzatmadır. <br>\n                            <span class=\"text-sm text-gray-500\">(Örn: Yalemûûn)</span> \n                            <span class=\"float-right text-red-500 font-bold bg-red-100 px-2 rounded\">4 Elif</span>\n                        </li>\n                        <li class=\"bg-white p-3 rounded-lg shadow-sm border-l-4 border-purple-400\">\n                            <strong class=\"text-purple-600 block mb-1\">Meddilazım:</strong> \n                            Cezim veya şedde ile oluşur. Geçilse de durulsa da uzatılır.\n                            <span class=\"float-right text-purple-500 font-bold bg-purple-100 px-2 rounded\">4 Elif</span>\n                        </li>\n                        <li class=\"bg-white p-3 rounded-lg shadow-sm border-l-4 border-blue-400\">\n                            <strong class=\"text-blue-600 block mb-1\">Meddilin:</strong> \n                            Yumuşak uzatmadır. Lin harfleri (Cezimli Vav ve Ya) ile olur. \n                            <span class=\"text-sm text-gray-500\">(Örn: Kureyş)</span>\n                        </li>\n                    </ul>\n                </div>\n\n                <!-- Sağ Sütun: Kıssalar ve Sureler -->\n                <div class=\"bg-orange-50 p-6 rounded-2xl border-l-4 border-orange-300\">\n                    <h2 class=\"text-3xl font-bold text-orange-700 mb-4 border-b-2 border-orange-200 inline-block pb-1\">2. Kıssa ve Sureler</h2>\n                    <ul class=\"text-2xl space-y-6 handwritten text-gray-800\">\n                        <li>\n                            <div class=\"font-bold text-gray-900 mb-2\"><i class=\"fas fa-ship mr-2 text-blue-500\"></i>Hz. Yunus Kıssası:</div>\n                            <ul class=\"ml-8 list-disc marker:text-blue-500\">\n                                <li>Ninova halkına peygamber gönderildi.</li>\n                                <li>Halkı dinlemeyince izinsiz ayrıldı.</li>\n                                <li>Balığın karnında dua etti, tövbesi kabul oldu.</li>\n                                <li>Halkı sonradan pişman olup iman etti.</li>\n                            </ul>\n                        </li>\n                        <li class=\"border-t border-orange-200 pt-4\">\n                            <div class=\"font-bold text-gray-900 mb-2\"><i class=\"fas fa-kaaba mr-2 text-orange-600\"></i>Kureyş Suresi:</div>\n                            <ul class=\"ml-8 list-disc marker:text-orange-600\">\n                                <li>Kureyş kabilesine verilen güven ve rızık anlatılır.</li>\n                                <li>Ticaret yollarının güvenliğinden bahsedilir.</li>\n                                <li>Bu nimetlere karşılık Allah'a kulluk edilmesi istenir.</li>\n                            </ul>\n                        </li>\n                    </ul>\n                </div>\n            </div>\n        </div>\n\n    </div>\n\n    <script>\n        let currentFontSize = 16; // Default root font size in px\n\n        function changeFontSize(amount) {\n            currentFontSize += amount;\n            if (currentFontSize < 12) currentFontSize = 12; // Min limit\n            if (currentFontSize > 28) currentFontSize = 28; // Max limit\n            document.documentElement.style.fontSize = currentFontSize + 'px';\n        }\n\n        function toggleFullScreen() {\n            if (!document.fullscreenElement) {\n                document.documentElement.requestFullscreen();\n            } else {\n                if (document.exitFullscreen) {\n                    document.exitFullscreen();\n                }\n            }\n        }\n    </script>\n</body>\n</html>",
-    "title": "İnteraktif Sunum",
-    "isPublished": true,
-    "type": "htmlSlide",
-    "content": {
-      "definition": "",
-      "term": "",
-      "title": "",
-      "categories": [],
-      "items": [],
-      "text": ""
-    }
-  },
-  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
-    "correctSentence": "Kur'an-ı Kerim'i tecvit kurallarına uyarak güzel bir şekilde okumalıyız.",
-    "scrambledSentence": "kurallarına güzel Kerim'i şekilde Kur'an-ı uyarak okumalıyız. bir tecvit",
+    "correctSentence": "Altı med çeşidini tanımak Kureyş suresini ve Bakara ayetlerini tecvitli okumayı sağlar.",
+    "scrambledSentence": "ayetlerini suresini Kureyş okumayı ve tecvitli tanımak med Bakara Altı çeşidini sağlar.",
     "isPublished": true
   },
   {
     "type": "topicOutline",
-    "title": "2. KUR'AN-I KERİM'İ OKUMAYA GİRİŞ - Konu Başlıkları",
-    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "title": "2. Ünite: Kur'an-ı Kerim'i Okumaya Giriş - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
     "items": [
       {
         "number": 1,
-        "title": "1. Med Çeşitleri"
+        "title": "1. Med Çeşitleri: Tabii, Muttasıl, Munfasıl, Arız, Lazım ve Lin"
       },
       {
         "number": 2,
-        "title": "2. Bakara Suresinin 106-134. Ayetleri"
+        "title": "2. Bakara 106-134. Ayetler ve Hz. Yunus Kıssası"
       },
       {
         "number": 3,
-        "title": "3. Kur'an Kıssalarından Hayata: Hz. Yunus"
-      },
-      {
-        "number": 4,
-        "title": "4. Kureyş Suresi ve Anlamı"
+        "title": "3. Kureyş Suresi: Arapça Metni, Okunuşu ve Anlamı"
       }
     ],
     "isPublished": true
   },
   {
     "type": "content",
-    "title": "1. Med Çeşitleri ve Tecvit",
-    "content": "<ul><li>Kur'an'da en sık karşılaşılan <mark>Med Çeşitleri</mark> büyük önem taşır.</li><li>Meddi tabii bir elif miktarı uzatılır.</li><li>Sebebi med hemze ve sükûn olmak üzere ikiye ayrılır.</li></ul>",
+    "title": "1. Med Çeşitleri: Tabii, Muttasıl, Munfasıl, Arız, Lazım ve Lin",
+    "content": "<ul><li><strong>Hemze Sebepliler:</strong> Tabii (<mark>قَالَ</mark>), Muttasıl (<mark>جَٓاءَ</mark>, <mark>اَلشِّتَٓاءِ</mark>), Munfasıl (<mark>لَٓا إِلٰهَ إِلَّٓا أَنْتَ</mark>).</li><li><strong>Medd-i Arız:</strong> Durulunca sükûn oluşursa olur (1-4 elif): <mark>اَلْعَالَم۪ينَ</mark>, <mark>اَلرَّح۪يمِ</mark>, <mark>نَسْتَع۪ينُ</mark>.</li><li><strong>Medd-i Lazım & Medd-i Lin:</strong> Lazım'da şedde/cezim kalıcıdır (4 elif): <mark>اَلضَّٓالّ۪ينَ</mark>, <mark>اَلْحَٓاقَّةُ</mark>, <mark>المٓ</mark>. Lin'de üstünlü harften sonra cezimli <mark>و / ي</mark> gelir: <mark>قُرَيْشٍ</mark>, <mark>اَلصَّيْفِ</mark>, <mark>اَلْبَيْتِ</mark>, <mark>خَوْفٍ</mark>.</li></ul>",
     "isPublished": true
   },
   {
     "type": "miniGame",
     "title": "🎮 Değerlendirme & Test Oyunu",
-    "gameTemplate": "penalti",
+    "gameTemplate": "balon",
     "timeLimit": 30,
     "questions": [
       {
-        "id": "gen-q-yDwjSO7M7Ot3msZAAqLc-10-1",
-        "question": "Kelime sonunda durulduğunda ortaya çıkan geçici sükûn hangi kuralı oluşturur?",
+        "id": "gen-q-yDwjSO7M7Ot3msZAAqLc-9-1",
+        "question": "Kureyş Suresi'nin her ayet sonunda ('قُرَيْشٍ - الصَّيْفِ - الْبَيْتِ - خَوْفٍ') yer alan med kuralı hangisidir?",
         "options": [
-          "Meddi Tabii",
-          "Meddi Lin",
-          "Meddi Muttasıl",
-          "Meddi Arız"
+          "İdgam",
+          "İklap",
+          "Medd-i Lin",
+          "Medd-i Lazım"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-yDwjSO7M7Ot3msZAAqLc-9-2",
+        "question": "'اَلضَّٓالّ۪ينَ' ve 'اَلْحَٓاقَّةُ' kelimelerindeki kalıcı sükûn sebebiyle oluşan 4 eliflik med hangisidir?",
+        "options": [
+          "Medd-i Tabii",
+          "Medd-i Lazım",
+          "Medd-i Arız",
+          "Medd-i Lin"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-yDwjSO7M7Ot3msZAAqLc-9-3",
+        "question": "Hz. Yunus'un balığın karnında yaptığı 'لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ' duası hangi surede yer alır?",
+        "options": [
+          "Yasin Suresi",
+          "Bakara Suresi",
+          "Kureyş Suresi",
+          "Enbiya Suresi (87)"
         ],
         "correctAnswerIndex": 3
       },
       {
-        "id": "gen-q-yDwjSO7M7Ot3msZAAqLc-10-2",
-        "question": "Hz. Yunus hangi şehre peygamber olarak gönderilmiştir?",
+        "id": "gen-q-yDwjSO7M7Ot3msZAAqLc-9-4",
+        "question": "'رَبَّنَا تَقَبَّلْ مِنَّا' (Bakara 127) duasını Kâbe'yi inşa ederken yapan iki peygamber kimdir?",
         "options": [
-          "Ninova",
-          "Mekke",
-          "Medine",
-          "Kudüs"
-        ],
-        "correctAnswerIndex": 0
-      },
-      {
-        "id": "gen-q-yDwjSO7M7Ot3msZAAqLc-10-3",
-        "question": "Kelime sonunda sesin kesilmesi ve nefesin tutulmasına ne denir?",
-        "options": [
-          "Hadr",
-          "Vakıf",
-          "Vasıl",
-          "Tertil"
+          "Hz. Yusuf ve Hz. Yakup",
+          "Hz. İbrahim ve Hz. İsmail",
+          "Hz. Musa ve Hz. Harun",
+          "Hz. Davud ve Hz. Süleyman"
         ],
         "correctAnswerIndex": 1
       }
@@ -187,107 +166,90 @@
   },
   {
     "type": "content",
-    "title": "2. Bakara Suresi 106-134. Ayetleri",
-    "content": "<ul><li>Ayetleri <mark>tertil</mark> ile ağır ve tane tane okumalıyız.</li><li>Harfleri mahreçlerine uygun olarak telaffuz etmek gerekir.</li><li>Yüzünden okuma becerimizi grup etkinlikleriyle geliştirebiliriz.</li></ul>",
+    "title": "2. Bakara 106-134. Ayetler ve Hz. Yunus Kıssası",
+    "content": "<ul><li><strong>Bakara 127:</strong> Hz. İbrahim ve Hz. İsmail Kâbe'nin temellerini yükseltirken: <mark>رَبَّنَا تَقَبَّلْ مِنَّا</mark> (Rabbimiz, bizden kabul buyur!) diye dua ettiler.</li><li><strong>Hz. Yunus (a.s.) ve Duası:</strong> Ninova halkına gönderilen Hz. Yunus imtihan sonucu balığın karnında kaldığında şöyle tövbe etti: <mark>لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ</mark> (Enbiya 87).</li></ul>",
     "isPublished": true
   },
   {
     "type": "clozeParagraph",
     "title": "🧩 Paragraf Boşluk Doldurma",
     "description": "Boşluklara uygun kavramları yerleştiriniz:",
-    "paragraphWithBlanks": "Kur'an-ı Kerim'i harflerin çıkış bölgelerine dikkat ederek ağır ağır okumaya [1] denir.\nKelime sonunda vakıf yapıldığında ortaya çıkan sükûna [2] adı verilir.\nHz. Yunus'un peygamber olarak gönderildiği eski şehir [3] olarak bilinmektedir.",
+    "paragraphWithBlanks": "Med harfinden sonra duruş sebebiyle geçici sükûn gelirse [1] (اَلْعَالَم۪ينَ), kalıcı şedde veya cezim gelirse [2] (اَلضَّٓالّ۪ينَ) oluşur.\nKureyş Suresi'nin (لِإ۪يلَافِ قُرَيْشٍ) her ayet sonunda ise üstünden sonra gelen cezimli و veya ي sebebiyle [3] (قُرَيْشٍ / خَوْفٍ) kuralı uygulanır.",
     "blanks": [
       {
         "id": "1",
-        "targetWord": "tertil",
-        "hint": "Ağır ve tane tane okuma tarzı"
+        "targetWord": "Medd-i Arız",
+        "hint": "Durunca oluşan med"
       },
       {
         "id": "2",
-        "targetWord": "sükûnu arız",
-        "hint": "Geçici duraklama hali"
+        "targetWord": "Medd-i Lazım",
+        "hint": "4 elif kalıcı med"
       },
       {
         "id": "3",
-        "targetWord": "Ninova",
-        "hint": "Musul'un eski adı"
+        "targetWord": "Medd-i Lin",
+        "hint": "Yumuşak geçiş meddi"
       }
     ],
     "distractors": [
-      "hadr",
-      "meddi lazım"
+      "Medd-i Muttasıl",
+      "Tenvin"
     ]
   },
   {
     "type": "content",
-    "title": "3. Kur'an Kıssalarından Hayata: Hz. Yunus",
-    "content": "<ul><li>Hz. Yunus Ninova halkına peygamber olarak gönderilmiştir.</li><li>Halkının zorluklarına karşı <mark>sabır</mark> göstermiştir.</li><li>Balığın karnındayken Allah'ı tespih edip yüceltmiştir.</li></ul>",
-    "isPublished": true
-  },
-  {
-    "type": "content",
-    "title": "4. Kureyş Suresi ve Anlamı",
-    "content": "<ul><li>Kureyş kabilesinin kış ve yaz yolculukları anlatılır.</li><li>Allah'ın sağladığı <mark>güvenlik</mark> ve nimetler hatırlatılır.</li><li>Yalnızca evin Rabbine kulluk edilmesi emredilir.</li></ul>",
+    "title": "3. Kureyş Suresi: Arapça Metni, Okunuşu ve Anlamı",
+    "content": "<ul><li>1) <mark>لِإ۪يلَافِ قُرَيْشٍ</mark> (Li-îlâfi Kurayş) • 2) <mark>إ۪يلَافِهِمْ رِحْلَةَ الشِّتَٓاءِ وَالصَّيْفِ</mark> (Îlâfihim rihlete'ş-şitâi ve's-sayf)</li><li>3) <mark>فَلْيَعْبُدُوا رَبَّ هٰذَا الْبَيْتِ</mark> (Fe'l-ya'büdû rabbe hâze'l-beyt) • 4) <mark>اَلَّذ۪ي أَطْعَمَهُمْ مِنْ جُوعٍ وَاٰمَنَهُمْ مِنْ خَوْفٍ</mark> (Ellezî at'amehüm min cû'ın ve âmenehüm min havf).</li><li><strong>Tecvit Zenginliği:</strong> Sadece 4 ayetlik bu surede <mark>الشِّتَٓاءِ</mark> (Muttasıl), <mark>اَلَّذ۪ي أَطْعَمَهُمْ</mark> (Munfasıl) ve ayet sonlarında 4 adet Medd-i Lin (<mark>قُرَيْشٍ / الصَّيْفِ / الْبَيْتِ / خَوْفٍ</mark>) vardır!</li></ul>",
     "isPublished": true
   },
   {
     "type": "miniGame",
-    "title": "🎮 Ünite Değerlendirme Oyunu",
-    "gameTemplate": "penalti",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "kutuyu-ac",
     "timeLimit": 30,
     "questions": [
       {
-        "id": "gen-q-yDwjSO7M7Ot3msZAAqLc-14-1",
-        "question": "Aşağıdakilerden hangisi med çeşitlerinden biri değildir?",
+        "id": "gen-q-yDwjSO7M7Ot3msZAAqLc-13-1",
+        "question": "Ayet sonlarında durulduğunda ortaya çıkan geçici sükûn (ör. اَلْعَالَم۪ينَ) ile oluşan med hangisidir?",
         "options": [
-          "Meddi Arız",
-          "Meddi Lin",
-          "Meddi Tabii",
-          "Meddi İfa"
-        ],
-        "correctAnswerIndex": 3
-      },
-      {
-        "id": "gen-q-yDwjSO7M7Ot3msZAAqLc-14-2",
-        "question": "Sebebi medler hangi iki kavramdan oluşur?",
-        "options": [
-          "Hemze ve sükûn",
-          "Cezim ve şedde",
-          "Vakıf ve vasıl",
-          "Tenvin ve nun"
+          "Medd-i Arız",
+          "Medd-i Muttasıl",
+          "Medd-i Munfasıl",
+          "Medd-i Lazım"
         ],
         "correctAnswerIndex": 0
       },
       {
-        "id": "gen-q-yDwjSO7M7Ot3msZAAqLc-14-3",
-        "question": "Kureyş Suresi kaç ayetten oluşmaktadır?",
+        "id": "gen-q-yDwjSO7M7Ot3msZAAqLc-13-2",
+        "question": "Kureyş Suresi 2. ayetteki 'رِحْلَةَ الشِّتَٓاءِ وَالصَّيْفِ' ifadesindeki 'الشِّتَٓاءِ' kelimesinde hangi med vardır?",
         "options": [
-          "3",
-          "4",
-          "5",
-          "7"
+          "Medd-i Arız",
+          "Kasır",
+          "Medd-i Tabii",
+          "Medd-i Muttasıl"
         ],
-        "correctAnswerIndex": 1
+        "correctAnswerIndex": 3
       },
       {
-        "id": "gen-q-yDwjSO7M7Ot3msZAAqLc-14-4",
-        "question": "Kur'an tilavetinde en hızlı okuyuş tarzı aşağıdakilerden hangisidir?",
+        "id": "gen-q-yDwjSO7M7Ot3msZAAqLc-13-3",
+        "question": "Hz. Yunus peygamber olarak hangi halka gönderilmişti?",
         "options": [
-          "Tertil",
-          "Vakıf",
-          "Hadr",
-          "Med"
+          "Medyen",
+          "Semud",
+          "Ninova halkı",
+          "Ad kavmi"
         ],
         "correctAnswerIndex": 2
       },
       {
-        "id": "gen-q-yDwjSO7M7Ot3msZAAqLc-14-5",
-        "question": "Hz. Yunus balığın karnından kurtulmak için ne yapmıştır?",
+        "id": "gen-q-yDwjSO7M7Ot3msZAAqLc-13-4",
+        "question": "Kureyş Suresi 4. ayette Allah'ın Kureyş'e verdiği iki temel nimet olarak hangileri sayılır?",
         "options": [
-          "Gemiye binmiştir",
-          "Oruç tutmuştur",
-          "Tövbe etmemiştir",
-          "Allah'ı tespih etmiştir"
+          "Altın ve gümüş",
+          "Yağmur ve kar",
+          "Saray ve bahçe",
+          "Açlıktan doyurmak ve korkudan güven vermek"
         ],
         "correctAnswerIndex": 3
       }
@@ -295,131 +257,133 @@
   },
   {
     "type": "flashcard",
-    "title": "🃏 2. KUR'AN-I KERİM'İ OKUMAYA GİRİŞ – Kavram Kartları",
+    "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Meddi Arız",
-        "definition": "Uzatma harfinden sonra geçici duraklama hali geldiğinde oluşan tecvit kuralıdır."
+        "term": "اَلْعَالَم۪ينَ / نَسْتَع۪ينُ (Medd-i Arız)",
+        "definition": "Durunca geçici sükûn oluşur; 1-4 elif uzatılır."
       },
       {
-        "term": "Meddi Lin",
-        "definition": "Yumuşak harften sonra sükûn gelmesiyle oluşan tecvit kuralıdır."
+        "term": "اَلضَّٓالّ۪ينَ / اَلْحَٓاقَّةُ (Medd-i Lazım)",
+        "definition": "Med sonrası kalıcı şedde/cezim (sükûn-ı lazım) gelir; 4 elif uzatılır."
       },
       {
-        "term": "Sükûnu Lazım",
-        "definition": "Durulsa da geçilse de varlığını koruyan cezim veya şedde halidir."
+        "term": "قُرَيْشٍ / الصَّيْفِ / الْبَيْتِ / خَوْفٍ",
+        "definition": "Medd-i Lin — Üstün + cezimli و/ي (harf-i lin) sonrası duruşta oluşur."
       },
       {
-        "term": "Hadr",
-        "definition": "Kur'an tilavetinde en hızlı okuyuş tarzıdır."
+        "term": "رَبَّنَا تَقَبَّلْ مِنَّا (Bakara 127)",
+        "definition": "Rabbenâ tekabbel minnâ — Hz. İbrahim & İsmail'in Kâbe inşasındaki duası."
       },
       {
-        "term": "Hurufumukattaa",
-        "definition": "Sure başlarında yer alan ve isimleriyle tek tek okunan harflerdir."
+        "term": "لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ",
+        "definition": "Hz. Yunus'un tövbe duası (Enbiya 87) — 2 tane Medd-i Munfasıl içerir!"
       },
       {
-        "term": "Âsar",
-        "definition": "Var olan gizli uzatma harfini temsil eden dik işarettir."
+        "term": "لِإ۪يلَافِ قُرَيْشٍ • إ۪يلَافِهِمْ رِحْلَةَ الشِّتَٓاءِ وَالصَّيْفِ",
+        "definition": "Kureyş 1-2: Kureyş'in yaz-kış ticaret yolculuklarında emniyet içinde olmaları için..."
       },
       {
-        "term": "Vakıf",
-        "definition": "Kelime sonunda sesin kesilmesi ve nefesin tutulması işlemidir."
+        "term": "فَلْيَعْبُدُوا رَبَّ هٰذَا الْبَيْتِ (Kureyş 3)",
+        "definition": "Fe'l-ya'büdû rabbe hâze'l-beyt — Şu Beyt'in (Kâbe) Rabbine kulluk etsinler."
       },
       {
-        "term": "Caiz",
-        "definition": "Uzatma miktarında okuyuş usulüne göre serbestlik tanıyan tecvit hükmüdür."
+        "term": "اَلَّذ۪ي أَطْعَمَهُمْ مِنْ جُوعٍ وَاٰمَنَهُمْ مِنْ خَوْفٍ",
+        "definition": "Kureyş 4: O ki onları açlıktan doyurdu ve korkudan emin kıldı."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Meddi Arız\"",
-        "scrambledWord": "MEDİD AZIR",
-        "correctAnswer": "Meddi Arız"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَلْعَالَم۪ينَ): \"MEDDİ ARIZ\"",
+        "scrambledWord": "DDMEİ AIRZ",
+        "correctAnswer": "MEDDİ ARIZ"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Meddi Lin\"",
-        "scrambledWord": "DİEMD NİL",
-        "correctAnswer": "Meddi Lin"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَلضَّٓالّ۪ينَ): \"MEDDİ LAZIM\"",
+        "scrambledWord": "DEİMD AILMZ",
+        "correctAnswer": "MEDDİ LAZIM"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sükûnu Lazım\"",
-        "scrambledWord": "ÜÛUSKN MLAZI",
-        "correctAnswer": "Sükûnu Lazım"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (قُرَيْشٍ / خَوْفٍ): \"MEDDİ LİN\"",
+        "scrambledWord": "MDDİE İLN",
+        "correctAnswer": "MEDDİ LİN"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hadr\"",
-        "scrambledWord": "HDAR",
-        "correctAnswer": "Hadr"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (106. sure): \"KUREYŞ\"",
+        "scrambledWord": "ŞRUKEY",
+        "correctAnswer": "KUREYŞ"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hurufumukattaa\"",
-        "scrambledWord": "UUUUAMARFTHTKA",
-        "correctAnswer": "Hurufumukattaa"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Hz. Yunus'un halkı): \"NİNOVA\"",
+        "scrambledWord": "NNİVAO",
+        "correctAnswer": "NİNOVA"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Âsar\"",
-        "scrambledWord": "ARÂS",
-        "correctAnswer": "Âsar"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Peygamber hatası): \"ZELLE\"",
+        "scrambledWord": "LEZEL",
+        "correctAnswer": "ZELLE"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vakıf\"",
-        "scrambledWord": "VFKAI",
-        "correctAnswer": "Vakıf"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (هٰذَا الْبَيْتِ): \"KÂBE\"",
+        "scrambledWord": "ÂEKB",
+        "correctAnswer": "KÂBE"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Caiz\"",
-        "scrambledWord": "İACZ",
-        "correctAnswer": "Caiz"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (وَاٰمَنَهُمْ مِنْ خَوْفٍ): \"GÜVEN\"",
+        "scrambledWord": "ÜVNEG",
+        "correctAnswer": "GÜVEN"
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "notebookNote",
-    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
-    "noteTitle": "2. KUR'AN-I KERİM'İ OKUMAYA GİRİŞ - Önemli Ders Notları & Anahtar Kavramlar",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Ünite: Kur'an-ı Kerim'i Okumaya Giriş - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "Med harfinden sonra sükûnu arız gelmesiyle meddi arız oluşur.",
-      "Bakara Suresi 106-134. ayetleri yüzünden okunurken tecvit kurallarına dikkat edilmelidir.",
-      "Hz. Yunus sabrı ve tespihi sayesinde balığın karnından kurtulmuştur.",
-      "Kureyş Suresi insanlara Allah'ın nimetlerine şükretmeyi hatırlatır.",
-      "Vakıf, kelime sonunda durarak nefesi tutma işlemidir."
+      "Medd-i Arız (اَلْعَالَم۪ينَ): Durulunca oluşan geçici sükûnla meydana gelir.",
+      "Medd-i Lazım (اَلضَّٓالّ۪ينَ, اَلْحَٓاقَّةُ): Kalıcı şedde/cezimle oluşur ve 4 elif uzatılır.",
+      "Medd-i Lin (قُرَيْشٍ, الصَّيْفِ, الْبَيْتِ, خَوْفٍ): Üstünlü harf sonrası cezimli و veya ي harfinde durulunca oluşur.",
+      "Hz. Yunus (Ninova halkı) zelle sonrası balığın karnında 'لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ' duasıyla tövbe etti.",
+      "Kureyş Suresi (106/4 ayet) güvenlik ve rızık nimetlerine şükür olarak Allah'a kulluğu emreder."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Meddi Arız",
-        "definition": "Uzatma harfinden sonra geçici duraklama hali geldiğinde oluşan tecvit kuralıdır."
+        "concept": "Medd-i Tabii & Muttasıl & Munfasıl",
+        "definition": "Tabii (قَالَ 1 elif), Muttasıl (جَٓاءَ 4 elif aynı kelimede), Munfasıl (يَٓا أَيُّهَا 4 elif ayrı kelimede)."
       },
       {
-        "concept": "Meddi Lin",
-        "definition": "Yumuşak harften sonra sükûn gelmesiyle oluşan tecvit kuralıdır."
+        "concept": "Medd-i Arız (اَلْعَالَم۪ينَ / اَلرَّح۪يمِ)",
+        "definition": "Med harfinden sonra duruş sebebiyle ortaya çıkan geçici sükûn (sükûn-ı arız) gelirse 1-4 elif uzatılır."
       },
       {
-        "concept": "Sükûnu Lazım",
-        "definition": "Durulsa da geçilse de varlığını koruyan cezim veya şedde halidir."
+        "concept": "Medd-i Lazım (اَلضَّٓالّ۪ينَ / اَلْحَٓاقَّةُ)",
+        "definition": "Med harfinden sonra durunca da geçince de kalıcı olan şedde/cezim (sükûn-ı lazım) gelirse 4 elif uzatılır."
       },
       {
-        "concept": "Hadr",
-        "definition": "Kur'an tilavetinde en hızlı okuyuş tarzıdır."
+        "concept": "Medd-i Lin (قُرَيْشٍ / خَوْفٍ)",
+        "definition": "Üstün + cezimli و veya ي (harf-i lin) sonrası sükûn gelirse yumuşak geçişle uzatılır: بَيْتٍ (beyt), خَوْفٍ (havf)."
       },
       {
-        "concept": "Hurufumukattaa",
-        "definition": "Sure başlarında yer alan ve isimleriyle tek tek okunan harflerdir."
+        "concept": "Tertil (تَرْت۪يلٌ) & Bakara 106-134",
+        "definition": "Bakara 115 (فَأَيْنَمَا تُوَلُّوا فَثَمَّ وَجْهُ اللّٰهِ) ve Bakara 127 (رَبَّنَا تَقَبَّلْ مِنَّا) ayetlerini tertille okuma."
       },
       {
-        "concept": "Âsar",
-        "definition": "Var olan gizli uzatma harfini temsil eden dik işarettir."
+        "concept": "Hz. Yunus Kıssası (Enbiya 87)",
+        "definition": "Ninova halkı, zelle ve balığın karnındaki dua: لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ."
       },
       {
-        "concept": "Vakıf",
-        "definition": "Kelime sonunda sesin kesilmesi ve nefesin tutulması işlemidir."
+        "concept": "Kureyş Suresi (سُورَةُ قُرَيْشٍ)",
+        "definition": "106. sure, 4 ayet: لِإ۪يلَافِ قُرَيْشٍ • إ۪يلَافِهِمْ رِحْلَةَ الشِّتَٓاءِ وَالصَّيْفِ..."
       },
       {
-        "concept": "Caiz",
-        "definition": "Uzatma miktarında okuyuş usulüne göre serbestlik tanıyan tecvit hükmüdür."
+        "concept": "Kâbe & Şükür (رَبَّ هٰذَا الْبَيْتِ)",
+        "definition": "Kureyş 3-4: Bu Beyt'in (Kâbe) Rabbine kulluk etsinler; O onları açlıktan doyurdu ve korkudan güvende kıldı."
       }
     ],
     "suggestedMinutes": 5,
@@ -427,38 +391,36 @@
   },
   {
     "type": "categoryTable",
-    "title": "📊 2. KUR'AN-I KERİM'İ OKUMAYA GİRİŞ Anlam Haritası",
-    "tableTitle": "Temel Boyutlar ve Örnekler",
-    "description": "Bu ünitede öğrendiğimiz temel kavram ve surelerin sınıflandırılması:",
+    "title": "📊 Ünite: Kur'an-ı Kerim'i Okumaya Giriş - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "6. Sınıf 2. Ünite — Altı Med, Hz. Yunus ve Kureyş Suresi",
+    "description": "Med kuralları, kıssa dersi ve Kureyş Suresi'nin Arapça örnekleri:",
     "categories": [
       {
-        "name": "Tecvit Kuralları",
-        "badge": "Kurallar",
+        "name": "Sükûn Sebepli Medler",
+        "badge": "Arız / Lazım / Lin",
         "color": "emerald",
         "items": [
-          "Meddi Arız",
-          "Meddi Lin",
-          "Sükûnu Lazım"
+          "Arız: اَلْعَالَم۪ينَ (el-âlemîn) • اَلرَّح۪يمِ",
+          "Lazım: اَلضَّٓالّ۪ينَ • اَلْحَٓاقَّةُ • المٓ",
+          "Lin: قُرَيْشٍ • الصَّيْفِ • الْبَيْتِ • خَوْفٍ"
         ]
       },
       {
-        "name": "Kıssalar ve Sureler",
-        "badge": "İçerik",
+        "name": "Bakara & Hz. Yunus",
+        "badge": "Kıssa & Dua",
         "color": "amber",
         "items": [
-          "Hz. Yunus",
-          "Bakara Suresi",
-          "Kureyş Suresi"
+          "Bakara 127: رَبَّنَا تَقَبَّلْ مِنَّا",
+          "Enbiya 87: لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ"
         ]
       },
       {
-        "name": "Okuyuş Biçimleri",
-        "badge": "Usul",
+        "name": "Kureyş Suresi (106)",
+        "badge": "4 Ayet",
         "color": "indigo",
         "items": [
-          "Hadr",
-          "Tertil",
-          "Vakıf"
+          "1-2: لِإ۪يلَافِ قُرَيْشٍ • إ۪يلَافِهِمْ رِحْلَةَ الشِّتَٓاءِ وَالصَّيْفِ",
+          "3-4: فَلْيَعْبُدُوا رَبَّ هٰذَا الْبَيْتِ • اَلَّذ۪ي أَطْعَمَهُمْ مِنْ جُوعٍ وَاٰمَنَهُمْ مِنْ خَوْفٍ"
         ]
       }
     ],
@@ -467,121 +429,121 @@
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Kur'an-ı Kerim'i güzel okumaya özen göstermeliyiz",
-    "scrambledSentence": "okumaya özen Kerim'i göstermeliyiz Kur'an-ı güzel",
+    "correctSentence": "Medd-i lazım kalıcı sükûn sebebiyle oluşur ve dört elif miktarı uzatılır.",
+    "scrambledSentence": "Medd-i uzatılır. kalıcı oluşur elif dört ve lazım sebebiyle miktarı sükûn",
     "isPublished": true
   },
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "Hz. Yunus sabırla halkını uyarmıştır",
-    "scrambledSentence": "Yunus Hz. uyarmıştır sabırla halkını",
+    "correctSentence": "Hz. Yunus balığın karnında Allah'ı tesbih ederek samimiyetle tövbe etmiştir.",
+    "scrambledSentence": "balığın Allah'ı etmiştir. tövbe karnında Hz. Yunus samimiyetle ederek tesbih",
     "isPublished": true
   },
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 3",
-    "correctSentence": "Tecvit kuralları okuyuşumuzu güzelleştirir",
-    "scrambledSentence": "güzelleştirir Tecvit kuralları okuyuşumuzu",
+    "correctSentence": "Kureyş suresi güvenlik ve rızık nimetlerine karşı Allah'a kulluk etmeyi emreder.",
+    "scrambledSentence": "rızık Kureyş Allah'a kulluk etmeyi ve nimetlerine suresi emreder. karşı güvenlik",
     "isPublished": true
   },
   {
     "type": "tf",
     "title": "❓ Doğru / Yanlış 1",
-    "statement": "Meddi arız kuralının oluşmasında sükûnu arız etkilidir.",
+    "statement": "قُرَيْشٍ, اَلصَّيْفِ, اَلْبَيْتِ ve خَوْفٍ kelimelerinin tamamı Medd-i Lin kuralına örnektir.",
     "isTrue": true,
     "isPublished": true
   },
   {
     "type": "tf",
     "title": "❓ Doğru / Yanlış 2",
-    "statement": "Kureyş Suresi Medine'de nazil olmuş bir suredir.",
+    "statement": "Medd-i Arız kelimenin ortasında kalıcı şedde bulunduğu zaman ortaya çıkar.",
     "isTrue": false,
     "isPublished": true
   },
   {
     "type": "tf",
     "title": "❓ Doğru / Yanlış 3",
-    "statement": "Hz. Yunus Ninova halkına peygamber olarak gönderilmiştir.",
+    "statement": "Kureyş Suresi'nin 3. ayetinde geçen 'هٰذَا الْبَيْتِ' ifadesi Kâbe-i Muazzama'yı kasteder.",
     "isTrue": true,
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 1",
-    "question": "Aşağıdakilerden hangisi sebep-i med türlerinden biridir?",
+    "question": "Aşağıdaki Arapça kelimelerin hangisinde 'Medd-i Lazım' vardır?",
     "options": [
-      "Tenvin",
-      "İfa",
-      "Hemze",
-      "İklab"
+      "اَلضَّٓالّ۪ينَ (ed-dâllîn)",
+      "قَالَ (kâle)",
+      "قُرَيْشٍ (Kurayş)",
+      "جَٓاءَ (câe)"
     ],
-    "correctAnswer": "Hemze",
+    "correctAnswer": "اَلضَّٓالّ۪ينَ (ed-dâllîn)",
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 2",
-    "question": "Kureyş Suresi'nde hangi kabilenin güvenliğinden bahsedilir?",
+    "question": "'اَلَّذ۪ي أَطْعَمَهُمْ مِنْ جُوعٍ وَاٰمَنَهُمْ مِنْ خَوْفٍ' ayeti hangi surenin son ayetidir?",
     "options": [
-      "Ensar",
-      "Muhacir",
-      "Evs",
-      "Kureyş"
+      "Fatiha",
+      "Kevser",
+      "Kureyş Suresi",
+      "İhlas"
     ],
-    "correctAnswer": "Kureyş",
+    "correctAnswer": "Kureyş Suresi",
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 3",
-    "question": "Kelime sonunda durulduğunda ortaya çıkan sükûna ne ad verilir?",
+    "question": "'لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ' duasındaki 'الظَّالِم۪ينَ' kelimesinin son harfinde hangi tecvit vardır?",
     "options": [
-      "Sükûnu arız",
-      "Sükûnu lazım",
-      "Cezim",
-      "Şedde"
+      "Medd-i Arız",
+      "Medd-i Lin",
+      "İklap",
+      "Tenvin"
     ],
-    "correctAnswer": "Sükûnu arız",
+    "correctAnswer": "Medd-i Arız",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Kur'an-ı Kerim'i ağır ağır ve tane tane okumaya ___ denir.",
+    "sentenceWithBlank": "اَلْعَالَم۪ينَ kelimesinde durulunca ortaya çıkan geçici sükûnla ___ oluşur.",
     "options": [
-      "hadr",
-      "tertil",
-      "vakıf",
-      "med"
+      "Medd-i Arız",
+      "Medd-i Lazım",
+      "Medd-i Muttasıl",
+      "Medd-i Lin"
     ],
-    "correctAnswer": "tertil",
+    "correctAnswer": "Medd-i Arız",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Hz. Yunus'un kıssası ___ Suresi'nde geçmektedir.",
+    "sentenceWithBlank": "قُرَيْشٍ ve خَوْفٍ kelimelerinde üstünlü harften sonra cezimli ي veya و geldiği için ___ vardır.",
     "options": [
-      "Bakara",
-      "Kureyş",
-      "Saffat",
-      "Nas"
+      "Medd-i Lin",
+      "Medd-i Lazım",
+      "Medd-i Muttasıl",
+      "İdgam"
     ],
-    "correctAnswer": "Saffat",
+    "correctAnswer": "Medd-i Lin",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 3",
-    "sentenceWithBlank": "Kelime sonunda sesin kesilip nefesin tutulmasına ___ denir.",
+    "sentenceWithBlank": "Kureyş Suresi 3. ayette Allah'ın koruduğu 'Bu Beyt' (هٰذَا الْبَيْتِ) ifadesiyle ___ kastedilir.",
     "options": [
-      "vasıl",
-      "hadr",
-      "cezim",
-      "vakıf"
+      "Kâbe",
+      "Mescid-i Aksa",
+      "Safa Tepesi",
+      "Sevr Mağarası"
     ],
-    "correctAnswer": "vakıf",
+    "correctAnswer": "Kâbe",
     "isPublished": true
   }
 ]

@@ -3,17 +3,17 @@
     "type": "hookQuestion",
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "Kur'an-ı Kerim okurken harflerin bazılarını normalden daha uzun okuduğumuzun hiç farkında oldunuz mu?",
-    "thoughtStarter": "Okuma esnasında sesimizi uzatmamızı sağlayan kuralların neler olabileceğini sınıfça tahmin edelim.",
+    "question": "جَٓاءَ (câe) ve يَٓا أَيُّهَا (yâ eyyühâ) kelimelerindeki dalgalı işareti (~) gördüğümüzde neden 1 eliften daha uzun uzatırız?",
+    "thoughtStarter": "Med çeşitlerini (Tabii, Muttasıl, Munfasıl), Bakara 25-83. ayetleri, Hz. İbrahim'in Şuara 83-85 duasını ve İhlas-Kevser surelerini Arapça metinleriyle tekrar edelim.",
     "isPublished": true
   },
   {
     "type": "objectiveList",
     "title": "🎯 Ünite Öğrenme Hedefleri",
     "items": [
-      "Kur'an-ı Kerim okumada med çeşitlerini ve kurallarını kavrayabileceksiniz.",
-      "Bakara ve Şuara surelerinin belirli ayetlerini açıklayabileceksiniz.",
-      "İhlas suresinin anlamını kavrayıp hayatınızdaki yerini yorumlayabileceksiniz."
+      "Sebeb-i med (hemze ء ve sükûn ْ/ّ) kavramını, Medd-i Tabii (قَالَ), Medd-i Muttasıl (جَٓاءَ) ve Medd-i Munfasıl (يَٓا أَيُّهَا) kurallarını ayırt edebileceksiniz.",
+      "Bakara Suresi 25-83. ayetlerden örnekler okuyup mesajlarını açıklayabileceksiniz.",
+      "Hz. İbrahim'in Şuara 83-85 duasını (رَبِّ هَبْ ل۪ي حُكْمًا...), İhlas (قُلْ هُوَ اللّٰهُ أَحَدٌ...) ve Kevser (إِنَّٓا أَعْطَيْنَاكَ الْكَوْثَرَ...) surelerini Arapça yazısı, okunuşu ve anlamıyla öğrenebileceksiniz."
     ],
     "isPublished": true
   },
@@ -22,43 +22,43 @@
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Tecvit",
-        "definition": ""
+        "concept": "Sebeb-i Med (ء / ْ ّ)",
+        "definition": "1 eliften fazla uzatmaya sebep olan iki unsurdur: Hemze (ء / أ إ) ve Sükûn (ْ ّ)."
       },
       {
-        "concept": "Med Harfleri",
-        "definition": ""
+        "concept": "Medd-i Tabii (قَالَ / يَقُولُ / ق۪يلَ)",
+        "definition": "Med harfinden sonra sebeb-i med gelmezse oluşur; 1 elif miktarı uzatılır."
       },
       {
-        "concept": "Sebebimed",
-        "definition": ""
+        "concept": "Medd-i Muttasıl (جَٓاءَ / سَمَٓاءٌ)",
+        "definition": "Med harfiyle hemze AYNI kelimede yan yana gelirse 4 elif uzatılır (vaciptir): جَٓاءَ (câe), سُٓوءَ (sûe)."
       },
       {
-        "concept": "Hemze",
-        "definition": ""
+        "concept": "Medd-i Munfasıl (يَٓا أَيُّهَا)",
+        "definition": "Med harfi önceki kelimenin sonunda, hemze sonraki kelimenin başında olursa 4 elif uzatılır (caizdir): إِنَّٓا أَعْطَيْنَاكَ."
       },
       {
-        "concept": "Sükûn",
-        "definition": ""
+        "concept": "Bakara 25-83 Ayetleri",
+        "definition": "وَبَشِّرِ الَّذ۪ينَ اٰمَنُوا — Cennet müjdesi, Hz. Adem, İsrailoğulları'nın ahdi, anne-baba ve yetime iyilik anlatılır."
       },
       {
-        "concept": "Medditabii",
-        "definition": ""
+        "concept": "Hz. İbrahim Duası (Şuara 83-85)",
+        "definition": "رَبِّ هَبْ ل۪ي حُكْمًا وَاَلْحِقْن۪ي بِالصَّالِح۪ينَ — İlim, hikmet, salihlik, güzel anılma ve Naîm cenneti duasıdır."
       },
       {
-        "concept": "Meddimuttasıl",
-        "definition": ""
+        "concept": "İhlas Suresi (سُورَةُ الْإِخْلَاصِ)",
+        "definition": "قُلْ هُوَ اللّٰهُ أَحَدٌ • اَللّٰهُ الصَّمَدُ • لَمْ يَلِدْ وَلَمْ يُولَدْ • وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ — Tevhit suresidir."
       },
       {
-        "concept": "Meddimunfasıl",
-        "definition": ""
+        "concept": "Kevser Suresi (سُورَةُ الْكَوْثَرِ)",
+        "definition": "إِنَّٓا أَعْطَيْنَاكَ الْكَوْثَرَ • فَصَلِّ لِرَبِّكَ وَانْحَرْ • إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ — 3 ayetle en kısa suredir."
       }
     ],
     "isPublished": true
   },
   {
     "type": "activityLink",
-    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
     "activityType": "/oyunlar/kelime-avi/oyun",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
@@ -68,76 +68,87 @@
   {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
-    "correctSentence": "Kur'an-ı Kerim'i doğru ve güzel okumak için tecvit kurallarını öğrenmeliyiz.",
-    "scrambledSentence": "Kur'an-ı doğru için öğrenmeliyiz. güzel kurallarını Kerim'i tecvit okumak ve",
+    "correctSentence": "Med çeşitlerini bilmek Kur'an surelerini ve peygamber dualarını tecvide uygun okumayı sağlar.",
+    "scrambledSentence": "Med tecvide Kur'an dualarını sağlar. bilmek peygamber ve çeşitlerini surelerini uygun okumayı",
     "isPublished": true
   },
   {
     "type": "topicOutline",
-    "title": "4.Kur'an-ı Kerim'i Okuyorum - Konu Başlıkları",
-    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "title": "4. Ünite: Kur'an-ı Kerim'i Okuyorum - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
     "items": [
       {
         "number": 1,
-        "title": "1. Med Çeşitleri"
+        "title": "1. Med Çeşitleri: Tabii, Muttasıl ve Munfasıl"
       },
       {
         "number": 2,
-        "title": "2. Bakara Suresinin 25-83. Ayetleri"
+        "title": "2. Bakara 25-83. Ayetler ve Yüzünden Okuma"
       },
       {
         "number": 3,
-        "title": "3. Peygamber Duaları: Şuara Suresinin 83-85. Ayetleri"
+        "title": "3. Hz. İbrahim'in Duası (Şuara 83-85)"
       },
       {
         "number": 4,
-        "title": "4. İhlas ve Kevser Sureleri ile Anlamları"
+        "title": "4. İhlas ve Kevser Sureleri (Arapça, Okunuş, Anlam)"
       }
     ],
     "isPublished": true
   },
   {
     "type": "content",
-    "title": "1. Med Çeşitleri",
-    "content": "<ul><li>Kur'an-ı Kerim'i kurallarına uygun okumayı <mark>Tecvit</mark> ilmi öğretir.</li><li>Uzatma sağlayan <mark>Med Harfleri</mark> elif, vav ve ye harfleridir.</li><li>Sebepli uzatmalara <mark>Sebebimed</mark> denilmekte olup hemze ve sükûn ile oluşur.</li></ul>",
+    "title": "1. Med Çeşitleri: Tabii, Muttasıl ve Munfasıl",
+    "content": "<ul><li><strong>Medd-i Tabii (1 elif):</strong> Sebeb-i med yoksa oluşur: <mark>قَالَ</mark> (kâle), <mark>يَقُولُ</mark> (yekûlü), <mark>ق۪يلَ</mark> (kîle).</li><li><strong>Medd-i Muttasıl (Bitişik Uzatma — 4 elif):</strong> Med harfinden sonra hemze <strong>aynı kelimede</strong> gelirse olur: <mark>جَٓاءَ</mark> (câe), <mark>سُٓوءَ</mark> (sûe), <mark>مَلَٓائِكَةٌ</mark> (melâiketün).</li><li><strong>Medd-i Munfasıl (Ayrı Uzatma — 4 elif):</strong> Med harfi kelimenin sonunda, hemze sonraki kelimenin başında gelirse olur: <mark>يَٓا أَيُّهَا</mark> (yâ eyyühâ), <mark>إِنَّٓا أَعْطَيْنَاكَ</mark> (innâ a'taynâke).</li></ul>",
     "isPublished": true
   },
   {
     "type": "miniGame",
     "title": "🎮 Değerlendirme & Test Oyunu",
-    "gameTemplate": "penalti",
+    "gameTemplate": "balon",
     "timeLimit": 30,
     "questions": [
       {
-        "id": "gen-q-YcFTqR8lLrUoqHrsruWT-10-1",
-        "question": "Aşağıdakilerden hangisi med harflerinden biri değildir?",
+        "id": "gen-q-YcFTqR8lLrUoqHrsruWT-9-1",
+        "question": "'جَٓاءَ' (câe) ve 'مَلَٓائِكَةٌ' (melâiketün) kelimelerindeki tecvit kuralı hangisidir?",
         "options": [
-          "Elif",
-          "Cim",
-          "Vav",
-          "Ye"
+          "Medd-i Munfasıl",
+          "Medd-i Tabii",
+          "İzhar",
+          "Medd-i Muttasıl"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-YcFTqR8lLrUoqHrsruWT-9-2",
+        "question": "Kevser Suresi'nin ilk kelimesi olan 'إِنَّٓا أَعْطَيْنَاكَ' ifadesinde hangi med kuralı vardır?",
+        "options": [
+          "Medd-i Muttasıl",
+          "Medd-i Munfasıl",
+          "Medd-i Lazım",
+          "Cezim"
         ],
         "correctAnswerIndex": 1
       },
       {
-        "id": "gen-q-YcFTqR8lLrUoqHrsruWT-10-2",
-        "question": "Harekeli elif harfine ne ad verilir?",
+        "id": "gen-q-YcFTqR8lLrUoqHrsruWT-9-3",
+        "question": "Şuara Suresi 83-85. ayetlerde yer alan dua hangi peygambere aittir?",
         "options": [
-          "Sükûn",
-          "Cezim",
-          "Hemze",
-          "Şedde"
+          "Hz. İbrahim",
+          "Hz. Yusuf",
+          "Hz. Musa",
+          "Hz. Nuh"
         ],
-        "correctAnswerIndex": 2
+        "correctAnswerIndex": 0
       },
       {
-        "id": "gen-q-YcFTqR8lLrUoqHrsruWT-10-3",
-        "question": "Kur'an'ı hatasız okumayı öğreten ilim dalı hangisidir?",
+        "id": "gen-q-YcFTqR8lLrUoqHrsruWT-9-4",
+        "question": "İhlas Suresi'nde geçen 'اَللّٰهُ الصَّمَدُ' ifadesindeki 'Samed' ne anlama gelir?",
         "options": [
-          "Fıkıh",
-          "Kelam",
-          "Tefsir",
-          "Tecvit"
+          "Çok hızlı yaratan",
+          "Her şeyi gören",
+          "Gizli olan",
+          "Hiçbir şeye muhtaç olmayan, her şeyin kendisine muhtaç olduğu"
         ],
         "correctAnswerIndex": 3
       }
@@ -145,239 +156,229 @@
   },
   {
     "type": "content",
-    "title": "2. Bakara Suresinin 25-83. Ayetleri",
-    "content": "<ul><li>Bakara suresinin 25-83. ayetleri yüzünden okuma çalışmalarıyla pekiştirilir.</li><li>Ayetleri okurken <mark>mahreç</mark> kurallarına ve tecvit kaidelerine dikkat edilir.</li><li>İsriloğulları'nın tutumları ve ilahi ahitler bu ayetlerde ele alınır.</li></ul>",
+    "title": "2. Bakara 25-83. Ayetler ve Yüzünden Okuma",
+    "content": "<ul><li><strong>Cennet Müjdesi (Bakara 25):</strong> <mark>وَبَشِّرِ الَّذ۪ينَ اٰمَنُوا وَعَمِلُوا الصَّالِحَاتِ أَنَّ لَهُمْ جَنَّاتٍ</mark> — İman edip salih amel işleyenler cennetle müjdelenir.</li><li><strong>Ahit ve Toplumsal Görevler (Bakara 83):</strong> Yalnızca Allah'a kulluk etmek, anne-babaya, akrabaya, yetimlere ve yoksullara iyilik yapmak, namazı kılmak ve zekatı vermek emredilir.</li></ul>",
     "isPublished": true
   },
   {
     "type": "clozeParagraph",
     "title": "🧩 Paragraf Boşluk Doldurma",
     "description": "Boşluklara uygun kavramları yerleştiriniz:",
-    "paragraphWithBlanks": "Kur'an-ı Kerim'i hatasız okumak için [1] kurallarına dikkat edilmelidir.\nUzatma harfleri olan elif, vav ve ye harflerine [2] denir.\nHarekeli elif harfi ise [3] olarak adlandırılır.",
+    "paragraphWithBlanks": "Med harfi ile hemze aynı kelimede yan yana gelirse [1] (جَٓاءَ - câe), ayrı kelimelerde gelirse [2] (إِنَّٓا أَعْطَيْنَاكَ) oluşur.\nKur'an'ın en kısa suresi olan Kevser Suresi'nde namaz kılmak ve kurban kesmek (فَصَلِّ لِرَبِّكَ وَانْحَرْ) emredilirken, [3] Suresi (قُلْ هُوَ اللّٰهُ أَحَدٌ) tevhit inancını özetler.",
     "blanks": [
       {
         "id": "1",
-        "targetWord": "tecvit",
-        "hint": "Hatasız okuma ilmi"
+        "targetWord": "Medd-i Muttasıl",
+        "hint": "Bitişik med"
       },
       {
         "id": "2",
-        "targetWord": "Med harfleri",
-        "hint": "Doğal uzatma harfleri"
+        "targetWord": "Medd-i Munfasıl",
+        "hint": "Ayrı kelimelerdeki med"
       },
       {
         "id": "3",
-        "targetWord": "hemze",
-        "hint": "Harekeli elif"
+        "targetWord": "İhlas",
+        "hint": "Tevhit suresi"
       }
     ],
     "distractors": [
-      "sükûn",
-      "sebebimed"
+      "Medd-i Tabii",
+      "Şuara"
     ]
   },
   {
     "type": "content",
-    "title": "3. Peygamber Duaları: Şuara Suresinin 83-85. Ayetleri",
-    "content": "<ul><li>Hz. İbrahim'in duası <mark>Şuara Suresi</mark> 83-85. ayetlerinde yer alır.</li><li>Duada hikmet, salih kimselere katılma ve ahiret mutluluğu istenir.</li><li>Peygamberler her daim Allah'a sığınarak <mark>hikmet</mark> talep etmişlerdir.</li></ul>",
+    "title": "3. Hz. İbrahim'in Duası (Şuara 83-85)",
+    "content": "<ul><li><strong>83. Ayet:</strong> <mark>رَبِّ هَبْ ل۪ي حُكْمًا وَاَلْحِقْن۪ي بِالصَّالِح۪ينَ</mark> (Rabbi heb lî hukmen ve elhıknî bi's-sâlihîn) — 'Rabbim! Bana hikmet/ilim ver ve beni salihler arasına kat.'</li><li><strong>84-85. Ayetler:</strong> <mark>وَاجْعَلْ ل۪ي لِسَانَ صِدْقٍ فِي الْاٰخِر۪ينَ • وَاجْعَلْن۪ي مِنْ وَرَثَةِ جَنَّةِ النَّع۪يمِ</mark> — 'Sonradan gelecekler arasında beni doğrulukla anılanlardan kıl ve beni Naîm cennetinin varislerinden eyle.'</li></ul>",
     "isPublished": true
   },
   {
     "type": "content",
-    "title": "4. İhlas ve Kevser Sureleri ile Anlamları",
-    "content": "<ul><li>İhlas suresi Allah'ın birliğini ve <mark>Tevhit</mark> inancını özetler.</li><li>O'nun hiçbir şeye muhtaç olmadığını <mark>Samed</mark> sıfatı ifade eder.</li><li>Sure iman esaslarının temelini ve Yaratıcı'nın benzersizliğini vurgular.</li></ul>",
+    "title": "4. İhlas ve Kevser Sureleri (Arapça, Okunuş, Anlam)",
+    "content": "<ul><li><strong>İhlas (112/4 ayet):</strong> <mark>قُلْ هُوَ اللّٰهُ أَحَدٌ • اَللّٰهُ الصَّمَدُ • لَمْ يَلِدْ وَلَمْ يُولَدْ • وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ</mark> — Allah tektir, Samed'dir (her şey O'na muhtaçtır), doğurmamış ve doğrulmamıştır, dengi yoktur.</li><li><strong>Kevser (108/3 ayet):</strong> <mark>إِنَّٓا أَعْطَيْنَاكَ الْكَوْثَرَ • فَصَلِّ لِرَبِّكَ وَانْحَرْ • إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ</mark> — Şüphesiz sana Kevser'i verdik; Rabbine namaz kıl ve kurban kes! (<mark>إِنَّٓا أَعْطَيْنَاكَ</mark> Medd-i Munfasıl örneğidir!).</li></ul>",
     "isPublished": true
   },
   {
     "type": "miniGame",
-    "title": "🎮 Ünite Değerlendirme Oyunu",
-    "gameTemplate": "penalti",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "kutuyu-ac",
     "timeLimit": 30,
     "questions": [
       {
-        "id": "gen-q-YcFTqR8lLrUoqHrsruWT-14-1",
-        "question": "Med harfinden sonra sebebimed gelmediğinde ne oluşur?",
-        "options": [
-          "Meddimuttasıl",
-          "Medditabii",
-          "Meddimunfasıl",
-          "Hemze"
-        ],
-        "correctAnswerIndex": 1
-      },
-      {
-        "id": "gen-q-YcFTqR8lLrUoqHrsruWT-14-2",
-        "question": "Aşağıdakilerden hangisi bir sebebimed çeşididir?",
-        "options": [
-          "Elif",
-          "Vav",
-          "Hemze",
-          "Ye"
-        ],
-        "correctAnswerIndex": 2
-      },
-      {
-        "id": "gen-q-YcFTqR8lLrUoqHrsruWT-14-3",
-        "question": "Hz. İbrahim'in duası hangi surede yer alır?",
+        "id": "gen-q-YcFTqR8lLrUoqHrsruWT-13-1",
+        "question": "Kur'an-ı Kerim'in 3 ayetle en kısa suresi olan ve sonunda namaz ile kurban emredilen sure hangisidir?",
         "options": [
           "İhlas Suresi",
-          "Kevser Suresi",
+          "Fatiha Suresi",
           "Bakara Suresi",
-          "Şuara Suresi"
+          "Kevser Suresi (سُورَةُ الْكَوْثَرِ)"
         ],
         "correctAnswerIndex": 3
       },
       {
-        "id": "gen-q-YcFTqR8lLrUoqHrsruWT-14-4",
-        "question": "İhlas suresinde vurgulanan temel inanç ilkesi hangisidir?",
+        "id": "gen-q-YcFTqR8lLrUoqHrsruWT-13-2",
+        "question": "Med harfi ve hemze AYNI kelimede yan yana geldiğinde oluşan med çeşidi hangisidir?",
         "options": [
-          "Tevhit",
-          "Oruç",
-          "Hac",
-          "Zekat"
+          "Medd-i Tabii",
+          "Medd-i Muttasıl",
+          "Medd-i Munfasıl",
+          "Kasır"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-YcFTqR8lLrUoqHrsruWT-13-3",
+        "question": "Hz. İbrahim'in 'رَبِّ هَبْ ل۪ي حُكْمًا وَاَلْحِقْن۪ي بِالصَّالِح۪ينَ' duasında ilk olarak istediği şey nedir?",
+        "options": [
+          "Hikmet ve anlayış (حُكْمًا) ve salihlere katılmak",
+          "Saltanat",
+          "Zenginlik",
+          "Uzun ömür"
         ],
         "correctAnswerIndex": 0
       },
       {
-        "id": "gen-q-YcFTqR8lLrUoqHrsruWT-14-5",
-        "question": "Her şeyin kendisine muhtaç olduğu, hiçbir şeye muhtaç olmayan Yaratıcı anlamındaki kavram hangisidir?",
+        "id": "gen-q-YcFTqR8lLrUoqHrsruWT-13-4",
+        "question": "Medd-i Tabii (قَالَ - يَقُولُ - ق۪يلَ) normal şartlarda kaç elif miktarı uzatılır?",
         "options": [
-          "Hikmet",
-          "Samed",
-          "Mahreç",
-          "Cezim"
+          "3 elif",
+          "Hiç uzatılmaz",
+          "1 elif",
+          "4 elif"
         ],
-        "correctAnswerIndex": 1
+        "correctAnswerIndex": 2
       }
     ]
   },
   {
     "type": "flashcard",
-    "title": "🃏 4.Kur'an-ı Kerim'i Okuyorum – Kavram Kartları",
+    "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Tecvit",
-        "definition": "Kur'an-ı Kerim'i harflerin çıkış yerlerine, sıfatlarına ve konumlarına uygun olarak hatasız bir biçimde okumayı öğreten ilim dalıdır."
+        "term": "جَٓاءَ / مَلَٓائِكَةٌ (Medd-i Muttasıl)",
+        "definition": "Câe / Melâiketün — Med harfi ve hemze aynı kelimededir; 4 elif uzatılır."
       },
       {
-        "term": "Med Harfleri",
-        "definition": "Önüne geldiği harfin doğal bir şekilde uzatılmasını sağlayan elif, vav ve ye harfleridir."
+        "term": "يَٓا أَيُّهَا / إِنَّٓا أَعْطَيْنَاكَ (Medd-i Munfasıl)",
+        "definition": "Yâ eyyühâ / İnnâ a'taynâke — Med harfi ve hemze farklı kelimededir; 4 elif uzatılır."
       },
       {
-        "term": "Sebebimed",
-        "definition": "Kur'an-ı Kerim'i okurken harflerin bir elif miktarından fazla uzatılmasını gerektiren hemze ve sükûn gibi işaretlerdir."
+        "term": "قَالَ / يَقُولُ / ق۪يلَ (Medd-i Tabii)",
+        "definition": "Sebeb-i med yoktur; doğal olarak 1 elif miktarı uzatılır."
       },
       {
-        "term": "Hemze",
-        "definition": "Harekeli elif harfine denir ve kelime içinde kullanıldığı yere göre uzun veya kısa şekillerde yazılır."
+        "term": "رَبِّ هَبْ ل۪ي حُكْمًا وَاَلْحِقْن۪ي بِالصَّالِح۪ينَ",
+        "definition": "Şuara 83: Rabbim! Bana hikmet/ilim ver ve beni salihler arasına kat."
       },
       {
-        "term": "Sükûn",
-        "definition": "Harekesizlik anlamına gelir ve cezim veya şedde işaretiyle gösterilen bir med sebebidir."
+        "term": "وَاجْعَلْ ل۪ي لِسَانَ صِدْقٍ فِي الْاٰخِر۪ينَ",
+        "definition": "Şuara 84: Sonrakiler arasında doğrulukla ve hayırla anılmayı nasip et."
       },
       {
-        "term": "Medditabii",
-        "definition": "Med harfinden sonra sebebimed gelmediğinde oluşan ve harfin bir elif miktarı uzatıldığı med çeşididir."
+        "term": "قُلْ هُوَ اللّٰهُ أَحَدٌ • اَللّٰهُ الصَّمَدُ",
+        "definition": "İhlas 1-2: De ki O Allah tektir; Allah Samed'dir (kimseye muhtaç değildir)."
       },
       {
-        "term": "Meddimuttasıl",
-        "definition": "Bir kelimede med harfinden hemen sonra sebebimedden hemze gelmesiyle oluşan ve dört elif miktarı uzatılan med türüdür."
+        "term": "لَمْ يَلِدْ وَلَمْ يُولَدْ • وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ",
+        "definition": "İhlas 3-4: Doğurmamıştır, doğurulmamıştır ve hiçbir dengi yoktur."
       },
       {
-        "term": "Meddimunfasıl",
-        "definition": "Kelimenin sonunda med harfi bulunup sonraki kelime hemze ile başlarsa oluşan dört elif miktarı uzatılan med çeşididir."
+        "term": "إِنَّٓا أَعْطَيْنَاكَ الْكَوْثَرَ • فَصَلِّ لِرَبِّكَ وَانْحَرْ",
+        "definition": "Kevser 1-2: Biz sana Kevser'i verdik; öyleyse Rabbin için namaz kıl ve kurban kes."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tecvit\"",
-        "scrambledWord": "EVCİTT",
-        "correctAnswer": "Tecvit"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (جَٓاءَ / سَمَٓاءٌ): \"MUTTASIL\"",
+        "scrambledWord": "LAIMTTSU",
+        "correctAnswer": "MUTTASIL"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Med Harfleri\"",
-        "scrambledWord": "EMD AEFRİRLH",
-        "correctAnswer": "Med Harfleri"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (إِنَّٓا أَعْطَيْنَاكَ): \"MUNFASIL\"",
+        "scrambledWord": "LNAMFUIS",
+        "correctAnswer": "MUNFASIL"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sebebimed\"",
-        "scrambledWord": "SMBEEİDEB",
-        "correctAnswer": "Sebebimed"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (قُلْ هُوَ اللّٰهُ أَحَدٌ): \"İHLAS\"",
+        "scrambledWord": "LAHİS",
+        "correctAnswer": "İHLAS"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hemze\"",
-        "scrambledWord": "EEMHZ",
-        "correctAnswer": "Hemze"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (إِنَّٓا أَعْطَيْنَاكَ الْكَوْثَرَ): \"KEVSER\"",
+        "scrambledWord": "SEVKRE",
+        "correctAnswer": "KEVSER"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sükûn\"",
-        "scrambledWord": "SKNÜÛ",
-        "correctAnswer": "Sükûn"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَللّٰهُ الصَّمَدُ): \"SAMED\"",
+        "scrambledWord": "SAEDM",
+        "correctAnswer": "SAMED"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Medditabii\"",
-        "scrambledWord": "MDİTİABEİD",
-        "correctAnswer": "Medditabii"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (ء / أ إ sebeb-i med): \"HEMZE\"",
+        "scrambledWord": "EZHEM",
+        "correctAnswer": "HEMZE"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Meddimuttasıl\"",
-        "scrambledWord": "MDİMUAELTIDTS",
-        "correctAnswer": "Meddimuttasıl"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (وَانْحَرْ emri): \"KURBAN\"",
+        "scrambledWord": "NKRBAU",
+        "correctAnswer": "KURBAN"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Meddimunfasıl\"",
-        "scrambledWord": "LAMNUDDFIİEMS",
-        "correctAnswer": "Meddimunfasıl"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Hz. İbrahim'in duası): \"ŞUARA\"",
+        "scrambledWord": "AŞRAU",
+        "correctAnswer": "ŞUARA"
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "notebookNote",
-    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
-    "noteTitle": "4.Kur'an-ı Kerim'i Okuyorum - Önemli Ders Notları & Anahtar Kavramlar",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "4. Ünite: Kur'an-ı Kerim'i Okuyorum - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "Tecvit, Kur'an'ı harflerin çıkış yerlerine uygun okuma ilmidir.",
-      "Med harfleri elif, vav ve ye harfleridir.",
-      "Medditabii, med harfinden sonra sebebimed gelmemesiyle oluşur.",
-      "Hz. İbrahim Şuara suresindeki dualarında hikmet ve ahiret güzelliği istemiştir.",
-      "İhlas suresi Allah'ın birliğini, tekliğini ve Samed olduğunu bildirir."
+      "Sebeb-i med iki tanedir: Hemze (ء) ve Sükûn (ْ ّ).",
+      "Medd-i Muttasıl (جَٓاءَ) aynı kelimede, Medd-i Munfasıl (إِنَّٓا أَعْطَيْنَاكَ) iki ayrı kelimede olur.",
+      "Şuara 83-85 ayetlerinde Hz. İbrahim hikmet, salihler zümresine katılma, hayırla anılma ve Naîm cennetini ister.",
+      "İhlas Suresi 4 ayette tevhidi öğretir; Kevser Suresi 3 ayette namaz ve kurban ibadetlerini emreder."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Tecvit",
-        "definition": "Kur'an-ı Kerim'i harflerin çıkış yerlerine, sıfatlarına ve konumlarına uygun olarak hatasız bir biçimde okumayı öğreten ilim dalıdır."
+        "concept": "Sebeb-i Med (ء / ْ ّ)",
+        "definition": "1 eliften fazla uzatmaya sebep olan iki unsurdur: Hemze (ء / أ إ) ve Sükûn (ْ ّ)."
       },
       {
-        "concept": "Med Harfleri",
-        "definition": "Önüne geldiği harfin doğal bir şekilde uzatılmasını sağlayan elif, vav ve ye harfleridir."
+        "concept": "Medd-i Tabii (قَالَ / يَقُولُ / ق۪يلَ)",
+        "definition": "Med harfinden sonra sebeb-i med gelmezse oluşur; 1 elif miktarı uzatılır."
       },
       {
-        "concept": "Sebebimed",
-        "definition": "Kur'an-ı Kerim'i okurken harflerin bir elif miktarından fazla uzatılmasını gerektiren hemze ve sükûn gibi işaretlerdir."
+        "concept": "Medd-i Muttasıl (جَٓاءَ / سَمَٓاءٌ)",
+        "definition": "Med harfiyle hemze AYNI kelimede yan yana gelirse 4 elif uzatılır (vaciptir): جَٓاءَ (câe), سُٓوءَ (sûe)."
       },
       {
-        "concept": "Hemze",
-        "definition": "Harekeli elif harfine denir ve kelime içinde kullanıldığı yere göre uzun veya kısa şekillerde yazılır."
+        "concept": "Medd-i Munfasıl (يَٓا أَيُّهَا)",
+        "definition": "Med harfi önceki kelimenin sonunda, hemze sonraki kelimenin başında olursa 4 elif uzatılır (caizdir): إِنَّٓا أَعْطَيْنَاكَ."
       },
       {
-        "concept": "Sükûn",
-        "definition": "Harekesizlik anlamına gelir ve cezim veya şedde işaretiyle gösterilen bir med sebebidir."
+        "concept": "Bakara 25-83 Ayetleri",
+        "definition": "وَبَشِّرِ الَّذ۪ينَ اٰمَنُوا — Cennet müjdesi, Hz. Adem, İsrailoğulları'nın ahdi, anne-baba ve yetime iyilik anlatılır."
       },
       {
-        "concept": "Medditabii",
-        "definition": "Med harfinden sonra sebebimed gelmediğinde oluşan ve harfin bir elif miktarı uzatıldığı med çeşididir."
+        "concept": "Hz. İbrahim Duası (Şuara 83-85)",
+        "definition": "رَبِّ هَبْ ل۪ي حُكْمًا وَاَلْحِقْن۪ي بِالصَّالِح۪ينَ — İlim, hikmet, salihlik, güzel anılma ve Naîm cenneti duasıdır."
       },
       {
-        "concept": "Meddimuttasıl",
-        "definition": "Bir kelimede med harfinden hemen sonra sebebimedden hemze gelmesiyle oluşan ve dört elif miktarı uzatılan med türüdür."
+        "concept": "İhlas Suresi (سُورَةُ الْإِخْلَاصِ)",
+        "definition": "قُلْ هُوَ اللّٰهُ أَحَدٌ • اَللّٰهُ الصَّمَدُ • لَمْ يَلِدْ وَلَمْ يُولَدْ • وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ — Tevhit suresidir."
       },
       {
-        "concept": "Meddimunfasıl",
-        "definition": "Kelimenin sonunda med harfi bulunup sonraki kelime hemze ile başlarsa oluşan dört elif miktarı uzatılan med çeşididir."
+        "concept": "Kevser Suresi (سُورَةُ الْكَوْثَرِ)",
+        "definition": "إِنَّٓا أَعْطَيْنَاكَ الْكَوْثَرَ • فَصَلِّ لِرَبِّكَ وَانْحَرْ • إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ — 3 ayetle en kısa suredir."
       }
     ],
     "suggestedMinutes": 5,
@@ -385,38 +386,37 @@
   },
   {
     "type": "categoryTable",
-    "title": "📊 4.Kur'an-ı Kerim'i Okuyorum Anlam Haritası",
-    "tableTitle": "Temel Boyutlar ve Örnekler",
-    "description": "Ünite genelindeki temel konuların sınıflandırılması:",
+    "title": "📊 Ünite: Kur'an-ı Kerim'i Okuyorum - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "4. Ünite Med Çeşitleri, Peygamber Duası ve Kısa Sureler",
+    "description": "Tecvit kuralları ve ezberlenecek ayet/surelerin Arapça örnekleri:",
     "categories": [
       {
-        "name": "Tecvit Kuralları",
-        "badge": "Okuma",
+        "name": "Med Çeşitleri",
+        "badge": "1 vs 4 Elif",
         "color": "emerald",
         "items": [
-          "Medditabii",
-          "Meddimuttasıl",
-          "Meddimunfasıl"
+          "Tabii (1 elif): قَالَ • يَقُولُ • ق۪يلَ",
+          "Muttasıl (4 elif): جَٓاءَ • سُٓوءَ • مَلَٓائِكَةٌ",
+          "Munfasıl (4 elif): يَٓا أَيُّهَا • إِنَّٓا أَعْطَيْنَاكَ"
         ]
       },
       {
-        "name": "Peygamber Duaları",
-        "badge": "Ayet",
+        "name": "Hz. İbrahim Duası",
+        "badge": "Şuara 83-85",
         "color": "amber",
         "items": [
-          "Hikmet",
-          "İyilik",
-          "Ahiret"
+          "رَبِّ هَبْ ل۪ي حُكْمًا وَاَلْحِقْن۪ي بِالصَّالِح۪ينَ",
+          "وَاجْعَلْ ل۪ي لِسَانَ صِدْقٍ فِي الْاٰخِر۪ينَ",
+          "وَاجْعَلْن۪ي مِنْ وَرَثَةِ جَنَّةِ النَّع۪يمِ"
         ]
       },
       {
-        "name": "Sureler",
-        "badge": "Ezber",
+        "name": "İhlas & Kevser",
+        "badge": "Sureler",
         "color": "indigo",
         "items": [
-          "İhlas Suresi",
-          "Bakara Suresi",
-          "Şuara Suresi"
+          "İhlas: قُلْ هُوَ اللّٰهُ أَحَدٌ • اَللّٰهُ الصَّمَدُ...",
+          "Kevser: إِنَّٓا أَعْطَيْنَاكَ الْكَوْثَرَ • فَصَلِّ لِرَبِّكَ وَانْحَرْ..."
         ]
       }
     ],
@@ -425,121 +425,121 @@
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Tecvit kuralları Kur'an okumayı güzelleştirir.",
-    "scrambledSentence": "Tecvit güzelleştirir. okumayı kuralları Kur'an",
+    "correctSentence": "Medd-i muttasıl med harfi ile hemzenin aynı kelimede yan yana gelmesiyle oluşur.",
+    "scrambledSentence": "yana muttasıl oluşur. ile yan hemzenin med aynı harfi gelmesiyle Medd-i kelimede",
     "isPublished": true
   },
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "Med harfleri sesi uzatmayı sağlar.",
-    "scrambledSentence": "harfleri uzatmayı sağlar. Med sesi",
+    "correctSentence": "Kevser suresinde Allah'ın verdiği nimetlere karşılık namaz kılmak ve kurban kesmek emredilir.",
+    "scrambledSentence": "emredilir. kurban Allah'ın kılmak namaz ve Kevser suresinde verdiği kesmek karşılık nimetlere",
     "isPublished": true
   },
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 3",
-    "correctSentence": "İhlas suresi tevhit inancını öğretir.",
-    "scrambledSentence": "öğretir. suresi İhlas inancını tevhit",
+    "correctSentence": "İhlas suresi Yüce Allah'ın birliğini ve hiçbir şeye muhtaç olmadığını anlatır.",
+    "scrambledSentence": "İhlas suresi olmadığını birliğini şeye ve hiçbir anlatır. muhtaç Allah'ın Yüce",
     "isPublished": true
   },
   {
     "type": "tf",
     "title": "❓ Doğru / Yanlış 1",
-    "statement": "Med harfleri elif, vav ve ye harfleridir.",
+    "statement": "جَٓاءَ (câe) ve مَلَٓائِكَةٌ (melâiketün) kelimelerinde Medd-i Muttasıl kuralı vardır.",
     "isTrue": true,
     "isPublished": true
   },
   {
     "type": "tf",
     "title": "❓ Doğru / Yanlış 2",
-    "statement": "Harekeli elif harfine sükûn denir.",
+    "statement": "İhlas Suresi 7 ayetten oluşur ve kurban kesmeyi emreder.",
     "isTrue": false,
     "isPublished": true
   },
   {
     "type": "tf",
     "title": "❓ Doğru / Yanlış 3",
-    "statement": "Hz. İbrahim'in duaları Şuara suresinde geçer.",
+    "statement": "Şuara 83-85. ayetlerde Hz. İbrahim Allah'tan hikmet ve salihlerden olmayı diler.",
     "isTrue": true,
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 1",
-    "question": "Aşağıdakilerden hangisi Kur'an'ı hatasız okuma ilmidir?",
+    "question": "'فَصَلِّ لِرَبِّكَ وَانْحَرْ' ayeti hangi surede yer alır?",
     "options": [
-      "Tecvit",
-      "Tefsir",
-      "Hadis",
-      "Fıkıh"
+      "Fatiha",
+      "Kevser",
+      "İhlas",
+      "Bakara"
     ],
-    "correctAnswer": "Tecvit",
+    "correctAnswer": "Kevser",
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 2",
-    "question": "Bir kelimede med harfinden sonra sebebimed gelmesiyle oluşan med çeşidi hangisidir?",
+    "question": "'لَمْ يَلِدْ وَلَمْ يُولَدْ' ayeti İhlas Suresi'nin kaçıncı ayetidir?",
     "options": [
-      "Medditabii",
-      "Meddimuttasıl",
-      "Meddimunfasıl",
-      "Cezim"
+      "1. ayet",
+      "2. ayet",
+      "3. ayet",
+      "4. ayet"
     ],
-    "correctAnswer": "Meddimuttasıl",
+    "correctAnswer": "3. ayet",
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 3",
-    "question": "İhlas suresinde Allah'ın birliğini ifade eden kavram hangisidir?",
+    "question": "Aşağıdaki ifadelerden hangisinde Medd-i Munfasıl vardır?",
     "options": [
-      "Samed",
-      "Hikmet",
-      "Tevhit",
-      "Hemze"
+      "جَٓاءَ",
+      "قَالَ",
+      "يَٓا أَيُّهَا",
+      "سُٓوءَ"
     ],
-    "correctAnswer": "Tevhit",
+    "correctAnswer": "يَٓا أَيُّهَا",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Kur'an-ı Kerim'i hatasız okumayı öğreten ilme ___ denir.",
+    "sentenceWithBlank": "Med harfinden sonra hemze aynı kelimede gelirse ___ (ör. جَٓاءَ) oluşur.",
     "options": [
-      "sükûn",
-      "hemze",
-      "sebebimed",
-      "tecvit"
+      "Medd-i Muttasıl",
+      "Medd-i Munfasıl",
+      "Medd-i Tabii",
+      "Cezim"
     ],
-    "correctAnswer": "tecvit",
+    "correctAnswer": "Medd-i Muttasıl",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Önüne geldiği harfin uzatılmasını sağlayan harflere ___ denir.",
+    "sentenceWithBlank": "Allah'ın hiçbir şeye muhtaç olmadığını anlatan 'اَللّٰهُ ___' İhlas Suresi 2. ayettir.",
     "options": [
-      "med harfleri",
-      "sure",
-      "ayet",
-      "dualar"
+      "الصَّمَدُ (es-Samed)",
+      "الْكَوْثَرُ",
+      "الرَّح۪يمُ",
+      "الْمُسْتَق۪يمُ"
     ],
-    "correctAnswer": "med harfleri",
+    "correctAnswer": "الصَّمَدُ (es-Samed)",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 3",
-    "sentenceWithBlank": "İhlas suresinde Allah'ın hiçbir şeye muhtaç olmadığını belirten sıfat ___ kelimesidir.",
+    "sentenceWithBlank": "Şuara 83. ayette Hz. İbrahim 'رَبِّ هَبْ ل۪ي ___' diyerek ilim ve hikmet ister.",
     "options": [
-      "tevhit",
-      "samed",
-      "hikmet",
-      "tecvit"
+      "حُكْمًا (hukmen)",
+      "كَوْثَرًا",
+      "أَبْتَرَ",
+      "صِدْقًا"
     ],
-    "correctAnswer": "samed",
+    "correctAnswer": "حُكْمًا (hukmen)",
     "isPublished": true
   }
 ]

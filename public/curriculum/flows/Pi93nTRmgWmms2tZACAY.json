@@ -1,411 +1,536 @@
 [
   {
     "type": "hookQuestion",
-    "isPublished": true,
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "İman edip güzel işler yapanların ahirette karşılaşacağı ödüller ve İsrailoğulları’nın yaşadığı ibretlik olaylar bize ne öğretir?",
-    "thoughtStarter": "Verilen sözde durmanın ve sabırlı olmanın günlük hayatımızdaki önemini arkadaşlarınızla tartışın."
+    "question": "Bakara Suresi 83. ayette Allah'a kulluğun hemen ardından anne-babaya, akrabaya, yetimlere ve yoksullara iyilik emredilmesinin sebebi sizce nedir?",
+    "thoughtStarter": "Bakara 25–83. ayetlerin Arapça örneklerini, okunuşlarını, cennet müjdesini ve toplumsal ahit ilkelerini inceleyelim.",
+    "isPublished": true
   },
   {
     "type": "objectiveList",
-    "isPublished": true,
     "title": "🎯 Öğrenme Hedefleri",
     "items": [
-      "1. Kur'an Okuma ve Mahreç Çalışmaları konusunu açıklayabileceksiniz.",
-      "2. Cennet Nimetleri ve İnananların Durumu konusunu açıklayabileceksiniz.",
-      "3. İsrailoğulları'nın Ahdi ve İmtihanları konusunu açıklayabileceksiniz.",
-      "4. Emanete Hıyanet ve Kitabın Tahrifi konusunu açıklayabileceksiniz.",
-      "Konuyla ilgili temel kavramları ve kuralları günlük Kur’an okumamıza uygulayabileceksiniz."
-    ]
+      "Bakara Suresi 25–83. ayetleri mahreç, med çeşitleri ve durak işaretlerine uyarak yüzünden okuyabileceksiniz.",
+      "25. ayetteki cennet müjdesi (وَبَشِّرِ الَّذ۪ينَ اٰمَنُوا...), 30. ayetteki halife kılınma (إِنّ۪ي جَاعِلٌ فِي الْأَرْضِ خَل۪يفَةً) ve 83. ayetteki ahlaki ahitleri açıklayabileceksiniz.",
+      "Ayetteki Arapça örnek kelimelerde Medd-i Tabii, Muttasıl ve Munfasıl uygulamalarını gösterebileceksiniz."
+    ],
+    "isPublished": true
   },
   {
     "type": "conceptExplanation",
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Ayet",
-        "definition": "Kur'an-ı Kerim surelerini oluşturan, bir veya birden fazla kelimeden oluşan ilahi sözlerdir."
+        "concept": "Bakara 25 (Cennet Müjdesi)",
+        "definition": "وَبَشِّرِ الَّذ۪ينَ اٰمَنُوا وَعَمِلُوا الصَّالِحَاتِ — İman edip salih amel işleyenlere altlarından ırmaklar akan cennetler müjdelenir."
       },
       {
-        "concept": "Sure",
-        "definition": "Kur'an-ı Kerim'in ayetlerden oluşan belirli bölümlerinden her birine verilen addır."
+        "concept": "Bakara 30 (Halife Hz. Adem)",
+        "definition": "إِنّ۪ي جَاعِلٌ فِي الْأَرْضِ خَل۪يفَةً — Allah'ın yeryüzünde insanı halife (sorumlu varlık) olarak yaratması anlatılır."
       },
       {
-        "concept": "Bakara Suresi",
-        "definition": "Kur'an-ı Kerim'in en uzun suresi olup Medine döneminde inmiştir ve pek çok hukuki ile ahlaki hüküm içerir."
+        "concept": "Bakara 31-33 (İlim ve İsimler)",
+        "definition": "وَعَلَّمَ اٰدَمَ الْأَسْمَٓاءَ كُلَّهَا — Allah'ın Hz. Adem'e bütün isimleri öğretmesi; الْأَسْمَٓاءَ kelimesinde Medd-i Muttasıl vardır."
       },
       {
-        "concept": "Salih Amel",
-        "definition": "Allah'ın rızasını kazanmak amacıyla yapılan her türlü güzel, faydalı ve iyi işlerdir."
+        "concept": "Bakara 43 (Namaz ve Zekat)",
+        "definition": "وَأَق۪يمُوا الصَّلٰوةَ وَاٰتُوا الزَّكٰوةَ — Namazı kılmak ve zekatı vermek emredilir."
       },
       {
-        "concept": "İsrailoğulları",
-        "definition": "Hz. Yakup'un soyundan gelen ve Kur'an'da geçmişteki durumları ile peygamberleriyle olan ilişkileri anlatılan topluluktur."
+        "concept": "Bakara 45 (Sabır ve Namaz)",
+        "definition": "وَاسْتَع۪ينُوا بِالصَّبْرِ وَالصَّلٰوةِ — Sabır ve namazla Allah'tan yardım isteyin!"
       },
       {
-        "concept": "Misaq",
-        "definition": "Allah ile kulları arasında yapılan güçlü ahit, sözleşme ve ilahi söz verme durumudur."
+        "concept": "Bakara 83 (Mîsak / Ahit)",
+        "definition": "لَا تَعْبُدُونَ إِلَّا اللّٰهَ وَبِالْوَالِدَيْنِ إِحْسَانًا — Allah'a kulluk, anne-babaya iyilik, yetim/yoksula yardım ve güzel söz söylemek."
       },
       {
-        "concept": "Tevhit",
-        "definition": "Allah'ın varlığına ve birliğine inanmak, O'na hiçbir şeyi ortak koşmamak inancıdır."
+        "concept": "اَلْإِحْسَانُ (İhsan)",
+        "definition": "وَبِالْوَالِدَيْنِ إِحْسَانًا — Anne-babaya en güzel şekilde iyilik ve hürmet etmektir."
       },
       {
-        "concept": "İbadet",
-        "definition": "İnsanın Allah'a olan sevgi ve saygısını göstermek için yaptığı her türlü güzel ve itaate yönelik davranıştır."
-      },
-      {
-        "concept": "Hidayet",
-        "definition": "Allah'ın insanlara doğru yolu göstermesi ve kulun bu yolu benimseyip uygulamasıdır."
-      },
-      {
-        "concept": "Peygamber",
-        "definition": "Allah'ın emir ve yasaklarını insanlara tebliğ etmekle görevlendirdiği seçkin elçilerdir."
+        "concept": "قُولُوا لِلنَّاسِ حُسْنًا (Güzel Söz)",
+        "definition": "Bakara 83: 'İnsanlara güzel söz söyleyin' — İletişimde nezaket ve saygı emridir."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "activityLink",
-    "isPublished": true,
     "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
     "activityType": "/oyunlar/kelime-avi/oyun",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "unitId": "YcFTqR8lLrUoqHrsruWT",
-    "topicId": "Pi93nTRmgWmms2tZACAY"
+    "topicId": "Pi93nTRmgWmms2tZACAY",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Bakara suresinin bu bölümünde iman salih amel sabır ve toplumsal sorumluluklar vurgulanır.",
+    "scrambledSentence": "ve sabır bölümünde suresinin amel toplumsal salih vurgulanır. bu sorumluluklar Bakara iman",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. Bakara Suresinin 25-83. Ayetleri - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Cennet Müjdesi ve Hz. Adem Kıssası (Bakara 25-39)"
+      },
+      {
+        "number": 2,
+        "title": "2. İsrailoğulları'na Verilen Nimetler ve İmtihanlar (Bakara 40-74)"
+      },
+      {
+        "number": 3,
+        "title": "3. Toplumsal Ahit İlkeleri (Bakara 83) ve Okuma Kuralları"
+      }
+    ],
+    "isPublished": true
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "1. Kur'an Okuma ve Mahreç Çalışmaları",
-    "content": "<ul><li><strong>Doğru Okuma Çalışmaları:</strong> Kur&#x27;an-ı Kerim&#x27;i doğru ve güzel bir şekilde okuyabilmek için düzenli okuma çalışmaları yapmak ve onu güzel okuyan birinden dinlemek gerekir. Bu çalışmalar büyük bir sabır ve süreklilik gerektirir.</li><li><strong>Mahreç Uygunluğu:</strong> Ayetleri yüzünden okurken harflerin çıkış yerlerine yani mahreçlerine dikkat etmek şarttır. Her harfi kendi çıkış organından telaffuz etmek okumanın doğruluğunu artırır.</li><li><strong>Tecvit Kuralları:</strong> Kur&#x27;an okuma sürecinde öğrenilen tecvit kurallarını ayetler üzerinde uygulamak büyük önem taşır. Tecvit kuralları tilavetin güzelleşmesini ve anlamın korunmasını sağlar.</li><li><strong>Sürekliliğin Önemi:</strong> Taşı delen suyun gücü değil damlaların sürekliliğidir sözü Kur&#x27;an okumayı geliştirme süreciyle doğrudan ilişkilidir. Düzenli ve sabırlı tekrarlar okuma becerisini zamanla mükemmel hale getirir.</li><li><strong>Öz Değerlendirme:</strong> Öğrenciler okuma çalışmalarından sonra öz değerlendirme formunu doldurarak kendi gelişimlerini takip ederler. Bu sayede eksik yönlerini fark edip daha iyi çalışabilirler.</li></ul>"
+    "title": "1. Cennet Müjdesi ve Hz. Adem Kıssası (Bakara 25-39)",
+    "content": "<ul><li><strong>25. Ayet:</strong> <mark>وَبَشِّرِ الَّذ۪ينَ اٰمَنُوا وَعَمِلُوا الصَّالِحَاتِ</mark> (Ve beşşirillezîne âmenû ve amilü's-sâlihâti) — İman edip salih amel işleyenler cennetle müjdelenir.</li><li><strong>30-31. Ayetler:</strong> <mark>إِنّ۪ي جَاعِلٌ فِي الْأَرْضِ خَل۪يفَةً</mark> (İnnî câilün fi'l-ardı halîfeten) ve <mark>وَعَلَّمَ اٰدَمَ الْأَسْمَٓاءَ كُلَّهَا</mark> — Allah'ın insana verdiği akıl, ilim ve sorumluluk anlatılır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "balon",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-Pi93nTRmgWmms2tZACAY-9-1",
+        "question": "Bakara 25. ayetteki 'وَبَشِّرِ الَّذ۪ينَ اٰمَنُوا وَعَمِلُوا الصَّالِحَاتِ' ifadesinde kimler cennetle müjdelenmiştir?",
+        "options": [
+          "İman edip salih amel işleyenler",
+          "Yalnızca zengin olanlar",
+          "Sadece söz verenler",
+          "Hiç kimse"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-Pi93nTRmgWmms2tZACAY-9-2",
+        "question": "Bakara 45. ayette geçen 'وَاسْتَع۪ينُوا بِالصَّبْرِ وَالصَّلٰوةِ' emri hangi iki yolla yardım istememizi öğütler?",
+        "options": [
+          "Ticaret ve yolculuk",
+          "Sessizlik ve uyku",
+          "Oruç ve hac",
+          "Sabır ve namaz"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-Pi93nTRmgWmms2tZACAY-9-3",
+        "question": "Bakara 31. ayetteki 'الْأَسْمَٓاءَ' (el-esmâe) kelimesinde hangi med kuralı yer almaktadır?",
+        "options": [
+          "Medd-i Tabii",
+          "Medd-i Munfasıl",
+          "Medd-i Muttasıl",
+          "İklap"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-Pi93nTRmgWmms2tZACAY-9-4",
+        "question": "Bakara 83. ayetteki 'وَقُولُوا لِلنَّاسِ حُسْنًا' emrinin anlamı nedir?",
+        "options": [
+          "Yüksek sesle bağırın",
+          "İnsanlara güzel söz söyleyin",
+          "İnsanlardan uzak durun",
+          "Sadece akrabanızla konuşun"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "2. Cennet Nimetleri ve İnananların Durumu",
-    "content": "<ul><li><strong>İman ve Amel Müjdesi:</strong> İman edip salih ameller işleyen kimselere altından ırmaklar akan cennetler müjdelenmiştir. Bu kimseler dünya hayatında yaptıkları güzelliklerin karşılığını ahirette en güzel şekilde alacaklardır.</li><li><strong>Cennet Meyveleri:</strong> Cennet sakinlerine oradaki meyvelerden bir rızık verildikçe daha önce dünyada tattığımız rızıklardandır derler. Onlara benzer biçimde sunulan bu nimetler cennetin eşsiz güzelliklerini gösterir.</li><li><strong>Temiz Eşler:</strong> Müminler için cennet hayatında her türlü kusurdan arındırılmış tertemiz eşler bulunmaktadır. Onlar bu mutluluk yurdunda ebedi olarak kalacak ve hiçbir zaman ayrılmayacaklardır.</li><li><strong>Hakikat ve Sapkınlık:</strong> Allah Teala sivrisinek gibi küçük varlıkları dahi örnek vermekten çekinmez; inananlar bunun Rablerinden gelen bir hakikat olduğunu bilir. İnkarcılar ise bu tür örneklerle ne amaçlandığını sorgulayarak şüpheye düşerler.</li></ul>"
+    "title": "2. İsrailoğulları'na Verilen Nimetler ve İmtihanlar (Bakara 40-74)",
+    "content": "<ul><li><strong>Sabır ve Namaz (45. ayet):</strong> <mark>وَاسْتَع۪ينُوا بِالصَّبْرِ وَالصَّلٰوةِ</mark> (Veste'înû bi's-sabri ve's-salâti) — Zorluklarda sabır ve namazla Allah'tan yardım istenmesi öğütlenir.</li><li><strong>Ahde Vefa ve Doğruluk:</strong> İsrailoğulları'nın verdikleri sözleri unutmaları, hakkı gizlememeleri gerektiği (<mark>وَلَا تَلْبِسُوا الْحَقَّ بِالْبَاطِلِ</mark>) hatırlatılır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Bakara 25. ayette iman edip [1] işleyen müminlerin cennetle müjdelendiği bildirilir.\nBakara 45. ayette zorluklar karşısında [2] ve namaz ile Allah'tan yardım istenmesi (وَاسْتَع۪ينُوا بِالصَّبْرِ وَالصَّلٰوةِ) emredilir.\nBakara 83. ayette ise anne-babaya [3] (وَبِالْوَالِدَيْنِ إِحْسَانًا), yetimlere destek ve insanlara güzel söz söylemek öğütlenir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "salih amel",
+        "hint": "İyi ve güzel işler"
+      },
+      {
+        "id": "2",
+        "targetWord": "sabır",
+        "hint": "اَلصَّبْرُ"
+      },
+      {
+        "id": "3",
+        "targetWord": "iyilik",
+        "hint": "İhsan"
+      }
+    ],
+    "distractors": [
+      "halife",
+      "tevhit"
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "3. İsrailoğulları'nın Ahdi ve İmtihanları",
-    "content": "<ul><li><strong>Sözleşme ve Misaq:</strong> Allah Teala İsrailoğulları&#x27;ndan yalnız kendisine kulluk etmeleri, anne babaya, akrabaya, yetimlere ve yoksullara iyilikte bulunmaları konusunda söz almıştır. Onlara insanlarla güzel konuşmaları ve namazı kılıp zekatı vermeleri emredilmiştir.</li><li><strong>İnek Kıssası:</strong> Hz. Musa kavmine Allah&#x27;ın bir sığır kesmelerini emrettiğini söylediğinde onlar bunu bir alay konusu sanmışlardır. Yapılan ısrarlı sorular sonucunda istenilen nitelikteki sığır kesilmiş ve ilahi hikmetler ortaya çıkmıştır.</li><li><strong>Kalplerin Katılığı:</strong> İsrailoğulları yaşadıkları bunca mucizeye ve uyarılara rağmen zamanla kalplerini katılaştırmışlardır. Öyle ki onların kalpleri taşlardan bile daha sert bir duruma gelmiştir çünkü taşlardan nehirler kaynamaktadır.</li><li><strong>Nankörlük ve İsyankar Tavır:</strong> Bıkıp usanmadan tek bir yemeğe razı olmayıp çölde bakkaliye ürünleri istediklerinde Hz. Musa onlara tepki göstermiştir. Onlar peygamberleri haksız yere öldürmüş ve ilahi sınırlamalara karşı gelerek isyan etmişlerdir.</li></ul>"
+    "title": "3. Toplumsal Ahit İlkeleri (Bakara 83) ve Okuma Kuralları",
+    "content": "<ul><li><strong>83. Ayet İlkeleri:</strong> <mark>لَا تَعْبُدُونَ إِلَّا اللّٰهَ وَبِالْوَالِدَيْنِ إِحْسَانًا وَذِي الْقُرْبٰى وَالْيَتَامٰى وَالْمَسَاك۪ينِ وَقُولُوا لِلنَّاسِ حُسْنًا</mark> — Yalnız Allah'a kulluk, anne-babaya iyilik, akraba-yetim-yoksula destek ve insanlara güzel söz söylemek.</li><li><strong>Okuma Uygulaması:</strong> <mark>اَلْأَسْمَٓاءَ</mark> (Medd-i Muttasıl), <mark>اٰمَنُوا</mark> (okunmayan elif), <mark>إِلَّا اللّٰهَ</mark> (kalın Lafzatullah) ve <mark>لِلنَّاسِ</mark> (şemsiye + şedde).</li></ul>",
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "4. Emanete Hıyanet ve Kitabın Tahrifi",
-    "content": "<ul><li><strong>Kitabı Kendi Elleriyle Yazmak:</strong> Aralarında okuma yazma bilmeyen ümmiler de vardır ki onlar ellerindeki kitabı bilmezler ve sadece birtakım kuruntulardan ibaret sanırlar. Kitabı kendi elleriyle yazıp sonra da bunu Allah katından geldiğini söyleyenler büyük bir vebal altındadır.</li><li><strong>Azap ve Kazanç:</strong> Elleriyle yazdıkları şeyler ve elde ettikleri kazançlar yüzünden o kimselere yazıklar olsun. Onlar dünyevi çıkarlar uğruna ilahi hükümleri değiştirerek büyük bir azaba hazırlık yapmışlardır.</li><li><strong>Asılsız İddialar:</strong> İnkar edenler bize ateş ancak sayılı birkaç gün dokunacaktır şeklinde asılsız iddialarda bulunmuşlardır. Hz. Muhammed onlara Allah katından böyle bir söz alıp almadıklarını sorarak bu iddianınersiz olduğunu belirtmiştir.</li><li><strong>Kötülüğün Kuşatması:</strong> Kim bir kötülük işler de günahı her yanını kuşatırsa işte o kimseler cehennem halkıdır ve orada sürekli kalacaklardır. İman edip salih ameller işleyenler ise cennetin ebedi sakinleri olacaklardır.</li></ul>"
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-Pi93nTRmgWmms2tZACAY-13-1",
+        "question": "Bakara 30. ayette Allah'ın 'إِنّ۪ي جَاعِلٌ فِي الْأَرْضِ خَل۪يفَةً' sözüyle insanın yeryüzündeki konumu nasıl tanımlanır?",
+        "options": [
+          "Halife (sorumlu varlık)",
+          "İzleyici",
+          "Yalnız gezgin",
+          "Kuralsız varlık"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-Pi93nTRmgWmms2tZACAY-13-2",
+        "question": "Bakara Suresi hangi dönemde nazil olmuştur?",
+        "options": [
+          "Mekke dönemi",
+          "Medine dönemi",
+          "Hudeybiye sonrası",
+          "Mekke fethi sırasında"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-Pi93nTRmgWmms2tZACAY-13-3",
+        "question": "Bakara 83. ayette Allah'a kulluktan hemen sonra kime 'إِحْسَانًا' (iyilikle davranmak) emredilmiştir?",
+        "options": [
+          "Komşulara",
+          "Yolculara",
+          "Anne-babaya (وَبِالْوَالِدَيْنِ إِحْسَانًا)",
+          "Krallara"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-Pi93nTRmgWmms2tZACAY-13-4",
+        "question": "'وَأَق۪يمُوا الصَّلٰوةَ وَاٰتُوا الزَّكٰوةَ' (Bakara 43) ayetinde hangi iki temel ibadet emredilmektedir?",
+        "options": [
+          "Oruç ve kurban",
+          "Hac ve umre",
+          "Sadaka ve itikaf",
+          "Namaz kılmak ve zekat vermek"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
   },
   {
     "type": "flashcard",
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Ayet",
-        "definition": "Kur'an-ı Kerim surelerini oluşturan, bir veya birden fazla kelimeden oluşan ilahi sözlerdir."
+        "term": "وَبَشِّرِ الَّذ۪ينَ اٰمَنُوا وَعَمِلُوا الصَّالِحَاتِ",
+        "definition": "Bakara 25: İman edip salih amel işleyenleri cennetlerle müjdele."
       },
       {
-        "term": "Sure",
-        "definition": "Kur'an-ı Kerim'in ayetlerden oluşan belirli bölümlerinden her birine verilen addır."
+        "term": "إِنّ۪ي جَاعِلٌ فِي الْأَرْضِ خَل۪يفَةً",
+        "definition": "Bakara 30: Ben yeryüzünde bir halife (sorumlu varlık) yaratacağım."
       },
       {
-        "term": "Bakara Suresi",
-        "definition": "Kur'an-ı Kerim'in en uzun suresi olup Medine döneminde inmiştir ve pek çok hukuki ile ahlaki hüküm içerir."
+        "term": "وَعَلَّمَ اٰدَمَ الْأَسْمَٓاءَ كُلَّهَا",
+        "definition": "Bakara 31: Allah Adem'e bütün isimleri öğretti (الْأَسْمَٓاءَ = Medd-i Muttasıl)."
       },
       {
-        "term": "Salih Amel",
-        "definition": "Allah'ın rızasını kazanmak amacıyla yapılan her türlü güzel, faydalı ve iyi işlerdir."
+        "term": "وَأَق۪يمُوا الصَّلٰوةَ وَاٰتُوا الزَّكٰوةَ",
+        "definition": "Bakara 43: Namazı dosdoğru kılın, zekatı verin."
       },
       {
-        "term": "İsrailoğulları",
-        "definition": "Hz. Yakup'un soyundan gelen ve Kur'an'da geçmişteki durumları ile peygamberleriyle olan ilişkileri anlatılan topluluktur."
+        "term": "وَاسْتَع۪ينُوا بِالصَّبْرِ وَالصَّلٰوةِ",
+        "definition": "Bakara 45: Sabır ve namaz ile Allah'tan yardım isteyin."
       },
       {
-        "term": "Misaq",
-        "definition": "Allah ile kulları arasında yapılan güçlü ahit, sözleşme ve ilahi söz verme durumudur."
+        "term": "وَبِالْوَالِدَيْنِ إِحْسَانًا",
+        "definition": "Bakara 83: Anne ve babaya en güzel şekilde iyilik yapın."
       },
       {
-        "term": "Tevhit",
-        "definition": "Allah'ın varlığına ve birliğine inanmak, O'na hiçbir şeyi ortak koşmamak inancıdır."
+        "term": "وَالْيَتَامٰى وَالْمَسَاك۪ينِ",
+        "definition": "Bakara 83: Yetimlere ve yoksullara yardım edin (ٰ âsar uzatması)."
       },
       {
-        "term": "İbadet",
-        "definition": "İnsanın Allah'a olan sevgi ve saygısını göstermek için yaptığı her türlü güzel ve itaate yönelik davranıştır."
-      },
-      {
-        "term": "Hidayet",
-        "definition": "Allah'ın insanlara doğru yolu göstermesi ve kulun bu yolu benimseyip uygulamasıdır."
-      },
-      {
-        "term": "Peygamber",
-        "definition": "Allah'ın emir ve yasaklarını insanlara tebliğ etmekle görevlendirdiği seçkin elçilerdir."
+        "term": "وَقُولُوا لِلنَّاسِ حُسْنًا",
+        "definition": "Bakara 83: İnsanlara güzel ve nazik söz söyleyin."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "correctAnswer": "AYET",
-        "scrambledWord": "YATE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ayet\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (عَمِلُوا الصَّالِحَاتِ): \"SALİH AMEL\"",
+        "scrambledWord": "İAHLS EALM",
+        "correctAnswer": "SALİH AMEL"
       },
       {
-        "correctAnswer": "HIDAYET",
-        "scrambledWord": "DAYIHTE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hidayet\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (فِي الْأَرْضِ خَل۪يفَةً): \"HALİFE\"",
+        "scrambledWord": "FEHAİL",
+        "correctAnswer": "HALİFE"
       },
       {
-        "correctAnswer": "MISAQ",
-        "scrambledWord": "AMSQI",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Misaq\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (بِالصَّبْرِ وَالصَّلٰوةِ): \"SABIR\"",
+        "scrambledWord": "IABSR",
+        "correctAnswer": "SABIR"
       },
       {
-        "correctAnswer": "PEYGAMBER",
-        "scrambledWord": "REBGYAPEM",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Peygamber\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (وَبِالْوَالِدَيْنِ إِحْسَانًا): \"İHSAN\"",
+        "scrambledWord": "SİANH",
+        "correctAnswer": "İHSAN"
       },
       {
-        "correctAnswer": "SURE",
-        "scrambledWord": "SERU",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sure\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (وَالْيَتَامٰى): \"YETİM\"",
+        "scrambledWord": "İYEMT",
+        "correctAnswer": "YETİM"
       },
       {
-        "correctAnswer": "TEVHIT",
-        "scrambledWord": "THTVEI",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevhit\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (وَاٰتُوا الزَّكٰوةَ): \"ZEKAT\"",
+        "scrambledWord": "ZAKTE",
+        "correctAnswer": "ZEKAT"
       },
       {
-        "correctAnswer": "İBADET",
-        "scrambledWord": "ABTDİE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İbadet\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Verilen söz / Mîsak): \"AHİT\"",
+        "scrambledWord": "İATH",
+        "correctAnswer": "AHİT"
       },
       {
-        "correctAnswer": "İSRAILOĞULLARI",
-        "scrambledWord": "OLLRLĞSIİIURAA",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İsrailoğulları\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (قُولُوا لِلنَّاسِ حُسْنًا): \"GÜZEL SÖZ\"",
+        "scrambledWord": "LZGÜE ZSÖ",
+        "correctAnswer": "GÜZEL SÖZ"
       }
-    ]
-  },
-  {
-    "type": "categoryTable",
-    "isPublished": true,
-    "title": "2. Bakara Suresinin 25-83. Ayetleri - Sınıflandırma Tablosu",
-    "tableTitle": "2. Bakara Suresinin 25-83. Ayetleri Kavram ve Bilgi Tablosu",
-    "description": "Bakara Suresi 25-83. ayetlerinin ana temaları, İsrailoğulları'nın kıssaları, inanç esasları ve ahlaki sorumluluklar.",
-    "categories": [
-      {
-        "name": "1. Kur'an Okuma ve Mahreç Çalışmaları",
-        "badge": "Kur'an-ı Kerim'i doğru ve güzel okumanın teme",
-        "color": "emerald",
-        "items": [
-          "Doğru Okuma Çalışmaları: Kur'an-ı Kerim'i doğru ve güzel bir şekilde okuyabilmek için düzenli okuma çalışmaları yapmak ve onu güzel okuyan birinden dinlemek gerekir. Bu çalışmalar büyük bir sabır ve süreklilik gerektirir.",
-          "Mahreç Uygunluğu: Ayetleri yüzünden okurken harflerin çıkış yerlerine yani mahreçlerine dikkat etmek şarttır. Her harfi kendi çıkış organından telaffuz etmek okumanın doğruluğunu artırır."
-        ]
-      },
-      {
-        "name": "2. Cennet Nimetleri ve İnananların Durumu",
-        "badge": "Bakara Suresi 25. ayetin müjdelediği cennet h",
-        "color": "amber",
-        "items": [
-          "İman ve Amel Müjdesi: İman edip salih ameller işleyen kimselere altından ırmaklar akan cennetler müjdelenmiştir. Bu kimseler dünya hayatında yaptıkları güzelliklerin karşılığını ahirette en güzel şekilde alacaklardır.",
-          "Cennet Meyveleri: Cennet sakinlerine oradaki meyvelerden bir rızık verildikçe daha önce dünyada tattığımız rızıklardandır derler. Onlara benzer biçimde sunulan bu nimetler cennetin eşsiz güzelliklerini gösterir."
-        ]
-      },
-      {
-        "name": "3. İsrailoğulları'nın Ahdi ve İmtihanları",
-        "badge": "Geçmiş kavimlerin yaşadığı olaylar ve ilahi u",
-        "color": "indigo",
-        "items": [
-          "Sözleşme ve Misaq: Allah Teala İsrailoğulları'ndan yalnız kendisine kulluk etmeleri, anne babaya, akrabaya, yetimlere ve yoksullara iyilikte bulunmaları konusunda söz almıştır. Onlara insanlarla güzel konuşmaları ve namazı kılıp zekatı vermeleri emredilmiştir.",
-          "İnek Kıssası: Hz. Musa kavmine Allah'ın bir sığır kesmelerini emrettiğini söylediğinde onlar bunu bir alay konusu sanmışlardır. Yapılan ısrarlı sorular sonucunda istenilen nitelikteki sığır kesilmiş ve ilahi hikmetler ortaya çıkmıştır."
-        ]
-      }
-    ]
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Salih amel Allah'ın rızası için yapılan güzel işlerdir",
-    "scrambledSentence": "rızası için işlerdir güzel amel Allah'ın Salih yapılan"
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "İman edip salih amel işleyenler cennetle müjdelenir",
-    "scrambledSentence": "müjdelenir İman amel cennetle salih edip işleyenler"
-  },
-  {
-    "type": "trueFalseList",
-    "isPublished": true,
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
-    "questions": [
-      {
-        "statement": "Bakara suresinin 25. ayetinde inananlara cennet müjdelenir.",
-        "isTrue": true
-      },
-      {
-        "statement": "İsrailoğulları Allah ile yaptıkları sözleşmeye sadık kalmışlardır.",
-        "isTrue": false
-      },
-      {
-        "statement": "İnek kıssası İsrailoğulları'nın inatçı tutumunu gösterir.",
-        "isTrue": true
-      },
-      {
-        "statement": "İsrailoğulları'nın kalpleri zamanla yumuşamıştır.",
-        "isTrue": false
-      }
-    ]
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 1",
-    "question": "Bakara suresinin 25. ayetinde kimlere cennet müjdelenir?",
-    "options": [
-      "İman edip salih amel işleyenlere",
-      "Yalnızca zenginlere",
-      "Yalnızca yaşlılara",
-      "Sadece yöneticilere"
     ],
-    "correctAnswer": "İman edip salih amel işleyenlere"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 2",
-    "question": "Bakara suresi hangi dönemde inmiştir?",
-    "options": [
-      "Medine",
-      "Mekke",
-      "Taif",
-      "Şam"
-    ],
-    "correctAnswer": "Medine"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 3",
-    "question": "'Misaq' kavramı ne demektir?",
-    "options": [
-      "Allah ile kullar arasındaki güçlü sözleşme",
-      "Para birimi",
-      "Yolculuk",
-      "Ticaret ortaklığı"
-    ],
-    "correctAnswer": "Allah ile kullar arasındaki güçlü sözleşme"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "İman edip ___ işleyenler cennetle müjdelenmiştir.",
-    "options": [
-      "salih amel",
-      "kötülük",
-      "hile",
-      "israf"
-    ],
-    "correctAnswer": "salih amel"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Allah ile kullar arasındaki güçlü sözleşmeye ___ denir.",
-    "options": [
-      "misak",
-      "ticaret",
-      "miras",
-      "hediye"
-    ],
-    "correctAnswer": "misak"
+    "isPublished": true
   },
   {
     "type": "notebookNote",
-    "isPublished": true,
     "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
-    "noteTitle": "2. Bakara Suresinin 25-83. Ayetleri - Önemli Ders Notları & Anahtar Kavramlar",
-    "suggestedMinutes": 6,
+    "noteTitle": "2. Bakara Suresinin 25-83. Ayetleri - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "[BAŞLIK] KUR'AN OKUMA VE TECVIT",
-      "1. Kur'an-ı Kerim'i doğru okumak için sabırlı çalışmalar yapmak ve dinlemek şarttır.",
-      "2. Harfleri mahreçlerine uygun telaffuz etmek tilavetin en temel kuralıdır.",
-      "3. Taşı delen suyun gücü değil damlaların sürekliliğidir sözü okuma gelişimini açıklar.",
-      "[BAŞLIK] İSRAILOĞULLARI KISSALARI",
-      "4. İsrailoğulları Allah ile yaptıkları sözleşmelere ve ahitlere uymamışlardır.",
-      "5. İnek kıssası ve benzeri olaylar onların inatçı tutumlarını gözler önüne serer.",
-      "6. Geçmiş kavimlerin hatalarından ders çıkarmak her müminin görevidir.",
-      "[BAŞLIK] İMAN VE CENNET",
-      "7. İman edip salih ameller işleyenler cennet nimetleriyle müjdelenmiştir.",
-      "8. Dünya hayatındaki imtihanlar insanın gerçek karakterini ortaya çıkarır.",
-      "9. Allah'ın emirlerine uymak insanı dünya ve ahirette huzura ulaştırır."
+      "Bakara 25. ayette iman edip salih amel işleyenler cennetle müjdelenir.",
+      "Bakara 30-31. ayetlerde Hz. Adem'in yeryüzünde halife kılınması ve Allah'ın ona isimleri öğretmesi (الْأَسْمَٓاءَ) anlatılır.",
+      "Bakara 45. ayet sabır ve namazla Allah'tan yardım dilemeyi öğretir (وَاسْتَع۪ينُوا بِالصَّبْرِ وَالصَّلٰوةِ).",
+      "Bakara 83. ayette anne-babaya iyilik, akrabaya-yetime-yoksula yardım, namaz, zekat ve insanlara güzel söz söylemek emredilir."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Ayet",
-        "definition": "Kur'an-ı Kerim surelerini oluşturan, bir veya birden fazla kelimeden oluşan ilahi sözlerdir."
+        "concept": "Bakara 25 (Cennet Müjdesi)",
+        "definition": "وَبَشِّرِ الَّذ۪ينَ اٰمَنُوا وَعَمِلُوا الصَّالِحَاتِ — İman edip salih amel işleyenlere altlarından ırmaklar akan cennetler müjdelenir."
       },
       {
-        "concept": "Sure",
-        "definition": "Kur'an-ı Kerim'in ayetlerden oluşan belirli bölümlerinden her birine verilen addır."
+        "concept": "Bakara 30 (Halife Hz. Adem)",
+        "definition": "إِنّ۪ي جَاعِلٌ فِي الْأَرْضِ خَل۪يفَةً — Allah'ın yeryüzünde insanı halife (sorumlu varlık) olarak yaratması anlatılır."
       },
       {
-        "concept": "Bakara Suresi",
-        "definition": "Kur'an-ı Kerim'in en uzun suresi olup Medine döneminde inmiştir ve pek çok hukuki ile ahlaki hüküm içerir."
+        "concept": "Bakara 31-33 (İlim ve İsimler)",
+        "definition": "وَعَلَّمَ اٰدَمَ الْأَسْمَٓاءَ كُلَّهَا — Allah'ın Hz. Adem'e bütün isimleri öğretmesi; الْأَسْمَٓاءَ kelimesinde Medd-i Muttasıl vardır."
       },
       {
-        "concept": "Salih Amel",
-        "definition": "Allah'ın rızasını kazanmak amacıyla yapılan her türlü güzel, faydalı ve iyi işlerdir."
+        "concept": "Bakara 43 (Namaz ve Zekat)",
+        "definition": "وَأَق۪يمُوا الصَّلٰوةَ وَاٰتُوا الزَّكٰوةَ — Namazı kılmak ve zekatı vermek emredilir."
       },
       {
-        "concept": "İsrailoğulları",
-        "definition": "Hz. Yakup'un soyundan gelen ve Kur'an'da geçmişteki durumları ile peygamberleriyle olan ilişkileri anlatılan topluluktur."
+        "concept": "Bakara 45 (Sabır ve Namaz)",
+        "definition": "وَاسْتَع۪ينُوا بِالصَّبْرِ وَالصَّلٰوةِ — Sabır ve namazla Allah'tan yardım isteyin!"
       },
       {
-        "concept": "Misaq",
-        "definition": "Allah ile kulları arasında yapılan güçlü ahit, sözleşme ve ilahi söz verme durumudur."
+        "concept": "Bakara 83 (Mîsak / Ahit)",
+        "definition": "لَا تَعْبُدُونَ إِلَّا اللّٰهَ وَبِالْوَالِدَيْنِ إِحْسَانًا — Allah'a kulluk, anne-babaya iyilik, yetim/yoksula yardım ve güzel söz söylemek."
       },
       {
-        "concept": "Tevhit",
-        "definition": "Allah'ın varlığına ve birliğine inanmak, O'na hiçbir şeyi ortak koşmamak inancıdır."
+        "concept": "اَلْإِحْسَانُ (İhsan)",
+        "definition": "وَبِالْوَالِدَيْنِ إِحْسَانًا — Anne-babaya en güzel şekilde iyilik ve hürmet etmektir."
       },
       {
-        "concept": "İbadet",
-        "definition": "İnsanın Allah'a olan sevgi ve saygısını göstermek için yaptığı her türlü güzel ve itaate yönelik davranıştır."
-      },
-      {
-        "concept": "Hidayet",
-        "definition": "Allah'ın insanlara doğru yolu göstermesi ve kulun bu yolu benimseyip uygulamasıdır."
-      },
-      {
-        "concept": "Peygamber",
-        "definition": "Allah'ın emir ve yasaklarını insanlara tebliğ etmekle görevlendirdiği seçkin elçilerdir."
+        "concept": "قُولُوا لِلنَّاسِ حُسْنًا (Güzel Söz)",
+        "definition": "Bakara 83: 'İnsanlara güzel söz söyleyin' — İletişimde nezaket ve saygı emridir."
       }
-    ]
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "💡 Anahtar Çıkarımlar & İpuçları",
-    "content": "<ul><li><strong>Ayetlerin Nüzul Bağlamı:</strong> Bakara Suresi&#x27;nin 25-83. ayetleri hem geçmişteki İsrailoğulları&#x27;nın hatalarını eleştirmekte hem de Müslümanlara rehberlik etmektedir.</li><li><strong>Salih Amel ve İman Dengesi:</strong> Kur&#x27;an-ı Kerim&#x27;de iman kavramı tek başına bırakılmamış, her zaman salih amellerle desteklenerek kurtuluşun anahtarı kılınmıştır.</li><li><strong>Tecvit ve Mahreç Bilinci:</strong> Yüzünden okuma çalışmalarında sadece kelimeleri seslendirmek yetmez; harflerin mahreçlerine ve tecvit kurallarına mutlaka uyulmalıdır.</li><li><strong>Tahrif ve Hakikat Ayrımı:</strong> Geçmiş toplulukların ilahi kitapları kendi menfaatleri doğrultusunda değiştirmesi Kur&#x27;an tarafından açıkça kınanmıştır.</li></ul>"
+    "type": "categoryTable",
+    "title": "📊 Bakara Suresinin 25-83. Ayetleri - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "Bakara 25-83. Ayetler — Temel Ayetler ve Okunuş Kuralları",
+    "description": "Ayet numaralarına göre Arapça metinler, mesajlar ve tecvit notları:",
+    "categories": [
+      {
+        "name": "İman & Yaratılış (25-39)",
+        "badge": "Müjde & Sorumluluk",
+        "color": "emerald",
+        "items": [
+          "25: وَبَشِّرِ الَّذ۪ينَ اٰمَنُوا وَعَمِلُوا الصَّالِحَاتِ",
+          "30: إِنّ۪ي جَاعِلٌ فِي الْأَرْضِ خَل۪يفَةً",
+          "31: وَعَلَّمَ اٰدَمَ الْأَسْمَٓاءَ كُلَّهَا (Muttasıl)"
+        ]
+      },
+      {
+        "name": "İbadet & Sabır (40-74)",
+        "badge": "Güç Kaynağı",
+        "color": "amber",
+        "items": [
+          "43: وَأَق۪يمُوا الصَّلٰوةَ وَاٰتُوا الزَّكٰوةَ",
+          "45: وَاسْتَع۪ينُوا بِالصَّبْرِ وَالصَّلٰوةِ (Sabır + Namaz)"
+        ]
+      },
+      {
+        "name": "Toplumsal Ahit (83)",
+        "badge": "Ahlak İlkeleri",
+        "color": "indigo",
+        "items": [
+          "وَبِالْوَالِدَيْنِ إِحْسَانًا (Anne-babaya iyilik)",
+          "وَالْيَتَامٰى وَالْمَسَاك۪ينِ (Yetim & yoksula yardım)",
+          "وَقُولُوا لِلنَّاسِ حُسْنًا (Güzel söz söylemek)"
+        ]
+      }
+    ],
+    "isPublished": true
   },
   {
-    "type": "activityLink",
-    "isPublished": true,
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "unitId": "YcFTqR8lLrUoqHrsruWT",
-    "topicId": "Pi93nTRmgWmms2tZACAY"
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Bakara suresinin yirmi beşinci ayeti iman edip salih amel işleyenleri müjdeler.",
+    "scrambledSentence": "Bakara iman edip yirmi işleyenleri beşinci salih müjdeler. amel ayeti suresinin",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Kur'an-ı Kerim zorluklar karşısında sabır ve namazla yardım istememizi öğütler.",
+    "scrambledSentence": "Kerim ve istememizi sabır karşısında Kur'an-ı yardım namazla zorluklar öğütler.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Bakara seksen üçüncü ayette anne babaya iyilik ve güzel söz emredilir.",
+    "scrambledSentence": "üçüncü seksen Bakara ve güzel söz anne babaya iyilik ayette emredilir.",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Bakara 83. ayette yalnızca Allah'a kulluk ettikten sonra anne-babaya, yetimlere ve yoksullara iyilik yapmak emredilir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Bakara Suresi Kur'an-ı Kerim'in en kısa Mekkî surelerinden biridir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "وَعَلَّمَ اٰدَمَ الْأَسْمَٓاءَ ayetindeki الْأَسْمَٓاءَ kelimesinde Medd-i Muttasıl bulunmaktadır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "'وَقُولُوا لِلنَّاسِ حُسْنًا' ayetinde tüm insanlara karşı nasıl davranmamız emredilmektedir?",
+    "options": [
+      "Güzel ve kibar söz söylemek",
+      "Sadece sessiz kalmak",
+      "Tartışmaya girmek",
+      "Uzak durmak"
+    ],
+    "correctAnswer": "Güzel ve kibar söz söylemek",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "'وَاسْتَع۪ينُوا بِالصَّبْرِ وَالصَّلٰوةِ' ayeti Bakara Suresi'nin hangi ayetidir?",
+    "options": [
+      "25. ayet",
+      "30. ayet",
+      "45. ayet",
+      "83. ayet"
+    ],
+    "correctAnswer": "45. ayet",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Aşağıdaki kelimelerden hangisinde okunmayan elif (ا) vardır?",
+    "options": [
+      "اٰمَنُوا (âmenû)",
+      "خَل۪يفَةً",
+      "حُسْنًا",
+      "إِحْسَانًا"
+    ],
+    "correctAnswer": "اٰمَنُوا (âmenû)",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Bakara 25. ayette cennetle müjdelenenler iman edip ___ (عَمِلُوا الصَّالِحَاتِ) işleyenlerdir.",
+    "options": [
+      "salih amel",
+      "kötülük",
+      "bozgunculuk",
+      "hıyanet"
+    ],
+    "correctAnswer": "salih amel",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Bakara 45. ayet zorluklara karşı sabır ve ___ ile yardım istememizi öğütler.",
+    "options": [
+      "namaz",
+      "ticaret",
+      "uyku",
+      "tartışma"
+    ],
+    "correctAnswer": "namaz",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Bakara 83. ayette anne-babaya en güzel şekilde davranmak ___ (إِحْسَانًا) kelimesiyle ifade edilir.",
+    "options": [
+      "ihsan",
+      "isyân",
+      "inkâr",
+      "hüzün"
+    ],
+    "correctAnswer": "ihsan",
+    "isPublished": true
   }
 ]

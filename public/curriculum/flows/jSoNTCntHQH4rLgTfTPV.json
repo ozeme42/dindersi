@@ -1,422 +1,536 @@
 [
   {
     "type": "hookQuestion",
-    "isPublished": true,
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "Kıble yönünün birliği Müslümanlar arasında nasıl bir bağ kurar?",
-    "thoughtStarter": "Sabır ve namazın zorluklar karşısındaki önemini arkadaşlarınızla paylaşın."
+    "question": "Müslümanların ilk kıblesi Mescid-i Aksa'dan Kâbe'ye (اَلْمَسْجِدِ الْحَرَامِ) çevrildiği Bakara 144. ayette Rabbimiz bizden ne yapmamızı istemiştir?",
+    "thoughtStarter": "Bakara 135–163. ayetlerin Arapça örneklerini, tecvit uygulamalarını ve Safa-Merve ile şükür mesajlarını inceleyelim.",
+    "isPublished": true
   },
   {
     "type": "objectiveList",
-    "isPublished": true,
     "title": "🎯 Öğrenme Hedefleri",
     "items": [
-      "1. Bakara Suresi 135-163. Ayetlerinin Okunması ve Hazırlık konusunu açıklayabileceksiniz.",
-      "2. Tecvit Kurallarının Uygulanması konusunu açıklayabileceksiniz.",
-      "3. Kıble Değişikliği ve Toplumsal Denge konusunu açıklayabileceksiniz.",
-      "4. İbadetler, Safa ve Merve Tepeleri konusunu açıklayabileceksiniz.",
-      "Konuyla ilgili temel kavramları ve kuralları günlük Kur'an okumamıza uygulayabileceksiniz."
-    ]
+      "Bakara Suresi 135–163. ayetleri mushafa bakarak tecvit kurallarına (özellikle idgamlar ve medler) uygun şekilde okuyabileceksiniz.",
+      "143. ayetteki orta/dengeli ümmet (أُمَّةً وَسَطًا), 144. ayetteki kıble değişimi, 152. ayetteki zikir-şükür ve 158. ayetteki Safa-Merve ifadelerini açıklayabileceksiniz.",
+      "Ayetlerden çıkan Arapça tecvit örneklerini (أُمَّةً وَسَطًا, فَوَلِّ وَجْهَكَ, إِنَّ اللّٰهَ مَعَ الصَّابِر۪ينَ) analiz edebileceksiniz."
+    ],
+    "isPublished": true
   },
   {
     "type": "conceptExplanation",
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Yüzünden Okuma",
-        "definition": "Kur'an-ı Kerim'i Mushaf'tan yani yazılı metne bakarak harflerin mahreçlerine ve kurallarına uygun şekilde sesli okumaktır."
+        "concept": "Kıraat / Yüzünden Okuma",
+        "definition": "Mushaf'a bakarak sesli ve tecvit kurallarına uygun şekilde tertil ile okumaktır."
       },
       {
-        "concept": "Mahreç",
-        "definition": "Kur'an harflerinin çıkış yerleri olup her harfin ağız, boğaz veya dudaktaki ilgili noktadan doğru telaffuz edilmesini sağlar."
+        "concept": "Bakara 136 (Peygamberlere İman)",
+        "definition": "قُولُٓوا اٰمَنَّا بِاللّٰهِ — Müslümanlar bütün peygamberlere ayrım yapmadan inanırlar."
       },
       {
-        "concept": "Tecvit",
-        "definition": "Kur'an-ı Kerim'i kurallarına uygun, ses tonunu ve harf özelliklerini gözeterek güzel ve doğru bir şekilde okuma ilmidir."
+        "concept": "Bakara 143 (اُمَّةً وَسَطًا)",
+        "definition": "وَكَذٰلِكَ جَعَلْنَاكُمْ أُمَّةً وَسَطًا — Sizi dengeli, adaletli ve örnek bir ümmet kıldık (tenvin + و = Mealgunne)."
       },
       {
-        "concept": "İdgam Mealgunne",
-        "definition": "Tenvin veya sakin nun harfinden sonra yə, nun, mim, vaw harflerinden biri geldiğinde sesi tizde bir miktar tutarak okumaktır."
+        "concept": "Bakara 144 (Kıble Değişimi)",
+        "definition": "فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ — Yüzünü Mescid-i Haram (Kâbe) yönüne çevir!"
       },
       {
-        "concept": "İdgam Bilagunne",
-        "definition": "Tenvin veya sakin nun harfinden sonra lam veya ra harfi geldiğinde sesi tutmadan ve idgam yaparak okuma kuralıdır."
+        "concept": "Bakara 152 (Zikir ve Şükür)",
+        "definition": "فَاذْكُرُون۪ي أَذْكُرْكُمْ وَاشْكُرُوا ل۪ي وَلَا تَكْفُرُونِ — Beni anın ki ben de sizi anayım; şükredin!"
       },
       {
-        "concept": "Kıble",
-        "definition": "Müslümanların namaz kılarken yöneldikleri yön olup Mekke şehrindeki Mescid-i Haram içinde bulunan Kabe'dir."
+        "concept": "Bakara 153 (Sabır ve Namaz)",
+        "definition": "إِنَّ اللّٰهَ مَعَ الصَّابِر۪ينَ — Allah sabredenlerle beraberdir."
       },
       {
-        "concept": "Şefaat",
-        "definition": "Ahirette peygamberlerin veya izin verilen kişilerin inananların bağışlanması için Allah katında aracı olmasıdır."
+        "concept": "Bakara 156 (İstircâ)",
+        "definition": "إِنَّا لِلّٰهِ وَإِنَّٓا إِلَيْهِ رَاجِعُونَ — Musibet anında 'Biz Allah'a aidiz ve O'na döneceğiz' demek."
       },
       {
-        "concept": "Hac",
-        "definition": "İslam'ın şartlarından biri olup belirlenen vakitte Mescid-i Haram'daki kutsal mekanların usulüne uygun olarak ziyaret edilmesidir."
-      },
-      {
-        "concept": "Safa ve Merve",
-        "definition": "Mekke'de Mescid-i Haram'ın yanında bulunan ve hac ile umre ibadetinde sa'y yapılan iki kutsal tepedir."
-      },
-      {
-        "concept": "Şifa ve Rahmet",
-        "definition": "Kur'an-ı Kerim'in inananların kalplerine huzur vermesi, manevi hastalıklarını iyileştirmesi ve ilahi merhamet sunmasıdır."
-      },
-      {
-        "concept": "Sabır",
-        "definition": "İnsanın zorluklar, musibetler ve ibadetler karşısında direnç göstermesi, acele etmeden Allah'a güvenerek sebat etmesidir."
+        "concept": "Bakara 158 (Safa ve Merve)",
+        "definition": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَٓائِرِ اللّٰهِ — Safa ve Merve Allah'ın şiarlarındandır (Sa'y ibadeti)."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "activityLink",
-    "isPublished": true,
     "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
     "activityType": "/oyunlar/kelime-avi/oyun",
     "courseId": "jNuWVWjo3Mq4RegZIVVH",
     "unitId": "KrENViMJXNS0NcEGA9NA",
-    "topicId": "jSoNTCntHQH4rLgTfTPV"
+    "topicId": "jSoNTCntHQH4rLgTfTPV",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Bakara suresinin bu ayetleri kıble birliğini dengeli ümmet olmayı ve sabrı öğretir.",
+    "scrambledSentence": "ümmet ve kıble sabrı öğretir. ayetleri bu dengeli Bakara birliğini olmayı suresinin",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. Bakara Suresinin 135-163. Ayetleri - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Bütün Peygamberlere İman ve Orta Ümmet (Bakara 135-143)"
+      },
+      {
+        "number": 2,
+        "title": "2. Kıble Değişikliği ve Kâbe'ye Yöneliş (Bakara 144-151)"
+      },
+      {
+        "number": 3,
+        "title": "3. Zikir, Sabır ve Safa-Merve Tepeleri (Bakara 152-163)"
+      }
+    ],
+    "isPublished": true
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "1. Bakara Suresi 135-163. Ayetlerinin Okunması ve Hazırlık",
-    "content": "<ul><li><strong>Abdest Almak:</strong> Kur&#x27;an-ı Kerim&#x27;i yüzünden okumaya başlarken abdestli olmaya özen gösterilmelidir. Bu durum okunan kelimelere verilen önemi ve saygıyı gösterir.</li><li><strong>Euzübesmele Çekmek:</strong> Okumaya her zaman euzübesmele çekilerek başlanır. Bu uygulama şeytandan Allah&#x27;a sığınma ve doğru niyetle yola çıkma amacı taşır.</li><li><strong>Mahreçlere Dikkat Etmek:</strong> Ayetler okunurken harflerin mahreçlerine uygun olarak telaffuz edilmesine dikkat edilir. Her harfin hakkı verilerek doğru seslendirme yapılır.</li><li><strong>Dinleme ve Takip:</strong> Ayetler ses kayıtlarından veya öğretmenden dinlenerek takip edilir. Grup çalışmalarında arkadaşlar birbirinin okuyuşunu kitaptan izler.</li><li><strong>Yapıcı Eleştiri:</strong> Okuma sırasında hatası olan arkadaşlara yapıcı ve saygılı ifadelerle yardımcı olunur. Hataların düzeltilmesi sabırlı bir yaklaşımla desteklenir.</li></ul>"
+    "title": "1. Bütün Peygamberlere İman ve Orta Ümmet (Bakara 135-143)",
+    "content": "<ul><li><strong>136. Ayet:</strong> <mark>قُولُٓوا اٰمَنَّا بِاللّٰهِ وَمَٓا أُنْزِلَ إِلَيْنَا</mark> — Bütün peygamberlere ayrım gözetmeden iman etmek Müslüman olmanın gereğidir.</li><li><strong>143. Ayet:</strong> <mark>وَكَذٰلِكَ جَعَلْنَاكُمْ أُمَّةً وَسَطًا</mark> — İslam toplumu aşırılıktan uzak, adaletli ve dengeli bir 'orta ümmet' (<mark>أُمَّةً وَسَطًا</mark>) olarak tanımlanır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-jSoNTCntHQH4rLgTfTPV-9-1",
+        "question": "Kur'an-ı Kerim'i Mushaf'a bakarak sesli ve kurallı bir şekilde okumaya ne ad verilir?",
+        "options": [
+          "Zelle",
+          "Hizip",
+          "Kıraat / Yüzünden okuma",
+          "İklap"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-jSoNTCntHQH4rLgTfTPV-9-2",
+        "question": "Bakara 144. ayetteki 'فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ' emriyle Müslümanların kıblesi nereye yönlendirilmiştir?",
+        "options": [
+          "Mescid-i Aksa'ya",
+          "Kâbe'ye (Mescid-i Haram'a)",
+          "Safa Tepesi'ne",
+          "Uhud Dağı'na"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-jSoNTCntHQH4rLgTfTPV-9-3",
+        "question": "Bakara 143. ayette geçen 'أُمَّةً وَسَطًا' ifadesinin anlamı ve içerdiği tecvit kuralı nedir?",
+        "options": [
+          "Zengin ümmet — İzhar",
+          "Çok kalabalık — İklap",
+          "Dengeli ve adaletli ümmet — İdgam-ı Mealgunne",
+          "Gizli ümmet — Medd-i Lin"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-jSoNTCntHQH4rLgTfTPV-9-4",
+        "question": "Bakara 158. ayette Allah'ın şiarlarından sayılan ve hacda aralarında sa'y yapılan iki tepe hangisidir?",
+        "options": [
+          "Safa ve Merve (اَلصَّفَا وَالْمَرْوَةَ)",
+          "Hira ve Sevr",
+          "Uhud ve Nur",
+          "Tur ve Arafat"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "2. Tecvit Kurallarının Uygulanması",
-    "content": "<ul><li><strong>Tecvit Bilinci:</strong> Kur&#x27;an-ı Kerim&#x27;i doğru ve güzel okumak için tecvit kurallarına uyulmalıdır. Öğrenilen kurallar okunan ayetlerde tek tek tespit edilip uygulanır.</li><li><strong>İdgam Mealgunne Uygulaması:</strong> Ayetlerde geçen idgam mealgunne kuralı usulüne uygun şekilde seslendirilir. Ses genizde bir miktar tutularak harfin geçişi sağlanır.</li><li><strong>İdgam Bilagunne Uygulaması:</strong> İdgam bilagunne kuralı gereği bazı harfler ses tutulmadan okunur. Bu kural okuyuşa akıcılık ve uyum kazandırır.</li><li><strong>Usulüne Uygun Okuma:</strong> Kur&#x27;an-ı Kerim usulüne uygun olarak yüzünden seslendirilir. Okuma esnasında acele edilmeden harf sürelerine riayet edilir.</li><li><strong>Düzenli Pratik:</strong> Tecvit kurallarının pekişmesi için ayetler üzerinde düzenli okuma çalışmaları yapılır. Düzenli tekrar kişinin okuyuşunu güzelleştirir.</li></ul>"
+    "title": "2. Kıble Değişikliği ve Kâbe'ye Yöneliş (Bakara 144-151)",
+    "content": "<ul><li><strong>144. Ayet:</strong> <mark>فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ</mark> (Fe-velli vecheke şatra'l-mescidi'l-harâm) — Hicretten yaklaşık 16-17 ay sonra kıble Mescid-i Aksa'dan Kâbe'ye (Mescid-i Haram) çevrilmiştir.</li><li><strong>Tecvit Uygulaması:</strong> <mark>قُولُٓوا اٰمَنَّا</mark> (Medd-i Munfasıl), <mark>أُمَّةً وَسَطًا</mark> (İdgam-ı Mealgunne), <mark>مِنْ رَبِّكَ</mark> (İdgam-ı Bilâgunne).</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Bakara 143. ayette Müslümanların aşırılıklardan uzak [1] (أُمَّةً وَسَطًا) olduğu belirtilir.\n144. ayette ise 'Yüzünü [2] (اَلْمَسْجِدِ الْحَرَامِ) tarafına çevir' denilerek kıble birliği sağlanmıştır.\n153. ayette 'Şüphesiz Allah [3] (اَلصَّابِر۪ينَ) ile beraberdir' buyrularak zorluklara karşı güç verilir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "dengeli bir ümmet",
+        "hint": "Ümmeten vasatan"
+      },
+      {
+        "id": "2",
+        "targetWord": "Mescid-i Haram",
+        "hint": "Kâbe yönü"
+      },
+      {
+        "id": "3",
+        "targetWord": "sabredenlerle",
+        "hint": "es-Sâbirîn"
+      }
+    ],
+    "distractors": [
+      "Ninova",
+      "Safa"
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "3. Kıble Değişikliği ve Toplumsal Denge",
-    "content": "<ul><li><strong>Kıblenin Tayini:</strong> Müslümanların namazda Mescid-i Haram&#x27;a yönelmesi ayetlerle emredilmiştir. Bu durum toplumsal birliği ve ortak yönü pekiştirir.</li><li><strong>Orta Ümmet Olmak:</strong> Allah insanları dengeli ve adil bir toplum olması için orta ümmet kılmıştır. Müslümanlar hayatın her alanında ölçülü ve örnek bir duruş sergiler.</li><li><strong>Peygamberin Örnekliği:</strong> Hz. Muhammed insanlara Allah&#x27;ın ayetlerini okur ve onları eğitir. Peygamberin rehberliği inananların doğru yolu bulmasını sağlar.</li><li><strong>İmtihan Bilinci:</strong> İnsanlar hayat boyunca çeşitli zorluklar ve ibadetlerle sınanır. Sabırlı davrananlar bu imtihanları başarıyla atlatan kullar olur.</li></ul>"
+    "title": "3. Zikir, Sabır ve Safa-Merve Tepeleri (Bakara 152-163)",
+    "content": "<ul><li><strong>152-153. Ayetler:</strong> <mark>فَاذْكُرُون۪ي أَذْكُرْكُمْ وَاشْكُرُوا ل۪ي</mark> (Beni anın, şükredin) ve <mark>إِنَّ اللّٰهَ مَعَ الصَّابِر۪ينَ</mark> (Şüphesiz Allah sabredenlerle beraberdir).</li><li><strong>156 & 158. Ayetler:</strong> Zorlukta <mark>إِنَّا لِلّٰهِ وَإِنَّٓا إِلَيْهِ رَاجِعُونَ</mark> demek ve hac/umrede <mark>الصَّفَا وَالْمَرْوَةَ</mark> tepeleri arasında sa'y yapmak (<mark>مِنْ شَعَٓائِرِ اللّٰهِ</mark>) anlatılır.</li></ul>",
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "4. İbadetler, Safa ve Merve Tepeleri",
-    "content": "<ul><li><strong>Safa ve Merve&#x27;nin Önemi:</strong> Safa ile Merve tepeleri Allah&#x27;ın koyduğu nişanelerdendir. Bu alanlarda hac veya umre yapanların ibadet etmesinde herhangi bir sakınca yoktur.</li><li><strong>Sabır ve Namaz:</strong> İnananlar zorluklar karşısında sabır ve namazla Allah&#x27;tan yardım ister. Bu iki ibadet insanın ruhsal direncini artırır ve huzur verir.</li><li><strong>Gerçek İyilik:</strong> İyilik ve takva sahibi olmak Allah&#x27;ın emirlerine içtenlikle uymaktan geçer. İbadetler sadece Allah rızası gözetilerek yerine getirilir.</li><li><strong>Musibetlere Karşı Tutum:</strong> Başa gelen musibetler karşısında inananlar sabır gösterir. Zorluklar karşısında metanetli durmak müslümanın temel özelliğidir.</li></ul>"
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "yarisma",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-jSoNTCntHQH4rLgTfTPV-13-1",
+        "question": "Bakara 152. ayette yer alan 'فَاذْكُرُون۪ي أَذْكُرْكُمْ' ifadesinin anlamı nedir?",
+        "options": [
+          "Sabah namazını kılın.",
+          "Yolculuğa çıkın.",
+          "Sadece sessiz kalın.",
+          "Beni anın ki ben de sizi anayım."
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-jSoNTCntHQH4rLgTfTPV-13-2",
+        "question": "Zorluk ve musibet anında okunan Bakara 156. ayetteki 'إِنَّا لِلّٰهِ وَإِنَّٓا إِلَيْهِ رَاجِعُونَ' cümlesinde hangi med vardır?",
+        "options": [
+          "İdgam-ı Bilâgunne",
+          "Medd-i Lazım",
+          "Medd-i Munfasıl (وَإِنَّٓا إِلَيْهِ)",
+          "Medd-i Lin"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-jSoNTCntHQH4rLgTfTPV-13-3",
+        "question": "'إِنَّ اللّٰهَ مَعَ الصَّابِر۪ينَ' (Bakara 153) müjdesine göre Allah kimlerle beraberdir?",
+        "options": [
+          "İsraf edenlerle",
+          "Zalimlerle",
+          "Kibirlilerle",
+          "Sabredenlerle"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-jSoNTCntHQH4rLgTfTPV-13-4",
+        "question": "'شَعَٓائِرِ اللّٰهِ' (şeâirillâh) kelimesinde bulunan uzatma ve Lafzatullah kuralları hangileridir?",
+        "options": [
+          "Medd-i Lin + İklap",
+          "İzhar + Cezim",
+          "Medd-i Muttasıl (شَعَٓائِرِ) + İnce Lafzatullah (رِ اللّٰهِ)",
+          "Medd-i Tabii + Kalın Lafzatullah"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
   },
   {
     "type": "flashcard",
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Yüzünden Okuma",
-        "definition": "Kur'an-ı Kerim'i Mushaf'tan yani yazılı metne bakarak harflerin mahreçlerine ve kurallarına uygun şekilde sesli okumaktır."
+        "term": "وَكَذٰلِكَ جَعَلْنَاكُمْ أُمَّةً وَسَطًا (Bakara 143)",
+        "definition": "Ve kezâlike cealnâküm ümmetev-vesatâ — Sizi dengeli/örnek bir ümmet kıldık."
       },
       {
-        "term": "Mahreç",
-        "definition": "Kur'an harflerinin çıkış yerleri olup her harfin ağız, boğaz veya dudaktaki ilgili noktadan doğru telaffuz edilmesini sağlar."
+        "term": "فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ (Bakara 144)",
+        "definition": "Fe-velli vecheke şatra'l-mescidi'l-harâm — Yüzünü Mescid-i Haram (Kâbe) yönüne çevir!"
       },
       {
-        "term": "Tecvit",
-        "definition": "Kur'an-ı Kerim'i kurallarına uygun, ses tonunu ve harf özelliklerini gözeterek güzel ve doğru bir şekilde okuma ilmidir."
+        "term": "فَاذْكُرُون۪ي أَذْكُرْكُمْ وَاشْكُرُوا ل۪ي (Bakara 152)",
+        "definition": "Fe'zkürûnî ezkürküm ve'şkürû lî — Beni anın ki ben de sizi anayım, bana şükredin."
       },
       {
-        "term": "İdgam Mealgunne",
-        "definition": "Tenvin veya sakin nun harfinden sonra yə, nun, mim, vaw harflerinden biri geldiğinde sesi tizde bir miktar tutarak okumaktır."
+        "term": "إِنَّ اللّٰهَ مَعَ الصَّابِر۪ينَ (Bakara 153)",
+        "definition": "İnnallâhe mea's-sâbirîn — Şüphesiz Allah sabredenlerle beraberdir."
       },
       {
-        "term": "İdgam Bilagunne",
-        "definition": "Tenvin veya sakin nun harfinden sonra lam veya ra harfi geldiğinde sesi tutmadan ve idgam yaparak okuma kuralıdır."
+        "term": "إِنَّا لِلّٰهِ وَإِنَّٓا إِلَيْهِ رَاجِعُونَ (Bakara 156)",
+        "definition": "İnnâ lillâhi ve innâ ileyhi râci'ûn — Biz Allah'a aidiz ve O'na döneceğiz."
       },
       {
-        "term": "Kıble",
-        "definition": "Müslümanların namaz kılarken yöneldikleri yön olup Mekke şehrindeki Mescid-i Haram içinde bulunan Kabe'dir."
+        "term": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَٓائِرِ اللّٰهِ (Bakara 158)",
+        "definition": "İnne's-safâ ve'l-mervete min şeâirillâh — Safa ve Merve Allah'ın işaretlerindendir."
       },
       {
-        "term": "Şefaat",
-        "definition": "Ahirette peygamberlerin veya izin verilen kişilerin inananların bağışlanması için Allah katında aracı olmasıdır."
+        "term": "قُولُٓوا اٰمَنَّا بِاللّٰهِ (Bakara 136)",
+        "definition": "Kûlû âmennâ billâh — 'Biz Allah'a iman ettik' deyin (Bütün peygamberlere iman)."
       },
       {
-        "term": "Hac",
-        "definition": "İslam'ın şartlarından biri olup belirlenen vakitte Mescid-i Haram'daki kutsal mekanların usulüne uygun olarak ziyaret edilmesidir."
-      },
-      {
-        "term": "Safa ve Merve",
-        "definition": "Mekke'de Mescid-i Haram'ın yanında bulunan ve hac ile umre ibadetinde sa'y yapılan iki kutsal tepedir."
-      },
-      {
-        "term": "Şifa ve Rahmet",
-        "definition": "Kur'an-ı Kerim'in inananların kalplerine huzur vermesi, manevi hastalıklarını iyileştirmesi ve ilahi merhamet sunmasıdır."
-      },
-      {
-        "term": "Sabır",
-        "definition": "İnsanın zorluklar, musibetler ve ibadetler karşısında direnç göstermesi, acele etmeden Allah'a güvenerek sebat etmesidir."
+        "term": "مِنْ رَبِّكَ (Bakara 147) — İdgam-ı Bilâgunne",
+        "definition": "Mir-rabbike — Sakin nun sonrası ر geldiği için gunnesiz katılır."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "correctAnswer": "KIBLE",
-        "scrambledWord": "IELKB",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kıble\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Mescid-i Haram yönü): \"KIBLE\"",
+        "scrambledWord": "BLEKI",
+        "correctAnswer": "KIBLE"
       },
       {
-        "correctAnswer": "MAHREÇ",
-        "scrambledWord": "HAÇEMR",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mahreç\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (أُمَّةً وَسَطًا): \"ORTA ÜMMET\"",
+        "scrambledWord": "RATO TMEMÜ",
+        "correctAnswer": "ORTA ÜMMET"
       },
       {
-        "correctAnswer": "SABIR",
-        "scrambledWord": "RABIS",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sabır\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (فَاذْكُرُون۪ي): \"ZİKİR\"",
+        "scrambledWord": "ZKİİR",
+        "correctAnswer": "ZİKİR"
       },
       {
-        "correctAnswer": "TECVIT",
-        "scrambledWord": "IVETCT",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tecvit\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (وَاشْكُرُوا ل۪ي): \"ŞÜKÜR\"",
+        "scrambledWord": "KÜRÜŞ",
+        "correctAnswer": "ŞÜKÜR"
       },
       {
-        "correctAnswer": "ŞEFAAT",
-        "scrambledWord": "TŞAAFE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şefaat\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (مَعَ الصَّابِر۪ينَ): \"SABIR\"",
+        "scrambledWord": "SABRI",
+        "correctAnswer": "SABIR"
       },
       {
-        "correctAnswer": "SAFA VE MERVE",
-        "scrambledWord": "MAREVVF SAEE ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Safa ve Merve\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Sa'y tepeleri): \"SAFA MERVE\"",
+        "scrambledWord": "FSAA ERVME",
+        "correctAnswer": "SAFA MERVE"
       },
       {
-        "correctAnswer": "YÜZÜNDEN OKUMA",
-        "scrambledWord": "OAEUÜZÜKMDNNY ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Yüzünden Okuma\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (إِنَّا لِلّٰهِ وَإِنَّٓا إِلَيْهِ رَاجِعُونَ): \"İSTİRCÂ\"",
+        "scrambledWord": "İSÂTİCR",
+        "correctAnswer": "İSTİRCÂ"
       },
       {
-        "correctAnswer": "İDGAM BILAGUNNE",
-        "scrambledWord": "NMDGLBNGİI AAUE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İdgam Bilagunne\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Mushaf'tan sesli okuma): \"KIRAAT\"",
+        "scrambledWord": "ATIRKA",
+        "correctAnswer": "KIRAAT"
       }
-    ]
-  },
-  {
-    "type": "categoryTable",
-    "isPublished": true,
-    "title": "2. Bakara Suresinin 135-163. Ayetleri - Sınıflandırma Tablosu",
-    "tableTitle": "2. Bakara Suresinin 135-163. Ayetleri Kavram ve Bilgi Tablosu",
-    "description": "Bakara Suresi 135-163. ayetlerinin yüzünden okunması, tecvit kuralları ve ana tematik mesajları.",
-    "categories": [
-      {
-        "name": "1. Bakara Suresi 135-163. Ayetlerinin Okunması ve Hazırlık",
-        "badge": "Kur'an okumaya başlarken dikkat edilecek teme",
-        "color": "emerald",
-        "items": [
-          "Abdest Almak: Kur'an-ı Kerim'i yüzünden okumaya başlarken abdestli olmaya özen gösterilmelidir. Bu durum okunan kelimelere verilen önemi ve saygıyı gösterir.",
-          "Euzübesmele Çekmek: Okumaya her zaman euzübesmele çekilerek başlanır. Bu uygulama şeytandan Allah'a sığınma ve doğru niyetle yola çıkma amacı taşır."
-        ]
-      },
-      {
-        "name": "2. Tecvit Kurallarının Uygulanması",
-        "badge": "Bakara Suresi ayetlerinde geçen temel tecvit ",
-        "color": "amber",
-        "items": [
-          "Tecvit Bilinci: Kur'an-ı Kerim'i doğru ve güzel okumak için tecvit kurallarına uyulmalıdır. Öğrenilen kurallar okunan ayetlerde tek tek tespit edilip uygulanır.",
-          "İdgam Mealgunne Uygulaması: Ayetlerde geçen idgam mealgunne kuralı usulüne uygun şekilde seslendirilir. Ses genizde bir miktar tutularak harfin geçişi sağlanır."
-        ]
-      },
-      {
-        "name": "3. Kıble Değişikliği ve Toplumsal Denge",
-        "badge": "Müslümanların yöneldiği kıblenin Mescid-i Har",
-        "color": "indigo",
-        "items": [
-          "Kıblenin Tayini: Müslümanların namazda Mescid-i Haram'a yönelmesi ayetlerle emredilmiştir. Bu durum toplumsal birliği ve ortak yönü pekiştirir.",
-          "Orta Ümmet Olmak: Allah insanları dengeli ve adil bir toplum olması için orta ümmet kılmıştır. Müslümanlar hayatın her alanında ölçülü ve örnek bir duruş sergiler."
-        ]
-      }
-    ]
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Safa ve Merve hac ve umrede sa'y yapılan tepelerdir",
-    "scrambledSentence": "tepelerdir sa'y hac Safa umrede ve Merve ve yapılan"
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "Sabır ve namaz zorluklara karşı direnç verir",
-    "scrambledSentence": "namaz verir ve zorluklara direnç Sabır karşı"
-  },
-  {
-    "type": "trueFalseList",
-    "isPublished": true,
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
-    "questions": [
-      {
-        "statement": "Yüzünden okuma, Mushaf'a bakarak yapılan okumadır.",
-        "isTrue": true
-      },
-      {
-        "statement": "Mahreç, tecvit kurallarının tamamıdır.",
-        "isTrue": false
-      },
-      {
-        "statement": "Kıble, Mescid-i Haram içinde bulunan Kâbe'dir.",
-        "isTrue": true
-      },
-      {
-        "statement": "Safa ve Merve tepeleri hac ve umrede sa'y yapılan yerlerdir.",
-        "isTrue": true
-      }
-    ]
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 1",
-    "question": "Kur'an-ı Kerim'i Mushaf'a bakarak sesli okumaya ne denir?",
-    "options": [
-      "Yüzünden okuma",
-      "Ezberden okuma",
-      "Tilavet",
-      "Tecvit"
     ],
-    "correctAnswer": "Yüzünden okuma"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 2",
-    "question": "Kur'an harflerinin çıkış yerlerine ne denir?",
-    "options": [
-      "Mahreç",
-      "Tecvit",
-      "Kıble",
-      "Şefaat"
-    ],
-    "correctAnswer": "Mahreç"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 3",
-    "question": "Tenvin veya sakin nundan sonra lam ya da ra harfi gelirse hangi kural oluşur?",
-    "options": [
-      "İdgam bilagunne",
-      "İdgam mealgunne",
-      "İzhar",
-      "İklap"
-    ],
-    "correctAnswer": "İdgam bilagunne"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Kur'an-ı Kerim'i Mushaf'a bakarak okumaya ___ denir.",
-    "options": [
-      "yüzünden okuma",
-      "ezberden okuma",
-      "tecvit",
-      "tilavet"
-    ],
-    "correctAnswer": "yüzünden okuma"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Harflerin çıkış yerlerine ___ denir.",
-    "options": [
-      "mahreç",
-      "tecvit",
-      "kıble",
-      "şefaat"
-    ],
-    "correctAnswer": "mahreç"
+    "isPublished": true
   },
   {
     "type": "notebookNote",
-    "isPublished": true,
     "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
-    "noteTitle": "2. Bakara Suresinin 135-163. Ayetleri - Önemli Ders Notları & Anahtar Kavramlar",
-    "suggestedMinutes": 6,
+    "noteTitle": "2. Bakara Suresinin 135-163. Ayetleri - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "[BAŞLIK] OKUMA VE TECVIT KURALLARI",
-      "1. Kur'an-ı Kerim euzübesmele çekilerek ve abdestli bir şekilde okunur.",
-      "2. Harflerin mahreçlerine dikkat edilerek doğru telaffuz sağlanır.",
-      "3. İdgam mealgunne ve idgam bilagunne kuralları yerinde uygulanır.",
-      "[BAŞLIK] AYETLERIN TEMEL MESAJLARI",
-      "4. Müslümanlar hayatın zorlukları karşısında sabır ve namazla direncini artırır.",
-      "5. Safa ve Merve tepeleri hac ve umre ibadetinin önemli mekanlarındandır.",
-      "6. Kıblenin Mescid-i Haram olarak belirlenmesi toplumsal yön birliği sağlar.",
-      "[BAŞLIK] TOPLUMSAL VE AHLAKI SORUMLULUKLAR",
-      "7. Müslümanlar Allah'ın emirlerine uyarak orta ümmet bilinciyle hareket eder.",
-      "8. Başa gelen musibetler karşısında sabır gösterip Allah'a yönelmek gerekir."
+      "Bakara 143: Müslümanlar aşırılıktan uzak, adaletli ve dengeli bir ümmettir (أُمَّةً وَسَطًا — İdgam-ı Mealgunne).",
+      "Bakara 144: Kıblemiz Mescid-i Aksa'dan Mescid-i Haram'a (Kâbe) çevrilmiştir (فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ).",
+      "Bakara 152-153: Allah'ı zikredip şükretmek ve sabır-namazla Allah'ın yardımını dilemek (إِنَّ اللّٰهَ مَعَ الصَّابِر۪ينَ) emredilir.",
+      "Bakara 156'da istircâ (إِنَّا لِلّٰهِ وَإِنَّٓا إِلَيْهِ رَاجِعُونَ), 158'de ise Safa-Merve ibadeti anlatılır."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Yüzünden Okuma",
-        "definition": "Kur'an-ı Kerim'i Mushaf'tan yani yazılı metne bakarak harflerin mahreçlerine ve kurallarına uygun şekilde sesli okumaktır."
+        "concept": "Kıraat / Yüzünden Okuma",
+        "definition": "Mushaf'a bakarak sesli ve tecvit kurallarına uygun şekilde tertil ile okumaktır."
       },
       {
-        "concept": "Mahreç",
-        "definition": "Kur'an harflerinin çıkış yerleri olup her harfin ağız, boğaz veya dudaktaki ilgili noktadan doğru telaffuz edilmesini sağlar."
+        "concept": "Bakara 136 (Peygamberlere İman)",
+        "definition": "قُولُٓوا اٰمَنَّا بِاللّٰهِ — Müslümanlar bütün peygamberlere ayrım yapmadan inanırlar."
       },
       {
-        "concept": "Tecvit",
-        "definition": "Kur'an-ı Kerim'i kurallarına uygun, ses tonunu ve harf özelliklerini gözeterek güzel ve doğru bir şekilde okuma ilmidir."
+        "concept": "Bakara 143 (اُمَّةً وَسَطًا)",
+        "definition": "وَكَذٰلِكَ جَعَلْنَاكُمْ أُمَّةً وَسَطًا — Sizi dengeli, adaletli ve örnek bir ümmet kıldık (tenvin + و = Mealgunne)."
       },
       {
-        "concept": "İdgam Mealgunne",
-        "definition": "Tenvin veya sakin nun harfinden sonra yə, nun, mim, vaw harflerinden biri geldiğinde sesi tizde bir miktar tutarak okumaktır."
+        "concept": "Bakara 144 (Kıble Değişimi)",
+        "definition": "فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ — Yüzünü Mescid-i Haram (Kâbe) yönüne çevir!"
       },
       {
-        "concept": "İdgam Bilagunne",
-        "definition": "Tenvin veya sakin nun harfinden sonra lam veya ra harfi geldiğinde sesi tutmadan ve idgam yaparak okuma kuralıdır."
+        "concept": "Bakara 152 (Zikir ve Şükür)",
+        "definition": "فَاذْكُرُون۪ي أَذْكُرْكُمْ وَاشْكُرُوا ل۪ي وَلَا تَكْفُرُونِ — Beni anın ki ben de sizi anayım; şükredin!"
       },
       {
-        "concept": "Kıble",
-        "definition": "Müslümanların namaz kılarken yöneldikleri yön olup Mekke şehrindeki Mescid-i Haram içinde bulunan Kabe'dir."
+        "concept": "Bakara 153 (Sabır ve Namaz)",
+        "definition": "إِنَّ اللّٰهَ مَعَ الصَّابِر۪ينَ — Allah sabredenlerle beraberdir."
       },
       {
-        "concept": "Şefaat",
-        "definition": "Ahirette peygamberlerin veya izin verilen kişilerin inananların bağışlanması için Allah katında aracı olmasıdır."
+        "concept": "Bakara 156 (İstircâ)",
+        "definition": "إِنَّا لِلّٰهِ وَإِنَّٓا إِلَيْهِ رَاجِعُونَ — Musibet anında 'Biz Allah'a aidiz ve O'na döneceğiz' demek."
       },
       {
-        "concept": "Hac",
-        "definition": "İslam'ın şartlarından biri olup belirlenen vakitte Mescid-i Haram'daki kutsal mekanların usulüne uygun olarak ziyaret edilmesidir."
-      },
-      {
-        "concept": "Safa ve Merve",
-        "definition": "Mekke'de Mescid-i Haram'ın yanında bulunan ve hac ile umre ibadetinde sa'y yapılan iki kutsal tepedir."
-      },
-      {
-        "concept": "Şifa ve Rahmet",
-        "definition": "Kur'an-ı Kerim'in inananların kalplerine huzur vermesi, manevi hastalıklarını iyileştirmesi ve ilahi merhamet sunmasıdır."
-      },
-      {
-        "concept": "Sabır",
-        "definition": "İnsanın zorluklar, musibetler ve ibadetler karşısında direnç göstermesi, acele etmeden Allah'a güvenerek sebat etmesidir."
+        "concept": "Bakara 158 (Safa ve Merve)",
+        "definition": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَٓائِرِ اللّٰهِ — Safa ve Merve Allah'ın şiarlarındandır (Sa'y ibadeti)."
       }
-    ]
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "💡 Anahtar Çıkarımlar & İpuçları",
-    "content": "<ul><li><strong>Abdest ve Kur&#x27;an Okuma:</strong> Kur&#x27;an-ı Kerim&#x27;i yüzünden okurken abdestli olmaya özen göstermek hem edep hem de kitaba duyulan saygının gereğidir.</li><li><strong>Tecvit ve Mahreç Ayrımı:</strong> Harflerin çıkış yeri olan mahreç ile kurallı okuyuşu sağlayan tecvit birbirinden farklı ama birbirini tamamlayan unsurlardır.</li><li><strong>Sabır ve Namaz Dengesi:</strong> Zorluklar karşısında acele etmek yerine sabretmek ve namazla destek aramak ayetlerde sıkça vurgulanan temel ilkedir.</li><li><strong>Kıble Yönü Birliği:</strong> Müslümanların ibadette Mescid-i Haram&#x27;a yönelmesi dünyadaki tüm inananlar arasında güçlü bir birlik ve beraberlik bağı kurar.</li></ul>"
+    "type": "categoryTable",
+    "title": "📊 Bakara Suresinin 135-163. Ayetleri - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "Bakara 135-163. Ayetler — Mesajlar ve Arapça Tecvit Örnekleri",
+    "description": "Ayetlerin içerikleri ve öne çıkan tecvit uygulamaları:",
+    "categories": [
+      {
+        "name": "Orta Ümmet & Kıble",
+        "badge": "143-144. Ayetler",
+        "color": "emerald",
+        "items": [
+          "143: أُمَّةً وَسَطًا (Mealgunne)",
+          "144: فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ",
+          "147: مِنْ رَبِّكَ (Bilâgunne)"
+        ]
+      },
+      {
+        "name": "Zikir, Şükür & Sabır",
+        "badge": "152-156. Ayetler",
+        "color": "amber",
+        "items": [
+          "152: فَاذْكُرُون۪ي أَذْكُرْكُمْ وَاشْكُرُوا ل۪ي",
+          "153: إِنَّ اللّٰهَ مَعَ الصَّابِر۪ينَ",
+          "156: إِنَّا لِلّٰهِ وَإِنَّٓا إِلَيْهِ رَاجِعُونَ (Munfasıl)"
+        ]
+      },
+      {
+        "name": "Safa-Merve & Okuma",
+        "badge": "158. Ayet",
+        "color": "indigo",
+        "items": [
+          "158: إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَٓائِرِ اللّٰهِ",
+          "Tecvit: شَعَٓائِرِ (Muttasıl) • اللّٰهِ (İnce Lafzatullah)"
+        ]
+      }
+    ],
+    "isPublished": true
   },
   {
-    "type": "activityLink",
-    "isPublished": true,
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "unitId": "KrENViMJXNS0NcEGA9NA",
-    "topicId": "jSoNTCntHQH4rLgTfTPV"
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Bakara suresinin yüz kırk dördüncü ayetiyle kıblemiz Kâbe olmuştur.",
+    "scrambledSentence": "yüz Bakara Kâbe ayetiyle kıblemiz olmuştur. suresinin kırk dördüncü",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Müslümanlar zorluklarla karşılaştıklarında sabır ve namazla Allah'a sığınırlar.",
+    "scrambledSentence": "ve sığınırlar. namazla sabır Allah'a Müslümanlar karşılaştıklarında zorluklarla",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Safa ve Merve tepeleri hac ve umre ibadetinin sembollerindendir.",
+    "scrambledSentence": "Safa ve umre tepeleri ibadetinin sembollerindendir. hac Merve ve",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Bakara 144. ayet ile Müslümanların kıblesi Mescid-i Aksa'dan Mescid-i Haram'a (Kâbe) çevrilmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Bakara 152. ayette insanlara sadece korku içinde olmaları, şükretmemeleri emredilmiştir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "'وَإِنَّٓا إِلَيْهِ رَاجِعُونَ' ifadesindeki 'وَإِنَّٓا إِلَيْهِ' kısmında Medd-i Munfasıl vardır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdaki ayetlerden hangisi musibet anında okunan 'Biz Allah'a aidiz ve O'na döneceğiz' anlamındaki ayettir?",
+    "options": [
+      "إِنَّا لِلّٰهِ وَإِنَّٓا إِلَيْهِ رَاجِعُونَ",
+      "أُمَّةً وَسَطًا",
+      "شَطْرَ الْمَسْجِدِ الْحَرَامِ",
+      "فَاذْكُرُون۪ي أَذْكُرْكُمْ"
+    ],
+    "correctAnswer": "إِنَّا لِلّٰهِ وَإِنَّٓا إِلَيْهِ رَاجِعُونَ",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "'فَاذْكُرُون۪ي أَذْكُرْكُمْ' (Bakara 152) ayetindeki 'فَاذْكُرُون۪ي' kelimesinde hangi peltek harf vardır?",
+    "options": [
+      "ث",
+      "ذ (فَاذْكُرُون۪ي)",
+      "ظ",
+      "ز"
+    ],
+    "correctAnswer": "ذ (فَاذْكُرُون۪ي)",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Bakara 143. ayette Müslümanların dengeli ve adaletli oluşunu ifade eden Arapça tamlama hangisidir?",
+    "options": [
+      "أُمَّةً وَسَطًا",
+      "شَعَٓائِرِ اللّٰهِ",
+      "المَسْجِدِ الْحَرَامِ",
+      "الصَّابِر۪ينَ"
+    ],
+    "correctAnswer": "أُمَّةً وَسَطًا",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Bakara 144. ayet ile namazda yüzümüzü döneceğimiz yeni kıble ___ (Kâbe) olmuştur.",
+    "options": [
+      "Mescid-i Haram",
+      "Mescid-i Aksa",
+      "Mescid-i Kuba",
+      "Tur Dağı"
+    ],
+    "correctAnswer": "Mescid-i Haram",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Bakara 153. ayette Allah'ın beraber olduğu belirtilen kimseler 'إِنَّ اللّٰهَ مَعَ ___' (sabredenler)dir.",
+    "options": [
+      "الصَّابِر۪ينَ (es-sâbirîn)",
+      "اَلْكَافِر۪ينَ",
+      "اَلْمُنَافِق۪ينَ",
+      "اَلظَّالِم۪ينَ"
+    ],
+    "correctAnswer": "الصَّابِر۪ينَ (es-sâbirîn)",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Bakara 158. ayette hac ve umrede aralarında sa'y yapılan tepeler ___ ve Merve'dir.",
+    "options": [
+      "Safa",
+      "Hira",
+      "Sevr",
+      "Arafat"
+    ],
+    "correctAnswer": "Safa",
+    "isPublished": true
   }
 ]

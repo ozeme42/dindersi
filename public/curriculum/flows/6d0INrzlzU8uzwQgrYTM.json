@@ -1,480 +1,535 @@
 [
   {
     "type": "hookQuestion",
-    "isPublished": true,
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "Geçmiş peygamberlerin hayatlarından çıkaracağımız dersler bize nasıl rehberlik eder?",
-    "thoughtStarter": "Hz. Davud, Hz. Süleyman ve İbrahim Suresi'ndeki mesajları kendi hayatınızla ilişkilendirin."
+    "question": "Hz. Davud, Hz. Süleyman ve İbrahim Suresi'ndeki dualar ile 'اَلتَّوْح۪يدُ' (Tevhit) ve 'اَلْإِطَاعَةُ' (İtaat) kavramları günlük hayatımıza nasıl yön verir?",
+    "thoughtStarter": "Hz. Davud ve Hz. Süleyman'ın hayatını, İbrahim Suresi 40-41 ve İsrâ 23 ayetlerini, Din-İman-Tevhit-İtaat kavramlarını Arapça örneklerle inceleyelim.",
+    "isPublished": true
   },
   {
     "type": "objectiveList",
-    "isPublished": true,
     "title": "🎯 Öğrenme Hedefleri",
     "items": [
-      "1. Hükümdar Peygamberler: Hz. Davud ve Hz. Süleyman konusunu açıklayabileceksiniz.",
-      "2. Sureleri Tanıyorum: İbrahim Suresi konusunu açıklayabileceksiniz.",
-      "3. Kur'an'dan Dualar: Anne Babaya Vefa konusunu açıklayabileceksiniz.",
-      "4. Temel Kur'an Kavramları: Din ve İman konusunu açıklayabileceksiniz.",
-      "5. Temel Kur'an Kavramları: Tevhit ve İtaat konusunu açıklayabileceksiniz.",
-      "Konuyla ilgili temel kavramları ve kuralları günlük Kur'an okumamıza uygulayabileceksiniz."
-    ]
+      "Hz. Davud ve Hz. Süleyman kıssalarından çalışma, şükür ve tevazu ilkelerini çıkarabileceksiniz.",
+      "İbrahim Suresi'nin mesajlarını ve Kur'an'dan dua örneklerini (رَبِّ اجْعَلْن۪ي مُق۪يمَ الصَّلٰوةِ • رَبَّنَا اغْفِرْ ل۪ي وَلِوَالِدَيَّ) Arapça metinleriyle okuyabileceksiniz.",
+      "Din (اَلدّ۪ينُ), İman (اَلْإ۪يمَانُ), Tevhit (اَلتَّوْح۪يدُ) ve İtaat (اَلْإِطَاعَةُ) kavramlarını Kur'an ayetleriyle açıklayabileceksiniz."
+    ],
+    "isPublished": true
   },
   {
     "type": "conceptExplanation",
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Tabut (Kutsal Sandık)",
-        "definition": "İçinde Hz. Musa'nın asası ile Tevrat levhalarının bulunduğu, İsrailoğulları için huzur ve sükûnet kaynağı olan mukaddes sandıktır."
+        "concept": "Hz. Davud (دَاوُدُ عَلَيْهِ السَّلَامُ)",
+        "definition": "Zebur verilen peygamber-hükümdar; demiri işleyip zırh yaparak alnının teriyle geçinmiştir."
       },
       {
-        "concept": "Liyakat",
-        "definition": "Bir görevin zenginlik veya soy üstünlüğüne göre değil; bilgi, ahlak ve yeterlilik sahibi kişilere verilmesi ilkesidir."
+        "concept": "Hz. Süleyman (سُلَيْمَانُ عَلَيْهِ السَّلَامُ)",
+        "definition": "Neml 19: Kendisine verilen büyük nimetler karşısında هٰذَا مِنْ فَضْلِ رَبّ۪ي ('Bu Rabbimin lütfudur') demiştir."
       },
       {
-        "concept": "Zebur",
-        "definition": "Yüce Allah tarafından dört büyük ilahi kitaptan biri olarak Hz. Davud'a indirilen kutsal kitaptır."
+        "concept": "İbrahim Suresi (سُورَةُ إِبْرَاه۪يمَ)",
+        "definition": "14. sure, 52 ayet; insanları karanlıklardan nura çıkarma ve Hz. İbrahim'in dualarını içerir."
       },
       {
-        "concept": "Davud Orucu",
-        "definition": "Yılın yarısını ibadet bilinciyle geçirmek üzere bir gün oruç tutup bir gün tutmama esasına dayanan sünnettir."
+        "concept": "Anne-Babaya Vefa (İsrâ 23-24)",
+        "definition": "رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَان۪ي صَغ۪يرًا — Rabbim! Küçükken beni büyüttükleri gibi onlara merhamet et!"
       },
       {
-        "concept": "Hüdhüd",
-        "definition": "Hz. Süleyman'ın ordusunda su kaynaklarını tespit eden ve Sebe ülkesinden tevhit çağrısına vesile olan haberleri getiren rehber kuştur."
+        "concept": "اَلدّ۪ينُ (Din)",
+        "definition": "إِنَّ الدّ۪ينَ عِنْدَ اللّٰهِ الْإِسْلَامُ (Âl-i İmran 19) — Allah katında hak din İslam'dır."
       },
       {
-        "concept": "İstişare",
-        "definition": "Önemli kararlar alırken toplumun ve ehil kişilerin fikirlerine başvurarak ortak akılla hareket etme yöntemidir."
+        "concept": "اَلْإ۪يمَانُ (İman)",
+        "definition": "اٰمَنَ الرَّسُولُ بِمَٓا أُنْزِلَ إِلَيْهِ مِنْ رَبِّه۪ (Bakara 285) — Allah'a, meleklere, kitaplara, peygamberlere gönülden inanmak."
       },
       {
-        "concept": "Huruf-ı Mukattaa",
-        "definition": "Kur'an-ı Kerim'de yirmi dokuz surenin başında yer alan, anlamı derin ve dikkat çekici kesik harflerdir."
+        "concept": "اَلتَّوْح۪يدُ (Tevhit)",
+        "definition": "لَٓا إِلٰهَ إِلَّا اللّٰهُ — Allah'ın zatında, sıfatlarında ve ibadette bir ve tek olmasıdır."
       },
       {
-        "concept": "Firavun",
-        "definition": "Eski Mısır krallarına verilen ve Kur'an'da ilahlık iddiasında bulunup halkını ezen zalim yöneticiyi simgeleyen unvandır."
-      },
-      {
-        "concept": "Şükür",
-        "definition": "Kulun kendisine bağışlanan sayısız nimetlerin gerçek sahibinin Yüce Allah olduğunu bilip bunu söz ve amelleriyle göstermesidir."
-      },
-      {
-        "concept": "Dua",
-        "definition": "İnsanın kendi acziyetini anlayarak Yüce Allah'ın sonsuz kudretine sığınması, O'na yalvarması ve O'ndan yardım dilemesidir."
-      },
-      {
-        "concept": "Din",
-        "definition": "Yüce Allah'ın insanları hem dünyada hem de ahirette mutlak huzura ulaştırmak amacıyla peygamberleri vasıtasıyla bildirdiği ilahi kanunlar bütünüdür."
-      },
-      {
-        "concept": "İman",
-        "definition": "Yüce Allah'ın varlığına, birliğine ve peygamberimizin getirdiği bütün ilahi esaslara yürekten inanıp bunları tereddütsüz onaylamaktır."
-      },
-      {
-        "concept": "Tevhit",
-        "definition": "Yüce Allah'ı zatında, sıfatlarında ve fiillerinde bir ve tek kabul ederek O'na hiçbir varlığı ortak koşmamaktır."
-      },
-      {
-        "concept": "Şirk",
-        "definition": "Sadece Yüce Allah'a ait olan ilahlık vasıflarını başka varlıklara yakıştırarak O'na denk ortaklar edinmektir."
-      },
-      {
-        "concept": "İtaat",
-        "definition": "Yüce Allah'ın, peygamberinin ve yöneticilerin meşru isteklerine gönülden boyun eğip ilahi sınırlara titizlikle uymaktır."
+        "concept": "اَلْإِطَاعَةُ (İtaat)",
+        "definition": "أَط۪يعُوا اللّٰهَ وَأَط۪يعُوا الرَّسُولَ (Nisa 59) — Sevgi ve bilinçle Allah'a ve Peygamber'e uymaktır."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "activityLink",
-    "isPublished": true,
     "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
     "activityType": "/oyunlar/kelime-avi/oyun",
     "courseId": "gpq2vTVj1bGDx7rcFJaY",
     "unitId": "msqJYw3ckVTRyYuf9ss5",
-    "topicId": "6d0INrzlzU8uzwQgrYTM"
+    "topicId": "6d0INrzlzU8uzwQgrYTM",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Hz. Davud emek ve adaleti Hz. Süleyman ise nimete karşı şükür ve tevazuyu öğretir.",
+    "scrambledSentence": "Hz. Süleyman ve nimete ise karşı adaleti ve öğretir. emek Hz. Davud şükür tevazuyu",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. Kur'an'ın Mesajını Anlıyorum - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Hükümdar Peygamberler: Hz. Davud ve Hz. Süleyman"
+      },
+      {
+        "number": 2,
+        "title": "2. İbrahim Suresi ve Anne-Babaya Vefa Duaları"
+      },
+      {
+        "number": 3,
+        "title": "3. Temel Kur'an Kavramları: Din, İman, Tevhit ve İtaat"
+      }
+    ],
+    "isPublished": true
   },
   {
     "type": "content",
-    "isPublished": true,
     "title": "1. Hükümdar Peygamberler: Hz. Davud ve Hz. Süleyman",
-    "content": "<ul><li><strong>Talut&#x27;un İmtihanı ve Hz. Davud:</strong> İsrailoğulları Amâlika ordusunun baskısına uğrayınca Allah Talut&#x27;u hükümdar seçmiştir. Talut nehir imtihanıyla ordusunun disiplinini sınamış, genç yaştaki Hz. Davud ise sapanıyla dev cüsseli Calut&#x27;u yenerek zafer kazanmıştır.</li><li><strong>Hz. Davud&#x27;un Özellikleri ve Zebur:</strong> Hz. Davud hem peygamberlik hem de hükümdarlık görevini birlikte yürüten ilk nebidir. Kendisine kutsal kitap Zebur verilmiş; demiri bükerek zırh yapma mucizesi bağışlanmış ve etkileyici güzel sesiyle dağlar ve kuşlar zikrine eşlik etmiştir.</li><li><strong>Alın Teri ve Davud Orucu:</strong> Hükümdar olmasına rağmen devlet bütçesinden tek kuruş almamış, geçimini demircilik yaparak kendi el emeğiyle karşılamıştır. Yılın yarısını bir gün oruç tutup bir gün dinlenerek geçirmiş ve ibadette dengeye örnek olmuştur.</li><li><strong>Hz. Süleyman&#x27;ın İlmi ve Saltanatı:</strong> Ekin tarlası meselesinde küçük yaşta ortaya koyduğu derin adalet kavrayışıyla babasının takdirini kazanmıştır. Kendisine kuşların dili, rüzgârın ve cinlerin kontrolü lütfedilmiş, Kudüs&#x27;teki Beytülmakdis&#x27;i yedi yılda inşa ettirmiştir.</li><li><strong>Sebe Melikesi Belkıs ve Tevhit:</strong> Hüdhüd adlı kuşun güneşe tapan Sebe halkından haber getirmesi üzerine Hz. Süleyman Belkıs&#x27;ı tevhide çağırmıştır. Camdan inşa edilen kristal saray karşısında hayran kalan Melike Belkıs cehaletini anlayarak Müslüman olmuştur.</li><li><strong>Vefatı ve Gayb Bilgisi:</strong> Hz. Süleyman mabedin yapımı tamamlanırken dayandığı asası üzerinde vefat etmiş, cinler bunu bir ağaç kurdunun asayı kemirmesiyle anlamıştır. Bu hadise cinlerin ve yaratılmışların gaybı asla bilemeyeceğini apaçık ispatlamıştır.</li></ul>"
+    "content": "<ul><li><strong>Hz. Davud (<mark>دَاوُدُ</mark>):</strong> Kendisine <mark>اَلزَّبُورُ</mark> verilmiş, demiri yumuşatma mucizesi (<mark>وَأَلَنَّا لَهُ الْحَد۪يدَ</mark> — Sebe 10) bahşedilmiştir. Hükümdar olmasına rağmen kendi el emeğiyle zırh yapıp satarak geçinmiştir.</li><li><strong>Hz. Süleyman (<mark>سُلَيْمَانُ</mark>):</strong> Karıncaların sözünü duyup gülümsemiş, verilen ilim ve mülkü görünce <mark>هٰذَا مِنْ فَضْلِ رَبّ۪ي</mark> ('Bu Rabbimin lütfudur' — Neml 40) ve <mark>رَبِّ أَوْزِعْن۪ي أَنْ أَشْكُرَ نِعْمَتَكَ</mark> (Neml 19) demiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-6d0INrzlzU8uzwQgrYTM-9-1",
+        "question": "Hz. Davud (a.s.) ile ilgili aşağıdaki ifadelerden hangisi Sebe Suresi 10. ayete uygundur?",
+        "options": [
+          "Ona demir yumuşatılmış ve zırh yapımını bilmiştir",
+          "Sadece balıkçılık yapmıştır",
+          "Kâbe'nin temellerini yükseltmiştir",
+          "Ninova halkına gitmiştir"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-6d0INrzlzU8uzwQgrYTM-9-2",
+        "question": "Hz. Süleyman kendisine verilen nimetleri görünce hangi sözle Allah'a şükretmiştir?",
+        "options": [
+          "Artık dua etmeye gerek yok",
+          "Ben kendim kazandım",
+          "هٰذَا مِنْ فَضْلِ رَبّ۪ي (Bu Rabbimin lütfudur)",
+          "Kimse bana yetişemez"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-6d0INrzlzU8uzwQgrYTM-9-3",
+        "question": "İsrâ 24. ayette anne-babamız için öğütlenen 'رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَان۪ي صَغ۪يرًا' duası ne demektir?",
+        "options": [
+          "Beni arkadaşlarımla buluştur",
+          "Onlara bol mal ver",
+          "Yolculuklarını kolaylaştır",
+          "Rabbim! Küçükken beni yetiştirdikleri gibi onlara merhamet et"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-6d0INrzlzU8uzwQgrYTM-9-4",
+        "question": "Nisa 59. ayetteki 'أَط۪يعُوا اللّٰهَ وَأَط۪يعُوا الرَّسُولَ' emri hangi temel kavramla ilgilidir?",
+        "options": [
+          "Tenvin",
+          "Cezim",
+          "İtaat (اَلْإِطَاعَةُ)",
+          "Zelle"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "2. Sureleri Tanıyorum: İbrahim Suresi",
-    "content": "<ul><li><strong>Surenin Kimliği ve Ana Teması:</strong> Mekke döneminde inen elli iki ayetli bu sure adını Hz. İbrahim&#x27;in ailesi ve Mekke için yaptığı dualardan alır. İlk ayetinde vahyin insanlığı küfrün karanlıklarından imanın aydınlığına çıkarmak için gönderildiği açıkça bildirilir.</li><li><strong>Vahyin Evrensel Dili:</strong> Yüce Allah peygamberlerini kendi kavimlerinin diliyle göndermiştir. Bu ilahi yöntem sayesinde mesajların toplum tarafından doğru anlaşılması ve açık biçimde tebliğ edilmesi sağlanmıştır.</li><li><strong>Şükür ve Nankörlük Dengesi:</strong> İbrahim suresinin yedinci ayetinde şükreden kullara nimetlerin artırılacağı, nankörlük edenlere ise şiddetli bir azap uygulanacağı bildirilir. İman etmeyenlerin dünyalık işleri ise fırtınada savrulan kül yığınına benzetilmiştir.</li><li><strong>Güzel Söz ve Kötü Söz Temsili:</strong> Surede kelime-i tevhit kökü derinlerde, dalları göğe uzanan ve daima meyve veren güzel bir ağaca benzetilmiştir. Şirk ve inkârı simgeleyen kötü söz ise köksüz, faydasız ve yıkılmaya mahkûm çürük bir ağaç gibidir.</li><li><strong>Hz. İbrahim&#x27;in Örnek Duaları:</strong> Hz. İbrahim eşi Hacer ile oğlu İsmail&#x27;i Kâbe civarındaki kurak vadiye yerleştirirken o beldenin güvenli kılınmasını dilemiştir. Kendisinin ve neslinin namazı dosdoğru kılması ve hesap gününde tüm müminlerin bağışlanması için yalvarmıştır.</li></ul>"
+    "title": "2. İbrahim Suresi ve Anne-Babaya Vefa Duaları",
+    "content": "<ul><li><strong>İbrahim Suresi 40–41:</strong> <mark>رَبِّ اجْعَلْن۪ي مُق۪يمَ الصَّلٰوةِ وَمِنْ ذُرِّيَّت۪ي رَبَّنَا وَتَقَبَّلْ دُعَٓاءِ • رَبَّنَا اغْفِرْ ل۪ي وَلِوَالِدَيَّ وَلِلْمُؤْمِن۪ينَ يَوْمَ يَقُومُ الْحِسَابُ</mark>.</li><li><strong>Anne-Babaya Dua (İsrâ 24):</strong> <mark>وَقُلْ رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَان۪ي صَغ۪يرًا</mark> (Ve kul rabbi'rhamhümâ kemâ rabbeyânî sağîrâ — 'Rabbim! Küçükken beni büyütüp yetiştirdikleri gibi Sen de onlara merhamet et').</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Hz. Davud'a demir yumuşatılıp [1] (اَلزَّبُورُ) indirilmiş, oğlu Hz. Süleyman ise büyük nimetler karşısında 'هٰذَا مِنْ فَضْلِ رَبّ۪ي' diyerek [2] etmiştir.\nİsrâ 24. ayette anne ve babamız için '[3] (رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَان۪ي صَغ۪يرًا)' diye dua etmemiz öğretilir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Zebur",
+        "hint": "İlahi kitap"
+      },
+      {
+        "id": "2",
+        "targetWord": "şükür",
+        "hint": "Tevazu ve teşekkür"
+      },
+      {
+        "id": "3",
+        "targetWord": "Rabbim onlara merhamet et",
+        "hint": "İsrâ 24"
+      }
+    ],
+    "distractors": [
+      "Ninova",
+      "İhfa"
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "3. Kur'an'dan Dualar: Anne Babaya Vefa",
-    "content": "<ul><li><strong>Duanın Önemi ve İbadetin Özü:</strong> Dua kul ile Yüce Yaratıcı arasındaki manevi bağı kuran en samimi iletişim yoludur. Peygamberimiz ibadetin özünün dua olduğunu bildirmiş, insanın dileklerine ulaşmak için önce fiilî gayret göstermesi gerektiğini vurgulamıştır.</li><li><strong>İlahi Buyrukta Anne Baba Hakkı:</strong> Yüce Allah kendisine kulluk görevinden hemen sonra anne babaya iyilikle davranmayı emretmiştir. Onlar yaşlandıklarında kendilerine öf bile denilmemesi ve azarlanmayıp daima tatlı sözler söylenmesi kesin bir emirdir.</li><li><strong>Kur&#x27;an&#x27;ın Öğrettiği Vefa Duası:</strong> İsrâ suresinin yirmi dördüncü ayetinde evlatların anne babalarına merhamet kanatlarını germeleri öğütlenir. Çocukken kendilerini şefkatle büyüten ebeveynleri için Yüce Allah&#x27;tan sonsuz merhamet dilemeleri emredilir.</li><li><strong>Cennete Açılan Kapı:</strong> Peygamberimiz yanında anne babası yaşlandığı hâlde onların rızasını alıp cenneti kazanamayan kişinin büyük kayıp yaşayacağını bildirmiştir. Aile büyüklerine gösterilen şefkat duaların kabulüne vesiledir.</li></ul>"
+    "title": "3. Temel Kur'an Kavramları: Din, İman, Tevhit ve İtaat",
+    "content": "<ul><li><strong>Din (<mark>اَلدّ۪ينُ</mark>):</strong> Âl-i İmran 19: <mark>إِنَّ الدّ۪ينَ عِنْدَ اللّٰهِ الْإِسْلَامُ</mark>.</li><li><strong>İman (<mark>اَلْإ۪يمَانُ</mark>) & Tevhit (<mark>اَلتَّوْح۪يدُ</mark>):</strong> Kalben tasdik ve Allah'ı birleme inancı (<mark>لَٓا إِلٰهَ إِلَّا اللّٰهُ</mark>).</li><li><strong>İtaat (<mark>اَلْإِطَاعَةُ</mark>):</strong> Nisa 59: <mark>يَٓا أَيُّهَا الَّذ۪ينَ اٰمَنُٓوا أَط۪يعُوا اللّٰهَ وَأَط۪يعُوا الرَّسُولَ</mark> — Allah'ın ve Resulünün emirlerine gönülden uymaktır.</li></ul>",
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "4. Temel Kur'an Kavramları: Din ve İman",
-    "content": "<ul><li><strong>Dinin Anlamı ve Kapsamı:</strong> Din sözlükte yol, hesap, mükâfat ve itaat manalarına gelir. Terim olarak ise insanları dünya ve ahiret mutluluğuna ulaştıran ilahi nizamdır; ilk peygamberden son peygambere kadar tebliğ edilen bu yolun ortak adı İslam&#x27;dır.</li><li><strong>Dini Belirleme Yetkisi:</strong> İnsanın fıtratını en iyi bilen Yüce Allah olduğu için dini kuralları koyma yetkisi yalnızca O&#x27;na aittir. Hiçbir beşer dinin esaslarını değiştiremez ve Allah katında İslam&#x27;dan başka bir inanç kabul görmez.</li><li><strong>İmanın Mahiyeti ve Şartları:</strong> İman kalp ile onaylamak ve dil ile ikrar etmek suretiyle Yüce Allah&#x27;a güven duymaktır. İmanın makbul olması hür iradeyle gerçekleşmesine, zorlama veya ölüm anındaki ümitsizlik durumunda olmamasına bağlıdır.</li><li><strong>Mümin ve Münafık Ayrımı:</strong> İlahi vahye yürekten bağlanan ve salih ameller işleyen kişilere mümin denir. İnandığını diliyle söylemesine karşılık kalbiyle inkâr eden ve ikiyüzlü davranan kişiler ise Kur&#x27;an&#x27;da münafık olarak tanımlanmıştır.</li></ul>"
-  },
-  {
-    "type": "content",
-    "isPublished": true,
-    "title": "5. Temel Kur'an Kavramları: Tevhit ve İtaat",
-    "content": "<ul><li><strong>Tevhit İnancının Özü:</strong> Tevhit Allah&#x27;ı zatında, sıfatlarında ve fiillerinde tek kabul etmektir. Bu inancın özlü ifadesi olan kelime-i tevhit insanın yalnızca Yüce Allah&#x27;a kulluk edeceğini ve O&#x27;ndan başkasına sığınmayacağını gösterir.</li><li><strong>Kâinattaki Düzen ve Şirkin Tehlikesi:</strong> Kur&#x27;an kâinatta başka ilahlar bulunsaydı göklerin ve yerin düzeninin tamamen bozulacağını açıklar. Tevhidin zıddı olan şirk ise Yüce Allah&#x27;ın asla bağışlamayacağını bildirdiği en büyük günahtır.</li><li><strong>İtaatin Kapsamı ve Hiyerarşisi:</strong> Müminler Kur&#x27;an&#x27;ın emri gereğince önce Yüce Allah&#x27;a, sonra Peygamber&#x27;e ve ardından aralarındaki adil yöneticilere itaat ederler. Bu itaat toplumsal huzurun ve manevi disiplinin temel güvencesidir.</li><li><strong>İtaatin Meşru Sınırı:</strong> İslam&#x27;da anne babaya, öğretmenlere ve yöneticilere itaat teşvik edilmiş ancak buna kesin bir sınır çizilmiştir. Yaratana isyan sayılan haram ve haksız bir hususta hiçbir yaratılmışa asla itaat edilemez.</li></ul>"
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "balon",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-6d0INrzlzU8uzwQgrYTM-13-1",
+        "question": "'إِنَّ الدّ۪ينَ عِنْدَ اللّٰهِ الْإِسْلَامُ' (Âl-i İmran 19) ayetinin anlamı nedir?",
+        "options": [
+          "Namaz müminin miracıdır.",
+          "Doğu da Batı da Allah'ındır.",
+          "Hasetten Allah'a sığının.",
+          "Şüphesiz Allah katında hak din İslam'dır."
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-6d0INrzlzU8uzwQgrYTM-13-2",
+        "question": "İbrahim Suresi 40. ayetteki 'دُعَٓاءِ' kelimesinde hangi med kuralı yer alır?",
+        "options": [
+          "Medd-i Lin",
+          "Medd-i Muttasıl",
+          "Medd-i Munfasıl",
+          "İdgam"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-6d0INrzlzU8uzwQgrYTM-13-3",
+        "question": "İbrahim Suresi 14. sure olup toplam kaç ayetten oluşmaktadır?",
+        "options": [
+          "114 ayet",
+          "28 ayet",
+          "83 ayet",
+          "52 ayet"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-6d0INrzlzU8uzwQgrYTM-13-4",
+        "question": "'رَبَّنَا اغْفِرْ ل۪ي وَلِوَالِدَيَّ' duasında bağışlanma istenen 'وَالِدَيَّ' kimlerdir?",
+        "options": [
+          "Anne ve babam",
+          "Kardeşlerim",
+          "Komşularım",
+          "Öğretmenlerim"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
   },
   {
     "type": "flashcard",
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Tabut (Kutsal Sandık)",
-        "definition": "İçinde Hz. Musa'nın asası ile Tevrat levhalarının bulunduğu, İsrailoğulları için huzur ve sükûnet kaynağı olan mukaddes sandıktır."
+        "term": "وَأَلَنَّا لَهُ الْحَد۪يدَ (Sebe 10 — Hz. Davud)",
+        "definition": "Ve elennâ lehü'l-hadîd — Biz onun için demiri yumuşattık (El emeği ve zırh sanatı)."
       },
       {
-        "term": "Liyakat",
-        "definition": "Bir görevin zenginlik veya soy üstünlüğüne göre değil; bilgi, ahlak ve yeterlilik sahibi kişilere verilmesi ilkesidir."
+        "term": "هٰذَا مِنْ فَضْلِ رَبّ۪ي (Neml 40 — Hz. Süleyman)",
+        "definition": "Hâzâ min fadli rabbî — Bu Rabbimin lütfu ve ihsanıdır (Şükür ve tevazu)."
       },
       {
-        "term": "Zebur",
-        "definition": "Yüce Allah tarafından dört büyük ilahi kitaptan biri olarak Hz. Davud'a indirilen kutsal kitaptır."
+        "term": "رَبِّ أَوْزِعْن۪ي أَنْ أَشْكُرَ نِعْمَتَكَ (Neml 19)",
+        "definition": "Rabbi evzi'nî en eşküra ni'metek — Rabbim verdiğin nimete şükretmeyi bana nasip et."
       },
       {
-        "term": "Davud Orucu",
-        "definition": "Yılın yarısını ibadet bilinciyle geçirmek üzere bir gün oruç tutup bir gün tutmama esasına dayanan sünnettir."
+        "term": "رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَان۪ي صَغ۪يرًا (İsrâ 24)",
+        "definition": "Rabbim! Küçükken beni büyütüp terbiye ettikleri gibi onlara da merhamet et."
       },
       {
-        "term": "Hüdhüd",
-        "definition": "Hz. Süleyman'ın ordusunda su kaynaklarını tespit eden ve Sebe ülkesinden tevhit çağrısına vesile olan haberleri getiren rehber kuştur."
+        "term": "رَبِّ اجْعَلْن۪ي مُق۪يمَ الصَّلٰوةِ (İbrahim 40)",
+        "definition": "Rabbim! Beni ve soyumdan gelecekleri namazı dosdoğru kılanlardan eyle."
       },
       {
-        "term": "İstişare",
-        "definition": "Önemli kararlar alırken toplumun ve ehil kişilerin fikirlerine başvurarak ortak akılla hareket etme yöntemidir."
+        "term": "إِنَّ الدّ۪ينَ عِنْدَ اللّٰهِ الْإِسْلَامُ (Âl-i İmran 19)",
+        "definition": "İnne'd-dîne indallâhi'l-İslâm — Şüphesiz Allah katında din İslam'dır."
       },
       {
-        "term": "Huruf-ı Mukattaa",
-        "definition": "Kur'an-ı Kerim'de yirmi dokuz surenin başında yer alan, anlamı derin ve dikkat çekici kesik harflerdir."
+        "term": "أَط۪يعُوا اللّٰهَ وَأَط۪يعُوا الرَّسُولَ (Nisa 59)",
+        "definition": "Etî'ullâhe ve etî'u'r-rasûl — Allah'a itaat edin, Resule itaat edin."
       },
       {
-        "term": "Firavun",
-        "definition": "Eski Mısır krallarına verilen ve Kur'an'da ilahlık iddiasında bulunup halkını ezen zalim yöneticiyi simgeleyen unvandır."
-      },
-      {
-        "term": "Şükür",
-        "definition": "Kulun kendisine bağışlanan sayısız nimetlerin gerçek sahibinin Yüce Allah olduğunu bilip bunu söz ve amelleriyle göstermesidir."
-      },
-      {
-        "term": "Dua",
-        "definition": "İnsanın kendi acziyetini anlayarak Yüce Allah'ın sonsuz kudretine sığınması, O'na yalvarması ve O'ndan yardım dilemesidir."
-      },
-      {
-        "term": "Din",
-        "definition": "Yüce Allah'ın insanları hem dünyada hem de ahirette mutlak huzura ulaştırmak amacıyla peygamberleri vasıtasıyla bildirdiği ilahi kanunlar bütünüdür."
-      },
-      {
-        "term": "İman",
-        "definition": "Yüce Allah'ın varlığına, birliğine ve peygamberimizin getirdiği bütün ilahi esaslara yürekten inanıp bunları tereddütsüz onaylamaktır."
-      },
-      {
-        "term": "Tevhit",
-        "definition": "Yüce Allah'ı zatında, sıfatlarında ve fiillerinde bir ve tek kabul ederek O'na hiçbir varlığı ortak koşmamaktır."
-      },
-      {
-        "term": "Şirk",
-        "definition": "Sadece Yüce Allah'a ait olan ilahlık vasıflarını başka varlıklara yakıştırarak O'na denk ortaklar edinmektir."
-      },
-      {
-        "term": "İtaat",
-        "definition": "Yüce Allah'ın, peygamberinin ve yöneticilerin meşru isteklerine gönülden boyun eğip ilahi sınırlara titizlikle uymaktır."
+        "term": "اَلتَّوْح۪يدُ & اَلْإ۪يمَانُ (Tevhit ve İman)",
+        "definition": "Allah'ın birliğine gönülden inanmak ve yalnızca O'na kulluk etmektir."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "correctAnswer": "FIRAVUN",
-        "scrambledWord": "VAIRFUN",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Firavun\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (دَاوُدُ — Zebur verilen): \"DAVUD\"",
+        "scrambledWord": "DUVDA",
+        "correctAnswer": "DAVUD"
       },
       {
-        "correctAnswer": "HÜDHÜD",
-        "scrambledWord": "DÜÜHHD",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hüdhüd\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (سُلَيْمَانُ — Kuş dili bilen): \"SÜLEYMAN\"",
+        "scrambledWord": "SYNÜELAM",
+        "correctAnswer": "SÜLEYMAN"
       },
       {
-        "correctAnswer": "LIYAKAT",
-        "scrambledWord": "YTLAKAI",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Liyakat\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Hz. Davud'un geçim yolu): \"EL EMEĞİ\"",
+        "scrambledWord": "LE EEĞMİ",
+        "correctAnswer": "EL EMEĞİ"
       },
       {
-        "correctAnswer": "TEVHIT",
-        "scrambledWord": "HITTVE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevhit\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (هٰذَا مِنْ فَضْلِ رَبّ۪ي): \"ŞÜKÜR\"",
+        "scrambledWord": "ŞKRÜÜ",
+        "correctAnswer": "ŞÜKÜR"
       },
       {
-        "correctAnswer": "ZEBUR",
-        "scrambledWord": "EBRZU",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Zebur\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (رَبِّ ارْحَمْهُمَا): \"MERHAMET\"",
+        "scrambledWord": "MMRAETHE",
+        "correctAnswer": "MERHAMET"
       },
       {
-        "correctAnswer": "İMAN",
-        "scrambledWord": "MİNA",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İman\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَلتَّوْح۪يدُ): \"TEVHİT\"",
+        "scrambledWord": "İHETVT",
+        "correctAnswer": "TEVHİT"
       },
       {
-        "correctAnswer": "İSTIŞARE",
-        "scrambledWord": "İARSIŞTE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İstişare\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَلْإ۪يمَانُ): \"İMAN\"",
+        "scrambledWord": "NİMA",
+        "correctAnswer": "İMAN"
       },
       {
-        "correctAnswer": "İTAAT",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (أَط۪يعُوا اللّٰهَ): \"İTAAT\"",
         "scrambledWord": "TAİAT",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İtaat\""
+        "correctAnswer": "İTAAT"
       }
-    ]
-  },
-  {
-    "type": "categoryTable",
-    "isPublished": true,
-    "title": "2. Kur'an'ın Mesajını Anlıyorum - Sınıflandırma Tablosu",
-    "tableTitle": "2. Kur'an'ın Mesajını Anlıyorum Kavram ve Bilgi Tablosu",
-    "description": "Hz. Davud ve Hz. Süleyman Kıssaları, İbrahim Suresi, Anne Babaya Dua ve Temel Kur'an Kavramları",
-    "categories": [
-      {
-        "name": "1. Hükümdar Peygamberler: Hz. Davud ve Hz. Süleyman",
-        "badge": "İsrailoğullarına önderlik eden adalet, hikmet",
-        "color": "emerald",
-        "items": [
-          "Talut'un İmtihanı ve Hz. Davud: İsrailoğulları Amâlika ordusunun baskısına uğrayınca Allah Talut'u hükümdar seçmiştir. Talut nehir imtihanıyla ordusunun disiplinini sınamış, genç yaştaki Hz. Davud ise sapanıyla dev cüsseli Calut'u yenerek zafer kazanmıştır.",
-          "Hz. Davud'un Özellikleri ve Zebur: Hz. Davud hem peygamberlik hem de hükümdarlık görevini birlikte yürüten ilk nebidir. Kendisine kutsal kitap Zebur verilmiş; demiri bükerek zırh yapma mucizesi bağışlanmış ve etkileyici güzel sesiyle dağlar ve kuşlar zikrine eşlik etmiştir."
-        ]
-      },
-      {
-        "name": "2. Sureleri Tanıyorum: İbrahim Suresi",
-        "badge": "Karanlıklardan aydınlığa çıkaran ilahi vahyin",
-        "color": "amber",
-        "items": [
-          "Surenin Kimliği ve Ana Teması: Mekke döneminde inen elli iki ayetli bu sure adını Hz. İbrahim'in ailesi ve Mekke için yaptığı dualardan alır. İlk ayetinde vahyin insanlığı küfrün karanlıklarından imanın aydınlığına çıkarmak için gönderildiği açıkça bildirilir.",
-          "Vahyin Evrensel Dili: Yüce Allah peygamberlerini kendi kavimlerinin diliyle göndermiştir. Bu ilahi yöntem sayesinde mesajların toplum tarafından doğru anlaşılması ve açık biçimde tebliğ edilmesi sağlanmıştır."
-        ]
-      },
-      {
-        "name": "3. Kur'an'dan Dualar: Anne Babaya Vefa",
-        "badge": "İsrâ suresinin 23 ve 24. ayetleri ışığında ev",
-        "color": "indigo",
-        "items": [
-          "Duanın Önemi ve İbadetin Özü: Dua kul ile Yüce Yaratıcı arasındaki manevi bağı kuran en samimi iletişim yoludur. Peygamberimiz ibadetin özünün dua olduğunu bildirmiş, insanın dileklerine ulaşmak için önce fiilî gayret göstermesi gerektiğini vurgulamıştır.",
-          "İlahi Buyrukta Anne Baba Hakkı: Yüce Allah kendisine kulluk görevinden hemen sonra anne babaya iyilikle davranmayı emretmiştir. Onlar yaşlandıklarında kendilerine öf bile denilmemesi ve azarlanmayıp daima tatlı sözler söylenmesi kesin bir emirdir."
-        ]
-      }
-    ]
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Tevhit inancı kökleri sağlam ve meyve veren güzel bir ağaca benzetilir",
-    "scrambledSentence": "ağaca bir veren Tevhit meyve inancı sağlam kökleri ve güzel benzetilir"
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "Hz. Davud geçimini demircilik yaparak kendi el emeğiyle kazanmıştır",
-    "scrambledSentence": "kendi el Hz. yaparak geçimini demircilik emeğiyle Davud kazanmıştır"
-  },
-  {
-    "type": "trueFalseList",
-    "isPublished": true,
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
-    "questions": [
-      {
-        "statement": "Hz. Davud hem peygamberlik hem hükümdarlık görevini birlikte yürütmüştür.",
-        "isTrue": true
-      },
-      {
-        "statement": "Hz. Davud geçimini devlet bütçesinden karşılamıştır.",
-        "isTrue": false
-      },
-      {
-        "statement": "Hz. Süleyman'a kuşların dili lütfedilmiştir.",
-        "isTrue": true
-      },
-      {
-        "statement": "Cinler Allah bildirmedikçe gaybı bilebilir.",
-        "isTrue": false
-      }
-    ]
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 1",
-    "question": "Hz. Davud'a indirilen kutsal kitap hangisidir?",
-    "options": [
-      "Zebur",
-      "Tevrat",
-      "İncil",
-      "Kur'an-ı Kerim"
     ],
-    "correctAnswer": "Zebur"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 2",
-    "question": "Hz. Davud'un geçimini sağlama yolu aşağıdakilerden hangisidir?",
-    "options": [
-      "Demircilik yaparak kendi el emeğiyle",
-      "Devlet bütçesinden maaş alarak",
-      "Ticaret kervanları düzenleyerek",
-      "İnsanlardan sadaka toplayarak"
-    ],
-    "correctAnswer": "Demircilik yaparak kendi el emeğiyle"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 3",
-    "question": "Talut'un ordusunun disiplinini sınamak için yaşanan olay nedir?",
-    "options": [
-      "Nehir imtihanı",
-      "Kura çekimi",
-      "Tarla davası",
-      "Fil olayı"
-    ],
-    "correctAnswer": "Nehir imtihanı"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Hz. Davud'a indirilen kutsal kitap ___dir.",
-    "options": [
-      "Zebur",
-      "Tevrat",
-      "İncil",
-      "Kur'an-ı Kerim"
-    ],
-    "correctAnswer": "Zebur"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Hz. Süleyman'ın ordusunda haber getiren rehber kuş ___dür.",
-    "options": [
-      "Hüdhüd",
-      "Ebabil",
-      "Kartal",
-      "Turna"
-    ],
-    "correctAnswer": "Hüdhüd"
+    "isPublished": true
   },
   {
     "type": "notebookNote",
-    "isPublished": true,
     "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
-    "noteTitle": "2. Kur'an'ın Mesajını Anlıyorum - Önemli Ders Notları & Anahtar Kavramlar",
-    "suggestedMinutes": 6,
+    "noteTitle": "2. Kur'an'ın Mesajını Anlıyorum - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "[BAŞLIK] KISSALARDAN ÇIKARILAN DERSLER",
-      "1. Hz. Davud demircilik yaparak geçimini kendi el emeğiyle kazanmış ve insanlığa helal kazanç örneği olmuştur.",
-      "2. Hz. Süleyman sahip olduğu muazzam saltanata rağmen gurura kapılmamış, sabahları yoksulların arasına oturarak tevazu göstermiştir.",
-      "3. Talut'un ordusu nehirden az su içme imtihanıyla sınanmış; azimli ve itaatkâr küçük bir topluluğun çokluklara galip gelebileceği kanıtlanmıştır.",
-      "[BAŞLIK] İBRAHIM SURESININ MESAJLARI",
-      "4. Yüce Allah vahyin kavranabilmesi için bütün peygamberleri kendi toplumlarının konuştuğu dille göndermiştir.",
-      "5. Şükür nimetleri bereketlendirip artırırken, nimetlere karşı yapılan nankörlük ilahi azaba sebep olur.",
-      "6. Tevhit inancı kökleri sağlam ve devamlı meyve veren güzel bir ağaca; inkâr ise faydasız kuru bir kütüğe benzer.",
-      "7. Hz. İbrahim Mekke beldesinin güvenli bir şehir olması ve neslinin namaza devam etmesi için samimiyetle dua etmiştir.",
-      "[BAŞLIK] TEMEL KAVRAMLAR VE AHLAKI İLKELER",
-      "8. Anne babaya yaşlandıklarında öf bile denilmemeli, onlara karşı daima hürmet ve merhametle davranılmalıdır.",
-      "9. İslam'da ibadetin özü dua kabul edilmiş, fiilî çabanın ardından kalbî teslimiyetle Allah'a sığınılması emredilmiştir.",
-      "10. Kelime-i tevhit inancın merkezidir ve Allah'a ortak koşmak bağışlanmayan en büyük vebaldir.",
-      "11. Yaratana isyan sayılan hiçbir emirde kula itaat edilmez; itaatin ölçüsü daima ilahi rıza ile belirlenir."
+      "Hz. Davud (Zebur) hükümdar olmasına rağmen demircilik yaparak kendi el emeğiyle geçinmiştir.",
+      "Hz. Süleyman nimetlere şükrederek 'هٰذَا مِنْ فَضْلِ رَبّ۪ي' (Bu Rabbimin lütfudur) demiştir.",
+      "Anne-babaya vefa duası (İsrâ 24): رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَان۪ي صَغ۪يرًا.",
+      "Din (İslam), İman, Tevhit ve Allah ile Resulüne İtaat (أَط۪يعُوا اللّٰهَ وَأَط۪يعُوا الرَّسُولَ) Kur'an mesajının merkezidir."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Tabut (Kutsal Sandık)",
-        "definition": "İçinde Hz. Musa'nın asası ile Tevrat levhalarının bulunduğu, İsrailoğulları için huzur ve sükûnet kaynağı olan mukaddes sandıktır."
+        "concept": "Hz. Davud (دَاوُدُ عَلَيْهِ السَّلَامُ)",
+        "definition": "Zebur verilen peygamber-hükümdar; demiri işleyip zırh yaparak alnının teriyle geçinmiştir."
       },
       {
-        "concept": "Liyakat",
-        "definition": "Bir görevin zenginlik veya soy üstünlüğüne göre değil; bilgi, ahlak ve yeterlilik sahibi kişilere verilmesi ilkesidir."
+        "concept": "Hz. Süleyman (سُلَيْمَانُ عَلَيْهِ السَّلَامُ)",
+        "definition": "Neml 19: Kendisine verilen büyük nimetler karşısında هٰذَا مِنْ فَضْلِ رَبّ۪ي ('Bu Rabbimin lütfudur') demiştir."
       },
       {
-        "concept": "Zebur",
-        "definition": "Yüce Allah tarafından dört büyük ilahi kitaptan biri olarak Hz. Davud'a indirilen kutsal kitaptır."
+        "concept": "İbrahim Suresi (سُورَةُ إِبْرَاه۪يمَ)",
+        "definition": "14. sure, 52 ayet; insanları karanlıklardan nura çıkarma ve Hz. İbrahim'in dualarını içerir."
       },
       {
-        "concept": "Davud Orucu",
-        "definition": "Yılın yarısını ibadet bilinciyle geçirmek üzere bir gün oruç tutup bir gün tutmama esasına dayanan sünnettir."
+        "concept": "Anne-Babaya Vefa (İsrâ 23-24)",
+        "definition": "رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَان۪ي صَغ۪يرًا — Rabbim! Küçükken beni büyüttükleri gibi onlara merhamet et!"
       },
       {
-        "concept": "Hüdhüd",
-        "definition": "Hz. Süleyman'ın ordusunda su kaynaklarını tespit eden ve Sebe ülkesinden tevhit çağrısına vesile olan haberleri getiren rehber kuştur."
+        "concept": "اَلدّ۪ينُ (Din)",
+        "definition": "إِنَّ الدّ۪ينَ عِنْدَ اللّٰهِ الْإِسْلَامُ (Âl-i İmran 19) — Allah katında hak din İslam'dır."
       },
       {
-        "concept": "İstişare",
-        "definition": "Önemli kararlar alırken toplumun ve ehil kişilerin fikirlerine başvurarak ortak akılla hareket etme yöntemidir."
+        "concept": "اَلْإ۪يمَانُ (İman)",
+        "definition": "اٰمَنَ الرَّسُولُ بِمَٓا أُنْزِلَ إِلَيْهِ مِنْ رَبِّه۪ (Bakara 285) — Allah'a, meleklere, kitaplara, peygamberlere gönülden inanmak."
       },
       {
-        "concept": "Huruf-ı Mukattaa",
-        "definition": "Kur'an-ı Kerim'de yirmi dokuz surenin başında yer alan, anlamı derin ve dikkat çekici kesik harflerdir."
+        "concept": "اَلتَّوْح۪يدُ (Tevhit)",
+        "definition": "لَٓا إِلٰهَ إِلَّا اللّٰهُ — Allah'ın zatında, sıfatlarında ve ibadette bir ve tek olmasıdır."
       },
       {
-        "concept": "Firavun",
-        "definition": "Eski Mısır krallarına verilen ve Kur'an'da ilahlık iddiasında bulunup halkını ezen zalim yöneticiyi simgeleyen unvandır."
-      },
-      {
-        "concept": "Şükür",
-        "definition": "Kulun kendisine bağışlanan sayısız nimetlerin gerçek sahibinin Yüce Allah olduğunu bilip bunu söz ve amelleriyle göstermesidir."
-      },
-      {
-        "concept": "Dua",
-        "definition": "İnsanın kendi acziyetini anlayarak Yüce Allah'ın sonsuz kudretine sığınması, O'na yalvarması ve O'ndan yardım dilemesidir."
-      },
-      {
-        "concept": "Din",
-        "definition": "Yüce Allah'ın insanları hem dünyada hem de ahirette mutlak huzura ulaştırmak amacıyla peygamberleri vasıtasıyla bildirdiği ilahi kanunlar bütünüdür."
-      },
-      {
-        "concept": "İman",
-        "definition": "Yüce Allah'ın varlığına, birliğine ve peygamberimizin getirdiği bütün ilahi esaslara yürekten inanıp bunları tereddütsüz onaylamaktır."
-      },
-      {
-        "concept": "Tevhit",
-        "definition": "Yüce Allah'ı zatında, sıfatlarında ve fiillerinde bir ve tek kabul ederek O'na hiçbir varlığı ortak koşmamaktır."
-      },
-      {
-        "concept": "Şirk",
-        "definition": "Sadece Yüce Allah'a ait olan ilahlık vasıflarını başka varlıklara yakıştırarak O'na denk ortaklar edinmektir."
-      },
-      {
-        "concept": "İtaat",
-        "definition": "Yüce Allah'ın, peygamberinin ve yöneticilerin meşru isteklerine gönülden boyun eğip ilahi sınırlara titizlikle uymaktır."
+        "concept": "اَلْإِطَاعَةُ (İtaat)",
+        "definition": "أَط۪يعُوا اللّٰهَ وَأَط۪يعُوا الرَّسُولَ (Nisa 59) — Sevgi ve bilinçle Allah'a ve Peygamber'e uymaktır."
       }
-    ]
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "💡 Anahtar Çıkarımlar & İpuçları",
-    "content": "<ul><li><strong>Mümin ile Münafık Ayrımı:</strong> Mümin inancını kalbiyle onaylayıp diliyle ikrar eden kişidir; münafık ise inanmadığı hâlde diliyle inandığını söyleyerek ikiyüzlü davranan kimsedir.</li><li><strong>Gaybı Bilme Meselesi:</strong> Hz. Süleyman&#x27;ın vefatını cinlerin ancak ağaç kurdunun asayı kemirmesiyle anlaması, Allah bildirmedikçe cinler dâhil hiçbir varlığın gaybı bilemeyeceğini ispatlar.</li><li><strong>İtaatte Kırmızı Çizgi:</strong> Müslümanlar yöneticilere ve anne babaya meşru konularda itaat etmekle yükümlüdür; fakat Allah&#x27;ın haram kıldığı bir işte hiçbir kula itaat edilmez.</li><li><strong>Liyakat ve Zenginlik İlişkisi:</strong> İsrailoğulları Talut&#x27;un zengin olmadığını öne sürerek hükümdarlığına karşı çıkmış, ancak Yüce Allah yöneticilikte servetin değil ilim, güç ve liyakatin esas olduğunu göstermiştir.</li></ul>"
+    "type": "categoryTable",
+    "title": "📊 Kur'an'ın Mesajını Anlıyorum - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "Kur'an'ın Mesajını Anlıyorum — Kıssalar, Dualar ve Kavramlar",
+    "description": "Örnek peygamberler, vefa duaları ve dört temel Kur'an kavramı:",
+    "categories": [
+      {
+        "name": "Davud & Süleyman",
+        "badge": "Sebe 10 & Neml 19",
+        "color": "emerald",
+        "items": [
+          "Hz. Davud: وَأَلَنَّا لَهُ الْحَد۪يدَ (Alın teri & adalet)",
+          "Hz. Süleyman: هٰذَا مِنْ فَضْلِ رَبّ۪ي (Tevazu & şükür)"
+        ]
+      },
+      {
+        "name": "Dualar & Vefa",
+        "badge": "İbrahim 40 & İsrâ 24",
+        "color": "amber",
+        "items": [
+          "İbrahim 40: رَبِّ اجْعَلْن۪ي مُق۪يمَ الصَّلٰوةِ",
+          "İsrâ 24: رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَان۪ي صَغ۪يرًا"
+        ]
+      },
+      {
+        "name": "Temel Kavramlar",
+        "badge": "4 Kavram",
+        "color": "indigo",
+        "items": [
+          "اَلدّ۪ينُ: إِنَّ الدّ۪ينَ عِنْدَ اللّٰهِ الْإِسْلَامُ",
+          "اَلْإ۪يمَانُ & اَلتَّوْح۪يدُ: Allah'a ve birliğine kesin iman",
+          "اَلْإِطَاعَةُ: أَط۪يعُوا اللّٰهَ وَأَط۪يعُوا الرَّسُولَ"
+        ]
+      }
+    ],
+    "isPublished": true
   },
   {
-    "type": "activityLink",
-    "isPublished": true,
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "gpq2vTVj1bGDx7rcFJaY",
-    "unitId": "msqJYw3ckVTRyYuf9ss5",
-    "topicId": "6d0INrzlzU8uzwQgrYTM"
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Hz. Davud hükümdar olduğu halde zırh yaparak el emeğiyle geçimini sağlardı.",
+    "scrambledSentence": "olduğu hükümdar halde zırh Hz. Davud yaparak sağlardı. el geçimini emeğiyle",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Hz. Süleyman Allah'ın verdiği nimetleri görünce kibirlenmeden şükretmiştir.",
+    "scrambledSentence": "verdiği Hz. Allah'ın Süleyman şükretmiştir. kibirlenmeden görünce nimetleri",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Anne ve babamıza küçüklüğümüzdeki emeklerinden dolayı merhametle dua etmeliyiz.",
+    "scrambledSentence": "küçüklüğümüzdeki babamıza merhametle Anne dolayı emeklerinden ve dua etmeliyiz.",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Hz. Davud (a.s.) devlet başkanı olmasına rağmen demir işleyerek kendi el emeğiyle geçinmiştir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "İsrâ Suresi 24. ayette anne ve babamıza yalnızca zengin olduklarında saygı göstermemiz söylenir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Nisa 59. ayetteki 'أَط۪يعُوا اللّٰهَ وَأَط۪يعُوا الرَّسُولَ' ifadesi Allah'a ve Peygamber'e itaati emreder.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdaki Arapça cümlelerden hangisi 'Bu, Rabbimin lütfudur' (Hz. Süleyman) anlamındadır?",
+    "options": [
+      "هٰذَا مِنْ فَضْلِ رَبّ۪ي",
+      "وَأَلَنَّا لَهُ الْحَد۪يدَ",
+      "فَلَا تَقُلْ لَهُمَٓا أُفٍّ",
+      "اَلْإِطَاعَةُ"
+    ],
+    "correctAnswer": "هٰذَا مِنْ فَضْلِ رَبّ۪ي",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Kur'an'a göre Allah katında hak din olan İslam hangi ayette 'إِنَّ الدّ۪ينَ عِنْدَ اللّٰهِ الْإِسْلَامُ' diye bildirilir?",
+    "options": [
+      "Âl-i İmran 19",
+      "Kevser 1",
+      "Fil 3",
+      "Maun 7"
+    ],
+    "correctAnswer": "Âl-i İmran 19",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "'وَقُلْ رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَان۪ي صَغ۪يرًا' (İsrâ 24) duasında geçen 'صَغ۪يرًا' kelimesinin anlamı nedir?",
+    "options": [
+      "Küçükken (küçük bir çocukken)",
+      "Yaşlıyken",
+      "Zenginken",
+      "Yolcuyken"
+    ],
+    "correctAnswer": "Küçükken (küçük bir çocukken)",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Hz. Davud'a demir yumuşatılıp (وَأَلَنَّا لَهُ الْحَد۪يدَ) kendi ___ ile geçinmesi öğretilmiştir.",
+    "options": [
+      "el emeği",
+      "serveti",
+      "mirası",
+      "ticareti"
+    ],
+    "correctAnswer": "el emeği",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Hz. Süleyman'ın şükür duası olan 'رَبِّ أَوْزِعْن۪ي أَنْ أَشْكُرَ ___' Kur'an'da Neml 19'da geçer.",
+    "options": [
+      "نِعْمَتَكَ (nimetine)",
+      "مَال۪ي",
+      "عَمَل۪ي",
+      "صَبْر۪ي"
+    ],
+    "correctAnswer": "نِعْمَتَكَ (nimetine)",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "İsrâ 24. ayette anne ve babamız için Allah'tan ___ (رَبِّ ارْحَمْهُمَا) dileriz.",
+    "options": [
+      "merhamet",
+      "mal",
+      "yolculuk",
+      "üstünlük"
+    ],
+    "correctAnswer": "merhamet",
+    "isPublished": true
   }
 ]

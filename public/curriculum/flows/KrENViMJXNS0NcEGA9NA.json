@@ -3,17 +3,17 @@
     "type": "hookQuestion",
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "Günlük hayatımızda korktuğumuz veya zarar görebileceğimiz durumlarda kimden ve nasıl yardım isteriz?",
-    "thoughtStarter": "Öğrencilerin günlük hayattaki sığınma ve yardım arama tecrübelerini paylaşmalarını sağlayın.",
+    "question": "مَنْ يَقُولُ ifadesini neden 'mey-yekûlü', مِنْ رَبِّهِمْ ifadesini ise neden 'mir-rabbihim' şeklinde birleştirerek okuruz?",
+    "thoughtStarter": "İdgamları (ي ر م ل و ن), Bakara 135-163. ayetleri, Ankebut Suresi'nin örümcek ağı benzetmesini ve Felak Suresi'ni Arapça metinleriyle inceleyelim.",
     "isPublished": true
   },
   {
     "type": "objectiveList",
     "title": "🎯 Ünite Öğrenme Hedefleri",
     "items": [
-      "Kur'an-ı Kerim okurken tenvin ve sakin nun kurallarını kavrayabileceksiniz.",
-      "Bakara suresinin 135-163. ayetleri ile Ankebut suresinin 41. ayetindeki ana mesajları açıklayabileceksiniz.",
-      "Felak suresini okuyarak anlamını ve yaratılmışların şerrinden Allah'a sığınmanın önemini yorumlayabileceksiniz."
+      "Tenvin (ً ٍ ٌ) ve sakin nunun (نْ) idgam kurallarını (İdgam-ı Mealgunne ي م ن و ve İdgam-ı Bilâgunne ل ر) Arapça örneklerle uygulayabileceksiniz.",
+      "Bakara 135–163. ayetlerdeki kıble değişimi, orta ümmet (أُمَّةً وَسَطًا) ve şükür-zikir (فَاذْكُرُون۪ي أَذْكُرْكُمْ) mesajlarını açıklayabileceksiniz.",
+      "Ankebut Suresi 41. ayetteki örümcek ağı benzetmesini ve Felak Suresi'ni (قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ...) Arapça metni ve anlamıyla kavrayabileceksiniz."
     ],
     "isPublished": true
   },
@@ -22,43 +22,43 @@
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Tenvin",
-        "definition": ""
+        "concept": "İdgam (اَلْإِدْغَامُ)",
+        "definition": "Bir harfi diğer harfe katarak şeddeli gibi okumaktır; tenvin ve sakin nun (نْ) sonrası ي ر م ل و ن ile olur."
       },
       {
-        "concept": "Sakin Nun",
-        "definition": ""
+        "concept": "İdgam-ı Mealgunne (ي م ن و)",
+        "definition": "Genizden (gunneli) birleştirerek okumaktır: مَنْ يَقُولُ (mey-yekûlü), مِنْ مَٓاءٍ (mim-mâin), مِنْ وَلِيٍّ (miv-veliyyin)."
       },
       {
-        "concept": "İdgam",
-        "definition": ""
+        "concept": "İdgam-ı Bilâgunne (ل ر)",
+        "definition": "Gunnesiz (genizden ses vermeden) katmaktır: مِنْ لَدُنْهُ (mil-ledünnü), مِنْ رَبِّهِمْ (mir-rabbihim), غَفُورٌ رَح۪يمٌ."
       },
       {
-        "concept": "İdgam Mealgunne",
-        "definition": ""
+        "concept": "Gunne (اَلْغُنَّةُ)",
+        "definition": "ن ve م harflerinin genizden gelen yaklaşık 1-1,5 elif süreli tatlı tınısıdır."
       },
       {
-        "concept": "İdgam Bilagunne",
-        "definition": ""
+        "concept": "Bakara 143-158",
+        "definition": "أُمَّةً وَسَطًا (Dengeli/orta ümmet), kıble dönüşü (المَسْجِدِ الْحَرَامِ), Safa-Merve ve فَاذْكُرُون۪ي أَذْكُرْكُمْ."
       },
       {
-        "concept": "Gunne",
-        "definition": ""
+        "concept": "Ankebut Suresi (سُورَةُ الْعَنْكَبُوتِ)",
+        "definition": "29. sure (69 ayet): Allah'tan başkasına sığınanların durumu en zayıf ev olan örümcek ağına (بَيْتُ الْعَنْكَبُوتِ) benzetilir."
       },
       {
-        "concept": "Vakıf",
-        "definition": ""
+        "concept": "Felak Suresi (سُورَةُ الْفَلَقِ)",
+        "definition": "113. sure, 5 ayet: قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ — Her türlü şer ve hasetten sabahın Rabbine sığınma suresidir."
       },
       {
-        "concept": "Şedde",
-        "definition": ""
+        "concept": "Muavvizeteyn (اَلْمُعَوِّذَتَيْنِ)",
+        "definition": "Sığınma sureleri olarak bilinen Felak (اَلْفَلَقُ) ve Nâs (اَلنَّاسُ) surelerinin ortak adıdır."
       }
     ],
     "isPublished": true
   },
   {
     "type": "activityLink",
-    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
     "activityType": "/oyunlar/kelime-avi/oyun",
     "courseId": "jNuWVWjo3Mq4RegZIVVH",
@@ -68,38 +68,34 @@
   {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
-    "correctSentence": "Kur'an-ı Kerim okurken tecvit kurallarını uygulamak okuyuşu güzelleştirir ve anlamı korur.",
-    "scrambledSentence": "korur. ve kurallarını güzelleştirir tecvit okurken uygulamak anlamı okuyuşu Kur'an-ı Kerim",
+    "correctSentence": "İdgam kuralları sakin nun ve tenvini kendinden sonraki harfe katarak akıcı okunmasını sağlar.",
+    "scrambledSentence": "okunmasını sakin tenvini harfe kuralları kendinden sonraki nun İdgam akıcı katarak sağlar. ve",
     "isPublished": true
   },
   {
     "type": "topicOutline",
-    "title": "3. KUR'AN-I KERİM'İ ÖĞRENİYORUM - Konu Başlıkları",
-    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "title": "3. Ünite: Kur'an-ı Kerim'i Öğreniyorum - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
     "items": [
       {
         "number": 1,
-        "title": "1. Tenvin ve Sakin Nunun Hâlleri: İdgamlar"
+        "title": "1. Tenvin ve Sakin Nunun Hâlleri: İdgam-ı Mealgunne ve Bilâgunne"
       },
       {
         "number": 2,
-        "title": "2. Bakara Suresinin 135-163. Ayetleri"
+        "title": "2. Bakara 135-163 ve Ankebut Suresi (Örümcek Ağı)"
       },
       {
         "number": 3,
-        "title": "3. Sureleri Tanıyorum: Ankebut Suresi"
-      },
-      {
-        "number": 4,
-        "title": "4. Felak Suresi ve Anlamı"
+        "title": "3. Felak Suresi: Arapça Metni, Okunuşu ve Anlamı"
       }
     ],
     "isPublished": true
   },
   {
     "type": "content",
-    "title": "Tenvin ve Sakin Nunun Hâlleri",
-    "content": "<ul><li>Kelimenin sonunda yer alan çift harekelere <mark>Tenvin</mark> denir ve nun sesi verir.</li><li>Cezimli nun harfine ise <mark>Sakin Nun</mark> adı verilir.</li><li>Sakin bir harfin harekeli başka bir harfe katılmasına <mark>İdgam</mark> denir.</li></ul>",
+    "title": "1. Tenvin ve Sakin Nunun Hâlleri: İdgam-ı Mealgunne ve Bilâgunne",
+    "content": "<ul><li><strong>İdgam-ı Mealgunne (<mark>ي م ن و</mark>):</strong> Sakin nun (<mark>نْ</mark>) veya tenvinden (<mark>ً ٍ ٌ</mark>) sonra <mark>ي م ن و</mark> gelirse genizden ses verilerek (gunneli) birleştirilir: <mark>مَنْ يَقُولُ</mark> (mey-yekûlü), <mark>خَيْرًا يَرَهُ</mark> (hayray-yerahû), <mark>مِنْ مَٓاءٍ</mark> (mim-mâin), <mark>مِنْ نِعْمَةٍ</mark> (min-ni'metin), <mark>مِنْ وَلِيٍّ</mark> (miv-veliyyin).</li><li><strong>İdgam-ı Bilâgunne (<mark>ل ر</mark>):</strong> Sonrasında <mark>ل</mark> veya <mark>ر</mark> gelirse gunnesiz katılır: <mark>مِنْ لَدُنْهُ</mark> (mil-ledünnü), <mark>هُدًى لِلْمُتَّق۪ينَ</mark> (hüdel-lilmüttekîn), <mark>مِنْ رَبِّهِمْ</mark> (mir-rabbihim), <mark>غَفُورٌ رَح۪يمٌ</mark> (ğafûrur-rahîm).</li></ul>",
     "isPublished": true
   },
   {
@@ -109,275 +105,270 @@
     "timeLimit": 30,
     "questions": [
       {
-        "id": "gen-q-KrENViMJXNS0NcEGA9NA-10-1",
-        "question": "Aşağıdakilerden hangisi kelimenin sonundaki çift harekeli nun sesini veren işarettir?",
+        "id": "gen-q-KrENViMJXNS0NcEGA9NA-9-1",
+        "question": "Aşağıdaki Arapça harf gruplarından hangisi İDGAM-I MEALGUNNE harfleridir?",
         "options": [
-          "Şedde",
-          "Cezim",
-          "Med",
-          "Tenvin"
+          "ب",
+          "ي - م - ن - و (Yemnû)",
+          "ل - ر",
+          "أ - هـ - ع - ح - غ - خ"
         ],
-        "correctAnswerIndex": 3
+        "correctAnswerIndex": 1
       },
       {
-        "id": "gen-q-KrENViMJXNS0NcEGA9NA-10-2",
-        "question": "Genizden çıkarılan nağmeli sesin adı nedir?",
+        "id": "gen-q-KrENViMJXNS0NcEGA9NA-9-2",
+        "question": "'مِنْ رَبِّهِمْ' (mir-rabbihim) ve 'غَفُورٌ رَح۪يمٌ' (ğafûrur-rahîm) ifadelerinde hangi tecvit kuralı vardır?",
         "options": [
-          "Gunne",
-          "Vakıf",
-          "İdgam",
-          "Mahreç"
+          "İdgam-ı Bilâgunne (ل ر)",
+          "Medd-i Lin",
+          "İklap",
+          "İdgam-ı Mealgunne"
         ],
         "correctAnswerIndex": 0
       },
       {
-        "id": "gen-q-KrENViMJXNS0NcEGA9NA-10-3",
-        "question": "Felak suresi kaç ayetten oluşmaktadır?",
+        "id": "gen-q-KrENViMJXNS0NcEGA9NA-9-3",
+        "question": "Ankebut Suresi 41. ayette Allah'tan başkasını veli edinenlerin dayanağı neye benzetilmiştir?",
         "options": [
-          "Dört",
-          "Beş",
-          "Altı",
-          "Yedi"
+          "Büyük bir ağaca",
+          "En zayıf yuva olan örümcek ağına (بَيْتُ الْعَنْكَبُوتِ)",
+          "Deniz dalgasına",
+          "Kaya parçasına"
         ],
         "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-KrENViMJXNS0NcEGA9NA-9-4",
+        "question": "Felak Suresi 5. ayetteki 'وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ' hangi kötü huyun şerrinden Allah'a sığındırır?",
+        "options": [
+          "Gıybet",
+          "Kibir",
+          "Haset (kıskançlık)",
+          "İsraf"
+        ],
+        "correctAnswerIndex": 2
       }
     ]
   },
   {
     "type": "content",
-    "title": "Bakara Suresinin 135-163. Ayetleri",
-    "content": "<ul><li>Kur'an-ı Kerim inananlar için bir şifa ve <mark>rahmet</mark> kaynağıdır.</li><li>Ayetleri yüzünden okurken mahreç ve <mark>tecvit</mark> kurallarına dikkat edilmelidir.</li><li>Düzenli Kur'an okumak insana huzur ve <mark>güven</mark> verir.</li></ul>",
+    "title": "2. Bakara 135-163 ve Ankebut Suresi (Örümcek Ağı)",
+    "content": "<ul><li><strong>Bakara 143 & 152:</strong> Müslümanların dengeli ve örnek ümmet (<mark>أُمَّةً وَسَطًا</mark> — tenvin + و = Mealgunne!) oluşu, kıblenin Kâbe'ye (<mark>شَطْرَ الْمَسْجِدِ الْحَرَامِ</mark>) yönelmesi ve <mark>فَاذْكُرُون۪ي أَذْكُرْكُمْ وَاشْكُرُوا ل۪ي</mark> (Beni anın ki ben de sizi anayım) vurgulanır.</li><li><strong>Ankebut 41:</strong> <mark>وَإِنَّ أَوْهَنَ الْبُيُوتِ لَبَيْتُ الْعَنْكَبُوتِ</mark> — Allah'tan başka dost/veli edinenlerin dayanağı evlerin en çürüğü olan örümcek ağına benzetilir.</li></ul>",
     "isPublished": true
   },
   {
     "type": "clozeParagraph",
     "title": "🧩 Paragraf Boşluk Doldurma",
     "description": "Boşluklara uygun kavramları yerleştiriniz:",
-    "paragraphWithBlanks": "Kur'an-ı Kerim okunurken tecvit kurallarına ve [1] yerlerine dikkat edilmelidir.\nSakin nun veya tenvinden sonra bazı harflerin gelmesiyle [2] kuralı oluşur.\nFelak suresinde her türlü şerden ve kötülükten [3] sığınmamız emredilir.",
+    "paragraphWithBlanks": "Tenvin veya sakin nundan sonra ي م ن و harflerinden biri gelirse genizden [1] (مَنْ يَقُولُ - mey-yekûlü) yapılır.\nSonrasında ل veya ر harflerinden biri gelirse gunnesiz yani [2] (مِنْ رَبِّهِمْ - mir-rabbihim) kuralı uygulanır.\n113. sure olan [3] Suresi ise 'قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ' diyerek her türlü şerden sabahın Rabbine sığınmayı öğretir.",
     "blanks": [
       {
         "id": "1",
-        "targetWord": "durak",
-        "hint": "Nefes almak için durulan yer"
+        "targetWord": "İdgam-ı Mealgunne",
+        "hint": "Gunneli birleştirme"
       },
       {
         "id": "2",
-        "targetWord": "idgam",
-        "hint": "Harfleri birbirine katma kuralı"
+        "targetWord": "İdgam-ı Bilâgunne",
+        "hint": "Gunnesiz birleştirme"
       },
       {
         "id": "3",
-        "targetWord": "Allah'a",
-        "hint": "Yüce yaratıcımız"
+        "targetWord": "Felak",
+        "hint": "Sabahın Rabbine sığınma"
       }
     ],
     "distractors": [
-      "med",
-      "sure"
+      "İzhar",
+      "Ankebut"
     ]
   },
   {
     "type": "content",
-    "title": "Ankebut Suresi ve Örümcek Yuvası",
-    "content": "<ul><li>Ankebut suresinin 41. ayetinde örümcek yuvasının <mark>çürük</mark> olduğu vurgulanır.</li><li>Allah'tan başkasından yardım beklemek inancı <mark>zedeler</mark> ve zayıflatır.</li><li>Güven ve teslimiyet sadece <mark>Allah'a</mark> mahsustur.</li></ul>",
-    "isPublished": true
-  },
-  {
-    "type": "content",
-    "title": "Felak Suresi ve Anlamı",
-    "content": "<ul><li>Felak suresi adını sabah anlamına gelen <mark>felak</mark> kelimesinden alır.</li><li>Sure beş ayetten oluşur ve Mekke'de <mark>inmiştir</mark>.</li><li>Yaratılmışların şerrinden ve gecenin karanlığından <mark>Allah'a</mark> sığınılır.</li></ul>",
+    "title": "3. Felak Suresi: Arapça Metni, Okunuşu ve Anlamı",
+    "content": "<ul><li>1) <mark>قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ</mark> (Kul eûzü birabbi'l-felak) — De ki: Sabahın Rabbine sığınırım.</li><li>2) <mark>مِنْ شَرِّ مَا خَلَقَ</mark> (Min şerri mâ halak) — Yarattığı şeylerin şerrinden,</li><li>3) <mark>وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ</mark> (Ve min şerri ğâsikın izâ vekab) — Bastıran gecenin şerrinden,</li><li>4-5) <mark>وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ • وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ</mark> — Düğümlere üfleyenlerin ve haset ettiği zaman hasetçinin şerrinden!</li></ul>",
     "isPublished": true
   },
   {
     "type": "miniGame",
-    "title": "🎮 Ünite Değerlendirme Oyunu",
-    "gameTemplate": "penalti",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "balon",
     "timeLimit": 30,
     "questions": [
       {
-        "id": "gen-q-KrENViMJXNS0NcEGA9NA-14-1",
-        "question": "Cezimli olan nun harfine ne ad verilir?",
+        "id": "gen-q-KrENViMJXNS0NcEGA9NA-13-1",
+        "question": "Bakara 143. ayette geçen 'أُمَّةً وَسَطًا' ifadesinde tenvin + و yan yana geldiği için hangi kural oluşur?",
         "options": [
-          "Tenvin",
-          "Şedde",
-          "Vakıf",
-          "Sakin Nun"
-        ],
-        "correctAnswerIndex": 3
-      },
-      {
-        "id": "gen-q-KrENViMJXNS0NcEGA9NA-14-2",
-        "question": "İdgam çeşitlerinden gunneli olanın adı nedir?",
-        "options": [
-          "İdgam Mealgunne",
-          "İdgam Bilagunne",
-          "İzhar",
-          "İklab"
-        ],
-        "correctAnswerIndex": 0
-      },
-      {
-        "id": "gen-q-KrENViMJXNS0NcEGA9NA-14-3",
-        "question": "Ankebut suresi 41. ayette hangi hayvandan örnek verilmiştir?",
-        "options": [
-          "Karınca",
-          "Örümcek",
-          "Arı",
-          "Kuş"
+          "Medd-i Lazım",
+          "İdgam-ı Mealgunne",
+          "İdgam-ı Bilâgunne",
+          "İzhar"
         ],
         "correctAnswerIndex": 1
       },
       {
-        "id": "gen-q-KrENViMJXNS0NcEGA9NA-14-4",
-        "question": "Felak kelimesinin sözlük anlamı nedir?",
+        "id": "gen-q-KrENViMJXNS0NcEGA9NA-13-2",
+        "question": "'خَيْرًا يَرَهُ' (hayray-yerahû) örneğinde tenvinden sonra hangi idgam harfi gelmiştir?",
         "options": [
-          "Gece",
-          "Güneş",
-          "Sabah",
-          "Yıldız"
+          "ي (Ya)",
+          "ر (Ra)",
+          "ل (Lam)",
+          "م (Mim)"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-KrENViMJXNS0NcEGA9NA-13-3",
+        "question": "Felak Suresi Kur'an'ın kaçıncı suresidir ve 'el-Felak' ne demektir?",
+        "options": [
+          "114. sure — İnsanlar",
+          "112. sure — Samimiyet",
+          "113. sure — Sabah aydınlığı / şafak",
+          "106. sure — Kabile"
         ],
         "correctAnswerIndex": 2
       },
       {
-        "id": "gen-q-KrENViMJXNS0NcEGA9NA-14-5",
-        "question": "Kur'an okunurken durak yerlerinde durmaya ne denir?",
+        "id": "gen-q-KrENViMJXNS0NcEGA9NA-13-4",
+        "question": "İdgam-ı Bilâgunne harfleri hangi iki harftir?",
         "options": [
-          "Gunne",
-          "Tenvin",
-          "Cezim",
-          "Vakıf"
+          "ل (Lam) ve ر (Ra)",
+          "ي ve و",
+          "م ve ن",
+          "ب ve ف"
         ],
-        "correctAnswerIndex": 3
+        "correctAnswerIndex": 0
       }
     ]
   },
   {
     "type": "flashcard",
-    "title": "🃏 3. KUR'AN-I KERİM'İ ÖĞRENİYORUM – Kavram Kartları",
+    "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Tenvin",
-        "definition": "Kelimenin son harfinde bulunan ve nun sesi veren çift hareke işaretidir."
+        "term": "مَنْ يَقُولُ / خَيْرًا يَرَهُ (Mealgunne - ي)",
+        "definition": "Mey-yekûlü / Hayray-yerahû — Sakin nun/tenvin + ي genizden birleşir."
       },
       {
-        "term": "Sakin Nun",
-        "definition": "Cezimli olan nun harfidir ve hem yazıda hem de okuyuşta açıkça yer alır."
+        "term": "مِنْ مَٓاءٍ / مِنْ نِعْمَةٍ / مِنْ وَلِيٍّ",
+        "definition": "Mim-mâin / Min-ni'metin / Miv-veliyyin — م، ن، و ile İdgam-ı Mealgunne."
       },
       {
-        "term": "İdgam",
-        "definition": "Sakin bir harfin, harekeli olan başka bir harfe katılarak şeddeli okunmasıdır."
+        "term": "مِنْ لَدُنْهُ / هُدًى لِلْمُتَّق۪ينَ (Bilâgunne - ل)",
+        "definition": "Mil-ledünnü / Hüdel-lilmüttekîn — Gunnesiz (genizsiz) katma yapılır."
       },
       {
-        "term": "İdgam Mealgunne",
-        "definition": "Sakin nun veya tenvinden sonra mim, nun, vaw, ya harflerinden birinin gelmesiyle oluşan İdgam Mealgunne kuralıdır."
+        "term": "مِنْ رَبِّهِمْ / غَفُورٌ رَح۪يمٌ (Bilâgunne - ر)",
+        "definition": "Mir-rabbihim / Ğafûrur-rahîm — ر harfine gunnesiz katılarak okunur."
       },
       {
-        "term": "İdgam Bilagunne",
-        "definition": "Sakin nun veya tenvinden sonra ra veya lam harflerinden birinin gelmesiyle oluşan gunnesiz idgamdır."
+        "term": "أُمَّةً وَسَطًا / فَاذْكُرُون۪ي أَذْكُرْكُمْ",
+        "definition": "Bakara 143 & 152: Dengeli ümmet olun; Beni anın ki ben de sizi anayım."
       },
       {
-        "term": "Gunne",
-        "definition": "Genizden çıkarılan, yani boğazın burna açıldığı boşluktan seslendirilen nağmeli sestir."
+        "term": "بَيْتُ الْعَنْكَبُوتِ (Ankebut 41)",
+        "definition": "Örümcek yuvası — Allah'tan başkasını koruyucu sanmanın çürüklüğünü anlatan benzetme."
       },
       {
-        "term": "Vakıf",
-        "definition": "Kur'an-ı Kerim okunurken durak yerlerinde durmaktır ve nefes almak veya anlamı pekiştirmek için yapılır."
+        "term": "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ • مِنْ شَرِّ مَا خَلَقَ",
+        "definition": "Felak 1-2: Sabahın Rabbine, yarattığı şeylerin şerrinden sığınırım."
       },
       {
-        "term": "Şedde",
-        "definition": "Bir harfin iki kez okunmasını sağlayan ve yazıda harfin üzerine konulan işarettir."
+        "term": "وَمِنْ شَرِّ غَاسِقٍ... وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+        "definition": "Felak 3-5: Karanlık gecenin, düğümlere üfleyenlerin ve hasetçinin şerrinden sığınırım."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tenvin\"",
-        "scrambledWord": "VTNNEİ",
-        "correctAnswer": "Tenvin"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَلْإِدْغَامُ — Katma, birleştirme): \"İDGAM\"",
+        "scrambledWord": "DMAGİ",
+        "correctAnswer": "İDGAM"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sakin Nun\"",
-        "scrambledWord": "ANKSİ NNU",
-        "correctAnswer": "Sakin Nun"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (ي م ن و ile gunneli): \"MEALGUNNE\"",
+        "scrambledWord": "ENUANELMG",
+        "correctAnswer": "MEALGUNNE"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İdgam\"",
-        "scrambledWord": "İGMDA",
-        "correctAnswer": "İdgam"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (ل ر ile gunnesiz): \"BİLÂGUNNE\"",
+        "scrambledWord": "BELUÂNNİG",
+        "correctAnswer": "BİLÂGUNNE"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İdgam Mealgunne\"",
-        "scrambledWord": "DMİGA GNEUMLENA",
-        "correctAnswer": "İdgam Mealgunne"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Genizden gelen tını): \"GUNNE\"",
+        "scrambledWord": "GNNUE",
+        "correctAnswer": "GUNNE"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İdgam Bilagunne\"",
-        "scrambledWord": "İDGMA NUABNLEGİ",
-        "correctAnswer": "İdgam Bilagunne"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (29. sure (Örümcek)): \"ANKEBUT\"",
+        "scrambledWord": "KNBUETA",
+        "correctAnswer": "ANKEBUT"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gunne\"",
-        "scrambledWord": "NEUGN",
-        "correctAnswer": "Gunne"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (113. sure (Sabah aydınlığı)): \"FELAK\"",
+        "scrambledWord": "ALKFE",
+        "correctAnswer": "FELAK"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vakıf\"",
-        "scrambledWord": "KFVAI",
-        "correctAnswer": "Vakıf"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (حَاسِدٍ إِذَا حَسَدَ): \"HASET\"",
+        "scrambledWord": "THSEA",
+        "correctAnswer": "HASET"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şedde\"",
-        "scrambledWord": "EŞEDD",
-        "correctAnswer": "Şedde"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (شَطْرَ الْمَسْجِدِ الْحَرَامِ): \"KIBLE\"",
+        "scrambledWord": "IKLEB",
+        "correctAnswer": "KIBLE"
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "notebookNote",
-    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
-    "noteTitle": "3. KUR'AN-I KERİM'İ ÖĞRENİYORUM - Önemli Ders Notları & Anahtar Kavramlar",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "3. Ünite: Kur'an-ı Kerim'i Öğreniyorum - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "Tenvin, kelime sonunda nun sesi veren çift hareke işaretidir.",
-      "Sakin nun, cezirli olan nun harfidir.",
-      "İdgam, sakin bir harfin harekeli harfe katılmasıdır.",
-      "Ankebut suresi 41. ayette yalnız Allah'a güvenmek gerektiği vurgulanır.",
-      "Felak suresi beş ayettir ve sığınma duası niteliğindedir."
+      "Tenvin/sakin nundan sonra ي ر م ل و ن harfleri gelirse İdgam (birleştirme) yapılır.",
+      "ي م ن و -> İdgam-ı Mealgunne (gunneli: مَنْ يَقُولُ mey-yekûlü); ل ر -> İdgam-ı Bilâgunne (gunnesiz: مِنْ رَبِّهِمْ mir-rabbihim).",
+      "Bakara 135-163'te kıblenin Kâbe'ye çevrilmesi, orta ümmet (أُمَّةً وَسَطًا) ve Safa-Merve anlatılır.",
+      "Ankebut 41 örümcek ağı benzetmesiyle yalnız Allah'a güvenmeyi; Felak Suresi (113/5 ayet) ise her şerden sabahın Rabbine sığınmayı öğretir."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Tenvin",
-        "definition": "Kelimenin son harfinde bulunan ve nun sesi veren çift hareke işaretidir."
+        "concept": "İdgam (اَلْإِدْغَامُ)",
+        "definition": "Bir harfi diğer harfe katarak şeddeli gibi okumaktır; tenvin ve sakin nun (نْ) sonrası ي ر م ل و ن ile olur."
       },
       {
-        "concept": "Sakin Nun",
-        "definition": "Cezimli olan nun harfidir ve hem yazıda hem de okuyuşta açıkça yer alır."
+        "concept": "İdgam-ı Mealgunne (ي م ن و)",
+        "definition": "Genizden (gunneli) birleştirerek okumaktır: مَنْ يَقُولُ (mey-yekûlü), مِنْ مَٓاءٍ (mim-mâin), مِنْ وَلِيٍّ (miv-veliyyin)."
       },
       {
-        "concept": "İdgam",
-        "definition": "Sakin bir harfin, harekeli olan başka bir harfe katılarak şeddeli okunmasıdır."
+        "concept": "İdgam-ı Bilâgunne (ل ر)",
+        "definition": "Gunnesiz (genizden ses vermeden) katmaktır: مِنْ لَدُنْهُ (mil-ledünnü), مِنْ رَبِّهِمْ (mir-rabbihim), غَفُورٌ رَح۪يمٌ."
       },
       {
-        "concept": "İdgam Mealgunne",
-        "definition": "Sakin nun veya tenvinden sonra mim, nun, vaw, ya harflerinden birinin gelmesiyle oluşan İdgam Mealgunne kuralıdır."
+        "concept": "Gunne (اَلْغُنَّةُ)",
+        "definition": "ن ve م harflerinin genizden gelen yaklaşık 1-1,5 elif süreli tatlı tınısıdır."
       },
       {
-        "concept": "İdgam Bilagunne",
-        "definition": "Sakin nun veya tenvinden sonra ra veya lam harflerinden birinin gelmesiyle oluşan gunnesiz idgamdır."
+        "concept": "Bakara 143-158",
+        "definition": "أُمَّةً وَسَطًا (Dengeli/orta ümmet), kıble dönüşü (المَسْجِدِ الْحَرَامِ), Safa-Merve ve فَاذْكُرُون۪ي أَذْكُرْكُمْ."
       },
       {
-        "concept": "Gunne",
-        "definition": "Genizden çıkarılan, yani boğazın burna açıldığı boşluktan seslendirilen nağmeli sestir."
+        "concept": "Ankebut Suresi (سُورَةُ الْعَنْكَبُوتِ)",
+        "definition": "29. sure (69 ayet): Allah'tan başkasına sığınanların durumu en zayıf ev olan örümcek ağına (بَيْتُ الْعَنْكَبُوتِ) benzetilir."
       },
       {
-        "concept": "Vakıf",
-        "definition": "Kur'an-ı Kerim okunurken durak yerlerinde durmaktır ve nefes almak veya anlamı pekiştirmek için yapılır."
+        "concept": "Felak Suresi (سُورَةُ الْفَلَقِ)",
+        "definition": "113. sure, 5 ayet: قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ — Her türlü şer ve hasetten sabahın Rabbine sığınma suresidir."
       },
       {
-        "concept": "Şedde",
-        "definition": "Bir harfin iki kez okunmasını sağlayan ve yazıda harfin üzerine konulan işarettir."
+        "concept": "Muavvizeteyn (اَلْمُعَوِّذَتَيْنِ)",
+        "definition": "Sığınma sureleri olarak bilinen Felak (اَلْفَلَقُ) ve Nâs (اَلنَّاسُ) surelerinin ortak adıdır."
       }
     ],
     "suggestedMinutes": 5,
@@ -385,38 +376,35 @@
   },
   {
     "type": "categoryTable",
-    "title": "📊 3. KUR'AN-I KERİM'İ ÖĞRENİYORUM Anlam Haritası",
-    "tableTitle": "Temel Boyutlar ve Örnekler",
-    "description": "Ünitede öğrenilen temel kavramlar ve sureler:",
+    "title": "📊 Ünite: Kur'an-ı Kerim'i Öğreniyorum - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "6. Sınıf 3. Ünite — İdgamlar, Ankebut ve Felak Suresi",
+    "description": "Tecvit kuralları, Arapça örnekler ve sure mesajları:",
     "categories": [
       {
-        "name": "Tecvit Kuralları",
-        "badge": "Kural",
+        "name": "İdgamlar (ي ر م ل و ن)",
+        "badge": "Tenvin & Sakin Nun",
         "color": "emerald",
         "items": [
-          "Tenvin",
-          "Sakin Nun",
-          "İdgam Mealgunne"
+          "Mealgunne (ي م ن و): مَنْ يَقُولُ • مِنْ مَٓاءٍ • خَيْرًا يَرَهُ",
+          "Bilâgunne (ل ر): مِنْ لَدُنْهُ • مِنْ رَبِّهِمْ • غَفُورٌ رَح۪يمٌ"
         ]
       },
       {
-        "name": "Sureler ve Ayetler",
-        "badge": "Sure",
+        "name": "Bakara & Ankebut",
+        "badge": "Ayet Mesajları",
         "color": "amber",
         "items": [
-          "Bakara Suresi",
-          "Ankebut Suresi",
-          "Felak Suresi"
+          "Bakara 143: أُمَّةً وَسَطًا • Bakara 152: فَاذْكُرُون۪ي أَذْكُرْكُمْ",
+          "Ankebut 41: وَإِنَّ أَوْهَنَ الْبُيُوتِ لَبَيْتُ الْعَنْكَبُوتِ"
         ]
       },
       {
-        "name": "Temel Terimler",
-        "badge": "Terim",
+        "name": "Felak Suresi (113)",
+        "badge": "5 Ayet",
         "color": "indigo",
         "items": [
-          "Gunne",
-          "Vakıf",
-          "Şedde"
+          "1-2: قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ • مِنْ شَرِّ مَا خَلَقَ",
+          "3-5: غَاسِقٍ إِذَا وَقَبَ • النَّفَّاثَاتِ • حَاسِدٍ إِذَا حَسَدَ"
         ]
       }
     ],
@@ -425,121 +413,121 @@
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Tenvin kelimenin son harfinde bulunur.",
-    "scrambledSentence": "Tenvin kelimenin son bulunur. harfinde",
+    "correctSentence": "İdgam kuralı tenvin veya sakin nunun sonraki harfe katılarak okunmasıdır.",
+    "scrambledSentence": "İdgam sonraki harfe veya kuralı nunun sakin tenvin okunmasıdır. katılarak",
     "isPublished": true
   },
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "Felak suresi beş ayetten oluşur.",
-    "scrambledSentence": "suresi oluşur. Felak beş ayetten",
+    "correctSentence": "Ankebut suresi Allah'tan başkasını koruyucu edinenlerin dayanağını örümcek ağına benzetir.",
+    "scrambledSentence": "benzetir. örümcek başkasını koruyucu dayanağını suresi Ankebut ağına edinenlerin Allah'tan",
     "isPublished": true
   },
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 3",
-    "correctSentence": "Yalnızca Allah'a güvenip sığınmalıyız.",
-    "scrambledSentence": "sığınmalıyız. Yalnızca Allah'a güvenip",
+    "correctSentence": "Felak suresi müminlere her türlü şerden ve hasetten Allah'a sığınmayı öğretir.",
+    "scrambledSentence": "ve öğretir. müminlere Allah'a şerden suresi sığınmayı Felak türlü her hasetten",
     "isPublished": true
   },
   {
     "type": "tf",
     "title": "❓ Doğru / Yanlış 1",
-    "statement": "Tenvin kelimenin sadece son harfinde bulunabilir.",
+    "statement": "مِنْ رَبِّهِمْ (mir-rabbihim) ve مِنْ لَدُنْهُ (mil-ledünnü) örnekleri İdgam-ı Bilâgunne kuralına aittir.",
     "isTrue": true,
     "isPublished": true
   },
   {
     "type": "tf",
     "title": "❓ Doğru / Yanlış 2",
-    "statement": "Felak suresi Medine'de inmiştir.",
+    "statement": "İdgam-ı Bilâgunne yapılırken ses genizde tutulup gunneli okunur.",
     "isTrue": false,
     "isPublished": true
   },
   {
     "type": "tf",
     "title": "❓ Doğru / Yanlış 3",
-    "statement": "Gunne genizden çıkarılan nağmeli bir sestir.",
+    "statement": "Felak Suresi 5 ayetten oluşur ve 113. suredir.",
     "isTrue": true,
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 1",
-    "question": "Aşağıdakilerden hangisi tenvin çeşitlerinden biri değildir?",
+    "question": "Aşağıdaki Arapça örneklerden hangisinde İDGAM-I MEALGUNNE vardır?",
     "options": [
-      "İki Üstün",
-      "İki Esre",
-      "İki Cezim",
-      "İki Ötre"
+      "مِنْ وَلِيٍّ (miv-veliyyin)",
+      "مِنْ رَبِّهِمْ (mir-rabbihim)",
+      "مِنْ لَدُنْهُ (mil-ledünnü)",
+      "قُلْ أَعُوذُ"
     ],
-    "correctAnswer": "İki Cezim",
+    "correctAnswer": "مِنْ وَلِيٍّ (miv-veliyyin)",
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 2",
-    "question": "Ankebut suresinin 41. ayetinde hangi kavramın zayıflığı vurgulanır?",
+    "question": "Felak Suresi'nin ilk ayeti aşağıdakilerden hangisidir?",
     "options": [
-      "Dağlar",
-      "Denizler",
-      "Yıldızlar",
-      "Örümcek yuvası"
+      "قُلْ أَعُوذُ بِرَبِّ النَّاسِ",
+      "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ",
+      "قُلْ هُوَ اللّٰهُ أَحَدٌ",
+      "لِإ۪يلَافِ قُرَيْشٍ"
     ],
-    "correctAnswer": "Örümcek yuvası",
+    "correctAnswer": "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ",
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 3",
-    "question": "Aşağıdakilerden hangisi Felak suresinin özelliklerindendir?",
+    "question": "'اَلْعَنْكَبُوتُ' (el-Ankebût) kelimesinin Türkçe anlamı nedir?",
     "options": [
-      "Beş ayettir",
-      "On ayettir",
-      "Medine'de inmiştir",
-      "Kur'an'ın ilk suresidir"
+      "Arı",
+      "Karınca",
+      "Örümcek",
+      "Fil"
     ],
-    "correctAnswer": "Beş ayettir",
+    "correctAnswer": "Örümcek",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Tenvin kelimenin son harfinde bulunan ve ___ sesi veren çift harekedir.",
+    "sentenceWithBlank": "مَنْ يَقُولُ (mey-yekûlü) ve خَيْرًا يَرَهُ örnekleri genizden ses verildiği için ___ kuralıdır.",
     "options": [
-      "mim",
-      "nun",
-      "ra",
-      "lam"
+      "İdgam-ı Mealgunne",
+      "İdgam-ı Bilâgunne",
+      "İzhar",
+      "İklap"
     ],
-    "correctAnswer": "nun",
+    "correctAnswer": "İdgam-ı Mealgunne",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Felak suresi adını sabah anlamına gelen ___ kelimesinden alır.",
+    "sentenceWithBlank": "Ankebut 41. ayette evlerin en zayıfı olan ___ (بَيْتُ الْعَنْكَبُوتِ) örnek verilir.",
     "options": [
-      "şer",
-      "vakıf",
-      "felak",
-      "gunne"
+      "örümcek ağı",
+      "kuş yuvası",
+      "çadır",
+      "mağara"
     ],
-    "correctAnswer": "felak",
+    "correctAnswer": "örümcek ağı",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 3",
-    "sentenceWithBlank": "Sakin bir harfin harekeli başka bir harfe katılmasına ___ denir.",
+    "sentenceWithBlank": "Felak Suresi'nde sabahın Rabbine sığınılan 5. ayet kötülüklerinden biri de ___ (حَاسِدٍ) yani kıskançlık edenin şerridir.",
     "options": [
-      "vakıf",
-      "şedde",
-      "tenvin",
-      "idgam"
+      "hasetçinin",
+      "yolcunun",
+      "çocuğun",
+      "komşunun"
     ],
-    "correctAnswer": "idgam",
+    "correctAnswer": "hasetçinin",
     "isPublished": true
   }
 ]

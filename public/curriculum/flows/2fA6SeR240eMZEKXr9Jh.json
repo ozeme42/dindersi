@@ -1,375 +1,537 @@
 [
   {
-    "tag": "Merak & Düşünce Sorusu",
-    "isPublished": true,
-    "thoughtStarter": "Sizce bir kitabı okumaya başlamadan önce ona saygı göstermek neden önemlidir? Arkadaşlarınızla fikirlerinizi paylaşın.",
     "type": "hookQuestion",
-    "question": "Eğer dünyanın en önemli ve değerli mesajı size gönderilseydi, onu okumak için nasıl davranırdınız?",
-    "title": "🤔 Derse Başlarken: Bir Düşünelim!"
-  },
-  {
-    "isPublished": true,
-    "type": "objectiveList",
-    "items": [
-      "Kur'an-ı Kerim'in anlamını ve temel özelliklerini açıklayabileceksiniz.",
-      "Kur'an-ı Kerim'i öğrenmenin ve okumanın dinimizdeki önemini kavrayabileceksiniz.",
-      "Kur'an okumanın adabına uygun davranabilecek ve kuralları uygulayabileceksiniz."
-    ],
-    "title": "🎯 Öğrenme Hedefleri"
-  },
-  {
-    "title": "Anahtar Kavramlar",
-    "items": [
-      {
-        "concept": "Eûzübesmele",
-        "definition": "İslam'ın kutsal kitabını okumaya başlarken sırasıyla şeytandan Allah'a sığınma ve Allah'ın adıyla başlama cümlelerinin birlikte söylenmesidir."
-      },
-      {
-        "definition": "'Esirgeyen ve bağışlayan Allah'ın adıyla' anlamına gelen 'Bismillahirrahmanirrahim' sözüdür.",
-        "concept": "Besmele"
-      },
-      {
-        "definition": "Kıyamet gününde inananların bağışlanması ve ödüllendirilmesi için Allah katında bulunulacak yardım ve aracılıktır.",
-        "concept": "Şefaat"
-      },
-      {
-        "concept": "Kur'an-ı Kerim",
-        "definition": "Yüce Allah tarafından Cebrail (as) aracılığıyla Hz. Muhammed'e (sav) gönderilen, 114 sureden oluşan ve günümüze kadar hiç değişmeden gelen ilahi kitaptır."
-      },
-      {
-        "definition": "Yüce Allah'ın buyruklarını, emir ve yasaklarını melek aracılığıyla peygamberlerine bildirmesidir.",
-        "concept": "Vahiy"
-      },
-      {
-        "definition": "Her türlü kötülükten Yüce Allah'a sığınıp yalnızca O'ndan yardım istemek amacıyla söylenen 'Eûzü billâhi mineşşeytânirracîm' ifadesidir.",
-        "concept": "İstiaze"
-      },
-      {
-        "concept": "Abdest",
-        "definition": "İlahî kitabı okumadan veya ona dokunmadan önce yapılan, hem bedensel hem de manevi temizlik sağlayan ibadet hazırlığıdır."
-      }
-    ],
-    "type": "conceptExplanation"
-  },
-  {
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "type": "activityLink",
-    "isPublished": true,
-    "activityLabel": "Kelime Avı",
-    "activityType": "/oyunlar/kelime-avi/oyun",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "title": "🎮 Kelime Avı Etkinliği",
-    "topicId": "2fA6SeR240eMZEKXr9Jh"
-  },
-  {
-    "type": "pdfSlide",
-    "title": "PDF / Sunu Slaytı",
-    "pdfUrl": "https://drive.google.com/file/d/1pDzcCrjW1K2Mec709JGUQEk3RGEh3p5d/view?usp=drive_link"
-  },
-  {
-    "title": "Görsel İnceleme",
-    "imageUrl": "https://lh3.googleusercontent.com/d/1p7lTb3F2XkcknP3u8JpYdxqL9u9tWYMF",
-    "type": "visual"
-  },
-  {
-    "title": "Bilgi Kartları",
-    "cards": [
-      {
-        "term": "Abdest",
-        "definition": "İlahî kitabı okumadan veya ona dokunmadan önce yapılan, hem bedensel hem de manevi temizlik sağlayan ibadet hazırlığıdır."
-      },
-      {
-        "definition": "'Esirgeyen ve bağışlayan Allah'ın adıyla' anlamına gelen 'Bismillahirrahmanirrahim' sözüdür.",
-        "term": "Besmele"
-      },
-      {
-        "term": "Kur'an-ı Kerim",
-        "definition": "Yüce Allah tarafından Cebrail (as) aracılığıyla Hz. Muhammed'e (sav) gönderilen, 114 sureden oluşan ve günümüze kadar hiç değişmeden gelen ilahi kitaptır."
-      },
-      {
-        "definition": "İslam'ın kutsal kitabını okumaya başlarken sırasıyla şeytandan Allah'a sığınma ve Allah'ın adıyla başlama cümlelerinin birlikte söylenmesidir.",
-        "term": "Eûzübesmele"
-      },
-      {
-        "definition": "Her türlü kötülükten Yüce Allah'a sığınıp yalnızca O'ndan yardım istemek amacıyla söylenen 'Eûzü billâhi mineşşeytânirracîm' ifadesidir.",
-        "term": "İstiaze"
-      },
-      {
-        "term": "Vahiy",
-        "definition": "Yüce Allah'ın buyruklarını, emir ve yasaklarını melek aracılığıyla peygamberlerine bildirmesidir."
-      },
-      {
-        "definition": "Kıyamet gününde inananların bağışlanması ve ödüllendirilmesi için Allah katında bulunulacak yardım ve aracılıktır.",
-        "term": "Şefaat"
-      }
-    ],
-    "type": "flashcard"
-  },
-  {
-    "cards": [
-      {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Eûzübesmele\"",
-        "scrambledWord": "ZEESÛÜBMEEL",
-        "correctAnswer": "EÛZÜBESMELE"
-      },
-      {
-        "correctAnswer": "BESMELE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Besmele\"",
-        "scrambledWord": "EEESBML"
-      },
-      {
-        "scrambledWord": "TEŞAAF",
-        "correctAnswer": "ŞEFAAT",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şefaat\""
-      },
-      {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kur'an-ı Kerim\"",
-        "scrambledWord": "NAIKUR KREMİ",
-        "correctAnswer": "KURANI KERİM"
-      },
-      {
-        "scrambledWord": "YHVİA",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vahiy\"",
-        "correctAnswer": "VAHİY"
-      },
-      {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İstiaze\"",
-        "scrambledWord": "İSAİZTE",
-        "correctAnswer": "İSTİAZE"
-      },
-      {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Abdest\"",
-        "correctAnswer": "ABDEST",
-        "scrambledWord": "DAESBT"
-      }
-    ],
-    "type": "anagramFlashcard",
-    "title": "Anagram Kartları"
-  },
-  {
-    "isPublished": true,
-    "tableTitle": "Kur'an'ın Kimliği, Amaçları ve Okuma Kuralları",
-    "type": "categoryTable",
-    "categories": [
-      {
-        "items": [
-          "610 yılı Ramazan ayının Kadir Gecesi'nde indirilmeye başlanmıştır.",
-          "Fâtiha suresi ile başlar, Nâs suresiyle son bulur.",
-          "Toplam 114 sureden oluşur ve yaklaşık 23 yılda tamamlanmıştır."
-        ],
-        "name": "Temel Kimlik Bilgileri",
-        "badge": "Vahiy Bilgisi",
-        "color": "emerald"
-      },
-      {
-        "color": "amber",
-        "badge": "Hayat Kılavuzu",
-        "items": [
-          "İnsanlara adaleti, doğruluğu, iyiliği ve güzel ahlakı öğütlemek.",
-          "İnsanın Allah'a, kendisine ve topluma karşı görevlerini bildirmek.",
-          "Ayetler üzerinde derinlemesine düşünerek ibret ve öğüt alınmasını sağlamak."
-        ],
-        "name": "İndiriliş Amaçları"
-      },
-      {
-        "items": [
-          "Okurken ve ona dokunurken abdestli olmaya özen göstermek.",
-          "Okumaya 'Eûzübesmele' (İstiaze) çekerek başlamak.",
-          "Okunurken saygı, sessizlik ve dikkatle dinlemek."
-        ],
-        "name": "Okuma ve Dinleme Adabı",
-        "color": "indigo",
-        "badge": "Saygı ve Hürmet"
-      }
-    ],
-    "description": "Kur'an-ı Kerim'i daha iyi tanımak ve ona hürmet etmek için bilmemiz gereken üç temel alan.",
-    "title": "📖 Kur'an-ı Kerim Bilgi ve Adap Tablosu"
-  },
-  {
-    "title": "Kur'an-ı Kerim Nedir?",
-    "content": "<ul><li>Kur'an-ı Kerim, Yüce Allah tarafından tüm insanlığa gönderilen İslam'ın kutsal kitabıdır.</li><li>Cebrail aleyhisselam aracılığıyla Hz. Muhammed'e Arapça olarak indirilmiştir.</li><li>610 yılı Ramazan ayında Kadir Gecesi'nde indirilmeye başlanmıştır.</li><li>Yaklaşık yirmi üç yılda tamamlanmış ve hiç değiştirilmeden günümüze gelmiştir.</li><li>Yüz on dört sureden oluşur; Fâtiha suresiyle başlar, Nâs suresiyle biter.</li></ul>",
-    "type": "content",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Kur'an-ı Kerim'i (الْقُرْاٰنُ الْكَرِيمُ) okumaya başlamadan önce abdest alıp Eûzü-Besmele çekmemizin anlamı sizce nedir?",
+    "thoughtStarter": "Peygamberimizin (s.a.v.) 'Sizin en hayırlınız Kur'an'ı öğrenen ve öğretendir' hadisini ve İlk inen اِقْرَأْ (Oku) ayetini düşünelim.",
     "isPublished": true
   },
   {
-    "content": "<ul><li>Kur'an-ı Kerim, İslam'ın temel kaynağıdır.</li><li>Bilinçli bir Müslüman öncelikle Kur'an-ı Kerim'i okumayı öğrenir.</li><li>Kur'an okumak kıyamet gününde okuyucusuna şefaatçi olacaktır.</li><li>Peygamberimiz Kur'an'ı öğrenen ve öğretenlerin en hayırlı kimseler olduğunu belirtmiştir.</li><li>Kur'an okumak Müslümanlar için bir ibadettir ve insana sevap kazandırır.</li></ul>",
-    "title": "Kur'an-ı Kerim'i Öğrenmenin ve Okumanın Önemi",
-    "isPublished": true,
-    "type": "content"
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Kur'an-ı Kerim'in (الْقُرْاٰنُ الْكَرِيمُ) tanımını, gönderiliş amacını ve yaklaşık 23 yıllık vahiy (وَحْيٌ) sürecini açıklayabileceksiniz.",
+      "Kur'an okuma adabının başında gelen İstiaze (أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجِيمِ) ve Besmele'yi (بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ) Arapça yazısı, okunuşu ve anlamıyla öğrenebileceksiniz.",
+      "Tertil (تَرْتِيلٌ) üzere, saygı ve huşu içinde Kur'an okuma alışkanlığı kazanabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Kur'an-ı Kerim (الْقُرْاٰنُ الْكَرِيمُ)",
+        "definition": "Hz. Muhammed'e (s.a.v.) Cebrail (عَلَيْهِ السَّلَامُ) aracılığıyla 23 yılda indirilen son ilahi kitaptır."
+      },
+      {
+        "concept": "Vahiy (اَلْوَحْيُ)",
+        "definition": "Yüce Allah'ın emir ve mesajlarını peygamberlerine bildirmesidir. İlk emir: اِقْرَأْ (İkra' — Oku!)."
+      },
+      {
+        "concept": "İstiaze / Eûzü (اَلْاِسْتِعَاذَةُ)",
+        "definition": "أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجِيمِ (Eûzü billâhi mineş-şeytânir-racîm) — Şeytanın şerrinden Allah'a sığınmaktır."
+      },
+      {
+        "concept": "Besmele (اَلْبَسْمَلَةُ)",
+        "definition": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ (Bismillâhir-rahmânir-rahîm) — Rahmân ve Rahîm olan Allah'ın adıyla başlamaktır."
+      },
+      {
+        "concept": "Tertil (اَلتَّرْتِيلُ)",
+        "definition": "Kur'an'ı acele etmeden, harflerin hakkını vererek tane tane okumaktır (وَرَتِّلِ الْقُرْاٰنَ تَرْتِيلًا)."
+      },
+      {
+        "concept": "Mushaf (اَلْمُصْحَفُ)",
+        "definition": "İki kapak arasında yazılı hâle getirilmiş Kur'an-ı Kerim sayfalarının bütünüdür."
+      },
+      {
+        "concept": "Tilavet (اَلتِّلَاوَةُ)",
+        "definition": "Kur'an-ı Kerim'i anlamını düşünerek, sesli ve güzel bir şekilde okumaktır."
+      },
+      {
+        "concept": "Huşu (اَلْخُشُوعُ)",
+        "definition": "Kur'an okurken ve dinlerken kalpten saygı, sükûnet ve dikkat duymaktır."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Kur'an okumaya abdestli şekilde Eûzü-Besmele çekerek ve tertil üzere başlamalıyız.",
+    "scrambledSentence": "tertil üzere abdestli okumaya başlamalıyız. ve çekerek Eûzü-Besmele Kur'an şekilde",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Kur'an-ı Kerim Nedir ve Nasıl İndirilmiştir?"
+      },
+      {
+        "number": 2,
+        "title": "Kur'an Öğrenmenin Önemi ve Eûzü-Besmele"
+      },
+      {
+        "number": 3,
+        "title": "Kur'an-ı Kerim Okumanın Adabı ve Tertil"
+      }
+    ],
+    "isPublished": true
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "Kur'an-ı Kerim'in Gönderiliş Amacı",
-    "content": "<ul><li>Kur'an, insanlara doğru yolu gösteren bir rehberdir.</li><li>Adaleti, doğruluğu ve iyiliği öğütler.</li><li>İnsanların görev ve sorumluluklarını bildirir.</li><li>Ahiret hayatının varlığını haber vererek insanları iyilik yapmaya teşvik eder.</li><li>Sadece okunması değil, ayetleri üzerinde düşünülmesi ve öğüt alınması için indirilmiştir.</li></ul>"
+    "title": "Kur'an-ı Kerim Nedir ve Nasıl İndirilmiştir?",
+    "content": "<ul><li>Kur'an-ı Kerim (<mark>الْقُرْاٰنُ الْكَرِيمُ</mark>), Arapça 'okumak' anlamındaki <mark>قَرَأَ</mark> (karae) kökünden türemiştir ve yaklaşık <strong>23 yılda</strong> parça parça indirilmiştir.</li><li>İlk vahyedilen ayetler Alak Suresi 1. ayettir: <mark>اِقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ</mark> (İkra' bismi rabbikellezî halak — Yaratan Rabbinin adıyla oku!).</li><li>Hz. Muhammed'e (s.a.v.) Cebrail aracılığıyla indirilen ve tevâtürle günümüze bozulmadan ulaşan son kutsal kitaptır.</li></ul>",
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "content": "<ul><li>Kur'an okurken ve ona dokunurken abdestli olmaya özen gösterilir.</li><li>Kur'an okumaya Eûzü besmele yani istiaze ile başlanır.</li><li>İstiaze, kötülüklerden Allah'a sığınmak ve yardım istemektir.</li><li>Kur'an-ı Kerim okunurken ses çıkarılmadan saygı ve ilgiyle dinlenir.</li><li>Kur'an dinleyen kişilere Allah katından merhamet verileceği müjdelenmiştir.</li></ul>",
-    "title": "Kur'an-ı Kerim Okumanın Adabı"
-  },
-  {
-    "isPublished": true,
-    "correctSentence": "Kur'an-ı Kerim'e saygı göstermenin bir yolu okurken abdestli olmaktır",
-    "type": "sentenceScramble",
-    "scrambledSentence": "saygı Kur'an-ı Kerim'e okurken abdestli olmaktır göstermenin bir yolu",
-    "title": "🧩 Cümle Kurma 1"
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "scrambledSentence": "edilir okumaya istiaze Kur'an-ı Kerim'i başlanırken",
-    "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "Kur'an-ı Kerim'i okumaya başlanırken istiaze edilir"
-  },
-  {
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
-    "isPublished": true,
-    "type": "trueFalseList",
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
     "questions": [
       {
-        "isTrue": true,
-        "statement": "Kur'an-ı Kerim, Fâtiha suresiyle başlayıp Nâs suresiyle biter."
+        "id": "gen-q-2fA6SeR240eMZEKXr9Jh-9-1",
+        "question": "Kur'an-ı Kerim'de ilk inen ayet olan 'اِقْرَأْ بِاسْمِ رَبِّكَ' ifadesinin Türkçe anlamı nedir?",
+        "options": [
+          "Sabırlı olun!",
+          "Yaratan Rabbinin adıyla oku!",
+          "Namazı dosdoğru kılın!",
+          "Allah birdir!"
+        ],
+        "correctAnswerIndex": 1
       },
       {
-        "isTrue": false,
-        "statement": "Kur'an-ı Kerim sadece okunması için gönderilmiş bir kitaptır, üzerinde düşünmeye gerek yoktur."
+        "id": "gen-q-2fA6SeR240eMZEKXr9Jh-9-2",
+        "question": "Kur'an okumaya başlarken söylediğimiz 'أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجِيمِ' ifadesi hangi terimle adlandırılır?",
+        "options": [
+          "Tertil",
+          "Mushaf",
+          "Besmele",
+          "İstiaze"
+        ],
+        "correctAnswerIndex": 3
       },
       {
-        "statement": "Kur'an-ı Kerim'e saygı göstermek için abdestli olmaya özen gösterilir.",
-        "isTrue": true
+        "id": "gen-q-2fA6SeR240eMZEKXr9Jh-9-3",
+        "question": "Müzzemmil Suresi 4. ayette geçen 'وَرَتِّلِ الْقُرْاٰنَ تَرْتِيلًا' emri Kur'an'ı nasıl okumamızı ister?",
+        "options": [
+          "Çok hızlı ve ezbere",
+          "İçinden sessizce",
+          "Tane tane, kurallarına uyarak (tertil ile)",
+          "Sadece hafta sonları"
+        ],
+        "correctAnswerIndex": 2
       },
       {
-        "isTrue": false,
-        "statement": "İstiaze ifadesinden önce Besmele çekilir."
+        "id": "gen-q-2fA6SeR240eMZEKXr9Jh-9-4",
+        "question": "Kur'an-ı Kerim yaklaşık kaç yılda parça parça indirilmiştir?",
+        "options": [
+          "40 yılda",
+          "23 yılda",
+          "5 yılda",
+          "10 yılda"
+        ],
+        "correctAnswerIndex": 1
       }
     ]
   },
   {
-    "question": "Aşağıdakilerden hangisi Kur'an-ı Kerim'in özelliklerinden biri değildir?",
-    "correctAnswer": "Değişikliğe uğrayarak günümüze gelmiştir.",
-    "title": "❓ Kontrol Sorusu 1",
-    "type": "mcq",
-    "isPublished": true,
-    "options": [
-      "Yüce Allah tarafından gönderilmiştir.",
-      "Cebrail (as) aracılığıyla indirilmiştir.",
-      "Hz. Muhammed'e gönderilmiştir.",
-      "Değişikliğe uğrayarak günümüze gelmiştir."
+    "type": "content",
+    "title": "Kur'an Öğrenmenin Önemi ve Eûzü-Besmele",
+    "content": "<ul><li>Peygamber Efendimiz (s.a.v.): <mark>خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْاٰنَ وَعَلَّمَهُ</mark> (Hayruküm men tealleme'l-Kur'âne ve allemehû — <em>Sizin en hayırlınız Kur'an'ı öğrenen ve öğreteninizdir</em>) buyurmuştur.</li><li>Nahl Suresi 98. ayet gereği okumaya <strong>İstiaze</strong> ile başlanır: <mark>أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجِيمِ</mark> (Eûzü billâhi mineş-şeytânir-racîm).</li><li>Ardından <strong>Besmele</strong> çekilir: <mark>بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ</mark> (Bismillâhir-rahmânir-rahîm).</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Kur'an-ı Kerim (الْقُرْاٰنُ الْكَرِيمُ) okumaya başlamadan önce abdest alır ve [1] (أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجِيمِ) söyleyerek şeytandan Allah'a sığınırız.\nArdından [2] (بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ) çekerek Yüce Allah'ın adıyla okumaya başlarız.\nHarfleri acele etmeden, kurallarına uygun ve tane tane okumaya ise [3] (تَرْتِيلٌ) adı verilir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Eûzü",
+        "hint": "İstiaze ifadesi"
+      },
+      {
+        "id": "2",
+        "targetWord": "Besmele",
+        "hint": "Bismillahirrahmanirrahim"
+      },
+      {
+        "id": "3",
+        "targetWord": "tertil",
+        "hint": "Tane tane güzel okuma"
+      }
+    ],
+    "distractors": [
+      "vahiy",
+      "mushaf"
     ]
   },
   {
-    "options": [
-      "İstiaze",
-      "Besmele",
-      "Mahreç",
-      "Hareke"
-    ],
-    "title": "❓ Kontrol Sorusu 2",
-    "isPublished": true,
-    "question": "Kur'an-ı Kerim okumaya başlamadan önce çekilen 'Eûzü billâhi mineşşeytânirracîm' ifadesine ne ad verilir?",
-    "correctAnswer": "İstiaze",
-    "type": "mcq"
+    "type": "content",
+    "title": "Kur'an-ı Kerim Okumanın Adabı ve Tertil",
+    "content": "<ul><li><strong>Temizlik ve Saygı:</strong> Kur'an-ı Kerim'e abdestli dokunmak, temiz ve düzenli bir yerde kıbleye yönelerek oturmak edeptendir.</li><li><strong>Tertil (تَرْتِيلٌ):</strong> Müzzemmil Suresi 4. ayette <mark>وَرَتِّلِ الْقُرْاٰنَ تَرْتِيلًا</mark> (Ve rettili'l-Kur'âne tertîlâ) buyrulduğu gibi harfleri tane tane okumak gerekir.</li><li><strong>Dinleme Adabı:</strong> A'raf 204 gereği Kur'an okunurken susup dikkatle dinlemek (<mark>فَاسْتَمِعُوا لَهُ وَأَنْصِتُوا</mark>) gerekir.</li></ul>",
+    "isPublished": true
   },
   {
-    "correctAnswer": "Dinlemeli ve susmalıyız",
-    "options": [
-      "Yüksek sesle konuşmalıyız",
-      "Dinlemeli ve susmalıyız",
-      "Başka bir işle uğraşmalıyız",
-      "Bulunduğumuz yerden ayrılmalıyız"
-    ],
-    "title": "❓ Kontrol Sorusu 3",
-    "type": "mcq",
-    "isPublished": true,
-    "question": "A'râf suresi 204. ayete göre Kur'an-ı Kerim okunduğunda ne yapmalıyız?"
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "balon",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-2fA6SeR240eMZEKXr9Jh-13-1",
+        "question": "'خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْاٰنَ وَعَلَّمَهُ' hadisinin anlamı aşağıdakilerden hangisidir?",
+        "options": [
+          "Okurken yüksek sesle bağırın.",
+          "Sizin en hayırlınız Kur'an'ı öğrenen ve öğretendir.",
+          "Kur'an'ı sadece büyükler okumalıdır.",
+          "Her gün bir sure ezberleyin."
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-2fA6SeR240eMZEKXr9Jh-13-2",
+        "question": "'بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ' (Besmele) ile Allah'ın hangi isimleri anılır?",
+        "options": [
+          "Semî ve Basîr",
+          "Kuddûs ve Selâm",
+          "Alîm ve Hakîm",
+          "Rahmân ve Rahîm"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-2fA6SeR240eMZEKXr9Jh-13-3",
+        "question": "Aşağıdakilerden hangisi Kur'an okuma adabına aykırıdır?",
+        "options": [
+          "Tane tane okumak",
+          "Okunurken gürültü yapıp konuşmak",
+          "Abdestli olmak",
+          "Eûzü-Besmele çekmek"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-2fA6SeR240eMZEKXr9Jh-13-4",
+        "question": "İki kapak arasında toplanmış yazılı Kur'an kitabına ne ad verilir?",
+        "options": [
+          "Tecvit",
+          "Huşu",
+          "Mushaf (اَلْمُصْحَفُ)",
+          "İstiaze"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
   },
   {
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 1",
-    "correctAnswer": "ilahi",
-    "options": [
-      "ilahi",
-      "beşeri",
-      "tarihi",
-      "edebi"
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "اَلْقُرْاٰنُ الْكَرِيمُ (el-Kur'ânü'l-Kerîm)",
+        "definition": "Hz. Muhammed'e (s.a.v.) 23 yılda vahyedilen son ilahi kitap; 'okumak' (قَرَأَ) kökündendir."
+      },
+      {
+        "term": "اِقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ",
+        "definition": "İkra' bismi rabbikellezî halak — 'Yaratan Rabbinin adıyla oku!' (İlk inen ayet, Alak 1)."
+      },
+      {
+        "term": "أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+        "definition": "Eûzü billâhi mineş-şeytânir-racîm — Kovulmuş şeytandan Allah'a sığınırım (İstiaze)."
+      },
+      {
+        "term": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ",
+        "definition": "Bismillâhir-rahmânir-rahîm — Rahmân ve Rahîm olan Allah'ın adıyla (Besmele)."
+      },
+      {
+        "term": "وَرَتِّلِ الْقُرْاٰنَ تَرْتِيلًا",
+        "definition": "Ve rettili'l-Kur'âne tertîlâ — 'Kur'an'ı tane tane, ağır ağır oku!' (Müzzemmil 4)."
+      },
+      {
+        "term": "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْاٰنَ وَعَلَّمَهُ",
+        "definition": "Hayruküm men tealleme'l-Kur'âne ve allemehû — 'En hayırlınız Kur'an'ı öğrenen ve öğretendir.'"
+      },
+      {
+        "term": "اَلْمُصْحَفُ (Mushaf)",
+        "definition": "Kur'an-ı Kerim ayetlerinin iki kapak arasında bir araya getirilmiş yazılı şeklidir."
+      },
+      {
+        "term": "اَلْخُشُوعُ (Huşu)",
+        "definition": "Kur'an okurken ve dinlerken gösterilen içten saygı, tevazu ve dikkat halidir."
+      }
     ],
-    "type": "fitb",
-    "sentenceWithBlank": "Kur'an-ı Kerim, Cebrail (as) aracılığıyla Hz. Muhammed'e gönderilen ___ bir kitaptır."
+    "isPublished": true
   },
   {
-    "type": "fitb",
-    "options": [
-      "istiğfar",
-      "istiaze",
-      "besmele",
-      "mahreç"
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ): \"BESMELE\"",
+        "scrambledWord": "ELEMEBS",
+        "correctAnswer": "BESMELE"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (أَعُوذُ بِاللّٰهِ): \"İSTİAZE\"",
+        "scrambledWord": "İETSİZA",
+        "correctAnswer": "İSTİAZE"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (وَرَتِّلِ الْقُرْاٰنَ تَرْتِيلًا): \"TERTİL\"",
+        "scrambledWord": "TLERTİ",
+        "correctAnswer": "TERTİL"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَلْمُصْحَفُ): \"MUSHAF\"",
+        "scrambledWord": "HMASFU",
+        "correctAnswer": "MUSHAF"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَلتِّلَاوَةُ): \"TİLAVET\"",
+        "scrambledWord": "TELATVİ",
+        "correctAnswer": "TİLAVET"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَلْوَحْيُ): \"VAHİY\"",
+        "scrambledWord": "HYVİA",
+        "correctAnswer": "VAHİY"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Temizlik adabı): \"ABDEST\"",
+        "scrambledWord": "BEASDT",
+        "correctAnswer": "ABDEST"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَلْخُشُوعُ): \"HUŞU\"",
+        "scrambledWord": "UŞUH",
+        "correctAnswer": "HUŞU"
+      }
     ],
-    "isPublished": true,
-    "correctAnswer": "istiaze",
-    "title": "✍️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Kur'an okunurken kovulmuş şeytandan Allah'a sığınmaya ___ denir."
+    "isPublished": true
   },
   {
-    "notes": [
-      "1. Kur'an-ı Kerim, Yüce Allah tarafından Cebrail (as) aracılığıyla Hz. Muhammed'e (sav) indirilen İslam'ın temel kaynağıdır.",
-      "2. Kur'an-ı Kerim'i okumak, anlamak ve emirlerini hayata geçirmek her Müslüman için temel bir sorumluluk ve ibadettir.",
-      "3. Sevgili Peygamberimiz (sav), Kur'an-ı Kerim'i öğrenen ve öğreten kimselerin insanların en hayırlısı olduğunu belirtmiştir.",
-      "4. Kur'an-ı Kerim okumaya başlamadan önce abdest alarak bedensel ve manevi temizlik sağlamaya özen gösterilmelidir.",
-      "5. Kur'an okumaya başlarken önce Allah'a sığınma ifadesi olan 'istiaze', ardından 'besmele' çekilir.",
-      "6. Kur'an-ı Kerim okunduğu zaman onu saygı, dikkat ve sükûnetle dinlemek Yüce Allah'ın merhametine erişmenin bir yoludur."
-    ],
-    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
     "type": "notebookNote",
-    "isPublished": true,
-    "suggestedMinutes": 5,
-    "noteTitle": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı - Önemli Ders Notları & Anahtar Kavramlar",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı - Önemli Ders Notları & Arapça Örnekler",
+    "notes": [
+      "Kur'an-ı Kerim yaklaşık 23 yılda vahyedilmiştir; ilk inen ayet اِقْرَأْ بِاسْمِ رَبِّكَ (Oku!) ayetidir.",
+      "Kur'an okumaya başlarken önce Eûzü (أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجِيمِ), sonra Besmele (بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ) okunur.",
+      "Tertil (تَرْتِيلٌ), Kur'an'ı acele etmeden, harflerin mahreç ve kurallarına dikkat ederek tane tane okumaktır.",
+      "Kur'an okunurken sessizce dinlenir, abdestli ve saygılı olunur."
+    ],
     "conceptDefinitions": [
       {
-        "definition": "Yüce Allah tarafından Cebrail (as) aracılığıyla Hz. Muhammed'e (sav) gönderilen, 114 sureden oluşan ve günümüze kadar hiç değişmeden gelen ilahi kitaptır.",
-        "concept": "Kur'an-ı Kerim"
+        "concept": "Kur'an-ı Kerim (الْقُرْاٰنُ الْكَرِيمُ)",
+        "definition": "Hz. Muhammed'e (s.a.v.) Cebrail (عَلَيْهِ السَّلَامُ) aracılığıyla 23 yılda indirilen son ilahi kitaptır."
       },
       {
-        "definition": "Her türlü kötülükten Yüce Allah'a sığınıp yalnızca O'ndan yardım istemek amacıyla söylenen 'Eûzü billâhi mineşşeytânirracîm' ifadesidir.",
-        "concept": "İstiaze"
+        "concept": "Vahiy (اَلْوَحْيُ)",
+        "definition": "Yüce Allah'ın emir ve mesajlarını peygamberlerine bildirmesidir. İlk emir: اِقْرَأْ (İkra' — Oku!)."
       },
       {
-        "concept": "Besmele",
-        "definition": "'Esirgeyen ve bağışlayan Allah'ın adıyla' anlamına gelen 'Bismillahirrahmanirrahim' sözüdür."
+        "concept": "İstiaze / Eûzü (اَلْاِسْتِعَاذَةُ)",
+        "definition": "أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجِيمِ (Eûzü billâhi mineş-şeytânir-racîm) — Şeytanın şerrinden Allah'a sığınmaktır."
       },
       {
-        "definition": "İlahî kitabı okumadan veya ona dokunmadan önce yapılan, hem bedensel hem de manevi temizlik sağlayan ibadet hazırlığıdır.",
-        "concept": "Abdest"
+        "concept": "Besmele (اَلْبَسْمَلَةُ)",
+        "definition": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ (Bismillâhir-rahmânir-rahîm) — Rahmân ve Rahîm olan Allah'ın adıyla başlamaktır."
       },
       {
-        "concept": "Eûzübesmele",
-        "definition": "İslam'ın kutsal kitabını okumaya başlarken sırasıyla şeytandan Allah'a sığınma ve Allah'ın adıyla başlama cümlelerinin birlikte söylenmesidir."
+        "concept": "Tertil (اَلتَّرْتِيلُ)",
+        "definition": "Kur'an'ı acele etmeden, harflerin hakkını vererek tane tane okumaktır (وَرَتِّلِ الْقُرْاٰنَ تَرْتِيلًا)."
       },
       {
-        "concept": "Vahiy",
-        "definition": "Yüce Allah'ın buyruklarını, emir ve yasaklarını melek aracılığıyla peygamberlerine bildirmesidir."
+        "concept": "Mushaf (اَلْمُصْحَفُ)",
+        "definition": "İki kapak arasında yazılı hâle getirilmiş Kur'an-ı Kerim sayfalarının bütünüdür."
       },
       {
-        "concept": "Şefaat",
-        "definition": "Kıyamet gününde inananların bağışlanması ve ödüllendirilmesi için Allah katında bulunulacak yardım ve aracılıktır."
+        "concept": "Tilavet (اَلتِّلَاوَةُ)",
+        "definition": "Kur'an-ı Kerim'i anlamını düşünerek, sesli ve güzel bir şekilde okumaktır."
+      },
+      {
+        "concept": "Huşu (اَلْخُشُوعُ)",
+        "definition": "Kur'an okurken ve dinlerken kalpten saygı, sükûnet ve dikkat duymaktır."
       }
-    ]
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
   },
   {
-    "title": "💡 Anahtar Çıkarımlar & İpuçları",
-    "content": "<ul><li>Kur'an-ı Kerim, Yüce Allah tarafından Hz. Muhammed'e Cebrail aracılığıyla gönderilen ilahi bir kitaptır.</li><li>Kur'an okumak bir ibadettir ve kıyamet gününde okuyucusuna şefaatçi olacaktır.</li><li>Kur'an-ı Kerim'e abdestli dokunulur ve okunmaya eûzübesmele ile başlanır.</li></ul>",
-    "isPublished": true,
-    "type": "content"
+    "type": "categoryTable",
+    "title": "📊 Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "Kur'an-ı Kerim Okuma Adabı ve Temel İfadeler",
+    "description": "Okumaya hazırlık, başlangıç ifadeleri ve okuyuş ilkeleri:",
+    "categories": [
+      {
+        "name": "Başlangıç İfadeleri",
+        "badge": "Arapça & Okunuş",
+        "color": "emerald",
+        "items": [
+          "İstiaze: أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+          "Besmele: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ",
+          "İlk Emir: اِقْرَأْ بِاسْمِ رَبِّكَ (Alak 1)"
+        ]
+      },
+      {
+        "name": "Okuma Adabı",
+        "badge": "Hazırlık",
+        "color": "amber",
+        "items": [
+          "Abdest almak ve temiz ortamda oturmak",
+          "Mushaf'ı (اَلْمُصْحَفُ) saygıyla yüksekte tutmak",
+          "Okunurken susup dinlemek (A'raf 204)"
+        ]
+      },
+      {
+        "name": "Güzel Okuyuş",
+        "badge": "İlkeler",
+        "color": "indigo",
+        "items": [
+          "Tertil (تَرْتِيلٌ): Tane tane ve kurallı okuma",
+          "Tilavet (تِلَاوَةٌ): Anlamını düşünerek okuma",
+          "Huşu (خُشُوعٌ): Kalpten saygı ve dikkat"
+        ]
+      }
+    ],
+    "isPublished": true
   },
   {
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "type": "activityLink",
-    "isPublished": false,
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Kavram Eşleştirme"
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Kur'an-ı Kerim okumaya başlarken Eûzü ve Besmele çekmek Allah'ın emridir.",
+    "scrambledSentence": "Kur'an-ı okumaya başlarken ve Allah'ın Eûzü emridir. çekmek Kerim Besmele",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Tertil Kur'an ayetlerini acele etmeden tane tane ve kurallı okumaktır.",
+    "scrambledSentence": "ayetlerini tane Tertil ve Kur'an etmeden kurallı acele okumaktır. tane",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Peygamberimiz Kur'an'ı öğrenen ve öğreten kişilerin en hayırlılar olduğunu müjdelemiştir.",
+    "scrambledSentence": "müjdelemiştir. öğreten olduğunu kişilerin ve hayırlılar Kur'an'ı Peygamberimiz en öğrenen",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Kur'an-ı Kerim okumaya başlarken şeytandan Allah'a sığınmak için بِسْمِ اللّٰهِ ifadesinden önce أَعُوذُ بِاللّٰهِ... okunur.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Kur'an-ı Kerim tek bir gecede kitap hâlinde eksiksiz olarak indirilmiştir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Tertil (تَرْتِيلٌ), Kur'an'ı harflerin hakkını vererek ağır ağır ve tane tane okumaktır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdaki Arapça ifadelerden hangisi 'Rahmân ve Rahîm olan Allah'ın adıyla' anlamına gelir?",
+    "options": [
+      "سُبْحَانَ اللّٰهِ",
+      "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ",
+      "اَلْحَمْدُ لِلّٰهِ",
+      "أَعُوذُ بِاللّٰهِ"
+    ],
+    "correctAnswer": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Kur'an-ı Kerim'de ilk vahyedilen ayet aşağıdakilerden hangisidir?",
+    "options": [
+      "اِقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ",
+      "قُلْ هُوَ اللّٰهُ أَحَدٌ",
+      "اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِينَ",
+      "إِنَّٓا أَعْطَيْنَاكَ الْكَوْثَرَ"
+    ],
+    "correctAnswer": "اِقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Kur'an-ı Kerim okunurken dinleyenlerin nasıl davranması gerekir?",
+    "options": [
+      "Yüksek sesle konuşması",
+      "Başka işlerle meşgul olması",
+      "Susup dikkatle dinlemesi",
+      "Aceleyle okumayı kesmesi"
+    ],
+    "correctAnswer": "Susup dikkatle dinlemesi",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kur'an okumaya başlarken 'أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجِيمِ' söyleyerek ___ yaparız.",
+    "options": [
+      "istiaze",
+      "tekbir",
+      "selam",
+      "secde"
+    ],
+    "correctAnswer": "istiaze",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Kur'an ayetlerini harflerin hakkını vererek tane tane okumaya ___ denir.",
+    "options": [
+      "tertil",
+      "mushaf",
+      "tefsir",
+      "hatim"
+    ],
+    "correctAnswer": "tertil",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Kur'an-ı Kerim'in iki kapak arasında toplanmış yazılı hâline ___ adı verilir.",
+    "options": [
+      "Mushaf",
+      "İstiaze",
+      "Sure",
+      "Harekeler"
+    ],
+    "correctAnswer": "Mushaf",
+    "isPublished": true
   }
 ]

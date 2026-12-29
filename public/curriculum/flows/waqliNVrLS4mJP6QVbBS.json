@@ -3,17 +3,17 @@
     "type": "hookQuestion",
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "Kur'an-ı Kerim'in iç düzenini oluşturan bölümleri ve namaz dualarının anlamlarını hiç merak ettiniz mi?",
-    "thoughtStarter": "Kutsal kitabımızın bölümleri ve okuduğumuz duaların hayatımızdaki yerini birlikte keşfedelim.",
+    "question": "Kur'an-ı Kerim'deki 114 sure, 30 cüz ve 604 sayfalık iç düzenin neden bu kadar titiz korunduğunu hiç düşündünüz mü?",
+    "thoughtStarter": "Ayet, sure, cüz ve hizip kavramlarını; peltek harfleri (ث ذ ظ), Bakara 84-105'i ve Salli-Barik dualarını Arapça metinleriyle keşfedelim.",
     "isPublished": true
   },
   {
     "type": "objectiveList",
     "title": "🎯 Ünite Öğrenme Hedefleri",
     "items": [
-      "Kur'an-ı Kerim'in iç düzenini ve temel bölümlerini kavrayabileceksiniz.",
-      "Peltek harflerin mahreçlerini ve doğru seslendirilmesini açıklayabileceksiniz.",
-      "Salli ve Barik dualarını anlamlarıyla birlikte öğrenip yorumlayabileceksiniz."
+      "Kur'an-ı Kerim'in iç düzenini oluşturan vahiy (اَلْوَحْيُ), ayet (اَلْاٰيَةُ), sure (اَلسُّورَةُ), cüz (اَلْجُزْءُ) ve hizip (اَلْحِزْبُ) kavramlarını açıklayabileceksiniz.",
+      "Peltek harfler olan ث (Se), ذ (Zel) ve ظ (Zı) harflerini keskin harflerle karıştırmadan örnek kelimelerle (ثُمَّ, ذٰلِكَ, ظَلَمُوا) telaffuz edebileceksiniz.",
+      "Bakara 84–105. ayetleri ve Salli-Barik dualarını (اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ... / اَللّٰهُمَّ بَارِكْ عَلٰى مُحَمَّدٍ...) Arapça okunuş ve anlamlarıyla kavrayabileceksiniz."
     ],
     "isPublished": true
   },
@@ -22,43 +22,43 @@
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Kur'an-ı Kerim",
-        "definition": ""
+        "concept": "Ayet & Sure (اَلْاٰيَةُ / اَلسُّورَةُ)",
+        "definition": "Kur'an'da 114 sure ve 6236 civarı ayet vardır; ilk sure Fatiha (اَلْفَاتِحَةُ), son sure Nâs'tır (اَلنَّاسُ)."
       },
       {
-        "concept": "Vahiy",
-        "definition": ""
+        "concept": "Cüz & Hizip (اَلْجُزْءُ / اَلْحِزْبُ)",
+        "definition": "20 sayfalık bölüme Cüz (toplam 30 cüz, 604 sayfa), cüzün her 5 sayfalık parçasına Hizip denir."
       },
       {
-        "concept": "Cebrail",
-        "definition": ""
+        "concept": "Peltek Se (ث)",
+        "definition": "İnce ve peltektir: ثَبَتَ (sebete), كَث۪يرًا (kesîran), ثُمَّ (sümme) — س (Sin) ile karıştırılmaz."
       },
       {
-        "concept": "Vahiy Kâtibi",
-        "definition": ""
+        "concept": "Peltek Zel (ذ)",
+        "definition": "İnce ve peltektir: ذٰلِكَ (zâlike), ذَكَرَ (zekera), عَذَابٌ (azâbün) — ز (Ze) ile karıştırılmaz."
       },
       {
-        "concept": "Cüz",
-        "definition": ""
+        "concept": "Peltek Zı (ظ)",
+        "definition": "Kalın ve peltektir: ظَلَمُوا (zalemû), عَظ۪يمٌ (azîmün), حَفِظَ (hafiza)."
       },
       {
-        "concept": "Hizip",
-        "definition": ""
+        "concept": "Bakara 84-105",
+        "definition": "وَإِذْ أَخَذْنَا م۪يثَاقَكُمْ (Ahit) ve 104. ayetteki لَا تَقُولُوا رَاعِنَا وَقُولُوا انْظُرْنَا (Nezaket uyarısı)."
       },
       {
-        "concept": "Ayet",
-        "definition": ""
+        "concept": "Salli Duası (اَللّٰهُمَّ صَلِّ)",
+        "definition": "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلٰى إِبْرَاه۪يمَ... — Salavat duasıdır."
       },
       {
-        "concept": "Ayet Durağı",
-        "definition": ""
+        "concept": "Barik Duası (اَللّٰهُمَّ بَارِكْ)",
+        "definition": "اَللّٰهُمَّ بَارِكْ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ... — Rahmet ve bereket dileğidir."
       }
     ],
     "isPublished": true
   },
   {
     "type": "activityLink",
-    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
     "activityType": "/oyunlar/kelime-avi/oyun",
     "courseId": "jNuWVWjo3Mq4RegZIVVH",
@@ -80,56 +80,28 @@
     }
   },
   {
-    "isPublished": true,
-    "type": "htmlSlide",
-    "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Kur'an-ı Kerim İç Düzeni - Akıllı Tahta Etkinlikleri</title>\n    <script src=\"https://cdn.tailwindcss.com\"></script>\n    <link href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css\" rel=\"stylesheet\">\n    <link href=\"https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Amiri:wght@700&display=swap\" rel=\"stylesheet\">\n    <style>\n        body {\n            font-family: 'Fredoka', sans-serif;\n            background-color: #ecfdf5;\n            user-select: none; /* Metin seçimini engelle (dokunmatik için iyi) */\n        }\n        .arabic {\n            font-family: 'Amiri', serif;\n        }\n        .touch-btn {\n            transition: transform 0.1s, background-color 0.2s;\n        }\n        .touch-btn:active {\n            transform: scale(0.95);\n        }\n        /* Kart Çevirme Efekti */\n        .perspective {\n            perspective: 1000px;\n        }\n        .card-inner {\n            position: relative;\n            width: 100%;\n            height: 100%;\n            text-align: center;\n            transition: transform 0.6s;\n            transform-style: preserve-3d;\n        }\n        .card-front, .card-back {\n            position: absolute;\n            width: 100%;\n            height: 100%;\n            backface-visibility: hidden;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            border-radius: 1rem;\n            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);\n        }\n        .card-back {\n            transform: rotateY(180deg);\n        }\n        .flipped .card-inner {\n            transform: rotateY(180deg);\n        }\n    </style>\n</head>\n<body class=\"h-screen flex flex-col overflow-hidden\">\n\n    <!-- Navbar / Header -->\n    <header class=\"bg-emerald-600 text-white p-4 shadow-lg flex justify-between items-center z-10\">\n        <h1 class=\"text-3xl font-bold\"><i class=\"fas fa-chalkboard-teacher mr-3\"></i>6. Sınıf Akıllı Tahta Etkinlikleri</h1>\n        <button onclick=\"goHome()\" class=\"bg-emerald-800 hover:bg-emerald-900 text-white px-6 py-2 rounded-xl text-xl font-bold shadow transition\">\n            <i class=\"fas fa-home\"></i> Ana Menü\n        </button>\n    </header>\n\n    <!-- MAIN CONTENT AREA -->\n    <main id=\"game-container\" class=\"flex-grow relative flex items-center justify-center p-6\">\n        \n        <!-- MENU SCREEN -->\n        <div id=\"menu-screen\" class=\"w-full max-w-6xl grid grid-cols-1 md:grid-cols-3 gap-8\">\n            <div onclick=\"startGame('quiz')\" class=\"touch-btn cursor-pointer bg-white border-b-8 border-blue-500 rounded-3xl p-10 shadow-2xl flex flex-col items-center justify-center hover:bg-blue-50 h-96\">\n                <i class=\"fas fa-question-circle text-8xl text-blue-500 mb-6\"></i>\n                <h2 class=\"text-4xl font-bold text-gray-700\">Bilgi Yarışması</h2>\n                <p class=\"text-xl text-gray-500 mt-4\">Soruları bil, puanları topla!</p>\n            </div>\n\n            <div onclick=\"startGame('cards')\" class=\"touch-btn cursor-pointer bg-white border-b-8 border-orange-500 rounded-3xl p-10 shadow-2xl flex flex-col items-center justify-center hover:bg-orange-50 h-96\">\n                <i class=\"fas fa-layer-group text-8xl text-orange-500 mb-6\"></i>\n                <h2 class=\"text-4xl font-bold text-gray-700\">Kavram Kartları</h2>\n                <p class=\"text-xl text-gray-500 mt-4\">Ayet, Sure, Cüz ve Hizip öğren.</p>\n            </div>\n\n            <div onclick=\"startGame('peltek')\" class=\"touch-btn cursor-pointer bg-white border-b-8 border-purple-500 rounded-3xl p-10 shadow-2xl flex flex-col items-center justify-center hover:bg-purple-50 h-96\">\n                <span class=\"arabic text-8xl text-purple-500 mb-6\">ث ذ ظ</span>\n                <h2 class=\"text-4xl font-bold text-gray-700\">Peltek Harf Avı</h2>\n                <p class=\"text-xl text-gray-500 mt-4\">Doğru harfi bulabilir misin?</p>\n            </div>\n        </div>\n\n        <!-- 1. QUIZ GAME SCREEN -->\n        <div id=\"quiz-screen\" class=\"hidden w-full max-w-5xl h-full flex flex-col justify-center\">\n            <div class=\"bg-white rounded-3xl shadow-2xl border-4 border-emerald-200 p-8 h-full flex flex-col\">\n                <div class=\"flex justify-between text-2xl font-bold text-emerald-700 mb-6\">\n                    <span id=\"quiz-progress\">Soru 1/5</span>\n                    <span id=\"quiz-score\">Puan: 0</span>\n                </div>\n                \n                <div class=\"flex-grow flex items-center justify-center mb-8\">\n                    <h2 id=\"question-text\" class=\"text-4xl md:text-5xl font-bold text-center text-gray-800 leading-tight\">\n                        Soru yükleniyor...\n                    </h2>\n                </div>\n\n                <div id=\"options-container\" class=\"grid grid-cols-2 gap-6 h-64\">\n                    <!-- Options will be injected here -->\n                </div>\n            </div>\n        </div>\n\n        <!-- 2. FLASHCARDS SCREEN -->\n        <div id=\"cards-screen\" class=\"hidden w-full max-w-6xl h-full flex flex-col items-center justify-center\">\n            <h2 class=\"text-4xl font-bold text-emerald-800 mb-8\">Kartın Arkasında Ne Var? (Dokun ve Çevir)</h2>\n            <div class=\"grid grid-cols-2 gap-8 w-full h-3/4\">\n                \n                <!-- Card 1 -->\n                <div class=\"perspective cursor-pointer\" onclick=\"flipCard(this)\">\n                    <div class=\"card-inner w-full h-full bg-white rounded-3xl\">\n                        <div class=\"card-front bg-blue-100 border-4 border-blue-400\">\n                            <h3 class=\"text-5xl font-bold text-blue-700\">AYET</h3>\n                        </div>\n                        <div class=\"card-back bg-blue-600 text-white border-4 border-blue-800\">\n                            <p class=\"text-3xl font-bold px-4\">Kur'an-ı Kerim'in her bir cümlesidir.</p>\n                        </div>\n                    </div>\n                </div>\n\n                <!-- Card 2 -->\n                <div class=\"perspective cursor-pointer\" onclick=\"flipCard(this)\">\n                    <div class=\"card-inner w-full h-full bg-white rounded-3xl\">\n                        <div class=\"card-front bg-orange-100 border-4 border-orange-400\">\n                            <h3 class=\"text-5xl font-bold text-orange-700\">SURE</h3>\n                        </div>\n                        <div class=\"card-back bg-orange-600 text-white border-4 border-orange-800\">\n                            <p class=\"text-3xl font-bold px-4\">Ayetlerden oluşan, en az 3 ayetli bölümdür.</p>\n                        </div>\n                    </div>\n                </div>\n\n                <!-- Card 3 -->\n                <div class=\"perspective cursor-pointer\" onclick=\"flipCard(this)\">\n                    <div class=\"card-inner w-full h-full bg-white rounded-3xl\">\n                        <div class=\"card-front bg-purple-100 border-4 border-purple-400\">\n                            <h3 class=\"text-5xl font-bold text-purple-700\">CÜZ</h3>\n                        </div>\n                        <div class=\"card-back bg-purple-600 text-white border-4 border-purple-800\">\n                            <p class=\"text-3xl font-bold px-4\">20 Sayfadan oluşan her bir bölümdür.</p>\n                        </div>\n                    </div>\n                </div>\n\n                <!-- Card 4 -->\n                <div class=\"perspective cursor-pointer\" onclick=\"flipCard(this)\">\n                    <div class=\"card-inner w-full h-full bg-white rounded-3xl\">\n                        <div class=\"card-front bg-rose-100 border-4 border-rose-400\">\n                            <h3 class=\"text-5xl font-bold text-rose-700\">HİZİP</h3>\n                        </div>\n                        <div class=\"card-back bg-rose-600 text-white border-4 border-rose-800\">\n                            <p class=\"text-3xl font-bold px-4\">Her cüzün 5 sayfalık (1/4) bölümüdür.</p>\n                        </div>\n                    </div>\n                </div>\n\n            </div>\n        </div>\n\n        <!-- 3. PELTEK GAME SCREEN -->\n        <div id=\"peltek-screen\" class=\"hidden w-full max-w-5xl h-full flex flex-col items-center justify-center\">\n            <h2 class=\"text-4xl font-bold text-emerald-800 mb-4\">Hangisi Peltek Harf?</h2>\n            <p class=\"text-2xl text-gray-600 mb-10\">Aşağıdaki harflerden peltek olanına dokun!</p>\n            \n            <div id=\"peltek-container\" class=\"flex justify-center gap-10\">\n                <!-- Letters injected here -->\n            </div>\n            \n            <div id=\"peltek-feedback\" class=\"mt-10 h-20 text-4xl font-bold text-center\"></div>\n            <button onclick=\"nextPeltekLevel()\" class=\"mt-6 bg-emerald-500 text-white px-8 py-4 rounded-xl text-2xl font-bold hidden\" id=\"next-peltek-btn\">Sıradaki <i class=\"fas fa-arrow-right\"></i></button>\n        </div>\n\n        <!-- RESULT SCREEN (Shared) -->\n        <div id=\"result-screen\" class=\"hidden w-full flex flex-col items-center justify-center text-center animate-bounce\">\n            <i class=\"fas fa-trophy text-9xl text-yellow-400 mb-6\"></i>\n            <h2 class=\"text-6xl font-bold text-gray-800 mb-4\">Tebrikler!</h2>\n            <p id=\"final-message\" class=\"text-3xl text-gray-600 mb-8\">Etkinliği tamamladınız.</p>\n            <button onclick=\"goHome()\" class=\"bg-emerald-600 text-white px-10 py-5 rounded-full text-3xl font-bold shadow-lg hover:bg-emerald-700 transition\">\n                Tekrar Oyna\n            </button>\n        </div>\n\n    </main>\n\n    <script>\n        // --- DATA ---\n        const quizData = [\n            {\n                q: \"Kur'an-ı Kerim'in her 20 sayfalık bölümüne ne ad verilir?\",\n                options: [\"Sure\", \"Ayet\", \"Cüz\", \"Hizip\"],\n                correct: 2 // Index of correct answer\n            },\n            {\n                q: \"Aşağıdakilerden hangisi bir 'Peltek' harf DEĞİLDİR?\",\n                options: [\"ث (Se)\", \"ذ (Zel)\", \"ظ (Za)\", \"ب (Be)\"],\n                correct: 3\n            },\n            {\n                q: \"Salli ve Barik duaları namazın neresinde okunur?\",\n                options: [\"İlk oturuşta\", \"Rükuda\", \"Son oturuşta\", \"Secdede\"],\n                correct: 2\n            },\n            {\n                q: \"Bir cüz kaç hizipten oluşur?\",\n                options: [\"2 Hizip\", \"4 Hizip\", \"5 Hizip\", \"10 Hizip\"],\n                correct: 1\n            },\n            {\n                q: \"Kur'an-ı Kerim'deki sure sayısı kaçtır?\",\n                options: [\"114\", \"99\", \"40\", \"30\"],\n                correct: 0\n            }\n        ];\n\n        const peltekLevels = [\n            { letters: [\"ب\", \"ث\", \"ج\"], correct: 1 },\n            { letters: [\"س\", \"د\", \"ذ\"], correct: 2 },\n            { letters: [\"ظ\", \"ط\", \"ع\"], correct: 0 },\n            { letters: [\"ر\", \"ز\", \"ذ\"], correct: 2 },\n            { letters: [\"ث\", \"ش\", \"ص\"], correct: 0 }\n        ];\n\n        // --- STATE ---\n        let currentQuizIndex = 0;\n        let score = 0;\n        let currentPeltekIndex = 0;\n\n        // --- NAVIGATION FUNCTIONS ---\n        function hideAllScreens() {\n            document.getElementById('menu-screen').classList.add('hidden');\n            document.getElementById('quiz-screen').classList.add('hidden');\n            document.getElementById('cards-screen').classList.add('hidden');\n            document.getElementById('peltek-screen').classList.add('hidden');\n            document.getElementById('result-screen').classList.add('hidden');\n        }\n\n        function goHome() {\n            hideAllScreens();\n            document.getElementById('menu-screen').classList.remove('hidden');\n            // Reset states if needed\n            resetCardFlips();\n        }\n\n        function startGame(gameType) {\n            hideAllScreens();\n            if (gameType === 'quiz') {\n                currentQuizIndex = 0;\n                score = 0;\n                document.getElementById('quiz-screen').classList.remove('hidden');\n                loadQuestion();\n            } else if (gameType === 'cards') {\n                document.getElementById('cards-screen').classList.remove('hidden');\n            } else if (gameType === 'peltek') {\n                currentPeltekIndex = 0;\n                document.getElementById('peltek-screen').classList.remove('hidden');\n                loadPeltekLevel();\n            }\n        }\n\n        function showResult(message) {\n            hideAllScreens();\n            document.getElementById('result-screen').classList.remove('hidden');\n            document.getElementById('final-message').innerText = message;\n        }\n\n        // --- QUIZ LOGIC ---\n        function loadQuestion() {\n            const qData = quizData[currentQuizIndex];\n            document.getElementById('question-text').innerText = qData.q;\n            document.getElementById('quiz-progress').innerText = `Soru ${currentQuizIndex + 1}/${quizData.length}`;\n            document.getElementById('quiz-score').innerText = `Puan: ${score}`;\n\n            const optionsContainer = document.getElementById('options-container');\n            optionsContainer.innerHTML = '';\n\n            qData.options.forEach((opt, index) => {\n                const btn = document.createElement('button');\n                btn.className = \"bg-emerald-100 border-b-4 border-emerald-400 text-gray-800 text-3xl font-bold rounded-xl hover:bg-emerald-200 transition p-4 touch-btn\";\n                btn.innerText = opt;\n                btn.onclick = () => checkAnswer(index, btn);\n                optionsContainer.appendChild(btn);\n            });\n        }\n\n        function checkAnswer(selectedIndex, btnElement) {\n            // Disable all buttons\n            const buttons = document.querySelectorAll('#options-container button');\n            buttons.forEach(b => b.disabled = true);\n\n            const correctIndex = quizData[currentQuizIndex].correct;\n\n            if (selectedIndex === correctIndex) {\n                btnElement.classList.remove('bg-emerald-100', 'border-emerald-400');\n                btnElement.classList.add('bg-green-500', 'border-green-700', 'text-white');\n                score += 20;\n                playSound(true);\n            } else {\n                btnElement.classList.remove('bg-emerald-100', 'border-emerald-400');\n                btnElement.classList.add('bg-red-500', 'border-red-700', 'text-white');\n                // Highlight correct one\n                buttons[correctIndex].classList.add('bg-green-500', 'text-white');\n                playSound(false);\n            }\n\n            document.getElementById('quiz-score').innerText = `Puan: ${score}`;\n\n            setTimeout(() => {\n                currentQuizIndex++;\n                if (currentQuizIndex < quizData.length) {\n                    loadQuestion();\n                } else {\n                    showResult(`Toplam Puanın: ${score}`);\n                }\n            }, 1500);\n        }\n\n        // --- FLASHCARD LOGIC ---\n        function flipCard(cardElement) {\n            cardElement.classList.toggle('flipped');\n        }\n        \n        function resetCardFlips() {\n            document.querySelectorAll('.perspective').forEach(card => card.classList.remove('flipped'));\n        }\n\n        // --- PELTEK GAME LOGIC ---\n        function loadPeltekLevel() {\n            const level = peltekLevels[currentPeltekIndex];\n            const container = document.getElementById('peltek-container');\n            const feedback = document.getElementById('peltek-feedback');\n            const nextBtn = document.getElementById('next-peltek-btn');\n\n            container.innerHTML = '';\n            feedback.innerText = '';\n            nextBtn.classList.add('hidden');\n\n            level.letters.forEach((letter, index) => {\n                const div = document.createElement('div');\n                div.className = \"w-48 h-48 bg-white border-4 border-gray-300 rounded-full flex items-center justify-center cursor-pointer shadow-lg hover:bg-gray-50 touch-btn\";\n                div.innerHTML = `<span class=\"arabic text-8xl\">${letter}</span>`;\n                div.onclick = () => checkPeltek(index, div);\n                container.appendChild(div);\n            });\n        }\n\n        function checkPeltek(selectedIndex, divElement) {\n            const correctIndex = peltekLevels[currentPeltekIndex].correct;\n            const feedback = document.getElementById('peltek-feedback');\n            \n            // Disable clicks\n            const allDivs = document.getElementById('peltek-container').children;\n            for(let d of allDivs) d.style.pointerEvents = 'none';\n\n            if (selectedIndex === correctIndex) {\n                divElement.classList.add('bg-green-100', 'border-green-500');\n                divElement.querySelector('span').classList.add('text-green-600');\n                feedback.innerHTML = '<span class=\"text-green-600\"><i class=\"fas fa-check\"></i> Harika! Bu harf Peltek.</span>';\n                playSound(true);\n            } else {\n                divElement.classList.add('bg-red-100', 'border-red-500');\n                divElement.querySelector('span').classList.add('text-red-600');\n                \n                // Show correct one\n                const correctDiv = allDivs[correctIndex];\n                correctDiv.classList.add('bg-green-100', 'border-green-500');\n                \n                feedback.innerHTML = '<span class=\"text-red-600\"><i class=\"fas fa-times\"></i> Yanlış. Yeşil olan Peltek.</span>';\n                playSound(false);\n            }\n\n            document.getElementById('next-peltek-btn').classList.remove('hidden');\n        }\n\n        function nextPeltekLevel() {\n            currentPeltekIndex++;\n            if (currentPeltekIndex < peltekLevels.length) {\n                loadPeltekLevel();\n            } else {\n                showResult(\"Tüm Peltek harfleri buldun!\");\n            }\n        }\n\n        // --- UTILS ---\n        function playSound(isCorrect) {\n            // Simple visual feedback instead of audio to avoid autoplay issues\n            const body = document.body;\n            if(isCorrect) {\n                body.style.backgroundColor = \"#d1fae5\"; // Greenish\n            } else {\n                body.style.backgroundColor = \"#fee2e2\"; // Reddish\n            }\n            setTimeout(() => {\n                body.style.backgroundColor = \"#ecfdf5\"; // Reset\n            }, 300);\n        }\n\n    </script>\n</body>\n</html>",
-    "content": {
-      "title": "",
-      "categories": [],
-      "text": "",
-      "definition": "",
-      "items": [],
-      "term": ""
-    },
-    "title": "İnteraktif Sunum"
-  },
-  {
-    "content": {
-      "items": [],
-      "categories": [],
-      "text": "",
-      "definition": "",
-      "title": "",
-      "term": ""
-    },
-    "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>6. Sınıf 1. Ünite Özeti</title>\n    <script src=\"https://cdn.tailwindcss.com\"></script>\n    <link href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css\" rel=\"stylesheet\">\n    <link href=\"https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Roboto:wght@400;700&display=swap\" rel=\"stylesheet\">\n    <style>\n        :root {\n            font-size: 16px; /* Base font size for scaling */\n        }\n        body {\n            font-family: 'Roboto', sans-serif;\n            background-color: #374151;\n            color: #1f2937;\n            overflow: hidden;\n        }\n        .handwritten {\n            font-family: 'Patrick Hand', cursive;\n        }\n        .board-card {\n            background-color: #fff;\n            background-image: linear-gradient(#e5e7eb 1px, transparent 1px);\n            background-size: 100% 2rem;\n            box-shadow: 0 10px 25px rgba(0,0,0,0.3);\n            line-height: 2rem;\n        }\n        .marker-highlight {\n            background: linear-gradient(120deg, #fde68a 0%, #fde68a 100%);\n            background-repeat: no-repeat;\n            background-size: 100% 40%;\n            background-position: 0 80%;\n        }\n        /* Custom Scrollbar */\n        ::-webkit-scrollbar {\n            width: 12px;\n        }\n        ::-webkit-scrollbar-track {\n            background: #f1f1f1;\n            border-radius: 10px;\n        }\n        ::-webkit-scrollbar-thumb {\n            background: #cbd5e1;\n            border-radius: 10px;\n        }\n        ::-webkit-scrollbar-thumb:hover {\n            background: #94a3b8;\n        }\n    </style>\n</head>\n<body class=\"h-screen flex flex-col p-4\">\n\n    <!-- Control Bar -->\n    <div class=\"flex justify-between items-center mb-4 bg-gray-800 p-3 rounded-2xl shadow-lg\">\n        <h1 class=\"text-white text-xl md:text-2xl font-bold ml-4\">\n            <span class=\"text-yellow-400\">1. ÜNİTE:</span> Kur'an'ı Tanıyalım\n        </h1>\n        <div class=\"flex gap-2\">\n            <button onclick=\"changeFontSize(-1)\" class=\"bg-gray-600 hover:bg-gray-500 text-white px-4 py-2 rounded-xl text-lg font-bold transition shadow\" title=\"Yazıyı Küçült\">\n                <i class=\"fas fa-minus\"></i> A\n            </button>\n            <button onclick=\"changeFontSize(1)\" class=\"bg-gray-600 hover:bg-gray-500 text-white px-4 py-2 rounded-xl text-lg font-bold transition shadow\" title=\"Yazıyı Büyüt\">\n                <i class=\"fas fa-plus\"></i> A\n            </button>\n            <button onclick=\"toggleFullScreen()\" class=\"bg-blue-600 hover:bg-blue-500 text-white px-6 py-2 rounded-xl text-lg font-bold transition shadow\" title=\"Tam Ekran\">\n                <i class=\"fas fa-expand\"></i> Tam Ekran\n            </button>\n        </div>\n    </div>\n\n    <!-- CONTENT AREA -->\n    <div class=\"flex-grow relative w-full h-full overflow-hidden\">\n        \n        <div class=\"board-card h-full w-full rounded-3xl p-8 overflow-y-auto border-t-8 border-yellow-400 relative\">\n            <!-- Pin Icon -->\n            <div class=\"absolute top-4 left-1/2 transform -translate-x-1/2 text-red-500 text-5xl opacity-80\">\n                <i class=\"fas fa-thumbtack\"></i>\n            </div>\n\n            <div class=\"grid grid-cols-1 md:grid-cols-2 gap-12 mt-8\">\n                <!-- Sol Sütun: Temel Bilgiler -->\n                <div class=\"bg-yellow-50 p-6 rounded-2xl border-l-4 border-yellow-300\">\n                    <h2 class=\"text-3xl font-bold text-indigo-700 mb-4 border-b-2 border-indigo-200 inline-block pb-1\">1. Temel Kavramlar</h2>\n                    <ul class=\"text-2xl space-y-4 handwritten text-gray-800\">\n                        <li class=\"flex items-start\"><i class=\"fas fa-star text-yellow-500 mt-1 mr-3\"></i> <span><strong>Ayet:</strong> Kur'an'ın her bir cümlesidir. Duraklarla ayrılır.</span></li>\n                        <li class=\"flex items-start\"><i class=\"fas fa-book-open text-orange-500 mt-1 mr-3\"></i> <span><strong>Sure:</strong> Ayetlerden oluşan bölümdür (114 tane).</span></li>\n                        <li class=\"flex items-start\"><i class=\"fas fa-layer-group text-green-500 mt-1 mr-3\"></i> <span><strong>Cüz:</strong> 20 sayfalık bölümdür (30 tane).</span></li>\n                        <li class=\"flex items-start\"><i class=\"fas fa-bookmark text-blue-500 mt-1 mr-3\"></i> <span><strong>Hizip:</strong> Cüzün her 5 sayfalık bölümüdür.</span></li>\n                        <li class=\"flex items-start\"><i class=\"fas fa-info-circle text-gray-500 mt-1 mr-3\"></i> <span>Son ilahi kitaptır, Hz. Muhammed'e (sav) indirilmiştir.</span></li>\n                    </ul>\n                </div>\n\n                <!-- Sağ Sütun: Harfler ve Dualar -->\n                <div class=\"bg-rose-50 p-6 rounded-2xl border-l-4 border-rose-300\">\n                    <h2 class=\"text-3xl font-bold text-rose-700 mb-4 border-b-2 border-rose-200 inline-block pb-1\">2. Okuma Kuralları</h2>\n                    <ul class=\"text-2xl space-y-6 handwritten text-gray-800\">\n                        <li>\n                            <div class=\"font-bold text-gray-900 mb-2\"><i class=\"fas fa-language mr-2 text-purple-500\"></i>Peltek Harfler:</div>\n                            <p class=\"mb-2 text-xl italic\">Dil ucu dişlere değer.</p>\n                            <ul class=\"ml-8 list-disc marker:text-purple-500\">\n                                <li><strong>Peltek Se (ث)</strong></li>\n                                <li><strong>Peltek Zel (ذ)</strong></li>\n                                <li><strong>Peltek Za (ظ)</strong> - (Kalın okunur)</li>\n                            </ul>\n                        </li>\n                        <li class=\"border-t border-rose-200 pt-4\">\n                            <div class=\"font-bold text-gray-900 mb-2\"><i class=\"fas fa-hands-praying mr-2 text-green-600\"></i>Salli ve Barik Duaları:</div>\n                            <ul class=\"ml-8 list-disc marker:text-green-600\">\n                                <li>Namazların son oturuşunda okunur.</li>\n                                <li>Peygamberimize ve ailesine <strong>dua ve selam</strong> edilir.</li>\n                            </ul>\n                        </li>\n                    </ul>\n                </div>\n            </div>\n        </div>\n\n    </div>\n\n    <script>\n        let currentFontSize = 16; // Default root font size in px\n\n        function changeFontSize(amount) {\n            currentFontSize += amount;\n            if (currentFontSize < 12) currentFontSize = 12; // Min limit\n            if (currentFontSize > 28) currentFontSize = 28; // Max limit\n            document.documentElement.style.fontSize = currentFontSize + 'px';\n        }\n\n        function toggleFullScreen() {\n            if (!document.fullscreenElement) {\n                document.documentElement.requestFullscreen();\n            } else {\n                if (document.exitFullscreen) {\n                    document.exitFullscreen();\n                }\n            }\n        }\n    </script>\n</body>\n</html>",
-    "isPublished": true,
-    "title": "İnteraktif Sunum",
-    "type": "htmlSlide"
-  },
-  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
-    "correctSentence": "Kur'an-ı Kerim ayet, sure, cüz ve hizip bölümlerinden oluşan son ilahi kitaptır.",
-    "scrambledSentence": "ayet, ve Kerim hizip ilahi cüz bölümlerinden Kur'an-ı sure, kitaptır. son oluşan",
+    "correctSentence": "Kur'an'ın iç düzenini ve peltek harfleri öğrenmek doğru okumamızı güçlendirir.",
+    "scrambledSentence": "okumamızı ve doğru iç harfleri Kur'an'ın peltek öğrenmek güçlendirir. düzenini",
     "isPublished": true
   },
   {
     "type": "topicOutline",
-    "title": "1. KUR'AN-I KERİM'İ TANIYORUM - Konu Başlıkları",
-    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "title": "1. Ünite: Kur'an-ı Kerim'i Tanıyorum - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
     "items": [
       {
         "number": 1,
-        "title": "1.1. Kur'an-ı Kerim'in İç Düzenini Öğreniyorum"
+        "title": "1. Kur'an-ı Kerim'in İç Düzeni (Ayet, Sure, Cüz, Hizip)"
       },
       {
         "number": 2,
-        "title": "2. Peltek Harfler"
+        "title": "2. Peltek Harfler (ث - ذ - ظ) ve Telaffuzu"
       },
       {
         "number": 3,
-        "title": "3. Bakara Suresinin 84-105. Ayetleri"
+        "title": "3. Bakara 84-105. Ayetler ve Okuma Adabı"
       },
       {
         "number": 4,
@@ -140,46 +112,57 @@
   },
   {
     "type": "content",
-    "title": "1.1. Kur'an-ı Kerim'in İç Düzenini Öğreniyorum",
-    "content": "<ul><li>Kur'an-ı Kerim yirmi üç yılda <mark>Cebrail</mark> aracılığıyla vahyedilmiştir.</li><li>Kitabımız yirmi sayfadan oluşan otuz <mark>cüz</mark> bölümüne ayrılmıştır.</li><li>Her cüzün beş sayfalık bölümlerine ise <mark>hizip</mark> adı verilir.</li></ul>",
+    "title": "1. Kur'an-ı Kerim'in İç Düzeni (Ayet, Sure, Cüz, Hizip)",
+    "content": "<ul><li>Kur'an-ı Kerim (<mark>اَلْقُرْاٰنُ الْكَر۪يمُ</mark>) <strong>114 sure</strong>, <strong>30 cüz</strong> ve standart baskıda <strong>604 sayfadan</strong> oluşur.</li><li>En uzun sure <mark>سُورَةُ الْبَقَرَةِ</mark> (286 ayet), en kısa sure <mark>سُورَةُ الْكَوْثَرِ</mark> (3 ayet); tek sure başında Besmele (<mark>بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ</mark>) bulunmayan sure ise Tevbe Suresi'dir.</li><li>Her 20 sayfaya <mark>جُزْءٌ</mark> (Cüz), her 5 sayfaya <mark>حِزْبٌ</mark> (Hizip) denir; sayfaların kenarında güle benzeyen sembollerle gösterilir.</li></ul>",
     "isPublished": true
   },
   {
     "type": "miniGame",
     "title": "🎮 Değerlendirme & Test Oyunu",
-    "gameTemplate": "penalti",
+    "gameTemplate": "yarisma",
     "timeLimit": 30,
     "questions": [
       {
-        "id": "gen-q-waqliNVrLS4mJP6QVbBS-10-1",
-        "question": "Kur'an-ı Kerim'in her cüzünün beş sayfalık bölümüne ne denir?",
+        "id": "gen-q-waqliNVrLS4mJP6QVbBS-9-1",
+        "question": "Kur'an-ı Kerim'de toplam kaç cüz ve kaç sure bulunmaktadır?",
         "options": [
-          "Hizip",
-          "Cüz",
-          "Ayet",
-          "Sure"
-        ],
-        "correctAnswerIndex": 0
-      },
-      {
-        "id": "gen-q-waqliNVrLS4mJP6QVbBS-10-2",
-        "question": "Aşağıdakilerden hangisi peltek harflerden biridir?",
-        "options": [
-          "Elif",
-          "ث",
-          "Mim",
-          "Sin"
+          "40 cüz — 114 sure",
+          "30 cüz — 114 sure",
+          "20 cüz — 110 sure",
+          "30 cüz — 100 sure"
         ],
         "correctAnswerIndex": 1
       },
       {
-        "id": "gen-q-waqliNVrLS4mJP6QVbBS-10-3",
-        "question": "Salli ve Barik duaları namazın hangi bölümünde okunur?",
+        "id": "gen-q-waqliNVrLS4mJP6QVbBS-9-2",
+        "question": "'ظَلَمُوا' (zalemû) ve 'عَظ۪يمٌ' (azîmün) kelimelerindeki ظ harfinin özelliği nedir?",
         "options": [
-          "İlk rekatta",
-          "Kıyamda",
-          "Son oturuşta",
-          "Rükûda"
+          "Dudak harfi",
+          "Okunmayan harf",
+          "İnce ve keskin",
+          "Kalın ve peltek"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-waqliNVrLS4mJP6QVbBS-9-3",
+        "question": "Kur'an-ı Kerim'de başında Besmele bulunmayan tek sure hangisidir?",
+        "options": [
+          "Tevbe Suresi",
+          "İhlas",
+          "Fatiha",
+          "Bakara"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-waqliNVrLS4mJP6QVbBS-9-4",
+        "question": "Salli ve Barik dualarında Hz. Muhammed (s.a.v.) ile birlikte hangi peygamber anılır?",
+        "options": [
+          "Hz. İsa",
+          "Hz. Nuh",
+          "Hz. İbrahim",
+          "Hz. Musa"
         ],
         "correctAnswerIndex": 2
       }
@@ -187,239 +170,229 @@
   },
   {
     "type": "content",
-    "title": "2. Peltek Harfler",
-    "content": "<ul><li>Peltek harfler <mark>dil</mark> ve ön dişlerin uçlarından seslendirilir.</li><li>Alfabedeki <mark>ث</mark>, ذ ve ظ harfleri peltek harflerdir.</li><li>Harflerin yanlış okunması kelimenin <mark>anlamını</mark> değiştirebilir.</li></ul>",
+    "title": "2. Peltek Harfler (ث - ذ - ظ) ve Telaffuzu",
+    "content": "<ul><li><strong>ث (Se - İnce Peltek):</strong> Dil ucu üst ön diş ucuna değdirilir: <mark>ثُمَّ</mark> (sümme), <mark>كَث۪يرًا</mark> (kesîran), <mark>مَثَلُ</mark> (meselü). Keskin <mark>س</mark> (سَمِعَ) ile karıştırılmamalıdır.</li><li><strong>ذ (Zel - İnce Peltek):</strong> <mark>ذٰلِكَ</mark> (zâlike), <mark>عَذَابٌ</mark> (azâbün), <mark>اَلَّذ۪ينَ</mark> (ellezîne). Keskin <mark>ز</mark> (زَرَعَ) ile farkı vardır.</li><li><strong>ظ (Zı - Kalın Peltek):</strong> <mark>ظَلَمُوا</mark> (zalemû), <mark>عَظ۪يمٌ</mark> (azîmün), <mark>حَفِظَ</mark> (hafiza). Hem peltek hem kalındır.</li></ul>",
     "isPublished": true
   },
   {
     "type": "clozeParagraph",
     "title": "🧩 Paragraf Boşluk Doldurma",
     "description": "Boşluklara uygun kavramları yerleştiriniz:",
-    "paragraphWithBlanks": "Yüce kitabımız Kur'an-ı Kerim otuz eşit [1] bölümünden oluşur.\nDil ucunun dişlere değdirilmesiyle okunan harflere [2] harfler denir.\nNamazların son oturuşlarında Salli ve [3] duaları okunur.",
+    "paragraphWithBlanks": "Kur'an-ı Kerim toplam 114 sureden ve her biri 20 sayfa olan 30 [1] (جُزْءٌ) oluşur.\nDil ucuyla okunan ث، ذ ve ظ harflerine [2] harfler denir (ör. ثُمَّ, ذٰلِكَ, عَظ۪يمٌ).\nNamazın son oturuşunda Tahiyyat'tan sonra Hz. Muhammed ve Hz. İbrahim için [3] (اَللّٰهُمَّ صَلِّ... / اَللّٰهُمَّ بَارِكْ...) duaları okunur.",
     "blanks": [
       {
         "id": "1",
-        "targetWord": "cüz",
-        "hint": "Yirmi sayfalık bölümler"
+        "targetWord": "cüzden",
+        "hint": "20 sayfalık bölüm"
       },
       {
         "id": "2",
         "targetWord": "peltek",
-        "hint": "Dişlerin ucundan çıkan sesler"
+        "hint": "Diş ucu sesleri"
       },
       {
         "id": "3",
-        "targetWord": "Barik",
-        "hint": "Salli ile birlikte okunan dua"
+        "targetWord": "Salli ve Barik",
+        "hint": "Salavat duaları"
       }
     ],
     "distractors": [
-      "sure",
-      "hizip"
+      "hizip",
+      "tecvit"
     ]
   },
   {
     "type": "content",
-    "title": "3. Bakara Suresinin 84-105. Ayetleri",
-    "content": "<ul><li>Kur'an okumaya başlarken mutlaka <mark>euzübesmele</mark> çekilmelidir.</li><li>Ayetleri okurken <mark>abdestli</mark> olmaya özen gösterilmelidir.</li><li>Harflerin mahreçlerine ve <mark>tecvit</mark> kurallarına dikkat edilmelidir.</li></ul>",
+    "title": "3. Bakara 84-105. Ayetler ve Okuma Adabı",
+    "content": "<ul><li><strong>Bakara 84:</strong> <mark>وَإِذْ أَخَذْنَا م۪يثَاقَكُمْ</mark> — Allah'ın verdiği sözlere sadık kalmayı ve cana kıymamayı emrettiği ayetlerdir.</li><li><strong>Bakara 104:</strong> <mark>يَٓا أَيُّهَا الَّذ۪ينَ اٰمَنُوا لَا تَقُولُوا رَاعِنَا وَقُولُوا انْظُرْنَا</mark> — Peygamberimize hitapta saygı ve nezaket dersi veren ayettir (<mark>انْظُرْنَا</mark> içinde peltek <mark>ظ</mark> bulunur!).</li></ul>",
     "isPublished": true
   },
   {
     "type": "content",
     "title": "4. Salli ve Barik Duaları ile Anlamları",
-    "content": "<ul><li>Salli ve Barik duaları namazların <mark>son oturuşlarında</mark> okunur.</li><li>Bu dualarda Peygamberimize ve <mark>Hz. İbrahim'e</mark> rahmet istenir.</li><li>Hz. Muhammed'e saygı bildirmek için okunan dualara <mark>salavat</mark> denir.</li></ul>",
+    "content": "<ul><li><strong>Salli:</strong> <mark>اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلٰى إِبْرَاه۪يمَ وَعَلٰى اٰلِ إِبْرَاه۪يمَ إِنَّكَ حَم۪يدٌ مَج۪يدٌ</mark></li><li><strong>Barik:</strong> <mark>اَللّٰهُمَّ بَارِكْ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلٰى إِبْرَاه۪يمَ وَعَلٰى اٰلِ إِبْرَاه۪يمَ إِنَّكَ حَم۪يدٌ مَج۪يدٌ</mark></li><li>Namazın son oturuşunda Tahiyyat'tan sonra okunur; Hz. Muhammed (s.a.v.) ve Hz. İbrahim'e (a.s.) rahmet ve bereket dilenir.</li></ul>",
     "isPublished": true
   },
   {
     "type": "miniGame",
-    "title": "🎮 Ünite Değerlendirme Oyunu",
-    "gameTemplate": "penalti",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "kutuyu-ac",
     "timeLimit": 30,
     "questions": [
       {
-        "id": "gen-q-waqliNVrLS4mJP6QVbBS-14-1",
-        "question": "Kur'an-ı Kerim kaç yılda indirilmiştir?",
+        "id": "gen-q-waqliNVrLS4mJP6QVbBS-13-1",
+        "question": "20 sayfalık Kur'an bölümüne Cüz (جُزْءٌ), cüzün her 5 sayfalık dörtte birine ne denir?",
         "options": [
-          "Yirmi üç",
-          "Kırk",
-          "On",
-          "Otuz"
-        ],
-        "correctAnswerIndex": 0
-      },
-      {
-        "id": "gen-q-waqliNVrLS4mJP6QVbBS-14-2",
-        "question": "Aşağıdaki harflerden hangisi kalın ve kuvvetli bir peltek harftir?",
-        "options": [
-          "ث",
-          "ظ",
-          "ذ",
-          "ب"
+          "Mushaf",
+          "Hizip (حِزْبٌ)",
+          "Sure",
+          "Ayet"
         ],
         "correctAnswerIndex": 1
       },
       {
-        "id": "gen-q-waqliNVrLS4mJP6QVbBS-14-3",
-        "question": "Kur'an-ı Kerim'in toplam hizip sayısı kaçtır?",
+        "id": "gen-q-waqliNVrLS4mJP6QVbBS-13-2",
+        "question": "Aşağıdaki kelimelerin hangisinde peltek ث (Se) harfi yer almaktadır?",
         "options": [
-          "Otuz",
-          "Yirmi",
-          "Yüz yirmi",
-          "Yüz"
+          "بَسَطَ",
+          "سَمِعَ",
+          "كَث۪يرًا (kesîran)",
+          "زَكَرِيَّا"
         ],
         "correctAnswerIndex": 2
       },
       {
-        "id": "gen-q-waqliNVrLS4mJP6QVbBS-14-4",
-        "question": "Hz. Muhammed'e saygı bildirmek için okunan dua ifadesi nedir?",
+        "id": "gen-q-waqliNVrLS4mJP6QVbBS-13-3",
+        "question": "Bakara 104. ayette geçen 'وَقُولُوا انْظُرْنَا' emrinde hangi peltek harf vardır?",
         "options": [
-          "Kelime-i Şehadet",
-          "İhlas",
-          "Fatiha",
-          "Salavat"
-        ],
-        "correctAnswerIndex": 3
-      },
-      {
-        "id": "gen-q-waqliNVrLS4mJP6QVbBS-14-5",
-        "question": "Kur'an-ı Kerim'i indiren melek kimdir?",
-        "options": [
-          "Cebrail",
-          "Mikail",
-          "İsrafil",
-          "Azrail"
+          "ظ (Zı)",
+          "ص (Sad)",
+          "ث (Se)",
+          "ذ (Zel)"
         ],
         "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-waqliNVrLS4mJP6QVbBS-13-4",
+        "question": "'إِنَّكَ حَم۪يدٌ مَج۪يدٌ' (Şüphesiz Sen övülmeye layık ve şanı yücesin) cümlesi hangi duaların sonunda yer alır?",
+        "options": [
+          "Sübhaneke",
+          "Rabbena Âtina",
+          "Kunut",
+          "Salli ve Barik duaları"
+        ],
+        "correctAnswerIndex": 3
       }
     ]
   },
   {
     "type": "flashcard",
-    "title": "🃏 1. KUR'AN-I KERİM'İ TANIYORUM – Kavram Kartları",
+    "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Kur'an-ı Kerim",
-        "definition": "Yüce Allah tarafından Hz. Muhammed'e indirilen son ilahi kitap."
+        "term": "اَلْاٰيَةُ / اَلسُّورَةُ (Ayet ve Sure)",
+        "definition": "Kur'an cümlelerine ayet, ayetlerin oluşturduğu 114 bölüme sure denir."
       },
       {
-        "term": "Vahiy",
-        "definition": "Allah'ın buyruk, yasak ve öğütlerini özel yollarla peygamberlerine iletmesi."
+        "term": "اَلْجُزْءُ (30 Cüz) / اَلْحِزْبُ (Hizip)",
+        "definition": "Her 20 sayfa 1 Cüz, her 5 sayfa 1 Hiziptir (Toplam 604 sayfa)."
       },
       {
-        "term": "Cebrail",
-        "definition": "Allah'ın vahiylerini peygamberlere ulaştırmakla görevli olan melek."
+        "term": "ث : ثُمَّ / كَث۪يرًا (Peltek Se)",
+        "definition": "Sümme / Kesîran — Dil ucunun diş ucuna temasıyla çıkan ince peltek harf."
       },
       {
-        "term": "Vahiy Kâtibi",
-        "definition": "İndirilen ilahi sözleri Peygamberimizin emriyle yazıya geçiren görevliler."
+        "term": "ذ : ذٰلِكَ / عَذَابٌ (Peltek Zel)",
+        "definition": "Zâlike / Azâbün — İnce peltek harftir; keskin ز (ze) ile karıştırılmaz."
       },
       {
-        "term": "Cüz",
-        "definition": "İlahi kitabımızın yirmi sayfadan oluşan otuz eşit bölümünden her biri."
+        "term": "ظ : ظَلَمُوا / عَظ۪يمٌ (Peltek Zı)",
+        "definition": "Zalemû / Azîmün — Hem kalın hem peltek harftir."
       },
       {
-        "term": "Hizip",
-        "definition": "İlahi kitabımızın her cüzünün beş sayfalık bölümü."
+        "term": "لَا تَقُولُوا رَاعِنَا وَقُولُوا انْظُرْنَا",
+        "definition": "Bakara 104: Peygamberimize hitapta kaba ifade kullanmayın, saygılı söz söyleyin."
       },
       {
-        "term": "Ayet",
-        "definition": "İlahi kitabımızın surelerini oluşturan, özel işaretlerle ayrılmış her bir cümle."
+        "term": "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ...",
+        "definition": "Salli Duası: Hz. Muhammed ve ailesine, Hz. İbrahim gibi rahmet ve salat dilenir."
       },
       {
-        "term": "Ayet Durağı",
-        "definition": "Okuma yaparken cümlelerin bittiğini ve diğerinin başladığını gösteren yuvarlak işaretler."
+        "term": "اَللّٰهُمَّ بَارِكْ عَلٰى مُحَمَّدٍ...",
+        "definition": "Barik Duası: Hz. Muhammed ve ailesine, Hz. İbrahim gibi bereket dilenir."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kur'an-ı Kerim\"",
-        "scrambledWord": "KR'A-NIU KRMEİ",
-        "correctAnswer": "Kur'an-ı Kerim"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (20 sayfalık bölüm (جُزْءٌ)): \"CÜZ\"",
+        "scrambledWord": "ÜZC",
+        "correctAnswer": "CÜZ"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vahiy\"",
-        "scrambledWord": "VHYAİ",
-        "correctAnswer": "Vahiy"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (5 sayfalık bölüm (حِزْبٌ)): \"HİZİP\"",
+        "scrambledWord": "PİZİH",
+        "correctAnswer": "HİZİP"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cebrail\"",
-        "scrambledWord": "EİACRLB",
-        "correctAnswer": "Cebrail"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (ث - ذ - ظ): \"PELTEK\"",
+        "scrambledWord": "EEKTLP",
+        "correctAnswer": "PELTEK"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vahiy Kâtibi\"",
-        "scrambledWord": "HAVYİ KBİİTÂ",
-        "correctAnswer": "Vahiy Kâtibi"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَللّٰهُمَّ صَلِّ): \"SALLİ\"",
+        "scrambledWord": "LAİLS",
+        "correctAnswer": "SALLİ"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cüz\"",
-        "scrambledWord": "ÜCZ",
-        "correctAnswer": "Cüz"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَللّٰهُمَّ بَارِكْ): \"BARİK\"",
+        "scrambledWord": "İKARB",
+        "correctAnswer": "BARİK"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hizip\"",
-        "scrambledWord": "HZPİİ",
-        "correctAnswer": "Hizip"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Peygambere dua): \"SALAVAT\"",
+        "scrambledWord": "ATSLAAV",
+        "correctAnswer": "SALAVAT"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ayet\"",
-        "scrambledWord": "AEYT",
-        "correctAnswer": "Ayet"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (604 sayfalık kitap): \"MUSHAF\"",
+        "scrambledWord": "AMUSHF",
+        "correctAnswer": "MUSHAF"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ayet Durağı\"",
-        "scrambledWord": "ETYA DRUĞIA",
-        "correctAnswer": "Ayet Durağı"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Bakara 84 — Verilen söz): \"MİSAK\"",
+        "scrambledWord": "MİKAS",
+        "correctAnswer": "MİSAK"
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "notebookNote",
-    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
-    "noteTitle": "1. KUR'AN-I KERİM'İ TANIYORUM - Önemli Ders Notları & Anahtar Kavramlar",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1. Ünite: Kur'an-ı Kerim'i Tanıyorum - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "Kur'an-ı Kerim, Hz. Muhammed'e Cebrail aracılığıyla indirilen son ilahi kitaptır.",
-      "Kur'an otuz cüz ve yüz yirmi hizipten meydana gelmektedir.",
-      "Dil ucu ile üst ön dişlerin ucundan çıkarılan harflere peltek harfler denir.",
-      "ث, ذ ve ظ harfleri peltek harfler grubunda yer alır.",
-      "Salli ve Barik duaları namazların son oturuşunda okunur."
+      "Kur'an-ı Kerim 114 sure, 30 cüz ve 604 sayfadır; her cüz 4 hizipten (5'er sayfa) oluşur.",
+      "Peltek harfler 3 tanedir: ث (ثُمَّ sümme), ذ (ذٰلِكَ zâlike), ظ (عَظ۪يمٌ azîmün). İlk ikisi ince, ظ kalındır.",
+      "Bakara 84-105. ayetlerde verilen söze sadakat ve Peygamberimize karşı edep (رَاعِنَا yerine انْظُرْنَا) öğretilir.",
+      "Salli ve Barik duaları namazın son oturuşunda Tahiyyat'tan sonra okunur."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Kur'an-ı Kerim",
-        "definition": "Yüce Allah tarafından Hz. Muhammed'e indirilen son ilahi kitap."
+        "concept": "Ayet & Sure (اَلْاٰيَةُ / اَلسُّورَةُ)",
+        "definition": "Kur'an'da 114 sure ve 6236 civarı ayet vardır; ilk sure Fatiha (اَلْفَاتِحَةُ), son sure Nâs'tır (اَلنَّاسُ)."
       },
       {
-        "concept": "Vahiy",
-        "definition": "Allah'ın buyruk, yasak ve öğütlerini özel yollarla peygamberlerine iletmesi."
+        "concept": "Cüz & Hizip (اَلْجُزْءُ / اَلْحِزْبُ)",
+        "definition": "20 sayfalık bölüme Cüz (toplam 30 cüz, 604 sayfa), cüzün her 5 sayfalık parçasına Hizip denir."
       },
       {
-        "concept": "Cebrail",
-        "definition": "Allah'ın vahiylerini peygamberlere ulaştırmakla görevli olan melek."
+        "concept": "Peltek Se (ث)",
+        "definition": "İnce ve peltektir: ثَبَتَ (sebete), كَث۪يرًا (kesîran), ثُمَّ (sümme) — س (Sin) ile karıştırılmaz."
       },
       {
-        "concept": "Vahiy Kâtibi",
-        "definition": "İndirilen ilahi sözleri Peygamberimizin emriyle yazıya geçiren görevliler."
+        "concept": "Peltek Zel (ذ)",
+        "definition": "İnce ve peltektir: ذٰلِكَ (zâlike), ذَكَرَ (zekera), عَذَابٌ (azâbün) — ز (Ze) ile karıştırılmaz."
       },
       {
-        "concept": "Cüz",
-        "definition": "İlahi kitabımızın yirmi sayfadan oluşan otuz eşit bölümünden her biri."
+        "concept": "Peltek Zı (ظ)",
+        "definition": "Kalın ve peltektir: ظَلَمُوا (zalemû), عَظ۪يمٌ (azîmün), حَفِظَ (hafiza)."
       },
       {
-        "concept": "Hizip",
-        "definition": "İlahi kitabımızın her cüzünün beş sayfalık bölümü."
+        "concept": "Bakara 84-105",
+        "definition": "وَإِذْ أَخَذْنَا م۪يثَاقَكُمْ (Ahit) ve 104. ayetteki لَا تَقُولُوا رَاعِنَا وَقُولُوا انْظُرْنَا (Nezaket uyarısı)."
       },
       {
-        "concept": "Ayet",
-        "definition": "İlahi kitabımızın surelerini oluşturan, özel işaretlerle ayrılmış her bir cümle."
+        "concept": "Salli Duası (اَللّٰهُمَّ صَلِّ)",
+        "definition": "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلٰى إِبْرَاه۪يمَ... — Salavat duasıdır."
       },
       {
-        "concept": "Ayet Durağı",
-        "definition": "Okuma yaparken cümlelerin bittiğini ve diğerinin başladığını gösteren yuvarlak işaretler."
+        "concept": "Barik Duası (اَللّٰهُمَّ بَارِكْ)",
+        "definition": "اَللّٰهُمَّ بَارِكْ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ... — Rahmet ve bereket dileğidir."
       }
     ],
     "suggestedMinutes": 5,
@@ -427,38 +400,38 @@
   },
   {
     "type": "categoryTable",
-    "title": "📊 1. KUR'AN-I KERİM'İ TANIYORUM Anlam Haritası",
-    "tableTitle": "Temel Boyutlar ve Örnekler",
-    "description": "Kur'an'ın iç düzeni, peltek harfler ve namaz dualarını kategorize edelim.",
+    "title": "📊 Ünite: Kur'an-ı Kerim'i Tanıyorum - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "6. Sınıf 1. Ünite — İç Düzen, Peltek Harfler ve Salavatlar",
+    "description": "Kavramlar, Arapça kelime örnekleri ve Salli-Barik duaları:",
     "categories": [
       {
         "name": "İç Düzen",
-        "badge": "Bölüm",
+        "badge": "114 Sure • 30 Cüz",
         "color": "emerald",
         "items": [
-          "Ayet",
-          "Cüz",
-          "Hizip"
+          "Ayet (اٰيَةٌ) • Sure (سُورَةٌ — 114 tane)",
+          "Cüz (جُزْءٌ — 20 sayfa) • Hizip (حِزْبٌ — 5 sayfa)",
+          "Tevbe Suresi başında Besmele yoktur"
         ]
       },
       {
         "name": "Peltek Harfler",
-        "badge": "Harf",
+        "badge": "ث ذ ظ",
         "color": "amber",
         "items": [
-          "ث",
-          "ذ",
-          "ظ"
+          "ث (İnce): ثُمَّ (sümme) • كَث۪يرًا (kesîran)",
+          "ذ (İnce): ذٰلِكَ (zâlike) • عَذَابٌ (azâbün)",
+          "ظ (Kalın): ظَلَمُوا (zalemû) • عَظ۪يمٌ (azîmün)"
         ]
       },
       {
-        "name": "Namaz Duaları",
-        "badge": "Dua",
+        "name": "Salli & Barik",
+        "badge": "Salavat Duaları",
         "color": "indigo",
         "items": [
-          "Salli",
-          "Barik",
-          "Salavat"
+          "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ...",
+          "اَللّٰهُمَّ بَارِكْ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ...",
+          "Sonu: إِنَّكَ حَم۪يدٌ مَج۪يدٌ"
         ]
       }
     ],
@@ -467,121 +440,121 @@
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Kur'an-ı Kerim son ilahi kitaptır",
-    "scrambledSentence": "Kerim kitaptır son Kur'an-ı ilahi",
+    "correctSentence": "Kur'an-ı Kerim otuz cüz ve yüz on dört sureden oluşmaktadır.",
+    "scrambledSentence": "oluşmaktadır. Kerim yüz Kur'an-ı dört otuz ve sureden cüz on",
     "isPublished": true
   },
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "Peltek harfler dişlerin ucundan çıkarılır",
-    "scrambledSentence": "dişlerin harfler Peltek çıkarılır ucundan",
+    "correctSentence": "Peltek harfler dil ucunun üst ön diş uçlarına değdirilmesiyle okunur.",
+    "scrambledSentence": "dil diş değdirilmesiyle ucunun ön okunur. Peltek uçlarına üst harfler",
     "isPublished": true
   },
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 3",
-    "correctSentence": "Salli ve Barik duaları okunur",
-    "scrambledSentence": "okunur Salli ve Barik duaları",
+    "correctSentence": "Salli ve Barik duaları namazların son oturuşunda Tahiyyat'tan sonra okunur.",
+    "scrambledSentence": "Salli ve son oturuşunda okunur. Barik duaları sonra namazların Tahiyyat'tan",
     "isPublished": true
   },
   {
     "type": "tf",
     "title": "❓ Doğru / Yanlış 1",
-    "statement": "Kur'an-ı Kerim toplam otuz cüzden oluşur.",
+    "statement": "Kur'an'da her 20 sayfaya Cüz, her cüzün dörtte biri olan 5 sayfaya Hizip adı verilir.",
     "isTrue": true,
     "isPublished": true
   },
   {
     "type": "tf",
     "title": "❓ Doğru / Yanlış 2",
-    "statement": "Türkçede peltek harfler doğal olarak bulunur.",
+    "statement": "Peltek olan ث، ذ ve ظ harflerinin üçü de aynı derecede kalın okunur.",
     "isTrue": false,
     "isPublished": true
   },
   {
     "type": "tf",
     "title": "❓ Doğru / Yanlış 3",
-    "statement": "Salli ve Barik duaları namazların son oturuşunda okunur.",
+    "statement": "Salli ve Barik dualarının sonunda 'إِنَّكَ حَم۪يدٌ مَج۪يدٌ' cümlesi yer alır.",
     "isTrue": true,
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 1",
-    "question": "Kur'an-ı Kerim'in her bir cüzü kaç sayfadan oluşur?",
+    "question": "Aşağıdaki Arapça kelimelerden hangisinde peltek ve İNCE olan ذ (Zel) harfi vardır?",
     "options": [
-      "On",
-      "Beş",
-      "Kırk",
-      "Yirmi"
+      "عَظ۪يمٌ (azîmün)",
+      "عَذَابٌ (azâbün)",
+      "زَرَعَ (zeraa)",
+      "ثَبَتَ (sebete)"
     ],
-    "correctAnswer": "Yirmi",
+    "correctAnswer": "عَذَابٌ (azâbün)",
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 2",
-    "question": "Aşağıdakilerden hangisi ince ve yumuşak peltek harflerdendir?",
+    "question": "Kur'an-ı Kerim'in standart baskıları kaç sayfadan oluşmaktadır?",
     "options": [
-      "ث",
-      "ظ",
-      "Mim",
-      "Elif"
+      "300 sayfa",
+      "450 sayfa",
+      "604 sayfa",
+      "800 sayfa"
     ],
-    "correctAnswer": "ث",
+    "correctAnswer": "604 sayfa",
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 3",
-    "question": "Salli ve Barik dualarında hangi peygamberin ailesi de anılmaktadır?",
+    "question": "Aşağıdaki ifadelerden hangisi Barik duasının başlangıcıdır?",
     "options": [
-      "Hz. Âdem",
-      "Hz. İbrahim",
-      "Hz. Musa",
-      "Hz. Nuh"
+      "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ",
+      "اَللّٰهُمَّ بَارِكْ عَلٰى مُحَمَّدٍ",
+      "سُبْحَانَكَ اللّٰهُمَّ",
+      "اَلتَّحِيَّاتُ لِلّٰهِ"
     ],
-    "correctAnswer": "Hz. İbrahim",
+    "correctAnswer": "اَللّٰهُمَّ بَارِكْ عَلٰى مُحَمَّدٍ",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Kur'an-ı Kerim ___ yılda parça parça indirilmiştir.",
+    "sentenceWithBlank": "Kur'an'da 20 sayfalık bölüme Cüz, 5 sayfalık bölüme ise ___ (حِزْبٌ) denir.",
     "options": [
-      "on",
-      "kırk",
-      "yirmi üç",
-      "beş"
+      "Hizip",
+      "Sure",
+      "Ayet",
+      "Mushaf"
     ],
-    "correctAnswer": "yirmi üç",
+    "correctAnswer": "Hizip",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Kur'an'da her cüzde dört tane ___ bulunur.",
+    "sentenceWithBlank": "ظَلَمُوا (zalemû) kelimesinin başındaki ظ harfi hem ___ hem de kalındır.",
     "options": [
-      "ayet",
-      "sure",
-      "cüz",
-      "hizip"
+      "peltek",
+      "keskin",
+      "boğaz",
+      "dudak"
     ],
-    "correctAnswer": "hizip",
+    "correctAnswer": "peltek",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 3",
-    "sentenceWithBlank": "Peygamberimize saldı ve bereket dilemek için okunan dualara ___ denir.",
+    "sentenceWithBlank": "Salli ve Barik duaları ___ son oturuşunda Tahiyyat'tan sonra okunur.",
     "options": [
-      "salavat",
-      "ayet",
-      "vahiy",
-      "cüz"
+      "namazın",
+      "hutbenin",
+      "ezanın",
+      "iftarın"
     ],
-    "correctAnswer": "salavat",
+    "correctAnswer": "namazın",
     "isPublished": true
   }
 ]

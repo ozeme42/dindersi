@@ -3,17 +3,17 @@
     "type": "hookQuestion",
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "Kur'an okurken harflerin birbirine nasıl bağlandığını veya iki defa okunduğunu hiç merak ettiniz mi?",
-    "thoughtStarter": "Cezim ve şedde işaretlerinin Kur'an okumadaki rolünü birlikte keşfedelim.",
+    "question": "مِنْ (min) derken durduran, رَبِّ (rabbi) derken iki kez okutan ve كِتَابًا (kitâben) derken sonuna '-en' sesi ekleyen işaretler nasıl çalışır?",
+    "thoughtStarter": "Cezim (ْ), Şedde (ّ), Tenvin (ً ٍ ٌ) ve Tahiyyat Duası'nı Arapça kelimeler ve okunuşlarıyla bir bütün olarak tekrar edelim.",
     "isPublished": true
   },
   {
     "type": "objectiveList",
     "title": "🎯 Ünite Öğrenme Hedefleri",
     "items": [
-      "Cezim ve şedde işaretlerinin işlevini kavrayabileceksiniz.",
-      "Tenvin çeşitlerini ve okunuş kurallarını açıklayabileceksiniz.",
-      "Tahiyyat duasının anlamını ve Miraç olayındaki yerini yorumlayabileceksiniz."
+      "Cezim (ْ) ve Şedde (ّ) işaretlerinin görevlerini Arapça örnek kelimelerle (مِنْ - min, قُلْ - kul, رَبِّ - rabbi, إِنَّ - inne) okuyabileceksiniz.",
+      "Tenvin (ً ٍ ٌ) çeşitlerinin kelime sonuna getirdiği '-en/-an, -in/-ın, -ün/-un' seslerini (كِتَابًا, غَفُورٍ, سَمِيعٌ) ayırt edebileceksiniz.",
+      "Tahiyyat Duası'nın (اَلتَّحِيَّاتُ لِلّٰهِ...) Arapça metnini, okunuşunu ve anlamını açıklayabileceksiniz."
     ],
     "isPublished": true
   },
@@ -22,43 +22,43 @@
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Cezim",
-        "definition": ""
+        "concept": "Cezim (سُكُون / ْ)",
+        "definition": "Harfin harekesiz okunmasını sağlar: مِنْ (min), قُلْ (kul), لَمْ (lem), اَلْحَمْدُ (el-hamdü)."
       },
       {
         "concept": "Sakin Harf",
-        "definition": ""
+        "definition": "Cezimli olup tek başına okunamayan, önceki harfe bağlanan harftir: أَنْ (en), يَدْخُلُ (yedhulü)."
       },
       {
-        "concept": "Şedde",
-        "definition": ""
+        "concept": "Şedde (شَدَّة / ّ)",
+        "definition": "Üzerinde bulunduğu harfi birincisi cezimli, ikincisi harekeli iki kez okutur: رَبِّ (rab-bi), إِنَّ (in-ne)."
       },
       {
-        "concept": "Şeddeli Harf",
-        "definition": ""
+        "concept": "İki Üstün (ً)",
+        "definition": "Kelime sonunu '-en/-an' okutur ve çoğu zaman destek elifiyle gelir: عَلِيمًا (alîmen), حَكِيمًا (hakîmen)."
       },
       {
-        "concept": "Hareke",
-        "definition": ""
+        "concept": "İki Esre (ٍ)",
+        "definition": "Kelime sonunu '-in/-ın' okutur: غَفُورٍ (ğafûrin), يَوْمٍ (yevmin), صِرَاطٍ (sırâtın)."
       },
       {
-        "concept": "Telaffuz",
-        "definition": ""
+        "concept": "İki Ötre (ٌ)",
+        "definition": "Kelime sonunu '-ün/-un' okutur: سَمِيعٌ (semî'un), أَحَدٌ (ehadün), كَرِيمٌ (kerîmün)."
       },
       {
-        "concept": "Üstün",
-        "definition": ""
+        "concept": "Tahiyyat Duası (اَلتَّحِيَّاتُ لِلّٰهِ)",
+        "definition": "Et-tehiyyâtü lillâhi ve's-salavâtü ve't-tayyibât — Namaz oturuşlarında okunan selamlama duasıdır."
       },
       {
-        "concept": "Esre",
-        "definition": ""
+        "concept": "Kelime-i Şehadet (أَشْهَدُ أَنْ لَٓا إِلٰهَ إِلَّا اللّٰهُ)",
+        "definition": "Tahiyyat duasının sonunda Allah'ın birliğine ve Hz. Muhammed'in peygamberliğine şahitlik edilir."
       }
     ],
     "isPublished": true
   },
   {
     "type": "activityLink",
-    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
     "activityType": "/oyunlar/kelime-avi/oyun",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
@@ -68,34 +68,38 @@
   {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
-    "correctSentence": "Kur'an-ı Kerim'i doğru okumak için cezim, şedde ve tenvin kuralları çok önemlidir.",
-    "scrambledSentence": "Kur'an-ı çok kuralları ve için cezim, doğru önemlidir. tenvin Kerim'i şedde okumak",
+    "correctSentence": "Cezim harfi önceki harfe bağlarken şedde aynı harfin iki defa okunmasını sağlar.",
+    "scrambledSentence": "sağlar. defa okunmasını harfin harfi Cezim harfe iki şedde aynı önceki bağlarken",
     "isPublished": true
   },
   {
     "type": "topicOutline",
-    "title": "2.Kur'an-ı Kerim'i Okumaya Giriş - Konu Başlıkları",
-    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "title": "2. Ünite: Kur'an-ı Kerim'i Okumaya Giriş - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
     "items": [
       {
         "number": 1,
-        "title": "1. Cezim ve Şedde"
+        "title": "1. Cezim (ْ) ve Şedde (ّ) Kuralları"
       },
       {
         "number": 2,
-        "title": "2. Tenvin"
+        "title": "2. Tenvin Çeşitleri: İki Üstün (ً), İki Esre (ٍ), İki Ötre (ٌ)"
       },
       {
         "number": 3,
-        "title": "3. Tahiyyat Duası ve Anlamı"
+        "title": "3. Tahiyyat Duası: Arapça Metni, Okunuşu ve Anlamı"
+      },
+      {
+        "number": 4,
+        "title": "4. Okuma Uygulamaları: Cezim, Şedde ve Tenvin Bir Arada"
       }
     ],
     "isPublished": true
   },
   {
     "type": "content",
-    "title": "Cezim ve Sakin Harf",
-    "content": "<ul><li>Cezim, harflerin <mark>harekesiz</mark> okunmasını sağlayan yuvarlak küçük bir işarettir.</li><li>Cezimli olan harflere <mark>sakin harf</mark> adı verilir.</li><li>Cezim kendinden önceki harfi bir sonraki harfe bağlayarak okutur.</li></ul>",
+    "title": "1. Cezim (ْ) ve Şedde (ّ) Kuralları",
+    "content": "<ul><li><strong>Cezim (ْ):</strong> Harfi harekesiz bırakıp öncekine bağlar: <mark>مِنْ</mark> (min), <mark>قُلْ</mark> (kul), <mark>لَمْ</mark> (lem), <mark>أَنْعَمْتَ</mark> (en'amte).</li><li><strong>Şedde (ّ):</strong> Harfi iki kez (1. cezimli + 2. kendi harekesiyle) okutur: <mark>رَبِّ</mark> (rab-bi), <mark>إِنَّ</mark> (in-ne), <mark>ثُمَّ</mark> (süm-me), <mark>حَقٌّ</mark> (hakkun).</li><li>Şedde ve cezim bir arada örneği: <mark>اَلرَّحْمٰنِ</mark> (er-rahmâni), <mark>اَللّٰهُ الصَّمَدُ</mark> (Allâhü's-samed).</li></ul>",
     "isPublished": true
   },
   {
@@ -105,275 +109,276 @@
     "timeLimit": 30,
     "questions": [
       {
-        "id": "gen-q-73oOBDP62qsU6MpsgZEv-10-1",
-        "question": "Aşağıdakilerden hangisi cezim işaretinin tanımıdır?",
+        "id": "gen-q-73oOBDP62qsU6MpsgZEv-9-1",
+        "question": "'قُلْ هُوَ اللّٰهُ أَحَدٌ' ayetindeki 'قُلْ' (kul) kelimesinde bulunan işaret hangisidir?",
         "options": [
-          "Harfin iki defa okunmasını sağlayan işarettir",
-          "Harfe n sesi veren çift harekedir",
-          "Harfi kalın okutan üstün işaretidir",
-          "Harfin harekesiz okunmasını sağlayan yuvarlak işarettir"
-        ],
-        "correctAnswerIndex": 3
-      },
-      {
-        "id": "gen-q-73oOBDP62qsU6MpsgZEv-10-2",
-        "question": "Cezim alan harfler için hangi terim kullanılır?",
-        "options": [
-          "Sakin harf",
-          "Şeddeli harf",
-          "Tenvinli harf",
-          "Medli harf"
+          "Cezim (ْ)",
+          "Şedde (ّ)",
+          "İki Üstün (ً)",
+          "Esre (ِ)"
         ],
         "correctAnswerIndex": 0
       },
       {
-        "id": "gen-q-73oOBDP62qsU6MpsgZEv-10-3",
-        "question": "Şedde işareti harfin nasıl okunmasını sağlar?",
+        "id": "gen-q-73oOBDP62qsU6MpsgZEv-9-2",
+        "question": "'إِنَّ' (inne) ve 'رَبِّ' (rabbi) kelimelerindeki harfin iki kez okunmasını sağlayan işaret nedir?",
         "options": [
-          "Hiç okunmamasını sağlar",
-          "İki defa okunmasını sağlar",
-          "Uzatılarak okunmasını sağlar",
-          "İnce okunmasını sağlar"
+          "Üstün (َ)",
+          "Tenvin",
+          "Şedde (ّ)",
+          "Cezim (ْ)"
         ],
-        "correctAnswerIndex": 1
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-73oOBDP62qsU6MpsgZEv-9-3",
+        "question": "'عَلِيمًا' (alîmen) kelimesinin sonundaki işaret aşağıdakilerden hangisidir?",
+        "options": [
+          "Şedde (ّ)",
+          "İki esre (ٍ)",
+          "İki ötre (ٌ)",
+          "İki üstün (ً)"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-73oOBDP62qsU6MpsgZEv-9-4",
+        "question": "Aşağıdaki kelimelerden hangisinin sonu '-ün / -un' sesiyle (iki ötre ٌ) biter?",
+        "options": [
+          "كِتَابًا",
+          "رَحْمَةً",
+          "غَفُورٌ",
+          "يَوْمٍ"
+        ],
+        "correctAnswerIndex": 2
       }
     ]
   },
   {
     "type": "content",
-    "title": "Şedde ve Şeddeli Harf",
-    "content": "<ul><li>Şedde, ters m harfine benzeyen ve harfin <mark>iki defa</mark> okunmasını sağlayan işarettir.</li><li>Şeddeli harfin birincisi <mark>cezimli</mark>, ikincisi ise kendi harekesiyle okunur.</li><li>Şeddeli harfler hiçbir zaman kelimenin başında bulunmaz.</li></ul>",
+    "title": "2. Tenvin Çeşitleri: İki Üstün (ً), İki Esre (ٍ), İki Ötre (ٌ)",
+    "content": "<ul><li>Tenvin yalnızca <strong>kelime sonunda</strong> bulunur ve sonuna sakin 'n' sesi ekler.</li><li><strong>İki Üstün (ً):</strong> İnceye '-en', kalına '-an' sesi verir: <mark>كِتَابًا</mark> (kitâben), <mark>عَظِيمًا</mark> (azîmen). Genelde yanında okunmayan bir elif (ا) vardır; yuvarlak te (<mark>رَحْمَةً</mark>) ve hemzede (<mark>مَٓاءً</mark>) elif gelmez.</li><li><strong>İki Esre (ٍ) & İki Ötre (ٌ):</strong> İki esre '-in/-ın' (<mark>يَوْمٍ</mark> yevmin, <mark>قَلْبٍ</mark> kalbin), iki ötre '-ün/-un' (<mark>أَحَدٌ</mark> ehadün, <mark>غَفُورٌ</mark> ğafûrun) okutur.</li></ul>",
     "isPublished": true
   },
   {
     "type": "clozeParagraph",
     "title": "🧩 Paragraf Boşluk Doldurma",
     "description": "Boşluklara uygun kavramları yerleştiriniz:",
-    "paragraphWithBlanks": "Kur'an okurken harflerin harekesiz okunmasını sağlayan işarete [1] denir.\nHarfin üzerine konulan ve iki defa okunmasını sağlayan işarete ise [2] adı verilir.\nKelime sonlarında n sesi çıkaran okuma kuralına ise [3] denir.",
+    "paragraphWithBlanks": "Harfin harekesiz okunmasını sağlayıp önceki harfe bağlayan işarete [1] (ْ) denir (مِنْ - min, قُلْ - kul).\nÜzerindeki harfi iki kez okutan ters 'm' benzeri işarete [2] (ّ) denir (رَبِّ - rabbi, إِنَّ - inne).\nKelime sonlarına '-en, -in, -ün' sesi veren çift harekelere ise [3] (ً ٍ ٌ) adı verilir.",
     "blanks": [
       {
         "id": "1",
         "targetWord": "cezim",
-        "hint": "Yuvarlak ve küçük bir işarettir."
+        "hint": "Yuvarlak sükûn işareti"
       },
       {
         "id": "2",
         "targetWord": "şedde",
-        "hint": "Ters m harfine benzer."
+        "hint": "İki kez okutan işaret"
       },
       {
         "id": "3",
         "targetWord": "tenvin",
-        "hint": "Çift hareke şeklindedir."
+        "hint": "İki üstün, iki esre, iki ötre"
       }
     ],
     "distractors": [
-      "hareke",
-      "telaffuz"
+      "mahreç",
+      "tertil"
     ]
   },
   {
     "type": "content",
-    "title": "Tenvin ve İki Üstün",
-    "content": "<ul><li>Tenvin, harekenin sesine <mark>n sesi</mark> ilave eden ek bir okuma kuralıdır.</li><li>İki üstün, ince harfleri en, kalın harfleri ise <mark>an sesiyle</mark> okutur.</li><li>İki üstün işareti, yuvarlak te hariç elif desteği ile birlikte yazılır.</li></ul>",
+    "title": "3. Tahiyyat Duası: Arapça Metni, Okunuşu ve Anlamı",
+    "content": "<ul><li><strong>Arapça Metin:</strong> <mark>اَلتَّحِيَّاتُ لِلّٰهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ • اَلسَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللّٰهِ وَبَرَكَاتُهُ • اَلسَّلَامُ عَلَيْنَا وَعَلٰى عِبَادِ اللّٰهِ الصَّالِح۪ينَ • أَشْهَدُ أَنْ لَٓا إِلٰهَ إِلَّا اللّٰهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ</mark></li><li><strong>Anlam Özeti:</strong> Tüm övgüler, namazlar ve güzel işler Allah içindir. Ey Peygamber, Allah'ın selamı ve bereketi senin üzerine olsun. Selam bize ve Allah'ın salih kullarına olsun. Şahitlik ederim ki Allah'tan başka ilah yoktur ve Hz. Muhammed O'nun kulu ve elçisidir.</li></ul>",
     "isPublished": true
   },
   {
     "type": "content",
-    "title": "Tahiyyat Duası ve Anlamı",
-    "content": "<ul><li>Tahiyyat duası, Hz. Muhammed'in Miraç Gecesi'nde <mark>Allah ile selamlaşmasını</mark> konu edinir.</li><li>Dua içerisinde geçen <mark>rahmet</mark> kelimesi Allah'ın kullarına merhamet etmesini ifade eder.</li><li>Müslümanlar bu duayı okuyarak Allah'a kulluklarını ve sayglarını sunarlar.</li></ul>",
+    "title": "4. Okuma Uygulamaları: Cezim, Şedde ve Tenvin Bir Arada",
+    "content": "<ul><li><strong>İhlas Suresi'nden Örnek:</strong> <mark>قُلْ هُوَ اللّٰهُ أَحَدٌ</mark> (Kul hüvellâhü ehadün) — <mark>قُلْ</mark> cezimli, <mark>اللّٰهُ</mark> şeddeli, <mark>أَحَدٌ</mark> tenvinlidir.</li><li><strong>Fatiha'dan Örnek:</strong> <mark>اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ</mark> (El-hamdü lillâhi rabbi'l-âlemîn) — <mark>اَلْـ / حَمْـ</mark> cezimli, <mark>لِلّٰهِ / رَبِّ</mark> şeddeli okunur.</li></ul>",
     "isPublished": true
   },
   {
     "type": "miniGame",
-    "title": "🎮 Ünite Değerlendirme Oyunu",
-    "gameTemplate": "penalti",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "kutuyu-ac",
     "timeLimit": 30,
     "questions": [
       {
-        "id": "gen-q-73oOBDP62qsU6MpsgZEv-14-1",
-        "question": "Hangisi Tahiyyat duasının konularından biridir?",
+        "id": "gen-q-73oOBDP62qsU6MpsgZEv-13-1",
+        "question": "Tahiyyat duasında geçen 'اَلتَّحِيَّاتُ لِلّٰهِ' (Et-tehiyyâtü lillâhi) ifadesinin anlamı nedir?",
         "options": [
-          "Hac ibadetinin yapılışı",
-          "Oruç tutmanın kuralları",
-          "Zekat vermenin önemi",
-          "Miraç Gecesi'ndeki selamlaşma"
-        ],
-        "correctAnswerIndex": 3
-      },
-      {
-        "id": "gen-q-73oOBDP62qsU6MpsgZEv-14-2",
-        "question": "İki üstün işareti hangi harf hariç elif desteğiyle yazılır?",
-        "options": [
-          "Yuvarlak te",
-          "Elif harfi",
-          "Mim harfi",
-          "Sin harfi"
-        ],
-        "correctAnswerIndex": 0
-      },
-      {
-        "id": "gen-q-73oOBDP62qsU6MpsgZEv-14-3",
-        "question": "Şeddeli harflerle ilgili hangisi yanlıştır?",
-        "options": [
-          "Birincisi cezimli okunur",
-          "Kelimenin başında bulunabilirler",
-          "İkincisi harekesiyle okunur",
-          "Ters m işaretine benzer"
+          "Ey Rabbim ilmimi artır.",
+          "Bütün övgüler ve selamlar Allah'a aittir.",
+          "Bizi ateş azabından koru.",
+          "Allah'ım seni tesbih ederim."
         ],
         "correctAnswerIndex": 1
       },
       {
-        "id": "gen-q-73oOBDP62qsU6MpsgZEv-14-4",
-        "question": "Aşağıdakilerden hangisi bir hareke türü değildir?",
+        "id": "gen-q-73oOBDP62qsU6MpsgZEv-13-2",
+        "question": "Aşağıdakilerden hangisi hem cezimli hem de şeddeli harf barındıran bir örnektir?",
         "options": [
-          "Üstün",
-          "Esre",
-          "Cezim",
-          "Ötre"
-        ],
-        "correctAnswerIndex": 2
-      },
-      {
-        "id": "gen-q-73oOBDP62qsU6MpsgZEv-14-5",
-        "question": "Tahiyyat duasında geçen rahmet kelimesinin anlamı nedir?",
-        "options": [
-          "Sadece maddi yardım",
-          "Zorluk ve sıkıntı",
-          "Uzaklaşma ve kaçma",
-          "Sevgi, şefkat ve merhamet"
+          "قَرَأَ",
+          "سَمِعَ",
+          "كَتَبَ",
+          "اَلرَّحْمٰنِ (er-rahmâni)"
         ],
         "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-73oOBDP62qsU6MpsgZEv-13-3",
+        "question": "Tahiyyat duasının sonunda okunan 'أَشْهَدُ أَنْ لَٓا إِلٰهَ إِلَّا اللّٰهُ...' cümlesi nedir?",
+        "options": [
+          "Kelime-i Şehadet",
+          "İstiaze",
+          "Besmele",
+          "Tekbir"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-73oOBDP62qsU6MpsgZEv-13-4",
+        "question": "Tenvin işaretleri (ً ٍ ٌ) kelimenin neresinde yer alır?",
+        "options": [
+          "Sadece ortasında",
+          "Her yerinde",
+          "Sadece sonunda",
+          "Sadece başında"
+        ],
+        "correctAnswerIndex": 2
       }
     ]
   },
   {
     "type": "flashcard",
-    "title": "🃏 2.Kur'an-ı Kerim'i Okumaya Giriş – Kavram Kartları",
+    "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Cezim",
-        "definition": "Harflerin harekesiz okunmasını sağlayan ve kendinden önceki harfe bağlayan yuvarlak ve küçük bir işarettir."
+        "term": "مِنْ / قُلْ / لَمْ (Cezim - ْ)",
+        "definition": "Min / Kul / Lem — Cezimli harf harekesizdir ve önceki harfe bağlanır."
       },
       {
-        "term": "Sakin Harf",
-        "definition": "Cezim işareti alan harflerin aldığı diğer bir isimdir ve harekesiz olduklarını ifade eder."
+        "term": "رَبِّ / إِنَّ / ثُمَّ (Şedde - ّ)",
+        "definition": "Rabbi / İnne / Sümme — Birincisi cezimli, ikincisi kendi harekesiyle iki kez okunur."
       },
       {
-        "term": "Şedde",
-        "definition": "Ters m harfine benzeyen, harfin üzerine yazılan ve o harfin iki defa okunmasını sağlayan özel bir işarettir."
+        "term": "عَلِيمًا / كِتَابًا (İki Üstün - ً)",
+        "definition": "Alîmen / Kitâben — '-en/-an' sesiyle okunur; sonunda destek elifi bulunur."
       },
       {
-        "term": "Şeddeli Harf",
-        "definition": "Birincisi cezimli ikincisi kendi harekesi ile okunan ve kelime başında bulunmayan harf çeşididir."
+        "term": "غَفُورٍ / يَوْمٍ (İki Esre - ٍ)",
+        "definition": "Ğafûrin / Yevmin — Harfin altına konur ve '-in/-ın' sesi verir."
       },
       {
-        "term": "Hareke",
-        "definition": "Harflerin doğru seslendirilmesini sağlayan üstün, esre ve ötre gibi sesli harf görevindeki işaretlerdir."
+        "term": "سَمِيعٌ / أَحَدٌ (İki Ötre - ٌ)",
+        "definition": "Semî'un / Ehadün — Harfin üstüne konur ve '-ün/-un' sesi verir."
       },
       {
-        "term": "Telaffuz",
-        "definition": "Kur'an-ı Kerim harflerini, kelimelerini ve işaretlerini kurallarına uygun olarak doğru bir şekilde seslendirmektir."
+        "term": "اَلتَّحِيَّاتُ لِلّٰهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ",
+        "definition": "Et-tehiyyâtü lillâhi ve's-salavâtü ve't-tayyibât — Tüm övgüler ve dualar Allah'adır."
       },
       {
-        "term": "Üstün",
-        "definition": "Harflerin üzerine konulan ve ince harfleri e-a, kalın harfleri a-ı sesleriyle okutan bir harekedir."
+        "term": "اَلسَّلَامُ عَلَيْنَا وَعَلٰى عِبَادِ اللّٰهِ الصَّالِح۪ينَ",
+        "definition": "Es-selâmü aleynâ ve alâ ibâdillâhi's-sâlihîn — Selam bize ve Allah'ın salih kullarına olsun."
       },
       {
-        "term": "Esre",
-        "definition": "Harflerin altına konulan ve ince harfleri i, kalın harfleri ı-i sesleriyle okutan bir harekedir."
+        "term": "أَشْهَدُ أَنْ لَٓا إِلٰهَ إِلَّا اللّٰهُ...",
+        "definition": "Eşhedü en lâ ilâhe illallâh... — Tahiyyat sonundaki Kelime-i Şehadet."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cezim\"",
-        "scrambledWord": "CZEMİ",
-        "correctAnswer": "Cezim"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (مِنْ / قُلْ (ْ)): \"CEZİM\"",
+        "scrambledWord": "CZİME",
+        "correctAnswer": "CEZİM"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sakin Harf\"",
-        "scrambledWord": "AKNSİ FHAR",
-        "correctAnswer": "Sakin Harf"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (رَبِّ / إِنَّ (ّ)): \"ŞEDDE\"",
+        "scrambledWord": "ŞDEDE",
+        "correctAnswer": "ŞEDDE"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şedde\"",
-        "scrambledWord": "ŞEDED",
-        "correctAnswer": "Şedde"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (ً ٍ ٌ işaretleri): \"TENVİN\"",
+        "scrambledWord": "TNVİNE",
+        "correctAnswer": "TENVİN"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şeddeli Harf\"",
-        "scrambledWord": "ELİŞDED RFAH",
-        "correctAnswer": "Şeddeli Harf"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Cezimli harf): \"SAKİN HARF\"",
+        "scrambledWord": "SNİKA FRAH",
+        "correctAnswer": "SAKİN HARF"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hareke\"",
-        "scrambledWord": "KEERAH",
-        "correctAnswer": "Hareke"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَلتَّحِيَّاتُ لِلّٰهِ): \"TAHİYYAT\"",
+        "scrambledWord": "YAİHTATY",
+        "correctAnswer": "TAHİYYAT"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Telaffuz\"",
-        "scrambledWord": "LAFZTFUE",
-        "correctAnswer": "Telaffuz"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (وَالصَّلَوَاتُ): \"SALAVAT\"",
+        "scrambledWord": "TAASLVA",
+        "correctAnswer": "SALAVAT"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Üstün\"",
-        "scrambledWord": "ÜTNSÜ",
-        "correctAnswer": "Üstün"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (وَالطَّيِّبَاتُ): \"TAYYİBAT\"",
+        "scrambledWord": "AYİAYTTB",
+        "correctAnswer": "TAYYİBAT"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Esre\"",
-        "scrambledWord": "RSEE",
-        "correctAnswer": "Esre"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (أَشْهَدُ أَنْ لَٓا إِلٰهَ): \"ŞEHADET\"",
+        "scrambledWord": "ŞTAHEDE",
+        "correctAnswer": "ŞEHADET"
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "notebookNote",
-    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
-    "noteTitle": "2.Kur'an-ı Kerim'i Okumaya Giriş - Önemli Ders Notları & Anahtar Kavramlar",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Ünite: Kur'an-ı Kerim'i Okumaya Giriş - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "Cezim, harfleri harekesiz okutan ve sakin harf adını alan işarettir.",
-      "Şedde, harfi iki defa okutan ve kelime başında bulunmayan işarettir.",
-      "Tenvin, kelime sonlarına n sesi ilave eden çift hareke biçimidir.",
-      "İki üstün ince harfleri en, kalın harfleri an sesiyle okutur.",
-      "Tahiyyat duası Hz. Muhammed'in Miraç Gecesi'ndeki selamlaşmasını anlatır."
+      "Cezim (ْ) harfin harekesiz okunmasını sağlar ve önceki harfe bağlar: مِنْ (min), قُلْ (kul), اَلْحَمْدُ (el-hamdü).",
+      "Şedde (ّ) bir harfi biri cezimli diğeri harekeli olmak üzere iki kez okutur: رَبِّ (rab-bi), إِنَّ (in-ne).",
+      "Tenvin (ً ٍ ٌ) sadece kelimenin sonunda bulunur: كِتَابًا (kitâben), يَوْمٍ (yevmin), أَحَدٌ (ehadün).",
+      "Tahiyyat Duası (اَلتَّحِيَّاتُ لِلّٰهِ...) namazların ilk ve son oturuşlarında okunur ve Kelime-i Şehadet ile tamamlanır."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Cezim",
-        "definition": "Harflerin harekesiz okunmasını sağlayan ve kendinden önceki harfe bağlayan yuvarlak ve küçük bir işarettir."
+        "concept": "Cezim (سُكُون / ْ)",
+        "definition": "Harfin harekesiz okunmasını sağlar: مِنْ (min), قُلْ (kul), لَمْ (lem), اَلْحَمْدُ (el-hamdü)."
       },
       {
         "concept": "Sakin Harf",
-        "definition": "Cezim işareti alan harflerin aldığı diğer bir isimdir ve harekesiz olduklarını ifade eder."
+        "definition": "Cezimli olup tek başına okunamayan, önceki harfe bağlanan harftir: أَنْ (en), يَدْخُلُ (yedhulü)."
       },
       {
-        "concept": "Şedde",
-        "definition": "Ters m harfine benzeyen, harfin üzerine yazılan ve o harfin iki defa okunmasını sağlayan özel bir işarettir."
+        "concept": "Şedde (شَدَّة / ّ)",
+        "definition": "Üzerinde bulunduğu harfi birincisi cezimli, ikincisi harekeli iki kez okutur: رَبِّ (rab-bi), إِنَّ (in-ne)."
       },
       {
-        "concept": "Şeddeli Harf",
-        "definition": "Birincisi cezimli ikincisi kendi harekesi ile okunan ve kelime başında bulunmayan harf çeşididir."
+        "concept": "İki Üstün (ً)",
+        "definition": "Kelime sonunu '-en/-an' okutur ve çoğu zaman destek elifiyle gelir: عَلِيمًا (alîmen), حَكِيمًا (hakîmen)."
       },
       {
-        "concept": "Hareke",
-        "definition": "Harflerin doğru seslendirilmesini sağlayan üstün, esre ve ötre gibi sesli harf görevindeki işaretlerdir."
+        "concept": "İki Esre (ٍ)",
+        "definition": "Kelime sonunu '-in/-ın' okutur: غَفُورٍ (ğafûrin), يَوْمٍ (yevmin), صِرَاطٍ (sırâtın)."
       },
       {
-        "concept": "Telaffuz",
-        "definition": "Kur'an-ı Kerim harflerini, kelimelerini ve işaretlerini kurallarına uygun olarak doğru bir şekilde seslendirmektir."
+        "concept": "İki Ötre (ٌ)",
+        "definition": "Kelime sonunu '-ün/-un' okutur: سَمِيعٌ (semî'un), أَحَدٌ (ehadün), كَرِيمٌ (kerîmün)."
       },
       {
-        "concept": "Üstün",
-        "definition": "Harflerin üzerine konulan ve ince harfleri e-a, kalın harfleri a-ı sesleriyle okutan bir harekedir."
+        "concept": "Tahiyyat Duası (اَلتَّحِيَّاتُ لِلّٰهِ)",
+        "definition": "Et-tehiyyâtü lillâhi ve's-salavâtü ve't-tayyibât — Namaz oturuşlarında okunan selamlama duasıdır."
       },
       {
-        "concept": "Esre",
-        "definition": "Harflerin altına konulan ve ince harfleri i, kalın harfleri ı-i sesleriyle okutan bir harekedir."
+        "concept": "Kelime-i Şehadet (أَشْهَدُ أَنْ لَٓا إِلٰهَ إِلَّا اللّٰهُ)",
+        "definition": "Tahiyyat duasının sonunda Allah'ın birliğine ve Hz. Muhammed'in peygamberliğine şahitlik edilir."
       }
     ],
     "suggestedMinutes": 5,
@@ -381,38 +386,37 @@
   },
   {
     "type": "categoryTable",
-    "title": "📊 2.Kur'an-ı Kerim'i Okumaya Giriş Anlam Haritası",
-    "tableTitle": "Temel Boyutlar ve Örnekler",
-    "description": "Kur'an okuma işaretleri ve dualar ünitesinin temel kavramları:",
+    "title": "📊 Ünite: Kur'an-ı Kerim'i Okumaya Giriş - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "2. Ünite Okuma İşaretleri ve Tahiyyat Özeti",
+    "description": "Cezim, şedde, tenvin örnekleri ve Tahiyyat Duası bölümleri:",
     "categories": [
       {
-        "name": "Okuma İşaretleri",
-        "badge": "İşaretler",
+        "name": "Cezim (ْ) & Şedde (ّ)",
+        "badge": "Bağlama & Çift Okuma",
         "color": "emerald",
         "items": [
-          "Cezim",
-          "Şedde",
-          "Tenvin"
+          "Cezim: مِنْ (min) • قُلْ (kul) • أَنْعَمْتَ (en'amte)",
+          "Şedde: رَبِّ (rabbi) • إِنَّ (inne) • حَقٌّ (hakkun)"
         ]
       },
       {
-        "name": "Hareke Çeşitleri",
-        "badge": "Harekeler",
+        "name": "Tenvin (ً ٍ ٌ)",
+        "badge": "Kelime Sonu",
         "color": "amber",
         "items": [
-          "Üstün",
-          "Esre",
-          "Ötre"
+          "İki Üstün (ً): عَلِيمًا (alîmen) • رَحْمَةً (rahmeten)",
+          "İki Esre (ٍ): غَفُورٍ (ğafûrin) • يَوْمٍ (yevmin)",
+          "İki Ötre (ٌ): سَمِيعٌ (semî'un) • أَحَدٌ (ehadün)"
         ]
       },
       {
-        "name": "Dua ve Anlamı",
-        "badge": "Dualar",
+        "name": "Tahiyyat Duası",
+        "badge": "Oturuş Duası",
         "color": "indigo",
         "items": [
-          "Tahiyyat Duası",
-          "Miraç Gecesi",
-          "Selamlaşma"
+          "اَلتَّحِيَّاتُ لِلّٰهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ",
+          "اَلسَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ...",
+          "أَشْهَدُ أَنْ لَٓا إِلٰهَ إِلَّا اللّٰهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ"
         ]
       }
     ],
@@ -421,121 +425,121 @@
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Cezim harflerin harekesiz okunmasını sağlayan işarettir.",
-    "scrambledSentence": "okunmasını işarettir. harflerin sağlayan harekesiz Cezim",
+    "correctSentence": "Cezimli olan sakin harfler kendinden önceki harekeli harfe bağlanarak okunur.",
+    "scrambledSentence": "harfe bağlanarak harekeli sakin Cezimli kendinden önceki olan okunur. harfler",
     "isPublished": true
   },
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "Şedde harfin iki defa okunmasını sağlar.",
-    "scrambledSentence": "iki defa okunmasını harfin Şedde sağlar.",
+    "correctSentence": "Tenvin işaretleri sadece kelimelerin sonunda bulunur ve nun sesiyle okunur.",
+    "scrambledSentence": "nun ve bulunur işaretleri okunur. kelimelerin sadece sesiyle Tenvin sonunda",
     "isPublished": true
   },
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 3",
-    "correctSentence": "Tahiyyat duası Miraç olayını konu edinir.",
-    "scrambledSentence": "Miraç olayını duası Tahiyyat edinir. konu",
+    "correctSentence": "Tahiyyat duası bütün namazların birinci ve son oturuşlarında okunan duadır.",
+    "scrambledSentence": "son bütün Tahiyyat duası ve namazların oturuşlarında okunan duadır. birinci",
     "isPublished": true
   },
   {
     "type": "tf",
     "title": "❓ Doğru / Yanlış 1",
-    "statement": "Cezim alan harflere sakin harf denir.",
-    "isTrue": true,
-    "isPublished": true
-  },
-  {
-    "type": "tf",
-    "title": "❓ Doğru / Yanlış 2",
-    "statement": "Şeddeli harfler kelimenin başında bulunabilir.",
+    "statement": "Şedde (ّ) işareti kelimelerin en başında da rahatlıkla kullanılabilir.",
     "isTrue": false,
     "isPublished": true
   },
   {
     "type": "tf",
-    "title": "❓ Doğru / Yanlış 3",
-    "statement": "Tahiyyat duası Miraç Gecesi'ni konu edinir.",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "كِتَابًا (kitâben), يَوْمٍ (yevmin) ve أَحَدٌ (ehadün) kelimeleri üç farklı tenvin çeşidine örnektir.",
     "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Tahiyyat duası yalnızca cenaze namazında ayakta okunan bir duadır.",
+    "isTrue": false,
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 1",
-    "question": "Aşağıdakilerden hangisi harfi iki defa okutur?",
+    "question": "Aşağıdaki Arapça kelimelerden hangisi hem şedde (ّ) hem de iki ötre (ٌ) içermektedir?",
     "options": [
-      "Cezim",
-      "Üstün",
-      "Şedde",
-      "Esre"
+      "مِنْ (min)",
+      "حَقٌّ (hakkun)",
+      "عَلِيمًا (alîmen)",
+      "قُلْ (kul)"
     ],
-    "correctAnswer": "Şedde",
+    "correctAnswer": "حَقٌّ (hakkun)",
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 2",
-    "question": "İki üstün ince harfleri hangi sesle okutur?",
+    "question": "'اَلسَّلَامُ عَلَيْنَا وَعَلٰى عِبَادِ اللّٰهِ الصَّالِح۪ينَ' cümlesi hangi duada geçer?",
     "options": [
-      "An",
-      "In",
-      "Un",
-      "En"
+      "Sübhaneke",
+      "Rabbena Âtina",
+      "Tahiyyat",
+      "Fatiha"
     ],
-    "correctAnswer": "En",
+    "correctAnswer": "Tahiyyat",
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 3",
-    "question": "Tahiyyat duası hangi ibadette okunur?",
+    "question": "'رَحْمَةً' (rahmeten) kelimesinin sonunda iki üstün olmasına rağmen neden ayrıca Elif (ا) yazılmamıştır?",
     "options": [
-      "Namaz",
-      "Oruç",
-      "Zekat",
-      "Hac"
+      "Son harf yuvarlak te (ة) olduğu için",
+      "Şedde olduğu için",
+      "Cezim olduğu için",
+      "Kalın harf olduğu için"
     ],
-    "correctAnswer": "Namaz",
+    "correctAnswer": "Son harf yuvarlak te (ة) olduğu için",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Cezim işareti harfi ___ okutur.",
+    "sentenceWithBlank": "اَلْحَمْدُ (el-hamdü) kelimesindeki ل ve م harflerinin üzerinde ___ (ْ) işareti vardır.",
     "options": [
-      "uzatarak",
-      "harekesiz",
-      "iki defa",
-      "kalın"
+      "cezim",
+      "şedde",
+      "tenvin",
+      "ötre"
     ],
-    "correctAnswer": "harekesiz",
+    "correctAnswer": "cezim",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Tenvin harekenin sesine ___ sesi ilave eder.",
+    "sentenceWithBlank": "إِنَّ (inne) kelimesindeki ن harfinin üzerinde bulunan ___ işareti harfi iki kez okutur.",
     "options": [
-      "m",
-      "l",
-      "n",
-      "r"
+      "şedde",
+      "esre",
+      "iki üstün",
+      "cezim"
     ],
-    "correctAnswer": "n",
+    "correctAnswer": "şedde",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 3",
-    "sentenceWithBlank": "Tahiyyat duası Hz. Muhammed'in ___ Gecesi'ndeki selamlaşmasıdır.",
+    "sentenceWithBlank": "اَلتَّحِيَّاتُ لِلّٰهِ duası namazın ilk ve son ___ okunur.",
     "options": [
-      "Kadir",
-      "Berat",
-      "Regaip",
-      "Miraç"
+      "oturuşunda",
+      "rükûsunda",
+      "secdesinde",
+      "kıyamında"
     ],
-    "correctAnswer": "Miraç",
+    "correctAnswer": "oturuşunda",
     "isPublished": true
   }
 ]

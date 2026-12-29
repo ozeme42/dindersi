@@ -3,17 +3,17 @@
     "type": "hookQuestion",
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "İnsanlar niçin zor zamanlarda veya sevinçli anlarında Yüce Allah'a dua ederler?",
-    "thoughtStarter": "Düşüncelerinizi arkadaşlarınızla paylaşarak dua etmenin hayatımızdaki yerini yorumlayınız.",
+    "question": "Namaza tekbirle başladıktan hemen sonra okuduğumuz Sübhaneke'de (سُبْحَانَكَ اللّٰهُمَّ...) Allah'a neler söylediğimizi merak ettiniz mi?",
+    "thoughtStarter": "Sübhaneke, Rabbena Âtina (Bakara 201) ve Rabbenağfirli (İbrahim 41) dualarının Arapça metinlerini, okunuşlarını ve anlamlarını inceleyelim.",
     "isPublished": true
   },
   {
     "type": "objectiveList",
     "title": "🎯 Öğrenme Hedefleri",
     "items": [
-      "Sübhaneke duasının okunuşunu ve anlamını kavrayabileceksiniz.",
-      "Rabbena dualarının içerdiği temel istekleri açıklayabileceksiniz.",
-      "Dua ve istiğfar kavramlarının hayatımızdaki önemini yorumlayabileceksiniz."
+      "Sübhaneke duasının (سُبْحَانَكَ اللّٰهُمَّ...) Arapça metnini, doğru okunuşunu ve Türkçe anlamını kavrayabileceksiniz.",
+      "Sübhaneke'nin vakit namazlarında ve cenaze namazında (وَجَلَّ ثَنَٓاؤُكَ ilavesiyle) okunduğu yerleri açıklayabileceksiniz.",
+      "Rabbena Âtina (رَبَّنَٓا اٰتِنَا...) ve Rabbenağfirli (رَبَّنَا اغْفِرْ ل۪ي...) dualarının Arapça okunuşlarını ve anlamlarını içselleştirebileceksiniz."
     ],
     "isPublished": true
   },
@@ -22,36 +22,36 @@
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Tespih",
-        "definition": ""
+        "concept": "Sübhaneke (سُبْحَانَكَ اللّٰهُمَّ وَبِحَمْدِكَ)",
+        "definition": "'Sen eksik sıfatlardan uzaksın Allah'ım ve sana hamdolsun' anlamıyla başlayan namaz açılış duasıdır."
       },
       {
-        "concept": "Sübhaneke",
-        "definition": ""
+        "concept": "Tespih (اَلتَّسْبِيحُ)",
+        "definition": "سُبْحَانَكَ — Allah'ı her türlü eksiklik ve kusurdan uzak tutarak yüceltmektir."
       },
       {
-        "concept": "Tevhit",
-        "definition": ""
+        "concept": "Tevhit (وَلَٓا إِلٰهَ غَيْرُكَ)",
+        "definition": "Ve lâ ilâhe ğayrük — 'Senden başka hiçbir ilah yoktur' diyerek Allah'ın birliğini ikrar etmektir."
       },
       {
-        "concept": "İstiğfar",
-        "definition": ""
+        "concept": "Cenaze İlavesi (وَجَلَّ ثَنَٓاؤُكَ)",
+        "definition": "Ve celle senâük — 'Senin övgün ve şanın pek yücedir' anlamına gelir; sadece cenaze namazında okunur."
       },
       {
-        "concept": "Dua",
-        "definition": ""
+        "concept": "Rabbena Âtina (رَبَّنَٓا اٰتِنَا فِي الدُّنْيَا حَسَنَةً)",
+        "definition": "Bakara 201: 'Rabbimiz! Bize dünyada da iyilik ver, ahirette de iyilik ver ve bizi ateş azabından koru.'"
       },
       {
-        "concept": "Rabbena Âtina",
-        "definition": ""
+        "concept": "Rabbenağfirli (رَبَّنَا اغْفِرْ ل۪ي وَلِوَالِدَيَّ)",
+        "definition": "İbrahim 41: 'Rabbimiz! Hesap gününde beni, anne-babamı ve bütün müminleri bağışla.'"
       },
       {
-        "concept": "Rabbicalni",
-        "definition": ""
+        "concept": "Rabbicalni (رَبِّ اجْعَلْن۪ي مُق۪يمَ الصَّلٰوةِ)",
+        "definition": "İbrahim 40: Hz. İbrahim'in kendisi ve soyunun namazı dosdoğru kılanlardan olması için duasıdır."
       },
       {
-        "concept": "Rabbenağfirli",
-        "definition": ""
+        "concept": "İstiğfar (اَلْاِسْتِغْفَارُ)",
+        "definition": "اِغْفِرْ ل۪ي (İğfirlî — Beni bağışla) ifadesinde olduğu gibi Allah'tan af dilemektir."
       }
     ],
     "isPublished": true
@@ -75,8 +75,8 @@
   {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
-    "correctSentence": "Müslümanlar ibadetlerinde Sübhaneke ve Rabbena dualarını okuyarak Allah'a yönelirler.",
-    "scrambledSentence": "Rabbena okuyarak yönelirler. dualarını Müslümanlar ve ibadetlerinde Allah'a Sübhaneke",
+    "correctSentence": "Müslümanlar namazlarında Sübhaneke ve Rabbena dualarını okuyarak Yüce Allah'a yönelirler.",
+    "scrambledSentence": "Müslümanlar Yüce Sübhaneke namazlarında ve okuyarak dualarını Rabbena yönelirler. Allah'a",
     "isPublished": true
   },
   {
@@ -86,61 +86,72 @@
     "items": [
       {
         "number": 1,
-        "title": "Sübhaneke Duası ve Anlamı"
+        "title": "1. Sübhaneke Duası, Arapça Metni ve Okunuşu"
       },
       {
         "number": 2,
-        "title": "Sübhaneke Duasının Okunduğu Yerler"
+        "title": "2. Sübhaneke Duasının Okunduğu Yerler"
       },
       {
         "number": 3,
-        "title": "Rabbena Duaları ve Anlamları"
+        "title": "3. Rabbena Âtina ve Rabbenağfirli Duaları"
       }
     ],
     "isPublished": true
   },
   {
     "type": "content",
-    "title": "1. Sübhaneke Duası ve Anlamı",
-    "content": "<ul><li>Sübhaneke duası namazların başında <mark>tekbir</mark> sonrasında okunur.</li><li>Arapça tespih kelimesiyle aynı kökten türeyen <mark>Sübhaneke</mark> duası Allah'ı eksikliklerden uzak tutar.</li><li>Sonda yer alan ifade ile İslam'ın temel inanç esaslarından olan <mark>tevhit</mark> vurgulanır.</li></ul>",
+    "title": "1. Sübhaneke Duası, Arapça Metni ve Okunuşu",
+    "content": "<ul><li><strong>Arapça Metin:</strong> <mark>سُبْحَانَكَ اللّٰهُمَّ وَبِحَمْدِكَ وَتَبَارَكَ اسْمُكَ وَتَعَالٰى جَدُّكَ (وَجَلَّ ثَنَٓاؤُكَ) وَلَٓا إِلٰهَ غَيْرُكَ</mark></li><li><strong>Okunuşu:</strong> <em>Sübhânekellâhümme ve bihamdik, ve tebârekesmük, ve teâlâ ceddük (ve celle senâük), ve lâ ilâhe ğayrük.</em></li><li><strong>Anlamı:</strong> 'Allah'ım! Sen eksik sıfatlardan uzaksın ve seni hamdinle yüceltirim. Senin adın mübarektir, şanın yücedir (övgün yücedir) ve Senden başka ilah yoktur.'</li></ul>",
     "isPublished": true
   },
   {
     "type": "miniGame",
     "title": "🎮 Değerlendirme & Test Oyunu",
-    "gameTemplate": "penalti",
+    "gameTemplate": "yarisma",
     "timeLimit": 30,
     "questions": [
       {
-        "id": "gen-q-cIzqomHWu06768X8OV0O-10-1",
-        "question": "Sübhaneke duası namazlarda hangi bölümden hemen sonra okunur?",
+        "id": "gen-q-cIzqomHWu06768X8OV0O-9-1",
+        "question": "Sübhaneke duasının ilk cümlesi olan 'سُبْحَانَكَ اللّٰهُمَّ وَبِحَمْدِكَ' ne anlama gelir?",
         "options": [
-          "Tekbirden sonra",
-          "Tahiyyat'tan sonra",
-          "Fatiha'dan sonra",
-          "Selamdan sonra"
+          "Bize dünyada iyilik ver.",
+          "Beni ve anne-babamı bağışla.",
+          "Senden korkarım.",
+          "Allah'ım! Sen eksik sıfatlardan uzaksın ve sana hamdederim."
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-cIzqomHWu06768X8OV0O-9-2",
+        "question": "'وَلَٓا إِلٰهَ غَيْرُكَ' (Ve lâ ilâhe ğayrük) ifadesi İslam'ın hangi temel inancını vurgular?",
+        "options": [
+          "Tevhit (Allah'ın birliği)",
+          "İstiğfar",
+          "Kıraat",
+          "Tespih"
         ],
         "correctAnswerIndex": 0
       },
       {
-        "id": "gen-q-cIzqomHWu06768X8OV0O-10-2",
-        "question": "Sübhaneke kelimesi hangi kavramla aynı kökten türemiştir?",
+        "id": "gen-q-cIzqomHWu06768X8OV0O-9-3",
+        "question": "'وَجَلَّ ثَنَٓاؤُكَ' (ve celle senâük) ifadesi Sübhaneke okunurken hangi namazda eklenir?",
         "options": [
-          "Tevhit",
-          "Tespih",
-          "İstiğfar",
-          "Salavat"
+          "Bayram namazında",
+          "Öğle namazında",
+          "Vitir namazında",
+          "Cenaze namazında"
         ],
-        "correctAnswerIndex": 1
+        "correctAnswerIndex": 3
       },
       {
-        "id": "gen-q-cIzqomHWu06768X8OV0O-10-3",
-        "question": "Rabbenağfirli duası hangi amaçla okunur?",
+        "id": "gen-q-cIzqomHWu06768X8OV0O-9-4",
+        "question": "Rabbena duaları namazın hangi bölümünde okunur?",
         "options": [
-          "Sadece rızık istemek için",
-          "Yolculukta korunmak için",
-          "Bağışlanma ve af dilemek için",
-          "Şifa bulmak için"
+          "Rükûda",
+          "Secdede",
+          "Son oturuşta Salli-Barik'ten sonra",
+          "Kıyamda Fatiha'dan önce"
         ],
         "correctAnswerIndex": 2
       }
@@ -149,40 +160,40 @@
   {
     "type": "content",
     "title": "2. Sübhaneke Duasının Okunduğu Yerler",
-    "content": "<ul><li>Namazların ilk rekâtında <mark>Fatiha</mark> suresinden önce okunur.</li><li>İkindi ve yatsı namazlarının sünnetlerinde üçüncü rekâtın başında okunur.</li><li>Cenaze namazında birinci tekbirden sonra <mark>ve celle senâük</mark> ifadesi eklenerek okunur.</li></ul>",
+    "content": "<ul><li><strong>Her Namazın Başında:</strong> 1. rekâtta iftitah tekbirinden (<mark>اَللّٰهُ أَكْبَرُ</mark>) hemen sonra Fatiha'dan önce okunur.</li><li><strong>3. Rekât Başları:</strong> İkindi ve yatsı namazlarının ilk sünnetleri ile 4 rekâtlı teravih namazlarının 3. rekât başında Fatiha'dan önce okunur.</li><li><strong>Cenaze Namazı:</strong> Sadece cenaze namazında 1. tekbirden sonra <mark>وَجَلَّ ثَنَٓاؤُكَ</mark> (ve celle senâük) cümlesi ilave edilerek okunur.</li></ul>",
     "isPublished": true
   },
   {
     "type": "clozeParagraph",
     "title": "🧩 Paragraf Boşluk Doldurma",
     "description": "Boşluklara uygun kavramları yerleştiriniz:",
-    "paragraphWithBlanks": "Müslümanlar namazlarda [1] duasını okuyarak Allah'ın yüceliğini övgüyle ifade ederler.\nDualar arasında yer alan Rabbena Âtina duası ile [2] ve ahiret iyiliği istenir.\nManevi değeri yüksek olan Rabbenağfirli duası aynı zamanda bir [3] duasıdır.",
+    "paragraphWithBlanks": "Namazın başlangıcında tekbir aldıktan hemen sonra [1] (سُبْحَانَكَ اللّٰهُمَّ وَبِحَمْدِكَ...) duasını okuyarak Allah'ı yüceltiriz.\nCenaze namazında bu duaya 'Senin övgün yücedir' anlamına gelen [2] (وَجَلَّ ثَنَٓاؤُكَ) ifadesi eklenir.\nNamazın son oturuşunda ise [3] (رَبَّنَٓا اٰتِنَا...) ve Rabbenağfirli dualarını okuyarak dünya-ahiret iyiliği ve af dileriz.",
     "blanks": [
       {
         "id": "1",
         "targetWord": "Sübhaneke",
-        "hint": "Namazın başında okunan ilk dua"
+        "hint": "İlk açılış duası"
       },
       {
         "id": "2",
-        "targetWord": "dünya",
-        "hint": "Yaşadığımız geçici hayat"
+        "targetWord": "ve celle senâük",
+        "hint": "Cenaze namazı ilavesi"
       },
       {
         "id": "3",
-        "targetWord": "istiğfar",
-        "hint": "Bağışlanma ve af dileme"
+        "targetWord": "Rabbena Âtina",
+        "hint": "Bakara 201 ayet duası"
       }
     ],
     "distractors": [
-      "tebessüm",
-      "zikirmatik"
+      "tevhit",
+      "istiğfar"
     ]
   },
   {
     "type": "content",
-    "title": "3. Rabbena Duaları ve Anlamları",
-    "content": "<ul><li><mark>Rabbena Âtina</mark> duasında dünya ve ahiret iyiliği istenir.</li><li>Rabbicalni duası ile Hz. İbrahim'in namaz bilinci vurgulanır ve <mark>istiğfar</mark> edilir.</li><li>Rabbenağfirli duası namazın son oturuşunda <mark>Tahiyyat</mark> sonrasında okunur.</li></ul>",
+    "title": "3. Rabbena Âtina ve Rabbenağfirli Duaları",
+    "content": "<ul><li><strong>Rabbena Âtina (Bakara 201):</strong> <mark>رَبَّنَٓا اٰتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْاٰخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ</mark> (Rabbenâ âtinâ fi'd-dünyâ haseneten ve fi'l-âhirati haseneten ve kınâ azâbe'n-nâr) — Dünya-ahiret iyiliği ve cehennemden korunma duasıdır.</li><li><strong>Rabbenağfirli (İbrahim 41):</strong> <mark>رَبَّنَا اغْفِرْ ل۪ي وَلِوَالِدَيَّ وَلِلْمُؤْمِن۪ينَ يَوْمَ يَقُومُ الْحِسَابُ</mark> (Rabbenağfirlî ve li-vâlideyye ve li'l-mü'minîne yevme yekûmü'l-hisâb) — Kendimiz, anne-babamız ve müminler için bağışlanma duasıdır.</li><li>Bu dualar namazın son oturuşunda Tahiyyat, Salli ve Barik dualarından sonra okunur.</li></ul>",
     "isPublished": true
   },
   {
@@ -192,59 +203,48 @@
     "timeLimit": 30,
     "questions": [
       {
-        "id": "gen-q-cIzqomHWu06768X8OV0O-14-1",
-        "question": "Hangi duada Hz. İbrahim'in soyunun namaz kılmasını istediği vurgulanır?",
+        "id": "gen-q-cIzqomHWu06768X8OV0O-13-1",
+        "question": "Kur'an-ı Kerim'de Bakara Suresi 201. ayette yer alan dua hangisidir?",
         "options": [
-          "Rabbicalni",
-          "Sübhaneke",
-          "Rabbena Âtina",
-          "Tahiyyat"
-        ],
-        "correctAnswerIndex": 0
-      },
-      {
-        "id": "gen-q-cIzqomHWu06768X8OV0O-14-2",
-        "question": "Sözlükte çağırmak ve istemek anlamına gelen kavram aşağıdakilerden hangisidir?",
-        "options": [
-          "Tespih",
-          "Dua",
-          "Tevhit",
-          "İstiğfar"
-        ],
-        "correctAnswerIndex": 1
-      },
-      {
-        "id": "gen-q-cIzqomHWu06768X8OV0O-14-3",
-        "question": "Cenaze namazında Sübhaneke duasına hangi ekleme yapılır?",
-        "options": [
-          "Ve barik",
-          "Ve ala ali",
-          "Ve celle senâük",
-          "Rabbenağfirli"
+          "رَبَّنَا اغْفِرْ ل۪ي...",
+          "قُلْ هُوَ اللّٰهُ أَحَدٌ",
+          "رَبَّنَٓا اٰتِنَا فِي الدُّنْيَا حَسَنَةً...",
+          "سُبْحَانَكَ اللّٰهُمَّ..."
         ],
         "correctAnswerIndex": 2
       },
       {
-        "id": "gen-q-cIzqomHWu06768X8OV0O-14-4",
-        "question": "Rabbena duaları namazın hangi bölümünde okunur?",
+        "id": "gen-q-cIzqomHWu06768X8OV0O-13-2",
+        "question": "'رَبَّنَا اغْفِرْ ل۪ي وَلِوَالِدَيَّ وَلِلْمُؤْمِن۪ينَ' duasında kimler için bağışlanma istenir?",
         "options": [
-          "İlk rekâtın başında",
-          "Rükûda",
-          "Secdede",
-          "Son oturuşta"
+          "Kendimiz, anne-babamız ve bütün müminler için",
+          "Sadece peygamberler için",
+          "Yalnızca komşularımız için",
+          "Yalnızca kendimiz için"
         ],
-        "correctAnswerIndex": 3
+        "correctAnswerIndex": 0
       },
       {
-        "id": "gen-q-cIzqomHWu06768X8OV0O-14-5",
-        "question": "Yüce Allah'ı her türlü eksiklikten uzak tutma çabasına ne denir?",
+        "id": "gen-q-cIzqomHWu06768X8OV0O-13-3",
+        "question": "İkindi ve yatsı namazlarının sünnetlerinde 3. rekâtın başında hangi dua okunur?",
         "options": [
+          "Rabbena Âtina",
+          "Tahiyyat",
+          "Sübhaneke",
+          "Kunut"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-cIzqomHWu06768X8OV0O-13-4",
+        "question": "Sübhaneke kelimesi hangi kavramla aynı kökten türemiştir?",
+        "options": [
+          "Secde",
           "Tespih",
-          "Dua",
           "İstiğfar",
           "Tevhit"
         ],
-        "correctAnswerIndex": 0
+        "correctAnswerIndex": 1
       }
     ]
   },
@@ -253,128 +253,129 @@
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Tespih",
-        "definition": "Yüce Allah'ı her türlü eksiklikten uzak tutmak ve O'nun yüceliğini sözle ifade etmektir."
+        "term": "سُبْحَانَكَ اللّٰهُمَّ وَبِحَمْدِكَ",
+        "definition": "Sübhânekellâhümme ve bihamdik — Allah'ım! Sen eksiklerden uzaksın, seni överim."
       },
       {
-        "term": "Sübhaneke",
-        "definition": "Namazların başında tekbirden sonra okunan, Allah'ın yüceliğini öven duadır."
+        "term": "وَتَبَارَكَ اسْمُكَ وَتَعَالٰى جَدُّكَ",
+        "definition": "Ve tebârekesmük ve teâlâ ceddük — Senin adın mübarektir, şanın çok yücedir."
       },
       {
-        "term": "Tevhit",
-        "definition": "Allah'ın bir ve tek olduğuna, O'ndan başka ilah bulunmadığına inanmaktır."
+        "term": "وَجَلَّ ثَنَٓاؤُكَ",
+        "definition": "Ve celle senâük — Senin övgün yücedir (Yalnızca cenaze namazında eklenir)."
       },
       {
-        "term": "İstiğfar",
-        "definition": "Yüce Allah'tan bağışlanma, af ve kirden korunma isteğinde bulunmaktır."
+        "term": "وَلَٓا إِلٰهَ غَيْرُكَ",
+        "definition": "Ve lâ ilâhe ğayrük — Senden başka hiçbir ilah yoktur (Tevhit vurgusu)."
       },
       {
-        "term": "Dua",
-        "definition": "Müminlerin sevgi ve saygıyla Yüce Allah'a isteklerini ileterek O'ndan yardım dilemesidir."
+        "term": "رَبَّنَٓا اٰتِنَا فِي الدُّنْيَا حَسَنَةً...",
+        "definition": "Rabbenâ âtinâ fi'd-dünyâ haseneten... — Bize dünyada da ahirette de iyilik ver (Bakara 201)."
       },
       {
-        "term": "Rabbena Âtina",
-        "definition": "Dünya ve ahiret iyiliği ile ceza azabından korunmayı dilediğimiz namaz duasıdır."
+        "term": "وَقِنَا عَذَابَ النَّارِ",
+        "definition": "Ve kınâ azâbe'n-nâr — Ve bizi ateş azabından koru."
       },
       {
-        "term": "Rabbicalni",
-        "definition": "Hz. İbrahim'in kendisinin ve soyunun namaz kılanlardan olmasını istediği duadır."
+        "term": "رَبَّنَا اغْفِرْ ل۪ي وَلِوَالِدَيَّ...",
+        "definition": "Rabbenağfirlî ve li-vâlideyye... — Beni, anne-babamı ve müminleri bağışla (İbrahim 41)."
       },
       {
-        "term": "Rabbenağfirli",
-        "definition": "Hesap gününde müminlerin ve anne babanın bağışlanması için okunan duadır."
+        "term": "يَوْمَ يَقُومُ الْحِسَابُ",
+        "definition": "Yevme yekûmü'l-hisâb — Hesabın görüleceği (kıyamet) günde."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tespih\"",
-        "scrambledWord": "TİEHSP",
-        "correctAnswer": "Tespih"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (سُبْحَانَكَ اللّٰهُمَّ): \"SÜBHANEKE\"",
+        "scrambledWord": "BÜHEKEANS",
+        "correctAnswer": "SÜBHANEKE"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sübhaneke\"",
-        "scrambledWord": "EKAÜBHSEN",
-        "correctAnswer": "Sübhaneke"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Allah'ı tenzih etme): \"TESPİH\"",
+        "scrambledWord": "SEPİTH",
+        "correctAnswer": "TESPİH"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevhit\"",
-        "scrambledWord": "TVHTİE",
-        "correctAnswer": "Tevhit"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (وَلَٓا إِلٰهَ غَيْرُكَ): \"TEVHİT\"",
+        "scrambledWord": "HEVİTT",
+        "correctAnswer": "TEVHİT"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İstiğfar\"",
-        "scrambledWord": "SFTRAĞİİ",
-        "correctAnswer": "İstiğfar"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (رَبَّنَٓا اٰتِنَا): \"RABBENA\"",
+        "scrambledWord": "ABENARB",
+        "correctAnswer": "RABBENA"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dua\"",
-        "scrambledWord": "UDA",
-        "correctAnswer": "Dua"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (رَبَّنَا اغْفِرْ ل۪ي): \"İSTİĞFAR\"",
+        "scrambledWord": "İTĞFRASİ",
+        "correctAnswer": "İSTİĞFAR"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rabbena Âtina\"",
-        "scrambledWord": "BNEBRAA AÂTİN",
-        "correctAnswer": "Rabbena Âtina"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (وَجَلَّ ثَنَٓاؤُكَ): \"CENAZE\"",
+        "scrambledWord": "EZNAEC",
+        "correctAnswer": "CENAZE"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rabbicalni\"",
-        "scrambledWord": "RİNABLİCAB",
-        "correctAnswer": "Rabbicalni"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (حَسَنَةً - İyilik/güzellik): \"HASENE\"",
+        "scrambledWord": "HNSEAE",
+        "correctAnswer": "HASENE"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rabbenağfirli\"",
-        "scrambledWord": "ANEİBAFĞRRLİB",
-        "correctAnswer": "Rabbenağfirli"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Allah'a yakarış): \"DUA\"",
+        "scrambledWord": "DAU",
+        "correctAnswer": "DUA"
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "notebookNote",
     "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
-    "noteTitle": "5. Sübhaneke Duası ve Rabbena Duaları ile Anlamları - Önemli Ders Notları & Anahtar Kavramlar",
+    "noteTitle": "5. Sübhaneke Duası ve Rabbena Duaları ile Anlamları - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "Sübhaneke duası namazlarda tekbirden sonra okunur.",
-      "Sübhaneke kelimesi tespih kavramı ile aynı köktendir.",
-      "Rabbena Âtina duası dünya ve ahiret dengesini kurar.",
-      "Rabbicalni duası Hz. İbrahim'in namaz duasını içerir.",
-      "Rabbenağfirli duası ana babayı ve müminleri bağışlama duasıdır."
+      "Sübhaneke (سُبْحَانَكَ اللّٰهُمَّ...) tüm namazların 1. rekâtında iftitah tekbirinden sonra, ikindi ve yatsı sünnetlerinin 3. rekât başında okunur.",
+      "'وَجَلَّ ثَنَٓاؤُكَ' (ve celle senâük) cümlesi yalnızca cenaze namazında eklenir.",
+      "Rabbena Âtina (Bakara 201): 'رَبَّنَٓا اٰتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْاٰخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ'",
+      "Rabbenağfirli (İbrahim 41): 'رَبَّنَا اغْفِرْ ل۪ي وَلِوَالِدَيَّ وَلِلْمُؤْمِن۪ينَ يَوْمَ يَقُومُ الْحِسَابُ'"
     ],
     "conceptDefinitions": [
       {
-        "concept": "Tespih",
-        "definition": "Yüce Allah'ı her türlü eksiklikten uzak tutmak ve O'nun yüceliğini sözle ifade etmektir."
+        "concept": "Sübhaneke (سُبْحَانَكَ اللّٰهُمَّ وَبِحَمْدِكَ)",
+        "definition": "'Sen eksik sıfatlardan uzaksın Allah'ım ve sana hamdolsun' anlamıyla başlayan namaz açılış duasıdır."
       },
       {
-        "concept": "Sübhaneke",
-        "definition": "Namazların başında tekbirden sonra okunan, Allah'ın yüceliğini öven duadır."
+        "concept": "Tespih (اَلتَّسْبِيحُ)",
+        "definition": "سُبْحَانَكَ — Allah'ı her türlü eksiklik ve kusurdan uzak tutarak yüceltmektir."
       },
       {
-        "concept": "Tevhit",
-        "definition": "Allah'ın bir ve tek olduğuna, O'ndan başka ilah bulunmadığına inanmaktır."
+        "concept": "Tevhit (وَلَٓا إِلٰهَ غَيْرُكَ)",
+        "definition": "Ve lâ ilâhe ğayrük — 'Senden başka hiçbir ilah yoktur' diyerek Allah'ın birliğini ikrar etmektir."
       },
       {
-        "concept": "İstiğfar",
-        "definition": "Yüce Allah'tan bağışlanma, af ve kirden korunma isteğinde bulunmaktır."
+        "concept": "Cenaze İlavesi (وَجَلَّ ثَنَٓاؤُكَ)",
+        "definition": "Ve celle senâük — 'Senin övgün ve şanın pek yücedir' anlamına gelir; sadece cenaze namazında okunur."
       },
       {
-        "concept": "Dua",
-        "definition": "Müminlerin sevgi ve saygıyla Yüce Allah'a isteklerini ileterek O'ndan yardım dilemesidir."
+        "concept": "Rabbena Âtina (رَبَّنَٓا اٰتِنَا فِي الدُّنْيَا حَسَنَةً)",
+        "definition": "Bakara 201: 'Rabbimiz! Bize dünyada da iyilik ver, ahirette de iyilik ver ve bizi ateş azabından koru.'"
       },
       {
-        "concept": "Rabbena Âtina",
-        "definition": "Dünya ve ahiret iyiliği ile ceza azabından korunmayı dilediğimiz namaz duasıdır."
+        "concept": "Rabbenağfirli (رَبَّنَا اغْفِرْ ل۪ي وَلِوَالِدَيَّ)",
+        "definition": "İbrahim 41: 'Rabbimiz! Hesap gününde beni, anne-babamı ve bütün müminleri bağışla.'"
       },
       {
-        "concept": "Rabbicalni",
-        "definition": "Hz. İbrahim'in kendisinin ve soyunun namaz kılanlardan olmasını istediği duadır."
+        "concept": "Rabbicalni (رَبِّ اجْعَلْن۪ي مُق۪يمَ الصَّلٰوةِ)",
+        "definition": "İbrahim 40: Hz. İbrahim'in kendisi ve soyunun namazı dosdoğru kılanlardan olması için duasıdır."
       },
       {
-        "concept": "Rabbenağfirli",
-        "definition": "Hesap gününde müminlerin ve anne babanın bağışlanması için okunan duadır."
+        "concept": "İstiğfar (اَلْاِسْتِغْفَارُ)",
+        "definition": "اِغْفِرْ ل۪ي (İğfirlî — Beni bağışla) ifadesinde olduğu gibi Allah'tan af dilemektir."
       }
     ],
     "suggestedMinutes": 5,
@@ -382,38 +383,38 @@
   },
   {
     "type": "categoryTable",
-    "title": "📊 5. Sübhaneke Duası ve Rabbena Duaları ile Anlamları Anlam Haritası",
-    "tableTitle": "Dualar ve Temel Anlam Boyutları",
-    "description": "Öğrendiğimiz duaların temel amaçlarını ve okundukları yerleri sınıflandıralım.",
+    "title": "📊 Sübhaneke Duası ve Rabbena Duaları ile Anlamları - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "Sübhaneke ve Rabbena Duaları — Arapça, Okunuş ve Anlam",
+    "description": "Namazın başında ve son oturuşunda okunan duaların karşılaştırmalı özeti:",
     "categories": [
       {
         "name": "Sübhaneke Duası",
-        "badge": "Başlangıç",
+        "badge": "Açılış Duası",
         "color": "emerald",
         "items": [
-          "Namazın başında okunur",
-          "Tevhit inancını vurgular",
-          "Allah'ın yüceliğini övrer"
+          "سُبْحَانَكَ اللّٰهُمَّ وَبِحَمْدِكَ (Sübhânekellâhümme ve bihamdik)",
+          "وَجَلَّ ثَنَٓاؤُكَ (Yalnız cenaze namazında)",
+          "وَلَٓا إِلٰهَ غَيْرُكَ (Senden başka ilah yoktur)"
         ]
       },
       {
         "name": "Rabbena Âtina",
-        "badge": "Denge",
+        "badge": "Bakara 201",
         "color": "amber",
         "items": [
-          "Dünya ve ahiret iyiliği",
-          "Ateş azabından korunma",
-          "Hz. Muhammed'in duası"
+          "رَبَّنَٓا اٰتِنَا فِي الدُّنْيَا حَسَنَةً",
+          "وَفِي الْاٰخِرَةِ حَسَنَةً",
+          "وَقِنَا عَذَابَ النَّارِ (Dünya-ahiret iyiliği & korunma)"
         ]
       },
       {
-        "name": "Rabbenağfirli ve Rabbicalni",
-        "badge": "İstiğfar",
+        "name": "Rabbenağfirli",
+        "badge": "İbrahim 41",
         "color": "indigo",
         "items": [
-          "Namaz kılan nesil isteği",
-          "Ana babaya bağışlanma",
-          "Hz. İbrahim'in duası"
+          "رَبَّنَا اغْفِرْ ل۪ي (Beni bağışla)",
+          "وَلِوَالِدَيَّ (Anne-babamı bağışla)",
+          "وَلِلْمُؤْمِن۪ينَ يَوْمَ يَقُومُ الْحِسَابُ (Müminleri hesap günü bağışla)"
         ]
       }
     ],
@@ -422,121 +423,121 @@
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Sübhaneke duası namazın başında okunur.",
-    "scrambledSentence": "namazın okunur. duası Sübhaneke başında",
+    "correctSentence": "Sübhaneke duası her namazın ilk rekâtında Fatiha suresinden önce okunur.",
+    "scrambledSentence": "Sübhaneke suresinden önce duası Fatiha rekâtında namazın ilk her okunur.",
     "isPublished": true
   },
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "Rabbena Âtina dünyada iyilik ister.",
-    "scrambledSentence": "Rabbena Âtina dünyada ister. iyilik",
+    "correctSentence": "Ve celle senâük ifadesi yalnızca cenaze namazı kılınırken Sübhaneke duasına eklenir.",
+    "scrambledSentence": "eklenir. kılınırken celle Ve namazı senâük cenaze yalnızca duasına Sübhaneke ifadesi",
     "isPublished": true
   },
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 3",
-    "correctSentence": "Rabbenağfirli bir istiğfar duasıdır.",
-    "scrambledSentence": "Rabbenağfirli istiğfar bir duasıdır.",
+    "correctSentence": "Rabbena duaları hem dünya hem de ahiret hayatı için iyilik ve bağışlanma ister.",
+    "scrambledSentence": "ister. bağışlanma iyilik hayatı Rabbena ahiret ve dünya için hem hem de duaları",
     "isPublished": true
   },
   {
     "type": "tf",
     "title": "❓ Doğru / Yanlış 1",
-    "statement": "Sübhaneke duası namazların ilk rekâtında Fatiha'dan önce okunur.",
-    "isTrue": true,
-    "isPublished": true
-  },
-  {
-    "type": "tf",
-    "title": "❓ Doğru / Yanlış 2",
-    "statement": "Rabbenağfirli duası sadece dünya malı istemek için okunur.",
+    "statement": "Sübhaneke duası namazın rükûya gidildiği sırada okunan bir duadır.",
     "isTrue": false,
     "isPublished": true
   },
   {
     "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "رَبَّنَٓا اٰتِنَا فِي الدُّنْيَا حَسَنَةً... duası Kur'an-ı Kerim'de Bakara Suresi 201. ayette yer alır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
     "title": "❓ Doğru / Yanlış 3",
-    "statement": "İstiğfar, Allah'tan bağışlanma ve af dilemek anlamına gelir.",
+    "statement": "رَبَّنَا اغْفِرْ ل۪ي وَلِوَالِدَيَّ... duasında kendimiz, anne-babamız ve bütün müminler için bağışlanma dileriz.",
     "isTrue": true,
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 1",
-    "question": "Aşağıdakilerden hangisi Sübhaneke duasının vurguladığı temel inanç esaslarından biridir?",
+    "question": "Aşağıdaki Arapça cümlelerden hangisi 'Bize dünyada da iyilik ver, ahirette de iyilik ver' anlamına gelir?",
     "options": [
-      "Zekat",
-      "Hac",
-      "Oruç",
-      "Tevhit"
+      "وَلَٓا إِلٰهَ غَيْرُكَ",
+      "رَبَّنَٓا اٰتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْاٰخِرَةِ حَسَنَةً",
+      "رَبَّنَا اغْفِرْ ل۪ي وَلِوَالِدَيَّ",
+      "وَتَعَالٰى جَدُّكَ"
     ],
-    "correctAnswer": "Tevhit",
+    "correctAnswer": "رَبَّنَٓا اٰتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْاٰخِرَةِ حَسَنَةً",
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 2",
-    "question": "Rabbena Âtina duasında aşağıdakilerden hangisi istenmez?",
+    "question": "Sübhaneke duasının son cümlesi olan 'وَلَٓا إِلٰهَ غَيْرُكَ' ifadesinin anlamı nedir?",
     "options": [
-      "Mal mülk biriktirmek",
-      "Dünyada iyilik",
-      "Ahirette iyilik",
-      "Ateş azabından korunmak"
+      "Senin adın mübarektir",
+      "Bizi ateş azabından koru",
+      "Senden başka ilah yoktur",
+      "Hesap gününde bağışla"
     ],
-    "correctAnswer": "Mal mülk biriktirmek",
+    "correctAnswer": "Senden başka ilah yoktur",
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 3",
-    "question": "Aşağıdaki dualardan hangisi namazın son oturuşunda okunur?",
+    "question": "Rabbenağfirli duası Kur'an-ı Kerim'de hangi peygamberin duası olarak yer alır?",
     "options": [
-      "Sübhaneke",
-      "Rabbena duaları",
-      "Fatiha",
-      "İhlas"
+      "Hz. İbrahim",
+      "Hz. Nuh",
+      "Hz. Musa",
+      "Hz. Yunus"
     ],
-    "correctAnswer": "Rabbena duaları",
+    "correctAnswer": "Hz. İbrahim",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Sübhaneke duası namazların başında ___ sonra okunur.",
+    "sentenceWithBlank": "سُبْحَانَكَ اللّٰهُمَّ duasına yalnızca cenaze namazında ___ (وَجَلَّ ثَنَٓاؤُكَ) cümlesi eklenir.",
     "options": [
-      "selamdan",
-      "rükûdan",
-      "tekbirden",
-      "secdeden"
+      "ve celle senâük",
+      "ve lâ ilâhe ğayrük",
+      "ve tebârekesmük",
+      "ve teâlâ ceddük"
     ],
-    "correctAnswer": "tekbirden",
+    "correctAnswer": "ve celle senâük",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Rabbenağfirli duası manevi değeri büyük bir ___ duasıdır.",
+    "sentenceWithBlank": "رَبَّنَٓا اٰتِنَا فِي الدُّنْيَا ___ (haseneten) ifadesi 'iyilik ve güzellik' anlamına gelir.",
     "options": [
-      "şükür",
-      "sabır",
-      "tevekkül",
-      "istiğfar"
+      "haseneten",
+      "hisâb",
+      "tespih",
+      "senâük"
     ],
-    "correctAnswer": "istiğfar",
+    "correctAnswer": "haseneten",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 3",
-    "sentenceWithBlank": "Dua kelimesi sözlükte çağırmak, istemek ve ___ anlamına gelir.",
+    "sentenceWithBlank": "رَبَّنَا اغْفِرْ ل۪ي ___ (ve li-vâlideyye) duasında özellikle anne ve babamız için af dileriz.",
     "options": [
-      "yardım talep etmek",
-      "uyumak",
-      "koşmak",
-      "beklemek"
+      "ve li-vâlideyye",
+      "fi'd-dünyâ",
+      "azâbe'n-nâr",
+      "ve bihamdik"
     ],
-    "correctAnswer": "yardım talep etmek",
+    "correctAnswer": "ve li-vâlideyye",
     "isPublished": true
   }
 ]

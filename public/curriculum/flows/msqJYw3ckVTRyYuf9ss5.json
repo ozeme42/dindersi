@@ -3,17 +3,17 @@
     "type": "hookQuestion",
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "Allah Teala ile doğrudan iletişim kurabileceğinizi ve hayatınıza yön verecek en güvenilir rehbere her an ulaşabileceğinizi biliyor musunuz?",
-    "thoughtStarter": "Kur'an-ı Kerim'in hayatımızdaki yeri ve bize sunduğu ilahi mesajlar üzerine düşünelim.",
+    "question": "Kur'an-ı Kerim'in hem 'اَلْفُرْقَانُ' (hak ile batılı ayıran) hem 'اَلْهُدٰى' (yol gösteren) hem de 'اَلشِّفَٓاءُ' (şifa) olarak adlandırılması insan hayatındaki yerini nasıl açıklar?",
+    "thoughtStarter": "Kur'an'ın İslam dinindeki yerini, isimlerini, Hz. Davud ve Hz. Süleyman kıssalarını, İbrahim Suresi'ni ve temel Kur'an kavramlarını Arapça metinleriyle inceleyelim.",
     "isPublished": true
   },
   {
     "type": "objectiveList",
     "title": "🎯 Ünite Öğrenme Hedefleri",
     "items": [
-      "Kur'an-ı Kerim'in İslam dinindeki yerini ve önemini kavrayabileceksiniz.",
-      "Kur'an'ın temel inanç esasları ile kevnî ayetler arasındaki ilişkiyi açıklayabileceksiniz.",
-      "Hz. Davud ve Hz. Süleyman kıssalarındaki ibretleri ve ana mesajları yorumlayabileceksiniz."
+      "Kur'an-ı Kerim'in İslam dinindeki yerini, isimlerini (اَلْفُرْقَانُ, اَلْهُدٰى, اَلذِّكْرُ, اَلنُّورُ, اَلشِّفَٓاءُ) ve evrensel ilkelerini açıklayabileceksiniz.",
+      "Hz. Davud (الزَّبُورُ) ve Hz. Süleyman (Neml 19 şükür duası) kıssaları ile İbrahim Suresi'ndeki duaları Arapça örneklerle yorumlayabileceksiniz.",
+      "Din (اَلدّ۪ينُ), İman (اَلْإ۪يمَانُ), Tevhit (اَلتَّوْح۪يدُ) ve İtaat (اَلْإِطَاعَةُ) kavramlarını Kur'an ayetleriyle ilişkilendirebileceksiniz."
     ],
     "isPublished": true
   },
@@ -22,43 +22,43 @@
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Kur'an-ı Kerim",
-        "definition": ""
+        "concept": "اَلْفُرْقَانُ (el-Furkan)",
+        "definition": "Doğruyu yanlıştan, hak ile batılı kesin çizgilerle ayıran kitap (Furkan 1)."
       },
       {
-        "concept": "Vahiy",
-        "definition": ""
+        "concept": "اَلْهُدٰى (el-Hüdâ)",
+        "definition": "İnsanlara en doğru yolu (اَقْوَمُ) gösteren hidayet rehberi: إِنَّ هٰذَا الْقُرْاٰنَ يَهْد۪ي لِلَّت۪ي هِيَ أَقْوَمُ (İsrâ 9)."
       },
       {
-        "concept": "Kevnî Ayetler",
-        "definition": ""
+        "concept": "اَلذِّكْرُ / اَلنُّورُ / اَلشِّفَٓاءُ",
+        "definition": "Öğüt ve hatırlatma (Zikr), aydınlatan ışık (Nûr) ve kalplere şifa (Şifâ — İsrâ 82)."
       },
       {
-        "concept": "Gıybet",
-        "definition": ""
+        "concept": "Hz. Davud & Zebur (اَلزَّبُورُ)",
+        "definition": "Hem peygamber hem hükümdardır; kendi el emeğiyle demircilik yapıp geçinmiştir (Sebe 10-11)."
       },
       {
-        "concept": "Celle Celalüh (cc)",
-        "definition": ""
+        "concept": "Hz. Süleyman Duası (Neml 19)",
+        "definition": "رَبِّ أَوْزِعْن۪ي أَنْ أَشْكُرَ نِعْمَتَكَ — Rabbim! Bana ve anne-babama verdiğin nimete şükretmeyi nasip et."
       },
       {
-        "concept": "Meal",
-        "definition": ""
+        "concept": "İbrahim Suresi 40-41",
+        "definition": "رَبِّ اجْعَلْن۪ي مُق۪يمَ الصَّلٰوةِ • رَبَّنَا اغْفِرْ ل۪ي وَلِوَالِدَيَّ — Namaz ve aile için bağışlanma duası."
       },
       {
-        "concept": "Tefsir",
-        "definition": ""
+        "concept": "Anne-Babaya Vefa (İsrâ 23)",
+        "definition": "فَلَا تَقُلْ لَهُمَٓا أُفٍّ وَلَا تَنْهَرْهُمَا — Anne-babaya 'Öf!' bile deme, onlara güzel söz söyle."
       },
       {
-        "concept": "Sünnet",
-        "definition": ""
+        "concept": "اَلدّ۪ينُ / اَلْإ۪يمَانُ / اَلتَّوْح۪يدُ",
+        "definition": "Din (ilahi yol), İman (kalpten güvenip tasdik), Tevhit (Allah'ı birlemek: لَٓا إِلٰهَ إِلَّا اللّٰهُ)."
       }
     ],
     "isPublished": true
   },
   {
     "type": "activityLink",
-    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
     "activityType": "/oyunlar/kelime-avi/oyun",
     "courseId": "gpq2vTVj1bGDx7rcFJaY",
@@ -80,337 +80,308 @@
     "type": "htmlSlide"
   },
   {
-    "content": {
-      "definition": "",
-      "term": "",
-      "items": [],
-      "categories": [],
-      "text": "",
-      "title": ""
-    },
-    "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>1. Ünite Akıllı Tahta Etkinlikleri</title>\n    <script src=\"https://cdn.tailwindcss.com\"></script>\n    <link href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css\" rel=\"stylesheet\">\n    <link href=\"https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap\" rel=\"stylesheet\">\n    <style>\n        body {\n            font-family: 'Fredoka', sans-serif;\n            background-color: #ecfccb; /* Lime-100 */\n            user-select: none;\n        }\n        .touch-btn:active { transform: scale(0.95); }\n        /* Card Flip Styles */\n        .perspective { perspective: 1000px; }\n        .card-inner {\n            position: relative;\n            width: 100%;\n            height: 100%;\n            text-align: center;\n            transition: transform 0.6s;\n            transform-style: preserve-3d;\n        }\n        .card-front, .card-back {\n            position: absolute;\n            width: 100%;\n            height: 100%;\n            backface-visibility: hidden;\n            border-radius: 1rem;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);\n        }\n        .card-back { transform: rotateY(180deg); }\n        .flipped .card-inner { transform: rotateY(180deg); }\n    </style>\n</head>\n<body class=\"h-screen flex flex-col overflow-hidden\">\n\n    <!-- Navbar -->\n    <header class=\"bg-emerald-600 text-white p-4 shadow-lg flex justify-between items-center z-10\">\n        <h1 class=\"text-3xl font-bold\"><i class=\"fas fa-chalkboard-teacher mr-3\"></i>Kur'an-ı Kerim'i Tanıyalım</h1>\n        <button onclick=\"goHome()\" class=\"bg-emerald-800 hover:bg-emerald-900 px-6 py-2 rounded-xl text-xl font-bold transition shadow-md\">\n            <i class=\"fas fa-home\"></i> Ana Menü\n        </button>\n    </header>\n\n    <main class=\"flex-grow relative flex items-center justify-center p-6\">\n        \n        <!-- MENU SCREEN -->\n        <div id=\"menu-screen\" class=\"w-full max-w-6xl grid grid-cols-1 md:grid-cols-3 gap-8\">\n            <!-- Game 1 -->\n            <div onclick=\"startGame('quiz')\" class=\"touch-btn cursor-pointer bg-white border-b-8 border-blue-500 rounded-3xl p-8 shadow-2xl flex flex-col items-center justify-center hover:bg-blue-50 h-80 transition transform hover:-translate-y-2\">\n                <i class=\"fas fa-question-circle text-7xl text-blue-500 mb-4\"></i>\n                <h2 class=\"text-3xl font-bold text-gray-700\">Bilgi Yarışması</h2>\n                <p class=\"text-lg text-gray-500 mt-2 text-center\">Ünite geneli sorular.</p>\n            </div>\n            <!-- Game 2 -->\n            <div onclick=\"startGame('prophets')\" class=\"touch-btn cursor-pointer bg-white border-b-8 border-purple-500 rounded-3xl p-8 shadow-2xl flex flex-col items-center justify-center hover:bg-purple-50 h-80 transition transform hover:-translate-y-2\">\n                <i class=\"fas fa-crown text-7xl text-purple-500 mb-4\"></i>\n                <h2 class=\"text-3xl font-bold text-gray-700\">Davud & Süleyman</h2>\n                <p class=\"text-lg text-gray-500 mt-2 text-center\">Doğru mu? Yanlış mı?</p>\n            </div>\n            <!-- Game 3 -->\n            <div onclick=\"startGame('cards')\" class=\"touch-btn cursor-pointer bg-white border-b-8 border-orange-500 rounded-3xl p-8 shadow-2xl flex flex-col items-center justify-center hover:bg-orange-50 h-80 transition transform hover:-translate-y-2\">\n                <i class=\"fas fa-cubes text-7xl text-orange-500 mb-4\"></i>\n                <h2 class=\"text-3xl font-bold text-gray-700\">Kavram Kartları</h2>\n                <p class=\"text-lg text-gray-500 mt-2 text-center\">Din, İman, Tevhit...</p>\n            </div>\n        </div>\n\n        <!-- GAME 1: QUIZ SCREEN -->\n        <div id=\"quiz-screen\" class=\"hidden w-full max-w-5xl h-full flex flex-col justify-center\">\n            <div class=\"bg-white rounded-3xl shadow-xl border-4 border-blue-200 p-8 h-full flex flex-col\">\n                <div class=\"flex justify-between text-2xl font-bold text-blue-800 mb-6\">\n                    <span id=\"quiz-progress\">Soru 1/5</span>\n                    <span id=\"quiz-score\">Puan: 0</span>\n                </div>\n                \n                <div class=\"flex-grow flex items-center justify-center mb-8 bg-blue-50 rounded-2xl p-6\">\n                    <h2 id=\"question-text\" class=\"text-4xl md:text-5xl font-bold text-center text-gray-800 leading-tight\"></h2>\n                </div>\n\n                <div id=\"options-container\" class=\"grid grid-cols-2 gap-6 h-64\">\n                    <!-- Options injected via JS -->\n                </div>\n            </div>\n        </div>\n\n        <!-- GAME 2: PROPHETS (True/False) -->\n        <div id=\"prophets-screen\" class=\"hidden w-full max-w-4xl h-full flex flex-col justify-center\">\n             <div class=\"bg-white rounded-3xl shadow-xl border-4 border-purple-200 p-8 h-full flex flex-col items-center text-center\">\n                <h2 class=\"text-3xl font-bold text-purple-700 mb-8\"><i class=\"fas fa-balance-scale mr-2\"></i>Doğru mu Yanlış mı?</h2>\n                <div class=\"flex-grow flex items-center justify-center w-full bg-purple-50 rounded-2xl p-6 mb-8\">\n                    <p id=\"prophet-statement\" class=\"text-4xl font-bold text-gray-800 leading-relaxed\"></p>\n                </div>\n                <div class=\"flex gap-8 w-full h-32\">\n                    <button onclick=\"checkProphet(true)\" class=\"flex-1 bg-green-500 hover:bg-green-600 text-white text-4xl font-bold rounded-2xl shadow-lg border-b-8 border-green-700 touch-btn\"><i class=\"fas fa-check\"></i> DOĞRU</button>\n                    <button onclick=\"checkProphet(false)\" class=\"flex-1 bg-red-500 hover:bg-red-600 text-white text-4xl font-bold rounded-2xl shadow-lg border-b-8 border-red-700 touch-btn\"><i class=\"fas fa-times\"></i> YANLIŞ</button>\n                </div>\n             </div>\n        </div>\n\n        <!-- GAME 3: FLASHCARDS -->\n        <div id=\"cards-screen\" class=\"hidden w-full max-w-6xl h-full flex flex-col items-center justify-center\">\n            <h2 class=\"text-4xl font-bold text-orange-800 mb-8\">Karta Dokun ve Anlamını Gör</h2>\n            <div class=\"grid grid-cols-2 md:grid-cols-3 gap-8 w-full h-3/4\">\n                \n                <!-- Card 1 -->\n                <div class=\"perspective cursor-pointer\" onclick=\"flipCard(this)\">\n                    <div class=\"card-inner w-full h-full\">\n                        <div class=\"card-front bg-red-100 border-4 border-red-300\">\n                            <h3 class=\"text-4xl font-bold text-red-800\">TEVHİT</h3>\n                        </div>\n                        <div class=\"card-back bg-red-600 text-white border-4 border-red-800\">\n                            <p class=\"text-2xl font-bold px-4\">Allah'ı zatında ve sıfatlarında bir ve tek kabul etmektir.</p>\n                        </div>\n                    </div>\n                </div>\n\n                <!-- Card 2 -->\n                <div class=\"perspective cursor-pointer\" onclick=\"flipCard(this)\">\n                    <div class=\"card-inner w-full h-full\">\n                        <div class=\"card-front bg-blue-100 border-4 border-blue-300\">\n                            <h3 class=\"text-4xl font-bold text-blue-800\">DİN</h3>\n                        </div>\n                        <div class=\"card-back bg-blue-600 text-white border-4 border-blue-800\">\n                            <p class=\"text-2xl font-bold px-4\">Allah'ın insanları mutluluğa ulaştıran ilahi kanunlarıdır.</p>\n                        </div>\n                    </div>\n                </div>\n\n                <!-- Card 3 -->\n                <div class=\"perspective cursor-pointer\" onclick=\"flipCard(this)\">\n                    <div class=\"card-inner w-full h-full\">\n                        <div class=\"card-front bg-green-100 border-4 border-green-300\">\n                            <h3 class=\"text-4xl font-bold text-green-800\">ZEBUR</h3>\n                        </div>\n                        <div class=\"card-back bg-green-600 text-white border-4 border-green-800\">\n                            <p class=\"text-2xl font-bold px-4\">Hz. Davud'a (a.s) verilen ilahi kitaptır.</p>\n                        </div>\n                    </div>\n                </div>\n\n                <!-- Card 4 -->\n                <div class=\"perspective cursor-pointer\" onclick=\"flipCard(this)\">\n                    <div class=\"card-inner w-full h-full\">\n                        <div class=\"card-front bg-yellow-100 border-4 border-yellow-300\">\n                            <h3 class=\"text-4xl font-bold text-yellow-800\">İTAAT</h3>\n                        </div>\n                        <div class=\"card-back bg-yellow-600 text-white border-4 border-yellow-800\">\n                            <p class=\"text-2xl font-bold px-4\">Allah'ın ve Peygamber'in emirlerine uymak, boyun eğmektir.</p>\n                        </div>\n                    </div>\n                </div>\n\n                <!-- Card 5 -->\n                <div class=\"perspective cursor-pointer\" onclick=\"flipCard(this)\">\n                    <div class=\"card-inner w-full h-full\">\n                        <div class=\"card-front bg-purple-100 border-4 border-purple-300\">\n                            <h3 class=\"text-4xl font-bold text-purple-800\">BELKIS</h3>\n                        </div>\n                        <div class=\"card-back bg-purple-600 text-white border-4 border-purple-800\">\n                            <p class=\"text-2xl font-bold px-4\">Hz. Süleyman zamanında yaşayan Sebe Melikesi (Kraliçesi).</p>\n                        </div>\n                    </div>\n                </div>\n\n                 <!-- Card 6 -->\n                 <div class=\"perspective cursor-pointer\" onclick=\"flipCard(this)\">\n                    <div class=\"card-inner w-full h-full\">\n                        <div class=\"card-front bg-gray-100 border-4 border-gray-300\">\n                            <h3 class=\"text-4xl font-bold text-gray-800\">İMAN</h3>\n                        </div>\n                        <div class=\"card-back bg-gray-600 text-white border-4 border-gray-800\">\n                            <p class=\"text-2xl font-bold px-4\">Kalp ile tasdik etmek, gönülden inanmaktır.</p>\n                        </div>\n                    </div>\n                </div>\n\n            </div>\n        </div>\n\n        <!-- RESULT SCREEN -->\n        <div id=\"result-screen\" class=\"hidden w-full flex flex-col items-center justify-center animate-bounce\">\n            <i class=\"fas fa-star text-9xl text-yellow-400 mb-6 drop-shadow-lg\"></i>\n            <h2 class=\"text-7xl font-bold text-gray-800 mb-4\">Harika İş!</h2>\n            <p id=\"final-msg\" class=\"text-4xl text-gray-600 mb-10\">Etkinliği tamamladın.</p>\n            <button onclick=\"goHome()\" class=\"bg-emerald-600 text-white px-12 py-6 rounded-full text-3xl font-bold shadow-xl hover:bg-emerald-700 transition\">Ana Menüye Dön</button>\n        </div>\n\n    </main>\n\n    <script>\n        // --- DATA ---\n        const quizData = [\n            {\n                q: \"İbrahim Suresi'nde Hz. İbrahim, hangi şehrin güvenliği için dua etmiştir?\",\n                options: [\"Medine\", \"Kudüs\", \"Mekke\", \"Şam\"],\n                correct: 2\n            },\n            {\n                q: \"İslam'ın inanç esaslarını kabul etmeyip, Allah'a ortak koşan kimseye ne denir?\",\n                options: [\"Mümin\", \"Müşrik\", \"Münafık\", \"Müslüman\"],\n                correct: 1\n            },\n            {\n                q: \"Aşağıdakilerden hangisi Kur'an-ı Kerim'in temel konularından biri DEĞİLDİR?\",\n                options: [\"İnanç\", \"İbadet\", \"Ahlak\", \"Müzik\"],\n                correct: 3\n            },\n            {\n                q: \"Hz. Davud (a.s) geçimini hangi meslekle sağlardı?\",\n                options: [\"Demircilik (Zırh yapımı)\", \"Terzilik\", \"Çobanlık\", \"Marangozluk\"],\n                correct: 0\n            },\n            {\n                q: \"'Din günü' ifadesi Fatiha suresinde hangi anlamda kullanılmıştır?\",\n                options: [\"Bayram günü\", \"Hesap ve ceza günü\", \"Cuma günü\", \"Kadir gecesi\"],\n                correct: 1\n            }\n        ];\n\n        const prophetData = [\n            { s: \"Hz. Süleyman kuşların dilini bilir ve onlarla konuşurdu.\", a: true },\n            { s: \"Hz. Davud'a İncil kitabı verilmiştir.\", a: false }, // Zebur\n            { s: \"Hz. Süleyman, cinleri çalıştırarak Mescid-i Aksa'yı inşa ettirmiştir.\", a: true },\n            { s: \"Hz. Davud, Calut adlı dev komutanı yenmiştir.\", a: true },\n            { s: \"Sebe Kraliçesi Belkıs, Hz. Süleyman'ın davetini reddedip savaştı.\", a: false } // Müslüman oldu\n        ];\n\n        // --- STATE ---\n        let currentIdx = 0;\n        let score = 0;\n        let activeGame = \"\";\n\n        // --- FUNCTIONS ---\n        function hideAll() {\n            document.getElementById('menu-screen').classList.add('hidden');\n            document.getElementById('quiz-screen').classList.add('hidden');\n            document.getElementById('prophets-screen').classList.add('hidden');\n            document.getElementById('cards-screen').classList.add('hidden');\n            document.getElementById('result-screen').classList.add('hidden');\n        }\n\n        function goHome() {\n            hideAll();\n            document.getElementById('menu-screen').classList.remove('hidden');\n            document.querySelectorAll('.perspective').forEach(c => c.classList.remove('flipped')); // Reset cards\n        }\n\n        function startGame(game) {\n            hideAll();\n            activeGame = game;\n            currentIdx = 0;\n            score = 0;\n\n            if (game === 'quiz') {\n                document.getElementById('quiz-screen').classList.remove('hidden');\n                loadQuiz();\n            } else if (game === 'prophets') {\n                document.getElementById('prophets-screen').classList.remove('hidden');\n                loadProphets();\n            } else if (game === 'cards') {\n                document.getElementById('cards-screen').classList.remove('hidden');\n            }\n        }\n\n        // --- QUIZ LOGIC ---\n        function loadQuiz() {\n            const data = quizData[currentIdx];\n            document.getElementById('question-text').innerText = data.q;\n            document.getElementById('quiz-progress').innerText = `Soru ${currentIdx + 1}/${quizData.length}`;\n            document.getElementById('quiz-score').innerText = `Puan: ${score}`;\n            \n            const container = document.getElementById('options-container');\n            container.innerHTML = '';\n            \n            data.options.forEach((opt, idx) => {\n                const btn = document.createElement('button');\n                btn.className = \"bg-blue-100 hover:bg-blue-200 text-blue-900 text-2xl font-bold rounded-2xl border-b-4 border-blue-300 p-4 touch-btn\";\n                btn.innerText = opt;\n                btn.onclick = () => checkQuiz(idx, btn);\n                container.appendChild(btn);\n            });\n        }\n\n        function checkQuiz(selectedIdx, btn) {\n            const correctIdx = quizData[currentIdx].correct;\n            const buttons = document.querySelectorAll('#options-container button');\n            buttons.forEach(b => b.disabled = true);\n\n            if (selectedIdx === correctIdx) {\n                btn.classList.remove('bg-blue-100', 'border-blue-300');\n                btn.classList.add('bg-green-500', 'text-white', 'border-green-700');\n                score += 20;\n            } else {\n                btn.classList.remove('bg-blue-100', 'border-blue-300');\n                btn.classList.add('bg-red-500', 'text-white', 'border-red-700');\n                // Highlight correct\n                buttons[correctIdx].classList.remove('bg-blue-100', 'border-blue-300');\n                buttons[correctIdx].classList.add('bg-green-500', 'text-white', 'border-green-700');\n            }\n\n            document.getElementById('quiz-score').innerText = `Puan: ${score}`;\n            \n            setTimeout(() => {\n                currentIdx++;\n                if (currentIdx < quizData.length) {\n                    loadQuiz();\n                } else {\n                    showResult(score);\n                }\n            }, 1500);\n        }\n\n        // --- PROPHETS LOGIC ---\n        function loadProphets() {\n            document.getElementById('prophet-statement').innerText = prophetData[currentIdx].s;\n        }\n\n        function checkProphet(answer) {\n            const isCorrect = answer === prophetData[currentIdx].a;\n            \n            // Visual Feedback\n            if(isCorrect) {\n                document.body.style.backgroundColor = \"#86efac\"; // Green\n                score += 1; // Just tracking correct answers\n            } else {\n                document.body.style.backgroundColor = \"#fca5a5\"; // Red\n            }\n\n            setTimeout(() => {\n                document.body.style.backgroundColor = \"#ecfccb\"; // Reset\n                currentIdx++;\n                if (currentIdx < prophetData.length) {\n                    loadProphets();\n                } else {\n                    showResult(\"Oyun Bitti!\");\n                }\n            }, 500);\n        }\n\n        // --- CARDS ---\n        function flipCard(el) {\n            el.classList.toggle('flipped');\n        }\n\n        // --- RESULT ---\n        function showResult(finalText) {\n            hideAll();\n            document.getElementById('result-screen').classList.remove('hidden');\n            if (typeof finalText === 'number') {\n                document.getElementById('final-msg').innerText = `Toplam Puan: ${finalText}`;\n            } else {\n                document.getElementById('final-msg').innerText = finalText;\n            }\n        }\n    </script>\n</body>\n</html>",
-    "isPublished": true,
-    "type": "htmlSlide",
-    "title": "İnteraktif Sunum"
-  },
-  {
-    "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>7. Sınıf 1. Ünite Özeti</title>\n    <script src=\"https://cdn.tailwindcss.com\"></script>\n    <link href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css\" rel=\"stylesheet\">\n    <link href=\"https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Nunito:wght@400;700&display=swap\" rel=\"stylesheet\">\n    <style>\n        :root {\n            font-size: 16px; /* Base font size for scaling */\n        }\n        body {\n            font-family: 'Nunito', sans-serif;\n            background-color: #111827; /* Dark Background */\n            color: #1f2937;\n            overflow: hidden; /* Prevent body scroll, handle in board */\n        }\n        .chalk-font {\n            font-family: 'Kalam', cursive;\n        }\n        .blackboard {\n            background-color: #2f3e46; /* Blackboard Green/Grey */\n            border: 12px solid #5c4033; /* Wood border */\n            box-shadow: 0 10px 30px rgba(0,0,0,0.5);\n            color: #f1f5f9;\n        }\n        .chalk-text {\n            color: #f1f5f9;\n            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);\n        }\n        .highlight-yellow { color: #facc15; }\n        .highlight-green { color: #86efac; }\n        .highlight-pink { color: #f9a8d4; }\n        .highlight-blue { color: #93c5fd; }\n\n        /* Custom Scrollbar for the board */\n        ::-webkit-scrollbar { width: 12px; }\n        ::-webkit-scrollbar-track { background: #1f2937; border-radius: 6px; }\n        ::-webkit-scrollbar-thumb { background: #4b5563; border-radius: 6px; border: 2px solid #1f2937; }\n        ::-webkit-scrollbar-thumb:hover { background: #6b7280; }\n    </style>\n</head>\n<body class=\"h-screen flex flex-col p-4\">\n\n    <!-- Control Bar -->\n    <div class=\"flex justify-between items-center mb-4 bg-gray-800 p-3 rounded-xl shadow-lg border border-gray-700\">\n        <h1 class=\"text-white text-xl md:text-2xl font-bold ml-4 chalk-font\">\n            <span class=\"text-yellow-400\">1. ÜNİTE:</span> Kur'an-ı Kerim'i Tanıyalım\n        </h1>\n        <div class=\"flex gap-2\">\n            <button onclick=\"changeFontSize(-1)\" class=\"bg-gray-700 hover:bg-gray-600 text-white px-4 py-2 rounded-lg text-lg font-bold transition shadow border border-gray-600\" title=\"Yazıyı Küçült\">\n                <i class=\"fas fa-minus\"></i>\n            </button>\n            <button onclick=\"changeFontSize(1)\" class=\"bg-gray-700 hover:bg-gray-600 text-white px-4 py-2 rounded-lg text-lg font-bold transition shadow border border-gray-600\" title=\"Yazıyı Büyüt\">\n                <i class=\"fas fa-plus\"></i>\n            </button>\n            <button onclick=\"toggleFullScreen()\" class=\"bg-yellow-600 hover:bg-yellow-500 text-white px-6 py-2 rounded-lg text-lg font-bold transition shadow border border-yellow-700\" title=\"Tam Ekran\">\n                <i class=\"fas fa-expand\"></i> Tam Ekran\n            </button>\n        </div>\n    </div>\n\n    <!-- MAIN BOARD AREA -->\n    <div class=\"flex-grow w-full h-full relative overflow-hidden\">\n        \n        <div class=\"blackboard h-full w-full rounded-xl p-8 overflow-y-auto\">\n            \n            <!-- Header Decor -->\n            <div class=\"text-center mb-8 border-b-2 border-gray-500 pb-4\">\n                <i class=\"fas fa-star text-yellow-400 text-3xl mx-2 opacity-80\"></i>\n                <span class=\"text-4xl chalk-font highlight-blue\">İnanç ve Peygamberler</span>\n                <i class=\"fas fa-star text-yellow-400 text-3xl mx-2 opacity-80\"></i>\n            </div>\n            \n            <div class=\"grid grid-cols-1 md:grid-cols-2 gap-12\">\n                <!-- Sol: Konular ve Kavramlar -->\n                <div class=\"space-y-8\">\n                    <div>\n                        <h3 class=\"text-3xl chalk-font highlight-green mb-4 border-b border-gray-600 inline-block\"><i class=\"fas fa-list\"></i> Kur'an'ın Konuları</h3>\n                        <ul class=\"text-2xl space-y-4 chalk-text ml-2\">\n                            <li class=\"flex items-start\"><span class=\"text-yellow-400 mr-2\">•</span> <strong>İnanç (Tevhit):</strong> Allah'ın birliğine, ahirete ve peygamberlere inanmak.</li>\n                            <li class=\"flex items-start\"><span class=\"text-yellow-400 mr-2\">•</span> <strong>İbadet:</strong> Namaz, oruç, zekât gibi kulluk görevleri.</li>\n                            <li class=\"flex items-start\"><span class=\"text-yellow-400 mr-2\">•</span> <strong>Ahlak:</strong> İyi davranışlar, dürüstlük, yardımseverlik.</li>\n                            <li class=\"flex items-start\"><span class=\"text-yellow-400 mr-2\">•</span> <strong>Sosyal Hayat:</strong> İnsan ilişkileri, adalet, ticaret ahlakı.</li>\n                        </ul>\n                    </div>\n                    \n                    <div>\n                        <h3 class=\"text-3xl chalk-font highlight-green mb-4 border-b border-gray-600 inline-block\"><i class=\"fas fa-book-open\"></i> İbrahim Suresi</h3>\n                        <div class=\"bg-gray-700 bg-opacity-30 p-4 rounded-lg border border-gray-600\">\n                            <ul class=\"text-xl chalk-text space-y-3\">\n                                <li><i class=\"fas fa-check text-green-400 mr-2\"></i> Mekke'de inmiştir.</li>\n                                <li><i class=\"fas fa-check text-green-400 mr-2\"></i> <strong>\"Güzel Söz\" (Tevhit)</strong> kökü sağlam, dalları gökte bir ağaca benzetilir.</li>\n                                <li><i class=\"fas fa-check text-green-400 mr-2\"></i> Hz. İbrahim'in Mekke'nin güvenliği için yaptığı dualar anlatılır.</li>\n                            </ul>\n                        </div>\n                    </div>\n                </div>\n\n                <!-- Sağ: Peygamberler -->\n                <div class=\"border-l-2 border-gray-500 pl-8 space-y-8\">\n                    <h3 class=\"text-3xl chalk-font highlight-pink mb-4 border-b border-gray-600 inline-block\"><i class=\"fas fa-crown\"></i> Hükümdar Peygamberler</h3>\n                    \n                    <div class=\"bg-gray-700 bg-opacity-30 p-5 rounded-lg border border-gray-600 relative\">\n                        <div class=\"absolute -top-3 -right-3 bg-yellow-600 text-white text-sm px-2 py-1 rounded\">BABA</div>\n                        <strong class=\"text-2xl highlight-yellow block mb-2\"><i class=\"fas fa-hammer mr-2\"></i>Hz. Davud (a.s):</strong>\n                        <ul class=\"text-xl chalk-text ml-6 space-y-2 list-disc marker:text-yellow-500\">\n                            <li>Kendisine <strong>Zebur</strong> kitabı verildi.</li>\n                            <li>Sesi çok güzeldi, dağlar ve kuşlar ona eşlik ederdi.</li>\n                            <li><strong>Demiri</strong> yumuşatır, zırh yapardı.</li>\n                            <li>Calut'u yenerek İsrailoğullarını kurtardı.</li>\n                        </ul>\n                    </div>\n\n                    <div class=\"bg-gray-700 bg-opacity-30 p-5 rounded-lg border border-gray-600 relative\">\n                        <div class=\"absolute -top-3 -right-3 bg-purple-600 text-white text-sm px-2 py-1 rounded\">OĞUL</div>\n                        <strong class=\"text-2xl highlight-yellow block mb-2\"><i class=\"fas fa-wind mr-2\"></i>Hz. Süleyman (a.s):</strong>\n                        <ul class=\"text-xl chalk-text ml-6 space-y-2 list-disc marker:text-yellow-500\">\n                            <li><strong>Rüzgar</strong> ve cinler emrine verildi.</li>\n                            <li>Hayvanlarla konuşabilirdi (<strong>Hüdhüd</strong> kuşu).</li>\n                            <li><strong>Mescid-i Aksa</strong>'yı inşa etti.</li>\n                            <li>Sebe Kraliçesi Belkıs'ı hak dine davet etti.</li>\n                        </ul>\n                    </div>\n                </div>\n            </div>\n        </div>\n\n    </div>\n\n    <script>\n        let currentFontSize = 16; \n\n        function changeFontSize(amount) {\n            currentFontSize += amount;\n            if (currentFontSize < 12) currentFontSize = 12;\n            if (currentFontSize > 24) currentFontSize = 24;\n            document.documentElement.style.fontSize = currentFontSize + 'px';\n        }\n\n        function toggleFullScreen() {\n            if (!document.fullscreenElement) {\n                document.documentElement.requestFullscreen();\n            } else {\n                if (document.exitFullscreen) {\n                    document.exitFullscreen();\n                }\n            }\n        }\n    </script>\n</body>\n</html>",
-    "title": "İnteraktif Sunum",
-    "type": "htmlSlide",
-    "content": {
-      "term": "",
-      "categories": [],
-      "items": [],
-      "text": "",
-      "definition": "",
-      "title": ""
-    }
-  },
-  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
-    "correctSentence": "Kur'an-ı Kerim, Yüce Allah ile kulları arasında kopmaz bir bağ oluşturan ilahi kitaptır.",
-    "scrambledSentence": "kulları kopmaz Kerim, bağ Allah ile Kur'an-ı bir oluşturan Yüce kitaptır. arasında ilahi",
+    "correctSentence": "Kur'an-ı Kerim insanlara inanç ibadet ve ahlak ilkelerinde yol gösteren evrensel rehberdir.",
+    "scrambledSentence": "insanlara gösteren ilkelerinde ahlak rehberdir. evrensel ibadet yol inanç Kerim ve Kur'an-ı",
     "isPublished": true
   },
   {
     "type": "topicOutline",
-    "title": "1. ÜNİTE: KUR'AN-I KERİM'İ TANIYALIM - Konu Başlıkları",
-    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "title": "1. Ünite: Kur'an-ı Kerim'i Tanıyalım - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
     "items": [
       {
         "number": 1,
-        "title": "1. Kur'an-ı Kerim'in İslam Dinindeki Yeri ve Önemi"
+        "title": "1. Kur'an-ı Kerim'in İsimleri ve Evrensel Mesajı"
       },
       {
         "number": 2,
-        "title": "2. Kur'an'ın Mesajını Anlıyorum"
+        "title": "2. Hükümdar Peygamberler: Hz. Davud ve Hz. Süleyman"
+      },
+      {
+        "number": 3,
+        "title": "3. İbrahim Suresi, Anne-Babaya Vefa ve Temel Kavramlar"
       }
     ],
     "isPublished": true
   },
   {
     "type": "content",
-    "title": "Kur'an-ı Kerim'in İslam Dinindeki Yeri ve Önemi",
-    "content": "<ul><li>Kur'an-ı Kerim, <mark>Kur'an-ı Kerim</mark> tanımı gereği Hz. Peygamber'e <mark>Vahiy</mark> yoluyla gelen Allah kelamıdır.</li><li>Müslümanlar için en temel bilgi kaynağı ve hayat kılavuzu niteliği taşır.</li><li>Peygamber Efendimiz Kur'an'a ve <mark>Sünnet</mark> ilkelerine sarılmamızı öğütlemiştir.</li></ul>",
+    "title": "1. Kur'an-ı Kerim'in İsimleri ve Evrensel Mesajı",
+    "content": "<ul><li><strong>İsrâ 9:</strong> <mark>إِنَّ هٰذَا الْقُرْاٰنَ يَهْد۪ي لِلَّت۪ي هِيَ أَقْوَمُ</mark> — Şüphesiz bu Kur'an en doğru yola iletir.</li><li><strong>İsrâ 82:</strong> <mark>وَنُنَزِّلُ مِنَ الْقُرْاٰنِ مَا هُوَ شِفَٓاءٌ وَرَحْمَةٌ لِلْمُؤْمِن۪ينَ</mark> — Müminler için şifa (<mark>شِفَٓاءٌ</mark>) ve rahmettir (<mark>رَحْمَةٌ</mark>).</li><li><strong>Kur'an'ın İsimleri:</strong> <mark>اَلْفُرْقَانُ</mark> (Furkan), <mark>اَلْهُدٰى</mark> (Hüdâ), <mark>اَلذِّكْرُ</mark> (Zikr), <mark>اَلنُّورُ</mark> (Nûr), <mark>اَلْكِتَابُ</mark> (Kitab).</li></ul>",
     "isPublished": true
   },
   {
     "type": "miniGame",
     "title": "🎮 Değerlendirme & Test Oyunu",
-    "gameTemplate": "penalti",
+    "gameTemplate": "yarisma",
     "timeLimit": 30,
     "questions": [
       {
-        "id": "gen-q-msqJYw3ckVTRyYuf9ss5-10-1",
-        "question": "Aşağıdakilerden hangisi Kur'an-ı Kerim'in tanımında yer almaz?",
+        "id": "gen-q-msqJYw3ckVTRyYuf9ss5-9-1",
+        "question": "Kur'an-ı Kerim'in 'hak ile batılı, doğru ile yanlışı ayıran' anlamındaki ismi hangisidir?",
         "options": [
-          "Allah kelamı olması",
-          "Vahiy yoluyla gelmesi",
-          "İbadet sayılması",
-          "Beşer kelamı olması"
+          "اَلْفَلَقُ (Felak)",
+          "اَلْجُزْءُ (Cüz)",
+          "اَلْفُرْقَانُ (el-Furkan)",
+          "اَلزَّبُورُ (Zebur)"
         ],
-        "correctAnswerIndex": 3
+        "correctAnswerIndex": 2
       },
       {
-        "id": "gen-q-msqJYw3ckVTRyYuf9ss5-10-2",
-        "question": "Evrendeki yaratılış delillerine dikkat çeken ayetlere ne ad verilir?",
+        "id": "gen-q-msqJYw3ckVTRyYuf9ss5-9-2",
+        "question": "İsrâ 23. ayette geçen 'فَلَا تَقُلْ لَهُمَٓا أُفٍّ' uyarısı kime karşı saygıyı emreder?",
         "options": [
-          "Kevnî Ayetler",
-          "Tefsir",
-          "Meal",
-          "Sünnet"
-        ],
-        "correctAnswerIndex": 0
-      },
-      {
-        "id": "gen-q-msqJYw3ckVTRyYuf9ss5-10-3",
-        "question": "Kur'an ayetlerinin anlamlarını ve hükümlerini açıklayan ilim dalı hangisidir?",
-        "options": [
-          "Meal",
-          "Tefsir",
-          "Vahiy",
-          "Gıybet"
+          "Komşulara",
+          "Anne ve babaya",
+          "Yabancılara",
+          "Tüccarlara"
         ],
         "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-msqJYw3ckVTRyYuf9ss5-9-3",
+        "question": "Hz. Davud (a.s.) hükümdar olmasına rağmen geçimini hangi el emeği meslekle sağlardı?",
+        "options": [
+          "Çiftçilik",
+          "Balıkçılık",
+          "Demircilik / zırh yapımcılığı",
+          "Dokumacılık"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-msqJYw3ckVTRyYuf9ss5-9-4",
+        "question": "Neml 19. ayetteki 'رَبِّ أَوْزِعْن۪ي أَنْ أَشْكُرَ نِعْمَتَكَ' duasını hangi peygamber etmiştir?",
+        "options": [
+          "Hz. Yunus",
+          "Hz. Nuh",
+          "Hz. Musa",
+          "Hz. Süleyman"
+        ],
+        "correctAnswerIndex": 3
       }
     ]
   },
   {
     "type": "content",
-    "title": "Kur'an-ı Kerim ve Temel İnanç Esasları",
-    "content": "<ul><li>Kur'an'da inanç esasları, ibadetler ve ahlak kurallarına dair temel ilkeler yer alır.</li><li><mark>Kevnî Ayetler</mark> aracılığıyla evrendeki yaratılış delillerine dikkat çekilir.</li><li>İnsanların bu delillerden ibret alıp düşünmeleri gerektiği vurgulanmaktadır.</li></ul>",
+    "title": "2. Hükümdar Peygamberler: Hz. Davud ve Hz. Süleyman",
+    "content": "<ul><li><strong>Hz. Davud (<mark>دَاوُدُ</mark>):</strong> Kendisine <mark>اَلزَّبُورُ</mark> (Zebur) verilmiş, dağlar ve kuşlar onunla birlikte Allah'ı tespih etmiştir; hükümdar olduğu hâlde zırh yaparak el emeğiyle geçinmiştir.</li><li><strong>Hz. Süleyman (<mark>سُلَيْمَانُ</mark>):</strong> Kendisine kuş dili (<mark>مَنْطِقَ الطَّيْرِ</mark>) ve rüzgarın emrine verilmesi gibi nimetler lütfolununca kibirlenmemiş, <mark>رَبِّ أَوْزِعْن۪ي أَنْ أَشْكُرَ نِعْمَتَكَ</mark> (Neml 19) diye şükretmiştir.</li></ul>",
     "isPublished": true
   },
   {
     "type": "clozeParagraph",
     "title": "🧩 Paragraf Boşluk Doldurma",
     "description": "Boşluklara uygun kavramları yerleştiriniz:",
-    "paragraphWithBlanks": "Kur'an-ı Kerim, Hz. Peygamber'e [1] yoluyla gelen ilahi bir kitaptır.\nEvrendeki yaratılış delillerini inceleyen ayetler [2] olarak adlandırılır.\nKur'an metninin başka bir dile çevrilmiş anlamı ise [3] adını alır.",
+    "paragraphWithBlanks": "Kur'an-ı Kerim İsrâ 9'da en doğru yola ileten [1] (اَلْهُدٰى), Furkan 1'de hak ile batılı ayıran Furkan (اَلْفُرْقَانُ) ve İsrâ 82'de müminlere [2] (شِفَٓاءٌ) olarak tanıtılır.\nİsrâ 23. ayette anne-babaya 'أُفٍّ' bile dememek ve İbrahim 40'ta [3] dosdoğru kılmak emredilir.",
     "blanks": [
       {
         "id": "1",
-        "targetWord": "vahiy",
-        "hint": "İlahi bilgi aktarım yolu"
+        "targetWord": "hidayet rehberi",
+        "hint": "el-Hüdâ"
       },
       {
         "id": "2",
-        "targetWord": "kevnî ayetler",
-        "hint": "Evrensel yaratılış delilleri"
+        "targetWord": "şifa ve rahmet",
+        "hint": "Kalplere şifa"
       },
       {
         "id": "3",
-        "targetWord": "meal",
-        "hint": "Anlam aktarımı"
+        "targetWord": "namazı",
+        "hint": "es-Salât"
       }
     ],
     "distractors": [
-      "tefsir",
-      "sünnet"
+      "Zebur",
+      "tecvit"
     ]
   },
   {
     "type": "content",
-    "title": "Kur'an'ın Mesajını Anlıyorum: Anlam Araçları",
-    "content": "<ul><li>Arapça metnin başka bir dile aktarılan anlamı <mark>Meal</mark> olarak adlandırılır.</li><li>Ayetlerin anlamlarını ve nüzul sebeplerini inceleyen ilim dalına <mark>Tefsir</mark> denir.</li><li>Yüce Allah'ın adını yüceltmek için <mark>Celle Celalüh (cc)</mark> ifadesi kullanılır.</li></ul>",
-    "isPublished": true
-  },
-  {
-    "type": "content",
-    "title": "Kur'an Kıssaları: Hz. Davud ve Hz. Süleyman",
-    "content": "<ul><li>Hz. Davud ve Hz. Süleyman, İsrailoğullarına gönderilen hem peygamber hem hükümdarlardır.</li><li>İsrailoğullarının zor zamanlarında Talut hükümdar olarak görevlendirilmiştir.</li><li>Kıssalar yoluyla geçmiş milletlerin ibretlik olaylarından ders çıkarmamız amaçlanır.</li></ul>",
+    "title": "3. İbrahim Suresi, Anne-Babaya Vefa ve Temel Kavramlar",
+    "content": "<ul><li><strong>Anne-Babaya Vefa (İsrâ 23):</strong> <mark>فَلَا تَقُلْ لَهُمَٓا أُفٍّ وَلَا تَنْهَرْهُمَا وَقُلْ لَهُمَا قَوْلًا كَر۪يمًا</mark> — 'Onlara öf bile deme, azarlama, ikisine de gönül alıcı güzel söz söyle.'</li><li><strong>İbrahim 40–41:</strong> <mark>رَبِّ اجْعَلْن۪ي مُق۪يمَ الصَّلٰوةِ وَمِنْ ذُرِّيَّت۪ي</mark> — Namazı dosdoğru kılma ve anne-baba için bağışlanma duası.</li><li><strong>Kavramlar:</strong> <mark>اَلتَّوْح۪يدُ</mark> (Tevhit), <mark>اَلْإ۪يمَانُ</mark> (İman), <mark>اَلدّ۪ينُ</mark> (Din), <mark>اَلْإِطَاعَةُ</mark> (Allah ve Resulüne itaat).</li></ul>",
     "isPublished": true
   },
   {
     "type": "miniGame",
-    "title": "🎮 Ünite Değerlendirme Oyunu",
-    "gameTemplate": "penalti",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "kutuyu-ac",
     "timeLimit": 30,
     "questions": [
       {
-        "id": "gen-q-msqJYw3ckVTRyYuf9ss5-14-1",
-        "question": "Kur'an-ı Kerim hakkında aşağıdakilerden hangisi söylenemez?",
+        "id": "gen-q-msqJYw3ckVTRyYuf9ss5-13-1",
+        "question": "'إِنَّ هٰذَا الْقُرْاٰنَ يَهْد۪ي لِلَّت۪ي هِيَ أَقْوَمُ' (İsrâ 9) ayetinde Kur'an'ın hangi görevi vurgulanır?",
         "options": [
-          "Değiştirilmeden günümüze ulaşmıştır.",
-          "En temel bilgi kaynağıdır.",
-          "İnsanlar için hayat kılavuzudur.",
-          "Sadece Arap toplumuna hitap eder."
+          "En kısa kitap olması",
+          "Sadece geçmişi anlatması",
+          "Şiir kitabı olması",
+          "En doğru yola iletmesi"
         ],
         "correctAnswerIndex": 3
       },
       {
-        "id": "gen-q-msqJYw3ckVTRyYuf9ss5-14-2",
-        "question": "Aşağıdakilerden hangisi Kur'an'ın açıklayıcısı konumundadır?",
+        "id": "gen-q-msqJYw3ckVTRyYuf9ss5-13-2",
+        "question": "İsrâ 82. ayetteki 'شِفَٓاءٌ وَرَحْمَةٌ' kelimelerinden 'شِفَٓاءٌ' hangi med kuralını içerir?",
         "options": [
-          "Sünnet",
-          "Meal",
-          "Gıybet",
-          "Kevnî ayetler"
-        ],
-        "correctAnswerIndex": 0
-      },
-      {
-        "id": "gen-q-msqJYw3ckVTRyYuf9ss5-14-3",
-        "question": "Hz. Davud ve Hz. Süleyman hangi kavme gönderilen peygamberlerdir?",
-        "options": [
-          "Amâlika",
-          "İsrailoğulları",
-          "Kureyş",
-          "Ad kavmi"
+          "Medd-i Munfasıl",
+          "Medd-i Muttasıl",
+          "Medd-i Lin",
+          "İklap"
         ],
         "correctAnswerIndex": 1
       },
       {
-        "id": "gen-q-msqJYw3ckVTRyYuf9ss5-14-4",
-        "question": "Allah'ın şanı yücedir anlamına gelen ifade hangisidir?",
+        "id": "gen-q-msqJYw3ckVTRyYuf9ss5-13-3",
+        "question": "Hz. Davud'a (a.s.) indirilen ilahi kitap hangisidir?",
         "options": [
-          "Vahiy",
-          "Tefsir",
-          "Celle Celalüh (cc)",
-          "Meal"
-        ],
-        "correctAnswerIndex": 2
-      },
-      {
-        "id": "gen-q-msqJYw3ckVTRyYuf9ss5-14-5",
-        "question": "Bir kimsenin aleyhinde incitici söz söyleme durumuna ne denir?",
-        "options": [
-          "Vahiy",
-          "Meal",
-          "Tefsir",
-          "Gıybet"
+          "Suhuf",
+          "Tevrat",
+          "İncil",
+          "Zebur (اَلزَّبُورُ)"
         ],
         "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-msqJYw3ckVTRyYuf9ss5-13-4",
+        "question": "'لَهُمَٓا أُفٍّ' (İsrâ 23) ifadesindeki 'لَهُمَٓا أُفٍّ' kısmında hangi med vardır?",
+        "options": [
+          "Medd-i Munfasıl",
+          "Medd-i Tabii",
+          "Medd-i Muttasıl",
+          "Medd-i Lazım"
+        ],
+        "correctAnswerIndex": 0
       }
     ]
   },
   {
     "type": "flashcard",
-    "title": "🃏 1. ÜNİTE: KUR'AN-I KERİM'İ TANIYALIM – Kavram Kartları",
+    "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Kur'an-ı Kerim",
-        "definition": "Hz. Peygamber'e vahiy yoluyla gelen, değiştirilmeden nesilden nesile aktarılan, okunması ve yaşanması ibadet sayılan, insanların bir benzerini getirmekten aciz kaldığı Allah kelamıdır."
+        "term": "اَلْفُرْقَانُ (el-Furkan) & اَلْهُدٰى (el-Hüdâ)",
+        "definition": "Doğruyu yanlıştan ayıran (Furkan) ve en doğru yola ileten (Hüdâ)."
       },
       {
-        "term": "Vahiy",
-        "definition": "Allah'ın hayatın hangi ilkelere göre yönlendirilmesi gerektiğini insanlara bildirmek için peygamberler aracılığıyla gönderdiği ilahi bilgidir."
+        "term": "إِنَّ هٰذَا الْقُرْاٰنَ يَهْد۪ي لِلَّت۪ي هِيَ أَقْوَمُ",
+        "definition": "İsrâ 9: Şüphesiz bu Kur'an en doğru ve en sağlam yola iletir."
       },
       {
-        "term": "Kevnî Ayetler",
-        "definition": "Allah'ın evrendeki yaratılış delillerine dikkat çeken, insanları düşünmeye ve ibret almaya yönlendiren Kur'an ayetleridir."
+        "term": "شِفَٓاءٌ وَرَحْمَةٌ لِلْمُؤْمِن۪ينَ (İsrâ 82)",
+        "definition": "Şifâün ve rahmetün li'l-mü'minîn — Müminler için şifa ve rahmettir."
       },
       {
-        "term": "Gıybet",
-        "definition": "Bir kimsenin aleyhinde incitici, küçültücü söz söyleme ve dedikodu yapmadır."
+        "term": "اَلزَّبُورُ (Zebur) — Hz. Davud",
+        "definition": "Hz. Davud'a verilen ilahi kitaptır; kendisi demircilik yaparak alnının teriyle geçinirdi."
       },
       {
-        "term": "Celle Celalüh (cc)",
-        "definition": "Allah için kullanılan ve 'O'nun şanı yücedir' anlamına gelen ifadedir."
+        "term": "رَبِّ أَوْزِعْن۪ي أَنْ أَشْكُرَ نِعْمَتَكَ (Neml 19)",
+        "definition": "Hz. Süleyman'ın şükür duası: Rabbim! Verdiğin nimete şükretmeyi bana nasip et."
       },
       {
-        "term": "Meal",
-        "definition": "Kur'an-ı Kerim'in Arapça metninin başka bir dile aktarılan anlamıdır."
+        "term": "فَلَا تَقُلْ لَهُمَٓا أُفٍّ (İsrâ 23)",
+        "definition": "Fe-lâ tekul lehümâ üffin — Anne ve babaya 'Öf!' bile deme, güzel söz söyle."
       },
       {
-        "term": "Tefsir",
-        "definition": "Kur'an ayetlerinin anlamlarını, nüzul sebeplerini ve hükümlerini açıklayan ilim dalıdır."
+        "term": "رَبِّ اجْعَلْن۪ي مُق۪يمَ الصَّلٰوةِ (İbrahim 40)",
+        "definition": "Rabbi'c'alnî mukîme's-salâti — Rabbim! Beni ve soyumu namazı dosdoğru kılanlardan eyle."
       },
       {
-        "term": "Sünnet",
-        "definition": "Hz. Peygamber'in sözleri, fiilleri ve onayladığı davranışlarıdır; Kur'an'ın açıklayıcısıdır."
+        "term": "اَلتَّوْح۪يدُ • اَلْإ۪يمَانُ • اَلْإِطَاعَةُ",
+        "definition": "Allah'ı birlemek (Tevhit), gönülden inanmak (İman) ve emirlerine uymak (İtaat)."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kur'an-ı Kerim\"",
-        "scrambledWord": "I'-NUKRA RMEKİ",
-        "correctAnswer": "Kur'an-ı Kerim"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَلْفُرْقَانُ): \"FURKAN\"",
+        "scrambledWord": "FANRUK",
+        "correctAnswer": "FURKAN"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vahiy\"",
-        "scrambledWord": "AYHVİ",
-        "correctAnswer": "Vahiy"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (شِفَٓاءٌ وَرَحْمَةٌ): \"ŞİFA\"",
+        "scrambledWord": "ŞFAİ",
+        "correctAnswer": "ŞİFA"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kevnî Ayetler\"",
-        "scrambledWord": "KVÎEN YRLATEE",
-        "correctAnswer": "Kevnî Ayetler"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَلزَّبُورُ (Hz. Davud)): \"ZEBUR\"",
+        "scrambledWord": "RBEUZ",
+        "correctAnswer": "ZEBUR"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gıybet\"",
-        "scrambledWord": "GETIYB",
-        "correctAnswer": "Gıybet"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Neml 19 şükür duası): \"SÜLEYMAN\"",
+        "scrambledWord": "SMLÜENYA",
+        "correctAnswer": "SÜLEYMAN"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Celle Celalüh (cc)\"",
-        "scrambledWord": "CELEL HLCÜALE C()C",
-        "correctAnswer": "Celle Celalüh (cc)"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Anne-babaya hürmet): \"VEFA\"",
+        "scrambledWord": "EAVF",
+        "correctAnswer": "VEFA"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Meal\"",
-        "scrambledWord": "MALE",
-        "correctAnswer": "Meal"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَلتَّوْح۪يدُ): \"TEVHİT\"",
+        "scrambledWord": "VTHTEİ",
+        "correctAnswer": "TEVHİT"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tefsir\"",
-        "scrambledWord": "ERİTSF",
-        "correctAnswer": "Tefsir"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَلْإِطَاعَةُ): \"İTAAT\"",
+        "scrambledWord": "ATTAİ",
+        "correctAnswer": "İTAAT"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sünnet\"",
-        "scrambledWord": "SENTNÜ",
-        "correctAnswer": "Sünnet"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Tüm insanlığa hitap): \"EVRENSEL\"",
+        "scrambledWord": "NREVSELE",
+        "correctAnswer": "EVRENSEL"
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "notebookNote",
-    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
-    "noteTitle": "1. ÜNİTE: KUR'AN-I KERİM'İ TANIYALIM - Önemli Ders Notları & Anahtar Kavramlar",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1. Ünite: Kur'an-ı Kerim'i Tanıyalım - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "Kur'an-ı Kerim, Allah'ın kelamı olup vahiy yoluyla Hz. Muhammed'e indirilmiştir.",
-      "Kur'an inanç, ibadet ve ahlak ilkelerini barındıran temel hayat kılavuzumuzdur.",
-      "Kevnî ayetler, evrendeki yaratılış delillerine dikkat çekerek düşünmeye yönlendirir.",
-      "Tefsir ayetleri açıklarken, meal ise Kur'an metninin başka bir dildeki anlamıdır.",
-      "Hz. Davud ve Hz. Süleyman İsrailoğullarına gönderilen peygamber ve hükümdarlardır."
+      "Kur'an'ın isimleri: اَلْفُرْقَانُ (Furkan), اَلْهُدٰى (Hüdâ), اَلذِّكْرُ (Zikr), اَلنُّورُ (Nûr), اَلشِّفَٓاءُ (Şifâ).",
+      "Hz. Davud'a (a.s.) Zebur indirilmiş ve hükümdar olduğu hâlde el emeğiyle geçinmiştir; Hz. Süleyman ise (Neml 19) nimetlere şükür duası etmiştir.",
+      "İsrâ 23'te anne-babaya 'أُفٍّ' bile dememek, İbrahim 40-41'de ise namaz ve bağışlanma duası yer alır."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Kur'an-ı Kerim",
-        "definition": "Hz. Peygamber'e vahiy yoluyla gelen, değiştirilmeden nesilden nesile aktarılan, okunması ve yaşanması ibadet sayılan, insanların bir benzerini getirmekten aciz kaldığı Allah kelamıdır."
+        "concept": "اَلْفُرْقَانُ (el-Furkan)",
+        "definition": "Doğruyu yanlıştan, hak ile batılı kesin çizgilerle ayıran kitap (Furkan 1)."
       },
       {
-        "concept": "Vahiy",
-        "definition": "Allah'ın hayatın hangi ilkelere göre yönlendirilmesi gerektiğini insanlara bildirmek için peygamberler aracılığıyla gönderdiği ilahi bilgidir."
+        "concept": "اَلْهُدٰى (el-Hüdâ)",
+        "definition": "İnsanlara en doğru yolu (اَقْوَمُ) gösteren hidayet rehberi: إِنَّ هٰذَا الْقُرْاٰنَ يَهْد۪ي لِلَّت۪ي هِيَ أَقْوَمُ (İsrâ 9)."
       },
       {
-        "concept": "Kevnî Ayetler",
-        "definition": "Allah'ın evrendeki yaratılış delillerine dikkat çeken, insanları düşünmeye ve ibret almaya yönlendiren Kur'an ayetleridir."
+        "concept": "اَلذِّكْرُ / اَلنُّورُ / اَلشِّفَٓاءُ",
+        "definition": "Öğüt ve hatırlatma (Zikr), aydınlatan ışık (Nûr) ve kalplere şifa (Şifâ — İsrâ 82)."
       },
       {
-        "concept": "Gıybet",
-        "definition": "Bir kimsenin aleyhinde incitici, küçültücü söz söyleme ve dedikodu yapmadır."
+        "concept": "Hz. Davud & Zebur (اَلزَّبُورُ)",
+        "definition": "Hem peygamber hem hükümdardır; kendi el emeğiyle demircilik yapıp geçinmiştir (Sebe 10-11)."
       },
       {
-        "concept": "Celle Celalüh (cc)",
-        "definition": "Allah için kullanılan ve 'O'nun şanı yücedir' anlamına gelen ifadedir."
+        "concept": "Hz. Süleyman Duası (Neml 19)",
+        "definition": "رَبِّ أَوْزِعْن۪ي أَنْ أَشْكُرَ نِعْمَتَكَ — Rabbim! Bana ve anne-babama verdiğin nimete şükretmeyi nasip et."
       },
       {
-        "concept": "Meal",
-        "definition": "Kur'an-ı Kerim'in Arapça metninin başka bir dile aktarılan anlamıdır."
+        "concept": "İbrahim Suresi 40-41",
+        "definition": "رَبِّ اجْعَلْن۪ي مُق۪يمَ الصَّلٰوةِ • رَبَّنَا اغْفِرْ ل۪ي وَلِوَالِدَيَّ — Namaz ve aile için bağışlanma duası."
       },
       {
-        "concept": "Tefsir",
-        "definition": "Kur'an ayetlerinin anlamlarını, nüzul sebeplerini ve hükümlerini açıklayan ilim dalıdır."
+        "concept": "Anne-Babaya Vefa (İsrâ 23)",
+        "definition": "فَلَا تَقُلْ لَهُمَٓا أُفٍّ وَلَا تَنْهَرْهُمَا — Anne-babaya 'Öf!' bile deme, onlara güzel söz söyle."
       },
       {
-        "concept": "Sünnet",
-        "definition": "Hz. Peygamber'in sözleri, fiilleri ve onayladığı davranışlarıdır; Kur'an'ın açıklayıcısıdır."
+        "concept": "اَلدّ۪ينُ / اَلْإ۪يمَانُ / اَلتَّوْح۪يدُ",
+        "definition": "Din (ilahi yol), İman (kalpten güvenip tasdik), Tevhit (Allah'ı birlemek: لَٓا إِلٰهَ إِلَّا اللّٰهُ)."
       }
     ],
     "suggestedMinutes": 5,
@@ -418,38 +389,37 @@
   },
   {
     "type": "categoryTable",
-    "title": "📊 1. ÜNİTE: KUR'AN-I KERİM'İ TANIYALIM Anlam Haritası",
-    "tableTitle": "Temel Boyutlar ve Örnekler",
-    "description": "Kur'an-ı Kerim'in anlaşılması ve aktarılmasında kullanılan temel kavramlar ve boyutlar:",
+    "title": "📊 Ünite: Kur'an-ı Kerim'i Tanıyalım - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "7. Sınıf 1. Ünite — Kur'an'ın İsimleri, Kıssalar ve Ayetler",
+    "description": "Ünitedeki temel kavramlar, peygamber örnekleri ve Arapça ayetler:",
     "categories": [
       {
-        "name": "İlahi Kaynak ve İletişim",
-        "badge": "Vahiy",
+        "name": "Kur'an'ın İsimleri",
+        "badge": "İsrâ 9 & 82",
         "color": "emerald",
         "items": [
-          "Kur'an-ı Kerim",
-          "Vahiy",
-          "Celle Celalüh (cc)"
+          "اَلْفُرْقَانُ (Hak ile batılı ayıran)",
+          "اَلْهُدٰى (En doğru yola ileten — İsrâ 9)",
+          "اَلشِّفَٓاءُ وَالرَّحْمَةُ (Şifa ve rahmet — İsrâ 82)"
         ]
       },
       {
-        "name": "Anlama ve Açıklama Yöntemleri",
-        "badge": "Yöntem",
+        "name": "Davud & Süleyman",
+        "badge": "Emek & Şükür",
         "color": "amber",
         "items": [
-          "Meal",
-          "Tefsir",
-          "Sünnet"
+          "Hz. Davud: اَلزَّبُورُ & el emeği (Sebe 10-11)",
+          "Hz. Süleyman: رَبِّ أَوْزِعْن۪ي أَنْ أَشْكُرَ نِعْمَتَكَ (Neml 19)"
         ]
       },
       {
-        "name": "Evren ve Kıssalar",
-        "badge": "Delil",
+        "name": "Aile & Kavramlar",
+        "badge": "İsrâ 23 & İbrahim 40",
         "color": "indigo",
         "items": [
-          "Kevnî Ayetler",
-          "Hz. Davud",
-          "Hz. Süleyman"
+          "İsrâ 23: فَلَا تَقُلْ لَهُمَٓا أُفٍّ (Anne-babaya saygı)",
+          "İbrahim 40: رَبِّ اجْعَلْن۪ي مُق۪يمَ الصَّلٰوةِ",
+          "Kavramlar: اَلتَّوْح۪يدُ • اَلْإ۪يمَانُ • اَلْإِطَاعَةُ"
         ]
       }
     ],
@@ -458,121 +428,121 @@
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Kur'an-ı Kerim ilahi bir mesajdır",
-    "scrambledSentence": "Kur'an-ı Kerim mesajdır bir ilahi",
+    "correctSentence": "Kur'an-ı Kerim tüm insanlığa inanç ibadet ve ahlak ilkelerinde yol gösterir.",
+    "scrambledSentence": "ahlak Kerim insanlığa yol ilkelerinde tüm ve ibadet gösterir. Kur'an-ı inanç",
     "isPublished": true
   },
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "Vahiy peygamberler aracılığıyla gönderilir",
-    "scrambledSentence": "peygamberler aracılığıyla gönderilir Vahiy",
+    "correctSentence": "Hz. Davud hükümdar olmasına rağmen kendi el emeğiyle geçimini sağlamıştır.",
+    "scrambledSentence": "Davud sağlamıştır. emeğiyle Hz. kendi geçimini el olmasına hükümdar rağmen",
     "isPublished": true
   },
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 3",
-    "correctSentence": "Kevnî ayetler evreni inceler",
-    "scrambledSentence": "ayetler Kevnî inceler evreni",
+    "correctSentence": "Anne ve babaya öf bile dememek ve güzel söz söylemek ilahi emirdir.",
+    "scrambledSentence": "söz dememek emirdir. babaya Anne güzel ve söylemek öf ve bile ilahi",
     "isPublished": true
   },
   {
     "type": "tf",
     "title": "❓ Doğru / Yanlış 1",
-    "statement": "Kur'an-ı Kerim, Hz. Peygamber'e vahiy yoluyla gelen Allah kelamıdır.",
+    "statement": "İsrâ Suresi 9. ayete göre Kur'an-ı Kerim insanları en doğru ve sağlam yola (أَقْوَمُ) iletir.",
     "isTrue": true,
     "isPublished": true
   },
   {
     "type": "tf",
     "title": "❓ Doğru / Yanlış 2",
-    "statement": "Kevnî ayetler sadece ibadet kurallarını açıklayan ayetlerdir.",
+    "statement": "Hz. Süleyman sahip olduğu büyük nimetlerden dolayı kibirlenerek Allah'a şükrü terk etmiştir.",
     "isTrue": false,
     "isPublished": true
   },
   {
     "type": "tf",
     "title": "❓ Doğru / Yanlış 3",
-    "statement": "Hz. Davud ve Hz. Süleyman İsrailoğullarına gönderilen peygamberlerdir.",
+    "statement": "İsrâ 23. ayette anne ve babaya 'أُفٍّ' (öf) bile denilmemesi ve güzel söz söylenmesi emredilir.",
     "isTrue": true,
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 1",
-    "question": "Aşağıdakilerden hangisi Kur'an'ın temel özelliklerinden biridir?",
+    "question": "Aşağıdaki Arapça ayetlerden hangisi 'Anne ve babaya öf bile deme!' uyarısını içerir?",
     "options": [
-      "Beşer eliyle yazılması",
-      "Sadece kıssalardan oluşması",
-      "Değiştirilmeden günümüze ulaşması",
-      "Geçici bir rehber olması"
+      "فَلَا تَقُلْ لَهُمَٓا أُفٍّ",
+      "يَهْد۪ي لِلَّت۪ي هِيَ أَقْوَمُ",
+      "شِفَٓاءٌ وَرَحْمَةٌ",
+      "مُق۪يمَ الصَّلٰوةِ"
     ],
-    "correctAnswer": "Değiştirilmeden günümüze ulaşması",
+    "correctAnswer": "فَلَا تَقُلْ لَهُمَٓا أُفٍّ",
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 2",
-    "question": "Kur'an ayetlerinin derinlemesine açıklamasını yapan ilim dalı hangisidir?",
+    "question": "Kur'an'ın 'kalplere şifa olması' hangi ayette 'شِفَٓاءٌ وَرَحْمَةٌ لِلْمُؤْمِن۪ينَ' diye ifade edilir?",
     "options": [
-      "Meal",
-      "Vahiy",
-      "Sünnet",
-      "Tefsir"
+      "İsrâ 82",
+      "Fatiha 1",
+      "Kevser 2",
+      "İhlas 3"
     ],
-    "correctAnswer": "Tefsir",
+    "correctAnswer": "İsrâ 82",
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 3",
-    "question": "Aşağıdakilerden hangisi evrendeki yaratılış delillerini konu alır?",
+    "question": "'اَلْفُرْقَانُ' isminin anlamı aşağıdakilerden hangisidir?",
     "options": [
-      "Kevnî Ayetler",
-      "Gıybet",
-      "Meal",
-      "Celle Celalüh"
+      "Doğruyu yanlıştan, hak ile batılı ayıran",
+      "En kısa sure",
+      "Sadece tarih anlatan",
+      "Gizli yazı"
     ],
-    "correctAnswer": "Kevnî Ayetler",
+    "correctAnswer": "Doğruyu yanlıştan, hak ile batılı ayıran",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Kur'an-ı Kerim insanlara yol gösteren en temel ___ kaynağıdır.",
+    "sentenceWithBlank": "Kur'an'ın hak ile batılı ayıran adına ___ (اَلْفُرْقَانُ) denir.",
     "options": [
-      "gıybet",
-      "bilgi",
-      "meal",
-      "tefsir"
+      "Furkan",
+      "Zebur",
+      "Mushaf",
+      "Cüz"
     ],
-    "correctAnswer": "bilgi",
+    "correctAnswer": "Furkan",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Hz. Peygamber'in söz ve fiilleri ___ olarak adlandırılır.",
+    "sentenceWithBlank": "Hz. Davud'a (a.s.) indirilen ilahi kitap ___ (اَلزَّبُورُ) dur.",
     "options": [
-      "vahiy",
-      "meal",
-      "sünnet",
-      "kevnî"
+      "Zebur",
+      "Tevrat",
+      "İncil",
+      "Kur'an"
     ],
-    "correctAnswer": "sünnet",
+    "correctAnswer": "Zebur",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 3",
-    "sentenceWithBlank": "Kur'an metninin başka bir dildeki anlamı ___ olarak bilinir.",
+    "sentenceWithBlank": "İsrâ 23. ayete göre anne ve babaya karşı nazik davranmalı ve onlara ___ bile dememeliyiz.",
     "options": [
-      "tefsir",
-      "gıybet",
-      "vahiy",
-      "meal"
+      "öf (أُفٍّ)",
+      "selam",
+      "teşekkür",
+      "dua"
     ],
-    "correctAnswer": "meal",
+    "correctAnswer": "öf (أُفٍّ)",
     "isPublished": true
   }
 ]

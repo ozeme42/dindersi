@@ -1,411 +1,536 @@
 [
   {
     "type": "hookQuestion",
-    "isPublished": true,
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "Tenvin ve sakin nunun okunuşumuzda nasıl bir etkisi vardır?",
-    "thoughtStarter": "İdgam harflerini fark ettiğiniz kelimelere örnekler bulmaya çalışın."
+    "question": "Kur'an okurken 'مِنْ نِعْمَةٍ' derken genizden tuttuğumuz hâlde neden 'غَفُورٌ رَح۪يمٌ' derken genizden tutmadan doğrudan 'ğafûrur-rahîm' diye geçeriz?",
+    "thoughtStarter": "Tenvin ve sakin nunun 'ي ر م ل و ن' harfleriyle oluşturduğu İdgam-ı Mealgunne ve İdgam-ı Bilâgunne kurallarını Arapça örneklerle inceleyelim.",
+    "isPublished": true
   },
   {
     "type": "objectiveList",
-    "isPublished": true,
     "title": "🎯 Öğrenme Hedefleri",
     "items": [
-      "1. Tenvin ve Sakin Nun Kavramları konusunu açıklayabileceksiniz.",
-      "2. İdgamın Anlamı ve Çeşitleri konusunu açıklayabileceksiniz.",
-      "3. İdgam Mealgunne konusunu açıklayabileceksiniz.",
-      "4. İdgam Bilagunne konusunu açıklayabileceksiniz.",
-      "Konuyla ilgili temel kavramları ve kuralları günlük Kur'an okumamıza uygulayabileceksiniz."
-    ]
+      "Tenvin (ً ٍ ٌ) ve sakin nun (نْ) kavramlarını tanıyarak idgamın ('katma/birleştirme') mantığını kavrayabileceksiniz.",
+      "İdgam-ı Mealgunne (ي م ن و) ve İdgam-ı Bilâgunne (ل ر) harflerini ayırt edebileceksiniz.",
+      "İdgam kurallarını (مَنْ يَقُولُ, مِنْ مَٓاءٍ, مِنْ لَدُنْهُ, غَفُورٌ رَح۪يمٌ) ve aynı kelimedeki istisnaları (دُنْيَا / بُنْيَانٌ -> İzhar!) doğru okuyabileceksiniz."
+    ],
+    "isPublished": true
   },
   {
     "type": "conceptExplanation",
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Tenvin",
-        "definition": "Kelimenin son harfinde bulunan ve nun sesi veren çift hareke işaretidir."
+        "concept": "Sakin Nun (نْ)",
+        "definition": "Cezimli olup harekesiz duran ن harfidir: مِنْ (min), مَنْ (men), أَنْ (en)."
       },
       {
-        "concept": "Sakin Nun",
-        "definition": "Cezimli olan nun harfidir ve hem yazıda hem de okuyuşta açıkça yer alır."
+        "concept": "Tenvin (ً ٍ ٌ)",
+        "definition": "Kelime sonunda yer alan ve okunuşta sakin nun sesi (n) barındıran çift harekedir."
       },
       {
-        "concept": "İdgam",
-        "definition": "Sakin bir harfin, harekeli olan başka bir harfe katılarak şeddeli okunmasıdır."
+        "concept": "İdgam (اَلْإِدْغَامُ)",
+        "definition": "Sakin nun veya tenvinden sonra ي ر م ل و ن harflerinden biri gelince harfi diğerine katıp şeddeli okumaktır."
       },
       {
-        "concept": "İdgam Mealgunne",
-        "definition": "Sakin nun veya tenvinden sonra mim, nun, vaw, ya harflerinden birinin gelmesiyle oluşan İdgam Mealgunne kuralıdır."
+        "concept": "İdgam-ı Mealgunne (ي م ن و)",
+        "definition": "'Gunneli (genizli) katma' — Örnekler: مَنْ يَقُولُ (mey-yekûlü), مِنْ مَٓاءٍ (mim-mâin), مِنْ نِعْمَةٍ, مِنْ وَلِيٍّ."
       },
       {
-        "concept": "İdgam Bilagunne",
-        "definition": "Sakin nun veya tenvinden sonra ra veya lam harflerinden birinin gelmesiyle oluşan gunnesiz idgamdır."
+        "concept": "İdgam-ı Bilâgunne (ل ر)",
+        "definition": "'Gunnesiz katma' — Örnekler: مِنْ لَدُنْهُ (mil-ledünnü), هُدًى لِلْمُتَّق۪ينَ, مِنْ رَبِّهِمْ, غَفُورٌ رَح۪يمٌ."
       },
       {
-        "concept": "Gunne",
-        "definition": "Genizden çıkarılan, yani boğazın burna açıldığı boşluktan seslendirilen nağmeli sestir."
+        "concept": "Gunne (اَلْغُنَّةُ)",
+        "definition": "Sesi genizden 1-1,5 elif tutarak çıkarmaktır; Mealgunne'de var, Bilâgunne'de yoktur."
       },
       {
-        "concept": "Vakıf",
-        "definition": "Kur'an-ı Kerim okunurken durak yerlerinde durmaktır ve nefes almak veya anlamı pekiştirmek için yapılır."
+        "concept": "İzhar-ı Kelime İstisnası",
+        "definition": "دُنْيَا (dünyâ), بُنْيَانٌ (bünyânün), قِنْوَانٌ (kınvânün), صِنْوَانٌ — Sakin nun ve ي/و AYNI kelimede olursa idgam yapılmaz, açık okunur!"
       },
       {
-        "concept": "Şedde",
-        "definition": "Bir harfin iki kez okunmasını sağlayan ve yazıda harfin üzerine konulan işarettir."
-      },
-      {
-        "concept": "Vacip",
-        "definition": "Dinen yapılması kesin olarak emredilen ve tecvit kurallarında uygulanması gereken hükümlerdir."
-      },
-      {
-        "concept": "Elif Miktarı",
-        "definition": "Sesin uzatılma ölçüsü olup bir parmağı kaldıracak veya indirecek kadar süredir."
+        "concept": "İki Kelime Şartı",
+        "definition": "Sakin nun ile idgam harfi iki ayrı kelimede olmalıdır (ör. مَنْ + يَقُولُ)."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "activityLink",
-    "isPublished": true,
     "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
     "activityType": "/oyunlar/kelime-avi/oyun",
     "courseId": "jNuWVWjo3Mq4RegZIVVH",
     "unitId": "KrENViMJXNS0NcEGA9NA",
-    "topicId": "swNeLL82Yk65SV3ym8fj"
+    "topicId": "swNeLL82Yk65SV3ym8fj",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Tenvin veya sakin nun iki ayrı kelimede yermelün harfleriyle karşılaşınca idgam yapılır.",
+    "scrambledSentence": "iki kelimede ayrı karşılaşınca nun yermelün veya yapılır. harfleriyle sakin idgam Tenvin",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1. Tenvin ve Sakin Nunun Hâlleri: İdgamlar - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Tenvin, Sakin Nun (نْ) ve İdgamın Mantığı"
+      },
+      {
+        "number": 2,
+        "title": "2. İdgam-ı Mealgunne (ي م ن و — Gunneli Katma)"
+      },
+      {
+        "number": 3,
+        "title": "3. İdgam-ı Bilâgunne (ل ر — Gunnesiz Katma)"
+      }
+    ],
+    "isPublished": true
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "1. Tenvin ve Sakin Nun Kavramları",
-    "content": "<ul><li><strong>Tenvinin Tanımı:</strong> Tenvin, kelimenin sadece son harfinde bulunabilen ve cezimli nun harfinin işlevini gören özel bir okuyuş kuralıdır. Yazıda ayrı bir harf olarak yer almaz, iki üstün, iki esre veya iki ötre işaretiyle gösterilir.</li><li><strong>Tenvin Sesleri:</strong> Üstün harekesinin verdiği sese eklenen ek n sesi ince harflerde en, kalın harflerde ise an sesiyle okunur. Esre ve ötre harekelerinde de benzer şekilde n sesi kelimenin okunuşuna eklenir.</li><li><strong>Sakin Nun:</strong> Cezimli olan nun harfine sakin nun denir ve bu harf hem yazıda hem de okuyuşta açıkça yer alır. Sakin nun kelime içinde veya kelimenin sonunda bulunabilir.</li><li><strong>Vakıf Hâli:</strong> Kur&#x27;an-ı Kerim&#x27;i okurken durak yapıldığında tenvindeki n sesi kaybolur ancak vakıf hâlinde sakin nun sesini korumaya devam eder. Bu durum iki kavram arasındaki en belirgin okuyuş farklarından biridir.</li></ul>"
+    "title": "1. Tenvin, Sakin Nun (نْ) ve İdgamın Mantığı",
+    "content": "<ul><li><strong>Tenvin (<mark>ً ٍ ٌ</mark>) & Sakin Nun (<mark>نْ</mark>):</strong> İkisi de okunuşta sonunda harekesiz bir 'n' sesi taşır.</li><li><strong>İdgam Harfleri (<mark>ي ر م ل و ن</mark>):</strong> Sakin nun veya tenvinden sonra bu 6 harften biri gelirse nun sesi kaybolur, sonraki harfe katılarak (şeddeli gibi) okunur.</li><li><strong>Önemli İstisna:</strong> Sakin nun ile <mark>ي / و</mark> aynı kelimenin içinde gelirse (<mark>دُنْيَا</mark> dünyâ, <mark>بُنْيَانٌ</mark> bünyânün, <mark>صِنْوَانٌ</mark>, <mark>قِنْوَانٌ</mark>) idgam yapılmaz, açık (izhar) okunur!</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-swNeLL82Yk65SV3ym8fj-9-1",
+        "question": "'مِنْ وَلِيٍّ' (miv-veliyyin) ve 'مِنْ مَٓاءٍ' (mim-mâin) örneklerindeki ortak tecvit kuralı hangisidir?",
+        "options": [
+          "İhfa",
+          "İdgam-ı Mealgunne",
+          "İdgam-ı Bilâgunne",
+          "İzhar"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-swNeLL82Yk65SV3ym8fj-9-2",
+        "question": "'هُدًى لِلْمُتَّق۪ينَ' (hüdel-lilmüttekîn) okunurken tenvinden sonra hangi harf geldiği için İdgam-ı Bilâgunne yapılır?",
+        "options": [
+          "ل (Lam)",
+          "ي (Ya)",
+          "و (Vav)",
+          "م (Mim)"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-swNeLL82Yk65SV3ym8fj-9-3",
+        "question": "'دُنْيَا' (dünyâ) ve 'بُنْيَانٌ' (bünyânün) kelimelerinde sakin nundan sonra ي geldiği hâlde neden idgam YAPILMAZ?",
+        "options": [
+          "Cezim hatalı olduğu için",
+          "Tenvin olmadığı için",
+          "Kalın harf olduğu için",
+          "Sakin nun ile ي harfi aynı kelimenin içinde olduğu için"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-swNeLL82Yk65SV3ym8fj-9-4",
+        "question": "İdgam harflerinin tamamı hangi altı harften oluşur?",
+        "options": [
+          "ي ر م ل و ن (Yermelûn)",
+          "أ هـ ع ح غ خ",
+          "ث ذ ظ س ش ص",
+          "ب ف ت د ط ق"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "2. İdgamın Anlamı ve Çeşitleri",
-    "content": "<ul><li><strong>İdgam Kelimesi:</strong> İdgam, bir şeyi diğer bir şeyin içine katmak ve eritmek demektir. Tecvit ilminde ise sakin olan bir harfin, harekeli olan başka bir harfe katılarak okunmasını ifade eder.</li><li><strong>Tecvit Kuralları:</strong> Sakin nun ve tenvin birçok önemli tecvit kuralının temelini oluşturur. İdgamın farklı çeşitleri bulunmaktadır ve bunlardan bazıları doğrudan sakin nun ve tenvin ile ilgilidir.</li><li><strong>İlgili Harfler:</strong> Sakin nun ve tenvinden sonra gelen harflerin mahreç ve sıfat özelliklerine göre idgam kuralları şekillenir. Bu kurallar okuyuşa ahenk ve güzellik katar.</li><li><strong>Temel Amacı:</strong> İdgam kuralları sayesinde Kur&#x27;an-ı Kerim harfleri birbirine daha akıcı ve kusursuz bir şekilde bağlanır. Okuyuş esnasında seslerin birbirine karışması kuralına göre düzenlenir.</li></ul>"
+    "title": "2. İdgam-ı Mealgunne (ي م ن و — Gunneli Katma)",
+    "content": "<ul><li>Sakin nun/tenvin + <mark>ي م ن و</mark> geldiğinde ses genizden 1-1,5 elif tutularak (gunneli) birleştirilir:</li><li><strong>ي (Ya):</strong> <mark>مَنْ يَقُولُ</mark> (mey-yekûlü), <mark>خَيْرًا يَرَهُ</mark> (hayray-yerahû)</li><li><strong>م (Mim):</strong> <mark>مِنْ مَٓاءٍ</mark> (mim-mâin), <mark>صِرَاطًا مُسْتَق۪يمًا</mark> (sırâta-müstakîmâ)</li><li><strong>ن (Nun) & و (Vav):</strong> <mark>مِنْ نِعْمَةٍ</mark> (min-ni'metin), <mark>مِنْ وَلِيٍّ</mark> (miv-veliyyin), <mark>أُمَّةً وَسَطًا</mark> (ümmetev-vesatan).</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Sakin nun veya tenvinden sonra ي م ن و harflerinden biri gelirse genizden ses tutularak [1] (مَنْ يَقُولُ) yapılır.\nSonrasında ل veya ر harflerinden biri gelirse genizden tutmadan yani gunnesiz [2] (مِنْ رَبِّهِمْ) uygulanır.\nSakin nun ile ي veya و harfi [3] kelimenin içinde gelirse (دُنْيَا - بُنْيَانٌ) idgam yapılmaz, açık okunur.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "İdgam-ı Mealgunne",
+        "hint": "Gunneli birleştirme"
+      },
+      {
+        "id": "2",
+        "targetWord": "İdgam-ı Bilâgunne",
+        "hint": "Gunnesiz birleştirme"
+      },
+      {
+        "id": "3",
+        "targetWord": "aynı",
+        "hint": "Tek kelime istisnası"
+      }
+    ],
+    "distractors": [
+      "iklap",
+      "farklı"
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "3. İdgam Mealgunne",
-    "content": "<ul><li><strong>Gunneli Okuyuş:</strong> İdgam mealgunne, gunneli idgam anlamına gelir ve bu kuralda sakin nun ile tenvindeki ek n sesi gizlenerek okunur. Gunne, genizden çıkarılan ve nağmeli bir ses olarak seslendirilen bir özelliktir.</li><li><strong>İdgam Harfleri:</strong> İdgam mealgunne kuralı, tenvin ya da sakin nundan sonra mim, nun, vaw, ya harflerinden birinin gelmesiyle oluşur. Tenvin veya sakin nun bu idgam harfine katılarak şeddeli okunur.</li><li><strong>Uygulama Süresi:</strong> Gunneli okuyuş esnasında dil ucu dişlere ve damağa değdirilmeden arada hafif bir boşluk bırakılır. Bu okuyuş bir buçuk elif miktarı tutularak yerine getirilir ve okuyuşa büyük bir güzellik katar.</li><li><strong>Aynı Kelime Kuralı:</strong> İdgam mealgunne kuralı iki ayrı kelime arasında meydana gelir. Aynı kelimede sakin nundan sonra idgam harfi gelirse idgam yapılmaz ve sakin nun açıkça okunur.</li></ul>"
+    "title": "3. İdgam-ı Bilâgunne (ل ر — Gunnesiz Katma)",
+    "content": "<ul><li>Sakin nun/tenvin + <mark>ل</mark> veya <mark>ر</mark> geldiğinde <strong>genizden ses tutmadan (gunnesiz)</strong> doğrudan şeddeli gibi geçilir:</li><li><strong>ل (Lam):</strong> <mark>مِنْ لَدُنْهُ</mark> (mil-ledünnü), <mark>هُدًى لِلْمُتَّق۪ينَ</mark> (hüdel-li'l-müttekîn), <mark>وَيْلٌ لِكُلِّ</mark> (veylül-likülli).</li><li><strong>ر (Ra):</strong> <mark>مِنْ رَبِّهِمْ</mark> (mir-rabbihim), <mark>غَفُورٌ رَح۪يمٌ</mark> (ğafûrur-rahîmün), <mark>ع۪يشَةٍ رَاضِيَةٍ</mark> (îşetir-râdıyeh).</li></ul>",
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "4. İdgam Bilagunne",
-    "content": "<ul><li><strong>Gunnesiz İdgam:</strong> İdgam bilagunne, gunnesiz idgam demektir ve sakin nun ya da tenvinden sonra ra veya lam harflerinden birinin gelmesiyle oluşur. Bu kural uygulanırken genizden ses getirilmez.</li><li><strong>Uygulama Esasları:</strong> İdgam bilagunne kuralı uygulanırken sakin nun veya tenvindeki n sesi ra veya lam harfine katılır. Bu okuyuş sırasında gunne yapılmaz ve ra veya lam harfi şeddeli olarak seslendirilen bir biçimde okunur.</li><li><strong>Kelime Durumu:</strong> İdgam bilagunne daima iki kelime arasında meydana gelir. Kur&#x27;an-ı Kerim&#x27;de aynı kelime içinde sakin nundan hemen sonra ra veya lam harfinin geldiği bir örnek bulunmamaktadır.</li><li><strong>Akıcı Okuma:</strong> Bu kural sayesinde okuyuşta duraksamalar önlenir ve ses ra veya lam harfine pürüzsüz bir şekilde bağlanır. Kur&#x27;an tilavetinin akıcılığını artıran önemli tecvit kaidelerinden biridir.</li></ul>"
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "yarisma",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-swNeLL82Yk65SV3ym8fj-13-1",
+        "question": "'وَيْلٌ لِكُلِّ هُمَزَةٍ' ayetindeki 'وَيْلٌ لِكُلِّ' nasıl okunur?",
+        "options": [
+          "Veylün likülli (İzhar)",
+          "Veylüm-likülli (İklap)",
+          "Veylü-küllü",
+          "Veylül-likülli (İdgam-ı Bilâgunne)"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-swNeLL82Yk65SV3ym8fj-13-2",
+        "question": "'خَيْرًا يَرَهُ' ifadesi okunurken ses genizde tutularak nasıl telaffuz edilir?",
+        "options": [
+          "Hayray-yerahû (Mealgunne)",
+          "Hayral-yerahû",
+          "Hayram-yerahû",
+          "Hayran yerahû"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-swNeLL82Yk65SV3ym8fj-13-3",
+        "question": "Genizden gelen 1-1,5 elif süreli tınıya tecvit ilminde ne ad verilir?",
+        "options": [
+          "Kasır",
+          "Kalkale",
+          "Med",
+          "Gunne (اَلْغُنَّةُ)"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-swNeLL82Yk65SV3ym8fj-13-4",
+        "question": "Aşağıdaki örneklerden hangisi İDGAM-I BİLÂGUNNE (gunnesiz) örneğidir?",
+        "options": [
+          "مِنْ وَلِيٍّ",
+          "غَفُورٌ رَح۪يمٌ (ğafûrur-rahîm)",
+          "مَنْ يَقُولُ",
+          "مِنْ مَٓاءٍ"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
   },
   {
     "type": "flashcard",
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Tenvin",
-        "definition": "Kelimenin son harfinde bulunan ve nun sesi veren çift hareke işaretidir."
+        "term": "مَنْ يَقُولُ / خَيْرًا يَرَهُ (Mealgunne - ي)",
+        "definition": "Mey-yekûlü / Hayray-yerahû — Gunneli (genizli) olarak birleştirilir."
       },
       {
-        "term": "Sakin Nun",
-        "definition": "Cezimli olan nun harfidir ve hem yazıda hem de okuyuşta açıkça yer alır."
+        "term": "مِنْ مَٓاءٍ / صِرَاطًا مُسْتَق۪يمًا (Mealgunne - م)",
+        "definition": "Mim-mâin / Sırâtam-müstakîmâ — م harfine gunneli katılır."
       },
       {
-        "term": "İdgam",
-        "definition": "Sakin bir harfin, harekeli olan başka bir harfe katılarak şeddeli okunmasıdır."
+        "term": "مِنْ نِعْمَةٍ / مَلِكًا نُقَاتِلْ (Mealgunne - ن)",
+        "definition": "Min-ni'metin — ن harfine gunneli katılarak okunur."
       },
       {
-        "term": "İdgam Mealgunne",
-        "definition": "Sakin nun veya tenvinden sonra mim, nun, vaw, ya harflerinden birinin gelmesiyle oluşan İdgam Mealgunne kuralıdır."
+        "term": "مِنْ وَلِيٍّ / أُمَّةً وَسَطًا (Mealgunne - و)",
+        "definition": "Miv-veliyyin / Ümmetev-vesatan — و harfine gunneli katılır."
       },
       {
-        "term": "İdgam Bilagunne",
-        "definition": "Sakin nun veya tenvinden sonra ra veya lam harflerinden birinin gelmesiyle oluşan gunnesiz idgamdır."
+        "term": "مِنْ لَدُنْهُ / هُدًى لِلْمُتَّق۪ينَ (Bilâgunne - ل)",
+        "definition": "Mil-ledünnü / Hüdel-li'l-müttekîn — Gunnesiz katılır."
       },
       {
-        "term": "Gunne",
-        "definition": "Genizden çıkarılan, yani boğazın burna açıldığı boşluktan seslendirilen nağmeli sestir."
+        "term": "مِنْ رَبِّهِمْ / غَفُورٌ رَح۪يمٌ (Bilâgunne - ر)",
+        "definition": "Mir-rabbihim / Ğafûrur-rahîm — Gunnesiz katılarak şeddeli okunur."
       },
       {
-        "term": "Vakıf",
-        "definition": "Kur'an-ı Kerim okunurken durak yerlerinde durmaktır ve nefes almak veya anlamı pekiştirmek için yapılır."
+        "term": "دُنْيَا / بُنْيَانٌ / قِنْوَانٌ / صِنْوَانٌ",
+        "definition": "Dünyâ / Bünyânün / Kınvânün / Sınvânün — Aynı kelimede oldukları için idgam yapılmaz!"
       },
       {
-        "term": "Şedde",
-        "definition": "Bir harfin iki kez okunmasını sağlayan ve yazıda harfin üzerine konulan işarettir."
-      },
-      {
-        "term": "Vacip",
-        "definition": "Dinen yapılması kesin olarak emredilen ve tecvit kurallarında uygulanması gereken hükümlerdir."
-      },
-      {
-        "term": "Elif Miktarı",
-        "definition": "Sesin uzatılma ölçüsü olup bir parmağı kaldıracak veya indirecek kadar süredir."
+        "term": "اَلْغُنَّةُ (Gunne)",
+        "definition": "Genizden gelen tınıdır; Mealgunne'de 1-1,5 elif tutulur, Bilâgunne'de yapılmaz."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "correctAnswer": "GUNNE",
-        "scrambledWord": "GNEUN",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gunne\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Katıp şeddeli okuma): \"İDGAM\"",
+        "scrambledWord": "İDMGA",
+        "correctAnswer": "İDGAM"
       },
       {
-        "correctAnswer": "TENVIN",
-        "scrambledWord": "NVENTI",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tenvin\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (ي م ن و harfleri): \"MEALGUNNE\"",
+        "scrambledWord": "EGNUALNME",
+        "correctAnswer": "MEALGUNNE"
       },
       {
-        "correctAnswer": "VACIP",
-        "scrambledWord": "PICVA",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vacip\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (ل ر harfleri): \"BİLÂGUNNE\"",
+        "scrambledWord": "LİÂENNUGB",
+        "correctAnswer": "BİLÂGUNNE"
       },
       {
-        "correctAnswer": "VAKIF",
-        "scrambledWord": "IKAFV",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vakıf\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Genizden gelen ses): \"GUNNE\"",
+        "scrambledWord": "UNNGE",
+        "correctAnswer": "GUNNE"
       },
       {
-        "correctAnswer": "İDGAM",
-        "scrambledWord": "GDAMİ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İdgam\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (6 idgam harfi (ي ر م ل و ن)): \"YERMELÛN\"",
+        "scrambledWord": "LEERNYMÛ",
+        "correctAnswer": "YERMELÛN"
       },
       {
-        "correctAnswer": "ŞEDDE",
-        "scrambledWord": "DDEEŞ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şedde\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (نْ harfi): \"SAKİN NUN\"",
+        "scrambledWord": "NKSAİ NUN",
+        "correctAnswer": "SAKİN NUN"
       },
       {
-        "correctAnswer": "ELIF MIKTARI",
-        "scrambledWord": "M TEIKRFILIA",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Elif Miktarı\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (دُنْيَا istisnası): \"DÜNYA\"",
+        "scrambledWord": "ANÜYD",
+        "correctAnswer": "DÜNYA"
       },
       {
-        "correctAnswer": "SAKIN NUN",
-        "scrambledWord": "KNSIUANN ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sakin Nun\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (بُنْيَانٌ istisnası): \"BÜNYAN\"",
+        "scrambledWord": "YBANÜN",
+        "correctAnswer": "BÜNYAN"
       }
-    ]
-  },
-  {
-    "type": "categoryTable",
-    "isPublished": true,
-    "title": "1. Tenvin ve Sakin Nunun Hâlleri: İdgamlar - Sınıflandırma Tablosu",
-    "tableTitle": "1. Tenvin ve Sakin Nunun Hâlleri: İdgamlar Kavram ve Bilgi Tablosu",
-    "description": "Kur'an-ı Kerim okurken uygulanan tecvit kurallarından tenvin, sakin nun ve idgam çeşitleri.",
-    "categories": [
-      {
-        "name": "1. Tenvin ve Sakin Nun Kavramları",
-        "badge": "Tenvin ve sakin nunun tanımları ile aralarınd",
-        "color": "emerald",
-        "items": [
-          "Tenvinin Tanımı: Tenvin, kelimenin sadece son harfinde bulunabilen ve cezimli nun harfinin işlevini gören özel bir okuyuş kuralıdır. Yazıda ayrı bir harf olarak yer almaz, iki üstün, iki esre veya iki ötre işaretiyle gösterilir.",
-          "Tenvin Sesleri: Üstün harekesinin verdiği sese eklenen ek n sesi ince harflerde en, kalın harflerde ise an sesiyle okunur. Esre ve ötre harekelerinde de benzer şekilde n sesi kelimenin okunuşuna eklenir."
-        ]
-      },
-      {
-        "name": "2. İdgamın Anlamı ve Çeşitleri",
-        "badge": "İdgam kelimesinin sözlük anlamı ve tecvit ilm",
-        "color": "amber",
-        "items": [
-          "İdgam Kelimesi: İdgam, bir şeyi diğer bir şeyin içine katmak ve eritmek demektir. Tecvit ilminde ise sakin olan bir harfin, harekeli olan başka bir harfe katılarak okunmasını ifade eder.",
-          "Tecvit Kuralları: Sakin nun ve tenvin birçok önemli tecvit kuralının temelini oluşturur. İdgamın farklı çeşitleri bulunmaktadır ve bunlardan bazıları doğrudan sakin nun ve tenvin ile ilgilidir."
-        ]
-      },
-      {
-        "name": "3. İdgam Mealgunne",
-        "badge": "Gunneli idgam kuralının tanımı, şartları ve u",
-        "color": "indigo",
-        "items": [
-          "Gunneli Okuyuş: İdgam mealgunne, gunneli idgam anlamına gelir ve bu kuralda sakin nun ile tenvindeki ek n sesi gizlenerek okunur. Gunne, genizden çıkarılan ve nağmeli bir ses olarak seslendirilen bir özelliktir.",
-          "İdgam Harfleri: İdgam mealgunne kuralı, tenvin ya da sakin nundan sonra mim, nun, vaw, ya harflerinden birinin gelmesiyle oluşur. Tenvin veya sakin nun bu idgam harfine katılarak şeddeli okunur."
-        ]
-      }
-    ]
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "İdgam mealgunne harfleri mim, nun, vav ve yadır",
-    "scrambledSentence": "harfleri mealgunne yadır mim, nun, İdgam ve vav"
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "Sakin nun yazıda ve okuyuşta açıkça bulunur",
-    "scrambledSentence": "bulunur nun yazıda açıkça Sakin okuyuşta ve"
-  },
-  {
-    "type": "trueFalseList",
-    "isPublished": true,
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
-    "questions": [
-      {
-        "statement": "Tenvin, çift hareke işaretidir ve nun sesi verir.",
-        "isTrue": true
-      },
-      {
-        "statement": "Sakin nun cezimli nun harfidir.",
-        "isTrue": true
-      },
-      {
-        "statement": "İdgam mealgunne harfleri ra ve lamdır.",
-        "isTrue": false
-      },
-      {
-        "statement": "İdgam bilagunne uygulamasında gunne yapılmaz.",
-        "isTrue": true
-      }
-    ]
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 1",
-    "question": "Tenvin kelimenin hangi bölümünde bulunur?",
-    "options": [
-      "Son harfinde",
-      "İlk harfinde",
-      "Ortasında",
-      "Her harfinde"
     ],
-    "correctAnswer": "Son harfinde"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 2",
-    "question": "Sakin nun aşağıdakilerden hangisiyle tanımlanır?",
-    "options": [
-      "Cezimli nun harfi",
-      "Şeddeli mim harfi",
-      "Harekeli nun harfi",
-      "İki ötreli harf"
-    ],
-    "correctAnswer": "Cezimli nun harfi"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 3",
-    "question": "İdgam mealgunne harfleri hangileridir?",
-    "options": [
-      "Mim, nun, vav ve ye",
-      "Ra ve lam",
-      "Hemze ve ha",
-      "Ba ve mim"
-    ],
-    "correctAnswer": "Mim, nun, vav ve ye"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Çift hareke ile kelimenin sonunda nun sesi veren işarete ___ denir.",
-    "options": [
-      "tenvin",
-      "cezim",
-      "şedde",
-      "gunne"
-    ],
-    "correctAnswer": "tenvin"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Cezimli nun harfine ___ denir.",
-    "options": [
-      "sakin nun",
-      "tenvin",
-      "gunne",
-      "şedde"
-    ],
-    "correctAnswer": "sakin nun"
+    "isPublished": true
   },
   {
     "type": "notebookNote",
-    "isPublished": true,
     "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
-    "noteTitle": "1. Tenvin ve Sakin Nunun Hâlleri: İdgamlar - Önemli Ders Notları & Anahtar Kavramlar",
-    "suggestedMinutes": 6,
+    "noteTitle": "1. Tenvin ve Sakin Nunun Hâlleri: İdgamlar - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "[BAŞLIK] TENVIN VE SAKIN NUN NOTLARI",
-      "1. Tenvin kelimenin sadece son harfinde yer alır ve iki hareke ile gösterilir.",
-      "2. Sakin nun cezimli nun harfidir ve hem yazıda hem okunuşta bulunur.",
-      "[BAŞLIK] İDGAM MEALGUNNE NOTLARI",
-      "3. Mim, nun, vaw ve ya harfleri idgam mealgunne harfleridir.",
-      "4. Bu kuralda gunne yapılır ve ses bir buçuk elif miktarı tutulur.",
-      "[BAŞLIK] İDGAM BILAGUNNE NOTLARI",
-      "5. Ra ve lam harfleri idgam bilagunne harflerini oluşturur.",
-      "6. Bu idgam çeşidinde asla gunne yapılmaz ve harfler şeddeli okunur.",
-      "[BAŞLIK] TECVIT VE VAKIF NOTLARI",
-      "7. İdgam kelimesi bir harfin diğerine katılması anlamına gelir.",
-      "8. Vakıf yapıldığında tenvindeki n sesi düşer ancak sakin nun korunur."
+      "Tenvin (ً ٍ ٌ) ve Sakin Nun (نْ) sonrası ي ر م ل و ن harfleri gelirse İdgam olur.",
+      "İdgam-ı Mealgunne (ي م ن و): Gunneli birleştirilir -> مَنْ يَقُولُ (mey-yekûlü), مِنْ مَٓاءٍ (mim-mâin), مِنْ نِعْمَةٍ, مِنْ وَلِيٍّ.",
+      "İdgam-ı Bilâgunne (ل ر): Gunnesiz birleştirilir -> مِنْ لَدُنْهُ (mil-ledünnü), مِنْ رَبِّهِمْ (mir-rabbihim), غَفُورٌ رَح۪يمٌ.",
+      "İstisna: دُنْيَا, بُنْيَانٌ, قِنْوَانٌ, صِنْوَانٌ kelimelerinde aynı kelimede oldukları için idgam yapılmaz (açık okunur)."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Tenvin",
-        "definition": "Kelimenin son harfinde bulunan ve nun sesi veren çift hareke işaretidir."
+        "concept": "Sakin Nun (نْ)",
+        "definition": "Cezimli olup harekesiz duran ن harfidir: مِنْ (min), مَنْ (men), أَنْ (en)."
       },
       {
-        "concept": "Sakin Nun",
-        "definition": "Cezimli olan nun harfidir ve hem yazıda hem de okuyuşta açıkça yer alır."
+        "concept": "Tenvin (ً ٍ ٌ)",
+        "definition": "Kelime sonunda yer alan ve okunuşta sakin nun sesi (n) barındıran çift harekedir."
       },
       {
-        "concept": "İdgam",
-        "definition": "Sakin bir harfin, harekeli olan başka bir harfe katılarak şeddeli okunmasıdır."
+        "concept": "İdgam (اَلْإِدْغَامُ)",
+        "definition": "Sakin nun veya tenvinden sonra ي ر م ل و ن harflerinden biri gelince harfi diğerine katıp şeddeli okumaktır."
       },
       {
-        "concept": "İdgam Mealgunne",
-        "definition": "Sakin nun veya tenvinden sonra mim, nun, vaw, ya harflerinden birinin gelmesiyle oluşan İdgam Mealgunne kuralıdır."
+        "concept": "İdgam-ı Mealgunne (ي م ن و)",
+        "definition": "'Gunneli (genizli) katma' — Örnekler: مَنْ يَقُولُ (mey-yekûlü), مِنْ مَٓاءٍ (mim-mâin), مِنْ نِعْمَةٍ, مِنْ وَلِيٍّ."
       },
       {
-        "concept": "İdgam Bilagunne",
-        "definition": "Sakin nun veya tenvinden sonra ra veya lam harflerinden birinin gelmesiyle oluşan gunnesiz idgamdır."
+        "concept": "İdgam-ı Bilâgunne (ل ر)",
+        "definition": "'Gunnesiz katma' — Örnekler: مِنْ لَدُنْهُ (mil-ledünnü), هُدًى لِلْمُتَّق۪ينَ, مِنْ رَبِّهِمْ, غَفُورٌ رَح۪يمٌ."
       },
       {
-        "concept": "Gunne",
-        "definition": "Genizden çıkarılan, yani boğazın burna açıldığı boşluktan seslendirilen nağmeli sestir."
+        "concept": "Gunne (اَلْغُنَّةُ)",
+        "definition": "Sesi genizden 1-1,5 elif tutarak çıkarmaktır; Mealgunne'de var, Bilâgunne'de yoktur."
       },
       {
-        "concept": "Vakıf",
-        "definition": "Kur'an-ı Kerim okunurken durak yerlerinde durmaktır ve nefes almak veya anlamı pekiştirmek için yapılır."
+        "concept": "İzhar-ı Kelime İstisnası",
+        "definition": "دُنْيَا (dünyâ), بُنْيَانٌ (bünyânün), قِنْوَانٌ (kınvânün), صِنْوَانٌ — Sakin nun ve ي/و AYNI kelimede olursa idgam yapılmaz, açık okunur!"
       },
       {
-        "concept": "Şedde",
-        "definition": "Bir harfin iki kez okunmasını sağlayan ve yazıda harfin üzerine konulan işarettir."
-      },
-      {
-        "concept": "Vacip",
-        "definition": "Dinen yapılması kesin olarak emredilen ve tecvit kurallarında uygulanması gereken hükümlerdir."
-      },
-      {
-        "concept": "Elif Miktarı",
-        "definition": "Sesin uzatılma ölçüsü olup bir parmağı kaldıracak veya indirecek kadar süredir."
+        "concept": "İki Kelime Şartı",
+        "definition": "Sakin nun ile idgam harfi iki ayrı kelimede olmalıdır (ör. مَنْ + يَقُولُ)."
       }
-    ]
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "💡 Anahtar Çıkarımlar & İpuçları",
-    "content": "<ul><li><strong>Aynı Kelime İstisnası:</strong> İdgam mealgunne harfleri ile sakin nun aynı kelime içerisinde yan yana gelirse idgam kuralı uygulanmaz, sakin nun açıkça okunur.</li><li><strong>Vakıf Hâli Farkı:</strong> Durak yapıldığında tenvindeki n sesi düşerken, sakin nun kendi aslî yapısını korumaya devam eder.</li><li><strong>Gunne Uygulaması:</strong> İdgam mealgunnede ses genizden verilip nağmeli okunurken, idgam bilagunbede ses genze götürülmeden doğrudan harfe katılır.</li><li><strong>Hüküm Durumu:</strong> İdgam mealgunne kurallarının Kur&#x27;an okuyuşunda uygulanması dinen vacip olarak kabul edilmiştir.</li></ul>"
+    "type": "categoryTable",
+    "title": "📊 Tenvin ve Sakin Nunun Hâlleri: İdgamlar - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "Tenvin ve Sakin Nunun Hâlleri: İdgamlar Özeti",
+    "description": "Harf grupları, gunne durumu, istisnalar ve Arapça örnekler:",
+    "categories": [
+      {
+        "name": "İdgam-ı Mealgunne",
+        "badge": "ي م ن و (Gunneli)",
+        "color": "emerald",
+        "items": [
+          "ي: مَنْ يَقُولُ (mey-yekûlü) • خَيْرًا يَرَهُ",
+          "م: مِنْ مَٓاءٍ (mim-mâin) • ن: مِنْ نِعْمَةٍ",
+          "و: مِنْ وَلِيٍّ (miv-veliyyin) • أُمَّةً وَسَطًا"
+        ]
+      },
+      {
+        "name": "İdgam-ı Bilâgunne",
+        "badge": "ل ر (Gunnesiz)",
+        "color": "amber",
+        "items": [
+          "ل: مِنْ لَدُنْهُ (mil-ledünnü) • هُدًى لِلْمُتَّق۪ينَ",
+          "ر: مِنْ رَبِّهِمْ (mir-rabbihim) • غَفُورٌ رَح۪يمٌ"
+        ]
+      },
+      {
+        "name": "Aynı Kelime İstisnası",
+        "badge": "İdgam Yok!",
+        "color": "indigo",
+        "items": [
+          "دُنْيَا (dünyâ) • بُنْيَانٌ (bünyânün)",
+          "قِنْوَانٌ (kınvânün) • صِنْوَانٌ (sınvânün)",
+          "İki ayrı kelime şartı sağlanmadığı için açık okunur"
+        ]
+      }
+    ],
+    "isPublished": true
   },
   {
-    "type": "activityLink",
-    "isPublished": true,
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "unitId": "KrENViMJXNS0NcEGA9NA",
-    "topicId": "swNeLL82Yk65SV3ym8fj"
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Tenvin veya sakin nun iki ayrı kelimede yemnû harfleriyle buluşursa gunneli okunur.",
+    "scrambledSentence": "yemnû okunur. iki harfleriyle kelimede veya ayrı nun buluşursa Tenvin sakin gunneli",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Lam ve ra harfleri tenvin veya sakin nundan sonra gelirse gunnesiz birleştirilir.",
+    "scrambledSentence": "ra tenvin gelirse Lam sakin nundan ve gunnesiz sonra birleştirilir. veya harfleri",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Dünya ve bünyan kelimelerinde aynı kelimede oldukları için idgam yapılmaz.",
+    "scrambledSentence": "aynı ve idgam kelimede Dünya bünyan oldukları için kelimelerinde yapılmaz.",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "مِنْ مَٓاءٍ (mim-mâin) ve مِنْ وَلِيٍّ (miv-veliyyin) İdgam-ı Mealgunne örnekleridir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "دُنْيَا (dünyâ) kelimesi sakin nun ile ي aynı kelimede olduğu için İdgam-ı Mealgunne yapılır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "İdgam-ı Bilâgunne yalnızca ل (Lam) ve ر (Ra) harflerinde uygulanır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdaki örneklerin hangisinde GUNNESİZ birleştirme (İdgam-ı Bilâgunne) yapılır?",
+    "options": [
+      "هُدًى لِلْمُتَّق۪ينَ",
+      "مَنْ يَقُولُ",
+      "مِنْ وَلِيٍّ",
+      "خَيْرًا يَرَهُ"
+    ],
+    "correctAnswer": "هُدًى لِلْمُتَّق۪ينَ",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Aşağıdaki kelimelerin hangisi aynı kelimede bulunduğu için idgam yapılmayan 4 istisnadan biridir?",
+    "options": [
+      "بُنْيَانٌ (bünyânün)",
+      "مِنْ نِعْمَةٍ",
+      "مِنْ لَدُنْهُ",
+      "غَفُورٌ رَح۪يمٌ"
+    ],
+    "correctAnswer": "بُنْيَانٌ (bünyânün)",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "'صِرَاطًا مُسْتَق۪يمًا' ifadesinde tenvin + م buluştuğunda hangi kural oluşur?",
+    "options": [
+      "İdgam-ı Mealgunne",
+      "İdgam-ı Bilâgunne",
+      "İzhar",
+      "Medd-i Lazım"
+    ],
+    "correctAnswer": "İdgam-ı Mealgunne",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "مَنْ يَقُولُ ve مِنْ مَٓاءٍ örneklerinde ses genizde tutulduğu için ___ kuralı vardır.",
+    "options": [
+      "İdgam-ı Mealgunne",
+      "İdgam-ı Bilâgunne",
+      "İzhar",
+      "İklap"
+    ],
+    "correctAnswer": "İdgam-ı Mealgunne",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "مِنْ رَبِّهِمْ ve مِنْ لَدُنْهُ örneklerinde gunne yapılmadığı için ___ olur.",
+    "options": [
+      "İdgam-ı Bilâgunne",
+      "İdgam-ı Mealgunne",
+      "İhfa",
+      "Medd-i Lin"
+    ],
+    "correctAnswer": "İdgam-ı Bilâgunne",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "دُنْيَا ve ___ kelimelerinde sakin nun ve ي aynı kelimede olduğundan idgam yapılmaz.",
+    "options": [
+      "بُنْيَانٌ (bünyânün)",
+      "مَنْ يَقُولُ",
+      "مِنْ وَلِيٍّ",
+      "مِنْ مَٓاءٍ"
+    ],
+    "correctAnswer": "بُنْيَانٌ (bünyânün)",
+    "isPublished": true
   }
 ]

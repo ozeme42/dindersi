@@ -3,17 +3,17 @@
     "type": "hookQuestion",
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "Namazın sonunda okuduğumuz Salli ve Barik dualarında neden Hz. İbrahim'in ismi geçer?",
-    "thoughtStarter": "Peygamber Efendimiz'e olan sevgimizi ifade etmenin yollarını birlikte keşfedelim.",
+    "question": "Her namazın son oturuşunda Tahiyyat'tan hemen sonra Peygamberimiz ve ailesi için dua ederken neden Hz. İbrahim'i (عَلَيْهِ السَّلَامُ) de örnek gösteririz?",
+    "thoughtStarter": "Allahümme Salli (اَللّٰهُمَّ صَلِّ...) ve Allahümme Barik (اَللّٰهُمَّ بَارِكْ...) dualarını tam Arapça metinleri, okunuşları ve anlamlarıyla öğrenelim.",
     "isPublished": true
   },
   {
     "type": "objectiveList",
     "title": "🎯 Öğrenme Hedefleri",
     "items": [
-      "Salli ve Barik dualarının anlamlarını kavrayabileceksiniz.",
-      "Salavat getirmenin önemini ve Peygamberimize bağlılığı açıklayabileceksiniz.",
-      "Günlük hayatta salavat getirilecek durumları yorumlayabileceksiniz."
+      "Salli ve Barik dualarının Arapça metinlerini (اَللّٰهُمَّ صَلِّ... / اَللّٰهُمَّ بَارِكْ...) tecvit kurallarına uygun olarak ezbere okuyabileceksiniz.",
+      "Salat (صَلٰوة / rahmet-övgü) ve bereket (بَرَكَةٌ / hayır ve artış) kavramları ile dualardaki Hz. İbrahim vurgusunun sebebini açıklayabileceksiniz.",
+      "Namaz dışında da Peygamberimizin adı anıldığında salavat (صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ) getirmenin sünnet ve edep olduğunu kavrayabileceksiniz."
     ],
     "isPublished": true
   },
@@ -22,36 +22,36 @@
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Salli Duası",
-        "definition": ""
+        "concept": "Salli Duası (اَللّٰهُمَّ صَلِّ)",
+        "definition": "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلٰى إِبْرَاه۪يمَ وَعَلٰى اٰلِ إِبْرَاه۪يمَ إِنَّكَ حَم۪يدٌ مَج۪يدٌ."
       },
       {
-        "concept": "Barik Duası",
-        "definition": ""
+        "concept": "Barik Duası (اَللّٰهُمَّ بَارِكْ)",
+        "definition": "اَللّٰهُمَّ بَارِكْ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلٰى إِبْرَاه۪يمَ وَعَلٰى اٰلِ إِبْرَاه۪يمَ إِنَّكَ حَم۪يدٌ مَج۪يدٌ."
       },
       {
-        "concept": "Rahmet",
-        "definition": ""
+        "concept": "Salat (صَلِّ / صَلٰوة)",
+        "definition": "Allah'ın peygamberine rahmet etmesi, şanını yüceltmesi; müminlerin ise onun için dua etmesidir."
       },
       {
-        "concept": "Dua",
-        "definition": ""
+        "concept": "Bereket (بَارِكْ / بَرَكَةٌ)",
+        "definition": "Allah'ın verdiği hayır, iyilik ve nimetlerin artması, kalıcı ve faydalı olmasıdır."
       },
       {
-        "concept": "Sahabe",
-        "definition": ""
+        "concept": "اٰلِ مُحَمَّدٍ / اٰلِ إِبْرَاه۪يمَ",
+        "definition": "Âl-i Muhammed / Âl-i İbrahim — Peygamberlerimizin aileleri, ehlibeyti ve yolundan giden müminler."
       },
       {
-        "concept": "Cuma Günü",
-        "definition": ""
+        "concept": "حَم۪يدٌ مَج۪يدٌ (Hamîdün Mecîd)",
+        "definition": "Övülmeye en layık olan (Hamîd) ve şanı-şerefi sonsuz yüce olan (Mecîd) Allah."
       },
       {
-        "concept": "Salatü Selam",
-        "definition": ""
+        "concept": "Salavat (صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ)",
+        "definition": "Hz. Muhammed'in (s.a.v.) adı anıldığında söylenen saygı ve sevgi duasıdır."
       },
       {
-        "concept": "Sena",
-        "definition": ""
+        "concept": "Ahzab Suresi 56. Ayet",
+        "definition": "إِنَّ اللّٰهَ وَمَلَٓائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ — Allah ve melekleri Peygambere salat eder; siz de salavat getirin!"
       }
     ],
     "isPublished": true
@@ -67,39 +67,16 @@
     "isPublished": true
   },
   {
-    "title": "PDF / Sunu Slaytı",
-    "pdfUrl": "https://drive.google.com/file/d/14t04mg7MKRtuzzLQBj2zEtMSBSckHZj5/view?usp=sharing",
-    "type": "pdfSlide"
-  },
-  {
     "title": "💻 4. Salli ve Barik Duaları ile Anlamları İnteraktif Slaytı",
     "isPublished": true,
     "type": "htmlSlide",
     "htmlContent": "<div id=\"presentation-container\" class=\"relative w-full h-full min-h-[580px] max-h-[92vh] bg-slate-950 text-slate-100 rounded-3xl border border-white/10 p-4 md:p-7 flex flex-col justify-between overflow-hidden select-none font-sans shadow-2xl shadow-purple-950/40\">\n\n  <!-- ÜST KONTROL & BİLGİ ÇUBUĞU -->\n  <div class=\"flex items-center justify-between border-b border-white/10 pb-3 mb-2 z-20\">\n    <div class=\"flex items-center gap-2.5\">\n      <span class=\"px-3 py-1 rounded-full text-[11px] font-extrabold uppercase tracking-wider bg-gradient-to-r from-cyan-500/20 to-purple-500/20 border border-cyan-500/40 text-cyan-300 shadow-sm flex items-center gap-1.5\">\n        <span class=\"w-2 h-2 rounded-full bg-cyan-400 animate-pulse\"></span> 1. Tema: Kur'an-ı Kerim'i Tanıyorum\n      </span>\n      <span class=\"hidden sm:inline-block text-xs text-slate-400 font-medium\">| 1.4. Salli ve Barik Duaları</span>\n    </div>\n\n    <div class=\"flex items-center gap-3\">\n      <span id=\"slide-counter\" class=\"font-mono text-xs px-3 py-1 rounded-full bg-white/10 text-purple-300 font-bold border border-white/10 tracking-widest shadow-inner\">\n        1 / 5\n      </span>\n      <div class=\"w-20 sm:w-28 bg-white/10 h-2 rounded-full overflow-hidden p-0.5 border border-white/5\">\n        <div id=\"slide-progress\" class=\"bg-gradient-to-r from-purple-500 via-indigo-400 to-cyan-400 h-full rounded-full transition-all duration-300 shadow-[0_0_8px_rgba(168,85,247,0.7)]\" style=\"width: 20%\"></div>\n      </div>\n    </div>\n  </div>\n\n  <!-- SLAYT ALANI -->\n  <div class=\"relative flex-1 flex flex-col justify-center items-center my-auto overflow-hidden z-10 py-1\">\n\n    <!-- SLAYT 1: KAPAK & ÇARPICI GİRİŞ -->\n    <div class=\"slide-page w-full max-w-5xl mx-auto flex flex-col justify-center items-center text-center px-2 animate-fadeIn\" data-slide=\"0\">\n      <div class=\"inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-purple-950/80 border border-purple-500/40 text-purple-300 text-xs md:text-sm font-semibold mb-4 shadow-lg shadow-purple-900/30\">\n        ✨ Peygamber Sevgisi & Salavatın Anlam Dünyası\n      </div>\n      \n      <h1 class=\"text-3xl md:text-5xl lg:text-6xl font-black tracking-tight leading-tight mb-4 bg-clip-text text-transparent bg-gradient-to-r from-cyan-300 via-indigo-200 to-fuchsia-400 drop-shadow-md\">\n        Salli ve Barik Duaları\n      </h1>\n      \n      <p class=\"text-base md:text-xl text-slate-300 max-w-3xl mb-6 font-normal leading-relaxed\">\n        Hz. Muhammed’e <span class=\"text-amber-300 font-medium\">(s.a.v.)</span> ve onun kutlu ailesine gönderilen en güzel selam, rahmet ve bereket niyazı...\n      </p>\n\n      <div class=\"grid grid-cols-1 md:grid-cols-2 gap-3.5 max-w-3xl w-full mb-7 text-left\">\n        <div class=\"bg-slate-900/80 border border-cyan-500/30 rounded-2xl p-4 backdrop-blur-md flex items-center gap-3.5 hover:border-cyan-400/60 transition-all shadow-lg\">\n          <div class=\"w-12 h-12 rounded-xl bg-cyan-500/20 text-cyan-300 flex items-center justify-center text-2xl flex-shrink-0 border border-cyan-500/30\">🕊️</div>\n          <div>\n            <h4 class=\"text-sm font-bold text-cyan-200\">Rahmet & Selam</h4>\n            <p class=\"text-xs text-slate-400\">Peygamber Efendimize ve Hz. İbrahim'in âline dualar</p>\n          </div>\n        </div>\n        <div class=\"bg-slate-900/80 border border-purple-500/30 rounded-2xl p-4 backdrop-blur-md flex items-center gap-3.5 hover:border-purple-400/60 transition-all shadow-lg\">\n          <div class=\"w-12 h-12 rounded-xl bg-purple-500/20 text-purple-300 flex items-center justify-center text-2xl flex-shrink-0 border border-purple-500/30\">🤲</div>\n          <div>\n            <h4 class=\"text-sm font-bold text-purple-200\">Namazın Zirvesi</h4>\n            <p class=\"text-xs text-slate-400\">Tahiyyat sonrasında okunan en faziletli salavatlar</p>\n          </div>\n        </div>\n      </div>\n\n      <button onclick=\"nextSlide()\" class=\"group relative px-7 py-3 rounded-2xl bg-gradient-to-r from-cyan-500 via-indigo-600 to-purple-600 hover:from-cyan-400 hover:to-purple-500 text-white font-bold text-base md:text-lg flex items-center gap-3 transition-all duration-300 shadow-xl shadow-indigo-900/50 hover:scale-105 active:scale-95 cursor-pointer\">\n        <span>Derse Başla</span>\n        <span class=\"group-hover:translate-x-1 transition-transform\">➔</span>\n      </button>\n    </div>\n\n    <!-- SLAYT 2: KİLİT KAVRAMLAR & TANIMLAR -->\n    <div class=\"slide-page hidden w-full max-w-5xl mx-auto flex flex-col justify-center px-2 animate-fadeIn\" data-slide=\"1\">\n      <div class=\"text-center mb-5\">\n        <h2 class=\"text-2xl md:text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 to-indigo-300\">\n          Kilit Kavramlar ve Anlam Dünyası\n        </h2>\n        <p class=\"text-xs md:text-sm text-slate-400 mt-1\">Dualarımızdaki derin anlamları ve kavramsal temelleri tanıyalım</p>\n      </div>\n\n      <div class=\"grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5\">\n        <!-- Kart 1 -->\n        <div class=\"bg-slate-900/90 border border-cyan-500/30 hover:border-cyan-400 rounded-2xl p-4 transition-all duration-300 shadow-lg hover:shadow-cyan-500/10 flex flex-col justify-between\">\n          <div>\n            <div class=\"w-10 h-10 rounded-xl bg-cyan-500/20 text-cyan-300 flex items-center justify-center text-xl mb-3 border border-cyan-500/30\">📜</div>\n            <h3 class=\"text-base font-bold text-cyan-300 mb-1\">Salavat</h3>\n            <p class=\"text-xs text-slate-300 leading-relaxed\">\n              Hz. Muhammed'e (s.a.v.) saygı bildirmek, onun için Allah'tan rahmet ve bereket dilemek, manevi şahsiyetini selamlamaktır.\n            </p>\n          </div>\n          <span class=\"mt-3 text-[10px] text-cyan-400/80 font-mono\">#SevgiVeSaygı</span>\n        </div>\n\n        <!-- Kart 2 -->\n        <div class=\"bg-slate-900/90 border border-indigo-500/30 hover:border-indigo-400 rounded-2xl p-4 transition-all duration-300 shadow-lg hover:shadow-indigo-500/10 flex flex-col justify-between\">\n          <div>\n            <div class=\"w-10 h-10 rounded-xl bg-indigo-500/20 text-indigo-300 flex items-center justify-center text-xl mb-3 border border-indigo-500/30\">🌧️</div>\n            <h3 class=\"text-base font-bold text-indigo-300 mb-1\">Salli Duası</h3>\n            <p class=\"text-xs text-slate-300 leading-relaxed\">\n              Hz. İbrahim ve ailesine lütfedildiği gibi, Hz. Muhammed ve ailesine de Yüce Allah'tan <strong class=\"text-indigo-200\">\"rahmet\"</strong> istenen duadır.\n            </p>\n          </div>\n          <span class=\"mt-3 text-[10px] text-indigo-400/80 font-mono\">#İlahiRahmet</span>\n        </div>\n\n        <!-- Kart 3 -->\n        <div class=\"bg-slate-900/90 border border-fuchsia-500/30 hover:border-fuchsia-400 rounded-2xl p-4 transition-all duration-300 shadow-lg hover:shadow-fuchsia-500/10 flex flex-col justify-between\">\n          <div>\n            <div class=\"w-10 h-10 rounded-xl bg-fuchsia-500/20 text-fuchsia-300 flex items-center justify-center text-xl mb-3 border border-fuchsia-500/30\">🌱</div>\n            <h3 class=\"text-base font-bold text-fuchsia-300 mb-1\">Barik Duası</h3>\n            <p class=\"text-xs text-slate-300 leading-relaxed\">\n              Hz. İbrahim ve ailesine ihsan edildiği gibi, Hz. Muhammed ve ailesine de <strong class=\"text-fuchsia-200\">\"bereket ve bolluk\"</strong> istenen duadır.\n            </p>\n          </div>\n          <span class=\"mt-3 text-[10px] text-fuchsia-400/80 font-mono\">#KutluBereket</span>\n        </div>\n\n        <!-- Kart 4 -->\n        <div class=\"bg-slate-900/90 border border-amber-500/30 hover:border-amber-400 rounded-2xl p-4 transition-all duration-300 shadow-lg hover:shadow-amber-500/10 flex flex-col justify-between\">\n          <div>\n            <div class=\"w-10 h-10 rounded-xl bg-amber-500/20 text-amber-300 flex items-center justify-center text-xl mb-3 border border-amber-500/30\">👑</div>\n            <h3 class=\"text-base font-bold text-amber-300 mb-1\">Hamîd & Mecîd</h3>\n            <p class=\"text-xs text-slate-300 leading-relaxed\">\n              Allah'ın güzel isimleri: <strong class=\"text-amber-200\">Hamîd;</strong> övgüye en layık olan, <strong class=\"text-amber-200\">Mecîd;</strong> şânı ve cömertliği en yüce olan demektir.\n            </p>\n          </div>\n          <span class=\"mt-3 text-[10px] text-amber-400/80 font-mono\">#Esmayıhüsna</span>\n        </div>\n      </div>\n    </div>\n\n    <!-- SLAYT 3: İNFOGRAFİK AKIŞ & OKUNDUĞU YERLER / EZBER ADIMLARI -->\n    <div class=\"slide-page hidden w-full max-w-5xl mx-auto flex flex-col justify-center px-2 animate-fadeIn\" data-slide=\"2\">\n      <div class=\"text-center mb-4\">\n        <h2 class=\"text-2xl md:text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-teal-200 to-cyan-400\">\n          Uygulama & Okunduğu Yerler\n        </h2>\n        <p class=\"text-xs md:text-sm text-slate-400 mt-0.5\">Salli ve Barik duaları hayatımızın hangi anlarında yer alır?</p>\n      </div>\n\n      <div class=\"grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch\">\n        <!-- Sol: Okunduğu Yerler Grid -->\n        <div class=\"lg:col-span-7 bg-slate-900/80 border border-teal-500/30 rounded-2xl p-4 backdrop-blur-md flex flex-col justify-between\">\n          <div class=\"flex items-center gap-2 mb-3 text-teal-300 font-bold text-sm\">\n            <span class=\"text-lg\">📍</span> Salli & Barik Dualarının Okunduğu Başlıca Yerler\n          </div>\n          \n          <div class=\"grid grid-cols-2 sm:grid-cols-3 gap-2.5\">\n            <div class=\"bg-slate-950/70 border border-white/10 rounded-xl p-2.5 text-center flex flex-col items-center justify-center\">\n              <span class=\"text-xl mb-1\">🕌</span>\n              <span class=\"text-xs font-semibold text-slate-200\">Vakit Namazları</span>\n              <span class=\"text-[10px] text-slate-400\">Son oturuşlarda</span>\n            </div>\n            <div class=\"bg-slate-950/70 border border-white/10 rounded-xl p-2.5 text-center flex flex-col items-center justify-center\">\n              <span class=\"text-xl mb-1\">🚪</span>\n              <span class=\"text-xs font-semibold text-slate-200\">Mescide Giriş-Çıkış</span>\n              <span class=\"text-[10px] text-slate-400\">Rahmet kapıları için</span>\n            </div>\n            <div class=\"bg-slate-950/70 border border-white/10 rounded-xl p-2.5 text-center flex flex-col items-center justify-center\">\n              <span class=\"text-xl mb-1\">📢</span>\n              <span class=\"text-xs font-semibold text-slate-200\">Ezan Dinlerken</span>\n              <span class=\"text-[10px] text-slate-400\">Ezan duasında</span>\n            </div>\n            <div class=\"bg-slate-950/70 border border-white/10 rounded-xl p-2.5 text-center flex flex-col items-center justify-center\">\n              <span class=\"text-xl mb-1\">🕊️</span>\n              <span class=\"text-xs font-semibold text-slate-200\">Cenaze Namazı</span>\n              <span class=\"text-[10px] text-slate-400\">2. Tekbirden sonra</span>\n            </div>\n            <div class=\"bg-slate-950/70 border border-white/10 rounded-xl p-2.5 text-center flex flex-col items-center justify-center\">\n              <span class=\"text-xl mb-1\">🗣️</span>\n              <span class=\"text-xs font-semibold text-slate-200\">İsmi Anıldığında</span>\n              <span class=\"text-[10px] text-slate-400\">Vefa ve hürmetle</span>\n            </div>\n            <div class=\"bg-slate-950/70 border border-white/10 rounded-xl p-2.5 text-center flex flex-col items-center justify-center\">\n              <span class=\"text-xl mb-1\">✨</span>\n              <span class=\"text-xs font-semibold text-slate-200\">Cuma Günleri</span>\n              <span class=\"text-[10px] text-slate-400\">En faziletli vakitte</span>\n            </div>\n          </div>\n        </div>\n\n        <!-- Sağ: 3 Adımlı Ezber Yöntemi İnfografiği -->\n        <div class=\"lg:col-span-5 bg-gradient-to-br from-indigo-950/60 to-purple-950/60 border border-indigo-500/30 rounded-2xl p-4 flex flex-col justify-between\">\n          <div class=\"text-xs font-bold text-indigo-300 uppercase tracking-wide mb-2 flex items-center gap-1.5\">\n            <span>🧩</span> 3 Aşamalı Ezberleme Tekniği\n          </div>\n\n          <div class=\"space-y-2 text-xs\">\n            <div class=\"flex items-center gap-2.5 bg-slate-900/80 p-2 rounded-xl border border-white/5\">\n              <span class=\"w-6 h-6 rounded-full bg-cyan-500/20 text-cyan-300 font-bold flex items-center justify-center text-xs flex-shrink-0\">1</span>\n              <div>\n                <p class=\"font-semibold text-cyan-200\">Hz. Muhammed (s.a.v.) Bölümü</p>\n                <p class=\"text-[11px] text-slate-400 font-arabic\">Allahümme salli/bârik alâ Muhammedin ve alâ âli Muhammed</p>\n              </div>\n            </div>\n\n            <div class=\"flex items-center gap-2.5 bg-slate-900/80 p-2 rounded-xl border border-white/5\">\n              <span class=\"w-6 h-6 rounded-full bg-indigo-500/20 text-indigo-300 font-bold flex items-center justify-center text-xs flex-shrink-0\">2</span>\n              <div>\n                <p class=\"font-semibold text-indigo-200\">Hz. İbrahim (a.s.) Bölümü</p>\n                <p class=\"text-[11px] text-slate-400 font-arabic\">Kemâ salleyte/bârekte alâ İbrâhîme ve alâ âli İbrâhîm</p>\n              </div>\n            </div>\n\n            <div class=\"flex items-center gap-2.5 bg-slate-900/80 p-2 rounded-xl border border-white/5\">\n              <span class=\"w-6 h-6 rounded-full bg-fuchsia-500/20 text-fuchsia-300 font-bold flex items-center justify-center text-xs flex-shrink-0\">3</span>\n              <div>\n                <p class=\"font-semibold text-fuchsia-200\">Övgü ve Şan (Sonuç)</p>\n                <p class=\"text-[11px] text-slate-400 font-arabic\">İnneke Hamîdün Mecîd</p>\n              </div>\n            </div>\n          </div>\n        </div>\n      </div>\n    </div>\n\n    <!-- SLAYT 4: KARŞILAŞTIRMA & KRİTİK NOKTALAR -->\n    <div class=\"slide-page hidden w-full max-w-5xl mx-auto flex flex-col justify-center px-2 animate-fadeIn\" data-slide=\"3\">\n      <div class=\"text-center mb-4\">\n        <h2 class=\"text-2xl md:text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-orange-300 to-rose-400\">\n          Kritik Noktalar & Dua Adabı\n        </h2>\n        <p class=\"text-xs md:text-sm text-slate-400 mt-0.5\">Salli ile Barik arasındaki fark nedir ve dua ederken sıramız nasıl olmalıdır?</p>\n      </div>\n\n      <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 mb-3.5\">\n        <!-- Karşılaştırma 1: SALLİ -->\n        <div class=\"bg-slate-900/90 border-l-4 border-l-cyan-400 border-y border-r border-white/10 rounded-2xl p-4\">\n          <div class=\"flex items-center justify-between mb-2\">\n            <span class=\"text-base font-bold text-cyan-300 flex items-center gap-2\">🔹 Allahümme Salli</span>\n            <span class=\"text-[11px] px-2 py-0.5 bg-cyan-950 text-cyan-300 border border-cyan-800 rounded-md\">Rahmet Niyazı</span>\n          </div>\n          <p class=\"text-xs text-slate-300 mb-2\">\n            <strong>Kilit Kelime:</strong> <span class=\"text-cyan-200 font-semibold\">\"Salleyte\"</span> (Rahmet ettiğin gibi rahmet eyle).\n          </p>\n          <p class=\"text-xs text-slate-400\">\n            Hz. Muhammed'e ve onun temiz soyuna manevi yücelik ve ilahi şefkatin inmesi talep edilir.\n          </p>\n        </div>\n\n        <!-- Karşılaştırma 2: BARİK -->\n        <div class=\"bg-slate-900/90 border-l-4 border-l-fuchsia-400 border-y border-r border-white/10 rounded-2xl p-4\">\n          <div class=\"flex items-center justify-between mb-2\">\n            <span class=\"text-base font-bold text-fuchsia-300 flex items-center gap-2\">🔸 Allahümme Barik</span>\n            <span class=\"text-[11px] px-2 py-0.5 bg-fuchsia-950 text-fuchsia-300 border border-fuchsia-800 rounded-md\">Bereket Niyazı</span>\n          </div>\n          <p class=\"text-xs text-slate-300 mb-2\">\n            <strong>Kilit Kelime:</strong> <span class=\"text-fuchsia-200 font-semibold\">\"Bârekte\"</span> (Bereketli kıldığın gibi bereket ihsan eyle).\n          </p>\n          <p class=\"text-xs text-slate-400\">\n            Hz. Muhammed'in dininin, getirdiği nurun ve ümmetinin daimi kılınması, bereketlenmesi istenir.\n          </p>\n        </div>\n      </div>\n\n      <!-- Alt Hap Bilgi: Dua Adabı Hadisi -->\n      <div class=\"bg-gradient-to-r from-amber-950/40 via-purple-950/40 to-slate-900 border border-amber-500/40 rounded-2xl p-3.5 flex items-center gap-3.5 shadow-lg\">\n        <div class=\"w-12 h-12 rounded-xl bg-amber-500/20 text-amber-300 flex items-center justify-center text-2xl flex-shrink-0 border border-amber-500/40\">💡</div>\n        <div class=\"text-xs\">\n          <span class=\"font-bold text-amber-300 uppercase tracking-wide\">Peygamberimizden (s.a.v.) Dua Adabı Tüyosu:</span>\n          <p class=\"text-slate-200 mt-0.5 italic\">\n            \"Biriniz dua edeceği zaman önce Yüce Rabb'ine <strong>hamd ve sena</strong> ile başlasın, sonra Peygamber'e <strong>salavat getirsin</strong>, daha sonra dilediği gibi dua etsin.\"\n          </p>\n        </div>\n      </div>\n    </div>\n\n    <!-- SLAYT 5: DEFTERE YAZILACAKLAR & ALTIN ÇIKARIMLAR -->\n    <div class=\"slide-page hidden w-full max-w-5xl mx-auto flex flex-col justify-center px-2 animate-fadeIn\" data-slide=\"4\">\n      <div class=\"text-center mb-4\">\n        <h2 class=\"text-2xl md:text-3xl font-black text-transparent bg-clip-text bg-gradient-to-r from-teal-300 via-cyan-200 to-indigo-300\">\n          Defterimize Not Edelim & Altın Kurallar\n        </h2>\n        <p class=\"text-xs md:text-sm text-slate-400 mt-0.5\">Dersimizin özeti niteliğindeki altın kazanımlar</p>\n      </div>\n\n      <div class=\"grid grid-cols-1 md:grid-cols-12 gap-4\">\n        <!-- Defter Özeti Paneli (8 Kolon) -->\n        <div class=\"md:col-span-8 bg-slate-900/90 border border-cyan-500/30 rounded-2xl p-4 shadow-xl flex flex-col justify-between\">\n          <div class=\"flex items-center gap-2 text-cyan-300 font-bold text-sm mb-3 border-b border-white/10 pb-2\">\n            <span>✏️</span> Defter Özeti (Temel Maddeler)\n          </div>\n\n          <div class=\"space-y-2.5 text-xs text-slate-200\">\n            <div class=\"flex items-start gap-2.5\">\n              <span class=\"text-cyan-400 font-bold\">1.</span>\n              <p><strong class=\"text-cyan-300\">Konum:</strong> Salli ve Barik duaları, namazların son oturuşunda <em>Tahiyyat</em> duasından sonra okunur.</p>\n            </div>\n            <div class=\"flex items-start gap-2.5\">\n              <span class=\"text-cyan-400 font-bold\">2.</span>\n              <p><strong class=\"text-indigo-300\">Peygamberler Bağı:</strong> Bu dualarla İslam ümmeti, Hz. İbrahim'den Hz. Muhammed'e uzanan kutlu peygamberler zincirini ve tevhid mirasını hatırlar.</p>\n            </div>\n            <div class=\"flex items-start gap-2.5\">\n              <span class=\"text-cyan-400 font-bold\">3.</span>\n              <p><strong class=\"text-fuchsia-300\">Salavatın Gücü:</strong> Hz. Peygamber, <em>\"Kıyamet günü insanların bana en yakını, bana en çok salavat getirendir.\"</em> buyurarak bağlılığın önemini vurgulamıştır.</p>\n            </div>\n            <div class=\"flex items-start gap-2.5\">\n              <span class=\"text-cyan-400 font-bold\">4.</span>\n              <p><strong class=\"text-amber-300\">Dua Mantığı:</strong> Başkasına rahmet ve bereket isteyen kalp, bizzat kendisi de rahmete kavuşur.</p>\n            </div>\n          </div>\n        </div>\n\n        <!-- Altın Sınav Tüyosu (4 Kolon) -->\n        <div class=\"md:col-span-4 bg-gradient-to-br from-purple-950/80 to-indigo-950/80 border border-purple-500/40 rounded-2xl p-4 flex flex-col justify-between shadow-xl\">\n          <div>\n            <div class=\"flex items-center gap-2 text-purple-300 font-bold text-xs uppercase tracking-wider mb-2\">\n              <span class=\"text-base\">🎯</span> Sınav & Değerlendirme Tüyosu\n            </div>\n            <div class=\"bg-black/40 rounded-xl p-3 border border-purple-400/20 text-xs text-purple-100 leading-relaxed\">\n              <strong>Unutma!</strong> <br>\n              • <em>Salli</em> = <span class=\"text-cyan-300 font-bold\">Rahmet</span><br>\n              • <em>Barik</em> = <span class=\"text-fuchsia-300 font-bold\">Bereket</span><br>\n              • Her iki dua da Allah'ın <strong>\"Hamîd\"</strong> ve <strong>\"Mecîd\"</strong> sıfatlarıyla mühürlenir.\n            </div>\n          </div>\n\n          <div class=\"mt-3 pt-2 border-t border-white/10 text-center\">\n            <span class=\"text-[11px] text-emerald-300 font-semibold flex items-center justify-center gap-1\">\n              <span>✅</span> Konuyu Başarıyla Tamamladınız!\n            </span>\n          </div>\n        </div>\n      </div>\n    </div>\n\n  </div>\n\n  <!-- ALT KONTROL VE GEÇİŞ ÇUBUĞU -->\n  <div class=\"flex items-center justify-between border-t border-white/10 pt-3 mt-1 z-20\">\n    <button id=\"btn-prev\" onclick=\"prevSlide()\" class=\"px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs flex items-center gap-1.5 transition-all cursor-pointer opacity-50 cursor-not-allowed disabled:pointer-events-none\" disabled>\n      <span>◀</span> <span>Önceki</span>\n    </button>\n\n    <!-- SLAYT NOKTALARI (DOTS) -->\n    <div id=\"slide-dots\" class=\"flex items-center gap-2\">\n      <button onclick=\"goToSlide(0)\" class=\"w-3 h-3 rounded-full bg-cyan-400 scale-125 transition-all duration-300 shadow-md cursor-pointer\" aria-label=\"Slayt 1\"></button>\n      <button onclick=\"goToSlide(1)\" class=\"w-2.5 h-2.5 rounded-full bg-white/20 hover:bg-white/40 transition-all duration-300 cursor-pointer\" aria-label=\"Slayt 2\"></button>\n      <button onclick=\"goToSlide(2)\" class=\"w-2.5 h-2.5 rounded-full bg-white/20 hover:bg-white/40 transition-all duration-300 cursor-pointer\" aria-label=\"Slayt 3\"></button>\n      <button onclick=\"goToSlide(3)\" class=\"w-2.5 h-2.5 rounded-full bg-white/20 hover:bg-white/40 transition-all duration-300 cursor-pointer\" aria-label=\"Slayt 4\"></button>\n      <button onclick=\"goToSlide(4)\" class=\"w-2.5 h-2.5 rounded-full bg-white/20 hover:bg-white/40 transition-all duration-300 cursor-pointer\" aria-label=\"Slayt 5\"></button>\n    </div>\n\n    <button id=\"btn-next\" onclick=\"nextSlide()\" class=\"px-5 py-2 rounded-xl bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 text-white font-bold text-xs flex items-center gap-1.5 transition-all shadow-lg shadow-purple-900/40 cursor-pointer\">\n      <span>Sonraki</span> <span>▶</span>\n    </button>\n  </div>\n\n  <!-- JAVASCRIPT ETKİLEŞİM & SLAYT MOTORU -->\n  <script>\n    let currentSlide = 0;\n    const totalSlides = 5;\n    const slides = document.querySelectorAll('.slide-page');\n    const dots = document.querySelectorAll('#slide-dots button');\n    const counter = document.getElementById('slide-counter');\n    const progress = document.getElementById('slide-progress');\n    const btnPrev = document.getElementById('btn-prev');\n    const btnNext = document.getElementById('btn-next');\n\n    function updatePresentation() {\n      // Slaytları gizle/göster\n      slides.forEach((slide, idx) => {\n        if (idx === currentSlide) {\n          slide.classList.remove('hidden');\n          slide.classList.add('flex');\n        } else {\n          slide.classList.add('hidden');\n          slide.classList.remove('flex');\n        }\n      });\n\n      // Noktaları güncelle\n      dots.forEach((dot, idx) => {\n        if (idx === currentSlide) {\n          dot.className = \"w-3 h-3 rounded-full bg-cyan-400 scale-125 transition-all duration-300 shadow-[0_0_8px_rgba(34,211,238,0.8)] cursor-pointer\";\n        } else {\n          dot.className = \"w-2.5 h-2.5 rounded-full bg-white/20 hover:bg-white/40 transition-all duration-300 cursor-pointer\";\n        }\n      });\n\n      // Sayaç & İlerleme çubuğu\n      counter.textContent = `${currentSlide + 1} / ${totalSlides}`;\n      progress.style.width = `${((currentSlide + 1) / totalSlides) * 100}%`;\n\n      // Buton Durumları\n      if (currentSlide === 0) {\n        btnPrev.disabled = true;\n        btnPrev.classList.add('opacity-50', 'cursor-not-allowed');\n      } else {\n        btnPrev.disabled = false;\n        btnPrev.classList.remove('opacity-50', 'cursor-not-allowed');\n      }\n\n      if (currentSlide === totalSlides - 1) {\n        btnNext.innerHTML = '<span>Başa Dön</span> <span>🔄</span>';\n        btnNext.className = \"px-5 py-2 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white font-bold text-xs flex items-center gap-1.5 transition-all shadow-lg shadow-emerald-900/40 cursor-pointer\";\n      } else {\n        btnNext.innerHTML = '<span>Sonraki</span> <span>▶</span>';\n        btnNext.className = \"px-5 py-2 rounded-xl bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 text-white font-bold text-xs flex items-center gap-1.5 transition-all shadow-lg shadow-purple-900/40 cursor-pointer\";\n      }\n    }\n\n    function nextSlide() {\n      if (currentSlide < totalSlides - 1) {\n        currentSlide++;\n      } else {\n        currentSlide = 0; // Döngü\n      }\n      updatePresentation();\n    }\n\n    function prevSlide() {\n      if (currentSlide > 0) {\n        currentSlide--;\n        updatePresentation();\n      }\n    }\n\n    function goToSlide(index) {\n      if (index >= 0 && index < totalSlides) {\n        currentSlide = index;\n        updatePresentation();\n      }\n    }\n\n    // Klavye Ok Tuşları Desteği\n    window.addEventListener('keydown', (e) => {\n      if (e.key === 'ArrowRight' || e.key === ' ') {\n        e.preventDefault();\n        nextSlide();\n      } else if (e.key === 'ArrowLeft') {\n        e.preventDefault();\n        prevSlide();\n      }\n    });\n\n    // Dokunmatik / Akıllı Tahta Swipe (Kaydırma) Desteği\n    let touchStartX = 0;\n    let touchEndX = 0;\n    const container = document.getElementById('presentation-container');\n\n    container.addEventListener('touchstart', (e) => {\n      touchStartX = e.changedTouches[0].screenX;\n    }, { passive: true });\n\n    container.addEventListener('touchend', (e) => {\n      touchEndX = e.changedTouches[0].screenX;\n      handleSwipe();\n    }, { passive: true });\n\n    function handleSwipe() {\n      const swipeDistance = touchEndX - touchStartX;\n      const threshold = 45; // min piksel mesafesi\n      if (swipeDistance < -threshold) {\n        // Sola kaydırıldı -> Sonraki\n        nextSlide();\n      } else if (swipeDistance > threshold) {\n        // Sağa kaydırıldı -> Önceki\n        prevSlide();\n      }\n    }\n\n    // İlk başlatma\n    updatePresentation();\n  </script>\n</div>"
   },
   {
-    "htmlContent": "<div class='max-w-4xl mx-auto p-6 md:p-8 bg-gradient-to-br from-emerald-900 via-teal-900 to-slate-950 text-white rounded-3xl shadow-2xl border border-emerald-500/30 font-sans space-y-6'><div class='flex items-center justify-between border-b border-emerald-500/30 pb-4'><div class='flex items-center gap-3'><span class='p-3 bg-emerald-500/20 text-emerald-300 rounded-2xl text-2xl'>🌿</span><div><h2 class='text-2xl md:text-3xl font-bold text-emerald-200 tracking-wide'>Allahümme Salli Duası</h2><p class='text-xs md:text-sm text-emerald-300/80'>Namazların Son Oturuşunda Okunan Salavat Duası</p></div></div><span class='px-4 py-1.5 bg-emerald-500/20 text-emerald-300 text-xs md:text-sm font-semibold rounded-full border border-emerald-400/30'>Salât & Rahmet</span></div><div class='bg-black/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-emerald-400/20 text-center shadow-inner'><p class='text-3xl md:text-5xl lg:text-6xl font-serif text-amber-200 leading-relaxed md:leading-loose tracking-wide py-2 select-all' dir='rtl'>اَللَّهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلٰى اِبْرَاهِيمَ وَعَلٰى اٰلِ اِبْرَاهِيمَ اِنَّكَ حَمِيدٌ مَجِيدٌ</p></div><div class='bg-emerald-950/60 rounded-2xl p-6 border-l-4 border-emerald-400 space-y-2'><div class='flex items-center gap-2 text-emerald-300 font-semibold text-sm uppercase tracking-wider'><svg class='w-5 h-5 text-emerald-400' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z'></path></svg><span>Türkçe Anlamı</span></div><p class='text-lg md:text-xl text-slate-100 font-medium leading-relaxed italic'>“Allah'ım! Hz. Muhammed'e ve ailesine, Hz. İbrahim'e ve ailesine rahmet eylediğin gibi rahmet et. Şüphesiz sen, övgüye en layık ve şanı en yüce olansın.”</p><div class='text-right text-xs md:text-sm text-emerald-400 font-medium pt-2'>(Müslim, &quot;Salât&quot;, 65)</div></div></div>",
-    "type": "htmlSlide",
-    "title": "🤲 Allahümme Salli Duası ve Anlamı",
-    "isPublished": true
-  },
-  {
-    "title": "🤲 Allahümme Barik Duası ve Anlamı",
-    "type": "htmlSlide",
-    "isPublished": true,
-    "htmlContent": "<div class='max-w-4xl mx-auto p-6 md:p-8 bg-gradient-to-br from-indigo-950 via-slate-900 to-sky-950 text-white rounded-3xl shadow-2xl border border-sky-500/30 font-sans space-y-6'><div class='flex items-center justify-between border-b border-sky-500/30 pb-4'><div class='flex items-center gap-3'><span class='p-3 bg-sky-500/20 text-sky-300 rounded-2xl text-2xl'>✨</span><div><h2 class='text-2xl md:text-3xl font-bold text-sky-200 tracking-wide'>Allahümme Barik Duası</h2><p class='text-xs md:text-sm text-sky-300/80'>Namazların Son Oturuşunda Okunan Salavat Duası</p></div></div><span class='px-4 py-1.5 bg-sky-500/20 text-sky-300 text-xs md:text-sm font-semibold rounded-full border border-sky-400/30'>Bereket & Selam</span></div><div class='bg-black/30 backdrop-blur-md rounded-2xl p-6 md:p-8 border border-sky-400/20 text-center shadow-inner'><p class='text-3xl md:text-5xl lg:text-6xl font-serif text-amber-200 leading-relaxed md:leading-loose tracking-wide py-2 select-all' dir='rtl'>اَللَّهُمَّ بَارِكْ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلٰى اِبْرَاهِيمَ وَعَلٰى اٰلِ اِبْرَاهِيمَ اِنَّكَ حَمِيدٌ مَجِيدٌ</p></div><div class='bg-sky-950/60 rounded-2xl p-6 border-l-4 border-sky-400 space-y-2'><div class='flex items-center gap-2 text-sky-300 font-semibold text-sm uppercase tracking-wider'><svg class='w-5 h-5 text-sky-400' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z'></path></svg><span>Türkçe Anlamı</span></div><p class='text-lg md:text-xl text-slate-100 font-medium leading-relaxed italic'>“Allah'ım! Hz. Muhammed'e ve ailesine, Hz. İbrahim'in ailesine bereket ihsan ettiğin gibi bereket ihsan eyle! Şüphesiz sen, övgüye en layık ve şanı en yüce olansın.”</p><div class='text-right text-xs md:text-sm text-sky-400 font-medium pt-2'>(Müslim, &quot;Salât&quot;, 65)</div></div></div>"
-  },
-  {
-    "type": "htmlSlide",
-    "isPublished": true,
-    "title": "🧩 Salli ve Barik Duaları İnteraktif Sıralama Oyunu",
-    "htmlContent": "<!DOCTYPE html><html lang='tr'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><script src='https://cdn.tailwindcss.com'></script></head><body class='bg-slate-950 text-white min-h-screen p-4 flex flex-col items-center justify-center font-sans'><div class='max-w-3xl w-full bg-slate-900 rounded-2xl p-6 shadow-2xl border border-slate-800 flex flex-col gap-6'><div class='text-center space-y-2'><h1 class='text-2xl md:text-3xl font-bold text-amber-400'>🧩 Salli ve Barik Duaları Sıralama Oyunu</h1><p class='text-slate-400 text-sm md:text-base'>Karışık olarak verilen dua bölümlerini doğru sırayla diziniz (Hatalı parça seçimine izin verilmez).</p></div><div class='flex justify-center gap-3'><button id='btnSalli' onclick='selectPrayer(\"salli\")' class='px-5 py-2.5 rounded-xl font-bold transition duration-200 bg-amber-500 text-slate-950 shadow-lg shadow-amber-500/20 hover:bg-amber-400'>Allahümme Salli</button><button id='btnBarik' onclick='selectPrayer(\"barik\")' class='px-5 py-2.5 rounded-xl font-bold transition duration-200 bg-slate-800 text-slate-300 hover:bg-slate-700'>Allahümme Barik</button></div><div class='bg-slate-950 rounded-xl p-4 min-h-[140px] border border-slate-800 flex flex-col justify-between'><div class='text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2'>Oluşturulan Sıra:</div><div id='selectedArea' class='flex flex-wrap gap-2 min-h-[60px] items-center justify-center p-3 bg-slate-900/60 rounded-lg border border-dashed border-slate-700'></div><div class='flex justify-end gap-2 mt-3'><button onclick='undoLast()' class='px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold rounded-lg transition'>↺ Geri Al</button><button onclick='resetGame()' class='px-3 py-1.5 bg-rose-950 hover:bg-rose-900 text-rose-300 text-xs font-semibold rounded-lg transition border border-rose-800/40'>🗑️ Sıfırla</button></div></div><div><div class='text-xs font-semibold text-slate-400 uppercase tracking-wider mb-3 text-center'>Eklenecek Bölümü Seçiniz:</div><div id='optionsArea' class='flex flex-col gap-3'></div></div><div class='flex justify-center pt-2'><button onclick='checkAnswer()' class='w-full md:w-auto px-8 py-3 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl shadow-lg shadow-emerald-600/30 transition transform active:scale-95 text-lg'>✓ Kontrol Et</button></div><div id='resultModal' class='hidden bg-slate-900 border border-slate-700 rounded-xl p-4 text-center space-y-2'><div id='resultTitle' class='text-xl font-bold'></div><div id='resultMessage' class='text-sm text-slate-300'></div></div></div><script>const prayers = { salli: { name: 'Allahümme Salli', items: [ { id: 1, text: 'اَللَّهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ' }, { id: 2, text: 'كَمَا صَلَّيْتَ عَلٰى اِبْرَاهِيمَ وَعَلٰى اٰلِ اِبْرَاهِيمَ' }, { id: 3, text: 'اِنَّكَ حَمِيدٌ مَجِيدٌ' } ] }, barik: { name: 'Allahümme Barik', items: [ { id: 1, text: 'اَللَّهُمَّ بَارِكْ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ' }, { id: 2, text: 'كَمَا بَارَكْتَ عَلٰى اِبْرَاهِيمَ وَعَلٰى اٰلِ اِبْرَاهِيمَ' }, { id: 3, text: 'اِنَّكَ حَمِيدٌ مَجِيدٌ' } ] } }; let currentPrayer = 'salli'; let selectedItems = []; let availableItems = []; function shuffle(array) { return [...array].sort(() => Math.random() - 0.5); } function selectPrayer(type) { currentPrayer = type; document.getElementById('btnSalli').className = type === 'salli' ? 'px-5 py-2.5 rounded-xl font-bold transition duration-200 bg-amber-500 text-slate-950 shadow-lg shadow-amber-500/20 hover:bg-amber-400' : 'px-5 py-2.5 rounded-xl font-bold transition duration-200 bg-slate-800 text-slate-300 hover:bg-slate-700'; document.getElementById('btnBarik').className = type === 'barik' ? 'px-5 py-2.5 rounded-xl font-bold transition duration-200 bg-amber-500 text-slate-950 shadow-lg shadow-amber-500/20 hover:bg-amber-400' : 'px-5 py-2.5 rounded-xl font-bold transition duration-200 bg-slate-800 text-slate-300 hover:bg-slate-700'; resetGame(); } function resetGame() { selectedItems = []; availableItems = shuffle(prayers[currentPrayer].items); hideResult(); render(); } function hideResult() { document.getElementById('resultModal').classList.add('hidden'); } function addItem(item) { const expectedNextId = selectedItems.length + 1; if (item.id !== expectedNextId) { const modal = document.getElementById('resultModal'); const title = document.getElementById('resultTitle'); const msg = document.getElementById('resultMessage'); modal.classList.remove('hidden'); title.innerText = '⚠️ Sıralama Hatası'; title.className = 'text-xl font-bold text-amber-400'; msg.innerText = 'Bu parça şu anki sıra için uygun değil! Lütfen sıradaki doğru parçayı seçiniz.'; return; } selectedItems.push(item); availableItems = availableItems.filter(i => i.id !== item.id); hideResult(); render(); } function undoLast() { if (selectedItems.length > 0) { const last = selectedItems.pop(); availableItems.push(last); hideResult(); render(); } } function render() { const selArea = document.getElementById('selectedArea'); const optArea = document.getElementById('optionsArea'); selArea.innerHTML = ''; if (selectedItems.length === 0) { selArea.innerHTML = '<span class=\"text-slate-500 text-sm italic\">Henüz bölüm seçilmedi. Aşağıdaki butonlara basarak sırayla diziniz.</span>'; } else { selectedItems.forEach((item, index) => { const el = document.createElement('div'); el.className = 'bg-amber-500/20 border border-amber-500/40 text-amber-200 px-3 py-2 rounded-lg text-lg font-semibold flex items-center gap-3 dir-rtl'; el.innerHTML = `<span class=\"text-xs bg-amber-500/30 text-amber-300 px-2 py-0.5 rounded font-mono font-bold\">${index + 1}</span> <span class=\"text-xl\">${item.text}</span>`; selArea.appendChild(el); }); } optArea.innerHTML = ''; availableItems.forEach(item => { const btn = document.createElement('button'); btn.className = 'w-full bg-slate-800 hover:bg-slate-700 text-amber-100 p-4 rounded-xl border border-slate-700 text-xl font-semibold text-center transition active:scale-[0.99] shadow-md flex items-center justify-center'; btn.innerText = item.text; btn.onclick = () => addItem(item); optArea.appendChild(btn); }); } function checkAnswer() { const modal = document.getElementById('resultModal'); const title = document.getElementById('resultTitle'); const msg = document.getElementById('resultMessage'); modal.classList.remove('hidden'); if (selectedItems.length !== prayers[currentPrayer].items.length) { title.innerText = '⚠️ Eksik Sıralama'; title.className = 'text-xl font-bold text-amber-400'; msg.innerText = 'Lütfen tüm dua bölümlerini sıraya dizdikten sonra kontrol ediniz.'; return; } const isCorrect = selectedItems.every((item, idx) => item.id === idx + 1); if (isCorrect) { title.innerText = '🎉 Tebrikler! Doğru Sıralama!'; title.className = 'text-xl font-bold text-emerald-400'; msg.innerText = prayers[currentPrayer].name + ' duasını eksiksiz ve doğru sırayla tamamladınız.'; } else { title.innerText = '❌ Yanlış Sıralama'; title.className = 'text-xl font-bold text-rose-400'; msg.innerText = 'Dua parçalarının sırası hatalي. \"Sıfırla\" butonuna tıklayıp tekrar deneyebilirsiniz.'; } } resetGame();</script></body></html>"
-  },
-  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
-    "correctSentence": "Salli ve Barik duaları namazın sonunda okunan en kıymetli salavat dualarıdır.",
-    "scrambledSentence": "Salli Barik dualarıdır. en okunan kıymetli sonunda ve salavat duaları namazın",
+    "correctSentence": "Salli ve Barik duaları namazın son oturuşunda Peygamberimize rahmet ve bereket dilemek için okunur.",
+    "scrambledSentence": "Peygamberimize için rahmet oturuşunda namazın okunur. Salli dilemek duaları ve bereket Barik ve son",
     "isPublished": true
   },
   {
@@ -109,23 +86,23 @@
     "items": [
       {
         "number": 1,
-        "title": "Salli ve Barik Dualarının Anlamı"
+        "title": "1. Salli ve Barik Dualarının Tam Arapça Metni ve Okunuşu"
       },
       {
         "number": 2,
-        "title": "Salavat Getirmenin Önemi"
+        "title": "2. Duaların Anlamı ve Hz. İbrahim Vurgusu"
       },
       {
         "number": 3,
-        "title": "Salavat Getirilecek Zamanlar"
+        "title": "3. Salavat Getirmenin Önemi ve Zamanları"
       }
     ],
     "isPublished": true
   },
   {
     "type": "content",
-    "title": "Salli ve Barik Dualarının Anlamı",
-    "content": "<ul><li><mark>Salli Duası</mark> ile Peygamberimiz ve ailesine Allah'tan rahmet dileriz.</li><li><mark>Barik Duası</mark> ile Peygamberimiz ve ailesine bereket ihsan edilmesini isteriz.</li><li>Dualarımızda Hz. İbrahim ve ailesini de rahmetle anarız.</li></ul>",
+    "title": "1. Salli ve Barik Dualarının Tam Arapça Metni ve Okunuşu",
+    "content": "<ul><li><strong>Allahümme Salli:</strong> <mark>اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلٰى إِبْرَاه۪يمَ وَعَلٰى اٰلِ إِبْرَاه۪يمَ إِنَّكَ حَم۪يدٌ مَج۪يدٌ</mark><br/><em>Okunuşu: Allâhümme salli alâ Muhammedin ve alâ âli Muhammed, kemâ salleyte alâ İbrâhîme ve alâ âli İbrâhîm, inneke hamîdün mecîd.</em></li><li><strong>Allahümme Barik:</strong> <mark>اَللّٰهُمَّ بَارِكْ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلٰى إِبْرَاه۪يمَ وَعَلٰى اٰلِ إِبْرَاه۪يمَ إِنَّكَ حَم۪يدٌ مَج۪يدٌ</mark><br/><em>Okunuşu: Allâhümme bârik alâ Muhammedin ve alâ âli Muhammed, kemâ bârekte alâ İbrâhîme ve alâ âli İbrâhîm, inneke hamîdün mecîd.</em></li></ul>",
     "isPublished": true
   },
   {
@@ -135,137 +112,137 @@
     "timeLimit": 30,
     "questions": [
       {
-        "id": "gen-q-DmQe81iBqwQN4tj4Ti4e-10-1",
-        "question": "Salli ve Barik duaları namazın hangi bölümünde okunur?",
+        "id": "gen-q-DmQe81iBqwQN4tj4Ti4e-9-1",
+        "question": "Salli ve Barik duaları vakit namazlarının hangi bölümünde okunur?",
         "options": [
-          "Son oturuşta",
-          "İlk rekatta",
-          "Rükuda",
-          "Secdede"
+          "Rükûda",
+          "Secdede",
+          "Son oturuşta Tahiyyat'tan sonra",
+          "Kıyamda Fatiha'dan önce"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-DmQe81iBqwQN4tj4Ti4e-9-2",
+        "question": "'اَللّٰهُمَّ بَارِكْ' duasında Allah'tan Hz. Muhammed ve ailesi için ne dilenir?",
+        "options": [
+          "Bereket (hayır ve iyiliklerin artması)",
+          "Uzun yolculuk",
+          "Dünya malı",
+          "Yalnızca sabır"
         ],
         "correctAnswerIndex": 0
       },
       {
-        "id": "gen-q-DmQe81iBqwQN4tj4Ti4e-10-2",
-        "question": "Salavat getirmek ne anlama gelir?",
+        "id": "gen-q-DmQe81iBqwQN4tj4Ti4e-9-3",
+        "question": "Salli ve Barik dualarının sonunda yer alan 'إِنَّكَ حَم۪يدٌ مَج۪يدٌ' ne anlama gelir?",
         "options": [
-          "Sadece dua etmek",
-          "Peygamberimize sevgi ve saygı bildirmek",
-          "Sadece Kur'an okumak",
-          "Oruç tutmak"
-        ],
-        "correctAnswerIndex": 1
-      },
-      {
-        "id": "gen-q-DmQe81iBqwQN4tj4Ti4e-10-3",
-        "question": "Salli ve Barik dualarında kimlerin ismi anılır?",
-        "options": [
-          "Hz. Musa ve Hz. İsa",
-          "Hz. Adem ve Hz. Nuh",
-          "Hz. Muhammed ve Hz. İbrahim",
-          "Hz. Yusuf ve Hz. Yakup"
+          "Beni bağışla",
+          "Yalnız sana kulluk ederiz",
+          "Şüphesiz Sen övülmeye layıksın, şanın yücedir",
+          "Bizi doğru yola ilet"
         ],
         "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-DmQe81iBqwQN4tj4Ti4e-9-4",
+        "question": "Peygamber Efendimiz'e (s.a.v.) salavat getirmeyi emreden sure ve ayet hangisidir?",
+        "options": [
+          "Ahzab Suresi 56. ayet",
+          "Kevser 1",
+          "İhlas 4",
+          "Bakara 2"
+        ],
+        "correctAnswerIndex": 0
       }
     ]
   },
   {
     "type": "content",
-    "title": "Salavat Getirmenin Önemi",
-    "content": "<ul><li><mark>Salavat</mark>, Peygamberimize olan sevgi ve saygımızı göstermenin en güzel yoludur.</li><li>Kur'an-ı Kerim'de Allah ve meleklerin Peygamberimize salat ettiği bildirilmiştir.</li><li>Peygamberimiz, kendisine en çok salavat getirenin kıyamette en yakın olacağını müjdelemiştir.</li></ul>",
+    "title": "2. Duaların Anlamı ve Hz. İbrahim Vurgusu",
+    "content": "<ul><li><strong>Salli Anlamı:</strong> 'Allah'ım! İbrahim'e ve İbrahim'in ailesine rahmet ettiğin gibi Muhammed'e ve Muhammed'in ailesine de rahmet et; şüphesiz Sen övülmeye layıksın ve şanı yücesin.'</li><li><strong>Barik Anlamı:</strong> 'Allah'ım! İbrahim'e ve ailesine bereket verdiğin gibi Muhammed'e ve ailesine de bereket ver; şüphesiz Sen Hamîd ve Mecîd'sin.'</li><li><strong>Neden Hz. İbrahim?</strong> Peygamberlerin atası olan Hz. İbrahim'in tevhit mirasının Hz. Muhammed ile kemale ermesi sebebiyle ümmetler arasındaki manevi bağ hatırlatılır.</li></ul>",
     "isPublished": true
   },
   {
     "type": "clozeParagraph",
     "title": "🧩 Paragraf Boşluk Doldurma",
     "description": "Boşluklara uygun kavramları yerleştiriniz:",
-    "paragraphWithBlanks": "Salli ve Barik duaları namazlarda okunan [1] dualarıdır.\nBu dualar Peygamberimize olan [2] ifade etmemizi sağlar.\nAllah, Kur'an'da müminlere Peygamberimize [3] emretmiştir.",
+    "paragraphWithBlanks": "Namazların son oturuşunda Tahiyyat'tan sonra Hz. Muhammed'e rahmet dilemek için [1] (اَللّٰهُمَّ صَلِّ...), bereket dilemek için ise [2] (اَللّٰهُمَّ بَارِكْ...) okunur.\nHer iki duanın sonunda Yüce Allah'ın övgüye layık ve şanı yüce olduğunu ifade eden [3] (إِنَّكَ حَم۪يدٌ مَج۪يدٌ) cümlesi yer alır.",
     "blanks": [
       {
         "id": "1",
-        "targetWord": "salavat",
-        "hint": "Peygamberimiz için okunan dua"
+        "targetWord": "Allahümme Salli",
+        "hint": "Salat duası"
       },
       {
         "id": "2",
-        "targetWord": "bağlılığı",
-        "hint": "Sevgi ve sadakat"
+        "targetWord": "Allahümme Barik",
+        "hint": "Bereket duası"
       },
       {
         "id": "3",
-        "targetWord": "selam",
-        "hint": "Esenlik dilemek"
+        "targetWord": "İnneke Hamîdün Mecîd",
+        "hint": "Son cümle"
       }
     ],
     "distractors": [
-      "tekbir",
-      "kıyam"
+      "Rabbena",
+      "Sübhaneke"
     ]
   },
   {
     "type": "content",
-    "title": "Salavat Getirilecek Zamanlar",
-    "content": "<ul><li><mark>Namaz</mark> son oturuşlarında Tahiyyat'tan sonra okunur.</li><li><mark>Mescide</mark> girerken veya çıkarken salavat getirmek sünnettir.</li><li><mark>Cuma</mark> günleri Peygamberimize çokça salavat getirilmesi tavsiye edilmiştir.</li></ul>",
+    "title": "3. Salavat Getirmenin Önemi ve Zamanları",
+    "content": "<ul><li><strong>Kur'an Emri (Ahzab 56):</strong> <mark>صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْل۪يمًا</mark> (O'na salat ve tam bir teslimiyetle selam getirin).</li><li><strong>Okunduğu Yerler:</strong> Tüm namazların son oturuşunda (4 rekâtlı sünnet-i gayr-i müekkedede ilk oturuşta da) Tahiyyat'tan sonra; ayrıca mescide girip çıkarken, dua ederken, cuma günleri ve Peygamberimizin adını duyunca <mark>اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ</mark> denir.</li></ul>",
     "isPublished": true
   },
   {
     "type": "miniGame",
     "title": "🎮 Değerlendirme & Test Oyunu",
-    "gameTemplate": "penalti",
+    "gameTemplate": "kutuyu-ac",
     "timeLimit": 30,
     "questions": [
       {
-        "id": "gen-q-DmQe81iBqwQN4tj4Ti4e-14-1",
-        "question": "Salli duası rahmet dilemek için okunur.",
+        "id": "gen-q-DmQe81iBqwQN4tj4Ti4e-13-1",
+        "question": "Salli ve Barik dualarında geçen 'اٰلِ مُحَمَّدٍ' (âli Muhammed) ifadesi kimleri kapsar?",
         "options": [
-          "Doğru",
-          "A",
-          "B",
-          "C"
-        ],
-        "correctAnswerIndex": 0
-      },
-      {
-        "id": "gen-q-DmQe81iBqwQN4tj4Ti4e-14-2",
-        "question": "Barik duası bereket dilemek için okunur.",
-        "options": [
-          "A",
-          "Doğru",
-          "B",
-          "C"
+          "Sadece çocukları",
+          "Hz. Muhammed'in ailesini ve yolundan giden müminleri",
+          "Sadece Mekke valilerini",
+          "Yalnızca şairleri"
         ],
         "correctAnswerIndex": 1
       },
       {
-        "id": "gen-q-DmQe81iBqwQN4tj4Ti4e-14-3",
-        "question": "Salavat getirmek sadece namazda yapılır.",
+        "id": "gen-q-DmQe81iBqwQN4tj4Ti4e-13-2",
+        "question": "'اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ' ifadesinde geçen 'صَلِّ' kelimesinin iki harfi hangisidir ve üzerindeki işaret nedir?",
         "options": [
-          "A",
-          "B",
-          "Yanlış",
-          "C"
+          "ص + ل — şedde (لِّ)",
+          "ث + ل — tenvin",
+          "ط + ل — ötre",
+          "س + ل — cezim"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-DmQe81iBqwQN4tj4Ti4e-13-3",
+        "question": "Aşağıdaki zamanların hangisinde salavat getirmek sünnettir?",
+        "options": [
+          "Sadece uyurken",
+          "Yalnızca bayramda",
+          "Peygamberimizin adı anıldığında, dualarda ve cuma günleri",
+          "Hiçbir zaman"
         ],
         "correctAnswerIndex": 2
       },
       {
-        "id": "gen-q-DmQe81iBqwQN4tj4Ti4e-14-4",
-        "question": "Cuma günleri salavat getirmek çok faziletlidir.",
+        "id": "gen-q-DmQe81iBqwQN4tj4Ti4e-13-4",
+        "question": "Salli ve Barik dualarında Hz. İbrahim ve ailesinin anılmasının temel sebebi nedir?",
         "options": [
-          "A",
-          "B",
-          "C",
-          "Doğru"
-        ],
-        "correctAnswerIndex": 3
-      },
-      {
-        "id": "gen-q-DmQe81iBqwQN4tj4Ti4e-14-5",
-        "question": "Hz. İbrahim'in ailesine dua etmek sünnettir.",
-        "options": [
-          "Doğru",
-          "A",
-          "B",
-          "C"
+          "Tevhit mücadelesindeki ortak manevi miras ve nübüvvet bağı",
+          "Aynı şehirde yaşamış olmaları",
+          "Arapça kelimelerin kısa olması",
+          "Zorunlu bir kafiye olması"
         ],
         "correctAnswerIndex": 0
       }
@@ -276,128 +253,129 @@
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Salli Duası",
-        "definition": "Namazların son oturuşunda okunan, Peygamberimiz ve ailesine rahmet dileyen ilk salavat duasıdır."
+        "term": "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ",
+        "definition": "Allâhümme salli alâ Muhammedin ve alâ âli Muhammed — Allah'ım! Muhammed'e ve ailesine rahmet et."
       },
       {
-        "term": "Barik Duası",
-        "definition": "Namazların son oturuşunda okunan, Peygamberimiz ve ailesine bereket dileyen ikinci salavat duasıdır."
+        "term": "كَمَا صَلَّيْتَ عَلٰى إِبْرَاه۪يمَ وَعَلٰى اٰلِ إِبْرَاه۪يمَ",
+        "definition": "Kemâ salleyte alâ İbrâhîme ve alâ âli İbrâhîm — İbrahim'e ve ailesine rahmet ettiğin gibi."
       },
       {
-        "term": "Rahmet",
-        "definition": "Yüce Allah'ın bütün yaratılmışlara merhamet etmesi, onları esirgemesi ve bağışlamasıdır."
+        "term": "اَللّٰهُمَّ بَارِكْ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ",
+        "definition": "Allâhümme bârik alâ Muhammedin ve alâ âli Muhammed — Allah'ım! Muhammed'e ve ailesine bereket ver."
       },
       {
-        "term": "Dua",
-        "definition": "Kulun bütün benliğiyle Yüce Allah'a yönelerek O'ndan yardım ve rahmet dilemesidir."
+        "term": "كَمَا بَارَكْتَ عَلٰى إِبْرَاه۪يمَ وَعَلٰى اٰلِ إِبْرَاه۪يمَ",
+        "definition": "Kemâ bârekte alâ İbrâhîme ve alâ âli İbrâhîm — İbrahim'e ve ailesine bereket verdiğin gibi."
       },
       {
-        "term": "Sahabe",
-        "definition": "Peygamber Efendimiz'i peygamberliği sırasında gören, ona inanan ve Müslüman olarak vefat eden dostlarıdır."
+        "term": "إِنَّكَ حَم۪يدٌ مَج۪يدٌ",
+        "definition": "İnneke hamîdün mecîd — Şüphesiz Sen övülmeye layıksın, şanın pek yücedir."
       },
       {
-        "term": "Cuma Günü",
-        "definition": "Haftalık toplu ibadetin yapıldığı, Müslümanlar için bayram kabul edilen mübarek gündür."
+        "term": "صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ (Salavat)",
+        "definition": "Sallallâhü aleyhi ve sellem — Peygamberimizin adını duyduğumuzda söylediğimiz saygı duası."
       },
       {
-        "term": "Salatü Selam",
-        "definition": "Peygamberimize sevgi, saygı ve bağlılık bildirmek amacıyla okunan dualardır."
+        "term": "اٰلِ (Âl)",
+        "definition": "Aile, ehlibeyt ve bir peygamberin izinden giden topluluk anlamına gelir (âsar ile uzatılır)."
       },
       {
-        "term": "Sena",
-        "definition": "Bir kimseyi iyilikleriyle övme, yüceltme ve güzel niteliklerini dile getirme eylemidir."
+        "term": "Ahzab 56 (صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْل۪يمًا)",
+        "definition": "Peygamberimize salat ve selam getirmemizi emreden Kur'an ayeti."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Salli Duası\"",
-        "scrambledWord": "ALİSL DAIUS",
-        "correctAnswer": "Salli Duası"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَللّٰهُمَّ صَلِّ): \"SALLİ\"",
+        "scrambledWord": "LAİSL",
+        "correctAnswer": "SALLİ"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Barik Duası\"",
-        "scrambledWord": "BKRAİ UIDAS",
-        "correctAnswer": "Barik Duası"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَللّٰهُمَّ بَارِكْ): \"BARİK\"",
+        "scrambledWord": "KİRBA",
+        "correctAnswer": "BARİK"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rahmet\"",
-        "scrambledWord": "HTREAM",
-        "correctAnswer": "Rahmet"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ): \"SALAVAT\"",
+        "scrambledWord": "ATAALSV",
+        "correctAnswer": "SALAVAT"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dua\"",
-        "scrambledWord": "UAD",
-        "correctAnswer": "Dua"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Hayır ve artış): \"BEREKET\"",
+        "scrambledWord": "EREBTEK",
+        "correctAnswer": "BEREKET"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sahabe\"",
-        "scrambledWord": "HESABA",
-        "correctAnswer": "Sahabe"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (حَم۪يدٌ — Övgüye layık): \"HAMÎD\"",
+        "scrambledWord": "HMDAÎ",
+        "correctAnswer": "HAMÎD"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cuma Günü\"",
-        "scrambledWord": "UACM NÜGÜ",
-        "correctAnswer": "Cuma Günü"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (مَج۪يدٌ — Şanı yüce): \"MECÎD\"",
+        "scrambledWord": "MDCÎE",
+        "correctAnswer": "MECÎD"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Salatü Selam\"",
-        "scrambledWord": "LASTAÜ SELMA",
-        "correctAnswer": "Salatü Selam"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Dualarda anılan peygamber): \"İBRAHİM\"",
+        "scrambledWord": "MİAİHRB",
+        "correctAnswer": "İBRAHİM"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sena\"",
-        "scrambledWord": "EANS",
-        "correctAnswer": "Sena"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Allah'ın şefkat ve lütfu): \"RAHMET\"",
+        "scrambledWord": "TMEARH",
+        "correctAnswer": "RAHMET"
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "notebookNote",
     "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
-    "noteTitle": "4. Salli ve Barik Duaları ile Anlamları - Önemli Ders Notları & Anahtar Kavramlar",
+    "noteTitle": "4. Salli ve Barik Duaları ile Anlamları - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "Salli ve Barik duaları namazın sonunda okunur.",
-      "Salavat, Peygamberimize sevgi ve saygının ifadesidir.",
-      "Salli duasında rahmet, Barik duasında bereket istenir.",
-      "Kur'an'da Peygamberimize salat ve selam etmemiz emredilmiştir.",
-      "Cuma günleri salavat getirmek Peygamberimize arz edilir."
+      "Salli: اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلٰى إِبْرَاه۪يمَ وَعَلٰى اٰلِ إِبْرَاه۪يمَ إِنَّكَ حَم۪يدٌ مَج۪يدٌ.",
+      "Barik: اَللّٰهُمَّ بَارِكْ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلٰى إِبْرَاه۪يمَ وَعَلٰى اٰلِ إِبْرَاه۪يمَ إِنَّكَ حَم۪يدٌ مَج۪يدٌ.",
+      "Namazların son oturuşunda Tahiyyat'tan sonra, Rabbena dualarından önce okunur.",
+      "Namaz dışında da Peygamberimizin adını duyunca veya dua başında salavat getirmek güzel bir sünnettir."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Salli Duası",
-        "definition": "Namazların son oturuşunda okunan, Peygamberimiz ve ailesine rahmet dileyen ilk salavat duasıdır."
+        "concept": "Salli Duası (اَللّٰهُمَّ صَلِّ)",
+        "definition": "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلٰى إِبْرَاه۪يمَ وَعَلٰى اٰلِ إِبْرَاه۪يمَ إِنَّكَ حَم۪يدٌ مَج۪يدٌ."
       },
       {
-        "concept": "Barik Duası",
-        "definition": "Namazların son oturuşunda okunan, Peygamberimiz ve ailesine bereket dileyen ikinci salavat duasıdır."
+        "concept": "Barik Duası (اَللّٰهُمَّ بَارِكْ)",
+        "definition": "اَللّٰهُمَّ بَارِكْ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلٰى إِبْرَاه۪يمَ وَعَلٰى اٰلِ إِبْرَاه۪يمَ إِنَّكَ حَم۪يدٌ مَج۪يدٌ."
       },
       {
-        "concept": "Rahmet",
-        "definition": "Yüce Allah'ın bütün yaratılmışlara merhamet etmesi, onları esirgemesi ve bağışlamasıdır."
+        "concept": "Salat (صَلِّ / صَلٰوة)",
+        "definition": "Allah'ın peygamberine rahmet etmesi, şanını yüceltmesi; müminlerin ise onun için dua etmesidir."
       },
       {
-        "concept": "Dua",
-        "definition": "Kulun bütün benliğiyle Yüce Allah'a yönelerek O'ndan yardım ve rahmet dilemesidir."
+        "concept": "Bereket (بَارِكْ / بَرَكَةٌ)",
+        "definition": "Allah'ın verdiği hayır, iyilik ve nimetlerin artması, kalıcı ve faydalı olmasıdır."
       },
       {
-        "concept": "Sahabe",
-        "definition": "Peygamber Efendimiz'i peygamberliği sırasında gören, ona inanan ve Müslüman olarak vefat eden dostlarıdır."
+        "concept": "اٰلِ مُحَمَّدٍ / اٰلِ إِبْرَاه۪يمَ",
+        "definition": "Âl-i Muhammed / Âl-i İbrahim — Peygamberlerimizin aileleri, ehlibeyti ve yolundan giden müminler."
       },
       {
-        "concept": "Cuma Günü",
-        "definition": "Haftalık toplu ibadetin yapıldığı, Müslümanlar için bayram kabul edilen mübarek gündür."
+        "concept": "حَم۪يدٌ مَج۪يدٌ (Hamîdün Mecîd)",
+        "definition": "Övülmeye en layık olan (Hamîd) ve şanı-şerefi sonsuz yüce olan (Mecîd) Allah."
       },
       {
-        "concept": "Salatü Selam",
-        "definition": "Peygamberimize sevgi, saygı ve bağlılık bildirmek amacıyla okunan dualardır."
+        "concept": "Salavat (صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ)",
+        "definition": "Hz. Muhammed'in (s.a.v.) adı anıldığında söylenen saygı ve sevgi duasıdır."
       },
       {
-        "concept": "Sena",
-        "definition": "Bir kimseyi iyilikleriyle övme, yüceltme ve güzel niteliklerini dile getirme eylemidir."
+        "concept": "Ahzab Suresi 56. Ayet",
+        "definition": "إِنَّ اللّٰهَ وَمَلَٓائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ — Allah ve melekleri Peygambere salat eder; siz de salavat getirin!"
       }
     ],
     "suggestedMinutes": 5,
@@ -405,38 +383,38 @@
   },
   {
     "type": "categoryTable",
-    "title": "📊 4. Salli ve Barik Duaları ile Anlamları Anlam Haritası",
-    "tableTitle": "Temel Boyutlar ve Örnekler",
-    "description": "Duaların içeriği ve uygulama alanları:",
+    "title": "📊 Salli ve Barik Duaları ile Anlamları - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "Salli ve Barik Duaları — Karşılaştırmalı Arapça ve Anlam",
+    "description": "İki duanın ortak ve farklı kısımları:",
     "categories": [
       {
-        "name": "Dualar",
-        "badge": "İçerik",
+        "name": "Allahümme Salli",
+        "badge": "Rahmet Talebi",
         "color": "emerald",
         "items": [
-          "Salli",
-          "Barik",
-          "Salavat"
+          "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ",
+          "كَمَا صَلَّيْتَ عَلٰى إِبْرَاه۪يمَ وَعَلٰى اٰلِ إِبْرَاه۪يمَ",
+          "Anlamı: Rahmet et (salat eyle)"
         ]
       },
       {
-        "name": "İstenenler",
-        "badge": "Talep",
+        "name": "Allahümme Barik",
+        "badge": "Bereket Talebi",
         "color": "amber",
         "items": [
-          "Rahmet",
-          "Bereket",
-          "Selam"
+          "اَللّٰهُمَّ بَارِكْ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ",
+          "كَمَا بَارَكْتَ عَلٰى إِبْرَاه۪يمَ وَعَلٰى اٰلِ إِبْرَاه۪يمَ",
+          "Anlamı: Mübarek kıl / Bereket ver"
         ]
       },
       {
-        "name": "Zamanlar",
-        "badge": "Vakit",
+        "name": "Ortak Bitiş & Uygulama",
+        "badge": "Hamîdün Mecîd",
         "color": "indigo",
         "items": [
-          "Namaz",
-          "Cuma",
-          "Mescit"
+          "Ortak Sonuç: إِنَّكَ حَم۪يدٌ مَج۪يدٌ",
+          "Namazda yeri: Tahiyyat -> Salli & Barik -> Rabbena",
+          "Günlük hayatta: صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ"
         ]
       }
     ],
@@ -445,121 +423,121 @@
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Peygamberimize sevgi ile salavat getiririz.",
-    "scrambledSentence": "sevgi getiririz. ile Peygamberimize salavat",
+    "correctSentence": "Salli ve Barik duaları namazın son oturuşunda Tahiyyat'tan sonra okunur.",
+    "scrambledSentence": "Barik oturuşunda Tahiyyat'tan Salli ve duaları namazın okunur. sonra son",
     "isPublished": true
   },
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "Namazın sonunda Salli Barik okuruz.",
-    "scrambledSentence": "Salli sonunda Namazın okuruz. Barik",
+    "correctSentence": "Peygamberimizin adı anıldığında salavat getirmek ona olan sevgimizin göstergesidir.",
+    "scrambledSentence": "ona Peygamberimizin salavat getirmek adı olan anıldığında sevgimizin göstergesidir.",
     "isPublished": true
   },
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 3",
-    "correctSentence": "Allah rahmetini Peygamberimize ihsan eylesin.",
-    "scrambledSentence": "eylesin. Allah rahmetini Peygamberimize ihsan",
+    "correctSentence": "İnneke hamîdün mecîd cümlesi hem Salli hem Barik duasının sonunda bulunur.",
+    "scrambledSentence": "cümlesi bulunur. hem duasının mecîd hamîdün sonunda İnneke Barik Salli hem",
     "isPublished": true
   },
   {
     "type": "tf",
     "title": "❓ Doğru / Yanlış 1",
-    "statement": "Salli ve Barik duaları namazın sonunda okunur.",
-    "isTrue": true,
+    "statement": "Salli ve Barik duaları yalnızca cenaze namazında ayakta okunan dualardır.",
+    "isTrue": false,
     "isPublished": true
   },
   {
     "type": "tf",
     "title": "❓ Doğru / Yanlış 2",
-    "statement": "Salavat getirmek Peygamberimizi anmaktır.",
+    "statement": "Her iki duada da Hz. Muhammed (s.a.v.) ile birlikte Hz. İbrahim (a.s.) ve ailesi anılır.",
     "isTrue": true,
     "isPublished": true
   },
   {
     "type": "tf",
     "title": "❓ Doğru / Yanlış 3",
-    "statement": "Salli duasında sadece bereket istenir.",
-    "isTrue": false,
+    "statement": "'حَم۪يدٌ مَج۪يدٌ' isimleri tenvin (iki ötre) ve Ya meddi (ي) ile okunur.",
+    "isTrue": true,
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 1",
-    "question": "Salli duasında ne istenir?",
+    "question": "Aşağıdaki Arapça cümlelerden hangisi hem Salli hem de Barik duasının ortak son cümlesidir?",
     "options": [
-      "Bereket",
-      "Huzur",
-      "Sabır",
-      "Rahmet"
+      "وَلَٓا إِلٰهَ غَيْرُكَ",
+      "إِنَّكَ حَم۪يدٌ مَج۪يدٌ",
+      "وَقِنَا عَذَابَ النَّارِ",
+      "مٰلِكِ يَوْمِ الدّ۪ينِ"
     ],
-    "correctAnswer": "Rahmet",
+    "correctAnswer": "إِنَّكَ حَم۪يدٌ مَج۪يدٌ",
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 2",
-    "question": "Barik duasında ne istenir?",
+    "question": "Namazın son oturuşunda okunan duaların doğru sıralaması hangisidir?",
     "options": [
-      "Bereket",
-      "Rahmet",
-      "Güç",
-      "Zenginlik"
+      "Salli - Tahiyyat - Rabbena",
+      "Tahiyyat - Salli & Barik - Rabbena",
+      "Rabbena - Salli - Tahiyyat",
+      "Sübhaneke - Tahiyyat - Barik"
     ],
-    "correctAnswer": "Bereket",
+    "correctAnswer": "Tahiyyat - Salli & Barik - Rabbena",
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 3",
-    "question": "Salavat getirmek neyi gösterir?",
+    "question": "'بَارِكْ' (bârik) kelimesinin dua içindeki anlamı nedir?",
     "options": [
-      "Korkuyu",
-      "Bağlılığı",
-      "Merakı",
-      "Üzüntüyü"
+      "Mübarek kıl, bereket ver",
+      "Bağışla",
+      "Koru",
+      "Uzaklaştır"
     ],
-    "correctAnswer": "Bağlılığı",
+    "correctAnswer": "Mübarek kıl, bereket ver",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Salli duası ___ dilemek için okunur.",
+    "sentenceWithBlank": "اَللّٰهُمَّ ___ عَلٰى مُحَمَّدٍ duası ile Hz. Muhammed'e ve ailesine rahmet dileriz.",
     "options": [
-      "a",
-      "b",
-      "rahmet",
-      "c"
+      "صَلِّ (salli)",
+      "بَارِكْ",
+      "اِغْفِرْ",
+      "اٰتِنَا"
     ],
-    "correctAnswer": "rahmet",
+    "correctAnswer": "صَلِّ (salli)",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Barik duası ___ dilemek için okunur.",
+    "sentenceWithBlank": "اَللّٰهُمَّ ___ عَلٰى مُحَمَّدٍ duası ile hayırların artması ve bereket istenir.",
     "options": [
-      "a",
-      "b",
-      "c",
-      "bereket"
+      "بَارِكْ (bârik)",
+      "صَلِّ",
+      "رَبَّنَا",
+      "سُبْحَانَكَ"
     ],
-    "correctAnswer": "bereket",
+    "correctAnswer": "بَارِكْ (bârik)",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 3",
-    "sentenceWithBlank": "Peygamberimize ___ getirmek çok sevaptır.",
+    "sentenceWithBlank": "Salli ve Barik dualarının sonunda yer alan 'إِنَّكَ ___ مَج۪يدٌ' Allah'ın övgüye layık olduğunu belirtir.",
     "options": [
-      "salavat",
-      "a",
-      "b",
-      "c"
+      "حَم۪يدٌ (hamîdün)",
+      "عَل۪يمٌ",
+      "غَفُورٌ",
+      "صَمَدٌ"
     ],
-    "correctAnswer": "salavat",
+    "correctAnswer": "حَم۪يدٌ (hamîdün)",
     "isPublished": true
   }
 ]

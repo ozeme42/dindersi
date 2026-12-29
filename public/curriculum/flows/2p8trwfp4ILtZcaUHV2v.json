@@ -1,422 +1,537 @@
 [
   {
     "type": "hookQuestion",
-    "isPublished": true,
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "Kur'an'ı yavaş ve tane tane okumak neden önemlidir?",
-    "thoughtStarter": "Tertil üzere okumanın anlamayı nasıl kolaylaştırdığını arkadaşlarınızla tartışın."
+    "question": "Bakara 115. ayetteki 'فَأَيْنَمَا تُوَلُّوا فَثَمَّ وَجْهُ اللّٰهِ' (Nereye dönerseniz Allah'ın yüzü/rızası oradadır) ayeti bize Allah'ın yakınlığı hakkında ne anlatır?",
+    "thoughtStarter": "Bakara 106–134. ayetlerin Arapça örneklerini, tertil (تَرْت۪يلٌ) yöntemini ve Hz. İbrahim ile Hz. İsmail'in Kâbe duasını inceleyelim.",
+    "isPublished": true
   },
   {
     "type": "objectiveList",
-    "isPublished": true,
     "title": "🎯 Öğrenme Hedefleri",
     "items": [
-      "1. Bakara Suresinin 106-134. Ayetlerini Okuma Çalışmaları konusunu açıklayabileceksiniz.",
-      "2. Arkadaşımı Takip Ediyorum Etkinliği ve Grup Çalışması konusunu açıklayabileceksiniz.",
-      "3. Tertil Üzere Okumanın Önemi konusunu açıklayabileceksiniz.",
-      "4. Bakara Suresi 106-134. Ayetlerin Tematik İçeriği konusunu açıklayabileceksiniz.",
-      "Konuyla ilgili temel kavramları ve kuralları günlük Kur'an okumamıza uygulayabileceksiniz."
-    ]
+      "Bakara Suresi 106–134. ayetleri tertil (تَرْت۪يلٌ) üzere, med ve mahreç kurallarına uyarak yüzünden okuyabileceksiniz.",
+      "Bakara 115 (Allah'ın her yerde hazır oluşu), 120 (hidayet) ve 127 (Hz. İbrahim & İsmail'in Kâbe inşası ve duası) ayetlerinin Arapça metin ve mesajlarını açıklayabileceksiniz.",
+      "Arkadaş takibi (mukabele) ve grup çalışmasıyla okuma hatalarını tespit edip düzeltebileceksiniz."
+    ],
+    "isPublished": true
   },
   {
     "type": "conceptExplanation",
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Tertil",
-        "definition": "Kur'an-ı Kerim'in harflerin çıkış bölgelerine dikkat edilerek ağır ağır ve tane tane okunmasıdır."
+        "concept": "Tertil (اَلتَّرْت۪يلُ)",
+        "definition": "Kur'an'ı harflerin mahrecine, tecvide ve duraklara dikkat ederek tane tane güzel okumaktır."
       },
       {
-        "concept": "Mahreç",
-        "definition": "Kur'an harflerinin ağız ve boğaz boşluğunda çıktığı temel ses bölgeleridir."
+        "concept": "Bakara 115 (Her Yerde Allah)",
+        "definition": "وَلِلّٰهِ الْمَشْرِقُ وَالْمَغْرِبُ فَأَيْنَمَا تُوَلُّوا فَثَمَّ وَجْهُ اللّٰهِ — Doğu da Batı da Allah'ındır."
       },
       {
-        "concept": "Tecvit",
-        "definition": "Kur'an-ı Kerim'in kurallarına uygun olarak güzel, doğru ve hatasız okunmasını sağlayan ilim dalıdır."
+        "concept": "Bakara 117 (كُنْ فَيَكُونُ)",
+        "definition": "إِذَا قَضٰى أَمْرًا فَإِنَّمَا يَقُولُ لَهُ كُنْ فَيَكُونُ — Allah bir işin olmasını dileyince 'Ol!' der, o da hemen olur."
       },
       {
-        "concept": "Meddi Arız",
-        "definition": "Med harflerinden sonra sükün-ü ârız denilen geçici bir duruş sebebinin gelmesiyle oluşan med çeşididir."
+        "concept": "Bakara 120 (Hidayet Yolu)",
+        "definition": "قُلْ إِنَّ هُدَى اللّٰهِ هُوَ الْهُدٰى — De ki: Asıl doğru yol, ancak Allah'ın gösterdiği yoldur."
       },
       {
-        "concept": "Meddi Lazım",
-        "definition": "Med harfinden sonra aslî sükün veya şeddenin kelime içinde aynı hizada gelmesiyle yapılan uzatmadır."
+        "concept": "Bakara 127 (Kâbe & Dua)",
+        "definition": "وَإِذْ يَرْفَعُ إِبْرَاه۪يمُ الْقَوَاعِدَ مِنَ الْبَيْتِ وَإِسْمَاع۪يلُ رَبَّنَا تَقَبَّلْ مِنَّا — İbrahim ve İsmail Kâbe'nin temellerini yükseltirken dua etti."
       },
       {
-        "concept": "Meddi Lin",
-        "definition": "Vav ve ye harflerinden önce üstün harekeli bir harf gelip durulduğunda yapılan yumuşak uzatmadır."
+        "concept": "Bakara 132 (İslam Üzere Yaşamak)",
+        "definition": "فَلَا تَمُوتُنَّ إِلَّا وَأَنْتُمْ مُسْلِمُونَ — Ancak Müslümanlar olarak can verin öğüdü."
       },
       {
-        "concept": "Nesh",
-        "definition": "Bir ayet hükmünün Allah tarafından başka bir ayetle kaldırılması veya yürürlükten indirilmesidir."
+        "concept": "Mukabele / Arkadaş Takibi",
+        "definition": "Bir kişinin okuyup diğerinin Mushaf'tan dinleyerek takip etmesi ve tecvit hatalarını nazikçe düzeltmesidir."
       },
       {
-        "concept": "İslam",
-        "definition": "Yüce Allah'ın emirlerine teslim olmak ve Hz. İbrahim'in tebliğ ettiği tevhit dinine bağlanmaktır."
-      },
-      {
-        "concept": "Mescit",
-        "definition": "Allah'ın adının anıldığı, ibadet edilen ve Müslümanların bir araya geldiği kutsal mekânlardır."
-      },
-      {
-        "concept": "Kabe",
-        "definition": "Hz. İbrahim ve Hz. İsmail tarafından temelleri yükseltilen Allah'ın ilk ibadet evidir."
-      },
-      {
-        "concept": "Öz Değerlendirme",
-        "definition": "Öğrencinin kendi okuma becerilerini ve kuralları uygulama durumunu bizzat kendisinin kontrol etmesidir."
+        "concept": "Tecvit Dikkat Noktaları",
+        "definition": "فَثَمَّ (peltek ث + şedde), قَضٰى (kalın ض + âsar), سَم۪يعٌ عَل۪يمٌ (izhar + arız)."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "activityLink",
-    "isPublished": true,
     "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
     "activityType": "/oyunlar/kelime-avi/oyun",
     "courseId": "jNuWVWjo3Mq4RegZIVVH",
     "unitId": "yDwjSO7M7Ot3msZAAqLc",
-    "topicId": "2p8trwfp4ILtZcaUHV2v"
+    "topicId": "2p8trwfp4ILtZcaUHV2v",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Bakara suresinin bu ayetleri tertil ile okunarak Kâbe'nin inşası ve Allah'a teslimiyet hatırlanır.",
+    "scrambledSentence": "Kâbe'nin inşası Bakara teslimiyet suresinin okunarak ve ayetleri bu Allah'a ile hatırlanır. tertil",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. Bakara Suresinin 106-134. Ayetleri - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Tertil Üzere Okuma ve Arkadaş Takibi (Bakara 106-114)"
+      },
+      {
+        "number": 2,
+        "title": "2. Doğu da Batı da Allah'ındır (Bakara 115-123)"
+      },
+      {
+        "number": 3,
+        "title": "3. Kâbe'nin İnşası ve Teslimiyet (Bakara 124-134)"
+      }
+    ],
+    "isPublished": true
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "1. Bakara Suresinin 106-134. Ayetlerini Okuma Çalışmaları",
-    "content": "<ul><li><strong>Abdestli Okuma:</strong> Kur&#x27;an-ı Kerim&#x27;e duyulan saygının bir gereği olarak yüzünden okuma çalışmalarına abdestli olarak başlanmalıdır. Bu durum, okuyucunun manevi hazırlık yapmasını ve Kur&#x27;an&#x27;a olan bağlılığını güçlendirir.</li><li><strong>Dinleme ve Takip:</strong> Ayetler okunmadan önce öğretmenden veya güvenilir ses kayıtlarından dikkatlice dinlenmelidir. Dinleme aşaması, öğrencilerin kelimeleri doğru duymasını ve hatasız okumasını sağlar.</li><li><strong>Euzübesmele Çekme:</strong> Okumaya başlarken euzübesmele çekmek Kur&#x27;an geleneğinin temel bir parçasıdır. Euzübesmelenin kuralına uygun seslendirilmesi okumanın bereketini artırır.</li><li><strong>Mahreçlere Dikkat Etme:</strong> Ayetler seslendirilirken harflerin çıkış bölgelerine yani mahreçlerine titizlikle dikkat edilmelidir. Doğru telaffuz, anlamın bozulmasını önler ve kelimelerin aslına uygun okunmasını temin eder.</li><li><strong>Tecvit Kuralları:</strong> Öğrenilen meddi arız, meddi lazım ve meddi lin gibi tecvit kuralları ayet içinde tespit edilerek uygulanmalıdır. Bu kurallara uymak okuyuşa estetik ve kuralına uygunluk kazandırır.</li></ul>"
+    "title": "1. Tertil Üzere Okuma ve Arkadaş Takibi (Bakara 106-114)",
+    "content": "<ul><li><strong>Tertil (<mark>تَرْت۪يلٌ</mark>):</strong> Harfleri acele etmeden, med kurallarına uyarak tane tane okumaktır.</li><li><strong>Mukabele Usulü:</strong> Öğrencilerden biri okurken diğerleri Mushaf'tan parmak/kalemle takip eder; peltek (<mark>ث ذ ظ</mark>) ve med hatalarını okuma bitiminde nazikçe paylaşır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-2p8trwfp4ILtZcaUHV2v-9-1",
+        "question": "Kur'an-ı Kerim'i acele etmeden, kurallarına uygun ve tane tane okumayı ifade eden kavram nedir?",
+        "options": [
+          "Hizip",
+          "İklap",
+          "Tertil (اَلتَّرْت۪يلُ)",
+          "Mushaf"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-2p8trwfp4ILtZcaUHV2v-9-2",
+        "question": "Bakara 115. ayette geçen 'وَلِلّٰهِ الْمَشْرِقُ وَالْمَغْرِبُ' ifadesinin anlamı nedir?",
+        "options": [
+          "Kâbe Mekke'dedir",
+          "Hidayet Allah'tandır",
+          "Gökler ve yer yedidir",
+          "Doğu da Batı da Allah'a aittir"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-2p8trwfp4ILtZcaUHV2v-9-3",
+        "question": "Bakara 127. ayette Hz. İbrahim ve Hz. İsmail Kâbe'yi inşa ederken yaptıkları 'رَبَّنَا تَقَبَّلْ مِنَّا' duası ne demektir?",
+        "options": [
+          "Bizi affet",
+          "Rabbimiz, bizden kabul buyur!",
+          "Bize sabır ver",
+          "Bize rızık ver"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-2p8trwfp4ILtZcaUHV2v-9-4",
+        "question": "Bir kişinin Kur'an okuyup diğerlerinin Mushaf'tan satır satır takip etmesi yöntemine ne denir?",
+        "options": [
+          "Mukabele",
+          "Tenvin",
+          "Cezim",
+          "İhfa"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "2. Arkadaşımı Takip Ediyorum Etkinliği ve Grup Çalışması",
-    "content": "<ul><li><strong>Grup Oluşturma:</strong> Öğretmen rehberliğinde sınıfta eşit üye sayılarına sahip çalışma grupları oluşturulur. Gruplar içerisindeki öğrenciler kendi aralarında okuma sırasını adil bir şekilde belirler.</li><li><strong>Kitaptan Takip:</strong> Bir öğrenci ayetleri yüzünden okurken diğer grup üyeleri kitabı dikkatle takip etmelidir. Takip etmek, dinleme becerisini geliştirir ve hataların anında fark edilmesini sağlar.</li><li><strong>Yapıcı Düzeltme:</strong> Okuma sırasında hata yapan arkadaşlara karşı her zaman yapıcı ve saygılı ifadeler kullanılmalıdır. Dostça yapılan uyarılar öğrenmeyi kolaylaştırır ve sınıf içi aidiyet duygusunu pekiştirir.</li><li><strong>Sabır ve Kararlılık:</strong> Yüzünden okuma pratiklerinde sorumlulukları yerine getirmek için kararlı ve sabırlı olmak gerekir. Sabırlı çalışma süreci, öğrencilerin Kur&#x27;an okuma sevgisini ve azmini artırır.</li><li><strong>Değerlendirme Formları:</strong> Etkinlik sonunda karekodlar yardımıyla öz değerlendirme ve grup değerlendirme formları doldurulur. Bu formlar öğrencilerin kendi gelişimlerini izlemelerine olanak tanır.</li></ul>"
+    "title": "2. Doğu da Batı da Allah'ındır (Bakara 115-123)",
+    "content": "<ul><li><strong>115. Ayet:</strong> <mark>وَلِلّٰهِ الْمَشْرِقُ وَالْمَغْرِبُ فَأَيْنَمَا تُوَلُّوا فَثَمَّ وَجْهُ اللّٰهِ إِنَّ اللّٰهَ وَاسِعٌ عَل۪يمٌ</mark> — Doğu da Batı da Allah'ındır; nereye dönerseniz Allah'ın yüzü (rızası) oradadır.</li><li><strong>117. Ayet:</strong> <mark>إِذَا قَضٰى أَمْرًا فَإِنَّمَا يَقُولُ لَهُ كُنْ فَيَكُونُ</mark> — Allah'ın sonsuz kudreti 'Ol!' (<mark>كُنْ فَيَكُونُ</mark>) ifadesiyle anlatılır.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Kur'an okurken harflerin hakkını vererek tane tane okumaya [1] (تَرْت۪يلٌ) denir.\nBakara 115. ayette 'Doğu da Batı da Allah'ındır' (وَلِلّٰهِ الْمَشْرِقُ وَالْمَغْرِبُ), 117. ayette ise Allah'ın kudreti [2] (كُنْ فَيَكُونُ) sözüyle ifade edilir.\nBakara 127. ayette ise Hz. İbrahim ile Hz. İsmail'in [3] inşa ederken 'رَبَّنَا تَقَبَّلْ مِنَّا' diye dua ettikleri anlatılır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "tertil",
+        "hint": "Tane tane okuma"
+      },
+      {
+        "id": "2",
+        "targetWord": "Ol der ve olur",
+        "hint": "Kün feyekûn"
+      },
+      {
+        "id": "3",
+        "targetWord": "Kâbe'yi",
+        "hint": "Beytullah"
+      }
+    ],
+    "distractors": [
+      "hizip",
+      "tevhit"
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "3. Tertil Üzere Okumanın Önemi",
-    "content": "<ul><li><strong>Ağır ve Tane Tane:</strong> Yüce Allah Müzzemmil suresinde Kur&#x27;an&#x27;ın tertil ile yani ağır ağır okunmasını emretmiştir. Tertil, harflerin hakkını vererek acele etmeden seslendirme anlamına gelir.</li><li><strong>Anlamı Kavrama:</strong> Kur&#x27;an-ı Kerim&#x27;i tertil üzere okumak ayetlerin manasının daha iyi anlaşılmasına doğrudan yardımcı olur. Düşünerek okunan ayetler kalbe huzur ve zihne berraklık kazandırır.</li><li><strong>Bağlılığı Artırma:</strong> Güzel ve kurallara uygun okuyuş biçimi kitaba duyulan sevgi ve bağlılığı katbekat artırır. Okuyucu ile ilahi mesaj arasındaki manevi bağ bu sayede güçlenir.</li><li><strong>Okuma Disiplini:</strong> Tertil üzere okumak, okuyucunun Kur&#x27;an&#x27;a karşı disiplinli ve saygılı bir tutum geliştirmesini sağlar. Bu yöntem, Kur&#x27;an&#x27;ın nazil olduğu şekle en yakın okuma biçimidir.</li></ul>"
+    "title": "3. Kâbe'nin İnşası ve Teslimiyet (Bakara 124-134)",
+    "content": "<ul><li><strong>127. Ayet:</strong> <mark>وَإِذْ يَرْفَعُ إِبْرَاه۪يمُ الْقَوَاعِدَ مِنَ الْبَيْتِ وَإِسْمَاع۪يلُ رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّم۪يعُ الْعَل۪يمُ</mark> — Hz. İbrahim ve oğlu Hz. İsmail Kâbe'nin temellerini yükseltirken ihlâsla 'Rabbimiz, bizden kabul et!' diye dua ettiler.</li><li><strong>132. Ayet:</strong> <mark>فَلَا تَمُوتُنَّ إِلَّا وَأَنْتُمْ مُسْلِمُونَ</mark> — Hz. İbrahim ve Hz. Yakup evlatlarına Allah'a teslimiyet üzere yaşamayı vasiyet ettiler.</li></ul>",
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "4. Bakara Suresi 106-134. Ayetlerin Tematik İçeriği",
-    "content": "<ul><li><strong>Nesh Olayı:</strong> Yüce Allah dilediği ayetin hükmünü kaldırır veya unutturur, yerine daha hayırlısını veya benzerini getirir. Bu durum Allah&#x27;ın her şeye gücünün yetttiğinin en büyük delilidir.</li><li><strong>Hz. İbrahim&#x27;in Öncülüğü:</strong> Hz. İbrahim ve Hz. İsmail Kabe&#x27;nin temellerini yükselterek Allah&#x27;tan ibadetleri kabul etmesini dilemiştir. Onlar nesillerinin müslüman bir ümmet olması için dua etmişlerdir.</li><li><strong>Kıble Bilinci:</strong> Doğu da batı da Allah&#x27;a aittir ve O&#x27;nun rahmeti her yeri kuşatmıştır. Mescitlerin korunması ve Allah&#x27;ın adının oralarda anılması büyük bir sorumluluktur.</li><li><strong>İman ve Teslimiyet:</strong> Hz. İbrahim, Rabbine teslim olmuş ve bu teslimiyeti nesline de miras bırakmıştır. Müslümanlar, Allah&#x27;a ve gönderdiği elçilere iman ederek O&#x27;nun yolundan ayrılmamalıdır.</li></ul>"
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "balon",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-2p8trwfp4ILtZcaUHV2v-13-1",
+        "question": "Bakara 117. ayetteki 'كُنْ فَيَكُونُ' (Kün feyekûn) ifadesi Allah'ın hangi sıfatını anlatır?",
+        "options": [
+          "Zekat farzını",
+          "Sonsuz kudret ve iradesini ('Ol!' der ve hemen olur)",
+          "Merhametini",
+          "Sabır emrini"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-2p8trwfp4ILtZcaUHV2v-13-2",
+        "question": "'فَأَيْنَمَا تُوَلُّوا فَثَمَّ وَجْهُ اللّٰهِ' ayetindeki 'فَثَمَّ' (fe-semme) kelimesindeki ilk harf olan ث nasıl okunur?",
+        "options": [
+          "Peltek ve ince (ث) ile",
+          "Kalın peltek",
+          "Okunmaz",
+          "Keskin s ile"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-2p8trwfp4ILtZcaUHV2v-13-3",
+        "question": "Bakara 132. ayetteki 'فَلَا تَمُوتُنَّ إِلَّا وَأَنْتُمْ مُسْلِمُونَ' vasiyeti neyi öğütler?",
+        "options": [
+          "Yalnız yaşamayı",
+          "Çok yolculuk yapmayı",
+          "Zengin olmayı",
+          "Yalnızca Müslüman olarak yaşamayı ve öyle can vermeyi"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-2p8trwfp4ILtZcaUHV2v-13-4",
+        "question": "'إِنَّكَ أَنْتَ السَّم۪يعُ الْعَل۪يمُ' (Bakara 127) cümlesindeki 'الْعَل۪يمُ' durulursa hangi med olur?",
+        "options": [
+          "Medd-i Muttasıl",
+          "Medd-i Arız",
+          "Medd-i Lazım",
+          "Medd-i Lin"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
   },
   {
     "type": "flashcard",
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Tertil",
-        "definition": "Kur'an-ı Kerim'in harflerin çıkış bölgelerine dikkat edilerek ağır ağır ve tane tane okunmasıdır."
+        "term": "وَلِلّٰهِ الْمَشْرِقُ وَالْمَغْرِبُ (Bakara 115)",
+        "definition": "Ve lillâhi'l-meşriku ve'l-mağrib — Doğu da Batı da Allah'ındır."
       },
       {
-        "term": "Mahreç",
-        "definition": "Kur'an harflerinin ağız ve boğaz boşluğunda çıktığı temel ses bölgeleridir."
+        "term": "فَأَيْنَمَا تُوَلُّوا فَثَمَّ وَجْهُ اللّٰهِ",
+        "definition": "Fe-eynemâ tüvellû fe-semme vechullâh — Nereye dönerseniz Allah'ın yüzü (rızası) oradadır."
       },
       {
-        "term": "Tecvit",
-        "definition": "Kur'an-ı Kerim'in kurallarına uygun olarak güzel, doğru ve hatasız okunmasını sağlayan ilim dalıdır."
+        "term": "كُنْ فَيَكُونُ (Bakara 117)",
+        "definition": "Kün fe-yekûn — Allah bir şeye 'Ol!' der, o da hemen oluverir."
       },
       {
-        "term": "Meddi Arız",
-        "definition": "Med harflerinden sonra sükün-ü ârız denilen geçici bir duruş sebebinin gelmesiyle oluşan med çeşididir."
+        "term": "إِنَّ هُدَى اللّٰهِ هُوَ الْهُدٰى (Bakara 120)",
+        "definition": "İnne hüdallâhi hüve'l-hüdâ — Asıl doğru yol Allah'ın gösterdiği yoldur."
       },
       {
-        "term": "Meddi Lazım",
-        "definition": "Med harfinden sonra aslî sükün veya şeddenin kelime içinde aynı hizada gelmesiyle yapılan uzatmadır."
+        "term": "وَإِذْ يَرْفَعُ إِبْرَاه۪يمُ الْقَوَاعِدَ مِنَ الْبَيْتِ",
+        "definition": "Bakara 127: Hani İbrahim ve İsmail Beyt'in (Kâbe) temellerini yükseltiyorlardı."
       },
       {
-        "term": "Meddi Lin",
-        "definition": "Vav ve ye harflerinden önce üstün harekeli bir harf gelip durulduğunda yapılan yumuşak uzatmadır."
+        "term": "رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّم۪يعُ الْعَل۪يمُ",
+        "definition": "Rabbenâ tekabbel minnâ inneke ente's-semî'u'l-alîm — Rabbimiz bizden kabul buyur!"
       },
       {
-        "term": "Nesh",
-        "definition": "Bir ayet hükmünün Allah tarafından başka bir ayetle kaldırılması veya yürürlükten indirilmesidir."
+        "term": "فَلَا تَمُوتُنَّ إِلَّا وَأَنْتُمْ مُسْلِمُونَ (132)",
+        "definition": "Fe-lâ temûtünne illâ ve entüm müslimûn — Ancak Müslümanlar olarak vefat edin."
       },
       {
-        "term": "İslam",
-        "definition": "Yüce Allah'ın emirlerine teslim olmak ve Hz. İbrahim'in tebliğ ettiği tevhit dinine bağlanmaktır."
-      },
-      {
-        "term": "Mescit",
-        "definition": "Allah'ın adının anıldığı, ibadet edilen ve Müslümanların bir araya geldiği kutsal mekânlardır."
-      },
-      {
-        "term": "Kabe",
-        "definition": "Hz. İbrahim ve Hz. İsmail tarafından temelleri yükseltilen Allah'ın ilk ibadet evidir."
-      },
-      {
-        "term": "Öz Değerlendirme",
-        "definition": "Öğrencinin kendi okuma becerilerini ve kuralları uygulama durumunu bizzat kendisinin kontrol etmesidir."
+        "term": "اَلتَّرْت۪يلُ (Tertil)",
+        "definition": "Kur'an'ı acele etmeden, medlere ve mahreçlere uyarak tane tane okumaktır."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "correctAnswer": "KABE",
-        "scrambledWord": "EKAB",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kabe\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (تَرْت۪يلٌ — Tane tane okuma): \"TERTİL\"",
+        "scrambledWord": "TLTERİ",
+        "correctAnswer": "TERTİL"
       },
       {
-        "correctAnswer": "MAHREÇ",
-        "scrambledWord": "EÇRMHA",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mahreç\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Karşılıklı okuyup takip etme): \"MUKABELE\"",
+        "scrambledWord": "LMAEKEUB",
+        "correctAnswer": "MUKABELE"
       },
       {
-        "correctAnswer": "MESCIT",
-        "scrambledWord": "ETIMSC",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mescit\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَلْبَيْتِ — İbrahim ve İsmail'in yaptığı): \"KÂBE\"",
+        "scrambledWord": "KBÂE",
+        "correctAnswer": "KÂBE"
       },
       {
-        "correctAnswer": "NESH",
-        "scrambledWord": "NSEH",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Nesh\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (وَاَنْتُمْ مُسْلِمُونَ): \"TESLİMİYET\"",
+        "scrambledWord": "İYTESMETLİ",
+        "correctAnswer": "TESLİMİYET"
       },
       {
-        "correctAnswer": "TECVIT",
-        "scrambledWord": "TIECTV",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tecvit\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (كُنْ فَيَكُونُ): \"KUDRET\"",
+        "scrambledWord": "RDUTKE",
+        "correctAnswer": "KUDRET"
       },
       {
-        "correctAnswer": "TERTIL",
-        "scrambledWord": "RTETLI",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tertil\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (هُدَى اللّٰهِ): \"HİDAYET\"",
+        "scrambledWord": "ETİAYDH",
+        "correctAnswer": "HİDAYET"
       },
       {
-        "correctAnswer": "İSLAM",
-        "scrambledWord": "SLAMİ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İslam\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (رَبَّنَا تَقَبَّلْ مِنَّا): \"KABUL\"",
+        "scrambledWord": "LUBKA",
+        "correctAnswer": "KABUL"
       },
       {
-        "correctAnswer": "MEDDI ARIZ",
-        "scrambledWord": "EDDI MAIRZ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Meddi Arız\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (İbadette ihlas): \"SAMİMİYET\"",
+        "scrambledWord": "İSMAMEİTY",
+        "correctAnswer": "SAMİMİYET"
       }
-    ]
-  },
-  {
-    "type": "categoryTable",
-    "isPublished": true,
-    "title": "2. Bakara Suresinin 106-134. Ayetleri - Sınıflandırma Tablosu",
-    "tableTitle": "2. Bakara Suresinin 106-134. Ayetleri Kavram ve Bilgi Tablosu",
-    "description": "Bakara Suresinin 106-134. Ayetlerinin Yüzünden Okunması ve Kur'an-ı Kerim'in Tertil Üzere Seslendirilmesi",
-    "categories": [
-      {
-        "name": "1. Bakara Suresinin 106-134. Ayetlerini Okuma Çalışmaları",
-        "badge": "Yüzünden okuma etkinlikleri, abdest ve tertil",
-        "color": "emerald",
-        "items": [
-          "Abdestli Okuma: Kur'an-ı Kerim'e duyulan saygının bir gereği olarak yüzünden okuma çalışmalarına abdestli olarak başlanmalıdır. Bu durum, okuyucunun manevi hazırlık yapmasını ve Kur'an'a olan bağlılığını güçlendirir.",
-          "Dinleme ve Takip: Ayetler okunmadan önce öğretmenden veya güvenilir ses kayıtlarından dikkatlice dinlenmelidir. Dinleme aşaması, öğrencilerin kelimeleri doğru duymasını ve hatasız okumasını sağlar."
-        ]
-      },
-      {
-        "name": "2. Arkadaşımı Takip Ediyorum Etkinliği ve Grup Çalışması",
-        "badge": "Grup halinde okuma, takip etme ve yardımlaşma",
-        "color": "amber",
-        "items": [
-          "Grup Oluşturma: Öğretmen rehberliğinde sınıfta eşit üye sayılarına sahip çalışma grupları oluşturulur. Gruplar içerisindeki öğrenciler kendi aralarında okuma sırasını adil bir şekilde belirler.",
-          "Kitaptan Takip: Bir öğrenci ayetleri yüzünden okurken diğer grup üyeleri kitabı dikkatle takip etmelidir. Takip etmek, dinleme becerisini geliştirir ve hataların anında fark edilmesini sağlar."
-        ]
-      },
-      {
-        "name": "3. Tertil Üzere Okumanın Önemi",
-        "badge": "Kur'an'ı ağır ağır okumanın sağladığı manevi ",
-        "color": "indigo",
-        "items": [
-          "Ağır ve Tane Tane: Yüce Allah Müzzemmil suresinde Kur'an'ın tertil ile yani ağır ağır okunmasını emretmiştir. Tertil, harflerin hakkını vererek acele etmeden seslendirme anlamına gelir.",
-          "Anlamı Kavrama: Kur'an-ı Kerim'i tertil üzere okumak ayetlerin manasının daha iyi anlaşılmasına doğrudan yardımcı olur. Düşünerek okunan ayetler kalbe huzur ve zihne berraklık kazandırır."
-        ]
-      }
-    ]
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Tertil Kur'an'ı ağır ağır ve tane tane okumaktır",
-    "scrambledSentence": "ağır tane ağır Kur'an'ı okumaktır Tertil tane ve"
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "Tecvit kurallarına uymak doğru okumayı sağlar",
-    "scrambledSentence": "okumayı kurallarına sağlar doğru uymak Tecvit"
-  },
-  {
-    "type": "trueFalseList",
-    "isPublished": true,
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
-    "questions": [
-      {
-        "statement": "Tertil, Kur'an-ı Kerim'i harflerin çıkış bölgelerine dikkat ederek ağır ağır okumaktır.",
-        "isTrue": true
-      },
-      {
-        "statement": "Kur'an okumaya başlarken euzübesmele çekmek gerekmez.",
-        "isTrue": false
-      },
-      {
-        "statement": "Meddi arızda sükûn geçicidir.",
-        "isTrue": true
-      },
-      {
-        "statement": "Meddi lazım kalıcı sükûn veya şedde ile oluşur.",
-        "isTrue": true
-      }
-    ]
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 1",
-    "question": "Tertil kavramı aşağıdakilerden hangisini ifade eder?",
-    "options": [
-      "Kur'an'ı ağır ağır ve tane tane okumak",
-      "Kur'an'ı hızlıca bitirmek",
-      "Sadece ayet sonlarında durmak",
-      "Kur'an'ı ezberlemek için tekrar etmek"
     ],
-    "correctAnswer": "Kur'an'ı ağır ağır ve tane tane okumak"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 2",
-    "question": "Kur'an-ı Kerim okumaya başlarken aşağıdakilerden hangisi yapılmalıdır?",
-    "options": [
-      "Abdest alıp euzübesmele çekmek",
-      "Yüksek sesle konuşmaya başlamak",
-      "Ayetleri hızlıca geçmek",
-      "Kitabı kapalı tutmak"
-    ],
-    "correctAnswer": "Abdest alıp euzübesmele çekmek"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 3",
-    "question": "Kur'an harflerinin ağız ve boğaz boşluğunda çıktığı temel ses bölgelerine ne denir?",
-    "options": [
-      "Mahreç",
-      "Tertil",
-      "Nesh",
-      "Mescit"
-    ],
-    "correctAnswer": "Mahreç"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Kur'an-ı Kerim'i harflerin çıkış yerlerine dikkat ederek ağır ağır okumaya ___ denir.",
-    "options": [
-      "tertil",
-      "tecvit",
-      "nesh",
-      "mahreç"
-    ],
-    "correctAnswer": "tertil"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Harflerin ağız ve boğazda çıktığı ses bölgelerine ___ denir.",
-    "options": [
-      "mahreç",
-      "tertil",
-      "med",
-      "vakıf"
-    ],
-    "correctAnswer": "mahreç"
+    "isPublished": true
   },
   {
     "type": "notebookNote",
-    "isPublished": true,
     "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
-    "noteTitle": "2. Bakara Suresinin 106-134. Ayetleri - Önemli Ders Notları & Anahtar Kavramlar",
-    "suggestedMinutes": 6,
+    "noteTitle": "2. Bakara Suresinin 106-134. Ayetleri - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "[BAŞLIK] KUR'AN OKUMA ESASLARI",
-      "1. Kur'an-ı Kerim abdestli olarak ve euzübesmele çekilerek okunmalıdır.",
-      "2. Ayetler okunurken harflerin mahreçlerine ve tecvit kurallarına dikkat edilmelidir.",
-      "3. Okuma sırasında hatalar yapıcı bir dille düzeltilmelidir.",
-      "[BAŞLIK] TERTIL KAVRAMI",
-      "4. Tertil, Kur'an'ı harflerin çıkış bölgelerine dikkat ederek ağır ağır okumaktır.",
-      "5. Tertil üzere okumak ayetlerin anlamının daha iyi anlaşılmasını sağlar.",
-      "[BAŞLIK] ETKINLIK SORUMLULUKLARI",
-      "6. Arkadaşların okuyuşu kitaptan takip edilmeli ve hatalar yapıcı bir dille düzeltilmelidir.",
-      "7. Yüzünden okuma çalışmalarında sabırlı ve kararlı olmak başarıyı getirir.",
-      "8. Grup değerlendirme formları öğrenme sürecini takip etmeye yardımcı olur."
+      "Tertil (تَرْت۪يلٌ): Kur'an'ı acele etmeden, mahreçlere ve tecvide uyarak tane tane okumaktır.",
+      "Bakara 115: وَلِلّٰهِ الْمَشْرِقُ وَالْمَغْرِبُ فَأَيْنَمَا تُوَلُّوا فَثَمَّ وَجْهُ اللّٰهِ (Doğu da Batı da Allah'ındır).",
+      "Bakara 127: Hz. İbrahim ve Hz. İsmail Kâbe'nin temellerini yükseltirken 'رَبَّنَا تَقَبَّلْ مِنَّا' diye dua ettiler.",
+      "Bakara 132: Hz. İbrahim ve Hz. Yakup evlatlarına Allah'a teslim olarak (Müslüman olarak) yaşamayı vasiyet etti."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Tertil",
-        "definition": "Kur'an-ı Kerim'in harflerin çıkış bölgelerine dikkat edilerek ağır ağır ve tane tane okunmasıdır."
+        "concept": "Tertil (اَلتَّرْت۪يلُ)",
+        "definition": "Kur'an'ı harflerin mahrecine, tecvide ve duraklara dikkat ederek tane tane güzel okumaktır."
       },
       {
-        "concept": "Mahreç",
-        "definition": "Kur'an harflerinin ağız ve boğaz boşluğunda çıktığı temel ses bölgeleridir."
+        "concept": "Bakara 115 (Her Yerde Allah)",
+        "definition": "وَلِلّٰهِ الْمَشْرِقُ وَالْمَغْرِبُ فَأَيْنَمَا تُوَلُّوا فَثَمَّ وَجْهُ اللّٰهِ — Doğu da Batı da Allah'ındır."
       },
       {
-        "concept": "Tecvit",
-        "definition": "Kur'an-ı Kerim'in kurallarına uygun olarak güzel, doğru ve hatasız okunmasını sağlayan ilim dalıdır."
+        "concept": "Bakara 117 (كُنْ فَيَكُونُ)",
+        "definition": "إِذَا قَضٰى أَمْرًا فَإِنَّمَا يَقُولُ لَهُ كُنْ فَيَكُونُ — Allah bir işin olmasını dileyince 'Ol!' der, o da hemen olur."
       },
       {
-        "concept": "Meddi Arız",
-        "definition": "Med harflerinden sonra sükün-ü ârız denilen geçici bir duruş sebebinin gelmesiyle oluşan med çeşididir."
+        "concept": "Bakara 120 (Hidayet Yolu)",
+        "definition": "قُلْ إِنَّ هُدَى اللّٰهِ هُوَ الْهُدٰى — De ki: Asıl doğru yol, ancak Allah'ın gösterdiği yoldur."
       },
       {
-        "concept": "Meddi Lazım",
-        "definition": "Med harfinden sonra aslî sükün veya şeddenin kelime içinde aynı hizada gelmesiyle yapılan uzatmadır."
+        "concept": "Bakara 127 (Kâbe & Dua)",
+        "definition": "وَإِذْ يَرْفَعُ إِبْرَاه۪يمُ الْقَوَاعِدَ مِنَ الْبَيْتِ وَإِسْمَاع۪يلُ رَبَّنَا تَقَبَّلْ مِنَّا — İbrahim ve İsmail Kâbe'nin temellerini yükseltirken dua etti."
       },
       {
-        "concept": "Meddi Lin",
-        "definition": "Vav ve ye harflerinden önce üstün harekeli bir harf gelip durulduğunda yapılan yumuşak uzatmadır."
+        "concept": "Bakara 132 (İslam Üzere Yaşamak)",
+        "definition": "فَلَا تَمُوتُنَّ إِلَّا وَأَنْتُمْ مُسْلِمُونَ — Ancak Müslümanlar olarak can verin öğüdü."
       },
       {
-        "concept": "Nesh",
-        "definition": "Bir ayet hükmünün Allah tarafından başka bir ayetle kaldırılması veya yürürlükten indirilmesidir."
+        "concept": "Mukabele / Arkadaş Takibi",
+        "definition": "Bir kişinin okuyup diğerinin Mushaf'tan dinleyerek takip etmesi ve tecvit hatalarını nazikçe düzeltmesidir."
       },
       {
-        "concept": "İslam",
-        "definition": "Yüce Allah'ın emirlerine teslim olmak ve Hz. İbrahim'in tebliğ ettiği tevhit dinine bağlanmaktır."
-      },
-      {
-        "concept": "Mescit",
-        "definition": "Allah'ın adının anıldığı, ibadet edilen ve Müslümanların bir araya geldiği kutsal mekânlardır."
-      },
-      {
-        "concept": "Kabe",
-        "definition": "Hz. İbrahim ve Hz. İsmail tarafından temelleri yükseltilen Allah'ın ilk ibadet evidir."
-      },
-      {
-        "concept": "Öz Değerlendirme",
-        "definition": "Öğrencinin kendi okuma becerilerini ve kuralları uygulama durumunu bizzat kendisinin kontrol etmesidir."
+        "concept": "Tecvit Dikkat Noktaları",
+        "definition": "فَثَمَّ (peltek ث + şedde), قَضٰى (kalın ض + âsar), سَم۪يعٌ عَل۪يمٌ (izhar + arız)."
       }
-    ]
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "💡 Anahtar Çıkarımlar & İpuçları",
-    "content": "<ul><li><strong>Tertil ve Tecvit İlişkisi:</strong> Tertil sadece yavaş okumak değil, aynı zamanda mahreç ve tecvit kurallarına tam anlamıyla riayet ederek okumaktır.</li><li><strong>Abdest ve Kur&#x27;an Okuma:</strong> Kur&#x27;an-ı Kerim&#x27;e saygı göstermek amacıyla yüzünden okuma çalışmalarına abdestli bir şekilde başlanması tavsiye edilir.</li><li><strong>Grup Çalışmalarında Yardımlaşma:</strong> Hata yapan arkadaşları eleştirmek yerine, yapıcı ve nazik ifadelerle uyarmak öğrenmeyi olumlu yönde destekler.</li><li><strong>Öz Değerlendirmenin Amacı:</strong> Kontrol listeleri ve formlar, öğrencinin kendi eksiklerini fark edip gelecekteki çalışmalarını planlamasını sağlar.</li></ul>"
+    "type": "categoryTable",
+    "title": "📊 Bakara Suresinin 106-134. Ayetleri - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "Bakara 106-134. Ayetler — Kilit Ayetler ve Okuma Kuralları",
+    "description": "Bölümde öne çıkan ayetler, anlamları ve tecvit ipuçları:",
+    "categories": [
+      {
+        "name": "Allah'ın Kudreti (115-120)",
+        "badge": "Tevhit & Hidayet",
+        "color": "emerald",
+        "items": [
+          "115: وَلِلّٰهِ الْمَشْرِقُ وَالْمَغْرِبُ (Doğu da Batı da Allah'ındır)",
+          "117: كُنْ فَيَكُونُ ('Ol!' der, hemen olur)",
+          "120: إِنَّ هُدَى اللّٰهِ هُوَ الْهُدٰى (Doğru yol Allah'ın yoludur)"
+        ]
+      },
+      {
+        "name": "Kâbe & Vasiyet (127-132)",
+        "badge": "Hz. İbrahim & İsmail",
+        "color": "amber",
+        "items": [
+          "127: وَإِذْ يَرْفَعُ إِبْرَاه۪يمُ الْقَوَاعِدَ مِنَ الْبَيْتِ",
+          "Dua: رَبَّنَا تَقَبَّلْ مِنَّا (Rabbimiz kabul et!)",
+          "132: فَلَا تَمُوتُنَّ إِلَّا وَأَنْتُمْ مُسْلِمُونَ"
+        ]
+      },
+      {
+        "name": "Okuma Yöntemi",
+        "badge": "Tertil & Mukabele",
+        "color": "indigo",
+        "items": [
+          "فَثَمَّ: peltek ث + şedde",
+          "إِبْرَاه۪يمُ / إِسْمَاع۪يلُ: Ya meddi + dik âsar",
+          "تَقَبَّلْ: şeddeli ب + cezimli ل"
+        ]
+      }
+    ],
+    "isPublished": true
   },
   {
-    "type": "activityLink",
-    "isPublished": true,
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "unitId": "yDwjSO7M7Ot3msZAAqLc",
-    "topicId": "2p8trwfp4ILtZcaUHV2v"
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Tertil Kur'an ayetlerini kurallarına uygun olarak tane tane okumak demektir.",
+    "scrambledSentence": "Tertil okumak olarak kurallarına demektir. tane uygun tane ayetlerini Kur'an",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Hz. İbrahim ve Hz. İsmail Kâbe'nin duvarlarını yükseltirken Allah'a dua ettiler.",
+    "scrambledSentence": "dua ve yükseltirken İbrahim Kâbe'nin duvarlarını ettiler. Hz. Allah'a İsmail Hz.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Doğu da batı da Allah'ındır nereye dönerseniz Allah'ın rızası oradadır.",
+    "scrambledSentence": "da rızası Allah'ın Doğu Allah'ındır oradadır. da batı nereye dönerseniz",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Bakara 127. ayette Kâbe'nin temellerini yükselten peygamberler Hz. İbrahim ve Hz. İsmail'dir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Tertil üzere okumak Kur'an'ı olabildiğince hızlı ve nefes almadan bitirmek demektir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Bakara 117. ayette geçen 'كُنْ فَيَكُونُ' Allah'ın yaratma kudretini anlatır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdaki ayetlerden hangisi Hz. İbrahim ve Hz. İsmail'in Kâbe inşası sırasındaki duasıdır?",
+    "options": [
+      "رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّم۪يعُ الْعَل۪يمُ",
+      "لَا تَقُولُوا رَاعِنَا",
+      "اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ",
+      "فَصَلِّ لِرَبِّكَ وَانْحَرْ"
+    ],
+    "correctAnswer": "رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّم۪يعُ الْعَل۪يمُ",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "'وَلِلّٰهِ الْمَشْرِقُ وَالْمَغْرِبُ' ifadesindeki 'الْمَشْرِقُ وَالْمَغْرِبُ' kelimelerinin anlamı nedir?",
+    "options": [
+      "Gece ve gündüz",
+      "Doğu ve Batı",
+      "Yaz ve kış",
+      "Yer ve gök"
+    ],
+    "correctAnswer": "Doğu ve Batı",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "'كُنْ فَيَكُونُ' ifadesinde geçen 'كُنْ' (kün) kelimesindeki tecvit/işaret nedir?",
+    "options": [
+      "Cezim (نْ) ve ötre (كُ)",
+      "Medd-i Lazım",
+      "Tenvin",
+      "Şedde"
+    ],
+    "correctAnswer": "Cezim (نْ) ve ötre (كُ)",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kur'an'ı harflerin hakkını vererek tane tane okumaya ___ (اَلتَّرْت۪يلُ) adı verilir.",
+    "options": [
+      "tertil",
+      "hatim",
+      "tenvin",
+      "hizip"
+    ],
+    "correctAnswer": "tertil",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Bakara 115. ayette 'Doğu da Batı da Allah'ındır' ifadesi 'وَلِلّٰهِ الْمَشْرِقُ وَ___' şeklinde geçer.",
+    "options": [
+      "الْمَغْرِبُ (el-mağrib)",
+      "الْبَيْتِ",
+      "السَّم۪يعُ",
+      "الْهُدٰى"
+    ],
+    "correctAnswer": "الْمَغْرِبُ (el-mağrib)",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Bakara 127. ayette Kâbe'nin temellerini yükselten peygamberler Hz. İbrahim ve ___ dir.",
+    "options": [
+      "Hz. İsmail",
+      "Hz. Yusuf",
+      "Hz. Musa",
+      "Hz. Yunus"
+    ],
+    "correctAnswer": "Hz. İsmail",
+    "isPublished": true
   }
 ]

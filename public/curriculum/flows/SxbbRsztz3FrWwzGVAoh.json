@@ -3,17 +3,17 @@
     "type": "hookQuestion",
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "Neden namazda okuduğumuz ezan dili ile Kur'an-ı Kerim'in indirildiği dil aynıdır?",
-    "thoughtStarter": "Kutsal kitabımızın dili ve İslam'ın temel kaynağı hakkındaki ilk düşüncelerinizi arkadaşlarınızla paylaşın.",
+    "question": "Kur'an harflerini tanıyıp harekelerle seslendirdiğinizde bir ayeti ilk kez kendi başınıza okumak nasıl bir duygu uyandırır?",
+    "thoughtStarter": "Eûzü-Besmele (أَعُوذُ بِاللّٰهِ... بِسْمِ اللّٰهِ...), 28 harf ve üç temel harekenin Kur'an okuma yolculuğumuzdaki yerini konuşalım.",
     "isPublished": true
   },
   {
     "type": "objectiveList",
     "title": "🎯 Ünite Öğrenme Hedefleri",
     "items": [
-      "Kur'an-ı Kerim'i öğrenmenin önemini ve okuma adabını kavrayabileceksiniz.",
-      "Kur'an harflerini ve bu harflerin kelime içindeki yazılışlarını açıklayabileceksiniz.",
-      "Harekelerin harfleri okutmadaki rolünü ve üstün harekenin işlevini yorumlayabileceksiniz."
+      "Kur'an-ı Kerim'i öğrenmenin önemini, okuma adabını ve Eûzü-Besmele'nin (أَعُوذُ بِاللّٰهِ... / بِسْمِ اللّٰهِ...) anlamını kavrayabileceksiniz.",
+      "28 Kur'an harfinin isimlerini, Arapça yazılışlarını, başta-ortada-sonda şekillerini ve mahreç özelliklerini ayırt edebileceksiniz.",
+      "Üstün (َ), esre (ِ) ve ötre (ُ) harekeleriyle kelimeleri (كَتَبَ - ketebe, سَمِعَ - semi'a, قُرِئَ - kuri'e) doğru okuyabilecek; Sübhaneke ve Rabbena dualarını anlamlarıyla açıklayabileceksiniz."
     ],
     "isPublished": true
   },
@@ -22,43 +22,43 @@
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Vahiy",
-        "definition": ""
+        "concept": "Kur'an-ı Kerim (الْقُرْاٰنُ الْكَرِيمُ)",
+        "definition": "Son ilahi kitaptır; okumaya Eûzü-Besmele (أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجِيمِ • بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ) ile başlanır."
       },
       {
-        "concept": "Besmele",
-        "definition": ""
+        "concept": "Tertil (تَرْتِيلٌ)",
+        "definition": "Kur'an'ı harflerin hakkını vererek tane tane okumaktır: وَرَتِّلِ الْقُرْاٰنَ تَرْتِيلًا (Ve rettili'l-Kur'âne tertîlâ)."
       },
       {
-        "concept": "İstiğfar",
-        "definition": ""
+        "concept": "Elifba (28 Harf)",
+        "definition": "Sağdan sola okunan Arap alfabesidir: ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن و هـ ي."
       },
       {
-        "concept": "Hareke",
-        "definition": ""
+        "concept": "Mahreç (مَخْرَجٌ)",
+        "definition": "Harflerin ağız ve boğazdaki çıkış yeridir: boğaz (ع ح خ غ أ هـ), dil/diş (ث ذ ظ) ve dudak (ب م و ف)."
       },
       {
-        "concept": "Eûzübesmele",
-        "definition": ""
+        "concept": "Üstün (فَتْحَة / َ)",
+        "definition": "Harfin üzerine konur; ince harfi 'e', kalın harfi 'a' okutur. Örnek: كَتَبَ (ketebe), ضَرَبَ (darabe)."
       },
       {
-        "concept": "Dua",
-        "definition": ""
+        "concept": "Esre (كَسْرَة / ِ)",
+        "definition": "Harfin altına konur; ince harfi 'i', kalın harfi 'ı/i' arası okutur. Örnek: سَمِعَ (semi'a), شَرِبَ (şeribe)."
       },
       {
-        "concept": "İstiaze",
-        "definition": ""
+        "concept": "Ötre (ضَمَّة / ُ)",
+        "definition": "Harfin üzerine konur; ince harfi 'ü', kalın harfi 'u' okutur. Örnek: كُتِبَ (kütibe), قُرِئَ (kuri'e)."
       },
       {
-        "concept": "Kur'an-ı Kerim",
-        "definition": ""
+        "concept": "Sübhaneke & Rabbena",
+        "definition": "سُبْحَانَكَ اللّٰهُمَّ (Sübhânekellâhümme) ve رَبَّنَٓا اٰتِنَا (Rabbenâ âtinâ) namazda okunan temel dualardır."
       }
     ],
     "isPublished": true
   },
   {
     "type": "activityLink",
-    "title": "🎮 Ünite Kelime Avı Etkinliği",
+    "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
     "activityType": "/oyunlar/kelime-avi/oyun",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
@@ -68,80 +68,98 @@
   {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
-    "correctSentence": "Kur'an-ı Kerim İslam'ın temel kaynağıdır ve bilinçli Müslümanlar onu okumayı öğrenir.",
-    "scrambledSentence": "onu İslam'ın bilinçli temel kaynağıdır Kerim öğrenir. Müslümanlar Kur'an-ı okumayı ve",
+    "correctSentence": "Kur'an okumaya Eûzü-Besmele çekerek başlamak ve harfleri mahreçleriyle okumak gerekir.",
+    "scrambledSentence": "mahreçleriyle gerekir. okumak okumaya Kur'an Eûzü-Besmele harfleri çekerek başlamak ve",
     "isPublished": true
   },
   {
     "type": "topicOutline",
-    "title": "1.Kur'an-ı Kerim'i Tanıyorum - Konu Başlıkları",
-    "description": "Bu ünitede yer alan konuların bütüncül akışı:",
+    "title": "1. Ünite: Kur'an-ı Kerim'i Tanıyorum - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
     "items": [
       {
         "number": 1,
-        "title": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı"
+        "title": "1. Kur'an'ın Önemi ve Okuma Adabı (Eûzü-Besmele)"
       },
       {
         "number": 2,
-        "title": "2. Harfler ve Özellikleri"
+        "title": "2. 28 Kur'an Harfi, Yazılışları ve Mahreçleri"
       },
       {
         "number": 3,
-        "title": "3. Harfleri Yazma"
+        "title": "3. Harekelerle Doğru Telaffuz (Üstün, Esre, Ötre)"
       },
       {
         "number": 4,
-        "title": "4. Harfleri Harekelerle Telaffuz Etme"
-      },
-      {
-        "number": 5,
-        "title": "5. Sübhaneke Duası ve Rabbena Duaları ile Anlamları"
+        "title": "4. Namaz Duaları: Sübhaneke ve Rabbena Duaları"
       }
     ],
     "isPublished": true
   },
   {
     "type": "content",
-    "title": "Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "content": "<ul><li><mark>Kur'an-ı Kerim</mark> Yüce Allah tarafından Cebrail (as) aracılığıyla Hz. Muhammed'e (sav) gönderilen ilahi kitaptır.</li><li>Sevgili Peygamberimiz Kur'an okumanın kıyamet gününde okuyucusuna <mark>şefaatçi</mark> olacağını müjdelemiştir.</li><li>Hz. Muhammed 'Sizin en hayırlınız, Kur'an'ı öğrenen ve <mark>öğretendir</mark>' buyurarak teşvikte bulunmuştur.</li></ul>",
+    "title": "1. Kur'an'ın Önemi ve Okuma Adabı (Eûzü-Besmele)",
+    "content": "<ul><li>Kur'an-ı Kerim (الْقُرْاٰنُ الْكَرِيمُ) kelime olarak 'okumak' anlamındaki <mark>كَرَأَ / قَرَأَ</mark> kökünden gelir; ilk inen ayet <mark>اِقْرَأْ بِاسْمِ رَبِّكَ</mark> (İkra' bismi rabbike) şeklindedir.</li><li>Okumaya başlarken <strong>İstiaze</strong> (<mark>أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجِيمِ</mark> — Eûzü billâhi mineş-şeytânir-racîm) ve <strong>Besmele</strong> (<mark>بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ</mark> — Bismillâhir-rahmânir-rahîm) söylenir.</li><li>Abdestli olmak, kıbleye yönelmek ve <mark>وَرَتِّلِ الْقُرْاٰنَ تَرْتِيلًا</mark> emri gereği tane tane (tertil ile) okumak adabındandır.</li></ul>",
     "isPublished": true
   },
   {
     "type": "miniGame",
     "title": "🎮 Değerlendirme & Test Oyunu",
-    "gameTemplate": "penalti",
+    "gameTemplate": "balon",
     "timeLimit": 30,
     "questions": [
       {
-        "id": "gen-q-SxbbRsztz3FrWwzGVAoh-10-1",
-        "question": "Kur'an-ı Kerim kaç sureden oluşur?",
+        "id": "gen-q-SxbbRsztz3FrWwzGVAoh-9-1",
+        "question": "Kur'an okumaya başlarken Allah'a sığınmak için okunan 'أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجِيمِ' ifadesine ne ad verilir?",
         "options": [
-          "Yüz",
-          "Kırk",
-          "Yüz on dört",
-          "Otuz"
-        ],
-        "correctAnswerIndex": 2
-      },
-      {
-        "id": "gen-q-SxbbRsztz3FrWwzGVAoh-10-2",
-        "question": "Kur'an alfabesi toplam kaç harften meydana gelir?",
-        "options": [
-          "Otuz",
-          "Yirmi dokuz",
-          "Yirmi altı",
-          "Yirmi sekiz"
+          "Tespih",
+          "İstiğfar",
+          "Tahmid",
+          "İstiaze (Eûzü)"
         ],
         "correctAnswerIndex": 3
       },
       {
-        "id": "gen-q-SxbbRsztz3FrWwzGVAoh-10-3",
-        "question": "Harflerin üstünde bulunan yatık çizgi şeklindeki harekeye ne ad verilir?",
+        "id": "gen-q-SxbbRsztz3FrWwzGVAoh-9-2",
+        "question": "Aşağıdaki harf gruplarından hangisi kendinden sonraki harfe bitişmeyen 6 harften biridir?",
         "options": [
-          "Üstün",
-          "Esre",
-          "Ötre",
-          "Cezm"
+          "ع غ ف",
+          "ب ت ث",
+          "د ذ ر ز و ا",
+          "ج ح خ"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-SxbbRsztz3FrWwzGVAoh-9-3",
+        "question": "'كَتَبَ' (ketebe) kelimesindeki üç harfin üzerinde hangi hareke bulunmaktadır?",
+        "options": [
+          "Üstün (َ)",
+          "Cezim (ْ)",
+          "Esre (ِ)",
+          "Ötre (ُ)"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-SxbbRsztz3FrWwzGVAoh-9-4",
+        "question": "Peltek olarak üst ön diş uçlarından çıkarılan harfler hangileridir?",
+        "options": [
+          "س ص ز",
+          "ت ط د",
+          "ق ك ل",
+          "ث ذ ظ"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-SxbbRsztz3FrWwzGVAoh-9-5",
+        "question": "Aşağıdaki kelimelerden hangisinde esre (ِ) harekesi bulunmaktadır?",
+        "options": [
+          "سَمِعَ (semi'a)",
+          "كَتَبَ (ketebe)",
+          "ذَهَبَ (zehebe)",
+          "دَرَسَ (derese)"
         ],
         "correctAnswerIndex": 0
       }
@@ -149,239 +167,241 @@
   },
   {
     "type": "content",
-    "title": "Harfler ve Özellikleri",
-    "content": "<ul><li>Kur'an alfabesi <mark>yirmi sekiz</mark> harften meydana gelir ve bu harflerle yazılanlar sağdan sola okunur.</li><li>Lâmelif müstakil bir harf olmayıp, Lâm ve <mark>Elif</mark> harflerinin birleşmesiyle oluşur.</li><li>Harflerin doğru bir şekilde çıkarılması için <mark>telaffuz</mark> kurallarına dikkat edilmelidir.</li></ul>",
+    "title": "2. 28 Kur'an Harfi, Yazılışları ve Mahreçleri",
+    "content": "<ul><li>Kur'an alfabesi 28 harften oluşur ve sağdan sola okunur. Peltek harfler <mark>ث (se), ذ (zel), ظ (zı)</mark>; kalın harfler <mark>خ ص ض ط ظ غ ق</mark> harfleridir.</li><li>Harfler kelimedeki konumuna göre başta, ortada ve sonda şekil alır: Örneğin Bâ <mark>بَـ / ـبَـ / ـب</mark>, Cîm <mark>جَـ / ـجَـ / ـج</mark>, Kâf <mark>كَـ / ـكَـ / ـك</mark>, Hâ <mark>هَـ / ـهَـ / ـه</mark>.</li><li>Kendinden sonraki harfe bitişmeyen 6 harf vardır: <mark>ا ، د ، ذ ، ر ، ز ، و</mark>. Örnek kelime: <mark>دَرَسَ</mark> (derese), <mark>وَرَدَ</mark> (verede).</li></ul>",
     "isPublished": true
   },
   {
     "type": "clozeParagraph",
     "title": "🧩 Paragraf Boşluk Doldurma",
     "description": "Boşluklara uygun kavramları yerleştiriniz:",
-    "paragraphWithBlanks": "Yüce Allah tarafından gönderilen [1] İslam'ın temel kutsal kitabıdır.\nKur'an harflerinin doğru okunmasını sağlayan sesli okuma işaretlerine [2] denir.\nHarfin üstünde bulunan ve ince harfleri e sesiyle okutan harekete [3] adı verilir.",
+    "paragraphWithBlanks": "Kur'an-ı Kerim (الْقُرْاٰنُ الْكَرِيمُ) sağdan sola okunur ve okumaya [1] (أَعُوذُ بِاللّٰهِ... بِسْمِ اللّٰهِ...) çekilerek başlanır.\nHarflerin çıkış yerine [2] denir; ince ve kalın harfler üstün, esre ve ötre harekeleriyle seslendirilir.\nNamazların açılışında okuduğumuz [3] (سُبْحَانَكَ اللّٰهُمَّ...) duasında ise Yüce Allah'ın birliği (tevhit) ve yüceliği dile getirilir.",
     "blanks": [
       {
         "id": "1",
-        "targetWord": "Kur'an-ı Kerim",
-        "hint": "İlahi kitap"
+        "targetWord": "Eûzü-Besmele",
+        "hint": "Okuma başlangıç duası"
       },
       {
         "id": "2",
-        "targetWord": "hareke",
-        "hint": "Okuma işareti"
+        "targetWord": "mahreç",
+        "hint": "Harfin çıkış yeri"
       },
       {
         "id": "3",
-        "targetWord": "üstün",
-        "hint": "Yatık çizgi"
+        "targetWord": "Sübhaneke",
+        "hint": "İftitah tekbiri sonrası dua"
       }
     ],
     "distractors": [
-      "Vahiy",
-      "Esre"
+      "yuvarlak te",
+      "rabbena"
     ]
   },
   {
     "type": "content",
-    "title": "Harfleri Yazma",
-    "content": "<ul><li>Arapçada harflerin yazılışları kelimede bulundukları yere göre başta, ortada ve <mark>sonda</mark> farklılık gösterir.</li><li>Kendinden sonra gelen harflerle birleşmeyen harflerden biri de <mark>Elif</mark> harfidir.</li><li>Kelime sonlarında yer alan yuvarlak te harfi önceki harfe <mark>birleşerek</mark> yazılabilir.</li></ul>",
+    "title": "3. Harekelerle Doğru Telaffuz (Üstün, Esre, Ötre)",
+    "content": "<ul><li><strong>Üstün (َ):</strong> Harfin üstüne konur; ince harfleri 'e', kalın harfleri 'a' okutur. Örnek: <mark>كَتَبَ</mark> (ketebe), <mark>نَظَرَ</mark> (nezara).</li><li><strong>Esre (ِ):</strong> Harfin altına konur; ince harfleri 'i', kalın harfleri 'ı' sesine yakın okutur. Örnek: <mark>عَلِمَ</mark> (alime), <mark>خَشِيَ</mark> (haşiye).</li><li><strong>Ötre (ُ):</strong> Harfin üstüne konur; ince harfe 'ü', kalın harfe 'u' sesi verir. Örnek: <mark>حُسِنَ</mark> (hüsine), <mark>خُلِقَ</mark> (hulika).</li></ul>",
     "isPublished": true
   },
   {
     "type": "content",
-    "title": "Harfleri Harekelerle Telaffuz Etme",
-    "content": "<ul><li>Harflerin ünlü olarak seslendirilmesine yardımcı olan işaretlere <mark>hareke</mark> denir.</li><li>Üstün harfin üstünde bulunan yatık bir çizgi olup ince harfleri <mark>e</mark> sesiyle okutur.</li><li>Üstün harekesi kalın harfleri ise <mark>a</mark> sesi ile okutmayı sağlar.</li></ul>",
+    "title": "4. Namaz Duaları: Sübhaneke ve Rabbena Duaları",
+    "content": "<ul><li><strong>Sübhaneke Duası:</strong> <mark>سُبْحَانَكَ اللّٰهُمَّ وَبِحَمْدِكَ وَتَبَارَكَ اسْمُكَ وَتَعَالٰى جَدُّكَ (وَجَلَّ ثَنَٓاؤُكَ) وَلَٓا إِلٰهَ غَيْرُكَ</mark> — Allah'ı tüm eksikliklerden tenzih eder; parantez içi yalnızca cenaze namazında okunur.</li><li><strong>Rabbena Âtina (Bakara 201):</strong> <mark>رَبَّنَٓا اٰتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْاٰخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ</mark> — Dünya ve ahiret iyiliği istenir.</li><li><strong>Rabbenağfirli (İbrahim 41):</strong> <mark>رَبَّنَا اغْفِرْ ل۪ي وَلِوَالِدَيَّ وَلِلْمُؤْمِن۪ينَ يَوْمَ يَقُومُ الْحِسَابُ</mark> — Hesap günü için af ve bağışlanma duasıdır.</li></ul>",
     "isPublished": true
   },
   {
     "type": "miniGame",
-    "title": "🎮 Ünite Değerlendirme Oyunu",
-    "gameTemplate": "penalti",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "yarisma",
     "timeLimit": 30,
     "questions": [
       {
-        "id": "gen-q-SxbbRsztz3FrWwzGVAoh-14-1",
-        "question": "Kur'an-ı Kerim hangi dilde indirilmiştir?",
+        "id": "gen-q-SxbbRsztz3FrWwzGVAoh-13-1",
+        "question": "Sübhaneke duasında yer alan 'وَجَلَّ ثَنَٓاؤُكَ' (Ve celle senâük) cümlesi hangi namazda eklenir?",
         "options": [
-          "Türkçe",
-          "Farsça",
-          "Arapça",
-          "İngilizce"
-        ],
-        "correctAnswerIndex": 2
-      },
-      {
-        "id": "gen-q-SxbbRsztz3FrWwzGVAoh-14-2",
-        "question": "Aşağıdaki harflerden hangisi kendinden sonra gelen harfle birleşmez?",
-        "options": [
-          "Ba",
-          "Ta",
-          "Mim",
-          "Elif"
+          "Cuma namazında",
+          "Teravih namazında",
+          "Sabah namazında",
+          "Cenaze namazında"
         ],
         "correctAnswerIndex": 3
       },
       {
-        "id": "gen-q-SxbbRsztz3FrWwzGVAoh-14-3",
-        "question": "Üstün harekesi ince harfleri hangi sesle okutur?",
+        "id": "gen-q-SxbbRsztz3FrWwzGVAoh-13-2",
+        "question": "'خُلِقَ' (hulika) kelimesindeki ilk harf olan خ (Hı) üzerindeki ötre nasıl okunur?",
         "options": [
-          "e",
-          "a",
-          "u",
-          "i"
+          "Kalın 'u' sesiyle",
+          "Sakin olarak",
+          "İnce 'i' sesiyle",
+          "İnce 'e' sesiyle"
         ],
         "correctAnswerIndex": 0
       },
       {
-        "id": "gen-q-SxbbRsztz3FrWwzGVAoh-14-4",
-        "question": "Kur'an hangi gece indirilmeye başlanmıştır?",
+        "id": "gen-q-SxbbRsztz3FrWwzGVAoh-13-3",
+        "question": "'رَبَّنَٓا اٰتِنَا فِي الدُّنْيَا حَسَنَةً...' duasında Müslüman Allah'tan ne ister?",
         "options": [
-          "Berat Kandili",
-          "Kadir Gecesi",
-          "Miraç Kandili",
-          "Mevlid Kandili"
+          "Yolculuk kolaylığı",
+          "Hem dünyada hem ahirette iyilik",
+          "Yalnızca uzun ömür",
+          "Sadece mal mülk"
         ],
         "correctAnswerIndex": 1
       },
       {
-        "id": "gen-q-SxbbRsztz3FrWwzGVAoh-14-5",
-        "question": "Kur'an kelimesi hangi Arapça fiilden türemiştir?",
+        "id": "gen-q-SxbbRsztz3FrWwzGVAoh-13-4",
+        "question": "'رَحْمَةٌ' kelimesinin sonundaki 'ة' harfine ne ad verilir?",
         "options": [
-          "Ketebe",
-          "Katabe",
-          "Karae",
-          "Kereme"
+          "Hemze",
+          "Lâm-Elif",
+          "Şedde",
+          "Yuvarlak Te (Tâ-i Merbûta)"
         ],
-        "correctAnswerIndex": 2
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-SxbbRsztz3FrWwzGVAoh-13-5",
+        "question": "'سُبْحَانَكَ اللّٰهُمَّ' ifadesi hangi kavrama örnektir?",
+        "options": [
+          "Tespih (Allah'ı yüceltme)",
+          "Mahreç",
+          "Tenvin",
+          "Kıraat"
+        ],
+        "correctAnswerIndex": 0
       }
     ]
   },
   {
     "type": "flashcard",
-    "title": "🃏 1.Kur'an-ı Kerim'i Tanıyorum – Kavram Kartları",
+    "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Vahiy",
-        "definition": "Yüce Allah'ın emir ve yasaklarını melek aracılığıyla peygamberlerine bildirmesidir."
+        "term": "أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+        "definition": "Eûzü billâhi mineş-şeytânir-racîm — Kovulmuş şeytandan Allah'a sığınırım (İstiaze)."
       },
       {
-        "term": "Besmele",
-        "definition": "'Esirgeyen ve bağışlayan Allah'ın adıyla' anlamına gelen 'Bismillahirrahmanirrahim' sözüdür."
+        "term": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ",
+        "definition": "Bismillâhir-rahmânir-rahîm — Rahmân ve Rahîm olan Allah'ın adıyla (Besmele)."
       },
       {
-        "term": "İstiğfar",
-        "definition": "İşlenen günah ve hatalardan dolayı Yüce Allah'tan bağışlanma dilemek ve af istemektir."
+        "term": "ث - ذ - ظ (Peltek Harfler)",
+        "definition": "Se, Zel, Zı — Örnekler: ثَابِتٌ (sâbitün), ذَهَبَ (zehebe), ظَلَمَ (zaleme)."
       },
       {
-        "term": "Hareke",
-        "definition": "Harflerin doğru okunmasını sağlayan üstün, esre ve ötre gibi sesli okuma işaretleridir."
+        "term": "ا - د - ذ - ر - ز - و",
+        "definition": "Kendinden sonraki harfe bitişmeyen 6 harf — Örnek: دَرَسَ (derese), وَرَدَ (verede)."
       },
       {
-        "term": "Eûzübesmele",
-        "definition": "İslam'ın kutsal kitabını okumaya başlarken sırasıyla şeytandan Allah'a sığınma ve Allah'ın adıyla başlama cümlelerinin birlikte söylenmesidir."
+        "term": "كَتَبَ / ضَرَبَ (Üstün - َ)",
+        "definition": "Ketebe / Darabe — İnce harfi 'e', kalın harfi 'a' okutan üstün harekesi örnekleri."
       },
       {
-        "term": "Dua",
-        "definition": "İnsanın bütün benliğiyle Yüce Allah'a yönelerek isteklerini, arzularını ve şükranlarını O'na iletmesidir."
+        "term": "سَمِعَ / قُرِئَ (Esre & Ötre)",
+        "definition": "Semi'a (esre: i) / Kuri'e (ötre: u-ü ve esre: i) hareke örnekleri."
       },
       {
-        "term": "İstiaze",
-        "definition": "Her türlü kötülükten ve zarardan Yüce Allah'a sığınıp yalnızca O'ndan yardım istemektir."
+        "term": "سُبْحَانَكَ اللّٰهُمَّ وَبِحَمْدِكَ...",
+        "definition": "Sübhânekellâhümme ve bihamdik — Allah'ı tenzih ve tevhit içeren açılış duası."
       },
       {
-        "term": "Kur'an-ı Kerim",
-        "definition": "Yüce Allah tarafından gönderilen ve günümüze kadar hiç değişmeden gelen ilahi kitaptır."
+        "term": "رَبَّنَٓا اٰتِنَا / رَبَّنَا اغْفِرْ ل۪ي",
+        "definition": "Rabbenâ Âtina & Rabbenağfirli — Dünya-ahiret iyiliği ve bağışlanma duaları."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vahiy\"",
-        "scrambledWord": "AVYHİ",
-        "correctAnswer": "Vahiy"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ): \"BESMELE\"",
+        "scrambledWord": "BLSEEEM",
+        "correctAnswer": "BESMELE"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Besmele\"",
-        "scrambledWord": "ESMEELB",
-        "correctAnswer": "Besmele"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (تَرْتِيلٌ - Tane tane okuma): \"TERTİL\"",
+        "scrambledWord": "RTİLTE",
+        "correctAnswer": "TERTİL"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İstiğfar\"",
-        "scrambledWord": "İĞİATSRF",
-        "correctAnswer": "İstiğfar"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Harfin çıkış yeri): \"MAHREÇ\"",
+        "scrambledWord": "MRAÇEH",
+        "correctAnswer": "MAHREÇ"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hareke\"",
-        "scrambledWord": "KREEAH",
-        "correctAnswer": "Hareke"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (ث - ذ - ظ): \"PELTEK\"",
+        "scrambledWord": "LPTEEK",
+        "correctAnswer": "PELTEK"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Eûzübesmele\"",
-        "scrambledWord": "ÛÜEMEELBZES",
-        "correctAnswer": "Eûzübesmele"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (فَتْحَة / َ): \"ÜSTÜN\"",
+        "scrambledWord": "TÜÜNS",
+        "correctAnswer": "ÜSTÜN"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dua\"",
-        "scrambledWord": "DAU",
-        "correctAnswer": "Dua"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (كَسْرَة / ِ): \"ESRE\"",
+        "scrambledWord": "EERS",
+        "correctAnswer": "ESRE"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İstiaze\"",
-        "scrambledWord": "SEİZTAİ",
-        "correctAnswer": "İstiaze"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (ضَمَّة / ُ): \"ÖTRE\"",
+        "scrambledWord": "EÖTR",
+        "correctAnswer": "ÖTRE"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kur'an-ı Kerim\"",
-        "scrambledWord": "'AUNKI-R EİKMR",
-        "correctAnswer": "Kur'an-ı Kerim"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (سُبْحَانَكَ اللّٰهُمَّ): \"SÜBHANEKE\"",
+        "scrambledWord": "SABKHNÜEE",
+        "correctAnswer": "SÜBHANEKE"
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "notebookNote",
-    "title": "✏️ Ünite Özeti: Defterimize Yazalım",
-    "noteTitle": "1.Kur'an-ı Kerim'i Tanıyorum - Önemli Ders Notları & Anahtar Kavramlar",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1. Ünite: Kur'an-ı Kerim'i Tanıyorum - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "Kur'an-ı Kerim yaklaşık 23 yılda inmiş ve hiç değişmeden günümüze gelmiştir.",
-      "Kur'an alfabesi 28 harften oluşur ve yazısı sağdan sola doğrudur.",
-      "Elif, dal, zel, ra, ze ve vav harfleri kendinden sonraki harfle birleşmez.",
-      "Harflerin doğru okunmasını sağlayan işaretlere hareke adı verilir.",
-      "Üstün, harfin üzerinde yer alır ve ince harfleri 'e', kalın harfleri 'a' okutur."
+      "Kur'an okumaya başlarken أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجِيمِ (Eûzü) ve بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ (Besmele) söylenir.",
+      "Kur'an alfabesinde 28 harf vardır; ا د ذ ر ز و harfleri kendinden sonraki harfle bitişmez.",
+      "Peltek harfler ث ذ ظ; kalın harfler ise خ ص ض ط ظ غ ق harfleridir.",
+      "Üstün (َ) inceye 'e' kalına 'a' (كَتَبَ / ضَرَبَ), Esre (ِ) inceye 'i' kalına 'ı' (سَمِعَ), Ötre (ُ) inceye 'ü' kalına 'u' (حُسِنَ / خُلِقَ) sesi verir.",
+      "Cenaze namazında Sübhaneke okunurken وَجَلَّ ثَنَٓاؤُكَ (ve celle senâük) cümlesi eklenir; vakit namazlarının sonunda ise Rabbena Âtina ve Rabbenağfirli okunur."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Vahiy",
-        "definition": "Yüce Allah'ın emir ve yasaklarını melek aracılığıyla peygamberlerine bildirmesidir."
+        "concept": "Kur'an-ı Kerim (الْقُرْاٰنُ الْكَرِيمُ)",
+        "definition": "Son ilahi kitaptır; okumaya Eûzü-Besmele (أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجِيمِ • بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ) ile başlanır."
       },
       {
-        "concept": "Besmele",
-        "definition": "'Esirgeyen ve bağışlayan Allah'ın adıyla' anlamına gelen 'Bismillahirrahmanirrahim' sözüdür."
+        "concept": "Tertil (تَرْتِيلٌ)",
+        "definition": "Kur'an'ı harflerin hakkını vererek tane tane okumaktır: وَرَتِّلِ الْقُرْاٰنَ تَرْتِيلًا (Ve rettili'l-Kur'âne tertîlâ)."
       },
       {
-        "concept": "İstiğfar",
-        "definition": "İşlenen günah ve hatalardan dolayı Yüce Allah'tan bağışlanma dilemek ve af istemektir."
+        "concept": "Elifba (28 Harf)",
+        "definition": "Sağdan sola okunan Arap alfabesidir: ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن و هـ ي."
       },
       {
-        "concept": "Hareke",
-        "definition": "Harflerin doğru okunmasını sağlayan üstün, esre ve ötre gibi sesli okuma işaretleridir."
+        "concept": "Mahreç (مَخْرَجٌ)",
+        "definition": "Harflerin ağız ve boğazdaki çıkış yeridir: boğaz (ع ح خ غ أ هـ), dil/diş (ث ذ ظ) ve dudak (ب م و ف)."
       },
       {
-        "concept": "Eûzübesmele",
-        "definition": "İslam'ın kutsal kitabını okumaya başlarken sırasıyla şeytandan Allah'a sığınma ve Allah'ın adıyla başlama cümlelerinin birlikte söylenmesidir."
+        "concept": "Üstün (فَتْحَة / َ)",
+        "definition": "Harfin üzerine konur; ince harfi 'e', kalın harfi 'a' okutur. Örnek: كَتَبَ (ketebe), ضَرَبَ (darabe)."
       },
       {
-        "concept": "Dua",
-        "definition": "İnsanın bütün benliğiyle Yüce Allah'a yönelerek isteklerini, arzularını ve şükranlarını O'na iletmesidir."
+        "concept": "Esre (كَسْرَة / ِ)",
+        "definition": "Harfin altına konur; ince harfi 'i', kalın harfi 'ı/i' arası okutur. Örnek: سَمِعَ (semi'a), شَرِبَ (şeribe)."
       },
       {
-        "concept": "İstiaze",
-        "definition": "Her türlü kötülükten ve zarardan Yüce Allah'a sığınıp yalnızca O'ndan yardım istemektir."
+        "concept": "Ötre (ضَمَّة / ُ)",
+        "definition": "Harfin üzerine konur; ince harfi 'ü', kalın harfi 'u' okutur. Örnek: كُتِبَ (kütibe), قُرِئَ (kuri'e)."
       },
       {
-        "concept": "Kur'an-ı Kerim",
-        "definition": "Yüce Allah tarafından gönderilen ve günümüze kadar hiç değişmeden gelen ilahi kitaptır."
+        "concept": "Sübhaneke & Rabbena",
+        "definition": "سُبْحَانَكَ اللّٰهُمَّ (Sübhânekellâhümme) ve رَبَّنَٓا اٰتِنَا (Rabbenâ âtinâ) namazda okunan temel dualardır."
       }
     ],
     "suggestedMinutes": 5,
@@ -389,38 +409,38 @@
   },
   {
     "type": "categoryTable",
-    "title": "📊 1.Kur'an-ı Kerim'i Tanıyorum Anlam Haritası",
-    "tableTitle": "Temel Boyutlar ve Örnekler",
-    "description": "Kur'an-ı Kerim, harfler ve okuma kuralları hakkındaki temel kavram grupları:",
+    "title": "📊 Ünite: Kur'an-ı Kerim'i Tanıyorum - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "1. Ünite Arapça Harfler, Harekeler ve Dualar Özeti",
+    "description": "Harf grupları, harekeli kelime örnekleri ve temel namaz duaları:",
     "categories": [
       {
-        "name": "Temel Kavramlar",
-        "badge": "Bilgi",
+        "name": "Harf Özellikleri",
+        "badge": "28 Harf",
         "color": "emerald",
         "items": [
-          "Vahiy",
-          "Kur'an-ı Kerim",
-          "Besmele"
+          "Peltek: ث ذ ظ (ثَبَتَ - ذَكَرَ - ظَهَرَ)",
+          "Kalın: خ ص ض ط ظ غ ق",
+          "Bitişmeyenler: ا د ذ ر ز و (دَرَسَ)"
         ]
       },
       {
-        "name": "Yazı ve Okuma",
-        "badge": "Kural",
+        "name": "Harekeler (َ ِ ُ)",
+        "badge": "Telaffuz",
         "color": "amber",
         "items": [
-          "Hareke",
-          "Üstün",
-          "Baştan Sonda Yazılış"
+          "Üstün (َ): كَتَبَ (ketebe) • ضَرَبَ (darabe)",
+          "Esre (ِ): سَمِعَ (semi'a) • شَرِبَ (şeribe)",
+          "Ötre (ُ): كُتِبَ (kütibe) • قُرِئَ (kuri'e)"
         ]
       },
       {
-        "name": "Okuma Adabı",
-        "badge": "Değer",
+        "name": "Dualar",
+        "badge": "Arapça & Okunuş",
         "color": "indigo",
         "items": [
-          "İstiaze",
-          "İstiğfar",
-          "Dua"
+          "سُبْحَانَكَ اللّٰهُمَّ (Sübhânekellâhümme)",
+          "رَبَّنَٓا اٰتِنَا فِي الدُّنْيَا حَسَنَةً (Rabbenâ âtinâ...)",
+          "رَبَّنَا اغْفِرْ ل۪ي وَلِوَالِدَيَّ (Rabbenağfirlî...)"
         ]
       }
     ],
@@ -429,121 +449,121 @@
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Kur'an-ı Kerim İslam'ın temel kaynağıdır.",
-    "scrambledSentence": "Kerim Kur'an-ı temel kaynağıdır. İslam'ın",
+    "correctSentence": "Kur'an-ı Kerim harfleri sağdan sola doğru yazılır ve okunur.",
+    "scrambledSentence": "Kur'an-ı okunur. ve doğru yazılır sola Kerim sağdan harfleri",
     "isPublished": true
   },
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "Kur'an alfabesi yirmi sekiz harftendir.",
-    "scrambledSentence": "harftendir. sekiz Kur'an alfabesi yirmi",
+    "correctSentence": "Üstün ince harfleri e kalın harfleri ise a sesiyle okutur.",
+    "scrambledSentence": "harfleri a okutur. ince harfleri kalın ise Üstün sesiyle e",
     "isPublished": true
   },
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 3",
-    "correctSentence": "Üstün harfleri seslendirmeye yarar.",
-    "scrambledSentence": "Üstün seslendirmeye yarar. harfleri",
+    "correctSentence": "Rabbena duaları namazların son oturuşunda Tahiyyat ve Salli-Barik'ten sonra okunur.",
+    "scrambledSentence": "son oturuşunda namazların ve duaları Salli-Barik'ten sonra Rabbena okunur. Tahiyyat",
     "isPublished": true
   },
   {
     "type": "tf",
     "title": "❓ Doğru / Yanlış 1",
-    "statement": "Kur'an-ı Kerim Fâtiha suresi ile başlayıp Nâs suresiyle biter.",
-    "isTrue": true,
-    "isPublished": true
-  },
-  {
-    "type": "tf",
-    "title": "❓ Doğru / Yanlış 2",
-    "statement": "Kur'an harfleri soldan sağa doğru yazılır ve okunur.",
+    "statement": "Kur'an alfabesindeki ا، د، ذ، ر، ز، و harfleri kendinden sonraki harfe bitişir.",
     "isTrue": false,
     "isPublished": true
   },
   {
     "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "كَتَبَ (ketebe) kelimesindeki tüm harfler üstün (َ) harekesi almıştır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
     "title": "❓ Doğru / Yanlış 3",
-    "statement": "Üstün harekesi ince harfleri 'e' sesiyle okutur.",
+    "statement": "Sübhaneke duasındaki 'وَجَلَّ ثَنَٓاؤُكَ' (ve celle senâük) cümlesi yalnızca cenaze namazında okunur.",
     "isTrue": true,
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 1",
-    "question": "Aşağıdakilerden hangisi Kur'an-ı Kerim'in özelliklerinden biri değildir?",
+    "question": "Aşağıdaki Arapça kelimelerden hangisinde üç harfin üçü de esre/üstün/ötre karışık olarak 'kuri'e' şeklinde okunur?",
     "options": [
-      "Değişmeden günümüze gelmiştir",
-      "Soldan sağa okunur",
-      "İslam'ın temel kaynağıdır",
-      "Vahiy yoluyla indirilmiştir"
+      "كَتَبَ",
+      "قُرِئَ",
+      "دَرَسَ",
+      "ذَهَبَ"
     ],
-    "correctAnswer": "Soldan sağa okunur",
+    "correctAnswer": "قُرِئَ",
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 2",
-    "question": "Aşağıdaki harflerden hangisi kelime başında, ortasında ve sonunda farklı şekillerde yazılır?",
+    "question": "Aşağıdaki cümlelerden hangisi Sübhaneke duasının başlangıcıdır?",
     "options": [
-      "Elif",
-      "Dal",
-      "Ba",
-      "Vav"
+      "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ",
+      "اَلتَّحِيَّاتُ لِلّٰهِ",
+      "سُبْحَانَكَ اللّٰهُمَّ وَبِحَمْدِكَ",
+      "رَبَّنَٓا اٰتِنَا فِي الدُّنْيَا حَسَنَةً"
     ],
-    "correctAnswer": "Ba",
+    "correctAnswer": "سُبْحَانَكَ اللّٰهُمَّ وَبِحَمْدِكَ",
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 3",
-    "question": "Harflerin doğru okunmasını sağlayan üstün, esre ve ötre işaretlerine ne denir?",
+    "question": "Aşağıdaki harflerden hangisi hem kalın hem de peltek bir harftir?",
     "options": [
-      "Vahiy",
-      "Besmele",
-      "Dua",
-      "Hareke"
+      "ذ",
+      "ث",
+      "ض",
+      "ظ"
     ],
-    "correctAnswer": "Hareke",
+    "correctAnswer": "ظ",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Kur'an-ı Kerim Yüce Allah tarafından Cebrail aracılığıyla Hz. Muhammed'e gönderilen bir ___ kitaptır.",
+    "sentenceWithBlank": "Kur'an okumaya başlarken 'بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ' yani ___ çekilir.",
     "options": [
-      "ilahi",
-      "hikaye",
-      "şiir",
-      "tarih"
+      "Besmele",
+      "Tespih",
+      "Tekbir",
+      "İstiğfar"
     ],
-    "correctAnswer": "ilahi",
+    "correctAnswer": "Besmele",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Kur'an harfleri sağdan ___ doğru yazılır ve okunur.",
+    "sentenceWithBlank": "Harflerin altına konulan ve 'i / ı' sesi veren harekeye ___ denir.",
     "options": [
-      "sağa",
-      "sola",
-      "yukarı",
-      "aşağı"
+      "üstün",
+      "esre",
+      "ötre",
+      "cezim"
     ],
-    "correctAnswer": "sola",
+    "correctAnswer": "esre",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 3",
-    "sentenceWithBlank": "Harfin üstünde bulunan yatık çizgi şeklindeki harekede adı ___ harfidir.",
+    "sentenceWithBlank": "رَبَّنَا اغْفِرْ ل۪ي duası Müslümanların Allah'tan af ve bağışlanma (___) dilediği duadır.",
     "options": [
-      "esre",
-      "ötre",
-      "üstün",
-      "cezm"
+      "istiğfar",
+      "şedde",
+      "tenvin",
+      "med"
     ],
-    "correctAnswer": "üstün",
+    "correctAnswer": "istiğfar",
     "isPublished": true
   }
 ]

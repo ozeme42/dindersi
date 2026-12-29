@@ -1,306 +1,537 @@
 [
   {
     "type": "hookQuestion",
-    "isPublished": true,
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "Aynı harfi farklı seslerle çıkarmak kelimenin anlamını nasıl etkiler?",
-    "thoughtStarter": "Peltek harflerin dilimizde bulunmamasının okumaya etkisini tartışın."
+    "question": "أَثَرَ (eser / iz) ile أَسَرَ (esir aldı) veya زَكَرَ ile ذَكَرَ (zikretti) arasındaki anlam farkını yalnızca dilimizin ucu mu belirler?",
+    "thoughtStarter": "Peltek harfler ث (Se), ذ (Zel) ve ظ (Zı) harflerinin mahreçlerini, keskin kardeşlerinden farkını ve Arapça kelime örneklerini inceleyelim.",
+    "isPublished": true
   },
   {
     "type": "objectiveList",
-    "isPublished": true,
     "title": "🎯 Öğrenme Hedefleri",
     "items": [
-      "1. Mahreç ve Peltek Harfler konusunu açıklayabileceksiniz.",
-      "2. Peltek Harflerin Telaffuzu konusunu açıklayabileceksiniz.",
-      "3. Peltek Harflerin Özellikleri konusunu açıklayabileceksiniz.",
-      "Konuyla ilgili temel kavramları ve kuralları günlük Kur'an okumamıza uygulayabileceksiniz."
-    ]
+      "Mahreç (مَخْرَجٌ) bilincini kavrayarak üç peltek harf olan ث (Se), ذ (Zel) ve ظ (Zı) harflerini tanıyabileceksiniz.",
+      "Peltek harfleri keskin sesli benzerlerinden (ث vs س • ذ vs ز • ظ vs ز/ض) ayırarak telaffuz edebileceksiniz.",
+      "Peltek harf geçen Kur'an kelimelerini (ثُمَّ, كَث۪يرًا, ذٰلِكَ, عَذَابٌ, ظَلَمُوا, عَظ۪يمٌ) hatasız okuyabileceksiniz."
+    ],
+    "isPublished": true
   },
   {
     "type": "conceptExplanation",
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Mahreç",
-        "definition": "Kur'an harflerinin seslendirildiği, ağız ve boğaz içinde oluştukları ve çıkış yaptıkları özel yer veya bölge."
+        "concept": "Peltek Mahreç (اَللِّثَوِيَّةُ)",
+        "definition": "Dil ucunun üst ön dişlerin kesici ucuna hafifçe dokunmasıyla sesin çıktığı bölgedir (ث ذ ظ)."
       },
       {
-        "concept": "Peltek Harfler",
-        "definition": "Dil ucunun üst ön dişlerin uçlarına değdirilmesiyle çıkarılan, Türkçede tam karşılığı bulunmayan üç özel harfe verilen genel ad."
+        "concept": "ث (Se — İnce Peltek)",
+        "definition": "İnce ve peltek 's' sesi verir: ثُمَّ (sümme), ثَبَتَ (sebete), كَث۪يرًا (kesîran), ثَلَاثَةٌ (selâsetün)."
       },
       {
-        "concept": "Hareke",
-        "definition": "Kur'an harflerinin sesli okunmasını sağlayan üstün, esre ve ötre gibi işaretlerdir."
+        "concept": "ذ (Zel — İnce Peltek)",
+        "definition": "İnce ve peltek 'z' sesi verir: ذٰلِكَ (zâlike), ذَكَرَ (zekera), عَذَابٌ (azâbün), اَلَّذ۪ينَ (ellezîne)."
       },
       {
-        "concept": "Tecvid",
-        "definition": "Kur'an-ı Kerim'i harflerin mahreçlerine ve kurallarına uygun olarak güzel, doğru ve hatasız bir şekilde okuma ilmi ve uygulaması."
+        "concept": "ظ (Zı — Kalın Peltek)",
+        "definition": "Hem kalın hem peltek 'z' sesi verir: ظَلَمُوا (zalemû), عَظ۪يمٌ (azîmün), نَظَرَ (nezara), حَفِظَ (hafiza)."
+      },
+      {
+        "concept": "ث vs س (Peltek Se / Keskin Sin)",
+        "definition": "ثَلَبَ (kınadı) / سَلَبَ (aldı) — Peltek ث keskin س gibi ıslıklı okunmamalıdır!"
+      },
+      {
+        "concept": "ذ vs ز (Peltek Zel / Keskin Ze)",
+        "definition": "ذَكَرَ (zikretti - peltek) / زَكَرِيَّا (Zekeriya - keskin) — Farklı mahreçlerden çıkar."
+      },
+      {
+        "concept": "ظ vs ض / ز (Kalın Peltek Zı)",
+        "definition": "ظَلَّ (oldu/gölge - peltek) ile ضَلَّ (saptı - yan azı dişi) farklı mahreçlere sahiptir."
+      },
+      {
+        "concept": "Tek Kalın Peltek Harf (ظ)",
+        "definition": "Üç peltek harften ث ve ذ ince, yalnızca ظ (Zı) kalın harftir: ظُلُمَاتٌ (zulümâtün)."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "activityLink",
-    "isPublished": true,
     "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
     "activityType": "/oyunlar/kelime-avi/oyun",
     "courseId": "jNuWVWjo3Mq4RegZIVVH",
     "unitId": "waqliNVrLS4mJP6QVbBS",
-    "topicId": "Lo5XBOdDV8gW1cIZh9GU"
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Peltek harfler olan se zel ve zı dil ucu üst ön dişlere değdirilerek okunur.",
+    "scrambledSentence": "ön değdirilerek zı se üst ucu zel olan dil dişlere okunur. harfler ve Peltek",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. Peltek Harfler - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Mahreç ve Üç Peltek Harf (ث - ذ - ظ)"
+      },
+      {
+        "number": 2,
+        "title": "2. ث (Se) ve ذ (Zel) Harflerinin Telaffuzu ve Örnekleri"
+      },
+      {
+        "number": 3,
+        "title": "3. ظ (Zı) Harfi ve Keskin Harflerle Karşılaştırma"
+      }
+    ],
+    "isPublished": true
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "1. Mahreç ve Peltek Harfler",
-    "content": "<ul><li><strong>Mahreç:</strong> Kur&#x27;an harflerinin seslendirildiği, ağız ve boğaz içinde çıktığı yere mahreç denir.</li><li><strong>Peltek Harfler:</strong> ث (se), ذ (zel) ve ظ (za) harfleri dil (diş-damak) mahrecinden çıkarılan peltek harflerdir.</li></ul>"
+    "title": "1. Mahreç ve Üç Peltek Harf (ث - ذ - ظ)",
+    "content": "<ul><li>Dil ucunun üst ön dişlerin kesici ucuna hafifçe dokunmasıyla çıkan üç harf vardır: <mark>ث (Se)</mark>, <mark>ذ (Zel)</mark> ve <mark>ظ (Zı)</mark>.</li><li>Türkçede peltek sesler bulunmadığı için Kur'an okurken bu harfleri ıslıklı/keskin 's' (<mark>س</mark>) veya 'z' (<mark>ز</mark>) sesine çevirmeden dil ucuyla yumuşak okumak gerekir.</li><li>Bu üç harften <mark>ث</mark> ve <mark>ذ</mark> <strong>ince</strong>, <mark>ظ</mark> ise hem peltek hem de <strong>kalın</strong> okunur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "balon",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-Lo5XBOdDV8gW1cIZh9GU-9-1",
+        "question": "Aşağıdaki Arapça harf gruplarından hangisi dil-diş ucundan çıkarılan PELTEK harflerdir?",
+        "options": [
+          "ت - د - ط",
+          "ث - ذ - ظ",
+          "س - ش - ص",
+          "ز - ص - ض"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-Lo5XBOdDV8gW1cIZh9GU-9-2",
+        "question": "'أَعُوذُ' (eûzü) ve 'ذٰلِكَ' (zâlike) kelimelerindeki peltek harf hangisidir?",
+        "options": [
+          "ذ (Zel)",
+          "ظ (Zı)",
+          "ز (Zey)",
+          "ث (Se)"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-Lo5XBOdDV8gW1cIZh9GU-9-3",
+        "question": "Üç peltek harften hangisi hem peltek hem de KALIN olarak seslendirilir?",
+        "options": [
+          "Hepsi kalındır",
+          "ث (Se)",
+          "ذ (Zel)",
+          "ظ (Zı)"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-Lo5XBOdDV8gW1cIZh9GU-9-4",
+        "question": "Aşağıdaki kelimelerin hangisinde peltek ث (Se) harfi bulunmaktadır?",
+        "options": [
+          "كَث۪يرًا (kesîran)",
+          "سَمِعَ",
+          "صَبَرَ",
+          "زَرَعَ"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "2. Peltek Harflerin Telaffuzu",
-    "content": "<ul><li><strong>Dil Ucu:</strong> Doğru telaffuz için dil ucu üst ön dişlerin uçlarına hafifçe değdirilir.</li><li><strong>Türkçede Karşılığı:</strong> Türkçede peltek sesler bulunmadığı için bu harflerin seslendirilmesine özel bir özen gösterilmelidir.</li></ul>"
+    "title": "2. ث (Se) ve ذ (Zel) Harflerinin Telaffuzu ve Örnekleri",
+    "content": "<ul><li><strong>ث (Se - İnce Peltek):</strong> <mark>ثَ ثِ ثُ</mark> — Örnek kelimeler: <mark>ثُمَّ</mark> (sümme — sonra), <mark>كَث۪يرًا</mark> (kesîran — çokça), <mark>مَثَلُ</mark> (meselü — misali), <mark>كَوْثَرَ</mark> (kevser), <mark>حَد۪يثٌ</mark> (hadîsün).</li><li><strong>ذ (Zel - İnce Peltek):</strong> <mark>ذَ ذِ ذُ</mark> — Örnek kelimeler: <mark>ذٰلِكَ</mark> (zâlike — şu), <mark>ذَكَرَ</mark> (zekera — andı), <mark>عَذَابٌ</mark> (azâbün — azap), <mark>إِذَا</mark> (izâ — -dığı zaman), <mark>أَعُوذُ</mark> (eûzü — sığınırım).</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Kur'an alfabesinde dil ucunun üst ön diş ucuna değmesiyle okunan üç [1] harf vardır: ث، ذ ve ظ.\nBu harflerden ث (ör. ثُمَّ - sümme) ve ذ (ör. ذٰلِكَ - zâlike) [2] sesli iken, ظ (ör. عَظ۪يمٌ - azîmün) harfi hem peltek hem de [3] okunur.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "peltek",
+        "hint": "Yumuşak diş ucu harfleri"
+      },
+      {
+        "id": "2",
+        "targetWord": "ince",
+        "hint": "Kalın olmayan"
+      },
+      {
+        "id": "3",
+        "targetWord": "kalın",
+        "hint": "Ağız dolusu ses"
+      }
+    ],
+    "distractors": [
+      "keskin",
+      "boğaz"
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "3. Peltek Harflerin Özellikleri",
-    "content": "<ul><li><strong>İnce ve Yumuşak Peltekler:</strong> ث (se) ve ذ (zel) harfleri ince ve yumuşak seslidir.</li><li><strong>Kalın ve Kuvvetli Peltek:</strong> ظ (za) harfi kalın ve kuvvetli bir sese sahiptir.</li><li><strong>Anlamın Korunması:</strong> Harfi yanlış mahreçten çıkarmak kelimenin anlamını değiştirebilir.</li></ul>"
+    "title": "3. ظ (Zı) Harfi ve Keskin Harflerle Karşılaştırma",
+    "content": "<ul><li><strong>ظ (Zı - Kalın Peltek):</strong> Dil ucu diş ucuna değerken dilin arka kısmı yukarı kalkar ve ses kalınlaşır: <mark>ظَلَمُوا</mark> (zalemû), <mark>عَظ۪يمٌ</mark> (azîmün), <mark>ظُلُمَاتٌ</mark> (zulümâtün), <mark>حَفِظَ</mark> (hafiza), <mark>انْظُرْنَا</mark> (unzurnâ).</li><li><strong>Keskin-Peltek Ayrımı:</strong> <mark>سَمِعَ</mark> (keskin s) ≠ <mark>ثَبَتَ</mark> (peltek ث); <mark>زَرَعَ</mark> (keskin z) ≠ <mark>ذَهَبَ</mark> (peltek ذ); <mark>ضَرَبَ</mark> (kalın dâd) ≠ <mark>ظَهَرَ</mark> (kalın peltek ظ).</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "yarisma",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-Lo5XBOdDV8gW1cIZh9GU-13-1",
+        "question": "'عَظ۪يمٌ' (azîmün) ve 'ظُلُمَاتٌ' (zulümâtün) kelimelerindeki ortak harf hangisidir?",
+        "options": [
+          "ث (Se)",
+          "ض (Dad)",
+          "ظ (Zı)",
+          "ذ (Zel)"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-Lo5XBOdDV8gW1cIZh9GU-13-2",
+        "question": "Kur'an okurken peltek ذ (Zel) harfini keskin ز (Zey) gibi okumamak için dil nereye temas etmelidir?",
+        "options": [
+          "Üst ön dişlerin kesici ucuna",
+          "Boğazın ortasına",
+          "Üst damağın en arkasına",
+          "Alt dudağa"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-Lo5XBOdDV8gW1cIZh9GU-13-3",
+        "question": "Aşağıdaki kelime çiftlerinden hangisi sırasıyla (İnce Peltek ث) ve (İnce Peltek ذ) içerir?",
+        "options": [
+          "صَبَرَ - طَلَبَ",
+          "ظَلَمَ - سَمِعَ",
+          "ضَرَبَ - زَرَعَ",
+          "ثُمَّ - ذَكَرَ"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-Lo5XBOdDV8gW1cIZh9GU-13-4",
+        "question": "'اَلْكَوْثَرَ' (el-kevser) kelimesindeki peltek harf hangisidir?",
+        "options": [
+          "و",
+          "ر",
+          "ث (Se)",
+          "ك"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
   },
   {
     "type": "flashcard",
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Mahreç",
-        "definition": "Kur'an harflerinin seslendirildiği, ağız ve boğaz içinde oluştukları ve çıkış yaptıkları özel yer veya bölge."
+        "term": "ث : ثُمَّ / كَث۪يرًا / اَلْكَوْثَرَ",
+        "definition": "Sümme / Kesîran / El-kevser — İnce ve peltek 's' sesi verir."
       },
       {
-        "term": "Peltek Harfler",
-        "definition": "Dil ucunun üst ön dişlerin uçlarına değdirilmesiyle çıkarılan, Türkçede tam karşılığı bulunmayan üç özel harfe verilen genel ad."
+        "term": "ذ : ذٰلِكَ / أَعُوذُ / عَذَابٌ",
+        "definition": "Zâlike / Eûzü / Azâbün — İnce ve peltek 'z' sesi verir."
       },
       {
-        "term": "Hareke",
-        "definition": "Kur'an harflerinin sesli okunmasını sağlayan üstün, esre ve ötre gibi işaretlerdir."
+        "term": "ظ : ظَلَمُوا / عَظ۪يمٌ / حَفِظَ",
+        "definition": "Zalemû / Azîmün / Hafiza — Hem kalın hem peltek 'z' sesi verir."
       },
       {
-        "term": "Tecvid",
-        "definition": "Kur'an-ı Kerim'i harflerin mahreçlerine ve kurallarına uygun olarak güzel, doğru ve hatasız bir şekilde okuma ilmi ve uygulaması."
+        "term": "ث vs س (Kıyas)",
+        "definition": "ثَبَتَ (sebete — peltek) ile سَمِعَ (semi'a — keskin/ıslıklı) karıştırılmaz."
+      },
+      {
+        "term": "ذ vs ز (Kıyas)",
+        "definition": "ذَهَبَ (zehebe — peltek) ile زَرَعَ (zeraa — keskin) karıştırılmaz."
+      },
+      {
+        "term": "ظ vs ض (Kıyas)",
+        "definition": "ظَلَمَ (zaleme — peltek) ile ضَرَبَ (darabe — yan diş) farklı mahreçlidir."
+      },
+      {
+        "term": "مَثَلُ / اَلَّذ۪ينَ / ظُلُمَاتٌ",
+        "definition": "Meselü (ث) • Ellezîne (ذ) • Zulümâtün (ظ) — Kur'an'da en sık geçen peltek kelimeler."
+      },
+      {
+        "term": "اُنْظُرْنَا (Unzurnâ)",
+        "definition": "Bakara 104'te geçer: sakin ن sonrası kalın peltek ظ (ihfa) içerir."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "correctAnswer": "HAREKE",
-        "scrambledWord": "KHAEER",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hareke\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (ث - ذ - ظ): \"PELTEK\"",
+        "scrambledWord": "KPLEET",
+        "correctAnswer": "PELTEK"
       },
       {
-        "correctAnswer": "MAHREÇ",
-        "scrambledWord": "EAHRÇM",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mahreç\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Çıkış yeri): \"MAHREÇ\"",
+        "scrambledWord": "EAÇMRH",
+        "correctAnswer": "MAHREÇ"
       },
       {
-        "correctAnswer": "TECVID",
-        "scrambledWord": "VECIDT",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tecvid\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Dişlere değen kısım): \"DİL UCU\"",
+        "scrambledWord": "DLİ UUC",
+        "correctAnswer": "DİL UCU"
       },
       {
-        "correctAnswer": "PELTEK HARFLER",
-        "scrambledWord": "KR PRATFLELHEE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Peltek Harfler\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (ظ (Zı) harfi özelliği): \"KALIN\"",
+        "scrambledWord": "AKNIL",
+        "correctAnswer": "KALIN"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (ث ve ذ özelliği): \"İNCE\"",
+        "scrambledWord": "NECİ",
+        "correctAnswer": "İNCE"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (س ve ز farkı): \"KESKİN\"",
+        "scrambledWord": "EİKNSK",
+        "correctAnswer": "KESKİN"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (ذٰلِكَ örneği): \"ZÂLİKE\"",
+        "scrambledWord": "ÂZKEİL",
+        "correctAnswer": "ZÂLİKE"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (عَظ۪يمٌ örneği): \"AZÎM\"",
+        "scrambledWord": "AMÎZ",
+        "correctAnswer": "AZÎM"
       }
-    ]
-  },
-  {
-    "type": "categoryTable",
-    "isPublished": true,
-    "title": "2. Peltek Harfler - Sınıflandırma Tablosu",
-    "tableTitle": "2. Peltek Harfler Kavram ve Bilgi Tablosu",
-    "description": "Peltek harflerin mahreçleri, telaffuz özellikleri ve doğru okunuşu",
-    "categories": [
-      {
-        "name": "1. Mahreç ve Peltek Harfler",
-        "badge": "Grup 1",
-        "color": "emerald",
-        "items": [
-          "Mahreç: Kur'an harflerinin seslendirildiği, ağız ve boğaz içinde çıktığı yere mahreç denir.",
-          "Peltek Harfler: ث (se), ذ (zel) ve ظ (za) harfleri dil (diş-damak) mahrecinden çıkarılan peltek harflerdir."
-        ]
-      },
-      {
-        "name": "2. Peltek Harflerin Telaffuzu",
-        "badge": "Grup 2",
-        "color": "amber",
-        "items": [
-          "Dil Ucu: Doğru telaffuz için dil ucu üst ön dişlerin uçlarına hafifçe değdirilir.",
-          "Türkçede Karşılığı: Türkçede peltek sesler bulunmadığı için bu harflerin seslendirilmesine özel bir özen gösterilmelidir."
-        ]
-      },
-      {
-        "name": "3. Peltek Harflerin Özellikleri",
-        "badge": "Grup 3",
-        "color": "indigo",
-        "items": [
-          "İnce ve Yumuşak Peltekler: ث (se) ve ذ (zel) harfleri ince ve yumuşak seslidir.",
-          "Kalın ve Kuvvetli Peltek: ظ (za) harfi kalın ve kuvvetli bir sese sahiptir."
-        ]
-      }
-    ]
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Se ve zel ince peltek harflerdir",
-    "scrambledSentence": "zel harflerdir peltek Se ince ve"
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "Za harfi kalın ve kuvvetli okunur",
-    "scrambledSentence": "ve kuvvetli harfi Za okunur kalın"
-  },
-  {
-    "type": "trueFalseList",
-    "isPublished": true,
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
-    "questions": [
-      {
-        "statement": "Dil (diş-damak) mahrecinden olan harflerden biri de ث harfidir.",
-        "isTrue": true
-      },
-      {
-        "statement": "Peltek harfleri yanlış seslendirmek cümlenin ve kelimenin anlamını değiştirmez.",
-        "isTrue": false
-      },
-      {
-        "statement": "ظ harfi seslendirilirken dil ucu ذ harfine göre daha az dışarı çıkarılır.",
-        "isTrue": true
-      },
-      {
-        "statement": "ظ harfi peltek harflerden biridir ve kalın seslidir.",
-        "isTrue": true
-      }
-    ]
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 1",
-    "question": "ذ harfi yerine yanlışlıkla ظ harfinin okunması kelimenin anlamını nasıl etkiler?",
-    "options": [
-      "Anlamı pekiştirir",
-      "Anlamı tamamen değiştirir",
-      "Hiçbir etkisi olmaz",
-      "Anlamı zenginleştirir"
     ],
-    "correctAnswer": "Anlamı tamamen değiştirir"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 2",
-    "question": "Peltek harflerin telaffuzu sırasında dil ucu nereye değdirilir?",
-    "options": [
-      "Üst ön dişlerin ucuna",
-      "Alt dişlerin arkasına",
-      "Damak ortasına",
-      "Dudak dışına tamamen"
-    ],
-    "correctAnswer": "Üst ön dişlerin ucuna"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 3",
-    "question": "Aşağıdaki peltek harf ikililerinden hangisi ince ve yumuşak grupta yer alır?",
-    "options": [
-      "ظ - ذ",
-      "ث - ذ",
-      "ث - ظ",
-      "ر - ز"
-    ],
-    "correctAnswer": "ث - ذ"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Dil (diş-damak) mahrecinden olan ذ, ث ve ظ harflerine ___ harfler denir.",
-    "options": [
-      "peltek",
-      "uzun",
-      "kesik",
-      "sessiz"
-    ],
-    "correctAnswer": "peltek"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Peltek harflerden ___ harfi kalın ve kuvvetli bir özelliğe sahiptir.",
-    "options": [
-      "ث",
-      "ذ",
-      "ظ",
-      "ب"
-    ],
-    "correctAnswer": "ظ"
+    "isPublished": true
   },
   {
     "type": "notebookNote",
-    "isPublished": true,
     "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
-    "noteTitle": "2. Peltek Harfler - Önemli Ders Notları & Anahtar Kavramlar",
-    "suggestedMinutes": 6,
+    "noteTitle": "2. Peltek Harfler - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "1. Kur'an-ı Kerim okurken harflerin mahreçlerine ve harekelerine dikkat etmek kelimenin anlamının bozulmaması için çok önemlidir.",
-      "2. Kur'an alfabesindeki harfler çıkış yerlerine göre dudak, dil (diş-damak) ve boğaz harfleri olmak üzere üçe ayrılır.",
-      "3. Peltek harfler olan ث (se), ذ (zel) ve ظ (za) harfleri dil (diş-damak) mahrecinden çıkarılır.",
-      "4. Peltek harflerin doğru telaffuzu için dil ucu üst ön dişlerin uçlarına hafifçe değdirilmelidir.",
-      "5. Peltek harflerden ث ve ذ ince ve yumuşak sesliyken, ظ harfi kalın ve kuvvetli bir sese sahiptir.",
-      "6. Türkçede peltek sesler bulunmadığı için bu harflerin doğru telaffuzuna özel bir özen gösterilmelidir."
+      "Peltek harfler 3 tanedir: ث (Se), ذ (Zel), ظ (Zı). Dil ucu üst ön dişlerin ucuna değdirilir.",
+      "ث (ثُمَّ, كَث۪يرًا) ve ذ (ذٰلِكَ, أَعُوذُ) ince peltek harflerdir.",
+      "ظ (ظَلَمُوا, عَظ۪يمٌ, حَفِظَ) hem peltek hem kalın harftir.",
+      "Peltek harfler keskin س (Sin) ve ز (Ze) harfleriyle karıştırılmamalıdır; aksi hâlde kelimenin anlamı değişir."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Mahreç",
-        "definition": "Kur'an harflerinin seslendirildiği, ağız ve boğaz içinde oluştukları ve çıkış yaptıkları özel yer veya bölge."
+        "concept": "Peltek Mahreç (اَللِّثَوِيَّةُ)",
+        "definition": "Dil ucunun üst ön dişlerin kesici ucuna hafifçe dokunmasıyla sesin çıktığı bölgedir (ث ذ ظ)."
       },
       {
-        "concept": "Peltek Harfler",
-        "definition": "Dil ucunun üst ön dişlerin uçlarına değdirilmesiyle çıkarılan, Türkçede tam karşılığı bulunmayan üç özel harfe verilen genel ad."
+        "concept": "ث (Se — İnce Peltek)",
+        "definition": "İnce ve peltek 's' sesi verir: ثُمَّ (sümme), ثَبَتَ (sebete), كَث۪يرًا (kesîran), ثَلَاثَةٌ (selâsetün)."
       },
       {
-        "concept": "Hareke",
-        "definition": "Kur'an harflerinin sesli okunmasını sağlayan üstün, esre ve ötre gibi işaretlerdir."
+        "concept": "ذ (Zel — İnce Peltek)",
+        "definition": "İnce ve peltek 'z' sesi verir: ذٰلِكَ (zâlike), ذَكَرَ (zekera), عَذَابٌ (azâbün), اَلَّذ۪ينَ (ellezîne)."
       },
       {
-        "concept": "Tecvid",
-        "definition": "Kur'an-ı Kerim'i harflerin mahreçlerine ve kurallarına uygun olarak güzel, doğru ve hatasız bir şekilde okuma ilmi ve uygulaması."
+        "concept": "ظ (Zı — Kalın Peltek)",
+        "definition": "Hem kalın hem peltek 'z' sesi verir: ظَلَمُوا (zalemû), عَظ۪يمٌ (azîmün), نَظَرَ (nezara), حَفِظَ (hafiza)."
+      },
+      {
+        "concept": "ث vs س (Peltek Se / Keskin Sin)",
+        "definition": "ثَلَبَ (kınadı) / سَلَبَ (aldı) — Peltek ث keskin س gibi ıslıklı okunmamalıdır!"
+      },
+      {
+        "concept": "ذ vs ز (Peltek Zel / Keskin Ze)",
+        "definition": "ذَكَرَ (zikretti - peltek) / زَكَرِيَّا (Zekeriya - keskin) — Farklı mahreçlerden çıkar."
+      },
+      {
+        "concept": "ظ vs ض / ز (Kalın Peltek Zı)",
+        "definition": "ظَلَّ (oldu/gölge - peltek) ile ضَلَّ (saptı - yan azı dişi) farklı mahreçlere sahiptir."
+      },
+      {
+        "concept": "Tek Kalın Peltek Harf (ظ)",
+        "definition": "Üç peltek harften ث ve ذ ince, yalnızca ظ (Zı) kalın harftir: ظُلُمَاتٌ (zulümâtün)."
       }
-    ]
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "💡 Anahtar Çıkarımlar & İpuçları",
-    "content": "<ul><li><strong>Mahreç ve Anlam:</strong> Harflerin doğru mahreçten çıkarılması kelimenin anlamını korur.</li><li><strong>İnce ve Kalın Peltekler:</strong> ث ve ذ ince ve yumuşak, ظ ise kalın ve kuvvetlidir.</li><li><strong>Telaffuz Özeni:</strong> Türkçede peltek sesler bulunmadığı için doğru telaffuz özel bir dikkat gerektirir.</li></ul>"
+    "type": "categoryTable",
+    "title": "📊 Peltek Harfler - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "Peltek Harfler (ث - ذ - ظ) ve Benzer Harflerle Kıyas",
+    "description": "Mahreç, kalınlık-incelik durumu ve Kur'an'dan örnek kelimeler:",
+    "categories": [
+      {
+        "name": "ث (Peltek Se)",
+        "badge": "İnce Peltek",
+        "color": "emerald",
+        "items": [
+          "ثُمَّ (sümme) • كَث۪يرًا (kesîran)",
+          "مَثَلُ (meselü) • اَلْكَوْثَرَ (el-kevser)",
+          "Farkı: سَمِعَ (keskin Sin) ile karıştırılmaz"
+        ]
+      },
+      {
+        "name": "ذ (Peltek Zel)",
+        "badge": "İnce Peltek",
+        "color": "amber",
+        "items": [
+          "ذٰلِكَ (zâlike) • أَعُوذُ (eûzü)",
+          "عَذَابٌ (azâbün) • اَلَّذ۪ينَ (ellezîne)",
+          "Farkı: زَرَعَ (keskin Ze) ile karıştırılmaz"
+        ]
+      },
+      {
+        "name": "ظ (Peltek Zı)",
+        "badge": "Kalın Peltek",
+        "color": "indigo",
+        "items": [
+          "ظَلَمُوا (zalemû) • عَظ۪يمٌ (azîmün)",
+          "حَفِظَ (hafiza) • ظُلُمَاتٌ (zulümâtün)",
+          "Tek kalın peltek harftir"
+        ]
+      }
+    ],
+    "isPublished": true
   },
   {
-    "type": "activityLink",
-    "isPublished": true,
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "unitId": "waqliNVrLS4mJP6QVbBS",
-    "topicId": "Lo5XBOdDV8gW1cIZh9GU"
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Peltek harfler dil ucunun üst ön diş uçlarına dokunmasıyla seslendirilir.",
+    "scrambledSentence": "ön harfler dil dokunmasıyla ucunun seslendirilir. uçlarına diş Peltek üst",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Se ve zel harfleri ince zı harfi ise kalın okunan peltek harftir.",
+    "scrambledSentence": "ve kalın zı okunan peltek harfleri ince Se zel harftir. ise harfi",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Peltek harfleri keskin sesli harflerle karıştırmamak anlam bütünlüğü için önemlidir.",
+    "scrambledSentence": "için önemlidir. karıştırmamak anlam harfleri bütünlüğü sesli harflerle Peltek keskin",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "ثُمَّ (sümme), ذٰلِكَ (zâlike) ve عَظ۪يمٌ (azîmün) kelimelerinin her birinde birer peltek harf vardır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "ز (Ze) ve س (Sin) harfleri de Kur'an alfabesindeki peltek harflerdendir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "ظ (Zı) harfi üç peltek harf içinde hem kalın hem de peltek okunan tek harftir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdaki Arapça kelimelerin hangisinde peltek harf YOKTUR?",
+    "options": [
+      "أَعُوذُ (eûzü)",
+      "كَث۪يرًا (kesîran)",
+      "سَمِعَ (semi'a)",
+      "عَظ۪يمٌ (azîmün)"
+    ],
+    "correctAnswer": "سَمِعَ (semi'a)",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "'حَفِظَ' (hafiza) kelimesinin sonundaki peltek harf hangisidir?",
+    "options": [
+      "ح",
+      "ف",
+      "ظ (Zı)",
+      "ذ (Zel)"
+    ],
+    "correctAnswer": "ظ (Zı)",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Peltek harfleri okurken dil ucu nereye temas eder?",
+    "options": [
+      "Üst ön dişlerin ucuna",
+      "Alt dişlerin dibine",
+      "Dudaklara",
+      "Küçük dile"
+    ],
+    "correctAnswer": "Üst ön dişlerin ucuna",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "ثُمَّ (sümme) ve اَلْكَوْثَرَ (el-kevser) kelimelerinde ince peltek ___ harfi bulunur.",
+    "options": [
+      "ث (Se)",
+      "ذ (Zel)",
+      "ظ (Zı)",
+      "س (Sin)"
+    ],
+    "correctAnswer": "ث (Se)",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "أَعُوذُ (eûzü) ve ذٰلِكَ (zâlike) kelimelerinde ince peltek ___ harfi vardır.",
+    "options": [
+      "ذ (Zel)",
+      "ث (Se)",
+      "ظ (Zı)",
+      "ز (Zey)"
+    ],
+    "correctAnswer": "ذ (Zel)",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Üç peltek harf içinde hem peltek hem kalın olan tek harf ___ (ör. عَظ۪يمٌ) harfidir.",
+    "options": [
+      "ظ (Zı)",
+      "ث (Se)",
+      "ذ (Zel)",
+      "ض (Dad)"
+    ],
+    "correctAnswer": "ظ (Zı)",
+    "isPublished": true
   }
 ]

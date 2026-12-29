@@ -1,411 +1,536 @@
 [
   {
     "type": "hookQuestion",
-    "isPublished": true,
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "Sakin nun ve tenvin okunurken sesimizde ne gibi değişiklikler olur?",
-    "thoughtStarter": "İzhar, ihfa ve iklap kurallarının kulakla nasıl fark edilebileceğini konuşun."
+    "question": "Aynı 'مِنْ' (min) kelimesi nasıl oluyor da 'مِنْ خَوْفٍ' derken 'min', 'مِنْ قَبْلُ' derken genizde gizli, 'مِنْ بَعْدِ' derken ise 'mim' diye okunuyor?",
+    "thoughtStarter": "Tenvin ve sakin nunun İzhar, İhfa ve İklap kurallarını tüm harf listeleri ve harekeli Arapça örneklerle öğrenelim.",
+    "isPublished": true
   },
   {
     "type": "objectiveList",
-    "isPublished": true,
     "title": "🎯 Öğrenme Hedefleri",
     "items": [
-      "1. Tecvit ve Temel Kavramlar konusunu açıklayabileceksiniz.",
-      "2. İzhar Kuralı ve Özellikleri konusunu açıklayabileceksiniz.",
-      "3. İhfa Kuralı ve Gunne konusunu açıklayabileceksiniz.",
-      "4. İklap Kuralı ve Uygulanışı konusunu açıklayabileceksiniz.",
-      "Konuyla ilgili temel kavramları ve kuralları günlük Kur'an okumamıza uygulayabileceksiniz."
-    ]
+      "İzhar (أ هـ ع ح غ خ), İhfa (15 harf) ve İklap (ب) kurallarının harf listelerini ve okunuş farklarını açıklayabileceksiniz.",
+      "İzhar'da nun sesini tutmadan açık okumayı (مَنْ اٰمَنَ), İhfa'da genizde gizlemeyi (مِنْ قَبْلُ), İklap'ta ise 'm'ye çevirmeyi (مِنْ بَعْدِ) uygulayabileceksiniz.",
+      "Kur'an sayfaları ve sureler içinde bu üç kuralı Arapça kelimeler üzerinde tespit edebileceksiniz."
+    ],
+    "isPublished": true
   },
   {
     "type": "conceptExplanation",
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Sakin Nun",
-        "definition": "Cezimli olan nûn harfine sakin nun denir ve kelime içinde hareketsiz olarak bulunur."
+        "concept": "İzhar (اَلْإِظْهَارُ — Açık Okuma)",
+        "definition": "Boğaz harfleri (أ هـ ع ح غ خ) gelince nun sesini gunnesiz açıkça okumaktır: مَنْ اٰمَنَ, مِنْ خَوْفٍ."
       },
       {
-        "concept": "Tenvin",
-        "definition": "İsimlerin sonuna gelen iki üstün, iki esre ve iki ötre seslerine tenvin adı verilir."
+        "concept": "6 Boğaz Harfi (İzhar)",
+        "definition": "أ (Elif/Hemze), هـ (He), ع (Ayn), ح (Ha), غ (Ğayn), خ (Hı) — Tenvin/sakin nun sonrası izhar yapar."
       },
       {
-        "concept": "Tecvit",
-        "definition": "Kur'an-ı Kerim'i harflerin mahreçlerine ve kurallarına uyarak güzel okuma ilmidir."
+        "concept": "İhfa (اَلْإِخْفَٓاءُ — Gizleyerek Okuma)",
+        "definition": "15 ihfa harfi gelince nun sesi dil damağa tam değdirilmeden 1 elif genizden tutulur: مِنْ قَبْلُ, كُنْتُمْ."
       },
       {
-        "concept": "İzhar",
-        "definition": "Sözlükte açıklamak ve belli etmek demektir; tecvitte ise sakin nun veya tenvini gizlemeden açıkça okumaktır."
+        "concept": "15 İhfa Harfi",
+        "definition": "ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك — İdgam (6), İzhar (6) ve İklap (1) dışındaki kalan 15 harftir."
       },
       {
-        "concept": "İzhar Harfleri",
-        "definition": "Boğaz harfleri olan hemze, he, ay, ha, hı ve gayn harfleridir."
+        "concept": "İklap (اَلْإِقْلَابُ — Çevirme)",
+        "definition": "Tek harfi ب (Be)'dir; sakin nun veya tenvini 'm' (م) sesine çevirerek 1 elif gunneli okutur: مِنْ بَعْدِ."
       },
       {
-        "concept": "İhfa",
-        "definition": "Sözlükte örtmek ve gizlemek anlamına gelir; tecvitte sakin nun veya tenvin sesini gizleyerek okumaktır."
+        "concept": "İzhar Örnekleri (Tenvinli)",
+        "definition": "عَل۪يمٌ حَك۪يمٌ (alîmün hakîmün), كُفُوًا أَحَدٌ (küfüven ehad), غَاسِقٍ إِذَا (ğâsikın izâ)."
       },
       {
-        "concept": "Gunne",
-        "definition": "Genizden ve burundan gelen, inleme sesine benzer özel ses tonuna gunne denir."
+        "concept": "İhfa Örnekleri (Tenvinli)",
+        "definition": "سَلَامٌ قَوْلًا (selâmün kavlen), قَوْمًا صَالِح۪ينَ (kavmen sâlihîn), شَيْءٍ قَد۪يرٌ."
       },
       {
-        "concept": "İklap",
-        "definition": "Sözlükte çevirmek ve döndürmek demektir; sakin nun veya tenvini mim harfine çevirerek okumaktır."
-      },
-      {
-        "concept": "İklap Harfi",
-        "definition": "İklap kuralının oluşmasını sağlayan tek harf bâ harfidir."
-      },
-      {
-        "concept": "Elif Miktarı",
-        "definition": "Bir parmağı kaldıracak veya indirecek kadar olan kısa süre ölçüsüne denir."
+        "concept": "İklap Örnekleri (Tenvinli)",
+        "definition": "سَم۪يعٌ بَص۪يرٌ (semî'um besîrun), أَنْبِئْهُمْ (embi'hüm), عَل۪يمٌ بِذَاتِ الصُّدُورِ."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "activityLink",
-    "isPublished": true,
     "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
     "activityType": "/oyunlar/kelime-avi/oyun",
     "courseId": "jNuWVWjo3Mq4RegZIVVH",
     "unitId": "ACNDvhlmgWO1ai3MBYxa",
-    "topicId": "rGG6SbRDxwNku77MBRLR"
+    "topicId": "rGG6SbRDxwNku77MBRLR",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "İzhar açıkça okumayı, ihfa genizde gizlemeyi, iklap ise mime çevirmeyi ifade eder.",
+    "scrambledSentence": "ifade ihfa İzhar gizlemeyi, eder. açıkça mime genizde ise çevirmeyi iklap okumayı,",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1. Tenvin ve Sakin Nunun Hâlleri: İzhar, İhfa ve İklap - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. İzhar Kuralı: Boğaz Harfleriyle Açık Okuyuş"
+      },
+      {
+        "number": 2,
+        "title": "2. İhfa Kuralı: 15 Harf ile Genizden Gizleme"
+      },
+      {
+        "number": 3,
+        "title": "3. İklap Kuralı: ب Harfiyle 'M' Sesine Çevirme"
+      }
+    ],
+    "isPublished": true
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "1. Tecvit ve Temel Kavramlar",
-    "content": "<ul><li><strong>Sakin Nun ve Tenvin:</strong> Kur&#x27;an-ı Kerim tilavetinde kelime sonlarındaki ses uyumları ve kurallar tecvit ilmiyle incelenir. Cezimli nun ile iki üstün, iki esre ve iki ötre sesleri tecvit kurallarının temelini oluşturur.</li><li><strong>Tecvit Kurallarının Çeşitleri:</strong> Tenvin veya sakin nundan sonra herhangi bir harf geldiğinde farklı tecvit kuralları meydana gelir. Bu kurallar arasında izhar, ihfa, iklap ve idgam çeşitleri yer alır.</li><li><strong>Kuralların Uygulanması:</strong> Kur&#x27;an&#x27;ı doğru ve güzel okuyabilmek için bu kuralların mahreçlerine dikkat etmek gerekir. Harflerin çıkış yerlerine uyularak yapılan okuyuşlar mananın bozulmasını önler.</li><li><strong>Tilavette Ahenk:</strong> Tecvit kurallarına uygun okunan Kur&#x27;an-ı Kerim dinleyene huzur verir ve mananın anlaşılmasını kolaylaştırır. Gunneli okuyuşlar okuyuşa ayrı bir estetik ve ahenk katar.</li></ul>"
+    "title": "1. İzhar Kuralı: Boğaz Harfleriyle Açık Okuyuş",
+    "content": "<ul><li><strong>İzhar (اَلْإِظْهَارُ):</strong> 'Açığa çıkarmak' demektir. Sakin nun (<mark>نْ</mark>) veya tenvinden (<mark>ً ٍ ٌ</mark>) sonra 6 boğaz harfinden (<mark>أ هـ ع ح غ خ</mark>) biri gelirse nun sesi hiçbir tutma (gunne) olmadan net okunur.</li><li><strong>Sakin Nun Örnekleri:</strong> <mark>مَنْ اٰمَنَ</mark> (men âmene), <mark>مِنْهَاجًا</mark> (minhâcen), <mark>أَنْعَمْتَ</mark> (en'amte), <mark>مِنْ حَيْثُ</mark> (min haysü), <mark>مِنْ خَوْفٍ</mark> (min havfin).</li><li><strong>Tenvin Örnekleri:</strong> <mark>عَل۪يمٌ حَك۪يمٌ</mark> (alîmün hakîmün), <mark>سَم۪يعٌ عَل۪يمٌ</mark> (semî'un alîmün), <mark>عَذَابٌ أَل۪يمٌ</mark> (azâbün elîmün).</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "balon",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-rGG6SbRDxwNku77MBRLR-9-1",
+        "question": "Aşağıdaki ifadelerden hangisinde boğaz harfi geldiği için İZHAR kuralı vardır?",
+        "options": [
+          "مِنْ بَعْدِ (mim ba'di)",
+          "مِنْ قَبْلُ (min kablu)",
+          "مِنْ رَبِّهِمْ (mir-rabbihim)",
+          "مِنْ خَوْفٍ (min havfin)"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-rGG6SbRDxwNku77MBRLR-9-2",
+        "question": "'أَنْبِئْهُمْ' (embi'hüm) ve 'مِنْ بَعْدِ' (mim ba'di) örneklerinde neden nun sesi 'm' harfine dönüşür?",
+        "options": [
+          "Sonrasında ب (Be) harfi geldiği için (İklap)",
+          "Med harfi olduğu için",
+          "Cezim kalktığı için",
+          "Boğaz harfi olduğu için"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-rGG6SbRDxwNku77MBRLR-9-3",
+        "question": "Tenvin ve sakin nunun 15 harfle genizden gizlenerek okunduğu kuralın adı nedir?",
+        "options": [
+          "İdgam",
+          "İzhar",
+          "İklap",
+          "İhfa (اَلْإِخْفَٓاءُ)"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-rGG6SbRDxwNku77MBRLR-9-4",
+        "question": "Aşağıdaki örneklerden hangisi İHFA (gizleme) örneğidir?",
+        "options": [
+          "أَنْفُسَكُمْ (enfüseküm)",
+          "أَنْعَمْتَ",
+          "سَم۪يعٌ عَل۪يمٌ",
+          "مِنْ بَعْدِ"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "2. İzhar Kuralı ve Özellikleri",
-    "content": "<ul><li><strong>İzharın Sözlük Anlamı:</strong> İzhar kelimesi sözlükte bir şeyi açıklamak, açıktan okumak ve iki harfin arasını ayırmak demektir. Tecvit ilminde ise harfi mahreciyle açıkça okumak anlamına gelir.</li><li><strong>İzhar Harfleri:</strong> Tenvin ya da sakin nundan sonra izhar harflerinden biri gelirse izhar kuralı oluşur. Bu harfler boğaz bölgesinden çıkan hemze, he, ay, ha, hı ve gayn harfleridir.</li><li><strong>Uygulama Hükmü:</strong> İzhar kuralında sakin nun ve tenvindeki n sesi herhangi bir gizleme yapılmadan açıkça seslendirilir. Tenvin veya sakin nundan sonra bu harflerin gelmesi durumunda izhar uygulamak vaciptir.</li><li><strong>Kelime İçi ve Arası:</strong> İzhar kuralı iki kelime arasında oluşabileceği gibi tek kelime içerisinde de meydana gelebilir. Bir kelimede sakin nundan sonra izhar harfi bulunursa yine izhar kuralı uygulanır.</li></ul>"
+    "title": "2. İhfa Kuralı: 15 Harf ile Genizden Gizleme",
+    "content": "<ul><li><strong>İhfa (اَلْإِخْفَٓاءُ):</strong> 'Gizlemek' demektir. Sakin nun veya tenvinden sonra şu 15 harften biri gelirse nun sesi izhar ile idgam arasında 1-1,5 elif genizde tutulur:<br/><mark>ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك</mark>.</li><li><strong>Arapça Örnekler:</strong> <mark>كُنْتُمْ</mark> (küntüm), <mark>مِنْ شَرِّ</mark> (min şerri), <mark>أَنْفُسَكُمْ</mark> (enfüseküm), <mark>مِنْ قَبْلُ</mark> (min kablu), <mark>اُنْظُرْنَا</mark> (unzurnâ), <mark>سَلَامٌ قَوْلًا</mark> (selâmün kavlen).</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Sakin nun veya tenvinden sonra 6 boğaz harfinden (أ هـ ع ح غ خ) biri gelirse nun sesinin açıkça okunduğu [1] (مَنْ اٰمَنَ) kuralı uygulanır.\n15 harften biri gelirse nun sesinin genizde gizlendiği [2] (مِنْ قَبْلُ / كُنْتُمْ) kuralı gerçekleşir.\nSonrasında yalnızca ب (Be) harfi gelirse sakin nunun 'm' sesine çevrildiği [3] (مِنْ بَعْدِ) uygulanır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "İzhar",
+        "hint": "Açık okuma"
+      },
+      {
+        "id": "2",
+        "targetWord": "İhfa",
+        "hint": "15 harf ile gizleme"
+      },
+      {
+        "id": "3",
+        "targetWord": "İklap",
+        "hint": "ب ile çevirme"
+      }
+    ],
+    "distractors": [
+      "Mealgunne",
+      "Kalkale"
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "3. İhfa Kuralı ve Gunne",
-    "content": "<ul><li><strong>İhfanın Anlamı:</strong> İhfa kelimesi sözlükte örtmek ve gizlemek anlamlarına gelmektedir. Tecvit ilminde ise sakin nun veya tenvinden sonra ihfa harfleri geldiğinde sesin gizlenerek okunmasıdır.</li><li><strong>Gunne Uygulaması:</strong> İhfanın olduğu yerde n sesi gizlenerek genizden ve burundan gelen bir sesle okunur. Bu ses özelliğine gunne denir ve gunneli okuyuş tilavete ayrı bir ahenk katar.</li><li><strong>Süre Ölçüsü:</strong> İhfa kuralında n sesi açıkça okunmaz ve sadece gunne yapılır. Bu okuyuş sırasında ses bir buçuk elif miktarı tutularak uzatılır ve kuralın uygulanması vaciptir.</li><li><strong>İhfa Harfleri:</strong> Sakin nun veya tenvinden sonra gelen belirli ünsüz harfler ihfa kuralını meydana getirir. Okuyuş sırasında dil ile damak arasında hafif bir boşluk bırakılarak ses çıkarılır.</li></ul>"
+    "title": "3. İklap Kuralı: ب Harfiyle 'M' Sesine Çevirme",
+    "content": "<ul><li><strong>İklap (اَلْإِقْلَابُ):</strong> 'Çevirmek, döndürmek' demektir. Sakin nun veya tenvinden sonra <mark>ب (Be)</mark> harfi gelirse sakin nun sesi dudakları sıkmadan hafifçe <mark>م (Mim)</mark> sesine dönüştürülerek 1 elif gunne ile okunur.</li><li><strong>Arapça Örnekler (Aynı ve Ayrı Kelimede):</strong> <mark>مِنْ بَعْدِ</mark> (mim ba'di), <mark>أَنْبِئْهُمْ</mark> (embi'hüm), <mark>ذَنْبِهِمْ</mark> (zembihim), <mark>سَم۪يعٌ بَص۪يرٌ</mark> (semî'um besîrun), <mark>عَل۪يمٌ بِذَاتِ</mark> (alîmüm bizâti). (Mushaf'ta küçük bir <mark>م</mark> işaretiyle de gösterilir).</li></ul>",
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "4. İklap Kuralı ve Uygulanışı",
-    "content": "<ul><li><strong>İklabın Anlamı:</strong> İklap kelimesi sözlükte çevirmek ve döndürmek anlamlarına gelmektedir. Tenvin veya sakin nundan sonra iklap harfi geldiğinde sesin değiştirilerek okunmasıdır.</li><li><strong>İklap Harfi:</strong> Tenvin ya da sakin nundan sonra sadece bâ harfi gelirse iklap kuralı oluşur. Bu kuralda sakin nun veya tenvindeki n sesi tam olarak mim harfinin sesine dönüştürülür.</li><li><strong>Gunneli Okunuş:</strong> İklap kuralında ses genizden çıkarılırken mim harfi bir buçuk elif miktarı tutularak okunur. İklabın okunmasında da gunne uygulanır ve kuralın hükmü vaciptir.</li><li><strong>Oluşum Yerleri:</strong> İklap kuralı hem sakin nun ile hem de tenvin ile iki kelime arasında gerçekleşebilir. Ayrıca sakin nundan hemen sonra bâ harfi aynı kelime içerisinde de bulunabilir.</li></ul>"
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "kutuyu-ac",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-rGG6SbRDxwNku77MBRLR-13-1",
+        "question": "Aşağıdaki tenvinli örneklerden hangisinde İKLAP (ًٌٍ + ب) kuralı uygulanır?",
+        "options": [
+          "خَيْرًا يَرَهُ",
+          "سَم۪يعٌ بَص۪يرٌ (semî'um besîrun)",
+          "عَل۪يمٌ حَك۪يمٌ",
+          "غَفُورٌ رَح۪يمٌ"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-rGG6SbRDxwNku77MBRLR-13-2",
+        "question": "'أَنْعَمْتَ' (en'amte — Fatiha 7) kelimesinde sakin nun sonrasında ع (Ayn) geldiği için hangi kural olur?",
+        "options": [
+          "İzhar",
+          "İklap",
+          "İdgam-ı Mealgunne",
+          "İhfa"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-rGG6SbRDxwNku77MBRLR-13-3",
+        "question": "İhfa kuralının toplam kaç harfi vardır?",
+        "options": [
+          "6 harf",
+          "1 harf",
+          "15 harf",
+          "28 harf"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-rGG6SbRDxwNku77MBRLR-13-4",
+        "question": "'شَيْءٍ قَد۪يرٌ' (şey'in kadîr) ifadesindeki tenvinden sonra ق geldiği için hangi tecvit kuralı gerçekleşir?",
+        "options": [
+          "İzhar",
+          "İklap",
+          "İdgam-ı Bilâgunne",
+          "İhfa"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
   },
   {
     "type": "flashcard",
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Sakin Nun",
-        "definition": "Cezimli olan nûn harfine sakin nun denir ve kelime içinde hareketsiz olarak bulunur."
+        "term": "مَنْ اٰمَنَ / عَذَابٌ أَل۪يمٌ (İzhar — أ)",
+        "definition": "Men âmene / Azâbün elîmün — Hemze boğaz harfidir, nun açık okunur."
       },
       {
-        "term": "Tenvin",
-        "definition": "İsimlerin sonuna gelen iki üstün, iki esre ve iki ötre seslerine tenvin adı verilir."
+        "term": "أَنْعَمْتَ / سَم۪يعٌ عَل۪يمٌ (İzhar — ع)",
+        "definition": "En'amte / Semî'un alîmün — Ayn boğaz harfidir, gunnesiz açık okunur."
       },
       {
-        "term": "Tecvit",
-        "definition": "Kur'an-ı Kerim'i harflerin mahreçlerine ve kurallarına uyarak güzel okuma ilmidir."
+        "term": "مِنْ خَوْفٍ / عَل۪يمٌ حَك۪يمٌ (İzhar — ح خ)",
+        "definition": "Min havfin / Alîmün hakîmün — Boğaz harfleri sebebiyle net telaffuz edilir."
       },
       {
-        "term": "İzhar",
-        "definition": "Sözlükte açıklamak ve belli etmek demektir; tecvitte ise sakin nun veya tenvini gizlemeden açıkça okumaktır."
+        "term": "مِنْ قَبْلُ / شَيْءٍ قَد۪يرٌ (İhfa — ق)",
+        "definition": "Min kablu / Şey'in kadîr — ق ihfa harfidir, 1 elif genizden gizlenir."
       },
       {
-        "term": "İzhar Harfleri",
-        "definition": "Boğaz harfleri olan hemze, he, ay, ha, hı ve gayn harfleridir."
+        "term": "كُنْتُمْ / أَنْفُسَكُمْ / مِنْ شَرِّ (İhfa)",
+        "definition": "ت، ف، ش harfleri ihfa harfleridir; genizde 1 elif tutularak okunur."
       },
       {
-        "term": "İhfa",
-        "definition": "Sözlükte örtmek ve gizlemek anlamına gelir; tecvitte sakin nun veya tenvin sesini gizleyerek okumaktır."
+        "term": "مِنْ بَعْدِ (İklap — Ayrı Kelime)",
+        "definition": "Mim ba'di — Sakin nun sonrası ب gelince nun 'm' sesine çevrilir."
       },
       {
-        "term": "Gunne",
-        "definition": "Genizden ve burundan gelen, inleme sesine benzer özel ses tonuna gunne denir."
+        "term": "أَنْبِئْهُمْ / ذَنْبِهِمْ (İklap — Aynı Kelime)",
+        "definition": "Embi'hüm / Zembihim — İklap hem aynı kelimede hem ayrı kelimede olur."
       },
       {
-        "term": "İklap",
-        "definition": "Sözlükte çevirmek ve döndürmek demektir; sakin nun veya tenvini mim harfine çevirerek okumaktır."
-      },
-      {
-        "term": "İklap Harfi",
-        "definition": "İklap kuralının oluşmasını sağlayan tek harf bâ harfidir."
-      },
-      {
-        "term": "Elif Miktarı",
-        "definition": "Bir parmağı kaldıracak veya indirecek kadar olan kısa süre ölçüsüne denir."
+        "term": "سَم۪يعٌ بَص۪يرٌ (Tenvinli İklap)",
+        "definition": "Semî'um besîrun — Tenvinden sonra ب geldiği için sonu '-um' diye okunur."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "correctAnswer": "GUNNE",
-        "scrambledWord": "NUGEN",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gunne\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (أ هـ ع ح غ خ): \"İZHAR\"",
+        "scrambledWord": "RİZHA",
+        "correctAnswer": "İZHAR"
       },
       {
-        "correctAnswer": "TECVIT",
-        "scrambledWord": "EICTVT",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tecvit\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (15 harf ile gizleme): \"İHFA\"",
+        "scrambledWord": "FAHİ",
+        "correctAnswer": "İHFA"
       },
       {
-        "correctAnswer": "TENVIN",
-        "scrambledWord": "IENTNV",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tenvin\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (ب harfi (مِنْ بَعْدِ)): \"İKLAP\"",
+        "scrambledWord": "PKAİL",
+        "correctAnswer": "İKLAP"
       },
       {
-        "correctAnswer": "İHFA",
-        "scrambledWord": "İHAF",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İhfa\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (İzhar sebebi 6 harf): \"BOĞAZ HARFİ\"",
+        "scrambledWord": "BAOZĞ İFARH",
+        "correctAnswer": "BOĞAZ HARFİ"
       },
       {
-        "correctAnswer": "İKLAP",
-        "scrambledWord": "İLAPK",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İklap\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (İhfa anlamı): \"GİZLEME\"",
+        "scrambledWord": "İLEMZGE",
+        "correctAnswer": "GİZLEME"
       },
       {
-        "correctAnswer": "İZHAR",
-        "scrambledWord": "ZRAİH",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İzhar\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (İklap anlamı): \"ÇEVİRME\"",
+        "scrambledWord": "EMÇİEVR",
+        "correctAnswer": "ÇEVİRME"
       },
       {
-        "correctAnswer": "ELIF MIKTARI",
-        "scrambledWord": "AI KRLIEMFIT",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Elif Miktarı\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (İhfa ve İklapta 1 elif tını): \"GUNNE\"",
+        "scrambledWord": "NNGEU",
+        "correctAnswer": "GUNNE"
       },
       {
-        "correctAnswer": "SAKIN NUN",
-        "scrambledWord": "INNSANUK ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sakin Nun\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (نْ harfi): \"SAKİN NUN\"",
+        "scrambledWord": "NKAİS NUN",
+        "correctAnswer": "SAKİN NUN"
       }
-    ]
-  },
-  {
-    "type": "categoryTable",
-    "isPublished": true,
-    "title": "1. Tenvin ve Sakin Nunun Hâlleri: İzhar, İhfa ve İklap - Sınıflandırma Tablosu",
-    "tableTitle": "1. Tenvin ve Sakin Nunun Hâlleri: İzhar, İhfa ve İklap Kavram ve Bilgi Tablosu",
-    "description": "Kur'an-ı Kerim okurken uygulanan tecvit kurallarından izhar, ihfa ve iklabın temel esasları.",
-    "categories": [
-      {
-        "name": "1. Tecvit ve Temel Kavramlar",
-        "badge": "Kur'an okurken uyulan kuralların temeli olan ",
-        "color": "emerald",
-        "items": [
-          "Sakin Nun ve Tenvin: Kur'an-ı Kerim tilavetinde kelime sonlarındaki ses uyumları ve kurallar tecvit ilmiyle incelenir. Cezimli nun ile iki üstün, iki esre ve iki ötre sesleri tecvit kurallarının temelini oluşturur.",
-          "Tecvit Kurallarının Çeşitleri: Tenvin veya sakin nundan sonra herhangi bir harf geldiğinde farklı tecvit kuralları meydana gelir. Bu kurallar arasında izhar, ihfa, iklap ve idgam çeşitleri yer alır."
-        ]
-      },
-      {
-        "name": "2. İzhar Kuralı ve Özellikleri",
-        "badge": "Sakin nun ve tenvinin açıkça okunduğu izhar k",
-        "color": "amber",
-        "items": [
-          "İzharın Sözlük Anlamı: İzhar kelimesi sözlükte bir şeyi açıklamak, açıktan okumak ve iki harfin arasını ayırmak demektir. Tecvit ilminde ise harfi mahreciyle açıkça okumak anlamına gelir.",
-          "İzhar Harfleri: Tenvin ya da sakin nundan sonra izhar harflerinden biri gelirse izhar kuralı oluşur. Bu harfler boğaz bölgesinden çıkan hemze, he, ay, ha, hı ve gayn harfleridir."
-        ]
-      },
-      {
-        "name": "3. İhfa Kuralı ve Gunne",
-        "badge": "Sakin nun ve tenvin sesinin gizlenerek okundu",
-        "color": "indigo",
-        "items": [
-          "İhfanın Anlamı: İhfa kelimesi sözlükte örtmek ve gizlemek anlamlarına gelmektedir. Tecvit ilminde ise sakin nun veya tenvinden sonra ihfa harfleri geldiğinde sesin gizlenerek okunmasıdır.",
-          "Gunne Uygulaması: İhfanın olduğu yerde n sesi gizlenerek genizden ve burundan gelen bir sesle okunur. Bu ses özelliğine gunne denir ve gunneli okuyuş tilavete ayrı bir ahenk katar."
-        ]
-      }
-    ]
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "İhfada gunne bir buçuk elif tutulur",
-    "scrambledSentence": "gunne elif tutulur bir buçuk İhfada"
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "İklap n sesini mim sesine çevirmektir",
-    "scrambledSentence": "n İklap sesini çevirmektir sesine mim"
-  },
-  {
-    "type": "trueFalseList",
-    "isPublished": true,
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
-    "questions": [
-      {
-        "statement": "Sakin nun, cezimli olan nun harfidir.",
-        "isTrue": true
-      },
-      {
-        "statement": "İzhar harfleri boğaz harflerinden çıkar.",
-        "isTrue": true
-      },
-      {
-        "statement": "İzharda sakin nun veya tenvin açıkça okunur.",
-        "isTrue": true
-      },
-      {
-        "statement": "İhfada ses gizlenir ve gunne yapılır.",
-        "isTrue": true
-      }
-    ]
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 1",
-    "question": "Cezimli olan nun harfine ne denir?",
-    "options": [
-      "Sakin nun",
-      "Tenvin",
-      "Gunne",
-      "Şedde"
     ],
-    "correctAnswer": "Sakin nun"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 2",
-    "question": "Tenvin aşağıdakilerden hangisinde bulunur?",
-    "options": [
-      "Kelimenin son harfinde",
-      "Kelimenin ilk harfinde",
-      "Kelimenin ortasında",
-      "Her harfin üzerinde"
-    ],
-    "correctAnswer": "Kelimenin son harfinde"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 3",
-    "question": "İzhar kelimesinin sözlük anlamı nedir?",
-    "options": [
-      "Açıklamak ve belli etmek",
-      "Gizlemek ve örtmek",
-      "Çevirmek ve döndürmek",
-      "Birleştirmek"
-    ],
-    "correctAnswer": "Açıklamak ve belli etmek"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Cezimli nuna ___ denir.",
-    "options": [
-      "sakin nun",
-      "tenvin",
-      "gunne",
-      "şedde"
-    ],
-    "correctAnswer": "sakin nun"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Kelime sonundaki çift harekeli işaretlere ___ denir.",
-    "options": [
-      "tenvin",
-      "sakin nun",
-      "gunne",
-      "şedde"
-    ],
-    "correctAnswer": "tenvin"
+    "isPublished": true
   },
   {
     "type": "notebookNote",
-    "isPublished": true,
     "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
-    "noteTitle": "1. Tenvin ve Sakin Nunun Hâlleri: İzhar, İhfa ve İklap - Önemli Ders Notları & Anahtar Kavramlar",
-    "suggestedMinutes": 6,
+    "noteTitle": "1. Tenvin ve Sakin Nunun Hâlleri: İzhar, İhfa ve İklap - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "[BAŞLIK] TECVIT VE SAKIN NUN TEMELLERI",
-      "1. Cezimli nuna sakin nun, kelime sonundaki iki üstün, esre ve ötreye ise tenvin denir.",
-      "2. Tecvit kuralları Kur'an-ı Kerim'i hatasız ve güzel okumak için öğrenilir.",
-      "[BAŞLIK] İZHAR KURALI ÖZETI",
-      "3. Sakin nun veya tenvinden sonra boğaz harfleri gelirse izhar kuralı oluşur.",
-      "4. İzhar kuralında n sesi gizlenmeden ve gunne yapılmadan açıkça okunur.",
-      "[BAŞLIK] İHFA VE GUNNE KURALLARI",
-      "5. İhfa harfleri geldiğinde sakin nun veya tenvin sesi gizlenerek okunur.",
-      "6. İhfa okuyuşunda genizden ses çıkarılarak bir buçuk elif miktarı tutulur.",
-      "[BAŞLIK] İKLAP KURALI ESASLARI",
-      "7. Sakin nun veya tenvinden sonra bâ harfi gelirse iklap kuralı meydana gelir.",
-      "8. İklapta n sesi mim harfine dönüştürülür ve gunneli olarak okunur."
+      "İzhar (أ هـ ع ح غ خ): Nun gunnesiz ve açık okunur -> مَنْ اٰمَنَ, أَنْعَمْتَ, مِنْ خَوْفٍ, عَل۪يمٌ حَك۪يمٌ.",
+      "İhfa (ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك): Nun gizlenip genizden 1 elif tutulur -> مِنْ قَبْلُ, كُنْتُمْ, مِنْ شَرِّ, أَنْفُسَكُمْ.",
+      "İklap (ب): Sakin nun veya tenvin 'm' sesine çevrilip 1 elif gunneli okunur -> مِنْ بَعْدِ (mim ba'di), أَنْبِئْهُمْ, سَم۪يعٌ بَص۪يرٌ."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Sakin Nun",
-        "definition": "Cezimli olan nûn harfine sakin nun denir ve kelime içinde hareketsiz olarak bulunur."
+        "concept": "İzhar (اَلْإِظْهَارُ — Açık Okuma)",
+        "definition": "Boğaz harfleri (أ هـ ع ح غ خ) gelince nun sesini gunnesiz açıkça okumaktır: مَنْ اٰمَنَ, مِنْ خَوْفٍ."
       },
       {
-        "concept": "Tenvin",
-        "definition": "İsimlerin sonuna gelen iki üstün, iki esre ve iki ötre seslerine tenvin adı verilir."
+        "concept": "6 Boğaz Harfi (İzhar)",
+        "definition": "أ (Elif/Hemze), هـ (He), ع (Ayn), ح (Ha), غ (Ğayn), خ (Hı) — Tenvin/sakin nun sonrası izhar yapar."
       },
       {
-        "concept": "Tecvit",
-        "definition": "Kur'an-ı Kerim'i harflerin mahreçlerine ve kurallarına uyarak güzel okuma ilmidir."
+        "concept": "İhfa (اَلْإِخْفَٓاءُ — Gizleyerek Okuma)",
+        "definition": "15 ihfa harfi gelince nun sesi dil damağa tam değdirilmeden 1 elif genizden tutulur: مِنْ قَبْلُ, كُنْتُمْ."
       },
       {
-        "concept": "İzhar",
-        "definition": "Sözlükte açıklamak ve belli etmek demektir; tecvitte ise sakin nun veya tenvini gizlemeden açıkça okumaktır."
+        "concept": "15 İhfa Harfi",
+        "definition": "ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك — İdgam (6), İzhar (6) ve İklap (1) dışındaki kalan 15 harftir."
       },
       {
-        "concept": "İzhar Harfleri",
-        "definition": "Boğaz harfleri olan hemze, he, ay, ha, hı ve gayn harfleridir."
+        "concept": "İklap (اَلْإِقْلَابُ — Çevirme)",
+        "definition": "Tek harfi ب (Be)'dir; sakin nun veya tenvini 'm' (م) sesine çevirerek 1 elif gunneli okutur: مِنْ بَعْدِ."
       },
       {
-        "concept": "İhfa",
-        "definition": "Sözlükte örtmek ve gizlemek anlamına gelir; tecvitte sakin nun veya tenvin sesini gizleyerek okumaktır."
+        "concept": "İzhar Örnekleri (Tenvinli)",
+        "definition": "عَل۪يمٌ حَك۪يمٌ (alîmün hakîmün), كُفُوًا أَحَدٌ (küfüven ehad), غَاسِقٍ إِذَا (ğâsikın izâ)."
       },
       {
-        "concept": "Gunne",
-        "definition": "Genizden ve burundan gelen, inleme sesine benzer özel ses tonuna gunne denir."
+        "concept": "İhfa Örnekleri (Tenvinli)",
+        "definition": "سَلَامٌ قَوْلًا (selâmün kavlen), قَوْمًا صَالِح۪ينَ (kavmen sâlihîn), شَيْءٍ قَد۪يرٌ."
       },
       {
-        "concept": "İklap",
-        "definition": "Sözlükte çevirmek ve döndürmek demektir; sakin nun veya tenvini mim harfine çevirerek okumaktır."
-      },
-      {
-        "concept": "İklap Harfi",
-        "definition": "İklap kuralının oluşmasını sağlayan tek harf bâ harfidir."
-      },
-      {
-        "concept": "Elif Miktarı",
-        "definition": "Bir parmağı kaldıracak veya indirecek kadar olan kısa süre ölçüsüne denir."
+        "concept": "İklap Örnekleri (Tenvinli)",
+        "definition": "سَم۪يعٌ بَص۪يرٌ (semî'um besîrun), أَنْبِئْهُمْ (embi'hüm), عَل۪يمٌ بِذَاتِ الصُّدُورِ."
       }
-    ]
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "💡 Anahtar Çıkarımlar & İpuçları",
-    "content": "<ul><li><strong>İzhar ile İhfanın Farkı:</strong> İzharda sakin nun ve tenvin sesleri boğaz harfleri yanında açıkça okunurken, ihfada ses gizlenerek gunne ile seslendirilir.</li><li><strong>İklap Harfinin Tekliği:</strong> İklap kuralının oluşması için sakin nun veya tenvinden sonra sadece bâ harfinin gelmesi gerekir ve n sesi mim harfine dönüşür.</li><li><strong>Gunne Süresi Ölçüsü:</strong> İhfa ve iklap kurallarında ses genizden çıkarılırken bir buçuk elif miktarı kadar tutulur, izharda ise bu uzatma yapılmaz.</li><li><strong>Kelime İçi ve Arası Durumu:</strong> İzhar, ihfa ve iklap kuralları hem iki kelime arasında ayrı ayrı kelimelerde hem de bazı durumlarda tek kelime içinde oluşabilir.</li></ul>"
+    "type": "categoryTable",
+    "title": "📊 Tenvin ve Sakin Nunun Hâlleri: İzhar, İhfa ve İklap - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "İzhar, İhfa ve İklap — Harfler, Kurallar ve Arapça Örnekler",
+    "description": "Tenvin ve sakin nunun bu üç hâlinin tam karşılaştırması:",
+    "categories": [
+      {
+        "name": "İzhar (Açık Okuma)",
+        "badge": "6 Boğaz Harfi",
+        "color": "emerald",
+        "items": [
+          "Harfler: أ هـ ع ح غ خ (Gunnesiz)",
+          "Sakin Nun: مَنْ اٰمَنَ • أَنْعَمْتَ • مِنْ خَوْفٍ",
+          "Tenvin: عَل۪يمٌ حَك۪يمٌ • عَذَابٌ أَل۪يمٌ"
+        ]
+      },
+      {
+        "name": "İhfa (Gizleyerek)",
+        "badge": "15 İhfa Harfi",
+        "color": "amber",
+        "items": [
+          "Harfler: ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك",
+          "Sakin Nun: مِنْ قَبْلُ • كُنْتُمْ • مِنْ شَرِّ • أَنْفُسَكُمْ",
+          "Tenvin: سَلَامٌ قَوْلًا • شَيْءٍ قَد۪يرٌ"
+        ]
+      },
+      {
+        "name": "İklap ('M'ye Çevirme)",
+        "badge": "1 Harf: ب",
+        "color": "indigo",
+        "items": [
+          "Harf: ب (Be) — 1 elif gunneli 'm' sesi",
+          "Kelime içi/dışı: أَنْبِئْهُمْ • مِنْ بَعْدِ (mim ba'di)",
+          "Tenvinli: سَم۪يعٌ بَص۪يرٌ (semî'um besîr)"
+        ]
+      }
+    ],
+    "isPublished": true
   },
   {
-    "type": "activityLink",
-    "isPublished": true,
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "unitId": "ACNDvhlmgWO1ai3MBYxa",
-    "topicId": "rGG6SbRDxwNku77MBRLR"
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "İzhar kuralında tenvin veya sakin nun boğaz harflerine uğrayınca açık okunur.",
+    "scrambledSentence": "İzhar boğaz uğrayınca kuralında veya nun okunur. harflerine açık tenvin sakin",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "İhfa on beş harften biri geldiğinde nun sesinin genizden gizlenerek okunmasıdır.",
+    "scrambledSentence": "nun İhfa gizlenerek genizden beş harften okunmasıdır. biri geldiğinde on sesinin",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "İklap tenvin ve sakin nundan sonra be harfi geldiğinde mime dönüştürülmesidir.",
+    "scrambledSentence": "dönüştürülmesidir. geldiğinde tenvin harfi be ve sonra nundan sakin İklap mime",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "مَنْ اٰمَنَ ve أَنْعَمْتَ kelimelerinde sakin nun boğaz harflerinden önce geldiği için İzhar vardır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "İhfa kuralında dil ucu üst damağa sıkıca bastırılır ve hiç geniz sesi verilmez.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "أَنْبِئْهُمْ ve سَم۪يعٌ بَص۪يرٌ örneklerinde ب harfinden önce geldikleri için İklap uygulanır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdaki Arapça kelimelerin hangisinde İHFA vardır?",
+    "options": [
+      "مِنْهَاجًا (minhâcen)",
+      "أَنْعَمْتَ (en'amte)",
+      "مِنْ بَعْدِ (mim ba'di)",
+      "كُنْتُمْ (küntüm)"
+    ],
+    "correctAnswer": "كُنْتُمْ (küntüm)",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "'عَذَابٌ أَل۪يمٌ' (azâbün elîmün) ifadesinde hangi tecvit kuralı uygulanır?",
+    "options": [
+      "İzhar",
+      "İhfa",
+      "İklap",
+      "İdgam-ı Mealgunne"
+    ],
+    "correctAnswer": "İzhar",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "'ذَنْبِهِمْ' (zembihim) kelimesinde sakin nun hangi sesle okunur?",
+    "options": [
+      "n",
+      "m (İklap)",
+      "l",
+      "r"
+    ],
+    "correctAnswer": "m (İklap)",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "مَنْ اٰمَنَ ve مِنْ خَوْفٍ örneklerinde boğaz harfleri sebebiyle nun açık okunur ve buna ___ denir.",
+    "options": [
+      "İzhar",
+      "İhfa",
+      "İklap",
+      "İdgam"
+    ],
+    "correctAnswer": "İzhar",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "مِنْ قَبْلُ ve مِنْ شَرِّ örneklerinde 15 harften biri geldiği için ___ kuralı vardır.",
+    "options": [
+      "İhfa",
+      "İzhar",
+      "İklap",
+      "Medd-i Lin"
+    ],
+    "correctAnswer": "İhfa",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "سَم۪يعٌ بَص۪يرٌ ve مِنْ بَعْدِ örneklerinde ___ harfi geldiği için İklap yapılır.",
+    "options": [
+      "ب (Be)",
+      "م (Mim)",
+      "ح (Ha)",
+      "ف (Fe)"
+    ],
+    "correctAnswer": "ب (Be)",
+    "isPublished": true
   }
 ]

@@ -1,410 +1,536 @@
 [
   {
     "type": "hookQuestion",
-    "isPublished": true,
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "Her türlü kötülükten korunmak için kimden yardım istemeliyiz?",
-    "thoughtStarter": "Felak Suresi'nin anlamını kendi cümlelerinizle anlatmayı deneyin."
+    "question": "Peygamber Efendimiz'in (s.a.v.) her gece yatmadan önce Nâs Suresi ile birlikte okuyup sığındığı Felak Suresi'nde (سُورَةُ الْفَلَقِ) hangi dört şerden korunmak isteriz?",
+    "thoughtStarter": "Felak Suresi'nin 5 ayetini Arapça metni, okunuşu, tecvit kuralları ve anlamıyla öğrenelim.",
+    "isPublished": true
   },
   {
     "type": "objectiveList",
-    "isPublished": true,
     "title": "🎯 Öğrenme Hedefleri",
     "items": [
-      "1. Felak Suresinin Kimliği ve Genel Özellikleri konusunu açıklayabileceksiniz.",
-      "2. Felak Suresinin Anlamı ve İçerdiği Sığınma Konuları konusunu açıklayabileceksiniz.",
-      "3. Haset Kavramı ve Ahlaki Boyutu konusunu açıklayabileceksiniz.",
-      "4. Felak Suresini Ezberleme ve Tilavet Yöntemi konusunu açıklayabileceksiniz.",
-      "Konuyla ilgili temel kavramları ve kuralları günlük Kur'an okumamıza uygulayabileceksiniz."
-    ]
+      "Felak Suresi'nin 5 ayetini Arapça harekeli yazısı ve doğru tecvitli okunuşuyla ezbere okuyabileceksiniz.",
+      "Sureden geçen Felak (اَلْفَلَقُ), Ğâsik (غَاسِقٍ), Neffâsât (اَلنَّفَّاثَاتِ) ve Hâsid (حَاسِدٍ) kavramlarını açıklayabileceksiniz.",
+      "Kötülüklerden, sihirden ve hasetten yalnız Yüce Allah'a sığınma (istiâze) bilincini kavrayabileceksiniz."
+    ],
+    "isPublished": true
   },
   {
     "type": "conceptExplanation",
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Felak",
-        "definition": "Sabah anlamına gelen ve terim olarak gecenin karanlığını yaran aydınlığı ifade eden Kur'an-ı Kerim kelimesidir."
+        "concept": "Felak Suresi (سُورَةُ الْفَلَقِ)",
+        "definition": "Kur'an'ın 113. suresidir, 5 ayettir; Nâs Suresi ile birlikte Muavvizeteyn olarak bilinir."
       },
       {
-        "concept": "Şer",
-        "definition": "Kötü, fena, bela gibi anlamlara gelen ve her türlü zararlı durumu kapsayan dini ve ahlaki bir kavramdır."
+        "concept": "اَلْفَلَقُ (el-Felak)",
+        "definition": "Sözlükte 'yarmak, sabah aydınlığı, şafak' demektir; gecenin karanlığını yarıp aydınlatan Allah'ı ifade eder."
       },
       {
-        "concept": "Haset",
-        "definition": "Başkasının elindeki maddi ve manevi imkânları kıskanıp bu imkânları kaybetmesini istemek demektir."
+        "concept": "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ (1. Ayet)",
+        "definition": "Kul eûzü birabbi'l-felak — De ki: Sabahın Rabbine sığınırım."
       },
       {
-        "concept": "Meal",
-        "definition": "Kur'an-ı Kerim ayetlerinin başka bir dildeki yaklaşık anlamını yansıtma ve açıklama çabasıdır."
+        "concept": "مِنْ شَرِّ مَا خَلَقَ (2. Ayet)",
+        "definition": "Min şerri mâ halak — Yarattığı şeylerin şerrinden (zararlı varlık ve olaylardan)."
       },
       {
-        "concept": "Mucize",
-        "definition": "Peygamberlerin Allah'ın izniyle gerçekleştirdiği, insan aklını aciz bırakan olağanüstü olaylardır."
+        "concept": "وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ (3. Ayet)",
+        "definition": "Ve min şerri ğâsikın izâ vekab — Karanlığı çöktüğü zaman gecenin şerrinden."
       },
       {
-        "concept": "Tilavet",
-        "definition": "Kur'an-ı Kerim'i kurallarına, mahreçlerine ve tecvit kaidelerine uygun olarak güzel bir sesle okumaktır."
+        "concept": "وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ (4. Ayet)",
+        "definition": "Ve min şerri'n-neffâsâti fi'l-ukad — Düğümlere üfleyenlerin (büyü ve fitne yapanların) şerrinden."
       },
       {
-        "concept": "Mahreç",
-        "definition": "Kur'an harflerinin ağız ve boğaz boşluğundan çıkış noktalarını belirleyen ses bilimi kuralıdır."
+        "concept": "وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ (5. Ayet)",
+        "definition": "Ve min şerri hâsidin izâ hased — Haset ettiği zaman hasetçinin (kıskancın) şerrinden."
       },
       {
-        "concept": "Tecvit",
-        "definition": "Kur'an harflerinin haklarına uyarak ve mahreçlerine dikkat ederek düzgün okumayı sağlayan ilim dalıdır."
-      },
-      {
-        "concept": "Şükür",
-        "definition": "İnsanın kendisine verilen nimetlerin sahibini bilmesi, O'na teşekkür etmesi ve memnuniyet duymasıdır."
-      },
-      {
-        "concept": "Mümin",
-        "definition": "Yüce Allah'a, peygamberlere ve İslam'ın temel inanç esaslarına kalpten inanıp bağlanan kimselerdir."
+        "concept": "Haset vs Gıpta",
+        "definition": "Haset başkasının elindeki nimetin yok olmasını istemektir (yasaktır); gıpta ise zarar istemeden özenmektir."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "activityLink",
-    "isPublished": true,
     "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
     "activityType": "/oyunlar/kelime-avi/oyun",
     "courseId": "jNuWVWjo3Mq4RegZIVVH",
     "unitId": "KrENViMJXNS0NcEGA9NA",
-    "topicId": "LpIqGNhO78sqRo6y3rWX"
+    "topicId": "LpIqGNhO78sqRo6y3rWX",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Felak suresi müminlere her türlü kötülükten ve hasetten sabahın Rabbine sığınmayı öğretir.",
+    "scrambledSentence": "Rabbine hasetten sığınmayı sabahın kötülükten her türlü suresi Felak müminlere ve öğretir.",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "4. Felak Suresi ve Anlamı - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Felak Suresi: Tam Arapça Metin ve Okunuşu (5 Ayet)"
+      },
+      {
+        "number": 2,
+        "title": "2. Sığınma Konuları, Kelimeler ve Haset Ahlakı"
+      },
+      {
+        "number": 3,
+        "title": "3. Tecvit Tahlili ve Peygamberimizin Sünneti"
+      }
+    ],
+    "isPublished": true
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "1. Felak Suresinin Kimliği ve Genel Özellikleri",
-    "content": "<ul><li><strong>İsminin Kaynağı:</strong> Felak suresi adını sabah anlamına gelen felak kelimesinden alır ve gecenin karanlığını yaran aydınlığı ifade eder.</li><li><strong>Temel Vurgu:</strong> Surede yaratılmışların verebileceği her türlü zararlardan ve şerlerden sadece Yüce Allah&#x27;a sığınmanın gereği vurgulanır.</li><li><strong>Sure Bilgileri:</strong> Kur&#x27;an-ı Kerim&#x27;in yüz on üçüncü suresi olan Felak suresi Mekke&#x27;de inmiştir ve toplam beş ayetten oluşur.</li><li><strong>Koruyucu Nitelik:</strong> Felak suresi namazlarda okunmasının yanında gece yatmadan önce hastalık ve korku gibi durumlarda koruyucu dua niyetiyle okunur.</li><li><strong>Peygamberimizin Uygulaması:</strong> Hz. Peygamber rahatsızlık anında ve gece yatağına gireceği sırada İhlas, Felak ve Nâs surelerini okuyup avuçlarına üflerdi.</li></ul>"
+    "title": "1. Felak Suresi: Tam Arapça Metin ve Okunuşu (5 Ayet)",
+    "content": "<ul><li>1) <mark>قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ</mark> — <em>Kul eûzü birabbi'l-felak.</em></li><li>2) <mark>مِنْ شَرِّ مَا خَلَقَ</mark> — <em>Min şerri mâ halak.</em></li><li>3) <mark>وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ</mark> — <em>Ve min şerri ğâsikın izâ vekab.</em></li><li>4) <mark>وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ</mark> — <em>Ve min şerri'n-neffâsâti fi'l-ukad.</em></li><li>5) <mark>وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ</mark> — <em>Ve min şerri hâsidin izâ hased.</em></li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-LpIqGNhO78sqRo6y3rWX-9-1",
+        "question": "Felak Suresi Kur'an-ı Kerim'in kaçıncı suresidir ve kaç ayettir?",
+        "options": [
+          "113. sure — 5 ayet",
+          "114. sure — 6 ayet",
+          "112. sure — 4 ayet",
+          "108. sure — 3 ayet"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-LpIqGNhO78sqRo6y3rWX-9-2",
+        "question": "Felak (اَلْفَلَقُ) kelimesinin sözlük anlamı nedir?",
+        "options": [
+          "Deniz dalgası",
+          "Yüce dağ",
+          "Gece karanlığı",
+          "Sabah aydınlığı / şafak"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-LpIqGNhO78sqRo6y3rWX-9-3",
+        "question": "Felak 3. ayette geçen 'غَاسِقٍ إِذَا وَقَبَ' ifadesinde tenvin (ٍ) + hemze (إِ) buluştuğu için hangi tecvit vardır?",
+        "options": [
+          "İklap",
+          "İzhar",
+          "İdgam-ı Mealgunne",
+          "İhfa"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-LpIqGNhO78sqRo6y3rWX-9-4",
+        "question": "Felak Suresi'nin her ayetinde tekrarlanan 'مِنْ شَرِّ' (min şerri) ifadesinde sakin nun + ش geldiği için hangi kural vardır?",
+        "options": [
+          "İzhar",
+          "İklap",
+          "İdgam-ı Bilâgunne",
+          "İhfa"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "2. Felak Suresinin Anlamı ve İçerdiği Sığınma Konuları",
-    "content": "<ul><li><strong>Sabahın Rabb&#x27;i:</strong> Sure başlangıcında Müslümanların her türlü tehlikeden kurtulması için Sabahın Rabb&#x27;ine sığınması gerektiği açıkça emredilir.</li><li><strong>Yaratılmışların Şerri:</strong> İkinci ayette Allah&#x27;ın yarattığı bütün mahlûkatın ve varlıkların olası zararlarından ve kötülüklerinden korunmak istenmektedir.</li><li><strong>Gecenin Karanlığı:</strong> Üçüncü ayette karanlığı çöktüğü zaman gecenin şerrinden ve gece ortaya çıkan tehlikelerden Allah&#x27;a sığınıldığı vurgulanır.</li><li><strong>Sihir ve Büyü:</strong> Dördüncü ayette düğümlere üfürenlerin, sihir ve büyü yapan kişilerin şerrinden ve zararlarından korunma amacı güdülür.</li><li><strong>Kıskançlık Şerri:</strong> Beşinci ayette ise haset ettiği, yani kıskançlık duyduğu vakit kıskanç kişinin şerrinden Allah&#x27;a sığınılması emredilir.</li></ul>"
+    "title": "2. Sığınma Konuları, Kelimeler ve Haset Ahlakı",
+    "content": "<ul><li><strong>1. ve 2. Ayet:</strong> Karanlığı yarıp sabahı (<mark>اَلْفَلَقُ</mark>) getiren Allah'a, yarattıklarının zararlarından sığınırız.</li><li><strong>3. Ayet (<mark>غَاسِقٍ إِذَا وَقَبَ</mark>):</strong> Karanlığı çöken gece vaktindeki görünmez tehlikelerden sığınırız.</li><li><strong>4. ve 5. Ayet:</strong> Düğümlere üfleyen büyücülerin (<mark>اَلنَّفَّاثَاتِ</mark>) ve haset edip kötülük düşünen kıskançların (<mark>حَاسِدٍ إِذَا حَسَدَ</mark>) şerrinden Allah'a sığınırız. Haset kalbi kirleten bir hastalıktır; mümin gıpta eder ama asla haset etmez.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Kur'an'ın 113. suresi olan Felak Suresi 'قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ' diyerek [1] Rabbine sığınmayı emreder.\nSurede yarattıkların şerrinden, karanlık geceden (غَاسِقٍ إِذَا وَقَبَ), düğümlere üfleyenlerden ve [2] (حَاسِدٍ إِذَا حَسَدَ) şerrinden Allah'a sığınılır.\nFelak ve Nâs surelerine birlikte '[3]' adı verilir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "sabahın",
+        "hint": "el-Felak"
+      },
+      {
+        "id": "2",
+        "targetWord": "hasetçinin",
+        "hint": "Kıskançlık yapanın"
+      },
+      {
+        "id": "3",
+        "targetWord": "Muavvizeteyn",
+        "hint": "İki sığınma suresi"
+      }
+    ],
+    "distractors": [
+      "tertil",
+      "idgam"
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "3. Haset Kavramı ve Ahlaki Boyutu",
-    "content": "<ul><li><strong>Hasetin Anlamı:</strong> Haset, kıskançlık ve çekememezlik anlamına gelir; başkasının sahip olduğu imkânların yok olmasını istemektir.</li><li><strong>Dinimizin Bakışı:</strong> İslam dini hasedi çirkin bir davranış olarak kabul eder ve haset etmeyi inkârcı kimselerin niteliklerinden sayar.</li><li><strong>Amelleri Tüketmesi:</strong> Hadisişeriflerde ateşin odunu yakıp tükettiği gibi haset de iyi amelleri ve güzel işleri yakıp bitirir.</li><li><strong>Mutsuzluk Kaynağı:</strong> Sürekli başkalarıyla kıyaslama yapmak ve kıskançlık duygusu beslemek insanı mutsuzluğa iter ve iç huzurunu bozar.</li><li><strong>Şükür İlacı:</strong> Hasetten kurtulmanın en etkili yolu tövbe etmek, kişinin kendine odaklanması ve sahip olduğu nimetlere şükretmesidir.</li></ul>"
+    "title": "3. Tecvit Tahlili ve Peygamberimizin Sünneti",
+    "content": "<ul><li><strong>Tecvit Uygulamaları:</strong> <mark>مِنْ شَرِّ</mark> (4 ayette de İhfa!), <mark>غَاسِقٍ إِذَا</mark> ve <mark>حَاسِدٍ إِذَا</mark> (tenvin + إ = İzhar!), <mark>أَعُوذُ / إِذَا</mark> (peltek ذ), <mark>النَّفَّاثَاتِ</mark> (peltek ث + Elif-Lâm Şemsiye), ayet sonlarında durulunca <mark>الْفَلَقْ / خَلَقْ / وَقَبْ / الْعُقَدْ / حَسَدْ</mark> (Kalkale!).</li><li><strong>Sünnet:</strong> Hz. Peygamber (s.a.v.) yatmadan önce İhlas, Felak ve Nâs surelerini okuyup ellerine üfler ve vücudunu sıvazlardı.</li></ul>",
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "4. Felak Suresini Ezberleme ve Tilavet Yöntemi",
-    "content": "<ul><li><strong>Abdest ve Hazırlık:</strong> Felak suresini ezberleme ve okuma çalışması yaparken abdestli olmaya ve Kur&#x27;an edep kurallarına özen gösterilmelidir.</li><li><strong>Dinleme ve Tekrar:</strong> Surenin okunuşu harf, hareke ve işaretlerin telaffuz özelliklerine dikkat edilerek ses kayıtlarından dinlenmelidir.</li><li><strong>Mahreç Uyumu:</strong> Sure yüzünden okunurken ve ezberlenirken harflerin mahreçlerine uygun olarak doğru telaffuz edilmesine dikkat edilir.</li><li><strong>Adım Adım Ezber:</strong> Ezberleme aşamasında euzübesmele çekilir, ayetler tek tek ezberlenip ardından önceki ayetlerle birleştirilerek okunur.</li><li><strong>Tecvit Kuralları:</strong> Sure içinde yer alan tecvit kuralları tespit edilerek bu kurallara uygun biçimde öğretmen huzurunda okunmalıdır.</li></ul>"
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "yarisma",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-LpIqGNhO78sqRo6y3rWX-13-1",
+        "question": "'وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ' (4. ayet) ifadesi kimlerin şerrinden sığınmayı bildirir?",
+        "options": [
+          "Yalnızca vahşi hayvanların",
+          "Zalim kralların",
+          "Yalancı şahitlerin",
+          "Düğümlere üfleyen büyücü ve fitnecilerin"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-LpIqGNhO78sqRo6y3rWX-13-2",
+        "question": "Başkasında bulunan bir nimetin ondan gidip yok olmasını istemeye ne ad verilir ve surede nasıl geçer?",
+        "options": [
+          "İhlas — أَحَدٌ",
+          "Gıpta — مُبَارَكٌ",
+          "Haset — حَاسِدٍ إِذَا حَسَدَ",
+          "Tevekkül — صَبْرٌ"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-LpIqGNhO78sqRo6y3rWX-13-3",
+        "question": "Felak ve Nâs surelerinin ikisine birden 'iki koruyucu / sığınma suresi' anlamında ne ad verilir?",
+        "options": [
+          "Muavvizeteyn (اَلْمُعَوِّذَتَيْنِ)",
+          "Seb'u'l-Mesânî",
+          "Hâmîm",
+          "Ümmü'l-Kitab"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-LpIqGNhO78sqRo6y3rWX-13-4",
+        "question": "Felak Suresi ayet sonlarında (الْفَلَقْ - خَلَقْ - وَقَبْ - الْعُقَدْ - حَسَدْ) durulunca hangi tecvit sesi duyulur?",
+        "options": [
+          "İklap",
+          "Gunne",
+          "Kalkale (vurgulu yankı)",
+          "Medd-i Lin"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
   },
   {
     "type": "flashcard",
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Felak",
-        "definition": "Sabah anlamına gelen ve terim olarak gecenin karanlığını yaran aydınlığı ifade eden Kur'an-ı Kerim kelimesidir."
+        "term": "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ (Felak 1)",
+        "definition": "Kul eûzü birabbi'l-felak — De ki: Sabahın (şafağın) Rabbine sığınırım."
       },
       {
-        "term": "Şer",
-        "definition": "Kötü, fena, bela gibi anlamlara gelen ve her türlü zararlı durumu kapsayan dini ve ahlaki bir kavramdır."
+        "term": "مِنْ شَرِّ مَا خَلَقَ (Felak 2)",
+        "definition": "Min şerri mâ halak — Yarattığı şeylerin şerrinden."
       },
       {
-        "term": "Haset",
-        "definition": "Başkasının elindeki maddi ve manevi imkânları kıskanıp bu imkânları kaybetmesini istemek demektir."
+        "term": "وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ (Felak 3)",
+        "definition": "Ve min şerri ğâsikın izâ vekab — Karanlığı çöktüğü zaman gecenin şerrinden."
       },
       {
-        "term": "Meal",
-        "definition": "Kur'an-ı Kerim ayetlerinin başka bir dildeki yaklaşık anlamını yansıtma ve açıklama çabasıdır."
+        "term": "وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ (Felak 4)",
+        "definition": "Ve min şerri'n-neffâsâti fi'l-ukad — Düğümlere üfleyenlerin (büyücülerin) şerrinden."
       },
       {
-        "term": "Mucize",
-        "definition": "Peygamberlerin Allah'ın izniyle gerçekleştirdiği, insan aklını aciz bırakan olağanüstü olaylardır."
+        "term": "وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ (Felak 5)",
+        "definition": "Ve min şerri hâsidin izâ hased — Haset ettiği zaman hasetçinin şerrinden."
       },
       {
-        "term": "Tilavet",
-        "definition": "Kur'an-ı Kerim'i kurallarına, mahreçlerine ve tecvit kaidelerine uygun olarak güzel bir sesle okumaktır."
+        "term": "اَلْمُعَوِّذَتَيْنِ (Muavvizeteyn)",
+        "definition": "Felak ve Nâs surelerine birlikte verilen 'iki sığınma suresi' ismi."
       },
       {
-        "term": "Mahreç",
-        "definition": "Kur'an harflerinin ağız ve boğaz boşluğundan çıkış noktalarını belirleyen ses bilimi kuralıdır."
+        "term": "مِنْ شَرِّ (İhfa) & غَاسِقٍ إِذَا (İzhar)",
+        "definition": "نْ + ش harfinde ihfa; ٍ + إ harfinde izhar tecvidi uygulanır."
       },
       {
-        "term": "Tecvit",
-        "definition": "Kur'an harflerinin haklarına uyarak ve mahreçlerine dikkat ederek düzgün okumayı sağlayan ilim dalıdır."
-      },
-      {
-        "term": "Şükür",
-        "definition": "İnsanın kendisine verilen nimetlerin sahibini bilmesi, O'na teşekkür etmesi ve memnuniyet duymasıdır."
-      },
-      {
-        "term": "Mümin",
-        "definition": "Yüce Allah'a, peygamberlere ve İslam'ın temel inanç esaslarına kalpten inanıp bağlanan kimselerdir."
+        "term": "Haset vs Gıpta",
+        "definition": "Haset başkasındaki nimetin yok olmasını istemektir (zararlıdır); gıpta ise hayırlı olana özenmektir."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "correctAnswer": "FELAK",
-        "scrambledWord": "KEAFL",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Felak\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (سُورَةُ الْفَلَقِ): \"FELAK\"",
+        "scrambledWord": "KALEF",
+        "correctAnswer": "FELAK"
       },
       {
-        "correctAnswer": "HASET",
-        "scrambledWord": "SHATE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Haset\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَلْفَلَقُ anlamı): \"ŞAFAK\"",
+        "scrambledWord": "KŞFAA",
+        "correctAnswer": "ŞAFAK"
       },
       {
-        "correctAnswer": "MAHREÇ",
-        "scrambledWord": "AMHERÇ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mahreç\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (غَاسِقٍ — Karanlık gece): \"ĞÂSİK\"",
+        "scrambledWord": "ÂĞİKS",
+        "correctAnswer": "ĞÂSİK"
       },
       {
-        "correctAnswer": "MEAL",
-        "scrambledWord": "EALM",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Meal\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Düğümlere üfleyenler): \"NEFFÂSÂT\"",
+        "scrambledWord": "TSFNFEÂÂ",
+        "correctAnswer": "NEFFÂSÂT"
       },
       {
-        "correctAnswer": "MUCIZE",
-        "scrambledWord": "CUMEIZ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mucize\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (حَاسِدٍ إِذَا حَسَدَ): \"HASET\"",
+        "scrambledWord": "AESTH",
+        "correctAnswer": "HASET"
       },
       {
-        "correctAnswer": "MÜMIN",
-        "scrambledWord": "MNMÜI",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mümin\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Zarar istemeden özenme): \"GIPTA\"",
+        "scrambledWord": "AIPGT",
+        "correctAnswer": "GIPTA"
       },
       {
-        "correctAnswer": "TECVIT",
-        "scrambledWord": "ITTCVE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tecvit\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (أَعُوذُ (İstiâze)): \"SIĞINMA\"",
+        "scrambledWord": "SAMĞIIN",
+        "correctAnswer": "SIĞINMA"
       },
       {
-        "correctAnswer": "TILAVET",
-        "scrambledWord": "ITEVTLA",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tilavet\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (ق / ب / د son vurgusu): \"KALKALE\"",
+        "scrambledWord": "LAAKELK",
+        "correctAnswer": "KALKALE"
       }
-    ]
-  },
-  {
-    "type": "categoryTable",
-    "isPublished": true,
-    "title": "4. Felak Suresi ve Anlamı - Sınıflandırma Tablosu",
-    "tableTitle": "4. Felak Suresi ve Anlamı Kavram ve Bilgi Tablosu",
-    "description": "Felak Suresinin kimliği, anlamı, içerdiği sığınma dualeri ve günlük hayattaki yeri.",
-    "categories": [
-      {
-        "name": "1. Felak Suresinin Kimliği ve Genel Özellikleri",
-        "badge": "Surenin iniş yeri, ayet sayısı ve isminin kök",
-        "color": "emerald",
-        "items": [
-          "İsminin Kaynağı: Felak suresi adını sabah anlamına gelen felak kelimesinden alır ve gecenin karanlığını yaran aydınlığı ifade eder.",
-          "Temel Vurgu: Surede yaratılmışların verebileceği her türlü zararlardan ve şerlerden sadece Yüce Allah'a sığınmanın gereği vurgulanır."
-        ]
-      },
-      {
-        "name": "2. Felak Suresinin Anlamı ve İçerdiği Sığınma Konuları",
-        "badge": "Ayetlerin teker teker açıkladığı kötülük çeşi",
-        "color": "amber",
-        "items": [
-          "Sabahın Rabb'i: Sure başlangıcında Müslümanların her türlü tehlikeden kurtulması için Sabahın Rabb'ine sığınması gerektiği açıkça emredilir.",
-          "Yaratılmışların Şerri: İkinci ayette Allah'ın yarattığı bütün mahlûkatın ve varlıkların olası zararlarından ve kötülüklerinden korunmak istenmektedir."
-        ]
-      },
-      {
-        "name": "3. Haset Kavramı ve Ahlaki Boyutu",
-        "badge": "Kıskançlığın insan ruhuna ve toplumsal yaşama",
-        "color": "indigo",
-        "items": [
-          "Hasetin Anlamı: Haset, kıskançlık ve çekememezlik anlamına gelir; başkasının sahip olduğu imkânların yok olmasını istemektir.",
-          "Dinimizin Bakışı: İslam dini hasedi çirkin bir davranış olarak kabul eder ve haset etmeyi inkârcı kimselerin niteliklerinden sayar."
-        ]
-      }
-    ]
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Hz. Peygamber yatmadan önce Felak ve Nâs okurdu",
-    "scrambledSentence": "yatmadan Hz. Nâs önce okurdu Peygamber ve Felak"
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "Surede gece karanlığının şerrinden Allah'a sığınılır",
-    "scrambledSentence": "gece Allah'a sığınılır şerrinden karanlığının Surede"
-  },
-  {
-    "type": "trueFalseList",
-    "isPublished": true,
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
-    "questions": [
-      {
-        "statement": "Felak Suresi, Kur'an-ı Kerim'in 113. suresidir.",
-        "isTrue": true
-      },
-      {
-        "statement": "Felak Suresi Medine'de indirilmiştir.",
-        "isTrue": false
-      },
-      {
-        "statement": "Felak Suresi beş ayetten oluşur.",
-        "isTrue": true
-      },
-      {
-        "statement": "Felak kelimesi sabah aydınlığı anlamına gelir.",
-        "isTrue": true
-      }
-    ]
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 1",
-    "question": "Felak Suresi, Kur'an-ı Kerim'in kaçıncı suresidir?",
-    "options": [
-      "113.",
-      "114.",
-      "112.",
-      "106."
     ],
-    "correctAnswer": "113."
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 2",
-    "question": "Felak Suresi kaç ayetten oluşur?",
-    "options": [
-      "Beş",
-      "Üç",
-      "Dört",
-      "Altı"
-    ],
-    "correctAnswer": "Beş"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 3",
-    "question": "Felak kelimesinin anlamı nedir?",
-    "options": [
-      "Sabah aydınlığı",
-      "Gece karanlığı",
-      "Yıldız",
-      "Ay"
-    ],
-    "correctAnswer": "Sabah aydınlığı"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Felak Suresi, Kur'an-ı Kerim'in ___ suresidir.",
-    "options": [
-      "113.",
-      "114.",
-      "112.",
-      "106."
-    ],
-    "correctAnswer": "113."
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Felak Suresi ___ ayetten oluşur.",
-    "options": [
-      "beş",
-      "üç",
-      "dört",
-      "altı"
-    ],
-    "correctAnswer": "beş"
+    "isPublished": true
   },
   {
     "type": "notebookNote",
-    "isPublished": true,
     "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
-    "noteTitle": "4. Felak Suresi ve Anlamı - Önemli Ders Notları & Anahtar Kavramlar",
-    "suggestedMinutes": 6,
+    "noteTitle": "4. Felak Suresi ve Anlamı - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "[BAŞLIK] FELAK SURESI TEMEL BILGILER",
-      "1. Felak suresi adını sabah aydınlığı anlamına gelen felak kelimesinden alır.",
-      "2. Kur'an-ı Kerim'in 113. suresi olup Mekke'de inmiştir ve 5 ayettir.",
-      "3. Surede yaratılmışların şerrinden sadece Yüce Allah'a sığınmak emredilir.",
-      "[BAŞLIK] SIĞINILAN DURUMLAR VE HASET",
-      "4. Gece karanlığının, düğümlere üfürenlerin ve hasetçinin şerrinden Allah'a sığınılır.",
-      "5. Haset, başkasının nimetini kıskanmak ve onun bu nimetleri kaybetmesini istemektir.",
-      "6. Haset ateşin odunu yaktığı gibi insanın iyi amellerini ve sevaplarını tüketir.",
-      "[BAŞLIK] OKUNUŞ VE DUA ANLAMI",
-      "7. Felak suresi namazlarda okunduğu gibi gece yatmadan önce dua niyetiyle de okunur.",
-      "8. Hz. Peygamber yatmadan önce Felak ve Nâs surelerini okuyup avuçlarına üflerdi."
+      "Felak Suresi (113/5 ayet): قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ • مِنْ شَرِّ مَا خَلَقَ • وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ • وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ • وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ.",
+      "Felak 'sabah aydınlığı/şafak' demektir; Nâs Suresi ile birlikte 'Muavvizeteyn' (iki sığınma suresi) olarak anılır.",
+      "Surede yaratılmışların şerrinden, çöken gece karanlığından, büyücülerin düğümlere üflemesinden ve hasetçiden Allah'a sığınılır.",
+      "Tecvit: مِنْ شَرِّ (İhfa), غَاسِقٍ إِذَا / حَاسِدٍ إِذَا (İzhar), ayet sonlarında Kalkale (ق ب د)."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Felak",
-        "definition": "Sabah anlamına gelen ve terim olarak gecenin karanlığını yaran aydınlığı ifade eden Kur'an-ı Kerim kelimesidir."
+        "concept": "Felak Suresi (سُورَةُ الْفَلَقِ)",
+        "definition": "Kur'an'ın 113. suresidir, 5 ayettir; Nâs Suresi ile birlikte Muavvizeteyn olarak bilinir."
       },
       {
-        "concept": "Şer",
-        "definition": "Kötü, fena, bela gibi anlamlara gelen ve her türlü zararlı durumu kapsayan dini ve ahlaki bir kavramdır."
+        "concept": "اَلْفَلَقُ (el-Felak)",
+        "definition": "Sözlükte 'yarmak, sabah aydınlığı, şafak' demektir; gecenin karanlığını yarıp aydınlatan Allah'ı ifade eder."
       },
       {
-        "concept": "Haset",
-        "definition": "Başkasının elindeki maddi ve manevi imkânları kıskanıp bu imkânları kaybetmesini istemek demektir."
+        "concept": "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ (1. Ayet)",
+        "definition": "Kul eûzü birabbi'l-felak — De ki: Sabahın Rabbine sığınırım."
       },
       {
-        "concept": "Meal",
-        "definition": "Kur'an-ı Kerim ayetlerinin başka bir dildeki yaklaşık anlamını yansıtma ve açıklama çabasıdır."
+        "concept": "مِنْ شَرِّ مَا خَلَقَ (2. Ayet)",
+        "definition": "Min şerri mâ halak — Yarattığı şeylerin şerrinden (zararlı varlık ve olaylardan)."
       },
       {
-        "concept": "Mucize",
-        "definition": "Peygamberlerin Allah'ın izniyle gerçekleştirdiği, insan aklını aciz bırakan olağanüstü olaylardır."
+        "concept": "وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ (3. Ayet)",
+        "definition": "Ve min şerri ğâsikın izâ vekab — Karanlığı çöktüğü zaman gecenin şerrinden."
       },
       {
-        "concept": "Tilavet",
-        "definition": "Kur'an-ı Kerim'i kurallarına, mahreçlerine ve tecvit kaidelerine uygun olarak güzel bir sesle okumaktır."
+        "concept": "وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ (4. Ayet)",
+        "definition": "Ve min şerri'n-neffâsâti fi'l-ukad — Düğümlere üfleyenlerin (büyü ve fitne yapanların) şerrinden."
       },
       {
-        "concept": "Mahreç",
-        "definition": "Kur'an harflerinin ağız ve boğaz boşluğundan çıkış noktalarını belirleyen ses bilimi kuralıdır."
+        "concept": "وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ (5. Ayet)",
+        "definition": "Ve min şerri hâsidin izâ hased — Haset ettiği zaman hasetçinin (kıskancın) şerrinden."
       },
       {
-        "concept": "Tecvit",
-        "definition": "Kur'an harflerinin haklarına uyarak ve mahreçlerine dikkat ederek düzgün okumayı sağlayan ilim dalıdır."
-      },
-      {
-        "concept": "Şükür",
-        "definition": "İnsanın kendisine verilen nimetlerin sahibini bilmesi, O'na teşekkür etmesi ve memnuniyet duymasıdır."
-      },
-      {
-        "concept": "Mümin",
-        "definition": "Yüce Allah'a, peygamberlere ve İslam'ın temel inanç esaslarına kalpten inanıp bağlanan kimselerdir."
+        "concept": "Haset vs Gıpta",
+        "definition": "Haset başkasının elindeki nimetin yok olmasını istemektir (yasaktır); gıpta ise zarar istemeden özenmektir."
       }
-    ]
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "💡 Anahtar Çıkarımlar & İpuçları",
-    "content": "<ul><li><strong>Felak Suresinin Temel Amacı:</strong> Felak suresi sadece kelimeleri ezberlemek için değil, yaratılmışların şerrinden yalnızca Yüce Allah&#x27;a sığınma bilincini kazanmak için okunur.</li><li><strong>Haset ve Kıskançlık Ayrımı:</strong> Haset, başkasındaki nimetin yok olmasını istemek olduğu için İslam&#x27;da yasaklanmıştır; gıpta ise kişinin nimetin kendisinde de olmasını istemesidir.</li><li><strong>Muavvizeteyn Kavramı:</strong> Felak ve Nâs surelerine insanları kötülüklerden koruduğu için sığınma sureleri anlamına gelen Muavvizeteyn adı verilmektedir.</li><li><strong>Ezber Sırasında Dikkat:</strong> Sure ezberlenirken harflerin mahreçlerine ve hareke uzatmalarına dikkat edilmeli, acele etmeden tecvit kurallarına uyulmalıdır.</li></ul>"
+    "type": "categoryTable",
+    "title": "📊 Felak Suresi ve Anlamı - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "Felak Suresi — 5 Ayet Arapça Metin, Okunuş ve Tecvitler",
+    "description": "Ayetlerin anlamları ve içindeki tecvit kuralları:",
+    "categories": [
+      {
+        "name": "1-2. Ayetler",
+        "badge": "Sabahın Rabbi",
+        "color": "emerald",
+        "items": [
+          "1: قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ (Sabahın Rabbine sığınırım)",
+          "2: مِنْ شَرِّ مَا خَلَقَ (Yarattıklarının şerrinden)",
+          "Tecvit: أَعُوذُ (peltek ذ) • مِنْ شَرِّ (İhfa)"
+        ]
+      },
+      {
+        "name": "3-4. Ayetler",
+        "badge": "Gece & Sihir",
+        "color": "amber",
+        "items": [
+          "3: وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ (Çöken gecenin şerrinden)",
+          "4: وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ (Düğümlere üfleyenler)",
+          "Tecvit: غَاسِقٍ إِذَا (İzhar) • النَّفَّاثَاتِ (Şemsiye + ث)"
+        ]
+      },
+      {
+        "name": "5. Ayet & Sünnet",
+        "badge": "Hasetten Sığınma",
+        "color": "indigo",
+        "items": [
+          "5: وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ (Hasetçinin şerrinden)",
+          "Muavvizeteyn: Felak + Nâs (Yatarken okumak sünnettir)"
+        ]
+      }
+    ],
+    "isPublished": true
   },
   {
-    "type": "activityLink",
-    "isPublished": true,
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "unitId": "KrENViMJXNS0NcEGA9NA",
-    "topicId": "LpIqGNhO78sqRo6y3rWX"
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Felak suresi müminlere her türlü kötülükten sabahın Rabbine sığınmayı öğretir.",
+    "scrambledSentence": "kötülükten türlü müminlere Felak sabahın sığınmayı Rabbine suresi öğretir. her",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Haset başkasının elindeki nimetin yok olmasını istemek gibi kötü bir huydur.",
+    "scrambledSentence": "bir elindeki istemek Haset huydur. olmasını gibi nimetin yok başkasının kötü",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Peygamber Efendimiz yatmadan önce İhlas Felak ve Nas surelerini okurdu.",
+    "scrambledSentence": "İhlas yatmadan Peygamber ve surelerini Efendimiz önce okurdu. Felak Nas",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Felak Suresi 5 ayetten oluşan 113. suredir ve Mekkîdir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Felak Suresi'nde sığınılan 4. ayet ifadesi 'sabahın aydınlığına sığınmamak' anlamına gelir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "مِنْ شَرِّ ifadesinde sakin nun sonrası ش geldiği için İhfa kuralı uygulanır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdaki Arapça ayetlerden hangisi 'Karanlığı çöktüğü zaman gecenin şerrinden' anlamına gelir?",
+    "options": [
+      "وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+      "مِنْ شَرِّ مَا خَلَقَ",
+      "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ",
+      "وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ"
+    ],
+    "correctAnswer": "وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Felak Suresi 1. ayetteki 'أَعُوذُ' kelimesinde yer alan peltek harf hangisidir?",
+    "options": [
+      "ث",
+      "ذ (أَعُوذُ)",
+      "ظ",
+      "ز"
+    ],
+    "correctAnswer": "ذ (أَعُوذُ)",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Başkasının sahip olduğu iyilik ve başarıya onun zararını istemeden imrenmeye ne denir?",
+    "options": [
+      "Haset",
+      "Kibir",
+      "Gıpta",
+      "İsraf"
+    ],
+    "correctAnswer": "Gıpta",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Felak Suresi 1. ayeti 'قُلْ أَعُوذُ بِرَبِّ ___' (Sabahın Rabbine sığınırım) cümlesidir.",
+    "options": [
+      "الْفَلَقِ (el-felak)",
+      "النَّاسِ",
+      "الْعَالَم۪ينَ",
+      "الْبَيْتِ"
+    ],
+    "correctAnswer": "الْفَلَقِ (el-felak)",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Felak ve Nâs surelerine birlikte iki sığınma suresi anlamında ___ denir.",
+    "options": [
+      "Muavvizeteyn",
+      "Ümmü'l-Kitab",
+      "Hâmîm",
+      "Mufassal"
+    ],
+    "correctAnswer": "Muavvizeteyn",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "5. ayetteki 'حَاسِدٍ إِذَا ___' ifadesi haset edenin şerrinden sığınmayı bildirir.",
+    "options": [
+      "حَسَدَ (hased)",
+      "وَقَبَ",
+      "خَلَقَ",
+      "أَحَدٌ"
+    ],
+    "correctAnswer": "حَسَدَ (hased)",
+    "isPublished": true
   }
 ]

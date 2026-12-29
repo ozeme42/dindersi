@@ -1,408 +1,535 @@
 [
   {
-    "isPublished": true,
-    "thoughtStarter": "Sizce Kur'an-ı Kerim'in ayet, sure, cüz ve hiziplere ayrılmış olması günlük okumalarımızı ve ezberlerimizi nasıl kolaylaştırıyor? Fikirlerinizi arkadaşlarınızla paylaşın.",
-    "question": "Bir kütüphanedeki binlerce kitabın içinde aradığımız bir bilgiyi kolayca bulmak için kitaplar bölümlere ve raflara ayrılır. Peki, Kur'an-ı Kerim'in iç düzeni olmasaydı onu okumak ve öğrenmek nasıl olurdu?",
-    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "type": "hookQuestion",
-    "tag": "Merak & Düşünce Sorusu"
-  },
-  {
-    "title": "🎯 Öğrenme Hedefleri",
-    "items": [
-      "Vahiy kavramını ve Kur'an-ı Kerim'in indiriliş sürecini doğru şekilde açıklayabileceksiniz.",
-      "Kur'an-ı Kerim'in iç düzenini sağlayan ayet, sure, cüz ve hizip kavramlarını ayırt edebileceksiniz.",
-      "Kur'an-ı Kerim sayfaları üzerindeki iç düzen işaretlerini tanıyıp günlük okumalarınızda kullanabileceksiniz."
-    ],
-    "isPublished": true,
-    "type": "objectiveList"
-  },
-  {
-    "title": "Anahtar Kavramlar",
-    "items": [
-      {
-        "concept": "Vahiy",
-        "definition": "Allah'ın buyruk, yasak ve öğütlerini özel yollarla peygamberlerine iletmesi."
-      },
-      {
-        "concept": "Cüz",
-        "definition": "İlahi kitabımızın yirmi sayfadan oluşan otuz eşit bölümünden her biri."
-      },
-      {
-        "definition": "Her hayırlı işe başlarken okunan, Rahman ve Rahim olan Allah'ın adıyla ifadesi.",
-        "concept": "Besmele"
-      },
-      {
-        "concept": "Kur'an-ı Kerim",
-        "definition": "Yüce Allah tarafından Hz. Muhammed'e indirilen son ilahi kitap."
-      },
-      {
-        "definition": "İlahi kitabımızın her cüzünün beş sayfalık bölümü.",
-        "concept": "Hizip"
-      },
-      {
-        "concept": "Sure",
-        "definition": "İlahi kitapta bulunan, belirli sayıda cümleleri içeren yüz on dört ana bölümden her biri."
-      },
-      {
-        "concept": "Ayet Durağı",
-        "definition": "Okuma yaparken cümlelerin bittiğini ve diğerinin başladığını gösteren yuvarlak işaretler."
-      },
-      {
-        "concept": "Vahiy Kâtibi",
-        "definition": "İndirilen ilahi sözleri Peygamberimizin emriyle yazıya geçiren görevliler."
-      },
-      {
-        "definition": "İlahi kitabımızın surelerini oluşturan, özel işaretlerle ayrılmış her bir cümle.",
-        "concept": "Ayet"
-      },
-      {
-        "definition": "Allah'ın vahiylerini peygamberlere ulaştırmakla görevli olan melek.",
-        "concept": "Cebrail"
-      }
-    ],
-    "type": "conceptExplanation"
-  },
-  {
-    "activityType": "/oyunlar/kelime-avi/oyun",
-    "activityLabel": "Kelime Avı",
-    "title": "🎮 Kelime Avı Etkinliği",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
-    "isPublished": false,
-    "unitId": "waqliNVrLS4mJP6QVbBS",
-    "type": "activityLink"
-  },
-  {
-    "pdfUrl": "https://drive.google.com/file/d/1Jc4sMw_yST8Z4Nv_LLh_lzG9h9fjWWh9/view?usp=drive_link",
-    "title": "PDF / Sunu Slaytı",
-    "type": "pdfSlide"
-  },
-  {
-    "isPublished": true,
-    "title": "📊 Kur'an-ı Kerim'in İç Düzeni ve Bölümleri Tablosu",
-    "categories": [
-      {
-        "items": [
-          "Surelerin içinde yer alan vahiy cümleleridir.",
-          "Ayetlerin sonlarında 'durak' adı verilen özel işaretler bulunur.",
-          "Uzunlukları bir harften bir sayfaya kadar değişebilir."
-        ],
-        "name": "Ayet",
-        "color": "emerald",
-        "badge": "En Küçük Yapı Birimi"
-      },
-      {
-        "items": [
-          "Ayetlerin bir araya gelmesiyle oluşan ana bölümlerdir.",
-          "Kur'an-ı Kerim'de toplam 114 sure bulunmaktadır.",
-          "Farklı uzunluklarda ve isimlerde düzenlenmiştir."
-        ],
-        "name": "Sure",
-        "badge": "Ayet Topluluğu",
-        "color": "amber"
-      },
-      {
-        "items": [
-          "Cüz: Kur'an-ı Kerim'in 20 sayfadan oluşan her bir bölümüdür (Toplam 30 cüz).",
-          "Hizip: Cüzlerin 5 sayfalık her bir alt bölümüdür (Her cüzde 4 hizip, toplam 120 hizip).",
-          "Düzenli Kur'an okumayı ve hatim yapmayı kolaylaştırır."
-        ],
-        "name": "Cüz ve Hizip",
-        "badge": "Sayfa ve Okuma Bölümleri",
-        "color": "indigo"
-      }
-    ],
-    "type": "categoryTable",
-    "description": "Kur'an-ı Kerim okumayı, anlamayı ve takip etmeyi kolaylaştırmak için belirli bir iç düzene göre bölümlenmiştir.",
-    "tableTitle": "Kur'an-ı Kerim'i Oluşturan Temel Bölümler ve Özellikleri"
-  },
-  {
-    "content": "<ul><li>Vahiy, Allah'ın buyruk, yasak ve öğütlerini peygamberlerine özel yollarla iletmesidir.</li><li>Kur'an-ı Kerim, Vahiy Meleği Hz. Cebrail aracılığıyla Hz. Muhammed'e (sav) indirilmiştir.</li><li>Kur'an-ı Kerim tek bir defada değil, yaklaşık 23 yılda parça parça indirilmiştir.</li><li>Yüce Allah, Kur'an-ı Kerim'i kıyamete kadar kendi koruması altında tutacağını bildirmiştir.</li></ul>",
-    "title": "1. Vahiy ve Kur'an-ı Kerim'in İndiriliş Süreci",
-    "type": "content",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Ayetlerin ve surelerin iniş sırasına göre değil de bugün elimizdeki Mushaf düzenine göre sıralanmasının bize nasıl bir kolaylık sağladığını düşündünüz mü?",
+    "thoughtStarter": "Vahiy (اَلْوَحْيُ), ayet (اَلْاٰيَةُ), sure (اَلسُّورَةُ), cüz (اَلْجُزْءُ), hizip (اَلْحِزْبُ) ve secavend/durak işaretlerini Arapça örnekleriyle öğrenelim.",
     "isPublished": true
   },
   {
-    "title": "2. Ayet ve Sure Kavramları",
-    "type": "content",
-    "isPublished": true,
-    "content": "<ul><li>Ayet, surelerin içinde yer alan ve durak adı verilen işaretlerle ayrılan vahiy cümleleridir.</li><li>Sure, ayetlerin bir araya gelmesiyle oluşan başı ve sonu belli ana bölümlerdir.</li><li>Kur'an-ı Kerim'de toplam 114 sure yer almaktadır.</li><li>Ayet ve surelerin sıralaması Peygamberimiz tarafından vahiy kâtiplerine bildirilmiştir.</li></ul>"
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Vahiy, ayet (اٰيَةٌ), sure (سُورَةٌ), cüz (جُزْءٌ), hizip (حِزْبٌ) ve Mushaf (مُصْحَفٌ) kavramlarını tanımlayabileceksiniz.",
+      "Kur'an-ı Kerim'in 114 sure, 30 cüz ve 604 sayfalık iç düzeni ile Mekkî/Medenî ayrımını açıklayabileceksiniz.",
+      "Mushaf içindeki secde ayeti (سَجْدَةٌ), cüz gülü ve durak işaretlerini tanıyabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "اَلْوَحْيُ (Vahiy)",
+        "definition": "Allah'ın peygamberlerine emirlerini bildirmesidir; Kur'an yaklaşık 23 yılda vahyedilmiştir."
+      },
+      {
+        "concept": "اَلْاٰيَةُ (Ayet)",
+        "definition": "'İşaret, delil' demektir; sureleri oluşturan durak işaretleriyle ayrılmış cümle/ifadelerdir (ör. ۞ / ۝)."
+      },
+      {
+        "concept": "اَلسُّورَةُ (Sure)",
+        "definition": "En az 3 ayetten oluşan Kur'an bölümleridir; toplam 114 suredir (Fatiha'dan Nâs'a)."
+      },
+      {
+        "concept": "اَلْجُزْءُ (Cüz)",
+        "definition": "Kur'an'ın her 20 sayfalık bölümüdür; 30 cüz × 20 sayfa (+4) = 604 sayfadır."
+      },
+      {
+        "concept": "اَلْحِزْبُ (Hizip)",
+        "definition": "Her bir cüzün 4 eşit parçasından (5 sayfalık bölüm) her biridir."
+      },
+      {
+        "concept": "Mekkî & Medenî Sureler",
+        "definition": "Hicretten önce inenlere Mekkî (genelde kısa, inanç ağırlıklı), hicretten sonra inenlere Medenî denir."
+      },
+      {
+        "concept": "En Uzun & En Kısa Ayet/Sure",
+        "definition": "En uzun sure Bakara (286 ayet), en kısa sure Kevser (3 ayet); en uzun ayet Müdâyene (Bakara 282)."
+      },
+      {
+        "concept": "Secde İşareti (سَجْدَةٌ)",
+        "definition": "Kur'an'da 14 yerde bulunan ve okunduğunda/duyulduğunda tilavet secdesi yapılan ayet işaretidir."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Kur'an-ı Kerim ayet sure cüz ve hizip kavramlarıyla düzenli bir yapıya sahiptir.",
+    "scrambledSentence": "sahiptir. düzenli ayet hizip kavramlarıyla ve Kerim sure yapıya bir Kur'an-ı cüz",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1.1. Kur'an-ı Kerim'in İç Düzenini Öğreniyorum - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Vahiy ve Kur'an-ı Kerim'in İndiriliş Süreci"
+      },
+      {
+        "number": 2,
+        "title": "2. Ayet (اَلْاٰيَةُ) ve Sure (اَلسُّورَةُ) Kavramları"
+      },
+      {
+        "number": 3,
+        "title": "3. Cüz (اَلْجُزْءُ), Hizip (اَلْحِزْبُ) ve Tilavet Secdesi (سَجْدَةٌ)"
+      }
+    ],
+    "isPublished": true
   },
   {
     "type": "content",
-    "title": "3. Cüz ve Hizip Kavramları",
-    "isPublished": true,
-    "content": "<ul><li>Cüz, Kur'an-ı Kerim'in 20 sayfadan oluşan her bir ana bölümüne verilen isimdir.</li><li>Kur'an-ı Kerim toplam 30 cüzden meydana gelmektedir.</li><li>Hizip, bir cüzün 5 sayfalık her bir alt bölümünü ifade eder.</li><li>Her cüzde 4 hizip bulunur ve Kur'an-ı Kerim genelinde toplam 120 hizip yer alır.</li></ul>"
+    "title": "1. Vahiy ve Kur'an-ı Kerim'in İndiriliş Süreci",
+    "content": "<ul><li>Kur'an-ı Kerim (<mark>اَلْقُرْاٰنُ الْكَر۪يمُ</mark>), 610 yılında Ramazan ayının Kadir Gecesi'nde Alak Suresi'nin ilk ayetleriyle (<mark>اِقْرَأْ بِاسْمِ رَبِّكَ</mark>) inmeye başlamış, yaklaşık 23 yılda tamamlanmıştır.</li><li><strong>Mekkî Sureler:</strong> Hicretten önce inen surelerdir (ör. <mark>اَلْفَاتِحَةُ</mark>, <mark>اَلْإِخْلَاصُ</mark>); daha çok tevhit, ahiret ve ahlak konularını işler.</li><li><strong>Medenî Sureler:</strong> Hicretten sonra inen surelerdir (ör. <mark>اَلْبَقَرَةُ</mark>, <mark>اَلنِّسَٓاءُ</mark>); ibadet ve toplumsal kuralları ayrıntılı açıklar.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-ZlTdsHQ6o8sWDNd5Qz9I-9-1",
+        "question": "Aşağıdaki Arapça terimlerden hangisi Kur'an'daki 20 sayfalık bölümü ifade eder?",
+        "options": [
+          "اَلْجُزْءُ (Cüz)",
+          "اَلْاٰيَةُ (Ayet)",
+          "اَلسُّورَةُ (Sure)",
+          "اَلتَّجْو۪يدُ (Tecvit)"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-ZlTdsHQ6o8sWDNd5Qz9I-9-2",
+        "question": "Kur'an-ı Kerim'de başında Besmele (بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ) olmayan tek sure hangisidir?",
+        "options": [
+          "Bakara Suresi",
+          "Tevbe Suresi",
+          "Yasin Suresi",
+          "Fetih Suresi"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-ZlTdsHQ6o8sWDNd5Qz9I-9-3",
+        "question": "Her bir cüzün 5 sayfalık dörtte birlik parçasına ne ad verilir?",
+        "options": [
+          "Secde",
+          "Mushaf",
+          "Ayet",
+          "Hizip (اَلْحِزْبُ)"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-ZlTdsHQ6o8sWDNd5Qz9I-9-4",
+        "question": "Hicretten önce Mekke döneminde inen surelere ne ad verilir?",
+        "options": [
+          "Fıkhî",
+          "Hatim",
+          "Mekkî",
+          "Medenî"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "title": "2. Ayet (اَلْاٰيَةُ) ve Sure (اَلسُّورَةُ) Kavramları",
+    "content": "<ul><li><strong>Ayet (<mark>اَلْاٰيَةُ</mark>):</strong> Kelime anlamı 'delil, nişan, mucize'dir. Kur'an'da her ayetin sonunda numarasını gösteren süslü daire (<mark>۝</mark>) bulunur. En uzun ayet Bakara 282 (<mark>اٰيَةُ الْمُدَايَنَةِ</mark>), en kısa sure <mark>سُورَةُ الْكَوْثَرِ</mark>'dir.</li><li><strong>Sure (<mark>اَلسُّورَةُ</mark>):</strong> Başlangıcı ve sonu belli 114 bölümdür. İlk sure <mark>اَلْفَاتِحَةُ</mark>, son sure <mark>اَلنَّاسُ</mark> suresidir.</li><li><mark>سُورَةُ التَّوْبَةِ</mark> (Tevbe Suresi) hariç tüm surelerin başında <mark>بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ</mark> yer alır (Neml Suresi 30. ayette fazladan bir Besmele daha vardır).</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Kur'an-ı Kerim'i oluşturan 114 bölümün her birine [1] (اَلسُّورَةُ), cümle veya ifadelerin her birine ise ayet (اَلْاٰيَةُ) denir.\nOkuma ve hatim kolaylığı için Mushaf, her biri 20 sayfadan oluşan 30 [2] (اَلْجُزْءُ) ayrılmıştır.\nHer cüzün kendi içindeki 5 sayfalık dörtte birlik bölümlerine ise [3] (اَلْحِزْبُ) adı verilir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "sure",
+        "hint": "114 bölümden her biri"
+      },
+      {
+        "id": "2",
+        "targetWord": "cüze",
+        "hint": "20 sayfalık kısım"
+      },
+      {
+        "id": "3",
+        "targetWord": "hizip",
+        "hint": "5 sayfalık bölüm"
+      }
+    ],
+    "distractors": [
+      "vahiy",
+      "secde"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Cüz (اَلْجُزْءُ), Hizip (اَلْحِزْبُ) ve Tilavet Secdesi (سَجْدَةٌ)",
+    "content": "<ul><li><strong>Cüz ve Sayfa:</strong> Hatim ve ezber kolaylığı için Mushaf <strong>30 cüze</strong> bölünmüştür; her cüz 20 sayfadır (toplam 604 sayfa).</li><li><strong>Hizip (<mark>اَلْحِزْبُ</mark>):</strong> Bir cüzün dörtte biridir (5 sayfa); sayfa kenarında süslü gül işaretiyle belirtilir.</li><li><strong>Secde İşareti (<mark>سَجْدَةٌ</mark>):</strong> Kur'an'da 14 tilavet secdesi ayeti vardır (ör. Alak 19: <mark>وَاسْجُدْ وَاقْتَرِبْ</mark>).</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "balon",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-ZlTdsHQ6o8sWDNd5Qz9I-13-1",
+        "question": "Kur'an'ın ilk suresi (اَلْفَاتِحَةُ) ile son suresi (اَلنَّاسُ) arasındaki toplam sure sayısı kaçtır?",
+        "options": [
+          "114",
+          "100",
+          "120",
+          "99"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-ZlTdsHQ6o8sWDNd5Qz9I-13-2",
+        "question": "Kur'an-ı Kerim'in en uzun suresi ve ayeti hangi surede yer almaktadır?",
+        "options": [
+          "Fatiha",
+          "Bakara Suresi (286 ayet / 282. ayet)",
+          "Kevser",
+          "İhlas"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-ZlTdsHQ6o8sWDNd5Qz9I-13-3",
+        "question": "Mushaf sayfalarının kenarında 'سَجْدَةٌ' yazısı görüldüğünde ne yapılması gerekir?",
+        "options": [
+          "Tilavet secdesi yapılır",
+          "Baştan başlanır",
+          "Okuma bırakılır",
+          "Geri dönülür"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-ZlTdsHQ6o8sWDNd5Qz9I-13-4",
+        "question": "Standart Kur'an-ı Kerim Mushaf'ı toplam kaç sayfadan oluşur?",
+        "options": [
+          "300",
+          "700",
+          "604",
+          "500"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
   },
   {
     "type": "flashcard",
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Ayet Durağı",
-        "definition": "Okuma yaparken cümlelerin bittiğini ve diğerinin başladığını gösteren yuvarlak işaretler."
+        "term": "اَلْاٰيَةُ (Ayet)",
+        "definition": "'İşaret, delil' demektir; sureleri oluşturan cümlelerdir (۝ işaretiyle biter)."
       },
       {
-        "definition": "İlahi kitabımızın surelerini oluşturan, özel işaretlerle ayrılmış her bir cümle.",
-        "term": "Ayet"
+        "term": "اَلسُّورَةُ (Sure)",
+        "definition": "En az 3 ayetten oluşan 114 bölümdür (İlk: اَلْفَاتِحَةُ — Son: اَلنَّاسُ)."
       },
       {
-        "term": "Cebrail",
-        "definition": "Allah'ın vahiylerini peygamberlere ulaştırmakla görevli olan melek."
+        "term": "اَلْجُزْءُ (Cüz — 30 adet)",
+        "definition": "Her biri 20 sayfa olan bölümdür; 604 sayfalık Mushaf'ın 30 parçasıdır."
       },
       {
-        "term": "Vahiy Kâtibi",
-        "definition": "İndirilen ilahi sözleri Peygamberimizin emriyle yazıya geçiren görevliler."
+        "term": "اَلْحِزْبُ (Hizip)",
+        "definition": "Cüzlerin 5'er sayfalık 4 eşit parçasından her biridir."
       },
       {
-        "term": "Cüz",
-        "definition": "İlahi kitabımızın yirmi sayfadan oluşan otuz eşit bölümünden her biri."
+        "term": "Mekkî vs Medenî",
+        "definition": "Hicretten önce inenler Mekkî (inanç-ahlak), sonra inenler Medenî (ibadet-hukuk)dir."
       },
       {
-        "definition": "Yüce Allah tarafından Hz. Muhammed'e indirilen son ilahi kitap.",
-        "term": "Kur'an-ı Kerim"
+        "term": "سُورَةُ التَّوْبَةِ (Tevbe Suresi)",
+        "definition": "Başında بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ bulunmayan tek suredir."
       },
       {
-        "definition": "Allah'ın buyruk, yasak ve öğütlerini özel yollarla peygamberlerine iletmesi.",
-        "term": "Vahiy"
+        "term": "سُورَةُ الْبَقَرَةِ & سُورَةُ الْكَوْثَرِ",
+        "definition": "En uzun sure Bakara (286 ayet), en kısa sure Kevser (3 ayet)dir."
       },
       {
-        "definition": "İlahi kitabımızın her cüzünün beş sayfalık bölümü.",
-        "term": "Hizip"
-      },
-      {
-        "term": "Besmele",
-        "definition": "Her hayırlı işe başlarken okunan, Rahman ve Rahim olan Allah'ın adıyla ifadesi."
-      },
-      {
-        "definition": "İlahi kitapta bulunan, belirli sayıda cümleleri içeren yüz on dört ana bölümden her biri.",
-        "term": "Sure"
+        "term": "سَجْدَةٌ (Tilavet Secdesi)",
+        "definition": "Kur'an'da 14 ayette geçer; okuyan veya dinleyen tilavet secdesi yapar."
       }
-    ]
-  },
-  {
-    "cards": [
-      {
-        "correctAnswer": "VAHİY",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vahiy\"",
-        "scrambledWord": "VİHYA"
-      },
-      {
-        "correctAnswer": "CÜZ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cüz\"",
-        "scrambledWord": "ÜZC"
-      },
-      {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Besmele\"",
-        "correctAnswer": "BESMELE",
-        "scrambledWord": "BMSELEE"
-      },
-      {
-        "correctAnswer": "KURANI KERİM",
-        "scrambledWord": "KANRUI MKİRE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kur'an-ı Kerim\""
-      },
-      {
-        "scrambledWord": "HPİİZ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hizip\"",
-        "correctAnswer": "HİZİP"
-      },
-      {
-        "correctAnswer": "SURE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sure\"",
-        "scrambledWord": "ESUR"
-      },
-      {
-        "scrambledWord": "AYTE ĞDIARU",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ayet Durağı\"",
-        "correctAnswer": "AYET DURAĞI"
-      },
-      {
-        "correctAnswer": "VAHİY KÂTİBİ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vahiy Kâtibi\"",
-        "scrambledWord": "İAVYH ÂTİKİB"
-      },
-      {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ayet\"",
-        "scrambledWord": "YAET",
-        "correctAnswer": "AYET"
-      },
-      {
-        "scrambledWord": "LCERBAİ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cebrail\"",
-        "correctAnswer": "CEBRAİL"
-      }
-    ],
-    "type": "anagramFlashcard",
-    "title": "Anagram Kartları"
-  },
-  {
-    "unitId": "waqliNVrLS4mJP6QVbBS",
-    "activityType": "/oyunlar/kavram-avi/oyun",
-    "isPublished": true,
-    "activityLabel": "Kavram Avı",
-    "type": "activityLink",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
-    "title": "🎮 Kavram Avı Etkinliği"
-  },
-  {
-    "isPublished": true,
-    "type": "trueFalseList",
-    "questions": [
-      {
-        "statement": "Kur'an-ı Kerim'in tamamı tek bir defada indirilmiştir.",
-        "isTrue": false
-      },
-      {
-        "isTrue": true,
-        "statement": "Kur'an-ı Kerim'de toplam otuz cüz bulunur."
-      },
-      {
-        "statement": "Hizip, Kur'an'ın her cüzünün beş sayfalık bölümüdür.",
-        "isTrue": true
-      },
-      {
-        "isTrue": false,
-        "statement": "Kur'an-ı Kerim'de yüz yirmi tane sure vardır."
-      }
-    ],
-    "title": "✓/✗ Doğru - Yanlış Alıştırması"
-  },
-  {
-    "question": "Kur'an-ı Kerim'in yirmi sayfadan oluşan her bir bölümüne ne ad verilir?",
-    "isPublished": true,
-    "correctAnswer": "Cüz",
-    "options": [
-      "Ayet",
-      "Sure",
-      "Cüz",
-      "Hizip"
-    ],
-    "type": "mcq",
-    "title": "❓ Kontrol Sorusu 1"
-  },
-  {
-    "type": "sentenceScramble",
-    "correctSentence": "Her cüz yirmi sayfadır.",
-    "scrambledSentence": "Her sayfadır. yirmi cüz",
-    "title": "Cümle Düzeltme"
-  },
-  {
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 2",
-    "type": "mcq",
-    "question": "Aşağıdakilerden hangisi Kur'an-ı Kerim'in 114 bölümünden her birini ifade eder?",
-    "correctAnswer": "Sure",
-    "options": [
-      "Sure",
-      "Cüz",
-      "Hizip",
-      "Ayet"
-    ]
-  },
-  {
-    "title": "Cümle Düzeltme",
-    "type": "sentenceScramble",
-    "correctSentence": "Kur'an'da yüz on dört sure vardır.",
-    "scrambledSentence": "vardır. dört yüz sure Kur'an'da on"
-  },
-  {
-    "title": "❓ Kontrol Sorusu 3",
-    "question": "Kur'an-ı Kerim kaç yılda indirilmiştir?",
-    "correctAnswer": "23 yıl",
-    "type": "mcq",
-    "options": [
-      "10 yıl",
-      "20 yıl",
-      "23 yıl",
-      "40 yıl"
     ],
     "isPublished": true
   },
   {
-    "title": "✍️ Boşluk Doldurma 1",
-    "type": "fitb",
-    "sentenceWithBlank": "Kur'an-ı Kerim'in yirmi sayfadan oluşan her bir bölümüne ___ denir.",
-    "isPublished": true,
-    "correctAnswer": "Cüz",
-    "options": [
-      "Cüz",
-      "Sure",
-      "Ayet",
-      "Hizip"
-    ]
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَلْاٰيَةُ): \"AYET\"",
+        "scrambledWord": "ATEY",
+        "correctAnswer": "AYET"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَلسُّورَةُ (114 adet)): \"SURE\"",
+        "scrambledWord": "RSEU",
+        "correctAnswer": "SURE"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَلْجُزْءُ (20 sayfa)): \"CÜZ\"",
+        "scrambledWord": "ÜCZ",
+        "correctAnswer": "CÜZ"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَلْحِزْبُ (5 sayfa)): \"HİZİP\"",
+        "scrambledWord": "PZİHİ",
+        "correctAnswer": "HİZİP"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (604 sayfalık kitap): \"MUSHAF\"",
+        "scrambledWord": "SFAMUH",
+        "correctAnswer": "MUSHAF"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Hicretten önce inen): \"MEKKÎ\"",
+        "scrambledWord": "KMÎKE",
+        "correctAnswer": "MEKKÎ"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Hicretten sonra inen): \"MEDENÎ\"",
+        "scrambledWord": "EÎDENM",
+        "correctAnswer": "MEDENÎ"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (سَجْدَةٌ (14 ayet)): \"SECDE\"",
+        "scrambledWord": "EDESC",
+        "correctAnswer": "SECDE"
+      }
+    ],
+    "isPublished": true
   },
   {
-    "type": "fitb",
-    "isPublished": true,
-    "options": [
-      "yüz on dört",
-      "otuz",
-      "yüz yirmi",
-      "kırk"
-    ],
-    "title": "✍️ Boşluk Doldurma 2",
-    "correctAnswer": "yüz on dört",
-    "sentenceWithBlank": "Kur'an-ı Kerim'de toplam ___ tane sure bulunur."
-  },
-  {
-    "isPublished": true,
-    "noteTitle": "1.1. Kur'an-ı Kerim'in İç Düzenini Öğreniyorum - Önemli Ders Notları & Anahtar Kavramlar",
-    "suggestedMinutes": 6,
-    "notes": [
-      "1. Kur'an-ı Kerim, Allah (cc) tarafından Hz. Muhammed'e (sav) Cebrail (as) aracılığıyla indirilmiş son ilahi kitaptır.",
-      "2. Kur'an-ı Kerim bir defada değil, insanların kalbine iyice yerleşmesi ve kolayca anlaşılıp uygulanması için 23 yılda parça parça indirilmiştir.",
-      "3. Kur'an-ı Kerim'in ayet ve sureleri rastgele değil, Allah'ın Cebrail (as) vasıtasıyla bildirdiği ilahi bir düzene göre sıralanmıştır.",
-      "4. Kur'an-ı Kerim, indirildiği günden itibaren hiçbir değişikliğe uğramadan günümüze gelmiştir ve bizzat Yüce Allah'ın koruması altındadır.",
-      "5. Kur'an-ı Kerim'in iç düzenini oluşturan temel birimler küçükten büyüğe doğru ayet, sure ve cüz olarak gruplandırılabilir.",
-      "6. Kur'an-ı Kerim'de toplam 114 sure ve 30 cüz bulunur; her bir cüz ise 20 sayfadan oluşur.",
-      "7. Kur'an okumayı ve ezberlemeyi kolaylaştırmak amacıyla her cüz, beşer sayfalık 'hizip' adı verilen dört alt bölüme ayrılmıştır."
-    ],
-    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
     "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1.1. Kur'an-ı Kerim'in İç Düzenini Öğreniyorum - Önemli Ders Notları & Arapça Örnekler",
+    "notes": [
+      "Kur'an 610 yılında Kadir Gecesi'nde اِقْرَأْ بِاسْمِ رَبِّكَ ayetiyle inmeye başlamış, 23 yılda tamamlanmıştır.",
+      "Kur'an'ın iç düzeni: 114 sure (سُورَةٌ), 30 cüz (جُزْءٌ - 20 sayfa), her cüzde 4 hizip (حِزْبٌ - 5 sayfa) ve toplam 604 sayfa.",
+      "İlk sure Fatiha (اَلْفَاتِحَةُ), son sure Nâs (اَلنَّاسُ); en uzun sure Bakara (286 ayet), en kısa sure Kevser (3 ayet)dir.",
+      "Başında Besmele olmayan tek sure Tevbe Suresi'dir; Neml 30'da ise ikinci bir Besmele yer alır."
+    ],
     "conceptDefinitions": [
       {
-        "concept": "Vahiy",
-        "definition": "Allah'ın buyruk, yasak ve öğütlerini özel yollarla peygamberlerine iletmesi."
+        "concept": "اَلْوَحْيُ (Vahiy)",
+        "definition": "Allah'ın peygamberlerine emirlerini bildirmesidir; Kur'an yaklaşık 23 yılda vahyedilmiştir."
       },
       {
-        "definition": "Okuma yaparken cümlelerin bittiğini ve diğerinin başladığını gösteren yuvarlak işaretler.",
-        "concept": "Ayet Durağı"
+        "concept": "اَلْاٰيَةُ (Ayet)",
+        "definition": "'İşaret, delil' demektir; sureleri oluşturan durak işaretleriyle ayrılmış cümle/ifadelerdir (ör. ۞ / ۝)."
       },
       {
-        "definition": "Allah'ın vahiylerini peygamberlere ulaştırmakla görevli olan melek.",
-        "concept": "Cebrail"
+        "concept": "اَلسُّورَةُ (Sure)",
+        "definition": "En az 3 ayetten oluşan Kur'an bölümleridir; toplam 114 suredir (Fatiha'dan Nâs'a)."
       },
       {
-        "definition": "İlahi kitabımızın her cüzünün beş sayfalık bölümü.",
-        "concept": "Hizip"
+        "concept": "اَلْجُزْءُ (Cüz)",
+        "definition": "Kur'an'ın her 20 sayfalık bölümüdür; 30 cüz × 20 sayfa (+4) = 604 sayfadır."
       },
       {
-        "concept": "Cüz",
-        "definition": "İlahi kitabımızın yirmi sayfadan oluşan otuz eşit bölümünden her biri."
+        "concept": "اَلْحِزْبُ (Hizip)",
+        "definition": "Her bir cüzün 4 eşit parçasından (5 sayfalık bölüm) her biridir."
       },
       {
-        "concept": "Besmele",
-        "definition": "Her hayırlı işe başlarken okunan, Rahman ve Rahim olan Allah'ın adıyla ifadesi."
+        "concept": "Mekkî & Medenî Sureler",
+        "definition": "Hicretten önce inenlere Mekkî (genelde kısa, inanç ağırlıklı), hicretten sonra inenlere Medenî denir."
       },
       {
-        "concept": "Sure",
-        "definition": "İlahi kitapta bulunan, belirli sayıda cümleleri içeren yüz on dört ana bölümden her biri."
+        "concept": "En Uzun & En Kısa Ayet/Sure",
+        "definition": "En uzun sure Bakara (286 ayet), en kısa sure Kevser (3 ayet); en uzun ayet Müdâyene (Bakara 282)."
       },
       {
-        "concept": "Kur'an-ı Kerim",
-        "definition": "Yüce Allah tarafından Hz. Muhammed'e indirilen son ilahi kitap."
-      },
-      {
-        "definition": "İndirilen ilahi sözleri Peygamberimizin emriyle yazıya geçiren görevliler.",
-        "concept": "Vahiy Kâtibi"
-      },
-      {
-        "concept": "Ayet",
-        "definition": "İlahi kitabımızın surelerini oluşturan, özel işaretlerle ayrılmış her bir cümle."
+        "concept": "Secde İşareti (سَجْدَةٌ)",
+        "definition": "Kur'an'da 14 yerde bulunan ve okunduğunda/duyulduğunda tilavet secdesi yapılan ayet işaretidir."
       }
-    ]
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 Kur'an-ı Kerim'in İç Düzenini Öğreniyorum - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "Kur'an-ı Kerim'in İç Düzeni: Terimler ve Sayılar",
+    "description": "Mushaf'ın yapı taşları ve Arapça karşılıkları:",
+    "categories": [
+      {
+        "name": "Temel Bölümler",
+        "badge": "Ayet & Sure",
+        "color": "emerald",
+        "items": [
+          "اَلْاٰيَةُ (Ayet): ~6236 ayet • En uzun: Bakara 282",
+          "اَلسُّورَةُ (Sure): 114 sure • İlk: Fatiha, Son: Nâs",
+          "Tevbe Suresi başında Besmele (بِسْمِ اللّٰهِ...) yoktur"
+        ]
+      },
+      {
+        "name": "Sayfa Düzeni",
+        "badge": "604 Sayfa",
+        "color": "amber",
+        "items": [
+          "اَلْجُزْءُ (Cüz): 30 cüz × 20 sayfa",
+          "اَلْحِزْبُ (Hizip): Her cüzde 4 hizip (5'er sayfa)"
+        ]
+      },
+      {
+        "name": "Nüzul & İşaretler",
+        "badge": "Mekkî / Medenî",
+        "color": "indigo",
+        "items": [
+          "Mekkî: Hicretten önce • Medenî: Hicretten sonra",
+          "سَجْدَةٌ (Tilavet Secdesi): 14 ayette yer alır"
+        ]
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Kur'an-ı Kerim yüz on dört sureden ve otuz cüzden oluşmaktadır.",
+    "scrambledSentence": "cüzden on otuz Kur'an-ı yüz dört sureden oluşmaktadır. Kerim ve",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Mekkî sureler hicretten önce Medenî sureler ise hicretten sonra inmiştir.",
+    "scrambledSentence": "hicretten Mekkî Medenî hicretten ise inmiştir. sureler sonra sureler önce",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Başında Besmele bulunmayan tek sure Tevbe suresidir.",
+    "scrambledSentence": "suresidir. bulunmayan Besmele sure tek Tevbe Başında",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Kur'an-ı Kerim 30 cüz ve 604 sayfadan oluşan düzenli bir iç yapıya sahiptir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Hicretten sonra Medine'de inen surelere Mekkî sureler adı verilir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Tevbe Suresi dışında kalan 113 surenin tamamının başında Besmele bulunur.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdaki ifadelerden hangisi 'اَلْاٰيَةُ' (Ayet) ve 'اَلسُّورَةُ' (Sure) ilişkisini doğru açıklar?",
+    "options": [
+      "Ayetler birleşerek sureleri, 114 sure ise Kur'an'ı oluşturur.",
+      "Sureler birleşerek tek bir ayeti oluşturur.",
+      "Bir cüz 114 sureden büyüktür.",
+      "Her surede sadece 3 ayet vardır."
+    ],
+    "correctAnswer": "Ayetler birleşerek sureleri, 114 sure ise Kur'an'ı oluşturur.",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Kur'an-ı Kerim'in en uzun ve en kısa sureleri hangi şıkta doğru verilmiştir?",
+    "options": [
+      "Fatiha - İhlas",
+      "Bakara (286) - Kevser (3)",
+      "Yasin - Nâs",
+      "Alak - Fil"
+    ],
+    "correctAnswer": "Bakara (286) - Kevser (3)",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Kur'an'da tilavet secdesi yapılması gereken kaç secde ayeti vardır?",
+    "options": [
+      "7",
+      "10",
+      "14",
+      "30"
+    ],
+    "correctAnswer": "14",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kur'an'da her biri 20 sayfadan oluşan 30 bölümün her birine ___ (اَلْجُزْءُ) denir.",
+    "options": [
+      "cüz",
+      "hizip",
+      "ayet",
+      "secde"
+    ],
+    "correctAnswer": "cüz",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Hicretten önce Mekke döneminde inen surelere ___ sureler adı verilir.",
+    "options": [
+      "Mekkî",
+      "Medenî",
+      "Hizip",
+      "Tertil"
+    ],
+    "correctAnswer": "Mekkî",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Başında Besmele yer almayan tek sure ___ Suresidir.",
+    "options": [
+      "Tevbe",
+      "Neml",
+      "Fatiha",
+      "Bakara"
+    ],
+    "correctAnswer": "Tevbe",
+    "isPublished": true
   }
 ]

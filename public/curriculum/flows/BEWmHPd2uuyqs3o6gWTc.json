@@ -1,410 +1,534 @@
 [
   {
     "type": "hookQuestion",
-    "isPublished": true,
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "Kur'an'ın kalbi olarak nitelenen bir sureyi okumak insana neler kazandırır?",
-    "thoughtStarter": "Yasin Suresi'ni tecvit kurallarına uyarak okumanın önemini tartışın."
+    "question": "Peygamber Efendimiz'in (s.a.v.) 'Her şeyin bir kalbi vardır, Kur'an'ın kalbi de Yasin'dir' buyurduğu bu sure bize hangi temel hakikatleri anlatır?",
+    "thoughtStarter": "Yasin Suresi'nin (سُورَةُ يٰسٓ) Arapça örnek ayetlerini, okunuşlarını, tecvit noktalarını ve verdiği iman-diriliş mesajlarını inceleyelim.",
+    "isPublished": true
   },
   {
     "type": "objectiveList",
-    "isPublished": true,
     "title": "🎯 Öğrenme Hedefleri",
     "items": [
-      "1. Yasin Suresi'nin Genel Özellikleri konusunu açıklayabileceksiniz.",
-      "2. Yasin Suresi'ni Okuma Etkinlikleri konusunu açıklayabileceksiniz.",
-      "3. Tecvit Kurallarının Uygulanması konusunu açıklayabileceksiniz.",
-      "4. Değerlendirme ve Kontrol Listeleri konusunu açıklayabileceksiniz.",
-      "Konuyla ilgili temel kavramları ve kuralları günlük Kur'an okumamıza uygulayabileceksiniz."
-    ]
+      "Yasin Suresi'nin (سُورَةُ يٰسٓ) Kur'an'daki sırasını (36. sure, 83 ayet) ve genel özelliklerini açıklayabileceksiniz.",
+      "Yasin Suresi'nden seçilen örnek ayetleri (يٰسٓ • وَالْقُرْاٰنِ الْحَك۪يمِ / سَلَامٌ قَوْلًا مِنْ رَبٍّ رَح۪يمٍ / إِنَّمَٓا أَمْرُهُٓ...) tecvit kurallarına uygun okuyabileceksiniz.",
+      "Tevhit, nübüvvet, Allah'ın kudreti, ahiret dirilişi ve güzel ahlak ilkelerini sure içinden örneklerle kavrayabileceksiniz."
+    ],
+    "isPublished": true
   },
   {
     "type": "conceptExplanation",
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Yasin Suresi",
-        "definition": "Kur'an-ı Kerim'in otuz altıncı suresi olup Mekke döneminde inmiştir ve seksen üç ayetten oluşmaktadır."
+        "concept": "Yasin Suresi (سُورَةُ يٰسٓ)",
+        "definition": "Kur'an'ın 36. suresidir, Mekkîdir ve 83 ayetten oluşur."
       },
       {
-        "concept": "Mukatta Harfleri",
-        "definition": "Kur'an-ı Kerim'in bazı surelerinin başında yer alan ve ayrı ayrı okunan huruf-ı mukattadan Y ve S harfleridir."
+        "concept": "يٰسٓ • وَالْقُرْاٰنِ الْحَك۪يمِ (Yasin 1-2)",
+        "definition": "Yâ-Sîn! Hikmet dolu Kur'an'a andolsun! (يٰسٓ hurufımukattaa; الْحَك۪يمِ = hikmet sahibi/dolu)."
       },
       {
-        "concept": "Mahreç",
-        "definition": "Kur'an harflerinin çıkış yerleri demektir ve harflerin doğru seslendirilmesi için büyük önem taşır."
+        "concept": "إِنَّكَ لَمِنَ الْمُرْسَل۪ينَ • عَلٰى صِرَاطٍ مُسْتَق۪يمٍ",
+        "definition": "Yasin 3-4: Şüphesiz sen dosdoğru bir yol üzerinde gönderilmiş peygamberlerdensin."
       },
       {
-        "concept": "Tecvit",
-        "definition": "Kur'an-ı Kerim'in harflerinin mahreçlerine ve kurallarına uyularak güzel bir şekilde okunmasını sağlayan ilimdir."
+        "concept": "وَجَعَلْنَا مِنْ بَيْنِ أَيْد۪يهِمْ سَدًّا (Yasin 9)",
+        "definition": "İnkârcıların hakikati görmezden gelişi (مِنْ بَيْنِ = İklap örneği)."
       },
       {
-        "concept": "İzhar",
-        "definition": "Teneviş veya sâkin nun harfinden sonra izhar harflerinden biri geldiğinde nun sesini belli ederek okuma kuralıdır."
+        "concept": "Habib-i Neccar Kıssası (Yasin 13-29)",
+        "definition": "Elçilere sahip çıkan ve halkına 'İyiliğe uyun' diyen samimi mümin örneğidir."
       },
       {
-        "concept": "İhfa",
-        "definition": "Sâkin nun veya tenvinden sonra ihfa harfleri geldiğinde sesi gizeleyerek ve tutarak okuma kuralıdır."
+        "concept": "سَلَامٌ قَوْلًا مِنْ رَبٍّ رَح۪يمٍ (Yasin 58)",
+        "definition": "Selâmün kavlem mir-rabbir-rahîm — Cennetliklere Rahim Rab'den bir söz olarak selam vardır!"
       },
       {
-        "concept": "İklap",
-        "definition": "Sâkin nun veya tenvinden sonra ba harfi geldiğinde nun sesinin mim sesine çevrilerek okunmasıdır."
+        "concept": "كُنْ فَيَكُونُ (Yasin 82)",
+        "definition": "إِنَّمَٓا أَمْرُهُٓ إِذَٓا أَرَادَ شَيْئًا أَنْ يَقُولَ لَهُ كُنْ فَيَكُونُ — Allah dileyince 'Ol!' der, hemen olur."
       },
       {
-        "concept": "Yüzünden Okuma",
-        "definition": "Kur'an-ı Kerim'i Mushaf'tan yani Arapça harflere bakarak takip edip sesli bir şekilde okuma becerisidir."
-      },
-      {
-        "concept": "Öz Değerlendirme",
-        "definition": "Öğrencinin Yasin suresini okuma becerisini kendi kendine eleştirel bir gözle değerlendirmesi ve takip etmesidir."
-      },
-      {
-        "concept": "Grup Çalışması",
-        "definition": "Öğrencilerin bir araya gelerek birbirlerinin okumalarını takip etmesi, yardımlaşması ve birlikte öğrenmesidir."
+        "concept": "Kur'an'ın Kalbi",
+        "definition": "Tevhit, vahiy ve öldükten sonra diriliş (ba's) esaslarını çok canlı misallerle anlattığı için böyle anılır."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "activityLink",
-    "isPublished": true,
     "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
     "activityType": "/oyunlar/kelime-avi/oyun",
     "courseId": "jNuWVWjo3Mq4RegZIVVH",
     "unitId": "ACNDvhlmgWO1ai3MBYxa",
-    "topicId": "BEWmHPd2uuyqs3o6gWTc"
+    "topicId": "BEWmHPd2uuyqs3o6gWTc",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Yasin suresi hikmet dolu Kur'an'a yemin ederek başlar ve diriliş gerçeğini anlatır.",
+    "scrambledSentence": "hikmet Yasin yemin başlar ederek anlatır. suresi ve Kur'an'a gerçeğini dolu diriliş",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "2. Yasin Suresi - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Yasin Suresi'nin Kimliği ve İlk Ayetleri (1-4. Ayetler)"
+      },
+      {
+        "number": 2,
+        "title": "2. Surenin Ana Temaları ve Öne Çıkan Ayetleri"
+      },
+      {
+        "number": 3,
+        "title": "3. Yasin Suresi'nde Tecvit Uygulamaları"
+      }
+    ],
+    "isPublished": true
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "1. Yasin Suresi'nin Genel Özellikleri",
-    "content": "<ul><li><strong>Surenin Yeri ve Adı:</strong> Yasin suresi, Kur&#x27;an-ı Kerim&#x27;in otuz altıncı suresidir ve Mekke Dönemi&#x27;nde indirilmiştir. İsmini ilk ayetini oluşturan ya ve sin harflerinden almaktadır.</li><li><strong>Ayet Sayısı:</strong> Toplam seksen üç ayetten oluşan bu mübarek sure, İslam inancının temellerini ve ahiret hayatını ele alır. Peygamberimizin övgüsüne mazhar olmuştur.</li><li><strong>Kur&#x27;an&#x27;ın Kalbi:</strong> Sevgili Peygamberimiz her şeyin bir kalbi olduğunu ve Kur&#x27;an&#x27;ın kalbinin de Yasin suresi olduğunu ifade etmiştir. Bu benzetme surenin değerini gösterir.</li><li><strong>Temel Konular:</strong> Surede tevhid inancı, ahirette diriliş, peygamberlerin mücadelesi ve insan aklının yaratılışı incelenir. İnsanlar ibret almaya ve düşünmeye davet edilir.</li></ul>"
+    "title": "1. Yasin Suresi'nin Kimliği ve İlk Ayetleri (1-4. Ayetler)",
+    "content": "<ul><li><strong>Kimlik:</strong> Kur'an-ı Kerim'in <strong>36. suresidir</strong>, Mekke döneminde inmiştir, <strong>83 ayettir</strong> ve 'Kur'an'ın kalbi' olarak sevilip okunur.</li><li><strong>1–4. Ayetler:</strong> <mark>يٰسٓ • وَالْقُرْاٰنِ الْحَك۪يمِ • إِنَّكَ لَمِنَ الْمُرْسَل۪ينَ • عَلٰى صِرَاطٍ مُسْتَق۪يمٍ</mark></li><li><strong>Okunuşu & Anlamı:</strong> <em>Yâ-Sîn. Ve'l-Kur'âni'l-hakîm. İnneke lemine'l-mürselîn. Alâ sırâtım-müstakîm.</em> — Hikmet dolu Kur'an'a andolsun ki sen dosdoğru yol üzere gönderilmiş elçilerdensin!</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "kutuyu-ac",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-BEWmHPd2uuyqs3o6gWTc-9-1",
+        "question": "Yasin Suresi Kur'an-ı Kerim'in kaçıncı suresidir ve kaç ayetten oluşur?",
+        "options": [
+          "114. sure — 6 ayet",
+          "36. sure — 83 ayet",
+          "29. sure — 69 ayet",
+          "2. sure — 286 ayet"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-BEWmHPd2uuyqs3o6gWTc-9-2",
+        "question": "Yasin 2. ayette geçen 'وَالْقُرْاٰنِ الْحَك۪يمِ' ifadesinde Kur'an hangi sıfatla nitelendirilmiştir?",
+        "options": [
+          "Gizli",
+          "En kısa",
+          "Hikmet dolu (اَلْحَك۪يمِ)",
+          "En eski"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-BEWmHPd2uuyqs3o6gWTc-9-3",
+        "question": "Yasin 58. ayetteki 'سَلَامٌ قَوْلًا مِنْ رَبٍّ رَح۪يمٍ' ayetinde yer alan 'مِنْ رَبٍّ' nasıl ve hangi kuralla okunur?",
+        "options": [
+          "Medd-i Lin",
+          "İzhar",
+          "İklap",
+          "Mir-rabbir — İdgam-ı Bilâgunne"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-BEWmHPd2uuyqs3o6gWTc-9-4",
+        "question": "Yasin 82. ayette Allah'ın yaratma kudreti hangi ifadeyle anlatılır?",
+        "options": [
+          "فَلْيَعْبُدُوا",
+          "أَعُوذُ بِاللّٰهِ",
+          "كُنْ فَيَكُونُ ('Ol!' der, hemen olur)",
+          "أُمَّةً وَسَطًا"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "2. Yasin Suresi'ni Okuma Etkinlikleri",
-    "content": "<ul><li><strong>Abdestli Okuma:</strong> Kur&#x27;an-ı Kerim&#x27;e saygının bir gereği olarak Yasin suresini yüzünden okurken abdestli olmaya özen gösterilir. Bu durum manevi hazırlığı artırır.</li><li><strong>Dinleme ve Takip:</strong> Okuma etkinliğine başlamadan önce öğretmen rehberliğinde veya karekodlar aracılığıyla sure dinlenir. Doğru telaffuz için bu dinleme adımı çok önemlidir.</li><li><strong>Euzübesmele Çekme:</strong> Okumaya başlarken euzü ve besmele çekilir ve ayetler dikkatli bir şekilde seslendirilir. Ses tonu ve vurgulara azami dikkat sarf edilir.</li><li><strong>Mahreç Uyumu:</strong> Ayetler okunurken harflerin mahreçlerine yani çıkış yerlerine tam anlamıyla uyulur. Her harfin hakkı verilerek düzgün bir kıraat hedeflenir.</li></ul>"
+    "title": "2. Surenin Ana Temaları ve Öne Çıkan Ayetleri",
+    "content": "<ul><li><strong>Kainattaki İbretler (33-40):</strong> Ölü toprağın dirilmesi, gece-gündüz ve güneş-ayın yörüngesi Allah'ın birliğini ve yeniden diriliş gücünü gösterir.</li><li><strong>Cennet Selamı (58. ayet):</strong> <mark>سَلَامٌ قَوْلًا مِنْ رَبٍّ رَح۪يمٍ</mark> (Selâmün kavlem mir-rabbir-rahîm) — Müminlere Allah katından esenlik müjdelenir.</li><li><strong>Sonsuz Kudret (82. ayet):</strong> <mark>إِنَّمَٓا أَمْرُهُٓ إِذَٓا أَرَادَ شَيْئًا أَنْ يَقُولَ لَهُ كُنْ فَيَكُونُ</mark> — Allah bir şeyin olmasını dilediğinde ona yalnızca 'Ol!' der, o da hemen olur.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Kur'an'ın 36. suresi olan Yasin Suresi 83 ayettir ve ilk ayeti hurufımukattaadan [1] şeklindedir.\n4. ayette Peygamberimizin 'عَلٰى صِرَاطٍ مُسْتَق۪يمٍ' (dosdoğru [2]) üzere gönderildiği vurgulanır.\n82. ayette ise Allah'ın bir şeyi dilediğinde 'Ol!' deyip hemen var etmesi '[3]' (كُنْ فَيَكُونُ) ifadesiyle açıklanır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "يٰسٓ",
+        "hint": "İlk ayet"
+      },
+      {
+        "id": "2",
+        "targetWord": "yol",
+        "hint": "Sıratımüstakim"
+      },
+      {
+        "id": "3",
+        "targetWord": "Kün feyekûn",
+        "hint": "Ol der ve olur"
+      }
+    ],
+    "distractors": [
+      "المٓ",
+      "haset"
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "3. Tecvit Kurallarının Uygulanması",
-    "content": "<ul><li><strong>Tecvit Tespiti:</strong> Yasin suresi okunurken derste öğrenilen tecvit kuralları ayetler içerisinde aranır ve tespit edilir. İzhar, ihfa ve iklap gibi kurallar incelenir.</li><li><strong>Kuralların Uygulanması:</strong> Tespit edilen tecvit kuralları okuyuş esnasında bizzat tatbik edilir ve kurallara uygun seslendirme yapılır. Böylece okuyuş kuralına uygun hale gelir.</li><li><strong>Grup Çalışmaları:</strong> Öğrenciler eşit gruplara ayrılarak sırayla Yasin suresini okurlar ve birbirlerini takip ederler. Arkadaşlarının hatalarını yapıcı bir dille düzeltirler.</li><li><strong>Öğretmen Rehberliği:</strong> Öğretmenin önerileri ve düzeltmeleri doğrultusunda ayetler tekrar okunur ve hatalar giderilir. Bu sayede doğru okuma becerisi pekiştirilir.</li></ul>"
+    "title": "3. Yasin Suresi'nde Tecvit Uygulamaları",
+    "content": "<ul><li><strong>İklap & İhfa:</strong> 9. ayette <mark>مِنْ بَيْنِ</mark> (mim beyni — İklap), 58. ayette <mark>سَلَامٌ قَوْلًا</mark> (İhfa) yer alır.</li><li><strong>İdgamlar:</strong> 4. ayette <mark>صِرَاطٍ مُسْتَق۪يمٍ</mark> (Mealgunne), 58. ayette <mark>قَوْلًا مِنْ رَبٍّ رَح۪يمٍ</mark> (Mealgunne + Bilâgunne) ve 82. ayette <mark>كُنْ فَيَكُونُ</mark> (İhfa) bulunur.</li><li><strong>Medler:</strong> 82. ayetteki <mark>إِنَّمَٓا أَمْرُهُٓ إِذَٓا أَرَادَ</mark> peş peşe 3 adet Medd-i Munfasıl içerir!</li></ul>",
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "4. Değerlendirme ve Kontrol Listeleri",
-    "content": "<ul><li><strong>Ölçütlerin Belirlenmesi:</strong> Kontrol listeleri öğrencilerin Yasin suresini yüzünden okuma becerilerini ölçmek amacıyla hazırlanmıştır. Ölçütler evet veya kısmen şeklinde değerlendirilir.</li><li><strong>Euzübesmele Ölçütü:</strong> Öğrencinin euzübesmeleyi kuralına uygun ve düzgün okuyup okumadığı ilk ölçüt olarak kontrol edilir. Bu adım okumaya giriş için esastır.</li><li><strong>Harf ve Tecvit:</strong> Harfleri mahreçlerine uygun seslendirme ve izhar, ihfa, iklap gibi tecvit kurallarını usulüne uygun uygulama durumları incelenir. Başarı not edilir.</li><li><strong>Grup ve Öz Değerlendirme:</strong> Öğrenciler hem kendilerini öz değerlendirme formuyla hem de grup arkadaşı değerlendirme formuyla değerlendirirler. Eksik yönlerini fark ederler.</li></ul>"
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-BEWmHPd2uuyqs3o6gWTc-13-1",
+        "question": "Yasin 4. ayette geçen 'عَلٰى صِرَاطٍ مُسْتَق۪يمٍ' ifadesinde tenvin + م buluştuğu için hangi tecvit vardır?",
+        "options": [
+          "İdgam-ı Bilâgunne",
+          "İdgam-ı Mealgunne",
+          "İzhar",
+          "İklap"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-BEWmHPd2uuyqs3o6gWTc-13-2",
+        "question": "Yasin Suresi'nin ilk ayeti olan 'يٰسٓ' ne tür bir sure başlangıcıdır?",
+        "options": [
+          "Tenvin",
+          "Secde ayeti",
+          "Besmele",
+          "Hurufımukattaa"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-BEWmHPd2uuyqs3o6gWTc-13-3",
+        "question": "Yasin 13-29. ayetlerde elçilere inanıp halkına hakkı tavsiye eden salih kişi kimdir?",
+        "options": [
+          "Hz. Yunus",
+          "Firavun",
+          "Habib-i Neccar",
+          "Ebu Leheb"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-BEWmHPd2uuyqs3o6gWTc-13-4",
+        "question": "Yasin 9. ayetteki 'مِنْ بَيْنِ' (mim beyni) okunurken sakin nundan sonra ب geldiği için hangi tecvit uygulanır?",
+        "options": [
+          "İklap",
+          "İzhar",
+          "İhfa",
+          "İdgam-ı Bilâgunne"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
   },
   {
     "type": "flashcard",
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Yasin Suresi",
-        "definition": "Kur'an-ı Kerim'in otuz altıncı suresi olup Mekke döneminde inmiştir ve seksen üç ayetten oluşmaktadır."
+        "term": "يٰسٓ • وَالْقُرْاٰنِ الْحَك۪يمِ (Yasin 1-2)",
+        "definition": "Yâ-Sîn! Hikmet dolu Kur'an'a andolsun!"
       },
       {
-        "term": "Mukatta Harfleri",
-        "definition": "Kur'an-ı Kerim'in bazı surelerinin başında yer alan ve ayrı ayrı okunan huruf-ı mukattadan Y ve S harfleridir."
+        "term": "إِنَّكَ لَمِنَ الْمُرْسَل۪ينَ (Yasin 3)",
+        "definition": "İnneke lemine'l-mürselîn — Şüphesiz sen gönderilmiş peygamberlerdensin."
       },
       {
-        "term": "Mahreç",
-        "definition": "Kur'an harflerinin çıkış yerleri demektir ve harflerin doğru seslendirilmesi için büyük önem taşır."
+        "term": "عَلٰى صِرَاطٍ مُسْتَق۪يمٍ (Yasin 4)",
+        "definition": "Alâ sırâtım-müstakîm — Dosdoğru bir yol üzeresin (صِرَاطٍ مُسْتَق۪يمٍ = Mealgunne)."
       },
       {
-        "term": "Tecvit",
-        "definition": "Kur'an-ı Kerim'in harflerinin mahreçlerine ve kurallarına uyularak güzel bir şekilde okunmasını sağlayan ilimdir."
+        "term": "مِنْ بَيْنِ أَيْد۪يهِمْ (Yasin 9 — İklap)",
+        "definition": "Mim beyni eydîhim — Sakin nun + ب sebebiyle İklap uygulanır."
       },
       {
-        "term": "İzhar",
-        "definition": "Teneviş veya sâkin nun harfinden sonra izhar harflerinden biri geldiğinde nun sesini belli ederek okuma kuralıdır."
+        "term": "سَلَامٌ قَوْلًا مِنْ رَبٍّ رَح۪يمٍ (Yasin 58)",
+        "definition": "Selâmün kavlem mir-rabbir-rahîm — Çok merhametli Rab'den bir söz olarak selam!"
       },
       {
-        "term": "İhfa",
-        "definition": "Sâkin nun veya tenvinden sonra ihfa harfleri geldiğinde sesi gizeleyerek ve tutarak okuma kuralıdır."
+        "term": "إِنَّمَٓا أَمْرُهُٓ إِذَٓا أَرَادَ شَيْئًا أَنْ يَقُولَ لَهُ كُنْ فَيَكُونُ",
+        "definition": "Yasin 82: Bir şeyi dileyince emri yalnızca 'Ol!' demektir; o da hemen olur."
       },
       {
-        "term": "İklap",
-        "definition": "Sâkin nun veya tenvinden sonra ba harfi geldiğinde nun sesinin mim sesine çevrilerek okunmasıdır."
+        "term": "سُورَةُ يٰسٓ (36. Sure, 83 Ayet)",
+        "definition": "Mekkîdir; tevhit, vahiy ve öldükten sonra dirilişi anlattığı için 'Kur'an'ın kalbi' sayılır."
       },
       {
-        "term": "Yüzünden Okuma",
-        "definition": "Kur'an-ı Kerim'i Mushaf'tan yani Arapça harflere bakarak takip edip sesli bir şekilde okuma becerisidir."
-      },
-      {
-        "term": "Öz Değerlendirme",
-        "definition": "Öğrencinin Yasin suresini okuma becerisini kendi kendine eleştirel bir gözle değerlendirmesi ve takip etmesidir."
-      },
-      {
-        "term": "Grup Çalışması",
-        "definition": "Öğrencilerin bir araya gelerek birbirlerinin okumalarını takip etmesi, yardımlaşması ve birlikte öğrenmesidir."
+        "term": "Habib-i Neccar (Yasin 20)",
+        "definition": "Şehrin uzak ucundan koşup gelerek elçilere uyulmasını öğütleyen salih mümin."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "correctAnswer": "MAHREÇ",
-        "scrambledWord": "REHÇMA",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mahreç\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (سُورَةُ يٰسٓ (36. sure)): \"YASİN\"",
+        "scrambledWord": "İSANY",
+        "correctAnswer": "YASİN"
       },
       {
-        "correctAnswer": "TECVIT",
-        "scrambledWord": "ITVECT",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tecvit\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (وَالْقُرْاٰنِ الْحَك۪يمِ): \"HAKÎM\"",
+        "scrambledWord": "HÎAKM",
+        "correctAnswer": "HAKÎM"
       },
       {
-        "correctAnswer": "İHFA",
-        "scrambledWord": "HAFİ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İhfa\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَلْمُرْسَل۪ينَ (Elçiler)): \"MÜRSEL\"",
+        "scrambledWord": "MÜLSER",
+        "correctAnswer": "MÜRSEL"
       },
       {
-        "correctAnswer": "İKLAP",
-        "scrambledWord": "KAPLİ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İklap\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Ölüm sonrası hayat (Ba's)): \"DİRİLİŞ\"",
+        "scrambledWord": "LRİŞİİD",
+        "correctAnswer": "DİRİLİŞ"
       },
       {
-        "correctAnswer": "İZHAR",
-        "scrambledWord": "HZRAİ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İzhar\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (سَلَامٌ قَوْلًا): \"SELAM\"",
+        "scrambledWord": "AEMLS",
+        "correctAnswer": "SELAM"
       },
       {
-        "correctAnswer": "GRUP ÇALIŞMASI",
-        "scrambledWord": "IARMIPÇSUG AŞL",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Grup Çalışması\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (كُنْ فَيَكُونُ): \"KUDRET\"",
+        "scrambledWord": "UKRTED",
+        "correctAnswer": "KUDRET"
       },
       {
-        "correctAnswer": "MUKATTA HARFLERI",
-        "scrambledWord": "LATRIM FUERKAAHT",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mukatta Harfleri\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (مِنْ بَيْنِ örneği): \"İKLAP\"",
+        "scrambledWord": "AİPKL",
+        "correctAnswer": "İKLAP"
       },
       {
-        "correctAnswer": "YASIN SURESI",
-        "scrambledWord": "IAN URESSYIS",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Yasin Suresi\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Kur'an'ın kalbi benzetmesi): \"KALBİ\"",
+        "scrambledWord": "AKBLİ",
+        "correctAnswer": "KALBİ"
       }
-    ]
-  },
-  {
-    "type": "categoryTable",
-    "isPublished": true,
-    "title": "2. Yasin Suresi - Sınıflandırma Tablosu",
-    "tableTitle": "2. Yasin Suresi Kavram ve Bilgi Tablosu",
-    "description": "Yasin Suresi'nin özellikleri, Kur'an'daki yeri ve yüzünden okunmasıyla ilgili temel esaslar.",
-    "categories": [
-      {
-        "name": "1. Yasin Suresi'nin Genel Özellikleri",
-        "badge": "Surenin adı, nivo yeri, ayet sayısı ve önemi.",
-        "color": "emerald",
-        "items": [
-          "Surenin Yeri ve Adı: Yasin suresi, Kur'an-ı Kerim'in otuz altıncı suresidir ve Mekke Dönemi'nde indirilmiştir. İsmini ilk ayetini oluşturan ya ve sin harflerinden almaktadır.",
-          "Ayet Sayısı: Toplam seksen üç ayetten oluşan bu mübarek sure, İslam inancının temellerini ve ahiret hayatını ele alır. Peygamberimizin övgüsüne mazhar olmuştur."
-        ]
-      },
-      {
-        "name": "2. Yasin Suresi'ni Okuma Etkinlikleri",
-        "badge": "Yüzünden okuma kuralları ve uygulama adımları",
-        "color": "amber",
-        "items": [
-          "Abdestli Okuma: Kur'an-ı Kerim'e saygının bir gereği olarak Yasin suresini yüzünden okurken abdestli olmaya özen gösterilir. Bu durum manevi hazırlığı artırır.",
-          "Dinleme ve Takip: Okuma etkinliğine başlamadan önce öğretmen rehberliğinde veya karekodlar aracılığıyla sure dinlenir. Doğru telaffuz için bu dinleme adımı çok önemlidir."
-        ]
-      },
-      {
-        "name": "3. Tecvit Kurallarının Uygulanması",
-        "badge": "Okuyuşu güzelleştiren kurallar ve pratikler.",
-        "color": "indigo",
-        "items": [
-          "Tecvit Tespiti: Yasin suresi okunurken derste öğrenilen tecvit kuralları ayetler içerisinde aranır ve tespit edilir. İzhar, ihfa ve iklap gibi kurallar incelenir.",
-          "Kuralların Uygulanması: Tespit edilen tecvit kuralları okuyuş esnasında bizzat tatbik edilir ve kurallara uygun seslendirme yapılır. Böylece okuyuş kuralına uygun hale gelir."
-        ]
-      }
-    ]
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Yasin Suresi adını Ya ve Sin harflerinden alır",
-    "scrambledSentence": "alır Ya Suresi adını Yasin Sin ve harflerinden"
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "Yasin'de izhar, ihfa ve iklap kuralları uygulanır",
-    "scrambledSentence": "iklap ihfa uygulanır Yasin'de ve izhar, kuralları"
-  },
-  {
-    "type": "trueFalseList",
-    "isPublished": true,
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
-    "questions": [
-      {
-        "statement": "Yasin Suresi, Kur'an-ı Kerim'in 36. suresidir.",
-        "isTrue": true
-      },
-      {
-        "statement": "Yasin Suresi 83 ayetten oluşur.",
-        "isTrue": true
-      },
-      {
-        "statement": "Yasin Suresi Medine'de indirilmiştir.",
-        "isTrue": false
-      },
-      {
-        "statement": "Yasin Suresi adını başındaki Ya ve Sin harflerinden alır.",
-        "isTrue": true
-      }
-    ]
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 1",
-    "question": "Yasin Suresi, Kur'an-ı Kerim'in kaçıncı suresidir?",
-    "options": [
-      "36.",
-      "29.",
-      "41.",
-      "83."
     ],
-    "correctAnswer": "36."
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 2",
-    "question": "Yasin Suresi kaç ayetten oluşur?",
-    "options": [
-      "83",
-      "36",
-      "29",
-      "40"
-    ],
-    "correctAnswer": "83"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 3",
-    "question": "Yasin Suresi hangi dönemde indirilmiştir?",
-    "options": [
-      "Mekke Dönemi'nde",
-      "Medine Dönemi'nde",
-      "Hicretten sonra",
-      "Miracta"
-    ],
-    "correctAnswer": "Mekke Dönemi'nde"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Yasin Suresi, Kur'an-ı Kerim'in ___ suresidir.",
-    "options": [
-      "36.",
-      "29.",
-      "41.",
-      "83."
-    ],
-    "correctAnswer": "36."
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Yasin Suresi ___ ayetten oluşur.",
-    "options": [
-      "83",
-      "36",
-      "29",
-      "40"
-    ],
-    "correctAnswer": "83"
+    "isPublished": true
   },
   {
     "type": "notebookNote",
-    "isPublished": true,
     "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
-    "noteTitle": "2. Yasin Suresi - Önemli Ders Notları & Anahtar Kavramlar",
-    "suggestedMinutes": 6,
+    "noteTitle": "2. Yasin Suresi - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "[BAŞLIK] YASIN SURESI'NIN KÜNYESI",
-      "1. Yasin suresi Kur'an-ı Kerim'in otuz altıncı suresidir ve Mekke döneminde inmiştir.",
-      "2. Sure seksen üç ayetten oluşmakta olup adını başındaki ya ve sin harflerinden almaktadır.",
-      "3. Sevgili Peygamberimiz bu surenin Kur'an'ın kalbi olduğunu vurgulamıştır.",
-      "[BAŞLIK] YÜZÜNDEN OKUMA ESASLARI",
-      "4. Yasin suresini okumaya başlamadan önce abdestli olmaya özen gösterilmelidir.",
-      "5. Ayetleri okurken harflerin mahreçlerine ve tecvit kurallarına tam uyulmalıdır.",
-      "6. Euzübesmele çekilerek öğretmen rehberliğinde doğru telaffuzla okunmalıdır.",
-      "[BAŞLIK] AKRAN VE ÖZ DEĞERLENDIRME",
-      "7. Öğrenciler grup içerisinde sırayla okuma yaparak birbirlerini dikkatle takip ederler.",
-      "8. Okuma esnasında yapılan hatalar yapıcı ve kibar bir dille düzeltilmelidir."
+      "Yasin Suresi (سُورَةُ يٰسٓ) 36. suredir ve 83 ayettir; Mekke döneminde inmiştir.",
+      "İlk ayetler: يٰسٓ • وَالْقُرْاٰنِ الْحَك۪يمِ • إِنَّكَ لَمِنَ الْمُرْسَل۪ينَ • عَلٰى صِرَاطٍ مُسْتَق۪يمٍ.",
+      "58. ayet: سَلَامٌ قَوْلًا مِنْ رَبٍّ رَح۪يمٍ (İhfa + Mealgunne + Bilâgunne); 82. ayet: كُنْ فَيَكُونُ (Allah'ın kudreti).",
+      "Surede tevhit, vahiy, kainattaki nimetler ve ahirette diriliş gerçekleri vurgulanır."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Yasin Suresi",
-        "definition": "Kur'an-ı Kerim'in otuz altıncı suresi olup Mekke döneminde inmiştir ve seksen üç ayetten oluşmaktadır."
+        "concept": "Yasin Suresi (سُورَةُ يٰسٓ)",
+        "definition": "Kur'an'ın 36. suresidir, Mekkîdir ve 83 ayetten oluşur."
       },
       {
-        "concept": "Mukatta Harfleri",
-        "definition": "Kur'an-ı Kerim'in bazı surelerinin başında yer alan ve ayrı ayrı okunan huruf-ı mukattadan Y ve S harfleridir."
+        "concept": "يٰسٓ • وَالْقُرْاٰنِ الْحَك۪يمِ (Yasin 1-2)",
+        "definition": "Yâ-Sîn! Hikmet dolu Kur'an'a andolsun! (يٰسٓ hurufımukattaa; الْحَك۪يمِ = hikmet sahibi/dolu)."
       },
       {
-        "concept": "Mahreç",
-        "definition": "Kur'an harflerinin çıkış yerleri demektir ve harflerin doğru seslendirilmesi için büyük önem taşır."
+        "concept": "إِنَّكَ لَمِنَ الْمُرْسَل۪ينَ • عَلٰى صِرَاطٍ مُسْتَق۪يمٍ",
+        "definition": "Yasin 3-4: Şüphesiz sen dosdoğru bir yol üzerinde gönderilmiş peygamberlerdensin."
       },
       {
-        "concept": "Tecvit",
-        "definition": "Kur'an-ı Kerim'in harflerinin mahreçlerine ve kurallarına uyularak güzel bir şekilde okunmasını sağlayan ilimdir."
+        "concept": "وَجَعَلْنَا مِنْ بَيْنِ أَيْد۪يهِمْ سَدًّا (Yasin 9)",
+        "definition": "İnkârcıların hakikati görmezden gelişi (مِنْ بَيْنِ = İklap örneği)."
       },
       {
-        "concept": "İzhar",
-        "definition": "Teneviş veya sâkin nun harfinden sonra izhar harflerinden biri geldiğinde nun sesini belli ederek okuma kuralıdır."
+        "concept": "Habib-i Neccar Kıssası (Yasin 13-29)",
+        "definition": "Elçilere sahip çıkan ve halkına 'İyiliğe uyun' diyen samimi mümin örneğidir."
       },
       {
-        "concept": "İhfa",
-        "definition": "Sâkin nun veya tenvinden sonra ihfa harfleri geldiğinde sesi gizeleyerek ve tutarak okuma kuralıdır."
+        "concept": "سَلَامٌ قَوْلًا مِنْ رَبٍّ رَح۪يمٍ (Yasin 58)",
+        "definition": "Selâmün kavlem mir-rabbir-rahîm — Cennetliklere Rahim Rab'den bir söz olarak selam vardır!"
       },
       {
-        "concept": "İklap",
-        "definition": "Sâkin nun veya tenvinden sonra ba harfi geldiğinde nun sesinin mim sesine çevrilerek okunmasıdır."
+        "concept": "كُنْ فَيَكُونُ (Yasin 82)",
+        "definition": "إِنَّمَٓا أَمْرُهُٓ إِذَٓا أَرَادَ شَيْئًا أَنْ يَقُولَ لَهُ كُنْ فَيَكُونُ — Allah dileyince 'Ol!' der, hemen olur."
       },
       {
-        "concept": "Yüzünden Okuma",
-        "definition": "Kur'an-ı Kerim'i Mushaf'tan yani Arapça harflere bakarak takip edip sesli bir şekilde okuma becerisidir."
-      },
-      {
-        "concept": "Öz Değerlendirme",
-        "definition": "Öğrencinin Yasin suresini okuma becerisini kendi kendine eleştirel bir gözle değerlendirmesi ve takip etmesidir."
-      },
-      {
-        "concept": "Grup Çalışması",
-        "definition": "Öğrencilerin bir araya gelerek birbirlerinin okumalarını takip etmesi, yardımlaşması ve birlikte öğrenmesidir."
+        "concept": "Kur'an'ın Kalbi",
+        "definition": "Tevhit, vahiy ve öldükten sonra diriliş (ba's) esaslarını çok canlı misallerle anlattığı için böyle anılır."
       }
-    ]
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "💡 Anahtar Çıkarımlar & İpuçları",
-    "content": "<ul><li><strong>Abdest Almaya Özen Göstermek:</strong> Kur&#x27;an-ı Kerim&#x27;e duyulan saygının bir ifadesi olarak yüzünden okuma çalışmalarına abdestli başlanmalıdır.</li><li><strong>Mahreçlere Riayet Etmek:</strong> Ayetler okunurken harflerin çıkış yerlerine dikkat edilmeli ve acele edilmeden tane tane okunmalıdır.</li><li><strong>Tecvit Kurallarını Uygulamak:</strong> İzhar, ihfa ve iklap gibi kurallar sadece teorik olarak bilinmemeli, okuyuş esnasında bizzat uygulanmalıdır.</li><li><strong>Yapıcı Eleştiri Yapmak:</strong> Grup arkadaşını takip ederken yapılan hatalar nazik bir dille ve kırıcı olmadan düzeltilmelidir.</li></ul>"
+    "type": "categoryTable",
+    "title": "📊 Yasin Suresi - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "Yasin Suresi — Seçkin Ayetler ve Tecvit Analizi",
+    "description": "Surenin temel ayetleri, okunuşları ve içerdiği tecvit kuralları:",
+    "categories": [
+      {
+        "name": "1-4. Ayetler",
+        "badge": "Vahiy & Elçilik",
+        "color": "emerald",
+        "items": [
+          "1-2: يٰسٓ (Hurufımukattaa) • وَالْقُرْاٰنِ الْحَك۪يمِ",
+          "3-4: إِنَّكَ لَمِنَ الْمُرْسَل۪ينَ • عَلٰى صِرَاطٍ مُسْتَق۪يمٍ (Mealgunne)"
+        ]
+      },
+      {
+        "name": "58. Ayet",
+        "badge": "Cennet Selamı",
+        "color": "amber",
+        "items": [
+          "سَلَامٌ قَوْلًا (İhfa) • قَوْلًا مِنْ (Mealgunne)",
+          "مِنْ رَبٍّ رَح۪يمٍ (İki kez Bilâgunne!)"
+        ]
+      },
+      {
+        "name": "82. Ayet & Örnekler",
+        "badge": "Kudret & Tecvit",
+        "color": "indigo",
+        "items": [
+          "82: إِنَّمَٓا أَمْرُهُٓ إِذَٓا أَرَادَ (3 Munfasıl) • كُنْ فَيَكُونُ (İhfa)",
+          "9: مِنْ بَيْنِ (İklap)"
+        ]
+      }
+    ],
+    "isPublished": true
   },
   {
-    "type": "activityLink",
-    "isPublished": true,
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "unitId": "ACNDvhlmgWO1ai3MBYxa",
-    "topicId": "BEWmHPd2uuyqs3o6gWTc"
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Yasin suresi otuz altıncı suredir ve seksen üç ayetten oluşmaktadır.",
+    "scrambledSentence": "üç suredir otuz ve suresi oluşmaktadır. Yasin seksen ayetten altıncı",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Allah bir şeyin olmasını dilediği zaman ona sadece ol der ve hemen olur.",
+    "scrambledSentence": "sadece ve bir der zaman ol Allah ona şeyin olmasını olur. hemen dilediği",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Yasin suresi vahiy tevhit ve öldükten sonra diriliş konularını anlatır.",
+    "scrambledSentence": "sonra anlatır. öldükten vahiy ve konularını tevhit Yasin diriliş suresi",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Yasin Suresi 36. sure olup 83 ayetten oluşmaktadır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Yasin Suresi'nin ilk ayetindeki 'يٰسٓ' ifadesi Medine'de inen kısa bir dua ismidir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "'سَلَامٌ قَوْلًا مِنْ رَبٍّ رَح۪يمٍ' ayetinde hem İhfa hem Mealgunne hem de Bilâgunne tecvidi yer alır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "'وَالْقُرْاٰنِ الْحَك۪يمِ • إِنَّكَ لَمِنَ الْمُرْسَل۪ينَ' ayetleri hangi surenin başlangıcıdır?",
+    "options": [
+      "Yasin Suresi",
+      "Ankebut Suresi",
+      "Nâs Suresi",
+      "Bakara Suresi"
+    ],
+    "correctAnswer": "Yasin Suresi",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Yasin 82. ayette geçen 'شَيْئًا أَنْ يَقُولَ' ifadesindeki 'شَيْئًا أَنْ' kısmında hangi tecvit vardır?",
+    "options": [
+      "İzhar (tenvin + أ)",
+      "İklap",
+      "İdgam-ı Bilâgunne",
+      "Medd-i Lazım"
+    ],
+    "correctAnswer": "İzhar (tenvin + أ)",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "'مِنْ رَبٍّ رَح۪يمٍ' okunurken sakin nun ve tenvin hangi kuralla 'mir-rabbir' okunur?",
+    "options": [
+      "İdgam-ı Bilâgunne",
+      "İdgam-ı Mealgunne",
+      "İzhar",
+      "İhfa"
+    ],
+    "correctAnswer": "İdgam-ı Bilâgunne",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Yasin Suresi Kur'an-ı Kerim'in ___ (سُورَةُ يٰسٓ) suresi olup 83 ayettir.",
+    "options": [
+      "36.",
+      "29.",
+      "106.",
+      "114."
+    ],
+    "correctAnswer": "36.",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Yasin 58. ayette cennetliklere Allah katından '___ قَوْلًا مِنْ رَبٍّ رَح۪يمٍ' denileceği müjdelenir.",
+    "options": [
+      "سَلَامٌ (Selâmün)",
+      "كُنْ",
+      "صِرَاطٍ",
+      "أَمْرُهُ"
+    ],
+    "correctAnswer": "سَلَامٌ (Selâmün)",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Yasin 82. ayette Allah'ın yaratma kudreti '___ فَيَكُونُ' (Ol der, olur) sözüyle ifade edilir.",
+    "options": [
+      "كُنْ (Kün)",
+      "قُلْ",
+      "مِنْ",
+      "ف۪ي"
+    ],
+    "correctAnswer": "كُنْ (Kün)",
+    "isPublished": true
   }
 ]

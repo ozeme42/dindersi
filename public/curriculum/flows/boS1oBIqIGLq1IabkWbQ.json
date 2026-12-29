@@ -1,283 +1,534 @@
 [
   {
-    "content": "<ul><li>Kur'an-ı Kerim, Hz. Peygamber'e vahiy yoluyla gelmiş, değiştirilmeden nesilden nesile aktarılmış Allah'ın (cc) kelamıdır.</li><li>Okunması ve yaşanması ibadet sayılan bu kitap, inanç esasları, ibadetler, ahlak kuralları ve toplumsal hayata dair temel ilkeleri anlatır.</li><li>Müslümanlar için en temel bilgi kaynağı, hayat kılavuzu ve Allah (cc) ile kulları arasında kopmaz bir bağ oluşturur.</li></ul>",
-    "title": "Kur'an-ı Kerim'in Temel Özellikleri ve Yeri",
-    "type": "content"
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "question": "Kur'an-ı Kerim neden yalnızca geçmişte yaşamış bir topluma değil, kıyamete kadar tüm insanlığa gönderilmiş bir hidayet rehberidir?",
+    "thoughtStarter": "Kur'an'ın İslam'daki temel kaynak oluşunu, isimlerini (اَلْفُرْقَانُ, اَلْهُدٰى, اَلذِّكْرُ, اَلنُّورُ, اَلشِّفَٓاءُ) ve inanç-ibadet-ahlak ilkelerini Arapça ayetlerle inceleyelim.",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "Kur'an-ı Kerim'in (اَلْقُرْاٰنُ الْكَر۪يمُ) İslam dininin birincil ve değişmez kaynağı olduğunu kavrayabileceksiniz.",
+      "Kur'an'ın diğer isimlerini (اَلْفُرْقَانُ, اَلْهُدٰى, اَلذِّكْرُ, اَلنُّورُ, اَلشِّفَٓاءُ) ilgili ayetlerle açıklayabileceksiniz.",
+      "Kur'an'ın inanç, ibadet, ahlak ve toplumsal adalet ilkeleri ile evrenselliğini (وَمَٓا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِلْعَالَم۪ينَ) yorumlayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
+    "items": [
+      {
+        "concept": "Birinci Temel Kaynak",
+        "definition": "İslam dininin inanç, ibadet, ahlak ve hukuk esaslarının ana kaynağı Kur'an-ı Kerim'dir."
+      },
+      {
+        "concept": "اَلْقُرْاٰنُ (Kur'an) & اَلْكِتَابُ (Kitab)",
+        "definition": "Çok okunan (Kur'an) ve yazıya geçirilmiş eksiksiz ilahi vahiy (Kitab)."
+      },
+      {
+        "concept": "اَلْفُرْقَانُ (Furkan 1)",
+        "definition": "تَبَارَكَ الَّذ۪ي نَزَّلَ الْفُرْقَانَ عَلٰى عَبْدِه۪ — Doğruyu yanlıştan ayıran ölçüttür."
+      },
+      {
+        "concept": "اَلْهُدٰى (Hüdâ — İsrâ 9)",
+        "definition": "إِنَّ هٰذَا الْقُرْاٰنَ يَهْد۪ي لِلَّت۪ي هِيَ أَقْوَمُ — İnsanlığı en doğru yola iletir."
+      },
+      {
+        "concept": "اَلذِّكْرُ (Zikr — Hicr 9)",
+        "definition": "إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ — Zikri (Kur'an'ı) biz indirdik ve onu kesinlikle koruyacağız."
+      },
+      {
+        "concept": "اَلنُّورُ (Nûr — Nisa 174)",
+        "definition": "وَأَنْزَلْنَٓا إِلَيْكُمْ نُورًا مُب۪ينًا — Apaçık bir aydınlık ve ışık olarak indirdik."
+      },
+      {
+        "concept": "اَلشِّفَٓاءُ (Şifâ — İsrâ 82)",
+        "definition": "وَنُنَزِّلُ مِنَ الْقُرْاٰنِ مَا هُوَ شِفَٓاءٌ وَرَحْمَةٌ — Gönüllere şifa ve rahmettir."
+      },
+      {
+        "concept": "Evrensellik (Enbiya 107 / Sebe 28)",
+        "definition": "وَمَٓا أَرْسَلْنَاكَ إِلَّا كَٓافَّةً لِلنَّاسِ — Tüm insanlığa gönderilmiş son evrensel mesajdır."
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "gpq2vTVj1bGDx7rcFJaY",
+    "unitId": "msqJYw3ckVTRyYuf9ss5",
+    "topicId": "boS1oBIqIGLq1IabkWbQ",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Kur'an-ı Kerim İslam dininin temel kaynağı olup evrensel ilkeleriyle tüm insanlığa hitap eder.",
+    "scrambledSentence": "insanlığa Kerim dininin tüm olup temel hitap evrensel Kur'an-ı İslam eder. kaynağı ilkeleriyle",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1. Kur'an-ı Kerim'in İslam Dinindeki Yeri ve Önemi - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Kur'an-ı Kerim'in Temel Özellikleri ve İsimleri"
+      },
+      {
+        "number": 2,
+        "title": "2. Kur'an'da İnanç, İbadet, Ahlak ve Toplumsal Adalet"
+      },
+      {
+        "number": 3,
+        "title": "3. Kur'an'ın Korunmuşluğu ve Evrenselliği"
+      }
+    ],
+    "isPublished": true
   },
   {
     "type": "content",
-    "title": "Kur'an ve İnanç, İbadet ve Ahlak İlkeleri",
-    "content": "<ul><li>Kur'an, Allah'a (cc) ve ahirete iman başta olmak üzere dinin temel inanç esaslarını sıkça vurgular ve evrendeki 'kevnî ayetlerden' ibret alınmasını ister.</li><li>İnsanın yaratılış gayesinin Allah'a kulluk olduğunu belirtir ve namaz, oruç, zekât, hac gibi ibadetleri emreder; bu ibadetlerin detayları Hz. Peygamber'in sünnetiyle açıklanmıştır.</li><li>Güzel ahlaklı bir toplum yapısı oluşturmayı hedefler; adalet, iyilik, merhamet, doğru sözlülük gibi temel ahlaki ilkeleri öğütler ve Hz. Peygamber'i 'en güzel örnek' olarak gösterir.</li></ul>"
+    "title": "1. Kur'an-ı Kerim'in Temel Özellikleri ve İsimleri",
+    "content": "<ul><li><strong>Temel Tanım:</strong> Cebrail aracılığıyla Hz. Muhammed'e (s.a.v.) indirilen, Mushaflarda yazılı, tevâtürle nakledilen ve okunması ibadet olan son ilahi kelamdır.</li><li><strong>Kur'an'ın Başlıca İsimleri:</strong> <mark>اَلْفُرْقَانُ</mark> (hak ile batılı ayıran), <mark>اَلْهُدٰى</mark> (hidayet), <mark>اَلذِّكْرُ</mark> (öğüt/korunmuş zikir — Hicr 9: <mark>إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ</mark>), <mark>اَلنُّورُ</mark> (aydınlık), <mark>اَلشِّفَٓاءُ</mark> (şifa).</li></ul>",
+    "isPublished": true
   },
   {
-    "title": "Kur'an ve Toplumsal Hayatın Düzenlenmesi",
-    "content": "<ul><li>Kur'an-ı Kerim, sağlam inanca ve güzel ahlaka dayalı bir toplum yapısı oluşturmayı amaçlar.</li><li>Bireylerin aileleri, akrabaları, çevreleri ve tüm insanlıkla kurdukları ilişkileri düzenleyen temel esaslar sunar.</li><li>Sabretmek, merhametli olmak, anne babaya iyi davranmak, başkalarının özel hayatını araştırmamak, sözünü tutmak gibi toplumsal kurallara değinir.</li><li>Toplumsal huzurun sağlanması için adaletli davranma ve başkalarına haksızlık etmeme prensiplerini belirler.</li></ul>",
-    "type": "content"
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "balon",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-boS1oBIqIGLq1IabkWbQ-9-1",
+        "question": "Hicr Suresi 9. ayette geçen 'إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ' ayeti Kur'an'ın hangi özelliğini garanti eder?",
+        "options": [
+          "Her yüzyıl değişeceğini",
+          "Gizli kalacağını",
+          "Allah tarafından bozulmadan korunacağını",
+          "Sadece Mekke'de okunacağını"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-boS1oBIqIGLq1IabkWbQ-9-2",
+        "question": "'اَلنُّورُ' (en-Nûr) ismi Kur'an'ın hangi özelliğini ifade eder?",
+        "options": [
+          "İnsanlığa yolunu aydınlatan apaçık bir ışık olmasını",
+          "Sayısal düzenini",
+          "Yalnızca kıssaları",
+          "Kısa olmasını"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-boS1oBIqIGLq1IabkWbQ-9-3",
+        "question": "Nahl Suresi 90. ayetteki 'إِنَّ اللّٰهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ' ayeti Allah'ın hangi iki değeri emrettiğini bildirir?",
+        "options": [
+          "Korku ve endişe",
+          "Zenginlik ve şöhret",
+          "Yalnızlık ve suskunluk",
+          "Adalet (الْعَدْلِ) ve iyilik/ihsan (الْإِحْسَانِ)"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-boS1oBIqIGLq1IabkWbQ-9-4",
+        "question": "İbrahim Suresi 1. ayetteki 'مِنَ الظُّلُمَاتِ إِلَى النُّورِ' ifadesinin anlamı nedir?",
+        "options": [
+          "Dağdan denize",
+          "Karanlıklardan aydınlığa (nura)",
+          "Yazdan kışa",
+          "Doğudan batıya"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
   },
   {
     "type": "content",
-    "title": "Kur'an'ın Evrenselliği ve Sürekliliği",
-    "content": "<ul><li>Kur'an-ı Kerim, son peygamber Hz. Muhammed'e (sav) indirildiği için bütün çağlara ve insanlara hitap eden evrensel bir kitaptır.</li><li>Kendinden önceki ilahi kitapların aksine, zaman içinde hiçbir değişime veya bozulmaya uğramamış, orijinalliğini korumuştur.</li><li>Ondaki bilgiler bilimsel ve teknolojik gelişmelerle örtüşerek daima güncelliğini korur ve insanları ileriye taşır.</li><li>'Ey iman edenler!', 'Ey insanlar!' gibi hitaplarla tüm insanlığa seslenen bir yol haritası olarak, birey ve toplumların dünya ve ahiret mutluluğu için rehberlik eder.</li></ul>"
+    "title": "2. Kur'an'da İnanç, İbadet, Ahlak ve Toplumsal Adalet",
+    "content": "<ul><li><strong>İnanç & İbadet:</strong> Tevhit (<mark>قُلْ هُوَ اللّٰهُ أَحَدٌ</mark>), melek, kitap, peygamber, ahiret ve kader inancı ile namaz, oruç, zekat ve hac ibadetlerini öğretir.</li><li><strong>Toplumsal Adalet (Nahl 90):</strong> <mark>إِنَّ اللّٰهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ</mark> (Şüphesiz Allah adaleti ve iyiliği emreder) ilkesiyle dürüstlük, emanet ve kardeşlik üzerine toplum kurar.</li></ul>",
+    "isPublished": true
   },
   {
-    "content": {
-      "term": "",
-      "definition": "",
-      "items": [],
-      "text": "",
-      "categories": [],
-      "title": ""
-    },
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "İslam dininin ana kaynağı olan Kur'an-ı Kerim, Hicr 9. ayette Allah tarafından korunacağı vaat edilen [1] (اَلذِّكْرُ) ismiyle anılır.\nİbrahim 1. ayette insanların [2] (مِنَ الظُّلُمَاتِ إِلَى النُّورِ) çıkarılması hedeflenir.\nNahl 90. ayette ise toplum düzeninin temeli olan [3] (بِالْعَدْلِ) ve ihsan emredilir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Zikir",
+        "hint": "Öğüt ve hatırlatma"
+      },
+      {
+        "id": "2",
+        "targetWord": "karanlıklardan aydınlığa",
+        "hint": "Zulumattan nura"
+      },
+      {
+        "id": "3",
+        "targetWord": "adalet",
+        "hint": "el-Adl"
+      }
+    ],
+    "distractors": [
+      "Furkan",
+      "Zebur"
+    ]
+  },
+  {
+    "type": "content",
+    "title": "3. Kur'an'ın Korunmuşluğu ve Evrenselliği",
+    "content": "<ul><li><strong>Korunma Sözü (Hicr 9):</strong> Önceki kitaplardan farklı olarak Kur'an tek bir harfi bile değişmeden Yüce Allah'ın koruması altında günümüze ulaşmıştır.</li><li><strong>Evrensellik (İbrahim 1 / Sebe 28):</strong> <mark>لِتُخْرِجَ النَّاسَ مِنَ الظُّلُمَاتِ إِلَى النُّورِ</mark> — Bütün insanları karanlıklardan aydınlığa çıkarmak için tüm zaman ve mekânlara hitap eder.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-boS1oBIqIGLq1IabkWbQ-13-1",
+        "question": "Kur'an-ı Kerim'in hem geçmişe hem bugüne hem de bütün milletlere hitap etmesi hangi özelliğidir?",
+        "options": [
+          "Kısalığı",
+          "Tarihselliği",
+          "Evrenselliği ve sürekliliği",
+          "Yöreselliği"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-boS1oBIqIGLq1IabkWbQ-13-2",
+        "question": "'اَلذِّكْرُ' (ez-Zikr) kelimesindeki Elif-Lâm takısı ve ilk harf olan ذ nasıl okunur?",
+        "options": [
+          "Kameriye + keskin z",
+          "Şemsiye (ل okunmaz) + peltek ince ذ",
+          "İklap + kalın",
+          "Zamir + med"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-boS1oBIqIGLq1IabkWbQ-13-3",
+        "question": "Kur'an-ı Kerim'in ilk ve değişmez şekliyle günümüze ulaşmasını ifade eden aktarım yolu nedir?",
+        "options": [
+          "Rivayet azlığı",
+          "Zan",
+          "Tahmin",
+          "Tevâtür (kesintisiz ve güvenilir nakil)"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-boS1oBIqIGLq1IabkWbQ-13-4",
+        "question": "İslam dininin inanç, ibadet ve ahlak esaslarının birincil temel kaynağı hangisidir?",
+        "options": [
+          "Tarih kaynakları",
+          "Gelenekler",
+          "Kur'an-ı Kerim",
+          "Felsefe kitapları"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "type": "flashcard",
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Kur'an-ı Kerim",
-        "definition": "Hz. Peygamber'e vahiy yoluyla gelen, değiştirilmeden nesilden nesile aktarılan, okunması ve yaşanması ibadet sayılan, insanların benzerini getirmekten aciz kaldığı Allah kelamıdır."
+        "term": "إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ",
+        "definition": "Hicr 9: Şüphesiz Zikr'i (Kur'an'ı) biz indirdik ve onu koruyacak olan da biziz."
       },
       {
-        "term": "Vahiy",
-        "definition": "Allah'ın (cc), hayatın hangi ilkelere göre yönlendirilmesi gerektiğini insanlara bildirmek için peygamberler aracılığıyla gönderdiği ilahi bilgi; gizli konuşma, ilham etme, ima ve işaret etme, ortaya çıkarma; Allah'ın (cc) evrendeki canlı ve cansız bütün varlıklar için koyduğu doğal yasa."
+        "term": "تَبَارَكَ الَّذ۪ي نَزَّلَ الْفُرْقَانَ (Furkan 1)",
+        "definition": "Kuluna Furkan'ı (hak ile batılı ayıran Kur'an'ı) indiren Allah ne yücedir."
       },
       {
-        "definition": "Allah'ın (cc) varlığına ve birliğine dair delillerin ve insanların bu delillerden ibret alıp düşünmeleri gerektiğinin vurgulandığı, yarattığı evren, canlı/cansız varlıklar ve evrende gerçekleşen olaylardan bahseden Kur'an ayetleridir.",
-        "term": "Kevnî Ayetler"
+        "term": "نُورًا مُب۪ينًا (Nisa 174 — اَلنُّورُ)",
+        "definition": "Nûram-mübînâ — Apaçık aydınlatıcı bir nur (İdgam-ı Mealgunne!)."
       },
       {
-        "term": "Gıybet",
-        "definition": "Bir kimsenin aleyhindeki incitici, küçültücü söz ve davranış; dedikodu."
+        "term": "مِنَ الظُّلُمَاتِ إِلَى النُّورِ (İbrahim 1)",
+        "definition": "Mine'z-zulumâti ile'n-nûr — Karanlıklardan aydınlığa çıkarmak için."
       },
       {
-        "definition": "Allah (cc) için kullanılan, 'O'nun şanı yücedir' anlamına gelen bir ifade.",
-        "term": "Celle Celalüh (cc)"
+        "term": "إِنَّ اللّٰهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ (Nahl 90)",
+        "definition": "İnnallâhe ye'mürü bi'l-adli ve'l-ihsân — Allah adaleti ve iyiliği emreder."
       },
       {
-        "definition": "Kur'an-ı Kerim'in Arapça metninin başka bir dile kelime kelime veya cümle cümle çevirisidir.",
-        "term": "Meal"
+        "term": "وَمَٓا أَرْسَلْنَاكَ إِلَّا كَٓافَّةً لِلنَّاسِ (Sebe 28)",
+        "definition": "Biz seni ancak bütün insanlara müjdeleyici ve uyarıcı olarak gönderdik (Evrensellik)."
       },
       {
-        "definition": "Kur'an-ı Kerim ayetlerinin anlamlarını, nüzul sebeplerini, hükümlerini ve işaret ettiği manaları açıklayan bilim dalıdır.",
-        "term": "Tefsir"
+        "term": "Tevâtür (اَلتَّوَاتُرُ)",
+        "definition": "Kur'an'ın yalan üzere birleşmesi imkânsız kalabalık topluluklarca ezberlenip aktarılması."
       },
       {
-        "term": "Sünnet",
-        "definition": "Hz. Peygamber'in sözleri, fiilleri ve onayladığı davranışlarıdır; Kur'an'ın açıklayıcısı ve yaşama geçirilmesinde rehberdir."
+        "term": "İslam'ın İki Ana Kaynağı",
+        "definition": "1) Kur'an-ı Kerim (الْقُرْاٰنُ الْكَر۪يمُ) • 2) Hz. Peygamber'in Sünneti (اَلسُّنَّةُ)."
       }
     ],
-    "type": "flashcard"
+    "isPublished": true
   },
   {
-    "correctAnswer": "Kur'an",
-    "type": "anagram",
-    "scrambledWord": "knra'u",
-    "title": "Anagram",
-    "definition": "Hz. Peygamber'e vahiy yoluyla gelen, insanların bir benzerini getirmekten aciz kaldığı Allah kelamı."
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَلذِّكْرُ (Hicr 9)): \"ZİKİR\"",
+        "scrambledWord": "İRZİK",
+        "correctAnswer": "ZİKİR"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَلنُّورُ (Aydınlık)): \"NÛR\"",
+        "scrambledWord": "NRÛ",
+        "correctAnswer": "NÛR"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (بِالْعَدْلِ (Nahl 90)): \"ADALET\"",
+        "scrambledWord": "ETDALA",
+        "correctAnswer": "ADALET"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (وَالْإِحْسَانِ): \"İHSAN\"",
+        "scrambledWord": "İHASN",
+        "correctAnswer": "İHSAN"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Bozulmadan aktarım): \"TEVÂTÜR\"",
+        "scrambledWord": "VRÜTÂET",
+        "correctAnswer": "TEVÂTÜR"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (كَٓافَّةً لِلنَّاسِ): \"EVRENSEL\"",
+        "scrambledWord": "SEREEVNL",
+        "correctAnswer": "EVRENSEL"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Doğru yol): \"HİDAYET\"",
+        "scrambledWord": "ADİTEHY",
+        "correctAnswer": "HİDAYET"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Dinimizin temeli): \"KAYNAK\"",
+        "scrambledWord": "NAYKAK",
+        "correctAnswer": "KAYNAK"
+      }
+    ],
+    "isPublished": true
   },
   {
-    "type": "anagram",
-    "scrambledWord": "hiyav",
-    "title": "Anagram",
-    "correctAnswer": "Vahiy",
-    "definition": "Allah'ın (cc), peygamberler aracılığıyla insanlara bildirdiği ilahi bilgi ve mesajlar."
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "1. Kur'an-ı Kerim'in İslam Dinindeki Yeri ve Önemi - Önemli Ders Notları & Arapça Örnekler",
+    "notes": [
+      "Kur'an-ı Kerim İslam dininin birincil kaynağıdır; tevâtürle korunarak günümüze ulaşmıştır (Hicr 9: إِنَّا لَهُ لَحَافِظُونَ).",
+      "İsimleri: اَلْقُرْاٰنُ, اَلْكِتَابُ, اَلْفُرْقَانُ, اَلْهُدٰى, اَلذِّكْرُ, اَلنُّورُ, اَلشِّفَٓاءُ.",
+      "İnanç, ibadet ve toplumsal adalet (Nahl 90: بِالْعَدْلِ وَالْإِحْسَانِ) Kur'an'ın ana sütunlarıdır.",
+      "Evrenseldir: Bütün zaman ve mekânlardaki insanlara karanlıklardan aydınlığa (مِنَ الظُّلُمَاتِ إِلَى النُّورِ) çıkış yolunu gösterir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Birinci Temel Kaynak",
+        "definition": "İslam dininin inanç, ibadet, ahlak ve hukuk esaslarının ana kaynağı Kur'an-ı Kerim'dir."
+      },
+      {
+        "concept": "اَلْقُرْاٰنُ (Kur'an) & اَلْكِتَابُ (Kitab)",
+        "definition": "Çok okunan (Kur'an) ve yazıya geçirilmiş eksiksiz ilahi vahiy (Kitab)."
+      },
+      {
+        "concept": "اَلْفُرْقَانُ (Furkan 1)",
+        "definition": "تَبَارَكَ الَّذ۪ي نَزَّلَ الْفُرْقَانَ عَلٰى عَبْدِه۪ — Doğruyu yanlıştan ayıran ölçüttür."
+      },
+      {
+        "concept": "اَلْهُدٰى (Hüdâ — İsrâ 9)",
+        "definition": "إِنَّ هٰذَا الْقُرْاٰنَ يَهْد۪ي لِلَّت۪ي هِيَ أَقْوَمُ — İnsanlığı en doğru yola iletir."
+      },
+      {
+        "concept": "اَلذِّكْرُ (Zikr — Hicr 9)",
+        "definition": "إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ — Zikri (Kur'an'ı) biz indirdik ve onu kesinlikle koruyacağız."
+      },
+      {
+        "concept": "اَلنُّورُ (Nûr — Nisa 174)",
+        "definition": "وَأَنْزَلْنَٓا إِلَيْكُمْ نُورًا مُب۪ينًا — Apaçık bir aydınlık ve ışık olarak indirdik."
+      },
+      {
+        "concept": "اَلشِّفَٓاءُ (Şifâ — İsrâ 82)",
+        "definition": "وَنُنَزِّلُ مِنَ الْقُرْاٰنِ مَا هُوَ شِفَٓاءٌ وَرَحْمَةٌ — Gönüllere şifa ve rahmettir."
+      },
+      {
+        "concept": "Evrensellik (Enbiya 107 / Sebe 28)",
+        "definition": "وَمَٓا أَرْسَلْنَاكَ إِلَّا كَٓافَّةً لِلنَّاسِ — Tüm insanlığa gönderilmiş son evrensel mesajdır."
+      }
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
   },
   {
-    "title": "Anagram",
-    "type": "anagram",
-    "correctAnswer": "İbadet",
-    "scrambledWord": "tabdei",
-    "definition": "Allah'a kulluk etmek, O'nun emirlerini yerine getirmek ve rızası için yapılan eylemler."
-  },
-  {
-    "scrambledWord": "alkah",
-    "title": "Anagram",
-    "correctAnswer": "Ahlak",
-    "definition": "Kur'an'da ve Hz. Peygamber'in yaşamında emredilen iyi ve doğru davranış ilkeleri.",
-    "type": "anagram"
-  },
-  {
-    "title": "Anagram",
-    "scrambledWord": "lenevser",
-    "type": "anagram",
-    "definition": "Kur'an-ı Kerim'in tüm insanlara ve kıyamete kadar tüm zamanlara hitap etme özelliği.",
-    "correctAnswer": "Evrensel"
-  },
-  {
-    "statement": "Kur’an-ı Kerim, Hz. Peygamber’e vahiy yoluyla gelmiş ve değiştirilmeden günümüze ulaşmıştır.",
-    "title": "Doğru/Yanlış",
-    "type": "tf",
-    "isTrue": true
-  },
-  {
-    "type": "tf",
-    "statement": "İslam dininin temel prensipleri yalnızca Kur’an-ı Kerim ile belirlenmiştir.",
-    "isTrue": false,
-    "title": "Doğru/Yanlış"
-  },
-  {
-    "title": "Doğru/Yanlış",
-    "type": "tf",
-    "isTrue": true,
-    "statement": "Kur’an-ı Kerim, Allah (cc) ile kulları arasında kopmaz bir bağ oluşturur."
-  },
-  {
-    "type": "tf",
-    "title": "Doğru/Yanlış",
-    "isTrue": false,
-    "statement": "Kur’an-ı Kerim’de namaz, oruç, zekât gibi ibadetlerin nasıl yerine getirileceğine dair ayrıntılı bilgiler mevcuttur."
-  },
-  {
-    "type": "tf",
-    "isTrue": true,
-    "title": "Doğru/Yanlış",
-    "statement": "Hz. Muhammed’in (sav) ahlakının Kur’an ahlakı olduğu belirtilmiştir."
-  },
-  {
-    "statement": "Kur’an-ı Kerim, sadece sevap kazanmak için okunacak bir dua kitabı olarak indirilmiştir.",
-    "isTrue": false,
-    "title": "Doğru/Yanlış",
-    "type": "tf"
-  },
-  {
-    "title": "Doğru/Yanlış",
-    "isTrue": true,
-    "statement": "Kur’an-ı Kerim’deki bütün ilke ve hükümler evrensel nitelik taşımaktadır, yani tüm zamanlara ve insanlara uygundur.",
-    "type": "tf"
-  },
-  {
-    "statement": "Gıybet, insanlar arasında dostluğun ve huzurun yayılmasına katkıda bulunur.",
-    "isTrue": false,
-    "type": "tf",
-    "title": "Doğru/Yanlış"
-  },
-  {
-    "isTrue": true,
-    "title": "Doğru/Yanlış",
-    "type": "tf",
-    "statement": "Kur’an-ı Kerim, insanların düşünmesi ve onu anlaması için indirilmiştir."
-  },
-  {
-    "type": "tf",
-    "title": "Doğru/Yanlış",
-    "statement": "Çalışmak, Allah’ın (cc) evrendeki mükemmel düzenin devamlılığı için koymuş olduğu bir kanundur.",
-    "isTrue": true
+    "type": "categoryTable",
+    "title": "📊 Kur'an-ı Kerim'in İslam Dinindeki Yeri ve Önemi - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "Kur'an-ı Kerim'in İsimleri ve Ayetlerle Temel İşlevleri",
+    "description": "Kur'an'ın sıfatları, Arapça ayet delilleri ve toplum hayatındaki etkisi:",
+    "categories": [
+      {
+        "name": "İsimleri & Sıfatları",
+        "badge": "5 Temel İsim",
+        "color": "emerald",
+        "items": [
+          "اَلْفُرْقَانُ (Furkan 1) • اَلْهُدٰى (İsrâ 9)",
+          "اَلذِّكْرُ (Hicr 9) • اَلنُّورُ (Nisa 174) • اَلشِّفَٓاءُ (İsrâ 82)"
+        ]
+      },
+      {
+        "name": "Toplumsal İlkeler",
+        "badge": "Nahl 90 & Hicr 9",
+        "color": "amber",
+        "items": [
+          "Nahl 90: إِنَّ اللّٰهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ",
+          "Hicr 9: إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ"
+        ]
+      },
+      {
+        "name": "Evrensellik",
+        "badge": "Sebe 28 & İbrahim 1",
+        "color": "indigo",
+        "items": [
+          "مِنَ الظُّلُمَاتِ إِلَى النُّورِ (Karanlıktan aydınlığa)",
+          "كَٓافَّةً لِلنَّاسِ (Tüm insanlığa hitap)"
+        ]
+      }
+    ],
+    "isPublished": true
   },
   {
     "type": "sentenceScramble",
-    "correctSentence": "Kur’an-ı Kerim, Müslümanlar için en temel bilgi kaynağı ve hayat kılavuzudur.",
-    "scrambledSentence": "kılavuzudur. temel Kur’an-ı hayat Müslümanlar ve bilgi Kerim, için en kaynağı",
-    "title": "Cümle Düzeltme"
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Kur'an-ı Kerim İslam dininin inanç ibadet ve ahlak ilkelerinin temel kaynağıdır.",
+    "scrambledSentence": "ilkelerinin Kur'an-ı Kerim inanç ibadet ahlak dininin temel kaynağıdır. İslam ve",
+    "isPublished": true
   },
   {
-    "correctSentence": "İslam dininin temel prensipleri, Kur’an-ı Kerim ve onun açıklayıcısı olan Hz. Peygamber’in hadisleri ile belirlenmiştir.",
     "type": "sentenceScramble",
-    "scrambledSentence": "hadisleri Peygamber’in İslam onun temel dininin ile Kur’an-ı açıklayıcısı Kerim ve Hz. belirlenmiştir. prensipleri, olan",
-    "title": "Cümle Düzeltme"
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Yüce Allah Kur'an'ı kıyamete kadar bozulmaktan koruyacağını vaat etmiştir.",
+    "scrambledSentence": "vaat Yüce Allah kıyamete kadar bozulmaktan etmiştir. Kur'an'ı koruyacağını",
+    "isPublished": true
   },
   {
-    "title": "Cümle Düzeltme",
-    "scrambledSentence": "insanlığa Kur’an-ı tüm Allah Kerim’i gönderdiği ilahi Teala’nın mesajlara ulaşır. okuduklarında Müslümanlar doğrudan",
     "type": "sentenceScramble",
-    "correctSentence": "Müslümanlar Kur’an-ı Kerim’i okuduklarında Allah Teala’nın tüm insanlığa gönderdiği ilahi mesajlara doğrudan ulaşır."
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Kur'an bütün insanları karanlıklardan aydınlığa çıkaran evrensel bir rehberdir.",
+    "scrambledSentence": "Kur'an aydınlığa bütün karanlıklardan evrensel bir çıkaran insanları rehberdir.",
+    "isPublished": true
   },
   {
-    "title": "Cümle Düzeltme",
-    "scrambledSentence": "temel biridir. insanca Ahlak gereklerinden yaşamanın kuralları,",
-    "correctSentence": "Ahlak kuralları, insanca yaşamanın temel gereklerinden biridir.",
-    "type": "sentenceScramble"
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Hicr Suresi 9. ayet Kur'an-ı Kerim'in bizzat Yüce Allah tarafından korunacağını bildirir.",
+    "isTrue": true,
+    "isPublished": true
   },
   {
-    "question": "Kur’an-ı Kerim’in tanımıyla ilgili aşağıdakilerden hangisi yanlıştır?",
-    "correctAnswer": "Okunması ve yaşanması ibadet değildir.",
-    "title": "Kontrol Sorusu",
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Kur'an-ı Kerim sadece indirildiği dönemin Arap toplumuna hitap eden yerel bir kitaptır.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "'مِنَ الظُّلُمَاتِ إِلَى النُّورِ' ifadesi insanlığı karanlıklardan aydınlığa çıkarmak demektir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdaki ayetlerden hangisi Kur'an'ın korunmuşluğunu bildiren ayettir?",
     "options": [
-      "Okunması ve yaşanması ibadet değildir.",
-      "Hz. Peygamber’e vahiy yoluyla gelmiştir.",
-      "İnsanların bir benzerini getirmekten aciz kaldığı Allah kelamıdır.",
-      "Değiştirilmeden nesilden nesile aktarılmıştır."
+      "إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ",
+      "إِنَّ اللّٰهَ يَأْمُرُ بِالْعَدْلِ",
+      "قُلْ هُوَ اللّٰهُ أَحَدٌ",
+      "لِإ۪يلَافِ قُرَيْشٍ"
     ],
-    "type": "mcq"
+    "correctAnswer": "إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ",
+    "isPublished": true
   },
   {
     "type": "mcq",
-    "title": "Kontrol Sorusu",
-    "question": "Kur’an-ı Kerim’deki ibadetlerin nasıl yapılacağı konusunda Müslümanlar neye ihtiyaç duymuştur?",
-    "correctAnswer": "Hz. Muhammed’in (sav) uygulamalarına ve açıklamalarına",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "'نُورًا مُب۪ينًا' (Nisa 174) tamlamasında hangi tecvit kuralı uygulanır?",
     "options": [
-      "Toplum liderlerinin fetvalarına",
-      "Eski kutsal kitaplara",
-      "Hz. Muhammed’in (sav) uygulamalarına ve açıklamalarına",
-      "Bilimsel araştırmalara"
-    ]
-  },
-  {
-    "correctAnswer": "Bütün çağlara ve tüm insanlara hitap eder.",
-    "title": "Kontrol Sorusu",
-    "type": "mcq",
-    "question": "Kur’an-ı Kerim’in evrensel oluşuyla ilgili aşağıdakilerden hangisi doğrudur?",
-    "options": [
-      "Sadece Arap toplumuna hitap eder.",
-      "Zamanla değişime uğrayabilir.",
-      "Bütün çağlara ve tüm insanlara hitap eder.",
-      "Yalnızca Hz. Muhammed dönemine özgüdür."
-    ]
-  },
-  {
-    "title": "Kontrol Sorusu",
-    "type": "mcq",
-    "question": "Kur’an-ı Kerim’e göre insanın yaratılış gayesi nedir?",
-    "correctAnswer": "Allah’a (cc) kulluk etmek ve O’nun rızasını kazanmak",
-    "options": [
-      "Sadece eğlenmek ve keyif almak",
-      "Allah’a (cc) kulluk etmek ve O’nun rızasını kazanmak",
-      "Dünya malı biriktirmek",
-      "En zengin veya en güçlü olmak"
-    ]
-  },
-  {
-    "options": [
-      "Sadece tarihî olayları aktarmak",
-      "Estetik bir sanat eseri olmak",
-      "En temel bilgi kaynağı ve hayat kılavuzu olmak",
-      "Sadece bilimsel keşifler yapmak"
+      "İdgam-ı Mealgunne (ً + م)",
+      "İklap",
+      "İdgam-ı Bilâgunne",
+      "Medd-i Lazım"
     ],
-    "title": "Kontrol Sorusu",
-    "question": "Müslümanlar için Kur’an-ı Kerim’in temel işlevi nedir?",
-    "type": "mcq",
-    "correctAnswer": "En temel bilgi kaynağı ve hayat kılavuzu olmak"
+    "correctAnswer": "İdgam-ı Mealgunne (ً + م)",
+    "isPublished": true
   },
   {
-    "question": "Kur’an-ı Kerim’in gönderiliş amacını gerçekleştirmek için ne yapmak gerekir?",
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Aşağıdakilerden hangisi Kur'an-ı Kerim'in isimlerinden biri DEĞİLDİR?",
     "options": [
-      "Sadece ezberlemek",
-      "Okumak, anlamak ve hayata aktarmak",
-      "Sadece Arapçasından okumak",
-      "Başkalarına okutmak"
+      "اَلْفُرْقَانُ",
+      "اَلذِّكْرُ",
+      "اَلْهُدٰى",
+      "اَلزَّبُورُ"
     ],
-    "type": "mcq",
-    "title": "Kontrol Sorusu",
-    "correctAnswer": "Okumak, anlamak ve hayata aktarmak"
+    "correctAnswer": "اَلزَّبُورُ",
+    "isPublished": true
   },
   {
-    "type": "mcq",
-    "title": "Kontrol Sorusu",
-    "correctAnswer": "Güzel ahlaklı insanlardan oluşan bir toplum düzeni oluşturmak",
-    "question": "Kur’an-ı Kerim’in ahlak kurallarıyla ilgili temel hedefi nedir?",
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Hicr 9. ayette Allah tarafından korunacağı bildirilen Kur'an'a ___ (اَلذِّكْرُ) denir.",
     "options": [
-      "Ekonomik refahı sağlamak",
-      "Güzel ahlaklı insanlardan oluşan bir toplum düzeni oluşturmak",
-      "Sadece bireysel kurtuluşu amaçlamak",
-      "İnsanları sadece ibadete yöneltmek"
-    ]
-  },
-  {
-    "options": [
-      "Sadece yazılı metinler halinde bulunması",
-      "Zamanla içeriğinin eskimesi",
-      "İnsanların onu dikkatlice koruması",
-      "Allah’ın (cc) onu bizzat koruyacağını vaat etmesi"
+      "Zikir",
+      "Zebur",
+      "Mushaf",
+      "Cüz"
     ],
-    "question": "Kur’an-ı Kerim’in günümüze kadar orijinalliğini korumasının sebebi nedir?",
-    "type": "mcq",
-    "correctAnswer": "Allah’ın (cc) onu bizzat koruyacağını vaat etmesi",
-    "title": "Kontrol Sorusu"
+    "correctAnswer": "Zikir",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Nahl 90. ayete göre Allah insanlara 'بِالْعَدْلِ وَالْإِحْسَانِ' yani ___ ve iyiliği emreder.",
+    "options": [
+      "adaleti",
+      "korkuyu",
+      "haseti",
+      "israfı"
+    ],
+    "correctAnswer": "adaleti",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Kur'an'ın tüm zaman ve insanlara hitap etmesi onun ___ özelliğidir.",
+    "options": [
+      "evrensel",
+      "yerel",
+      "geçici",
+      "kısa"
+    ],
+    "correctAnswer": "evrensel",
+    "isPublished": true
   }
 ]

@@ -1,442 +1,537 @@
 [
   {
     "type": "hookQuestion",
-    "isPublished": true,
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "Bir peygamberin zorluklar karşısındaki sabrı ve tövbesi bize neler öğretir?",
-    "thoughtStarter": "Hz. Yunus kıssasındaki olayları kendi hayatınızla ilişkilendirin."
+    "question": "Sabırsızlık gösterip şehrinden ayrılan Hz. Yunus (عَلَيْهِ السَّلَامُ), karanlıklar içinde kaldığında hangi dua ile kurtuluşa kavuşmuştur?",
+    "thoughtStarter": "Ninova kıssasını, zelle kavramını ve Kur'an'da geçen Arapça ayetlerle (Enbiya 87, Saffat 139-148, Kalem 48) Hz. Yunus'un tövbesini inceleyelim.",
+    "isPublished": true
   },
   {
     "type": "objectiveList",
-    "isPublished": true,
     "title": "🎯 Öğrenme Hedefleri",
     "items": [
-      "1. Hz. Yunus'un Peygamberlik Görevi ve Ninova Halkı konusunu açıklayabileceksiniz.",
-      "2. Gemi Yolculuğu ve Kura Çekimi Olayı konusunu açıklayabileceksiniz.",
-      "3. Balığın Karnında Tövbe ve Zelle Kavramı konusunu açıklayabileceksiniz.",
-      "4. Ninova Halkının Tövbesi ve Kıssanın Sonu konusunu açıklayabileceksiniz.",
-      "5. Hz. Yunus Kıssasından Çıkarılacak Evrensel Dersler konusunu açıklayabileceksiniz.",
-      "Konuyla ilgili temel kavramları ve kuralları günlük Kur'an okumamıza uygulayabileceksiniz."
-    ]
+      "Hz. Yunus'un (يُونُسُ عَلَيْهِ السَّلَامُ) Ninova halkına gönderilişini, gemi yolculuğunu ve imtihanını kavrayabileceksiniz.",
+      "Kur'an'da geçen Zünnûn (ذَا النُّونِ) ve Sâhibü'l-Hût (صَاحِبِ الْحُوتِ) kavramları ile Enbiya 87. ayetteki duasını Arapça okuyabileceksiniz.",
+      "Hata (zelle) sonrası ümitsizliğe kapılmadan tövbe etmenin ve sabrın önemini hayatımıza yansıtabileceksiniz."
+    ],
+    "isPublished": true
   },
   {
     "type": "conceptExplanation",
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Kıssa",
-        "definition": "Kur'an-ı Kerim'de geçmişteki milletlerin ve peygamberlerin başından geçen ibret verici olayları anlatan gerçek tarihî anlatılardır."
+        "concept": "Hz. Yunus (يُونُسُ عَلَيْهِ السَّلَامُ)",
+        "definition": "Ninova (ن۪ينَوٰى) halkını tevhide davet etmekle görevlendirilen peygamberdir (Saffat 139)."
       },
       {
-        "concept": "Hz. Yunus",
-        "definition": "Kur'an-ı Kerim'de adı geçen, soyu Hz. Yakub ve Hz. İbrahim'e dayanan ve Ninova halkına peygamber olarak gönderilen mübarek bir elçidir."
+        "concept": "Zünnûn (ذَا النُّونِ)",
+        "definition": "Enbiya 87: 'Balık sahibi' demektir; Kur'an'da Hz. Yunus için kullanılan unvandır."
       },
       {
-        "concept": "Ninova",
-        "definition": "Hz. Yunus'un peygamber olarak görevlendirildiği, eski adı Ninova olan Musul şehrinin ve çevresindeki bölgenin tarihî adıdır."
+        "concept": "Sâhibü'l-Hût (صَاحِبِ الْحُوتِ)",
+        "definition": "Kalem 48: 'Balığın arkadaşı / sahibi' anlamında Hz. Yunus'u ifade eder."
       },
       {
-        "concept": "Tövbe",
-        "definition": "Müslümanların işledikleri günahlardan dolayı pişmanlık duyarak bir daha benzer hatalara düşmemek için Allah'tan af dilemesidir."
+        "concept": "Zelle (اَلزَّلَّةُ)",
+        "definition": "Peygamberlerin kasıt olmadan yaptıkları küçük hata veya aceleciliktir."
       },
       {
-        "concept": "Zelle",
-        "definition": "Peygamberlerin kasıtlı olmaksızın unutma, yanılma veya hata şeklinde ortaya çıkan kusurlarıdır ve kasıtlı günah işlememeleri onların ismet sıfatıyla çelişmez."
+        "concept": "Hz. Yunus Duası (Enbiya 87)",
+        "definition": "لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ — Tevhit, tespih ve tövbe duasıdır."
       },
       {
-        "concept": "İsmet",
-        "definition": "Peygamberlerin günahlardan korunmuş olmalarını, özellikle kasıtlı olarak hiçbir günah işlememelerini ifade eden ilahi sıfatlarıdır."
+        "concept": "Yunus Suresi 98 (Ninova Halkı)",
+        "definition": "İman edip azaptan kurtulan ve kendilerine yeniden nimet verilen tek kavim Ninova halkıdır."
       },
       {
-        "concept": "Tespih",
-        "definition": "Allah'ı her türlü noksanlıklardan uzak tutmak, O'nu yüceltmek, adını anmak ve O'nun şanını takdis etmek demektir."
+        "concept": "Saffat 143-144 (Tespih)",
+        "definition": "فَلَوْلَٓا أَنَّهُ كَانَ مِنَ الْمُسَبِّح۪ينَ — Eğer Allah'ı tespih edenlerden olmasaydı..."
       },
       {
-        "concept": "Metanet",
-        "definition": "İnsanın zorluklar, sıkıntılar ve musibetler karşısında dirençli durması, sabırlı olması ve yılmadan mücadele etmesidir."
-      },
-      {
-        "concept": "Kura",
-        "definition": "Eşit durumdaki kişiler veya seçenekler arasından şans veya talih yoluyla birini belirlemek amacıyla yapılan adil seçim işlemidir."
-      },
-      {
-        "concept": "Putperestlik",
-        "definition": "Allah'tan başka varlıklara, taştan veya tahtadan yapılmış putlara ilahlık yakıştırarak onlara ibadet etme sapkınlığıdır."
-      },
-      {
-        "concept": "Rahmet",
-        "definition": "Yüce Allah'ın kullarına karşı gösterdiği sonsuz merhamet, şefkat, bağışlayıcılık ve lütuf dolu yardımıdır."
-      },
-      {
-        "concept": "Sorumluluk",
-        "definition": "İnsanın kendi davranışlarının, görevlerinin ve seçimlerinin sonuçlarını üstlenmesi, bilincinde olması ve gereğini yerine getirmesidir."
+        "concept": "Yaktîn (يَقْط۪ينٍ — Kabak Ağacı)",
+        "definition": "Saffat 146: Allah'ın sahile çıkan Hz. Yunus'a gölge ve şifa için bitirdiği geniş yapraklı bitkidir."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "activityLink",
-    "isPublished": true,
     "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
     "activityType": "/oyunlar/kelime-avi/oyun",
     "courseId": "jNuWVWjo3Mq4RegZIVVH",
     "unitId": "yDwjSO7M7Ot3msZAAqLc",
-    "topicId": "w3PVzw9mjwTTX7wpkqjR"
+    "topicId": "w3PVzw9mjwTTX7wpkqjR",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Hz. Yunus karanlıklar içinde Allah'ı tesbih ederek tövbe edip kurtuluşa ulaşmıştır.",
+    "scrambledSentence": "tövbe ulaşmıştır. tesbih edip Yunus karanlıklar Hz. Allah'ı ederek kurtuluşa içinde",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3. Kur'an Kıssalarından Hayata: Hz. Yunus - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Ninova Halkı, Gemi Yolculuğu ve İmtihan (Saffat 139-144)"
+      },
+      {
+        "number": 2,
+        "title": "2. Balığın Karnındaki Dua ve Tövbe (Enbiya 87)"
+      },
+      {
+        "number": 3,
+        "title": "3. Kurtuluş, Ninova Halkının Tövbesi ve Kıssa Dersleri"
+      }
+    ],
+    "isPublished": true
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "1. Hz. Yunus'un Peygamberlik Görevi ve Ninova Halkı",
-    "content": "<ul><li><strong>Hz. Yunus&#x27;un Soyu ve Yaşı:</strong> Hz. Yunus, Kur&#x27;an-ı Kerim&#x27;de adı geçen seçkin peygamberlerden biridir. Kendisine peygamberlik görevi verildiğinde otuz yaşındaydı ve soyu Bünyamin aracılığıyla Hz. Yakub ve Hz. İbrahim&#x27;e dayanmaktadır.</li><li><strong>Ninova Şehrine Görevlendirme:</strong> Hz. Yunus, eski adı Ninova olan günümüzdeki Musul şehrine ve bu bölgenin etrafındaki halklara peygamber olarak gönderilmiştir. O dönemde bu şehirde yaşayan halk putlara tapan putperest bir topluluktu.</li><li><strong>Tevhit Daveti ve Sabır:</strong> Hz. Yunus, putlara tapan Ninova halkını tek olan Allah&#x27;a iman etmeye ve O&#x27;na ibadet etmeye çağırdı. Halkın kendisine kötü davranmasına rağmen sabır göstererek tevhit inancını anlatmaya devam etti.</li><li><strong>Halkın Uyarıyı Dikkate Almaması:</strong> Hz. Yunus, Allah&#x27;ın emirlerine uymazlarsa başlarına büyük bir felaket geleceğini halkına açıkça bildirdi. Ancak halk ilk başta bu uyarılara kulak asmıyor ve peygamberlerinin davetini reddediyordu.</li></ul>"
+    "title": "1. Ninova Halkı, Gemi Yolculuğu ve İmtihan (Saffat 139-144)",
+    "content": "<ul><li>Hz. Yunus (<mark>يُونُسُ</mark>), putperest <strong>Ninova</strong> halkını uzun süre tevhide davet etti; inanmamaları üzerine Allah'tan izin almadan şehri terk etti (<mark>إِذْ أَبَقَ إِلَى الْفُلْكِ الْمَشْحُونِ</mark>).</li><li>Yüklü bir gemiye bindi; fırtına çıkınca çekilen kura (<mark>فَسَاهَمَ فَكَانَ مِنَ الْمُدْحَض۪ينَ</mark>) üç kez Hz. Yunus'a çıktı, denize atıldı ve büyük bir balık onu yuttu (<mark>فَالْتَقَمَهُ الْحُوتُ</mark>).</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "balon",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-w3PVzw9mjwTTX7wpkqjR-9-1",
+        "question": "Hz. Yunus (a.s.) hangi şehrin halkına peygamber olarak gönderilmiştir?",
+        "options": [
+          "Sebe halkı",
+          "Ninova halkı",
+          "Medyen halkı",
+          "Mekke halkı"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-w3PVzw9mjwTTX7wpkqjR-9-2",
+        "question": "Enbiya Suresi 87. ayette Hz. Yunus için kullanılan 'ذَا النُّونِ' (Zünnûn) ne anlama gelir?",
+        "options": [
+          "Çöl yolcusu",
+          "Şehir kurucusu",
+          "Gemi kaptanı",
+          "Balık sahibi (balığın karnında kalan)"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-w3PVzw9mjwTTX7wpkqjR-9-3",
+        "question": "'لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ' duasının son kelimesi olan 'الظَّالِم۪ينَ' nasıl bir harfle başlar?",
+        "options": [
+          "Kalın peltek ظ",
+          "İnce س",
+          "Keskin ز",
+          "Peltek ذ"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-w3PVzw9mjwTTX7wpkqjR-9-4",
+        "question": "Hz. Yunus'un Allah'tan izin beklemeden şehrinden ayrılması peygamberlikteki hangi kavramla açıklanır?",
+        "options": [
+          "Mucize",
+          "Tebliğ",
+          "Zelle (kasıtsız hata / acelecilik)",
+          "Vahiy"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "2. Gemi Yolculuğu ve Kura Çekimi Olayı",
-    "content": "<ul><li><strong>Şehirden Ayrılma Kararı:</strong> Hz. Yunus, halkının iman etmeyeceğine ve başlarına azap geleceğine inandığı için izinsiz bir şekilde şehri terk etti. Bir limana giderek oradan hareket eden yük dolu bir gemiye bindi.</li><li><strong>Geminin Batma Tehlikesi:</strong> Hz. Yunus&#x27;un bindiği gemi, taşıdığı yükün fazlalığı ve denizde çıkan olumsuz şartlar nedeniyle batma tehlikesiyle karşı karşıya kaldı. Yolcular gemiyi hafifletmek için bazı eşyaları denize atmak zorunda kaldılar.</li><li><strong>Kura Çekilmesi ve Sonucu:</strong> Yolcular gemiyi kurtarmak amacıyla aralarında kura çekmeye karar verdiler ve kura sonucunda adı çıkan kişi denize atılacaktı. Yapılan kura çekilişinde Hz. Yunus çıktı ve kaybedenlerden oldu.</li><li><strong>Balığın Yutması Olayı:</strong> Yolcuların arasından denize atılan Hz. Yunus&#x27;u, Yüce Allah&#x27;ın özel emriyle büyük bir balık yuttu. Kur&#x27;an-ı Kerim&#x27;de bu olay peygamberin kendi kendini kınayarak balığın karnına girmesi şeklinde anlatılır.</li></ul>"
+    "title": "2. Balığın Karnındaki Dua ve Tövbe (Enbiya 87)",
+    "content": "<ul><li><strong>Zünnûn (<mark>ذَا النُّونِ</mark>):</strong> Gecenin, denizin ve balığın karnının karanlığı içinde hatasını (zellesini) fark eden Hz. Yunus şöyle yakardı:</li><li><strong>Arapça Metin:</strong> <mark>لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ</mark></li><li><strong>Okunuşu & Anlamı:</strong> <em>Lâ ilâhe illâ ente sübhâneke innî küntü mine'z-zâlimîn.</em> ('Senden başka hiçbir ilah yoktur! Seni tüm eksikliklerden tenzih ederim. Gerçekten ben kendine yazık edenlerden oldum.')</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Hz. Yunus, iman etmeyen [1] halkından Allah'ın iznini beklemeden ayrılınca fırtınalı bir gemi yolculuğuna çıktı.\nKura sonucu denize bırakılıp balığın karnında kaldığında, hatasını anlayıp '[2] (لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ)' duasını okudu.\nKur'an'da Hz. Yunus'a 'balık sahibi' anlamında Zünnûn (ذَا النُّونِ) veya [3] (صَاحِبِ الْحُوتِ) denir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Ninova",
+        "hint": "Gönderildiği şehir"
+      },
+      {
+        "id": "2",
+        "targetWord": "La ilahe illa ente sübhaneke",
+        "hint": "Enbiya 87 duası"
+      },
+      {
+        "id": "3",
+        "targetWord": "Sahibü'l-Hut",
+        "hint": "Kalem 48 unvanı"
+      }
+    ],
+    "distractors": [
+      "Medyen",
+      "zelle"
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "3. Balığın Karnında Tövbe ve Zelle Kavramı",
-    "content": "<ul><li><strong>Balığın Karnında Dua:</strong> Hz. Yunus, balığın karnındayken büyük bir pişmanlık duyarak Yüce Allah&#x27;a yöneldi ve bağışlanması için samimi bir şekilde dua etti. O, karanlıklar içinde Allah&#x27;ı tespih ederek affedilmesini diledi.</li><li><strong>Tespih Edenlerin Kurtuluşu:</strong> Yüce Allah, Hz. Yunus&#x27;un duasını kabul etti ve Kur&#x27;an&#x27;da onun tespih edenlerden olmasaydı kıyamete kadar balığın karnında kalacağını bildirdi. Sabır ve dua ile yapılan bu yakarış onun kurtuluşunu sağladı.</li><li><strong>Zelle Nedir ve Anlamı:</strong> Hz. Yunus&#x27;un Allah&#x27;tan izin almadan halkını bırakıp gitmesi bir zelle örneğidir. Zelle, peygamberlerde kasıt olmaksızın meydana gelen küçük unutma veya yanılma türündeki kusurlardır.</li><li><strong>İsmet Sıfatı ile İlişkisi:</strong> Peygamberlerin kasıtlı olarak günah işlemeleri asla mümkün değildir çünkü onların günahlardan korunmuş olmalarını sağlayan ismet sıfatı vardır. Zelle asla kasıtlı bir isyan veya büyük günah anlamına gelmez.</li></ul>"
+    "title": "3. Kurtuluş, Ninova Halkının Tövbesi ve Kıssa Dersleri",
+    "content": "<ul><li>Allah onun duasını kabul etti (<mark>فَاسْتَجَبْنَا لَهُ وَنَجَّيْنَاهُ مِنَ الْغَمِّ</mark>), sahile çıkardı ve gölge olması için üzerinde kabak cinsinden (<mark>شَجَرَةً مِنْ يَقْط۪ينٍ</mark>) bir bitki bitirdi (Saffat 146).</li><li><strong>Ninova Halkı:</strong> Azap belirtisini görünce hep birlikte tövbe edip inandılar; Allah onları affetti (Yunus 98).</li><li><strong>Kıssadan Alınacak İlkeler:</strong> Görevde sabırlı olmak, hata yapınca ümitsizliğe kapılmadan <mark>سُبْحَانَكَ</mark> diyerek tövbe etmek.</li></ul>",
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "4. Ninova Halkının Tövbesi ve Kıssanın Sonu",
-    "content": "<ul><li><strong>Şehir Üzerindeki Kara Bulutlar:</strong> Hz. Yunus şehri terk ettikten bir süre sonra Ninova halkı gökyüzünün kara bulutlarla kaplandığını gördü. Bu durumun peygamberlerine inanmadıkları için başlarına geleceğini anlayarak korktular.</li><li><strong>Halkın Samimi Tövbesi:</strong> Başlarına gelecek felaketten kurtulmak isteyen Ninova halkı pişmanlık duyarak Allah&#x27;a tövbe etti. Yüce Allah halkın bu samimi tövbesini kabul ederek üzerlerindeki kara bulutları kaldırdı.</li><li><strong>Sahile Bırakılma ve İyileşme:</strong> Büyük balık, Hz. Yunus&#x27;u zayıflamış ve hasta bir hâlde Ninova sahiline bıraktı. Üzerine bitirilen geniş yapraklı bir ağacın gölgesinde dinlenen Hz. Yunus kısa sürede eski sağlığına kavuştu.</li><li><strong>Halkına Geri Dönüş ve İman:</strong> İyileştikten sonra halkına geri dönen Hz. Yunus, onların putperestlikten tamamen vazgeçip Allah&#x27;a iman ettiklerini gördü. Böylece peygamberlik görevini başarıyla tamamlamış ve toplumu kurtuluşa ermiştir.</li></ul>"
-  },
-  {
-    "type": "content",
-    "isPublished": true,
-    "title": "5. Hz. Yunus Kıssasından Çıkarılacak Evrensel Dersler",
-    "content": "<ul><li><strong>Sabır ve Metanet Bilinci:</strong> Hz. Yunus kıssası insanlara karşılaşılan zorluklar karşısında sabırlı, dirençli ve metin olmanın önemini öğretir. Müslüman insan davetinde ve hayatında sabırla hareket etmelidir.</li><li><strong>Hatasını Kabul Etme Erdemi:</strong> İnsan ne kadar üstün konumda olursa olsun hata yapabilir; önemli olan bu hatayı fark edip inat etmeden hemen düzeltmektir. Hz. Yunus yaptığı hatadan ders çıkararak Yüce Allah&#x27;a sığınmıştır.</li><li><strong>Tövbe ve Bağışlanma Kapısı:</strong> Samimi bir şekilde yapılan tövbe, bireylerin ve toplumların hatalarından arınmasını sağlar. Ninova halkının ve Hz. Yunus&#x27;un tövbesi Allah&#x27;ın merhametine ulaştırmıştır.</li><li><strong>Dua ve Teslimiyetin Gücü:</strong> Sıkıntılı anlarda Allah&#x27;a yönelmek, O&#x27;na güvenmek ve samimi dua etmek insanın iç huzurunu sağlar. Dua ve teslimiyet, en karanlık anlarda bile umut ışığı olmaktadır.</li></ul>"
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "yarisma",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-w3PVzw9mjwTTX7wpkqjR-13-1",
+        "question": "Saffat 143. ayette geçen 'فَلَوْلَٓا أَنَّهُ كَانَ مِنَ الْمُسَبِّح۪ينَ' ifadesine göre Hz. Yunus'u kurtaran başlıca amel nedir?",
+        "options": [
+          "İyi yüzmesi",
+          "Gemiye binmesi",
+          "Kura çekmesi",
+          "Allah'ı tespih ve zikredenlerden olması"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-w3PVzw9mjwTTX7wpkqjR-13-2",
+        "question": "Saffat 146. ayette Allah'ın sahile çıkan Hz. Yunus için bitirdiği gölgelik bitki ('يَقْط۪ينٍ') nedir?",
+        "options": [
+          "Kabak / geniş yapraklı bitki",
+          "Zeytin ağacı",
+          "Buğday",
+          "Hurma ağacı"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-w3PVzw9mjwTTX7wpkqjR-13-3",
+        "question": "Yunus Suresi 98. ayete göre azap gelmeden topluca iman edip kurtulan halk kimdir?",
+        "options": [
+          "Firavun ve ordusu",
+          "Semud kavmi",
+          "Ad kavmi",
+          "Ninova halkı"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-w3PVzw9mjwTTX7wpkqjR-13-4",
+        "question": "Enbiya 87. ayetteki 'فَاسْتَجَبْنَا لَهُ وَنَجَّيْنَاهُ مِنَ الْغَمِّ' müjdesine göre Allah ne yapmıştır?",
+        "options": [
+          "Duasını kabul etmiş ve onu kederden kurtarmıştır",
+          "Gemiyi batırmıştır",
+          "Yolculuğu uzatmıştır",
+          "Kura çekmiştir"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
   },
   {
     "type": "flashcard",
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Kıssa",
-        "definition": "Kur'an-ı Kerim'de geçmişteki milletlerin ve peygamberlerin başından geçen ibret verici olayları anlatan gerçek tarihî anlatılardır."
+        "term": "لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ",
+        "definition": "Lâ ilâhe illâ ente sübhâneke innî küntü mine'z-zâlimîn — Senden başka ilah yoktur, seni tenzih ederim; ben zalimlerden oldum."
       },
       {
-        "term": "Hz. Yunus",
-        "definition": "Kur'an-ı Kerim'de adı geçen, soyu Hz. Yakub ve Hz. İbrahim'e dayanan ve Ninova halkına peygamber olarak gönderilen mübarek bir elçidir."
+        "term": "وَذَا النُّونِ (Enbiya 87)",
+        "definition": "Ve Ze'n-Nûn — 'Balık sahibi' anlamında Hz. Yunus'un unvanıdır."
       },
       {
-        "term": "Ninova",
-        "definition": "Hz. Yunus'un peygamber olarak görevlendirildiği, eski adı Ninova olan Musul şehrinin ve çevresindeki bölgenin tarihî adıdır."
+        "term": "صَاحِبِ الْحُوتِ (Kalem 48)",
+        "definition": "Sâhibi'l-Hût — 'Balığın arkadaşı/sahibi' anlamında Hz. Yunus'u anlatır."
       },
       {
-        "term": "Tövbe",
-        "definition": "Müslümanların işledikleri günahlardan dolayı pişmanlık duyarak bir daha benzer hatalara düşmemek için Allah'tan af dilemesidir."
+        "term": "فَاسْتَجَبْنَا لَهُ وَنَجَّيْنَاهُ مِنَ الْغَمِّ",
+        "definition": "Fe'stecebnâ lehû ve necceynâhü mine'l-ğamm — Onun duasını kabul ettik ve kederden kurtardık."
       },
       {
-        "term": "Zelle",
-        "definition": "Peygamberlerin kasıtlı olmaksızın unutma, yanılma veya hata şeklinde ortaya çıkan kusurlarıdır ve kasıtlı günah işlememeleri onların ismet sıfatıyla çelişmez."
+        "term": "وَكَذٰلِكَ نُنْجِي الْمُؤْمِن۪ينَ (Enbiya 88)",
+        "definition": "Ve kezâlike nünci'l-mü'minîn — İşte müminleri böyle kurtarırız!"
       },
       {
-        "term": "İsmet",
-        "definition": "Peygamberlerin günahlardan korunmuş olmalarını, özellikle kasıtlı olarak hiçbir günah işlememelerini ifade eden ilahi sıfatlarıdır."
+        "term": "فَلَوْلَٓا أَنَّهُ كَانَ مِنَ الْمُسَبِّح۪ينَ (Saffat 143)",
+        "definition": "Eğer o Allah'ı tespih edenlerden olmasaydı kıyamete kadar balığın karnında kalırdı."
       },
       {
-        "term": "Tespih",
-        "definition": "Allah'ı her türlü noksanlıklardan uzak tutmak, O'nu yüceltmek, adını anmak ve O'nun şanını takdis etmek demektir."
+        "term": "شَجَرَةً مِنْ يَقْط۪ينٍ (Saffat 146)",
+        "definition": "Şeceraten min yaktîn — Sahile çıkan Hz. Yunus için bitirilen gölgelik kabak bitkisi."
       },
       {
-        "term": "Metanet",
-        "definition": "İnsanın zorluklar, sıkıntılar ve musibetler karşısında dirençli durması, sabırlı olması ve yılmadan mücadele etmesidir."
-      },
-      {
-        "term": "Kura",
-        "definition": "Eşit durumdaki kişiler veya seçenekler arasından şans veya talih yoluyla birini belirlemek amacıyla yapılan adil seçim işlemidir."
-      },
-      {
-        "term": "Putperestlik",
-        "definition": "Allah'tan başka varlıklara, taştan veya tahtadan yapılmış putlara ilahlık yakıştırarak onlara ibadet etme sapkınlığıdır."
-      },
-      {
-        "term": "Rahmet",
-        "definition": "Yüce Allah'ın kullarına karşı gösterdiği sonsuz merhamet, şefkat, bağışlayıcılık ve lütuf dolu yardımıdır."
-      },
-      {
-        "term": "Sorumluluk",
-        "definition": "İnsanın kendi davranışlarının, görevlerinin ve seçimlerinin sonuçlarını üstlenmesi, bilincinde olması ve gereğini yerine getirmesidir."
+        "term": "Zelle (اَلزَّلَّةُ)",
+        "definition": "Peygamberlerin kasıtsız hatalarıdır; Hz. Yunus hemen tövbe ederek örnek olmuştur."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "correctAnswer": "KURA",
-        "scrambledWord": "KRUA",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kura\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (يُونُسُ عَلَيْهِ السَّلَامُ): \"YUNUS\"",
+        "scrambledWord": "UNUSY",
+        "correctAnswer": "YUNUS"
       },
       {
-        "correctAnswer": "KISSA",
-        "scrambledWord": "SKIAS",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kıssa\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Tövbe eden şehir): \"NİNOVA\"",
+        "scrambledWord": "ONNAVİ",
+        "correctAnswer": "NİNOVA"
       },
       {
-        "correctAnswer": "METANET",
-        "scrambledWord": "NTTEEAM",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Metanet\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (ذَا النُّونِ): \"ZÜNNÛN\"",
+        "scrambledWord": "NÜNÛNZ",
+        "correctAnswer": "ZÜNNÛN"
       },
       {
-        "correctAnswer": "NINOVA",
-        "scrambledWord": "OINANV",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ninova\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Kasıtsız hata): \"ZELLE\"",
+        "scrambledWord": "ZLELE",
+        "correctAnswer": "ZELLE"
       },
       {
-        "correctAnswer": "PUTPERESTLIK",
-        "scrambledWord": "RITUTSPEPEKL",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Putperestlik\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (سُبْحَانَكَ): \"TESPİH\"",
+        "scrambledWord": "TSEPHİ",
+        "correctAnswer": "TESPİH"
       },
       {
-        "correctAnswer": "RAHMET",
-        "scrambledWord": "ERMATH",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rahmet\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Af dileme): \"TÖVBE\"",
+        "scrambledWord": "VÖBTE",
+        "correctAnswer": "TÖVBE"
       },
       {
-        "correctAnswer": "SORUMLULUK",
-        "scrambledWord": "SLOKLRUMUU",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sorumluluk\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Kalem 48 öğüdü): \"SABIR\"",
+        "scrambledWord": "RBASI",
+        "correctAnswer": "SABIR"
       },
       {
-        "correctAnswer": "TESPIH",
-        "scrambledWord": "IPESHT",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tespih\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (وَنَجَّيْنَاهُ مِنَ الْغَمِّ): \"KURTULUŞ\"",
+        "scrambledWord": "KTURLUŞU",
+        "correctAnswer": "KURTULUŞ"
       }
-    ]
-  },
-  {
-    "type": "categoryTable",
-    "isPublished": true,
-    "title": "3. Kur'an Kıssalarından Hayata: Hz. Yunus - Sınıflandırma Tablosu",
-    "tableTitle": "3. Kur'an Kıssalarından Hayata: Hz. Yunus Kavram ve Bilgi Tablosu",
-    "description": "Hz. Yunus'un peygamberlik mücadelesi, gemi yolculuğu, balığın karnındaki tövbesi ve kıssadan çıkarılacak temel yaşam dersleri.",
-    "categories": [
-      {
-        "name": "1. Hz. Yunus'un Peygamberlik Görevi ve Ninova Halkı",
-        "badge": "Hz. Yunus'un kim olduğu, gönderildiği şehir v",
-        "color": "emerald",
-        "items": [
-          "Hz. Yunus'un Soyu ve Yaşı: Hz. Yunus, Kur'an-ı Kerim'de adı geçen seçkin peygamberlerden biridir. Kendisine peygamberlik görevi verildiğinde otuz yaşındaydı ve soyu Bünyamin aracılığıyla Hz. Yakub ve Hz. İbrahim'e dayanmaktadır.",
-          "Ninova Şehrine Görevlendirme: Hz. Yunus, eski adı Ninova olan günümüzdeki Musul şehrine ve bu bölgenin etrafındaki halklara peygamber olarak gönderilmiştir. O dönemde bu şehirde yaşayan halk putlara tapan putperest bir topluluktu."
-        ]
-      },
-      {
-        "name": "2. Gemi Yolculuğu ve Kura Çekimi Olayı",
-        "badge": "Hz. Yunus'un şehirden ayrılması ve denizde ya",
-        "color": "amber",
-        "items": [
-          "Şehirden Ayrılma Kararı: Hz. Yunus, halkının iman etmeyeceğine ve başlarına azap geleceğine inandığı için izinsiz bir şekilde şehri terk etti. Bir limana giderek oradan hareket eden yük dolu bir gemiye bindi.",
-          "Geminin Batma Tehlikesi: Hz. Yunus'un bindiği gemi, taşıdığı yükün fazlalığı ve denizde çıkan olumsuz şartlar nedeniyle batma tehlikesiyle karşı karşıya kaldı. Yolcular gemiyi hafifletmek için bazı eşyaları denize atmak zorunda kaldılar."
-        ]
-      },
-      {
-        "name": "3. Balığın Karnında Tövbe ve Zelle Kavramı",
-        "badge": "Balığın karnındaki tespih, samimi tövbe ve pe",
-        "color": "indigo",
-        "items": [
-          "Balığın Karnında Dua: Hz. Yunus, balığın karnındayken büyük bir pişmanlık duyarak Yüce Allah'a yöneldi ve bağışlanması için samimi bir şekilde dua etti. O, karanlıklar içinde Allah'ı tespih ederek affedilmesini diledi.",
-          "Tespih Edenlerin Kurtuluşu: Yüce Allah, Hz. Yunus'un duasını kabul etti ve Kur'an'da onun tespih edenlerden olmasaydı kıyamete kadar balığın karnında kalacağını bildirdi. Sabır ve dua ile yapılan bu yakarış onun kurtuluşunu sağladı."
-        ]
-      }
-    ]
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Hz. Yunus bindiği gemide kura ile denize atılmıştır",
-    "scrambledSentence": "gemide denize ile Yunus bindiği kura atılmıştır Hz."
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "Hz. Yunus balığın karnında tövbe etmiştir",
-    "scrambledSentence": "tövbe balığın Hz. Yunus karnında etmiştir"
-  },
-  {
-    "type": "trueFalseList",
-    "isPublished": true,
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
-    "questions": [
-      {
-        "statement": "Hz. Yunus, Ninova halkına peygamber olarak gönderilmiştir.",
-        "isTrue": true
-      },
-      {
-        "statement": "Ninova halkı ilk başta Hz. Yunus'un davetini kabul etmiştir.",
-        "isTrue": false
-      },
-      {
-        "statement": "Hz. Yunus gemide kura sonucu denize atılmıştır.",
-        "isTrue": true
-      },
-      {
-        "statement": "Hz. Yunus'u büyük balık Allah'ın izniyle karnında korumuştur.",
-        "isTrue": true
-      }
-    ]
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 1",
-    "question": "Hz. Yunus hangi halka peygamber olarak gönderilmiştir?",
-    "options": [
-      "Ninova halkına",
-      "Mekke halkına",
-      "Medine halkına",
-      "Mısır halkına"
     ],
-    "correctAnswer": "Ninova halkına"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 2",
-    "question": "Ninova halkının dini durumu nasıldı?",
-    "options": [
-      "Putperest bir topluluktu",
-      "Tevhit inancına sahipti",
-      "Kitap ehliydi",
-      "Hristiyandı"
-    ],
-    "correctAnswer": "Putperest bir topluluktu"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 3",
-    "question": "Hz. Yunus'un bindiği gemide hangi yolla denize atıldığı bildirilir?",
-    "options": [
-      "Kura sonucunda",
-      "Arkadaşlarının isteğiyle",
-      "Fırtınada kazara",
-      "Kendi kararıyla"
-    ],
-    "correctAnswer": "Kura sonucunda"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Hz. Yunus'un gönderildiği halkın yaşadığı şehir ___ idi.",
-    "options": [
-      "Ninova",
-      "Mekke",
-      "Medine",
-      "Taif"
-    ],
-    "correctAnswer": "Ninova"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Hz. Yunus'un bindiği gemide ___ sonucu denize atılmıştır.",
-    "options": [
-      "kura",
-      "tartışma",
-      "kaza",
-      "uyku"
-    ],
-    "correctAnswer": "kura"
+    "isPublished": true
   },
   {
     "type": "notebookNote",
-    "isPublished": true,
     "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
-    "noteTitle": "3. Kur'an Kıssalarından Hayata: Hz. Yunus - Önemli Ders Notları & Anahtar Kavramlar",
-    "suggestedMinutes": 6,
+    "noteTitle": "3. Kur'an Kıssalarından Hayata: Hz. Yunus - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "[BAŞLIK] HZ. YUNUS'UN KIMLIĞI VE GÖREVI",
-      "1. Hz. Yunus, soyu Hz. Yakub'a dayanan ve Kur'an'da adı geçen peygamberlerdendir.",
-      "2. Peygamberlik görevi verildiğinde otuz yaşındaydı ve Ninova halkına gönderilmiştir.",
-      "3. Ninova halkı putperest bir topluluk olup ilk başta onun davetini reddetmiştir.",
-      "[BAŞLIK] GEMI YOLCULUĞU VE BALIK OLAYI",
-      "4. Hz. Yunus şehri terk edip bindiği yük dolu gemide kura sonucunda denize atılmıştır.",
-      "5. Yüce Allah'ın emriyle büyük bir balık Hz. Yunus'u yutarak karnında korumuştur.",
-      "6. Hz. Yunus balığın karnında Allah'ı tespih etmiş ve samimi bir şekilde tövbe etmiştir.",
-      "[BAŞLIK] KISSADAN ALINACAK TEMEL DERSLER",
-      "7. Hz. Yunus'un şehirden ayrılması zelle olarak değerlendirilen kasıtsız bir hatadır.",
-      "8. Ninova halkı azap korkusuyla tövbe etmiş ve Allah onların tövbesini kabul etmiştir.",
-      "9. Kıssa insanlara sabırlı olmayı, hatadan dönmeyi ve Allah'a güvenmeyi öğretir."
+      "Hz. Yunus (يُونُسُ عَلَيْهِ السَّلَامُ), Ninova halkına gönderilmiş; izinsiz ayrılınca (zelle) gemide kura sonrası balığın karnına düşmüştür.",
+      "Kur'an'da 'ذَا النُّونِ' (Zünnûn) ve 'صَاحِبِ الْحُوتِ' (Sâhibü'l-Hût) diye anılır.",
+      "Balığın karnındaki duası (Enbiya 87): لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ.",
+      "Allah duasını kabul edip onu kurtarmış, Ninova halkı da topluca iman ederek kurtuluşa ermiştir."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Kıssa",
-        "definition": "Kur'an-ı Kerim'de geçmişteki milletlerin ve peygamberlerin başından geçen ibret verici olayları anlatan gerçek tarihî anlatılardır."
+        "concept": "Hz. Yunus (يُونُسُ عَلَيْهِ السَّلَامُ)",
+        "definition": "Ninova (ن۪ينَوٰى) halkını tevhide davet etmekle görevlendirilen peygamberdir (Saffat 139)."
       },
       {
-        "concept": "Hz. Yunus",
-        "definition": "Kur'an-ı Kerim'de adı geçen, soyu Hz. Yakub ve Hz. İbrahim'e dayanan ve Ninova halkına peygamber olarak gönderilen mübarek bir elçidir."
+        "concept": "Zünnûn (ذَا النُّونِ)",
+        "definition": "Enbiya 87: 'Balık sahibi' demektir; Kur'an'da Hz. Yunus için kullanılan unvandır."
       },
       {
-        "concept": "Ninova",
-        "definition": "Hz. Yunus'un peygamber olarak görevlendirildiği, eski adı Ninova olan Musul şehrinin ve çevresindeki bölgenin tarihî adıdır."
+        "concept": "Sâhibü'l-Hût (صَاحِبِ الْحُوتِ)",
+        "definition": "Kalem 48: 'Balığın arkadaşı / sahibi' anlamında Hz. Yunus'u ifade eder."
       },
       {
-        "concept": "Tövbe",
-        "definition": "Müslümanların işledikleri günahlardan dolayı pişmanlık duyarak bir daha benzer hatalara düşmemek için Allah'tan af dilemesidir."
+        "concept": "Zelle (اَلزَّلَّةُ)",
+        "definition": "Peygamberlerin kasıt olmadan yaptıkları küçük hata veya aceleciliktir."
       },
       {
-        "concept": "Zelle",
-        "definition": "Peygamberlerin kasıtlı olmaksızın unutma, yanılma veya hata şeklinde ortaya çıkan kusurlarıdır ve kasıtlı günah işlememeleri onların ismet sıfatıyla çelişmez."
+        "concept": "Hz. Yunus Duası (Enbiya 87)",
+        "definition": "لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ — Tevhit, tespih ve tövbe duasıdır."
       },
       {
-        "concept": "İsmet",
-        "definition": "Peygamberlerin günahlardan korunmuş olmalarını, özellikle kasıtlı olarak hiçbir günah işlememelerini ifade eden ilahi sıfatlarıdır."
+        "concept": "Yunus Suresi 98 (Ninova Halkı)",
+        "definition": "İman edip azaptan kurtulan ve kendilerine yeniden nimet verilen tek kavim Ninova halkıdır."
       },
       {
-        "concept": "Tespih",
-        "definition": "Allah'ı her türlü noksanlıklardan uzak tutmak, O'nu yüceltmek, adını anmak ve O'nun şanını takdis etmek demektir."
+        "concept": "Saffat 143-144 (Tespih)",
+        "definition": "فَلَوْلَٓا أَنَّهُ كَانَ مِنَ الْمُسَبِّح۪ينَ — Eğer Allah'ı tespih edenlerden olmasaydı..."
       },
       {
-        "concept": "Metanet",
-        "definition": "İnsanın zorluklar, sıkıntılar ve musibetler karşısında dirençli durması, sabırlı olması ve yılmadan mücadele etmesidir."
-      },
-      {
-        "concept": "Kura",
-        "definition": "Eşit durumdaki kişiler veya seçenekler arasından şans veya talih yoluyla birini belirlemek amacıyla yapılan adil seçim işlemidir."
-      },
-      {
-        "concept": "Putperestlik",
-        "definition": "Allah'tan başka varlıklara, taştan veya tahtadan yapılmış putlara ilahlık yakıştırarak onlara ibadet etme sapkınlığıdır."
-      },
-      {
-        "concept": "Rahmet",
-        "definition": "Yüce Allah'ın kullarına karşı gösterdiği sonsuz merhamet, şefkat, bağışlayıcılık ve lütuf dolu yardımıdır."
-      },
-      {
-        "concept": "Sorumluluk",
-        "definition": "İnsanın kendi davranışlarının, görevlerinin ve seçimlerinin sonuçlarını üstlenmesi, bilincinde olması ve gereğini yerine getirmesidir."
+        "concept": "Yaktîn (يَقْط۪ينٍ — Kabak Ağacı)",
+        "definition": "Saffat 146: Allah'ın sahile çıkan Hz. Yunus'a gölge ve şifa için bitirdiği geniş yapraklı bitkidir."
       }
-    ]
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "💡 Anahtar Çıkarımlar & İpuçları",
-    "content": "<ul><li><strong>Zelle ile Günahın Farkı:</strong> Zelle, peygamberlerin kasıtsız olarak yaptıkları küçük yanılmaları ifade eder; peygamberlerin asla kasıtlı günah işlememeleri onların ismet sıfatının bir gereğidir.</li><li><strong>Tövbenin Kabul Edilmesi:</strong> Ninova halkının tövbesi samimi olduğu için Yüce Allah üzerlerindeki azabın kalkmasını sağlamış ve onları bağışlamıştır.</li><li><strong>Kıssaların Amaçları:</strong> Kur&#x27;an&#x27;daki kıssalar sadece tarihî hikâye anlatmak için değil, insanlara ahlaki dersler vermek ve doğru yolu göstermek için yer alır.</li><li><strong>Sabır ve Dualı Bekleyiş:</strong> Hz. Yunus&#x27;un balığın karnından kurtuluşu sadece tespih ve sabır sayesinde gerçekleşmiş olup tüm inananlara örnek bir davranıştır.</li></ul>"
+    "type": "categoryTable",
+    "title": "📊 Kur'an Kıssalarından Hayata: Hz. Yunus - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "Hz. Yunus Kıssası — Kur'an Ayetleri ve Kavramlar",
+    "description": "Kıssanın aşamaları, Arapça ayetler ve çıkarılacak ilkeler:",
+    "categories": [
+      {
+        "name": "Kavramlar & Unvanlar",
+        "badge": "Enbiya & Kalem",
+        "color": "emerald",
+        "items": [
+          "ذَا النُّونِ (Zünnûn - Balık sahibi)",
+          "صَاحِبِ الْحُوتِ (Kalem 48)",
+          "Zelle: İnsani/kasıtsız hata"
+        ]
+      },
+      {
+        "name": "Kurtuluş Duası",
+        "badge": "Enbiya 87-88",
+        "color": "amber",
+        "items": [
+          "لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ",
+          "فَاسْتَجَبْنَا لَهُ وَنَجَّيْنَاهُ مِنَ الْغَمِّ",
+          "وَكَذٰلِكَ نُنْجِي الْمُؤْمِن۪ينَ"
+        ]
+      },
+      {
+        "name": "Kıssadan Dersler",
+        "badge": "Sabır & Tövbe",
+        "color": "indigo",
+        "items": [
+          "Zorlukta sabır ve sebat göstermek",
+          "Hata sonrası ümitsizliğe kapılmadan tövbe etmek",
+          "Ninova halkı gibi topluca hakikate dönmek"
+        ]
+      }
+    ],
+    "isPublished": true
   },
   {
-    "type": "activityLink",
-    "isPublished": true,
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "unitId": "yDwjSO7M7Ot3msZAAqLc",
-    "topicId": "w3PVzw9mjwTTX7wpkqjR"
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Hz. Yunus Ninova halkına gönderilmiş sabır ve tövbe örneği bir peygamberdir.",
+    "scrambledSentence": "gönderilmiş örneği halkına sabır Yunus ve Ninova tövbe bir peygamberdir. Hz.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Balığın karnında okunan dua tevhit tespih ve samimi pişmanlık ifadeleri taşır.",
+    "scrambledSentence": "karnında tespih Balığın samimi ve ifadeleri tevhit dua taşır. okunan pişmanlık",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Mümin insan hatasını fark ettiğinde ümitsizliğe kapılmadan hemen Allah'a yönelir.",
+    "scrambledSentence": "kapılmadan yönelir. Mümin Allah'a hatasını ümitsizliğe hemen ettiğinde fark insan",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Kur'an-ı Kerim'de Enbiya 87'de 'ذَا النُّونِ' ve Kalem 48'de 'صَاحِبِ الْحُوتِ' ifadeleri Hz. Yunus için kullanılır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Ninova halkı Hz. Yunus döndükten sonra da iman etmeyi tamamen reddetti ve helak oldu.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "'لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ' duasında hem tevhit hem tespih hem de itiraf vardır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdaki ifadelerden hangisi 'Müminleri işte böyle kurtarırız' (Enbiya 88) anlamındadır?",
+    "options": [
+      "وَكَذٰلِكَ نُنْجِي الْمُؤْمِن۪ينَ",
+      "فَسَاهَمَ فَكَانَ مِنَ الْمُدْحَض۪ينَ",
+      "إِذْ أَبَقَ",
+      "شَجَرَةً مِنْ يَقْط۪ينٍ"
+    ],
+    "correctAnswer": "وَكَذٰلِكَ نُنْجِي الْمُؤْمِن۪ينَ",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "'لَٓا إِلٰهَ إِلَّٓا أَنْتَ' kısmında iki kez tekrarlanan tecvit kuralı hangisidir?",
+    "options": [
+      "Medd-i Munfasıl",
+      "Medd-i Muttasıl",
+      "Medd-i Lin",
+      "İklap"
+    ],
+    "correctAnswer": "Medd-i Munfasıl",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Hz. Yunus kıssasının anlatıldığı iki sure aşağıdakilerden hangisidir?",
+    "options": [
+      "Kevser ve İhlas",
+      "Enbiya ve Saffat sureleri",
+      "Fatiha ve Nas",
+      "Fil ve Kureyş"
+    ],
+    "correctAnswer": "Enbiya ve Saffat sureleri",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Hz. Yunus'un balığın karnında yaptığı duada '___ سُبْحَانَكَ' (Senden başka ilah yoktur) ifadesi geçer.",
+    "options": [
+      "لَٓا إِلٰهَ إِلَّٓا أَنْتَ",
+      "قُلْ هُوَ اللّٰهُ",
+      "بِسْمِ اللّٰهِ",
+      "رَبَّنَٓا اٰتِنَا"
+    ],
+    "correctAnswer": "لَٓا إِلٰهَ إِلَّٓا أَنْتَ",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Kur'an'da Hz. Yunus için 'balık sahibi' anlamında ___ (ذَا النُّونِ) ifadesi kullanılır.",
+    "options": [
+      "Zünnûn",
+      "Halilullah",
+      "Kelimullah",
+      "Habibullah"
+    ],
+    "correctAnswer": "Zünnûn",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Ninova halkı tövbe edip ___ getirince Allah onların üzerinden azabı kaldırdı.",
+    "options": [
+      "iman",
+      "korku",
+      "savaş",
+      "kura"
+    ],
+    "correctAnswer": "iman",
+    "isPublished": true
   }
 ]

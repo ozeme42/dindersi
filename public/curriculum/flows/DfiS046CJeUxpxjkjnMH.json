@@ -1,412 +1,535 @@
 [
   {
     "type": "hookQuestion",
-    "isPublished": true,
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "Kur'an'ı kurallarına uygun ve akıcı okumak için neler yapmalıyız?",
-    "thoughtStarter": "Tecvit kurallarını uygulamanın doğru anlamaya katkısını arkadaşlarınızla tartışın."
+    "question": "Fetih Suresi'nde müminlerin 'birbirlerine karşı merhametli' (رُحَمَٓاءُ بَيْنَهُمْ) olarak tanıtılması ve Hucurat Suresi'ndeki edep ilkeleri günlük hayatımıza ne mesaj verir?",
+    "thoughtStarter": "7. sınıfta yüzünden okunacak Bakara, Mülk (تَبَارَكَ) ve Fetih/Hucurat surelerinden örnek ayetleri Arapça yazıları, okunuşları ve tecvitleriyle inceleyelim.",
+    "isPublished": true
   },
   {
     "type": "objectiveList",
-    "isPublished": true,
     "title": "🎯 Öğrenme Hedefleri",
     "items": [
-      "1. Ünitenin Amacı ve Kapsamı konusunu açıklayabileceksiniz.",
-      "2. Bakara Suresi ve Ayetleri konusunu açıklayabileceksiniz.",
-      "3. Mülk ve Fetih Sureleri konusunu açıklayabileceksiniz.",
-      "4. Ezberlenecek Kısa Sureler konusunu açıklayabileceksiniz.",
-      "5. Uygulama ve Okuma Çalışmaları konusunu açıklayabileceksiniz.",
-      "Konuyla ilgili temel kavramları ve kuralları günlük Kur'an okumamıza uygulayabileceksiniz."
-    ]
+      "Bakara, Mülk (67. sure) ve Fetih (48. sure) surelerini Mushaf'tan tecvit kurallarına uyarak akıcı okuyabileceksiniz.",
+      "Mülk 1-2. ayetlerdeki yaratılış amacı (أَيُّكُمْ أَحْسَنُ عَمَلًا) ve Fetih 29. ayetteki mümin portresini (رُحَمَٓاءُ بَيْنَهُمْ) açıklayabileceksiniz.",
+      "Örnek ayetlerdeki Arapça kelimeleri (تَبَارَكَ, قَد۪يرٌ, مُحَمَّدٌ رَسُولُ اللّٰهِ, رُحَمَٓاءُ) doğru telaffuz edebileceksiniz."
+    ],
+    "isPublished": true
   },
   {
     "type": "conceptExplanation",
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Tecvit",
-        "definition": "Kur'an-ı Kerim'in harflerini mahreçlerine ve kurallarına uyarak güzel bir şekilde okuma ilmidir."
+        "concept": "Mülk Suresi 1 (تَبَارَكَ الَّذ۪ي بِيَدِهِ الْمُلْكُ)",
+        "definition": "67. sure, 30 ayet — Göklerin ve yerin hâkimiyeti yalnız Allah'ındır."
       },
       {
-        "concept": "Medd-i Arız",
-        "definition": "Med harfinden sonra geçici (arızi) sükûn gelmesi durumunda okuyuşu bir miktar uzatma kuralıdır."
+        "concept": "Mülk Suresi 2 (أَيُّكُمْ أَحْسَنُ عَمَلًا)",
+        "definition": "Hanginizin daha güzel amel yapacağını sınamak için ölümü ve hayatı yaratan Allah'tır."
       },
       {
-        "concept": "Medd-i Lazım",
-        "definition": "Med harfinden sonra asli sükün bulunması hâlinde kelimenin dört elif miktarı uzatılmasıdır."
+        "concept": "Mülk Suresi 3 (Kusursuz Yaratılış)",
+        "definition": "خَلَقَ سَبْعَ سَمٰوَاتٍ طِبَاقًا — Yedi göğü birbiriyle tam bir uyum içinde yaratmıştır."
       },
       {
-        "concept": "Medd-i Lin",
-        "definition": "Kendisinden önce üstün harekeli harf bulunan cezimli vav veya ye harfinden sonra sükûn gelmesiyle oluşan yumuşak uzatma kuralıdır."
+        "concept": "Fetih Suresi 1 (إِنَّا فَتَحْنَا لَكَ فَتْحًا مُب۪ينًا)",
+        "definition": "48. sure, 29 ayet — Hudeybiye sonrası 'Şüphesiz biz sana apaçık bir fetih verdik' müjdesi."
       },
       {
-        "concept": "İzhar",
-        "definition": "Nun-i sakin veya tenvinden sonra izhar harfleri geldiğinde nun sesini belli ederek okumaktır."
+        "concept": "Fetih Suresi 29 (رُحَمَٓاءُ بَيْنَهُمْ)",
+        "definition": "مُحَمَّدٌ رَسُولُ اللّٰهِ وَالَّذ۪ينَ مَعَهُٓ أَشِدَّٓاءُ عَلَى الْكُفَّارِ رُحَمَٓاءُ بَيْنَهُمْ — Müminler birbirine merhametlidir."
       },
       {
-        "concept": "İklap",
-        "definition": "Nun-i sakin veya tenvinden sonra be harfi geldiğinde nun sesinin mim sesine çevrilmesidir."
+        "concept": "Hucurat Suresi 1-2 (Saygı ve Edep)",
+        "definition": "يَٓا أَيُّهَا الَّذ۪ينَ اٰمَنُوا لَا تُقَدِّمُوا بَيْنَ يَدَيِ اللّٰهِ وَرَسُولِه۪ — Allah ve Resulünün önüne geçmeme edebi."
       },
       {
-        "concept": "Yüzünden Okuma",
-        "definition": "Kur'an-ı Kerim'i mushaftan bakarak harf ve hareke kurallarına dikkat edip sesli okuma çalışmasıdır."
+        "concept": "Bakara Suresi Devam Okumaları",
+        "definition": "Bakara suresinden 164-286 arası seçili bölümlerle yüzünden okuma akıcılığı geliştirme."
       },
       {
-        "concept": "Ezber",
-        "definition": "Belirlenen sure ve ayetleri hafızaya alarak hatasız ve usulüne uygun şekilde okuma becerisidir."
-      },
-      {
-        "concept": "Meal",
-        "definition": "Kur'an ayetlerinin Arapça aslının birebir kelime karşılığı olmaksızın başka bir dildeki manasıdır."
-      },
-      {
-        "concept": "Mesaj",
-        "definition": "Ayet ve surelerin insanlara ahlaki, dini ve sosyal hayatlarında rehberlik eden ana ilkeleridir."
+        "concept": "Grup & Kronometreli Çalışma",
+        "definition": "Okuma hatalarını arkadaşla denetleyerek akıcı ve tecvitli kıraati pekiştirme yöntemidir."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "activityLink",
-    "isPublished": true,
     "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
     "activityType": "/oyunlar/kelime-avi/oyun",
     "courseId": "gpq2vTVj1bGDx7rcFJaY",
     "unitId": "NslHDgkQ00RYFdUMEIiq",
-    "topicId": "DfiS046CJeUxpxjkjnMH"
+    "topicId": "DfiS046CJeUxpxjkjnMH",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Mülk ve Fetih surelerinden seçilen ayetler tecvit ve tertil üzere okunarak mesajları kavranır.",
+    "scrambledSentence": "kavranır. mesajları seçilen ayetler surelerinden ve Mülk tertil Fetih ve okunarak üzere tecvit",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1. Okunacak Sure ve Ayetler - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Bakara ve Mülk Surelerinden Seçkin Ayetler (Mülk 1-3)"
+      },
+      {
+        "number": 2,
+        "title": "2. Fetih Suresi: Açılış Müjdesi ve Müminlerin Vasıfları (Fetih 1 & 29)"
+      },
+      {
+        "number": 3,
+        "title": "3. Hucurat Suresi Edep İlkeleri ve Okuma Uygulamaları"
+      }
+    ],
+    "isPublished": true
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "1. Ünitenin Amacı ve Kapsamı",
-    "content": "<ul><li><strong>Harf ve İşaretler:</strong> Kur&#x27;an-ı Kerim okunurken bazı harf ve işaretlere dikkat edilmesi okuyuş kalitesini artırır. Öğrenciler doğru mahreçler ile harfleri seslendirmelidir.</li><li><strong>Sure Okuma Çalışmaları:</strong> Bakara, Mülk ve Fetih sureleri tecvit kurallarına uygun şekilde okunmalıdır. Bu surelerin yüzünden okunması öğrencilerin becerilerini geliştirir.</li><li><strong>Tecvit Uygulamaları:</strong> Okuma esnasında medd-i arız, medd-i lazım ve medd-i lin kuralları titizlikle uygulanmalıdır. Ayrıca izhar ve iklap kuralları da yerinde seslendirilmelidir.</li><li><strong>Ezber Faaliyetleri:</strong> Kâfirun, Fil, Kureyş ve Maun sureleri usulüne uygun olarak ezberlenmelidir. Ezberlenen bu surelerin anlamları da ana hatlarıyla kavranmalıdır.</li><li><strong>Mesaj Çıkarma:</strong> Anlamları öğrenilen surelerden günlük hayat için önemli mesaj ve ilkeler çıkarılmalıdır. Bu sayede ayetlerin hayatımıza rehberlik etmesi sağlanır.</li></ul>"
+    "title": "1. Bakara ve Mülk Surelerinden Seçkin Ayetler (Mülk 1-3)",
+    "content": "<ul><li><strong>Mülk 1:</strong> <mark>تَبَارَكَ الَّذ۪ي بِيَدِهِ الْمُلْكُ وَهُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ</mark> — Mülkün gerçek sahibi Allah'tır; O her şeye kadirdir.</li><li><strong>Mülk 2:</strong> <mark>اَلَّذ۪ي خَلَقَ الْمَوْتَ وَالْحَيٰوةَ لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا</mark> — Ölümü ve hayatı, hanginizin daha güzel iş (<mark>أَحْسَنُ عَمَلًا</mark>) yapacağını denemek için yarattı.</li><li><strong>Tecvit Notu:</strong> <mark>شَيْءٍ</mark> (Meddilin), <mark>شَيْءٍ قَد۪يرٌ</mark> (İhfa + Meddiarız), <mark>عَمَلًا أَحْسَنُ</mark> (İzhar!).</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "yarisma",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-DfiS046CJeUxpxjkjnMH-9-1",
+        "question": "Mülk Suresi 2. ayetteki 'أَيُّكُمْ أَحْسَنُ عَمَلًا' ifadesine göre Allah ölümü ve hayatı ne için yaratmıştır?",
+        "options": [
+          "Dünyayı gezmek için",
+          "Mal biriktirmek için",
+          "Hanginizin daha güzel amel yapacağını denemek için",
+          "Sadece dinlenmek için"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-DfiS046CJeUxpxjkjnMH-9-2",
+        "question": "Fetih Suresi 1. ayette yer alan 'فَتْحًا مُب۪ينًا' ifadesindeki tecvit kuralı hangisidir?",
+        "options": [
+          "İklap",
+          "Medd-i Lazım",
+          "İzhar",
+          "İdgam-ı Mealgunne (ً + م)"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-DfiS046CJeUxpxjkjnMH-9-3",
+        "question": "'مُحَمَّدٌ رَسُولُ اللّٰهِ' (Fetih 29) ifadesindeki tenvinden sonra ر harfi geldiği için hangi tecvit vardır?",
+        "options": [
+          "İdgam-ı Bilâgunne",
+          "İklap",
+          "İdgam-ı Mealgunne",
+          "İhfa"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-DfiS046CJeUxpxjkjnMH-9-4",
+        "question": "Mülk Suresi Kur'an-ı Kerim'in kaçıncı suresidir ve kaç ayetten oluşmaktadır?",
+        "options": [
+          "48. sure — 29 ayet",
+          "36. sure — 83 ayet",
+          "2. sure — 286 ayet",
+          "67. sure — 30 ayet"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "2. Bakara Suresi ve Ayetleri",
-    "content": "<ul><li><strong>Sure Tanıtımı:</strong> Bakara suresi Kur&#x27;an-ı Kerim&#x27;in en uzun suresi olup Medine döneminde inmiştir. İçerisinde pek çok hukuki, ahlaki ve ilahi hüküm barındırır.</li><li><strong>Okuma Pratikleri:</strong> Bakara suresinin belirlenen sayfa aralıkları yüzünden akıcı bir şekilde okunur. Öğrenciler bu süreçte öğretmenlerinin okuyuşunu örnek alırlar.</li><li><strong>Hüküm ve İlkeler:</strong> Bakara suresindeki ayetler insanlara iman, ibadet ve ahlak konularında rehberlik eder. Ayetlerin meallerini okumak kalbi huzur ve bilinç kazandırır.</li><li><strong>Toplumsal Hayat:</strong> Surede yer alan ayetler toplum düzenini ve adalet anlayışını pekiştiren ilkeler sunar. İnsan hakları ve yardımlaşma konuları önemle vurgulanır.</li></ul>"
+    "title": "2. Fetih Suresi: Açılış Müjdesi ve Müminlerin Vasıfları (Fetih 1 & 29)",
+    "content": "<ul><li><strong>Fetih 1:</strong> <mark>إِنَّا فَتَحْنَا لَكَ فَتْحًا مُب۪ينًا</mark> (İnnâ fetahnâ leke fetham-mübînâ) — Şüphesiz biz sana apaçık bir fetih ihsan ettik (<mark>فَتْحًا مُب۪ينًا</mark> = İdgam-ı Mealgunne!).</li><li><strong>Fetih 29:</strong> <mark>مُحَمَّدٌ رَسُولُ اللّٰهِ وَالَّذ۪ينَ مَعَهُٓ أَشِدَّٓاءُ عَلَى الْكُفَّارِ رُحَمَٓاءُ بَيْنَهُمْ</mark> — Allah'ın elçisi Muhammed ve onunla birlikte olanlar inkârcılara karşı kararlı, kendi aralarında ise çok merhametlidirler.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Mülk Suresi 1. ayette bütün egemenliğin Allah'ın elinde olduğu '[1] (تَبَارَكَ الَّذ۪ي بِيَدِهِ الْمُلْكُ)' sözüyle başlar.\n2. ayette Allah'ın hayatı ve ölümü 'hanginizin daha güzel amel ([2]) yapacağını' sınamak için yarattığı belirtilir.\nFetih Suresi 29. ayette ise müminlerin birbirine karşı '[3]' (رُحَمَٓاءُ بَيْنَهُمْ) olduğu vurgulanır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Mülk Allah'ındır",
+        "hint": "Biyedihi'l-Mülk"
+      },
+      {
+        "id": "2",
+        "targetWord": "ahsenü amelen",
+        "hint": "En güzel iş"
+      },
+      {
+        "id": "3",
+        "targetWord": "merhametli",
+        "hint": "Ruhamâü beynehüm"
+      }
+    ],
+    "distractors": [
+      "kibirli",
+      "med"
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "3. Mülk ve Fetih Sureleri",
-    "content": "<ul><li><strong>Mülk Suresi:</strong> Mülk suresi kâinatın yaratılışını, ilahi kudreti ve insanın sorumluluklarını hatırlatır. Her gece okunması tavsiye edilen faziletli sureler arasındadır.</li><li><strong>Fetih Suresi:</strong> Fetih suresi Mekke&#x27;nin fethine zemin hazırlayan Hudeybiye Antlaşması sonrasında inmiştir. Müminlere zafer, sebat ve güven duygusu aşılar.</li><li><strong>Seslendirme Kuralları:</strong> Bu sureler okunurken med ve gunne kurallarına harfiyen riayet edilmesi gerekir. Ses tonunun ayetlerin anlamına uygun olarak ayarlanması önemlidir.</li><li><strong>Tarihi Bağlam:</strong> Surelerin nüzul sebepleri ve tarihî arka planı öğrencilerin anlamasını kolaylaştırır. Ayetlerin verdiği mesajlar günümüz insanına da hitap eder.</li></ul>"
+    "title": "3. Hucurat Suresi Edep İlkeleri ve Okuma Uygulamaları",
+    "content": "<ul><li><strong>Hucurat 1–2:</strong> <mark>يَٓا أَيُّهَا الَّذ۪ينَ اٰمَنُوا لَا تَرْفَعُٓوا أَصْوَاتَكُمْ فَوْقَ صَوْتِ النَّبِيِّ</mark> — Sesleri Peygamberin sesinin üzerine yükseltmemek suretiyle edep ve nezaket öğretilir.</li><li><strong>Yüzünden Okuma Pratiği:</strong> <mark>مُحَمَّدٌ رَسُولُ اللّٰهِ</mark> (İdgam-ı Bilâgunne!), <mark>مَعَهُٓ أَشِدَّٓاءُ</mark> (Munfasıl + Muttasıl!), <mark>لِيَبْلُوَكُمْ</mark> (cezimli ب kalkale!).</li></ul>",
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "4. Ezberlenecek Kısa Sureler",
-    "content": "<ul><li><strong>Kâfirun Suresi:</strong> Kâfirun suresi inanç konularında net bir duruş sergilemeyi ve tevhit inancını korumayı öğretir. Dinî konularda hiçbir taviz verilmeyeceğini vurgular.</li><li><strong>Fil Suresi:</strong> Fil suresi Kabe&#x27;yi yıkmaya gelen Ebrehe ve ordusunun ilahi bir cezayla yok edilişini anlatır. Allah&#x27;ın kutsal mekânları koruduğunu gösteren tarihi bir derstir.</li><li><strong>Kureyş Suresi:</strong> Kureyş suresi Kureyş kabilesine sağlanan güvenlik ve ticaret imkânlarını hatırlatır. İnsanların kendilerini rızıklandıran Allah&#x27;a şükretmesi gerektiğini bildirir.</li><li><strong>Maun Suresi:</strong> Maun suresi yardımlaşmayı engelleyen, namazında duyarsız olan ve yetimi itip kakan kimseleri kınar. Gerçek dindarlığın güzel ahlakla tamamlandığını öğretir.</li></ul>"
-  },
-  {
-    "type": "content",
-    "isPublished": true,
-    "title": "5. Uygulama ve Okuma Çalışmaları",
-    "content": "<ul><li><strong>Grup Çalışmaları:</strong> Öğretmen rehberliğinde ikişerli gruplar oluşturularak yüzünden okuma pratikleri yapılır. Arkadaşların hataları tespit edilerek okuyuşlar karşılıklı geliştirilir.</li><li><strong>Kronometre Takibi:</strong> Yüzünden okunan her bölüm en az on defa tekrar edilerek hız ve akıcılık kazanılır. İlk ve son okuma süreleri kronometre ile ölçülüp bir çizelgeye kaydedilir.</li><li><strong>Dinleme Yöntemi:</strong> Ayetler Diyanet İşleri Başkanlığının resmi kaynaklarından veya uzman seslerden dinlenir. Dinleme esnasında tecvit kuralları kurşun kalemle kitap üzerinde işaretlenir.</li><li><strong>Sürekli Gelişim:</strong> Düzenli tekrarlar ve sabırlı çalışmalar sayesinde Kur&#x27;an okuma becerisi zamanla mükemmelleşir. Öğrenciler bu süreçte seslerini doğru kullanmayı öğrenir.</li></ul>"
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "balon",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-DfiS046CJeUxpxjkjnMH-13-1",
+        "question": "'مَعَهُٓ أَشِدَّٓاءُ عَلَى الْكُفَّارِ رُحَمَٓاءُ بَيْنَهُمْ' ayetindeki 'أَشِدَّٓاءُ' ve 'رُحَمَٓاءُ' kelimelerinde hangi med çeşidi vardır?",
+        "options": [
+          "Medd-i Munfasıl",
+          "Medd-i Lin",
+          "Medd-i Tabii",
+          "Medd-i Muttasıl"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-DfiS046CJeUxpxjkjnMH-13-2",
+        "question": "Hucurat Suresi'nin ilk ayetlerinde müminlere Hz. Peygamber'in huzurunda nasıl bir edep öğretilir?",
+        "options": [
+          "Seslerini Peygamberin sesinin üzerine yükseltmemek (saygı göstermek)",
+          "Sözünü kesmek",
+          "Arka sırada oturmak",
+          "Yüksek sesle tartışmak"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-DfiS046CJeUxpxjkjnMH-13-3",
+        "question": "'شَيْءٍ قَد۪يرٌ' (Mülk 1) ifadesindeki 'شَيْءٍ قَد۪يرٌ' birleşiminde hangi iki tecvit bulunur?",
+        "options": [
+          "İklap + Lazım",
+          "İdgam + Tabii",
+          "İhfa (ٍ + ق) + Medd-i Arız (قَد۪يرٌ)",
+          "Yalnızca İzhar"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-DfiS046CJeUxpxjkjnMH-13-4",
+        "question": "Fetih Suresi 29. ayette müminlerin rükû ve secde hâlleriyle anılıp 'رُحَمَٓاءُ بَيْنَهُمْ' denilmesi neyi vurgular?",
+        "options": [
+          "Kendi aralarındaki derin sevgi, şefkat ve merhameti",
+          "Yalnız kalmalarını",
+          "Ticareti bırakmalarını",
+          "Farklı şehirlerde yaşamalarını"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
   },
   {
     "type": "flashcard",
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Tecvit",
-        "definition": "Kur'an-ı Kerim'in harflerini mahreçlerine ve kurallarına uyarak güzel bir şekilde okuma ilmidir."
+        "term": "تَبَارَكَ الَّذ۪ي بِيَدِهِ الْمُلْكُ (Mülk 1)",
+        "definition": "Mülk ve hükümranlık elinde olan Allah pek yücedir; O her şeye kadirdir."
       },
       {
-        "term": "Medd-i Arız",
-        "definition": "Med harfinden sonra geçici (arızi) sükûn gelmesi durumunda okuyuşu bir miktar uzatma kuralıdır."
+        "term": "لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا (Mülk 2)",
+        "definition": "Li-yeblüveküm eyyüküm ahsenü amelâ — Hanginizin daha güzel iş yapacağını denemek için."
       },
       {
-        "term": "Medd-i Lazım",
-        "definition": "Med harfinden sonra asli sükün bulunması hâlinde kelimenin dört elif miktarı uzatılmasıdır."
+        "term": "خَلَقَ سَبْعَ سَمٰوَاتٍ طِبَاقًا (Mülk 3)",
+        "definition": "Halaka seb'a semâvâtin tıbâkâ — Yedi göğü birbiriyle uyum içinde yaratandır."
       },
       {
-        "term": "Medd-i Lin",
-        "definition": "Kendisinden önce üstün harekeli harf bulunan cezimli vav veya ye harfinden sonra sükûn gelmesiyle oluşan yumuşak uzatma kuralıdır."
+        "term": "إِنَّا فَتَحْنَا لَكَ فَتْحًا مُب۪ينًا (Fetih 1)",
+        "definition": "İnnâ fetahnâ leke fetham-mübînâ — Biz sana apaçık bir fetih verdik."
       },
       {
-        "term": "İzhar",
-        "definition": "Nun-i sakin veya tenvinden sonra izhar harfleri geldiğinde nun sesini belli ederek okumaktır."
+        "term": "مُحَمَّدٌ رَسُولُ اللّٰهِ وَالَّذ۪ينَ مَعَهُٓ... (Fetih 29)",
+        "definition": "Muhammedür-rasûlullâh — Allah'ın elçisi Muhammed ve beraberindekiler (Bilâgunne!)."
       },
       {
-        "term": "İklap",
-        "definition": "Nun-i sakin veya tenvinden sonra be harfi geldiğinde nun sesinin mim sesine çevrilmesidir."
+        "term": "رُحَمَٓاءُ بَيْنَهُمْ (Fetih 29)",
+        "definition": "Ruhamâü beynehüm — Müminler birbirlerine karşı çok merhametlidir (Muttasıl!)."
       },
       {
-        "term": "Yüzünden Okuma",
-        "definition": "Kur'an-ı Kerim'i mushaftan bakarak harf ve hareke kurallarına dikkat edip sesli okuma çalışmasıdır."
+        "term": "لَا تَرْفَعُٓوا أَصْوَاتَكُمْ (Hucurat 2)",
+        "definition": "Lâ terfe'û esvâteküm — Seslerinizi Peygamberin sesinden fazla yükseltmeyin."
       },
       {
-        "term": "Ezber",
-        "definition": "Belirlenen sure ve ayetleri hafızaya alarak hatasız ve usulüne uygun şekilde okuma becerisidir."
-      },
-      {
-        "term": "Meal",
-        "definition": "Kur'an ayetlerinin Arapça aslının birebir kelime karşılığı olmaksızın başka bir dildeki manasıdır."
-      },
-      {
-        "term": "Mesaj",
-        "definition": "Ayet ve surelerin insanlara ahlaki, dini ve sosyal hayatlarında rehberlik eden ana ilkeleridir."
+        "term": "سَمٰوَاتٍ طِبَاقًا (Mülk 3 — İhfa)",
+        "definition": "Tenvinden sonra ط geldiği için 1 elif genizde tutularak ihfa yapılır."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "correctAnswer": "EZBER",
-        "scrambledWord": "RZEBE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ezber\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (67. sure): \"MÜLK\"",
+        "scrambledWord": "LMÜK",
+        "correctAnswer": "MÜLK"
       },
       {
-        "correctAnswer": "MEAL",
-        "scrambledWord": "MAEL",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Meal\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (48. sure): \"FETİH\"",
+        "scrambledWord": "FHETİ",
+        "correctAnswer": "FETİH"
       },
       {
-        "correctAnswer": "MESAJ",
-        "scrambledWord": "ESJMA",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mesaj\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (رُحَمَٓاءُ بَيْنَهُمْ): \"MERHAMET\"",
+        "scrambledWord": "HMTAEERM",
+        "correctAnswer": "MERHAMET"
       },
       {
-        "correctAnswer": "TECVIT",
-        "scrambledWord": "IVCETT",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tecvit\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (أَحْسَنُ عَمَلًا): \"GÜZEL AMEL\"",
+        "scrambledWord": "ÜELZG LMEA",
+        "correctAnswer": "GÜZEL AMEL"
       },
       {
-        "correctAnswer": "İKLAP",
-        "scrambledWord": "ALİPK",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İklap\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ): \"KUDRET\"",
+        "scrambledWord": "ERKDUT",
+        "correctAnswer": "KUDRET"
       },
       {
-        "correctAnswer": "İZHAR",
-        "scrambledWord": "AZHRİ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İzhar\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Hucurat 1-2 dersi): \"EDEP\"",
+        "scrambledWord": "PEED",
+        "correctAnswer": "EDEP"
       },
       {
-        "correctAnswer": "YÜZÜNDEN OKUMA",
-        "scrambledWord": "ÜAYÜZEKNOU NDM",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Yüzünden Okuma\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Fetih suresi müjdesi): \"HUDEYBİYE\"",
+        "scrambledWord": "BYEDYEHUİ",
+        "correctAnswer": "HUDEYBİYE"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Kurallı okuma): \"TERTİL\"",
+        "scrambledWord": "TELTİR",
+        "correctAnswer": "TERTİL"
       }
-    ]
-  },
-  {
-    "type": "categoryTable",
-    "isPublished": true,
-    "title": "1. Okunacak Sure ve Ayetler - Sınıflandırma Tablosu",
-    "tableTitle": "1. Okunacak Sure ve Ayetler Kavram ve Bilgi Tablosu",
-    "description": "Kur'an-ı Kerim'i kuralına uygun okuma, tecvit kuralları ve ezber sureleri.",
-    "categories": [
-      {
-        "name": "1. Ünitenin Amacı ve Kapsamı",
-        "badge": "Kur'an-ı Kerim'i güzel okuma ve anlama çalışm",
-        "color": "emerald",
-        "items": [
-          "Harf ve İşaretler: Kur'an-ı Kerim okunurken bazı harf ve işaretlere dikkat edilmesi okuyuş kalitesini artırır. Öğrenciler doğru mahreçler ile harfleri seslendirmelidir.",
-          "Sure Okuma Çalışmaları: Bakara, Mülk ve Fetih sureleri tecvit kurallarına uygun şekilde okunmalıdır. Bu surelerin yüzünden okunması öğrencilerin becerilerini geliştirir."
-        ]
-      },
-      {
-        "name": "2. Bakara Suresi ve Ayetleri",
-        "badge": "Bakara suresinden seçilen ayetlerin okunması ",
-        "color": "amber",
-        "items": [
-          "Sure Tanıtımı: Bakara suresi Kur'an-ı Kerim'in en uzun suresi olup Medine döneminde inmiştir. İçerisinde pek çok hukuki, ahlaki ve ilahi hüküm barındırır.",
-          "Okuma Pratikleri: Bakara suresinin belirlenen sayfa aralıkları yüzünden akıcı bir şekilde okunur. Öğrenciler bu süreçte öğretmenlerinin okuyuşunu örnek alırlar."
-        ]
-      },
-      {
-        "name": "3. Mülk ve Fetih Sureleri",
-        "badge": "Mülk ve Fetih surelerinin okunması ve temel ö",
-        "color": "indigo",
-        "items": [
-          "Mülk Suresi: Mülk suresi kâinatın yaratılışını, ilahi kudreti ve insanın sorumluluklarını hatırlatır. Her gece okunması tavsiye edilen faziletli sureler arasındadır.",
-          "Fetih Suresi: Fetih suresi Mekke'nin fethine zemin hazırlayan Hudeybiye Antlaşması sonrasında inmiştir. Müminlere zafer, sebat ve güven duygusu aşılar."
-        ]
-      }
-    ]
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Kâfirun Fil Kureyş ve Maun sureleri ezberlenecek surelerdir",
-    "scrambledSentence": "ve Fil ezberlenecek surelerdir Kureyş Kâfirun sureleri Maun"
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "Tecvit Kur'an'ı kurallarına uygun güzel okuma ilmidir",
-    "scrambledSentence": "kurallarına ilmidir uygun güzel Tecvit okuma Kur'an'ı"
-  },
-  {
-    "type": "trueFalseList",
-    "isPublished": true,
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
-    "questions": [
-      {
-        "statement": "Bakara Suresi Medine döneminde inmiştir.",
-        "isTrue": true
-      },
-      {
-        "statement": "Bakara Suresi hukuki, ahlaki ve ilahi hükümler içeren en uzun suredir.",
-        "isTrue": true
-      },
-      {
-        "statement": "Mülk Suresi her gece okunması tavsiye edilen faziletli sureler arasındadır.",
-        "isTrue": true
-      },
-      {
-        "statement": "Fetih Suresi Mekke'nin fethinden çok sonra indirilmiştir.",
-        "isTrue": false
-      }
-    ]
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 1",
-    "question": "Kur'an-ı Kerim'in harflerini mahreçlerine ve kurallarına uyarak güzel okumayı öğreten ilim hangisidir?",
-    "options": [
-      "Tecvit",
-      "Tefsir",
-      "Meal",
-      "Siyer"
     ],
-    "correctAnswer": "Tecvit"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 2",
-    "question": "Med harflerinden sonra geçici bir sükûn gelmesiyle oluşan uzatma kuralı hangisidir?",
-    "options": [
-      "Medd-i arız",
-      "Medd-i lazım",
-      "Medd-i lin",
-      "Medd-i tabii"
-    ],
-    "correctAnswer": "Medd-i arız"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 3",
-    "question": "Medd-i lazımda kelime kaç elif miktarı uzatılır?",
-    "options": [
-      "Dört elif",
-      "Bir elif",
-      "İki elif",
-      "Üç elif"
-    ],
-    "correctAnswer": "Dört elif"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Kur'an-ı Kerim'i harflerin mahreçlerine uyarak güzel okumayı öğreten ilme ___ denir.",
-    "options": [
-      "tecvit",
-      "meal",
-      "tefsir",
-      "hadis"
-    ],
-    "correctAnswer": "tecvit"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Kur'an okurken durulduğunda ortaya çıkıp geçilince kaybolan sükûna ___ sükûn denir.",
-    "options": [
-      "arızi",
-      "lazımi",
-      "asli",
-      "daimî"
-    ],
-    "correctAnswer": "arızi"
+    "isPublished": true
   },
   {
     "type": "notebookNote",
-    "isPublished": true,
     "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
-    "noteTitle": "1. Okunacak Sure ve Ayetler - Önemli Ders Notları & Anahtar Kavramlar",
-    "suggestedMinutes": 6,
+    "noteTitle": "1. Okunacak Sure ve Ayetler - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "[BAŞLIK] KUR'AN OKUMA İLKELERI",
-      "1. Kur'an-ı Kerim tecvit kurallarına ve mahreçlerine dikkat edilerek okunmalıdır.",
-      "2. Medd-i arız, medd-i lazım ve medd-i lin uzatma kuralları yerinde uygulanmalıdır.",
-      "3. İzhar ve iklap kuralları nun-i sakin ve tenvin okunuşunda büyük önem taşır.",
-      "[BAŞLIK] EZBER SURELERI VE ANLAMLARI",
-      "4. Kâfirun, Fil, Kureyş ve Maun sureleri 7. sınıf müfredatında ezberlenecek surelerdir.",
-      "5. Ezberlenen her surenin Türkçe anlamı bilinmeli ve mesajları hayata geçirilmelidir.",
-      "6. Bakara, Mülk ve Fetih sureleri yüzünden okuma çalışmalarının temel metinleridir.",
-      "[BAŞLIK] UYGULAMA ÇALIŞMALARI",
-      "7. Okuma hızını artırmak için metinler en az on defa sesli olarak okunmalıdır.",
-      "8. Grup çalışmalarında arkadaşlar birbirlerinin tecvit hatalarını nazikçe düzeltmelidir."
+      "Mülk Suresi (67/30 ayet): تَبَارَكَ الَّذ۪ي بِيَدِهِ الْمُلْكُ — Yaratılıştaki düzen ve hayatın sınav (أَحْسَنُ عَمَلًا) oluşu anlatılır.",
+      "Fetih Suresi (48/29 ayet): إِنَّا فَتَحْنَا لَكَ فَتْحًا مُب۪ينًا ve 29. ayet (رُحَمَٓاءُ بَيْنَهُمْ — müminlerin merhamet ve rükû-secde portresi).",
+      "Hucurat 1-2: Allah'a ve Resulüne saygı ve sözde edep vurgulanır.",
+      "Tecvit: مُحَمَّدٌ رَسُولُ اللّٰهِ (Bilâgunne), فَتْحًا مُب۪ينًا (Mealgunne), رُحَمَٓاءُ (Muttasıl)."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Tecvit",
-        "definition": "Kur'an-ı Kerim'in harflerini mahreçlerine ve kurallarına uyarak güzel bir şekilde okuma ilmidir."
+        "concept": "Mülk Suresi 1 (تَبَارَكَ الَّذ۪ي بِيَدِهِ الْمُلْكُ)",
+        "definition": "67. sure, 30 ayet — Göklerin ve yerin hâkimiyeti yalnız Allah'ındır."
       },
       {
-        "concept": "Medd-i Arız",
-        "definition": "Med harfinden sonra geçici (arızi) sükûn gelmesi durumunda okuyuşu bir miktar uzatma kuralıdır."
+        "concept": "Mülk Suresi 2 (أَيُّكُمْ أَحْسَنُ عَمَلًا)",
+        "definition": "Hanginizin daha güzel amel yapacağını sınamak için ölümü ve hayatı yaratan Allah'tır."
       },
       {
-        "concept": "Medd-i Lazım",
-        "definition": "Med harfinden sonra asli sükün bulunması hâlinde kelimenin dört elif miktarı uzatılmasıdır."
+        "concept": "Mülk Suresi 3 (Kusursuz Yaratılış)",
+        "definition": "خَلَقَ سَبْعَ سَمٰوَاتٍ طِبَاقًا — Yedi göğü birbiriyle tam bir uyum içinde yaratmıştır."
       },
       {
-        "concept": "Medd-i Lin",
-        "definition": "Kendisinden önce üstün harekeli harf bulunan cezimli vav veya ye harfinden sonra sükûn gelmesiyle oluşan yumuşak uzatma kuralıdır."
+        "concept": "Fetih Suresi 1 (إِنَّا فَتَحْنَا لَكَ فَتْحًا مُب۪ينًا)",
+        "definition": "48. sure, 29 ayet — Hudeybiye sonrası 'Şüphesiz biz sana apaçık bir fetih verdik' müjdesi."
       },
       {
-        "concept": "İzhar",
-        "definition": "Nun-i sakin veya tenvinden sonra izhar harfleri geldiğinde nun sesini belli ederek okumaktır."
+        "concept": "Fetih Suresi 29 (رُحَمَٓاءُ بَيْنَهُمْ)",
+        "definition": "مُحَمَّدٌ رَسُولُ اللّٰهِ وَالَّذ۪ينَ مَعَهُٓ أَشِدَّٓاءُ عَلَى الْكُفَّارِ رُحَمَٓاءُ بَيْنَهُمْ — Müminler birbirine merhametlidir."
       },
       {
-        "concept": "İklap",
-        "definition": "Nun-i sakin veya tenvinden sonra be harfi geldiğinde nun sesinin mim sesine çevrilmesidir."
+        "concept": "Hucurat Suresi 1-2 (Saygı ve Edep)",
+        "definition": "يَٓا أَيُّهَا الَّذ۪ينَ اٰمَنُوا لَا تُقَدِّمُوا بَيْنَ يَدَيِ اللّٰهِ وَرَسُولِه۪ — Allah ve Resulünün önüne geçmeme edebi."
       },
       {
-        "concept": "Yüzünden Okuma",
-        "definition": "Kur'an-ı Kerim'i mushaftan bakarak harf ve hareke kurallarına dikkat edip sesli okuma çalışmasıdır."
+        "concept": "Bakara Suresi Devam Okumaları",
+        "definition": "Bakara suresinden 164-286 arası seçili bölümlerle yüzünden okuma akıcılığı geliştirme."
       },
       {
-        "concept": "Ezber",
-        "definition": "Belirlenen sure ve ayetleri hafızaya alarak hatasız ve usulüne uygun şekilde okuma becerisidir."
-      },
-      {
-        "concept": "Meal",
-        "definition": "Kur'an ayetlerinin Arapça aslının birebir kelime karşılığı olmaksızın başka bir dildeki manasıdır."
-      },
-      {
-        "concept": "Mesaj",
-        "definition": "Ayet ve surelerin insanlara ahlaki, dini ve sosyal hayatlarında rehberlik eden ana ilkeleridir."
+        "concept": "Grup & Kronometreli Çalışma",
+        "definition": "Okuma hatalarını arkadaşla denetleyerek akıcı ve tecvitli kıraati pekiştirme yöntemidir."
       }
-    ]
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "💡 Anahtar Çıkarımlar & İpuçları",
-    "content": "<ul><li><strong>Tecvit Kurallarına Dikkat:</strong> Kur&#x27;an okunurken harflerin mahreçlerine uyulmalı ve med kuralları kesinlikle ihmal edilmemelidir.</li><li><strong>Ezber ve Anlam Bütünlüğü:</strong> Sureleri sadece ezberlemek yetmez; ayetlerin Türkçe anlamları da öğrenilerek hayatımıza yansıtılmalıdır.</li><li><strong>Yüzünden Okuma Pratiği:</strong> Akıcı ve hatasız okuma ancak düzenli tekrarlar ve kronometreli takip çalışmalarıyla elde edilir.</li><li><strong>Ayetlerden Mesaj Çıkarma:</strong> Okunan ve ezberlenen surelerin ana fikirleri kavranarak güzel ahlak ilkeleri günlük yaşama aktarılmalıdır.</li></ul>"
+    "type": "categoryTable",
+    "title": "📊 Okunacak Sure ve Ayetler - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "7. Sınıf Yüzünden Okunacak Sureler ve Tecvit Örnekleri",
+    "description": "Mülk, Fetih ve Hucurat surelerinden örnek ayetler ve tecvitleri:",
+    "categories": [
+      {
+        "name": "Mülk Suresi (67)",
+        "badge": "1-3. Ayetler",
+        "color": "emerald",
+        "items": [
+          "1: تَبَارَكَ الَّذ۪ي بِيَدِهِ الْمُلْكُ • شَيْءٍ قَد۪يرٌ (İhfa + Arız)",
+          "2: أَيُّكُمْ أَحْسَنُ عَمَلًا (En güzel amel)",
+          "3: سَبْعَ سَمٰوَاتٍ طِبَاقًا (İhfa)"
+        ]
+      },
+      {
+        "name": "Fetih Suresi (48)",
+        "badge": "1 & 29. Ayetler",
+        "color": "amber",
+        "items": [
+          "1: فَتْحًا مُب۪ينًا (Mealgunne)",
+          "29: مُحَمَّدٌ رَسُولُ اللّٰهِ (Bilâgunne) • رُحَمَٓاءُ بَيْنَهُمْ (Muttasıl)"
+        ]
+      },
+      {
+        "name": "Hucurat & Bakara",
+        "badge": "Okuma & Edep",
+        "color": "indigo",
+        "items": [
+          "Hucurat 2: لَا تَرْفَعُٓوا أَصْوَاتَكُمْ (Munfasıl)",
+          "Bakara devam sayfaları: Arkadaş takibiyle tertil okuması"
+        ]
+      }
+    ],
+    "isPublished": true
   },
   {
-    "type": "activityLink",
-    "isPublished": true,
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "gpq2vTVj1bGDx7rcFJaY",
-    "unitId": "NslHDgkQ00RYFdUMEIiq",
-    "topicId": "DfiS046CJeUxpxjkjnMH"
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Allah ölümü ve hayatı hanginizin daha güzel iş yapacağını denemek için yarattı.",
+    "scrambledSentence": "güzel hayatı Allah hanginizin denemek ölümü yapacağını daha ve için iş yarattı.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Fetih suresinin yirmi dokuzuncu ayeti müminlerin birbirine merhametli olduğunu bildirir.",
+    "scrambledSentence": "dokuzuncu merhametli olduğunu Fetih ayeti müminlerin bildirir. suresinin yirmi birbirine",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Yüzünden okuma çalışmalarında tecvit kurallarına dikkat etmek anlamı korur.",
+    "scrambledSentence": "Yüzünden anlamı tecvit etmek dikkat okuma çalışmalarında kurallarına korur.",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Mülk Suresi 2. ayette hayatın ve ölümün insanların hangisinin daha güzel amel işleyeceğini denemek için yaratıldığı belirtilir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Fetih Suresi 29. ayette müminlerin birbirlerine karşı sert ve acımasız olmaları övülmüştür.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "'مُحَمَّدٌ رَسُولُ اللّٰهِ' ifadesinde tenvin sonrası ر geldiği için İdgam-ı Bilâgunne kuralı uygulanır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "'اَلَّذ۪ي خَلَقَ الْمَوْتَ وَالْحَيٰوةَ لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا' ayeti hangi surede yer alır?",
+    "options": [
+      "Mülk Suresi (2. ayet)",
+      "Fetih Suresi",
+      "Kureyş Suresi",
+      "Fil Suresi"
+    ],
+    "correctAnswer": "Mülk Suresi (2. ayet)",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Fetih Suresi 29. ayette müminlerin kendi aralarındaki ilişkisi nasıl tanımlanır?",
+    "options": [
+      "رُحَمَٓاءُ بَيْنَهُمْ (Birbirlerine merhametli)",
+      "غَاسِقٍ إِذَا وَقَبَ",
+      "أَوْهَنَ الْبُيُوتِ",
+      "سَبْعَ سَمٰوَاتٍ"
+    ],
+    "correctAnswer": "رُحَمَٓاءُ بَيْنَهُمْ (Birbirlerine merhametli)",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "'فَتْحًا مُب۪ينًا' (fetham-mübînâ) ifadesindeki tenvin ve م buluşması hangi tecvittir?",
+    "options": [
+      "İdgam-ı Mealgunne",
+      "İklap",
+      "İzhar",
+      "Medd-i Lin"
+    ],
+    "correctAnswer": "İdgam-ı Mealgunne",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Mülk Suresi 2. ayete göre Allah insanları hangisinin daha güzel iş (___ عَمَلًا) yapacağını sınar.",
+    "options": [
+      "أَحْسَنُ (ahsenü)",
+      "أَكْبَرُ",
+      "أَقْرَبُ",
+      "أَسْرَعُ"
+    ],
+    "correctAnswer": "أَحْسَنُ (ahsenü)",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Fetih Suresi 1. ayette Hz. Peygamber'e verilen müjde 'فَتْحًا ___' (apaçık fetih) olarak anılır.",
+    "options": [
+      "مُب۪ينًا (mübînâ)",
+      "عَظ۪يمًا",
+      "كَر۪يمًا",
+      "قَد۪يرًا"
+    ],
+    "correctAnswer": "مُب۪ينًا (mübînâ)",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Fetih 29. ayette müminlerin birbirlerine çok merhametli oldukları '___ بَيْنَهُمْ' sözüyle anlatılır.",
+    "options": [
+      "رُحَمَٓاءُ (ruhamâü)",
+      "أَشِدَّٓاءُ",
+      "شُهَدَٓاءُ",
+      "عُلَمَٓاءُ"
+    ],
+    "correctAnswer": "رُحَمَٓاءُ (ruhamâü)",
+    "isPublished": true
   }
 ]

@@ -1,410 +1,537 @@
 [
   {
     "type": "hookQuestion",
-    "isPublished": true,
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "Kur’an-ı Kerim’i doğru ve akıcı okumak için harflerin üzerinde gördüğümüz küçük işaretlerin anlamı ne olabilir?",
-    "thoughtStarter": "Cezim ve şedde işaretlerinin okunuşumuza nasıl yön verdiğini arkadaşlarınızla konuşun."
+    "question": "قُلْ (kul) kelimesindeki sakin ل ile رَبِّ (rabbi) kelimesindeki şeddeli ب arasındaki okunuş farkı nasıl duyulur?",
+    "thoughtStarter": "Cezim (ْ) ve Şedde (ّ) işaretlerinin Kur'an kelimelerini nasıl bağladığını Arapça örneklerle keşfedelim.",
+    "isPublished": true
   },
   {
     "type": "objectiveList",
-    "isPublished": true,
     "title": "🎯 Öğrenme Hedefleri",
     "items": [
-      "1. Cezim İşaretinin Tanımı ve Özellikleri konusunu açıklayabileceksiniz.",
-      "2. Şedde İşaretinin Tanımı ve Özellikleri konusunu açıklayabileceksiniz.",
-      "3. Cezim ve Şedde Uygulama Çalışmaları konusunu açıklayabileceksiniz.",
-      "4. Kontrol Noktası ve Değerlendirme konusunu açıklayabileceksiniz.",
-      "Konuyla ilgili temel kavramları ve kuralları günlük Kur’an okumamıza uygulayabileceksiniz."
-    ]
+      "Cezim (سُكُون / ْ) işaretinin görevini ve sakin harf kavramını örnek kelimelerle (مِنْ - min, قُلْ - kul, لَمْ - lem) açıklayabileceksiniz.",
+      "Şedde (شَدَّة / ّ) işaretinin bir harfi biri cezimli diğeri harekeli olarak iki kez okuttuğunu (رَبِّ - rabbi, إِنَّ - inne) uygulayabileceksiniz.",
+      "Hem cezim hem şedde içeren Kur'an kelimelerini (اَلرَّحْمٰنِ, اَلْحَقُّ) doğru telaffuz edebileceksiniz."
+    ],
+    "isPublished": true
   },
   {
     "type": "conceptExplanation",
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Cezim",
-        "definition": "Harflerin harekesiz okunmasını sağlayan ve kendinden önceki harfe bağlayan yuvarlak ve küçük bir işarettir."
+        "concept": "Cezim (سُكُون / ْ)",
+        "definition": "Harfin üzerine konan küçük daire; harfi harekesiz bırakır: مِنْ (min), قُلْ (kul), أَنْ (en)."
       },
       {
         "concept": "Sakin Harf",
-        "definition": "Cezim işareti alan harflerin aldığı diğer bir isimdir ve harekesiz olduklarını ifade eder."
+        "definition": "Cezim işareti taşıyan harftir; önceki harekeli harfe bağlanarak okunur: يَدْخُلُ (yed-hu-lü)."
       },
       {
-        "concept": "Şedde",
-        "definition": "Ters m harfine benzeyen, harfin üzerine yazılan ve o harfin iki defa okunmasını sağlayan özel bir işarettir."
+        "concept": "Şedde (شَدَّة / ّ)",
+        "definition": "Ters 'w/m' şeklindeki işarettir; harfi bir cezimli + bir harekeli okutur: رَبِّ = رَبْ + بِ (rab-bi)."
       },
       {
-        "concept": "Şeddeli Harf",
-        "definition": "Birincisi cezimli ikincisi kendi harekesi ile okunan ve kelime başında bulunmayan harf çeşididir."
+        "concept": "Şedde + Üstün (َّ)",
+        "definition": "İkinci harf üstün okunur: إِنَّ (in-ne), ثُمَّ (süm-me), عَلَّمَ (alleme)."
       },
       {
-        "concept": "Hareke",
-        "definition": "Harflerin doğru seslendirilmesini sağlayan üstün, esre ve ötre gibi sesli harf görevindeki işaretlerdir."
+        "concept": "Şedde + Esre (ِّ)",
+        "definition": "İkinci harf esre okunur: رَبِّ (rab-bi), يُسَبِّحُ (yüsebbihu), بِحَقِّ (bihakki)."
       },
       {
-        "concept": "Telaffuz",
-        "definition": "Kur'an-ı Kerim harflerini, kelimelerini ve işaretlerini kurallarına uygun olarak doğru bir şekilde seslendirmektir."
+        "concept": "Şedde + Ötre (ُّ)",
+        "definition": "İkinci harf ötre okunur: يَمُدُّ (yemüddü), يُحِبُّ (yuhibbü), حَقٌّ (hakkun)."
       },
       {
-        "concept": "Üstün",
-        "definition": "Harflerin üzerine konulan ve ince harfleri e-a, kalın harfleri a-ı sesleriyle okutan bir harekedir."
+        "concept": "Cezim + Şedde Birlikte",
+        "definition": "Örnek: اَلرَّحْمٰنِ (er-rahmâni) — ر şeddeli, ح cezimli; اَلْحَقُّ (el-hakku) — ل cezimli, ق şeddelidir."
       },
       {
-        "concept": "Esre",
-        "definition": "Harflerin altına konulan ve ince harfleri i, kalın harfleri ı-i sesleriyle okutan bir harekedir."
-      },
-      {
-        "concept": "Ötre",
-        "definition": "Harflerin üzerine konulan ve harflere u, ü, o, ö seslerini veren bir hareke çeşididir."
-      },
-      {
-        "concept": "Öz Değerlendirme",
-        "definition": "Öğrencinin Kur'an okuma çalışmalarındaki eksiklerini fark etmesi ve kendi gelişimini izlemesi sürecidir."
+        "concept": "Kalkale Hatırlatması",
+        "definition": "ق ط ب ج د harfleri cezimli iken vurgulu seslendirilir: قُلْ أَعُوذُ, يَدْخُلُونَ, أَحَدْ."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "activityLink",
-    "isPublished": true,
     "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
     "activityType": "/oyunlar/kelime-avi/oyun",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "unitId": "73oOBDP62qsU6MpsgZEv",
-    "topicId": "kwxj5NPbXtvCgdbL2JJc"
+    "topicId": "kwxj5NPbXtvCgdbL2JJc",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Cezim sakin harfi önceki harfe bağlarken şedde harfin iki defa seslendirilmesini sağlar.",
+    "scrambledSentence": "şedde önceki iki bağlarken seslendirilmesini harfi sakin sağlar. harfin harfe defa Cezim",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "1. Cezim ve Şedde - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Cezim (ْ) İşareti ve Sakin Harf Örnekleri"
+      },
+      {
+        "number": 2,
+        "title": "2. Şedde (ّ) İşareti ve Üç Harekeyle Okunuşu"
+      },
+      {
+        "number": 3,
+        "title": "3. Cezim ve Şedde Uygulamalı Kelime Karşılaştırmaları"
+      }
+    ],
+    "isPublished": true
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "1. Cezim İşaretinin Tanımı ve Özellikleri",
-    "content": "<ul><li><strong>Cezim İşaretinin Şekli:</strong> Cezim, harfin üstüne konulan yuvarlak ve küçük bir işarettir. Bu işaret harfin harekesiz okunmasını sağlar ve kendinden önceki harfe bağlar.</li><li><strong>Sakin Harf Kavramı:</strong> Cezimli olan harfler için sakin harf ifadesi de kullanılır. Sakin harfler tek başına seslendirilemez ve kendinden önceki harekeli harfle birlikte okunur.</li><li><strong>Cezimli Harflerin Okunuşu:</strong> Cezim işareti bulunan harfler ve kelimeler doğru bir şekilde telaffuz edilir. Öğrenciler bu harfleri öğretmenlerinden dinleyip koro halinde tekrar ederler.</li><li><strong>Kelimelerde Cezim Uygulaması:</strong> Kelimeler içerisinde yer alan cezimli harfler, okuyuşa akıcılık kazandırır. Öğrenciler karışık verilen kelimeleri bireysel olarak seslendirerek pratik yaparlar.</li></ul>"
+    "title": "1. Cezim (ْ) İşareti ve Sakin Harf Örnekleri",
+    "content": "<ul><li><strong>Cezim (سُكُون / ْ):</strong> Harfin üzerine konulan küçük yuvarlaktır. Harfin harekesiz olduğunu gösterir ve onu önceki harekeli harfe bağlar.</li><li><strong>İki Harfli Cezimli Örnekler:</strong> <mark>مِنْ</mark> (min), <mark>قُلْ</mark> (kul), <mark>لَمْ</mark> (lem), <mark>أَنْ</mark> (en), <mark>هَلْ</mark> (hel), <mark>بَلْ</mark> (bel).</li><li><strong>Çok Harfli Kelime Örnekleri:</strong> <mark>اَلْحَمْدُ</mark> (el-ham-dü), <mark>نَعْبُدُ</mark> (na'-bü-dü), <mark>يَعْلَمُ</mark> (ya'-le-mü), <mark>أَنْعَمْتَ</mark> (en-'am-te).</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "balon",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-kwxj5NPbXtvCgdbL2JJc-9-1",
+        "question": "'أَنْعَمْتَ' (en'amte) kelimesinde kaç adet cezim (ْ) işareti bulunmaktadır?",
+        "options": [
+          "2 (نْ ve مْ)",
+          "3",
+          "Hiç yoktur",
+          "1"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-kwxj5NPbXtvCgdbL2JJc-9-2",
+        "question": "'عَلَّمَ' (alleme) kelimesindeki şedde hangi harfin üzerindedir ve nasıl okunur?",
+        "options": [
+          "Okunmaz",
+          "ل (Lam) üzerinde; al-le-me diye iki kez",
+          "ع üzerinde; a-le-me",
+          "م üzerinde; al-em-me"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-kwxj5NPbXtvCgdbL2JJc-9-3",
+        "question": "Aşağıdaki ifadelerden hangisi Şedde (ّ) kuralı hakkında DOĞRUDUR?",
+        "options": [
+          "Sadece kalın harflere gelir",
+          "Sadece kelimenin başında bulunur",
+          "Harfi hiç seslendirmez",
+          "Birincisi cezimli ikincisi harekeli iki kez okutur"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-kwxj5NPbXtvCgdbL2JJc-9-4",
+        "question": "'لَمْ يَلِدْ وَلَمْ يُولَدْ' ayetinde yer alan 'لَمْ' kelimesinin okunuşu nedir?",
+        "options": [
+          "lem",
+          "lemü",
+          "lüm",
+          "lime"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "2. Şedde İşaretinin Tanımı ve Özellikleri",
-    "content": "<ul><li><strong>Şeddenin Şekli ve Konumu:</strong> Şedde işareti ters m şekline benzer ve harflerin üzerine yazılır. Üzerinde bulunduğu harfin iki defa okunmasını sağlayan önemli bir özel işarettir.</li><li><strong>Şeddeli Harflerin Okunuş Kuralı:</strong> Şedde bulunan bir harf okunurken iki kere seslendirilir. Bunlardan birincisi cezimli olarak kendinden önceki harfe bağlanır, ikincisi ise kendi harekesiyle okunur.</li><li><strong>Şedde ile Hareke İlişkisi:</strong> Şedde bulunan harf üzerinde ayrıca üstün, esre veya ötre harekelerinden biri de yer alır. Bu hareke, şeddeli harfin ikinci kez okunurken alacağı sesi belirler.</li><li><strong>Şeddeli Harfin Yeri:</strong> Şeddeli harf kelimelerin başında asla bulunmaz, kelimenin ortasında veya sonunda yer alır. Kelime içerisindeki şedde uygulaması okumayı daha net hale getirir.</li></ul>"
+    "title": "2. Şedde (ّ) İşareti ve Üç Harekeyle Okunuşu",
+    "content": "<ul><li><strong>Şeddenin Kuralı:</strong> Harfin üzerinde ters 'w' şeklindedir. Şeddeli harf iki kez okunur: ilki <strong>cezimli</strong> olarak öncekine bağlanır, ikincisi <strong>kendi harekesiyle</strong> okunur.</li><li><strong>Şedde + Üstün:</strong> <mark>إِنَّ</mark> (in-ne), <mark>ثُمَّ</mark> (süm-me), <mark>عَلَّمَ</mark> (al-le-me), <mark>جَنَّةٌ</mark> (cen-ne-tün).</li><li><strong>Şedde + Esre / Ötre:</strong> <mark>رَبِّ</mark> (rab-bi), <mark>سَبِّحْ</mark> (seb-bih), <mark>يُحِبُّ</mark> (yu-hib-bü), <mark>رَبُّ</mark> (rab-bü). Şeddeli harf asla kelime başında bulunmaz.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Harflerin harekesiz okunmasını sağlayan ve önceki harfe bağlayan işarete [1] (ْ) denir (قُلْ - kul, مِنْ - min).\nCezim işareti alan bu harflere ise [2] harf adı verilir (أَنْعَمْتَ - en'amte).\nHarfin üzerine yazılan ve o harfi birincisi cezimli ikincisi harekeli olarak iki kez okutan işaret ise [3] (ّ) işaretidir (رَبِّ - rabbi).",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "cezim",
+        "hint": "Yuvarlak sükûn işareti"
+      },
+      {
+        "id": "2",
+        "targetWord": "sakin",
+        "hint": "Harekesiz duran"
+      },
+      {
+        "id": "3",
+        "targetWord": "şedde",
+        "hint": "Çift okutan işaret"
+      }
+    ],
+    "distractors": [
+      "tenvin",
+      "hareke"
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "3. Cezim ve Şedde Uygulama Çalışmaları",
-    "content": "<ul><li><strong>Harf ve Kelime Etkinlikleri:</strong> Öğrenciler hazırlanan etkinlik adımlarını takip ederek cezimli ve şeddeli harfleri seslendirirler. Öğretmen rehberliğinde yapılan tekrarlar doğru telaffuzu pekiştirir.</li><li><strong>Çalışma Yaprakları:</strong> Çalışma yapraklarında yer alan kelimeler cezim ve şedde işaretlerine dikkat edilerek okunur. Bu çalışmalar öğrencilerin okuma becerilerini hızla geliştirir.</li><li><strong>Öz Değerlendirme Süreci:</strong> Öğrenciler karekodları kullanarak öz değerlendirme formlarını doldururlar. Bu sayede kendi öğrenme durumlarını ve başarılarını denetleme fırsatı bulurlar.</li><li><strong>Telaffuz Hassasiyeti:</strong> Cezim ve şedde içeren kelimeler telaffuz edilirken harflerin mahreçlerine dikkat edilir. Yanlış okumalardan kaçınmak için öğretmen uyarıları dikkate alınmalıdır.</li></ul>"
+    "title": "3. Cezim ve Şedde Uygulamalı Kelime Karşılaştırmaları",
+    "content": "<ul><li><strong>Cezimli vs Şeddeli Farkı:</strong> <mark>عَلِمْ</mark> / <mark>عَلَمَ</mark> (aleme) ile <mark>عَلَّمَ</mark> (alleme — 'öğretti') arasındaki anlam farkını şedde belirler!</li><li><strong>Birlikte Kullanım:</strong> <mark>اَلرَّحْمٰنِ</mark> (er-rah-mâ-ni), <mark>اَلصَّمَدُ</mark> (es-sa-me-dü), <mark>سَبِّحِ</mark> / <mark>اَلْحَقُّ</mark> (el-hak-ku).</li><li><strong>Kur'an Ayeti Örneği:</strong> <mark>قُلْ أَعُوذُ بِرَبِّ النَّاسِ</mark> (Kul eûzü birabbi'n-nâs) — <mark>قُلْ</mark> cezim, <mark>بِرَبِّ</mark> ve <mark>النَّاسِ</mark> şedde içerir.</li></ul>",
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "4. Kontrol Noktası ve Değerlendirme",
-    "content": "<ul><li><strong>Doğru Yanlış Yönlendirmeleri:</strong> Kontrol noktasında yer alan ifadelerin doğru veya yanlış olma durumuna göre oklar takip edilir. Bu çalışma bilgilerin kalıcı olmasını sağlar.</li><li><strong>İşaretlerin Sınıflandırılması:</strong> Kelimelerdeki işaretlere göre cezimli olanlara C, şeddeli olanlara Ş, her ikisinin birlikte kullanıldığı durumlara ise CŞ harfleri yazılır.</li><li><strong>Cevap Anahtarı Kontrolü:</strong> Öğrenciler karekod yardımıyla kontrol noktasının cevap anahtarına ulaşabilirler. Böylece yaptıkları çalışmaları kendileri denetleme imkânı elde ederler.</li><li><strong>Kur&#x27;an Okuma Bilinci:</strong> Kur&#x27;an-ı Kerim&#x27;i kurallarına uygun ve güzel bir şekilde okumak her Müslümanın vazifesidir. Cezim ve şedde kuralları bu vazifenin doğru yerine getirilmesini sağlar.</li></ul>"
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-kwxj5NPbXtvCgdbL2JJc-13-1",
+        "question": "'اَلْحَقُّ' (el-hakku) kelimesinde hangi iki işaret birlikte bulunur?",
+        "options": [
+          "Yalnızca Ötre",
+          "Cezim (لْ) ve Şedde (قُّ)",
+          "İki Esre ve Tenvin",
+          "Yalnızca Üstün"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-kwxj5NPbXtvCgdbL2JJc-13-2",
+        "question": "Aşağıdaki kelimelerden hangisinde ŞEDDE yoktur?",
+        "options": [
+          "ثُمَّ (sümme)",
+          "رَبِّ (rabbi)",
+          "إِنَّ (inne)",
+          "قُلْ (kul)"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-kwxj5NPbXtvCgdbL2JJc-13-3",
+        "question": "'سَبِّحْ' (sebbih) kelimesinin sonunda hangi işaret vardır?",
+        "options": [
+          "Cezim (حْ)",
+          "Ötre",
+          "Şedde",
+          "Tenvin"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-kwxj5NPbXtvCgdbL2JJc-13-4",
+        "question": "Cezimli harfe tecvit ve Kur'an öğretiminde verilen diğer isim nedir?",
+        "options": [
+          "Med harfi",
+          "Kalın harf",
+          "Sakin harf",
+          "Peltek harf"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
   },
   {
     "type": "flashcard",
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Cezim",
-        "definition": "Harflerin harekesiz okunmasını sağlayan ve kendinden önceki harfe bağlayan yuvarlak ve küçük bir işarettir."
+        "term": "قُلْ / مِنْ / لَمْ (Cezim - ْ)",
+        "definition": "Kul / Min / Lem — Cezimli harf sakin harftir ve tek başına okunmaz."
       },
       {
-        "term": "Sakin Harf",
-        "definition": "Cezim işareti alan harflerin aldığı diğer bir isimdir ve harekesiz olduklarını ifade eder."
+        "term": "اَلْحَمْدُ / أَنْعَمْتَ (Cezimli Kelimeler)",
+        "definition": "El-ham-dü / En-'am-te — İkişer cezim örneği barındıran Kur'an kelimeleri."
       },
       {
-        "term": "Şedde",
-        "definition": "Ters m harfine benzeyen, harfin üzerine yazılan ve o harfin iki defa okunmasını sağlayan özel bir işarettir."
+        "term": "رَبِّ (rab-bi) — Şedde + Esre",
+        "definition": "ب harfi önce cezimli (rab), sonra esreli (bi) okunur."
       },
       {
-        "term": "Şeddeli Harf",
-        "definition": "Birincisi cezimli ikincisi kendi harekesi ile okunan ve kelime başında bulunmayan harf çeşididir."
+        "term": "إِنَّ / ثُمَّ (Şedde + Üstün)",
+        "definition": "İn-ne / Süm-me — ن ve م harfleri iki kez vurgulu seslendirilir."
       },
       {
-        "term": "Hareke",
-        "definition": "Harflerin doğru seslendirilmesini sağlayan üstün, esre ve ötre gibi sesli harf görevindeki işaretlerdir."
+        "term": "يُحِبُّ (yu-hib-bü) — Şedde + Ötre",
+        "definition": "ب harfi üzerinde şedde + ötre vardır: yu-hib-bü."
       },
       {
-        "term": "Telaffuz",
-        "definition": "Kur'an-ı Kerim harflerini, kelimelerini ve işaretlerini kurallarına uygun olarak doğru bir şekilde seslendirmektir."
+        "term": "عَلَمَ vs عَلَّمَ (Anlam Farkı)",
+        "definition": "Şeddesiz 'aleme' değil 'عَلَّمَ' (alleme = öğretti) — Şedde anlamı etkiler!"
       },
       {
-        "term": "Üstün",
-        "definition": "Harflerin üzerine konulan ve ince harfleri e-a, kalın harfleri a-ı sesleriyle okutan bir harekedir."
+        "term": "اَلرَّحْمٰنِ (Cezim + Şedde)",
+        "definition": "Er-rah-mâ-ni — ر harfi şeddeli, ح harfi cezimli okunur."
       },
       {
-        "term": "Esre",
-        "definition": "Harflerin altına konulan ve ince harfleri i, kalın harfleri ı-i sesleriyle okutan bir harekedir."
-      },
-      {
-        "term": "Ötre",
-        "definition": "Harflerin üzerine konulan ve harflere u, ü, o, ö seslerini veren bir hareke çeşididir."
-      },
-      {
-        "term": "Öz Değerlendirme",
-        "definition": "Öğrencinin Kur'an okuma çalışmalarındaki eksiklerini fark etmesi ve kendi gelişimini izlemesi sürecidir."
+        "term": "قُلْ أَعُوذُ بِرَبِّ النَّاسِ",
+        "definition": "Kul eûzü birabbi'n-nâs — İlk kelime cezimli (قُلْ), sonrakiler şeddelidir."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "correctAnswer": "CEZIM",
-        "scrambledWord": "CMEIZ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cezim\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (ْ işareti): \"CEZİM\"",
+        "scrambledWord": "ZCMİE",
+        "correctAnswer": "CEZİM"
       },
       {
-        "correctAnswer": "ESRE",
-        "scrambledWord": "ERSE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Esre\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (ّ işareti): \"ŞEDDE\"",
+        "scrambledWord": "EEŞDD",
+        "correctAnswer": "ŞEDDE"
       },
       {
-        "correctAnswer": "HAREKE",
-        "scrambledWord": "KREHAE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hareke\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (مِنْ / قُلْ): \"SAKİN HARF\"",
+        "scrambledWord": "NAİKS HFRA",
+        "correctAnswer": "SAKİN HARF"
       },
       {
-        "correctAnswer": "TELAFFUZ",
-        "scrambledWord": "ALZEFFUT",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Telaffuz\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (رَبِّ / إِنَّ): \"ŞEDDELİ\"",
+        "scrambledWord": "İDELEDŞ",
+        "correctAnswer": "ŞEDDELİ"
       },
       {
-        "correctAnswer": "ÖTRE",
-        "scrambledWord": "TÖER",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ötre\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Harekesiz hâl): \"SÜKÛN\"",
+        "scrambledWord": "NSÛKÜ",
+        "correctAnswer": "SÜKÛN"
       },
       {
-        "correctAnswer": "ÜSTÜN",
-        "scrambledWord": "ÜNTSÜ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Üstün\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Önceki harfle okuma): \"BAĞLAMA\"",
+        "scrambledWord": "AMALAĞB",
+        "correctAnswer": "BAĞLAMA"
       },
       {
-        "correctAnswer": "ŞEDDE",
-        "scrambledWord": "DŞEDE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şedde\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Şedde kuralı): \"İKİ DEFA\"",
+        "scrambledWord": "Kİİ FEDA",
+        "correctAnswer": "İKİ DEFA"
       },
       {
-        "correctAnswer": "SAKIN HARF",
-        "scrambledWord": "A NFIKHRSA",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sakin Harf\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Doğru seslendirme): \"TELÂFFUZ\"",
+        "scrambledWord": "ÂFTELFZU",
+        "correctAnswer": "TELÂFFUZ"
       }
-    ]
-  },
-  {
-    "type": "categoryTable",
-    "isPublished": true,
-    "title": "1. Cezim ve Şedde - Sınıflandırma Tablosu",
-    "tableTitle": "1. Cezim ve Şedde Kavram ve Bilgi Tablosu",
-    "description": "Kur'an harflerini doğru ve akıcı okumayı sağlayan cezim ve şedde işaretlerinin özellikleri.",
-    "categories": [
-      {
-        "name": "1. Cezim İşaretinin Tanımı ve Özellikleri",
-        "badge": "Cezim işaretinin şekli, görevi ve okunuş kura",
-        "color": "emerald",
-        "items": [
-          "Cezim İşaretinin Şekli: Cezim, harfin üstüne konulan yuvarlak ve küçük bir işarettir. Bu işaret harfin harekesiz okunmasını sağlar ve kendinden önceki harfe bağlar.",
-          "Sakin Harf Kavramı: Cezimli olan harfler için sakin harf ifadesi de kullanılır. Sakin harfler tek başına seslendirilemez ve kendinden önceki harekeli harfle birlikte okunur."
-        ]
-      },
-      {
-        "name": "2. Şedde İşaretinin Tanımı ve Özellikleri",
-        "badge": "Şedde işaretinin yapısı ve iki kez okunma kur",
-        "color": "amber",
-        "items": [
-          "Şeddenin Şekli ve Konumu: Şedde işareti ters m şekline benzer ve harflerin üzerine yazılır. Üzerinde bulunduğu harfin iki defa okunmasını sağlayan önemli bir özel işarettir.",
-          "Şeddeli Harflerin Okunuş Kuralı: Şedde bulunan bir harf okunurken iki kere seslendirilir. Bunlardan birincisi cezimli olarak kendinden önceki harfe bağlanır, ikincisi ise kendi harekesiyle okunur."
-        ]
-      },
-      {
-        "name": "3. Cezim ve Şedde Uygulama Çalışmaları",
-        "badge": "Etkinlikler, alıştırmalar ve doğru telaffuz e",
-        "color": "indigo",
-        "items": [
-          "Harf ve Kelime Etkinlikleri: Öğrenciler hazırlanan etkinlik adımlarını takip ederek cezimli ve şeddeli harfleri seslendirirler. Öğretmen rehberliğinde yapılan tekrarlar doğru telaffuzu pekiştirir.",
-          "Çalışma Yaprakları: Çalışma yapraklarında yer alan kelimeler cezim ve şedde işaretlerine dikkat edilerek okunur. Bu çalışmalar öğrencilerin okuma becerilerini hızla geliştirir."
-        ]
-      }
-    ]
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Şedde harfin iki defa okunmasını sağlar",
-    "scrambledSentence": "okunmasını Şedde sağlar defa harfin iki"
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "Şedde işareti ters m harfine benzer",
-    "scrambledSentence": "Şedde ters harfine benzer işareti m"
-  },
-  {
-    "type": "trueFalseList",
-    "isPublished": true,
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
-    "questions": [
-      {
-        "statement": "Cezim, harfin üstüne konulan yuvarlak ve küçük bir işarettir.",
-        "isTrue": true
-      },
-      {
-        "statement": "Sakin harf tek başına seslendirilebilir.",
-        "isTrue": false
-      },
-      {
-        "statement": "Şedde, üzerine konduğu harfin iki kez okunmasını sağlar.",
-        "isTrue": true
-      },
-      {
-        "statement": "Şeddeli harfler kelimenin başında da bulunabilir.",
-        "isTrue": false
-      }
-    ]
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 1",
-    "question": "Cezim işareti harfin neresine yazılır?",
-    "options": [
-      "Üstüne",
-      "Altına",
-      "Sağına",
-      "Soluna"
     ],
-    "correctAnswer": "Üstüne"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 2",
-    "question": "Aşağıdaki işaretlerden hangisi harfin iki defa okunmasını sağlar?",
-    "options": [
-      "Cezim",
-      "Şedde",
-      "Üstün",
-      "Esre"
-    ],
-    "correctAnswer": "Şedde"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 3",
-    "question": "Şedde işareti hangi harfe benzer?",
-    "options": [
-      "Büyük m harfine",
-      "Ters m harfine",
-      "Vav harfine",
-      "Elif harfine"
-    ],
-    "correctAnswer": "Ters m harfine"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Cezim işareti alan harflere ___ harf denir.",
-    "options": [
-      "sakin",
-      "harekeli",
-      "şeddeli",
-      "uzatma"
-    ],
-    "correctAnswer": "sakin"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Ters m harfine benzeyen işaret ___ işaretidir.",
-    "options": [
-      "cezim",
-      "şedde",
-      "tenvin",
-      "med"
-    ],
-    "correctAnswer": "şedde"
+    "isPublished": true
   },
   {
     "type": "notebookNote",
-    "isPublished": true,
     "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
-    "noteTitle": "1. Cezim ve Şedde - Önemli Ders Notları & Anahtar Kavramlar",
-    "suggestedMinutes": 6,
+    "noteTitle": "1. Cezim ve Şedde - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "[BAŞLIK] CEZIM İŞARETI NOTLARI",
-      "1. Cezim harfin üstüne konulan yuvarlak ve küçük bir işarettir.",
-      "2. Cezimli harfler sakin harf olarak da ifade edilir ve harekesiz okunur.",
-      "3. Cezimli harf tek başına okunmaz, kendinden önceki harfe bağlanır.",
-      "[BAŞLIK] ŞEDDE İŞARETI NOTLARI",
-      "4. Şedde işareti ters m harfine benzer ve harfin üzerine yazılır.",
-      "5. Şeddeli harf iki defa okunur; birincisi cezimli, ikincisi kendi harekesi iledir.",
-      "6. Şeddeli harfler kelimenin başında asla bulunmaz.",
-      "[BAŞLIK] OKUMA VE UYGULAMA NOTLARI",
-      "7. Kur'an harflerini kurallarına uygun okumak doğru telaffuz için çok önemlidir.",
-      "8. Cezim ve şedde kurallarına dikkat etmek Kur'an okumayı akıcı hale getirir."
+      "Cezim (ْ) harfin harekesiz okunmasını sağlar; önceki harfle birleşir: مِنْ (min), قُلْ (kul), اَلْحَمْدُ (el-hamdü).",
+      "Cezimli harfe 'sakin harf' denir.",
+      "Şedde (ّ) harfi iki kez okutur (1. cezimli + 2. harekeli): رَبِّ (rabbi), إِنَّ (inne), يُحِبُّ (yuhibbü).",
+      "Şedde asla kelime başında bulunmaz; ortada veya sonda bulunur."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Cezim",
-        "definition": "Harflerin harekesiz okunmasını sağlayan ve kendinden önceki harfe bağlayan yuvarlak ve küçük bir işarettir."
+        "concept": "Cezim (سُكُون / ْ)",
+        "definition": "Harfin üzerine konan küçük daire; harfi harekesiz bırakır: مِنْ (min), قُلْ (kul), أَنْ (en)."
       },
       {
         "concept": "Sakin Harf",
-        "definition": "Cezim işareti alan harflerin aldığı diğer bir isimdir ve harekesiz olduklarını ifade eder."
+        "definition": "Cezim işareti taşıyan harftir; önceki harekeli harfe bağlanarak okunur: يَدْخُلُ (yed-hu-lü)."
       },
       {
-        "concept": "Şedde",
-        "definition": "Ters m harfine benzeyen, harfin üzerine yazılan ve o harfin iki defa okunmasını sağlayan özel bir işarettir."
+        "concept": "Şedde (شَدَّة / ّ)",
+        "definition": "Ters 'w/m' şeklindeki işarettir; harfi bir cezimli + bir harekeli okutur: رَبِّ = رَبْ + بِ (rab-bi)."
       },
       {
-        "concept": "Şeddeli Harf",
-        "definition": "Birincisi cezimli ikincisi kendi harekesi ile okunan ve kelime başında bulunmayan harf çeşididir."
+        "concept": "Şedde + Üstün (َّ)",
+        "definition": "İkinci harf üstün okunur: إِنَّ (in-ne), ثُمَّ (süm-me), عَلَّمَ (alleme)."
       },
       {
-        "concept": "Hareke",
-        "definition": "Harflerin doğru seslendirilmesini sağlayan üstün, esre ve ötre gibi sesli harf görevindeki işaretlerdir."
+        "concept": "Şedde + Esre (ِّ)",
+        "definition": "İkinci harf esre okunur: رَبِّ (rab-bi), يُسَبِّحُ (yüsebbihu), بِحَقِّ (bihakki)."
       },
       {
-        "concept": "Telaffuz",
-        "definition": "Kur'an-ı Kerim harflerini, kelimelerini ve işaretlerini kurallarına uygun olarak doğru bir şekilde seslendirmektir."
+        "concept": "Şedde + Ötre (ُّ)",
+        "definition": "İkinci harf ötre okunur: يَمُدُّ (yemüddü), يُحِبُّ (yuhibbü), حَقٌّ (hakkun)."
       },
       {
-        "concept": "Üstün",
-        "definition": "Harflerin üzerine konulan ve ince harfleri e-a, kalın harfleri a-ı sesleriyle okutan bir harekedir."
+        "concept": "Cezim + Şedde Birlikte",
+        "definition": "Örnek: اَلرَّحْمٰنِ (er-rahmâni) — ر şeddeli, ح cezimli; اَلْحَقُّ (el-hakku) — ل cezimli, ق şeddelidir."
       },
       {
-        "concept": "Esre",
-        "definition": "Harflerin altına konulan ve ince harfleri i, kalın harfleri ı-i sesleriyle okutan bir harekedir."
-      },
-      {
-        "concept": "Ötre",
-        "definition": "Harflerin üzerine konulan ve harflere u, ü, o, ö seslerini veren bir hareke çeşididir."
-      },
-      {
-        "concept": "Öz Değerlendirme",
-        "definition": "Öğrencinin Kur'an okuma çalışmalarındaki eksiklerini fark etmesi ve kendi gelişimini izlemesi sürecidir."
+        "concept": "Kalkale Hatırlatması",
+        "definition": "ق ط ب ج د harfleri cezimli iken vurgulu seslendirilir: قُلْ أَعُوذُ, يَدْخُلُونَ, أَحَدْ."
       }
-    ]
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "💡 Anahtar Çıkarımlar & İpuçları",
-    "content": "<ul><li><strong>Cezim ve Şedde Farkı:</strong> Cezim harfi sadece bir kez ve hareketsiz okuturken, şedde harfi biri cezimli diğeri harekeli olmak üzere iki kez okutur.</li><li><strong>Kelime Başı Durumu:</strong> Cezimli harfler kelime başında yer alabilirken, şeddeli harfler kelimenin başında kesinlikle bulunmaz.</li><li><strong>Hareke Birlikteliği:</strong> Şeddeli harfler üzerinde mutlaka üstün, esre veya ötre harekesinden biri de bulunur.</li><li><strong>Sakin Harf Tanımı:</strong> Cezim işareti alan harfler sakin harf olarak adlandırılır ve tek başına seslendirilemez.</li></ul>"
+    "type": "categoryTable",
+    "title": "📊 Cezim ve Şedde - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "Cezim (ْ) ve Şedde (ّ) — Kurallar ve Arapça Örnekler",
+    "description": "Sakin ve şeddeli harflerin Kur'an kelimelerindeki uygulamaları:",
+    "categories": [
+      {
+        "name": "Cezim (ْ) Örnekleri",
+        "badge": "Sakin Harf",
+        "color": "emerald",
+        "items": [
+          "İki harfli: مِنْ (min) • قُلْ (kul) • لَمْ (lem)",
+          "Çok harfli: اَلْحَمْدُ (el-hamdü) • نَعْبُدُ (na'büdü)",
+          "İki cezimli: أَنْعَمْتَ (en'amte) • يَلْعَبُونَ (yel'abûne)"
+        ]
+      },
+      {
+        "name": "Şedde (ّ) Örnekleri",
+        "badge": "Çift Okuma",
+        "color": "amber",
+        "items": [
+          "Üstünlü: إِنَّ (inne) • ثُمَّ (sümme) • عَلَّمَ (alleme)",
+          "Esreli: رَبِّ (rabbi) • سَبِّحِ (sebbihi)",
+          "Ötreli: يُحِبُّ (yuhibbü) • يَمُدُّ (yemüddü)"
+        ]
+      },
+      {
+        "name": "Birlikte Kullanım",
+        "badge": "Cezim + Şedde",
+        "color": "indigo",
+        "items": [
+          "اَلرَّحْمٰنِ (er-rahmâni)",
+          "اَلْحَقُّ (el-hakku)",
+          "قُلْ أَعُوذُ بِرَبِّ النَّاسِ (Kul eûzü birabbi'n-nâs)"
+        ]
+      }
+    ],
+    "isPublished": true
   },
   {
-    "type": "activityLink",
-    "isPublished": true,
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "unitId": "73oOBDP62qsU6MpsgZEv",
-    "topicId": "kwxj5NPbXtvCgdbL2JJc"
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Cezim işareti bulunan sakin harf kendinden önceki harekeli harfle birlikte okunur.",
+    "scrambledSentence": "harfle birlikte okunur. bulunan önceki harekeli işareti harf sakin kendinden Cezim",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Şeddeli harf birincisi cezimli ikincisi ise kendi harekesiyle iki kez okunur.",
+    "scrambledSentence": "iki birincisi ikincisi Şeddeli cezimli harf kendi kez ise okunur. harekesiyle",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Kur'an kelimelerinde şedde hiçbir zaman kelimenin en başında yer almaz.",
+    "scrambledSentence": "kelimenin en başında zaman yer Kur'an hiçbir almaz. şedde kelimelerinde",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "رَبِّ (rabbi) kelimesi okunurken ب harfi önce cezimli, sonra esreli olarak iki kez seslendirilir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Cezimli olan sakin harfler tek başlarına sesli şekilde okunabilirler.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "قُلْ (kul) ve نَعْبُدُ (na'büdü) kelimelerinde cezim (ْ) işareti yer almaktadır.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdaki Arapça kelimelerden hangisinin okunuşu 'sümme'dir?",
+    "options": [
+      "مِنْ",
+      "ثُمَّ",
+      "قُلْ",
+      "رَبِّ"
+    ],
+    "correctAnswer": "ثُمَّ",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "'اَلْحَمْدُ' (el-hamdü) kelimesinde kaç adet cezimli (sakin) harf vardır?",
+    "options": [
+      "Hiç yoktur",
+      "1 adet",
+      "2 adet (لْ ve مْ)",
+      "4 adet"
+    ],
+    "correctAnswer": "2 adet (لْ ve مْ)",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "'يُحِبُّ' (yuhibbü) kelimesindeki şeddeli ب harfinin ikinci okunuşundaki harekesi nedir?",
+    "options": [
+      "Üstün (َ)",
+      "Esre (ِ)",
+      "Ötre (ُ)",
+      "Cezim (ْ)"
+    ],
+    "correctAnswer": "Ötre (ُ)",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "مِنْ (min) ve قُلْ (kul) kelimelerindeki harekesiz harflere ___ harf denir.",
+    "options": [
+      "sakin",
+      "şeddeli",
+      "peltek",
+      "kalın"
+    ],
+    "correctAnswer": "sakin",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "إِنَّ (inne) kelimesinde ن harfini iki defa okutan işarete ___ denir.",
+    "options": [
+      "şedde",
+      "cezim",
+      "tenvin",
+      "üstün"
+    ],
+    "correctAnswer": "şedde",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "اَلرَّحْمٰنِ (er-rahmâni) kelimesinde ر üzerinde şedde, ح üzerinde ise ___ (ْ) vardır.",
+    "options": [
+      "cezim",
+      "tenvin",
+      "esre",
+      "ötre"
+    ],
+    "correctAnswer": "cezim",
+    "isPublished": true
   }
 ]

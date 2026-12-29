@@ -3,17 +3,17 @@
     "type": "hookQuestion",
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "Kur'an harflerinin sesli olarak okunmasını sağlayan gizli kahramanların ne olduğunu hiç merak ettiniz mi?",
-    "thoughtStarter": "Harflerin üzerine veya altına konulan küçük çizgilerin okumamızı nasıl değiştirdiğini birlikte keşfedelim.",
+    "question": "Aynı ثلاث (s-m-a) gibi harf dizilerinin altına, üstüne gelen küçük çizgilerle كَتَبَ (ketebe) veya كُتِبَ (kütibe) şeklinde nasıl bambaşka sesler aldığını fark ettiniz mi?",
+    "thoughtStarter": "Üstün (َ), Esre (ِ) ve Ötre (ُ) harekelerinin ince ve kalın harfler üzerindeki seslerini Arapça örnek kelimelerle pekiştirelim.",
     "isPublished": true
   },
   {
     "type": "objectiveList",
     "title": "🎯 Öğrenme Hedefleri",
     "items": [
-      "Harekelerin tanımını ve Kur'an okumadaki işlevini kavrayabileceksiniz.",
-      "Üstün, esre ve ötre hareketlerinin harfleri nasıl okuttuğunu açıklayabileceksiniz.",
-      "Farklı harekeli kelimeleri telaffuz kurallarına uygun olarak seslendirebileceksiniz."
+      "Harekenin (اَلْحَرَكَةُ) tanımını ve Arapça kelimeleri seslendirmedeki işlevini kavrayabileceksiniz.",
+      "Üstün (َ), esre (ِ) ve ötre (ُ) harekelerinin yerini ve ince/kalın harflerde verdiği sesleri ayırt edebileceksiniz.",
+      "Üç harekeyi içeren Kur'an kelimelerini (كَتَبَ - ضَرَبَ - سَمِعَ - حُسِنَ - قُرِئَ) mahreç kurallarıyla okuyabileceksiniz."
     ],
     "isPublished": true
   },
@@ -22,36 +22,36 @@
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Hareke",
-        "definition": ""
+        "concept": "Hareke (اَلْحَرَكَةُ)",
+        "definition": "Sessiz harflerin sesli okunmasını sağlayan 3 temel işarettir: Üstün (َ), Esre (ِ), Ötre (ُ)."
       },
       {
-        "concept": "Üstün",
-        "definition": ""
+        "concept": "Üstün (فَتْحَة / َ)",
+        "definition": "Harfin üzerine yazılır; ince harfi 'e' (كَتَبَ - ketebe), kalın harfi 'a' (ضَرَبَ - darabe) okutur."
       },
       {
-        "concept": "Esre",
-        "definition": ""
+        "concept": "Esre (كَسْرَة / ِ)",
+        "definition": "Harfin altına yazılır; ince harfi 'i' (سَمِعَ - semi'a), kalın harfi 'ı/i' arası (خَشِيَ - haşiye) okutur."
       },
       {
-        "concept": "Ötre",
-        "definition": ""
+        "concept": "Ötre (ضَمَّة / ُ)",
+        "definition": "Harfin üzerine yazılır; ince harfi 'ü' (كُتِبَ - kütibe), kalın harfi 'u' (خُلِقَ - hulika) okutur."
       },
       {
-        "concept": "Peltek Harf",
-        "definition": ""
+        "concept": "İnce Harf + Hareke",
+        "definition": "بَ بِ بُ (be bi bü) • تَ تِ تُ (te ti tü) • كَ كِ كُ (ke ki kü)."
       },
       {
-        "concept": "Telaffuz",
-        "definition": ""
+        "concept": "Kalın Harf + Hareke",
+        "definition": "قَ قِ قُ (ka kı ku) • صَ صِ صُ (sa sı su) • طَ طِ طُ (ta tı tu)."
       },
       {
-        "concept": "Kalın Harf",
-        "definition": ""
+        "concept": "Peltek Harf + Hareke",
+        "definition": "ثَ ثِ ثُ (se si sü) • ذَ ذِ ذُ (ze zi zü) • ظَ ظِ ظُ (za zı zu)."
       },
       {
-        "concept": "İnce Harf",
-        "definition": ""
+        "concept": "Karışık Hareke Örneği",
+        "definition": "قُرِئَ (kuri'e: ötre+esre+üstün) • رُزِقَ (ruzika) • نَصَرَ (nesara)."
       }
     ],
     "isPublished": true
@@ -69,8 +69,8 @@
   {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
-    "correctSentence": "Harekeler Kur'an harflerini doğru ve akıcı okumamızı sağlayan önemli işaretlerdir.",
-    "scrambledSentence": "Kur'an harflerini doğru sağlayan işaretlerdir. ve akıcı Harekeler okumamızı önemli",
+    "correctSentence": "Harekeler Kur'an harflerini ince ve kalın ses uyumuna göre doğru telaffuz etmemizi sağlar.",
+    "scrambledSentence": "telaffuz ses harflerini Harekeler etmemizi sağlar. doğru ince ve kalın Kur'an göre uyumuna",
     "isPublished": true
   },
   {
@@ -80,163 +80,163 @@
     "items": [
       {
         "number": 1,
-        "title": "Üstün Hareketi ve Özellikleri"
+        "title": "1. Üstün (فَتْحَة / َ) Harekesi ve Örnek Kelimeler"
       },
       {
         "number": 2,
-        "title": "Esre Hareketi ve Özellikleri"
+        "title": "2. Esre (كَسْرَة / ِ) Harekesi ve Örnek Kelimeler"
       },
       {
         "number": 3,
-        "title": "Ötre Hareketi ve Özellikleri"
+        "title": "3. Ötre (ضَمَّة / ُ) Harekesi ve Örnek Kelimeler"
       }
     ],
     "isPublished": true
   },
   {
     "type": "content",
-    "title": "Üstün Hareketi ve Özellikleri",
-    "content": "<ul><li>Harflerin <mark>üzerinde</mark> bulunan yatık bir çizgi şeklindedir.</li><li>İnce harfleri 'e', kalın harfleri ise 'a' sesi ile okutur.</li><li>Örnek olarak <mark>كَتَبَ</mark> kelimesi üç üstün harekesiyle okunur.</li></ul>",
+    "title": "1. Üstün (فَتْحَة / َ) Harekesi ve Örnek Kelimeler",
+    "content": "<ul><li>Harfin <strong>üzerine</strong> konulan yatık çizgidir. İnce harflere <mark>'e'</mark>, kalın harflere <mark>'a'</mark> sesi verir.</li><li><strong>İnce Harf Örnekleri:</strong> <mark>كَتَبَ</mark> (ketebe), <mark>ذَهَبَ</mark> (zehebe), <mark>دَرَسَ</mark> (derese), <mark>فَتَحَ</mark> (feteha).</li><li><strong>Kalın ve Karışık Örnekler:</strong> <mark>ضَرَبَ</mark> (darabe), <mark>خَلَقَ</mark> (halaka), <mark>صَبَرَ</mark> (sabera — س değil ص kalın 'sa', ب ince 'be', ر üstünlü 'ra').</li></ul>",
     "isPublished": true
   },
   {
     "type": "miniGame",
     "title": "🎮 Değerlendirme & Test Oyunu",
-    "gameTemplate": "penalti",
+    "gameTemplate": "kutuyu-ac",
     "timeLimit": 30,
     "questions": [
       {
-        "id": "gen-q-mPXB7O3EmMECtMAEp13Z-10-1",
-        "question": "Üstün harekesi hangi konumda bulunur ve ince harfleri hangi sesle okutur?",
+        "id": "gen-q-mPXB7O3EmMECtMAEp13Z-9-1",
+        "question": "Üstün (َ) harekesi harfin neresinde yer alır ve ince/kalın harfleri nasıl okutur?",
         "options": [
-          "Harfin altındadır, 'i' sesi verir",
-          "Harfin üstündedir, 'u' sesi verir",
-          "Harfin üstündedir, 'e' sesi verir",
-          "Harfin altındadır, 'a' sesi verir"
+          "Üstünde; inceye 'ü', kalına 'u'",
+          "Altında; ses vermez",
+          "Üstünde; inceye 'e', kalına 'a'",
+          "Altında; inceye 'i', kalına 'ı'"
         ],
         "correctAnswerIndex": 2
       },
       {
-        "id": "gen-q-mPXB7O3EmMECtMAEp13Z-10-2",
-        "question": "Esre hareketi harflerin neresine konulur?",
+        "id": "gen-q-mPXB7O3EmMECtMAEp13Z-9-2",
+        "question": "'سَمِعَ' (semi'a) kelimesinde esre (ِ) harekesi hangi harfin altındadır?",
         "options": [
-          "Harfin üstüne",
-          "Harfin sağ üst köşesine",
-          "Harfin arasına",
-          "Harfin altına"
+          "ع (Ayn)",
+          "Hiçbirinde",
+          "س (Sin)",
+          "م (Mim)"
         ],
         "correctAnswerIndex": 3
       },
       {
-        "id": "gen-q-mPXB7O3EmMECtMAEp13Z-10-3",
-        "question": "Ötre hareketi hangi şekle benzetilmektedir?",
+        "id": "gen-q-mPXB7O3EmMECtMAEp13Z-9-3",
+        "question": "'ضَرَبَ' (darabe) kelimesinin doğru okunuşu aşağıdakilerden hangisidir?",
         "options": [
-          "Küçük bir vav harfine",
-          "Yatık düz bir çizgiye",
-          "Nokta işaretine",
-          "İki küçük noktaya"
+          "derabe",
+          "derebe",
+          "darabe",
+          "duribe"
         ],
-        "correctAnswerIndex": 0
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-mPXB7O3EmMECtMAEp13Z-9-4",
+        "question": "Aşağıdaki kelimelerden hangisinde hem ötre (ُ), hem esre (ِ), hem üstün (َ) birlikte yer alır?",
+        "options": [
+          "كَتَبَ",
+          "ذَهَبَ",
+          "دَرَسَ",
+          "قُرِئَ"
+        ],
+        "correctAnswerIndex": 3
       }
     ]
   },
   {
     "type": "content",
-    "title": "Esre Hareketi ve Özellikleri",
-    "content": "<ul><li>Harflerin <mark>altında</mark> yer alan yatık bir çizgi işaretidir.</li><li>İnce harfleri 'i' sesiyle, kalın harfleri ise 'ı-i' arası okutur.</li><li>Örnek olarak <mark>حَفِظَ</mark> kelimesi esre ile zenginleşen sesler içerir.</li></ul>",
+    "title": "2. Esre (كَسْرَة / ِ) Harekesi ve Örnek Kelimeler",
+    "content": "<ul><li>Harfin <strong>altına</strong> konulan yatık çizgidir. İnce harfleri <mark>'i'</mark>, kalın harfleri kalınlığa uygun <mark>'ı/i'</mark> sesiyle okutur.</li><li><strong>Kelime Örnekleri:</strong> <mark>سَمِعَ</mark> (semi'a), <mark>عَلِمَ</mark> (alime), <mark>شَرِبَ</mark> (şeribe), <mark>رَحِمَ</mark> (rahime), <mark>حَفِظَ</mark> (hafiza).</li><li>İnce harflerin esresinde sesi 'i'den 'e'ye kaçırmamak, net bir 'i' okumak önemlidir: <mark>بِسْمِ</mark> (bismi).</li></ul>",
     "isPublished": true
   },
   {
     "type": "clozeParagraph",
     "title": "🧩 Paragraf Boşluk Doldurma",
     "description": "Boşluklara uygun kavramları yerleştiriniz:",
-    "paragraphWithBlanks": "Kur'an harflerinin sesli okunmasını sağlayan işaretlerin genel adina [1] denir.\nHarfin üstünde bulunan ve kalın harfleri 'a' sesiyle okutan işarete [2] adı verilir.\nHarfin altında bulunan yatık çizgi şeklindeki hareke ise [3] olarak adlandırılır.",
+    "paragraphWithBlanks": "Kur'an harflerinin üzerine konulan [1] (َ) harekesi ince harfleri 'e', kalın harfleri 'a' sesiyle okutur (كَتَبَ / ضَرَبَ).\nHarfin altına yazılan [2] (ِ) harekesi ince harflere net bir 'i' sesi verir (سَمِعَ / عَلِمَ).\nDudakları öne doğru toplayarak inceye 'ü', kalına 'u' sesi veren hareke ise [3] (ُ) işaretidir (كُتِبَ / خُلِقَ).",
     "blanks": [
       {
         "id": "1",
-        "targetWord": "hareke",
-        "hint": "Seslendirme işaretlerinin genel adı"
+        "targetWord": "üstün",
+        "hint": "Harfin üstündeki eğik çizgi"
       },
       {
         "id": "2",
-        "targetWord": "üstün",
-        "hint": "Harfin üstüne konulan yatık çizgi"
+        "targetWord": "esre",
+        "hint": "Harfin altındaki çizgi"
       },
       {
         "id": "3",
-        "targetWord": "esre",
-        "hint": "Harfin altına konulan yatık çizgi"
+        "targetWord": "ötre",
+        "hint": "Küçük vav benzeri işaret"
       }
     ],
     "distractors": [
-      "ötre",
-      "peltek"
+      "cezim",
+      "tenvin"
     ]
   },
   {
     "type": "content",
-    "title": "Ötre Hareketi ve Özellikleri",
-    "content": "<ul><li>Harfin üzerinde bulunan ve <mark>küçük vav</mark> harfine benzeyen işarettir.</li><li>İnce harfleri 'u-ü' arası, kalın harfleri 'u' sesiyle okutur.</li><li>Örnek olarak <mark>كُتِبَ</mark> kelimesi ötreli harfle başlar.</li></ul>",
+    "title": "3. Ötre (ضَمَّة / ُ) Harekesi ve Örnek Kelimeler",
+    "content": "<ul><li>Harfin <strong>üzerine</strong> konulan küçük vav benzeri işarettir. İnce harfleri <mark>'ü'</mark>, kalın harfleri <mark>'u'</mark> sesiyle okutur.</li><li><strong>Kelime Örnekleri:</strong> <mark>كُتِبَ</mark> (kütibe), <mark>حُسِنَ</mark> (hüsine), <mark>خُلِقَ</mark> (hulika), <mark>قُرِئَ</mark> (kuri'e), <mark>رُسُلُ</mark> (rusülü).</li><li>Ötre okurken dudaklar öne doğru hafifçe toplanarak yuvarlanır: <mark>قُلْ</mark> / <mark>هُوَ</mark> (hüve).</li></ul>",
     "isPublished": true
   },
   {
     "type": "miniGame",
     "title": "🎮 Değerlendirme & Test Oyunu",
-    "gameTemplate": "penalti",
+    "gameTemplate": "yarisma",
     "timeLimit": 30,
     "questions": [
       {
-        "id": "gen-q-mPXB7O3EmMECtMAEp13Z-14-1",
-        "question": "Aşağıdakilerden hangisi harekelerden biri değildir?",
+        "id": "gen-q-mPXB7O3EmMECtMAEp13Z-13-1",
+        "question": "'كُتِبَ' (kütibe) kelimesinin ilk harfindeki ك (Kef) ince olduğu için üzerindeki ötre nasıl okunur?",
         "options": [
-          "Üstün",
-          "Esre",
-          "Cezzm",
-          "Ötre"
-        ],
-        "correctAnswerIndex": 2
-      },
-      {
-        "id": "gen-q-mPXB7O3EmMECtMAEp13Z-14-2",
-        "question": "İnce harfleri 'u-ü' arası bir sesle okutan hareke hangisidir?",
-        "options": [
-          "Üstün",
-          "Esre",
-          "Med",
-          "Ötre"
+          "'ku' (kalın u)",
+          "'ke' (ince e)",
+          "'ki' (ince i)",
+          "'kü' (ince ü)"
         ],
         "correctAnswerIndex": 3
       },
       {
-        "id": "gen-q-mPXB7O3EmMECtMAEp13Z-14-3",
-        "question": "حَفِظَ kelimesinde hangi hareke türleri birlikte kullanılmıştır?",
+        "id": "gen-q-mPXB7O3EmMECtMAEp13Z-13-2",
+        "question": "'خُلِقَ' (hulika) kelimesinde hangi harfler kalın okunur?",
         "options": [
-          "Üstün ve Esre",
-          "Sadece Ötre",
-          "Sadece Üstün",
-          "Esre ve Ötre"
+          "Yalnızca خ",
+          "Yalnızca ل",
+          "خ ve ق (ikisi de kalın)",
+          "Hiçbiri"
         ],
-        "correctAnswerIndex": 0
+        "correctAnswerIndex": 2
       },
       {
-        "id": "gen-q-mPXB7O3EmMECtMAEp13Z-14-4",
-        "question": "كُتِبَ kelimesinde ilk harf hangi harekeyi almıştır?",
+        "id": "gen-q-mPXB7O3EmMECtMAEp13Z-13-3",
+        "question": "Aşağıdaki kelimelerden hangisinin okunuşu 'şeribe'dir?",
         "options": [
-          "Üstün",
-          "Ötre",
-          "Esre",
-          "Cezm"
+          "فَتَحَ",
+          "سَمِعَ",
+          "كَتَبَ",
+          "شَرِبَ"
         ],
-        "correctAnswerIndex": 1
+        "correctAnswerIndex": 3
       },
       {
-        "id": "gen-q-mPXB7O3EmMECtMAEp13Z-14-5",
-        "question": "Kalın harfler üstün harekesi aldığında hangi sesle okunur?",
+        "id": "gen-q-mPXB7O3EmMECtMAEp13Z-13-4",
+        "question": "Harflerin altına konulan tek çizgili hareke hangisidir?",
         "options": [
-          "'e' sesiyle",
-          "'i' sesiyle",
-          "'a' sesiyle",
-          "'u' sesiyle"
+          "Ötre (ُ)",
+          "Cezim (ْ)",
+          "Esre (ِ)",
+          "Üstün (َ)"
         ],
         "correctAnswerIndex": 2
       }
@@ -247,128 +247,129 @@
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Hareke",
-        "definition": "Kur'an harflerinin sesli olarak okunmasını sağlayan işaretlerin genel adıdır."
+        "term": "كَتَبَ (ketebe) — Üstün (َ)",
+        "definition": "Üçü de ince ve üstünlü harf: كَ (ke) + تَ (te) + بَ (be)."
       },
       {
-        "term": "Üstün",
-        "definition": "Harfin üzerine konulan yatık çizgidir; ince harfleri 'e', kalın harfleri 'a' sesiyle okutur."
+        "term": "ضَرَبَ (darabe) — Kalın Üstün",
+        "definition": "Kalın ضَ (da) + kalın رَ (ra) + ince بَ (be) = darabe."
       },
       {
-        "term": "Esre",
-        "definition": "Harfin altına konulan yatık çizgidir; ince harfleri 'i', kalın harfleri ise 'ı-i' arası bir sesle okutur."
+        "term": "سَمِعَ (semi'a) — Esre (ِ)",
+        "definition": "سَ (se) + مِ (mi) + عَ ('a) — İkinci harfte esre bulunur."
       },
       {
-        "term": "Ötre",
-        "definition": "Harfin üzerine konulan ve küçük bir vav harfine benzeyen, ince harfleri 'u-ü', kalın harfleri 'u' sesiyle okutan işarettir."
+        "term": "شَرِبَ (şeribe) — Esre (ِ)",
+        "definition": "شَ (şe) + رِ (ri — esreli ra incedir!) + بَ (be)."
       },
       {
-        "term": "Peltek Harf",
-        "definition": "Dil ucunun ön dişlerin arasına hafifçe sıkıştırılmasıyla çıkarılan özel sesli harflerdir."
+        "term": "كُتِبَ (kütibe) — Ötre (ُ)",
+        "definition": "كُ (kü) + تِ (ti) + بَ (be) — Üç hareke de tek kelimede!"
       },
       {
-        "term": "Telaffuz",
-        "definition": "Harf ve kelimelerin ses özelliklerine dikkat edilerek doğru bir şekilde ağızdan çıkarılmasıdır."
+        "term": "خُلِقَ (hulika) — Kalın Ötre",
+        "definition": "Kalın خُ (hu) + ince لِ (li) + kalın قَ (ka)."
       },
       {
-        "term": "Kalın Harf",
-        "definition": "Okunurken sesin ağızda dolgunlaştığı ve kalın bir tını kazandığı Kur'an harfleridir."
+        "term": "قُرِئَ (kuri'e) — Üç Hareke",
+        "definition": "قُ (ku) + رِ (ri) + ئَ (e) — Ötre, esre ve üstün bir arada."
       },
       {
-        "term": "İnce Harf",
-        "definition": "Okunurken sesin ince ve yumuşak bir biçimde çıktığı Kur'an harfleridir."
+        "term": "حَفِظَ (hafiza) — Peltek + Esre",
+        "definition": "حَ (ha) + فِ (fi) + ظَ (za) — İnce ve kalın-peltek harf uyumu."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hareke\"",
-        "scrambledWord": "HEKERA",
-        "correctAnswer": "Hareke"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (َ ِ ُ işaretleri): \"HAREKE\"",
+        "scrambledWord": "ERAHKE",
+        "correctAnswer": "HAREKE"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Üstün\"",
-        "scrambledWord": "ÜSTNÜ",
-        "correctAnswer": "Üstün"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (كَتَبَ / ضَرَبَ): \"ÜSTÜN\"",
+        "scrambledWord": "ÜSNÜT",
+        "correctAnswer": "ÜSTÜN"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Esre\"",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (سَمِعَ / عَلِمَ): \"ESRE\"",
         "scrambledWord": "EERS",
-        "correctAnswer": "Esre"
+        "correctAnswer": "ESRE"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ötre\"",
-        "scrambledWord": "TÖER",
-        "correctAnswer": "Ötre"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (كُتِبَ / خُلِقَ): \"ÖTRE\"",
+        "scrambledWord": "ERTÖ",
+        "correctAnswer": "ÖTRE"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Peltek Harf\"",
-        "scrambledWord": "PKEELT ARFH",
-        "correctAnswer": "Peltek Harf"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Doğru seslendirme): \"TELAFFUZ\"",
+        "scrambledWord": "ZFELTAFU",
+        "correctAnswer": "TELAFFUZ"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Telaffuz\"",
-        "scrambledWord": "FAUZLFET",
-        "correctAnswer": "Telaffuz"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (e - i - ü): \"İNCE SES\"",
+        "scrambledWord": "CNİE ESS",
+        "correctAnswer": "İNCE SES"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kalın Harf\"",
-        "scrambledWord": "ALNKI AHFR",
-        "correctAnswer": "Kalın Harf"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (a - ı - u): \"KALIN SES\"",
+        "scrambledWord": "NIAKL ESS",
+        "correctAnswer": "KALIN SES"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İnce Harf\"",
-        "scrambledWord": "NİEC ARFH",
-        "correctAnswer": "İnce Harf"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (قُرِئَ örneği): \"KURA\"",
+        "scrambledWord": "AKUR",
+        "correctAnswer": "KURA"
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "notebookNote",
     "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
-    "noteTitle": "4. Harfleri Harekelerle Telaffuz Etme - Önemli Ders Notları & Anahtar Kavramlar",
+    "noteTitle": "4. Harfleri Harekelerle Telaffuz Etme - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "Hareke, harflerin sesli okunmasını sağlayan üstün, esre ve ötre işaretleridir.",
-      "Üstün harfin üstüne konulur ve ince harfleri 'e', kalın harfleri 'a' okutur.",
-      "Esre harfin altına konulur ve ince harfleri 'i', kalın harfleri 'ı-i' okutur.",
-      "Ötre harfin üstüne konulur, küçük vav şeklindedir ve 'u-ü' sesi verir.",
-      "Harekeleri doğru telaffuz etmek Kur'an'ı usulüne uygun okumak için çok önemlidir."
+      "Hareke (َ ِ ُ) sessiz harflerin sesli okunmasını sağlar.",
+      "Üstün (َ) harfin üstünde yer alır: inceye 'e' (كَتَبَ ketebe), kalına 'a' (ضَرَبَ darabe) sesi verir.",
+      "Esre (ِ) harfin altında yer alır: inceye 'i' (سَمِعَ semi'a), kalına 'ı/i' sesi verir.",
+      "Ötre (ُ) harfin üstünde yer alır: inceye 'ü' (كُتِبَ kütibe), kalına 'u' (خُلِقَ hulika) sesi verir."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Hareke",
-        "definition": "Kur'an harflerinin sesli olarak okunmasını sağlayan işaretlerin genel adıdır."
+        "concept": "Hareke (اَلْحَرَكَةُ)",
+        "definition": "Sessiz harflerin sesli okunmasını sağlayan 3 temel işarettir: Üstün (َ), Esre (ِ), Ötre (ُ)."
       },
       {
-        "concept": "Üstün",
-        "definition": "Harfin üzerine konulan yatık çizgidir; ince harfleri 'e', kalın harfleri 'a' sesiyle okutur."
+        "concept": "Üstün (فَتْحَة / َ)",
+        "definition": "Harfin üzerine yazılır; ince harfi 'e' (كَتَبَ - ketebe), kalın harfi 'a' (ضَرَبَ - darabe) okutur."
       },
       {
-        "concept": "Esre",
-        "definition": "Harfin altına konulan yatık çizgidir; ince harfleri 'i', kalın harfleri ise 'ı-i' arası bir sesle okutur."
+        "concept": "Esre (كَسْرَة / ِ)",
+        "definition": "Harfin altına yazılır; ince harfi 'i' (سَمِعَ - semi'a), kalın harfi 'ı/i' arası (خَشِيَ - haşiye) okutur."
       },
       {
-        "concept": "Ötre",
-        "definition": "Harfin üzerine konulan ve küçük bir vav harfine benzeyen, ince harfleri 'u-ü', kalın harfleri 'u' sesiyle okutan işarettir."
+        "concept": "Ötre (ضَمَّة / ُ)",
+        "definition": "Harfin üzerine yazılır; ince harfi 'ü' (كُتِبَ - kütibe), kalın harfi 'u' (خُلِقَ - hulika) okutur."
       },
       {
-        "concept": "Peltek Harf",
-        "definition": "Dil ucunun ön dişlerin arasına hafifçe sıkıştırılmasıyla çıkarılan özel sesli harflerdir."
+        "concept": "İnce Harf + Hareke",
+        "definition": "بَ بِ بُ (be bi bü) • تَ تِ تُ (te ti tü) • كَ كِ كُ (ke ki kü)."
       },
       {
-        "concept": "Telaffuz",
-        "definition": "Harf ve kelimelerin ses özelliklerine dikkat edilerek doğru bir şekilde ağızdan çıkarılmasıdır."
+        "concept": "Kalın Harf + Hareke",
+        "definition": "قَ قِ قُ (ka kı ku) • صَ صِ صُ (sa sı su) • طَ طِ طُ (ta tı tu)."
       },
       {
-        "concept": "Kalın Harf",
-        "definition": "Okunurken sesin ağızda dolgunlaştığı ve kalın bir tını kazandığı Kur'an harfleridir."
+        "concept": "Peltek Harf + Hareke",
+        "definition": "ثَ ثِ ثُ (se si sü) • ذَ ذِ ذُ (ze zi zü) • ظَ ظِ ظُ (za zı zu)."
       },
       {
-        "concept": "İnce Harf",
-        "definition": "Okunurken sesin ince ve yumuşak bir biçimde çıktığı Kur'an harfleridir."
+        "concept": "Karışık Hareke Örneği",
+        "definition": "قُرِئَ (kuri'e: ötre+esre+üstün) • رُزِقَ (ruzika) • نَصَرَ (nesara)."
       }
     ],
     "suggestedMinutes": 5,
@@ -376,38 +377,38 @@
   },
   {
     "type": "categoryTable",
-    "title": "📊 4. Harfleri Harekelerle Telaffuz Etme Anlam Haritası",
-    "tableTitle": "Temel Boyutlar ve Örnekler",
-    "description": "Harekelerin çeşitleri ve okutuş özelliklerini bu tabloda inceleyebilirsiniz.",
+    "title": "📊 Harfleri Harekelerle Telaffuz Etme - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "Üç Temel Hareke: Konum, Ses ve Arapça Kelime Örnekleri",
+    "description": "Üstün, esre ve ötre harekelerinin ince ve kalın harflerle uygulaması:",
     "categories": [
       {
-        "name": "Üstün Hareketi",
-        "badge": "Üst Çizgi",
+        "name": "Üstün (فَتْحَة / َ)",
+        "badge": "Üstte: e / a",
         "color": "emerald",
         "items": [
-          "كَتَبَ",
-          "دَرَسَ",
-          "رَفَعَ"
+          "İnce: كَتَبَ (ketebe) • ذَهَبَ (zehebe)",
+          "Kalın: ضَرَبَ (darabe) • خَلَقَ (halaka)",
+          "Karışık: فَعَلَ (feale) • صَبَرَ (sabera)"
         ]
       },
       {
-        "name": "Esre Hareketi",
-        "badge": "Alt Çizgi",
+        "name": "Esre (كَسْرَة / ِ)",
+        "badge": "Altta: i / ı",
         "color": "amber",
         "items": [
-          "حَفِظَ",
-          "رَحِمَ",
-          "عَلِمَ"
+          "İnce: سَمِعَ (semi'a) • عَلِمَ (alime)",
+          "Esreli Ra (ince): شَرِبَ (şeribe)",
+          "Kalın harfle: حَفِظَ (hafiza) • خَشِيَ (haşiye)"
         ]
       },
       {
-        "name": "Ötre Hareketi",
-        "badge": "Küçük Vav",
+        "name": "Ötre (ضَمَّة / ُ)",
+        "badge": "Üstte: ü / u",
         "color": "indigo",
         "items": [
-          "كُتِبَ",
-          "رُسُلُ",
-          "كُتُبُ"
+          "İnce: كُتِبَ (kütibe) • حُسِنَ (hüsine)",
+          "Kalın: خُلِقَ (hulika) • قُرِئَ (kuri'e)",
+          "Hepsi bir arada: رُزِقَ (ruzika)"
         ]
       }
     ],
@@ -416,121 +417,121 @@
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Harekeler harflerin okunmasını sağlayan önemli işaretlerdir",
-    "scrambledSentence": "okunmasını önemli Harekeler harflerin işaretlerdir sağlayan",
+    "correctSentence": "Üstün harekesi harfin üzerine yazılır ve ince harfi e okutur.",
+    "scrambledSentence": "harekesi ve e Üstün üzerine harfi ince okutur. yazılır harfin",
     "isPublished": true
   },
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "Üstün harfin üzerine konulan yatık çizgidir",
-    "scrambledSentence": "çizgidir konulan yatık Üstün harfin üzerine",
+    "correctSentence": "Esre harekesi harfin altına konularak ince harflere i sesi verir.",
+    "scrambledSentence": "verir. i konularak Esre sesi harflere ince harekesi altına harfin",
     "isPublished": true
   },
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 3",
-    "correctSentence": "Esre harfleri ince veya kalın okutur",
-    "scrambledSentence": "Esre okutur ince veya kalın harfleri",
+    "correctSentence": "Ötre harekesi okunurken dudaklar hafifçe öne doğru toplanarak ses çıkarılır.",
+    "scrambledSentence": "ses çıkarılır. harekesi okunurken toplanarak doğru dudaklar hafifçe öne Ötre",
     "isPublished": true
   },
   {
     "type": "tf",
     "title": "❓ Doğru / Yanlış 1",
-    "statement": "Hareke, Kur'an harflerinin sesli olarak okunmasını sağlayan işaretlerin genel adıdır.",
-    "isTrue": true,
-    "isPublished": true
-  },
-  {
-    "type": "tf",
-    "title": "❓ Doğru / Yanlış 2",
-    "statement": "Esre hareketi harflerin üzerine konulan yatık bir çizgidir.",
+    "statement": "Esre (ِ) harekesi harfin üstüne yazılır ve 'u/ü' sesi verir.",
     "isTrue": false,
     "isPublished": true
   },
   {
     "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "كَتَبَ (ketebe) kelimesi üstün harekesiyle, كُتِبَ (kütibe) kelimesi ise ötre-esre-üstün ile okunur.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
     "title": "❓ Doğru / Yanlış 3",
-    "statement": "Ötre hareketi ince harfleri 'u-ü' arası bir sesle okutur.",
+    "statement": "Kalın harfler olan خ ص ض ط ظ غ ق üstün aldığında 'a' sesiyle (ör. ضَرَبَ darabe) okunur.",
     "isTrue": true,
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 1",
-    "question": "Aşağıdakilerden hangisi harflerin ünlü olarak seslendirilmesine yardımcı olan işaretlerden biridir?",
+    "question": "Aşağıdaki Arapça kelimelerden hangisinin okunuşu 'semi'a'dır?",
     "options": [
-      "Cezm",
-      "Üstün",
-      "Şedde",
-      "Med"
+      "سَمِعَ",
+      "شَرِبَ",
+      "عَلِمَ",
+      "كُتِبَ"
     ],
-    "correctAnswer": "Üstün",
+    "correctAnswer": "سَمِعَ",
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 2",
-    "question": "Küçük bir vav harfine benzeyen ve harfin üzerine konulan hareke hangisidir?",
+    "question": "'خُلِقَ' kelimesinin doğru okunuşu aşağıdakilerden hangisidir?",
     "options": [
-      "Esre",
-      "Üstün",
-      "Ötre",
-      "Tenvin"
+      "halaka",
+      "hulika",
+      "hüsine",
+      "halika"
     ],
-    "correctAnswer": "Ötre",
+    "correctAnswer": "hulika",
     "isPublished": true
   },
   {
     "type": "mcq",
     "title": "🔘 Kontrol Sorusu 3",
-    "question": "Kalın harfleri 'ı-i' arası bir sesle okutan hareke aşağıdakilerden hangisidir?",
+    "question": "İnce bir harfin altında esre (ِ) bulunursa hangi sesle okunur?",
     "options": [
-      "Üstün",
-      "Ötre",
-      "Cezm",
-      "Esre"
+      "e",
+      "a",
+      "u",
+      "i"
     ],
-    "correctAnswer": "Esre",
+    "correctAnswer": "i",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Harflerin ünlü olarak seslendirilmesine yardımcı olan işaretlere ___ denir.",
+    "sentenceWithBlank": "ضَرَبَ (darabe) kelimesindeki harflerin tamamında ___ (َ) harekesi vardır.",
     "options": [
-      "hareke",
-      "ayet",
-      "suresi",
-      "tecvit"
+      "üstün",
+      "esre",
+      "ötre",
+      "cezim"
     ],
-    "correctAnswer": "hareke",
+    "correctAnswer": "üstün",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Üstün harfin üstünde bulunan yatık bir ___ çizgidir.",
+    "sentenceWithBlank": "سَمِعَ (semi'a) kelimesindeki م harfinin altında ___ (ِ) harekesi yer alır.",
     "options": [
-      "dik",
-      "yatık",
-      "daire",
-      "noktalı"
+      "esre",
+      "üstün",
+      "ötre",
+      "şedde"
     ],
-    "correctAnswer": "yatık",
+    "correctAnswer": "esre",
     "isPublished": true
   },
   {
     "type": "fitb",
     "title": "✏️ Boşluk Doldurma 3",
-    "sentenceWithBlank": "Ötre harfin üstünde bulunan ve küçük bir ___ harfine benzeyen harekettir.",
+    "sentenceWithBlank": "كُتِبَ (kütibe) kelimesinin başındaki ك harfinin üzerinde ___ (ُ) harekesi bulunur.",
     "options": [
-      "elif",
-      "mim",
-      "vav",
-      "ba"
+      "ötre",
+      "üstün",
+      "esre",
+      "tenvin"
     ],
-    "correctAnswer": "vav",
+    "correctAnswer": "ötre",
     "isPublished": true
   }
 ]

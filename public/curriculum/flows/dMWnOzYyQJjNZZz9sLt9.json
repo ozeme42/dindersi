@@ -1,410 +1,537 @@
 [
   {
     "type": "hookQuestion",
-    "isPublished": true,
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "Bir peygamberin Allah’a yönelttiği dua, bizlere nasıl dua edileceği konusunda nasıl bir rehberlik sunar?",
-    "thoughtStarter": "Hz. İbrahim’in duasındaki hikmet, salihlerden olma ve hayırla anılma dileklerini kendi hayatınızla ilişkilendirin."
+    "question": "Kur'an'da adı geçen pek çok peygamber arasında Hz. İbrahim (عَلَيْهِ السَّلَامُ) neden 'Bana hikmet ver, beni salihlere kat ve gelecek nesillerde hayırla anılmamı sağla' diye dua etmiştir?",
+    "thoughtStarter": "Şuara Suresi 83–85. ayetleri tam Arapça harekeli metni, okunuşu ve kelime tahliliyle öğrenelim.",
+    "isPublished": true
   },
   {
     "type": "objectiveList",
-    "isPublished": true,
     "title": "🎯 Öğrenme Hedefleri",
     "items": [
-      "1. Hz. İbrahim'in Duası ve Anlamı konusunu açıklayabileceksiniz.",
-      "2. Kur'an'da Peygamber Dualarının Önemi konusunu açıklayabileceksiniz.",
-      "3. Şuara Suresi 83-85. Ayetlerinin İçerik Analizi konusunu açıklayabileceksiniz.",
-      "4. Günlük Hayatımızda Hz. İbrahim'in Duası konusunu açıklayabileceksiniz.",
-      "Konuyla ilgili temel kavramları ve kuralları günlük Kur’an okumamıza uygulayabileceksiniz."
-    ]
+      "Şuara Suresi 83–85. ayetlerini Arapça metni ve tecvit kurallarıyla doğru okuyup ezberleyebileceksiniz.",
+      "Hz. İbrahim'in duasında istediği dört temel değeri (حُكْمًا hikmet, صَالِح۪ينَ salihlik, لِسَانَ صِدْقٍ hayırla anılma, جَنَّةِ النَّع۪يمِ Naîm cenneti) açıklayabileceksiniz.",
+      "Kur'an'daki peygamber dualarını günlük hayatımızda örnek almanın önemini kavrayabileceksiniz."
+    ],
+    "isPublished": true
   },
   {
     "type": "conceptExplanation",
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Peygamber Duası",
-        "definition": "Peygamberlerin Allah'a duydukları derin sevgi, saygı ve kulluk bilinciyle yönelttikleri samimi istek ve niyazlardır."
+        "concept": "Şuara Suresi (سُورَةُ الشُّعَرَٓاءِ)",
+        "definition": "Kur'an'ın 26. suresidir; 227 ayettir. 83–85. ayetlerde Hz. İbrahim'in duası yer alır."
       },
       {
-        "concept": "Hikmet",
-        "definition": "İnsanın doğruyu yanlıştan ayırt etmesini sağlayan ilahi anlayış, derin kavrayış ve dini konulardaki bilgi derinliğidir."
+        "concept": "رَبِّ هَبْ ل۪ي حُكْمًا",
+        "definition": "Rabbi heb lî hukmen — 'Rabbim! Bana hikmet, ilim ve doğru hüküm verme gücü bağışla' (Şuara 83)."
       },
       {
-        "concept": "Salih",
-        "definition": "Dinin emir ve yasaklarına uygun hareket eden, sorumluluk bilinci taşıyan ve inancı ile amelleri arasında uygunluk bulunan kimsedir."
+        "concept": "وَاَلْحِقْن۪ي بِالصَّالِح۪ينَ",
+        "definition": "Ve elhıknî bi's-sâlihîn — 'Ve beni salih (iyi ve erdemli) kullarının arasına kat' (Şuara 83)."
       },
       {
-        "concept": "Naim Cenneti",
-        "definition": "Kur'an-ı Kerim'de adı geçen, müminlerin ebedi mutluluk ve huzur içinde yaşayacakları en güzel cennet derecelerinden biridir."
+        "concept": "وَاجْعَلْ ل۪ي لِسَانَ صِدْقٍ فِي الْاٰخِر۪ينَ",
+        "definition": "Ve'c'al lî lisâne sıdkın fi'l-âhirîn — 'Sonradan gelecekler arasında beni doğruluk ve hayırla anılan kıl' (Şuara 84)."
       },
       {
-        "concept": "Doğrulukla Anılmak",
-        "definition": "İnsanın vefatından sonra bile dürüstlüğü, güvenilirliği ve güzel ahlakıyla hayırla yad edilmesi, adının iyilikle anılmasıdır."
+        "concept": "وَاجْعَلْن۪ي مِنْ وَرَثَةِ جَنَّةِ النَّع۪يمِ",
+        "definition": "Ve'c'alnî min veraseti cenneti'n-na'îm — 'Ve beni nimetlerle dolu Naîm cennetinin varislerinden eyle' (Şuara 85)."
       },
       {
-        "concept": "Niyaz",
-        "definition": "Kulun Allah'a karşı acziyetini itiraf ederek O'ndan bağışlanma, yardım ve hayırlı taleplerde bulunması anlamına gelen dua şeklidir."
+        "concept": "حُكْمٌ (Hikmet / İlim)",
+        "definition": "Doğruyu yanlıştan ayırma bilinci, derin anlayış ve bilgeliktir."
       },
       {
-        "concept": "Varis",
-        "definition": "Bir hakkın, nimetin veya mirasın hak sahibi olma, onu devralma ve onunla ödüllendirilme durumunu ifade eden dini bir kavramdır."
+        "concept": "لِسَانُ صِدْقٍ (Güzel İsim Bırakma)",
+        "definition": "İnsanların ardından dua ve övgüyle andığı güzel bir hatıra (sadaka-i cariye) bırakmaktır."
       },
       {
-        "concept": "Şuara Suresi",
-        "definition": "Kur'an-ı Kerim'in 26. suresi olup Hz. İbrahim'in ve diğer bazı peygamberlerin duaları ile kıssalarını içeren mübarek bir suredir."
-      },
-      {
-        "concept": "Ahlak",
-        "definition": "İnsanın iyi veya kötü olarak vasıflandırılmasına yol açan manevi niteliklerin ve davranış biçimlerinin tümüne verilen addır."
-      },
-      {
-        "concept": "Dua",
-        "definition": "Kulun Yüce Allah ile iletişim kurması, O'na sığınması, sevgisini sunması ve her türlü ihtiyacını O'ndan istemesi ibadetidir."
+        "concept": "جَنَّةُ النَّع۪يمِ (Naîm Cenneti)",
+        "definition": "Yüce Allah'ın salih kulları için hazırladığı sonsuz nimet ve mutluluk yurdudur."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "activityLink",
-    "isPublished": true,
     "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
     "activityType": "/oyunlar/kelime-avi/oyun",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "unitId": "YcFTqR8lLrUoqHrsruWT",
-    "topicId": "dMWnOzYyQJjNZZz9sLt9"
+    "topicId": "dMWnOzYyQJjNZZz9sLt9",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Hz. İbrahim Şuara suresindeki duasında Allah'tan hikmet salihlik ve güzel anılma dilemiştir.",
+    "scrambledSentence": "duasında güzel dilemiştir. suresindeki ve Allah'tan Hz. anılma Şuara hikmet salihlik İbrahim",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3. Peygamber Duaları: Şuara Suresinin 83-85. Ayetleri - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Şuara 83-85. Ayetlerin Arapça Metni ve Okunuşu"
+      },
+      {
+        "number": 2,
+        "title": "2. Ayetlerin Kelime Kelime Anlamı ve Dört Temel İstek"
+      },
+      {
+        "number": 3,
+        "title": "3. Okuma Dikkati ve Hayatımıza Yansımaları"
+      }
+    ],
+    "isPublished": true
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "1. Hz. İbrahim'in Duası ve Anlamı",
-    "content": "<ul><li><strong>Hikmet İstegi:</strong> Hz. İbrahim, duasında Allah&#x27;tan kendisine hikmet verilmesini talep etmiştir. Bu istek, onun Allah&#x27;ın emir ve yasaklarına uygun bir hayat sürme arzusunu gösterir.</li><li><strong>Salihlerle Beraberlik:</strong> Dini ve ahlaki yönden doğru yolda kalabilmek büyük bir gayret gerektirir. Hz. İbrahim, çevresinde salih kimselerin bulunmasını ve kendisinin de bu kişiler arasında yer almasını istemiştir.</li><li><strong>Doğrulukla Anılmak:</strong> İnsan, toplumsal hayatta dürüstlüğüyle örnek olmalıdır. Hz. İbrahim gelecek kuşaklar arasında doğrulukla anılan biri olmayı ve güzel bir nam bırakmayı dilemiştir.</li><li><strong>Naim Cenneti:</strong> Dünya hayatı geçici bir imtihan yeridir. Hz. İbrahim, ahiret yurdunda Naim cennetinin varislerinden eylemesi için Allah&#x27;a yalvararak ebedi huzuru amaçlamıştır.</li></ul>"
+    "title": "1. Şuara 83-85. Ayetlerin Arapça Metni ve Okunuşu",
+    "content": "<ul><li><strong>83. Ayet:</strong> <mark>رَبِّ هَبْ ل۪ي حُكْمًا وَاَلْحِقْن۪ي بِالصَّالِح۪ينَ</mark> — <em>Rabbi heb lî hukmen ve elhıknî bi's-sâlihîn.</em></li><li><strong>84. Ayet:</strong> <mark>وَاجْعَلْ ل۪ي لِسَانَ صِدْقٍ فِي الْاٰخِر۪ينَ</mark> — <em>Ve'c'al lî lisâne sıdkın fi'l-âhirîn.</em></li><li><strong>85. Ayet:</strong> <mark>وَاجْعَلْن۪ي مِنْ وَرَثَةِ جَنَّةِ النَّع۪يمِ</mark> — <em>Ve'c'alnî min veraseti cenneti'n-na'îm.</em></li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "yarisma",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-dMWnOzYyQJjNZZz9sLt9-9-1",
+        "question": "Şuara Suresi Kur'an-ı Kerim'in kaçıncı suresidir?",
+        "options": [
+          "2. sure",
+          "36. sure",
+          "112. sure",
+          "26. sure"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-dMWnOzYyQJjNZZz9sLt9-9-2",
+        "question": "Hz. İbrahim 'رَبِّ هَبْ ل۪ي حُكْمًا' (Şuara 83) duasında ilk olarak Allah'tan ne istemektedir?",
+        "options": [
+          "Uzun ömür",
+          "Hikmet, ilim ve doğru hüküm gücü",
+          "Büyük bir saray",
+          "Çok mal mülk"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-dMWnOzYyQJjNZZz9sLt9-9-3",
+        "question": "'وَاجْعَلْ ل۪ي لِسَانَ صِدْقٍ فِي الْاٰخِر۪ينَ' (Şuara 84) ayetinin anlamı nedir?",
+        "options": [
+          "Beni ateşten koru",
+          "Rızkımı bol eyle",
+          "Sonradan gelenler arasında beni doğruluk ve hayırla anılan kıl",
+          "Beni güçlü kıl"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-dMWnOzYyQJjNZZz9sLt9-9-4",
+        "question": "Şuara 85. ayette geçen 'جَنَّةِ النَّع۪يمِ' ifadesi neyi anlatır?",
+        "options": [
+          "Yolculuk nimetini",
+          "Nimetlerle dolu Naîm cennetini",
+          "Dünya hayatını",
+          "Mekke şehrini"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "2. Kur'an'da Peygamber Dualarının Önemi",
-    "content": "<ul><li><strong>Örnek Tavırlar:</strong> Peygamberlerin duaları insanlığa rehberlik eder. Onların istekleri, müminlerin nasıl dua etmesi gerektiği konusunda en güzel örnekleri teşkil eder.</li><li><strong>Dünya ve Ahiret Dengesi:</strong> İslam dini dünya ile ahiret arasında dengeli bir yaşamı savunur. Hz. İbrahim&#x27;in duasında hem dünyada doğru yolda olma hem de ahirette cennete kavuşma isteği bir arada yer alır.</li><li><strong>Kulluk Bilinci:</strong> Dua etmek kulun Allah&#x27;a olan inancını ve bağlılığını gösterir. Hz. İbrahim gibi ulu peygamberler bile her an Allah&#x27;a muhtaç olduklarını dualarıyla ifade etmişlerdir.</li><li><strong>Ahlaki Olgunluk:</strong> Edilen dualar insanın ahlaki gelişimine katkı sağlar. Salih insanlarla beraber olmayı istemek kişinin çevresini ve ahlakını güzelleştirme gayretinin bir göstergesidir.</li></ul>"
+    "title": "2. Ayetlerin Kelime Kelime Anlamı ve Dört Temel İstek",
+    "content": "<ul><li><strong>1. Hikmet ve İlim (<mark>حُكْمًا</mark>):</strong> 'Rabbim! Bana doğruyu yanlıştan ayıran hikmet ve ilim ver.'</li><li><strong>2. Salihlerle Birliktelik (<mark>بِالصَّالِح۪ينَ</mark>):</strong> 'Beni iyi, dürüst ve erdemli kullarının zümresine kat.'</li><li><strong>3. Hayırla Anılmak (<mark>لِسَانَ صِدْقٍ</mark>) & Cennet (<mark>جَنَّةِ النَّع۪يمِ</mark>):</strong> 'Sonra gelecek nesiller arasında güzel ve doğru bir nam bırakmayı ve Naîm cennetinin varislerinden olmayı nasip et.'</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Şuara Suresi 83–85. ayetlerde Hz. [1] duası yer alır ve 83. ayette Allah'tan hikmet/ilim anlamında [2] (رَبِّ هَبْ ل۪ي حُكْمًا) istenir.\n84. ayette gelecek nesiller arasında güzel bir isim bırakmak için 'لِسَانَ صِدْقٍ' dilenir.\n85. ayette ise 'Beni [3] varislerinden eyle' (وَاجْعَلْن۪ي مِنْ وَرَثَةِ جَنَّةِ النَّع۪يمِ) diyerek dua tamamlanır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "İbrahim'in",
+        "hint": "Halilullah peygamber"
+      },
+      {
+        "id": "2",
+        "targetWord": "hüküm ve hikmet",
+        "hint": "حُكْمًا"
+      },
+      {
+        "id": "3",
+        "targetWord": "Naîm cennetinin",
+        "hint": "جَنَّةِ النَّع۪يمِ"
+      }
+    ],
+    "distractors": [
+      "Rabbena",
+      "Kevser"
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "3. Şuara Suresi 83-85. Ayetlerinin İçerik Analizi",
-    "content": "<ul><li><strong>Hikmet Boyutu:</strong> Ayetlerde geçen hikmet kavramı bilgelik ve doğru karar verme yeteneği demektir. Peygamberler hayatın her anında ilahi ölçülere göre hareket etmeyi amaçlamıştır.</li><li><strong>İyilik ve Ahlak:</strong> Salih kimseler arasına katılma isteği ahlaki erdemleri yansıtır. İnsan, iyi ve güvenilir insanlarla arkadaşlık ederek manevi hayatını koruma altına alır.</li><li><strong>Ahiret İnancı:</strong> Naim cennetinin varisi olma arzusu kuvvetli bir ahiret bilincine dayanır. Mümin, dünya amellerinin karşılığını ahirette alacağını bilerek yaşar.</li><li><strong>Toplumsal Etki:</strong> Doğrulukla anılma dileği bireyin toplumdaki saygınlığı ile ilgilidir. Güzel ahlak sahibi bireyler öldükten sonra bile insanlığın hafızasında güzel anılarla kalır.</li></ul>"
+    "title": "3. Okuma Dikkati ve Hayatımıza Yansımaları",
+    "content": "<ul><li><strong>Tecvit & Okunuş İpuçları:</strong> <mark>هَبْ</mark> (heb — cezimli ب kalkaleli), <mark>بِالصَّالِح۪ينَ</mark> (bi's-sâlihîn — Elif-Lâm şemsiye + ي meddi), <mark>النَّع۪يمِ</mark> (en-na'îm — şemsiye + Medd-i Arız).</li><li><strong>Günlük Hayatta Dua:</strong> Müslüman bir öğrenci de derslerinde başarı için hikmet (<mark>حُكْمًا</mark>), iyi arkadaşlar için salihlerle birliktelik ve topluma faydalı eserler bırakmak için dua eder.</li></ul>",
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "4. Günlük Hayatımızda Hz. İbrahim'in Duası",
-    "content": "<ul><li><strong>Doğru Kararlar Almak:</strong> Hz. İbrahim&#x27;in hikmet talebi günlük hayatta doğru kararlar vermemize ilham olur. Zorluklar karşısında akıl ve iman ile hareket etmek büyük bir erdemdir.</li><li><strong>Çevre Seçimi:</strong> İnsanın karakteri üzerinde arkadaş çevresinin büyük etkisi vardır. Salih insanlarla birlikte olmak kişinin inancını sağlamlaştırır ve kötülüklerden korur.</li><li><strong>Güvenilir Olmak:</strong> Toplumda doğrulukla anılmak için dürüstlükten asla taviz verilmemelidir. Sözüne sadık ve güvenilir bir insan olmak her müminin en temel hedeflerinden biridir.</li><li><strong>Cennet Bilinci:</strong> Dünya hayatını ibadet ve iyiliklerle doldurmak Naim cennetine ulaşmanın anahtarıdır. Yapılan her güzel amelin ahirette bir karşılığı olduğu unutulmamalıdır.</li></ul>"
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "balon",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-dMWnOzYyQJjNZZz9sLt9-13-1",
+        "question": "Hz. İbrahim'in 'وَاَلْحِقْن۪ي بِالصَّالِح۪ينَ' duasında katılmak istediği topluluk kimlerdir?",
+        "options": [
+          "Krallar",
+          "Şairler",
+          "Salih (iyi ve erdemli) kullar",
+          "Zengin tüccarlar"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-dMWnOzYyQJjNZZz9sLt9-13-2",
+        "question": "Şuara 83. ayetteki 'رَبِّ هَبْ ل۪ي' ifadesinde geçen 'ل۪ي' (lî) kelimesinin anlamı nedir?",
+        "options": [
+          "Size",
+          "Bize",
+          "Onlara",
+          "Bana"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-dMWnOzYyQJjNZZz9sLt9-13-3",
+        "question": "Şuara 84. ayetteki 'فِي الْاٰخِر۪ينَ' kelimesinde hangi Elif-Lâm ve med kuralları görülür?",
+        "options": [
+          "Şemsiye + Şedde",
+          "Tenvin + İklap",
+          "Elif-Lâm Kameriye (الْـ) + Âsar (اٰ) + Ya meddi (ر۪ي)",
+          "Yalnızca cezim"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-dMWnOzYyQJjNZZz9sLt9-13-4",
+        "question": "Aşağıdaki davranışlardan hangisi 'لِسَانَ صِدْقٍ' (hayırla anılma) duasına uygun bir çabadır?",
+        "options": [
+          "İnsanları kırmak",
+          "Bencil yaşamak",
+          "Sözünde durmamak",
+          "Topluma faydalı eser ve güzel ahlak bırakmak"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
   },
   {
     "type": "flashcard",
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Peygamber Duası",
-        "definition": "Peygamberlerin Allah'a duydukları derin sevgi, saygı ve kulluk bilinciyle yönelttikleri samimi istek ve niyazlardır."
+        "term": "رَبِّ هَبْ ل۪ي حُكْمًا (Şuara 83)",
+        "definition": "Rabbi heb lî hukmen — Rabbim! Bana hikmet, ilim ve doğru anlayış ver."
       },
       {
-        "term": "Hikmet",
-        "definition": "İnsanın doğruyu yanlıştan ayırt etmesini sağlayan ilahi anlayış, derin kavrayış ve dini konulardaki bilgi derinliğidir."
+        "term": "وَاَلْحِقْن۪ي بِالصَّالِح۪ينَ (Şuara 83)",
+        "definition": "Ve elhıknî bi's-sâlihîn — Ve beni salih kullarının arasına kat."
       },
       {
-        "term": "Salih",
-        "definition": "Dinin emir ve yasaklarına uygun hareket eden, sorumluluk bilinci taşıyan ve inancı ile amelleri arasında uygunluk bulunan kimsedir."
+        "term": "وَاجْعَلْ ل۪ي لِسَانَ صِدْقٍ (Şuara 84)",
+        "definition": "Ve'c'al lî lisâne sıdkın — Bana doğruluk ve hayırla anılan güzel bir nam nasip et."
       },
       {
-        "term": "Naim Cenneti",
-        "definition": "Kur'an-ı Kerim'de adı geçen, müminlerin ebedi mutluluk ve huzur içinde yaşayacakları en güzel cennet derecelerinden biridir."
+        "term": "فِي الْاٰخِر۪ينَ (Şuara 84)",
+        "definition": "Fi'l-âhirîn — Sonradan gelecek nesiller arasında."
       },
       {
-        "term": "Doğrulukla Anılmak",
-        "definition": "İnsanın vefatından sonra bile dürüstlüğü, güvenilirliği ve güzel ahlakıyla hayırla yad edilmesi, adının iyilikle anılmasıdır."
+        "term": "وَاجْعَلْن۪ي مِنْ وَرَثَةِ (Şuara 85)",
+        "definition": "Ve'c'alnî min veraseti — Beni ... varislerinden eyle."
       },
       {
-        "term": "Niyaz",
-        "definition": "Kulun Allah'a karşı acziyetini itiraf ederek O'ndan bağışlanma, yardım ve hayırlı taleplerde bulunması anlamına gelen dua şeklidir."
+        "term": "جَنَّةِ النَّع۪يمِ (Şuara 85)",
+        "definition": "Cenneti'n-na'îm — Sonsuz nimetlerle dolu cennetin."
       },
       {
-        "term": "Varis",
-        "definition": "Bir hakkın, nimetin veya mirasın hak sahibi olma, onu devralma ve onunla ödüllendirilme durumunu ifade eden dini bir kavramdır."
+        "term": "سُورَةُ الشُّعَرَٓاءِ (Şuara Suresi)",
+        "definition": "Kur'an'ın 26. suresidir; 227 ayettir (الشُّعَرَٓاءِ = Medd-i Muttasıl)."
       },
       {
-        "term": "Şuara Suresi",
-        "definition": "Kur'an-ı Kerim'in 26. suresi olup Hz. İbrahim'in ve diğer bazı peygamberlerin duaları ile kıssalarını içeren mübarek bir suredir."
-      },
-      {
-        "term": "Ahlak",
-        "definition": "İnsanın iyi veya kötü olarak vasıflandırılmasına yol açan manevi niteliklerin ve davranış biçimlerinin tümüne verilen addır."
-      },
-      {
-        "term": "Dua",
-        "definition": "Kulun Yüce Allah ile iletişim kurması, O'na sığınması, sevgisini sunması ve her türlü ihtiyacını O'ndan istemesi ibadetidir."
+        "term": "Peygamber Duaları Örnekliği",
+        "definition": "Kişi hem kendi gelişimi (hikmet) hem iyi çevre (salihler) hem de güzel iz bırakmak için dua etmelidir."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "correctAnswer": "AHLAK",
-        "scrambledWord": "ALKHA",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ahlak\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (26. sure): \"ŞUARA\"",
+        "scrambledWord": "UŞAAR",
+        "correctAnswer": "ŞUARA"
       },
       {
-        "correctAnswer": "HIKMET",
-        "scrambledWord": "EKHMIT",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hikmet\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (حُكْمًا (Doğru anlayış)): \"HİKMET\"",
+        "scrambledWord": "TİKEMH",
+        "correctAnswer": "HİKMET"
       },
       {
-        "correctAnswer": "NIYAZ",
-        "scrambledWord": "AZYIN",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Niyaz\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (بِالصَّالِح۪ينَ): \"SALİHLER\"",
+        "scrambledWord": "RSEAHLLİ",
+        "correctAnswer": "SALİHLER"
       },
       {
-        "correctAnswer": "SALIH",
-        "scrambledWord": "ASHIL",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Salih\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (لِسَانَ صِدْقٍ): \"DOĞRULUK\"",
+        "scrambledWord": "UKUĞOLDR",
+        "correctAnswer": "DOĞRULUK"
       },
       {
-        "correctAnswer": "VARIS",
-        "scrambledWord": "ASVRI",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Varis\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (مِنْ وَرَثَةِ): \"VARİS\"",
+        "scrambledWord": "ASRVİ",
+        "correctAnswer": "VARİS"
       },
       {
-        "correctAnswer": "DOĞRULUKLA ANILMAK",
-        "scrambledWord": "NRLO UAAĞLAIDLUKKM",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Doğrulukla Anılmak\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (جَنَّةِ النَّع۪يمِ): \"NAÎM CENNETİ\"",
+        "scrambledWord": "MAÎN NNCİEET",
+        "correctAnswer": "NAÎM CENNETİ"
       },
       {
-        "correctAnswer": "NAIM CENNETI",
-        "scrambledWord": "EINAENCTIN M",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Naim Cenneti\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Duayı yapan peygamber): \"İBRAHİM\"",
+        "scrambledWord": "İARİHMB",
+        "correctAnswer": "İBRAHİM"
       },
       {
-        "correctAnswer": "PEYGAMBER DUASI",
-        "scrambledWord": "EAIRPGSMAD YEUB",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Peygamber Duası\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (Hayırla anılma): \"NAM\"",
+        "scrambledWord": "NMA",
+        "correctAnswer": "NAM"
       }
-    ]
-  },
-  {
-    "type": "categoryTable",
-    "isPublished": true,
-    "title": "3. Peygamber Duaları: Şuara Suresinin 83-85. Ayetleri - Sınıflandırma Tablosu",
-    "tableTitle": "3. Peygamber Duaları: Şuara Suresinin 83-85. Ayetleri Kavram ve Bilgi Tablosu",
-    "description": "Hz. İbrahim'in Yüce Allah'a Yönelişi, Hikmet, Salih İnsanlar Olma ve Cennet Talepleri",
-    "categories": [
-      {
-        "name": "1. Hz. İbrahim'in Duası ve Anlamı",
-        "badge": "Şuara Suresinin 83-85. Ayetlerinde Yer Alan İ",
-        "color": "emerald",
-        "items": [
-          "Hikmet İstegi: Hz. İbrahim, duasında Allah'tan kendisine hikmet verilmesini talep etmiştir. Bu istek, onun Allah'ın emir ve yasaklarına uygun bir hayat sürme arzusunu gösterir.",
-          "Salihlerle Beraberlik: Dini ve ahlaki yönden doğru yolda kalabilmek büyük bir gayret gerektirir. Hz. İbrahim, çevresinde salih kimselerin bulunmasını ve kendisinin de bu kişiler arasında yer almasını istemiştir."
-        ]
-      },
-      {
-        "name": "2. Kur'an'da Peygamber Dualarının Önemi",
-        "badge": "Peygamberlerin Dilinden Dökülen Örnek Dualar ",
-        "color": "amber",
-        "items": [
-          "Örnek Tavırlar: Peygamberlerin duaları insanlığa rehberlik eder. Onların istekleri, müminlerin nasıl dua etmesi gerektiği konusunda en güzel örnekleri teşkil eder.",
-          "Dünya ve Ahiret Dengesi: İslam dini dünya ile ahiret arasında dengeli bir yaşamı savunur. Hz. İbrahim'in duasında hem dünyada doğru yolda olma hem de ahirette cennete kavuşma isteği bir arada yer alır."
-        ]
-      },
-      {
-        "name": "3. Şuara Suresi 83-85. Ayetlerinin İçerik Analizi",
-        "badge": "Ayetlerde Vurgulanan Temel Temalar ve Sınıfla",
-        "color": "indigo",
-        "items": [
-          "Hikmet Boyutu: Ayetlerde geçen hikmet kavramı bilgelik ve doğru karar verme yeteneği demektir. Peygamberler hayatın her anında ilahi ölçülere göre hareket etmeyi amaçlamıştır.",
-          "İyilik ve Ahlak: Salih kimseler arasına katılma isteği ahlaki erdemleri yansıtır. İnsan, iyi ve güvenilir insanlarla arkadaşlık ederek manevi hayatını koruma altına alır."
-        ]
-      }
-    ]
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Hz. İbrahim salihler arasına katılmayı diledi",
-    "scrambledSentence": "arasına İbrahim salihler katılmayı diledi Hz."
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "Doğrulukla anılmak güzel bir nam bırakmaktır",
-    "scrambledSentence": "anılmak bir nam bırakmaktır güzel Doğrulukla"
-  },
-  {
-    "type": "trueFalseList",
-    "isPublished": true,
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
-    "questions": [
-      {
-        "statement": "Hz. İbrahim duasında Allah'tan hikmet istemiştir.",
-        "isTrue": true
-      },
-      {
-        "statement": "Şuara suresi Hz. İbrahim'in dualarını ve kıssasını içerir.",
-        "isTrue": true
-      },
-      {
-        "statement": "Naim cenneti geçici bir dünya nimetidir.",
-        "isTrue": false
-      },
-      {
-        "statement": "Hz. İbrahim salihler arasına katılmayı dilemiştir.",
-        "isTrue": true
-      }
-    ]
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 1",
-    "question": "Şuara suresi Kur'an-ı Kerim'in kaçıncı suresidir?",
-    "options": [
-      "26",
-      "36",
-      "18",
-      "12"
     ],
-    "correctAnswer": "26"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 2",
-    "question": "Hz. İbrahim duasında Allah'tan ilk olarak ne istemiştir?",
-    "options": [
-      "Hikmet",
-      "Mal",
-      "Makam",
-      "Uzun ömür"
-    ],
-    "correctAnswer": "Hikmet"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 3",
-    "question": "Hikmet kavramı neyi ifade eder?",
-    "options": [
-      "Doğruyu yanlıştan ayıran derin kavrayışı",
-      "Çok konuşmayı",
-      "Hızlı okumayı",
-      "Zengin olmayı"
-    ],
-    "correctAnswer": "Doğruyu yanlıştan ayıran derin kavrayışı"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Hz. İbrahim duasında Allah'tan ___ istemiştir.",
-    "options": [
-      "hikmet",
-      "mal",
-      "makam",
-      "şöhret"
-    ],
-    "correctAnswer": "hikmet"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Doğruyu yanlıştan ayıran derin kavrayışa ___ denir.",
-    "options": [
-      "hikmet",
-      "cesaret",
-      "cömertlik",
-      "sabır"
-    ],
-    "correctAnswer": "hikmet"
+    "isPublished": true
   },
   {
     "type": "notebookNote",
-    "isPublished": true,
     "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
-    "noteTitle": "3. Peygamber Duaları: Şuara Suresinin 83-85. Ayetleri - Önemli Ders Notları & Anahtar Kavramlar",
-    "suggestedMinutes": 6,
+    "noteTitle": "3. Peygamber Duaları: Şuara Suresinin 83-85. Ayetleri - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "[BAŞLIK] HZ. İBRAHIM'IN DUASININ ESASLARI",
-      "1. Hz. İbrahim Şuara Suresi 83-85. ayetlerde Allah'tan hikmet istemiştir.",
-      "2. Dualarında salih kimseler arasına katılmayı ve dürüstlükle anılmayı dilemiştir.",
-      "3. Ahiret hayatı için Naim cennetinin varislerinden olmayı talep etmiştir.",
-      "[BAŞLIK] KAVRAMLAR VE ANLAMLARI",
-      "4. Hikmet, doğruyu yanlıştan ayıran derin kavrayış ve ilahi anlayıştır.",
-      "5. Salih, dinin emirlerine uygun yaşayan ve sorumluluk bilen kimsedir.",
-      "6. Niyaz, kulun Allah'a sığınarak samimi bir şekilde istekte bulunmasıdır.",
-      "[BAŞLIK] GÜNLÜK HAYATIMIZA YANSIMALARI",
-      "7. Peygamber duaları bizlere nasıl dua etmemiz gerektiği konusunda rehberlik eder.",
-      "8. İyi insanlarla arkadaşlık etmek dünya ve ahiret mutluluğunu kolaylaştırır."
+      "Şuara 83: رَبِّ هَبْ ل۪ي حُكْمًا وَاَلْحِقْن۪ي بِالصَّالِح۪ينَ (Rabbim! Bana hikmet ver ve beni salihler arasına kat).",
+      "Şuara 84: وَاجْعَلْ ل۪ي لِسَانَ صِدْقٍ فِي الْاٰخِر۪ينَ (Sonradan gelecekler arasında beni doğrulukla anılan kıl).",
+      "Şuara 85: وَاجْعَلْن۪ي مِنْ وَرَثَةِ جَنَّةِ النَّع۪يمِ (Beni Naîm cennetinin varislerinden eyle).",
+      "Bu dua bize ilim, güzel arkadaşlık, hayırlı eser bırakma ve ahiret hedefi kazandırır."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Peygamber Duası",
-        "definition": "Peygamberlerin Allah'a duydukları derin sevgi, saygı ve kulluk bilinciyle yönelttikleri samimi istek ve niyazlardır."
+        "concept": "Şuara Suresi (سُورَةُ الشُّعَرَٓاءِ)",
+        "definition": "Kur'an'ın 26. suresidir; 227 ayettir. 83–85. ayetlerde Hz. İbrahim'in duası yer alır."
       },
       {
-        "concept": "Hikmet",
-        "definition": "İnsanın doğruyu yanlıştan ayırt etmesini sağlayan ilahi anlayış, derin kavrayış ve dini konulardaki bilgi derinliğidir."
+        "concept": "رَبِّ هَبْ ل۪ي حُكْمًا",
+        "definition": "Rabbi heb lî hukmen — 'Rabbim! Bana hikmet, ilim ve doğru hüküm verme gücü bağışla' (Şuara 83)."
       },
       {
-        "concept": "Salih",
-        "definition": "Dinin emir ve yasaklarına uygun hareket eden, sorumluluk bilinci taşıyan ve inancı ile amelleri arasında uygunluk bulunan kimsedir."
+        "concept": "وَاَلْحِقْن۪ي بِالصَّالِح۪ينَ",
+        "definition": "Ve elhıknî bi's-sâlihîn — 'Ve beni salih (iyi ve erdemli) kullarının arasına kat' (Şuara 83)."
       },
       {
-        "concept": "Naim Cenneti",
-        "definition": "Kur'an-ı Kerim'de adı geçen, müminlerin ebedi mutluluk ve huzur içinde yaşayacakları en güzel cennet derecelerinden biridir."
+        "concept": "وَاجْعَلْ ل۪ي لِسَانَ صِدْقٍ فِي الْاٰخِر۪ينَ",
+        "definition": "Ve'c'al lî lisâne sıdkın fi'l-âhirîn — 'Sonradan gelecekler arasında beni doğruluk ve hayırla anılan kıl' (Şuara 84)."
       },
       {
-        "concept": "Doğrulukla Anılmak",
-        "definition": "İnsanın vefatından sonra bile dürüstlüğü, güvenilirliği ve güzel ahlakıyla hayırla yad edilmesi, adının iyilikle anılmasıdır."
+        "concept": "وَاجْعَلْن۪ي مِنْ وَرَثَةِ جَنَّةِ النَّع۪يمِ",
+        "definition": "Ve'c'alnî min veraseti cenneti'n-na'îm — 'Ve beni nimetlerle dolu Naîm cennetinin varislerinden eyle' (Şuara 85)."
       },
       {
-        "concept": "Niyaz",
-        "definition": "Kulun Allah'a karşı acziyetini itiraf ederek O'ndan bağışlanma, yardım ve hayırlı taleplerde bulunması anlamına gelen dua şeklidir."
+        "concept": "حُكْمٌ (Hikmet / İlim)",
+        "definition": "Doğruyu yanlıştan ayırma bilinci, derin anlayış ve bilgeliktir."
       },
       {
-        "concept": "Varis",
-        "definition": "Bir hakkın, nimetin veya mirasın hak sahibi olma, onu devralma ve onunla ödüllendirilme durumunu ifade eden dini bir kavramdır."
+        "concept": "لِسَانُ صِدْقٍ (Güzel İsim Bırakma)",
+        "definition": "İnsanların ardından dua ve övgüyle andığı güzel bir hatıra (sadaka-i cariye) bırakmaktır."
       },
       {
-        "concept": "Şuara Suresi",
-        "definition": "Kur'an-ı Kerim'in 26. suresi olup Hz. İbrahim'in ve diğer bazı peygamberlerin duaları ile kıssalarını içeren mübarek bir suredir."
-      },
-      {
-        "concept": "Ahlak",
-        "definition": "İnsanın iyi veya kötü olarak vasıflandırılmasına yol açan manevi niteliklerin ve davranış biçimlerinin tümüne verilen addır."
-      },
-      {
-        "concept": "Dua",
-        "definition": "Kulun Yüce Allah ile iletişim kurması, O'na sığınması, sevgisini sunması ve her türlü ihtiyacını O'ndan istemesi ibadetidir."
+        "concept": "جَنَّةُ النَّع۪يمِ (Naîm Cenneti)",
+        "definition": "Yüce Allah'ın salih kulları için hazırladığı sonsuz nimet ve mutluluk yurdudur."
       }
-    ]
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "💡 Anahtar Çıkarımlar & İpuçları",
-    "content": "<ul><li><strong>Hikmetin Anlamı:</strong> Hikmet kelimesi sadece ilim sahibi olmak değil, bilgiyi doğru yerde ve doğru zamanda hayata geçirebilme becerisi demektir.</li><li><strong>Salih Kimse Olmak:</strong> Salih olmak sadece ibadet etmekle sınırlı olmayıp, inanç ile amellerin uyumlu olmasını ve sorumluluk bilincini gerektirir.</li><li><strong>Doğrulukla Anılmanın Değeri:</strong> Doğrulukla anılmak kişinin vefatından sonra bile insanlığa bıraktığı güzel ahlaki mirasın ve dürüstlüğün bir göstergesidir.</li><li><strong>Naim Cenneti Talebi:</strong> Naim cenneti, Allah&#x27;ın mümin kullarına vadettiği maddi ve manevi nimetlerin en üst düzeyde yaşandığı huzur yurdudur.</li></ul>"
+    "type": "categoryTable",
+    "title": "📊 Peygamber Duaları: Şuara Suresinin 83-85. Ayetleri - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "Şuara Suresi 83-85. Ayetler — Arapça, Okunuş ve Anlam",
+    "description": "Hz. İbrahim'in üç ayetlik duası ve içerdiği dört temel talep:",
+    "categories": [
+      {
+        "name": "83. Ayet",
+        "badge": "Hikmet & Salihler",
+        "color": "emerald",
+        "items": [
+          "رَبِّ هَبْ ل۪ي حُكْمًا وَاَلْحِقْن۪ي بِالصَّالِح۪ينَ",
+          "Okunuş: Rabbi heb lî hukmen ve elhıknî bi's-sâlihîn",
+          "İstek: İlim/hikmet ve salihlere katılmak"
+        ]
+      },
+      {
+        "name": "84. Ayet",
+        "badge": "Hayırla Anılma",
+        "color": "amber",
+        "items": [
+          "وَاجْعَلْ ل۪ي لِسَانَ صِدْقٍ فِي الْاٰخِر۪ينَ",
+          "Okunuş: Ve'c'al lî lisâne sıdkın fi'l-âhirîn",
+          "İstek: Gelecek nesillerce doğrulukla anılmak"
+        ]
+      },
+      {
+        "name": "85. Ayet",
+        "badge": "Naîm Cenneti",
+        "color": "indigo",
+        "items": [
+          "وَاجْعَلْن۪ي مِنْ وَرَثَةِ جَنَّةِ النَّع۪يمِ",
+          "Okunuş: Ve'c'alnî min veraseti cenneti'n-na'îm",
+          "İstek: Naîm cennetinin varislerinden olmak"
+        ]
+      }
+    ],
+    "isPublished": true
   },
   {
-    "type": "activityLink",
-    "isPublished": true,
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "unitId": "YcFTqR8lLrUoqHrsruWT",
-    "topicId": "dMWnOzYyQJjNZZz9sLt9"
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Hz. İbrahim duasında Allah'tan kendisine hikmet vermesini ve salihlere katmasını istemiştir.",
+    "scrambledSentence": "istemiştir. Hz. İbrahim katmasını duasında salihlere kendisine Allah'tan hikmet vermesini ve",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Gelecek nesiller arasında hayırla anılmak müminin güzel eserler bırakmasıyla mümkündür.",
+    "scrambledSentence": "güzel anılmak arasında Gelecek mümkündür. nesiller bırakmasıyla müminin hayırla eserler",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Şuara suresinin seksen beşinci ayetinde Naîm cennetine varis olmak için dua edilir.",
+    "scrambledSentence": "Şuara seksen dua için cennetine varis beşinci ayetinde suresinin Naîm edilir. olmak",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Şuara Suresi 83-85. ayetlerde Hz. İbrahim Allah'tan hikmet, salihlerle birliktelik, hayırla anılma ve Naîm cennetini ister.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "'وَاَلْحِقْن۪ي بِالصَّالِح۪ينَ' cümlesi 'Beni dünyadaki zenginlere kat' anlamına gelir.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Şuara Suresi Kur'an-ı Kerim'in 26. suresidir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Aşağıdaki Arapça cümlelerden hangisi 'Beni Naîm cennetinin varislerinden eyle' anlamına gelir?",
+    "options": [
+      "رَبِّ هَبْ ل۪ي حُكْمًا",
+      "وَاجْعَلْن۪ي مِنْ وَرَثَةِ جَنَّةِ النَّع۪يمِ",
+      "وَاَلْحِقْن۪ي بِالصَّالِح۪ينَ",
+      "وَاجْعَلْ ل۪ي لِسَانَ صِدْقٍ"
+    ],
+    "correctAnswer": "وَاجْعَلْن۪ي مِنْ وَرَثَةِ جَنَّةِ النَّع۪يمِ",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Hz. İbrahim duasındaki 'لِسَانَ صِدْقٍ' ifadesiyle ne talep etmiştir?",
+    "options": [
+      "Yüksek ses",
+      "Yabancı dil bilgisi",
+      "Sonradan geleceklerin kendisini hayır ve doğrulukla anması",
+      "Uzun konuşma"
+    ],
+    "correctAnswer": "Sonradan geleceklerin kendisini hayır ve doğrulukla anması",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "'بِالصَّالِح۪ينَ' kelimesindeki Elif-Lâm takısı hangi gruba örnektir?",
+    "options": [
+      "Şemsiye (ل okunmaz, ص şeddelenir)",
+      "Kameriye",
+      "Hurufımukattaa",
+      "İklap"
+    ],
+    "correctAnswer": "Şemsiye (ل okunmaz, ص şeddelenir)",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Hz. İbrahim Şuara 83. ayette 'رَبِّ هَبْ ل۪ي ___' diyerek Allah'tan hikmet ve anlayış diler.",
+    "options": [
+      "حُكْمًا (hukmen)",
+      "صِدْقًا",
+      "نَع۪يمًا",
+      "شِعْرًا"
+    ],
+    "correctAnswer": "حُكْمًا (hukmen)",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Şuara 83. ayetteki 'وَاَلْحِقْن۪ي ___' ifadesi salih kulların arasına katılma duasıdır.",
+    "options": [
+      "بِالصَّالِح۪ينَ (bi's-sâlihîn)",
+      "فِي الْاٰخِر۪ينَ",
+      "جَنَّةِ النَّع۪يمِ",
+      "لِسَانَ صِدْقٍ"
+    ],
+    "correctAnswer": "بِالصَّالِح۪ينَ (bi's-sâlihîn)",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Şuara 85. ayette müminlerin sonsuz mutluluk yurdu olan ___ cennetinin varisleri olması dilenir.",
+    "options": [
+      "Naîm",
+      "Adn",
+      "Me'va",
+      "Firdevs"
+    ],
+    "correctAnswer": "Naîm",
+    "isPublished": true
   }
 ]

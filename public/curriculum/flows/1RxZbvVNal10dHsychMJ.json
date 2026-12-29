@@ -1,411 +1,535 @@
 [
   {
     "type": "hookQuestion",
-    "isPublished": true,
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "Zor bir durumda kalan insan duasında neler söyleyebilir?",
-    "thoughtStarter": "Hz. Yunus'un duasındaki pişmanlık ve teslimiyeti kendi hayatınızla ilişkilendirin."
+    "question": "Zor ve çaresiz kaldığımız bir anda okuduğumuz Hz. Yunus'un duasında neden önce 'لَٓا إِلٰهَ إِلَّٓا أَنْتَ' (tevhit) ve 'سُبْحَانَكَ' (tespih) yer alır da sonra kendi nefsimizi sorgularız?",
+    "thoughtStarter": "Hz. Yunus'un Enbiya 87. ayetteki duasını, diğer peygamber dualarıyla birlikte Arapça metni, okunuşu ve tecvidiyle inceleyelim.",
+    "isPublished": true
   },
   {
     "type": "objectiveList",
-    "isPublished": true,
     "title": "🎯 Öğrenme Hedefleri",
     "items": [
-      "1. Dua Kavramı ve Önemi konusunu açıklayabileceksiniz.",
-      "2. Hz. Yunus'un Kıssası ve Duası konusunu açıklayabileceksiniz.",
-      "3. Kur'an-ı Kerim'de Diğer Peygamber Duaları konusunu açıklayabileceksiniz.",
-      "4. Etkinlikler ve Çıkarılacak İlkeler konusunu açıklayabileceksiniz.",
-      "Konuyla ilgili temel kavramları ve kuralları günlük Kur'an okumamıza uygulayabileceksiniz."
-    ]
+      "Hz. Yunus'un duasının (لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ) Arapça metnini, okunuşunu ve anlamını ezbere açıklayabileceksiniz.",
+      "Duanın üç ana bölümünü (Tevhit -> Tespih -> İstiğfar/İtiraf) ve Enbiya 88'deki kurtuluş müjdesini kavrayabileceksiniz.",
+      "Hz. Adem (رَبَّنَا ظَلَمْنَٓا أَنْفُسَنَا...) ve Hz. Musa (رَبِّ اشْرَحْ ل۪ي صَدْر۪ي...) gibi diğer peygamber dualarından örnekler verebileceksiniz."
+    ],
+    "isPublished": true
   },
   {
     "type": "conceptExplanation",
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Peygamber",
-        "definition": "Yüce Allah'ın insanlar arasından seçtiği, insanlara ilahi mesajları ve emirleri ulaştırmakla görevli elçilerdir."
+        "concept": "Dua (اَلدُّعَٓاءُ)",
+        "definition": "İnsanın tüm benliğiyle Yüce Allah'a yönelerek yardım, af ve iyilik dilemesidir (Bakara 186)."
       },
       {
-        "concept": "Dua",
-        "definition": "İnsanın tüm benliğiyle Yüce Allah'a yönelerek O'ndan istekte bulunması, yardım talep etmesi ve seslenmesidir."
+        "concept": "لَٓا إِلٰهَ إِلَّٓا أَنْتَ (Tevhit)",
+        "definition": "Lâ ilâhe illâ ente — 'Senden başka hiçbir ilah yoktur' (İki Medd-i Munfasıl içerir)."
       },
       {
-        "concept": "Tövbe",
-        "definition": "İnsanın işlediği hatalardan ve günahlardan pişmanlık duyarak Allah'tan af dilemesi ve bir daha yapmamaya karar vermesidir."
+        "concept": "سُبْحَانَكَ (Tespih)",
+        "definition": "Sübhâneke — 'Seni her türlü noksanlıktan tenzih ederim, Sen yücesin.'"
       },
       {
-        "concept": "Tevhit İnancı",
-        "definition": "Yüce Allah'ın bir ve tek olduğuna, O'ndan başka ilah bulunmadığına inanmak ve yalnızca O'na kulluk etmektir."
+        "concept": "إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ (İtiraf/Tövbe)",
+        "definition": "İnnî küntü mine'z-zâlimîn — 'Şüphesiz ben nefsine zulmedenlerden (hata edenlerden) oldum.'"
       },
       {
-        "concept": "Tevekkül",
-        "definition": "İnsanın üzerine düşen görevleri yaptıktan sonra işin sonucunu Allah'a bırakması ve O'na güvenmesidir."
+        "concept": "Enbiya 88 (Kurtuluş Müjdesi)",
+        "definition": "فَاسْتَجَبْنَا لَهُ وَنَجَّيْنَاهُ مِنَ الْغَمِّ وَكَذٰلِكَ نُنْجِي الْمُؤْمِن۪ينَ — Müminleri de böyle kurtarırız!"
       },
       {
-        "concept": "Kıssa",
-        "definition": "Kur'an-ı Kerim'de yer alan, geçmişteki peygamberlerin hayatından ibret verici olayları anlatan gerçek hikayelerdir."
+        "concept": "Hz. Adem Duası (A'raf 23)",
+        "definition": "رَبَّنَا ظَلَمْنَٓا أَنْفُسَنَا وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِر۪ينَ — Pişmanlık ve af duası."
       },
       {
-        "concept": "Şükür",
-        "definition": "İnsanın Yüce Allah'ın verdiği sayısız nimete karşı memnuniyetini dile getirmesi ve O'na teşekkür etmesidir."
+        "concept": "Hz. Musa Duası (Taha 25-26)",
+        "definition": "رَبِّ اشْرَحْ ل۪ي صَدْر۪ي • وَيَسِّرْ ل۪ي أَمْر۪ي — Rabbim göğsümü genişlet ve işimi kolaylaştır."
       },
       {
-        "concept": "Hz. Yunus",
-        "definition": "Kavmini terk edip denize açılan, balığın karnındayken yaptığı samimi duayla Allah tarafından affedilen peygamberdir."
-      },
-      {
-        "concept": "Zünnun",
-        "definition": "Balık sahibi anlamına gelen ve Kur'an-ı Kerim'de Hz. Yunus için kullanılan saygı ve hitap unvanıdır."
-      },
-      {
-        "concept": "Pişmanlık",
-        "definition": "Yapılan yanlış bir davranışın veya hatanın ardından duyulan derin üzüntü ve durumu düzeltme isteğidir."
+        "concept": "Hadis Müjdesi (Tirmizi)",
+        "definition": "Peygamberimiz: 'Zünnûn'un duasını okuyan bir Müslümanın duasına Allah mutlaka karşılık verir' buyurmuştur."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "activityLink",
-    "isPublished": true,
     "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
     "activityType": "/oyunlar/kelime-avi/oyun",
     "courseId": "jNuWVWjo3Mq4RegZIVVH",
     "unitId": "ACNDvhlmgWO1ai3MBYxa",
-    "topicId": "1RxZbvVNal10dHsychMJ"
+    "topicId": "1RxZbvVNal10dHsychMJ",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Hz. Yunus'un duası tevhit tespih ve samimi pişmanlık ifadeleriyle kurtuluşun kapısını açar.",
+    "scrambledSentence": "tevhit kurtuluşun açar. tespih samimi pişmanlık Yunus'un ifadeleriyle duası kapısını Hz. ve",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "3. Peygamber Duaları: Hz. Yunus'un Duası - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Hz. Yunus'un Duası: Arapça Metin, Okunuş ve Üç Boyutu"
+      },
+      {
+        "number": 2,
+        "title": "2. Enbiya 88 Müjdesi ve Tecvit Tahlili"
+      },
+      {
+        "number": 3,
+        "title": "3. Kur'an'dan Diğer Peygamber Duaları (Hz. Adem & Hz. Musa)"
+      }
+    ],
+    "isPublished": true
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "1. Dua Kavramı ve Önemi",
-    "content": "<ul><li><strong>Duanın Sözlük Anlamı:</strong> Dua kelimesi sözlükte çağırmak, seslenmek, istemek, yalvarmak ve yardım talep etmek gibi anlamlara gelmektedir. İnsan acizliğini hissederek Yüce Yaratıcı&#x27;ya bu şekilde yönelir.</li><li><strong>Duanın Terim Anlamı:</strong> Terim olarak dua, insanın tüm benliğiyle Allah&#x27;a yönelerek O&#x27;ndan istekte bulunması ve dileklerini iletmesidir. Aynı zamanda verilen nimetlere karşılık Rabb&#x27;ine şükretmesidir.</li><li><strong>İlahi Çağrı ve Karşılık:</strong> Yüce Rabbimiz Kur&#x27;an-ı Kerim&#x27;de bana dua edin, duanızı kabul edeyim buyurarak inananların kendisine yönelmesine karşılık vereceğini bildirmiştir. Bu durum Allah ile kul arasındaki bağı güçlendirir.</li><li><strong>Peygamberlerin Duaları:</strong> Peygamberler de diğer insanlar gibi birer insan olup bazen yanılgıya düşebilirler. Böyle zor anlarda hemen Allah&#x27;a (cc) dua ederek O&#x27;ndan bağışlanma ve af dilerler.</li></ul>"
+    "title": "1. Hz. Yunus'un Duası: Arapça Metin, Okunuş ve Üç Boyutu",
+    "content": "<ul><li><strong>Arapça Metin (Enbiya 87):</strong> <mark>لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ</mark></li><li><strong>Okunuşu:</strong> <em>Lâ ilâhe illâ ente sübhâneke innî küntü mine'z-zâlimîn.</em></li><li><strong>Üç Adımlı Dua Bilinci:</strong> 1) <mark>لَٓا إِلٰهَ إِلَّٓا أَنْتَ</mark> (Tevhit: Senden başka ilah yok) • 2) <mark>سُبْحَانَكَ</mark> (Tespih: Kusursuz olan Sensin) • 3) <mark>إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ</mark> (Özeleştiri/Tövbe: Hatam sebebiyle affına sığınırım).</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "balon",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-1RxZbvVNal10dHsychMJ-9-1",
+        "question": "Hz. Yunus'un duasında yer alan 'لَٓا إِلٰهَ إِلَّٓا أَنْتَ' kısmı duanın hangi boyutunu oluşturur?",
+        "options": [
+          "Yemin",
+          "Tevhit (Allah'ın birliğini ikrar)",
+          "Tebrik",
+          "Şükür"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-1RxZbvVNal10dHsychMJ-9-2",
+        "question": "Enbiya 87'deki 'أَنْتَ' ve 'كُنْتُ' kelimelerindeki ortak tecvit kuralı hangisidir?",
+        "options": [
+          "İzhar",
+          "İdgam-ı Bilâgunne",
+          "İklap",
+          "İhfa (نْ + ت)"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-1RxZbvVNal10dHsychMJ-9-3",
+        "question": "Enbiya 88. ayetteki 'وَكَذٰلِكَ نُنْجِي الْمُؤْمِن۪ينَ' cümlesi müminlere neyi müjdeler?",
+        "options": [
+          "Uzun yolculukları",
+          "Samimi dua eden müminlerin de kederden kurtarılacağını",
+          "Zenginlik verileceğini",
+          "Yalnızca sabretmelerini"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-1RxZbvVNal10dHsychMJ-9-4",
+        "question": "'رَبِّ اشْرَحْ ل۪ي صَدْر۪ي • وَيَسِّرْ ل۪ي أَمْر۪ي' (Rabbim işimi kolaylaştır) duası hangi peygambere aittir?",
+        "options": [
+          "Hz. Musa (Taha 25-26)",
+          "Hz. Nuh",
+          "Hz. Yusuf",
+          "Hz. Süleyman"
+        ],
+        "correctAnswerIndex": 0
+      }
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "2. Hz. Yunus'un Kıssası ve Duası",
-    "content": "<ul><li><strong>Öfkeyle Ayrılış:</strong> Yüce Allah&#x27;ın izni olmadan kavmini terk eden Hz. Yunus öfkelenerek halkından uzaklaşmıştır. Kendisini asla sıkıştırmayacağını sanarak oradan ayrılması onun için büyük bir imtihan olmuştur.</li><li><strong>Karanlıklar İçinde Sığınış:</strong> Yaşadığı olaylar sonucunda balığın karnında karanlıklar içinde kalan Hz. Yunus hatasının farkına varmıştır. Senden başka hiçbir ilah yoktur diyerek Yüce Allah&#x27;a sığınmıştır.</li><li><strong>Nefse Zulüm İtirafı:</strong> Hz. Yunus duasında Seni eksikliklerden uzak tutarım, ben gerçekten nefsine zulmedenlerden oldum ifadelerini kullanmıştır. Bu sözler onun derin pişmanlığını açıkça göstermektedir.</li><li><strong>Kurtuluş ve Tevhit:</strong> Yaşadığı tüm zorluklara rağmen tevhit inancından asla vazgeçmeyen Hz. Yunus&#x27;un duası kabul edilmiştir. Yüce Allah onu hapsolduğu balığın karnından sağ salim kurtarmıştır.</li></ul>"
+    "title": "2. Enbiya 88 Müjdesi ve Tecvit Tahlili",
+    "content": "<ul><li><strong>88. Ayet:</strong> <mark>فَاسْتَجَبْنَا لَهُ وَنَجَّيْنَاهُ مِنَ الْغَمِّ وَكَذٰلِكَ نُنْجِي الْمُؤْمِن۪ينَ</mark> — Allah sadece Hz. Yunus'u değil, aynı içtenlikle dua eden tüm müminleri kederden kurtaracağını vaat etmiştir.</li><li><strong>Tecvit Tahlili:</strong> <mark>لَٓا إِلٰهَ</mark> ve <mark>إِلَّٓا أَنْتَ</mark> (Medd-i Munfasıl), <mark>أَنْتَ</mark> ve <mark>كُنْتُ</mark> (İhfa!), <mark>الظَّالِم۪ينَ</mark> (Elif-Lâm Şemsiye + kalın peltek <mark>ظ</mark> + durunca Medd-i Arız).</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Hz. Yunus'un Enbiya 87'deki duası Tevhit ([1]), Tespih (سُبْحَانَكَ) ve İtiraf (إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ) aşamalarından oluşur.\nEnbiya 88. ayette Allah onun duasını kabul edip '[2] (وَكَذٰلِكَ نُنْجِي الْمُؤْمِن۪ينَ)' buyurmuştur.\nZor bir işe başlarken ise Hz. Musa'nın '[3] (رَبِّ اشْرَحْ ل۪ي صَدْر۪ي • وَيَسِّرْ ل۪ي أَمْر۪ي)' duasını okuyabiliriz.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "لَٓا إِلٰهَ إِلَّٓا أَنْتَ",
+        "hint": "Senden başka ilah yok"
+      },
+      {
+        "id": "2",
+        "targetWord": "müminleri de böyle kurtarırız",
+        "hint": "Kurtuluş müjdesi"
+      },
+      {
+        "id": "3",
+        "targetWord": "Rabbim işimi kolaylaştır",
+        "hint": "Taha 25-26"
+      }
+    ],
+    "distractors": [
+      "Subhaneke",
+      "İhlas"
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "3. Kur'an-ı Kerim'de Diğer Peygamber Duaları",
-    "content": "<ul><li><strong>Hz. Âdem ve Hz. Havva&#x27;nın Tövbesi:</strong> Şeytanın aldatmasıyla hataya düşen Hz. Âdem ve eşi Hz. Havva büyük bir pişmanlık yaşamıştır. Ey Rabbimiz, biz kendimize zulmettik diyerek bağışlanma dilemişlerdir.</li><li><strong>Hz. Eyyüb&#x27;ün Şifa Duası:</strong> Hz. Eyyüb de ağır hastalığından kurtulmak için Rabb&#x27;ine sığınmıştır. Şüphesiz ki ben derde uğradım, sen ise merhametlilerin en merhametlisisin diyerek şifa istemiştir.</li><li><strong>Hz. Muhammed&#x27;in Tevekkülü:</strong> Hz. Muhammed zorluklara göğüs gererken dayanağının yalnızca Allah olduğunu belirtmiştir. Bana Allah yeter, O&#x27;ndan başka ilah yoktur diyerek yalnızca O&#x27;na tevekkül etmiştir.</li><li><strong>Duaların Ortak Yönü:</strong> Kur&#x27;an&#x27;da yer alan tüm peygamber duaları samimiyet, teslimiyet ve pişmanlık örnekleriyle doludur. İnsanlar bu duaları okuyarak kendi hayatlarına yön vermektedir.</li></ul>"
+    "title": "3. Kur'an'dan Diğer Peygamber Duaları (Hz. Adem & Hz. Musa)",
+    "content": "<ul><li><strong>Hz. Adem'in Tövbe Duası (A'raf 23):</strong> <mark>رَبَّنَا ظَلَمْنَٓا أَنْفُسَنَا وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِر۪ينَ</mark> ('Rabbimiz! Biz kendimize yazık ettik; eğer bizi bağışlamaz ve merhamet etmezsen hüsrana uğrayanlardan oluruz').</li><li><strong>Hz. Musa'nın Kolaylık Duası (Taha 25-26):</strong> <mark>رَبِّ اشْرَحْ ل۪ي صَدْر۪ي • وَيَسِّرْ ل۪ي أَمْر۪ي</mark> ('Rabbim! Göğsüme genişlik ver ve işimi kolaylaştır').</li></ul>",
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "4. Etkinlikler ve Çıkarılacak İlkeler",
-    "content": "<ul><li><strong>Öfke ile Hareket Etmek:</strong> Hz. Yunus&#x27;un kıssasından hareketle öfke ile karar vermenin yanlış sonuçlar doğurabileceği anlaşılır. İnsan öfkelendiğinde sakinleşmeli ve sabırlı davranmalıdır.</li><li><strong>Yanlıştan Dönme Erdemi:</strong> Yapılan bir yanlıştan duyulan pişmanlık insanı olgunlaştırır ve doğru yolu bulmasını sağlar. Hata yapmak insana mahsustur önemli olan hemen af dilemektir.</li><li><strong>3-2-1 Çıkış Kartları:</strong> Öğrenciler ders sonunda öğrendikleri iki mesaj, akıllarında kalan bir soru ve çıkardıkları üç ilkeyi özetler. Bu yöntem öğrenmenin kalıcılığını artırır.</li><li><strong>Öz Değerlendirme Süreci:</strong> Etkinlikler sonrasında kullanılan öz değerlendirme formları öğrencilerin kendi gelişimlerini izlemelerini sağlar. Böylece bireyler eksik yönlerini fark edip kapatabilir.</li></ul>"
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-1RxZbvVNal10dHsychMJ-13-1",
+        "question": "Hz. Adem ve Hz. Havva'nın tövbe ederken okudukları 'رَبَّنَا ظَلَمْنَٓا أَنْفُسَنَا...' duası hangi surede yer alır?",
+        "options": [
+          "Fatiha Suresi",
+          "İhlas Suresi",
+          "A'raf Suresi 23. ayet",
+          "Kevser Suresi"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-1RxZbvVNal10dHsychMJ-13-2",
+        "question": "Hz. Yunus'un duasındaki 'سُبْحَانَكَ' (Sübhâneke) kelimesinin anlamı nedir?",
+        "options": [
+          "Seni tüm eksikliklerden tenzih ederim, Sen yücesin",
+          "İşimi kolaylaştır",
+          "Bizi affet",
+          "Bana yardım et"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-1RxZbvVNal10dHsychMJ-13-3",
+        "question": "Enbiya 87. ayetteki 'لَٓا إِلٰهَ إِلَّٓا أَنْتَ' ifadesinde hangi med çeşidi iki kez tekrarlanır?",
+        "options": [
+          "Medd-i Lazım",
+          "Medd-i Munfasıl",
+          "Medd-i Lin",
+          "Medd-i Muttasıl"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-1RxZbvVNal10dHsychMJ-13-4",
+        "question": "Bakara Suresi 186. ayette Yüce Allah dua edenlerle ilgili ne vaat etmiştir?",
+        "options": [
+          "Sadece sabredin der",
+          "Cevabı erteler",
+          "Aracı koyun der",
+          "Bana dua ettiği vakit dua edenin dileğine karşılık veririm"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
   },
   {
     "type": "flashcard",
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Peygamber",
-        "definition": "Yüce Allah'ın insanlar arasından seçtiği, insanlara ilahi mesajları ve emirleri ulaştırmakla görevli elçilerdir."
+        "term": "لَٓا إِلٰهَ إِلَّٓا أَنْتَ (Tevhit)",
+        "definition": "Lâ ilâhe illâ ente — Senden başka ilah yoktur (2 adet Medd-i Munfasıl)."
       },
       {
-        "term": "Dua",
-        "definition": "İnsanın tüm benliğiyle Yüce Allah'a yönelerek O'ndan istekte bulunması, yardım talep etmesi ve seslenmesidir."
+        "term": "سُبْحَانَكَ (Tespih)",
+        "definition": "Sübhâneke — Seni bütün noksanlıklardan uzak tutar, yüceltirim."
       },
       {
-        "term": "Tövbe",
-        "definition": "İnsanın işlediği hatalardan ve günahlardan pişmanlık duyarak Allah'tan af dilemesi ve bir daha yapmamaya karar vermesidir."
+        "term": "إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ (Tövbe/İtiraf)",
+        "definition": "İnnî küntü mine'z-zâlimîn — Gerçekten ben nefsine yazık edenlerden oldum."
       },
       {
-        "term": "Tevhit İnancı",
-        "definition": "Yüce Allah'ın bir ve tek olduğuna, O'ndan başka ilah bulunmadığına inanmak ve yalnızca O'na kulluk etmektir."
+        "term": "وَكَذٰلِكَ نُنْجِي الْمُؤْمِن۪ينَ (Enbiya 88)",
+        "definition": "Ve kezâlike nünci'l-mü'minîn — İşte müminleri böyle kurtuluşa erdiririz."
       },
       {
-        "term": "Tevekkül",
-        "definition": "İnsanın üzerine düşen görevleri yaptıktan sonra işin sonucunu Allah'a bırakması ve O'na güvenmesidir."
+        "term": "رَبَّنَا ظَلَمْنَٓا أَنْفُسَنَا... (Hz. Adem Duası)",
+        "definition": "A'raf 23: Rabbimiz! Kendimize yazık ettik; bizi bağışlamazsan hüsrana uğrarız."
       },
       {
-        "term": "Kıssa",
-        "definition": "Kur'an-ı Kerim'de yer alan, geçmişteki peygamberlerin hayatından ibret verici olayları anlatan gerçek hikayelerdir."
+        "term": "رَبِّ اشْرَحْ ل۪ي صَدْر۪ي • وَيَسِّرْ ل۪ي أَمْر۪ي",
+        "definition": "Taha 25-26 (Hz. Musa): Rabbim! Göğsümü genişlet ve işimi kolaylaştır."
       },
       {
-        "term": "Şükür",
-        "definition": "İnsanın Yüce Allah'ın verdiği sayısız nimete karşı memnuniyetini dile getirmesi ve O'na teşekkür etmesidir."
+        "term": "أَنْتَ / كُنْتُ / أَنْفُسَنَا (İhfa Örnekleri)",
+        "definition": "Peygamber dualarındaki sakin nun + ت/ف buluşmaları ihfayla okunur."
       },
       {
-        "term": "Hz. Yunus",
-        "definition": "Kavmini terk edip denize açılan, balığın karnındayken yaptığı samimi duayla Allah tarafından affedilen peygamberdir."
-      },
-      {
-        "term": "Zünnun",
-        "definition": "Balık sahibi anlamına gelen ve Kur'an-ı Kerim'de Hz. Yunus için kullanılan saygı ve hitap unvanıdır."
-      },
-      {
-        "term": "Pişmanlık",
-        "definition": "Yapılan yanlış bir davranışın veya hatanın ardından duyulan derin üzüntü ve durumu düzeltme isteğidir."
+        "term": "Samimi Dua Adabı",
+        "definition": "Önce Allah'ı övmek, hatayı kabullenmek ve ümitsizliğe kapılmadan af dilemek."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "correctAnswer": "KISSA",
-        "scrambledWord": "SASIK",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kıssa\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (اَلدُّعَٓاءُ — Yakarış): \"DUA\"",
+        "scrambledWord": "AUD",
+        "correctAnswer": "DUA"
       },
       {
-        "correctAnswer": "PEYGAMBER",
-        "scrambledWord": "YAGEEPBMR",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Peygamber\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (لَٓا إِلٰهَ إِلَّٓا أَنْتَ): \"TEVHİT\"",
+        "scrambledWord": "VTEHİT",
+        "correctAnswer": "TEVHİT"
       },
       {
-        "correctAnswer": "PIŞMANLIK",
-        "scrambledWord": "NIAIMŞLKP",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Pişmanlık\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (سُبْحَانَكَ): \"TESPİH\"",
+        "scrambledWord": "EPTSHİ",
+        "correctAnswer": "TESPİH"
       },
       {
-        "correctAnswer": "TEVEKKÜL",
-        "scrambledWord": "EÜEKTLVK",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevekkül\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ): \"TÖVBE\"",
+        "scrambledWord": "VBETÖ",
+        "correctAnswer": "TÖVBE"
       },
       {
-        "correctAnswer": "TÖVBE",
-        "scrambledWord": "BÖVET",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tövbe\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (نُنْجِي الْمُؤْمِن۪ينَ): \"KURTULUŞ\"",
+        "scrambledWord": "TUUKRLŞU",
+        "correctAnswer": "KURTULUŞ"
       },
       {
-        "correctAnswer": "ZÜNNUN",
-        "scrambledWord": "NNZUNÜ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Zünnun\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (وَيَسِّرْ ل۪ي أَمْر۪ي): \"KOLAYLIK\"",
+        "scrambledWord": "OLAKKYIL",
+        "correctAnswer": "KOLAYLIK"
       },
       {
-        "correctAnswer": "ŞÜKÜR",
-        "scrambledWord": "ÜRÜKŞ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şükür\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (وَتَرْحَمْنَا): \"MERHAMET\"",
+        "scrambledWord": "AERMMHET",
+        "correctAnswer": "MERHAMET"
       },
       {
-        "correctAnswer": "TEVHIT İNANCI",
-        "scrambledWord": " AHIIİVCENTNT",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevhit İnancı\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (أَنْتَ ve كُنْتُ kuralı): \"İHFA\"",
+        "scrambledWord": "İFAH",
+        "correctAnswer": "İHFA"
       }
-    ]
-  },
-  {
-    "type": "categoryTable",
-    "isPublished": true,
-    "title": "3. Peygamber Duaları: Hz. Yunus'un Duası - Sınıflandırma Tablosu",
-    "tableTitle": "3. Peygamber Duaları: Hz. Yunus'un Duası Kavram ve Bilgi Tablosu",
-    "description": "Kur'an-ı Kerim'de geçen peygamber duaları ve Hz. Yunus'un tövbe kıssası.",
-    "categories": [
-      {
-        "name": "1. Dua Kavramı ve Önemi",
-        "badge": "Duanın sözlük ve terim anlamı ile insan hayat",
-        "color": "emerald",
-        "items": [
-          "Duanın Sözlük Anlamı: Dua kelimesi sözlükte çağırmak, seslenmek, istemek, yalvarmak ve yardım talep etmek gibi anlamlara gelmektedir. İnsan acizliğini hissederek Yüce Yaratıcı'ya bu şekilde yönelir.",
-          "Duanın Terim Anlamı: Terim olarak dua, insanın tüm benliğiyle Allah'a yönelerek O'ndan istekte bulunması ve dileklerini iletmesidir. Aynı zamanda verilen nimetlere karşılık Rabb'ine şükretmesidir."
-        ]
-      },
-      {
-        "name": "2. Hz. Yunus'un Kıssası ve Duası",
-        "badge": "Hz. Yunus'un yaşadığı olaylar ve Enbiya sures",
-        "color": "amber",
-        "items": [
-          "Öfkeyle Ayrılış: Yüce Allah'ın izni olmadan kavmini terk eden Hz. Yunus öfkelenerek halkından uzaklaşmıştır. Kendisini asla sıkıştırmayacağını sanarak oradan ayrılması onun için büyük bir imtihan olmuştur.",
-          "Karanlıklar İçinde Sığınış: Yaşadığı olaylar sonucunda balığın karnında karanlıklar içinde kalan Hz. Yunus hatasının farkına varmıştır. Senden başka hiçbir ilah yoktur diyerek Yüce Allah'a sığınmıştır."
-        ]
-      },
-      {
-        "name": "3. Kur'an-ı Kerim'de Diğer Peygamber Duaları",
-        "badge": "Hz. Âdem, Hz. Eyyüb ve Hz. Muhammed'in örnek ",
-        "color": "indigo",
-        "items": [
-          "Hz. Âdem ve Hz. Havva'nın Tövbesi: Şeytanın aldatmasıyla hataya düşen Hz. Âdem ve eşi Hz. Havva büyük bir pişmanlık yaşamıştır. Ey Rabbimiz, biz kendimize zulmettik diyerek bağışlanma dilemişlerdir.",
-          "Hz. Eyyüb'ün Şifa Duası: Hz. Eyyüb de ağır hastalığından kurtulmak için Rabb'ine sığınmıştır. Şüphesiz ki ben derde uğradım, sen ise merhametlilerin en merhametlisisin diyerek şifa istemiştir."
-        ]
-      }
-    ]
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Allah dua edenlere karşılık vereceğini vaat etmiştir",
-    "scrambledSentence": "Allah etmiştir edenlere karşılık dua vereceğini vaat"
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "Hz. Yunus'un duası tevhit inancını dile getirir",
-    "scrambledSentence": "inancını Yunus'un Hz. getirir tevhit duası dile"
-  },
-  {
-    "type": "trueFalseList",
-    "isPublished": true,
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
-    "questions": [
-      {
-        "statement": "Dua, insanın tüm benliğiyle Yüce Allah'a yönelmesidir.",
-        "isTrue": true
-      },
-      {
-        "statement": "Yüce Allah, dua edenlerin çağrısına karşılık vermeyeceğini bildirmiştir.",
-        "isTrue": false
-      },
-      {
-        "statement": "Peygamberler zor anlarında Allah'a dua etmiştir.",
-        "isTrue": true
-      },
-      {
-        "statement": "Hz. Yunus, öfkeyle kavminden ayrılmıştır.",
-        "isTrue": true
-      }
-    ]
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 1",
-    "question": "İnsanın tüm benliğiyle Yüce Allah'a yönelerek istekte bulunmasına ne denir?",
-    "options": [
-      "Dua",
-      "Kıssa",
-      "Tövbe",
-      "Şükür"
     ],
-    "correctAnswer": "Dua"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 2",
-    "question": "Yüce Allah dua edenlerle ilgili ne vaat etmiştir?",
-    "options": [
-      "Dualarına karşılık vereceğini",
-      "Duaların kabul edilmeyeceğini",
-      "Sadece peygamberlerin duasını kabul edeceğini",
-      "Duaların gizli yapılması gerektiğini"
-    ],
-    "correctAnswer": "Dualarına karşılık vereceğini"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 3",
-    "question": "Hz. Yunus'un duasını hangi durumda yaptığı bildirilir?",
-    "options": [
-      "Balığın karnındayken",
-      "Gemideyken",
-      "Ninova'da vaaz verirken",
-      "Mescidde namaz kılarken"
-    ],
-    "correctAnswer": "Balığın karnındayken"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "İnsanın Allah'a yönelip istekte bulunmasına ___ denir.",
-    "options": [
-      "dua",
-      "tövbe",
-      "şükür",
-      "kıssa"
-    ],
-    "correctAnswer": "dua"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Hz. Yunus'a verilen, balık sahibi anlamındaki unvan ___dur.",
-    "options": [
-      "Zünnun",
-      "Zülkifl",
-      "Zülkarneyn",
-      "Zekeriyya"
-    ],
-    "correctAnswer": "Zünnun"
+    "isPublished": true
   },
   {
     "type": "notebookNote",
-    "isPublished": true,
     "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
-    "noteTitle": "3. Peygamber Duaları: Hz. Yunus'un Duası - Önemli Ders Notları & Anahtar Kavramlar",
-    "suggestedMinutes": 6,
+    "noteTitle": "3. Peygamber Duaları: Hz. Yunus'un Duası - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "[BAŞLIK] DUA VE ÖNEMI",
-      "1. Dua, insanın tüm benliğiyle Yüce Allah'a yönelerek istekte bulunmasıdır.",
-      "2. Yüce Allah dua edenlerin çağrısına karşılık vereceğini vadetmiştir.",
-      "3. Peygamberler de zor anlarında Allah'a dua ederek af dilemişlerdir.",
-      "[BAŞLIK] HZ. YUNUS'UN KISSASI",
-      "4. Hz. Yunus öfkeyle kavminden ayrılmış ve balığın karnında kalmıştır.",
-      "5. Balık karnındayken yaptığı dua ile tevhit inancını ve pişmanlığını dile getirmiştir.",
-      "6. Yüce Allah onun samimi duasını kabul ederek sıkıntıdan kurtarmıştır.",
-      "[BAŞLIK] PEYGAMBER DUALARINDAN ALINACAK DERSLER",
-      "7. Hata yaptığımızda Hz. Âdem gibi hemen pişman olup af dilemeliyiz.",
-      "8. Hastalık ve zorluk anında Hz. Eyyüb gibi sabredip Allah'tan şifa istemeliyiz.",
-      "9. Hayatın her anında Hz. Muhammed gibi yalnızca Allah'a güvenip tevekkül etmeliyız."
+      "Hz. Yunus Duası (Enbiya 87): لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ (Tevhit + Tespih + Özeleştiri).",
+      "Enbiya 88'de Allah bu duaya karşılık vermiş ve tüm müminleri böyle kurtaracağını müjdelemiştir.",
+      "Hz. Adem'in tövbe duası (A'raf 23: رَبَّنَا ظَلَمْنَٓا أَنْفُسَنَا...) ve Hz. Musa'nın kolaylık duası (Taha 25-26: رَبِّ اشْرَحْ ل۪ي صَدْر۪ي...) diğer peygamber dualarıdır.",
+      "Tecvit: لَٓا إِلٰهَ / إِلَّٓا أَنْتَ (Munfasıl), أَنْتَ / كُنْتُ / أَنْفُسَنَا (İhfa)."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Peygamber",
-        "definition": "Yüce Allah'ın insanlar arasından seçtiği, insanlara ilahi mesajları ve emirleri ulaştırmakla görevli elçilerdir."
+        "concept": "Dua (اَلدُّعَٓاءُ)",
+        "definition": "İnsanın tüm benliğiyle Yüce Allah'a yönelerek yardım, af ve iyilik dilemesidir (Bakara 186)."
       },
       {
-        "concept": "Dua",
-        "definition": "İnsanın tüm benliğiyle Yüce Allah'a yönelerek O'ndan istekte bulunması, yardım talep etmesi ve seslenmesidir."
+        "concept": "لَٓا إِلٰهَ إِلَّٓا أَنْتَ (Tevhit)",
+        "definition": "Lâ ilâhe illâ ente — 'Senden başka hiçbir ilah yoktur' (İki Medd-i Munfasıl içerir)."
       },
       {
-        "concept": "Tövbe",
-        "definition": "İnsanın işlediği hatalardan ve günahlardan pişmanlık duyarak Allah'tan af dilemesi ve bir daha yapmamaya karar vermesidir."
+        "concept": "سُبْحَانَكَ (Tespih)",
+        "definition": "Sübhâneke — 'Seni her türlü noksanlıktan tenzih ederim, Sen yücesin.'"
       },
       {
-        "concept": "Tevhit İnancı",
-        "definition": "Yüce Allah'ın bir ve tek olduğuna, O'ndan başka ilah bulunmadığına inanmak ve yalnızca O'na kulluk etmektir."
+        "concept": "إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ (İtiraf/Tövbe)",
+        "definition": "İnnî küntü mine'z-zâlimîn — 'Şüphesiz ben nefsine zulmedenlerden (hata edenlerden) oldum.'"
       },
       {
-        "concept": "Tevekkül",
-        "definition": "İnsanın üzerine düşen görevleri yaptıktan sonra işin sonucunu Allah'a bırakması ve O'na güvenmesidir."
+        "concept": "Enbiya 88 (Kurtuluş Müjdesi)",
+        "definition": "فَاسْتَجَبْنَا لَهُ وَنَجَّيْنَاهُ مِنَ الْغَمِّ وَكَذٰلِكَ نُنْجِي الْمُؤْمِن۪ينَ — Müminleri de böyle kurtarırız!"
       },
       {
-        "concept": "Kıssa",
-        "definition": "Kur'an-ı Kerim'de yer alan, geçmişteki peygamberlerin hayatından ibret verici olayları anlatan gerçek hikayelerdir."
+        "concept": "Hz. Adem Duası (A'raf 23)",
+        "definition": "رَبَّنَا ظَلَمْنَٓا أَنْفُسَنَا وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِر۪ينَ — Pişmanlık ve af duası."
       },
       {
-        "concept": "Şükür",
-        "definition": "İnsanın Yüce Allah'ın verdiği sayısız nimete karşı memnuniyetini dile getirmesi ve O'na teşekkür etmesidir."
+        "concept": "Hz. Musa Duası (Taha 25-26)",
+        "definition": "رَبِّ اشْرَحْ ل۪ي صَدْر۪ي • وَيَسِّرْ ل۪ي أَمْر۪ي — Rabbim göğsümü genişlet ve işimi kolaylaştır."
       },
       {
-        "concept": "Hz. Yunus",
-        "definition": "Kavmini terk edip denize açılan, balığın karnındayken yaptığı samimi duayla Allah tarafından affedilen peygamberdir."
-      },
-      {
-        "concept": "Zünnun",
-        "definition": "Balık sahibi anlamına gelen ve Kur'an-ı Kerim'de Hz. Yunus için kullanılan saygı ve hitap unvanıdır."
-      },
-      {
-        "concept": "Pişmanlık",
-        "definition": "Yapılan yanlış bir davranışın veya hatanın ardından duyulan derin üzüntü ve durumu düzeltme isteğidir."
+        "concept": "Hadis Müjdesi (Tirmizi)",
+        "definition": "Peygamberimiz: 'Zünnûn'un duasını okuyan bir Müslümanın duasına Allah mutlaka karşılık verir' buyurmuştur."
       }
-    ]
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "💡 Anahtar Çıkarımlar & İpuçları",
-    "content": "<ul><li><strong>Öfkenin Sonuçları:</strong> Öfke ile hareket eden insanların aceleci kararlar alabileceğini ve bunun sonucunda zor durumlarla karşılaşabileceğini unutmamalıyız.</li><li><strong>Tövbe ve Af Dileme:</strong> Hata yapmak insanlara mahsus bir durumdur; önemli olan hatayı anladığı an samimi bir şekilde Allah&#x27;tan af dilemektir.</li><li><strong>Zorlukta Tevekkül:</strong> Başımıza gelen sıkıntılar ne kadar büyük olursa olsun, tevhit inancından ayrılmadan yalnızca Allah&#x27;a sığınmalıyız.</li><li><strong>Duanın Anlamı:</strong> Duanın sadece kelimeleri ezberlemek değil, tüm benlikle Allah&#x27;a yönelmek ve O&#x27;ndan yardım istemek olduğunu bilmeliyiz.</li></ul>"
+    "type": "categoryTable",
+    "title": "📊 Peygamber Duaları: Hz. Yunus'un Duası - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "Kur'an'dan Peygamber Duaları — Arapça, Okunuş ve Tecvit",
+    "description": "Hz. Yunus, Hz. Adem ve Hz. Musa'nın Kur'an'da yer alan duaları:",
+    "categories": [
+      {
+        "name": "Hz. Yunus (Enbiya 87)",
+        "badge": "Kurtuluş Duası",
+        "color": "emerald",
+        "items": [
+          "لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ",
+          "Boyutlar: Tevhit + Tespih + İtiraf",
+          "Tecvit: Munfasıl + İhfa (أَنْتَ / كُنْتُ)"
+        ]
+      },
+      {
+        "name": "Hz. Adem (A'raf 23)",
+        "badge": "Tövbe Duası",
+        "color": "amber",
+        "items": [
+          "رَبَّنَا ظَلَمْنَٓا أَنْفُسَنَا وَإِنْ لَمْ تَغْفِرْ لَنَا...",
+          "Tecvit: ظَلَمْنَٓا أَنْفُسَنَا (Munfasıl + İhfa)"
+        ]
+      },
+      {
+        "name": "Hz. Musa (Taha 25-26)",
+        "badge": "Kolaylık Duası",
+        "color": "indigo",
+        "items": [
+          "رَبِّ اشْرَحْ ل۪ي صَدْر۪ي • وَيَسِّرْ ل۪ي أَمْر۪ي",
+          "İstek: İç huzuru ve işte kolaylık"
+        ]
+      }
+    ],
+    "isPublished": true
   },
   {
-    "type": "activityLink",
-    "isPublished": true,
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "unitId": "ACNDvhlmgWO1ai3MBYxa",
-    "topicId": "1RxZbvVNal10dHsychMJ"
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Hz. Yunus duasında önce Allah'ı yüceltmiş sonra kendi hatasını itiraf etmiştir.",
+    "scrambledSentence": "etmiştir. sonra duasında yüceltmiş Yunus hatasını kendi itiraf Allah'ı önce Hz.",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Yüce Allah samimiyetle dua eden müminleri sıkıntıdan kurtaracağını müjdelemiştir.",
+    "scrambledSentence": "müminleri sıkıntıdan Allah kurtaracağını samimiyetle eden müjdelemiştir. dua Yüce",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Hz. Musa Allah'tan gönül genişliği ve işlerinde kolaylık dilemiştir.",
+    "scrambledSentence": "Hz. dilemiştir. Allah'tan gönül işlerinde ve Musa genişliği kolaylık",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Hz. Yunus'un 'لَٓا إِلٰهَ إِلَّٓا أَنْتَ سُبْحَانَكَ إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ' duası Enbiya Suresi 87. ayette geçer.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Allah yalnızca peygamberlerin dualarını kabul eder, sıradan müminlerin dualarına karşılık vermez.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "Hz. Musa'nın Taha 25-26'daki 'رَبِّ اشْرَحْ ل۪ي صَدْر۪ي • وَيَسِّرْ ل۪ي أَمْر۪ي' duası iş kolaylığı istemek için okunur.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Hz. Yunus'un duasındaki 'إِنّ۪ي كُنْتُ مِنَ الظَّالِم۪ينَ' ifadesinin Türkçe anlamı nedir?",
+    "options": [
+      "Senden başka ilah yoktur",
+      "Seni tüm eksikliklerden tenzih ederim",
+      "Gerçekten ben kendine yazık edenlerden oldum",
+      "İşimi kolaylaştır"
+    ],
+    "correctAnswer": "Gerçekten ben kendine yazık edenlerden oldum",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "'ظَلَمْنَٓا أَنْفُسَنَا' (A'raf 23) ifadesindeki 'ظَلَمْنَٓا أَنْفُسَنَا' arasında hangi med vardır?",
+    "options": [
+      "Medd-i Munfasıl",
+      "Medd-i Muttasıl",
+      "Medd-i Lazım",
+      "Medd-i Lin"
+    ],
+    "correctAnswer": "Medd-i Munfasıl",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "Zor bir sınava veya göreve başlarken hangi peygamberin 'Rabbim göğsümü genişlet ve işimi kolaylaştır' duasını okumak çok uygundur?",
+    "options": [
+      "Hz. Musa (Taha 25-26)",
+      "Ebu Leheb",
+      "Karun",
+      "Nemrut"
+    ],
+    "correctAnswer": "Hz. Musa (Taha 25-26)",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Hz. Yunus duasında Allah'ı tenzih etmek için ___ (سُبْحَانَكَ) ifadesini söyler.",
+    "options": [
+      "Sübhâneke",
+      "Hamîdün",
+      "Samed",
+      "Kevser"
+    ],
+    "correctAnswer": "Sübhâneke",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Enbiya 88. ayette 'وَكَذٰلِكَ نُنْجِي ___' (İşte müminleri böyle kurtarırız) buyrulur.",
+    "options": [
+      "الْمُؤْمِن۪ينَ (el-mü'minîn)",
+      "الْكَافِر۪ينَ",
+      "الْعَالَم۪ينَ",
+      "الشَّيَاط۪ينَ"
+    ],
+    "correctAnswer": "الْمُؤْمِن۪ينَ (el-mü'minîn)",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Hz. Adem'in 'رَبَّنَا ___ أَنْفُسَنَا' duası pişmanlık ve af talebidir.",
+    "options": [
+      "ظَلَمْنَٓا (zalemnâ)",
+      "أَعْطَيْنَا",
+      "صَلَّيْتَ",
+      "نَجَّيْنَا"
+    ],
+    "correctAnswer": "ظَلَمْنَٓا (zalemnâ)",
+    "isPublished": true
   }
 ]

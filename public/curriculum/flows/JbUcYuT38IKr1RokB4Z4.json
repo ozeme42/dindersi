@@ -1,405 +1,537 @@
 [
   {
     "type": "hookQuestion",
-    "isPublished": true,
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "question": "Kalbe gelen kötü düşüncelerden nasıl korunabiliriz?",
-    "thoughtStarter": "Nâs Suresi'nde sığındığımız ilahi isimlerin anlamlarını arkadaşlarınızla paylaşın."
+    "question": "Kur'an-ı Kerim'in ilk suresi Fatiha ile 'Allah'a hamt' ederek başlarken, en son suresi Nâs ile neden 'vesveseden Allah'a sığınarak' tamamlıyoruz?",
+    "thoughtStarter": "Nâs Suresi'nin (سُورَةُ النَّاسِ) 6 ayetini Arapça metni, okunuşu, tecvit kuralları ve anlamıyla öğrenelim.",
+    "isPublished": true
   },
   {
     "type": "objectiveList",
-    "isPublished": true,
     "title": "🎯 Öğrenme Hedefleri",
     "items": [
-      "1. Nâs Suresinin Kimliği ve Temel Özellikleri konusunu açıklayabileceksiniz.",
-      "2. Nâs Suresinde Geçen İlahî İsimler ve Anlamları konusunu açıklayabileceksiniz.",
-      "3. Vesvese ve Korunma Yolları konusunu açıklayabileceksiniz.",
-      "4. Muavvizeteyn ve Peygamberimizin Uygulamaları konusunu açıklayabileceksiniz.",
-      "Konuyla ilgili temel kavramları ve kuralları günlük Kur'an okumamıza uygulayabileceksiniz."
-    ]
+      "Nâs Suresi'nin 6 ayetini Arapça harekeli metni ve tecvitli okunuşuyla ezbere okuyabileceksiniz.",
+      "İlk üç ayette anılan Rab (رَبِّ النَّاسِ), Melik (مَلِكِ النَّاسِ) ve İlah (إِلٰهِ النَّاسِ) sıfatlarını açıklayabileceksiniz.",
+      "Vesvas-ı Hannas (اَلْوَسْوَاسِ الْخَنَّاسِ) kavramını ve kötü telkinlere karşı Allah'a sığınma bilincini kavrayabileceksiniz."
+    ],
+    "isPublished": true
   },
   {
     "type": "conceptExplanation",
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Nâs Suresi",
-        "definition": "Kur'an-ı Kerim'in yüz on dördüncü ve son suresidir. Medine Dönemi'nde indirilmiş olup altı ayetten oluşmaktadır."
+        "concept": "Nâs Suresi (سُورَةُ النَّاسِ)",
+        "definition": "Kur'an-ı Kerim'in 114. ve en son suresidir; 6 ayettir."
       },
       {
-        "concept": "Nâs",
-        "definition": "Surenin adı olan nâs kelimesi sözlükte insanlar anlamına gelir. Surede insanlara yönelik ilahi uyarılara yer verilir."
+        "concept": "رَبِّ النَّاسِ (1. Ayet)",
+        "definition": "قُلْ أَعُوذُ بِرَبِّ النَّاسِ — İnsanların Rabbine (yaratıp terbiye edip koruyanına) sığınırım."
       },
       {
-        "concept": "Rab",
-        "definition": "Yaratan, olgunlaştıran, besleyip büyüten demektir. Ayrıca tüm varlıkları gözeten ve onların rızkını veren anlamlarına gelir."
+        "concept": "مَلِكِ النَّاسِ (2. Ayet)",
+        "definition": "Meliki'n-nâs — İnsanların tek hükümdarına, gerçek yöneticisine."
       },
       {
-        "concept": "Melik",
-        "definition": "Her şeyin sahibi ve varlıklar üzerinde her türlü hakka sahip olan anlamlarına gelir. Müslümanlar bu hakikate iman ederler."
+        "concept": "إِلٰهِ النَّاسِ (3. Ayet)",
+        "definition": "İlâhi'n-nâs — İnsanların tek ilahına, yalnızca kendisine ibadet edilenine."
       },
       {
-        "concept": "İlah",
-        "definition": "Tapınılan, yüceliği karşısında hayranlık duyulan, gönülden bağlanılıp sığınılan ve duyularla idrak edilemeyen varlık demektir."
+        "concept": "اَلْوَسْوَاسِ الْخَنَّاسِ (4. Ayet)",
+        "definition": "مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ — Allah anılınca sinip geri çekilen sinsi vesvesecinin şerrinden."
       },
       {
-        "concept": "Vesvese",
-        "definition": "Şeytanın aldatması ve kötü insanların etkisiyle kalbe gelen olumsuz düşünceler anlamına gelir."
+        "concept": "ف۪ي صُدُورِ النَّاسِ (5. Ayet)",
+        "definition": "اَلَّذ۪ي يُوَسْوِسُ ف۪ي صُدُورِ النَّاسِ — İnsanların göğüslerine / kalplerine vesvese (kötü düşünce) fısıldayan."
       },
       {
-        "concept": "Muavvizeteyn",
-        "definition": "Her türlü kötülükten Allah'a sığınmayla başlayan Felak ve Nâs surelerinin ikisine birden verilen ortak isimdir."
+        "concept": "مِنَ الْجِنَّةِ وَالنَّاسِ (6. Ayet)",
+        "definition": "Mine'l-cinneti ve'n-nâs — Hem cinlerden hem de insanlardan olan vesvesecilerden."
       },
       {
-        "concept": "Medine Dönemi",
-        "definition": "Hz. Muhammed'in Mekke'den Medine'ye hicretinden sonra başlayan ve Nâs suresinin de indirildiği kutsal zaman dilimidir."
-      },
-      {
-        "concept": "Hat",
-        "definition": "Kur'an-ı Kerim ayetlerinin estetik ve güzel bir yazı sanatı ile kağıda veya levhalara aktarılmasıdır."
-      },
-      {
-        "concept": "Ezberleme",
-        "definition": "Kur'an-ı Kerim ayetlerini mahreç ve tecvit kurallarına dikkat ederek hafızaya kaydetme sürecidir."
+        "concept": "Muavvizeteyn (اَلْمُعَوِّذَتَيْنِ)",
+        "definition": "Felak ve Nâs surelerinin ikisine birden verilen 'iki koruyucu/sığınma suresi' ismidir."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "activityLink",
-    "isPublished": true,
     "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
     "activityType": "/oyunlar/kelime-avi/oyun",
     "courseId": "jNuWVWjo3Mq4RegZIVVH",
     "unitId": "ACNDvhlmgWO1ai3MBYxa",
-    "topicId": "JbUcYuT38IKr1RokB4Z4"
+    "topicId": "JbUcYuT38IKr1RokB4Z4",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Kur'an'ın son suresi olan Nâs suresi vesveseden insanın Rabbine sığınmayı öğretir.",
+    "scrambledSentence": "Nâs sığınmayı suresi olan Rabbine son vesveseden suresi insanın öğretir. Kur'an'ın",
+    "isPublished": true
+  },
+  {
+    "type": "topicOutline",
+    "title": "4. Nâs Suresi ve Anlamı - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "1. Nâs Suresi: Tam Arapça Metin ve Okunuşu (6 Ayet)"
+      },
+      {
+        "number": 2,
+        "title": "2. Surenin Üç İlahi Sıfatı ve Vesveseden Korunma"
+      },
+      {
+        "number": 3,
+        "title": "3. Tecvit Noktaları ve Peygamberimizin Sünneti"
+      }
+    ],
+    "isPublished": true
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "1. Nâs Suresinin Kimliği ve Temel Özellikleri",
-    "content": "<ul><li><strong>Sure Silsilesi:</strong> Kur&#x27;an-ı Kerim&#x27;in yüz on dördüncü ve son suresidir. Bu özelliğiyle Kur&#x27;an&#x27;ın kapanış bölümünde yer almaktadır.</li><li><strong>İniş Dönemi:</strong> Medine Dönemi&#x27;nde indirilmiştir. İslam toplumunun gelişim süreçlerine uygun olarak nazil olmuştur.</li><li><strong>Ayet Miktarı:</strong> Toplam altı ayetten oluşmaktadır. Kısa yapısıyla kolayca ezberlenebilen ve okunan bir suredir.</li><li><strong>Kelime Anlamı:</strong> Surenin adı olan nâs, insanlar anlamına gelir. Sure adını içeriğinde geçen bu kelimeden almıştır.</li></ul>"
+    "title": "1. Nâs Suresi: Tam Arapça Metin ve Okunuşu (6 Ayet)",
+    "content": "<ul><li>1) <mark>قُلْ أَعُوذُ بِرَبِّ النَّاسِ</mark> (Kul eûzü birabbi'n-nâs) — De ki: İnsanların Rabbine sığınırım.</li><li>2) <mark>مَلِكِ النَّاسِ</mark> (Meliki'n-nâs) — İnsanların Melik'ine (gerçek hükümdarına).</li><li>3) <mark>إِلٰهِ النَّاسِ</mark> (İlâhi'n-nâs) — İnsanların İlahına.</li><li>4) <mark>مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ</mark> (Min şerri'l-vesvâsi'l-hannâs) — O sinsi vesvesecinin şerrinden.</li><li>5–6) <mark>اَلَّذ۪ي يُوَسْوِسُ ف۪ي صُدُورِ النَّاسِ • مِنَ الْجِنَّةِ وَالنَّاسِ</mark> — O ki insanların kalplerine vesvese verir; gerek cinlerden gerek insanlardan!</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "kutuyu-ac",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-JbUcYuT38IKr1RokB4Z4-9-1",
+        "question": "Nâs Suresi Kur'an-ı Kerim'in kaçıncı suresidir ve kaç ayettir?",
+        "options": [
+          "114. ve son sure — 6 ayet",
+          "113. sure — 5 ayet",
+          "112. sure — 4 ayet",
+          "1. sure — 7 ayet"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-JbUcYuT38IKr1RokB4Z4-9-2",
+        "question": "Nâs Suresi'nin 1, 2 ve 3. ayetlerinde sırasıyla Allah'ın hangi üç vasfı anılır?",
+        "options": [
+          "Ehad - Samed - Mecîd",
+          "Alîm - Hakîm - Kadîr",
+          "Rab (رَبِّ) - Melik (مَلِكِ) - İlah (إِلٰهِ)",
+          "Rahmân - Rahîm - Mâlik"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-JbUcYuT38IKr1RokB4Z4-9-3",
+        "question": "'اَلْوَسْوَاسِ الْخَنَّاسِ' (el-vesvâsi'l-hannâs) ifadesindeki 'Hannas' ne anlama gelir?",
+        "options": [
+          "Allah anıldığında sinip geri çekilen sinsi varlık",
+          "Yol gösteren",
+          "Çok konuşan",
+          "Çok hızlı koşan"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-JbUcYuT38IKr1RokB4Z4-9-4",
+        "question": "Nâs 6. ayetteki 'مِنَ الْجِنَّةِ وَالنَّاسِ' ifadesi vesvese kaynağının kimler olabileceğini söyler?",
+        "options": [
+          "Yalnızca hayvanlar",
+          "Yalnızca rüyalar",
+          "Hem cinlerden hem de insanlardan",
+          "Yalnızca geceler"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "2. Nâs Suresinde Geçen İlahî İsimler ve Anlamları",
-    "content": "<ul><li><strong>Rab Kavramı:</strong> Rab kelimesi sözlükte yaratan, olgunlaştıran, besleyip büyüten anlamlarına gelir. Ayrıca tüm varlıkları gözeten ve rızkını veren demektir.</li><li><strong>Melik Kavramı:</strong> Melik kelimesi her şeyin sahibi, varlıklar üzerinde her türlü hakka sahip olan anlamlarını taşır. Müslümanlar sahip oldukları nimetlerin emanet olduğunu bilir.</li><li><strong>İlah Kavramı:</strong> İlah kelimesi tapınılan, yüceliği karşısında hayranlık duyulan, gönülden bağlanılıp sığınılan varlık demektir. Evrendeki tek ilah Yüce Allah&#x27;tır.</li><li><strong>İbadet Bilinci:</strong> Yüce Allah&#x27;ı Rab, Melik ve İlah olarak kabul eden Müslümanlar O&#x27;nun emirlerini yerine getirir. Yasakladığı her türlü söz ve davranıştan uzak dururlar.</li></ul>"
+    "title": "2. Surenin Üç İlahi Sıfatı ve Vesveseden Korunma",
+    "content": "<ul><li><strong>Rab (<mark>رَبِّ</mark>), Melik (<mark>مَلِكِ</mark>), İlah (<mark>إِلٰهِ</mark>):</strong> İnsanı yaratan (Rab), koruyup yöneten (Melik) ve tek ibadet edilen (İlah) Allah'tır.</li><li><strong>Vesvese (<mark>وَسْوَاسٌ</mark>) & Hannas (<mark>خَنَّاسٌ</mark>):</strong> Kalbe gelen kötü fısıltı ve şüphedir; insan Allah'ı zikredip dua ettiğinde şeytan sinip geri çekilir (<mark>خَنَّاسٌ</mark>).</li><li><strong>6. Ayet Uyarısı:</strong> Vesvese sadece görünmez şeytandan (cinlerden) değil, kötülüğe sürükleyen kötü arkadaş ve insanlardan (<mark>وَالنَّاسِ</mark>) da gelebilir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Kur'an'ın 114. ve en son suresi olan [1] Suresi (سُورَةُ النَّاسِ) 6 ayettir.\nİlk üç ayette insanların [2], Melik'i ve İlahı olan Allah'a sığınıldığı ifade edilir.\n4–6. ayetlerde ise insanların kalplerine kötü düşünceler fısıldayan hem cinlerden hem insanlardan sinsi [3] (اَلْوَسْوَاسِ الْخَنَّاسِ) şerrinden Allah'a sığınılır.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "Nâs",
+        "hint": "Son sure"
+      },
+      {
+        "id": "2",
+        "targetWord": "Rabbine",
+        "hint": "Rabbi'n-Nâs"
+      },
+      {
+        "id": "3",
+        "targetWord": "vesvesecinin",
+        "hint": "el-Vesvâsi'l-Hannâs"
+      }
+    ],
+    "distractors": [
+      "Felak",
+      "tertil"
+    ]
   },
   {
     "type": "content",
-    "isPublished": true,
-    "title": "3. Vesvese ve Korunma Yolları",
-    "content": "<ul><li><strong>Şeytanın Rolü:</strong> Surede Yüce Allah insanlara şeytanla ilgili uyarılarda bulunur. Çünkü şeytan, insanları kötülük yapmaya sevk eden bir varlıktır.</li><li><strong>Vesvesenin Tanımı:</strong> Vesvese, şeytanın aldatması ve kötü insanların etkisiyle kalbe gelen olumsuz düşünceler anlamına gelir. İnsanların doğru düşünmelerine engel olur.</li><li><strong>Sinsi Vesveseci:</strong> Surenin sonunda insanları doğru yoldan saptırmaya çalışan insan ve cinlerden bahsedilir. Bunlar kötü işleri insanlara güzel göstermeye çalışırlar.</li><li><strong>Allah&#x27;a Sığınma:</strong> Müslümanlar yaşamlarındaki sıkıntılar ve tehlikeler karşısında Allah&#x27;a sığınır. Her şeyin sahibi olan Yüce Allah&#x27;ın sonsuz güç ve merhametine yönelirler.</li></ul>"
+    "title": "3. Tecvit Noktaları ve Peygamberimizin Sünneti",
+    "content": "<ul><li><strong>Tecvit Uygulamaları:</strong> Her ayette tekrarlanan <mark>اَلنَّاسِ</mark> kelimesinde Elif-Lâm Şemsiye + şeddeli nun (gunneli!) + durulunca Medd-i Arız vardır; 4. ayetteki <mark>مِنْ شَرِّ</mark> İhfa, <mark>أَعُوذُ / الَّذ۪ي</mark> peltek <mark>ذ</mark> içerir.</li><li><strong>Sünnet:</strong> Peygamberimiz yatmadan önce ve hastalandığında Muavvizeteyn'i (Felak + Nâs) okur, ellerine üfleyip başından başlayarak vücudunu sıvazlardı.</li></ul>",
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "4. Muavvizeteyn ve Peygamberimizin Uygulamaları",
-    "content": "<ul><li><strong>Muavvizeteyn İsmi:</strong> Her türlü kötülükten Allah&#x27;a sığınmayla başlayan Felak ve Nâs surelerinin ikisine birden Muavvizeteyn ismi verilir. Bu iki sure koruyucu dualar olarak bilinir.</li><li><strong>Hz. Muhammed&#x27;in Sünneti:</strong> Peygamberimiz Felak ve Nâs surelerini her gece yatmadan önce okuyarak Yüce Allah&#x27;a sığınmıştır. Bu surelerin okunmasına büyük bir özen göstermiştir.</li><li><strong>Surelerin Fazileti:</strong> Peygamberimiz insanların bu iki duadan daha faziletli başka bir dua ile Allah&#x27;a sığınamayacağını ifade etmiştir. Surelerin manevi değerini vurgulamıştır.</li><li><strong>Ezber ve Tilavet:</strong> Nâs suresini ezberlerken harflerin mahreçlerine ve tecvit kurallarına dikkat edilmelidir. Ayetler sırayla çalışılarak hafızaya güvenle kaydedilir.</li></ul>"
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "balon",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-JbUcYuT38IKr1RokB4Z4-13-1",
+        "question": "'اَلنَّاسِ' (en-nâs) kelimesi okunurken başındaki Elif-Lâm ve şeddeli nun hangi kurallara örnektir?",
+        "options": [
+          "Kameriye + İklap",
+          "İzhar + Medd-i Lin",
+          "Yalnızca Medd-i Tabii",
+          "Elif-Lâm Şemsiye + Gunneli Şedde + durunca Medd-i Arız"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-JbUcYuT38IKr1RokB4Z4-13-2",
+        "question": "Nâs 4. ayetteki 'مِنْ شَرِّ' ifadesinde sakin nun sonrası ش geldiği için hangi tecvit vardır?",
+        "options": [
+          "İdgam-ı Bilâgunne",
+          "İklap",
+          "İhfa",
+          "İzhar"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-JbUcYuT38IKr1RokB4Z4-13-3",
+        "question": "'اَلَّذ۪ي يُوَسْوِسُ ف۪ي صُدُورِ النَّاسِ' ayetinde 'صُدُورِ النَّاسِ' ne demektir?",
+        "options": [
+          "İnsanların yolları",
+          "İnsanların evleri",
+          "İnsanların sözleri",
+          "İnsanların göğüsleri / kalpleri"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "id": "gen-q-JbUcYuT38IKr1RokB4Z4-13-4",
+        "question": "Nâs kelimesinin (اَلنَّاسُ) sözlük anlamı nedir?",
+        "options": [
+          "Sabah",
+          "İnsanlar",
+          "Melekler",
+          "Yıldızlar"
+        ],
+        "correctAnswerIndex": 1
+      }
+    ]
   },
   {
     "type": "flashcard",
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Nâs Suresi",
-        "definition": "Kur'an-ı Kerim'in yüz on dördüncü ve son suresidir. Medine Dönemi'nde indirilmiş olup altı ayetten oluşmaktadır."
+        "term": "قُلْ أَعُوذُ بِرَبِّ النَّاسِ (Nâs 1)",
+        "definition": "Kul eûzü birabbi'n-nâs — De ki: İnsanların Rabbine sığınırım."
       },
       {
-        "term": "Nâs",
-        "definition": "Surenin adı olan nâs kelimesi sözlükte insanlar anlamına gelir. Surede insanlara yönelik ilahi uyarılara yer verilir."
+        "term": "مَلِكِ النَّاسِ • إِلٰهِ النَّاسِ (Nâs 2-3)",
+        "definition": "Meliki'n-nâs • İlâhi'n-nâs — İnsanların tek yöneticisi ve tek ilahına."
       },
       {
-        "term": "Rab",
-        "definition": "Yaratan, olgunlaştıran, besleyip büyüten demektir. Ayrıca tüm varlıkları gözeten ve onların rızkını veren anlamlarına gelir."
+        "term": "مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ (Nâs 4)",
+        "definition": "Min şerri'l-vesvâsi'l-hannâs — Sinip geri çekilen o vesvesecinin şerrinden."
       },
       {
-        "term": "Melik",
-        "definition": "Her şeyin sahibi ve varlıklar üzerinde her türlü hakka sahip olan anlamlarına gelir. Müslümanlar bu hakikate iman ederler."
+        "term": "اَلَّذ۪ي يُوَسْوِسُ ف۪ي صُدُورِ النَّاسِ (Nâs 5)",
+        "definition": "Ellezî yüvesvisü fî sudûri'n-nâs — İnsanların kalplerine/göğüslerine vesvese veren."
       },
       {
-        "term": "İlah",
-        "definition": "Tapınılan, yüceliği karşısında hayranlık duyulan, gönülden bağlanılıp sığınılan ve duyularla idrak edilemeyen varlık demektir."
+        "term": "مِنَ الْجِنَّةِ وَالنَّاسِ (Nâs 6)",
+        "definition": "Mine'l-cinneti ve'n-nâs — Gerek cinlerden gerek insanlardan!"
       },
       {
-        "term": "Vesvese",
-        "definition": "Şeytanın aldatması ve kötü insanların etkisiyle kalbe gelen olumsuz düşünceler anlamına gelir."
+        "term": "اَلنَّاسُ (en-Nâs)",
+        "definition": "İnsanlar demektir; Fatiha ile başlayan Kur'an'ın 114. ve son suresidir."
       },
       {
-        "term": "Muavvizeteyn",
-        "definition": "Her türlü kötülükten Allah'a sığınmayla başlayan Felak ve Nâs surelerinin ikisine birden verilen ortak isimdir."
+        "term": "اَلْخَنَّاسُ (el-Hannâs)",
+        "definition": "İnsan Allah'ı zikrettiğinde sinip geri çekilen, gaflette tekrar fısıldayan vesveseci."
       },
       {
-        "term": "Medine Dönemi",
-        "definition": "Hz. Muhammed'in Mekke'den Medine'ye hicretinden sonra başlayan ve Nâs suresinin de indirildiği kutsal zaman dilimidir."
-      },
-      {
-        "term": "Hat",
-        "definition": "Kur'an-ı Kerim ayetlerinin estetik ve güzel bir yazı sanatı ile kağıda veya levhalara aktarılmasıdır."
-      },
-      {
-        "term": "Ezberleme",
-        "definition": "Kur'an-ı Kerim ayetlerini mahreç ve tecvit kurallarına dikkat ederek hafızaya kaydetme sürecidir."
+        "term": "اَلْمُعَوِّذَتَيْنِ (Felak + Nâs)",
+        "definition": "Peygamberimizin gece yatmadan önce okuyup Allah'a sığındığı iki sure."
       }
-    ]
+    ],
+    "isPublished": true
   },
   {
     "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "correctAnswer": "EZBERLEME",
-        "scrambledWord": "EEEBREMZL",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ezberleme\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (114. sure (İnsanlar)): \"NÂS\"",
+        "scrambledWord": "ÂNS",
+        "correctAnswer": "NÂS"
       },
       {
-        "correctAnswer": "MELIK",
-        "scrambledWord": "MKILE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Melik\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (مَلِكِ النَّاسِ): \"MELİK\"",
+        "scrambledWord": "LİKME",
+        "correctAnswer": "MELİK"
       },
       {
-        "correctAnswer": "MUAVVIZETEYN",
-        "scrambledWord": "VYIANEVUEZMT",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Muavvizeteyn\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (إِلٰهِ النَّاسِ): \"İLAH\"",
+        "scrambledWord": "HLAİ",
+        "correctAnswer": "İLAH"
       },
       {
-        "correctAnswer": "VESVESE",
-        "scrambledWord": "ESVVESE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vesvese\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (الْوَسْوَاسِ — Kötü fısıltı): \"VESVESE\"",
+        "scrambledWord": "SEESVEV",
+        "correctAnswer": "VESVESE"
       },
       {
-        "correctAnswer": "İLAH",
-        "scrambledWord": "LİHA",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İlah\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (الْخَنَّاسِ — Sinsi çekilen): \"HANNAS\"",
+        "scrambledWord": "AAHNNS",
+        "correctAnswer": "HANNAS"
       },
       {
-        "correctAnswer": "MEDINE DÖNEMI",
-        "scrambledWord": "EMNÖE INEMDDI",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Medine Dönemi\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (صُدُورِ النَّاسِ): \"KALP\"",
+        "scrambledWord": "APKL",
+        "correctAnswer": "KALP"
       },
       {
-        "correctAnswer": "NÂS SURESI",
-        "scrambledWord": "IÂNSSUES R",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Nâs Suresi\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (الْجِنَّةِ): \"CİNLER\"",
+        "scrambledWord": "ECNLİR",
+        "correctAnswer": "CİNLER"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun (114. sıradaki sure): \"SON SURE\"",
+        "scrambledWord": "OSN USER",
+        "correctAnswer": "SON SURE"
       }
-    ]
-  },
-  {
-    "type": "categoryTable",
-    "isPublished": true,
-    "title": "4. Nâs Suresi ve Anlamı - Sınıflandırma Tablosu",
-    "tableTitle": "4. Nâs Suresi ve Anlamı Kavram ve Bilgi Tablosu",
-    "description": "Yüce Allah'ın korumasına sığınmayı anlatan Nâs suresinin anlamı, kavramları ve önemi.",
-    "categories": [
-      {
-        "name": "1. Nâs Suresinin Kimliği ve Temel Özellikleri",
-        "badge": "Surenin nerede indiği, ayet sayısı ve isminin",
-        "color": "emerald",
-        "items": [
-          "Sure Silsilesi: Kur'an-ı Kerim'in yüz on dördüncü ve son suresidir. Bu özelliğiyle Kur'an'ın kapanış bölümünde yer almaktadır.",
-          "İniş Dönemi: Medine Dönemi'nde indirilmiştir. İslam toplumunun gelişim süreçlerine uygun olarak nazil olmuştur."
-        ]
-      },
-      {
-        "name": "2. Nâs Suresinde Geçen İlahî İsimler ve Anlamları",
-        "badge": "Rab, Melik ve İlah kavramlarının hayatımıza y",
-        "color": "amber",
-        "items": [
-          "Rab Kavramı: Rab kelimesi sözlükte yaratan, olgunlaştıran, besleyip büyüten anlamlarına gelir. Ayrıca tüm varlıkları gözeten ve rızkını veren demektir.",
-          "Melik Kavramı: Melik kelimesi her şeyin sahibi, varlıklar üzerinde her türlü hakka sahip olan anlamlarını taşır. Müslümanlar sahip oldukları nimetlerin emanet olduğunu bilir."
-        ]
-      },
-      {
-        "name": "3. Vesvese ve Korunma Yolları",
-        "badge": "Şeytanın ve kötü kimselerin tuzaklarına karşı",
-        "color": "indigo",
-        "items": [
-          "Şeytanın Rolü: Surede Yüce Allah insanlara şeytanla ilgili uyarılarda bulunur. Çünkü şeytan, insanları kötülük yapmaya sevk eden bir varlıktır.",
-          "Vesvesenin Tanımı: Vesvese, şeytanın aldatması ve kötü insanların etkisiyle kalbe gelen olumsuz düşünceler anlamına gelir. İnsanların doğru düşünmelerine engel olur."
-        ]
-      }
-    ]
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Nâs Suresi Kur'an'ın son suresidir",
-    "scrambledSentence": "Kur'an'ın suresidir Suresi son Nâs"
-  },
-  {
-    "type": "sentenceScramble",
-    "isPublished": true,
-    "title": "🧩 Cümle Kurma 2",
-    "correctSentence": "Nâs Suresi Medine Dönemi'nde inmiştir",
-    "scrambledSentence": "Nâs Suresi inmiştir Medine Dönemi'nde"
-  },
-  {
-    "type": "trueFalseList",
-    "isPublished": true,
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
-    "questions": [
-      {
-        "statement": "Nâs Suresi, Kur'an-ı Kerim'in 114. ve son suresidir.",
-        "isTrue": true
-      },
-      {
-        "statement": "Nâs Suresi altı ayetten oluşur.",
-        "isTrue": true
-      },
-      {
-        "statement": "Nâs Suresi Mekke Dönemi'nde indirilmiştir.",
-        "isTrue": false
-      },
-      {
-        "statement": "Nâs kelimesi insanlar anlamına gelir.",
-        "isTrue": true
-      }
-    ]
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 1",
-    "question": "Nâs Suresi, Kur'an-ı Kerim'in kaçıncı ve son suresidir?",
-    "options": [
-      "114.",
-      "113.",
-      "112.",
-      "106."
     ],
-    "correctAnswer": "114."
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 2",
-    "question": "Nâs Suresi kaç ayetten oluşur?",
-    "options": [
-      "Altı",
-      "Beş",
-      "Dört",
-      "Üç"
-    ],
-    "correctAnswer": "Altı"
-  },
-  {
-    "type": "mcq",
-    "isPublished": true,
-    "title": "❓ Kontrol Sorusu 3",
-    "question": "Nâs Suresi hangi dönemde indirilmiştir?",
-    "options": [
-      "Medine Dönemi'nde",
-      "Mekke Dönemi'nde",
-      "Hicretten önce",
-      "Miractan önce"
-    ],
-    "correctAnswer": "Medine Dönemi'nde"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Nâs Suresi'nin adı olan nâs kelimesi ___ anlamına gelir.",
-    "options": [
-      "insanlar",
-      "cinler",
-      "melekler",
-      "sabah"
-    ],
-    "correctAnswer": "insanlar"
-  },
-  {
-    "type": "fitb",
-    "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 2",
-    "sentenceWithBlank": "Nâs Suresi ___ ayetten oluşur.",
-    "options": [
-      "altı",
-      "beş",
-      "dört",
-      "üç"
-    ],
-    "correctAnswer": "altı"
+    "isPublished": true
   },
   {
     "type": "notebookNote",
-    "isPublished": true,
     "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
-    "noteTitle": "4. Nâs Suresi ve Anlamı - Önemli Ders Notları & Anahtar Kavramlar",
-    "suggestedMinutes": 6,
+    "noteTitle": "4. Nâs Suresi ve Anlamı - Önemli Ders Notları & Arapça Örnekler",
     "notes": [
-      "[BAŞLIK] NÂS SURESININ TEMEL KÜNYESI",
-      "1. Nâs suresi Kur'an-ı Kerim'in yüz on dördüncü ve son suresidir.",
-      "2. Medine Dönemi'nde indirilmiş olup altı ayetten meydana gelmektedir.",
-      "3. Surenin adı olan nâs kelimesi sözlükte insanlar anlamına gelir.",
-      "[BAŞLIK] İLAHÎ İSIMLER VE MANALARI",
-      "4. Rab kelimesi yaratan, besleyip büyüten ve gözeten demektir.",
-      "5. Melik kelimesi her şeyin sahibi ve mutlak hakim anlamını taşır.",
-      "6. İlah kelimesi tapınılan, gönülden bağlanılıp sığınılan varlıktır.",
-      "[BAŞLIK] KORUNMA VE SÜNNET",
-      "7. Felak ve Nâs surelerine birlikte Muavvizeteyn ismi verilmektedir.",
-      "8. Peygamberimiz her gece yatmadan önce bu iki sureyi okuyarak sığınmıştır."
+      "Nâs Suresi (114/6 ayet): قُلْ أَعُوذُ بِرَبِّ النَّاسِ • مَلِكِ النَّاسِ • إِلٰهِ النَّاسِ • مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ • اَلَّذ۪ي يُوَسْوِسُ ف۪ي صُدُورِ النَّاسِ • مِنَ الْجِنَّةِ وَالنَّاسِ.",
+      "Kur'an-ı Kerim'in en son suresidir; Felak Suresi ile birlikte Muavvizeteyn denir.",
+      "İnsana hem cinlerden hem de kötü insanlardan gelebilecek her türlü vesvese ve kötü telkine karşı Allah'a sığınmayı öğretir.",
+      "Tecvit: اَلنَّاسِ (Şemsiye + gunneli şedde + Arız), مِنْ شَرِّ (İhfa), أَعُوذُ / الَّذ۪ي (peltek ذ)."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Nâs Suresi",
-        "definition": "Kur'an-ı Kerim'in yüz on dördüncü ve son suresidir. Medine Dönemi'nde indirilmiş olup altı ayetten oluşmaktadır."
+        "concept": "Nâs Suresi (سُورَةُ النَّاسِ)",
+        "definition": "Kur'an-ı Kerim'in 114. ve en son suresidir; 6 ayettir."
       },
       {
-        "concept": "Nâs",
-        "definition": "Surenin adı olan nâs kelimesi sözlükte insanlar anlamına gelir. Surede insanlara yönelik ilahi uyarılara yer verilir."
+        "concept": "رَبِّ النَّاسِ (1. Ayet)",
+        "definition": "قُلْ أَعُوذُ بِرَبِّ النَّاسِ — İnsanların Rabbine (yaratıp terbiye edip koruyanına) sığınırım."
       },
       {
-        "concept": "Rab",
-        "definition": "Yaratan, olgunlaştıran, besleyip büyüten demektir. Ayrıca tüm varlıkları gözeten ve onların rızkını veren anlamlarına gelir."
+        "concept": "مَلِكِ النَّاسِ (2. Ayet)",
+        "definition": "Meliki'n-nâs — İnsanların tek hükümdarına, gerçek yöneticisine."
       },
       {
-        "concept": "Melik",
-        "definition": "Her şeyin sahibi ve varlıklar üzerinde her türlü hakka sahip olan anlamlarına gelir. Müslümanlar bu hakikate iman ederler."
+        "concept": "إِلٰهِ النَّاسِ (3. Ayet)",
+        "definition": "İlâhi'n-nâs — İnsanların tek ilahına, yalnızca kendisine ibadet edilenine."
       },
       {
-        "concept": "İlah",
-        "definition": "Tapınılan, yüceliği karşısında hayranlık duyulan, gönülden bağlanılıp sığınılan ve duyularla idrak edilemeyen varlık demektir."
+        "concept": "اَلْوَسْوَاسِ الْخَنَّاسِ (4. Ayet)",
+        "definition": "مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ — Allah anılınca sinip geri çekilen sinsi vesvesecinin şerrinden."
       },
       {
-        "concept": "Vesvese",
-        "definition": "Şeytanın aldatması ve kötü insanların etkisiyle kalbe gelen olumsuz düşünceler anlamına gelir."
+        "concept": "ف۪ي صُدُورِ النَّاسِ (5. Ayet)",
+        "definition": "اَلَّذ۪ي يُوَسْوِسُ ف۪ي صُدُورِ النَّاسِ — İnsanların göğüslerine / kalplerine vesvese (kötü düşünce) fısıldayan."
       },
       {
-        "concept": "Muavvizeteyn",
-        "definition": "Her türlü kötülükten Allah'a sığınmayla başlayan Felak ve Nâs surelerinin ikisine birden verilen ortak isimdir."
+        "concept": "مِنَ الْجِنَّةِ وَالنَّاسِ (6. Ayet)",
+        "definition": "Mine'l-cinneti ve'n-nâs — Hem cinlerden hem de insanlardan olan vesvesecilerden."
       },
       {
-        "concept": "Medine Dönemi",
-        "definition": "Hz. Muhammed'in Mekke'den Medine'ye hicretinden sonra başlayan ve Nâs suresinin de indirildiği kutsal zaman dilimidir."
-      },
-      {
-        "concept": "Hat",
-        "definition": "Kur'an-ı Kerim ayetlerinin estetik ve güzel bir yazı sanatı ile kağıda veya levhalara aktarılmasıdır."
-      },
-      {
-        "concept": "Ezberleme",
-        "definition": "Kur'an-ı Kerim ayetlerini mahreç ve tecvit kurallarına dikkat ederek hafızaya kaydetme sürecidir."
+        "concept": "Muavvizeteyn (اَلْمُعَوِّذَتَيْنِ)",
+        "definition": "Felak ve Nâs surelerinin ikisine birden verilen 'iki koruyucu/sığınma suresi' ismidir."
       }
-    ]
+    ],
+    "suggestedMinutes": 5,
+    "isPublished": true
   },
   {
-    "type": "content",
-    "isPublished": true,
-    "title": "💡 Anahtar Çıkarımlar & İpuçları",
-    "content": "<ul><li><strong>Muavvizeteyn Kavramı:</strong> Felak ve Nâs surelerinin ikisine birden Muavvizeteyn adı verilir ve bu iki sure sığınma duaları olarak birlikte anılır.</li><li><strong>Rab ve Melik Ayrımı:</strong> Rab terimi terbiye edip büyütmeyi vurgularken, Melik terimi mülk sahibi olmayı ve mutlak hakimiyeti ifade eder.</li><li><strong>Vesvesenin Kaynağı:</strong> Vesvese sadece cinlerden değil, aynı zamanda insanlardan da gelebilir; bu yüzden sinsi vesvesecilere karşı uyanık olunmalıdır.</li><li><strong>İniş Yeri ve Süresi:</strong> Nâs suresi Mekke&#x27;de değil, Medine Dönemi&#x27;nde indirilmiş olup toplamda altı ayetten oluşan son suredir.</li></ul>"
+    "type": "categoryTable",
+    "title": "📊 Nâs Suresi ve Anlamı - Arapça Örnekler ve Anlam Haritası",
+    "tableTitle": "Nâs Suresi — 6 Ayet Arapça Metin, Okunuş ve Tecvit",
+    "description": "Suredeki ayetler, anlamlar ve dikkat edilecek tecvitler:",
+    "categories": [
+      {
+        "name": "1-3. Ayetler",
+        "badge": "Rab, Melik, İlah",
+        "color": "emerald",
+        "items": [
+          "1: قُلْ أَعُوذُ بِرَبِّ النَّاسِ (İnsanların Rabbine)",
+          "2: مَلِكِ النَّاسِ (İnsanların Hükümdarına)",
+          "3: إِلٰهِ النَّاسِ (İnsanların İlahına sığınırım)"
+        ]
+      },
+      {
+        "name": "4-6. Ayetler",
+        "badge": "Vesveseden Sığınma",
+        "color": "amber",
+        "items": [
+          "4: مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ (Sinsi vesveseciden)",
+          "5: اَلَّذ۪ي يُوَسْوِسُ ف۪ي صُدُورِ النَّاسِ (Kalplere fısıldayan)",
+          "6: مِنَ الْجِنَّةِ وَالنَّاسِ (Cinlerden ve insanlardan)"
+        ]
+      },
+      {
+        "name": "Tecvit & Özellikler",
+        "badge": "114. Sure • Son Sure",
+        "color": "indigo",
+        "items": [
+          "اَلنَّاسِ: Şemsiye + gunneli şeddeli nun + Arız",
+          "مِنْ شَرِّ: İhfa • أَعُوذُ / الَّذ۪ي: Peltek ذ",
+          "Felak + Nâs = Muavvizeteyn"
+        ]
+      }
+    ],
+    "isPublished": true
   },
   {
-    "type": "activityLink",
-    "isPublished": true,
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Kavram Eşleştirme",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "unitId": "ACNDvhlmgWO1ai3MBYxa",
-    "topicId": "JbUcYuT38IKr1RokB4Z4"
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Nas suresi Kur'an-ı Kerim'in yüz on dördüncü ve en son suresidir.",
+    "scrambledSentence": "suresidir. son on ve en Kerim'in yüz Nas Kur'an-ı suresi dördüncü",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Allah anıldığında şeytanın verdiği vesvese zayıflar ve hemen geri çekilir.",
+    "scrambledSentence": "geri Allah ve çekilir. hemen zayıflar şeytanın vesvese verdiği anıldığında",
+    "isPublished": true
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 3",
+    "correctSentence": "Kötü düşünce ve vesveseler hem cinlerden hem de kötü insanlardan gelebilir.",
+    "scrambledSentence": "kötü gelebilir. düşünce Kötü hem cinlerden ve hem vesveseler insanlardan de",
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "statement": "Nâs Suresi Kur'an-ı Kerim'in 114. ve en son suresi olup 6 ayettir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 2",
+    "statement": "Nâs Suresi'nin son ayeti vesvesenin yalnızca hayvanlardan geleceğini söyler.",
+    "isTrue": false,
+    "isPublished": true
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 3",
+    "statement": "'اَلنَّاسِ' kelimesi okunurken şeddeli nun gunne ile tutularak seslendirilir.",
+    "isTrue": true,
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
+    "question": "Nâs Suresi'nde sığınılan Allah'ın üç vasfı (رَبِّ - مَلِكِ - إِلٰهِ) hangi ayetlerde yer alır?",
+    "options": [
+      "1, 2 ve 3. ayetlerde",
+      "4 ve 5. ayetlerde",
+      "Yalnızca 6. ayette",
+      "Sadece Besmelede"
+    ],
+    "correctAnswer": "1, 2 ve 3. ayetlerde",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Aşağıdaki ayetlerden hangisi Nâs Suresi'nin 4. ayetidir?",
+    "options": [
+      "مَلِكِ النَّاسِ",
+      "مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ",
+      "مِنَ الْجِنَّةِ وَالنَّاسِ",
+      "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ"
+    ],
+    "correctAnswer": "مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3",
+    "question": "'ف۪ي صُدُورِ النَّاسِ' ifadesindeki 'ف۪ي' kelimesinin okunuşu nasıldır?",
+    "options": [
+      "1 elif uzatılarak (Medd-i Tabii)",
+      "Kısa olarak",
+      "Cezimli",
+      "İdgamla"
+    ],
+    "correctAnswer": "1 elif uzatılarak (Medd-i Tabii)",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Kur'an'ın 114. ve en son suresi ___ (سُورَةُ النَّاسِ) suresidir.",
+    "options": [
+      "Nâs",
+      "Felak",
+      "İhlas",
+      "Kevser"
+    ],
+    "correctAnswer": "Nâs",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Nâs Suresi 4. ayette sinsi vesveseci 'الْوَسْوَاسِ ___' şeklinde nitelenir.",
+    "options": [
+      "الْخَنَّاسِ (el-hannâs)",
+      "الصَّمَدُ",
+      "الْفَلَقِ",
+      "الْحَك۪يمِ"
+    ],
+    "correctAnswer": "الْخَنَّاسِ (el-hannâs)",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Nâs Suresi'nde vesvese kaynağı 6. ayette 'مِنَ ___ وَالنَّاسِ' (cinlerden ve insanlardan) olarak bildirilir.",
+    "options": [
+      "الْجِنَّةِ (el-cinneti)",
+      "الْمَلَٓائِكَةِ",
+      "الْأَنْبِيَٓاءِ",
+      "الصَّالِح۪ينَ"
+    ],
+    "correctAnswer": "الْجِنَّةِ (el-cinneti)",
+    "isPublished": true
   }
 ]
