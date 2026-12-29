@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Harfleri Harekelerle Telaffuz Etme",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-kuran-1-4-harfleri-harekelerle-telaffuz.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan; Arapça yazılar, okunuşlar ve örneklerle zenginleştirilmiş renkli ortaokul ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Harekeler Kur'an harflerini ince ve kalın ses uyumuna göre doğru telaffuz etmemizi sağlar.",
