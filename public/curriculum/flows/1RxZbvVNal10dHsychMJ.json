@@ -67,6 +67,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Sunum: Peygamber Duaları: Hz. Yunus'un Duası",
+    "pdfUrl": "/uploads/pdfs/notebooklm/6-kuran-4-3-peygamber-dualari-hz-yunus.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan; Arapça yazılar, okunuşlar ve örneklerle zenginleştirilmiş renkli ortaokul ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Hz. Yunus'un duası tevhit tespih ve samimi pişmanlık ifadeleriyle kurtuluşun kapısını açar.",
