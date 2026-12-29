@@ -6,7 +6,7 @@
     "dev": "node scripts/run-next.js dev --webpack",
     "genkit:dev": "genkit start",
     "genkit:watch": "genkit start --watch",
-    "build": "node scripts/run-next.js build",
+    "build": "node scripts/run-next.js build && node scripts/prepare-standalone.js",
     "start": "node scripts/run-next.js start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
