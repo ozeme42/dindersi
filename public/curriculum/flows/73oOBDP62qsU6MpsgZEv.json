@@ -66,6 +66,14 @@
     "isPublished": true
   },
   {
+    "type": "pdfSlide",
+    "title": "📓 NotebookLM Ünite Sunumu: Ünite: Kur'an-ı Kerim'i Okumaya Giriş",
+    "pdfUrl": "/uploads/pdfs/notebooklm/5-kuran-unite-2.pdf",
+    "provider": "direct",
+    "description": "Google NotebookLM ile hazırlanan; Arapça yazılar, okunuşlar ve örneklerle zenginleştirilmiş renkli ortaokul ders sunumu.",
+    "isPublished": true
+  },
+  {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
     "correctSentence": "Cezim harfi önceki harfe bağlarken şedde aynı harfin iki defa okunmasını sağlar.",
