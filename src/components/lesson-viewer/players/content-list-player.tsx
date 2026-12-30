@@ -1195,7 +1195,7 @@ export function ContentListPlayer({
                                                 textShadow: '0 2px 6px rgba(0,0,0,0.95), 0 4px 20px rgba(0,0,0,0.9), 0 0 2px rgba(0,0,0,1)',
                                             }}
                                             className={cn(
-                                                "select-text break-words [overflow-wrap:anywhere] leading-snug text-white [&_strong]:text-amber-300 [&_b]:text-amber-300 [&_mark]:bg-amber-300 [&_mark]:text-slate-950 [&_mark]:px-1.5 [&_mark]:rounded",
+                                                "visual-hero-subtitle select-text break-words [overflow-wrap:anywhere] leading-snug text-white [&_strong]:text-amber-300 [&_b]:text-amber-300 [&_mark]:text-amber-300",
                                                 fontClass,
                                                 fontSizeScale === 'xl' || fontSizeScale === 'huge'
                                                     ? (!isTeacher ? "text-xl sm:text-3xl font-black" : "text-3xl sm:text-4xl md:text-5xl font-black")
