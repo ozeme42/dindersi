@@ -13,6 +13,14 @@ import {
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { cn } from '@/lib/utils';
+import { useAuth } from '@/context/auth-context';
+import {
+    pullElifbaPracticeSession,
+    readElifbaPracticeSession,
+    writeElifbaPracticeSessionLocal,
+    writeElifbaPracticeSessionRemote,
+    type ElifbaPracticeSessionSnapshot,
+} from '@/lib/elifba-practice-session';
 import {
     DIYANET_ELIFBA_STAGES,
     getStageItemAssetUrls,
@@ -149,12 +157,52 @@ type ResolvedStage = {
     isDua: boolean;
 };
 
+function getPracticeSignature(s: {
+    stageId: string;
+    activeTab: 'exercise' | 'quiz' | 'result';
+    exerciseIndex: number;
+    completedItems: Record<string, boolean> | Record<number, boolean>;
+    questions: any[];
+    currentQuestionIndex: number;
+    score: number;
+    streak: number;
+    maxStreak: number;
+    lives: number;
+    selectedOptionIndex: number | null;
+    answerFeedback: 'correct' | 'wrong' | null;
+    mistakes: number[];
+}): string {
+    const completed = Object.keys(s.completedItems || {})
+        .filter((key) => Boolean((s.completedItems as Record<string, boolean>)[key]))
+        .map((key) => Number(key))
+        .filter((num) => Number.isFinite(num))
+        .sort((a, b) => a - b);
+    return JSON.stringify([
+        s.stageId,
+        s.activeTab,
+        s.exerciseIndex,
+        completed,
+        s.questions,
+        s.currentQuestionIndex,
+        s.score,
+        s.streak,
+        s.maxStreak,
+        s.lives,
+        s.selectedOptionIndex,
+        s.answerFeedback,
+        s.mistakes,
+    ]);
+}
+
 export function ElifbaStepPracticeDialog({
     open,
     onOpenChange,
     initialStageId = 'cuz1',
     onSelectNextStage,
 }: ElifbaStepPracticeDialogProps) {
+    const { user } = useAuth();
+    const sessionUid = user?.uid ?? null;
+    const sessionUserKey = sessionUid || 'guest';
     const [currentStageId, setCurrentStageId] = useState<string>(initialStageId);
     const [activeTab, setActiveTab] = useState<'exercise' | 'quiz' | 'result'>('exercise');
 
@@ -164,6 +212,7 @@ export function ElifbaStepPracticeDialog({
     const [playbackRate, setPlaybackRate] = useState<number>(1.0);
     const audioRef = useRef<HTMLAudioElement | null>(null);
     const advanceTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+    const quizAdvanceTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
     const contentScrollRef = useRef<HTMLDivElement | null>(null);
 
     // Egzersiz Modu State'leri
@@ -180,6 +229,65 @@ export function ElifbaStepPracticeDialog({
     const [selectedOptionIndex, setSelectedOptionIndex] = useState<number | null>(null);
     const [answerFeedback, setAnswerFeedback] = useState<'correct' | 'wrong' | null>(null);
     const [mistakes, setMistakes] = useState<number[]>([]);
+
+    // Oturum kalıcılığı referansları
+    const practiceHydratedKeyRef = useRef<string | null>(null);
+    const practiceLastInitialStageRef = useRef<string | null>(null);
+    const practiceSessionUpdatedAtRef = useRef<number>(0);
+    const practiceLastSavedRef = useRef<string | null>(null);
+    const practicePendingHydrationSignatureRef = useRef<string | null>(null);
+    const practiceRemoteTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+    const practiceRemotePayloadRef = useRef<{ uid: string; snapshot: ElifbaPracticeSessionSnapshot } | null>(null);
+
+    const flushPracticeRemoteSave = useCallback(() => {
+        const payload = practiceRemotePayloadRef.current;
+        practiceRemotePayloadRef.current = null;
+        if (practiceRemoteTimerRef.current) {
+            clearTimeout(practiceRemoteTimerRef.current);
+            practiceRemoteTimerRef.current = null;
+        }
+        if (payload) {
+            void writeElifbaPracticeSessionRemote(payload.uid, payload.snapshot);
+        }
+    }, []);
+
+    const applyPracticeSnapshot = useCallback((snapshot: ElifbaPracticeSessionSnapshot) => {
+        setCurrentStageId(snapshot.stageId);
+        setActiveTab(snapshot.activeTab);
+        setExerciseIndex(snapshot.exerciseIndex);
+        setCompletedItems(
+            Object.fromEntries(
+                Object.entries(snapshot.completedItems || {}).map(([key, val]) => [Number(key), Boolean(val)])
+            )
+        );
+        setQuestions((snapshot.questions || []) as QuizQuestion[]);
+        setCurrentQuestionIndex(snapshot.currentQuestionIndex);
+        setScore(snapshot.score);
+        setStreak(snapshot.streak);
+        setMaxStreak(snapshot.maxStreak);
+        setLives(snapshot.lives);
+        setSelectedOptionIndex(snapshot.selectedOptionIndex);
+        setAnswerFeedback(snapshot.answerFeedback);
+        setMistakes(snapshot.mistakes || []);
+        practicePendingHydrationSignatureRef.current = getPracticeSignature(snapshot);
+        practiceSessionUpdatedAtRef.current = snapshot.updatedAt;
+    }, []);
+
+    const resetStageState = useCallback((stageId: string) => {
+        setCurrentStageId(stageId);
+        setExerciseIndex(1);
+        setCompletedItems({});
+        setQuestions([]);
+        setCurrentQuestionIndex(0);
+        setScore(0);
+        setStreak(0);
+        setMaxStreak(0);
+        setLives(3);
+        setSelectedOptionIndex(null);
+        setAnswerFeedback(null);
+        setMistakes([]);
+        setActiveTab('exercise');
+    }, []);
 
     useEffect(() => {
         contentScrollRef.current?.scrollTo({ top: 0 });
@@ -275,6 +383,10 @@ export function ElifbaStepPracticeDialog({
             clearTimeout(advanceTimerRef.current);
             advanceTimerRef.current = null;
         }
+        if (quizAdvanceTimerRef.current) {
+            clearTimeout(quizAdvanceTimerRef.current);
+            quizAdvanceTimerRef.current = null;
+        }
         if (audioRef.current) {
             audioRef.current.pause();
             audioRef.current.currentTime = 0;
@@ -286,23 +398,151 @@ export function ElifbaStepPracticeDialog({
     useEffect(() => {
         if (!open) {
             clearPendingTimersAndAudio();
+            flushPracticeRemoteSave();
         }
         return () => {
             clearPendingTimersAndAudio();
         };
-    }, [open, clearPendingTimersAndAudio]);
+    }, [open, clearPendingTimersAndAudio, flushPracticeRemoteSave]);
 
-    // Initial Stage değişince sıfırla
     useEffect(() => {
-        if (initialStageId) {
-            setCurrentStageId(initialStageId);
-            setExerciseIndex(1);
-            setCompletedItems({});
-            setActiveTab('exercise');
-            setSelectedOptionIndex(null);
-            setAnswerFeedback(null);
+        const handlePageHide = () => flushPracticeRemoteSave();
+        const handleVisibility = () => {
+            if (document.visibilityState === 'hidden') flushPracticeRemoteSave();
+        };
+        window.addEventListener('pagehide', handlePageHide);
+        document.addEventListener('visibilitychange', handleVisibility);
+        return () => {
+            window.removeEventListener('pagehide', handlePageHide);
+            document.removeEventListener('visibilitychange', handleVisibility);
+            flushPracticeRemoteSave();
+        };
+    }, [flushPracticeRemoteSave]);
+
+    // Kayıtlı oturumu geri yükle (yerel anında + Firestore'dan cihazlar arası)
+    useEffect(() => {
+        let cancelled = false;
+        const local = readElifbaPracticeSession(sessionUid);
+        if (local) {
+            applyPracticeSnapshot(local);
+        } else {
+            resetStageState(initialStageId);
+            practiceLastSavedRef.current = getPracticeSignature({
+                stageId: initialStageId,
+                activeTab: 'exercise',
+                exerciseIndex: 1,
+                completedItems: {},
+                questions: [],
+                currentQuestionIndex: 0,
+                score: 0,
+                streak: 0,
+                maxStreak: 0,
+                lives: 3,
+                selectedOptionIndex: null,
+                answerFeedback: null,
+                mistakes: [],
+            });
+            practiceSessionUpdatedAtRef.current = 0;
         }
-    }, [initialStageId]);
+        practiceHydratedKeyRef.current = sessionUserKey;
+        practiceLastInitialStageRef.current = initialStageId;
+
+        if (sessionUid) {
+            const uid = sessionUid;
+            pullElifbaPracticeSession(uid)
+                .then((remote) => {
+                    if (cancelled || !remote) return;
+                    if (remote.updatedAt <= practiceSessionUpdatedAtRef.current) return;
+                    applyPracticeSnapshot(remote);
+                })
+                .catch(() => {
+                    // Çevrimdışıysa yerel oturumla devam edilir
+                });
+        }
+        return () => {
+            cancelled = true;
+        };
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [sessionUserKey]);
+
+    // Dışarıdan farklı bir adım seçilirse o adım için sıfırdan başla
+    useEffect(() => {
+        if (practiceLastInitialStageRef.current === null) {
+            practiceLastInitialStageRef.current = initialStageId;
+            return;
+        }
+        if (practiceLastInitialStageRef.current === initialStageId) return;
+        practiceLastInitialStageRef.current = initialStageId;
+        if (practiceHydratedKeyRef.current === null) return;
+        clearPendingTimersAndAudio();
+        resetStageState(initialStageId);
+    }, [initialStageId, resetStageState, clearPendingTimersAndAudio]);
+
+    // Oturumdaki her değişikliği (kart, soru, puan, can, sekme) kalıcı yaz
+    useEffect(() => {
+        if (practiceHydratedKeyRef.current === null) return;
+        const core = {
+            stageId: currentStageId,
+            activeTab,
+            exerciseIndex,
+            completedItems,
+            questions,
+            currentQuestionIndex,
+            score,
+            streak,
+            maxStreak,
+            lives,
+            selectedOptionIndex,
+            answerFeedback,
+            mistakes,
+        };
+        const signature = getPracticeSignature(core);
+        if (practicePendingHydrationSignatureRef.current !== null) {
+            if (signature === practicePendingHydrationSignatureRef.current) {
+                practicePendingHydrationSignatureRef.current = null;
+                practiceLastSavedRef.current = signature;
+                return;
+            }
+            // Geri yükleme sırasında kullanıcı bir değişiklik yaptıysa kayıt engellenmemeli
+            practicePendingHydrationSignatureRef.current = null;
+        }
+        if (signature === practiceLastSavedRef.current) return;
+        practiceLastSavedRef.current = signature;
+        let updatedAt = Date.now();
+        if (updatedAt <= practiceSessionUpdatedAtRef.current) {
+            updatedAt = practiceSessionUpdatedAtRef.current + 1;
+        }
+        practiceSessionUpdatedAtRef.current = updatedAt;
+        const snapshot: ElifbaPracticeSessionSnapshot = {
+            version: 1,
+            ...core,
+            updatedAt,
+        };
+        writeElifbaPracticeSessionLocal(sessionUid, snapshot);
+        if (sessionUid) {
+            practiceRemotePayloadRef.current = { uid: sessionUid, snapshot };
+            if (practiceRemoteTimerRef.current) clearTimeout(practiceRemoteTimerRef.current);
+            practiceRemoteTimerRef.current = setTimeout(() => {
+                flushPracticeRemoteSave();
+            }, 500);
+        }
+    }, [
+        sessionUid,
+        currentStageId,
+        activeTab,
+        exerciseIndex,
+        completedItems,
+        questions,
+        currentQuestionIndex,
+        score,
+        streak,
+        maxStreak,
+        lives,
+        selectedOptionIndex,
+        answerFeedback,
+        mistakes,
+        flushPracticeRemoteSave,
+    ]);
 
     const currentItem = useMemo(() => {
         return resolveStageItem(currentStage.id, exerciseIndex);
@@ -518,18 +758,34 @@ export function ElifbaStepPracticeDialog({
             }
         }
 
-        advanceTimerRef.current = setTimeout(() => {
+    };
+
+    // Cevap verildikten sonra bir sonraki soruya geçiş (modal kapansa bile kaldığı yerden sürer)
+    useEffect(() => {
+        if (!open || activeTab !== 'quiz' || selectedOptionIndex === null || answerFeedback === null) {
+            return;
+        }
+        if (quizAdvanceTimerRef.current) clearTimeout(quizAdvanceTimerRef.current);
+        const nextLives = lives;
+        const nextScore = score;
+        quizAdvanceTimerRef.current = setTimeout(() => {
+            quizAdvanceTimerRef.current = null;
             advanceQuestion(nextLives, nextScore);
         }, 1250);
-    };
+        return () => {
+            if (quizAdvanceTimerRef.current) {
+                clearTimeout(quizAdvanceTimerRef.current);
+                quizAdvanceTimerRef.current = null;
+            }
+        };
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [open, activeTab, selectedOptionIndex, answerFeedback, currentQuestionIndex]);
 
     const handleGoToNextStage = () => {
         if (!nextStage) return;
         clearPendingTimersAndAudio();
-        setCurrentStageId(nextStage.id);
-        setExerciseIndex(1);
-        setCompletedItems({});
-        setActiveTab('exercise');
+        practiceLastInitialStageRef.current = nextStage.id;
+        resetStageState(nextStage.id);
         onSelectNextStage?.(nextStage.id);
     };
 
