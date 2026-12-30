@@ -129,6 +129,8 @@ export function InteractiveTrueFalseList({
     fontSizeScale = 'normal', 
     isTeacher: propIsTeacher,
     presentationTheme,
+    savedState,
+    onStateChange,
 }: { 
     step: TrueFalseListStep; 
     isFullscreen: boolean; 
@@ -139,6 +141,8 @@ export function InteractiveTrueFalseList({
     isTeacher?: boolean;
     presentationTheme?: string;
     presentationFont?: string;
+    savedState?: any;
+    onStateChange?: (state: any) => void;
 }) {
     const authIsTeacher = useTeacherMode();
     const isTeacher = typeof propIsTeacher === 'boolean' ? propIsTeacher : authIsTeacher;
@@ -146,17 +150,58 @@ export function InteractiveTrueFalseList({
     const questions = Array.isArray(step.questions) ? step.questions : [];
     const totalQuestions = questions.length;
 
-    const [activeIndex, setActiveIndex] = useState<number>(0);
-    const [viewMode, setViewMode] = useState<'single' | 'list'>('single');
-    const [retriedIndices, setRetriedIndices] = useState<Record<number, boolean>>({});
-    const [localAnswers, setLocalAnswers] = useState<Record<number, { answer: boolean; isCorrect: boolean }>>({});
+    const restoredTfState = (() => {
+        const saved = savedState;
+        if (!saved || typeof saved !== 'object') return null;
+        const restoredActive = Number(saved.activeIndex);
+        const restoredMode: 'single' | 'list' = saved.viewMode === 'list' ? 'list' : 'single';
+        const restoredRetried: Record<number, boolean> = {};
+        if (saved.retriedIndices && typeof saved.retriedIndices === 'object') {
+            for (const [key, val] of Object.entries(saved.retriedIndices)) {
+                if (/^\d+$/.test(key) && val) restoredRetried[Number(key)] = true;
+            }
+        }
+        const restoredLocal: Record<number, { answer: boolean; isCorrect: boolean }> = {};
+        if (saved.localAnswers && typeof saved.localAnswers === 'object') {
+            for (const [key, val] of Object.entries(saved.localAnswers)) {
+                const entry = val as any;
+                if (/^\d+$/.test(key) && entry && typeof entry.answer === 'boolean' && typeof entry.isCorrect === 'boolean') {
+                    restoredLocal[Number(key)] = { answer: entry.answer, isCorrect: entry.isCorrect };
+                }
+            }
+        }
+        return {
+            activeIndex: Number.isFinite(restoredActive) && restoredActive >= 0 ? Math.floor(restoredActive) : 0,
+            viewMode: restoredMode,
+            retriedIndices: restoredRetried,
+            localAnswers: restoredLocal,
+        };
+    })();
 
+    const [activeIndex, setActiveIndex] = useState<number>(() => restoredTfState?.activeIndex ?? 0);
+    const [viewMode, setViewMode] = useState<'single' | 'list'>(() => restoredTfState?.viewMode ?? 'single');
+    const [retriedIndices, setRetriedIndices] = useState<Record<number, boolean>>(() => restoredTfState?.retriedIndices ?? {});
+    const [localAnswers, setLocalAnswers] = useState<Record<number, { answer: boolean; isCorrect: boolean }>>(() => restoredTfState?.localAnswers ?? {});
+
+    const previousTfStepRef = useRef(step);
     useEffect(() => {
+        if (previousTfStepRef.current === step) return;
+        previousTfStepRef.current = step;
         setActiveIndex(0);
         setViewMode('single');
         setRetriedIndices({});
         setLocalAnswers({});
     }, [step]);
+
+    const tfPersistableState = { activeIndex, viewMode, retriedIndices, localAnswers };
+    const serializedTfState = JSON.stringify(tfPersistableState);
+    const lastSentTfStateRef = useRef(serializedTfState);
+    useEffect(() => {
+        if (lastSentTfStateRef.current === serializedTfState) return;
+        lastSentTfStateRef.current = serializedTfState;
+        onStateChange?.(tfPersistableState);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [serializedTfState]);
 
     const safeIndex = totalQuestions > 0 ? Math.min(activeIndex, totalQuestions - 1) : 0;
 
@@ -918,7 +963,7 @@ export function InteractiveTrueFalseList({
 
 
 // 7. GÜNCELLENMİŞ AnagramGame
-export function AnagramGame({ step, onAnswer, answer, isAnswerRevealed, onCorrectAndNext, isTeacher, isFullscreen, paletteIndex = 0, presentationTheme }: { step: AnagramStep, onAnswer: (answer: string) => void, answer: { answer: string, isCorrect: boolean } | null, isAnswerRevealed: boolean, onCorrectAndNext: () => void, isTeacher?: boolean, isFullscreen?: boolean, paletteIndex?: number, presentationTheme?: string }) {
+export function AnagramGame({ step, onAnswer, answer, isAnswerRevealed, onCorrectAndNext, isTeacher, isFullscreen, paletteIndex = 0, presentationTheme, savedState, onStateChange }: { step: AnagramStep, onAnswer: (answer: string) => void, answer: { answer: string, isCorrect: boolean } | null, isAnswerRevealed: boolean, onCorrectAndNext: () => void, isTeacher?: boolean, isFullscreen?: boolean, paletteIndex?: number, presentationTheme?: string, savedState?: any, onStateChange?: (state: any) => void }) {
     
     const targetWords = useMemo(() => (step.correctAnswer || '').trim().split(/\s+/).filter(Boolean), [step.correctAnswer]);
     const targetStringClean = useMemo(() => (step.correctAnswer || '').replace(/\s+/g, '').toLocaleUpperCase('tr-TR'), [step.correctAnswer]);
@@ -932,9 +977,25 @@ export function AnagramGame({ step, onAnswer, answer, isAnswerRevealed, onCorrec
     }, [step.scrambledWord, (step as any).word, step.correctAnswer]);
 
     const initialLetters = useMemo<AnagramLetterItem[]>(() => getLettersFromStep(), [getLettersFromStep]);
+    const restoredAnagram = (() => {
+        const saved = savedState;
+        if (!saved || !Array.isArray(saved.constructedLetters)) return null;
+        const initialById = new Map(initialLetters.map(l => [l.id, l]));
+        const constructed: AnagramLetterItem[] = [];
+        const usedIds = new Set<number>();
+        for (const item of saved.constructedLetters) {
+            const id = Number(item?.id);
+            const original = initialById.get(id);
+            if (!original || usedIds.has(id)) return null;
+            if (typeof item?.letter === 'string' && item.letter !== original.letter) return null;
+            constructed.push(original);
+            usedIds.add(id);
+        }
+        return { constructed, bank: initialLetters.filter(l => !usedIds.has(l.id)) };
+    })();
 
-    const [bankLetters, setBankLetters] = useState<AnagramLetterItem[]>(initialLetters);
-    const [constructedLetters, setConstructedLetters] = useState<AnagramLetterItem[]>([]);
+    const [bankLetters, setBankLetters] = useState<AnagramLetterItem[]>(() => restoredAnagram?.bank ?? initialLetters);
+    const [constructedLetters, setConstructedLetters] = useState<AnagramLetterItem[]>(() => restoredAnagram?.constructed ?? []);
     const [shakingLetterId, setShakingLetterId] = useState<number | null>(null);
 
     const letterColors = [
@@ -946,11 +1007,24 @@ export function AnagramGame({ step, onAnswer, answer, isAnswerRevealed, onCorrec
         "bg-[#14808f] hover:bg-[#1997a8] text-white border-[#0b4c57]",
     ];
 
+    const previousAnagramStepRef = useRef(step);
     useEffect(() => {
+        if (previousAnagramStepRef.current === step) return;
+        previousAnagramStepRef.current = step;
         setBankLetters(getLettersFromStep());
         setConstructedLetters([]);
         setShakingLetterId(null);
     }, [step, getLettersFromStep]);
+
+    const persistableState = { bankLetters, constructedLetters };
+    const serializedPersistableState = JSON.stringify(persistableState);
+    const lastSentStateRef = useRef(serializedPersistableState);
+    useEffect(() => {
+        if (lastSentStateRef.current === serializedPersistableState) return;
+        lastSentStateRef.current = serializedPersistableState;
+        onStateChange?.(persistableState);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [serializedPersistableState]);
       
     const handleLetterClick = (clickedLetter: typeof initialLetters[0]) => {
         if (isAnswerRevealed) return;
@@ -1095,9 +1169,53 @@ export function AnagramGame({ step, onAnswer, answer, isAnswerRevealed, onCorrec
 };
 
 // 7.1 AnagramGamePlayer
-export function AnagramGamePlayer({ step, onAnswered, isTeacher, isFullscreen, presentationTheme }: { step: AnagramGameStep, onAnswered: () => void, isTeacher: boolean, isFullscreen: boolean, presentationTheme?: string }) {
-    const [currentCardIndex, setCurrentCardIndex] = useState(0);
-    const [answerState, setAnswerState] = useState<{ [cardIndex: number]: { answer: string; isCorrect: boolean } }>({});
+export function AnagramGamePlayer({ step, onAnswered, isTeacher, isFullscreen, presentationTheme, savedState, onStateChange }: { step: AnagramGameStep, onAnswered: () => void, isTeacher: boolean, isFullscreen: boolean, presentationTheme?: string, savedState?: any, onStateChange?: (state: any) => void }) {
+    const restoredPlayerState = (() => {
+        const saved = savedState;
+        if (!saved || typeof saved !== 'object') return null;
+        const cardIndex = Number(saved.currentCardIndex);
+        const restoredAnswerState: { [cardIndex: number]: { answer: string; isCorrect: boolean } } = {};
+        if (saved.answerState && typeof saved.answerState === 'object') {
+            for (const [key, val] of Object.entries(saved.answerState)) {
+                const entry = val as any;
+                if (/^\d+$/.test(key) && entry && typeof entry.answer === 'string' && typeof entry.isCorrect === 'boolean') {
+                    restoredAnswerState[Number(key)] = { answer: entry.answer, isCorrect: entry.isCorrect };
+                }
+            }
+        }
+        return {
+            currentCardIndex: Number.isFinite(cardIndex) && cardIndex >= 0 ? Math.floor(cardIndex) : 0,
+            answerState: restoredAnswerState,
+            innerState: saved.innerState && typeof saved.innerState === 'object' ? saved.innerState : null,
+        };
+    })();
+
+    const [currentCardIndex, setCurrentCardIndex] = useState(restoredPlayerState?.currentCardIndex ?? 0);
+    const [answerState, setAnswerState] = useState<{ [cardIndex: number]: { answer: string; isCorrect: boolean } }>(restoredPlayerState?.answerState ?? {});
+    const [innerState, setInnerState] = useState<any>(() => restoredPlayerState?.innerState ?? null);
+
+    const previousPlayerStepRef = useRef(step);
+    useEffect(() => {
+        if (previousPlayerStepRef.current === step) return;
+        previousPlayerStepRef.current = step;
+        setCurrentCardIndex(0);
+        setAnswerState({});
+        setInnerState(null);
+    }, [step]);
+
+    const handleInnerStateChange = useCallback((next: any) => {
+        setInnerState((prev: any) => (JSON.stringify(prev) === JSON.stringify(next) ? prev : next));
+    }, []);
+
+    const playerPersistableState = { currentCardIndex, answerState, innerState };
+    const serializedPlayerState = JSON.stringify(playerPersistableState);
+    const lastSentPlayerStateRef = useRef(serializedPlayerState);
+    useEffect(() => {
+        if (lastSentPlayerStateRef.current === serializedPlayerState) return;
+        lastSentPlayerStateRef.current = serializedPlayerState;
+        onStateChange?.(playerPersistableState);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [serializedPlayerState]);
     
     if (!step.cards || step.cards.length === 0) {
         return (
@@ -1121,6 +1239,7 @@ export function AnagramGamePlayer({ step, onAnswered, isTeacher, isFullscreen, p
 
     const handleNext = () => {
         if (currentCardIndex < step.cards.length - 1) {
+            setInnerState(null);
             setCurrentCardIndex(prev => prev + 1);
         } else {
             onAnswered();
@@ -1181,6 +1300,8 @@ export function AnagramGamePlayer({ step, onAnswered, isTeacher, isFullscreen, p
                     isFullscreen={isFullscreen}
                     paletteIndex={currentCardIndex}
                     presentationTheme={presentationTheme}
+                    savedState={innerState}
+                    onStateChange={handleInnerStateChange}
                 />
             </div>
         </div>
@@ -1197,7 +1318,9 @@ export function SentenceScrambleGame({
     isTeacher: propIsTeacher,
     fontSizeScale = 'normal',
     isFullscreen = false,
-    presentationTheme
+    presentationTheme,
+    savedState,
+    onStateChange,
 }: { 
     step: SentenceScrambleStep, 
     onAnswer: (answer: string) => void, 
@@ -1207,7 +1330,9 @@ export function SentenceScrambleGame({
     isTeacher?: boolean,
     fontSizeScale?: 'xs' | 'sm' | 'md' | 'lg' | 'xl' | 'normal' | 'huge',
     isFullscreen?: boolean,
-    presentationTheme?: string
+    presentationTheme?: string,
+    savedState?: any,
+    onStateChange?: (state: any) => void,
 }) {
     const authIsTeacher = useTeacherMode();
     const isTeacher = typeof propIsTeacher === 'boolean' ? propIsTeacher : authIsTeacher;
@@ -1231,8 +1356,25 @@ export function SentenceScrambleGame({
     }, [step.scrambledSentence, (step as any).sentence, (step as any).scrambled, step.correctSentence]);
 
     const initialWords = useMemo<ScrambleWordItem[]>(() => getWordsFromStep(), [getWordsFromStep]);
-    const [bankWords, setBankWords] = useState<ScrambleWordItem[]>(initialWords);
-    const [constructedWords, setConstructedWords] = useState<ScrambleWordItem[]>([]);
+    const restoredScramble = (() => {
+        const saved = savedState;
+        if (!saved || !Array.isArray(saved.constructedWords)) return null;
+        const initialById = new Map(initialWords.map(w => [w.id, w]));
+        const constructed: ScrambleWordItem[] = [];
+        const usedIds = new Set<number>();
+        for (const item of saved.constructedWords) {
+            const id = Number(item?.id);
+            const original = initialById.get(id);
+            if (!original || usedIds.has(id)) return null;
+            if (typeof item?.word === 'string' && item.word !== original.word) return null;
+            constructed.push(original);
+            usedIds.add(id);
+        }
+        const bank = initialWords.filter(w => !usedIds.has(w.id));
+        return { constructed, bank };
+    })();
+    const [bankWords, setBankWords] = useState<ScrambleWordItem[]>(() => restoredScramble?.bank ?? initialWords);
+    const [constructedWords, setConstructedWords] = useState<ScrambleWordItem[]>(() => restoredScramble?.constructed ?? []);
     const [mistakenWordId, setMistakenWordId] = useState<number | null>(null);
 
     const wordColors = [
@@ -1246,7 +1388,10 @@ export function SentenceScrambleGame({
         'bg-[#d97706] hover:bg-[#ed8913] text-white border-2 border-[#fbbf24] border-b-[5px] md:border-b-[7px] border-b-[#92400e] shadow-lg',
     ];
 
+    const previousScrambleStepRef = useRef(step);
     useEffect(() => {
+        if (previousScrambleStepRef.current === step) return;
+        previousScrambleStepRef.current = step;
         setBankWords(getWordsFromStep());
         setConstructedWords([]);
         setMistakenWordId(null);
@@ -1291,12 +1436,27 @@ export function SentenceScrambleGame({
         }
     }, [bankWords.length, constructedWords, isAnswerRevealed, onAnswer]);
 
+    const skipAutoNextOnMountRef = useRef(Boolean(answer?.isCorrect));
     useEffect(() => {
         if (answer?.isCorrect && !isTeacher) {
+            if (skipAutoNextOnMountRef.current) {
+                skipAutoNextOnMountRef.current = false;
+                return;
+            }
             const timeoutId = setTimeout(() => { onCorrectAndNext(); }, 1500);
             return () => clearTimeout(timeoutId);
         }
     }, [answer, onCorrectAndNext, isTeacher]);
+
+    const persistableState = { bankWords, constructedWords };
+    const serializedPersistableState = JSON.stringify(persistableState);
+    const lastSentStateRef = useRef(serializedPersistableState);
+    useEffect(() => {
+        if (lastSentStateRef.current === serializedPersistableState) return;
+        lastSentStateRef.current = serializedPersistableState;
+        onStateChange?.(persistableState);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [serializedPersistableState]);
 
     const getInstructionClass = () => {
         if (!isTeacher) return "text-sm md:text-base";
@@ -2286,7 +2446,9 @@ export function MatchingPlayer({
     isFullscreen,
     fontSizeScale = 'normal',
     presentationTheme,
-    presentationFont
+    presentationFont,
+    savedState,
+    onStateChange,
 }: { 
     step: any; 
     onCompleted?: () => void; 
@@ -2296,7 +2458,10 @@ export function MatchingPlayer({
     fontSizeScale?: 'xs' | 'sm' | 'md' | 'lg' | 'xl' | 'normal' | 'huge';
     presentationTheme?: 'game-3d' | 'sketchnote' | 'cosmic-dark' | 'vibrant-studio' | 'clean-light' | string;
     presentationFont?: 'sketchnote' | 'outfit' | 'poppins' | 'jakarta' | 'playfair';
+    savedState?: any;
+    onStateChange?: (state: any) => void;
 }) {
+    const initialSavedStateRef = useRef<any>(savedState);
     const isSketchnote = presentationTheme === 'sketchnote';
     const isLightTheme = presentationTheme === 'clean-light' || presentationTheme === 'editorial-gold' || presentationTheme === 'warm-paper' || presentationTheme === 'nordic-slate';
     
@@ -2427,11 +2592,17 @@ export function MatchingPlayer({
             }));
 
             setAllPairs(formatted);
-            setRoundIndex(0);
+            const savedRound = Number(initialSavedStateRef.current?.roundIndex);
+            const maxRound = Math.max(0, Math.ceil(formatted.length / pageSize) - 1);
+            const clampedRound =
+                Number.isFinite(savedRound) && savedRound >= 0
+                    ? Math.min(Math.floor(savedRound), maxRound)
+                    : 0;
+            setRoundIndex(clampedRound);
         };
 
         initData();
-    }, [step, topicId]);
+    }, [step, topicId, pageSize]);
 
     // Toplam Tur Hesabı
     const totalRounds = Math.max(1, Math.ceil(allPairs.length / pageSize));
@@ -2442,10 +2613,45 @@ export function MatchingPlayer({
         return allPairs.slice(start, start + pageSize);
     }, [allPairs, roundIndex, pageSize]);
 
-    // Tur değiştiğinde tanımları karıştır ve state'i sıfırla
+    const restoredRoundRef = useRef<number | null>(null);
+
+    // Tur değiştiğinde: kayıtlı oturum varsa geri yükle, yoksa tanımları karıştırıp sıfırla
     useEffect(() => {
         if (currentRoundPairs.length === 0) return;
         const defs = currentRoundPairs.map(p => ({ id: p.id, text: p.definition }));
+        const saved = initialSavedStateRef.current;
+        const savedRound = Number(saved?.roundIndex);
+        const validIds = new Set(currentRoundPairs.map(p => p.id));
+
+        if (restoredRoundRef.current === null && saved && Number.isFinite(savedRound) && Math.floor(savedRound) === roundIndex) {
+            restoredRoundRef.current = roundIndex;
+            const savedDefs = Array.isArray(saved.shuffledDefs)
+                ? saved.shuffledDefs.filter((d: any) => d && typeof d.id === 'string' && typeof d.text === 'string' && validIds.has(d.id))
+                : [];
+            const savedDefIds = new Set(savedDefs.map((d: any) => d.id));
+            const hasAllDefs = defs.every(d => savedDefIds.has(d.id)) && savedDefs.length === defs.length;
+            setShuffledDefs(hasAllDefs ? savedDefs : [...defs].sort(() => Math.random() - 0.5));
+
+            const savedMatched = Array.isArray(saved.matchedIds)
+                ? saved.matchedIds.filter((id: any) => typeof id === 'string' && validIds.has(id))
+                : [];
+            setMatchedIds(new Set(savedMatched));
+
+            const colorEntries = Array.isArray(saved.pairColorMap)
+                ? saved.pairColorMap
+                    .filter((entry: any) => Array.isArray(entry) && validIds.has(entry[0]) && Number.isFinite(Number(entry[1])))
+                    .map((entry: any) => [entry[0], Number(entry[1])] as [string, number])
+                : [];
+            setPairColorMap(new Map(colorEntries));
+            setSelectedConceptId(null);
+            setSelectedDefId(null);
+            setWrongPair(null);
+            setIsRoundFinished(Boolean(saved.isRoundFinished) || savedMatched.length === currentRoundPairs.length);
+            setIsAllFinished(Boolean(saved.isAllFinished));
+            return;
+        }
+
+        restoredRoundRef.current = roundIndex;
         setShuffledDefs([...defs].sort(() => Math.random() - 0.5));
         setMatchedIds(new Set());
         setSelectedConceptId(null);
@@ -2453,7 +2659,8 @@ export function MatchingPlayer({
         setWrongPair(null);
         setIsRoundFinished(false);
         setPairColorMap(new Map());
-    }, [currentRoundPairs]);
+        setIsAllFinished(false);
+    }, [currentRoundPairs, roundIndex]);
 
     // Tıklama Yöneticileri
     const handleConceptClick = (id: string) => {
@@ -2554,10 +2761,29 @@ export function MatchingPlayer({
         setSelectedDefId(null);
         setWrongPair(null);
         setIsRoundFinished(false);
+        setIsAllFinished(false);
         setPairColorMap(new Map());
+        restoredRoundRef.current = roundIndex;
         const defs = currentRoundPairs.map(p => ({ id: p.id, text: p.definition }));
         setShuffledDefs([...defs].sort(() => Math.random() - 0.5));
     };
+
+    const persistableState = {
+        roundIndex,
+        matchedIds: Array.from(matchedIds),
+        pairColorMap: Array.from(pairColorMap.entries()),
+        isRoundFinished,
+        isAllFinished,
+        shuffledDefs,
+    };
+    const serializedPersistableState = JSON.stringify(persistableState);
+    const lastSentStateRef = useRef(serializedPersistableState);
+    useEffect(() => {
+        if (lastSentStateRef.current === serializedPersistableState) return;
+        lastSentStateRef.current = serializedPersistableState;
+        onStateChange?.(persistableState);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [serializedPersistableState]);
 
     return (
         <div className={cn(

@@ -567,7 +567,7 @@ export function getEmbedUrl(url: string): string {
 }
 
 export function StepContent({ 
-    step, answer, onAnswer, onCorrectAndNext, stepAnswers, topic, courseId, unitId, courseTitle, unitTitle, isFullscreen, 
+    step, answer, onAnswer, onCorrectAndNext, stepAnswers, playerState, onPlayerStateChange, topic, courseId, unitId, courseTitle, unitTitle, isFullscreen,
     revealedSentencesCount, flippedCards, flippedAnagramCards, onCardFlip, onSlideScrolledToEnd, onAllSlidesViewed, onSlideProgress, onMultiAnswer, onAllTfAnswered,
     onAnimationStart, onAnimationEnd,
     isVisualMaximized,
@@ -640,7 +640,7 @@ export function StepContent({
             case 'openEndedQuestions':
                 return <OpenEndedQuestionsPlayer step={step as OpenEndedQuestionsStep} isFullscreen={isFullscreen} fontSizeScale={fontSizeScale} isTeacher={isTeacher} presentationTheme={presentationTheme} presentationFont={presentationFont} />;
             case 'clozeParagraph':
-                return <ClozeParagraphPlayer step={step as ClozeParagraphStep} isFullscreen={isFullscreen} fontSizeScale={fontSizeScale} isTeacher={isTeacher} presentationTheme={presentationTheme} onCompleted={() => onStepCompleted?.()} />;
+                return <ClozeParagraphPlayer step={step as ClozeParagraphStep} isFullscreen={isFullscreen} fontSizeScale={fontSizeScale} isTeacher={isTeacher} presentationTheme={presentationTheme} savedState={playerState} onStateChange={onPlayerStateChange} onCompleted={() => onStepCompleted?.()} />;
             case 'categorySort':
                 return (
                     <CategorySortingPlayer 
@@ -652,6 +652,8 @@ export function StepContent({
                         courseId={courseId}
                         unitId={unitId}
                         topicId={topic?.id}
+                        savedState={playerState}
+                        onStateChange={onPlayerStateChange}
                         onCompleted={() => onStepCompleted?.()}
                     />
                 );
@@ -844,7 +846,7 @@ export function StepContent({
             case 'anagramFlashcard':
                 return <AnagramFlashcardPlayer step={step as AnagramFlashcardStep} flippedCards={flippedAnagramCards} onCardFlip={onCardFlip} isFullscreen={isFullscreen} fontSizeScale={fontSizeScale} isTeacher={isTeacher} presentationTheme={presentationTheme} presentationFont={presentationFont} />;
             case 'trueFalseList':
-                 return <InteractiveTrueFalseList step={step as TrueFalseListStep} isFullscreen={isFullscreen || false} answers={stepAnswers || {}} onAnswer={onMultiAnswer} onAllAnswered={onAllTfAnswered} fontSizeScale={fontSizeScale} isTeacher={isTeacher} presentationTheme={presentationTheme} presentationFont={presentationFont} />;
+                 return <InteractiveTrueFalseList step={step as TrueFalseListStep} isFullscreen={isFullscreen || false} answers={stepAnswers || {}} onAnswer={onMultiAnswer} onAllAnswered={onAllTfAnswered} fontSizeScale={fontSizeScale} isTeacher={isTeacher} presentationTheme={presentationTheme} presentationFont={presentationFont} savedState={playerState} onStateChange={onPlayerStateChange} />;
             case 'conceptMap':
                  return <ConceptMapPlayer step={step as ConceptMapStep} isFullscreen={isFullscreen} presentationTheme={presentationTheme} />; 
             case 'video': {
@@ -914,7 +916,7 @@ export function StepContent({
                     />
                 );
             case 'anagram': 
-                return <AnagramGame step={step as AnagramStep} onAnswer={onAnswer} answer={answer} isAnswerRevealed={!!answer} onCorrectAndNext={isTeacher ? () => {} : onCorrectAndNext} isTeacher={isTeacher} isFullscreen={isFullscreen} paletteIndex={currentStepIndex ?? 0} presentationTheme={presentationTheme} />;
+                return <AnagramGame step={step as AnagramStep} onAnswer={onAnswer} answer={answer} isAnswerRevealed={!!answer} onCorrectAndNext={isTeacher ? () => {} : onCorrectAndNext} isTeacher={isTeacher} isFullscreen={isFullscreen} paletteIndex={currentStepIndex ?? 0} presentationTheme={presentationTheme} savedState={playerState} onStateChange={onPlayerStateChange} />;
             
             case 'anagramGame': 
             case 'kelimeDahasi': 
@@ -927,11 +929,13 @@ export function StepContent({
                          isTeacher={isTeacher} 
                          isFullscreen={isFullscreen}
                          presentationTheme={presentationTheme}
+                         savedState={playerState}
+                         onStateChange={onPlayerStateChange}
                      />
                  );
 
             case 'sentenceScramble': 
-                return <SentenceScrambleGame step={step as SentenceScrambleStep} onAnswer={onAnswer} onCorrectAndNext={onCorrectAndNext} answer={answer} isAnswerRevealed={!!answer} isTeacher={isTeacher} fontSizeScale={fontSizeScale} isFullscreen={isFullscreen} presentationTheme={presentationTheme} />;
+                return <SentenceScrambleGame step={step as SentenceScrambleStep} onAnswer={onAnswer} onCorrectAndNext={onCorrectAndNext} answer={answer} isAnswerRevealed={!!answer} isTeacher={isTeacher} fontSizeScale={fontSizeScale} isFullscreen={isFullscreen} presentationTheme={presentationTheme} savedState={playerState} onStateChange={onPlayerStateChange} />;
             
             case 'matching':
             case 'conceptMatching':
@@ -948,6 +952,8 @@ export function StepContent({
                         fontSizeScale={fontSizeScale} 
                         presentationTheme={presentationTheme}
                         presentationFont={presentationFont}
+                        savedState={playerState}
+                        onStateChange={onPlayerStateChange}
                     />
                 );
 

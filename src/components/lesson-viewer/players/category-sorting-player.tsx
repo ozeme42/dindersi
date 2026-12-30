@@ -225,6 +225,8 @@ export function CategorySortingPlayer({
     unitId,
     topicId,
     onCompleted,
+    savedState,
+    onStateChange,
 }: {
     step: CategorySortStep;
     isFullscreen?: boolean;
@@ -235,6 +237,8 @@ export function CategorySortingPlayer({
     unitId?: string;
     topicId?: string;
     onCompleted?: () => void;
+    savedState?: any;
+    onStateChange?: (state: any) => void;
 }) {
     const containerRef = useRef<HTMLDivElement>(null);
     const timerRef = useRef<NodeJS.Timeout | null>(null);
@@ -432,9 +436,55 @@ export function CategorySortingPlayer({
         setCards(shuffled);
     }, [rawItems]);
 
+    const initialSavedStateRef = useRef<any>(savedState);
+    const restoreAttemptedRef = useRef(false);
+
     useEffect(() => {
+        if (!restoreAttemptedRef.current) {
+            const saved = initialSavedStateRef.current;
+            const savedCards = Array.isArray(saved?.cards) ? saved.cards : null;
+            if (savedCards && savedCards.length > 0 && savedCards.length === rawItems.length) {
+                const savedTexts = savedCards.map((c: any) => String(c?.text || '')).sort().join('|');
+                const rawTexts = rawItems.map((item) => String(item.text || '')).sort().join('|');
+                if (savedTexts === rawTexts) {
+                    restoreAttemptedRef.current = true;
+                    if (timerRef.current) clearInterval(timerRef.current);
+                    setScore(Number.isFinite(Number(saved.score)) ? Number(saved.score) : 250);
+                    setOkCount(Number.isFinite(Number(saved.okCount)) ? Number(saved.okCount) : 0);
+                    setElapsedTime(Number.isFinite(Number(saved.elapsedTime)) ? Number(saved.elapsedTime) : 0);
+                    setIsPaused(false);
+                    setSelectedCardId(null);
+                    setTip({ show: false, text: '', catId: null });
+                    setOverlay({
+                        show: Boolean(saved?.overlay?.show),
+                        title: typeof saved?.overlay?.title === 'string' ? saved.overlay.title : '',
+                        desc: typeof saved?.overlay?.desc === 'string' ? saved.overlay.desc : '',
+                        btnText: typeof saved?.overlay?.btnText === 'string' ? saved.overlay.btnText : 'Tekrar Oyna',
+                        isWin: Boolean(saved?.overlay?.isWin),
+                    });
+                    setCards(savedCards);
+                    return;
+                }
+            }
+        }
         startGame();
-    }, [startGame]);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [startGame, rawItems]);
+
+    const persistableState = {
+        cards,
+        score,
+        okCount,
+        overlay,
+    };
+    const serializedPersistableState = JSON.stringify(persistableState);
+    const lastSentStateRef = useRef(serializedPersistableState);
+    useEffect(() => {
+        if (lastSentStateRef.current === serializedPersistableState) return;
+        lastSentStateRef.current = serializedPersistableState;
+        onStateChange?.(persistableState);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [serializedPersistableState]);
 
     // Parlama Efekti Tetikleyici
     const triggerFlash = useCallback((catId: string, type: 'ok' | 'bad') => {

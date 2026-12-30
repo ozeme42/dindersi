@@ -48,6 +48,16 @@ import {
     getStudyStepReward,
     isDirectScoredLessonStep,
 } from "@/lib/lesson-rewards";
+import {
+    clearLessonSession,
+    clearLessonSessionLocal,
+    pullLessonSession,
+    readLegacyLessonStep,
+    readLessonSession,
+    writeLessonSessionLocal,
+    writeLessonSessionRemote,
+    type LessonSessionSnapshot,
+} from "@/lib/lesson-session-progress";
 
 // --- TİP TANIMLAMALARI ---
 type LocalProgress = {
@@ -208,6 +218,16 @@ export function LessonContentViewer({
       
     const [showResumeDialog, setShowResumeDialog] = useState(false);
     const [savedStepIndex, setSavedStepIndex] = useState<number | null>(null);
+    const [playerStates, setPlayerStates] = useState<Record<number, any>>({});
+    const [sessionReady, setSessionReady] = useState(false);
+    const [hydrationVersion, setHydrationVersion] = useState(0);
+    const sessionUpdatedAtRef = useRef(0);
+    const lastSavedSessionCoreRef = useRef<string | null>(null);
+    const skipPersistUntilRef = useRef(false);
+    const sessionClearedRef = useRef(false);
+    const sessionGenerationRef = useRef(0);
+    const remoteSaveTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+    const remoteSavePayloadRef = useRef<{ uid: string; topicId: string; snapshot: LessonSessionSnapshot | null } | null>(null);
     const [hideUI, setHideUI] = useState(false); // UI Gizleme State'i
     const userDockHiddenRef = useRef(false);
     const [isPdfSlideBarCollapsed, setIsPdfSlideBarCollapsed] = useState(true);
@@ -348,6 +368,10 @@ export function LessonContentViewer({
         if (typeof jumpToStep === 'number' && jumpToStep >= 0 && jumpToStep < steps.length && jumpToStep !== currentStepIndex) {
             setDirection(jumpToStep > currentStepIndex ? 1 : -1);
             setCurrentStepIndex(jumpToStep);
+            setRevealedSentencesCount(1);
+            setFlippedCards(new Set());
+            setFlippedAnagramCards(new Set());
+            setExploredCards(new Set());
             onJumpDone?.();
         }
     }, [jumpToStep, steps.length, currentStepIndex, onJumpDone]);
@@ -376,49 +400,224 @@ export function LessonContentViewer({
         setIsVisualMaximized(currentStep?.type === 'visual' && !isMobile);
     }, [currentStep?.type, currentStepIndex, isMobile]);
 
-    // Resume Dialog Mantığı
-    useEffect(() => {
-        if (!topic) return;
-        const storageKey = `lesson_progress_${user?.uid || 'guest'}_${topic.id}`;
-        const savedData = localStorage.getItem(storageKey);
+    const topicId = topic?.id || '';
+    const stepsLengthRef = useRef(steps.length);
+    stepsLengthRef.current = steps.length;
 
-        setShowResumeDialog(false);
-        setSavedStepIndex(null);
+    const applySessionSnapshot = useCallback((snapshot: LessonSessionSnapshot, totalSteps: number) => {
+        const maxIndex = totalSteps > 0 ? totalSteps - 1 : snapshot.currentStepIndex;
+        const clampedIndex = Math.max(0, Math.min(snapshot.currentStepIndex, Math.max(0, maxIndex)));
+        const answers = snapshot.answers || {};
+        const nextPlayerStates = snapshot.playerStates || {};
+        const core = {
+            currentStepIndex: clampedIndex,
+            answers,
+            score: snapshot.score || 0,
+            revealedSentencesCount: Math.max(1, snapshot.revealedSentencesCount || 1),
+            flippedCards: snapshot.flippedCards || [],
+            flippedAnagramCards: snapshot.flippedAnagramCards || [],
+            exploredCards: snapshot.exploredCards || [],
+            playerStates: nextPlayerStates,
+            isFinished: Boolean(snapshot.isFinished),
+        };
+        lastSavedSessionCoreRef.current = JSON.stringify(core);
+        sessionUpdatedAtRef.current = snapshot.updatedAt || 0;
+        setCurrentStepIndex(clampedIndex);
+        setInternalProgress({ answers, score: core.score });
+        completionBonusAwardedRef.current = core.isFinished;
+        setRevealedSentencesCount(core.revealedSentencesCount);
+        setFlippedCards(new Set(core.flippedCards));
+        setFlippedAnagramCards(new Set(core.flippedAnagramCards));
+        setExploredCards(new Set(core.exploredCards));
+        setPlayerStates(nextPlayerStates);
+        setIsFinished(core.isFinished);
         setCompletionStatus('idle');
-
-        if (savedData) {
-            const savedIndex = parseInt(savedData);
-            if (!isNaN(savedIndex) && savedIndex >= 0 && savedIndex < steps.length) {
-                if (savedIndex > 0) {
-                    setSavedStepIndex(savedIndex);
-                    setShowResumeDialog(true);
-                } else {
-                    setCurrentStepIndex(0);
-                }
-            } else {
-                setCurrentStepIndex(0);
-            }
-        } else {
-            setCurrentStepIndex(0);
-        }
-
-        setInternalProgress({ answers: {}, score: 0 });
-        completionBonusAwardedRef.current = false;
-        setIsFinished(false);
-        setRevealedSentencesCount(1);
-        setFlippedCards(new Set());
-        setFlippedAnagramCards(new Set());
-        setExploredCards(new Set());
         setIsAnimating(false);
         setIsVisualMaximized(false);
-    }, [topic?.id, user?.uid, steps.length]);
+    }, []);
+
+    // Oturum Geri Yükleme Mantığı (yerel anında + Firestore'dan cihazlar arası)
+    useEffect(() => {
+        if (!topicId) return;
+        let cancelled = false;
+        const generation = ++sessionGenerationRef.current;
+        skipPersistUntilRef.current = true;
+
+        if (isTeacher) {
+            setShowResumeDialog(false);
+            setSavedStepIndex(null);
+            setCompletionStatus('idle');
+            setCurrentStepIndex(0);
+            setInternalProgress({ answers: {}, score: 0 });
+            completionBonusAwardedRef.current = false;
+            setIsFinished(false);
+            setRevealedSentencesCount(1);
+            setFlippedCards(new Set());
+            setFlippedAnagramCards(new Set());
+            setExploredCards(new Set());
+            setPlayerStates({});
+            setIsAnimating(false);
+            setIsVisualMaximized(false);
+            lastSavedSessionCoreRef.current = null;
+            sessionUpdatedAtRef.current = 0;
+            setSessionReady(true);
+            return;
+        }
+
+        const localSnapshot = readLessonSession(user?.uid, topicId);
+        if (localSnapshot) {
+            applySessionSnapshot(localSnapshot, stepsLengthRef.current);
+            setHydrationVersion(prev => prev + 1);
+            const clamped = stepsLengthRef.current > 0
+                ? Math.min(localSnapshot.currentStepIndex, Math.max(0, stepsLengthRef.current - 1))
+                : localSnapshot.currentStepIndex;
+            if (clamped > 0 && !localSnapshot.isFinished) {
+                setSavedStepIndex(clamped);
+                setShowResumeDialog(true);
+            } else {
+                setSavedStepIndex(null);
+                setShowResumeDialog(false);
+            }
+        } else {
+            const legacyStep = readLegacyLessonStep(user?.uid, topicId);
+            setShowResumeDialog(false);
+            setSavedStepIndex(null);
+            setCompletionStatus('idle');
+            setCurrentStepIndex(0);
+            setInternalProgress({ answers: {}, score: 0 });
+            completionBonusAwardedRef.current = false;
+            setIsFinished(false);
+            setRevealedSentencesCount(1);
+            setFlippedCards(new Set());
+            setFlippedAnagramCards(new Set());
+            setExploredCards(new Set());
+            setPlayerStates({});
+            setIsAnimating(false);
+            setIsVisualMaximized(false);
+            lastSavedSessionCoreRef.current = JSON.stringify({
+                currentStepIndex: 0,
+                answers: {},
+                score: 0,
+                revealedSentencesCount: 1,
+                flippedCards: [],
+                flippedAnagramCards: [],
+                exploredCards: [],
+                playerStates: {},
+                isFinished: false,
+            });
+            sessionUpdatedAtRef.current = 0;
+            if (legacyStep !== null && legacyStep > 0 && (stepsLengthRef.current === 0 || legacyStep < stepsLengthRef.current)) {
+                setSavedStepIndex(legacyStep);
+                setShowResumeDialog(true);
+            }
+        }
+        setSessionReady(true);
+
+        if (user?.uid) {
+            const uid = user.uid;
+            pullLessonSession(uid, topicId).then((remote) => {
+                if (cancelled || sessionGenerationRef.current !== generation || !remote) return;
+                if (remote.updatedAt <= sessionUpdatedAtRef.current) return;
+                applySessionSnapshot(remote, stepsLengthRef.current);
+                const clamped = stepsLengthRef.current > 0
+                    ? Math.min(remote.currentStepIndex, Math.max(0, stepsLengthRef.current - 1))
+                    : remote.currentStepIndex;
+                if (clamped > 0 && !remote.isFinished) {
+                    setSavedStepIndex(clamped);
+                    setShowResumeDialog(true);
+                } else {
+                    setSavedStepIndex(null);
+                    setShowResumeDialog(false);
+                }
+                setHydrationVersion(prev => prev + 1);
+            }).catch(() => {
+                // Çevrimdışıysa yerel oturumla devam edilir
+            });
+        }
+
+        return () => { cancelled = true; };
+    }, [topicId, user?.uid, isTeacher, applySessionSnapshot]);
+
+    const flushRemoteSessionSave = useCallback(() => {
+        const payload = remoteSavePayloadRef.current;
+        remoteSavePayloadRef.current = null;
+        if (remoteSaveTimerRef.current) {
+            clearTimeout(remoteSaveTimerRef.current);
+            remoteSaveTimerRef.current = null;
+        }
+        if (payload && payload.snapshot) {
+            void writeLessonSessionRemote(payload.uid, payload.topicId, payload.snapshot);
+        }
+    }, []);
+
+    const scheduleRemoteSessionSave = useCallback((uid: string, targetTopicId: string, snapshot: LessonSessionSnapshot) => {
+        if (!uid || uid === 'guest') return;
+        remoteSavePayloadRef.current = { uid, topicId: targetTopicId, snapshot };
+        if (remoteSaveTimerRef.current) clearTimeout(remoteSaveTimerRef.current);
+        remoteSaveTimerRef.current = setTimeout(() => {
+            flushRemoteSessionSave();
+        }, 500);
+    }, [flushRemoteSessionSave]);
 
     useEffect(() => {
-        if (topic && currentStepIndex > 0) {
-            const storageKey = `lesson_progress_${user?.uid || 'guest'}_${topic.id}`;
-            localStorage.setItem(storageKey, currentStepIndex.toString());
+        const handlePageHide = () => flushRemoteSessionSave();
+        const handleVisibility = () => {
+            if (document.visibilityState === 'hidden') flushRemoteSessionSave();
+        };
+        window.addEventListener('pagehide', handlePageHide);
+        document.addEventListener('visibilitychange', handleVisibility);
+        return () => {
+            window.removeEventListener('pagehide', handlePageHide);
+            document.removeEventListener('visibilitychange', handleVisibility);
+            flushRemoteSessionSave();
+        };
+    }, [flushRemoteSessionSave]);
+
+    // Oturumdaki her değişikliği (cevap, seçim, adım, okuma ilerlemesi) kalıcı yaz
+    useEffect(() => {
+        if (skipPersistUntilRef.current) {
+            skipPersistUntilRef.current = false;
+            return;
         }
-    }, [currentStepIndex, topic, user?.uid]);
+        if (sessionClearedRef.current) return;
+        if (!sessionReady || isTeacher || !topicId) return;
+        const core = {
+            currentStepIndex,
+            answers: internalProgress.answers || {},
+            score: internalProgress.score || 0,
+            revealedSentencesCount,
+            flippedCards: Array.from(flippedCards),
+            flippedAnagramCards: Array.from(flippedAnagramCards),
+            exploredCards: Array.from(exploredCards),
+            playerStates,
+            isFinished,
+        };
+        const serialized = JSON.stringify(core);
+        if (serialized === lastSavedSessionCoreRef.current) return;
+        lastSavedSessionCoreRef.current = serialized;
+        let updatedAt = Date.now();
+        if (updatedAt <= sessionUpdatedAtRef.current) updatedAt = sessionUpdatedAtRef.current + 1;
+        sessionUpdatedAtRef.current = updatedAt;
+        const snapshot: LessonSessionSnapshot = { version: 1, ...core, updatedAt };
+        writeLessonSessionLocal(user?.uid, topicId, snapshot);
+        if (user?.uid && user.uid !== 'guest') {
+            scheduleRemoteSessionSave(user.uid, topicId, snapshot);
+        }
+    }, [
+        sessionReady,
+        isTeacher,
+        topicId,
+        user?.uid,
+        currentStepIndex,
+        internalProgress,
+        revealedSentencesCount,
+        flippedCards,
+        flippedAnagramCards,
+        exploredCards,
+        playerStates,
+        isFinished,
+        scheduleRemoteSessionSave,
+    ]);
 
     // UI Gizleme/Gösterme Efekti: Kullanıcı dock'u gizlediyse sonraki sayfalarda da gizli kalsın; PDF adımlarında otomatik gizle
     useEffect(() => {
@@ -442,6 +641,8 @@ export function LessonContentViewer({
     };
 
     const handleRestart = () => {
+        sessionGenerationRef.current += 1;
+        sessionClearedRef.current = false;
         setCurrentStepIndex(0);
         setInternalProgress({ answers: {}, score: 0 });
         completionBonusAwardedRef.current = false;
@@ -449,11 +650,38 @@ export function LessonContentViewer({
         setFlippedCards(new Set());
         setFlippedAnagramCards(new Set());
         setExploredCards(new Set());
+        setPlayerStates({});
         setIsFinished(false);
         setCompletionStatus('idle');
+        setSavedStepIndex(null);
+        if (remoteSaveTimerRef.current) {
+            clearTimeout(remoteSaveTimerRef.current);
+            remoteSaveTimerRef.current = null;
+        }
+        remoteSavePayloadRef.current = null;
+        const previousUpdatedAt = sessionUpdatedAtRef.current;
+        const updatedAt = Math.max(Date.now(), previousUpdatedAt + 1);
+        sessionUpdatedAtRef.current = updatedAt;
+        const resetCore = {
+            currentStepIndex: 0,
+            answers: {},
+            score: 0,
+            revealedSentencesCount: 1,
+            flippedCards: [],
+            flippedAnagramCards: [],
+            exploredCards: [],
+            playerStates: {},
+            isFinished: false,
+        };
+        lastSavedSessionCoreRef.current = JSON.stringify(resetCore);
+        const resetSnapshot: LessonSessionSnapshot = {
+            version: 1,
+            ...resetCore,
+            updatedAt,
+        };
         if (topic) {
-            const storageKey = `lesson_progress_${user?.uid || 'guest'}_${topic.id}`;
-            localStorage.removeItem(storageKey);
+            writeLessonSessionLocal(user?.uid, topic.id, resetSnapshot);
+            if (user?.uid) void writeLessonSessionRemote(user.uid, topic.id, resetSnapshot);
         }
         setShowResumeDialog(false);
     };
@@ -580,18 +808,20 @@ export function LessonContentViewer({
     const handleAnimationStart = useCallback(() => setIsAnimating(true), []);
     const handleAnimationEnd = useCallback(() => setIsAnimating(false), []);
 
+    const [slideViewProgress, setSlideViewProgress] = useState<{ viewed: number; total: number }>({ viewed: 0, total: 0 });
+    const resetStepLocalState = useCallback(() => {
+        setRevealedSentencesCount(1);
+        setFlippedCards(new Set());
+        setFlippedAnagramCards(new Set());
+        setExploredCards(new Set());
+        setSlideViewProgress({ viewed: 0, total: 0 });
+    }, []);
+
     const handleNext = useCallback(() => {
         if (!currentStep) return;
         if (isFinished) return;
 
         const isLastStep = currentStepIndex === steps.length - 1;
-
-        if (isLastStep) {
-             if (topic) {
-                const storageKey = `lesson_progress_${user?.uid || 'guest'}_${topic.id}`;
-                localStorage.removeItem(storageKey);
-            }
-        }
 
         if (!isTeacher) {
             // Doğrudan puanı olmayan çalışma adımları (okuma, video, kavram, kart, pdf vb.)
@@ -629,10 +859,7 @@ export function LessonContentViewer({
         if (currentStepIndex < steps.length - 1) {
             setDirection(1);
             setCurrentStepIndex(currentStepIndex + 1);
-            setRevealedSentencesCount(1);
-            setFlippedCards(new Set());
-            setFlippedAnagramCards(new Set());
-            setExploredCards(new Set());
+            resetStepLocalState();
             setIsAnimating(false);
             setIsVisualMaximized(false); 
         } else {
@@ -641,7 +868,7 @@ export function LessonContentViewer({
             setIsFinished(true);
             playSound('win');
         }
-    }, [currentStep, currentStepIndex, steps.length, topic, user?.uid, isFinished, isTeacher]);
+    }, [currentStep, currentStepIndex, steps.length, topic, user?.uid, isFinished, isTeacher, resetStepLocalState]);
 
     const handleNextRef = useRef(handleNext);
     useEffect(() => {
@@ -664,12 +891,22 @@ export function LessonContentViewer({
         setCompletionStatus('saving');
         try {
             await onTopicComplete(topic.id, internalProgress.score);
+            sessionGenerationRef.current += 1;
+            sessionClearedRef.current = true;
+            if (remoteSaveTimerRef.current) {
+                clearTimeout(remoteSaveTimerRef.current);
+                remoteSaveTimerRef.current = null;
+            }
+            remoteSavePayloadRef.current = null;
+            lastSavedSessionCoreRef.current = null;
+            clearLessonSessionLocal(user?.uid, topic.id);
+            if (user?.uid) void clearLessonSession(user.uid, topic.id);
             setCompletionStatus('saved');
         } catch (error) {
             console.error('Ders tamamlama işlemi kaydedilemedi:', error);
             setCompletionStatus('error');
         }
-    }, [topic, completionStatus, onTopicComplete, internalProgress.score]);
+    }, [topic, completionStatus, onTopicComplete, internalProgress.score, user?.uid]);
 
     const handleAnswer = (answer: string | boolean) => {
         if (internalProgress.answers[currentStepIndex] !== undefined) return;
@@ -775,11 +1012,6 @@ export function LessonContentViewer({
         });
     }, [currentStep, currentStepIndex, isTeacher]);
 
-    const [slideViewProgress, setSlideViewProgress] = useState<{ viewed: number; total: number }>({ viewed: 0, total: 0 });
-    useEffect(() => {
-        setSlideViewProgress({ viewed: 0, total: 0 });
-    }, [currentStepIndex]);
-
     const handleSlideProgress = useCallback((viewed: number, total: number) => {
         setSlideViewProgress(prev => (prev.viewed === viewed && prev.total === total ? prev : { viewed, total }));
     }, []);
@@ -823,17 +1055,11 @@ export function LessonContentViewer({
         });
     }, [currentStepIndex]);
 
-    useEffect(() => {
-        setFlippedCards(new Set());
-        setFlippedAnagramCards(new Set());
-        setExploredCards(new Set());
-    }, [currentStepIndex]);
-
     const handlePrev = () => { 
         if(currentStepIndex > 0) {
             setDirection(-1);
             setCurrentStepIndex(prev => prev - 1); 
-            setRevealedSentencesCount(1);
+            resetStepLocalState();
             setIsAnimating(false);
         }
     };
@@ -862,6 +1088,19 @@ export function LessonContentViewer({
             playSound('win');
         }
     };
+
+    const handlePlayerStateChange = useCallback((stepIndex: number, state: any) => {
+        setPlayerStates(prev => {
+            if (state === null || state === undefined) {
+                if (!(stepIndex in prev)) return prev;
+                const next = { ...prev };
+                delete next[stepIndex];
+                return next;
+            }
+            if (prev[stepIndex] && JSON.stringify(prev[stepIndex]) === JSON.stringify(state)) return prev;
+            return { ...prev, [stepIndex]: state };
+        });
+    }, []);
 
     // Mevcut sayfa içinde henüz açılmamış parça/cümle/kavram var mı kontrolü
     const getStepRevealStatus = useCallback(() => {
@@ -1018,6 +1257,14 @@ export function LessonContentViewer({
         window.addEventListener('keydown', handleKeyDown);
         return () => window.removeEventListener('keydown', handleKeyDown);
     }, [isNextButtonEnabled, currentStep, getStepRevealStatus, handleNext, showResumeDialog, isFinished]);
+
+    if (!sessionReady) {
+        return (
+            <div className="h-full w-full flex items-center justify-center">
+                <Loader2 className="w-7 h-7 animate-spin text-indigo-500" />
+            </div>
+        );
+    }
 
     if (isFinished) {
         return (
@@ -1292,7 +1539,7 @@ export function LessonContentViewer({
 
                     return (
                 <motion.div
-                    key={currentStepIndex}
+                    key={`${currentStepIndex}-${hydrationVersion}`}
                     custom={direction}
                     initial={motionInitial}
                     animate={{ opacity: 1, x: 0, y: 0, scale: 1 }}
@@ -1304,7 +1551,7 @@ export function LessonContentViewer({
                     )}
                 >
                   <StepShell
-                    key={`step-shell-${currentStepIndex}`}
+                    key={`step-shell-${currentStepIndex}-${hydrationVersion}`}
                     stepIndex={currentStepIndex}
                     totalSteps={steps.length}
                     stepTitle={currentStep?.title}
@@ -1326,6 +1573,8 @@ export function LessonContentViewer({
                         }, 1000);
                     }}
                     stepAnswers={internalProgress.answers[currentStepIndex]}
+                    playerState={playerStates[currentStepIndex]}
+                    onPlayerStateChange={(state: any) => handlePlayerStateChange(currentStepIndex, state)}
                     topic={topic}
                     courseId={courseId}
                     unitId={unitId}
@@ -1363,6 +1612,7 @@ export function LessonContentViewer({
                     onJumpToStep={isTeacher ? (stepIdx: number) => {
                         setDirection(stepIdx > currentStepIndex ? 1 : -1);
                         setCurrentStepIndex(stepIdx);
+                        resetStepLocalState();
                     } : undefined}
                   />
                   </StepShell>
@@ -1715,7 +1965,12 @@ export function LessonContentViewer({
                                         <button
                                             key={idx}
                                             type="button"
-                                            onClick={() => setCurrentStepIndex(idx)}
+                                            onClick={() => {
+                                                if (idx === currentStepIndex) return;
+                                                setDirection(idx > currentStepIndex ? 1 : -1);
+                                                setCurrentStepIndex(idx);
+                                                resetStepLocalState();
+                                            }}
                                             title={`${idx + 1}. ${s.title || getStepTypeBadge(s.type)}`}
                                             className={cn(
                                                 "h-1.5 flex-1 rounded-full transition-all duration-200 cursor-pointer hover:h-2",
@@ -1739,7 +1994,11 @@ export function LessonContentViewer({
                             {/* Başlıklı Sayfa Seçici */}
                             <Select value={currentStepIndex.toString()} onValueChange={(val) => {
                                 const targetIndex = parseInt(val, 10);
-                                if (!isNaN(targetIndex)) setCurrentStepIndex(targetIndex);
+                                if (!isNaN(targetIndex) && targetIndex !== currentStepIndex) {
+                                    setDirection(targetIndex > currentStepIndex ? 1 : -1);
+                                    setCurrentStepIndex(targetIndex);
+                                    resetStepLocalState();
+                                }
                             }}>
                                 <SelectTrigger className={cn(
                                     "h-6 px-2.5 py-0 rounded-lg border text-[11px] font-black tracking-wide focus:ring-0 focus:ring-offset-0 w-auto max-w-full gap-1.5 cursor-pointer transition-all",

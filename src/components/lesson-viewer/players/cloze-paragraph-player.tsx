@@ -45,6 +45,8 @@ export function ClozeParagraphPlayer({
     fontSizeScale = 'normal',
     presentationTheme = 'clean-light',
     onCompleted,
+    savedState,
+    onStateChange,
 }: {
     step: ClozeParagraphStep;
     isFullscreen?: boolean;
@@ -52,6 +54,8 @@ export function ClozeParagraphPlayer({
     fontSizeScale?: string;
     presentationTheme?: string;
     onCompleted?: () => void;
+    savedState?: any;
+    onStateChange?: (state: any) => void;
 }) {
     const authIsTeacher = useTeacherMode();
     const isTeacher = typeof propIsTeacher === 'boolean' ? propIsTeacher : authIsTeacher;
@@ -138,22 +142,55 @@ export function ClozeParagraphPlayer({
         }));
     }, [blanks, distractors]);
 
+    const buildRestoredPlacements = (): { [slotId: string]: WordTile | null } => {
+        const saved = savedState?.placements;
+        if (!saved || typeof saved !== 'object') return {};
+        const next: { [slotId: string]: WordTile | null } = {};
+        const usedIds = new Set<string>();
+        for (const [slotId, rawTile] of Object.entries(saved)) {
+            const tile = rawTile as any;
+            if (!tile || typeof tile !== 'object' || typeof tile.word !== 'string' || !tile.word) continue;
+            const match = initialPool.find(t => !usedIds.has(t.id) && t.word === tile.word);
+            if (match) {
+                next[slotId] = match;
+                usedIds.add(match.id);
+            } else {
+                const syntheticId = `restored-${slotId}-${tile.word}`;
+                next[slotId] = {
+                    id: syntheticId,
+                    word: tile.word,
+                    isDistractor: Boolean(tile.isDistractor),
+                    colorClass: typeof tile.colorClass === 'string' ? tile.colorClass : WORD_COLORS[0],
+                };
+                usedIds.add(syntheticId);
+            }
+        }
+        return next;
+    };
+
     // State'ler
     const [selectedTileId, setSelectedTileId] = useState<string | null>(null);
     const [selectedSlotId, setSelectedSlotId] = useState<string | null>(null);
-    const [placements, setPlacements] = useState<{ [slotId: string]: WordTile | null }>({});
-    const [showHints, setShowHints] = useState(false);
+    const [placements, setPlacements] = useState<{ [slotId: string]: WordTile | null }>(() => buildRestoredPlacements());
+    const [showHints, setShowHints] = useState<boolean>(() => Boolean(savedState?.showHints));
     const [wrongAttemptSlotId, setWrongAttemptSlotId] = useState<string | null>(null);
     const [shakingTileId, setShakingTileId] = useState<string | null>(null);
-    const [batchMode, setBatchMode] = useState<boolean>(false);
-    const [checkedResults, setCheckedResults] = useState<Record<string, boolean> | null>(null);
+    const [batchMode, setBatchMode] = useState<boolean>(() => Boolean(savedState?.batchMode));
+    const [checkedResults, setCheckedResults] = useState<Record<string, boolean> | null>(() => {
+        const saved = savedState?.checkedResults;
+        if (!saved || typeof saved !== 'object' || Array.isArray(saved)) return null;
+        return saved as Record<string, boolean>;
+    });
 
     const isSketchnote = presentationTheme === 'sketchnote';
     const isLightBoard = presentationTheme === 'clean-light' || presentationTheme === 'editorial-gold';
     const isLightMode = isSketchnote || isLightBoard;
 
-    // Yeni adıma geçildiğinde sıfırla
+    // Yeni adıma geçildiğinde sıfırla (aynı adımda geri yüklenen durumu koru)
+    const previousStepRef = useRef(step);
     useEffect(() => {
+        if (previousStepRef.current === step) return;
+        previousStepRef.current = step;
         setPlacements({});
         setSelectedTileId(null);
         setSelectedSlotId(null);
@@ -161,6 +198,17 @@ export function ClozeParagraphPlayer({
         setShakingTileId(null);
         setCheckedResults(null);
     }, [step]);
+
+    // Seçilen kelimeleri / yerleşimleri kalıcı oturuma bildir
+    const persistableState = { placements, batchMode, checkedResults, showHints };
+    const serializedPersistableState = JSON.stringify(persistableState);
+    const lastSentStateRef = useRef(serializedPersistableState);
+    useEffect(() => {
+        if (lastSentStateRef.current === serializedPersistableState) return;
+        lastSentStateRef.current = serializedPersistableState;
+        onStateChange?.(persistableState);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [serializedPersistableState]);
 
     // Kullanılmayan taşlar
     const availableTiles = useMemo(() => {
