@@ -905,6 +905,7 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
               wordDefinitions={bizimKelimeAviDefinitions}
               title={topicTitle || step.title || 'Kelime Avı'}
               gameMode={effectiveGameMode}
+              hasBottomOverlayDock={isEmbeddedSlide}
               onRequestNewRound={() => setGameKey((k) => k + 1)}
               onComplete={(res) => {
                 onGameCompletedRef.current?.({

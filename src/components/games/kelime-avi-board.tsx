@@ -152,6 +152,7 @@ export interface KelimeAviBoardProps {
     getDefinition: (word: string) => string;
   }) => React.ReactNode;
   onRequestNewRound?: () => void;
+  hasBottomOverlayDock?: boolean;
 }
 
 type KelimeAviFeedback = {
@@ -168,6 +169,7 @@ export function KelimeAviBoard({
   onComplete,
   renderEndScreen,
   onRequestNewRound,
+  hasBottomOverlayDock = false,
 }: KelimeAviBoardProps) {
   const { user } = useAuth();
   const isStudent = isStudentGameUser(user);
@@ -488,9 +490,9 @@ export function KelimeAviBoard({
     const { arenaW, arenaH, panelW } = layoutMetrics;
     const horizontalReserve = panelW > 0 ? panelW + 44 : 20;
     const availW = Math.max(180, arenaW - horizontalReserve);
-    const availH = Math.max(180, arenaH - 20);
+    const availH = Math.max(180, arenaH - (hasBottomOverlayDock ? 82 : 20));
     return Math.floor(Math.min(availW, availH));
-  }, [layoutMetrics]);
+  }, [layoutMetrics, hasBottomOverlayDock]);
 
   const squarePx =
     maxSquare !== null
@@ -930,7 +932,10 @@ export function KelimeAviBoard({
       {/* ═══ ANA OYUN SAHNESİ: BULMACA SOL/ORTA ALANDA + KELİMELER SAĞ KENARA YASLI ═══ */}
       <div
         ref={arenaRef}
-        className="flex-1 min-h-0 w-full flex flex-col lg:flex-row items-center lg:items-stretch justify-center gap-3 lg:gap-4 p-2 sm:p-3 overflow-hidden"
+        className={cn(
+          "flex-1 min-h-0 w-full flex flex-col lg:flex-row items-center lg:items-stretch justify-center gap-3 lg:gap-4 overflow-hidden",
+          hasBottomOverlayDock ? "p-2 sm:p-3 pb-16 sm:pb-[74px]" : "p-2 sm:p-3"
+        )}
       >
         {/* Sol/Orta: Kâğıt Tablo (Kalan alanın tamamında ortalanır) */}
         <div className="flex-none lg:flex-1 min-w-0 min-h-0 flex items-center justify-center relative">

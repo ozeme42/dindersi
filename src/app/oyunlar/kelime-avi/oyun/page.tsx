@@ -296,6 +296,7 @@ function WordSearchGame() {
           wordDefinitions={definitions}
           title={topicName}
           gameMode="solo"
+          hasBottomOverlayDock={isEmbedded}
           onRequestNewRound={handleRestart}
           renderEndScreen={({ score, isAllFound, onRestart, foundWords, missedWords, getDefinition }) => (
             <div className="fixed inset-0 z-50 overflow-y-auto">

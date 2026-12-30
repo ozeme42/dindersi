@@ -1333,16 +1333,16 @@ export function SentenceScrambleGame({
             return "text-lg md:text-xl min-h-[3.5rem] px-5 rounded-xl border-b-[4px]";
         }
         // normal / sm / md
-        return "text-2xl sm:text-3xl md:text-4xl min-h-[4.25rem] md:min-h-[5.25rem] px-6 sm:px-8 md:px-10 rounded-2xl border-b-[4px] md:border-b-[7px]";
+        return "text-xl sm:text-2xl md:text-3xl min-h-[3.5rem] md:min-h-[4.25rem] px-5 sm:px-7 md:px-9 rounded-2xl border-b-[4px] md:border-b-[6px]";
     };
 
     return (
         <div
             className={cn(
-                "w-full h-full flex flex-col justify-between gap-4 md:gap-6 text-center overflow-hidden shadow-2xl transition-colors duration-300",
+                "w-full h-full flex flex-col justify-between text-center overflow-hidden shadow-2xl transition-colors duration-300",
                 (isFullscreen || isTeacher)
-                    ? "min-h-0 rounded-none border-0 p-3 sm:p-5 md:p-6 pb-20"
-                    : "min-h-[72vh] p-4 sm:p-6 md:p-8 rounded-3xl",
+                    ? "min-h-0 gap-2.5 sm:gap-3.5 md:gap-4 rounded-none border-0 p-3 sm:p-4 md:p-5 pb-20 sm:pb-[84px]"
+                    : "min-h-[72vh] gap-4 md:gap-6 p-4 sm:p-6 md:p-8 rounded-3xl",
                 isGame3D
                     ? ((isFullscreen || isTeacher) ? "bg-[#5b3314]" : "border-[3px] border-[#8b562b] bg-[#5b3314]")
                     : themeStyles.arenaClass
@@ -1378,11 +1378,11 @@ export function SentenceScrambleGame({
             </div>
              
              <div className={cn(
-                 "relative flex-1 flex flex-wrap justify-center items-center content-center gap-2.5 sm:gap-4 md:gap-6 p-5 sm:p-7 md:p-10 rounded-[28px] border-[3px]",
+                 "relative flex-1 flex flex-wrap justify-center items-center content-center gap-2.5 sm:gap-4 md:gap-5 p-4 sm:p-5 md:p-7 rounded-[28px] border-[3px]",
                  isGame3D
                     ? "bg-gradient-to-b from-[#fffdf6] to-[#f3ead2] border-[#d6c096] shadow-[inset_0_4px_14px_rgba(91,51,20,0.16),0_10px_0_#3a1f09,0_20px_34px_rgba(0,0,0,0.35)]"
                     : themeStyles.trayClass,
-                 isTeacher ? "min-h-[14rem] md:min-h-[18rem]" : "min-h-[8rem] md:min-h-[13rem]"
+                 isTeacher ? "min-h-[7.5rem] md:min-h-[10rem]" : "min-h-[8rem] md:min-h-[13rem]"
              )}>
                 {constructedWords.map((wordObj, idx) => (
                     <div 
