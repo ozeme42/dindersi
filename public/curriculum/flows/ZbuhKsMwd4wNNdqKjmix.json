@@ -23,35 +23,35 @@
     "items": [
       {
         "concept": "Aile",
-        "definition": "Bireylerin sevgi, saygı, güven ve karşılıklı sorumluluk temelinde bir araya geldiği en temel topluluk birimine aile denir."
+        "definition": ""
       },
       {
         "concept": "Nikah",
-        "definition": "Bir kadın ve erkeğin İslam'a uygun şartlarla evlilik bağı kurmasını sağlayan akde nikah denir."
+        "definition": ""
       },
       {
         "concept": "Hz. Hatice",
-        "definition": "Peygamberimizin ilk eşi olan, onu himaye edip İslam'ı ilk kabul eden ve Peygamberimize büyük destek veren hanım sahabidir."
+        "definition": ""
       },
       {
         "concept": "Vefa",
-        "definition": "Sevgi, dostluk ve sözleşmelerde karşı tarafa bağlı kalma, verilen sözü tutma ve iyiliği unutmama anlamına gelen ahlaki erdemdir."
+        "definition": ""
       },
       {
         "concept": "Hz. Aişe",
-        "definition": "Peygamberimizin Hz. Hatice'nin vefatından sonra evlendiği, İslam ilim ve hadis tarihinde önemli yeri olan hanım sahabidir."
+        "definition": ""
       },
       {
         "concept": "Nezaket",
-        "definition": "Başkalarına karşı saygılı, kibar, ölçülü ve incelikli davranmaya nezaket denir."
+        "definition": ""
       },
       {
         "concept": "Sorumluluk",
-        "definition": "Üstlenilen bir görevi yerine getirme ve sonuçlarını üstlenme yükümlülüğüne sorumluluk denir."
+        "definition": ""
       },
       {
         "concept": "Ehlibeyt",
-        "definition": "Peygamberimizin ev halkı ve aile bireylerini ifade eden kavrama Ehlibeyt denir."
+        "definition": ""
       }
     ],
     "isPublished": true
@@ -255,35 +255,35 @@
     "cards": [
       {
         "term": "Aile",
-        "definition": "Bireylerin sevgi, saygı, güven ve karşılıklı sorumluluk temelinde bir araya geldiği en temel topluluk birimine aile denir."
+        "definition": "Bireylerin sevgi, saygı ve güven temelinde bir araya geldiği topluluk"
       },
       {
         "term": "Nikah",
-        "definition": "Bir kadın ve erkeğin İslam'a uygun şartlarla evlilik bağı kurmasını sağlayan akde nikah denir."
+        "definition": "Evlilik bağı kurma"
       },
       {
         "term": "Hz. Hatice",
-        "definition": "Peygamberimizin ilk eşi olan, onu himaye edip İslam'ı ilk kabul eden ve Peygamberimize büyük destek veren hanım sahabidir."
+        "definition": "Peygamberimizin ilk eşi"
       },
       {
         "term": "Vefa",
-        "definition": "Sevgi, dostluk ve sözleşmelerde karşı tarafa bağlı kalma, verilen sözü tutma ve iyiliği unutmama anlamına gelen ahlaki erdemdir."
+        "definition": "Sevgi ve dostluk bağını sürdürme"
       },
       {
         "term": "Hz. Aişe",
-        "definition": "Peygamberimizin Hz. Hatice'nin vefatından sonra evlendiği, İslam ilim ve hadis tarihinde önemli yeri olan hanım sahabidir."
+        "definition": "Peygamberimizin Hz. Hatice'den sonraki eşi"
       },
       {
         "term": "Nezaket",
-        "definition": "Başkalarına karşı saygılı, kibar, ölçülü ve incelikli davranmaya nezaket denir."
+        "definition": "Başkalarına karşı saygılı ve kibar davranma"
       },
       {
         "term": "Sorumluluk",
-        "definition": "Üstlenilen bir görevi yerine getirme ve sonuçlarını üstlenme yükümlülüğüne sorumluluk denir."
+        "definition": "Üstlenilen görevi yerine getirme yükümlülüğü"
       },
       {
         "term": "Ehlibeyt",
-        "definition": "Peygamberimizin ev halkı ve aile bireylerini ifade eden kavrama Ehlibeyt denir."
+        "definition": "Peygamberimizin ev halkı ve aile bireyleri"
       }
     ]
   },
@@ -347,35 +347,35 @@
     "conceptDefinitions": [
       {
         "concept": "Aile",
-        "definition": "Bireylerin sevgi, saygı, güven ve karşılıklı sorumluluk temelinde bir araya geldiği en temel topluluk birimine aile denir."
+        "definition": "Bireylerin sevgi, saygı ve güven temelinde bir araya geldiği topluluk"
       },
       {
         "concept": "Nikah",
-        "definition": "Bir kadın ve erkeğin İslam'a uygun şartlarla evlilik bağı kurmasını sağlayan akde nikah denir."
+        "definition": "Evlilik bağı kurma"
       },
       {
         "concept": "Hz. Hatice",
-        "definition": "Peygamberimizin ilk eşi olan, onu himaye edip İslam'ı ilk kabul eden ve Peygamberimize büyük destek veren hanım sahabidir."
+        "definition": "Peygamberimizin ilk eşi"
       },
       {
         "concept": "Vefa",
-        "definition": "Sevgi, dostluk ve sözleşmelerde karşı tarafa bağlı kalma, verilen sözü tutma ve iyiliği unutmama anlamına gelen ahlaki erdemdir."
+        "definition": "Sevgi ve dostluk bağını sürdürme"
       },
       {
         "concept": "Hz. Aişe",
-        "definition": "Peygamberimizin Hz. Hatice'nin vefatından sonra evlendiği, İslam ilim ve hadis tarihinde önemli yeri olan hanım sahabidir."
+        "definition": "Peygamberimizin Hz. Hatice'den sonraki eşi"
       },
       {
         "concept": "Nezaket",
-        "definition": "Başkalarına karşı saygılı, kibar, ölçülü ve incelikli davranmaya nezaket denir."
+        "definition": "Başkalarına karşı saygılı ve kibar davranma"
       },
       {
         "concept": "Sorumluluk",
-        "definition": "Üstlenilen bir görevi yerine getirme ve sonuçlarını üstlenme yükümlülüğüne sorumluluk denir."
+        "definition": "Üstlenilen görevi yerine getirme yükümlülüğü"
       },
       {
         "concept": "Ehlibeyt",
-        "definition": "Peygamberimizin ev halkı ve aile bireylerini ifade eden kavrama Ehlibeyt denir."
+        "definition": "Peygamberimizin ev halkı ve aile bireyleri"
       }
     ],
     "suggestedMinutes": 5,

@@ -25,6 +25,7 @@ import { cn } from '@/lib/utils';
 import { getFlowData } from './actions';
 import { isBoardModeEnabled, setBoardMode } from '@/lib/board-mode';
 import { getCourseSortPriority } from '@/lib/course-order';
+import { enterDocumentFullscreen } from '@/lib/fullscreen';
 
 type FlowTopic = Topic & { hasFlowContent?: boolean };
 type FlowUnit = Omit<Unit, 'topics'> & { topics?: FlowTopic[]; hasFlowContent?: boolean };
@@ -306,7 +307,11 @@ export default function DersAkisiPage() {
       )
     : [];
 
-  const open = (lesson: Lesson) => save('ders_akisi_last', JSON.stringify(lesson));
+  const open = (lesson: Lesson) => {
+    // Akışı başlatan tıklama tam ekran izni sayesinde sunum tam ekranda açılır.
+    void enterDocumentFullscreen();
+    save('ders_akisi_last', JSON.stringify(lesson));
+  };
 
   const pickCourse = (groupTitle: string, id: string) => {
     setTitle(groupTitle);

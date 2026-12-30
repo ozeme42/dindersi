@@ -576,6 +576,8 @@ export function StepContent({
     animationSpeed = 'off',
     fontSizeScale = 'normal',
     hideUI = false,
+    isPdfSlideBarCollapsed,
+    onPdfSlideBarCollapsedChange,
     onNextStep,
     onPrevStep,
     onJumpToStep,
@@ -697,8 +699,9 @@ export function StepContent({
             case 'content':
             case 'objectiveList':
             case 'accordion': {
-                // Başlıkta kavram veya anahtar geçiyorsa (örneğin "Anahtar Kavramlar (Veri Bankası)"), items, cards veya content doluysa ConceptExplanationPlayer kullanılır
-                const isConceptStep = typeof step.title === 'string' && 
+                // Başlıkta kavram veya anahtar geçiyorsa (örneğin "Anahtar Kavramlar (Veri Bankası)"), görseli yoksa ConceptExplanationPlayer kullanılır
+                const hasStepMedia = (Array.isArray(step.images) && step.images.some(Boolean)) || Boolean(step.imageUrl);
+                const isConceptStep = !hasStepMedia && typeof step.title === 'string' && 
                     /kavram|anahtar/i.test(step.title) && 
                     !/hedef|kazan/i.test(step.title) &&
                     step.type !== 'anagramFlashcard' && 
@@ -756,6 +759,10 @@ export function StepContent({
                      isFullscreen={isFullscreen} 
                      isTeacher={isTeacher} 
                      hasBottomDock={Boolean(!hideUI)} 
+                     minimalUI={isTeacher} 
+                     isSlideBarCollapsed={isPdfSlideBarCollapsed}
+                     onSlideBarCollapsedChange={onPdfSlideBarCollapsedChange}
+                     hideCollapsedSlideBarTrigger={Boolean(isTeacher && hideUI)}
                      onNextStep={onNextStep}
                      onPrevStep={onPrevStep}
                      onAllPagesViewed={onAllSlidesViewed}

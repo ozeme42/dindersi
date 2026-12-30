@@ -861,7 +861,7 @@
                   "title": "2. Bakara Suresinin 106-134. Ayetleri",
                   "hasOzetContent": true,
                   "hasFlowContent": true,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -869,7 +869,7 @@
                   "title": "3. Kur'an Kıssalarından Hayata: Hz. Yunus",
                   "hasOzetContent": true,
                   "hasFlowContent": true,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -877,7 +877,7 @@
                   "title": "4. Kureyş Suresi ve Anlamı",
                   "hasOzetContent": true,
                   "hasFlowContent": true,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
               ]
@@ -893,7 +893,7 @@
                   "title": "1. Tenvin ve Sakin Nunun Hâlleri: İdgamlar",
                   "hasOzetContent": true,
                   "hasFlowContent": true,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -901,7 +901,7 @@
                   "title": "2. Bakara Suresinin 135-163. Ayetleri",
                   "hasOzetContent": true,
                   "hasFlowContent": true,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -909,7 +909,7 @@
                   "title": "3. Sureleri Tanıyorum: Ankebut Suresi",
                   "hasOzetContent": true,
                   "hasFlowContent": true,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -917,7 +917,7 @@
                   "title": "4. Felak Suresi ve Anlamı",
                   "hasOzetContent": true,
                   "hasFlowContent": true,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
               ]
@@ -933,7 +933,7 @@
                   "title": "1. Tenvin ve Sakin Nunun Hâlleri: İzhar, İhfa ve İklap",
                   "hasOzetContent": true,
                   "hasFlowContent": true,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -941,7 +941,7 @@
                   "title": "2. Yasin Suresi",
                   "hasOzetContent": true,
                   "hasFlowContent": true,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -949,7 +949,7 @@
                   "title": "3. Peygamber Duaları: Hz. Yunus'un Duası",
                   "hasOzetContent": true,
                   "hasFlowContent": true,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -957,7 +957,7 @@
                   "title": "4. Nâs Suresi ve Anlamı",
                   "hasOzetContent": true,
                   "hasFlowContent": true,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
               ]
@@ -1728,7 +1728,7 @@
                   "title": "2. Kur'an'ın Mesajını Anlıyorum",
                   "hasOzetContent": true,
                   "hasFlowContent": true,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
               ]
@@ -1744,7 +1744,7 @@
                   "title": "1. Okunacak Sure ve Ayetler",
                   "hasOzetContent": true,
                   "hasFlowContent": true,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1752,7 +1752,7 @@
                   "title": "2. Tecvit Bilgisi",
                   "hasOzetContent": true,
                   "hasFlowContent": true,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1760,7 +1760,7 @@
                   "title": "3. Ezberlenecek Dualar, Sureler ve Anlamları",
                   "hasOzetContent": true,
                   "hasFlowContent": true,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
               ]
@@ -1780,7 +1780,152 @@
         {
           "id": "A7wqX0KGBXmjOjmousTW",
           "title": "SİYER",
-          "units": []
+          "units": [
+            {
+              "id": "SNRLm7EECvhhjiBUXsNH",
+              "title": "1. ÜNİTE Peygamberimizin Medine Yılları",
+              "hasUnitOzet": false,
+              "hasFlowContent": false,
+              "topics": [
+                {
+                  "id": "JbuNTNSHvYAlwDZqqo6Q",
+                  "title": "1. Peygamberimizin Çocukluk ve Gençlik Yılları",
+                  "hasOzetContent": false,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
+                  "isPublished": true
+                },
+                {
+                  "id": "hW1cysRnSTzDimYTupHG",
+                  "title": "2. Peygamberimizin Mekke Yılları ve Hicret",
+                  "hasOzetContent": false,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
+                  "isPublished": true
+                },
+                {
+                  "id": "Ldxz2qifEx1ZJqkIGu49",
+                  "title": "3. Peygamberimizin Medine Yılları",
+                  "hasOzetContent": false,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
+                  "isPublished": true
+                }
+              ]
+            },
+            {
+              "id": "N1edCY8qTCmVKZTIvNz1",
+              "title": "3. ÜNİTE Peygamberimiz ve Sosyal Hayat",
+              "hasUnitOzet": true,
+              "hasFlowContent": true,
+              "topics": [
+                {
+                  "id": "G7frpSqgQdJj7Le5lv1o",
+                  "title": "1. Adil Bir Yönetici Olarak Peygamberimiz",
+                  "hasOzetContent": false,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
+                  "isPublished": true
+                },
+                {
+                  "id": "ivtx5tobjomiuTBDedJC",
+                  "title": "2. Sosyal Sorunların Çözümünde Peygamberimiz",
+                  "hasOzetContent": false,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
+                  "isPublished": true
+                },
+                {
+                  "id": "UfJbkQbczrlK8FlXbQNo",
+                  "title": "3. Çalışma Hayatı ve Peygamberimiz",
+                  "hasOzetContent": false,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
+                  "isPublished": true
+                },
+                {
+                  "id": "j6SRG6k46LEhS3ZKt29J",
+                  "title": "4. Çevre Bilinci ve Peygamberimiz",
+                  "hasOzetContent": false,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
+                  "isPublished": true
+                }
+              ]
+            },
+            {
+              "id": "KzTOrQApRKClLZ2mlrym",
+              "title": "4. ÜNİTE En Güzel Örnek Peygamberimiz",
+              "hasUnitOzet": true,
+              "hasFlowContent": true,
+              "topics": [
+                {
+                  "id": "ixIaFvMyOiNuPqrnY3dO",
+                  "title": "1. Peygamberimizin Hayatında Dünya ve Ahiret Dengesi",
+                  "hasOzetContent": false,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
+                  "isPublished": true
+                },
+                {
+                  "id": "M2T6RqQGXC65WATAec3S",
+                  "title": "2. Peygamberimizin Hayatında İnfak ve Sadaka",
+                  "hasOzetContent": false,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
+                  "isPublished": true
+                },
+                {
+                  "id": "TaupJyMOyIY7Q54BAIH2",
+                  "title": "3. Peygamberimizin Hayatında Sadelik",
+                  "hasOzetContent": false,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
+                  "isPublished": true
+                },
+                {
+                  "id": "Aiy4sHDxGjfQo6JZri0h",
+                  "title": "4. Peygamberimizin Affedici Olması",
+                  "hasOzetContent": false,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
+                  "isPublished": true
+                }
+              ]
+            },
+            {
+              "id": "qkdbhUvaCfWKVJaii9iN",
+              "title": "5. ÜNİTE İslam Daveti ve Sahabe",
+              "hasUnitOzet": true,
+              "hasFlowContent": false,
+              "topics": [
+                {
+                  "id": "QQ0f6BPz1Lz7hEI1dBMV",
+                  "title": "1. İslam Davetinde Sahabenin Rolü",
+                  "hasOzetContent": false,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
+                  "isPublished": true
+                },
+                {
+                  "id": "gMqEN3OhsAJCWAxnQWYI",
+                  "title": "2. Âlim Sahabiler",
+                  "hasOzetContent": false,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
+                  "isPublished": true
+                },
+                {
+                  "id": "1MKwSn3XOYYEs1THjF9e",
+                  "title": "3. Şehit Sahabiler",
+                  "hasOzetContent": false,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
+                  "isPublished": true
+                }
+              ]
+            }
+          ]
         }
       ]
     }

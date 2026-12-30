@@ -11,6 +11,83 @@
     "createdAt": "2026-12-27T11:56:12.243Z"
   },
   {
+    "id": "tdb6_QQtJsGb2w4bmsCFdI73o_c_2",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "QQtJsGb2w4bmsCFdI73o",
+    "type": "concept",
+    "content": {
+      "text": "Edep"
+    },
+    "createdAt": "2026-12-27T11:56:12.243Z"
+  },
+  {
+    "id": "tdb6_QQtJsGb2w4bmsCFdI73o_c_3",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "QQtJsGb2w4bmsCFdI73o",
+    "type": "concept",
+    "content": {
+      "text": "İffet"
+    },
+    "createdAt": "2026-12-27T11:56:12.243Z"
+  },
+  {
+    "id": "tdb6_QQtJsGb2w4bmsCFdI73o_c_4",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "QQtJsGb2w4bmsCFdI73o",
+    "type": "concept",
+    "content": {
+      "text": "Mahremiyet"
+    },
+    "createdAt": "2026-12-27T11:56:12.243Z"
+  },
+  {
+    "id": "tdb6_QQtJsGb2w4bmsCFdI73o_c_5",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "QQtJsGb2w4bmsCFdI73o",
+    "type": "concept",
+    "content": {
+      "text": "İhsan"
+    },
+    "createdAt": "2026-12-27T11:56:12.243Z"
+  },
+  {
+    "id": "tdb6_QQtJsGb2w4bmsCFdI73o_c_6",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "QQtJsGb2w4bmsCFdI73o",
+    "type": "concept",
+    "content": {
+      "text": "Murakabe"
+    },
+    "createdAt": "2026-12-27T11:56:12.243Z"
+  },
+  {
+    "id": "tdb6_QQtJsGb2w4bmsCFdI73o_c_7",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "QQtJsGb2w4bmsCFdI73o",
+    "type": "concept",
+    "content": {
+      "text": "İsti'zân"
+    },
+    "createdAt": "2026-12-27T11:56:12.243Z"
+  },
+  {
+    "id": "tdb6_QQtJsGb2w4bmsCFdI73o_c_8",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "QQtJsGb2w4bmsCFdI73o",
+    "type": "concept",
+    "content": {
+      "text": "Setr-i Avret"
+    },
+    "createdAt": "2026-12-27T11:56:12.243Z"
+  },
+  {
     "id": "tdb6_QQtJsGb2w4bmsCFdI73o_d_1",
     "courseId": "jBx7iE5eK5eFQRvCU008",
     "unitId": "Enn74EkE8bG292cW1tr2",
@@ -19,17 +96,6 @@
     "content": {
       "term": "Hayâ",
       "definition": "Kişinin utanma duygusuyla kötülüklerden uzak durmasıdır."
-    },
-    "createdAt": "2026-12-27T11:56:12.243Z"
-  },
-  {
-    "id": "tdb6_QQtJsGb2w4bmsCFdI73o_c_2",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "Enn74EkE8bG292cW1tr2",
-    "topicId": "QQtJsGb2w4bmsCFdI73o",
-    "type": "concept",
-    "content": {
-      "text": "Edep"
     },
     "createdAt": "2026-12-27T11:56:12.243Z"
   },
@@ -46,17 +112,6 @@
     "createdAt": "2026-12-27T11:56:12.243Z"
   },
   {
-    "id": "tdb6_QQtJsGb2w4bmsCFdI73o_c_3",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "Enn74EkE8bG292cW1tr2",
-    "topicId": "QQtJsGb2w4bmsCFdI73o",
-    "type": "concept",
-    "content": {
-      "text": "İffet"
-    },
-    "createdAt": "2026-12-27T11:56:12.243Z"
-  },
-  {
     "id": "tdb6_QQtJsGb2w4bmsCFdI73o_d_3",
     "courseId": "jBx7iE5eK5eFQRvCU008",
     "unitId": "Enn74EkE8bG292cW1tr2",
@@ -65,17 +120,6 @@
     "content": {
       "term": "İffet",
       "definition": "Bedenini ve namusunu haramdan koruma erdemidir."
-    },
-    "createdAt": "2026-12-27T11:56:12.243Z"
-  },
-  {
-    "id": "tdb6_QQtJsGb2w4bmsCFdI73o_c_4",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "Enn74EkE8bG292cW1tr2",
-    "topicId": "QQtJsGb2w4bmsCFdI73o",
-    "type": "concept",
-    "content": {
-      "text": "Mahremiyet"
     },
     "createdAt": "2026-12-27T11:56:12.243Z"
   },
@@ -92,17 +136,6 @@
     "createdAt": "2026-12-27T11:56:12.243Z"
   },
   {
-    "id": "tdb6_QQtJsGb2w4bmsCFdI73o_c_5",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "Enn74EkE8bG292cW1tr2",
-    "topicId": "QQtJsGb2w4bmsCFdI73o",
-    "type": "concept",
-    "content": {
-      "text": "İhsan"
-    },
-    "createdAt": "2026-12-27T11:56:12.243Z"
-  },
-  {
     "id": "tdb6_QQtJsGb2w4bmsCFdI73o_d_5",
     "courseId": "jBx7iE5eK5eFQRvCU008",
     "unitId": "Enn74EkE8bG292cW1tr2",
@@ -111,17 +144,6 @@
     "content": {
       "term": "İhsan",
       "definition": "Allah'ı görüyormuşçasına bir bilinci taşıyarak yaşamaktır."
-    },
-    "createdAt": "2026-12-27T11:56:12.243Z"
-  },
-  {
-    "id": "tdb6_QQtJsGb2w4bmsCFdI73o_c_6",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "Enn74EkE8bG292cW1tr2",
-    "topicId": "QQtJsGb2w4bmsCFdI73o",
-    "type": "concept",
-    "content": {
-      "text": "Murakabe"
     },
     "createdAt": "2026-12-27T11:56:12.243Z"
   },
@@ -138,17 +160,6 @@
     "createdAt": "2026-12-27T11:56:12.243Z"
   },
   {
-    "id": "tdb6_QQtJsGb2w4bmsCFdI73o_c_7",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "Enn74EkE8bG292cW1tr2",
-    "topicId": "QQtJsGb2w4bmsCFdI73o",
-    "type": "concept",
-    "content": {
-      "text": "İsti'zân"
-    },
-    "createdAt": "2026-12-27T11:56:12.243Z"
-  },
-  {
     "id": "tdb6_QQtJsGb2w4bmsCFdI73o_d_7",
     "courseId": "jBx7iE5eK5eFQRvCU008",
     "unitId": "Enn74EkE8bG292cW1tr2",
@@ -157,17 +168,6 @@
     "content": {
       "term": "İsti'zân",
       "definition": "Bir özel alana girmeden önce izin isteme kuralıdır."
-    },
-    "createdAt": "2026-12-27T11:56:12.243Z"
-  },
-  {
-    "id": "tdb6_QQtJsGb2w4bmsCFdI73o_c_8",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "Enn74EkE8bG292cW1tr2",
-    "topicId": "QQtJsGb2w4bmsCFdI73o",
-    "type": "concept",
-    "content": {
-      "text": "Setr-i Avret"
     },
     "createdAt": "2026-12-27T11:56:12.243Z"
   },

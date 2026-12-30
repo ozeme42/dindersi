@@ -11,7 +11,7 @@
     "type": "objectiveList",
     "title": "🎯 Öğrenme Hedefleri",
     "items": [
-      "Esmayıhüsna kavramını ve Yüce Allah'ın en güzel isimlerini kavrayabileceksiniz.",
+      "Esmâ-i Hüsnâ kavramını ve Yüce Allah'ın en güzel isimlerini kavrayabileceksiniz.",
       "El-Hafîz, El-Vedûd ve El-Kerîm isimlerinin anlamlarını ve hayatımızdaki yansımalarını açıklayabileceksiniz.",
       "Kâinattaki düzen, sevgi ve sonsuz cömertlik arasındaki dengeyi yorumlayabileceksiniz."
     ],
@@ -22,36 +22,36 @@
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Esmayıhüsna",
-        "definition": "Yüce Allah'ın Kur'an ve hadislerde geçen en güzel isimleridir."
+        "concept": "Esmâ-i Hüsnâ",
+        "definition": ""
       },
       {
         "concept": "El-Hafîz",
-        "definition": "Varlıkları koruyup gözeten ve kâinattaki düzeni muhafaza eden Allah'tır."
+        "definition": ""
       },
       {
         "concept": "El-Vedûd",
-        "definition": "Kullarını çok seven, sevilmeye en layık olan ve kalplere sevgi yerleştirendir."
+        "definition": ""
       },
       {
         "concept": "El-Kerîm",
-        "definition": "Lütuf ve ihsanı sınırsız olan, karşılıksız cömertçe ikram eden Allah'tır."
+        "definition": ""
       },
       {
         "concept": "İtidal",
-        "definition": "Hayatın her alanında aşırılıktan uzak durarak dengeli bir tutum sergilemektir."
+        "definition": ""
       },
       {
         "concept": "Emanet",
-        "definition": "Korunması için sahibine eksiksiz iade edilmek üzere teslim edilen değerdir."
+        "definition": ""
       },
       {
         "concept": "İnfak",
-        "definition": "Allah'ın rızası için maldan ihtiyaç sahiplerine karşılıksız harcamada bulunmaktır."
+        "definition": ""
       },
       {
         "concept": "Muhafaza",
-        "definition": "Bir şeyi zarardan, israftan veya kaybolmaktan koruma gayretidir."
+        "definition": ""
       }
     ],
     "isPublished": true
@@ -199,7 +199,7 @@
           "El-Vedûd",
           "El-Hafîz",
           "El-Kerîm",
-          "Esmayıhüsna"
+          "Esmâ-i Hüsnâ"
         ],
         "correctAnswerIndex": 0
       },
@@ -220,7 +220,7 @@
         "options": [
           "Muhafaza",
           "İtidal",
-          "Esmayıhüsna",
+          "Esmâ-i Hüsnâ",
           "Emanet"
         ],
         "correctAnswerIndex": 2
@@ -243,7 +243,7 @@
           "El-Kerîm",
           "El-Hafîz",
           "El-Vedûd",
-          "Esmayıhüsna"
+          "Esmâ-i Hüsnâ"
         ],
         "correctAnswerIndex": 0
       }
@@ -254,7 +254,7 @@
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Esmayıhüsna",
+        "term": "Esmâ-i Hüsnâ",
         "definition": "Yüce Allah'ın Kur'an ve hadislerde geçen en güzel isimleridir."
       },
       {
@@ -292,9 +292,9 @@
     "title": "Anagram Kartları",
     "cards": [
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Esmayıhüsna\"",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Esmâ-i Hüsnâ\"",
         "scrambledWord": "MİE-ÂS HÂSÜN",
-        "correctAnswer": "Esmayıhüsna"
+        "correctAnswer": "Esmâ-i Hüsnâ"
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"El-Hafîz\"",
@@ -341,12 +341,12 @@
       "El-Hafîz; varlıkları koruyup gözeten, kâinattaki düzeni muhafaza eden ve hiçbir ameli zayi etmeyen demektir.",
       "El-Vedûd; kullarını çok seven, sevilmeye en layık olan ve kalplerde sevgi bağı yaratan Allah'tır.",
       "El-Kerîm; lütuf ve ihsanı sınırsız olan, karşılıksız cömertçe ikramlarda bulunan yüce varlıktır.",
-      "Yüce Allah'ın Kur'an ve hadislerde geçen en güzel isimlerine Esmayıhüsna denir.",
+      "Yüce Allah'ın Kur'an ve hadislerde geçen en güzel isimlerine Esmâ-i Hüsnâ denir.",
       "Kâinattaki her türlü güzellik ve intizam Rabbimizin korumasını, sevgisini ve cömertliğini hatırlatır."
     ],
     "conceptDefinitions": [
       {
-        "concept": "Esmayıhüsna",
+        "concept": "Esmâ-i Hüsnâ",
         "definition": "Yüce Allah'ın Kur'an ve hadislerde geçen en güzel isimleridir."
       },
       {
@@ -496,7 +496,7 @@
       "El-Hafîz -> Koruyup gözeten",
       "El-Kerîm -> Cezalandırmayı seven",
       "El-Vedûd -> Karşılıksız seven",
-      "Esmayıhüsna -> En güzel isimler"
+      "Esmâ-i Hüsnâ -> En güzel isimler"
     ],
     "correctAnswer": "El-Kerîm -> Cezalandırmayı seven",
     "isPublished": true

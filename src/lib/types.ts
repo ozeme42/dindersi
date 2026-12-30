@@ -125,7 +125,7 @@ export type QuestionBankProgress = {
 };
 
 // Discriminated union for more type-safe lesson steps
-export type ContentStep = { type: 'content'; title: string; content: string; isPublished?: boolean; };
+export type ContentStep = { type: 'content'; title: string; content: string; imageUrl?: string; images?: string[]; imagePosition?: 'left' | 'right'; isPublished?: boolean; };
 export type ObjectiveListStep = { type: 'objectiveList'; title: string; items: string[]; isPublished?: boolean; };
 export type ConceptExplanationStep = { type: 'conceptExplanation'; title: string; items: { concept: string; definition: string; }[]; isPublished?: boolean; };
 export type McqStep = { type: 'mcq'; title: string; question: string; options: string[]; correctAnswer: string; explanation?: string; isPublished?: boolean; };
@@ -136,7 +136,7 @@ export type FlashcardStep = { type: 'flashcard'; title: string; cards: { term: s
 export type AnagramStep = { type: 'anagram'; title: string; definition: string; scrambledWord: string; correctAnswer: string; isPublished?: boolean; };
 export type AnagramCard = { definition: string; scrambledWord: string; correctAnswer: string; };
 export type AnagramFlashcardStep = { type: 'anagramFlashcard'; title: string; cards: AnagramCard[]; isPublished?: boolean; };
-export type SentenceScrambleStep = { type: 'sentenceScramble'; title: string; scrambledSentence: string; correctSentence: string; isPublished?: boolean; };
+export type SentenceScrambleStep = { type: 'sentenceScramble'; title: string; scrambledSentence: string; correctSentence: string; explanation?: string; isPublished?: boolean; };
 export type VisualStep = { type: 'visual'; title: string; imageUrl: string; prompt?: string; caption?: string; isPublished?: boolean; };
 export type AccordionStep = { type: 'accordion'; title: string; items: { id: string, title: string; content: string; }[]; isPublished?: boolean; };
 export type IframeStep = { type: 'iframe'; title: string; url: string; isPublished?: boolean; };

@@ -112,6 +112,7 @@ export function FullscreenToggle({
     <Button 
       variant={variant} 
       size={size || (showLabel ? "default" : "icon")} 
+      data-fullscreen-skip="true"
       onClick={toggleFullscreen} 
       className={cn("transition-all shrink-0 cursor-pointer active:scale-95", className)}
       title={titleText}

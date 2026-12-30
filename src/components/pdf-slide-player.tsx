@@ -68,6 +68,10 @@ export interface PdfSlidePlayerProps {
     isFullscreen?: boolean;
     isTeacher?: boolean;
     hasBottomDock?: boolean;
+    minimalUI?: boolean;
+    isSlideBarCollapsed?: boolean;
+    onSlideBarCollapsedChange?: (collapsed: boolean) => void;
+    hideCollapsedSlideBarTrigger?: boolean;
     className?: string;
     onNextStep?: () => void;
     onPrevStep?: () => void;
@@ -92,6 +96,10 @@ export function PdfSlidePlayer({
     isFullscreen, 
     isTeacher, 
     hasBottomDock = false, 
+    minimalUI = false,
+    isSlideBarCollapsed: controlledSlideBarCollapsed,
+    onSlideBarCollapsedChange,
+    hideCollapsedSlideBarTrigger = false,
     className,
     onNextStep,
     onPrevStep,
@@ -131,8 +139,13 @@ export function PdfSlidePlayer({
     }, []);
     const isTrulyFullscreen = Boolean(isFullscreen || isFs);
 
-    // Slayt Durumu
-    const [isSlideBarCollapsed, setIsSlideBarCollapsed] = useState<boolean>(false);
+    // Slayt Durumu — PDF açıldığında dock kapalı (tek küçük simge) başlar
+    const [internalSlideBarCollapsed, setInternalSlideBarCollapsed] = useState<boolean>(true);
+    const isSlideBarCollapsed = controlledSlideBarCollapsed ?? internalSlideBarCollapsed;
+    const setIsSlideBarCollapsed = useCallback((collapsed: boolean) => {
+        setInternalSlideBarCollapsed(collapsed);
+        onSlideBarCollapsedChange?.(collapsed);
+    }, [onSlideBarCollapsedChange]);
     const [pdfDoc, setPdfDoc] = useState<any>(null);
     const [numPages, setNumPages] = useState<number>(0);
     const [currentPage, setCurrentPage] = useState<number>(1);
@@ -318,7 +331,13 @@ export function PdfSlidePlayer({
         setViewedPages(new Set());
         setEmbedLoaded(false);
         allPagesNotifiedRef.current = false;
-    }, [rawUrl, reloadKey]);
+        setIsSlideBarCollapsed(true);
+    }, [rawUrl, reloadKey, setIsSlideBarCollapsed]);
+
+    // Ana dock açıldığında PDF dock'u gizlenir ve tekrar açıldığında kapalı (simge) başlar
+    useEffect(() => {
+        if (hasBottomDock) setIsSlideBarCollapsed(true);
+    }, [hasBottomDock, setIsSlideBarCollapsed]);
 
     // Görüntülenen sayfayı kaydet
     useEffect(() => {
@@ -503,7 +522,7 @@ export function PdfSlidePlayer({
                                 className="block m-0 p-0 bg-black flex-shrink-0 select-none shadow-none rounded-none transition-opacity duration-150"
                             />
 
-                            {/* Akıllı Tahta Yan Dokunmatik Geçiş Okları (Sadece tam ekran DEĞİLKEN görünür) */}
+                            {/* Akıllı Tahta Yan Dokunmatik Geçiş Okları */}
                             {numPages > 1 && (
                                 <>
                                     <button
@@ -561,7 +580,7 @@ export function PdfSlidePlayer({
             )}
 
             {/* ══ 3. YÜZEN ÜST BAŞLIK VE AYARLAR BARI (Sadece Tam Ekran DEĞİLKEN görünür) ══ */}
-            {!isTrulyFullscreen && (
+            {!isTrulyFullscreen && !minimalUI && (
                 <div className="absolute top-3 left-3 right-3 sm:left-6 sm:right-6 z-30 flex flex-wrap items-center justify-between gap-2 pointer-events-none animate-in fade-in duration-200">
                     {/* Sol Bilgi Kapsülü */}
                     <div className="flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1.5 rounded-2xl bg-slate-900/80 backdrop-blur-xl border border-white/15 shadow-2xl pointer-events-auto max-w-[60%] sm:max-w-md min-w-0">
@@ -666,11 +685,8 @@ export function PdfSlidePlayer({
             )}
 
             {/* ══ 4. YÜZEN & TAŞINABİLİR SLAYT GEÇİŞ DOCK'U (ASIL SLAYT ÇUBUĞU - İSTENDİĞİ YERE TAŞINABİLİR / TEK SİMGE MODU) ══ */}
-            {viewMode === 'slide' && numPages > 0 && (
-                <div className={cn(
-                    "absolute inset-x-0 z-30 flex justify-center pointer-events-none px-2",
-                    hasBottomDock ? "bottom-16 sm:bottom-20" : "bottom-4 sm:bottom-6"
-                )}>
+            {viewMode === 'slide' && numPages > 0 && !hasBottomDock && (
+                <div className="absolute inset-x-0 z-30 flex justify-center pointer-events-none px-2 bottom-4 sm:bottom-6">
                 <motion.div
                     drag
                     dragMomentum={false}
@@ -678,14 +694,16 @@ export function PdfSlidePlayer({
                     className="pointer-events-auto"
                 >
                     {isSlideBarCollapsed ? (
+                        !hideCollapsedSlideBarTrigger && (
                         <button
                             type="button"
                             onClick={() => setIsSlideBarCollapsed(false)}
-                            className="flex items-center justify-center w-11 h-11 rounded-2xl bg-slate-950/90 hover:bg-slate-900 border border-white/20 shadow-[0_8px_32px_rgba(0,0,0,0.7)] text-rose-400 hover:text-white transition-all backdrop-blur-xl cursor-pointer hover:scale-110 active:scale-95 group select-none"
+                            className="flex items-center justify-center w-10 h-10 rounded-xl bg-slate-950/75 hover:bg-slate-900 border border-white/20 shadow-[0_8px_32px_rgba(0,0,0,0.6)] text-rose-400 hover:text-white transition-all backdrop-blur-xl cursor-pointer hover:scale-105 active:scale-95 opacity-75 hover:opacity-100 group select-none"
                             title="Slayt Çubuğunu Göster"
                         >
                             <Layers className="w-5 h-5 transition-transform group-hover:scale-110" />
                         </button>
+                        )
                     ) : (
                         <div className="flex items-center gap-1 sm:gap-2 px-2 sm:px-4 py-1.5 sm:py-2 rounded-2xl bg-slate-950/90 backdrop-blur-xl border border-white/20 shadow-[0_8px_32px_rgba(0,0,0,0.7)] select-none max-w-[calc(100vw-1rem)] overflow-x-auto no-scrollbar">
                             {/* Taşıma Tutamacı */}

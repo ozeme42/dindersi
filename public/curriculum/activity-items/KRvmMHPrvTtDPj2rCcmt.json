@@ -11,6 +11,83 @@
     "createdAt": "2026-12-27T11:56:10.166Z"
   },
   {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_c_2",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "concept",
+    "content": {
+      "text": "Âlim"
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_c_3",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "concept",
+    "content": {
+      "text": "Hikmet"
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_c_4",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "concept",
+    "content": {
+      "text": "Tefekkür"
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_c_5",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "concept",
+    "content": {
+      "text": "Amel"
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_c_6",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "concept",
+    "content": {
+      "text": "Sadaka-i Cariye"
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_c_7",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "concept",
+    "content": {
+      "text": "Cehalet"
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
+    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_c_8",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "KRvmMHPrvTtDPj2rCcmt",
+    "type": "concept",
+    "content": {
+      "text": "Beytülhikme"
+    },
+    "createdAt": "2026-12-27T11:56:10.166Z"
+  },
+  {
     "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_d_1",
     "courseId": "jBx7iE5eK5eFQRvCU008",
     "unitId": "Enn74EkE8bG292cW1tr2",
@@ -19,17 +96,6 @@
     "content": {
       "term": "İlim",
       "definition": "Gerçeğe uygun kesin bilgi ve bu süreç sonunda elde edilen zihinsel birikimdir."
-    },
-    "createdAt": "2026-12-27T11:56:10.166Z"
-  },
-  {
-    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_c_2",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "Enn74EkE8bG292cW1tr2",
-    "topicId": "KRvmMHPrvTtDPj2rCcmt",
-    "type": "concept",
-    "content": {
-      "text": "Âlim"
     },
     "createdAt": "2026-12-27T11:56:10.166Z"
   },
@@ -46,17 +112,6 @@
     "createdAt": "2026-12-27T11:56:10.166Z"
   },
   {
-    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_c_3",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "Enn74EkE8bG292cW1tr2",
-    "topicId": "KRvmMHPrvTtDPj2rCcmt",
-    "type": "concept",
-    "content": {
-      "text": "Hikmet"
-    },
-    "createdAt": "2026-12-27T11:56:10.166Z"
-  },
-  {
     "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_d_3",
     "courseId": "jBx7iE5eK5eFQRvCU008",
     "unitId": "Enn74EkE8bG292cW1tr2",
@@ -65,17 +120,6 @@
     "content": {
       "term": "Hikmet",
       "definition": "Varlıkların arkasındaki derin anlamı kavrama ve doğru bilgiye ulaşma yetisidir."
-    },
-    "createdAt": "2026-12-27T11:56:10.166Z"
-  },
-  {
-    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_c_4",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "Enn74EkE8bG292cW1tr2",
-    "topicId": "KRvmMHPrvTtDPj2rCcmt",
-    "type": "concept",
-    "content": {
-      "text": "Tefekkür"
     },
     "createdAt": "2026-12-27T11:56:10.166Z"
   },
@@ -92,17 +136,6 @@
     "createdAt": "2026-12-27T11:56:10.166Z"
   },
   {
-    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_c_5",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "Enn74EkE8bG292cW1tr2",
-    "topicId": "KRvmMHPrvTtDPj2rCcmt",
-    "type": "concept",
-    "content": {
-      "text": "Amel"
-    },
-    "createdAt": "2026-12-27T11:56:10.166Z"
-  },
-  {
     "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_d_5",
     "courseId": "jBx7iE5eK5eFQRvCU008",
     "unitId": "Enn74EkE8bG292cW1tr2",
@@ -111,17 +144,6 @@
     "content": {
       "term": "Amel",
       "definition": "Öğrenilen ilmin hayata geçirilmesi, eyleme ve ahlaki davranışlara dönüştürülmesidir."
-    },
-    "createdAt": "2026-12-27T11:56:10.166Z"
-  },
-  {
-    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_c_6",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "Enn74EkE8bG292cW1tr2",
-    "topicId": "KRvmMHPrvTtDPj2rCcmt",
-    "type": "concept",
-    "content": {
-      "text": "Sadaka-i Cariye"
     },
     "createdAt": "2026-12-27T11:56:10.166Z"
   },
@@ -138,17 +160,6 @@
     "createdAt": "2026-12-27T11:56:10.166Z"
   },
   {
-    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_c_7",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "Enn74EkE8bG292cW1tr2",
-    "topicId": "KRvmMHPrvTtDPj2rCcmt",
-    "type": "concept",
-    "content": {
-      "text": "Cehalet"
-    },
-    "createdAt": "2026-12-27T11:56:10.166Z"
-  },
-  {
     "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_d_7",
     "courseId": "jBx7iE5eK5eFQRvCU008",
     "unitId": "Enn74EkE8bG292cW1tr2",
@@ -157,17 +168,6 @@
     "content": {
       "term": "Cehalet",
       "definition": "Gerçeği bilmeme, bilgisizlik veya bilmediği halde biliyormuş gibi hareket etme durumudur."
-    },
-    "createdAt": "2026-12-27T11:56:10.166Z"
-  },
-  {
-    "id": "tdb6_KRvmMHPrvTtDPj2rCcmt_c_8",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "Enn74EkE8bG292cW1tr2",
-    "topicId": "KRvmMHPrvTtDPj2rCcmt",
-    "type": "concept",
-    "content": {
-      "text": "Beytülhikme"
     },
     "createdAt": "2026-12-27T11:56:10.166Z"
   },

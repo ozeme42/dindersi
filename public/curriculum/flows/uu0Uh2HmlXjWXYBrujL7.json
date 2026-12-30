@@ -23,35 +23,35 @@
     "items": [
       {
         "concept": "Mevlit",
-        "definition": "Doğum, ölüm gibi özel günlerde okutulan ve Peygamberimizin doğumunu anlatan dua programına mevlit denir."
+        "definition": ""
       },
       {
         "concept": "Mahya",
-        "definition": "Ramazan ayında minareler arasına asılan ışıklı yazılara mahya denir."
+        "definition": ""
       },
       {
         "concept": "Ehlibeyt",
-        "definition": "Hz. Peygamber'in aile fertlerine verilen isme Ehlibeyt denir."
+        "definition": ""
       },
       {
         "concept": "Gelenek",
-        "definition": "Toplumun benimsediği, yazılı olmayan ve kuşaktan kuşağa aktarılan kurallara gelenek denir."
+        "definition": ""
       },
       {
         "concept": "Taziye",
-        "definition": "Vefat eden birinin yakınlarına başsağlığı dilemek ve acılarını paylaşmak için yapılan ziyarete taziye denir."
+        "definition": ""
       },
       {
         "concept": "Sadaka taşı",
-        "definition": "İhtiyaç sahiplerinin alabilmesi için bağışların bırakıldığı, alan ve verenin bilinmediği yardımlaşma alanına sadaka taşı denir."
+        "definition": ""
       },
       {
         "concept": "Vakıf",
-        "definition": "Allah rızası için toplum yararına ayrılan ve kalıcı hizmet sunan mal varlığına vakıf denir."
+        "definition": ""
       },
       {
         "concept": "Zimem defteri",
-        "definition": "Ramazan ayında zenginlerin borçluların hesaplarını ödediği, borçların kapatıldığı deftere zimem defteri denir."
+        "definition": ""
       }
     ],
     "isPublished": true
@@ -255,35 +255,35 @@
     "cards": [
       {
         "term": "Mevlit",
-        "definition": "Doğum, ölüm gibi özel günlerde okutulan ve Peygamberimizin doğumunu anlatan dua programına mevlit denir."
+        "definition": "Doğum, ölüm gibi özel günlerde okutulan dua programı nedir?"
       },
       {
         "term": "Mahya",
-        "definition": "Ramazan ayında minareler arasına asılan ışıklı yazılara mahya denir."
+        "definition": "Ramazan ayında minareler arasına asılan ışıklı yazılar nedir?"
       },
       {
         "term": "Ehlibeyt",
-        "definition": "Hz. Peygamber'in aile fertlerine verilen isme Ehlibeyt denir."
+        "definition": "Hz. Peygamber’in aile fertlerine verilen isim nedir?"
       },
       {
         "term": "Gelenek",
-        "definition": "Toplumun benimsediği, yazılı olmayan ve kuşaktan kuşağa aktarılan kurallara gelenek denir."
+        "definition": "Toplumun benimsediği, yazılı olmayan kurallara ne denir?"
       },
       {
         "term": "Taziye",
-        "definition": "Vefat eden birinin yakınlarına başsağlığı dilemek ve acılarını paylaşmak için yapılan ziyarete taziye denir."
+        "definition": "Vefat eden yakınlarına başsağlığı dilemeye ne ad verilir?"
       },
       {
         "term": "Sadaka taşı",
-        "definition": "İhtiyaç sahiplerinin alabilmesi için bağışların bırakıldığı, alan ve verenin bilinmediği yardımlaşma alanına sadaka taşı denir."
+        "definition": "Alan ve verenin bilinmediği yardımlaşma alanı nedir?"
       },
       {
         "term": "Vakıf",
-        "definition": "Allah rızası için toplum yararına ayrılan ve kalıcı hizmet sunan mal varlığına vakıf denir."
+        "definition": "Allah rızası için toplum yararına ayrılan mal varlığına ne denir?"
       },
       {
         "term": "Zimem defteri",
-        "definition": "Ramazan ayında zenginlerin borçluların hesaplarını ödediği, borçların kapatıldığı deftere zimem defteri denir."
+        "definition": "Borçluların hesaplarının kapatıldığı deftere ne denir?"
       }
     ]
   },
@@ -347,35 +347,35 @@
     "conceptDefinitions": [
       {
         "concept": "Mevlit",
-        "definition": "Doğum, ölüm gibi özel günlerde okutulan ve Peygamberimizin doğumunu anlatan dua programına mevlit denir."
+        "definition": "Doğum, ölüm gibi özel günlerde okutulan dua programı nedir?"
       },
       {
         "concept": "Mahya",
-        "definition": "Ramazan ayında minareler arasına asılan ışıklı yazılara mahya denir."
+        "definition": "Ramazan ayında minareler arasına asılan ışıklı yazılar nedir?"
       },
       {
         "concept": "Ehlibeyt",
-        "definition": "Hz. Peygamber'in aile fertlerine verilen isme Ehlibeyt denir."
+        "definition": "Hz. Peygamber’in aile fertlerine verilen isim nedir?"
       },
       {
         "concept": "Gelenek",
-        "definition": "Toplumun benimsediği, yazılı olmayan ve kuşaktan kuşağa aktarılan kurallara gelenek denir."
+        "definition": "Toplumun benimsediği, yazılı olmayan kurallara ne denir?"
       },
       {
         "concept": "Taziye",
-        "definition": "Vefat eden birinin yakınlarına başsağlığı dilemek ve acılarını paylaşmak için yapılan ziyarete taziye denir."
+        "definition": "Vefat eden yakınlarına başsağlığı dilemeye ne ad verilir?"
       },
       {
         "concept": "Sadaka taşı",
-        "definition": "İhtiyaç sahiplerinin alabilmesi için bağışların bırakıldığı, alan ve verenin bilinmediği yardımlaşma alanına sadaka taşı denir."
+        "definition": "Alan ve verenin bilinmediği yardımlaşma alanı nedir?"
       },
       {
         "concept": "Vakıf",
-        "definition": "Allah rızası için toplum yararına ayrılan ve kalıcı hizmet sunan mal varlığına vakıf denir."
+        "definition": "Allah rızası için toplum yararına ayrılan mal varlığına ne denir?"
       },
       {
         "concept": "Zimem defteri",
-        "definition": "Ramazan ayında zenginlerin borçluların hesaplarını ödediği, borçların kapatıldığı deftere zimem defteri denir."
+        "definition": "Borçluların hesaplarının kapatıldığı deftere ne denir?"
       }
     ],
     "suggestedMinutes": 5,

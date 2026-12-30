@@ -24,35 +24,35 @@
     "items": [
       {
         "concept": "Ebrehe",
-        "definition": "Kâbe'yi yıkmak amacıyla fillerden oluşan bir orduyla Mekke'ye gelen Yemen valisine Ebrehe denir."
+        "definition": ""
       },
       {
         "concept": "Fil Vakası",
-        "definition": "Yemen valisi Ebrehe'nin fillerle Kâbe'yi yıkmaya gelmesi ve ordusunun Allah tarafından bozguna uğratılması olayına Fil Vakası denir."
+        "definition": ""
       },
       {
         "concept": "Bedevi",
-        "definition": "Çöllerde göçebe olarak yaşayan, hayvancılıkla geçinen Arap topluluğu."
+        "definition": ""
       },
       {
         "concept": "Cahiliye Dönemi",
-        "definition": "Peygamberimizin peygamberliğinden önce Arap toplumunda putperestliğin, haksızlıkların ve kabile taassubunun yaygın olduğu döneme Cahiliye Dönemi denir."
+        "definition": ""
       },
       {
         "concept": "Kâbe",
-        "definition": "Mekke'de bulunan, Müslümanların kıblesi olan ve Hz. İbrahim ile oğlu Hz. İsmail tarafından inşa edilen kutsal yapıya Kâbe denir."
+        "definition": ""
       },
       {
         "concept": "Hicaz",
-        "definition": "Mekke ve Medine'nin de içinde bulunduğu, Arap Yarımadası'nın batısındaki kutsal toprakları kapsayan bölgeye Hicaz denir."
+        "definition": ""
       },
       {
         "concept": "Zemzem",
-        "definition": "Mekke'de Kâbe'nin yanında bulunan ve Hz. Hacer ile oğlu Hz. İsmail'e Allah tarafından verilen kutsal su kaynağına Zemzem denir."
+        "definition": ""
       },
       {
         "concept": "Putperestlik",
-        "definition": "İnsanların kendi elleriyle yaptığı cansız varlıklara ve putlara ilah gibi tapmasına putperestlik denir."
+        "definition": ""
       }
     ],
     "isPublished": true
@@ -255,11 +255,11 @@
     "cards": [
       {
         "term": "Ebrehe",
-        "definition": "Kâbe'yi yıkmak amacıyla fillerden oluşan bir orduyla Mekke'ye gelen Yemen valisine Ebrehe denir."
+        "definition": "Kâbe'yi yıkmak isteyen Yemen Valisi"
       },
       {
         "term": "Fil Vakası",
-        "definition": "Yemen valisi Ebrehe'nin fillerle Kâbe'yi yıkmaya gelmesi ve ordusunun Allah tarafından bozguna uğratılması olayına Fil Vakası denir."
+        "definition": "Ebrehe'nin Kâbe'yi yıkmak için fillerle saldırdığı olay"
       },
       {
         "term": "Bedevi",
@@ -267,23 +267,23 @@
       },
       {
         "term": "Cahiliye Dönemi",
-        "definition": "Peygamberimizin peygamberliğinden önce Arap toplumunda putperestliğin, haksızlıkların ve kabile taassubunun yaygın olduğu döneme Cahiliye Dönemi denir."
+        "definition": "Hz. Muhammed'in peygamberliğinden önceki dönem"
       },
       {
         "term": "Kâbe",
-        "definition": "Mekke'de bulunan, Müslümanların kıblesi olan ve Hz. İbrahim ile oğlu Hz. İsmail tarafından inşa edilen kutsal yapıya Kâbe denir."
+        "definition": "Müslümanların kıblesi olan, Mekke'de bulunan kutsal yapı"
       },
       {
         "term": "Hicaz",
-        "definition": "Mekke ve Medine'nin de içinde bulunduğu, Arap Yarımadası'nın batısındaki kutsal toprakları kapsayan bölgeye Hicaz denir."
+        "definition": "Peygamberimizin çocukluk yıllarının geçtiği bölge"
       },
       {
         "term": "Zemzem",
-        "definition": "Mekke'de Kâbe'nin yanında bulunan ve Hz. Hacer ile oğlu Hz. İsmail'e Allah tarafından verilen kutsal su kaynağına Zemzem denir."
+        "definition": "Hz. Hacer ve oğlu Hz. İsmail'e Allah tarafından verilen su kaynağı"
       },
       {
         "term": "Putperestlik",
-        "definition": "İnsanların kendi elleriyle yaptığı cansız varlıklara ve putlara ilah gibi tapmasına putperestlik denir."
+        "definition": "İnsanların cansız varlıklara tapması"
       }
     ]
   },
@@ -347,11 +347,11 @@
     "conceptDefinitions": [
       {
         "concept": "Ebrehe",
-        "definition": "Kâbe'yi yıkmak amacıyla fillerden oluşan bir orduyla Mekke'ye gelen Yemen valisine Ebrehe denir."
+        "definition": "Kâbe'yi yıkmak isteyen Yemen Valisi"
       },
       {
         "concept": "Fil Vakası",
-        "definition": "Yemen valisi Ebrehe'nin fillerle Kâbe'yi yıkmaya gelmesi ve ordusunun Allah tarafından bozguna uğratılması olayına Fil Vakası denir."
+        "definition": "Ebrehe'nin Kâbe'yi yıkmak için fillerle saldırdığı olay"
       },
       {
         "concept": "Bedevi",
@@ -359,23 +359,23 @@
       },
       {
         "concept": "Cahiliye Dönemi",
-        "definition": "Peygamberimizin peygamberliğinden önce Arap toplumunda putperestliğin, haksızlıkların ve kabile taassubunun yaygın olduğu döneme Cahiliye Dönemi denir."
+        "definition": "Hz. Muhammed'in peygamberliğinden önceki dönem"
       },
       {
         "concept": "Kâbe",
-        "definition": "Mekke'de bulunan, Müslümanların kıblesi olan ve Hz. İbrahim ile oğlu Hz. İsmail tarafından inşa edilen kutsal yapıya Kâbe denir."
+        "definition": "Müslümanların kıblesi olan, Mekke'de bulunan kutsal yapı"
       },
       {
         "concept": "Hicaz",
-        "definition": "Mekke ve Medine'nin de içinde bulunduğu, Arap Yarımadası'nın batısındaki kutsal toprakları kapsayan bölgeye Hicaz denir."
+        "definition": "Peygamberimizin çocukluk yıllarının geçtiği bölge"
       },
       {
         "concept": "Zemzem",
-        "definition": "Mekke'de Kâbe'nin yanında bulunan ve Hz. Hacer ile oğlu Hz. İsmail'e Allah tarafından verilen kutsal su kaynağına Zemzem denir."
+        "definition": "Hz. Hacer ve oğlu Hz. İsmail'e Allah tarafından verilen su kaynağı"
       },
       {
         "concept": "Putperestlik",
-        "definition": "İnsanların kendi elleriyle yaptığı cansız varlıklara ve putlara ilah gibi tapmasına putperestlik denir."
+        "definition": "İnsanların cansız varlıklara tapması"
       }
     ],
     "suggestedMinutes": 5,

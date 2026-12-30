@@ -1,14 +1,4 @@
 {
-  "activitySentences": [
-    "Hicret Mekke'den Medine'ye 622 yılında yapılmıştır.",
-    "Hz. Ali emanetleri sahiplerine teslim etti.",
-    "Peygamberimiz Sevr Mağarası'nda birkaç gün kaldı.",
-    "İlk mescit Kuba beldesinde inşa edilmiştir.",
-    "İlk cuma namazı Ranuna Vadisi'nde kılındı.",
-    "Medineli Müslümanlar Peygamberimizi coşkuyla karşıladı.",
-    "Hicret ile İslam dininin tebliği hızlanmıştır.",
-    "Hicret Hz. Ömer döneminde takvim başlangıcı oldu."
-  ],
   "notes": [
     "1. Hicret; Hz. Peygamber ve Müslümanların 622 yılında Mekke’den Medine’ye (Yesrib) göç etmesidir.",
     "2. Müslümanların can güvenliğinin kalmaması, baskılar ve ibadet özgürlüğünün engellenmesi Hicret'in temel sebeplerindendir.",
@@ -18,7 +8,6 @@
     "6. İlk cuma namazı Ranuna Vadisi'nde kılınmış, ilk cuma hutbesi de burada okunmuştur.",
     "7. Hicret ile İslam devletinin temelleri atılmış ve Hz. Ömer Dönemi'nde bu olay Hicri Takvim'in başlangıcı sayılmıştır."
   ],
-  "updatedAt": "2026-12-12T16:58:12.283Z",
   "concepts": [
     "Hicret",
     "Muhacir",
@@ -35,8 +24,8 @@
   ],
   "conceptDefinitions": [
     {
-      "definition": "Hz. Peygamber ve sahabelerin 622 yılında dini inançlarını özgürce yaşamak amacıyla Mekke'den Medine'ye gerçekleştirdikleri tarihi göç hareketi.",
-      "concept": "Hicret"
+      "concept": "Hicret",
+      "definition": "Hz. Peygamber ve sahabelerin 622 yılında dini inançlarını özgürce yaşamak amacıyla Mekke'den Medine'ye gerçekleştirdikleri tarihi göç hareketi."
     },
     {
       "concept": "Darünnedve",
@@ -47,8 +36,8 @@
       "definition": "Mekke'nin güneybatısında yer alan, iz kaybettirmek ve emniyeti sağlamak amacıyla kutlu yolculuk sırasında birkaç gün saklanılan stratejik mekan."
     },
     {
-      "definition": "Hz. Peygamber'in Medine'ye ulaşmadan önce mola verdiği beldede inşa ettirdiği İslam tarihinin ilk ibadethanesi.",
-      "concept": "Kuba Mescidi"
+      "concept": "Kuba Mescidi",
+      "definition": "Hz. Peygamber'in Medine'ye ulaşmadan önce mola verdiği beldede inşa ettirdiği İslam tarihinin ilk ibadethanesi."
     },
     {
       "concept": "Ranuna Vadisi",
@@ -59,28 +48,39 @@
       "definition": "Müslümanların Mekke'den Medine'ye göç ettiği yılı başlangıç kabul eden zaman ölçüm sistemi."
     },
     {
-      "definition": "Göç gecesi Peygamberimizin yatağına yatarak emanetleri sahiplerine teslim etmekle görevlendirilen sahabe.",
-      "concept": "Hz. Ali"
+      "concept": "Hz. Ali",
+      "definition": "Göç gecesi Peygamberimizin yatağına yatarak emanetleri sahiplerine teslim etmekle görevlendirilen sahabe."
     },
     {
       "concept": "Hz. Ebu Bekir",
       "definition": "Göç yolculuğunda Hz. Peygamber’e yoldaşlık eden ve gizlendikleri mağarada endişelendiğinde tebşir edilen sadık dost."
     },
     {
-      "definition": "Inançları sebebiyle Mekke'de gördükleri baskı ve zulüm üzerine evlerini ve yurtlarını terk ederek Medine'ye göç eden Müslüman din kardeşlerimize verilen isim.",
-      "concept": "Muhacir"
+      "concept": "Muhacir",
+      "definition": "Inançları sebebiyle Mekke'de gördükleri baskı ve zulüm üzerine evlerini ve yurtlarını terk ederek Medine'ye göç eden Müslüman din kardeşlerimize verilen isim."
     },
     {
-      "definition": "Medine şehrinin İslamiyet öncesindeki adı olup Hz. Peygamber'in gelişinden sonra 'Peygamber Şehri' olarak anılmaya başlanan tarihi yerleşke.",
-      "concept": "Yesrib"
+      "concept": "Yesrib",
+      "definition": "Medine şehrinin İslamiyet öncesindeki adı olup Hz. Peygamber'in gelişinden sonra 'Peygamber Şehri' olarak anılmaya başlanan tarihi yerleşke."
     },
     {
       "concept": "Akabe Biatları",
       "definition": "Medineli Müslüman grupların göçten önceki süreçte Hz. Peygamber ile buluşarak ona bağlılık sözü verdikleri ve kendisini şehirlerine davet ettikleri görüşmeler."
     },
     {
-      "definition": "Allah'ın varlığını kabul etmekle birlikte O'na başkalarını ortak koşan ve Müslümanlara Mekke'de ağır baskılar uygulayan putperest kimse.",
-      "concept": "Müşrik"
+      "concept": "Müşrik",
+      "definition": "Allah'ın varlığını kabul etmekle birlikte O'na başkalarını ortak koşan ve Müslümanlara Mekke'de ağır baskılar uygulayan putperest kimse."
     }
-  ]
+  ],
+  "activitySentences": [
+    "Hicret Mekke'den Medine'ye 622 yılında yapılmıştır.",
+    "Hz. Ali emanetleri sahiplerine teslim etti.",
+    "Peygamberimiz Sevr Mağarası'nda birkaç gün kaldı.",
+    "İlk mescit Kuba beldesinde inşa edilmiştir.",
+    "İlk cuma namazı Ranuna Vadisi'nde kılındı.",
+    "Medineli Müslümanlar Peygamberimizi coşkuyla karşıladı.",
+    "Hicret ile İslam dininin tebliği hızlanmıştır.",
+    "Hicret Hz. Ömer döneminde takvim başlangıcı oldu."
+  ],
+  "updatedAt": "2026-12-12T16:58:12.283Z"
 }

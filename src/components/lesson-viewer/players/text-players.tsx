@@ -1459,27 +1459,24 @@ export function ProcessFlowPlayer({
     return (
         <div
             className={cn(
-                "w-full h-full flex flex-col justify-between gap-2.5 sm:gap-3 select-none overflow-hidden transition-colors duration-500",
-                isTeacher
-                    ? "min-h-0 rounded-none border-0 p-3 sm:p-5 pb-20 sm:pb-24"
-                    : "min-h-[72vh] rounded-3xl border-[3px] p-4 sm:p-6 md:p-8 shadow-2xl",
+                "w-full h-full min-h-[72vh] flex flex-col justify-between gap-3 sm:gap-4 p-4 sm:p-6 md:p-8 rounded-3xl border-[3px] select-none overflow-hidden shadow-2xl transition-colors duration-500",
                 activePalette.arenaBg,
-                !isTeacher && activePalette.arenaBorder
+                activePalette.arenaBorder
             )}
             style={{ backgroundImage: `radial-gradient(circle at 18% 12%, ${activePalette.glowColor}, transparent 55%)` }}
         >
             {/* ══ BAŞLIK ROZETİ VE SIRALI TAHMİN KONTROLÜ ══ */}
             <div className={cn(
-                "flex items-center justify-between gap-2 px-3 sm:px-4 py-2 rounded-2xl border-2 text-white backdrop-blur-md shrink-0",
+                "flex flex-wrap items-center justify-between gap-2.5 px-4 py-2.5 rounded-2xl border-2 text-white backdrop-blur-md shrink-0",
                 activePalette.headerBg,
                 activePalette.headerBorder
             )}>
                 <div className={cn(
-                    "inline-flex items-center gap-2 px-3.5 py-1 rounded-full border-b-2 text-xs sm:text-sm font-black uppercase tracking-wider shadow min-w-0",
+                    "inline-flex items-center gap-2 px-4 py-1.5 rounded-full border-b-2 text-xs sm:text-sm font-black uppercase tracking-wider shadow",
                     activePalette.pillClass
                 )}>
                     <Compass className="w-4 h-4 shrink-0" />
-                    <span className="truncate">{step.title || '🪜 Adım Adım Yol Haritası & Süreç'}</span>
+                    <span>{step.title || '🪜 Adım Adım Yol Haritası & Süreç'}</span>
                 </div>
 
                 {stepsList.length > 1 && (
@@ -1494,7 +1491,7 @@ export function ProcessFlowPlayer({
                             });
                         }}
                         className={cn(
-                            "px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-black border-2 border-b-[4px] transition-all cursor-pointer active:translate-y-0.5 shrink-0 whitespace-nowrap",
+                            "px-4 py-1.5 rounded-xl text-xs sm:text-sm font-black border-2 border-b-[4px] transition-all cursor-pointer active:translate-y-0.5",
                             sequentialLock
                                 ? "bg-[#f0b429] hover:bg-[#ffd166] text-[#3d230d] border-[#b7791f]"
                                 : "bg-white/15 hover:bg-white/25 text-white border-white/25 border-b-black/30"
@@ -1506,45 +1503,39 @@ export function ProcessFlowPlayer({
                 )}
             </div>
 
-            {/* ══ STEPPER ÜST SEÇİCİ (Izgara Adım Çizgisi - Taşma Yok) ══ */}
-            <div className={cn(
-                "w-full grid gap-2 shrink-0",
-                stepsList.length <= 3 ? "grid-cols-1 sm:grid-cols-3"
-                : stepsList.length === 4 ? "grid-cols-2 sm:grid-cols-4"
-                : "grid-cols-2 sm:grid-cols-3 md:grid-cols-5"
-            )}>
+            {/* ══ STEPPER ÜST SEÇİCİ (Yatay Adım Çizgisi) ══ */}
+            <div className="w-full flex items-center justify-between gap-2.5 overflow-x-auto py-1 shrink-0">
                 {stepsList.map((item, idx) => {
                     const isCurrent = idx === activeStepIndex;
                     const isPassed = idx < activeStepIndex;
                     const isLockedFuture = sequentialLock && idx > highestUnlockedIdx;
                     const isUnlockableNext = sequentialLock && idx === highestUnlockedIdx + 1;
                     const tileStyle = OYUN_ATOLYESI_OPTION_TILES[idx % OYUN_ATOLYESI_OPTION_TILES.length];
-                    const cleanStepTitle = (item.title || '').replace(/^\d+\.\s*/, '');
                     return (
-                        <button
-                            key={idx}
-                            type="button"
-                            onClick={() => handleSelectStep(idx)}
-                            className={cn(
-                                "w-full min-w-0 p-2 sm:p-2.5 rounded-2xl border-2 border-b-[4px] transition-all flex items-center gap-2 shadow-md text-left",
-                                (isLockedFuture && !isUnlockableNext) ? "cursor-not-allowed opacity-50" : "cursor-pointer",
-                                isCurrent
-                                    ? cn(tileStyle.card, "scale-[1.02] ring-2 ring-[#ffd166]")
-                                    : isPassed
-                                        ? "bg-[#22a866] border-[#6ee7b7]/60 border-b-[#12663d] text-white"
-                                        : "bg-white/15 hover:bg-white/25 border-white/25 border-b-black/35 text-white"
-                            )}
-                        >
-                            <span className={cn(
-                                "w-6 h-6 sm:w-7 sm:h-7 rounded-xl flex items-center justify-center font-black text-xs shrink-0 border",
-                                isCurrent ? tileStyle.badge : "bg-black/25 border-white/25 text-white"
-                            )}>
-                                {isPassed ? <Check className="w-4 h-4" /> : idx + 1}
-                            </span>
-                            <span className="font-black text-xs sm:text-[13px] leading-tight line-clamp-2 min-w-0">
-                                {isLockedFuture ? `Adım ${idx + 1} (?)` : cleanStepTitle}
-                            </span>
-                        </button>
+                        <div key={idx} className="flex-1 min-w-[130px] flex flex-col items-center">
+                            <button
+                                onClick={() => handleSelectStep(idx)}
+                                className={cn(
+                                    "w-full p-2.5 sm:p-3.5 rounded-2xl border-2 border-b-[5px] transition-all flex items-center justify-center gap-2 shadow-md",
+                                    (isLockedFuture && !isUnlockableNext) ? "cursor-not-allowed opacity-50" : "cursor-pointer",
+                                    isCurrent
+                                        ? cn(tileStyle.card, "scale-[1.03] ring-2 ring-[#ffd166]")
+                                        : isPassed
+                                            ? "bg-[#22a866] border-[#6ee7b7]/60 border-b-[#12663d] text-white"
+                                            : "bg-white/15 hover:bg-white/25 border-white/25 border-b-black/35 text-white"
+                                )}
+                            >
+                                <span className={cn(
+                                    "w-7 h-7 rounded-xl flex items-center justify-center font-black text-xs shrink-0 border",
+                                    isCurrent ? tileStyle.badge : "bg-black/25 border-white/25 text-white"
+                                )}>
+                                    {isPassed ? <Check className="w-4 h-4" /> : idx + 1}
+                                </span>
+                                <span className="font-black text-xs sm:text-sm truncate">
+                                    {isLockedFuture ? `Adım ${idx + 1} (?)` : item.title}
+                                </span>
+                            </button>
+                        </div>
                     );
                 })}
             </div>
@@ -1553,33 +1544,34 @@ export function ProcessFlowPlayer({
             {stepsList[activeStepIndex] && (
                 <motion.div
                     key={activeStepIndex}
-                    initial={{ opacity: 0, scale: 0.98 }}
+                    initial={{ opacity: 0, scale: 0.97 }}
                     animate={{ opacity: 1, scale: 1 }}
-                    transition={{ duration: 0.16 }}
+                    transition={{ duration: 0.22 }}
                     className={cn(
-                        "relative w-full flex-1 min-h-0 rounded-[24px] border-[3px] p-5 sm:p-7 md:p-8 text-left overflow-y-auto flex flex-col justify-between transition-all bg-[#fffdf7]",
+                        "relative w-full flex-1 rounded-[28px] border-[3px] p-6 sm:p-8 md:p-10 text-left overflow-y-auto flex flex-col justify-between transition-all",
+                        activePalette.cardBg,
                         activePalette.cardBorder,
                         activePalette.cardShadow
                     )}
                 >
                     <div className="my-auto">
                         <div className={cn(
-                            "inline-flex items-center gap-2 px-3.5 py-1 rounded-full border-b-2 text-xs sm:text-sm font-black uppercase tracking-wider mb-3",
+                            "inline-flex items-center gap-2 px-4 py-1 rounded-full border-b-2 text-xs sm:text-sm font-black uppercase tracking-wider mb-4",
                             activePalette.pillClass
                         )}>
-                            <span>{stepsList[activeStepIndex].icon || '📍'} ADIM {activeStepIndex + 1} / {stepsList.length}</span>
+                            <span>📍 ADIM {activeStepIndex + 1} / {stepsList.length}</span>
                         </div>
 
                         <h3 className={cn(
-                            "font-black mb-3 text-[#0f172a] tracking-tight",
-                            isTeacher ? "text-2xl sm:text-3xl md:text-4xl" : "text-xl sm:text-2xl"
+                            "font-black mb-4 text-[#1f2a24] tracking-tight",
+                            isTeacher ? "text-3xl sm:text-4xl md:text-5xl" : "text-2xl sm:text-3xl"
                         )}>
-                            {(stepsList[activeStepIndex].title || '').replace(/^\d+\.\s*/, '')}
+                            {stepsList[activeStepIndex].title}
                         </h3>
 
                         <div
                             className={cn(
-                                "font-bold leading-relaxed text-[#1e293b] [&_mark]:px-2 [&_mark]:py-0.5 [&_mark]:rounded-md [&_mark]:bg-[#ffd166] [&_mark]:text-[#3d230d] [&_strong]:text-[#0f172a]",
+                                "font-bold leading-relaxed text-[#2c3a32] [&_mark]:px-2 [&_mark]:py-0.5 [&_mark]:rounded-md [&_mark]:bg-[#ffd166] [&_mark]:text-[#3d230d] [&_strong]:text-[#142b20]",
                                 getDescFontSize()
                             )}
                             dangerouslySetInnerHTML={{ __html: stepsList[activeStepIndex].description || '' }}
@@ -1587,12 +1579,12 @@ export function ProcessFlowPlayer({
                     </div>
 
                     {/* Gezinme Butonları */}
-                    <div className="flex items-center justify-between border-t-2 border-[#e2d3ae] pt-3.5 mt-4 shrink-0">
+                    <div className="flex items-center justify-between border-t-2 border-[#e2d3ae] pt-5 mt-6 shrink-0">
                         <Button
                             variant="outline"
                             onClick={handlePrevStep}
                             disabled={activeStepIndex === 0}
-                            className="rounded-2xl font-black text-sm sm:text-base px-4 py-4 bg-white hover:bg-[#f3ead2] text-[#1f2a24] border-2 border-[#c9b07a] border-b-[4px] cursor-pointer disabled:opacity-40"
+                            className="rounded-2xl font-black text-sm sm:text-base px-5 py-5 bg-white hover:bg-[#f3ead2] text-[#1f2a24] border-2 border-[#c9b07a] border-b-[5px] cursor-pointer disabled:opacity-40"
                         >
                             <ArrowLeft className="w-4 h-4 mr-2" /> Önceki Adım
                         </Button>
@@ -1600,7 +1592,7 @@ export function ProcessFlowPlayer({
                             onClick={handleNextStep}
                             disabled={activeStepIndex === stepsList.length - 1}
                             className={cn(
-                                "rounded-2xl font-black text-sm sm:text-base px-5 py-4 border-2 border-b-[4px] cursor-pointer disabled:opacity-40",
+                                "rounded-2xl font-black text-sm sm:text-base px-6 py-5 border-2 border-b-[5px] cursor-pointer disabled:opacity-40",
                                 activePalette.nextBtnClass
                             )}
                         >
@@ -1723,12 +1715,9 @@ export function ConceptMatrixPlayer({
     return (
         <div
             className={cn(
-                "w-full h-full flex flex-col justify-between select-none",
-                isTeacher
-                    ? "min-h-0 rounded-none border-0 p-3 sm:p-5 pb-20 sm:pb-24 gap-2.5 sm:gap-3 overflow-hidden"
-                    : "min-h-[72vh] gap-4 sm:gap-5 p-4 sm:p-6 md:p-8 rounded-3xl border-[3px] overflow-y-auto shadow-2xl",
+                "w-full h-full min-h-[72vh] flex flex-col justify-between gap-4 sm:gap-5 p-4 sm:p-6 md:p-8 rounded-3xl border-[3px] select-none overflow-y-auto shadow-2xl",
                 matrixArenaPalette.arenaBg,
-                !isTeacher && matrixArenaPalette.arenaBorder
+                matrixArenaPalette.arenaBorder
             )}
             style={{ backgroundImage: `radial-gradient(circle at 20% 15%, ${matrixArenaPalette.glowColor}, transparent 55%)` }}
         >
@@ -1809,16 +1798,17 @@ export function ConceptMatrixPlayer({
 
             {/* ══ BAŞLIK VE TAHMİN KONTROLÜ ══ */}
             <div className={cn(
-                "flex items-center justify-between gap-2 px-3 sm:px-4 py-2 rounded-2xl border-2 text-white backdrop-blur-md shrink-0",
+                "flex flex-wrap items-center justify-between gap-3 px-4 py-2.5 rounded-2xl border-2 text-white backdrop-blur-md shrink-0",
                 matrixArenaPalette.headerBg,
                 matrixArenaPalette.headerBorder
             )}>
                 <div className={cn(
-                    "inline-flex items-center gap-2 px-3.5 py-1 rounded-full border-b-2 text-xs sm:text-sm font-black uppercase tracking-wider shadow min-w-0",
+                    "inline-flex items-center gap-2 px-4 py-1.5 rounded-full border-b-2 text-xs sm:text-sm font-black uppercase tracking-wider shadow",
                     matrixArenaPalette.pillClass
                 )}>
                     <Layers className="w-4 h-4 shrink-0" />
-                    <span className="truncate">{step.title || '🔲 4 Boyutta Konu Analizi'}</span>
+                    <span>{step.title || '🔲 4 Boyutta Konu Analizi'}</span>
+                    {step.topicName && <span className="opacity-85">({step.topicName})</span>}
                 </div>
 
                 {quadrants.length > 0 && (
@@ -1830,7 +1820,7 @@ export function ConceptMatrixPlayer({
                             setRevealedQuads({});
                         }}
                         className={cn(
-                            "px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-black border-2 border-b-[4px] transition-all cursor-pointer active:translate-y-0.5 shrink-0 whitespace-nowrap",
+                            "px-4 py-1.5 rounded-xl text-xs sm:text-sm font-black border-2 border-b-[4px] transition-all cursor-pointer active:translate-y-0.5",
                             hideContents
                                 ? "bg-[#f0b429] hover:bg-[#ffd166] text-[#3d230d] border-[#b7791f]"
                                 : "bg-white/15 hover:bg-white/25 text-white border-white/25 border-b-black/30"
@@ -1842,16 +1832,16 @@ export function ConceptMatrixPlayer({
             </div>
 
             {/* ══ 2x2 MATRİS IZGARASI ══ */}
-            <div className={cn("grid flex-1 min-h-0 gap-3 md:gap-4 w-full content-stretch", "grid-cols-1 md:grid-cols-2")}>
+            <div className={cn("grid flex-1 gap-4 md:gap-6 w-full content-stretch", "grid-cols-1 md:grid-cols-2")}>
                 {quadrants.map((quad, idx) => {
                     const style = OYUN_QUADRANT_STYLES[idx % OYUN_QUADRANT_STYLES.length];
                     const isHidden = hideContents && !revealedQuads[idx];
                     return (
                         <motion.div
                             key={idx}
-                            initial={{ opacity: 0, scale: 0.97 }}
+                            initial={{ opacity: 0, scale: 0.96 }}
                             animate={{ opacity: 1, scale: 1 }}
-                            transition={{ delay: idx * 0.04 }}
+                            transition={{ delay: idx * 0.06 }}
                             onClick={() => {
                                 playSound('pop');
                                 if (isHidden) {
@@ -1861,22 +1851,22 @@ export function ConceptMatrixPlayer({
                                 }
                             }}
                             className={cn(
-                                "rounded-[22px] border-[3px] p-4 md:p-5 transition-all cursor-pointer relative flex flex-col justify-start min-h-0 overflow-hidden hover:-translate-y-0.5",
+                                "rounded-[26px] border-[3px] p-5 md:p-7 transition-all cursor-pointer relative flex flex-col justify-between min-h-[175px] hover:-translate-y-1",
                                 style.border,
                                 style.bg,
                                 style.shadow
                             )}
                         >
                             <div>
-                                <div className="flex items-center justify-between mb-2 gap-2">
+                                <div className="flex items-center justify-between mb-3 gap-2">
                                     <span className={cn(
-                                        "px-3 py-1 rounded-full text-xs sm:text-[13px] font-black uppercase tracking-wide border-b-2 shadow-sm truncate",
+                                        "px-3.5 py-1 rounded-full text-xs sm:text-sm font-black uppercase tracking-wider border-b-2 shadow-sm",
                                         style.badge
                                     )}>
                                         {quad.label}
                                     </span>
-                                    <span className="text-xs font-black px-2 py-0.5 rounded-lg bg-black/5 text-[#1f2a24]/75 shrink-0">
-                                        {isHidden ? "Aç 👁️" : "Büyüt 🔍"}
+                                    <span className="text-xs font-black px-2.5 py-1 rounded-lg bg-black/5 text-[#1f2a24]/75 shrink-0">
+                                        {isHidden ? "Açmak İçin Dokun 👁️" : "Büyüt 🔍"}
                                     </span>
                                 </div>
 

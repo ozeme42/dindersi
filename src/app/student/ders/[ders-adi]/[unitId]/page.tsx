@@ -17,6 +17,7 @@ import { db } from "@/lib/firebase";
 import { CourseSidebar } from "@/components/course-sidebar";
 import { getCachedSteps, setCachedSteps } from "@/lib/lesson-cache";
 import { fetchCurriculumFresh } from "@/lib/curriculum-fetch";
+import { enterDocumentFullscreen } from "@/lib/fullscreen";
 
 type LocalProgress = {
     answers: { [stepIndex: number]: any };
@@ -345,6 +346,7 @@ function PageContent() {
 
     const handleSelectContent = useCallback(async (content: Topic | Unit, options?: { updateUrl?: boolean; ignoreLock?: boolean }) => {
         if (!content?.id) return;
+        void enterDocumentFullscreen();
         const isUnit = 'topics' in content;
         if (!isUnit && !options?.ignoreLock && !isTopicUnlocked(content.id)) {
             toast({
@@ -498,6 +500,7 @@ function PageContent() {
 
     const handleContinueActive = useCallback(() => {
         if (!activeContentData) return;
+        void enterDocumentFullscreen();
         const content = activeContentData.data;
         if (isTopicCompleted(content.id)) {
             void handleSelectContent(content, { updateUrl: true });
@@ -859,6 +862,7 @@ function PageContent() {
                                     onMultiAnswer={handleLocalMultiAnswer}
                                     onAllTfAnswered={handleLocalAllTfAnswered}
                                     isTeacherMode={false}
+                                    autoFullscreen={true}
                                     animationSpeed="normal"
                                     presentationTheme={theme === 'dark' ? 'cosmic-dark' : 'clean-light'}
                                     completeButtonText={

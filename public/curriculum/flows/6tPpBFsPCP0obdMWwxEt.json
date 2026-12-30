@@ -23,35 +23,35 @@
     "items": [
       {
         "concept": "Kavim",
-        "definition": "Aralarında dil, kültür, gelenek birliği bulunan ve aynı soydan gelen insan topluluğunu ifade eder."
+        "definition": ""
       },
       {
         "concept": "Şirk",
-        "definition": "Yüce Allah'ın birliğine inanmayıp O'na başka varlıkları ortak koşmak ve O'nun dışında ilahlar edinmek anlamına gelir."
+        "definition": ""
       },
       {
         "concept": "Mucize",
-        "definition": "Peygamberlerin, haklılıklarını ve ilahi destek gördüklerini kanıtlamak amacıyla Allah'ın izniyle gerçekleştirdikleri olağanüstü olaylardır."
+        "definition": ""
       },
       {
         "concept": "Kâbe",
-        "definition": "Hz. İbrahim’in inşa ettiği kutsal yapı."
+        "definition": ""
       },
       {
         "concept": "Firavun",
-        "definition": "Kur'an'da adı geçen ve Hz. Musa döneminde Mısır'da hüküm sürerek ilahlık taslayan zalim kraldır."
+        "definition": ""
       },
       {
         "concept": "Sabır",
-        "definition": "Başımıza gelen zorluk, sıkıntı ve musibetler karşısında Allah'a sığınıp metanetle dayanma, telaş etmeden doğru davranışı sürdürme erdemidir."
+        "definition": ""
       },
       {
         "concept": "Medyen",
-        "definition": "Hz. Musa’nın çobanlık yaptığı şehir."
+        "definition": ""
       },
       {
         "concept": "Hz. Yahya",
-        "definition": "Hz. Meryem’in akrabası olan peygamber."
+        "definition": ""
       }
     ],
     "isPublished": true
@@ -285,7 +285,7 @@
       },
       {
         "term": "Şirk",
-        "definition": "Yüce Allah'ın birliğine inanmayıp O'na başka varlıkları ortak koşmak ve O'nun dışında ilahlar edinmek anlamına gelir."
+        "definition": "Allah’a ortak koşmak."
       },
       {
         "term": "Mucize",
@@ -297,11 +297,11 @@
       },
       {
         "term": "Firavun",
-        "definition": "Kur'an'da adı geçen ve Hz. Musa döneminde Mısır'da hüküm sürerek ilahlık taslayan zalim kraldır."
+        "definition": "Hz. Musa dönemindeki zalim kral."
       },
       {
         "term": "Sabır",
-        "definition": "Başımıza gelen zorluk, sıkıntı ve musibetler karşısında Allah'a sığınıp metanetle dayanma, telaş etmeden doğru davranışı sürdürme erdemidir."
+        "definition": "Zorluklara karşı direnç göstermek."
       },
       {
         "term": "Medyen",
@@ -377,7 +377,7 @@
       },
       {
         "concept": "Şirk",
-        "definition": "Yüce Allah'ın birliğine inanmayıp O'na başka varlıkları ortak koşmak ve O'nun dışında ilahlar edinmek anlamına gelir."
+        "definition": "Allah’a ortak koşmak."
       },
       {
         "concept": "Mucize",
@@ -389,11 +389,11 @@
       },
       {
         "concept": "Firavun",
-        "definition": "Kur'an'da adı geçen ve Hz. Musa döneminde Mısır'da hüküm sürerek ilahlık taslayan zalim kraldır."
+        "definition": "Hz. Musa dönemindeki zalim kral."
       },
       {
         "concept": "Sabır",
-        "definition": "Başımıza gelen zorluk, sıkıntı ve musibetler karşısında Allah'a sığınıp metanetle dayanma, telaş etmeden doğru davranışı sürdürme erdemidir."
+        "definition": "Zorluklara karşı direnç göstermek."
       },
       {
         "concept": "Medyen",

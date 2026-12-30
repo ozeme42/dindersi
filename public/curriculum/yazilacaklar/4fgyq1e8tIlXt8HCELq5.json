@@ -20,7 +20,7 @@
   "conceptDefinitions": [
     {
       "concept": "Bereket",
-      "definition": "Bir şeyde bulunan bolluk, hayır, feyiz ve sürekli artış anlamına gelir; bereketlenen işlerde verim ve hayır çoğalır."
+      "definition": "Bolluk, feyiz ve artış demektir."
     },
     {
       "concept": "Kelimeişehadet",
@@ -32,7 +32,7 @@
     },
     {
       "concept": "Rahmet",
-      "definition": "Yüce Allah'ın kullarına gösterdiği merhamet, sevgi ve bağışlama anlamına gelen rahmet, Allah'ın en güzel sıfatlarındandır."
+      "definition": "Allah'ın merhameti ve acımasıdır."
     },
     {
       "concept": "Tahiyyat",
@@ -40,7 +40,7 @@
     },
     {
       "concept": "Ashab",
-      "definition": "Peygamberimizi iman ederek gören ve onunla sohbet eden Müslümanlara sahabe (ashab) denir."
+      "definition": "Peygamberimizin arkadaşlarıdır."
     },
     {
       "concept": "Dua",
@@ -62,5 +62,5 @@
     "Tahiyyat namazlarda otururken okunur.",
     "Bütün güzellikler ve iyilikler Allah içindir."
   ],
-  "updatedAt": "2026-12-27T20:21:27.914Z"
+  "updatedAt": "2026-12-23T17:29:16.426Z"
 }

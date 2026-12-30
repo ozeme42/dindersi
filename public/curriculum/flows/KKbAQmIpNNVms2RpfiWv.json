@@ -24,35 +24,35 @@
     "items": [
       {
         "concept": "İtidal",
-        "definition": "İnsanın duygu, düşünce ve davranışlarında aşırılıktan uzak, dengeli ve ölçülü bir hayat sürmesidir."
+        "definition": ""
       },
       {
         "concept": "Mahremiyet",
-        "definition": "Kişinin kendine ve ailesine ait özel hayat alanının gizliliği ve dokunulmazlığıdır."
+        "definition": ""
       },
       {
         "concept": "Setr-i Avret",
-        "definition": "Dinen örtülmesi emredilen vücut bölgelerinin başkalarının bakışlarından usulüne uygun şekilde gizlenmesidir."
+        "definition": ""
       },
       {
         "concept": "İstizân",
-        "definition": "Bir kimsenin evine veya özel mülküne girmeden önce haber vermek ve izin istemektir."
+        "definition": ""
       },
       {
         "concept": "Hayâ",
-        "definition": "İnsanın çirkin ve ayıp davranışlardan kaçınmasını, Yüce Allah'tan ve insanlardan utanmasını sağlayan ahlaki duygudur."
+        "definition": ""
       },
       {
         "concept": "Tecessüs",
-        "definition": "İnsanların gizli hallerini, kusurlarını ve özel hayatlarını merak edip araştırmak olup dinimizce yasaklanmıştır."
+        "definition": ""
       },
       {
         "concept": "Gadd-ı Basar",
-        "definition": "Harama ve bakılması yasaklanan mahrem yerlere karşı gözü çevirmek ve bakışları sakınmaktır."
+        "definition": ""
       },
       {
         "concept": "İffet",
-        "definition": "Bedenî ve ruhi arzuları dinin sınırları içinde tutarak haramdan ve aşırılıktan korunma erdemidir."
+        "definition": ""
       }
     ],
     "isPublished": true
@@ -419,7 +419,7 @@
       },
       {
         "name": "İlahi İsimler",
-        "badge": "Esmayıhüsna",
+        "badge": "Esma-i Hüsna",
         "color": "indigo",
         "items": [
           "Hafiz",

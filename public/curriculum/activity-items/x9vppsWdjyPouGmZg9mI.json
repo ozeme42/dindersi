@@ -11,6 +11,83 @@
     "createdAt": "2026-12-27T11:56:03.360Z"
   },
   {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_c_2",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "concept",
+    "content": {
+      "text": "İktisat"
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_c_3",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "concept",
+    "content": {
+      "text": "İsraf"
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_c_4",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "concept",
+    "content": {
+      "text": "Cimrilik"
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_c_5",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "concept",
+    "content": {
+      "text": "Kanaat"
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_c_6",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "concept",
+    "content": {
+      "text": "Şükür"
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_c_7",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "concept",
+    "content": {
+      "text": "Emanet"
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
+    "id": "tdb6_x9vppsWdjyPouGmZg9mI_c_8",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "KKbAQmIpNNVms2RpfiWv",
+    "topicId": "x9vppsWdjyPouGmZg9mI",
+    "type": "concept",
+    "content": {
+      "text": "Nimet"
+    },
+    "createdAt": "2026-12-27T11:56:03.360Z"
+  },
+  {
     "id": "tdb6_x9vppsWdjyPouGmZg9mI_d_1",
     "courseId": "jBx7iE5eK5eFQRvCU008",
     "unitId": "KKbAQmIpNNVms2RpfiWv",
@@ -19,17 +96,6 @@
     "content": {
       "term": "Tasarruf",
       "definition": "Sahip olunan imkânları gereksiz yere harcamayıp dikkatli ve yerinde kullanma bilincidir."
-    },
-    "createdAt": "2026-12-27T11:56:03.360Z"
-  },
-  {
-    "id": "tdb6_x9vppsWdjyPouGmZg9mI_c_2",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "KKbAQmIpNNVms2RpfiWv",
-    "topicId": "x9vppsWdjyPouGmZg9mI",
-    "type": "concept",
-    "content": {
-      "text": "İktisat"
     },
     "createdAt": "2026-12-27T11:56:03.360Z"
   },
@@ -46,17 +112,6 @@
     "createdAt": "2026-12-27T11:56:03.360Z"
   },
   {
-    "id": "tdb6_x9vppsWdjyPouGmZg9mI_c_3",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "KKbAQmIpNNVms2RpfiWv",
-    "topicId": "x9vppsWdjyPouGmZg9mI",
-    "type": "concept",
-    "content": {
-      "text": "İsraf"
-    },
-    "createdAt": "2026-12-27T11:56:03.360Z"
-  },
-  {
     "id": "tdb6_x9vppsWdjyPouGmZg9mI_d_3",
     "courseId": "jBx7iE5eK5eFQRvCU008",
     "unitId": "KKbAQmIpNNVms2RpfiWv",
@@ -65,17 +120,6 @@
     "content": {
       "term": "İsraf",
       "definition": "Malı, parayı veya zamanı meşru olmayan yerlere ölçüsüzce saçıp savurmaktır."
-    },
-    "createdAt": "2026-12-27T11:56:03.360Z"
-  },
-  {
-    "id": "tdb6_x9vppsWdjyPouGmZg9mI_c_4",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "KKbAQmIpNNVms2RpfiWv",
-    "topicId": "x9vppsWdjyPouGmZg9mI",
-    "type": "concept",
-    "content": {
-      "text": "Cimrilik"
     },
     "createdAt": "2026-12-27T11:56:03.360Z"
   },
@@ -92,17 +136,6 @@
     "createdAt": "2026-12-27T11:56:03.360Z"
   },
   {
-    "id": "tdb6_x9vppsWdjyPouGmZg9mI_c_5",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "KKbAQmIpNNVms2RpfiWv",
-    "topicId": "x9vppsWdjyPouGmZg9mI",
-    "type": "concept",
-    "content": {
-      "text": "Kanaat"
-    },
-    "createdAt": "2026-12-27T11:56:03.360Z"
-  },
-  {
     "id": "tdb6_x9vppsWdjyPouGmZg9mI_d_5",
     "courseId": "jBx7iE5eK5eFQRvCU008",
     "unitId": "KKbAQmIpNNVms2RpfiWv",
@@ -111,17 +144,6 @@
     "content": {
       "term": "Kanaat",
       "definition": "Kişinin elindeki rızka razı olması ve açgözlülükten sakınarak kıymetini bilmesidir."
-    },
-    "createdAt": "2026-12-27T11:56:03.360Z"
-  },
-  {
-    "id": "tdb6_x9vppsWdjyPouGmZg9mI_c_6",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "KKbAQmIpNNVms2RpfiWv",
-    "topicId": "x9vppsWdjyPouGmZg9mI",
-    "type": "concept",
-    "content": {
-      "text": "Şükür"
     },
     "createdAt": "2026-12-27T11:56:03.360Z"
   },
@@ -138,17 +160,6 @@
     "createdAt": "2026-12-27T11:56:03.360Z"
   },
   {
-    "id": "tdb6_x9vppsWdjyPouGmZg9mI_c_7",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "KKbAQmIpNNVms2RpfiWv",
-    "topicId": "x9vppsWdjyPouGmZg9mI",
-    "type": "concept",
-    "content": {
-      "text": "Emanet"
-    },
-    "createdAt": "2026-12-27T11:56:03.360Z"
-  },
-  {
     "id": "tdb6_x9vppsWdjyPouGmZg9mI_d_7",
     "courseId": "jBx7iE5eK5eFQRvCU008",
     "unitId": "KKbAQmIpNNVms2RpfiWv",
@@ -157,17 +168,6 @@
     "content": {
       "term": "Emanet",
       "definition": "Yeryüzündeki tüm nimetlerin gerçek sahibinin Yüce Allah olduğu bilincidir."
-    },
-    "createdAt": "2026-12-27T11:56:03.360Z"
-  },
-  {
-    "id": "tdb6_x9vppsWdjyPouGmZg9mI_c_8",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "KKbAQmIpNNVms2RpfiWv",
-    "topicId": "x9vppsWdjyPouGmZg9mI",
-    "type": "concept",
-    "content": {
-      "text": "Nimet"
     },
     "createdAt": "2026-12-27T11:56:03.360Z"
   },

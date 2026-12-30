@@ -23,35 +23,35 @@
     "items": [
       {
         "concept": "Kur'an",
-        "definition": "Toplamak, okumak ve bir araya getirmek anlamlarına gelirim. Vahiy yoluyla gönderildim ve okunmam ibadettir."
+        "definition": ""
       },
       {
         "concept": "Ayet",
-        "definition": "Kur'an surelerini oluşturan harf, kelime veya cümlelerden oluşurum. Küçük yuvarlak işaretlerle ayrılır."
+        "definition": ""
       },
       {
         "concept": "Sure",
-        "definition": "Ayetlerden oluşan Kur'an bölümlerinden biri. Besmele ile ayrılır. Fatiha ilk, Nas ise sonuncusudur."
+        "definition": ""
       },
       {
         "concept": "Cüz",
-        "definition": "Kur'an'ın yirmi sayfadan oluşan bölümleri. Başlangıcında \"cüz gülleri\" bulunur."
+        "definition": ""
       },
       {
         "concept": "Mekki ayet",
-        "definition": "Hz. Peygamber Mekke'de iken inen ayetlere denir."
+        "definition": ""
       },
       {
         "concept": "Medeni ayet",
-        "definition": "Hz. Peygamber Medine'de iken inen ayetlere denir."
+        "definition": ""
       },
       {
         "concept": "Furkan",
-        "definition": "Kur'an-ı Kerim'in güzel isimlerinden biri olup doğru ile yanlışı, iyi ile kötüyü birbirinden ayıran anlamına gelir."
+        "definition": ""
       },
       {
         "concept": "Kelam",
-        "definition": "Yüce Allah'ın sözü anlamına gelen ve Kur'an-ı Kerim'i niteleyen güzel isimlerden biridir."
+        "definition": ""
       }
     ],
     "isPublished": true
@@ -306,11 +306,11 @@
       },
       {
         "term": "Furkan",
-        "definition": "Kur'an-ı Kerim'in güzel isimlerinden biri olup doğru ile yanlışı, iyi ile kötüyü birbirinden ayıran anlamına gelir."
+        "definition": "Doğru ile yanlışı ayırt eden ismi."
       },
       {
         "term": "Kelam",
-        "definition": "Yüce Allah'ın sözü anlamına gelen ve Kur'an-ı Kerim'i niteleyen güzel isimlerden biridir."
+        "definition": "Yüce Allah'ın sözü olan ismi."
       }
     ]
   },
@@ -398,11 +398,11 @@
       },
       {
         "concept": "Furkan",
-        "definition": "Kur'an-ı Kerim'in güzel isimlerinden biri olup doğru ile yanlışı, iyi ile kötüyü birbirinden ayıran anlamına gelir."
+        "definition": "Doğru ile yanlışı ayırt eden ismi."
       },
       {
         "concept": "Kelam",
-        "definition": "Yüce Allah'ın sözü anlamına gelen ve Kur'an-ı Kerim'i niteleyen güzel isimlerden biridir."
+        "definition": "Yüce Allah'ın sözü olan ismi."
       }
     ],
     "suggestedMinutes": 5,

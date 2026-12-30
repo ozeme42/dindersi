@@ -1,226 +1,226 @@
 [
   {
     "id": "177Zhvlf5MtRr7s2IZLh",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "topicId": "5leSpbBjVtIBxyaVqSZM",
-    "createdAt": "2026-12-17T14:11:59.771Z",
+    "type": "concept",
     "content": {
       "text": "Asrısaadet"
     },
-    "type": "concept",
-    "courseId": "OgnmTvY8rxVpEIP45iq4"
+    "topicId": "5leSpbBjVtIBxyaVqSZM",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "5XA9q7Q0alNAJqZpuX1G",
     "type": "definition",
     "content": {
-      "definition": "Müslümanların namaz gibi ibadetlerini topluca yaptıkları ve dinî eğitim aldıkları kutsal mekâna mescit denir.",
-      "term": "Mescid"
+      "term": "Mescid",
+      "definition": "Müslümanların ibadet ettiği yer"
     },
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "createdAt": "2026-12-17T14:11:59.771Z",
     "topicId": "5leSpbBjVtIBxyaVqSZM",
-    "unitId": "cUF2X2vchdqDFkcWMNkj"
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "5bZnpEGD9hzjuAEhrin8",
-    "topicId": "5leSpbBjVtIBxyaVqSZM",
-    "createdAt": "2026-12-17T14:11:59.771Z",
     "type": "concept",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
     "content": {
       "text": "Hicret"
-    }
+    },
+    "topicId": "5leSpbBjVtIBxyaVqSZM",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "5kdIQcwuvP2wGKJFtHas",
-    "topicId": "5leSpbBjVtIBxyaVqSZM",
     "type": "concept",
-    "createdAt": "2026-12-17T14:11:59.771Z",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Mescid"
-    }
+    },
+    "topicId": "5leSpbBjVtIBxyaVqSZM",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "6lOKL2rImefwNIq6mBob",
-    "createdAt": "2026-12-17T14:11:59.771Z",
-    "topicId": "5leSpbBjVtIBxyaVqSZM",
     "type": "sentence",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Asrısaadet dönemi, Peygamberimizin yaşadığı ve İslam'ın yayıldığı mutlu dönemdir."
     },
-    "unitId": "cUF2X2vchdqDFkcWMNkj"
+    "topicId": "5leSpbBjVtIBxyaVqSZM",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "70c3mu4YfcJvHuZwUvKz",
-    "createdAt": "2026-12-17T14:11:59.771Z",
+    "type": "definition",
     "content": {
       "term": "Sahabe",
-      "definition": "Peygamberimiz Hz. Muhammed'i iman ederek gören, onun söz ve davranışlarına şahit olan Müslümanlara sahabe denir."
+      "definition": "Peygamberimizin arkadaşları"
     },
     "topicId": "5leSpbBjVtIBxyaVqSZM",
-    "type": "definition",
     "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4"
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "DbzgDrAjtzlWuUP4M4Sw",
-    "topicId": "5leSpbBjVtIBxyaVqSZM",
-    "createdAt": "2026-12-17T14:11:59.771Z",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "type": "concept",
     "content": {
       "text": "Yetim"
     },
-    "type": "concept"
+    "topicId": "5leSpbBjVtIBxyaVqSZM",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "EgHFcz5RS0WqojmKFaeD",
+    "type": "concept",
     "content": {
       "text": "Salavat"
     },
-    "type": "concept",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "topicId": "5leSpbBjVtIBxyaVqSZM",
-    "createdAt": "2026-12-17T14:11:59.771Z",
-    "unitId": "cUF2X2vchdqDFkcWMNkj"
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "FhBEYPKACmhVgAR08Buf",
+    "type": "sentence",
     "content": {
       "text": "Çocuklar, Peygamberimizin öğretilerini uygulayarak güzel ahlak sahibi olmaya çalışırlardı."
     },
+    "topicId": "5leSpbBjVtIBxyaVqSZM",
     "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "type": "sentence",
-    "createdAt": "2026-12-17T14:11:59.771Z",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "topicId": "5leSpbBjVtIBxyaVqSZM"
+    "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "GXgAA0pemzlptc7kbT9A",
     "type": "sentence",
-    "createdAt": "2026-12-17T14:11:59.771Z",
-    "topicId": "5leSpbBjVtIBxyaVqSZM",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
     "content": {
       "text": "Müslümanlar, yetim ve ihtiyaç sahiplerine yardım etmenin önemini vurgularlar."
     },
-    "courseId": "OgnmTvY8rxVpEIP45iq4"
+    "topicId": "5leSpbBjVtIBxyaVqSZM",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "GzPyv3czwHSwd4dKUIjk",
-    "createdAt": "2026-12-17T14:11:59.771Z",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "topicId": "5leSpbBjVtIBxyaVqSZM",
+    "type": "sentence",
     "content": {
       "text": "Hz. Beşir ve Hz. Cafer'in çocukları, Peygamberimizin yetimlere olan ilgisine örnektir."
     },
-    "type": "sentence"
+    "topicId": "5leSpbBjVtIBxyaVqSZM",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "H24FPVGJ6xPJhZSNwxdo",
+    "type": "sentence",
     "content": {
       "text": "Sahabiler Peygamberimizi örnek alırdı."
     },
+    "topicId": "5leSpbBjVtIBxyaVqSZM",
     "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "createdAt": "2026-12-17T14:11:59.771Z",
-    "type": "sentence",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "topicId": "5leSpbBjVtIBxyaVqSZM"
+    "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "HOF8OPxqIZrhKOZ8Zc7X",
     "type": "sentence",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Hz. Üsame, Peygamberimizin kendisini ve Hz. Hasan'ı kucağına alıp dua ettiğini anlatmıştır."
     },
-    "createdAt": "2026-12-17T14:11:59.771Z",
     "topicId": "5leSpbBjVtIBxyaVqSZM",
-    "unitId": "cUF2X2vchdqDFkcWMNkj"
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "IOTUApTrn1L2ryMvuWcY",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "type": "definition",
     "content": {
       "term": "Salavat",
       "definition": "Hz. Muhammed'e duyulan sevgi ve saygıyı ifade etmek, ona rahmet ve selam dilemek amacıyla söylenen dualı sözler."
     },
-    "createdAt": "2026-12-17T14:11:59.771Z",
     "topicId": "5leSpbBjVtIBxyaVqSZM",
-    "unitId": "cUF2X2vchdqDFkcWMNkj"
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "KKYanPPcsy2MWuRIfiJk",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "sentence",
     "content": {
       "text": "Sahabiler, Peygamberimizin davranışlarını örnek alarak yetimlere yardım ederlerdi."
     },
-    "createdAt": "2026-12-17T14:11:59.771Z",
     "topicId": "5leSpbBjVtIBxyaVqSZM",
-    "type": "sentence",
-    "unitId": "cUF2X2vchdqDFkcWMNkj"
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "MG1ZQJSnPrd8la5swqDm",
+    "type": "sentence",
     "content": {
       "text": "Asrısaadet dönemi, İslam'ın en güzel yaşandığı dönemdi."
     },
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "topicId": "5leSpbBjVtIBxyaVqSZM",
-    "type": "sentence",
-    "createdAt": "2026-12-17T14:11:59.771Z",
-    "unitId": "cUF2X2vchdqDFkcWMNkj"
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "Nos4aTzSveLLgBGefg7h",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "sentence",
     "content": {
       "text": "Peygamberimizi sevdiğimizi ifade etmek için salavat getiririz."
     },
     "topicId": "5leSpbBjVtIBxyaVqSZM",
     "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "type": "sentence",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "QfVTbZ0EaUv1gfQ5zM1x",
+    "type": "sentence",
     "content": {
       "text": "Peygamberimiz çocuklara çok değer verir ve onlara sevgisini gösterirdi."
     },
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "createdAt": "2026-12-17T14:11:59.771Z",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "topicId": "5leSpbBjVtIBxyaVqSZM",
-    "type": "sentence"
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "Rf7M6sz67OFcPC95AwhG",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
     "type": "sentence",
-    "topicId": "5leSpbBjVtIBxyaVqSZM",
-    "createdAt": "2026-12-17T14:11:59.771Z",
     "content": {
       "text": "Peygamberimiz, çocuk sahabilerle yakından ilgilenir, onlara şefkat ve merhamet gösterirdi."
     },
-    "courseId": "OgnmTvY8rxVpEIP45iq4"
+    "topicId": "5leSpbBjVtIBxyaVqSZM",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "Vwtv37OkhsSpOUFfFGYv",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "topicId": "5leSpbBjVtIBxyaVqSZM",
     "type": "sentence",
-    "createdAt": "2026-12-17T14:11:59.771Z",
     "content": {
       "text": "Hz. Ümame'nin velayeti için Hz. Cafer, Hz. Ali ve Hz. Zeyd istekli olmuştur."
     },
-    "courseId": "OgnmTvY8rxVpEIP45iq4"
+    "topicId": "5leSpbBjVtIBxyaVqSZM",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "XoTcOaDC2wmOqd4NMZz6",
@@ -228,146 +228,146 @@
     "content": {
       "text": "Velayet"
     },
+    "topicId": "5leSpbBjVtIBxyaVqSZM",
     "unitId": "cUF2X2vchdqDFkcWMNkj",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "topicId": "5leSpbBjVtIBxyaVqSZM",
     "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "YpYMEp3586ihIn0eig9U",
-    "createdAt": "2026-12-17T14:11:59.771Z",
+    "type": "definition",
     "content": {
-      "definition": "Çocuğun bakımı, eğitimi ve haklarının korunması konusunda üstlenilen yasal sorumluluğa velayet denir.",
-      "term": "Velayet"
+      "term": "Velayet",
+      "definition": "Bir çocuğun bakımını ve eğitimini üstlenme sorumluluğu"
     },
     "topicId": "5leSpbBjVtIBxyaVqSZM",
     "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "type": "definition",
-    "courseId": "OgnmTvY8rxVpEIP45iq4"
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "avfmU2iyPmGAYUsXlq5F",
     "type": "definition",
     "content": {
-      "definition": "Babalık şefkatinden ve desteğinden erken yaşta mahrum kalmış çocuk.",
-      "term": "Yetim"
+      "term": "Yetim",
+      "definition": "Babalık şefkatinden ve desteğinden erken yaşta mahrum kalmış çocuk."
     },
+    "topicId": "5leSpbBjVtIBxyaVqSZM",
     "unitId": "cUF2X2vchdqDFkcWMNkj",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "topicId": "5leSpbBjVtIBxyaVqSZM",
     "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "bfYUEZsqFteuEuY1E83V",
-    "topicId": "5leSpbBjVtIBxyaVqSZM",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "type": "sentence",
     "content": {
       "text": "Çocuklar Peygamberimizin etrafında olmaktan mutluluk duyarlardı."
     },
+    "topicId": "5leSpbBjVtIBxyaVqSZM",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "fXevKCAl0cEbR5PmNgPF",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
     "type": "definition",
-    "topicId": "5leSpbBjVtIBxyaVqSZM",
-    "createdAt": "2026-12-17T14:11:59.771Z",
     "content": {
-      "definition": "Peygamberimizin ve Mekkeli Müslümanların 622 yılında Mekke'den Medine'ye göç etmesine hicret denir.",
-      "term": "Hicret"
+      "term": "Hicret",
+      "definition": "Peygamberimizin Mekke'den Medine'ye göç etmesi"
     },
-    "courseId": "OgnmTvY8rxVpEIP45iq4"
+    "topicId": "5leSpbBjVtIBxyaVqSZM",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "gjuloCORpFf70qUiEVJ5",
-    "topicId": "5leSpbBjVtIBxyaVqSZM",
-    "createdAt": "2026-12-17T14:11:59.771Z",
     "type": "definition",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
     "content": {
-      "definition": "Allah yolunda ve din uğrunda savaşırken hayatını kaybeden kimseye şehit denir.",
-      "term": "Şehit"
+      "term": "Şehit",
+      "definition": "Allah yolunda savaşırken ölen kimse"
     },
-    "courseId": "OgnmTvY8rxVpEIP45iq4"
+    "topicId": "5leSpbBjVtIBxyaVqSZM",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "hMwnmtbBFRZwqc8dO470",
-    "createdAt": "2026-12-17T14:11:59.771Z",
-    "topicId": "5leSpbBjVtIBxyaVqSZM",
     "type": "concept",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Şehit"
-    }
+    },
+    "topicId": "5leSpbBjVtIBxyaVqSZM",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "oGtzvTuGOEq0ta1QhAza",
     "type": "sentence",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "topicId": "5leSpbBjVtIBxyaVqSZM",
     "content": {
       "text": "Peygamberimiz, teyzesinin yanında olması için Hz. Ümame'nin velayetini Hz. Cafer'e vermiştir."
     },
+    "topicId": "5leSpbBjVtIBxyaVqSZM",
     "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "tfVN9xTmFox6PvQuKf9h",
+    "type": "sentence",
     "content": {
       "text": "Peygamberimiz yetimlere ve ihtiyaç sahiplerine yardım ederdi."
     },
+    "topicId": "5leSpbBjVtIBxyaVqSZM",
     "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "type": "sentence",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "createdAt": "2026-12-17T14:11:59.771Z",
-    "topicId": "5leSpbBjVtIBxyaVqSZM"
+    "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "ugnwtNQvyhseS19oadX4",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "sentence",
     "content": {
       "text": "Peygamberimiz çocuklara çok değer verir ve onları severdi."
     },
     "topicId": "5leSpbBjVtIBxyaVqSZM",
     "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "type": "sentence",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "wmhlbR1PYEJKDGKKrYBi",
+    "type": "definition",
     "content": {
       "term": "Asrısaadet",
       "definition": "Hz. Muhammed'in peygamberlik görevini yürüttüğü, Kur'an'ın indirildiği ve İslam'ın en güzel şekilde yaşandığı mutluluk devri."
     },
-    "createdAt": "2026-12-17T14:11:59.771Z",
+    "topicId": "5leSpbBjVtIBxyaVqSZM",
     "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "type": "definition",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "topicId": "5leSpbBjVtIBxyaVqSZM"
+    "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "ymvz9QBJetx6ZrZshgbJ",
-    "topicId": "5leSpbBjVtIBxyaVqSZM",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "createdAt": "2026-12-17T14:11:59.771Z",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "concept",
     "content": {
       "text": "Sahabe"
     },
-    "type": "concept"
+    "topicId": "5leSpbBjVtIBxyaVqSZM",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-12-17T14:11:59.771Z"
   },
   {
     "id": "yplyS6XU1o8UG1VviTo3",
-    "topicId": "5leSpbBjVtIBxyaVqSZM",
-    "createdAt": "2026-12-17T14:11:59.771Z",
     "type": "sentence",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
     "content": {
       "text": "Yetim çocuklara özellikle önem verir, onların bakımını üstlenirdi."
     },
-    "courseId": "OgnmTvY8rxVpEIP45iq4"
+    "topicId": "5leSpbBjVtIBxyaVqSZM",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-12-17T14:11:59.771Z"
   }
 ]

@@ -563,6 +563,9 @@ export function validateLessonSteps(steps: LessonStep[] | null | undefined): Les
                         push(index, step, 'warning', 'short-sentence', 'Doğru cümle çok kısa.');
                     }
                 }
+                if (!asText(step.explanation)) {
+                    push(index, step, 'info', 'missing-explanation', 'Cevap açıklaması yok.', 'Yanlış cevapta öğrenciye kısa bir açıklama gösterilir.');
+                }
                 break;
             }
 

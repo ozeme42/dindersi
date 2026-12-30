@@ -973,6 +973,9 @@ function PresentationPageContent() {
         );
     }
 
+    const currentStepType = (content as any)?.steps?.[currentStepIndex]?.type;
+    const isPdfStep = currentStepType === 'pdfSlide';
+
     return (
         <main 
             ref={mainContentRef} 
@@ -1084,7 +1087,7 @@ function PresentationPageContent() {
             />
 
             {/* ═══ ÜST TETİKLEYİCİ BÖLGE (HEADER HOVER SENSOR & DISCREET HANDLE) ═══ */}
-            {!isHeaderPinned && (
+            {!isHeaderPinned && !isPdfStep && (
                 <div 
                     onMouseEnter={() => setIsHeaderHovered(true)}
                     className="fixed top-0 left-0 right-0 h-4 z-40 group flex items-start justify-center cursor-pointer pointer-events-auto"
@@ -1095,7 +1098,7 @@ function PresentationPageContent() {
             )}
 
             {/* ══ 3D OYUN DÜNYASI: AHŞAP VE ALTIN ASMA TABELA ══ */}
-            {presentationTheme === 'game-3d' ? (
+            {!isPdfStep && (presentationTheme === 'game-3d' ? (
                 <div 
                     onMouseEnter={() => setIsHeaderHovered(true)}
                     onMouseLeave={() => setIsHeaderHovered(false)}
@@ -1548,12 +1551,12 @@ function PresentationPageContent() {
                         </button>
                     </div>
                 </header>
-            )}
+            ))}
 
             {/* ══ İÇERİK ALANI: LessonContentViewer ══ */}
             <div className={cn(
                 "flex-grow flex flex-col min-h-0 relative z-10 w-full h-full transition-all duration-300",
-                isHeaderPinned ? "pt-12 sm:pt-[52px]" : ""
+                (isHeaderPinned && !isPdfStep) ? "pt-12 sm:pt-[52px]" : ""
             )}>
                 <LessonContentViewer
                     topic={content as Topic}
@@ -1583,6 +1586,7 @@ function PresentationPageContent() {
                     presentationFont={presentationFont}
                     isAutoReadEnabled={isAutoReadEnabled}
                     slideLayoutMode={slideLayoutMode}
+                    autoFullscreen={true}
                 />
             </div>
 
@@ -2330,7 +2334,7 @@ function PresentationPageContent() {
             </AnimatePresence>
 
             {/* ══ KÖŞE MİNİ SAYAÇ ROZETİ (Sayaç çalışırken modal kapatılırsa) ══ */}
-            {isTimerRunning && !isTimerOpen && (
+            {isTimerRunning && !isTimerOpen && !isPdfStep && (
                 <motion.div 
                     initial={{ scale: 0, opacity: 0 }}
                     animate={{ scale: 1, opacity: 1 }}

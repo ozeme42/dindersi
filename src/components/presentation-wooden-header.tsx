@@ -193,6 +193,7 @@ export function PresentationWoodenHeader({
 
                     {/* 3. Tam Ekran Butonu */}
                     <button
+                        data-fullscreen-skip="true"
                         onClick={onToggleFullscreen}
                         className="w-8 h-8 md:w-8.5 md:h-8.5 rounded-xl border-2 border-amber-300 border-b-[3px] border-b-amber-800 flex items-center justify-center text-amber-950 shadow-md active:border-b-0 active:translate-y-0.5 transition-all cursor-pointer hover:brightness-110"
                         style={{

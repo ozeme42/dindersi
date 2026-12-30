@@ -1,151 +1,151 @@
 [
   {
     "id": "7fM9mnbyzObIyWI9dAgG",
-    "unitId": "wx5TmyUaOQKFjxozKlTV",
     "type": "definition",
-    "topicId": "tfdq4MGadvyLdgT27HsE",
-    "createdAt": "2026-12-12T15:42:43.671Z",
     "content": {
       "term": "Mukim",
       "definition": "Dinî açıdan yolcu veya seferî durumda olmayan, ikamet ettiği yerde bulunan yerleşik kimse."
     },
-    "courseId": "134DwgMfh8VYogm3gDyh"
-  },
-  {
-    "id": "84apLEqSENtz3WI2Iooa",
     "topicId": "tfdq4MGadvyLdgT27HsE",
     "unitId": "wx5TmyUaOQKFjxozKlTV",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:42:43.671Z"
+  },
+  {
+    "id": "84apLEqSENtz3WI2Iooa",
     "type": "concept",
-    "createdAt": "2026-12-12T15:42:43.671Z",
     "content": {
       "text": "Fedakârlık"
-    }
+    },
+    "topicId": "tfdq4MGadvyLdgT27HsE",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "AphAMLIjVFNX3iRart7k",
     "type": "sentence",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Alevi geleneğinde kurban kesimine tığlama denir."
     },
+    "topicId": "tfdq4MGadvyLdgT27HsE",
     "unitId": "wx5TmyUaOQKFjxozKlTV",
-    "createdAt": "2026-12-12T15:42:43.671Z",
-    "topicId": "tfdq4MGadvyLdgT27HsE"
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "AyxPTMmSJwYC5rRKFOKy",
+    "type": "concept",
     "content": {
       "text": "Hz. İsmail"
     },
+    "topicId": "tfdq4MGadvyLdgT27HsE",
     "unitId": "wx5TmyUaOQKFjxozKlTV",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "concept",
-    "topicId": "tfdq4MGadvyLdgT27HsE",
     "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "CQxjPhUjglUEywCIT8I1",
+    "type": "concept",
     "content": {
       "text": "Hicret"
     },
-    "createdAt": "2026-12-12T15:42:43.671Z",
+    "topicId": "tfdq4MGadvyLdgT27HsE",
     "unitId": "wx5TmyUaOQKFjxozKlTV",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "concept",
-    "topicId": "tfdq4MGadvyLdgT27HsE"
+    "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "CqA4sYji3azP3iz00rKt",
-    "content": {
-      "definition": "Alevi-Bektaşi geleneğinde kurban kesilmeden önce hayvana tuz ve su verilip dualar ve ayetler eşliğinde gerçekleştirilen kesim ritüeli.",
-      "term": "Kurban Tığlama"
-    },
     "type": "definition",
-    "unitId": "wx5TmyUaOQKFjxozKlTV",
-    "createdAt": "2026-12-12T15:42:43.671Z",
+    "content": {
+      "term": "Kurban Tığlama",
+      "definition": "Alevi-Bektaşi geleneğinde kurban kesilmeden önce hayvana tuz ve su verilip dualar ve ayetler eşliğinde gerçekleştirilen kesim ritüeli."
+    },
     "topicId": "tfdq4MGadvyLdgT27HsE",
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "ETn0T02uTwLoglVJdvrt",
-    "createdAt": "2026-12-12T15:42:43.671Z",
+    "type": "concept",
     "content": {
       "text": "Kurban Tığlama"
     },
+    "topicId": "tfdq4MGadvyLdgT27HsE",
     "unitId": "wx5TmyUaOQKFjxozKlTV",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "concept",
-    "topicId": "tfdq4MGadvyLdgT27HsE"
+    "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "FhtrCrb6aQglVObGpuZ4",
     "type": "sentence",
-    "createdAt": "2026-12-12T15:42:43.671Z",
-    "topicId": "tfdq4MGadvyLdgT27HsE",
-    "unitId": "wx5TmyUaOQKFjxozKlTV",
     "content": {
       "text": "Kurban mal ile yapılan vacip ibadettir."
     },
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "topicId": "tfdq4MGadvyLdgT27HsE",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "IK1gjN2pNpeO16YBMKb7",
     "type": "definition",
-    "topicId": "tfdq4MGadvyLdgT27HsE",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "wx5TmyUaOQKFjxozKlTV",
-    "createdAt": "2026-12-12T15:42:43.671Z",
     "content": {
-      "definition": "Allah'a karşı gelmekten sakınma, O'nun emir ve yasaklarına karşı sorumluluk bilinci taşıma ve O'na gönülden bağlı olma durumu.",
-      "term": "Takva"
-    }
+      "term": "Takva",
+      "definition": "Allah'a karşı gelmekten sakınma, O'nun emir ve yasaklarına karşı sorumluluk bilinci taşıma ve O'na gönülden bağlı olma durumu."
+    },
+    "topicId": "tfdq4MGadvyLdgT27HsE",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "K83WYwWmfqp6E42GPYZN",
     "type": "concept",
-    "createdAt": "2026-12-12T15:42:43.671Z",
     "content": {
       "text": "Mukim"
     },
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "tfdq4MGadvyLdgT27HsE",
-    "unitId": "wx5TmyUaOQKFjxozKlTV"
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "UIS32cW8vawFcFgacrCM",
     "type": "definition",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "wx5TmyUaOQKFjxozKlTV",
-    "topicId": "tfdq4MGadvyLdgT27HsE",
     "content": {
-      "definition": "Kulun hiçbir şüphe ve itiraz duymadan Yüce Yaratıcı'nın emir ve iradesine gönülden boyun eğmesi hali.",
-      "term": "Teslimiyet"
+      "term": "Teslimiyet",
+      "definition": "Kulun hiçbir şüphe ve itiraz duymadan Yüce Yaratıcı'nın emir ve iradesine gönülden boyun eğmesi hali."
     },
+    "topicId": "tfdq4MGadvyLdgT27HsE",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "XYkwxJjoxir8ICtkyCoP",
-    "topicId": "tfdq4MGadvyLdgT27HsE",
-    "unitId": "wx5TmyUaOQKFjxozKlTV",
-    "createdAt": "2026-12-12T15:42:43.671Z",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "definition",
     "content": {
       "term": "Zilhicce",
       "definition": "Hac ibadetinin yerine getirildiği ve Kurban Bayramı'nın ilk üç gününü de barındıran hicri ay."
-    }
+    },
+    "topicId": "tfdq4MGadvyLdgT27HsE",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "YQZWlzClIWQk9aZeGAmZ",
+    "type": "sentence",
     "content": {
       "text": "Büyükbaş hayvanlara yedi kişiye kadar ortak olunabilir."
     },
-    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "tfdq4MGadvyLdgT27HsE",
     "unitId": "wx5TmyUaOQKFjxozKlTV",
-    "createdAt": "2026-12-12T15:42:43.671Z",
-    "type": "sentence",
-    "topicId": "tfdq4MGadvyLdgT27HsE"
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "Yw7L55Y0TcrO1ID8QKLJ",
@@ -154,201 +154,201 @@
       "term": "Fedakârlık",
       "definition": "Sevilen yüce bir gaye uğruna kişinin kendi menfaatinden, sevdiklerinden veya malından vazgeçebilme erdemi."
     },
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T15:42:43.671Z",
     "topicId": "tfdq4MGadvyLdgT27HsE",
-    "unitId": "wx5TmyUaOQKFjxozKlTV"
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "aWwTBmcMYvC3daIRzWP4",
+    "type": "concept",
     "content": {
       "text": "Vacip"
     },
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "tfdq4MGadvyLdgT27HsE",
-    "type": "concept",
-    "createdAt": "2026-12-12T15:42:43.671Z",
-    "unitId": "wx5TmyUaOQKFjxozKlTV"
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "cfoGmJbXHdvESZQr9OjE",
-    "topicId": "tfdq4MGadvyLdgT27HsE",
     "type": "sentence",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "wx5TmyUaOQKFjxozKlTV",
-    "createdAt": "2026-12-12T15:42:43.671Z",
     "content": {
       "text": "Küçükbaş hayvanlar sadece bir kişi için kesilir."
-    }
+    },
+    "topicId": "tfdq4MGadvyLdgT27HsE",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "gFGlbMdnSauuJEjDIO3I",
     "type": "definition",
+    "content": {
+      "term": "Vacip",
+      "definition": "Farz kadar kesin olmamakla birlikte yapılması dinen kuvvetle istenen ameller; kurban ibadetinin dinî hükmü."
+    },
     "topicId": "tfdq4MGadvyLdgT27HsE",
-    "createdAt": "2026-12-12T15:42:43.671Z",
     "unitId": "wx5TmyUaOQKFjxozKlTV",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "content": {
-      "definition": "Farz kadar kesin olmamakla birlikte yapılması dinen kuvvetle istenen ameller; kurban ibadetinin dinî hükmü.",
-      "term": "Vacip"
-    }
+    "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "hKnuOhIxOwFJeORD5N6V",
+    "type": "sentence",
     "content": {
       "text": "Kurban bayramın ilk üç gününde kesilir."
     },
+    "topicId": "tfdq4MGadvyLdgT27HsE",
     "unitId": "wx5TmyUaOQKFjxozKlTV",
-    "type": "sentence",
-    "createdAt": "2026-12-12T15:42:43.671Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "topicId": "tfdq4MGadvyLdgT27HsE"
+    "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "ii0G2kH63ek06eDN00YE",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "content": {
-      "definition": "Babasının Allah'tan aldığı emre tam bir itaat ve teslimiyet göstererek 'Babacığım, sana emrolunanı yap' yanıtını veren ve sabredenlerden olduğunu kanıtlayan peygamber.",
-      "term": "Hz. İsmail"
-    },
-    "unitId": "wx5TmyUaOQKFjxozKlTV",
     "type": "definition",
+    "content": {
+      "term": "Hz. İsmail",
+      "definition": "Babasının Allah'tan aldığı emre tam bir itaat ve teslimiyet göstererek 'Babacığım, sana emrolunanı yap' yanıtını veren ve sabredenlerden olduğunu kanıtlayan peygamber."
+    },
     "topicId": "tfdq4MGadvyLdgT27HsE",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "kes8Y6cxyI8ENImaaJCY",
     "type": "concept",
-    "createdAt": "2026-12-12T15:42:43.671Z",
-    "unitId": "wx5TmyUaOQKFjxozKlTV",
     "content": {
       "text": "Teslimiyet"
     },
     "topicId": "tfdq4MGadvyLdgT27HsE",
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "n9FXNGaIQsuNIhlZJIiY",
-    "topicId": "tfdq4MGadvyLdgT27HsE",
-    "createdAt": "2026-12-12T15:42:43.671Z",
-    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "type": "definition",
     "content": {
-      "definition": "Sözlük anlamı 'kendisiyle Allah'a yakınlaşılan şey' olan; Zilhicce ayının belirli günlerinde ibadet niyetiyle usulüne uygun biçimde belirli hayvanları kesme ibadeti.",
-      "term": "Kurban"
+      "term": "Kurban",
+      "definition": "Sözlük anlamı 'kendisiyle Allah'a yakınlaşılan şey' olan; Zilhicce ayının belirli günlerinde ibadet niyetiyle usulüne uygun biçimde belirli hayvanları kesme ibadeti."
     },
+    "topicId": "tfdq4MGadvyLdgT27HsE",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "definition"
+    "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "nGB5r4ssRGcxkSqslyEq",
+    "type": "definition",
     "content": {
       "term": "Hicret",
       "definition": "Hz. Muhammed ve ilk Müslümanların Mekke'den Medine'ye yaptıkları dinî göç olayı; kurban ibadeti bu tarihi olayın ikinci yılında emredilmiştir."
     },
-    "createdAt": "2026-12-12T15:42:43.671Z",
+    "topicId": "tfdq4MGadvyLdgT27HsE",
     "unitId": "wx5TmyUaOQKFjxozKlTV",
-    "type": "definition",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "topicId": "tfdq4MGadvyLdgT27HsE"
+    "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "nqjaMaLLfC7KJ5Boihus",
-    "unitId": "wx5TmyUaOQKFjxozKlTV",
-    "topicId": "tfdq4MGadvyLdgT27HsE",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "concept",
     "content": {
       "text": "Hz. İbrahim"
     },
+    "topicId": "tfdq4MGadvyLdgT27HsE",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "opwqYIZhONRjgDxeI345",
-    "createdAt": "2026-12-12T15:42:43.671Z",
-    "unitId": "wx5TmyUaOQKFjxozKlTV",
-    "topicId": "tfdq4MGadvyLdgT27HsE",
+    "type": "sentence",
     "content": {
       "text": "Kurban toplumsal yardımlaşma ve dayanışmayı güçlendirir."
     },
-    "type": "sentence",
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "topicId": "tfdq4MGadvyLdgT27HsE",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "p0tgbdAJxRTvRLkbGTGf",
-    "createdAt": "2026-12-12T15:42:43.671Z",
     "type": "sentence",
     "content": {
       "text": "Kurban eti üçe bölünerek ihtiyaç sahipleriyle paylaşılır."
     },
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "tfdq4MGadvyLdgT27HsE",
-    "unitId": "wx5TmyUaOQKFjxozKlTV"
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "pdcfveuNe4jDqVcqQtJ2",
-    "createdAt": "2026-12-12T15:42:43.671Z",
+    "type": "sentence",
     "content": {
       "text": "Kurban kesmek Hicretin ikinci yılında emredilmiştir."
     },
-    "unitId": "wx5TmyUaOQKFjxozKlTV",
     "topicId": "tfdq4MGadvyLdgT27HsE",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "sentence"
+    "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "qEAb4IVwhpfk6cC5ZXI8",
-    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "sentence",
     "content": {
       "text": "Allah'a kurbanların etleri değil takvamız ulaşır."
     },
-    "type": "sentence",
-    "unitId": "wx5TmyUaOQKFjxozKlTV",
     "topicId": "tfdq4MGadvyLdgT27HsE",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "qRRoscYK5uG2HPv2hbZz",
+    "type": "concept",
     "content": {
       "text": "Takva"
     },
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T15:42:43.671Z",
+    "topicId": "tfdq4MGadvyLdgT27HsE",
     "unitId": "wx5TmyUaOQKFjxozKlTV",
-    "type": "concept",
-    "topicId": "tfdq4MGadvyLdgT27HsE"
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "rc7iScjwuCRgavVUubWE",
-    "topicId": "tfdq4MGadvyLdgT27HsE",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "concept",
-    "unitId": "wx5TmyUaOQKFjxozKlTV",
-    "createdAt": "2026-12-12T15:42:43.671Z",
     "content": {
       "text": "Kurban"
-    }
+    },
+    "topicId": "tfdq4MGadvyLdgT27HsE",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "vj6S8pI1Ezce6gzU21R3",
-    "topicId": "tfdq4MGadvyLdgT27HsE",
-    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "definition",
     "content": {
       "term": "Hz. İbrahim",
       "definition": "Allah'a olan sonsuz teslimiyetiyle bilinen, rüyasında aldığı ilahi emre uyarak oğlunu kurban etme imtihanını başarıyla geçen ve kurban ibadetinin temellerini atan ulu'l-azm peygamber."
     },
-    "type": "definition",
+    "topicId": "tfdq4MGadvyLdgT27HsE",
     "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T15:42:43.671Z"
   },
   {
     "id": "zRY9rrGIlIptNcQOnMNj",
+    "type": "concept",
     "content": {
       "text": "Zilhicce"
     },
-    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "tfdq4MGadvyLdgT27HsE",
     "unitId": "wx5TmyUaOQKFjxozKlTV",
-    "type": "concept",
-    "createdAt": "2026-12-12T15:42:43.671Z",
-    "topicId": "tfdq4MGadvyLdgT27HsE"
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:42:43.671Z"
   }
 ]

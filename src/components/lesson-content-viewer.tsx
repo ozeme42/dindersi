@@ -10,7 +10,7 @@ import {
     Shuffle, FolderKanban, MousePointerClick, Trophy, BrainCircuit, Video, Loader2, 
     CheckCircle, ArrowDownUp, Search, Coins, ClipboardCheck, Minus, Plus, X, History,
     Maximize2, Maximize, Minimize, AlertTriangle, FastForward, Lock, Crown, Gem, Flame, Quote,
-    PenTool, Eraser, Highlighter, Undo, Trash2, ChevronUp, ChevronDown, ChevronLeft, ChevronRight, Palette, Pencil,
+    PenTool, Eraser, Highlighter, Undo, Trash2, ChevronUp, ChevronDown, ChevronLeft, ChevronRight, EyeOff, Palette, Pencil,
     RotateCw, RotateCcw, ZoomIn, ZoomOut, Grid2X2, Grid3X3, HelpCircle, MessageSquare,
     Play, Pause, Timer, Clock, Compass, BookOpen, FileText, ExternalLink,
     Volume2, VolumeX
@@ -209,6 +209,8 @@ export function LessonContentViewer({
     const [showResumeDialog, setShowResumeDialog] = useState(false);
     const [savedStepIndex, setSavedStepIndex] = useState<number | null>(null);
     const [hideUI, setHideUI] = useState(false); // UI Gizleme State'i
+    const userDockHiddenRef = useRef(false);
+    const [isPdfSlideBarCollapsed, setIsPdfSlideBarCollapsed] = useState(true);
     const [isDockIdle, setIsDockIdle] = useState(false);
     const [isDockHovered, setIsDockHovered] = useState(false);
 
@@ -361,10 +363,14 @@ export function LessonContentViewer({
 
     const currentStep = useMemo(() => steps[currentStepIndex], [steps, currentStepIndex]);
 
+    const hasStepMedia = (Array.isArray((currentStep as any)?.images) && (currentStep as any).images.some(Boolean)) || Boolean((currentStep as any)?.imageUrl);
+    const isVisualContentStep = isTeacher && currentStep?.type === 'content' && hasStepMedia;
+
     // Görsel veya HTML Slide adımı mı?
-    const isGameSlideStep = isTeacher && ['activityLink', 'miniGame', 'anagram', 'anagramGame', 'kelimeDahasi', 'sentenceScramble', 'matching', 'conceptMatching', 'categorySort', 'processFlow', 'conceptMatrix'].includes(currentStep?.type || '');
-    const isImmersiveStep = ['visual', 'htmlSlide', 'pdfSlide'].includes(currentStep?.type || '') || isGameSlideStep;
+    const isGameSlideStep = isTeacher && ['activityLink', 'miniGame', 'anagram', 'anagramGame', 'kelimeDahasi', 'sentenceScramble', 'matching', 'conceptMatching'].includes(currentStep?.type || '');
+    const isImmersiveStep = ['visual', 'htmlSlide', 'pdfSlide'].includes(currentStep?.type || '') || isGameSlideStep || isVisualContentStep;
     const isHtmlSlideStep = currentStep?.type === 'htmlSlide';
+    const isPdfStep = currentStep?.type === 'pdfSlide';
 
     useEffect(() => {
         setIsVisualMaximized(currentStep?.type === 'visual' && !isMobile);
@@ -414,9 +420,18 @@ export function LessonContentViewer({
         }
     }, [currentStepIndex, topic, user?.uid]);
 
-    // UI Gizleme/Gösterme Efekti: Adım değişiminde görünür yap; PDF adımlarında otomatik gizle
+    // UI Gizleme/Gösterme Efekti: Kullanıcı dock'u gizlediyse sonraki sayfalarda da gizli kalsın; PDF adımlarında otomatik gizle
     useEffect(() => {
-        setHideUI(currentStep?.type === 'pdfSlide');
+        if (currentStep?.type === 'pdfSlide') {
+            setHideUI(true);
+        } else {
+            setHideUI(userDockHiddenRef.current);
+        }
+    }, [currentStepIndex, currentStep?.type]);
+
+    // PDF adımına girildiğinde slayt çubuğu tek simge (kapalı) başlar
+    useEffect(() => {
+        setIsPdfSlideBarCollapsed(true);
     }, [currentStepIndex, currentStep?.type]);
 
     const handleResume = () => {
@@ -483,7 +498,7 @@ export function LessonContentViewer({
     // --- KONTROL MANTIĞI ---
     const isActivityStep = currentStep?.type === 'activityLink';
     
-    const isFullWidthStep = isActivityStep || isHtmlSlideStep || currentStep?.type === 'pdfSlide' || (currentStep?.type === 'visual' && isVisualMaximized) || currentStep?.type === 'notebookNote' || currentStep?.type === 'categoryTable' || currentStep?.type === 'topicOutline' || (currentStep?.type as string) === 'summaryOverview' || currentStep?.type === 'hookQuestion' || currentStep?.type === 'openEndedQuestions' || currentStep?.type === 'clozeParagraph' || currentStep?.type === 'trueFalseList' || currentStep?.type === 'categorySort' || currentStep?.type === 'miniGame' || currentStep?.type === 'mcq' || currentStep?.type === 'tf' || currentStep?.type === 'fitb' || currentStep?.type === 'anagram' || currentStep?.type === 'anagramGame' || (currentStep?.type as string) === 'kelimeDahasi' || currentStep?.type === 'sentenceScramble' || currentStep?.type === 'processFlow' || currentStep?.type === 'conceptMatrix';
+    const isFullWidthStep = isActivityStep || isHtmlSlideStep || isVisualContentStep || currentStep?.type === 'pdfSlide' || (currentStep?.type === 'visual' && isVisualMaximized) || currentStep?.type === 'notebookNote' || currentStep?.type === 'categoryTable' || currentStep?.type === 'topicOutline' || (currentStep?.type as string) === 'summaryOverview' || currentStep?.type === 'hookQuestion' || currentStep?.type === 'openEndedQuestions' || currentStep?.type === 'clozeParagraph' || currentStep?.type === 'trueFalseList' || currentStep?.type === 'categorySort' || currentStep?.type === 'miniGame' || currentStep?.type === 'mcq' || currentStep?.type === 'tf' || currentStep?.type === 'fitb' || currentStep?.type === 'anagram' || currentStep?.type === 'anagramGame' || (currentStep?.type as string) === 'kelimeDahasi' || currentStep?.type === 'sentenceScramble' || currentStep?.type === 'processFlow' || currentStep?.type === 'conceptMatrix';
       
     const isStepCompleted = internalProgress.answers[currentStepIndex]?.completed;
 
@@ -992,7 +1007,11 @@ export function LessonContentViewer({
                 }
             } else if ((e.key === 'v' || e.key === 'V') && !['INPUT', 'TEXTAREA'].includes(activeEl?.tagName || '')) {
                 e.preventDefault();
-                setHideUI(prev => !prev);
+                setHideUI(prev => {
+                    const next = !prev;
+                    userDockHiddenRef.current = next;
+                    return next;
+                });
             }
         };
 
@@ -1148,7 +1167,7 @@ export function LessonContentViewer({
           (isPerfMode || animationSpeed === 'off') && "perf-mode"
       )}>
         
-        {isTeacher && <DrawingCanvas stepIndex={currentStepIndex} presentationTheme={presentationTheme} />}
+        {isTeacher && <DrawingCanvas stepIndex={currentStepIndex} presentationTheme={presentationTheme} hideHandle={isPdfStep} />}
 
         {/* ══ ÖĞRENCİ MODU ÜST BARI (ADIM ADIM İLERLEME GÖSTERGESİ - ADIM ATLAMA YOK) ══ */}
         {!isTeacher && (
@@ -1252,20 +1271,24 @@ export function LessonContentViewer({
            )}>
               <AnimatePresence mode="wait" custom={direction}>
                 {(() => {
-                    const dur = animationSpeed === 'slow' ? 0.25 : animationSpeed === 'fast' ? 0.10 : 0.15;
+                    const dur = animationSpeed === 'slow' ? 0.45 : animationSpeed === 'fast' ? 0.18 : 0.30;
                     const stepKind = currentStep?.type;
                     const isCardReveal = stepKind === 'flashcard' || stepKind === 'anagramFlashcard';
                     const isQuizZoom = stepKind === 'hookQuestion' || stepKind === 'mcq' || stepKind === 'tf' || stepKind === 'fitb';
                     const motionInitial = animationSpeed === 'off'
                         ? false
                         : isCardReveal
-                            ? { opacity: 0, scale: 0.96, y: 10 }
+                            ? { opacity: 0, scale: 0.95, y: 14 }
                             : isQuizZoom
-                                ? { opacity: 0, scale: 0.96 }
-                                : { opacity: 0, x: direction * 28 };
+                                ? { opacity: 0, scale: 0.94 }
+                                : { opacity: 0, x: direction * 44, scale: 0.988 };
                     const motionExit = animationSpeed === 'off'
                         ? undefined
-                        : { opacity: 0, transition: { duration: 0.08 } };
+                        : isCardReveal
+                            ? { opacity: 0, scale: 0.96, y: -10 }
+                            : isQuizZoom
+                                ? { opacity: 0, scale: 1.02 }
+                                : { opacity: 0, x: direction * -44, scale: 0.988 };
 
                     return (
                 <motion.div
@@ -1326,6 +1349,8 @@ export function LessonContentViewer({
                     animationSpeed={animationSpeed}
                     fontSizeScale={fontSizeScale}
                     hideUI={hideUI}
+                    isPdfSlideBarCollapsed={isPdfSlideBarCollapsed}
+                    onPdfSlideBarCollapsedChange={setIsPdfSlideBarCollapsed}
                     onNextStep={handleNext}
                     onPrevStep={handlePrev}
                     currentStepIndex={currentStepIndex}
@@ -1349,72 +1374,85 @@ export function LessonContentViewer({
         </div>
         
         {/* AÇMA TUŞU (Öğretmen modunda bar gizliyken görünür - HİÇBİR KOŞULDA KAYBOLMAZ) */}
-        {isTeacher && hideUI && (() => {
-            const isLastStep = currentStepIndex === steps.length - 1;
-            const nextDisabled = !isNextButtonEnabled || (isLastStep && isFinished);
-            const hiddenNextTone = isSketchnote
-                ? "bg-[#38bdf8] hover:bg-[#0ea5e9] text-[#0f172a] border-2 border-[#1e293b] shadow-[2px_2px_0_#1e293b]"
-                : isEditorialGold
-                    ? "bg-gradient-to-br from-[#0f5132] to-[#0f766e] text-amber-50 border border-[#c8a24a]/60 shadow-[0_6px_25px_rgba(15,81,50,0.35)]"
-                    : isLightBoard
-                        ? "bg-gradient-to-br from-indigo-600 to-purple-600 text-white border border-indigo-400/50 shadow-[0_6px_25px_rgba(99,102,241,0.3)]"
-                        : isVibrantStudio
-                            ? "bg-gradient-to-br from-fuchsia-600 to-purple-600 text-white border border-fuchsia-400/50 shadow-[0_6px_25px_rgba(217,70,239,0.35)]"
-                            : "bg-gradient-to-br from-indigo-600 to-blue-600 text-white border border-indigo-400/50 shadow-[0_6px_25px_rgba(79,70,229,0.35)]";
-
-            return (
+        {isTeacher && hideUI && (
             <>
                 <div 
-                    onClick={() => setHideUI(false)} 
+                    onClick={() => {
+                        userDockHiddenRef.current = false;
+                        setHideUI(false);
+                    }} 
                     className={cn(
                         "absolute bottom-0 left-0 right-0 h-3 cursor-pointer z-[99] pointer-events-auto transition-colors",
                         isLightBoard ? "hover:bg-indigo-500/15" : isVibrantStudio ? "hover:bg-purple-500/25" : "hover:bg-indigo-500/20"
                     )} 
                     title="Alt Menüyü Aç"
                 />
-                <div className={cn(
-                    "absolute left-1/2 -translate-x-1/2 z-[100] animate-in slide-in-from-bottom-3 fade-in pointer-events-auto select-none flex items-center gap-1.5 sm:gap-2",
-                    currentStep?.type === 'pdfSlide' ? "bottom-16 sm:bottom-20" : "bottom-1.5 sm:bottom-2"
-                )}>
+                {(!isPdfStep || isPdfSlideBarCollapsed) && (
+                <div className="absolute bottom-0 left-1/2 -translate-x-1/2 z-[100] animate-in fade-in pointer-events-auto select-none flex items-end gap-0.5">
                      <button 
                         type="button"
                         onClick={(e) => {
                              e.stopPropagation();
+                             userDockHiddenRef.current = false;
                              setHideUI(false);
                         }}
                         className={cn(
-                            "w-8 h-8 sm:w-9 sm:h-9 rounded-full flex items-center justify-center transition-all backdrop-blur-2xl cursor-pointer hover:scale-110 active:scale-95 group",
+                            "w-9 h-9 rounded-t-xl rounded-b-none flex items-center justify-center transition-all cursor-pointer hover:opacity-100 active:scale-95 group bg-transparent border-0 shadow-none opacity-55",
                             isGame3D
-                                ? "bg-[#451a03]/95 hover:bg-[#78350f] text-amber-300 shadow-[0_6px_25px_rgba(245,158,11,0.5)] border-2 border-amber-400 ring-2 ring-amber-400/30"
+                                ? "text-amber-300"
                                 : isLightBoard
-                                ? "bg-white/95 hover:bg-slate-100 text-slate-950 shadow-[0_6px_25px_rgba(99,102,241,0.25)] border-2 border-slate-300 ring-2 ring-indigo-500/20"
+                                ? "text-slate-700"
                                 : isVibrantStudio
-                                    ? "bg-[#0c0f24]/95 hover:bg-[#161a38] text-white shadow-[0_6px_30px_rgba(217,70,239,0.4)] border-2 border-purple-500/50 ring-2 ring-purple-500/30"
-                                    : "bg-slate-950/95 hover:bg-slate-900 text-white shadow-[0_6px_30px_rgba(0,0,0,0.85)] border-2 border-white/30 ring-2 ring-white/10"
+                                    ? "text-purple-200"
+                                    : "text-white"
                         )}
-                        title="Alt Menüyü Aç (V)"
+                        title="Alt Menüyü Aç"
                      >
-                        <ChevronUp className="w-4 h-4 transition-transform group-hover:-translate-y-0.5" />
+                        <ChevronUp className="w-5 h-5 transition-transform group-hover:-translate-y-0.5" />
                      </button>
-
-                     {/* Gizli modda da küçük ileri simgesi */}
                      <button
                         type="button"
                         onClick={(e) => {
                             e.stopPropagation();
                             handleContinueOrNext();
                         }}
-                        disabled={nextDisabled}
+                        disabled={!isNextButtonEnabled || (currentStepIndex === steps.length - 1 && isFinished)}
                         className={cn(
-                            "w-8 h-8 sm:w-9 sm:h-9 rounded-full flex items-center justify-center transition-all backdrop-blur-2xl cursor-pointer hover:scale-110 active:scale-95 disabled:opacity-35 disabled:cursor-not-allowed disabled:hover:scale-100 disabled:active:scale-100",
-                            hiddenNextTone
+                            "w-9 h-9 rounded-t-xl rounded-b-none flex items-center justify-center transition-all cursor-pointer hover:opacity-100 active:scale-95 disabled:opacity-20 disabled:cursor-not-allowed bg-transparent border-0 shadow-none opacity-55",
+                            isGame3D
+                                ? "text-amber-300"
+                                : isLightBoard
+                                ? "text-slate-700"
+                                : isVibrantStudio
+                                    ? "text-purple-200"
+                                    : "text-white"
                         )}
-                        title={isLastStep ? "Dersi Bitir" : "Sonraki Sayfaya Geç"}
-                        aria-label={isLastStep ? "Dersi Bitir" : "Sonraki Sayfaya Geç"}
+                        title={currentStepIndex === steps.length - 1 ? "Dersi Bitir" : "Sonraki Sayfaya Geç"}
+                        aria-label={currentStepIndex === steps.length - 1 ? "Dersi Bitir" : "Sonraki Sayfaya Geç"}
                      >
-                        <ArrowRight className="w-4 h-4 stroke-[2.5]" />
+                        <ArrowRight className="w-5 h-5 stroke-[2.5]" />
                      </button>
-
+                     {isPdfStep && (
+                          <button
+                             type="button"
+                             onClick={(e) => {
+                                 e.stopPropagation();
+                                 setIsPdfSlideBarCollapsed(prev => !prev);
+                             }}
+                             className={cn(
+                                "w-9 h-9 rounded-t-xl rounded-b-none flex items-center justify-center transition-all cursor-pointer hover:opacity-100 active:scale-95 bg-transparent border-0 shadow-none opacity-55",
+                                isGame3D
+                                    ? "text-rose-300"
+                                    : isLightBoard
+                                    ? "text-rose-600"
+                                    : "text-rose-400"
+                             )}
+                             title={isPdfSlideBarCollapsed ? "Slayt Çubuğunu Göster" : "Slayt Çubuğunu Gizle"}
+                             aria-label={isPdfSlideBarCollapsed ? "Slayt Çubuğunu Göster" : "Slayt Çubuğunu Gizle"}
+                          >
+                             <Layers className="w-5 h-5" />
+                          </button>
+                     )}
                      {showWheelButton && onOpenWheel && (
                           <button
                              type="button"
@@ -1423,23 +1461,25 @@ export function LessonContentViewer({
                                  onOpenWheel();
                              }}
                              className={cn(
-                                "h-8 sm:h-9 px-2.5 rounded-full font-black text-[10px] sm:text-[11px] flex items-center gap-1 transition-all backdrop-blur-2xl cursor-pointer hover:scale-105 active:scale-95 shadow-lg",
-                                isLightBoard
-                                    ? "bg-amber-200 hover:bg-amber-300 text-amber-950 border-2 border-amber-400 ring-2 ring-amber-400/20 shadow-amber-200/50"
+                                "h-9 px-3 rounded-t-xl rounded-b-none text-xs font-black flex items-center gap-1 transition-all cursor-pointer hover:opacity-100 active:scale-95 bg-transparent border-0 shadow-none opacity-55",
+                                isGame3D
+                                    ? "text-amber-300"
+                                    : isLightBoard
+                                    ? "text-slate-700"
                                     : isVibrantStudio
-                                        ? "bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-300 hover:from-amber-300 hover:to-yellow-300 text-slate-950 border-2 border-amber-200 shadow-[0_6px_30px_rgba(245,158,11,0.6)] ring-2 ring-amber-400/30"
-                                        : "bg-amber-400 hover:bg-amber-300 text-slate-950 border-2 border-amber-300 shadow-[0_6px_30px_rgba(245,158,11,0.6)] ring-2 ring-black/30"
+                                        ? "text-purple-200"
+                                        : "text-white"
                              )}
                              title="Öğrenci Kura Çarkı (R)"
                           >
-                             <span className="text-sm">🎡</span>
+                             <span className="text-base">🎡</span>
                              <span>Çark (R)</span>
                           </button>
                      )}
                 </div>
+                )}
             </>
-            );
-        })()}
+        )}
 
         {/* ══ 3D OYUN MODUNDA: ASIL 3D AHŞAP VE ALTIN RAF DOCK KONSOLU ══ */}
         {isGame3D ? (() => {
@@ -1459,6 +1499,7 @@ export function LessonContentViewer({
                                 type="button"
                                 onClick={(e) => {
                                     e.stopPropagation();
+                                    userDockHiddenRef.current = true;
                                     setHideUI(true);
                                 }}
                                 className="h-4.5 px-3 rounded-t-xl text-[10px] font-black border-t border-x shadow-md backdrop-blur-md transition-all flex items-center justify-center cursor-pointer bg-[#290e02] hover:bg-[#451a03] text-amber-300 border-amber-500/40 shadow-black/80"
@@ -1484,100 +1525,123 @@ export function LessonContentViewer({
                 </div>
             );
         })() : isTeacher ? (() => {
-            const dockSurfaceClass = isSketchnote
-                ? "bg-[#fffdf7]/96 border-2 border-[#1e293b] shadow-[0_18px_45px_-18px_rgba(30,41,59,0.55)] text-[#1e293b]"
+            const dockBtnBaseClass = isSketchnote
+                ? "bg-white hover:bg-[#fefce8] text-[#1e293b] font-black border-2 border-[#1e293b]/35 shadow-[1.5px_1.5px_0_rgba(30,41,59,0.2)]"
                 : isEditorialGold
-                    ? "bg-[#fffdf8]/94 border border-[#c8a24a]/45 shadow-[0_18px_50px_-18px_rgba(120,85,20,0.32),inset_0_1px_0_rgba(255,255,255,0.9)] text-slate-900"
+                    ? "bg-[#f6efe0] hover:bg-[#ede1c7] text-[#5c4212] font-black border border-[#c8a24a]/45 shadow-xs"
                     : isLightBoard
-                        ? "bg-white/94 border border-slate-200 shadow-[0_18px_50px_-18px_rgba(15,23,42,0.25),inset_0_1px_0_rgba(255,255,255,0.95)] text-slate-950"
+                        ? "bg-slate-100 hover:bg-slate-200 text-slate-950 font-black border border-slate-300 shadow-xs"
                         : isVibrantStudio
-                            ? "bg-[#090b1c]/92 border border-purple-400/35 shadow-[0_18px_50px_-16px_rgba(88,28,135,0.65),inset_0_1px_0_rgba(255,255,255,0.08)] text-white"
-                            : "bg-slate-950/90 border border-white/15 shadow-[0_18px_55px_-16px_rgba(0,0,0,0.85),inset_0_1px_0_rgba(255,255,255,0.07)] text-white";
-
-            const dockIconBtnBase = "w-7 h-7 sm:w-8 sm:h-8 rounded-full inline-flex items-center justify-center transition-all duration-200 active:scale-95 cursor-pointer border disabled:opacity-30 disabled:cursor-not-allowed disabled:pointer-events-none shrink-0";
-            const dockIconBtnTone = isSketchnote
-                ? "bg-white hover:bg-[#fefce8] text-[#1e293b] border-[#1e293b]/35 shadow-[1.5px_1.5px_0_rgba(30,41,59,0.18)]"
-                : isEditorialGold
-                    ? "bg-[#f6efe0]/85 hover:bg-[#efe2c8] text-[#6b4e16] border-[#c8a24a]/40"
-                    : isLightBoard
-                        ? "bg-slate-100/80 hover:bg-slate-200/80 text-slate-700 border-slate-200"
-                        : "bg-white/[0.04] hover:bg-white/[0.1] text-slate-200 border-white/10";
-
-            const dockSelectTone = isSketchnote
-                ? "bg-[#fefce8]/90 hover:bg-[#fef08a]/80 text-[#1e293b] border-[#1e293b]/20"
-                : isEditorialGold
-                    ? "bg-[#f6efe0]/70 hover:bg-[#f1e5cd] text-[#5c4212] border-[#c8a24a]/30"
-                    : isLightBoard
-                        ? "bg-slate-100/80 hover:bg-slate-200/80 text-slate-800 border-slate-200"
-                        : "bg-white/[0.05] hover:bg-white/[0.09] text-white border-white/10";
+                            ? "bg-[#131635] hover:bg-[#1f2452] text-white font-black border border-purple-400/40 shadow-xs"
+                            : "bg-slate-900/90 hover:bg-slate-800 text-white font-black border border-white/20 shadow-xs";
 
             return (
                 <div
                     onMouseEnter={() => { setIsDockHovered(true); setIsDockIdle(false); }}
                     onMouseLeave={() => setIsDockHovered(false)}
                     className={cn(
-                        "z-30 transition-all duration-300 ease-in-out px-1.5 pb-0 pt-0 sm:px-2.5 sm:pb-0.5 sm:pt-0.5 w-full",
+                        "z-30 transition-all duration-300 ease-in-out px-3 pb-2.5 pt-1 w-full",
                         isImmersiveStep ? "absolute bottom-0 left-0 right-0 pointer-events-none" : "flex-shrink-0 relative",
                         hideUI ? "h-0 p-0 overflow-hidden opacity-0 pointer-events-none" : (isDockIdle ? "opacity-30 hover:opacity-100" : "opacity-100")
                     )}
                     onClick={(e) => e.stopPropagation()}
                 >
+                    {/* Alt Menüyü Gizle Butonu */}
+                    {!hideUI && (
+                        <div className="absolute -top-4 left-1/2 -translate-x-1/2 z-40 pointer-events-auto">
+                            <button
+                                type="button"
+                                onClick={(e) => {
+                                    e.stopPropagation();
+                                    userDockHiddenRef.current = true;
+                                    setHideUI(true);
+                                }}
+                                className={cn(
+                                    "h-5 px-3 rounded-t-xl text-xs font-black border-t border-x shadow-md backdrop-blur-md transition-all flex items-center justify-center cursor-pointer",
+                                    isSketchnote
+                                        ? "bg-[#fffdf7] hover:bg-[#fefce8] text-[#1e293b] border-[#1e293b]/40"
+                                        : isEditorialGold
+                                            ? "bg-[#fffdf8] hover:bg-[#f6efe0] text-[#785315] border-[#c8a24a]/50"
+                                            : isLightBoard
+                                                ? "bg-white hover:bg-slate-100 text-slate-950 border-slate-300 shadow-slate-200/50"
+                                                : isVibrantStudio
+                                                    ? "bg-[#0b0e22] hover:bg-[#141836] text-white border-purple-500/40 shadow-[0_4px_15px_rgba(168,85,247,0.2)]"
+                                                    : "bg-slate-950 hover:bg-slate-900 text-white border-white/20 shadow-black/60"
+                                )}
+                                title="Alt Menüyü Gizle (V)"
+                            >
+                                <ChevronDown className="h-3.5 w-3.5" />
+                            </button>
+                        </div>
+                    )}
                     <div className={cn(
-                        "presentation-dock relative w-full max-w-[860px] mx-auto rounded-[18px] backdrop-blur-2xl pointer-events-auto transition-all duration-300 flex flex-wrap sm:flex-nowrap items-center justify-center sm:justify-between gap-x-1 gap-y-0.5 sm:gap-0.5 px-1 sm:px-1.5 py-0.5 sm:py-1",
-                        dockSurfaceClass
+                        "presentation-dock w-full max-w-4xl mx-auto rounded-2xl sm:rounded-full backdrop-blur-2xl flex items-center justify-between gap-2 px-3 sm:px-4 py-1.5 pointer-events-auto transition-all duration-300",
+                        isSketchnote
+                            ? "bg-[#fffdf7]/98 border-[2.5px] border-[#1e293b] shadow-[4px_4px_0_#1e293b] text-[#1e293b]"
+                            : isEditorialGold
+                                ? "bg-[#fffdf8]/95 border border-[#c8a24a]/50 shadow-[0_14px_42px_rgba(120,85,20,0.16)] text-slate-900"
+                                : isLightBoard
+                                    ? "bg-white/95 border border-slate-300 shadow-[0_10px_30px_rgba(15,23,42,0.1)] text-slate-950"
+                                    : isVibrantStudio
+                                        ? "bg-[#090b1c]/95 border-2 border-purple-500/40 shadow-[0_14px_45px_rgba(168,85,247,0.35)] text-white"
+                                        : "bg-slate-950/92 border border-white/15 shadow-[0_14px_45px_rgba(0,0,0,0.9)] text-white"
                     )}>
 
-                        {/* SOL: Araçlar + Geri + Çark */}
-                        <div className="order-1 flex items-center gap-0.5 sm:gap-1 shrink-0">
+                        {/* SOL: Geri + Araçlar + Çark + Tam Ekran */}
+                        <div className="flex items-center gap-1.5 shrink-0">
+                            <button
+                                onClick={handlePrev}
+                                disabled={currentStepIndex === 0}
+                                className={cn(
+                                    "w-8 h-8 rounded-xl disabled:opacity-25 disabled:cursor-not-allowed flex items-center justify-center transition-all active:scale-95 cursor-pointer",
+                                    dockBtnBaseClass
+                                )}
+                                title="Önceki Sayfa"
+                            >
+                                <ArrowLeft className="w-4 h-4" />
+                            </button>
+
+                            {/* Sunum Araçları Butonu (Araçlar) */}
                             {onOpenTools && (
                                 <button
-                                    type="button"
                                     onClick={onOpenTools}
                                     className={cn(
-                                        "h-7 sm:h-8 px-2 sm:px-2.5 rounded-full inline-flex items-center gap-1 text-[10px] sm:text-[11px] font-black transition-all duration-200 active:scale-95 cursor-pointer shadow-sm",
+                                        "h-8 px-3 rounded-xl flex items-center gap-1.5 text-xs font-black transition-all active:scale-95 cursor-pointer",
                                         isSketchnote
-                                            ? "bg-[#fef08a] hover:bg-[#fde047] text-[#1e293b] border-2 border-[#1e293b] shadow-[2px_2px_0_#1e293b]"
-                                            : isEditorialGold
-                                                ? "bg-[#0f5132] hover:bg-[#146c43] text-amber-50 border border-[#c8a24a]/60"
-                                                : isLightBoard
-                                                    ? "bg-indigo-600 hover:bg-indigo-700 text-white border border-indigo-500/40 shadow-indigo-500/20"
-                                                    : isVibrantStudio
-                                                        ? "bg-gradient-to-r from-fuchsia-600 to-purple-600 hover:brightness-110 text-white border border-fuchsia-400/40"
-                                                        : "bg-indigo-600 hover:bg-indigo-500 text-white border border-indigo-400/40"
+                                            ? "border-2 border-[#1e293b] bg-[#fef08a] hover:bg-[#fde047] text-[#1e293b] shadow-[2px_2px_0_#1e293b]"
+                                            : isLightBoard
+                                            ? "border border-indigo-300 bg-indigo-50 hover:bg-indigo-100 text-indigo-900"
+                                            : isVibrantStudio
+                                                ? "border border-purple-300 bg-purple-900/80 hover:bg-purple-800 text-white"
+                                                : "border border-indigo-400/50 bg-indigo-950/80 hover:bg-indigo-900 text-white"
                                     )}
                                     title="Sunum Araçları ve Ayarlar"
                                 >
-                                    <Sparkles className={cn("w-2.5 h-2.5 sm:w-3 sm:h-3 shrink-0", isSketchnote ? "text-[#854d0e]" : "text-current")} />
+                                    <Sparkles className={cn(
+                                        "w-3.5 h-3.5", 
+                                        isSketchnote ? "text-[#854d0e]" : isLightBoard ? "text-indigo-700" : isVibrantStudio ? "text-cyan-300" : "text-indigo-300"
+                                    )} />
                                     <span>Araçlar</span>
                                 </button>
                             )}
 
-                            <button
-                                type="button"
-                                onClick={handlePrev}
-                                disabled={currentStepIndex === 0}
-                                className={cn(dockIconBtnBase, dockIconBtnTone)}
-                                title="Önceki Sayfa"
-                            >
-                                <ArrowLeft className="w-3.5 h-3.5" />
-                            </button>
-
+                            {/* Kolay Açma Çark Butonu (Hızlı Kura / Çark) */}
                             {showWheelButton && onOpenWheel && (
                                 <div className="relative flex items-center group/wheel">
                                     <button
-                                        type="button"
                                         onClick={onOpenWheel}
                                         className={cn(
-                                            dockIconBtnBase,
+                                            "h-8 px-3 rounded-xl flex items-center gap-1.5 text-xs font-black transition-all active:scale-95 cursor-pointer",
                                             isSketchnote
-                                                ? "bg-[#fbcfe8] hover:bg-[#f9a8d4] text-[#831843] border-2 border-[#1e293b]"
-                                                : isLightBoard || isEditorialGold
-                                                    ? "bg-amber-100 hover:bg-amber-200 text-amber-900 border-amber-300"
-                                                    : "bg-amber-400/15 hover:bg-amber-400/25 text-amber-200 border-amber-300/30"
+                                                ? "border-2 border-[#1e293b] bg-[#fbcfe8] hover:bg-[#f9a8d4] text-[#831843] shadow-[2px_2px_0_#1e293b]"
+                                                : isLightBoard
+                                                ? "border border-amber-400 bg-amber-100 hover:bg-amber-200 text-amber-950"
+                                                : "border border-amber-300 bg-amber-400 hover:bg-amber-300 text-slate-950"
                                         )}
                                         title="Öğrenci Kura Çarkı (R)"
                                     >
-                                        <span className="text-sm leading-none">🎡</span>
+                                        <span className="text-sm">🎡</span>
+                                        <span className="hidden md:inline">Çark</span>
                                     </button>
                                     {onCloseWheelButton && (
                                         <button
@@ -1587,8 +1651,8 @@ export function LessonContentViewer({
                                                 onCloseWheelButton();
                                             }}
                                             className={cn(
-                                                "absolute -right-1 -top-1 z-10 w-4 h-4 rounded-full flex items-center justify-center text-[10px] font-bold leading-none opacity-0 group-hover/wheel:opacity-100 transition-opacity cursor-pointer shadow-sm",
-                                                isLightBoard || isSketchnote || isEditorialGold ? "bg-slate-300 text-slate-950" : "bg-slate-700 text-white"
+                                                "opacity-0 group-hover/wheel:opacity-100 -ml-2 -mt-3.5 z-10 w-4 h-4 rounded-full flex items-center justify-center text-[10px] font-bold transition-opacity cursor-pointer shadow-sm",
+                                                isLightBoard ? "bg-slate-300 text-slate-950" : "bg-slate-800 text-white"
                                             )}
                                             title="Kısayolu kaldır"
                                         >
@@ -1597,23 +1661,66 @@ export function LessonContentViewer({
                                     )}
                                 </div>
                             )}
+
+                            {/* Tam Ekran / Küçült Butonu */}
+                            <button
+                                type="button"
+                                data-fullscreen-skip="true"
+                                onClick={toggleDocFullscreen}
+                                className={cn(
+                                    "h-8 px-2.5 rounded-xl flex items-center gap-1 text-xs font-black transition-all active:scale-95 cursor-pointer",
+                                    isDocFullscreen
+                                        ? (isLightBoard 
+                                            ? "bg-rose-100 border border-rose-400 text-rose-900 hover:bg-rose-200" 
+                                            : "bg-rose-600/35 border border-rose-400 text-white hover:bg-rose-600/50")
+                                        : dockBtnBaseClass
+                                )}
+                                title={isDocFullscreen ? "Tam Ekrandan Çık (F)" : "Tam Ekran Yap (F)"}
+                            >
+                                {isDocFullscreen ? (
+                                    <>
+                                        <Minimize className="w-3.5 h-3.5" />
+                                        <span className="hidden lg:inline">Küçült</span>
+                                    </>
+                                ) : (
+                                    <>
+                                        <Maximize className="w-3.5 h-3.5" />
+                                        <span className="hidden lg:inline">Tam Ekran</span>
+                                    </>
+                                )}
+                            </button>
+
+                            {/* Alt Menüyü Gizle Butonu */}
+                            <button
+                                onClick={() => {
+                                    userDockHiddenRef.current = true;
+                                    setHideUI(true);
+                                }}
+                                className={cn(
+                                    "h-8 w-8 rounded-xl flex items-center justify-center text-xs font-black transition-all active:scale-95 cursor-pointer",
+                                    dockBtnBaseClass
+                                )}
+                                title="Alt Menüyü Gizle"
+                            >
+                                <EyeOff className="w-3.5 h-3.5" />
+                            </button>
                         </div>
 
-                        {/* ORTA: İnce ilerleme çubuğu + tıklanabilir sayfa seçici */}
-                        <div className="order-3 sm:order-2 w-full sm:w-auto sm:flex-1 min-w-0 flex flex-col items-center justify-center gap-0.5 px-1 sm:px-2">
-                            <div className="w-full flex items-center gap-1 h-1">
+                        {/* ORTA: Tıklanabilir Segmentli İlerleme Çubuğu + Başlıklı Sayfa Seçici */}
+                        <div className="flex-1 flex flex-col items-center gap-1 max-w-md min-w-0 px-1">
+                            {/* Segmentli Çubuk (Tıklanabilir) */}
+                            <div className="w-full flex items-center gap-1 h-2 px-1">
                                 {steps.length <= 24 ? (
                                     steps.map((s, idx) => (
                                         <button
                                             key={idx}
                                             type="button"
-                                            data-dock-compact="true"
                                             onClick={() => setCurrentStepIndex(idx)}
                                             title={`${idx + 1}. ${s.title || getStepTypeBadge(s.type)}`}
                                             className={cn(
-                                                "h-[3px] flex-1 rounded-full transition-all duration-200 cursor-pointer hover:h-1",
+                                                "h-1.5 flex-1 rounded-full transition-all duration-200 cursor-pointer hover:h-2",
                                                 idx === currentStepIndex
-                                                    ? (isSketchnote ? "bg-[#ca8a04] h-1" : isEditorialGold ? "bg-[#0f5132] h-1" : isLightBoard ? "bg-indigo-600 h-1" : isVibrantStudio ? "bg-fuchsia-400 h-1" : "bg-indigo-400 h-1")
+                                                    ? (isSketchnote ? "bg-[#ca8a04] h-2" : isEditorialGold ? "bg-[#0f5132] h-2" : isLightBoard ? "bg-indigo-600 h-2" : isVibrantStudio ? "bg-fuchsia-400 h-2" : "bg-indigo-400 h-2")
                                                     : idx < currentStepIndex
                                                         ? (isSketchnote ? "bg-[#1e293b]/50" : isEditorialGold ? "bg-[#c8a24a]/70" : isLightBoard ? "bg-indigo-300" : "bg-indigo-400/50")
                                                         : (isSketchnote ? "bg-slate-300" : isEditorialGold ? "bg-[#c8a24a]/25" : isLightBoard ? "bg-slate-200" : "bg-white/15")
@@ -1621,7 +1728,7 @@ export function LessonContentViewer({
                                         />
                                     ))
                                 ) : (
-                                    <div className={cn("w-full h-[3px] rounded-full overflow-hidden", isLightBoard ? "bg-slate-200" : "bg-white/15")}>
+                                    <div className={cn("w-full h-1.5 rounded-full overflow-hidden", isLightBoard ? "bg-slate-200" : "bg-white/15")}>
                                         <div
                                             className={cn("h-full rounded-full transition-all duration-300", isSketchnote ? "bg-[#ca8a04]" : isEditorialGold ? "bg-[#0f5132]" : "bg-indigo-500")}
                                             style={{ width: `${((currentStepIndex + 1) / Math.max(steps.length, 1)) * 100}%` }}
@@ -1629,18 +1736,23 @@ export function LessonContentViewer({
                                     </div>
                                 )}
                             </div>
+                            {/* Başlıklı Sayfa Seçici */}
                             <Select value={currentStepIndex.toString()} onValueChange={(val) => {
                                 const targetIndex = parseInt(val, 10);
                                 if (!isNaN(targetIndex)) setCurrentStepIndex(targetIndex);
                             }}>
-                                <SelectTrigger data-dock-compact="true" className={cn(
-                                    "h-5 sm:h-[22px] max-w-full px-2 py-0 rounded-full border text-[9px] sm:text-[10px] font-bold tracking-wide focus:ring-0 focus:ring-offset-0 w-auto gap-1 cursor-pointer transition-colors shadow-none [&>svg]:w-3 [&>svg]:h-3",
-                                    dockSelectTone
+                                <SelectTrigger className={cn(
+                                    "h-6 px-2.5 py-0 rounded-lg border text-[11px] font-black tracking-wide focus:ring-0 focus:ring-offset-0 w-auto max-w-full gap-1.5 cursor-pointer transition-all",
+                                    isSketchnote
+                                        ? "bg-[#fefce8] hover:bg-[#fef08a] text-[#1e293b] border-[#1e293b]/30"
+                                        : isLightBoard 
+                                        ? "bg-slate-100 hover:bg-slate-200 text-slate-900 border-slate-300" 
+                                        : isVibrantStudio 
+                                            ? "bg-[#131635] hover:bg-[#1e2350] text-white border-purple-400/50" 
+                                            : "bg-slate-900/90 hover:bg-slate-800 text-white border-white/20"
                                 )}>
-                                    <span className="font-black tabular-nums shrink-0">{currentStepIndex + 1}/{steps.length}</span>
-                                    <span className="opacity-40 shrink-0">•</span>
-                                    <span className="truncate max-w-[150px] sm:max-w-[220px] md:max-w-[300px]">
-                                        {currentStep?.title || getStepTypeBadge(currentStep?.type)}
+                                    <span className="truncate max-w-[200px] sm:max-w-[260px]">
+                                        {currentStepIndex + 1}/{steps.length} • {currentStep?.title || getStepTypeBadge(currentStep?.type)}
                                     </span>
                                 </SelectTrigger>
                                 <SelectContent className={cn(
@@ -1671,59 +1783,27 @@ export function LessonContentViewer({
                             </Select>
                         </div>
 
-                        {/* SAĞ: Rozet + Atla + Tam Ekran + Gizle + İleri */}
-                        <div className="order-2 sm:order-3 flex items-center gap-0.5 sm:gap-1 shrink-0">
+                        {/* SAĞ: Bölüm Türü Rozeti + Atla + Devam */}
+                        <div className="flex items-center gap-1.5 shrink-0">
                             <span className={cn(
-                                "hidden lg:inline-flex items-center px-1.5 py-0 rounded-full text-[9px] font-bold border max-w-[140px] truncate",
+                                "hidden lg:inline-flex items-center px-2.5 py-1 rounded-xl text-[11px] font-bold border",
                                 isSketchnote
                                     ? "bg-[#f0f9ff] border-[#0284c7]/40 text-[#0369a1]"
-                                    : isEditorialGold
-                                        ? "bg-[#f6efe0]/70 border-[#c8a24a]/30 text-[#6b4e16]"
-                                        : isLightBoard
-                                            ? "bg-slate-100 border-slate-200 text-slate-600"
-                                            : "bg-white/5 border-white/10 text-slate-300"
+                                    : isLightBoard
+                                        ? "bg-slate-100 border-slate-300 text-slate-700"
+                                        : "bg-white/5 border-white/15 text-slate-300"
                             )}>
                                 {getStepTypeBadge(currentStep?.type)}
                             </span>
 
                             <button
-                                type="button"
                                 onClick={handleNext}
-                                title="Bu adımı atla"
-                                aria-label="Atla"
                                 className={cn(
-                                    "h-7 sm:h-8 px-1.5 sm:px-2 rounded-full inline-flex items-center justify-center text-[9px] sm:text-[10px] font-bold transition-all duration-200 active:scale-95 cursor-pointer border",
-                                    dockIconBtnTone
+                                    "h-8 px-2.5 rounded-xl text-xs font-black transition-all active:scale-95 cursor-pointer",
+                                    dockBtnBaseClass
                                 )}
                             >
-                                <span className="hidden sm:inline">Atla</span>
-                                <FastForward className="w-3 h-3 sm:hidden" />
-                            </button>
-
-                            <button
-                                type="button"
-                                data-fullscreen-skip="true"
-                                onClick={toggleDocFullscreen}
-                                className={cn(
-                                    dockIconBtnBase,
-                                    isDocFullscreen
-                                        ? (isLightBoard || isSketchnote || isEditorialGold
-                                            ? "bg-rose-100 border-rose-300 text-rose-700 hover:bg-rose-200"
-                                            : "bg-rose-500/20 border-rose-400/40 text-rose-200 hover:bg-rose-500/30")
-                                        : dockIconBtnTone
-                                )}
-                                title={isDocFullscreen ? "Tam Ekrandan Çık (F)" : "Tam Ekran Yap (F)"}
-                            >
-                                {isDocFullscreen ? <Minimize className="w-3.5 h-3.5" /> : <Maximize className="w-3.5 h-3.5" />}
-                            </button>
-
-                            <button
-                                type="button"
-                                onClick={() => setHideUI(true)}
-                                className={cn(dockIconBtnBase, dockIconBtnTone)}
-                                title="Alt Menüyü Gizle (V)"
-                            >
-                                <ChevronDown className="w-3.5 h-3.5" />
+                                Atla
                             </button>
 
                             {(() => {
@@ -1732,55 +1812,52 @@ export function LessonContentViewer({
 
                                 return (
                                     <button
-                                        type="button"
                                         onClick={handleContinueOrNext}
                                         disabled={!isNextButtonEnabled || (isLastStep && isFinished)}
                                         className={cn(
-                                            "h-7 sm:h-8 px-2.5 sm:px-3.5 rounded-full text-[10px] sm:text-[11px] font-black transition-all duration-200 active:scale-95 relative overflow-hidden flex items-center gap-1 whitespace-nowrap shadow-lg cursor-pointer disabled:cursor-not-allowed",
+                                            "h-8 px-3.5 rounded-xl text-xs font-black transition-all duration-200 active:scale-95 relative overflow-hidden flex items-center gap-1.5 shadow-sm cursor-pointer",
                                             !isNextButtonEnabled
-                                                ? (isLightBoard || isSketchnote || isEditorialGold
-                                                    ? "bg-slate-200/80 text-slate-500 border border-slate-300/70 shadow-none"
-                                                    : "bg-white/[0.06] text-slate-400 border border-white/10 shadow-none")
+                                                ? (isLightBoard 
+                                                    ? "bg-slate-200 text-slate-700 border border-slate-300 cursor-not-allowed font-extrabold" 
+                                                    : "bg-white/10 text-slate-300 border border-white/15 cursor-not-allowed font-extrabold")
                                                 : isSketchnote
                                                     ? (isLastStep
                                                         ? "bg-[#22c55e] hover:bg-[#16a34a] text-white border-2 border-[#1e293b] shadow-[2px_2px_0_#1e293b]"
                                                         : "bg-[#38bdf8] hover:bg-[#0ea5e9] text-[#0f172a] border-2 border-[#1e293b] shadow-[2px_2px_0_#1e293b]")
                                                     : isEditorialGold
-                                                        ? "bg-gradient-to-r from-[#0f5132] via-[#146c43] to-[#0f766e] hover:brightness-110 text-amber-50 border border-[#c8a24a]/60"
+                                                        ? "bg-gradient-to-r from-[#0f5132] via-[#146c43] to-[#0f766e] hover:brightness-110 text-amber-50 border border-[#c8a24a]/60 shadow-sm"
                                                         : hasUnrevealedItems
-                                                            ? (isLightBoard
-                                                                ? "bg-gradient-to-r from-indigo-600 to-purple-600 text-white border border-indigo-400/50 shadow-indigo-500/25"
-                                                                : isVibrantStudio
-                                                                    ? "bg-gradient-to-r from-fuchsia-600 via-purple-600 to-cyan-500 text-white border border-fuchsia-400/50"
-                                                                    : "bg-gradient-to-r from-indigo-600 to-purple-600 text-white border border-indigo-400/40")
-                                                            : isLastStep
-                                                                ? "bg-gradient-to-r from-emerald-500 to-teal-600 text-white border border-emerald-400/40"
-                                                                : (isLightBoard || isVibrantStudio)
-                                                                    ? "bg-gradient-to-r from-indigo-600 via-purple-600 to-indigo-500 text-white border border-indigo-400/40"
-                                                                    : "bg-gradient-to-r from-indigo-600 to-blue-600 text-white border border-indigo-400/40"
+                                                    ? (isLightBoard
+                                                        ? "bg-gradient-to-r from-indigo-600 to-purple-600 text-white border border-indigo-400/50 shadow-sm"
+                                                        : isVibrantStudio
+                                                            ? "bg-gradient-to-r from-fuchsia-600 via-purple-600 to-cyan-500 text-white border border-fuchsia-400/50"
+                                                            : "bg-gradient-to-r from-indigo-600 to-purple-600 text-white border border-indigo-400/40")
+                                                    : isLastStep
+                                                        ? "bg-gradient-to-r from-emerald-500 to-teal-600 text-white border border-emerald-400/40 shadow-sm"
+                                                        : "bg-gradient-to-r from-indigo-600 to-blue-600 text-white border border-indigo-400/40 shadow-sm"
                                         )}
                                         title={!isNextButtonEnabled ? "Bu sayfadaki içeriği tamamlamadan sonraki adıma geçemezsin." : (hasUnrevealedItems ? "Sayfadaki sonraki içeriği göster" : (isLastStep ? "Dersi Bitir" : "Sonraki Sayfaya Geç"))}
                                     >
-                                        <span className="relative flex items-center gap-1">
+                                        <span className="relative flex items-center gap-1.5">
                                             {!isNextButtonEnabled ? (
                                                 <>
                                                     <span>Kilitli</span>
-                                                    <Lock className="w-3 h-3" />
+                                                    <Lock className="w-3.5 h-3.5" />
                                                 </>
                                             ) : hasUnrevealedItems ? (
                                                 <>
                                                     <span>{totalItems > 1 ? `Devam Et (${currentCount}/${totalItems})` : "Devam Et"}</span>
-                                                    <Sparkles className="w-3 h-3" />
+                                                    <Sparkles className="w-3.5 h-3.5" />
                                                 </>
                                             ) : isLastStep ? (
                                                 <>
                                                     <span>{completeButtonText || 'Bitir'}</span>
-                                                    <PartyPopper className="w-3 h-3" />
+                                                    <PartyPopper className="w-3.5 h-3.5" />
                                                 </>
                                             ) : (
                                                 <>
                                                     <span>İleri</span>
-                                                    <ArrowRight className="w-3 h-3 stroke-[2.5]" />
+                                                    <ArrowRight className="w-3.5 h-3.5 stroke-[2.5]" />
                                                 </>
                                             )}
                                         </span>

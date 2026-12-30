@@ -123,7 +123,14 @@
     "type": "content",
     "content": "<ul><li>Cahiliye Dönemi'nde <mark>adaletsizlik</mark>, kabilecilik ve güçlünün zayıfı ezdiği haksız bir düzen hakimdi.</li><li>Bu düzensizlikten ve sevgisizlikten en çok dönemin çocukları ile <mark>gençleri</mark> etkilenmekteydi.</li><li>Cahiliye toplumu gençlerin sorgulamasını yasaklarken Hz. Peygamber onları <mark>düşünmeye ve sorgulamaya</mark> teşvik etti.</li><li>İslam'ın getirdiği hak, adalet ve eşitlik ilkelerine ilk ve en güçlü desteği toplumun <mark>genç sahabileri</mark> verdi.</li></ul>",
     "title": "Cahiliye Toplumu ve Gençlerin İslam'a Yönelişi",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-2-3/s8-1-cahiliye.jpg",
+      "/uploads/lesson-images/6-2-3/s8-2-etkilenen-gencler.jpg",
+      "/uploads/lesson-images/6-2-3/s8-3-sorgulama.jpg",
+      "/uploads/lesson-images/6-2-3/s8-4-adalet-isigi.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "questions": [
@@ -170,7 +177,14 @@
     "type": "content",
     "isPublished": true,
     "title": "Hz. Peygamber'in Gençlerle İletişimi ve Onlara Verdiği Değer",
-    "content": "<ul><li>Peygamber Efendimiz anlattığı dinî mesajları önce <mark>kendi hayatında uygulayarak</mark> gençlere en güzel örnek olmuştur.</li><li>Gençlerle samimi arkadaşlıklar kurmuş, davetlerine katılmış ve onlara <mark>ikramda bulunmuştur</mark>.</li><li>Gençleri sorunun değil <mark>çözümün bir parçası</mark> olmaya yönlendirmiş ve onlarla düzenli istişare etmiştir.</li><li>Gençleri yaşlarına göre değil, sahip oldukları <mark>kabiliyet ve yeteneklerine</mark> göre değerlendirip yönlendirmiştir.</li></ul>"
+    "content": "<ul><li>Peygamber Efendimiz anlattığı dinî mesajları önce <mark>kendi hayatında uygulayarak</mark> gençlere en güzel örnek olmuştur.</li><li>Gençlerle samimi arkadaşlıklar kurmuş, davetlerine katılmış ve onlara <mark>ikramda bulunmuştur</mark>.</li><li>Gençleri sorunun değil <mark>çözümün bir parçası</mark> olmaya yönlendirmiş ve onlarla düzenli istişare etmiştir.</li><li>Gençleri yaşlarına göre değil, sahip oldukları <mark>kabiliyet ve yeteneklerine</mark> göre değerlendirip yönlendirmiştir.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/6-2-3/s10-1-ornek-yasam.jpg",
+      "/uploads/lesson-images/6-2-3/s10-2-samimi-iletisim.jpg",
+      "/uploads/lesson-images/6-2-3/s10-3-istisare.jpg",
+      "/uploads/lesson-images/6-2-3/s10-4-yetenek-yonlendirme.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "distractors": [
@@ -203,7 +217,14 @@
     "isPublished": true,
     "type": "content",
     "title": "Habeşistan Hicreti ve Cafer bin Ebu Talib'in Cesur Temsili",
-    "content": "<ul><li>Mekkeli müşriklerin artan zulmü karşısında Müslümanlar inançlarını korumak için <mark>Habeşistan'a hicret</mark> etmiştir.</li><li>Hz. Peygamber bu zorlu kafilenin liderliğine genç yaştaki <mark>Cafer bin Ebu Talib'i</mark> getirmiştir.</li><li>Cafer (ra), Habeşistan Kralı <mark>Necaşi'nin</mark> huzurunda İslam'ın güzelliklerini cesaret ve üstün bir hitabetle anlatmıştır.</li><li>Bu etkileyici savunma sayesinde Necaşi müşriklerin talebini reddetmiş ve Müslümanlara <mark>kucak açmıştır</mark>.</li></ul>"
+    "content": "<ul><li>Mekkeli müşriklerin artan zulmü karşısında Müslümanlar inançlarını korumak için <mark>Habeşistan'a hicret</mark> etmiştir.</li><li>Hz. Peygamber bu zorlu kafilenin liderliğine genç yaştaki <mark>Cafer bin Ebu Talib'i</mark> getirmiştir.</li><li>Cafer (ra), Habeşistan Kralı <mark>Necaşi'nin</mark> huzurunda İslam'ın güzelliklerini cesaret ve üstün bir hitabetle anlatmıştır.</li><li>Bu etkileyici savunma sayesinde Necaşi müşriklerin talebini reddetmiş ve Müslümanlara <mark>kucak açmıştır</mark>.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/6-2-3/s12-1-habesistan-hicreti.jpg",
+      "/uploads/lesson-images/6-2-3/s12-2-cafer-liderligi.jpg",
+      "/uploads/lesson-images/6-2-3/s12-3-necasi-huzuru.jpg",
+      "/uploads/lesson-images/6-2-3/s12-4-necasi-kucak-acmasi.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "title": "Doğru/Yanlış Alıştırması",
@@ -240,7 +261,14 @@
     "content": "<ul><li>Musab bin Umeyr, ailesinin sunduğu büyük zenginlikleri geride bırakarak <mark>İslam'ı ve Peygamberimizi</mark> seçmiştir.</li><li>Ailesinin baskılarına, hapsedilmesine ve tehditlerine rağmen inancından ve <mark>kararlılığından</mark> asla taviz vermemiştir.</li><li>Peygamber Efendimiz onun bu özverisini görerek Musab'ı Medine'ye <mark>İslam'ın ilk öğretmeni</mark> olarak görevlendirmiştir.</li><li>Musab bin Umeyr'in nazik ve sabırlı tebliği sayesinde Medine halkı İslam'ı tanımış ve şehir <mark>hicrete hazır</mark> hale gelmiştir.</li></ul>",
     "isPublished": true,
     "title": "İslam'ın İlk Öğretmeni: Musab bin Umeyr",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-2-3/s14-1-zenginlikten-vazgecis.jpg",
+      "/uploads/lesson-images/6-2-3/s14-2-baskilara-kararlilik.jpg",
+      "/uploads/lesson-images/6-2-3/s14-3-medine-ilk-ogretmen.jpg",
+      "/uploads/lesson-images/6-2-3/s14-4-hicrete-hazir-medine.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "miniGame",
@@ -287,7 +315,14 @@
     "content": "<ul><li>Abdullah bin Ömer küçük yaşlardan itibaren <mark>Hz. Peygamber'in yanından</mark> hiç ayrılmamıştır.</li><li>Peygamber Efendimiz'in hâl, hareket ve ibadetlerini büyük bir <mark>özen ve titizlikle</mark> gözlemlemiştir.</li><li>Öğrendiği sünnetleri önce kendi hayatında samimiyetle yaşamış, ardından <mark>insanlara aktarmıştır</mark>.</li><li>Gösterdiği bu büyük ilim gayreti sayesinde İslam tarihinde <mark>en çok hadis nakleden</mark> genç sahabilerden biri olmuştur.</li></ul>",
     "title": "Sünneti Koruyan ve Geleceğe Taşıyan Genç: Abdullah bin Ömer",
     "type": "content",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-2-3/s16-1-peygamber-yaninda.jpg",
+      "/uploads/lesson-images/6-2-3/s16-2-titiz-gozlem.jpg",
+      "/uploads/lesson-images/6-2-3/s16-3-yasayip-aktarma.jpg",
+      "/uploads/lesson-images/6-2-3/s16-4-hadis-nakli.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -389,7 +424,14 @@
     "content": "<ul><li>Sevgili Peygamberimiz yönetici ve komutan seçiminde yaştan ziyade <mark>ehliyet ve liyakate</mark> önem vermiştir.</li><li>İçinde tecrübeli büyük sahabeler olmasına rağmen <mark>Üsame bin Zeyd'i</mark> henüz 18 yaşındayken ordu komutanı tayin etmiştir.</li><li>Genç sahabilerden <mark>Attab bin Esid'i</mark> idari kabiliyeti sebebiyle fetih sonrası Mekke'ye kadı (hâkim) olarak atamıştır.</li><li>Genç okçu <mark>Rafi bin Hadic</mark> ve Uhud'da Hz. Peygamber'e siper olan hanım sahabi <mark>Nesîbe (ra)</mark> büyük fedakarlıklar göstermiştir.</li></ul>",
     "type": "content",
     "isPublished": true,
-    "title": "Genç Sahabilerin Üstlendiği Kritik İdari ve Askeri Görevler"
+    "title": "Genç Sahabilerin Üstlendiği Kritik İdari ve Askeri Görevler",
+    "images": [
+      "/uploads/lesson-images/6-2-3/s18-1-ehliyet-liyakat.jpg",
+      "/uploads/lesson-images/6-2-3/s18-2-usame-bin-zeyd.jpg",
+      "/uploads/lesson-images/6-2-3/s18-3-attab-bin-esid.jpg",
+      "/uploads/lesson-images/6-2-3/s18-4-rafi-ve-nesibe.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "questions": [

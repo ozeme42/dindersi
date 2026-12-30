@@ -11,6 +11,83 @@
     "createdAt": "2026-12-27T11:56:07.915Z"
   },
   {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_c_2",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "concept",
+    "content": {
+      "text": "Cüzi İrade"
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_c_3",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "concept",
+    "content": {
+      "text": "Külli İrade"
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_c_4",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "concept",
+    "content": {
+      "text": "Akıl"
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_c_5",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "concept",
+    "content": {
+      "text": "Özgürlük"
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_c_6",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "concept",
+    "content": {
+      "text": "Sorumluluk"
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_c_7",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "concept",
+    "content": {
+      "text": "Azim"
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
+    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_c_8",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "Enn74EkE8bG292cW1tr2",
+    "topicId": "IOJPAfXvzZw9OHwjE0gt",
+    "type": "concept",
+    "content": {
+      "text": "Tevekkül"
+    },
+    "createdAt": "2026-12-27T11:56:07.915Z"
+  },
+  {
     "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_d_1",
     "courseId": "jBx7iE5eK5eFQRvCU008",
     "unitId": "Enn74EkE8bG292cW1tr2",
@@ -19,17 +96,6 @@
     "content": {
       "term": "İrade",
       "definition": "Dileme, seçme, karar verme ve tercihte bulunma gücünü ifade eden zihinsel yetidir."
-    },
-    "createdAt": "2026-12-27T11:56:07.915Z"
-  },
-  {
-    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_c_2",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "Enn74EkE8bG292cW1tr2",
-    "topicId": "IOJPAfXvzZw9OHwjE0gt",
-    "type": "concept",
-    "content": {
-      "text": "Cüzi İrade"
     },
     "createdAt": "2026-12-27T11:56:07.915Z"
   },
@@ -46,17 +112,6 @@
     "createdAt": "2026-12-27T11:56:07.915Z"
   },
   {
-    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_c_3",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "Enn74EkE8bG292cW1tr2",
-    "topicId": "IOJPAfXvzZw9OHwjE0gt",
-    "type": "concept",
-    "content": {
-      "text": "Külli İrade"
-    },
-    "createdAt": "2026-12-27T11:56:07.915Z"
-  },
-  {
     "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_d_3",
     "courseId": "jBx7iE5eK5eFQRvCU008",
     "unitId": "Enn74EkE8bG292cW1tr2",
@@ -65,17 +120,6 @@
     "content": {
       "term": "Külli İrade",
       "definition": "Yüce Allah'ın her şeyi kuşatan, sınırsız ve mutlak dileme yetisidir."
-    },
-    "createdAt": "2026-12-27T11:56:07.915Z"
-  },
-  {
-    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_c_4",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "Enn74EkE8bG292cW1tr2",
-    "topicId": "IOJPAfXvzZw9OHwjE0gt",
-    "type": "concept",
-    "content": {
-      "text": "Akıl"
     },
     "createdAt": "2026-12-27T11:56:07.915Z"
   },
@@ -92,17 +136,6 @@
     "createdAt": "2026-12-27T11:56:07.915Z"
   },
   {
-    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_c_5",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "Enn74EkE8bG292cW1tr2",
-    "topicId": "IOJPAfXvzZw9OHwjE0gt",
-    "type": "concept",
-    "content": {
-      "text": "Özgürlük"
-    },
-    "createdAt": "2026-12-27T11:56:07.915Z"
-  },
-  {
     "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_d_5",
     "courseId": "jBx7iE5eK5eFQRvCU008",
     "unitId": "Enn74EkE8bG292cW1tr2",
@@ -111,17 +144,6 @@
     "content": {
       "term": "Özgürlük",
       "definition": "Bireyin dış baskı olmadan kendi istek ve tercihlerine göre karar verebilmesidir."
-    },
-    "createdAt": "2026-12-27T11:56:07.915Z"
-  },
-  {
-    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_c_6",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "Enn74EkE8bG292cW1tr2",
-    "topicId": "IOJPAfXvzZw9OHwjE0gt",
-    "type": "concept",
-    "content": {
-      "text": "Sorumluluk"
     },
     "createdAt": "2026-12-27T11:56:07.915Z"
   },
@@ -138,17 +160,6 @@
     "createdAt": "2026-12-27T11:56:07.915Z"
   },
   {
-    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_c_7",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "Enn74EkE8bG292cW1tr2",
-    "topicId": "IOJPAfXvzZw9OHwjE0gt",
-    "type": "concept",
-    "content": {
-      "text": "Azim"
-    },
-    "createdAt": "2026-12-27T11:56:07.915Z"
-  },
-  {
     "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_d_7",
     "courseId": "jBx7iE5eK5eFQRvCU008",
     "unitId": "Enn74EkE8bG292cW1tr2",
@@ -157,17 +168,6 @@
     "content": {
       "term": "Azim",
       "definition": "Bir işi başarma ve iyilikte bulunma yolunda gösterilen sarsılmaz çabadır."
-    },
-    "createdAt": "2026-12-27T11:56:07.915Z"
-  },
-  {
-    "id": "tdb6_IOJPAfXvzZw9OHwjE0gt_c_8",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "Enn74EkE8bG292cW1tr2",
-    "topicId": "IOJPAfXvzZw9OHwjE0gt",
-    "type": "concept",
-    "content": {
-      "text": "Tevekkül"
     },
     "createdAt": "2026-12-27T11:56:07.915Z"
   },

@@ -1,38 +1,13 @@
 {
-  "updatedAt": "2026-12-27T20:21:27.914Z",
-  "conceptDefinitions": [
-    {
-      "concept": "Velayet",
-      "definition": "Çocuğun bakımı, eğitimi ve haklarının korunması konusunda üstlenilen yasal sorumluluğa velayet denir."
-    },
-    {
-      "definition": "Hz. Muhammed'in peygamberlik görevini yürüttüğü, Kur'an'ın indirildiği ve İslam'ın en güzel şekilde yaşandığı mutluluk devri.",
-      "concept": "Asrısaadet"
-    },
-    {
-      "concept": "Mescid",
-      "definition": "Müslümanların namaz gibi ibadetlerini topluca yaptıkları ve dinî eğitim aldıkları kutsal mekâna mescit denir."
-    },
-    {
-      "definition": "Peygamberimizin ve Mekkeli Müslümanların 622 yılında Mekke'den Medine'ye göç etmesine hicret denir.",
-      "concept": "Hicret"
-    },
-    {
-      "concept": "Yetim",
-      "definition": "Babalık şefkatinden ve desteğinden erken yaşta mahrum kalmış çocuk."
-    },
-    {
-      "concept": "Şehit",
-      "definition": "Allah yolunda ve din uğrunda savaşırken hayatını kaybeden kimseye şehit denir."
-    },
-    {
-      "concept": "Sahabe",
-      "definition": "Peygamberimiz Hz. Muhammed'i iman ederek gören, onun söz ve davranışlarına şahit olan Müslümanlara sahabe denir."
-    },
-    {
-      "definition": "Hz. Muhammed'e duyulan sevgi ve saygıyı ifade etmek, ona rahmet ve selam dilemek amacıyla söylenen dualı sözler.",
-      "concept": "Salavat"
-    }
+  "notes": [
+    "Peygamberimiz çocuklara sevgi ve şefkat gösterir, onlarla özel olarak ilgilenirdi.",
+    "Hz. Muhammed (sav) güler yüzlü, yumuşak huylu ve nazik bir insandı, kimseyi hayal kırıklığına uğratmazdı.",
+    "Asrısaadet dönemindeki çocuklar Peygamberimizi çok sever, ona yakın olmak için çaba gösterirlerdi.",
+    "Peygamberimiz yetim ve korunmaya muhtaç çocuklara büyük önem verir, onlara babalık eder ve ihtiyaçlarını karşılardı.",
+    "Yetimin başını okşamak ve karnını doyurmak, Peygamberimizin kalbi katılaşanlara tavsiye ettiği bir ameldi.",
+    "Peygamberimiz yetimi koruyan kişinin cennette kendisine yakın olacağını bildirmiştir.",
+    "Çocuk sahabiler ve yetimler, Peygamberimizin tavsiyeleri doğrultusunda yaşar, doğru, dürüst, cömert ve saygılı olmaya çalışırlardı.",
+    "Teyzenin anne yarısı olduğu ilkesi, Peygamberimizin yetim Ümame'nin velayetini Hz. Cafer'e vermesiyle gösterilmiştir."
   ],
   "concepts": [
     "Yetim",
@@ -43,6 +18,40 @@
     "Hicret",
     "Şehit",
     "Sahabe"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Velayet",
+      "definition": "Bir çocuğun bakımını ve eğitimini üstlenme sorumluluğu"
+    },
+    {
+      "concept": "Asrısaadet",
+      "definition": "Hz. Muhammed'in peygamberlik görevini yürüttüğü, Kur'an'ın indirildiği ve İslam'ın en güzel şekilde yaşandığı mutluluk devri."
+    },
+    {
+      "concept": "Mescid",
+      "definition": "Müslümanların ibadet ettiği yer"
+    },
+    {
+      "concept": "Hicret",
+      "definition": "Peygamberimizin Mekke'den Medine'ye göç etmesi"
+    },
+    {
+      "concept": "Yetim",
+      "definition": "Babalık şefkatinden ve desteğinden erken yaşta mahrum kalmış çocuk."
+    },
+    {
+      "concept": "Şehit",
+      "definition": "Allah yolunda savaşırken ölen kimse"
+    },
+    {
+      "concept": "Sahabe",
+      "definition": "Peygamberimizin arkadaşları"
+    },
+    {
+      "concept": "Salavat",
+      "definition": "Hz. Muhammed'e duyulan sevgi ve saygıyı ifade etmek, ona rahmet ve selam dilemek amacıyla söylenen dualı sözler."
+    }
   ],
   "activitySentences": [
     "Hz. Ümame'nin velayeti için Hz. Cafer, Hz. Ali ve Hz. Zeyd istekli olmuştur.",
@@ -63,14 +72,5 @@
     "Sahabiler Peygamberimizi örnek alırdı.",
     "Asrısaadet dönemi, Peygamberimizin yaşadığı ve İslam'ın yayıldığı mutlu dönemdir."
   ],
-  "notes": [
-    "Peygamberimiz çocuklara sevgi ve şefkat gösterir, onlarla özel olarak ilgilenirdi.",
-    "Hz. Muhammed (sav) güler yüzlü, yumuşak huylu ve nazik bir insandı, kimseyi hayal kırıklığına uğratmazdı.",
-    "Asrısaadet dönemindeki çocuklar Peygamberimizi çok sever, ona yakın olmak için çaba gösterirlerdi.",
-    "Peygamberimiz yetim ve korunmaya muhtaç çocuklara büyük önem verir, onlara babalık eder ve ihtiyaçlarını karşılardı.",
-    "Yetimin başını okşamak ve karnını doyurmak, Peygamberimizin kalbi katılaşanlara tavsiye ettiği bir ameldi.",
-    "Peygamberimiz yetimi koruyan kişinin cennette kendisine yakın olacağını bildirmiştir.",
-    "Çocuk sahabiler ve yetimler, Peygamberimizin tavsiyeleri doğrultusunda yaşar, doğru, dürüst, cömert ve saygılı olmaya çalışırlardı.",
-    "Teyzenin anne yarısı olduğu ilkesi, Peygamberimizin yetim Ümame'nin velayetini Hz. Cafer'e vermesiyle gösterilmiştir."
-  ]
+  "updatedAt": "2026-12-17T14:11:59.771Z"
 }

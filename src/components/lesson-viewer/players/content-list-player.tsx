@@ -79,7 +79,24 @@ export function ContentListPlayer({
     
     const [isModalOpen, setIsModalOpen] = useState(false);
     const [modalSentence, setModalSentence] = useState<string | null>(null);
+    const [zoomedVisualUrl, setZoomedVisualUrl] = useState<string | null>(null);
     const [manualFocusIndex, setManualFocusIndex] = useState<number | null>(null);
+    const [visualViewMode, setVisualViewMode] = useState<'overlay' | 'split' | 'image-only'>('overlay');
+    const [overlayTextPos, setOverlayTextPos] = useState<'bottom' | 'top'>('bottom');
+
+    useEffect(() => {
+        setVisualViewMode('overlay');
+    }, [step]);
+
+    useEffect(() => {
+        if (typeof window === 'undefined') return;
+        const imgs: string[] = Array.isArray((step as any).images) ? (step as any).images : [];
+        const urls = [...imgs, (step as any).imageUrl].filter((u): u is string => typeof u === 'string' && u.trim().length > 0);
+        urls.forEach((src) => {
+            const img = new window.Image();
+            img.src = src;
+        });
+    }, [step]);
     const [speakingIndex, setSpeakingIndex] = useState<number | null>(null);
     const [currentWordIndex, setCurrentWordIndex] = useState<number | null>(null);
     const [activeWordCharRatio, setActiveWordCharRatio] = useState<number>(1);
@@ -743,8 +760,14 @@ export function ContentListPlayer({
         return <div className={fontClass} dangerouslySetInnerHTML={{ __html: html }} />;
     };
 
+    const hasAnyVisuals = (Array.isArray((step as any).images) && (step as any).images.some(Boolean)) || Boolean((step as any).imageUrl);
+    const isFullStageVisual = hasAnyVisuals && visualViewMode !== 'split';
+
     return (
-        <div className="w-full h-full flex flex-col items-center justify-start p-1 sm:p-2 max-w-full">
+        <div className={cn(
+            "w-full h-full flex flex-col items-center justify-start max-w-full",
+            isFullStageVisual && isTeacher ? "p-0" : "p-1 sm:p-2"
+        )}>
             {/* ══ SİNEMA / DEV EKRAN ODAK MODALI ══ */}
             {isModalOpen && latestSentence && (
                 <div 
@@ -870,7 +893,7 @@ export function ContentListPlayer({
             )}
             
             {/* ══ BAŞLIK VE İLERLEME ÇUBUĞU (MODERN EDİTORYAL KART) ══ */}
-            {!isGame3D && (() => {
+            {!isGame3D && !(hasAnyVisuals && visualViewMode !== 'split') && (() => {
                 return (
                     <div className={cn(
                         "relative z-20 rounded-xl sm:rounded-2xl border flex-shrink-0 w-full max-w-full overflow-hidden mb-1.5 sm:mb-3 transition-all duration-300",
@@ -1019,8 +1042,402 @@ export function ContentListPlayer({
                 );
             })()}
               
+            {/* GÖRSEL TAM EKRAN LIGHTBOX */}
+            {zoomedVisualUrl && (
+                <div
+                    className="fixed inset-0 z-[220] bg-slate-950/90 backdrop-blur-xl flex items-center justify-center p-4 sm:p-8"
+                    onClick={() => setZoomedVisualUrl(null)}
+                >
+                    <button
+                        type="button"
+                        onClick={() => setZoomedVisualUrl(null)}
+                        className="absolute top-4 right-4 w-11 h-11 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center cursor-pointer"
+                        title="Kapat"
+                    >
+                        <X className="w-6 h-6" />
+                    </button>
+                    <img
+                        src={zoomedVisualUrl}
+                        alt={step.title || 'Konu Görseli'}
+                        className="max-w-full max-h-[88vh] rounded-3xl shadow-2xl object-contain border-2 border-white/20"
+                        onClick={(e) => e.stopPropagation()}
+                    />
+                </div>
+            )}
+
+            {/* ══ EĞER ADIMDA GÖRSEL(LER) VARSA: TAM SAHNE GÖRSEL ÜSTÜ SUNUM VEYA YAN YANA DÜZEN ══ */}
+            {(() => {
+                const stepImages: string[] = Array.isArray((step as any).images)
+                    ? (step as any).images.filter((u: any) => typeof u === 'string' && u.trim().length > 0)
+                    : [];
+                const fallbackImage = typeof (step as any).imageUrl === 'string' ? (step as any).imageUrl.trim() : '';
+                const hasStepVisuals = (stepImages.length > 0 || Boolean(fallbackImage)) && visibleSentences.length > 0;
+
+                if (!hasStepVisuals) return null;
+
+                const activeSentence = visibleSentences[activeIndex] ?? visibleSentences[0];
+                const activeImageUrl = stepImages[activeIndex] || stepImages[stepImages.length - 1] || fallbackImage;
+                const isImageRight = (step as any).imagePosition === 'right';
+                const isMasked = hideKeyTerms && !revealedKeywords[activeIndex] && /<(strong|b|mark)\b/i.test(activeSentence);
+                const isQuote = isQuoteOrRuleHtml(activeSentence);
+                const totalVisualCount = Math.max(stepImages.length || 1, sentences.length);
+
+                // 1) TAM SAHNE: BÜYÜK GÖRSEL ARKA PLANDA + ORTADA OKUNAKLI YAZI
+                if (visualViewMode !== 'split') {
+                    return (
+                        <div className={cn(
+                            "relative w-full h-full flex-1 min-h-0 flex flex-col justify-between overflow-hidden select-none bg-slate-950",
+                            isTeacher ? "rounded-none pb-20 sm:pb-24" : "rounded-3xl min-h-[65vh] pb-4 border border-white/15 shadow-2xl"
+                        )}>
+                            {/* Arka Plan Tam Ekran Görsel */}
+                            <motion.img
+                                key={activeImageUrl}
+                                src={activeImageUrl}
+                                alt={`${step.title} - Görsel ${activeIndex + 1}`}
+                                initial={animationSpeed !== 'off' ? { opacity: 0.4, scale: 1.03 } : false}
+                                animate={{ opacity: 1, scale: 1 }}
+                                transition={{ duration: 0.3 }}
+                                className="absolute inset-0 w-full h-full object-cover"
+                            />
+                            {/* Okunaklılık için yalnızca metnin olduğu kenarda yumuşak gradyan (görselin tamamı keskin kalır) */}
+                            <div
+                                className={cn(
+                                    "absolute inset-0 pointer-events-none transition-opacity duration-300",
+                                    visualViewMode === 'image-only'
+                                        ? "bg-gradient-to-b from-slate-950/35 via-transparent to-transparent"
+                                        : overlayTextPos === 'top'
+                                            ? "bg-gradient-to-b from-slate-950/90 via-slate-950/45 via-35% to-transparent"
+                                            : "bg-gradient-to-t from-slate-950/92 via-slate-950/55 via-38% to-transparent"
+                                )}
+                            />
+
+                            {/* Üst Yüzen Başlık & Görünüm Seçici */}
+                            <div className="relative z-20 flex flex-wrap items-center justify-between gap-2 px-4 sm:px-6 pt-3 sm:pt-4">
+                                <div className="flex items-center gap-2 min-w-0 px-3.5 py-1.5 rounded-full bg-slate-950/60 border border-white/20 backdrop-blur-md shadow-lg">
+                                    <Sparkles className="w-4 h-4 text-amber-300 shrink-0" />
+                                    <span className="text-xs sm:text-sm font-black text-white truncate max-w-[40vw] sm:max-w-md">
+                                        {step.title}
+                                    </span>
+                                    <span className="px-2 py-0.5 rounded-full bg-white/15 text-amber-200 text-[11px] font-black shrink-0 tabular-nums">
+                                        {activeIndex + 1} / {totalVisualCount}
+                                    </span>
+                                </div>
+
+                                <div className="flex items-center gap-1.5 px-2 py-1 rounded-full bg-slate-950/60 border border-white/20 backdrop-blur-md shadow-lg">
+                                    {visualViewMode !== 'image-only' && (
+                                        <button
+                                            type="button"
+                                            onClick={() => setOverlayTextPos(overlayTextPos === 'bottom' ? 'top' : 'bottom')}
+                                            className="h-8 px-2.5 rounded-full text-xs font-black bg-white/10 hover:bg-white/20 text-white transition-all cursor-pointer"
+                                            title="Yazıyı altta veya üstte konumlandır"
+                                        >
+                                            {overlayTextPos === 'bottom' ? '⬆ Üste Al' : '⬇ Alta Al'}
+                                        </button>
+                                    )}
+                                    <button
+                                        type="button"
+                                        onClick={() => setVisualViewMode(visualViewMode === 'image-only' ? 'overlay' : 'image-only')}
+                                        className={cn(
+                                            "h-8 px-3 rounded-full text-xs font-black transition-all cursor-pointer",
+                                            visualViewMode === 'image-only'
+                                                ? "bg-amber-400 text-slate-950"
+                                                : "bg-white/10 hover:bg-white/20 text-white"
+                                        )}
+                                        title="Sadece görseli görmek için yazıyı gizle/göster"
+                                    >
+                                        {visualViewMode === 'image-only' ? '💬 Yazıyı Göster' : '👁️ Sadece Görsel'}
+                                    </button>
+                                    <button
+                                        type="button"
+                                        onClick={() => setVisualViewMode('split')}
+                                        className="h-8 px-3 rounded-full text-xs font-black bg-white/10 hover:bg-white/20 text-white transition-all cursor-pointer"
+                                        title="Görsel ve metni yan yana göster"
+                                    >
+                                        ◫ Yan Yana
+                                    </button>
+                                    <button
+                                        type="button"
+                                        onClick={(e) => handleSpeakSentence(e, activeSentence, activeIndex)}
+                                        className={cn(
+                                            "w-8 h-8 rounded-full flex items-center justify-center transition-all cursor-pointer",
+                                            speakingIndex === activeIndex ? "bg-emerald-500 text-white" : "bg-white/10 hover:bg-white/20 text-white"
+                                        )}
+                                        title={speakingIndex === activeIndex ? "Durdur" : "Seslendir"}
+                                    >
+                                        {speakingIndex === activeIndex ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
+                                    </button>
+                                    <button
+                                        type="button"
+                                        onClick={() => setZoomedVisualUrl(activeImageUrl)}
+                                        className="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center cursor-pointer"
+                                        title="Görseli Büyüt"
+                                    >
+                                        <Maximize2 className="w-4 h-4" />
+                                    </button>
+                                </div>
+                            </div>
+
+                            {/* Zeminsiz Doğrudan Cümle Katmanı (Görseli Kapatmaz, Alt/Üst Kenarda Net Okunur) */}
+                            <div className={cn(
+                                "relative z-20 flex-1 flex flex-col px-6 sm:px-14 py-2 min-h-0 pointer-events-none",
+                                overlayTextPos === 'top' ? "justify-start pt-4 sm:pt-6" : "justify-end pb-2 sm:pb-3"
+                            )}>
+                                {visualViewMode !== 'image-only' && (
+                                    <motion.div
+                                        key={`hero-overlay-${activeIndex}-${overlayTextPos}`}
+                                        initial={animationSpeed !== 'off' ? { opacity: 0, y: overlayTextPos === 'top' ? -10 : 12 } : false}
+                                        animate={{ opacity: 1, y: 0 }}
+                                        transition={{ duration: 0.22 }}
+                                        className="w-full max-w-5xl mx-auto text-center flex flex-col items-center gap-2.5 pointer-events-auto"
+                                    >
+                                        <div
+                                            style={{
+                                                textShadow: '0 2px 6px rgba(0,0,0,0.95), 0 4px 20px rgba(0,0,0,0.9), 0 0 2px rgba(0,0,0,1)',
+                                            }}
+                                            className={cn(
+                                                "select-text break-words [overflow-wrap:anywhere] leading-snug text-white [&_strong]:text-amber-300 [&_b]:text-amber-300 [&_mark]:bg-amber-300 [&_mark]:text-slate-950 [&_mark]:px-1.5 [&_mark]:rounded",
+                                                fontClass,
+                                                fontSizeScale === 'xl' || fontSizeScale === 'huge'
+                                                    ? (!isTeacher ? "text-xl sm:text-3xl font-black" : "text-3xl sm:text-4xl md:text-5xl font-black")
+                                                    : fontSizeScale === 'lg'
+                                                        ? (!isTeacher ? "text-lg sm:text-2xl font-black" : "text-2xl sm:text-3xl md:text-4xl font-black")
+                                                        : (!isTeacher ? "text-base sm:text-xl font-bold" : "text-xl sm:text-3xl md:text-[2.15rem] font-black"),
+                                                isMasked && maskClasses
+                                            )}
+                                        >
+                                            {renderSentenceBody({
+                                                html: activeSentence,
+                                                targetIdx: activeIndex,
+                                                speechIdx: activeIndex,
+                                                allowTypewriter: activeIndex === visibleSentences.length - 1,
+                                                lightBoardMode: false,
+                                            })}
+                                        </div>
+
+                                        {isMasked && (
+                                            <div className="flex justify-center pt-1">
+                                                <button
+                                                    type="button"
+                                                    onClick={() => setRevealedKeywords(prev => ({ ...prev, [activeIndex]: true }))}
+                                                    className="px-3 py-1 rounded-full text-xs font-black bg-amber-400 hover:bg-amber-300 text-slate-950 shadow cursor-pointer"
+                                                >
+                                                    Kelimeyi Aç
+                                                </button>
+                                            </div>
+                                        )}
+                                    </motion.div>
+                                )}
+                            </div>
+                        </div>
+                    );
+                }
+
+                // 2) YAN YANA DÜZEN (İstenirse 1 tıkla geçilir)
+                return (
+                    <div className={cn("w-full flex-1 flex flex-col justify-center min-h-0", isTeacher ? "pb-20 sm:pb-24" : "pb-6")}>
+                        {isGame3D && (
+                            <div className="mb-3 flex flex-wrap items-center justify-between gap-2 px-4 py-2.5 rounded-2xl bg-slate-900/90 border border-amber-400/35 text-amber-200">
+                                <h2 className="font-black text-base sm:text-xl truncate">{step.title}</h2>
+                                <span className="text-xs font-black px-3 py-1 rounded-full bg-amber-400/20 border border-amber-300/40">
+                                    {activeIndex + 1} / {sentences.length}
+                                </span>
+                            </div>
+                        )}
+                        <div className={cn(
+                            "w-full rounded-3xl border-2 p-3.5 sm:p-5 md:p-6 shadow-2xl grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-6 items-center",
+                            isSketchnote
+                                ? "bg-[#fffdf7] border-[3px] border-[#1e293b] shadow-[6px_6px_0_#1e293b] text-slate-900"
+                                : isEditorialGold
+                                    ? "bg-[#fffdf9]/96 border-[#c8a24a]/55 text-slate-900 shadow-[0_24px_60px_rgba(120,85,20,0.12)]"
+                                    : isLightBoard
+                                        ? "bg-white border-slate-200 text-slate-900 shadow-xl"
+                                        : "bg-slate-900/88 border-white/15 text-white backdrop-blur-2xl"
+                        )}>
+                            {/* GÖRSEL PANELİ */}
+                            <div className={cn(
+                                "lg:col-span-5 flex flex-col gap-2 min-w-0",
+                                isImageRight && "lg:order-2"
+                            )}>
+                                <div
+                                    onClick={() => setZoomedVisualUrl(activeImageUrl)}
+                                    className={cn(
+                                        "group relative w-full aspect-[4/3] max-h-[54vh] rounded-2xl overflow-hidden cursor-zoom-in border-2 shadow-lg",
+                                        isSketchnote
+                                            ? "border-[#1e293b] shadow-[4px_4px_0_#1e293b]"
+                                            : isEditorialGold
+                                                ? "border-[#c8a24a]/60"
+                                                : isLightBoard
+                                                    ? "border-indigo-200"
+                                                    : "border-white/15"
+                                    )}
+                                >
+                                    <motion.img
+                                        key={activeImageUrl}
+                                        src={activeImageUrl}
+                                        alt={`${step.title} - Görsel ${activeIndex + 1}`}
+                                        initial={animationSpeed !== 'off' ? { opacity: 0, scale: 1.03 } : false}
+                                        animate={{ opacity: 1, scale: 1 }}
+                                        transition={{ duration: 0.25 }}
+                                        className="w-full h-full object-cover"
+                                    />
+                                    <div className="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full text-[11px] font-black bg-slate-950/75 text-white backdrop-blur-md border border-white/20">
+                                        Görsel {activeIndex + 1} / {totalVisualCount}
+                                    </div>
+                                    <button
+                                        type="button"
+                                        onClick={(e) => { e.stopPropagation(); setZoomedVisualUrl(activeImageUrl); }}
+                                        className="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-slate-950/75 hover:bg-slate-900 text-white flex items-center justify-center border border-white/20 opacity-85 group-hover:opacity-100 transition-opacity cursor-pointer"
+                                        title="Görseli Büyüt"
+                                    >
+                                        <Maximize2 className="w-4 h-4" />
+                                    </button>
+                                </div>
+                            </div>
+
+                            {/* KONU CÜMLESİ PANELİ */}
+                            <div className={cn(
+                                "lg:col-span-7 flex flex-col justify-between gap-4 min-w-0 h-full",
+                                isImageRight && "lg:order-1"
+                            )}>
+                                <div className="flex items-center justify-between gap-2">
+                                    <span className={cn(
+                                        "px-3 py-1 rounded-full text-xs font-black uppercase tracking-wider border",
+                                        isEditorialGold
+                                            ? "bg-[#0f5132] text-amber-100 border-[#c8a24a]"
+                                            : isSketchnote
+                                                ? "bg-[#fef08a] text-[#854d0e] border-[#1e293b]"
+                                                : isLightBoard
+                                                    ? "bg-indigo-600 text-white border-indigo-500"
+                                                    : "bg-indigo-500/25 text-indigo-200 border-indigo-400/40"
+                                    )}>
+                                        {isQuote ? '✦ Ayet / Hadis / İlke' : `Madde ${activeIndex + 1} / ${sentences.length}`}
+                                    </span>
+
+                                    <div className="flex items-center gap-1.5">
+                                        <button
+                                            type="button"
+                                            onClick={() => setVisualViewMode('overlay')}
+                                            className={cn(
+                                                "px-2.5 py-1 rounded-xl text-xs font-black border cursor-pointer",
+                                                (isLightBoard || isSketchnote || isEditorialGold) ? "bg-indigo-50 hover:bg-indigo-100 text-indigo-800 border-indigo-200" : "bg-white/10 hover:bg-white/20 text-white border-white/15"
+                                            )}
+                                            title="Tam Sahne (Görsel Üzerinde Yazı)"
+                                        >
+                                            🖼️ Tam Sahne
+                                        </button>
+                                        {isMasked && (
+                                            <button
+                                                type="button"
+                                                onClick={() => setRevealedKeywords(prev => ({ ...prev, [activeIndex]: true }))}
+                                                className="px-3 py-1 rounded-xl text-xs font-black bg-amber-400 hover:bg-amber-300 text-slate-950 cursor-pointer"
+                                            >
+                                                Kelimeyi Aç
+                                            </button>
+                                        )}
+                                        <button
+                                            type="button"
+                                            onClick={(e) => handleSpeakSentence(e, activeSentence, activeIndex)}
+                                            className={cn(
+                                                "w-9 h-9 rounded-xl border flex items-center justify-center transition-all cursor-pointer",
+                                                speakingIndex === activeIndex
+                                                    ? "bg-emerald-500 text-white border-emerald-400"
+                                                    : (isLightBoard || isSketchnote)
+                                                        ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-200"
+                                                        : "bg-white/10 hover:bg-white/20 text-white border-white/15"
+                                            )}
+                                            title={speakingIndex === activeIndex ? "Durdur" : "Seslendir"}
+                                        >
+                                            {speakingIndex === activeIndex ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
+                                        </button>
+                                    </div>
+                                </div>
+
+                                {/* Ana Konu Cümlesi */}
+                                <motion.div
+                                    key={`split-text-${activeIndex}`}
+                                    initial={animationSpeed !== 'off' ? { opacity: 0, x: 10 } : false}
+                                    animate={{ opacity: 1, x: 0 }}
+                                    transition={{ duration: 0.22 }}
+                                    className={cn(
+                                        "my-auto select-text break-words [overflow-wrap:anywhere] leading-snug",
+                                        fontClass,
+                                        fontSizeScale === 'xl' || fontSizeScale === 'huge'
+                                            ? (!isTeacher ? "text-xl sm:text-3xl font-black" : "text-2xl sm:text-4xl md:text-5xl font-black")
+                                            : fontSizeScale === 'lg'
+                                                ? (!isTeacher ? "text-lg sm:text-2xl font-black" : "text-2xl sm:text-3xl md:text-4xl font-black")
+                                                : (!isTeacher ? "text-base sm:text-xl font-bold" : "text-xl sm:text-2xl md:text-3xl font-black"),
+                                        isSketchnote
+                                            ? "text-[#1e293b] [&_strong]:bg-[#fef08a] [&_strong]:text-[#854d0e] [&_strong]:px-1.5 [&_strong]:rounded"
+                                            : (isEditorialGold || isLightBoard)
+                                                ? "text-slate-900"
+                                                : "text-white [&_strong]:text-amber-300",
+                                        isMasked && maskClasses
+                                    )}
+                                >
+                                    {renderSentenceBody({
+                                        html: activeSentence,
+                                        targetIdx: activeIndex,
+                                        speechIdx: activeIndex,
+                                        allowTypewriter: activeIndex === visibleSentences.length - 1,
+                                        lightBoardMode: isSketchnote || isLightBoard,
+                                    })}
+                                </motion.div>
+
+                                {/* Alt Slayt Geçiş & Madde Sekmeleri */}
+                                {visibleSentences.length > 1 && (
+                                    <div className={cn(
+                                        "pt-3 border-t flex items-center justify-between gap-2",
+                                        (isLightBoard || isSketchnote || isEditorialGold) ? "border-slate-200" : "border-white/10"
+                                    )}>
+                                        <button
+                                            type="button"
+                                            onClick={() => setManualFocusIndex(Math.max(0, activeIndex - 1))}
+                                            disabled={activeIndex === 0}
+                                            className={cn(
+                                                "h-9 px-3 rounded-xl border text-xs font-black flex items-center gap-1 cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed",
+                                                (isLightBoard || isSketchnote || isEditorialGold) ? "bg-slate-100 hover:bg-slate-200 border-slate-300 text-slate-800" : "bg-white/10 hover:bg-white/20 border-white/15 text-white"
+                                            )}
+                                        >
+                                            <ChevronLeft className="w-4 h-4" /> Önceki
+                                        </button>
+                                        <div className="flex items-center gap-1.5">
+                                            {visibleSentences.map((_, idx) => (
+                                                <button
+                                                    key={idx}
+                                                    type="button"
+                                                    onClick={() => setManualFocusIndex(idx)}
+                                                    className={cn(
+                                                        "h-7 min-w-7 px-2 rounded-lg text-xs font-black border transition-all cursor-pointer",
+                                                        idx === activeIndex
+                                                            ? (isEditorialGold ? "bg-[#0f5132] text-amber-100 border-[#c8a24a]" : "bg-indigo-600 text-white border-indigo-400")
+                                                            : ((isLightBoard || isSketchnote || isEditorialGold) ? "bg-slate-100 text-slate-600 border-slate-200" : "bg-white/10 text-slate-300 border-white/15")
+                                                    )}
+                                                >
+                                                    {idx + 1}
+                                                </button>
+                                            ))}
+                                        </div>
+                                        <button
+                                            type="button"
+                                            onClick={() => setManualFocusIndex(Math.min(visibleSentences.length - 1, activeIndex + 1))}
+                                            disabled={activeIndex >= visibleSentences.length - 1}
+                                            className={cn(
+                                                "h-9 px-3 rounded-xl border text-xs font-black flex items-center gap-1 cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed",
+                                                (isLightBoard || isSketchnote || isEditorialGold) ? "bg-slate-100 hover:bg-slate-200 border-slate-300 text-slate-800" : "bg-white/10 hover:bg-white/20 border-white/15 text-white"
+                                            )}
+                                        >
+                                            Sonraki <ChevronRight className="w-4 h-4" />
+                                        </button>
+                                    </div>
+                                )}
+                            </div>
+                        </div>
+                    </div>
+                );
+            })()}
+
             {/* ══ 3D OYUN MODU: SABİT ZEMİN PANOSU (KARTSIZ, YAZILAR SABİT ZEMİN ÜZERİNE GELİR) ══ */}
-            {isGame3D ? (
+            {!(Array.isArray((step as any).images) && (step as any).images.some(Boolean)) && !(typeof (step as any).imageUrl === 'string' && (step as any).imageUrl.trim()) && (isGame3D ? (
                 <div className="w-full flex-1 h-full flex flex-col items-center justify-center py-2 px-1 sm:px-3">
                     {/* SABİT BOYUTLU GENİŞ ZEMİN (EKRANI KAPLAR, YAZILAR GELDİKÇE BOYUT ATLAMAZ) */}
                     <div 
@@ -1736,7 +2153,7 @@ export function ContentListPlayer({
                 )}
             </div>
             );
-            })()}
+            })())}
         </div>
     );
 }

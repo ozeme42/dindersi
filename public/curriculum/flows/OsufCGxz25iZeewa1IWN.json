@@ -11,7 +11,7 @@
     "type": "objectiveList",
     "title": "🎯 Öğrenme Hedefleri",
     "items": [
-      "Esmayıhüsna kavramını ve Yüce Allah'ın güzel isimlerinin önemini kavrayabileceksiniz.",
+      "Esmâ-i Hüsnâ kavramını ve Yüce Allah'ın güzel isimlerinin önemini kavrayabileceksiniz.",
       "el-Muktedir, el-Hakîm ve el-Cemîl isimlerinin anlamlarını ve hayatımızdaki yansımalarını açıklayabileceksiniz.",
       "Kâinattaki ilahi düzeni, hikmeti ve estetiği fark ederek tezekkür bilinci kazanabileceksiniz."
     ],
@@ -22,36 +22,36 @@
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Esmayıhüsna",
-        "definition": "Yüce Allah'ın yüceliğini ve yetkinliğini ifade eden en güzel isimleridir."
+        "concept": "Esmâ-i Hüsnâ",
+        "definition": ""
       },
       {
         "concept": "el-Muktedir",
-        "definition": "Her şeye gücü yeten ve dilediğini gerçekleştiren Yüce Allah'tır."
+        "definition": ""
       },
       {
         "concept": "el-Hakîm",
-        "definition": "Her işinde hikmet ve amaç bulunan, her şeyi kusursuz düzenleyendir."
+        "definition": ""
       },
       {
         "concept": "el-Cemîl",
-        "definition": "Mutlak güzellik sahibi olan ve yarattıklarına güzellik bahşedendir."
+        "definition": ""
       },
       {
         "concept": "Kudret",
-        "definition": "Allah'ın her şeye güç yetirebilme yetkinliğini temsil eden sıfatıdır."
+        "definition": ""
       },
       {
         "concept": "Hikmet",
-        "definition": "Bir işin doğru, yerinde ve amaca uygun şekilde gerçekleştirilmesidir."
+        "definition": ""
       },
       {
         "concept": "Tezekkür",
-        "definition": "Allah'ın isim ve sıfatlarını düşünerek hatırlamak ve şükretmektir."
+        "definition": ""
       },
       {
         "concept": "İhsan",
-        "definition": "Yaptığı her işi en güzel ve özenli biçimde yerine getirmektir."
+        "definition": ""
       }
     ],
     "isPublished": true
@@ -76,7 +76,7 @@
   {
     "type": "sentenceScramble",
     "title": "Cümle Düzeltme",
-    "correctSentence": "Esmayıhüsna, kâinattaki ilahi sanatın ve sonsuz kudretin en güzel yansımasıdır.",
+    "correctSentence": "Esmâ-i Hüsnâ, kâinattaki ilahi sanatın ve sonsuz kudretin en güzel yansımasıdır.",
     "scrambledSentence": "kâinattaki Hüsnâ, Esmâ-i sanatın sonsuz ve ilahi kudretin yansımasıdır. güzel en",
     "isPublished": true
   },
@@ -87,7 +87,7 @@
     "items": [
       {
         "number": 1,
-        "title": "1. Esmayıhüsna ve el-Muktedir"
+        "title": "1. Esmâ-i Hüsnâ ve el-Muktedir"
       },
       {
         "number": 2,
@@ -102,8 +102,8 @@
   },
   {
     "type": "content",
-    "title": "1. Esmayıhüsna ve el-Muktedir",
-    "content": "<ul><li><mark>Esmayıhüsna</mark>, Yüce Allah'ın Kur'an ve hadislerde zikredilen en güzel isimleridir.</li><li><mark>el-Muktedir</mark>; sonsuz kudret ve kuvvet sahibi, hiçbir şey karşısında aciz kalmayan demektir.</li><li>İnsan kendi acizliğini bilip kibre düşmemeli, her işinde Allah'ın kudretine sığınmalıdır.</li></ul>",
+    "title": "1. Esmâ-i Hüsnâ ve el-Muktedir",
+    "content": "<ul><li><mark>Esmâ-i Hüsnâ</mark>, Yüce Allah'ın Kur'an ve hadislerde zikredilen en güzel isimleridir.</li><li><mark>el-Muktedir</mark>; sonsuz kudret ve kuvvet sahibi, hiçbir şey karşısında aciz kalmayan demektir.</li><li>İnsan kendi acizliğini bilip kibre düşmemeli, her işinde Allah'ın kudretine sığınmalıdır.</li></ul>",
     "isPublished": true
   },
   {
@@ -118,7 +118,7 @@
         "options": [
           "el-Muktedir",
           "el-Hakîm",
-          "Esmayıhüsna",
+          "Esmâ-i Hüsnâ",
           "el-Cemîl"
         ],
         "correctAnswerIndex": 2
@@ -161,7 +161,7 @@
     "blanks": [
       {
         "id": "1",
-        "targetWord": "Esmayıhüsna",
+        "targetWord": "Esmâ-i Hüsnâ",
         "hint": "Allah'ın en güzel isimlerinin genel adı"
       },
       {
@@ -254,7 +254,7 @@
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Esmayıhüsna",
+        "term": "Esmâ-i Hüsnâ",
         "definition": "Yüce Allah'ın yüceliğini ve yetkinliğini ifade eden en güzel isimleridir."
       },
       {
@@ -292,9 +292,9 @@
     "title": "Anagram Kartları",
     "cards": [
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Esmayıhüsna\"",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Esmâ-i Hüsnâ\"",
         "scrambledWord": "EÂMS-İ SÜHÂN",
-        "correctAnswer": "Esmayıhüsna"
+        "correctAnswer": "Esmâ-i Hüsnâ"
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"el-Muktedir\"",
@@ -338,7 +338,7 @@
     "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
     "noteTitle": "4. Allah’ın Güzel İsimleri: Muktedir, Hakim, Cemil - Önemli Ders Notları & Anahtar Kavramlar",
     "notes": [
-      "Esmayıhüsna, Yüce Allah'ın en güzel isimleridir.",
+      "Esmâ-i Hüsnâ, Yüce Allah'ın en güzel isimleridir.",
       "el-Muktedir ismi Allah'ın sonsuz kudret ve kuvvet sahibi olduğunu bildirir.",
       "el-Hakîm ismi her işin ilim ve hikmetle yapıldığını gösterir.",
       "el-Cemîl ismi Allah'ın mutlak güzellik sahibi olduğunu ve güzelliği sevdiğini ifade eder.",
@@ -346,7 +346,7 @@
     ],
     "conceptDefinitions": [
       {
-        "concept": "Esmayıhüsna",
+        "concept": "Esmâ-i Hüsnâ",
         "definition": "Yüce Allah'ın yüceliğini ve yetkinliğini ifade eden en güzel isimleridir."
       },
       {
@@ -385,7 +385,7 @@
     "type": "categoryTable",
     "title": "📊 4. Allah’ın Güzel İsimleri: Muktedir, Hakim, Cemil Anlam Haritası",
     "tableTitle": "Konunun Temel Boyutları ve Örnekleri",
-    "description": "Esmayıhüsna'nın hayatımıza yansıyan yönlerini kategorize edelim:",
+    "description": "Esmâ-i Hüsnâ'nın hayatımıza yansıyan yönlerini kategorize edelim:",
     "categories": [
       {
         "name": "Kudret Boyutu",
@@ -423,8 +423,8 @@
   {
     "type": "sentenceScramble",
     "title": "🧩 Cümle Kurma 1",
-    "correctSentence": "Esmayıhüsna Allah'ın en güzel isimleridir.",
-    "scrambledSentence": "güzel Allah'ın en isimleridir. Esmayıhüsna",
+    "correctSentence": "Esmâ-i Hüsnâ Allah'ın en güzel isimleridir.",
+    "scrambledSentence": "güzel Allah'ın en isimleridir. Esmâ-i Hüsnâ",
     "isPublished": true
   },
   {
@@ -506,12 +506,12 @@
     "title": "✏️ Boşluk Doldurma 1",
     "sentenceWithBlank": "Yüce Allah'ın en güzel isimlerine ___ adı verilir.",
     "options": [
-      "Esmayıhüsna",
+      "Esmâ-i Hüsnâ",
       "Hikmet",
       "Kudret",
       "İhsan"
     ],
-    "correctAnswer": "Esmayıhüsna",
+    "correctAnswer": "Esmâ-i Hüsnâ",
     "isPublished": true
   },
   {

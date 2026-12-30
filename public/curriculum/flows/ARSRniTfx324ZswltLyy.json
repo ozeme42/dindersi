@@ -24,35 +24,35 @@
     "items": [
       {
         "concept": "Amel",
-        "definition": "İnsanın hem bu dünyada hem de ahirette karşılığını göreceği söz, iş ve davranışların tamamına amel denir."
+        "definition": ""
       },
       {
         "concept": "Dua",
-        "definition": "Allah'a yönelerek nimetler için şükretme, zorluklarda yardım dileme ve O'na yakarışta bulunma ibadetine dua denir."
+        "definition": ""
       },
       {
         "concept": "Takva",
-        "definition": "Allah'a karşı sorumluluk bilinciyle hareket etmek ve O'nun emir ve yasaklarına uygun davranmaya takva denir."
+        "definition": ""
       },
       {
         "concept": "Riya",
-        "definition": "Allah'ın rızasını değil, insanların beğenisini kazanmak amacıyla ibadet ve iyilik yapmaya riya denir."
+        "definition": ""
       },
       {
         "concept": "İhlas",
-        "definition": "Tüm söz ve davranışlarda yalnızca Allah'ın rızasını gözetmek, işi gösterişten uzak yapmaya ihlas denir."
+        "definition": ""
       },
       {
         "concept": "İhsan",
-        "definition": "Allah'ın her an bizi görüp gözettiğini bilerek ibadetleri ve iyilikleri en güzel şekilde yapmaya ihsan denir."
+        "definition": ""
       },
       {
         "concept": "Salat",
-        "definition": "Kur'an-ı Kerim'de ibadet ve namaz için kullanılan terimdir."
+        "definition": ""
       },
       {
         "concept": "Hamt",
-        "definition": "Bütün övgü türlerini içeren, sevgi ve tazimle Allah'a yönelen övgü ve şükürdür."
+        "definition": ""
       }
     ],
     "isPublished": true
@@ -268,27 +268,27 @@
     "cards": [
       {
         "term": "Amel",
-        "definition": "İnsanın hem bu dünyada hem de ahirette karşılığını göreceği söz, iş ve davranışların tamamına amel denir."
+        "definition": "Hem bu dünyada hem de öteki dünyada karşılığı olan işler"
       },
       {
         "term": "Dua",
-        "definition": "Allah'a yönelerek nimetler için şükretme, zorluklarda yardım dileme ve O'na yakarışta bulunma ibadetine dua denir."
+        "definition": "Nimetlere şükretme ve zorluklarda yardım dileme ibadeti"
       },
       {
         "term": "Takva",
-        "definition": "Allah'a karşı sorumluluk bilinciyle hareket etmek ve O'nun emir ve yasaklarına uygun davranmaya takva denir."
+        "definition": "Yaratıcı'ya karşı sorumluluk bilincinde olmak"
       },
       {
         "term": "Riya",
-        "definition": "Allah'ın rızasını değil, insanların beğenisini kazanmak amacıyla ibadet ve iyilik yapmaya riya denir."
+        "definition": "Gösteriş için yapılan ibadetlere veya işler"
       },
       {
         "term": "İhlas",
-        "definition": "Tüm söz ve davranışlarda yalnızca Allah'ın rızasını gözetmek, işi gösterişten uzak yapmaya ihlas denir."
+        "definition": "Tüm eylem ve sözlerde yalnızca Yaratıcı'nın rızasını gözetmek"
       },
       {
         "term": "İhsan",
-        "definition": "Allah'ın her an bizi görüp gözettiğini bilerek ibadetleri ve iyilikleri en güzel şekilde yapmaya ihsan denir."
+        "definition": "Kişinin, Yaratıcı'yı görüyormuş gibi ibadet etmesi"
       },
       {
         "term": "Salat",
@@ -360,27 +360,27 @@
     "conceptDefinitions": [
       {
         "concept": "Amel",
-        "definition": "İnsanın hem bu dünyada hem de ahirette karşılığını göreceği söz, iş ve davranışların tamamına amel denir."
+        "definition": "Hem bu dünyada hem de öteki dünyada karşılığı olan işler"
       },
       {
         "concept": "Dua",
-        "definition": "Allah'a yönelerek nimetler için şükretme, zorluklarda yardım dileme ve O'na yakarışta bulunma ibadetine dua denir."
+        "definition": "Nimetlere şükretme ve zorluklarda yardım dileme ibadeti"
       },
       {
         "concept": "Takva",
-        "definition": "Allah'a karşı sorumluluk bilinciyle hareket etmek ve O'nun emir ve yasaklarına uygun davranmaya takva denir."
+        "definition": "Yaratıcı'ya karşı sorumluluk bilincinde olmak"
       },
       {
         "concept": "Riya",
-        "definition": "Allah'ın rızasını değil, insanların beğenisini kazanmak amacıyla ibadet ve iyilik yapmaya riya denir."
+        "definition": "Gösteriş için yapılan ibadetlere veya işler"
       },
       {
         "concept": "İhlas",
-        "definition": "Tüm söz ve davranışlarda yalnızca Allah'ın rızasını gözetmek, işi gösterişten uzak yapmaya ihlas denir."
+        "definition": "Tüm eylem ve sözlerde yalnızca Yaratıcı'nın rızasını gözetmek"
       },
       {
         "concept": "İhsan",
-        "definition": "Allah'ın her an bizi görüp gözettiğini bilerek ibadetleri ve iyilikleri en güzel şekilde yapmaya ihsan denir."
+        "definition": "Kişinin, Yaratıcı'yı görüyormuş gibi ibadet etmesi"
       },
       {
         "concept": "Salat",

@@ -1,13 +1,13 @@
 {
-  "activitySentences": [
-    "Hinduizm tarihte tek bir dönemde ortaya çıkmamıştır.",
-    "Hindular dinleri için Sanatana Dharma ifadesini kullanır.",
-    "Brahma yaratıcı tanrı olarak kabul edilir.",
-    "Kast sisteminde sınıflar arası geçiş yoktur.",
-    "Reenkarnasyon ruh göçü anlamına gelmektedir.",
-    "Karma inancı kişinin eylemlerinin sonucunu belirler.",
-    "Vedalar en eski kutsal metinler arasındadır.",
-    "Yoga zihni ve bedeni kontrol etme tekniğidir."
+  "notes": [
+    "1. Hinduizm, belirli bir kurucusu olmayan, uzun bir sürede farklı inançların karışımıyla oluşan çok tanrılı bir dindir.",
+    "2. Hindular kendi dinleri için ezeli yasa anlamına gelen 'Sanatana Dharma' ifadesini kullanırlar.",
+    "3. Hinduizm'de Brahma yaratıcı, Vişnu koruyucu, Şiva ise yok edici olarak inanılan üç temel tanrıdır.",
+    "4. Toplumun doğumla belirlenen sınıflara ayrıldığı Kast sistemi, Hinduizm'in en belirgin özelliklerinden biridir.",
+    "5. Ruhun tekrar bedenlenerek dünyaya gelmesi inancına reenkarnasyon veya samsara denir.",
+    "6. Kişinin dünyadaki eylemlerinin gelecekteki yaşamını belirlemesi inancına karma adı verilir.",
+    "7. Vedalar Hinduizm'in en eski ve ilham edilen kutsal metinleri arasında yer alır.",
+    "8. Yoga, zihinsel ve bedensel bağlardan kurtulup ebedi kurtuluşa ulaşmak için yapılan önemli bir ritüeldir."
   ],
   "concepts": [
     "Hinduizm",
@@ -26,21 +26,10 @@
     "Mandir",
     "Ganj Nehri"
   ],
-  "updatedAt": "2026-12-27T20:21:03.594Z",
-  "notes": [
-    "1. Hinduizm, belirli bir kurucusu olmayan, uzun bir sürede farklı inançların karışımıyla oluşan çok tanrılı bir dindir.",
-    "2. Hindular kendi dinleri için ezeli yasa anlamına gelen 'Sanatana Dharma' ifadesini kullanırlar.",
-    "3. Hinduizm'de Brahma yaratıcı, Vişnu koruyucu, Şiva ise yok edici olarak inanılan üç temel tanrıdır.",
-    "4. Toplumun doğumla belirlenen sınıflara ayrıldığı Kast sistemi, Hinduizm'in en belirgin özelliklerinden biridir.",
-    "5. Ruhun tekrar bedenlenerek dünyaya gelmesi inancına reenkarnasyon veya samsara denir.",
-    "6. Kişinin dünyadaki eylemlerinin gelecekteki yaşamını belirlemesi inancına karma adı verilir.",
-    "7. Vedalar Hinduizm'in en eski ve ilham edilen kutsal metinleri arasında yer alır.",
-    "8. Yoga, zihinsel ve bedensel bağlardan kurtulup ebedi kurtuluşa ulaşmak için yapılan önemli bir ritüeldir."
-  ],
   "conceptDefinitions": [
     {
-      "definition": "Ezeli yasa anlamına gelen ve mensuplarının kendi inançları için kullanmayı tercih ettiği ifade.",
-      "concept": "Sanatana Dharma"
+      "concept": "Sanatana Dharma",
+      "definition": "Ezeli yasa anlamına gelen ve mensuplarının kendi inançları için kullanmayı tercih ettiği ifade."
     },
     {
       "concept": "Brahma",
@@ -51,12 +40,12 @@
       "definition": "Çok tanrılı inanç sisteminde koruyucu niteliğe sahip olan tanrı."
     },
     {
-      "definition": "Çok tanrılı inanç sisteminde yok edici niteliğe sahip olan tanrı.",
-      "concept": "Şiva"
+      "concept": "Şiva",
+      "definition": "Çok tanrılı inanç sisteminde yok edici niteliğe sahip olan tanrı."
     },
     {
-      "definition": "Toplumun doğumla belirlenen, sınıflar arası geçişe izin vermeyen katı tabakalara ayrıldığı sosyal yapı.",
-      "concept": "Kast Sistemi"
+      "concept": "Kast Sistemi",
+      "definition": "Toplumun doğumla belirlenen, sınıflar arası geçişe izin vermeyen katı tabakalara ayrıldığı sosyal yapı."
     },
     {
       "concept": "Reenkarnasyon",
@@ -67,16 +56,16 @@
       "definition": "Kişinin veya canlının düşünce, söz veya eylem olarak bu dünyada yaptıklarının gelecekteki yaşamını belirlemesi kuralı."
     },
     {
-      "definition": "Rahiplere ilham edilen ve en eski kutsal metinler olarak kabul edilen yazıtlar.",
-      "concept": "Vedalar"
+      "concept": "Vedalar",
+      "definition": "Rahiplere ilham edilen ve en eski kutsal metinler olarak kabul edilen yazıtlar."
     },
     {
-      "definition": "Her türlü çile ve meditasyon usullerini içeren, bedeni ve zihni kontrol etme tekniği.",
-      "concept": "Yoga"
+      "concept": "Yoga",
+      "definition": "Her türlü çile ve meditasyon usullerini içeren, bedeni ve zihni kontrol etme tekniği."
     },
     {
       "concept": "Mandir",
-      "definition": "Hinduizm ve Budizm'de ibadet etmek ve kutsal sayılan yerlere gitmek amacıyla inşa edilen kutsal tapınaklara mandir denir."
+      "definition": "Tapınaklara verilen isim."
     },
     {
       "concept": "Hinduizm",
@@ -98,5 +87,16 @@
       "concept": "Ganj Nehri",
       "definition": "Suları içerisinde yıkanmanın insanı günahlardan arındırdığına inanılan kutsal su kaynağı."
     }
-  ]
+  ],
+  "activitySentences": [
+    "Hinduizm tarihte tek bir dönemde ortaya çıkmamıştır.",
+    "Hindular dinleri için Sanatana Dharma ifadesini kullanır.",
+    "Brahma yaratıcı tanrı olarak kabul edilir.",
+    "Kast sisteminde sınıflar arası geçiş yoktur.",
+    "Reenkarnasyon ruh göçü anlamına gelmektedir.",
+    "Karma inancı kişinin eylemlerinin sonucunu belirler.",
+    "Vedalar en eski kutsal metinler arasındadır.",
+    "Yoga zihni ve bedeni kontrol etme tekniğidir."
+  ],
+  "updatedAt": "2026-12-12T17:08:45.741Z"
 }
