@@ -986,7 +986,10 @@ export function AnagramGame({ step, onAnswer, answer, isAnswerRevealed, onCorrec
     return (
         <div
             className={cn(
-                "relative w-full h-full min-h-[72vh] flex flex-col justify-between gap-4 md:gap-6 p-4 sm:p-6 md:p-8 rounded-3xl overflow-hidden transition-colors duration-500",
+                "relative w-full h-full flex flex-col justify-between gap-4 md:gap-6 overflow-hidden transition-colors duration-500",
+                (isFullscreen || isTeacher)
+                    ? "min-h-0 rounded-none border-0 p-3 sm:p-5 md:p-6 pb-20"
+                    : "min-h-[72vh] p-4 sm:p-6 md:p-8 rounded-3xl",
                 themeStyles.arenaClass
             )}
             style={themeStyles.arenaGlow ? { backgroundImage: `radial-gradient(circle at 20% 15%, ${themeStyles.arenaGlow}, transparent 55%)` } : undefined}
@@ -1143,8 +1146,15 @@ export function AnagramGamePlayer({ step, onAnswered, isTeacher, isFullscreen, p
     if (!currentCard) return null;
 
     return (
-        <div className="w-full h-full flex flex-col justify-between gap-3 relative p-1 sm:p-2">
-             <div className={cn("flex justify-between items-center px-4 py-2.5 rounded-2xl border-2 backdrop-blur-md shrink-0", headerTheme.headerBarClass)}>
+        <div className={cn(
+            "w-full h-full flex flex-col justify-between relative",
+            (isFullscreen || isTeacher) ? "gap-0 p-0" : "gap-3 p-1 sm:p-2"
+        )}>
+             <div className={cn(
+                 "flex justify-between items-center px-4 py-2.5 border-b backdrop-blur-md shrink-0",
+                 (isFullscreen || isTeacher) ? "rounded-none border-x-0 border-t-0" : "rounded-2xl border-2",
+                 headerTheme.headerBarClass
+             )}>
                  <div className={cn("font-black uppercase tracking-widest text-xs md:text-sm px-3.5 py-1 rounded-full border-2 border-b-2", headerTheme.headerPillClass)}>
                     Kelime {currentCardIndex + 1} / {step.cards.length}
                 </div>
@@ -1329,9 +1339,12 @@ export function SentenceScrambleGame({
     return (
         <div
             className={cn(
-                "w-full h-full min-h-[72vh] flex flex-col justify-between gap-4 md:gap-6 p-4 sm:p-6 md:p-8 rounded-3xl text-center overflow-hidden shadow-2xl transition-colors duration-300",
+                "w-full h-full flex flex-col justify-between gap-4 md:gap-6 text-center overflow-hidden shadow-2xl transition-colors duration-300",
+                (isFullscreen || isTeacher)
+                    ? "min-h-0 rounded-none border-0 p-3 sm:p-5 md:p-6 pb-20"
+                    : "min-h-[72vh] p-4 sm:p-6 md:p-8 rounded-3xl",
                 isGame3D
-                    ? "border-[3px] border-[#8b562b] bg-[#5b3314]"
+                    ? ((isFullscreen || isTeacher) ? "bg-[#5b3314]" : "border-[3px] border-[#8b562b] bg-[#5b3314]")
                     : themeStyles.arenaClass
             )}
             style={isGame3D
@@ -2541,7 +2554,10 @@ export function MatchingPlayer({
     };
 
     return (
-        <div className="w-full h-full flex flex-col justify-between overflow-y-auto md:overflow-hidden p-1.5 sm:p-3 md:p-4 select-none">
+        <div className={cn(
+            "w-full h-full flex flex-col justify-between overflow-y-auto md:overflow-hidden select-none",
+            (isFullscreen || isTeacher) ? "p-2 sm:p-4 pb-20" : "p-1.5 sm:p-3 md:p-4"
+        )}>
             {/* ══ 1. ÜST BİLGİ & KONTROL ÇUBUĞU (KOMPAKT SABİT BAR) ══ */}
             <div className={cn(
                 "w-full min-h-12 md:min-h-14 py-1.5 flex-shrink-0 flex flex-wrap items-center justify-between gap-2 px-2.5 sm:px-4 rounded-2xl border mb-2 md:mb-3 shadow-md",

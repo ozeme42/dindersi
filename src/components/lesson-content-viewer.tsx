@@ -358,7 +358,8 @@ export function LessonContentViewer({
     const currentStep = useMemo(() => steps[currentStepIndex], [steps, currentStepIndex]);
 
     // Görsel veya HTML Slide adımı mı?
-    const isImmersiveStep = ['visual', 'htmlSlide', 'pdfSlide'].includes(currentStep?.type || '');
+    const isGameSlideStep = isTeacher && ['activityLink', 'miniGame', 'anagram', 'anagramGame', 'kelimeDahasi', 'sentenceScramble', 'matching', 'conceptMatching'].includes(currentStep?.type || '');
+    const isImmersiveStep = ['visual', 'htmlSlide', 'pdfSlide'].includes(currentStep?.type || '') || isGameSlideStep;
     const isHtmlSlideStep = currentStep?.type === 'htmlSlide';
 
     useEffect(() => {
@@ -1230,7 +1231,7 @@ export function LessonContentViewer({
             onTouchEnd={handleTouchEnd}
             className={cn(
                 "flex-1 relative w-full", 
-                (isFullWidthStep && !isMobile) ? "overflow-hidden" : `overflow-y-auto overflow-x-hidden scrollbar-thin scrollbar-thumb-indigo-500/20 scrollbar-track-transparent ${isTeacher && isFullscreen && !isImmersiveStep ? 'pb-20' : (isTeacher ? 'pb-24' : (isFullWidthStep ? 'pb-0' : 'pb-16'))}`
+                (isFullWidthStep && !isMobile) ? "overflow-hidden" : `overflow-y-auto overflow-x-hidden scrollbar-thin scrollbar-thumb-indigo-500/20 scrollbar-track-transparent ${isImmersiveStep ? 'pb-0' : (isTeacher && isFullscreen ? 'pb-20' : (isTeacher ? 'pb-24' : (isFullWidthStep ? 'pb-0' : 'pb-16')))}`
             )}
         >
              {!isTeacher && !isFullWidthStep && animationSpeed !== 'off' && !isPerfMode && (

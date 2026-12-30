@@ -31,6 +31,7 @@ interface MiniGamePlayerProps {
   step: MiniGameStep;
   isSmartboard?: boolean;
   isStandalone?: boolean;
+  isEmbeddedSlide?: boolean;
   hideHeaderOnMobile?: boolean;
   className?: string;
   courseId?: string;
@@ -237,7 +238,8 @@ const KELIME_SABLONLARI = ['eslesen-ciftler', 'eslestir', 'bil-bakalim', 'acik-u
 export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({ 
   step, 
   isSmartboard = false, 
-  isStandalone = false, 
+  isStandalone = false,
+  isEmbeddedSlide = false,
   hideHeaderOnMobile = false,
   className = '',
   courseId,
@@ -340,7 +342,7 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
   const [showAllTemplates, setShowAllTemplates] = useState(false);
   const [filterCategory, setFilterCategory] = useState<'all' | 'kavram' | 'soru'>('all');
   const [gameMode, setGameMode] = useState<'solo' | 'takim'>('solo');
-  const [isHeaderHidden, setIsHeaderHidden] = useState(false);
+  const [isHeaderHidden, setIsHeaderHidden] = useState<boolean>(isEmbeddedSlide);
   const isSoloOnlyTemplate = activeTemplate === 'kelime-avi' || activeTemplate === 'bizim-kelime-avi';
   const effectiveGameMode = isMission || isSoloOnlyTemplate ? 'solo' : gameMode;
 
@@ -610,7 +612,8 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
   if (questionCount === 0) {
     return (
       <div className={cn(
-        "flex flex-col items-center justify-center p-12 text-center rounded-3xl border min-h-[400px]",
+        "flex flex-col items-center justify-center p-12 text-center",
+        isEmbeddedSlide ? "w-full h-full rounded-none border-0" : "rounded-3xl border min-h-[400px]",
         isLightMode
           ? "bg-white border-indigo-200 text-slate-900 shadow-lg"
           : "bg-slate-900/60 border-white/10 text-white"
@@ -629,24 +632,27 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
       ref={containerRef}
       className={`relative flex flex-col w-full overflow-hidden transition-all duration-300 ${
         isFullscreen 
-          ? 'fixed inset-0 z-50 bg-slate-950 p-2 md:p-4 min-h-[100dvh]' 
-          : cn(
-              'rounded-2xl md:rounded-3xl border shadow-2xl',
-              isStandalone ? 'min-h-0' : 'min-h-[380px] sm:min-h-[580px]',
-              isLightMode ? 'border-indigo-200 bg-white' : 'border-white/10 bg-slate-950/80 backdrop-blur-xl',
-              className
-            )
+          ? cn('fixed inset-0 z-50 bg-slate-950 min-h-[100dvh]', isEmbeddedSlide ? 'p-0' : 'p-2 md:p-4')
+          : isEmbeddedSlide
+            ? cn('h-full min-h-0 rounded-none border-0 shadow-none bg-slate-950', className)
+            : cn(
+                'rounded-2xl md:rounded-3xl border shadow-2xl',
+                isStandalone ? 'min-h-0' : 'min-h-[380px] sm:min-h-[580px]',
+                isLightMode ? 'border-indigo-200 bg-white' : 'border-white/10 bg-slate-950/80 backdrop-blur-xl',
+                className
+              )
       }`}
-      style={isStandalone && !isFullscreen ? undefined : isFullscreen ? {
+      style={(isStandalone || isEmbeddedSlide) && !isFullscreen ? undefined : isFullscreen ? {
         height: '100dvh'
       } : {
         height: 'calc(100dvh - 220px)'
       }}
     >
-      {/* Tek Satırlı Kompakt Üst Çubuk (Gizlenebilir) */}
+      {/* Tek Satırlı Kompakt Üst Çubuk (Gizlenebilir; slayt modunda yüzen kapsülden açılır) */}
       {!isHeaderHidden ? (
         <div className={cn(
-          "items-center justify-between gap-2 px-2.5 sm:px-3.5 py-1.5 bg-slate-900/95 border-b border-white/10 select-none shrink-0 z-30 min-h-[44px]",
+          "items-center justify-between gap-2 px-2.5 sm:px-3.5 py-1.5 bg-slate-900/95 border-b border-white/10 select-none shrink-0 z-40 min-h-[44px]",
+          isEmbeddedSlide && "absolute top-0 left-0 right-0 backdrop-blur-md shadow-xl",
           hideHeaderOnMobile ? "hidden md:flex" : "flex"
         )}>
           {/* Sol: Geri + Aktif Oyun + Konu */}
@@ -790,11 +796,14 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
         <button
           type="button"
           onClick={() => setIsHeaderHidden(false)}
-          className="absolute top-0 left-1/2 -translate-x-1/2 z-40 px-3 py-0.5 rounded-b-xl bg-slate-900/90 hover:bg-slate-800 border border-t-0 border-white/20 text-[11px] font-bold text-amber-300 shadow-lg flex items-center gap-1 backdrop-blur-md transition-all cursor-pointer"
-          title="Üst Menüyü Göster"
+          className={cn(
+            "absolute top-1.5 left-1/2 -translate-x-1/2 z-40 px-3 py-0.5 rounded-full bg-slate-900/80 hover:bg-slate-800/95 border border-white/15 text-[11px] font-bold text-amber-300 shadow-lg flex items-center gap-1.5 backdrop-blur-md transition-all cursor-pointer",
+            isEmbeddedSlide && "opacity-80 hover:opacity-100"
+          )}
+          title="Oyun Seç & Ayarlar"
         >
           <Gamepad2 className="w-3 h-3" />
-          <span>Oyun Menüsü</span>
+          <span>{isEmbeddedSlide ? currentInfo.name : 'Oyun Menüsü'}</span>
           <ChevronDown className="w-3 h-3" />
         </button>
       )}

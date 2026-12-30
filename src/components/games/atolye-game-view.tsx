@@ -60,6 +60,7 @@ function AtolyeGameViewContent({
   const topicNameParam = searchParams.get('topicName') || '';
   const isMission = searchParams.get('mode') === 'mission';
   const isEmbedded = searchParams.get('embedded') === 'true';
+  const autoStart = searchParams.get('autoStart') === 'true';
   const isStudent = isStudentGameUser(user);
 
   const backUrl = getGameBackUrl({ user, searchParams });
@@ -73,7 +74,7 @@ function AtolyeGameViewContent({
   const [error, setError] = useState<string | null>(null);
   const [refreshKey, setRefreshKey] = useState<number>(0);
   const [playNonce, setPlayNonce] = useState<number>(0);
-  const [hasStarted, setHasStarted] = useState<boolean>(false);
+  const [hasStarted, setHasStarted] = useState<boolean>(() => isEmbedded && autoStart);
 
   const [completedPayload, setCompletedPayload] = useState<AtolyeCompletedPayload | null>(null);
   const [isSaving, setIsSaving] = useState<boolean>(false);
@@ -402,6 +403,7 @@ function AtolyeGameViewContent({
           }}
           isSmartboard={true}
           isStandalone={true}
+          isEmbeddedSlide={isEmbedded}
           hideHeaderOnMobile={isEmbedded}
           isMission={isMission}
           missionGoalText={missionStepInfo?.thresholdRule}

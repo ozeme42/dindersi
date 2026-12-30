@@ -198,9 +198,9 @@ function WordSearchGame() {
       ref={containerRef}
       className="relative flex flex-col w-full h-[100dvh] bg-slate-950 text-slate-100 overflow-hidden select-none"
     >
-      {/* Tek Satırlı Kompakt Üst Çubuk (Gizlenebilir) */}
-      {!isHeaderHidden ? (
-        <header className={`${isEmbedded ? 'hidden md:flex' : 'flex'} items-center justify-between gap-2 px-2.5 sm:px-3.5 py-1.5 bg-slate-900/95 border-b border-white/10 shrink-0 z-30 min-h-[44px]`}>
+      {/* Tek Satırlı Kompakt Üst Çubuk (Yalnızca bağımsız sayfada gösterilir; gömülü sunumda KelimeAviBoard çubuğu tek başına ekranı tam kaplar) */}
+      {!isEmbedded && (!isHeaderHidden ? (
+        <header className="flex items-center justify-between gap-2 px-2.5 sm:px-3.5 py-1.5 bg-slate-900/95 border-b border-white/10 shrink-0 z-30 min-h-[44px]">
           {/* Sol: Geri + Başlık + Konu */}
           <div className="flex items-center gap-1.5 sm:gap-2.5 min-w-0 flex-1">
             {!isEmbedded && (
@@ -286,7 +286,7 @@ function WordSearchGame() {
           <span>Oyun Menüsü</span>
           <ChevronDown className="w-3 h-3" />
         </button>
-      )}
+      ))}
 
       {/* Ana Oyun Alanı */}
       <main className="flex-1 min-h-0 flex flex-col overflow-hidden">

@@ -783,12 +783,13 @@ export function StepContent({
                 const activityUrl = `${activityStep.activityType}?${params.toString()}`;
                 const isActivityCompleted = isTeacher || Boolean(answer?.completed);
                 return (
-                    <div className="absolute inset-0 w-full h-full z-40 bg-slate-950 flex flex-col">
-                        <div className={cn(
-                            "items-center justify-between gap-2 px-2.5 sm:px-4 py-1.5 sm:py-2 bg-slate-900/95 border-b border-white/10 backdrop-blur-md z-50 shrink-0",
-                            isTeacher ? "flex" : "hidden md:flex"
-                        )}>
-                            <div className="flex-1 min-w-0 flex items-center justify-start sm:justify-center gap-2 text-center">
+                    <div className={cn(
+                        "absolute inset-0 w-full h-full bg-slate-950 flex flex-col overflow-hidden",
+                        isTeacher ? "z-20" : "z-40"
+                    )}>
+                        {!isTeacher && (
+                        <div className="hidden md:flex items-center justify-between gap-2 px-4 py-2 bg-slate-900/95 border-b border-white/10 backdrop-blur-md z-50 shrink-0">
+                            <div className="flex-1 min-w-0 flex items-center justify-center gap-2 text-center">
                                 <span className="p-1.5 rounded-lg bg-orange-500/20 text-orange-400 border border-orange-500/30 shrink-0">
                                     <Gamepad2 className="w-4 h-4" />
                                 </span>
@@ -797,51 +798,33 @@ export function StepContent({
                                 </span>
                             </div>
                             <div className="flex items-center gap-2 sm:gap-3 shrink-0">
-                                {isTeacher ? (
-                                    <>
-                                        <span className="text-[11px] text-slate-400 hidden md:inline">
-                                            Etkinlik bittiğinde veya devam etmek için sonraki adıma geçebilirsiniz.
-                                        </span>
-                                        {onNextStep && (
-                                            <button
-                                                type="button"
-                                                onClick={onNextStep}
-                                                className="px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 hover:opacity-90 active:scale-95 text-white font-black text-xs flex items-center gap-1.5 transition-all shadow-md shadow-indigo-600/30 cursor-pointer"
-                                                title="Sonraki Adıma Geç"
-                                            >
-                                                <span>Sonraki Adım</span>
-                                                <ArrowRight className="w-3.5 h-3.5 stroke-[2.5]" />
-                                            </button>
-                                        )}
-                                    </>
-                                ) : (
-                                    <span
-                                        className={cn(
-                                            "inline-flex items-center gap-1 rounded-lg border px-2 py-1.5 text-[10px] sm:text-[11px] font-black whitespace-nowrap",
-                                            isActivityCompleted
-                                                ? "bg-emerald-500/15 border-emerald-500/35 text-emerald-300"
-                                                : "bg-amber-500/10 border-amber-500/30 text-amber-300"
-                                        )}
-                                    >
-                                        {isActivityCompleted ? (
-                                            <>
-                                                <CheckCircle2 className="w-3.5 h-3.5" />
-                                                Tamamlandı
-                                            </>
-                                        ) : (
-                                            <>
-                                                <Lock className="w-3.5 h-3.5" />
-                                                Etkinliği Tamamla
-                                            </>
-                                        )}
-                                    </span>
-                                )}
+                                <span
+                                    className={cn(
+                                        "inline-flex items-center gap-1 rounded-lg border px-2 py-1.5 text-[10px] sm:text-[11px] font-black whitespace-nowrap",
+                                        isActivityCompleted
+                                            ? "bg-emerald-500/15 border-emerald-500/35 text-emerald-300"
+                                            : "bg-amber-500/10 border-amber-500/30 text-amber-300"
+                                    )}
+                                >
+                                    {isActivityCompleted ? (
+                                        <>
+                                            <CheckCircle2 className="w-3.5 h-3.5" />
+                                            Tamamlandı
+                                        </>
+                                    ) : (
+                                        <>
+                                            <Lock className="w-3.5 h-3.5" />
+                                            Etkinliği Tamamla
+                                        </>
+                                    )}
+                                </span>
                             </div>
                         </div>
+                        )}
                         <iframe
                              src={activityUrl}
                              title={activityStep.activityLabel || activityStep.title}
-                             className="w-full flex-1 border-0 bg-white"
+                             className="w-full h-full flex-1 border-0 bg-slate-950 block"
                              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                              allowFullScreen
                              loading="lazy"
@@ -965,7 +948,8 @@ export function StepContent({
                 return (
                     <MiniGamePlayer 
                         step={step as MiniGameStep} 
-                        isSmartboard={isFullscreen} 
+                        isSmartboard={isFullscreen}
+                        isEmbeddedSlide={isTeacher}
                         courseId={courseId}
                         unitId={unitId}
                         topicId={topic?.id}
