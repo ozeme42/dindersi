@@ -988,7 +988,7 @@ export function AnagramGame({ step, onAnswer, answer, isAnswerRevealed, onCorrec
             className={cn(
                 "relative w-full h-full flex flex-col justify-between gap-4 md:gap-6 overflow-hidden transition-colors duration-500",
                 (isFullscreen || isTeacher)
-                    ? "min-h-0 rounded-none border-0 p-3 sm:p-5 md:p-6 pb-20"
+                    ? "min-h-0 rounded-none border-0 p-3 sm:p-5 md:p-6 pb-20 sm:pb-24 md:pb-24"
                     : "min-h-[72vh] p-4 sm:p-6 md:p-8 rounded-3xl",
                 themeStyles.arenaClass
             )}
@@ -1341,7 +1341,7 @@ export function SentenceScrambleGame({
             className={cn(
                 "w-full h-full flex flex-col justify-between text-center overflow-hidden shadow-2xl transition-colors duration-300",
                 (isFullscreen || isTeacher)
-                    ? "min-h-0 gap-2.5 sm:gap-3.5 md:gap-4 rounded-none border-0 p-3 sm:p-4 md:p-5 pb-20 sm:pb-[84px]"
+                    ? "min-h-0 gap-2.5 sm:gap-3.5 md:gap-4 rounded-none border-0 p-3 sm:p-4 md:p-5 pb-20 sm:pb-24 md:pb-24"
                     : "min-h-[72vh] gap-4 md:gap-6 p-4 sm:p-6 md:p-8 rounded-3xl",
                 isGame3D
                     ? ((isFullscreen || isTeacher) ? "bg-[#5b3314]" : "border-[3px] border-[#8b562b] bg-[#5b3314]")
@@ -2556,7 +2556,7 @@ export function MatchingPlayer({
     return (
         <div className={cn(
             "w-full h-full flex flex-col justify-between overflow-y-auto md:overflow-hidden select-none",
-            (isFullscreen || isTeacher) ? "p-2 sm:p-4 pb-20" : "p-1.5 sm:p-3 md:p-4"
+            (isFullscreen || isTeacher) ? "p-2 sm:p-4 pb-20 sm:pb-24 md:pb-24" : "p-1.5 sm:p-3 md:p-4"
         )}>
             {/* ══ 1. ÜST BİLGİ & KONTROL ÇUBUĞU (KOMPAKT SABİT BAR) ══ */}
             <div className={cn(
