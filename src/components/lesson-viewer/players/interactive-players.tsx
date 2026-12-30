@@ -1411,7 +1411,28 @@ export function SentenceScrambleGame({
             </div>
 
             {isAnswerRevealed ? (
-                 <div className="text-center animate-in slide-in-from-bottom-4">
+                 <div className="flex flex-col items-center gap-3 text-center animate-in slide-in-from-bottom-4">
+                    {step.explanation && (
+                        <div className={cn(
+                            "w-full max-w-3xl rounded-2xl border-2 px-4 py-3 text-left animate-in fade-in duration-300",
+                            isGame3D
+                                ? "border-[#d8c08a] bg-[#f1e2bf]/90 text-[#1f2a24]"
+                                : themeStyles.explanationBoxClass
+                        )}>
+                            <p className={cn(
+                                "text-[11px] sm:text-xs font-black uppercase tracking-wider mb-1",
+                                isGame3D ? "text-[#2f6b45]" : themeStyles.explanationLabelClass
+                            )}>
+                                Açıklama
+                            </p>
+                            <p className={cn(
+                                "font-bold leading-relaxed",
+                                isTeacher ? "text-base sm:text-lg md:text-xl" : "text-sm sm:text-base"
+                            )}>
+                                {step.explanation}
+                            </p>
+                        </div>
+                    )}
                     <div className={cn("inline-flex items-center gap-3 md:gap-4 bg-[#22a866] text-white rounded-2xl border-2 border-[#5cd49c] border-b-[6px] border-b-[#12663d] shadow-xl", isTeacher ? "px-8 md:px-12 py-4 md:py-5" : "px-6 py-3 md:px-8 md:py-4")}>
                         <CheckCircle2 className={cn(isTeacher ? "h-10 w-10 md:h-12 md:w-12" : "h-6 w-6")}/>
                         <span className={cn("font-black", isTeacher ? (fontSizeScale === 'xl' || fontSizeScale === 'huge' ? "text-3xl md:text-4xl" : "text-2xl md:text-3xl") : "text-base md:text-xl")}>Harika, doğru cümle!</span>
@@ -1465,6 +1486,7 @@ export function HtmlSlidePlayer({
     const isLightSlide = presentationTheme === 'clean-light' || presentationTheme === 'sketchnote' || presentationTheme === 'editorial-gold';
 
     const [isPlayerFullscreen, setIsPlayerFullscreen] = useState(false);
+    const [isControlsOpen, setIsControlsOpen] = useState(false);
     const [autoFit, setAutoFit] = useState(true);
     const autoFitRef = useRef(true);
     autoFitRef.current = autoFit;
@@ -1512,7 +1534,7 @@ export function HtmlSlidePlayer({
         if (targetH < 120 || targetW < 120) return;
 
         let low = 10;    // %62.5 alt sınır
-        let high = 22.5; // %140.6 üst sınır
+        let high = 17;   // %106.25 üst sınır (aşırı büyüyüp alt butonları taşırmasın)
         let best = low;
 
         for (let i = 0; i < 8; i++) {
@@ -1651,7 +1673,7 @@ export function HtmlSlidePlayer({
             max-height: none !important;
             border-radius: 0 !important;
             border: 0 !important;
-            padding: 0.55rem 0.9rem ${isTeacher ? '4rem' : '0.75rem'} 0.9rem !important;
+            padding: 0.55rem 0.9rem ${isTeacher ? '5.25rem' : '0.75rem'} 0.9rem !important;
             gap: 0.55rem !important;
             display: flex !important;
             flex-direction: column !important;
@@ -1663,13 +1685,13 @@ export function HtmlSlidePlayer({
             padding-bottom: 0.75rem !important;
         }
         #presentation-container > div:first-child {
-            padding-right: 11.5rem !important;
-            min-height: 2.85rem !important;
+            padding-right: 6.25rem !important;
+            min-height: 2.75rem !important;
             flex-shrink: 0 !important;
         }
         @media (min-width: 640px) {
             #presentation-container > div:first-child {
-                padding-right: 18rem !important;
+                padding-right: 6.75rem !important;
             }
         }
         #presentation-container > div:nth-child(2) {
@@ -1880,55 +1902,77 @@ export function HtmlSlidePlayer({
                 isLightSlide ? "bg-[#f3ead2]" : "bg-[#1c3b2c]"
             )}
         >
-            {/* Akıllı Tahta & Masaüstü İçin Font, Ekrana Sığdır ve Tam Ekran Kontrol Çubuğu */}
+            {/* Akıllı Tahta & Masaüstü İçin Kompakt Açılır Görünüm Kontrolü */}
             <div
-                className="absolute top-2.5 right-3 z-30 flex items-center gap-1 px-2 py-1 rounded-xl bg-[#142b20]/95 border-2 border-[#f0b429]/75 shadow-[0_6px_18px_rgba(0,0,0,0.45)] backdrop-blur-md select-none"
+                className="absolute top-2.5 right-3 z-30 flex items-center gap-1 select-none"
                 onClick={(e) => e.stopPropagation()}
             >
-                <button
-                    type="button"
-                    onClick={() => updateFontPercent(fontPercent - 10)}
-                    disabled={fontPercent <= 60}
-                    className="h-8 px-2.5 rounded-lg bg-white/15 hover:bg-white/25 disabled:opacity-35 text-white font-black text-xs sm:text-sm border-b-2 border-black/30 active:translate-y-0.5 transition-all cursor-pointer"
-                    title="Yazıyı Küçült"
-                >
-                    A-
-                </button>
-                <span className="min-w-[2.9rem] text-center font-black text-xs text-[#ffd166] tabular-nums">
-                    %{fontPercent}
-                </span>
-                <button
-                    type="button"
-                    onClick={() => updateFontPercent(fontPercent + 10)}
-                    disabled={fontPercent >= 200}
-                    className="h-8 px-2.5 rounded-lg bg-[#22a866] hover:bg-[#27bc74] disabled:opacity-35 text-white font-black text-xs sm:text-sm border-b-2 border-[#12663d] active:translate-y-0.5 transition-all cursor-pointer"
-                    title="Yazıyı Büyüt"
-                >
-                    A+
-                </button>
-                <button
-                    type="button"
-                    onClick={handleEnableAutoFit}
-                    className={cn(
-                        "h-8 px-2.5 rounded-lg font-black text-xs border-b-2 flex items-center gap-1 active:translate-y-0.5 transition-all cursor-pointer",
-                        autoFit
-                            ? "bg-[#ffd166] text-[#3d230d] border-[#c49218]"
-                            : "bg-white/15 hover:bg-white/25 text-white border-black/30"
-                    )}
-                    title="Slaytı Tek Ekrana Otomatik Sığdır"
-                >
-                    <Maximize className="w-3.5 h-3.5" />
-                    <span className="hidden sm:inline">Sığdır</span>
-                </button>
-                <button
-                    type="button"
-                    onClick={togglePlayerFullscreen}
-                    className="h-8 px-2.5 rounded-lg bg-[#2f7be8] hover:bg-[#3f8af5] text-white font-black text-xs border-b-2 border-[#1b4f9c] flex items-center gap-1 active:translate-y-0.5 transition-all cursor-pointer"
-                    title={isPlayerFullscreen ? "Tam Ekrandan Çık (ESC)" : "Tam Ekran"}
-                >
-                    {isPlayerFullscreen ? <Minimize2 className="w-3.5 h-3.5" /> : <Maximize2 className="w-3.5 h-3.5" />}
-                    <span className="hidden sm:inline">{isPlayerFullscreen ? "Küçült" : "Tam Ekran"}</span>
-                </button>
+                {!isControlsOpen ? (
+                    <button
+                        type="button"
+                        onClick={() => setIsControlsOpen(true)}
+                        className="h-8 px-2.5 rounded-full bg-[#142b20]/90 hover:bg-[#142b20] border border-[#f0b429]/70 text-[#ffd166] font-black text-xs shadow-lg backdrop-blur-md flex items-center gap-1.5 cursor-pointer transition-all"
+                        title="Slayt Yakınlaştırma ve Tam Ekran Ayarları"
+                    >
+                        <Maximize2 className="w-3.5 h-3.5" />
+                        <span className="tabular-nums">%{fontPercent}</span>
+                    </button>
+                ) : (
+                    <div className="flex items-center gap-1 px-2 py-1 rounded-xl bg-[#142b20]/95 border-2 border-[#f0b429]/75 shadow-[0_6px_18px_rgba(0,0,0,0.45)] backdrop-blur-md">
+                        <button
+                            type="button"
+                            onClick={() => updateFontPercent(fontPercent - 10)}
+                            disabled={fontPercent <= 60}
+                            className="h-8 px-2.5 rounded-lg bg-white/15 hover:bg-white/25 disabled:opacity-35 text-white font-black text-xs sm:text-sm border-b-2 border-black/30 active:translate-y-0.5 transition-all cursor-pointer"
+                            title="Yazıyı Küçült"
+                        >
+                            A-
+                        </button>
+                        <span className="min-w-[2.9rem] text-center font-black text-xs text-[#ffd166] tabular-nums">
+                            %{fontPercent}
+                        </span>
+                        <button
+                            type="button"
+                            onClick={() => updateFontPercent(fontPercent + 10)}
+                            disabled={fontPercent >= 200}
+                            className="h-8 px-2.5 rounded-lg bg-[#22a866] hover:bg-[#27bc74] disabled:opacity-35 text-white font-black text-xs sm:text-sm border-b-2 border-[#12663d] active:translate-y-0.5 transition-all cursor-pointer"
+                            title="Yazıyı Büyüt"
+                        >
+                            A+
+                        </button>
+                        <button
+                            type="button"
+                            onClick={handleEnableAutoFit}
+                            className={cn(
+                                "h-8 px-2.5 rounded-lg font-black text-xs border-b-2 flex items-center gap-1 active:translate-y-0.5 transition-all cursor-pointer",
+                                autoFit
+                                    ? "bg-[#ffd166] text-[#3d230d] border-[#c49218]"
+                                    : "bg-white/15 hover:bg-white/25 text-white border-black/30"
+                            )}
+                            title="Slaytı Tek Ekrana Otomatik Sığdır"
+                        >
+                            <Maximize className="w-3.5 h-3.5" />
+                            <span className="hidden sm:inline">Sığdır</span>
+                        </button>
+                        <button
+                            type="button"
+                            onClick={togglePlayerFullscreen}
+                            className="h-8 px-2.5 rounded-lg bg-[#2f7be8] hover:bg-[#3f8af5] text-white font-black text-xs border-b-2 border-[#1b4f9c] flex items-center gap-1 active:translate-y-0.5 transition-all cursor-pointer"
+                            title={isPlayerFullscreen ? "Tam Ekrandan Çık (ESC)" : "Tam Ekran"}
+                        >
+                            {isPlayerFullscreen ? <Minimize2 className="w-3.5 h-3.5" /> : <Maximize2 className="w-3.5 h-3.5" />}
+                            <span className="hidden sm:inline">{isPlayerFullscreen ? "Küçült" : "Tam Ekran"}</span>
+                        </button>
+                        <button
+                            type="button"
+                            onClick={() => setIsControlsOpen(false)}
+                            className="h-8 w-7 rounded-lg bg-white/10 hover:bg-white/20 text-white/80 font-black text-xs flex items-center justify-center cursor-pointer"
+                            title="Küçült"
+                        >
+                            ✕
+                        </button>
+                    </div>
+                )}
             </div>
 
             <iframe 
@@ -1976,24 +2020,24 @@ export function DrawingCanvas({ stepIndex, presentationTheme = 'sketchnote' }: {
                 isDarkMode={!isSketchnote && !isLightBoard}
             />
 
-            {/* Sağ Altta Şık Hızlı Çizim Butonu */}
+            {/* Sağ Kenar Ortasında Çizim Kulakçığı (Alt/üst çubuklarla çakışmaz) */}
             {!isOpen && (
-                <div className="fixed bottom-20 right-4 z-40">
+                <div className="fixed right-0 top-1/2 -translate-y-1/2 z-40">
                     <button
                         onClick={() => setIsOpen(true)}
                         className={cn(
-                            "w-12 h-12 rounded-full flex items-center justify-center transition-all hover:scale-105 active:scale-95 group backdrop-blur-xl",
+                            "w-9 h-12 rounded-l-2xl rounded-r-none border-r-0 flex items-center justify-center transition-all hover:w-11 active:scale-95 group backdrop-blur-xl cursor-pointer",
                             isSketchnote
-                                ? "bg-[#fefce8] hover:bg-[#fef08a] text-[#1e293b] border-2 border-[#1e293b] shadow-[3px_3px_0_#1e293b]"
+                                ? "bg-[#fefce8] hover:bg-[#fef08a] text-[#1e293b] border-2 border-[#1e293b] shadow-[-3px_3px_0_#1e293b]"
                                 : isLightBoard
-                                ? "bg-white hover:bg-indigo-50 text-indigo-700 border border-slate-200 shadow-lg shadow-slate-900/10"
+                                ? "bg-white/95 hover:bg-indigo-50 text-indigo-700 border border-slate-200 shadow-lg shadow-slate-900/10"
                                 : isGame3D
-                                ? "bg-slate-900/95 hover:bg-slate-800 text-amber-300 border-2 border-amber-400/60 border-b-4 border-b-amber-600 shadow-xl"
+                                ? "bg-slate-900/95 hover:bg-slate-800 text-amber-300 border-2 border-amber-400/60 shadow-xl"
                                 : "bg-slate-900/90 hover:bg-slate-800 text-cyan-400 border-2 border-cyan-500/40 shadow-[0_0_25px_rgba(6,182,212,0.4)]"
                         )}
                         title="Canlı Çizim & Tahta (D)"
                     >
-                        <Pencil className="w-5 h-5 group-hover:rotate-12 transition-transform" />
+                        <Pencil className="w-4 h-4 group-hover:rotate-12 transition-transform" />
                     </button>
                 </div>
             )}
@@ -2021,51 +2065,112 @@ export function ConceptMapPlayer({ step, isFullscreen, presentationTheme = 'sket
     useEffect(() => {
         if (!rootNode) return;
         setFocusedNodeId(null);
-        
+
         const newPos: Record<string, { x: number, y: number }> = {};
-        const W = 800; 
-        const H = 600; 
-        
-        newPos[rootNode.id] = { x: W / 2, y: H / 2 };
+        const W = 800;
+        const H = 600;
+        const CX = W / 2;
+        const CY = H / 2;
+
+        newPos[rootNode.id] = { x: CX, y: CY };
 
         const l1Edges = edges.filter(e => e.from === rootNode.id || e.to === rootNode.id);
-        const l1Ids = l1Edges.map(e => e.from === rootNode.id ? e.to : e.from);
-        
-        const R1 = 175; 
+        const l1Ids = Array.from(new Set(l1Edges.map(e => e.from === rootNode.id ? e.to : e.from)));
+
+        // Alt dalların çocuk sayılarına göre açısal pay ver (sıkışmayı önle)
+        const l1ChildrenMap: Record<string, string[]> = {};
+        l1Ids.forEach((id) => {
+            const cEdges = edges.filter(e =>
+                (e.from === id || e.to === id) &&
+                e.from !== rootNode.id &&
+                e.to !== rootNode.id &&
+                !l1Ids.includes(e.from === id ? e.to : e.from)
+            );
+            l1ChildrenMap[id] = Array.from(new Set(cEdges.map(e => e.from === id ? e.to : e.from)));
+        });
+
+        const weights = l1Ids.map((id) => 1 + 0.7 * (l1ChildrenMap[id]?.length || 0));
+        const totalWeight = Math.max(1, weights.reduce((a, b) => a + b, 0));
+
+        let cursorAngle = -Math.PI / 2;
         l1Ids.forEach((id, i) => {
-            const angle = i * ((2 * Math.PI) / l1Ids.length);
-            newPos[id] = { 
-                x: (W / 2) + Math.cos(angle) * R1, 
-                y: (H / 2) + Math.sin(angle) * R1 
+            const sector = (weights[i] / totalWeight) * (2 * Math.PI);
+            const angle = cursorAngle + sector / 2;
+            cursorAngle += sector;
+
+            const hasChildren = (l1ChildrenMap[id]?.length || 0) > 0;
+            const rx1 = hasChildren ? 195 : 225;
+            const ry1 = hasChildren ? 135 : 155;
+            newPos[id] = {
+                x: CX + Math.cos(angle) * rx1,
+                y: CY + Math.sin(angle) * ry1,
             };
-            
-            const l2Edges = edges.filter(e => (e.from === id || e.to === id) && !newPos[e.from] && !newPos[e.to]);
-            const l2Ids = l2Edges.map(e => e.from === id ? e.to : e.from);
-            
-            const R2 = 135; 
+
+            const l2Ids = l1ChildrenMap[id] || [];
+            const spread = Math.max(0.45, sector * 0.78);
+            const startAngle = angle - spread / 2;
+            const stepAngle = l2Ids.length > 1 ? spread / (l2Ids.length - 1) : 0;
+
             l2Ids.forEach((l2Id, j) => {
-                const spread = Math.PI / 1.5; 
-                const startAngle = angle - (spread / 2);
-                const stepAngle = l2Ids.length > 1 ? spread / (l2Ids.length - 1) : 0;
-                const finalAngle = startAngle + (j * stepAngle);
-                
+                const finalAngle = l2Ids.length === 1 ? angle : startAngle + j * stepAngle;
                 newPos[l2Id] = {
-                    x: Math.max(75, Math.min(W - 75, newPos[id].x + Math.cos(finalAngle) * R2)),
-                    y: Math.max(55, Math.min(H - 55, newPos[id].y + Math.sin(finalAngle) * R2))
+                    x: Math.max(95, Math.min(W - 95, CX + Math.cos(finalAngle) * 320)),
+                    y: Math.max(52, Math.min(H - 52, CY + Math.sin(finalAngle) * 232)),
                 };
             });
         });
-        
+
         nodes.forEach((n, idx) => {
             if (!newPos[n.id]) {
                 const angle = (idx / Math.max(1, nodes.length)) * 2 * Math.PI;
-                newPos[n.id] = { 
-                    x: (W / 2) + Math.cos(angle) * 260, 
-                    y: (H / 2) + Math.sin(angle) * 220 
+                newPos[n.id] = {
+                    x: CX + Math.cos(angle) * 280,
+                    y: CY + Math.sin(angle) * 200,
                 };
             }
         });
-        
+
+        // Çakışma önleyici iteratif itme (bounding-box separation)
+        const allIds = Object.keys(newPos);
+        for (let iter = 0; iter < 55; iter++) {
+            for (let a = 0; a < allIds.length; a++) {
+                for (let b = a + 1; b < allIds.length; b++) {
+                    const idA = allIds[a];
+                    const idB = allIds[b];
+                    const pA = newPos[idA];
+                    const pB = newPos[idB];
+                    const isACenter = idA === rootNode.id;
+                    const isBCenter = idB === rootNode.id;
+                    const minDx = (isACenter || isBCenter) ? 205 : 185;
+                    const minDy = (isACenter || isBCenter) ? 88 : 74;
+                    const dx = pB.x - pA.x;
+                    const dy = pB.y - pA.y;
+                    const absX = Math.abs(dx);
+                    const absY = Math.abs(dy);
+                    if (absX < minDx && absY < minDy) {
+                        const overlapX = minDx - absX;
+                        const overlapY = minDy - absY;
+                        if (overlapX < overlapY) {
+                            const dir = dx >= 0 ? 1 : -1;
+                            const shift = overlapX * 0.52;
+                            if (!isACenter) pA.x -= dir * shift;
+                            if (!isBCenter) pB.x += dir * shift;
+                        } else {
+                            const dir = dy >= 0 ? 1 : -1;
+                            const shift = overlapY * 0.52;
+                            if (!isACenter) pA.y -= dir * shift;
+                            if (!isBCenter) pB.y += dir * shift;
+                        }
+                    }
+                }
+            }
+            for (const id of allIds) {
+                if (id === rootNode.id) continue;
+                newPos[id].x = Math.max(92, Math.min(W - 92, newPos[id].x));
+                newPos[id].y = Math.max(48, Math.min(H - 48, newPos[id].y));
+            }
+        }
+
         setPositions(newPos);
     }, [step]);
 
@@ -2081,9 +2186,9 @@ export function ConceptMapPlayer({ step, isFullscreen, presentationTheme = 'sket
     }
 
     return (
-        <div className={cn("w-full h-full flex flex-col items-center justify-start p-2", isTeacher ? "max-w-full" : "max-w-6xl mx-auto")}>
+        <div className={cn("w-full h-full flex flex-col items-center justify-start", isTeacher ? "max-w-full p-2 sm:p-3 pb-20 sm:pb-24" : "max-w-6xl mx-auto p-2")}>
             <div className={cn(
-                "relative z-20 px-4 py-2.5 sm:px-6 sm:py-3 rounded-2xl flex-shrink-0 w-full flex flex-wrap items-center justify-between gap-2 mb-3 transition-colors",
+                "relative z-20 px-4 py-2 sm:px-5 sm:py-2.5 rounded-2xl flex-shrink-0 w-full flex flex-wrap items-center justify-between gap-2 mb-2 transition-colors",
                 isSketchnote
                     ? "bg-[#fefce8] border-[2.5px] border-[#1e293b] shadow-[4px_4px_0_#1e293b]"
                     : isLightTheme
@@ -2114,12 +2219,12 @@ export function ConceptMapPlayer({ step, isFullscreen, presentationTheme = 'sket
                 </span>
             </div>
 
-            <div className="w-full flex-1 flex items-center justify-center pb-2 px-1 sm:px-3 min-h-0 overflow-x-auto">
+            <div className="w-full flex-1 flex items-center justify-center px-1 sm:px-2 min-h-0 overflow-hidden">
                 <div
                     ref={containerRef}
                     onClick={() => setFocusedNodeId(null)}
                     className={cn(
-                        "relative w-full min-w-[600px] sm:min-w-0 max-w-5xl aspect-[4/3] max-h-[68vh] min-h-[360px] rounded-3xl overflow-hidden transition-colors",
+                        "relative w-full h-full max-w-5xl rounded-3xl overflow-hidden transition-colors",
                         isSketchnote
                             ? "bg-[#fffdf9] bg-[radial-gradient(#cbd5e1_1px,transparent_1px)] [background-size:20px_20px] border-[3px] border-[#1e293b] shadow-[6px_6px_0_#1e293b]"
                             : isLightTheme

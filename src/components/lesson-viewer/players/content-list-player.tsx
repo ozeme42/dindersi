@@ -904,7 +904,7 @@ export function ContentListPlayer({
                                 )}>
                                     <Sparkles className="h-4 w-4 sm:h-5 sm:w-5" />
                                 </div>
-                                <div className="min-w-0 flex-1 sm:flex-none">
+                                <div className="min-w-0 flex-1">
                                     {isSketchnote ? (
                                         <div className="flex flex-row sm:flex-col items-center sm:items-start gap-1.5 sm:gap-1 text-left min-w-0">
                                             <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 justify-start min-w-0">
