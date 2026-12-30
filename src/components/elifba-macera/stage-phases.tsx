@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect, useMemo, useCallback } from 'react';
+import React, { useState, useEffect, useMemo, useCallback, useRef } from 'react';
 import confetti from 'canvas-confetti';
 import {
     ADVENTURE_STAGES,
@@ -32,6 +32,203 @@ import {
     X
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
+import {
+    readActivitySessionLocal,
+    useActivitySessionPersistence,
+    type StoredActivitySession
+} from '@/lib/elifba-macera-session';
+
+// ─────────────────────────────────────────────────────────────────────────────
+// OTURUM DOĞRULAMA YARDIMCILARI
+// ─────────────────────────────────────────────────────────────────────────────
+
+function isPlainRecord(value: unknown): value is Record<string, any> {
+    return Boolean(value) && typeof value === 'object' && !Array.isArray(value);
+}
+
+function isAdventureItemLike(value: unknown): value is AdventureItem {
+    return (
+        isPlainRecord(value) &&
+        typeof value.id === 'string' &&
+        value.id.length > 0 &&
+        typeof value.name === 'string' &&
+        typeof value.audSrc === 'string'
+    );
+}
+
+function toSafeInt(value: unknown, fallback: number, min: number = 0, max: number = 9999): number {
+    const num = Number(value);
+    if (!Number.isFinite(num)) return fallback;
+    return Math.max(min, Math.min(max, Math.floor(num)));
+}
+
+function clampIndex(value: unknown, length: number): number {
+    if (length <= 0) return 0;
+    return toSafeInt(value, 0, 0, length - 1);
+}
+
+function filterStringArray(value: unknown): string[] {
+    if (!Array.isArray(value)) return [];
+    const seen = new Set<string>();
+    const out: string[] = [];
+    for (const item of value) {
+        if (typeof item === 'string' && item && !seen.has(item)) {
+            seen.add(item);
+            out.push(item);
+        }
+    }
+    return out;
+}
+
+function isValidTfQuestion(value: unknown): value is PracticeTfQuestion {
+    return (
+        isPlainRecord(value) &&
+        typeof value.uid === 'string' &&
+        isAdventureItemLike(value.card) &&
+        isAdventureItemLike(value.playedItem) &&
+        typeof value.isMatch === 'boolean' &&
+        (value.isRetry === undefined || typeof value.isRetry === 'boolean')
+    );
+}
+
+function isValidDrillQuestion(value: unknown): value is PracticeDrillQuestion {
+    return (
+        isPlainRecord(value) &&
+        isAdventureItemLike(value.target) &&
+        Array.isArray(value.options) &&
+        value.options.length > 0 &&
+        value.options.every(isAdventureItemLike) &&
+        typeof value.isReview === 'boolean' &&
+        (value.isRetry === undefined || typeof value.isRetry === 'boolean')
+    );
+}
+
+function sanitizeTfQueue(raw: unknown): PracticeTfQuestion[] | null {
+    if (!Array.isArray(raw) || raw.length === 0) return null;
+    if (!raw.every(isValidTfQuestion)) return null;
+    return raw as PracticeTfQuestion[];
+}
+
+function sanitizeDrillQueue(raw: unknown): PracticeDrillQuestion[] | null {
+    if (!Array.isArray(raw) || raw.length === 0) return null;
+    if (!raw.every(isValidDrillQuestion)) return null;
+    return raw as PracticeDrillQuestion[];
+}
+
+type LearnPhaseSessionState = {
+    cardIdx: number;
+    repeats: Record<string, number>;
+    slowRate: boolean;
+    pendingAdvance: boolean;
+    progressEpoch: string;
+};
+
+function validateLearnSession(
+    raw: unknown,
+    items: AdventureItem[],
+    reqRepeats: number,
+    progressEpoch: string
+): LearnPhaseSessionState | null {
+    if (!isPlainRecord(raw)) return null;
+    if (String(raw.progressEpoch ?? '') !== String(progressEpoch ?? '')) return null;
+    const itemIds = new Set(items.map(it => it.id));
+    const safeReq = Math.max(1, Math.floor(Number(reqRepeats) || 1));
+    const repeats: Record<string, number> = {};
+    if (isPlainRecord(raw.repeats)) {
+        for (const [id, val] of Object.entries(raw.repeats)) {
+            if (!itemIds.has(id)) continue;
+            const num = Number(val);
+            if (!Number.isFinite(num) || num < 0) continue;
+            repeats[id] = Math.min(safeReq, Math.floor(num));
+        }
+    }
+    return {
+        cardIdx: clampIndex(raw.cardIdx, items.length),
+        repeats,
+        slowRate: Boolean(raw.slowRate),
+        pendingAdvance: Boolean(raw.pendingAdvance),
+        progressEpoch
+    };
+}
+
+type ReinforceSessionState = {
+    subRound: 'match' | 'tf' | 'audio' | 'done';
+    matchItemIds: string[];
+    matchedIds: string[];
+    matchCombo: number;
+    tfQueue: PracticeTfQuestion[];
+    tfIdx: number;
+    tfChoice: boolean | null;
+    tfFeedback: 'correct' | 'wrong' | null;
+    tfCombo: number;
+    retriedTfIds: string[];
+    drillQueue: PracticeDrillQuestion[];
+    drillIdx: number;
+    drillWrongIds: string[];
+    drillSuccessId: string | null;
+    drillHint: string | null;
+    drillCombo: number;
+    retriedDrillIds: string[];
+    progressEpoch: string;
+};
+
+function validateReinforceSession(
+    raw: unknown,
+    progressEpoch: string,
+    roundItemIds: string[]
+): ReinforceSessionState | null {
+    if (!isPlainRecord(raw)) return null;
+    if (String(raw.progressEpoch ?? '') !== String(progressEpoch ?? '')) return null;
+    const subRound =
+        raw.subRound === 'match' ||
+        raw.subRound === 'tf' ||
+        raw.subRound === 'audio' ||
+        raw.subRound === 'done'
+            ? raw.subRound
+            : null;
+    if (!subRound) return null;
+    const tfQueue = sanitizeTfQueue(raw.tfQueue);
+    const drillQueue = sanitizeDrillQueue(raw.drillQueue);
+    if (!tfQueue || !drillQueue) return null;
+
+    const allowed = new Set(roundItemIds);
+    const expectedMatchCount = Math.min(4, roundItemIds.length);
+    const rawMatchIds = filterStringArray(raw.matchItemIds).filter(id => allowed.has(id));
+    const validMatchIds =
+        expectedMatchCount > 0 &&
+        rawMatchIds.length === expectedMatchCount &&
+        new Set(rawMatchIds).size === expectedMatchCount;
+    const matchItemIds = validMatchIds ? rawMatchIds : [];
+    const matchIdSet = new Set(matchItemIds);
+    const matchedIds = validMatchIds
+        ? filterStringArray(raw.matchedIds).filter(id => matchIdSet.has(id))
+        : [];
+
+    const tfChoice = typeof raw.tfChoice === 'boolean' ? raw.tfChoice : null;
+    const feedbackValue =
+        raw.tfFeedback === 'correct' || raw.tfFeedback === 'wrong' ? raw.tfFeedback : null;
+
+    return {
+        subRound,
+        matchItemIds,
+        matchedIds,
+        matchCombo: toSafeInt(raw.matchCombo, 0, 0, 9999),
+        tfQueue,
+        tfIdx: clampIndex(raw.tfIdx, tfQueue.length),
+        tfChoice,
+        tfFeedback: tfChoice === null ? null : feedbackValue,
+        tfCombo: toSafeInt(raw.tfCombo, 0, 0, 9999),
+        retriedTfIds: filterStringArray(raw.retriedTfIds),
+        drillQueue,
+        drillIdx: clampIndex(raw.drillIdx, drillQueue.length),
+        drillWrongIds: filterStringArray(raw.drillWrongIds),
+        drillSuccessId: typeof raw.drillSuccessId === 'string' ? raw.drillSuccessId : null,
+        drillHint: typeof raw.drillHint === 'string' ? raw.drillHint : null,
+        drillCombo: toSafeInt(raw.drillCombo, 0, 0, 9999),
+        retriedDrillIds: filterStringArray(raw.retriedDrillIds),
+        progressEpoch
+    };
+}
 
 // ─────────────────────────────────────────────────────────────────────────────
 // ORTAK YARDIMCI BİLEŞENLER
@@ -257,7 +454,9 @@ export function LearnPhaseView({
     onSelectRound,
     onCompleteLearn,
     onSkipToExam,
-    onMascotMessage
+    onMascotMessage,
+    sessionUid,
+    progressEpoch = ''
 }: {
     stage: AdventureStage;
     roundIndex?: number;
@@ -271,6 +470,8 @@ export function LearnPhaseView({
     onCompleteLearn: (roundIdx: number) => void;
     onSkipToExam?: () => void;
     onMascotMessage: (msg: string) => void;
+    sessionUid?: string | null;
+    progressEpoch?: string;
 }) {
     const activeRound =
         stage.miniRounds.find(mr => mr.roundIndex === roundIndex) ||
@@ -281,25 +482,76 @@ export function LearnPhaseView({
         };
 
     const items = activeRound.items;
-    const [cardIdx, setCardIdx] = useState(0);
-    const [repeats, setRepeats] = useState<Record<string, number>>({});
-    const [slowRate, setSlowRate] = useState(false);
+    const reqRepeats = stage.requiredRepeats;
+    const sessionKey = `learn_${stage.id}_${activeRound.roundIndex}`;
+    const validateLearn = useCallback(
+        (raw: unknown) => validateLearnSession(raw, items, reqRepeats, progressEpoch),
+        [items, reqRepeats, progressEpoch]
+    );
+    const initialSessionRef = useRef<StoredActivitySession<LearnPhaseSessionState> | null | undefined>(undefined);
+    if (initialSessionRef.current === undefined) {
+        initialSessionRef.current = readActivitySessionLocal(sessionUid, sessionKey, validateLearn);
+    }
+    const savedSession = initialSessionRef.current?.data ?? null;
+
+    const [cardIdx, setCardIdx] = useState(() => {
+        if (!savedSession) return 0;
+        return clampIndex(savedSession.cardIdx, items.length);
+    });
+    const [repeats, setRepeats] = useState<Record<string, number>>(() => savedSession?.repeats || {});
+    const [slowRate, setSlowRate] = useState<boolean>(Boolean(savedSession?.slowRate));
     const [repeatCooldown, setRepeatCooldown] = useState(false);
+    const [pendingAdvance, setPendingAdvance] = useState<boolean>(Boolean(savedSession?.pendingAdvance));
 
     const currentItem = items[cardIdx] || items[0];
-    const reqRepeats = stage.requiredRepeats;
     const currentCount = currentItem ? repeats[currentItem.id] || 0 : 0;
+    const previousSessionKeyRef = useRef(sessionKey);
 
-    // Aşama veya mini tur değiştiğinde sıfırla
+    // Aşama veya mini tur değiştiğinde sıfırla (ilk açılışta kayıtlı oturum korunur)
     useEffect(() => {
+        if (previousSessionKeyRef.current === sessionKey) return;
+        previousSessionKeyRef.current = sessionKey;
         setCardIdx(0);
         setRepeats({});
         setRepeatCooldown(false);
-    }, [stage.id, activeRound.roundIndex]);
+        setPendingAdvance(false);
+    }, [sessionKey]);
 
     useEffect(() => {
-        setRepeatCooldown(false);
-    }, [cardIdx]);
+        if (!repeatCooldown) return;
+        const timer = setTimeout(() => setRepeatCooldown(false), 850);
+        return () => clearTimeout(timer);
+    }, [repeatCooldown]);
+
+    useEffect(() => {
+        if (!pendingAdvance) return;
+        const timer = setTimeout(() => {
+            setPendingAdvance(false);
+            if (cardIdx < items.length - 1) {
+                setCardIdx(prev => Math.min(items.length - 1, prev + 1));
+            }
+        }, 650);
+        return () => clearTimeout(timer);
+    }, [pendingAdvance, cardIdx, items.length]);
+
+    useActivitySessionPersistence<LearnPhaseSessionState>({
+        uid: sessionUid,
+        sessionKey,
+        validate: validateLearn,
+        snapshot: {
+            cardIdx,
+            repeats,
+            slowRate,
+            pendingAdvance,
+            progressEpoch
+        },
+        applyRemote: data => {
+            setCardIdx(clampIndex(data.cardIdx, items.length));
+            setRepeats(data.repeats);
+            setSlowRate(data.slowRate);
+            setPendingAdvance(data.pendingAdvance);
+        }
+    });
 
     // Kart açıldığında sesi otomatik çal
     useEffect(() => {
@@ -331,7 +583,6 @@ export function LearnPhaseView({
     const handleRepeatTap = () => {
         if (!currentItem || repeatCooldown) return;
         setRepeatCooldown(true);
-        setTimeout(() => setRepeatCooldown(false), 850);
 
         if (soundEnabled) playAdventureTone('pop');
         playAudio(currentItem.audSrc, slowRate ? 0.75 : 1.0);
@@ -348,9 +599,7 @@ export function LearnPhaseView({
             onMascotMessage(`Harika! "${currentItem.name}" için ${reqRepeats} tekrarı tamamladın! 🌟`);
 
             if (cardIdx < items.length - 1) {
-                setTimeout(() => {
-                    setCardIdx(prev => Math.min(items.length - 1, prev + 1));
-                }, 650);
+                setPendingAdvance(true);
             } else if (completedCount + 1 === items.length) {
                 confetti({ particleCount: 55, spread: 70, origin: { y: 0.65 } });
                 onMascotMessage(
@@ -704,7 +953,9 @@ export function ReinforcePhaseView({
     onCompleteRound,
     onNextRound,
     onProceedToExam,
-    onMascotMessage
+    onMascotMessage,
+    sessionUid,
+    progressEpoch = ''
 }: {
     stage: AdventureStage;
     roundIndex?: number;
@@ -720,6 +971,8 @@ export function ReinforcePhaseView({
     onNextRound: (nextRoundIdx: number) => void;
     onProceedToExam: () => void;
     onMascotMessage: (msg: string) => void;
+    sessionUid?: string | null;
+    progressEpoch?: string;
 }) {
     const activeRound =
         stage.miniRounds.find(mr => mr.roundIndex === roundIndex) ||
@@ -740,12 +993,32 @@ export function ReinforcePhaseView({
         ? 'tf'
         : 'audio';
 
-    const [subRound, setSubRound] = useState<'match' | 'tf' | 'audio' | 'done'>(initialSubRound);
+    const sessionKey = `reinforce_${stage.id}_${activeRound.roundIndex}`;
+    const roundItemIds = useMemo(() => roundItems.map(it => it.id), [roundItems]);
+    const validateReinforce = useCallback(
+        (raw: unknown) => validateReinforceSession(raw, progressEpoch, roundItemIds),
+        [progressEpoch, roundItemIds]
+    );
+    const initialSessionRef = useRef<StoredActivitySession<ReinforceSessionState> | null | undefined>(undefined);
+    if (initialSessionRef.current === undefined) {
+        initialSessionRef.current = readActivitySessionLocal(sessionUid, sessionKey, validateReinforce);
+    }
+    const savedSession = initialSessionRef.current?.data ?? null;
+
+    const [subRound, setSubRound] = useState<'match' | 'tf' | 'audio' | 'done'>(
+        savedSession?.subRound ?? initialSubRound
+    );
 
     // ── Format 1: Eşleştirme (Okunuş Metni veya Ses Balonu) ──
-    const matchItems = useMemo(() => {
+    const [matchItems, setMatchItems] = useState<AdventureItem[]>(() => {
+        if (savedSession && savedSession.matchItemIds.length > 0) {
+            const mapped = savedSession.matchItemIds
+                .map(id => roundItems.find(it => it.id === id))
+                .filter((it): it is AdventureItem => Boolean(it));
+            if (mapped.length === Math.min(4, roundItems.length)) return mapped;
+        }
         return [...roundItems].sort(() => Math.random() - 0.5).slice(0, 4);
-    }, [stage.id, activeRound.roundIndex, roundItems]);
+    });
 
     const shuffledRight = useMemo(() => {
         return [...matchItems].sort(() => Math.random() - 0.5);
@@ -753,9 +1026,9 @@ export function ReinforcePhaseView({
 
     const [selectedImgId, setSelectedImgId] = useState<string | null>(null);
     const [selectedNameId, setSelectedNameId] = useState<string | null>(null);
-    const [matchedIds, setMatchedIds] = useState<string[]>([]);
+    const [matchedIds, setMatchedIds] = useState<string[]>(() => savedSession?.matchedIds || []);
     const [wrongPair, setWrongPair] = useState<[string, string] | null>(null);
-    const [matchCombo, setMatchCombo] = useState(0);
+    const [matchCombo, setMatchCombo] = useState<number>(() => savedSession?.matchCombo ?? 0);
 
     // ── Format 2: Doğru / Yanlış (Ses-Kart Kontrolü + Hata Tekrar Kuyruğu) ──
     const initialTfQueue = useMemo<PracticeTfQuestion[]>(() => {
@@ -763,12 +1036,14 @@ export function ReinforcePhaseView({
         return shuffled.map((card, i) => buildTfQuestionForCard(card, stage, i % 2 === 0, false));
     }, [stage, activeRound.roundIndex, roundItems]);
 
-    const [tfQueue, setTfQueue] = useState<PracticeTfQuestion[]>(initialTfQueue);
-    const [tfIdx, setTfIdx] = useState(0);
-    const [tfChoice, setTfChoice] = useState<boolean | null>(null);
-    const [tfFeedback, setTfFeedback] = useState<'correct' | 'wrong' | null>(null);
-    const [tfCombo, setTfCombo] = useState(0);
-    const retriedTfIdsRef = React.useRef<Set<string>>(new Set());
+    const [tfQueue, setTfQueue] = useState<PracticeTfQuestion[]>(() => savedSession?.tfQueue || initialTfQueue);
+    const [tfIdx, setTfIdx] = useState<number>(() => savedSession?.tfIdx ?? 0);
+    const [tfChoice, setTfChoice] = useState<boolean | null>(() => savedSession?.tfChoice ?? null);
+    const [tfFeedback, setTfFeedback] = useState<'correct' | 'wrong' | null>(
+        () => savedSession?.tfFeedback ?? null
+    );
+    const [tfCombo, setTfCombo] = useState<number>(() => savedSession?.tfCombo ?? 0);
+    const retriedTfIdsRef = useRef<Set<string>>(new Set(savedSession?.retriedTfIds || []));
 
     // ── Format 3: Sesli Av & Hafıza Tekrarı (+ Hata Tekrar Kuyruğu) ──
     const initialDrillQueue: PracticeDrillQuestion[] = useMemo(() => {
@@ -805,16 +1080,27 @@ export function ReinforcePhaseView({
         return list;
     }, [stage, activeRound.roundIndex, roundItems]);
 
-    const [drillQueue, setDrillQueue] = useState<PracticeDrillQuestion[]>(initialDrillQueue);
-    const [drillIdx, setDrillIdx] = useState(0);
-    const [drillWrongIds, setDrillWrongIds] = useState<string[]>([]);
-    const [drillSuccessId, setDrillSuccessId] = useState<string | null>(null);
-    const [drillHint, setDrillHint] = useState<string | null>(null);
-    const [drillCombo, setDrillCombo] = useState(0);
-    const retriedDrillIdsRef = React.useRef<Set<string>>(new Set());
+    const [drillQueue, setDrillQueue] = useState<PracticeDrillQuestion[]>(
+        () => savedSession?.drillQueue || initialDrillQueue
+    );
+    const [drillIdx, setDrillIdx] = useState<number>(() => savedSession?.drillIdx ?? 0);
+    const [drillWrongIds, setDrillWrongIds] = useState<string[]>(() => savedSession?.drillWrongIds || []);
+    const [drillSuccessId, setDrillSuccessId] = useState<string | null>(
+        () => savedSession?.drillSuccessId ?? null
+    );
+    const [drillHint, setDrillHint] = useState<string | null>(() => savedSession?.drillHint ?? null);
+    const [drillCombo, setDrillCombo] = useState<number>(() => savedSession?.drillCombo ?? 0);
+    const retriedDrillIdsRef = useRef<Set<string>>(
+        new Set(savedSession?.retriedDrillIds || [])
+    );
+    const previousSessionKeyRef = useRef(sessionKey);
 
+    // Aşama veya mini tur değiştiğinde sıfırla (ilk açılışta kayıtlı oturum korunur)
     useEffect(() => {
+        if (previousSessionKeyRef.current === sessionKey) return;
+        previousSessionKeyRef.current = sessionKey;
         setSubRound(initialSubRound);
+        setMatchItems([...roundItems].sort(() => Math.random() - 0.5).slice(0, 4));
         setMatchedIds([]);
         setSelectedImgId(null);
         setSelectedNameId(null);
@@ -835,7 +1121,60 @@ export function ReinforcePhaseView({
         setDrillHint(null);
         setDrillCombo(0);
         retriedDrillIdsRef.current = new Set();
-    }, [stage.id, activeRound.roundIndex, initialSubRound, initialTfQueue, initialDrillQueue]);
+    }, [sessionKey, initialSubRound, initialTfQueue, initialDrillQueue, roundItems]);
+
+    useActivitySessionPersistence<ReinforceSessionState>({
+        uid: sessionUid,
+        sessionKey,
+        validate: validateReinforce,
+        snapshot: {
+            subRound,
+            matchItemIds: matchItems.map(it => it.id),
+            matchedIds,
+            matchCombo,
+            tfQueue,
+            tfIdx,
+            tfChoice,
+            tfFeedback,
+            tfCombo,
+            retriedTfIds: Array.from(retriedTfIdsRef.current),
+            drillQueue,
+            drillIdx,
+            drillWrongIds,
+            drillSuccessId,
+            drillHint,
+            drillCombo,
+            retriedDrillIds: Array.from(retriedDrillIdsRef.current),
+            progressEpoch
+        },
+        applyRemote: data => {
+            setSubRound(data.subRound);
+            const remoteMatchItems = data.matchItemIds
+                .map(id => roundItems.find(it => it.id === id))
+                .filter((it): it is AdventureItem => Boolean(it));
+            if (remoteMatchItems.length > 0) {
+                setMatchItems(remoteMatchItems);
+            }
+            setMatchedIds(data.matchedIds);
+            setSelectedImgId(null);
+            setSelectedNameId(null);
+            setWrongPair(null);
+            setMatchCombo(data.matchCombo);
+            setTfQueue(data.tfQueue);
+            setTfIdx(data.tfIdx);
+            setTfChoice(data.tfChoice);
+            setTfFeedback(data.tfFeedback);
+            setTfCombo(data.tfCombo);
+            retriedTfIdsRef.current = new Set(data.retriedTfIds);
+            setDrillQueue(data.drillQueue);
+            setDrillIdx(data.drillIdx);
+            setDrillWrongIds(data.drillWrongIds);
+            setDrillSuccessId(data.drillSuccessId);
+            setDrillHint(data.drillHint);
+            setDrillCombo(data.drillCombo);
+            retriedDrillIdsRef.current = new Set(data.retriedDrillIds);
+        }
+    });
 
     const currentTf = tfQueue[tfIdx];
     const currentDrill = drillQueue[drillIdx];
@@ -879,15 +1218,6 @@ export function ReinforcePhaseView({
 
             if (nextMatched.length === matchItems.length) {
                 confetti({ particleCount: 45, spread: 60, origin: { y: 0.65 } });
-                setTimeout(() => {
-                    if (hasTfRound) {
-                        setSubRound('tf');
-                        onMascotMessage('Eşleştirme tamam! Şimdi Doğru/Yanlış kontrolüyle kulak keskinliğini test edelim! ⚖️');
-                    } else {
-                        setSubRound('audio');
-                        onMascotMessage('Eşleştirme tamam! Şimdi sesi dinleyip kartı yakala! 🎧');
-                    }
-                }, 750);
             }
         } else {
             setMatchCombo(0);
@@ -907,12 +1237,28 @@ export function ReinforcePhaseView({
         matchedIds,
         matchItems,
         isTextMatch,
-        hasTfRound,
         soundEnabled,
         playAudio,
         onAddXp,
         onMascotMessage
     ]);
+
+    // Eşleştirme tamamlanınca otomatik geçiş (sayfa yenilense bile kaldığı yerden sürer)
+    useEffect(() => {
+        if (subRound !== 'match' || matchItems.length === 0 || matchedIds.length < matchItems.length) {
+            return;
+        }
+        const timer = setTimeout(() => {
+            if (hasTfRound) {
+                setSubRound('tf');
+                onMascotMessage('Eşleştirme tamam! Şimdi Doğru/Yanlış kontrolüyle kulak keskinliğini test edelim! ⚖️');
+            } else {
+                setSubRound('audio');
+                onMascotMessage('Eşleştirme tamam! Şimdi sesi dinleyip kartı yakala! 🎧');
+            }
+        }, 750);
+        return () => clearTimeout(timer);
+    }, [subRound, matchItems.length, matchedIds.length, hasTfRound, onMascotMessage]);
 
     const updatedCompletedRounds = useMemo(() => {
         return Array.from(new Set([...completedRounds, activeRound.roundIndex]));
@@ -940,17 +1286,6 @@ export function ReinforcePhaseView({
                     ? `Harika kulak! Bu ses gerçekten bu karta aitti! ✅`
                     : `Dikkatliydin! Çalınan ses başka bir karta aitti! 🎯`
             );
-
-            setTimeout(() => {
-                setTfChoice(null);
-                setTfFeedback(null);
-                if (tfIdx + 1 < tfQueue.length) {
-                    setTfIdx(prev => prev + 1);
-                } else {
-                    setSubRound('audio');
-                    onMascotMessage('Doğru/Yanlış kontrolü tamam! Şimdi Sesli Av ile son pekiştirmeyi yap! 🎧');
-                }
-            }, 850);
         } else {
             setTfCombo(0);
             setTfFeedback('wrong');
@@ -967,18 +1302,28 @@ export function ReinforcePhaseView({
                 retriedTfIdsRef.current.add(currentTf.card.id);
                 setTfQueue(prev => [...prev, buildTfQuestionForCard(currentTf.card, stage, undefined, true)]);
             }
-
-            setTimeout(() => {
-                setTfChoice(null);
-                setTfFeedback(null);
-                if (tfIdx + 1 < tfQueue.length) {
-                    setTfIdx(prev => prev + 1);
-                } else {
-                    setSubRound('audio');
-                }
-            }, 1350);
         }
     };
+
+    // Doğru / Yanlış cevap sonrası ilerleme (sayfa yenilense bile kaldığı yerden sürer)
+    useEffect(() => {
+        if (subRound !== 'tf' || !currentTf || tfChoice === null || tfFeedback === null) return;
+        const feedback = tfFeedback;
+        const timer = setTimeout(() => {
+            setTfChoice(null);
+            setTfFeedback(null);
+            if (tfIdx + 1 < tfQueue.length) {
+                setTfIdx(prev => prev + 1);
+            } else {
+                setSubRound('audio');
+                if (feedback === 'correct') {
+                    onMascotMessage('Doğru/Yanlış kontrolü tamam! Şimdi Sesli Av ile son pekiştirmeyi yap! 🎧');
+                }
+            }
+        }, feedback === 'correct' ? 850 : 1350);
+        return () => clearTimeout(timer);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [subRound, currentTf, tfChoice, tfFeedback, tfIdx, tfQueue.length]);
 
     const handleSelectDrillOption = (opt: AdventureItem) => {
         if (!currentDrill || drillSuccessId) return;
@@ -994,10 +1339,8 @@ export function ReinforcePhaseView({
             onAddXp(hadWrongOnThisQ ? 5 : 10);
 
             // İlk seferde yanlış yapıldıysa gerçek öğrenme için kuyruğun sonuna 1 tekrar ekle
-            let willAppendRetry = false;
             if (hadWrongOnThisQ && !retriedDrillIdsRef.current.has(currentDrill.target.id)) {
                 retriedDrillIdsRef.current.add(currentDrill.target.id);
-                willAppendRetry = true;
                 const distractors = buildDistractorPool(currentDrill.target, stage, 3);
                 const retryOptions = [currentDrill.target, ...distractors].sort(() => Math.random() - 0.5);
                 setDrillQueue(prev => [
@@ -1008,26 +1351,6 @@ export function ReinforcePhaseView({
             } else {
                 onMascotMessage(`Harika! "${opt.name}" doğru! ✨`);
             }
-
-            setTimeout(() => {
-                setDrillSuccessId(null);
-                setDrillWrongIds([]);
-                if (drillIdx + 1 < drillQueue.length + (willAppendRetry ? 1 : 0)) {
-                    setDrillIdx(prev => prev + 1);
-                } else {
-                    if (soundEnabled) playAdventureTone('fanfare');
-                    confetti({ particleCount: 85, spread: 80, origin: { y: 0.55 } });
-                    onAddXp(20);
-                    onCompleteRound(activeRound.roundIndex);
-                    setSubRound('done');
-                    const willFinishAll = updatedCompletedRounds.length >= stage.miniRounds.length;
-                    onMascotMessage(
-                        willFinishAll
-                            ? 'Tüm mini turlar tamamlandı! Şimdi çok formatlı Ustalık Sınavına hazırsın! 🏆'
-                            : `Harika! ${activeRound.roundIndex}. tur başarıyla tamamlandı! Sıradaki tura geçebilirsin! 🚀`
-                    );
-                }
-            }, 900);
         } else {
             setDrillCombo(0);
             if (soundEnabled) playAdventureTone('wrong');
@@ -1041,6 +1364,32 @@ export function ReinforcePhaseView({
             }, 900);
         }
     };
+
+    // Sesli Av doğru cevap sonrası ilerleme / tamamlama (sayfa yenilense bile sürer)
+    useEffect(() => {
+        if (subRound !== 'audio' || !currentDrill || !drillSuccessId) return;
+        const timer = setTimeout(() => {
+            setDrillSuccessId(null);
+            setDrillWrongIds([]);
+            if (drillIdx + 1 < drillQueue.length) {
+                setDrillIdx(prev => prev + 1);
+            } else {
+                if (soundEnabled) playAdventureTone('fanfare');
+                confetti({ particleCount: 85, spread: 80, origin: { y: 0.55 } });
+                onAddXp(20);
+                onCompleteRound(activeRound.roundIndex);
+                setSubRound('done');
+                const willFinishAll = updatedCompletedRounds.length >= stage.miniRounds.length;
+                onMascotMessage(
+                    willFinishAll
+                        ? 'Tüm mini turlar tamamlandı! Şimdi çok formatlı Ustalık Sınavına hazırsın! 🏆'
+                        : `Harika! ${activeRound.roundIndex}. tur başarıyla tamamlandı! Sıradaki tura geçebilirsin! 🚀`
+                );
+            }
+        }, 900);
+        return () => clearTimeout(timer);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [subRound, currentDrill, drillSuccessId, drillIdx, drillQueue.length]);
 
     return (
         <div className="w-full max-w-2xl mx-auto px-3 sm:px-4 pb-10">
@@ -1533,6 +1882,168 @@ interface ExamQuestion {
     isReview: boolean;
 }
 
+type ExamPhaseSessionState = {
+    questions: ExamQuestion[];
+    qIdx: number;
+    lives: number;
+    correctCount: number;
+    combo: number;
+    selectedOptId: string | null;
+    auditionedOptId: string | null;
+    feedback: 'correct' | 'wrong' | null;
+    mistakes: AdventureItem[];
+    isFinished: boolean;
+    progressEpoch: string;
+};
+
+function isValidExamQuestion(value: unknown): value is ExamQuestion {
+    if (!isPlainRecord(value)) return false;
+    const mode = value.mode;
+    if (
+        mode !== 'audio_to_arabic' &&
+        mode !== 'card_to_audio' &&
+        mode !== 'audio_tf' &&
+        mode !== 'arabic_to_name'
+    ) {
+        return false;
+    }
+    if (!isAdventureItemLike(value.target)) return false;
+    if (typeof value.isReview !== 'boolean') return false;
+    if (!Array.isArray(value.options) || !value.options.every(isAdventureItemLike)) return false;
+    if (mode === 'audio_tf') {
+        if (!isAdventureItemLike(value.tfAudioItem)) return false;
+        if (typeof value.tfIsMatch !== 'boolean') return false;
+    } else if (value.options.length === 0) {
+        return false;
+    }
+    return true;
+}
+
+function validateExamSession(raw: unknown, progressEpoch: string): ExamPhaseSessionState | null {
+    if (!isPlainRecord(raw)) return null;
+    if (String(raw.progressEpoch ?? '') !== String(progressEpoch ?? '')) return null;
+    if (!Array.isArray(raw.questions) || raw.questions.length === 0) return null;
+    if (!raw.questions.every(isValidExamQuestion)) return null;
+    const questions = raw.questions as ExamQuestion[];
+    const selectedOptId = typeof raw.selectedOptId === 'string' ? raw.selectedOptId : null;
+    const auditionedOptId = typeof raw.auditionedOptId === 'string' ? raw.auditionedOptId : null;
+    const feedback =
+        raw.feedback === 'correct' || raw.feedback === 'wrong' ? raw.feedback : null;
+    const mistakes = Array.isArray(raw.mistakes)
+        ? raw.mistakes.filter(isAdventureItemLike)
+        : [];
+    return {
+        questions,
+        qIdx: clampIndex(raw.qIdx, questions.length),
+        lives: toSafeInt(raw.lives, 3, 0, 3),
+        correctCount: toSafeInt(raw.correctCount, 0, 0, questions.length),
+        combo: toSafeInt(raw.combo, 0, 0, 9999),
+        selectedOptId,
+        auditionedOptId,
+        feedback: selectedOptId === null ? null : feedback,
+        mistakes,
+        isFinished: Boolean(raw.isFinished),
+        progressEpoch
+    };
+}
+
+function buildExamQuestions(stage: AdventureStage): ExamQuestion[] {
+    const list: ExamQuestion[] = [];
+    const picked: AdventureItem[] = [];
+
+    stage.miniRounds.forEach(mr => {
+        if (mr.items.length > 0) {
+            const pick = mr.items[Math.floor(Math.random() * mr.items.length)];
+            if (!picked.some(p => p.id === pick.id)) {
+                picked.push(pick);
+            }
+        }
+    });
+
+    const targetMainCount = stage.isGate
+        ? 10
+        : Math.max(8, Math.min(10, stage.miniRounds.length * 2 + 2));
+    const remainingPool = [...stage.items]
+        .filter(it => !picked.some(p => p.id === it.id))
+        .sort(() => Math.random() - 0.5);
+    while (picked.length < targetMainCount && remainingPool.length > 0) {
+        picked.push(remainingPool.shift()!);
+    }
+
+    const allowTextNameMode = stage.hasExactReading && stage.curriculumId !== 'dualar';
+    const allowAudioTf = stage.items.length >= 2;
+
+    picked.forEach((target, idx) => {
+        const distractors3 = buildDistractorPool(target, stage, 3);
+        const distractors2 = distractors3.slice(0, 2);
+
+        let mode: ExamQuestion['mode'] = 'audio_to_arabic';
+        const slot = idx % 4;
+        if (slot === 1 && distractors2.length >= 2) {
+            mode = 'card_to_audio';
+        } else if (slot === 2 && allowAudioTf) {
+            mode = 'audio_tf';
+        } else if (slot === 3 && allowTextNameMode) {
+            mode = 'arabic_to_name';
+        } else if (slot === 3 && distractors2.length >= 2) {
+            mode = 'card_to_audio';
+        }
+
+        if (mode === 'card_to_audio') {
+            const opts3 = [target, ...distractors2].sort(() => Math.random() - 0.5);
+            list.push({
+                mode: 'card_to_audio',
+                target,
+                options: opts3,
+                isReview: false
+            });
+        } else if (mode === 'audio_tf') {
+            const isMatch = idx % 8 === 2 || distractors3.length === 0;
+            list.push({
+                mode: 'audio_tf',
+                target,
+                options: [],
+                tfAudioItem: isMatch ? target : distractors3[0],
+                tfIsMatch: isMatch,
+                isReview: false
+            });
+        } else {
+            const options = [target, ...distractors3].sort(() => Math.random() - 0.5);
+            list.push({
+                mode,
+                target,
+                options,
+                isReview: false
+            });
+        }
+    });
+
+    // Önceki adımlardan aralıklı tekrar soruları
+    const reviews = getReviewItems(stage, stage.isGate ? 3 : 2);
+    reviews.forEach((rev, idx) => {
+        const distractors = buildDistractorPool(rev, stage, 3);
+        if (idx % 2 === 1 && distractors.length >= 2) {
+            const opts3 = [rev, ...distractors.slice(0, 2)].sort(() => Math.random() - 0.5);
+            list.push({
+                mode: 'card_to_audio',
+                target: rev,
+                options: opts3,
+                isReview: true
+            });
+        } else {
+            const options = [rev, ...distractors].sort(() => Math.random() - 0.5);
+            list.push({
+                mode: 'audio_to_arabic',
+                target: rev,
+                options,
+                isReview: true
+            });
+        }
+    });
+
+    return list.sort(() => Math.random() - 0.5);
+}
+
 export function ExamPhaseView({
     stage,
     soundEnabled,
@@ -1541,7 +2052,9 @@ export function ExamPhaseView({
     onRetryLearn,
     onExamPassed,
     onProceedToWordPage,
-    onMascotMessage
+    onMascotMessage,
+    sessionUid,
+    progressEpoch = ''
 }: {
     stage: AdventureStage;
     soundEnabled: boolean;
@@ -1551,119 +2064,79 @@ export function ExamPhaseView({
     onExamPassed: (stars: number, accuracy: number, xpEarned: number) => void;
     onProceedToWordPage: () => void;
     onMascotMessage: (msg: string) => void;
+    sessionUid?: string | null;
+    progressEpoch?: string;
 }) {
-    const [examKey, setExamKey] = useState(0);
-    const [qIdx, setQIdx] = useState(0);
-    const [lives, setLives] = useState(3);
-    const [correctCount, setCorrectCount] = useState(0);
-    const [combo, setCombo] = useState(0);
-    const [selectedOptId, setSelectedOptId] = useState<string | null>(null);
-    const [auditionedOptId, setAuditionedOptId] = useState<string | null>(null);
-    const [feedback, setFeedback] = useState<'correct' | 'wrong' | null>(null);
-    const [mistakes, setMistakes] = useState<AdventureItem[]>([]);
-    const [isFinished, setIsFinished] = useState(false);
+    const sessionKey = `exam_${stage.id}`;
+    const validateExam = useCallback(
+        (raw: unknown) => validateExamSession(raw, progressEpoch),
+        [progressEpoch]
+    );
+    const initialSessionRef = useRef<StoredActivitySession<ExamPhaseSessionState> | null | undefined>(undefined);
+    if (initialSessionRef.current === undefined) {
+        initialSessionRef.current = readActivitySessionLocal(sessionUid, sessionKey, validateExam);
+    }
+    const savedExam = initialSessionRef.current?.data ?? null;
 
-    // Her mini turdan temsilci + önceki adımlardan pekiştirme içeren 4 formatlı kapsamlı sınav
-    const questions: ExamQuestion[] = useMemo(() => {
-        const list: ExamQuestion[] = [];
-        const picked: AdventureItem[] = [];
-
-        stage.miniRounds.forEach(mr => {
-            if (mr.items.length > 0) {
-                const pick = mr.items[Math.floor(Math.random() * mr.items.length)];
-                if (!picked.some(p => p.id === pick.id)) {
-                    picked.push(pick);
-                }
-            }
-        });
-
-        const targetMainCount = stage.isGate
-            ? 10
-            : Math.max(8, Math.min(10, stage.miniRounds.length * 2 + 2));
-        const remainingPool = [...stage.items]
-            .filter(it => !picked.some(p => p.id === it.id))
-            .sort(() => Math.random() - 0.5);
-        while (picked.length < targetMainCount && remainingPool.length > 0) {
-            picked.push(remainingPool.shift()!);
-        }
-
-        const allowTextNameMode = stage.hasExactReading && stage.curriculumId !== 'dualar';
-        const allowAudioTf = stage.items.length >= 2;
-
-        picked.forEach((target, idx) => {
-            const distractors3 = buildDistractorPool(target, stage, 3);
-            const distractors2 = distractors3.slice(0, 2);
-
-            let mode: ExamQuestion['mode'] = 'audio_to_arabic';
-            const slot = idx % 4;
-            if (slot === 1 && distractors2.length >= 2) {
-                mode = 'card_to_audio';
-            } else if (slot === 2 && allowAudioTf) {
-                mode = 'audio_tf';
-            } else if (slot === 3 && allowTextNameMode) {
-                mode = 'arabic_to_name';
-            } else if (slot === 3 && distractors2.length >= 2) {
-                mode = 'card_to_audio';
-            }
-
-            if (mode === 'card_to_audio') {
-                const opts3 = [target, ...distractors2].sort(() => Math.random() - 0.5);
-                list.push({
-                    mode: 'card_to_audio',
-                    target,
-                    options: opts3,
-                    isReview: false
-                });
-            } else if (mode === 'audio_tf') {
-                const isMatch = idx % 8 === 2 || distractors3.length === 0;
-                list.push({
-                    mode: 'audio_tf',
-                    target,
-                    options: [],
-                    tfAudioItem: isMatch ? target : distractors3[0],
-                    tfIsMatch: isMatch,
-                    isReview: false
-                });
-            } else {
-                const options = [target, ...distractors3].sort(() => Math.random() - 0.5);
-                list.push({
-                    mode,
-                    target,
-                    options,
-                    isReview: false
-                });
-            }
-        });
-
-        // Önceki adımlardan aralıklı tekrar soruları
-        const reviews = getReviewItems(stage, stage.isGate ? 3 : 2);
-        reviews.forEach((rev, idx) => {
-            const distractors = buildDistractorPool(rev, stage, 3);
-            if (idx % 2 === 1 && distractors.length >= 2) {
-                const opts3 = [rev, ...distractors.slice(0, 2)].sort(() => Math.random() - 0.5);
-                list.push({
-                    mode: 'card_to_audio',
-                    target: rev,
-                    options: opts3,
-                    isReview: true
-                });
-            } else {
-                const options = [rev, ...distractors].sort(() => Math.random() - 0.5);
-                list.push({
-                    mode: 'audio_to_arabic',
-                    target: rev,
-                    options,
-                    isReview: true
-                });
-            }
-        });
-
-        return list.sort(() => Math.random() - 0.5);
-    }, [stage, examKey]);
+    const [questions, setQuestions] = useState<ExamQuestion[]>(() =>
+        savedExam?.questions?.length ? savedExam.questions : buildExamQuestions(stage)
+    );
+    const [qIdx, setQIdx] = useState<number>(() =>
+        savedExam ? clampIndex(savedExam.qIdx, savedExam.questions.length) : 0
+    );
+    const [lives, setLives] = useState<number>(() => savedExam?.lives ?? 3);
+    const [correctCount, setCorrectCount] = useState<number>(() => savedExam?.correctCount ?? 0);
+    const [combo, setCombo] = useState<number>(() => savedExam?.combo ?? 0);
+    const [selectedOptId, setSelectedOptId] = useState<string | null>(
+        () => savedExam?.selectedOptId ?? null
+    );
+    const [auditionedOptId, setAuditionedOptId] = useState<string | null>(
+        () => savedExam?.auditionedOptId ?? null
+    );
+    const [feedback, setFeedback] = useState<'correct' | 'wrong' | null>(
+        () => savedExam?.feedback ?? null
+    );
+    const [mistakes, setMistakes] = useState<AdventureItem[]>(() => savedExam?.mistakes ?? []);
+    const [isFinished, setIsFinished] = useState<boolean>(() => savedExam?.isFinished ?? false);
+    const finalizedRef = useRef<boolean>(savedExam?.isFinished ?? false);
 
     const currentQ = questions[qIdx];
 
+    useActivitySessionPersistence<ExamPhaseSessionState>({
+        uid: sessionUid,
+        sessionKey,
+        validate: validateExam,
+        snapshot: {
+            questions,
+            qIdx,
+            lives,
+            correctCount,
+            combo,
+            selectedOptId,
+            auditionedOptId,
+            feedback,
+            mistakes,
+            isFinished,
+            progressEpoch
+        },
+        applyRemote: data => {
+            setQuestions(data.questions);
+            setQIdx(clampIndex(data.qIdx, data.questions.length));
+            setLives(data.lives);
+            setCorrectCount(data.correctCount);
+            setCombo(data.combo);
+            setSelectedOptId(data.selectedOptId);
+            setAuditionedOptId(data.auditionedOptId);
+            setFeedback(data.feedback);
+            setMistakes(data.mistakes);
+            setIsFinished(data.isFinished);
+            finalizedRef.current = data.isFinished;
+        }
+    });
+
     const handleRestartExam = () => {
+        finalizedRef.current = false;
+        setQuestions(buildExamQuestions(stage));
         setQIdx(0);
         setLives(3);
         setCorrectCount(0);
@@ -1673,7 +2146,6 @@ export function ExamPhaseView({
         setFeedback(null);
         setMistakes([]);
         setIsFinished(false);
-        setExamKey(k => k + 1);
         onMascotMessage(`Adım ${stage.id}: ${stage.shortTitle} Çok Formatlı Ustalık Sınavı başladı! Başarılar! 🏆`);
     };
 
@@ -1697,6 +2169,8 @@ export function ExamPhaseView({
 
     const finalizeExam = useCallback(
         (finalCorrect: number, finalLives: number) => {
+            if (finalizedRef.current) return;
+            finalizedRef.current = true;
             const accuracy = Math.round((finalCorrect / Math.max(1, questions.length)) * 100);
             const passed = finalLives > 0 && accuracy >= stage.passingScorePercent;
 
@@ -1734,16 +2208,6 @@ export function ExamPhaseView({
             if (soundEnabled) playAdventureTone('correct', nextCombo);
             confetti({ particleCount: 25, spread: 45, origin: { y: 0.7 } });
             onMascotMessage(`Doğru! "${currentQ.target.name}" 🌟`);
-
-            setTimeout(() => {
-                setSelectedOptId(null);
-                setFeedback(null);
-                if (qIdx + 1 < questions.length) {
-                    setQIdx(prev => prev + 1);
-                } else {
-                    finalizeExam(nextCorrect, lives);
-                }
-            }, 900);
         } else {
             const nextLives = Math.max(0, lives - 1);
             setLives(nextLives);
@@ -1757,18 +2221,29 @@ export function ExamPhaseView({
             onMascotMessage(
                 `Dikkat! Bu soruda doğrusu "${currentQ.target.name}" olacaktı. Sesi dikkatle dinle! 🐥`
             );
-
-            setTimeout(() => {
-                setSelectedOptId(null);
-                setFeedback(null);
-                if (nextLives === 0 || qIdx + 1 >= questions.length) {
-                    finalizeExam(correctCount, nextLives);
-                } else {
-                    setQIdx(prev => prev + 1);
-                }
-            }, 1300);
         }
     };
+
+    // Cevap geri bildirimi sonrası ilerleme / sınav bitirme (sayfa yenilense bile sürer)
+    useEffect(() => {
+        if (isFinished || !currentQ || selectedOptId === null || feedback === null) return;
+        const timer = setTimeout(() => {
+            setSelectedOptId(null);
+            setFeedback(null);
+            if (feedback === 'correct') {
+                if (qIdx + 1 < questions.length) {
+                    setQIdx(prev => prev + 1);
+                } else {
+                    finalizeExam(correctCount, lives);
+                }
+            } else if (lives === 0 || qIdx + 1 >= questions.length) {
+                finalizeExam(correctCount, lives);
+            } else {
+                setQIdx(prev => prev + 1);
+            }
+        }, feedback === 'correct' ? 900 : 1300);
+        return () => clearTimeout(timer);
+    }, [isFinished, currentQ, selectedOptId, feedback, qIdx, questions.length, correctCount, lives, finalizeExam]);
 
     const handleSelectOption = (opt: AdventureItem) => {
         if (selectedOptId !== null || !currentQ) return;

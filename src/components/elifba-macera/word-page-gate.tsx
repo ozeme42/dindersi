@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect, useMemo, useRef } from 'react';
+import React, { useState, useEffect, useMemo, useRef, useCallback } from 'react';
 import confetti from 'canvas-confetti';
 import {
     AdventureItem,
@@ -17,6 +17,11 @@ import {
     Headphones
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
+import {
+    readActivitySessionLocal,
+    useActivitySessionPersistence,
+    type StoredActivitySession
+} from '@/lib/elifba-macera-session';
 
 // Her kelime/harf en az bu kadar kez bulunmalı (tüm kelimeler tek sayfada)
 const REQUIRED_FINDS = 3;
@@ -67,6 +72,65 @@ interface GateResult {
     wrong: number;
 }
 
+type WordGateSessionState = {
+    phase: 'intro' | 'play' | 'finished';
+    pageOrderIds: string[];
+    targetQueue: string[];
+    queueIdx: number;
+    foundCounts: Record<string, number>;
+    correctCount: number;
+    wrongCount: number;
+    combo: number;
+    pendingCorrect: boolean;
+    result: GateResult | null;
+    progressEpoch: string;
+};
+
+function validateWordGateSession(raw: unknown, progressEpoch: string = ''): WordGateSessionState | null {
+    if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return null;
+    const data = raw as Record<string, any>;
+    if (String(data.progressEpoch ?? '') !== String(progressEpoch ?? '')) return null;
+    const phase = data.phase === 'play' || data.phase === 'finished' ? data.phase : 'intro';
+    const toStringArray = (value: unknown): string[] =>
+        Array.isArray(value) ? value.filter((item): item is string => typeof item === 'string') : [];
+    const foundCounts: Record<string, number> = {};
+    if (data.foundCounts && typeof data.foundCounts === 'object' && !Array.isArray(data.foundCounts)) {
+        for (const [key, val] of Object.entries(data.foundCounts)) {
+            const num = Number(val);
+            if (Number.isFinite(num) && num >= 0) foundCounts[key] = Math.min(REQUIRED_FINDS, Math.floor(num));
+        }
+    }
+    let result: GateResult | null = null;
+    if (data.result && typeof data.result === 'object' && !Array.isArray(data.result)) {
+        const r = data.result as Record<string, any>;
+        const stars = Number(r.stars);
+        const accuracy = Number(r.accuracy);
+        const correct = Number(r.correct);
+        const wrong = Number(r.wrong);
+        if ([stars, accuracy, correct, wrong].every(Number.isFinite)) {
+            result = {
+                stars: Math.max(0, Math.floor(stars)),
+                accuracy: Math.max(0, Math.floor(accuracy)),
+                correct: Math.max(0, Math.floor(correct)),
+                wrong: Math.max(0, Math.floor(wrong)),
+            };
+        }
+    }
+    return {
+        phase,
+        pageOrderIds: toStringArray(data.pageOrderIds),
+        targetQueue: toStringArray(data.targetQueue),
+        queueIdx: Math.max(0, Math.floor(Number(data.queueIdx) || 0)),
+        foundCounts,
+        correctCount: Math.max(0, Math.floor(Number(data.correctCount) || 0)),
+        wrongCount: Math.max(0, Math.floor(Number(data.wrongCount) || 0)),
+        combo: Math.max(0, Math.floor(Number(data.combo) || 0)),
+        pendingCorrect: phase === 'play' && Boolean(data.pendingCorrect),
+        result,
+        progressEpoch
+    };
+}
+
 export function WordPageGateView({
     stage,
     hasNextStage,
@@ -77,7 +141,9 @@ export function WordPageGateView({
     onGatePassed,
     onProceedNextStage,
     onOpenCertificate,
-    onMascotMessage
+    onMascotMessage,
+    sessionUid,
+    progressEpoch = ''
 }: {
     stage: AdventureStage;
     hasNextStage: boolean;
@@ -89,29 +155,68 @@ export function WordPageGateView({
     onProceedNextStage: () => void;
     onOpenCertificate: () => void;
     onMascotMessage: (msg: string) => void;
+    sessionUid?: string | null;
+    progressEpoch?: string;
 }) {
     const itemById = useMemo(
         () => new Map(stage.items.map(it => [it.id, it])),
         [stage.items]
     );
 
-    const [phase, setPhase] = useState<'intro' | 'play' | 'finished'>('intro');
-    const [pageOrder, setPageOrder] = useState<AdventureItem[]>([]);
-    const [targetQueue, setTargetQueue] = useState<string[]>([]);
-    const [queueIdx, setQueueIdx] = useState(0);
-    const [foundCounts, setFoundCounts] = useState<Record<string, number>>({});
-    const [correctCount, setCorrectCount] = useState(0);
-    const [wrongCount, setWrongCount] = useState(0);
-    const [combo, setCombo] = useState(0);
-    const [feedback, setFeedback] = useState<'correct' | 'wrong' | null>(null);
+    const sessionKey = `wordpage_${stage.id}`;
+    const validateSession = useCallback(
+        (raw: unknown) => validateWordGateSession(raw, progressEpoch),
+        [progressEpoch]
+    );
+    const initialSessionRef = useRef<StoredActivitySession<WordGateSessionState> | null | undefined>(undefined);
+    if (initialSessionRef.current === undefined) {
+        initialSessionRef.current = readActivitySessionLocal(sessionUid, sessionKey, validateSession);
+    }
+    const savedGate = initialSessionRef.current?.data ?? null;
+    const initialPageOrder = savedGate
+        ? savedGate.pageOrderIds.map(id => itemById.get(id)).filter((item): item is AdventureItem => Boolean(item))
+        : [];
+    const initialTargetQueue = savedGate
+        ? savedGate.targetQueue.filter(id => itemById.has(id))
+        : [];
+    const initialQueueIdx = savedGate
+        ? Math.max(0, Math.min(savedGate.queueIdx, Math.max(0, initialTargetQueue.length - 1)))
+        : 0;
+    const initialFoundCounts = savedGate
+        ? Object.fromEntries(
+              Object.entries(savedGate.foundCounts).filter(([id]) => itemById.has(id))
+          )
+        : {};
+    const initialPhase: 'intro' | 'play' | 'finished' =
+        savedGate?.phase === 'finished' && savedGate.result
+            ? 'finished'
+            : savedGate?.phase === 'play' && initialTargetQueue.length > 0
+            ? 'play'
+            : 'intro';
+
+    const [phase, setPhase] = useState<'intro' | 'play' | 'finished'>(initialPhase);
+    const [pageOrder, setPageOrder] = useState<AdventureItem[]>(initialPageOrder);
+    const [targetQueue, setTargetQueue] = useState<string[]>(initialTargetQueue);
+    const [queueIdx, setQueueIdx] = useState(initialQueueIdx);
+    const [foundCounts, setFoundCounts] = useState<Record<string, number>>(initialFoundCounts);
+    const [correctCount, setCorrectCount] = useState(savedGate?.correctCount ?? 0);
+    const [wrongCount, setWrongCount] = useState(savedGate?.wrongCount ?? 0);
+    const [combo, setCombo] = useState(savedGate?.combo ?? 0);
+    const [pendingCorrect, setPendingCorrect] = useState(savedGate?.pendingCorrect ?? false);
+    const [feedback, setFeedback] = useState<'correct' | 'wrong' | null>(
+        savedGate?.pendingCorrect ? 'correct' : null
+    );
     const [selectedWrongId, setSelectedWrongId] = useState<string | null>(null);
     const [lastFoundName, setLastFoundName] = useState<string | null>(null);
-    const [result, setResult] = useState<GateResult | null>(null);
-    const passedRef = useRef(false);
+    const [result, setResult] = useState<GateResult | null>(savedGate?.result ?? null);
+    const passedRef = useRef(initialPhase === 'finished');
     const feedbackTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+    const previousStageIdRef = useRef(stage.id);
 
-    // Aşama değişirse her şeyi sıfırla
+    // Aşama değişirse her şeyi sıfırla (ilk açılışta kayıtlı oturum korunur)
     useEffect(() => {
+        if (previousStageIdRef.current === stage.id) return;
+        previousStageIdRef.current = stage.id;
         if (feedbackTimerRef.current) {
             clearTimeout(feedbackTimerRef.current);
             feedbackTimerRef.current = null;
@@ -124,12 +229,61 @@ export function WordPageGateView({
         setCorrectCount(0);
         setWrongCount(0);
         setCombo(0);
+        setPendingCorrect(false);
         setFeedback(null);
         setSelectedWrongId(null);
         setLastFoundName(null);
         setResult(null);
         passedRef.current = false;
     }, [stage.id]);
+
+    useActivitySessionPersistence<WordGateSessionState>({
+        uid: sessionUid,
+        sessionKey,
+        validate: validateSession,
+        snapshot: {
+            phase,
+            pageOrderIds: pageOrder.map(item => item.id),
+            targetQueue,
+            queueIdx,
+            foundCounts,
+            correctCount,
+            wrongCount,
+            combo,
+            pendingCorrect,
+            result,
+            progressEpoch
+        },
+        applyRemote: data => {
+            const nextOrder = data.pageOrderIds
+                .map(id => itemById.get(id))
+                .filter((item): item is AdventureItem => Boolean(item));
+            const nextQueue = data.targetQueue.filter(id => itemById.has(id));
+            const nextFound = Object.fromEntries(
+                Object.entries(data.foundCounts).filter(([id]) => itemById.has(id))
+            );
+            const nextPhase: 'intro' | 'play' | 'finished' =
+                data.phase === 'finished' && data.result
+                    ? 'finished'
+                    : data.phase === 'play' && nextQueue.length > 0
+                    ? 'play'
+                    : 'intro';
+            setPageOrder(nextOrder);
+            setTargetQueue(nextQueue);
+            setQueueIdx(Math.max(0, Math.min(data.queueIdx, Math.max(0, nextQueue.length - 1))));
+            setFoundCounts(nextFound);
+            setCorrectCount(data.correctCount);
+            setWrongCount(data.wrongCount);
+            setCombo(data.combo);
+            setPendingCorrect(nextPhase === 'play' && data.pendingCorrect);
+            setResult(data.result);
+            setPhase(nextPhase);
+            setFeedback(nextPhase === 'play' && data.pendingCorrect ? 'correct' : null);
+            setSelectedWrongId(null);
+            setLastFoundName(null);
+            passedRef.current = nextPhase === 'finished';
+        },
+    });
 
     useEffect(() => {
         return () => {
@@ -165,6 +319,7 @@ export function WordPageGateView({
         setCorrectCount(0);
         setWrongCount(0);
         setCombo(0);
+        setPendingCorrect(false);
         setFeedback(null);
         setSelectedWrongId(null);
         setLastFoundName(null);
@@ -198,7 +353,7 @@ export function WordPageGateView({
     };
 
     const handleCardTap = (item: AdventureItem) => {
-        if (phase !== 'play' || feedback !== null || !targetItem) return;
+        if (phase !== 'play' || feedback !== null || pendingCorrect || !targetItem) return;
 
         if (item.id === targetItem.id) {
             const currentFound = foundCounts[item.id] || 0;
@@ -209,6 +364,7 @@ export function WordPageGateView({
             setFoundCounts(prev => ({ ...prev, [item.id]: nextFound }));
             setCorrectCount(nextCorrect);
             setCombo(nextCombo);
+            setPendingCorrect(true);
             setFeedback('correct');
             setSelectedWrongId(null);
             setLastFoundName(item.name);
@@ -220,23 +376,10 @@ export function WordPageGateView({
                 confetti({ particleCount: 22, spread: 45, origin: { y: 0.65 } });
             }
 
-            const isLastTarget = queueIdx + 1 >= targetQueue.length;
-
             // Her doğru buluşta kelimelerin yeri değişsin
-            if (!isLastTarget) {
+            if (queueIdx + 1 < targetQueue.length) {
                 setPageOrder(prev => shuffleDifferent(prev));
             }
-
-            if (feedbackTimerRef.current) clearTimeout(feedbackTimerRef.current);
-            feedbackTimerRef.current = setTimeout(() => {
-                setFeedback(null);
-                if (!isLastTarget) {
-                    setQueueIdx(q => q + 1);
-                    setLastFoundName(null);
-                } else {
-                    finishGate(nextCorrect, wrongCount);
-                }
-            }, 520);
         } else {
             setWrongCount(prev => prev + 1);
             setCombo(0);
@@ -253,6 +396,25 @@ export function WordPageGateView({
             }, 720);
         }
     };
+
+    const finishGateRef = useRef(finishGate);
+    finishGateRef.current = finishGate;
+
+    // Doğru buluş sonrası geçiş (sayfa yenilense bile kaldığı yerden tamamlanır)
+    useEffect(() => {
+        if (phase !== 'play' || !pendingCorrect) return;
+        const timer = setTimeout(() => {
+            setFeedback(null);
+            setPendingCorrect(false);
+            if (queueIdx + 1 < targetQueue.length) {
+                setQueueIdx(q => q + 1);
+                setLastFoundName(null);
+            } else {
+                finishGateRef.current(correctCount, wrongCount);
+            }
+        }, 520);
+        return () => clearTimeout(timer);
+    }, [phase, pendingCorrect, queueIdx, targetQueue.length, correctCount, wrongCount]);
 
     const manyItems = stage.items.length > 20;
     const gridClass = manyItems
@@ -435,7 +597,7 @@ export function WordPageGateView({
                                         <button
                                             key={item.id}
                                             type="button"
-                                            disabled={feedback !== null}
+                                            disabled={feedback !== null || pendingCorrect}
                                             onClick={() => handleCardTap(item)}
                                             aria-label={`${item.name} — ${count}/${REQUIRED_FINDS}`}
                                             className={cn(

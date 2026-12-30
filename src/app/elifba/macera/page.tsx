@@ -27,6 +27,13 @@ import {
 } from '@/components/elifba-macera/stage-phases';
 import { WordPageGateView } from '@/components/elifba-macera/word-page-gate';
 import {
+    readActivitySessionLocal,
+    writeActivitySessionLocal,
+    scheduleActivitySessionRemoteSave,
+    pullActivitySession,
+    flushActivitySessionRemoteSave
+} from '@/lib/elifba-macera-session';
+import {
     StageLauncherModal,
     ProfileAvatarModal,
     BadgesTrophyModal,
@@ -62,6 +69,39 @@ type ActiveScreen =
           roundIndex?: number;
       };
 
+const SCREEN_SESSION_KEY = 'screen';
+
+function validateScreenSession(raw: unknown): ActiveScreen | null {
+    if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return null;
+    const data = raw as Record<string, unknown>;
+    if (data.mode === 'map') return { mode: 'map' };
+    if (data.mode !== 'stage') return null;
+    const stageId = Number(data.stageId);
+    if (!Number.isInteger(stageId) || !ADVENTURE_STAGES.some(s => s.id === stageId)) {
+        return null;
+    }
+    const phase = data.phase;
+    if (
+        phase !== 'learn' &&
+        phase !== 'reinforce' &&
+        phase !== 'exam' &&
+        phase !== 'wordpage'
+    ) {
+        return null;
+    }
+    let roundIndex: number | undefined;
+    if (data.roundIndex !== undefined && data.roundIndex !== null) {
+        const n = Number(data.roundIndex);
+        if (Number.isFinite(n)) roundIndex = Math.max(1, Math.floor(n));
+    }
+    return {
+        mode: 'stage',
+        stageId,
+        phase,
+        ...(roundIndex !== undefined ? { roundIndex } : {})
+    };
+}
+
 // S-Eğrisi Kıvrımlı Yol Ofsetleri (Duolingo tarzı organik adım yerleşimi)
 const WINDING_OFFSETS_DESKTOP = [0, -56, -84, -56, 0, 56, 84, 56];
 const WINDING_OFFSETS_MOBILE = [0, -28, -42, -28, 0, 28, 42, 28];
@@ -87,6 +127,8 @@ export default function ElifbaMaceraPage() {
     const [cloudSyncStatus, setCloudSyncStatus] = useState<'guest' | 'syncing' | 'synced' | 'error'>('guest');
     const [activeIslandFilter, setActiveIslandFilter] = useState<number>(0);
     const [screen, setScreen] = useState<ActiveScreen>({ mode: 'map' });
+    const [screenReady, setScreenReady] = useState(false);
+    const [screenSynced, setScreenSynced] = useState(false);
     const [soundEnabled, setSoundEnabled] = useState(true);
     const [isMobileViewport, setIsMobileViewport] = useState(false);
 
@@ -108,6 +150,11 @@ export default function ElifbaMaceraPage() {
     const syncTimerRef = useRef<NodeJS.Timeout | null>(null);
     const hasInitializedUserRef = useRef<string | null>(null);
     const hasAutoHiddenMascotRef = useRef(false);
+    const screenRestoredIdRef = useRef<string | null | undefined>(undefined);
+    const screenUpdatedAtRef = useRef(0);
+    const screenLastSavedRef = useRef<string | null>(null);
+    const screenLatestRef = useRef<ActiveScreen>({ mode: 'map' });
+    screenLatestRef.current = screen;
 
     // Firestore Bulut Yazma Yardımcısı (Debounce veya Anında)
     const persistToFirestore = useCallback(
@@ -205,6 +252,71 @@ export default function ElifbaMaceraPage() {
             }
         }
     }, [authLoading, user, persistToFirestore]);
+
+    // Ekran Oturumu Geri Yükleme (auth ve ilk veri yüklemesi tamamlandıktan sonra)
+    useEffect(() => {
+        if (!isLoaded) return;
+        const uid = user?.uid ?? null;
+        const restoreId = uid ? `u:${uid}` : 'guest';
+        if (screenRestoredIdRef.current === restoreId) return;
+        screenRestoredIdRef.current = restoreId;
+
+        const local = readActivitySessionLocal(uid, SCREEN_SESSION_KEY, validateScreenSession);
+        const localScreen = local?.data ?? { mode: 'map' as const };
+        if (local) {
+            screenUpdatedAtRef.current = local.updatedAt;
+            screenLastSavedRef.current = JSON.stringify(local.data);
+            setScreen(local.data);
+        } else {
+            screenUpdatedAtRef.current = 0;
+            screenLastSavedRef.current = null;
+            setScreen(localScreen);
+        }
+        screenLatestRef.current = localScreen;
+        setScreenReady(true);
+        setScreenSynced(false);
+
+        let cancelled = false;
+        pullActivitySession(uid, SCREEN_SESSION_KEY, validateScreenSession)
+            .then(remote => {
+                if (cancelled || !remote) return;
+                if (remote.updatedAt <= screenUpdatedAtRef.current) return;
+                const restoredSig = JSON.stringify(localScreen);
+                if (JSON.stringify(screenLatestRef.current) !== restoredSig) return;
+                screenUpdatedAtRef.current = remote.updatedAt;
+                screenLastSavedRef.current = JSON.stringify(remote.data);
+                screenLatestRef.current = remote.data;
+                setScreen(remote.data);
+            })
+            .catch(() => {
+                // Çevrimdışıysa yerel ekranla devam edilir
+            })
+            .finally(() => {
+                if (!cancelled) setScreenSynced(true);
+            });
+
+        return () => {
+            cancelled = true;
+            flushActivitySessionRemoteSave(uid, SCREEN_SESSION_KEY);
+        };
+    }, [isLoaded, user?.uid]);
+
+    // Ekran Oturumu Kaydetme
+    useEffect(() => {
+        screenLatestRef.current = screen;
+        if (!screenReady || !screenSynced) return;
+        const uid = user?.uid ?? null;
+        const signature = JSON.stringify(screen);
+        if (signature === screenLastSavedRef.current) return;
+        screenLastSavedRef.current = signature;
+        let updatedAt = Date.now();
+        if (updatedAt <= screenUpdatedAtRef.current) {
+            updatedAt = screenUpdatedAtRef.current + 1;
+        }
+        screenUpdatedAtRef.current = updatedAt;
+        writeActivitySessionLocal(uid, SCREEN_SESSION_KEY, screen, updatedAt);
+        scheduleActivitySessionRemoteSave(uid, SCREEN_SESSION_KEY, screen, updatedAt);
+    }, [screen, screenReady, screenSynced, user?.uid]);
 
     // Güncelleme Yardımcısı (Hem LocalStorage hem Bulut)
     const updatePlayerData = useCallback(
@@ -472,7 +584,7 @@ export default function ElifbaMaceraPage() {
         [updatePlayerData, user?.uid]
     );
 
-    if (!isLoaded) {
+    if (!isLoaded || !screenReady) {
         return (
             <div className="min-h-screen bg-gradient-to-b from-sky-50 to-emerald-50 flex items-center justify-center p-6">
                 <div className="bg-white px-8 py-6 rounded-3xl border-4 border-sky-200 shadow-xl text-center">
@@ -1097,6 +1209,7 @@ export default function ElifbaMaceraPage() {
                     <main className="pt-3 sm:pt-5 relative z-10">
                         {screen.phase === 'learn' && (
                             <LearnPhaseView
+                                key={`learn-${activeStageObj.id}-${activeRoundIndex}`}
                                 stage={activeStageObj}
                                 roundIndex={activeRoundIndex}
                                 completedRounds={activeCompletedRounds}
@@ -1125,11 +1238,14 @@ export default function ElifbaMaceraPage() {
                                     setMascotQuote(msg);
                                     setMascotBubbleOpen(true);
                                 }}
+                                sessionUid={user?.uid}
+                                progressEpoch={playerData.lastResetAt || ''}
                             />
                         )}
 
                         {screen.phase === 'reinforce' && (
                             <ReinforcePhaseView
+                                key={`reinforce-${activeStageObj.id}-${activeRoundIndex}`}
                                 stage={activeStageObj}
                                 roundIndex={activeRoundIndex}
                                 completedRounds={activeCompletedRounds}
@@ -1174,6 +1290,8 @@ export default function ElifbaMaceraPage() {
                                     setMascotQuote(msg);
                                     setMascotBubbleOpen(true);
                                 }}
+                                sessionUid={user?.uid}
+                                progressEpoch={playerData.lastResetAt || ''}
                             />
                         )}
 
@@ -1206,6 +1324,8 @@ export default function ElifbaMaceraPage() {
                                     setMascotQuote(msg);
                                     setMascotBubbleOpen(true);
                                 }}
+                                sessionUid={user?.uid}
+                                progressEpoch={playerData.lastResetAt || ''}
                             />
                         )}
 
@@ -1241,6 +1361,8 @@ export default function ElifbaMaceraPage() {
                                     setMascotQuote(msg);
                                     setMascotBubbleOpen(true);
                                 }}
+                                sessionUid={user?.uid}
+                                progressEpoch={playerData.lastResetAt || ''}
                             />
                         )}
                     </main>
