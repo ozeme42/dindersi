@@ -325,6 +325,7 @@ export function TeacherDashboardView({
         examQuestions: { key: 'examQuestions', href: '/teacher/exam-questions?tab=pool', title: 'Beceri Soruları Havuzu', icon: <FileQuestion />, color: 'from-violet-500 to-purple-600', category: 'olcme' },
         activityDataBank: { key: 'activityDataBank', href: '/teacher/activity-data', title: 'Etkinlik Verileri', icon: <ClipboardList />, color: 'from-cyan-500 to-sky-600', category: 'icerik' },
         exams: { key: 'exams', href: '/teacher/exam-questions?tab=create', title: 'Deneme Oluştur', icon: <ClipboardCheck />, color: 'from-emerald-600 to-green-600', category: 'olcme' },
+        examResults: { key: 'examResults', href: '/teacher/deneme-sonuclari', title: 'Deneme Sonuçları', icon: <BarChart3 />, color: 'from-sky-500 to-indigo-600', category: 'olcme' },
         evaluationScales: { key: 'evaluationScales', href: '/teacher/scales', title: 'Ölçekler', icon: <Scale />, color: 'from-indigo-400 to-blue-500', category: 'olcme' },
         leaderboard: { key: 'leaderboard', href: '/leaderboard', title: 'Liderlik', icon: <Trophy />, color: 'from-yellow-400 to-amber-500', category: 'olcme' },
         statsTeacher: { key: 'statsTeacher', href: '/teacher/stats', title: 'İstatistikler', icon: <BarChart3 />, color: 'from-amber-400 to-orange-500', category: 'olcme' },
@@ -345,6 +346,7 @@ export function TeacherDashboardView({
                   managementButtons.leaderboard,
                   managementButtons.evaluationScales,
                   managementButtons.activitiesTeacher,
+                  managementButtons.examResults,
               ]
             : [
                   ...(isSuperadmin ? [managementButtons.superAdmin] : []),
@@ -363,6 +365,7 @@ export function TeacherDashboardView({
                   managementButtons.guestStudents,
                   managementButtons.examQuestions,
                   managementButtons.exams,
+                  managementButtons.examResults,
                   managementButtons.leaderboard,
                   managementButtons.statsTeacher,
                   managementButtons.gameSettingsTeacher,

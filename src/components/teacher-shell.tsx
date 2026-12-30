@@ -12,6 +12,7 @@ import {
     BookCheck,
     ClipboardCheck,
     LayoutDashboard,
+    BarChart3,
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
@@ -23,6 +24,7 @@ const QUICK_NAV_ITEMS = [
     { href: '/teacher/students', label: 'Öğrenciler', icon: Users },
     { href: '/teacher/quran-tracker', label: "Kur'an Takip", icon: BookCheck },
     { href: '/teacher/exams', label: 'Denemeler', icon: ClipboardCheck },
+    { href: '/teacher/deneme-sonuclari', label: 'Deneme Sonuçları', icon: BarChart3 },
 ];
 
 export type TeacherShellProps = {

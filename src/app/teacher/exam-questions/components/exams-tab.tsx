@@ -1,6 +1,7 @@
 'use client';
 
 import { useMemo, useState } from 'react';
+import Link from 'next/link';
 import type { Assignment } from '@/lib/types';
 import { deleteExam } from '@/app/teacher/exams/actions';
 import { generateAutoExamsAction } from '../actions';
@@ -23,6 +24,7 @@ import {
     FilePenLine,
     Trash2,
     Loader2,
+    BarChart3,
     ClipboardCheck,
     Calendar as CalendarIcon,
     Clock,
@@ -277,12 +279,23 @@ export function ExamsTab({ exams, onEdit, onGoCreate, onChanged }: ExamsTabProps
                                                         </div>
                                                         <div className="flex items-center gap-2">
                                                             <Button
+                                                                asChild
+                                                                className="h-9 flex-1 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 text-xs font-bold text-white shadow-sm hover:brightness-105"
+                                                            >
+                                                                <Link href={`/teacher/deneme-sonuclari/${exam.id}`}>
+                                                                    <BarChart3 className="mr-1.5 h-3.5 w-3.5" /> Sonuçlar
+                                                                </Link>
+                                                            </Button>
+                                                            <Button
                                                                 type="button"
                                                                 variant="outline"
+                                                                size="icon"
                                                                 onClick={() => onEdit(exam)}
-                                                                className="h-9 flex-1 rounded-xl border-violet-200 bg-white text-xs font-bold text-violet-700 hover:bg-violet-50"
+                                                                aria-label={`${exam.title} denemesini düzenle`}
+                                                                title="Denemeyi düzenle"
+                                                                className="h-9 w-9 shrink-0 rounded-xl border-violet-200 bg-white text-violet-700 hover:bg-violet-50"
                                                             >
-                                                                <FilePenLine className="mr-1.5 h-3.5 w-3.5" /> Düzenle
+                                                                <FilePenLine className="h-3.5 w-3.5" />
                                                             </Button>
                                                             {renderDeleteButton(exam)}
                                                         </div>
@@ -398,12 +411,23 @@ export function ExamsTab({ exams, onEdit, onGoCreate, onChanged }: ExamsTabProps
 
                                     <div className="mt-auto flex items-center gap-2 border-t border-slate-100 pt-3">
                                         <Button
+                                            asChild
+                                            className="h-10 flex-1 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 text-xs font-bold text-white shadow-sm hover:brightness-105"
+                                        >
+                                            <Link href={`/teacher/deneme-sonuclari/${exam.id}`}>
+                                                <BarChart3 className="mr-1.5 h-3.5 w-3.5" /> Sonuçlar
+                                            </Link>
+                                        </Button>
+                                        <Button
                                             type="button"
                                             variant="outline"
+                                            size="icon"
                                             onClick={() => onEdit(exam)}
-                                            className="h-10 flex-1 rounded-xl border-indigo-200 bg-white text-xs font-bold text-indigo-700 hover:bg-indigo-50"
+                                            aria-label={`${exam.title} denemesini düzenle`}
+                                            title="Denemeyi düzenle"
+                                            className="h-10 w-10 shrink-0 rounded-xl border-indigo-200 bg-white text-indigo-700 hover:bg-indigo-50"
                                         >
-                                            <FilePenLine className="mr-1.5 h-3.5 w-3.5" /> Düzenle
+                                            <FilePenLine className="h-4 w-4" />
                                         </Button>
                                         {renderDeleteButton(exam)}
                                     </div>
