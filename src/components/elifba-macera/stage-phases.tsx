@@ -278,9 +278,11 @@ export function StageItemMedia({
 }
 
 export function PhaseStepper({
-    currentPhase
+    currentPhase,
+    fluid = false
 }: {
     currentPhase: 'learn' | 'reinforce' | 'exam' | 'wordpage';
+    fluid?: boolean;
 }) {
     const steps = [
         { id: 'learn', label: '1. Keşfet & Tekrar', shortLabel: 'Keşfet', icon: '📖' },
@@ -292,7 +294,7 @@ export function PhaseStepper({
     const currentIdx = steps.findIndex(s => s.id === currentPhase);
 
     return (
-        <div className="w-full max-w-2xl mx-auto mb-3 sm:mb-4">
+        <div className={cn('w-full mb-3 sm:mb-4', fluid ? 'max-w-none' : 'max-w-2xl mx-auto')}>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-1 sm:gap-2 bg-white/90 backdrop-blur-sm p-1 sm:p-1.5 rounded-2xl border-2 border-slate-200/80 shadow-[0_4px_14px_rgba(15,23,42,0.06)]">
                 {steps.map((step, idx) => {
                     const isActive = step.id === currentPhase;
