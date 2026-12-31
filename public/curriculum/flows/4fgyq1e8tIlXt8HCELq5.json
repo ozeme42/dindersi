@@ -144,7 +144,13 @@
     "title": "Tahiyyat Duası Nedir ve Ne Anlama Gelir?",
     "content": "<ul><li>Tahiyyat kelimesi selam, ikram, ihsan, hürmet ve ibadet anlamlarına gelir.</li><li>Namazlarda oturduğumuz zaman (kaide) okunan özel bir duadır.</li><li>Hz. Peygamber bu duayı Kur'an'dan bir sure öğretir gibi ashabına öğretmiştir.</li></ul>",
     "type": "content",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-2-4/s10-1-tahiyyat-anlami.jpg",
+      "/uploads/lesson-images/5-2-4/s10-2-namazda-oturus.jpg",
+      "/uploads/lesson-images/5-2-4/s10-3-peygamber-ogretimi.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "paragraphWithBlanks": "Tahiyyat kelimesi [1], ikram, ihsan, hürmet ve ibadet anlamlarına gelir. Bu dua, namazlarda oturduğumuz zaman yani [2] esnasında okunan özel bir duadır. Hz. Peygamber bu duayı Kur'an'dan bir sure öğretir gibi [3] öğretmiştir.",
@@ -177,7 +183,13 @@
     "content": "<ul><li>Duada Hz. Peygamber ile Yüce Allah arasındaki miraç gecesindeki konuşma yer alır.</li><li>Müslümanlar bu sayede her gün beş vakit namazda selamlaşmanın önemini hatırlar.</li><li>Duanın sonunda yerde ve gökte bulunan bütün varlıklar selamlanmış olur.</li></ul>",
     "type": "content",
     "title": "Tahiyyat Duasının İçeriği ve Önemi",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-2-4/s12-1-mirac-konusmasi.jpg",
+      "/uploads/lesson-images/5-2-4/s12-2-selamlasma-onemi.jpg",
+      "/uploads/lesson-images/5-2-4/s12-3-tum-varliklara-selam.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "gameTemplate": "penalti",
@@ -246,7 +258,13 @@
     "isPublished": true,
     "title": "Tahiyyat Duasının Okunuşu ve Kelimeişehadet",
     "content": "<ul><li>Dua, Ettehiyyâtü lillâhi vessalavâtü vettayyibât sözleriyle başlar.</li><li>İslam'ın temel inanç esasını özetleyen kelimeişehadet ile sona erer.</li><li>Anlamını bilerek okumak namazdaki bilincimizi ve huzurumuzu artırır.</li></ul>",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/5-2-4/s14-1-baslangic-sozleri.jpg",
+      "/uploads/lesson-images/5-2-4/s14-2-kelimeisehadet.jpg",
+      "/uploads/lesson-images/5-2-4/s14-3-bilinc-ve-huzur.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "title": "🎮 Değerlendirme & Test Oyunu",

@@ -108,7 +108,13 @@
     "type": "content",
     "title": "1. Evrendeki Mükemmel Düzen",
     "content": "<ul><li><mark>Evren</mark>, tüm varlıkların uyum içinde olduğu bir bütündür.</li><li>İnsan vücudundaki sistemler ve doğadaki <mark>su döngüsü</mark> tesadüf değildir.</li><li>Her varlık kendi görevine uygun şekilde özel olarak tasarlanmıştır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-1-1/s1-1-evren.jpg",
+      "/uploads/lesson-images/5-1-1/s2-2-su-dongusu.jpg",
+      "/uploads/lesson-images/5-1-1/s3-2-canlilar.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -155,7 +161,13 @@
     "type": "content",
     "title": "2. Allah’ın Varlığı ve Birliği",
     "content": "<ul><li>Kâinattaki her eserin bir ustası olduğu gibi evrenin de bir <mark>yaratıcısı</mark> vardır.</li><li>Allah, her şeyi örneksiz ve yoktan var edendir.</li><li>Akıl sahibi insan, gözlemleriyle Allah'ın varlığını ve birliğini kavrar.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-1-2/s8-3-kainat-sahibi.jpg",
+      "/uploads/lesson-images/5-1-2/s9-1-yoktan-var-etme.jpg",
+      "/uploads/lesson-images/5-1-2/s8-1-duyu-ve-akil.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -188,13 +200,25 @@
     "type": "content",
     "title": "3. Allah’ın Güzel İsimleri",
     "content": "<ul><li>Allah'ı tanımamıza yardımcı olan isimlere <mark>Esmayıhüsna</mark> denir.</li><li>Rahman, Rahîm, Kadir, Âlim, Basir ve Semi isimleri Allah'ın sıfatlarını açıklar.</li><li>Allah'ı güzel isimleriyle anmak ve O'na <mark>dua</mark> etmek gerekir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-1-3/s8-1-esma-tanima.jpg",
+      "/uploads/lesson-images/5-1-3/s8-4-yucelik-merhamet-adalet.jpg",
+      "/uploads/lesson-images/5-1-3/s8-5-esma-ile-dua.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "content",
     "title": "4. İhlas Suresi",
     "content": "<ul><li>İhlas, samimiyet ve Allah'ın birliğini ifade eden <mark>tevhit</mark> suresidir.</li><li>Samed ismi, Allah'ın hiçbir şeye muhtaç olmadığını belirtir.</li><li>Sure, Allah'ın eşi ve benzeri olmadığını vurgular.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-1-4/s9-1-ihlas-suresi.jpg",
+      "/uploads/lesson-images/5-1-4/s11-3-samed-muhtac-olmayan.jpg",
+      "/uploads/lesson-images/5-1-4/s12-2-dengi-benzeri-yok.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "miniGame",

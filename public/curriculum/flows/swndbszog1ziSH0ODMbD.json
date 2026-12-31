@@ -53,22 +53,47 @@
   {
     "title": "Allah'ın Varlığına Ulaşma ve Evrendeki Düzen",
     "content": "<ul><ul><li>İnsan, duyu organları ve aklını kullanarak evrendeki düzeni anlamaya çalışır.</li><li>Hiçbir varlığın kendi kendine ya da tesadüfen var olamayacağı sonucuna ulaşır.</li><li>Kâinattaki bu mükemmel düzenin bir yaratıcısı ve sahibi olduğunu fark eder.</li><li>Bu yüce yaratıcı Allah'tır (cc).</li></ul></ul>",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/5-1-2/s8-1-duyu-ve-akil.jpg",
+      "/uploads/lesson-images/5-1-2/s8-2-tesaduf-degil.jpg",
+      "/uploads/lesson-images/5-1-2/s8-3-kainat-sahibi.jpg",
+      "/uploads/lesson-images/5-1-2/s8-4-yuce-yaratici.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "title": "Allah'ın Eşsiz Yaratıcılığı ve Kudreti",
     "type": "content",
-    "content": "<ul><ul><li>Bir şeyi yoktan var etmek, sadece Yüce Allah'a ait bir özelliktir.</li><li>Kur'an-ı Kerim'de Allah'ın bir işe hükmettiğinde sadece 'Ol!' demesiyle o şeyin hemen oluverdiği belirtilir.</li><li>Gece ve gündüzün birbirini takibi, mevsimlerin oluşumu ve canlıların yaşam koşulları, O'nun yaratmasındaki mükemmelliğin bir sonucudur.</li></ul></ul>"
+    "content": "<ul><ul><li>Bir şeyi yoktan var etmek, sadece Yüce Allah'a ait bir özelliktir.</li><li>Kur'an-ı Kerim'de Allah'ın bir işe hükmettiğinde sadece 'Ol!' demesiyle o şeyin hemen oluverdiği belirtilir.</li><li>Gece ve gündüzün birbirini takibi, mevsimlerin oluşumu ve canlıların yaşam koşulları, O'nun yaratmasındaki mükemmelliğin bir sonucudur.</li></ul></ul>",
+    "images": [
+      "/uploads/lesson-images/5-1-2/s9-1-yoktan-var-etme.jpg",
+      "/uploads/lesson-images/5-1-2/s9-2-ol-emri.jpg",
+      "/uploads/lesson-images/5-1-2/s9-3-gece-gunduz-mevsim.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "title": "İnsan ve Diğer Varlıkların Yaratılışındaki Mükemmellik",
     "content": "<ul><ul><li>Allah (cc), evrenin yanı sıra insanı da mükemmel bir şekilde yaratmış ve onu diğer varlıklardan üstün kılmıştır.</li><li>Akılla donatılan insanın yeryüzünde sorumluluk sahibi olması istenmiştir.</li><li>İnsan vücudundaki organların görevleri ve diğer canlıların yaşam biçimleri, yaratılıştaki ahengin güzel örnekleridir.</li></ul></ul>",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/5-1-2/s10-1-insan-yaratilisi.jpg",
+      "/uploads/lesson-images/5-1-2/s10-2-akil-sorumluluk.jpg",
+      "/uploads/lesson-images/5-1-2/s10-3-organlar-ve-ahenk.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "content",
     "title": "Tevhit İnancı ve Önemi",
-    "content": "<ul><ul><li>Evrende var olan olağanüstü düzenin sebebi, Allah'ın (cc) bir ve tek olmasıdır.</li><li>Allah'ın (cc) bir ve tek olduğuna, eşi ve benzeri olmadığına inanmak, ibadeti yalnızca O'na yapmak tevhit inancı olarak adlandırılır.</li><li>Tevhit, İslam'ın temel inanç esaslarından biridir ve İslam dininin özünü oluşturur.</li></ul></ul>"
+    "content": "<ul><ul><li>Evrende var olan olağanüstü düzenin sebebi, Allah'ın (cc) bir ve tek olmasıdır.</li><li>Allah'ın (cc) bir ve tek olduğuna, eşi ve benzeri olmadığına inanmak, ibadeti yalnızca O'na yapmak tevhit inancı olarak adlandırılır.</li><li>Tevhit, İslam'ın temel inanç esaslarından biridir ve İslam dininin özünü oluşturur.</li></ul></ul>",
+    "images": [
+      "/uploads/lesson-images/5-1-2/s11-1-tek-ilah-duzeni.jpg",
+      "/uploads/lesson-images/5-1-2/s11-2-tevhit-inanci.jpg",
+      "/uploads/lesson-images/5-1-2/s11-3-islamin-ozu.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "cards": [

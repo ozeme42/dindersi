@@ -130,7 +130,13 @@
     "type": "content",
     "title": "1. Allah'ın Elçileri: Peygamberler",
     "content": "<ul><li>Peygamberler, Yüce <mark>Allah</mark> tarafından insanlar için seçilmiş en kıymetli öğretmenlerdir.</li><li>İki taraf arasında haber taşıyan kişiye <mark>elçi</mark> denir ve peygamberler bu görevi üstlenmiştir.</li><li>Allah'ın emir ve yasaklarını elçilerine bildirmesi olayı <mark>vahiy</mark> olarak adlandırılır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-1/s10-1-kiymetli-ogretmenler.jpg",
+      "/uploads/lesson-images/5-4-1/s10-2-elci-gorevi.jpg",
+      "/uploads/lesson-images/5-4-1/s10-3-vahiy-olayi.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -177,7 +183,13 @@
     "type": "content",
     "title": "2. Peygamberlerin Temel Görevleri",
     "content": "<ul><li>Peygamberlerin en temel görevi Allah'ın mesajlarını eksiksiz şekilde insanlara <mark>tebliğ</mark> etmektir.</li><li>İyi ve doğru olanı anlatan, yol gösteren sözlere <mark>nasihat</mark> denir; peygamberler sürekli nasihatte bulunmuştur.</li><li>İnsanlara doğru yolu gösteren önder kişilere <mark>rehber</mark> denir ve peygamberler hayatın her alanında rehberlik eder.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-1/s12-1-teblig.jpg",
+      "/uploads/lesson-images/5-4-1/s12-2-nasihat.jpg",
+      "/uploads/lesson-images/5-4-1/s12-3-rehberlik.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -210,7 +222,13 @@
     "type": "content",
     "title": "3. Güzel Ahlak ve Örnek Yaşam",
     "content": "<ul><li>Davranışlarıyla başkalarına yol gösteren kişiye <mark>örnek</mark> denir; peygamberler en güzel örneklerdir.</li><li>Dürüstlük, adalet ve merhamet gibi erdemleri içeren kurallar bütününe <mark>ahlak</mark> denir.</li><li>Peygamberlerin izinden giden insanlar hem bu dünyada hem de ahirette huzura ve <mark>mutluluğa</mark> ulaşır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-1/s14-1-ornek-kisi.jpg",
+      "/uploads/lesson-images/5-4-1/s14-2-durustluk-adalet-merhamet.jpg",
+      "/uploads/lesson-images/5-4-1/s14-3-dunya-ahiret-mutluluk.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

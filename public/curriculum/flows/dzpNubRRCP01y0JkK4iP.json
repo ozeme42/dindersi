@@ -104,7 +104,13 @@
     "type": "content",
     "title": "1. Tevhit Daveti ve İlahi Mesajlar",
     "content": "<ul><li>Peygamber kıssalarının temel amacı insanları <mark>tevhit daveti</mark> etrafında birleştirmektir.</li><li>Yüce Allah, peygamberlerini desteklemek için çeşitli <mark>mucize</mark> örnekleri göndermiştir.</li><li>İyilik ve kötülüğün ne olduğu anlatılarak insanlar doğru yola teşvik edilir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-3/s8-1-tevhit-daveti.jpg",
+      "/uploads/lesson-images/5-4-3/s8-2-mucize-ornekleri.jpg",
+      "/uploads/lesson-images/5-4-3/s8-3-iyilik-kotuluk.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +157,13 @@
     "type": "content",
     "title": "2. Sabır, Cesaret ve Güzel Ahlak",
     "content": "<ul><li>Kıssalar zorluklar karşısında <mark>sabırlı</mark> ve metanetli olmamız gerektiğini öğretir.</li><li>Peygamberler gibi cesaretle inancımız uğruna mücadele edebiliriz.</li><li>Doğruluk, dürüstlük ve güzel ahlak sahibi olmanın kıymeti bu hikayelerde vurgulanır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-3/s10-1-sabir-metanet.jpg",
+      "/uploads/lesson-images/5-4-3/s10-2-cesaret-mucadele.jpg",
+      "/uploads/lesson-images/5-4-3/s10-3-dogruluk-ahlak.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +196,13 @@
     "type": "content",
     "title": "3. Geçmiş Hatalardan Ders Çıkarmak",
     "content": "<ul><li>Geçmişte yaşamış toplumların düştüğü hatalar hatırlatılır ve bu hataların tekrar edilmemesi istenir.</li><li>Müslümanlar, peygamberlerin de sıkıntılar çektiklerini anlayarak onları örnek alırlar.</li><li>Tövbe etmenin ve hatalardan ders çıkararak doğru yola dönmenin önemine dikkat çekilir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-3/s12-1-gecmis-hatalar.jpg",
+      "/uploads/lesson-images/5-4-3/s12-2-ornek-alma.jpg",
+      "/uploads/lesson-images/5-4-3/s12-3-tovbe-dogru-yol.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

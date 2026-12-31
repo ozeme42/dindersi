@@ -131,7 +131,13 @@
     "type": "content",
     "title": "1. Kur’an-ı Kerim’in Temel Tanımı ve İndirilişi",
     "content": "<ul><li>Kur’an, Allah tarafından Cebrail aracılığıyla Hz. Muhammed’e gönderilen <mark>son ilahi kitap</mark>tır.</li><li>Kur’an-ı Kerim 610 yılı Ramazan ayında indirilmeye başlanmış ve <mark>23 yılda</mark> tamamlanmıştır.</li><li>Kur’an’ın dili Arapçadır ve hiçbir harfi değiştirilmeden <mark>kıyamete kadar</mark> korunacaktır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-3-1/s10-1-son-ilahi-kitap.jpg",
+      "/uploads/lesson-images/5-3-1/s10-2-23-yilda-tamamlanma.jpg",
+      "/uploads/lesson-images/5-3-1/s10-3-korunan-kitap.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -178,7 +184,13 @@
     "type": "content",
     "title": "2. Kur’an’ın İç Düzenine İlişkin Temel Kavramlar",
     "content": "<ul><li><mark>Ayet</mark>: Kur’an surelerini oluşturan cümlelerdir, ayetleri ayıran küçük yuvarlak işaretlere durak denir.</li><li><mark>Sure</mark>: Ayetlerden oluşan bölümlerdir ve toplam <mark>114 sure</mark> bulunur.</li><li><mark>Cüz</mark>: Kur’an’ın yirmi sayfadan oluşan <mark>30 bölüm</mark>ünün her biridir ve başlangıçlarında cüz gülü yer alır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-3-1/s12-1-ayet-kavrami.jpg",
+      "/uploads/lesson-images/5-3-1/s12-2-sure-kavrami.jpg",
+      "/uploads/lesson-images/5-3-1/s12-3-cuz-kavrami.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -211,7 +223,13 @@
     "type": "content",
     "title": "3. Mekki ve Medeni Ayetler",
     "content": "<ul><li>Hz. Muhammed’in Mekke’de tebliğ ettiği döneme ait ayetlere <mark>Mekki ayet</mark> denir.</li><li>Medine döneminde inen ayetlere ise <mark>Medeni ayet</mark> adı verilir.</li><li>Mekke'de iman ve ahiret konuları ağırlıkta iken, Medine'de <mark>toplumsal ve hukuki</mark> ilkeler öne çıkmıştır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-3-1/s14-1-mekki-ayetler.jpg",
+      "/uploads/lesson-images/5-3-1/s14-2-medeni-ayetler.jpg",
+      "/uploads/lesson-images/5-3-1/s14-3-mekki-medeni-farki.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

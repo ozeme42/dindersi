@@ -184,7 +184,14 @@
     "title": "Namazın Hazırlık Şartları ve Temizlik",
     "content": "<ul><li>Namaza başlamadan önce yapılması gereken altı hazırlık şartı vardır.</li><li>Maddi ve manevi temizlik için abdest alınır; su yoksa teyemmüm yapılır.</li><li>Namaz kılınacak elbisenin ve alanın temiz olması gerekir.</li><li>Örtünme kurallarına uyulmalı, vakit girince Kıble'ye dönüp niyet edilmelidir.</li></ul>",
     "type": "content",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-2-2/s9-1-hazirlik-sartlari.jpg",
+      "/uploads/lesson-images/5-2-2/s9-2-abdest-teyemmum.jpg",
+      "/uploads/lesson-images/5-2-2/s9-3-elbise-mekan-temizligi.jpg",
+      "/uploads/lesson-images/5-2-2/s9-4-ortunme-kible-niyet.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -253,7 +260,14 @@
     "type": "content",
     "content": "<ul><li>Namazın içinde yerine getirilmesi gereken altı temel kılınış şartı vardır.</li><li>Namaz 'Allahüekber' tekbiri ile başlar ve ayakta Kur'an okunur.</li><li>Rükûya eğilinir, ardından arka arkaya iki defa secdeye gidilir.</li><li>Son oturuşta dualar okunur ve selam verilerek namaz bitirilir.</li></ul>",
     "title": "Namazın Kılınış Şartları ve Yapılışı",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-2-2/s11-1-kilinis-sartlari.jpg",
+      "/uploads/lesson-images/5-2-2/s11-2-tekbir-kiyam-kiraat.jpg",
+      "/uploads/lesson-images/5-2-2/s11-3-ruku-secde.jpg",
+      "/uploads/lesson-images/5-2-2/s11-4-oturus-selam.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -286,7 +300,14 @@
     "type": "content",
     "isPublished": true,
     "title": "Cemaatle Namaz ve Birlik Bilinci",
-    "content": "<ul><li>Namaz hem tek başına hem de cemaatle kılınabilir.</li><li>Cemaatle kılınan namaz tek kılınandan yirmi yedi kat daha faziletlidir.</li><li>Cuma, bayram ve cenaze namazları cemaatle kılınan önemli ibadetlerdir.</li><li>Cemaatle ibadet etmek toplumsal dayanışmayı ve kardeşliği pekiştirir.</li></ul>"
+    "content": "<ul><li>Namaz hem tek başına hem de cemaatle kılınabilir.</li><li>Cemaatle kılınan namaz tek kılınandan yirmi yedi kat daha faziletlidir.</li><li>Cuma, bayram ve cenaze namazları cemaatle kılınan önemli ibadetlerdir.</li><li>Cemaatle ibadet etmek toplumsal dayanışmayı ve kardeşliği pekiştirir.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/5-2-2/s13-1-tek-ve-cemaat.jpg",
+      "/uploads/lesson-images/5-2-2/s13-2-yirmi-yedi-kat.jpg",
+      "/uploads/lesson-images/5-2-2/s13-3-cuma-bayram-cenaze.jpg",
+      "/uploads/lesson-images/5-2-2/s13-4-dayanisma-kardeslik.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "questions": [

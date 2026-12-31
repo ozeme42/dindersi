@@ -60,22 +60,50 @@
   {
     "type": "content",
     "title": "Caminin Tanımı ve Müslüman Hayatındaki Yeri",
-    "content": "<ul><ul><li>Camiler, Müslümanlar için sadece bir ibadet yeri değil, aynı zamanda bir araya gelme ve buluşma noktasıdır.</li><li>Bu yapılar, Müslümanların dinî, sosyal ve kültürel yaşamlarını derinden etkiler.</li><li>\"Cami\" kelimesi toplayan, bir araya getiren anlamlarına gelirken, \"mescit\" secde edilen yer anlamına gelir.</li><li>Günümüzde cami, genellikle cuma namazı kılınan büyük mekanları, mescit ise daha küçük ibadet yerlerini ifade eder.</li></ul></ul>"
+    "content": "<ul><ul><li>Camiler, Müslümanlar için sadece bir ibadet yeri değil, aynı zamanda bir araya gelme ve buluşma noktasıdır.</li><li>Bu yapılar, Müslümanların dinî, sosyal ve kültürel yaşamlarını derinden etkiler.</li><li>\"Cami\" kelimesi toplayan, bir araya getiren anlamlarına gelirken, \"mescit\" secde edilen yer anlamına gelir.</li><li>Günümüzde cami, genellikle cuma namazı kılınan büyük mekanları, mescit ise daha küçük ibadet yerlerini ifade eder.</li></ul></ul>",
+    "images": [
+      "/uploads/lesson-images/5-5-2/s6-1-bulusma-noktasi.jpg",
+      "/uploads/lesson-images/5-5-2/s6-2-dini-sosyal-etki.jpg",
+      "/uploads/lesson-images/5-5-2/s6-3-cami-ve-mescit-anlam.jpg",
+      "/uploads/lesson-images/5-5-2/s6-4-buyuk-cami-kucuk-mescit.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "content",
     "title": "Camilerin Toplumsal Fonksiyonları",
-    "content": "<ul><ul><li>Camiler, Allah'a (c.c) ibadet edilen ve O'nun adının anıldığı kutsal mekanlardır.</li><li>Müslümanları birleştirir ve kaynaştırır; toplumun farklı kesimlerinden insanları bir araya getirir.</li><li>Günlük, cuma, cenaze ve bayram namazları vesilesiyle cemaatleşmeyi sağlar ve kardeşlik bağlarını güçlendirir.</li><li>Çocukların camilerle tanışması, namaz eğitimi alması ve cami görgü kurallarını öğrenmesi için önemli bir rol oynar.</li></ul></ul>"
+    "content": "<ul><ul><li>Camiler, Allah'a (c.c) ibadet edilen ve O'nun adının anıldığı kutsal mekanlardır.</li><li>Müslümanları birleştirir ve kaynaştırır; toplumun farklı kesimlerinden insanları bir araya getirir.</li><li>Günlük, cuma, cenaze ve bayram namazları vesilesiyle cemaatleşmeyi sağlar ve kardeşlik bağlarını güçlendirir.</li><li>Çocukların camilerle tanışması, namaz eğitimi alması ve cami görgü kurallarını öğrenmesi için önemli bir rol oynar.</li></ul></ul>",
+    "images": [
+      "/uploads/lesson-images/5-5-2/s7-1-kutsal-ibadet-mekani.jpg",
+      "/uploads/lesson-images/5-5-2/s7-2-farkli-kesimler-birlik.jpg",
+      "/uploads/lesson-images/5-5-2/s7-3-cemaat-kardeslik.jpg",
+      "/uploads/lesson-images/5-5-2/s7-4-cocuklar-cami-egitimi.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "content",
     "title": "Cami Merkezli Külliyeler ve Hizmet Alanları",
-    "content": "<ul><ul><li>Bazı camiler, etraflarında aşevi, şifahane, kütüphane ve medrese gibi yapılarla birlikte külliye şeklinde inşa edilmiştir.</li><li>Bu külliyeler, eğitimden sağlığa, barınmadan sosyal yardımlara kadar birçok alanda topluma hizmet sunmuştur.</li><li>Özellikle medreseler sayesinde camiler, tarih boyunca birer eğitim merkezi olarak işlev görmüştür.</li><li>Bu yapılar, insanların maddi ve manevi tüm ihtiyaçlarını karşılayan, hayatın bütünlüğünü yansıtan eserlerdir.</li></ul></ul>"
+    "content": "<ul><ul><li>Bazı camiler, etraflarında aşevi, şifahane, kütüphane ve medrese gibi yapılarla birlikte külliye şeklinde inşa edilmiştir.</li><li>Bu külliyeler, eğitimden sağlığa, barınmadan sosyal yardımlara kadar birçok alanda topluma hizmet sunmuştur.</li><li>Özellikle medreseler sayesinde camiler, tarih boyunca birer eğitim merkezi olarak işlev görmüştür.</li><li>Bu yapılar, insanların maddi ve manevi tüm ihtiyaçlarını karşılayan, hayatın bütünlüğünü yansıtan eserlerdir.</li></ul></ul>",
+    "images": [
+      "/uploads/lesson-images/5-5-2/s8-1-kulliye-yapilari.jpg",
+      "/uploads/lesson-images/5-5-2/s8-2-sosyal-hizmetler.jpg",
+      "/uploads/lesson-images/5-5-2/s8-3-medrese-egitim.jpg",
+      "/uploads/lesson-images/5-5-2/s8-4-maddi-manevi-butunluk.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "content",
     "title": "Caminin Temel Mimari Bölümleri",
-    "content": "<ul><ul><li>Camilerin içinde ve dışında ortak mimari yapılar ve bölümler bulunur.</li><li>İç bölümler arasında kıbleyi gösteren \"mihrap\", cuma ve bayram hutbelerinin okunduğu merdivenli \"minber\" ve vaaz verilen \"vaaz kürsüsü\" yer alır.</li><li>Dış bölümlerde abdest alınan \"şadırvan\", caminin üzerini örten yarım küre biçimindeki \"kubbe\" ve ezan okunan ince, yüksek \"minare\" bulunur.</li><li>Minarenin etrafını saran, müezzinin ezan okuduğu bölüme \"şerefe\" denir.</li></ul></ul>"
+    "content": "<ul><ul><li>Camilerin içinde ve dışında ortak mimari yapılar ve bölümler bulunur.</li><li>İç bölümler arasında kıbleyi gösteren \"mihrap\", cuma ve bayram hutbelerinin okunduğu merdivenli \"minber\" ve vaaz verilen \"vaaz kürsüsü\" yer alır.</li><li>Dış bölümlerde abdest alınan \"şadırvan\", caminin üzerini örten yarım küre biçimindeki \"kubbe\" ve ezan okunan ince, yüksek \"minare\" bulunur.</li><li>Minarenin etrafını saran, müezzinin ezan okuduğu bölüme \"şerefe\" denir.</li></ul></ul>",
+    "images": [
+      "/uploads/lesson-images/5-5-2/s9-1-ortak-mimari-bolumler.jpg",
+      "/uploads/lesson-images/5-5-2/s9-2-mihrap-minber-kursu.jpg",
+      "/uploads/lesson-images/5-5-2/s9-3-sadirvan-kubbe-minare.jpg",
+      "/uploads/lesson-images/5-5-2/s9-4-minare-serefe.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "flashcard",

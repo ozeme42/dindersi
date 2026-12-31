@@ -94,22 +94,50 @@
   {
     "title": "Esmayıhüsna'nın Anlamı ve Önemi",
     "content": "<ul><ul><li>Esmayıhüsna, Yüce Allah'ı en iyi şekilde tanımamıza yardımcı olan güzel isimlerdir.</li><li>Arapçada 'en güzel isimler' anlamına gelir.</li><li>Kur'an-ı Kerim ve Hz. Muhammed'in hadisleri bu isimler hakkında güvenilir bilgiler sunar.</li><li>Esmayıhüsna'yı öğrenmek, Allah'ın yüceliğini, merhametini ve adaletini daha iyi anlamamızı sağlar.</li><li>Müslümanlar, Allah'ı güzel isimleriyle anar ve O'na bu isimlerle dua ederler.</li></ul></ul>",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/5-1-3/s8-1-esma-tanima.jpg",
+      "/uploads/lesson-images/5-1-3/s8-2-en-guzel-isimler.jpg",
+      "/uploads/lesson-images/5-1-3/s8-3-kuran-ve-hadis.jpg",
+      "/uploads/lesson-images/5-1-3/s8-4-yucelik-merhamet-adalet.jpg",
+      "/uploads/lesson-images/5-1-3/s8-5-esma-ile-dua.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "content",
     "content": "<ul><ul><li>Rahman, yaratılmış bütün varlıklara şefkat gösteren, ayrım gözetmeksizin merhamet eden ve sürekli nimetler verendir.</li><li>Rahîm, yarattığı varlıklara karşılık beklemeden nimetler veren, onları koruyan, esirgeyen, bağışlayan ve özellikle ahirette inanan kullarına şefkat edip ödüllendirendir.</li><li>Bu iki isim Kur'an-ı Kerim'de genellikle birlikte kullanılır ve günlük yaşantımızda sıklıkla kullandığımız 'Bismillâhirrahmânirrahîm' ifadesinin içinde yer alır.</li></ul></ul>",
-    "title": "Rahman ve Rahîm: Allah'ın Sonsuz Merhameti"
+    "title": "Rahman ve Rahîm: Allah'ın Sonsuz Merhameti",
+    "images": [
+      "/uploads/lesson-images/5-1-3/s9-1-rahman-nimet.jpg",
+      "/uploads/lesson-images/5-1-3/s9-2-rahim-sefkati.jpg",
+      "/uploads/lesson-images/5-1-3/s9-3-besmele-baslangic.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "content",
     "title": "Âlim, Basîr ve Semi': Allah'ın Bilmesi, Görmesi ve İşitmesi",
-    "content": "<ul><ul><li>Âlim, Allah'ın gizli ve açık her şeyi sonsuz bir ilimle bilmesidir. O'nun ilmi zaman ve mekânla sınırlı değildir.</li><li>Basîr, Allah'ın her şeyi eksiksiz görmesidir; O'nun görmek için göze ihtiyacı yoktur.</li><li>Semi', Allah'ın her şeyi hakkıyla işitmesidir; O'nun duymak için kulağa ihtiyacı yoktur.</li><li>Kâinatta O'nun bilgisi, görmesi ve işitmesi dışında hiçbir şey gerçekleşmez.</li></ul></ul>"
+    "content": "<ul><ul><li>Âlim, Allah'ın gizli ve açık her şeyi sonsuz bir ilimle bilmesidir. O'nun ilmi zaman ve mekânla sınırlı değildir.</li><li>Basîr, Allah'ın her şeyi eksiksiz görmesidir; O'nun görmek için göze ihtiyacı yoktur.</li><li>Semi', Allah'ın her şeyi hakkıyla işitmesidir; O'nun duymak için kulağa ihtiyacı yoktur.</li><li>Kâinatta O'nun bilgisi, görmesi ve işitmesi dışında hiçbir şey gerçekleşmez.</li></ul></ul>",
+    "images": [
+      "/uploads/lesson-images/5-1-3/s10-1-alim-ilim.jpg",
+      "/uploads/lesson-images/5-1-3/s10-2-basir-gorme.jpg",
+      "/uploads/lesson-images/5-1-3/s10-3-semi-isitme.jpg",
+      "/uploads/lesson-images/5-1-3/s10-4-her-seyi-kusatma.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "title": "Kadîr: Allah'ın Sınırsız Gücü",
     "content": "<ul><ul><li>Kadîr, Yüce Allah'ın her şeye gücünün yetmesi ve istediği her şeyi kolaylıkla gerçekleştirebilmesidir.</li><li>İnsan, sınırlı bir güce sahipken, Allah'ın gücünün sınırı yoktur ve sonsuzdur.</li><li>Milyonlarca ışık yılı uzaktaki yıldızlar, gözle göremediğimiz canlılar ve tüm varlıklar O'nun tek bir emriyle var olmuştur.</li><li>O'nun sonsuz kudretiyle bütün varlıklar hareket eder ve hiçbir güç O'nun iradesini engelleyemez.</li></ul></ul>",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/5-1-3/s11-1-kadir-guc.jpg",
+      "/uploads/lesson-images/5-1-3/s11-2-sinirli-ve-sonsuz.jpg",
+      "/uploads/lesson-images/5-1-3/s11-3-yildiz-ve-mikro.jpg",
+      "/uploads/lesson-images/5-1-3/s11-4-sonsuz-kudret.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "cards": [

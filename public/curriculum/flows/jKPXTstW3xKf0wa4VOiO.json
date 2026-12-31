@@ -108,7 +108,13 @@
     "type": "content",
     "title": "1. Allah’ın Elçileri: Peygamberler",
     "content": "<ul><li>Peygamberler, Allah'ın (cc) insanlar için seçtiği <mark>rehber öğretmenlerdir</mark>.</li><li>İnsan aklı tek başına ibadet, ahiret ve ahlak konularını tam olarak kavrayamadığı için <mark>peygamberlerin rehberliğine</mark> ihtiyaç duyar.</li><li>Peygamberlik, Allah ile insanlar arasındaki <mark>elçilik görevidir</mark>.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-1/s10-1-kiymetli-ogretmenler.jpg",
+      "/uploads/lesson-images/5-4-1/s12-3-rehberlik.jpg",
+      "/uploads/lesson-images/5-4-1/s10-2-elci-gorevi.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -155,7 +161,13 @@
     "type": "content",
     "title": "2. Kur’an-ı Kerim’den Öğütler: Peygamber Kıssaları",
     "content": "<ul><li>Kur’an’da yer alan kıssaların amacı insanlara <mark>öğüt vermek ve ders çıkarmalarını</mark> sağlamaktır.</li><li>Mücadeleleri ve sabırlarıyla öne çıkan beş büyük peygambere <mark>Ülülazm</mark> denir.</li><li>Ülülazm peygamberler Hz. Nuh, Hz. İbrahim, Hz. Musa, Hz. İsa ve <mark>Hz. Muhammed’dir (sav)</mark>.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-2/s10-2-ogut-ders.jpg",
+      "/uploads/lesson-images/5-4-2/s12-1-ululazm-unvani.jpg",
+      "/uploads/lesson-images/5-4-2/s12-2-bes-buyuk-elci.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -188,13 +200,25 @@
     "type": "content",
     "title": "3. Peygamber Kıssalarında Verilen Mesajlar",
     "content": "<ul><li>Kıssalarda peygamberlerin insanları <mark>tevhide daveti</mark> ve karşılaştıkları zorluklar anlatılır.</li><li>Geçmiş toplumların düştüğü hataların tekrar edilmemesi gerektiğine <mark>dikkat çekilir</mark>.</li><li>Müslümanlar peygamberlerin güzel ahlakını kendi hayatlarında <mark>örnek almalıdır</mark>.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-3/s8-1-tevhit-daveti.jpg",
+      "/uploads/lesson-images/5-4-3/s12-1-gecmis-hatalar.jpg",
+      "/uploads/lesson-images/5-4-3/s12-2-ornek-alma.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "content",
     "title": "4. Bir Sure Öğreniyorum: Kureyş Suresi",
     "content": "<ul><li>Kureyş kabilesi Mekke'de Kâbe’nin bakımını üstlenmiş ve <mark>hizmetler yürütmüştür</mark>.</li><li>Kureyş suresinde Allah'ın kabileye verdiği <mark>nimetler ve güvenlik</mark> hatırlatılır.</li><li>Surede Kâbe'nin Rabbi olan Allah'a <mark>kulluk ve şükretmek</mark> emredilir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-4/s8-3-kabe-bakimi-ikram.jpg",
+      "/uploads/lesson-images/5-4-4/s12-2-nimet-ve-guven.jpg",
+      "/uploads/lesson-images/5-4-4/s12-3-tevhit-ve-sukur.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "miniGame",

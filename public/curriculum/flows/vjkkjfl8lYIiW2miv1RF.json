@@ -55,13 +55,26 @@
     "title": "1. Allah’ın Huzurunda Olmak: Namaz İbadeti — Namaz İbadetinin Anlamı ve Önemi",
     "type": "content",
     "content": "<ul><li>Namaz, tekbirle başlayıp selamla biten ve belirli hareketlerden oluşan bedenî bir ibadettir.</li><li>İslam'ın beş temel esasından biri olup kelimeişehadetten sonra gelen en önemli ibadettir.</li><li>Ergenlik çağına gelmiş ve akıllı her Müslümana günde beş vakit namaz kılmak farzdır.</li><li>İnsan namaz kılarak kendisine verilen sayısız nimet için Yüce Allah'a teşekkür etmiş olur.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-2-1/s10-1-namaz-tekbir-selam.jpg",
+      "/uploads/lesson-images/5-2-1/s10-2-bes-temel-esas.jpg",
+      "/uploads/lesson-images/5-2-1/s10-3-bes-vakit-namaz.jpg",
+      "/uploads/lesson-images/5-2-1/s10-4-sukretme-huzur.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "content": "<ul><li>Farz Namazlar: Yüce Allah'ın kılınmasını kesin olarak emrettiği beş vakit namaz, cuma ve cenaze namazıdır.</li><li>Vacip Namazlar: Farz kadar kesin olmamakla birlikte emredilen vitir ve bayram namazlarıdır.</li><li>Nafile (Sünnet) Namazlar: Peygamberimizin farz ve vacip dışında kıldığı teravih ve teheccüt gibi namazlardır.</li></ul>",
     "isPublished": true,
     "type": "content",
-    "title": "1. Allah’ın Huzurunda Olmak: Namaz İbadeti — Hükümlerine Göre Namaz Çeşitleri"
+    "title": "1. Allah’ın Huzurunda Olmak: Namaz İbadeti — Hükümlerine Göre Namaz Çeşitleri",
+    "images": [
+      "/uploads/lesson-images/5-2-1/s12-1-farz-namazlar.jpg",
+      "/uploads/lesson-images/5-2-1/s12-2-vacip-bayram.jpg",
+      "/uploads/lesson-images/5-2-1/s12-3-nafile-teravih-teheccut.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "categoryTable",
@@ -106,13 +119,27 @@
     "title": "2. Namazın Kılınışı — Namazın Hazırlık Şartları ve Temizlik",
     "content": "<ul><li>Namaza başlamadan önce yapılması gereken altı hazırlık şartı vardır.</li><li>Maddi ve manevi temizlik için abdest alınır; su yoksa teyemmüm yapılır.</li><li>Namaz kılınacak elbisenin ve alanın temiz olması gerekir.</li><li>Örtünme kurallarına uyulmalı, vakit girince Kıble'ye dönüp niyet edilmelidir.</li></ul>",
     "type": "content",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-2-2/s9-1-hazirlik-sartlari.jpg",
+      "/uploads/lesson-images/5-2-2/s9-2-abdest-teyemmum.jpg",
+      "/uploads/lesson-images/5-2-2/s9-3-elbise-mekan-temizligi.jpg",
+      "/uploads/lesson-images/5-2-2/s9-4-ortunme-kible-niyet.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "content",
     "content": "<ul><li>Namazın içinde yerine getirilmesi gereken altı temel kılınış şartı vardır.</li><li>Namaz 'Allahüekber' tekbiri ile başlar ve ayakta Kur'an okunur.</li><li>Rükûya eğilinir, ardından arka arkaya iki defa secdeye gidilir.</li><li>Son oturuşta dualar okunur ve selam verilerek namaz bitirilir.</li></ul>",
     "title": "2. Namazın Kılınışı — Namazın Kılınış Şartları ve Yapılışı",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-2-2/s11-1-kilinis-sartlari.jpg",
+      "/uploads/lesson-images/5-2-2/s11-2-tekbir-kiyam-kiraat.jpg",
+      "/uploads/lesson-images/5-2-2/s11-3-ruku-secde.jpg",
+      "/uploads/lesson-images/5-2-2/s11-4-oturus-selam.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "tableTitle": "Namazın Farzları ve Cemaatle Kılınan Namazlar",
@@ -164,13 +191,25 @@
     "title": "3. Namaz İbadetinin İnsana Kazandırdıkları — Namaz ve Kulluk Bilinci",
     "isPublished": true,
     "type": "content",
-    "content": "<ul><li>İnsan namaz sayesinde kendisini yaratan Yüce Allah’a şükreder.</li><li>Namaz, insanın rabbinin huzurunda olduğunu bilerek kulluk bilincini canlı tutmasını sağlar.</li><li>Günlük hayatın telaşı içinde varlık amacını unutan insanı, namaz bu amaç hakkında düşünmeye sevk eder.</li></ul>"
+    "content": "<ul><li>İnsan namaz sayesinde kendisini yaratan Yüce Allah’a şükreder.</li><li>Namaz, insanın rabbinin huzurunda olduğunu bilerek kulluk bilincini canlı tutmasını sağlar.</li><li>Günlük hayatın telaşı içinde varlık amacını unutan insanı, namaz bu amaç hakkında düşünmeye sevk eder.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/5-2-3/s9-1-sukur-namaz.jpg",
+      "/uploads/lesson-images/5-2-3/s9-2-kulluk-bilinci.jpg",
+      "/uploads/lesson-images/5-2-3/s9-3-varlik-amaci.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "content",
     "title": "3. Namaz İbadetinin İnsana Kazandırdıkları — Namazın Bireysel Faydaları ve Temizlik",
     "isPublished": true,
-    "content": "<ul><li>Namaz kılmak insana sevap kazandırır ve Allah katındaki kıymetini artırır.</li><li>Namazdan önce alınan abdest, insana düzenli bir maddi temizlik alışkanlığı kazandırır.</li><li>Beş vakit namaz insanı disiplinli olmaya, zamanı iyi kullanmaya ve düzenli yaşamaya alıştırır.</li></ul>"
+    "content": "<ul><li>Namaz kılmak insana sevap kazandırır ve Allah katındaki kıymetini artırır.</li><li>Namazdan önce alınan abdest, insana düzenli bir maddi temizlik alışkanlığı kazandırır.</li><li>Beş vakit namaz insanı disiplinli olmaya, zamanı iyi kullanmaya ve düzenli yaşamaya alıştırır.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/5-2-3/s11-1-sevap-kiymet.jpg",
+      "/uploads/lesson-images/5-2-3/s11-2-abdest-temizlik.jpg",
+      "/uploads/lesson-images/5-2-3/s11-3-disiplin-zaman.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "tableTitle": "Namazın Bireysel ve Toplumsal Faydaları",
@@ -218,13 +257,25 @@
     "title": "4. Bir Dua Öğreniyorum: Tahiyyat Duası — Tahiyyat Duası Nedir ve Ne Anlama Gelir?",
     "content": "<ul><li>Tahiyyat kelimesi selam, ikram, ihsan, hürmet ve ibadet anlamlarına gelir.</li><li>Namazlarda oturduğumuz zaman (kaide) okunan özel bir duadır.</li><li>Hz. Peygamber bu duayı Kur'an'dan bir sure öğretir gibi ashabına öğretmiştir.</li></ul>",
     "type": "content",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-2-4/s10-1-tahiyyat-anlami.jpg",
+      "/uploads/lesson-images/5-2-4/s10-2-namazda-oturus.jpg",
+      "/uploads/lesson-images/5-2-4/s10-3-peygamber-ogretimi.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "content": "<ul><li>Duada Hz. Peygamber ile Yüce Allah arasındaki miraç gecesindeki konuşma yer alır.</li><li>Müslümanlar bu sayede her gün beş vakit namazda selamlaşmanın önemini hatırlar.</li><li>Duanın sonunda yerde ve gökte bulunan bütün varlıklar selamlanmış olur.</li></ul>",
     "type": "content",
     "title": "4. Bir Dua Öğreniyorum: Tahiyyat Duası — Tahiyyat Duasının İçeriği ve Önemi",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-2-4/s12-1-mirac-konusmasi.jpg",
+      "/uploads/lesson-images/5-2-4/s12-2-selamlasma-onemi.jpg",
+      "/uploads/lesson-images/5-2-4/s12-3-tum-varliklara-selam.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "tableTitle": "Tahiyyat Duasının Unsurları ve Anlamları",

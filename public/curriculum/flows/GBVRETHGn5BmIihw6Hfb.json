@@ -104,7 +104,13 @@
     "type": "content",
     "title": "1. Dinin Mimarimize Etkisi",
     "content": "<ul><li><mark>Mimari</mark>, toplumun inanç ve estetik anlayışının somut bir yansımasıdır.</li><li>İslam, yardımlaşma ve ibadet odaklı yapılarla şehirleri şekillendirmiştir.</li><li>Mabetler, aşevleri ve çeşmeler dinin sosyal hayata dokunuşunun örnekleridir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-5-1/s9-1-estetik-somutlasma.jpg",
+      "/uploads/lesson-images/5-5-1/s7-2-merkezde-cami.jpg",
+      "/uploads/lesson-images/5-5-1/s8-3-zekat-sebil-kervansaray.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +157,13 @@
     "type": "content",
     "title": "2. Camileri Tanıyalım",
     "content": "<ul><li><mark>Cami</mark>, Müslümanların bir araya gelip ibadet ettiği merkezdir.</li><li>Mescit secde edilen yer anlamına gelirken, camiler cuma namazı kılınan geniş alanlardır.</li><li>Mescid-i Nebevi, sonraki tüm cami mimarilerine örnek teşkil etmiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-5-2/s6-1-bulusma-noktasi.jpg",
+      "/uploads/lesson-images/5-5-2/s6-4-buyuk-cami-kucuk-mescit.jpg",
+      "/uploads/lesson-images/5-5-3/s5-4-mescidi-nebi-medine.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +196,13 @@
     "type": "content",
     "title": "3. Kültürümüzden Cami Örnekleri",
     "content": "<ul><li><mark>Kâbe</mark>, yeryüzündeki ilk mabet olup Müslümanların kıblesidir.</li><li>Mescid-i Aksa, peygamberler tarihi açısından büyük bir öneme sahiptir.</li><li>Müslüman hükümdarlar fethettikleri şehirlere cami inşa ederek İslam mührünü vurmuşlardır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-5-3/s5-2-kabe-mekke.jpg",
+      "/uploads/lesson-images/5-5-3/s5-3-mescidi-aksa-kudus.jpg",
+      "/uploads/lesson-images/5-5-3/s7-1-padisah-hanedan-camileri.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

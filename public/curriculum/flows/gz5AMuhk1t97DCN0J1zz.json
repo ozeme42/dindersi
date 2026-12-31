@@ -38,22 +38,50 @@
   {
     "type": "content",
     "title": "İslam'da Mabet Kavramı ve Önemli İlk Camiler",
-    "content": "<ul><li>İslam dininde mabetler, hem ibadet hem de sosyal yaşamın merkezi olan cami ve mescitlerdir.</li><li>Yeryüzünün ilk mabedi, Müslümanların kıblesi olan Kâbe'dir ve Mekke'de yer alır.</li><li>Kudüs'teki Mescid-i Aksa, Müslümanların ilk kıblesi ve peygamberler tarihi açısından büyük öneme sahiptir.</li><li>Medine'de Hz. Muhammed (sav) tarafından inşa edilen Mescid-i Nebi ise ibadetle birlikte eğitim ve sosyal faaliyetlerin merkezi olmuştur.</li></ul>"
+    "content": "<ul><li>İslam dininde mabetler, hem ibadet hem de sosyal yaşamın merkezi olan cami ve mescitlerdir.</li><li>Yeryüzünün ilk mabedi, Müslümanların kıblesi olan Kâbe'dir ve Mekke'de yer alır.</li><li>Kudüs'teki Mescid-i Aksa, Müslümanların ilk kıblesi ve peygamberler tarihi açısından büyük öneme sahiptir.</li><li>Medine'de Hz. Muhammed (sav) tarafından inşa edilen Mescid-i Nebi ise ibadetle birlikte eğitim ve sosyal faaliyetlerin merkezi olmuştur.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/5-5-3/s5-1-mabet-kavrami.jpg",
+      "/uploads/lesson-images/5-5-3/s5-2-kabe-mekke.jpg",
+      "/uploads/lesson-images/5-5-3/s5-3-mescidi-aksa-kudus.jpg",
+      "/uploads/lesson-images/5-5-3/s5-4-mescidi-nebi-medine.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "content",
     "title": "Şehirlerin Kalbi: Ulu Camiler",
-    "content": "<ul><li>Ulu camiler, İslam şehirlerinde cuma namazının kılındığı ve şehrin en büyük ibadethaneleri olarak inşa edilmiştir.</li><li>Bu camilere \"cuma camisi\" veya \"cami-i kebir\" de denilmektedir.</li><li>Genellikle bulundukları şehrin en canlı merkezi olmuşlardır; çevrelerinde şifahane, medrese ve kütüphane gibi yapılar barındırırlar.</li><li>Anadolu'da Selçuklu ve Beylikler Dönemi'nden günümüze ulaşan birçok ulu cami örneği bulunmaktadır.</li></ul>"
+    "content": "<ul><li>Ulu camiler, İslam şehirlerinde cuma namazının kılındığı ve şehrin en büyük ibadethaneleri olarak inşa edilmiştir.</li><li>Bu camilere \"cuma camisi\" veya \"cami-i kebir\" de denilmektedir.</li><li>Genellikle bulundukları şehrin en canlı merkezi olmuşlardır; çevrelerinde şifahane, medrese ve kütüphane gibi yapılar barındırırlar.</li><li>Anadolu'da Selçuklu ve Beylikler Dönemi'nden günümüze ulaşan birçok ulu cami örneği bulunmaktadır.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/5-5-3/s6-1-sehrin-en-buyuk-mabedi.jpg",
+      "/uploads/lesson-images/5-5-3/s6-2-cuma-camisi-kebir.jpg",
+      "/uploads/lesson-images/5-5-3/s6-3-canli-sehir-merkezi.jpg",
+      "/uploads/lesson-images/5-5-3/s6-4-anadolu-ulu-camileri.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "content",
     "title": "Osmanlı'nın İhtişamı: Selatin Camileri",
-    "content": "<ul><li>Selatin camileri, Osmanlı Dönemi'nde padişahlar ve hanedan mensupları tarafından yaptırılan büyük camilerdir.</li><li>\"Selatin\" kelimesi, \"sultanlar\" anlamına gelir ve bu camilerin birden fazla minaresi bulunur.</li><li>İstanbul'daki Sultanahmet ve Süleymaniye camileri ile Edirne'deki Selimiye Camisi, bu mimari tarzın en güzel örneklerindendir.</li><li>Bu camiler, dönemin mimari ve sanatsal zenginliğini yansıtan önemli eserlerdir.</li></ul>"
+    "content": "<ul><li>Selatin camileri, Osmanlı Dönemi'nde padişahlar ve hanedan mensupları tarafından yaptırılan büyük camilerdir.</li><li>\"Selatin\" kelimesi, \"sultanlar\" anlamına gelir ve bu camilerin birden fazla minaresi bulunur.</li><li>İstanbul'daki Sultanahmet ve Süleymaniye camileri ile Edirne'deki Selimiye Camisi, bu mimari tarzın en güzel örneklerindendir.</li><li>Bu camiler, dönemin mimari ve sanatsal zenginliğini yansıtan önemli eserlerdir.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/5-5-3/s7-1-padisah-hanedan-camileri.jpg",
+      "/uploads/lesson-images/5-5-3/s7-2-selatin-cok-minare.jpg",
+      "/uploads/lesson-images/5-5-3/s7-3-sultanahmet-suleymaniye-selimiye.jpg",
+      "/uploads/lesson-images/5-5-3/s7-4-mimari-sanatsal-zenginlik.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "content",
     "title": "Cami Mimarisinde Sanatsal ve Sosyal Unsurlar",
-    "content": "<ul><li>Cami mimarisinin iç yapısında ve süslemelerinde hat, ebru ve tezhip gibi geleneksel İslam sanatlarının izleri görülür.</li><li>Çini sanatı (İznik Yeşil Cami) ve taş işçiliği (Divriği Ulu Cami) de camilerin estetiğine büyük katkı sağlar.</li><li>İslam medeniyetinde camiler sadece ibadet yeri olmayıp, çevresinde şifahane, kervansaray ve çeşme gibi sosyal fayda sağlayan yapılar da inşa edilmiştir.</li><li>Bu yapılar, mimari güzelliklerinin yanı sıra İslam'ın insana verdiği değeri ve toplumsal dayanışmayı gösterir.</li></ul>"
+    "content": "<ul><li>Cami mimarisinin iç yapısında ve süslemelerinde hat, ebru ve tezhip gibi geleneksel İslam sanatlarının izleri görülür.</li><li>Çini sanatı (İznik Yeşil Cami) ve taş işçiliği (Divriği Ulu Cami) de camilerin estetiğine büyük katkı sağlar.</li><li>İslam medeniyetinde camiler sadece ibadet yeri olmayıp, çevresinde şifahane, kervansaray ve çeşme gibi sosyal fayda sağlayan yapılar da inşa edilmiştir.</li><li>Bu yapılar, mimari güzelliklerinin yanı sıra İslam'ın insana verdiği değeri ve toplumsal dayanışmayı gösterir.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/5-5-3/s8-1-hat-ebru-tezhip.jpg",
+      "/uploads/lesson-images/5-5-3/s8-2-cini-tas-isciligi.jpg",
+      "/uploads/lesson-images/5-5-3/s8-3-sifahane-kervansaray-cesme.jpg",
+      "/uploads/lesson-images/5-5-3/s8-4-insana-deger-dayanisma.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "flashcard",

@@ -108,7 +108,13 @@
     "type": "content",
     "title": "1. Kur’an-ı Kerim’in İç Düzeni",
     "content": "<ul><li>Kur’an-ı Kerim <mark>114 sure</mark> ve <mark>30 cüz</mark>den oluşur.</li><li>Her cüz yirmi sayfadan meydana gelir ve başında <mark>cüz gülleri</mark> bulunur.</li><li>Mekke'de inenler <mark>Mekki</mark>, Medine'de inenler <mark>Medeni</mark> olarak adlandırılır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-3-1/s12-2-sure-kavrami.jpg",
+      "/uploads/lesson-images/5-3-1/s12-3-cuz-kavrami.jpg",
+      "/uploads/lesson-images/5-3-1/s14-3-mekki-medeni-farki.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -155,7 +161,13 @@
     "type": "content",
     "title": "2. Kur’an-ı Kerim’in Temel Özellikleri",
     "content": "<ul><li>İnsanlığı kötülükten alıkoyup iyiliğe yönelten <mark>son ilahi kitap</mark>tır.</li><li>Hz. Muhammed'e vahiy yoluyla indirilmiş ve okunması <mark>ibadet</mark> sayılmıştır.</li><li>Tüm insanlığa doğru yolu gösteren evrensel bir <mark>rehber</mark>dir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-3-2/s10-1-iyi-dogru-guzel.jpg",
+      "/uploads/lesson-images/5-3-1/s10-1-son-ilahi-kitap.jpg",
+      "/uploads/lesson-images/5-3-2/s12-2-hidayet-rehberi.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -188,13 +200,25 @@
     "type": "content",
     "title": "3. Kur’an-ı Kerim’in Ana Konuları",
     "content": "<ul><li>Kur’an'ın temel konuları arasında <mark>inanç</mark>, <mark>ibadet</mark> ve <mark>ahlak</mark> yer alır.</li><li>Bireysel ve toplumsal hayata dair <mark>düzenlemeler</mark> ve nasihatler barındırır.</li><li>Geçmiş peygamberlerin hayatından ibretlik <mark>kıssalar</mark> anlatılır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-3-3/s6-4-tum-konular.jpg",
+      "/uploads/lesson-images/5-3-3/s9-4-aile-ticaret-sosyal.jpg",
+      "/uploads/lesson-images/5-3-3/s10-1-kissa-tanimi.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "content",
     "title": "4. Bir Sure Öğreniyorum: Kevser Suresi",
     "content": "<ul><li>Kevser suresi üç ayetten oluşur ve Kur’an’ın <mark>en kısa suresi</mark>dir.</li><li>Kelime anlamı olarak <mark>bolluk, bereket ve hayır</mark> demektir.</li><li>Hz. Peygamber'e teselli ve müjde vermek amacıyla <mark>Mekke döneminde</mark> indirilmiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-3-4/s6-1-en-kisa-sure.jpg",
+      "/uploads/lesson-images/5-3-4/s6-3-bolluk-bereket.jpg",
+      "/uploads/lesson-images/5-3-4/s7-4-teselli-ve-umut.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "miniGame",

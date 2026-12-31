@@ -63,7 +63,13 @@
   {
     "title": "İhlas Suresi Nedir?",
     "content": "<ul><ul><li>İhlas Suresi, Kur'an-ı Kerim'de yer alan kısa surelerden biridir.</li><li>'İhlas' kelimesi 'samimiyet, doğruluk, temizlik ve saflık' gibi anlamlara gelir.</li><li>Aynı zamanda insanın davranışlarında Allah'ın (cc) hoşnutluğunu gözetmesini ve ikiyüzlülükten uzak olmasını ifade eder.</li></ul></ul>",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/5-1-4/s9-1-ihlas-suresi.jpg",
+      "/uploads/lesson-images/5-1-4/s9-2-samimiyet-saflik.jpg",
+      "/uploads/lesson-images/5-1-4/s9-3-hosnutluk-iyilik.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "content": {
@@ -81,12 +87,24 @@
   {
     "title": "Allah'ın İsimleri: Ehad ve Samed",
     "type": "content",
-    "content": "<ul><ul><li>İhlas Suresi'nde, Allah'ın (cc) güzel isimlerinden Ehad ve Samed yer alır.</li><li>'Ehad', Allah'ın (cc) bir ve tek olması anlamına gelir.</li><li>'Samed' ise Yüce Allah'ın hiçbir şeye muhtaç olmayıp bütün varlıkların kendisine muhtaç olduğunu ifade eden ismidir.</li></ul></ul>"
+    "content": "<ul><ul><li>İhlas Suresi'nde, Allah'ın (cc) güzel isimlerinden Ehad ve Samed yer alır.</li><li>'Ehad', Allah'ın (cc) bir ve tek olması anlamına gelir.</li><li>'Samed' ise Yüce Allah'ın hiçbir şeye muhtaç olmayıp bütün varlıkların kendisine muhtaç olduğunu ifade eden ismidir.</li></ul></ul>",
+    "images": [
+      "/uploads/lesson-images/5-1-4/s11-1-ehad-ve-samed.jpg",
+      "/uploads/lesson-images/5-1-4/s11-2-ehad-bir-tek.jpg",
+      "/uploads/lesson-images/5-1-4/s11-3-samed-muhtac-olmayan.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "content",
     "content": "<ul><ul><li>İhlas Suresi, Allah'ın (cc) birliğini (tevhit) vurgular ve O'nun hiçbir şeye muhtaç olmadığını belirtir.</li><li>Allah (cc) doğurmamış ve doğmamıştır; O'nun hiçbir dengi, eşi veya benzeri yoktur.</li><li>Bu sure, Allah'a (cc) karşı samimiyetin önemini ve O'na şirk koşulmaması gerektiğini öğretir.</li></ul></ul>",
-    "title": "Allah'ın Birliği ve Benzersizliği"
+    "title": "Allah'ın Birliği ve Benzersizliği",
+    "images": [
+      "/uploads/lesson-images/5-1-4/s12-1-tevhit-ve-muhtacsiz.jpg",
+      "/uploads/lesson-images/5-1-4/s12-2-dengi-benzeri-yok.jpg",
+      "/uploads/lesson-images/5-1-4/s12-3-samimiyet-ve-ibadet.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "cards": [

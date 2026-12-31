@@ -51,17 +51,40 @@
   {
     "content": "<ul>Kevser Suresi, Kur'an-ı Kerim'in en kısa suresidir ve üç ayetten oluşur. Adını ilk ayetinde geçen \"kevser\" kelimesinden alır. Kevser; bolluk, bereket, maddi ve manevi çokluk, neslin çoğalması, iyilik ve hayır gibi anlamlara gelir. Hz. Muhammed'in (sav) cennette müminlerle buluşacağı nehir veya havuz da kevser olarak adlandırılır. İkinci ayetinde kurbandan bahsedildiği için \"Nahr Suresi\" adıyla da anılır.</ul>",
     "title": "Kevser Suresi'nin Tanımı ve Anlamı",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/5-3-4/s6-1-en-kisa-sure.jpg",
+      "/uploads/lesson-images/5-3-4/s6-2-kevser-kelimesi.jpg",
+      "/uploads/lesson-images/5-3-4/s6-3-bolluk-bereket.jpg",
+      "/uploads/lesson-images/5-3-4/s6-4-kevser-nehri.jpg",
+      "/uploads/lesson-images/5-3-4/s6-5-nahr-suresi.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "title": "Kevser Suresi'nin İniş Sebebi",
     "content": "<ul>Cahiliye Dönemi'nde soyun sadece erkek çocuklarla devam edeceğine inanılırdı. Hz. Muhammed'in (sav) oğlu Kasım'ın küçük yaşta vefat etmesi üzerine müşrikler, onun soyunun kesileceğini iddia ederek \"ebter\" (nesli kesik) ifadesini kullanmışlardı. Bu durum Peygamberimizi çok üzmüştü. Yüce Allah, müşriklere cevap olarak Kevser Suresi'ni indirerek Hz. Peygamber'i teselli etmiş ve ona umut vermiştir.</ul>",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/5-3-4/s7-1-cahiliye-inanisi.jpg",
+      "/uploads/lesson-images/5-3-4/s7-2-musrik-iddiasi.jpg",
+      "/uploads/lesson-images/5-3-4/s7-3-peygamberin-uzuntusu.jpg",
+      "/uploads/lesson-images/5-3-4/s7-4-teselli-ve-umut.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "content": "<ul>Kevser Suresi, Yüce Allah'ın Hz. Muhammed'e (sav) pek çok nimet verdiğini müjdeler. Bu nimetlerden biri de onun soyunun kızı Hz. Fatıma'nın çocukları Hz. Hasan ve Hz. Hüseyin aracılığıyla devam etmesidir. Böylece soyun yalnızca erkek çocuklarla devam ettiği inancı reddedilmiştir. Sure; Allah'a şükretmenin, namaz kılmanın ve kurban kesmenin önemini vurgular. Kevser Suresi, namazlarda Fatiha'dan sonra okunan surelerdendir ve Allah'ı anmak, nimetlerine şükretmek amacıyla okunur.</ul>",
     "type": "content",
-    "title": "Surenin Temel Mesajları ve Önemi"
+    "title": "Surenin Temel Mesajları ve Önemi",
+    "images": [
+      "/uploads/lesson-images/5-3-4/s8-1-pek-cok-nimet.jpg",
+      "/uploads/lesson-images/5-3-4/s8-2-fatima-hasan-huseyin.jpg",
+      "/uploads/lesson-images/5-3-4/s8-3-soyun-devami.jpg",
+      "/uploads/lesson-images/5-3-4/s8-4-sukur-namaz-kurban.jpg",
+      "/uploads/lesson-images/5-3-4/s8-5-namazda-kevser.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "flashcard",

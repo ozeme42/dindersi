@@ -130,7 +130,13 @@
     "type": "content",
     "title": "1. Kur’an-ı Kerim’de Kıssalar ve Amacı",
     "content": "<ul><li>Kur’an-ı Kerim’de geçmişteki olaylar <mark>kıssalar</mark> aracılığıyla anlatılır.</li><li>Kıssaların temel amacı insanlara öğüt vermek ve <mark>ders çıkarmalarını</mark> sağlamaktır.</li><li>Peygamberlerin tevhide davetleri ve yaşadıkları zorluklar bu hikayelerde örnek gösterilir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-2/s10-1-kissalar-amaci.jpg",
+      "/uploads/lesson-images/5-4-2/s10-2-ogut-ders.jpg",
+      "/uploads/lesson-images/5-4-2/s10-3-tevhid-zorluklar.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -177,7 +183,13 @@
     "type": "content",
     "title": "2. Ülülazm Peygamberler",
     "content": "<ul><li><mark>Ülülazm</mark>, inkârcılara karşı büyük bir sabır ve mücadele gösteren beş büyük peygamberin unvanıdır.</li><li>Bu peygamberler Hz. Nuh, Hz. İbrahim, Hz. Musa, Hz. İsa ve Hz. Muhammed'dir (sav).</li><li>Tevhit mücadelesindeki azimleriyle insanlara örnek olmuşlardır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-2/s12-1-ululazm-unvani.jpg",
+      "/uploads/lesson-images/5-4-2/s12-2-bes-buyuk-elci.jpg",
+      "/uploads/lesson-images/5-4-2/s12-3-azim-ornegi.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -210,7 +222,13 @@
     "type": "content",
     "title": "3. Hz. Nuh ve Tevhit Mücadelesi",
     "content": "<ul><li>Hz. Nuh, halkını <mark>tevhit inancına</mark> davet etmiş, putlara tapmaktan sakındırmıştır.</li><li>Kavminin alaylarına ve hakaretlerine rağmen gece gündüz demeden <mark>sabırla</mark> tebliğ görevini sürdürmüştür.</li><li>Tufan olayının ardından yeryüzünde hayat yeniden başladığı için Hz. Nuh <mark>insanlığın ikinci atası</mark> kabul edilir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-2/s14-1-nuh-tevhit.jpg",
+      "/uploads/lesson-images/5-4-2/s14-2-sabirla-teblig.jpg",
+      "/uploads/lesson-images/5-4-2/s14-3-tufan-ikinci-ata.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

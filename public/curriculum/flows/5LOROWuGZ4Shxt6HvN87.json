@@ -232,7 +232,14 @@
     "title": "Namaz İbadetinin Anlamı ve Önemi",
     "type": "content",
     "content": "<ul><li>Namaz, tekbirle başlayıp selamla biten ve belirli hareketlerden oluşan bedenî bir ibadettir.</li><li>İslam'ın beş temel esasından biri olup kelimeişehadetten sonra gelen en önemli ibadettir.</li><li>Ergenlik çağına gelmiş ve akıllı her Müslümana günde beş vakit namaz kılmak farzdır.</li><li>İnsan namaz kılarak kendisine verilen sayısız nimet için Yüce Allah'a teşekkür etmiş olur.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-2-1/s10-1-namaz-tekbir-selam.jpg",
+      "/uploads/lesson-images/5-2-1/s10-2-bes-temel-esas.jpg",
+      "/uploads/lesson-images/5-2-1/s10-3-bes-vakit-namaz.jpg",
+      "/uploads/lesson-images/5-2-1/s10-4-sukretme-huzur.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "title": "🎮 İnteraktif Oyun",
@@ -301,7 +308,13 @@
     "content": "<ul><li>Farz Namazlar: Yüce Allah'ın kılınmasını kesin olarak emrettiği beş vakit namaz, cuma ve cenaze namazıdır.</li><li>Vacip Namazlar: Farz kadar kesin olmamakla birlikte emredilen vitir ve bayram namazlarıdır.</li><li>Nafile (Sünnet) Namazlar: Peygamberimizin farz ve vacip dışında kıldığı teravih ve teheccüt gibi namazlardır.</li></ul>",
     "isPublished": true,
     "type": "content",
-    "title": "Hükümlerine Göre Namaz Çeşitleri"
+    "title": "Hükümlerine Göre Namaz Çeşitleri",
+    "images": [
+      "/uploads/lesson-images/5-2-1/s12-1-farz-namazlar.jpg",
+      "/uploads/lesson-images/5-2-1/s12-2-vacip-bayram.jpg",
+      "/uploads/lesson-images/5-2-1/s12-3-nafile-teravih-teheccut.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "questions": [
@@ -348,7 +361,13 @@
     "content": "<ul><li>Namaz kılan Müslüman Yüce Allah'ı anar ve O'na olan sevgi ile saygısını gösterir.</li><li>Namaz, insanı Allah'a yakınlaştırır ve kalbine manevi bir huzur verir.</li><li>Cemaatle kılınan cuma ve bayram namazları Müslümanlar arasındaki birlik ve kardeşliği güçlendirir.</li></ul>",
     "type": "content",
     "isPublished": true,
-    "title": "Namazın İnsana Kazandırdıkları"
+    "title": "Namazın İnsana Kazandırdıkları",
+    "images": [
+      "/uploads/lesson-images/5-2-1/s14-1-sevgi-saygi.jpg",
+      "/uploads/lesson-images/5-2-1/s14-2-manevi-huzur.jpg",
+      "/uploads/lesson-images/5-2-1/s14-3-birlik-kardeslik.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

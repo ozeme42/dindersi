@@ -104,7 +104,13 @@
     "type": "content",
     "title": "1. Hz. Peygamber'in Ailesi ve Kureyş Kabilesi",
     "content": "<ul><li>Hz. Muhammed (sav), Kur’an-ı Kerim’de bahsedilen ülülazm peygamberlerden biridir ve ailesi <mark>Kureyş</mark> kabilesine mensuptur.</li><li>Kureyş kabilesi, aralarında kan bağı olan insanların oluşturduğu geniş bir <mark>kabile</mark>dir.</li><li>Mekke'nin yerli halkı olan bu kabile, Kâbe'nin bakımını üstlenmiş ve hacılara yemek ve su dağıtarak büyük saygı görmüştür.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-4/s8-1-kureys-kabilesi.jpg",
+      "/uploads/lesson-images/5-4-4/s8-2-genis-kabile.jpg",
+      "/uploads/lesson-images/5-4-4/s8-3-kabe-bakimi-ikram.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +157,13 @@
     "type": "content",
     "title": "2. Kureyş Suresi'nin Konusu ve Yolculuklar",
     "content": "<ul><li>Kur’an’daki surelerden biri ismini doğrudan <mark>Kureyş Suresi</mark> olarak bu kabileden almaktadır.</li><li>Sure, Kureyş kabilesinin kış ve yaz aylarında yaptığı <mark>ticaret (seyahat)</mark> yolculuklarının Allah tarafından kolaylaştırıldığını anlatır.</li><li>Yüce Allah, kabilenin geçimini bu ticari seyahatlerle sağladığına dikkat çekerek onlara lütuflarda bulunmuştur.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-4/s10-1-kureys-suresi.jpg",
+      "/uploads/lesson-images/5-4-4/s10-2-kis-yaz-yolculuklari.jpg",
+      "/uploads/lesson-images/5-4-4/s10-3-ticaret-lutuflar.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +196,13 @@
     "type": "content",
     "title": "3. Nimetler, Güvenlik ve Tevhit İnancı",
     "content": "<ul><li>Surede geçen <mark>Beyt</mark> ifadesi Kâbe'yi simgelemektedir.</li><li>Allah, Kureyş kabilesini açlıktan doyurmuş ve onları her çeşit korkudan emin kılıp <mark>nimet</mark> vermiştir.</li><li>Kureyş suresi, nimetlerin tek sahibinin Allah olduğunu vurgulayarak <mark>tevhit</mark> inancına dikkat çeker ve yalnızca O'na <mark>şükür</mark> edip kulluk etmemizi emreder.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-4/s12-1-beyt-kabe.jpg",
+      "/uploads/lesson-images/5-4-4/s12-2-nimet-ve-guven.jpg",
+      "/uploads/lesson-images/5-4-4/s12-3-tevhit-ve-sukur.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

@@ -52,27 +52,62 @@
   {
     "type": "content",
     "title": "Kur'an-ı Kerim'in Rehberliği",
-    "content": "<ul><ul><li>Kur'an-ı Kerim, insanlara doğru yolu gösteren mesajlar içerir.</li><li>İnsanın bireysel ve toplumsal hayatında rehberlik eder.</li><li>İnsanın Allah'a (cc), yaşadığı topluma ve çevresine karşı görev ve sorumluluklarını bildirir.</li><li>İnanç, ibadet, ahlak, bireysel ve toplumsal hayatla ilgili düzenlemeler ve kıssalar gibi pek çok konuyu ele alır.</li></ul></ul>"
+    "content": "<ul><ul><li>Kur'an-ı Kerim, insanlara doğru yolu gösteren mesajlar içerir.</li><li>İnsanın bireysel ve toplumsal hayatında rehberlik eder.</li><li>İnsanın Allah'a (cc), yaşadığı topluma ve çevresine karşı görev ve sorumluluklarını bildirir.</li><li>İnanç, ibadet, ahlak, bireysel ve toplumsal hayatla ilgili düzenlemeler ve kıssalar gibi pek çok konuyu ele alır.</li></ul></ul>",
+    "images": [
+      "/uploads/lesson-images/5-3-3/s6-1-dogru-yol.jpg",
+      "/uploads/lesson-images/5-3-3/s6-2-bireysel-toplumsal.jpg",
+      "/uploads/lesson-images/5-3-3/s6-3-sorumluluklar.jpg",
+      "/uploads/lesson-images/5-3-3/s6-4-tum-konular.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "content",
     "title": "İnanç Esasları",
-    "content": "<ul><ul><li>İnanç, Yüce Allah'ın peygamberleri aracılığıyla bildirdiği esasları tereddütsüz kabul etmek ve gönülden inanmaktır.</li><li>İslam dininin altı temel inanç esası vardır ve bunların temeli Allah'ın (cc) varlığına ve birliğine imandır.</li><li>Peygamberlere, ilahi kitaplara, meleklere ve ahiret gününe iman, diğer önemli inanç esaslarındandır.</li><li>Müslümanlar, bu esasları hiçbir şüphe taşımadan kabul eder ve hayatlarına yansıtırlar.</li></ul></ul>"
+    "content": "<ul><ul><li>İnanç, Yüce Allah'ın peygamberleri aracılığıyla bildirdiği esasları tereddütsüz kabul etmek ve gönülden inanmaktır.</li><li>İslam dininin altı temel inanç esası vardır ve bunların temeli Allah'ın (cc) varlığına ve birliğine imandır.</li><li>Peygamberlere, ilahi kitaplara, meleklere ve ahiret gününe iman, diğer önemli inanç esaslarındandır.</li><li>Müslümanlar, bu esasları hiçbir şüphe taşımadan kabul eder ve hayatlarına yansıtırlar.</li></ul></ul>",
+    "images": [
+      "/uploads/lesson-images/5-3-3/s7-1-gonulden-iman.jpg",
+      "/uploads/lesson-images/5-3-3/s7-2-alti-inanc-esasi.jpg",
+      "/uploads/lesson-images/5-3-3/s7-3-diger-iman-esaslari.jpg",
+      "/uploads/lesson-images/5-3-3/s7-4-hayata-yansitma.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "content",
     "title": "İbadet ve Önemi",
-    "content": "<ul><ul><li>İbadet, Allah'ın (cc) insanlara emrettiği ve insanların yapmakla yükümlü olduğu tüm davranışlardır.</li><li>Kur'an-ı Kerim'de namaz, oruç, zekât ve hac gibi temel ibadetlerle ilgili pek çok ayet bulunur.</li><li>Anne babaya iyi davranmak, sadaka vermek, kurban kesmek, Kur'an okumak ve dua etmek de ibadet kapsamındadır.</li><li>Allah'ın (cc) rızasını kazanma amacı taşıyan her hareket ve düşünce ibadet sayılır, ahlaki değerlerin pekişmesine yardımcı olur.</li></ul></ul>"
+    "content": "<ul><ul><li>İbadet, Allah'ın (cc) insanlara emrettiği ve insanların yapmakla yükümlü olduğu tüm davranışlardır.</li><li>Kur'an-ı Kerim'de namaz, oruç, zekât ve hac gibi temel ibadetlerle ilgili pek çok ayet bulunur.</li><li>Anne babaya iyi davranmak, sadaka vermek, kurban kesmek, Kur'an okumak ve dua etmek de ibadet kapsamındadır.</li><li>Allah'ın (cc) rızasını kazanma amacı taşıyan her hareket ve düşünce ibadet sayılır, ahlaki değerlerin pekişmesine yardımcı olur.</li></ul></ul>",
+    "images": [
+      "/uploads/lesson-images/5-3-3/s8-1-ibadet-yukumluluk.jpg",
+      "/uploads/lesson-images/5-3-3/s8-2-temel-ibadetler.jpg",
+      "/uploads/lesson-images/5-3-3/s8-3-gunluk-ibadetler.jpg",
+      "/uploads/lesson-images/5-3-3/s8-4-riza-ve-ahlak.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "content",
     "title": "Ahlak ve Sosyal Hayat",
-    "content": "<ul><ul><li>Ahlak, insanı iyi veya kötü olarak niteleyen özellikler ve bunların etkisiyle ortaya çıkan davranışlardır.</li><li>Kur'an-ı Kerim, adaletle davranmayı, iyilik yapmayı, merhametli olmayı emrederken; hayasızlığı, fenalığı ve haddi aşmayı yasaklar.</li><li>İslam dininin temel amacı, insanların güzel ahlaka sahip olmasını sağlamaktır.</li><li>Kur'an, aile ilişkileri, dürüst ticaret gibi sosyal hayatı düzenleyen ayetler içerir ve toplumsal bağların önemini vurgular.</li></ul></ul>"
+    "content": "<ul><ul><li>Ahlak, insanı iyi veya kötü olarak niteleyen özellikler ve bunların etkisiyle ortaya çıkan davranışlardır.</li><li>Kur'an-ı Kerim, adaletle davranmayı, iyilik yapmayı, merhametli olmayı emrederken; hayasızlığı, fenalığı ve haddi aşmayı yasaklar.</li><li>İslam dininin temel amacı, insanların güzel ahlaka sahip olmasını sağlamaktır.</li><li>Kur'an, aile ilişkileri, dürüst ticaret gibi sosyal hayatı düzenleyen ayetler içerir ve toplumsal bağların önemini vurgular.</li></ul></ul>",
+    "images": [
+      "/uploads/lesson-images/5-3-3/s9-1-ahlak-davranislar.jpg",
+      "/uploads/lesson-images/5-3-3/s9-2-adalet-merhamet.jpg",
+      "/uploads/lesson-images/5-3-3/s9-3-guzel-ahlak-amaci.jpg",
+      "/uploads/lesson-images/5-3-3/s9-4-aile-ticaret-sosyal.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "content",
     "title": "Kıssalar ve İbret Dersleri",
-    "content": "<ul><ul><li>Kıssa, Kur'an-ı Kerim'de geçmiş peygamberler ve kavimlerle ilgili ibret verici olayları ifade eder.</li><li>Bu kıssalarda peygamberlerin örnek şahsiyetlerinden, insanları tevhit inancına davet etmelerinden ve karşılaştıkları zorluklardan bahsedilir.</li><li>Geçmiş milletlerin tutumları ve bunların sonuçları gösterilerek insanlara öğüt ve ders niteliğinde bilgiler sunulur.</li><li>Kur'an kıssaları, akıl sahipleri için ibretler içerir ve günümüze de ışık tutarak Müslümanlara rehberlik eder.</li></ul></ul>"
+    "content": "<ul><ul><li>Kıssa, Kur'an-ı Kerim'de geçmiş peygamberler ve kavimlerle ilgili ibret verici olayları ifade eder.</li><li>Bu kıssalarda peygamberlerin örnek şahsiyetlerinden, insanları tevhit inancına davet etmelerinden ve karşılaştıkları zorluklardan bahsedilir.</li><li>Geçmiş milletlerin tutumları ve bunların sonuçları gösterilerek insanlara öğüt ve ders niteliğinde bilgiler sunulur.</li><li>Kur'an kıssaları, akıl sahipleri için ibretler içerir ve günümüze de ışık tutarak Müslümanlara rehberlik eder.</li></ul></ul>",
+    "images": [
+      "/uploads/lesson-images/5-3-3/s10-1-kissa-tanimi.jpg",
+      "/uploads/lesson-images/5-3-3/s10-2-tevhit-daveti-sabir.jpg",
+      "/uploads/lesson-images/5-3-3/s10-3-gecmis-milletler-ogut.jpg",
+      "/uploads/lesson-images/5-3-3/s10-4-akil-sahiplerine-isik.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "anagramFlashcard",

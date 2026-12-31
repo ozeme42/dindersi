@@ -212,7 +212,13 @@
     "title": "Namaz ve Kulluk Bilinci",
     "isPublished": true,
     "type": "content",
-    "content": "<ul><li>İnsan namaz sayesinde kendisini yaratan Yüce Allah’a şükreder.</li><li>Namaz, insanın rabbinin huzurunda olduğunu bilerek kulluk bilincini canlı tutmasını sağlar.</li><li>Günlük hayatın telaşı içinde varlık amacını unutan insanı, namaz bu amaç hakkında düşünmeye sevk eder.</li></ul>"
+    "content": "<ul><li>İnsan namaz sayesinde kendisini yaratan Yüce Allah’a şükreder.</li><li>Namaz, insanın rabbinin huzurunda olduğunu bilerek kulluk bilincini canlı tutmasını sağlar.</li><li>Günlük hayatın telaşı içinde varlık amacını unutan insanı, namaz bu amaç hakkında düşünmeye sevk eder.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/5-2-3/s9-1-sukur-namaz.jpg",
+      "/uploads/lesson-images/5-2-3/s9-2-kulluk-bilinci.jpg",
+      "/uploads/lesson-images/5-2-3/s9-3-varlik-amaci.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "questions": [
@@ -281,7 +287,13 @@
     "type": "content",
     "title": "Namazın Bireysel Faydaları ve Temizlik",
     "isPublished": true,
-    "content": "<ul><li>Namaz kılmak insana sevap kazandırır ve Allah katındaki kıymetini artırır.</li><li>Namazdan önce alınan abdest, insana düzenli bir maddi temizlik alışkanlığı kazandırır.</li><li>Beş vakit namaz insanı disiplinli olmaya, zamanı iyi kullanmaya ve düzenli yaşamaya alıştırır.</li></ul>"
+    "content": "<ul><li>Namaz kılmak insana sevap kazandırır ve Allah katındaki kıymetini artırır.</li><li>Namazdan önce alınan abdest, insana düzenli bir maddi temizlik alışkanlığı kazandırır.</li><li>Beş vakit namaz insanı disiplinli olmaya, zamanı iyi kullanmaya ve düzenli yaşamaya alıştırır.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/5-2-3/s11-1-sevap-kiymet.jpg",
+      "/uploads/lesson-images/5-2-3/s11-2-abdest-temizlik.jpg",
+      "/uploads/lesson-images/5-2-3/s11-3-disiplin-zaman.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "paragraphWithBlanks": "Namaz kılmak kişiye [1] kazandırarak Allah katındaki değerini artırır. Namaz öncesinde alınan abdest, düzenli bir [2] alışkanlığı sağlar. Gün içinde kılınan beş vakit namaz ise insanı [3] olmaya ve zamanı iyi kullanmaya alıştırır.",
@@ -314,7 +326,13 @@
     "title": "Ahlaki Gelişim ve Kötülükten Korunma",
     "isPublished": true,
     "content": "<ul><li>Namaz insanı hayâsızlıktan ve her türlü kötülükten alıkoyar.</li><li>Hz. Peygamber namazı, evinin önünden akan ırmakta günde beş kez yıkanmaya benzeterek günahlardan arındırdığını belirtmiştir.</li><li>Bu ibadet Müslümanların manevi dünyalarını zenginleştirir ve onlara hayatın zorlukları karşısında sabır verir.</li></ul>",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/5-2-3/s13-1-kotulukten-korunma.jpg",
+      "/uploads/lesson-images/5-2-3/s13-2-irmakta-yikanma.jpg",
+      "/uploads/lesson-images/5-2-3/s13-3-manevi-zenginlik-sabir.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "sentenceScramble",
@@ -357,7 +375,13 @@
     "title": "Camiler ve Toplumsal Birlik",
     "type": "content",
     "content": "<ul><li>Camiler her yaştan Müslümanın bir araya gelerek kaynaştığı ilim ve ibadet mekânlarıdır.</li><li>Müslümanlar aynı safta omuz omuza vererek Allah katında eşit olduklarını hissederler.</li><li>Cami buluşmaları Müslümanlar arasında kardeşlik bilincini, yardımlaşmayı ve dayanışmayı artırır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-2-3/s16-1-camiler-kaynasma.jpg",
+      "/uploads/lesson-images/5-2-3/s16-2-ayni-safta-esitlik.jpg",
+      "/uploads/lesson-images/5-2-3/s16-3-kardeslik-dayanisma.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "miniGame",

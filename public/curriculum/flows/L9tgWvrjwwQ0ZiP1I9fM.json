@@ -130,7 +130,13 @@
     "type": "content",
     "title": "1. İyiliğe Yönlendirme ve Kötülükten Sakındırma",
     "content": "<ul><li>Kur’an-ı Kerim, insanları daima <mark>iyi, doğru ve güzel</mark> olan davranışlara yönlendirir.</li><li>İhtiyaç sahiplerini gözetmek, anne babaya iyilik yapmak ve topluma faydalı olmak <mark>salih amel</mark> olarak adlandırılır.</li><li>Yasaklanan tutum ve davranışları açıklayarak insanları <mark>kötülüklerden sakındırır</mark> ve kurtuluşa davet eder.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-3-2/s10-1-iyi-dogru-guzel.jpg",
+      "/uploads/lesson-images/5-3-2/s10-2-salih-amel.jpg",
+      "/uploads/lesson-images/5-3-2/s10-3-kotulukten-sakindirma.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -177,7 +183,13 @@
     "type": "content",
     "title": "2. Hidayet ve Açıklayıcı Rehberlik",
     "content": "<ul><li>Kur’an, inanç esasları, ibadetler, ahlaki değerler ve sosyal hayat gibi pek çok konuyu <mark>açıklayıcıdır</mark>.</li><li>Dünya ve ahiret mutluluğunun yollarını gösteren en büyük <mark>hidayet rehberi</mark>dir.</li><li>İnsan ilişkilerini düzenleyerek toplumda birlik ve beraberlik ortamının oluşmasını sağlar.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-3-2/s12-1-aciklayici-kitap.jpg",
+      "/uploads/lesson-images/5-3-2/s12-2-hidayet-rehberi.jpg",
+      "/uploads/lesson-images/5-3-2/s12-3-birlik-beraberlik.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -210,7 +222,13 @@
     "type": "content",
     "title": "3. Akıl ve Düşünmeye Teşvik",
     "content": "<ul><li>İnsanı diğer varlıklardan ayıran en önemli özellik olan <mark>akıl</mark> ve düşünme yeteneğini harekete geçirir.</li><li>Evrendeki mükemmel düzeni ve kainattaki işleyişi inceleyerek <mark>tefekkür etmeye</mark> çağırır.</li><li>Kur'an'a uyan bireyler söz ve davranışlarında <mark>güvenilir ve hakkaniyetli</mark> kimseler olurlar.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-3-2/s14-1-akil-harekete.jpg",
+      "/uploads/lesson-images/5-3-2/s14-2-tefekkur.jpg",
+      "/uploads/lesson-images/5-3-2/s14-3-guvenilir-birey.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
