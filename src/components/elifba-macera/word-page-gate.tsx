@@ -417,15 +417,56 @@ export function WordPageGateView({
     }, [phase, pendingCorrect, queueIdx, targetQueue.length, correctCount, wrongCount]);
 
     const manyItems = stage.items.length > 20;
+    // Tam genişlik ve büyük kart düzeni yalnızca son adımın (30. Adım) Sayfada Bul ekranında uygulanır
+    const isFinalStageWordPage = phase === 'play' && stage.id === 30;
     const gridClass = manyItems
-        ? 'grid-cols-3 sm:grid-cols-5 md:grid-cols-6'
+        ? isFinalStageWordPage
+            ? 'grid-cols-3 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-6 xl:grid-cols-8'
+            : 'grid-cols-3 sm:grid-cols-5 md:grid-cols-6'
+        : isFinalStageWordPage
+        ? 'grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6'
         : 'grid-cols-2 sm:grid-cols-4';
+    const cardSizeClass = isFinalStageWordPage
+        ? manyItems
+            ? 'min-h-[108px] sm:min-h-[140px] lg:min-h-[165px]'
+            : 'min-h-[132px] sm:min-h-[168px] lg:min-h-[190px]'
+        : manyItems
+        ? 'min-h-[76px] sm:min-h-[92px]'
+        : 'min-h-[92px] sm:min-h-[112px]';
+    const mediaHeightClass = isFinalStageWordPage
+        ? manyItems
+            ? 'h-16 sm:h-24 lg:h-28'
+            : 'h-20 sm:h-28 lg:h-32'
+        : manyItems
+        ? 'h-10 sm:h-12'
+        : 'h-14 sm:h-16';
+    const mediaTextClass = isFinalStageWordPage
+        ? manyItems
+            ? 'text-2xl sm:text-4xl lg:text-5xl'
+            : 'text-3xl sm:text-5xl lg:text-6xl'
+        : manyItems
+        ? 'text-xl sm:text-2xl'
+        : 'text-2xl sm:text-3xl';
 
     return (
-        <div className="w-full max-w-2xl lg:max-w-4xl mx-auto px-3 sm:px-4 pb-10">
-            <PhaseStepper currentPhase="wordpage" />
+        <div
+            className={cn(
+                'w-full pb-10',
+                isFinalStageWordPage
+                    ? 'max-w-none mx-auto px-0'
+                    : 'max-w-2xl lg:max-w-4xl mx-auto px-3 sm:px-4'
+            )}
+        >
+            <PhaseStepper currentPhase="wordpage" fluid={isFinalStageWordPage} />
 
-            <div className="bg-white rounded-[1.75rem] sm:rounded-[2rem] border-[3px] sm:border-4 border-amber-300 shadow-[0_14px_40px_rgba(245,158,11,0.18)] p-3.5 sm:p-8 relative em-pop-in">
+            <div
+                className={cn(
+                    'bg-white border-amber-300 shadow-[0_14px_40px_rgba(245,158,11,0.18)] relative em-pop-in',
+                    isFinalStageWordPage
+                        ? 'rounded-none border-x-0 border-y-[3px] sm:border-y-4 p-2 sm:p-3.5 lg:p-4'
+                        : 'rounded-[1.75rem] sm:rounded-[2rem] border-[3px] sm:border-4 p-3.5 sm:p-8'
+                )}
+            >
                 {/* ── GİRİŞ EKRANI ── */}
                 {phase === 'intro' && (
                     <div className="text-center space-y-4 sm:space-y-5">
@@ -583,8 +624,23 @@ export function WordPageGateView({
                         </div>
 
                         {/* Kelime Sayfası (Tüm kelimeler tek sayfada) */}
-                        <div className="bg-gradient-to-b from-amber-50/60 via-white to-white rounded-[1.5rem] border-2 border-amber-100 p-2.5 sm:p-4 shadow-inner">
-                            <div className={cn('grid gap-2 sm:gap-2.5', gridClass)}>
+                        <div
+                            className={cn(
+                                'bg-gradient-to-b from-amber-50/60 via-white to-white border-2 border-amber-100 shadow-inner',
+                                isFinalStageWordPage
+                                    ? 'rounded-xl sm:rounded-[1.5rem] p-1.5 sm:p-3'
+                                    : 'rounded-[1.5rem] p-2.5 sm:p-4'
+                            )}
+                        >
+                            <div
+                                className={cn(
+                                    'grid',
+                                    isFinalStageWordPage
+                                        ? 'gap-2 sm:gap-2.5 lg:gap-3'
+                                        : 'gap-2 sm:gap-2.5',
+                                    gridClass
+                                )}
+                            >
                                 {pageOrder.map(item => {
                                     const count = foundCounts[item.id] || 0;
                                     const isDone = count >= REQUIRED_FINDS;
@@ -601,10 +657,11 @@ export function WordPageGateView({
                                             onClick={() => handleCardTap(item)}
                                             aria-label={`${item.name} — ${count}/${REQUIRED_FINDS}`}
                                             className={cn(
-                                                'relative rounded-2xl border-2 border-b-4 bg-white p-1.5 sm:p-2 flex flex-col items-center justify-center gap-1 transition-all cursor-pointer active:scale-95 shadow-sm disabled:cursor-default',
-                                                manyItems
-                                                    ? 'min-h-[76px] sm:min-h-[92px]'
-                                                    : 'min-h-[92px] sm:min-h-[112px]',
+                                                'relative bg-white flex flex-col items-center justify-center transition-all cursor-pointer active:scale-95 shadow-sm disabled:cursor-default',
+                                                isFinalStageWordPage
+                                                    ? 'rounded-2xl sm:rounded-3xl border-[3px] border-b-[5px] p-2 sm:p-3 gap-1.5'
+                                                    : 'rounded-2xl border-2 border-b-4 p-1.5 sm:p-2 gap-1',
+                                                cardSizeClass,
                                                 isWrongCard
                                                     ? 'border-rose-500 bg-rose-50 animate-shake'
                                                     : isCorrectCard
@@ -615,7 +672,14 @@ export function WordPageGateView({
                                             )}
                                         >
                                             {isDone && (
-                                                <span className="absolute top-1 right-1 w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-emerald-500 text-white text-[9px] sm:text-[10px] flex items-center justify-center font-black shadow-sm">
+                                                <span
+                                                    className={cn(
+                                                        'absolute rounded-full bg-emerald-500 text-white flex items-center justify-center font-black shadow-sm',
+                                                        isFinalStageWordPage
+                                                            ? 'top-1.5 right-1.5 w-5 h-5 sm:w-6 sm:h-6 text-[10px] sm:text-xs'
+                                                            : 'top-1 right-1 w-4 h-4 sm:w-5 sm:h-5 text-[9px] sm:text-[10px]'
+                                                    )}
+                                                >
                                                     ✓
                                                 </span>
                                             )}
@@ -623,9 +687,7 @@ export function WordPageGateView({
                                             <div
                                                 className={cn(
                                                     'w-full flex items-center justify-center',
-                                                    manyItems
-                                                        ? 'h-10 sm:h-12'
-                                                        : 'h-14 sm:h-16'
+                                                    mediaHeightClass
                                                 )}
                                             >
                                                 <StageItemMedia
@@ -633,21 +695,25 @@ export function WordPageGateView({
                                                     alt={item.name}
                                                     fallbackText={item.arabic || item.name}
                                                     className="max-h-full max-w-full object-contain"
-                                                    textClassName={
-                                                        manyItems
-                                                            ? 'text-xl sm:text-2xl'
-                                                            : 'text-2xl sm:text-3xl'
-                                                    }
+                                                    textClassName={mediaTextClass}
                                                 />
                                             </div>
 
-                                            <div className="flex items-center gap-0.5">
+                                            <div
+                                                className={cn(
+                                                    'flex items-center',
+                                                    isFinalStageWordPage ? 'gap-1' : 'gap-0.5'
+                                                )}
+                                            >
                                                 {Array.from({ length: REQUIRED_FINDS }).map(
                                                     (_, i) => (
                                                         <span
                                                             key={i}
                                                             className={cn(
-                                                                'w-1.5 h-1.5 rounded-full',
+                                                                'rounded-full',
+                                                                isFinalStageWordPage
+                                                                    ? 'w-2 h-2 sm:w-2.5 sm:h-2.5'
+                                                                    : 'w-1.5 h-1.5',
                                                                 i < count
                                                                     ? 'bg-emerald-500'
                                                                     : 'bg-slate-200'
